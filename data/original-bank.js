@@ -162757,5 +162757,3705 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1193",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1193,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪測面與固定輪跡量測",
+    "question": "窄巷道倉儲只接受固定軌跡的搬運設備，規格要求檢討兩側輪線及沿行走方向的波浪。廠商提出廣域隨機取線的地坪統計，未量指定行車輪線。何者適當？",
+    "options": [
+      "倉儲地坪只要面積大，任何相同數量的隨機線就可代替輪跡",
+      "依核准的輪跡位置和車輛行進方向補測，不用隨機全區統計替代固定路徑",
+      "驗收只查巷道中心線即可代表左右兩輪",
+      "不平整只有靠柱才會發生，輪跡不必量"
+    ],
+    "answer": 1,
+    "solution": "固定輪跡的車輛反覆走在很窄的實際路徑上，左右輪及行進方向所遇高低差都可能影響操作。全區隨機統計可能沒有涵蓋這條特定輪線，不能證明其通過。應根據核准的軌跡、方向及衡量方式取得相應剖面，再與甲方的運行需求對照。",
+    "explanation": "固定輪跡的車輛反覆走在很窄的實際路徑上，左右輪及行進方向所遇高低差都可能影響操作。全區隨機統計可能沒有涵蓋這條特定輪線，不能證明其通過。應根據核准的軌跡、方向及衡量方式取得相應剖面，再與甲方的運行需求對照。",
+    "optionExplanations": [
+      "同樣的測線數不保證覆蓋同一功能路徑",
+      "正確：方案直接量到設備實際經過的左右輪線",
+      "中心線不能替代兩輪相對高度",
+      "高低起伏可出現在任何行走路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1486-14｜地坪波浪度、輪跡及水平度評估方法",
+        "url": "https://store.astm.org/e1486-14.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1194",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1194,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "高位貨架車輪橫向高差",
+    "question": "模擬固定輪跡設備在同一橫截面左右輪高程分別為 +6.4 mm 與 −1.6 mm，輪距 1.60 m。按題設估橫向小傾斜的比例，絕對值約為何？",
+    "options": [
+      "0.50%",
+      "2.00%",
+      "0.30%",
+      "0.40%"
+    ],
+    "answer": 0,
+    "solution": "兩輪的高低差須保留高程正負，正六點四減負一點六為八毫米。輪距一點六公尺換成一千六百毫米，以高差除以輪距得到零點零零五，換算為百分之零點五。這反映該橫截面左右輪的相對高度，並非車輛沿前進方向的縱坡。",
+    "explanation": "兩輪的高低差須保留高程正負，正六點四減負一點六為八毫米。輪距一點六公尺換成一千六百毫米，以高差除以輪距得到零點零零五，換算為百分之零點五。這反映該橫截面左右輪的相對高度，並非車輛沿前進方向的縱坡。",
+    "optionExplanations": [
+      "正確：正確使用有號高程差及相同單位輪距",
+      "套用了錯誤的輪距數值，並非實測比例",
+      "誤以兩個絕對值相減才得到較小值",
+      "只用較高一側對零點的高程計算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1486-14｜地坪波浪度、輪跡及水平度評估方法",
+        "url": "https://store.astm.org/e1486-14.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1195",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1195,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪相鄰斜率變化",
+    "question": "一條地坪檢查線在等間隔 1.0 m 的三個位置，高程依序為 0、+3、+2 mm。題定要看「後一小段高差減前一小段高差」以辨識局部起伏；該值是多少？",
+    "options": [
+      "−4 mm",
+      "+2 mm",
+      "−1 mm",
+      "+4 mm"
+    ],
+    "answer": 0,
+    "solution": "由第一點到第二點上升三毫米，第二點到第三點下降一毫米。按指定的相鄰高差差值，要以負一減正三，因此為負四毫米。只看首尾上升兩毫米會漏掉中間轉折；此計算是剖面示例，不等於直接從三個點算得正式平坦度指標。",
+    "explanation": "由第一點到第二點上升三毫米，第二點到第三點下降一毫米。按指定的相鄰高差差值，要以負一減正三，因此為負四毫米。只看首尾上升兩毫米會漏掉中間轉折；此計算是剖面示例，不等於直接從三個點算得正式平坦度指標。",
+    "optionExplanations": [
+      "正確：符號和題定前後扣減順序都正確",
+      "這只是首尾的高差，沒有比較兩小段",
+      "這只是後一小段高差",
+      "方向使用了反過來的減法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1155/E1155M-23｜地坪平坦度與水平度的剖面量測",
+        "url": "https://store.astm.org/e1155_e1155m-23.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1196",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1196,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "懸空樓板量測階段區分",
+    "question": "合約平坦度查驗明定於拆除支撐前，在核准時間窗內建立初始結果。業主另想了解拆撐以後的實際行走表現。兩筆查驗如何使用？",
+    "options": [
+      "兩種測量期不同，但應取平均作唯一結果",
+      "分開報告初始允收與拆撐後使用狀態，保存支承、時間及測線條件",
+      "只留最有利的一筆，用來證明兩個階段都合格",
+      "拆撐後比較接近使用狀態，可無紀錄地刪掉原結果"
+    ],
+    "answer": 1,
+    "solution": "支承去除後，樓板可能因整體變形或邊界變動而出現不同的剖面。因此拆撐前查驗和拆撐後的使用情況是不同時點、不同目的的資料，不能直接互相替代或平均。應將每筆成果連回各自的支承狀況、測線和時間，分別按適用需求判讀。",
+    "explanation": "支承去除後，樓板可能因整體變形或邊界變動而出現不同的剖面。因此拆撐前查驗和拆撐後的使用情況是不同時點、不同目的的資料，不能直接互相替代或平均。應將每筆成果連回各自的支承狀況、測線和時間，分別按適用需求判讀。",
+    "optionExplanations": [
+      "平均沒有消除兩個階段物理差異",
+      "正確：區分規定驗收與另做的使用評估",
+      "同一筆數據不能證實另一狀態",
+      "刪去原結果使契約查核無法追溯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI｜混凝土地坪平坦度報告解讀",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/WTRF6_revised.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1197",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1197,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪量測時間窗跨日",
+    "question": "題定地坪整修須在該區收面後 48 小時內完成初次測量。西區星期二 15:40 收面，星期四 16:15 才量；用同一時區計。哪項判讀正確？",
+    "options": [
+      "跨兩個日期一律等於正好 48 小時",
+      "早了 35 分鐘，合格",
+      "晚了 35 分鐘，應記錄逾時，依核准程序處置",
+      "共經過 47 小時 25 分鐘，合格"
+    ],
+    "answer": 2,
+    "solution": "從星期二十五時四十分跨到星期四同時刻恰好四十八小時，量測開始還在此後三十五分鐘。故這筆初查已超出題定時間窗。應保留實際收面與量測時點，不將較晚量測冒充符合時窗的證據；後續是否可補驗須依合約程序判定。",
+    "explanation": "從星期二十五時四十分跨到星期四同時刻恰好四十八小時，量測開始還在此後三十五分鐘。故這筆初查已超出題定時間窗。應保留實際收面與量測時點，不將較晚量測冒充符合時窗的證據；後續是否可補驗須依合約程序判定。",
+    "optionExplanations": [
+      "跨日個數不能代替實際時分比較",
+      "測量發生在截止後，不是之前",
+      "正確：先以相同時刻對齊兩日，再算實際超時",
+      "將額外時間誤扣除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI｜混凝土地坪平坦度報告解讀",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/WTRF6_revised.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1198",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1198,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "F 指標與直尺讀值的相容性",
+    "question": "施工合約要求依指定剖面量測法出具地坪 F 指標。承商另有少量三米直尺最大空隙資料，未量原所定的剖面。何者適合？",
+    "options": [
+      "任何直尺空隙都能依固定係數轉換成兩個 F 指標",
+      "以米和毫米統一後，直尺數值即等於 F 指標",
+      "F 指標和毫米數字都只反映最大空隙，無須區別",
+      "可保留直尺讀值作對應部位的診斷，但不能換稱已完成契約 F 指標查驗"
+    ],
+    "answer": 3,
+    "solution": "直尺測到的是特定放置方式下的局部空隙；F 指標則依取樣剖面、指定間隔及統計方式計算，二者的量測定義與代表範圍不同。若規格要求剖面法，應依要求測試或依核准程序處理偏差，不能用少數直尺最大值直接換名或改單位。",
+    "explanation": "直尺測到的是特定放置方式下的局部空隙；F 指標則依取樣剖面、指定間隔及統計方式計算，二者的量測定義與代表範圍不同。若規格要求剖面法，應依要求測試或依核准程序處理偏差，不能用少數直尺最大值直接換名或改單位。",
+    "optionExplanations": [
+      "沒有一個通用倍數能把不同量測法相互轉換",
+      "統一長度單位不能改變指標定義",
+      "F 值不是單一點最大的長度空隙",
+      "正確：各方法的證據用途不同，適當保留"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI｜混凝土地坪平坦度報告解讀",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/WTRF6_revised.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1199",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1199,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定坡面與設計剖面偏差",
+    "question": "一處坡道有意做 2% 下降坡，比對表規定以「設計剖面」而非水平面為基準。距坡頂水平 3.0 m 處，設計應低 60 mm，實測低 52 mm。該點相對設計面如何？",
+    "options": [
+      "高 52 mm",
+      "低 8 mm",
+      "高 8 mm",
+      "低 112 mm"
+    ],
+    "answer": 2,
+    "solution": "應先將兩個相對坡頂讀值寫成同一坐標：設計為負六十毫米，實測為負五十二毫米。實測減設計為正八毫米，故實際點比預定坡面偏高八毫米。實際雖仍低於坡頂，卻不代表偏低於同位置的目標剖面。",
+    "explanation": "應先將兩個相對坡頂讀值寫成同一坐標：設計為負六十毫米，實測為負五十二毫米。實測減設計為正八毫米，故實際點比預定坡面偏高八毫米。實際雖仍低於坡頂，卻不代表偏低於同位置的目標剖面。",
+    "optionExplanations": [
+      "五十二毫米是低於坡頂的實測量",
+      "混淆低於坡頂與低於局部設計面",
+      "正確：採正負一致的基準計算出正偏差",
+      "把兩個高差誤作相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1486-14｜地坪波浪度、輪跡及水平度評估方法",
+        "url": "https://store.astm.org/e1486-14.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1200",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1200,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪局部研磨後重測位置",
+    "question": "一條核准剖面查出混凝土局部凸起，經批准修整後，承商只提議在隔壁未修位置另畫一條較易量的線，作為修整有效的證據。何者合理？",
+    "options": [
+      "先讓原缺失可追溯，再於對應修整區重驗並檢查與未修區的過渡",
+      "若有一條未修線較好，就能證明原高點消除",
+      "兩條線在同一房間便可以互換",
+      "修改報告日期就表示已完成複驗"
+    ],
+    "answer": 0,
+    "solution": "修整驗證應回答原來那個位置的凸起是否消除，以及局部處理是否造成新的相對高差或過渡問題。旁邊未受修整的測線即使結果良好，也不能證明這個原缺陷已改正。宜重用可辨識的測線位置及基準，並記錄修整範圍和新舊界面。",
+    "explanation": "修整驗證應回答原來那個位置的凸起是否消除，以及局部處理是否造成新的相對高差或過渡問題。旁邊未受修整的測線即使結果良好，也不能證明這個原缺陷已改正。宜重用可辨識的測線位置及基準，並記錄修整範圍和新舊界面。",
+    "optionExplanations": [
+      "正確：以原缺失位置及修整影響範圍複驗",
+      "未修區的結果不能證明修整改善",
+      "不同測線可能遇到不同高程狀態",
+      "更改文件日期不構成新量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1486-14｜地坪波浪度、輪跡及水平度評估方法",
+        "url": "https://store.astm.org/e1486-14.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1201",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1201,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪測線被柱腳阻斷的報告",
+    "question": "某測線中間施工後新增一個保護盒，遮住四個相鄰測點。測量者建議直接用原始圖說標高填補四個值，且不在報告註明。哪項適當？",
+    "options": [
+      "用兩側量值直線內插後，可不說明就稱為實測",
+      "保留受阻範圍與缺測註記，按核准程序調整代表測線或補測",
+      "刪掉原測點編號就能讓原剖面保持完整",
+      "設計標高可視為現場已量測標高"
+    ],
+    "answer": 1,
+    "solution": "量測資料的價值在於反映實際地坪，不是重複圖說所指定的目標面。遇到無法量到的區域要記錄位置與原因，按核准方法調整路徑、移除可移障礙或補測。若採任何推估，應與實測數值清楚區分，不能填入資料表後假裝有現地證據。",
+    "explanation": "量測資料的價值在於反映實際地坪，不是重複圖說所指定的目標面。遇到無法量到的區域要記錄位置與原因，按核准方法調整路徑、移除可移障礙或補測。若採任何推估，應與實測數值清楚區分，不能填入資料表後假裝有現地證據。",
+    "optionExplanations": [
+      "內插是假設，不能當成未註明的實測",
+      "正確：保留測線的實際限制及依程序補正",
+      "編號缺失不會把缺測資料補回來",
+      "設計量不是量測量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1155/E1155M-23｜地坪平坦度與水平度的剖面量測",
+        "url": "https://store.astm.org/e1155_e1155m-23.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1202",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1202,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "同基準零點偏移對剖面之影響",
+    "question": "一條測線由同一儀器逐點測高，事後確認所有讀值都因基準輸入誤差共同高估 5 mm。題設只需判斷相鄰點高差是否受此固定誤差影響，不含輪位或傾斜誤差。何者正確？",
+    "options": [
+      "兩點相減時共同偏移會抵銷，但各點絕對標高仍須修正",
+      "固定偏移無論何時都使所有相對測量資料無效",
+      "兩點高差都必須增加 5 mm",
+      "高差會全部多 10 mm"
+    ],
+    "answer": 0,
+    "solution": "若每個點均在同一量測條件下正向偏移五毫米，相減時兩項共同偏差方向一致而被抵銷，因此相鄰高差不變。絕對標高則仍然和設計基準相差五毫米，兩種用途不能一起判成沒有問題，應在紀錄中註明修正及其適用範圍。",
+    "explanation": "若每個點均在同一量測條件下正向偏移五毫米，相減時兩項共同偏差方向一致而被抵銷，因此相鄰高差不變。絕對標高則仍然和設計基準相差五毫米，兩種用途不能一起判成沒有問題，應在紀錄中註明修正及其適用範圍。",
+    "optionExplanations": [
+      "正確：正確區分相對差值與絕對標高",
+      "此誤差對相對差能抵銷，對絕對值才需修正",
+      "相減之後並不保留固定正偏差",
+      "共同偏差不應做加總"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1486-14｜地坪波浪度、輪跡及水平度評估方法",
+        "url": "https://store.astm.org/e1486-14.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1203",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1203,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "剖面檢查與量測方向",
+    "question": "工廠地坪疑有沿同一方向排列的帶狀高低差。承包商把所有測線布成與疑似條帶平行，結果均平順。如何查較有依據？",
+    "options": [
+      "加粗原測線標註就能取得缺少的橫向資料",
+      "依配置補充跨越條帶的測線，並與正式代表性抽樣方式協調",
+      "線內平順代表每個橫向跨越也必平順",
+      "僅更換測量人員，維持相同線位便可證明橫向平順"
+    ],
+    "answer": 1,
+    "solution": "沿著條帶方向走，可能一直在同一高或低的區域內，看不出在兩帶之間通過時的起伏。宜依計畫保留原測線資料，再加入適合代表預期行走的橫向或正交量測，核對是否存在方向性的偏差。線位影響能觀察到的形態，不能只依測線數量判斷代表性。",
+    "explanation": "沿著條帶方向走，可能一直在同一高或低的區域內，看不出在兩帶之間通過時的起伏。宜依計畫保留原測線資料，再加入適合代表預期行走的橫向或正交量測，核對是否存在方向性的偏差。線位影響能觀察到的形態，不能只依測線數量判斷代表性。",
+    "optionExplanations": [
+      "圖面線條粗細不會新增量測資料",
+      "正確：用能跨越異常帶的方向取得有效觀察",
+      "線內結果不能代替垂直方向的剖面",
+      "同線位換人仍可能看不到條帶之間的差距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1486-14｜地坪波浪度、輪跡及水平度評估方法",
+        "url": "https://store.astm.org/e1486-14.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1204",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1204,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪固定輪路的局部補測與分區法",
+    "question": "一倉儲通道施工完後，設計方更改設備固定輪路，使左輪跨過原本沒有納入固定輪跡檢核的接縫。既有輪跡報告已完整。移交前哪項較合適？",
+    "options": [
+      "舊報告完整，因此任何新輪路都已涵蓋",
+      "只需修改報告標題為新動線，無須變更測點",
+      "保留舊檢測適用範圍，依新輪路及交會條件規劃補驗",
+      "以對鄰區的單張完成照證明新的接縫無問題"
+    ],
+    "answer": 2,
+    "solution": "固定輪跡報告是依實際踩踏或滾行的路線建立，改線後新輪可能遇到不同剖面或接縫。既有檢測仍可支持原路線的結果，卻不能自動外推至新的路線。應先釐清新輪線跨越位置和量測方法，再依核准計畫補足相關的使用證據。",
+    "explanation": "固定輪跡報告是依實際踩踏或滾行的路線建立，改線後新輪可能遇到不同剖面或接縫。既有檢測仍可支持原路線的結果，卻不能自動外推至新的路線。應先釐清新輪線跨越位置和量測方法，再依核准計畫補足相關的使用證據。",
+    "optionExplanations": [
+      "報告完整是對原範圍而言",
+      "改標題不會改變已走過的量測路徑",
+      "正確：按實際新路線與使用條件更新驗證",
+      "照片不能替代新輪線上的剖面數據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1486-14｜地坪波浪度、輪跡及水平度評估方法",
+        "url": "https://store.astm.org/e1486-14.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1205",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1205,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現地尺下量測與最大空隙位置",
+    "question": "題定用指定方法放置直尺後，沿同一放置位置在 A、B、C 分別讀得尺下空隙 2.0、4.5、3.0 mm。這次紀錄要求報「此位置最大空隙及其所在點」，何者正確？",
+    "options": [
+      "9.5 mm，在跨中任一位置",
+      "兩端平均 2.5 mm，在 B 點",
+      "三點平均約 3.17 mm，不標記地點",
+      "4.5 mm，在 B 點"
+    ],
+    "answer": 3,
+    "solution": "題目要的是同一尺位的最大可觀察空隙，而不是三點平均或合計。逐一比對讀值，最大的四點五毫米出現在 B 點，因此要將該數值與點位一起記錄。正式允收仍須依專案對尺位、放置方式、測試數量與最大值的另一層要求判斷。",
+    "explanation": "題目要的是同一尺位的最大可觀察空隙，而不是三點平均或合計。逐一比對讀值，最大的四點五毫米出現在 B 點，因此要將該數值與點位一起記錄。正式允收仍須依專案對尺位、放置方式、測試數量與最大值的另一層要求判斷。",
+    "optionExplanations": [
+      "合計空隙沒有題設要求的幾何意義",
+      "兩端平均不是同一尺位的最大空隙",
+      "平均值和去除位置都不符合紀錄需求",
+      "正確：按指定的最大量及位置報告"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI｜混凝土地坪平坦度報告解讀",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/WTRF6_revised.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1206",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1206,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "控制性低強度材料的流動與最終強度",
+    "question": "同一批管溝流動回填料的現場流動稠度合格，工程人員因此想免做合約另要求的指定齡期抗壓試驗。何者適當？",
+    "options": [
+      "流動試驗通過後，所有批次的最終強度可視為相同",
+      "出貨重量相同就可代替兩種試驗",
+      "只要能流入狹縫，硬化後強度就一定合格",
+      "流動與硬化強度是兩種驗收，應依規格各自確認"
+    ],
+    "answer": 3,
+    "solution": "流動稠度描述材料未硬化時能否按計畫流入回填空間，抗壓則確認硬化後的承載與可挖性等規定用途。能流動並不代表後續強度會落在核准範圍內，也不能直接套到下一批。應依合約分別保有材料批次及兩種試驗的完整紀錄。",
+    "explanation": "流動稠度描述材料未硬化時能否按計畫流入回填空間，抗壓則確認硬化後的承載與可挖性等規定用途。能流動並不代表後續強度會落在核准範圍內，也不能直接套到下一批。應依合約分別保有材料批次及兩種試驗的完整紀錄。",
+    "optionExplanations": [
+      "單批流動結果不支持全部批次的硬化表現",
+      "重量不直接表示流動性或材料強度",
+      "能流動不等於強度已達設計",
+      "正確：未硬化與硬化後的功能有不同證據要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM D6103/D6103M-17｜控制性低強度材料的流動稠度",
+        "url": "https://store.astm.org/d6103_d6103m-17.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1207",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1207,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "流動回填材料的再開挖強度上限",
+    "question": "管溝用 CLSM 後日需可再開挖。題定 28 天抗壓允收為 0.50～0.90 MPa（含界限），試驗結果 A 批 0.65 MPa、B 批 1.05 MPa。何者正確？",
+    "options": [
+      "A、B 都合格，因都高於下限",
+      "A、B 取平均後即可代替各批的強度判定",
+      "只有 B 合格，因強度越高越好",
+      "A 合格，B 超出上限，應依計畫評估再開挖需求"
+    ],
+    "answer": 3,
+    "solution": "需求除了最低承載外，還設定最高強度以維持未來再挖等功能。A 的零點六五兆帕落在規定範圍，B 的一點零五兆帕超出最高允許值零點一五。不能只核對下限，也不能將各自獨立的批次用平均值放行。",
+    "explanation": "需求除了最低承載外，還設定最高強度以維持未來再挖等功能。A 的零點六五兆帕落在規定範圍，B 的一點零五兆帕超出最高允許值零點一五。不能只核對下限，也不能將各自獨立的批次用平均值放行。",
+    "optionExplanations": [
+      "漏掉題定上限",
+      "平均會遮蔽 B 批超上限的事實",
+      "對需可挖的填料而言，強度高不必然較佳",
+      "正確：分別依同一規定範圍判定並保留高強度的工程風險"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Flowable Fill 技術指引：流動回填料性能與施工",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/97148/076.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1208",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1208,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "流動稠度環徑讀值判讀",
+    "question": "題定一批流填料的流動試驗，以兩條正交展開直徑平均值判定，允許 190～220 mm。核准程序量得 186 與 202 mm。只就這項平均值判準何者正確？",
+    "options": [
+      "取 202 mm 合格，任何方式都可",
+      "平均 194 mm，在題定範圍內",
+      "兩值合計 388 mm，已超限",
+      "取 186 mm，所以不符"
+    ],
+    "answer": 1,
+    "solution": "題目給定的判準是兩條指定方向直徑的平均，不以任一單側取代。將一百八十六和二百零二相加得到三百八十八，再除以二得一百九十四毫米，落在指定的範圍。實際報告仍應保留原始兩筆及適用的專案判準，以供後續查核。",
+    "explanation": "題目給定的判準是兩條指定方向直徑的平均，不以任一單側取代。將一百八十六和二百零二相加得到三百八十八，再除以二得一百九十四毫米，落在指定的範圍。實際報告仍應保留原始兩筆及適用的專案判準，以供後續查核。",
+    "optionExplanations": [
+      "合規理由錯，不能任意取較大值",
+      "正確：兩筆按題設平均後比較正確",
+      "合計尚未除以二，不能與平均限值比較",
+      "最小值不是本題規定的報告值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM D6103/D6103M-17｜控制性低強度材料的流動稠度",
+        "url": "https://store.astm.org/d6103_d6103m-17.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1209",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1209,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "溝槽流動回填方量扣除管體",
+    "question": "一段等截面管溝長 10 m，擬回填的截面寬 0.80 m、平均高 0.60 m，已含其中的管外占用。管的外包面積依圖取 0.08 m²。忽略損失和滲入，回填量為何？",
+    "options": [
+      "4.72 m³",
+      "4.80 m³",
+      "5.60 m³",
+      "4.00 m³"
+    ],
+    "answer": 3,
+    "solution": "先算滿截面的幾何體積為零點八乘零點六乘十，等於四點八立方公尺。管體占用面積零點零八平方公尺也沿整條十公尺存在，故應扣去零點八立方公尺，可填空間剩四立方公尺。不能只扣管的截面積數字或反向增加供應量。",
+    "explanation": "先算滿截面的幾何體積為零點八乘零點六乘十，等於四點八立方公尺。管體占用面積零點零八平方公尺也沿整條十公尺存在，故應扣去零點八立方公尺，可填空間剩四立方公尺。不能只扣管的截面積數字或反向增加供應量。",
+    "optionExplanations": [
+      "把截面面積直接當體積扣除",
+      "未扣除已由管體占據的空間",
+      "將管占空加進而非扣減",
+      "正確：將溝和管占用都轉成相同體積後相減"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Flowable Fill 技術指引：流動回填料性能與施工",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/97148/076.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1210",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1210,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "流填料取樣與容器失漿",
+    "question": "品質計畫要用受測批流填料建立濕密度。現場取樣後，容器底部有細裂縫並持續流出水與細漿，操作者想秤量後直接與同規格先前結果比較。何者合理？",
+    "options": [
+      "取樣後先讓所有砂石沉到底再秤，就能證明整批均一",
+      "不用漏失中的容器取得判定值；按核准程序重新取代表樣並記錄偏差",
+      "將排出的細漿看作原本自由水，直接從資料刪去",
+      "只要知道空容器重量就一定可以修正漏失"
+    ],
+    "answer": 1,
+    "solution": "濕密度量測取決於所秤樣品是否保留原材料的代表性並完整充填指定體積。容器漏出細漿水分時，組成、質量和體積都可能改變，僅扣皮重不能還原失去的材料。應保留偏差紀錄，依核准程序用適用容器重新取樣，不以有疑義結果判定整批。",
+    "explanation": "濕密度量測取決於所秤樣品是否保留原材料的代表性並完整充填指定體積。容器漏出細漿水分時，組成、質量和體積都可能改變，僅扣皮重不能還原失去的材料。應保留偏差紀錄，依核准程序用適用容器重新取樣，不以有疑義結果判定整批。",
+    "optionExplanations": [
+      "沉降改變分布，不能證明整批均一性",
+      "正確：修正的是樣品代表性和取樣設備，而不只是計算",
+      "流失物未必只含水，直接剔除會改變樣品",
+      "空重不能補回未知漏失的細料及水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Flowable Fill 技術指引：流動回填料性能與施工",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/97148/076.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1211",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1211,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "流填料早期承載檢查與覆鋪放行",
+    "question": "工地已取得流填料指定齡期抗壓預估合格的試配報告，實際回填後仍未完成專案要求的當下承載時機檢查。哪項適當？",
+    "options": [
+      "料面看起來平，就表示可立即承受後續施工載重",
+      "不需參考材料溫度、時間或任何現地查驗",
+      "依核准的承載時機查驗再放行，避免把後期抗壓試配值當成早期證據",
+      "配比預估可永久替代每次現地覆鋪前條件"
+    ],
+    "answer": 2,
+    "solution": "覆鋪前需要判斷當下填料是否已達計畫允許的承載狀態。後期抗壓能力可支持材料設計，不能直接說明實際現場此刻的埋設條件或硬化程度。本案有指定早期查驗時，應按其結果與規定程序決定是否讓後續工種進場。",
+    "explanation": "覆鋪前需要判斷當下填料是否已達計畫允許的承載狀態。後期抗壓能力可支持材料設計，不能直接說明實際現場此刻的埋設條件或硬化程度。本案有指定早期查驗時，應按其結果與規定程序決定是否讓後續工種進場。",
+    "optionExplanations": [
+      "表面平整不能證明能承下一道施工",
+      "現地條件會影響硬化，正是查驗重點",
+      "正確：分開使用早期承載與後期強度證據",
+      "後期配比資料沒有涵蓋每處當下狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM D6024/D6024M-24｜控制性低強度材料承載時機的落球試驗",
+        "url": "https://store.astm.org/d6024_d6024m-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1212",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1212,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "落球試驗的範圍判定",
+    "question": "計畫要求落球查驗在每一復舊區至少有符合紀錄。甲區已通過，乙區不同時段澆置，天氣及養護不同。承商想沿用甲區結果給乙區開放。何者合理？",
+    "options": [
+      "廠牌一樣，整批產品必在同時可承載",
+      "兩區只要面積相同，落球試驗會完全等效",
+      "乙區需有適用其實際位置和時間的證據，不能借用甲區紀錄",
+      "把甲乙的澆置時間平均後，就能代表乙的檢測值"
+    ],
+    "answer": 2,
+    "solution": "落球查驗是在一定位置及時間，支持填料對後續施作是否有適用承載的判斷。乙在不同時段與條件施工，甲的結果無法證明乙也達到相同狀態。應按查驗計畫分別保留各區的讀值、時點及准入判定，避免以同供應商或等面積外推。",
+    "explanation": "落球查驗是在一定位置及時間，支持填料對後續施作是否有適用承載的判斷。乙在不同時段與條件施工，甲的結果無法證明乙也達到相同狀態。應按查驗計畫分別保留各區的讀值、時點及准入判定，避免以同供應商或等面積外推。",
+    "optionExplanations": [
+      "產品相同仍可能因環境及時間有不同早期表現",
+      "面積不會消除不同時間和養護條件",
+      "正確：符合逐區查驗與現地實際條件",
+      "時間平均不能產生未量測區的檢查結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM D6024/D6024M-24｜控制性低強度材料承載時機的落球試驗",
+        "url": "https://store.astm.org/d6024_d6024m-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1213",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1213,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "空管浮起的理想化核對",
+    "question": "一根尚未投入使用且封閉的空心配管，在教學模型中被濕態回填料完全包覆。回填料單位重 18 kN/m³，管每米排開 0.16 m³，管自身每米重 1.1 kN，題設不計其他約束。淨作用力每米為何？",
+    "options": [
+      "向下 1.78 kN/m",
+      "向下 3.98 kN/m",
+      "向上 2.88 kN/m",
+      "向上 1.78 kN/m"
+    ],
+    "answer": 3,
+    "solution": "濕態回填料的理想浮力以排開體積乘單位重計，每米為二點八八千牛頓向上。扣掉管體每米一點一千牛頓向下後，剩一點七八千牛頓每米向上。這是辨認施工狀態的浮起需求，不是固定方案；現場支承與限制須由核准設計確認。",
+    "explanation": "濕態回填料的理想浮力以排開體積乘單位重計，每米為二點八八千牛頓向上。扣掉管體每米一點一千牛頓向下後，剩一點七八千牛頓每米向上。這是辨認施工狀態的浮起需求，不是固定方案；現場支承與限制須由核准設計確認。",
+    "optionExplanations": [
+      "大小接近但方向顛倒",
+      "將向上與向下兩個作用誤當同向加總",
+      "這是尚未扣除管自重的浮力",
+      "正確：以有號方向扣除管重後正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Flowable Fill 技術指引：流動回填料性能與施工",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/97148/076.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1214",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1214,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "流填料鄰區漏流與收料差異",
+    "question": "本案澆置流填料的用量持續高於剖面理論需求，現地可見端部隔離介面有低處缺口。土建希望先再叫料補到標高，未查明缺口通去哪。何者合理？",
+    "options": [
+      "把理論體積改大後，現場用量差便已解決",
+      "加料越多就一定越接近原完整構造",
+      "只要送貨單足數，即不需查材料是否進入相鄰空腔",
+      "先查異常去向、隔離邊界及量測，確認核准處置後再續作"
+    ],
+    "answer": 3,
+    "solution": "實際灌填量偏高有時源於幾何尺寸不同，也可能因材料流出作業界線或填入非預期空腔。題中已有端部缺口，不能先假設只是正常損耗。應暫時釐清實況、核准隔離與數量差，再採正式處置，避免材料擴及不在本次設計範圍。",
+    "explanation": "實際灌填量偏高有時源於幾何尺寸不同，也可能因材料流出作業界線或填入非預期空腔。題中已有端部缺口，不能先假設只是正常損耗。應暫時釐清實況、核准隔離與數量差，再採正式處置，避免材料擴及不在本次設計範圍。",
+    "optionExplanations": [
+      "改計算表不會消除實際漏流界面",
+      "無限制追加可能放大異常去向",
+      "送貨量只能代表入料，不能證明填到指定位置",
+      "正確：先排除非預期漏流或占用空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Flowable Fill 技術指引：流動回填料性能與施工",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/97148/076.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1215",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1215,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "流填料泌水後高程查驗",
+    "question": "流填料剛到指定臨時高程 +0.830 m。初期泌水與穩定後，其實際填料頂面為 +0.818 m。僅問材料實體頂高程相對原初讀值差多少，下步應依復舊要求另判。",
+    "options": [
+      "低 18 mm",
+      "高 12 mm",
+      "低 12 mm",
+      "高 0.818 m"
+    ],
+    "answer": 2,
+    "solution": "應比對兩個同基準、不同時間的填料實體高程，而不是把上方可能的水面當成固體頂面。零點八三零減去零點八一八，差零點零一二公尺，即下降十二毫米。後續要把穩定後地面位置和核准構造厚度重新核對，不應依原初讀值放行。",
+    "explanation": "應比對兩個同基準、不同時間的填料實體高程，而不是把上方可能的水面當成固體頂面。零點八三零減去零點八一八，差零點零一二公尺，即下降十二毫米。後續要把穩定後地面位置和核准構造厚度重新核對，不應依原初讀值放行。",
+    "optionExplanations": [
+      "十八不是兩實測高程之差",
+      "穩定後的量值較低",
+      "正確：淨變化方向及公尺毫米換算正確",
+      "這是後測高程本身，不是相對差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Flowable Fill 技術指引：流動回填料性能與施工",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/97148/076.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1216",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1216,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "復舊切補邊界與支承不足",
+    "question": "既有混凝土鋪面開溝後，其外側保留板外觀尚完整，但敲查與檢視見邊緣下方土體已局部掏空。承商以表面未裂為由主張新舊板交界可照原線閉合。何者合理？",
+    "options": [
+      "敲估只要可聽到聲音，代表支承已合格",
+      "表面無裂即可證明下方支承連續",
+      "按核准方案查明掏空範圍與邊界支承，完成修正後再做鋪面銜接",
+      "只填平上表接縫，底部空隙可永不處理"
+    ],
+    "answer": 2,
+    "solution": "管溝開挖可能使保留鋪面的邊緣失去下方材料，初期表面未裂仍可能在荷重下變形或破壞。局部復舊應查明切補界線是否落在有可靠支承的範圍，並按核准方法修復下方構造。僅把接縫做平不能取代查驗支承。",
+    "explanation": "管溝開挖可能使保留鋪面的邊緣失去下方材料，初期表面未裂仍可能在荷重下變形或破壞。局部復舊應查明切補界線是否落在有可靠支承的範圍，並按核准方法修復下方構造。僅把接縫做平不能取代查驗支承。",
+    "optionExplanations": [
+      "敲查可提供線索，不能直接證明任何空隙都合格",
+      "表面完整無法顯示隱蔽承托狀況",
+      "正確：沿可靠支承範圍完成新舊構造交接",
+      "只處理表面不會恢復底部力量路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Concrete Pavement Preservation Guide：管線開挖後的鋪面復舊",
+        "url": "https://www.fhwa.dot.gov/pavement/concrete/pubs/hif14004.pdf#page=149"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1217",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1217,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "道路復舊鋪面分層高程",
+    "question": "管溝復舊設計完成標高 +2.460 m。從回填頂面至道路完成面尚有粒料層 120 mm 與瀝青構造 65 mm，忽略其他層。回填料頂面應先做到何高程？",
+    "options": [
+      "+2.340 m",
+      "+2.275 m",
+      "+2.645 m",
+      "+2.395 m"
+    ],
+    "answer": 1,
+    "solution": "回填頂面是兩個上部構造層的共同起點，兩層都要保留指定厚度。粒料一百二十毫米和瀝青六十五毫米合計一百八十五毫米，由完成標高二點四六零公尺減零點一八五，即二點二七五公尺。若未同時扣兩層，後續鋪築將無法在原標高容納核准構造。",
+    "explanation": "回填頂面是兩個上部構造層的共同起點，兩層都要保留指定厚度。粒料一百二十毫米和瀝青六十五毫米合計一百八十五毫米，由完成標高二點四六零公尺減零點一八五，即二點二七五公尺。若未同時扣兩層，後續鋪築將無法在原標高容納核准構造。",
+    "optionExplanations": [
+      "只扣粒料層",
+      "正確：兩種上方厚度均扣除，換算正確",
+      "將上方層厚誤加至完成標高",
+      "只扣最上面的瀝青層"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Utility Excavation Control Checklist：管溝及鋪面復舊查核",
+        "url": "https://www.fhwa.dot.gov/utilities/utilitycuts/manappd.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1218",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1218,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "管溝復舊分段交付與工況證據",
+    "question": "道路一段已完成永久鋪面復舊，另一段僅有按計畫核准的臨時便道面層。現場希望同一張表都登記為完成復舊，避免被算逾期。何者合理？",
+    "options": [
+      "報表只需要總長度，不需要註明臨時與永久狀態",
+      "車輛都能通過即可全部登記永久完成",
+      "臨時鋪面較新，視為自動滿足永久要求",
+      "依兩段各自的實際狀態及查驗資料登記，永久工序仍列未完成"
+    ],
+    "answer": 3,
+    "solution": "臨時通車和永久復舊是不同的施工與驗收階段，適用的層厚、接縫、表面及可用時間也可能不同。能依臨時方案通行只證明該階段的功能，不能把未做的永久工序登記為完成。應按分區記錄既有證據、缺項及下一個放行點。",
+    "explanation": "臨時通車和永久復舊是不同的施工與驗收階段，適用的層厚、接縫、表面及可用時間也可能不同。能依臨時方案通行只證明該階段的功能，不能把未做的永久工序登記為完成。應按分區記錄既有證據、缺項及下一個放行點。",
+    "optionExplanations": [
+      "只列總數會掩蓋應追蹤的工序",
+      "可通車不代表永久鋪面已符合",
+      "表面新舊不能證明構造完成度",
+      "正確：區分真實兩種施工狀態和查驗證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Utility Excavation Control Checklist：管溝及鋪面復舊查核",
+        "url": "https://www.fhwa.dot.gov/utilities/utilitycuts/manappd.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1219",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1219,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "窄管溝的回填方法選擇",
+    "question": "一段狹窄管溝旁有既有不可任意碰動的構件。原配合設計的粒料夯實設備無法在局部有效作業。有人提議把普通土方加水沖入，稱自然具有核准流填料的所有特性。何者合理？",
+    "options": [
+      "普通土方不會因加水就成為核准的流填料；應依現場限制與適用證據正式檢討替代回填",
+      "可直接以濕土沖填代替，水多就是同材料",
+      "只要回填面看平，即不用查硬化、支承或鄰界影響",
+      "任何自流動材料都能達到相同支承及再開挖性能"
+    ],
+    "answer": 0,
+    "solution": "核准的流動回填料有可追溯的配比及對流動、早期硬化、最終強度等性能的條件。一般濕土流動或表面平整，不代表它能在狹窄部位取得同樣的支承及品質。應依核准設計查管側、鄰構件和施工設備限制，提出有證據的材料與方法替代。",
+    "explanation": "核准的流動回填料有可追溯的配比及對流動、早期硬化、最終強度等性能的條件。一般濕土流動或表面平整，不代表它能在狹窄部位取得同樣的支承及品質。應依核准設計查管側、鄰構件和施工設備限制，提出有證據的材料與方法替代。",
+    "optionExplanations": [
+      "正確：以實際限制與指定功能查核替代方案",
+      "加水不會建立配比和性能證據",
+      "外觀不能顯示埋設支承及未硬化階段影響",
+      "自流只是材料的其中一項特性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Flowable Fill 技術指引：流動回填料性能與施工",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/97148/076.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1094",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1094,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能與集熱性能",
+    "question": "題定一款集熱板用淨開口面積作效率基準，每片外框投影 2.20 m²、淨開口 1.95 m²。4 片在均勻照射下，板面日總輻照量 4.0 kWh/m²，測得集熱側日得熱 15.6 kWh。報告應列哪個效率？",
+    "options": [
+      "50.0%",
+      "44.3%",
+      "56.4%",
+      "78.0%"
+    ],
+    "answer": 0,
+    "solution": "在同一輻照資料下，日輸入應取題定淨開口面積乘片數及板面輻照，為 1.95×4×4.0＝31.2 kWh。量得集熱 15.6 kWh，故效率 50.0%。日效率只對該日工況有效。",
+    "explanation": "在同一輻照資料下，日輸入應取題定淨開口面積乘片數及板面輻照，為 1.95×4×4.0＝31.2 kWh。量得集熱 15.6 kWh，故效率 50.0%。日效率只對該日工況有效。",
+    "optionExplanations": [
+      "正確：使用一致的淨開口基準得到 50.0%",
+      "以外框面積作分母會落到此值，但題定不採",
+      "面積或入射能量換算不符題設",
+      "混淆輸出熱量與面積百分比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室｜Low-Cost Solar Water Heating",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/solar_waterhtg_roadmap.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1095",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1095,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能與集熱性能",
+    "question": "題設兩集熱器的平板比較式為 η＝η₀－a·x，且 x 以 m²·K/W 表示。甲 η₀＝0.82、a＝5.0；乙 η₀＝0.70、a＝2.0。在同一照度與同一面積基準下，何種 x 範圍乙輸出比較大？",
+    "options": [
+      "所有 x 皆甲較大",
+      "x＞0.04",
+      "x＜0.04",
+      "x＞0.12"
+    ],
+    "answer": 1,
+    "solution": "同面積、照度時以效率排序即可。兩模型相減 η乙－η甲＝−0.12＋3x，差值大於零須 x＞0.04。此判斷僅在題定線性模型有效，以及兩器都處於可比較運轉的範圍內。",
+    "explanation": "同面積、照度時以效率排序即可。兩模型相減 η乙－η甲＝−0.12＋3x，差值大於零須 x＞0.04。此判斷僅在題定線性模型有效，以及兩器都處於可比較運轉的範圍內。",
+    "optionExplanations": [
+      "忽略兩器斜率不同造成排名反轉",
+      "正確：熱損斜率較小的乙超過交會點後占優勢",
+      "此區域甲的較高截距仍占優勢",
+      "未用斜率差把截距差換成交會點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室｜Low-Cost Solar Water Heating",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/solar_waterhtg_roadmap.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1096",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1096,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能與集熱性能",
+    "question": "相同有效面積的兩種集熱器，使用同一液體且入口溫度相同。同一時段，甲流量 0.18 kg/s、出口溫升 7 K；乙流量 0.30 kg/s、出口溫升 5 K。兩器各自的瞬時流體得熱如何比較？",
+    "options": [
+      "乙約高 19%，須連同流量一起看",
+      "甲較高，因溫升較大",
+      "乙較低，因小溫升代表能量少",
+      "兩者相同，因入口溫度相同"
+    ],
+    "answer": 0,
+    "solution": "用流體顯熱率的乘因子 ṁcΔT。流體相同可約去比熱，甲因子 1.26、乙因子 1.50。乙相對甲多 1.50／1.26－1，約 19%；在不同流率時，最高出口溫度不等同得熱率最大。",
+    "explanation": "用流體顯熱率的乘因子 ṁcΔT。流體相同可約去比熱，甲因子 1.26、乙因子 1.50。乙相對甲多 1.50／1.26－1，約 19%；在不同流率時，最高出口溫度不等同得熱率最大。",
+    "optionExplanations": [
+      "正確：質量流量與溫升皆納入才能比較",
+      "忽視甲流量低於乙",
+      "單看溫升而把流量效果省略",
+      "同入口溫度無法抵消流量與溫升差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室｜Low-Cost Solar Water Heating",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/solar_waterhtg_roadmap.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1097",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1097,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能與集熱性能",
+    "question": "旅宿有一座只需低溫升的游泳池，設計人嘗試使用無玻璃罩集熱器，但業主將來可能改作大溫升生活熱水。初步評估的合理說法為何？",
+    "options": [
+      "無玻璃罩效率永遠低於所有加罩產品",
+      "兩用途所需的集熱器工作溫度區間相同",
+      "有透明罩便能無視環境冷風影響",
+      "要用各用途的運轉溫度與損失特性比較，不能沿用低溫池水排名"
+    ],
+    "answer": 3,
+    "solution": "無玻璃罩集熱器常用於低溫池水；當欲維持更大的集熱與外氣溫差時，散熱對可用輸出的影響會改變，不宜把低溫用途的瞬時評比直接用來選生活熱水機種。比較還應採相同效率面積基準。",
+    "explanation": "無玻璃罩集熱器常用於低溫池水；當欲維持更大的集熱與外氣溫差時，散熱對可用輸出的影響會改變，不宜把低溫用途的瞬時評比直接用來選生活熱水機種。比較還應採相同效率面積基準。",
+    "optionExplanations": [
+      "不能脫離工況與產品曲線提出絕對比較",
+      "高溫水通常在不同工作溫差下運行",
+      "加透明罩仍有對外熱交換",
+      "正確：同一產品的相對表現取決於所需水溫及周邊工況"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室｜Low-Cost Solar Water Heating",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/solar_waterhtg_roadmap.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1098",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1098,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能與集熱性能",
+    "question": "一面傾斜集熱器的同時段板面輻照為直射分量 520、漫射分量 160 W/m²。題定直射入射角修正係數 0.75、漫射 0.90，其他效率參數暫不計。光學修正後的等效輻照是多少？",
+    "options": [
+      "510 W/m²",
+      "680 W/m²",
+      "534 W/m²",
+      "612 W/m²"
+    ],
+    "answer": 2,
+    "solution": "不同來源的輻照因入射條件不同，應各自乘其題定修正。直射為 520×0.75＝390，漫射為 160×0.90＝144，合計 534 W/m²。此值是光學修正後的入射代表量，仍未扣集熱器其他損失。",
+    "explanation": "不同來源的輻照因入射條件不同，應各自乘其題定修正。直射為 520×0.75＝390，漫射為 160×0.90＝144，合計 534 W/m²。此值是光學修正後的入射代表量，仍未扣集熱器其他損失。",
+    "optionExplanations": [
+      "誤把較低修正因子也用在漫射量",
+      "只是原始兩分量之和",
+      "正確：先分別修正兩項後加總",
+      "誤把 0.90 套於全部輻照"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室｜Low-Cost Solar Water Heating",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/solar_waterhtg_roadmap.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1099",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1099,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能與集熱性能",
+    "question": "某監測報告拿平放屋面附近的輻照計數值，套進集熱器傾斜面面積求效率。兩者面向不同，且已知當時有明顯直射日光。哪項修正方向較合理？",
+    "options": [
+      "把集熱器熱量改以水平投影面積衡量，方向差便自動消失",
+      "將水平總輻照再除一個固定係數，所有時段皆適用",
+      "只要光度計數值為正，就能當同一輻照輸入",
+      "優先使用同傾角同朝向的輻照，或以可核對模型轉換板面量"
+    ],
+    "answer": 3,
+    "solution": "效率的分母應代表真正射入集熱器朝向與傾角的能量。直射、漫射及地面反射不會共同服從單一固定比例，故可用面向相符的觀測或依已知分量轉換，不宜直接拿水平量當板面量。",
+    "explanation": "效率的分母應代表真正射入集熱器朝向與傾角的能量。直射、漫射及地面反射不會共同服從單一固定比例，故可用面向相符的觀測或依已知分量轉換，不宜直接拿水平量當板面量。",
+    "optionExplanations": [
+      "面積投影不能普遍抵銷各方向成分差異",
+      "不同太陽位置與各輻射分量不遵守一個固定倍數",
+      "照度與輻照有不同物理量和權重",
+      "正確：量測或計算同一實際板面才符合計量邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP｜太陽能熱水設計估算工具",
+        "url": "https://www.energy.gov/cmei/femp/articles/solar-hot-water-system-calculator"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1100",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1100,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱水控制與配置",
+    "question": "一套主動式太陽熱水的泵在集熱器比槽底高 8 K 時啟動，降到 3 K 時停止。在 3＜差值＜8 K、且無其他保護訊號時，若當前差值同為 5 K，早先已啟動的甲與早先已停止的乙各為何狀態？",
+    "options": [
+      "甲停、乙停",
+      "甲啟動、乙啟動",
+      "甲繼續運轉、乙保持停止",
+      "甲停止、乙啟動"
+    ],
+    "answer": 2,
+    "solution": "這是具有啟動和停止不同門檻的控制。在中間帶，同樣的量測值可以對應不同狀態，必須回看前態；甲未降到 3 K 因此續運，乙未達 8 K 所以不啟動。遲滯可減少門檻附近的反覆切換。",
+    "explanation": "這是具有啟動和停止不同門檻的控制。在中間帶，同樣的量測值可以對應不同狀態，必須回看前態；甲未降到 3 K 因此續運，乙未達 8 K 所以不啟動。遲滯可減少門檻附近的反覆切換。",
+    "optionExplanations": [
+      "甲的停止門檻尚未觸發",
+      "乙尚未觸發啟動值",
+      "正確：中間區保留上一次狀態",
+      "兩台都不會在 5 K 反轉既有命令"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America｜太陽熱能與光電手冊，第 3 章",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/41085.pdf#page=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1101",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1101,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱水控制與配置",
+    "question": "溫差控制啟動門檻為 7 K。校正發現集熱器探頭比真值高 2 K，槽底探頭比真值低 1 K，暫不考慮其他誤差。實際真溫差到多少時控制器就可能提前啟動？",
+    "options": [
+      "10 K",
+      "7 K",
+      "4 K",
+      "6 K"
+    ],
+    "answer": 2,
+    "solution": "控制器用集熱器讀值減槽底讀值。前者高估 2 K、後者低估 1 K，令顯示溫差比真值大 3 K，因此實際只要達 7－3＝4 K 就可能觸發。應保留校正紀錄，而非把偏差當作有效集熱。",
+    "explanation": "控制器用集熱器讀值減槽底讀值。前者高估 2 K、後者低估 1 K，令顯示溫差比真值大 3 K，因此實際只要達 7－3＝4 K 就可能觸發。應保留校正紀錄，而非把偏差當作有效集熱。",
+    "optionExplanations": [
+      "把 3 K 加在真值上作門檻，方向顛倒",
+      "忽略了兩支探頭共同造成的差值偏移",
+      "正確：顯示提前跨過 7 K，真值為 4 K",
+      "只扣了局部誤差或錯誤合併符號"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America｜太陽熱能與光電手冊，第 3 章",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/41085.pdf#page=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1102",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1102,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱水控制與配置",
+    "question": "屋頂集熱器間歇受小片遮陰，分類報告要估算每列的得熱。兩列的共用回水總管只有一組流量與差溫，兩列各有冷、熱端溫度，但流量分配未知。哪種做法較可靠？",
+    "options": [
+      "有總管熱量仍不能唯一反推各列，須補每支路流量或等效獨立計量",
+      "只比較兩列出口溫度，即可求出各自的熱量數值",
+      "把每列端溫差直接乘總流量，兩列相加便是總輸出",
+      "因集熱面積相同，每列必精確各占一半"
+    ],
+    "answer": 0,
+    "solution": "支路熱率取各自的質量流率乘比熱與溫升。總管量測可給群組的熱率，但沒有足夠獨立資訊描述流量如何分配時，不宜只用出口溫度或板面大小作逐列計量，尤其在不均勻日照的情境。",
+    "explanation": "支路熱率取各自的質量流率乘比熱與溫升。總管量測可給群組的熱率，但沒有足夠獨立資訊描述流量如何分配時，不宜只用出口溫度或板面大小作逐列計量，尤其在不均勻日照的情境。",
+    "optionExplanations": [
+      "正確：分支流量不同時需要對應的獨立證據",
+      "出口絕對溫度不足以描述各列的流量或溫升",
+      "每列用同一總流量會重複分配同一份流體",
+      "同面積不能保證同支路流量與熱率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP｜設備運轉與維護，太陽能熱水",
+        "url": "https://www.energy.gov/cmei/femp/equipment-operations-and-maintenance-summaries"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1103",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1103,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱水控制與配置",
+    "question": "冷天停電時，甲方案用同一循環泵定期送暖水防凍；乙用核准的間接循環介質為集熱器側提供防凍。只評估「防凍是否依賴泵在停電時仍運轉」，哪項說法合題意？",
+    "options": [
+      "甲停電後仍必有足夠熱水循環，無須查核",
+      "甲的送暖策略直接依賴泵，乙仍須核對介質保護範圍及其他設備",
+      "乙必然不用維護也永遠不凍",
+      "因兩者皆屬主動式，防凍必同時失效"
+    ],
+    "answer": 1,
+    "solution": "以定期送暖水防凍的機制需要電力和泵動作，斷電使該控制方法無法照常發揮。間接規格則可由適當核准介質在靜止時抵抗凍結，但保護限值、介質狀況和其他水側部位仍應由專業人員確認。",
+    "explanation": "以定期送暖水防凍的機制需要電力和泵動作，斷電使該控制方法無法照常發揮。間接規格則可由適當核准介質在靜止時抵抗凍結，但保護限值、介質狀況和其他水側部位仍應由專業人員確認。",
+    "optionExplanations": [
+      "題設是靠泵推動，不能假定自行循環",
+      "正確：要以各方案實際防凍原理判斷",
+      "介質狀態會變化，不能保證永遠有效",
+      "主動集熱不等於所有防凍途徑都依賴泵"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America｜太陽熱能與光電手冊，第 3 章",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/41085.pdf#page=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1104",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1104,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱水控制與配置",
+    "question": "太陽預熱槽先把給水從 20°C 預熱到 36°C，水再經串聯的輔助槽到 55°C。某單位把放在輔助槽出口的 55°C 當成太陽預熱效果。若想分辨兩個熱源的作用，方案何者合理？",
+    "options": [
+      "只讀輔助槽出口，不需要其他測點",
+      "先說兩槽共升 35 K，所以每槽都直接記 35 K",
+      "以 55°C 減外氣溫即可記為太陽增溫",
+      "給水、預熱後及輔助後分別計量，再依相同流量和時段區分各段"
+    ],
+    "answer": 3,
+    "solution": "串聯熱源要用共同的實際水流量、各段入口和出口的同時溫度。題設太陽預熱段升 16 K，輔助段升 19 K；出口 55°C 是兩個步驟之後的結果，不可全歸太陽也不應兩次計入。",
+    "explanation": "串聯熱源要用共同的實際水流量、各段入口和出口的同時溫度。題設太陽預熱段升 16 K，輔助段升 19 K；出口 55°C 是兩個步驟之後的結果，不可全歸太陽也不應兩次計入。",
+    "optionExplanations": [
+      "單一出口讀值不能分離歸因",
+      "總升溫不應在兩個熱源中重複計量",
+      "外氣不是該段水流的入口狀態",
+      "正確：用中間交界作為前段出口和後段入口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室｜Low-Cost Solar Water Heating",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/solar_waterhtg_roadmap.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1105",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1105,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱水控制與配置",
+    "question": "晴日熱水負荷極低，集熱板表面溫度很高，但已確認無流量，換熱器的水側沒有得熱。此時何者為比較準確的報表描述？",
+    "options": [
+      "集熱熱量可直接以板溫乘名義流量計給使用端",
+      "已交付大量熱能，因為表面溫度高",
+      "集熱側出現無流動高溫工況，不應計為已輸送的熱量",
+      "不需放入報表，因太陽仍正常照射"
+    ],
+    "answer": 2,
+    "solution": "日照下沒有流體流動把熱移走，集熱器可能出現停滯高溫。高溫可反映熱在局部存在，卻不代表有熱跨越換熱器計量面；零實測流量時不能用名義流量估算當下交付量。",
+    "explanation": "日照下沒有流體流動把熱移走，集熱器可能出現停滯高溫。高溫可反映熱在局部存在，卻不代表有熱跨越換熱器計量面；零實測流量時不能用名義流量估算當下交付量。",
+    "optionExplanations": [
+      "實際流量為零，不能用規格值替換",
+      "溫度是狀態量，沒有確認能量輸送",
+      "正確：應區分停滯高溫和已送達水端的有效熱",
+      "高溫狀態本身值得保留供運維評估"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部典藏｜California Solar Permitting Guidebook，太陽能熱水術語與設計查核",
+        "url": "https://www.energy.gov/sites/default/files/2019/01/f58/Solar_Permitting_Guidebook_Winter_2017_Update.pdf#page=126"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1106",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1106,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱水儲能與量測",
+    "question": "兩個獨立儲槽上層各占 120 kg，下層各占 180 kg。甲上下層 58、27°C；乙上下層 46、35°C。若以 20°C 為基準、水比熱相同，兩槽儲存顯熱和「不另加熱、上層至少 50°C」能力的比較為何？",
+    "options": [
+      "甲顯熱多 12%，兩槽上層均達需求",
+      "兩槽總顯熱相同，故一定同時達溫度需求",
+      "乙顯熱比甲多，且只有乙達要求",
+      "顯熱相同，只有甲達上層溫度需求"
+    ],
+    "answer": 3,
+    "solution": "扣除同一基準，甲質量溫升和為 120×38＋180×7＝5,820 kg·K；乙為 120×26＋180×15＝5,820。熱量相同不代表可直接交付同溫度的水，槽頂只有甲的 58°C 達題設條件。",
+    "explanation": "扣除同一基準，甲質量溫升和為 120×38＋180×7＝5,820 kg·K；乙為 120×26＋180×15＝5,820。熱量相同不代表可直接交付同溫度的水，槽頂只有甲的 58°C 達題設條件。",
+    "optionExplanations": [
+      "計算顯熱相同，且乙只有 46°C",
+      "總能量不唯一決定上層出水溫度",
+      "乙未達 50°C，熱量也未較多",
+      "正確：總能量相等但分層溫度不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室｜Low-Cost Solar Water Heating",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/solar_waterhtg_roadmap.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1107",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1107,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱水儲能與量測",
+    "question": "低負荷時段，分層儲槽頂部為 64°C、底 30°C 時，若控制改成用頂部溫度代替底部溫度，集熱器探頭 43°C、啟動門檻 7 K，兩種控制可能差在哪裡？",
+    "options": [
+      "若以底部比可啟動，以頂部比則不能啟動",
+      "兩邊都不能啟動，因集熱溫度低於 64°C",
+      "頂部探頭才會啟動，底部一定停",
+      "兩邊都達門檻，因集熱溫度大於 7°C"
+    ],
+    "answer": 0,
+    "solution": "啟動要看探頭量得的差溫，而非只看集熱器的絕對溫度。43－30＝13 K 已超過 7 K，43－64＝−21 K 則不足。這個比較解釋改變觀測位置會影響集熱控制，並非用來自行改造原有核准控制。",
+    "explanation": "啟動要看探頭量得的差溫，而非只看集熱器的絕對溫度。43－30＝13 K 已超過 7 K，43－64＝−21 K 則不足。這個比較解釋改變觀測位置會影響集熱控制，並非用來自行改造原有核准控制。",
+    "optionExplanations": [
+      "正確：底部呈現有受熱餘裕而頂部比較不會啟動",
+      "把頂部值誤套到底部測點",
+      "比較差值後啟動方向正好相反",
+      "7 K 是差溫，不是集熱板絕對溫度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America｜太陽熱能與光電手冊，第 3 章",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/41085.pdf#page=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1108",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1108,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱水儲能與量測",
+    "question": "某一時段太陽集熱端輸出 32 kWh 熱，管輸損失 4 kWh；儲槽可把入槽熱中恰有 75% 送到使用端。當時使用端共需 28 kWh。忽略跨時段存量，只問「端點太陽供熱分率」。",
+    "options": [
+      "66.7%",
+      "75.0%",
+      "100%",
+      "87.5%"
+    ],
+    "answer": 1,
+    "solution": "先依量測邊界，集熱側 32 扣管損 4 後入槽 28 kWh，達到端點的太陽熱為 28×0.75＝21 kWh；再除以同時段使用端所需 28 得 75%。分子必須扣掉抵達端點之前的損失。",
+    "explanation": "先依量測邊界，集熱側 32 扣管損 4 後入槽 28 kWh，達到端點的太陽熱為 28×0.75＝21 kWh；再除以同時段使用端所需 28 得 75%。分子必須扣掉抵達端點之前的損失。",
+    "optionExplanations": [
+      "這不是端點 21／28 的比值",
+      "正確：端點 21 kWh 除以需求 28 kWh",
+      "把入槽熱 28 kWh 誤當全數到端點",
+      "是 28／32 的管輸保留比例，不是太陽分率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP｜太陽能熱水設計估算工具",
+        "url": "https://www.energy.gov/cmei/femp/articles/solar-hot-water-system-calculator"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1109",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1109,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱水儲能與量測",
+    "question": "旅宿想知道太陽熱水系統是否降低電費。正常年熱水端點需求固定，太陽熱交付後使電輔助加熱少提供 360 kWh 熱；電輔助在同一測量期平均每耗 1 kWh 電能可提供 2.40 kWh 熱。太陽循環用泵另增加 36 kWh 電。淨節電多少？",
+    "options": [
+      "114 kWh",
+      "150 kWh",
+      "396 kWh",
+      "324 kWh"
+    ],
+    "answer": 0,
+    "solution": "應先把被替代的熱輸出換成輔助設備省下的購電。360／2.40＝150 kWh 電，再扣太陽泵額外使用的 36 kWh，淨節電 114 kWh。直接拿熱量減電量會混淆設備效率和計量邊界。",
+    "explanation": "應先把被替代的熱輸出換成輔助設備省下的購電。360／2.40＝150 kWh 電，再扣太陽泵額外使用的 36 kWh，淨節電 114 kWh。直接拿熱量減電量會混淆設備效率和計量邊界。",
+    "optionExplanations": [
+      "正確：先由熱量換算輔助電，再扣泵增加量",
+      "輔助設備購電下降 150，未扣太陽泵",
+      "熱額與泵電相加方向和量綱都不合題意",
+      "以 360 熱量誤當省下同等電量再扣泵耗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP｜設備運轉與維護，太陽能熱水",
+        "url": "https://www.energy.gov/cmei/femp/equipment-operations-and-maintenance-summaries"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1110",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1110,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱水儲能與量測",
+    "question": "同一太陽熱水計量表每個有效間隔積算集熱送入水側的增量。當月有兩天儀表斷線，物業可查到太陽側泵真的運轉過，但補不出這兩天流量和溫差。應如何填月報？",
+    "options": [
+      "以設備名牌的最大得熱代填並標正常",
+      "缺測天直接填全天零熱且標為實測",
+      "已計得量和缺測期間分列，估計若有須明示方法",
+      "用泵額定流量乘熱水設定值即可恢復實測"
+    ],
+    "answer": 2,
+    "solution": "泵運轉紀錄只能證明有運轉訊號，不能重建熱量積分所需的實際流量、溫差與時序。公布月報時應標註缺測範圍及可確認的累積量；若另做估算，需與實測分開且保留假設。",
+    "explanation": "泵運轉紀錄只能證明有運轉訊號，不能重建熱量積分所需的實際流量、溫差與時序。公布月報時應標註缺測範圍及可確認的累積量；若另做估算，需與實測分開且保留假設。",
+    "optionExplanations": [
+      "設備峰值不能等同兩天交付能量",
+      "斷線不等於系統必定零熱",
+      "正確：揭示覆蓋率與來源，避免誤認為完整實測",
+      "額定流量與絕對設定溫度無法重建實際熱量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP｜設備運轉與維護，太陽能熱水",
+        "url": "https://www.energy.gov/cmei/femp/equipment-operations-and-maintenance-summaries"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1111",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1111,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱水儲能與量測",
+    "question": "同一換熱器作短時穩態檢核：集熱側比熱流率 2.1 kW/K，從 48°C 降到 42°C；生活水側比熱流率 1.6 kW/K，從 30°C 升到 38°C。題設各測值存在可能誤差，物理上無外部熱加入。診斷報告較合宜的是？",
+    "options": [
+      "把 0.2 kW 的差判為已證實向環境散熱",
+      "兩側溫差一樣，故不必核算熱率",
+      "將兩側相加報為實際輸出 25.4 kW",
+      "名目水側 12.8 kW 高於集熱側 12.6 kW，先查量測不確定性再解讀"
+    ],
+    "answer": 3,
+    "solution": "把比熱流率乘各自溫差，熱側失熱 2.1×6＝12.6 kW，冷側得熱 1.6×8＝12.8 kW。題定無外部熱加入時，冷側較高不能直接判定為真實增益，首先應核對探頭、流量與同步取樣的不確定性。",
+    "explanation": "把比熱流率乘各自溫差，熱側失熱 2.1×6＝12.6 kW，冷側得熱 1.6×8＝12.8 kW。題定無外部熱加入時，冷側較高不能直接判定為真實增益，首先應核對探頭、流量與同步取樣的不確定性。",
+    "optionExplanations": [
+      "散熱應使冷側所得小於熱側所失，差值方向不符",
+      "兩側溫差分別為 6 及 8 K",
+      "同一筆跨設備傳熱不能把兩側當不同供熱相加",
+      "正確：量測反號殘差靠複核處理，不硬解讀成物理來源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP｜設備運轉與維護，太陽能熱水",
+        "url": "https://www.energy.gov/cmei/femp/equipment-operations-and-maintenance-summaries"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1112",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1112,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱水儲能與量測",
+    "question": "多戶熱水分配環路在三個時間段的實測平均管熱損率各為：使用繁忙 4 h 的 1.5 kW、平時 8 h 的 0.8 kW、其餘 12 h 的 0.2 kW。想把每日管損放入太陽熱水供熱負荷，使用何值？",
+    "options": [
+      "20.0 kWh/日",
+      "60.0 kWh/日",
+      "14.8 kWh/日",
+      "2.5 kWh/日"
+    ],
+    "answer": 2,
+    "solution": "管熱損率乘以各自維持時間才能得到能量。按題設為 1.5×4＋0.8×8＋0.2×12＝6＋6.4＋2.4＝14.8 kWh/日，可放入分配系統的同一日熱負荷帳，不直接當使用端需求。",
+    "explanation": "管熱損率乘以各自維持時間才能得到能量。按題設為 1.5×4＋0.8×8＋0.2×12＝6＋6.4＋2.4＝14.8 kWh/日，可放入分配系統的同一日熱負荷帳，不直接當使用端需求。",
+    "optionExplanations": [
+      "非各時段按題目長度積算所得",
+      "把三段熱損率合成 2.5 kW 並誤套整天",
+      "正確：每段乘其時間，最後加總",
+      "只是三個熱損率的數字加總，未用時段轉能量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America｜集合住宅熱水循環熱損與太陽熱能",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/solar-hot-water-piping-heat-multifamily.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1113",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1113,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能與集熱性能",
+    "question": "同一集熱器重複兩次定常試驗：甲得熱率 2.20 kW，板面入射 4.00 kW；乙得熱率 2.35 kW，板面入射 5.00 kW。只問「哪次集熱效率高、哪次輸出熱率高」，何者正確？",
+    "options": [
+      "乙效率較高、甲熱率較高",
+      "甲兩者都高",
+      "乙兩者都高",
+      "甲效率較高、乙熱率較高"
+    ],
+    "answer": 3,
+    "solution": "甲的轉換效率是 2.20／4.00＝55%；乙是 2.35／5.00＝47%。因乙有較多入射能，雖轉換效率較低，絕對輸出熱率仍較高。此例顯示不能用輸出 kW 指標代替吸收與損失綜合效率。",
+    "explanation": "甲的轉換效率是 2.20／4.00＝55%；乙是 2.35／5.00＝47%。因乙有較多入射能，雖轉換效率較低，絕對輸出熱率仍較高。此例顯示不能用輸出 kW 指標代替吸收與損失綜合效率。",
+    "optionExplanations": [
+      "效率及熱率兩個排序都倒過來",
+      "甲效率較高但熱率較低",
+      "乙的熱率較高但效率較低",
+      "正確：高效率不等於在不同輸入下熱率也最高"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室｜Low-Cost Solar Water Heating",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/solar_waterhtg_roadmap.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1114",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1114,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱水控制與配置",
+    "question": "建築新案要設計太陽熱水，候選甲與乙在同一年度的集熱端產熱預估相同。甲產熱較集中在旅宿休館日，乙較接近開放日需求，儲槽只允許跨日保留有限熱量。評估可替代輔助能源時，何者較可靠？",
+    "options": [
+      "只要儲槽存在，不需查能否保存到下次用水",
+      "分析供需時序、儲存容量及剩熱，不能只看年度集熱量相同",
+      "只比較休館日中午最高板溫，便可決定",
+      "全年集熱量相等，兩案替代輔助能源也相等"
+    ],
+    "answer": 1,
+    "solution": "年度集熱量是總和，不能說明哪一時段流入儲槽、是否能保留或何時有人需要熱水。應把同一時步的集熱、用水負荷、儲槽限制及備援模型串起，才能估計實際被利用並抵掉輔助熱源的份額。",
+    "explanation": "年度集熱量是總和，不能說明哪一時段流入儲槽、是否能保留或何時有人需要熱水。應把同一時步的集熱、用水負荷、儲槽限制及備援模型串起，才能估計實際被利用並抵掉輔助熱源的份額。",
+    "optionExplanations": [
+      "儲槽有容量與損失限制，不可視為無限儲存",
+      "正確：供需時間相合度及容量會影響可用熱量",
+      "局部峰值板溫欠缺服務時段與可用熱量資訊",
+      "總集熱不等於同樣的有效端點交付"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP｜太陽能熱水設計估算工具",
+        "url": "https://www.energy.gov/cmei/femp/articles/solar-hot-water-system-calculator"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1115",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1115,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱水控制與配置",
+    "question": "一套間接太陽熱水系統的熱媒回路與生活水管應彼此分離。調校時集熱端與生活端的正常工作壓力本來不同，值班人員建議讓兩端直接連管使壓力一致。哪項審查原則合適？",
+    "options": [
+      "熱量可透過換熱面跨過，但不得因壓力值不同就改成直接連通",
+      "只要集熱器屋頂高度較高，就允許直接連通",
+      "換熱器的作用本來就是讓兩股流體混和均壓",
+      "壓力相等後即可省略任何分隔界面"
+    ],
+    "answer": 0,
+    "solution": "間接式系統以換熱器隔開兩側流體，允許熱交換而不混合。不同壓力可來自兩回路的設備和服務條件，不能以此當作取消隔離的依據；各側壓力與防護應按契約、設備和適用規定分開檢核。",
+    "explanation": "間接式系統以換熱器隔開兩側流體，允許熱交換而不混合。不同壓力可來自兩回路的設備和服務條件，不能以此當作取消隔離的依據；各側壓力與防護應按契約、設備和適用規定分開檢核。",
+    "optionExplanations": [
+      "正確：保持流體分隔，熱交換不要求直接連管",
+      "屋頂高度不免除熱媒與生活水隔離",
+      "把間接隔離式換熱誤當混合式",
+      "壓力相等不是取消隔離的依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America｜太陽熱能與光電手冊，第 3 章",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/41085.pdf#page=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1112",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1112,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "既有公立殯儀館在不增加土地面積的前提下，加設一層樓，完成後原建築物高度增加。以《殯葬管理條例》第 2 條的用語，此項工程屬何者？",
+    "options": [
+      "擴充",
+      "改建",
+      "增建",
+      "既有設施維護"
+    ],
+    "answer": 2,
+    "solution": "先分別辨識土地範圍與建築物本身。條例的擴充是土地面積增加，本案土地未增加；原建築物高度增加，符合增建。改建則是在原基地拆改既有建物一部分而不增加高度或面積，並非本情境。",
+    "explanation": "先分別辨識土地範圍與建築物本身。條例的擴充是土地面積增加，本案土地未增加；原建築物高度增加，符合增建。改建則是在原基地拆改既有建物一部分而不增加高度或面積，並非本情境。",
+    "optionExplanations": [
+      "擴充所指的是設施土地面積增加。",
+      "本案增加高度，不能視為不擴高的改建。",
+      "正確：建築物高度增加已符合增建定義。",
+      "加樓層與提高高度不只是維護。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 2 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1113",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1113,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "某縣規劃公立殯葬設施，縣主管機關評估全縣需求後考慮自行設置公墓。有同仁說「公墓只能由鄉鎮市主管機關設置」。只依《殯葬管理條例》第 4 條，哪項正確？",
+    "options": [
+      "縣主管機關一律不能設置公墓",
+      "縣主管機關只能規劃專區，無任何單項設置權限",
+      "縣主管機關也得視需要設置公墓",
+      "縣主管機關可設公墓，但須先由私人設立後接收"
+    ],
+    "answer": 2,
+    "solution": "第 4 條第一項分列不同層級主管機關通常得設的設施，但不能只讀到第一項。第二項將縣視需要設置公墓及骨灰（骸）存放設施另行明定，所以不是只有鄉、鎮、市主管機關才可設置。",
+    "explanation": "第 4 條第一項分列不同層級主管機關通常得設的設施，但不能只讀到第一項。第二項將縣視需要設置公墓及骨灰（骸）存放設施另行明定，所以不是只有鄉、鎮、市主管機關才可設置。",
+    "optionExplanations": [
+      "忽略第二項的視需要設置權限。",
+      "第三項的專區規劃權不排除前兩項的設置權。",
+      "正確：第二項有明文，仍須依法履行個案程序。",
+      "本條未把先由私人設立列為要件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 4 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1114",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1114,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "法人申請在山坡地新設私立公墓，基地共有 47,000 m²。承辦說應先核對《殯葬管理條例》第 5 條的面積底線。只問該條所定山坡地最低面積，缺多少？",
+    "options": [
+      "不缺，已超過 4.5 公頃",
+      "缺 30,000 m²",
+      "缺 3,000 m²",
+      "缺 300 m²"
+    ],
+    "answer": 2,
+    "solution": "第 5 條規定山坡地新設私立公墓不得小於 5 公頃。先統一單位，5 公頃是 50,000 m²，再扣掉題目已有的 47,000 m²，得到短少 3,000 m²。這只是法定底線比較，不代表補足即應核准。",
+    "explanation": "第 5 條規定山坡地新設私立公墓不得小於 5 公頃。先統一單位，5 公頃是 50,000 m²，再扣掉題目已有的 47,000 m²，得到短少 3,000 m²。這只是法定底線比較，不代表補足即應核准。",
+    "optionExplanations": [
+      "4.5 公頃不是此情況的法定底線。",
+      "差額不是 3 公頃，而是 0.3 公頃。",
+      "正確：50,000－47,000＝3,000 m²。",
+      "少算一個十倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 5 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1115",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1115,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "某私立禮廳及靈堂申請基地同時跨甲市及乙縣，設施土地位於甲市 4,800 m²、乙縣 5,200 m²，但主要建物入口在甲市。依《殯葬管理條例》第 6 條，應向何處申請，由誰參與審查？",
+    "options": [
+      "向中央申請，由中央抽籤決定何處主辦",
+      "向甲市、乙縣分別申請兩套獨立核准",
+      "向乙縣主管機關申請，乙縣應通知甲市主管機關會同審查",
+      "依正門位置向甲市申請，免通知乙縣"
+    ],
+    "answer": 2,
+    "solution": "跨縣市申請的基準是殯葬設施的土地面積，不以正門地址或主建物位置決定。乙縣的 5,200 m² 大於甲市的 4,800 m²，故向乙縣申請，再由乙縣通知其他相關地方主管機關會同審查。",
+    "explanation": "跨縣市申請的基準是殯葬設施的土地面積，不以正門地址或主建物位置決定。乙縣的 5,200 m² 大於甲市的 4,800 m²，故向乙縣申請，再由乙縣通知其他相關地方主管機關會同審查。",
+    "optionExplanations": [
+      "本項沒有改成由中央抽籤主辦。",
+      "本項採一機關受理、通知其他相關機關會審。",
+      "正確：乙縣面積較大，且須通知甲市會同。",
+      "入口位置不是受理機關的判準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 6 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1116",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1116,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "地方主管機關受理一件殯葬設施增建申請，題設審查已經過 8 個月，其中恰有 2 個月屬法定環評所需期間，並無其他扣除或展延。只依《殯葬管理條例》第 7 條，可計入原准駁期間的時間為何？",
+    "options": [
+      "6 個月，已到原期限",
+      "9 個月，因應自動加計一次展延",
+      "8 個月，逾原期限 2 個月",
+      "2 個月，尚餘 4 個月"
+    ],
+    "answer": 0,
+    "solution": "受理設置、擴充、增建或改建申請的原准駁期為 6 個月，依法須做環評時，其所需期間應扣除。按題設以整月簡化，8－2＝6 個月，恰到原期限；本案沒有發生一次展延。",
+    "explanation": "受理設置、擴充、增建或改建申請的原准駁期為 6 個月，依法須做環評時，其所需期間應扣除。按題設以整月簡化，8－2＝6 個月，恰到原期限；本案沒有發生一次展延。",
+    "optionExplanations": [
+      "正確：扣掉環評時段後正好 6 個月。",
+      "得延長不等於自動延長，題設也明排除展延。",
+      "錯將法定環評所需期間計入。",
+      "2 個月是排除的時間，不是可計入的時間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 7 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1117",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1117,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "一件山坡地殯葬設施設置案，現有 1:1,200 地籍圖謄本，但配置圖以 1:1,000 地形測量圖為底圖，等高線間距為 2 m。只依《殯葬管理條例施行細則》第 3 條，何者正確？",
+    "options": [
+      "只需把等高線間距減為 1.5 m，底圖均可保留",
+      "三項都合格，只有圖框須改",
+      "須把地籍圖改成 1:600；配置及等高線可維持",
+      "地籍圖比例可保留；配置應依 1:600 地形圖重繪，且等高線間距不得大於 1 m"
+    ],
+    "answer": 3,
+    "solution": "應分開核對地籍圖與配置底圖：地籍圖比例不得小於 1:1,200，題目恰符合；配置圖須以 1:600 地形測量圖為據。因位於山坡地，等高線間距另須不超過 1 m，不可把兩張圖的比例混為一談。",
+    "explanation": "應分開核對地籍圖與配置底圖：地籍圖比例不得小於 1:1,200，題目恰符合；配置圖須以 1:600 地形測量圖為據。因位於山坡地，等高線間距另須不超過 1 m，不可把兩張圖的比例混為一談。",
+    "optionExplanations": [
+      "1.5 m 仍大於 1 m，且未解決底圖問題。",
+      "配置底圖和山坡地等高線均需修正。",
+      "1:600 指配置圖使用的地形圖，不是地籍圖必用比例。",
+      "正確：三個判斷皆符合本條兩項圖說要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例施行細則 第 3 條（民國 114 年 5 月 20 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020059&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1118",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1118,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "某殯葬設施選址只核對《殯葬管理條例》第 8 條及第 9 條所定距離。測量成果顯示至對象的水平距離 196 m、斜距約 224 m、沿道路長 310 m。僅依施行細則第 5 條，應把哪個數字代入？",
+    "options": [
+      "310 m",
+      "196 m",
+      "三值平均約 243 m",
+      "224 m"
+    ],
+    "answer": 1,
+    "solution": "這三個距離回答不同的測量問題，不能挑最大的數字。施行細則第 5 條將母法第 8 條及第 9 條的距離明定為水平距離，因此法律數值比較要用 196 m，而非沿坡或道路行走距離。",
+    "explanation": "這三個距離回答不同的測量問題，不能挑最大的數字。施行細則第 5 條將母法第 8 條及第 9 條的距離明定為水平距離，因此法律數值比較要用 196 m，而非沿坡或道路行走距離。",
+    "optionExplanations": [
+      "沿道路長度不能替代水平距離。",
+      "正確：196 m 才是題目提供的水平距離。",
+      "法條指定一種距離，沒有平均法。",
+      "兩點斜距不是本條的測距方式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例施行細則 第 5 條（民國 114 年 5 月 20 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020059&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1119",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1119,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "某地方政府比較兩個不同性質的方案：甲為單獨設置禮廳及靈堂，乙為設置殯儀館。兩方案距最近學校的法定量測距離均為 240 m；無其他法律或自治條例另有規定，且不問其他區位條件。只依《殯葬管理條例》第 9 條，何者正確？",
+    "options": [
+      "兩者均不足，因最低皆為 500 m",
+      "甲達 200 m 門檻，乙距 300 m 門檻尚差 60 m",
+      "兩者均達最低距離",
+      "甲不足，乙已達最低距離"
+    ],
+    "answer": 1,
+    "solution": "同一距離要套入相應的設施類型。單獨的禮廳及靈堂與學校至少相隔 200 m，240 m 符合；殯儀館所適用的最低值是 300 m，須再增加 300－240＝60 m，不能因名稱近似而互換。",
+    "explanation": "同一距離要套入相應的設施類型。單獨的禮廳及靈堂與學校至少相隔 200 m，240 m 符合；殯儀館所適用的最低值是 300 m，須再增加 300－240＝60 m，不能因名稱近似而互換。",
+    "optionExplanations": [
+      "學校距離於這兩種設施並非同為 500 m。",
+      "正確：甲滿足 200 m，乙少 60 m。",
+      "殯儀館的門檻較高，不能把兩個都判為通過。",
+      "將兩種設施的門檻方向顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 9 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1120",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1120,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "規劃一般公墓，不援用特殊地區例外；圖上墓區之間的主要通道寬 3.8 m，墓區內步道寬 1.6 m。只依《殯葬管理條例》第 12 條的墓道尺度，應優先修正何處？",
+    "options": [
+      "墓區間通道須至少增加 0.2 m，區內步道已達最低值",
+      "二者均應擴為 4 m",
+      "二者已達同一個 1.5 m 法定寬度",
+      "區內步道至少再增 0.4 m，主要通道已足"
+    ],
+    "answer": 0,
+    "solution": "分辨通過不同墓區的墓區間道與位於單一墓區內的步道。前者底線為 4 m，現少 0.2 m；後者底線為 1.5 m，現有 1.6 m 已超過底線，兩種墓道並非一律套用同一寬度。",
+    "explanation": "分辨通過不同墓區的墓區間道與位於單一墓區內的步道。前者底線為 4 m，現少 0.2 m；後者底線為 1.5 m，現有 1.6 m 已超過底線，兩種墓道並非一律套用同一寬度。",
+    "optionExplanations": [
+      "正確：4－3.8＝0.2 m，區內 1.6 m 符合。",
+      "4 m 不是區內步道的最低值。",
+      "1.5 m 適用區內步道，不能也套到區間道。",
+      "區內不必增寬，應修正的是墓區間通道。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 12 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1121",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1121,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "單獨設置的禮廳及靈堂配置草案已畫出治喪禮儀空間、服務中心與家屬休息室、公共衛生設施、停車場及聯外道路。只問《殯葬管理條例》第 14 條第 2 款明列的空間，應再增列何者？",
+    "options": [
+      "殯葬歷史展示室",
+      "悲傷輔導室",
+      "災害應變指揮中心",
+      "冷凍室"
+    ],
+    "answer": 1,
+    "solution": "第 14 條針對單獨設置的禮廳及靈堂列出應有設施，其中第 2 款是悲傷輔導室。與家屬休息室在法條列舉上各自獨立，不能認為規劃了休息室就當然已交代輔導空間。",
+    "explanation": "第 14 條針對單獨設置的禮廳及靈堂列出應有設施，其中第 2 款是悲傷輔導室。與家屬休息室在法條列舉上各自獨立，不能認為規劃了休息室就當然已交代輔導空間。",
+    "optionExplanations": [
+      "展示室並非本款指定設施。",
+      "正確：本條將悲傷輔導與家屬休息分列。",
+      "第 2 款未要求應變指揮中心。",
+      "冷凍室不是本條第二款。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 14 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1122",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1122,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "甲、乙兩類殯葬設施規劃相鄰，欲以共用停車與服務空間適用合併設置；但申請人堅持各自分案、在不同時段申請。依《殯葬管理條例施行細則》第 15 條的合併設置定義及規劃原則，何者正確？",
+    "options": [
+      "只要兩案外觀連續，即屬合併設置",
+      "只要共用後所占面積較小，即可減省容量檢討",
+      "各案都出現在同一配置底圖，即可分開申請且視為合併",
+      "新設案須在同一申請案同時設置兩種以上設施；有共用時應整體檢核容量與品質"
+    ],
+    "answer": 3,
+    "solution": "先核對合併設置的程序範圍：施行細則明定同一申請案同時設置兩種以上的殯葬設施。接著核對可共用項目與合計使用容量，整體規劃不能降低服務品質；相鄰或共用草圖都不足以符合條件。",
+    "explanation": "先核對合併設置的程序範圍：施行細則明定同一申請案同時設置兩種以上的殯葬設施。接著核對可共用項目與合計使用容量，整體規劃不能降低服務品質；相鄰或共用草圖都不足以符合條件。",
+    "optionExplanations": [
+      "外觀連續不是申請案合併的法定判斷。",
+      "減省面積不能替代容量和品質檢核。",
+      "同一底圖不等於同一申請案同時設置。",
+      "正確：程序與共用規劃的兩層要求均符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例施行細則 第 15 條（民國 114 年 5 月 20 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020059&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1123",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1123,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "某縣擬訂殯葬設施設置自治規則，將本來應設的聯外道路最小寬度定為 5.5 m。僅就《殯葬管理條例》第 17 條第 2 項對地方規範的限制，何者正確？",
+    "options": [
+      "可定 5.5 m，地方訂定自治法規即不受中央下限",
+      "地方可以訂標準，但不能把聯外道路下限訂成小於 6 m",
+      "全國各地只能定為正好 6 m，不得更嚴",
+      "可定 5.5 m，因為不足的寬度可由基地內人行道補足"
+    ],
+    "answer": 1,
+    "solution": "第 17 條把詳細設施設置交給地方，但同時要求自治法規不得將聯外道路寬度定到 6 m 以下。此處考的是地方訂定一般標準的界線，而非判斷某具體設施是否另有免設情形。",
+    "explanation": "第 17 條把詳細設施設置交給地方，但同時要求自治法規不得將聯外道路寬度定到 6 m 以下。此處考的是地方訂定一般標準的界線，而非判斷某具體設施是否另有免設情形。",
+    "optionExplanations": [
+      "地方授權仍受母法最小值約束。",
+      "正確：授權與中央底線的界線判斷正確。",
+      "禁止低於 6 m，不表示較高標準被禁止。",
+      "母法限制的是聯外道路本身，不能用基地人行道補數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 17 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1124",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1124,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "新設山坡地公墓總面積 60,000 m²，墳墓造型採平面草皮式。題定可認列的公共綠化空地現有 22,500 m²，不另計任何其他面積。依《殯葬管理條例》第 18 條，尚欠多少才達法定底線？",
+    "options": [
+      "13,500 m²",
+      "4,500 m²",
+      "不欠，22,500 m² 已超過總面積的 20%",
+      "1,500 m²"
+    ],
+    "answer": 3,
+    "solution": "平面草皮式公墓的公共綠化空地比例基準為 20%，但本案在山坡地須使用其二倍即 40%。法定底線 60,000×0.40＝24,000 m²，與現況 22,500 m² 相比少 1,500 m²。",
+    "explanation": "平面草皮式公墓的公共綠化空地比例基準為 20%，但本案在山坡地須使用其二倍即 40%。法定底線 60,000×0.40＝24,000 m²，與現況 22,500 m² 相比少 1,500 m²。",
+    "optionExplanations": [
+      "13,500 m² 是誤用一般造型且加倍所得的差額。",
+      "不是本案 40% 目標與現有面積的差額。",
+      "只用 20% 漏了山坡地加倍。",
+      "正確：24,000－22,500＝1,500 m²。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 18 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1125",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1125,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "私立殯葬設施新建案已完工，地方主管機關完成檢查且結果合格，但仍未公告設施資訊。業者擬立即開放啟用，只依《殯葬管理條例》第 20 條，何者正確？",
+    "options": [
+      "由業者自己於官網放照片即可取代公告",
+      "檢查合格即已滿足啟用條件",
+      "尚須完成主管機關的法定公告，才能啟用",
+      "只要免費開放，就不受本條啟用條件限制"
+    ],
+    "answer": 2,
+    "solution": "完工後的門檻不能停在核對工程成果。依第 20 條，除地方主管機關檢查符合規定，還要將設施名稱、地點、所屬區域與申請人及經營者等資料公告，完成兩個階段才可啟用。",
+    "explanation": "完工後的門檻不能停在核對工程成果。依第 20 條，除地方主管機關檢查符合規定，還要將設施名稱、地點、所屬區域與申請人及經營者等資料公告，完成兩個階段才可啟用。",
+    "optionExplanations": [
+      "業者自行宣傳不是主管機關的法定公告。",
+      "少了檢查合格後的法定公告。",
+      "正確：程序仍有一項要件未完成。",
+      "免費不是啟用免公告的例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 20 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1126",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1126,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "一棟骨灰（骸）存放設施已完工，業者想依館內已實際設置的存放設施區塊分批申請啟用。不問准駁與公告結果，依《殯葬管理條例施行細則》第 18 條，哪項申請策略正確？",
+    "options": [
+      "可按實際設置的納骨灰（骸）設施為單位，分期分區申請啟用",
+      "只能等全部設施同一時點一次申請",
+      "可按每次預售戶數分期，不必考量實際設置量",
+      "由使用人自行填表後，該區即視為已啟用"
+    ],
+    "answer": 0,
+    "solution": "施行細則第 18 條提供的是骨灰（骸）存放設施完工後的分期分區申請方式，單位以實際設置的納骨灰（骸）設施為準。這是申請方式的彈性，不是說不用經過啟用的其他法定審查。",
+    "explanation": "施行細則第 18 條提供的是骨灰（骸）存放設施完工後的分期分區申請方式，單位以實際設置的納骨灰（骸）設施為準。這是申請方式的彈性，不是說不用經過啟用的其他法定審查。",
+    "optionExplanations": [
+      "正確：所用單位為實際設置的納骨設施，且仍須申請。",
+      "本條允許不一次全數申請。",
+      "預售數量不等同設施的實際設置。",
+      "私人申報不是主管機關的啟用程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例施行細則 第 18 條（民國 114 年 5 月 20 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020059&flno=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1127",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1127,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "A 公司位於甲市，受乙縣委託在乙縣經營一處公立禮廳及靈堂。已有委託契約，只問《殯葬管理條例》第 22 條的經營許可，哪項判斷正確？",
+    "options": [
+      "向甲市取得許可即可，因受託公司的地址在甲市",
+      "仍須備文件取得設施所在地乙縣主管機關的經營許可",
+      "向中央核准即可，不必經設施所在地機關",
+      "受託經營公立設施無須經營許可"
+    ],
+    "answer": 1,
+    "solution": "先區別簽訂委託契約與取得營運資格。第二十二條涵蓋私立設施與受託經營公立設施，兩者均須取得設施所在地的直轄市或縣市主管機關許可；公司地址不會改變本案設施在乙縣的事實。",
+    "explanation": "先區別簽訂委託契約與取得營運資格。第二十二條涵蓋私立設施與受託經營公立設施，兩者均須取得設施所在地的直轄市或縣市主管機關許可；公司地址不會改變本案設施在乙縣的事實。",
+    "optionExplanations": [
+      "本條以設施位置而非公司地址判斷。",
+      "正確：受託契約之外，乙縣許可仍有必要。",
+      "中央不是本條此類個案的許可機關。",
+      "公立設施委由民間經營也在本條規範內。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 22 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1128",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1128,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "業主在單獨設置的禮廳及靈堂方案中，要求納入一間供日常殮、殯儀式的專用房間。就《殯葬管理條例》第 24 條的使用限制，哪項回覆正確？",
+    "options": [
+      "只要房間不靠臨街立面，日常可以使用",
+      "第 24 條只管房間面積，不管儀式內容",
+      "設置後若增設獨立入口，就可執行殮、殯儀式",
+      "單獨設置的禮廳及靈堂不得供殮、殯儀式，不能靠配置調整排除限制"
+    ],
+    "answer": 3,
+    "solution": "判斷重點是核准的設施性質及允許活動，不是專用房間設在平面何處。第 24 條禁止單獨設置的禮廳及靈堂供殮、殯儀式；出殯日舉行奠、祭的停放例外也不能推成日常殮殯得准。",
+    "explanation": "判斷重點是核准的設施性質及允許活動，不是專用房間設在平面何處。第 24 條禁止單獨設置的禮廳及靈堂供殮、殯儀式；出殯日舉行奠、祭的停放例外也不能推成日常殮殯得准。",
+    "optionExplanations": [
+      "立面位置與法定使用限制無關。",
+      "條文直接限制供哪些活動使用。",
+      "獨立入口不是條文指定的豁免。",
+      "正確：正確分辨設施性質與禁止之活動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 24 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1129",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1129,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "新設公墓規劃一個三棺合葬墓基，設計圖內該墓基面積 16.5 m²；題定地方主管機關未另行縮減面積，不問其他設計條件。依《殯葬管理條例》第 26 條第 1 項，哪項正確？",
+    "options": [
+      "上限為 16 m²，目前超過 0.5 m²",
+      "上限為 24 m²，每棺各給 8 m²",
+      "上限仍是 8 m²，目前超過 8.5 m²",
+      "上限為 20 m²，目前仍有 3.5 m² 餘裕"
+    ],
+    "answer": 0,
+    "solution": "法定一般墓基以 8 m² 為上限，合葬每增加一棺得放寬 4 m²。三棺相對於一棺多兩棺，合計為 8＋2×4＝16 m²，圖面 16.5 m² 因此超出 0.5 m²。",
+    "explanation": "法定一般墓基以 8 m² 為上限，合葬每增加一棺得放寬 4 m²。三棺相對於一棺多兩棺，合計為 8＋2×4＝16 m²，圖面 16.5 m² 因此超出 0.5 m²。",
+    "optionExplanations": [
+      "正確：適用增加兩棺的面積算法。",
+      "不是按每一棺都重新給一個完整墓基面積。",
+      "漏算合葬每增加一棺可放寬的規定。",
+      "重複替第一棺增給 4 m²，放寬過多。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 26 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1130",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1130,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "私立殯葬設施因一部分地形已變更，經營者擬提出遷移計畫，但認為這項程序只適用公立設施、可自行遷移。依《殯葬管理條例》第 31 條，何者正確？",
+    "options": [
+      "私立設施只需送中央備查，不用地方核准",
+      "私立設施符合列舉情形的更新或遷移計畫，應報直轄市或縣市主管機關核准",
+      "私立設施只有遭天然災害時須報核，地形變更不算",
+      "只有公立案需要計畫，私立案內部決議即可"
+    ],
+    "answer": 1,
+    "solution": "地形全部或一部變更屬第 31 條第一項列舉的情形。該條第三項把符合這些情形的私立設施也納入，要求其更新或遷移計畫取得直轄市或縣市主管機關的核准，不是業者可自行決議生效。",
+    "explanation": "地形全部或一部變更屬第 31 條第一項列舉的情形。該條第三項把符合這些情形的私立設施也納入，要求其更新或遷移計畫取得直轄市或縣市主管機關的核准，不是業者可自行決議生效。",
+    "optionExplanations": [
+      "把地方核准與特定公立案的中央備查混為一談。",
+      "正確：地形變更已屬列舉事由，私立的程序仍為報核。",
+      "地形變更與天然災害分屬不同列舉事由。",
+      "只讀到第一項，漏了第三項私立規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 31 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1131",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1131,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "公立公墓已擬廢止計畫，主管機關業已依法核准，但仍有部分區域的遷移作業未完竣。僅依《殯葬管理條例》第 32 條關於廢止時點的限制，此時何者正確？",
+    "options": [
+      "核准作成時已可立即完成廢止",
+      "應等公墓遷移完竣後，才能廢止",
+      "廢止期日載在計畫上，即可不受剩餘遷移影響",
+      "只有私立公墓須等遷移，公立公墓不受限制"
+    ],
+    "answer": 1,
+    "solution": "核准廢止計畫與設施實際廢止是兩件事。第 32 條對公立公墓及骨灰（骸）存放設施另設遷移完竣條件；本題仍有區域尚未遷完，即使已完成計畫核准，也未達實際廢止時點。",
+    "explanation": "核准廢止計畫與設施實際廢止是兩件事。第 32 條對公立公墓及骨灰（骸）存放設施另設遷移完竣條件；本題仍有區域尚未遷完，即使已完成計畫核准，也未達實際廢止時點。",
+    "optionExplanations": [
+      "計畫核准不能取代遷移完竣條件。",
+      "正確：正確適用公立公墓的廢止時點限制。",
+      "預定日期不能排除母法另訂的前置條件。",
+      "本條所述時點限制正涵蓋公立公墓。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 32 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1132",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1132,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "設計師提出一種供認定為平面草皮式的公墓配置，墓頂與地面齊平，但墓碑露出地面 36 cm。依《殯葬管理條例施行細則》第 16 條，何者正確？",
+    "options": [
+      "墓碑須降低至少 6 cm，墓頂與地面齊平的條件已符合",
+      "應再把墓頂降至地下 30 cm",
+      "墓碑可保留，改把墓頂做得比地面高 6 cm 即可",
+      "墓頂齊平就已符合，墓碑沒有高度限制"
+    ],
+    "answer": 0,
+    "solution": "第 16 條同時檢查兩個高度，而不是只用其中一項：墓頂須與地面齊平，墓碑則不得高於地面 30 cm。題目墓頂無須再改，墓碑的 36 cm 比法定上限高出 6 cm。",
+    "explanation": "第 16 條同時檢查兩個高度，而不是只用其中一項：墓頂須與地面齊平，墓碑則不得高於地面 30 cm。題目墓頂無須再改，墓碑的 36 cm 比法定上限高出 6 cm。",
+    "optionExplanations": [
+      "正確：36－30＝6 cm，兩項條件分別判斷正確。",
+      "規定是墓頂齊平，不是下挖 30 cm。",
+      "提高墓頂反而使另一項條件也不合格。",
+      "漏了對墓碑露出地面高度的限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例施行細則 第 16 條（民國 114 年 5 月 20 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020059&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1133",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1133,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "骨灰（骸）存放設施巡檢發現一組既有存放櫃損壞，櫃位使用人可查。管理人員想只把異常登在巡檢紀錄，等年度例行報告才通知。依《殯葬管理條例》第 34 條，何者正確？",
+    "options": [
+      "等到有受傷或實際財物損失才須通知",
+      "應通知施工廠商即可，存放者無須告知",
+      "先保留巡檢紀錄即可，毋須通知使用人",
+      "應妥為維護，並即通知存放者，不能用內部紀錄取代"
+    ],
+    "answer": 3,
+    "solution": "第 34 條同時規範設施維護責任及特定構件損壞的個別通知義務。骨灰（骸）櫃發現損壞就應即通知存放者，不以出現更嚴重後果為前提；內部建檔只是管理工具。",
+    "explanation": "第 34 條同時規範設施維護責任及特定構件損壞的個別通知義務。骨灰（骸）櫃發現損壞就應即通知存放者，不以出現更嚴重後果為前提；內部建檔只是管理工具。",
+    "optionExplanations": [
+      "損壞即觸發通知，無須等其他損失。",
+      "可另聯絡廠商處理，但不能代替通知存放者。",
+      "巡檢內部留底不等於即時通知存放者。",
+      "正確：設施維護與立即通知兩者都應處理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 34 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1134",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1134,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "私立骨灰（骸）存放設施書面契約約定消費者總付 250,000 元，管理費採《殯葬管理條例》第 35 條的最低比率，且無例外。管理費中應分列日常、急難專戶各多少？",
+    "options": [
+      "日常 19,500 元、急難 10,500 元",
+      "日常 30,000 元、急難 0 元",
+      "日常 10,500 元、急難 19,500 元",
+      "日常 16,250 元、急難 8,750 元"
+    ],
+    "answer": 0,
+    "solution": "先以契約支付的一切費用為基準，最低管理費 250,000×12%＝30,000 元。再在這 30,000 元內按 65% 及 35% 拆分，而不是對原總價各乘這兩個百分比，所以對應 19,500 元及 10,500 元。",
+    "explanation": "先以契約支付的一切費用為基準，最低管理費 250,000×12%＝30,000 元。再在這 30,000 元內按 65% 及 35% 拆分，而不是對原總價各乘這兩個百分比，所以對應 19,500 元及 10,500 元。",
+    "optionExplanations": [
+      "正確：管理費底線與 65%／35% 分配均正確。",
+      "只算出管理費總額，未作兩類分帳。",
+      "兩個專戶所占比例對調。",
+      "加總僅 25,000 元，不足最低管理費。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 35 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=35"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1135",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1135,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "私立骨灰（骸）存放設施某建築物的實際現金價值為 1,600 萬元，重置成本為 6,000 萬元；題設不適用舊建物投保例外。只依《殯葬管理條例》第 35 條之 2，法定保險金額下限多少？",
+    "options": [
+      "1,600 萬元",
+      "6,000 萬元",
+      "480 萬元",
+      "1,800 萬元"
+    ],
+    "answer": 3,
+    "solution": "依第 35 條之 2 應取建築物實際現金價值與重置成本三成，二者較高者。先算 6,000 萬元乘 0.30 得 1,800 萬元，再與 1,600 萬元比較，法定下限因此為 1,800 萬元。",
+    "explanation": "依第 35 條之 2 應取建築物實際現金價值與重置成本三成，二者較高者。先算 6,000 萬元乘 0.30 得 1,800 萬元，再與 1,600 萬元比較，法定下限因此為 1,800 萬元。",
+    "optionExplanations": [
+      "只取題目的較低值，未與重置成本三成比較。",
+      "規定比較的是重置成本的 30%，不是全額重置成本。",
+      "480 萬元錯把實際現金價值再乘 30%。",
+      "正確：6,000×30%＝1,800，且大於 1,600。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 35-2 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=35-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1136",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1136,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "私立公墓設施因法定災害受損而不能繼續使用，經營者擬提領急難支出專戶款項修復。只依《殯葬管理條例》第 36 條之 2，何種提領程序正確？",
+    "options": [
+      "提恢復營運或善後計畫報地方主管機關核准，並持該核准函向金融機構辦理提領",
+      "有災損照片和估價單即可提領，無須報核計畫",
+      "先獲金融機構同意，等修復完工後再請地方主管機關核准",
+      "可先提領，日後用工程請款單補報即可"
+    ],
+    "answer": 0,
+    "solution": "須分開判斷急難情形與動支程序。題目已符合災損致無法繼續使用的前提，但仍要由經營者提出恢復營運或善後計畫，先取得直轄市或縣市主管機關核准，再出具核准函給金融機構。",
+    "explanation": "須分開判斷急難情形與動支程序。題目已符合災損致無法繼續使用的前提，但仍要由經營者提出恢復營運或善後計畫，先取得直轄市或縣市主管機關核准，再出具核准函給金融機構。",
+    "optionExplanations": [
+      "正確：計畫、機關核准及向金融機構出函三步俱全。",
+      "災損資料可以是提報依據，不能單獨取代計畫核准。",
+      "金融機構不能代替地方主管機關先審核計畫。",
+      "不得以事後請款補報取代先取得核准函。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 36-2 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=36-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1137",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1137,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "殯葬設施設置與管理",
+    "question": "某縣依法劃定公園中一個區域供植存。景觀方案想為每一處植存點立永久性喪葬式紀念碑；題定這些碑具有明確喪葬外觀。依《殯葬管理條例》第 19 條，何者正確？",
+    "options": [
+      "不得在此區設置帶有喪葬外觀的標誌，這些紀念碑不可納入該區配置",
+      "只要使用者自費，即可設置喪葬式紀念碑",
+      "碑高只要低於 30 cm 即可設置",
+      "劃定植存區之後，喪葬外觀標誌一律轉為公園公共設施，不受本條限制"
+    ],
+    "answer": 0,
+    "solution": "先分辨法律上劃定的公園植存區，不是公墓內的平面草皮式墓基。第 19 條對此類植存區禁止設有關喪葬外觀的標誌或設施，並要求不得破壞原有景觀；本案不適用墓碑高度判斷。",
+    "explanation": "先分辨法律上劃定的公園植存區，不是公墓內的平面草皮式墓基。第 19 條對此類植存區禁止設有關喪葬外觀的標誌或設施，並要求不得破壞原有景觀；本案不適用墓碑高度判斷。",
+    "optionExplanations": [
+      "正確：題目確認該碑具有喪葬外觀，因而命中本條禁止。",
+      "付款來源與法定景觀限制無關。",
+      "平面草皮式墓基尺寸不是公園植存區的豁免。",
+      "劃定正是適用此類要求的前提，並非免除原因。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引殯葬管理條例（民國 114 年 5 月 28 日修正）與其施行細則（民國 114 年 5 月 20 日修正）之個別條文；另有地方規定之範圍按題設。",
+    "explanationSources": [
+      {
+        "title": "殯葬管理條例 第 19 條（民國 114 年 5 月 28 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020040&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-946",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 946,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土壤與結構互制",
+    "question": "以靜力等效模型描述一棟塔樓。樓高 18 m；題定上部構架相對基礎的頂層變位 24 mm，基礎水平平移 5 mm，另沿相同側移方向轉動 0.0007 rad。小轉角且各項以同一座標。屋頂對遠場地面的總水平位移約多少？",
+    "options": [
+      "29.0 mm",
+      "36.6 mm",
+      "41.6 mm",
+      "53.0 mm"
+    ],
+    "answer": 2,
+    "solution": "三種變形貢獻分別是構架彎剪、基礎平移、基礎轉動在屋頂高度的放大。基礎轉動造成 18×0.0007＝0.0126 m，即 12.6 mm；題定同向，故絕對頂位移 24＋5＋12.6＝41.6 mm，而構架自身變形仍只有 24 mm。",
+    "explanation": "三種變形貢獻分別是構架彎剪、基礎平移、基礎轉動在屋頂高度的放大。基礎轉動造成 18×0.0007＝0.0126 m，即 12.6 mm；題定同向，故絕對頂位移 24＋5＋12.6＝41.6 mm，而構架自身變形仍只有 24 mm。",
+    "optionExplanations": [
+      "29.0 mm 忽略基礎轉動對高處位移的貢獻。",
+      "將構架與轉動項相加，但漏掉基礎平移。",
+      "正確：三項依公共座標同向相加，等於 41.6 mm。",
+      "此值不是題定平移與角位移的幾何和。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 12-917-21《Soil-Structure Interaction for Building Structures》",
+        "url": "https://www.nist.gov/publications/soil-structure-interaction-building-structures"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-947",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 947,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土壤與結構互制",
+    "question": "一剛性基礎在題定小擾動線性化下，水平位移每 1 mm 造成同向土反力需求量值 24 kN，且同一剛度矩陣的耦合項使基底每 1 mrad 轉角另增所需水平力 7 kN。若水平位移向正 3 mm、轉角卻為 −2 mrad，只有這兩項，外加水平保持力需要提供多少？",
+    "options": [
+      "＋58 kN",
+      "＋72 kN",
+      "＋86 kN",
+      "−58 kN"
+    ],
+    "answer": 0,
+    "solution": "題目已給同一方向的直接勁度和轉角對水平力的耦合影響，均應按符號計入。位移項是 24×3＝72 kN，轉角項為 7×(−2)＝−14 kN，所需正向外加保持力為 +58 kN，並未求土對基礎的相反作用。",
+    "explanation": "題目已給同一方向的直接勁度和轉角對水平力的耦合影響，均應按符號計入。位移項是 24×3＝72 kN，轉角項為 7×(−2)＝−14 kN，所需正向外加保持力為 +58 kN，並未求土對基礎的相反作用。",
+    "optionExplanations": [
+      "正確：兩項按同一符號約定疊加，得到＋58 kN。",
+      "只保留平移項，遺漏耦合產生的水平力。",
+      "轉角是負向，不能把貢獻加成＋14 kN。",
+      "−58 是相反方向的作用，不是所問的外加保持力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 12-917-21《Soil-Structure Interaction for Building Structures》",
+        "url": "https://www.nist.gov/publications/soil-structure-interaction-building-structures"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-948",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 948,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土壤與結構互制",
+    "question": "同一地震測站自由地表有設震動儀，場內另一部記錄器放在深埋地下室底板。兩記錄已同步且校正，兩者高頻部分明顯不同。工程師要在剛性假定的基礎輸入點指定運動，何項判讀較妥？",
+    "options": [
+      "地下室與自由地表必具相同加速度，差異必是儀器錯",
+      "需先區分自由場與基礎位置運動；埋深及底板空間平均可能造成差別",
+      "深埋處所有頻率加速度一律為零",
+      "只要兩者峰值差不多，整筆歷時可直接互換"
+    ],
+    "answer": 1,
+    "solution": "剛性基礎不是一個沒有空間範圍的地表測點。土層隨深度的波動差異及剛性底板對不同點運動整合等運動學互制，會使輸入位置的運動有別於自由地表；實測地下室的反應若含建物慣性影響，也應和理想基礎輸入區分。",
+    "explanation": "剛性基礎不是一個沒有空間範圍的地表測點。土層隨深度的波動差異及剛性底板對不同點運動整合等運動學互制，會使輸入位置的運動有別於自由地表；實測地下室的反應若含建物慣性影響，也應和理想基礎輸入區分。",
+    "optionExplanations": [
+      "相同地震不保證不同位置、不同邊界有同一讀值。",
+      "正確：先查清座標、位置及互制，再選模型輸入。",
+      "深埋造成頻率改變，不等於沒有任何運動。",
+      "峰值相近不能保證頻帶與相位相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 12-917-21《Soil-Structure Interaction for Building Structures》",
+        "url": "https://www.nist.gov/publications/soil-structure-interaction-building-structures"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-949",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 949,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土壤與結構互制",
+    "question": "為分開分析兩種效應，令同一基礎具剛性幾何、土體與基礎按題設先不帶上部建物慣性。波在基底兩端呈空間相位差，底板平均輸入已與一個自由場點不同。下一階段加回建物質量，發現側向慣性力又引致基礎搖擺。哪個分類正確？",
+    "options": [
+      "前者與後者都只是材料阻尼",
+      "前者是慣性互制，後者是運動學互制",
+      "前者是運動學互制，後者是慣性互制",
+      "兩者現象只能交由自由場分析，不是互制"
+    ],
+    "answer": 2,
+    "solution": "運動學互制可在沒有上部慣性力時出現，因剛性基礎會改變空間變化的入射運動。當上部質量在地震中反過來把力和力矩傳給基礎，使土與基礎產生額外位移或轉角，則是慣性互制的一部分。這個分類不等於兩者實際數值可隨意線性相加。",
+    "explanation": "運動學互制可在沒有上部慣性力時出現，因剛性基礎會改變空間變化的入射運動。當上部質量在地震中反過來把力和力矩傳給基礎，使土與基礎產生額外位移或轉角，則是慣性互制的一部分。這個分類不等於兩者實際數值可隨意線性相加。",
+    "optionExplanations": [
+      "分類依成因，而非都以材料耗能解釋。",
+      "把上部慣性出現前後的兩種機制顛倒。",
+      "正確：先有幾何與輸入作用，後有建物慣性反饋，分類正確。",
+      "有剛底板及上部結構反饋，已不是純自由場。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 12-917-21《Soil-Structure Interaction for Building Structures》",
+        "url": "https://www.nist.gov/publications/soil-structure-interaction-building-structures"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-950",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 950,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土壤與結構互制",
+    "question": "同一振動基礎細部使用土彈簧與土阻尼器。令土材料在線彈性範圍且無內在黏性耗散，但題定地盤近似無限域，基礎振動可向遠場發出彈性波。仍可能對結構出現何種耗能機制？",
+    "options": [
+      "地盤若無材料黏滯就必無任何能量離開近場",
+      "輻射阻尼，振動能量藉傳波離開近場",
+      "永久塑性耗能一定增加到最大",
+      "因遠場無固定牆，所有能量必在一週期內反射回基礎"
+    ],
+    "answer": 1,
+    "solution": "從結構和基礎這個局部系統看，向遠場傳走的波能也是流出能量的一條路徑。即使題定土材料本身並不以熱耗能，開放的無限域仍可呈現輻射阻尼；它與材料遲滯或內在黏滯所代表的能量耗散應分開。",
+    "explanation": "從結構和基礎這個局部系統看，向遠場傳走的波能也是流出能量的一條路徑。即使題定土材料本身並不以熱耗能，開放的無限域仍可呈現輻射阻尼；它與材料遲滯或內在黏滯所代表的能量耗散應分開。",
+    "optionExplanations": [
+      "無材料耗能不代表局部系統沒有傳出的能流。",
+      "正確：向遠場擴散的是輻射能量，正合題設。",
+      "題定線彈性，不可憑空認列塑性。",
+      "近似無限域不是固定牆封閉的反射邊界。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 12-917-21《Soil-Structure Interaction for Building Structures》",
+        "url": "https://www.nist.gov/publications/soil-structure-interaction-building-structures"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-951",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 951,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土壤與結構互制",
+    "question": "一基礎在低頻試驗以等效平移彈簧配合阻尼，能重現一指定頻率的力位移幅與相位。設計擬把這單點等效損失量直接延伸到橫跨很寬頻帶的運轉荷載，不再查土層及基礎波長比。何者妥當？",
+    "options": [
+      "一個頻率吻合就足以證明所有頻率都吻合",
+      "只要基礎重力沒變，頻率對阻抗無影響",
+      "應查阻抗頻率依賴與模式，不能由單點校準保證寬頻適用",
+      "所有頻率的力位移一定同相，阻尼驗證不必看相位"
+    ],
+    "answer": 2,
+    "solution": "基礎阻抗的實部與虛部可因振動頻率、波長與基礎尺度等比值改變。單一頻率上的幅相校準只直接驗證那個附近的表現；裝置涵蓋更廣頻帶時，應查相應振動模式和適用範圍，而非把常係數當成必然有效。",
+    "explanation": "基礎阻抗的實部與虛部可因振動頻率、波長與基礎尺度等比值改變。單一頻率上的幅相校準只直接驗證那個附近的表現；裝置涵蓋更廣頻帶時，應查相應振動模式和適用範圍，而非把常係數當成必然有效。",
+    "optionExplanations": [
+      "單點不約束整條頻率響應曲線。",
+      "靜重不變並不消除土體的動態阻抗。",
+      "正確：應就欲使用的頻域與自由度核對模型。",
+      "阻抗包含相位關係，不能無根據取全部同相。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 12-917-21《Soil-Structure Interaction for Building Structures》",
+        "url": "https://www.nist.gov/publications/soil-structure-interaction-building-structures"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-952",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 952,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土壤與結構互制",
+    "question": "兩個基底水平位移計設於一剛性地下底板的等距兩端。質心位置為中心，平移讀值模型取同時資料平均；兩點相距 10 m，牆面水平讀值方向互平行且垂直於兩點基線。某一時刻分別是 +9 mm、−3 mm。只求平移量及小角轉動量值。",
+    "options": [
+      "+6 mm、0.0006 rad",
+      "+3 mm、0.0012 rad",
+      "+9 mm、0.0003 rad",
+      "0 mm、0.0012 rad"
+    ],
+    "answer": 1,
+    "solution": "對稱兩個測點各受共同平移及一正一負的轉角項，同時讀值的平均即中心平移 (9−3)／2＝3 mm。兩點的相對位移差 12 mm 除 10,000 mm 為小轉角量值 0.0012 rad；這是底板點運動的分解，而非上部層間變形。",
+    "explanation": "對稱兩個測點各受共同平移及一正一負的轉角項，同時讀值的平均即中心平移 (9−3)／2＝3 mm。兩點的相對位移差 12 mm 除 10,000 mm 為小轉角量值 0.0012 rad；這是底板點運動的分解，而非上部層間變形。",
+    "optionExplanations": [
+      "平移未取平均，轉角同時漏掉兩端點位移差。",
+      "正確：平均取平移，差除以基線取轉角。",
+      "把單點位移當中心平移，且誤用第二個單點算角度。",
+      "兩點不是等大反向，中心平移並不為零。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 12-917-21《Soil-Structure Interaction for Building Structures》",
+        "url": "https://www.nist.gov/publications/soil-structure-interaction-building-structures"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-953",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 953,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土壤與結構互制",
+    "question": "一棟建物的柔性基礎模型出現明顯基礎搖擺。轉角只以指定剛體基礎轉角自由度表示；結構工程師已在上部構架模型內用相對基礎的彈性變形驗算樓層局部損傷。評估外部固定棧橋與該棟的相容時應再注意何者？",
+    "options": [
+      "只用構架相對基礎變形，即可得外部連接的全部動作",
+      "外部對象的基準不同，須同時考量基礎移動所造成的連接點絕對運動與棧橋本身運動",
+      "基礎搖擺只有轉角沒有任何點位移",
+      "基礎搖擺一定和橋的運動完全抵銷"
+    ],
+    "answer": 1,
+    "solution": "局部構件變形常在以基礎為參照的模型中檢核，外部棧橋的介面卻由兩個不同支承系統的實際運動之差控制。基礎平移、轉動會改變建物接點運動，棧橋也有自己的位移，不能將前一項上部相對變形公用為所有介面需求。",
+    "explanation": "局部構件變形常在以基礎為參照的模型中檢核，外部棧橋的介面卻由兩個不同支承系統的實際運動之差控制。基礎平移、轉動會改變建物接點運動，棧橋也有自己的位移，不能將前一項上部相對變形公用為所有介面需求。",
+    "optionExplanations": [
+      "構架變形少了剛體基礎運動與外部棧橋運動。",
+      "正確：相容應在共同座標與時間基準比較處理。",
+      "零高度以外的接點會有轉角造成的側向位移。",
+      "兩個獨立系統不能無證據假設完全同動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 12-917-21《Soil-Structure Interaction for Building Structures》",
+        "url": "https://www.nist.gov/publications/soil-structure-interaction-building-structures"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-954",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 954,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎變形服務性",
+    "question": "某獨立基腳在開挖卸載後量到輕微回彈；之後再加載才逐步進入明顯的新塑性沉降。若顧問擬用「最終有效應力相同」直接斷言兩種不同施工順序的地基變形歷時與建築使用中介面開裂風險相同，何項較妥？",
+    "options": [
+      "最終應力相同必代表每個中間階段與變形均相同",
+      "應把施工卸載、再載與裝修安裝時點一併看；終值相同不能概括已經發生的歷程變形",
+      "任何卸載回彈都可當成後續無限彈性",
+      "裝修安裝時間不會影響與結構變形的相容評估"
+    ],
+    "answer": 1,
+    "solution": "土體的卸載與再載並不必然沿相同曲線，超過歷史壓力的部分還可能新增不可逆壓縮。即使終末有效應力相同，施工順序和裝修安裝時點不同仍會影響各階段經歷的變位及相容需求，需依實際時程與地盤性質評估。",
+    "explanation": "土體的卸載與再載並不必然沿相同曲線，超過歷史壓力的部分還可能新增不可逆壓縮。即使終末有效應力相同，施工順序和裝修安裝時點不同仍會影響各階段經歷的變位及相容需求，需依實際時程與地盤性質評估。",
+    "optionExplanations": [
+      "相同終末應力不能定義整條施工與變形路徑。",
+      "正確：應按施工歷程核對不同組件開始承受相對位移的時間。",
+      "回彈不證明後續都可逆或沒有新的沉降。",
+      "裝修實際何時固定會改變其初始參照位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA HRT-15-080 Ch. 2：Service Limit State Design Procedures and Criteria",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/bridge/15080/002.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-955",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 955,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎變形服務性",
+    "question": "同一棟連續梁用四點監測：距左端 0、4、8、12 m，連續兩期測得新增加的下沉分別 3、7、11、15 mm。題定不考慮其他作用且各測點共用一個平面基準。這段讀值較符合哪一種幾何型態？",
+    "options": [
+      "剛性整體下移並疊加線性傾斜，三跨讀不到額外折角",
+      "只有剛性鉛直下移，完全沒有傾斜",
+      "中間兩點有向下等腰三角形畸變",
+      "每個跨段都有彼此不同的旋轉角"
+    ],
+    "answer": 0,
+    "solution": "等間距每前進一跨，多下沉 4 mm，三段的微小斜率相同；資料因此可以由共同下移與一條整體線性傾斜解釋。在監測點這個解析度內，不會觀察到相鄰跨斜率不同造成的折角；仍不能排除測點之間未量到的局部變形。",
+    "explanation": "等間距每前進一跨，多下沉 4 mm，三段的微小斜率相同；資料因此可以由共同下移與一條整體線性傾斜解釋。在監測點這個解析度內，不會觀察到相鄰跨斜率不同造成的折角；仍不能排除測點之間未量到的局部變形。",
+    "optionExplanations": [
+      "正確：四組數據恰符合共同平移加等斜率線。",
+      "各點沉陷不相等，不能只用平移。",
+      "實際是直線，不是中點額外下凹的形狀。",
+      "間距與高差相同，三段平均旋轉一致。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA HRT-15-080 Ch. 2：Service Limit State Design Procedures and Criteria",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/bridge/15080/002.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-956",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 956,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎變形服務性",
+    "question": "一棟舊樓的樓層水平度與隔間裂紋要一起評估。經穩定基準量得整棟遠離附屬管線處近乎均勻下沉 22 mm，內部兩柱間差異沉陷僅 1 mm；隔間沒有新增裂紋。地下外接管線另一端固定在未沉陷的人孔。哪項合理？",
+    "options": [
+      "內部差異小可直接證明所有系統的相容都良好",
+      "外接管線的相對位移仍可能接近整棟下沉值，應與其可容位移分開評估",
+      "管線只要埋地必與任一相鄰建物同步下沉",
+      "不必核對管線，因兩根柱的 1 mm 是現場最大可能變位"
+    ],
+    "answer": 1,
+    "solution": "對建物內跨而言，均勻沉陷較不會造成兩柱間的相對扭曲；但跨建物與未沉陷外部人孔的管線，介面看的是兩端在共同基準的差。故內部相對變形小不能替代外接管與伸縮連接在約 22 mm 差量下的評估。",
+    "explanation": "對建物內跨而言，均勻沉陷較不會造成兩柱間的相對扭曲；但跨建物與未沉陷外部人孔的管線，介面看的是兩端在共同基準的差。故內部相對變形小不能替代外接管與伸縮連接在約 22 mm 差量下的評估。",
+    "optionExplanations": [
+      "建物內部和外部系統的位移參照不同。",
+      "正確：應以兩端差和管線能力作相容判斷。",
+      "是否同沉取決於支持條件，題設已指定另一端未沉。",
+      "1 mm 是內部柱間差，不代表外部介面差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA HRT-15-080 Ch. 2：Service Limit State Design Procedures and Criteria",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/bridge/15080/002.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-957",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 957,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎變形服務性",
+    "question": "一座建物地面層的三個位移計量到兩跨幾何斜率：左跨向右下 2.0 mrad，右跨向右下 0.8 mrad。各跨本身以當下的直線代表，地面傾斜儀其後整體重新校準而對兩值都加上 +0.4 mrad。只問左右跨斜率差所估跨界折角大小。",
+    "options": [
+      "0.4 mrad",
+      "0.8 mrad",
+      "1.2 mrad",
+      "2.8 mrad"
+    ],
+    "answer": 2,
+    "solution": "相鄰兩段斜率的共同偏移可視為參考線多出一個剛體轉角，並不改變兩段之間的角度差。用原數值差為 2.0−0.8＝1.2 mrad，或用修正後 2.4−1.2，一樣得到 1.2；這不是任一跨自身的絕對斜率。",
+    "explanation": "相鄰兩段斜率的共同偏移可視為參考線多出一個剛體轉角，並不改變兩段之間的角度差。用原數值差為 2.0−0.8＝1.2 mrad，或用修正後 2.4−1.2，一樣得到 1.2；這不是任一跨自身的絕對斜率。",
+    "optionExplanations": [
+      "0.4 是共同零點修正量，不是跨界折角。",
+      "0.8 是原右跨斜率，不是兩者差。",
+      "正確：兩跨斜率的代數差不受共同偏移影響。",
+      "2.8 把同向斜率加總，不能代表折角。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA HRT-15-080 Ch. 2：Service Limit State Design Procedures and Criteria",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/bridge/15080/002.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-958",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 958,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎變形服務性",
+    "question": "新樓與舊樓之間有一條共同門檻。在題定同一參考下，新樓當門檻裝設時比舊樓高 6 mm；後來新樓比裝設日多下沉 11 mm，舊樓比裝設日多下沉 3 mm。只算期末新樓相對舊樓的高差？",
+    "options": [
+      "高 2 mm",
+      "低 2 mm",
+      "低 8 mm",
+      "高 14 mm"
+    ],
+    "answer": 1,
+    "solution": "裝設日有一個初始高差，後續不能只報其變化量。兩棟在各自裝設日狀態之外又差異下沉 11−3＝8 mm，新樓初始高 6 mm，故期末相對高差是 6−8＝−2 mm，新樓反而低 2 mm。這裡未套任何整修容許值。",
+    "explanation": "裝設日有一個初始高差，後續不能只報其變化量。兩棟在各自裝設日狀態之外又差異下沉 11−3＝8 mm，新樓初始高 6 mm，故期末相對高差是 6−8＝−2 mm，新樓反而低 2 mm。這裡未套任何整修容許值。",
+    "optionExplanations": [
+      "差異下沉大於原高差，方向最後會反轉。",
+      "正確：期末帶號高差為 −2 mm。",
+      "低 8 mm 只是相對高差的變化，漏了初始高差。",
+      "14 mm 把向下的差異沉陷錯當抬高。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA HRT-15-080 Ch. 2：Service Limit State Design Procedures and Criteria",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/bridge/15080/002.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-959",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 959,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎變形服務性",
+    "question": "同跨兩支點實測後續均下沉，結構本身及貼附的重力排水管均緩慢跟隨支點。原排水由 A 流向 B，兩點高差為 B 低 24 mm，水平距離 8 m。題設後續 A 下沉 30 mm、B 下沉 6 mm，暫不計管自重撓度。只判斷期末幾何坡度。",
+    "options": [
+      "仍由 A 向 B，原坡不變",
+      "變成由 B 向 A 下坡 0.30%",
+      "兩點期末同高，原題定幾何坡失去",
+      "由 A 向 B 的坡加倍成 0.60%"
+    ],
+    "answer": 2,
+    "solution": "原 B 比 A 低 24 mm。後續 A 又比 B 多下沉 24 mm，恰好抵銷原高差，因此兩端在期末同高。這表示題定幾何坡度為零，若要判定排水能力仍應進一步查看中間線形、局部下凹與管路實物。",
+    "explanation": "原 B 比 A 低 24 mm。後續 A 又比 B 多下沉 24 mm，恰好抵銷原高差，因此兩端在期末同高。這表示題定幾何坡度為零，若要判定排水能力仍應進一步查看中間線形、局部下凹與管路實物。",
+    "optionExplanations": [
+      "比較了初始坡卻未計入兩端不同的沉陷量。",
+      "兩者的差恰抵銷，尚未反轉成相反坡。",
+      "正確：兩個帶號變化恰抵銷，期末高差為零。",
+      "若 B 比 A 多下沉才會增加既有下坡。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA HRT-15-080 Ch. 2：Service Limit State Design Procedures and Criteria",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/bridge/15080/002.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-960",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 960,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎變形服務性",
+    "question": "一處辦公樓連廊跨接新、舊兩棟獨立建築。鋼構承重梁一端是容許沿走道方向伸縮的滑移支承；題定已看到支承表面仍能滑動。但連廊門扇在長期差異沉陷後刮碰門框。何者應優先核對？",
+    "options": [
+      "門框、牆板、門扇各自依附的構架及竪向相對位移，不能用水平伸縮能力替代",
+      "既然能水平滑動，門扇刮碰必定與變形無關",
+      "把通道水平伸縮量直接當竪向淨空裕度",
+      "刮碰證明滑支承一定已完全鎖死"
+    ],
+    "answer": 0,
+    "solution": "支承可沿一方向滑動，不表示能容納別方向的差異沉陷，更不表示所有裝修均隨同一構架移動。需釐清門扇、框與門檻跟隨的支承系統及各自參考點，確認竪向差量如何關閉間隙，再排除製作及施工公差。",
+    "explanation": "支承可沿一方向滑動，不表示能容納別方向的差異沉陷，更不表示所有裝修均隨同一構架移動。需釐清門扇、框與門檻跟隨的支承系統及各自參考點，確認竪向差量如何關閉間隙，再排除製作及施工公差。",
+    "optionExplanations": [
+      "正確：方向與支承參照皆應分開查，正確。",
+      "水平自由度存在不排除竪向相容問題。",
+      "水平行程與竪向淨空是不同方向的設計量。",
+      "有干涉不等於滑動支承失效，題設甚至觀察到可滑動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA HRT-15-080 Ch. 2：Service Limit State Design Procedures and Criteria",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/bridge/15080/002.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-961",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 961,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土壤與結構互制",
+    "question": "題定一種經驗 SSI 反應譜理想化，比較固定基底等效週期 0.60 s 與柔性基底週期 0.95 s。兩者模式質量相同且先只查指定相同阻尼：譜上兩點偽加速度分別 0.52g、0.59g。何者是依這個單一模式的正確判讀？",
+    "options": [
+      "週期延長一律降低慣性需求",
+      "採固定基底與柔性基底的平均譜值才能比較",
+      "質量相同，所以加速度峰值必相同",
+      "指定譜上柔性點的偽加速度較高，不能用週期較長就判斷需求下降"
+    ],
+    "answer": 3,
+    "solution": "基礎變柔時週期可延長，但指定譜不是每段都隨週期下降。本題按相同阻尼讀得柔性模型 0.59g 高於固定模型 0.52g；比較量是譜上模式需求，若要判整棟需求還需檢核模式形狀、阻尼和其他反應。",
+    "explanation": "基礎變柔時週期可延長，但指定譜不是每段都隨週期下降。本題按相同阻尼讀得柔性模型 0.59g 高於固定模型 0.52g；比較量是譜上模式需求，若要判整棟需求還需檢核模式形狀、阻尼和其他反應。",
+    "optionExplanations": [
+      "「受柔化減震」不能脫離給定譜段直接成立。",
+      "兩個點各對應不同模型，取平均會抹掉要比較的差。",
+      "同質量不意味不同週期取得同譜值。",
+      "正確：應按題給譜形讀值，柔性點較高。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 12-917-21《Soil-Structure Interaction for Building Structures》",
+        "url": "https://www.nist.gov/publications/soil-structure-interaction-building-structures"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-962",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 962,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓板振動服務性",
+    "question": "同一會議區在場內以 4 人齊步作理想化振動測試。題定每人的同頻廣義力振幅為 25 N，甲節奏同步同相，乙為四人分四等相位（0°、90°、180°、270°）。僅比較所指定的一階諧波合力振幅。",
+    "options": [
+      "甲 25 N、乙 25 N",
+      "甲 100 N、乙 50 N",
+      "甲乙都 100 N",
+      "甲 100 N、乙 0 N"
+    ],
+    "answer": 3,
+    "solution": "同頻諧波須以相位向量加總。甲四人同相，合振幅 4×25＝100 N；乙有 0° 與 180° 一對、90° 與 270° 一對，各自抵銷，合振幅為零。這只表示該指定諧波的理想抵銷，不代表實際樓面在所有頻率完全不振動。",
+    "explanation": "同頻諧波須以相位向量加總。甲四人同相，合振幅 4×25＝100 N；乙有 0° 與 180° 一對、90° 與 270° 一對，各自抵銷，合振幅為零。這只表示該指定諧波的理想抵銷，不代表實際樓面在所有頻率完全不振動。",
+    "optionExplanations": [
+      "甲可四人相加；乙亦不是留下某一人的完整力。",
+      "在題定四等相位下兩對反向都抵銷，不剩 50 N。",
+      "兩種相位關係不同，僅甲可把幅值全相加。",
+      "正確：按諧波相位做向量加總，得 100 與 0 N。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal｜Walking-Induced Vibration of Steel-Framed Floors",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/1151/1150"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-963",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 963,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓板振動服務性",
+    "question": "鋼樓板的同頻率受迫振態，測得甲工位加速度為 0.014 m/s²，乙工位 0.021 m/s²；兩位置的主振態形狀值絕對值分別 0.40、0.60。題定單一模態占優，兩工位同時量測且方向相同。將頻帶內峰值除以各自形狀值後，判讀何者合理？",
+    "options": [
+      "兩者等效模態加速度幅皆為 0.035 m/s²，差異符合位置因素",
+      "甲較大，因形狀值較小",
+      "乙較大 1.5 倍，因把量得幅值直接比作模態幅值",
+      "兩者皆為 0.020 m/s²"
+    ],
+    "answer": 0,
+    "solution": "單一模態近似下，某點的帶內加速度幅是該點振形幅乘共同的模態加速度幅。因此甲的 0.014／0.40 與乙的 0.021／0.60 都是 0.035 m/s²。不能把靠近反節點處局部量到的高幅值當成整體的模態量不同。",
+    "explanation": "單一模態近似下，某點的帶內加速度幅是該點振形幅乘共同的模態加速度幅。因此甲的 0.014／0.40 與乙的 0.021／0.60 都是 0.035 m/s²。不能把靠近反節點處局部量到的高幅值當成整體的模態量不同。",
+    "optionExplanations": [
+      "正確：兩位置回算一致，與題定同一模式相容。",
+      "形狀較小並不直接造成反算後較大，應依數值相除。",
+      "1.5 是兩點的實測振幅比，還含振形不同。",
+      "這個共同數值不是兩者的正確商。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal｜Walking-Induced Vibration of Steel-Framed Floors",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/1151/1150"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-964",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 964,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓板振動服務性",
+    "question": "某樓板使用者投訴上方活動室走跳造成震動。量測顯示事件只在活動室使用時發生。工程師欲驗證隔壁閱覽室的感知反應，哪一種安排能最直接分辨跨房傳遞與原地感受？",
+    "options": [
+      "只量活動室振動最大點，將它當作任一房間同一值",
+      "在活動荷載與受影響工位同步記錄，核對時間與方向並分別報告兩位置幅值",
+      "只量樓板跨中靜撓度，將其換算成使用者反應",
+      "只在活動室空置時量兩點，不需要同步活動資料"
+    ],
+    "answer": 1,
+    "solution": "振動服務性關心擾動的來源、傳遞路徑與實際受體位置。同步的現地記錄能把活動事件與閱覽室反應配對，並保留各位置的反應、方向及時間；單點最大值或靜撓度無法證明兩房的動態輸入與輸出關係。",
+    "explanation": "振動服務性關心擾動的來源、傳遞路徑與實際受體位置。同步的現地記錄能把活動事件與閱覽室反應配對，並保留各位置的反應、方向及時間；單點最大值或靜撓度無法證明兩房的動態輸入與輸出關係。",
+    "optionExplanations": [
+      "跨房傳遞後的幅值不必跟來源點相同。",
+      "正確：同步比對來源及受體才可辨識活動相關的傳遞。",
+      "靜撓度無法表示步行與走跳的動態頻率及振幅。",
+      "空場背景可供比較，卻不能單獨回答活動事件造成的傳遞。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Kentucky｜鋼構樓板步行振動與精密儀器實測研究",
+        "url": "https://uknowledge.uky.edu/ce_etds/34/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-965",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 965,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓板振動服務性",
+    "question": "某較高頻鋼樓板做腳步響應驗證。一次實際腳步的題定力脈衝持續 0.12 s；研究者將同樣總衝量都濃縮為理想瞬時力，不改支承或人體位置。若目標模態自然週期約 0.10 s，何者較合理？",
+    "options": [
+      "只要衝量相同，模態振幅不依賴時間形狀",
+      "脈衝時間與目標週期同量級，不應不經驗證等同極短力脈衝",
+      "較高頻率一定完全感受不到腳步力",
+      "只需提高靜載強度便可修正此輸入近似"
+    ],
+    "answer": 1,
+    "solution": "衝量等同極短脈衝只在施力時間遠短於相關振動週期時較有理由。這裡 0.12 s 和 0.10 s 同量級，受力期間結構可能已有顯著運動，力脈衝波形及其頻帶分量會影響模態響應，應保留時程或先驗證簡化。",
+    "explanation": "衝量等同極短脈衝只在施力時間遠短於相關振動週期時較有理由。這裡 0.12 s 和 0.10 s 同量級，受力期間結構可能已有顯著運動，力脈衝波形及其頻帶分量會影響模態響應，應保留時程或先驗證簡化。",
+    "optionExplanations": [
+      "同總衝量不保證在有限施力時間有同一頻帶成分。",
+      "正確：與週期同量級時，需核實時間歷程近似。",
+      "較高頻不是完全免疫於踏步動力。",
+      "靜承載提升不能修正動態力的時間歷程假設。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal｜Walking-Induced Vibration of Steel-Framed Floors",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/1151/1150"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-966",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 966,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓板振動服務性",
+    "question": "樓板尖峰活動設計比較兩情境。場地 X 主要是短暫單次踏步間隔很長；場地 Y 則步頻長時間接近一個低阻尼振態，且相位在活動中持續。哪種判斷較好？",
+    "options": [
+      "只要單次腳步峰值力相同，兩場地的振動反應必相同",
+      "Y 可能出現連續有效能量輸入及振幅累積，應與 X 的孤立瞬態分別分析",
+      "X 的每個腳步必然比 Y 的全部活動更不利",
+      "Y 的振態不能出現自由衰減，所以不需阻尼資料"
+    ],
+    "answer": 1,
+    "solution": "短暫的單次踏步多表現為一次受激後的自由衰減；接近振態頻率且相位持續的給力則可能每次補入能量，累積到有限的響應。需按持續時間、頻帶和阻尼判讀，不能單比每一步的峰值力，也不能不加條件斷定哪一個峰值較大。",
+    "explanation": "短暫的單次踏步多表現為一次受激後的自由衰減；接近振態頻率且相位持續的給力則可能每次補入能量，累積到有限的響應。需按持續時間、頻帶和阻尼判讀，不能單比每一步的峰值力，也不能不加條件斷定哪一個峰值較大。",
+    "optionExplanations": [
+      "相同單次峰力未描述施力頻率與時間。",
+      "正確：連續供能和孤立衰減是兩種不同反應情境。",
+      "沒有兩種歷時反應的數據，不能宣告 X 一律更差。",
+      "活動終止仍可能自由衰減，阻尼也影響持續期的反應。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal｜Walking-Induced Vibration of Steel-Framed Floors",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/1151/1150"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-967",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 967,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓板振動服務性",
+    "question": "相鄰兩個空間共用一片鋼樓板。辦公室使用人對短暫樓板加速度有容忍度，隔壁的實驗室配置廠商另以特定頻帶的運轉速度限制校驗的敏感儀器。選用振動判讀量時何者適當？",
+    "options": [
+      "兩區皆只檢核人體加速度容許值",
+      "兩區皆只檢核儀器廠商速度限制",
+      "先確認各受體所要求的物理量、頻帶、位置及資料處理，分別比較",
+      "只把每個位置的位移峰值換成跨長百分比即可"
+    ],
+    "answer": 2,
+    "solution": "人體感受和精密儀器正常作業所對應的振動度量可不同，並常規定不同頻帶、方向與加權方式。若廠商要求運轉速度，必須按約定量測條件判讀儀器所在處，而人體用途仍依其相應判準，不宜將一方門檻移植給另一方。",
+    "explanation": "人體感受和精密儀器正常作業所對應的振動度量可不同，並常規定不同頻帶、方向與加權方式。若廠商要求運轉速度，必須按約定量測條件判讀儀器所在處，而人體用途仍依其相應判準，不宜將一方門檻移植給另一方。",
+    "optionExplanations": [
+      "人體門檻不能直接證明儀器可維持精度。",
+      "儀器門檻不見得是人體舒適所需的度量。",
+      "正確：以各受體的需求選定正確計量及位置。",
+      "靜式跨長比沒有處理頻率或速度要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Kentucky｜鋼構樓板步行振動與精密儀器實測研究",
+        "url": "https://uknowledge.uky.edu/ce_etds/34/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-968",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 968,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓板振動服務性",
+    "question": "一片樓板的小振幅竣工測試在踢腳隔間完成前記錄到低衰減，完成後在相同測點重測衰減較快。題定尚未能區分是隔間、接縫或新增家具的作用。對驗算未來可能拆除隔間的開放式配置，哪項合理？",
+    "options": [
+      "在未來各種布置一律認列目前高阻尼",
+      "以目前量到的頻率相同就可證實阻尼不變",
+      "以較快衰減估現況，對可能拆除的配置另做阻尼敏感度或重新驗測",
+      "較快衰減必已明確證實全部來自隔間且永久保留"
+    ],
+    "answer": 2,
+    "solution": "衰減量是特定振幅、布置與連接狀態下的系統反應。隔間拆除、家具重排或接縫改變後未必保留同等能量耗散，因此現況試驗可校核現況，未來配置則應明確設定敏感度或實測，勿把一次量測當成所有工況不變的材料常數。",
+    "explanation": "衰減量是特定振幅、布置與連接狀態下的系統反應。隔間拆除、家具重排或接縫改變後未必保留同等能量耗散，因此現況試驗可校核現況，未來配置則應明確設定敏感度或實測，勿把一次量測當成所有工況不變的材料常數。",
+    "optionExplanations": [
+      "未來布置不一定維持裝修帶來的耗能。",
+      "頻率與阻尼分別反映不同的動力特性。",
+      "正確：區分可接受的現況辨識與未來配置的不確定性。",
+      "現有資訊不能唯一歸因於隔間，且拆除本身就改變條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal｜Walking-Induced Vibration of Steel-Framed Floors",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/1151/1150"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-969",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 969,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓板振動服務性",
+    "question": "某長走道人步事件按同一振態沿路傳遞。題定模態形狀在走道中點換號，已在已知腳步時刻量得每一步的實際力；分析者卻把路線所有點的模態形狀先取絕對值才算廣義荷載。對所問一階振態的歷時反應，何者合理？",
+    "options": [
+      "取絕對值是正確轉換，因所有行人都向下踏",
+      "形狀負號決定變形方向與廣義功，應保持符號並按實際時序",
+      "因中點換號，樓層所有模態都不會被行人激振",
+      "各腳力峰值相同時，路徑位置及時序皆不重要"
+    ],
+    "answer": 1,
+    "solution": "即使竪向腳力方向一直相同，它投影到指定振型的廣義力仍乘以接觸點的帶號形狀值。跨越節線會使該投影方向改變，與腳步時序共同影響後續相加或抵銷，故不能把絕對值替代模態形狀來跑歷時。",
+    "explanation": "即使竪向腳力方向一直相同，它投影到指定振型的廣義力仍乘以接觸點的帶號形狀值。跨越節線會使該投影方向改變，與腳步時序共同影響後續相加或抵銷，故不能把絕對值替代模態形狀來跑歷時。",
+    "optionExplanations": [
+      "物理力方向相同，並不等於投影到振態的方向相同。",
+      "正確：保留步進位置、帶號振形與相位時序，符合模型。",
+      "振形在某點換號只描述指定振態，不表示全部都被抵銷。",
+      "相同腳力峰值可因位置和時序得到不同反應。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal｜Walking-Induced Vibration of Steel-Framed Floors",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/1151/1150"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-970",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 970,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓板振動服務性",
+    "question": "同一樓板有一跨計畫增加橫梁作振動改善，工程師的估算只有第一振態頻率比原案提高，尚未求有效模態質量、振態位置與步頻內相關諧波。哪項判讀符合理解？",
+    "options": [
+      "第一頻率一升高就一律通過舒適",
+      "只需查看靜態撓度減少，不必找觀測點",
+      "保留改案為可比選項，但應更新荷載與振態資料後再驗證目標位置的反應",
+      "第一頻率提高必降低全部振態有效質量"
+    ],
+    "answer": 2,
+    "solution": "提高剛度可能將主頻避開某些激振頻帶，也可能移入其他步行諧波，且質量、形狀和實際輸出位置都可能一併改變。只知道第一頻率升高尚不能推得目標處的加速度或速度符合作用要求，應完成適用的振動服務性評估。",
+    "explanation": "提高剛度可能將主頻避開某些激振頻帶，也可能移入其他步行諧波，且質量、形狀和實際輸出位置都可能一併改變。只知道第一頻率升高尚不能推得目標處的加速度或速度符合作用要求，應完成適用的振動服務性評估。",
+    "optionExplanations": [
+      "頻率與可感振幅之間沒有單一必然關係。",
+      "靜態撓度不能替代動態振幅與頻率的驗證。",
+      "正確：還需要影響步行激振及目標反應的其餘資料。",
+      "有效模態質量依質量分布與振形，未必同向改變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal｜Walking-Induced Vibration of Steel-Framed Floors",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/1151/1150"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ];
