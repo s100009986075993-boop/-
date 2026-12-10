@@ -196320,5 +196320,3725 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1444",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1444,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "入口嵌入式地墊｜凹槽總深",
+    "question": "大廳入口凹槽底至完成地坪量得 24 mm。核准地墊連背墊總厚 19 mm，下方必須保有至少 3 mm 的指定墊托；題設另用 3.5 mm 找平層且各層疊合。只按尺寸如何判讀？",
+    "options": [
+      "總厚 25.5 mm，高出地坪 1.5 mm，需在核准程序調整",
+      "總厚正好 24 mm，因凹槽尺寸決定完工厚度",
+      "總厚 19 mm，因只計地墊面材",
+      "總厚 22.5 mm，低於地坪 1.5 mm"
+    ],
+    "answer": 0,
+    "solution": "凹槽有效深度要容納同一位置所有疊層，包括背墊已計入的十九毫米、指定墊托三毫米及找平層三點五毫米。總計二十五點五，超出凹槽二十四而上凸一點五。不能只驗地墊本體尺寸，也不得把必須保有的墊托任意減薄。",
+    "explanation": "凹槽有效深度要容納同一位置所有疊層，包括背墊已計入的十九毫米、指定墊托三毫米及找平層三點五毫米。總計二十五點五，超出凹槽二十四而上凸一點五。不能只驗地墊本體尺寸，也不得把必須保有的墊托任意減薄。",
+    "optionExplanations": [
+      "正確：加總給定的所有實體層再比凹槽。",
+      "凹槽深度不會自動改變各實體層厚度。",
+      "只考慮被放入的一種構件。",
+      "漏掉至少三毫米墊托。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 48 13：入口地墊、格柵、支承及框件施工",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2048%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1445",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1445,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "入口嵌入式地墊｜框口平面定形",
+    "question": "圖面的入口墊槽是矩形，但石材鋪完後兩個相對角的直角條件有疑義；拉兩邊長度都等於圖示，工班立刻要按矩形下料。何者較好？",
+    "options": [
+      "核對成品框口的對角、各邊及四角形狀，聯絡製作方考慮核准配合",
+      "用分格照片比例估四角，不必現地量",
+      "把地墊一律切成較深的倒角，位置不限",
+      "兩邊長度到位就可證明四角均正"
+    ],
+    "answer": 0,
+    "solution": "矩形地墊框的長和寬正確，也可能有歪斜或角部突出，令墊模組卡緊或在角處留縫。應查實際完成槽口的幾何與成品框頂標高，配合製造商認可的量測表確認再製作，避免用圖示矩形去硬套非矩形的實物。",
+    "explanation": "矩形地墊框的長和寬正確，也可能有歪斜或角部突出，令墊模組卡緊或在角處留縫。應查實際完成槽口的幾何與成品框頂標高，配合製造商認可的量測表確認再製作，避免用圖示矩形去硬套非矩形的實物。",
+    "optionExplanations": [
+      "正確：查真正決定成品能否放進去的完成尺寸。",
+      "照片不能取代精確的實地量測。",
+      "擅自倒角會影響框邊配合和局部間隙。",
+      "邊長單獨不能證明框口方正。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 48 13：入口地墊、格柵、支承及框件施工",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2048%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1446",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1446,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "入口嵌入式地墊｜行走方向與加工軸",
+    "question": "可捲地墊的料單由製造商按與入口主要行走方向成直角的桿件確認「橫向寬」。方形槽可把面墊旋轉四分之一圈放進去；放入後外框仍齊。交接前應查什麼？",
+    "options": [
+      "依背面可讀印刷字朝上便算合格",
+      "按核准詳圖查桿件相對主要行走方向及清潔起捲方向，不只看放得進去",
+      "方形墊無方向，因此四種角度均等效",
+      "只量洞口兩個直角，不核對主要來向"
+    ],
+    "answer": 1,
+    "solution": "有容易收捲清潔的導桿或表面刮痕組合時，布置方向可能與使用者跨越及維護方向都相關。方形幾何讓面墊可在多個角度進框，但不等於這些角度都保留核准用途，會驗時應把門的行走軸和維護位置一起核對。",
+    "explanation": "有容易收捲清潔的導桿或表面刮痕組合時，布置方向可能與使用者跨越及維護方向都相關。方形幾何讓面墊可在多個角度進框，但不等於這些角度都保留核准用途，會驗時應把門的行走軸和維護位置一起核對。",
+    "optionExplanations": [
+      "背印未必是施工識別標記。",
+      "正確：核對兩種主要功能的實際方向。",
+      "方正外形不能證明功能方向相同。",
+      "角度與來向的相對關係需要另外查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 48 13：入口地墊、格柵、支承及框件施工",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2048%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1447",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1447,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "入口嵌入式地墊｜集水區與粉塵槽",
+    "question": "本案有兩處相同外觀的嵌入墊：室外過渡區需要核准排水槽，室內乾區只作集塵。製作單寫同一個槽型，未列排水介面。點交人員應怎麼做？",
+    "options": [
+      "指定所有室內外都加集水而不檢討出口",
+      "只要槽口能拿起，就算兩區都符合排水",
+      "依核准圖逐區核對排水、集塵與相關接口，不用外觀同款當作同功能",
+      "把外側墊換為更厚布毛便可免排水"
+    ],
+    "answer": 2,
+    "solution": "可掀起格柵只表示可接近凹槽，不能證明外部過渡空間已有排放水分的有效路徑。兩區可能用相似面件但底槽構造不同。應核對外段集水與排放有無落在核准細部，乾區則查集塵與清潔條件是否維持。",
+    "explanation": "可掀起格柵只表示可接近凹槽，不能證明外部過渡空間已有排放水分的有效路徑。兩區可能用相似面件但底槽構造不同。應核對外段集水與排放有無落在核准細部，乾區則查集塵與清潔條件是否維持。",
+    "optionExplanations": [
+      "不看出口不能建立有效排水。",
+      "能拆洗與排水有出口是不同功能。",
+      "正確：按實際使用與設計逐區分辨。",
+      "厚布不替代規格所需排水接口。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 48 13：入口地墊、格柵、支承及框件施工",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2048%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1448",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1448,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "入口嵌入式地墊｜鄰接地材的界面",
+    "question": "門廳入口地墊框先按石材完成面定高；另一側後來改為比石材面低 5 mm 的薄地材，施工班仍準備用同一框頂標高不調整。應如何查？",
+    "options": [
+      "依新地材完成面重查各邊過渡，提請核准合適的接口構造",
+      "把靠薄材的外框貼同色標籤即視為通過",
+      "原石材側還平，其他邊都不必核對",
+      "加長門把可解決地坪過渡"
+    ],
+    "answer": 0,
+    "solution": "地墊框是不同地坪完成面的交界，原一側標高通過不能證明改變側仍有平順過渡。新材料表面低五毫米時要確認實際框邊尺寸與行走界面，依設計核准採合適調整或過渡配件，不能為了維持原高而掩蓋凸差。",
+    "explanation": "地墊框是不同地坪完成面的交界，原一側標高通過不能證明改變側仍有平順過渡。新材料表面低五毫米時要確認實際框邊尺寸與行走界面，依設計核准採合適調整或過渡配件，不能為了維持原高而掩蓋凸差。",
+    "optionExplanations": [
+      "正確：重新核對變更影響的所有邊。",
+      "同色不能改變完成面之間的落差。",
+      "只查未變更的一側，會漏掉新差異。",
+      "門把尺寸與地坪框的凸差無關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 48 13：入口地墊、格柵、支承及框件施工",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2048%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1449",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1449,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "入口嵌入式地墊｜跨框時的局部受荷",
+    "question": "大廳墊面中央腳踩穩固，移動行李車經過框與墊交界時卻見局部下沉，門框不干涉。正式點交需補查哪個情況？",
+    "options": [
+      "只換踏面顏色，再試走正常成人",
+      "梯段級高，不用看框與墊之接觸",
+      "只量中央材料厚度，因局部下沉可以忽略",
+      "查框邊底部是否按核准構造得到連續支承，並於核准荷重情境確認過渡"
+    ],
+    "answer": 3,
+    "solution": "框與墊交界處的輪載不同於人在中央踩踏，周邊支承不完整可能使接觸面局部變形。應先從框沿與凹槽邊的實際配合找原因，再依准許的負荷通行方式查整個過渡。外觀或只測中央都無法覆蓋所見弱點。",
+    "explanation": "框與墊交界處的輪載不同於人在中央踩踏，周邊支承不完整可能使接觸面局部變形。應先從框沿與凹槽邊的實際配合找原因，再依准許的負荷通行方式查整個過渡。外觀或只測中央都無法覆蓋所見弱點。",
+    "optionExplanations": [
+      "換色與局部受力關係無直接連結。",
+      "不在題定故障的位置或工項。",
+      "中央已穩固，仍可能在周邊不合。",
+      "正確：對應局部實際作用和輪子越界的狀況。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 48 13：入口地墊、格柵、支承及框件施工",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2048%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1450",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1450,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "入口嵌入式地墊｜備用面材磨耗辨識",
+    "question": "維護清冊暫寫「銀色桿件」；同系列有一種乾式刮塵插條及另一種吸水織物插條，兩者皆裝在銀色桿上。應補列什麼使日後不至誤換？",
+    "options": [
+      "只有銀色供應商名即可",
+      "列出各區實際插條的型號、布置位置及相容桿件，並附核准替換方式",
+      "把兩種面材混存，讓清潔人員按顏色判斷",
+      "只記每箱數量，不記用途"
+    ],
+    "answer": 1,
+    "solution": "銀色描述的是兩類產品共用的桿件外觀，不能分辨接觸鞋底的材料及其功能。應保留刮塵、吸水插條的識別、區位及配套換件資料，並分開點交；否則可能雖可裝入，仍改變本案原本規劃的清潔作用。",
+    "explanation": "銀色描述的是兩類產品共用的桿件外觀，不能分辨接觸鞋底的材料及其功能。應保留刮塵、吸水插條的識別、區位及配套換件資料，並分開點交；否則可能雖可裝入，仍改變本案原本規劃的清潔作用。",
+    "optionExplanations": [
+      "廠商名稱不會區分同系列產品。",
+      "正確：在維護時可以精確對應原實物構造。",
+      "外觀相同時顏色不是可靠識別。",
+      "數量對補料有用但不提供相容性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 48 13：入口地墊、格柵、支承及框件施工",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2048%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1451",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1451,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "入口嵌入式地墊｜有效刮除段",
+    "question": "本案以入口走向計兩段有效刮塵長度：門外 1.25 m、內側 1.62 m。但兩段相對位置量有 0.28 m 算在同一過門區，契約規定該段只能算一次。要求有效至少 2.65 m，何者正確？",
+    "options": [
+      "2.59 m，少 0.06 m",
+      "2.59 m，超過 0.06 m",
+      "2.87 m，超過 0.22 m",
+      "2.31 m，少 0.34 m"
+    ],
+    "answer": 0,
+    "solution": "依題意，兩段相加並不能直接算作總有效行程，因為過門部分有零點二八公尺在兩張量測表都計入。從一點二五加一點六二後扣一次重疊，得二點五九公尺，比本案下限少零點零六。這是依指定走向的幾何單項核對，不是效能試驗。",
+    "explanation": "依題意，兩段相加並不能直接算作總有效行程，因為過門部分有零點二八公尺在兩張量測表都計入。從一點二五加一點六二後扣一次重疊，得二點五九公尺，比本案下限少零點零六。這是依指定走向的幾何單項核對，不是效能試驗。",
+    "optionExplanations": [
+      "正確：從合計扣一次，並正確比較下限。",
+      "數值正確，但把不足誤當超出。",
+      "漏扣已重複的共用段。",
+      "將重疊長度扣了兩次。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 48 13：入口地墊、格柵、支承及框件施工",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2048%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1452",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1452,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "入口嵌入式地墊｜鋪位與門落鎖",
+    "question": "門廳的地墊可放在兩種接近的凹槽，原規格在關閉使用中的門扇底下仍須保留指定淨空。新墊中央平順，但門扇近閉合時刮到一處毛面。該處框頂標高恰好在規格。怎麼辦？",
+    "options": [
+      "只試開門到中點，已經通過就可交付",
+      "先剪去所有茸面，再依情況加回材料",
+      "框標高符合即表示門不可能接觸墊面",
+      "用實際絨毛層最高點與門扇完整行程復查，協調核准構造避免刮擦"
+    ],
+    "answer": 3,
+    "solution": "框頂是地墊介面尺寸之一，但毛面可能在部分位置高於框或接觸扇底。題設規格關注的是使用行程淨空，應查實際成品最高點和刮擦位置及門向，再核准必要調整，不能只用框資料替代門與墊完整搭配。",
+    "explanation": "框頂是地墊介面尺寸之一，但毛面可能在部分位置高於框或接觸扇底。題設規格關注的是使用行程淨空，應查實際成品最高點和刮擦位置及門向，再核准必要調整，不能只用框資料替代門與墊完整搭配。",
+    "optionExplanations": [
+      "近閉合已知有磨擦，僅試中點漏掉問題。",
+      "擅自剪毛可能破壞成品構造和耐用性。",
+      "框高合格不能推知毛面最高點。",
+      "正確：直接核對使用中真正相互干涉的構件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 48 13：入口地墊、格柵、支承及框件施工",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2048%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1453",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1453,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "入口嵌入式地墊｜鋁框背面保護",
+    "question": "本案核准嵌入鋁框在接觸水泥質固定材的隱蔽面須有原廠相容保護。外露面陽極色澤正常，工班擬用正面照片代替隱蔽面處理的驗收。何者合理？",
+    "options": [
+      "依供料資料及現地在覆埋前查接觸水泥材的實際鋁面和指定保護",
+      "正面噴漆較厚就可以取消隱蔽面處理",
+      "只量框口長度，即可驗收兩種表面",
+      "正面色澤一樣，可推定背面都已處理"
+    ],
+    "answer": 0,
+    "solution": "外露面陽極外觀和背面接觸水泥質材料時使用的保護，對應兩個不同區域與查驗目標。即使正面色澤符合，也不表示埋入面已有規定處理。應在外框就位與覆埋前查明實體部位、供料做法及相容材料紀錄。",
+    "explanation": "外露面陽極外觀和背面接觸水泥質材料時使用的保護，對應兩個不同區域與查驗目標。即使正面色澤符合，也不表示埋入面已有規定處理。應在外框就位與覆埋前查明實體部位、供料做法及相容材料紀錄。",
+    "optionExplanations": [
+      "正確：趁界面可見時查成品與材料配套。",
+      "正面更厚不會覆蓋隱蔽面。",
+      "框口長度是尺寸資料，不是保護處理證據。",
+      "正面外觀不能證實背部接觸介面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 48 13：入口地墊、格柵、支承及框件施工",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2048%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1454",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1454,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "入口嵌入式地墊｜單片維護重量",
+    "question": "大廳原規劃四片面墊各可單件進行核准清潔。為讓縫線更少，改案提出把四片做成一片，剛好使用同總量材料。維護單位規格限制可獨立拿起的單件重量。何者適當？",
+    "options": [
+      "只把整片的外觀縫線畫回去就能當作分片",
+      "先核對新單片重量及實際拿起、搬運路徑是否符合維護規格",
+      "材料總量不變，任何單片重量也不會變",
+      "件數變少即代表更好清潔，可不查重量"
+    ],
+    "answer": 1,
+    "solution": "同一總量可以分配成多個較輕的片件或集中成一個較重的片件，兩者對維護人員的取放及通行要求不同。變更分片時不能只有外觀比較，應核對整片重量、取放的方法和寬度等條件，確定不會失去原先已核准的維護功能。",
+    "explanation": "同一總量可以分配成多個較輕的片件或集中成一個較重的片件，兩者對維護人員的取放及通行要求不同。變更分片時不能只有外觀比較，應核對整片重量、取放的方法和寬度等條件，確定不會失去原先已核准的維護功能。",
+    "optionExplanations": [
+      "畫線不能把實體分開。",
+      "正確：同時檢視實際手持負荷與可操作路徑。",
+      "總量相同不能保證每一件重量相同。",
+      "整片變重可能更難清潔，不是只看件數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 48 13：入口地墊、格柵、支承及框件施工",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2048%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1455",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1455,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "入口嵌入式地墊｜保護與框口放行",
+    "question": "金屬地墊框已就位，槽底後續仍有粉塵較多的石材修邊。工程規定框與槽口先驗後需保護，面墊留到粉塵作業完成才放入。哪個順序正確？",
+    "options": [
+      "先交屋後再檢查粉塵是否進槽",
+      "記錄框槽驗收及保護，清理槽口並完成污染工項後再按規格置墊",
+      "面墊先打開當成修邊的接塵布",
+      "用保護膜直接當作最終面墊"
+    ],
+    "answer": 1,
+    "solution": "把正式面墊當成施工接塵材料，可能使其堵塞或磨傷，也會蓋住先前待查驗的凹槽。應先確認框、槽與需要保護的邊緣，完成其他會污染的作業後再清理實際基面與安放成品，最後復核配合。",
+    "explanation": "把正式面墊當成施工接塵材料，可能使其堵塞或磨傷，也會蓋住先前待查驗的凹槽。應先確認框、槽與需要保護的邊緣，完成其他會污染的作業後再清理實際基面與安放成品，最後復核配合。",
+    "optionExplanations": [
+      "交屋後才查不是題定的施工控制。",
+      "正確：把查驗、保護與正式放入依序完成。",
+      "正式地墊不能隨意當施工保護材。",
+      "臨時膜不具本案地墊的功能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 48 13：入口地墊、格柵、支承及框件施工",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2048%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1456",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1456,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "入口嵌入式地墊｜模組合計留縫",
+    "question": "一槽沿橫向要排兩塊可單獨取起的地墊模組。槽口實寬 2,015 mm，兩塊各 1,000 mm；題設中縫固定需 4 mm，剩餘同分給兩邊。相同兩側實際各為何？",
+    "options": [
+      "15 mm",
+      "5.5 mm",
+      "7.5 mm",
+      "11 mm"
+    ],
+    "answer": 1,
+    "solution": "兩塊先占二千毫米，槽口二千零十五毫米尚餘十五毫米。中縫要占四毫米，剩十一毫米分配兩側，等分得五點五。實際安裝還要依各型製品允許的拆卸、公差和適配要求查驗，不能把這個幾何數字當成整組功能已合格。",
+    "explanation": "兩塊先占二千毫米，槽口二千零十五毫米尚餘十五毫米。中縫要占四毫米，剩十一毫米分配兩側，等分得五點五。實際安裝還要依各型製品允許的拆卸、公差和適配要求查驗，不能把這個幾何數字當成整組功能已合格。",
+    "optionExplanations": [
+      "十五未扣中縫也未分側。",
+      "正確：扣中縫再分配得到每側五點五。",
+      "漏扣固定中縫，直接平分十五。",
+      "這是兩側合計，不是每側。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 48 13：入口地墊、格柵、支承及框件施工",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2048%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1457",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1457,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "入口嵌入式地墊｜插條起訖方向標記",
+    "question": "本案核准一套地墊有靠外牆的刮塵端和向內走的吸水端，在對稱框口內可放成兩種方向。清潔組在試放已正確辨認兩種面條，還需配合什麼避免交付後整套轉反？",
+    "options": [
+      "以今日照片的左側定義室外端，不需紀錄拍攝方向",
+      "只保留一張袋裝色票就好",
+      "在成品與清潔清冊對應外側端、室內方向及拆洗後復位位置",
+      "把吸水與刮塵全部當作同一種用途"
+    ],
+    "answer": 2,
+    "solution": "即使已知兩種面條的材質，整塊對稱地墊也可能在回裝時完全反向，讓入口前段與後段功能對調。應用現地可辨的參照物或核准標記，把外側端、入內方向與維護回裝方式連上，避免只有外觀識別而欠缺方位資料。",
+    "explanation": "即使已知兩種面條的材質，整塊對稱地墊也可能在回裝時完全反向，讓入口前段與後段功能對調。應用現地可辨的參照物或核准標記，把外側端、入內方向與維護回裝方式連上，避免只有外觀識別而欠缺方位資料。",
+    "optionExplanations": [
+      "照片左右隨拍攝方向會改變。",
+      "色票無法指定安裝朝向。",
+      "正確：以可重複辨認的現地基準維持原功能順序。",
+      "功能有別，不應混成一類點交。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 48 13：入口地墊、格柵、支承及框件施工",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2048%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1458",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1458,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯踏鼻｜踏面深度與產品量測",
+    "question": "完成後兩相鄰踏鼻水平投影之差量得 274 mm。本案設計查驗要求按此兩投影量的踏深至少 280 mm；型錄所列金屬踏鼻上片寬為 58 mm。如何記錄？",
+    "options": [
+      "不合格，踏深是 274 減 58 得 216 mm",
+      "不合格，題定踏深仍為 274 mm，短少 6 mm",
+      "合格，274 加 58 得 332 mm",
+      "合格，因踏鼻上片材質具止滑紋"
+    ],
+    "answer": 1,
+    "solution": "題定踏深是相鄰前緣投影間的水平尺寸，現場已按該定義量得二百七十四毫米。踏鼻的上片是組裝在每級表面的產品尺寸，不可無條件再計入或扣除。和本案下限二百八十毫米比較，實際短少六毫米。",
+    "explanation": "題定踏深是相鄰前緣投影間的水平尺寸，現場已按該定義量得二百七十四毫米。踏鼻的上片是組裝在每級表面的產品尺寸，不可無條件再計入或扣除。和本案下限二百八十毫米比較，實際短少六毫米。",
+    "optionExplanations": [
+      "上片的固定寬不應額外從定義好的尺寸減除。",
+      "正確：直接用完成投影間距與下限比較。",
+      "把表面配件的寬重複加進踏深。",
+      "止滑性與踏深是各自的查驗項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 05 51 00：金屬樓梯、踏面及階鼻施工",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1459",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1459,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯踏鼻｜接邊厚度相容",
+    "question": "同一樓梯有兩種材質的踏面：上段為核准地毯及墊層，下段為較薄的硬質面材。本案兩段均用嵌接型階鼻，廠商為這兩種構造提供不同厚度選項。怎樣選較合適？",
+    "options": [
+      "只比較鼻條內嵌帶的顏色",
+      "用相同鼻條厚度較能保證每段平順",
+      "兩段都選最厚，表面較結實就可",
+      "按兩段完成層厚度選核准配套，分別驗證與相鄰面的平順過渡"
+    ],
+    "answer": 3,
+    "solution": "階鼻的接邊高度應與相鄰完成踏面形成核准過渡。不同踏面構造的總厚度不一，即便梯級的基材相同，產品接邊深度也可能需要不同。應按各段核准型式和現地完成面查證，不能把一致的鼻條厚度當作必然平順。",
+    "explanation": "階鼻的接邊高度應與相鄰完成踏面形成核准過渡。不同踏面構造的總厚度不一，即便梯級的基材相同，產品接邊深度也可能需要不同。應按各段核准型式和現地完成面查證，不能把一致的鼻條厚度當作必然平順。",
+    "optionExplanations": [
+      "色澤不代表接邊型式符合。",
+      "相同鼻條不能補償面材總厚差。",
+      "較厚的型式可能在較薄地材形成突出。",
+      "正確：分段按實際完工條件驗證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gradus：樓梯踏鼻安裝指引及系列配件",
+        "url": "https://www.gradus.com/download/stair-edgings-installation-guidelines"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1460",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1460,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯踏鼻｜止滑帶是否連續",
+    "question": "樣板要求引入式止滑帶從踏鼻上面延伸到前緣轉折，讓腳剛接觸前緣就踩到指定材料；正式件只有在鼻條後方留有同色止滑帶。何者恰當？",
+    "options": [
+      "顏色同即表示止滑材功能相同",
+      "不符合本案核准位置，依首接觸部位與連續型式重查",
+      "先把所有踏前緣塗同色，視同已有指定的止滑帶",
+      "比上片的總寬足夠便可不驗前緣"
+    ],
+    "answer": 1,
+    "solution": "本案把止滑帶放到踏鼻先接觸的位置是具體功能要求，後退的帶材雖可和前緣同色，仍不在要求的接觸部位。查驗須依核准截面和樣板辨認實際止滑材在哪一段，不能從配色或上片寬度推定功能完整。",
+    "explanation": "本案把止滑帶放到踏鼻先接觸的位置是具體功能要求，後退的帶材雖可和前緣同色，仍不在要求的接觸部位。查驗須依核准截面和樣板辨認實際止滑材在哪一段，不能從配色或上片寬度推定功能完整。",
+    "optionExplanations": [
+      "顏色沒有建立材料或位置等效。",
+      "正確：控制實際配置及初始接觸面。",
+      "油漆顏色不會自動提供指定條材。",
+      "上片總寬不表示止滑材料到達前緣。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gradus DDXT4：階鼻表面止滑材料延伸至踏步前緣",
+        "url": "https://www.gradus.com/ddxt4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1461",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1461,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯踏鼻｜外廓與支承空隙",
+    "question": "踏鼻型材完工後線條平直，但剖面試查發現座件跨過一個局部缺口，型材部分未得到本案指定的連續支承。最合宜的處理為何？",
+    "options": [
+      "把止滑帶換成淺色讓缺口更不明顯",
+      "把這一級的支承驗收移到整段樓梯平直度項內",
+      "按核准細部補查底部基材及接觸條件，不用外觀代替支承",
+      "看起來平直就可證明座件已固定"
+    ],
+    "answer": 2,
+    "solution": "平直是成品外觀和幾何的一項，底座的實際接觸及連續支承又是載荷傳遞的另一項。局部跨空可能造成使用中的變形或異響，應查明缺口範圍，依核准工法調整基面和座件後再同時複核外觀與支承。",
+    "explanation": "平直是成品外觀和幾何的一項，底座的實際接觸及連續支承又是載荷傳遞的另一項。局部跨空可能造成使用中的變形或異響，應查明缺口範圍，依核准工法調整基面和座件後再同時複核外觀與支承。",
+    "optionExplanations": [
+      "顏色不能處理基面缺失。",
+      "把兩項合併會丟失局部接觸證據。",
+      "正確：保留隱蔽支承這項獨立查驗。",
+      "筆直不表示受力接觸完整。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gradus：樓梯踏鼻安裝指引及系列配件",
+        "url": "https://www.gradus.com/download/stair-edgings-installation-guidelines"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1462",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1462,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯踏鼻｜側封帽與突出",
+    "question": "某踏鼻的外側靠暴露側邊，不貼側牆。原核准樣件這側配收束端件；現場只用直切型材結尾，未裝端件，外露一個銳端。何者合適？",
+    "options": [
+      "測完每階級高即可跳過端部",
+      "裝同色膠帶長期遮住外露銳端即可",
+      "依核准配件或經審查的等效詳圖做收束並查不應有的突出",
+      "因人多走樓梯中央，端部可不管"
+    ],
+    "answer": 2,
+    "solution": "踏鼻在外露側的收束可能保護材料切口並讓可接近邊緣不出現銳端。中間區域的平順或級高通過，不足以替端件驗收。應恢復核准形狀、固定和不突出要求，再視成品合規與否，不可只以臨時膠帶遮掩。",
+    "explanation": "踏鼻在外露側的收束可能保護材料切口並讓可接近邊緣不出現銳端。中間區域的平順或級高通過，不足以替端件驗收。應恢復核准形狀、固定和不突出要求，再視成品合規與否，不可只以臨時膠帶遮掩。",
+    "optionExplanations": [
+      "級高和銳端是不同項目。",
+      "膠帶不是題定的經核准耐久端件。",
+      "正確：處理端部幾何又保留核准材證。",
+      "中央行走不能排除可接觸的外露邊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gradus：樓梯踏鼻安裝指引及系列配件",
+        "url": "https://www.gradus.com/download/stair-edgings-installation-guidelines"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1463",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1463,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯踏鼻｜外觀反光及對比",
+    "question": "本案踏鼻需與踏面明顯區別，以便使用人看出前緣。樣板的暗色嵌條在暖光時清楚，但樓梯正式照明的掠射光使某些角度反光與踏面接近。如何查驗？",
+    "options": [
+      "只看材色色卡即確認在所有情況都能辨識",
+      "把燈關掉，光不反射便代表交屋後也相符",
+      "油漆沿梯面亂畫線以消除反光",
+      "由實際上下梯視角在正常照明驗證前緣可辨，再審查需否調整表面組合"
+    ],
+    "answer": 3,
+    "solution": "踏鼻與踏面對比不只由色票決定，完成面的光澤及光源方向也可能使特定視角辨識度下降。應在平時使用的照明與接近方向查樣板，記錄有問題的位置和角度，按核准程序評估材質、反射或照明界面。",
+    "explanation": "踏鼻與踏面對比不只由色票決定，完成面的光澤及光源方向也可能使特定視角辨識度下降。應在平時使用的照明與接近方向查樣板，記錄有問題的位置和角度，按核准程序評估材質、反射或照明界面。",
+    "optionExplanations": [
+      "色票單看不反映使用中的反光。",
+      "熄燈與日常使用光線不同。",
+      "任意塗畫不是核准的前緣處理。",
+      "正確：以使用條件查明是否能辨認位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gradus DDXT4：階鼻表面止滑材料延伸至踏步前緣",
+        "url": "https://www.gradus.com/ddxt4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1464",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1464,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯踏鼻｜成品替換影響鄰級",
+    "question": "同一既有梯段本批只換第 3 級的前緣板。替代件使第 3 級整個踏面完成高增加 4 mm，第 2、4 級高程不變。按由第 2 級向上到第 4 級計算，相鄰兩個級高的改變如何？",
+    "options": [
+      "第 2 至 3 級減少 4 mm，第 3 至 4 級增加 4 mm",
+      "第 2 至 3 級增加 4 mm，第 3 至 4 級減少 4 mm",
+      "總高不變，因此兩個級高都不變",
+      "兩個相鄰級高都增加 4 mm"
+    ],
+    "answer": 1,
+    "solution": "相鄰級高是上級完成高減下級完成高。第三級提高時，由第二級升到它變高四毫米；再由它升到不變的第四級，後一階反而減少四毫米。雖然第二至第四總高不變，單階仍受影響，所以更換後需按實際完成面重新查驗。",
+    "explanation": "相鄰級高是上級完成高減下級完成高。第三級提高時，由第二級升到它變高四毫米；再由它升到不變的第四級，後一階反而減少四毫米。雖然第二至第四總高不變，單階仍受影響，所以更換後需按實際完成面重新查驗。",
+    "optionExplanations": [
+      "把上行的減法方向對調。",
+      "正確：抬高共用中間點，前後兩段分別異向改變。",
+      "總和不變不能推知每一分項不變。",
+      "抬高中間點不能同時增加兩側高差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 05 51 00：金屬樓梯、踏面及階鼻施工",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1465",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1465,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯踏鼻｜先後停檢位置",
+    "question": "新樓梯的踏鼻固定件會被核准止滑面條完全遮住；工程要求交付前可證明每級指定的固定位置。施工順序如何排最適當？",
+    "options": [
+      "完成後只數整段長度，不必證實件位",
+      "先上覆條，靠旁邊完工照片補證",
+      "固定完成、覆條前逐級查核並留對應照片，再覆以面條",
+      "讓不同工班各拍任一級，即視為逐級查驗"
+    ],
+    "answer": 2,
+    "solution": "固定件在止滑條裝好後會不可見，施工時應停在仍能查位置、連接及底座接觸的階段。逐級標示和存檔能把隱蔽驗收連到最終成品，避免完工後拆卸才能驗證。整段尺寸和抽取不明照片不能支持題設逐級證據。",
+    "explanation": "固定件在止滑條裝好後會不可見，施工時應停在仍能查位置、連接及底座接觸的階段。逐級標示和存檔能把隱蔽驗收連到最終成品，避免完工後拆卸才能驗證。整段尺寸和抽取不明照片不能支持題設逐級證據。",
+    "optionExplanations": [
+      "總長不是固定件的位置證明。",
+      "外觀證據看不到已遮蔽的固定件。",
+      "正確：使查驗停在可見且完成固定的時點。",
+      "任擇一級不具有逐級追溯性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 05 51 00：金屬樓梯、踏面及階鼻施工",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1466",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1466,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯踏鼻｜彈性面材與插條切縫",
+    "question": "樓梯收料單另列一批嵌條與踏鼻本體。兩批嵌條顏色和面寬相同，但其中一種底側卡肋多一條；供應商說用力壓入即可共用。何者正確？",
+    "options": [
+      "磨掉卡肋，讓所有條料都能放進任何槽",
+      "以原廠配套的背肋、槽型及替換程序核對，未證明前不混配",
+      "只查顏色，不用看底肋位置",
+      "尺寸能勉強放入就可代替"
+    ],
+    "answer": 1,
+    "solution": "可更換踏鼻嵌條的背肋決定如何在槽中定位與保持，表面寬度一致不代表兩種配套可混用。強行壓入或磨去肋可能使嵌條失去正常固定或完成平整，應以產品同系列的槽型與核准跨用資料確認再進場。",
+    "explanation": "可更換踏鼻嵌條的背肋決定如何在槽中定位與保持，表面寬度一致不代表兩種配套可混用。強行壓入或磨去肋可能使嵌條失去正常固定或完成平整，應以產品同系列的槽型與核准跨用資料確認再進場。",
+    "optionExplanations": [
+      "破壞卡肋可能使固定機制失效。",
+      "正確：按完整配套查受力與維護。",
+      "背肋雖隱蔽卻是實際工作界面。",
+      "能放進去並不是可牢固保持的證明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gradus：樓梯踏鼻安裝指引及系列配件",
+        "url": "https://www.gradus.com/download/stair-edgings-installation-guidelines"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1467",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1467,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯踏鼻｜成品編號貼標",
+    "question": "一座樓梯共有 14 支全寬鼻條和 2 支在平台轉折處使用的短件。核准點交規定每支都有一個位置標號，短件還各要一個左右識別碼。到貨已有 16 個位置標號及 1 個左右碼。另要補什麼？",
+    "options": [
+      "補四個位置標號，不需另加左右碼",
+      "位置標號已足，仍缺一個左右碼",
+      "補一個位置標號，即已符合全部",
+      "補兩個位置標號及一個左右碼"
+    ],
+    "answer": 1,
+    "solution": "件數為十四加二共十六，因此十六個位置標號已滿足每支一個的規定。兩個特殊短件各自還須一個方向標識，共需要兩個，眼下只有一個，尚缺一個方向碼。不同種類識別的功能不同，不能以額外位置碼替代補件。",
+    "explanation": "件數為十四加二共十六，因此十六個位置標號已滿足每支一個的規定。兩個特殊短件各自還須一個方向標識，共需要兩個，眼下只有一個，尚缺一個方向碼。不同種類識別的功能不同，不能以額外位置碼替代補件。",
+    "optionExplanations": [
+      "位置號不能取代短件方向識別。",
+      "正確：各類依題設分開計數，缺一個方向碼。",
+      "位置標號不缺，所缺的是左右方向識別。",
+      "多報位置標號缺口。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 05 51 00：金屬樓梯、踏面及階鼻施工",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1468",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1468,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯踏鼻｜踏前緣精修批次",
+    "question": "同款鼻條有一批出廠時含完整前側止滑片，另一批只預留槽待現場裝。批號標記仍可追溯。安裝前品質記錄宜怎麼排序？",
+    "options": [
+      "分批確認出廠與現裝功能件責任，查真正完成狀態後按梯段簽收",
+      "把兩種批次混放後做一件樣板即代表所有支已組好",
+      "只數每箱鼻條支數，忽略有無止滑片",
+      "用槽內灰塵顏色決定是否完工"
+    ],
+    "answer": 0,
+    "solution": "兩種來料外廓可能一樣，但有無止滑片會改變現場責任與真正交付狀態。應先用可追溯批號區分，對需要現裝的一批確認相容件及完成證據，再把各段連回實際安裝位置。不能用產品數量合格當作使用所需的配件已備齊。",
+    "explanation": "兩種來料外廓可能一樣，但有無止滑片會改變現場責任與真正交付狀態。應先用可追溯批號區分，對需要現裝的一批確認相容件及完成證據，再把各段連回實際安裝位置。不能用產品數量合格當作使用所需的配件已備齊。",
+    "optionExplanations": [
+      "正確：把來源、實體完成狀態及施工責任串聯。",
+      "隨機一件不能替所有支驗證不同責任。",
+      "件數不能驗證止滑介面曾按規格組裝。",
+      "灰塵和配件完整性無必然關聯。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gradus DDXT4：階鼻表面止滑材料延伸至踏步前緣",
+        "url": "https://www.gradus.com/ddxt4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1469",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1469,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯踏鼻｜行走方向及局部凸出",
+    "question": "一座樓梯上行看不出踏前緣與相鄰踏面的凸出，但下行走近第一級時腳尖會碰到其異常凸口。哪份額外紀錄較能支持修正？",
+    "options": [
+      "給使用者加一張提醒紙，免查實物凸出",
+      "只查樓梯下方收納櫃的尺寸",
+      "在可安全檢查的狀態記錄異常級及實測截面，核對並複驗上下行方向的核准過渡條件",
+      "只用上行順暢作為每階均無問題證明"
+    ],
+    "answer": 2,
+    "solution": "使用者上下方向不同，接觸踏前緣的角度與位置也會變。單向順暢已被下行觀察反例否定，應用可安全檢查的方法取得受阻級的局部截面和凸出位置，查驗其與原核准型材及相鄰踏面的關係，再按實際功能復查。",
+    "explanation": "使用者上下方向不同，接觸踏前緣的角度與位置也會變。單向順暢已被下行觀察反例否定，應用可安全檢查的方法取得受阻級的局部截面和凸出位置，查驗其與原核准型材及相鄰踏面的關係，再按實際功能復查。",
+    "optionExplanations": [
+      "警示不能取消修正已知成品缺陷的必要。",
+      "櫃體不在本案接觸界面。",
+      "正確：記錄可重複的問題位置與核准界面。",
+      "上行一種狀態不能驗證下行。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 05 51 00：金屬樓梯、踏面及階鼻施工",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1470",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1470,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯踏鼻｜施工後保護覆帶",
+    "question": "原核准階鼻有特定止滑表面。但裝修班為保護成品暫貼表面平滑且可移除的保護膜，目前仍在每階前緣。工程即將開放走道；點交需如何處理？",
+    "options": [
+      "膜完整表示正式使用更安全",
+      "用膜表面的觸感確認止滑條本體耐用",
+      "依產品與保護程序在開放前移除覆膜，查實際踏面及殘膠",
+      "延長膜使用來降低磨耗，不用再查核"
+    ],
+    "answer": 2,
+    "solution": "臨時膜會讓鞋底接觸的材料不同於已核准的止滑面，也可能翹起或留黏著物。本案要求點交正常使用狀態，應在施工保護工作結束後按允許的方法去膜，確認指定表面露出及未受污染，而不是把膜上使用當作最終驗收。",
+    "explanation": "臨時膜會讓鞋底接觸的材料不同於已核准的止滑面，也可能翹起或留黏著物。本案要求點交正常使用狀態，應在施工保護工作結束後按允許的方法去膜，確認指定表面露出及未受污染，而不是把膜上使用當作最終驗收。",
+    "optionExplanations": [
+      "保護完整不等於適合作為止滑完成面。",
+      "膜面觸感不是踏鼻止滑材的性質。",
+      "正確：恢復實際使用界面後查證。",
+      "延長保護可能讓未驗證的表面存在。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gradus DDXT4：階鼻表面止滑材料延伸至踏步前緣",
+        "url": "https://www.gradus.com/ddxt4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1471",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1471,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯踏鼻｜止滑表層與指定量測",
+    "question": "本案廠端資料同時列三個測點的寬度：止滑嵌條實際露出 23、24、25 mm；型材外廓每處是 58 mm。若規格要求每點露出的止滑材料至少 24 mm（含等號），該項怎麼判？",
+    "options": [
+      "三點均合格，型材外廓都超過 24 mm",
+      "只要至少一點達標即可全部合格",
+      "平均 24 mm，三點可以同時放行",
+      "一點低於要求，另兩點達標，不可用總寬或平均掩蓋"
+    ],
+    "answer": 3,
+    "solution": "本題逐點控制的是有止滑作用的露出寬度，不是整支型材的外廓，所以二十三毫米比要求小一，二十四達標，二十五也達標。平均雖然恰為二十四，但題沒有准許平均後放行，應留下不符合位置並依核准程序改正。",
+    "explanation": "本題逐點控制的是有止滑作用的露出寬度，不是整支型材的外廓，所以二十三毫米比要求小一，二十四達標，二十五也達標。平均雖然恰為二十四，但題沒有准許平均後放行，應留下不符合位置並依核准程序改正。",
+    "optionExplanations": [
+      "五十八並非所要求的止滑材料露出寬。",
+      "題定每點，而非至少一點。",
+      "平均達標掩蓋逐點短少。",
+      "正確：正確分辨外廓、各點和平均三者。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gradus DDXT4：階鼻表面止滑材料延伸至踏步前緣",
+        "url": "https://www.gradus.com/ddxt4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1276",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1276,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "在同一簡化空間，麥克風收講者聲音近似自由場直達波。將講者與麥克風間距由0.80 m縮短為0.40 m，擴聲的喇叭、麥克風到喇叭的路徑其餘不變。保持同樣送入會場的語音，前級增益理想上可調低約多少？",
+    "options": [
+      "6 dB",
+      "9 dB",
+      "3 dB",
+      "12 dB"
+    ],
+    "answer": 0,
+    "solution": "自由場聲壓近似反比於距離，間距減半會使麥克風收到的直達聲加倍，約增加20 log₁₀2＝6 dB。為維持同一輸出可減少約6 dB電增益，並非關閉或移動喇叭。",
+    "explanation": "自由場聲壓近似反比於距離，間距減半會使麥克風收到的直達聲加倍，約增加20 log₁₀2＝6 dB。為維持同一輸出可減少約6 dB電增益，並非關閉或移動喇叭。",
+    "optionExplanations": [
+      "正確：把聲壓因距離減半的倍率換成電增益調整。",
+      "此值需要大於2倍的聲壓變化。",
+      "3 dB對應功率比約2而不是聲壓加倍。",
+      "相當於聲壓變4倍，題給的距離比只有2。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Shure｜Audio Systems Guide for Meetings and Conferences",
+        "url": "https://content-files.shure.com/publications/educationalPublications/en/audio-systems-guide-for-meetings-and-conferences.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1277",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1277,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "同一會議室的多支麥克風靈敏度和聲學路徑近似。題給簡化潛在聲學增益公式，額外開啟的麥克風會造成10 log₁₀(N₂/N₁) dB的增益餘裕折減。開放通道由2支增為8支，折減最接近多少？",
+    "options": [
+      "6 dB",
+      "3 dB",
+      "4 dB",
+      "12 dB"
+    ],
+    "answer": 0,
+    "solution": "簡化公式使用的是開啟數量之比，8÷2＝4，10 log₁₀4約6.02 dB。這是題設均等聲路的餘裕比較，不是所有會議室的固定實測值。",
+    "explanation": "簡化公式使用的是開啟數量之比，8÷2＝4，10 log₁₀4約6.02 dB。這是題設均等聲路的餘裕比較，不是所有會議室的固定實測值。",
+    "optionExplanations": [
+      "正確：用支數比4代入對數式。",
+      "3 dB約對應開啟數量加倍。",
+      "直接把支數比4當成dB不符定義。",
+      "誤用聲壓比的20倍係數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Shure｜Audio Systems Guide for Meetings and Conferences",
+        "url": "https://content-files.shure.com/publications/educationalPublications/en/audio-systems-guide-for-meetings-and-conferences.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1278",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1278,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "某教學擴音系統有強烈回授，且測出一條主要路徑由單一監聽喇叭進入麥克風。若換用後方正軸靈敏度最低的理想心形指向麥克風，在講者的位置固定下，哪種安排最能針對已辨認路徑？",
+    "options": [
+      "將喇叭移到靠近拾音面而不改輸出",
+      "讓喇叭聲主要從低靈敏方向進入麥克風",
+      "使擾動聲來向接近拾音正軸",
+      "增加其他不使用的麥克風同時開啟"
+    ],
+    "answer": 1,
+    "solution": "指向性麥克風可使某方向來聲較少被拾取。題目已指出單一路徑和理想後方低靈敏度，故應配對喇叭來向與低靈敏方向；實際效果還受反射與頻率影響。",
+    "explanation": "指向性麥克風可使某方向來聲較少被拾取。題目已指出單一路徑和理想後方低靈敏度，故應配對喇叭來向與低靈敏方向；實際效果還受反射與頻率影響。",
+    "optionExplanations": [
+      "靠近拾音面可能增大回授的聲壓。",
+      "正確：依題給拾音圖讓主要回授路徑被衰減。",
+      "正軸通常最靈敏，反會提高該路徑的耦合。",
+      "增加開放通道不能針對已辨認的喇叭路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Shure｜Audio Systems Guide for Meetings and Conferences",
+        "url": "https://content-files.shure.com/publications/educationalPublications/en/audio-systems-guide-for-meetings-and-conferences.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1279",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1279,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "教室測試時，講者麥克風未開而背景底噪穩定；打開其電增益到某點，短促敲擊最初沒有明顯尾聲，卻在揚聲器出現自行維持的尖聲，移遠舞台喇叭後消失。哪個機制最接近？",
+    "options": [
+      "窗玻璃透光率升高改變聲速",
+      "音訊繞行於喇叭與麥克風的迴路，特定頻率的迴路增益足以自持",
+      "每個聲源本身在無輸入時都會放大所有頻率",
+      "門縫的空氣氣密改變引起直流訊號"
+    ],
+    "answer": 1,
+    "solution": "有聲音進入麥克風後，經放大由喇叭播放，又被麥克風拾取，形成閉合迴路。當某頻率的增益與相位條件可維持該迴路，就可能產生持續回授；改變喇叭位置可改變此路徑。",
+    "explanation": "有聲音進入麥克風後，經放大由喇叭播放，又被麥克風拾取，形成閉合迴路。當某頻率的增益與相位條件可維持該迴路，就可能產生持續回授；改變喇叭位置可改變此路徑。",
+    "optionExplanations": [
+      "光學量不是此音響迴路的控制因素。",
+      "正確：尖聲在改變音響耦合後出現或消失，符合回授。",
+      "回授可能集中於特定頻帶，並不需每個聲源自發增益。",
+      "題給現象隨音響條件而非門縫變動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Shure｜Audio Systems Guide for Meetings and Conferences",
+        "url": "https://content-files.shure.com/publications/educationalPublications/en/audio-systems-guide-for-meetings-and-conferences.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1280",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1280,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "某室內講堂錄音在強音節出現平坦截頂。檢查波形顯示麥克風前級輸出已截頂，數位混音總推桿後方的指示卻保有12 dB餘裕。若要消除最早的失真，何者適當？",
+    "options": [
+      "先降低過載前級的增益或查輸入衰減，再重設後段聲級",
+      "增加總限幅器的壓縮量，保留前級設定",
+      "調低總推桿，保留前級設定",
+      "只更換後排喇叭，使同一截頂訊號更平均"
+    ],
+    "answer": 0,
+    "solution": "波形截頂發生在前級，後段即使還有電平餘裕，也只能把已失真的訊號改大或改小。應在最早過載的一級恢復峰值餘裕，再核對後端有足夠輸出來維持正常使用聲級。",
+    "explanation": "波形截頂發生在前級，後段即使還有電平餘裕，也只能把已失真的訊號改大或改小。應在最早過載的一級恢復峰值餘裕，再核對後端有足夠輸出來維持正常使用聲級。",
+    "optionExplanations": [
+      "正確：先針對過載來源，再重設下游可用聲級。",
+      "限幅器在過載點之後，無法回復已損失峰值。",
+      "只改後段推桿不能重建已被切去的波形。",
+      "喇叭覆蓋改善也不會讓截頂的波形恢復。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Shure｜Audio Systems Guide for Meetings and Conferences：Acoustic Echo Cancellation",
+        "url": "https://content-files.shure.com/publications/educationalPublications/en/audio-systems-guide-for-meetings-and-conferences.pdf#page=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1281",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1281,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "一個補聲分區的基準座已使主、輔喇叭直達聲同時到達。第二座位至主喇叭的距離比基準座少3.43 m，至補聲喇叭的距離比基準座多3.43 m；設備設定維持不變，聲速343 m/s。第二座位兩路到時差為何？",
+    "options": [
+      "主喇叭先到20 ms",
+      "輔喇叭先到10 ms",
+      "輔喇叭先到20 ms",
+      "同時到達"
+    ],
+    "answer": 0,
+    "solution": "第二座主路縮短3.43 m，主聲相對提前10 ms；輔路加長3.43 m，輔聲相對延後10 ms。原本相同的兩個到時向相反方向移動，因此主聲提前20 ms。",
+    "explanation": "第二座主路縮短3.43 m，主聲相對提前10 ms；輔路加長3.43 m，輔聲相對延後10 ms。原本相同的兩個到時向相反方向移動，因此主聲提前20 ms。",
+    "optionExplanations": [
+      "正確：兩路走時各改10 ms、方向相反，差20 ms。",
+      "忽略兩條聲程都變動，且把先到聲源判錯。",
+      "時間差大小正確，但較短的新主路先到。",
+      "同一組電子延遲只保證題設基準座的對時。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Shure｜Selection and Operation of Audio Signal Processors：Loudspeaker Time Alignment",
+        "url": "https://content-files.shure.com/Pubs/asp-selection-and-operation-of-audio-signal-processors/us_pro_audiosignalprocessor_ea.pdf#page=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1282",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1282,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "小型講堂在前區與後區裝兩組擴聲，某重疊座位單獨聽時每組都清楚，兩組同開卻在若干頻段出現深凹。為判斷是否為相干疊加，哪份資料最有用？",
+    "options": [
+      "每組喇叭的包裝重量及線長總和",
+      "各聲源單獨及合開時在同一座位的幅度與相位或脈衝響應",
+      "整座建築全年平均背景聲量",
+      "只查兩組擴大機的額定最大電功率"
+    ],
+    "answer": 1,
+    "solution": "同一訊號經兩條路徑抵達會隨頻率出現不同的相位差，可能相加或抵銷。單獨與同開的同點量測配合相位或時域資料，能辨認凹谷是否只在相干疊加時出現。",
+    "explanation": "同一訊號經兩條路徑抵達會隨頻率出現不同的相位差，可能相加或抵銷。單獨與同開的同點量測配合相位或時域資料，能辨認凹谷是否只在相干疊加時出現。",
+    "optionExplanations": [
+      "包裝重量不能預測到座位的相位關係。",
+      "正確：同點、同條件的分路與合路檢查可比對疊加機制。",
+      "年平均背景音不能重建兩路的相干性。",
+      "額定電功率與該座位的相位差沒有一一對應。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Meyer Sound｜MAPP 3D User Guide",
+        "url": "https://docs.meyersound.com/products/en/user-guide---mapp-3d.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1283",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1283,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "同一語音訊號經兩個理想點聲源傳至試聽點，聲壓振幅相等；其中一路只因多走0.686 m而落後，聲速343 m/s，沒有其他相位差。忽略反射，在正弦頻率由低向高掃描時，第一個理想抵銷頻率約為多少？",
+    "options": [
+      "250 Hz",
+      "1,000 Hz",
+      "125 Hz",
+      "500 Hz"
+    ],
+    "answer": 0,
+    "solution": "聲程差轉為時間差0.686÷343＝0.002 s。第一次抵銷發生於差半個週期，該週期為0.004 s、頻率為250 Hz。500 Hz時差一個完整週期，兩波反而同相。",
+    "explanation": "聲程差轉為時間差0.686÷343＝0.002 s。第一次抵銷發生於差半個週期，該週期為0.004 s、頻率為250 Hz。500 Hz時差一個完整週期，兩波反而同相。",
+    "optionExplanations": [
+      "正確：0.002秒正好是250 Hz的半週期。",
+      "此時相差兩個週期，非反相條件。",
+      "此頻率的週期0.008 s，時差為四分之一週期。",
+      "此時相差一個完整週期，非第一次抵銷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Meyer Sound｜MAPP 3D User Guide",
+        "url": "https://docs.meyersound.com/products/en/user-guide---mapp-3d.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1284",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1284,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "一個演講廳的補聲範圍位於後方，擴聲目標還要求語音定位盡量留在講台。方案已符合後座語音聲級；複核時要補哪項資料，而不能把「後區聲音夠大」當作定位成功？",
+    "options": [
+      "量聽眾位置的直達到時與相對聲級，並做對應的聽感檢查",
+      "只重測相同位置的穩態頻帶聲級，不量到時",
+      "只看全場平均A計權噪音",
+      "只比較各喇叭箱體正軸響應，不量座位"
+    ],
+    "answer": 0,
+    "solution": "定位與不同方向的先到訊號及其相對強度有關，單一聲級足夠並不證明聽起來來自講台。應在具代表性的聽眾席觀察各路到時和相對聲級，也要驗證實際聽感。",
+    "explanation": "定位與不同方向的先到訊號及其相對強度有關，單一聲級足夠並不證明聽起來來自講台。應在具代表性的聽眾席觀察各路到時和相對聲級，也要驗證實際聽感。",
+    "optionExplanations": [
+      "正確：同時驗證容易改變定位的時間、強度與聽者感受。",
+      "穩態聲級不分先到及後到的聲源。",
+      "平均噪音值無法辨認語音聲源方向。",
+      "軸上響應不是座位實際收到的先到和後到聲。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Shure｜Selection and Operation of Audio Signal Processors：Loudspeaker Time Alignment",
+        "url": "https://content-files.shure.com/Pubs/asp-selection-and-operation-of-audio-signal-processors/us_pro_audiosignalprocessor_ea.pdf#page=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1285",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1285,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "矩形講堂內兩組喇叭型式不同，資料各列軸向靈敏度相同。設計目標是避免把多餘聲能投向硬質側牆，又讓整片斜向座位在語音頻帶得到覆蓋。除了軸向靈敏度，最須比較哪一類資料？",
+    "options": [
+      "全場未分方向的平均音量",
+      "最大軸上輸出且不看偏軸",
+      "單一高頻測點的現場音量",
+      "各語音頻帶的偏軸指向圖與座區幾何"
+    ],
+    "answer": 3,
+    "solution": "軸向靈敏度只描述某個方向，不讓人得知不同頻帶偏離正軸後聲能如何減弱。由偏軸指向圖套用座區方向和側牆幾何，才可比較有效覆蓋與非目標區的輻射。",
+    "explanation": "軸向靈敏度只描述某個方向，不讓人得知不同頻帶偏離正軸後聲能如何減弱。由偏軸指向圖套用座區方向和側牆幾何，才可比較有效覆蓋與非目標區的輻射。",
+    "optionExplanations": [
+      "未分方向的平均值不能辨認多餘聲能投射到何處。",
+      "軸上資料不描述座位和牆面的偏軸方向。",
+      "單一點和單一頻段不能代表覆蓋範圍。",
+      "正確：直接對應座區、反射壁面及各頻帶方向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Meyer Sound｜MAPP 3D User Guide",
+        "url": "https://docs.meyersound.com/products/en/user-guide---mapp-3d.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1286",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1286,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "一次講堂靜室脈衝量測在同一座位測得前50 ms能量為0.80個相對單位，50 ms後為0.20。音響調整後前段仍為0.80、後段降為0.10。兩次C50定義為10 log₁₀（前段能量／後段能量）。C50改善約多少？",
+    "options": [
+      "9.0 dB",
+      "6.0 dB",
+      "1.0 dB",
+      "3.0 dB"
+    ],
+    "answer": 3,
+    "solution": "前後能量比由0.80÷0.20＝4增加到0.80÷0.10＝8，改善量是10 log₁₀(8÷4)約3 dB。題目問兩次指標差而非後一次單獨約9 dB的讀值。",
+    "explanation": "前後能量比由0.80÷0.20＝4增加到0.80÷0.10＝8，改善量是10 log₁₀(8÷4)約3 dB。題目問兩次指標差而非後一次單獨約9 dB的讀值。",
+    "optionExplanations": [
+      "此值接近調整後的C50，不是兩次差值。",
+      "此值接近調整前的C50，不是差值。",
+      "把能量變化比例直接當dB，未取對數。",
+      "正確：把兩次能量比的倍數2換成dB。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rakerd、Hunter、Berardi、Bottalico｜Assessing the Acoustic Characteristics of Rooms",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6375510/"
+      },
+      {
+        "title": "ASHA｜Assessing the Acoustic Characteristics of Rooms（原始量測文章）",
+        "url": "https://pubs.asha.org/doi/10.1044/persp3.SIG19.8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1287",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1287,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "同一場地的兩個座區經相同方法測得相近C50；比較結果前，甲區關閉空調，乙區開啟正常服務的空調，該區背景噪音明顯升高。若要比較空調運轉時實際語音傳遞，何者合理？",
+    "options": [
+      "另在相同實際運轉條件核對背景噪音、語音聲級及STI",
+      "相近C50已等於相近的各頻帶訊雜比",
+      "只需把空調關閉，然後直接宣布實際使用一定相同",
+      "只比較喇叭尺寸就能知道乙區情況"
+    ],
+    "answer": 0,
+    "solution": "C50比較到時早、晚的聲能分配，不能單靠它代替實際語音與背景噪音的相對關係。問的是空調正常使用下的傳遞，應在一致且代表使用的條件下補量噪音、語音與適用的可懂度指標。",
+    "explanation": "C50比較到時早、晚的聲能分配，不能單靠它代替實際語音與背景噪音的相對關係。問的是空調正常使用下的傳遞，應在一致且代表使用的條件下補量噪音、語音與適用的可懂度指標。",
+    "optionExplanations": [
+      "正確：依題意把設備運轉與可懂度量測納入比較。",
+      "早晚能量比並不等同訊雜比。",
+      "關機條件可做診斷，不能當作正常使用證據。",
+      "尺寸不能判定座位的噪音或到時結構。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rakerd、Hunter、Berardi、Bottalico｜Assessing the Acoustic Characteristics of Rooms",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6375510/"
+      },
+      {
+        "title": "ASHA｜Assessing the Acoustic Characteristics of Rooms（原始量測文章）",
+        "url": "https://pubs.asha.org/doi/10.1044/persp3.SIG19.8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1288",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1288,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "一間多功能教室的講師麥克風和遠端會議為不同設備。室內聽眾聽到講師聲很清楚，但遠端參與者聽到延遲後重複的自己的聲音；調低室內擴聲後重複聲減弱。首先應檢查哪個路徑？",
+    "options": [
+      "遠端下行的播放聲是否再被本地收音送回線路，及回音消除參考是否正確",
+      "投影顏色是否未校正",
+      "加大講師麥克風增益是否能把回音蓋住",
+      "是否需把錄影器頻率偏移直接當作音響延遲"
+    ],
+    "answer": 0,
+    "solution": "遠端語音由本地喇叭播出後，若再進入本地麥克風上行，遠端就可能聽到自己的延遲聲。應檢查下行、上行耦合及以何路訊號供回音消除判斷，不先把問題歸到現地語音聲級。",
+    "explanation": "遠端語音由本地喇叭播出後，若再進入本地麥克風上行，遠端就可能聽到自己的延遲聲。應檢查下行、上行耦合及以何路訊號供回音消除判斷，不先把問題歸到現地語音聲級。",
+    "optionExplanations": [
+      "正確：能解釋遠端自聲回傳與降低本地播放音量的關聯。",
+      "顏色不能生成語音延遲。",
+      "擴大麥克風可能同時放大被拾到的喇叭回傳。",
+      "沒有證據顯示錄影器是所聽到回傳的聲路。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Shure｜Audio Systems Guide for Meetings and Conferences：Acoustic Echo Cancellation",
+        "url": "https://content-files.shure.com/publications/educationalPublications/en/audio-systems-guide-for-meetings-and-conferences.pdf#page=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1289",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1289,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "會議室在建築驗收時用可移動教學聲源測到後排可聽；日常改用固定講台與擴聲系統時，座位前方有部分調高的分隔設備。若要驗收日常使用狀態，應重做哪組量測？",
+    "options": [
+      "只在空房對著天花測一次",
+      "只看空房的設計模型，不需要實測",
+      "按預定的講台、擴聲與分隔狀態，在代表座位比對可懂度與聲級",
+      "保持教學聲源位置與實際設備不同，其餘不需比對"
+    ],
+    "answer": 2,
+    "solution": "聲音傳輸與軟硬界面、聲源方向以及源到座位間的遮擋有關。原來移動聲源測試不能代表講台與音響系統加上分隔物後的實際狀態，需量到代表日常配置的座位表現。",
+    "explanation": "聲音傳輸與軟硬界面、聲源方向以及源到座位間的遮擋有關。原來移動聲源測試不能代表講台與音響系統加上分隔物後的實際狀態，需量到代表日常配置的座位表現。",
+    "optionExplanations": [
+      "單點對天花不能形成實際源到人的傳遞檢核。",
+      "模型是輔助，既有操作條件改變應做現場驗證。",
+      "正確：維持實際聲路與障礙配置，量到聽眾處結果。",
+      "改用不同位置會忽略本次要驗證的用途。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rakerd、Hunter、Berardi、Bottalico｜Assessing the Acoustic Characteristics of Rooms",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6375510/"
+      },
+      {
+        "title": "ASHA｜Assessing the Acoustic Characteristics of Rooms（原始量測文章）",
+        "url": "https://pubs.asha.org/doi/10.1044/persp3.SIG19.8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1290",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1290,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "一個座位錄到補聲直達峰比主喇叭直達峰晚4 ms。另用兩路相同距離的測試查出，補聲處理鏈較主路固定多11 ms，不是聲在空氣中的走時造成。若只比較兩條聲程的空氣傳播時間，何者正確？",
+    "options": [
+      "兩條聲程空氣傳播時間相同",
+      "補聲比主聲長7 ms",
+      "補聲比主聲短7 ms",
+      "補聲比主聲長15 ms"
+    ],
+    "answer": 2,
+    "solution": "晚到總差是補聲減主聲的電子差和空氣走時差相加。題給＋4 ms＝＋11 ms＋空氣差，所以空氣差為−7 ms；補聲雖總體晚到，空氣傳播一段反而較短。",
+    "explanation": "晚到總差是補聲減主聲的電子差和空氣走時差相加。題給＋4 ms＝＋11 ms＋空氣差，所以空氣差為−7 ms；補聲雖總體晚到，空氣傳播一段反而較短。",
+    "optionExplanations": [
+      "若空氣走時相同，實測總差應是11 ms。",
+      "大小正確，但補聲的空氣走時是較短。",
+      "正確：從實測總差扣去補聲鏈多出的電子延遲。",
+      "把電子差再相加，沒有分離電子與聲學延遲。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Shure｜Selection and Operation of Audio Signal Processors：Loudspeaker Time Alignment",
+        "url": "https://content-files.shure.com/Pubs/asp-selection-and-operation-of-audio-signal-processors/us_pro_audiosignalprocessor_ea.pdf#page=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1291",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1291,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "小型展演空間以同一講者做兩個測試。甲用線路輸出直送錄音，錄音清楚；乙從後排放一支麥克風收錄室內播放，背景噪音及早晚反射都錄進去。欲評估後排觀眾實際的語音清晰度，何者正確？",
+    "options": [
+      "要評估後排，麥克風應移到擴大機機櫃裡",
+      "乙收音可反映聲路，但還需核對麥克風與聽眾位置及量測方法",
+      "甲乙必相同，因講者相同",
+      "優先以甲錄音判定，線路越乾淨越能代表房間"
+    ],
+    "answer": 1,
+    "solution": "線路錄音反映供給擴聲的源訊號，尚未通過喇叭、室內反射與後排背景。位於後排的乙可反映實際傳遞路徑，但若要判定客觀指標，仍要符合量測位置及方法。",
+    "explanation": "線路錄音反映供給擴聲的源訊號，尚未通過喇叭、室內反射與後排背景。位於後排的乙可反映實際傳遞路徑，但若要判定客觀指標，仍要符合量測位置及方法。",
+    "optionExplanations": [
+      "機櫃不是聽眾位置，不能代表後排結果。",
+      "正確：區分訊號源品質與觀眾座位的傳輸品質。",
+      "相同源訊號可以經過不同的傳輸環境。",
+      "線路輸出繞過了欲評估的室內聲路。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rakerd、Hunter、Berardi、Bottalico｜Assessing the Acoustic Characteristics of Rooms",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6375510/"
+      },
+      {
+        "title": "ASHA｜Assessing the Acoustic Characteristics of Rooms（原始量測文章）",
+        "url": "https://pubs.asha.org/doi/10.1044/persp3.SIG19.8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1292",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1292,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "兩場語音測試中，參考訊號與座位聲級相同，但後排擴聲設備的動態處理在較弱音節出現可聽斷續。若規格要評估可懂度，哪項做法較妥？",
+    "options": [
+      "維持正確操作模式，依適用量測法檢查訊號斷續與STI，不以同一聲級代替",
+      "由設備面板顏色推定斷續原因",
+      "只增加測試訊號音量，使處理永不啟動",
+      "關閉正常使用的處理後，直接用結果替代日常驗收"
+    ],
+    "answer": 0,
+    "solution": "短暫消失的較弱音節可能改變語音包絡和辨識線索，而整體聲級仍可能接近。應在代表運轉的模式下查問題並採適用方法評估，注意時變處理可能影響測試解讀。",
+    "explanation": "短暫消失的較弱音節可能改變語音包絡和辨識線索，而整體聲級仍可能接近。應在代表運轉的模式下查問題並採適用方法評估，注意時變處理可能影響測試解讀。",
+    "optionExplanations": [
+      "正確：同時處理量測條件、傳輸特徵及主觀問題。",
+      "面板顏色與動態增益策略無關。",
+      "繞過問題發生條件，結果不代表弱音節。",
+      "關閉處理可作隔離診斷，不能直接代表日常。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEC 60268-16:2020｜Objective Rating of Speech Intelligibility by STI",
+        "url": "https://webstore.iec.ch/en/publication/26771"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1293",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1293,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "某軸上理想直達聲與座區的均勻混響場在距離5 m時能量相等；同一路軸向直達聲在較遠處服從距離平方反比，混響分量不變。距源10 m時，直達對混響能量比約為多少dB？",
+    "options": [
+      "−3 dB",
+      "＋3 dB",
+      "＋6 dB",
+      "−6 dB"
+    ],
+    "answer": 3,
+    "solution": "距離加倍令直達聲能量變為四分之一，均勻混響分量保持原值。在起點兩者等能量，故新比值0.25，轉成10 log₁₀(0.25)約−6 dB。這是指定軸向與理想混響假設。",
+    "explanation": "距離加倍令直達聲能量變為四分之一，均勻混響分量保持原值。在起點兩者等能量，故新比值0.25，轉成10 log₁₀(0.25)約−6 dB。這是指定軸向與理想混響假設。",
+    "optionExplanations": [
+      "−3 dB近似能量減半，題設是降為四分之一。",
+      "此結果表示直達能量變多，與題設相反。",
+      "加倍距離不會提高直達聲。",
+      "正確：正確把反平方比值轉成dB。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Shure｜Acoustic Attenuation and Critical Distance",
+        "url": "https://content-files.shure.com/KnowledgeBaseFiles/src-1_guide.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1294",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1294,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "某講台擴聲測試時僅以空場量測初步通過。正式活動加裝一面可移動的吸聲布幕，改了後部反射，且觀眾入場後背景聲分布也變。若只要知道這兩個改動對聲學表現的不同影響，查核如何安排？",
+    "options": [
+      "把布幕和人群影響視為必然互相抵銷",
+      "把布幕換成高反光硬板再宣布正式配置合格",
+      "保留同一座位及源設定，分辨布幕條件的脈衝響應及使用時背景的變化",
+      "只比較兩次整場最高音量"
+    ],
+    "answer": 2,
+    "solution": "布幕改變反射分量，觀眾也可能改變吸收與背景噪音。固定聲源及接收點，用分條件脈衝響應與使用時背景紀錄分辨兩種變化，比只保留單值峰音量更能解釋效果。。",
+    "explanation": "布幕改變反射分量，觀眾也可能改變吸收與背景噪音。固定聲源及接收點，用分條件脈衝響應與使用時背景紀錄分辨兩種變化，比只保留單值峰音量更能解釋效果。。",
+    "optionExplanations": [
+      "各效應大小和方向不能預設恰好抵銷。",
+      "硬板是不同材料，不代表原使用條件。",
+      "正確：設置可比的源與接收點，分別看時間響應及背景。",
+      "峰值不反映晚反射或背景來源。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rakerd、Hunter、Berardi、Bottalico｜Assessing the Acoustic Characteristics of Rooms",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6375510/"
+      },
+      {
+        "title": "ASHA｜Assessing the Acoustic Characteristics of Rooms（原始量測文章）",
+        "url": "https://pubs.asha.org/doi/10.1044/persp3.SIG19.8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1295",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1295,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內語音與擴聲",
+    "question": "兩種語音擴聲設定讓一排座位的平均語音聲壓級相同。甲讓各座位讀值高度一致，乙近側偏高、遠側偏低；背景聲級在各座位近似。哪個呈現方式最能檢查覆蓋不均，而不誤把平均相同當成同表現？",
+    "options": [
+      "畫各代表座位的語音聲級及訊雜比，另報最低或分布範圍",
+      "保留平均值就夠，因為不能區別的表現必相同",
+      "將兩設定下所有座位合併平均成一個讀值",
+      "只比較聲音最大的座位"
+    ],
+    "answer": 0,
+    "solution": "相同的群組平均可以對應不同的座位分布。以同一背景比較各座的語音及其訊雜比，並列出低值或範圍，才能找出被較高聲級座位平均掉的弱覆蓋區。。",
+    "explanation": "相同的群組平均可以對應不同的座位分布。以同一背景比較各座的語音及其訊雜比，並列出低值或範圍，才能找出被較高聲級座位平均掉的弱覆蓋區。。",
+    "optionExplanations": [
+      "正確：可把弱覆蓋與位置對應，避免被平均遮蔽。",
+      "平均只呈現中心趨勢，不能替代分布。",
+      "混合兩配置會失去比較對象及空間關係。",
+      "只保留最大值會忽略目標中的遠側座位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Meyer Sound｜MAPP 3D User Guide",
+        "url": "https://docs.meyersound.com/products/en/user-guide---mapp-3d.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1362",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1362,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "某營造工地同日產生甲：施作窗框留下的不可用裁切邊料；乙：員工午餐包裝。題設兩者均屬廢棄物且不具危害性。依《廢棄物清理法》第 2 條，應如何分類？",
+    "options": [
+      "甲乙皆一般廢棄物，因均不具危害性",
+      "甲屬一般事業廢棄物，乙屬一般廢棄物",
+      "甲屬一般廢棄物，乙屬一般事業廢棄物",
+      "甲乙皆一般事業廢棄物，因同在工地"
+    ],
+    "answer": 1,
+    "solution": "第 2 條先看廢棄物來源，不以是否都在同個工地判斷。甲屬營造活動所產生且並非員工生活來源，在無有害性條件下屬一般事業廢棄物；乙源自員工午餐生活，排除於事業廢棄物定義之外。",
+    "explanation": "第 2 條先看廢棄物來源，不以是否都在同個工地判斷。甲屬營造活動所產生且並非員工生活來源，在無有害性條件下屬一般事業廢棄物；乙源自員工午餐生活，排除於事業廢棄物定義之外。",
+    "optionExplanations": [
+      "無危害性可區分事業廢棄物子類，但不會自動變成一般廢棄物。",
+      "正確：區別了營造活動與員工生活兩種來源，也未把甲誤分類為有害。",
+      "分類順序恰好顛倒。",
+      "忽略事業廢棄物定義明確排除員工生活來源。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "廢棄物清理法 第 2 條（民國 115/7/15 修正，僅採已施行條文）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050001&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1363",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1363,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "某營造業者擬把一般事業廢棄物委外清除與處理，且題設不屬再利用。依《廢棄物清理法》第 28 條第 1 項第 3 款第 1 目，何者適合此委託路徑？",
+    "options": [
+      "只要過去做過一般垃圾清運即符合",
+      "只用原材料供應商的統一編號查核",
+      "只查受託者有貨車，無需確認許可類別",
+      "委託經主管機關許可清除、處理該類廢棄物的公民營機構"
+    ],
+    "answer": 3,
+    "solution": "若以本目所定公民營機構辦理委託清除和處理，重點不只是公司合法存在或有運力，而是主管機關許可的業務及廢棄物類別是否與該委託相符。題設排除再利用，避免混用送往再利用機構的不同清運規定。",
+    "explanation": "若以本目所定公民營機構辦理委託清除和處理，重點不只是公司合法存在或有運力，而是主管機關許可的業務及廢棄物類別是否與該委託相符。題設排除再利用，避免混用送往再利用機構的不同清運規定。",
+    "optionExplanations": [
+      "過往清運經驗不表示獲准處理該類事業廢棄物。",
+      "材料供應資格與廢棄物許可是兩回事。",
+      "交通工具本身不能證明受託機構具備對應許可。",
+      "正確：須核對對應廢棄物的清除及處理許可。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "廢棄物清理法 第 28 條（民國 115/7/15 修正，僅採已施行條文）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050001&flno=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1364",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1364,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "某廠自用的事業廢棄物處理設施仍有餘裕，擬提供另一事業使用。只依《廢棄物清理法》第 29 條，哪些條件缺一不可？",
+    "options": [
+      "受委託事業的公司登記須滿五年",
+      "提供對象是附近事業即可",
+      "有處理容量餘裕，且經處理設施所在地主管機關許可",
+      "只要雙方簽約便能收受"
+    ],
+    "answer": 2,
+    "solution": "第 29 條提供自有設施餘裕容量的特定許可途徑。容量餘裕是實質條件，另外仍要由處理設施所在地主管機關許可，才得提供其他事業使用。即使訂好私人合作契約，也不能把設施餘裕當成可以逕自承攬的證明。",
+    "explanation": "第 29 條提供自有設施餘裕容量的特定許可途徑。容量餘裕是實質條件，另外仍要由處理設施所在地主管機關許可，才得提供其他事業使用。即使訂好私人合作契約，也不能把設施餘裕當成可以逕自承攬的證明。",
+    "optionExplanations": [
+      "本條未以對方的公司存續年限為條件。",
+      "鄰近不代表剩餘容量足夠或遞件已核准。",
+      "正確：同時具備設施容量條件與所在地許可。",
+      "私人契約不等於所在地主管機關已許可。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "廢棄物清理法 第 29 條（民國 115/7/15 修正，僅採已施行條文）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050001&flno=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1365",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1365,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "營造事業委託他人清理廢棄物，後確認受託人未妥善清理，委託事業也未盡相當注意義務。只依《廢棄物清理法》第 30 條，責任如何認定？",
+    "options": [
+      "委託者只要已付款即可免責",
+      "就該廢棄物，委託者與受託者負連帶清理及環境改善責任",
+      "兩者只需分攤清運費，無環境改善責任",
+      "委託後所有責任由受託人承擔"
+    ],
+    "answer": 1,
+    "solution": "第 30 條一般原則即不因委託而移除委託事業的連帶清理責任。當題設同時具備受託者未妥善清理、委託事業未盡相當注意義務，責任範圍包含連帶清理和環境改善兩項，不是只談契約付款。",
+    "explanation": "第 30 條一般原則即不因委託而移除委託事業的連帶清理責任。當題設同時具備受託者未妥善清理、委託事業未盡相當注意義務，責任範圍包含連帶清理和環境改善兩項，不是只談契約付款。",
+    "optionExplanations": [
+      "付款證明不能取代注意義務及依法清理。",
+      "正確：完整反映條文兩要件成立後的兩項連帶責任。",
+      "漏掉題設條件下的環境改善責任。",
+      "法定責任不能由私人委託後當然全數移轉。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "廢棄物清理法 第 30 條（民國 115/7/15 修正，僅採已施行條文）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050001&flno=30"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1366",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1366,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "某屬中央指定公告的事業，項目依法須做環評。它打算於提報環評相關文件時一併送事業廢棄物清理計畫書。只依《廢棄物清理法》第 31 條，何者正確？",
+    "options": [
+      "可併送地方主管機關審查，環評通過後由地方逕予核准清理計畫書",
+      "只把清理計畫交環評顧問留存即可",
+      "只能等營運以後才送清理計畫書",
+      "只要併送就等於環評與清理計畫都核准"
+    ],
+    "answer": 0,
+    "solution": "第 31 條提供兩種文件可併行作業的安排。依法須環評的指定公告事業，可在提報環評相關文件時併送清理計畫書給地方主管機關審查；要等環評通過，才由地方主管機關依法逕予核准，而不是送件即核准。",
+    "explanation": "第 31 條提供兩種文件可併行作業的安排。依法須環評的指定公告事業，可在提報環評相關文件時併送清理計畫書給地方主管機關審查；要等環評通過，才由地方主管機關依法逕予核准，而不是送件即核准。",
+    "optionExplanations": [
+      "正確：併送、地方審查及環評通過後核准的先後皆正確。",
+      "顧問持有資料不能代替把計畫送地方主管機關。",
+      "條文允許在環評階段併送，不是營運後申請。",
+      "併送只合併文件時點，並未消滅審查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "廢棄物清理法 第 31 條（民國 115/7/15 修正，僅採已施行條文）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050001&flno=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1367",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1367,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "某新設科學園區已確認廢棄物處理設施設於區外，工程尚未完工。只依《廢棄物清理法》第 32 條第 1 項，可以先讓園區營運嗎？",
+    "options": [
+      "一律只能設區內，另不問完成時點",
+      "可等園區營運十年再設置",
+      "只要設計圖送審即可先營運",
+      "不行；設施可在區內或區外設置，但須完成後園區才營運"
+    ],
+    "answer": 3,
+    "solution": "第 32 條第 1 項對新設工業區及科學園區要求規劃、設置事業廢棄物處理設施，位置可在區內也可在區外。是否可開始營運的法定節點是處理設施設置已完成，不能把規劃或發包視為完成。",
+    "explanation": "第 32 條第 1 項對新設工業區及科學園區要求規劃、設置事業廢棄物處理設施，位置可在區內也可在區外。是否可開始營運的法定節點是處理設施設置已完成，不能把規劃或發包視為完成。",
+    "optionExplanations": [
+      "設施位置不受「只可區內」限制。",
+      "法定順序是設施完成在先、園區營運在後。",
+      "送審不等於處理設施設置完成。",
+      "正確：空間配置允許區外，營運順序仍不能提前。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "廢棄物清理法 第 32 條（民國 115/7/15 修正，僅採已施行條文）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050001&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1368",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1368,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "一般事業廢棄物短期找不到處理機構可委託，營造事業也確定暫時無法自行處理。只依《廢棄物清理法》第 33 條，事業對該批廢棄物的首要責任為何？",
+    "options": [
+      "交由與廢棄物清理無關的工班代為負責",
+      "只要是一般事業廢棄物便可停止管理",
+      "妥善貯存所產生的事業廢棄物",
+      "料件貼價標即可不再列管"
+    ],
+    "answer": 2,
+    "solution": "第 33 條處理當事業既無自行處理能力，又沒有事業廢棄物處理機構可委託的情況。產生者仍須妥善貯存；主管機關必要時可依法提供處理或暫存協助，但不表示暫時無去處即可解除事業本身的責任。",
+    "explanation": "第 33 條處理當事業既無自行處理能力，又沒有事業廢棄物處理機構可委託的情況。產生者仍須妥善貯存；主管機關必要時可依法提供處理或暫存協助，但不表示暫時無去處即可解除事業本身的責任。",
+    "optionExplanations": [
+      "無關工班不能替代事業對該批廢棄物的管理。",
+      "一般事業廢棄物不等同於無須依法管理。",
+      "正確：妥善貯存正是欠缺兩種處理途徑時的明文義務。",
+      "價格標示不影響法定貯存責任。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "廢棄物清理法 第 33 條（民國 115/7/15 修正，僅採已施行條文）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050001&flno=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1369",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1369,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "某營造業者屬指定公告應提清理計畫書的事業，考慮在原工場內自行再利用一般營建事業廢棄物，尚未取得該計畫書核准。依《營建事業廢棄物再利用管理辦法》第 3 條，何者正確？",
+    "options": [
+      "應先取得有權機關核准事業廢棄物清理計畫書，才可場內自行再利用",
+      "場內作業直接免核准",
+      "只要財會已列入再生材料預算就能開始",
+      "由工地主任個人簽名可替代核准"
+    ],
+    "answer": 0,
+    "solution": "第 3 條依事業是否屬指定公告應提清理計畫書而分流。題設屬公告對象，即使廢棄物不送出原場，仍應由地方主管機關或中央主管機關委託機關審查核准後才能開始自行再利用；場內不是免審的通例。",
+    "explanation": "第 3 條依事業是否屬指定公告應提清理計畫書而分流。題設屬公告對象，即使廢棄物不送出原場，仍應由地方主管機關或中央主管機關委託機關審查核准後才能開始自行再利用；場內不是免審的通例。",
+    "optionExplanations": [
+      "正確：符合指定公告事業場內自行再利用的前置條件。",
+      "把非公告事業的途徑套到公告對象。",
+      "內部經費安排不是環保主管機關核准。",
+      "工地主任的內部責任與行政審查權限不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "營建事業廢棄物再利用管理辦法 第 3 條（民國 91/7/29 發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050052&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1370",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1370,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "甲營造事業依《營建事業廢棄物再利用管理辦法》移送材料，乙再利用機構收受。只問第 5 條，哪種紀錄安排正確？",
+    "options": [
+      "事業與再利用機構均作成清運及再利用相關紀錄，保存至少三年",
+      "只有最終買家負紀錄責任",
+      "只保存發票三個月，其他資料不用記",
+      "處置證明只能由現場口頭確認"
+    ],
+    "answer": 0,
+    "solution": "第 5 條要求清運及再利用的日期、名稱、數量、用途、雙方、再利用方式和處置證明等作成紀錄。義務同時涉及事業與再利用機構，紀錄須妥存三年以上留供查核，不能以會計發票或口頭交接替代。",
+    "explanation": "第 5 條要求清運及再利用的日期、名稱、數量、用途、雙方、再利用方式和處置證明等作成紀錄。義務同時涉及事業與再利用機構，紀錄須妥存三年以上留供查核，不能以會計發票或口頭交接替代。",
+    "optionExplanations": [
+      "正確：正確掌握紀錄主體、內容範圍與保存下限。",
+      "最終買家不是本條指定的唯一紀錄主體。",
+      "會計發票與三個月保存不足以符合規定。",
+      "處置證明是紀錄的一部分，不宜只靠口頭確認。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "營建事業廢棄物再利用管理辦法 第 5 條（民國 91/7/29 發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050052&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1371",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1371,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "某營建廢棄物預定用途已確認不在公告再利用範圍，也非共通性附表可依循項目。僅依《營建事業廢棄物再利用管理辦法》第 6 條，若甲事業與乙再利用機構擬採個案再利用，何者正確？",
+    "options": [
+      "甲單方通知乙即可開始",
+      "乙自行拍攝材料照片就可代替許可",
+      "甲乙共同申請，經內政部許可後才可再利用",
+      "法院公證民事契約後即無行政程序"
+    ],
+    "answer": 2,
+    "solution": "第 6 條按公告再利用與非公告再利用分流。屬公告者可依公告管理方式；題設不在範圍，須由事業和再利用機構共同提出個案申請，並取得內政部許可後方可使用這條再利用路徑。",
+    "explanation": "第 6 條按公告再利用與非公告再利用分流。屬公告者可依公告管理方式；題設不在範圍，須由事業和再利用機構共同提出個案申請，並取得內政部許可後方可使用這條再利用路徑。",
+    "optionExplanations": [
+      "機構與事業須共同提案，且不能省略核准。",
+      "照片只是資料，不等於有權機關已核准。",
+      "正確：符合非公告營建事業廢棄物的個案途徑。",
+      "私人契約公證不具環境行政許可的效果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "營建事業廢棄物再利用管理辦法 第 6 條（民國 91/7/29 發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050052&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1372",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1372,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "營建事業廢棄物個案再利用的計畫已列基本資料、清運及再利用方式，卻漏掉操作後產生的剩餘廢棄物清理。依《營建事業廢棄物再利用管理辦法》第 7 條，應如何補正？",
+    "options": [
+      "於污染防治計畫中納入再利用後剩餘廢棄物的清理計畫",
+      "只要估算產品售價就可代替",
+      "把剩餘量記為零，不必考慮題設確會產生的剩餘物",
+      "不須補，送達再利用場後全案管理即結束"
+    ],
+    "answer": 0,
+    "solution": "第 7 條的污染防治計畫不只描述施工或再利用過程，也必須包含再利用後剩餘廢棄物的清理計畫，使申請機關看得到物料完成再利用與剩餘物另行清理的界面，避免把後端責任漏出申請範圍。",
+    "explanation": "第 7 條的污染防治計畫不只描述施工或再利用過程，也必須包含再利用後剩餘廢棄物的清理計畫，使申請機關看得到物料完成再利用與剩餘物另行清理的界面，避免把後端責任漏出申請範圍。",
+    "optionExplanations": [
+      "正確：這是第 7 條明列的污染防治計畫子項。",
+      "產品銷售計畫是另一項內容，不代替剩餘物清理。",
+      "題設已有剩餘廢棄物，不能以與事實不符的假設代替規劃。",
+      "再利用進場不是廢棄物管理的終點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "營建事業廢棄物再利用管理辦法 第 7 條（民國 91/7/29 發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050052&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1373",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1373,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "個案營建再利用許可的廢棄物種類和數量不變，但事業依法擬改變許可所載的再利用用途。依《營建事業廢棄物再利用管理辦法》第 10 條，應怎麼處理？",
+    "options": [
+      "用途屬許可第三款記載範圍，應依第 7 條重新申請核發文件",
+      "由客戶簽收新的產品說明書即足",
+      "只有種類和數量都改變才要重新申請",
+      "把用途變動視為負責人資料調整，十五日內申請一般變更即可"
+    ],
+    "answer": 0,
+    "solution": "第 10 條分開處理事業與機構名稱地址等資料，及廢棄物種類、許可量、用途等實質許可內容。題設雖然種類、數量不變，但用途本身已是一項實質許可事項，依法須按第 7 條重新申請核發。",
+    "explanation": "第 10 條分開處理事業與機構名稱地址等資料，及廢棄物種類、許可量、用途等實質許可內容。題設雖然種類、數量不變，但用途本身已是一項實質許可事項，依法須按第 7 條重新申請核發。",
+    "optionExplanations": [
+      "正確：用途已改變，適用重新申請核發的途徑。",
+      "買家簽收無法修改行政許可內容。",
+      "三類記載事項並非要同時改變才觸發程序。",
+      "把許可用途誤分類成機構基本資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "營建事業廢棄物再利用管理辦法 第 10 條（民國 91/7/29 發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050052&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1374",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1374,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "某營建事業的個案再利用許可距屆滿尚有四個月，擬依《營建事業廢棄物再利用管理辦法》第 11 條申請延長。哪項判斷正確？",
+    "options": [
+      "現在可申請，但得無期限展延",
+      "距期滿四個月依法尚不能申請",
+      "只可於期限屆滿後提出展延",
+      "已在申請窗口內，每次展延不得逾五年"
+    ],
+    "answer": 3,
+    "solution": "本題問的是個案再利用許可，而非事業廢棄物清理計畫書。個案許可依第 11 條在屆滿前三至六個月內得申請展延，四個月落在此區段；每次展延不得超過五年，申請並不代表主管機關當然准許。",
+    "explanation": "本題問的是個案再利用許可，而非事業廢棄物清理計畫書。個案許可依第 11 條在屆滿前三至六個月內得申請展延，四個月落在此區段；每次展延不得超過五年，申請並不代表主管機關當然准許。",
+    "optionExplanations": [
+      "忽略每次最長五年的限制。",
+      "四個月在三至六個月間，不須再等。",
+      "期限過後應重行申請許可，不是通常展延。",
+      "正確：距期滿四個月進入窗口，五年為每次上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "營建事業廢棄物再利用管理辦法 第 11 條（民國 91/7/29 發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050052&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1375",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1375,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "甲案為境內營建廢棄物個案再利用；乙案則明確涉及事業廢棄物跨境輸出。只問《營建事業廢棄物再利用管理辦法》第 16 條如何對待乙案：何者正確？",
+    "options": [
+      "只有輸入才排除，本辦法仍涵蓋一切輸出",
+      "只要境內完成部分作業仍全套適用本辦法",
+      "涉及輸出不適用本辦法，應依《廢棄物清理法》第 38 條辦理",
+      "以個案再利用申請書取代輸出程序"
+    ],
+    "answer": 2,
+    "solution": "第 16 條是適用範圍的界線，而不是輸出許可本身。事業廢棄物再利用涉及跨境輸入或輸出時，即不得只套用本辦法的境內再利用制度，應依母法第 38 條所定的跨境管制框架另行處理。",
+    "explanation": "第 16 條是適用範圍的界線，而不是輸出許可本身。事業廢棄物再利用涉及跨境輸入或輸出時，即不得只套用本辦法的境內再利用制度，應依母法第 38 條所定的跨境管制框架另行處理。",
+    "optionExplanations": [
+      "法條並列輸入與輸出，並非只排除輸入。",
+      "是否部分在境內作業不改變已涉及輸出的事實。",
+      "正確：符合第 16 條明定的法律轉介。",
+      "境內個案申請文件不能取代跨境法定程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "營建事業廢棄物再利用管理辦法 第 16 條（民國 91/7/29 發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050052&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1376",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1376,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "已核准清理計畫書的營造事業擬依《共通性事業廢棄物再利用管理辦法》再利用同一法人其他分場產出的附表項目。只就第 3 條第 2 項的作業類型，如何認定？",
+    "options": [
+      "仍一律視為第三人委託",
+      "只要名稱相似就可把兩家不同公司當同法人",
+      "與有無核准計畫書或附表項目全然無關",
+      "視為廠場內自行再利用"
+    ],
+    "answer": 3,
+    "solution": "第 3 條第 2 項對有提送清理計畫書義務的事業設有法定認定：其再利用同一法人所屬其他分場產生、且列於附表的共通性事業廢棄物，視為廠場內自行再利用。此處只判定類型，並非宣布其他義務一律免除。",
+    "explanation": "第 3 條第 2 項對有提送清理計畫書義務的事業設有法定認定：其再利用同一法人所屬其他分場產生、且列於附表的共通性事業廢棄物，視為廠場內自行再利用。此處只判定類型，並非宣布其他義務一律免除。",
+    "optionExplanations": [
+      "條文就同一法人的特定分場來源明定不作此一律認定。",
+      "名稱相似不是同一法人的法律身分。",
+      "把條文明確設定的前提全部省略。",
+      "正確：符合指定事業、同一法人及附表三項前提。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "共通性事業廢棄物再利用管理辦法 第 3 條（民國 115/6/2 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050086&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1377",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1377,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "工程材料團隊查知某回收用途雖涉及共通性事業廢棄物，卻不是現行附表所列的再利用行為。依《共通性事業廢棄物再利用管理辦法》第 4 條第 1 項，應判斷哪一類規範？",
+    "options": [
+      "應轉依各中央目的事業主管機關所定的事業廢棄物再利用管理辦法辦理",
+      "只按一般產品規格完全排除廢棄物規範",
+      "仍直接套用最接近的附表用途",
+      "只向工會登記即可"
+    ],
+    "answer": 0,
+    "solution": "第 4 條用附表明確界定共通性再利用路徑的用途範圍。若行為本身並非附表規定，就應依各中央目的事業主管機關所定的再利用管理規範再評估，不能用名稱相近或材料規格看似合格逕自套用。",
+    "explanation": "第 4 條用附表明確界定共通性再利用路徑的用途範圍。若行為本身並非附表規定，就應依各中央目的事業主管機關所定的再利用管理規範再評估，不能用名稱相近或材料規格看似合格逕自套用。",
+    "optionExplanations": [
+      "正確：這是非附表行為的明確轉介條款。",
+      "材料規格不能取代再利用管理依據。",
+      "附表用途是實質範圍，不能靠近似比附擴張。",
+      "工會登記不屬本項轉介的法規程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "共通性事業廢棄物再利用管理辦法 第 4 條（民國 115/6/2 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050086&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1378",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1378,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "某共通性再利用機構到每月申報期限前因軟硬體故障無法完成連線申報。不討論零庫存或停業例外，只問該辦法第 11 條：有哪兩個獨立的一日期限？",
+    "options": [
+      "一日內傳真向地方主管機關報備、作成紀錄；修復完成一日內補報",
+      "先等修好，一日內同時做初次報備及補行申報",
+      "一日內向中央口頭通報，修復後無須補做",
+      "一日內完成修復便無須向地方報備"
+    ],
+    "answer": 0,
+    "solution": "條文將故障發生時的通報及修好後的申報分開：無法如期連線時，須在一日內以傳真向地方主管機關報備並留紀錄；設備修復後，再於一日內完成原本的連線補報。後一個期限不取代先行報備。",
+    "explanation": "條文將故障發生時的通報及修好後的申報分開：無法如期連線時，須在一日內以傳真向地方主管機關報備並留紀錄；設備修復後，再於一日內完成原本的連線補報。後一個期限不取代先行報備。",
+    "optionExplanations": [
+      "正確：明確區分故障報備和修復補報的起算事件。",
+      "等到修好才首次報備不符故障時先報備的要求。",
+      "條文指定地方機關及傳真，並仍須補報。",
+      "修復期限及是否完成不會自動免除先行報備。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "共通性事業廢棄物再利用管理辦法 第 11 條（民國 115/6/2 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050086&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1379",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1379,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "某共通性再利用產品依附表受用途限制，出貨前準備包裝。依《共通性事業廢棄物再利用管理辦法》第 6 條，何項處理可符合此項警語義務？",
+    "options": [
+      "只在業務部的內部會議紀錄列出限制",
+      "只把限制口頭告訴承運司機",
+      "產品包裝只放回收圖示，不提示用途",
+      "於包裝或盛裝容器明顯位置標示使用限制及注意事項警語"
+    ],
+    "answer": 3,
+    "solution": "依第 6 條，規格品質及用途本身的合規與對外提示是不同要求。當附表限制再利用產品用途時，應在產品包裝或盛裝容器的顯眼處標示限制及其他注意事項的警語，使後續使用者能直接辨認。",
+    "explanation": "依第 6 條，規格品質及用途本身的合規與對外提示是不同要求。當附表限制再利用產品用途時，應在產品包裝或盛裝容器的顯眼處標示限制及其他注意事項的警語，使後續使用者能直接辨認。",
+    "optionExplanations": [
+      "內部紀錄對收貨使用者不可見。",
+      "口頭告訴承運者不是包裝或容器的警語。",
+      "一般回收圖示不能具體傳達本批產品用途限制。",
+      "正確：標示位置及資訊內容都符合規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "共通性事業廢棄物再利用管理辦法 第 6 條（民國 115/6/2 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050086&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1380",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1380,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "事業準備委託清除及再利用共通性事業廢棄物，事先已確認受託機構資格。依《共通性事業廢棄物再利用管理辦法》第 8 條，契約若要涵蓋受託方停運風險，還須有哪項內容？",
+    "options": [
+      "只列新辦公室預計裝潢日期",
+      "載明清除或再利用機構不能繼續運作時，尚未處理完竣之廢棄物如何處置",
+      "只記載業務員的個人電話",
+      "可等停運發生才首次約定，事前契約不需載明"
+    ],
+    "answer": 1,
+    "solution": "第 8 條除要求委託前簽訂契約及留存，並列有應記載的數量、用途、期限等事項，也要求先交代清除或再利用機構無法繼續運作時，尚未清除或完成再利用廢棄物的處置方式。",
+    "explanation": "第 8 條除要求委託前簽訂契約及留存，並列有應記載的數量、用途、期限等事項，也要求先交代清除或再利用機構無法繼續運作時，尚未清除或完成再利用廢棄物的處置方式。",
+    "optionExplanations": [
+      "裝潢時程不屬該風險條款。",
+      "正確：明確符合第 8 條的必載應變安排。",
+      "聯絡方式並不交代剩餘廢棄物的處置。",
+      "條文要求事前契約記載，不待停運才首次處理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "共通性事業廢棄物再利用管理辦法 第 8 條（民國 115/6/2 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050086&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1381",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1381,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "一家須連線申報且無法定免申報情形的共通性再利用機構，上個月沒有任何產品銷售，月末也無產品庫存。依《共通性事業廢棄物再利用管理辦法》第 10 條，是否仍應申報？",
+    "options": [
+      "無銷售即免報所有營運資料",
+      "無庫存即可整季不報",
+      "先等下一筆銷售再申報前月",
+      "仍須依規定申報，不因無銷售或無庫存而免除"
+    ],
+    "answer": 3,
+    "solution": "第 10 條要求再利用產品營運紀錄按期連線申報，也明定無銷售或無庫存時仍須申報。題幹另外排除法定例外，不可從零銷售、零庫存推導本月全部資料免報，也不應延至有新交易才送。",
+    "explanation": "第 10 條要求再利用產品營運紀錄按期連線申報，也明定無銷售或無庫存時仍須申報。題幹另外排除法定例外，不可從零銷售、零庫存推導本月全部資料免報，也不應延至有新交易才送。",
+    "optionExplanations": [
+      "無銷售不在題設可適用的免申報條件。",
+      "月末零庫存不足以豁免按月申報。",
+      "下一筆交易日期不會改變前月申報義務。",
+      "正確：明確符合零銷售或零庫存仍應申報之規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "共通性事業廢棄物再利用管理辦法 第 10 條（民國 115/6/2 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050086&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1382",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1382,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "某共通性再利用機構已終止再利用業務，且廠內再利用事業廢棄物與再利用產品庫存均清空。依《共通性事業廢棄物再利用管理辦法》第 12 條，欲使所定產品營運紀錄免申報，還應辦什麼？",
+    "options": [
+      "向工地所在派出所備案即免報",
+      "檢附相關證明，經地方主管機關同意後才免申報",
+      "只通知最後一位買家即可",
+      "清空當日自動免報，不須主管機關同意"
+    ],
+    "answer": 1,
+    "solution": "第 12 條的免申報有明確條件與核准階段。題設已終止業務，且廢棄物與再利用產品庫存均已清空，仍應以證明文件向地方主管機關請求同意；即使獲同意，也僅指本條明定的產品營運紀錄申報。",
+    "explanation": "第 12 條的免申報有明確條件與核准階段。題設已終止業務，且廢棄物與再利用產品庫存均已清空，仍應以證明文件向地方主管機關請求同意；即使獲同意，也僅指本條明定的產品營運紀錄申報。",
+    "optionExplanations": [
+      "派出所備案不是所定的環保程序。",
+      "正確：事實條件之外，另滿足證明及機關同意要件。",
+      "買家不是本案的主管機關。",
+      "終止業務和清空並不自動產生免申報效果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "共通性事業廢棄物再利用管理辦法 第 12 條（民國 115/6/2 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050086&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1383",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1383,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "某既設事業原本未列指定公告對象，也從未有核准的事業廢棄物清理計畫書；修正公告後首次被要求檢具。依《事業廢棄物清理計畫書審查管理辦法》第 3 條，送件類別是哪一項？",
+    "options": [
+      "重提",
+      "新設",
+      "新提",
+      "展延"
+    ],
+    "answer": 2,
+    "solution": "第 3 條將既設事業首次因公告修正而負有檢具義務的狀況稱為新提。事業本身並不是新成立，也沒有原來核准後遭撤銷或廢止的計畫書；正確區分類別，可避免把第一次提送當成舊許可效期延伸。",
+    "explanation": "第 3 條將既設事業首次因公告修正而負有檢具義務的狀況稱為新提。事業本身並不是新成立，也沒有原來核准後遭撤銷或廢止的計畫書；正確區分類別，可避免把第一次提送當成舊許可效期延伸。",
+    "optionExplanations": [
+      "重提指原核准計畫被撤銷或廢止後仍須再送。",
+      "新設指事業新設時即屬指定公告。",
+      "正確：已存在的事業未曾核准，而因新公告須檢具，符合新提。",
+      "展延須有原核准計畫書及效期可展延。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "事業廢棄物清理計畫書審查管理辦法 第 3 條（民國 114/7/10 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050084&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1384",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1384,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "某指定公告事業已有核准清理計畫，擬改變作業流程。一般事業廢棄物性質不變，但同一計算期間的量由 80 噸增為 89 噸，且無災害或其他例外。依《事業廢棄物清理計畫書審查管理辦法》第 6 條，何者正確？",
+    "options": [
+      "增加剛好 10%，不用事先變更",
+      "增加 9%，只改內部紀錄",
+      "增加 11.25%，要事先辦理計畫書變更",
+      "性質未變，數量增加多少都不影響"
+    ],
+    "answer": 2,
+    "solution": "數量增幅須以原核准計畫對應的原量為分母，算式為（89－80）÷80＝0.1125，即 11.25%。作業流程改變造成數量增加逾一成，已符合第 6 條所設的事先辦理變更要件，不必另同時改變廢棄物性質。",
+    "explanation": "數量增幅須以原核准計畫對應的原量為分母，算式為（89－80）÷80＝0.1125，即 11.25%。作業流程改變造成數量增加逾一成，已符合第 6 條所設的事先辦理變更要件，不必另同時改變廢棄物性質。",
+    "optionExplanations": [
+      "89 相對於 80 已超過一成，不是剛好。",
+      "9 是增加噸數，不是百分比。",
+      "正確：正確換算並辨認「逾」一成的事前變更條件。",
+      "條文是性質改變或數量增逾一成，不是兩者都須發生。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "事業廢棄物清理計畫書審查管理辦法 第 6 條（民國 114/7/10 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050084&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1385",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1385,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "某指定公告事業計畫書登載的專業技術人員更替，廢棄物性質、數量及處理設施均不變。依《事業廢棄物清理計畫書審查管理辦法》第 7 條，應自事實發生後何時辦理何程序？",
+    "options": [
+      "半年後重提",
+      "十五日內辦理異動",
+      "十日內申請新設",
+      "次年度展延"
+    ],
+    "answer": 1,
+    "solution": "第 7 條將原核准計畫書上的技術人員等資料變化，與需事先申請的實質處理變更區分。本案只更替專業人員，未改廢棄物性質、數量或處理設施，屬事實發生後十五日內應辦理的計畫書異動。",
+    "explanation": "第 7 條將原核准計畫書上的技術人員等資料變化，與需事先申請的實質處理變更區分。本案只更替專業人員，未改廢棄物性質、數量或處理設施，屬事實發生後十五日內應辦理的計畫書異動。",
+    "optionExplanations": [
+      "重提對應原計畫遭撤銷或廢止，與本案不同。",
+      "正確：申請類型與事後十五日的期間均正確。",
+      "不是新事業設立，十日期限也不適用。",
+      "展延處理效期，而非技術人員名單更替。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "事業廢棄物清理計畫書審查管理辦法 第 7 條（民國 114/7/10 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050084&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1386",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1386,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "某指定公告事業按期限提出事業廢棄物清理計畫書的展延申請；審核機關因故未及在原效期屆滿前作成決定。依《事業廢棄物清理計畫書審查管理辦法》第 9 條，等待期間如何營運？",
+    "options": [
+      "視為申請案全部自動核准，可依新計畫增加項目",
+      "得依原核准內容營運，直到審核機關作成准駁決定",
+      "企業無須遵守原核准內容，可自行決定過渡計畫",
+      "即使依規定申請也一律須歇業半年"
+    ],
+    "answer": 1,
+    "solution": "第 9 條保護依規定申請展延的事業不因機關審查延後而須立即中止原營運，但允許持續的範圍是原核准內容，直到機關作成准駁。這是等待決定的過渡規則，並不代表新申請已默示核准。",
+    "explanation": "第 9 條保護依規定申請展延的事業不因機關審查延後而須立即中止原營運，但允許持續的範圍是原核准內容，直到機關作成准駁。這是等待決定的過渡規則，並不代表新申請已默示核准。",
+    "optionExplanations": [
+      "未結案不能視為核准新增的營運項目。",
+      "正確：同時符合及時申請、機關未決及原內容營運的限制。",
+      "過渡期間仍須遵守原核准計畫。",
+      "條文設有原計畫營運的過渡規則，非一律停業。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "事業廢棄物清理計畫書審查管理辦法 第 9 條（民國 114/7/10 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050084&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1387",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1387,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "某指定公告事業已依核准的清理計畫書清理完原場所有廢棄物，且已遷廠。依《事業廢棄物清理計畫書審查管理辦法》第 15 條，對原場列管還應做哪件事？",
+    "options": [
+      "向所在地直轄市、縣市主管機關申請解除列管",
+      "搬遷公告張貼後，列管自動解除",
+      "跳過申請，由承攬方修改原場平面圖即可",
+      "只向原場地租賃仲介辦退出"
+    ],
+    "answer": 0,
+    "solution": "第 15 條把遷廠等營運異動、原場廢棄物清理完畢和主管機關解除列管分為相續程序。即使頭兩項已完成，指定公告事業仍要向所在地地方主管機關申請解除列管，不能由退租或平面圖更新自動替代。",
+    "explanation": "第 15 條把遷廠等營運異動、原場廢棄物清理完畢和主管機關解除列管分為相續程序。即使頭兩項已完成，指定公告事業仍要向所在地地方主管機關申請解除列管，不能由退租或平面圖更新自動替代。",
+    "optionExplanations": [
+      "正確：符合清理完成之後的法定申請行動及受理機關。",
+      "遷廠公告並非向主管機關申請解除。",
+      "承攬方工務圖不能改變行政列管身分。",
+      "租約關係結束不代表清理列管程序完成。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "事業廢棄物清理計畫書審查管理辦法 第 15 條（民國 114/7/10 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050084&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1388",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1388,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "某營造事業明確屬中央公告須置廢棄物專業技術人員的對象。檢查委託清理的相當注意義務時，內部自主巡察只有每年一次，而且未追蹤缺失。依《事業委託清理之相當注意義務認定準則》第 2 條，何者正確？",
+    "options": [
+      "應每季定期巡察、作成紀錄並追蹤缺失改善",
+      "只須查訪外部受託方、自身內部免巡察",
+      "每年一次即可且不需紀錄",
+      "可把同一份巡察報告複印四份取代每季巡察"
+    ],
+    "answer": 0,
+    "solution": "第 2 條對指定公告須置專業技術人員的事業列出內部自主稽核措施，要求每季巡察，留下紀錄並跟進改善。這與依法特定情況下每年至少一次查訪外部受託者並非同一程序，不能用年度內巡取代季度內巡。",
+    "explanation": "第 2 條對指定公告須置專業技術人員的事業列出內部自主稽核措施，要求每季巡察，留下紀錄並跟進改善。這與依法特定情況下每年至少一次查訪外部受託者並非同一程序，不能用年度內巡取代季度內巡。",
+    "optionExplanations": [
+      "正確：同時包含週期、紀錄與改善追蹤三部分。",
+      "外部受託者查訪不會取消所定的內部巡察。",
+      "把年度的其他措施誤套到每季自主巡察。",
+      "複印不會實現不同季度的實際查核及改善。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "事業委託清理之相當注意義務認定準則 第 2 條（民國 110/2/23 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050085&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1389",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1389,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "營建廢棄物清理與再利用",
+    "question": "廢棄物委託清理涉及跨縣市，甲縣是產生地，乙市是未妥善清理事件的結果地，兩地均已明確。依《事業委託清理之相當注意義務認定準則》第 6 條，何者承辦相當注意義務認定？",
+    "options": [
+      "不論地點均直接由中央主管機關認定",
+      "一律由產生地甲縣辦理",
+      "由結果地的乙市主管機關辦理",
+      "由承攬人選擇自己登記所在地"
+    ],
+    "answer": 2,
+    "solution": "第 6 條對跨轄區案件設有管轄分工，以未妥善清理事件的結果地作為地方主管機關辦理相當注意義務認定的基準。本題結果地已確認為乙市，不因產生地或受託方公司地址不同而改變這項法定分工。",
+    "explanation": "第 6 條對跨轄區案件設有管轄分工，以未妥善清理事件的結果地作為地方主管機關辦理相當注意義務認定的基準。本題結果地已確認為乙市，不因產生地或受託方公司地址不同而改變這項法定分工。",
+    "optionExplanations": [
+      "本條設定地方分工，不是一律由中央辦理。",
+      "產生地不取代明文指定的結果地。",
+      "正確：乙市為題定結果地，正是法定管轄。",
+      "承攬人沒有自行選擇主管機關的權利。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫已施行版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "事業委託清理之相當注意義務認定準則 第 6 條（民國 110/2/23 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050085&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1163",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1163,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構耐火熱分析",
+    "question": "一組實驗用被覆鋼梁的讀值包含試驗爐氣體、被覆外表面和鋼材翼板的同步溫度歷時。題目要把溫度效應輸入鋼梁熱－結構模型，哪一判讀較妥？",
+    "options": [
+      "用氣溫作熱分析的邊界資料之一，鋼材力學性質要依確認的鋼材溫度場",
+      "鋼材表面溫度一律等於被覆外皮讀值",
+      "直接令全梁的鋼溫等於試驗爐任一時刻氣溫",
+      "如果知道最高爐氣溫度，其他時間與位置資料都可捨棄"
+    ],
+    "answer": 0,
+    "solution": "鋼材溫度由熱傳與被覆、截面、暴露位置共同決定，通常不等於周圍氣體或被覆外表。經核實的構件溫度場才適合作為材料性質和熱變形的輸入；爐氣資料則描述加熱邊界，不可未經熱分析直接替代鋼材。",
+    "explanation": "鋼材溫度由熱傳與被覆、截面、暴露位置共同決定，通常不等於周圍氣體或被覆外表。經核實的構件溫度場才適合作為材料性質和熱變形的輸入；爐氣資料則描述加熱邊界，不可未經熱分析直接替代鋼材。",
+    "optionExplanations": [
+      "正確：正確區隔熱邊界資料和材料溫度輸入。",
+      "被覆厚度中可能存在熱梯度，外皮不等於鋼材。",
+      "周圍氣體與實際構件金屬是不同讀值。",
+      "單一峰值沒有描述熱進入構件的時間與位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST《A Review of Models for Heat Transfer in Steel and Concrete Members During Fire》",
+        "url": "https://www.nist.gov/publications/review-models-heat-transfer-steel-and-concrete-members-during-fire"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1164",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1164,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構耐火熱分析",
+    "question": "一片均質教學樣材有相同的傳熱面積，兩種配置只改一項：乙的有效厚度是甲的1.5倍，且導熱係數是甲的0.75倍。題定一維定常熱阻 R＝L/(kA)，比較乙／甲。",
+    "options": [
+      "2.00",
+      "1.125",
+      "0.50",
+      "1.00"
+    ],
+    "answer": 0,
+    "solution": "傳熱面積相同時，熱阻隨厚度線性增加，並與導熱係數成反比。乙／甲為1.5／0.75＝2.00。這只是教學穩態熱阻的相對值，不代表任何保護系統的耐火時間會正好變成兩倍，實際尚有熱容量與環境邊界。",
+    "explanation": "傳熱面積相同時，熱阻隨厚度線性增加，並與導熱係數成反比。乙／甲為1.5／0.75＝2.00。這只是教學穩態熱阻的相對值，不代表任何保護系統的耐火時間會正好變成兩倍，實際尚有熱容量與環境邊界。",
+    "optionExplanations": [
+      "正確：介質增厚且導熱率變小，以厚度比除導熱係數比。",
+      "1.125將厚度比和導熱係數比相乘。",
+      "取倒數只會得到甲／乙。",
+      "兩項改動使熱阻同時上升，不互相抵銷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST《A Review of Models for Heat Transfer in Steel and Concrete Members During Fire》",
+        "url": "https://www.nist.gov/publications/review-models-heat-transfer-steel-and-concrete-members-during-fire"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1165",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1165,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構耐火熱分析",
+    "question": "兩個同面積的一維絕熱試件，外側熱條件相同。模型甲與乙的總定常熱阻已相同，但熱容不同；冷態起算時量到乙吸收熱後升溫較慢。關於兩案的區別，何者合理？",
+    "options": [
+      "同定常熱阻一定代表每一時刻溫度完全相同",
+      "只取最終熱阻就能精確反算兩案全部暫態資料",
+      "較慢初期升溫可直接證明任何持續時間下的耐火要求",
+      "熱阻與熱容量分別影響穩定熱流與暫態溫度，應依時間歷程驗證"
+    ],
+    "answer": 3,
+    "solution": "熱阻主要描述在指定溫差下的熱傳阻礙，熱容量描述某一熱量會造成多大溫度升幅。兩套材料在最終定常熱流相同，不等於途中吸收、儲存與散去同樣的熱，所以仍須比較相應的暫態材料與構件溫度。",
+    "explanation": "熱阻主要描述在指定溫差下的熱傳阻礙，熱容量描述某一熱量會造成多大溫度升幅。兩套材料在最終定常熱流相同，不等於途中吸收、儲存與散去同樣的熱，所以仍須比較相應的暫態材料與構件溫度。",
+    "optionExplanations": [
+      "還有熱容量及其他暫態參數。",
+      "定常值並沒有保存暫態歷時資訊。",
+      "初期結果不能取代完整規定時程及性能指標。",
+      "正確：應把傳熱與儲熱機制分開。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST《A Review of Models for Heat Transfer in Steel and Concrete Members During Fire》",
+        "url": "https://www.nist.gov/publications/review-models-heat-transfer-steel-and-concrete-members-during-fire"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1166",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1166,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "防護構造與熱分析",
+    "question": "一教學防護樣段有兩層材料，熱側外界面恆定90°C，冷側外界面恆定40°C。熱側至中間接面單位面積熱阻0.10 m²·K/W，中間接面至冷側0.15。題定一維穩態、接觸完全。中間接面溫度是多少？",
+    "options": [
+      "60°C",
+      "65°C",
+      "80°C",
+      "70°C"
+    ],
+    "answer": 3,
+    "solution": "兩層串聯熱流密度相同，為(90−40)÷(0.10＋0.15)＝200 W/m²。從熱側跨第一層降20 K，故界面70°C；若從冷側算，也可由40＋200×0.15得到70°C。",
+    "explanation": "兩層串聯熱流密度相同，為(90−40)÷(0.10＋0.15)＝200 W/m²。從熱側跨第一層降20 K，故界面70°C；若從冷側算，也可由40＋200×0.15得到70°C。",
+    "optionExplanations": [
+      "以第二層的30 K降幅扣熱側，弄反了層序。",
+      "把兩層熱阻視為相同，才會直接取溫度的中值。",
+      "此結果只扣10 K，題定第一層的降幅是20 K。",
+      "正確：依整體熱流與熱側第一層的實際熱阻計算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST《A Review of Models for Heat Transfer in Steel and Concrete Members During Fire》",
+        "url": "https://www.nist.gov/publications/review-models-heat-transfer-steel-and-concrete-members-during-fire"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1167",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1167,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構耐火熱分析",
+    "question": "一隔熱檢測示範樣段採正向一維平行熱傳近似。正常區占總面積95%，單位面積熱阻0.5 m²·K/W；一小段實體導熱橋占5%，熱阻0.1 m²·K/W。題定兩區同受40 K溫差，問全區面積平均熱通量。",
+    "options": [
+      "240 W/m²",
+      "80 W/m²",
+      "96 W/m²",
+      "83.3 W/m²"
+    ],
+    "answer": 2,
+    "solution": "兩區在一樣溫差下各自通熱，因此先求正常區40／0.5＝80 W/m²，導熱橋40／0.1＝400 W/m²，再以面積比例取平均：0.95×80＋0.05×400＝96 W/m²。不能直接平均串聯熱阻，因為此題是並行路徑。",
+    "explanation": "兩區在一樣溫差下各自通熱，因此先求正常區40／0.5＝80 W/m²，導熱橋40／0.1＝400 W/m²，再以面積比例取平均：0.95×80＋0.05×400＝96 W/m²。不能直接平均串聯熱阻，因為此題是並行路徑。",
+    "optionExplanations": [
+      "把兩區重分成各一半，與題給面積比不符。",
+      "相當於把導熱橋面積當成零。",
+      "正確：各區熱通量按面積加權，得96。",
+      "近似把兩熱阻按面積平均後再除，與並聯熱流不符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST《A Review of Models for Heat Transfer in Steel and Concrete Members During Fire》",
+        "url": "https://www.nist.gov/publications/review-models-heat-transfer-steel-and-concrete-members-during-fire"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1168",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1168,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構耐火熱分析",
+    "question": "某教學鋼梁模型在一個核實的均溫狀態，題定初始彈性模數保留比0.70、名義降伏應力保留比0.50。初始 E＝200 GPa、名義降伏應力300 MPa。以兩數的比值 σy/E 作理想化線彈性應變界線，新值相對初始是多少？",
+    "options": [
+      "1.40倍",
+      "約0.714倍",
+      "0.50倍",
+      "0.35倍"
+    ],
+    "answer": 1,
+    "solution": "所問應變尺度是兩量的比值，不直接等於任一量的折減。再比較兩個狀態，初始值σy/E會消去，新值比例為0.50／0.70約0.714。這是題定理想應變界線，不代表真實材料到此恰成屈服，更不等於構件耐火能力。",
+    "explanation": "所問應變尺度是兩量的比值，不直接等於任一量的折減。再比較兩個狀態，初始值σy/E會消去，新值比例為0.50／0.70約0.714。這是題定理想應變界線，不代表真實材料到此恰成屈服，更不等於構件耐火能力。",
+    "optionExplanations": [
+      "1.40是把新與初始比例取倒數。",
+      "正確：以強度保留比除剛度保留比。",
+      "0.50只計降伏應力折減，漏了模數。",
+      "0.35把兩個保留比相乘。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN 1681《Best Practice Guidelines for Structural Fire Resistance Design of Concrete and Steel Buildings》",
+        "url": "https://www.nist.gov/publications/best-practice-guidelines-structural-fire-resistance-design-concrete-and-steel-buildings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1169",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1169,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構耐火熱分析",
+    "question": "兩段受熱的教學鋼梁在某時刻截面平均溫度相同。甲截面各點近於同溫；乙的上、下部有明顯溫差。只問簡化模型自由熱變形，能否用「平均值相同」證明兩段熱曲率也相同？",
+    "options": [
+      "能，同一平均溫度即排除一切熱彎曲",
+      "能，有明顯梯度時必只有軸向變形",
+      "不能，因量到平均值後就無法使用溫度做任何力學估算",
+      "不能，平均值可能代表同量均勻熱伸長，但厚度方向溫差會引起不同熱曲率"
+    ],
+    "answer": 3,
+    "solution": "在小變形近似中，均勻部分主要決定自由軸向熱伸長，而截面不同位置希望伸長不同，才可能造成自由熱曲率。兩段平均溫度相同但梯度不同，不能只用平均值判定相同彎翹；尚應注意截面不均溫可能改變材料性質。",
+    "explanation": "在小變形近似中，均勻部分主要決定自由軸向熱伸長，而截面不同位置希望伸長不同，才可能造成自由熱曲率。兩段平均溫度相同但梯度不同，不能只用平均值判定相同彎翹；尚應注意截面不均溫可能改變材料性質。",
+    "optionExplanations": [
+      "平均溫度是截面平均，不能代表分布。",
+      "溫度梯度正可造成不同纖維伸縮與彎曲。",
+      "平均值對均勻熱變形仍有用，只是不能概括全場。",
+      "正確：需保留縱向和厚度方向溫度的相應物理量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST《A Review of Models for Heat Transfer in Steel and Concrete Members During Fire》",
+        "url": "https://www.nist.gov/publications/review-models-heat-transfer-steel-and-concrete-members-during-fire"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1170",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1170,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構耐火熱分析",
+    "question": "教學用被覆短柱在某時刻已知每米構件受熱流入的熱量率之比為甲：乙＝1：1；另題定每米等效熱容量為甲：乙＝1：1.6。忽略散熱及瞬間熱容變化。乙的當下升溫率為甲的幾倍？",
+    "options": [
+      "0.625",
+      "1.60",
+      "1.00",
+      "2.56"
+    ],
+    "answer": 0,
+    "solution": "短時間熱量帳用熱量率除以等效熱容量即可求升溫率。熱量輸入相同時，乙的熱容量為1.6倍，要讓同認列溫升需要更多熱，因此當下乙／甲升溫率是1／1.6＝0.625，相較較慢；不能把它外推為整個受熱過程的線性結果。",
+    "explanation": "短時間熱量帳用熱量率除以等效熱容量即可求升溫率。熱量輸入相同時，乙的熱容量為1.6倍，要讓同認列溫升需要更多熱，因此當下乙／甲升溫率是1／1.6＝0.625，相較較慢；不能把它外推為整個受熱過程的線性結果。",
+    "optionExplanations": [
+      "正確：相同熱輸入時，速率與熱容量成反比。",
+      "把熱容量比直接當成升溫率比。",
+      "這需要兩案熱容量也相同。",
+      "沒有題定升溫率跟熱容量平方成正比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST《A Review of Models for Heat Transfer in Steel and Concrete Members During Fire》",
+        "url": "https://www.nist.gov/publications/review-models-heat-transfer-steel-and-concrete-members-during-fire"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1171",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1171,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐火構造試驗",
+    "question": "同一工程的構件有兩份獨立證書：甲是單件保護材料對鋼片的熱傳試驗，乙是包含實體梁、接頭、被覆、荷載與支承的組合試驗。只問兩類證據對受保護構件的適用範圍。",
+    "options": [
+      "乙的全部結果可無上限套用在任何不同斷面",
+      "甲的單材性能可當所有接頭與組合物的耐火時效",
+      "乙直接表徵較完整的受試組合；甲不能代替組裝、各接合面與受力條件的證明",
+      "兩者只要試驗材料顏色相同則完全等價"
+    ],
+    "answer": 2,
+    "solution": "保護材單材試驗可提供熱分析所需的性質或比較資訊，但組合體受熱還取決於構件形狀、支承、接合、受荷及安裝工作。包含這些因素的組合試驗較直接說明受試樣段，但仍須核對其代表性，不可自動推及所有工程。",
+    "explanation": "保護材單材試驗可提供熱分析所需的性質或比較資訊，但組合體受熱還取決於構件形狀、支承、接合、受荷及安裝工作。包含這些因素的組合試驗較直接說明受試樣段，但仍須核對其代表性，不可自動推及所有工程。",
+    "optionExplanations": [
+      "組合結果仍受實物與試驗範圍限制。",
+      "單材熱性不能代表未測接合細部與構件受力。",
+      "正確：區分材料輸入與系統層次證據。",
+      "外觀一致不是試驗等價的依據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST《Fire Resistance of Structural Members and Assemblies》",
+        "url": "https://www.nist.gov/publications/fire-resistance-structural-members-and-assemblies"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1172",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1172,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐火構造試驗",
+    "question": "一候選樓板的標準試驗紀錄依同一程序判讀：在指定時間內，樓板仍能承受試驗荷重；背火表面的隔熱指標卻已超過題定門檻。若本案要求承載及隔熱皆符合，哪項正確？",
+    "options": [
+      "將承載結果和隔熱結果數值相平均即能宣告合格",
+      "只確認承載合格不夠，兩項判準須分別驗證",
+      "承載符合即可宣稱兩項同時合格",
+      "隔熱不符表示承載一定也已失效"
+    ],
+    "answer": 1,
+    "solution": "承載指標檢查試件在指定工況是否仍承擔荷載；隔熱保護檢查受保護側的傳熱影響。兩個性能可在不同時點達到門檻。如果目標同時要求兩者，只知道其中一個通過不能代替另一個，也不能拿不同物理量平均。",
+    "explanation": "承載指標檢查試件在指定工況是否仍承擔荷載；隔熱保護檢查受保護側的傳熱影響。兩個性能可在不同時點達到門檻。如果目標同時要求兩者，只知道其中一個通過不能代替另一個，也不能拿不同物理量平均。",
+    "optionExplanations": [
+      "不同性能判準不可以相平均。",
+      "正確：按各自門檻判定，不能只驗其中一項。",
+      "忽略了另一項已超門檻的必要條件。",
+      "承載與隔熱不是同一物理量，不必同時失效。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST《Fire Resistance of Structural Members and Assemblies》",
+        "url": "https://www.nist.gov/publications/fire-resistance-structural-members-and-assemblies"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1173",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1173,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐火構造試驗",
+    "question": "兩個被覆構造的見證試驗均使用相同的爐程。甲試件為無實際豎向荷載的構件，乙試件則包含題定使用軸壓與端部構造。顧問想把甲的溫度記錄單獨當乙承重性能完整證明。何者合理？",
+    "options": [
+      "兩個爐程一樣即可直接證明受力變形也一樣",
+      "只要比較試驗前外觀就可由熱資料直接得承載",
+      "不能，溫度量測是熱證據，承重性能還需相符的力學荷載與約束證據",
+      "甲沒有外載證明比乙更不利，故必覆蓋"
+    ],
+    "answer": 2,
+    "solution": "爐程與構件溫度記錄主要支持熱條件；變形、反力與承受使用荷載的能力還由幾何、鋼材性能、端部拘束和載重決定。無載量測可作熱模型的部分證據，但不能獨立證明另一試件已達承重指標。",
+    "explanation": "爐程與構件溫度記錄主要支持熱條件；變形、反力與承受使用荷載的能力還由幾何、鋼材性能、端部拘束和載重決定。無載量測可作熱模型的部分證據，但不能獨立證明另一試件已達承重指標。",
+    "optionExplanations": [
+      "爐程相同未涵蓋荷載與拘束差異。",
+      "外觀資料不能替代受力驗證。",
+      "正確：熱資料與承重試驗各自有適用目標。",
+      "去掉外載並未使其變成所有承重工況的最不利。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN 1681《Best Practice Guidelines for Structural Fire Resistance Design of Concrete and Steel Buildings》",
+        "url": "https://www.nist.gov/publications/best-practice-guidelines-structural-fire-resistance-design-concrete-and-steel-buildings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1174",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1174,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐火構造試驗",
+    "question": "某測試樣段在簡報中標示「通過指定標準加熱時間」。會議有人把這行字解讀為所有真實火場的同一構件一定在完全相同分鐘數失去承載。何者最合理？",
+    "options": [
+      "只取兩次真實火場平均時間就肯定和證書一致",
+      "合理，標準試驗恰好代表任一真實暴露歷時",
+      "耐火試驗如果有時間單位，就與構件配置無關",
+      "不合理，通過時間指受試組合對指定條件的表現，不能當成任意實際情境的精確失效計時"
+    ],
+    "answer": 3,
+    "solution": "標準加熱程序建立一致的比較及認可條件，結果須連同受試構造、試驗荷載、邊界及所用判準解讀。未給真實暴露及結構現況時，耐火時間不能預告某一實際場所何時失效，更不能替代原有防護及專業審查。",
+    "explanation": "標準加熱程序建立一致的比較及認可條件，結果須連同受試構造、試驗荷載、邊界及所用判準解讀。未給真實暴露及結構現況時，耐火時間不能預告某一實際場所何時失效，更不能替代原有防護及專業審查。",
+    "optionExplanations": [
+      "真實事件時間不能靠平均即回到同一試驗狀態。",
+      "標準條件只有特定的適用範圍。",
+      "構造配置是適用試驗結果的重要條件。",
+      "正確：正確指出時間證據的涵義與限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST《Fire Resistance of Structural Members and Assemblies》",
+        "url": "https://www.nist.gov/publications/fire-resistance-structural-members-and-assemblies"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1175",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1175,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐火構造試驗",
+    "question": "某保護構造比較有兩種佈置：一種載重試驗中允許自由熱伸縮，另一種有額外與試驗架相連的軸向限制。題定材料、構件及熱條件相同。能否只從兩者加熱輸入相同就保證力學反應同樣？",
+    "options": [
+      "可以，存在約束就不會有熱形變或附加內力",
+      "不能，熱伸縮受阻程度可改變反力、形變及內力分配",
+      "只有測點數量一樣就可跳過對支承說明",
+      "可以，力學與約束不相干"
+    ],
+    "answer": 1,
+    "solution": "材料熱應變和構件能否自由產生總變位是兩件事。若約束阻止自由伸縮，部分熱應變會以結構反力及內力表現；約束與其他構件共同作用，也可改變彎曲及位移，因此同加熱不能直接判為等同受力。",
+    "explanation": "材料熱應變和構件能否自由產生總變位是兩件事。若約束阻止自由伸縮，部分熱應變會以結構反力及內力表現；約束與其他構件共同作用，也可改變彎曲及位移，因此同加熱不能直接判為等同受力。",
+    "optionExplanations": [
+      "拘束可能導致額外反力，而非讓所有效應消失。",
+      "正確：熱與力學分析都需要約束資訊。",
+      "量測點數不改變實際支承條件。",
+      "不同邊界可能改變受熱時的內力和變形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN 1681《Best Practice Guidelines for Structural Fire Resistance Design of Concrete and Steel Buildings》",
+        "url": "https://www.nist.gov/publications/best-practice-guidelines-structural-fire-resistance-design-concrete-and-steel-buildings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1176",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1176,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐火構造試驗",
+    "question": "一高溫教學模型把某板兩方向的熱變形輸出分開：水平位移已符合某局部接縫的相容裕度，但同位置的轉角資料沒有列出。接頭驗證須同時滿足平移與轉角。應如何解讀分析結果？",
+    "options": [
+      "把水平位移直接除以任意一個長度，就可當成所有接頭轉角",
+      "水平位移通過即表示接頭轉動需求皆通過",
+      "只要是耐火題，轉角不可能影響接頭構造",
+      "先確認這個接頭的轉角需求與驗證資料，不能只拿單一位移代替兩項"
+    ],
+    "answer": 3,
+    "solution": "接頭的適用條件可以分別限制方向移動和變角。即使某平移量在已驗證範圍，接合在相對轉角下的局部變形與截面作用仍待核對；若沒有轉角位置與參照，就不能用單一位移或任意長度推知。",
+    "explanation": "接頭的適用條件可以分別限制方向移動和變角。即使某平移量在已驗證範圍，接合在相對轉角下的局部變形與截面作用仍待核對；若沒有轉角位置與參照，就不能用單一位移或任意長度推知。",
+    "optionExplanations": [
+      "轉角要有正確的位移分布與量測基線。",
+      "不同自由度須各別核對。",
+      "接頭常須容許熱曲率與構件轉動。",
+      "正確：把轉角當另一個未驗證的控制量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN 1681《Best Practice Guidelines for Structural Fire Resistance Design of Concrete and Steel Buildings》",
+        "url": "https://www.nist.gov/publications/best-practice-guidelines-structural-fire-resistance-design-concrete-and-steel-buildings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1177",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1177,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐火構造試驗",
+    "question": "一組合樓板的耐火資格文件指定暴露方向。實體的上下層材、保護層及板面細部不對稱；規劃者想把底側加熱的試驗直接視為同樣涵蓋頂側加熱。何者適當？",
+    "options": [
+      "只要兩側同樣總厚度就可以隨意翻面",
+      "組合上下對稱不是必要條件，任何暴露方向都必恰同",
+      "需確認暴露側與試驗適用範圍；非對稱系統對另一方向可能有不同熱與力學行為",
+      "耐火只反映顏色與重量，暴露側完全不影響"
+    ],
+    "answer": 2,
+    "solution": "若組合從上下兩側有不同材料排列，熱流經路徑、鋼筋或鋼件受熱、受火側的材料狀態及變形都可能改變。指定單向暴露的試驗不能直接反轉使用，應以文件範圍與相符的工程證據確認另一方向。",
+    "explanation": "若組合從上下兩側有不同材料排列，熱流經路徑、鋼筋或鋼件受熱、受火側的材料狀態及變形都可能改變。指定單向暴露的試驗不能直接反轉使用，應以文件範圍與相符的工程證據確認另一方向。",
+    "optionExplanations": [
+      "相同總厚度不足以反映材料位置和熱流。",
+      "不對稱配置不能預設翻面後一樣。",
+      "正確：應依實物層序及所驗證的暴露方向。",
+      "色與重不是決定構造反應的全部。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST《Fire Resistance of Structural Members and Assemblies》",
+        "url": "https://www.nist.gov/publications/fire-resistance-structural-members-and-assemblies"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1178",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1178,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐火構造試驗",
+    "question": "某鋼框受保護構造的證明只涵蓋原模型已查的單跨梁，工程提出加入與鄰跨剛接的相連構架。梁自身的包覆材料不變，邊界卻不再相同。要怎樣使用單跨證據？",
+    "options": [
+      "只要鄰跨梁較長就必不會受中央受熱構造影響",
+      "把單跨的所有內力一律乘兩倍後，便精確表示新構架",
+      "包覆不變保證連續與不連續構架完全等效",
+      "單跨證據可作相符局部的輸入，但整體支承、接頭、變形相容須另核"
+    ],
+    "answer": 3,
+    "solution": "單跨試驗反映它的荷載與邊界，並不會自動涵蓋後來新增的框架路徑。剛接到鄰跨可改變構件熱變形如何被約束及作用如何送往其他位置，所以應保留適用的局部證據，再核對完整連續構架。",
+    "explanation": "單跨試驗反映它的荷載與邊界，並不會自動涵蓋後來新增的框架路徑。剛接到鄰跨可改變構件熱變形如何被約束及作用如何送往其他位置，所以應保留適用的局部證據，再核對完整連續構架。",
+    "optionExplanations": [
+      "幾何長短未提供足以排除結構連動的證明。",
+      "不同受力路徑不會服從任意固定倍率。",
+      "包覆材料僅是模型的一部分。",
+      "正確：局部性能證據和整體系統分析互補。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN 1681《Best Practice Guidelines for Structural Fire Resistance Design of Concrete and Steel Buildings》",
+        "url": "https://www.nist.gov/publications/best-practice-guidelines-structural-fire-resistance-design-concrete-and-steel-buildings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1179",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1179,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "高溫與事故後證據",
+    "question": "一則教學調查案例只拍到受熱混凝土樓板的表面剝落；尚未取得剝落深度、鋼筋狀況及板跨的變形資料。有人欲立刻以照片宣布原承載已恢復。哪項合理？",
+    "options": [
+      "應把可見損傷做位置化紀錄，後續由專業評估材料、深度、配筋與現況傳力，再判定",
+      "剝落若只拍到一次即可視為不重要",
+      "只看表面是否乾燥就能完全排除殘餘損傷",
+      "從照片可直接證明深層材料沒有任何改變"
+    ],
+    "answer": 0,
+    "solution": "照片可定位可見剝落，不能證明板內混凝土、鋼筋錨固或支承皆維持原性能。事故後若要理解殘留能力，應由適格專業依現況、受力與合適調查資料評估，不可把有或無表面異狀當成可重新使用的充分證據。",
+    "explanation": "照片可定位可見剝落，不能證明板內混凝土、鋼筋錨固或支承皆維持原性能。事故後若要理解殘留能力，應由適格專業依現況、受力與合適調查資料評估，不可把有或無表面異狀當成可重新使用的充分證據。",
+    "optionExplanations": [
+      "正確：照片是調查起點，還要確認範圍及承載路徑。",
+      "拍攝次數與損傷的重要性無直接關係。",
+      "乾燥只是一種表面狀態，並非殘餘性能測試。",
+      "表面照片不具直接驗證深層材料的能力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST《White Paper on Fire Resistance of Concrete Structures》",
+        "url": "https://www.nist.gov/publications/white-paper-fire-resistance-concrete-structures"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1180",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1180,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "高溫與事故後證據",
+    "question": "一個受熱混凝土的研究試體在兩個實驗中有相同表面溫度峰值，但內部兩個深度溫度歷時不同。研究人員欲將表面最高值換算為每個深度的殘餘彈性模數。何者適當？",
+    "options": [
+      "同表面峰值就能得到完全相同的深度材料分布",
+      "只取最內一點的溫度就可以平均等分所有材料性質",
+      "試件內部越深必和表面同時達峰，因此用表面即可",
+      "應保留不同深度的受熱歷時和對應材料證據，不以單一表面值代表全厚度"
+    ],
+    "answer": 3,
+    "solution": "受熱後材料變化可能隨深度和經歷的溫度歷時不同。表面峰值相同只提供一個邊界觀測，不能替代材料內部熱狀態；需比對深度實測或經查證的模型，再以適用的事後材料資訊描述殘餘性質。",
+    "explanation": "受熱後材料變化可能隨深度和經歷的溫度歷時不同。表面峰值相同只提供一個邊界觀測，不能替代材料內部熱狀態；需比對深度實測或經查證的模型，再以適用的事後材料資訊描述殘餘性質。",
+    "optionExplanations": [
+      "表面相同不表示內部時間—溫度關係相同。",
+      "最內單點無法代表所有區段。",
+      "熱擴散可使不同深度在不同時間達各自峰值。",
+      "正確：深度反應與實驗相符的材料資料是必要條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST《White Paper on Fire Resistance of Concrete Structures》",
+        "url": "https://www.nist.gov/publications/white-paper-fire-resistance-concrete-structures"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1181",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1181,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "高溫與事故後證據",
+    "question": "兩組鋼梁的小試件報告採不同力學量：甲是在穩定高溫時量得當下剛度；乙是冷卻回室溫後測得殘餘剛度。題定最終要描述事後的常溫性能。如何選資料較合理？",
+    "options": [
+      "兩個剛度只能用一個符號認列，沒有工程差別",
+      "使用甲，因只要經歷過加熱在常溫和高溫的剛度必相同",
+      "優先查與冷卻後及相似熱歷程相符的乙資料；不能用當下高溫值當成事後殘餘值",
+      "取甲乙平均即可消除歷程差別"
+    ],
+    "answer": 2,
+    "solution": "高溫當下的材料表現可含可逆的溫度效應，冷卻後殘餘性質則是在另外一種狀態下量測，可能受實際高溫歷程影響。若目標是事後常溫反應，應選與其溫度歷史及量測狀態相符的證據，不可把兩者混為一談。",
+    "explanation": "高溫當下的材料表現可含可逆的溫度效應，冷卻後殘餘性質則是在另外一種狀態下量測，可能受實際高溫歷程影響。若目標是事後常溫反應，應選與其溫度歷史及量測狀態相符的證據，不可把兩者混為一談。",
+    "optionExplanations": [
+      "兩個模數的量綱可相同，但代表不同狀態。",
+      "當下材料性質不一定在冷卻後維持同值。",
+      "正確：以正確時點對應題定事後目標。",
+      "平均無法保留各量的物理條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN 1681《Best Practice Guidelines for Structural Fire Resistance Design of Concrete and Steel Buildings》",
+        "url": "https://www.nist.gov/publications/best-practice-guidelines-structural-fire-resistance-design-concrete-and-steel-buildings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1182",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1182,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "高溫與事故後證據",
+    "question": "某受熱後構件調查有三種獨立資料：圖面是原設計直線、繪圖掃描是事故後變形形狀、另一處則有事故前已做的同一條邊線實測。若只想辨識事故期間出現的新永久變形，哪種比較較有意義？",
+    "options": [
+      "只把事故後形狀減去理論設計，原施工偏差不必考慮",
+      "同一基準比事故前後實測，另記不確定度，避免把原安裝偏差算進新變形",
+      "只有設計直線才正確，實測應全部忽略",
+      "形狀只看一個點的相對樓地板，不查樓板本身是否移動"
+    ],
+    "answer": 1,
+    "solution": "原設計線與實體完工線可能有施工偏差，直接用實測加設計對比會混入既有不平直。若有事故前同一位置的量測，宜用穩定基準做前後對位並記錄資料精度及可比性，才較能辨識新產生的變形。",
+    "explanation": "原設計線與實體完工線可能有施工偏差，直接用實測加設計對比會混入既有不平直。若有事故前同一位置的量測，宜用穩定基準做前後對位並記錄資料精度及可比性，才較能辨識新產生的變形。",
+    "optionExplanations": [
+      "設計值未描述事故前的真正幾何外形。",
+      "正確：前後同一測線同基準做差可減少既有偏差的混入。",
+      "實測才可支持發現既有及新變化的差別。",
+      "移動的參照物會把自己的變形污染讀值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN 1681《Best Practice Guidelines for Structural Fire Resistance Design of Concrete and Steel Buildings》",
+        "url": "https://www.nist.gov/publications/best-practice-guidelines-structural-fire-resistance-design-concrete-and-steel-buildings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1183",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1183,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "高溫與事故後證據",
+    "question": "某強度研究使用事故區的幾個表層混凝土試點，其他較深區和不同材料構件未取樣。結案簡報打算把這組局部檢測平均值直接代表所有柱梁與板的殘餘材料強度。何者合理？",
+    "options": [
+      "局部資料可描述被取樣條件，但要說明代表性，不宜將同一平均值套到不同深度與構件",
+      "有一個表層測點就足以解決所有樣本變異",
+      "地上構件稱為同一樓棟即可認定各處受熱完全相同",
+      "只要總平均鋼筋強度沒變，就可以通用於混凝土"
+    ],
+    "answer": 0,
+    "solution": "受熱及保護配置可能隨構件類型、位置、深度和歷程而異。應依目標機制判讀樣本所代表的區段、材料性質與變異，必要時由合格專業規劃更多對照或取樣，不能從少量表面結果概括全構架。",
+    "explanation": "受熱及保護配置可能隨構件類型、位置、深度和歷程而異。應依目標機制判讀樣本所代表的區段、材料性質與變異，必要時由合格專業規劃更多對照或取樣，不能從少量表面結果概括全構架。",
+    "optionExplanations": [
+      "正確：說清抽樣代表範圍與適用性。",
+      "一點不能估計不同構件及深度的變異與範圍。",
+      "同棟不同位置可以有不同的被覆和熱歷程。",
+      "鋼筋與混凝土是不同調查對象。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST《White Paper on Fire Resistance of Concrete Structures》",
+        "url": "https://www.nist.gov/publications/white-paper-fire-resistance-concrete-structures"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1184",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1184,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐火熱力模型",
+    "question": "一塊教學用牆體防護樣段的量測輸出四個熱通量點。試驗文件只要求報告「整區在該時刻的淨吸熱量與背面最大溫升」，後者尚未有資料。試驗者欲用所有測點的平均熱通量通過規則，替代背面最高溫升的驗證。何者合理？",
+    "options": [
+      "可，平均熱通量相同，背面各點最高溫升一定相同",
+      "不可，總熱量指標與背面局部溫升分屬不同輸出，須取得相對應資料",
+      "可以，把流入熱率乘以任一材料密度就一定得到背面最高點",
+      "不可，因熱通量和溫度完全沒有物理關係"
+    ],
+    "answer": 1,
+    "solution": "整區淨吸熱是熱通量的面積積分與符號帳，背面最大溫升則是特定表面點相對初始的溫度增量。兩者可透過完整熱傳與熱容量模型關聯，但不能只用一個全區平均熱流判斷最高局部溫升是否符合。",
+    "explanation": "整區淨吸熱是熱通量的面積積分與符號帳，背面最大溫升則是特定表面點相對初始的溫度增量。兩者可透過完整熱傳與熱容量模型關聯，但不能只用一個全區平均熱流判斷最高局部溫升是否符合。",
+    "optionExplanations": [
+      "空間平均值不能唯一識別局部最高溫。",
+      "正確：依各自指標取得相對應的熱流或局部溫度資料。",
+      "單一材料密度不能代替幾何、熱容量及邊界分析。",
+      "兩者有物理連結，但不是可直接互換的同一輸出。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST《A Review of Models for Heat Transfer in Steel and Concrete Members During Fire》",
+        "url": "https://www.nist.gov/publications/review-models-heat-transfer-steel-and-concrete-members-during-fire"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1185",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1185,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐火熱力模型",
+    "question": "一線彈性組架在兩個教學載入狀態的剛度矩陣等同。甲只有施加的普通外力，乙除了同一外力還有已知自由熱應變。兩狀態皆使用同一穩定支承模型。直接把兩案相同剛度解釋成變位與反力全同，是否適當？",
+    "options": [
+      "適當，因剛度矩陣獨立決定全部解",
+      "不適當，額外自由熱應變是不同的相容輸入，即使剛度矩陣未改也可能有新反應",
+      "不適當，因有熱應變就表示外力一定完全為零",
+      "適當，因熱應變只在材料降伏後才出現"
+    ],
+    "answer": 1,
+    "solution": "線性方程除了剛度本身，還要有外力、處方位移與初始／自由應變等輸入。題設自由熱應變可和實際的拘束不相容，使反力、構件力與變形不同；不能只從剛度相同就忽略額外的變形來源。",
+    "explanation": "線性方程除了剛度本身，還要有外力、處方位移與初始／自由應變等輸入。題設自由熱應變可和實際的拘束不相容，使反力、構件力與變形不同；不能只從剛度相同就忽略額外的變形來源。",
+    "optionExplanations": [
+      "剛度不是方程等式的全部已知量。",
+      "正確：邊界、荷載及自由應變都可能影響解。",
+      "新增熱應變不會取消題定普通外力。",
+      "線彈性材料也可出現自由熱膨脹。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN 1681《Best Practice Guidelines for Structural Fire Resistance Design of Concrete and Steel Buildings》",
+        "url": "https://www.nist.gov/publications/best-practice-guidelines-structural-fire-resistance-design-concrete-and-steel-buildings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1186",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1186,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐火熱力模型",
+    "question": "一段保護樣品有兩個同步感測器。甲在開始加熱讀42°C，指定時刻讀76°C；乙初始25°C，指定時刻讀67°C。題定只問相對各自初始值的最大「升溫」，限這兩個指定讀值。",
+    "options": [
+      "乙較大，甲34 K、乙42 K",
+      "甲乙升溫相同，因在同時讀取",
+      "甲較大，因76高於67",
+      "兩者升溫都為9 K"
+    ],
+    "answer": 0,
+    "solution": "升溫不是直接比較末時刻的絕對溫度，而是先扣掉各處自己的初始值。甲76−42＝34 K，乙67−25＝42 K，因此乙雖然末時刻的溫度較低，對各自基準計卻升得較多。若評估耐火指標，應按其使用的是溫度或溫升取量。",
+    "explanation": "升溫不是直接比較末時刻的絕對溫度，而是先扣掉各處自己的初始值。甲76−42＝34 K，乙67−25＝42 K，因此乙雖然末時刻的溫度較低，對各自基準計卻升得較多。若評估耐火指標，應按其使用的是溫度或溫升取量。",
+    "optionExplanations": [
+      "正確：根據各自基準求差，乙增量更大。",
+      "同步量測不能令兩處初始溫度相等。",
+      "76與67是末時刻絕對讀值。",
+      "9是指定時刻兩讀值的差，非任一升溫。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST《Fire Resistance of Structural Members and Assemblies》",
+        "url": "https://www.nist.gov/publications/fire-resistance-structural-members-and-assemblies"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
