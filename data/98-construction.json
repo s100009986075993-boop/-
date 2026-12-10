@@ -41,15 +41,15 @@
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "粒料面乾飽和",
-    "explanationSummary": "面乾內飽和的骨材基本上不吸走拌和水，也不另帶表面自由水。",
+    "chapterDetail": "骨材含水狀態與配比用水",
+    "explanationSummary": "以面乾內飽和作配比基準；較濕扣自由水，較乾則補算吸水。",
     "explanationBatch": "2026-12-07-106",
-    "solution": "混凝土配比常以面乾內飽和狀態作基準：開口孔隙已被水填滿，表面卻不掛水。實際骨材偏濕時應扣除自由表面水，偏乾時須考量其吸水量，才能控制所需有效水量及水灰比。",
+    "solution": "「面乾內飽和」的表面沒有自由水，而可吸水孔隙已充水。把它當作配比基準，可將漿體有效用水與骨材孔隙吸收的水分開。假設某批骨材以烘乾質量計含水 4%、吸水率 1%，每 100 kg 烘乾基準料有約 3 kg 可帶入漿體的表面自由水，拌和加水量應依核可配比調整。實際不必在現場把骨材全處理到面乾內飽和，只須測含水並校正。",
     "optionExplanations": [
-      "絕乾骨材容易從拌合物吸水。",
-      "面乾但內部未飽和仍可能吸水。",
-      "表面乾且內部飽和，最能維持題設拌和水量。",
-      "帶表面自由水會額外增加有效拌和水。"
+      "烘乾骨材尚有最大吸水容量，若不校正會取走漿體的部分水。",
+      "雖然表面沒有自由水，內部仍未飽和，混拌中可能繼續吸水。",
+      "正確：孔隙吸飽、表面無自由水，是配比用水的參考狀態。",
+      "有超出吸水量的自由水；若按原加水量不調整，會提高有效用水。"
     ],
     "explanationSources": [
       {
@@ -66,6 +66,10 @@
       {
         "title": "國土管理署｜結構混凝土施工規範",
         "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      },
+      {
+        "title": "FHWA｜骨材含水與面乾內飽和",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/05068/003.cfm"
       }
     ]
   },
@@ -4205,15 +4209,15 @@
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "坍度與坍流度",
-    "explanationSummary": "坍度是提模前後的鉛垂高度差，不是試體水平擴散量。",
+    "chapterDetail": "一般混凝土坍度的原圖判讀",
+    "explanationSummary": "原卷 A 為①−②：坍度是豎向高度差，不是混凝土展開寬度。",
     "explanationBatch": "2026-12-07-127",
-    "solution": "原圖①是坍度模標示高度，②是脫模後試樣的標示高度，因此取①−②。③和④為水平方向尺寸；量水平擴散是其他試驗的觀念，不能代替本題的高度差。",
+    "solution": "將試模和試體的底面視為同一基準：原圖①到坍度筒原頂面，②到脫模後試體讀取高度，所以以 ①−② 求坍度。③、④標的是水平尺寸；把這些尺寸平均屬於其他擴展量測的思路。讀網站選項時若圈碼或分數因原圖 OCR 黏在一起，請以原卷第 7 頁的清楚標記為準：A ①−②、B ½(③＋④)、C ③−④、D ½(①＋②)。",
     "optionExplanations": [
-      "①−②比較提模前後的鉛垂高度。",
-      "若把縱、橫兩種尺度混算，並不代表下沉量。",
-      "水平寬度的差不是試體鉛垂下沉。",
-      "無論事後試體多寬，坍度不以上下兩個橫向尺寸決定。"
+      "正確：模頂與脫模後試體頂部指定測點的垂直高度差。",
+      "這是③與④兩項水平尺寸的平均，方向和運算均不對。",
+      "這是兩個水平尺寸的差，不等於試料下沉高度。",
+      "即使①、②都是高程，也要求差而不是取平均。"
     ],
     "explanationSources": [
       {
@@ -4230,6 +4234,10 @@
       {
         "title": "內政部建研所：坍度試驗法及高度差",
         "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xNDU2LzE0NDc5Mjk5ODYxLnBkZg%3D%3D#page=41"
+      },
+      {
+        "title": "Caltrans｜新拌混凝土坍度試驗 CTM 556",
+        "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/californiatestmethods-ctm/ctm-556-a11y.pdf#page=2"
       }
     ]
   },
