@@ -659,7 +659,7 @@
     "id": "99-law-10",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "有關接受基地申請建築時,因基地條件之限制,而未能完全使用其獲准移入之容積時,下列敘述何者正確?",
     "options": [
       "剩餘容積可移入同一主要計畫地區範圍內",
@@ -679,7 +679,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -689,13 +689,44 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "已移入但未能用完的剩餘容積",
+    "explanationSummary": "同一主要計畫範圍、另可建築的接受基地，且移轉一次為限。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "依題年容積移轉實施辦法第11條，獲准移入容積若因基地條件無法全用，尚可依程序將剩餘移往同一主要計畫區的其他可建築土地，且只一次；第12條仍要求接受基地依其他分區及建築法規管制。不是持有額度就能任意跨區使用。",
+    "optionExplanations": [
+      "同一主要計畫地區的其他可建築土地，依法再申請一次可用。",
+      "第11條只允許再移轉一次。",
+      "容積率即使依法調整，其他土地分區及建築限制仍要符合。",
+      "地理相鄰不等於同一主要計畫區，不能以鄰近為由跨區。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市計畫容積移轉實施辦法第11、12條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070028&flno=11"
+      },
+      {
+        "title": "國土管理署：都市計畫容積移轉實施辦法",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regush/43"
+      }
+    ]
   },
   {
     "id": "99-law-11",
@@ -1396,7 +1427,7 @@
     "id": "99-law-21",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程技術服務",
     "question": "公共工程履約如發生爭議,乙方如擬依仲裁法規定提付仲裁,應以下列何者指定仲裁處所(甲方指主辦單位;乙方指受委託或承攬單位)?",
     "options": [
       "甲方",
@@ -1416,7 +1447,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1426,13 +1457,44 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "仲裁處所與甲方所在地",
+    "explanationSummary": "『甲方所在地』是相關契約約款的地點基準，不等於甲方任意選地。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "公共工程爭議應先看已納入契約的處理條款及所需程序。依與考題相符的範本，仲裁地以甲方機關所在地為準；是位於哪裡而非誰掌控仲裁。若實際契約採不同合意、法規或有效調解方案，須按實際情況處理。",
+    "optionExplanations": [
+      "題列機關甲方對應範本所稱甲方所在地。",
+      "承攬人可依法提起程序，不表示一律以乙方所在地為仲裁地。",
+      "公共工程委員會的申訴、調解職責不等同依本約指定仲裁處所。",
+      "法院在具體爭議可能有法定職權，但並非題列範本的基本地點。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：政府採購法第85條之1履約爭議",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=85-1"
+      },
+      {
+        "title": "公開早期公共工程技術服務契約範本，爭議處理",
+        "url": "https://file.moc.gov.tw/Download.ashx?n=5aWR57SE5pu4KOeovykucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZXMvQWRtaW5VcGxvYWRzL21vY2hpc3RvcnkvY2NhSW1hZ2VzL25vdGljZS8wLzEwMjA3MTU4LnBkZg%3D%3D#page=24"
+      }
+    ]
   },
   {
     "id": "99-law-22",
@@ -1507,7 +1569,7 @@
     "id": "99-law-23",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程技術服務",
     "question": "依行政院公共工程委員會制定之「公共工程技術服務契約範本」,下列何者不屬於甲方終止契約或解除契約之條件?",
     "options": [
       "乙方發生跳票有財務危機致有無法繼續履約之疑慮者",
@@ -1527,7 +1589,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1537,13 +1599,44 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "履約疑慮與實際不能履約",
+    "explanationSummary": "單純財務疑慮不等於範本所要求的重大事由與不能繼續履約。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "範本列破產或其他重大情事致無法繼續履約作為事由，並不是只要發生一張跳票或機關有疑慮即可援用。嚴重且可歸責的遲延、無正當理由不履約、驗收不合格又逾期未依規處理，另有具體條款。",
+    "optionExplanations": [
+      "單純出現財務問題而只是『疑慮』，未達本題所列實際不能履約條件。",
+      "條文列為因可歸責於乙方重大遲延的可能終止或解除事由。",
+      "無正當理由不履行契約是明列事由。",
+      "審查、查驗或驗收不合格且逾改善通知期限，屬明列事由。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：政府採購法契約相關法源",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "公開早期公共工程技術服務契約範本，終止解除事由",
+        "url": "https://file.moc.gov.tw/Download.ashx?n=5aWR57SE5pu4KOeovykucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZXMvQWRtaW5VcGxvYWRzL21vY2hpc3RvcnkvY2NhSW1hZ2VzL25vdGljZS8wLzEwMjA3MTU4LnBkZg%3D%3D#page=22"
+      }
+    ]
   },
   {
     "id": "99-law-24",
@@ -3521,7 +3614,7 @@
     "id": "99-law-52",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則建築設計施工編之規定,18 層樓高之集合住宅大樓,1 樓為托嬰中心,2 樓到 10 樓為老人安養中心,11 樓到18 樓為住宅,自動撒水設備應設置在那一層以上之樓層?",
     "options": [
       "1",
@@ -3541,7 +3634,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3551,13 +3644,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "十八層建築各層自動撒水",
+    "explanationSummary": "先判高層建築適用，再看各層要求，不只以十一層為起點。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "題設地上18層，達考期第227條高層建築門檻。第257條規定各層自動撒水，已設其他有效自動滅火設備的防護範圍另有例外。這和第257條前段以十一層以上優先設偵煙型探測器是兩個判準；本題地上自一層起。",
+    "optionExplanations": [
+      "本題整棟高層，各地上樓層自第一層起檢討。",
+      "托嬰樓層不因其在安養中心的下方就免除。",
+      "不能只從安養用途的最高樓層起算。",
+      "十一層是同條偵煙探測器設置原則的數字，不是撒水起算層。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 6,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期設計施工編第227、257條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20100823&lser=001#257"
+      }
+    ]
   },
   {
     "id": "99-law-53",

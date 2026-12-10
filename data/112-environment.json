@@ -1214,7 +1214,7 @@
     "id": "112-environment-18",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築熱學",
     "question": "關於600 W 攜帶式石英燈管電暖器的熱效應現象,下列敘述何者正確?",
     "options": [
       "與人體主要的熱交換是透過熱對流",
@@ -1234,7 +1234,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1245,13 +1245,44 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "石英管輻射與空氣的光譜吸收",
+    "explanationSummary": "直接輻射與對流是不同傳熱途徑，水氣可在特定紅外波段吸收。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "石英燈暖器把部分電力轉成紅外線直接照射人體；同距離、其他條件不變時，乾燥空氣在水氣吸收頻帶的直達輻射可較多。實際室內短距離的差異未必可感，亦不能把總600 W當照到人體的量。熱輻射總發射是絕對溫度四次方，不能用攝氏直接倍算。",
+    "optionExplanations": [
+      "人體面向燈管的直接加熱不是主要由空氣對流中轉。",
+      "以題目同等幾何與光譜條件，較少水氣吸收，有利直接照到人體的頻帶能量。",
+      "風使對流散熱改變，不會必然增加燈管輻射輸出。",
+      "按同面積同發射率，(313.15/303.15)⁴約1.14倍；若求淨輻射還要扣環境，同樣不能說必為兩倍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 NASA：水蒸氣在近紅外波段有吸收頻帶",
+        "url": "https://ntrs.nasa.gov/api/citations/19740009000/downloads/19740009000.pdf#page=72"
+      },
+      {
+        "title": "經濟部標準檢驗局：石英管燈型電暖器與輻射波段",
+        "url": "https://www.bsmi.gov.tw/wSite/public/Attachment/f1399258587905.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "112-environment-19",

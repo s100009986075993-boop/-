@@ -3686,7 +3686,7 @@
     "id": "102-construction-59",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工計畫與管理",
     "question": "有關建築工程施工現場之生產力評估方法,下列敘述何者錯誤?",
     "options": [
       "建築工程施工現場若單以「施工進度控制」與「財務報告」相關數據,無法有效量度現場的生產力",
@@ -3706,7 +3706,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3717,13 +3717,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工生產力與工作抽樣",
+    "explanationSummary": "代表性與樣本數決定效力，不是固定觀察半數工區。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "工作抽樣應先定義要量的工作或活動、規劃涵蓋時段及作業群組，再依統計精度安排觀察。財務或進度是結果指標，較難揭露非作業時間；特定小組的短時觀察能定位問題，但不能直接推論整個工區。",
+    "optionExplanations": [
+      "施工進度或金額不直接告知現場每單位輸出的工時或活動利用率。",
+      "工作／非工作是可採的基本活動分類，配合定義作抽樣。",
+      "針對小組的結果可局部使用，推及全工地的代表性較有限。",
+      "沒有觀察至少 50% 工區才有意義的固定比例，須按精度與分布設計抽樣。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AACE RP 22R-01：施工生產力的統計工作抽樣",
+        "url": "https://web.aacei.org/docs/default-source/toc/toc_22r-01.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "102-construction-60",

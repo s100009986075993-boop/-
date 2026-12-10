@@ -1154,7 +1154,7 @@
     "id": "110-structure-18",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "中高樓層建築物採用鋼骨(SS)構造及鋼筋混凝土(RC)構造的效益評估上,下列何者錯誤?",
     "options": [
       "SS 造之結構體自重通常小於RC 造",
@@ -1173,7 +1173,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1184,13 +1184,40 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "同為特殊抗彎矩構架的韌性容量",
+    "explanationSummary": "題年SS與RC的該類規範R值相同，別把常見輕重與規範容量混為一談。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "依考期耐震設計規範表1-3，鋼造與鋼筋混凝土造的特殊抗彎矩構架均列R＝4.8，且須滿足各自延性細部。較輕或振動週期預估較長是常見比較，造價也受工法和市場影響；沒有哪一種只憑材料便在此分類自動享有較高規範R。",
+    "optionExplanations": [
+      "同類中高樓層常見SS自重較小，但仍依構件量和樓板型式。",
+      "建造階段SS結構體造價可較高，選項是常見概略比較，不能視為定律。",
+      "不同材料構架的質量、勁度與規範週期公式有別，SS可較長，仍不是處處必然。",
+      "同為特殊抗彎矩構架，表1-3的名義R均為4.8。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：考期適用耐震設計規範表1-3",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg017015/ch02/type2/gov10/num1/Eg.pdf#page=13"
+      }
+    ]
   },
   {
     "id": "110-structure-19",

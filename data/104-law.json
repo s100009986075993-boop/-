@@ -1346,7 +1346,7 @@
     "id": "104-law-20",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依下圖,建築物2 層以上10 層以下之各樓層,各層外牆於面臨道路或寬度4 公尺以上之通路,每10 公尺設有窗戶者,可免設置緊急進口,其外牆長度之計算為何?",
     "options": [
       "L1＋L2＋L3＋L4＋L5＋L6＋L7",
@@ -1366,7 +1366,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1377,7 +1377,7 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-law/104-20.webp",
@@ -1390,7 +1390,34 @@
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "緊急進口替代開口的外牆計線",
+    "explanationSummary": "用臨接合格街巷可救援的折線長度，不只把投影相加。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "題設第2至10層如以合規的窗或開口替代緊急進口，須檢核面臨道路或至少4公尺通路的外牆，且各層開口密度達每10公尺。原圖自8公尺巷道讀取可及的連續折線，轉折兩邊的短牆段也連續計入，為L2到L6。鄰棟所夾的L1、L7不納入該面，不能把所有周邊都算同一臨路面。",
+    "optionExplanations": [
+      "L1、L7屬題圖旁側鄰棟所夾，不能全數納入。",
+      "只取L2與L6會漏算凹入立面及轉折段。",
+      "L2、L3、L4、L5、L6沿可及連續外牆合計。",
+      "只看平行主段忽略L3、L5的轉折外牆，不符題圖取線。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期設計施工編第108條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20141126&lser=001#108"
+      }
+    ]
   },
   {
     "id": "104-law-21",
@@ -2788,7 +2815,7 @@
     "id": "104-law-41",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地使用管制",
     "question": "某公司擬將租得之山坡地範圍內五公頃之土地,申請使用地變更編定為農牧、林業、國土保安或生態保護用地以外之使用時,下列何者屬應檢附的文件?\n①擬具興辦事業之計畫書 \n②土地使用計畫配置圖及位置圖 \n③申請變更編定同意書 \n④非都市土地變更編定申請書 \n⑤水土保持計畫書",
     "options": [
       "①③④",
@@ -2808,7 +2835,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2819,14 +2846,41 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "承租人辦理用地變更的書件",
+    "explanationSummary": "規劃階段的事業計畫與正式編定時要附核准文件不是同一份東西。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "考期第28條的變更書件包括申請書、配置與位置圖、需取得的同意書。承租人非所有權人，不能援用所有權人免附同意的規定；第30條另外要求先擬具並取得興辦事業計畫核准。水保計畫及其他文件視特定法源或前階段，題目列的①僅為擬具計畫文字，非指已核准的應附文件。",
+    "optionExplanations": [
+      "雖包括同意與申請書，選了①且漏掉②。",
+      "水保計畫書不可取代承租人應附的③。",
+      "②配置位置圖、③同意書、④申請書是這組符合條文的文件。",
+      "缺少配置位置圖與承租人必備的同意書，且混搭其他階段。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期非都市土地使用管制規則第28、30條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0060013&lnndate=20141231&lser=001#28"
+      }
+    ]
   },
   {
     "id": "104-law-42",
@@ -3851,7 +3905,7 @@
     "id": "104-law-56",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程技術服務",
     "question": "建築師應提供機關辦理工程招標之文件包括下列何者?\n①空白標單 \n②施工規範 \n③投標須知 \n④工程契約書 \n⑤設計詳圖",
     "options": [
       "①③④",
@@ -3871,7 +3925,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3882,14 +3936,41 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "招標技術文件與機關行政文件",
+    "explanationSummary": "分清設計成果和機關發布並與廠商簽訂的行政文件。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "依考期技術服務規定，設計端編製施工規範、工程量與報價所需資料、設計詳圖。考題把空白標單列入供業主發包的設計資料，機關的投標須知及契約文件另由機關依範本確認、發行。若個案委託另包括代擬行政文件，實際分工可另約定。",
+    "optionExplanations": [
+      "包含投標須知與工程契約書，缺施工規範、詳圖。",
+      "雖含施工規範與詳圖，但加入工程契約書並漏掉空白標單。",
+      "空白標單、施工規範與設計詳圖屬題列應提供的技術招標資料。",
+      "列入投標須知且漏了設計詳圖。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期機關委託技術服務辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=A0030077&lnndate=20141030&lser=001#6"
+      }
+    ]
   },
   {
     "id": "104-law-57",

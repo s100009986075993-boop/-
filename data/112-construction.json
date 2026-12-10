@@ -4908,7 +4908,7 @@
     "id": "112-construction-75",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工計畫與管理",
     "question": "關於木構造估價要點,下列敘述何者錯誤?",
     "options": [
       "木料數量按體積計算,一般民間以「才」為計算單位",
@@ -4928,7 +4928,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4939,13 +4939,44 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木作估價與刨光加工餘量",
+    "explanationSummary": "刨光餘量不能一律假定每邊多 0.5 cm。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "應先區分購料毛尺寸、成品尺寸與合理加工損耗，再按木料規格、加工面及契約計價；若購料已刨製到規格，也不能再固定加量。林保署研究有四面刨製品以每才或每支報價的實例，顯示應依供料條件列算。",
+    "optionExplanations": [
+      "材積可以才等單位報價，也可依契約以其他單位計量。",
+      "加工量須按規格、加工面及採購條件算，不是一律每邊增加 0.5 cm。",
+      "木料、五金及人工是加工木製品單價常見組成。",
+      "裁切、接合與加工的合理損耗須納入成本，避免低估備料。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 10,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "林務局研究：四面刨製材品單價表50",
+        "url": "https://www.forest.gov.tw/file/81760#page=61"
+      },
+      {
+        "title": "文化資產局修復工程項目及木料計量",
+        "url": "https://data.boch.gov.tw/upload/file/2021-07-13/180ebd0d-c325-44a8-ae64-cfb9d61636e5/%E6%96%97%E5%8D%97%E8%88%8A%E5%BB%B3%E8%88%8D%E5%9B%A0%E6%87%89%E8%A8%88%E7%95%AB%E5%AE%9A%E7%A8%BF20180220.pdf#page=74"
+      }
+    ]
   },
   {
     "id": "112-construction-76",

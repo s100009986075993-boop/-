@@ -1431,7 +1431,7 @@
     "id": "99-construction-22",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "建築物由不同的部位構成,如梁、柱、版...等通用名稱。另以構造材料觀之,不同的構造各有其專有名詞,依規範勒腳牆是下列何種構造部位的專有稱呼?",
     "options": [
       "木構造",
@@ -1451,7 +1451,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1462,13 +1462,44 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木構造的勒腳牆",
+    "explanationSummary": "依建築構造編用語，勒腳牆是木構造的細部。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "歷史版本第 176 條及相關木地檻錨栓條文把勒腳牆置於木構造章：牆位在木地檻下方，地檻可透過錨栓和勒腳牆固定。牆本身可能是磚、石或混凝土製，考的是配屬的構造系統而非構件材料。",
+    "optionExplanations": [
+      "木構造底部木地檻下的勒腳牆，符合條文分類。",
+      "勒腳牆可用磚砌，但不表示題問分類屬磚構造。",
+      "鋼構常有柱底板、基礎錨栓，並非題問這項木作部位。",
+      "勒腳牆可用石材，但牆體材料不改變條文語境。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築構造編歷史木構造細則",
+        "url": "https://www.nlma.gov.tw/uploads/files/3ff6b74a98f6df6d0256c368e75d09f4.pdf#page=124"
+      },
+      {
+        "title": "全國法規資料庫：建築構造編第176條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=176"
+      }
+    ]
   },
   {
     "id": "99-construction-23",
@@ -1894,7 +1925,7 @@
     "id": "99-construction-29",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構與SRC",
     "question": "矩形斷面SRC 柱,主筋間距過大時須加配軸向補強筋,下列敘述何者正確?",
     "options": [
       "補強筋只須單邊錨定",
@@ -1914,7 +1945,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1925,13 +1956,44 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "SRC 矩形柱之軸向補助筋",
+    "explanationSummary": "選 C：因主筋間距而加的補助筋不須穿鋼骨。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "柱主筋太疏時，補助筋布在外圍主筋之間以滿足配置，無須穿越核心鋼骨。內政部施工規範解說示例用 D13 以上，補助筋可不錨定且不計柱強度，不能與應傳遞設計內力的主筋混為一談。",
+    "optionExplanations": [
+      "此補助筋可不錨定，並非一定要做單邊錨定。",
+      "D13 是該解說所列起點，並非一律 D16 以上。",
+      "補助筋設於外圍主筋間，能在不穿鋼骨下發揮配置作用。",
+      "此類補助筋不計入柱強度，不能取代主筋。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《鋼骨鋼筋混凝土構造施工規範》柱主筋解說",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/10008054682.pdf#page=12"
+      },
+      {
+        "title": "建研所 SRC 研擬報告圖 C4.3.4 補助筋位置",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9489/327815/56efb53e-3199-414d-b919-2094e79f0a7f.pdf#page=24"
+      }
+    ]
   },
   {
     "id": "99-construction-30",
@@ -3648,7 +3710,7 @@
     "id": "99-construction-56",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "下列何者不是花崗石之特性?",
     "options": [
       "耐久性高,抗風化力強",
@@ -3668,7 +3730,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3679,13 +3741,44 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "花崗石熱裂與不可逆變形",
+    "explanationSummary": "高溫微裂縫不一定隨冷卻消失，B 的「均可」不成立。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "花崗岩各礦物的受熱膨脹不一致，冷卻後可能留下熱裂及殘餘變形。約 700°C 的加熱冷卻循環可形成熱裂；也有樣本在約 300°C 起裂且於 400～600°C 發展，不應把 700°C 當成所有花崗岩的唯一門檻。",
+    "optionExplanations": [
+      "健全花崗岩通常具較好耐久性，但仍看裂隙和風化程度。",
+      "高溫可造成不可逆變化，降回原溫不保證完全恢復。",
+      "脆性岩石通常抗壓較高，抗拉與彎曲的受拉側較弱。",
+      "這個溫域可出現明顯熱裂，但也可能較低溫就開始受損。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Wang et al.，花崗岩熱裂與強度的原始實驗",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2013JB010340"
+      },
+      {
+        "title": "花崗岩微裂縫的原始熱處理實驗",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2022JB024920"
+      }
+    ]
   },
   {
     "id": "99-construction-57",

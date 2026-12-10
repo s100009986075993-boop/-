@@ -2115,7 +2115,7 @@
     "id": "110-construction-32",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火與避難",
     "question": "某建築師接受業主委託,執行企業總部大樓地上第十八層的招待所之室內設計,而所選用的各種室內材料如\n①~\n⑦所示, \n①設置於舞台,提供簡報或發表用之投影布幕 \n②鋪設於出入口,面積1.5 平方公尺的門墊地毯 \n③垂掛於室內,展示企業形象的廣告合板 \n④放置於展示區的絨布製企業吉祥物,高1.1 公尺 \n⑤安裝於窗邊的布製橫葉式百葉窗簾 \n⑥供來賓使用之真皮沙發與吧台區的布製椅墊高腳椅 \n⑦鋪設於室內造景區之人工草皮,面積8 平方公尺若依據消防法施行細則所訂定之「防焰性能認證實施要點」,下列何者組合均不屬於被規範的室內防焰物品?",
     "options": [
       "①②③",
@@ -2135,7 +2135,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2146,14 +2146,45 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "110 年室內防焰物品的列管範圍",
+    "explanationSummary": "②小面積門墊、④絨布吉祥物、⑥座椅配件不在題列分類。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "考試適用當時「防焰性能認證實施要點」第 2 點，舞臺布幕、布製百葉窗簾、室內展示廣告合板以及人工草皮是列管類別。2 平方公尺門檻是針對門墊及地墊，不能套用到所有地毯和人工草皮。此為舊要點題，實案須另讀現行認證規則。",
+    "optionExplanations": [
+      "①舞臺用投影布幕及③展示合板屬題設的列管類別。",
+      "⑤布製橫葉百葉及⑦人工草皮仍屬列管。",
+      "①及③為列管，不能和不列入的⑥組成全不列管組。",
+      "②僅 1.5 平方公尺未達門墊門檻；④及⑥不是當時條文所列物品。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：108 年修正防焰性能認證實施要點",
+        "url": "https://gazette2.nat.gov.tw/EG_FileManager/eguploadpub/eg025053/ch02/type2/gov10/num4/Eg.htm"
+      },
+      {
+        "title": "消防署：防焰性能認證實施要點廢止公告",
+        "url": "https://www.nfa.gov.tw/pro/index.php?article_id=20904&code=list&flag=detail&ids=115"
+      }
+    ]
   },
   {
     "id": "110-construction-33",

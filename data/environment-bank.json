@@ -5747,7 +5747,7 @@
     "id": "99-environment-07",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築熱學",
     "question": "有關傳熱、隔熱之敘述,下列何者錯誤?",
     "options": [
       "多層壁之溫度分布,各層依熱阻之比例繪出,會成為一條直線",
@@ -5767,7 +5767,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -5778,13 +5778,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "多層牆的熱阻與實際溫度線",
+    "explanationSummary": "橫軸若是厚度，均質層內各為直線，但斜率隨導熱係數變。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "一維穩態下各層的熱流率相同，層內斜率為−q/k，界面溫降按該片熱阻qR算。沿實際厚度作圖，若各層k不一，通常是折線而非同一斜率。若另改用累積熱阻作橫軸，T對該座標反而可為一直線，這是不同畫法，不能混為一談。",
+    "optionExplanations": [
+      "熱阻比例可算界面溫降，不證明實厚剖面是一條直線。",
+      "相同其他條件下，外部風速增大經常提高對流換熱係數。",
+      "中空玻璃需要防水氣進入空腔，以避免內表面凝結和失透。",
+      "有適當位置及防潮設計的保溫可以降低結露風險，不能把此選項擴張為任意加材即可。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部熱傳手冊：複合牆溫度分布與串聯熱阻",
+        "url": "https://pages.mtu.edu/~jstallen/courses/MEEM4200/lectures/thermo_review/DOE_HDBK-1012_2-92.pdf#page=32"
+      }
+    ]
   },
   {
     "id": "99-environment-08",
@@ -13265,7 +13292,7 @@
     "id": "101-environment-39",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調系統",
     "question": "一般在空調設備系統中,耗能最大與最小的部分各為何?\n①冰水主機 \n②冰水泵浦 \n③冷卻水塔 \n④空調箱",
     "options": [
       "①②",
@@ -13285,7 +13312,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -13296,14 +13323,45 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "冰水系統各設備耗電分布",
+    "explanationSummary": "在題目常規範例中，壓縮冷凍的冰水主機用電最大，冷卻水塔最小。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "以典型全年水冷空調分項用電示例，冰水主機的壓縮機承擔冷凍循環；冷卻水塔主要是風扇，有案例約占3%，冰水泵、空調箱風機介於兩者之間。這個大小關係用於本題基本典型，非每個系統與運轉時段皆固定；判現場要按分項電表和運轉時數。",
+    "optionExplanations": [
+      "最大是①沒錯；典型分項中②泵用電並不是這四類裡的最低。",
+      "主機①最大、冷卻水塔③最小，符合典型示例。",
+      "空調箱④風機也耗電，題設示例仍高於水塔。",
+      "泵浦②一般不是冰水系統四設備中的主要用電者。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部能源局節能技術培訓：典型水側空調耗電占比",
+        "url": "https://www.teac.org.tw/company/1030909-4.pdf#page=25"
+      },
+      {
+        "title": "美國能源部系統示例：中央空調冰水機房能耗組成",
+        "url": "https://datacenters.lbl.gov/sites/default/files/Energy%20Exchange%20DC%20Workshop_08102015.pdf#page=106"
+      }
+    ]
   },
   {
     "id": "101-environment-40",
@@ -41384,7 +41442,7 @@
     "id": "112-environment-18",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築熱學",
     "question": "關於600 W 攜帶式石英燈管電暖器的熱效應現象,下列敘述何者正確?",
     "options": [
       "與人體主要的熱交換是透過熱對流",
@@ -41404,7 +41462,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -41415,13 +41473,44 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "石英管輻射與空氣的光譜吸收",
+    "explanationSummary": "直接輻射與對流是不同傳熱途徑，水氣可在特定紅外波段吸收。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "石英燈暖器把部分電力轉成紅外線直接照射人體；同距離、其他條件不變時，乾燥空氣在水氣吸收頻帶的直達輻射可較多。實際室內短距離的差異未必可感，亦不能把總600 W當照到人體的量。熱輻射總發射是絕對溫度四次方，不能用攝氏直接倍算。",
+    "optionExplanations": [
+      "人體面向燈管的直接加熱不是主要由空氣對流中轉。",
+      "以題目同等幾何與光譜條件，較少水氣吸收，有利直接照到人體的頻帶能量。",
+      "風使對流散熱改變，不會必然增加燈管輻射輸出。",
+      "按同面積同發射率，(313.15/303.15)⁴約1.14倍；若求淨輻射還要扣環境，同樣不能說必為兩倍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 NASA：水蒸氣在近紅外波段有吸收頻帶",
+        "url": "https://ntrs.nasa.gov/api/citations/19740009000/downloads/19740009000.pdf#page=72"
+      },
+      {
+        "title": "經濟部標準檢驗局：石英管燈型電暖器與輻射波段",
+        "url": "https://www.bsmi.gov.tw/wSite/public/Attachment/f1399258587905.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "112-environment-19",

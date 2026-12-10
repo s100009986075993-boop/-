@@ -3,7 +3,7 @@
     "id": "98-law-01",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關建築技術規則高層建築物專章之敘述,下列何者錯誤?",
     "options": [
       "高度在50 公尺以上之部分應自建築線及地界線依落物曲線距離退縮建築",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -33,13 +33,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高層建築的電梯與防災中心",
+    "explanationSummary": "昇降設備交通量與緊急梯機間是不同要求，不能湊成固定12人。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "依民國98年條文，高層建築的落物退縮須看50公尺上下；防災中心須設在避難層或其直上、直下層，面積至少40平方公尺。電梯數量及容量按交通特性和具體規範計算，緊急用昇降機機間另有第107條要求，這些條文並非一律指定至少12人。",
+    "optionExplanations": [
+      "落物曲線退縮以建築線及地界線為基準，50公尺以下得免退。",
+      "緊急梯及機間有各自規定，題目的12人不是專章一律採行的載重標準。",
+      "第259條所列位置確為避難層或正上、正下一層。",
+      "第259條最低樓地板面積為40平方公尺。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期設計施工編高層建築第229、256、259條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20090508&lser=001#229"
+      }
+    ]
   },
   {
     "id": "98-law-02",
@@ -2346,7 +2373,7 @@
     "id": "98-law-35",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關供車輛停放使用空間之敘述,下列何者錯誤?",
     "options": [
       "高層建築物之專用出入口緩衝空間為6 公尺×12 公尺",
@@ -2366,7 +2393,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2376,19 +2403,50 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "停車及緩衝空間尺度各自核對",
+    "explanationSummary": "一般大型客車、機械停車、無障礙停車與高層緩衝是四類不同尺度。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "民國98年考期，高層專用緩衝的基準為6×12公尺，機械停車設備平面為2.2×5.5公尺，大型客車單位車位為4×12公尺。無障礙停車還要容納移位，按適用無障礙設施規範看車位及下車區的配置，不可套3公尺作一般最低值。",
+    "optionExplanations": [
+      "高層人車進出的專用緩衝空間，考期第232條為6×12公尺以上。",
+      "第60條機械設備尺度2.2×5.5公尺，還另訂1.8公尺淨高。",
+      "同條大型客車是4×12公尺，並非一般小客車。",
+      "無障礙停車應按當年規範核對車位與下車區，不能只採3公尺寬。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期設計施工編第60、232條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20090508&lser=001#60"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "98-law-36",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關建築物避難層開向屋外之出入口寬度的敘述,下列何者錯誤?",
     "options": [
       "防火構造之集會堂不得小於觀眾席樓地板面積,每10 平方公尺寬17 公分",
@@ -2408,7 +2466,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2418,13 +2476,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "避難層對外出口總寬和個別最小值",
+    "explanationSummary": "劇場及商場的特別寬度是編號所列適用類組，不得向所有醫院套用。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "考期第90條之1先分建築用途：防火構造集會堂按觀眾席每10平方公尺0.17公尺，商場等按最大該用途樓層每100平方公尺0.36公尺且有大規模加嚴。這兩組的個別出口才套第3款的2公尺；一般其他非住宅建築物此款為1.2公尺。醫院仍應查其專門規定及個案。",
+    "optionExplanations": [
+      "防火構造 A-1 觀眾席對外總寬底線為每10平方公尺17公分。",
+      "商場最大該用途樓層的基礎係數為每100平方公尺36公分，超過條文規模另加嚴。",
+      "商場屬前兩款的用途，其每處對外出口寬至少2公尺。",
+      "不能把前兩款的個別2公尺套給醫院的每一處。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期設計施工編第90及90條之1",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20090508&lser=001#90-1"
+      }
+    ]
   },
   {
     "id": "98-law-37",
@@ -2499,7 +2584,7 @@
     "id": "98-law-38",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "有關為促使都市更新事業計畫之施行,在更新範圍內之建築基地,得視都市更新事業的需要,給予獎助,下列敘述何者錯誤?",
     "options": [
       "針對所有容積管制前完成之合法建物,給予容積獎勵",
@@ -2519,7 +2604,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2529,13 +2614,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "容積獎勵不以興建年代自動普發",
+    "explanationSummary": "先看有無原容積高於限制、公益設施等具體獎助條件。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "考期制度在舊都市更新條例第44至46條分列建築容積及租稅。容積管制前的合法建築仍須查原建築容積是否已超過法定限制等條件及更新審議，並非只要在舊制時間完成，統統多給獎勵。更新後的租稅與公益樓地板另對應各款。",
+    "optionExplanations": [
+      "只有年代及合法兩條件不夠，不能對所有此類建物自動給容積獎勵。",
+      "考期分區規定容許部分或全部移至區內其他可建築用地，仍須核准。",
+      "考期制度更新後地價稅、房屋稅有減半兩年規定。",
+      "符合條件供社區使用的公益設施，樓地板容積依考期規則得不計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070008"
+      },
+      {
+        "title": "國土管理署：都市更新條例歷史條文及容積獎勵",
+        "url": "https://uract.nlma.gov.tw/rule/detail/9?mode=history"
+      }
+    ]
   },
   {
     "id": "98-law-39",
@@ -4220,7 +4336,7 @@
     "id": "98-law-64",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程技術服務",
     "question": "依行政院公共工程委員會制定之「公共工程技術服務契約範本」,有關契約文件效力之敘述,下列何者錯誤?",
     "options": [
       "文件不溯及既往,經甲方較早審定者優於審定日期較晚者",
@@ -4240,7 +4356,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4250,13 +4366,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "相異契約文件的效力順位",
+    "explanationSummary": "先看契約優先與特別約定；考期同類審定文件以較新而非較舊優先。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "本題要解決契約文件不一致，不是討論抽象的禁止溯及既往。範本第1條依事先約定的順序解決牴觸；經機關審定的同類文件，以審定日較新為優先，其餘類型另按招標／投標、決標紀錄與圖的比例尺判斷。",
+    "optionExplanations": [
+      "將較早審定文件當較高順位，與範本相反。",
+      "招標文件通常優先，經機關審定的較優投標內容等例外仍應依契約。",
+      "決標紀錄優於較早的開標或議價紀錄，符合題列順序。",
+      "同一細部不同圖面時，大比例尺圖通常較清楚，依範本順位優先。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：政府採購法契約相關法源",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "公開早期公共工程技術服務契約範本，第1條文件效力",
+        "url": "https://file.moc.gov.tw/Download.ashx?n=5aWR57SE5pu4KOeovykucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZXMvQWRtaW5VcGxvYWRzL21vY2hpc3RvcnkvY2NhSW1hZ2VzL25vdGljZS8wLzEwMjA3MTU4LnBkZg%3D%3D#page=1"
+      }
+    ]
   },
   {
     "id": "98-law-65",
@@ -4477,7 +4624,7 @@
     "id": "98-law-68",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "有關統包工程之敘述,下列何者錯誤?",
     "options": [
       "為貫徹設計理念,設計與監造得為同一建築師",
@@ -4497,7 +4644,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4507,13 +4654,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "統包的設計與業主方監造要分辨",
+    "explanationSummary": "統包整合的是設計施工，不能連業主的獨立監造一併交給同一受監督方。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "題目在公共工程統包語境。政府採購法第24條與當時統包實施辦法強調可整合設計施工提升採購效率並確保品質；機關方監造的利益及職責和統包團隊內部的設計、施工不同。不能用貫徹理念作為放棄此獨立查核分工的理由。實案須查採購角色及合約規定。",
+    "optionExplanations": [
+      "公共統包內的設計方不能因理念一致就兼任機關方獨立監造。",
+      "題設是避免同一受查方自己查核，而非禁止一般非統包案件的所有設計監造兼任。",
+      "同一契約整合設計及施工在有助品質與效率時可作統包。",
+      "統包評審須兼顧專業能力以及設計、計畫之完整與可行。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：政府採購法第24條統包",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=24"
+      },
+      {
+        "title": "行政院公共工程委員會：考期可參考統包實施辦法",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?lang=1&n=621C5C6B9893B3E6"
+      }
+    ]
   },
   {
     "id": "98-law-69",
@@ -4914,7 +5092,7 @@
     "id": "98-law-75",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程技術服務",
     "question": "依行政院公共工程委員會制定之「公共工程技術服務契約範本」,若工程發包決標價低於底價之百分之八十者,則服務費之計算,其建造費用以底價之多少%代之?",
     "options": [
       "90",
@@ -4934,7 +5112,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4944,13 +5122,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "低於底價八成時的服務費基數",
+    "explanationSummary": "替代基數用底價乘80%，不是低價再扣20%，也不是費率等於80%。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "依考期建造費用百分比的約定，若工程決標價低於底價的八成，可用底價80%代入建造費用，並依適用規定排除不計入的費用與稅捐。之後才乘技術服務約定費率。此處所問的是計費基數門檻；實案的判定仍應讀該案約款及版本。",
+    "optionExplanations": [
+      "90%不是題給條件的替代基數。",
+      "85%也不是這一門檻。",
+      "八成底價是題設的建造費用替代基數。",
+      "不能將原底價全額直接當這一情形的計算基數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期技術服務廠商評選及計費辦法，建造費用百分比",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=A0030077&lnndate=20021211&lser=001#17"
+      }
+    ]
   },
   {
     "id": "98-law-76",

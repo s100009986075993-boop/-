@@ -3749,7 +3749,7 @@
     "id": "113-construction-55",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "SRC 工程",
     "question": "鋼骨鋼筋混凝土(SRC)構造的樑有很多種作法,然而有些不宜使用在樑柱構架。下列何種為可使用的斷面?",
     "options": [
       "圖示 A",
@@ -3769,7 +3769,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3780,7 +3780,7 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/113-55.webp",
@@ -3792,7 +3792,38 @@
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁柱接頭的合宜梁截面配置",
+    "explanationSummary": "建研所原型圖可比對，避免主筋擁擠堵住鋼骨柱接頭。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "依施工規範及建研所原型示意，包覆型SRC梁的主筋以四角配置為基本原則，側面合理分布、避免將大量主筋擠進鋼骨翼板附近，以利穿越梁柱接頭並保持彎矩傳遞。試題B、C的圖對應原型的過密配置，D接近早期空腹型。實案仍須按設計檢核主筋續通、錨定和灌漿空間。",
+    "optionExplanations": [
+      "A為本題包覆型H骨架與較易施工的主筋分布。",
+      "B上下排鋼筋過於密集，接頭區主筋容易受柱內鋼骨阻擋。",
+      "C上下鋼筋多列且接頭更擁擠，不利有效續通。",
+      "D為非典型密實H型的空腹式構型，原型手冊不建議作本題一般梁柱構架選擇。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 9,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：SRC施工規範，梁主筋四角排列原則",
+        "url": "https://www.nlma.gov.tw/uploads/files/75c5b25e4b4075d353c5c5f5b59f674a.pdf#page=11"
+      },
+      {
+        "title": "內政部建築研究所：C5.2.1 與 C5.2.2 原型梁斷面比較",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9489/327815/56efb53e-3199-414d-b919-2094e79f0a7f.pdf#page=168"
+      }
+    ]
   },
   {
     "id": "113-construction-56",

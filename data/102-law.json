@@ -493,7 +493,7 @@
     "id": "102-law-08",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "建築物之居室應設置採光用窗或開口,有關其採光面積之規定敘述,下列何者錯誤?",
     "options": [
       "1 幼稚園及學校教室不得小於樓地板面積 5 1",
@@ -513,7 +513,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -524,13 +524,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "用途採光比與低窗扣除",
+    "explanationSummary": "依題年分開教室五分之一、一般指定居室八分之一以及低位扣除。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "民國102年設計施工編第41條，幼稚園、學校教室採光面積不得小於樓地板面積1/5；住宅、醫院病房、老人等題列居室適用1/8。位於地板面以上50公分範圍內的開口不得算入。若是空間可有效採光，仍應另外符合第42條有效採光範圍。",
+    "optionExplanations": [
+      "原卷第一個分數為1/5，符合教室規則。",
+      "原卷列住宅居室與病房1/6，題年的條文實際為1/8。",
+      "托兒所、養老院等居室列於1/8之用途群。",
+      "地板面上50公分內不列入採光用開口面積。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期設計施工編第41條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20130117&lser=001#41"
+      }
+    ]
   },
   {
     "id": "102-law-09",

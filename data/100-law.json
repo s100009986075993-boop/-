@@ -4845,7 +4845,7 @@
     "id": "100-law-70",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "某聯合建築師事務所由建築師甲簽訂公共工程設計監造契約,並負責實際執行工作,但法定設計人與監造人則由建築師乙簽證。法定履約者為下列何者?",
     "options": [
       "甲建築師",
@@ -4865,7 +4865,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4876,13 +4876,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "事務所履約與建築師簽證不是同一角色",
+    "explanationSummary": "看合同相對人，而非只看簽字人或簽證圖說的人。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "題設是聯合建築師事務所承作，由甲代表簽約並執行、乙辦理法定簽證。對採購契約的履約主體為該事務所；個別建築師的法定設計監造、簽證及其他專業責任，仍依其行為和法規各自判斷，不能用職責分工改變契約相對人。",
+    "optionExplanations": [
+      "甲代表簽約與承辦工作，不能憑此視為單獨取代事務所。",
+      "乙的簽證代表專業法定責任，不代表乙單獨承擔採購契約。",
+      "甲乙個人分工並不等同兩個人各是機關的訂約廠商。",
+      "本題契約以聯合建築師事務所名義履約。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 7,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：政府採購法第8條廠商與契約關係",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=8"
+      },
+      {
+        "title": "全國法規資料庫：建築法第13、34條簽證責任",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "100-law-71",
@@ -5087,7 +5118,7 @@
     "id": "100-law-74",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程技術服務",
     "question": "依「機關委託技術服務廠商評選及計費辦法」,下列何者錯誤?",
     "options": [
       "服務須縮短時間完成者,得按縮短時間之程度酌增費用,其所增費用得專案議定",
@@ -5107,7 +5138,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5118,13 +5149,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "費用調整與品管人力的約定界線",
+    "explanationSummary": "服務費加成或折減有法規基礎，品管人力不能無視法定、契約和機關標準。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "考期第33條明列縮時可依比例酌增、重複使用圖說可酌減；第29條對特殊工程或高度技術需要超出表列費率者，要敘明理由並報核。甲方可於招標契約載明辦法，但品管人力仍須符合施工品質管理規定及採購要求，不能用『屬合約』說成任意訂定。",
+    "optionExplanations": [
+      "趕工縮時可酌增服務費，增加費用得專案議定。",
+      "重覆性工程採用相同圖說，考期法規要求酌減設計費。",
+      "特殊工程或高度技術可專案處理；超過計費附表時要履行法定簽報核定。",
+      "機關有編製契約權限，仍不等於能無視品質管理規定片面設定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 8,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期技術服務計費辦法第29、33條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=A0030077&lnndate=20100115&lser=001#29"
+      },
+      {
+        "title": "工程會：公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=1411&type=C"
+      }
+    ]
   },
   {
     "id": "100-law-75",

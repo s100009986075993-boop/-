@@ -462,7 +462,7 @@
     "id": "101-construction-08",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "依建築技術規則,下列材料用語的配對,何者錯誤?",
     "options": [
       "耐水材料:金屬材料、混凝土",
@@ -482,7 +482,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -493,13 +493,40 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐水、不燃、耐火板與耐燃材料",
+    "explanationSummary": "法定分類中，木絲水泥板列在耐火板，不列於該款所舉耐燃材料。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "建築技術規則建築設計施工編第 1 條分列耐水材料、不燃材料、耐火板及耐燃材料。題問法規配對，材料即使在口語上可稱耐燃，也不可把條文所列種類跨款代用；實際產品仍應看認可與試驗文件。",
+    "optionExplanations": [
+      "金屬材料、混凝土都在耐水材料所舉種類。",
+      "耐燃石膏板、木絲水泥板列在耐火板。",
+      "耐燃纖維板列耐燃材料，但木絲水泥板是在耐火板欄，因此配對錯。",
+      "鋼鐵及鋁均列在不燃材料。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 1,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      }
+    ]
   },
   {
     "id": "101-construction-09",
@@ -575,7 +602,7 @@
     "id": "101-construction-10",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火與避難",
     "question": "依現行法令規定,甲種防火門加熱試驗中,出現何種現象應判定為不合格?",
     "options": [
       "試件受火面顏色改變",
@@ -595,7 +622,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -606,13 +633,44 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防火門耐火試驗變形判定",
+    "explanationSummary": "上邊垂直門面變形超過門扇厚度一半，不合格。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "標準檢驗局及建研所對 CNS 11227 舊試法的說明，都將周邊向門面外的撓曲量列為判定項。上邊也屬周邊，超過門厚一半即不符合當時判據；不是靠受熱變色判定，也不能把舊門級名稱直接換成現行分類。",
+    "optionExplanations": [
+      "單純變色不等同規範所稱有害裂隙、破壞或明火。",
+      "背火面僅見水蒸氣不等同明火，不足單獨判不合格。",
+      "門扇上邊也適用周邊任一邊變形的半厚度上限。",
+      "僅說到 200°C，未達舊制 A 種所列背火面最高溫度 260°C 判限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 1,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：防火門窗性能與設置規定（舊試法對照）",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xOTAxLzE0NDc5MzAwNTQxLnBkZg%3D%3D#page=78"
+      },
+      {
+        "title": "標準檢驗局 CNS 11227 合格判據問答",
+        "url": "https://www.bsmi.gov.tw/wSite/public/Data/f1457513222050.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "101-construction-11",
@@ -3285,7 +3343,7 @@
     "id": "101-construction-50",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "下列何者不屬於如圖所示外牆磁磚脫落的原因?",
     "options": [
       "磁磚背溝形狀及尺寸不良脫落!!",
@@ -3305,7 +3363,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3316,7 +3374,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-50.webp",
@@ -3328,7 +3386,34 @@
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "按脫落界面辨別外牆磁磚病因",
+    "explanationSummary": "選 B：圖指磁磚背面脫離，不是基底混凝土脫離粉刷。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "原圖由內到外仍有粉刷水泥砂漿、黏著水泥砂漿，而最外二丁掛磁磚從黏著界面浮離。原因應優先從磁磚背及黏貼工序分析；若問題是澆模面脫模劑殘留，較直接削弱的是結構面與基底粉刷層之間的黏著。",
+    "optionExplanations": [
+      "背溝效果差可降低磚背和砂漿的扣合。",
+      "脫模劑使混凝土基面黏著不良，不對應本圖最外層剝離。",
+      "超過開放時間才貼，表面結皮會降低濕黏著。",
+      "壓貼不實使磚背與黏著劑接觸面積不足。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 9,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所《磁磚水泥質接著劑性能相關國家標準研究》",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile_Abri_Gov/research/2529/1583746665x56d15.pdf#page=29"
+      }
+    ]
   },
   {
     "id": "101-construction-51",
@@ -4517,7 +4602,7 @@
     "id": "101-construction-69",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土與施工",
     "question": "有關下圖砌磚法之敘述,何者正確?",
     "options": [
       "A 圖砌法在轉角區採用七五磚收頭",
@@ -4537,7 +4622,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -4548,7 +4633,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-69.webp",
@@ -4560,7 +4645,34 @@
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "磚牆轉角七五磚收頭",
+    "explanationSummary": "圖 B 的轉角可辨識七五磚收頭。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "砌磚轉角不能讓相鄰兩皮的直縫沿同位置貫通，常用不滿一整磚的調整磚改變接縫位置。對照題圖 B 的角隅頂面及相鄰邊，收頭長度為七五磚；其他兩圖不能因此視為同一砌式。",
+    "optionExplanations": [
+      "圖 A 轉角排列與 B 不同，不是題目對應的七五磚收頭。",
+      "B 圖以約四分之三整磚的尺寸調整轉角與通縫。",
+      "C 圖頂面可見轉角有跨牆厚的丁向配置，不能當半磚厚的單皮牆。",
+      "A 圖外露面有長、短向不同磚面，不是每皮都只用順磚。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 11,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "高雄市文化局修復報告：磚的砌法與七五磚調整",
+        "url": "https://britishconsulate.kcg.gov.tw/PhotoData/PIC1021203_3.pdf#page=204"
+      }
+    ]
   },
   {
     "id": "101-construction-70",

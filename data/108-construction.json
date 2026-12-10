@@ -73,7 +73,7 @@
     "id": "108-construction-02",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水與隔熱",
     "question": "按照臺灣住宅一般用水習慣,有關防水施工之敘述,下列何者最不適當?",
     "options": [
       "浴室牆面防水層應自地坪起施作至1.8 公尺以上",
@@ -93,7 +93,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -104,13 +104,44 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "浴廁、地下外牆與廚房防水",
+    "explanationSummary": "把住宅廚房地坪一般視為免防水，是本題最不適當的做法。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "題目以臺灣住宅用水為比較。浴室濕區需要立面連續防水與地坪試水，地下室在可施工時應優先在迎水側阻水；廚房則須判斷清洗方式、地排與漏水風險，而非先假定不用。1.8 公尺與 24 小時為題設慣例，非所有工程一律同值。",
+    "optionExplanations": [
+      "題目提出浴室牆上翻的常用高度，實際按防水範圍與契約設計。",
+      "地坪積水試驗可驗證層面及收頭有無滲漏。",
+      "有施工面時，迎水側連續防水能較早阻止外水進入牆體。",
+      "一概視為廚房不做防水忽略了實際用水、污水管與清潔條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺中市政府施工介面手冊：浴廁及廚房防水",
+        "url": "https://www.construction.taichung.gov.tw/media/438068/%E5%9C%9F%E5%BB%BA%E8%88%87%E6%A9%9F%E6%B0%B4%E9%9B%BB-%E7%A9%BA%E8%AA%BF-%E7%93%A6%E6%96%AF%E5%8F%8A%E9%9B%BB%E6%A2%AF%E7%AD%89%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E4%BB%8B%E9%9D%A2%E6%95%B4%E5%90%88.pdf#page=13"
+      },
+      {
+        "title": "內政部：土城員和段社宅潮濕空間防水設計",
+        "url": "https://pip.moi.gov.tw/Upload/File/SocialHousing/Report/%E6%96%B0%E5%8C%97%E5%B8%82%E5%9C%9F%E5%9F%8E%E5%8D%80%E5%93%A1%E5%92%8C%E6%AE%B5%E9%9D%92%E5%B9%B4%E7%A4%BE%E6%9C%83%E4%BD%8F%E5%AE%85.pdf#page=154"
+      }
+    ]
   },
   {
     "id": "108-construction-03",
@@ -1276,7 +1307,7 @@
     "id": "108-construction-20",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "鋼構造的接合處為結構上較弱的一環,下圖中何者接合處的銲接方式較不恰當?",
     "options": [
       "圖示 A",
@@ -1296,7 +1327,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1307,7 +1338,7 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/108-20.webp",
@@ -1319,7 +1350,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "接頭對力線的偏心及掀力",
+    "explanationSummary": "順著圖的水平力找到銲道，最不利是搭疊外腳單側連接。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "圖 A 直件的角形腳搭在底板上，只在介面一側收腳焊；水平推力及力臂使焊縫較易承受偏心轉力與腳板掀離。相對地，B在兩板交接形成直接接合，C直板兩側配置焊道，D沿實際承力方向在直段接續。實際焊法仍需依荷重、規範和核准銲接程序驗算。",
+    "optionExplanations": [
+      "圖A呈現偏心搭接、單側受力焊腳和可能的掀力，是四圖最不利。",
+      "B無圖A的外伸腳板搭接，可直接由角點傳力。",
+      "C直板兩側有焊道，避免只用單邊腳焊作為題設唯一傳力點。",
+      "D在直板軸線處接續，不是圖A將力經伸出的腳板轉到單一腳焊。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：鋼結構接合設計、銲接與偏心效應的規範說明",
+        "url": "https://www.nlma.gov.tw/uploads/files/914c0c67b953aa95317ea2042530053a.pdf#page=64"
+      }
+    ]
   },
   {
     "id": "108-construction-21",
@@ -3586,7 +3644,7 @@
     "id": "108-construction-54",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火與避難",
     "question": "有關建築設計規劃之敘述,下列何者正確?",
     "options": [
       "樓梯平臺處設計最小寬度時,若有柱子可忽略其凸出阻擋部分",
@@ -3606,7 +3664,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3617,7 +3675,7 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/108-54.webp",
@@ -3629,7 +3687,38 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "兒童使用樓梯平台不得設梯級",
+    "explanationSummary": "供兒童使用的題示折梯或直梯，休息平台不設梯級。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "建築設計施工編第 33 條附表限制小學校舍等樓梯，不宜把扇形階梯當平台，本題亦非條文另定的旋轉梯條件。平台可用淨寬不可忽略凸柱；第 36 條另有寬樓梯中間扶手的級高、級深免設條件。",
+    "optionExplanations": [
+      "柱是實際通行障礙，不能以平面名目尺度取代可用淨寬。",
+      "特別安全梯和排煙室的防火、裝修要求不能概括為 30 分鐘及耐燃二級。",
+      "級高 15 公分以下且級深 30 公分以上有中間扶手例外。",
+      "題述一般折梯、直通梯的適用兒童樓梯，不得在平台內設梯級。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 7,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：設計施工編第33條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=33"
+      },
+      {
+        "title": "國土署：104 年樓梯平台及扶手解釋",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/A1120602.pdf#page=174"
+      }
+    ]
   },
   {
     "id": "108-construction-55",
@@ -5143,7 +5232,7 @@
     "id": "108-construction-77",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工計畫與管理",
     "question": "下列何種因素較不會影響施工作業人員之學習曲線?",
     "options": [
       "機具效率",
@@ -5163,7 +5252,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -5174,13 +5263,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "學習曲線與外在干擾",
+    "explanationSummary": "氣候多先影響當期產出，較不直接反映熟練度。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "學習曲線觀察近似重複作業中熟練與協調累積，如何使單位工時改變。天候會影響當日生產率，長期中斷也可能影響學習；但比較同工序的累積熟練時，多作為外在干擾檢查。",
+    "optionExplanations": [
+      "機具決定人員如何反覆操作，機具效率和更換會影響其學習表現。",
+      "協調隨重複工作改進，直接影響隊伍熟練。",
+      "設計的重複性及複雜性改變可累積的練習。",
+      "氣候主要改變工作條件和當期產出，本題相對較不是熟練因素。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 9,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "H. R. Thomas, Construction Learning Curves",
+        "url": "https://doi.org/10.1061/(ASCE)1084-0680(2009)14:1(14)"
+      }
+    ]
   },
   {
     "id": "108-construction-78",
