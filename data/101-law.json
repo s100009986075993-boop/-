@@ -467,7 +467,7 @@
     "id": "101-law-08",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則之相關規定,圖示樓梯之寬度為何?",
     "options": [
       "W",
@@ -487,7 +487,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -498,7 +498,7 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-law/101-08.webp",
@@ -510,7 +510,34 @@
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓梯扶手突出與法定寬度",
+    "explanationSummary": "題圖扶手兩側突出各D均小於10公分，法定檢討可按原寬W。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "依考期第33條附表說明五，兩側各10公分範圍內得設扶手，故圖示在可容許範圍時，就條文寬度檢核讀為W。另有實際樓梯及平台最小淨寬至少75公分的底線，亦要按用途核對其他條文；這不代表兩扶手實際內距就是W。",
+    "optionExplanations": [
+      "D小於10公分，題問依條文的樓梯寬度按W。",
+      "W−2D 是兩側突出各扣D所求的幾何間距，不等於本題按條文的寬度。",
+      "只扣一側沒有對應圖示或條文的算法。",
+      "10公分是容許的每側設置範圍，不是固定每側扣10公分的常數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 1,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期設計施工編第33條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20120511&lser=001#33"
+      }
+    ]
   },
   {
     "id": "101-law-09",

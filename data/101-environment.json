@@ -2559,7 +2559,7 @@
     "id": "101-environment-39",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調系統",
     "question": "一般在空調設備系統中,耗能最大與最小的部分各為何?\n①冰水主機 \n②冰水泵浦 \n③冷卻水塔 \n④空調箱",
     "options": [
       "①②",
@@ -2579,7 +2579,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2590,14 +2590,45 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "冰水系統各設備耗電分布",
+    "explanationSummary": "在題目常規範例中，壓縮冷凍的冰水主機用電最大，冷卻水塔最小。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "以典型全年水冷空調分項用電示例，冰水主機的壓縮機承擔冷凍循環；冷卻水塔主要是風扇，有案例約占3%，冰水泵、空調箱風機介於兩者之間。這個大小關係用於本題基本典型，非每個系統與運轉時段皆固定；判現場要按分項電表和運轉時數。",
+    "optionExplanations": [
+      "最大是①沒錯；典型分項中②泵用電並不是這四類裡的最低。",
+      "主機①最大、冷卻水塔③最小，符合典型示例。",
+      "空調箱④風機也耗電，題設示例仍高於水塔。",
+      "泵浦②一般不是冰水系統四設備中的主要用電者。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部能源局節能技術培訓：典型水側空調耗電占比",
+        "url": "https://www.teac.org.tw/company/1030909-4.pdf#page=25"
+      },
+      {
+        "title": "美國能源部系統示例：中央空調冰水機房能耗組成",
+        "url": "https://datacenters.lbl.gov/sites/default/files/Energy%20Exchange%20DC%20Workshop_08102015.pdf#page=106"
+      }
+    ]
   },
   {
     "id": "101-environment-40",

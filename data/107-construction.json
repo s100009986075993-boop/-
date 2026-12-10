@@ -434,7 +434,7 @@
     "id": "107-construction-07",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築隔音",
     "question": "有關空氣音隔音設計中,下列那個部位不在管制範圍?",
     "options": [
       "1",
@@ -454,7 +454,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第7題答A給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -465,7 +465,7 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/107-07.webp",
@@ -477,7 +477,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空氣音管制部位的平剖面判讀",
+    "explanationSummary": "區分題圖外圍牆、住戶間牆、井道相鄰牆及機電樓板。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "考期第46條列入的是特定居室分間牆、連棟或集合住宅的分戶牆、昇降機道與居室相鄰的相應牆，以及題列機械設備房和居室之間的樓板。①指最外邊界的外牆，不是該條圖問的戶室與戶室隔牆。外牆仍可能有其他噪音保護要求，不能理解成不用處理。",
+    "optionExplanations": [
+      "①是題圖外圍牆，不屬這一條列舉的特定相鄰構件。",
+      "②為分戶分隔位置，屬空氣音隔音範圍。",
+      "③在昇降機道與居室相鄰的分隔線上，屬題設管制。",
+      "④指設備空間和上、下層居室間的樓板，也可能同時要看衝擊音的適用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期設計施工編第46條空氣音適用範圍",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20180614&lser=001#46"
+      }
+    ]
   },
   {
     "id": "107-construction-08",
@@ -4162,7 +4189,7 @@
     "id": "107-construction-61",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "下列何者不是木構造建築物之構架斜撐方式?",
     "options": [
       "對角斜撐",
@@ -4182,7 +4209,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4193,13 +4220,44 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木構架斜撐與鋼構偏心斜撐",
+    "explanationSummary": "題問一般木構架分類，偏心斜撐是鋼構韌性系統用語。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "木梁柱架可用斜材或隅撐三角化承受風及地震橫力。鋼構偏心斜撐則刻意讓斜撐的作用線不同點相交，形成可受控降伏的連桿段。這是術語與常見系統的比較，不是說木或混合結構不可能有偏心接合。",
+    "optionExplanations": [
+      "對角斜撐在矩形框內布置斜材，有典型的木架應用。",
+      "偏心斜撐與短連桿是常見鋼構耐震系統分類，不是本題的木架選項。",
+      "角部平角撐可在梁柱隅角提供穩定。",
+      "木構架可用傾斜構件協助抗側，與鋼構偏心連桿分類不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築構造編：木構造斜支撐及隅支撐",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      },
+      {
+        "title": "林務局木構造建築物施工技術手冊",
+        "url": "https://www.forest.gov.tw/file/60887#page=59"
+      }
+    ]
   },
   {
     "id": "107-construction-62",

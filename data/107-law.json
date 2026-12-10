@@ -1526,7 +1526,7 @@
     "id": "107-law-22",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地使用管制",
     "question": "鄉村區土地變更編定為乙種建築用地 ,申請使用地變更編定時應檢附之文件不包括下列那一項? \n①興辦事業計畫核准文件 \n②土地使用計畫配置圖及位置圖 \n③申請變更編定同意書 \n④非都市土地變更編定申請書",
     "options": [
       "①④",
@@ -1546,7 +1546,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1557,14 +1557,41 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "鄉村區變更乙建免附書件",
+    "explanationSummary": "原則先看書件列表，再對照鄉村區改乙種建築用地的明文例外。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "題年第28條通常要求變更申請書、興辦事業計畫核准文件、同意書、土地配置及位置圖等。但鄉村區土地改乙種建築用地，條文明列免附事業計畫核准、位置及配置圖。申請人若又是土地所有權人，可另依條文免附同意書；不是所有同類案都一起免。",
+    "optionExplanations": [
+      "①屬例外，但④為本案仍應有的申請書。",
+      "③是否免看所有權，④仍應有，不是題目的免附組。",
+      "②屬題設例外，③不是在這個例外下一律免附。",
+      "①事業核准文件及②配置位置圖正是此類案件明定免附兩項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期非都市土地使用管制規則第28條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0060013&lnndate=20180319&lser=001#28"
+      }
+    ]
   },
   {
     "id": "107-law-23",

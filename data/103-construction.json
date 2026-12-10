@@ -289,7 +289,7 @@
     "id": "103-construction-05",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "下列常用材料其線膨脹係數由大到小之排序為何?",
     "options": [
       "混凝土、鋁、花崗石、不銹鋼",
@@ -309,7 +309,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -320,13 +320,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "線膨脹係數典型順序",
+    "explanationSummary": "一般代表值：鋁＞不鏽鋼＞混凝土＞花崗石。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "熱變位可用 ΔL＝αLΔT。在常用代表值下，鋁約 23、不鏽鋼約 17、混凝土約 10、花崗石常約 8，單位皆為 10⁻⁶/K。部分不鏽鋼牌號、混凝土和岩石的數值會重疊，實案以產品、配比或材料試驗值為準。",
+    "optionExplanations": [
+      "混凝土的典型係數低於鋁，不能放首位。",
+      "鋁的常見係數大於不鏽鋼，故不鏽鋼不宜列首。",
+      "此排序符合常用代表值及題目組合。",
+      "混凝土及花崗石的常用代表值都低於鋁。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 1,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Dow《Americas Technical Manual》材料熱膨脹係數表",
+        "url": "https://www.dow.com/documents/62/62-1/62-1112-01-americas-technical-manual.pdf?iframe=true#page=46"
+      }
+    ]
   },
   {
     "id": "103-construction-06",
@@ -1841,7 +1868,7 @@
     "id": "103-construction-29",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "門窗與玻璃",
     "question": "下列那一種外牆在地震狀況下最不容易被破壞?",
     "options": [
       "1B 厚磚牆開窗",
@@ -1861,7 +1888,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1872,13 +1899,44 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單元式帷幕牆與地震位移",
+    "explanationSummary": "常規配置比較，單元式帷幕牆可利用接縫吸收層間位移。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "單元式帷幕牆逐單元吊掛，上下及左右接縫可特別設計成允許樓層相對變位。這使它在題示的常規選項中較有變位容量；但若掛件行程、玻璃邊隙或施工不足，不能保證所有單元式外牆優於所有桿件式或實牆。",
+    "optionExplanations": [
+      "1B 磚牆開窗的洞口角部易應力集中，砌體也無板塊滑移接縫。",
+      "RC 開口牆與樓層變形相互作用，未必有能獨立調整的接縫。",
+      "單元接縫與掛件可按要求吸收層間相對位移，為題意答案。",
+      "桿件式一樣可設計抗震，但需靠構件接合及玻璃邊隙，而非獨立單元接縫。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FEMA E-74：非結構外牆及玻璃位移風險",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/fema_earthquakes_reducing-the-risks-of-nonstructural-earthquake-damage-a-practical-guide-fema-e-74.pdf"
+      },
+      {
+        "title": "內政部建研所帷幕牆工程標準規範研究",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=37689"
+      }
+    ]
   },
   {
     "id": "103-construction-30",

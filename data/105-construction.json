@@ -2422,7 +2422,7 @@
     "id": "105-construction-37",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "昇降設備",
     "question": "有關電梯的敘述,下列何者錯誤?",
     "options": [
       "主要構件強度計算書應由設計建築師簽證",
@@ -2442,7 +2442,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2453,13 +2453,44 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "電梯井道構造與專業強度簽證",
+    "explanationSummary": "建築師設計責任和昇降機構件由相關技師負責的設備強度簽證要分開。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "依考期昇降設備設計及簽證制度，機具主要構件強度須由具法定資格的相關專業技師負責，不能一律說要由設計建築師簽證。當年設備條文分別檢討不燃井道圍護、特定載貨或病床用出入口例外，以及鋼索機機坑的緩衝，後續版本條次與圖面須另查。",
+    "optionExplanations": [
+      "專業設備強度簽證不能一概改由建築師簽證。",
+      "井道圍護以不燃材料並防人、物接觸機廂或配重。",
+      "考期允許題列特殊用途且無礙安全時作出入口例外，非普通載客電梯通則。",
+      "題列非油壓式機坑以緩衝器作為設置要求，實案按適用設備類型與版本。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 6,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：早期建築物昇降設備設計技術規範",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/09908073052.pdf#page=18"
+      },
+      {
+        "title": "國土管理署：建築物結構與設備專業技師簽證規則",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6569"
+      }
+    ]
   },
   {
     "id": "105-construction-38",
@@ -2508,7 +2539,7 @@
     "id": "105-construction-39",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "大地與基礎",
     "question": "景觀整地時,樹木常需斷根。斷根溝作法,下列何者正確?",
     "options": [
       "挖掘溝槽樹木根系 m c 54 ~0 3 碎石透水層 7.5 cm±",
@@ -2528,7 +2559,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2539,7 +2570,7 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/105-39.webp",
@@ -2551,7 +2582,38 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樹木斷根後的回填與養根",
+    "explanationSummary": "圖 C 說明斷根溝以適合土壤回填。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "原圖 C 標回填土而非敞口，維持根周土壤接觸和合適水分，有利養根；圖示溝寬及溝深只是題圖數值。工程所需根球、斷根範圍及階段仍須按樹種、根系與樹保計畫，不宜將 7.5 公分當作通用要求。",
+    "optionExplanations": [
+      "圖 A 的溝較淺且畫為碎石，不是題圖的回土養根。",
+      "圖 B 明示切勿回填，不符合本題的根周土壤維護。",
+      "圖 C 以土壤回填而不是把新斷根邊界留空。",
+      "圖 D 主要畫碎石及空區，也不是回填土壤的選項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 6,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺中市公園植栽及行道樹移植規範",
+        "url": "https://www.construction.taichung.gov.tw/media/553426/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%85%AC%E5%9C%92%E5%85%A7%E6%A4%8D%E6%A0%BD%E5%8F%8A%E8%A1%8C%E9%81%93%E6%A8%B9%E4%BF%AE%E5%89%AA-%E7%A8%AE%E6%A4%8D%E5%8F%8A%E7%A7%BB%E6%A4%8D%E4%BD%9C%E6%A5%AD%E8%A6%8F%E7%AF%84.pdf#page=62"
+      },
+      {
+        "title": "臺中市府市民廣場樹木移植計畫：斷根措施",
+        "url": "https://www.construction.taichung.gov.tw/media/1300615/%E5%B8%82%E6%B0%91%E5%BB%A3%E5%A0%B4%E6%A8%B9%E6%9C%A8%E7%A7%BB%E6%A4%8D%E8%88%87%E7%A7%BB%E9%99%A4%E8%A8%88%E7%95%AB-%E5%85%AC%E5%91%8A%E4%BD%BF%E7%94%A8-1.pdf#page=14"
+      }
+    ]
   },
   {
     "id": "105-construction-40",
@@ -3123,7 +3185,7 @@
     "id": "105-construction-48",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "大地與基礎",
     "question": "有關地上結構體安全應注意事項,下列何者與地下室逆打工法無直接關係?",
     "options": [
       "施工動線、堆料場地規劃",
@@ -3143,7 +3205,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3154,13 +3216,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "逆打施工的上部荷重與監測",
+    "explanationSummary": "施工動線與堆料場地是一般管理，不是題問的逆打特有檢核。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "逆打的臨時鋼柱及基樁會隨挖土、樓板和地上結構施作承受階段載重。須控制地上進度使臨時荷重不超過安全限度，並按需求看樁沉陷及支柱應變；一般動線和堆料仍重要，但不具此逆打專屬關係。",
+    "optionExplanations": [
+      "屬一般工地配置，故在題目的相對比較中無直接關係。",
+      "施工階段的容許承載限制會直接控制上部施工進度。",
+      "基樁沉陷監測可發現臨時竪向支承的變位。",
+      "鋼支柱應變讀值能反映支承系統載重變化。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《建築物基礎構造設計規範》表5.3-1 解說",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/a1120620.pdf#page=109"
+      }
+    ]
   },
   {
     "id": "105-construction-49",

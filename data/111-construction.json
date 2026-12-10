@@ -4745,7 +4745,7 @@
     "id": "111-construction-71",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "室內裝修工程常見之分間牆資材,若依碳足跡標準由高至低排列,下列何者正確?\n①10 公分石膏版輕隔間 \n②1/2 B 磚雙面粉光 \n③8 公分玻璃磚隔間 \n④雙面水泥粉刷之空心磚牆",
     "options": [
       "②③①④",
@@ -4765,7 +4765,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4776,14 +4776,45 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "隔間構法的單位面積碳排",
+    "explanationSummary": "官方排序③玻璃磚、②半磚、④空心磚、①輕隔間。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "建研所範例的相近構法以每 m² 比：8 公分玻璃磚牆約 83.14、半磚牆 66.86、混凝土空心磚隔間 27.67、10 公分石膏板隔間 22.56 kgCO₂e。範例的空心磚粉刷細節未必等同所有做法，工程計算須列具體厚度、用量和工序，不可把排序當無條件常數。",
+    "optionExplanations": [
+      "玻璃磚在範例高於半磚，且石膏板隔間低於空心磚。",
+      "符合官方由高到低的順序，建研所相近構法支持此比較。",
+      "空心磚牆的樣例不在最高，不能排在玻璃磚前。",
+      "即使半磚高於空心磚，玻璃磚在此比較不應放第三。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所《綠建築標章碳足跡標示制度規劃研究》表3-6",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xODQ1LzE0NDc5MzAwNTExLnBkZg%3D%3D#page=46"
+      },
+      {
+        "title": "同研究表3-8 內隔間牆工程資材碳排",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xODQ1LzE0NDc5MzAwNTExLnBkZg%3D%3D#page=48"
+      }
+    ]
   },
   {
     "id": "111-construction-72",
@@ -4859,7 +4890,7 @@
     "id": "111-construction-73",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "基於永續、生態環境觀點,下列何種材料之運用應逐漸減少?",
     "options": [
       "砌石",
@@ -4879,7 +4910,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4890,13 +4921,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "減少高碳混凝土用量",
+    "explanationSummary": "選 B：本題著眼於減少不必要的水泥混凝土及其排放。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "混凝土消耗量大，水泥熟料有製程及能源排放，故可由減少無必要的混凝土方量、合理結構配置與低熟料配比著手。這不是按材料名稱宣稱其他三種都較低碳：實際要同功能、同耐久需求，比較材料來源、用量、替換及運輸。",
+    "optionExplanations": [
+      "砌石有採掘與運輸排放，但題目不把它作為大宗水泥削減的對象。",
+      "減少高碳混凝土或改用符合性能的低碳配比，符合題目的減碳目標。",
+      "木材應檢驗來源、耐久和適用性，題目不是要普遍減少木材。",
+      "鋼骨也有上游排放，須另看用量、鋼材來源和循環利用，不能從本題推論無碳排。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部《建築減碳設計重點指引》：低碳混凝土",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9451/328230/3c3b9481-37cc-42ec-90f6-29b04d65ae50.pdf#page=56"
+      }
+    ]
   },
   {
     "id": "111-construction-74",

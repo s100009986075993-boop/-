@@ -759,7 +759,7 @@
     "id": "104-construction-14",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "常用於室內外壁面塗裝的油性水泥漆,其稀釋劑為:",
     "options": [
       "二甲苯",
@@ -779,7 +779,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -790,13 +790,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "油性水泥漆的原廠指定溶劑",
+    "explanationSummary": "傳統油性水泥漆題例以二甲苯為調薄劑。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "「水泥漆」指的是可施作於水泥基面，不代表為水性。原廠溶劑型壓克力水泥漆的技術資料列二甲苯，故本題選 A。不同配方可能使用專用調薄品，現場應按原廠技術與安全資料，不宜自行替換。",
+    "optionExplanations": [
+      "二甲苯是題示傳統溶劑型水泥漆的典型指定調薄劑。",
+      "松香水和此原廠指定的二甲苯並非同一選項。",
+      "香蕉水通常是另一類混合溶劑，不可視為這一題漆種的必然指定。",
+      "蒸餾水不能因名為水泥漆就拿來稀釋油性配方。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "虹牌原廠 401 油性水泥漆技術資料",
+        "url": "https://www.rainbowpaint.com.tw/products/51cff039-1bf9-4c06-9f08-7e01688b4af8/download?69b2421e6a463=#page=1"
+      }
+    ]
   },
   {
     "id": "104-construction-15",
@@ -2513,7 +2540,7 @@
     "id": "104-construction-40",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "依據CNS 有關石材缺點,下列敘述何者為風化之術語定義?",
     "options": [
       "石材表面及側面上之細微裂痕",
@@ -2533,7 +2560,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2544,13 +2571,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "石材風化的品質術語",
+    "explanationSummary": "風化對應因變質而容易削取的部分。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "國土署施工規範引用 CNS 6300，將風化、龜裂、缺角及凹陷個別列為查驗缺點。本題選的是「變質後容易削取」；不要只因表面有裂紋、凹坑或缺角就把實物歸類成這個術語。",
+    "optionExplanations": [
+      "細微裂痕描述裂化外觀，不等於變質疏鬆。",
+      "變質到可輕易削取，符合本題所問的風化。",
+      "角落小破損對應缺角幾何位置。",
+      "表面低凹描述凹陷，不表示材料已風化。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署第09342章，CNS 6300 石材品質分類",
+        "url": "https://www.nlma.gov.tw/uploads/files/b4bc7a90faa8953b94cd16c390ec813d.pdf#page=11"
+      }
+    ]
   },
   {
     "id": "104-construction-41",
@@ -2676,7 +2730,7 @@
     "id": "104-construction-43",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火與避難",
     "question": "依建築技術規則,有關一小時以上防火時效之鐵捲門剖面,下列何者錯誤?",
     "options": [
       "捲門箱門軌",
@@ -2696,7 +2750,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2707,7 +2761,7 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/104-43.webp",
@@ -2719,7 +2773,38 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防火捲門上方的區劃連續性",
+    "explanationSummary": "圖 C 的空調通路及吊裝上方未示連續防火區劃。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "原圖 C 捲門箱懸於天花上方，門上方有開放的機電空間與空調風管，未畫到樓板或梁底的防火封閉。防火區劃的檢核須看門、周邊及貫穿部能否連成具要求時效的系統，不能把單純天花板當防火區劃。",
+    "optionExplanations": [
+      "圖 A 門上方直接接近實體梁牆構造，沒有圖 C 的跨越開口。",
+      "圖 B 捲門箱位於實體結構下方，未示管路繞過區劃。",
+      "圖 C 上方及風管未畫合格封閉，可能繞過已落下的防火門。",
+      "圖 D 剖面另顯示捲門周緣的封護、與上部結構收頭，不是圖 C 的裸通配置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 7,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《建築技術規則建築設計施工編》",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6175"
+      },
+      {
+        "title": "內政部建研所：防火捲門的機箱、導軌及防護性能",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=true&key=69&n=861&s=1723"
+      }
+    ]
   },
   {
     "id": "104-construction-44",
@@ -4693,7 +4778,7 @@
     "id": "104-construction-73",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "大地與基礎",
     "question": "有關蛇籠(gabions)之敘述，下列何者正確？\n①原為基地工程擋土牆及水域堤岸的工法\n②建築師用於建築外殼時，可作為隔熱或防止眩光\n③屬於堆疊的方式，是重力的表現\n④金屬格網內亦可填充打碎之廢混凝土，因此可歸屬綠建材工法",
     "options": [
       "①②③④",
@@ -4713,7 +4798,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -4724,14 +4809,49 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "蛇籠從重力擋土到外殼再利用",
+    "explanationSummary": "①②③④成立；填料可再利用不等於自動取得綠建材認證。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "傳統蛇籠以金屬格網裝塊料，疊築成靠自重抵抗外力的擋土或護岸。用在建築外殼可透過孔隙與遮蔽、熱質量調整光熱。採合格再生拆除塊料有再利用效益，是否適用要驗證材料、粒徑、耐久與固定，綠建材標章須另外評定。",
+    "optionExplanations": [
+      "四項分別描述原始土木用途、外殼功能、自重受力及再生填料。",
+      "省略④，但合適廢混凝土確可作再生填料。",
+      "省略①，然而蛇籠的傳統用途包括擋土和護岸。",
+      "省略③，重力式疊築正是傳統蛇籠受力特色。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 12,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：蛇籠的重力式擋土機制",
+        "url": "https://www.nlma.gov.tw/uploads/files/52641afde77bffbb4b49fbf522a5d483.pdf#page=32"
+      },
+      {
+        "title": "Herzog & de Meuron：Dominus Winery 石籠外殼",
+        "url": "https://www.herzogdemeuron.com/projects/137-dominus-winery/"
+      },
+      {
+        "title": "華盛頓大學：石籠及再生混凝土原始研究",
+        "url": "https://digital.lib.washington.edu/bitstreams/27170cb2-367a-473a-b8a1-982544308198/download#page=18"
+      }
+    ]
   },
   {
     "id": "104-construction-74",

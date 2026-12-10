@@ -1915,7 +1915,7 @@
     "id": "109-construction-29",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋頂防水",
     "question": "有關屋頂防水工程施作與防水材料特性等,下列敘述何者最為適當?",
     "options": [
       "RC 屋頂板坡度在2/100 以上,做成單斜或雙斜坡,再於其上施作防水層",
@@ -1935,7 +1935,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1946,13 +1946,44 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "排水坡與分層防水系統",
+    "explanationSummary": "先整理排水坡再做防水材料系統，坡度應按圖說與系統決定。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "結構屋面做好單向或雙向洩水坡，可把水導向落水處並降低積水時間，再按系統施作防水。2%是題示合理設計例，不等於臺灣所有平屋頂法定一律2%。底油主要黏結，不能當成可任意代替主防水的皮層；水槽襯層相容性和粉刷養護也要專檢。",
+    "optionExplanations": [
+      "題示先做實際洩水坡、再施作連續防水，是四項中較妥的整體做法。",
+      "底油與鋪膜間的瀝青層功能不同，不能任將底油算成相同結構的一皮。",
+      "水槽應按耐長期浸水、用途及水質要求選核可材料，不可概稱乳劑或溶劑均宜。",
+      "厚刷不能取代底層處理；一次厚抹還可能收縮開裂，非厚度越大越好。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：瀝青防水層施工與底油、防水膜功能",
+        "url": "https://www.nlma.gov.tw/uploads/files/e961af0a42da430e68dc0d7b07fb6fbe.pdf#page=4"
+      },
+      {
+        "title": "ICC：多層疊鋪屋面排水坡度2%的設計例與例外",
+        "url": "https://codes.iccsafe.org/content/IBC2015/chapter-15-roof-assemblies-and-rooftop-structures#IBC2015_Ch15_Sec1507.10"
+      }
+    ]
   },
   {
     "id": "109-construction-30",
@@ -2806,7 +2837,7 @@
     "id": "109-construction-42",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水與隔熱",
     "question": "有關景觀工程及綠建築評估之敘述,下列何者錯誤?",
     "options": [
       "屋頂設置植栽時要考慮填土層的厚度與重量",
@@ -2826,7 +2857,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2837,13 +2868,44 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "綠化量計算不給移植老樹原址優惠",
+    "explanationSummary": "原有老樹移植後，考題所引規範視同新植評估。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "考試附近年份的《建築基地綠化設計技術規範》明示移植老樹視同新樹；EEWH 生物多樣性則可對二層以上立體綠網加分，和原址保留老樹的綠化量計算要分開。保留原址的樹冠效益不能以搬移老樹替代。",
+    "optionExplanations": [
+      "屋頂植栽介質厚度兼顧植物與濕重，需校核結構及排水。",
+      "牆面牽涉固定、根系及水氣，需要適當保護。",
+      "2019 生物多樣性評估表另有立體綠網給分，符合設計條件才算。",
+      "移植後按新植計，不再按原地保存老樹的方式享優惠。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《建築基地綠化設計技術規範》名詞",
+        "url": "https://www.nlma.gov.tw/uploads/files/570f0fafb4e7fc5fd174a4f184618467.pdf#page=1"
+      },
+      {
+        "title": "2019 EEWH 生物多樣性評估表",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218728/1d98886c-5ba9-43e2-976f-ccc1cd0fa4e2.pdf#page=141"
+      }
+    ]
   },
   {
     "id": "109-construction-43",

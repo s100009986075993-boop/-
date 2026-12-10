@@ -3369,7 +3369,7 @@
     "id": "97-law-49",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "建築技術規則有關「老人住宅」之規定,下列敘述何者錯誤?",
     "options": [
       "老人住宅之臥室,其樓地板面積應為九平方公尺以上",
@@ -3389,7 +3389,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3399,13 +3399,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "老人住宅臥室與交誼室",
+    "explanationSummary": "區分臥室、浴廁、公共服務面積和交誼室的啟動門檻。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "考期第294、295條：臥室至少9平方公尺；含廁所的浴室每處至少4平方公尺；公共服務面積合計至少每人2平方公尺；超過14戶或受服務老人超過20人，須至少一處交誼室、其中一處至少40平方公尺且附廁所。選項錯把其中一個門檻改為30人。後續版本仍須以個案日期查核。",
+    "optionExplanations": [
+      "臥室樓地板面積至少9平方公尺，且須另看居住人數上限。",
+      "含廁所的浴室每一處最少4平方公尺。",
+      "合計以居住人數計算，至少每人2平方公尺。",
+      "法定啟動條件是超過14戶或20人，不是只在超過30人時才須設。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 5,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期設計施工編老人住宅第294、295條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20080313&lser=001#294"
+      }
+    ]
   },
   {
     "id": "97-law-50",
@@ -4188,7 +4215,7 @@
     "id": "97-law-61",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "下列敘述何者正確?",
     "options": [
       "集會堂依規定應臨12 公尺以上之道路,若道路寬度不足時,得退縮至寬度滿足後建築",
@@ -4208,7 +4235,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4218,13 +4245,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "校舍臨接法定騎樓的合計退縮",
+    "explanationSummary": "騎樓深度再加1.5公尺，不能和一般地界退縮3公尺混用。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "第133條須先分清哪一側有法定騎樓。題設騎樓退縮尺度為4公尺，校舍建築線再往內1.5公尺，合計5.5公尺。一般臨接建築線或鄰地則按3公尺，且圍牆等另有除外；不同用途、大門前道路的要求不能用同一算式取代。",
+    "optionExplanations": [
+      "集會堂臨路與基地寬度是另一套條文，不能一律以業主自行退縮取代法定道路條件。",
+      "學校道路與土地退讓的計入條件另檢討，不能一概把補道路寬度的退縮算進法定空地。",
+      "第133條明列圍牆等不受第一、二款的退縮限制。",
+      "本題4公尺騎樓另加1.5公尺，從建築線合計5.5公尺。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 7,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期設計施工編第133條校舍配置與退縮",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20080313&lser=001#133"
+      }
+    ]
   },
   {
     "id": "97-law-62",

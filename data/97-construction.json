@@ -73,7 +73,7 @@
     "id": "97-construction-02",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內聲學",
     "question": "一間演講廳有回音干擾,下列之對策何者錯誤?",
     "options": [
       "在講台後方牆面貼有孔石膏板",
@@ -93,7 +93,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -104,13 +104,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "控制晚到回音與保留早期反射",
+    "explanationSummary": "先縮小擾人的後牆及側向反射，不要把講台有用的早期反射當漏音。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "典型演講廳的後方大硬牆會把聲音沿較長路徑反射回聽眾，形成清楚的重複聲。後方吸音、側牆打散反射及部分座席區吸收可以降低干擾。講台附近適量反射有助早期聲能送向觀眾，一律在講台後加吸音不是這類問題的首選；仍須找出實際反射路徑。",
+    "optionExplanations": [
+      "若問題來自聽眾區的回音，在講台後優先消除早期反射並不針對成因。",
+      "後牆吸音照顧典型延遲回傳，板材仍需看其聲學構造。",
+      "多角度表面可打散顯著集中的鏡射。",
+      "座席區吸音地坪有助減弱部分地面反射，未必取代後牆吸音。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 1,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國喬治亞州立大學物理系：演講廳的後牆回音與早期反射",
+        "url": "https://hyperphysics.phy-astr.gsu.edu/hbase/Acoustic/refdel.html"
+      }
+    ]
   },
   {
     "id": "97-construction-03",
@@ -972,7 +999,7 @@
     "id": "97-construction-16",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "有關石材的使用,下列敘述何者最為恰當?",
     "options": [
       "花崗石適合用於刻工細微的門面石雕",
@@ -992,7 +1019,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1003,13 +1030,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "天然石材選用",
+    "explanationSummary": "四選項中以適材的石灰石作室內壁材最恰當。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "石材選用須看石種、孔隙、強度及暴露。室內壁面不直接受日雨，適材的石灰石可作飾面；戶外地坪還要考慮雨濕防滑、耐候、污染與保養，不能只靠石種或單看吸水率。",
+    "optionExplanations": [
+      "部分花崗岩可雕刻，但材質通常較硬，不能籠統當細工雕刻優先選項。",
+      "露臺會受雨濕和風化，不能忽略大理石品種及表面處理。",
+      "內牆較少受到天候影響，適材的石灰石可作飾面。",
+      "吸水率高並非戶外適用的理由，水氣變化可能加劇劣化。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Natural Stone Institute《Dimension Stone Design Manual》選材章",
+        "url": "https://stonetilegroup.com/wp-content/uploads/2025/04/NSI_2022_Design-Manual_Chapter_2_Dimension-Stone-Selection.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "97-construction-17",
@@ -1225,7 +1279,7 @@
     "id": "97-construction-20",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築構法",
     "question": "在台灣現有的建材供應鏈情況下,最適合採用何種尺寸作為建築規劃的倍模矩,以利建築子系統之整合及廢棄物減量?",
     "options": [
       "3 M0",
@@ -1245,7 +1299,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1256,13 +1310,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水平尺度配合的基本與倍模矩",
+    "explanationSummary": "以基本模矩100毫米，水平方向優先取三個基本模矩以配合子系統。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "建研所整理的建築尺度配合準則，常見水平方向優先以3M或其倍數安排，M指100毫米。題目問基礎的倍模矩宜取3M₀即300毫米，有助門窗、面材或固定件尺寸整合，減少裁切。整合還須保留接縫、施工公差及供應型錄尺寸，並非每個實際構件都恰好300毫米。",
+    "optionExplanations": [
+      "基本模矩100毫米的三倍，為題設優先的水平模矩。",
+      "400毫米有個別構件可用，非這套建築水平方向優先倍數。",
+      "500毫米同樣不是本題所問優先格網。",
+      "600毫米是3M的第二倍，可進一步搭配，但按題問基本的優先配置取3M₀。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：CNS 基本模矩與水平方向優先倍模矩",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yNTYvMTQ0NzkyOTc5MDEucGRm#page=41"
+      }
+    ]
   },
   {
     "id": "97-construction-21",
@@ -4766,7 +4847,7 @@
     "id": "97-construction-73",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "有關鋼筋混凝土結構物之柱鋼筋施工應注意事項,下列陳述何者不正確?",
     "options": [
       "柱箍筋(hook)端部彎鈎應為 135 度",
@@ -4786,7 +4867,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4797,13 +4878,44 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐震柱的搭接帶與圍束",
+    "explanationSummary": "施工方便不能取代耐震柱端高需求區和搭接圍束檢核。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "題列考查常用耐震柱：主筋搭接安排在柱可用的中間區，避開樓版附近柱端高需求處，並配置搭接段橫向圍束。主筋因位置須偏折時才按不陡於1:6等細部處理，並非任何搭接都彎；梁柱節點依設計設箍筋，即使現場空間擁擠也不能漏掉。",
+    "optionExplanations": [
+      "耐震柱典型箍筋鉤採135度，須依規定延伸及錨定。",
+      "版面附近的施工便利不是決定搭接位置的理由；應避開柱端高需求區。",
+      "有偏折需求時以不陡於1:6等規則處理，才能維持圍束與保護層。",
+      "梁柱接頭的耐震圍束不能因施工困難省略。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 8,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺中市政府：施工缺失手冊，柱中間區主筋搭接及偏折",
+        "url": "https://www.rdec.taichung.gov.tw/media/352213/%E8%87%BA%E4%B8%AD%E5%B8%82%E6%94%BF%E5%BA%9C%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E6%9F%A5%E6%A0%B8%E5%B8%B8%E8%A6%8B%E7%BC%BA%E5%A4%B1%E6%94%B9%E5%96%84%E6%9A%A8%E9%A0%90%E9%98%B2%E6%89%8B%E5%86%8A-%E7%AC%AC%E4%B8%80%E7%89%88.pdf#page=91"
+      },
+      {
+        "title": "國土管理署：混凝土規範歷史版本與適用日期",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "97-construction-74",

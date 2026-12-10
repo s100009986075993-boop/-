@@ -132,7 +132,7 @@
     "id": "106-construction-03",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "石灰灰漿之品質與下列何者關係最小?",
     "options": [
       "養灰時間",
@@ -152,7 +152,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -163,13 +163,44 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "傳統石灰灰漿的養灰與配比",
+    "explanationSummary": "其他條件相同時，養灰的地點名稱不是主要品質因子。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "傳統灰作的時間、水分與石灰纖維配比影響熟化、施工性及裂縮。古蹟施工規範還特別要求養灰期間維持水分；若地點改變造成乾濕、污染或溫度條件不同，仍會間接影響，題問是相對而非位置完全無關。",
+    "optionExplanations": [
+      "熟化時間不足時，灰料的反應及施工表現可能不穩定。",
+      "麻絨配比會影響灰漿纖維分散與裂縮。",
+      "地點本身不能替代時間、水分及配比的控制。",
+      "水分同時影響熟化環境及漿體稠度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 1,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所《古蹟修復技術：灰作材料性質及修復工法》",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xOTAvMTQ0NzkyOTc3MzEucGRm%3D%3D#page=76"
+      },
+      {
+        "title": "金門縣文化局：古蹟工程灰泥砂漿施工規範",
+        "url": "https://cabkc.kinmen.gov.tw/uploads/files/202207/74c2849e-3700-4533-ab50-fd799e535387.pdf#page=63"
+      }
+    ]
   },
   {
     "id": "106-construction-04",
@@ -1285,7 +1316,7 @@
     "id": "106-construction-21",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "大地與基礎",
     "question": "下列有關筏式基礎的敘述,何者正確?",
     "options": [
       "筏基平面必須形狀方正整齊",
@@ -1305,7 +1336,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1316,13 +1347,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "筏基隔間連通與通氣",
+    "explanationSummary": "相鄰筏基坑若以低位排水管相通，也要給上部空氣通路。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "低位管路連通水，水位變化會改變坑內氣體體積；在上部配置通氣可避免氣塞或氣壓妨礙水流。工程手冊也明列筏基兼水池需整合連通、通氣套管及結構補強，並非所有筏基不看條件一律設同高度管。",
+    "optionExplanations": [
+      "筏基形狀可配合建築、地盤及載重，不必方正。",
+      "底面可按地況和設計處理高差，非一律齊平。",
+      "上部通氣管可平衡水位變化時的空氣壓力。",
+      "筏基坑可用作水池或留空，填充依用途及結構設計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺中市政府《專案管理手冊》筏基機電界面",
+        "url": "https://www.construction.taichung.gov.tw/media/982570/%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86%E6%8C%87%E5%B0%8E%E6%89%8B%E5%86%8A-1.pdf#page=367"
+      }
+    ]
   },
   {
     "id": "106-construction-22",
@@ -2866,7 +2924,7 @@
     "id": "106-construction-45",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火與避難",
     "question": "就現行法令而言,下列何種防火被覆工法無法滿足3.6 m 樓高鋼構造建築,及其鋼梁1 小時防火時效之需求?",
     "options": [
       "混凝土保護層",
@@ -2886,7 +2944,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2897,13 +2955,44 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼梁防火被覆和一般天花板",
+    "explanationSummary": "普通懸吊式石膏板天花不能單獨證明鋼梁有一小時耐火。",
+    "explanationBatch": "2026-12-07-128",
+    "solution": "考題比較的是鋼梁本身的耐火保護。包覆、塗料或纖維被覆均須有相應的試驗與認可；普通裝修天花不能直接替代。不過經整體耐火試驗、認可的樓板－天花組件不能與題目的普通懸吊天花混為一談。",
+    "optionExplanations": [
+      "符合規定的混凝土包覆可限制鋼材升溫。",
+      "認可的鋼構防火漆可按構件及耐火時效選用。",
+      "合格纖維系統可提供被覆保護，不是任意岩棉都有指定時效。",
+      "題目只說普通懸吊石膏板，沒有鋼梁被覆或整體時效證明。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築設計施工編：防火時效及構造",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6175"
+      },
+      {
+        "title": "內政部建研所：鋼構件防火被覆耐火試驗",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=261058&sms=9489"
+      }
+    ]
   },
   {
     "id": "106-construction-46",
