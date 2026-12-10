@@ -5761,15 +5761,24 @@
     "batch": "2026-11-02-08"
   },
   "103-environment-01": {
-    "solution": "穩態熱傳透量Q＝UAΔT，已給U＝1.3kcal/(m²·h·°C)、A＝100m²、溫差33－26＝7°C，所以Q＝1.3×100×7＝910kcal/h，選 A。牆厚已反映在U值中，不能再除一次0.15m；若題目給的是導熱率k而非熱傳透率U，才須另將厚度與各表面熱阻等納入。",
+    "solution": "把室外到室內設為正方向。在穩態、忽略其餘熱源時，熱流率 Q̇ = UA(T外 − T內) = 910 kcal/h，方向向內。U 已給定，所以 15 cm 不再另代；若給的是材料熱傳導係數 k，才要用 L/k 算該層熱阻，再與其他熱阻合併求 U。用單位驗算：(kcal/(m²·h·°C)) × m² × °C = kcal/h。如果只持續 1 h，該小時傳入的熱量是 910 kcal；不可混淆能量與功率。",
     "optionExplanations": [
-      "A 910為UAΔT計算結果。",
-      "B 1170不符7°C溫差。",
-      "C 1320不符題定U與面積。",
-      "D 1530亦非穩態式結果。"
+      "正確；給定 U、面積及 7°C 溫差即得 910 kcal/h。",
+      "1170 kcal/h 等於用 9°C 代入，但題示溫差為 7°C。",
+      "1320 kcal/h 對應約 10.15°C；題意未提供這個有效溫差。",
+      "1530 kcal/h 對應約 11.77°C；不能額外另加未給的熱源或溫差。"
     ],
     "memoryTip": "給U直接乘面積溫差；給k才先組熱阻。",
-    "batch": "2026-11-02-08"
+    "batch": "2026-11-02-08",
+    "answerIndex": 0,
+    "chapterDetail": "外牆穩態熱流與量綱",
+    "explanationSummary": "U 已包含牆體傳熱阻力；直接用 1.3 × 100 × (33 − 26) = 910 kcal/h。",
+    "extraSources": [
+      {
+        "title": "ASHRAE Handbook｜Heat, Air, and Moisture Control in Building Assemblies—Fundamentals",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/f25_Ch25/f25_Ch25_si.aspx"
+      }
+    ]
   },
   "103-environment-02": {
     "solution": "相對濕度是實際水蒸氣分壓對同溫飽和分壓的比。空氣加熱時飽和分壓上升，若要維持原相對濕度，通常須增加水蒸氣而非除濕，所以 C 錯。未加濕的單純顯熱加熱則相對濕度下降；使用濕空氣圖還須指定大氣壓，不能只用相對濕度判斷不同溫度的實際含水量相同。",
@@ -5838,15 +5847,24 @@
     "batch": "2026-11-02-08"
   },
   "103-environment-12": {
-    "solution": "點光源直射照度可用E＝Iθ cosθ/r²求得，需該方向光度Iθ、到受光點距離r，以及入射方向對受光面法線的夾角θ。光源的發散度並非此式獨立必要輸入，因此選 D。此為近似點光源且不另計反射光的情況，面光源、遮蔽與近場條件不能直接不加修正套用。",
+    "solution": "逐點算直射照度時，先看光源往該點的光度 I（cd），再以 r² 折減，最後乘上表面投影的 cosθ；θ 從水平受光面的法線（垂直線）量起，不是與桌面的角度。若只知垂直高度 h，就有 r = h/cosθ，因此可改寫成 E = I(θ)cos³θ/h²；不要把斜距公式的 r 直接換成 h。「發散度」可影響配光、因而改變該方向的 I，但既有方向光度，就不是獨立代入量。",
     "optionExplanations": [
-      "A 需知道照向該點的光度。",
-      "B 距離平方決定衰減。",
-      "C 入射角決定受光面的投影因子。",
-      "D 發散度非此點光源計算式的獨立必要量。"
+      "需要；同一燈具向不同方向的光度可能不同。",
+      "需要；入式的是光源至受光點的斜距 r，不是水平距離。",
+      "需要；餘弦項取受光面法線夾角，斜入射時使照度降低。",
+      "不需要；已有該方向光度，不須把光束發散度再當成獨立乘數。"
     ],
     "memoryTip": "點照度三件事：朝這裡多強、離多遠、斜多少。",
-    "batch": "2026-11-02-08"
+    "batch": "2026-11-02-08",
+    "answerIndex": 3,
+    "chapterDetail": "點光源直射照度與角度基準",
+    "explanationSummary": "直射照度 E = I(θ)cosθ/r²，所需的是朝該點的光度、斜距及與受光面法線的夾角。",
+    "extraSources": [
+      {
+        "title": "IES Lighting Library｜Cosine Law",
+        "url": "https://ies.org/definitions/cosine-law/"
+      }
+    ]
   },
   "103-environment-13": {
     "solution": "由地面觀察太陽一天在天球上的視運動路徑，可稱日徑；其相應赤緯隨季節改變，所以選 B。春秋分太陽赤緯約0°，夏冬至才約正負23.4°；冬至日期屬國曆約12月下旬，並非固定農曆日期。判日照圖時還須知道緯度與時間，不能把赤緯直接當太陽高度角。",
@@ -6003,15 +6021,32 @@
     "batch": "2026-11-02-08"
   },
   "103-environment-34": {
-    "solution": "平均照度E＝總光通量×照明率×維護率／面積。8具雙管共16支，總光通量16×2100＝33600lm；面積9×6＝54m²，故E＝33600×0.57×0.75/54＝266lx，最接近270lx，選 D。題目已給照明率，不須再用高度重算一遍；40W是功率，不可當流明直接代入。",
+    "solution": "平均照度法先把燈具換為光通量：8 × 2 × 2100 = 33,600 lm。照明率 0.57 與維護率 0.75 是兩個無因次折減，工作面有效光通量為 14,364 lm；除以面積 9 × 6 = 54 m²，得 266 lx。燈管 40 W 是功率，已知 lm 時不用再乘；天花至桌面的 2.70 m 在查照明率時可有用，但題目已給照明率，不再代入點光源的平方反比。這個結果是平均值，不代表每張桌子照度一樣。",
     "optionExplanations": [
-      "A 500lx不符維護與利用係數後的結果。",
-      "B 420lx仍高於計算值。",
-      "C 350lx不是最接近值。",
-      "D 約266lx，最接近270lx。"
+      "500 lx 需工作面有效光通量約 27,000 lm，超過兩項折減後的 14,364 lm。",
+      "420 lx 對應 22,680 lm，仍不符題給的光通量與兩項折減。",
+      "350 lx 接近只乘照明率、不計維護時的約 355 lx，不是維持平均照度。",
+      "正確；14,364 ÷ 54 = 266 lx，約 270 lx。"
     ],
     "memoryTip": "先數燈管不是燈具，再乘兩個係數，最後除工作面面積。",
-    "batch": "2026-11-02-08"
+    "batch": "2026-11-02-08",
+    "answerIndex": 3,
+    "chapterDetail": "燈具光通量與維持平均照度",
+    "explanationSummary": "8 具雙管共 16 支，計入照明率及維護率後平均約 266 lx，取 270 lx。",
+    "extraSources": [
+      {
+        "title": "IES Lighting Library｜Lumen (or Flux) Method",
+        "url": "https://ies.org/definitions/lumen-or-flux-method/"
+      },
+      {
+        "title": "IES Lighting Library｜Coefficient of Utilization",
+        "url": "https://ies.org/definitions/coefficient-of-utilization-cu/"
+      },
+      {
+        "title": "IES Lighting Library｜Light Loss Factor",
+        "url": "https://ies.org/definitions/light-loss-factor-llf/"
+      }
+    ]
   },
   "103-environment-35": {
     "solution": "相同面積下，緊湊形綠地通常有較少周長與較多內部棲地；細長形的邊緣效應較強。因此 B 前半圓形優於細長形符合一般內部棲地觀點，但後半把長方形說成優於正方形不符同一原則，故選 B。細長綠帶仍可有生態廊道功能，形狀優劣須依目標物種及連結需求，不能一概否定。",
@@ -6080,15 +6115,24 @@
     "batch": "2026-11-02-08"
   },
   "104-environment-11": {
-    "solution": "換氣次數ACH＝每小時外氣流量／空間體積。房間體積20×10×3＝600m³，6000m³/h除以600m³＝10h⁻¹，即每小時10次，選 B。這是理想混合下的名義換氣率，不表示每6分鐘所有空氣都被完整換成新空氣；若6000是循環送風而非外氣，還須另外辨識真正外氣量。",
+    "solution": "ACH = Q/V 是名義換氣率。面積 200 m² 還不是空間體積；乘淨高 3 m 得 600 m³。流量已用每小時表示，所以直接相除；若改用 100 m³/min，則 (100/600) × 60 = 10 h⁻¹。流量與體積等量的名義時距約 6 分鐘，但實房混合和短路會影響各處，不能解讀為每 6 分鐘所有舊空氣都完全排出。以無持續污染源且完全混合的新風稀釋模型，6 分鐘恰為一個名義換氣時間，原有示蹤物只降至 e⁻¹ ≈ 37%，並非零；若流量是含回風的總送風，也不能全部當作外氣。",
     "optionExplanations": [
-      "A 20次會需要12000m³/h。",
-      "B 6000/600＝10次/h。",
-      "C 100次多算十倍。",
-      "D 30次不符題定流量與體積。"
+      "20 次/h 在本室需 12,000 m³/h，是題給流量的兩倍。",
+      "正確；6,000 ÷ 600 = 10 h⁻¹。",
+      "100 是流量換為 m³/min 的數字，不是每小時換氣次數；還要除以體積並換算時間。",
+      "30 對應 6,000 ÷ 200，分母若只用了樓地板面積，量綱就不是 h⁻¹。"
     ],
     "memoryTip": "換氣次數用流量除體積；循環風量與室外新風量分清楚。",
-    "batch": "2026-11-02-08"
+    "batch": "2026-11-02-08",
+    "answerIndex": 1,
+    "chapterDetail": "每小時換氣次數與流量單位",
+    "explanationSummary": "先把 20 × 10 × 3 算成 600 m³，再以 6,000 m³/h 除之，得到 10 h⁻¹。",
+    "extraSources": [
+      {
+        "title": "CDC/NIOSH｜Ventilation FAQs（換氣次數定義及換算）",
+        "url": "https://www.cdc.gov/niosh/ventilation/faq/index.html"
+      }
+    ]
   },
   "108-structure-04": {
     "solution": "隔牆雖以空間分隔命名，仍可能因實際勁度、強度與連接方式參與結構受力，所以本題選 A。不能任意把所有隔牆算成耐震構件，也不能因稱非結構牆便忽略短柱、偏心或軟層效應。正式結構牆還須滿足設計、配筋與傳力要求；本題是在辨認實際力學影響，不是只靠勁度就能免除其他設計程序。",
@@ -6311,15 +6355,28 @@
     "batch": "2026-11-02-09"
   },
   "105-environment-01": {
-    "solution": "總外牆面積12m²包含窗2.4m²，實牆面積為9.6m²。面積加權平均U＝(1.3×9.6＋2.4×2.4)/12＝1.52W/(m²·K)，選 C。不可把實牆仍算12m²再加窗，也不能將兩種U直接取算術平均；這是忽略框材與接縫熱橋的簡化，真實整體性能仍需完整構造資料。",
+    "solution": "牆與窗是並聯的熱流路徑，在相同室內外溫差下，熱流率可相加：Q̇ = (1.3 × 9.6 + 2.4 × 2.4)ΔT = 18.24ΔT W。再以整幅立面 12 m² 還原為 U平均 = 18.24/12 = 1.52 W/(m²·K)。窗只佔 20%，所以答案應靠近實牆的 1.3。這不是牆體各材料依厚度相疊的串聯熱阻，也不包含日射得熱或未提供的接縫熱橋。",
     "optionExplanations": [
-      "A 1.72不符題定面積權重。",
-      "B 1.78非加權計算結果。",
-      "C 1.52符合80%實牆與20%窗。",
-      "D 1.62不符兩區面積比例。"
+      "1.72 高於 80% 實牆、20% 窗戶的面積加權；窗並無這麼大的權重。",
+      "1.78 同樣過高，不能把窗、牆視為接近等面積。",
+      "正確；0.80 × 1.3 + 0.20 × 2.4 = 1.52。",
+      "1.62 仍高於題示 20% 窗面積的結果；使用總面積時要先從牆面積扣窗洞。"
     ],
     "memoryTip": "平均U要按面積加權，窗通常已包含在外牆總面積內。",
-    "batch": "2026-11-02-09"
+    "batch": "2026-11-02-09",
+    "answerIndex": 2,
+    "chapterDetail": "外牆與窗的面積加權 U 值",
+    "explanationSummary": "2.4 m² 窗已在 12 m² 立面內；淨實牆 9.6 m²，平均 1.52 W/(m²·K)。",
+    "extraSources": [
+      {
+        "title": "ASHRAE Handbook｜Heat, Air, and Moisture Control in Building Assemblies—Fundamentals",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/f25_Ch25/f25_Ch25_si.aspx"
+      },
+      {
+        "title": "ASHRAE Handbook｜Fenestration（面積加權熱傳透率）",
+        "url": "https://handbook.ashrae.org/Handbooks/F21/SI/f21_ch15/f21_ch15_si.aspx"
+      }
+    ]
   },
   "105-environment-02": {
     "solution": "夏至是太陽赤緯與日長的天文節點，但地表、海洋與建築會蓄熱，氣溫季節高峰通常落後日射高峰，所以不能說夏至所在月必為最高月均溫，選 A。熱容量也會讓室內高溫延後；削減尖峰不等於必然降低全天總耗能，是否有利須看夜間散熱、氣候及空調時程。",
@@ -9417,17 +9474,23 @@
   "99-structure-26": {
     "answerIndex": 2,
     "chapter": "結構力學",
-    "chapterDetail": "靜不定度",
-    "explanationSummary": "平面固定端有三個反力分量，鉸支承有兩個，總共五個；扣除三個獨立整體平衡式，外靜不定度為 2。",
-    "solution": "固定端拘束兩向位移及轉動，鉸支承拘束兩向位移但可轉動。力的平衡不能單獨求出五個反力，還需要兩個位移相容條件；若是滑動支承而不是鉸，計數才不同。",
+    "chapterDetail": "平面梁外部靜不定度",
+    "explanationSummary": "固端 3 個反力，不能滑動的鉸端 2 個；5−3＝2。",
+    "solution": "畫整根梁的自由體圖：固接端有水平力、垂直力與端彎矩，鉸接端有水平與垂直力但沒有端彎矩。平面只有 ΣFx＝0、ΣFy＝0、ΣM＝0 三條獨立平衡式，所以外部靜不定度為 5−3＝2。可把鉸端兩個平移反力選為冗力，先移除成懸臂，再以鉸端水平與垂直位移均為零求解；若改成滾支，才只需一條相容條件。",
     "optionExplanations": [
-      "五個反力多於三個平衡式，不是靜定。",
-      "另一端改為輥支承時才為一次。",
-      "固定 3＋鉸 2−平衡式 3＝2。",
-      "兩端皆固定才會有六個反力、三次外靜不定。"
+      "五個反力無法只用三條平衡式求完。",
+      "這是固定端加只有一個反力的滾支時的結果，不能把鉸當滾支。",
+      "正確：固端三個、鉸端兩個，扣除三條平衡式。",
+      "把鉸端也算成有端彎矩的固端才會多算一階。"
     ],
     "memoryTip": "平面固定 3、鉸 2、輥 1，再扣平衡式 3。",
-    "batch": "2026-12-07"
+    "batch": "2026-12-07",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   "101-structure-25": {
     "answerIndex": 2,
@@ -9588,17 +9651,23 @@
   "106-structure-04": {
     "answerIndex": 1,
     "chapter": "結構力學",
-    "chapterDetail": "三鉸拱反力",
-    "explanationSummary": "對稱跨中三鉸拱在均布載重強度 w 不變時，水平推力 H＝wL²/(8f)；加大跨度使 H 增大，等比放大跨度與拱高仍使 H 增大。",
-    "solution": "取拱頂鉸點的力矩，利用該處彎矩為零，水平力對鉸點的力臂為拱高 f。以相同荷載作用於簡支梁時的跨中彎矩 wL²/8 除以 f，即為 H。L、f 同乘 k 時，H 亦乘 k。",
+    "chapterDetail": "三鉸拱推力與幾何尺度",
+    "explanationSummary": "均佈載重強度不變時，H＝wL²/(8f)，故①③。",
+    "solution": "取對稱三鉸拱的半拱作自由體：兩端垂直反力各 wL/2，左半跨載重 wL/2 的合力在 L/4，對拱頂鉸取矩有 Hf＝(wL/2)(L/2)−(wL/2)(L/4)＝wL²/8。固定 w 與 f，跨距提高使 H 隨平方增加；固定 w 與 L，拱高提高則 H 反比下降。若 L 和 f 同乘 k，H 乘 k，並非維持不變。此處比較的是同一單位水平長度載重 w，不是固定總載重。",
     "optionExplanations": [
-      "①對，但增加 f 會減少 H，②錯。",
-      "①及③均正確，與推力公式相符。",
-      "②錯，雖③對也不是正確組合。",
-      "增加 f 降低 H；等比放大使 H 增大，兩句皆錯。"
+      "①對，但②把拱高的反比關係看反。",
+      "正確：跨度單獨增加或跨度與拱高同比放大，H 均增加。",
+      "③對，但②的增減方向錯。",
+      "②、④均與 H＝wL²/(8f) 相反。"
     ],
     "memoryTip": "均布載重強度固定，水平力跟 L²／f 走。",
-    "batch": "2026-12-07"
+    "batch": "2026-12-07",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
+      }
+    ]
   },
   "106-structure-40": {
     "answerIndex": 0,
@@ -9648,17 +9717,23 @@
   "107-structure-16": {
     "answerIndex": 2,
     "chapter": "材料力學",
-    "chapterDetail": "軸向變形",
-    "explanationSummary": "統一成 N 和 mm：δ＝PL/(EA)＝120,000×3,000/(200,000×300)＝6 mm。",
-    "solution": "在等斷面、線彈性、均勻軸拉力下，ε＝σ/E＝P/(AE)，乘長度得伸長量。E＝200 GPa＝200,000 N/mm²，故數值為 6 mm，方向是伸長。",
+    "chapterDetail": "軸向拉伸的力與單位",
+    "explanationSummary": "先用 N、mm、MPa 同組單位，再代入 δ＝PL/(AE)，得 6 mm。",
+    "solution": "把 120 kN 改寫為 120,000 N、3 m 改寫為 3,000 mm、200 GPa 改寫為 200,000 N/mm²。平均正應力 P/A＝400 N/mm²；在題設的線彈性估算中，應變 400÷200,000＝0.002，乘原長 3,000 mm 得 6 mm。亦可全用 SI 算得 0.006 m。題目沒有給降伏資料，不另推定塑性變形；受拉所以是伸長。",
     "optionExplanations": [
-      "代入一致單位不等於 2 mm。",
-      "代入一致單位不等於 4 mm。",
-      "σ＝400 N/mm²，ε＝0.002，伸長 6 mm。",
-      "代入一致單位不等於 8 mm。"
+      "2 若來自應變 0.002，應變本身無因次，不是 mm。",
+      "4 反算為 0.001333 的應變，與 σ/E 不合。",
+      "正確：0.002×3,000 mm＝6 mm。",
+      "8 反算為 0.002667 的應變，高於題設的 σ/E。"
     ],
     "memoryTip": "N、mm、MPa 是一套，MPa＝N/mm²。",
-    "batch": "2026-12-07"
+    "batch": "2026-12-07",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   "107-structure-18": {
     "answerIndex": 3,
@@ -9699,17 +9774,23 @@
   "107-structure-22": {
     "answerIndex": 1,
     "chapter": "材料力學",
-    "chapterDetail": "梁剪應力",
-    "explanationSummary": "正方形也是矩形；矩形橫剪應力在中立軸最大，τmax＝1.5 V/A。",
-    "solution": "以 τ＝VQ/(Ib) 計算。中立軸處 Q＝(bh/2)(h/4)＝bh²/8，矩形 I＝bh³/12，故 τmax＝3V/(2bh)＝1.5 V/A。",
+    "chapterDetail": "矩形截面的橫向剪應力",
+    "explanationSummary": "平均是 V/A，正方形中心中立軸的最大值是 1.5V/A。",
+    "solution": "正方形是矩形的特例。取寬 b、深 h，令 y 從中立軸量起。該水平線以上面積為 b(h/2−y)，其形心距中立軸 (h/2+y)/2，因此 Q＝b[(h/2)²−y²]/2。配上 I＝bh³/12，可得 τ(y)＝(3V/2A)[1−4y²/h²]。自由上下面 y＝±h/2 的剪應力為零，中心最大；把這條拋物線沿全截面積分仍回到合力 V。",
     "optionExplanations": [
-      "這是平均值，不是最大值。",
-      "中立軸最大剪應力確為 1.5V/A。",
-      "2.0 不符合上半斷面的靜矩計算。",
-      "2.5 不符合矩形的拋物線剪應力分布。"
+      "這是全截面的平均值，不是中央峰值。",
+      "正確：正方形的分布是矩形拋物線，最大為 3V/(2A)。",
+      "把應力分布當成從中央尖峰直線降到兩側，才會得到這個峰均比。",
+      "VQ/(Ib) 以正方形實際 Q、I 代入並沒有 2.5 的係數。"
     ],
     "memoryTip": "V/A 是平均剪應力，遇矩形要乘 1.5。",
-    "batch": "2026-12-07"
+    "batch": "2026-12-07",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
+      }
+    ]
   },
   "107-structure-24": {
     "answerIndex": 3,
@@ -9834,17 +9915,23 @@
   "110-structure-14": {
     "answerIndex": 3,
     "chapter": "材料力學",
-    "chapterDetail": "柱挫屈",
-    "explanationSummary": "長細比較大時，柱通常在材料仍近似彈性就挫屈；非彈性挫屈對應較短或較不細長的柱。",
-    "solution": "Euler 彈性挫屈 Pcr＝π²EI/(KL)²，亦可寫成臨界應力 π²E/(KL/r)²，其中 r＝√(I/A)。長細比高時臨界應力下降，通常早於材料降伏。",
+    "chapterDetail": "鋼柱長細比與彈性挫屈",
+    "explanationSummary": "高長細比先發生彈性挫屈，故把它說成非彈性的 D 錯。",
+    "solution": "把迴轉半徑寫成 r＝√(I/A)，在比較同類支承且 A 等其他條件固定時，Pcr＝π²EA/(KL/r)²。長細比愈大，達到幾何失穩所需的臨界應力愈低，可能仍在材料彈性域；較短粗者才可能先離開比例極限而屬非彈性挫屈，極短柱另可能以材料降伏為主。設計比較還要選可能失穩的軸與對應有效長度，不能只由 r 推比不同材料、面積與支承的柱。",
     "optionExplanations": [
-      "其餘條件相同，長細比提高使臨界應力或挫屈荷載降低。",
-      "在固定 A、L、E 的比較下，r 減少使 I 及 Pcr 降低。",
-      "r＝√(I/A)，由斷面幾何決定。",
-      "長細比高通常屬彈性挫屈，而非非彈性。"
+      "其餘條件相同時，長細比增加，臨界載重按平方反比降低。",
+      "其餘條件相同時，r 變小使長細比增加，臨界載重下降。",
+      "r 由選定截面軸的 I 與 A 決定，不由 E 決定。",
+      "本題應選：超過臨界長細比，理想分類是彈性而非非彈性挫屈。"
     ],
     "memoryTip": "長細柱先彈性挫屈，不是先降伏。",
-    "batch": "2026-12-07"
+    "batch": "2026-12-07",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
+      }
+    ]
   },
   "110-structure-20": {
     "answerIndex": 1,
@@ -9874,17 +9961,23 @@
   "110-structure-21": {
     "answerIndex": 2,
     "chapter": "材料力學",
-    "chapterDetail": "彎曲與斷面模數",
-    "explanationSummary": "開裂由 σ＝M/S 控制；矩形 S＝bh²/6。寬度、跨度不變時深度加倍，開裂時能承受的均布載重變成 4 倍。",
-    "solution": "對同跨簡支梁，Mmax＝wL²/8，故固定開裂應力時 w 與 S 成正比。深度 h 加倍使 h² 變為 4h²；題目已排除梁自重造成的影響。",
+    "chapterDetail": "開裂彎矩與矩形斷面模數",
+    "explanationSummary": "以開裂邊緣應力為準，w 隨斷面模數 bh²/6 增大，答案 4 倍。",
+    "solution": "寬 b 不變，I＝bh³/12；梁深由 h 變成 2h 時，I 是 8 倍，但離中立軸最遠的距離 c＝h/2 也變成 2 倍。開裂前彈性應力 σmax＝M/(I/c)，因此在相同開裂應力與跨度下，Mcr 及 wcr 都隨 I/c＝bh²/6 成正比，結果 8÷2＝4 倍。若改問相同荷載下的彈性撓度才直接看 EI；本題也不必從可承均布載重扣梁自重。",
     "optionExplanations": [
-      "截面深度改變後，開裂彎矩不會相同。",
-      "2 倍只是深度的一次方。",
-      "S 與 h²成正比，深度兩倍得四倍。",
-      "8 倍是 I 的比值，不是開裂載重的比值。"
+      "不變的是題設的開裂應力，不是開裂載重。",
+      "梁深的影響是平方，不只和面積成正比。",
+      "正確：兩倍梁深使斷面模數及開裂均布載重為四倍。",
+      "八倍是 I 的倍率，尚須除以外纖維距離的兩倍。"
     ],
     "memoryTip": "此題看彎曲應力，用 S，不是直接比 I。",
-    "batch": "2026-12-07"
+    "batch": "2026-12-07",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
+      }
+    ]
   },
   "110-structure-25": {
     "answerIndex": 1,
@@ -9904,17 +9997,23 @@
   "110-structure-26": {
     "answerIndex": 0,
     "chapter": "結構力學",
-    "chapterDetail": "簡支梁撓度",
-    "explanationSummary": "跨中點載 P 與滿跨均布 w 造成的最大撓度分別為 PL³/(48EI) 與 5wL⁴/(384EI)；P＝wL，因此比值 8/5。",
-    "solution": "兩載重的合力均為 10 kN，但集中作用在跨中與分布於整跨的彎矩分布不同。將兩式相除先化簡為 8P/(5wL)，再以 P＝10 kN、wL＝2×5＝10 kN 代入。",
+    "chapterDetail": "等合力載重的簡支梁撓度比較",
+    "explanationSummary": "同跨同 EI，集中荷載撓度除以均佈荷載撓度等於 8/5。",
+    "solution": "兩種載重對稱，跨中是最大撓度處。集中載重的 δA＝PL³/(48EI)，全跨均布的 δB＝5wL⁴/(384EI)。相除得 (384/48)P/(5wL)＝8P/(5wL)，題給 P＝10 kN、wL＝2×5＝10 kN，因此 δA/δB＝8/5。合力與支承反力相同並不代表彎矩圖相同；靠跨中的集中力令跨中彎矩較大，結果應大於 1。",
     "optionExplanations": [
-      "代入 P＝wL 後，公式相除得 8/5。",
-      "4/3 不是這兩個跨中撓度係數之比。",
-      "1.5 不等於計算所得的 1.6。",
-      "集中載重跨中撓度較大，比值不會小於 1。"
+      "正確：兩種撓度公式相除後，P 和 wL 抵銷，得 8/5。",
+      "4/3 雖大於 1，卻不是 384÷(48×5)。",
+      "1.5 不是精確值；8/5 等於 1.6。",
+      "3/4 不但不足 1，也不是反向的 δB/δA（5/8）。"
     ],
     "memoryTip": "同總力不等於同撓度，要分別用兩種載重的公式。",
-    "batch": "2026-12-07"
+    "batch": "2026-12-07",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
+      }
+    ]
   },
   "110-structure-27": {
     "answerIndex": 0,
@@ -9994,17 +10093,23 @@
   "113-structure-20": {
     "answerIndex": 0,
     "chapter": "材料力學",
-    "chapterDetail": "有效長度",
-    "explanationSummary": "柱中加側撐可縮短無支撐長度；增加端部束制可降低有效長度係數 K。只有這兩項改變 KL。",
-    "solution": "Euler 式 Pcr＝π²EI/(KL)² 也會受 E、I 影響，但本題不是問所有提高挫屈載重的方法，而是專問哪幾項藉降低有效長度來提高挫屈載重。",
+    "chapterDetail": "柱側撐、端拘束與有效長度",
+    "explanationSummary": "①縮短受側向拘束間距；②降低有效長度係數；③④不變更有效長度。",
+    "solution": "把 Euler 彈性挫屈式拆成 Pcr＝π²EI/Le²，Le＝KL。①如果中間側撐在所考慮的挫屈方向提供足夠剛度，可減少未支撐長度；②改善同一挫屈方向的柱端轉動拘束，可使 K 下降。③加大截面可增加 I，④較大的彈性係數會增加 E，兩項都可在其他條件相同時提高理想挫屈載重，但並非靠縮短 Le。實案仍須檢查另一主軸及接頭、側撐的實際拘束。",
     "optionExplanations": [
-      "①減少無側撐長度，②減小端部條件造成的 K。",
-      "③影響 I，不是改變有效長度。",
-      "把增加斷面也列入，混淆了分子與分母。",
-      "③與④都改變分子 EI，不是 KL。"
+      "正確：①、②直接作用在有效長度項。",
+      "③是改變截面慣性矩，且遺漏改變 K 的②。",
+      "③不符合題目限定的「降低有效長度」。",
+      "③、④分別作用在 I、E；題目不問所有增強方式。"
     ],
     "memoryTip": "題目問 KL，不是所有提高 Pcr 的方式。",
-    "batch": "2026-12-07"
+    "batch": "2026-12-07",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
+      }
+    ]
   },
   "113-structure-36": {
     "answerIndex": 1,
@@ -18113,20 +18218,24 @@
   "104-environment-14": {
     "answerIndex": 1,
     "chapter": "音環境",
-    "chapterDetail": "平均吸音率與等效吸音面積",
-    "explanationSummary": "平均吸音率是按面積加權的無單位比值，不以 dB 表示。",
-    "solution": "若第 i 種表面的面積為 Sᵢ、吸音率為 αᵢ，總等效吸音面積 A＝ΣαᵢSᵢ，平均吸音率＝A/ΣSᵢ。同一房間若容積及表面積維持不變，平均吸音率提高使 A 增加，依 Sabine 式 T₆₀≈0.161V/A，餘響時間縮短。",
+    "chapterDetail": "吸音係數、等效吸音面積與殘響",
+    "explanationSummary": "平均吸音率 = 總等效吸音面積 ÷ 總內表面積，無單位，並非 dB。",
+    "solution": "在同一頻帶，先以 A = Σ(Sᵢαᵢ) 算等效吸音面積（m² sabin），再算 ᾱ = A/ΣSᵢ。例：80 m² 的表面 α = 0.10，加 20 m² 的表面 α = 0.80，總等效吸音面積是 8 + 16 = 24 m² sabin，平均係數是 0.24 而非兩數算術平均 0.45。固定室容積與總表面積時，Sabine 近似 T₆₀ ≈ 0.161V/A，吸音提高則殘響縮短；dB 可用於描述衰減幅度，不是吸音係數單位。",
     "optionExplanations": [
-      "同一空間的平均吸音率提高，總吸音量變大，餘響通常縮短。",
-      "分貝用於聲級或聲級差；吸音率是吸收能量比例，沒有單位。",
-      "總等效吸音面積除以總表面積，就是面積加權的平均吸音率。",
-      "各表面面積先乘各自吸音率，再加總得到等效吸音面積。"
+      "正確；在固定同一室及頻帶、Sabine 近似適用時，A 增大會使 T₆₀ 下降。",
+      "錯誤，本題應選；吸音率是比例，不是對數表示的 dB。",
+      "正確；這正是表面積加權的定義，分母不是房間容積。",
+      "正確；先各自乘面積再加總，得到等效吸音面積。"
     ],
     "batch": "2026-12-07-33",
     "extraSources": [
       {
         "title": "蒙大拿州立大學聲學課程：總吸音量及 Sabine 式",
         "url": "https://wwwazure.montana.edu/rmaher/eele217_fl19/lectures/lecture_12a.html"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Room Acoustics & Reverberation（Sabine 模型）",
+        "url": "https://live.ocw.mit.edu/courses/21m-380-music-and-technology-recording-techniques-and-audio-production-fall-2016/d315c75efb01cb76ca897958570bab87_MIT21M_380F16_ses18_note.pdf#page=4"
       }
     ]
   },
@@ -18213,20 +18322,32 @@
   "104-environment-32": {
     "answerIndex": 0,
     "chapter": "光環境",
-    "chapterDetail": "光通量法計算燈具數",
-    "explanationSummary": "每盞有兩支燈管，扣除照明率與維護率後，每盞有效光通量為 1,400 lm，因此至少要 10 盞。",
-    "solution": "以光通量法 N＝EA/(F×U×M)。工作面面積 A＝7×10＝70 m²，平均照度 E＝200 lx，因此須 14,000 lm 有效光通量。每盞毛光通量 F＝2×2,000＝4,000 lm，乘照明率 U＝0.50、維護率 M＝0.70，剩 1,400 lm；14,000÷1,400＝10 盞。題目已給照明率，無須再用高度另做扣減。",
+    "chapterDetail": "平均照度法反推燈具數",
+    "explanationSummary": "70 m² 要維持 200 lx，需工作面光通量 14,000 lm；每盞有效 1,400 lm，所以至少 10 盞。",
+    "solution": "每盞兩支，各 2,000 lm，燈具額定總光通量 4,000 lm；乘維護率 0.70 及照明率 0.50，對工作面有效為 1,400 lm/盞。需求為 200 lx × 70 m² = 14,000 lm，故 N ≥ 10，恰好整除；若反推出 10.01，才應向上取 11。已知照明率就不另用 3 m 套點光源定律。此題是平均照度法，若設計要求逐點最低照度或均勻度，仍要另驗。",
     "optionExplanations": [
-      "10 盞剛好達到 200 lx，是最少盞數。",
-      "12 盞約為 240 lx，並非最少。",
-      "20 是最低需要的燈管數，每盞含兩支，不能答成 20 盞。",
-      "22 盞約為 440 lx，超過題目門檻且非最少。"
+      "正確；10 × 1,400 ÷ 70 = 200 lx，剛好達標。",
+      "12 盞約為 240 lx，雖達標但不是題問最少數。",
+      "20 盞約 400 lx；若忽略一盞有兩支、按單管推算，會把盞數誤加倍。",
+      "22 盞約 440 lx，並無題設條件要求另加到這個數量。"
     ],
     "batch": "2026-12-07-33",
     "extraSources": [
       {
         "title": "美國能源部：Advanced Lighting Guidelines・光通量法",
         "url": "https://digital.library.unt.edu/ark:/67531/metadc1275327/m2/1/high_res_d/10114968.pdf#page=28"
+      },
+      {
+        "title": "IES Lighting Library｜Lumen (or Flux) Method",
+        "url": "https://ies.org/definitions/lumen-or-flux-method/"
+      },
+      {
+        "title": "IES Lighting Library｜Coefficient of Utilization",
+        "url": "https://ies.org/definitions/coefficient-of-utilization-cu/"
+      },
+      {
+        "title": "IES Lighting Library｜Light Loss Factor",
+        "url": "https://ies.org/definitions/light-loss-factor-llf/"
       }
     ]
   },

@@ -43,12 +43,12 @@
     },
     "memoryTip": "平均U要按面積加權，窗通常已包含在外牆總面積內。",
     "explanationBatch": "2026-11-02-09",
-    "solution": "總外牆面積12m²包含窗2.4m²，實牆面積為9.6m²。面積加權平均U＝(1.3×9.6＋2.4×2.4)/12＝1.52W/(m²·K)，選 C。不可把實牆仍算12m²再加窗，也不能將兩種U直接取算術平均；這是忽略框材與接縫熱橋的簡化，真實整體性能仍需完整構造資料。",
+    "solution": "牆與窗是並聯的熱流路徑，在相同室內外溫差下，熱流率可相加：Q̇ = (1.3 × 9.6 + 2.4 × 2.4)ΔT = 18.24ΔT W。再以整幅立面 12 m² 還原為 U平均 = 18.24/12 = 1.52 W/(m²·K)。窗只佔 20%，所以答案應靠近實牆的 1.3。這不是牆體各材料依厚度相疊的串聯熱阻，也不包含日射得熱或未提供的接縫熱橋。",
     "optionExplanations": [
-      "A 1.72不符題定面積權重。",
-      "B 1.78非加權計算結果。",
-      "C 1.52符合80%實牆與20%窗。",
-      "D 1.62不符兩區面積比例。"
+      "1.72 高於 80% 實牆、20% 窗戶的面積加權；窗並無這麼大的權重。",
+      "1.78 同樣過高，不能把窗、牆視為接近等面積。",
+      "正確；0.80 × 1.3 + 0.20 × 2.4 = 1.52。",
+      "1.62 仍高於題示 20% 窗面積的結果；使用總面積時要先從牆面積扣窗洞。"
     ],
     "explanationSources": [
       {
@@ -61,8 +61,18 @@
         "title": "官方標準答案／更正表",
         "url": "assets/105-environment/corrected-answers.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook｜Heat, Air, and Moisture Control in Building Assemblies—Fundamentals",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/f25_Ch25/f25_Ch25_si.aspx"
+      },
+      {
+        "title": "ASHRAE Handbook｜Fenestration（面積加權熱傳透率）",
+        "url": "https://handbook.ashrae.org/Handbooks/F21/SI/f21_ch15/f21_ch15_si.aspx"
       }
-    ]
+    ],
+    "chapterDetail": "外牆與窗的面積加權 U 值",
+    "explanationSummary": "2.4 m² 窗已在 12 m² 立面內；淨實牆 9.6 m²，平均 1.52 W/(m²·K)。"
   },
   {
     "id": "105-environment-02",

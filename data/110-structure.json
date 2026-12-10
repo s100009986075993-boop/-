@@ -944,15 +944,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "長細柱先彈性挫屈，不是先降伏。",
-    "chapterDetail": "柱挫屈",
-    "explanationSummary": "長細比較大時，柱通常在材料仍近似彈性就挫屈；非彈性挫屈對應較短或較不細長的柱。",
+    "chapterDetail": "鋼柱長細比與彈性挫屈",
+    "explanationSummary": "高長細比先發生彈性挫屈，故把它說成非彈性的 D 錯。",
     "explanationBatch": "2026-12-07",
-    "solution": "Euler 彈性挫屈 Pcr＝π²EI/(KL)²，亦可寫成臨界應力 π²E/(KL/r)²，其中 r＝√(I/A)。長細比高時臨界應力下降，通常早於材料降伏。",
+    "solution": "把迴轉半徑寫成 r＝√(I/A)，在比較同類支承且 A 等其他條件固定時，Pcr＝π²EA/(KL/r)²。長細比愈大，達到幾何失穩所需的臨界應力愈低，可能仍在材料彈性域；較短粗者才可能先離開比例極限而屬非彈性挫屈，極短柱另可能以材料降伏為主。設計比較還要選可能失穩的軸與對應有效長度，不能只由 r 推比不同材料、面積與支承的柱。",
     "optionExplanations": [
-      "其餘條件相同，長細比提高使臨界應力或挫屈荷載降低。",
-      "在固定 A、L、E 的比較下，r 減少使 I 及 Pcr 降低。",
-      "r＝√(I/A)，由斷面幾何決定。",
-      "長細比高通常屬彈性挫屈，而非非彈性。"
+      "其餘條件相同時，長細比增加，臨界載重按平方反比降低。",
+      "其餘條件相同時，r 變小使長細比增加，臨界載重下降。",
+      "r 由選定截面軸的 I 與 A 決定，不由 E 決定。",
+      "本題應選：超過臨界長細比，理想分類是彈性而非非彈性挫屈。"
     ],
     "explanationSources": [
       {
@@ -965,6 +965,10 @@
         "title": "官方標準答案／更正表",
         "url": "assets/110-structure/answers-upload.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
       }
     ]
   },
@@ -1451,15 +1455,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "此題看彎曲應力，用 S，不是直接比 I。",
-    "chapterDetail": "彎曲與斷面模數",
-    "explanationSummary": "開裂由 σ＝M/S 控制；矩形 S＝bh²/6。寬度、跨度不變時深度加倍，開裂時能承受的均布載重變成 4 倍。",
+    "chapterDetail": "開裂彎矩與矩形斷面模數",
+    "explanationSummary": "以開裂邊緣應力為準，w 隨斷面模數 bh²/6 增大，答案 4 倍。",
     "explanationBatch": "2026-12-07",
-    "solution": "對同跨簡支梁，Mmax＝wL²/8，故固定開裂應力時 w 與 S 成正比。深度 h 加倍使 h² 變為 4h²；題目已排除梁自重造成的影響。",
+    "solution": "寬 b 不變，I＝bh³/12；梁深由 h 變成 2h 時，I 是 8 倍，但離中立軸最遠的距離 c＝h/2 也變成 2 倍。開裂前彈性應力 σmax＝M/(I/c)，因此在相同開裂應力與跨度下，Mcr 及 wcr 都隨 I/c＝bh²/6 成正比，結果 8÷2＝4 倍。若改問相同荷載下的彈性撓度才直接看 EI；本題也不必從可承均布載重扣梁自重。",
     "optionExplanations": [
-      "截面深度改變後，開裂彎矩不會相同。",
-      "2 倍只是深度的一次方。",
-      "S 與 h²成正比，深度兩倍得四倍。",
-      "8 倍是 I 的比值，不是開裂載重的比值。"
+      "不變的是題設的開裂應力，不是開裂載重。",
+      "梁深的影響是平方，不只和面積成正比。",
+      "正確：兩倍梁深使斷面模數及開裂均布載重為四倍。",
+      "八倍是 I 的倍率，尚須除以外纖維距離的兩倍。"
     ],
     "explanationSources": [
       {
@@ -1472,6 +1476,10 @@
         "title": "官方標準答案／更正表",
         "url": "assets/110-structure/answers-upload.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
       }
     ]
   },
@@ -1791,15 +1799,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "同總力不等於同撓度，要分別用兩種載重的公式。",
-    "chapterDetail": "簡支梁撓度",
-    "explanationSummary": "跨中點載 P 與滿跨均布 w 造成的最大撓度分別為 PL³/(48EI) 與 5wL⁴/(384EI)；P＝wL，因此比值 8/5。",
+    "chapterDetail": "等合力載重的簡支梁撓度比較",
+    "explanationSummary": "同跨同 EI，集中荷載撓度除以均佈荷載撓度等於 8/5。",
     "explanationBatch": "2026-12-07",
-    "solution": "兩載重的合力均為 10 kN，但集中作用在跨中與分布於整跨的彎矩分布不同。將兩式相除先化簡為 8P/(5wL)，再以 P＝10 kN、wL＝2×5＝10 kN 代入。",
+    "solution": "兩種載重對稱，跨中是最大撓度處。集中載重的 δA＝PL³/(48EI)，全跨均布的 δB＝5wL⁴/(384EI)。相除得 (384/48)P/(5wL)＝8P/(5wL)，題給 P＝10 kN、wL＝2×5＝10 kN，因此 δA/δB＝8/5。合力與支承反力相同並不代表彎矩圖相同；靠跨中的集中力令跨中彎矩較大，結果應大於 1。",
     "optionExplanations": [
-      "代入 P＝wL 後，公式相除得 8/5。",
-      "4/3 不是這兩個跨中撓度係數之比。",
-      "1.5 不等於計算所得的 1.6。",
-      "集中載重跨中撓度較大，比值不會小於 1。"
+      "正確：兩種撓度公式相除後，P 和 wL 抵銷，得 8/5。",
+      "4/3 雖大於 1，卻不是 384÷(48×5)。",
+      "1.5 不是精確值；8/5 等於 1.6。",
+      "3/4 不但不足 1，也不是反向的 δB/δA（5/8）。"
     ],
     "explanationSources": [
       {
@@ -1812,6 +1820,10 @@
         "title": "官方標準答案／更正表",
         "url": "assets/110-structure/answers-upload.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
       }
     ]
   },

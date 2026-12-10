@@ -739,12 +739,12 @@
     },
     "memoryTip": "換氣次數用流量除體積；循環風量與室外新風量分清楚。",
     "explanationBatch": "2026-11-02-08",
-    "solution": "換氣次數ACH＝每小時外氣流量／空間體積。房間體積20×10×3＝600m³，6000m³/h除以600m³＝10h⁻¹，即每小時10次，選 B。這是理想混合下的名義換氣率，不表示每6分鐘所有空氣都被完整換成新空氣；若6000是循環送風而非外氣，還須另外辨識真正外氣量。",
+    "solution": "ACH = Q/V 是名義換氣率。面積 200 m² 還不是空間體積；乘淨高 3 m 得 600 m³。流量已用每小時表示，所以直接相除；若改用 100 m³/min，則 (100/600) × 60 = 10 h⁻¹。流量與體積等量的名義時距約 6 分鐘，但實房混合和短路會影響各處，不能解讀為每 6 分鐘所有舊空氣都完全排出。以無持續污染源且完全混合的新風稀釋模型，6 分鐘恰為一個名義換氣時間，原有示蹤物只降至 e⁻¹ ≈ 37%，並非零；若流量是含回風的總送風，也不能全部當作外氣。",
     "optionExplanations": [
-      "A 20次會需要12000m³/h。",
-      "B 6000/600＝10次/h。",
-      "C 100次多算十倍。",
-      "D 30次不符題定流量與體積。"
+      "20 次/h 在本室需 12,000 m³/h，是題給流量的兩倍。",
+      "正確；6,000 ÷ 600 = 10 h⁻¹。",
+      "100 是流量換為 m³/min 的數字，不是每小時換氣次數；還要除以體積並換算時間。",
+      "30 對應 6,000 ÷ 200，分母若只用了樓地板面積，量綱就不是 h⁻¹。"
     ],
     "explanationSources": [
       {
@@ -757,8 +757,14 @@
         "title": "官方標準答案／更正表",
         "url": "assets/104-environment/corrected-answers.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "CDC/NIOSH｜Ventilation FAQs（換氣次數定義及換算）",
+        "url": "https://www.cdc.gov/niosh/ventilation/faq/index.html"
       }
-    ]
+    ],
+    "chapterDetail": "每小時換氣次數與流量單位",
+    "explanationSummary": "先把 20 × 10 × 3 算成 600 m³，再以 6,000 m³/h 除之，得到 10 h⁻¹。"
   },
   {
     "id": "104-environment-12",
@@ -954,15 +960,15 @@
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "平均吸音率與等效吸音面積",
-    "explanationSummary": "平均吸音率是按面積加權的無單位比值，不以 dB 表示。",
+    "chapterDetail": "吸音係數、等效吸音面積與殘響",
+    "explanationSummary": "平均吸音率 = 總等效吸音面積 ÷ 總內表面積，無單位，並非 dB。",
     "explanationBatch": "2026-12-07-33",
-    "solution": "若第 i 種表面的面積為 Sᵢ、吸音率為 αᵢ，總等效吸音面積 A＝ΣαᵢSᵢ，平均吸音率＝A/ΣSᵢ。同一房間若容積及表面積維持不變，平均吸音率提高使 A 增加，依 Sabine 式 T₆₀≈0.161V/A，餘響時間縮短。",
+    "solution": "在同一頻帶，先以 A = Σ(Sᵢαᵢ) 算等效吸音面積（m² sabin），再算 ᾱ = A/ΣSᵢ。例：80 m² 的表面 α = 0.10，加 20 m² 的表面 α = 0.80，總等效吸音面積是 8 + 16 = 24 m² sabin，平均係數是 0.24 而非兩數算術平均 0.45。固定室容積與總表面積時，Sabine 近似 T₆₀ ≈ 0.161V/A，吸音提高則殘響縮短；dB 可用於描述衰減幅度，不是吸音係數單位。",
     "optionExplanations": [
-      "同一空間的平均吸音率提高，總吸音量變大，餘響通常縮短。",
-      "分貝用於聲級或聲級差；吸音率是吸收能量比例，沒有單位。",
-      "總等效吸音面積除以總表面積，就是面積加權的平均吸音率。",
-      "各表面面積先乘各自吸音率，再加總得到等效吸音面積。"
+      "正確；在固定同一室及頻帶、Sabine 近似適用時，A 增大會使 T₆₀ 下降。",
+      "錯誤，本題應選；吸音率是比例，不是對數表示的 dB。",
+      "正確；這正是表面積加權的定義，分母不是房間容積。",
+      "正確；先各自乘面積再加總，得到等效吸音面積。"
     ],
     "explanationSources": [
       {
@@ -979,6 +985,10 @@
       {
         "title": "蒙大拿州立大學聲學課程：總吸音量及 Sabine 式",
         "url": "https://wwwazure.montana.edu/rmaher/eele217_fl19/lectures/lecture_12a.html"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Room Acoustics & Reverberation（Sabine 模型）",
+        "url": "https://live.ocw.mit.edu/courses/21m-380-music-and-technology-recording-techniques-and-audio-production-fall-2016/d315c75efb01cb76ca897958570bab87_MIT21M_380F16_ses18_note.pdf#page=4"
       }
     ]
   },
@@ -2234,15 +2244,15 @@
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "光通量法計算燈具數",
-    "explanationSummary": "每盞有兩支燈管，扣除照明率與維護率後，每盞有效光通量為 1,400 lm，因此至少要 10 盞。",
+    "chapterDetail": "平均照度法反推燈具數",
+    "explanationSummary": "70 m² 要維持 200 lx，需工作面光通量 14,000 lm；每盞有效 1,400 lm，所以至少 10 盞。",
     "explanationBatch": "2026-12-07-33",
-    "solution": "以光通量法 N＝EA/(F×U×M)。工作面面積 A＝7×10＝70 m²，平均照度 E＝200 lx，因此須 14,000 lm 有效光通量。每盞毛光通量 F＝2×2,000＝4,000 lm，乘照明率 U＝0.50、維護率 M＝0.70，剩 1,400 lm；14,000÷1,400＝10 盞。題目已給照明率，無須再用高度另做扣減。",
+    "solution": "每盞兩支，各 2,000 lm，燈具額定總光通量 4,000 lm；乘維護率 0.70 及照明率 0.50，對工作面有效為 1,400 lm/盞。需求為 200 lx × 70 m² = 14,000 lm，故 N ≥ 10，恰好整除；若反推出 10.01，才應向上取 11。已知照明率就不另用 3 m 套點光源定律。此題是平均照度法，若設計要求逐點最低照度或均勻度，仍要另驗。",
     "optionExplanations": [
-      "10 盞剛好達到 200 lx，是最少盞數。",
-      "12 盞約為 240 lx，並非最少。",
-      "20 是最低需要的燈管數，每盞含兩支，不能答成 20 盞。",
-      "22 盞約為 440 lx，超過題目門檻且非最少。"
+      "正確；10 × 1,400 ÷ 70 = 200 lx，剛好達標。",
+      "12 盞約為 240 lx，雖達標但不是題問最少數。",
+      "20 盞約 400 lx；若忽略一盞有兩支、按單管推算，會把盞數誤加倍。",
+      "22 盞約 440 lx，並無題設條件要求另加到這個數量。"
     ],
     "explanationSources": [
       {
@@ -2259,6 +2269,18 @@
       {
         "title": "美國能源部：Advanced Lighting Guidelines・光通量法",
         "url": "https://digital.library.unt.edu/ark:/67531/metadc1275327/m2/1/high_res_d/10114968.pdf#page=28"
+      },
+      {
+        "title": "IES Lighting Library｜Lumen (or Flux) Method",
+        "url": "https://ies.org/definitions/lumen-or-flux-method/"
+      },
+      {
+        "title": "IES Lighting Library｜Coefficient of Utilization",
+        "url": "https://ies.org/definitions/coefficient-of-utilization-cu/"
+      },
+      {
+        "title": "IES Lighting Library｜Light Loss Factor",
+        "url": "https://ies.org/definitions/light-loss-factor-llf/"
       }
     ]
   },

@@ -1111,15 +1111,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "N、mm、MPa 是一套，MPa＝N/mm²。",
-    "chapterDetail": "軸向變形",
-    "explanationSummary": "統一成 N 和 mm：δ＝PL/(EA)＝120,000×3,000/(200,000×300)＝6 mm。",
+    "chapterDetail": "軸向拉伸的力與單位",
+    "explanationSummary": "先用 N、mm、MPa 同組單位，再代入 δ＝PL/(AE)，得 6 mm。",
     "explanationBatch": "2026-12-07",
-    "solution": "在等斷面、線彈性、均勻軸拉力下，ε＝σ/E＝P/(AE)，乘長度得伸長量。E＝200 GPa＝200,000 N/mm²，故數值為 6 mm，方向是伸長。",
+    "solution": "把 120 kN 改寫為 120,000 N、3 m 改寫為 3,000 mm、200 GPa 改寫為 200,000 N/mm²。平均正應力 P/A＝400 N/mm²；在題設的線彈性估算中，應變 400÷200,000＝0.002，乘原長 3,000 mm 得 6 mm。亦可全用 SI 算得 0.006 m。題目沒有給降伏資料，不另推定塑性變形；受拉所以是伸長。",
     "optionExplanations": [
-      "代入一致單位不等於 2 mm。",
-      "代入一致單位不等於 4 mm。",
-      "σ＝400 N/mm²，ε＝0.002，伸長 6 mm。",
-      "代入一致單位不等於 8 mm。"
+      "2 若來自應變 0.002，應變本身無因次，不是 mm。",
+      "4 反算為 0.001333 的應變，與 σ/E 不合。",
+      "正確：0.002×3,000 mm＝6 mm。",
+      "8 反算為 0.002667 的應變，高於題設的 σ/E。"
     ],
     "explanationSources": [
       {
@@ -1132,6 +1132,10 @@
         "title": "官方標準答案／更正表",
         "url": "assets/107-structure/corrected-answers.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
       }
     ]
   },
@@ -1530,15 +1534,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "V/A 是平均剪應力，遇矩形要乘 1.5。",
-    "chapterDetail": "梁剪應力",
-    "explanationSummary": "正方形也是矩形；矩形橫剪應力在中立軸最大，τmax＝1.5 V/A。",
+    "chapterDetail": "矩形截面的橫向剪應力",
+    "explanationSummary": "平均是 V/A，正方形中心中立軸的最大值是 1.5V/A。",
     "explanationBatch": "2026-12-07",
-    "solution": "以 τ＝VQ/(Ib) 計算。中立軸處 Q＝(bh/2)(h/4)＝bh²/8，矩形 I＝bh³/12，故 τmax＝3V/(2bh)＝1.5 V/A。",
+    "solution": "正方形是矩形的特例。取寬 b、深 h，令 y 從中立軸量起。該水平線以上面積為 b(h/2−y)，其形心距中立軸 (h/2+y)/2，因此 Q＝b[(h/2)²−y²]/2。配上 I＝bh³/12，可得 τ(y)＝(3V/2A)[1−4y²/h²]。自由上下面 y＝±h/2 的剪應力為零，中心最大；把這條拋物線沿全截面積分仍回到合力 V。",
     "optionExplanations": [
-      "這是平均值，不是最大值。",
-      "中立軸最大剪應力確為 1.5V/A。",
-      "2.0 不符合上半斷面的靜矩計算。",
-      "2.5 不符合矩形的拋物線剪應力分布。"
+      "這是全截面的平均值，不是中央峰值。",
+      "正確：正方形的分布是矩形拋物線，最大為 3V/(2A)。",
+      "把應力分布當成從中央尖峰直線降到兩側，才會得到這個峰均比。",
+      "VQ/(Ib) 以正方形實際 Q、I 代入並沒有 2.5 的係數。"
     ],
     "explanationSources": [
       {
@@ -1551,6 +1555,10 @@
         "title": "官方標準答案／更正表",
         "url": "assets/107-structure/corrected-answers.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
       }
     ]
   },
