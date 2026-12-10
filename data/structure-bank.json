@@ -12645,15 +12645,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "深度加倍，強軸 I 變成八倍。",
-    "chapterDetail": "斷面性質",
-    "explanationSummary": "矩形強軸慣性矩 I＝bh³/12，寬度 b 固定時與深度 h 的三次方成正比。",
+    "chapterDetail": "矩形斷面的 I、S 與面積尺度不能混用",
+    "explanationSummary": "選 C。以固定寬 b、對平行於 b 的形心強軸而言，I＝bh³/12。",
     "explanationBatch": "2026-12-07",
-    "solution": "從中立軸量 y，I＝∫y²dA＝b∫[-h/2,h/2]y²dy＝bh³/12。重點是相對彎曲軸選哪一個尺寸為垂直距離。",
+    "solution": "沿深度取水平薄片，形心到薄片的垂直距離為 y，面積 dA＝b dy。因此 I＝∫y² dA＝b∫ y²dy（由 −h/2 積分至 h/2）＝bh³/12。深度變兩倍時，固定寬度下 I 變 8 倍；形心到最外纖維的距離 c 同時變兩倍，所以斷面模數 S＝I/c 只變 4 倍。題問的是慣性矩 I；若寬、高同倍率放大，兩種尺寸都變動才會得到四次方。",
     "optionExplanations": [
-      "一次方對應 b 固定時的面積，不是 I。",
-      "二次方是同條件下斷面模數 S 的尺度。",
-      "三次方由 y² 積分得出。",
-      "若 b 與 h 同比放大才是四次方；本題比較 h。"
+      "面積 A＝bh 在固定 b 下隨 h 一次方變化，沒有 y² 權重。",
+      "斷面模數 S＝bh²/6 才是固定 b 下的二次方關係。",
+      "固定 b 時，形心軸的慣性矩等於 bh³/12。",
+      "b 與 h 同比放大才有四次方；只把 h 改變不成立。"
     ],
     "explanationSources": [
       {
@@ -12666,6 +12666,10 @@
         "title": "官方標準答案／更正表",
         "url": "assets/101-structure/answers-upload.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics §10.2：矩形慣性矩積分與軸向",
+        "url": "https://engineeringstatics.org/MOI-common-shapes.html"
       }
     ]
   },
@@ -28985,15 +28989,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "內鉸彎矩等於零，正好多一個平衡條件。",
-    "chapterDetail": "拱的靜定性",
-    "explanationSummary": "三鉸拱由整體三個平衡式再加拱頂鉸的零彎矩條件求反力，屬靜定結構。",
+    "chapterDetail": "三鉸拱：用內鉸零彎矩分離水平推力",
+    "explanationSummary": "選 D。穩定三鉸拱可切分兩半，利用拱頂內鉸彎矩為零解出多一個未知反力。",
     "explanationBatch": "2026-12-07",
-    "solution": "拱的壓力線必須吻合形狀，才可能在指定載重下近於純受壓。以對稱均布載重為例，H＝wL²/(8f)，跨距與拱高影響方向相反。",
+    "solution": "兩個拱腳各可提供水平及鉛直反力，整體有四個未知量；整座拱三個平衡式還差一式。對其中半拱繞內鉸取矩，鉸力通過取矩點且內鉸不傳彎矩，便補出獨立條件，所以三鉸拱為靜定。以對稱例子，跨距 L、拱高 f、按水平投影均布的 w 給 Hf＝wL²/8。拱軸高 y 的截面矩為同載簡支梁的 M₀−Hy，只有當拱形與給定載重的壓力線一致時，才不因壓力線偏離拱軸而有彎矩。",
     "optionExplanations": [
-      "拱形不符該載重的合理形時，仍可有彎矩與剪力。",
-      "固定跨度、載重時，f 增加通常使 H 下降。",
-      "固定拱高、均布強度時，L 增加使 H 上升。",
-      "三鉸拱可由靜力平衡求解。"
+      "若壓力線不通過拱軸就有偏心，彎矩不一定為零；也不能對所有荷載說無剪力。",
+      "固定 L、w 時，H＝wL²/(8f)，拱升高反而減少這個模型的推力。",
+      "固定 f、w，L 拉長使 H 按 L² 增加。",
+      "第三個鉸提供靜力求解條件，不須靠拱身變形相容式求反力。"
     ],
     "explanationSources": [
       {
@@ -29006,6 +29010,10 @@
         "title": "官方標準答案／更正表",
         "url": "assets/107-structure/corrected-answers.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Felix Udoeyo《Structural Analysis》：三鉸拱的靜定性與內力方程",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%3A_Chapters/1.06%3A_Arches_and_Cables"
       }
     ]
   },
@@ -29675,15 +29683,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "延性讓局部先變形，其他部分可以接住力。",
-    "chapterDetail": "延展性",
-    "explanationSummary": "延性材料能先發生局部降伏，限制局部應力繼續抬升，讓力有機會往其他區域分配。",
+    "chapterDetail": "延性與塑性重分配：先辨嚴重應力梯度與幾何拘束",
+    "explanationSummary": "選 A。局部能先降伏而不是立即脆斷，鄰近區域可接手部分應力。",
     "explanationBatch": "2026-12-07",
-    "solution": "塑性變形能力讓局部不必在應力集中處立即脆斷；靜不定結構可因此發生內力重分配。延性不會改變支承數目，也不等於阻止塑性鉸。",
+    "solution": "例如拉板孔邊會有局部應力峰值，延性材料達降伏後還能承受塑性應變，後續載重便可讓鄰近尚未降伏的部分多分擔，應力峰不再按原有彈性比例升高。應區分局部應力重分配與結構整體的內力重分配：連續梁等靜不定結構有其他受力路徑，局部塑化可讓彎矩逐步轉移；支承配置及桿件幾何卻不會因換材料而增加靜不定度。允許設計區形成塑性鉸，也是利用延性的方式之一。",
     "optionExplanations": [
-      "局部可降伏並變形，能緩和應力集中。",
-      "延性往往使重分配成為可能，不是阻止。",
-      "靜不定度由支承與連接條件決定。",
-      "塑性鉸可能在延性設計中被有意允許。"
+      "材料降伏後仍可變形；孔邊等局部先降伏時，有條件讓附近材料接手新增應力。",
+      "靜不定結構有較多平衡的可能組合，局部剛度改變反而能促使內力調整。",
+      "靜定度是平衡方程與獨立拘束的關係，並不隨材料延展性增加。",
+      "塑性鉸可以在選定部位有意形成並耗能；不能用能否成鉸直接判定整體穩定。"
     ],
     "explanationSources": [
       {
@@ -29696,6 +29704,14 @@
         "title": "官方標準答案／更正表",
         "url": "assets/107-structure/corrected-answers.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FEMA／NEHRP：降伏後變形與靜不定結構內力重分配",
+        "url": "https://nehrpsearch.nist.gov/static/files/FEMA/PB2008108226.pdf#page=36"
+      },
+      {
+        "title": "NIST：鋼構抗彎構架的塑性鉸機制",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2016/NIST.GCR.16-917-41.pdf#page=10"
       }
     ]
   },
@@ -30237,15 +30253,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "長週期地動要注意長週期建築。",
-    "chapterDetail": "高層與週期",
-    "explanationSummary": "超高層通常有較長的基本週期，長週期地動反而可能放大其反應，不能說一定比低樓層小。",
+    "chapterDetail": "高層建築：區分週期、翻覆軸力與地下轉接的傳力路徑",
+    "explanationSummary": "選 D（錯誤項）。高樓的基本週期常較長，長週期地動可使它明顯反應。",
     "explanationBatch": "2026-12-07",
-    "solution": "若地動能量有較多與建物自振週期相近的成分，動力反應便可能增大。高層還須看高階模態、外柱軸力與在地下層轉接區的樓板傳力。",
+    "solution": "用單自由度直覺理解 T＝2π√(m/k)：同類結構通常越高越容易側移，基本週期常拉長；若地動在接近該自振週期的頻帶有較大能量，高樓就可能出現顯著振動，不能用樓層多少直接下定論。翻覆作用會使構架兩側柱產生拉壓軸力變化，外側角隅柱在常見配置下較明顯。遇地下室平面突然變寬，還要檢核交界樓板把上部系統的水平剪力傳往外側地下室構體的路徑及連接。",
     "optionExplanations": [
-      "角柱離傾倒中性位置較遠，軸力變化通常較大。",
-      "形式材料相同的情況下，較高建物基本週期通常較長。",
-      "平面尺度轉換會使樓板剪力轉接重要。",
-      "長週期地動不應概括為對超高層影響更小。"
+      "常見純剛構架靠外側柱拉壓偶力協助抵抗翻覆，外側柱的軸力變化常較大，實際仍看配置。",
+      "同類系統隨高度增加，等效側向柔度通常變大，基本週期常較長。",
+      "地上與地下的抗側力元件位置不一致，交界處樓板要完成面內剪力轉接。",
+      "長週期地動並非對高樓較無影響；USGS 記錄到遠震長週期成分引起高樓顯著反應。"
     ],
     "explanationSources": [
       {
@@ -30258,6 +30274,14 @@
         "title": "官方標準答案／更正表",
         "url": "assets/107-structure/corrected-answers.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USGS：遠震長週期波與兩棟實測高樓的反應",
+        "url": "https://www.usgs.gov/publications/significant-seismic-behavior-features-two-tall-buildings-inferred-response-records"
+      },
+      {
+        "title": "NIST：裙樓／地下室樓板回撐效應及剪力轉接",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2010/NIST.GCR.10-917-4.pdf#page=17"
       }
     ]
   },
@@ -36744,15 +36768,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "有熱應變不一定有力，關鍵在拘束。",
-    "chapterDetail": "理想桁架",
-    "explanationSummary": "若可自由伸縮，均勻溫變未必產生內力；若受支承或多餘桿件拘束，熱變形可能引發內力。",
+    "chapterDetail": "桁架溫度效應：有熱變形，不代表一定有熱應力",
+    "explanationSummary": "選 B（錯誤項）。靜不定桁架的拘束可阻止自由熱變形，因而產生桿力。",
     "explanationBatch": "2026-12-07",
-    "solution": "靜定性讓一般力荷載可由平衡求桿力，不代表任何支承條件的溫度效應都相同。靜不定桁架須同時滿足位移相容，對溫度拘束不能忽略。",
+    "solution": "均勻升溫 ΔT 的單桿自由伸長為 αΔTL，能自由伸長時不需有軸力。反過來，若兩端沿軸完全固定且仍在線彈性範圍，變形相容要求 NL/(EA)＋αΔTL＝0，故 N＝−EAαΔT，升溫為壓力。桁架是否出現熱內力要看支承及桿件的相互拘束，不能說靜定和靜不定全部不受影響。其餘選項描述的三角形增接、合成與平衡解法，都以穩定且桿件配置恰當為前提。",
     "optionExplanations": [
-      "簡單平面桁架由三角形起始，每增節點加兩根適當配置的桿。",
-      "「全部不受溫度影響」不成立，拘束可使內力生成。",
-      "兩穩定簡單桁架可由適當配置的一鉸一桿聯結。",
-      "節點法與截面法適合求解靜定桁架桿力。"
+      "在平面用兩根不共線桿把新節點接入三角化組構，能逐步構成簡單桁架。",
+      "熱伸長若被支承或多餘桿限制，須補足相容條件，不能預設桿力不變。",
+      "連接兩個原本穩定的簡單桁架，鉸與連桿的配置還要能阻止相對轉動。",
+      "節點法以節點力平衡解桿力；截面法可對取下的一部分作整體力矩與力平衡。"
     ],
     "explanationSources": [
       {
@@ -36765,6 +36789,14 @@
         "title": "官方標準答案／更正表",
         "url": "assets/110-structure/answers-upload.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT 16.001：靜不定系統與熱變形相容",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec08.pdf#page=4"
+      },
+      {
+        "title": "Engineering Statics：桁架節點法與截面法",
+        "url": "https://engineeringstatics.org/Chapter_06-trusses.html"
       }
     ]
   },
@@ -37462,15 +37494,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "低降伏比是降伏後有較多強度空間，不是低韌性。",
-    "chapterDetail": "降伏比與塑性區",
-    "explanationSummary": "同一題設條件下，較低的 Fy/Fu 表示降伏後至抗拉強度間的強度餘裕較大，有利形成塑性區與重分配。",
+    "chapterDetail": "降伏比 Fy/Fu 與塑性發展：先區分比值、強度與韌性",
+    "explanationSummary": "選 B。低 Fy/Fu 表示降伏後到峰值抗拉強度的相對空間較大，通常有利塑性區發展。",
     "explanationBatch": "2026-12-07",
-    "solution": "降伏比是相對比值，不是絕對強度。良好細部、足夠變形能力及穩定性仍是耗能前提，不能只靠一個材料比值推論整棟耐震性能。",
+    "solution": "降伏比 r＝Fy/Fu；以相同 Fu 比較，降伏後到抗拉峰值的強度差占 Fu 的比例為 1−r。例如 r＝0.75 和 0.90，這個相對差分別是 25% 與 10%，不是兩材料的斷裂伸長率。鋼材有適當塑性變形能力且細部穩定時，局部先降伏後還能發展塑性區、重分配應力，對循環耗能有利。這是本題選 B 的理由，不代表單看比值就知道抗震能力；斷面局部挫屈、接合脆斷、材料伸長與韌性仍須各自檢核。",
     "optionExplanations": [
-      "比值偏高不保證較高強度或較佳韌性。",
-      "較多降伏後餘裕，有利塑性發展與內力重分配。",
-      "較高 Fy/Fu 反而縮小降伏至抗拉強度間的相對餘裕。",
-      "低比值通常有利塑性分布，不是必然導致斷裂。"
+      "Fy/Fu 大可以來自 Fu 較低或 Fy 相對較高，不能只靠比值判斷絕對強度及耐震性。",
+      "相對強度餘裕較大有利於塑性區擴展及應力重分配；前提仍是構件與接合可維持穩定。",
+      "高比值接近 1 時，降伏與抗拉峰值的相對間距較小；不等於斷裂伸長或韌性較大。",
+      "把方向說反了。塑性區是否受限還與接頭細部、幾何及局部破壞機制有關。"
     ],
     "explanationSources": [
       {
@@ -37483,6 +37515,14 @@
         "title": "官方標準答案／更正表",
         "url": "assets/110-structure/answers-upload.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA《Steel Bridge Design Handbook》：降伏／抗拉比與結構延性",
+        "url": "https://rosap.ntl.bts.gov/view/dot/42712/dot_42712_DS1.pdf#page=34"
+      },
+      {
+        "title": "NIST：鋼構抗彎構架的塑性區、接合及循環挫屈",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2016/NIST.GCR.16-917-41.pdf#page=10"
       }
     ]
   },
@@ -43266,15 +43306,15 @@
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "截面法求上弦桿軸力",
-    "explanationSummary": "對 E 取矩消掉兩根切桿，DF 為 P/√3 壓力。",
+    "chapterDetail": "桁架截面法：在兩根未知桿的交點取矩",
+    "explanationSummary": "選 D。DF 軸力 −P/√3；以拉力為正，因此 DF 是受壓的上弦。",
     "explanationBatch": "2026-12-07-39",
-    "solution": "荷載在 C、G 支承中點，兩側鉛直反力均為 P/2。切過 DF、EF、EG，取左半自由體，以 E 點取矩；EF、EG 作用線都通過 E，E 點外力亦不生矩。C 點反力力臂為 ℓ，DF 水平作用線距 E 為正三角形高度 √3ℓ/2。令 DF 拉力為正得 −(P/2)ℓ − N_DF(√3ℓ/2)＝0，因此 N_DF＝−P/√3，負號代表受壓。",
+    "solution": "以圖中一格為 ℓ。E 在 C、G 支點正中，整體力矩與鉛直平衡先得 Cᵧ＝Gᵧ＝P/2。從 E 的右側切過 DF、EF、EG，留下含 C、E 的左半；EF、EG 的作用線以及 E 點的集中力 P 都通過 E，對 E 的力矩皆為零。DF 是水平上弦，對 E 的垂直力臂是圖中等邊三角形的高度 h＝√3ℓ/2，而不是斜桿長 ℓ。假設截口拉力在左半桿端向右，取逆時針為正：−(P/2)ℓ−N_DFh＝0，得 N_DF＝−P/√3。負號表示箭頭反向，桿端推左半構架。",
     "optionExplanations": [
-      "對 E 取矩可見 C 的非零反力矩，必須由 DF 平衡。",
-      "此項把上弦列為受拉，方向錯誤。",
-      "P/2 是支承鉛直反力，不是 DF 的軸力。",
-      "按圖中高度取矩，DF 軸力 −P/√3。"
+      "若 DF＝0，就沒有其他截口力能平衡 C 反力對 E 的順時針力矩。",
+      "把 DF 當拉力時，它在左半截口也產生順時針力矩，反而與 C 反力同向。",
+      "P/2 是 C、G 各自的鉛直支承反力；上弦是水平力，與反力靠不同力臂平衡。",
+      "力矩平衡得到軸力 −P/√3，負號對應受壓。"
     ],
     "explanationSources": [
       {
@@ -43290,6 +43330,10 @@
       },
       {
         "title": "Engineering Statics：截面法",
+        "url": "https://engineeringstatics.org/method-of-sections.html"
+      },
+      {
+        "title": "Engineering Statics §6.5：以截口力作用線的交點取矩",
         "url": "https://engineeringstatics.org/method-of-sections.html"
       }
     ]
@@ -46817,15 +46861,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "均布強度固定時才是 L 的四次方。",
-    "chapterDetail": "簡支梁撓度",
-    "explanationSummary": "等斷面簡支梁承受強度固定的全長均布載重時，δmax＝5wL⁴/(384EI)，與跨度四次方成正比。",
+    "chapterDetail": "簡支梁全跨均布荷載：先確認固定 w 或固定總載重",
+    "explanationSummary": "選 B。均布強度 w 與 EI 固定時，跨中撓度 5wL⁴/(384EI)。",
     "explanationBatch": "2026-12-07",
-    "solution": "線彈性模型中固定 E、I、每長度載重 w，跨度加倍則撓度變 16 倍。若題意改成總載重固定，因 w＝W/L，比例便不同。",
+    "solution": "線彈性、等斷面簡支梁在全跨均布 w 下，跨中撓度量值是 δ＝5wL⁴/(384EI)。w 的單位是力／長度，同一均布強度下跨度變兩倍，撓度變 16 倍；若改為固定全跨總載重 W，w＝W/L，撓度便改為與 L³ 成正比。選項中的隔震、消能，以及調諧質量阻尼器是在控制不同類型的輸入或反應，不能推成「一般系統不耐震」或「臺北 101 裝置只為耐震」。",
     "optionExplanations": [
-      "隔震或消能的使用不代表一般結構系統不能耐震。",
-      "紀錄為均布強度固定時的簡支梁跨中撓度關係。",
-      "一般 H 型鋼梁主要是翼板抵抗彎矩，腹板抵抗剪力。",
-      "調諧質量阻尼器可減振；臺北 101 的主要目標之一是改善風致振動，不是僅為耐震。"
+      "一般抗震系統按設計也能有耐震能力；隔震和消能是改變地震需求與反應的另外手段。",
+      "題意固定均布強度與斷面材料，代入公式即得四次方。",
+      "一般強軸彎曲時，翼板離中性軸較遠，主要承擔彎矩；腹板主要承擔剪力，選項顛倒。",
+      "臺北 101 官方說明裝置主要用來降低強風吹襲時的晃動與不適，不僅為耐震。"
     ],
     "explanationSources": [
       {
@@ -46838,6 +46882,14 @@
         "title": "官方標準答案／更正表",
         "url": "assets/113-structure/corrected-answers.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Cal Poly Humboldt 教材：簡支梁全跨均布荷載的跨中撓度",
+        "url": "https://eng.libretexts.org/Courses/California_State_Polytechnic_University_Humboldt/Mechanical_Behavior_of_Material/Chapter_8%3A_Beam_Bending%2C_Buckling%2C_and_Torsion"
+      },
+      {
+        "title": "臺北 101 官方：風阻尼球的用途",
+        "url": "https://www.taipei-101.com.tw/tw/observatory/feature/damper"
       }
     ]
   },

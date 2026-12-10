@@ -2417,15 +2417,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "均布強度固定時才是 L 的四次方。",
-    "chapterDetail": "簡支梁撓度",
-    "explanationSummary": "等斷面簡支梁承受強度固定的全長均布載重時，δmax＝5wL⁴/(384EI)，與跨度四次方成正比。",
+    "chapterDetail": "簡支梁全跨均布荷載：先確認固定 w 或固定總載重",
+    "explanationSummary": "選 B。均布強度 w 與 EI 固定時，跨中撓度 5wL⁴/(384EI)。",
     "explanationBatch": "2026-12-07",
-    "solution": "線彈性模型中固定 E、I、每長度載重 w，跨度加倍則撓度變 16 倍。若題意改成總載重固定，因 w＝W/L，比例便不同。",
+    "solution": "線彈性、等斷面簡支梁在全跨均布 w 下，跨中撓度量值是 δ＝5wL⁴/(384EI)。w 的單位是力／長度，同一均布強度下跨度變兩倍，撓度變 16 倍；若改為固定全跨總載重 W，w＝W/L，撓度便改為與 L³ 成正比。選項中的隔震、消能，以及調諧質量阻尼器是在控制不同類型的輸入或反應，不能推成「一般系統不耐震」或「臺北 101 裝置只為耐震」。",
     "optionExplanations": [
-      "隔震或消能的使用不代表一般結構系統不能耐震。",
-      "紀錄為均布強度固定時的簡支梁跨中撓度關係。",
-      "一般 H 型鋼梁主要是翼板抵抗彎矩，腹板抵抗剪力。",
-      "調諧質量阻尼器可減振；臺北 101 的主要目標之一是改善風致振動，不是僅為耐震。"
+      "一般抗震系統按設計也能有耐震能力；隔震和消能是改變地震需求與反應的另外手段。",
+      "題意固定均布強度與斷面材料，代入公式即得四次方。",
+      "一般強軸彎曲時，翼板離中性軸較遠，主要承擔彎矩；腹板主要承擔剪力，選項顛倒。",
+      "臺北 101 官方說明裝置主要用來降低強風吹襲時的晃動與不適，不僅為耐震。"
     ],
     "explanationSources": [
       {
@@ -2438,6 +2438,14 @@
         "title": "官方標準答案／更正表",
         "url": "assets/113-structure/corrected-answers.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Cal Poly Humboldt 教材：簡支梁全跨均布荷載的跨中撓度",
+        "url": "https://eng.libretexts.org/Courses/California_State_Polytechnic_University_Humboldt/Mechanical_Behavior_of_Material/Chapter_8%3A_Beam_Bending%2C_Buckling%2C_and_Torsion"
+      },
+      {
+        "title": "臺北 101 官方：風阻尼球的用途",
+        "url": "https://www.taipei-101.com.tw/tw/observatory/feature/damper"
       }
     ]
   },

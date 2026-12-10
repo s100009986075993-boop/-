@@ -9432,17 +9432,23 @@
   "101-structure-25": {
     "answerIndex": 2,
     "chapter": "材料力學",
-    "chapterDetail": "斷面性質",
-    "explanationSummary": "矩形強軸慣性矩 I＝bh³/12，寬度 b 固定時與深度 h 的三次方成正比。",
-    "solution": "從中立軸量 y，I＝∫y²dA＝b∫[-h/2,h/2]y²dy＝bh³/12。重點是相對彎曲軸選哪一個尺寸為垂直距離。",
+    "chapterDetail": "矩形斷面的 I、S 與面積尺度不能混用",
+    "explanationSummary": "選 C。以固定寬 b、對平行於 b 的形心強軸而言，I＝bh³/12。",
+    "solution": "沿深度取水平薄片，形心到薄片的垂直距離為 y，面積 dA＝b dy。因此 I＝∫y² dA＝b∫ y²dy（由 −h/2 積分至 h/2）＝bh³/12。深度變兩倍時，固定寬度下 I 變 8 倍；形心到最外纖維的距離 c 同時變兩倍，所以斷面模數 S＝I/c 只變 4 倍。題問的是慣性矩 I；若寬、高同倍率放大，兩種尺寸都變動才會得到四次方。",
     "optionExplanations": [
-      "一次方對應 b 固定時的面積，不是 I。",
-      "二次方是同條件下斷面模數 S 的尺度。",
-      "三次方由 y² 積分得出。",
-      "若 b 與 h 同比放大才是四次方；本題比較 h。"
+      "面積 A＝bh 在固定 b 下隨 h 一次方變化，沒有 y² 權重。",
+      "斷面模數 S＝bh²/6 才是固定 b 下的二次方關係。",
+      "固定 b 時，形心軸的慣性矩等於 bh³/12。",
+      "b 與 h 同比放大才有四次方；只把 h 改變不成立。"
     ],
     "memoryTip": "深度加倍，強軸 I 變成八倍。",
-    "batch": "2026-12-07"
+    "batch": "2026-12-07",
+    "extraSources": [
+      {
+        "title": "Engineering Statics §10.2：矩形慣性矩積分與軸向",
+        "url": "https://engineeringstatics.org/MOI-common-shapes.html"
+      }
+    ]
   },
   "101-structure-30": {
     "answerIndex": 2,
@@ -9657,17 +9663,23 @@
   "107-structure-18": {
     "answerIndex": 3,
     "chapter": "結構力學",
-    "chapterDetail": "拱的靜定性",
-    "explanationSummary": "三鉸拱由整體三個平衡式再加拱頂鉸的零彎矩條件求反力，屬靜定結構。",
-    "solution": "拱的壓力線必須吻合形狀，才可能在指定載重下近於純受壓。以對稱均布載重為例，H＝wL²/(8f)，跨距與拱高影響方向相反。",
+    "chapterDetail": "三鉸拱：用內鉸零彎矩分離水平推力",
+    "explanationSummary": "選 D。穩定三鉸拱可切分兩半，利用拱頂內鉸彎矩為零解出多一個未知反力。",
+    "solution": "兩個拱腳各可提供水平及鉛直反力，整體有四個未知量；整座拱三個平衡式還差一式。對其中半拱繞內鉸取矩，鉸力通過取矩點且內鉸不傳彎矩，便補出獨立條件，所以三鉸拱為靜定。以對稱例子，跨距 L、拱高 f、按水平投影均布的 w 給 Hf＝wL²/8。拱軸高 y 的截面矩為同載簡支梁的 M₀−Hy，只有當拱形與給定載重的壓力線一致時，才不因壓力線偏離拱軸而有彎矩。",
     "optionExplanations": [
-      "拱形不符該載重的合理形時，仍可有彎矩與剪力。",
-      "固定跨度、載重時，f 增加通常使 H 下降。",
-      "固定拱高、均布強度時，L 增加使 H 上升。",
-      "三鉸拱可由靜力平衡求解。"
+      "若壓力線不通過拱軸就有偏心，彎矩不一定為零；也不能對所有荷載說無剪力。",
+      "固定 L、w 時，H＝wL²/(8f)，拱升高反而減少這個模型的推力。",
+      "固定 f、w，L 拉長使 H 按 L² 增加。",
+      "第三個鉸提供靜力求解條件，不須靠拱身變形相容式求反力。"
     ],
     "memoryTip": "內鉸彎矩等於零，正好多一個平衡條件。",
-    "batch": "2026-12-07"
+    "batch": "2026-12-07",
+    "extraSources": [
+      {
+        "title": "Felix Udoeyo《Structural Analysis》：三鉸拱的靜定性與內力方程",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%3A_Chapters/1.06%3A_Arches_and_Cables"
+      }
+    ]
   },
   "107-structure-19": {
     "answerIndex": 1,
@@ -9717,17 +9729,27 @@
   "107-structure-28": {
     "answerIndex": 0,
     "chapter": "材料力學",
-    "chapterDetail": "延展性",
-    "explanationSummary": "延性材料能先發生局部降伏，限制局部應力繼續抬升，讓力有機會往其他區域分配。",
-    "solution": "塑性變形能力讓局部不必在應力集中處立即脆斷；靜不定結構可因此發生內力重分配。延性不會改變支承數目，也不等於阻止塑性鉸。",
+    "chapterDetail": "延性與塑性重分配：先辨嚴重應力梯度與幾何拘束",
+    "explanationSummary": "選 A。局部能先降伏而不是立即脆斷，鄰近區域可接手部分應力。",
+    "solution": "例如拉板孔邊會有局部應力峰值，延性材料達降伏後還能承受塑性應變，後續載重便可讓鄰近尚未降伏的部分多分擔，應力峰不再按原有彈性比例升高。應區分局部應力重分配與結構整體的內力重分配：連續梁等靜不定結構有其他受力路徑，局部塑化可讓彎矩逐步轉移；支承配置及桿件幾何卻不會因換材料而增加靜不定度。允許設計區形成塑性鉸，也是利用延性的方式之一。",
     "optionExplanations": [
-      "局部可降伏並變形，能緩和應力集中。",
-      "延性往往使重分配成為可能，不是阻止。",
-      "靜不定度由支承與連接條件決定。",
-      "塑性鉸可能在延性設計中被有意允許。"
+      "材料降伏後仍可變形；孔邊等局部先降伏時，有條件讓附近材料接手新增應力。",
+      "靜不定結構有較多平衡的可能組合，局部剛度改變反而能促使內力調整。",
+      "靜定度是平衡方程與獨立拘束的關係，並不隨材料延展性增加。",
+      "塑性鉸可以在選定部位有意形成並耗能；不能用能否成鉸直接判定整體穩定。"
     ],
     "memoryTip": "延性讓局部先變形，其他部分可以接住力。",
-    "batch": "2026-12-07"
+    "batch": "2026-12-07",
+    "extraSources": [
+      {
+        "title": "FEMA／NEHRP：降伏後變形與靜不定結構內力重分配",
+        "url": "https://nehrpsearch.nist.gov/static/files/FEMA/PB2008108226.pdf#page=36"
+      },
+      {
+        "title": "NIST：鋼構抗彎構架的塑性鉸機制",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2016/NIST.GCR.16-917-41.pdf#page=10"
+      }
+    ]
   },
   "107-structure-31": {
     "answerIndex": 1,
@@ -9747,17 +9769,27 @@
   "107-structure-36": {
     "answerIndex": 3,
     "chapter": "結構系統",
-    "chapterDetail": "高層與週期",
-    "explanationSummary": "超高層通常有較長的基本週期，長週期地動反而可能放大其反應，不能說一定比低樓層小。",
-    "solution": "若地動能量有較多與建物自振週期相近的成分，動力反應便可能增大。高層還須看高階模態、外柱軸力與在地下層轉接區的樓板傳力。",
+    "chapterDetail": "高層建築：區分週期、翻覆軸力與地下轉接的傳力路徑",
+    "explanationSummary": "選 D（錯誤項）。高樓的基本週期常較長，長週期地動可使它明顯反應。",
+    "solution": "用單自由度直覺理解 T＝2π√(m/k)：同類結構通常越高越容易側移，基本週期常拉長；若地動在接近該自振週期的頻帶有較大能量，高樓就可能出現顯著振動，不能用樓層多少直接下定論。翻覆作用會使構架兩側柱產生拉壓軸力變化，外側角隅柱在常見配置下較明顯。遇地下室平面突然變寬，還要檢核交界樓板把上部系統的水平剪力傳往外側地下室構體的路徑及連接。",
     "optionExplanations": [
-      "角柱離傾倒中性位置較遠，軸力變化通常較大。",
-      "形式材料相同的情況下，較高建物基本週期通常較長。",
-      "平面尺度轉換會使樓板剪力轉接重要。",
-      "長週期地動不應概括為對超高層影響更小。"
+      "常見純剛構架靠外側柱拉壓偶力協助抵抗翻覆，外側柱的軸力變化常較大，實際仍看配置。",
+      "同類系統隨高度增加，等效側向柔度通常變大，基本週期常較長。",
+      "地上與地下的抗側力元件位置不一致，交界處樓板要完成面內剪力轉接。",
+      "長週期地動並非對高樓較無影響；USGS 記錄到遠震長週期成分引起高樓顯著反應。"
     ],
     "memoryTip": "長週期地動要注意長週期建築。",
-    "batch": "2026-12-07"
+    "batch": "2026-12-07",
+    "extraSources": [
+      {
+        "title": "USGS：遠震長週期波與兩棟實測高樓的反應",
+        "url": "https://www.usgs.gov/publications/significant-seismic-behavior-features-two-tall-buildings-inferred-response-records"
+      },
+      {
+        "title": "NIST：裙樓／地下室樓板回撐效應及剪力轉接",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2010/NIST.GCR.10-917-4.pdf#page=17"
+      }
+    ]
   },
   "110-structure-07": {
     "answerIndex": 2,
@@ -9777,17 +9809,27 @@
   "110-structure-10": {
     "answerIndex": 1,
     "chapter": "結構力學",
-    "chapterDetail": "理想桁架",
-    "explanationSummary": "若可自由伸縮，均勻溫變未必產生內力；若受支承或多餘桿件拘束，熱變形可能引發內力。",
-    "solution": "靜定性讓一般力荷載可由平衡求桿力，不代表任何支承條件的溫度效應都相同。靜不定桁架須同時滿足位移相容，對溫度拘束不能忽略。",
+    "chapterDetail": "桁架溫度效應：有熱變形，不代表一定有熱應力",
+    "explanationSummary": "選 B（錯誤項）。靜不定桁架的拘束可阻止自由熱變形，因而產生桿力。",
+    "solution": "均勻升溫 ΔT 的單桿自由伸長為 αΔTL，能自由伸長時不需有軸力。反過來，若兩端沿軸完全固定且仍在線彈性範圍，變形相容要求 NL/(EA)＋αΔTL＝0，故 N＝−EAαΔT，升溫為壓力。桁架是否出現熱內力要看支承及桿件的相互拘束，不能說靜定和靜不定全部不受影響。其餘選項描述的三角形增接、合成與平衡解法，都以穩定且桿件配置恰當為前提。",
     "optionExplanations": [
-      "簡單平面桁架由三角形起始，每增節點加兩根適當配置的桿。",
-      "「全部不受溫度影響」不成立，拘束可使內力生成。",
-      "兩穩定簡單桁架可由適當配置的一鉸一桿聯結。",
-      "節點法與截面法適合求解靜定桁架桿力。"
+      "在平面用兩根不共線桿把新節點接入三角化組構，能逐步構成簡單桁架。",
+      "熱伸長若被支承或多餘桿限制，須補足相容條件，不能預設桿力不變。",
+      "連接兩個原本穩定的簡單桁架，鉸與連桿的配置還要能阻止相對轉動。",
+      "節點法以節點力平衡解桿力；截面法可對取下的一部分作整體力矩與力平衡。"
     ],
     "memoryTip": "有熱應變不一定有力，關鍵在拘束。",
-    "batch": "2026-12-07"
+    "batch": "2026-12-07",
+    "extraSources": [
+      {
+        "title": "MIT 16.001：靜不定系統與熱變形相容",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec08.pdf#page=4"
+      },
+      {
+        "title": "Engineering Statics：桁架節點法與截面法",
+        "url": "https://engineeringstatics.org/Chapter_06-trusses.html"
+      }
+    ]
   },
   "110-structure-14": {
     "answerIndex": 3,
@@ -9807,17 +9849,27 @@
   "110-structure-20": {
     "answerIndex": 1,
     "chapter": "鋼材",
-    "chapterDetail": "降伏比與塑性區",
-    "explanationSummary": "同一題設條件下，較低的 Fy/Fu 表示降伏後至抗拉強度間的強度餘裕較大，有利形成塑性區與重分配。",
-    "solution": "降伏比是相對比值，不是絕對強度。良好細部、足夠變形能力及穩定性仍是耗能前提，不能只靠一個材料比值推論整棟耐震性能。",
+    "chapterDetail": "降伏比 Fy/Fu 與塑性發展：先區分比值、強度與韌性",
+    "explanationSummary": "選 B。低 Fy/Fu 表示降伏後到峰值抗拉強度的相對空間較大，通常有利塑性區發展。",
+    "solution": "降伏比 r＝Fy/Fu；以相同 Fu 比較，降伏後到抗拉峰值的強度差占 Fu 的比例為 1−r。例如 r＝0.75 和 0.90，這個相對差分別是 25% 與 10%，不是兩材料的斷裂伸長率。鋼材有適當塑性變形能力且細部穩定時，局部先降伏後還能發展塑性區、重分配應力，對循環耗能有利。這是本題選 B 的理由，不代表單看比值就知道抗震能力；斷面局部挫屈、接合脆斷、材料伸長與韌性仍須各自檢核。",
     "optionExplanations": [
-      "比值偏高不保證較高強度或較佳韌性。",
-      "較多降伏後餘裕，有利塑性發展與內力重分配。",
-      "較高 Fy/Fu 反而縮小降伏至抗拉強度間的相對餘裕。",
-      "低比值通常有利塑性分布，不是必然導致斷裂。"
+      "Fy/Fu 大可以來自 Fu 較低或 Fy 相對較高，不能只靠比值判斷絕對強度及耐震性。",
+      "相對強度餘裕較大有利於塑性區擴展及應力重分配；前提仍是構件與接合可維持穩定。",
+      "高比值接近 1 時，降伏與抗拉峰值的相對間距較小；不等於斷裂伸長或韌性較大。",
+      "把方向說反了。塑性區是否受限還與接頭細部、幾何及局部破壞機制有關。"
     ],
     "memoryTip": "低降伏比是降伏後有較多強度空間，不是低韌性。",
-    "batch": "2026-12-07"
+    "batch": "2026-12-07",
+    "extraSources": [
+      {
+        "title": "FHWA《Steel Bridge Design Handbook》：降伏／抗拉比與結構延性",
+        "url": "https://rosap.ntl.bts.gov/view/dot/42712/dot_42712_DS1.pdf#page=34"
+      },
+      {
+        "title": "NIST：鋼構抗彎構架的塑性區、接合及循環挫屈",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2016/NIST.GCR.16-917-41.pdf#page=10"
+      }
+    ]
   },
   "110-structure-21": {
     "answerIndex": 2,
@@ -9957,17 +10009,27 @@
   "113-structure-36": {
     "answerIndex": 1,
     "chapter": "結構力學",
-    "chapterDetail": "簡支梁撓度",
-    "explanationSummary": "等斷面簡支梁承受強度固定的全長均布載重時，δmax＝5wL⁴/(384EI)，與跨度四次方成正比。",
-    "solution": "線彈性模型中固定 E、I、每長度載重 w，跨度加倍則撓度變 16 倍。若題意改成總載重固定，因 w＝W/L，比例便不同。",
+    "chapterDetail": "簡支梁全跨均布荷載：先確認固定 w 或固定總載重",
+    "explanationSummary": "選 B。均布強度 w 與 EI 固定時，跨中撓度 5wL⁴/(384EI)。",
+    "solution": "線彈性、等斷面簡支梁在全跨均布 w 下，跨中撓度量值是 δ＝5wL⁴/(384EI)。w 的單位是力／長度，同一均布強度下跨度變兩倍，撓度變 16 倍；若改為固定全跨總載重 W，w＝W/L，撓度便改為與 L³ 成正比。選項中的隔震、消能，以及調諧質量阻尼器是在控制不同類型的輸入或反應，不能推成「一般系統不耐震」或「臺北 101 裝置只為耐震」。",
     "optionExplanations": [
-      "隔震或消能的使用不代表一般結構系統不能耐震。",
-      "紀錄為均布強度固定時的簡支梁跨中撓度關係。",
-      "一般 H 型鋼梁主要是翼板抵抗彎矩，腹板抵抗剪力。",
-      "調諧質量阻尼器可減振；臺北 101 的主要目標之一是改善風致振動，不是僅為耐震。"
+      "一般抗震系統按設計也能有耐震能力；隔震和消能是改變地震需求與反應的另外手段。",
+      "題意固定均布強度與斷面材料，代入公式即得四次方。",
+      "一般強軸彎曲時，翼板離中性軸較遠，主要承擔彎矩；腹板主要承擔剪力，選項顛倒。",
+      "臺北 101 官方說明裝置主要用來降低強風吹襲時的晃動與不適，不僅為耐震。"
     ],
     "memoryTip": "均布強度固定時才是 L 的四次方。",
-    "batch": "2026-12-07"
+    "batch": "2026-12-07",
+    "extraSources": [
+      {
+        "title": "Cal Poly Humboldt 教材：簡支梁全跨均布荷載的跨中撓度",
+        "url": "https://eng.libretexts.org/Courses/California_State_Polytechnic_University_Humboldt/Mechanical_Behavior_of_Material/Chapter_8%3A_Beam_Bending%2C_Buckling%2C_and_Torsion"
+      },
+      {
+        "title": "臺北 101 官方：風阻尼球的用途",
+        "url": "https://www.taipei-101.com.tw/tw/observatory/feature/damper"
+      }
+    ]
   },
   "113-structure-37": {
     "answerIndex": 3,
@@ -10002,20 +10064,24 @@
   "112-environment-06": {
     "answerIndex": 1,
     "chapter": "建築聲學",
-    "chapterDetail": "聲級疊加",
-    "explanationSummary": "三組等聲級且按聲能疊加，總聲級為 80＋10 log₁₀3 ≈ 84.77 dB。",
-    "solution": "先把分貝轉成相對能量，再相加取對數。在考題的分散聲源假設下，三組互不相干；若是完全同相的相干聲源，不能直接套這個能量加總式。",
+    "chapterDetail": "同量級互不相干聲源：先加均方聲壓，再換 dB",
+    "explanationSummary": "選 B。三組各 80 dB 的不相干聲源，在同一測點合成約 84.77 dB。",
+    "solution": "用 L總＝10 log₁₀(Σ10^(Lᵢ/10))。每組的相對均方聲壓為 10⁸，合計 3×10⁸；L總＝80＋10 log₁₀3≈84.77 dB，單選取 85。原題把所求寫成「總聲能」，但已知的是 dB 聲壓級，實際要算的是同一測點的合成聲壓級，而不是聲源聲功率或焦耳值。分散擺放本身不保證不相干；若同訊號形成明顯相干干涉，實測值還取決於該點相位，此為依官方鍵採用的常見近似。",
     "optionExplanations": [
-      "80 dB 只算單組。",
-      "三組的能量比為 3，增加約 4.77 dB。",
-      "增加 10 dB 需要 10 倍能量。",
-      "增加 15 dB 需要約 31.6 倍能量。"
+      "80 dB 是單一聲源在測點的等級，漏加另外兩組。",
+      "三組均方聲壓比為 3:1，增加 10 log₁₀3≈4.77 dB。",
+      "90 dB 比 80 dB 多 10 dB，要有 10 倍的均方聲壓；三組不相干聲源僅 3 倍。",
+      "95 dB 要約 31.6 倍，與本題三組相加不符。"
     ],
     "batch": "2026-12-07-02",
     "extraSources": [
       {
         "title": "NBS：聲壓級與聲能疊加",
         "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/RPT/nbsreport10316.pdf#page=39"
+      },
+      {
+        "title": "OSHA Technical Manual：聲壓級相加與相對能量",
+        "url": "https://www.osha.gov/otm/section-3-health-hazards/chapter-5"
       }
     ]
   },
@@ -10042,20 +10108,28 @@
   "112-environment-14": {
     "answerIndex": 1,
     "chapter": "熱環境",
-    "chapterDetail": "露點與結露",
-    "explanationSummary": "在相同大氣壓下，空氣水蒸氣含量愈高，露點通常愈高，而非愈低。",
-    "solution": "露點是空氣在不改變水蒸氣含量下，冷卻至飽和的溫度。水蒸氣分壓愈大，需要在較高溫度才與飽和蒸氣壓相等。因此潮濕空氣接觸冷牆時更容易凝水。",
+    "chapterDetail": "露點由水蒸氣分壓決定，近壁飽和才結露",
+    "explanationSummary": "選 B。題意以較高含濕量代表較高水蒸氣分壓，露點應上升，不是下降。",
+    "solution": "固定總壓時，水蒸氣質量比 W＝0.622 pᵥ/(P−pᵥ)，所以 W 上升會使水蒸氣分壓 pᵥ 上升。露點 Tᵈ 滿足 pₛₐₜ(Tᵈ)＝pᵥ；飽和水蒸氣壓隨溫度上升，因此分壓愈高，露點愈高。例如同為 24°C，從 50% RH 升至 70% RH，露點約由 13°C 升至 18°C，同一面 16°C 的牆就可能從乾燥轉為結露。反潮一詞在題內指暖濕氣遇冷表面，不代表所有牆面潮濕都由凝結造成。",
     "optionExplanations": [
-      "表面降到露點以下，近壁空氣便可能凝水。",
-      "本項把含濕量與露點的方向顛倒。",
-      "題目指暖濕空氣遇冷表面形成水珠的反潮，並非地下水滲漏。",
-      "持續潮濕利於黴菌生長。"
+      "以牆面的溫度和鄰近空氣露點比較，不是拿牆溫和室內乾球溫直接比較。",
+      "錯。水蒸氣分壓增加，必須在更高溫才具備同樣的飽和蒸氣壓。",
+      "暖濕空氣遇仍冷的地坪或牆面會凝結；若有地下水、雨水或管線漏水，則另需診斷。",
+      "反覆結露可持續提供水分，增加黴菌等生長機會；並非單次結露必定污染。"
     ],
     "batch": "2026-12-07-02",
     "extraSources": [
       {
         "title": "ASHRAE Handbook：Psychrometrics",
         "url": "https://handbook.ashrae.org/Handbooks/F17/IP/F17_Ch01/f17_ch01_ip.aspx"
+      },
+      {
+        "title": "ASHRAE Handbook：濕空氣、露點、含濕比與焓",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/f25_ch01/f25_ch01_si.aspx"
+      },
+      {
+        "title": "國土署住宅修繕手冊：除濕防潮與冷表面結露",
+        "url": "https://www.nlma.gov.tw/uploads/files/30dd218ada7d1c50f335f05e3e47853a.pdf#page=26"
       }
     ]
   },
@@ -10186,34 +10260,44 @@
   "113-environment-15": {
     "answerIndex": 2,
     "chapter": "建築聲學",
-    "chapterDetail": "面積加權吸音率",
-    "explanationSummary": "平均吸音率為（2.4×0.1＋12.6×0.2）÷15＝0.184，最接近 0.18。",
-    "solution": "先扣窗面積求其餘牆面 12.6 m²。各材的面積乘吸音率，得到 500 Hz 的等效吸音面積，再除以包含窗的整面牆面積。",
+    "chapterDetail": "同頻率的平均吸音率要按面積加權",
+    "explanationSummary": "選 C。玻璃窗與其餘牆面的等效吸音面積合計 2.76 m²，除以整面 15 m² 得 0.184。",
+    "solution": "將 15 m² 分為 2.4 m² 玻璃與 12.6 m² 不透明牆。在 500 Hz，A＝2.4×0.1＋12.6×0.2＝0.24＋2.52＝2.76 m²；平均吸音率 ᾱ＝A/15＝0.184，四個選項最接近 0.18。也可以用玻璃占 16% 複核：玻璃比其餘牆少吸收 0.10，所以從 0.20 扣除 0.16×0.10＝0.016。不可把不同頻帶的係數混算。",
     "optionExplanations": [
-      "0.12 假設低吸音材占大部分，與面積比例不符。",
-      "0.15 是兩個吸音率直接平均，忽略面積不同。",
-      "0.18 最接近面積加權值 0.184。",
-      "0.20 等同沒有扣除低吸音率的玻璃影響。"
+      "0.12 若其餘條件相同，等於把玻璃比例視為 80%，而實際玻璃僅占 16%。",
+      "0.15 是 0.10 和 0.20 的算術平均，只有兩種材料各占一半才適用。",
+      "等效吸音面積 2.76 m² 除以 15 m²，得 0.184，最接近 0.18。",
+      "0.20 等於把窗也當作與牆相同，漏掉玻璃造成的 0.016 差值。"
     ],
-    "batch": "2026-12-07-02"
+    "batch": "2026-12-07-02",
+    "extraSources": [
+      {
+        "title": "標準檢驗局研究：Sabine 式與面積加權吸音率",
+        "url": "https://www.bsmi.gov.tw/wSite/public/Attachment/f1524207995954.pdf#page=60"
+      }
+    ]
   },
   "114-environment-02": {
     "answerIndex": 2,
     "chapter": "熱環境",
-    "chapterDetail": "空氣線圖",
-    "explanationSummary": "只做顯熱升溫時，空氣線圖上的狀態點沿等含濕量線向右，會落到較低相對濕度。",
-    "solution": "固定壓力下，含濕量不變時水蒸氣分壓不變，乾球升高使飽和蒸氣壓增加，RH 下降。濕空氣熱焓則隨乾球溫度升高或含濕量增加而升高。",
+    "chapterDetail": "濕空氣線圖：水平顯熱、垂直等溫加濕",
+    "explanationSummary": "選 C。固定含濕比只加熱，蒸氣分壓不變、飽和分壓上升，相對濕度必下降。",
+    "solution": "在同總壓的空氣線圖上，本題的「絕對濕度」應依縱軸讀為含濕比 W（每公斤乾空氣的水汽量），不是每立方公尺水汽量。濕空氣比焓約為 h＝1.006T＋W(2501＋1.86T)，T 用 °C、h 為 kJ/kg 乾空氣。固定 W 水平向右加熱，h 會升而 RH＝pᵥ/pₛₐₜ(T) 會下降；固定 T 垂直向上加濕，pᵥ 上升而 pₛₐₜ 不變，所以 h、RH 都上升，直到飽和線。",
     "optionExplanations": [
-      "固定含濕量加熱，熱焓增加。",
-      "固定乾球加濕，新增的水蒸氣帶入焓。",
-      "只升溫沒有加水時，相對濕度減少。",
-      "固定乾球加濕使水蒸氣分壓上升。"
+      "固定 W 且提高 T，空氣及其中水蒸氣的顯熱上升，所以 h 增加。",
+      "固定 T 時，增加 W 使 W(2501＋1.86T) 增加，h 上升。",
+      "錯。固定 W 與總壓 P 時水蒸氣分壓不變；較高乾球溫度提高飽和蒸氣壓，RH 下降。",
+      "固定 T 時飽和蒸氣壓不變，增加 W 會提高水蒸氣分壓與 RH。"
     ],
     "batch": "2026-12-07-02",
     "extraSources": [
       {
         "title": "ASHRAE Handbook：Psychrometrics",
         "url": "https://handbook.ashrae.org/Handbooks/F17/IP/F17_Ch01/f17_ch01_ip.aspx"
+      },
+      {
+        "title": "ASHRAE Handbook：濕空氣、露點、含濕比與焓",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/f25_ch01/f25_ch01_si.aspx"
       }
     ]
   },
@@ -10240,16 +10324,26 @@
   "114-environment-17": {
     "answerIndex": 0,
     "chapter": "建築聲學",
-    "chapterDetail": "沙賓公式",
-    "explanationSummary": "T₆₀＝0.161V/A＝0.161×7000÷1127＝1.0 秒。",
-    "solution": "在公制沙賓式中，V 是空間容積，A 是該頻帶的等效總吸音面積，不是室內總表面積。題目已給 500 Hz 的 A，直接代入即可。",
+    "chapterDetail": "以500 Hz的等效吸音面積代入 Sabine 式",
+    "explanationSummary": "選 A。T₆₀＝0.161×7000÷1127＝1.00 秒。",
+    "solution": "T₆₀ 代表聲源停止後，聲壓級衰減 60 dB 所需的時間。公制 Sabine 近似 T₆₀＝0.161V/A；題目給室容積 V＝7000 m³、500 Hz 的 A＝1127 m²，所以結果約 1.00 秒。A 是這個頻帶下的等效總吸音面積，已納入裝修與題定座椅吸音，不再乘座位數。單一頻帶的殘響時間不能單獨保證語音清晰度，還要看背景噪音、反射與擴聲。",
     "optionExplanations": [
-      "1.0 秒吻合計算。",
-      "1.5 秒比計算值長 50%。",
-      "1.8 秒不符合該頻帶的總吸音量。",
-      "2.0 秒約為正解兩倍，不能再乘座位或頻率係數。"
+      "0.161×7000＝1127，除以題目給的 1127 正得約 1.0 秒。",
+      "在同一容積下，1.5 秒需將有效吸音減至約 751 m²，與題目不合。",
+      "要有 1.8 秒需有效吸音約 626 m²，並不是題定 1127 m²。",
+      "2.0 秒需有效吸音約 564 m²，約題定的一半；不可另將座數或頻率乘進公式。"
     ],
-    "batch": "2026-12-07-02"
+    "batch": "2026-12-07-02",
+    "extraSources": [
+      {
+        "title": "標準檢驗局研究：Sabine 式與面積加權吸音率",
+        "url": "https://www.bsmi.gov.tw/wSite/public/Attachment/f1524207995954.pdf#page=60"
+      },
+      {
+        "title": "建研所《吸音材吸音係數檢測範例之探討》：餘響定義及空氣吸收修正",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMzA3LzE0NDc5MzAxMzMxLnBkZg%3D%3D#page=21"
+      }
+    ]
   },
   "114-environment-28": {
     "answerIndex": 1,
@@ -10402,20 +10496,28 @@
   "114-environment-05": {
     "answerIndex": 0,
     "chapter": "熱環境",
-    "chapterDetail": "結露的兩條改善路徑",
-    "explanationSummary": "增加水蒸氣會抬高露點，不能用來防止冷牆結露。",
-    "solution": "降低結露風險可提高表面溫度或降低室內露點。增加水蒸氣恰好反向；通風換氣是否有幫助，須看引進的外氣含濕量是否比室內低。",
+    "chapterDetail": "防結露的兩條路：提高內表面溫度、降低室內露點",
+    "explanationSummary": "選 A。增加室內水蒸氣會提高露點，讓冷牆更容易結露。",
+    "solution": "比較室內側牆溫 Tₛ 與接觸空氣的露點 Tᵈ。只要 Tₛ 低於 Tᵈ，表面便可能出現凝結。連續保溫可提高冷牆內表面溫度；除濕或引入含濕比較低的外氣可降低露點。冬季外氣是不是較乾要比較含濕比或露點，不能只比相對濕度：冷外氣就算 RH 高，帶進室內加熱後仍可能適合排濕。牆角、窗框等熱橋位置也要單獨檢查。",
     "optionExplanations": [
-      "水蒸氣分壓提高，露點上升，結露反而容易。",
-      "適當連續保溫可維持室內側表面溫度。",
-      "除濕會移除水分，使露點降低。",
-      "冬季外氣較乾時，換氣可降低室內含濕量；外氣更潮時不保證。"
+      "室內水蒸氣增多使露點升高，縮小牆溫與露點間的安全差。",
+      "合適且連續的保溫提高室內側表面溫度；仍要留意熱橋及牆內水汽問題。",
+      "除濕機實際移走水分，含濕比與露點都下降。",
+      "當外氣含濕比較低時，換氣可排出水氣；若外氣更潮則不能保證。"
     ],
     "batch": "2026-12-07-04",
     "extraSources": [
       {
         "title": "ASHRAE Handbook：構造濕熱基礎",
         "url": "https://handbook.ashrae.org/handbooks/F25/SI/f25_Ch25/f25_Ch25_si.aspx"
+      },
+      {
+        "title": "ASHRAE Handbook：濕空氣、露點、含濕比與焓",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/f25_ch01/f25_ch01_si.aspx"
+      },
+      {
+        "title": "國土署住宅修繕手冊：除濕防潮與冷表面結露",
+        "url": "https://www.nlma.gov.tw/uploads/files/30dd218ada7d1c50f335f05e3e47853a.pdf#page=26"
       }
     ]
   },
@@ -20339,19 +20441,23 @@
   "112-structure-24": {
     "answerIndex": 3,
     "chapter": "結構力學",
-    "chapterDetail": "截面法求上弦桿軸力",
-    "explanationSummary": "對 E 取矩消掉兩根切桿，DF 為 P/√3 壓力。",
-    "solution": "荷載在 C、G 支承中點，兩側鉛直反力均為 P/2。切過 DF、EF、EG，取左半自由體，以 E 點取矩；EF、EG 作用線都通過 E，E 點外力亦不生矩。C 點反力力臂為 ℓ，DF 水平作用線距 E 為正三角形高度 √3ℓ/2。令 DF 拉力為正得 −(P/2)ℓ − N_DF(√3ℓ/2)＝0，因此 N_DF＝−P/√3，負號代表受壓。",
+    "chapterDetail": "桁架截面法：在兩根未知桿的交點取矩",
+    "explanationSummary": "選 D。DF 軸力 −P/√3；以拉力為正，因此 DF 是受壓的上弦。",
+    "solution": "以圖中一格為 ℓ。E 在 C、G 支點正中，整體力矩與鉛直平衡先得 Cᵧ＝Gᵧ＝P/2。從 E 的右側切過 DF、EF、EG，留下含 C、E 的左半；EF、EG 的作用線以及 E 點的集中力 P 都通過 E，對 E 的力矩皆為零。DF 是水平上弦，對 E 的垂直力臂是圖中等邊三角形的高度 h＝√3ℓ/2，而不是斜桿長 ℓ。假設截口拉力在左半桿端向右，取逆時針為正：−(P/2)ℓ−N_DFh＝0，得 N_DF＝−P/√3。負號表示箭頭反向，桿端推左半構架。",
     "optionExplanations": [
-      "對 E 取矩可見 C 的非零反力矩，必須由 DF 平衡。",
-      "此項把上弦列為受拉，方向錯誤。",
-      "P/2 是支承鉛直反力，不是 DF 的軸力。",
-      "按圖中高度取矩，DF 軸力 −P/√3。"
+      "若 DF＝0，就沒有其他截口力能平衡 C 反力對 E 的順時針力矩。",
+      "把 DF 當拉力時，它在左半截口也產生順時針力矩，反而與 C 反力同向。",
+      "P/2 是 C、G 各自的鉛直支承反力；上弦是水平力，與反力靠不同力臂平衡。",
+      "力矩平衡得到軸力 −P/√3，負號對應受壓。"
     ],
     "batch": "2026-12-07-39",
     "extraSources": [
       {
         "title": "Engineering Statics：截面法",
+        "url": "https://engineeringstatics.org/method-of-sections.html"
+      },
+      {
+        "title": "Engineering Statics §6.5：以截口力作用線的交點取矩",
         "url": "https://engineeringstatics.org/method-of-sections.html"
       }
     ]

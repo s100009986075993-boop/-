@@ -1593,15 +1593,15 @@
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "截面法求上弦桿軸力",
-    "explanationSummary": "對 E 取矩消掉兩根切桿，DF 為 P/√3 壓力。",
+    "chapterDetail": "桁架截面法：在兩根未知桿的交點取矩",
+    "explanationSummary": "選 D。DF 軸力 −P/√3；以拉力為正，因此 DF 是受壓的上弦。",
     "explanationBatch": "2026-12-07-39",
-    "solution": "荷載在 C、G 支承中點，兩側鉛直反力均為 P/2。切過 DF、EF、EG，取左半自由體，以 E 點取矩；EF、EG 作用線都通過 E，E 點外力亦不生矩。C 點反力力臂為 ℓ，DF 水平作用線距 E 為正三角形高度 √3ℓ/2。令 DF 拉力為正得 −(P/2)ℓ − N_DF(√3ℓ/2)＝0，因此 N_DF＝−P/√3，負號代表受壓。",
+    "solution": "以圖中一格為 ℓ。E 在 C、G 支點正中，整體力矩與鉛直平衡先得 Cᵧ＝Gᵧ＝P/2。從 E 的右側切過 DF、EF、EG，留下含 C、E 的左半；EF、EG 的作用線以及 E 點的集中力 P 都通過 E，對 E 的力矩皆為零。DF 是水平上弦，對 E 的垂直力臂是圖中等邊三角形的高度 h＝√3ℓ/2，而不是斜桿長 ℓ。假設截口拉力在左半桿端向右，取逆時針為正：−(P/2)ℓ−N_DFh＝0，得 N_DF＝−P/√3。負號表示箭頭反向，桿端推左半構架。",
     "optionExplanations": [
-      "對 E 取矩可見 C 的非零反力矩，必須由 DF 平衡。",
-      "此項把上弦列為受拉，方向錯誤。",
-      "P/2 是支承鉛直反力，不是 DF 的軸力。",
-      "按圖中高度取矩，DF 軸力 −P/√3。"
+      "若 DF＝0，就沒有其他截口力能平衡 C 反力對 E 的順時針力矩。",
+      "把 DF 當拉力時，它在左半截口也產生順時針力矩，反而與 C 反力同向。",
+      "P/2 是 C、G 各自的鉛直支承反力；上弦是水平力，與反力靠不同力臂平衡。",
+      "力矩平衡得到軸力 −P/√3，負號對應受壓。"
     ],
     "explanationSources": [
       {
@@ -1617,6 +1617,10 @@
       },
       {
         "title": "Engineering Statics：截面法",
+        "url": "https://engineeringstatics.org/method-of-sections.html"
+      },
+      {
+        "title": "Engineering Statics §6.5：以截口力作用線的交點取矩",
         "url": "https://engineeringstatics.org/method-of-sections.html"
       }
     ]

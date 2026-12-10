@@ -74189,5 +74189,1041 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-508",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 508,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地形與土方估算",
+    "question": "兩個基地草圖的等高線在同一紙尺下都相隔 10 mm，比例皆 1:500。甲圖等高距 0.25 m，乙圖等高距 0.50 m。沿垂直等高線的連續相鄰兩點，哪項比較正確？",
+    "options": [
+      "兩處同為 5%",
+      "甲約 5%、乙約 10%",
+      "甲約 10%、乙約 5%",
+      "兩處都無法判斷，因為沒有絕對標高"
+    ],
+    "answer": 1,
+    "solution": "同為 1:500 時，紙上 10 mm 是現地水平距 5 m；坡度用垂直高差除以水平距。甲是 0.25/5＝5%，乙是 0.50/5＝10%。比較不同圖的等高線疏密前，要同時核對等高距和比例尺；不需要知道基準面的絕對標高。",
+    "explanation": "同為 1:500 時，紙上 10 mm 是現地水平距 5 m；坡度用垂直高差除以水平距。甲是 0.25/5＝5%，乙是 0.50/5＝10%。比較不同圖的等高線疏密前，要同時核對等高距和比例尺；不需要知道基準面的絕對標高。",
+    "optionExplanations": [
+      "這只套用了甲的等高距。",
+      "正確：相同水平距下，乙的垂直差是甲的兩倍。",
+      "兩圖的等高距已明示，不能互換。",
+      "相鄰線間的高差已知，絕對標高並不影響坡度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USGS：等高線圖例與等高距判讀",
+        "url": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-509",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 509,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地形與土方估算",
+    "question": "施工便道的側溝把圖上的縱坡轉折從一段下坡接到一段上坡。核圖發現設計集水井並不位於溝底標高的實際低點，且無其他排水出口。若不能更換標高基準，哪項最直接解決可預見的積水？",
+    "options": [
+      "只提高打印比例，不改施工標高",
+      "加深低點的路面，維持井與溝底之間的高點",
+      "檢討低點的集水井位置或重整側溝縱坡，形成連續下行至井",
+      "只把場區總雨水量乘以較大的安全係數"
+    ],
+    "answer": 2,
+    "solution": "應使用溝底實際縱斷面追水路。若現況低點與井之間有逆坡或凸起，即使井本身容量足夠，水也須先在低點積到足以越過高點。可把接水設施配置於低點，或調整縱坡讓水能自然抵達，並核對出流標高。",
+    "explanation": "應使用溝底實際縱斷面追水路。若現況低點與井之間有逆坡或凸起，即使井本身容量足夠，水也須先在低點積到足以越過高點。可把接水設施配置於低點，或調整縱坡讓水能自然抵達，並核對出流標高。",
+    "optionExplanations": [
+      "比例只能讓圖較好讀，不會改變水路。",
+      "加深低點卻保留高點，讓局部窪處更難排。",
+      "正確：把承接位置或水流路徑改到與實際低點相容。",
+      "安全係數不能消除讓雨水到不了井的逆坡。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA《Urban Drainage Design Manual》：低點與橫坡的排水",
+        "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/10009/10009.pdf#page=95"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-510",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 510,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地形與土方估算",
+    "question": "算土方前把兩個來源的地形對齊。三處未施工、水平位置一致的水準控制點，在新曲面的高程恰比舊曲面全部高 0.40 m；外業人員實地複測，三處在兩次調查間都沒改變。哪項最合理？",
+    "options": [
+      "先查兩面垂直基準、轉換量與測站紀錄，完成共同校核後再比較",
+      "先將這 0.40 m 視為全場均勻壓實沉陷",
+      "只平移兩面的水平座標，保持各自高度不變",
+      "範圍內各點都減 0.40 m，不保留原始測量或轉換紀錄"
+    ],
+    "answer": 0,
+    "solution": "這三處在同一水平位置且無物理變化，固定的垂直差提示兩份資料可能用了不同高程基準或轉換設定。先從水準控制、基準定義與量測紀錄追原因，將兩面放到同一可追溯的基準後，才把相對高度差當挖填。單憑三點不能無條件自行改檔。",
+    "explanation": "這三處在同一水平位置且無物理變化，固定的垂直差提示兩份資料可能用了不同高程基準或轉換設定。先從水準控制、基準定義與量測紀錄追原因，將兩面放到同一可追溯的基準後，才把相對高度差當挖填。單憑三點不能無條件自行改檔。",
+    "optionExplanations": [
+      "正確：先排除共同垂直偏差，再估算兩面幾何體積。",
+      "控制點無變化，不能把固定偏差當成實地沉陷。",
+      "各點的平面位置已對齊，只修水平位置不能修正高程。",
+      "未先確認偏差來源，也破壞了可追溯性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NOAA National Geodetic Survey：垂直基準的定義與使用",
+        "url": "https://oceanservice.noaa.gov/facts/vdatum.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-511",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 511,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地形與土方估算",
+    "question": "某工區以同一材料分區計量。有 850 m³ 原狀合格挖方可供填築，壓實後可用體積為原狀的 0.86 倍，設計需要 820 m³ 壓實填方。若外借同一材料且也按原狀計量，最少另需約多少原狀借土？",
+    "options": [
+      "30 m³",
+      "89 m³",
+      "103.5 m³",
+      "119 m³"
+    ],
+    "answer": 2,
+    "solution": "先把可用挖料換到與設計一致的壓實基準：850×0.86＝731 m³。壓實缺口 820−731＝89 m³；借方仍會依題設定壓實換算，所以原狀借土約 89/0.86＝103.49 m³。原狀、鬆方及壓實狀態的體積不能直接相加減。",
+    "explanation": "先把可用挖料換到與設計一致的壓實基準：850×0.86＝731 m³。壓實缺口 820−731＝89 m³；借方仍會依題設定壓實換算，所以原狀借土約 89/0.86＝103.49 m³。原狀、鬆方及壓實狀態的體積不能直接相加減。",
+    "optionExplanations": [
+      "直接用原狀 850 和壓實需求 820 相減，基準不一致。",
+      "89 是壓實缺口，不是借方的原狀量。",
+      "正確：借料原狀值約 103.5，換算後補足 89 壓實立方公尺。",
+      "119 是原狀 850 m³ 變成壓實 731 m³ 時的體積差，不是需要外借的體積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：土方設計、平均端面法與土方換算",
+        "url": "https://highways.fhwa.dot.gov/federal-lands/pddm/dpg/earthwork-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-512",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 512,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地形與土方估算",
+    "question": "設計地形網格跨過一處擋土高差，把模型上牆頂和牆趾間畫成平滑坡面，但現地量測點與上、下平台標高並未量錯。要使挖填估算反映這道高差，哪個模型處理較有針對性？",
+    "options": [
+      "把牆上、下平台所有點的高程取平均",
+      "只把輸出等高線設得更密",
+      "保留原有三角網，只更換顏色圖例",
+      "用牆頂與牆趾等坡折線或分面邊界，限制跨牆的錯誤三角網連接，再查量算"
+    ],
+    "answer": 3,
+    "solution": "散點高程正確，不代表插出的三角面遵守地形突變。須用具高程的坡折線或分開曲面，讓三角網依牆頂、牆趾和邊界建構；如果同一 XY 位置有上下兩個高度，一般單值 TIN 還須分面或依可表達的近似處理。重算前要剖切檢查。",
+    "explanation": "散點高程正確，不代表插出的三角面遵守地形突變。須用具高程的坡折線或分開曲面，讓三角網依牆頂、牆趾和邊界建構；如果同一 XY 位置有上下兩個高度，一般單值 TIN 還須分面或依可表達的近似處理。重算前要剖切檢查。",
+    "optionExplanations": [
+      "平均會抹去欲保留的高差。",
+      "等高距只改顯示，錯誤插值還在。",
+      "顏色不影響曲面三角形。",
+      "正確：保留高程幾何並改正連接方式，才會反映真實地形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autodesk Civil 3D：TIN 曲面、坡折線和邊界",
+        "url": "https://help.autodesk.com/cloudhelp/2026/ENU/Civil3D-UserGuide/files/GUID-1BFB673D-F667-410A-9400-0FAABEB5951C.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-513",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 513,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地形與土方估算",
+    "question": "計算同一施工區的土方時，兩個 TIN 都含鄰地資料。比較結果顯示大量挖填集中於專案界線外，因為那裡的現況與設計延伸不匹配。本次只計明定施工區內的淨挖填。要先做什麼？",
+    "options": [
+      "以同一施工界線限制兩面比較範圍，再確認界內都有有效高程",
+      "從全區的最後結果任意減去固定 10%",
+      "把設計曲面延伸到更外側再直接計總量",
+      "只遮掉圖上的界外色塊，手動保留原計量表"
+    ],
+    "answer": 0,
+    "solution": "體積比較等於在指定平面範圍內積算兩曲面的垂直差。若不先定義共同界線，就把無關的界外差值算進來。應使用核准施工範圍，並查共同有效覆蓋；界內如有缺測，不能直接假定為零。",
+    "explanation": "體積比較等於在指定平面範圍內積算兩曲面的垂直差。若不先定義共同界線，就把無關的界外差值算進來。應使用核准施工範圍，並查共同有效覆蓋；界內如有缺測，不能直接假定為零。",
+    "optionExplanations": [
+      "正確：先統一計算邊界與有效面，再以計量結果作比較。",
+      "固定比例不能辨認界外的真正體積。",
+      "延長曲面會擴大不應計入的區域。",
+      "圖面隱藏不一定會重建體積表。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autodesk Civil 3D：界定兩曲面之間的土方數量",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/Civil3D-UserGuide/files/GUID-1242887A-8318-48F1-A14D-9003DF0452CF.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-514",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 514,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地形與土方估算",
+    "question": "一段斜坡從測點到測點的實際斜長為 10.00 m、抬升為 2.00 m。以水平距離當分母，以百分比表示坡度，答案最接近多少？",
+    "options": [
+      "16.0%",
+      "20.0%",
+      "25.0%",
+      "20.4%"
+    ],
+    "answer": 3,
+    "solution": "用畢氏定理求水平分量 √(10²−2²)＝√96≈9.798 m，坡度是 2/9.798×100%≈20.41%。2/10＝0.20 是斜坡角的正弦；工程圖常標的百分比坡度是高差／水平距，對應正切。",
+    "explanation": "用畢氏定理求水平分量 √(10²−2²)＝√96≈9.798 m，坡度是 2/9.798×100%≈20.41%。2/10＝0.20 是斜坡角的正弦；工程圖常標的百分比坡度是高差／水平距，對應正切。",
+    "optionExplanations": [
+      "16.0%不是題設直角三角形任一正確坡度比。",
+      "把 10 m 斜距當水平距，算的是角度的正弦比例。",
+      "分母不能自行用斜長減高差得到 8 m。",
+      "正確：用 9.798 m 水平投影為分母，得到約 20.4%。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：沿道路水平投影的縱坡定義",
+        "url": "https://www.fhwa.dot.gov/publications/research/safety/13077/002.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-515",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 515,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地形與土方估算",
+    "question": "一片試作鋪面的理想平面可由兩個互相垂直的水平軸描述。往東每公尺升高 0.020 m，往北每公尺下降 0.015 m。忽略施工局部凹凸，重力控制的地表水主要往哪個象限、坡度大小多少？",
+    "options": [
+      "東北，3.5%",
+      "西北，2.5%",
+      "東南，2.5%",
+      "西南，0.5%"
+    ],
+    "answer": 1,
+    "solution": "往東較高表示往西較低，往北較低表示向北下降，因此最大下降方向在西北象限。兩正交坡度分量的向量長度是 √(0.020²＋0.015²)＝0.025，即 2.5%。兩方向改變的高程不能直接用相加絕對值判最大坡度。",
+    "explanation": "往東較高表示往西較低，往北較低表示向北下降，因此最大下降方向在西北象限。兩正交坡度分量的向量長度是 √(0.020²＋0.015²)＝0.025，即 2.5%。兩方向改變的高程不能直接用相加絕對值判最大坡度。",
+    "optionExplanations": [
+      "向東是上坡，而且正交分量不能直接相加成 3.5%。",
+      "正確：向西與向北都是下降方向，合成坡度大小 2.5%。",
+      "東南是合成上坡而不是排水方向。",
+      "南向是上升，不能按數字相減當成最大坡度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA《Urban Drainage Design Manual》：低點與橫坡的排水",
+        "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/10009/10009.pdf#page=95"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-516",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 516,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地形與土方估算",
+    "question": "規劃同一工程內部調配土方時，兩區在相同壓實計量基準下恰好一挖一填各 250 m³。工地會議據此宣稱無需運土。兩區相距有施工距離且都無其他材料需求。哪項判讀較可靠？",
+    "options": [
+      "淨土方為零，表示每個區段都沒有挖方或填方",
+      "淨土方為零，便可不管挖料種類及填築允收",
+      "把 250 加 250，表示外購填土需要 500 m³",
+      "零淨量僅表示供需可平衡，仍須查合格材料、分期與工區內運距"
+    ],
+    "answer": 3,
+    "solution": "整體挖填相抵不代表材料原地不動。即使數量及材料品質都合適，也要把可用材料從挖區送到填區，並處理不同施工時序的暫存或分區運輸。若挖料不能達到填築條件，數字平衡本身也無法替代借方或調配。",
+    "explanation": "整體挖填相抵不代表材料原地不動。即使數量及材料品質都合適，也要把可用材料從挖區送到填區，並處理不同施工時序的暫存或分區運輸。若挖料不能達到填築條件，數字平衡本身也無法替代借方或調配。",
+    "optionExplanations": [
+      "每區仍有明確 250 m³ 體積工作量。",
+      "土料是否適用和含水狀態仍要確認。",
+      "把挖填兩種作業體積相加不能得出外借土需求。",
+      "正確：量的平衡、材料適用及運輸規劃是不同問題。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：土方平衡點、挖方與填方數量",
+        "url": "https://www.fhwa.dot.gov/design/0630bsup.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-517",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 517,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地形與土方估算",
+    "question": "同一條直線施工帶前後兩段各 12 m，三個斷面實測為 4、20、4 m²，均為挖方。用平均端面法並允許在每個測站分段，欲保留中間明顯加深的情況，正確估算為何？",
+    "options": [
+      "96 m³，外端取平均即可",
+      "288 m³，逐段平均後加總",
+      "480 m³，中段面積乘總長",
+      "672 m³，兩端及中間面積相加後直接乘長"
+    ],
+    "answer": 1,
+    "solution": "第一段平均 (4＋20)/2＝12 m²，乘 12 得 144 m³；第二段同樣是 144 m³，兩段合計 288 m³。因為中間觀測到斷面加深，不能跳過這個測站，只拿頭尾相同斷面推定整段維持淺挖。",
+    "explanation": "第一段平均 (4＋20)/2＝12 m²，乘 12 得 144 m³；第二段同樣是 144 m³，兩段合計 288 m³。因為中間觀測到斷面加深，不能跳過這個測站，只拿頭尾相同斷面推定整段維持淺挖。",
+    "optionExplanations": [
+      "只算兩外端，把實測的中段加深完全忽略。",
+      "正確：將兩個 12 m 的區間分開計算，各 144 m³。",
+      "假設整條帶都維持最大斷面，會高估。",
+      "不能直接加面積，也不能把重疊的中測站面積當兩次全跨。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：土方設計、平均端面法與土方換算",
+        "url": "https://highways.fhwa.dot.gov/federal-lands/pddm/dpg/earthwork-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-478",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 478,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地震動與反應分析",
+    "question": "某改造工程比較同一阻尼、同一測站的兩筆水平地震記錄。雖然兩者 PGA 都是 0.32g，在結構第一週期0.9 s讀到的偽加速度譜值卻分別為0.38g及0.75g。若只用等效一階線彈性模型，何者最合理？",
+    "options": [
+      "因PGA一致，建物反應必一致",
+      "以PGA較大的記錄為控制，但此處兩者無法比較",
+      "在題給一階週期，第二筆振動反應較大，不應只比PGA",
+      "0.75g表示地表峰值至少0.75g"
+    ],
+    "answer": 2,
+    "solution": "PGA取地表輸入加速度的極值；指定週期的譜量則取該阻尼振子的最大反應。兩筆地表峰值相同，仍可因頻率成分與時序不同，對0.9秒振子產生不同需求。線性一階比較應讀對應週期譜值。",
+    "explanation": "PGA取地表輸入加速度的極值；指定週期的譜量則取該阻尼振子的最大反應。兩筆地表峰值相同，仍可因頻率成分與時序不同，對0.9秒振子產生不同需求。線性一階比較應讀對應週期譜值。",
+    "optionExplanations": [
+      "相同地表峰值不會消除頻率成分差別。",
+      "題目已給可用的一階譜值，無須退回只比較相同PGA。",
+      "正確：對相同單自由度參數，指定週期較高譜量代表較大最大反應。",
+      "振子反應能放大，不等於地表PGA。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 11-917-15：Selection and Scaling of Ground Motions for Response History",
+        "url": "https://www.nist.gov/publications/selecting-and-scaling-earthquake-ground-motions-performing-response-history-analyses"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-479",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 479,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地震動與反應分析",
+    "question": "做線彈性單自由度歷時分析，初始位移及速度為零。把整筆地表加速度序列每一時刻都乘1.35、不改時間軸，原本最大相對位移為32 mm；材料、阻尼和勁度不變。新的最大相對位移約多少？",
+    "options": [
+      "23.7 mm",
+      "32.0 mm",
+      "36.9 mm",
+      "43.2 mm"
+    ],
+    "answer": 3,
+    "solution": "系統保持線性且初始條件為零，歷時輸入在方程右端整體放大，對應的相對位移歷時也等比放大。峰的發生時刻不必重新排列，峰值大小為32×1.35＝43.2 mm。以有降伏或初始振動的案例類推則不一定成立。",
+    "explanation": "系統保持線性且初始條件為零，歷時輸入在方程右端整體放大，對應的相對位移歷時也等比放大。峰的發生時刻不必重新排列，峰值大小為32×1.35＝43.2 mm。以有降伏或初始振動的案例類推則不一定成立。",
+    "optionExplanations": [
+      "除以1.35，相當於把輸入縮小。",
+      "輸入已整體放大，線性反應也會縮放。",
+      "誤把幅值倍率開平方。",
+      "正確：在題設下，所有時刻位移同步放大1.35倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 11-917-15：Selection and Scaling of Ground Motions for Response History",
+        "url": "https://www.nist.gov/publications/selecting-and-scaling-earthquake-ground-motions-performing-response-history-analyses"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-480",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 480,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地震動與反應分析",
+    "question": "一筆地震記錄長40 s，累積 Arias 強度的5%和95%時間分別為6 s與18 s。以這兩個百分位定義顯著持續時間，何者正確？",
+    "options": [
+      "12 s",
+      "18 s",
+      "34 s",
+      "40 s"
+    ],
+    "answer": 0,
+    "solution": "顯著持續時間描述累積振動強度從指定下限成長到上限的時間窗，而不是檔案總長。題設指定5%至95%，因此取兩個交點時間相減，18−6＝12秒。記錄可能有前段低強度訊號或很長的尾端。",
+    "explanation": "顯著持續時間描述累積振動強度從指定下限成長到上限的時間窗，而不是檔案總長。題設指定5%至95%，因此取兩個交點時間相減，18−6＝12秒。記錄可能有前段低強度訊號或很長的尾端。",
+    "optionExplanations": [
+      "正確：用兩個交點的時刻相減。",
+      "18是從記錄開始計的95%時刻，不是時間窗長度。",
+      "34把記錄末端40秒當成95%交點。",
+      "總記錄長度可能含低強度頭尾，不是本定義。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PEER Report 2020：Ground Motion Modeling，Arias intensity and duration",
+        "url": "https://peer.berkeley.edu/sites/default/files/peer_2020_jan_17_zareian_final.pdf#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-481",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 481,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地盤與地震反應",
+    "question": "場址地表以下0–10 m及10–30 m兩層的剪力波速分別為200及400 m/s。忽略各層內變化，採地表下30 m厚度除以穿越兩層的總走時定義 Vs30。約為何？",
+    "options": [
+      "267 m/s",
+      "300 m/s",
+      "333 m/s",
+      "600 m/s"
+    ],
+    "answer": 1,
+    "solution": "兩層垂直穿越時間依序為10/200＝0.05秒及20/400＝0.05秒。總厚度30 m除以總旅行時間0.10秒得300 m/s。這是厚度加權的調和平均概念；慢速土層可占相當大的旅行時間。",
+    "explanation": "兩層垂直穿越時間依序為10/200＝0.05秒及20/400＝0.05秒。總厚度30 m除以總旅行時間0.10秒得300 m/s。這是厚度加權的調和平均概念；慢速土層可占相當大的旅行時間。",
+    "optionExplanations": [
+      "267是假設兩種波速各占一半厚度時的調和平均，不適用10/20 m。",
+      "正確：依各層厚度先換時間，再用總厚度除總時間。",
+      "333是厚度加權的算術平均，忽略走時關係。",
+      "將兩層波速相加不會得到等效速度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USGS Earthquake Hazards：Vs30 Models and Data",
+        "url": "https://earthquake.usgs.gov/data/vs30/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-482",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 482,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地盤與地震反應",
+    "question": "一座大型廠房在廣底版下的地表地震場，對短波長成分而言不同位置的地盤運動不同步。工程師想把空地上一支單點強震儀測值直接當成整塊剛性底版的輸入。不問實際改變幅度。哪個疑慮最適當？",
+    "options": [
+      "只要鋼筋夠多，底版運動就一定等於單點空地",
+      "寬底版可能平均空間上不同步的運動，基礎輸入運動可不同於單點自由場",
+      "先把單點波形每一時刻加上樓層慣性力即可",
+      "所有頻率一律按同一固定倍率消失"
+    ],
+    "answer": 1,
+    "solution": "底版跨越不同地盤運動時，空間平均可修改有效基礎輸入，尤其對跨距內變化快的成分。這是運動學互制，與上部結構透過慣性力使基礎再平移或轉動的慣性互制不同。不能只看單一自由場感測點就認定完全一致。",
+    "explanation": "底版跨越不同地盤運動時，空間平均可修改有效基礎輸入，尤其對跨距內變化快的成分。這是運動學互制，與上部結構透過慣性力使基礎再平移或轉動的慣性互制不同。不能只看單一自由場感測點就認定完全一致。",
+    "optionExplanations": [
+      "底版剛度與範圍會影響對空間輸入的等效感受。",
+      "正確：寬底版與不一致地盤運動符合基礎平均的情境。",
+      "直接相加加速度與力也不合量綱，且非此機制。",
+      "頻率、底版性質和波場均會影響，不可一律固定倍數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 12-917-21：Soil–Structure Interaction，Foundation Input Motion",
+        "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915495#page=178"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-483",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 483,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地盤與地震反應",
+    "question": "均質軟土層厚25 m，剪力波速200 m/s，下為剛性較大的基盤。題設採一維均勻剪切層、自由地表與剛底的四分之一波長近似 f₁＝Vs/(4H)。一座主週期約0.50 s的建築擬在此興建。何者合理？",
+    "options": [
+      "簡化土層主要週期約0.50 s，與建築主週期接近，應重視場址反應",
+      "土層週期約2.00 s，必與建築共振",
+      "土層週期約0.125 s，由土層單程波行時間直接給出",
+      "因土層與建築週期接近，所以可直接斷定結構倒塌"
+    ],
+    "answer": 0,
+    "solution": "先以200/(4×25)得到第一頻率2 Hz，週期倒數為0.50秒。與建築主週期接近，提醒應檢查該頻帶的地震地盤放大和結構反應；僅靠簡式無法預測實際振幅、是否降伏或能否安全。",
+    "explanation": "先以200/(4×25)得到第一頻率2 Hz，週期倒數為0.50秒。與建築主週期接近，提醒應檢查該頻帶的地震地盤放大和結構反應；僅靠簡式無法預測實際振幅、是否降伏或能否安全。",
+    "optionExplanations": [
+      "正確：頻率換週期正確，對工程判讀保持條件。",
+      "2.00是Hz頻率，不是以秒為單位的週期。",
+      "單程走時需依此理想邊界乘4才為第一波形周期。",
+      "週期接近不是對建築損傷程度的充分證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USGS Earthquake Hazards Program 技術報告：Site resonant characteristics",
+        "url": "https://earthquake.usgs.gov/cfusion/external_grants/reports/G13AP00050.pdf#page=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-484",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 484,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非線性動力檢核",
+    "question": "同一構架用相同地震輸入與同一模型分析，時間步由0.020 s改為0.010 s，峰值層間位移角由1.25%變成1.62%；兩次的求解器都顯示每步收斂。何者較合理？",
+    "options": [
+      "兩次每步均收斂，所以峰值應取1.25%",
+      "細步值變大，一定表示材料模型輸錯",
+      "以兩個結果平均1.435%來代表已驗證",
+      "進一步縮小時間步並比較峰值及重要歷時，確認結果對時間離散的敏感度"
+    ],
+    "answer": 3,
+    "solution": "非線性方程在每個時間步收斂，不能證明時間取樣與積分離散足夠細。兩個時間步的關鍵峰值變化大，應再縮步檢查反應峰值與轉折是否穩定；直接取平均不能替代時間步敏感度驗證。",
+    "explanation": "非線性方程在每個時間步收斂，不能證明時間取樣與積分離散足夠細。兩個時間步的關鍵峰值變化大，應再縮步檢查反應峰值與轉折是否穩定；直接取平均不能替代時間步敏感度驗證。",
+    "optionExplanations": [
+      "單一步內收斂不處理整段時間離散誤差。",
+      "差異可能源自時間步，資料不足以歸咎材料。",
+      "算術平均不能證明結果已接近細步解。",
+      "正確：再縮步並比較代表反應，是釐清時間步誤差的適當方式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 17-917-46v1：Nonlinear response-history analysis，time discretization",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2017/NIST.GCR.17-917-46v1.pdf#page=86"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-485",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 485,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非線性動力檢核",
+    "question": "兩棟結構在同一性能檢討中，觀察到峰值層間位移角都為2.0%。震動結束、自由振動已衰減後，量得甲殘餘層間位移角0.1%、乙0.9%。不問特定門檻或拆除決策，何者正確？",
+    "options": [
+      "相同峰值代表震後幾何與可修復性必相同",
+      "乙有較大的震後殘餘變形，宜另作校復或修繕評估",
+      "甲因殘餘小，一定從未受非彈性變形",
+      "殘餘只能在振動峰值時量"
+    ],
+    "answer": 1,
+    "solution": "峰值位移角記錄歷史中最大的相對變形，殘餘位移角是晃動消退後留下的幾何偏移。兩棟峰值相同、震後偏移卻不同，足以提示修復評估不能只看峰值，但也不足以先判定拆除或排除其他損傷。",
+    "explanation": "峰值位移角記錄歷史中最大的相對變形，殘餘位移角是晃動消退後留下的幾何偏移。兩棟峰值相同、震後偏移卻不同，足以提示修復評估不能只看峰值，但也不足以先判定拆除或排除其他損傷。",
+    "optionExplanations": [
+      "峰值只提供過程中最大量，不能當震後量。",
+      "正確：較大殘餘偏斜是不同的修復性評估資訊。",
+      "回復較多也不證明過程完全彈性。",
+      "殘餘須在震動消退後區別於瞬時峰值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-58-1：Seismic performance assessment，residual drift",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_p-58-1-se_volume1_methodology.pdf#page=161"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-486",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 486,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非線性動力檢核",
+    "question": "模型已用恢復力圈表達構件反覆屈服的主要耗能。另一設定擬再用很大的黏性阻尼值代表「同一反覆屈服機制」，並說多算耗能必然保守。哪一項合理？",
+    "options": [
+      "相同耗能機制可能被重複計入，應核對阻尼的目的及反力、位移敏感度",
+      "黏性係數愈大，一定所有內力愈大而保守",
+      "黏性阻尼與恢復力環永遠不能併用，即使分別表示不同機制",
+      "先刪掉所有恢復力圈僅保留黏性項，仍可保證相同殘餘變形"
+    ],
+    "answer": 0,
+    "solution": "非線性恢復力圈已明確表示材料屈服的能量耗散，黏性模型往往補充沒有明確建模的其他耗能。用兩者描述同一來源可能壓低反應或造成不合物理的力，不能視為必然保守；應核對耗能平衡及合理參數。",
+    "explanation": "非線性恢復力圈已明確表示材料屈服的能量耗散，黏性模型往往補充沒有明確建模的其他耗能。用兩者描述同一來源可能壓低反應或造成不合物理的力，不能視為必然保守；應核對耗能平衡及合理參數。",
+    "optionExplanations": [
+      "正確：先分辨已顯式建模與等效補充的阻尼來源。",
+      "阻尼增高不保證各反應都朝保守方向。",
+      "來源分開且校合理時可兼用，並非全面排斥。",
+      "黏性阻尼不必然重建非線性構件的永久變形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 17-917-46v1：Numerical modeling，damping",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2017/NIST.GCR.17-917-46v1.pdf#page=63"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-487",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 487,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地震量測與資料判讀",
+    "question": "現地加速度儀的震後波形看似很小，但兩次積分後位移在末段仍以近似直線持續漂移。沒有同點GNSS或其他位移證據。作為後續結構分析輸入，何者合適？",
+    "options": [
+      "漂移必定等於場址真實位移，原樣當強制支座變位",
+      "應先核對感測器基線及處理假設，不把未驗證的末段漂移直接當永久位移",
+      "任何地震記錄都應令最後的位移恰為零，不用保留真實永久位移的可能",
+      "把位移歷時所有負值改成正值，就能修正漂移"
+    ],
+    "answer": 1,
+    "solution": "加速度零位若在震動中變動，經積分後即使誤差很小也可能生成速度偏移，再造成位移尾段漂移。反之，真實永久位移也不能被任意抹除，應審核基線處理、尾段速度及獨立量測能否支持特定結論。",
+    "explanation": "加速度零位若在震動中變動，經積分後即使誤差很小也可能生成速度偏移，再造成位移尾段漂移。反之，真實永久位移也不能被任意抹除，應審核基線處理、尾段速度及獨立量測能否支持特定結論。",
+    "optionExplanations": [
+      "積分末段漂移可能源自儀器或基線。",
+      "正確：在無獨立證據時，先判明訊號處理影響。",
+      "強迫位移歸零可能移除真實的地盤永久位移。",
+      "取絕對值並不能修正感測器零位或積分偏差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USGS Boore：Baseline corrections for the Chi-Chi earthquake records",
+        "url": "https://pubs.usgs.gov/publication/70023038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-488",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 488,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地震動與反應分析",
+    "question": "結構試算用相對基底的位移 u 表示屋頂振動。同一時刻量得相對加速度 ü＝−0.50 m/s²，基底絕對加速度 a_g＝＋0.80 m/s²，正向定義一致。固定在屋頂的儀器所測絕對加速度為何？",
+    "options": [
+      "−1.30 m/s²",
+      "−0.50 m/s²",
+      "＋0.30 m/s²",
+      "＋1.30 m/s²"
+    ],
+    "answer": 2,
+    "solution": "屋頂的慣性座標位移等於相對基底位移加基底本身位移，兩次時間微分後得到絕對加速度 ü＋a_g。該時刻兩分量方向相反，故−0.50＋0.80＝＋0.30；不能各取幅值才相加。",
+    "explanation": "屋頂的慣性座標位移等於相對基底位移加基底本身位移，兩次時間微分後得到絕對加速度 ü＋a_g。該時刻兩分量方向相反，故−0.50＋0.80＝＋0.30；不能各取幅值才相加。",
+    "optionExplanations": [
+      "把基底加速度當負向再扣除。",
+      "只是相對基底的加速度。",
+      "正確：同向座標代數相加，得到屋頂的絕對加速度。",
+      "把相反方向的幅值直接相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 11-917-15：Selection and Scaling of Ground Motions for Response History",
+        "url": "https://www.nist.gov/publications/selecting-and-scaling-earthquake-ground-motions-performing-response-history-analyses"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-489",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 489,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非線性動力檢核",
+    "question": "歷時分析後，某隔震支承的正向位移峰值為＋240 mm、反向谷值為−170 mm。試驗計畫用完全對稱的單向位移正負幅值覆蓋實測最大絕對行程，不問批准與其他裕度。計畫應至少用幾毫米幅值？",
+    "options": [
+      "70 mm",
+      "170 mm",
+      "205 mm",
+      "240 mm"
+    ],
+    "answer": 3,
+    "solution": "完全對稱是指從初始零位置朝兩方向都可達到同一幅值，不是要求其範圍剛好等於正峰到負谷。為分別覆蓋＋240及−170兩端，取較大的絕對值240 mm；取極差410的一半205，得到的正行程不足。",
+    "explanation": "完全對稱是指從初始零位置朝兩方向都可達到同一幅值，不是要求其範圍剛好等於正峰到負谷。為分別覆蓋＋240及−170兩端，取較大的絕對值240 mm；取極差410的一半205，得到的正行程不足。",
+    "optionExplanations": [
+      "70是兩側幅值的差，不是對稱包絡所需的幅值。",
+      "170只能覆蓋負向幅值，正向不足。",
+      "205是峰對谷差的一半，適用的中心不是原點。",
+      "正確：在同一零基準下取最大絕對值，可同時覆蓋兩方向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 17-917-46v1：Nonlinear response-history analysis，response checks",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2017/NIST.GCR.17-917-46v1.pdf#page=86"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-490",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 490,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地震量測與資料判讀",
+    "question": "結構試驗的資料擷取器以50 Hz均勻取樣，前端未設低通抗混疊。已知感測輸入含30 Hz的近似正弦成分，並假設其他訊號可忽略。若依一側0–25 Hz頻譜判讀，該成分可能冒充什麼頻率？",
+    "options": [
+      "5 Hz",
+      "20 Hz",
+      "25 Hz",
+      "30 Hz"
+    ],
+    "answer": 1,
+    "solution": "50 Hz取樣的奈奎斯特頻率是25 Hz。輸入30 Hz高於該頻率，在一側可表示範圍中會折返成 |50−30|＝20 Hz 的假頻率。若關心這個結構頻帶，應調整前端濾波和取樣設計，不能把頻譜峰直接當真實振態。",
+    "explanation": "50 Hz取樣的奈奎斯特頻率是25 Hz。輸入30 Hz高於該頻率，在一側可表示範圍中會折返成 |50−30|＝20 Hz 的假頻率。若關心這個結構頻帶，應調整前端濾波和取樣設計，不能把頻譜峰直接當真實振態。",
+    "optionExplanations": [
+      "5 Hz只是超過奈奎斯特頻率的差，不是折回後位置。",
+      "正確：30 Hz與50 Hz相減所得折回頻率。",
+      "25 Hz是表示範圍的上界，不是輸入假峰位置。",
+      "在一側低頻範圍內不能唯一表示原30 Hz。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NI 資料擷取原廠指南：Nyquist Sampling Theorem and Aliasing",
+        "url": "https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/acquiring-an-analog-signal--bandwidth--nyquist-sampling-theorem-.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-491",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 491,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構動力",
+    "question": "同一構架模型求得同一振態，軟體甲輸出的三層振形分量是(0.20,0.60,1.00)，軟體乙是(−0.40,−1.20,−2.00)，頻率也相同。只比較振形，不把分量當成實際樓層位移。何者合理？",
+    "options": [
+      "同一振形，相差非零倍率−2，方向約定與正規化可不同",
+      "一定是兩個不同振形，因所有分量符號都相反",
+      "乙的實際地震位移必為甲的兩倍",
+      "只有第一分量可以縮放，其他樓層應絕對相等"
+    ],
+    "answer": 0,
+    "solution": "固有值問題的振形向量可乘整體非零常數而仍符合原方程。乙每個樓層均恰為甲的−2倍，樓層相對大小沒改，只有向量方向與正規化倍率改變。物理位移還要合併模態座標及荷載。",
+    "explanation": "固有值問題的振形向量可乘整體非零常數而仍符合原方程。乙每個樓層均恰為甲的−2倍，樓層相對大小沒改，只有向量方向與正規化倍率改變。物理位移還要合併模態座標及荷載。",
+    "optionExplanations": [
+      "正確：同一非零倍率套用全向量，代表同一振態形狀。",
+      "整體反號並非另一振形，仍由相同直線子空間表示。",
+      "特徵向量本身不是地震位移歷時。",
+      "必須整個向量一致縮放，非只處理一個自由度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Modal decomposition，特徵向量正規化",
+        "url": "https://live.ocw.mit.edu/courses/6-241j-dynamic-systems-and-control-spring-2011/0823bbd7302593caa272304158502589_MIT6_241JS11_chap12.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-492",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 492,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非線性動力檢核",
+    "question": "同一隔震支承在相同的兩個時間取樣，位置相對初始中心為 t₁：(+180,0) mm、t₂：(+120,+160) mm。題目只比較這兩時刻的平面徑向位移。最大徑向位移為何？",
+    "options": [
+      "180 mm",
+      "160 mm",
+      "約241 mm",
+      "200 mm"
+    ],
+    "answer": 3,
+    "solution": "分別在同時刻以兩正交位移算距離，t₁為180 mm，t₂為√(120²＋160²)＝200 mm。較大的徑向位移出現在t₂，不能把t₁的X最大值和t₂的Y最大值拼成未發生過的位置。",
+    "explanation": "分別在同時刻以兩正交位移算距離，t₁為180 mm，t₂為√(120²＋160²)＝200 mm。較大的徑向位移出現在t₂，不能把t₁的X最大值和t₂的Y最大值拼成未發生過的位置。",
+    "optionExplanations": [
+      "180只是t₁的徑向位移。",
+      "160只是t₂的Y分量。",
+      "約241把不同時刻的分量極值混用。",
+      "正確：200是題設兩時刻的徑向包絡。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-1050：Seismic isolation displacement vectors (engineering concept)",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/fema_earthquakes_2015-nehrp-provisions-volume-i-part-1-provisions-part-2-commentary-p-1050-1_20150824.pdf#page=109"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-493",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 493,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地震動與反應分析",
+    "question": "要比較兩筆近斷層記錄對同一長週期構架的反應。其中一筆有明顯速度脈衝，第二筆無同樣脈衝；兩者已調整為指定週期的一個譜點相等。工程師擬只留第一筆，宣稱單點匹配後兩筆歷時等價。何者正確？",
+    "options": [
+      "一個譜點一致即可保證所有樓層歷時相同",
+      "速度脈衝只與檔案格式相關，與動力反應無關",
+      "單點相等不會使脈衝週期、方向及持時相同，應按分析目標檢查記錄組合",
+      "有速度脈衝便必然使所有短週期和長週期構件一律控制"
+    ],
+    "answer": 2,
+    "solution": "一個阻尼與週期上的譜值只保存該振子的峰值，不保存地震動的完整時間結構。明顯速度脈衝可能影響接近其週期的反應、方向性和變形歷程；選記錄須對應場址與分析目的，不可僅靠單個譜點互相取代。",
+    "explanation": "一個阻尼與週期上的譜值只保存該振子的峰值，不保存地震動的完整時間結構。明顯速度脈衝可能影響接近其週期的反應、方向性和變形歷程；選記錄須對應場址與分析目的，不可僅靠單個譜點互相取代。",
+    "optionExplanations": [
+      "單一峰值不能保持完整時序與各樓層反應。",
+      "脈衝是運動訊號特徵，不是檔案格式。",
+      "正確：需保留對特定構架可能重要的地震動特性。",
+      "脈衝影響與系統週期、方向、非線性等有關，不是一律控制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jack Baker：Near-Fault Ground Motions and Velocity Pulses，研究原文",
+        "url": "https://www.jackwbaker.com/Publications/Baker_%282007%29_Pulse_ID%2C_BSSA.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-494",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 494,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構性能與試驗",
+    "question": "兩件同尺寸側力試件以相同的最大變位和反覆載重程序評估，二者第一圈的力–位移面積類似。試件甲在後續數圈的迴圈逐漸變窄，峰力也下降；乙仍維持相近幅值。哪項是合理的紀錄判讀？",
+    "options": [
+      "只要第一圈相同，後續退化即可省略",
+      "保留分圈比較；甲表現出隨循環的耗能及承載退化，不能以第一圈代表",
+      "只要最大位移控制一致，兩試件累積耗能必相等",
+      "忽略力的歷程，僅用試件標稱強度即可復原所有迴圈"
+    ],
+    "answer": 1,
+    "solution": "滯迴面積代表一圈吸收的能量，峰力則反映該次最大抗力。兩件首圈接近，後續相同位移下甲的迴圈變窄且峰力下降，表示循環反應已退化；應分圈呈現，避免把首次曲線直接套到多次作用。",
+    "explanation": "滯迴面積代表一圈吸收的能量，峰力則反映該次最大抗力。兩件首圈接近，後續相同位移下甲的迴圈變窄且峰力下降，表示循環反應已退化；應分圈呈現，避免把首次曲線直接套到多次作用。",
+    "optionExplanations": [
+      "第一圈沒涵蓋實際發生的後續損傷與退化。",
+      "正確：以峰力與面積兩項對照各圈，能區分循環性能。",
+      "最大位移一致並不決定力–位移路徑與面積。",
+      "材料標稱強度不能重建試件的非線性回線。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 17-917-46v1：Nonlinear Structural Analysis，modeling cyclic behavior",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2017/NIST.GCR.17-917-46v1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-495",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 495,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地盤與地震反應",
+    "question": "兩基地的 Vs30 相近，但深部沉積盆地條件不同。兩站的實測水平／垂直頻譜比顯示明顯不同的峰位與頻帶。只問判讀概念，何者合理？",
+    "options": [
+      "Vs30相近仍可能有不同場址共振特性，應把頻譜資訊與深部資料合併判讀",
+      "Vs30相同可保證全頻帶放大量一致",
+      "水平／垂直頻譜比的峰一定是建築物主頻，與場址無關",
+      "把頻譜比每個值直接當作設計譜法定倍率即可，不需要驗證"
+    ],
+    "answer": 0,
+    "solution": "Vs30描述淺部30公尺等效走時，不包含所有深層阻抗對比或盆地幾何資訊。水平／垂直頻譜比可提示場址峰位與相對放大，但其來源及適用範圍仍需以場址剖面、微動或地震記錄比對。",
+    "explanation": "Vs30描述淺部30公尺等效走時，不包含所有深層阻抗對比或盆地幾何資訊。水平／垂直頻譜比可提示場址峰位與相對放大，但其來源及適用範圍仍需以場址剖面、微動或地震記錄比對。",
+    "optionExplanations": [
+      "正確：用兩種資訊互補，可解釋淺層指標相近仍有頻率差別。",
+      "固定的淺層平均無法描述全頻帶場址反應。",
+      "題設是場址觀測，不能直接認為是建物共振。",
+      "頻譜比是資料判讀工具，不能不經驗證直接代作設計倍率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USGS：Horizontal-to-vertical spectral ratios and site parameters",
+        "url": "https://www.usgs.gov/publications/horizontal-vertical-spectral-ratios-california-sites-open-source-database-and-data"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ];
