@@ -835,15 +835,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "manualTranscription": true,
-    "chapterDetail": "共線外力與零力桿",
-    "explanationSummary": "外力合力沿BC，只有BC受50 kN壓力。",
+    "chapterDetail": "先整體取矩，再用無外力節點找零力桿",
+    "explanationSummary": "選 B。40 kN 向左和 30 kN 向下的合力沿 B→C，只有 BC 傳力且受壓 50 kN。",
     "explanationBatch": "2026-12-07-95",
-    "solution": "對C取矩，B點30 kN向下與40 kN向左的力矩量值各為30×4＝40×3＝120 kN·m，方向相反，故D的垂直反力為零。A無外力且只有兩根非共線桿，AB、AC均無力；D亦無反力，BD、CD為零。B的外力合力為50 kN、指向C，BC受壓抵抗合力。",
+    "solution": "以逆時針為正，對 C 取矩：40×3−30×4＋4Dᵧ＝0，因此 Dᵧ＝0。A 沒有外力且兩桿 AB、AC 不共線，分別用水平與垂直平衡可得同為零；D 無反力，節點上 BD、CD 也不共線且都為零。可用整體平衡複核 Cₓ＝40 kN、Cᵧ＝30 kN。隔離 B，40 kN 向左、30 kN 向下沿 B→C，BC 必須把 B 往右上推，故 BC 受壓，量值 √(40²＋30²)＝50 kN。",
     "optionExplanations": [
-      "D反力由矩平衡得零。",
-      "其餘四桿由A、D節點判零。",
-      "AC是零力桿。",
-      "BD無支承反力，故無壓力。"
+      "30 kN 向下的矩會被 40 kN 向左的矩抵銷，不需 D 出現上向反力。",
+      "A 和 D 各提供一組零力桿；僅 BC 沿合力線承擔 50 kN 壓力。",
+      "A 無外力、AB 與 AC 各在不同方向，AC 不能有非零拉力。",
+      "Dᵧ＝0，D 的豎向平衡直接得到 BD 軸力為零，不是受壓。"
     ],
     "explanationSources": [
       {
@@ -860,6 +860,14 @@
       {
         "title": "MIT：桁架靜力、節點平衡",
         "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/3727c43985b09ce1601dc18850441542_05_trusses.pdf#page=2"
+      },
+      {
+        "title": "Engineering Statics：節點法與零力桿",
+        "url": "https://engineeringstatics.org/method-of-joints.html"
+      },
+      {
+        "title": "Engineering Statics §6.3.4：零力桿的節點判讀",
+        "url": "https://engineeringstatics.org/Chapter_06-trusses.html"
       }
     ]
   },

@@ -6377,15 +6377,24 @@
     "batch": "2026-11-02-09"
   },
   "105-environment-08": {
-    "solution": "採穩態完全混合，水蒸氣產生量G＝乾空氣質量流率×室內外含濕量差。差值0.01－0.005＝0.005kg/kg乾空氣，需乾空氣300kg/h；再依題定密度1.2kg/m³換得250m³/h，選 B。實際空氣密度與乾空氣質量換算須一致，且外氣必須較乾才有此除濕能力；內循環風不能直接替代新風。",
+    "solution": "室內視為穩態完全混合，進排氣的乾空氣量相等。題目的 kg/kg 讀作每公斤乾空氣的含濕比，不能直接當 kg/m³。外氣進入 0.005、排出的室內氣流帶走 0.010，每公斤乾空氣淨帶走 0.005 kg 水。平衡室內產生的 1.5 kg/h，乾空氣質量流率為 1.5÷0.005＝300 kg/h；依本題近似，把 1.2 kg/m³ 當作換算乾空氣流率的密度，得到 250 m³/h。實務應使用一致的乾空氣質量基準，且內循環風不能代替排濕所需的室外空氣。若外氣不比室內乾，單靠提高外氣量不會完成題目的除濕需求。",
     "optionExplanations": [
-      "A 25少了十倍。",
-      "B 1.5/(1.2×0.005)＝250，正確。",
-      "C 120不符水氣質量平衡。",
-      "D 300為所需乾空氣質量流率數值，非體積流量。"
+      "25 m³/h 對應 30 kg/h 乾空氣，只帶走 0.15 kg/h 水，少十倍。",
+      "250×1.2×0.005＝1.5 kg/h，正好平衡室內水蒸氣。",
+      "120 m³/h 只帶走 0.72 kg/h，無法維持穩態條件。",
+      "300 是乾空氣的 kg/h，而題目求體積流率；若當成 m³/h 會帶走 1.8 kg/h。"
     ],
     "memoryTip": "除濕換氣先做水氣質量平衡，再用密度換體積。",
-    "batch": "2026-11-02-09"
+    "batch": "2026-11-02-09",
+    "answerIndex": 1,
+    "chapterDetail": "水蒸氣穩態平衡：含濕比與換氣量是不同量",
+    "explanationSummary": "選 B。先求出乾空氣 300 kg/h，再依題定密度換算為 250 m³/h。",
+    "extraSources": [
+      {
+        "title": "ASHRAE Handbook：濕空氣含濕比與乾空氣質量基準",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch01/F25_Ch01_si.aspx"
+      }
+    ]
   },
   "105-environment-09": {
     "solution": "風壓係數Cp為表面相對參考靜壓的壓差Δp，除以參考動壓ρU²/2，故Cp＝Δp/(0.5ρU²)，選 A。它為無因次數，可正可負，表示局部壓力相對基準的高低；參考高度、風速與壓力基準須一致，不能把某位置的係數不加條件套用所有建築。",
@@ -39680,20 +39689,28 @@
   "97-structure-14": {
     "answerIndex": 1,
     "chapter": "結構力學",
-    "chapterDetail": "共線外力與零力桿",
-    "explanationSummary": "外力合力沿BC，只有BC受50 kN壓力。",
-    "solution": "對C取矩，B點30 kN向下與40 kN向左的力矩量值各為30×4＝40×3＝120 kN·m，方向相反，故D的垂直反力為零。A無外力且只有兩根非共線桿，AB、AC均無力；D亦無反力，BD、CD為零。B的外力合力為50 kN、指向C，BC受壓抵抗合力。",
+    "chapterDetail": "先整體取矩，再用無外力節點找零力桿",
+    "explanationSummary": "選 B。40 kN 向左和 30 kN 向下的合力沿 B→C，只有 BC 傳力且受壓 50 kN。",
+    "solution": "以逆時針為正，對 C 取矩：40×3−30×4＋4Dᵧ＝0，因此 Dᵧ＝0。A 沒有外力且兩桿 AB、AC 不共線，分別用水平與垂直平衡可得同為零；D 無反力，節點上 BD、CD 也不共線且都為零。可用整體平衡複核 Cₓ＝40 kN、Cᵧ＝30 kN。隔離 B，40 kN 向左、30 kN 向下沿 B→C，BC 必須把 B 往右上推，故 BC 受壓，量值 √(40²＋30²)＝50 kN。",
     "optionExplanations": [
-      "D反力由矩平衡得零。",
-      "其餘四桿由A、D節點判零。",
-      "AC是零力桿。",
-      "BD無支承反力，故無壓力。"
+      "30 kN 向下的矩會被 40 kN 向左的矩抵銷，不需 D 出現上向反力。",
+      "A 和 D 各提供一組零力桿；僅 BC 沿合力線承擔 50 kN 壓力。",
+      "A 無外力、AB 與 AC 各在不同方向，AC 不能有非零拉力。",
+      "Dᵧ＝0，D 的豎向平衡直接得到 BD 軸力為零，不是受壓。"
     ],
     "batch": "2026-12-07-95",
     "extraSources": [
       {
         "title": "MIT：桁架靜力、節點平衡",
         "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/3727c43985b09ce1601dc18850441542_05_trusses.pdf#page=2"
+      },
+      {
+        "title": "Engineering Statics：節點法與零力桿",
+        "url": "https://engineeringstatics.org/method-of-joints.html"
+      },
+      {
+        "title": "Engineering Statics §6.3.4：零力桿的節點判讀",
+        "url": "https://engineeringstatics.org/Chapter_06-trusses.html"
       }
     ]
   },
@@ -39760,20 +39777,24 @@
   "100-structure-29": {
     "answerIndex": 2,
     "chapter": "結構力學",
-    "chapterDetail": "半圓三鉸拱彎矩圖",
-    "explanationSummary": "水平投影均載下，圖形兩半拱張力側在外緣，三鉸都回到零。",
-    "solution": "按題圖取半圓拱、半徑R＝L/2。簡支參考梁M₀＝wx(L−x)/2，拱頂零矩給出H＝wL²/(8R)。截面矩M＝M₀−Hy；拱軸比對應零矩拋物線高，故除了三個鉸處，兩半拱為負彎矩、張力側在外緣。",
+    "chapterDetail": "三鉸拱彎矩圖：半圓與對應壓力線的關係",
+    "explanationSummary": "選 C。兩拱腳和拱頂皆為鉸、彎矩都為零；半圓拱介於三鉸之間的張力側在外緣。",
+    "solution": "依原圖把拱視為半圓，半徑 R、跨距 L＝2R，均布載重 w 按水平投影長度計。簡支梁參考矩 M₀＝wx(L−x)/2，拱頂 M＝0 得水平推力 H＝wL²/(8R)。拱任一截面 M＝M₀−Hy。以 x＝L/4 為例，半圓拱軸 y＝√3R/2≈0.866R，而 M₀/H＝0.75R，所以 M<0，取上緣（拱外側）為拉力側。對 x∈(0,L)，設 t＝x(L−x)/R²，除拱頂外有 0<t<1，半圓高度 R√t 大於壓力線高度 Rt，兩半拱皆有同號彎矩。",
     "optionExplanations": [
-      "在拱頂仍有非零圖形且側向不吻合。",
-      "拱頂有非零彎矩，與內鉸矛盾。",
-      "三鉸皆零且兩半拱張力側在外。",
-      "未使三個鉸點回零。"
+      "圖 A 在拱腳和拱頂仍畫出幅度，違反三個鉸都不傳彎矩。",
+      "圖 B 拱腳可收零，但拱頂未收零，與內鉸條件矛盾。",
+      "三處鉸均收零；其餘畫在半圓拱兩側外緣，符合 M₀−Hy 的符號。",
+      "圖 D 的兩拱腳與拱頂均仍有圖幅，未在任一鉸收零。"
     ],
     "batch": "2026-12-07-95",
     "extraSources": [
       {
         "title": "University of Michigan：三鉸拱反力與零彎矩",
         "url": "https://structures1.tcaup.umich.edu/lectures/2022/Lec13/314F22_13_3H_Arches.pdf#page=2"
+      },
+      {
+        "title": "Felix Udoeyo《Structural Analysis》：三鉸拱 M₀−Hy",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%3A_Chapters/1.06%3A_Arches_and_Cables"
       }
     ]
   },

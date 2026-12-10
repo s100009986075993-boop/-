@@ -2034,15 +2034,15 @@
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "半圓三鉸拱彎矩圖",
-    "explanationSummary": "水平投影均載下，圖形兩半拱張力側在外緣，三鉸都回到零。",
+    "chapterDetail": "三鉸拱彎矩圖：半圓與對應壓力線的關係",
+    "explanationSummary": "選 C。兩拱腳和拱頂皆為鉸、彎矩都為零；半圓拱介於三鉸之間的張力側在外緣。",
     "explanationBatch": "2026-12-07-95",
-    "solution": "按題圖取半圓拱、半徑R＝L/2。簡支參考梁M₀＝wx(L−x)/2，拱頂零矩給出H＝wL²/(8R)。截面矩M＝M₀−Hy；拱軸比對應零矩拋物線高，故除了三個鉸處，兩半拱為負彎矩、張力側在外緣。",
+    "solution": "依原圖把拱視為半圓，半徑 R、跨距 L＝2R，均布載重 w 按水平投影長度計。簡支梁參考矩 M₀＝wx(L−x)/2，拱頂 M＝0 得水平推力 H＝wL²/(8R)。拱任一截面 M＝M₀−Hy。以 x＝L/4 為例，半圓拱軸 y＝√3R/2≈0.866R，而 M₀/H＝0.75R，所以 M<0，取上緣（拱外側）為拉力側。對 x∈(0,L)，設 t＝x(L−x)/R²，除拱頂外有 0<t<1，半圓高度 R√t 大於壓力線高度 Rt，兩半拱皆有同號彎矩。",
     "optionExplanations": [
-      "在拱頂仍有非零圖形且側向不吻合。",
-      "拱頂有非零彎矩，與內鉸矛盾。",
-      "三鉸皆零且兩半拱張力側在外。",
-      "未使三個鉸點回零。"
+      "圖 A 在拱腳和拱頂仍畫出幅度，違反三個鉸都不傳彎矩。",
+      "圖 B 拱腳可收零，但拱頂未收零，與內鉸條件矛盾。",
+      "三處鉸均收零；其餘畫在半圓拱兩側外緣，符合 M₀−Hy 的符號。",
+      "圖 D 的兩拱腳與拱頂均仍有圖幅，未在任一鉸收零。"
     ],
     "explanationSources": [
       {
@@ -2059,6 +2059,10 @@
       {
         "title": "University of Michigan：三鉸拱反力與零彎矩",
         "url": "https://structures1.tcaup.umich.edu/lectures/2022/Lec13/314F22_13_3H_Arches.pdf#page=2"
+      },
+      {
+        "title": "Felix Udoeyo《Structural Analysis》：三鉸拱 M₀−Hy",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%3A_Chapters/1.06%3A_Arches_and_Cables"
       }
     ]
   },
