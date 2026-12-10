@@ -159052,5 +159052,3709 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1163",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1163,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後置錨栓母體材別識別",
+    "question": "設備支架的核准錨栓資料只適用實心混凝土。放樣發現施工區有一段外觀相近的粉刷牆，原圖顯示它是空心砌體。何者適當？",
+    "options": [
+      "確認實際母體及其適用認列，不能把粉刷外觀當實心混凝土證據",
+      "用相同錨栓直徑便可涵蓋所有材別",
+      "只要看到砂漿灰色就可越過母體查驗",
+      "粉刷做平後兩種母體完全等效"
+    ],
+    "answer": 0,
+    "solution": "後置錨栓的承載和破壞型態取決於實際承載母體。粉刷層只反映可見表面，不能證明後面是實心混凝土、填實砌體或空心構造。應先用核准資料與適當現地驗證釐清母體，確認錨栓證明有涵蓋，再依照專案程序核准實際配置。",
+    "explanation": "後置錨栓的承載和破壞型態取決於實際承載母體。粉刷層只反映可見表面，不能證明後面是實心混凝土、填實砌體或空心構造。應先用核准資料與適當現地驗證釐清母體，確認錨栓證明有涵蓋，再依照專案程序核准實際配置。",
+    "optionExplanations": [
+      "正確：以母體真實材別對照產品適用範圍",
+      "錨栓尺寸不等於不同基材都能使用",
+      "砂漿色澤不構成母體辨識依據",
+      "外觀相同不改變母體內部形狀和強度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 05 05 20：後置式混凝土與砌體錨栓安裝查驗",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-05-05-20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1164",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1164,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後置錨栓定位與鋼筋避讓",
+    "question": "放樣後的核准錨孔位置和掃描出的既有主筋重合，還未鑽孔。工班擬把錨孔向板邊挪動以避筋，原圖未留可移動範圍。何者合宜？",
+    "options": [
+      "留存掃描與放樣結果，按設計核准重新確認錨位、邊距及支架介面",
+      "先鑽到碰筋再決定是否調整",
+      "只要新孔避開掃描標記，就不必查固定件位置",
+      "由施工班任意移動即可，邊距不受影響"
+    ],
+    "answer": 0,
+    "solution": "掃描結果顯示原錨位可能影響既有主筋，不能直接鑽穿；但挪孔也會改變距自由邊、鄰錨、支架孔位及承載方向。應在不可逆鑽孔前保留定位證據，由有權限的相關專業按實際配置重新確認，取得可施工的核准錨位，避免從一種風險換成另一種未評估風險。",
+    "explanation": "掃描結果顯示原錨位可能影響既有主筋，不能直接鑽穿；但挪孔也會改變距自由邊、鄰錨、支架孔位及承載方向。應在不可逆鑽孔前保留定位證據，由有權限的相關專業按實際配置重新確認，取得可施工的核准錨位，避免從一種風險換成另一種未評估風險。",
+    "optionExplanations": [
+      "正確：先避既有筋，並正式核對改位後條件",
+      "碰筋才停已有損傷風險，應事先協調",
+      "避筋只是新位置可用的一項條件",
+      "移位可能直接改變邊距及群錨配置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 05 05 20：後置式混凝土與砌體錨栓安裝查驗",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-05-05-20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1165",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1165,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後置錨栓群邊距換算",
+    "question": "一支錨栓的邊距以錨心至混凝土自由邊計，原放樣為 86 mm。因避開預埋物，移動 14 mm 朝自由邊；題定核准最小邊距 80 mm，忽略施工允差。現場何者正確？",
+    "options": [
+      "移位後為 80 mm，恰好合格",
+      "移位後還有 86 mm，合格",
+      "移位後為 100 mm，合格",
+      "移位後為 72 mm，不合格"
+    ],
+    "answer": 3,
+    "solution": "題意的邊距是中心到自由邊的最短量值，往該邊移動十四毫米會讓原八十六毫米減少同樣的量，剩七十二毫米。與最小要求八十比較，仍短八毫米，不能因單看是否避開預埋件就放行。應把改位後的實際尺寸交回設計核准的範圍查核。",
+    "explanation": "題意的邊距是中心到自由邊的最短量值，往該邊移動十四毫米會讓原八十六毫米減少同樣的量，剩七十二毫米。與最小要求八十比較，仍短八毫米，不能因單看是否避開預埋件就放行。應把改位後的實際尺寸交回設計核准的範圍查核。",
+    "optionExplanations": [
+      "將核准最小值當作已實施數值",
+      "不計移位造成的邊距變化",
+      "將朝邊移動誤作遠離自由邊",
+      "正確：方向與差值均正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 05 05 20 §3.3：後置錨栓現場檢查與拉拔查驗",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-05-05-20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1166",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1166,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑽孔深度與可認列埋置",
+    "question": "查核一支後置錨栓時，鑽孔深度紀錄 125 mm。由止入記號查得錨栓本體實際進入混凝土 94 mm，核准嵌入深度至少 100 mm；不計墊層。何者正確？",
+    "options": [
+      "以可核實的實際嵌入判定，94 mm 不足",
+      "以 125 mm 算合格，反正孔深較大",
+      "只要螺帽套得上，即可不比較嵌入深度",
+      "以兩個長度平均後認定合格"
+    ],
+    "answer": 0,
+    "solution": "鑽孔深度表示預留空間，不一定等於錨栓在承載母體中真正插入的長度。若能確認實際錨栓本體只有九十四毫米進入母體，就不能以較長的孔深代替核准的有效嵌入要求。應標記短少六毫米的缺失，依核准程序判定進一步處置。",
+    "explanation": "鑽孔深度表示預留空間，不一定等於錨栓在承載母體中真正插入的長度。若能確認實際錨栓本體只有九十四毫米進入母體，就不能以較長的孔深代替核准的有效嵌入要求。應標記短少六毫米的缺失，依核准程序判定進一步處置。",
+    "optionExplanations": [
+      "正確：以實測嵌入及核准門檻作比較",
+      "孔深是空間尺寸，不證明錨栓達到同深度",
+      "螺帽能裝不代表承載母體內已到指定深度",
+      "平均這兩項沒有設計或驗收意義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 05 05 20 §3.3：後置錨栓現場檢查與拉拔查驗",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-05-05-20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1167",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1167,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "錨栓藥劑批號與個別配置追溯",
+    "question": "工地同日使用兩批外觀相似的黏著劑。收到一批的出貨疑義通知，但施工記錄只有總支數，未能確定該批用在哪幾個位置。應怎麼處理？",
+    "options": [
+      "只用試驗合格的一支即可替所有批次解疑",
+      "把疑義批出貨單移除就能完成驗收",
+      "只要筒身顏色相同，任何批次有效性都完全相同",
+      "擴查當日相關位置，補核實的批號與錨栓區位對照，不自行假定疑義批未使用"
+    ],
+    "answer": 3,
+    "solution": "批號有助將產品狀態及處置精確限縮到應檢查的錨栓。當現有記錄無法建立批號與位置的關聯時，不能自行宣布某區未用到，應保留收料、剩餘包裝及施工時段等客觀資料，按程序查明範圍並決定相應產品與已安裝件處置。",
+    "explanation": "批號有助將產品狀態及處置精確限縮到應檢查的錨栓。當現有記錄無法建立批號與位置的關聯時，不能自行宣布某區未用到，應保留收料、剩餘包裝及施工時段等客觀資料，按程序查明範圍並決定相應產品與已安裝件處置。",
+    "optionExplanations": [
+      "單支合格不能復原全部的用料對照",
+      "移除出貨單會破壞追溯證據",
+      "外觀一致不代表有效性或儲存經歷相同",
+      "正確：誠實界定未確認範圍及重新建立追溯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 05 05 20：後置式混凝土與砌體錨栓安裝查驗",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-05-05-20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1168",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1168,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "黏著錨栓儲存溫度偏差",
+    "question": "某批錨栓膠材保存期限尚未到，但到貨後數日的實測儲存記錄超出核准產品資料所列的範圍，狀態不明。接下來怎麼辦？",
+    "options": [
+      "只有期限是有效性依據，溫度可忽略",
+      "以更大的注膠量抵銷可能劣化",
+      "保留偏差紀錄及批號，隔離待確認，依製造商與核准品質程序判定使用或退換",
+      "把未開封的筒重新放回合適環境後必能恢復原性能"
+    ],
+    "answer": 2,
+    "solution": "保存期限成立的前提通常包含產品規定的儲放及搬運條件。若已有溫度超限證據，即使尚未到期也不能單由包裝日期宣布合格。須隔離存料並保持批號和異常時段可追溯，依產品及工程程序取得使用判定，不用增量或自行回溫掩蓋偏差。",
+    "explanation": "保存期限成立的前提通常包含產品規定的儲放及搬運條件。若已有溫度超限證據，即使尚未到期也不能單由包裝日期宣布合格。須隔離存料並保持批號和異常時段可追溯，依產品及工程程序取得使用判定，不用增量或自行回溫掩蓋偏差。",
+    "optionExplanations": [
+      "期限不能單獨涵蓋異常儲放",
+      "加量不能證明材料本質性能已恢復",
+      "正確：先保留狀態並尋求核准依據",
+      "回到規定環境不會自動消除曾發生的劣化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 05 05 20：後置式混凝土與砌體錨栓安裝查驗",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-05-05-20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1169",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1169,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "錨栓驗證批與抽樣意義",
+    "question": "核准計畫規定每一施工區的錨栓抽樣至少為該區安裝量 10%，不足一支進位。甲區 26 支，乙區 14 支，兩區不能借用抽樣。至少各抽幾支？",
+    "options": [
+      "甲 2、乙 2",
+      "兩區抽 4 支即可，不用區分",
+      "甲 3、乙 2",
+      "甲 3、乙 1"
+    ],
+    "answer": 2,
+    "solution": "應分別以每區數量乘百分之十，得到甲二點六支及乙一點四支，再按最小抽樣量都上取整為甲三、乙二。若把四十支集中求百分之十只得四支，與各區均達最低比例的題意不同，不能將某區多做的試驗移作另一區的證據。",
+    "explanation": "應分別以每區數量乘百分之十，得到甲二點六支及乙一點四支，再按最小抽樣量都上取整為甲三、乙二。若把四十支集中求百分之十只得四支，與各區均達最低比例的題意不同，不能將某區多做的試驗移作另一區的證據。",
+    "optionExplanations": [
+      "甲區不足核准最低抽樣量",
+      "總數法忽略分區計畫與各自上取整",
+      "正確：兩區各算並獨立進位",
+      "乙區不足核准最低抽樣量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 05 05 20 §3.3：後置錨栓現場檢查與拉拔查驗",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-05-05-20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1170",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1170,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後置錨栓驗證荷重目的",
+    "question": "一支核准後置錨栓按工程計畫完成指定的驗證荷重而無異常，工班欲把該荷重直接列為錨栓的破壞極限。哪項適當？",
+    "options": [
+      "可直接由一支驗證結果取消後續檢驗",
+      "驗證荷重等於所有相同錨栓的破壞荷重",
+      "只可說明該支符合既定驗證條件，不能把未破壞的驗證荷重當極限",
+      "未破壞即表示該荷重就是極限"
+    ],
+    "answer": 2,
+    "solution": "驗證試驗是在核准的指定荷重及允收方式下確認施工品質，並非把構件加載至破壞以取得極限能力。達到驗證值而未出現超限，最多證明該支在該次試驗條件下符合判準，不能推定極限就在此值，更不能一概移用到其他未測部位。",
+    "explanation": "驗證試驗是在核准的指定荷重及允收方式下確認施工品質，並非把構件加載至破壞以取得極限能力。達到驗證值而未出現超限，最多證明該支在該次試驗條件下符合判準，不能推定極限就在此值，更不能一概移用到其他未測部位。",
+    "optionExplanations": [
+      "後續抽驗應依原計畫判定",
+      "不同個體和安裝狀況在試驗中未被同時確認",
+      "正確：正確區分驗證荷重和試體破壞荷重",
+      "沒有破壞結果不能界定極限值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 05 05 20 §3.3：後置錨栓現場檢查與拉拔查驗",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-05-05-20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1171",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1171,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "機械錨栓與特定介面裝配",
+    "question": "支架上的某機械錨栓按核准圖需配原指定墊圈。新供貨尺寸相近但未提供該配套的認列資料，工班認為只要螺帽能套上即可。哪項適當？",
+    "options": [
+      "對照核准組件與實際裝配，不能以螺帽可旋緊證明替代墊圈等效",
+      "把核准圖的墊圈註記刪掉即完成變更",
+      "同直徑或同色就可不比對機能",
+      "只量支架外觀，不查錨件套組的實際裝配"
+    ],
+    "answer": 0,
+    "solution": "錨栓組件所用墊圈可能影響壓力分布、孔口配合、鎖固或產品認列的配置。螺帽可以旋入只是基本的幾何相容，不能證明其他組件一併符合核准性能。應依評估資料和詳圖逐一核對配套與替代許可，再納入現場查驗。",
+    "explanation": "錨栓組件所用墊圈可能影響壓力分布、孔口配合、鎖固或產品認列的配置。螺帽可以旋入只是基本的幾何相容，不能證明其他組件一併符合核准性能。應依評估資料和詳圖逐一核對配套與替代許可，再納入現場查驗。",
+    "optionExplanations": [
+      "正確：確認組件配套而非只看一項配合",
+      "刪字不能使實物獲准替代",
+      "一項尺寸相同不代表全部功能相同",
+      "外觀不足辨認核准的組件搭配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 05 05 20：後置式混凝土與砌體錨栓安裝查驗",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-05-05-20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1172",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1172,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑽孔方式變更與評估文件",
+    "question": "核准產品資料對某基材與鑽孔方式有適用說明。工班因施工方便改用另一種會讓孔壁形貌不同的方式，孔徑量得相同。何者合理？",
+    "options": [
+      "額外塗漆孔邊即可確認性能",
+      "孔徑相同即可判為同工法，無需追查",
+      "任何孔壁差異都一定增加錨固能力",
+      "應核對新鑽孔方式是否在認列範圍及其配套條件，不能以孔徑相同替代"
+    ],
+    "answer": 3,
+    "solution": "鑽孔方式不同可能造成不同的孔壁形貌、殘留與施工介面，而產品評估的適用性含有相對應的工法條件。只核對孔徑不能驗證整套施工程序仍等效。應在續作前對照核准文件決定是否可使用替代方式，並確認所需的查驗或修正程序。",
+    "explanation": "鑽孔方式不同可能造成不同的孔壁形貌、殘留與施工介面，而產品評估的適用性含有相對應的工法條件。只核對孔徑不能驗證整套施工程序仍等效。應在續作前對照核准文件決定是否可使用替代方式，並確認所需的查驗或修正程序。",
+    "optionExplanations": [
+      "塗漆不會證明孔壁工法已獲認列",
+      "孔徑只是可能影響性能的條件之一",
+      "孔壁改變也可能降低或影響錨固性能",
+      "正確：驗證產品適用的工法與實際施工一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 05 05 20 §3.3：後置錨栓現場檢查與拉拔查驗",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-05-05-20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1173",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1173,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "錨栓試驗儀表與臨時反力座",
+    "question": "現地驗證時荷重讀數已達要求，但反力架可見滑移，位移計座又固定在同一個移動架上。如何看待本次位移數據？",
+    "options": [
+      "因為集中荷重已達，所以位移一定正確",
+      "應辨認反力架移動對基準的影響，依合適且核准的量測條件再確認",
+      "只需把位移讀值乘上某固定比率，就可忽略架子滑移",
+      "讀值有小數就表示可信"
+    ],
+    "answer": 1,
+    "solution": "位移計量得的是錨栓測點和計座之間的相對運動。計座若隨反力架滑移，結果可能混入架子的位移，而不是錨栓相對穩定母體的真實反應。即使荷重資料確實達到某值，也不能替代位移基準的可靠性，應查裝置和需要重新驗證的範圍。",
+    "explanation": "位移計量得的是錨栓測點和計座之間的相對運動。計座若隨反力架滑移，結果可能混入架子的位移，而不是錨栓相對穩定母體的真實反應。即使荷重資料確實達到某值，也不能替代位移基準的可靠性，應查裝置和需要重新驗證的範圍。",
+    "optionExplanations": [
+      "荷重符合不能證明位移量測可信",
+      "正確：直接檢查並控制量測的基準問題",
+      "未知反力架運動不能靠任意倍數修正",
+      "資料精密不表示參考基準正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 05 05 20 §3.3：後置錨栓現場檢查與拉拔查驗",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-05-05-20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1174",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1174,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "狹縫錨固接頭的實測間距",
+    "question": "核准計畫要求兩根後置錨栓中心間距至少 90 mm，實測孔口相向最近邊緣距離為 68 mm。兩孔直徑皆 18 mm，同一直線且無其他偏移。只算中心距與判定，何者正確？",
+    "options": [
+      "中心距 90 mm，恰合格",
+      "中心距 68 mm，不合格",
+      "中心距 104 mm，合格",
+      "中心距 86 mm，不合格"
+    ],
+    "answer": 3,
+    "solution": "兩孔中心距是兩孔近邊之間的淨距加上左右各一個半徑。每孔半徑九毫米，因此中心距為六十八加九加九，即八十六毫米，距九十毫米最小值尚少四毫米。應按核准採用的中心距定義換算，不能用孔口淨距或兩個完整直徑替代。",
+    "explanation": "兩孔中心距是兩孔近邊之間的淨距加上左右各一個半徑。每孔半徑九毫米，因此中心距為六十八加九加九，即八十六毫米，距九十毫米最小值尚少四毫米。應按核准採用的中心距定義換算，不能用孔口淨距或兩個完整直徑替代。",
+    "optionExplanations": [
+      "使用核准限值當量測結果",
+      "此值只是孔邊之間的淨距",
+      "誤把兩個直徑都加進去",
+      "正確：以兩半徑把孔邊距換成中心距正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 05 05 20 §3.3：後置錨栓現場檢查與拉拔查驗",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-05-05-20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1175",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1175,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "穿孔裝配與錨件有效伸出",
+    "question": "一根已按核准程序安裝的錨件伸出母體表面 42 mm。新支架與指定墊圈合占 27 mm，題設在兩者外仍須留至少 18 mm 的有效可用長度。何者正確？",
+    "options": [
+      "只剩 15 mm，仍短 3 mm",
+      "剩 69 mm，已符合",
+      "剩 18 mm，剛好符合",
+      "剩 27 mm，已符合"
+    ],
+    "answer": 0,
+    "solution": "有效伸出須以實際裝配後的母體表面為量測基準。原本伸出四十二毫米，裝上支架與指定墊圈共占二十七毫米，最後只剩十五毫米；與核准要求的十八毫米比少三毫米。只能在正式確認的配套或改法下處理，不宜自行減掉配件來補足。",
+    "explanation": "有效伸出須以實際裝配後的母體表面為量測基準。原本伸出四十二毫米，裝上支架與指定墊圈共占二十七毫米，最後只剩十五毫米；與核准要求的十八毫米比少三毫米。只能在正式確認的配套或改法下處理，不宜自行減掉配件來補足。",
+    "optionExplanations": [
+      "正確：從伸出長度扣使用中的厚度再比對限值",
+      "裝配占用長度應扣不是加",
+      "把要求值直接當作量測值",
+      "二十七是支架及墊圈所占厚度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 05 05 20：後置式混凝土與砌體錨栓安裝查驗",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-05-05-20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1176",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1176,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "安裝中未見證的隱蔽錨件項目",
+    "question": "某處核准特別檢查計畫規定在施工中查核特定隱蔽程序。如今錨栓已完成，施工端只提供螺桿露出部位的照片。何者較合理？",
+    "options": [
+      "用另一棟樓同樣產品的安裝照片即可代替",
+      "把後來照片往前標日期即可補足程序",
+      "照片僅支持可見狀態，依計畫處置未有證據的隱蔽查驗項，不直接補簽",
+      "只要螺桿垂直，所有隱蔽程序均可推定通過"
+    ],
+    "answer": 2,
+    "solution": "完工照片可以記錄還看得到的螺桿或支架，但不能證明安裝過程每個隱蔽條件曾被適當執行。既然核准計畫要求在施工時查核，欠缺的證據應如實標明，依核准程序決定是否有其他可靠資料及該如何補充，不可替未見證事件補簽。",
+    "explanation": "完工照片可以記錄還看得到的螺桿或支架，但不能證明安裝過程每個隱蔽條件曾被適當執行。既然核准計畫要求在施工時查核，欠缺的證據應如實標明，依核准程序決定是否有其他可靠資料及該如何補充，不可替未見證事件補簽。",
+    "optionExplanations": [
+      "另一處相同產品不構成本處施工證據",
+      "時間記錄應真實，不能倒填",
+      "正確：把可見及欠證據處按程序區分處置",
+      "螺桿垂直不會顯示原孔狀態或其他隱蔽作業"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 05 05 20 §3.3：後置錨栓現場檢查與拉拔查驗",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-05-05-20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1177",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1177,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "錨栓群內單點失效的處置",
+    "question": "同一支架共四支錨栓，其中一支按查驗表明確不合格。工班認為另外三支外觀都好，可以直接把缺失的一支從清單刪除。何項適當？",
+    "options": [
+      "其餘三支外觀合格即可認定荷載完全均分",
+      "自動採四支設計容量的四分之三作正式允收，不需重新查核",
+      "只把不合格支的顏色改掉，就可視為支架已通過",
+      "保留缺失與群位置，依核准設計評估整組載重分配及處置"
+    ],
+    "answer": 3,
+    "solution": "一個錨栓組的工作方式可能同時受拉力、偏心、剪力和支架變形控制。刪除一支會改變剩餘錨件的位置與分擔，不能只從支數取線性比例推論。應留下不符點位置和該組的配置，依核准程序評估修正，再按整組條件確認是否可用。",
+    "explanation": "一個錨栓組的工作方式可能同時受拉力、偏心、剪力和支架變形控制。刪除一支會改變剩餘錨件的位置與分擔，不能只從支數取線性比例推論。應留下不符點位置和該組的配置，依核准程序評估修正，再按整組條件確認是否可用。",
+    "optionExplanations": [
+      "外觀不保證力的分配或群效應",
+      "缺一支常會改變偏心，非簡單照比例",
+      "顏色不會修復不符合狀況",
+      "正確：同時保留缺失證據及整組受力評估"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 05 05 20 §3.3：後置錨栓現場檢查與拉拔查驗",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-05-05-20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1178",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1178,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "盲側防水先後工序與可及性",
+    "question": "地下室一側緊鄰地界，正式牆外側澆置後無法接近。核准採盲側預鋪防水，廠商卻想等牆體完成後再從室內貼同型膜材，稱材料相同。何者適當？",
+    "options": [
+      "只要牆澆完表面乾燥，任何系統即可相互取代",
+      "同一膜材貼內、外側在任何情況必等效",
+      "保留核准的膜層位置及與新澆混凝土的界面，變更須重新評估",
+      "從室內施工離水更近，所以不用核對構造方式"
+    ],
+    "answer": 2,
+    "solution": "盲側預鋪的核心不是材料名稱而已，而是外側不可回到的條件下，先把膜置於指定位置，之後形成其與正式牆體的接合。改從室內貼設會改變膜層位置、接觸條件、穿孔與水壓路徑，不能直接用同一產品替換整個設計。",
+    "explanation": "盲側預鋪的核心不是材料名稱而已，而是外側不可回到的條件下，先把膜置於指定位置，之後形成其與正式牆體的接合。改從室內貼設會改變膜層位置、接觸條件、穿孔與水壓路徑，不能直接用同一產品替換整個設計。",
+    "optionExplanations": [
+      "表面乾不能證明兩種系統等效",
+      "內外側牽涉不同構造模型及水路",
+      "正確：將材料與實際位置、先後介面共同查核",
+      "由室內可施工不表示既有構法適用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GCP Applied Technologies｜PREPRUFE 300R/160R 預鋪防水：產品及施工查驗",
+        "url": "https://th.gcpat.com/en-gb/solutions/products/preprufe-pre-applied-waterproofing-solutions/preprufe-300r-160r"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1179",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1179,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "盲側膜面朝向與新澆混凝土",
+    "question": "核准的盲側防水有一面供指定的背側支承，另一面要和新鮮混凝土接觸。入場標誌已清楚，但有一道膜反向安放。澆置前應如何判斷？",
+    "options": [
+      "確認膜的實際朝向並按核准工法修正，不能以日後牆會壓住取代接合面",
+      "澆置後壓力可把兩側功能自動交換",
+      "只在反向區表面增加一層不明材質即可放行",
+      "膜外觀同色時，任一面都等效"
+    ],
+    "answer": 0,
+    "solution": "預鋪膜各面可能負有承托、防水、搭接及與混凝土結合等不同功能。反向安裝即使外表看似可固定，仍可能讓接合面沒有接觸到預定的混凝土。應在這道膜仍能接近時依卷材標示和核准剖面確認，不能以澆置壓力作為替代。",
+    "explanation": "預鋪膜各面可能負有承托、防水、搭接及與混凝土結合等不同功能。反向安裝即使外表看似可固定，仍可能讓接合面沒有接觸到預定的混凝土。應在這道膜仍能接近時依卷材標示和核准剖面確認，不能以澆置壓力作為替代。",
+    "optionExplanations": [
+      "正確：在新增不可逆澆置前改回正確介面",
+      "壓力不會讓材料各面的用途相互交換",
+      "未知材料可能反而阻礙預定接合",
+      "外觀相同不能證明兩面的功能相等"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GCP Applied Technologies｜PREPRUFE 300R/160R 預鋪防水：產品及施工查驗",
+        "url": "https://th.gcpat.com/en-gb/solutions/products/preprufe-pre-applied-waterproofing-solutions/preprufe-300r-160r"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1180",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1180,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "盲側防水原有擋土面轉折",
+    "question": "預鋪防水的擋土背面在兩段支承之間有一個較大的開口及銳利突緣。承商希望用薄膜直接跨越、等新澆混凝土的壓力把膜撐平。怎樣處理合理？",
+    "options": [
+      "先按核准程序修整或補足基層承托與突緣保護，再查膜片是否連續",
+      "膜能遮住開口即可，背面不需要實體承托",
+      "只增加一片相同膜而不整理支承，必能承受全部澆置作用",
+      "用澆置壓力推平是指定的唯一檢查方法"
+    ],
+    "answer": 0,
+    "solution": "盲側膜的支承面須能讓膜平順安放且不致被不規則銳物損壞。開口較大時，柔性膜可能在澆置期間受局部推壓或刺穿，不能用外觀可覆蓋當成承托足夠。應先確認核准的基層修整、轉角保護及跨縫配套，再檢驗膜的施工。",
+    "explanation": "盲側膜的支承面須能讓膜平順安放且不致被不規則銳物損壞。開口較大時，柔性膜可能在澆置期間受局部推壓或刺穿，不能用外觀可覆蓋當成承托足夠。應先確認核准的基層修整、轉角保護及跨縫配套，再檢驗膜的施工。",
+    "optionExplanations": [
+      "正確：先把不適用的支承條件處理好",
+      "外觀遮蓋不能證明背面具足夠支承",
+      "疊加材料不等於重建背側承托路徑",
+      "以實際澆置壓力試錯可能導致隱藏破損"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GCP Applied Technologies｜PREPRUFE Plus 預鋪系統：搭接與混凝土施工介面",
+        "url": "https://th.gcpat.com/en-gb/solutions/products/preprufe-plus-pre-applied-waterproofing-membrane/preprufe-300r-plus-160r-plus"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1181",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1181,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "卷材釋離紙與指定搭接面",
+    "question": "某預鋪膜的搭接條有原廠標明應移除的保護紙。鋼筋綁紮前發現一段保護紙仍留在已重疊的片材之間。哪項適當？",
+    "options": [
+      "保護紙越多，搭接永久防水越安全",
+      "看得到片材重疊即代表內部已黏接",
+      "按配套確認保護紙移除與有效搭接，復查後再放行後續工序",
+      "只加重混凝土壓力便可證明搭接相連"
+    ],
+    "answer": 2,
+    "solution": "搭接的幾何重疊和界面已達成預定接合是兩件事。設計要求移除的保護紙若仍位在兩片之間，可能成為隔離層。應先依製造商核准程序確認受影響的搭接段如何修正，再用可見狀態核對，不能把已重疊的外觀等同已接合。",
+    "explanation": "搭接的幾何重疊和界面已達成預定接合是兩件事。設計要求移除的保護紙若仍位在兩片之間，可能成為隔離層。應先依製造商核准程序確認受影響的搭接段如何修正，再用可見狀態核對，不能把已重疊的外觀等同已接合。",
+    "optionExplanations": [
+      "應移除的材料不宜永久留在接合面",
+      "重疊仍可被保護紙隔開",
+      "正確：確認幾何與接觸條件皆符合後放行",
+      "壓力不能代替指定的搭接介面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GCP Applied Technologies｜PREPRUFE Plus 預鋪系統：搭接與混凝土施工介面",
+        "url": "https://th.gcpat.com/en-gb/solutions/products/preprufe-plus-pre-applied-waterproofing-membrane/preprufe-300r-plus-160r-plus"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1182",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1182,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "盲側膜施工段交界保留量",
+    "question": "預鋪膜一段跨接兩次澆置。到停點時可供下一段搭接的保護尾料長 240 mm，靠端部的破損段合計須截除 65 mm。核准最小有效搭接長 180 mm。只看長度結果何者正確？",
+    "options": [
+      "剩 240 mm，足夠",
+      "剩 305 mm，足夠",
+      "剩 180 mm，恰好符合",
+      "剩 175 mm，短 5 mm"
+    ],
+    "answer": 3,
+    "solution": "下一階段真正能使用的是扣除破損及不得認列部分後的連續完整尾料。原有二百四十毫米減去須截除的六十五毫米，只餘一百七十五毫米，比目標一百八十毫米少五毫米。應在該尾料被澆置遮蔽以前依核准方式取得足夠連接配置。",
+    "explanation": "下一階段真正能使用的是扣除破損及不得認列部分後的連續完整尾料。原有二百四十毫米減去須截除的六十五毫米，只餘一百七十五毫米，比目標一百八十毫米少五毫米。應在該尾料被澆置遮蔽以前依核准方式取得足夠連接配置。",
+    "optionExplanations": [
+      "尚未扣除須截除的部分",
+      "錯把破損段加回可用長度",
+      "用核准下限取代現場計算",
+      "正確：以扣除不可用區後的搭接長度判定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GCP Applied Technologies｜PREPRUFE 300R/160R 預鋪防水：產品及施工查驗",
+        "url": "https://th.gcpat.com/en-gb/solutions/products/preprufe-pre-applied-waterproofing-solutions/preprufe-300r-160r"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1183",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1183,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鋪膜及鋼筋完成後再驗時點",
+    "question": "地下底板膜在鋼筋進場前檢查無損。鋼筋綁紮時搬運設備及支座在部分膜面堆置，已知作業狀況和前次查驗不同，即將澆置。何者合宜？",
+    "options": [
+      "前次無損已能永久代表膜的現況",
+      "只要承包商口頭同意沒事，就不必比對",
+      "按核准計畫重查可能被擾動的範圍，在澆置前完成必要紀錄與修復",
+      "等牆體和底板澆完後再從同一外側完整檢視即可"
+    ],
+    "answer": 2,
+    "solution": "防水膜的查驗結果反映受檢時點的狀況，鋼筋、墊具或搬運操作之後可能出現新的割傷、碰撞或界面偏移。澆置會使膜層失去原有的觀察條件，故應於覆蓋前確認受影響部位及紀錄，依核准工法修正並再查證。",
+    "explanation": "防水膜的查驗結果反映受檢時點的狀況，鋼筋、墊具或搬運操作之後可能出現新的割傷、碰撞或界面偏移。澆置會使膜層失去原有的觀察條件，故應於覆蓋前確認受影響部位及紀錄，依核准工法修正並再查證。",
+    "optionExplanations": [
+      "初驗沒有涵蓋之後的施工擾動",
+      "口頭敘述不能代替實際檢查及記錄",
+      "正確：在仍可觀察的停點處理已知風險",
+      "澆置後原先的外側可能無法全面接近"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GCP Applied Technologies｜PREPRUFE 300R/160R 預鋪防水：產品及施工查驗",
+        "url": "https://th.gcpat.com/en-gb/solutions/products/preprufe-pre-applied-waterproofing-solutions/preprufe-300r-160r"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1184",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1184,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鋪防水成形台與工序污染",
+    "question": "地下牆已完成一段混凝土澆置，飛濺硬塊黏在相鄰未澆段的膜接合面上。該膜須與下一段新混凝土按核准方式接合。何者合理？",
+    "options": [
+      "乾混凝土屬同材，所以必然能替代原接合面",
+      "直接讓下一車混凝土把硬塊蓋起就完成清理",
+      "只管膜的顏色有無改變，不需查與新澆段的接觸",
+      "以核准方式檢查和處理污染區，確認膜面及搭接仍適用再澆"
+    ],
+    "answer": 3,
+    "solution": "膜與新鮮混凝土配合的條件依指定系統而定。舊的飛濺硬塊可能隔離原應接觸的膜面或妨礙相鄰搭接，不能直接視為下一段結合的一部分。應確認污染面積、是否有損傷及核准的處理方法，處理後重查，再放行下一段澆置。",
+    "explanation": "膜與新鮮混凝土配合的條件依指定系統而定。舊的飛濺硬塊可能隔離原應接觸的膜面或妨礙相鄰搭接，不能直接視為下一段結合的一部分。應確認污染面積、是否有損傷及核准的處理方法，處理後重查，再放行下一段澆置。",
+    "optionExplanations": [
+      "同屬混凝土也不能保證硬化飛濺物的界面合格",
+      "覆蓋是遮蔽，不是去除影響接觸的污染",
+      "顏色變化不能代表接觸面完整",
+      "正確：維持預定界面並保留再查的施工證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GCP Applied Technologies｜PREPRUFE Plus 預鋪系統：搭接與混凝土施工介面",
+        "url": "https://th.gcpat.com/en-gb/solutions/products/preprufe-plus-pre-applied-waterproofing-membrane/preprufe-300r-plus-160r-plus"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1185",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1185,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "盲側擋土構件突出點的專用封收",
+    "question": "一處盲側膜需避開擋土系統既有突出錨頭，圖示有專用罩蓋和膜的接合。罩蓋尚未進場，工班擬將整片膜裁開留大洞，日後從新牆內側補。哪項適當？",
+    "options": [
+      "不必記錄每處突出物位置，反正外牆後續會遮住",
+      "洞先留下不會影響外側防水，因牆體很厚",
+      "在遮蔽前依核准配置確認突出物配合、罩蓋及接合，缺件不得視為已完成",
+      "從內側補曾用過，必能恢復原外側連續膜"
+    ],
+    "answer": 2,
+    "solution": "突出物改變膜的連續幾何，專用罩蓋和連接細部是原系統處理該點的重要配套。新牆成形後未必能從室內還原外側膜的接合，不能以未核准的補法取代。應在可及的階段按圖確認罩蓋、周圍膜及查驗位置，缺件則依正式程序處置。",
+    "explanation": "突出物改變膜的連續幾何，專用罩蓋和連接細部是原系統處理該點的重要配套。新牆成形後未必能從室內還原外側膜的接合，不能以未核准的補法取代。應在可及的階段按圖確認罩蓋、周圍膜及查驗位置，缺件則依正式程序處置。",
+    "optionExplanations": [
+      "突出點是應追蹤的離散接口",
+      "厚牆不會使外側膜開口自動封閉",
+      "正確：先保持核准的穿越介面完整並留證據",
+      "內側處理不能推定恢復外側原系統"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GCP Applied Technologies｜PREPRUFE SCS：噴射混凝土盲側防水配套",
+        "url": "https://gcpat.hk/en-gb/solutions/products/preprufe-pre-applied-waterproofing-solutions/preprufe-scs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1186",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1186,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "盲側預鋪系統與內側模板拉件",
+    "question": "改用另一套內側模板之後，拉件布置將在預鋪膜上多穿過一排固定件。模板專業認為自己的承載計算合格，就不需由防水專業確認。何者合理？",
+    "options": [
+      "新模板安全和膜被穿越是兩件事，須同時確認每處穿孔均有相應核准細部",
+      "模板合格即代表穿孔可無條件留置",
+      "只要改變牆厚就能掩蓋所有穿孔",
+      "同品牌防水膜對所有拉件都能自動修補"
+    ],
+    "answer": 0,
+    "solution": "內側模板配置改變可能在防水膜上增加新的穿透界面。模板承載符合說明的是支模構件的安全，不能證明穿孔處水路已妥善處理。應讓模板、結構及防水詳圖協調拉件位置與專用封收，並在澆置前按實際孔位查驗，不可只在每個分包範圍內分開放行。",
+    "explanation": "內側模板配置改變可能在防水膜上增加新的穿透界面。模板承載符合說明的是支模構件的安全，不能證明穿孔處水路已妥善處理。應讓模板、結構及防水詳圖協調拉件位置與專用封收，並在澆置前按實際孔位查驗，不可只在每個分包範圍內分開放行。",
+    "optionExplanations": [
+      "正確：區分臨時模板安全與正式防水完整",
+      "模板設計未驗證膜的防水接口",
+      "牆厚變化不等於膜已連續",
+      "品牌不能代替特定管件或拉件配套"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GCP Applied Technologies｜TL-0013：盲側預鋪膜與模板固定介面",
+        "url": "https://gcpat.com/en/solutions/products/preprufe-comprehensive-waterproofing-system/tl-0013-forming-systems-use-preprufe"
+      },
+      {
+        "title": "GCP Applied Technologies｜PREPRUFE 300R/160R 預鋪防水：產品及施工查驗",
+        "url": "https://th.gcpat.com/en-gb/solutions/products/preprufe-pre-applied-waterproofing-solutions/preprufe-300r-160r"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1187",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1187,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "盲側膜材料與噴置方式相容",
+    "question": "原核准膜材用於與現澆混凝土完成組合，後續有一段牆改成噴射混凝土，膜材外觀看來可直接沿用。施工前最妥的做法？",
+    "options": [
+      "查該膜與噴置工法是否有認列的適用條件及特定固定或表面要求",
+      "噴置完再處理膜背界面，無須比對樣板",
+      "同是混凝土，任何預鋪膜都已證明適用兩者",
+      "用同批材料的膜色對照即可核准"
+    ],
+    "answer": 0,
+    "solution": "噴射混凝土與傳統澆置的施作方式及接觸條件不一定相同，可能需要適用的膜面、固定、保護或幾何配套。原系統若只針對既定澆置條件取得核准，不能用名稱中的材料大類之相同來推定變更等效。應查製造商完整系統及專案批准的條件。",
+    "explanation": "噴射混凝土與傳統澆置的施作方式及接觸條件不一定相同，可能需要適用的膜面、固定、保護或幾何配套。原系統若只針對既定澆置條件取得核准，不能用名稱中的材料大類之相同來推定變更等效。應查製造商完整系統及專案批准的條件。",
+    "optionExplanations": [
+      "正確：確認噴置方式涵蓋於核准的實際配置",
+      "施作後界面可能已無法查驗或修正",
+      "混凝土大類一致不代表接合環境相同",
+      "膜色無法證明適用工法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GCP Applied Technologies｜PREPRUFE SCS：噴射混凝土盲側防水配套",
+        "url": "https://gcpat.hk/en-gb/solutions/products/preprufe-pre-applied-waterproofing-solutions/preprufe-scs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1188",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1188,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地下防水底牆連續界面的查驗",
+    "question": "底板下預鋪膜在工廠報告及現場初驗合格，鄰接的豎牆膜也已固定，但兩者的角部過渡尚無接合證據。查驗時應確認何者？",
+    "options": [
+      "兩個平面在共同轉角的連續接合與指定配套，不能用各自合格代替",
+      "底膜和牆膜各自合格，轉角可不再看",
+      "隱蔽加工完成後不用特別保留界面資料",
+      "土壤水只會到達底板中央，不會經過轉角"
+    ],
+    "answer": 0,
+    "solution": "地下防水是一條連續路徑，不是底板與牆體各自的兩份獨立材料報告。轉角若不能把水平、垂直膜或接續構造依核准方式連成一體，即便兩大片膜面都沒有缺陷，水仍可繞過它們交接處。應在可檢查時查驗該條介面並留對照證據。",
+    "explanation": "地下防水是一條連續路徑，不是底板與牆體各自的兩份獨立材料報告。轉角若不能把水平、垂直膜或接續構造依核准方式連成一體，即便兩大片膜面都沒有缺陷，水仍可繞過它們交接處。應在可檢查時查驗該條介面並留對照證據。",
+    "optionExplanations": [
+      "正確：針對真正連續的防水邊界查核",
+      "局部各自合格不涵蓋介面",
+      "隱蔽後補查將困難，應先留可靠記錄",
+      "地下水可以沿可通行的接合縫進出"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GCP Applied Technologies｜PREPRUFE Plus 預鋪系統：搭接與混凝土施工介面",
+        "url": "https://th.gcpat.com/en-gb/solutions/products/preprufe-plus-pre-applied-waterproofing-membrane/preprufe-300r-plus-160r-plus"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1189",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1189,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鋪膜局部修補數量計畫",
+    "question": "澆置前共同巡查記錄 16 處膜面異常。依核准處置，6 處可先確認只是可清除污跡，10 處須正式修補並逐處復驗。現已完成且通過修補的為 7 處。尚需完成幾處正式修補與復驗？",
+    "options": [
+      "7 處",
+      "9 處",
+      "10 處",
+      "3 處"
+    ],
+    "answer": 3,
+    "solution": "正式修補群為共同確認的十處，不是所有最初記錄的十六處。既已有七處完成且復驗合格，應在同一清冊逐處移至已關閉狀態，剩三處仍需修補與復驗。對其他六處仍可保留污跡處置記載，但不能混到正式修補群中重複計算。",
+    "explanation": "正式修補群為共同確認的十處，不是所有最初記錄的十六處。既已有七處完成且復驗合格，應在同一清冊逐處移至已關閉狀態，剩三處仍需修補與復驗。對其他六處仍可保留污跡處置記載，但不能混到正式修補群中重複計算。",
+    "optionExplanations": [
+      "七是已驗證完成數，不是剩餘",
+      "用全部初報異常扣除完成量，忽略分類",
+      "十是修補群原總數",
+      "正確：依分類後應修數扣除已通過數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GCP Applied Technologies｜PREPRUFE 300R/160R 預鋪防水：產品及施工查驗",
+        "url": "https://th.gcpat.com/en-gb/solutions/products/preprufe-pre-applied-waterproofing-solutions/preprufe-300r-160r"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1190",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1190,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地下盲側預鋪防水",
+    "question": "在兩種已核准系統的比較文件裡，甲的數據只說完整膜片的抗水壓，乙另外提供與混凝土黏結後、膜局部破損時的橫向走水試驗。審查者只要比較「局部破損後，水在膜與混凝土之間橫移」的表現。哪項結論可靠？",
+    "options": [
+      "甲只要抗水壓數值較大，就已證明破口後不會沿界面走水",
+      "先比較膜的總厚度，較厚者一定沒有界面橫移",
+      "乙的相應試驗對問題較直接；甲不能由完整膜抗水壓推得同等界面表現",
+      "兩個試驗與目的完全相同，報告只比較壓力數字即可"
+    ],
+    "answer": 2,
+    "solution": "完整膜抗水壓考察水能否穿過未受損的膜層。此題改問局部膜損後，水由缺口進入並沿混凝土界面橫移的表現，應以具有局部缺口、界面及相同受水條件的試驗比較；產品證據也不能取代現場接縫與修補查驗。",
+    "explanation": "完整膜抗水壓考察水能否穿過未受損的膜層。此題改問局部膜損後，水由缺口進入並沿混凝土界面橫移的表現，應以具有局部缺口、界面及相同受水條件的試驗比較；產品證據也不能取代現場接縫與修補查驗。",
+    "optionExplanations": [
+      "完整膜的水壓測試未施加這條走水路徑",
+      "厚度不能單獨描述界面黏結與走水表現",
+      "正確：有缺口及混凝土界面才較切合問題",
+      "兩試驗的試體和失效機制不等同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GCP Applied Technologies｜PREPRUFE 300R/160R 預鋪防水：產品及施工查驗",
+        "url": "https://th.gcpat.com/en-gb/solutions/products/preprufe-pre-applied-waterproofing-solutions/preprufe-300r-160r"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1191",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1191,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "盲側膜外部排水墊與防水膜職能",
+    "question": "地下外牆有土側排水墊及核准預鋪防水膜，排水墊裝妥且可引水至下方收集。範圍內仍有一處膜的接續未確認，承商說排水通暢就能把此接續免掉。何者適當？",
+    "options": [
+      "排水墊已通，所以任何膜的接續不再相關",
+      "把排水墊布滿便可直接視作防水屏障",
+      "水現場流得快，意味牆外目前及未來不會遇水",
+      "排水與膜的阻水分工不同，仍應驗證未確認的膜界面"
+    ],
+    "answer": 3,
+    "solution": "排水墊主要把到達土側的水導離構造，並不能取代膜在其適用界面阻止水穿越的工作。外部水路暢通可降低不必要積水，卻不能證明膜接續完整或長期不遇水。應依核准系統同時查排水路徑及膜的連續性，不以一層的成效代替另一層。",
+    "explanation": "排水墊主要把到達土側的水導離構造，並不能取代膜在其適用界面阻止水穿越的工作。外部水路暢通可降低不必要積水，卻不能證明膜接續完整或長期不遇水。應依核准系統同時查排水路徑及膜的連續性，不以一層的成效代替另一層。",
+    "optionExplanations": [
+      "排水通暢不是膜圈完整性的證據",
+      "排水材料未必具防水功能",
+      "一次觀察不能外推未來條件",
+      "正確：保留兩個構造層各自的驗收目的"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GCP Applied Technologies｜PREPRUFE 300R/160R 預鋪防水：產品及施工查驗",
+        "url": "https://th.gcpat.com/en-gb/solutions/products/preprufe-pre-applied-waterproofing-solutions/preprufe-300r-160r"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1192",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1192,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鋪膜澆置前的停點閉合",
+    "question": "進行地下牆澆置前，停點清單要求膜面修復、配件及混凝土前接觸面準備皆完成。現場只請監造在照片上簽收「已收到」，未同意放行。應如何判讀？",
+    "options": [
+      "照片收件就等於所有停點都結束",
+      "只要施工人員認為可用，即能代替停點批准",
+      "確認各必要項目及核准放行者的實際狀態，不將收件簽署當成准澆",
+      "把尚未驗證的項目一律標示不適用以免延誤"
+    ],
+    "answer": 2,
+    "solution": "停點的目的在不可逆覆蓋之前確認重要界面及施工證據齊備。收到照片只是文件接收，不代表確認現場已全數符合，也不等於擁有放行權限的人作了准澆決定。應核對每個項目的結果、欠缺資料及正式決定，再執行後續工序。",
+    "explanation": "停點的目的在不可逆覆蓋之前確認重要界面及施工證據齊備。收到照片只是文件接收，不代表確認現場已全數符合，也不等於擁有放行權限的人作了准澆決定。應核對每個項目的結果、欠缺資料及正式決定，再執行後續工序。",
+    "optionExplanations": [
+      "文件到達與正式查驗完成是不同狀態",
+      "施工自評不能取代核准放行程序",
+      "正確：分開管理資料收件、技術查驗和放行",
+      "臨時刪除必要項目會失去停點目的"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GCP Applied Technologies｜PREPRUFE 300R/160R 預鋪防水：產品及施工查驗",
+        "url": "https://th.gcpat.com/en-gb/solutions/products/preprufe-pre-applied-waterproofing-solutions/preprufe-300r-160r"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1072",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1072,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築用水與計量",
+    "question": "一支脈衝水表每脈衝代表 12 L。BMS 設成每脈衝 10 L。同一期間收到 55 個脈衝，和正確值相比目前畫面少計多少？",
+    "options": [
+      "55 L",
+      "110 L",
+      "120 L",
+      "660 L"
+    ],
+    "answer": 1,
+    "solution": "先用原始脈衝數還原實際體積 55×12＝660 L，再以現行程式設定算畫面體積 55×10＝550 L。差額為 110 L；應修正換算係數，不能為迎合帳單而直接改動實際脈衝紀錄。",
+    "explanation": "先用原始脈衝數還原實際體積 55×12＝660 L，再以現行程式設定算畫面體積 55×10＝550 L。差額為 110 L；應修正換算係數，不能為迎合帳單而直接改動實際脈衝紀錄。",
+    "optionExplanations": [
+      "55 是脈衝數，未乘每脈衝差額",
+      "正確：兩種換算每脈衝差 2 L，合計 110 L",
+      "並非以 12 L 逐筆相加十次",
+      "660 L 是實際總量，不是差額"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA WaterSense at Work §2.1｜水表與分表",
+        "url": "https://www.epa.gov/system/files/documents/2023-05/ws-commercial-watersense-at-work_Section_2.1_Intro_to_Water_Monitoring.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1073",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1073,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築用水與計量",
+    "question": "校園 A 支表量整棟 480 m³，B 支表位在 A 下游且量廚房 130 m³。總表 1,100 m³，同期其他不重疊的獨立專用支表 350 m³。未分配用水量占總表多少？",
+    "options": [
+      "約 12.7%",
+      "約 27.3%",
+      "約 43.6%",
+      "約 24.5%"
+    ],
+    "answer": 3,
+    "solution": "同一期總表與終端加總必須用互不重疊的計量邊界。廚房 130 m³ 已屬整棟 480 m³，故未分配量為 1,100－480－350＝270 m³。分母取總表量，270／1,100 約為 24.5%。",
+    "explanation": "同一期總表與終端加總必須用互不重疊的計量邊界。廚房 130 m³ 已屬整棟 480 m³，故未分配量為 1,100－480－350＝270 m³。分母取總表量，270／1,100 約為 24.5%。",
+    "optionExplanations": [
+      "把 B 再加一次，得到錯誤差額 140 m³",
+      "300 m³ 未由題給計量項目相減得到",
+      "是整棟 A 的占比，不是未分配量",
+      "正確：排除重複的 B 而保留整棟總量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP｜用水管理與水量平衡",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-1-water-management-planning"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1074",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1074,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築用水與計量",
+    "question": "分表 15 分鐘資料顯示 02:00–02:15 的累積讀值相差 0.60 m³。表格要標示該段「平均流率」，正確寫法為何？",
+    "options": [
+      "2.40 m³/h",
+      "0.60 m³/h",
+      "36 m³/h",
+      "0.15 m³/h"
+    ],
+    "answer": 0,
+    "solution": "兩個總累積讀值差是時間區段的體積。該區段長度為 0.25 h，故平均流率是 0.60／0.25＝2.40 m³/h。此數字不是 02:00 瞬間流量，不能用來確認區段內的尖峰。",
+    "explanation": "兩個總累積讀值差是時間區段的體積。該區段長度為 0.25 h，故平均流率是 0.60／0.25＝2.40 m³/h。此數字不是 02:00 瞬間流量，不能用來確認區段內的尖峰。",
+    "optionExplanations": [
+      "正確：正確以體積差除以 0.25 小時",
+      "誤把區段體積當作每小時流率",
+      "把 60 與 0.60 相乘，不是 15 分鐘的比例",
+      "錯把體積再乘 0.25 小時"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA WaterSense at Work §2.1｜水表與分表",
+        "url": "https://www.epa.gov/system/files/documents/2023-05/ws-commercial-watersense-at-work_Section_2.1_Intro_to_Water_Monitoring.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1075",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1075,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築用水與計量",
+    "question": "同一分區夜間閉館的安靜時段從 00:00 到 04:00。確認用水設備固定基流是 0.15 m³/h，水表流率持續為 0.47 m³/h。只針對這 4 小時，按差值估計的異常用水量約多少？",
+    "options": [
+      "0.32 m³",
+      "1.88 m³",
+      "1.28 m³",
+      "2.48 m³"
+    ],
+    "answer": 2,
+    "solution": "穩定的已知合法基流不宜全部算成漏水。可疑差值為 0.47－0.15＝0.32 m³/h，再乘 4 h 得 1.28 m³。這是異常量的初步估計，仍需區域隔離或現場查驗判別原因。",
+    "explanation": "穩定的已知合法基流不宜全部算成漏水。可疑差值為 0.47－0.15＝0.32 m³/h，再乘 4 h 得 1.28 m³。這是異常量的初步估計，仍需區域隔離或現場查驗判別原因。",
+    "optionExplanations": [
+      "這是差值流率，尚未乘時間",
+      "1.88 m³ 包含正常基流",
+      "正確：扣掉正常用水才乘題定四小時",
+      "把需扣除的基流相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP｜配水稽核與漏水偵測",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-3-distribution-system-audits-leak-detection-and-repair"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1076",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1076,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築用水與計量",
+    "question": "值班員查看用水趨勢：總表在假日出現持續夜間用水，但公開供水壓力沒有下降；目前只知道有一處分區用量同步升高。下一步最合適？",
+    "options": [
+      "把整棟給水調高壓力換取較明顯警報",
+      "以有界時段的分表趨勢和現場查驗縮小原因",
+      "把夜間流量全歸因於水表故障",
+      "因總管壓力正常，結案不查"
+    ],
+    "answer": 1,
+    "solution": "正常壓力與漏水可能同時存在，尤其上游供水能維持壓力時。先比對分表趨勢、夜間設備排程和局部查驗，比強行提高壓力或直接宣布故障更能定位是用水排程、設備異常或管路漏水。",
+    "explanation": "正常壓力與漏水可能同時存在，尤其上游供水能維持壓力時。先比對分表趨勢、夜間設備排程和局部查驗，比強行提高壓力或直接宣布故障更能定位是用水排程、設備異常或管路漏水。",
+    "optionExplanations": [
+      "提高壓力不是辨識原因所需，且可能影響其他區域",
+      "正確：以分區資料和現場佐證逐步縮小範圍",
+      "現有資料不足以定性為故障",
+      "穩定壓力不能排除局部異常"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP｜配水稽核與漏水偵測",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-3-distribution-system-audits-leak-detection-and-repair"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1077",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1077,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築用水與計量",
+    "question": "一只線上水表按服務壓損可容許較大的最大流量，但其明確計量範圍下限是 160 L/h。用途是記錄正常夜間 45–90 L/h 的低用水，也要符合白天尖峰。優先選型原則為何？",
+    "options": [
+      "保留原表，按時間平均就會回復精度",
+      "一律改用更大口徑，因尖峰壓損較低",
+      "確認候選水表在兩段流量都可達所需精度與壓損",
+      "只有最高流量影響精度，故夜間無須校核"
+    ],
+    "answer": 2,
+    "solution": "低用量落在明確計量下限之外時，記錄值不能當作承諾精度下的資料。應據實際日夜流量範圍選擇合適的量測方式或服務配管配置，同時核對尖峰壓損、低流量精度及維護條件。",
+    "explanation": "低用量落在明確計量下限之外時，記錄值不能當作承諾精度下的資料。應據實際日夜流量範圍選擇合適的量測方式或服務配管配置，同時核對尖峰壓損、低流量精度及維護條件。",
+    "optionExplanations": [
+      "平均無法消除水表在下限外的系統性失準",
+      "口徑放大通常不是改善低流偵測的理由",
+      "正確：同時校核量測範圍與供水水力",
+      "低流量是否在表精度範圍內也重要"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA WaterSense at Work §2.1｜水表與分表",
+        "url": "https://www.epa.gov/system/files/documents/2023-05/ws-commercial-watersense-at-work_Section_2.1_Intro_to_Water_Monitoring.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1078",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1078,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築用水與計量",
+    "question": "一座公園的月總表讀數跨過月底，園區分表可匯出逐日數值。想驗證月用水量偏差是否來自灌溉分支，哪個整理方式最可靠？",
+    "options": [
+      "把分表加總到總表實際兩次抄表期間，再比較",
+      "以總表月別標籤直接對曆月分表",
+      "各取資料中的最大一個讀值比較",
+      "以讀值較少的月份作為基線並取代實量"
+    ],
+    "answer": 0,
+    "solution": "會計月份不是每張帳單的實際計量窗口。分表須先對齊實際抄表時間區段，並使用體積增量而非累積絕對值。若抄表在日中而資料僅有逐日值，須註明邊界估計誤差再解讀。",
+    "explanation": "會計月份不是每張帳單的實際計量窗口。分表須先對齊實際抄表時間區段，並使用體積增量而非累積絕對值。若抄表在日中而資料僅有逐日值，須註明邊界估計誤差再解讀。",
+    "optionExplanations": [
+      "正確：相同時間窗才有可比較的體積邊界",
+      "兩資料的日期跨度可能錯位",
+      "累積表的最大讀值不等於期間量",
+      "不可用基線取代現場測量資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA WaterSense at Work §2.1｜水表與分表",
+        "url": "https://www.epa.gov/system/files/documents/2023-05/ws-commercial-watersense-at-work_Section_2.1_Intro_to_Water_Monitoring.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1079",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1079,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築用水與計量",
+    "question": "同一樓層新建租戶分租用水統計，月初抄表將 A 與 B 的表號標反。資料先前已匯入，原始表號與時序均可查。維持可稽核性的修正方式為何？",
+    "options": [
+      "刪除兩個序列，用相鄰樓層均值代替",
+      "只改視覺面板標題，不管歷史調查資料",
+      "互換每一筆量測原值，再刪除舊資料",
+      "更正表號與租戶映射及其生效期間，保留原始紀錄"
+    ],
+    "answer": 3,
+    "solution": "實體表號與時間序列仍有效，錯的是後端分區歸屬。可稽核的修法是建立正確有日期的映射，保留原始資料及更正記錄，並從受影響的報表起點重新計算租戶分量以供比對。",
+    "explanation": "實體表號與時間序列仍有效，錯的是後端分區歸屬。可稽核的修法是建立正確有日期的映射，保留原始資料及更正記錄，並從受影響的報表起點重新計算租戶分量以供比對。",
+    "optionExplanations": [
+      "真實紀錄仍可使用，無須以估計取代",
+      "看板可改但仍會留下錯帳及錯誤時間範圍",
+      "覆寫原紀錄會降低追溯性",
+      "正確：按表號保留原資料並修正歸屬標籤"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA WaterSense at Work §2.1｜水表與分表",
+        "url": "https://www.epa.gov/system/files/documents/2023-05/ws-commercial-watersense-at-work_Section_2.1_Intro_to_Water_Monitoring.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1080",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1080,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "商用廚房用水",
+    "question": "以同款架式洗碗機處理 348 份餐具，每份占一格。原本每架平均放 12 份，改善後每架實際可放 18 份；每架耗水 5 L，均以完整架次供水，忽略預沖。這次總省水多少？",
+    "options": [
+      "45 L",
+      "50 L",
+      "95 L",
+      "145 L"
+    ],
+    "answer": 0,
+    "solution": "原先需 348／12＝29 架，改善後 348／18 約 19.33，不能運轉三分之一個計量架次，因此要進位為 20 架。兩者差 9 架，每架 5 L，故省 45 L。",
+    "explanation": "原先需 348／12＝29 架，改善後 348／18 約 19.33，不能運轉三分之一個計量架次，因此要進位為 20 架。兩者差 9 架，每架 5 L，故省 45 L。",
+    "optionExplanations": [
+      "正確：比較 29 與 20 個完整架次",
+      "將改善後架次向下取整，漏最後未滿的一架",
+      "既不是乘正確差值，也非兩方案的耗水量",
+      "是原方案總用水，不是節省量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA WaterSense at Work §4.10｜商用洗碗機",
+        "url": "https://www.epa.gov/system/files/documents/2023-05/ws-commercial-watersense-at-work_Section_4.2_Ice_Machines_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1081",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1081,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "商用廚房用水",
+    "question": "廚房評估更換洗碗機，甲 3 L/架，開機每班需 65 L；乙 4.5 L/架，開機每班需 20 L。兩者每班啟動一次，且其餘條件相同。在哪個整數架次起，甲的總用水嚴格小於乙？",
+    "options": [
+      "30 架",
+      "31 架",
+      "45 架",
+      "46 架"
+    ],
+    "answer": 1,
+    "solution": "水量曲線含不隨架次變動的開機量。甲的總量小於乙等同 65＋3n＜20＋4.5n，即 n＞30。30 架兩者相等，題目要求嚴格小於，所以最早發生在第 31 架。",
+    "explanation": "水量曲線含不隨架次變動的開機量。甲的總量小於乙等同 65＋3n＜20＋4.5n，即 n＞30。30 架兩者相等，題目要求嚴格小於，所以最早發生在第 31 架。",
+    "optionExplanations": [
+      "30 架正好是兩者用水相等",
+      "正確：第一個滿足 n＞30 的整數為 31",
+      "把固定用水差直接當架次，無視每架差 1.5 L",
+      "亦較省但不是最早轉折點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA WaterSense at Work §4.10｜商用洗碗機",
+        "url": "https://www.epa.gov/system/files/documents/2023-05/ws-commercial-watersense-at-work_Section_4.2_Ice_Machines_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1082",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1082,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "商用廚房用水",
+    "question": "架式洗碗區計畫同時改用低流量預沖噴嘴和新洗碗機。原方案每班預沖 6 L/min×40 min，機器 4 L/架×75 架；新方案 4 L/min×52 min，機器 3 L/架×75 架。每班節水多少？",
+    "options": [
+      "75 L",
+      "105 L",
+      "107 L",
+      "207 L"
+    ],
+    "answer": 2,
+    "solution": "噴嘴名義流量下降，但預沖工時變長，要以真正使用時間計量。預沖量 240 降為 208 L，省 32 L；洗碗機從 300 降至 225 L，省 75 L。兩部分合計節水 107 L。",
+    "explanation": "噴嘴名義流量下降，但預沖工時變長，要以真正使用時間計量。預沖量 240 降為 208 L，省 32 L；洗碗機從 300 降至 225 L，省 75 L。兩部分合計節水 107 L。",
+    "optionExplanations": [
+      "只算了洗碗機架次耗水",
+      "預沖量差不等於 30 L",
+      "正確：預沖省 32 L 加洗碗省 75 L",
+      "208 L 是新預沖量，並非可直接計入的節水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP｜商用廚房用水設備",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-11-commercial-kitchen-equipment"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1083",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1083,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "商用廚房用水",
+    "question": "連續式商用洗碗機以槽內水循環洗滌，另有終沖補水。要查明空架通過期間有無不必要供水，哪項紀錄最有辨識力？",
+    "options": [
+      "洗滌泵標示的循環流量",
+      "全班所有洗碗工的出勤人數",
+      "隔日清洗前的槽內總存量",
+      "新水進線分表的時間序列與輸送架存在訊號同步比對"
+    ],
+    "answer": 3,
+    "solution": "循環泵處理的是多次使用的槽水，其瞬時流率不能代表外加新鮮給水。把新水分表資料與各架通過時序對齊，可以辨識空架時直接發生的進水，並區分是否為設備既有補槽或維護時段。",
+    "explanation": "循環泵處理的是多次使用的槽水，其瞬時流率不能代表外加新鮮給水。把新水分表資料與各架通過時序對齊，可以辨識空架時直接發生的進水，並區分是否為設備既有補槽或維護時段。",
+    "optionExplanations": [
+      "循環流量不是外部耗用量",
+      "人數無法定位空架進水",
+      "庫存單點不能說明空架時段耗水",
+      "正確：同步觀察進水與架訊號，才能判別兩者關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA WaterSense at Work §4.10｜商用洗碗機",
+        "url": "https://www.epa.gov/system/files/documents/2023-05/ws-commercial-watersense-at-work_Section_4.2_Ice_Machines_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1084",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1084,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "商用廚房用水",
+    "question": "一台製冰機當日分表記錄成冰與清洗用水 282 L，製得 120 kg，冰庫日初有 50 kg、日末有 62 kg；期間另有可獨立辨識的融化損失 8 kg。只計這條分表、以實際供餐交付的冰量為分母，耗水指標為何？",
+    "options": [
+      "2.82 L/kg",
+      "2.35 L/kg",
+      "2.61 L/kg",
+      "2.52 L/kg"
+    ],
+    "answer": 0,
+    "solution": "在冰庫質量平衡中，50＋120＝62＋8＋交付量，故交付 100 kg。以題定分表 282 L 除以交付量為 2.82 L/kg。這是端點服務指標，不等同製冰機按產冰量計算的型錄指標。",
+    "explanation": "在冰庫質量平衡中，50＋120＝62＋8＋交付量，故交付 100 kg。以題定分表 282 L 除以交付量為 2.82 L/kg。這是端點服務指標，不等同製冰機按產冰量計算的型錄指標。",
+    "optionExplanations": [
+      "正確：把存量變化與融化損失從產量面調整後計算",
+      "分母誤用機器產量 120 kg",
+      "這是未扣融化損失而取交付 108 kg 的近似",
+      "扣掉融化損失，漏調整冰庫增加量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP｜水冷式製冰機的用水與採購",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-water-cooled-ice-machines"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1085",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1085,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "商用廚房用水",
+    "question": "學校以不需固定連續進水的商用蒸箱取代傳統蒸箱。若兩方案產能相當，下列哪一個驗證邊界最能說明節水成效？",
+    "options": [
+      "只記開門冒出的蒸氣量",
+      "比較同類供餐量下的填充補水、排水降溫用水及清洗用水",
+      "只讀取運轉中的固定接管水表",
+      "只有蒸箱本體的公升額定容積可比較"
+    ],
+    "answer": 1,
+    "solution": "不接固定水管的設備可能改由人員填水，不能將接管表的零示值當作設備完全不用水。比較時選相近功能、產量與工作期間，納入各設備的補水、冷卻排放相關進水與正常清潔用水。",
+    "explanation": "不接固定水管的設備可能改由人員填水，不能將接管表的零示值當作設備完全不用水。比較時選相近功能、產量與工作期間，納入各設備的補水、冷卻排放相關進水與正常清潔用水。",
+    "optionExplanations": [
+      "蒸氣目視量不是入水水量統計",
+      "正確：以同類服務量並涵蓋關聯進水才能比較",
+      "漏掉人工裝填及清潔水",
+      "設備容量不是每日服務用水量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP｜無固定供水接管蒸箱",
+        "url": "https://www.energy.gov/cmei/femp/water-efficient-technology-opportunity-connectionless-food-steamer"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1086",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1086,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "商用洗衣與蒸氣用水",
+    "question": "用等效的公制水效率指標比較洗衣機，甲 76 L/(m³·循環)，容量 0.16 m³；乙 63 L/(m³·循環)，容量 0.22 m³。題設每次洗滌水量等於指標乘容量。若只比單次用水，何者正確？",
+    "options": [
+      "乙省 13 L/次",
+      "兩者同為 13.86 L/次",
+      "甲約省 1.70 L/次",
+      "甲約省 0.17 L/次"
+    ],
+    "answer": 2,
+    "solution": "指標把用水除以槽容量，不能拿指標低的機種直接判斷單次總量。甲為 76×0.16＝12.16 L；乙為 63×0.22＝13.86 L，甲少 1.70 L。若比較洗同重量，還須納入實際裝載與循環數。",
+    "explanation": "指標把用水除以槽容量，不能拿指標低的機種直接判斷單次總量。甲為 76×0.16＝12.16 L；乙為 63×0.22＝13.86 L，甲少 1.70 L。若比較洗同重量，還須納入實際裝載與循環數。",
+    "optionExplanations": [
+      "13 是水效率指標差，不是每次體積",
+      "甲的單次實際計算值不是 13.86 L",
+      "正確：按題設先把容量乘回去，再相減",
+      "差額小數點錯一位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA WaterSense at Work §3.5｜洗衣設備用水估算",
+        "url": "https://www.epa.gov/system/files/documents/2023-06/ws-commercial-watersense-at-work_Section_3.5_Laundry_Equipment.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1087",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1087,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "商用洗衣與蒸氣用水",
+    "question": "某洗衣流程把末道清水收集供下批預洗。每批原始預洗 90 L、新鮮終洗 120 L；可利用的末道回收水每批 78 L，循環穩定且每批皆供下一批，不計其他水。每批新鮮水需求多少？",
+    "options": [
+      "78 L",
+      "120 L",
+      "132 L",
+      "210 L"
+    ],
+    "answer": 2,
+    "solution": "末道終洗仍需 120 L 新水，並非取用的 78 L 就能扣在終洗端。回收水抵減下一批預洗，預洗尚需補 90－78＝12 L。於穩態每批新水合計 132 L，啟動首批不可依此假定。",
+    "explanation": "末道終洗仍需 120 L 新水，並非取用的 78 L 就能扣在終洗端。回收水抵減下一批預洗，預洗尚需補 90－78＝12 L。於穩態每批新水合計 132 L，啟動首批不可依此假定。",
+    "optionExplanations": [
+      "78 L 是回收量",
+      "漏計 12 L 預洗補水",
+      "正確：新鮮終洗 120 L 加新鮮預洗 12 L",
+      "210 L 未考慮回收水抵減"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA WaterSense at Work §3.5｜洗衣設備用水估算",
+        "url": "https://www.epa.gov/system/files/documents/2023-06/ws-commercial-watersense-at-work_Section_3.5_Laundry_Equipment.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1088",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1088,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "商用洗衣與蒸氣用水",
+    "question": "全月 26,000 kg 的乾衣量中，正常負載流程為 5.5 L/kg；不良返洗部分占原始重量 8%，返洗額外耗 3.0 L/kg。統計原件處理量的實際平均製程耗水指標為何？",
+    "options": [
+      "5.26 L/kg",
+      "5.50 L/kg",
+      "5.70 L/kg",
+      "5.74 L/kg"
+    ],
+    "answer": 3,
+    "solution": "以原件的乾衣重量作單一服務量分母，原始流程為 5.5 L/kg；返洗的 8% 另加 0.08×3.0＝0.24 L/kg。合計 5.74 L/kg。若改以所有洗滌重量計算，應另列且不能混成同一指標。",
+    "explanation": "以原件的乾衣重量作單一服務量分母，原始流程為 5.5 L/kg；返洗的 8% 另加 0.08×3.0＝0.24 L/kg。合計 5.74 L/kg。若改以所有洗滌重量計算，應另列且不能混成同一指標。",
+    "optionExplanations": [
+      "返工只會增加耗水，不應扣減",
+      "漏計返洗",
+      "可能以全部洗滌重量作分母或算式不符",
+      "正確：先折算為每公斤原件的返洗水，再加主流程"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA WaterSense at Work §3.5｜洗衣設備用水估算",
+        "url": "https://www.epa.gov/system/files/documents/2023-06/ws-commercial-watersense-at-work_Section_3.5_Laundry_Equipment.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1089",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1089,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "商用洗衣與蒸氣用水",
+    "question": "比較兩方案的鍋爐補水，所產蒸氣均相當於 38 m³/日液態水；舊案凝結水回流 22 m³/日、排放水 5 m³/日；新案回流 28 m³/日、排放水 4 m³/日。兩案庫存穩定且忽略其他損失，新案每天少補多少？",
+    "options": [
+      "7 m³",
+      "6 m³",
+      "14 m³",
+      "21 m³"
+    ],
+    "answer": 0,
+    "solution": "同一鍋爐質量邊界內，補水為產生蒸氣的等效水量加排放再扣回流。舊案 38＋5－22＝21，新案 38＋4－28＝14，故每天少補 7 m³，其中回流增加貢獻 6、排放減少貢獻 1。",
+    "explanation": "同一鍋爐質量邊界內，補水為產生蒸氣的等效水量加排放再扣回流。舊案 38＋5－22＝21，新案 38＋4－28＝14，故每天少補 7 m³，其中回流增加貢獻 6、排放減少貢獻 1。",
+    "optionExplanations": [
+      "正確：兩個改善項相加即 7 m³",
+      "未計排放水的差額",
+      "是新案補水量，不是節省量",
+      "是舊案補水量，不是節省量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP｜終端用水估算法",
+        "url": "https://www.energy.gov/cmei/femp/estimating-methods-determining-end-use-water-consumption"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1090",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1090,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "替代水量測與邊界",
+    "question": "一棟辦公樓用 80 m³/日飲用水及 35 m³/日替代水供端點；替代水中 10 m³ 為同一棟樓早先使用後回收再投入。若只問「端點實際總交付體積」，使用何值？",
+    "options": [
+      "105 m³/日",
+      "115 m³/日",
+      "90 m³/日",
+      "80 m³/日"
+    ],
+    "answer": 1,
+    "solution": "端點交付量計算送至用途的體積，而非基地新增取水量。故飲用水及替代水交付各加一次，80＋35＝115 m³/日。10 m³ 的重用只在改問新取外部水量時才需要自相應邊界排除。",
+    "explanation": "端點交付量計算送至用途的體積，而非基地新增取水量。故飲用水及替代水交付各加一次，80＋35＝115 m³/日。10 m³ 的重用只在改問新取外部水量時才需要自相應邊界排除。",
+    "optionExplanations": [
+      "誤把端點量改算成扣掉重用的取用邊界",
+      "正確：端點收到的兩類交付量全計入",
+      "漏加替代水中的其他 25 m³",
+      "只計飲用供水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP｜低用水與淨零用水建築設計",
+        "url": "https://www.energy.gov/cmei/femp/design-elements-low-or-zero-water-building"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1091",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1091,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "替代水量測與邊界",
+    "question": "回收水系統把同一穩定時段的各表量與庫存變化相對後，尚有 1.6 m³ 未解釋。已確定全組流量與液位換算合計可能誤差可達正負 2.0 m³。對漏水診斷何者最合理？",
+    "options": [
+      "未解釋量非零，即已定量證實漏水 1.6 m³",
+      "誤差有正也有負，任一次必能抵消",
+      "這一次的差值不足以證實漏水，可重複比較或獨立確認",
+      "未解釋量小於可能誤差，所以設備以後必無漏水"
+    ],
+    "answer": 2,
+    "solution": "殘差 1.6 m³ 落在本題合計可能誤差幅度 2.0 m³ 內，不能由單次平衡把差值定性為漏失或斷言沒有漏水。可以改善儀表比對、延長有代表性的觀察或直接檢查候選出流。",
+    "explanation": "殘差 1.6 m³ 落在本題合計可能誤差幅度 2.0 m³ 內，不能由單次平衡把差值定性為漏失或斷言沒有漏水。可以改善儀表比對、延長有代表性的觀察或直接檢查候選出流。",
+    "optionExplanations": [
+      "未考慮量測與存量換算帶來的殘差",
+      "誤差符號不同並不保證實際抵銷",
+      "正確：在量測能力確認之前，將結果如實列為不確定",
+      "資料辨識不出來不等於設備永遠無漏損"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP｜用水管理與水量平衡",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-1-water-management-planning"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1092",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1092,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "替代水量測與邊界",
+    "question": "改用替代水供景觀後，總飲用水表下降，但使用者問「替代水實際用了多少」。哪個量測點最能直接回答且不會把儲存溢流算成景觀用水？",
+    "options": [
+      "收集面積的上游來水量",
+      "回收水箱的液位最高值",
+      "同週期的公共供水壓力",
+      "景觀替代水支管在分流後的交付流量表"
+    ],
+    "answer": 3,
+    "solution": "供水計、來水量與液位反映的都是不同邊界。要畫出景觀用水量，應把表設在水箱分流後實際配送至景觀的替代水管路，記錄期間積分量。若下游分支含其他用途，須另行隔開記錄。",
+    "explanation": "供水計、來水量與液位反映的都是不同邊界。要畫出景觀用水量，應把表設在水箱分流後實際配送至景觀的替代水管路，記錄期間積分量。若下游分支含其他用途，須另行隔開記錄。",
+    "optionExplanations": [
+      "來水還可能儲存、溢流或送其他用途",
+      "液位變化不能單獨代表指定端點用水",
+      "壓力不等於交付流量或累積量",
+      "正確：分流後位置只計入指定用途的交付水量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP｜低用水與淨零用水建築設計",
+        "url": "https://www.energy.gov/cmei/femp/design-elements-low-or-zero-water-building"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1093",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1093,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築用水與計量",
+    "question": "同月目標是每住戶日 108 L。該月前 12 天入住 90 戶、後 18 天入住 105 戶，全月水量為 318.78 m³。與目標相比本月指標如何？",
+    "options": [
+      "106.0 L/住戶日，低於目標",
+      "107.3 L/住戶日，低於目標",
+      "110.1 L/住戶日，高於目標",
+      "118.1 L/住戶日，高於目標"
+    ],
+    "answer": 1,
+    "solution": "住戶日必須按期間入住累加，不能僅採任一抄表日的住戶數。住戶日為 90×12＋105×18＝2,970；用水 318,780 L 除以 2,970 得約 107.3 L/住戶日，確實低於目標。",
+    "explanation": "住戶日必須按期間入住累加，不能僅採任一抄表日的住戶數。住戶日為 90×12＋105×18＝2,970；用水 318,780 L 除以 2,970 得約 107.3 L/住戶日，確實低於目標。",
+    "optionExplanations": [
+      "以 3,000 左右的四捨五入分母得近似值，但不符題設",
+      "正確：按分段入住戶數加權後比較得到",
+      "住戶日不是約 2,895",
+      "按月初 90 戶乘整月計算，會低估分母"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP｜用水管理與水量平衡",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-1-water-management-planning"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1084",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1084,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "市區一棟住宅位於都市計畫內，基地只屬一般住宅區，且不在任何《民宿管理辦法》第 3 條列出的都市計畫內地區。設計人提出農村體驗風格和 4 間客房，是否已符合第 3 條的設置地區要求？",
+    "options": [
+      "符合，在平面圖標示公共體驗空間即可",
+      "符合，房數低於一般上限即不受區位限制",
+      "符合，住宅區本身就是都市計畫內列舉地區",
+      "不符合，住宿主題和房數不能替代法定地區條件"
+    ],
+    "answer": 3,
+    "solution": "第 3 條先限制民宿可設置的地區，再要求符合各該土地使用管制。題目已排除都市計畫內的列舉情形，故即使規模小或提供地方文化體驗，也不能用這些特徵替代區位要件。",
+    "explanation": "第 3 條先限制民宿可設置的地區，再要求符合各該土地使用管制。題目已排除都市計畫內的列舉情形，故即使規模小或提供地方文化體驗，也不能用這些特徵替代區位要件。",
+    "optionExplanations": [
+      "圖上標示體驗用途不會改變基地所屬地區。",
+      "房數與設置區位是各自應判斷的條件。",
+      "一般住宅區不是本條獨立列舉項目。",
+      "正確：都市計畫內須屬列舉地區，題設不符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "民宿管理辦法 第 3 條（民國 113 年 12 月 19 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110012&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1085",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1085,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "位於經合法劃定的休閒農業區，申請人為農舍及其基地所有權人，擬把農舍供作民宿。14 間客房面積分別為 10 間各 22 m²、4 間各 21 m²。只依《民宿管理辦法》第 4 條，哪一判斷正確？",
+    "options": [
+      "總面積小於 400 m²，因此間數與面積均符合",
+      "客房間數超過 8 間，因此兩項均不符合",
+      "間數符合此地區上限，但農舍客房總樓地板面積超過上限 4 m²",
+      "總面積超過 300 m²，但只要全案仍在 15 間內即可採用"
+    ],
+    "answer": 2,
+    "solution": "客房面積為 220＋84＝304 m²。休閒農業區列在放寬地區，14 間未逾 15 間；但辦法第 4 條對這些地區使用農舍的案件另設 300 m² 面積上限，因此面積須減少至少 4 m²。",
+    "explanation": "客房面積為 220＋84＝304 m²。休閒農業區列在放寬地區，14 間未逾 15 間；但辦法第 4 條對這些地區使用農舍的案件另設 300 m² 面積上限，因此面積須減少至少 4 m²。",
+    "optionExplanations": [
+      "400 m² 不是這個農舍案件適用的界線。",
+      "休閒農業區題設可適用 15 間上限。",
+      "正確：14 間合格，但 304 m² 超過農舍的 300 m² 界線。",
+      "兩項均須符合，間數合格不能抵銷面積超限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "民宿管理辦法 第 4 條（民國 113 年 12 月 19 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110012&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1086",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1086,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "社區一棟集合住宅有 8 戶。甲自己住在其中一戶，向區分所有權人會議取得同意，但只擬以自己的單戶申請民宿。只檢討《民宿管理辦法》第 8 條第 3 款，何者正確？",
+    "options": [
+      "由管理公司列名共同經營即可取代整棟申請",
+      "會議同意即可，不看申請是否包括全棟",
+      "不能援用整棟建築物申請且經會議同意的例外",
+      "只要住在該戶即可適用集合住宅的例外"
+    ],
+    "answer": 2,
+    "solution": "集合住宅原則上不能設置民宿。第 8 條第 3 款例外同時要求以社區內整棟建築物提出申請，以及取得區分所有權人會議同意，地方主管機關才有附款核准的空間；甲只申請單戶，不滿足前一要件。",
+    "explanation": "集合住宅原則上不能設置民宿。第 8 條第 3 款例外同時要求以社區內整棟建築物提出申請，以及取得區分所有權人會議同意，地方主管機關才有附款核准的空間；甲只申請單戶，不滿足前一要件。",
+    "optionExplanations": [
+      "找管理公司不能補足本款的範圍條件。",
+      "同意是必要條件之一，不是單獨充分條件。",
+      "正確：本題雖有同意，仍欠缺整棟範圍。",
+      "自行居住不等於整棟申請。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "民宿管理辦法 第 8 條（民國 113 年 12 月 19 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110012&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1087",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1087,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "某住宅建物坐落於都市土地，申請民宿者是建物所有人，但不是基地所有人。假設未適用任何替代文件或特殊條件，只問《民宿管理辦法》第 11 條第 1 項的土地使用分區及同意使用文件，何者正確？",
+    "options": [
+      "只須建物使用同意，分區與土地同意皆免",
+      "土地與建物同意都須附，但分區證明可免",
+      "須附土地使用分區證明影本及土地使用同意證明，可免附建物使用同意證明",
+      "只須土地使用分區證明，兩項使用同意皆免"
+    ],
+    "answer": 2,
+    "solution": "把資產的所有權分開核對：都市土地要附土地使用分區證明影本；申請人不是土地所有權人，土地使用同意仍須提出；申請人已是建築物所有權人，因此只有建築物同意使用證明適用免附。",
+    "explanation": "把資產的所有權分開核對：都市土地要附土地使用分區證明影本；申請人不是土地所有權人，土地使用同意仍須提出；申請人已是建築物所有權人，因此只有建築物同意使用證明適用免附。",
+    "optionExplanations": [
+      "建物所有人反而可免這項，兩項土地文件仍有要求。",
+      "都市土地須附分區證明，建物同意可免。",
+      "正確：三種文件的判斷分別符合題設條件。",
+      "土地非申請人所有，該同意不能一併免附。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "民宿管理辦法 第 11 條（民國 113 年 12 月 19 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110012&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1088",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1088,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "依法指定的歷史建築擬作民宿，但所有人僅完成初步方案，尚未依文化資產保存法相關條文及授權命令完成程序。只問《民宿管理辦法》第 12 條，何者正確？",
+    "options": [
+      "先取得商業登記可替代文資程序",
+      "尚不能只以已指定為由主張設施設備例外及相關附件免附",
+      "只要被指定，民宿設備標準即當然不適用",
+      "本條不適用歷史建築，只適用古蹟"
+    ],
+    "answer": 1,
+    "solution": "第 12 條不是看到文化資產身分就立即排除一般規定。需先確認建造物屬法定範圍，並依文資法及其授權規定辦理完竣，供作民宿使用才可能適用設備標準例外與特定登記附件免附。",
+    "explanation": "第 12 條不是看到文化資產身分就立即排除一般規定。需先確認建造物屬法定範圍，並依文資法及其授權規定辦理完竣，供作民宿使用才可能適用設備標準例外與特定登記附件免附。",
+    "optionExplanations": [
+      "商業登記與文資程序各有不同法定功能。",
+      "正確：題設尚未完成文資程序，缺乏適用條件。",
+      "指定身分並不等於相關程序辦理完竣。",
+      "歷史建築明列於該條所涵蓋之類型。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "民宿管理辦法 第 12 條（民國 113 年 12 月 19 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110012&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1089",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1089,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "申請民宿登記時，各項圖說均收齊，但地方主管機關對現場實際配置仍有疑問。依《民宿管理辦法》第 15 條，哪一種審查作法有明文依據？",
+    "options": [
+      "只能把疑問寫成補件通知，不得勘查現地",
+      "應由申請人的設計單位自行勘查以取代主管機關作業",
+      "一定由中央主管機關先勘查再移交地方",
+      "得視案件需要邀集相關權責單位現地勘查"
+    ],
+    "answer": 3,
+    "solution": "本條處理的是民宿登記審查中對現況的核對，不是規定所有案件一律實勘。地方主管機關可以視個案需求邀同衛生、消防、建管、農業等相關權責單位到場確認，但這不表示可免除各單位原有的審查。",
+    "explanation": "本條處理的是民宿登記審查中對現況的核對，不是規定所有案件一律實勘。地方主管機關可以視個案需求邀同衛生、消防、建管、農業等相關權責單位到場確認，但這不表示可免除各單位原有的審查。",
+    "optionExplanations": [
+      "第 15 條明確容許在審查中現場勘查。",
+      "設計單位自行勘查不能代替此處的機關作業。",
+      "法條不是由中央先辦的程序。",
+      "正確：地方主管機關得邀有關權責單位實地確認。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "民宿管理辦法 第 15 條（民國 113 年 12 月 19 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110012&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1090",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1090,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "甲因行政區域調整而由政府改編原址門牌；民宿未搬遷，只就新地址申請換發原登記證，且不換發標識牌。依《民宿管理辦法》第 22 條，當次登記證的證照費為何？",
+    "options": [
+      "3,000 元",
+      "免繳",
+      "2,000 元",
+      "1,000 元"
+    ],
+    "answer": 1,
+    "solution": "先分辨此案是政府調整門牌所致的地址變更，不是民宿自行搬遷或登記證普通毀損。第 22 條對這類地址變更換發登記證免證照費，題目也未要求另外換發民宿專用標識牌。",
+    "explanation": "先分辨此案是政府調整門牌所致的地址變更，不是民宿自行搬遷或登記證普通毀損。第 22 條對這類地址變更換發登記證免證照費，題目也未要求另外換發民宿專用標識牌。",
+    "optionExplanations": [
+      "不需將證件與標識牌的一般費率加總。",
+      "正確：地址因行政性門牌改編，僅換登記證免證照費。",
+      "2,000 元是民宿專用標識牌一般規費，非本案。",
+      "1,000 元是一般登記證規費，題目符合例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "民宿管理辦法 第 22 條（民國 113 年 12 月 19 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110012&flno=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1091",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1091,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "民宿旅客自街道進入後會經過門廳再上樓，設計人要在這兩處留設標示位置。只依《民宿管理辦法》第 27 條，哪一組配置正確？",
+    "options": [
+      "三項都放在戶外",
+      "三項都放在門廳",
+      "民宿登記證放戶外，配置圖與標識牌放門廳",
+      "民宿登記證與客房配置圖置於門廳明顯處，專用標識牌置於建築物外部明顯處"
+    ],
+    "answer": 3,
+    "solution": "第 27 條分別指定內外兩處：旅客走入門廳應容易看到登記證和客房配置圖，建築外部則應可辨識專用標識牌。替不同文件規劃展示位置時，不可因公益標示皆供識別而把三者設於同一處。",
+    "explanation": "第 27 條分別指定內外兩處：旅客走入門廳應容易看到登記證和客房配置圖，建築外部則應可辨識專用標識牌。替不同文件規劃展示位置時，不可因公益標示皆供識別而把三者設於同一處。",
+    "optionExplanations": [
+      "登記證與客房配置圖應留在門廳。",
+      "專用標識牌須讓建築外部可見。",
+      "把登記證與專用標識牌的展示位置對調。",
+      "正確：正確分配到門廳及建築物外部。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "民宿管理辦法 第 27 條（民國 113 年 12 月 19 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110012&flno=27"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1092",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1092,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "依法登記的民宿租約期滿，出租人不同意續租，經營者也沒有其他使用該建物的權利。假設原申請文件當時均為真實，依《民宿管理辦法》第 19 條，何者正確？",
+    "options": [
+      "原租期內取得的登記證可永久供原址使用",
+      "把登記證留在原址即可由下一位房客承接",
+      "地方主管機關應因喪失建築物使用權利而廢止民宿登記證",
+      "地方主管機關應以申請文件不實為由撤銷民宿登記證"
+    ],
+    "answer": 2,
+    "solution": "原申請時有合法使用權利，嗣後才因租期屆滿而喪失，不能倒推原登記違法。第 19 條將嗣後喪失土地、建築物或設施使用權利列為應廢止登記證的情形，由地方主管機關處理。",
+    "explanation": "原申請時有合法使用權利，嗣後才因租期屆滿而喪失，不能倒推原登記違法。第 19 條將嗣後喪失土地、建築物或設施使用權利列為應廢止登記證的情形，由地方主管機關處理。",
+    "optionExplanations": [
+      "原受許可並不維持日後不存在的使用權。",
+      "登記證不能因留置原址自行轉由第三人承接。",
+      "正確：喪失建築物使用權利屬法定廢止事由。",
+      "題設排除原申請文件不實，此時也不是已查明的撤銷事由。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "民宿管理辦法 第 19 條（民國 113 年 12 月 19 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110012&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1093",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1093,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "某公司擬經營非觀光旅館的旅館，已取得公司登記與建築物核准使用證明，但尚未申請旅館業登記。只依《旅館業管理規則》第 4 條，可否先開放付費住宿？",
+    "options": [
+      "可以，先營業後補登記是本條的一般程序",
+      "不可以，且必須先改以觀光旅館規則請領中央營業執照",
+      "不可以，仍須向地方主管機關申請旅館業登記並領取登記證",
+      "可以，有建築物核准使用證明即同時取得旅館業資格"
+    ],
+    "answer": 2,
+    "solution": "要區分公司登記、建築物的核准使用與旅館業登記。第 4 條在普通旅館的程序上，將前兩者當成申請所需階段或文件，仍要求向地方主管機關登記且領到登記證後才可營業。",
+    "explanation": "要區分公司登記、建築物的核准使用與旅館業登記。第 4 條在普通旅館的程序上，將前兩者當成申請所需階段或文件，仍要求向地方主管機關登記且領到登記證後才可營業。",
+    "optionExplanations": [
+      "本條並未給先經營再補領的通案例外。",
+      "本案是非觀光旅館，不應硬套不同業種的執照。",
+      "正確：尚未取得地方登記證，不可先開始經營。",
+      "建築物核准使用不等於旅館業登記。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "旅館業管理規則 第 4 條（民國 114 年 6 月 27 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110014&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1094",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1094,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "兩家旅館業者想以同一整層為共同營業處所，輪流接待旅客並使用同一批客房，但各有自己的名稱與收費帳戶。只依《旅館業管理規則》第 5 條，何者正確？",
+    "options": [
+      "分開報帳即可共用",
+      "兩家各用不同名稱即可共用",
+      "仍不得由兩家旅館共同使用同一營業處所",
+      "只要排班時段不同就符合該條"
+    ],
+    "answer": 2,
+    "solution": "先核對經營空間是否仍是同一處所。第 5 條要求固定營業處所，並禁止同一處所由兩家旅館或其他住宿場所共同使用；分開公司、前台時段或收費帳戶，均不會改變題設的空間重合。",
+    "explanation": "先核對經營空間是否仍是同一處所。第 5 條要求固定營業處所，並禁止同一處所由兩家旅館或其他住宿場所共同使用；分開公司、前台時段或收費帳戶，均不會改變題設的空間重合。",
+    "optionExplanations": [
+      "分開帳務不會改變共同使用的空間。",
+      "名稱不同不會分離營業處所。",
+      "正確：同一整層與同一批客房使兩營業處所重合。",
+      "錯開時間並未將同一處所變成不同處所。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "旅館業管理規則 第 5 條（民國 114 年 6 月 27 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110014&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1095",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1095,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "普通旅館的初步平面配置已規劃客房、浴室、交誼室及健身房。只問《旅館業管理規則》第 6 條要求的三項最少空間，圖面仍須明確規劃哪一項？",
+    "options": [
+      "行李寄存室",
+      "旅客接待處",
+      "餐廳",
+      "會議廳"
+    ],
+    "answer": 1,
+    "solution": "以第 6 條列舉的最低空間清單逐項核對：旅客接待處、客房、浴室。題面已有後二項，交誼室及健身空間是另外的服務設施，如未安排旅客接待功能，這份圖面尚未釐清第三項最低空間。",
+    "explanation": "以第 6 條列舉的最低空間清單逐項核對：旅客接待處、客房、浴室。題面已有後二項，交誼室及健身空間是另外的服務設施，如未安排旅客接待功能，這份圖面尚未釐清第三項最低空間。",
+    "optionExplanations": [
+      "行李寄存功能不是此條的列舉。",
+      "正確：旅客接待處是題目尚未規劃的列舉項。",
+      "餐廳不是此條規定的最少空間。",
+      "此條沒有把會議廳當作最低空間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "旅館業管理規則 第 6 條（民國 114 年 6 月 27 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110014&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1096",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1096,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "普通旅館的登記證樓層範圍為 3 至 5 樓。同棟 6 樓也完成整理，業者尚未調整登記證，打算先以「試住」名義把 6 樓納入其營業。只依《旅館業管理規則》第 24 條，何者正確？",
+    "options": [
+      "僅需在網路廣告先標明樓層，即不算擅自擴大",
+      "只要試住天數短於一週即可例外",
+      "同棟建築物之樓層可直接增列為營業範圍",
+      "仍應依登記證載明範圍營業，不得先將 6 樓納入"
+    ],
+    "answer": 3,
+    "solution": "判斷界線應查旅館業登記證載明的營業場所，而不能從建物地址相同或整理竣工推論所有樓層皆可營業。第 24 條禁止擅自擴大，題目的 6 樓並沒有被納入現行登記範圍。",
+    "explanation": "判斷界線應查旅館業登記證載明的營業場所，而不能從建物地址相同或整理竣工推論所有樓層皆可營業。第 24 條禁止擅自擴大，題目的 6 樓並沒有被納入現行登記範圍。",
+    "optionExplanations": [
+      "廣告揭露不能取代擴及 6 樓的相關程序。",
+      "列入營業的時間長短並非此條例外。",
+      "在同一棟內不等於落在同一核准範圍內。",
+      "正確：正確以現行登記範圍為準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "旅館業管理規則 第 24 條（民國 114 年 6 月 27 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110014&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1097",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1097,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "普通旅館於 4 月完成客房翻修並仍有對外出租。依《旅館業管理規則》第 27-1 條，4 月的客房住用統計與該次裝修設備支出，何者符合地方主管機關陳報週期？",
+    "options": [
+      "兩類資料都只需在 7 月底前陳報",
+      "住用統計於 5 月 20 日前陳報，裝修設備支出列入 7 月底前的陳報",
+      "住用統計及裝修設備支出都在 5 月 20 日前單獨陳報",
+      "住用統計於 7 月底前陳報，裝修設備支出於 5 月 20 日前陳報"
+    ],
+    "answer": 1,
+    "solution": "本條以資料性質區分兩種頻率。出租或住用統計按月陳報，4 月資料的次月是 5 月；裝修及設備支出則列入每年 1 月、7 月底前陳報的項目，故這筆 4 月裝修支出不是按月項目。",
+    "explanation": "本條以資料性質區分兩種頻率。出租或住用統計按月陳報，4 月資料的次月是 5 月；裝修及設備支出則列入每年 1 月、7 月底前陳報的項目，故這筆 4 月裝修支出不是按月項目。",
+    "optionExplanations": [
+      "住用統計不能等到半年批次。",
+      "正確：正確區分次月二十日前與半年度陳報。",
+      "裝修設備支出不是客房住用的按月項目。",
+      "兩類資料的陳報週期正好顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "旅館業管理規則 第 27-1 條（民國 114 年 6 月 27 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110014&flno=27-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1098",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1098,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "觀光旅館計畫涉及非都市土地變更編定。送件者尚未有核定的興辦事業計畫，打算先用建築設計圖向交通部申請核准籌設。依《觀光旅館業管理規則》第 5 條，哪一項是正確的程序安排？",
+    "options": [
+      "先完成建築工程並試營運，才能送興辦事業計畫",
+      "先送籌設申請，等營業執照核發後再辦興辦事業計畫",
+      "直接依不涉及土地變更的送件程序辦理",
+      "先由主管機關核准興辦事業計畫，再備定稿本及指定文件申請籌設"
+    ],
+    "answer": 3,
+    "solution": "先問土地處理是否涉及都市計畫變更或非都市土地變更編定。題設屬第 5 條第 1 項第 2 款，興辦事業計畫須先獲主管機關核准，再以定稿本搭配規定文件向交通部申請籌設。",
+    "explanation": "先問土地處理是否涉及都市計畫變更或非都市土地變更編定。題設屬第 5 條第 1 項第 2 款，興辦事業計畫須先獲主管機關核准，再以定稿本搭配規定文件向交通部申請籌設。",
+    "optionExplanations": [
+      "該款不以先施工或試營運為前提。",
+      "把事業計畫核准放得太晚。",
+      "忽略本案涉及土地變更這項關鍵條件。",
+      "正確：先事業計畫、後籌設，符合該款。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則 第 5 條（民國 114 年 1 月 3 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110006&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1099",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1099,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "交通部審查觀光旅館籌設案件，無特殊延展。題設已經過 64 個曆日，其中有 15 日屬依法通知的補正期間，簡化為只須判斷可計入的日數。依《觀光旅館業管理規則》第 6 條，審查已計幾日、離 60 日尚差幾日？",
+    "options": [
+      "49 日，尚有 11 日",
+      "15 日，尚有 45 日",
+      "60 日，已到期",
+      "64 日，已超過 4 日"
+    ],
+    "answer": 0,
+    "solution": "第 6 條原則要求受理後 60 日內作成審查結論，但補正期間不算在這段審查期間。依題設的簡化算法，64－15＝49 日，原審查期間還剩 60－49＝11 日，未使用特殊展延。",
+    "explanation": "第 6 條原則要求受理後 60 日內作成審查結論，但補正期間不算在這段審查期間。依題設的簡化算法，64－15＝49 日，原審查期間還剩 60－49＝11 日，未使用特殊展延。",
+    "optionExplanations": [
+      "正確：49 日與 11 日符合兩步計算。",
+      "15 日是被排除的日數，不是已用審查日數。",
+      "沒有先扣除這段排除計入的補正期。",
+      "把補正的 15 日算入審查期間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則 第 6 條（民國 114 年 1 月 3 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110006&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1100",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1100,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "某觀光旅館新建案已核准籌設並取得建造執照，無第 9 條之 1 的過渡情況，也不考慮展延。只問《觀光旅館業管理規則》第 9 條所定申請用途為觀光旅館之使用執照的原則期限，何者正確？",
+    "options": [
+      "核准籌設後 5 年內向當地建築主管機關申請",
+      "取得建造執照後 5 年內向當地建築主管機關申請",
+      "取得建造執照後 2 年內向公司登記機關申請",
+      "取得建造執照後 1 年內向交通部申請核發使用執照"
+    ],
+    "answer": 1,
+    "solution": "題目鎖定新建案領取建造執照後的下一個建管階段。第 9 條第 1 項第 2 款用建造執照取得日作起點，五年內向當地建築主管機關提出用途為觀光旅館之使用執照申請，不是向交通部請領營業執照。",
+    "explanation": "題目鎖定新建案領取建造執照後的下一個建管階段。第 9 條第 1 項第 2 款用建造執照取得日作起點，五年內向當地建築主管機關提出用途為觀光旅館之使用執照申請，不是向交通部請領營業執照。",
+    "optionExplanations": [
+      "起點不是籌設核准日。",
+      "正確：同時選對起點、年數及受理機關。",
+      "年數與建管受理機關均不符。",
+      "誤將使用執照與下一階段營業程序合併。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則 第 9 條（民國 114 年 1 月 3 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110006&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1101",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1101,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "觀光旅館籌設面積原核定為 7,500 m²，籌設中擬提高為 9,030 m²。只依《觀光旅館業管理規則》第 10 條第 1 項，下列何者正確？",
+    "options": [
+      "是否須報核應以新面積的五分之一判斷，本題毋須報核",
+      "面積調整屬小於五分之一，毋須報核",
+      "變更應報交通部核准，且增加部分超過原面積五分之一，交通部得廢止籌設核准",
+      "增加部分超過五分之一，所以原核准自申請變更當天失效"
+    ],
+    "answer": 2,
+    "solution": "比較基準是原籌設面積，7,500 的五分之一為 1,500 m²。新舊差額 1,530 m² 超過門檻 30 m²。依第 10 條，變更籌設面積須報核，越過門檻的法律文字是得廢止，而非當然失效。",
+    "explanation": "比較基準是原籌設面積，7,500 的五分之一為 1,500 m²。新舊差額 1,530 m² 超過門檻 30 m²。依第 10 條，變更籌設面積須報核，越過門檻的法律文字是得廢止，而非當然失效。",
+    "optionExplanations": [
+      "不能用變更後面積重新放大比較基準。",
+      "增加 1,530 m²，已超過原面積五分之一。",
+      "正確：報核義務與得廢止的效果均判斷正確。",
+      "將機關得作成的廢止誤作自動失效。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則 第 10 條（民國 114 年 1 月 3 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110006&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1102",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1102,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "觀光旅館公司在籌設中依法合併，存續公司準備報送合併議事錄、公司合併登記證明、合併契約書副本及存續公司營業和財務計畫。依《觀光旅館業管理規則》第 11 條第 3 項，還少哪項？",
+    "options": [
+      "開業後旅客住宿登記冊",
+      "普通旅館的等級區分標識",
+      "土地及建築物所有權變更登記證明",
+      "既有館舍客房清掃計畫"
+    ],
+    "answer": 2,
+    "solution": "本條第 3 項是籌設中因公司合併的備查，不是正常開業後資料申報。已備文件對應合併決策、登記契約與營業財務計畫，仍要補上土地及建築物所有權變更登記證明以交代標的權屬。",
+    "explanation": "本條第 3 項是籌設中因公司合併的備查，不是正常開業後資料申報。已備文件對應合併決策、登記契約與營業財務計畫，仍要補上土地及建築物所有權變更登記證明以交代標的權屬。",
+    "optionExplanations": [
+      "尚在籌設中，本項不需開業後旅客名冊。",
+      "其他業別的評鑑標識與合併文件無關。",
+      "正確：這是其餘已備文件之外的法定權屬證明。",
+      "清掃計畫不是本項的合併備查文件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則 第 11 條（民國 114 年 1 月 3 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110006&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1103",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1103,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "一棟觀光旅館共 420 間客房，非分期分區興建，現有 252 間已裝設完成且所在營業樓層均已完工。其營業餐廳總面積只有 375 m²，其餘第 13 條第 1 項條件均已符合。能否按該項申請先行營業？",
+    "options": [
+      "不行，客房應至少完成 300 間",
+      "可以，餐廳只須 240 m²",
+      "可以，因 252 間已占 60%，不用再核對餐廳面積",
+      "不行，餐廳需至少 378 m²，目前短少 3 m²"
+    ],
+    "answer": 3,
+    "solution": "客房完工量同時達 420×0.6＝252 間及至少 240 間；接著以營業客房數算餐廳面積，252×1.5＝378 m²。餐廳少 3 m²，故完成足量客房並不表示該項先行營業條件全數具備。",
+    "explanation": "客房完工量同時達 420×0.6＝252 間及至少 240 間；接著以營業客房數算餐廳面積，252×1.5＝378 m²。餐廳少 3 m²，故完成足量客房並不表示該項先行營業條件全數具備。",
+    "optionExplanations": [
+      "300 間是全案興建規模的門檻，並非裝設完成下限。",
+      "240 是最低已裝設客房數之一，不是餐廳面積。",
+      "客房與餐廳須分別符合，不可只過一項。",
+      "正確：餐廳應有至少 378 m²，現不符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則 第 13 條（民國 114 年 1 月 3 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110006&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1104",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1104,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "既有觀光旅館擬辦理建築物增建。依《觀光旅館業管理規則》第 14 條，哪一種理解正確？",
+    "options": [
+      "應重新辦理公司設立，並一定要再送發起人名冊",
+      "已是觀光旅館，增建一律免按籌設規定辦理",
+      "準用籌設規定，但免附送公司發起人名冊或董事、監察人名冊",
+      "增建只準用營業後旅客資料登記規定"
+    ],
+    "answer": 2,
+    "solution": "第 14 條把既有觀光旅館建築物的增建、改建及修建納入籌設相關規定的準用範圍，但對公司人員名冊有明定免附。題目考的是此法規的程序適用，不因此免去其他建築審查。",
+    "explanation": "第 14 條把既有觀光旅館建築物的增建、改建及修建納入籌設相關規定的準用範圍，但對公司人員名冊有明定免附。題目考的是此法規的程序適用，不因此免去其他建築審查。",
+    "optionExplanations": [
+      "第 14 條未要求重新設立公司，且有名冊免附。",
+      "已有營業資格並不排除後續增建的準用。",
+      "正確：指出準用的規定與免附文件的範圍。",
+      "住客登記是日常營業管理，不是增建程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則 第 14 條（民國 114 年 1 月 3 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110006&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1105",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1105,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "已規劃旅客接待處、客房及浴室的普通旅館，設計團隊考慮取消原方案中的小型會議室以增加後勤空間。只問《旅館業管理規則》第 8 條所定服務設施的性質，哪項正確？",
+    "options": [
+      "會議室屬每家旅館都應設置的空間",
+      "第 8 條禁止普通旅館配置會議室",
+      "會議室是否設置僅由房間數決定，與業務需要無關",
+      "會議室可按業務需要配置，若配置仍須符合相關法令"
+    ],
+    "answer": 3,
+    "solution": "第 8 條屬旅館得依業務需求增設服務空間的規定，例舉會議室及健身房等，沒有要求每家都設。配置選擇也不代表免除符合土地使用、建管等相關法令的責任。",
+    "explanation": "第 8 條屬旅館得依業務需求增設服務空間的規定，例舉會議室及健身房等，沒有要求每家都設。配置選擇也不代表免除符合土地使用、建管等相關法令的責任。",
+    "optionExplanations": [
+      "會議室不是本條的強制配置。",
+      "本條明列可以配置會議室。",
+      "本條採業務需要，未以固定房間數作唯一條件。",
+      "正確：兼顧業務彈性與依法配置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "旅館業管理規則 第 8 條（民國 114 年 6 月 27 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110014&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1106",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1106,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "甲依法設立登記的普通旅館有數個營業樓層。甲打算只出售其中一層旅館建築物，將其餘仍作原旅館使用。只依《旅館業管理規則》第 28-1 條第 1 項，何者正確？",
+    "options": [
+      "可出售，只要以樓層編號清楚區分",
+      "可出售，因其餘樓層仍維持旅館經營",
+      "不可採此分割轉讓；本項容許的是全部轉讓而非拆分出售",
+      "可出售，但同一受讓人日後應再買其他樓層"
+    ],
+    "answer": 2,
+    "solution": "本案不是租借附屬空間，而是把已登記的旅館建築物分割轉讓。第 28-1 條第 1 項以整體轉讓與部分轉讓區分，題目只賣其中一層，不會因剩餘部分仍營業或標示清楚而符合。",
+    "explanation": "本案不是租借附屬空間，而是把已登記的旅館建築物分割轉讓。第 28-1 條第 1 項以整體轉讓與部分轉讓區分，題目只賣其中一層，不會因剩餘部分仍營業或標示清楚而符合。",
+    "optionExplanations": [
+      "登記或標示樓層不構成分割出售例外。",
+      "保留營業不改變已部分轉讓的事實。",
+      "正確：本項明定原則不得分割轉讓。",
+      "條文不允許以日後可能再買來代替本次全部轉讓。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "旅館業管理規則 第 28-1 條（民國 114 年 6 月 27 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110014&flno=28-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1107",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1107,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "觀光旅館原核准與他種用途綜合設計且共用基地，現欲把同幢辦公樓層改供旅館使用。交通部已核准變更計畫，工程已竣工且有變更使用執照核准文件及竣工圖，但尚未辦理營業前查驗。依《觀光旅館業管理規則》第 15 條，下一步何者正確？",
+    "options": [
+      "備具變更使用執照核准文件影本及竣工圖，報交通部會同相關機關查驗合格再營業",
+      "向一般旅行業主管機關登錄該層即可",
+      "已有交通部事前核准，該層可直接營業",
+      "將辦公樓層保留為另一公司名下，即無查驗義務"
+    ],
+    "answer": 0,
+    "solution": "第 15 條的特殊前提是同幢其他用途部分改供原觀光旅館使用。須區分變更前的計畫核准與變更部分完工後的查驗，後者以變更使用執照核准文件影本和竣工圖作為報驗文件。",
+    "explanation": "第 15 條的特殊前提是同幢其他用途部分改供原觀光旅館使用。須區分變更前的計畫核准與變更部分完工後的查驗，後者以變更使用執照核准文件影本和竣工圖作為報驗文件。",
+    "optionExplanations": [
+      "正確：完工文件及會同查驗步驟皆符合法定程序。",
+      "旅行業登錄並非此案的建築用途及營業程序。",
+      "事前核准不等於完工後查驗合格。",
+      "持有人的名義不構成查驗豁免。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則 第 15 條（民國 114 年 1 月 3 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110006&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1108",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1108,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "某觀光旅館建築物經法院拍賣，買受人依法申請繼續經營，半數樓層沿用原用途，另一部分辦理變更使用。只問《觀光旅館業管理規則》第 33 條第 3 項的建築設備標準審核基準，何者正確？",
+    "options": [
+      "兩部分均只適用原籌設時法令",
+      "維持原用途部分按原籌設時法令，變更使用部分按申請時法令",
+      "全棟以鑑價報告的估價日法令為準",
+      "全棟不論用途一概按拍定日法令"
+    ],
+    "answer": 1,
+    "solution": "法院拍賣後繼續經營的案件，不以拍定日統一替代設備標準適用時點。第 33 條第 3 項要求先劃分用途是否變更：維持原用途沿用原籌設時法令，變更使用的範圍則用申請時法令。",
+    "explanation": "法院拍賣後繼續經營的案件，不以拍定日統一替代設備標準適用時點。第 33 條第 3 項要求先劃分用途是否變更：維持原用途沿用原籌設時法令，變更使用的範圍則用申請時法令。",
+    "optionExplanations": [
+      "凡變更使用的部分，不能都沿用舊法令。",
+      "正確：按是否改變使用分別確定審核基準。",
+      "估價屬鑑價目的，與本項基準不同。",
+      "拍定時間不是本項統一的標準適用時點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則 第 33 條（民國 114 年 1 月 3 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110006&flno=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1109",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1109,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "某觀光旅館的建築物主體已確定滅失，並非例行整修暫停。依《觀光旅館業管理規則》第 34 條，業者對原營業執照的處理何者正確？",
+    "options": [
+      "應於 15 日內檢附規定文件向交通部申請註銷",
+      "只要暫停期間未滿一年，無須另處理營業執照",
+      "可將執照轉用至另一棟自有建築",
+      "只需等評鑑期限屆滿，原營業執照就不必申請註銷"
+    ],
+    "answer": 0,
+    "solution": "題目是建築物主體已滅失，不是仍保有原館舍、之後可復業的暫停。第 34 條另規定主體滅失時應在 15 日內向交通部申請註銷，並提出原執照、標識及公司決議等規定文件。",
+    "explanation": "題目是建築物主體已滅失，不是仍保有原館舍、之後可復業的暫停。第 34 條另規定主體滅失時應在 15 日內向交通部申請註銷，並提出原執照、標識及公司決議等規定文件。",
+    "optionExplanations": [
+      "正確：15 日內提出註銷申請是本案義務。",
+      "暫停的最長年限不能套用主體滅失。",
+      "原執照不會因其他建築也是自有而可轉用。",
+      "評鑑期間沒有取代應申請的註銷程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則 第 34 條（民國 114 年 1 月 3 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110006&flno=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1110",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1110,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "觀光旅館規劃把部分會議場所出租給活動業者營運，另擬把一整層客房出租給同一公司自行經營。依《觀光旅館業管理規則》第 35 條，哪一份營運意見正確？",
+    "options": [
+      "兩部分都不得出租供他人經營",
+      "會議場所出租後責任當然轉給承租方，客房可仿照辦理",
+      "兩部分都是出租，可用同一組規定放行",
+      "客房不得如此分租經營；部分會議場所可出租，但承租方須遵守規則，有違反時旅館仍負規定責任"
+    ],
+    "answer": 3,
+    "solution": "本條分開處理客房與附屬場所。客房不能把全部或一部分出租他人經營；餐廳、會議場所等部分附屬設施出租後，承租人及其職工仍受規則約束，違反時旅館仍負其規則責任。",
+    "explanation": "本條分開處理客房與附屬場所。客房不能把全部或一部分出租他人經營；餐廳、會議場所等部分附屬設施出租後，承租人及其職工仍受規則約束，違反時旅館仍負其規則責任。",
+    "optionExplanations": [
+      "部分會議場所出租不在客房禁令之內。",
+      "出租不免除旅館責任，亦不能類推放行客房。",
+      "客房與會議場所的限制不同。",
+      "正確：兩類空間及出租後責任均判斷正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則 第 35 條（民國 114 年 1 月 3 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110006&flno=35"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1111",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1111,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民宿與旅館設置",
+    "question": "民宿投保方案的每一個人身體傷亡限額為 200 萬元、每一事故身體傷亡 1,000 萬元、每一事故財產損失 160 萬元、保險期間總額 2,500 萬元。假設無較保障消費者的地方自治法規，只問《民宿管理辦法》第 24 條的最低保額，哪項是唯一必要調整？",
+    "options": [
+      "保險期間總額應調高到 3,400 萬元",
+      "個人身體傷亡應調高到 300 萬元",
+      "每一事故財產損失額應調高至少 40 萬元",
+      "事故身體傷亡應調高到 1,500 萬元"
+    ],
+    "answer": 2,
+    "solution": "本案應逐項比對民宿適用的四個下限，不能用保險期間總額抵補單項。前兩項達 200 萬元、1,000 萬元，總額高於 2,400 萬元；財產損失一項僅 160 萬元，距 200 萬元尚差 40 萬元。",
+    "explanation": "本案應逐項比對民宿適用的四個下限，不能用保險期間總額抵補單項。前兩項達 200 萬元、1,000 萬元，總額高於 2,400 萬元；財產損失一項僅 160 萬元，距 200 萬元尚差 40 萬元。",
+    "optionExplanations": [
+      "2,500 萬元已高於本案 2,400 萬元下限。",
+      "每人 200 萬元已符合民宿本項標準。",
+      "正確：160 萬元低於 200 萬元，差額為 40 萬元。",
+      "每事故身體傷亡 1,000 萬元已達門檻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依所引民宿管理辦法（113/12/19）、旅館業管理規則（114/06/27）或觀光旅館業管理規則（114/01/03）之個別條文；不同住宿類型的要件不可混用。",
+    "explanationSources": [
+      {
+        "title": "民宿管理辦法 第 24 條（民國 113 年 12 月 19 日 修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110012&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-926",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 926,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體結構",
+    "question": "混凝土空心砌塊牆在一指定水平斷面的外包截面積為 84,000 mm²，塊體淨實體面積 42,000 mm²。只在題定兩條豎向承壓芯柱灌漿，每條在此斷面增 7,000 mm²；其他芯孔空置。若 112 kN 全按題定等應力簡化分配到實體塊材與有效灌漿，平均壓應力為何？",
+    "options": [
+      "1.33 MPa",
+      "2.00 MPa",
+      "2.29 MPa",
+      "2.67 MPa"
+    ],
+    "answer": 1,
+    "solution": "題目認列的承壓面是實際有實體可傳力的區域，並按等應力簡化；有效面積為 42,000＋2×7,000＝56,000 mm²，得到 112,000／56,000＝2.00 MPa。這只是給定截面荷載帳，不替代實際砌體規範中材料與受力驗證。",
+    "explanation": "題目認列的承壓面是實際有實體可傳力的區域，並按等應力簡化；有效面積為 42,000＋2×7,000＝56,000 mm²，得到 112,000／56,000＝2.00 MPa。這只是給定截面荷載帳，不替代實際砌體規範中材料與受力驗證。",
+    "optionExplanations": [
+      "1.33 MPa 把沒有灌滿的空洞也計入外包總面積。",
+      "正確：計入實體砌塊與兩條題定有效灌漿芯柱。",
+      "2.29 MPa 只計到一條灌漿芯柱。",
+      "2.67 MPa 漏算兩條有效灌漿芯柱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA TEK 03-02A《Grouting Concrete Masonry Walls》",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=TEK+03-02A&post_id=522170"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-927",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 927,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體結構",
+    "question": "一面配筋砌體的垂直拉力由底部鋼筋進入並靠連續芯孔灌漿將其傳到砌塊。拍攝到牆面灰縫平整，探查卻顯示其中一條設計灌漿芯孔有長段中空，鋼筋仍在。最需重新確認哪項？",
+    "options": [
+      "外觀灰縫平整，所以該芯孔力學可照原圖",
+      "只要鋼筋仍在，就能按原灌漿黏結長度直接計算",
+      "鋼筋黏結、錨定及芯柱傳力的實際有效段，不能由牆面外觀代替",
+      "中空只影響牆體熱傳，與結構無關"
+    ],
+    "answer": 2,
+    "solution": "芯孔中的灌漿是在鋼筋、芯柱及砌塊間傳力的重要介質。當題定本應連續的芯孔存在長段缺漿，不能把這段自動視為可提供原設計黏結與錨定。應依設計及實測檢核其真實有效段和對整體傳力的影響。",
+    "explanation": "芯孔中的灌漿是在鋼筋、芯柱及砌塊間傳力的重要介質。當題定本應連續的芯孔存在長段缺漿，不能把這段自動視為可提供原設計黏結與錨定。應依設計及實測檢核其真實有效段和對整體傳力的影響。",
+    "optionExplanations": [
+      "灰縫外觀不能證明內部芯孔填實。",
+      "鋼筋存在不等於其周圍有傳力黏結介質。",
+      "正確：需根據灌漿斷續狀態重新確認有效路徑。",
+      "中空可能改變材料間傳力，不只影響熱工。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA TEK 03-02A《Grouting Concrete Masonry Walls》",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=TEK+03-02A&post_id=522170"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-928",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 928,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體結構",
+    "question": "某砌體梁以水平連續灌漿帶將拉力分散到兩組豎向配筋芯柱。檢視局部自由體，水平帶由左輸入 28 kN 拉力，右側有兩個並聯傳力界面。近端界面可靠水平分力上限 10 kN，遠端界面可分到餘量且題定其他條件足夠。只問遠端所需水平分力至少多少？",
+    "options": [
+      "10 kN",
+      "14 kN",
+      "28 kN",
+      "18 kN"
+    ],
+    "answer": 3,
+    "solution": "由該局部的水平力平衡，兩組界面應共同抵抗 28 kN，近端至多 10 kN，故遠端不得少於 28−10＝18 kN。這是容量上界得到的必要條件，不證明實際分配會恰達此值，也不等於界面的設計容量已驗證。",
+    "explanation": "由該局部的水平力平衡，兩組界面應共同抵抗 28 kN，近端至多 10 kN，故遠端不得少於 28−10＝18 kN。這是容量上界得到的必要條件，不證明實際分配會恰達此值，也不等於界面的設計容量已驗證。",
+    "optionExplanations": [
+      "只沿用了近端上限，兩處合力將不足。",
+      "平均各 14 kN 會超過近端題定上限。",
+      "28 kN 是把近端可分擔的機制全部忽略之需求，不是最小必要值。",
+      "正確：近端最多提供 10 kN，剩餘至少為 18 kN。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA TEK 03-02A《Grouting Concrete Masonry Walls》",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=TEK+03-02A&post_id=522170"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-929",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 929,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體結構",
+    "question": "某段老磚牆以現地灰縫剪力指標試驗作局部比較。依題定簡化，兩試點的受剪面積一致，法向壓應力卻分別為 0.20、0.40 MPa；較高壓力一點測得剪力強度也較大。若目的是比較兩段砂漿的內在黏結差異，哪項合理？",
+    "options": [
+      "先控制或校正法向壓應力，不能把結果差全歸給砂漿黏結",
+      "壓力差不可能影響灰縫滑移",
+      "較高壓力點量得較強就足以斷定該砂漿配比更佳",
+      "兩試點面積相同就自動消除法向壓應力差"
+    ],
+    "answer": 0,
+    "solution": "題定灰縫的剪力傳遞可能同時含黏結與受壓接觸產生的摩擦。只有兩個法向壓力不同試點的較高或較低剪力，不足以辨識砂漿本身；應控制法向壓力或使用已驗證的校正，並留意兩點既有狀況與變異。",
+    "explanation": "題定灰縫的剪力傳遞可能同時含黏結與受壓接觸產生的摩擦。只有兩個法向壓力不同試點的較高或較低剪力，不足以辨識砂漿本身；應控制法向壓力或使用已驗證的校正，並留意兩點既有狀況與變異。",
+    "optionExplanations": [
+      "正確：須區分外在法向壓力及欲比較的砂漿行為。",
+      "與受壓接觸相關的摩擦可影響滑移。",
+      "觀察結果不足以排除法向壓力造成差別。",
+      "面積相同不等於法向力或法向應力相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1531《In Situ Measurement of Masonry Mortar Joint Shear Strength Index》",
+        "url": "https://store.astm.org/standards/c1531"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-930",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 930,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體結構",
+    "question": "同一小區砌體灰縫在題設的兩組受控試件得到直線近似 τ＝c＋μσ。σ＝0.20 MPa 時 τ＝0.32 MPa，σ＝0.50 MPa 時 τ＝0.50 MPa。以這兩點解出該小區模型的 c、μ；不外推至其他牆。",
+    "options": [
+      "0.12 MPa、0.60",
+      "0.20 MPa、0.60",
+      "0.20 MPa、1.00",
+      "0.32 MPa、0.36"
+    ],
+    "answer": 1,
+    "solution": "兩點的剪應力差是 0.18 MPa，除以法向應力差 0.30 MPa 得無因次斜率 μ＝0.60。把任一組帶回，c＝0.32−0.60×0.20＝0.20 MPa。截距和斜率是這個題設模型的擬合量，不能視為整棟牆的通用常數。",
+    "explanation": "兩點的剪應力差是 0.18 MPa，除以法向應力差 0.30 MPa 得無因次斜率 μ＝0.60。把任一組帶回，c＝0.32−0.60×0.20＝0.20 MPa。截距和斜率是這個題設模型的擬合量，不能視為整棟牆的通用常數。",
+    "optionExplanations": [
+      "0.12 MPa 是第一點的摩擦項，非截距。",
+      "正確：斜率與截距都由兩點正確解出。",
+      "假設 μ＝1 會使第二點的預測變成 0.70 MPa。",
+      "把第一個受壓試點的強度當成零法向應力截距。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1531《In Situ Measurement of Masonry Mortar Joint Shear Strength Index》",
+        "url": "https://store.astm.org/standards/c1531"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-931",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 931,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體結構",
+    "question": "無筋實心磚牆經專業人員以單扁千斤頂在既有致密區估計其砌體當地現存壓應力 0.38 MPa。報告沒有另取稜柱試體或施作強度試驗。僅憑此數值，哪項可以成立？",
+    "options": [
+      "已知該牆極限受壓強度為 0.38 MPa",
+      "牆上任何點都同樣處在 0.38 MPa 的壓應力",
+      "這是特定位置在原荷載下的實測應力估值，非砌體極限強度",
+      "該牆水平灰縫剪力強度必等於 0.38 MPa"
+    ],
+    "answer": 2,
+    "solution": "單扁千斤頂在這種用途是估計特定位置當下由既有荷重造成的壓應力。試驗不是把整個砌體試件加載到壓碎，也沒有量到水平灰縫的滑移破壞力；極限強度及牆內其他位置的應力需以相應資料另作評估。",
+    "explanation": "單扁千斤頂在這種用途是估計特定位置當下由既有荷重造成的壓應力。試驗不是把整個砌體試件加載到壓碎，也沒有量到水平灰縫的滑移破壞力；極限強度及牆內其他位置的應力需以相應資料另作評估。",
+    "optionExplanations": [
+      "將現有作用值誤讀成材料破壞門檻。",
+      "局部量測不能概括全部牆高和開口區。",
+      "正確：此結論符合題定的試驗量與適用範圍。",
+      "壓應力與剪力強度不是同一試驗量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA 356 §7.3.2《Evaluation and Testing of Masonry Materials and Components》",
+        "url": "https://nehrpsearch.nist.gov/static/files/FEMA/PB2009105376.pdf#page=277"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-932",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 932,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體結構",
+    "question": "一牆的原型為局部灌漿的多種砌塊組合；稜柱壓縮試驗報告有兩組：甲取相同砌塊、砂漿與代表性灌漿方式，乙只取單顆未灌漿砌塊作單元抗壓。題目只問哪份比較能支持此牆組合體壓縮材料輸入，並非證明整牆承載。",
+    "options": [
+      "甲較直接，因試件反映砌塊、灰縫與灌漿的組合作用",
+      "乙較直接，單顆壓強本來就等於組合牆壓強",
+      "甲乙可互換，只要破壞荷重數值相同",
+      "甲可直接證明任何長牆的整體偏心承載"
+    ],
+    "answer": 0,
+    "solution": "稜柱試驗的價值在於以代表性砌塊、砂漿與灌漿組成檢查組合體受壓的材料表現；單顆砌塊試驗沒有這些接觸、約束與界面。即使稜柱見證可靠，整牆仍須另評估荷載偏心、尺寸、支承及牆體缺陷。",
+    "explanation": "稜柱試驗的價值在於以代表性砌塊、砂漿與灌漿組成檢查組合體受壓的材料表現；單顆砌塊試驗沒有這些接觸、約束與界面。即使稜柱見證可靠，整牆仍須另評估荷載偏心、尺寸、支承及牆體缺陷。",
+    "optionExplanations": [
+      "正確：甲的組合條件對目標材料性質較具代表性。",
+      "單元試驗缺少組合砌體的灰縫及填充機制。",
+      "相同破壞荷重並不使幾何、淨面積及試件組成等同。",
+      "材料試體結果不能代替整個構件與穩定性評估。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1314《Compressive Strength of Masonry Prisms》",
+        "url": "https://store.astm.org/standards/c1314"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-933",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 933,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體結構",
+    "question": "兩道外牆飾面各由本層的鋼托角承托重量。上層托角下原留水平軟縫以容許框架向下移動。施工把軟縫填成硬砂漿，題定下層磚頂在設計變位內可能接觸托角。哪項較合理？",
+    "options": [
+      "硬填後必使上、下層自重仍維持原設計分段",
+      "原本不應有的接觸會把托角下降的位移轉成下層飾面的附加壓力，需查路徑",
+      "縫中砂漿仍等同自由淨空",
+      "托角下降只能產生下層磚牆拉力，無壓力可能"
+    ],
+    "answer": 1,
+    "solution": "分段承托設計的軟縫讓托角相對下層飾面下降時不把位移強制傳入下層。若改為硬填且變位範圍內接觸，托角可把力直接壓給下層磚頂，改變原分段支承的負擔及局部裂損風險，不宜只按原圖判斷。",
+    "explanation": "分段承托設計的軟縫讓托角相對下層飾面下降時不把位移強制傳入下層。若改為硬填且變位範圍內接觸，托角可把力直接壓給下層磚頂，改變原分段支承的負擔及局部裂損風險，不宜只按原圖判斷。",
+    "optionExplanations": [
+      "硬接觸正可能破壞原本分段互不壓迫的前提。",
+      "正確：接觸提供原先沒有的附加壓力路徑。",
+      "硬砂漿能傳壓，並不等同淨空。",
+      "上側硬物下移接觸下側磚頂，直接效果可為壓縮。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA TEK 03-06C《Concrete Masonry Veneers》",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=TEK+03-06C&post_id=522142"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-934",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 934,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體結構",
+    "question": "一段飾面採等距拉結件，把設計面外吸力 1.2 kN/m² 傳給背牆。原規則格網在完整內區的水平、垂直間距均 0.60 m；局部修改僅使水平間距變成 0.90 m，垂直不變。只依題定矩形分攤面積，修改後內區單件平均受力多少？",
+    "options": [
+      "0.432 kN",
+      "0.540 kN",
+      "0.648 kN",
+      "1.080 kN"
+    ],
+    "answer": 2,
+    "solution": "單件面外需求由其水平、垂直分攤寬度的乘積與面壓相乘。原值為 1.2×0.60×0.60＝0.432 kN，新值為 1.2×0.90×0.60＝0.648 kN；只改一個方向故只放大 1.5 倍，且此估值不涵蓋角部與邊界。",
+    "explanation": "單件面外需求由其水平、垂直分攤寬度的乘積與面壓相乘。原值為 1.2×0.60×0.60＝0.432 kN，新值為 1.2×0.90×0.60＝0.648 kN；只改一個方向故只放大 1.5 倍，且此估值不涵蓋角部與邊界。",
+    "optionExplanations": [
+      "0.432 kN 是修改前的完整內區荷載。",
+      "0.540 是分攤面積的 m² 數字，未乘面壓。",
+      "正確：取新的矩形分攤面積 0.54 m² 乘上題定吸力。",
+      "1.080 忽略另一個垂直分攤寬度，量值不是單件所得。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA TEK 03-06C《Concrete Masonry Veneers》",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=TEK+03-06C&post_id=522142"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-935",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 935,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體結構",
+    "question": "一片既有無筋磚牆正考慮拆除鄰接的非承載飾板。測試工程師在專業核定小載重下從外側施加面外荷重，原案模型忽略飾板，量測卻證實飾板在首次接觸後確有一部分面外反力。若要評估拆除後狀態，哪項做法較合理？",
+    "options": [
+      "維持試驗原反力分配，因飾板的名稱是非承載",
+      "直接將待拆除飾板的反力列為改造後的永久支承",
+      "按拆除後確定存在的支承重評，原測試的接觸參與不宜作永久依據",
+      "把原試測反力都從風力需求扣除，因拆板也減少室內空間"
+    ],
+    "answer": 2,
+    "solution": "施工前量到的表現有一條實際接觸路徑，無論飾板名目分類如何，都可能降低當時其餘支承的需求。修繕後如果接觸面移除，永久設計須以改後真正存在的支承重做模型，試驗資料仍可用於辨識前後不同的荷載路徑。",
+    "explanation": "施工前量到的表現有一條實際接觸路徑，無論飾板名目分類如何，都可能降低當時其餘支承的需求。修繕後如果接觸面移除，永久設計須以改後真正存在的支承重做模型，試驗資料仍可用於辨識前後不同的荷載路徑。",
+    "optionExplanations": [
+      "零件名目不能推翻已觀測到的接觸受力。",
+      "移除後沒有該接觸邊界，不能在永久模型繼續給它反力。",
+      "正確：以維修後確認存在的路徑為新模型，且不誤用舊試驗。",
+      "拆除接觸路徑不會使題給外載自動扣除舊反力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST BSS 73《Structural Performance of Masonry Walls under Compression and Flexure》",
+        "url": "https://www.nist.gov/publications/structural-performance-masonry-walls-under-compression-and-flexure"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-936",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 936,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體結構",
+    "question": "磚牆小試件的灰縫正向可承壓、題定不能承拉。第一次直接剪切時夾具固定法向合力；第二次改為固定法向位移，並已觀測接觸面存在受剪膨脹趨勢。其餘條件相同。若第二次的限制使法向壓力上升，何者可據此推論？",
+    "options": [
+      "兩次法向應力必定始終相同",
+      "第二次的剪力曲線可能受增加的接觸壓力影響，不能當作同一法向荷載下的新點",
+      "法向位移固定就表示剪切位移必為零",
+      "第二次的法向壓力增加可證明磚塊無任何損傷"
+    ],
+    "answer": 1,
+    "solution": "固定法向力是維持力的邊界條件，固定法向位移則讓反力隨材料傾向膨脹而改變。既已量到限制側的壓力增加，剪力曲線會反映可能變動的摩擦貢獻，故兩次試驗不是相同法向荷載之單純重測。",
+    "explanation": "固定法向力是維持力的邊界條件，固定法向位移則讓反力隨材料傾向膨脹而改變。既已量到限制側的壓力增加，剪力曲線會反映可能變動的摩擦貢獻，故兩次試驗不是相同法向荷載之單純重測。",
+    "optionExplanations": [
+      "第二次明訂法向壓力上升，與力保持固定不同。",
+      "正確：證據顯示邊界改變，須把可能的額外壓力與剪力聯繫。",
+      "固定一個法向自由度不能消除另一個切向自由度。",
+      "壓力增加只描述接觸狀態，不能證明材料未損傷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1531《In Situ Measurement of Masonry Mortar Joint Shear Strength Index》",
+        "url": "https://store.astm.org/standards/c1531"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-937",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 937,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體結構",
+    "question": "一塊均勻側壓下的既有砌體牆板，原檢算以四邊有效支承，另有一案只在上下兩邊妥可靠住。但原試驗板四邊都有強固側框，兩案厚度、材質相同。若擬只引用原試驗作第二案之承載佐證，哪項合理？",
+    "options": [
+      "四邊試驗的性能不能直接移植，應按上下支承的荷載路徑與跨向重新評估",
+      "支承減少只會減少反力，不會改變牆板內力",
+      "材質相同即可直接延用四邊試驗承載",
+      "左右側框有無只影響保溫，不影響面外彎曲"
+    ],
+    "answer": 0,
+    "solution": "面外牆板的反力分布與彎曲跨度由有效邊界決定。四邊支承可把部分需求送往側邊並改變彎曲模式；缺少可靠側框時應按剩餘邊界確認主要荷載路徑、接頭與可能的面外破壞，不能以厚度與材質等同補償失去的支承。",
+    "explanation": "面外牆板的反力分布與彎曲跨度由有效邊界決定。四邊支承可把部分需求送往側邊並改變彎曲模式；缺少可靠側框時應按剩餘邊界確認主要荷載路徑、接頭與可能的面外破壞，不能以厚度與材質等同補償失去的支承。",
+    "optionExplanations": [
+      "正確：牆板面外的作用機制隨邊界改變，需重評。",
+      "整體荷載仍須平衡，反力重新分配也會改內力。",
+      "試驗邊界須有代表性，不能只比材料。",
+      "可傳側向反力的側框對面外行為有結構作用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST BSS 73《Structural Performance of Masonry Walls under Compression and Flexure》",
+        "url": "https://www.nist.gov/publications/structural-performance-masonry-walls-under-compression-and-flexure"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-938",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 938,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體結構",
+    "question": "題定砌體灰縫小區沿裂縫的剪力只來自黏結與接觸摩擦。在某次回載之前，貫通裂縫已永久破壞黏結，但壓力重新使裂面閉合且可產生摩擦。不考慮咬合、配筋或修補。何者合理？",
+    "options": [
+      "裂面閉合使原砂漿黏結瞬間完全復原",
+      "既然曾開裂，閉合時也不可能再傳任何剪力",
+      "閉合且受壓時可再有摩擦剪力，但不應自動恢復原黏結項",
+      "只要閉合，剪力容量就與法向壓力無關"
+    ],
+    "answer": 2,
+    "solution": "接觸閉合與材料損傷回復是兩件事。題設已失去的黏結不會只因裂面貼合而回復；但閉合又有正向壓力時，可再動員與接觸壓力相關的摩擦。只在本題限定機制下做判讀，不推及有其他鉤結或修補的情況。",
+    "explanation": "接觸閉合與材料損傷回復是兩件事。題設已失去的黏結不會只因裂面貼合而回復；但閉合又有正向壓力時，可再動員與接觸壓力相關的摩擦。只在本題限定機制下做判讀，不推及有其他鉤結或修補的情況。",
+    "optionExplanations": [
+      "裂面接觸未將破壞的材料重新黏合。",
+      "閉合受壓時，題設仍許可摩擦傳剪。",
+      "正確：正確區分可恢復的接觸條件與不可自動恢復的黏結。",
+      "壓力會影響接觸摩擦，不能免除它的作用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1531《In Situ Measurement of Masonry Mortar Joint Shear Strength Index》",
+        "url": "https://store.astm.org/standards/c1531"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-939",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 939,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構載重試驗",
+    "question": "既有 RC 連續樓板現要評估中柱周圍在「鄰跨不等載」時的剪力與傳遞不平衡彎矩。試驗計畫卻讓兩個尺寸、性質相同的鄰跨承受對稱荷重，恰使中柱兩側該方向的端彎矩相消。何者最適當？",
+    "options": [
+      "同時加載兩跨的總力大，所以一定包絡不等載的中柱彎矩",
+      "兩跨對稱試驗只須夠重，就不必對準所問反應",
+      "按工程師核定工況另行檢核不對稱荷載效應，不把對稱試驗視為已證明",
+      "既然兩側端彎矩相消，中柱所有剪力及沖切效應都必為零"
+    ],
+    "answer": 2,
+    "solution": "本試驗要複核的是柱周剪力與不平衡彎矩，不只是試載的總重量。兩跨對稱加載可能提高垂直剪力但同時讓柱周傳遞彎矩互抵，不能代表一側明顯較重的使用工況；實際試驗方案需經工程核定並符合安全程序。",
+    "explanation": "本試驗要複核的是柱周剪力與不平衡彎矩，不只是試載的總重量。兩跨對稱加載可能提高垂直剪力但同時讓柱周傳遞彎矩互抵，不能代表一側明顯較重的使用工況；實際試驗方案需經工程核定並符合安全程序。",
+    "optionExplanations": [
+      "總重未必對特定反應保守，位置同樣重要。",
+      "未激發的反應不能靠增加對稱總力證明。",
+      "正確：需對準欲驗證的不平衡彎矩，做有代表性的工況評估。",
+      "彎矩互抵不等於垂直剪力也互抵。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI 437R-19《Strength Evaluation of Existing Concrete Buildings》",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/437R-19_preview.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-940",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 940,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構載重試驗",
+    "question": "既有樓板維修後在專業核定的試驗中有三個已列入的判讀指標：峰值撓度、卸載恢復及鄰接支點局部裂縫。前二者紀錄均符合題定判準，但第三項相機在荷載持續期斷線，沒有其他等效觀測。哪項判讀正確？",
+    "options": [
+      "兩項通過就可把未量到的裂縫項判通過",
+      "缺少第三項資料等於已證實裂縫超標",
+      "以任一撓度紀錄替代裂縫觀測，因為兩者必成比例",
+      "明列已通過兩項，第三項未驗證，依專業計畫解決缺失再下整體結論"
+    ],
+    "answer": 3,
+    "solution": "預先指定的各判讀指標針對不同現象。峰值撓度與卸載恢復不能自動揭示支點附近局部開裂；沒有有效資料時應記為未驗證而不是通過或不通過，並由負責人依核定計畫、現地狀態與訊號缺失程度決定補查。",
+    "explanation": "預先指定的各判讀指標針對不同現象。峰值撓度與卸載恢復不能自動揭示支點附近局部開裂；沒有有效資料時應記為未驗證而不是通過或不通過，並由負責人依核定計畫、現地狀態與訊號缺失程度決定補查。",
+    "optionExplanations": [
+      "多數通過不能替未觀測的必要指標背書。",
+      "資料缺失並非實體不合格的直接證據。",
+      "局部裂縫和整體撓度不具題定固定比例。",
+      "正確：如實區分已有結果、仍缺資料和最終判定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI CODE-437.2-22《Load Testing of Concrete Structures》",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/437.2-22_preview.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-941",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 941,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構載重試驗",
+    "question": "某被測 RC 跨段在專業核定階段試驗中，所有荷載先由位在地面的反力架經千斤頂加到測試樓面。修改方案擬把反力架改固定到同一受測梁的另一端，仍要求千斤頂讀 80 kN。只問能否當成完全相同的外部荷載工況。",
+    "options": [
+      "能，因兩個千斤頂面板都顯示 80 kN",
+      "不能，應在整體自由體上計入反力架送回同一梁的力與可能力矩",
+      "能，因反力施力點不屬於試驗外力",
+      "應把兩個方向直接加成 160 kN 的下壓力"
+    ],
+    "answer": 1,
+    "solution": "千斤頂只量到一對作用與反作用的相互力。反力若由地面承擔與若由被測梁的另一位置承擔，整個受測體所受的力組及彎矩圖會不同。應畫整體自由體標出兩個實際施力點和方向，再比較控制截面的受力需求。",
+    "explanation": "千斤頂只量到一對作用與反作用的相互力。反力若由地面承擔與若由被測梁的另一位置承擔，整個受測體所受的力組及彎矩圖會不同。應畫整體自由體標出兩個實際施力點和方向，再比較控制截面的受力需求。",
+    "optionExplanations": [
+      "表壓相同只代表局部作用相同，不能代表荷載全局相同。",
+      "正確：改動反力傳回位置，須重畫受測體的力、力矩與反力路徑。",
+      "若反力作用到受測梁，對梁自由體就是外力之一。",
+      "作用反作用在不同點方向相反，不能都當成下壓。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI CODE-437.2-22《Load Testing of Concrete Structures》",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/437.2-22_preview.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-942",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 942,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構載重試驗",
+    "question": "以核定荷載作兩回合服務性試驗。兩回合的峰值相對各回合起始基準的緩變撓度皆為 8 mm，但第二回合起始的絕對標高相對試驗最初低了 1.4 mm；同時穩定參考點驗證合格。只問對第二回合資料的紀錄方式。",
+    "options": [
+      "各從零開始代表完全沒有基準位移變化",
+      "只要峰值增量相同，應刪除絕對標高紀錄",
+      "絕對基準偏移與單回合增量分列，避免重新歸零抹去回合間變形資訊",
+      "直接把第一回合 8 mm 加到第二回合 8 mm，故固定處已沉陷 16 mm"
+    ],
+    "answer": 2,
+    "solution": "每回合歸零有助比較相對增量，但不能呈現結構跨回合是否有基準位置改變。題給穩定參考已排除一項基準移動來源，第二回合應同時報告相對起點 8 mm 與起點相對整個試驗初始的 1.4 mm 下移，並留待檢查其原因。",
+    "explanation": "每回合歸零有助比較相對增量，但不能呈現結構跨回合是否有基準位置改變。題給穩定參考已排除一項基準移動來源，第二回合應同時報告相對起點 8 mm 與起點相對整個試驗初始的 1.4 mm 下移，並留待檢查其原因。",
+    "optionExplanations": [
+      "歸零是資料呈現方式，不會使原位置差消失。",
+      "同增量並不代表同一初始位置，應保留兩種量。",
+      "正確：兩種基準都留下才能保留整體歷程與增量比較。",
+      "前一回合峰值大部分可能回復，不能直接累加兩回合峰值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI CODE-437.2-22《Load Testing of Concrete Structures》",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/437.2-22_preview.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-943",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 943,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構載重試驗",
+    "question": "試驗報告以三點同步位移比較樓板形狀。量測 A、B 在相同 x 軸上相距 4 m，帶號同步竪向讀值為向下 3、11 mm；中點 C 的讀值是向下 10 mm。只求以 A、B 當下連線為基準的 C 點額外下凹。",
+    "options": [
+      "3 mm",
+      "7 mm",
+      "8 mm",
+      "10 mm"
+    ],
+    "answer": 0,
+    "solution": "先扣除 A 與 B 整體平移、轉動對中點的幾何貢獻；中點位在兩位置等距，兩端連線的向下值為 (3＋11)／2＝7 mm。中點實際向下 10 mm，故相對端點連線再下凹 3 mm，這不同於對場外固定基準的原始 10 mm。",
+    "explanation": "先扣除 A 與 B 整體平移、轉動對中點的幾何貢獻；中點位在兩位置等距，兩端連線的向下值為 (3＋11)／2＝7 mm。中點實際向下 10 mm，故相對端點連線再下凹 3 mm，這不同於對場外固定基準的原始 10 mm。",
+    "optionExplanations": [
+      "正確：先建當下端點弦線，再以中點位移減弦線值。",
+      "7 mm 是弦線中點自身的位移，不是額外下凹。",
+      "8 mm 是兩端讀值差，不等於中點相對弦線位移。",
+      "10 mm 是中點對場外基準的原始位移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI 437R-19《Strength Evaluation of Existing Concrete Buildings》",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/437R-19_preview.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-944",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 944,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構載重試驗",
+    "question": "既有雙跨結構的診斷試驗，符合同一線彈性模型：甲加載只獨立辨識剛度參數 k1，對 k2 的靈敏度為零；目前兩次皆重做甲加載，數據相互吻合。目的為從試驗同時估計 k1、k2。下列作法何者合理？",
+    "options": [
+      "重複甲加載三次就一定能識別 k2",
+      "收集甲的更高取樣頻率即可創造 k2 作用",
+      "不需重做，令 k2 等於 k1 即已由證據證實",
+      "另加入能激發 k2 且具有可區分反應的工況或觀測，再聯合估參"
+    ],
+    "answer": 3,
+    "solution": "資料重複可改善同一工況的重現性，但若選定反應根本不隨 k2 變化，這些數據不管多精確都不能識別該參數。應增加對 k2 有敏感度且能與 k1 作用區分的載重位置或量測，再確認模型與量測足以分辨二者。",
+    "explanation": "資料重複可改善同一工況的重現性，但若選定反應根本不隨 k2 變化，這些數據不管多精確都不能識別該參數。應增加對 k2 有敏感度且能與 k1 作用區分的載重位置或量測，再確認模型與量測足以分辨二者。",
+    "optionExplanations": [
+      "增加相同型式的重測不會改變零參數敏感度。",
+      "更密集的資料不會建立原模型中不存在的關聯。",
+      "假設 k2 等於 k1 不是由此試驗驗證。",
+      "正確：增加有獨立辨識能力的工況或觀測才有機會估計兩個量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI 437R-19《Strength Evaluation of Existing Concrete Buildings》",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/437R-19_preview.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-945",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 945,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構載重試驗",
+    "question": "同一個 RC 連續板試驗模型中，針對某支點的彎曲，設計計畫要求辨認上下應變是否由彎曲而非單一感測器的溫漂主導。待試的同批應變計溫度特性接近，且題定局部均勻溫度歷程會在上、下表面讀值加入相同偏差。哪項處理最合適？",
+    "options": [
+      "只保留任一表面讀值，再宣稱已消除共同偏差",
+      "使用同時配對的上下讀值差檢查彎曲，並另留原讀值及溫度資料",
+      "上下原讀值相加即可消除共同偏差",
+      "將任何讀值絕對值變大都判作同一方向彎曲"
+    ],
+    "answer": 1,
+    "solution": "依題定兩表面具有相同的附加讀值偏差，作上下帶號差可使這個共同偏差消去，且保留與應變梯度相關的彎曲訊號。仍應保存原值及溫度，以辨識上下溫度不同或偏差不同時方法會失效的情況，也不能把差值當成軸向應變。",
+    "explanation": "依題定兩表面具有相同的附加讀值偏差，作上下帶號差可使這個共同偏差消去，且保留與應變梯度相關的彎曲訊號。仍應保存原值及溫度，以辨識上下溫度不同或偏差不同時方法會失效的情況，也不能把差值當成軸向應變。",
+    "optionExplanations": [
+      "單一量測中共同偏差仍存在。",
+      "正確：同時取差能抵消題定同量偏差並保留相反的彎曲貢獻。",
+      "相加會把共同偏差加兩次，不會消除。",
+      "應變號誌、差值和溫度需一起判讀，不能只看單點絕對值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI 437R-19《Strength Evaluation of Existing Concrete Buildings》",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/437R-19_preview.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
