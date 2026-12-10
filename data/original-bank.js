@@ -147933,5 +147933,3725 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1073",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1073,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "清水混凝土模板方向與紋理",
+    "question": "公共大廳清水牆樣板獲核准的木紋呈水平延續。現場模板同料源，但部分板片為節料改成紋理垂直。澆置前何者較妥？",
+    "options": [
+      "比對核准排版圖及紋理方向並先行校正，不能只驗模板產品相同",
+      "材質相同即表示脫模後紋理一定水平",
+      "完成後以無色塗料就能把垂直紋路轉成水平",
+      "先澆置，只有抗壓結果不合格才需要查紋路"
+    ],
+    "answer": 0,
+    "solution": "模板會把接觸面的紋理和分片方向轉印到清水混凝土。木板來源相同不能證明立面紋理的排列也相同，局部轉向在脫模後容易成為永久可見差異。應在澆置前按核准樣板與立面排版查明方向，避免只能靠不一定適用的表面修飾補救。",
+    "explanation": "模板會把接觸面的紋理和分片方向轉印到清水混凝土。木板來源相同不能證明立面紋理的排列也相同，局部轉向在脫模後容易成為永久可見差異。應在澆置前按核准樣板與立面排版查明方向，避免只能靠不一定適用的表面修飾補救。",
+    "optionExplanations": [
+      "正確：確認已核准的材料表現與實際排版",
+      "材料來源不能決定板片旋轉後的紋理方向",
+      "塗料不會把表面物理紋理轉向",
+      "抗壓強度與紋理方向是不同項目"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 03 33 00 Cast-In-Place Architectural Concrete",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2003%2033%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1074",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1074,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "清水混凝土兩列拉桿孔對位",
+    "question": "清水牆的拉桿孔可視部位要求同一列各孔中心以外部控制線為基準，位置偏差不超過 ±6 mm。實測三孔沿檢討方向的偏差為 −3、+5、+8 mm。只判這列的個別位置，何者正確？",
+    "options": [
+      "三孔平均偏差約 +3.3 mm，故全部符合",
+      "僅 +8 mm 的孔不符，須針對該孔查明怎樣調整",
+      "正負號相抵後只剩零，足以放行",
+      "−3 mm 也不符，因偏差不得為負"
+    ],
+    "answer": 1,
+    "solution": "題意允許施工位置以控制線為中心左右各六毫米的偏差，但三個孔各自都須落在這個範圍內。負三及正五毫米符合，正八毫米超出兩毫米。平均值和正負抵銷不能反映局部孔列偏離；宜在澆置前依核准排版調整並再次查量。",
+    "explanation": "題意允許施工位置以控制線為中心左右各六毫米的偏差，但三個孔各自都須落在這個範圍內。負三及正五毫米符合，正八毫米超出兩毫米。平均值和正負抵銷不能反映局部孔列偏離；宜在澆置前依核准排版調整並再次查量。",
+    "optionExplanations": [
+      "把逐孔容許偏差誤當成平均判準",
+      "正確：依題示正負容許範圍逐點判讀",
+      "三數並不相抵為零，且抵銷也不能作判準",
+      "容許值含正負兩個方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 03 33 00 Cast-In-Place Architectural Concrete",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2003%2033%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1075",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1075,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "模板指定倒角與面板試作",
+    "question": "建築柱樣板有圖定倒角。現場某角漏放倒角條，工班擬拆模後直接磨出一條線，再以樣板報告驗收。哪項較妥？",
+    "options": [
+      "先澆再磨必與原倒角有同一表面和尺寸",
+      "只要另一個角有倒角，就可代表這一角",
+      "澆置前核對倒角條的連續、尺寸與接合，不預設後加工可等同原模板效果",
+      "未放倒角條會提高混凝土本身的抗壓強度，可抵銷外觀差異"
+    ],
+    "answer": 2,
+    "solution": "倒角由模板形成時，其尺寸、表面紋理和邊緣連續性與核准外觀直接相關。拆模後研磨會改變水泥漿和粒料的露出方式，未必能得到相同的效果。應在模板尚可調整時確認倒角條完整和尺寸正確，若遇需修補也要另走核准程序。",
+    "explanation": "倒角由模板形成時，其尺寸、表面紋理和邊緣連續性與核准外觀直接相關。拆模後研磨會改變水泥漿和粒料的露出方式，未必能得到相同的效果。應在模板尚可調整時確認倒角條完整和尺寸正確，若遇需修補也要另走核准程序。",
+    "optionExplanations": [
+      "後加工的紋理或色差可能不同",
+      "另一個角符合不能代替本處缺件",
+      "正確：於可修正時點確認模板附件及連續性",
+      "倒角條有無不能作為強度改善的依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 03 33 00 Cast-In-Place Architectural Concrete",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2003%2033%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1076",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1076,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "清水模面板新舊吸收差",
+    "question": "同一清水牆面有新面板及重複使用多次的面板，拆模前可看出接觸面處理及吸收狀態不同。工班打算以混凝土是同一車送抵，逕行保證兩區成面色澤完全一致。哪項合理？",
+    "options": [
+      "相同車次即可排除施工界面造成的色差",
+      "不同面板若有同樣厚度，吸收性能必相同",
+      "把模板分成兩組會改善所有顏色差異",
+      "按核准樣板及代表性工法查證新舊面板並用效果，再決定是否可同面使用"
+    ],
+    "answer": 3,
+    "solution": "清水混凝土的顏色及紋理除了拌合物，也會受到模板接觸面的吸水、密封、脫模劑及養護等因素影響。相同車次只能縮小材料批次差異，不能保證不同面板條件造成的外觀相同。應查核新舊面板是否落在核准樣板的代表範圍。",
+    "explanation": "清水混凝土的顏色及紋理除了拌合物，也會受到模板接觸面的吸水、密封、脫模劑及養護等因素影響。相同車次只能縮小材料批次差異，不能保證不同面板條件造成的外觀相同。應查核新舊面板是否落在核准樣板的代表範圍。",
+    "optionExplanations": [
+      "仍可能因模板及養護不同而有色差",
+      "厚度不是吸收與成面狀況的唯一因素",
+      "分組本身無法證明外觀會改善",
+      "正確：以實際區別的面板及核准表面效果評估"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 03 33 00 Cast-In-Place Architectural Concrete",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2003%2033%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1077",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1077,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "模板深化開口與兩側基準",
+    "question": "模板內口的洞兩側將各加一層完成厚度 12 mm 的包邊，最終淨寬須至少 980 mm。現場未包邊前內口實測 997 mm，忽略其他誤差。完成後是否符合？",
+    "options": [
+      "最終 973 mm，少 7 mm",
+      "最終 985 mm，已符合",
+      "最終 997 mm，已符合",
+      "最終 1,021 mm，已符合"
+    ],
+    "answer": 0,
+    "solution": "開口兩側都有十二毫米的完成包邊，所以原模板內口需同時扣去兩邊的厚度。實測九百九十七毫米扣二十四，最終只剩九百七十三毫米，低於題定淨寬七毫米。應在澆置或封邊前把結構開口和完成面基準一致換算，不能只核對結構洞。",
+    "explanation": "開口兩側都有十二毫米的完成包邊，所以原模板內口需同時扣去兩邊的厚度。實測九百九十七毫米扣二十四，最終只剩九百七十三毫米，低於題定淨寬七毫米。應在澆置或封邊前把結構開口和完成面基準一致換算，不能只核對結構洞。",
+    "optionExplanations": [
+      "正確：扣掉兩側完成層並與最低淨寬比對",
+      "僅扣單側厚度",
+      "未扣包邊對淨寬的侵入",
+      "把占用空間的材料厚度反加進淨寬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 03 30 00 Cast-In-Place Concrete",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2003%2030%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1078",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1078,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "模板脫模時點與外觀判讀",
+    "question": "同一清水牆的早拆區表面尚有潮色，晚拆區看起來較淺。工班沒記錄各區拆模與暴露時間，就準備以第一次照片宣告永久色差。何者適當？",
+    "options": [
+      "立即用該照片判定配比錯誤",
+      "只有顏色數字較深的區域才需記錄拆模時間",
+      "先保留拆模、暴露、含濕及光線的對照，依核准的可比條件評定完成面",
+      "同一面牆只可能有一種含濕狀態，可直接比色"
+    ],
+    "answer": 2,
+    "solution": "混凝土顏色會因表面濕度、光源和暴露時間改變。剛拆模的檢查有診斷價值，但比較不同區域時應先建立條件與時間的對照，依規定的樣板及可比狀態驗收。在受潮不同時的單次照片不能直接證明長期色差，也無法唯一歸因於配比。",
+    "explanation": "混凝土顏色會因表面濕度、光源和暴露時間改變。剛拆模的檢查有診斷價值，但比較不同區域時應先建立條件與時間的對照，依規定的樣板及可比狀態驗收。在受潮不同時的單次照片不能直接證明長期色差，也無法唯一歸因於配比。",
+    "optionExplanations": [
+      "沒有其他證據，不能唯一歸因材料配比",
+      "兩區都需要條件和時間對照",
+      "正確：控制可比條件後更能正確比較永久外觀",
+      "同一牆面也可因遮蔽或拆模不同而有濕度差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 03 33 00 Cast-In-Place Architectural Concrete",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2003%2033%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1079",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1079,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "模板分段接縫的齊平查驗",
+    "question": "兩個相鄰清水牆模板區都引用同一控制面，接縫處 A 區模板面偏外 4 mm，B 區偏內 3 mm。題定接縫錯台最多可有 5 mm。這個位置是否符合？",
+    "options": [
+      "錯台 1 mm，符合",
+      "錯台 7 mm，超出 2 mm",
+      "錯台 4 mm，符合",
+      "錯台 3 mm，符合"
+    ],
+    "answer": 1,
+    "solution": "對共同控制面作有正負的記錄時，兩區位於控制面的相反方向，所以實際錯台是正四減負三，即七毫米。雖然單區個別偏移量都不足五毫米，兩面碰合處仍大於題定錯台上限兩毫米。應查接縫相對平順，而不是只檢查每片的絕對偏差。",
+    "explanation": "對共同控制面作有正負的記錄時，兩區位於控制面的相反方向，所以實際錯台是正四減負三，即七毫米。雖然單區個別偏移量都不足五毫米，兩面碰合處仍大於題定錯台上限兩毫米。應查接縫相對平順，而不是只檢查每片的絕對偏差。",
+    "optionExplanations": [
+      "兩面在相反側，不能用兩絕對值相減",
+      "正確：用有號高程差估出七毫米，判定正確",
+      "只看 A 區而漏 B 區相反方向的偏差",
+      "只看 B 區而未求兩面相對差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 03 33 00 Cast-In-Place Architectural Concrete",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2003%2033%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1080",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1080,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "模板樣板的修補色澤相容",
+    "question": "清水混凝土的代表樣板核准了兩種表面：原成模面及小孔修補面。正式工程改用另一種修補料，廠商只提交較高抗壓強度報告。何者合理？",
+    "options": [
+      "抗壓越高代表與清水面色澤一定越一致",
+      "只要修補厚度小，表面效果可不檢查",
+      "應用大量同色顏料蓋住，無須核准",
+      "另確認相容性、顏色紋理及核准樣板表現，不能用抗壓資料代替"
+    ],
+    "answer": 3,
+    "solution": "修補材料的抗壓強度只是材料性能的一項，沒有反映乾燥收縮、黏著、色澤與原面紋理。材料替代應依工程的適用性要求檢核，必要時補做包含實際基底和施工步驟的樣板，並於相同條件下比較外觀；不能只用單一較高強度數值替代。",
+    "explanation": "修補材料的抗壓強度只是材料性能的一項，沒有反映乾燥收縮、黏著、色澤與原面紋理。材料替代應依工程的適用性要求檢核，必要時補做包含實際基底和施工步驟的樣板，並於相同條件下比較外觀；不能只用單一較高強度數值替代。",
+    "optionExplanations": [
+      "較高抗壓不等於較接近色澤",
+      "薄層仍可能在可視面留下明顯差異",
+      "任意加顏料不等於符合核准做法",
+      "正確：依修補界面和外觀共同驗證替代材料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 03 33 00 Cast-In-Place Architectural Concrete",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2003%2033%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1081",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1081,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼承板方向與主肋跨向",
+    "question": "同一跨有正方形樓面區塊，圖定鋼承板肋跨過指定方向的次梁。班組因等長好搬運把板肋轉九十度，鋼材牌號和板厚不變。放行前何者合理？",
+    "options": [
+      "比對肋向、實際下方支承及接合配置，不因區塊正方或同厚而視為等效",
+      "正方平面使所有跨向自然一樣",
+      "板厚一樣就能把力送到任何方向支座",
+      "只看承板顏色可判斷轉向是否合格"
+    ],
+    "answer": 0,
+    "solution": "鋼承板的肋形使受力方向及支承條件有明顯差異，即使外框是正方形，也不能由平面外形推斷次梁位置和實際跨向相同。轉向會改變板肋落座、跨距與對應連接，應依核准放置圖核對實際支承後再決定，並留在可查驗階段確認。",
+    "explanation": "鋼承板的肋形使受力方向及支承條件有明顯差異，即使外框是正方形，也不能由平面外形推斷次梁位置和實際跨向相同。轉向會改變板肋落座、跨距與對應連接，應依核准放置圖核對實際支承後再決定，並留在可查驗階段確認。",
+    "optionExplanations": [
+      "正確：直接查異動影響的主要承重介面",
+      "平面正方並不證明梁的位置和支承條件對稱",
+      "板厚相同不能消除肋向與跨距差異",
+      "顏色不能反映下方支承和連接"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Steel Deck Institute｜Standard Practice Details：鋼承板方向、搭接及配件",
+        "url": "https://sdi.org/publications/publications/construction-manuals/standard-practice-details-no-spd2/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1082",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1082,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼承板肋向變換處的封邊",
+    "question": "兩施工分區鋼承板轉向交會，核准圖對此處另有封邊與支承件。工班以附近普通跨直線接縫的照片，主張在轉向接合一律照普通搭接即可。何者合理？",
+    "options": [
+      "普通搭接一定可用於所有轉向",
+      "肋向及鋼材結構功能不同，不適合只用普通接縫照取代該處特殊細部",
+      "只要指定板厚符合即可免專用配件",
+      "可先封到看不出交會處，日後再判斷需求"
+    ],
+    "answer": 1,
+    "solution": "轉向交會會改變肋端和支承鋼材的相對位置，也可能改變濕混凝土端封與接合傳力的配置。附近的普通側搭接不一定具備同等機能。應在施工前對照適用的轉折詳圖，確認實際承托、封邊和接件，不用外觀相近取代不同功能的細部。",
+    "explanation": "轉向交會會改變肋端和支承鋼材的相對位置，也可能改變濕混凝土端封與接合傳力的配置。附近的普通側搭接不一定具備同等機能。應在施工前對照適用的轉折詳圖，確認實際承托、封邊和接件，不用外觀相近取代不同功能的細部。",
+    "optionExplanations": [
+      "兩種界面不必具備相同受力與封邊方式",
+      "正確：確認轉向及配件的特殊功能",
+      "板厚只是一個材料項目",
+      "先封閉會使細部更難查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Steel Deck Institute｜Standard Practice Details：鋼承板方向、搭接及配件",
+        "url": "https://sdi.org/publications/publications/construction-manuals/standard-practice-details-no-spd2/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1083",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1083,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼承板側搭與支座接合區分",
+    "question": "施工抽查發現相鄰兩片鋼承板的側搭接件數符合，但支座列仍有漏做的固定點。承商建議用增加側搭點數抵銷。何者適當？",
+    "options": [
+      "兩種接件只看總數，故可互換",
+      "側搭件有增加，支座固定可全部省略",
+      "側搭與支座固定須依各自的受力與布置查驗，不可自行以另一類數量補抵",
+      "只要把板端噴漆即可驗收漏做點"
+    ],
+    "answer": 2,
+    "solution": "側搭通常用來連結彼此相鄰的板片，支座固定則把板件的作用傳入支承構件。即使都使用外觀相近的五金，位在不同位置的接件不必然提供相同力路。查驗應按核准的點列、支座及板縫細節核對，發現缺失須就原缺的位置處理。",
+    "explanation": "側搭通常用來連結彼此相鄰的板片，支座固定則把板件的作用傳入支承構件。即使都使用外觀相近的五金，位在不同位置的接件不必然提供相同力路。查驗應按核准的點列、支座及板縫細節核對，發現缺失須就原缺的位置處理。",
+    "optionExplanations": [
+      "數量相同不足以維持同一傳力功能",
+      "沒有支座接合仍可能缺乏到結構的力路",
+      "正確：分別按配置及作用查核兩種接合",
+      "塗裝不能增加缺少的接合力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 05 30 00 Steel Decks",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/05%2030%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1084",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1084,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼承板固定抽查的漏件率",
+    "question": "題定一段板跨共有 60 個必要的支座固定點，監造全數查見 51 點已符合、另有 4 點雖固定但型式錯誤、5 點未做。若只求該段不符合比例，報多少？",
+    "options": [
+      "8.3%",
+      "6.7%",
+      "85.0%",
+      "15.0%"
+    ],
+    "answer": 3,
+    "solution": "不符合應同時計入有做但型式錯誤的四點，以及未做的五點，共九點。題意已檢查全部六十點，分母應用原規定固定點總數，因此不符合比例為百分之十五。已完成的五十一個合格點表示其餘百分之八十五合格，不可把漏做與錯型分拆成只報其中一項。",
+    "explanation": "不符合應同時計入有做但型式錯誤的四點，以及未做的五點，共九點。題意已檢查全部六十點，分母應用原規定固定點總數，因此不符合比例為百分之十五。已完成的五十一個合格點表示其餘百分之八十五合格，不可把漏做與錯型分拆成只報其中一項。",
+    "optionExplanations": [
+      "只列五個未做點",
+      "只列四個型式錯誤點",
+      "這是已確認符合的比例",
+      "正確：兩種不符合都納入同一段必要總數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 05 30 00 Steel Decks",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/05%2030%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1085",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1085,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼承板本體保護層與端封",
+    "question": "鋼承板運到現場時確認牌號和板厚正確，部分用在外露區域的端封件卻非核准防護配置。是否只驗承板本體即可？",
+    "options": [
+      "還要查端封及配件是否符合使用區的配套條件",
+      "本體交貨合格即表示附屬件可靠",
+      "配件會被樓地板遮住任何部位，故均免查",
+      "只要加蓋同色油漆就可取代核准端封"
+    ],
+    "answer": 0,
+    "solution": "樓承板系統除本體之外，包含端封、收邊及固定配件，可能各自具有指定的暴露、防護與施工功能。主板牌號正確只證明這一件材料的確認結果，不會讓不相容配件自動合格。應依所在區位與核准詳細配置逐項檢查，再決定處置。",
+    "explanation": "樓承板系統除本體之外，包含端封、收邊及固定配件，可能各自具有指定的暴露、防護與施工功能。主板牌號正確只證明這一件材料的確認結果，不會讓不相容配件自動合格。應依所在區位與核准詳細配置逐項檢查，再決定處置。",
+    "optionExplanations": [
+      "正確：把配件納入實際使用條件查核",
+      "本體合格不代表附件也合格",
+      "不一定每個部位皆隱蔽，隱蔽前也須查",
+      "同色處理不能替代核准產品及功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Steel Deck Institute｜Standard Practice Details：鋼承板方向、搭接及配件",
+        "url": "https://sdi.org/publications/publications/construction-manuals/standard-practice-details-no-spd2/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1086",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1086,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼承板變更開孔與施工時點",
+    "question": "新增機電開孔會切斷原核准樓承板的幾道主肋，現場未有設計確認。工班主張混凝土硬化後會有強度，現在切開不影響任何工況。何者合理？",
+    "options": [
+      "硬化後完成情境可自動涵蓋所有施工階段",
+      "先查開孔影響的鋼承板施工與完工兩階段傳力，取得核准細部再施作",
+      "只要後續填混凝土，主肋切斷一定可以不留紀錄",
+      "可任意從左邊或右邊改切，無需查實際支承"
+    ],
+    "answer": 1,
+    "solution": "鋼承板在混凝土硬化前常要擔任施工期承托，與完工後的組合作用並不相同。切斷主肋可能同時改變施工期與使用期的力路，故不能用未來混凝土能承力來替代現階段的設計。應先按原板跨、肋向、支承及開口尺寸評估，不逕行切改。",
+    "explanation": "鋼承板在混凝土硬化前常要擔任施工期承托，與完工後的組合作用並不相同。切斷主肋可能同時改變施工期與使用期的力路，故不能用未來混凝土能承力來替代現階段的設計。應先按原板跨、肋向、支承及開口尺寸評估，不逕行切改。",
+    "optionExplanations": [
+      "兩個階段的材料與支承條件不同",
+      "正確：同時核對切改後所有重要受力階段",
+      "填混凝土不保證原鋼肋作用仍存在",
+      "切開位置關係支座、反力及承載方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Steel Deck Institute｜FAQ：鋼承板功能及開孔檢核",
+        "url": "https://sdi.org/resources/faqs/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1087",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1087,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼承板封閉前的產品證據",
+    "question": "兩款外觀十分相似的樓承板，同樣的肋高但核准圖指定不同厚度及使用區別。工地封閉前只有查驗人員的遠距照片，未能辨認標記或測出厚度。何者合理？",
+    "options": [
+      "以照片觀察肋高相同即可混用",
+      "只需查工地入場總重，無須確認鋪設樓層",
+      "在覆蓋前把現場板件與出貨識別、對應圖區及要求厚度核對，保留可追溯證據",
+      "所有產品型式只要是鋼材就能互相取代"
+    ],
+    "answer": 2,
+    "solution": "肋高相近不等於板厚、額定功能和允許使用區相同。應在鋼承板尚可接近時，利用出貨記號、現場可核對資料及施工平面確認實裝區位，必要時按核准程序量測。照片若無法辨明所需屬性，就只是外觀記錄，不能代替板材身分及實鋪區的驗證。",
+    "explanation": "肋高相近不等於板厚、額定功能和允許使用區相同。應在鋼承板尚可接近時，利用出貨記號、現場可核對資料及施工平面確認實裝區位，必要時按核准程序量測。照片若無法辨明所需屬性，就只是外觀記錄，不能代替板材身分及實鋪區的驗證。",
+    "optionExplanations": [
+      "肋高只是板型的一部分，未包含厚度",
+      "總重不能辨認特定樓層的板種和用量",
+      "正確：在遮蔽前把規格和實鋪區連結，讓證據可追溯",
+      "材質大類一樣仍可能有不同能力及用法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 05 30 00 Steel Decks",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/05%2030%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1088",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1088,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "連鎖鋪面試鋪的基層條件",
+    "question": "中庭連鎖磚試鋪放在平整的混凝土測試坪，正式區則是夯實粒料基層。承商希望把試鋪成面平整就視為粒料正式區也已通過。何者合理？",
+    "options": [
+      "另查正式區的基層整平及代表性鋪築效果，不能只沿用不同基層的試鋪結果",
+      "上層磚相同就必然得到完全相同的完工狀態",
+      "試片越平整表示任何底層都不須檢查",
+      "把兩個基層的高程平均即可替正式區驗收"
+    ],
+    "answer": 0,
+    "solution": "面磚的表面品質不只反映單塊磚，亦由基層均勻性、密實度、找平層和敷設方式共同決定。硬質平臺上的試鋪可用於部分外觀判斷，但沒有涵蓋粒料層在正式施工下的實況。應在實裝條件確認分層品質，不以不相同的試鋪直接代替。",
+    "explanation": "面磚的表面品質不只反映單塊磚，亦由基層均勻性、密實度、找平層和敷設方式共同決定。硬質平臺上的試鋪可用於部分外觀判斷，但沒有涵蓋粒料層在正式施工下的實況。應在實裝條件確認分層品質，不以不相同的試鋪直接代替。",
+    "optionExplanations": [
+      "正確：要求正式區的基層與施工條件具代表性",
+      "磚材一致不會讓不同下層自動相同",
+      "樣板外觀不能取代隱蔽層查驗",
+      "平均兩區高程無法代表正式鋪面各位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 32 14 13.13 Interlocking Precast Concrete Unit Paving",
+        "url": "https://www.wbdg.org/dod/ufgs/ufgs-32-14-13-13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1089",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1089,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "互鎖磚墊砂的細料率查驗",
+    "question": "題定一批乾墊砂取樣 1,250 g，篩析有 22 g 通過合約指定的細料篩；採以通過量除原樣乾重計，細料限值 1.5%。只按此項判定何者正確？",
+    "options": [
+      "1.48%，符合",
+      "98.24%，不符合",
+      "1.76%，不符合",
+      "1.76%，符合"
+    ],
+    "answer": 2,
+    "solution": "這個判準定義的是通過篩的質量百分比，不是篩餘百分比。二十二公克除總乾重一千二百五十公克，再乘百分比得到百分之一點七六，高於指定的一點五。此處應記錄該批此項超限，不用以外觀或其他粒徑合格率替代。",
+    "explanation": "這個判準定義的是通過篩的質量百分比，不是篩餘百分比。二十二公克除總乾重一千二百五十公克，再乘百分比得到百分之一點七六，高於指定的一點五。此處應記錄該批此項超限，不用以外觀或其他粒徑合格率替代。",
+    "optionExplanations": [
+      "代入指定質量不會得到百分之一點四八",
+      "百分之九十八點二四是未通過的百分比",
+      "正確：分子和分母對應題定方法，並判讀為超限",
+      "算出的比率正確，但已高於題定限值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA｜PAV-TEC-017-22：車行互鎖磚墊砂材料選擇",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=PAV-TEC-017-22&post_id=564361"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1090",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1090,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "互鎖磚成束拆封與色澤配置",
+    "question": "同一款連鎖磚到貨分在多個棧板，逐盤單獨鋪設的試作形成界線十分清楚的色帶。本案核准的外觀目標是讓可接受的自然變化分散，不形成色塊。哪項合理？",
+    "options": [
+      "仍按每盤單獨一列鋪完，色塊一定會自行消除",
+      "依核准樣板與產品說明協調多棧板的取料及實際視覺分布，保留批次紀錄",
+      "只挑最亮一盤鋪完全戶外，不核對是否足量",
+      "事後把所有區域塗成一色即視為達成原樣板"
+    ],
+    "answer": 1,
+    "solution": "即使是同一產品，棧板及批次之間也可能有可見的色澤變化。若每盤集中鋪成整列，會把小差異整合成明顯色帶。應先以具代表性的試排對比核准外觀，再決定分散取用方式並保留批次資料，而非假定放到戶外後一定自然一致。",
+    "explanation": "即使是同一產品，棧板及批次之間也可能有可見的色澤變化。若每盤集中鋪成整列，會把小差異整合成明顯色帶。應先以具代表性的試排對比核准外觀，再決定分散取用方式並保留批次資料，而非假定放到戶外後一定自然一致。",
+    "optionExplanations": [
+      "依棧板集中鋪設正是現有色帶成因",
+      "正確：同時處理取料分布、核准外觀和追溯",
+      "材料短缺後仍可能出現突變，不能替代排版",
+      "覆塗可能改變原表面性能和樣板條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA｜PAV-TEC-002-22：混凝土連鎖磚鋪面施工",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=PAV-TEC-002-22&post_id=562476"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1091",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1091,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "車行互鎖磚的布紋變更",
+    "question": "一條有服務車反覆通過的廣場車道，核准圖案為人字形互鎖排列。承商擬因施工便利改成磚縫全沿主車行方向連續排列，磚與墊層材料維持相同。哪項可靠？",
+    "options": [
+      "材料相同就證明重車作用下的鋪面性能等效",
+      "排列只關乎顏色，不需要變更審查",
+      "改成車行方向的連續縫後一定更能控制位移",
+      "重新查核排法對互鎖、荷載傳遞及邊界的影響，再判斷是否能依程序替代"
+    ],
+    "answer": 3,
+    "solution": "鋪面圖案不只是表面美觀。鄰磚接縫的方向、重疊及連續狀況會改變水平方向的互鎖與車輪作用下的相對移動。即使面磚和底層材料相同，也不能認定新排列的使用性能與原核准配置等效，應保持原案或依專案程序核准改法。",
+    "explanation": "鋪面圖案不只是表面美觀。鄰磚接縫的方向、重疊及連續狀況會改變水平方向的互鎖與車輪作用下的相對移動。即使面磚和底層材料相同，也不能認定新排列的使用性能與原核准配置等效，應保持原案或依專案程序核准改法。",
+    "optionExplanations": [
+      "相同材料並不證實改變排法後的系統性能",
+      "布紋也可能影響水平作用的傳遞",
+      "沒有條件可保證直向連縫更穩定",
+      "正確：保留核准的互鎖及邊緣配套檢核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA｜PAV-TEC-010-22：互鎖磚鋪面的布紋與施工",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=PAV-TEC-010-22&post_id=564352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1092",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1092,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋪面基層找坡與控制線",
+    "question": "中庭掛線對應已核准的完成面。構造厚度題定每處都為磚 60 mm、墊層 25 mm。某點預定完成標高為 +1.240 m，該點粒料基層頂目標為何？",
+    "options": [
+      "+1.155 m",
+      "+1.180 m",
+      "+1.215 m",
+      "+1.325 m"
+    ],
+    "answer": 0,
+    "solution": "控制線對應的是磚最上方的完成面。要得到粒料基層頂高程，須扣掉六十毫米面磚和二十五毫米墊層，共八十五毫米。由一點二四零公尺減零點零八五公尺，得到一點一五五公尺；應在同一測量基準與相同位置核對兩個標高。",
+    "explanation": "控制線對應的是磚最上方的完成面。要得到粒料基層頂高程，須扣掉六十毫米面磚和二十五毫米墊層，共八十五毫米。由一點二四零公尺減零點零八五公尺，得到一點一五五公尺；應在同一測量基準與相同位置核對兩個標高。",
+    "optionExplanations": [
+      "正確：扣除位在基層以上的兩項構造厚度",
+      "只扣掉面磚，漏掉墊層",
+      "只扣掉墊層，漏掉面磚",
+      "把應扣除的整體厚度反向加上"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA｜PAV-TEC-002-22：混凝土連鎖磚鋪面施工",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=PAV-TEC-002-22&post_id=562476"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1093",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1093,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "互鎖磚轉角小切片控制",
+    "question": "按原起鋪線放樣時，近入口的轉角預計產生一列極狹窄裁片。圖說要求不得放入低於核准最小尺寸的邊料。哪項適當？",
+    "options": [
+      "只要能塞進去，所有裁片皆保留",
+      "增加填縫料把全部狹窄裁片黏死即可代替排版",
+      "先試排並依核准方案調整起點、排版或邊帶，避免不合格小片",
+      "將狹窄片全部放在車輪常經位置以固定"
+    ],
+    "answer": 2,
+    "solution": "過窄的裁片可能缺少足夠承托或難以維持圖定縫線，尤其在轉角、出入口及受輪載範圍。應在下料前檢視邊帶、起鋪線和整磚配置，把不符最小尺寸要求的位置先處理。表面空隙填滿並不等於鋪面已依核准排版完成。",
+    "explanation": "過窄的裁片可能缺少足夠承托或難以維持圖定縫線，尤其在轉角、出入口及受輪載範圍。應在下料前檢視邊帶、起鋪線和整磚配置，把不符最小尺寸要求的位置先處理。表面空隙填滿並不等於鋪面已依核准排版完成。",
+    "optionExplanations": [
+      "塞得進不等於尺寸符合",
+      "填縫料不能把不合格裁片變成合格整磚",
+      "正確：先排版能在不可逆裁切之前消除問題",
+      "車輪高頻經過反而可能加劇局部缺陷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 32 14 13.13 Interlocking Precast Concrete Unit Paving",
+        "url": "https://www.wbdg.org/dod/ufgs/ufgs-32-14-13-13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1094",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1094,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋪面局部翹動與承托測量",
+    "question": "步道面磚兩片的頂標高都符合，但巡檢踏在其中一片角落會翹動，四周仍有填縫。最能證明應追查什麼？",
+    "options": [
+      "只須改成更深顏色的磚",
+      "應確認下方接觸與墊層承托，頂標高合格不代表面磚穩定",
+      "只要有填縫砂，足以證明面磚不可能搖動",
+      "把整片步道的平均高程記錄一遍即可代替"
+    ],
+    "answer": 1,
+    "solution": "完成面標高只表示磚在測量當下的位置，不能直接證明四隅或底面已有均勻承托。踩踏出現翹動是局部受力狀態的證據，宜按核准工法查明底部接觸、墊層條件及周邊約束，再復驗實際穩定性，不能用整區的幾何平均值掩蓋。",
+    "explanation": "完成面標高只表示磚在測量當下的位置，不能直接證明四隅或底面已有均勻承托。踩踏出現翹動是局部受力狀態的證據，宜按核准工法查明底部接觸、墊層條件及周邊約束，再復驗實際穩定性，不能用整區的幾何平均值掩蓋。",
+    "optionExplanations": [
+      "顏色與承托無直接關係",
+      "正確：把靜態高程與有荷載時的穩定分別驗證",
+      "縫砂不能證明底面已無局部空隙",
+      "平均值更容易隱藏位置特定的翹動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA｜PAV-TEC-002-22：混凝土連鎖磚鋪面施工",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=PAV-TEC-002-22&post_id=562476"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1095",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1095,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋪面題定損耗率與箱數",
+    "question": "公共步道核算需鋪裝 480 片標準磚。計畫按實鋪量加 7% 預留施工損耗，訂料只按整箱，每箱 16 片。最低應訂多少箱？",
+    "options": [
+      "30 箱",
+      "32 箱",
+      "34 箱",
+      "33 箱"
+    ],
+    "answer": 3,
+    "solution": "實鋪四百八十片加百分之七後，需求為五百一十三點六片，須先滿足至少五百一十四片。按每箱十六片計，三十二箱只有五百一十二片，低於需求；三十三箱有五百二十八片，是能涵蓋核准損耗而又不額外多訂一整箱的最低箱數。",
+    "explanation": "實鋪四百八十片加百分之七後，需求為五百一十三點六片，須先滿足至少五百一十四片。按每箱十六片計，三十二箱只有五百一十二片，低於需求；三十三箱有五百二十八片，是能涵蓋核准損耗而又不額外多訂一整箱的最低箱數。",
+    "optionExplanations": [
+      "這是未納入施工損耗的箱數",
+      "只有五百一十二片，比算量低",
+      "三十四箱可用但並非最少",
+      "正確：以完整箱數向上取整且達到所需量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 32 14 13.13 Interlocking Precast Concrete Unit Paving",
+        "url": "https://www.wbdg.org/dod/ufgs/ufgs-32-14-13-13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1096",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1096,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋪面墊層浸水後的工序放行",
+    "question": "暴雨後某區已攤鋪的砂墊層有可見沖蝕與表面紋路，工班提議先用面磚蓋住，在完工時一次驗收外觀。何者較妥？",
+    "options": [
+      "在覆蓋前確認掏蝕深度及墊層狀態，按核准工法復整並留查驗紀錄",
+      "雨停就表示掏蝕自行恢復原厚度",
+      "面磚蓋好不見凹紋即可視為檢查通過",
+      "只把最上層多掃一點填縫砂當作底層修正"
+    ],
+    "answer": 0,
+    "solution": "雨後流動水能把原本均勻的砂層局部推移或沖失，若立即覆蓋就可能遮住未修復的承托缺陷。應在仍可觀察時確認受影響範圍、厚度和密實等施工條件，依核准方案整理後再鋪磚，不能用最後能看到的外觀替代隱蔽層查驗。",
+    "explanation": "雨後流動水能把原本均勻的砂層局部推移或沖失，若立即覆蓋就可能遮住未修復的承托缺陷。應在仍可觀察時確認受影響範圍、厚度和密實等施工條件，依核准方案整理後再鋪磚，不能用最後能看到的外觀替代隱蔽層查驗。",
+    "optionExplanations": [
+      "正確：在尚可驗證及修正時取得底層證據",
+      "停止下雨不能補回已流失的材料",
+      "面磚遮蓋不會消除承托差",
+      "頂部填縫砂的功能與砂墊層不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA｜PAV-TEC-002-22：混凝土連鎖磚鋪面施工",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=PAV-TEC-002-22&post_id=562476"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1097",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1097,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "連鎖磚鋪面",
+    "question": "一區有四條從放樣基準量出的平行縫，位置應在 500、1,000、1,500、2,000 mm；實際為 503、1,006、1,509、2,012 mm。本例單一縫對基準容許最大偏差 8 mm，但工班只查相鄰縫距。哪項判斷正確？",
+    "options": [
+      "每段只多 3 mm，所以所有線都合格",
+      "所有縫都超限，因 3 mm 要乘四",
+      "第一、第二道已超限，第三、第四道合格",
+      "第三、第四道累積偏差超限，仍須回原基準校正"
+    ],
+    "answer": 3,
+    "solution": "相鄰縫距只看每段的差，但判定條件是每條線對共同控制基準的絕對位置。逐條相減得 3、6、9、12 mm，後兩條超過 8 mm，即使每段相鄰尺寸偏差都小也不能放行。",
+    "explanation": "相鄰縫距只看每段的差，但判定條件是每條線對共同控制基準的絕對位置。逐條相減得 3、6、9、12 mm，後兩條超過 8 mm，即使每段相鄰尺寸偏差都小也不能放行。",
+    "optionExplanations": [
+      "誤用了相鄰間距作為驗收基準",
+      "不能把總累積套到每一條",
+      "將前後兩組合規狀態反過來",
+      "正確：依題設各縫基準位置比較可得"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA｜PAV-TEC-002-22：混凝土連鎖磚鋪面施工",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=PAV-TEC-002-22&post_id=562476"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1098",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1098,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋪裝圖案與服務設施避讓",
+    "question": "鋪面排版經核准保留多個設備蓋板可拆。為了把圖案做完整，工班擬讓某個可拆蓋與周圍緊密咬合，拆出時會帶動四周連鎖磚。查驗如何處理？",
+    "options": [
+      "只要蓋板面顏色一致，日後可拆條件不重要",
+      "試查蓋板可否獨立起出，必要時調整核准邊框與收邊做法",
+      "把蓋板永久黏死，可避免帶動周邊",
+      "只要蓋板尺寸正確，就能證明其附近的鋪面無干涉"
+    ],
+    "answer": 1,
+    "solution": "服務蓋板的外觀與完成標高重要，但仍需保有核准的提取、開啟和復位空間。若拆蓋會把周邊磚帶起，說明鑲邊與蓋件沒有維持原來的獨立操作條件。應按實況試驗取出路徑並確認邊框，避免日後維護破壞已完成的周圍鋪面。",
+    "explanation": "服務蓋板的外觀與完成標高重要，但仍需保有核准的提取、開啟和復位空間。若拆蓋會把周邊磚帶起，說明鑲邊與蓋件沒有維持原來的獨立操作條件。應按實況試驗取出路徑並確認邊框，避免日後維護破壞已完成的周圍鋪面。",
+    "optionExplanations": [
+      "美觀不能取消維護目的",
+      "正確：用可觀察的取出機能驗證收邊",
+      "黏死將無法按設計開啟",
+      "幾何尺寸不能全面代表開啟路徑與周邊接合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 32 14 13.13 Interlocking Precast Concrete Unit Paving",
+        "url": "https://www.wbdg.org/dod/ufgs/ufgs-32-14-13-13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1099",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1099,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "連鎖磚交界落差與過渡",
+    "question": "新設步道銜接既有石板地面。在同一行走線、交界兩側緊鄰位置實測新磚面 +0.512 m、舊石板 +0.503 m。題定最大落差 6 mm，不計不確定度。何者正確？",
+    "options": [
+      "新磚較低 9 mm，超限",
+      "新磚較高 3 mm，符合",
+      "新磚較高 6 mm，剛好符合",
+      "新磚較高 9 mm，超限 3 mm"
+    ],
+    "answer": 3,
+    "solution": "用同一份基準相減，新磚面的零點五一二公尺比舊石板的零點五零三公尺高零點零零九公尺，即九毫米。和題定最大六毫米比較，尚超出三毫米。查核不能只分別判定新舊區的平整度，也需控制在使用線上的局部過渡。",
+    "explanation": "用同一份基準相減，新磚面的零點五一二公尺比舊石板的零點五零三公尺高零點零零九公尺，即九毫米。和題定最大六毫米比較，尚超出三毫米。查核不能只分別判定新舊區的平整度，也需控制在使用線上的局部過渡。",
+    "optionExplanations": [
+      "高低方向顛倒",
+      "三毫米是超限量，不是實測高差",
+      "六毫米是目標上限而非實測結果",
+      "正確：高低、實測高差和超限值皆正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 32 14 13.13 Interlocking Precast Concrete Unit Paving",
+        "url": "https://www.wbdg.org/dod/ufgs/ufgs-32-14-13-13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1100",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1100,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋪面雨水口接框與沉陷界面",
+    "question": "一個固定於主體的雨水口外框不會隨粒料鋪面沉陷。設計端已核准周邊收束與粒料補強配置，工班打算只在外框高程查驗後省略周邊支承。何者正確？",
+    "options": [
+      "須檢查框緣及相鄰鋪面承托，不能以框高程正常代替界面長期穩定查驗",
+      "固定外框會自動固定周圍所有磚塊",
+      "只有雨水口有水力功能，周邊鋪面受力無關",
+      "只要外框與磚同色，就能避免日後高低差"
+    ],
+    "answer": 0,
+    "solution": "雨水口框與粒料鋪面可能具有不同的支承和沉陷行為。外框固定不會自動約束周邊每片磚，也不能證明靠框粒料密實。應按核准詳圖核對周邊承托、邊界保持及實際高程，避免兩種構造完成時齊平卻在使用後出現差異沉陷。",
+    "explanation": "雨水口框與粒料鋪面可能具有不同的支承和沉陷行為。外框固定不會自動約束周邊每片磚，也不能證明靠框粒料密實。應按核准詳圖核對周邊承托、邊界保持及實際高程，避免兩種構造完成時齊平卻在使用後出現差異沉陷。",
+    "optionExplanations": [
+      "正確：查驗兩種系統的過渡和承托",
+      "固定外框不必然給周圍提供完整支承",
+      "周邊形變可能同時影響通行及排水效果",
+      "顏色不會改變兩構造的力學變形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA｜PAV-TEC-003-22：混凝土鋪面邊界約束",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=PAV-TEC-003-22&post_id=562479"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1101",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1101,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋪面末端約束與分期開放",
+    "question": "廣場分兩期施工，首期入口準備開放，但其與二期交界處的最外排面磚現呈自由端，未設計為永久邊帶。應怎麼驗收分期通行？",
+    "options": [
+      "讓服務車重複駛過以取代設計和查驗",
+      "二期有圖面就可提供首期今天所需約束",
+      "暫把終點全部當合格，二期前不必再檢討",
+      "確認首期臨時邊界與使用限制已按核准方案完成，不以二期未來的約束代替當下機能"
+    ],
+    "answer": 3,
+    "solution": "分期使用時，未完成的下一期不能提供當前工況所需的鋪面邊緣約束。應以實際完成部分評估末端緊密、支承及安全通行，並依核准方案設置暫時終點或限制使用。日後接續的構造圖不能當成現在已存在的實體傳力證據。",
+    "explanation": "分期使用時，未完成的下一期不能提供當前工況所需的鋪面邊緣約束。應以實際完成部分評估末端緊密、支承及安全通行，並依核准方案設置暫時終點或限制使用。日後接續的構造圖不能當成現在已存在的實體傳力證據。",
+    "optionExplanations": [
+      "載重行駛不是安全驗收方法",
+      "圖面未完成的實體不存在，不能提供力",
+      "未取得證據不能先放行未完成邊界",
+      "正確：以真實完成範圍確認現階段使用機能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA｜PAV-TEC-003-22：混凝土鋪面邊界約束",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=PAV-TEC-003-22&post_id=562479"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1102",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1102,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋪面拆裝復原與墊層重查",
+    "question": "因地下管線局部修繕須掀起連鎖磚。原有面磚經檢查可再裝，但原砂墊層被挖開、輪壓交疊且局部混入夯實粒料。何者合理？",
+    "options": [
+      "保留原磚即可直接照原照片復鋪",
+      "面磚可再用與底層可沿用是兩個判定，應按核准細部復整並查驗新舊交界",
+      "全部拋棄原磚就不必處理墊層",
+      "從表面砂縫灌入細砂即可替代底層復原"
+    ],
+    "answer": 1,
+    "solution": "磚材外觀或尺寸可再用，只證明上層材料適合重新安裝。開挖會改變墊層厚度、粒料組成及局部密實，須查原層是否仍符合要求，必要時整復後以兩側未拆區的完成面及坡向確認接續。從表面補砂不能重建受破壞的分層。",
+    "explanation": "磚材外觀或尺寸可再用，只證明上層材料適合重新安裝。開挖會改變墊層厚度、粒料組成及局部密實，須查原層是否仍符合要求，必要時整復後以兩側未拆區的完成面及坡向確認接續。從表面補砂不能重建受破壞的分層。",
+    "optionExplanations": [
+      "照片只保留外觀排版，不提供底層品質",
+      "正確：分開查驗面磚、承托及修繕界面",
+      "即使用新磚，失效底層仍要處理",
+      "補縫砂不能替代重整或重驗整體底層"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA｜PAV-TEC-002-22：混凝土連鎖磚鋪面施工",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=PAV-TEC-002-22&post_id=562476"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1006",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1006,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電設計",
+    "question": "社區同一屋頂有一排板朝東、一排朝西，日照峰值落在不同時段。若兩排規格相同但連到只能採用單一工作電壓的共同追蹤輸入，與各自追蹤相比應優先檢查何者？",
+    "options": [
+      "只按板框顏色判定",
+      "確認兩組電氣特性在同時段的最佳工作電壓是否不同",
+      "兩排只要發電總度數相同，電壓永遠相等",
+      "共同輸入必然提升兩組的最佳輸出"
+    ],
+    "answer": 1,
+    "solution": "追蹤器調整輸入的工作電壓以接近最大功率點。不同朝向的日照與模組溫度時序可能不同，使兩組最佳電壓不完全相合，需比較模擬或實測結果，不能只以共同追蹤必然好或壞判斷。",
+    "explanation": "追蹤器調整輸入的工作電壓以接近最大功率點。不同朝向的日照與模組溫度時序可能不同，使兩組最佳電壓不完全相合，需比較模擬或實測結果，不能只以共同追蹤必然好或壞判斷。",
+    "optionExplanations": [
+      "顏色不是工作電壓的資料",
+      "正確：應針對各時段伏安工作點的相容性評估",
+      "年度能量相同不代表瞬時特性相同",
+      "單一輸入無法同時選兩個互異的最佳電壓"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandia PVPMC｜Mismatch Losses",
+        "url": "https://pvpmc.sandia.gov/modeling-guide/3-dc-array-iv/mismatch-losses/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1007",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1007,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電量測",
+    "question": "兩片相同模組在同樣的背面與溫度條件下量測，輻照計顯示兩次入射的寬頻輻照度相同，但人造光源的光譜分布差別很大。只問為何直流光電流仍可能不同？",
+    "options": [
+      "總輻照度相同就保證所有模組光電流相同",
+      "各波段轉成電流的能力不同，需考慮光譜加權",
+      "差別只可能來自逆變器的交流上限",
+      "量到的是同一瓦數，所以必有相同的光子數與反應"
+    ],
+    "answer": 1,
+    "solution": "寬頻輻照度是各波段功率加總，沒有保留波長分配。光電電池在不同波長的光譜響應有別，即使總輻射功率相同，也可能得到不同光電流，須看照明光譜與模組兩者。",
+    "explanation": "寬頻輻照度是各波段功率加總，沒有保留波長分配。光電電池在不同波長的光譜響應有別，即使總輻射功率相同，也可能得到不同光電流，須看照明光譜與模組兩者。",
+    "optionExplanations": [
+      "寬頻總量並非模組的加權輸入",
+      "正確：反映波長相關的能量轉換響應",
+      "題問直流光電流，非交流側限幅",
+      "同輻射功率不代表光譜組成與響應相等"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandia PVPMC｜Spectral Mismatch Definition",
+        "url": "https://pvpmc.sandia.gov/modeling-guide/2-dc-module-iv/effective-irradiance/spectral-mismatch-definition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1008",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1008,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電設計",
+    "question": "某雙面光電板在教學近似中，用前面輻照加上 0.70×背面輻照做等效值。若前面為 600 W/m²、背面為 80 W/m²，暫忽略其他損失，等效值是多少？",
+    "options": [
+      "600 W/m²",
+      "620 W/m²",
+      "656 W/m²",
+      "680 W/m²"
+    ],
+    "answer": 2,
+    "solution": "背側響應按題目乘 0.70，即 80×0.70＝56 W/m²。加至前側 600 得 656 W/m²，表示換成前側等效的入射條件，不是光電板的電功率，也沒有把背側當成與正面同效率。",
+    "explanation": "背側響應按題目乘 0.70，即 80×0.70＝56 W/m²。加至前側 600 得 656 W/m²，表示換成前側等效的入射條件，不是光電板的電功率，也沒有把背側當成與正面同效率。",
+    "optionExplanations": [
+      "完全忽略背側貢獻",
+      "等於只認列背側 25% 而非 70%",
+      "正確：前側與修正後背側的合成等效值",
+      "把背側輻照全額加入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandia PVPMC｜雙面模組的背面日照與模型",
+        "url": "https://pvpmc.sandia.gov/pv-research/bifacial-pv-project/bifacial-pv-performance-models/"
+      },
+      {
+        "title": "Sandia PVPMC｜斜面直射與幾何投影",
+        "url": "https://pvpmc.sandia.gov/modeling-guide/1-weather-design-inputs/plane-of-array-poa-irradiance/calculating-poa-irradiance/poa-beam/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1009",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1009,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電設計",
+    "question": "開放屋頂有兩排相同光電板，南排上緣高 1.10 m，北排最近受光邊高 0.35 m。題定正午陽光正南、仰角 30°，忽略太陽視直徑。僅檢查南排上緣不得遮到該北排點，兩點的水平距離至少約多少？",
+    "options": [
+      "0.43 m",
+      "0.75 m",
+      "1.91 m",
+      "1.30 m"
+    ],
+    "answer": 3,
+    "solution": "遮線從上緣沿太陽光方向下降，其高度差應取 1.10−0.35＝0.75 m。與光線仰角構成的直角三角形，水平段為 0.75/tan30°，約 1.30 m；不應用南排上緣對屋頂面全高代替。",
+    "explanation": "遮線從上緣沿太陽光方向下降，其高度差應取 1.10−0.35＝0.75 m。與光線仰角構成的直角三角形，水平段為 0.75/tan30°，約 1.30 m；不應用南排上緣對屋頂面全高代替。",
+    "optionExplanations": [
+      "此值近似乘了正切而非除",
+      "這是兩高度的差值",
+      "全高 1.10 m 除正切會忽略第二排受光點高度",
+      "正確：依水平投影求出的最小幾何距離"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandia PVPMC｜雙面模組的背面日照與模型",
+        "url": "https://pvpmc.sandia.gov/pv-research/bifacial-pv-project/bifacial-pv-performance-models/"
+      },
+      {
+        "title": "Sandia PVPMC｜斜面直射與幾何投影",
+        "url": "https://pvpmc.sandia.gov/modeling-guide/1-weather-design-inputs/plane-of-array-poa-irradiance/calculating-poa-irradiance/poa-beam/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1010",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1010,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電量測",
+    "question": "同一天空下，屋頂東側光電板傾斜配置；機房有水平日照感測器。要用實測評估模組每單位入射能量的電量，優先增加哪個觀測？",
+    "options": [
+      "與待評模組同傾角及方位的面上日照資料",
+      "只提高室內空調溫度感測精度",
+      "蒐集更長的屋內照明使用時數",
+      "以水平日照數據直接代表任意朝向"
+    ],
+    "answer": 0,
+    "solution": "功率輸出受到模組所在平面的直射、散射和反射入射共同影響。由水平量測轉為傾斜面需做方位與輻射組成的換算；量測與模組同平面的日照能讓評估較直接。",
+    "explanation": "功率輸出受到模組所在平面的直射、散射和反射入射共同影響。由水平量測轉為傾斜面需做方位與輻射組成的換算；量測與模組同平面的日照能讓評估較直接。",
+    "optionExplanations": [
+      "正確：感測平面吻合可減少轉換的不確定性",
+      "室內溫度不是模組入射光量",
+      "照明使用時數不代表屋外斜面日照",
+      "不同平面的投影量不能任意互換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandia PVPMC｜Model Validation Procedure",
+        "url": "https://pvpmc.sandia.gov/model-validation/model-validation-procedure/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1011",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1011,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電量測",
+    "question": "比較同廠不同批次模組時想確認輸出差異是否與工況無關。第一批是晴天上午量、第二批是下午多雲量，而且兩批的模組溫度也不同。下列最可靠的初判？",
+    "options": [
+      "直接以兩個最大交流功率斷定出廠差異",
+      "以模組名稱首字校正數據",
+      "用同時段並具可比的日照與溫度，或依法定或既定試驗方法做工況校正後再比",
+      "只要都使用直流電表，工況不用紀錄"
+    ],
+    "answer": 2,
+    "solution": "量測的光電輸出會受入射光與模組溫度影響。不同條件下的兩個峰值不能單獨當成製造差異證據，應先具共同基準或做明確的溫度、日照校正，並保留對應的量測資訊。",
+    "explanation": "量測的光電輸出會受入射光與模組溫度影響。不同條件下的兩個峰值不能單獨當成製造差異證據，應先具共同基準或做明確的溫度、日照校正，並保留對應的量測資訊。",
+    "optionExplanations": [
+      "把環境差別誤當產品差別",
+      "名稱不提供試驗用修正",
+      "正確：將環境條件控制或校正才可比較",
+      "儀表型式相同也不能排除環境干擾"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandia PVPMC｜Model Validation Procedure",
+        "url": "https://pvpmc.sandia.gov/model-validation/model-validation-procedure/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1012",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1012,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電設計",
+    "question": "兩個受光情境呈給發電模型的直射斜面輻照均為 300 W/m²，但玻璃面法線入射角不同；題設斜入射光反射損失另由 IAM 處理。若甲 IAM＝0.96，乙＝0.80，何者合理？",
+    "options": [
+      "甲有效直射 288，乙 240 W/m²",
+      "兩者均為 300 W/m²，因餘弦已計",
+      "甲 312，乙 360 W/m²",
+      "甲 12，乙 60 W/m²，是有效入射"
+    ],
+    "answer": 0,
+    "solution": "題給 300 W/m² 已投影到模組面，不能再做一次幾何投影。但表面光學的反射損失另計，把各 IAM 乘在 300 上得到 288 與 240，這和只算幾何投影造成的變化不同。",
+    "explanation": "題給 300 W/m² 已投影到模組面，不能再做一次幾何投影。但表面光學的反射損失另計，把各 IAM 乘在 300 上得到 288 與 240，這和只算幾何投影造成的變化不同。",
+    "optionExplanations": [
+      "正確：各斜面輸入乘各自的光學修正",
+      "已有投影不等於忽略反射",
+      "小於一的係數不會把有效輻照增大",
+      "12 與 60 是兩案損失量，非留下的量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandia PVPMC｜Incident Angle Reflection Losses",
+        "url": "https://pvpmc.sandia.gov/modeling-guide/1-weather-design-inputs/shading-soiling-and-reflection-losses/incident-angle-reflection-losses/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1013",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1013,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電設計",
+    "question": "比較兩個建築光電案的輸出，甲系統額定 80 kWp、交流端年發電 100,000 kWh；乙額定 110 kWp、交流端年發電 126,500 kWh。以名牌直流容量除規模因素，比較每 kWp 年產出，何者正確？",
+    "options": [
+      "甲是 1,250，乙是 1,150 kWh/kWp，甲較高",
+      "甲是 800，乙是 1,100 kWh/kWp，乙較高",
+      "乙總量較高，所以單位容量產出必較高",
+      "兩案都等於各自的交流容量"
+    ],
+    "answer": 0,
+    "solution": "比較不受名牌容量規模直接支配的產出，需要將交流年電量除以各自的直流額定容量。甲 100000÷80＝1250，乙 126500÷110＝1150，因此乙總量較大，甲的容量標準化結果仍較高。",
+    "explanation": "比較不受名牌容量規模直接支配的產出，需要將交流年電量除以各自的直流額定容量。甲 100000÷80＝1250，乙 126500÷110＝1150，因此乙總量較大，甲的容量標準化結果仍較高。",
+    "optionExplanations": [
+      "正確：各用自身名牌容量作分母",
+      "把容量和年電量的比例弄反",
+      "總量與單位容量產出是兩種判準",
+      "交流容量不是年度能量除規模後的單位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandia PVPMC｜Normalized Efficiency",
+        "url": "https://pvpmc.sandia.gov/modeling-guide/5-ac-system-output/pv-performance-metrics/normalized-efficiency/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1014",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1014,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電量測",
+    "question": "光電儀表記錄連續 15 分鐘的交流平均功率，依序為 12、36、28、4 kW。只問這一小時的發電量，且沒有缺漏值。何者正確？",
+    "options": [
+      "80 kWh",
+      "20 kWh",
+      "5 kWh",
+      "36 kWh"
+    ],
+    "answer": 1,
+    "solution": "電量要以每段平均功率乘該段時長後相加。四個 15 分鐘區段均為 0.25 小時，所以電量是 0.25×(12＋36＋28＋4)＝20 kWh。最高功率不能當作整個小時的輸出。",
+    "explanation": "電量要以每段平均功率乘該段時長後相加。四個 15 分鐘區段均為 0.25 小時，所以電量是 0.25×(12＋36＋28＋4)＝20 kWh。最高功率不能當作整個小時的輸出。",
+    "optionExplanations": [
+      "直接相加功率未乘時間",
+      "正確：正確對四個時間段積分",
+      "相當於在算完一小時後又除以四",
+      "把單段最高 kW 當整小時 kWh"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandia PVPMC｜Model Validation Procedure",
+        "url": "https://pvpmc.sandia.gov/model-validation/model-validation-procedure/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1015",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1015,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電量測",
+    "question": "同一發電計畫只看題設的四個應發電小時，模型依序預計 2、5、5、8 kWh。實測為 2、5、0、8 kWh；只有零輸出的第三小時不可用。兩個指標依序為「可用小時率」與「實際總發電除以模型總發電」，何者正確？",
+    "options": [
+      "75%、100%",
+      "100%、75%",
+      "75%、75%",
+      "25%、25%"
+    ],
+    "answer": 2,
+    "solution": "可用小時是四個中的三個，故為 75%。模型全時段共 20 kWh，實測共 15 kWh，能量比在這個例子恰好也等於 75%，但兩個指標分別數時間及加總電量，其他停機分布下可不同。",
+    "explanation": "可用小時是四個中的三個，故為 75%。模型全時段共 20 kWh，實測共 15 kWh，能量比在這個例子恰好也等於 75%，但兩個指標分別數時間及加總電量，其他停機分布下可不同。",
+    "optionExplanations": [
+      "只比可用時段內的模型量才會得第二項 100%",
+      "第三小時有停機，時數不可能 100%",
+      "正確：三個可用小時及 15／20 kWh 給出相同的百分比",
+      "這是本例不可用的時數占比和損失占比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP｜光電與儲能績效的可用時數",
+        "url": "https://www.energy.gov/sites/default/files/2024-01/bess-evaluation-method.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1016",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1016,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電量測",
+    "question": "同一台逆變器在晴天正午反覆出現輸出平頂，熱天平頂 38 kW、冷天 45 kW；該時段直流供應都充足、並已排除外部限送。下一個資料比對哪項最有用？",
+    "options": [
+      "比對機內溫度與熱降額事件，看輸出上限是否會隨熱條件降低",
+      "以較低數字替代所有日期的名牌容量",
+      "只對照建築外牆顏色",
+      "認定設備在任何高照度都必在完全相同的固定上限"
+    ],
+    "answer": 0,
+    "solution": "固定名牌容量不代表任何工況都能達到同一交流上限。高溫時電力電子可能為保護而降額，應比對設備溫度、事件與通風條件；這與單純直流供應超過定額的固定上限分開。",
+    "explanation": "固定名牌容量不代表任何工況都能達到同一交流上限。高溫時電力電子可能為保護而降額，應比對設備溫度、事件與通風條件；這與單純直流供應超過定額的固定上限分開。",
+    "optionExplanations": [
+      "正確：溫度和降額紀錄能對應上限差異",
+      "單一熱天數值不宜重寫全部工況",
+      "牆面顏色不能直接判定實際逆變器狀態",
+      "忽略了高溫造成變動上限的可能性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandia PVPMC｜Inverter Operating Temperature",
+        "url": "https://pvpmc.sandia.gov/modeling-guide/dc-to-ac-conversion/operating-temperature/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1017",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1017,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "用電與光電",
+    "question": "某輕量屋頂的簡化提案中，交流逆變器在該時段最多可接收相當於 40 kW 的光電直流輸入。陣列可產 46 kW、無其他路徑。另擬裝置可在共享直流側、逆變器前接收最多 4 kW，電池此刻有足夠容量，忽略轉換損失。加入電池後，尚未利用的輸出功率多少？",
+    "options": [
+      "0 kW",
+      "2 kW",
+      "4 kW",
+      "6 kW"
+    ],
+    "answer": 1,
+    "solution": "以同一側的功率邊界守恆，逆變器最多接收 40 kW；原先多出的 6 kW 內，有 4 kW 可沿題設的共用直流路徑充電，另有 2 kW 仍無去處。設備實務須核對配置及控制，本題只測分流。",
+    "explanation": "以同一側的功率邊界守恆，逆變器最多接收 40 kW；原先多出的 6 kW 內，有 4 kW 可沿題設的共用直流路徑充電，另有 2 kW 仍無去處。設備實務須核對配置及控制，本題只測分流。",
+    "optionExplanations": [
+      "電池當刻充電上限低於全部剩餘功率",
+      "正確：46−40−4 的未利用功率",
+      "4 kW 是吸收的充電功率",
+      "這是尚未加電池時的剩餘"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜Solar-Plus-Storage 101，直流／交流耦合",
+        "url": "https://www.energy.gov/cmei/systems/articles/solar-plus-storage-101"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1018",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1018,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電設計",
+    "question": "兩方案都保留相同交流限值。方案乙比甲增設同朝向模組，使直流名牌容量提高，且設備其他限制均已核對。對年度發電曲線的可能影響何者較合理？",
+    "options": [
+      "每時段的交流功率一定等比例增加",
+      "午間會更早踩到上限，其他未達上限時段仍可能增加輸出",
+      "所有新增模組僅在夜間發電",
+      "提高直流容量就會把同一逆變器交流額定同步提高"
+    ],
+    "answer": 1,
+    "solution": "較大的直流陣列在低到中等日照時可提供較多輸入，讓逆變器更接近原有容量。但強日照已達出口上限時，多出的直流功率不全能轉成交流，應看整年分時而非只看名牌比。",
+    "explanation": "較大的直流陣列在低到中等日照時可提供較多輸入，讓逆變器更接近原有容量。但強日照已達出口上限時，多出的直流功率不全能轉成交流，應看整年分時而非只看名牌比。",
+    "optionExplanations": [
+      "受限時沒有線性同比增長",
+      "正確：分別考慮上限內與已達上限的時段",
+      "夜間沒有必要的太陽入射",
+      "原交流標稱額定不受模組數直接改變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandia PVPMC｜Inverter Saturation or Clipping",
+        "url": "https://pvpmc.sandia.gov/modeling-guide/dc-to-ac-conversion/inverter-saturation-or-clipping/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1019",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1019,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "用電與光電",
+    "question": "校舍目前沒有電池亦無限送。某小時前半段光電 24 kW、用電 10 kW，後半段光電 8 kW、用電 14 kW，各半小時穩定。這小時售出與向外購入的電量各是多少？",
+    "options": [
+      "送出 4 kWh，購入 0 kWh",
+      "送出 14 kWh，購入 6 kWh",
+      "送出 7 kWh，購入 3 kWh",
+      "送出 0 kWh，購入 4 kWh"
+    ],
+    "answer": 2,
+    "solution": "先按各半小時看同時的發電與負載。前半段盈餘 14 kW 送出 7 kWh；後半段缺 6 kW 購入 3 kWh。全小時淨送出 4 kWh，但淨值會把兩個方向的獨立電量遮住。",
+    "explanation": "先按各半小時看同時的發電與負載。前半段盈餘 14 kW 送出 7 kWh；後半段缺 6 kW 購入 3 kWh。全小時淨送出 4 kWh，但淨值會把兩個方向的獨立電量遮住。",
+    "optionExplanations": [
+      "4 kWh 是淨值，並非分方向資料",
+      "兩個 kW 差值要各乘 0.5 h",
+      "正確：分時確定流向後再累加正負能量",
+      "淨值為送出，且實際兩方向都發生"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜Solar Integration: Solar Energy and Storage Basics",
+        "url": "https://www.energy.gov/cmei/systems/solar-integration-solar-energy-and-storage-basics"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1020",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1020,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "用電與光電",
+    "question": "在某一連續 30 分鐘，現地餘電可維持 5 kW 可供儲存，電池交流計量邊界的最大充電功率 4 kW，但距離儲能上限只剩 1.5 kWh。忽略損失，這半小時最後能充入多少？",
+    "options": [
+      "1.5 kWh",
+      "2.0 kWh",
+      "2.5 kWh",
+      "4.0 kWh"
+    ],
+    "answer": 0,
+    "solution": "先受充電功率約束，半小時內最多進入 4×0.5＝2.0 kWh；但可容納的空間僅 1.5 kWh，因此先達容量上限，實際只充 1.5 kWh。題目問能量而非瞬間最大功率。",
+    "explanation": "先受充電功率約束，半小時內最多進入 4×0.5＝2.0 kWh；但可容納的空間僅 1.5 kWh，因此先達容量上限，實際只充 1.5 kWh。題目問能量而非瞬間最大功率。",
+    "optionExplanations": [
+      "正確：較小的容量空間會先卡住充電",
+      "只計功率分鐘換算，未看剩餘容量",
+      "只看有多少餘電可供，忽略兩項約束",
+      "把最大充電功率的數字直接當電量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜Solar Integration: Solar Energy and Storage Basics",
+        "url": "https://www.energy.gov/cmei/systems/solar-integration-solar-energy-and-storage-basics"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1021",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1021,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "用電與光電",
+    "question": "一所白天使用的公立場館比較兩種案，已知年發電量相同；甲主要出在每月休館日的中午，乙多出在營運日用電較高的時段。沒有儲能。若希望降低向電網購電，應先用哪組資料比較？",
+    "options": [
+      "只以模組總面積替代",
+      "只用年發電量，因兩案肯定相同",
+      "只比較最大單時功率，即可代表全年",
+      "同一時間尺度上逐段套負載與發電，算真正抵掉的購電量"
+    ],
+    "answer": 3,
+    "solution": "不使用電池時，較早或較晚出現的盈餘不能自動抵掉另一時段的即時用電。應把負載和發電按同一時間間隔對齊，以兩者較小值代表該段現地被抵掉的電量。",
+    "explanation": "不使用電池時，較早或較晚出現的盈餘不能自動抵掉另一時段的即時用電。應把負載和發電按同一時間間隔對齊，以兩者較小值代表該段現地被抵掉的電量。",
+    "optionExplanations": [
+      "面積不是可實際抵掉的用電量",
+      "年總量忽略發需是否同時",
+      "單段最大功率不代表全年重合程度",
+      "正確：時序重合才回答現場減少購電的目標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜Solar Integration: Solar Energy and Storage Basics",
+        "url": "https://www.energy.gov/cmei/systems/solar-integration-solar-energy-and-storage-basics"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1022",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1022,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "用電與光電",
+    "question": "備援夜間的電池於停電開始有可交付 16 kWh，值班規則要求整夜最後保留 4 kWh。只有連續 2 kW 的指定負荷，無光電、無補充電源，其他限制均不影響。最長持續多久才達到保留門檻？",
+    "options": [
+      "2 小時",
+      "4 小時",
+      "6 小時",
+      "8 小時"
+    ],
+    "answer": 2,
+    "solution": "本題已用交流側可交付的量，不必再乘效率。用到保留門檻前有 16−4＝12 kWh，以 2 kW 連續供應，可持續 6 小時。若算八小時會把本來應保留的能源全部用光。",
+    "explanation": "本題已用交流側可交付的量，不必再乘效率。用到保留門檻前有 16−4＝12 kWh，以 2 kW 連續供應，可持續 6 小時。若算八小時會把本來應保留的能源全部用光。",
+    "optionExplanations": [
+      "只用保留量除負荷，未計可支用量",
+      "沒有按 12 kWh 的能量邊界計算",
+      "正確：有效可支用電量除持續功率",
+      "使用了全部容量，不符合保留門檻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜Solar and Resilience Basics",
+        "url": "https://www.energy.gov/cmei/systems/solar-and-resilience-basics"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1023",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1023,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "用電與光電",
+    "question": "改成建築夜間儲能時，兩款系統的可用電量同為 24 kWh。甲的最大連續交流輸出 4 kW，乙為 9 kW。若備援需讓 6 kW 負荷連續 2 h，且其他條件都符合，何者可行？",
+    "options": [
+      "甲乙都行，只要電量大於 12 kWh",
+      "只有乙符合，因亦須滿足連續功率要求",
+      "只有甲符合，因較低功率比較省電",
+      "甲乙都不行，因 kWh 不可以用來描述備援"
+    ],
+    "answer": 1,
+    "solution": "兩款的容量都大於負荷所需 6×2＝12 kWh，但設備輸出還要在整段時間至少達到 6 kW。甲只能供 4 kW 無法承受，乙有 9 kW 連續，題設其他條件符合即可。",
+    "explanation": "兩款的容量都大於負荷所需 6×2＝12 kWh，但設備輸出還要在整段時間至少達到 6 kW。甲只能供 4 kW 無法承受，乙有 9 kW 連續，題設其他條件符合即可。",
+    "optionExplanations": [
+      "只檢查容量漏了功率限制",
+      "正確：容量和連續功率兩項都到門檻",
+      "較低上限不能供應本例固定負荷",
+      "kWh 是必須檢查的容量指標之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜Solar Integration: Solar Energy and Storage Basics",
+        "url": "https://www.energy.gov/cmei/systems/solar-integration-solar-energy-and-storage-basics"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1024",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1024,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "用電與光電",
+    "question": "同一備援案要檢查三種歷史起始狀態：無雨連晴、停電前一日陰雨、停電前剛用掉部分儲能。建議書只以滿電及晴天典型日證明已能支援所有必需設備。設計檢核最應補什麼？",
+    "options": [
+      "先比對多種起始電量、輻照與負載時序，另查最低可接受的備援持續時間",
+      "只要額定功率足夠便將每次停電起始電量視作滿電",
+      "把晴天整年平均電量當夜間即時輸出",
+      "只檢查儲能外觀與地面標線"
+    ],
+    "answer": 0,
+    "solution": "備援可維持的時長同時受起始的可用電量、停電期間再充入的可能性、與實際負載時序左右。單一晴天滿電場景通常較有利，不能替其他起始條件代表保證。",
+    "explanation": "備援可維持的時長同時受起始的可用電量、停電期間再充入的可能性、與實際負載時序左右。單一晴天滿電場景通常較有利，不能替其他起始條件代表保證。",
+    "optionExplanations": [
+      "正確：補齊備援論證缺少的關鍵場景",
+      "功率概念不能決定電池在停電前剩多少",
+      "年平均量與短時、夜間供應不同",
+      "外觀不能驗證服務持續性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜Solar and Resilience Basics",
+        "url": "https://www.energy.gov/cmei/systems/solar-and-resilience-basics"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1025",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1025,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電量測",
+    "question": "兩個相鄰同向陣列被同一場降雨清洗後，同一陣列的輸出相對另一個明顯改善，且模組溫度與逆變器狀態已控制。想定量檢查污染，額外建立哪個觀測較合理？",
+    "options": [
+      "固定取每月不同時段的全校電費",
+      "只靠日落時的室外亮度",
+      "近似相同條件下，並列乾淨參考器與代表性受污表面同步監測",
+      "假設風大一定沒有污垢，再刪除現勘"
+    ],
+    "answer": 2,
+    "solution": "污染損失需將受污和清潔條件分開比較，且排除日照與工況差。以同平面、同時的乾淨參考和自然受曝樣本取得相對變化，比拿施工前後或不同日期的全棟電量可靠。",
+    "explanation": "污染損失需將受污和清潔條件分開比較，且排除日照與工況差。以同平面、同時的乾淨參考和自然受曝樣本取得相對變化，比拿施工前後或不同日期的全棟電量可靠。",
+    "optionExplanations": [
+      "總電費混入負載與價格因素",
+      "日落照度不是比對模組污染的基準",
+      "正確：同步比較能減少天候差造成的誤判",
+      "風大不保證受光表面完全乾淨"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandia PVPMC｜Shading, Soiling, and Reflection Losses",
+        "url": "https://pvpmc.sandia.gov/modeling-guide/1-weather-design-inputs/shading-soiling-and-reflection-losses/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1026",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1026,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電量測",
+    "question": "某陣列氣象站和逆變器的時間戳差十分鐘。一場短暫移動雲影在圖上顯示功率先跌、日照後跌；要避免把時序差誤判為設備反應，何者較合理？",
+    "options": [
+      "先確認時鐘和區間標記的起訖方式，將兩串資料對時再做事件比對",
+      "先調整功率數值的單位至日照相同",
+      "只用當月平均，宣告已核對這個短事件",
+      "刪掉日照下跌之後的全部日照測值"
+    ],
+    "answer": 0,
+    "solution": "兩台儀表可能用不同時間、區間開始或截止時刻標記。在快速變雲期間，十分鐘偏差就可能把同一事件拆成兩件；要修正時間基準與整合區間，才適合比較暫態波動。",
+    "explanation": "兩台儀表可能用不同時間、區間開始或截止時刻標記。在快速變雲期間，十分鐘偏差就可能把同一事件拆成兩件；要修正時間基準與整合區間，才適合比較暫態波動。",
+    "optionExplanations": [
+      "正確：先處理採樣時間才有可信同時性",
+      "換單位無法修好時間偏差",
+      "月平均無法驗證短事件",
+      "任意刪後段會丟失驗證所需資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandia PVPMC｜Model Validation Procedure",
+        "url": "https://pvpmc.sandia.gov/model-validation/model-validation-procedure/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1027",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1027,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電量測",
+    "question": "理想比較中，太陽光與模組法線夾角 60°；移動後成 30°，法線直射輻照相同，暫不計反射及散射。模組面收到的直射分量在移動後約為原來多少倍？",
+    "options": [
+      "0.58 倍",
+      "1.00 倍",
+      "1.50 倍",
+      "1.73 倍"
+    ],
+    "answer": 3,
+    "solution": "相同法線直射輻照下，給定平面接收的幾何直射分量依入射角餘弦修正。以 30° 的 cos 除原 60° 的 cos，為 0.866÷0.5，約 1.73 倍。不能用角度之比當光量之比。",
+    "explanation": "相同法線直射輻照下，給定平面接收的幾何直射分量依入射角餘弦修正。以 30° 的 cos 除原 60° 的 cos，為 0.866÷0.5，約 1.73 倍。不能用角度之比當光量之比。",
+    "optionExplanations": [
+      "採了原始量除新量，方向顛倒",
+      "忽略入射幾何位置變化",
+      "沒有依兩個餘弦值求比",
+      "正確：比較新舊入射面的餘弦投影"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandia PVPMC｜雙面模組的背面日照與模型",
+        "url": "https://pvpmc.sandia.gov/pv-research/bifacial-pv-project/bifacial-pv-performance-models/"
+      },
+      {
+        "title": "Sandia PVPMC｜斜面直射與幾何投影",
+        "url": "https://pvpmc.sandia.gov/modeling-guide/1-weather-design-inputs/plane-of-array-poa-irradiance/calculating-poa-irradiance/poa-beam/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1000",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1000,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築自來水設備",
+    "question": "一張建築給水圖把「到水量計以前」和「離開水量計後進入建築物」兩段在圖例中對調。只依《自來水用戶用水設備標準》第2條，正確名稱為何？",
+    "options": [
+      "配水管至水量計是進水管；水量計至建築物內是受水管",
+      "前段是受水管，後段是進水管",
+      "兩段都稱分水支管",
+      "兩段都只能稱衛生設備連接水管"
+    ],
+    "answer": 0,
+    "solution": "圖例應按供水路段與計量點區分。第2條所稱進水管連接配水管至水量計，受水管則從水量計通往建築物內，從受水管再分出去的給水管及支管屬另一個分類。",
+    "explanation": "圖例應按供水路段與計量點區分。第2條所稱進水管連接配水管至水量計，受水管則從水量計通往建築物內，從受水管再分出去的給水管及支管屬另一個分類。",
+    "optionExplanations": [
+      "正確：兩段均按水量計界面正確命名",
+      "前後段正好對調",
+      "分水支管是從受水管分出",
+      "衛生設備連接水管只是另一類"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水用戶用水設備標準 第2條（105 年 6 月 6 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110036&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1001",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1001,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築自來水設備",
+    "question": "某設計在配水管壓力平均時能供應足量，卻未驗算設計最低壓力，且圖面加列了新增用水設備。依《自來水用戶用水設備標準》第3條，哪個做法恰當？",
+    "options": [
+      "只要平均壓力可供足即符合",
+      "按設備種類、數量及用途計最大用量，依設計最低水壓檢核口徑",
+      "一律只按建築面積決定管徑",
+      "只檢查單一設備空載情況"
+    ],
+    "answer": 1,
+    "solution": "設計用戶管線的依據包括設備類別、數量及用途；需推估最大用水量，並讓管徑在配水管的設計最低壓時仍足以供水。已知高於最低壓的工況能供應，不足以證明最不利時也達標。",
+    "explanation": "設計用戶管線的依據包括設備類別、數量及用途；需推估最大用水量，並讓管徑在配水管的設計最低壓時仍足以供水。已知高於最低壓的工況能供應，不足以證明最不利時也達標。",
+    "optionExplanations": [
+      "把平均工況誤作最低設計工況",
+      "正確：同時核對負載與供水壓力前提",
+      "面積不能替代設備資訊及最低壓力",
+      "單件無負載不代表尖峰的全系統"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水用戶用水設備標準 第3條（105 年 6 月 6 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110036&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1002",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1002,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築自來水設備",
+    "question": "水力計算顯示某案在預定條件下至少需 17 mm 的進水管與 18 mm 的受水管才足以輸送尖峰用水。不計其他標稱製品限制，只按《自來水用戶用水設備標準》第5條，兩段法定最低各為何？",
+    "options": [
+      "17、18 mm",
+      "18、18 mm",
+      "19、19 mm",
+      "19、18 mm"
+    ],
+    "answer": 2,
+    "solution": "用水需求與法定下限要同時滿足。水力所需的兩直徑均低於法規的 19 mm，因此進水管與受水管兩者不能低於 19 mm；若計算所需逾該值，反而應按較大值選擇。",
+    "explanation": "用水需求與法定下限要同時滿足。水力所需的兩直徑均低於法規的 19 mm，因此進水管與受水管兩者不能低於 19 mm；若計算所需逾該值，反而應按較大值選擇。",
+    "optionExplanations": [
+      "兩個都是計算值，低於法定下限",
+      "仍有兩段低於最低要求",
+      "正確：兩段的需求值均以法定下限控制",
+      "誤以受水管不受同一限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水用戶用水設備標準 第5條（105 年 6 月 6 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110036&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1003",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1003,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築自來水設備",
+    "question": "題設建築設計用水量為 100 m³／日，當地自來水事業的公告基準另已確認符合。方案蓄水池 19 m³、水塔 27 m³。只檢查《自來水用戶用水設備標準》第6條第2項的中央容量界線。何者正確？",
+    "options": [
+      "兩項都達，因合計 46 m³",
+      "兩項都不達，因合計必須滿一日",
+      "蓄水池合格但合計不夠",
+      "合計達中央界線，但蓄水池本身少 1 m³"
+    ],
+    "answer": 3,
+    "solution": "以題給每日用量計，蓄水池至少為日用量的二成即 20 m³，合計需在四成即 40 m³ 至兩日即 200 m³ 範圍內。方案合計 46 m³ 在範圍內，但蓄水池本身 19 m³ 小於個別下限。",
+    "explanation": "以題給每日用量計，蓄水池至少為日用量的二成即 20 m³，合計需在四成即 40 m³ 至兩日即 200 m³ 範圍內。方案合計 46 m³ 在範圍內，但蓄水池本身 19 m³ 小於個別下限。",
+    "optionExplanations": [
+      "只看總量而漏掉蓄水池單獨要求",
+      "合計下限不是一日用量",
+      "把個別與合計的判定倒轉",
+      "正確：兩組條件分別核對正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水用戶用水設備標準 第6條（105 年 6 月 6 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110036&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1004",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1004,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築自來水設備",
+    "question": "某案受水管徑 25 mm，擬用水量計 13 mm；經水力評估，13 mm 水量計已滿足用水量與水壓。原圖水量計受水方水閥擬用 20 mm。只查《自來水用戶用水設備標準》第10條，何者應改？",
+    "options": [
+      "水量計可留 13 mm，但水閥改成與受水管同為 25 mm",
+      "水量計及水閥皆須改為 13 mm",
+      "先把 25 mm 受水管視為與本條無關的數字",
+      "20 mm 水閥已超過 13 mm，必然合格"
+    ],
+    "answer": 0,
+    "solution": "水量計的口徑須依流量壓力且不得小於 13 mm，題設已符合。其受水方水閥另須和受水管同口徑，因此酌定為 25 mm，不按水量計尺寸或水閥已大於 13 mm 即認定。",
+    "explanation": "水量計的口徑須依流量壓力且不得小於 13 mm，題設已符合。其受水方水閥另須和受水管同口徑，因此酌定為 25 mm，不按水量計尺寸或水閥已大於 13 mm 即認定。",
+    "optionExplanations": [
+      "正確：計量器與水閥依不同條件檢查",
+      "水閥不是採水量計最小值",
+      "受水管口徑正是水閥的判準",
+      "13 mm 為水量計下限而非該水閥的要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水用戶用水設備標準 第10條（105 年 6 月 6 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110036&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1005",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1005,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築自來水設備",
+    "question": "一棟二層住宅有兩個獨立住戶，給水總幹已設一閥，卻漏列分層、分戶水閥。只據《自來水用戶用水設備標準》第11條，調整何者正確？",
+    "options": [
+      "有總閥即不必分層或分戶",
+      "應使各層及各戶各自按規定設水閥",
+      "只應分戶，不可能須分層",
+      "僅當五樓以上才設這類閥"
+    ],
+    "answer": 1,
+    "solution": "該條以二層樓以上或供兩戶以上使用為適用門檻，有關配管要分層、分戶各自配置水閥。即使建築入口已有總閥，仍不代替各層與各戶按規定隔離的細部分配。",
+    "explanation": "該條以二層樓以上或供兩戶以上使用為適用門檻，有關配管要分層、分戶各自配置水閥。即使建築入口已有總閥，仍不代替各層與各戶按規定隔離的細部分配。",
+    "optionExplanations": [
+      "入口總控制不替代分區控制",
+      "正確：合於分層分戶的條文",
+      "未保留分層的要求",
+      "一般二層或兩戶已符合門檻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水用戶用水設備標準 第11條（105 年 6 月 6 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110036&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1006",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1006,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築自來水設備",
+    "question": "一份住宅案給水立管圖未在熱水器、洗衣機、洗碗機的接水管標註元件。只按《自來水用戶用水設備標準》第12條，這些連接水管一般怎麼查？",
+    "options": [
+      "這三類都只需裝逆止閥，毋須水閥",
+      "都可完全不裝控制元件",
+      "應裝設水閥；必要時另裝逆止閥",
+      "只洗衣機要，另兩類必然不在列"
+    ],
+    "answer": 2,
+    "solution": "第12條明列熱水器、洗衣機、洗碗機連接的水管，皆須設水閥。逆止閥則是有必要時另外加裝；本題不推定三種用水設備在所有接管情境都一定要配同一種逆止構件。",
+    "explanation": "第12條明列熱水器、洗衣機、洗碗機連接的水管，皆須設水閥。逆止閥則是有必要時另外加裝；本題不推定三種用水設備在所有接管情境都一定要配同一種逆止構件。",
+    "optionExplanations": [
+      "把附加元件誤當一般水閥的替代",
+      "條文明定基礎構件",
+      "正確：明確區分應裝與必要時另裝",
+      "三者皆在法定列舉之中"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水用戶用水設備標準 第12條（105 年 6 月 6 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110036&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1007",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1007,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築自來水設備",
+    "question": "同一住宅案的洗面盆供水實測 0.4 kgf/cm²，另有一個採直接沖洗閥的便器供水 0.9 kgf/cm²，已確認沒有其他特殊設備條件。只比較《自來水用戶用水設備標準》第13條規定，何者正確？",
+    "options": [
+      "兩個都低於各自要求",
+      "一般盆水壓不合，直接沖洗閥合",
+      "盆端達標，直接沖洗閥端低於 1 kgf/cm² 下限",
+      "兩個都達標，因一般條件僅 0.3 kgf/cm²"
+    ],
+    "answer": 2,
+    "solution": "一般的水栓與衛生設備水壓不低於 0.3 kgf/cm²，但題中採直接沖洗閥的設備另須不低於 1 kgf/cm²。因此洗面盆按一般規則符合，沖洗閥不能以普通設備較低下限認定合格。",
+    "explanation": "一般的水栓與衛生設備水壓不低於 0.3 kgf/cm²，但題中採直接沖洗閥的設備另須不低於 1 kgf/cm²。因此洗面盆按一般規則符合，沖洗閥不能以普通設備較低下限認定合格。",
+    "optionExplanations": [
+      "洗面盆 0.4 高於一般下限",
+      "兩設備的差異顛倒",
+      "正確：按兩類各別最低壓正確判斷",
+      "將普通最低壓一律套到較高需求類"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水用戶用水設備標準 第13條（105 年 6 月 6 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110036&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1008",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1008,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築自來水設備",
+    "question": "一棟普通小型商住樓為提高上層用水壓，施工方建議把用戶抽水機直接接在受水管抽水。只依《自來水用戶用水設備標準》第14條，如何判斷？",
+    "options": [
+      "受水端即可任意直接抽水",
+      "裝兩臺泵可使直接抽水合規",
+      "有足夠馬達功率即無須改設計",
+      "不得直接自受水管抽水，需重新規劃合規供水方案"
+    ],
+    "answer": 3,
+    "solution": "提高末端水壓不改變抽水機的管路限制。第14條明定用戶抽水機不得直接自受水管抽水，設計須把提升壓力需求和供水端保護分開處理，不能只以出水效率或設備數量作為合規依據。",
+    "explanation": "提高末端水壓不改變抽水機的管路限制。第14條明定用戶抽水機不得直接自受水管抽水，設計須把提升壓力需求和供水端保護分開處理，不能只以出水效率或設備數量作為合規依據。",
+    "optionExplanations": [
+      "混淆用戶所有與可直接抽水",
+      "設備數量不改變不適當接法",
+      "馬達功率不決定合法性",
+      "正確：直接適用該條禁止要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水用戶用水設備標準 第14條（105 年 6 月 6 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110036&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1009",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1009,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築自來水設備",
+    "question": "工程隊擬將以前用於一般灌溉非自來水的舊管拆下，確認沒有破裂，改作新住宅的自來水管。題設僅問《自來水用戶用水設備標準》第20條。何者正確？",
+    "options": [
+      "不得改用，管材曾作非自來水使用是本條禁止條件",
+      "外觀無裂即可改用",
+      "水壓測試合格即可免除原用途限制",
+      "管徑相同就可當作新管"
+    ],
+    "answer": 0,
+    "solution": "第20條對曾用於非自來水之舊管作用途限制，不以其能否通水、是否破裂、或管徑是否剛好符合為判準。題設是直接把曾用於非自來水的舊管轉作自來水管，因此不符合。",
+    "explanation": "第20條對曾用於非自來水之舊管作用途限制，不以其能否通水、是否破裂、或管徑是否剛好符合為判準。題設是直接把曾用於非自來水的舊管轉作自來水管，因此不符合。",
+    "optionExplanations": [
+      "正確：直接依既往管材用途判斷",
+      "外觀完好未排除此項禁止",
+      "壓力試驗與原用途規定是兩事",
+      "同管徑不改變原使用事實"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水用戶用水設備標準 第20條（105 年 6 月 6 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110036&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1010",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1010,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築自來水設備",
+    "question": "用戶給水管與污水管確須敷設在同一管溝，圖面某位置用戶管線底部標高 2.14 m，污水管最高點 1.88 m。只問《自來水用戶用水設備標準》第22條第1款，該段垂直距離如何？",
+    "options": [
+      "差 0.26 m，且已達最低 0.25 m",
+      "差 0.26 m，還少 0.04 m",
+      "差 0.30 m，正好符合",
+      "差 4.02 m，超過標準"
+    ],
+    "answer": 1,
+    "solution": "同溝案例比較的是用戶管線底標高和污水管最高點，不是兩管中心距。題給標高相減為 0.26 公尺，法規要求全段至少 0.30 公尺。本處就已少 0.04 公尺，其他部位合格不能消除此不足。",
+    "explanation": "同溝案例比較的是用戶管線底標高和污水管最高點，不是兩管中心距。題給標高相減為 0.26 公尺，法規要求全段至少 0.30 公尺。本處就已少 0.04 公尺，其他部位合格不能消除此不足。",
+    "optionExplanations": [
+      "差值對但引用不存在的最低值",
+      "正確：量測基準及超差皆正確",
+      "誤把標準當實測結果",
+      "將同基準的兩高程相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水用戶用水設備標準 第22條（105 年 6 月 6 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110036&flno=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1011",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1011,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築自來水設備",
+    "question": "廠商為使露明熱起伏的配管看起來整齊，以剛性構件連續鎖死每個節點，使管沒有任何軸向伸縮餘地，只問《自來水用戶用水設備標準》第24條，下列何者適當？",
+    "options": [
+      "露明管不得有任何吊掛",
+      "只要管固定，不需考慮伸縮",
+      "應在接頭處或適當間隔固定，並容許伸縮",
+      "只對水平管有規定，立管一律不必檢查"
+    ],
+    "answer": 2,
+    "solution": "該條要求水平或垂直外露配管在接頭或適當間隔用鐵件固定，同時要容許伸縮。固定是為支承服役，並非要把管材每一處變形完全鎖死；本案做法只處理固定而忽略伸縮。",
+    "explanation": "該條要求水平或垂直外露配管在接頭或適當間隔用鐵件固定，同時要容許伸縮。固定是為支承服役，並非要把管材每一處變形完全鎖死；本案做法只處理固定而忽略伸縮。",
+    "optionExplanations": [
+      "條文反而要求固定",
+      "漏掉併存的伸縮條件",
+      "正確：兩個約束同時適用",
+      "橫向與豎向露明都包括"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水用戶用水設備標準 第24條（105 年 6 月 6 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110036&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1012",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1012,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築自來水設備",
+    "question": "一棟七層建築的給水管被設計裝在建築物結構體內，並非獨立管井內。單看《自來水用戶用水設備標準》第25條，審圖另應要求哪個項目？",
+    "options": [
+      "只做色彩辨認即可",
+      "低樓層也全部可不考慮構造安全",
+      "管材外層抹水泥即可免所有構造檢查",
+      "須設專用管道，且用水設備安裝不得傷及建築安全"
+    ],
+    "answer": 3,
+    "solution": "第25條設定普遍的結構安全義務，並對裝設於六樓以上建築物結構體內的水管要求專用管道。題中七層建築已屬該條情形，不能用油漆標示或一般包覆替代專用管道與構造檢核。",
+    "explanation": "第25條設定普遍的結構安全義務，並對裝設於六樓以上建築物結構體內的水管要求專用管道。題中七層建築已屬該條情形，不能用油漆標示或一般包覆替代專用管道與構造檢核。",
+    "optionExplanations": [
+      "指示色不構成管道或構造措施",
+      "普遍安全責任沒有低樓層豁免",
+      "既未設專用管道也沒解決安全問題",
+      "正確：符合題定樓層與構造位置的雙重要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水用戶用水設備標準 第25條（105 年 6 月 6 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110036&flno=25"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1013",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1013,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築自來水設備",
+    "question": "自來水水量計擬裝在地下，審查能取讀，但測試顯示水表箱底反覆積水排不出。只依《自來水用戶用水設備標準》第27條，應怎樣處理？",
+    "options": [
+      "保留可讀位置並改善水表箱排水，不能只以看得到讀數驗收",
+      "在箱內留進水孔讓外水有時被引入",
+      "放一個較亮燈具即可同時消除積水",
+      "地下改取消水表箱，因水表會自行乾燥"
+    ],
+    "answer": 0,
+    "solution": "水量計位置需兼顧易讀及不易受污染或損壞。地下裝設時，法條另要求水表箱和良好排水，故能讀數仍不能抵銷積水問題，應對準地下箱體排水及設備保護重新查核。",
+    "explanation": "水量計位置需兼顧易讀及不易受污染或損壞。地下裝設時，法條另要求水表箱和良好排水，故能讀數仍不能抵銷積水問題，應對準地下箱體排水及設備保護重新查核。",
+    "optionExplanations": [
+      "正確：同時顧及抄讀、箱體及排水",
+      "引入外水不會恢復排水能力",
+      "照明只改善抄讀不消除水",
+      "地下設置明須有水表箱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水用戶用水設備標準 第27條（105 年 6 月 6 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110036&flno=27"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1014",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1014,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築自來水設備",
+    "question": "餐廳擴建增加廚房設備，設計已確認原本用水量需求改變。僅依《自來水用戶用水設備標準》第30條，何時由何方核准設計書？",
+    "options": [
+      "營業一年後由店經理補簽",
+      "施工前送請當地自來水事業核准",
+      "完工後交供水設備製造商核准",
+      "只要工班提出材料清單就視同核准"
+    ],
+    "answer": 1,
+    "solution": "用水設備新建，或擴改造成原用水需求改變，都觸發本條的事前設計送審。題中屬於擴建且需求確已改變，故設計書需在施工前送當地自來水事業核准，而不能以事後備查取代。",
+    "explanation": "用水設備新建，或擴改造成原用水需求改變，都觸發本條的事前設計送審。題中屬於擴建且需求確已改變，故設計書需在施工前送當地自來水事業核准，而不能以事後備查取代。",
+    "optionExplanations": [
+      "時點及核准主體不符",
+      "正確：涵蓋擴改案件的正確時點和機構",
+      "廠商不具該核准權且送件過晚",
+      "材料清單不是核准的設計書"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水用戶用水設備標準 第30條（105 年 6 月 6 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110036&flno=30"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1015",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1015,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築自來水設備",
+    "question": "承裝商在埋置用戶配管、尚未澆置混凝土時，按《自來水用戶用水設備標準》第31條所定試驗水壓持壓 55 分鐘無漏。只問時間要件，何者適當？",
+    "options": [
+      "55 分鐘無漏已達法定六十分鐘門檻",
+      "試驗時間由工班現場口頭同意即可縮短",
+      "尚少 5 分鐘，不得據此簽合格",
+      "時間不足但澆置後就視同完成"
+    ],
+    "answer": 2,
+    "solution": "第31條要求在澆置混凝土之前完成壓力試驗，並在規定水壓下保持至少六十分鐘不漏水。題設壓力正確，但有效時間只有五十五分鐘，離時間門檻差五分鐘，所以不能依這次結果判為合格。",
+    "explanation": "第31條要求在澆置混凝土之前完成壓力試驗，並在規定水壓下保持至少六十分鐘不漏水。題設壓力正確，但有效時間只有五十五分鐘，離時間門檻差五分鐘，所以不能依這次結果判為合格。",
+    "optionExplanations": [
+      "無漏仍須滿時間條件",
+      "沒有題定的口頭縮短機制",
+      "正確：六十減五十五確為五分鐘",
+      "澆置不是對試驗不足的補正"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水用戶用水設備標準 第31條（105 年 6 月 6 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110036&flno=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1016",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1016,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "自來水接用與服務",
+    "question": "建案的一般自來水用戶設備已由施工方安裝，且內部自驗通過。只依《自來水法》第50條，正式供水之前還要確認什麼？",
+    "options": [
+      "結構技師單方註記即可直接通水",
+      "設計人員口頭同意便完成法定檢驗",
+      "工地自留照片就可取代所有外部查驗",
+      "按標準裝設並經自來水事業或其委託相關專業團體施檢合格"
+    ],
+    "answer": 3,
+    "solution": "用戶設備性能具備不等於已走完法定程序。《自來水法》第50條除要求依標準裝設，也把自來水事業本身或其依法委託相關專業團體施檢合格設為正式供水前提。施工方自驗只是品質控管的一環。",
+    "explanation": "用戶設備性能具備不等於已走完法定程序。《自來水法》第50條除要求依標準裝設，也把自來水事業本身或其依法委託相關專業團體施檢合格設為正式供水前提。施工方自驗只是品質控管的一環。",
+    "optionExplanations": [
+      "無法定的自來水檢驗身分",
+      "設計端同意不取代正式施檢",
+      "照片不是有權施檢者的合格結果",
+      "正確：兼具設備標準與法定施檢要件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水法 第50條（115 年 1 月 5 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110055&flno=50"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1017",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1017,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "自來水接用與服務",
+    "question": "自來水事業因一項預先安排的工程，有特殊情形需連續停水 12 小時整。只看《自來水法》第62條第1項的特殊門檻，應採哪個程序？",
+    "options": [
+      "應事先申請所在地主管機關核准並公告周知",
+      "只因等於 12 小時而非超過，不必核准",
+      "公告後即可永遠免向主管機關申請",
+      "自行停完後才補報，與臨時事故無異"
+    ],
+    "answer": 0,
+    "solution": "特殊情形必須連續停水達十二小時以上或採定時供水，法律要求事先向所在地主管機關申請核准並公告。十二小時本數已達門檻；題設是預先安排的工程，不是事故臨時發生而得事後補報。",
+    "explanation": "特殊情形必須連續停水達十二小時以上或採定時供水，法律要求事先向所在地主管機關申請核准並公告。十二小時本數已達門檻；題設是預先安排的工程，不是事故臨時發生而得事後補報。",
+    "optionExplanations": [
+      "正確：時點、核准主體及公告皆正確",
+      "達以上包括本數",
+      "公告不能代替核准",
+      "臨時發生與預定施工前提不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水法 第62條（115 年 1 月 5 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110055&flno=62"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1018",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1018,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "自來水接用與服務",
+    "question": "某用戶的正常連續量水器起度 105.6 m³，月底 143.6 m³；沒有回捲、換錶、抄錄錯誤，不問水價或最低收費。依《自來水法》第63條，這段用水幾度？",
+    "options": [
+      "3.8 度",
+      "38 度",
+      "380 度",
+      "249.2 度"
+    ],
+    "answer": 1,
+    "solution": "度數是這段期間的累積水量差，法定每一立方公尺為一度。143.6 減 105.6 為 38.0 立方公尺，以本條計就是 38 度，費率級距或每月用水底度不在本題計算。",
+    "explanation": "度數是這段期間的累積水量差，法定每一立方公尺為一度。143.6 減 105.6 為 38.0 立方公尺，以本條計就是 38 度，費率級距或每月用水底度不在本題計算。",
+    "optionExplanations": [
+      "小數少算一個十倍",
+      "正確：讀值相減再按一比一換度",
+      "錯把一立方公尺算十度",
+      "把起末讀數相加而非相減"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水法 第63條（115 年 1 月 5 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110055&flno=63"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1019",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1019,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "自來水接用與服務",
+    "question": "一處依法屬未裝量水器的用戶，供水事業擬採其他方法計收，承辦人表示只靠內部核簽就能定案。單依《自來水法》第64條何者正確？",
+    "options": [
+      "未裝表就必須免費",
+      "市面其他用戶的每月用量可自動代用",
+      "應申請主管機關核准改採其他方法，並得規定每月最低費額",
+      "只能要求用戶每天向機關報讀數"
+    ],
+    "answer": 2,
+    "solution": "第64條容許未裝量水器之用戶採替代計價，但要申請主管機關核准，並可以設定每月最低費額。未裝表並不等同無法收費，也不是由供水事業憑內部便宜任選算法。",
+    "explanation": "第64條容許未裝量水器之用戶採替代計價，但要申請主管機關核准，並可以設定每月最低費額。未裝表並不等同無法收費，也不是由供水事業憑內部便宜任選算法。",
+    "optionExplanations": [
+      "法條允許經核准的替代收費",
+      "不能跳過核定便將其他用戶值搬用",
+      "正確：正確列出外部核准與最低費額規定",
+      "未裝量水器無可按日報的錶讀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水法 第64條（115 年 1 月 5 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110055&flno=64"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1020",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1020,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "自來水接用與服務",
+    "question": "題設自來水事業已依法確認，因某個別用戶位於尚未埋設幹管地區，確有按第65條增設費用得計收的情形。依法可認定的成本 84 萬元，只問補助費上限。何者正確？",
+    "options": [
+      "84 萬元",
+      "56 萬元",
+      "21 萬元",
+      "42 萬元"
+    ],
+    "answer": 3,
+    "solution": "《自來水法》第65條把得向個別用戶收取的補助費封頂在依法認列成本二分之一。題給成本 84 萬元，乘二分之一得 42 萬元，條文是得收上限而不是要一律收滿。",
+    "explanation": "《自來水法》第65條把得向個別用戶收取的補助費封頂在依法認列成本二分之一。題給成本 84 萬元，乘二分之一得 42 萬元，條文是得收上限而不是要一律收滿。",
+    "optionExplanations": [
+      "等於轉嫁全部成本，超出上限",
+      "約三分之二，高於法定比例",
+      "四分之一或可低於上限，並非最高",
+      "正確：符合二分之一費用封頂"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水法 第65條（115 年 1 月 5 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110055&flno=65"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1021",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1021,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "自來水接用與服務",
+    "question": "住宅住戶於白天遇自來水事業人員來抄錄用水量。對方穿著制服、帶有身分證明文件，且確認沒有任何正當拒絕事由。只依《自來水法》第68條，何者正確？",
+    "options": [
+      "此為法定範圍的查錄，住戶非有正當理由不得拒絕",
+      "所有用水量只可由屋主自行填報，事業不得查錄",
+      "依法必須改在晚上，不得白天抄錄",
+      "法定必須由地政機關派員抄錄"
+    ],
+    "answer": 0,
+    "solution": "第68條准自來水事業派著制服、帶身分證明文件的從業人員於白晝查錄用水量等。題給到場條件均符合，且沒有其他正當理由，故用戶不能僅以非本人主動要求抄錄為由拒絕。",
+    "explanation": "第68條准自來水事業派著制服、帶身分證明文件的從業人員於白晝查錄用水量等。題給到場條件均符合，且沒有其他正當理由，故用戶不能僅以非本人主動要求抄錄為由拒絕。",
+    "optionExplanations": [
+      "正確：符合人員、身分文件、時間及查錄事項",
+      "法律授權事業派員查錄",
+      "法條指定白晝而非夜間",
+      "主管地政並非查錄事業"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水法 第68條（115 年 1 月 5 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110055&flno=68"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1022",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1022,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "自來水接用與服務",
+    "question": "某用戶設備不合規且未在指定期限改善，依法被停止供水。後已完成改善，確認原停水原因消失，無其他停止供水事由。依《自來水法》第70條第2項，何者正確？",
+    "options": [
+      "停水後永遠不得恢復",
+      "應恢復供水",
+      "只要目前其他用戶反對就可不恢復",
+      "恢復與否完全任由施工廠商決定"
+    ],
+    "answer": 1,
+    "solution": "第70條把停止原因和恢復義務相連。原先設備違規且逾期未改善可成為停水原因，但本案已完成改善，且不再有原原因或其他原因，依第2項自來水事業應恢復對該用戶供水。",
+    "explanation": "第70條把停止原因和恢復義務相連。原先設備違規且逾期未改善可成為停水原因，但本案已完成改善，且不再有原原因或其他原因，依第2項自來水事業應恢復對該用戶供水。",
+    "optionExplanations": [
+      "停水原因消失是法定恢復時點",
+      "正確：直接符合該項義務",
+      "他戶反對不是題定停水條件",
+      "廠商無權代替自來水事業判定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水法 第70條（115 年 1 月 5 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110055&flno=70"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1023",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1023,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "自來水接用與服務",
+    "question": "住戶懷疑本戶量水器不準，請自來水事業派員檢校，檢校結果正式確認量水器不準確。只依《自來水法》第72條第2項規定，這次檢校費何者正確？",
+    "options": [
+      "只有預先由居民證明誤差才是免收",
+      "即使量水器不準確，這次也一律須酌收",
+      "本次屬量水器不準的例外，不在該項得酌收檢校費之範圍",
+      "一律改按當月用水量乘十倍計費"
+    ],
+    "answer": 2,
+    "solution": "用戶可依法請求設備、量水器或水質檢校。對檢校費，第72條以實際檢校結果區分；量水器被證實失效或不準確等屬例外，因此本案不是可依該項酌收檢校費的情形。",
+    "explanation": "用戶可依法請求設備、量水器或水質檢校。對檢校費，第72條以實際檢校結果區分；量水器被證實失效或不準確等屬例外，因此本案不是可依該項酌收檢校費的情形。",
+    "optionExplanations": [
+      "以實際檢校結果判斷，不須居民先行證實",
+      "忽視不準確明列例外",
+      "正確：法律效果與題設認定相符",
+      "檢校費並無這種乘數計法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "自來水法 第72條（115 年 1 月 5 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110055&flno=72"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1024",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1024,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公眾飲用水設備",
+    "question": "一處已屬中央主管機關公告範圍的公共建築，裝妥供公眾飲用的連續供水固定設備，場館想於正式公告開館時立即啟用。只依《飲用水管理條例》第8條，使用前何者正確？",
+    "options": [
+      "只要有設備發票就可先用",
+      "要等設備用滿三年才申報",
+      "只需取得大樓門牌，不用查設備用途",
+      "應先向直轄市或縣市主管機關辦理登記，再使用"
+    ],
+    "answer": 3,
+    "solution": "第8條的要點是場所已被中央公告，且設備屬供公眾飲用的連續供水固定設備。題設兩要件均符合，向地方主管機關申請登記是使用前的條件，買賣憑證或開館通知不能替代。",
+    "explanation": "第8條的要點是場所已被中央公告，且設備屬供公眾飲用的連續供水固定設備。題設兩要件均符合，向地方主管機關申請登記是使用前的條件，買賣憑證或開館通知不能替代。",
+    "optionExplanations": [
+      "發票不是主管機關登記",
+      "順序顛倒，須在使用前",
+      "門牌資料不等於設備處理",
+      "正確：主體、標的與使用前時點均正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "飲用水管理條例 第8條（95 年 1 月 27 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0040010&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1025",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1025,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公眾飲用水設備",
+    "question": "體育活動中心設有依法受管理的公眾飲水固定設備。承包商確實定期維護，但主管制度中只有內部說明，沒有製作或保存任何維護紀錄。僅依《飲用水管理條例》第9條，何者正確？",
+    "options": [
+      "應依規維護並製作、揭示、保存維護紀錄，供主管機關查驗",
+      "確有維護即可永遠不做紀錄",
+      "紀錄只需日後收到公文再倒填",
+      "既有設施改用口頭說明即可豁免"
+    ],
+    "answer": 0,
+    "solution": "本條把實際維護和留下可查驗的管理紀錄並列，紀錄還涉及揭示與保存。設備曾受維護不代表已履行全部行政責任，也不能等主管檢查時再以口頭敘述取代正常紀錄。",
+    "explanation": "本條把實際維護和留下可查驗的管理紀錄並列，紀錄還涉及揭示與保存。設備曾受維護不代表已履行全部行政責任，也不能等主管檢查時再以口頭敘述取代正常紀錄。",
+    "optionExplanations": [
+      "正確：涵蓋維護及對外可查的資料紀律",
+      "漏掉獨立紀錄義務",
+      "倒填不能取代正常紀錄",
+      "未有題設的口頭豁免條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "飲用水管理條例 第9條（95 年 1 月 27 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0040010&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1026",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1026,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公眾飲用水設備",
+    "question": "公共圖書館有連續供水固定設備，依法應進行水質查驗。場館要選擇做法，僅查《飲用水管理條例》第12條採樣與檢驗測定的法定業者。何者正確？",
+    "options": [
+      "使用設備的志願者都可自行對外出具同等結果",
+      "由取得中央主管機關核發許可證的環境檢驗測定機構辦理",
+      "只要是設備銷售公司就可做，無須驗資格",
+      "經採購決標的任何機構均自動合格"
+    ],
+    "answer": 1,
+    "solution": "第12條除要求場所按規定做水質檢驗及紀錄，並限定法定採樣和檢驗測定的辦理機構須有中央主管機關核發的許可證。設備販售能力、得標資格或場館內部維護安排都不能取代該許可。",
+    "explanation": "第12條除要求場所按規定做水質檢驗及紀錄，並限定法定採樣和檢驗測定的辦理機構須有中央主管機關核發的許可證。設備販售能力、得標資格或場館內部維護安排都不能取代該許可。",
+    "optionExplanations": [
+      "志工沒有題定法定檢驗資格",
+      "正確：符合身分及許可證要求",
+      "僅能銷售設備並非合法檢驗者",
+      "採購結果不發生另外的法定許可"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "飲用水管理條例 第12條（95 年 1 月 27 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0040010&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1027",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1027,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公眾飲用水設備",
+    "question": "某公私場所收到主管機關依《飲用水管理條例》通知限期改善，期限將滿。營運方已安排現場改善，但未在期限屆滿前檢具任何合規證明文件向主管機關報請查驗。只依第24條之2第1項，結果為何？",
+    "options": [
+      "完工照片由自己保管即法定完成改善",
+      "只要提出事後口頭保證即可追認",
+      "依法視為未完成改善",
+      "不報查驗反而免受所有義務"
+    ],
+    "answer": 2,
+    "solution": "該條對完成改善設定程序判準：須在通知期限屆滿之前，檢具符合規定的證明並向主管機關報請查驗。即使內部表示現場已有改善，題設欠缺法定報驗動作，仍視為未完成改善。",
+    "explanation": "該條對完成改善設定程序判準：須在通知期限屆滿之前，檢具符合規定的證明並向主管機關報請查驗。即使內部表示現場已有改善，題設欠缺法定報驗動作，仍視為未完成改善。",
+    "optionExplanations": [
+      "內部照片留存不等於報請查驗",
+      "過期口頭說明不是期限內檢具文件",
+      "正確：精確反映未完成報驗的法定效果",
+      "欠缺報驗不使原本義務消失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依全國法規資料庫 2026-12-11（台灣）查核版本；個案仍須核對地方規定與自來水事業公告。",
+    "explanationSources": [
+      {
+        "title": "飲用水管理條例 第24-2條（95 年 1 月 27 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0040010&flno=24-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-866",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 866,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "深基礎荷重傳遞",
+    "question": "一根有負摩阻的基樁，題設依某工況分析中性面上方的向下拖曳力為180 kN，樁頂壓力為420 kN；中性面下向上樁身摩阻累計390 kN。忽略樁自重及其他荷重，樁端反力為何？",
+    "options": [
+      "30 kN",
+      "210 kN",
+      "390 kN",
+      "600 kN"
+    ],
+    "answer": 1,
+    "solution": "由全樁豎向力平衡，樁頂壓力與上段拖曳力同向，合計600 kN。下段向上側摩阻負擔390 kN，故剩210 kN由樁端提供；不能把向下拖曳力算成上部支承。",
+    "explanation": "由全樁豎向力平衡，樁頂壓力與上段拖曳力同向，合計600 kN。下段向上側摩阻負擔390 kN，故剩210 kN由樁端提供；不能把向下拖曳力算成上部支承。",
+    "optionExplanations": [
+      "漏掉向下拖曳力才得30",
+      "正確：600減390得到樁底所需反力",
+      "是下段摩阻而非端承",
+      "沒扣下段已負擔的側阻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：Design and Construction of Driven Pile Foundations, Volume I—Downdrag",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf#page=382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-867",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 867,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "深基礎荷重傳遞",
+    "question": "一樁以現況小位移荷載評估，原設計樁端容許沉陷內的有效端承來自堅硬層接觸。測查確認樁端下留有未填空隙，樁身在設計載重下的位移尚未接觸該層。如何檢核？",
+    "options": [
+      "直接省略空隙並認列完整端承",
+      "有堅硬層就會隔空提供承載",
+      "按實際位移先評估尚未動員的端承與樁身負擔，不把硬層勁度當立即可用",
+      "先把樁身側阻一律降為零"
+    ],
+    "answer": 2,
+    "solution": "堅硬地層的存在不保證樁端即接觸並傳力。空隙未閉合前，樁端承壓路徑尚未啟動，初期荷重可能由樁身介面等其他已形成機制承擔，應按實際荷載與變形判斷。",
+    "explanation": "堅硬地層的存在不保證樁端即接觸並傳力。空隙未閉合前，樁端承壓路徑尚未啟動，初期荷重可能由樁身介面等其他已形成機制承擔，應按實際荷載與變形判斷。",
+    "optionExplanations": [
+      "忽略接觸狀態",
+      "無接觸即沒有這條壓力路徑",
+      "正確：先核對荷載實際去向和變形限度",
+      "側阻能否動員與樁端空隙是不同問題"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：Analyses of Axial Load Tests at the Route 351 Bridge",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/04043/07.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-868",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 868,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "深基礎荷重傳遞",
+    "question": "一組基樁接受微小水平位移，題定每支樁所在深度的對應孤樁 p–y反力為200 kN/m，前列修正係數0.80、後列0.45，每列各二支。只在指定深度同位移下加總，總土反力密度為何？",
+    "options": [
+      "250 kN/m",
+      "325 kN/m",
+      "500 kN/m",
+      "800 kN/m"
+    ],
+    "answer": 2,
+    "solution": "p–y的群樁折減係數是在同一位移下調整反力，不是先把位移縮小。前列反力密度合計2×200×0.80＝320，後列為2×200×0.45＝180 kN/m；總和500 kN/m。",
+    "explanation": "p–y的群樁折減係數是在同一位移下調整反力，不是先把位移縮小。前列反力密度合計2×200×0.80＝320，後列為2×200×0.45＝180 kN/m；總和500 kN/m。",
+    "optionExplanations": [
+      "只各算一支或少一倍樁數",
+      "未按兩列各自係數計入",
+      "正確：兩列適用不同折減後相加",
+      "未做任何群樁折減"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC 9：Design, Analysis, and Testing of Laterally Loaded Deep Foundations",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/hif18031.pdf#page=104"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-869",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 869,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "深基礎荷重傳遞",
+    "question": "某側向載樁入土面截面剪力為+60 kN。由該面往下的土反力密度在前6 m內均為12 kN/m，方向抵銷該段剪力，該深度段內沒有另加集中力，也未改變土反力方向。以dM/dz＝V判斷，這6 m內的局部彎矩極大或極小候選位置在哪裡？",
+    "options": [
+      "地面下5 m",
+      "地面下6 m",
+      "地面下1 m",
+      "剪力不可能在其間過零"
+    ],
+    "answer": 0,
+    "solution": "向下取深度z時，題定剪力為V＝60−12z kN。在z＝5 m時由正轉負，且此處彎矩的一階導數為零，因此是這段樁身內彎矩極大候選點；不能一律以地面截面控制。",
+    "explanation": "向下取深度z時，題定剪力為V＝60−12z kN。在z＝5 m時由正轉負，且此處彎矩的一階導數為零，因此是這段樁身內彎矩極大候選點；不能一律以地面截面控制。",
+    "optionExplanations": [
+      "正確：由60除以12得到剪力過零位置",
+      "6 m處剪力已變為負",
+      "1 m處仍有48 kN正剪力",
+      "土中反力累積後會抵銷原剪力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC 9：Design, Analysis, and Testing of Laterally Loaded Deep Foundations",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/hif18031.pdf#page=104"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-870",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 870,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "深基礎荷重傳遞",
+    "question": "一樁插入岩層，分析要求同時查軸向和側向載重。顧問只提交樁端豎向承載力，一句話便把入岩段在岩面處鎖死成完全固接。僅依題意，哪項申報仍需要？",
+    "options": [
+      "只需追加另一件豎向極限值",
+      "以樁長推定所有岩層相同",
+      "確認入岩段與岩體在側向及轉動的剛度與承載，不能拿端承代替",
+      "只看樁端混凝土抗壓強度"
+    ],
+    "answer": 2,
+    "solution": "豎向端承合格僅支持一項荷載路徑，不能決定入岩段在側向反力、曲率、桿身入岩完整性與岩體變形下的轉角。側向模型需依岩體、埋置幾何、接合與強度另行檢核。",
+    "explanation": "豎向端承合格僅支持一項荷載路徑，不能決定入岩段在側向反力、曲率、桿身入岩完整性與岩體變形下的轉角。側向模型需依岩體、埋置幾何、接合與強度另行檢核。",
+    "optionExplanations": [
+      "未處理側移與轉動",
+      "長度不能反映節理或岩體模數",
+      "正確：分開驗證正向和橫向反應",
+      "材料標稱強度不能代表基礎邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：Drilled Shafts—Construction Procedures and Design Methods",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/nhi18024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-871",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 871,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "深基礎荷重傳遞",
+    "question": "既有大直徑鑽掘樁做雙向載重試驗，內置千斤頂使上段向上、下段向下。承包商把最大向上位移5 mm與最大向下位移12 mm直接相加，稱為樁頂由上加載會有17 mm。哪項較妥當？",
+    "options": [
+      "千斤頂位移必等於樁頂向下沉陷",
+      "可直接相加且不必分荷重級",
+      "應逐載重階及位移相容，分辨側阻、端阻和樁身彈性壓縮，再轉換樁頭反應",
+      "只保留下段資料就能證明所有軸向反應"
+    ],
+    "answer": 2,
+    "solution": "雙向試驗使兩半受不同方向載重，內部頂推裝置的變位與一般樁頭單向下壓不是同一移動量。重建樁頭載重曲線須依同相容條件分段組合，並考慮不同力路及樁身彈性縮短。",
+    "explanation": "雙向試驗使兩半受不同方向載重，內部頂推裝置的變位與一般樁頭單向下壓不是同一移動量。重建樁頭載重曲線須依同相容條件分段組合，並考慮不同力路及樁身彈性縮短。",
+    "optionExplanations": [
+      "千斤頂內部開距不是樁頂沉陷",
+      "兩最大值未必同一可相容工況",
+      "正確：闡明試驗邊界與頂壓曲線要合理轉換",
+      "只留端段會漏去樁側傳力資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：Drilled Shafts—Construction Procedures and Design Methods",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/nhi18024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-872",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 872,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樁帽、筏基與接觸",
+    "question": "某剛性長條樁帽只有兩列豎樁，位置相對形心為±2 m；每列合成豎勁度都60 kN/mm，雙列均可承壓且不認列水平抗力。樁帽題設保持剛性旋轉0.0005 rad（東側下壓），不問何種外力造成；只算旋轉引起的東西兩列反力增量。",
+    "options": [
+      "東+30、西−30 kN",
+      "東+60、西−60 kN",
+      "東+120、西−120 kN",
+      "東西同增60 kN"
+    ],
+    "answer": 1,
+    "solution": "小轉動在距中心兩公尺的兩列造成相反位移增量：0.0005×2 m＝0.001 m，即東下壓1 mm、西少壓1 mm。各乘列的勁度60 kN/mm，得+60和−60 kN。",
+    "explanation": "小轉動在距中心兩公尺的兩列造成相反位移增量：0.0005×2 m＝0.001 m，即東下壓1 mm、西少壓1 mm。各乘列的勁度60 kN/mm，得+60和−60 kN。",
+    "optionExplanations": [
+      "錯把每側兩公尺除二",
+      "正確：以剛體轉角轉為兩列位移增量",
+      "錯把整列距離四公尺給每側",
+      "剛體轉動在兩側的方向相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：LRFD Design Example—Pile Cap and Pile Loads",
+        "url": "https://www.fhwa.dot.gov/bridge/Lrfd/us_dsp.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-873",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 873,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樁帽、筏基與接觸",
+    "question": "設置筏下Winkler豎向彈簧時，地盤反力係數取18000 kN/m³。某邊緣節點分擔面積1.25 m²。只就該點的集中彈簧應用，應輸入多大的力／位移勁度？",
+    "options": [
+      "14,400 kN/m",
+      "18,000 kN/m",
+      "22,500 kN/m",
+      "22,500 kN/m³"
+    ],
+    "answer": 2,
+    "solution": "Winkler的係數將位移轉成壓力；要把分布的反力集中到一個節點，必須再乘該節點的分擔面積。18000 kN/m³乘1.25 m²，變成22500 kN/m，與點彈簧的單位相符。",
+    "explanation": "Winkler的係數將位移轉成壓力；要把分布的反力集中到一個節點，必須再乘該節點的分擔面積。18000 kN/m³乘1.25 m²，變成22500 kN/m，與點彈簧的單位相符。",
+    "optionExplanations": [
+      "把面積用成除數",
+      "漏了分擔面積",
+      "正確：數值與單位都正確",
+      "數值相同但未換成力／位移單位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：Geotechnical Site Characterization—Coefficient of Subgrade Reaction",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi16072.pdf#page=355"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-874",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 874,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "深基礎荷重傳遞",
+    "question": "施工擬沿穿過壓密填土的部分樁身做隔離處理，以減少已評估的向下拖曳力。後續改圖把相同隔離處理連續延伸到深處原需動員向上樁身阻力的區段。應如何檢核？",
+    "options": [
+      "只要隔離更長，所有抗力與沉陷一定改善",
+      "重估各段介面反力，因減少上段拖曳也可能削弱下段需用的支承",
+      "只需重新量樁長",
+      "將下段側阻直接認列為未處理時的兩倍"
+    ],
+    "answer": 1,
+    "solution": "隔離受壓密土向下移動的樁段可降低不利拖曳，但若界面處理延伸到原本要靠向上摩阻的下段，同一改動可能同時降低有利側阻，須重新核對荷載分配、位移及承載。",
+    "explanation": "隔離受壓密土向下移動的樁段可降低不利拖曳，但若界面處理延伸到原本要靠向上摩阻的下段，同一改動可能同時降低有利側阻，須重新核對荷載分配、位移及承載。",
+    "optionExplanations": [
+      "只算有利效果而未算深段抗力",
+      "正確：同時重算不利及有利介面作用",
+      "幾何長度不能代表側阻",
+      "無依據將深段側阻加倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：Design and Construction of Driven Pile Foundations, Volume I—Downdrag",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf#page=382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-875",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 875,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樁帽、筏基與接觸",
+    "question": "簡化樁筏模型在同一豎向沉陷量下，筏底接觸區與基樁群可一同分擔荷載。不考慮接觸非線性，筏底反力原為總重的25%，整體仍允許沉陷。若施工在筏下形成不會重新閉合的空隙，其餘荷載與樁性質不變，最合理的是？",
+    "options": [
+      "樁群須負擔增加的荷載，整體沉陷也可能增加",
+      "樁群必不受影響，筏板仍重力平衡",
+      "把筏反力改列向下作用，仍可套同舊沉陷",
+      "因少接觸面積所以總重必變小"
+    ],
+    "answer": 0,
+    "solution": "初始模型有兩條重力支承路徑：筏土接觸和基樁。空隙不閉合時，筏下原接觸便不能負擔壓力，荷重會轉給仍有連接的樁群。在總荷載不變且樁群有限勁度下，沉陷須重新估算。",
+    "explanation": "初始模型有兩條重力支承路徑：筏土接觸和基樁。空隙不閉合時，筏下原接觸便不能負擔壓力，荷重會轉給仍有連接的樁群。在總荷載不變且樁群有限勁度下，沉陷須重新估算。",
+    "optionExplanations": [
+      "正確：掌握失去並聯支承的重分配",
+      "忽略消失的反力來源",
+      "不接觸不能任意保留反力",
+      "結構重量不由接觸面積決定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：LRFD Design Example—Pile Cap and Pile Loads",
+        "url": "https://www.fhwa.dot.gov/bridge/Lrfd/us_dsp.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-876",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 876,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎應力擴散與開挖卸載",
+    "question": "地工簡化模型以2V:1H均布擴散。矩形基礎底面2 m×4 m，淨新增柱重720 kN。只估從底面下2 m處位於擴散範圍內的平均附加有效應力，假設長期排水完全，為何？",
+    "options": [
+      "15 kPa",
+      "30 kPa",
+      "60 kPa",
+      "90 kPa"
+    ],
+    "answer": 1,
+    "solution": "每側每往下2公尺向外擴展1公尺，深度切面寬、長各比底面增加2公尺，故面積為4×6＝24平方公尺。長期總荷載增量已由土骨架承擔，平均應力720／24＝30 kPa。",
+    "explanation": "每側每往下2公尺向外擴展1公尺，深度切面寬、長各比底面增加2公尺，故面積為4×6＝24平方公尺。長期總荷載增量已由土骨架承擔，平均應力720／24＝30 kPa。",
+    "optionExplanations": [
+      "把兩方向擴散做得過大",
+      "正確：荷重在指定擴散面積上平均",
+      "未按兩邊一同擴展",
+      "直接用基礎底面面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC No. 6：Shallow Foundations，2:1應力擴散",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/010943.pdf#page=84"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-877",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 877,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎應力擴散與開挖卸載",
+    "question": "兩個不重疊的既有方基腳中心距5 m，各寬2 m，坐在同一標高。以題定2V:1H擴散，從兩基腳中央連線的垂直剖面看，哪一深度截面的兩受力範圍剛好相接？",
+    "options": [
+      "6 m",
+      "5 m",
+      "2 m",
+      "3 m"
+    ],
+    "answer": 3,
+    "solution": "每個受載區從基腳中心向該方向擴至半寬1＋z/2 m。兩區在5 m中心距上恰相接時，兩邊半寬相加為2＋z＝5，得到z＝3 m。這是題給的簡化幾何，不是實際土應力突然歸零的界面。",
+    "explanation": "每個受載區從基腳中心向該方向擴至半寬1＋z/2 m。兩區在5 m中心距上恰相接時，兩邊半寬相加為2＋z＝5，得到z＝3 m。這是題給的簡化幾何，不是實際土應力突然歸零的界面。",
+    "optionExplanations": [
+      "誤把雙側擴展重計",
+      "未考慮原本底面寬",
+      "兩邊合計範圍仍只有4 m",
+      "正確：合計長度恰等於中心距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC No. 6：Shallow Foundations，2:1應力擴散",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/010943.pdf#page=84"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-878",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 878,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎應力擴散與開挖卸載",
+    "question": "某地下室基礎柱網以簡化平均值估長期壓密。開挖前底面標高以上原有土重造成總上覆壓力90 kPa；施工移除全數，完工後新建物在相同面積的平均總壓力為115 kPa。題設水位相同，僅查相對開挖前的淨應力增量；為何？",
+    "options": [
+      "25 kPa",
+      "90 kPa",
+      "115 kPa",
+      "205 kPa"
+    ],
+    "answer": 0,
+    "solution": "淨新增壓力以開挖前總應力為參考：移去其上覆土造成卸載90 kPa，再由建物增加115 kPa，合計+25 kPa。在水位未變且比較長期狀態下，不另外改變孔水壓的比較基準。",
+    "explanation": "淨新增壓力以開挖前總應力為參考：移去其上覆土造成卸載90 kPa，再由建物增加115 kPa，合計+25 kPa。在水位未變且比較長期狀態下，不另外改變孔水壓的比較基準。",
+    "optionExplanations": [
+      "正確：從完工總值扣除原覆土壓力",
+      "只是挖除的原覆土",
+      "驗算的是毛壓力而非淨增量",
+      "將移除既有重量錯誤地加回"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC No. 6：Shallow Foundations，2:1應力擴散",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/010943.pdf#page=84"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-879",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 879,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地下構造水壓與接觸",
+    "question": "水平筏基底的豎向上浮水壓沿x由左0 m的20 kPa線性增至右6 m的40 kPa，垂直x方向寬5 m。忽略其他作用，合力對左端的力矩為何？",
+    "options": [
+      "2700 kN·m",
+      "2100 kN·m",
+      "3000 kN·m",
+      "3600 kN·m"
+    ],
+    "answer": 2,
+    "solution": "基底水壓可拆為20 kPa全幅的矩形，總力600 kN且作用於3 m，以及從零增至20 kPa的三角形，總力300 kN且作用於4 m。結合兩者對左端力矩得1800＋1200＝3000 kN·m。",
+    "explanation": "基底水壓可拆為20 kPa全幅的矩形，總力600 kN且作用於3 m，以及從零增至20 kPa的三角形，總力300 kN且作用於4 m。結合兩者對左端力矩得1800＋1200＝3000 kN·m。",
+    "optionExplanations": [
+      "把九百千牛頓合力放在正中央",
+      "漏計或錯置水壓增加量",
+      "正確：矩形與三角形分開取矩",
+      "把整體合力都放在三角形作用線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "OpenStax｜流體靜壓：水頭與壓力的關係",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-880",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 880,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地下構造水壓與接觸",
+    "question": "某地庫施工階段已知僅有可計入向下重量1500 kN；有效受水底面100 m²。暫忽略抗拔、摩擦與安全係數，水壓按統一靜水頭計、水單位重10 kN/m³。若題目只找竪向淨力恰為零的水頭臨界值，為多少？",
+    "options": [
+      "0.67 m",
+      "1.50 m",
+      "3.00 m",
+      "15.00 m"
+    ],
+    "answer": 1,
+    "solution": "水壓強度是γw h，乘受水面積得向上合力1000h kN。以當前施工階段可認列的1500 kN下壓力相平衡，求得臨界水頭1.50 m。這只是零淨力閾值，不是包含安全裕度的允許上限。",
+    "explanation": "水壓強度是γw h，乘受水面積得向上合力1000h kN。以當前施工階段可認列的1500 kN下壓力相平衡，求得臨界水頭1.50 m。這只是零淨力閾值，不是包含安全裕度的允許上限。",
+    "optionExplanations": [
+      "顛倒比較式求其倒數",
+      "正確：用面積與水單位重反推水頭",
+      "錯把受水面積折半",
+      "忽略水單位重的轉換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜地下結構的浮力與排水降壓",
+        "url": "https://www.fhwa.dot.gov/bridge/Tunnel/pubs/nhi09010/tunnel_manual.pdf#page=136"
+      },
+      {
+        "title": "FHWA｜有效側土壓與地下水壓",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf#page=317"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-881",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 881,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地下構造水壓與接觸",
+    "question": "一基礎下的排水管在長期設計中可減少水頭。文件只有剛交屋時排水順暢照片，沒有堵塞、停電或維修反向工況。判讀設計上浮水壓應如何？",
+    "options": [
+      "只要曾經排水成功即可永久將板下水壓設零",
+      "以另一區完工排水經驗取代本區資料",
+      "只要混凝土夠強便可結束評估",
+      "仍可評估排水有效工況，但應查堵塞或失效時的水頭與抗浮能力"
+    ],
+    "answer": 3,
+    "solution": "底版下水壓與水頭、滲流路徑和排水狀態有關。正常排水的單次紀錄只能支持當時條件，不能證明其他長期工況均無水壓，應評估排水失效或不足時的結構穩定。",
+    "explanation": "底版下水壓與水頭、滲流路徑和排水狀態有關。正常排水的單次紀錄只能支持當時條件，不能證明其他長期工況均無水壓，應評估排水失效或不足時的結構穩定。",
+    "optionExplanations": [
+      "把正常工況不當外推至全壽期",
+      "排水邊界有基地差異",
+      "材料強度不等於抗浮作用充足",
+      "正確：同時檢查正常與可疑排水情境"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "OpenStax｜流體靜壓：水頭與壓力的關係",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-882",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 882,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "擋土與滲流耦合",
+    "question": "兩個開挖方案內外水頭差相同，第二案將連續止水壁埋得更深。工程會議有人說因同一水頭差，兩案必有相同滲入流量且坑底水壓分布也完全相同。如何回應？",
+    "options": [
+      "水頭差不是唯一條件，止水壁改變水流路徑，流量與局部坡降均須重算",
+      "水頭差相等，確可完全忽略幾何",
+      "壁加深必定使所有區域水壓都為零",
+      "只檢查土的天然含水率就能比出流量"
+    ],
+    "answer": 0,
+    "solution": "水頭差是滲流邊界之一，止水壁的貫入深度則會改變水流路徑與局部能量損失。即使水頭邊界相同，也不能推定兩案有相等流量、相同出逸分布或同一基底水壓。",
+    "explanation": "水頭差是滲流邊界之一，止水壁的貫入深度則會改變水流路徑與局部能量損失。即使水頭邊界相同，也不能推定兩案有相等流量、相同出逸分布或同一基底水壓。",
+    "optionExplanations": [
+      "正確：指出邊界與流徑應同時考量",
+      "忽略止水壁幾何對水流的影響",
+      "加深不等於完全止水",
+      "含水率不能代替滲透性與水力梯度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國墾務局｜Design Standards No.13 Ch. 8：滲流、截水與出逸坡降",
+        "url": "https://www.usbr.gov/tsc/techreferences/designstandards-datacollectionguides/finalds-pdfs/DS13-8.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-883",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 883,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "擋土與滲流耦合",
+    "question": "基坑排水讓外側水沿壁底轉入坑內，開挖面在某些區域有濁水和細粒遷移。施工方提出只把排水開更大，無計畫查滲流出口。最應優先釐清哪項力學風險？",
+    "options": [
+      "水色只表示光線問題，與地層無關",
+      "排水越強必然越能避免土體損失",
+      "上向滲流可能在局部攜帶細粒，須檢查出逸坡降、反濾與土體流失",
+      "只看混凝土齡期即可判斷"
+    ],
+    "answer": 2,
+    "solution": "滲流水將細粒帶離開挖面，可能是局部水力坡降與內部沖蝕的訊號，並不等於所有情形都已管湧。調查須分辨滲流方向、出口與濾層條件，以核對是否發生土流失並影響支承。",
+    "explanation": "滲流水將細粒帶離開挖面，可能是局部水力坡降與內部沖蝕的訊號，並不等於所有情形都已管湧。調查須分辨滲流方向、出口與濾層條件，以核對是否發生土流失並影響支承。",
+    "optionExplanations": [
+      "細料輸移是可疑物理訊號",
+      "更大抽排可能加劇局部水頭差",
+      "正確：不直接斷定但指出合適調查重點",
+      "混凝土齡期不能辨識土粒遷移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國墾務局｜Design Standards No.13 Ch. 8：滲流、截水與出逸坡降",
+        "url": "https://www.usbr.gov/tsc/techreferences/designstandards-datacollectionguides/finalds-pdfs/DS13-8.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-884",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 884,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "擋土與滲流耦合",
+    "question": "擋土結構背面在一個教學工況受均布附加豎向載重20 kPa；題定乘以係數0.35後成為全高6 m都相同的附加側壓力。只問此載重分項，每公尺牆長的合力與距牆底位置。",
+    "options": [
+      "21 kN/m、高2 m",
+      "42 kN/m、高3 m",
+      "42 kN/m、高2 m",
+      "120 kN/m、高3 m"
+    ],
+    "answer": 1,
+    "solution": "按題給係數得到附加側壓7 kPa，分佈沿全牆高是矩形，不是土自重隨深度增大的三角形。每米牆長的總力為7×6＝42 kN/m，作用線在高度一半，即距牆底3 m。",
+    "explanation": "按題給係數得到附加側壓7 kPa，分佈沿全牆高是矩形，不是土自重隨深度增大的三角形。每米牆長的總力為7×6＝42 kN/m，作用線在高度一半，即距牆底3 m。",
+    "optionExplanations": [
+      "錯把均布附加側壓當三角形",
+      "正確：矩形合力及形心皆對",
+      "力對但套錯三角形作用線",
+      "未用題給係數轉為側壓"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：LRFD Design Example—Lateral Earth Pressure and Surcharge",
+        "url": "https://www.fhwa.dot.gov/bridge/Lrfd/us_ds7.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-885",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 885,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "擋土與滲流耦合",
+    "question": "某地庫外牆同一深度的有效側土壓為38 kPa，該處外側孔水壓20 kPa，內側已獨立確認有10 kPa水壓，沒有內側土壓。只問這個深度的淨作用向內壓力。",
+    "options": [
+      "48 kPa",
+      "58 kPa",
+      "28 kPa",
+      "68 kPa"
+    ],
+    "answer": 0,
+    "solution": "有效側土壓與外側水壓在牆外同向，先相加為58 kPa。內側的水壓向外，對牆淨壓須扣回10 kPa，得48 kPa。若手上算出的外土壓已是總壓，就不能再把外水壓重複加。",
+    "explanation": "有效側土壓與外側水壓在牆外同向，先相加為58 kPa。內側的水壓向外，對牆淨壓須扣回10 kPa，得48 kPa。若手上算出的外土壓已是總壓，就不能再把外水壓重複加。",
+    "optionExplanations": [
+      "正確：正確加入外水再扣內水",
+      "沒扣向外的內水",
+      "漏計外側水壓",
+      "把兩側水壓當同一方向相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜地下結構的浮力與排水降壓",
+        "url": "https://www.fhwa.dot.gov/bridge/Tunnel/pubs/nhi09010/tunnel_manual.pdf#page=136"
+      },
+      {
+        "title": "FHWA｜有效側土壓與地下水壓",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf#page=317"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ];
