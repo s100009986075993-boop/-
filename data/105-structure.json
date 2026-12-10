@@ -622,7 +622,7 @@
     "id": "105-structure-10",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "下列那一項結構系統的構材內力不屬三維力系?",
     "options": [
       "格子梁系統",
@@ -641,7 +641,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -652,13 +652,44 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "薄殼膜力是曲面切平面內力",
+    "explanationSummary": "官方答案 D，採薄殼的理想膜力模型。它是曲面，不等於每個位置都要以完整三維厚度應力描述。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "把薄殼取一小塊，忽略彎曲及橫向剪力時，膜力在中面局部切平面內，包含兩方向正向膜力及面內剪力。因切平面的方向隨曲率改變，鄰近膜力方向的差異仍可平衡垂直於殼面的外力。所以這個考題對比的是局部內力模型，不是形體在空間裡能否放進平面；殼邊、開孔與集中力附近仍可能需考慮彎矩。",
+    "optionExplanations": [
+      "A：一般格子梁可有兩向彎曲、剪力與扭轉交互作用。",
+      "B：一般空間構架可有多軸內力；平面構架另可簡化。",
+      "C：受橫向荷重的版模型通常考慮彎曲與扭矩，與理想純膜殼不同。",
+      "D：理想薄殼膜力集中表達於局部切面內，為本題選項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "瑞士洛桑聯邦理工學院｜薄殼膜力與荷重",
+        "url": "https://graphsearch.epfl.ch/en/lecture/0_3non6c01"
+      },
+      {
+        "title": "Mechanics of Materials｜薄殼平衡、膜力及剪力推導",
+        "url": "https://doi.org/10.1016/j.mechmat.2024.104961"
+      }
+    ]
   },
   {
     "id": "105-structure-11",

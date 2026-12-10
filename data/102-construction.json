@@ -1201,7 +1201,7 @@
     "id": "102-construction-19",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土施工",
     "question": "誘導縫係指預先在牆面適當間隔設置勾縫,以讓龜裂時裂縫發生在該勾縫上;下列何種施作方式較不適用於誘導縫?",
     "options": [
       "應將牆面增加與勾縫等深之厚度,以確保鋼筋防銹性能",
@@ -1221,7 +1221,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1232,13 +1232,44 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外牆誘導縫與填縫材料",
+    "explanationSummary": "誘導縫把可預期裂縫引到指定線；需容許變位的填縫位置，不宜用剛性水泥砂漿取代彈性密封。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "更正表仍採D。設計藉勾縫造成受控弱化並兼顧鋼筋保護層，後續密封須配合縫寬與變位，不以硬質砂漿回填作通則。題內15％、每隔一支等是當時題目所述作法，實際減筋與斷面須結構設計核可；水利署收縮縫的不同數值也顯示不能跨構件套用同一比例。",
+    "optionExplanations": [
+      "本意是保住縮減斷面位置的鋼筋保護層；增厚是否適用、如何仍保留削弱斷面，由圖說決定。",
+      "題意是以部分橫向鋼筋釋放拘束來引導裂縫；牆筋不得照題意由現場自行切斷。",
+      "槽深夠才能讓縮減斷面優先裂，但題示15％不是不同構件皆適用的法定深度。",
+      "錯。砂漿硬化後變形能力低，會在反覆開合時再裂，不能取代有變位需求的彈性密封。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "水利署《施工規範03310章結構用混凝土》收縮縫",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748&sms=9191"
+      },
+      {
+        "title": "台灣南海《RC外牆龜裂誘發縫的設計》圖說",
+        "url": "https://www.homemesh.com.tw/item/47430/3"
+      }
+    ]
   },
   {
     "id": "102-construction-20",
@@ -1834,7 +1865,7 @@
     "id": "102-construction-29",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火施工",
     "question": "有關昇降機區劃之構造性能,下列敘述何者錯誤?",
     "options": [
       "直接開向居室之客用一般昇降機,其昇降機於各樓層之外層門應具有防火時效性能",
@@ -1854,7 +1885,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1865,13 +1896,56 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "緊急昇降機排煙與區劃界線",
+    "explanationSummary": "官方採C：排煙室並非只准開外窗，合規排煙口、專用管道和機械排煙都是規則明定的途徑。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "102年原卷無本題更正。查歷史與現行設計施工編第102條，未設前款外窗時另得設排煙口及管道，符合條件的機械進排風亦有替代規定；第107條要求緊急昇降機間以防火區劃並設排煙。一般昇降機另依實際防火區劃及遮煙規定，79-2不同修訂有各自施行日，不能把A、B、D當成無例外的現行條文。",
+    "optionExplanations": [
+      "當昇降機道開口就是必要的防火區劃界面，須符合該開口防火條件；原題語句未指明所有適用前提。",
+      "區劃邊界與防火、遮煙是不同檢核。現行79-2併同區劃的例外是特定條件下的遮煙配置，不表示任一外層門都可免防火。",
+      "錯。第102條有不用外窗的排煙替代路徑，不能說須一律設置具防火時效的外窗。",
+      "第107條對緊急昇降機間天花板和牆有耐燃一級要求；一般機間的整體裝修條件不由此條一概類推。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部全國法規資料庫《建築技術規則》歷史條文，第102條窗與替代排煙",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20100823&lser=001&pcode=D0070115"
+      },
+      {
+        "title": "設計施工編第102條現行排煙構造",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=102&pcode=D0070115"
+      },
+      {
+        "title": "設計施工編現行第107條緊急昇降機構造",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=107&pcode=D0070115"
+      },
+      {
+        "title": "設計施工編現行第79-2條防火與遮煙",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=79-2&pcode=D0070115"
+      },
+      {
+        "title": "法規沿革，第79-2條修正及實施日",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "102-construction-30",
@@ -3680,7 +3754,7 @@
     "id": "102-construction-56",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造施工",
     "question": "鋼構件加工過程中為確保構件安裝之精密度,必須進行精度矯正作業,有關此項作業的敘述,下列何者正確?",
     "options": [
       "加熱矯正須配合加壓方式處理",
@@ -3700,7 +3774,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3711,13 +3785,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼構整形與試拼裝",
+    "explanationSummary": "鋼構件先完成個別的整形與尺寸檢查，再按需要試拼裝檢查各件是否合得上。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "更正表D，無本題附註。工程會施工教材將單件精度矯正稱為整形，分機械加壓與熱整形；預組則用已完成構件重現現場相對位置，重在驗證接頭與組合尺寸。熱整形有局部受約束熱變形與應力重分配，C的「塑性變形」不是全無物理意義，但不足以辨識工法及流程。",
+    "optionExplanations": [
+      "熱整形不一定要另加機械壓力；受控局部加熱也能改變構件幾何。",
+      "常溫機械整形藉加壓使構件產生永久形變，不能只用籠統的應力重分配描述或與熱整形互換。",
+      "熱整形過程可能涉及局部塑性應變；只說產生塑性變形無法區別兩工法，也未說明受控加熱與冷卻。",
+      "對。個別構件先整形，依工種及規定再試拼裝確認整體配合；試拼不合格仍須修正。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會《鋼結構工程之監造實務》整形與試拼裝",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=56ys5YWr56ugLemLvOe1kOani%2BaWveW3peWPiuaqoumpl%2BWfuua6ll8xMDkwNi5wZGY%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS9hY2Y5MDEwNy1mNzNjLTRkZDgtYTAyNS1kMDZjYjhiNjY4YmQucGRm#page=38"
+      }
+    ]
   },
   {
     "id": "102-construction-57",

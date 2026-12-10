@@ -1501,11 +1501,11 @@
     "id": "105-construction-22",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "傳統營造",
     "question": "有關照片中所見構造體,下列敘述何者錯誤?",
     "options": [
       "臺灣傳統民宅建築的斗砌牆構造",
-      "其構築方式各地做法不盡相同,222是照片案例可能的做法",
+      "其構築方式各地做法不盡相同，②④⑤是照片案例可能的做法",
       "斗砌牆一般較不耐震",
       "平板磚所框築之內部空心部分常以灰漿加碎石填充"
     ],
@@ -1521,7 +1521,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1532,7 +1532,7 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/105-22.webp",
@@ -1544,7 +1544,43 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "斗砌牆構造及內部填料",
+    "explanationSummary": "照片呈現傳統斗砌牆外觀；內部可空置，也可填土坯、卵石、碎磚等，不能由照片判定是灰漿加碎石。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "看原圖，B印的是②④⑤，代表由牆面照片可推測的數種做法，並非照片已證實內部剖面。考選部判D，文化資產實例與文獻證實各地既有空斗也有加填；題意否定以單一灰漿加碎石配法概括，而非否定歷史上存在拌泥礫石。抗震仍須看外框、灰縫、磚互鎖及劣化。",
+    "optionExplanations": [
+      "照片中大塊薄磚與周邊灰縫的表現符合臺灣傳統斗砌牆案例。",
+      "②④⑤是原卷圖號。各地砌合與填充做法不一，僅是可能，不表示能從外照直接判定內部。",
+      "非補強砌體的接縫與填料劣化會降低抗震表現；不宜僅憑一張照片判定特定建物是否危險。",
+      "依官方答案。實例有空置、填土、碎磚瓦或卵石等，不能將不同作法一概固定為灰漿加碎石。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部宗教文化資產：朝林宮的斗子砌與不同填料",
+        "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=275"
+      },
+      {
+        "title": "文化資產局：餘三館的斗砌空心牆",
+        "url": "https://nchdb.boch.gov.tw/assets/overview/monument/19851127000028"
+      },
+      {
+        "title": "建研所《隔震工法在古蹟保存上之應用研究》傳統斗子牆",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMTQ3LzE0NDc5MzAwODMxLnBkZg%3D%3D#page=23"
+      }
+    ]
   },
   {
     "id": "105-construction-23",
@@ -2212,7 +2248,7 @@
     "id": "105-construction-32",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造施工",
     "question": "下列有關鋼桁架的敘述,何者錯誤?",
     "options": [
       "鋼桁架的力學特性為節點均假設為樞(pin)之簡支接合,構材以承受軸力之二力桿件為主",
@@ -2232,7 +2268,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2243,13 +2279,44 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "桁架理想鉸與實際接頭",
+    "explanationSummary": "官方採B。分析將節點簡化為鉸以求軸力，不等於實際節點一定由焊接做成，也不等於焊接即必然不能簡化成鉸。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "考選部更正表B；NCCI屋架指引把節點假設鉸接、載重加於節點當作基本桿力法，但也明載實際腹桿可銲到連續弦桿；實務另有螺栓及接合板，並須依偏心、節點剛度、軸力與次彎矩檢核。B的兩部分不能直接綁定成普遍構法，不要將官方選項誤解成禁用銲接。",
+    "optionExplanations": [
+      "理想節點受載、兩端簡支的桿件主要傳遞軸力；是真實桁架分析的簡化條件。",
+      "官方B。接頭分析假設和施作工法是不同層次，可用螺栓也可銲接，詳圖須設計傳力。",
+      "多個平面桁架透過跨向連桿及適當斜撐可組成空間受力系統，不是只靠並排就會穩定。",
+      "與簡單的中柱式相比，芬克式可用較多腹桿分段傳力，題意是相對跨距；性能仍受深度、荷載、支承和桿件壓屈控制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 5,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NCCI《Design of Roof Trusses》分析模型與銲接腹桿",
+        "url": "https://steelconstruction.info/upload/Wiki-Files/c/c4/SN027a.pdf#page=2"
+      },
+      {
+        "title": "SCI／BCSA《Trusses》接頭與桁架型式",
+        "url": "https://steelconstruction.info/topics/design/trusses/"
+      }
+    ]
   },
   {
     "id": "105-construction-33",
@@ -2336,7 +2403,7 @@
     "id": "105-construction-34",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備施工",
     "question": "下列水平走向的建築水電管線:\n①強電 \n②給水 \n③排水 \n④污水,自上到下的排列順序何者正確?",
     "options": [
       "①②③②",
@@ -2356,7 +2423,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2367,14 +2434,49 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "水平機電管線協調與原卷選項誤植",
+    "explanationSummary": "考選部計A，但原卷的四個選項都重複②且缺④，沒有印出完整的四管排列。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "原題p5與網站文字相符；這是原卷問題，不是OCR。正式更正表本題A且無附註，故保留原題與計分，不推定哪一個②本來要印④。實務重點是電氣與濕管分隔、避免排水越過重要電氣設備、保留重力排水坡度與維修淨空；不可拿有誤植的選項當成通用垂直排序。",
+    "optionExplanations": [
+      "A是官方答案，但原列①②③②，重複給水而無污水；不替原卷猜補。",
+      "B列①③②②，也沒有污水，不能構成四項各一次的排列。",
+      "C列②③②①，同樣重複給水；強電在下亦不能不問淨空或漏水風險直接照抄。",
+      "D列②①③②，同樣缺污水；有給水跨越電氣的位置仍須依圖說與防護檢核。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 5,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會《建築工程之介面整合》綜合套圖與維修配置",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=56ys5YWt56ugLeW7uuevieW3peeoi%2BS5i%2BS7i%2BmdouaVtOWQiF8xMDkwNi5wZGY%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS85OGNlNjA3OS01Njc3LTRlNDMtYTM5Ny02ZGE3MTQxNzg0ZTIucGRm#page=21"
+      },
+      {
+        "title": "國土署《建築技術規則建築設備編》第2條之1",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6172"
+      },
+      {
+        "title": "環境部施工品質缺失教材，配電設備上方排水",
+        "url": "https://eag.moenv.gov.tw/datapdf/Template/1101222-%28I%E3%80%81II%29-%E6%A9%9F%E6%B0%B4%E9%9B%BB%E6%96%BD%E5%B7%A5%E6%9F%A5%E6%A0%B8%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85%28%E5%B2%B3%E5%90%89%E5%89%9B%E8%AC%9B%E5%B8%AB%29.pdf#page=73"
+      }
+    ]
   },
   {
     "id": "105-construction-35",

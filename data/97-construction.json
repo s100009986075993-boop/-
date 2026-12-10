@@ -4659,7 +4659,7 @@
     "id": "97-construction-67",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造施工",
     "question": "有關鋼骨構造高強度螺栓接合,下列陳述者不正確?",
     "options": [
       "所謂高強度螺栓係指利用經過熱處理的高強度螺栓",
@@ -4679,7 +4679,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4690,13 +4690,48 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高強度螺栓預拉與表面狀況",
+    "explanationSummary": "螺栓鏽蝕或污染不能靠鎖緊自然排除；應依螺栓組類型及規範處置。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "考選部更正表採D。鏽蝕會影響螺紋摩擦與預拉表現，不能以鎖緊代替規範檢查；部分緊固件可依規定清潔，部分成套型式不能任意現場重潤滑。B使用降伏的概略描述：RCSC評註說部分螺紋可能進入非彈性，並不等於任何螺栓的全截面都應達到降伏。",
+    "optionExplanations": [
+      "題目所指普通結構級高強度螺栓典型以熱處理達到規定機械性質。",
+      "預拉時局部螺紋可進入非彈性，但現場依表定預拉及方法驗證，不能把降伏當所有栓組的驗收值。",
+      "題述尾梢扭斷是扭斷式栓組的工法特徵；單見尾梢脫落不代替預施工驗證。",
+      "錯。鏽蝕和污染須按類別處理或淘汰，不能靠鎖緊自行清除。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 7,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《鋼結構施工規範》螺栓組表面狀況",
+        "url": "https://www.nlma.gov.tw/uploads/files/4b901fd54cf54492f2ba03f38e72c590.pdf#page=3"
+      },
+      {
+        "title": "AISC/RCSC 高強度螺栓接合評註，局部非彈性",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/specifications-for-structural-joints-using-high-strength-bolts_august-1-2014.pdf#page=54"
+      },
+      {
+        "title": "AISC 螺栓鏽蝕與預拉方法技術問答",
+        "url": "https://www.aisc.org/aisc/solutions-center/engineering-faqs/6-bolting/"
+      }
+    ]
   },
   {
     "id": "97-construction-68",

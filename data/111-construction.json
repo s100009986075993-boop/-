@@ -1155,7 +1155,7 @@
     "id": "111-construction-17",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修材料",
     "question": "木絲水泥板為室內裝修材的一種,下列何項不是其特性?",
     "options": [
       "吸音",
@@ -1175,7 +1175,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1186,13 +1186,44 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木絲水泥板的多孔吸音與用途",
+    "explanationSummary": "官方採 C。吸音、隔熱與遮光可由多孔纖維板和不透明構造理解；調濕不宜當成這類板材的一般性能。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "木絲由水泥黏結，互通孔隙使部分入射聲能在孔道內因摩擦轉成熱，吸音取決於厚度、背後空腔和面層處理。材料及其孔隙可提供一定熱阻；板體可遮擋直射光。材料若要作調濕層，應有水氣吸放的循環試驗或相應標示，不能由含木絲或耐濕直接推出。",
+    "optionExplanations": [
+      "多孔表面有吸音能力，性能以分頻試驗及組裝方式判斷。",
+      "板體可有熱阻，但整面牆的隔熱量須連同厚度和構造計算。",
+      "調濕效能不能從含木材或產品耐濕性直接推定，為本題答案。",
+      "不透明的連續板材可遮擋直射光，接縫通光另計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：吸音材料試驗與品質認證",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC85MTAvMTQ0NzkyOTg5MjEucGRm#page=12"
+      },
+      {
+        "title": "鑽泥板製造商：木絲水泥板的性能與維護",
+        "url": "https://www.diacrete.com.tw/about/"
+      }
+    ]
   },
   {
     "id": "111-construction-18",
@@ -2290,7 +2321,7 @@
     "id": "111-construction-33",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆構法",
     "question": "有關外牆構造與其性能,下列敘述何者正確?",
     "options": [
       "鋼筋混凝土造承重牆之配筋,其結構理論等同為連續柱",
@@ -2310,7 +2341,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -2321,13 +2352,44 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "承重牆的分條分析與帷幕牆角色",
+    "explanationSummary": "官方採 A。承受軸力與彎矩的牆可按條帶類比為連續排列的柱，但仍須依牆條文設計。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "把承重牆想成一定寬度的直立條帶，可理解其垂直荷載傳到牆腳，以及面外彎曲和細長效應。實際牆仍有面內作用、水平配筋、牆端邊界與開口需求，不能改套柱規定就結束。壁式預鑄高度取決於系統、耐震和適用規範；外牆傳熱包含傳導、對流、輻射。帷幕牆負擔自重與作用在牆上的風等荷載，通常不承擔樓板或屋架的重力荷載。",
+    "optionExplanations": [
+      "連續直立條帶可作為力學理解；實際配筋仍按牆型與作用。",
+      "層數與樓高不能以一組數字概括所有壁式預鑄系統。",
+      "材料內傳導只是部分，表面對流與輻射仍存在。",
+      "承受自重與外部作用不等同為樓層的主要承重牆。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：《建築物混凝土結構設計規範》牆條文",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130219-1.pdf#page=158"
+      },
+      {
+        "title": "美國能源部：建築外殼傳導、對流與輻射",
+        "url": "https://bsesc.energy.gov/energy-basics/heat-flow"
+      }
+    ]
   },
   {
     "id": "111-construction-34",
@@ -5505,7 +5567,7 @@
     "id": "111-construction-78",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理與契約",
     "question": "有關工程契約種類與應用時機,下列何者錯誤?",
     "options": [
       "總價承攬契約較適用於工程單純、圖說規範明確之工程",
@@ -5525,7 +5587,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5536,13 +5598,48 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "總價、實作單價與成本加酬金",
+    "explanationSummary": "官方採 D。實支成本乘固定百分比，和預先定一個固定酬金，是不同的風險分配。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "總價契約便於在圖說與範圍清楚時管理價格；按實作數量結算則把數量變動與契約單價分開，未確定工程量時較能適應。對複雜工程，先把可定的範圍及數量核清，而不能期待詳算本身消滅未知。以成本為基礎再按固定比例收酬會使費用隨成本增加，與小型工程並無必然適配；範圍和工種不定時常另依單價、工料或規範比較。",
+    "optionExplanations": [
+      "圖說明確且範圍可界定時，總價較易掌握。",
+      "數量未明可用契約單價乘核實數量；急迫不代表發包可完全缺少規格和查驗條件。",
+      "本題未採 C，理解為依約詳算及界定數量風險，不宜讀成未知越多越適合一口價。",
+      "官方錯誤項；固定百分比會隨核准成本變化，不等於固定金額，也不當作零星案的一般優選。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公共工程委員會：工程採購契約範本",
+        "url": "https://www.pcc.gov.tw/content/list?eid=5174"
+      },
+      {
+        "title": "國土署工程採購契約範本：價金給付方式與結算",
+        "url": "https://www.nlma.gov.tw/uploads/files/9a7f9f321ad5b7c2173a3a1340973c80.pdf#page=6"
+      },
+      {
+        "title": "美國聯邦採購規則 FAR Part 16：契約類型範例（非臺灣法規）",
+        "url": "https://www.acquisition.gov/far/part-16"
+      }
+    ]
   },
   {
     "id": "111-construction-79",

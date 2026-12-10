@@ -641,7 +641,7 @@
     "id": "106-construction-10",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土與砌體施工",
     "question": "混凝土或砌體中的金屬埋件,依耐久及穩定性而言由高而低的排序為何?",
     "options": [
       "不銹鋼、鍍鋅鋼、黃銅、青銅",
@@ -661,7 +661,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -672,13 +672,48 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "金屬埋件防蝕與材料選擇",
+    "explanationSummary": "官方採 C。是題目的概略耐蝕序，不是對所有合金及暴露環境的保證。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "不銹鋼靠鈍化膜維持耐蝕性，常用於長期潮濕或高耐久的錨固場合，牌號仍要按氯離子與環境選擇。適用的青銅緊固件可有良好耐蝕性；黃銅為銅鋅合金，部分牌號在特定水質下會脫鋅。鍍鋅鋼靠外層鋅保護基材，壽命受鍍層厚度、接觸材料及環境影響，不能推成永遠最差。考試按題目給的材料家族比較，實案看規格。",
+    "optionExplanations": [
+      "把鍍鋅鋼排到兩種銅合金之前，不符合本題排序。",
+      "把青銅排在不銹鋼之前，並非題目採用的比較結果。",
+      "符合官方採用的不銹鋼、青銅、黃銅、鍍鋅鋼順序。",
+      "鋅層可延緩腐蝕，但不因此在本題中排第一。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 1,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "CMHA：砌體錨件與拉結件",
+        "url": "https://www.cmha.org/resource/tek-12-01b/"
+      },
+      {
+        "title": "加拿大文保研究所：黃銅脫鋅腐蝕",
+        "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/dezincification-brass.html"
+      },
+      {
+        "title": "Simpson Strong-Tie：錨件材料及暴露環境",
+        "url": "https://www.strongtie.com/products/anchoring-systems/technical-notes/supplemental-topics-for-anchors"
+      }
+    ]
   },
   {
     "id": "106-construction-11",
@@ -1900,7 +1935,7 @@
     "id": "106-construction-28",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "初步設計一般鋼構建築時,如何暫定H 型鋼其梁深及梁寬?",
     "options": [
       "以跨度1/8 到1/10 間為梁深,以不超過梁高的1/2 為梁寬",
@@ -1920,7 +1955,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1931,13 +1966,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼梁初估深度與斷面選擇",
+    "explanationSummary": "官方採 C：梁深約 L/15 到 L/13、梁寬約不超過梁深的一半，僅是此題的初估值。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "初設用跨度比例預留淨高、天花及管線空間。以題用比例估計，跨度 7.5 m 的梁深約 500 到 577 mm，還不能據此定型。AISC 初估表會依樓板系統、活載、梁間距及有無合成作用給深度範圍，不是任何鋼梁都套同一公式。最後須另核彎剪強度、側向扭轉挫屈、撓度、振動和接合。",
+    "optionExplanations": [
+      "題目採用的範圍下偏深；重載或特殊系統仍可能需要這種深度。",
+      "深度比本題更小，且梁寬限制改成三分之一。",
+      "兩個比例與本題官方鍵一致，僅供初估。",
+      "比本題初估更淺，不能以該比例排除變形與振動控制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC：鋼梁與鋼柱的初估表及適用條件",
+        "url": "https://www.aisc.org/architecture-center/resources/engineering-basics/preliminary-beam-girder-and-column-size-tables/"
+      }
+    ]
   },
   {
     "id": "106-construction-29",
@@ -2932,7 +2994,7 @@
     "id": "106-construction-43",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "鋼骨建築梁柱結構銲接施工時,應從何處開始銲接?",
     "options": [
       "銲接後變形量最小之處",
@@ -2952,7 +3014,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2963,13 +3025,44 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁柱銲接的熱收縮與施工順序",
+    "explanationSummary": "官方採 B。將預期收縮或變形較大的接頭放在拘束較少的階段處理，是一種控制變形的策略。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "焊材與周圍母材冷卻收縮，先完成的接頭會改變後續接頭可自由收縮的程度。預期收縮量較大的接頭若留到組件都鎖定後，可能累積較大殘留應力。可視接頭採對稱、分段、雙側或反變形安排；工地順序依經核可的施工方案及接頭拘束、焊道尺寸決定，不可把考題選項當成所有梁柱的起焊點指令。",
+    "optionExplanations": [
+      "不能只因收縮小就優先焊；可能把大收縮接頭留在更拘束階段。",
+      "符合本題原則：在拘束較少時優先處理預期收縮較大的接頭。",
+      "構件的長度中點不是判斷接頭收縮與拘束的充分條件。",
+      "接頭有方向、受熱與拘束差異，不能任意排列。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA 橋梁銲接手冊 §5.7：銲接變形與順序",
+        "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/hif19088.pdf#page=151"
+      },
+      {
+        "title": "AASHTO/NSBA：預期大收縮接頭的銲接順序",
+        "url": "https://www.aisc.org/globalassets/nsba/aashto-nsba-collab-docs/g14.2-2023-field-repairs-and-retrofits-of-steel-bridges.pdf#page=34"
+      }
+    ]
   },
   {
     "id": "106-construction-44",
@@ -4189,7 +4282,7 @@
     "id": "106-construction-61",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "土方工程",
     "question": "整地工程中,下列各種土質邊坡保持穩定的最大坡度(高:底),何者錯誤?",
     "options": [
       "卵石層1:2",
@@ -4209,7 +4302,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4220,13 +4313,44 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "邊坡 H:V 與坡度現地判定",
+    "explanationSummary": "本題官方採 A。本題的土類對照不能脫離開挖深度、含水、土壓與施工條件當成通用容許坡度。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "把題中的高比底轉為角度，1:2 約 26.6°，1:1.5 約 33.7°，比值越小越緩。官方鍵不採卵石層與軟土同列 1:2 的配對；然而卵石可能含細料、受水、擾動或鬆散，單靠「卵石」判任何斜率都不恰當。實案依所在地安全規定、現地地質、坡高、地表載重、穩定分析與保護設施辦理。",
+    "optionExplanations": [
+      "為官方錯誤配對，不代表卵石可不經分析便挖得更陡。",
+      "本題未選；將其讀成舉例，不是所有鬆散碎石的上限。",
+      "本題未選；密實程度之外還須查土類、層理、地下水與載重。",
+      "坡較緩不代表軟土必定安全，仍須查坡高、地下水及滑動。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 7,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部：營造安全衛生設施標準（露天開挖）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060014"
+      },
+      {
+        "title": "OSHA：依土分類選擇開挖坡度的例子（非臺灣法規）",
+        "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926SubpartPAppB"
+      }
+    ]
   },
   {
     "id": "106-construction-62",
@@ -4311,7 +4435,7 @@
     "id": "106-construction-63",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆與室內材料",
     "question": "三明治構法牆壁之兩側面板材相同時,下列何者在中高頻部分之隔音性能較佳?",
     "options": [
       "中間層為蜂巢板",
@@ -4331,7 +4455,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4342,13 +4466,44 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三明治板芯材與分頻遮音",
+    "explanationSummary": "本題官方採 C。不能只憑名稱把四種芯材排成對所有組合皆成立的順序。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "同樣的表板不代表同樣的牆體遮音。芯材孔隙、阻尼和傳力路徑會影響振動與聲能耗散；含蛭石的多孔水泥芯同時具一定質量和多孔特徵，本題採為中高頻較佳。研究指出空氣層和芯材厚度會改變共振、臨界頻率和頻帶結果，所列研究不等同四選項的直接比對。若指定實案，須查同厚度、接縫與安裝方式的全組件傳音損失。",
+    "optionExplanations": [
+      "蜂巢剛性、孔腔與兩側面板耦合會影響結果，不能以輕質夾芯推得較佳。",
+      "纖維水泥能增加面密度，但芯層的連結與阻尼也是變數。",
+      "符合官方鍵；多孔芯的消耗機制有物理基礎，實際排序仍看組件。",
+      "PU 的隔熱表現不代表可預測同組件的中高頻隔音。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 7,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "嘉南藥理大學原始實驗：三明治板遮音性能",
+        "url": "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22099CNUP5515021%22.&searchmode=basic"
+      },
+      {
+        "title": "不同孔隙材料隔音塗層原始試驗（含蛭石）",
+        "url": "https://tsce.org.tw/upload/files/201601210949067139.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "106-construction-64",
@@ -5350,7 +5505,7 @@
     "id": "106-construction-78",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築許可與專案程序",
     "question": "下列事項的辦理順序,何者正確?\n①申辦電信設計許可 \n②申辦都市設計審議許可 \n③申辦地目變更 \n④建築執照許可審查",
     "options": [
       "③②④①",
@@ -5370,7 +5525,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5381,14 +5536,45 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "舊題開發程序與地目等則廢止",
+    "explanationSummary": "官方採 A（③②④①）。這是題設採用的舊流程，不能直接作今天的申辦次序。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "舊題的判斷線索是先確認基地用途具備有關資格，再進行應辦都市設計審議，接續建照，之後銜接專業設備。內政部公告地目等則制度已於民國 106 年 1 月 1 日廢除，地目也不等同使用分區或使用地編定。遇到實際基地，應查分區及編定、當地都審規則與電信審查受理條件，有些程序可併辦或順序另定。",
+    "optionExplanations": [
+      "符合本題官方答案；其中地目變更只能按題設年代理解。",
+      "直接由電信專業設計開始，不符合題設先確立基地開發條件的邏輯。",
+      "將建照置於應辦都審之前，與題設程序不合。",
+      "將都審放在建照與電信之後，顛倒題設先決程序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 8,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：民國 106 年 1 月起新措施（地目等則）",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/news_file/%E5%85%A7%E6%94%BF%E9%83%A8106%E5%B9%B41%E6%9C%88%E8%B5%B7%E6%96%B0%E5%AF%A6%E6%96%BD%E4%B9%8B%E9%87%8D%E5%A4%A7%E6%94%BF%E7%AD%96%E6%88%96%E6%8E%AA%E6%96%BD%E5%BD%99%E6%95%B4%E8%A1%A8.pdf#page=1"
+      },
+      {
+        "title": "臺北地政：廢除地目等則與土地使用管制",
+        "url": "https://epaper.land.gov.taipei/Item/Detail/%E5%BB%A2%E9%99%A4%E5%9C%B0%E7%9B%AE%E7%AD%89%E5%89%87%EF%BC%8C%E5%9B%9E%E6%AD%B8%E9%83%BD%E5%B8%82%E8%A8%88%E7%95%AB"
+      }
+    ]
   },
   {
     "id": "106-construction-79",

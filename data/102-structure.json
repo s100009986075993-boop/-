@@ -2732,7 +2732,7 @@
     "id": "102-structure-40",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土結構",
     "question": "鋼筋混凝土梁強度設計時,有關設計鋼筋比計算限制之敘述下列何者正確? \n①最小設計鋼筋比(ρmin)與鋼筋降伏強度成正比關係 \n②韌性設計最大鋼筋比(ρmax)不超過斷面平衡鋼筋比(ρb)之0.5 倍 \n③最小設計鋼筋比之規定主要提高軸壓應力 \n④最大設計鋼筋比之規定在避免構件發生脆性破壞",
     "options": [
       "①②",
@@ -2751,7 +2751,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2762,13 +2762,44 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "最小配筋、平衡鋼筋比與淨拉應變",
+    "explanationSummary": "本題官方選 D（②④）。考題採高韌性近似；考期規範以應變與條件控制，不是所有梁都套 0.5ρb。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "民國100年《混凝土結構設計規範》第3.6.1節最少受撓拉筋公式中 fy 在分母，目的是避免混凝土開裂後梁的抗彎能力驟失，不是提高軸壓。第3.4.5節一般受撓梁以淨拉應變至少0.004控制，特殊大韌性情況另有更高要求。以單筋矩形截面、εcu＝0.003、εy 約0.0021、受拉控制達0.0075為例，從相似三角形 c/d＝εcu/(εcu＋εt)，配筋比約為 (0.003＋0.0021)/(0.003＋0.0075)≈0.486 倍ρb，說明題示半倍何以可作特定條件下的近似，不是所有梁法定固定上限。",
+    "optionExplanations": [
+      "A：①錯，最少鋼筋比不是與 fy 成正比。",
+      "B：④有其韌性意義，但①仍錯。",
+      "C：③把最少受撓鋼筋的目的誤說成提升軸壓。",
+      "D：考試將②當嚴格韌性下的近似，④是避免受壓混凝土先脆碎的主要目的；現行仍應按應變及適用耐震章驗算。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜民國100年混凝土結構設計規範，第3.4與3.6節",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg017108/ch02/type2/gov10/num2/images/Eg01.pdf"
+      },
+      {
+        "title": "國土管理署｜現行混凝土結構設計規範與沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   }
 ]

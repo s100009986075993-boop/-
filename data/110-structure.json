@@ -1112,7 +1112,7 @@
     "id": "110-structure-17",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築結構案例與永續",
     "question": "下列那棟建築物,較合乎永續性綠結構概念?",
     "options": [
       "法國廊香教堂",
@@ -1131,7 +1131,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1142,13 +1142,48 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "東京鐵塔的再生鋼材與耐久維護",
+    "explanationSummary": "官方答案 C，較具體能辨認的線索是部分結構鋼材使用回收鋼料，以及整座結構長期保養延用。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "自行辨認幾座著名建築只靠造型看不出全生命週期衝擊。日本宇宙航空研究開發機構的案例資料記載東京鐵塔所用鋼材包含重製的回收鋼；設計施工與長期塗裝維護亦有日本建築學會資料可查。將既有材料回到製造端並藉維護延長服役，可對應題目問的綠結構概念；這不是證明其他三個文化資產不永續，亦沒有用同一用途和系統邊界的跨案完整評比。",
+    "optionExplanations": [
+      "A：廊香教堂不具本題所辨認的東京鐵塔回收鋼案例線索。",
+      "B：落水山莊與場地整合著名，但不能靠自然意象推論結構材料減碳。",
+      "C：有部分回收鋼料及耐久維護的直接案例佐證，官方採此項。",
+      "D：聖家堂可另從結構材料與工法研究；不是題設的已確認再生鋼例。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "日本宇宙航空研究開發機構 JAXA｜東京鐵塔建材與延續服務",
+        "url": "https://earth.jaxa.jp/en/earthview/2009/12/09/002/index.html"
+      },
+      {
+        "title": "日本製鐵｜東京鐵塔及鋼料再生技術",
+        "url": "https://www.nipponsteel.com/company/publications/quarterly-nipponsteel/nssmc/pdf/2017_20.pdf#page=12"
+      },
+      {
+        "title": "日本建築學會｜東京鐵塔塗裝維護案例",
+        "url": "https://www.jstage.jst.go.jp/article/aijt/20/45/20_483/_article"
+      }
+    ]
   },
   {
     "id": "110-structure-18",

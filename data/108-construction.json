@@ -2013,7 +2013,7 @@
     "id": "108-construction-29",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆",
     "question": "有關各種帷幕牆的填縫材料,下列敘述何者正確?",
     "options": [
       "運用導帶(Comply Band)與G-Bar Gasket 進行填縫施工時,必須先在表面塗一層底油",
@@ -2033,7 +2033,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2044,13 +2044,48 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "接縫密封：材料、底漆與可施工時間",
+    "explanationSummary": "本題給 D，但實務不能用「鋁一定黏、鋼一定不黏」代替相容性和附著試驗。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "鋁擠型常搭配可相容的矽酮耐候膠；不同表面塗層、鋼材種類與膠品不能一起比較。特定產品明白標示可黏不銹鋼，施工有無底漆須看基材、產品資料與現場測試。膠條是另一類機械密封，不能照搬濕式填縫膠的底漆做法。雙液膠的工作時效一般隨溫度升高而縮短，仍依產品數據。",
+    "optionExplanations": [
+      "預製膠條不一定要塗底油；依系統手冊和基材決定。",
+      "防水耐久與接縫移動量、收縮、壓縮回復及附著有關，不能僅按油質判較佳。",
+      "升溫通常會加快反應，不是必然延長施工時間。",
+      "符合考題材料比較；實案對鋼／鋁須指定表面狀態與密封膠，並做附著確認。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Dow：DOWSIL 791 耐候填縫材料及可用基材",
+        "url": "https://www.dow.com/en-us/pdp.dowsil-791-weatherproofing-sealant.04082594h.html"
+      },
+      {
+        "title": "Dow：可用於不銹鋼的中性矽酮產品",
+        "url": "https://www.dow.com/en-us/pdp.dowsil-neutral-silicone-sealant-for-stainless-steel.495596z.html"
+      },
+      {
+        "title": "Dow Corning：施工密封膠技術手冊及附著試驗",
+        "url": "https://www.buildsite.com/pdf/dowcorning/Dow-Construction-Sealants-Technical-Manual-2151596.pdf#page=19"
+      }
+    ]
   },
   {
     "id": "108-construction-30",
@@ -4912,7 +4947,7 @@
     "id": "108-construction-70",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外部工程與水工",
     "question": "有關河川護岸工程之敘述,下列何者錯誤?",
     "options": [
       "乾貼石護岸工法適用於河岸坡度較緩之地區",
@@ -4932,7 +4967,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4943,13 +4978,44 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "護岸貼石、砌石與坡度限制",
+    "explanationSummary": "本題官方採 B。貼面是否固定牢靠與整個岸坡可採的坡度是兩個問題。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "水利署石工規範區分排塊石、砌塊石、乾砌與混凝土襯排等工法，坡斜依圖說，不能只因有混凝土便推定一定比乾砌適用更陡坡。需分清護面的黏結、岸體自立與整體邊坡穩定；坡腳沖刷、地下水壓、背面排水、基礎及洪水作用也會支配工法。較陡岸坡須有相應擋土承載設計。",
+    "optionExplanations": [
+      "乾式貼石主要依塊石自重和互鎖，緩坡較容易配置；仍要防沖刷。",
+      "把貼面的工法名稱直接轉成較大容許坡度，不能成立。",
+      "具實體的砌石斷面可承擔一定側力，陡坡仍須依設計查穩定。",
+      "RC 牆可形成剛性護岸；連續硬面通常比保有植生或孔隙的斷面少生態空間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 9,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "水利署：第 02386 章石工各法與排水",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10265&sms=9191"
+      },
+      {
+        "title": "FHWA：灌漿塊石護坡形態與限制",
+        "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hec/hec11sI.pdf#page=24"
+      }
+    ]
   },
   {
     "id": "108-construction-71",

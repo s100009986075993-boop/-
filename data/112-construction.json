@@ -2399,7 +2399,7 @@
     "id": "112-construction-34",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆飾面與品質檢驗",
     "question": "外牆瓷磚採用非水泥砂漿類之黏著劑鋪貼後,如在一般標準環境下進行接著強度試驗,依據 CNS 其接著強度至少為何?",
     "options": [
       "5 kgf/cm²",
@@ -2427,7 +2427,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第34題答B或C或D者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2438,13 +2438,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "黏著劑材料試驗與現場拉脫",
+    "explanationSummary": "官方更正接受 B、C、D 各自單選，不包含複選組合。不能由給分結果推出三種數字都是同一標準的最低值。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "CNS 12611 等產品試驗和完成外牆的現場拉脫不是同一檢驗。臺大工程指引舉一般及較高的黏著強度要求，建研所研究針對不同適用部位及試驗規格舉出 58.8 與 100 N/cm²（約 6.0、10.2 kgf/cm²）的對照，顯示需確認材料類型、試驗法與契約。題目沒交代該版本及黏著劑產品分級，不可拿某一較高值當通案法定要求。",
+    "optionExplanations": [
+      "A：5 kgf/cm² 未列入官方更正的給分。",
+      "B：6 kgf/cm² 是官方採計，亦見部分一般黏著強度參考值。",
+      "C：9 kgf/cm² 依更正單選給分，不應因此稱所有產品一律最低 9。",
+      "D：12 kgf/cm² 亦由官方單獨給分；實際應取規範、設計圖說及契約要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜接著劑性能研究表2-2，單位及不同要求",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile_Abri_Gov/research/2529/1583746665x56d15.pdf#page=36"
+      }
+    ]
   },
   {
     "id": "112-construction-35",
@@ -2948,7 +2975,7 @@
     "id": "112-construction-42",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修施工",
     "question": "有關室內裝修工程的敘述,下列何者錯誤?",
     "options": [
       "不同材料或構造之隔間牆接合部,比較容易因溫濕度變化或地震而發生裂縫",
@@ -2968,7 +2995,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2979,13 +3006,48 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "浮動與高架地板的設備耐震",
+    "explanationSummary": "官方選B；隔振浮動地板上的基座不宜不經設計就剛性貫穿，且固定錨栓本身不能保證防水。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "原句一併承諾固定安全及防水完整性，缺少隔振橋、隔離套管與防水收頭的條件。若是設備耐震，基座可依結構需求獨立錨固或設耐震限位，但須與地坪隔振整合；若是活動高架地板，板片不等於完整耐震受力系統。D的「耐震性極佳」也非通則，FEMA試驗發現板片可能跳出支撐格，不能把D當規範。",
+    "optionExplanations": [
+      "異材熱濕變形不同、地震層間變位也不同，接縫需允許相對位移。",
+      "官方採B。穿透形成剛性聲橋或破壞防水層是應檢查的風險；錨定與隔離、防水均須分開設計。",
+      "未設計承擔隔牆水平力的明架天花不應單獨固定隔間頂端，須有可驗證的受力或滑動細節。",
+      "金屬或填充板片的材料描述可成立，但耐震取決於基座、橫桿、錨定等，板片剛性不能保證整體耐震。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FEMA《NEHRP地震設計建議》高架地板側向承載與板片跳脫",
+        "url": "https://www.fema.gov/sites/default/files/2020-08/fema_earthquakes_nehrp-recommended-provisions-for-seismic-regulations-for-new-buildings-and-other-structures-2000-part-2-commentary.pdf#page=181"
+      },
+      {
+        "title": "建研所《建築非結構物耐震評估及補強初步研究》",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=315603&sms=9489"
+      },
+      {
+        "title": "國土署《建築物耐震設計規範及解說》第四章與附錄B",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "112-construction-43",
@@ -4676,7 +4738,7 @@
     "id": "112-construction-66",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "有關建築工程常用的各種填縫材,下列敘述何者正確?",
     "options": [
       "丁基橡膠類(BUTYL)與丙烯酸酯類(ACRYLIC)的填縫材皆適用於伸縮量30%以上的縫隙",
@@ -4696,7 +4758,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4707,13 +4769,48 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "填縫材對玻璃及多孔基材的適用性",
+    "explanationSummary": "依考選部D；一般施工用聚胺酯不宜直接假定適合玻璃間外露接縫，玻璃黏結應用經驗證相容的專用產品。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "原題D是一般工法的比較，不能說所有聚胺酯皆與玻璃不能黏結；產品技術資料顯示其可作某些不受紫外線的中空玻璃第二道封邊，但不是外露結構玻璃用膠的通則。B也有實例，如相容混凝土的中性矽酮產品；不能把整個化學類別說成全相容或全不相容。",
+    "optionExplanations": [
+      "位移能力須看個別材料的測試分級，不能因丁基或丙烯酸酯的類名就假定都能承受30％以上位移。",
+      "部分中性矽酮可用在混凝土，但酸性配方不宜直接推及鹼性基材；本題未採B，仍須按產品查證。",
+      "聚硫材料雖可用於部分接縫，石材有污染或變色風險；能否塗裝也不能由類名推定。",
+      "官方D。玻璃對玻璃外露接縫須用經適用測試的玻璃密封產品；結構玻璃承力與隱蔽第二道封邊是不同工作。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 9,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Sika 玻璃中空層二道密封與結構玻璃的差別",
+        "url": "https://gbr.sika.com/en/media/blogs/guide-to-secondary-sealants-in-structural-glazing-applications-.html"
+      },
+      {
+        "title": "Sika 混凝土可用的中性矽酮實際品項",
+        "url": "https://gbr.sika.com/en/distribution/sealants/building/sikaseal-constructionsiliconeultra.html"
+      },
+      {
+        "title": "Sika 接縫材料與基材相容性表",
+        "url": "https://www.sika.com/content/dam/dms/corporate/w/glo-sika-joint-sealants-for-building-envelope-waterproofing.pdf#page=18"
+      }
+    ]
   },
   {
     "id": "112-construction-67",
