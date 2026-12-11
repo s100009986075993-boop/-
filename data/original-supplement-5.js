@@ -3895,5 +3895,3929 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2592",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2592,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式楔組玻璃欄板施工查驗",
+    "question": "玻璃欄板的 TAPER-LOC 乾式底槽使用 L 型承托塊及楔組。查驗人員問這兩者為何要分成不同零件，最適當的說明是？",
+    "options": [
+      "L 塊提供底面及一側間隔，楔組形成圖定機械夾持",
+      "L 塊與楔組都是外表裝飾",
+      "楔組只負責防水，L 塊用來顯示厚度",
+      "拆去 L 塊才能讓楔組保持玻璃不碰槽壁"
+    ],
+    "answer": 0,
+    "solution": "圖定的承托塊讓玻璃底端及一側不直接接觸金屬槽，提供就座基準；楔組在配合工具鎖合後提供指定的夾持。這些零件有不同的位置和任務，不能因面板看起來已被推緊，就省略其中一種。",
+    "explanation": "圖定的承托塊讓玻璃底端及一側不直接接觸金屬槽，提供就座基準；楔組在配合工具鎖合後提供指定的夾持。這些零件有不同的位置和任務，不能因面板看起來已被推緊，就省略其中一種。",
+    "optionExplanations": [
+      "正確：正確區分間隔與夾持",
+      "兩者都在受控裝配界面",
+      "封邊另有相應件",
+      "拆塊會破壞指定間隔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRL 玻璃欄板系統與五金原廠技術型錄，TAPER-LOC 乾式底槽安裝及配套",
+        "url": "https://catalogs.crlaurence.com/data/agr25enu/011/html/export/Architectural%20Glass%20Railing%20Systems%20%26%20Hardware.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2593",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2593,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式楔組玻璃欄板施工查驗",
+    "question": "玻璃欄板送審指定 21.52 mm 夾層強化玻璃，收料取到原廠只列 12–19 mm 單片強化玻璃的調整楔件。何者是適當判定？",
+    "options": [
+      "任何調整型均可超出厚度範圍",
+      "確認玻璃種類、名義厚度及對應底槽與楔件組再放行",
+      "用外觀同色的楔件視為通用",
+      "把楔組改成厚膠片即可"
+    ],
+    "answer": 1,
+    "solution": "楔件的型版不只因板厚不同，還要辨認是單片或夾層玻璃與所用底槽。題示來料的產品範圍未涵蓋指定的夾層板；應以原廠相應品號和核准組合核對，各配件外觀相近不能證明幾何及夾持條件相同。",
+    "explanation": "楔件的型版不只因板厚不同，還要辨認是單片或夾層玻璃與所用底槽。題示來料的產品範圍未涵蓋指定的夾層板；應以原廠相應品號和核准組合核對，各配件外觀相近不能證明幾何及夾持條件相同。",
+    "optionExplanations": [
+      "調整範圍仍受產品限制",
+      "正確：把玻璃和配套構件一起核對",
+      "顏色不證明適用玻璃",
+      "厚膠片不是經核准楔組"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRL 玻璃欄板系統與五金原廠技術型錄，TAPER-LOC 乾式底槽安裝及配套",
+        "url": "https://catalogs.crlaurence.com/data/agr25enu/011/html/export/Architectural%20Glass%20Railing%20Systems%20%26%20Hardware.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2594",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2594,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式楔組玻璃欄板施工查驗",
+    "question": "乾式玻璃欄板尚未立片，底槽已對準平面中心線，但槽口傾斜。工班擬直接立片，再靠上緣蓋條把玻璃拉正。該怎麼處理？",
+    "options": [
+      "蓋條已見光，傾斜不用修",
+      "以玻璃顏色決定是否修槽",
+      "先驗底槽垂直與標高的放樣並按核准墊片工法修整",
+      "只加大蓋條黏著量就能修正"
+    ],
+    "answer": 2,
+    "solution": "乾式底槽的基準不只是在平面上落在中心線，也要符合垂直與沿長方向的設計標高。應在安裝玻璃前先校核槽體及其承托；外部蓋條是收口零件，用它強拉不能證明底槽界面與夾持已按圖完成。",
+    "explanation": "乾式底槽的基準不只是在平面上落在中心線，也要符合垂直與沿長方向的設計標高。應在安裝玻璃前先校核槽體及其承托；外部蓋條是收口零件，用它強拉不能證明底槽界面與夾持已按圖完成。",
+    "optionExplanations": [
+      "能看見不表示幾何正確",
+      "玻璃色不改槽傾斜",
+      "正確：先釐清底槽本身安裝基準",
+      "蓋條膠不代替校正墊件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRL 玻璃欄板系統與五金原廠技術型錄，TAPER-LOC 乾式底槽安裝及配套",
+        "url": "https://catalogs.crlaurence.com/data/agr25enu/011/html/export/Architectural%20Glass%20Railing%20Systems%20%26%20Hardware.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2595",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2595,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式楔組玻璃欄板施工查驗",
+    "question": "某款 CRL 乾式欄板底槽由不帶孔材料現場加工。工班已鑽孔但固定頭高於槽底平面。原廠對原料槽的放行原則為何？",
+    "options": [
+      "孔只要能穿過固定件便可",
+      "讓玻璃跨過凸頭即可",
+      "用厚封邊條把凸頭遮住",
+      "孔位與沉孔要依核准模式加工，固定頭不得突入工作槽"
+    ],
+    "answer": 3,
+    "solution": "原廠說明未預鑽的槽材要符合已核准的孔及沉孔型式，才可用於所指定的乾式組合。固定頭突出會改變槽內淨空及接觸位置，不能用玻璃跨越或蓋條遮蔽補救；封板前應核對孔位和螺頭在工作槽的實際狀態。",
+    "explanation": "原廠說明未預鑽的槽材要符合已核准的孔及沉孔型式，才可用於所指定的乾式組合。固定頭突出會改變槽內淨空及接觸位置，不能用玻璃跨越或蓋條遮蔽補救；封板前應核對孔位和螺頭在工作槽的實際狀態。",
+    "optionExplanations": [
+      "直徑配合不是全部條件",
+      "玻璃不能任意跨過突物",
+      "蓋條不能修正槽內干涉",
+      "正確：對照加工與槽內淨空"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRL 玻璃欄板系統與五金原廠技術型錄，TAPER-LOC 乾式底槽安裝及配套",
+        "url": "https://catalogs.crlaurence.com/data/agr25enu/011/html/export/Architectural%20Glass%20Railing%20Systems%20%26%20Hardware.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2596",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2596,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式楔組玻璃欄板施工查驗",
+    "question": "CRL 某底槽乾式系統室外側選用先裝 Safety Seal 型式。封樣已立完玻璃但該側封條仍未就位，原廠該型工序最需要查明什麼？",
+    "options": [
+      "查批准工法是否要求在立玻璃前先裝臨空側封條，不任意改工序",
+      "兩邊墊條施工時間全都一樣",
+      "讓工人在板已立後越過欄頂補裝即可",
+      "以另一邊已裝封條抵銷缺失"
+    ],
+    "answer": 0,
+    "solution": "此選用的安全封條本來就以立片前從底槽一側裝入為目的，可避免在玻璃已就位後越過欄頂作業。漏裝應先停留在施工查驗及核准補正，辨明具體原廠選用版型，不應自行將先裝型改成後塞型。",
+    "explanation": "此選用的安全封條本來就以立片前從底槽一側裝入為目的，可避免在玻璃已就位後越過欄頂作業。漏裝應先停留在施工查驗及核准補正，辨明具體原廠選用版型，不應自行將先裝型改成後塞型。",
+    "optionExplanations": [
+      "正確：符合所選封條的施工時點",
+      "不同側及版本不一定共用程序",
+      "不應以危險跨越補作",
+      "兩側有各自的收口要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRL 玻璃欄板系統與五金原廠技術型錄，TAPER-LOC 乾式底槽安裝及配套",
+        "url": "https://catalogs.crlaurence.com/data/agr25enu/011/html/export/Architectural%20Glass%20Railing%20Systems%20%26%20Hardware.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2597",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2597,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式楔組玻璃欄板施工查驗",
+    "question": "乾式欄板底槽的楔件已裝，監造只看到上口橡膠封條變得平直，沒有鎖合紀錄。最切題的補查是？",
+    "options": [
+      "多拍幾張封條平直照片",
+      "在封蓋前確認指定楔具的受控鎖合證據",
+      "比對封條色差",
+      "把直尺放在玻璃頂緣便可取代"
+    ],
+    "answer": 1,
+    "solution": "橡膠收口可整理槽口邊緣，但不會表示楔件已完成原廠指定的機械鎖合。應查看與實際底槽、配件及玻璃型式對應的工序和量具證據，再安裝遮蓋品；外觀平直不能作為夾固定著的證明。",
+    "explanation": "橡膠收口可整理槽口邊緣，但不會表示楔件已完成原廠指定的機械鎖合。應查看與實際底槽、配件及玻璃型式對應的工序和量具證據，再安裝遮蓋品；外觀平直不能作為夾固定著的證明。",
+    "optionExplanations": [
+      "照片不顯示楔件鎖合",
+      "正確：回到遮蔽前可驗的配套工序",
+      "色差不是夾持指標",
+      "頂緣平直只證明幾何"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRL 玻璃欄板系統與五金原廠技術型錄，TAPER-LOC 乾式底槽安裝及配套",
+        "url": "https://catalogs.crlaurence.com/data/agr25enu/011/html/export/Architectural%20Glass%20Railing%20Systems%20%26%20Hardware.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2598",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2598,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式楔組玻璃欄板施工查驗",
+    "question": "某 CRL 玻璃欄板上口膠條到貨厚度看起來接近，但列的是不同底槽和板厚。現場想以能塞進去作驗收。應怎麼做？",
+    "options": [
+      "只要用力塞進去就視為相同",
+      "玻璃沒落下即可放行",
+      "依膠條表核對槽型與玻璃厚度的對應品號",
+      "只比對包裝長度"
+    ],
+    "answer": 2,
+    "solution": "上口膠條有其對應槽形與玻璃厚度，外觀相近或能硬擠入不表示匹配。過緊或過鬆可能造成收口異常，也容易掩蓋未按圖組裝的界面；應依原廠選型表核對對應品號與可辨識的截面。",
+    "explanation": "上口膠條有其對應槽形與玻璃厚度，外觀相近或能硬擠入不表示匹配。過緊或過鬆可能造成收口異常，也容易掩蓋未按圖組裝的界面；應依原廠選型表核對對應品號與可辨識的截面。",
+    "optionExplanations": [
+      "硬擠不證明截面配合",
+      "當下外觀無法核對型件",
+      "正確：同時對應槽及玻璃厚度",
+      "卷長與截面適用性不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRL 玻璃欄板系統與五金原廠技術型錄，TAPER-LOC 乾式底槽安裝及配套",
+        "url": "https://catalogs.crlaurence.com/data/agr25enu/011/html/export/Architectural%20Glass%20Railing%20Systems%20%26%20Hardware.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2599",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2599,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式楔組玻璃欄板施工查驗",
+    "question": "同一批 CRL 底槽有不同楔件；安裝工具看起來同一把，領班認為不必換配套推片。按原廠產品資料如何查？",
+    "options": [
+      "工具柄相同必能通用",
+      "只比對工具盒外色",
+      "只按工人的習慣挑片",
+      "依楔件、單片或夾層及槽型核對對應推片與安裝附件"
+    ],
+    "answer": 3,
+    "solution": "原廠同一工具可配置不同推片和刀片，配件組合會依所用底槽和玻璃系統不同而調整。驗收要查看實際受力的工具配件是否與施工表吻合，不可拿工具柄外形或收納盒相同代替配對要求。",
+    "explanation": "原廠同一工具可配置不同推片和刀片，配件組合會依所用底槽和玻璃系統不同而調整。驗收要查看實際受力的工具配件是否與施工表吻合，不可拿工具柄外形或收納盒相同代替配對要求。",
+    "optionExplanations": [
+      "共同工具不表示端件通用",
+      "盒色不是配件品號",
+      "個人習慣不能代替原廠組合",
+      "正確：按實際玻璃與底槽找正確工具配件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRL 玻璃欄板系統與五金原廠技術型錄，TAPER-LOC 乾式底槽安裝及配套",
+        "url": "https://catalogs.crlaurence.com/data/agr25enu/011/html/export/Architectural%20Glass%20Railing%20Systems%20%26%20Hardware.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2600",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2600,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式楔組玻璃欄板施工查驗",
+    "question": "乾式欄板驗收時，一片夾層玻璃邊緣損傷需安排替換。圖資中原廠楔件系統可維修更換。最適當的移交內容為何？",
+    "options": [
+      "提供玻璃與槽型號、核准工法及合格承作窗口，並維持臨時隔離",
+      "只說玻璃可拆即可讓使用者自行處理",
+      "刪掉原始承托資料避免混亂",
+      "以同厚普通玻璃代替再說"
+    ],
+    "answer": 0,
+    "solution": "可更換表示原廠有對應零件與核准拆裝程序，不等於住戶可在開放臨空風險下自行處置。移交應把受損板的定位、批准型號及合格維修作業資訊綁在一起，並在修復及重新查驗前避免使用該危險區段。",
+    "explanation": "可更換表示原廠有對應零件與核准拆裝程序，不等於住戶可在開放臨空風險下自行處置。移交應把受損板的定位、批准型號及合格維修作業資訊綁在一起，並在修復及重新查驗前避免使用該危險區段。",
+    "optionExplanations": [
+      "正確：完成維護資訊與使用區保護",
+      "無專業和風險界面",
+      "維護需依原件可追溯",
+      "厚度不能等同安全玻璃型式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRL 玻璃欄板系統與五金原廠技術型錄，TAPER-LOC 乾式底槽安裝及配套",
+        "url": "https://catalogs.crlaurence.com/data/agr25enu/011/html/export/Architectural%20Glass%20Railing%20Systems%20%26%20Hardware.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2601",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2601,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式楔組玻璃欄板施工查驗",
+    "question": "CRL 型錄有可配濕式及乾式的底槽款，但到貨單只有同一底槽品號，其他資料未列。要驗成套乾式玻璃欄板應追加什麼？",
+    "options": [
+      "只加印更多底槽品號",
+      "查與乾式方案相應的膠條、楔組、承托塊及孔件組合",
+      "看到槽身鋁質就接受",
+      "蓋板色一致便是乾式"
+    ],
+    "answer": 1,
+    "solution": "某些底槽本體在不同裝配規則下可使用，品號只能證明其中一個零件。是否為核准乾式組合，需再看承托塊、楔組、槽內膠條和適用的固定孔件；不能從金屬材質或鋁材表面顏色推論配套齊全。",
+    "explanation": "某些底槽本體在不同裝配規則下可使用，品號只能證明其中一個零件。是否為核准乾式組合，需再看承托塊、楔組、槽內膠條和適用的固定孔件；不能從金屬材質或鋁材表面顏色推論配套齊全。",
+    "optionExplanations": [
+      "重印品號無其他零件資料",
+      "正確：核對真正區分系統的構件",
+      "材質不能辨濕乾工法",
+      "顏色與鎖合機制無關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRL 玻璃欄板系統與五金原廠技術型錄，TAPER-LOC 乾式底槽安裝及配套",
+        "url": "https://catalogs.crlaurence.com/data/agr25enu/011/html/export/Architectural%20Glass%20Railing%20Systems%20%26%20Hardware.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2602",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2602,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式楔組玻璃欄板施工查驗",
+    "question": "某 Q-railing 玻璃乾式底槽外側收口蓋已裝完，但端部少了核准端蓋。端蓋到貨時有左右方向，哪項最合理？",
+    "options": [
+      "折成另一邊即可",
+      "只要色相同且寬度相近即可替代",
+      "對照正確型號、左右端及底槽固定接口裝配",
+      "把端蓋統一用單片膠帶代替"
+    ],
+    "answer": 2,
+    "solution": "端蓋需與底槽端部的實際輪廓及可用的固定接口相合。即使正立面顏色一致，反向零件未必可固定，擅折亦可能改變接面；應核對端部方向及產品配套，避免將臨時遮蔽物誤作最後收口零件。",
+    "explanation": "端蓋需與底槽端部的實際輪廓及可用的固定接口相合。即使正立面顏色一致，反向零件未必可固定，擅折亦可能改變接面；應核對端部方向及產品配套，避免將臨時遮蔽物誤作最後收口零件。",
+    "optionExplanations": [
+      "變形不等於核准接口",
+      "顏色與配裝無關",
+      "正確：按實際底槽及左右核對",
+      "膠帶只是臨時遮蔽"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Q-railing Easy Glass Smart 原廠落地、側裝底槽與配件目錄",
+        "url": "https://q-railing.com/en-at/shop/systems/easy-glass-smart/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2603",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2603,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式楔組玻璃欄板施工查驗",
+    "question": "某工程的玻璃間隔件固定之前，要用原廠臨時玻璃定位工具定心。工班擬將這個工具留在槽內當永久配件。應怎麼審核？",
+    "options": [
+      "留著越多零件夾越牢",
+      "工具若是相同顏色就可留",
+      "只記帳務為配件就可",
+      "把臨時定心工具和成套永久楔件分開查驗"
+    ],
+    "answer": 3,
+    "solution": "原廠的定心器械在安裝過程中幫助面板定位及穩定，但不屬核准證書承認的永久固定配件。待指定楔件安裝且按工法完成後，工具應按程序移交離場；不能拿留下某工具來替代缺失的永久零件。",
+    "explanation": "原廠的定心器械在安裝過程中幫助面板定位及穩定，但不屬核准證書承認的永久固定配件。待指定楔件安裝且按工法完成後，工具應按程序移交離場；不能拿留下某工具來替代缺失的永久零件。",
+    "optionExplanations": [
+      "額外物品不一定為核准承托",
+      "顏色不判定永久用途",
+      "帳務分類不能改工序",
+      "正確：暫時定位與成套夾持不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRL 玻璃欄板系統與五金原廠技術型錄，TAPER-LOC 乾式底槽安裝及配套",
+        "url": "https://catalogs.crlaurence.com/data/agr25enu/011/html/export/Architectural%20Glass%20Railing%20Systems%20%26%20Hardware.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2604",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2604,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式楔組玻璃欄板施工查驗",
+    "question": "工地夾層玻璃名義組成為兩片各 12 mm 玻璃加 1.52 mm 夾層。僅按名義數值計算，送審應對照哪個總厚度欄？",
+    "options": [
+      "25.52 mm",
+      "24.00 mm",
+      "26.00 mm",
+      "13.52 mm"
+    ],
+    "answer": 0,
+    "solution": "題設有兩片各十二毫米的玻璃，中間的夾層厚一點五二毫米，因此名義厚度是二十五點五二毫米。它只用於先查對產品分類，實際玻璃允許公差、種類及對應楔組仍應按專案核准的系統資料核對。",
+    "explanation": "題設有兩片各十二毫米的玻璃，中間的夾層厚一點五二毫米，因此名義厚度是二十五點五二毫米。它只用於先查對產品分類，實際玻璃允許公差、種類及對應楔組仍應按專案核准的系統資料核對。",
+    "optionExplanations": [
+      "正確：兩片加中間層",
+      "漏算中間夾層",
+      "不能任意整數進位",
+      "漏算第二片玻璃"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRL 玻璃欄板系統與五金原廠技術型錄，TAPER-LOC 乾式底槽安裝及配套",
+        "url": "https://catalogs.crlaurence.com/data/agr25enu/011/html/export/Architectural%20Glass%20Railing%20Systems%20%26%20Hardware.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2605",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2605,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式楔組玻璃欄板施工查驗",
+    "question": "乾式玻璃欄板有局部底槽下的硬墊未貼承托，旁邊僅用軟收口膠片填縫。監造須如何處理？",
+    "options": [
+      "用軟膠片代替任何底部墊片",
+      "回到圖定底槽支承及調平墊片確認連續受托",
+      "調整外側色澤即可",
+      "玻璃上緣測水平則基座自動合格"
+    ],
+    "answer": 1,
+    "solution": "底槽的支承和調平配件要在核准位置承接槽體，橡膠收口主要處理上口邊緣，不應互代。當某處墊與承托面不合時，須先查實局部就座情況；玻璃頂看來水平不能證明槽底沒有空隙。",
+    "explanation": "底槽的支承和調平配件要在核准位置承接槽體，橡膠收口主要處理上口邊緣，不應互代。當某處墊與承托面不合時，須先查實局部就座情況；玻璃頂看來水平不能證明槽底沒有空隙。",
+    "optionExplanations": [
+      "軟收口片不是圖定支承墊",
+      "正確：查承托面和墊片的接合",
+      "色澤不能填實受托區",
+      "頂線只能反應幾何"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRL 玻璃欄板系統與五金原廠技術型錄，TAPER-LOC 乾式底槽安裝及配套",
+        "url": "https://catalogs.crlaurence.com/data/agr25enu/011/html/export/Architectural%20Glass%20Railing%20Systems%20%26%20Hardware.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2606",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2606,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可調盤組玻璃欄板施工查驗",
+    "question": "某玻璃欄板底槽有樓板頂面固定型與樓板側邊固定型。放樣圖僅畫共同的立面線，什麼內容須補？",
+    "options": [
+      "只加一個圖面名稱",
+      "補欄板透光率",
+      "用剖面核對固定軸向、實際承托面和各自槽型",
+      "兩種都標成同一孔位即可"
+    ],
+    "answer": 2,
+    "solution": "頂裝型在水平承托面固定，側裝型按圖使用位在樓板側面的結構界面，固定軸向與底槽剖面也不同。共同立面線無法辨識這些條件；放樣應配合所在剖面及核准槽型，不能把兩種位置共用同一孔位。",
+    "explanation": "頂裝型在水平承托面固定，側裝型按圖使用位在樓板側面的結構界面，固定軸向與底槽剖面也不同。共同立面線無法辨識這些條件；放樣應配合所在剖面及核准槽型，不能把兩種位置共用同一孔位。",
+    "optionExplanations": [
+      "標題沒有顯示軸向",
+      "透光率不是安裝證據",
+      "正確：可區分實際固定位置",
+      "錯把兩種安裝模式等同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Q-railing Easy Glass Smart 原廠落地、側裝底槽與配件目錄",
+        "url": "https://q-railing.com/en-at/shop/systems/easy-glass-smart/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2607",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2607,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可調盤組玻璃欄板施工查驗",
+    "question": "圖定玻璃欄板外側使用可調型 Q-disc，承包商用不可調版照片報驗，說外形同系列。如何核對？",
+    "options": [
+      "外形同即可接受",
+      "把照片上的型號遮掉即可",
+      "只問柱距多少",
+      "查實際盤組是否支援所圖定的調整及保持方式"
+    ],
+    "answer": 3,
+    "solution": "同一欄板底槽系列可以有可調盤及只固定的非調整盤，外觀同系列不保證功能相同。應以所供配件編號和相應裝配頁面核對，並留施工查驗證據；不能由相近圖像推定其可校準玻璃角度。",
+    "explanation": "同一欄板底槽系列可以有可調盤及只固定的非調整盤，外觀同系列不保證功能相同。應以所供配件編號和相應裝配頁面核對，並留施工查驗證據；不能由相近圖像推定其可校準玻璃角度。",
+    "optionExplanations": [
+      "外觀不判斷盤功能",
+      "遮字讓追溯更困難",
+      "柱距與盤機構無關",
+      "正確：正確區分兩種配套功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Q-railing Easy Glass Smart 原廠落地、側裝底槽與配件目錄",
+        "url": "https://q-railing.com/en-at/shop/systems/easy-glass-smart/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2608",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2608,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可調盤組玻璃欄板施工查驗",
+    "question": "玻璃欄板頂裝 Q 系統圖列出槽本體、可調盤組以及另訂收口件。採購只下了槽本體料號，監造要先做什麼？",
+    "options": [
+      "查清含件與另訂件，對點收料而非憑槽有到貨",
+      "同一系列名稱即可認定全部在附箱",
+      "只作外表色差驗收",
+      "多訂一條相同的槽來代替盤組"
+    ],
+    "answer": 0,
+    "solution": "槽體、盤組、膠條及端件雖屬同系列，但原廠供應範圍可能分開；清單有明列另訂件。應對照核准剖面和採購單逐項確認，避免到場排程看似已備齊，實際欠缺用以固定及收口的構件。",
+    "explanation": "槽體、盤組、膠條及端件雖屬同系列，但原廠供應範圍可能分開；清單有明列另訂件。應對照核准剖面和採購單逐項確認，避免到場排程看似已備齊，實際欠缺用以固定及收口的構件。",
+    "optionExplanations": [
+      "正確：分開辨識採購配套與現場零件",
+      "系列名不表示整套隨貨",
+      "表面查驗不能辨認缺盤",
+      "重複槽料不能解決零件缺口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Q-railing Easy Glass Smart 原廠落地、側裝底槽與配件目錄",
+        "url": "https://q-railing.com/en-at/shop/systems/easy-glass-smart/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2609",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2609,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可調盤組玻璃欄板施工查驗",
+    "question": "Q-railing 頂裝玻璃欄板用原廠標示 5 m 的底槽，工程核准圖例固定位置共 25 個。4 支各有獨立 25 個且不含其他位置，備料至少多少？",
+    "options": [
+      "25 個",
+      "100 個",
+      "75 個",
+      "104 個"
+    ],
+    "answer": 1,
+    "solution": "按題示每支完整五公尺底槽有二十五個核准固定點，四支不共用固定件，所以四乘二十五為一百個。這只是核對該段的最低清單數量，不包含損耗、轉角或其他節點，實際固定點位不得只按總量任意移動。",
+    "explanation": "按題示每支完整五公尺底槽有二十五個核准固定點，四支不共用固定件，所以四乘二十五為一百個。這只是核對該段的最低清單數量，不包含損耗、轉角或其他節點，實際固定點位不得只按總量任意移動。",
+    "optionExplanations": [
+      "只算一支底槽",
+      "正確：按四支需求相加",
+      "只算三支",
+      "把每支誤當二十六個"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Q-railing Easy Glass Smart F 原廠頂裝圖及可調 Q-disc 工具說明",
+        "url": "https://strapiasi3pstore.blob.core.windows.net/downloads-files/Easy%20Glass%20Smart%20F%20-%20top%20mount_EU_Manual.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2610",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2610,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可調盤組玻璃欄板施工查驗",
+    "question": "同一 Q-railing 頂裝型有 5 m 工廠孔圖示範例，假設兩端首末固定點均距各端 100 mm，中間每 200 mm 一點。兩端最外固定點之間距離多少？",
+    "options": [
+      "4,600 mm",
+      "5,000 mm",
+      "4,800 mm",
+      "4,900 mm"
+    ],
+    "answer": 2,
+    "solution": "最外兩點之間的距離不含兩端未到首末點的區段。五千毫米減去兩端各一百毫米，剩下四千八百毫米；若另查中間間距，這是二十四個間隔的總和，不等同於二十四個固定點。",
+    "explanation": "最外兩點之間的距離不含兩端未到首末點的區段。五千毫米減去兩端各一百毫米，剩下四千八百毫米；若另查中間間距，這是二十四個間隔的總和，不等同於二十四個固定點。",
+    "optionExplanations": [
+      "多扣兩百毫米",
+      "未扣兩個端距",
+      "正確：按同一槽段扣除首尾偏移",
+      "只扣一端"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Q-railing Easy Glass Smart F 原廠頂裝圖及可調 Q-disc 工具說明",
+        "url": "https://strapiasi3pstore.blob.core.windows.net/downloads-files/Easy%20Glass%20Smart%20F%20-%20top%20mount_EU_Manual.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2611",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2611,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可調盤組玻璃欄板施工查驗",
+    "question": "Q 欄板盤組裝入後有卡入提示，不久又校正玻璃傾角。監造想用卡入照片代替最後鎖合記錄。該如何查？",
+    "options": [
+      "安裝提示聲等於最後固定",
+      "不管校正是否完成",
+      "玻璃平整即可代替鎖合",
+      "依原廠順序查安裝初接合和校正後的最終鎖定，各自留證"
+    ],
+    "answer": 3,
+    "solution": "卡入提示發生於成套零件放入的階段，玻璃校正及最後固定還有其後的工序。初步卡入的照片不能說明角度調整後是否已鎖定；封上上方型材前，應將兩個不同時點的紀錄和實際欄板位置對應。",
+    "explanation": "卡入提示發生於成套零件放入的階段，玻璃校正及最後固定還有其後的工序。初步卡入的照片不能說明角度調整後是否已鎖定；封上上方型材前，應將兩個不同時點的紀錄和實際欄板位置對應。",
+    "optionExplanations": [
+      "將初步就位誤作最終驗收",
+      "校正是後段程序",
+      "玻璃外觀不證明鎖合",
+      "正確：追查兩個獨立階段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Q-railing Easy Glass Smart F 原廠頂裝圖及可調 Q-disc 工具說明",
+        "url": "https://strapiasi3pstore.blob.core.windows.net/downloads-files/Easy%20Glass%20Smart%20F%20-%20top%20mount_EU_Manual.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2612",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2612,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可調盤組玻璃欄板施工查驗",
+    "question": "核准可調 Q 盤的調整幅度例為 ±0.6°。樣板因底槽偏斜需要相對中性位置調整 +0.9° 才能垂直。最合理判定？",
+    "options": [
+      "超出 0.3°，先查底槽放樣或請核准補正",
+      "未超限，正負可相加成 1.2° 供單側使用",
+      "仍可把膠帶加厚任意補足",
+      "把 +0.9° 登記成 −0.9° 即合格"
+    ],
+    "answer": 0,
+    "solution": "正負零點六度是相對中性位置兩個方向各自的許可調整，不是把整個一點二度分配給單邊。單側需要正零點九度，已超出正向上限零點三度，應追回槽體定位或核准調整方案，而不能自行強扭。",
+    "explanation": "正負零點六度是相對中性位置兩個方向各自的許可調整，不是把整個一點二度分配給單邊。單側需要正零點九度，已超出正向上限零點三度，應追回槽體定位或核准調整方案，而不能自行強扭。",
+    "optionExplanations": [
+      "正確：下限和上限分別比較",
+      "誤用總範圍",
+      "臨時加墊並非核准補正",
+      "改符號仍超同樣幅度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Q-railing Easy Glass Smart F 原廠頂裝圖及可調 Q-disc 工具說明",
+        "url": "https://strapiasi3pstore.blob.core.windows.net/downloads-files/Easy%20Glass%20Smart%20F%20-%20top%20mount_EU_Manual.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2613",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2613,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可調盤組玻璃欄板施工查驗",
+    "question": "題設 Q 盤工具一直線接到扭力扳手，原廠示例以 32×L/(L+166) 計扳手刻度（L 與轉接長均 mm）。L=332 mm，刻度理論值最接近多少？",
+    "options": [
+      "16.0 N·m",
+      "21.3 N·m",
+      "32.0 N·m",
+      "48.0 N·m"
+    ],
+    "answer": 1,
+    "solution": "此式專用於題設一直線配置，將三百三十二除以三百三十二加一百六十六，得三分之二；乘三十二是二十一點三三牛頓米。這是扳手刻度的補償算例，不是把盤面本身的目標扭矩改成新值。",
+    "explanation": "此式專用於題設一直線配置，將三百三十二除以三百三十二加一百六十六，得三分之二；乘三十二是二十一點三三牛頓米。這是扳手刻度的補償算例，不是把盤面本身的目標扭矩改成新值。",
+    "optionExplanations": [
+      "不等於給定臂長比例",
+      "正確：依指定公式求刻度",
+      "把盤端值直接放在扳手",
+      "把臂長補償比倒過來"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Q-railing Easy Glass Smart F 原廠頂裝圖及可調 Q-disc 工具說明",
+        "url": "https://strapiasi3pstore.blob.core.windows.net/downloads-files/Easy%20Glass%20Smart%20F%20-%20top%20mount_EU_Manual.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2614",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2614,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可調盤組玻璃欄板施工查驗",
+    "question": "同一 Q 欄板扭力工具配置改成一個有角度的操作姿態，工班沿用上一批一直線轉接的刻度表。哪項查驗恰當？",
+    "options": [
+      "支件同色故可接受",
+      "只查扳手品牌",
+      "原廠將表限定於一直線，變更姿態須查新的有效設定依據",
+      "把刻度四捨五入成整數即可"
+    ],
+    "answer": 2,
+    "solution": "轉接工具與扳手配合時，角度改變可能改變有效力臂。原廠明確指出一直線用的換算不能用來證明所有姿態都相同，應確定核准工具姿態及相應資料；一個旋緊讀數本身也無法補足適用條件。",
+    "explanation": "轉接工具與扳手配合時，角度改變可能改變有效力臂。原廠明確指出一直線用的換算不能用來證明所有姿態都相同，應確定核准工具姿態及相應資料；一個旋緊讀數本身也無法補足適用條件。",
+    "optionExplanations": [
+      "顏色不描述力臂",
+      "品牌不證明角度效應",
+      "正確：查核公式適用範圍",
+      "取整不能改變物理配置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Q-railing Easy Glass Smart F 原廠頂裝圖及可調 Q-disc 工具說明",
+        "url": "https://strapiasi3pstore.blob.core.windows.net/downloads-files/Easy%20Glass%20Smart%20F%20-%20top%20mount_EU_Manual.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2615",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2615,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可調盤組玻璃欄板施工查驗",
+    "question": "玻璃欄板已有槽材、角件與端蓋，安裝圖還指定樓面接續型材。墊片、端蓋和樓面接續型材可以任選一種互代嗎？",
+    "options": [
+      "可以，都是鋁色",
+      "都用端蓋即可",
+      "槽口看不見就不必區分",
+      "各依功能與所在節點核對，如樓面介面配件不等於端蓋"
+    ],
+    "answer": 3,
+    "solution": "樓面接續型材處理槽體與相鄰完成面之固定界面，端蓋則對應槽段端部幾何，墊片用於定位或裝配。這些零件可能同為金屬外色，也不能據此互換；應查正確料號及剖面位置。",
+    "explanation": "樓面接續型材處理槽體與相鄰完成面之固定界面，端蓋則對應槽段端部幾何，墊片用於定位或裝配。這些零件可能同為金屬外色，也不能據此互換；應查正確料號及剖面位置。",
+    "optionExplanations": [
+      "表面材色不能識別功能",
+      "端部件不能處理所有長向界面",
+      "不可見也仍影響接合",
+      "正確：依不同用途配對附件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Q-railing Easy Glass Smart 原廠落地、側裝底槽與配件目錄",
+        "url": "https://q-railing.com/en-at/shop/systems/easy-glass-smart/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2616",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2616,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可調盤組玻璃欄板施工查驗",
+    "question": "室外頂裝玻璃欄板採配套排水型材，工班在完成地坪處將其通道填成實心。交接前要查什麼？",
+    "options": [
+      "核對該排水附件與圖定路徑是否仍連通",
+      "有水滴便把所有開口封死",
+      "將排水型材拆掉改貼端蓋",
+      "只查室內一段膠帶顏色"
+    ],
+    "answer": 0,
+    "solution": "室外排水配件屬底槽配套，應讓指定路徑仍保有通水空間，不可被後續地面施工封住。交接要看實際出水界面，而不只是型材有無裝進來；若受其他工項封堵應先核對核准剖面並處理。",
+    "explanation": "室外排水配件屬底槽配套，應讓指定路徑仍保有通水空間，不可被後續地面施工封住。交接要看實際出水界面，而不只是型材有無裝進來；若受其他工項封堵應先核對核准剖面並處理。",
+    "optionExplanations": [
+      "正確：檢查是否具有預定功能",
+      "一律封死與構造功能相反",
+      "端蓋不是排水型材",
+      "色帶無法驗出路是否通"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Q-railing Easy Glass Smart 原廠落地、側裝底槽與配件目錄",
+        "url": "https://q-railing.com/en-at/shop/systems/easy-glass-smart/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2617",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2617,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可調盤組玻璃欄板施工查驗",
+    "question": "同一玻璃欄板案室內使用原鋁面型材，室外指定陽極處理型材。形狀相同但到料單將兩者混列。驗收哪項最有效？",
+    "options": [
+      "只對比型材截面",
+      "按核准使用環境分區核對原廠面處理及包標",
+      "所有室內型材直接改供室外",
+      "只查總長米數"
+    ],
+    "answer": 1,
+    "solution": "原廠產品資料有環境別的表面處理，室內原鋁面與室外指定處理在材料截面近似時仍不可只靠目測識別。核對包標、完成面處理和施工分區可防止混用，總長或截面合格不能代替環境適用性。",
+    "explanation": "原廠產品資料有環境別的表面處理，室內原鋁面與室外指定處理在材料截面近似時仍不可只靠目測識別。核對包標、完成面處理和施工分區可防止混用，總長或截面合格不能代替環境適用性。",
+    "optionExplanations": [
+      "同截面不能判斷面處理",
+      "正確：按場域追溯供貨資料",
+      "取消核准的室外要求",
+      "總量未辨別區位和面層"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Q-railing Easy Glass Smart 原廠落地、側裝底槽與配件目錄",
+        "url": "https://q-railing.com/en-at/shop/systems/easy-glass-smart/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2618",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2618,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可調盤組玻璃欄板施工查驗",
+    "question": "玻璃欄板安裝頁只畫底槽施工圖例而未列本案面板尺寸及允許玻璃類別。本案的驗收規格應往哪裡找？",
+    "options": [
+      "把示意圖上的比例換算玻璃厚度",
+      "用原廠最大型錄對所有板一律放行",
+      "查同一型號與安裝方式的適用證書，對上專案核准配置",
+      "以完成面的清晰度推定玻璃強度"
+    ],
+    "answer": 2,
+    "solution": "示意安裝圖不一定涵蓋完整試驗及可用的玻璃配置。原廠另要求查對應證書以確認固定方式、尺寸和安全玻璃型式，還須與專案核准資料比對；不能從示意圖比例或同系列頂限推定現場全部適用。",
+    "explanation": "示意安裝圖不一定涵蓋完整試驗及可用的玻璃配置。原廠另要求查對應證書以確認固定方式、尺寸和安全玻璃型式，還須與專案核准資料比對；不能從示意圖比例或同系列頂限推定現場全部適用。",
+    "optionExplanations": [
+      "示意圖不作實際尺寸依據",
+      "未對專案和固定模式",
+      "正確：查到真正適用的驗收證據",
+      "透視清晰度與組裝證據不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Q-railing Easy Glass Smart F 原廠頂裝圖及可調 Q-disc 工具說明",
+        "url": "https://strapiasi3pstore.blob.core.windows.net/downloads-files/Easy%20Glass%20Smart%20F%20-%20top%20mount_EU_Manual.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2619",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2619,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可調盤組玻璃欄板施工查驗",
+    "question": "施工圖使用底槽側裝型但目前只有樓板頂裝標準轉角件到貨。側裝外角需要補料時，什麼做法最妥？",
+    "options": [
+      "頂裝角轉九十度便可當側裝角",
+      "只要外觀顏色相同即可",
+      "用一般直線端蓋遮住轉角即可",
+      "核對側裝轉角專用型號及兩段側面承托界面"
+    ],
+    "answer": 3,
+    "solution": "原廠把頂裝及側裝底槽的轉角附件分開列示，表示轉折部位仍須配合相應槽形和固定界面。把不同安裝方式的配件轉向並不能證明其構造等效；應按核准轉角詳圖補對附件，並留兩側槽的實裝查核紀錄。",
+    "explanation": "原廠把頂裝及側裝底槽的轉角附件分開列示，表示轉折部位仍須配合相應槽形和固定界面。把不同安裝方式的配件轉向並不能證明其構造等效；應按核准轉角詳圖補對附件，並留兩側槽的實裝查核紀錄。",
+    "optionExplanations": [
+      "轉向不改固定構造",
+      "面處理相同不證明相合",
+      "端蓋不是轉角連接件",
+      "正確：對上側裝處方與核准構造"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Q-railing Easy Glass Smart 原廠落地、側裝底槽與配件目錄",
+        "url": "https://q-railing.com/en-at/shop/systems/easy-glass-smart/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2096",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2096,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "屋面方案圖只畫出一塊日照面，背面有液體換熱器，端子提供電力。這與同一屋面把純光電板和純集熱板分區裝設有何差別？",
+    "options": [
+      "同一模組可從同一受光面取得電與可用熱",
+      "必須把光電端子拆掉才能取得熱",
+      "熱源是逆變器而不是集熱模組",
+      "只有分區型才能獨立記錄熱量"
+    ],
+    "answer": 0,
+    "solution": "光電熱複合模組把光伏電池與回收熱的換熱構造結合。同一受光面可以發電，原本可能散失的一部分熱則可由流體帶走。即使裝置共用受光面，電能與流體取得的熱仍應分開計量。",
+    "explanation": "光電熱複合模組把光伏電池與回收熱的換熱構造結合。同一受光面可以發電，原本可能散失的一部分熱則可由流體帶走。即使裝置共用受光面，電能與流體取得的熱仍應分開計量。",
+    "optionExplanations": [
+      "正確：正確區分同一模組的兩類輸出",
+      "兩條輸出並不互斥",
+      "背面熱交換不是以逆變器為集熱對象",
+      "複合模組仍可分別量電與熱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜光電熱複合技術說明",
+        "url": "https://www.energy.gov/cmei/systems/request-information-technology-and-market-potential-photovoltaic-thermal-pvt-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2097",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2097,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "兩種液體式光電熱模組都可發電。本案要提高集熱流體的工作溫度，哪個設計變數直接影響同一日照下向環境散熱？",
+    "options": [
+      "把總面積分成更多圖號",
+      "選有無透明蓋板並核對表面換熱與光學損失",
+      "用更亮的逆變器指示燈",
+      "更換屋面平面圖比例"
+    ],
+    "answer": 1,
+    "solution": "有透明蓋板的設計通常用隔開外部氣流的方式降低熱損，較有機會在高於外氣的溫度下運行。不過蓋板也改變透光及電池溫度，仍需用兩者的熱、電性能曲線比較，而不能只由是否加蓋判定全案優劣。",
+    "explanation": "有透明蓋板的設計通常用隔開外部氣流的方式降低熱損，較有機會在高於外氣的溫度下運行。不過蓋板也改變透光及電池溫度，仍需用兩者的熱、電性能曲線比較，而不能只由是否加蓋判定全案優劣。",
+    "optionExplanations": [
+      "圖號拆分不改變表面換熱",
+      "正確：蓋板涉及對流散熱與光學透射",
+      "指示燈不影響集熱面",
+      "圖面比例不是實體材料變更"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 60｜光電熱複合技術基本概念",
+        "url": "https://task60.iea-shc.org/Data/Sites/1/publications/IEA-SHC-Task60-D5-Basic-Concepts-of-PVT-Technologies.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2098",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2098,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "某無加蓋光電熱模組當熱泵低溫源使用；夜間無太陽，循環液仍比外氣冷。為何「無日照＝必定沒有液體得熱」未必成立？",
+    "options": [
+      "冷媒會回送電力到太陽",
+      "逆變器在夜間持續發電",
+      "暴露表面可能從較暖周圍空氣吸熱，仍須看淨熱平衡",
+      "液體一定每晚自動升到生活熱水溫度"
+    ],
+    "answer": 2,
+    "solution": "無日照意味著沒有當下的太陽光電產出，卻不代表與空氣的熱交換為零。流體溫度足夠低時，無蓋表面可有環境得熱；淨值仍受長波輻射、風、冷凝或結霜與運轉條件影響。",
+    "explanation": "無日照意味著沒有當下的太陽光電產出，卻不代表與空氣的熱交換為零。流體溫度足夠低時，無蓋表面可有環境得熱；淨值仍受長波輻射、風、冷凝或結霜與運轉條件影響。",
+    "optionExplanations": [
+      "能量不會由冷媒送回太陽",
+      "無輻照不能以此推定光伏持續出力",
+      "正確：把太陽輸入與環境換熱分開",
+      "低溫熱源得熱不等於達到熱水要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 60｜光電熱複合技術基本概念",
+        "url": "https://task60.iea-shc.org/Data/Sites/1/publications/IEA-SHC-Task60-D5-Basic-Concepts-of-PVT-Technologies.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2099",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2099,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "複合板水側 0.18 kg/s，入口 26°C、出口 31°C，水比熱 4.2 kJ/(kg·K)，穩態忽略測段外熱損。此時液體取得的熱率約多少？",
+    "options": [
+      "0.76 kW",
+      "0.90 kW",
+      "18.90 kW",
+      "3.78 kW"
+    ],
+    "answer": 3,
+    "solution": "依水側顯熱計算，用流率 0.18 kg/s 乘以比熱 4.2 kJ/(kg·K)，再乘該板入口到出口的溫升 5 K，得 3.78 kW。這是熱側功率，與此刻逆變器量到的交流電功率分開。",
+    "explanation": "依水側顯熱計算，用流率 0.18 kg/s 乘以比熱 4.2 kJ/(kg·K)，再乘該板入口到出口的溫升 5 K，得 3.78 kW。這是熱側功率，與此刻逆變器量到的交流電功率分開。",
+    "optionExplanations": [
+      "缺少溫升的倍率",
+      "只乘流率及溫差，少用比熱",
+      "混淆整板水量與單位流率",
+      "正確：正確結合質量流率、比熱及溫差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 60｜光電熱複合系統績效指標",
+        "url": "https://task60.iea-shc.org/Data/Sites/1/publications/IEA-SHC-Task60-D1-Key-Performance-Indicators.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2100",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2100,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "一份複合板試驗在同一小時收到 24 kWh 日射能，並計得 4.8 kWh 交流電及 8.4 kWh 有用熱。以總入射為分母的交流電產率為何？",
+    "options": [
+      "20%",
+      "35%",
+      "55%",
+      "57%"
+    ],
+    "answer": 0,
+    "solution": "本題指標只把交流電作為分子，故用 4.8÷24 得 20%。8.4÷24 是另外的熱量比；在清楚定義邊界後也可另外報合計指標，但不能把熱量混入題目所問的發電產率。",
+    "explanation": "本題指標只把交流電作為分子，故用 4.8÷24 得 20%。8.4÷24 是另外的熱量比；在清楚定義邊界後也可另外報合計指標，但不能把熱量混入題目所問的發電產率。",
+    "optionExplanations": [
+      "正確：電量除以共同日射分母",
+      "這是熱側指標",
+      "這是電熱合計指標",
+      "用熱量作分母不符合定義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 60｜光電熱複合系統績效指標",
+        "url": "https://task60.iea-shc.org/Data/Sites/1/publications/IEA-SHC-Task60-D1-Key-Performance-Indicators.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2101",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2101,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "同樣 20 m² 複合板，甲案使用總面積 20 m² 算熱效率，乙案把 16 m² 電池覆蓋面積作電效率分母。若要比較兩案整板面積效益，應怎麼調整？",
+    "options": [
+      "兩方數值直接加起來",
+      "統一以約定的同一集熱器面積口徑與對應日射計算",
+      "把熱效率四捨五入即可",
+      "依顏色推定電池是否相同"
+    ],
+    "answer": 1,
+    "solution": "熱側及電側的效率如果使用不同的面積基準，數字並列或相加會給出不一致結論。應先明定比較用的是外廓或有效口徑，再使用與該定義相符的受光能量，並確定兩案日照工況一致。",
+    "explanation": "熱側及電側的效率如果使用不同的面積基準，數字並列或相加會給出不一致結論。應先明定比較用的是外廓或有效口徑，再使用與該定義相符的受光能量，並確定兩案日照工況一致。",
+    "optionExplanations": [
+      "不同分母不能當成共同尺度",
+      "正確：先固定面積與輸入定義",
+      "四捨五入不能消除系統性差異",
+      "顏色不能判斷測試分母"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 60｜光電熱複合系統績效指標",
+        "url": "https://task60.iea-shc.org/Data/Sites/1/publications/IEA-SHC-Task60-D1-Key-Performance-Indicators.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2102",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2102,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "旅館把光電熱板預熱與補熱熱源分開計量：本月負荷端得到複合板熱 520 kWh、補熱 780 kWh，另有本案未用的屋頂排熱 280 kWh。若用「交付的太陽熱÷交付總熱」定義熱水太陽熱分率，應填多少？",
+    "options": [
+      "33%",
+      "67%",
+      "40%",
+      "62%"
+    ],
+    "answer": 2,
+    "solution": "交付總熱是 520＋780＝1,300 kWh，其中可歸因於複合板而實際交付的分子是 520 kWh，故為 40%。屋頂排放的 280 kWh 既未成為熱水服務，也不能加入同一邊界的分子或分母。",
+    "explanation": "交付總熱是 520＋780＝1,300 kWh，其中可歸因於複合板而實際交付的分子是 520 kWh，故為 40%。屋頂排放的 280 kWh 既未成為熱水服務，也不能加入同一邊界的分子或分母。",
+    "optionExplanations": [
+      "把未交付熱加進分母會低估分率",
+      "只除以補熱量，並不是題目定義的總交付熱",
+      "正確：520 除以 1,300 得 40%",
+      "把源端多餘熱加進分子會高估"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 60｜光電熱複合系統績效指標",
+        "url": "https://task60.iea-shc.org/Data/Sites/1/publications/IEA-SHC-Task60-D1-Key-Performance-Indicators.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2103",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2103,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "設備表把額定直流出力與發電表量到的交流出力並列，想直接用其差值作光電熱板的總集熱量。哪個說法正確？",
+    "options": [
+      "直流與交流差值都進水側",
+      "逆變器熱損就是屋面熱量",
+      "只要兩邊都用 kW 就可推論",
+      "交流轉換差異和水側換熱須分開量"
+    ],
+    "answer": 3,
+    "solution": "直流到交流的差異與逆變器效率、負載和測量時刻有關，並不表示這股電端差值全部變成水側可回收熱。水側仍須由流量及進出溫度另計，設計文件並應清楚說明電表在直流還是交流側。",
+    "explanation": "直流到交流的差異與逆變器效率、負載和測量時刻有關，並不表示這股電端差值全部變成水側可回收熱。水側仍須由流量及進出溫度另計，設計文件並應清楚說明電表在直流還是交流側。",
+    "optionExplanations": [
+      "不是所有電端損失都回到集熱器流體",
+      "逆變器不是本題量測的流體換熱器",
+      "相同量綱不能證明是同一熱路",
+      "正確：不同能流需用各自計量邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 60｜光電熱複合系統績效指標",
+        "url": "https://task60.iea-shc.org/Data/Sites/1/publications/IEA-SHC-Task60-D1-Key-Performance-Indicators.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2104",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2104,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "複合板背部換熱器有大面積界面脫離，但電路無明顯開路。哪個現象可優先懷疑？",
+    "options": [
+      "熱從電池到流體的接觸熱阻上升",
+      "光伏端絕對不會有任何變化",
+      "水側能量一定因接觸減少而增加",
+      "要把熱損算在室內排風管"
+    ],
+    "answer": 0,
+    "solution": "背部接觸完整性決定熱如何傳到流體。脫離使換熱通道變差，可能讓水側得熱下降且電池更熱，電功率也可能隨工況受影響。當下沒有開路只證明導電路徑仍通，不能排除傳熱問題。",
+    "explanation": "背部接觸完整性決定熱如何傳到流體。脫離使換熱通道變差，可能讓水側得熱下降且電池更熱，電功率也可能隨工況受影響。當下沒有開路只證明導電路徑仍通，不能排除傳熱問題。",
+    "optionExplanations": [
+      "正確：界面鬆離可形成更高的傳熱阻力",
+      "電池溫度可影響光伏功率",
+      "失去接觸通常削弱熱耦合",
+      "熱路發生在模組背部"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 60｜光電熱複合技術基本概念",
+        "url": "https://task60.iea-shc.org/Data/Sites/1/publications/IEA-SHC-Task60-D5-Basic-Concepts-of-PVT-Technologies.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2105",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2105,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "要比較兩片不同光電熱板的背部冷卻對電出力改善，哪種實驗最能排除日照變動？",
+    "options": [
+      "一片正午、一片黃昏量一次",
+      "同時同傾向記錄日射與電功率，並管控入水溫、流量與電端負載",
+      "用月份名稱代替日射量",
+      "直接比較產品型錄的水箱容量"
+    ],
+    "answer": 1,
+    "solution": "光伏輸出除電池溫度外也受輻照與電端工作點影響，熱側工況又改變電池溫度。實驗宜將兩片設備的受光、流體條件與電端量測邊界設成可比較，並量到實際差異，才可判斷冷卻造成的效果。",
+    "explanation": "光伏輸出除電池溫度外也受輻照與電端工作點影響，熱側工況又改變電池溫度。實驗宜將兩片設備的受光、流體條件與電端量測邊界設成可比較，並量到實際差異，才可判斷冷卻造成的效果。",
+    "optionExplanations": [
+      "不同時間的日射會混入比較",
+      "正確：控制外部條件且同步量測",
+      "月份不足以表示即時天氣",
+      "水箱容量不是模組功率輸出"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 60｜光電熱複合系統績效指標",
+        "url": "https://task60.iea-shc.org/Data/Sites/1/publications/IEA-SHC-Task60-D1-Key-Performance-Indicators.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2106",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2106,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "光電熱板表面沒有改變，但下游水箱已達設定上限，控制停泵。哪項判讀最合理？",
+    "options": [
+      "水側停流即確定光伏端沒有出力",
+      "沒有熱水需求就無任何光伏功能",
+      "有日照仍可能發電，但無流量時不能認列即時水側交付熱",
+      "把板面高溫乘面積當成已交付熱"
+    ],
+    "answer": 2,
+    "solution": "停泵使水側沒有題設的持續輸送，不能單用板面升溫當成交付用熱量。只要光伏端仍在允許工況且有連接用電或逆變器，日照下可以發電；後續需依產品允許溫度與控制策略查驗。",
+    "explanation": "停泵使水側沒有題設的持續輸送，不能單用板面升溫當成交付用熱量。只要光伏端仍在允許工況且有連接用電或逆變器，日照下可以發電；後續需依產品允許溫度與控制策略查驗。",
+    "optionExplanations": [
+      "兩種輸出可在不同時段或限制下運作",
+      "熱水需求不是發電的必然前提",
+      "正確：獨立確認發電與水側流量",
+      "溫度乘面積不是熱量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜光電熱複合技術說明",
+        "url": "https://www.energy.gov/cmei/systems/request-information-technology-and-market-potential-photovoltaic-thermal-pvt-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2107",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2107,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "同面積板在 800 W/m² 日射、外廓 5 m² 時給出交流 0.65 kW，水側有用熱 1.55 kW。題設定義電熱合計產率，以日射折算的功率為分母，是多少？",
+    "options": [
+      "16.25%",
+      "38.75%",
+      "45%",
+      "55%"
+    ],
+    "answer": 3,
+    "solution": "板所受日射總功率為 800×5＝4,000 W 即 4.0 kW。依題設，電熱合計的分子是 0.65＋1.55＝2.20 kW，所以合計 55%。這不是電效率，也未說電與低溫熱的經濟價值相等。",
+    "explanation": "板所受日射總功率為 800×5＝4,000 W 即 4.0 kW。依題設，電熱合計的分子是 0.65＋1.55＝2.20 kW，所以合計 55%。這不是電效率，也未說電與低溫熱的經濟價值相等。",
+    "optionExplanations": [
+      "計的是電側比例",
+      "計的是熱側比例",
+      "數值不符共同分母及合計輸出",
+      "正確：以 2.20 除以 4.0 得 55%"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 60｜光電熱複合系統績效指標",
+        "url": "https://task60.iea-shc.org/Data/Sites/1/publications/IEA-SHC-Task60-D1-Key-Performance-Indicators.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2108",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2108,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "光電熱屋頂夏夜停泵後，水箱比集熱器熱。若隔日發現水箱溫度出人意料地下滑，哪項是恰當的故障排查而不是已確定原因？",
+    "options": [
+      "檢查控制與水路是否有非預期反向熱輸送，並對照水箱本身熱損",
+      "直接認定是太陽能電池效率提高",
+      "只量日照峰值",
+      "假設水箱變冷必因冷水供應中斷"
+    ],
+    "answer": 0,
+    "solution": "儲熱槽冷卻可能來自本體熱損、用水或水路把熱帶向較冷的屋頂集熱器。先回查流量方向、循環指令、取用紀錄和槽溫趨勢，可區分風險，不可把單一夜間觀測當成某一元件失效的證據。",
+    "explanation": "儲熱槽冷卻可能來自本體熱損、用水或水路把熱帶向較冷的屋頂集熱器。先回查流量方向、循環指令、取用紀錄和槽溫趨勢，可區分風險，不可把單一夜間觀測當成某一元件失效的證據。",
+    "optionExplanations": [
+      "正確：同時查兩個可能途徑和控制條件",
+      "發電效率不能解釋全部槽熱平衡",
+      "日照峰值不能定位夜間冷卻",
+      "冷水供應中斷並非唯一或必然原因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜光電熱複合技術說明",
+        "url": "https://www.energy.gov/cmei/systems/request-information-technology-and-market-potential-photovoltaic-thermal-pvt-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2109",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2109,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "無蓋光電熱板輸出 29°C 水，最終生活熱水需求比它高；系統配置預熱槽和輔助熱源。合理的設計評估是哪一項？",
+    "options": [
+      "低於最終用水溫度時完全沒有價值",
+      "以它能把進水預熱多少評估，再由輔助熱源補至目標",
+      "取消所有輔助熱源仍必定滿足",
+      "要讓水環中任何水都以最終熱水溫度運行"
+    ],
+    "answer": 1,
+    "solution": "低品位熱可在冷水升到最終設定溫度之前提供部分熱量；例如進水低於板側可達溫度且換熱驅動足夠，就可能減少後段輔助熱負荷。可用量須依負荷時段、流量和換熱差計算。",
+    "explanation": "低品位熱可在冷水升到最終設定溫度之前提供部分熱量；例如進水低於板側可達溫度且換熱驅動足夠，就可能減少後段輔助熱負荷。可用量須依負荷時段、流量和換熱差計算。",
+    "optionExplanations": [
+      "忽略預熱用途",
+      "正確：分級用熱可利用未達最終溫度的熱",
+      "未驗證全年輸出不能省略輔助來源",
+      "整圈維持高溫可能降低低溫熱的可用性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜光電熱複合技術說明",
+        "url": "https://www.energy.gov/cmei/systems/request-information-technology-and-market-potential-photovoltaic-thermal-pvt-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2110",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2110,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "複合板屋頂支路由水改為已知濃度的水乙二醇混合液，熱量表仍用純水密度與比熱換算體積流量。要使報表可比，應先做什麼？",
+    "options": [
+      "以交流發電量直接改寫熱側讀值",
+      "改用水箱外殼表面測溫",
+      "依混合液實際濃度及操作溫度核對密度、比熱和熱表設定",
+      "保持純水參數，只把單位改成 kJ"
+    ],
+    "answer": 2,
+    "solution": "體積流量須乘實際密度才能轉成質量流率，再用該工作流體的比熱及溫差估熱率。更換熱媒後只換表上單位不能修正物性差，宜依產品在適用溫度的資料校核設定，再與舊紀錄比較。",
+    "explanation": "體積流量須乘實際密度才能轉成質量流率，再用該工作流體的比熱及溫差估熱率。更換熱媒後只換表上單位不能修正物性差，宜依產品在適用溫度的資料校核設定，再與舊紀錄比較。",
+    "optionExplanations": [
+      "電側不是熱媒物性校正的資料來源",
+      "外殼溫度不能取代流量及進出溫差",
+      "正確：密度與比熱都可能因流體而異",
+      "單位換算不會修正原量測物性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 60｜光電熱複合系統績效指標",
+        "url": "https://task60.iea-shc.org/Data/Sites/1/publications/IEA-SHC-Task60-D1-Key-Performance-Indicators.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2111",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2111,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "低溫槽原有 200 kg 等效水，水比熱 4.2 kJ/(kg·K)。複合板經換熱補入 8.4 MJ，無取熱和損失且充分混合。槽平均溫升多少？",
+    "options": [
+      "1 K",
+      "2 K",
+      "5 K",
+      "10 K"
+    ],
+    "answer": 3,
+    "solution": "8.4 MJ 等於 8,400 kJ。總熱容量 200×4.2＝840 kJ/K，故平均溫升 8,400÷840＝10 K。這是充分混合的槽體平均；如果實際有分層，並不能用它當作出水口必然增加的溫度。",
+    "explanation": "8.4 MJ 等於 8,400 kJ。總熱容量 200×4.2＝840 kJ/K，故平均溫升 8,400÷840＝10 K。這是充分混合的槽體平均；如果實際有分層，並不能用它當作出水口必然增加的溫度。",
+    "optionExplanations": [
+      "少算了熱量轉換的倍率",
+      "不符合題設熱容量",
+      "相當於只有一半熱量進槽",
+      "正確：按能量平衡得 10 K"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜光電熱複合技術說明",
+        "url": "https://www.energy.gov/cmei/systems/request-information-technology-and-market-potential-photovoltaic-thermal-pvt-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2112",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2112,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "屋面光電熱板接冷水源用作熱泵蒸發端的補充熱。工程比較把此熱源熱與熱泵暖房端熱量全部相加作「新獲得熱」。有何問題？",
+    "options": [
+      "同一股源側熱後來出現在暖房輸出，直接相加會重複計算",
+      "只要兩邊都量測就一定不重複",
+      "暖房端輸出完全沒有熱泵電功",
+      "蒸發端無法吸熱"
+    ],
+    "answer": 0,
+    "solution": "熱泵暖房輸出包含從蒸發端取來的熱及輸入功，在同一系統成果邊界應只算最終的供暖服務。源側量測可保留用於確認熱源貢獻，但若把相同熱流跨兩個截面直接相加，會多估。",
+    "explanation": "熱泵暖房輸出包含從蒸發端取來的熱及輸入功，在同一系統成果邊界應只算最終的供暖服務。源側量測可保留用於確認熱源貢獻，但若把相同熱流跨兩個截面直接相加，會多估。",
+    "optionExplanations": [
+      "正確：辨識了跨截面重複計量",
+      "量測正確仍可能選錯結算邊界",
+      "暖房輸出也有輸入功的貢獻",
+      "吸熱是蒸發端功能之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 60｜光電熱複合技術基本概念",
+        "url": "https://task60.iea-shc.org/Data/Sites/1/publications/IEA-SHC-Task60-D5-Basic-Concepts-of-PVT-Technologies.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2113",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2113,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "設計師比較兩個露天無蓋樣板，兩天日照相近但一日迎風較強。當液體平均比外氣暖很多，何者解釋該日熱側得量可能降低？",
+    "options": [
+      "風增加時必同時使前面完全不透光",
+      "強風吹拂可增加表面對流散熱，不一定等同水側得到更多熱",
+      "流體比外氣暖時不能對流",
+      "流體熱量只取決於電功率"
+    ],
+    "answer": 1,
+    "solution": "無蓋表面直接和室外空氣交換。當板或流體相對外氣偏暖，風增大可能提升表面對流熱損，使可送到熱負荷的能量變少。這不代表任何工況風都不利；低於外氣時熱交換方向可能相反。",
+    "explanation": "無蓋表面直接和室外空氣交換。當板或流體相對外氣偏暖，風增大可能提升表面對流熱損，使可送到熱負荷的能量變少。這不代表任何工況風都不利；低於外氣時熱交換方向可能相反。",
+    "optionExplanations": [
+      "風速不會必然讓板失去透光",
+      "正確：清楚指出較熱表面朝外氣散熱的條件",
+      "有溫差正是發生對流的條件",
+      "水側能量還受外部熱損及迴路影響"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 60｜光電熱複合技術基本概念",
+        "url": "https://task60.iea-shc.org/Data/Sites/1/publications/IEA-SHC-Task60-D5-Basic-Concepts-of-PVT-Technologies.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2114",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2114,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "光電熱測試報告甲在光伏帶負載運轉時記水側性能，乙只在光伏開路時記水側性能，其他條件近似。為何不能直接判斷哪片板的熱效率比較高？",
+    "options": [
+      "兩者熱效率應由機房燈具決定",
+      "開路已知能提供額定發電故完全可比",
+      "電端是否有抽取功率會改變能量分配，先統一電端工況",
+      "開路必定不接收日照"
+    ],
+    "answer": 2,
+    "solution": "同樣接受日射時，會輸出電功率與開路不輸出電功率的板，不必有相同的吸收熱、電池溫度與散熱分配。由兩種不同電端工況得到的水側結果不宜直接比較，應統一或清楚報各操作條件。",
+    "explanation": "同樣接受日射時，會輸出電功率與開路不輸出電功率的板，不必有相同的吸收熱、電池溫度與散熱分配。由兩種不同電端工況得到的水側結果不宜直接比較，應統一或清楚報各操作條件。",
+    "optionExplanations": [
+      "無關比較邊界",
+      "開路有電壓不等於輸出負載電功率",
+      "正確：電端和熱端能量分配可能耦合",
+      "有日射和電路是否載有功率是兩回事"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 60｜光電熱複合系統績效指標",
+        "url": "https://task60.iea-shc.org/Data/Sites/1/publications/IEA-SHC-Task60-D1-Key-Performance-Indicators.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2115",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2115,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電熱複合系統 PVT",
+    "question": "年能量副表列出複合板毛交流電 1,400 kWh、泵耗電 180 kWh、可交付熱 2,500 kWh。若定義淨電量只扣該泵用電，應報多少？",
+    "options": [
+      "1,400 kWh",
+      "3,720 kWh",
+      "2,320 kWh",
+      "1,220 kWh"
+    ],
+    "answer": 3,
+    "solution": "淨電量在本題的計算邊界只做電端毛輸出減輔助泵電力，故 1,400−180＝1,220 kWh。2,500 kWh 屬於熱服務，應另列，不能把兩種輸出混成淨電；全案效益可另定一致方法評估。",
+    "explanation": "淨電量在本題的計算邊界只做電端毛輸出減輔助泵電力，故 1,400−180＝1,220 kWh。2,500 kWh 屬於熱服務，應另列，不能把兩種輸出混成淨電；全案效益可另定一致方法評估。",
+    "optionExplanations": [
+      "未扣泵用電",
+      "把熱服務加入淨電，指標混用",
+      "自熱服務扣泵並非所問",
+      "正確：按定義減掉泵用電即為淨電"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 60｜光電熱複合系統績效指標",
+        "url": "https://task60.iea-shc.org/Data/Sites/1/publications/IEA-SHC-Task60-D1-Key-Performance-Indicators.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2510",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2510,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "一處兒童遊戲場設計給2至12歲兒童。以下哪項設備符合《兒童遊戲場設施安全管理規範》第2點的定義？",
+    "options": [
+      "固定於場內、無動力且非機械式的遊具",
+      "場內投幣電動機械遊具",
+      "活動日臨時分發的手持玩具",
+      "只供成人使用的固定體健設施"
+    ],
+    "answer": 0,
+    "solution": "第2點界定的是無動力、固定於兒童遊戲場、供二至十二歲兒童使用的非機械式遊戲設施，並不限於公園。判斷時須一起核對設備性質、設置方式及使用年齡。",
+    "explanation": "第2點界定的是無動力、固定於兒童遊戲場、供二至十二歲兒童使用的非機械式遊戲設施，並不限於公園。判斷時須一起核對設備性質、設置方式及使用年齡。",
+    "optionExplanations": [
+      "正確：三項判斷條件均符合",
+      "不符無動力及非機械式要件",
+      "未固定於遊戲場",
+      "使用對象不符所定年齡"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 2 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2511",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2511,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "縣府正在區分兒童遊戲場規範研修與個別場域管理。依第3點，負責全國性安全管理規範研修的主管機關為何？",
+    "options": [
+      "任何承攬檢驗機構均可發布新版",
+      "衛生福利部",
+      "由各幼兒園自行研修",
+      "內政部直接統一修訂該規範"
+    ],
+    "answer": 1,
+    "solution": "第3點把本規範的研修等相關事項交由衛生福利部。不同場域附設兒童遊戲場的具體管理則另有分工，因此必須辨別研修管理規範的權限和日常業務稽查的權限。",
+    "explanation": "第3點把本規範的研修等相關事項交由衛生福利部。不同場域附設兒童遊戲場的具體管理則另有分工，因此必須辨別研修管理規範的權限和日常業務稽查的權限。",
+    "optionExplanations": [
+      "檢驗機構可受託檢驗，不能修訂發布管理規範",
+      "正確：負責規範研修的指定機關",
+      "幼兒園不具有發布通用規範的權限",
+      "公園相關業務分工不是規範研修主管權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 3 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2512",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2512,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "某藝術中心附設固定無動力兒童遊戲場。不考慮場地消防或室內衛生的專業分工，只問第4點的附設場域類別，應對應何主管機關？",
+    "options": [
+      "營建主管機關",
+      "衛生主管機關",
+      "文化主管機關",
+      "體育主管機關"
+    ],
+    "answer": 2,
+    "solution": "第4點採附設場所的場域主管原則，藝術中心和表演場館等附設遊戲場列為文化場域。消防、建管及衛生機關可各依職權辦理專業事項，但不改變場域主管的分類。",
+    "explanation": "第4點採附設場所的場域主管原則，藝術中心和表演場館等附設遊戲場列為文化場域。消防、建管及衛生機關可各依職權辦理專業事項，但不改變場域主管的分類。",
+    "optionExplanations": [
+      "公園廣場類與本案不同",
+      "餐飲醫療場域不同於藝術中心",
+      "正確：藝術中心為第4點列舉的文化類",
+      "運動場館才是該類場域"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 4 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2513",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2513,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "一座已登記有案的宗教場所附設兒童遊戲設施，現需依第4點確認管理場域主管類別。哪一類正確？",
+    "options": [
+      "社政主管機關",
+      "文化主管機關",
+      "商業主管機關",
+      "民政主管機關"
+    ],
+    "answer": 3,
+    "solution": "第4點把登記有案宗教場所附設的遊戲設施設為民政主管類別。是否對外開放或由志工協助並非在此選擇其他場域主管機關的理由，實際專業檢查仍可由相關權責機關辦理。",
+    "explanation": "第4點把登記有案宗教場所附設的遊戲設施設為民政主管類別。是否對外開放或由志工協助並非在此選擇其他場域主管機關的理由，實際專業檢查仍可由相關權責機關辦理。",
+    "optionExplanations": [
+      "社政場域主要是社福機構等",
+      "建築可能有文化價值不改變題設類型",
+      "開放民眾使用不等於商業賣場",
+      "正確：條文明列登記宗教場所"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 4 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2514",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2514,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "學校附設兒童遊戲場遷至室內，聯合稽查有兩項：出入口及走廊寬度、室內環境衛生。依第5點，各由何類機關掌理？",
+    "options": [
+      "前者建管工務，後者衛生",
+      "前者消防，後者環保室外業務",
+      "兩者皆由檢驗機構自行裁決",
+      "前者衛生，後者建管工務"
+    ],
+    "answer": 0,
+    "solution": "第5點明確區分專業權責。出入口、樓梯及走廊寬度由建管工務機關掌理，室內環境衛生由衛生機關掌理。不能因場域主管機關是教育，就認為教育機關取代所有其他專業機關。",
+    "explanation": "第5點明確區分專業權責。出入口、樓梯及走廊寬度由建管工務機關掌理，室內環境衛生由衛生機關掌理。不能因場域主管機關是教育，就認為教育機關取代所有其他專業機關。",
+    "optionExplanations": [
+      "正確：正確對應規範的分工",
+      "把出入口寬度和室內衛生各混作別項",
+      "檢驗單位不取代法定專業機關",
+      "兩項權責被對調"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 5 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2515",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2515,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "室外兒童遊戲場的周邊環境衛生有管理疑義。只問規範第5點明定的專業分工，主要屬哪類機關？",
+    "options": [
+      "以室內衛生權責的衛生機關概括處理",
+      "環保機關",
+      "公共工程驗收廠商",
+      "消防機關"
+    ],
+    "answer": 1,
+    "solution": "第5點第七款指定室外周邊環境衛生由環保機關掌理，第三款另把室內衛生分配給衛生機關。兩者都是環境相關事項，仍須按題示是在場地周邊室外而非室內來判斷。",
+    "explanation": "第5點第七款指定室外周邊環境衛生由環保機關掌理，第三款另把室內衛生分配給衛生機關。兩者都是環境相關事項，仍須按題示是在場地周邊室外而非室內來判斷。",
+    "optionExplanations": [
+      "室內衛生分工不能一概延伸至室外周邊",
+      "正確：符合室外周邊環境衛生的指定權責",
+      "廠商不是法定業務機關",
+      "消防分工為設置場所消防安全"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 5 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2516",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2516,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "公園已依規定開放既有遊戲設施，後續另增一組同類遊具。管理單位擬等新遊具開放一個月後再送件。僅就第7點，何者正確？",
+    "options": [
+      "每次增設後一個月內提出即可",
+      "同類遊具可用舊案備查自動涵蓋",
+      "增設也應在開放使用前檢具表件陳報備查",
+      "只有全新遊戲場才有開放前備查"
+    ],
+    "answer": 2,
+    "solution": "第7點要求在兒童遊戲場設施開放前送主管機關備查，並明定變更或增設亦同。即使既有場地和同類設施先前已完成程序，也不能推論舊案可概括涵蓋新的增設內容。",
+    "explanation": "第7點要求在兒童遊戲場設施開放前送主管機關備查，並明定變更或增設亦同。即使既有場地和同類設施先前已完成程序，也不能推論舊案可概括涵蓋新的增設內容。",
+    "optionExplanations": [
+      "把事前程序改成事後，規範沒有這項寬限",
+      "舊案內容不涵蓋本次新增",
+      "正確：同時符合增設和開放前兩項要求",
+      "條文把變更及增設列入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 7 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2517",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2517,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "備查基本資料已有遊具照片、種類與數量，卻沒有設置平面圖和使用者年齡。依第7點第一款可否只用照片送件？",
+    "options": [
+      "可以，照片涵蓋所有應送內容",
+      "只有平面圖需補，使用者年齡不用記載",
+      "只有使用者年齡需補，平面圖屬禁止檢附文件",
+      "不能，平面圖及使用者年齡均屬基本資料"
+    ],
+    "answer": 3,
+    "solution": "第7點第一款的基本資料除了照片，還包括設置位置、範圍、平面圖、使用者年齡、管理人等。照片能顯示外觀，不必然能說清楚配置位置或年齡適用性，兩項仍須補充。",
+    "explanation": "第7點第一款的基本資料除了照片，還包括設置位置、範圍、平面圖、使用者年齡、管理人等。照片能顯示外觀，不必然能說清楚配置位置或年齡適用性，兩項仍須補充。",
+    "optionExplanations": [
+      "照片不足以證明完整配置和適用對象",
+      "使用者年齡是列舉事項",
+      "平面圖明列而非禁止文件",
+      "正確：兩項均在應送基本資料內"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 7 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2518",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2518,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "甲場是政府部門附設且不收費；乙場是私人企業附設給來客免費遊玩。就第7點第一項第三款的開放前保險證明附件，何者正確？",
+    "options": [
+      "甲得免附；乙不能單憑免費援用政府部門例外",
+      "甲乙只要免費皆得免附",
+      "甲不免附、乙得免附",
+      "甲得免送所有表件，乙只送設置平面圖"
+    ],
+    "answer": 0,
+    "solution": "第7點明定的免附是「政府部門附設」且「不收費」的公共意外責任險證明附件。兩個條件要同時成立，而且放寬只針對這一份附件，不能推及他種場域或全部程序。",
+    "explanation": "第7點明定的免附是「政府部門附設」且「不收費」的公共意外責任險證明附件。兩個條件要同時成立，而且放寬只針對這一份附件，不能推及他種場域或全部程序。",
+    "optionExplanations": [
+      "正確：正確區分設置者身分、收費與免附範圍",
+      "漏掉政府部門條件",
+      "把例外適用對象倒置",
+      "例外不會擴張至其他應附表件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 7 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2519",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2519,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "開放前備查，廠商已交合格保證書，也填完自主檢查表。管理單位想用這兩項文件代替第7點第五款的報告。何者正確？",
+    "options": [
+      "只要過去未出事故即可免報告",
+      "仍須取得符合認證資格的檢驗機構出具附認證標誌的合格報告",
+      "保證書加自主檢查表即可取代全部檢驗",
+      "任一營造業自行簽名等同認證檢驗"
+    ],
+    "answer": 1,
+    "solution": "第7點把廠商保證、自主檢查和備查前檢驗報告分成不同附件。第五款要求由具有所定認證證書的檢驗機構施檢，並出具附認證標誌的合格報告；前兩份材料不能替代它。",
+    "explanation": "第7點把廠商保證、自主檢查和備查前檢驗報告分成不同附件。第五款要求由具有所定認證證書的檢驗機構施檢，並出具附認證標誌的合格報告；前兩份材料不能替代它。",
+    "optionExplanations": [
+      "是否有過事故不是法定替代條件",
+      "正確：保留獨立認證及報告要求",
+      "錯把各自不同的附件合併抵銷",
+      "營造業身分不是檢驗認證資格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 7 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2520",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2520,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "地方主管機關與遊戲場管理單位討論人員訓練。依第8點，誰應辦理教育訓練課程，誰定課程與時數？",
+    "options": [
+      "兩者一律由場地承租者自行決定",
+      "由家長團體辦課、管理單位不必派員",
+      "直轄市或縣市主管機關辦理；規範主管機關定課程與時數",
+      "各廠商各自設定全國統一時數"
+    ],
+    "answer": 2,
+    "solution": "第8點區分訓練辦理與課程制度：地方主管機關負責辦理教育訓練，管理人員應參加講習或訓練，課程與時數則由本規範主管機關決定。場地自行加開的活動不能直接取代所定訓練。",
+    "explanation": "第8點區分訓練辦理與課程制度：地方主管機關負責辦理教育訓練，管理人員應參加講習或訓練，課程與時數則由本規範主管機關決定。場地自行加開的活動不能直接取代所定訓練。",
+    "optionExplanations": [
+      "承租關係與訓練權責不是同一件事",
+      "規範明定管理人員應接受訓練",
+      "正確：正確分清訓練實施與課程時數決定權",
+      "個別廠商沒有法定的全國課程決定權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 8 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2521",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2521,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "公共遊戲場每天開放，但管理人員打算只在月初看一次現場。依第9點第一款，哪種做法正確？",
+    "options": [
+      "只在遊具重漆後檢查",
+      "每月一次必然可以代替日常目測",
+      "只要公共意外責任險仍有效，就可略過目測",
+      "在開放使用期間每天進行目測檢查"
+    ],
+    "answer": 3,
+    "solution": "第9點把日常目測和每月定期自主檢查分開。開放使用期間須每日目測，目的是在日常運作中辨識當下異常；保險有效、保固中的廠商檢查，均不是日常人員的替代程序。",
+    "explanation": "第9點把日常目測和每月定期自主檢查分開。開放使用期間須每日目測，目的是在日常運作中辨識當下異常；保險有效、保固中的廠商檢查，均不是日常人員的替代程序。",
+    "optionExplanations": [
+      "重漆不是本點檢查的必要起點",
+      "每月檢查與每日目測不同",
+      "保險不能執行現況目測",
+      "正確：符合開放日常檢查要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 9 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2522",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2522,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "管理人員完成每月自主檢查後，團隊打算填表留在承包廠商辦公室並且年底銷毀。依第9點第二款何者正確？",
+    "options": [
+      "按表填寫並存放管理單位，保存六年",
+      "只寄給承包商，保存一年即可",
+      "資料可一律在下次檢查前銷毀",
+      "每月檢查只需口頭說明，不必填表"
+    ],
+    "answer": 0,
+    "solution": "第9點第二款要求每月按自主檢查表進行檢查，填表後存放於管理單位並保存六年。文件保留是供日後查核的紀錄義務，不應因承包商收到副本或年度結束就予銷毀。",
+    "explanation": "第9點第二款要求每月按自主檢查表進行檢查，填表後存放於管理單位並保存六年。文件保留是供日後查核的紀錄義務，不應因承包商收到副本或年度結束就予銷毀。",
+    "optionExplanations": [
+      "正確：正確保管人及期限",
+      "保管責任及保存期間均錯",
+      "下次檢查不結束保存義務",
+      "明定應填寫自主檢查表"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 9 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2523",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2523,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "遊具廠商說保固期間修繕完用完工照片即可，無須提供設施檢查報告。就第10點第一款，管理單位應要求什麼？",
+    "options": [
+      "所有報告應等保固到期才首次製作",
+      "保固期間由廠商進行設施檢查並製作報告供管理單位留存",
+      "只交完工照，照片就是製作檢查報告的法定替代",
+      "保固中的檢查只能由遊客家長辦理"
+    ],
+    "answer": 1,
+    "solution": "第10點第一款規範遊戲場設施廠商於保固期間進行檢查，並把檢查報告存放管理單位，至少保存六年。照片或施工修繕紀錄可有自己的用途，但不能把條文明定的檢查報告省略。",
+    "explanation": "第10點第一款規範遊戲場設施廠商於保固期間進行檢查，並把檢查報告存放管理單位，至少保存六年。照片或施工修繕紀錄可有自己的用途，但不能把條文明定的檢查報告省略。",
+    "optionExplanations": [
+      "檢查責任發生於保固期間而非期滿後",
+      "正確：落實保固期的檢查責任及報告",
+      "照片不能替代所定紀錄",
+      "保固期間檢查責任非由家長承擔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 10 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2524",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2524,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "室內兒童遊戲場的鋪面與遊具同日做完一次定期檢驗，不考慮提前檢驗。依第10點，經過六年截至第六年當日，兩者各有幾次應辦定期檢驗，不含起始那一次？",
+    "options": [
+      "兩者各2次",
+      "鋪面1次、室內遊具2次",
+      "鋪面2次、室內遊具1次",
+      "兩者各1次"
+    ],
+    "answer": 2,
+    "solution": "第10點第二款對鋪面不分室內外採三年一次，對室內遊具採六年一次。以完成當日為起點，三年與六年共兩次鋪面檢驗，室內遊具是第六年一次。題目並不計入起始完成那次。",
+    "explanation": "第10點第二款對鋪面不分室內外採三年一次，對室內遊具採六年一次。以完成當日為起點，三年與六年共兩次鋪面檢驗，室內遊具是第六年一次。題目並不計入起始完成那次。",
+    "optionExplanations": [
+      "把室內遊具也誤用三年週期",
+      "將兩類設施的週期對調",
+      "正確：分別按三年及六年週期計數",
+      "漏掉第三年鋪面檢驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 10 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2525",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2525,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "民間經營場館的附設遊戲場依法投保公共意外責任險，保險期已屆滿。依第10點第三款如何銜接？",
+    "options": [
+      "完成初次備查後不需維持保險",
+      "續保但不必報送",
+      "只報原保單號碼，無須續保",
+      "續保並報送主管機關"
+    ],
+    "answer": 3,
+    "solution": "第10點第三款對設施的保險安排另外管理期滿狀態，包括續保和報送主管機關，不是取得開放前的保險證明就完成永久義務。題設為適用投保要求的場館，無須推論特殊例外。",
+    "explanation": "第10點第三款對設施的保險安排另外管理期滿狀態，包括續保和報送主管機關，不是取得開放前的保險證明就完成永久義務。題設為適用投保要求的場館，無須推論特殊例外。",
+    "optionExplanations": [
+      "初次備查與期間管理不同",
+      "漏掉向主管機關報送",
+      "舊保單資訊不能代替續保",
+      "正確：同時符合續保及報送兩項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 10 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2526",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2526,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "設計者在兒童遊戲場告示牌只放場館名稱與品牌圖像。依第11點事故傷害防制安排，應增列哪項資訊？",
+    "options": [
+      "事故傷害的緊急聯絡機制",
+      "施工廠商材料單價",
+      "每位員工的私人電話名冊",
+      "兒童的所有遊玩紀錄"
+    ],
+    "answer": 0,
+    "solution": "第11點第一款要求設置告示牌時標明發生事故傷害可使用的緊急聯絡機制。這使現場使用者能找到管理或應變管道，不代表要公開每一位工作人員的私人聯絡資訊。",
+    "explanation": "第11點第一款要求設置告示牌時標明發生事故傷害可使用的緊急聯絡機制。這使現場使用者能找到管理或應變管道，不代表要公開每一位工作人員的私人聯絡資訊。",
+    "optionExplanations": [
+      "正確：正是告示應提供的事故聯絡資訊",
+      "材料價格不影響事故聯絡",
+      "要求的是聯絡機制而非公開全員私人資料",
+      "遊玩紀錄不在本點告示要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 11 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2527",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2527,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "室內遊戲場設置了告示與緊急聯絡流程，業者認為有電話就不用在室內備設備品。依第11點第二款如何處理？",
+    "options": [
+      "是否備置全由施工廠商決定",
+      "室內環境仍應備置急救用品",
+      "有告示即可免備",
+      "只要附近有急診就取代本點要求"
+    ],
+    "answer": 1,
+    "solution": "第11點將事故緊急聯絡、室內急救用品及教育訓練列為各自的防制處遇項目。本題室內環境即使已有聯絡資訊，仍需要備置急救用品，不能以外部醫療資源或告示取代。",
+    "explanation": "第11點將事故緊急聯絡、室內急救用品及教育訓練列為各自的防制處遇項目。本題室內環境即使已有聯絡資訊，仍需要備置急救用品，不能以外部醫療資源或告示取代。",
+    "optionExplanations": [
+      "管理要求不由施工廠商自由取消",
+      "正確：符合對室內環境的明文要求",
+      "告示與急救用品是兩項安排",
+      "條文沒有鄰近急診豁免"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 11 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2528",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2528,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "管理單位因檢驗報告致生消費爭議，依第12點向檢驗機構陳述意見，該機構已受理。從哪天起算答覆期間、多久內答覆？",
+    "options": [
+      "從報告印出日起七日",
+      "只要最終有答覆，就沒有期限",
+      "自受理日起三十日內",
+      "從遊戲場開放日起三十日"
+    ],
+    "answer": 2,
+    "solution": "第12點以機構受理管理單位陳述的意見的日期為起算點，檢驗或認證機構須在三十日內答覆。不服答覆時另有依消費者保護法申訴調解的途徑，不能把爭議起算點誤認為報告日。",
+    "explanation": "第12點以機構受理管理單位陳述的意見的日期為起算點，檢驗或認證機構須在三十日內答覆。不服答覆時另有依消費者保護法申訴調解的途徑，不能把爭議起算點誤認為報告日。",
+    "optionExplanations": [
+      "製作報告與開始答覆期不同",
+      "規範明定應在期限內答覆",
+      "正確：符合答覆主體的受理起算與期限",
+      "場地開放並不表示爭議已受理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 12 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2529",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2529,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "縣府要辦理官方遊戲場安全稽查，人力有限想委辦。依第13點，何種辦法符合？",
+    "options": [
+      "委由各場址承包人自行選日，不必用稽查表",
+      "永久取消定期稽查，只等民眾投訴",
+      "以每月自主檢查原件取代主管機關所有安全稽查",
+      "依法委託法人或團體依稽查檢核表辦理，必要時會同相關機關聯合稽查"
+    ],
+    "answer": 3,
+    "solution": "第13點使主管機關能定期自行稽查或依法委託法人、團體，並依附表三執行。當需要跨機關查察時，還可會同建管工務等目的事業機關及消保官；場地自主檢查是另項工作。",
+    "explanation": "第13點使主管機關能定期自行稽查或依法委託法人、團體，並依附表三執行。當需要跨機關查察時，還可會同建管工務等目的事業機關及消保官；場地自主檢查是另項工作。",
+    "optionExplanations": [
+      "承包人自行選日不等於主管機關依法委託",
+      "定期稽查不能無限期取消",
+      "自主檢查不能代替主管機關稽查",
+      "正確：依法委託及檢核程序符合條文"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 13 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2530",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2530,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "縣主管機關完成遊戲場稽查，確認管理單位有未依規範辦理的事項。依第14點，除了明列違規事實之外，還應採哪些處理？",
+    "options": [
+      "依法處理並列管追蹤，輔導限期改善，必要時移送相關目的事業機關",
+      "只公告稱有違規，不應追蹤改正",
+      "交付管理者後永久關閉全部案件",
+      "即使不是自己的權限，仍不得轉送相關機關"
+    ],
+    "answer": 0,
+    "solution": "第14點包括彙整稽查紀錄、詳列事實、依法處理、列管追蹤與輔導限期改善。必要時還可送有關目的事業機關，不能在記下缺失後就結案，也不能把案件全部都設定為相同處置。",
+    "explanation": "第14點包括彙整稽查紀錄、詳列事實、依法處理、列管追蹤與輔導限期改善。必要時還可送有關目的事業機關，不能在記下缺失後就結案，也不能把案件全部都設定為相同處置。",
+    "optionExplanations": [
+      "正確：涵蓋後續處理、改善與權責移送",
+      "只記缺失不足以完成追蹤",
+      "法規並未要求有問題就一律永久封閉",
+      "必要時可依法送相關機關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 14 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2531",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2531,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "某兒童遊戲場發生危害兒童安全的情事，管理單位已公告停止使用，並完成檢查與修繕。依第15點第一項還要完成哪一道程序，才能重新開放？",
+    "options": [
+      "只需由施工人向家長口頭證明",
+      "須經主管機關同意",
+      "修繕完即可自行開放",
+      "貼一張新告示即可恢復開放"
+    ],
+    "answer": 1,
+    "solution": "第15點第一項把危害發生、停用處理和恢復開放分開。管理者應立即公告停止使用並檢查及修繕，完成後仍須由主管機關同意才重新開放，修完或換告示不是最後一道程序。",
+    "explanation": "第15點第一項把危害發生、停用處理和恢復開放分開。管理者應立即公告停止使用並檢查及修繕，完成後仍須由主管機關同意才重新開放，修完或換告示不是最後一道程序。",
+    "optionExplanations": [
+      "工程人員或家長不能取代主管機關權限",
+      "正確：符合重新開放的同意前提",
+      "自行判定不足以恢復開放",
+      "公告可告知狀態，不是同意程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 15 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2532",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2532,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "一兒童遊戲場管理單位屬消費者保護法的企業經營者，違規情節重大，且使用者有受重大損害之虞、情況危急。依第15點第二項，地方政府可採何措施？",
+    "options": [
+      "只可要求交下次自主檢查表，不能停止營業",
+      "由檢驗機構自己命業者停業即可",
+      "依法命其立即停止全部或部分營業，並在大眾傳播媒體公告相關違法資訊",
+      "只能等待實際發生重大損害才處理"
+    ],
+    "answer": 2,
+    "solution": "第15點第二項對企業經營者有嚴重違規而情況危急，並已造成或有重大損害之虞，允許地方政府依消費者保護法採立即停業及公告等保護措施。危急狀態不必等實際受傷才處理。",
+    "explanation": "第15點第二項對企業經營者有嚴重違規而情況危急，並已造成或有重大損害之虞，允許地方政府依消費者保護法採立即停業及公告等保護措施。危急狀態不必等實際受傷才處理。",
+    "optionExplanations": [
+      "把緊急處置誤作單純例行補件",
+      "權限由政府依法行使而非檢驗業者",
+      "正確：措施、權責及危急情境均符合",
+      "條文明列有重大損害之虞亦可處理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 15 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2533",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2533,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "一座適用第16點的新設兒童遊戲場規劃中，場域主管機關認為要先理解身心障礙兒童和家庭的實際需求。規範如何看待這種安排？",
+    "options": [
+      "規範禁止諮詢未成年人及其家長",
+      "只能在設施啟用後向廠商諮詢",
+      "由專家諮詢後便可免除全部備查",
+      "主管機關得在規劃設計上諮詢兒童、家長、相關專家及社區人士"
+    ],
+    "answer": 3,
+    "solution": "第16點自110年8月10日起設置的設施，容許場域主管機關就規劃和設計諮詢兒童、家長、專家及社區人士，以符合需求。諮詢與備查、檢驗的目的不同，不能互相替代。",
+    "explanation": "第16點自110年8月10日起設置的設施，容許場域主管機關就規劃和設計諮詢兒童、家長、專家及社區人士，以符合需求。諮詢與備查、檢驗的目的不同，不能互相替代。",
+    "optionExplanations": [
+      "規範明文容許諮詢兒童家長",
+      "諮詢面向不限於施工或營運廠商",
+      "設計參與不免除法定程序",
+      "正確：與規劃階段的參與對象及目的相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 16 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2534",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2534,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "兒童遊戲場擬引用歐洲區域性標準作為符合性依據。只問第6點是否把標準來源限定為國家標準，不判定個案符合性。何者正確？",
+    "options": [
+      "不是，規範也列國際、EN區域性與美國ASTM等標準來源",
+      "是，文字只列國家標準",
+      "是，只要採國外標準即全部不允許",
+      "不是，只要有外文產品說明就能取代全部法規"
+    ],
+    "answer": 0,
+    "solution": "第6點列舉相關法規及國家、國際、區域性與美國標準，沒有把可能的標準來源限制成只有國家標準。規範列出某種來源並非個案當然符合，也不能用產品型錄替代應適用要求。",
+    "explanation": "第6點列舉相關法規及國家、國際、區域性與美國標準，沒有把可能的標準來源限制成只有國家標準。規範列出某種來源並非個案當然符合，也不能用產品型錄替代應適用要求。",
+    "optionExplanations": [
+      "正確：來源不只單一標準體系",
+      "與條文並列多種來源不符",
+      "規範明列國際及其他體系",
+      "外文產品資料不是判定合規的通行證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 6 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2535",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2535,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "適用投保義務的私人兒童遊戲場覺得來客數不多，投保金額低於當地強制投保公共意外責任險自治條例所定下限。依第7點末項如何判斷？",
+    "options": [
+      "保險金額由設備廠商發票金額取代",
+      "不能只因已投保而認為合格，應符合適用的強制最低投保金額",
+      "有保單即合格，不必核對金額",
+      "來客少就自動免受金額下限限制"
+    ],
+    "answer": 1,
+    "solution": "第7點規範備查保險所須符合的最低金額，應核對中央法規或地方強制投保自治條例。題設明確有適用的地方最低要求，保單低於該額，不能只因已有保單文件就視為符合。",
+    "explanation": "第7點規範備查保險所須符合的最低金額，應核對中央法規或地方強制投保自治條例。題設明確有適用的地方最低要求，保單低於該額，不能只因已有保單文件就視為符合。",
+    "optionExplanations": [
+      "設備價格不是保險法定門檻",
+      "正確：正確區分有投保與達法定最低額",
+      "忽略保險金額條件",
+      "並無來客量少的假設例外"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 7 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2536",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2536,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "主管機關要釐清非機械兒童遊樂設施標準的制修訂及檢驗機構認證督導分工。依第5點第六款主要由誰掌理？",
+    "options": [
+      "私營遊戲場場館同業聯會",
+      "場地所在地管委會",
+      "經濟主管機關",
+      "營建主管機關一律負責所有標準與認證"
+    ],
+    "answer": 2,
+    "solution": "第5點第六款把非機械兒童遊樂設施標準的制定修訂，以及檢驗機構認證的督導管理，列在經濟主管機關權責。其他機關可能負責特定場域或建築管理，但不因此改變標準及認證分工。",
+    "explanation": "第5點第六款把非機械兒童遊樂設施標準的制定修訂，以及檢驗機構認證的督導管理，列在經濟主管機關權責。其他機關可能負責特定場域或建築管理，但不因此改變標準及認證分工。",
+    "optionExplanations": [
+      "同業聯會不是該款所定機關",
+      "場所管理不能取代機構認證的督導",
+      "正確：符合該款分工內容",
+      "場域與設施技術標準主管並非必然相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 5 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2537",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2537,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童遊戲場開放與管理",
+    "question": "室內兒童遊戲場已有急救用品，場館主管認為因此不用再安排員工事故傷害防制訓練。依第11點第三款何者正確？",
+    "options": [
+      "放置急救用品即完全免訓練",
+      "只有新進參與施工的工人需要接受防制教育",
+      "除非發生事故，管理單位不能辦訓練",
+      "管理單位仍應實施防制教育及相關訓練，以增進員工安全急救技能"
+    ],
+    "answer": 3,
+    "solution": "第11點把急救用品備置與人員能力養成列作不同管理事項。管理單位還須實施事故傷害防制教育及相關訓練，讓員工具備應變與急救技能，而非以設備的存在替代專人的訓練。",
+    "explanation": "第11點把急救用品備置與人員能力養成列作不同管理事項。管理單位還須實施事故傷害防制教育及相關訓練，讓員工具備應變與急救技能，而非以設備的存在替代專人的訓練。",
+    "optionExplanations": [
+      "備品與能力均需維持",
+      "條文以員工安全急救技能為重，不限施工人員",
+      "防制教育不以先發生事故為前提",
+      "正確：正確辨認管理單位的獨立訓練責任"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "兒童遊戲場設施安全管理規範",
+        "version": "112/11/17",
+        "officialNumber": "衛授家字第1120661180號",
+        "effective": "函明定自即日生效",
+        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "衛福部《兒童遊戲場設施安全管理規範》第 11 點（112/11/17 核定本）",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5YWS56ul6YGK5oiy5aC06Kit5pa95a6J5YWo566h55CG6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTc5NjMvMzE3MTI0MS9jNDJmMzFlOC01YzI3LTRlOTktYTdlNy0wYTM5OGNmNWFkZjcucGRm#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2147",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2147,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "後拉木牆：回復與受力途徑",
+    "question": "課堂比較一座搖擺式木牆的無黏結預力筋和另設可屈服消能件。按教具的機制分工，哪個配對最合理？",
+    "options": [
+      "預力筋與消能件方向若接近，就必須視為同一材料同一功能",
+      "預力筋提供回復趨勢，附加屈服件提供循環能量耗散",
+      "兩者只支承屋面自重，均與側向運動無關",
+      "屈服件保證絕對零殘餘位移，預力筋不參與回復"
+    ],
+    "answer": 1,
+    "solution": "受側向力時，試件容許接面張開而搖擺，無黏結預力筋在伸長後提供回復力矩；附加屈服件的循環非彈性變形耗散能量。兩項可同時作用，但不能把它們看成相同的力學功能。",
+    "explanation": "受側向力時，試件容許接面張開而搖擺，無黏結預力筋在伸長後提供回復力矩；附加屈服件的循環非彈性變形耗散能量。兩項可同時作用，但不能把它們看成相同的力學功能。",
+    "optionExplanations": [
+      "相同方向不代表材料定律或回復能力相同。",
+      "正確：分清可回復的預力作用和附加消能的目的。",
+      "兩構件都會參與此題的側向受力。",
+      "有耗能能力不能單獨保證任一工況零殘餘。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2148",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2148,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "後拉木牆：回復與受力途徑",
+    "question": "展示木牆的頂部承壓座收到兩支豎直無黏結筋的夾持力。位置距座中心線左、右各 0.20 m，兩筋分別為 65、45 kN。以右側位置為正，只求這兩個同向力合成後的作用線。",
+    "options": [
+      "中心線左約 36 mm",
+      "中心線右約 36 mm",
+      "恰在中心線上",
+      "中心線左 200 mm"
+    ],
+    "answer": 0,
+    "solution": "總豎力為 65+45=110 kN。對中心線的位置一階矩為 −65×0.20+45×0.20=−4.0 kN·m。除以總力得 −0.0364 m，即左約 36 mm；外部配置對稱仍可能有不對稱力值。",
+    "explanation": "總豎力為 65+45=110 kN。對中心線的位置一階矩為 −65×0.20+45×0.20=−4.0 kN·m。除以總力得 −0.0364 m，即左約 36 mm；外部配置對稱仍可能有不對稱力值。",
+    "optionExplanations": [
+      "正確：按兩支筋的實際力值及有號位置求合力線。",
+      "保留了大小但忽略左側的負號。",
+      "兩個位置對稱，但兩力大小不等。",
+      "只取較大筋力的位置，遺漏另一支參與。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2149",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2149,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "後拉木牆：回復與受力途徑",
+    "question": "木牆試件的預力筋若由初始 80 kN 隨接縫張開升至 100 kN，而其對當下壓縮接觸線的有效力臂同時由 0.45 m 降為 0.34 m。若只比較該筋分項回復矩，改後是怎樣？",
+    "options": [
+      "由 36 增成 45 kN·m",
+      "由 36 增成 43 kN·m",
+      "力增加 20 kN，所以回復矩也增加 20 kN·m",
+      "由 36 降成 34 kN·m"
+    ],
+    "answer": 3,
+    "solution": "應為每個工況配對其預力與當時力臂，原矩 80×0.45=36 kN·m，改後 100×0.34=34 kN·m。雖然拉力變大，但力臂縮短幅度可抵銷甚至超過這個效果。",
+    "explanation": "應為每個工況配對其預力與當時力臂，原矩 80×0.45=36 kN·m，改後 100×0.34=34 kN·m。雖然拉力變大，但力臂縮短幅度可抵銷甚至超過這個效果。",
+    "optionExplanations": [
+      "改後仍保留了原來 0.45 m 的力臂。",
+      "兩工況的指定力矩乘積不支持此數。",
+      "拉力與彎矩的量綱不同，不可直接共用增量。",
+      "正確：使用各時刻的力與實際矩臂相乘比較。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2150",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2150,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "後拉木牆：回復與受力途徑",
+    "question": "側推試驗發現預力木牆開縫時，受壓接觸線由牆底靠近中間移到一側。分析報表仍以牆底形心當成每個工況唯一的實際接觸線。何種判讀較合理？",
+    "options": [
+      "接觸作用線移動會使所有預力瞬間消失",
+      "若使用形心取矩便沒有必要列各個作用點",
+      "可用形心做固定取矩基準，但要保留實際接觸作用線的偏心與可能移動",
+      "只要形心容易計算，就必是所有壓力的作用線"
+    ],
+    "answer": 2,
+    "solution": "同一自由體可選一個方便且固定的參考線取矩，卻不能把真實反力位置直接替換成該參考線。接觸壓縮區在開縫時可偏移，須將其力臂及其他分項納入平衡。",
+    "explanation": "同一自由體可選一個方便且固定的參考線取矩，卻不能把真實反力位置直接替換成該參考線。接觸壓縮區在開縫時可偏移，須將其力臂及其他分項納入平衡。",
+    "optionExplanations": [
+      "接觸位置改變可以與預力同時存在。",
+      "即使基準固定，仍須用各作用點的垂直力臂。",
+      "正確：把取矩座標和實體受力位置分開。",
+      "形心是幾何位置，不是固定的接觸合力點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2151",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2151,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "後拉木牆：回復與受力途徑",
+    "question": "同一後拉木牆試件的無黏結筋，一個記錄項是筋材延伸量，另一項是牆腳遠端張開量。研究者宣告兩數在任何配置都完全相等。哪項適當？",
+    "options": [
+      "開縫存在時筋不可能伸長",
+      "不可直接等同，筋力線位置、錨座相對移動與牆的轉動會改變二者關係",
+      "只要都是毫米就一定相等",
+      "筋材伸長一律恰為牆端開縫的兩倍"
+    ],
+    "answer": 1,
+    "solution": "開縫量是選定接面位置的相對移動，筋材伸長取決於其兩固定點及有效長度的幾何。兩量即使單位相同，仍需用位置和方向換算，不能用某一位置量到的開口代替每根筋的變形。",
+    "explanation": "開縫量是選定接面位置的相對移動，筋材伸長取決於其兩固定點及有效長度的幾何。兩量即使單位相同，仍需用位置和方向換算，不能用某一位置量到的開口代替每根筋的變形。",
+    "optionExplanations": [
+      "搖擺開縫常可令無黏結筋伸長。",
+      "正確：接面相對位移和筋端間長度變化須按真實位置關聯。",
+      "同量綱不代表是同一物理測點。",
+      "缺少幾何及錨定資料，沒有固定倍數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2152",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2152,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "後拉木牆：回復與受力途徑",
+    "question": "一個示範無黏結預力筋穿在木牆內，筋與沿程木材不藉黏結共同變形，題設只有兩端錨座可靠傳力。查看從張拉筋到牆與基座的主要傳力，何者正確？",
+    "options": [
+      "應看兩端錨座進入結構的局部力流，不假定沿程每一處均傳相同黏結剪力",
+      "沿程無黏結表示端部也不可能傳力",
+      "由於筋在木牆內，整長必如膠合一樣鎖住",
+      "只查筋材顏色可知道端座壓力"
+    ],
+    "answer": 0,
+    "solution": "無黏結取消的是筋和周遭木材沿長持續的局部黏結相容，不代表端錨不能受力。指定的張力經端錨和適當承壓部位進入牆、基座，這些端部構造須獨立追查。",
+    "explanation": "無黏結取消的是筋和周遭木材沿長持續的局部黏結相容，不代表端錨不能受力。指定的張力經端錨和適當承壓部位進入牆、基座，這些端部構造須獨立追查。",
+    "optionExplanations": [
+      "正確：把沿程不黏結與端部確定傳力分別理解。",
+      "題設兩端有可靠錨固，不能刪去已指定的受力路徑。",
+      "筋所在空間不能保證與周圍材料黏結。",
+      "外觀和端座接觸壓力沒有直接對應。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2153",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2153,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "後拉木牆：回復與受力途徑",
+    "question": "同一示範牆有兩根無黏結筋。只假定兩根被同樣額外拉長 3 mm，筋的材料和有效截面相同；甲的有效自由長度 3 m、乙 6 m。兩筋的額外拉力大小比（甲：乙）為何？",
+    "options": [
+      "1：1",
+      "4：1",
+      "2：1",
+      "1：2"
+    ],
+    "answer": 2,
+    "solution": "兩筋的增量依理想關係 ΔP=EAΔL/L，給定 EA 和端到端伸長相同，拉力增量與自由長度成反比。甲有效自由長度為乙的一半，因此增量為乙的兩倍；原先各自的預力本題未指定。",
+    "explanation": "兩筋的增量依理想關係 ΔP=EAΔL/L，給定 EA 和端到端伸長相同，拉力增量與自由長度成反比。甲有效自由長度為乙的一半，因此增量為乙的兩倍；原先各自的預力本題未指定。",
+    "optionExplanations": [
+      "相同變形不代表不同自由長度下同力。",
+      "不是按長度平方反比。",
+      "正確：比的是相同伸長下的等效軸向剛度。",
+      "把較長的彈性筋誤判成較硬。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2154",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2154,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "後拉木牆：回復與受力途徑",
+    "question": "教學示範的木牆靠下緣接觸承壓，安裝人員用頂部鍍層織帶臨時和相鄰柱連住。後續循環測試欲驗證原設搖擺和回復能力。哪個問題優先看？",
+    "options": [
+      "臨時件未列在永久圖說，在任何試驗都不可能影響",
+      "只要試驗後會拆，無須記錄它在何時或何處起作用",
+      "只比較織帶和木牆表面顏色便足以決定",
+      "臨時織帶是否不當限制原允許位移或替試件分擔受力"
+    ],
+    "answer": 3,
+    "solution": "測試若包含未在原系統內的連接，可能增加限制或另建力路，造成量到的回復和殘餘不再代表原設牆體。臨時性指使用期間，不表示它在此期間內沒有機械作用。",
+    "explanation": "測試若包含未在原系統內的連接，可能增加限制或另建力路，造成量到的回復和殘餘不再代表原設牆體。臨時性指使用期間，不表示它在此期間內沒有機械作用。",
+    "optionExplanations": [
+      "未入永久圖不會阻止實體連接在試驗中傳力。",
+      "移除時間會影響可比的試驗工況。",
+      "配色不能反映臨時受力或拘束。",
+      "正確：先辨認試驗期間實際啟用的邊界。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2155",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2155,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "搖擺木牆：開縫與幾何相容",
+    "question": "示範木牆暫以剛體繞左牆趾小角度轉動，底接面兩端相距 1.8 m。若右端垂直開縫為 9.0 mm，忽略左端壓縮和滑移，轉角約多少？",
+    "options": [
+      "5.0 mrad",
+      "0.5 mrad",
+      "16.2 mrad",
+      "9.0 mrad"
+    ],
+    "answer": 0,
+    "solution": "小角度時，距轉動點的水平長度乘轉角近似相對抬升。題給轉角為 9/1800=0.005 rad，即 5.0 mrad。若牆趾也移動或壓縮，需另修正端部位移基準。",
+    "explanation": "小角度時，距轉動點的水平長度乘轉角近似相對抬升。題給轉角為 9/1800=0.005 rad，即 5.0 mrad。若牆趾也移動或壓縮，需另修正端部位移基準。",
+    "optionExplanations": [
+      "正確：以開縫除以實際接觸趾至開縫點的距離。",
+      "毫弧度轉換少了一個十倍。",
+      "誤以兩個長度相乘而非相除。",
+      "將毫米數直接當成轉角。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2156",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2156,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "搖擺木牆：開縫與幾何相容",
+    "question": "一塊試驗木牆高 3.2 m，當下小轉角為 0.006 rad。題設牆頂的水平位移由剛體轉動與沿底座的同向滑移相加，而底座滑移為 2.0 mm。忽略木牆內剪變形，牆頂水平位移約多少？",
+    "options": [
+      "19.2 mm",
+      "17.2 mm",
+      "2.0 mm",
+      "21.2 mm"
+    ],
+    "answer": 3,
+    "solution": "剛體轉動的頂部水平量約為 θH=0.006×3,200=19.2 mm。底部又向同方向滑了 2.0 mm，兩分項合計 21.2 mm；只拿全頂移量不能直接反推全部為搖擺轉動。",
+    "explanation": "剛體轉動的頂部水平量約為 θH=0.006×3,200=19.2 mm。底部又向同方向滑了 2.0 mm，兩分項合計 21.2 mm；只拿全頂移量不能直接反推全部為搖擺轉動。",
+    "optionExplanations": [
+      "只保留轉動，漏掉底部平移。",
+      "將同向的平移與轉動誤作抵銷。",
+      "只取底部滑動量，漏掉牆高上的轉動成分。",
+      "正確：先求轉動分量，再加題定底部平移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2157",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2157,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "搖擺木牆：開縫與幾何相容",
+    "question": "同一示範牆在左右兩個不同時刻分別向兩側搖擺。正向時右側開縫 12 mm、左趾保持接觸；反向時左側開縫 9 mm、右趾保持接觸。要說明某一側跨接介面的伸長行程，何項較合理？",
+    "options": [
+      "取兩次開縫的平均便可代表每個接件的行程",
+      "必須按該元件實際位於哪一側及各時刻的接觸狀態作比較",
+      "把 12 與 9 mm 加成同時發生的 21 mm 開縫",
+      "任何元件都需要雙側較大值的兩倍伸長"
+    ],
+    "answer": 1,
+    "solution": "左右開口發生於不同搖擺方向和不同接觸支點，不能當成同一時間同一位置的雙重開縫。要檢驗接件，需了解它在哪一側及相對運動方向、有效參考位置與自身狀態。",
+    "explanation": "左右開口發生於不同搖擺方向和不同接觸支點，不能當成同一時間同一位置的雙重開縫。要檢驗接件，需了解它在哪一側及相對運動方向、有效參考位置與自身狀態。",
+    "optionExplanations": [
+      "平均會掩蓋單側極值及元件位置。",
+      "正確：比較設備所在端與當時的接面運動。",
+      "兩筆是不同時刻、不同端的資料。",
+      "缺乏幾何和方向依據，不能固定倍增。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2158",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2158,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "搖擺木牆：開縫與幾何相容",
+    "question": "木牆開縫模型只允許接面在壓縮時傳法向反力。某步分析左側已開縫，但結果仍在這一段指定一個用來拉住木牆的接觸反力，未建任何跨接件。哪項模型檢核合理？",
+    "options": [
+      "只要總豎反力為正，任一接觸區都可受拉",
+      "將此段負值改成色彩標示即可維持平衡",
+      "該處單向接觸不應受拉，須修正有效接觸範圍或補辨實體力流",
+      "開縫越大，接觸越容易傳拉力"
+    ],
+    "answer": 2,
+    "solution": "依題設，在已開縫且無跨接的地方，原本的接觸不能提供把兩物體拉在一起的反力。即使整體垂直量相符，局部符號也需滿足單向接觸條件；如須拉力，應有別的實體連接。",
+    "explanation": "依題設，在已開縫且無跨接的地方，原本的接觸不能提供把兩物體拉在一起的反力。即使整體垂直量相符，局部符號也需滿足單向接觸條件；如須拉力，應有別的實體連接。",
+    "optionExplanations": [
+      "總量平衡不能代替逐處接觸條件。",
+      "出圖方式無法修正力學邊界。",
+      "正確：檢查局部接觸的物理可行性。",
+      "缺乏接觸也缺乏跨接時不能傳該拉力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2159",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2159,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "搖擺木牆：開縫與幾何相容",
+    "question": "試驗同一木梁柱接頭的上、下表面均布置量測計。某一刻，上表面可見開縫，下表面仍有壓合，且建模把接面當可開合。對該刻的轉動及支承，何者合適？",
+    "options": [
+      "兩處既屬同一接面，必在任何時候同時開口",
+      "上表面開縫表示下表面一定提供向上拉住力",
+      "下表面接觸時，此接頭不可能出現任何相對轉角",
+      "下表面仍可能作轉動接觸，上表面開縫不等於兩側都失去承載"
+    ],
+    "answer": 3,
+    "solution": "可開合界面的兩邊可因相對轉動而有不同狀態，一側張開，另一側仍保持承壓。接觸區仍可參與平衡，但不等於整面仍全接觸或能傳拉；也不能說一出現局部開口整條力流就失效。",
+    "explanation": "可開合界面的兩邊可因相對轉動而有不同狀態，一側張開，另一側仍保持承壓。接觸區仍可參與平衡，但不等於整面仍全接觸或能傳拉；也不能說一出現局部開口整條力流就失效。",
+    "optionExplanations": [
+      "搖擺正可能使兩側在同時出現不同狀態。",
+      "下表面承壓不等於可傳抗拉。",
+      "保留一側局部接觸並不禁止其他部分的相對轉動。",
+      "正確：按兩側各自的接觸與轉動關係讀圖。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2160",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2160,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "搖擺木牆：開縫與幾何相容",
+    "question": "教具的底部開縫靠單一卷尺記錄一個後退端的張開。若想同時區分整牆基底滑移和兩塊接面相對轉動，量測還應加入哪組資料？",
+    "options": [
+      "量木紋顏色是否一致，再推回轉角",
+      "接面兩端的開口讀值與底部相對基座的平行滑移，並同步記錄",
+      "只看牆頂標高的一張照片",
+      "只把單一垂直開縫值乘兩遍"
+    ],
+    "answer": 1,
+    "solution": "一個豎直開縫只說明某位置的局部量。接面多點開口有助辨認轉動及接觸，底座平行方向的相對量則用來辨認滑移。兩類變形要有方向和同時資料才能區分。",
+    "explanation": "一個豎直開縫只說明某位置的局部量。接面多點開口有助辨認轉動及接觸，底座平行方向的相對量則用來辨認滑移。兩類變形要有方向和同時資料才能區分。",
+    "optionExplanations": [
+      "外觀顏色和相對位移沒有直接關聯。",
+      "正確：兩種運動需量到各自對應方向及位置。",
+      "單一照片無法分離同時發生的基底分量。",
+      "增加一個未實測的倍數不會生出新證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2161",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2161,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "搖擺木牆：開縫與幾何相容",
+    "question": "為避免妨礙搖擺，木牆教具側面原留允許動作的間隙；新增隔間板跨過該處並固定在牆、柱兩邊。若目標是維持原側向模型，最應先核對什麼？",
+    "options": [
+      "固定兩側後只可能改變油漆列印顏色",
+      "結構牆材質不變，所以邊界亦一定不變",
+      "新增隔間是否限制相對轉動與平移、或載入未設計的實體路徑",
+      "隔間板稱作非結構就一定不能施加任何力"
+    ],
+    "answer": 2,
+    "solution": "「非結構」名稱不會防止固定於不同部位的板件受迫變形。當新增板跨越容移的接面，可能形成實體拘束、裂化或傳力旁路，使原先可動的模型不再代表現況；須查新構造。",
+    "explanation": "「非結構」名稱不會防止固定於不同部位的板件受迫變形。當新增板跨越容移的接面，可能形成實體拘束、裂化或傳力旁路，使原先可動的模型不再代表現況；須查新構造。",
+    "optionExplanations": [
+      "固定方式不是只有外觀效果。",
+      "邊界可以因附屬物改動而不同。",
+      "正確：核實接合是否跨越預期可動的界面。",
+      "非結構件仍可能在位移下施加意外反力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：具有邊柱的搖擺木牆開發與試驗",
+        "url": "https://ir.canterbury.ac.nz/items/bd3361fd-ccc6-4b45-8bf4-ee3863c51f58"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2162",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2162,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "搖擺木牆：開縫與幾何相容",
+    "question": "一個教具木牆支承線在相同載重時讀得兩個垂直感測值：左端向下嵌壓 1.5 mm，右端相對基座抬高 4.5 mm。兩值以同一固定基準，兩測點相距 1.50 m。只問兩端連線小角轉動大小。",
+    "options": [
+      "4 mrad",
+      "3 mrad",
+      "2 mrad",
+      "1 mrad"
+    ],
+    "answer": 0,
+    "solution": "取向上為正，兩測點相對垂直差為 +4.5−(−1.5)=6.0 mm。連線轉角為 6/1500=0.004 rad，約 4 mrad。忽略壓縮端同時下沉會低估實際兩點連線的轉動。",
+    "explanation": "取向上為正，兩測點相對垂直差為 +4.5−(−1.5)=6.0 mm。連線轉角為 6/1500=0.004 rad，約 4 mrad。忽略壓縮端同時下沉會低估實際兩點連線的轉動。",
+    "optionExplanations": [
+      "正確：保留一升一下的符號和實際點距。",
+      "只用右端抬升，誤以左端固定。",
+      "把兩個相反位移的大小相減。",
+      "只用左端下沉去近似全跨相對運動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2163",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2163,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "後拉木牆：循環與服役查驗",
+    "question": "在循環試驗中兩個木牆各在相同最大側向位移卸載，A 殘餘位移 2 mm，B 殘餘 7 mm。若要判讀當次卸載後的回到原位程度，只憑這些數字可得何項？",
+    "options": [
+      "A 的所有試驗階段必完全沒有損傷",
+      "A 當次回復較接近原位，但不能由殘餘量直接比較每圈耗能",
+      "B 當次回復較完全，因留在原位外的量較大",
+      "兩個試件的循環吸收能量必相同"
+    ],
+    "answer": 1,
+    "solution": "兩者從相同的最大位移卸載，殘餘值較小的 A 在這一筆較接近初始位置。但循環耗能須由全力–位移歷程判讀，殘留量沒有提供封閉面積或其他所有階段的損傷證據。",
+    "explanation": "兩者從相同的最大位移卸載，殘餘值較小的 A 在這一筆較接近初始位置。但循環耗能須由全力–位移歷程判讀，殘留量沒有提供封閉面積或其他所有階段的損傷證據。",
+    "optionExplanations": [
+      "一次較小殘餘不足以確定全歷程無損。",
+      "正確：限縮至所觀測的回復結果，另將耗能指標分開。",
+      "殘餘距原位越大，代表回復越不完全。",
+      "沒有每圈力、位移資料，不能由末端讀值判定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2164",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2164,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "後拉木牆：循環與服役查驗",
+    "question": "兩個後拉木牆試件在同一最大變位的卸載途中，同一變位點的回復矩分項各為 14 和 18 kN·m，而消能裝置在此刻的反向矩均為 15 kN·m。只取題給兩分項，比較何者當下有淨矩指向回中心？",
+    "options": [
+      "兩者都有同值淨回復矩",
+      "兩者此時皆向中心，因只要有預力即足夠",
+      "第二個，淨回復向為 3 kN·m",
+      "第一個，淨回復向為 1 kN·m"
+    ],
+    "answer": 2,
+    "solution": "以回中心作正方向，第一個的淨量 14−15=−1 kN·m，第二個 18−15=+3 kN·m。只在這個題定截面與時刻，第二個具有向中心的淨矩；當下結果不保證最後一定零殘留。",
+    "explanation": "以回中心作正方向，第一個的淨量 14−15=−1 kN·m，第二個 18−15=+3 kN·m。只在這個題定截面與時刻，第二個具有向中心的淨矩；當下結果不保證最後一定零殘留。",
+    "optionExplanations": [
+      "相同反向矩不會消除兩者回復矩的不同。",
+      "存在預力不能保證它能克服當時其他反向作用。",
+      "正確：把兩種相反分項的矩按同一正方向相減。",
+      "−1 表示題定方向下不是向中心。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2165",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2165,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "後拉木牆：循環與服役查驗",
+    "question": "某份後拉木牆試驗只附力–位移曲線的卸載歸零交點，未附整圈。若要比較每圈的實際能量耗散，為何仍須原完整紀錄？",
+    "options": [
+      "卸載歸零的點本身直接等於能量",
+      "只要峰值位移相同，圈形不同也必有完全相同耗能",
+      "將兩次交點的位移相乘就得到可比的能量",
+      "耗散與循環途徑的合計功相關，一個交點不代表整圈曲線所圍區域"
+    ],
+    "answer": 3,
+    "solution": "每圈耗散需用帶方向的力–位移歷程累積做功，在完整循環圖上反映為包圍面積大小。零力交點可說明某一階段的殘餘變位，但不提供其餘路徑或所圍面積。",
+    "explanation": "每圈耗散需用帶方向的力–位移歷程累積做功，在完整循環圖上反映為包圍面積大小。零力交點可說明某一階段的殘餘變位，但不提供其餘路徑或所圍面積。",
+    "optionExplanations": [
+      "一個位置沒有力乘位移的完整歷程和量綱。",
+      "同峰位移仍可能對應不同力及卸載回線。",
+      "兩個長度相乘也不是能量單位。",
+      "正確：分開回復至零力的位置和全圈能量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2166",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2166,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "後拉木牆：循環與服役查驗",
+    "question": "兩次木牆循環試驗以各自最大變位為基準量化殘餘比例。第一圈峰值 20 mm、殘餘 3 mm；第二圈峰值 40 mm、殘餘 4 mm。哪一圈依此指標的相對殘餘較小？",
+    "options": [
+      "第二圈，10% 小於 15%",
+      "第一圈，因 3 mm 小於 4 mm",
+      "第二圈，因 25% 小於約 33%",
+      "兩圈皆 10%"
+    ],
+    "answer": 0,
+    "solution": "依所指定義，每圈的殘餘比例都以自身峰值為分母。第一圈 3/20=15%，第二圈 4/40=10%；第二圈的絕對殘餘較大，卻占該圈峰值的比例較小。這不能獨立說明哪一圈耗能較大。",
+    "explanation": "依所指定義，每圈的殘餘比例都以自身峰值為分母。第一圈 3/20=15%，第二圈 4/40=10%；第二圈的絕對殘餘較大，卻占該圈峰值的比例較小。這不能獨立說明哪一圈耗能較大。",
+    "optionExplanations": [
+      "正確：以同圈自己的峰值計算可比較的無因次量。",
+      "這只比較絕對殘餘，非題定相對指標。",
+      "兩組百分率不符殘餘除以峰值的計算。",
+      "第一圈的比例不是 10%。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2167",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2167,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "後拉木牆：循環與服役查驗",
+    "question": "耗能試驗後，外掛金屬屈服件被更換了，木牆外觀看起來沒破壞。若要確認可再使用的條件，哪項證據最應另查？",
+    "options": [
+      "只須拍同一外觀角度照片即可確認所有預力值",
+      "木牆沒有倒塌，就保證原試驗每個功能都維持",
+      "牆趾接觸及承壓區、端錨和筋力等主要恢復與傳力部件的狀態",
+      "換上新消能件即自動證明其他所有構件完整"
+    ],
+    "answer": 2,
+    "solution": "更換可替換耗能件只處理了其中一項機制，不能證明預力、端部承壓和其他銜接均未受到影響。若要比較設備前後的恢復性能，仍須查看實際出力與接觸之路徑。",
+    "explanation": "更換可替換耗能件只處理了其中一項機制，不能證明預力、端部承壓和其他銜接均未受到影響。若要比較設備前後的恢復性能，仍須查看實際出力與接觸之路徑。",
+    "optionExplanations": [
+      "外觀照片無法單獨量知錨座與筋力。",
+      "未倒塌只表示特定狀況，非全部功能的證明。",
+      "正確：分別檢查能量耗散與主體回復的關鍵構造。",
+      "局部部件更新不是整座系統驗證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：具有邊柱的搖擺木牆開發與試驗",
+        "url": "https://ir.canterbury.ac.nz/items/bd3361fd-ccc6-4b45-8bf4-ee3863c51f58"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2168",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2168,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "後拉木牆：循環與服役查驗",
+    "question": "一件長時間監測木牆的試驗，預力筋初始 150 kN，穩定工況後量得 126 kN。若報表要寫相對於初始的預力下降比例，下列何者正確？",
+    "options": [
+      "84%",
+      "約 19.0%",
+      "24%",
+      "16%"
+    ],
+    "answer": 3,
+    "solution": "已知前後試驗讀值在可比基準，下降量為 150−126=24 kN。相對初始的下降比例是 24/150=0.16，即 16%。以現存筋力作分母得到的是另一種比例，不能當成初始折減。",
+    "explanation": "已知前後試驗讀值在可比基準，下降量為 150−126=24 kN。相對初始的下降比例是 24/150=0.16，即 16%。以現存筋力作分母得到的是另一種比例，不能當成初始折減。",
+    "optionExplanations": [
+      "此為剩餘預力相對起始的比例。",
+      "使用了後期的 126 kN 作分母。",
+      "24 是以 kN 表示的力差，不是百分率。",
+      "正確：扣前後差值並除初始量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：後拉木結構長期行為研究",
+        "url": "https://ir.canterbury.ac.nz/items/fe2b8e03-472d-4de2-bdac-ce3b5c9e26a9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2169",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2169,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "後拉木牆：循環與服役查驗",
+    "question": "持續監測顯示某組木牆的預力略降。工程報告只有兩筆筋力端值，沒有木材含水、接頭壓縮或錨座位移資料。若欲確定是否由「木材時效變形」單一引起，哪項最適當？",
+    "options": [
+      "補查木材環境與變形、錨座運動及筋力歷程，僅有起終值無法歸因",
+      "只憑兩筆預力就能精確分離所有長期原因",
+      "把同一筋力減量同時寫成每種原因的大小",
+      "若兩讀值差異小，任何儀器偏移都不必排除"
+    ],
+    "answer": 0,
+    "solution": "預力變化可由木材荷載下的時效與含水變化、錨固或鋼筋自身行為等共同造成。只有整體前後差值不能分離每一個可能來源，需以同步的多種觀測與量測校準檢查。",
+    "explanation": "預力變化可由木材荷載下的時效與含水變化、錨固或鋼筋自身行為等共同造成。只有整體前後差值不能分離每一個可能來源，需以同步的多種觀測與量測校準檢查。",
+    "optionExplanations": [
+      "正確：建立對照資料後才可辨認長期變化機制。",
+      "整體兩個端值不足以求多個未知分量。",
+      "同一變化即使涉及多因也不能重複歸為各原因全量。",
+      "差異小時反而有必要檢查是否落在量測不確定內。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：後拉木結構長期行為研究",
+        "url": "https://ir.canterbury.ac.nz/items/fe2b8e03-472d-4de2-bdac-ce3b5c9e26a9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2170",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2170,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "後拉木牆：循環與服役查驗",
+    "question": "循環試驗甲固定為同一變位幅度，乙改為變位幅度逐圈增加。若用每個試件「最後一圈的最大水平力」評斷兩者同一變位下的受力能力，哪項才是正確比較方法？",
+    "options": [
+      "若乙力值較大就證明甲較低的變位必然力更小",
+      "需取共同的變位歷程與工況比較，不能把兩種不同幅度最後一圈直接當等同",
+      "最後一圈都是最後，受力條件一定相同",
+      "只要兩次試驗用同一機器就可以任意比較"
+    ],
+    "answer": 1,
+    "solution": "試驗反應受變位幅度、循環歷程與受力基線影響。最後一圈代表相應各自的程序，不必是相同變位與歷程。要比較同一條件的反應，需由報告取可比循環層級或明示不可直接外推。",
+    "explanation": "試驗反應受變位幅度、循環歷程與受力基線影響。最後一圈代表相應各自的程序，不必是相同變位與歷程。要比較同一條件的反應，需由報告取可比循環層級或明示不可直接外推。",
+    "optionExplanations": [
+      "不同需求的單一峰力不能建立同條件的排序。",
+      "正確：把共同變位與加載歷史作為比較基準。",
+      "循環順序名稱不代表施加變形一致。",
+      "相同設備並不消除不同加載程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Canterbury：無黏結後拉搖擺木牆的原始循環試驗",
+        "url": "https://ir.canterbury.ac.nz/items/cc5aba24-942d-4454-8b15-59faf513f20b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
