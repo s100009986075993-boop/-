@@ -4119,5 +4119,4069 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2480",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2480,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面材料與施工查驗",
+    "question": "步道採透水互鎖混凝土塊鋪面。送來的塊材本身是實心，承包商說這與透水設計矛盾。應怎麼核對？",
+    "options": [
+      "核對單元間隙和開級配填縫石構成的入水通道",
+      "每塊磚都必須是連通孔隙混凝土",
+      "將各縫改以水泥漿封死",
+      "只要單塊吸水，塊與塊可緊密無縫"
+    ],
+    "answer": 0,
+    "solution": "這種單元鋪面可以使用實心預鑄塊，水主要由塊與塊之間預設的開口和透水填縫石進入。應查施工圖的接合構形、縫料和下面的開級配層，而不是以磚體有沒有連通孔來判定整組鋪面功能。",
+    "explanation": "這種單元鋪面可以使用實心預鑄塊，水主要由塊與塊之間預設的開口和透水填縫石進入。應查施工圖的接合構形、縫料和下面的開級配層，而不是以磚體有沒有連通孔來判定整組鋪面功能。",
+    "optionExplanations": [
+      "正確：說明整組入水路徑",
+      "混同連續澆置透水混凝土",
+      "會堵住指定入水縫",
+      "吸水不代替縫的入水機制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA，透水互鎖混凝土塊鋪面的施工與維護技術簡報 FHWA-HIF-19-021",
+        "url": "https://www.fhwa.dot.gov/pavement/concrete/pubs/hif19021.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2481",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2481,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面材料與施工查驗",
+    "question": "透水互鎖塊鋪面兩處打算都用 No. 8 石填縫，但新型面塊接縫窄，試填後顆粒大多卡在縫口而非進入。如何修正？",
+    "options": [
+      "用更粗石把縫口架高",
+      "試驗並送審能填達設計深度的洗淨較細開級配縫料",
+      "以普通細砂充滿直到平齊",
+      "用相同料再掃一層掩蓋空縫"
+    ],
+    "answer": 1,
+    "solution": "此時問題是現有粒徑和單元接縫不配合，顆粒架橋讓縫口看似有石，縫內卻未填實。應按規範以核准的較細洗淨開級配粒料試鋪，確認能落入縫內並維持孔隙，再據此調整施工。",
+    "explanation": "此時問題是現有粒徑和單元接縫不配合，顆粒架橋讓縫口看似有石，縫內卻未填實。應按規範以核准的較細洗淨開級配粒料試鋪，確認能落入縫內並維持孔隙，再據此調整施工。",
+    "optionExplanations": [
+      "加粗加重架橋",
+      "正確：同時解決粒徑和孔隙要求",
+      "一般細砂不是核准開級配縫料",
+      "覆蓋不能修復空縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA，透水互鎖混凝土塊鋪面示範施工規範 PAV-GSP-016-21",
+        "url": "https://www.cmha.org/?create-tek-pdf=1&filename=PAV-GSP-016-21&post_id=527647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2482",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2482,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面材料與施工查驗",
+    "question": "鋪面工程提議使用較細 No. 89 骨材代替原 No. 8 找平墊層；驗證會議只展示漂亮的磚縫樣板。還應檢查哪一機制？",
+    "options": [
+      "樣板外觀一樣即表示墊層可換",
+      "只核對兩種料是否由同一家運送",
+      "與下方基層的粒徑約束配合，避免上層料掉入大孔隙",
+      "比對兩料平均含水量相同即可"
+    ],
+    "answer": 2,
+    "solution": "墊層換料不只看與磚縫合不合，還涉及在開級配基層之上能否穩定承托。較細石若大量落入下層大孔隙，會改變墊層均勻性及界面狀態；應依規格查兩相鄰級配的相容及書面核准，不只看樣板色澤。",
+    "explanation": "墊層換料不只看與磚縫合不合，還涉及在開級配基層之上能否穩定承托。較細石若大量落入下層大孔隙，會改變墊層均勻性及界面狀態；應依規格查兩相鄰級配的相容及書面核准，不只看樣板色澤。",
+    "optionExplanations": [
+      "只驗外觀而漏了粒料界面",
+      "料源相同不能證明相容",
+      "正確：針對下承層的顆粒移動",
+      "平均含水與粒徑配合不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA，透水互鎖混凝土塊鋪面示範施工規範 PAV-GSP-016-21",
+        "url": "https://www.cmha.org/?create-tek-pdf=1&filename=PAV-GSP-016-21&post_id=527647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2483",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2483,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面材料與施工查驗",
+    "question": "透水互鎖鋪面找平軌拆除後留下兩條長槽，工作面未鋪塊。適合的施工查驗是什麼？",
+    "options": [
+      "讓面塊橫跨長槽後再壓",
+      "以泥土填平長槽",
+      "在長槽灌硬質砂漿固定板腳",
+      "用同類核准墊層石回填其軌槽、恢復整平面"
+    ],
+    "answer": 3,
+    "solution": "找平軌只是控制架尺高程的工具，不是成品留下的空溝。軌道抽離處應使用同樣的指定墊層石回填，避免讓面塊兩側有支承而中央架空，也不可另放泥土或砂漿形成顆粒和透水性不相同的條帶。",
+    "explanation": "找平軌只是控制架尺高程的工具，不是成品留下的空溝。軌道抽離處應使用同樣的指定墊層石回填，避免讓面塊兩側有支承而中央架空，也不可另放泥土或砂漿形成顆粒和透水性不相同的條帶。",
+    "optionExplanations": [
+      "會留下連續局部空隙",
+      "泥土會掩埋孔隙",
+      "硬砂漿不是配套墊料",
+      "正確：恢復支承及墊料一致性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA，透水互鎖混凝土塊鋪面示範施工規範 PAV-GSP-016-21",
+        "url": "https://www.cmha.org/?create-tek-pdf=1&filename=PAV-GSP-016-21&post_id=527647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2484",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2484,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面材料與施工查驗",
+    "question": "透水互鎖塊工程擬以本案美式示範規範送審料源。試驗報告只包含面磚耐久性，但已準備施作開級配基層。應另查哪類材料證據？",
+    "options": [
+      "基底與基層骨材的料源級配、孔隙與堆積性質資料",
+      "其他樓層砂漿色票",
+      "面磚型錄再影印一次",
+      "只查施工人員安全帽顏色"
+    ],
+    "answer": 0,
+    "solution": "面塊耐久性報告處理的是預鑄塊產品，不能代表下方粒料骨架具有核准粒徑及孔隙條件。在底層材料施作前應把料源與其篩分析、孔隙或堆積性質對上施工圖，避免地面已完成卻不能驗證哪一批粒材已被覆蓋。",
+    "explanation": "面塊耐久性報告處理的是預鑄塊產品，不能代表下方粒料骨架具有核准粒徑及孔隙條件。在底層材料施作前應把料源與其篩分析、孔隙或堆積性質對上施工圖，避免地面已完成卻不能驗證哪一批粒材已被覆蓋。",
+    "optionExplanations": [
+      "正確：補足面材以外的料源資料",
+      "不屬鋪面粒料審查",
+      "仍只是面磚資訊",
+      "不提供材料性質"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA，透水互鎖混凝土塊鋪面示範施工規範 PAV-GSP-016-21",
+        "url": "https://www.cmha.org/?create-tek-pdf=1&filename=PAV-GSP-016-21&post_id=527647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2485",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2485,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面材料與施工查驗",
+    "question": "透水互鎖鋪面在同一日需於不同時段送到兩種骨材，一種供面塊墊層，另一種供下方較粗基層。去化表只寫「透水石」會帶來什麼風險？",
+    "options": [
+      "只影響圖面顏色",
+      "無法用到料紀錄回扣使用層別及核准級配",
+      "基層較粗就必然可替代墊層",
+      "將所有料合成一堆最易查核"
+    ],
+    "answer": 1,
+    "solution": "此鋪面各骨材層分別有承托、相容級配及厚度要求。送審及到料紀錄若只留統稱，容易讓本要鋪在層底的粗料被拿去刮平小單元面塊，也無法在覆蓋後追溯。應逐料用對應層別、料源及核准級配標識。",
+    "explanation": "此鋪面各骨材層分別有承托、相容級配及厚度要求。送審及到料紀錄若只留統稱，容易讓本要鋪在層底的粗料被拿去刮平小單元面塊，也無法在覆蓋後追溯。應逐料用對應層別、料源及核准級配標識。",
+    "optionExplanations": [
+      "影響的是材料錯用而非圖色",
+      "正確：維持料源與實際安裝的連結",
+      "較粗不等同功能相同",
+      "混堆會破壞級配與追溯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA，透水互鎖混凝土塊鋪面示範施工規範 PAV-GSP-016-21",
+        "url": "https://www.cmha.org/?create-tek-pdf=1&filename=PAV-GSP-016-21&post_id=527647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2486",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2486,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面材料與施工查驗",
+    "question": "透水塊鋪面基層進料級配合格，攤鋪後現地卻有貯料卸至一處再推開所成的粗石聚集帶，何者最適當？",
+    "options": [
+      "試驗室合格，現地免查",
+      "再摻細粉填滿粗石孔隙",
+      "檢查現地離析，調整攤鋪工序及處理受影響帶",
+      "用塊材圖案把聚集帶遮起來"
+    ],
+    "answer": 2,
+    "solution": "料單驗的是取樣級配，不代表卸料和攤鋪未讓顆粒分群。出現粗料聚集帶時，應追查卸置與攤鋪造成的離析，核對局部與原配套級配的差異並調整工序；任意補粉或用面塊遮住都不還原基層。",
+    "explanation": "料單驗的是取樣級配，不代表卸料和攤鋪未讓顆粒分群。出現粗料聚集帶時，應追查卸置與攤鋪造成的離析，核對局部與原配套級配的差異並調整工序；任意補粉或用面塊遮住都不還原基層。",
+    "optionExplanations": [
+      "忽略現場不均勻",
+      "增加非核准細料",
+      "正確：針對離析的原因和結果",
+      "鋪面遮蔽不了基層異常"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA，透水互鎖混凝土塊鋪面的施工與維護技術簡報 FHWA-HIF-19-021",
+        "url": "https://www.fhwa.dot.gov/pavement/concrete/pubs/hif19021.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2487",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2487,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面材料與施工查驗",
+    "question": "已刮平的透水塊材墊層被其他廠商踩出足印，尚未上塊。哪個處置最合理？",
+    "options": [
+      "把足印當出水孔",
+      "面塊底下不能看見便可放行",
+      "先加密最上層填縫就不必整修",
+      "重整受擾墊層並管制人車再進入"
+    ],
+    "answer": 3,
+    "solution": "已刮平的均勻墊層是送面塊就位的直接支承。足印使局部厚度和表面高程變動，應在塊材覆蓋前修復並限制未經安排的人車通行；補上表面填縫石無法回復下面已被踩出的凹陷。",
+    "explanation": "已刮平的均勻墊層是送面塊就位的直接支承。足印使局部厚度和表面高程變動，應在塊材覆蓋前修復並限制未經安排的人車通行；補上表面填縫石無法回復下面已被踩出的凹陷。",
+    "optionExplanations": [
+      "不是詳圖排水安排",
+      "覆蓋只隱藏凹陷",
+      "填縫料不能整平下部",
+      "正確：直接恢復均勻支承面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA，透水互鎖混凝土塊鋪面示範施工規範 PAV-GSP-016-21",
+        "url": "https://www.cmha.org/?create-tek-pdf=1&filename=PAV-GSP-016-21&post_id=527647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2488",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2488,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面材料與施工查驗",
+    "question": "鋪面材報告把有定位突肋的透水互鎖塊「本體寬」和「凸肋最外寬」寫成同一值。施工放樣需使用哪種資料？",
+    "options": [
+      "向製造商釐清本體尺寸、凸肋量測範圍及核准縫寬",
+      "只用單塊最大外寬乘塊數",
+      "取兩個寬度算術平均",
+      "將所有定位突肋磨掉"
+    ],
+    "answer": 0,
+    "solution": "定位凸肋可能用來保留開口，但產品標示尺寸是否已含凸肋要與廠家確認。平面的拼接分格應按實際本體及設計接縫處理，若直接把最大外寬當成無縫本體尺寸，容易在邊界或預埋件處出現累積尺寸差。",
+    "explanation": "定位凸肋可能用來保留開口，但產品標示尺寸是否已含凸肋要與廠家確認。平面的拼接分格應按實際本體及設計接縫處理，若直接把最大外寬當成無縫本體尺寸，容易在邊界或預埋件處出現累積尺寸差。",
+    "optionExplanations": [
+      "正確：分辨產品尺寸與鋪設模距",
+      "最大外寬定義尚未核對",
+      "平均得不出實際工作尺寸",
+      "擅改造成配合與透水風險"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA，透水互鎖混凝土塊鋪面手冊第六版，施工章",
+        "url": "https://www.cmha.org/?create-tek-pdf=1&filename=PAV-MAN-001-26&post_id=572590"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2489",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2489,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面材料與施工查驗",
+    "question": "透水單元鋪面與鄰接密鋪硬地同標高，施工圖原有界線側向約束但被現場省掉。為何不能只靠高程驗收？",
+    "options": [
+      "兩種鋪面同標高即有互鎖",
+      "界線約束支撐側向穩定，與標高是不同功能",
+      "可用丈量一塊中心厚度代替",
+      "只因兩種鋪面顏色不同才需要約束"
+    ],
+    "answer": 1,
+    "solution": "邊界約束幫助維持塊材側向位置，防止鄰接區材料做法不同時面塊慢慢移開。兩種鋪面完工表面齊平只能說高程暫時一致，不能證明接界具圖定約束，尤其日後出現接縫變寬時仍需回到此處查驗。",
+    "explanation": "邊界約束幫助維持塊材側向位置，防止鄰接區材料做法不同時面塊慢慢移開。兩種鋪面完工表面齊平只能說高程暫時一致，不能證明接界具圖定約束，尤其日後出現接縫變寬時仍需回到此處查驗。",
+    "optionExplanations": [
+      "高程不形成側向承托",
+      "正確：點出兩項驗收功能",
+      "厚度不是接界證據",
+      "側向約束不是配色線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA，透水互鎖混凝土塊鋪面的施工與維護技術簡報 FHWA-HIF-19-021",
+        "url": "https://www.fhwa.dot.gov/pavement/concrete/pubs/hif19021.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2490",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2490,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面材料與施工查驗",
+    "question": "透水鋪面報告把墊層「攤鋪後、置放塊材前」的設計厚度 50 mm 用上面標高差驗層厚。若底面 1.385 m，刮平面 1.439 m，實測多少？",
+    "options": [
+      "4 mm",
+      "34 mm",
+      "54 mm",
+      "139 mm"
+    ],
+    "answer": 2,
+    "solution": "此題查的是墊層從下方完成基層到刮平頂面的距離，不是塊面完工交付標高。兩個同基準高程相減為零點零五四公尺，換算五十四毫米。判定與目標是否相符還需查該工程另約定的公差，不能只由名義厚度作整體驗收。",
+    "explanation": "此題查的是墊層從下方完成基層到刮平頂面的距離，不是塊面完工交付標高。兩個同基準高程相減為零點零五四公尺，換算五十四毫米。判定與目標是否相符還需查該工程另約定的公差，不能只由名義厚度作整體驗收。",
+    "optionExplanations": [
+      "只是與名義厚度差額",
+      "不符合差值",
+      "正確：同基準兩高程相減",
+      "將一個高程尾數當厚度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA，透水互鎖混凝土塊鋪面示範施工規範 PAV-GSP-016-21",
+        "url": "https://www.cmha.org/?create-tek-pdf=1&filename=PAV-GSP-016-21&post_id=527647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2491",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2491,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面材料與施工查驗",
+    "question": "透水互鎖塊施工樣板在直線段看似完整，但施工圖在集水井口有另定分格與塊材接界。是否可只用直線樣板核准井口排法？",
+    "options": [
+      "可以，圖案相同便任何節點都相同",
+      "可以，井口材質相同即通用",
+      "直線排法可忽略井口的切塊及收邊",
+      "不能，還要把鋪設縫線與固定設施界面列在核准圖核對"
+    ],
+    "answer": 3,
+    "solution": "規範要求鋪面送審圖標明接縫和固定設施的相對位置。直線樣板可以表現一般圖案，卻不能顯示排至井口附近的切塊、邊界或高程如何處理，不能免除對該特定接點的鋪裝圖審查。",
+    "explanation": "規範要求鋪面送審圖標明接縫和固定設施的相對位置。直線樣板可以表現一般圖案，卻不能顯示排至井口附近的切塊、邊界或高程如何處理，不能免除對該特定接點的鋪裝圖審查。",
+    "optionExplanations": [
+      "圖案一致不表示節點一致",
+      "井口材質無法定義切塊",
+      "漏掉最需核對的界面",
+      "正確：查明圖案落在固定設施的結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA，透水互鎖混凝土塊鋪面示範施工規範 PAV-GSP-016-21",
+        "url": "https://www.cmha.org/?create-tek-pdf=1&filename=PAV-GSP-016-21&post_id=527647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2492",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2492,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面材料與施工查驗",
+    "question": "透水單元步道在某位置故意把試驗環橫跨僅有一條特寬接縫，其他代表位置均未測。要報整段的表面入滲率，怎麼做較合理？",
+    "options": [
+      "納入分布在不同位置的測試，再依方案匯整",
+      "把單次高值套用全段",
+      "只依表面塊材吸水率換算",
+      "在同一縫反覆量並當多位置樣本"
+    ],
+    "answer": 0,
+    "solution": "表面入滲量測是局部資訊，結果受所取接縫配置及現地狀況影響。整段判讀應先依計畫選擇多個位置，保存點位與個別值並按規則匯整。重複量同一條特殊寬縫只能增進該點重複性，不能代表別處。",
+    "explanation": "表面入滲量測是局部資訊，結果受所取接縫配置及現地狀況影響。整段判讀應先依計畫選擇多個位置，保存點位與個別值並按規則匯整。重複量同一條特殊寬縫只能增進該點重複性，不能代表別處。",
+    "optionExplanations": [
+      "正確：增加空間代表性",
+      "單點不能外推",
+      "磚吸水試驗非面層入滲",
+      "同點重測未擴增代表範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1781/C1781M-21，透水單元鋪面表面入滲試驗用途",
+        "url": "https://store.astm.org/c1781_c1781m-21.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2493",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2493,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面材料與施工查驗",
+    "question": "新作透水互鎖塊鋪面要證明送審的單元與指定縫料組合。承包商卻用未填縫的示範板做入滲試驗。對結果最恰當的處理是？",
+    "options": [
+      "將未填料的高值套用所有完工區",
+      "按核准組合填入指定骨材，再測對應成品系統",
+      "把舊數值除以縫的數量即可換算",
+      "只要試板與外牆色票相同便可代表"
+    ],
+    "answer": 1,
+    "solution": "驗證某套單元鋪面時，表面入滲要反映實際鋪裝開口及其指定粒料。未填縫的展示板沒有成品的流通孔隙配置，因而不能代表核准組合；應在完成指定填縫的條件下重測，不可由接縫數作任意換算。",
+    "explanation": "驗證某套單元鋪面時，表面入滲要反映實際鋪裝開口及其指定粒料。未填縫的展示板沒有成品的流通孔隙配置，因而不能代表核准組合；應在完成指定填縫的條件下重測，不可由接縫數作任意換算。",
+    "optionExplanations": [
+      "驗錯系統構成",
+      "正確：重現實際指定組合",
+      "沒有此換算依據",
+      "外觀色與系統入滲不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1781/C1781M-21，透水單元鋪面表面入滲試驗用途",
+        "url": "https://store.astm.org/c1781_c1781m-21.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2494",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2494,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面完工與維護查驗",
+    "question": "透水互鎖鋪面指定復驗看同點改善幅度。某處清理前 180 mm/h、清理後 270 mm/h，事先約定至少提高 40%。判定如何？",
+    "options": [
+      "提高 33.3%，不合格",
+      "提高 90%，合格",
+      "提高 50%，合格",
+      "提高 150%，合格"
+    ],
+    "answer": 2,
+    "solution": "改善百分率要用增加值除以原值：二百七十減一百八十為九十，再除以一百八十得到百分之五十，達到合約設定的百分之四十。比較應以相同測點和可比條件進行，不能把絕對增加量直接寫成百分率。",
+    "explanation": "改善百分率要用增加值除以原值：二百七十減一百八十為九十，再除以一百八十得到百分之五十，達到合約設定的百分之四十。比較應以相同測點和可比條件進行，不能把絕對增加量直接寫成百分率。",
+    "optionExplanations": [
+      "拿清後值當分母",
+      "把九十毫米每小時當百分率",
+      "正確：增加量除以原值",
+      "把清後比例當增加比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA，透水互鎖混凝土塊鋪面的施工與維護技術簡報 FHWA-HIF-19-021",
+        "url": "https://www.fhwa.dot.gov/pavement/concrete/pubs/hif19021.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2495",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2495,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面完工與維護查驗",
+    "question": "步道局部堵塞到縫料內部，表面掃過後入滲仍未恢復。美國 FHWA 整治建議中，後續何者最切題？",
+    "options": [
+      "只掃除塊面最高處的灰",
+      "加深旁邊養護溝但不檢查縫",
+      "直接在舊堵塞料上補一層小石",
+      "評估吸除污染縫料、補潔淨料後復測"
+    ],
+    "answer": 3,
+    "solution": "表面掃除對鬆散垃圾有用，若污染已進入縫內，應依建議檢查吸除方式能否移出受污染填縫石。之後補回指定潔淨骨材、清乾淨表面並復驗入滲，才知道通水路徑是否恢復，而不是只看外面掃得是否乾淨。",
+    "explanation": "表面掃除對鬆散垃圾有用，若污染已進入縫內，應依建議檢查吸除方式能否移出受污染填縫石。之後補回指定潔淨骨材、清乾淨表面並復驗入滲，才知道通水路徑是否恢復，而不是只看外面掃得是否乾淨。",
+    "optionExplanations": [
+      "未取出深層堵塞物",
+      "沒處理確定問題位置",
+      "覆蓋不會清掉污染",
+      "正確：對應深層清理與功能復驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA，透水互鎖混凝土塊鋪面的施工與維護技術簡報 FHWA-HIF-19-021",
+        "url": "https://www.fhwa.dot.gov/pavement/concrete/pubs/hif19021.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2496",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2496,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面完工與維護查驗",
+    "question": "透水互鎖塊鋪面出現一排磚沿側邊外散，旁邊收邊件也已鬆動。修復計畫只把外散磚推回原位，還應要求什麼？",
+    "options": [
+      "查修約束邊件與相鄰面塊的重置",
+      "在每塊表面加黏貼色標",
+      "用灌水代替邊件固定",
+      "只切掉外散面塊伸出的部分"
+    ],
+    "answer": 0,
+    "solution": "面塊外散與邊件鬆動同位置，表面的移位可能只是側向約束失效的結果。若只推回面塊，鬆動的側邊仍會容許再移動；修復應先核實及恢復邊件功能，並依需要拆起相鄰面塊重置，復查縫和高程。",
+    "explanation": "面塊外散與邊件鬆動同位置，表面的移位可能只是側向約束失效的結果。若只推回面塊，鬆動的側邊仍會容許再移動；修復應先核實及恢復邊件功能，並依需要拆起相鄰面塊重置，復查縫和高程。",
+    "optionExplanations": [
+      "正確：處理再移動的原因",
+      "標籤不能恢復約束",
+      "灌水不是機械修復",
+      "切除可能擴大邊縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA，透水互鎖混凝土塊鋪面的施工與維護技術簡報 FHWA-HIF-19-021",
+        "url": "https://www.fhwa.dot.gov/pavement/concrete/pubs/hif19021.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2497",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2497,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面完工與維護查驗",
+    "question": "某鋪面契約規定鄰接集水入口的面塊應在入口頂上方 3 至 6 mm。現場面塊 48.312 m、入口 48.305 m，判定如何？",
+    "options": [
+      "低於入口 7 mm",
+      "高 7 mm，超過上限 1 mm",
+      "高 5 mm，在範圍內",
+      "差 0.7 mm，所以太低"
+    ],
+    "answer": 1,
+    "solution": "以面塊頂高程減入口頂高程為零點零零七公尺，也就是正七毫米，因此方向是面塊較高，但超過六毫米上限一毫米。本題只判施工契約的接界標高，不能由入口較低就推定任何高差都可接受。",
+    "explanation": "以面塊頂高程減入口頂高程為零點零零七公尺，也就是正七毫米，因此方向是面塊較高，但超過六毫米上限一毫米。本題只判施工契約的接界標高，不能由入口較低就推定任何高差都可接受。",
+    "optionExplanations": [
+      "把減法方向倒轉",
+      "正確：高差及超限同時正確",
+      "高差算少兩毫米",
+      "公尺轉毫米錯十倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA，透水互鎖混凝土塊鋪面示範施工規範 PAV-GSP-016-21",
+        "url": "https://www.cmha.org/?create-tek-pdf=1&filename=PAV-GSP-016-21&post_id=527647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2498",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2498,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面完工與維護查驗",
+    "question": "單元鋪面本案規定相鄰高低差須不大於 3 mm，且全段直尺偏差不大於 10 mm。一組相鄰塊高低差 4 mm，直尺測得最大值 7 mm。結果？",
+    "options": [
+      "兩項都通過",
+      "兩項都不通過",
+      "相鄰高差不通過但直尺偏差通過",
+      "兩量相加再與 10 mm 比較"
+    ],
+    "answer": 2,
+    "solution": "相鄰兩塊的邊口高差與較長基準線上的表面平整偏差代表不同尺度的問題。四毫米超過局部門檻，但七毫米未超過長尺門檻；應在紀錄上分列並修整局部高低差，而非取其中一項的合格取代另一項。",
+    "explanation": "相鄰兩塊的邊口高差與較長基準線上的表面平整偏差代表不同尺度的問題。四毫米超過局部門檻，但七毫米未超過長尺門檻；應在紀錄上分列並修整局部高低差，而非取其中一項的合格取代另一項。",
+    "optionExplanations": [
+      "忽略局部高低差",
+      "長尺項仍符合",
+      "正確：兩種查驗尺度分開判定",
+      "兩讀數不合併為同門檻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA，透水互鎖混凝土塊鋪面示範施工規範 PAV-GSP-016-21",
+        "url": "https://www.cmha.org/?create-tek-pdf=1&filename=PAV-GSP-016-21&post_id=527647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2499",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2499,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面完工與維護查驗",
+    "question": "有一條從庭院可通行道路延伸的透水互鎖鋪面，題設維護車會跨越收邊。切片相對全塊最小允許比例 1/3，面塊全長 240 mm，收邊切片 74 mm（同寬）。應怎麼判？",
+    "options": [
+      "須達 60 mm，已通過",
+      "須達 72 mm，已通過",
+      "須達 120 mm，少 46 mm",
+      "須達 80 mm，少 6 mm"
+    ],
+    "answer": 3,
+    "solution": "本題限定會被胎載跨過且切片與全塊同寬，所以長度比例等於面積比例。二百四十毫米除以三為八十毫米，目前七十四不足六毫米；應調整分格或邊部構成，不能單用施工方便做為保留短件理由。",
+    "explanation": "本題限定會被胎載跨過且切片與全塊同寬，所以長度比例等於面積比例。二百四十毫米除以三為八十毫米，目前七十四不足六毫米；應調整分格或邊部構成，不能單用施工方便做為保留短件理由。",
+    "optionExplanations": [
+      "把門檻當成四分之一",
+      "誤作百分之三十",
+      "誤採一半",
+      "正確：三分之一換算正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA，透水互鎖混凝土塊鋪面示範施工規範 PAV-GSP-016-21",
+        "url": "https://www.cmha.org/?create-tek-pdf=1&filename=PAV-GSP-016-21&post_id=527647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2500",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2500,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面完工與維護查驗",
+    "question": "透水塊鋪設水平線形以 15 m 兩端拉線檢查，圖定偏差不得超過 ±15 mm。量測某中段向左 17 mm，另一段向右 12 mm。如何認定？",
+    "options": [
+      "左偏處超限 2 mm，右偏處合格",
+      "左右可以互抵，只偏 5 mm",
+      "取兩值平均 14.5 mm，全段合格",
+      "向左一律不算偏差"
+    ],
+    "answer": 0,
+    "solution": "線形容許偏差是每個測點離基準線的絕對值。向左十七超過十五毫米，向右十二沒有超過，不能因另一點在相反方向就消去最大偏位。應紀錄個別位置及方向，使局部放樣有可修正依據。",
+    "explanation": "線形容許偏差是每個測點離基準線的絕對值。向左十七超過十五毫米，向右十二沒有超過，不能因另一點在相反方向就消去最大偏位。應紀錄個別位置及方向，使局部放樣有可修正依據。",
+    "optionExplanations": [
+      "正確：逐點比對絕對偏差",
+      "偏差方向不互抵",
+      "平均值掩蓋局部超限",
+      "左偏含在正負公差內"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA，透水互鎖混凝土塊鋪面示範施工規範 PAV-GSP-016-21",
+        "url": "https://www.cmha.org/?create-tek-pdf=1&filename=PAV-GSP-016-21&post_id=527647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2501",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2501,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面完工與維護查驗",
+    "question": "現地互鎖塊鋪設機已連同放置圖案排成一層，但樣板須確認下一層拼接的批次接界。先檢查什麼較適切？",
+    "options": [
+      "工班交來是機械件就無須查",
+      "確認出廠層組圖案與現場相鄰層的縫線續接",
+      "抽一次塊材重量即可",
+      "只比較機械的名義起吊速度"
+    ],
+    "answer": 1,
+    "solution": "機械鋪設可以搬運已排好圖案的一層，但層組和下一組相遇的走線及扣接仍須符合放樣鋪裝圖。工地樣板應把至少兩組放成實際相鄰狀態，核對跨批層的接界，而不是只看單層工廠排列整齊。",
+    "explanation": "機械鋪設可以搬運已排好圖案的一層，但層組和下一組相遇的走線及扣接仍須符合放樣鋪裝圖。工地樣板應把至少兩組放成實際相鄰狀態，核對跨批層的接界，而不是只看單層工廠排列整齊。",
+    "optionExplanations": [
+      "設備不保證跨層接界",
+      "正確：用相鄰實裝比對構形",
+      "重量與縫線連續不直接相關",
+      "速度是施工量而非圖案"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA，透水互鎖混凝土塊鋪面手冊第六版，施工章",
+        "url": "https://www.cmha.org/?create-tek-pdf=1&filename=PAV-MAN-001-26&post_id=572590"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2502",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2502,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面完工與維護查驗",
+    "question": "透水塊壓實第一輪完成後，幾處填縫石下降，塊材外觀仍平整。CMHA 施工規範示例的後續做法應為何？",
+    "options": [
+      "停止作業，外觀平整代表填縫完成",
+      "將低縫全改砂漿硬封",
+      "視需要補合格開級配料、掃除浮料，再按規定續做壓實",
+      "把多餘石粒留在面上讓人踩入"
+    ],
+    "answer": 2,
+    "solution": "第一輪壓實可能使鬆散縫料往更深處移動，塊面平整也不能證明設計接縫已填夠。規範安排檢查縫位、補合格料、清除表面散石並完成後續壓實，讓接縫填充和表面清潔分兩步驗收。",
+    "explanation": "第一輪壓實可能使鬆散縫料往更深處移動，塊面平整也不能證明設計接縫已填夠。規範安排檢查縫位、補合格料、清除表面散石並完成後續壓實，讓接縫填充和表面清潔分兩步驗收。",
+    "optionExplanations": [
+      "外觀無法反映深度",
+      "砂漿改變排水機制",
+      "正確：補縫與餘料清除缺一不可",
+      "可能造成行走風險且不當施工"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA，透水互鎖混凝土塊鋪面示範施工規範 PAV-GSP-016-21",
+        "url": "https://www.cmha.org/?create-tek-pdf=1&filename=PAV-GSP-016-21&post_id=527647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2503",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2503,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面完工與維護查驗",
+    "question": "交付透水塊鋪面時，初驗的入滲率合格。契約另約定半年後回訪查驗。該次要檢查什麼？",
+    "options": [
+      "只重印初驗報告",
+      "把較低的填縫料當成原設計免查",
+      "只核對現場景觀照",
+      "按回訪約定檢查縫料、損壞塊及沉陷高程"
+    ],
+    "answer": 3,
+    "solution": "初驗代表交付時性能，使用後縫石可能再沉實、個別面塊也可能裂損或局部下沉。回訪是一個新時點，應重新紀錄需補石、換塊或重整標高的區域；以前的測試結果不能替代目前路面的實地檢視。",
+    "explanation": "初驗代表交付時性能，使用後縫石可能再沉實、個別面塊也可能裂損或局部下沉。回訪是一個新時點，應重新紀錄需補石、換塊或重整標高的區域；以前的測試結果不能替代目前路面的實地檢視。",
+    "optionExplanations": [
+      "用舊資料無法反映變化",
+      "縫石下沉仍須查",
+      "景觀照沒有尺寸或構件狀態",
+      "正確：符合約定的回訪項目"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA，透水互鎖混凝土塊鋪面示範施工規範 PAV-GSP-016-21",
+        "url": "https://www.cmha.org/?create-tek-pdf=1&filename=PAV-GSP-016-21&post_id=527647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2504",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2504,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面完工與維護查驗",
+    "question": "透水塊鋪面本次按契約須使四點平均至少 850 mm/h，且每點至少 600 mm/h。測得 1,100、980、900、560 mm/h，判定如何？",
+    "options": [
+      "平均 885 已達標，但最末點不足，仍須處理",
+      "四點通過，因平均高於 850",
+      "平均為 735，且全部不通過",
+      "只刪除最低點即可改判合格"
+    ],
+    "answer": 0,
+    "solution": "四個讀數合計三千五百四十，除以四得八百八十五，平均符合。最末點五百六十仍低於題定單點下限；兩道契約門檻要分別通過，需標定該點並追查原因，而不能以平均或刪除讀數解除缺失。",
+    "explanation": "四個讀數合計三千五百四十，除以四得八百八十五，平均符合。最末點五百六十仍低於題定單點下限；兩道契約門檻要分別通過，需標定該點並追查原因，而不能以平均或刪除讀數解除缺失。",
+    "optionExplanations": [
+      "正確：平均與單點均有判讀",
+      "漏掉最低單點",
+      "平均算錯且前三點過單點門檻",
+      "無故剔除破壞代表性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1781/C1781M-21，透水單元鋪面表面入滲試驗用途",
+        "url": "https://store.astm.org/c1781_c1781m-21.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2505",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2505,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面完工與維護查驗",
+    "question": "戶外透水互鎖鋪面設觀測井與排出管，但局部測試已證明面層能入滲。交接時能不能省觀測井及排出端檢查？",
+    "options": [
+      "能，表面流入等於水已排出",
+      "不能，仍須查下方排水設施並保留觀測井的查驗功能",
+      "可以改只檢查封蓋顏色",
+      "把觀測井填實就無需監測"
+    ],
+    "answer": 1,
+    "solution": "表面入滲測試說明水進入鋪面的速度，未必能判斷孔隙蓄集後從哪裡排出或有沒有障礙。設計有下方排水管及觀測井時，在交接前應核對井與出口通暢、位置及檢視可及性，不可由表面合格推論整條排水路。",
+    "explanation": "表面入滲測試說明水進入鋪面的速度，未必能判斷孔隙蓄集後從哪裡排出或有沒有障礙。設計有下方排水管及觀測井時，在交接前應核對井與出口通暢、位置及檢視可及性，不可由表面合格推論整條排水路。",
+    "optionExplanations": [
+      "測試邊界不同",
+      "正確：查驗系統後端功能",
+      "顏色不證明通暢",
+      "填井會失去觀測功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA，透水互鎖混凝土塊鋪面的施工與維護技術簡報 FHWA-HIF-19-021",
+        "url": "https://www.fhwa.dot.gov/pavement/concrete/pubs/hif19021.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2506",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2506,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面完工與維護查驗",
+    "question": "透水單元鋪面和混凝土格孔鋪面都做工地入滲查驗。業主想用結果當作「預鑄塊本體的抗凍耐久數據」。應如何解釋？",
+    "options": [
+      "數值越大代表塊材越抗凍",
+      "把 mm/h 改成溫度單位即可",
+      "表面入滲量測與塊材凍融耐久是不同證據",
+      "同一塊材有孔隙，兩者就等效"
+    ],
+    "answer": 2,
+    "solution": "完成鋪面的表面入滲反映水通過實際單元、開口和縫料的表面行為，不是單塊材料經反覆凍融的抗損試驗。若契約要求產品耐久合格，另驗相應產品試驗報告；不能把容易入水與試件耐凍程度混成同一指標。",
+    "explanation": "完成鋪面的表面入滲反映水通過實際單元、開口和縫料的表面行為，不是單塊材料經反覆凍融的抗損試驗。若契約要求產品耐久合格，另驗相應產品試驗報告；不能把容易入水與試件耐凍程度混成同一指標。",
+    "optionExplanations": [
+      "透水量不推導抗凍等級",
+      "兩項量綱不同不可互換",
+      "正確：能清楚劃分兩份證據",
+      "孔隙存在不是等效驗證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1781/C1781M-21，透水單元鋪面表面入滲試驗用途",
+        "url": "https://store.astm.org/c1781_c1781m-21.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2507",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2507,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水互鎖塊鋪面完工與維護查驗",
+    "question": "同一條透水步道三年後可能修補。在完工入滲紀錄上，為了將來辨識同位置變化，特別應保留什麼？",
+    "options": [
+      "只留全部點位的平均一欄",
+      "只留施工公司電話",
+      "只留下同一天的雨勢",
+      "具有現地定位依據的試點圖及各點原始紀錄"
+    ],
+    "answer": 3,
+    "solution": "完工時記下每個點的可重定位基準、日期及個別結果，未來可在同一區位複測，比較清潔、磨耗或局部污染造成的變化。若只留下全段平均，即使數字日後變低也難以確定是否為相同位置或同一缺陷。",
+    "explanation": "完工時記下每個點的可重定位基準、日期及個別結果，未來可在同一區位複測，比較清潔、磨耗或局部污染造成的變化。若只留下全段平均，即使數字日後變低也難以確定是否為相同位置或同一缺陷。",
+    "optionExplanations": [
+      "平均會失去點位歷史",
+      "公司資訊不能定位",
+      "天候不足以重建試點",
+      "正確：可同點比對變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1781/C1781M-21，透水單元鋪面表面入滲試驗用途",
+        "url": "https://store.astm.org/c1781_c1781m-21.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2016",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2016,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "選型人員把一座屋頂乾式流體冷卻器誤填成開放式冷卻塔。它的設計工況不噴水、無冷凍循環，水或乙二醇溶液都留在封閉盤管。散熱的直接機制為何？",
+    "options": [
+      "靠溶液在外露填料上蒸發",
+      "液體經盤管把熱傳給由風機帶過盤管的室外空氣",
+      "把外氣直接送進機房並排走盤管內液體",
+      "藉壓縮冷媒造成低溫蒸發"
+    ],
+    "answer": 1,
+    "solution": "乾式流體冷卻器以封閉盤管和外氣交換熱，風機讓空氣流過盤管外部翅片。冷卻液不須接觸外氣、不以其蒸發換熱。因此與開放式冷卻塔以水向外氣蒸發的機理不同。",
+    "explanation": "乾式流體冷卻器以封閉盤管和外氣交換熱，風機讓空氣流過盤管外部翅片。冷卻液不須接觸外氣、不以其蒸發換熱。因此與開放式冷卻塔以水向外氣蒸發的機理不同。",
+    "optionExplanations": [
+      "沒有直接暴露的循環液填料。",
+      "正確：液體與空氣以間壁方式交換熱。",
+      "室外風不須進室內，也不帶出循環液。",
+      "題設沒有壓縮機冷媒循環。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：高效資料中心設備定義與乾式冷卻",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/fft_datacenter_learner.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2017",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2017,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "只有乾式盤管與風機，冷卻液入口 39°C、室外入風乾球 30°C、濕球 22°C。有人把離開盤管的水溫訂為 26°C，稱只要高於濕球便可達。哪項判斷合理？",
+    "options": [
+      "可以，因入口 39°C 已在 30°C 以上",
+      "可以，空氣風量足夠就能過乾球限制",
+      "不可以，乾式設備以入風乾球為熱沉，不能單靠它低於 30°C",
+      "取乾濕球平均 26°C 即為可達值"
+    ],
+    "answer": 2,
+    "solution": "純乾式單段熱交換的低溫熱沉是入風乾球，液體只能向較冷空氣放熱；在有效面積有限又有負荷的設備裡，出液溫通常仍高於入風。室外濕球較低不是乾式冷卻能到 26°C 的依據。",
+    "explanation": "純乾式單段熱交換的低溫熱沉是入風乾球，液體只能向較冷空氣放熱；在有效面積有限又有負荷的設備裡，出液溫通常仍高於入風。室外濕球較低不是乾式冷卻能到 26°C 的依據。",
+    "optionExplanations": [
+      "進液溫高只提供部分換熱推動力。",
+      "增加風量也不能讓較暖空氣把液體冷到比自身入口更低。",
+      "正確：不是以濕球作乾式換熱極限。",
+      "一般換熱理論沒有使用乾濕球算術平均。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL/DOE：乾式、熱虹吸及混合散熱實測",
+        "url": "https://www.energy.gov/sites/prod/files/2019/05/f63/data-center-water-efficiency-0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2018",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2018,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "廠商把乾式冷卻器逼近溫差定義為出液溫減入風乾球；機組入口液溫 37°C、出液 32°C、入風 28°C。選型表的逼近溫差及液側降溫幅度各是多少？",
+    "options": [
+      "4 K、5 K",
+      "5 K、4 K",
+      "9 K、4 K",
+      "4 K、9 K"
+    ],
+    "answer": 0,
+    "solution": "本題逼近溫差使用出液對入風的末端溫差，即 32−28＝4 K；液體同一側的前後溫差為 37−32＝5 K，才是液側降溫幅度。兩個數字分別描述設備對熱沉的接近程度與液體的冷卻量。",
+    "explanation": "本題逼近溫差使用出液對入風的末端溫差，即 32−28＝4 K；液體同一側的前後溫差為 37−32＝5 K，才是液側降溫幅度。兩個數字分別描述設備對熱沉的接近程度與液體的冷卻量。",
+    "optionExplanations": [
+      "正確：逼近值用出液對入風，液側溫降用入液對出液。",
+      "將兩個差值的含意對調。",
+      "9 K 是入液對入風，不是定義的逼近值。",
+      "9 K 不是液側入口與出口的差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL/DOE：乾式、熱虹吸及混合散熱實測",
+        "url": "https://www.energy.gov/sites/prod/files/2019/05/f63/data-center-water-efficiency-0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2019",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2019,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "屋頂的女兒牆升高後，氣象站乾球仍 29°C，但冷卻器兩個進氣面分別是 29°C 和 34°C，靠近排風的高溫面同時發生容量下降。最合理的第一項查核？",
+    "options": [
+      "先查排出的暖風是否回捲到入風面，並畫出現場溫度分布",
+      "改用遠方氣象站讀值，忽略進氣面溫度",
+      "只檢查循環液的顏色",
+      "把盤管裡的液體與外氣直接混合"
+    ],
+    "answer": 0,
+    "solution": "乾式機組容量和進氣條件有關，並非只看屋頂附近的代表外氣。若熱排風被圍擋、鄰機或側風導回吸入口，實際入風比氣象站熱，換熱推動力下降。量測與觀察應指向現場回流路徑。",
+    "explanation": "乾式機組容量和進氣條件有關，並非只看屋頂附近的代表外氣。若熱排風被圍擋、鄰機或側風導回吸入口，實際入風比氣象站熱，換熱推動力下降。量測與觀察應指向現場回流路徑。",
+    "optionExplanations": [
+      "正確：同屋頂不同入風溫是排風回流的重要線索。",
+      "機組經歷的是實際入風條件。",
+      "冷卻液顏色不能定位這種入風面溫差。",
+      "直接混合不是正常乾式機組改善方法。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EVAPCO 設備配置技術手冊：進排氣與回流",
+        "url": "https://www.evapco.com/sites/evapco.com/files/2020-04/eco-Air%20Equipment%20Layout%20Manual%20320A_%203.25.20%20%282%29.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2020",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2020,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "水乙二醇回圈測得質量流量 3.2 kg/s，題定混合物比熱 3.65 kJ/(kg·K)，乾式機組使液溫從 38 降至 33°C。忽略外管熱交換，熱排量約多少？",
+    "options": [
+      "11.68 kW",
+      "16.00 kW",
+      "66.88 kW",
+      "58.40 kW"
+    ],
+    "answer": 3,
+    "solution": "以液側能量平衡，熱排量等於質量流率乘該混合物比熱以及液側溫降。代入 3.2×3.65×（38−33）＝58.4 kJ/s，也就是 58.4 kW；不可直接以純水比熱代替題定混合物比熱。",
+    "explanation": "以液側能量平衡，熱排量等於質量流率乘該混合物比熱以及液側溫降。代入 3.2×3.65×（38−33）＝58.4 kJ/s，也就是 58.4 kW；不可直接以純水比熱代替題定混合物比熱。",
+    "optionExplanations": [
+      "只相乘流量和比熱，尚未乘 5 K。",
+      "忽略了冷卻液每公斤的比熱數值。",
+      "這不是使用題定比熱 3.65 的結果。",
+      "正確：3.2×3.65×5 等於 58.40 kW。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：高效資料中心設備定義與乾式冷卻",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/fft_datacenter_learner.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2021",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2021,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "設備商依純水條件提出乾式冷卻器壓損和容量，現場為防凍改用一定比例的乙二醇水溶液，流量設定不變。哪一項最值得要求重驗？",
+    "options": [
+      "只換設備名稱，計算不必修正",
+      "重算實際溶液物性下的容量與盤管、泵的壓損條件",
+      "只依顏色較深推斷傳熱必然較高",
+      "防凍濃度增加後，水泵流量保證會自動提高"
+    ],
+    "answer": 1,
+    "solution": "改變流體會改變比熱、黏度、密度等物性，可能同時影響液側換熱及阻力。故純水選型表不一定適用，應以題案濃度和實際溫度送交設備商重新驗算，並核對泵的可用流量和功率。",
+    "explanation": "改變流體會改變比熱、黏度、密度等物性，可能同時影響液側換熱及阻力。故純水選型表不一定適用，應以題案濃度和實際溫度送交設備商重新驗算，並核對泵的可用流量和功率。",
+    "optionExplanations": [
+      "名稱不是性能校正。",
+      "正確：物性變更須重查容量與水力條件。",
+      "顏色不能替代物性或設備曲線。",
+      "黏度改變並不保證泵在同一設定下流量上升。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：高效資料中心設備定義與乾式冷卻",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/fft_datacenter_learner.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2022",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2022,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "一套間接自然冷卻先由乾式機組把外環液冷卻，再用板式熱交換器把機房水降溫。題定設計入風 19°C，乾式機組出液比入風高 4 K；機房側出水又比外環入板換液溫高 2 K。不計配管溫升，機房側出水為何？",
+    "options": [
+      "17°C",
+      "21°C",
+      "23°C",
+      "25°C"
+    ],
+    "answer": 3,
+    "solution": "先從空氣 19°C 加上乾式機組的 4 K，外環送入板式熱交換器的液溫為 23°C。機房側又受到第二道交換的 2 K 逼近差限制，得到 25°C。兩設備串在同一傳熱鏈上，不能遺漏其中一道。",
+    "explanation": "先從空氣 19°C 加上乾式機組的 4 K，外環送入板式熱交換器的液溫為 23°C。機房側又受到第二道交換的 2 K 逼近差限制，得到 25°C。兩設備串在同一傳熱鏈上，不能遺漏其中一道。",
+    "optionExplanations": [
+      "溫差方向顛倒，乾式有負荷時不往乾球以下扣。",
+      "只把板換的逼近加在室外溫度，漏第一道。",
+      "這只是外環進板換溫度，非機房側輸出。",
+      "正確：19＋4＋2 等於 25°C。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 2024 高能效機房設計指引：散熱與自然冷卻",
+        "url": "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2023",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2023,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "乾式機組靠建築圍屏的設計需要符合廠家所列吸氣及檢修間距。建築圖把距離從機組中心線量到格柵，機電圖的必要間距則註明由盤管吸入口外緣量。審查應怎麼處理？",
+    "options": [
+      "兩份尺寸均以公分標註，因此可視為同一距離",
+      "重以廠商規定的設備外緣和障礙面為基準，並另核對檢修空間",
+      "只比機組平面中心距，其他尺寸不用",
+      "把造型格柵面寬加到間距便可滿足"
+    ],
+    "answer": 1,
+    "solution": "設備指定間距與通風及檢修動線相關，不能混用不同尺寸基準。平面圖應依實際吸氣面到障礙面的淨距判讀，並分辨進氣、排風及拆修服務面所需空間，不把形式相似的尺寸當同一值。",
+    "explanation": "設備指定間距與通風及檢修動線相關，不能混用不同尺寸基準。平面圖應依實際吸氣面到障礙面的淨距判讀，並分辨進氣、排風及拆修服務面所需空間，不把形式相似的尺寸當同一值。",
+    "optionExplanations": [
+      "相同單位不代表量測起訖相同。",
+      "正確：實際外緣到障礙的淨距才和要求對得上。",
+      "中心距不能證明單個面的淨空。",
+      "格柵尺寸不是必要淨距的替代量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EVAPCO 設備配置技術手冊：進排氣與回流",
+        "url": "https://www.evapco.com/sites/evapco.com/files/2020-04/eco-Air%20Equipment%20Layout%20Manual%20320A_%203.25.20%20%282%29.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2024",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2024,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "兩台同型乾式機組單機測試都達容量，但並列全開時熱排量低於預期。負載、液側分配與室外未受干擾乾球都已核對，下一步應優先補測哪一項？",
+    "options": [
+      "只查兩台獨立銘牌是否同色",
+      "把兩台獨立容量直接相加，視現場讀值無效",
+      "在全開及不同風向下，分別監測兩台吸入口是否受對方排風影響",
+      "按獨立試運轉時的固定風向寫報告即可"
+    ],
+    "answer": 2,
+    "solution": "同時排熱時，機組間空氣交互作用會和單機運轉不同；某台排出的熱風若進入另一台入風面，兩者的型錄額定條件即不再成立。應在同時運轉狀態核對吸入口溫度與風向，而非直接用單機值相加。",
+    "explanation": "同時排熱時，機組間空氣交互作用會和單機運轉不同；某台排出的熱風若進入另一台入風面，兩者的型錄額定條件即不再成立。應在同時運轉狀態核對吸入口溫度與風向，而非直接用單機值相加。",
+    "optionExplanations": [
+      "銘牌外觀不是運轉交互作用。",
+      "相加前須確認兩台各自仍在相同進氣條件。",
+      "正確：補測全開工況的相互熱風干擾。",
+      "單機的風況不能代表並機。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EVAPCO 設備配置技術手冊：進排氣與回流",
+        "url": "https://www.evapco.com/sites/evapco.com/files/2020-04/eco-Air%20Equipment%20Layout%20Manual%20320A_%203.25.20%20%282%29.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2025",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2025,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "甲案一般以風機純乾換熱，極端炎熱才噴水預冷入風；乙案全年不設噴霧或蒸發元件。年用水報告可否把兩案都當成全年零蒸發用水？",
+    "options": [
+      "不能；甲應另計濕輔助啟用時的用水，乙的純乾換熱本身不用噴水",
+      "能；只要液體走封閉盤管，所有外部處理也一定零耗水",
+      "能；水只是形成霧，不算消耗",
+      "不能；乙固定要以相同水量作蒸發散熱"
+    ],
+    "answer": 0,
+    "solution": "循環液是否封閉，和機組外部是否另外用水處理入風，是不同的水量邊界。甲在噴水輔助時可能消耗補水，應按運轉時數及設備資料估算；乙的散熱過程則不以蒸發水為必要。",
+    "explanation": "循環液是否封閉，和機組外部是否另外用水處理入風，是不同的水量邊界。甲在噴水輔助時可能消耗補水，應按運轉時數及設備資料估算；乙的散熱過程則不以蒸發水為必要。",
+    "optionExplanations": [
+      "正確：分開記純乾模式和水輔助模式。",
+      "封閉液回圈不妨礙外氣預冷設備另耗水。",
+      "蒸發掉的霧需要水源，仍有水量。",
+      "純乾的機制不需要這筆蒸發水。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL/DOE：乾式、熱虹吸及混合散熱實測",
+        "url": "https://www.energy.gov/sites/prod/files/2019/05/f63/data-center-water-efficiency-0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2026",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2026,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "自然冷卻方案要比較「整套切換前後電力」，量得壓縮機少 36 kW、新增屋頂風機 8 kW、外循環泵多 4 kW，其他功率相同，題設同一時段共同運轉。新方案的用電功率淨變化為何？",
+    "options": [
+      "減少 48 kW",
+      "減少 36 kW",
+      "減少 24 kW",
+      "增加 12 kW"
+    ],
+    "answer": 2,
+    "solution": "整套方案不能只算停掉壓縮機省下的功率：風機及循環泵均由同一控制邊界供電。把新增 8 和 4 kW 加回，得到 −36＋8＋4＝−24 kW；若計算整期電量還要乘對應工時。",
+    "explanation": "整套方案不能只算停掉壓縮機省下的功率：風機及循環泵均由同一控制邊界供電。把新增 8 和 4 kW 加回，得到 −36＋8＋4＝−24 kW；若計算整期電量還要乘對應工時。",
+    "optionExplanations": [
+      "把新增電力誤記為更多節電。",
+      "只列壓縮機，不是整套設備淨差。",
+      "正確：同工況各設備用電增減帶符號合計。",
+      "只算新增兩項，漏掉壓縮機節省。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 2024 高能效機房設計指引：散熱與自然冷卻",
+        "url": "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2027",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2027,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "紀錄將乾式設備省掉的冷卻塔補水全部等同整個設施節水，但同時加設了每週耗水的盤管外部清潔流程。報表應用什麼方式描述？",
+    "options": [
+      "明辨設備的散熱模式用水與維護用水邊界，分別計量後才可報總節水",
+      "無需列外部清潔用水，因不是散熱的流體",
+      "清潔用了水便代表乾式換熱也是蒸發式",
+      "只報電耗即可當作設施用水"
+    ],
+    "answer": 0,
+    "solution": "乾式換熱本身可不耗蒸發水，但設備清潔仍可能用水。若報表聲稱整個設施節水，監測邊界應含所有已變動的用水項，再按比較期與負載核對。這不會改變機組乾式運轉的分類。",
+    "explanation": "乾式換熱本身可不耗蒸發水，但設備清潔仍可能用水。若報表聲稱整個設施節水，監測邊界應含所有已變動的用水項，再按比較期與負載核對。這不會改變機組乾式運轉的分類。",
+    "optionExplanations": [
+      "正確：區分運轉與維護，再回到一致的總用水邊界。",
+      "對整個設施而言清潔仍有真實用水。",
+      "清潔方式不會改變散熱的物理機制。",
+      "電耗不能代替水量衡算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 2024 高能效機房設計指引：散熱與自然冷卻",
+        "url": "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2028",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2028,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "設計圖想在乾冷盤管風機的低速段接回中速段。趨勢顯示一過設定點便切換、數十秒後又反向切回，短時間內已多次。若目標是減少控制頻繁循環，哪一項最對題？",
+    "options": [
+      "設定適當的切入與切出溫差及最短維持時間，並驗證負載和液溫變化",
+      "同時把切入與切出門檻設為完全一樣且取消延時",
+      "用較遠的濕球與設備液溫之差直接切換、忽略實際運轉",
+      "以風機台數取代冷卻液回饋，任何工況都固定循環"
+    ],
+    "answer": 0,
+    "solution": "在設定點附近若進退共用一個門檻，感測波動就容易反覆更換轉速或級數。適當的切入、切出差和最短維持時間可抑制短循環，但仍應驗證排熱需求與液體溫度上限不會因此失守。",
+    "explanation": "在設定點附近若進退共用一個門檻，感測波動就容易反覆更換轉速或級數。適當的切入、切出差和最短維持時間可抑制短循環，但仍應驗證排熱需求與液體溫度上限不會因此失守。",
+    "optionExplanations": [
+      "正確：做出控制滯帶和持續時間，再按負荷驗證。",
+      "相同門檻和無延時容易使短循環持續。",
+      "濕球不是純乾設備的對應空氣基準。",
+      "僅用台數沒有依實際排熱工況回授。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 2024 高能效機房設計指引：散熱與自然冷卻",
+        "url": "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2029",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2029,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "同一套部分負載策略分先後兩段：A 段把乾式設備作板換預冷，由壓縮機補足；B 段機房散熱量與溫度皆可完全由乾式加板換滿足。能源監測如何標示兩段？",
+    "options": [
+      "兩段都列完全自然冷卻，因室外風機有開",
+      "兩段都列壓縮機全負荷，因仍接有冷凍機",
+      "A 標混合模式，B 無壓縮機運轉才標完全自然冷卻",
+      "A 必為零用電，B 則一定耗與壓縮模式相同的電"
+    ],
+    "answer": 2,
+    "solution": "部分自然冷卻仍須壓縮機承擔未由室外熱沉提供的冷量，與停用壓縮機而由自然冷卻滿足負荷不同。分類應以實際熱量與設備運轉狀態驗證；完全自然冷卻的風機、水泵仍可能用電。",
+    "explanation": "部分自然冷卻仍須壓縮機承擔未由室外熱沉提供的冷量，與停用壓縮機而由自然冷卻滿足負荷不同。分類應以實際熱量與設備運轉狀態驗證；完全自然冷卻的風機、水泵仍可能用電。",
+    "optionExplanations": [
+      "有風機運轉不能分辨壓縮機是否補冷。",
+      "系統接有設備不表示它在所有段落都運轉。",
+      "正確：A 是混合，B 實際無壓縮運轉才是完全自然冷卻。",
+      "兩段的輔助功率並非零，也未必相等。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 2024 高能效機房設計指引：散熱與自然冷卻",
+        "url": "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2030",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2030,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "一條通過屋頂室外乾式機組的液路，在寒潮前仍有些低點不能完全自然排水。操作方原擬停泵就算完成防凍作業，何者合理？",
+    "options": [
+      "停泵保證殘液不會結冰",
+      "只要機組不需蒸發，盤管就不會結冰",
+      "離線一晚的天氣不需納入",
+      "依室外凍結風險確認防凍液或可驗證的排空等保護，不能只停泵"
+    ],
+    "answer": 3,
+    "solution": "乾式說明的是熱排機制，並不代表管內沒有液體。停機時若暴露段仍留液，仍可能受凍；應依案內冬季條件、管路低點及廠家要求選擇有效防凍策略，並能核對實際覆蓋全部暴露段。",
+    "explanation": "乾式說明的是熱排機制，並不代表管內沒有液體。停機時若暴露段仍留液，仍可能受凍；應依案內冬季條件、管路低點及廠家要求選擇有效防凍策略，並能核對實際覆蓋全部暴露段。",
+    "optionExplanations": [
+      "不流動的殘液仍可凍結。",
+      "有封閉盤管就可能有需要保護的液體。",
+      "極端低溫時段正是保護條件之一。",
+      "正確：按實際液路和運轉狀態驗證保護。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：高效資料中心設備定義與乾式冷卻",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/fft_datacenter_learner.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2031",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2031,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "仿照閉式熱平衡做機組調試。同工況穩定量得液體帶走 68 kW，依空氣側質量流率和溫升估得 54 kW。題設已界定取樣邊界且風機熱未計入，兩邊仍相差大。哪項處理最合適？",
+    "options": [
+      "先核對兩側取樣是否同時、空氣流量與溫度分布，勿先以較高值宣稱達標",
+      "取較大值當實際容量，差額無須說明",
+      "把液側和空氣側數值相加作排熱量",
+      "容量應直接取兩值相乘"
+    ],
+    "answer": 0,
+    "solution": "穩定熱交換應在清楚邊界下有相稱的兩側熱流，明顯差距可能來自取樣不同時、排風不均、流量估算不準或遺漏熱項。應調查測試不確定度及溫度剖面，確認資料可信後再評估結果。",
+    "explanation": "穩定熱交換應在清楚邊界下有相稱的兩側熱流，明顯差距可能來自取樣不同時、排風不均、流量估算不準或遺漏熱項。應調查測試不確定度及溫度剖面，確認資料可信後再評估結果。",
+    "optionExplanations": [
+      "正確：把能量平衡作釐清量測誤差的依據。",
+      "較高值並非自動為真值或實際容量。",
+      "兩值描述同一熱傳，不可相加重複計入。",
+      "相乘沒有容量的物理量綱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：高效資料中心設備定義與乾式冷卻",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/fft_datacenter_learner.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2032",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2032,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "設計圖用密實裝飾屏遮住設備出風，估風量時卻用屏的平面總面積當有效開口。若要評估通風，文件應先補哪個資料？",
+    "options": [
+      "只增加設備名牌照",
+      "開放有效面積、格柵阻力及排風方向對照，避免把整個投影當通風",
+      "調大冷卻盤管裡的管徑就不必評估屏",
+      "以機房室內溫度代替屋頂的屏資料"
+    ],
+    "answer": 1,
+    "solution": "總投影面積包含實條、框架和其他遮蔽，不等於可通風面積。氣流穿越格柵還會有壓損，排風方向和擴散也可能遭擋回流；應蒐集實際自由面積與阻力，按設備配置整體核對。",
+    "explanation": "總投影面積包含實條、框架和其他遮蔽，不等於可通風面積。氣流穿越格柵還會有壓損，排風方向和擴散也可能遭擋回流；應蒐集實際自由面積與阻力，按設備配置整體核對。",
+    "optionExplanations": [
+      "照片可顯示外觀，不能量化自由面積及壓損。",
+      "正確：同時核對幾何阻塞、阻力與風路。",
+      "液側管徑不能解除空氣側障礙。",
+      "機房溫度不能重建格柵物理資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EVAPCO 設備配置技術手冊：進排氣與回流",
+        "url": "https://www.evapco.com/sites/evapco.com/files/2020-04/eco-Air%20Equipment%20Layout%20Manual%20320A_%203.25.20%20%282%29.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2033",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2033,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "一座乾式機組當前每小時可排熱 180 kWh。某瞬間機房要求排熱 210 kW，其他同工況條件不變；以一小時穩態且可補冷計，尚需補足幾 kW？",
+    "options": [
+      "390 kW",
+      "30 kWh/kW",
+      "21 kW",
+      "30 kW"
+    ],
+    "answer": 3,
+    "solution": "每小時排出 180 kWh，即該穩態熱排功率為 180 kW。機房要求 210 kW，因此需要其他設備再移除 30 kW。這裡比較的是同一期間功率，尚未涉及備援、壓縮機耗電或分項效率。",
+    "explanation": "每小時排出 180 kWh，即該穩態熱排功率為 180 kW。機房要求 210 kW，因此需要其他設備再移除 30 kW。這裡比較的是同一期間功率，尚未涉及備援、壓縮機耗電或分項效率。",
+    "optionExplanations": [
+      "負荷與既有能力應相減，不是兩數相加。",
+      "kWh/kW 是時間量綱，不是所問功率。",
+      "此數不是要求與現有能力的差。",
+      "正確：210−180 為 30 kW。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 2024 高能效機房設計指引：散熱與自然冷卻",
+        "url": "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2034",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2034,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "屋頂換氣口新增在乾式機組熱排風下游。即使機組自身的吸入口風溫保持正常，建築營運還要檢查哪個不同的界面？",
+    "options": [
+      "只查機組盤管防凍液顏色",
+      "若機組沒回流，就可保證所有空調外氣口都不受影響",
+      "檢查建築外氣口是否吸入機組排熱，兩處的受影響氣流路徑應分開查",
+      "用該換氣口的回水溫度確認排風"
+    ],
+    "answer": 2,
+    "solution": "屋頂機組不吸回自身暖風，不代表其排氣不會加熱鄰近的建築外氣。空調外氣取入口有獨立位置、風路與服務負荷，需配合不利風向或現場量測確認，避免額外增加建築空調負擔。",
+    "explanation": "屋頂機組不吸回自身暖風，不代表其排氣不會加熱鄰近的建築外氣。空調外氣取入口有獨立位置、風路與服務負荷，需配合不利風向或現場量測確認，避免額外增加建築空調負擔。",
+    "optionExplanations": [
+      "液體顏色無法描述熱排風擴散。",
+      "兩種入口不在同一位置，受影響程度可不同。",
+      "正確：分開查排熱到設備入風和到建築外氣口兩條路徑。",
+      "建築外氣口並沒有題定的回水溫度量測可取代分析。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EVAPCO 設備配置技術手冊：進排氣與回流",
+        "url": "https://www.evapco.com/sites/evapco.com/files/2020-04/eco-Air%20Equipment%20Layout%20Manual%20320A_%203.25.20%20%282%29.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2035",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2035,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "乾式流體冷卻器",
+    "question": "機房擬將「屋頂高溫日也能單靠乾式設備」作設計保證。最有用的資料組合是哪一項？",
+    "options": [
+      "只提交過渡季早晨的外氣平均值",
+      "提供本案設計入風工況、要求排熱量和出液溫度，並有實際流體與風機條件的性能資料",
+      "只證明設備是乾式，不用列排熱能力",
+      "用室外濕球代替實測入風乾球，所有工況一律較有利"
+    ],
+    "answer": 1,
+    "solution": "是否可在炎熱時獨立承擔負荷，必須把設計進氣、現場流體、要求散熱功率與出液目標一併對照設備曲線。不能把較冷季節的可行性移用或僅靠設備名稱斷定，也不要由濕球替代乾式進氣。",
+    "explanation": "是否可在炎熱時獨立承擔負荷，必須把設計進氣、現場流體、要求散熱功率與出液目標一併對照設備曲線。不能把較冷季節的可行性移用或僅靠設備名稱斷定，也不要由濕球替代乾式進氣。",
+    "optionExplanations": [
+      "較涼早晨不能代表最不利高溫時。",
+      "正確：需求和設備能力須在相同工況逐項對齊。",
+      "設備分類不等於有足夠效能。",
+      "濕球不是無噴水乾式盤管熱沉的對應值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 2024 高能效機房設計指引：散熱與自然冷卻",
+        "url": "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2398",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2398,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "園管局自行興建的園區建築物即將招租，草擬公告已列租金、資格及用途，卻未寫可引進的產業類別。依自行興建建築物租售辦法第3條如何判斷？",
+    "options": [
+      "應補列容許引進的產業類別",
+      "有寫用途即免列產業類別",
+      "可等簽約後再公告產業類別",
+      "此項公告僅出售才需要"
+    ],
+    "answer": 0,
+    "solution": "第3條把建物標示、用途、限制與可引進產業分開列為應公告項目。了解空間用途不能完全代替判斷申請企業所營業務是否適用，所以即使公告已有租金及資格，也須補足產業類別。",
+    "explanation": "第3條把建物標示、用途、限制與可引進產業分開列為應公告項目。了解空間用途不能完全代替判斷申請企業所營業務是否適用，所以即使公告已有租金及資格，也須補足產業類別。",
+    "optionExplanations": [
+      "正確：為獨立公告義務",
+      "空間用途和引進產業不同",
+      "不能把應公告資訊延至簽約後",
+      "出租與出售均在本條範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法第 3 條（民國 114/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050020&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2399",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2399,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "某事業預訂承購園管局自行興建的園區建築物，出售價金為2,400萬元。依該租售辦法第4條，預約金應繳多少？",
+    "options": [
+      "600萬元",
+      "120萬元",
+      "240萬元",
+      "48萬元"
+    ],
+    "answer": 1,
+    "solution": "第4條就承租和承購給不同的預約金基準。這件是承購，按出售價金的百分之五計，而非使用承租面積或月租金；2,400萬元乘0.05等於120萬元。",
+    "explanation": "第4條就承租和承購給不同的預約金基準。這件是承購，按出售價金的百分之五計，而非使用承租面積或月租金；2,400萬元乘0.05等於120萬元。",
+    "optionExplanations": [
+      "與法定5%不符",
+      "正確：購屋價乘5%正確",
+      "誤用10%",
+      "誤用2%"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法第 4 條（民國 114/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050020&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2400",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2400,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "甲繳存園管局自建建物預約金後，未於期限內提出投資案；乙投資案已核准並收到核配通知，但無理由展延，逾期未簽約。預約金效果何者正確？",
+    "options": [
+      "甲乙均退",
+      "甲不退、乙退",
+      "甲無息退還，乙不予退還，兩標的均不再保留",
+      "甲乙均不退"
+    ],
+    "answer": 2,
+    "solution": "園管局自建租售辦法第4條及第5條對兩階段逾期設不同效果。未在預約後提出投資案，標的不保留但預約金無息退回；已進到投資核准、通知核配階段，無展延而逾期未簽約則不退。",
+    "explanation": "園管局自建租售辦法第4條及第5條對兩階段逾期設不同效果。未在預約後提出投資案，標的不保留但預約金無息退回；已進到投資核准、通知核配階段，無展延而逾期未簽約則不退。",
+    "optionExplanations": [
+      "乙在核配後逾期不能退",
+      "把甲乙效果對調",
+      "正確：正確按程序階段區分兩個效果",
+      "甲仍有無息退回的明文"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法第 5 條（民國 114/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050020&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2401",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2401,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "承購園管局自建建物者想換購同一科技產業園區的另一戶，從未申請更換且尚未取得所有權移轉同意函。依第5條，何者正確？",
+    "options": [
+      "應在所有權移轉登記後以口頭提出",
+      "以租賃契約簽訂日作為購屋案件唯一截止日",
+      "取得該同意函後仍可不限次更換",
+      "應於發給該同意函前以書面提出，換購限一次"
+    ],
+    "answer": 3,
+    "solution": "第5條將換租和換購時點分開。承租以簽租約前為限，承購看所有權移轉同意函發給前，兩者都要用書面，並各有一次限制；售價有差額時並非維持原預約金不變。",
+    "explanation": "第5條將換租和換購時點分開。承租以簽租約前為限，承購看所有權移轉同意函發給前，兩者都要用書面，並各有一次限制；售價有差額時並非維持原預約金不變。",
+    "optionExplanations": [
+      "超過截止且形式不符",
+      "用錯承租案件的截止點",
+      "已過時點也無不限次規定",
+      "正確：符合承購的時點、形式與次數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法第 5 條（民國 114/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050020&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2402",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2402,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "園管局自建建築的租約月租3萬元，雙方於契約訂擔保金9萬元。本題僅問114年修正後第6條是否要求一律壓回6萬元。",
+    "options": [
+      "否，契約得另定高於二個月租金的金額",
+      "是，二個月是不得變動的上限",
+      "是，只能改成一個月不能提高",
+      "否，因第6條已刪除全部擔保要求"
+    ],
+    "answer": 0,
+    "solution": "第6條以兩個月租金為基準，也容許契約另定擔保方式或高於兩個月租金的金額。此處基準為6萬元，契約訂9萬元，不能僅因高於基準就說違反第6條。",
+    "explanation": "第6條以兩個月租金為基準，也容許契約另定擔保方式或高於兩個月租金的金額。此處基準為6萬元，契約訂9萬元，不能僅因高於基準就說違反第6條。",
+    "optionExplanations": [
+      "正確：新版明定得以契約提高",
+      "漏掉修正後的約定例外",
+      "條文並非只容許降低",
+      "擔保規範仍存在"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法第 6 條（民國 114/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050020&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2403",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2403,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "園管局自建建物租賃契約依法辦理公證，公證費共4,800元。依第6條雙方如何分擔？",
+    "options": [
+      "出租人負擔三分之二",
+      "各負擔2,400元",
+      "承租人負擔全部",
+      "園管局負擔全部"
+    ],
+    "answer": 1,
+    "solution": "第6條要求租賃契約公證，並把所需費用平均分給契約雙方。4,800元除以二等於2,400元，不可因一方是行政機關，或由一方提出承租申請，就推論費用全由另一方承擔。",
+    "explanation": "第6條要求租賃契約公證，並把所需費用平均分給契約雙方。4,800元除以二等於2,400元，不可因一方是行政機關，或由一方提出承租申請，就推論費用全由另一方承擔。",
+    "optionExplanations": [
+      "三分之二不是平均比例",
+      "正確：平均分擔且算式正確",
+      "提出承租不是全額負擔的依據",
+      "機關身分不代表包辦費用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法第 6 條（民國 114/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050020&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2404",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2404,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "擬出售園管局自行興建的園區建物，承辦草稿引舊資料稱只要按成本直接定價。依現行第7條，價格如何決定？",
+    "options": [
+      "必須由租客或買家投票表決",
+      "只要小組評定，不必再由機關核定",
+      "由園管局或分局成立價格評議小組評定後，再由園管局或分局核定",
+      "由單一承辦依舊成本公式立即公告"
+    ],
+    "answer": 2,
+    "solution": "民國 114 年的修正將建築物租金和售價的定價，明定先由價格評議小組評定，再由園管局或分局核定。不能沿用舊版成本說法，省略新法指定的價格審議與核定兩個步驟。",
+    "explanation": "民國 114 年的修正將建築物租金和售價的定價，明定先由價格評議小組評定，再由園管局或分局核定。不能沿用舊版成本說法，省略新法指定的價格審議與核定兩個步驟。",
+    "optionExplanations": [
+      "申請人不是價格評議核定機關",
+      "漏掉機關核定的法定程序",
+      "正確：評定與核定的角色及順序正確",
+      "成本資訊不能取代新程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法第 7 條（民國 114/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050020&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2405",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2405,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "承租園管局自建園區辦公空間者在租賃期間無違約，擬繼續承租。依第8條，何種提出方式符合？",
+    "options": [
+      "租約結束後口頭確認即續租",
+      "租期屆滿不論是否申請均自動續租",
+      "一般租賃不能申請續租",
+      "租期屆滿前三個月以書面提出續租申請"
+    ],
+    "answer": 3,
+    "solution": "第8條使未違反租約的承租人在指定時點提出書面續租申請，續租並不因契約期滿自然發生。這一題問的是當事人的提出方式，不代表只要送件就必定獲准。",
+    "explanation": "第8條使未違反租約的承租人在指定時點提出書面續租申請，續租並不因契約期滿自然發生。這一題問的是當事人的提出方式，不代表只要送件就必定獲准。",
+    "optionExplanations": [
+      "期滿後口頭提出不合指定程序",
+      "欠缺申請不發生條文明定的程序",
+      "條文明文提供申請途徑",
+      "正確：符合無違約條件的書面申請時點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法第 8 條（民國 114/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050020&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2406",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2406,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "園管局自建建物短期臨時出租，原期間6個月，已兩次各展延2個月，合計10個月。承租方想再展延1個月，僅依第9條如何判斷？",
+    "options": [
+      "不能，雖累計未滿一年，展延次數已到上限",
+      "可以，只要總期間未超過一年",
+      "可以，只要第三次展延少於半數原租期",
+      "原租期不能達到6個月，所以首次租賃即不合規"
+    ],
+    "answer": 0,
+    "solution": "第9條同時限制臨時租用初期最長六個月，展延最多兩次且不得超過一年。6＋2＋2為10個月，不是累計期限先用完，而是已經用完兩次展延額度，因此不能提出第三次展延。",
+    "explanation": "第9條同時限制臨時租用初期最長六個月，展延最多兩次且不得超過一年。6＋2＋2為10個月，不是累計期限先用完，而是已經用完兩次展延額度，因此不能提出第三次展延。",
+    "optionExplanations": [
+      "正確：次數與期間要同時符合",
+      "漏考量次數",
+      "沒有小於原租期一半的例外",
+      "最長六個月包含六個月"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法第 9 條（民國 114/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050020&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2407",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2407,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "一件園管局自建建物分期承購案，買方已繳一部分價款但逾下期繳款期限未付款。依第10條如何處理既有付款？",
+    "options": [
+      "原預約金無息退還，但分期款不退",
+      "視同放棄承購，分期已繳價款無息退還，原預約金不退",
+      "兩筆都一律沒收",
+      "兩筆都須加利息退回"
+    ],
+    "answer": 1,
+    "solution": "第10條分清分期繳交的價款和預約金。逾期沒有按期繳款時視同放棄承購，先前分期繳交的價款有無息退還的安排，但原本繳交的預約金不在這項退還範圍內。",
+    "explanation": "第10條分清分期繳交的價款和預約金。逾期沒有按期繳款時視同放棄承購，先前分期繳交的價款有無息退還的安排，但原本繳交的預約金不在這項退還範圍內。",
+    "optionExplanations": [
+      "把兩種給付的效果對調",
+      "正確：金錢性質與不同退款效果均正確",
+      "忽略分期價款可無息退回",
+      "預約金不得退，且分期款不加利息"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法第 10 條（民國 114/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050020&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2408",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2408,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "甲公司依公司法成立，確有辦公室開發租售項目，實收資本額正好新臺幣5,000萬元。只看投資興建及租售辦法第2條定義，何者正確？",
+    "options": [
+      "有營業項目即可，不核對實收資本額",
+      "園區投資只受理財團法人",
+      "符合公司型公民營事業的門檻，仍須另經專案審查",
+      "須嚴格超過5,000萬元才符合"
+    ],
+    "answer": 2,
+    "solution": "第2條公司路徑同時檢驗依法設立、相關營業項目以及實收資本額至少五千萬元。題設資本額恰等法定下限，且有相關項目，但符合身分定義尚不等於已核准興建。",
+    "explanation": "第2條公司路徑同時檢驗依法設立、相關營業項目以及實收資本額至少五千萬元。題設資本額恰等法定下限，且有相關項目，但符合身分定義尚不等於已核准興建。",
+    "optionExplanations": [
+      "忽略實收資本額要件",
+      "條文同時納入符合條件的公司",
+      "正確：「以上」含門檻本數",
+      "誤把以上讀成超過"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 2 條（民國 112/11/06 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050022&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2409",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2409,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "有公民營事業想主動提案興建科技產業園區建物。依投資興建及租售辦法第3條，是否只能等政府公開徵求？",
+    "options": [
+      "是，自行申請是禁止的",
+      "不是，直接動工即表示自行申請",
+      "是，只有所有既有租客共同申請才可例外",
+      "不是，得自行申請投資興建，也另有機關公開徵求的路徑"
+    ],
+    "answer": 3,
+    "solution": "第3條並列民間或公營事業自行申請和主管園區機關公開徵求兩條路徑。自行申請是提出投資案的來源，不能理解成可免審查、免簽約或在取得必要建築許可前先行施工。",
+    "explanation": "第3條並列民間或公營事業自行申請和主管園區機關公開徵求兩條路徑。自行申請是提出投資案的來源，不能理解成可免審查、免簽約或在取得必要建築許可前先行施工。",
+    "optionExplanations": [
+      "漏掉自行申請的明文",
+      "自行申請不等於自行動工",
+      "沒有全體租客例外條款",
+      "正確：正確區分兩條提案路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 3 條（民國 112/11/06 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050022&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2410",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2410,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "某公司已備投資興建計畫書的施工監造、配置及財務段落，但沒有交代興建後如未能出租或出售要怎麼管理。依第4條該補何處？",
+    "options": [
+      "補入營運計畫內的未出租或未出售建物管理計畫",
+      "補進結構計算書頁碼",
+      "不用補，僅有招商計畫即可",
+      "改放建照申請書的起造人欄即可"
+    ],
+    "answer": 0,
+    "solution": "第4條要求營運計畫處理招商、建物租售及未租售建物的管理。即使財務與興建設計已完整，也不能用它們取代營運階段對閒置空間的管理安排，這是計畫書的另一類必載事項。",
+    "explanation": "第4條要求營運計畫處理招商、建物租售及未租售建物的管理。即使財務與興建設計已完整，也不能用它們取代營運階段對閒置空間的管理安排，這是計畫書的另一類必載事項。",
+    "optionExplanations": [
+      "正確：本項屬營運計畫明定內容",
+      "無關結構計算書編目",
+      "招商不等同未租售建物管理",
+      "起造人欄無法說明營運安排"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 4 條（民國 112/11/06 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050022&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2411",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2411,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "一家符合身分的公司申請投資興建，只有一年的會計師簽證財務報表，自稱財團法人文件清單沒要求財報，故建議比照。何者正確？",
+    "options": [
+      "公司與財團法人皆明文免附財報",
+      "不能比照，公司應附最近三年會計師簽證財務報表",
+      "可以，申請人可自由選擇組織類別的附件清單",
+      "公司一律只必須提出最近一期自行作成報表"
+    ],
+    "answer": 1,
+    "solution": "第4條分別列出公司組織和財團法人的相關文件。公司除實績等資訊外，應附最近三年經會計師簽證的財務報表；是否在同一園區提出相同類型投資案，不會消除組織的文件差異。",
+    "explanation": "第4條分別列出公司組織和財團法人的相關文件。公司除實績等資訊外，應附最近三年經會計師簽證的財務報表；是否在同一園區提出相同類型投資案，不會消除組織的文件差異。",
+    "optionExplanations": [
+      "公司明列須提出財務報表",
+      "正確：按申請人公司身分選擇指定文件",
+      "不得自行在不同身分清單中選用",
+      "期間及簽證條件均有缺漏"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 4 條（民國 112/11/06 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050022&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2412",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2412,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "公司已取得園區投資興建計畫核准，後來決定修改原核准的開發規劃。就第4條末項，何者正確？",
+    "options": [
+      "只需通知未來租客",
+      "可等所有工程完工後口頭通知機關",
+      "變更應再送園管局或分局核准",
+      "原計畫核准後任何變更均可自行決定"
+    ],
+    "answer": 2,
+    "solution": "第4條要求核准後的投資興建計畫如有變更，應再送園管局或分局核准。原先的同意以原計畫內容為前提，並未概括同意後續任何不同的投資、空間、營運或開發安排。",
+    "explanation": "第4條要求核准後的投資興建計畫如有變更，應再送園管局或分局核准。原先的同意以原計畫內容為前提，並未概括同意後續任何不同的投資、空間、營運或開發安排。",
+    "optionExplanations": [
+      "未來使用人非機關核准的替代者",
+      "事後口頭通知不合核准要求",
+      "正確：機關及須核准的程序正確",
+      "初次核准不涵蓋日後變更"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 4 條（民國 112/11/06 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050022&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2413",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2413,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "由公民營事業興建的園區建築未完工，開發商已有承租客戶，客戶是區內營業事業。開發商此時擬辦理租售業務。依第5條尚須什麼？",
+    "options": [
+      "對方是區內事業就自動免事前核准",
+      "由客戶簽承諾書便可以取代核准",
+      "法律絕對禁止未完成興建前辦理租售",
+      "應先經園管局或分局核准"
+    ],
+    "answer": 3,
+    "solution": "第5條一方面限制租售對象為區內營業的事業，另一方面要求未完成興建就辦理租售的開發方須先獲准。本題已符合對象條件，但這並不會免去對尚未完工個案的事前許可。",
+    "explanation": "第5條一方面限制租售對象為區內營業的事業，另一方面要求未完成興建就辦理租售的開發方須先獲准。本題已符合對象條件，但這並不會免去對尚未完工個案的事前許可。",
+    "optionExplanations": [
+      "對象符合不能取代事前核准",
+      "私人承諾不是園區機關核准",
+      "條文容許事先獲准的租售",
+      "正確：兩種條件分開適用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 5 條（民國 112/11/06 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050022&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2414",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2414,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "園管局依辦法設10人的投資建物審查小組，已含召集人。依第6條，外聘專家學者至少幾位？",
+    "options": [
+      "4位",
+      "3位",
+      "5位",
+      "2位"
+    ],
+    "answer": 0,
+    "solution": "第6條要求外聘專家、學者不得少於三分之一，計算基數是全體委員。十人的三分之一是3又三分之一，必須取能達門檻的最小整數四，不能四捨五入成三人。",
+    "explanation": "第6條要求外聘專家、學者不得少於三分之一，計算基數是全體委員。十人的三分之一是3又三分之一，必須取能達門檻的最小整數四，不能四捨五入成三人。",
+    "optionExplanations": [
+      "正確：四位占40%，為最小足額整數",
+      "三位只占30%",
+      "五位雖足額但不是最低數",
+      "二位不足三分之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 6 條（民國 112/11/06 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050022&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2415",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2415,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "兩家分別申請投資興建園區建物：甲案未核准；乙案已核准，但超過簽約期限而未完成簽約。依第7條兩案土地預約金如何？",
+    "options": [
+      "甲乙一律抵充建物購價",
+      "甲無息發還，乙解繳國庫不發還",
+      "甲乙都無息退還",
+      "甲解繳國庫，乙無息發還"
+    ],
+    "answer": 1,
+    "solution": "第7條的預約金是公民營事業投資興建時繳的土地預約金。機關未核准時應無息發還；核准後如果超過期限未簽，金額解繳國庫。這不是承購建物價款的補繳或預約金抵充。",
+    "explanation": "第7條的預約金是公民營事業投資興建時繳的土地預約金。機關未核准時應無息發還；核准後如果超過期限未簽，金額解繳國庫。這不是承購建物價款的補繳或預約金抵充。",
+    "optionExplanations": [
+      "投資興建土地預約金不是購屋價金",
+      "正確：依核准與否、是否失約分開處理",
+      "乙案不是一般未核准退回情形",
+      "把兩種情形的效果相反配置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 7 條（民國 112/11/06 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050022&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2416",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2416,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "公司已接獲核准投資興建通知，準備簽土地租約就動工。只看第8條第一項所列事宜，收到通知後一般三十日內還有哪些工作？",
+    "options": [
+      "只需繳土地預約金，不必履約保證",
+      "只需把設計圖交租戶簽名",
+      "簽投資開發興建契約、繳履約保證金並申請區內營業事業登記",
+      "只須提出建築完工照片"
+    ],
+    "answer": 2,
+    "solution": "第8條第一項除了土地租賃契約，要求簽投資開發興建契約，繳履約保證金，並申請登記為區內營業事業。簽租約只是若干步驟中的一項，也不能代替另有規定的建造執照。",
+    "explanation": "第8條第一項除了土地租賃契約，要求簽投資開發興建契約，繳履約保證金，並申請登記為區內營業事業。簽租約只是若干步驟中的一項，也不能代替另有規定的建造執照。",
+    "optionExplanations": [
+      "預約金與履保金不相同",
+      "租戶圖面認可不是法定契約程序",
+      "正確：完整補上題示未做的三件事",
+      "完工照片不是初始履約程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 8 條（民國 112/11/06 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050022&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2417",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2417,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "自行申請投資興建的公司已簽園區土地租賃契約滿五個月，尚未申請建築許可，也未領建照。依第9條在無延展時如何處理？",
+    "options": [
+      "六個月前只需先動工",
+      "六個月自投資意願書簽名日算起",
+      "可在完成施工後再申請建築許可",
+      "應在簽土地租約後六個月內提出建築許可申請，領建照後再動工"
+    ],
+    "answer": 3,
+    "solution": "第9條對自行申請案以土地租賃契約簽訂為基準計算申請建築許可的六個月，並要求領有建造執照才動工。期限規範的是提出許可申請，不宜誤讀成要在六個月內完工。",
+    "explanation": "第9條對自行申請案以土地租賃契約簽訂為基準計算申請建築許可的六個月，並要求領有建造執照才動工。期限規範的是提出許可申請，不宜誤讀成要在六個月內完工。",
+    "optionExplanations": [
+      "未領建照不能以開工履行申請要求",
+      "意願書不是法定起算文件",
+      "倒置申請許可和動工的先後",
+      "正確：起算點、申請期限及動工次序均相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 9 條（民國 112/11/06 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050022&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2418",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2418,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "某公司採自行申請投資興建路徑，園區建築已完工，租售團隊擬將出租價格調高到超過原投資興建計畫所列金額。依第11條應如何辦理？",
+    "options": [
+      "報請園管局或分局重新審定",
+      "以公司董事會同意直接調高",
+      "只通知現場管理人",
+      "超過原價無法再審定，只能永久使用舊價"
+    ],
+    "answer": 0,
+    "solution": "第11條以投資興建計畫書上的租售價格為完工後租售依據。當提出超出原定價格的安排，不是由內部程序決定就能實施，而須報請原園區管理機關重新審定，也沒有永久禁止調整。",
+    "explanation": "第11條以投資興建計畫書上的租售價格為完工後租售依據。當提出超出原定價格的安排，不是由內部程序決定就能實施，而須報請原園區管理機關重新審定，也沒有永久禁止調整。",
+    "optionExplanations": [
+      "正確：超價觸發重新審定",
+      "內部決議不能替代外部審定",
+      "管理人知悉不等於機關審定",
+      "條文明示可重新審定的途徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 11 條（民國 112/11/06 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050022&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2419",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2419,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "園管局以公開徵求方式邀請事業投資興建，規劃甄選公告受理期間只有十日。依第12條，就公告長度何者正確？",
+    "options": [
+      "足夠，如申請人已簽預約書就不適用公告期限",
+      "不足，應公告十四日以上",
+      "足夠，公告七日即可",
+      "不足，至少固定三十日"
+    ],
+    "answer": 1,
+    "solution": "第12條要求公開徵求時先擬定甄選文件，公告不得少於十四日，並讓事業在公告受理期間內參與。預約書是個別參與的資料，不能拿來代替對所有潛在參加者的最低公告期間。",
+    "explanation": "第12條要求公開徵求時先擬定甄選文件，公告不得少於十四日，並讓事業在公告受理期間內參與。預約書是個別參與的資料，不能拿來代替對所有潛在參加者的最低公告期間。",
+    "optionExplanations": [
+      "個別參與文件不會縮短公開徵求期限",
+      "正確：十日小於十四日",
+      "法定最低天數不是七日",
+      "並無三十日的固定最低要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 12 條（民國 112/11/06 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050022&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2420",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2420,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "公開徵求投資興建的最優申請者獲准後，逾法定期限未完成簽約及繳履約保證金。依第13條，園管局可以如何處理？",
+    "options": [
+      "只能取銷計畫且不得重辦",
+      "可由次優逕行動工，不須辦理遞補",
+      "邀次優遞補或重辦公開甄選",
+      "必須原順序保留資格到當事人完成"
+    ],
+    "answer": 2,
+    "solution": "第13條處理的是公開徵求得選者逾期未履約的情形，給機關次優遞補或重新公開甄選的選項。遞補須由機關依法辦理，不等於次優者可無須程序自行施工。",
+    "explanation": "第13條處理的是公開徵求得選者逾期未履約的情形，給機關次優遞補或重新公開甄選的選項。遞補須由機關依法辦理，不等於次優者可無須程序自行施工。",
+    "optionExplanations": [
+      "重辦公開甄選本是選項之一",
+      "次優不會因他人失約直接取得動工權",
+      "正確：兩個替代方向皆有法源",
+      "規定未保障原資格無限期保留"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 13 條（民國 112/11/06 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050022&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2421",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2421,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "某公開徵求投資興建案，規劃調查200萬、開發興建工程2,600萬、行政作業200萬。假設合理銷售利潤經評估為300萬，僅問依第14條的成本加利潤結構，其合計金額為何？",
+    "options": [
+      "3,000萬元",
+      "2,900萬元",
+      "3,100萬元",
+      "3,300萬元"
+    ],
+    "answer": 3,
+    "solution": "第14條的開發成本包含規劃調查、開發興建工程及行政作業三項，題設合計200＋2,600＋200＝3,000萬元；另加銷售利潤300萬元為3,300萬元，此非逕行核定的價格。",
+    "explanation": "第14條的開發成本包含規劃調查、開發興建工程及行政作業三項，題設合計200＋2,600＋200＝3,000萬元；另加銷售利潤300萬元為3,300萬元，此非逕行核定的價格。",
+    "optionExplanations": [
+      "漏加銷售利潤",
+      "漏列規劃調查和行政作業成本",
+      "漏掉兩個200萬元成本項目之一",
+      "正確：含三項成本另加題給利潤"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 14 條（民國 112/11/06 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050022&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2422",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2422,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "公開徵求案的公民營事業違反審定租售價格規定，且已完成建物。依第15條，何者敘述正確？",
+    "options": [
+      "園管局或分局得依約終止土地租約、解除投資開發興建契約，並得按開發成本分五年買回完工建物",
+      "建物自動無償移轉國有",
+      "園管局只能勸告，不能處理契約",
+      "必須按未審定售價一次買回"
+    ],
+    "answer": 0,
+    "solution": "第15條把違反價格規定的後續契約措施和完工建物處理分開。機關有依約終止、解除的權限，對已興建完成者另得按開發成本分五年買回，並非自動取得或強制一次支付市場價格。",
+    "explanation": "第15條把違反價格規定的後續契約措施和完工建物處理分開。機關有依約終止、解除的權限，對已興建完成者另得按開發成本分五年買回，並非自動取得或強制一次支付市場價格。",
+    "optionExplanations": [
+      "正確：完整反映機關得採的兩類處置",
+      "沒有自動無償取得的效果",
+      "忽略條文明定的契約權限",
+      "價額基礎應為開發成本，並非未審定售價"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 15 條（民國 112/11/06 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050022&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2423",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2423,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "公開徵求案因未依核准進度開發而增加200萬元費用，屬可歸責開發事業自身的原因。依第16條是否能把這200萬元列作開發成本？",
+    "options": [
+      "不能，連不可抗力經核准也不得列",
+      "不能，未依進度的增加支出原則不列入，本案不具例外",
+      "可以，有發票就證明全部可列",
+      "可以，只要興建完成就一律可列"
+    ],
+    "answer": 1,
+    "solution": "第16條不允許把未依核准進度開發所增加的支出直接計入成本。要適用例外，須因不可抗力或其他不可歸責的原因，且報園管局或分局核准；題設明指由開發業者自身造成。",
+    "explanation": "第16條不允許把未依核准進度開發所增加的支出直接計入成本。要適用例外，須因不可抗力或其他不可歸責的原因，且報園管局或分局核准；題設明指由開發業者自身造成。",
+    "optionExplanations": [
+      "忽略有條件的不可抗力例外",
+      "正確：沒有不可歸責且核准的例外",
+      "發票只證明支出而非認列資格",
+      "完工不會消除不按核准進度的事實"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 16 條（民國 112/11/06 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050022&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2424",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2424,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "公開徵求投資興建案開工後，開發商打算只在結算時交送施工品質資料。依第17條，施工期間應如何執行？",
+    "options": [
+      "按月交施工報告，但無須交品質檢驗報告",
+      "以未租售建物管理計畫代替工程報告",
+      "按月編製施工報告和工程品質檢驗報告，送園管局或分局核定",
+      "只在竣工時提報，施工期間不用送"
+    ],
+    "answer": 2,
+    "solution": "第17條把施工中的月度報告與施工完成的結算分開，前者需要施工報告表和工程品質檢驗報告表，均送機關核定。完工後再送結算不能回溯取代施工期間每月的文件義務。",
+    "explanation": "第17條把施工中的月度報告與施工完成的結算分開，前者需要施工報告表和工程品質檢驗報告表，均送機關核定。完工後再送結算不能回溯取代施工期間每月的文件義務。",
+    "optionExplanations": [
+      "年度或月度施工資料不能代替另項品質文件",
+      "營運資料無法替代施工與檢驗資料",
+      "正確：頻率、兩類文件及送核對象均正確",
+      "漏掉施工期按月要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 17 條（民國 112/11/06 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050022&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2425",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2425,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "科技產業園區建築興建與租售",
+    "question": "某公民營事業的園區投資興建契約已被園管局依法解除，兩年後想重新申請辦理相關業務。依第18條如何判斷？",
+    "options": [
+      "解除後立即可重提",
+      "兩年一到限制即消滅",
+      "僅換一個計畫名稱即可避開同一事業的限制",
+      "仍在五年限制期內，不得申請"
+    ],
+    "answer": 3,
+    "solution": "第18條把五年限制連結到相關投資興建契約遭園管局或分局終止或解除的事業。兩年尚未超過五年，不能以同一事業更改申請計畫名稱，當成解除法定期限的條件。",
+    "explanation": "第18條把五年限制連結到相關投資興建契約遭園管局或分局終止或解除的事業。兩年尚未超過五年，不能以同一事業更改申請計畫名稱，當成解除法定期限的條件。",
+    "optionExplanations": [
+      "忽略自契約遭終止或解除的後續限制",
+      "法定限制不是兩年",
+      "限制重點在事業及相關業務，不在計畫名稱",
+      "正確：兩年尚在法定五年內"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
+        "pcode": "J0050020",
+        "version": "114/10/31",
+        "effect": "第12條：自發布日施行"
+      },
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
+        "pcode": "J0050022",
+        "version": "112/11/06",
+        "effect": "第19條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 18 條（民國 112/11/06 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0050022&flno=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2051",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2051,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋頂光電架的承重界面",
+    "question": "教具光電架在一片 2.4 m² 的水平投影範圍合計重 1.68 kN，但只有四個等面積底墊接觸屋面，每墊 0.025 m²。若題設四墊均勻分重，平均每墊接觸壓力多少？",
+    "options": [
+      "4.2 kPa",
+      "16.8 kPa",
+      "0.70 kPa",
+      "67.2 kPa"
+    ],
+    "answer": 1,
+    "solution": "每墊分到 1.68/4=0.42 kN，再除以每墊真實接觸面積 0.025 m²，得 16.8 kPa。以整個光電板投影去平均會得到面積平均重量，不能代表小墊片壓力。",
+    "explanation": "每墊分到 1.68/4=0.42 kN，再除以每墊真實接觸面積 0.025 m²，得 16.8 kPa。以整個光電板投影去平均會得到面積平均重量，不能代表小墊片壓力。",
+    "optionExplanations": [
+      "對已經分好的單墊重量再錯除四次。",
+      "正確：使用單墊力和單墊面積配對。",
+      "此為用整片平面投影平均，非接觸壓力。",
+      "把全部重量都計入單一墊片。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：太陽光電的嚴重天氣韌性與附件力流",
+        "url": "https://www.energy.gov/cmei/femp/severe-weather-resilience-solar-photovoltaic-system-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2052",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2052,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋頂光電架的承重界面",
+    "question": "假想屋頂上有兩排相同光電架，單排總重量是 1.4 kN。甲順屋架位置安置，使兩排各經一支不同的屋梁下傳；乙兩排都集中支承在同一屋梁。僅依題設比較與光電架有關的梁荷載。",
+    "options": [
+      "甲最重的一支承 1.4 kN，乙的共同支承梁承 2.8 kN",
+      "兩案每支梁都恆為 1.4 kN，因總重量相同",
+      "甲兩支梁都承 2.8 kN，乙只承 1.4 kN",
+      "乙因只用一支梁，設備總重量必減半"
+    ],
+    "answer": 0,
+    "solution": "兩個方案的設備總量都為 2.8 kN，但是反力路徑不同。甲一排交給一支梁，相關單梁最大的是 1.4 kN；乙兩排疊加到同一支梁，這支便承擔 2.8 kN 的設備荷載分項。",
+    "explanation": "兩個方案的設備總量都為 2.8 kN，但是反力路徑不同。甲一排交給一支梁，相關單梁最大的是 1.4 kN；乙兩排疊加到同一支梁，這支便承擔 2.8 kN 的設備荷載分項。",
+    "optionExplanations": [
+      "正確：按兩架的真實支承路徑分配。",
+      "總量相同不代表逐梁的負擔相同。",
+      "題設兩種配置的支承集中程度被對調。",
+      "荷載集中不會改變設備的物理重量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America／PNNL：屋頂光電結構負荷與支承",
+        "url": "https://basc.pnnl.gov/resource-guides/roof-anchor-system-solar-panels"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2053",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2053,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋頂光電架的承重界面",
+    "question": "教具屋面有兩塊受壓墊，一塊平均壓力 35 kPa、實際面積 0.04 m²；另一塊平均壓力 45 kPa、實際面積 0.02 m²。忽略其他接觸，屋面所得垂直合力是多少？",
+    "options": [
+      "80.0 kN",
+      "2.40 kN",
+      "1.40 kN",
+      "2.30 kN"
+    ],
+    "answer": 3,
+    "solution": "先以各區平均壓力乘相應面積，得 35×0.04=1.40 kN 及 45×0.02=0.90 kN。相加為 2.30 kN，兩區面積不等，不能以兩壓力的算術平均乘兩區總面積。",
+    "explanation": "先以各區平均壓力乘相應面積，得 35×0.04=1.40 kN 及 45×0.02=0.90 kN。相加為 2.30 kN，兩區面積不等，不能以兩壓力的算術平均乘兩區總面積。",
+    "optionExplanations": [
+      "把兩個壓力數值直接當成力相加。",
+      "以等權平均壓力乘總面積，權重不符。",
+      "只是第一塊墊片傳遞的力。",
+      "正確：保留不同壓力所對應的實際作用區。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America／PNNL：屋頂光電結構負荷與支承",
+        "url": "https://basc.pnnl.gov/resource-guides/roof-anchor-system-solar-panels"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2054",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2054,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋頂光電架的承重界面",
+    "question": "某光電模組試驗表只給模組玻璃與邊框組合承受向上壓力的試驗結果。若要求核對該壓力最終如何送入房屋，至少還應檢查哪些路徑？",
+    "options": [
+      "模組本身試驗通過包含屋梁、屋面和連接所有承載",
+      "只由壓載塊總重估出每一個扣件的容量",
+      "模組扣件、承架、機械連接或壓載界面，以及屋面承力構造",
+      "只查玻璃顏色，完全不用比對其餘構造"
+    ],
+    "answer": 2,
+    "solution": "模組通過測試通常只涉及該試件和它的試驗邊界。現地向上作用需經扣具、軌架、支承與屋面承力構造完整傳遞；各環節可能有自己不同的控制條件與證據。",
+    "explanation": "模組通過測試通常只涉及該試件和它的試驗邊界。現地向上作用需經扣具、軌架、支承與屋面承力構造完整傳遞；各環節可能有自己不同的控制條件與證據。",
+    "optionExplanations": [
+      "單體測試範圍不能涵蓋未參與的房屋構架。",
+      "某處重量不能直接決定扣件的個別強度。",
+      "正確：把模組之外仍須傳遞的結構路徑納入。",
+      "配色不提供連接與梁的性能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：太陽光電的嚴重天氣韌性與附件力流",
+        "url": "https://www.energy.gov/cmei/femp/severe-weather-resilience-solar-photovoltaic-system-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2055",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2055,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋頂光電架的承重界面",
+    "question": "同一屋頂平臺的原局部反力對應四個塊狀配重，拆查確認實物只留下三塊，架體幾何尚未見變形。若題意只問為何不可繼續採舊反力組，何者正確？",
+    "options": [
+      "只要配重塊仍有一個，任何既有反力都能維持",
+      "總重量及其分布可改變，支點反力須由新組態重新平衡",
+      "架體沒有變形等於所有自重與力線都沒改",
+      "物料表的原數量可證明現場重量不變"
+    ],
+    "answer": 1,
+    "solution": "配重脫落或少件會減少此工況的永久重量，也可能偏移剩餘合力位置。架體外觀暫未變並非反力不變的證據；計算要反映目前有的配重與其真實位置。",
+    "explanation": "配重脫落或少件會減少此工況的永久重量，也可能偏移剩餘合力位置。架體外觀暫未變並非反力不變的證據；計算要反映目前有的配重與其真實位置。",
+    "optionExplanations": [
+      "反力需按整體力及矩平衡，不由有無單一配重決定。",
+      "正確：實體缺件同時可能影響力的大小與一階矩。",
+      "反力能先改而外形未必立刻可見變形。",
+      "原物料表不能否定現地觀察。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：太陽光電的嚴重天氣韌性與附件力流",
+        "url": "https://www.energy.gov/cmei/femp/severe-weather-resilience-solar-photovoltaic-system-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2056",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2056,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋頂光電架的承重界面",
+    "question": "假想教具的原架總重 2.4 kN，新增加配重 0.6 kN 後，平面投影仍是 4.0 m²、四支腳位置和接觸面積均未變。只問以整片投影面積作分母的平均豎向附加面荷載，增加了多少？",
+    "options": [
+      "0.15 kPa",
+      "0.60 kPa",
+      "0.75 kPa",
+      "0 kPa"
+    ],
+    "answer": 0,
+    "solution": "平均附加面荷載的增量由新加入的重量除以同一平面投影，0.6 kN/4.0 m²=0.15 kPa。這個平均值不代表每支腳局部壓力增加相同，因還會受到配重位置影響。",
+    "explanation": "平均附加面荷載的增量由新加入的重量除以同一平面投影，0.6 kN/4.0 m²=0.15 kPa。這個平均值不代表每支腳局部壓力增加相同，因還會受到配重位置影響。",
+    "optionExplanations": [
+      "正確：只將新增部分除以題定相同面積。",
+      "漏用 4.0 m² 面積作分母。",
+      "這是改版後包括原架在內的平均全量。",
+      "面積不變而重量增加，平均作用也會增加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America／PNNL：屋頂光電結構負荷與支承",
+        "url": "https://basc.pnnl.gov/resource-guides/roof-anchor-system-solar-panels"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2057",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2057,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋頂光電架的承重界面",
+    "question": "現場光電架在屋頂保溫層上有柔軟墊，結構梁位於更下方。施工圖把墊片承壓值寫得很高便宣告屋頂每層都符合。哪一項是首先該分開查的兩種效應？",
+    "options": [
+      "局部墊片越硬即表示主梁一定越強",
+      "屋頂保溫層存在就不會有重力傳入梁板",
+      "墊片及夾層局部承壓變形，與屋頂主要梁板整體的力流及能力",
+      "只查光電板發電效率和玻璃顏色"
+    ],
+    "answer": 2,
+    "solution": "底墊與其下層可能受局部壓力及長期變形，接著反力仍需送到屋面板或主梁。兩類力學量的範圍與控制機制不同，不能以一層材料的承壓數據證明整體屋頂承受適當。",
+    "explanation": "底墊與其下層可能受局部壓力及長期變形，接著反力仍需送到屋面板或主梁。兩類力學量的範圍與控制機制不同，不能以一層材料的承壓數據證明整體屋頂承受適當。",
+    "optionExplanations": [
+      "墊片性質不會增加既有梁材強度。",
+      "保溫層不是用來切斷重力平衡的空氣界面。",
+      "正確：檢查局部接觸與整體構架兩個獨立層級。",
+      "電氣與外觀不是此處的力學分項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America／PNNL：屋頂光電結構負荷與支承",
+        "url": "https://basc.pnnl.gov/resource-guides/roof-anchor-system-solar-panels"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2058",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2058,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋頂光電架的承重界面",
+    "question": "教具光電板與排架在屋面支持線旁構成一段懸臂。單一向下加載力從原距支承線 0.25 m 處挪至 0.50 m 處，大小固定 1.2 kN。只問此分項造成的基部矩增加多少？",
+    "options": [
+      "0.60 kN·m",
+      "0.90 kN·m",
+      "0 kN·m",
+      "0.30 kN·m"
+    ],
+    "answer": 3,
+    "solution": "力矩是力的大小乘與參考線的垂直距離。新力臂比舊力臂增加 0.25 m，同一力對此基準的矩增量 1.2×0.25=0.30 kN·m；不是新工況全部的力矩。",
+    "explanation": "力矩是力的大小乘與參考線的垂直距離。新力臂比舊力臂增加 0.25 m，同一力對此基準的矩增量 1.2×0.25=0.30 kN·m；不是新工況全部的力矩。",
+    "optionExplanations": [
+      "這是新位置的矩全量。",
+      "把兩個矩相加，未取新舊差。",
+      "相同力可以因作用線變更而改變力矩。",
+      "正確：用力臂差乘固定力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：太陽光電的嚴重天氣韌性與附件力流",
+        "url": "https://www.energy.gov/cmei/femp/severe-weather-resilience-solar-photovoltaic-system-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2059",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2059,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光電壓載、上掀與滑移",
+    "question": "教具在同一次風載中，壓載與設備共向下 5.0 kN，氣動上掀為 1.4 kN，底面仍接觸。若用題設摩擦係數 0.40，忽略其他作用，名義可用的底面摩擦力是多少？",
+    "options": [
+      "1.44 kN",
+      "2.00 kN",
+      "2.56 kN",
+      "3.60 kN"
+    ],
+    "answer": 0,
+    "solution": "上掀會減少可供摩擦的法向壓力。以豎向平衡得接觸法向量 5.0−1.4=3.6 kN，乘摩擦係數 0.40 得 1.44 kN。這一式只算指定維持接觸的試驗狀態。",
+    "explanation": "上掀會減少可供摩擦的法向壓力。以豎向平衡得接觸法向量 5.0−1.4=3.6 kN，乘摩擦係數 0.40 得 1.44 kN。這一式只算指定維持接觸的試驗狀態。",
+    "optionExplanations": [
+      "正確：先把同時上掀扣掉，再以有效法向力求摩擦。",
+      "只用自重計算，漏掉上掀造成的卸壓。",
+      "把向上作用加到自重，反而提高法向力。",
+      "此為有效法向反力，還未乘摩擦係數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：太陽光電的嚴重天氣韌性與附件力流",
+        "url": "https://www.energy.gov/cmei/femp/severe-weather-resilience-solar-photovoltaic-system-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2060",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2060,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光電壓載、上掀與滑移",
+    "question": "壓載式試驗架的初始重心在平面中央，橫向兩支承間距 1.0 m。某風工況的面外上掀合力 2.0 kN 位於中心左 0.20 m。比較同大小但置中的上掀，此偏心所新增的力矩大小是多少？",
+    "options": [
+      "1.00 kN·m",
+      "2.00 kN·m",
+      "0 kN·m",
+      "0.40 kN·m"
+    ],
+    "answer": 3,
+    "solution": "上掀在中心時，對此比較基準沒有力臂；位於中心左 0.20 m 時，增加對中心的外矩大小 2.0×0.20=0.40 kN·m。左右支承間距本身不是上掀力對中心的實際力臂。",
+    "explanation": "上掀在中心時，對此比較基準沒有力臂；位於中心左 0.20 m 時，增加對中心的外矩大小 2.0×0.20=0.40 kN·m。左右支承間距本身不是上掀力對中心的實際力臂。",
+    "optionExplanations": [
+      "誤用從中心到某支承的 0.50 m 作力臂。",
+      "以外力大小代替力矩。",
+      "總上掀相同，仍可因作用線偏移產生不同矩。",
+      "正確：以相對於共同中心的實際力線偏移取矩。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：太陽光電的嚴重天氣韌性與附件力流",
+        "url": "https://www.energy.gov/cmei/femp/severe-weather-resilience-solar-photovoltaic-system-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2061",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2061,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光電壓載、上掀與滑移",
+    "question": "在試架的隔離自由體中，某時刻總壓載與自重 3.0 kN，對假設的支點線距離 0.60 m，提供穩定力矩。另有 1.8 kN 的上掀力以 0.80 m 力臂產生反向矩。依題只求合成力矩及方向。",
+    "options": [
+      "1.20 kN·m，屬穩定方向",
+      "0.36 kN·m，仍屬穩定方向",
+      "3.24 kN·m，屬穩定方向",
+      "0.36 kN·m，屬傾覆方向"
+    ],
+    "answer": 1,
+    "solution": "壓載重量與上掀力對同一線各有力臂，穩定矩為 3.0×0.60=1.8，反向矩為 1.8×0.80=1.44 kN·m。代數合成後餘 0.36 kN·m 穩定向，這並不代表全部作用或安全判定。",
+    "explanation": "壓載重量與上掀力對同一線各有力臂，穩定矩為 3.0×0.60=1.8，反向矩為 1.8×0.80=1.44 kN·m。代數合成後餘 0.36 kN·m 穩定向，這並不代表全部作用或安全判定。",
+    "optionExplanations": [
+      "這是兩力大小之差，不是力矩。",
+      "正確：對同一基準分別取矩，再按方向相減。",
+      "將相反方向的兩矩當同向相加。",
+      "大小相同但主導方向讀反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：太陽光電的嚴重天氣韌性與附件力流",
+        "url": "https://www.energy.gov/cmei/femp/severe-weather-resilience-solar-photovoltaic-system-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2062",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2062,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光電壓載、上掀與滑移",
+    "question": "一塊示範光電架加同一配重，方案甲將它放在距轉動趾線 0.25 m，乙放到距趾線 0.75 m。題設靜態水平面且接觸摩擦係數與法向合力不變。下列哪項正確？",
+    "options": [
+      "甲的配重矩是乙的 3 倍",
+      "只要移動壓載位置就使整體自重加倍",
+      "乙的配重矩是甲的 3 倍，但不因位置改變而增加題定總摩擦",
+      "乙的配重矩與甲相同，摩擦力一定加倍"
+    ],
+    "answer": 2,
+    "solution": "配重的抗矩依作用線到趾線的距離，原後比是 0.75/0.25=3。題設另固定法向合力和底面係數，按簡單模型的總摩擦不因位置本身而變。真實接觸若重分配需另查。",
+    "explanation": "配重的抗矩依作用線到趾線的距離，原後比是 0.75/0.25=3。題設另固定法向合力和底面係數，按簡單模型的總摩擦不因位置本身而變。真實接觸若重分配需另查。",
+    "optionExplanations": [
+      "把遠近處貢獻的比值讀反。",
+      "移動同一塊壓載不會讓其重量增加。",
+      "正確：保持總力及係數固定，僅改對趾線取矩的力臂。",
+      "矩隨作用線改變，且題設摩擦不變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：太陽光電的嚴重天氣韌性與附件力流",
+        "url": "https://www.energy.gov/cmei/femp/severe-weather-resilience-solar-photovoltaic-system-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2063",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2063,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光電壓載、上掀與滑移",
+    "question": "兩個不同的試驗風工況各有兩塊板上掀力。甲工況同時為板一 0.9、板二 0.3 kN；乙工況同時為板一 0.4、板二 0.7 kN。只問這兩個已量測瞬間中合計向上力最大可證實為多少。",
+    "options": [
+      "1.6 kN，將每塊板的個別峰值相加",
+      "1.1 kN，出現在乙",
+      "0.9 kN，取單塊的最高值",
+      "1.2 kN，出現在甲"
+    ],
+    "answer": 3,
+    "solution": "必須逐工況將兩塊板同時的向上力相加。甲為 0.9+0.3=1.2 kN；乙為 0.4+0.7=1.1 kN；相較之下甲較大。不能拿分屬不同工況的 0.9 與 0.7 當成已觀察的同時作用。",
+    "explanation": "必須逐工況將兩塊板同時的向上力相加。甲為 0.9+0.3=1.2 kN；乙為 0.4+0.7=1.1 kN；相較之下甲較大。不能拿分屬不同工況的 0.9 與 0.7 當成已觀察的同時作用。",
+    "optionExplanations": [
+      "兩板的個別峰值不同時，不能當實測同時合力。",
+      "乙的加總正確，但比甲小。",
+      "題問整體而非任一片單獨最大。",
+      "正確：按同一瞬間各板的值合計，再比較。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：太陽光電的嚴重天氣韌性與附件力流",
+        "url": "https://www.energy.gov/cmei/femp/severe-weather-resilience-solar-photovoltaic-system-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2064",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2064,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光電壓載、上掀與滑移",
+    "question": "小型光電架靠屋頂內部的原配置使用一個風場假設。改圖移到屋面外角且提高離屋面淨高，板面尺寸不變。是否可沿用原風抗力需求，不查新位置？",
+    "options": [
+      "不可，因所有風向在移位後都必造成同向倍增",
+      "不可，角區、淨高及周邊幾何可能改變風壓與力的分布",
+      "可，模組的面積一樣，屋面任何位置的壓力都恆相同",
+      "可，女兒牆只要存在就能保證所有位置完全無風"
+    ],
+    "answer": 1,
+    "solution": "風作用非由模組面積單獨決定，屋面角部、邊界、女兒牆和板下風道都可能改變局部氣流。位置或幾何調整需重新對照適用工況；不能推定不變，也不能在資料不足時宣告定量倍增。",
+    "explanation": "風作用非由模組面積單獨決定，屋面角部、邊界、女兒牆和板下風道都可能改變局部氣流。位置或幾何調整需重新對照適用工況；不能推定不變，也不能在資料不足時宣告定量倍增。",
+    "optionExplanations": [
+      "未給風場資料，不能一概預告每向荷載的增幅。",
+      "正確：新位置的流場和荷載適用界線需要重核。",
+      "相同受風面積可以處於不同風壓區域。",
+      "有女兒牆不代表完全避風，也可能有流場擾動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：太陽光電的嚴重天氣韌性與附件力流",
+        "url": "https://www.energy.gov/cmei/femp/severe-weather-resilience-solar-photovoltaic-system-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2065",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2065,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光電壓載、上掀與滑移",
+    "question": "試架兩個底墊只可承壓且沒有抗拔連接。分析程式在某次風工況給一個底墊向下拉住屋面的固定支承反力。這個值顯示什麼？",
+    "options": [
+      "墊片無錨固仍能穩定提供任意拉力",
+      "只要兩墊總反力為正，每個墊都一定壓合",
+      "該支承假設可能要求不存在的抗拉接觸，需改按可離開的條件判讀",
+      "反力有負號即已證實可以承足全部拉力"
+    ],
+    "answer": 2,
+    "solution": "只能承壓的實體接觸不會提供向下的拉住力。固定支點算出的反號可能提示局部脫離接觸，需確認相應幾何與其他承力措施；一個總反力值無法替代逐點接觸。",
+    "explanation": "只能承壓的實體接觸不會提供向下的拉住力。固定支點算出的反號可能提示局部脫離接觸，需確認相應幾何與其他承力措施；一個總反力值無法替代逐點接觸。",
+    "optionExplanations": [
+      "未錨固的承壓墊無此任意抗拉功能。",
+      "總量無法排除局部有研究中的符號變化。",
+      "正確：識別負反力與實體單向接觸的矛盾。",
+      "數值算出不等於構造存在抗拉路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America／PNNL：屋頂光電結構負荷與支承",
+        "url": "https://basc.pnnl.gov/resource-guides/roof-anchor-system-solar-panels"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2066",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2066,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光電壓載、上掀與滑移",
+    "question": "模型以支架總重量提供壓載，另有上部零件扣到相鄰支架。若目標是核對一列設備受到側風時究竟能否借用相鄰架的重量，不可少查什麼？",
+    "options": [
+      "架間機械連接的受力方向及是否存在可傳到相鄰支墊的連續路徑",
+      "鄰排顏色是否一樣",
+      "只加總比較靠近的所有光電板重量",
+      "兩架都晴天發電時就必然能互相分力"
+    ],
+    "answer": 0,
+    "solution": "相鄰架的重量只有經有效連接進入這一列的受力系統，才可能參與抗力。距離接近或光電模組型號相同不證明力能跨接，應查扣件方向、邊界及荷載傳遞到支墊的條件。",
+    "explanation": "相鄰架的重量只有經有效連接進入這一列的受力系統，才可能參與抗力。距離接近或光電模組型號相同不證明力能跨接，應查扣件方向、邊界及荷載傳遞到支墊的條件。",
+    "optionExplanations": [
+      "正確：辨別可否確實動員相鄰構件的接觸與荷載。",
+      "配色無法證明連接傳力。",
+      "在沒有力流的情況下直接加重會誤估能力。",
+      "電氣同時運作與機械連接不等同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：太陽光電的嚴重天氣韌性與附件力流",
+        "url": "https://www.energy.gov/cmei/femp/severe-weather-resilience-solar-photovoltaic-system-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2067",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2067,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋頂光電支架的驗證與監測",
+    "question": "示範光電架在模組上、下方分別有同一基準的壓力讀值。此時下表面壓力比大氣高 0.55 kPa，上表面壓力比大氣低 0.25 kPa。只問同一板片承受的淨法向上掀壓力。",
+    "options": [
+      "0.55 kPa",
+      "0.80 kPa",
+      "0.30 kPa",
+      "0.25 kPa"
+    ],
+    "answer": 1,
+    "solution": "下表面的正壓把板向上推，上表面低於大氣的負壓則對淨載也造成上掀。以上掀為正，兩貢獻是 +0.55 和 +0.25 kPa，合成 0.80 kPa。不能只挑其中一面或用大小相減。",
+    "explanation": "下表面的正壓把板向上推，上表面低於大氣的負壓則對淨載也造成上掀。以上掀為正，兩貢獻是 +0.55 和 +0.25 kPa，合成 0.80 kPa。不能只挑其中一面或用大小相減。",
+    "optionExplanations": [
+      "這只計下表面的正壓。",
+      "正確：保留兩面壓力差的方向，得到淨上掀。",
+      "把兩項同向上掀的效應當成相抵。",
+      "這只計上表面相對大氣的吸力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：太陽光電的嚴重天氣韌性與附件力流",
+        "url": "https://www.energy.gov/cmei/femp/severe-weather-resilience-solar-photovoltaic-system-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2068",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2068,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋頂光電支架的驗證與監測",
+    "question": "兩支試驗軌的比較中，甲端到端連續，乙支架刻意讓其中一道軌接頭在順軌方向可自由滑移，並無阻擋。若設計希望以該軌傳遞沿軌的水平力，哪項是直接的機制差異？",
+    "options": [
+      "同一軌道厚度就可證明接頭全固定",
+      "只要屋面材料一樣，軌道接頭的方向不必查",
+      "乙在尚未碰止擋的滑接處不能假設傳遞同樣的軌向力",
+      "乙自由移動便必比甲更容易傳遞同方向的力"
+    ],
+    "answer": 2,
+    "solution": "軌道連續能否傳力取決於接頭約束。若一個理想滑接沿軌向自由且無止擋接觸，對應的軌向力不能與連續接合的構造等同；其他方向仍可能有不同的拘束。",
+    "explanation": "軌道連續能否傳力取決於接頭約束。若一個理想滑接沿軌向自由且無止擋接觸，對應的軌向力不能與連續接合的構造等同；其他方向仍可能有不同的拘束。",
+    "optionExplanations": [
+      "厚度之外仍需核對接合與孔槽方向。",
+      "屋面材料不能替代軌道接頭邊界。",
+      "正確：依滑動方向分辨哪個力不必然跨接。",
+      "自由運動不等同於增加同方向的承載路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America／PNNL：屋頂光電結構負荷與支承",
+        "url": "https://basc.pnnl.gov/resource-guides/roof-anchor-system-solar-panels"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2069",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2069,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋頂光電支架的驗證與監測",
+    "question": "示範板有兩個板緣測點。扣掉整體平移後，左、右點的法向位移分別為 −1 和 +5 mm，兩點距離 1.5 m。以兩點連線估角度變化大小，且採小角度近似，約是多少？",
+    "options": [
+      "2.67 mrad",
+      "3.33 mrad",
+      "6 mrad",
+      "4 mrad"
+    ],
+    "answer": 3,
+    "solution": "兩點讀值的差為 +5−(−1)=6 mm，須除以測點之間的實際距離 1,500 mm，得到 0.004 rad，也就是 4 mrad。這是兩點連線的轉角估計，不能代表每處局部曲率。",
+    "explanation": "兩點讀值的差為 +5−(−1)=6 mm，須除以測點之間的實際距離 1,500 mm，得到 0.004 rad，也就是 4 mrad。這是兩點連線的轉角估計，不能代表每處局部曲率。",
+    "optionExplanations": [
+      "把兩個反向的位移絕對值相減。",
+      "只用右側的 5 mm，漏掉左側變位。",
+      "把毫米差值直接當作毫弧度。",
+      "正確：以帶符號位移差除以測點距離。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：太陽光電的嚴重天氣韌性與附件力流",
+        "url": "https://www.energy.gov/cmei/femp/severe-weather-resilience-solar-photovoltaic-system-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2070",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2070,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋頂光電支架的驗證與監測",
+    "question": "風事件後發現模組旋轉，但保護膜上的扣具與軌道原對位記號仍重合。若要判斷模組移動是由扣具滑移還是整條軌架轉動，還要哪項證據？",
+    "options": [
+      "軌架相對屋面及模組相對扣具的配對運動紀錄",
+      "只用屋面氣象站的最大風速",
+      "目視比較扭矩扳手的袋子與支架顏色",
+      "只看當日模組的累計發電量"
+    ],
+    "answer": 0,
+    "solution": "記號重合只對已畫記號的那組兩物件提供局部資訊，不能決定整條軌與屋面的相對運動。另兩組位置的位移與方向可幫助把全架轉動和個別扣點滑移分離。",
+    "explanation": "記號重合只對已畫記號的那組兩物件提供局部資訊，不能決定整條軌與屋面的相對運動。另兩組位置的位移與方向可幫助把全架轉動和個別扣點滑移分離。",
+    "optionExplanations": [
+      "正確：為兩種候選機制分別補上相對量測。",
+      "風速不能辨認哪個機械界面已滑。",
+      "外觀沒有提供兩個對應接合點的運動。",
+      "電氣產量不會直接顯示扣具滑移模式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：太陽光電的嚴重天氣韌性與附件力流",
+        "url": "https://www.energy.gov/cmei/femp/severe-weather-resilience-solar-photovoltaic-system-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2071",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2071,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋頂光電支架的驗證與監測",
+    "question": "某屋面教具以 4 個角部量測墊片的豎向反力，其中 3 個由初始 0.6 kN 改為各 0.3 kN，第 4 個讀值已降到 0。題設無其他豎向路徑且讀值同時。只問這四個墊片總反力相對初始少多少。",
+    "options": [
+      "0.6 kN",
+      "2.4 kN",
+      "1.5 kN",
+      "0.9 kN"
+    ],
+    "answer": 2,
+    "solution": "初始四墊合計 4×0.6=2.4 kN，之後只有三墊各為 0.3 kN，共 0.9 kN，因此總反力少 1.5 kN。報告同時保留單點歸零的局部資訊，不宜只留下整體合計。",
+    "explanation": "初始四墊合計 4×0.6=2.4 kN，之後只有三墊各為 0.3 kN，共 0.9 kN，因此總反力少 1.5 kN。報告同時保留單點歸零的局部資訊，不宜只留下整體合計。",
+    "optionExplanations": [
+      "只計失去接觸的那個墊，忽略其他三個也減少。",
+      "是四墊在初始狀態下的總量。",
+      "正確：從初始與當下的完整四點合計取差。",
+      "這是當下的總反力，不是相對初始的減量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America／PNNL：屋頂光電結構負荷與支承",
+        "url": "https://basc.pnnl.gov/resource-guides/roof-anchor-system-solar-panels"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2072",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2072,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋頂光電支架的驗證與監測",
+    "question": "維護記錄有同一場試驗的兩個水平相向風力分項：模組上表面對支架向西 0.9 kN；斜背板內側同時向東 0.35 kN。若只問屋架在此時刻接收的水平淨力，何者正確？",
+    "options": [
+      "1.25 kN 向西",
+      "0.90 kN 向西",
+      "0.55 kN 向東",
+      "0.55 kN 向西"
+    ],
+    "answer": 3,
+    "solution": "以向西取正時，兩項同時作用的水平力是 +0.90 kN 與 −0.35 kN，得 +0.55 kN，即向西。若要比較底部扭矩，還需有兩筆作用線的位置，不能由這個淨力代替力矩核對。",
+    "explanation": "以向西取正時，兩項同時作用的水平力是 +0.90 kN 與 −0.35 kN，得 +0.55 kN，即向西。若要比較底部扭矩，還需有兩筆作用線的位置，不能由這個淨力代替力矩核對。",
+    "optionExplanations": [
+      "將兩個反向分量當成同方向相加。",
+      "漏掉同時存在的東向作用。",
+      "大小正確，卻把剩下的方向認反。",
+      "正確：以同時、同一座標的帶符號合力判讀。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：太陽光電的嚴重天氣韌性與附件力流",
+        "url": "https://www.energy.gov/cmei/femp/severe-weather-resilience-solar-photovoltaic-system-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2073",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2073,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋頂光電支架的驗證與監測",
+    "question": "光電架維護後，在少數通道已看見軌道連接位移超過先前記錄，然而未移動部分的發電數據正常。針對「連接力路是否改變」最應保留哪組證據？",
+    "options": [
+      "同部位連接件、相對位移與所對工況的記錄，不以電力資料代替",
+      "只看每日總發電量，不用檢查機械連接",
+      "支架沒有倒塌即表示與先前的連接條件相同",
+      "判斷屋頂顏色一致就能證明連接不曾滑動"
+    ],
+    "answer": 0,
+    "solution": "發電連續只說電氣服務在觀測時仍運作，並未告知設備的連接運動或受力。要追查力路改變，需把同部位的支架實況、位移、緊固狀態及時間工況與先前紀錄對照。",
+    "explanation": "發電連續只說電氣服務在觀測時仍運作，並未告知設備的連接運動或受力。要追查力路改變，需把同部位的支架實況、位移、緊固狀態及時間工況與先前紀錄對照。",
+    "optionExplanations": [
+      "正確：使用可直接連到連接狀態的幾何與受力證據。",
+      "電力數據不足以辨認機械滑移或鬆動。",
+      "無整體倒塌不等於局部連接從未改變。",
+      "顏色一致不提供相對位移或緊固紀錄。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：太陽光電的嚴重天氣韌性與附件力流",
+        "url": "https://www.energy.gov/cmei/femp/severe-weather-resilience-solar-photovoltaic-system-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2074",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2074,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋頂光電支架的驗證與監測",
+    "question": "光電模組向上壓力試驗中，製造報告只附某種扣件位置、軌距及旋向。新案更改扣件夾持區域和支承間距，仍想套用原產品試驗。何項資料是必要的？",
+    "options": [
+      "只需先換成相同顏色的扣件",
+      "原試驗的安裝適用範圍，以及新位置和軌距是否納入該範圍",
+      "模組品牌一樣就可忽略扣件位置",
+      "電氣等級相同即可代表風載耐受完全相同"
+    ],
+    "answer": 1,
+    "solution": "測得的抗風反應屬於模組加特定支承與連接的系統表現。更改夾持區域、軌距或旋向可能改變邊框與扣具力流，須查適用範圍、證明新配置的證據，不能以型號或輸出功率代替。",
+    "explanation": "測得的抗風反應屬於模組加特定支承與連接的系統表現。更改夾持區域、軌距或旋向可能改變邊框與扣具力流，須查適用範圍、證明新配置的證據，不能以型號或輸出功率代替。",
+    "optionExplanations": [
+      "外觀顏色不是連接配置的力學依據。",
+      "正確：試驗證據的支承邊界須與新構造可對照。",
+      "同品牌不會鎖定扣件與支承幾何。",
+      "電氣與結構測試各有條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：太陽光電的嚴重天氣韌性與附件力流",
+        "url": "https://www.energy.gov/cmei/femp/severe-weather-resilience-solar-photovoltaic-system-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
