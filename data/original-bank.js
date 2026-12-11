@@ -281725,5 +281725,449 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2088",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2088,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無釉硬燒地磚材料與施工品管",
+    "question": "一款硬燒地磚標示是本體著色、無釉的擠製 quarry tile。邊緣輕微磨耗後，何項判讀較合適？",
+    "options": [
+      "不預期露出另一層釉下底色，但仍要按規格檢查破損",
+      "所有磨損都會顯出同一色號的透明釉",
+      "無釉表示材料一定完全不磨耗",
+      "只能看面層印刷油墨是否脫膜"
+    ],
+    "answer": 0,
+    "solution": "這個系列色澤存在於磚體，不是單靠附著在表面的釉料形成。小範圍磨耗不等同釉層被磨穿，但磚的稜角、表面磨痕及使用功能仍須依驗收要求查驗，不宜把穿體著色直接理解成產品不會有任何損壞。",
+    "explanation": "這個系列色澤存在於磚體，不是單靠附著在表面的釉料形成。小範圍磨耗不等同釉層被磨穿，但磚的稜角、表面磨痕及使用功能仍須依驗收要求查驗，不宜把穿體著色直接理解成產品不會有任何損壞。",
+    "optionExplanations": [
+      "正確：先區清著色機制，再獨立查驗損傷",
+      "題述產品本來就沒有釉層",
+      "無釉不能保證無物理磨損",
+      "本體著色與表面油墨無關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metropolitan Ceramics｜無釉硬燒擠製地磚原廠技術問答",
+        "url": "https://metroceramics.com/quarry-tile-frequently-asked-questions/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2089",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2089,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無釉硬燒地磚材料與施工品管",
+    "question": "兩批無釉地磚，甲為混合土料經擠製與高溫燒成，乙外觀相似但未說明製法。乙希望沿用甲的低吸水報告，哪項處理適當？",
+    "options": [
+      "只要外觀相似即可借用甲之物性",
+      "應查驗乙自身的吸水試驗及其代表型號",
+      "無釉可代替吸水試驗",
+      "厚度相近足以推定兩批孔隙一樣"
+    ],
+    "answer": 1,
+    "solution": "擠製及高溫燒成可使特定產品形成較緻密的組織，但無釉只說明表面沒有施釉，不是吸水率的數值。外觀相似的產品仍可能有不同孔隙和製程，送審應對應提貨型號的有效試驗資料，不直接借用他款報告。",
+    "explanation": "擠製及高溫燒成可使特定產品形成較緻密的組織，但無釉只說明表面沒有施釉，不是吸水率的數值。外觀相似的產品仍可能有不同孔隙和製程，送審應對應提貨型號的有效試驗資料，不直接借用他款報告。",
+    "optionExplanations": [
+      "外觀不能證明本體吸水與試驗結果相同",
+      "正確：以同款對應試驗確認實際性能",
+      "無釉是成形資訊而非測試",
+      "厚度相近不代表結構及孔隙相等"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metropolitan Ceramics｜無釉硬燒擠製地磚原廠技術問答",
+        "url": "https://metroceramics.com/quarry-tile-frequently-asked-questions/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2090",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2090,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無釉硬燒地磚材料與施工品管",
+    "question": "題設同一塊無釉磚乾質量 960 g，按指定試驗吸水後為 988 g。專案採嚴格小於 3.0% 為單片示例門檻，何者正確？",
+    "options": [
+      "3.0% 恰好達標",
+      "用吸水後質量算得約 2.83% 才是定義",
+      "以乾重計約 2.92%，此片低於門檻",
+      "增重為 28%，所以不合格"
+    ],
+    "answer": 2,
+    "solution": "吸水率以吸水後增加的質量除以原乾質量，故本例為二十八除以九百六十，再換成百分比約二點九二，低於題設三點零。這是單片及指定條件下的判斷，不能由一片或近似值直接宣稱整個送審批次均合格。",
+    "explanation": "吸水率以吸水後增加的質量除以原乾質量，故本例為二十八除以九百六十，再換成百分比約二點九二，低於題設三點零。這是單片及指定條件下的判斷，不能由一片或近似值直接宣稱整個送審批次均合格。",
+    "optionExplanations": [
+      "不能將約數寫成恰好等於且忽略嚴格小於",
+      "釐清分母應用乾質量不是吸水後質量",
+      "正確：定義與數值皆與題設相符",
+      "克數需要除以原質量才是百分比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Daltile｜Quarry Tile 技術與配套收邊資料",
+        "url": "https://digitalassets.daltile.com/content/dam/Daltile/website/resources/products/fact-sheets/quarry-tile/DAL_QuarryTile_FS.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1736",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1736,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系空調分配與平衡查驗",
+    "question": "末端水盤管在設計流量時，兩分集水器之間量得 42 kPa 的可用壓差。已知該支路的盤管、管線及其餘閥件合計耗 31 kPa。平衡閥此時應承擔的壓降為何？",
+    "options": [
+      "11 kPa",
+      "31 kPa",
+      "42 kPa",
+      "73 kPa"
+    ],
+    "answer": 0,
+    "solution": "從供水分集管走到回水分集管，串聯元件壓降相加恰為 42 kPa。扣除其它元件合計 31 kPa，餘下 11 kPa 才是平衡閥在設計流量的分配壓降。",
+    "explanation": "從供水分集管走到回水分集管，串聯元件壓降相加恰為 42 kPa。扣除其它元件合計 31 kPa，餘下 11 kPa 才是平衡閥在設計流量的分配壓降。",
+    "optionExplanations": [
+      "正確：壓差扣掉其他串聯損失",
+      "這是其他元件合計",
+      "誤把整個支路壓降交給單一閥",
+      "分項不能再加到總量上"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi idronics 8：Hydronic Balancing",
+        "url": "https://www.caleffi.com/sites/default/files/media/external-file/Idronics_8_NA_Hydronic%20balancing.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1737",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1737,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系空調分配與平衡查驗",
+    "question": "同一供回分集水器的兩個並聯支路各維持在設計點，分別量得流量 0.20 L/s、0.35 L/s。量測供回歧管壓差為 30 kPa。忽略歧管自身損失，兩路端壓差及合計流量為何？",
+    "options": [
+      "壓差各 15 kPa、總流量 0.55 L/s",
+      "壓差各 30 kPa、總流量 0.55 L/s",
+      "壓差各 30 kPa、總流量 0.15 L/s",
+      "壓差各 60 kPa、總流量 0.55 L/s"
+    ],
+    "answer": 1,
+    "solution": "兩支路共用同一供回節點，因此各自跨的是 30 kPa，而不是把壓差對半分。總流量由兩路一起流入及流出歧管，等於 0.20＋0.35＝0.55 L/s。",
+    "explanation": "兩支路共用同一供回節點，因此各自跨的是 30 kPa，而不是把壓差對半分。總流量由兩路一起流入及流出歧管，等於 0.20＋0.35＝0.55 L/s。",
+    "optionExplanations": [
+      "並聯壓差不對半分",
+      "正確：端差相同且流量相加",
+      "流量不能用支路之差",
+      "不同支路壓差不可相加做單支路端差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi idronics 8：Hydronic Balancing",
+        "url": "https://www.caleffi.com/sites/default/files/media/external-file/Idronics_8_NA_Hydronic%20balancing.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1738",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1738,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系空調分配與平衡查驗",
+    "question": "建築平面標出「逆回程」兩管分配。哪一條讀圖方式符合逆回程，而尚未宣稱它一定平衡？",
+    "options": [
+      "供水中最後到達的末端也是回水後最後回泵",
+      "兩管所有末端都單邊串接",
+      "供水先到的末端在回水路徑上離共同起點較長，形成先供後回",
+      "同一末端必須用獨立兩台泵"
+    ],
+    "answer": 2,
+    "solution": "逆回程安排使供水路程相對較短的支路具較長的回水路程，藉此讓各路總分配長度接近。盤管、管徑和配件的阻力仍可能不同，因此配置不能取代設計及實測平衡。",
+    "explanation": "逆回程安排使供水路程相對較短的支路具較長的回水路程，藉此讓各路總分配長度接近。盤管、管徑和配件的阻力仍可能不同，因此配置不能取代設計及實測平衡。",
+    "optionExplanations": [
+      "同時先供先回是另一種排列，不能稱逆回程",
+      "末端通常是分支並聯",
+      "正確：符合先供後回概念",
+      "不存在每路須兩台泵的要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi idronics 8：Hydronic Balancing",
+        "url": "https://www.caleffi.com/sites/default/files/media/external-file/Idronics_8_NA_Hydronic%20balancing.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2006",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2006,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "新市鎮規劃、土地與建築使用",
+    "question": "民間協會提出新市鎮選址建議，地方政府也表示支持。依新市鎮開發條例，劃定特定區的可行性規劃報告應由何機關核定？",
+    "options": [
+      "行政院",
+      "地方都市計畫委員會",
+      "內政部國土管理署自行核定",
+      "區內鄉鎮市公所"
+    ],
+    "answer": 0,
+    "solution": "第4條將勘選與核定分列。中央主管機關可參考民間提案，會同有關機關及所在地政府勘選並擬具可行性規劃報告，但報告仍須報行政院核定，才能依本條劃定新市鎮特定區。",
+    "explanation": "第4條將勘選與核定分列。中央主管機關可參考民間提案，會同有關機關及所在地政府勘選並擬具可行性規劃報告，但報告仍須報行政院核定，才能依本條劃定新市鎮特定區。",
+    "optionExplanations": [
+      "正確：行政院掌握報告核定權",
+      "地方都市計畫委員會不是此報告核定機關",
+      "中央擬具報告不等於署可自行核定",
+      "公所無本條核定權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "新市鎮開發條例第 4 條（民國 109/01/15 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070032&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2007",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2007,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "新市鎮規劃、土地與建築使用",
+    "question": "某新市鎮候選區有100名私有土地所有權人及80公頃私有土地。公告期間持反對意見者為50人，共持有40公頃。單就條例的法定調處門檻，下列何者正確？",
+    "options": [
+      "人數及面積均已達門檻",
+      "人數符合，但面積不符合",
+      "面積符合，但人數不符合",
+      "只要有反對意見就強制調處"
+    ],
+    "answer": 1,
+    "solution": "第5條第2項同時要求所有權人達半數以上、反對者所持私有土地超過全區私有土地半數。50人剛好達到人數條件，但40公頃恰為80公頃半數，未嚴格超過，因此不觸發本項強制調處。",
+    "explanation": "第5條第2項同時要求所有權人達半數以上、反對者所持私有土地超過全區私有土地半數。50人剛好達到人數條件，但40公頃恰為80公頃半數，未嚴格超過，因此不觸發本項強制調處。",
+    "optionExplanations": [
+      "面積不是達半即可",
+      "正確：人數可等於半數，面積不可",
+      "把兩個不等式顛倒",
+      "本項要求兩個累積門檻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "新市鎮開發條例第 5 條（民國 109/01/15 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070032&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2008",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2008,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "新市鎮規劃、土地與建築使用",
+    "question": "一處新市鎮特定區保護區未曾變為都市發展用地並開發。認定是否屬於逾二十年未開發使用時，應從何時開始計算？",
+    "options": [
+      "民間首次倡議之日",
+      "可行性報告公聽會當日",
+      "新市鎮特定區計畫發布實施之日",
+      "保護區最近一次地籍重測之日"
+    ],
+    "answer": 2,
+    "solution": "施行細則第6條以特定區計畫發布實施為起點，檢查保護區是否逾二十年仍未檢討變更為都市發展用地並進行開發建設。民間倡議、前期公聽會與地籍整理均不會另行起算這項期間。",
+    "explanation": "施行細則第6條以特定區計畫發布實施為起點，檢查保護區是否逾二十年仍未檢討變更為都市發展用地並進行開發建設。民間倡議、前期公聽會與地籍整理均不會另行起算這項期間。",
+    "optionExplanations": [
+      "倡議是前期事項",
+      "公聽會早於計畫發布",
+      "正確：特定區計畫發布實施才是起算點",
+      "地籍重測不是用途變更或法定起算事件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "新市鎮開發條例施行細則第 6 條（民國 88/10/16 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070034&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1715",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1715,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "聯合基礎平面與反力",
+    "question": "練習中的左柱、右柱中心沿長向相隔 5 m，柱力分別 360、840 kN；忽略基礎自重與柱端彎矩。柱群合力位在距左柱多少？",
+    "options": [
+      "5.00 m",
+      "3.50 m",
+      "2.50 m",
+      "1.50 m"
+    ],
+    "answer": 1,
+    "solution": "以左柱為取矩點，右柱提供 840×5 的一階矩，兩柱垂直力合計 1,200 kN。兩者相除得距左柱 3.50 m，可見合力偏向較重的右柱。這只是外力合成，還未決定底面反力分布。",
+    "explanation": "以左柱為取矩點，右柱提供 840×5 的一階矩，兩柱垂直力合計 1,200 kN。兩者相除得距左柱 3.50 m，可見合力偏向較重的右柱。這只是外力合成，還未決定底面反力分布。",
+    "optionExplanations": [
+      "將全部重量都視為作用在右柱位置。",
+      "正確：由右柱一階矩除以合力。",
+      "幾何中點只適用本題兩作用力相等時。",
+      "把右柱距離改算為左柱距離，或用了左柱的權重。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caltrans Foundation Manual：聯合與繫梁式基礎",
+        "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/foundation/sc-foundation-chapt4-a11y.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1716",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1716,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "聯合基礎平面與反力",
+    "question": "矩形聯合基礎兩柱合力 1,000 kN，沿長向距基礎左端 2.4 m；自重 200 kN、作用於底面形心 x=2.0 m。只比較合力線，不計其他載重。加入自重後，相對底面形心偏心由多少變為多少？",
+    "options": [
+      "0.400 m 變 0.333 m，仍偏右",
+      "0.400 m 變 0.480 m，仍偏右",
+      "0.400 m 變 0，完全置中",
+      "0.400 m 變 0.333 m，但改偏左"
+    ],
+    "answer": 0,
+    "solution": "以形心取矩最直接：基礎自重落在形心，未增加偏心矩，合矩仍是 1,000×0.4=400 kN·m；但合力變成 1,200 kN，所以偏心降至 0.333 m 且方向不翻轉。",
+    "explanation": "以形心取矩最直接：基礎自重落在形心，未增加偏心矩，合矩仍是 1,000×0.4=400 kN·m；但合力變成 1,200 kN，所以偏心降至 0.333 m 且方向不翻轉。",
+    "optionExplanations": [
+      "正確：同一正力矩除以較大的向下合力。",
+      "偏心不會因位於形心的新增載重而放大。",
+      "新增載重沒有提供反向力矩來抵消。",
+      "偏心矩符號沒有改變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-1-1905：淺基礎地工設計",
+        "url": "https://publibrary.sec.usace.army.mil/api/download?filename=EM+1110-1-1905_Geotechincal+Design+of+Shallow+Foundations+on+Soils_2025+07+22+-+Final.pdf&id=54658636-77d2-48df-f26b-5295a01899a7&preview=true"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1717",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1717,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "聯合基礎平面與反力",
+    "question": "梯形聯合基礎沿長向 6 m，兩端底面寬度分別為左 2 m、右 5 m，寬度中間線性變化且平面左右端中心共線。底面形心離左端多少？",
+    "options": [
+      "約 2.57 m",
+      "約 4.29 m",
+      "約 3.43 m",
+      "3.00 m"
+    ],
+    "answer": 2,
+    "solution": "底面可拆成寬 2 m 的矩形與左端零寬、右端增加 3 m 的三角形。兩者面積為 12、9 m²，形心座標 3、4 m。面積加權得 (12×3+9×4)/21，約為 3.43 m。",
+    "explanation": "底面可拆成寬 2 m 的矩形與左端零寬、右端增加 3 m 的三角形。兩者面積為 12、9 m²，形心座標 3、4 m。面積加權得 (12×3+9×4)/21，約為 3.43 m。",
+    "optionExplanations": [
+      "這是距右端的距離而非距左端。",
+      "未按兩個分塊各自的正確面積和形心加權。",
+      "正確：分塊靜矩除以底面總面積。",
+      "把梯形當成等寬矩形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caltrans Foundation Manual：聯合與繫梁式基礎",
+        "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/foundation/sc-foundation-chapt4-a11y.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ];
