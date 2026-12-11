@@ -252125,5 +252125,3705 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1864",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1864,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋頂天窗與採光罩現場查驗",
+    "question": "屋頂天窗設備表某列寫整組認證，廠商送來的卻只有中空玻璃單片性能報告。題定 UFGS 認定完整系統，下一步應要求什麼？",
+    "options": [
+      "比對含框、密封及指定玻璃的天窗整組證明",
+      "玻璃報告優先於所有裝配資料，可直接接受",
+      "把玻璃樣放在屋面就等於整體查證",
+      "只核對天窗周邊與外牆同色"
+    ],
+    "answer": 0,
+    "solution": "玻璃是天窗的一個元件，固定框、密封以及裝配關係也可能影響漏氣、滲水及熱性能。題設要求的是整套天窗產品證明，不是單獨一片玻璃的材料能力。應核對送審與圖面配套的型號和構成，再判定整組資料是否涵蓋該產品。",
+    "explanation": "玻璃是天窗的一個元件，固定框、密封以及裝配關係也可能影響漏氣、滲水及熱性能。題設要求的是整套天窗產品證明，不是單獨一片玻璃的材料能力。應核對送審與圖面配套的型號和構成，再判定整組資料是否涵蓋該產品。",
+    "optionExplanations": [
+      "正確：按系統範圍追蹤認證",
+      "玻璃單件不足以證明整窗",
+      "放樣不會取得整套試驗結果",
+      "同色不表示系統性能相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 08 60 45 Skylights and Translucent Panels，2.4–2.5",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/08%2060%2045.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1865",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1865,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋頂天窗與採光罩現場查驗",
+    "question": "天窗圖說原選裝於工地製作凸緣座上的款式，現場到貨卻是直接固定屋面板款。同開口大小可否直接換用？",
+    "options": [
+      "只要開口相同就等效",
+      "配件隨意調轉即可相同",
+      "必須按各款安裝基準和屋面接口查明，不能只比開口",
+      "用測光照度結果代表同樣邊界做法"
+    ],
+    "answer": 2,
+    "solution": "凸緣座裝和直接固定屋面的產品，會使用不同安裝基準、框罩介面和泛水配置。開口數字接近不等於外框位置、所需屋面條件及連接方式兼容，應先釐清實際型號和核准節點，再由設計和製造商核對能否更換。",
+    "explanation": "凸緣座裝和直接固定屋面的產品，會使用不同安裝基準、框罩介面和泛水配置。開口數字接近不等於外框位置、所需屋面條件及連接方式兼容，應先釐清實際型號和核准節點，再由設計和製造商核對能否更換。",
+    "optionExplanations": [
+      "僅比尺寸未驗證接口",
+      "改向無法將兩種裝置做法相同",
+      "正確：按核准系統重新核對接口",
+      "採光數據不表示屋面結合方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VELUX Professional・Skylight Flashing Systems（屋面材及安裝方式）",
+        "url": "https://pro.veluxusa.com/products/flashing-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1866",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1866,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋頂天窗與採光罩現場查驗",
+    "question": "低坡屋面水平每 1 m 落差 120 mm；若題設擬購 VELUX VS 屋面板直裝款，資料所列最小坡度 14°，且 tan 14° 約 0.249。如何判定？",
+    "options": [
+      "12% 等於 12°，因而與門檻只差 2°",
+      "坡為 1.2%，低於門檻",
+      "坡為 24.9%，恰等門檻",
+      "坡為 12%，低於約 24.9% 的產品門檻"
+    ],
+    "answer": 3,
+    "solution": "垂直落差一百二十毫米和水平一千毫米相除，得到零點一二即百分之十二。十四度的角度須透過正切換為坡度，才可以同量比較，換後約為百分之二十四點九。實際屋面低於題給型號的最低值，不可把百分率直接當角度。",
+    "explanation": "垂直落差一百二十毫米和水平一千毫米相除，得到零點一二即百分之十二。十四度的角度須透過正切換為坡度，才可以同量比較，換後約為百分之二十四點九。實際屋面低於題給型號的最低值，不可把百分率直接當角度。",
+    "optionExplanations": [
+      "百分率與角度不是同一數字",
+      "換算小數位錯一位",
+      "把門檻當成現地坡度",
+      "正確：先統一尺度再比較，推論正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VELUX Professional・VS Deck Mounted Skylights（額定坡度及泛水配套）",
+        "url": "https://pro.veluxusa.com/products/skylights/vs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1867",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1867,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋頂天窗與採光罩現場查驗",
+    "question": "常規泛水套組只確認用於低浪形屋面板。圖上改成高肋型覆面，採光窗大小不變。重送審的焦點何在？",
+    "options": [
+      "查屋面線條的顏色是否和天窗盒一致",
+      "核對泛水套件是否額定相配該屋面型式與坡度",
+      "保留同一套件就能因採光窗同尺寸而合格",
+      "只查採光玻璃的折射率"
+    ],
+    "answer": 1,
+    "solution": "屋面表面起伏會改變泛水貼合及排水交界，原本為低輪廓屋面核定的附件可能無法適配較高的波肋。應查天窗型號、坡度與新屋面材料搭配的製造商文件，再按原則核對接口詳圖；採光窗組件面積不變不能證明泛水無需重審。",
+    "explanation": "屋面表面起伏會改變泛水貼合及排水交界，原本為低輪廓屋面核定的附件可能無法適配較高的波肋。應查天窗型號、坡度與新屋面材料搭配的製造商文件，再按原則核對接口詳圖；採光窗組件面積不變不能證明泛水無需重審。",
+    "optionExplanations": [
+      "顏色不能涵蓋高肋的幾何及水流",
+      "正確：配套查核須包括屋面類型及坡度",
+      "同尺寸不足以推定",
+      "折射率與泛水介面不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VELUX Professional・Skylight Flashing Systems（屋面材及安裝方式）",
+        "url": "https://pro.veluxusa.com/products/flashing-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1868",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1868,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋頂天窗與採光罩現場查驗",
+    "question": "凸緣座天窗的預製膠墊在運送後有缺角，而外露金屬泛水片仍完整。檢查人員應如何記？",
+    "options": [
+      "缺膠墊另列為天窗與凸緣的接口缺失，不以金屬接片正常取代",
+      "泛水完善表示所有橡膠部位可省",
+      "只記窗寬，再在外側多刷塗料",
+      "缺角可以從竣工平面圖刪除記錄"
+    ],
+    "answer": 0,
+    "solution": "凸緣座裝式的天窗與凸緣間膠墊，和金屬泛水、水密疊層各管不同位置。即使可見泛水沒有刮損，膠墊斷口仍可能改變框和凸緣座的密合。應記位置與限制，依原技術資料處理後再復核，不得把其它層完好當成膠墊驗收已過。",
+    "explanation": "凸緣座裝式的天窗與凸緣間膠墊，和金屬泛水、水密疊層各管不同位置。即使可見泛水沒有刮損，膠墊斷口仍可能改變框和凸緣座的密合。應記位置與限制，依原技術資料處理後再復核，不得把其它層完好當成膠墊驗收已過。",
+    "optionExplanations": [
+      "正確：針對該缺失的特定水密界面查核",
+      "兩層並非彼此抵銷",
+      "窗寬和漆層不恢復指定密封",
+      "圖面更改不會修復材料缺失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VELUX Professional・Weathertight Skylight Product Systems（凸緣墊、底襯與泛水）",
+        "url": "https://pro.veluxusa.com/products/skylights/weathertight"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1869",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1869,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋頂天窗與採光罩現場查驗",
+    "question": "屋面採光窗詳圖有窗框集結露水的小槽和通至外部的出水口。安裝後新施工的內襯把下游口封住。何者合理？",
+    "options": [
+      "如果表面看不到，就隱藏作法即可",
+      "把槽的上口封緊可增加排水",
+      "室內結露的排水口原本不許出外",
+      "依詳圖確認槽與出口路徑未堵塞，不能任意封住既定出口"
+    ],
+    "answer": 3,
+    "solution": "某些天窗的框體要接收可能形成的凝結水或微量滲水，並沿預定通道導出。若內襯或飾材阻斷專用出口，水可能積在框槽內或改向室內；應分辨真正需氣密的縫與專門的出水位置，確認兩種功能都保留。",
+    "explanation": "某些天窗的框體要接收可能形成的凝結水或微量滲水，並沿預定通道導出。若內襯或飾材阻斷專用出口，水可能積在框槽內或改向室內；應分辨真正需氣密的縫與專門的出水位置，確認兩種功能都保留。",
+    "optionExplanations": [
+      "美觀不會恢復水路",
+      "封上口不是確保出口可用",
+      "本題的核准構造本來即向外導水",
+      "正確：完整維持槽與出口連通"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 08 60 45 Skylights and Translucent Panels，2.4–2.5",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/08%2060%2045.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1870",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1870,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋頂天窗與採光罩現場查驗",
+    "question": "獨立案例：題設以 75 Pa 查整組採光窗的空氣滲透量，每平方公尺限 0.20 L/s，組件投影測試面積 2.50 m²，儀器讀總量 0.58 L/s。如何判定？",
+    "options": [
+      "總量未超過 1.00 L/s，合格",
+      "單位面積 0.232 L/(s·m²)，高於題設上限",
+      "單位面積 1.45 L/(s·m²)，高於上限",
+      "單位面積 0.20 L/(s·m²)，剛好"
+    ],
+    "answer": 1,
+    "solution": "規格已把可接受風量按面積表達，需將總讀值零點五八除以試件面積二點五，得零點二三二。它高於零點二零；也可將限值按面積換回總量零點五，得到相同結論。壓差保持題指定條件，不能用不同壓差的讀值互換。",
+    "explanation": "規格已把可接受風量按面積表達，需將總讀值零點五八除以試件面積二點五，得零點二三二。它高於零點二零；也可將限值按面積換回總量零點五，得到相同結論。壓差保持題指定條件，不能用不同壓差的讀值互換。",
+    "optionExplanations": [
+      "將總限值誤訂為一公升每秒",
+      "正確：先除面積並遵照試驗壓差",
+      "不應乘面積而應相除",
+      "零點二是上限，不是測值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 08 60 45 Skylights and Translucent Panels，2.4–2.5",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/08%2060%2045.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1871",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1871,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋頂天窗與採光罩現場查驗",
+    "question": "複合採光罩樣板備有室外表面和天花側表面，兩面要求不同的清濁外觀。廠商提供一片只看得出室外霧面的樣板。速審時仍缺什麼？",
+    "options": [
+      "只缺該片印刷日期",
+      "外觀單面合格就自動兩面都合格",
+      "應提供可指認室內與室外兩面及其各自核定外觀的資料或樣件",
+      "只需把樣板在展示桌倒過來，不須核對面別"
+    ],
+    "answer": 2,
+    "solution": "採光罩中某些結構的內外面可以有不同方向的裝飾或透光效果。單面樣板只能支持已辨認表面的外觀，不能保證裝上後朝室內的一側就是指定結果。應按剖面、面別及樣板實證查兩面，必要時保留產品標識避免組裝方向混淆。",
+    "explanation": "採光罩中某些結構的內外面可以有不同方向的裝飾或透光效果。單面樣板只能支持已辨認表面的外觀，不能保證裝上後朝室內的一側就是指定結果。應按剖面、面別及樣板實證查兩面，必要時保留產品標識避免組裝方向混淆。",
+    "optionExplanations": [
+      "日期不證明兩面材質",
+      "各面的驗收條件可不同",
+      "正確：在實際面別上查各自需求",
+      "翻面不等於該面按核准製作"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 08 60 45 Skylights and Translucent Panels，2.4–2.5",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/08%2060%2045.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1872",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1872,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋頂天窗與採光罩現場查驗",
+    "question": "在通廊採光屋頂的技術書，製造商提供抗雨測試，但沒列原案指定的室內側結露指標。該怎麼記錄？",
+    "options": [
+      "試驗通過不能取代結露指標資料，兩項仍分開核對",
+      "不可見漏水便同時沒有結露",
+      "抗雨測試與室內表面結露是完全相同的觀察",
+      "只要記下外場相對濕度即可從報告刪除其他項目"
+    ],
+    "answer": 0,
+    "solution": "抗雨是從指定外部水負荷的角度檢查滲漏，結露則涉及濕空氣接觸較冷的組件表面。外水不進入不代表室側不會結露。若招標分別要求兩項資料，應索取對應的整組產品性能，並明確註明目前哪一項證據尚未提供。",
+    "explanation": "抗雨是從指定外部水負荷的角度檢查滲漏，結露則涉及濕空氣接觸較冷的組件表面。外水不進入不代表室側不會結露。若招標分別要求兩項資料，應索取對應的整組產品性能，並明確註明目前哪一項證據尚未提供。",
+    "optionExplanations": [
+      "正確：區分水的來源及驗證需求",
+      "不漏雨不能證明室側無結露",
+      "兩種現象的試驗條件不同",
+      "只有外場濕度不等於窗體指標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 08 60 45 Skylights and Translucent Panels，2.4–2.5",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/08%2060%2045.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1873",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1873,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋頂天窗與採光罩現場查驗",
+    "question": "一體採光屋頂圖將天窗本體框與現有屋面框接合。監造發現工場為消除前後高差，擅將有相對位移空間的附件卡死。首要檢查是？",
+    "options": [
+      "戶外反射的玻璃色",
+      "替換後能否按核准詳圖保留框間應有的相對移動",
+      "構件總箱數是否完整",
+      "鏡面亮度是否較低"
+    ],
+    "answer": 1,
+    "solution": "完成後表面齊平不是接口的唯一目標。採光框與周圍屋面在服務期間可能有相對伸縮，若把原留活動部位卡死，可能讓需由節點吸收的變形直接傳給密封或窗框。因此應以原核准的活動部位和配件功能核對新處置。",
+    "explanation": "完成後表面齊平不是接口的唯一目標。採光框與周圍屋面在服務期間可能有相對伸縮，若把原留活動部位卡死，可能讓需由節點吸收的變形直接傳給密封或窗框。因此應以原核准的活動部位和配件功能核對新處置。",
+    "optionExplanations": [
+      "色相不能表明接頭是否被鎖住",
+      "正確：對應材料相對運動需要",
+      "箱數不能查實際裝配功能",
+      "反光不是接點驗收值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 08 60 45 Skylights and Translucent Panels，2.4–2.5",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/08%2060%2045.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1874",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1874,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋頂天窗與採光罩現場查驗",
+    "question": "固定式天窗產品配置表有保溫玻璃、透明面側與框型資料。另一班欲用只見玻璃尺寸無框厚的屋頂細圖直接放樣內飾洞口。何者適當？",
+    "options": [
+      "玻璃外緣必然等於裝配外緣",
+      "內飾洞口只須按走道燈具配置",
+      "採光面積可直接當作開口長寬",
+      "同時查裝配外框、採光淨面與室內飾口尺寸基準"
+    ],
+    "answer": 3,
+    "solution": "採光淨面、製品框組尺度和室內飾口並非同一個尺寸，且可分別以不同基準表示。內襯和頂部收口需要了解框、座體及屋面關係，不能把玻璃面積推成施工開洞。先比對核准平剖面、型號圖及現場對位，再完成室內放樣。",
+    "explanation": "採光淨面、製品框組尺度和室內飾口並非同一個尺寸，且可分別以不同基準表示。內襯和頂部收口需要了解框、座體及屋面關係，不能把玻璃面積推成施工開洞。先比對核准平剖面、型號圖及現場對位，再完成室內放樣。",
+    "optionExplanations": [
+      "玻璃不含框和收邊尺度",
+      "燈具位置不能定義天窗安裝孔",
+      "面積也不指出兩邊尺度或基準",
+      "正確：把三組常混淆的尺寸分開"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 08 60 45 Skylights and Translucent Panels，2.4–2.5",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/08%2060%2045.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1875",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1875,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋頂天窗與採光罩現場查驗",
+    "question": "一體天窗樣件外框寬 1,240 mm，兩側框料從外線至透光區各占 110 mm；下方挑眉另自一側遮入 45 mm，另一側不遮。只求該方向的直線有效開敞寬度是多少？",
+    "options": [
+      "1,020 mm",
+      "1,085 mm",
+      "975 mm",
+      "1,195 mm"
+    ],
+    "answer": 2,
+    "solution": "先由外框寬一千二百四十扣掉兩側實體框料各一百一十，玻璃可見淨寬為一千零二十毫米。題示挑眉只在一側遮入四十五，再扣一次即得九百七十五。這是指定方向的幾何開敞寬度，不等於實際採光量的完整計算。",
+    "explanation": "先由外框寬一千二百四十扣掉兩側實體框料各一百一十，玻璃可見淨寬為一千零二十毫米。題示挑眉只在一側遮入四十五，再扣一次即得九百七十五。這是指定方向的幾何開敞寬度，不等於實際採光量的完整計算。",
+    "optionExplanations": [
+      "僅算玻璃可見寬未扣下方遮入",
+      "未把兩側框料正確計入",
+      "正確：兩側框與單側遮擋均已扣除",
+      "只扣挑眉而未扣框"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 08 60 45 Skylights and Translucent Panels，2.4–2.5",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/08%2060%2045.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1876",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1876,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋頂天窗與採光罩現場查驗",
+    "question": "金屬框採光罩的送審剖面標示連續金屬內外框，原批准樣件卻有中間隔熱斷橋。廠商聲稱只要換同一片中空玻璃就相同。何者正確？",
+    "options": [
+      "框部隔熱作法需另核對，玻璃相同不能補證框的熱橋中斷",
+      "玻璃相同時可推定內外金屬都沒有連續熱路徑",
+      "玻璃面積相同即毋須審斷橋",
+      "隔熱斷橋只指更換屋面上的落水管"
+    ],
+    "answer": 0,
+    "solution": "金屬框可形成不同於玻璃面的熱傳路徑，隔熱斷橋是在框構造中用低導熱部位降低直接通路。更換中空玻璃只針對玻璃部位，不會把一個連續金屬框改成有斷橋的框。應核對框的實際剖面及整組性能資料。",
+    "explanation": "金屬框可形成不同於玻璃面的熱傳路徑，隔熱斷橋是在框構造中用低導熱部位降低直接通路。更換中空玻璃只針對玻璃部位，不會把一個連續金屬框改成有斷橋的框。應核對框的實際剖面及整組性能資料。",
+    "optionExplanations": [
+      "正確：按位置辨認熱傳途徑，不能互補證明",
+      "連續金屬本來就可能成為熱路徑",
+      "面積不反映框的構造",
+      "落水管不是框隔熱斷橋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 08 60 45 Skylights and Translucent Panels，2.4–2.5",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/08%2060%2045.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1877",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1877,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋頂天窗與採光罩現場查驗",
+    "question": "天窗交界屋面指定有黏性底層與外露金屬泛水，工班只有試驗看得到的外片照片，就把全部水密層勾為完成。其證明何處不足？",
+    "options": [
+      "照片看得到外層，表示其下各道必然已裝",
+      "金屬泛水正常不代表黏性底層有按核准層次及範圍施作，應補隱蔽工序證據",
+      "底層只需要出示窗玻璃購買證明",
+      "可以直接用室內日照圖代替底層查驗"
+    ],
+    "answer": 1,
+    "solution": "多道水保護層的外件可能將底層蓋住。外片施工整齊只能確認可見部分，須有遮蔽前位置、搭接或有效的施工查核紀錄來支持是否施工底層；否則就應把未能驗明的項目列出釐清，不能憑成品照片推定全部完成。",
+    "explanation": "多道水保護層的外件可能將底層蓋住。外片施工整齊只能確認可見部分，須有遮蔽前位置、搭接或有效的施工查核紀錄來支持是否施工底層；否則就應把未能驗明的項目列出釐清，不能憑成品照片推定全部完成。",
+    "optionExplanations": [
+      "可見影像未涵蓋隱蔽層",
+      "正確：正確指出證據範圍和所缺紀錄",
+      "玻璃單據不是底層作業紀錄",
+      "採光設計不證明屋面界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VELUX Professional・Weathertight Skylight Product Systems（凸緣墊、底襯與泛水）",
+        "url": "https://pro.veluxusa.com/products/skylights/weathertight"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1878",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1878,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "管型自然採光設備安裝與交接",
+    "question": "某走廊採光管的驗收表將屋頂集光罩、反射管和室內擴散盤寫成同一部件。功能上應如何拆列？",
+    "options": [
+      "集光罩可獨自把光分布到遠端天花",
+      "擴散盤用於補屋頂泛水",
+      "屋頂集光、管內傳送及室內擴散是不同位置的作用",
+      "反射管的主要功能是替代空調回風"
+    ],
+    "answer": 2,
+    "solution": "管型採光系統由屋端取得自然光、經有反射內面的管路傳送，再由室內端組件散開光線。它們組合成一套設備，各處需不同的固定、密封或性能查核。把三處當成同一零件會讓送審、驗收及保養都漏掉位置和功能。",
+    "explanation": "管型採光系統由屋端取得自然光、經有反射內面的管路傳送，再由室內端組件散開光線。它們組合成一套設備，各處需不同的固定、密封或性能查核。把三處當成同一零件會讓送審、驗收及保養都漏掉位置和功能。",
+    "optionExplanations": [
+      "中間與末端仍需具功能組件",
+      "屋頂泛水不由室內擴散盤完成",
+      "正確：正確分列取光、傳光和出光",
+      "光管不是一般回風風管"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Solatube・Brighten Up 160 DS / 290 DS 安裝手冊，951780 v3.5，部件表及步驟 1、11–13",
+        "url": "https://solatube.com/wp-content/uploads/2023/04/951780-Brighten-Up-Install-Instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1879",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1879,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "管型自然採光設備安裝與交接",
+    "question": "指定 Solatube 指南要求每個反射管套接至少 38 mm。試排兩段完全平直管，各長 740 mm。只計兩段與一個接頭，能達到的最大有效長度為何？",
+    "options": [
+      "1,518 mm",
+      "1,480 mm",
+      "1,404 mm",
+      "1,442 mm"
+    ],
+    "answer": 3,
+    "solution": "兩段名義總長一千四百八十毫米，但套疊的三十八毫米會重合，不可算兩次。單一接頭扣一次最小疊長，最大有效長度得一千四百四十二。這是依題給直管長的計量，現場接到頂底零件時還要按實際型號及圖面查可用長度。",
+    "explanation": "兩段名義總長一千四百八十毫米，但套疊的三十八毫米會重合，不可算兩次。單一接頭扣一次最小疊長，最大有效長度得一千四百四十二。這是依題給直管長的計量，現場接到頂底零件時還要按實際型號及圖面查可用長度。",
+    "optionExplanations": [
+      "疊合距離應扣不是增加",
+      "把重疊算了兩次",
+      "一個接頭不需扣兩個三十八",
+      "正確：只扣一次最低套接量得到最大長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Solatube・Brighten Up 160 DS / 290 DS 安裝手冊，951780 v3.5，部件表及步驟 1、11–13",
+        "url": "https://solatube.com/wp-content/uploads/2023/04/951780-Brighten-Up-Install-Instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1880",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1880,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "管型自然採光設備安裝與交接",
+    "question": "北半球某館採用含 LightTracker 反射配件的題示型號，樣板反射面朝北；原廠該型號圖示要求北半球朝南。驗收如何記載？",
+    "options": [
+      "先按型號圖與現場方位校對，屬方向不符而非天花擴散盤瑕疵",
+      "只要反射面朝上就同時滿足水平朝向",
+      "把指南的北半球和南半球互換以通過",
+      "室內光盤旋轉後可改變屋頂反射件安裝朝向"
+    ],
+    "answer": 0,
+    "solution": "題示反射配件有原廠依所在半球指定的方向。校對時應從實際方位與型號圖確認它朝向，不能以室內燈具方位或當下光量代替。即使兩端屬同一系統，旋轉位於天花的擴散盤也會與屋頂部件的方位各自獨立。",
+    "explanation": "題示反射配件有原廠依所在半球指定的方向。校對時應從實際方位與型號圖確認它朝向，不能以室內燈具方位或當下光量代替。即使兩端屬同一系統，旋轉位於天花的擴散盤也會與屋頂部件的方位各自獨立。",
+    "optionExplanations": [
+      "正確：符合產品限定方向並定位錯誤部位",
+      "朝上不能替代朝南的方位",
+      "互換會違背題給原廠圖",
+      "下端操作不會改變屋面零件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Solatube・Brighten Up 160 DS / 290 DS 安裝手冊，951780 v3.5，部件表及步驟 1、11–13",
+        "url": "https://solatube.com/wp-content/uploads/2023/04/951780-Brighten-Up-Install-Instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1881",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1881,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "管型自然採光設備安裝與交接",
+    "question": "展覽區一支管型天窗從屋面改成在垂直立牆出頭；仍擬用只明列屋頂上的同一集光與泛水組件。哪一項正確？",
+    "options": [
+      "屋頂件天生適用任意方向",
+      "需先核對垂直面用途是否有額定組件，不以屋面產品資料直接通過",
+      "只要改成較亮反射管即可處理立面水密",
+      "同一管徑意味防水介面相同"
+    ],
+    "answer": 1,
+    "solution": "指定品牌的屋端部件按屋面集光和屋面泛水的使用方式設計。若在垂直牆面，需要不同安裝介面及相應的產品適用證據，不能僅因管子可以連接就推定可改方位。重新審查應同時涵蓋取光表現與實際牆身的防護配套。",
+    "explanation": "指定品牌的屋端部件按屋面集光和屋面泛水的使用方式設計。若在垂直牆面，需要不同安裝介面及相應的產品適用證據，不能僅因管子可以連接就推定可改方位。重新審查應同時涵蓋取光表現與實際牆身的防護配套。",
+    "optionExplanations": [
+      "原產品用途有方向和界面限制",
+      "正確：回到該安裝面的具體證明",
+      "反射能力不決定牆外防水",
+      "同管徑未證明收口適配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Solatube・Commercial Product FAQs（管程、採光、擴散盤維護及屋面隔層）",
+        "url": "https://solatube.com/commercial/faq/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1882",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1882,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "管型自然採光設備安裝與交接",
+    "question": "型號相同的兩支採光管，直線示意路徑不碰設備，施工改成避讓時用了多段偏移。送審封面只留屋面至室內的垂直高差。哪項資訊最有用？",
+    "options": [
+      "現場通過吊頂天空顏色",
+      "只要各段是同管徑便不需計總長",
+      "記實際折線管程及轉接位置，與原廠供用方式對照",
+      "改用同一套採光盤的清潔文件代表改線核准"
+    ],
+    "answer": 2,
+    "solution": "屋面至天花的標高差並不等於各節連接後的實際管路長度。平面避讓、偏轉件和折線長度會改變可施工空間以及把光從一端送到另一端的條件；應用剖面記錄實際走向，再和指定產品支援的配置查核，不只留垂直距離。",
+    "explanation": "屋面至天花的標高差並不等於各節連接後的實際管路長度。平面避讓、偏轉件和折線長度會改變可施工空間以及把光從一端送到另一端的條件；應用剖面記錄實際走向，再和指定產品支援的配置查核，不只留垂直距離。",
+    "optionExplanations": [
+      "顏色不能說明折線路徑",
+      "同管徑不足以代表管程",
+      "正確：圖上保留可核實的路徑和配件",
+      "清潔程序不支援管路變更"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Solatube・Commercial Product FAQs（管程、採光、擴散盤維護及屋面隔層）",
+        "url": "https://solatube.com/commercial/faq/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1883",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1883,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "管型自然採光設備安裝與交接",
+    "question": "指定參考 Solatube 290 DS 為求適當光輸出的推薦管程上限 9.0 m，現場放樣三段管路中心長 3.6、2.1、3.7 m（已為安裝後淨長）。應如何記錄？",
+    "options": [
+      "總長 8.4 m，尚餘 0.6 m",
+      "總長 9.0 m，剛好",
+      "總長 6.4 m，尚餘 2.6 m",
+      "總長 9.4 m，已超推薦值 0.4 m，需進一步核對選型"
+    ],
+    "answer": 3,
+    "solution": "題已提供各段安裝後中心線的有效長度，不應重複扣套接量。三點六、二點一、三點七加總九點四公尺，超過原廠為適當光輸出所建議的九公尺四十公分。這是選型與表現的查核線索，不是將所有情況都解讀為法定絕對上限。",
+    "explanation": "題已提供各段安裝後中心線的有效長度，不應重複扣套接量。三點六、二點一、三點七加總九點四公尺，超過原廠為適當光輸出所建議的九公尺四十公分。這是選型與表現的查核線索，不是將所有情況都解讀為法定絕對上限。",
+    "optionExplanations": [
+      "加總數字不符",
+      "把宗旨推薦值當測量結果",
+      "漏算或錯選路徑段",
+      "正確：正確辨別實際管程與推薦尺度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Solatube・Commercial Product FAQs（管程、採光、擴散盤維護及屋面隔層）",
+        "url": "https://solatube.com/commercial/faq/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1884",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1884,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "管型自然採光設備安裝與交接",
+    "question": "商用採光管有不同年代、系列的擴散盤。保養表僅有「全部沿固定方向轉開」一句，未註型號、年份。哪項較妥當？",
+    "options": [
+      "依各實際型號和版本整理拆裝資料，並保留指定密封件辨認",
+      "所有擴散盤終究都一樣，可統一寫法",
+      "遇拆不開即改用現場切割",
+      "不需要密封件，光線也照樣能透過"
+    ],
+    "answer": 0,
+    "solution": "原廠對不同年代和系列的擴散盤有不同扣接、轉接及重裝方式，外貌接近的產品也不能一概套用同一句。交付資料應能核對型號、出廠系列和相對應的維護說明，清潔後則按圖確認原本密封零件保持完整。",
+    "explanation": "原廠對不同年代和系列的擴散盤有不同扣接、轉接及重裝方式，外貌接近的產品也不能一概套用同一句。交付資料應能核對型號、出廠系列和相對應的維護說明，清潔後則按圖確認原本密封零件保持完整。",
+    "optionExplanations": [
+      "正確：版本與零件皆可追溯",
+      "不同扣件可能根本不支援統一轉法",
+      "破壞性處理不能取代正確拆裝",
+      "透光不代表組件密封可刪"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Solatube・Commercial Product FAQs（管程、採光、擴散盤維護及屋面隔層）",
+        "url": "https://solatube.com/commercial/faq/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1885",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1885,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "管型自然採光設備安裝與交接",
+    "question": "管型日光設備箱外只標示型號。送貨單寫「每箱都有兩段加長管」，實際裝箱清冊註明某些套件不含。正確的收料檢查是哪個？",
+    "options": [
+      "直接以同品牌商品算每箱兩段",
+      "按本次確切套組外標及清冊實點，分列標準件和另購延伸件",
+      "箱重相近就可算有兩件",
+      "有一片擴散盤就一定備足全部長度"
+    ],
+    "answer": 1,
+    "solution": "同一設備系列可能依套組調整所附延伸件，產品說明會提示查看該箱標籤。收料要對照本案核准的路徑和實際數量，列出已包含與須另購的項目，不能按其它版本的箱清單推定。如此才能在封天花之前發現可能的短料。",
+    "explanation": "同一設備系列可能依套組調整所附延伸件，產品說明會提示查看該箱標籤。收料要對照本案核准的路徑和實際數量，列出已包含與須另購的項目，不能按其它版本的箱清單推定。如此才能在封天花之前發現可能的短料。",
+    "optionExplanations": [
+      "品牌無法確保箱內配置一樣",
+      "正確：依到場套組與工程需求核對",
+      "總重量不能辨識兩段延伸件",
+      "不同零件不能交叉證明數量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Solatube・Brighten Up 160 DS / 290 DS 安裝手冊，951780 v3.5，部件表及步驟 1、11–13",
+        "url": "https://solatube.com/wp-content/uploads/2023/04/951780-Brighten-Up-Install-Instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1886",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1886,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "管型自然採光設備安裝與交接",
+    "question": "題定 Solatube 樣板室內頂板洞口應為 Ø375 mm，放樣人員誤將規定的孔徑當成圓的半徑。其錯誤放樣的直徑及超額是多少？",
+    "options": [
+      "375 mm，無超額",
+      "187.5 mm，少 187.5 mm",
+      "750 mm，超額 375 mm",
+      "562.5 mm，超額 187.5 mm"
+    ],
+    "answer": 2,
+    "solution": "圖上直徑符號所指的是由圓一側穿過中心到另一側的距離，不是中心到外緣。若放樣半徑三百七十五毫米，直徑就成七百五十，比指定直徑增加三百七十五；施工前應以廠圖和實體模板重新比對，而不宜直接在板上作業。",
+    "explanation": "圖上直徑符號所指的是由圓一側穿過中心到另一側的距離，不是中心到外緣。若放樣半徑三百七十五毫米，直徑就成七百五十，比指定直徑增加三百七十五；施工前應以廠圖和實體模板重新比對，而不宜直接在板上作業。",
+    "optionExplanations": [
+      "忽略放樣誤讀，實際會加倍",
+      "這是原正確半徑而非誤放直徑",
+      "正確：直徑與增額都由半徑誤讀求得",
+      "只多加半個錯誤半徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Solatube・Brighten Up 160 DS / 290 DS 安裝手冊，951780 v3.5，部件表及步驟 1、11–13",
+        "url": "https://solatube.com/wp-content/uploads/2023/04/951780-Brighten-Up-Install-Instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1887",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1887,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "管型自然採光設備安裝與交接",
+    "question": "採光管管縫搭接已實測合格，施工員卻在隱蔽前貼膠帶紀錄中只拍外觀，不能證明全部指定接合縫有密合。應把哪兩件事分開查？",
+    "options": [
+      "合格搭接就不需查密合",
+      "鋁箔膠帶是裝箱保護，可不限位置",
+      "拍一處管身全貌可代表所有接縫",
+      "套疊幾何及指定封縫作業分開核對並標明接頭"
+    ],
+    "answer": 3,
+    "solution": "套疊長度是管節幾何連接量，接縫的密合和指定封材則屬不同查驗。高度數字正確不會自動證明管縫已封好。封天花前應依圖把各節接口的位置、搭接及封縫查核對上，必要時用可定位的施工照片補足記錄。",
+    "explanation": "套疊長度是管節幾何連接量，接縫的密合和指定封材則屬不同查驗。高度數字正確不會自動證明管縫已封好。封天花前應依圖把各節接口的位置、搭接及封縫查核對上，必要時用可定位的施工照片補足記錄。",
+    "optionExplanations": [
+      "兩項不能互相推代",
+      "題定膠帶用於特定密合項目",
+      "全貌不足以辨識每個隱蔽接頭",
+      "正確：幾何與密合分項查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Solatube・Brighten Up 160 DS / 290 DS 安裝手冊，951780 v3.5，部件表及步驟 1、11–13",
+        "url": "https://solatube.com/wp-content/uploads/2023/04/951780-Brighten-Up-Install-Instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1888",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1888,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "管型自然採光設備安裝與交接",
+    "question": "改裝屋頂採光管時穿過既有防潮隔層。截面圖只呈現圓管外徑，工場提議把隔層在管周任意切開，事後只做室內面清潔。何者合理？",
+    "options": [
+      "以天花較乾即可免查被穿越的隔層",
+      "屋面不漏雨便能證明防潮層連續",
+      "若原構造有防潮界面，應協調管周核准的復原封接，不留不明斷點",
+      "灰塵清乾淨即可使隔層接回"
+    ],
+    "answer": 2,
+    "solution": "穿越屋頂構造會中斷原有膜層，必須查其在本案是否負責氣密或防潮並依相符細部復原。室內端清潔看不見這層的接續，屋面防雨合格也不代表屋組構內側的膜連續。應列成穿越位置的專用接口查驗事項。",
+    "explanation": "穿越屋頂構造會中斷原有膜層，必須查其在本案是否負責氣密或防潮並依相符細部復原。室內端清潔看不見這層的接續，屋面防雨合格也不代表屋組構內側的膜連續。應列成穿越位置的專用接口查驗事項。",
+    "optionExplanations": [
+      "天花狀態不能證明隔層接續",
+      "外防水與內部防潮非同一部位",
+      "正確：辨識原構造及指定接合回復",
+      "清潔不會接合開口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Solatube・Commercial Product FAQs（管程、採光、擴散盤維護及屋面隔層）",
+        "url": "https://solatube.com/commercial/faq/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1889",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1889,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "管型自然採光設備安裝與交接",
+    "question": "預先定位在天花中心的管型採光設備投影點，抄到屋面結構圖發現上方就是固定梁。施工班準備照原中心下單並另行切除構件。對審圖而言先做何事？",
+    "options": [
+      "暫緩該位置開孔並協調管路避讓和核准新路徑，不擅改構架",
+      "中心和室內燈等距就可直接改梁",
+      "將天花擴散盤尺寸放大可消除梁的干涉",
+      "直接將圖中的梁線擦掉便符圖"
+    ],
+    "answer": 0,
+    "solution": "導光管的開孔須同時考慮上、下端空間以及其間的固定構件。遇到梁時不能只按天花外觀重排開孔或在現場為了通過就擅自變更構架；要在安裝前協調可用路徑及所需配件，並由有權責人員核定調整。",
+    "explanation": "導光管的開孔須同時考慮上、下端空間以及其間的固定構件。遇到梁時不能只按天花外觀重排開孔或在現場為了通過就擅自變更構架；要在安裝前協調可用路徑及所需配件，並由有權責人員核定調整。",
+    "optionExplanations": [
+      "正確：避開未經核准的結構修改",
+      "天花外觀不是改構件的依據",
+      "擴散盤變大不會移走梁",
+      "圖紙不能消除實際障礙物"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Solatube・Brighten Up 160 DS / 290 DS 安裝手冊，951780 v3.5，部件表及步驟 1、11–13",
+        "url": "https://solatube.com/wp-content/uploads/2023/04/951780-Brighten-Up-Install-Instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1890",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1890,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "管型自然採光設備安裝與交接",
+    "question": "指定導光管廠樣套組有「擴散盤」及另一片「效果透鏡」。安裝公司希望以任一個透明盤片代替兩者，理由是夜間都沒有光。為什麼不能用此理由驗收？",
+    "options": [
+      "夜間無光表示白天也無功能",
+      "只要日照角度相同就一定可互換",
+      "材料透明都可以不用確認型號",
+      "兩件在原套組有各自位置或光學作用，須核對核准零件與配置"
+    ],
+    "answer": 3,
+    "solution": "夜間缺乏自然入射光，不能用沒看到照度變化證明兩種元件同樣。完整套組的不同盤片可有不同組裝位置和效果，交付時應用型號、配件清冊與樣板逐件比對，不可把所有透明零件一律視為同作用。",
+    "explanation": "夜間缺乏自然入射光，不能用沒看到照度變化證明兩種元件同樣。完整套組的不同盤片可有不同組裝位置和效果，交付時應用型號、配件清冊與樣板逐件比對，不可把所有透明零件一律視為同作用。",
+    "optionExplanations": [
+      "夜間環境只說明此刻缺光",
+      "光的入射方向不會令構件用途相同",
+      "透明片仍各有功能與相配裝配",
+      "正確：依清冊及裝配位置分開查證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Solatube・Brighten Up 160 DS / 290 DS 安裝手冊，951780 v3.5，部件表及步驟 1、11–13",
+        "url": "https://solatube.com/wp-content/uploads/2023/04/951780-Brighten-Up-Install-Instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1891",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1891,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "管型自然採光設備安裝與交接",
+    "question": "場內有人希望直接依兩個天花透光盤的直徑比例推定交付照度，各迴路的實際管程與屋頂取光位置不同。如何查驗比較妥當？",
+    "options": [
+      "照度只看直徑，不需考慮位置",
+      "建立各安裝路徑與屋端條件的紀錄，必要時依約查實際採光表現",
+      "把兩個盤的直徑相加即可估算地坪照度",
+      "視覺上較大的圓盤永遠較亮"
+    ],
+    "answer": 1,
+    "solution": "出光盤大小只是系統參數之一，屋面接收的日光、經過的管程及相關光學構件也會影響室內表現。單以盤徑比直接推算照度並沒有把其他條件控制一致。應核對各迴路的配置，需要時按相應契約驗證位置與環境下的採光。",
+    "explanation": "出光盤大小只是系統參數之一，屋面接收的日光、經過的管程及相關光學構件也會影響室內表現。單以盤徑比直接推算照度並沒有把其他條件控制一致。應核對各迴路的配置，需要時按相應契約驗證位置與環境下的採光。",
+    "optionExplanations": [
+      "忽略屋端及管程變因",
+      "正確：形成可追蹤的完整條件再理性判讀",
+      "直徑加總不是照度計算",
+      "盤較大不保證端到端光量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Solatube・Commercial Product FAQs（管程、採光、擴散盤維護及屋面隔層）",
+        "url": "https://solatube.com/commercial/faq/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1576",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1576,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "走廊的管式採光設備由外部集光端、反射管和天花端罩組成。業主提議把天花端罩原地換成不透光的金屬封板。只看管式採光功能，何者正確？",
+    "options": [
+      "此舉會提高室內可見光傳輸",
+      "光在管出口被截住，不能仍按原擴散出光估算",
+      "端罩只影響屋面構造，與房內出光無關",
+      "反射管會讓光穿過不透明封板"
+    ],
+    "answer": 1,
+    "solution": "光須先由外部端收集並沿管內傳輸，最後穿過室內端罩才會進入使用空間。天花端封成不透明，即使外部集光與管壁性能沒變，也不能把原本的出光量保留在室內模型中。",
+    "explanation": "光須先由外部端收集並沿管內傳輸，最後穿過室內端罩才會進入使用空間。天花端封成不透明，即使外部集光與管壁性能沒變，也不能把原本的出光量保留在室內模型中。",
+    "optionExplanations": [
+      "未透光的封板不是提高出光的方式",
+      "正確：截斷最後一段可見光路",
+      "端罩參與室內出光及分布",
+      "反射管不會使不透明構件變透明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 官方工程參考｜管式採光的光學及熱模型",
+        "url": "https://bigladdersoftware.com/epx/docs/22-1/engineering-reference/daylighting-devices.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1577",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1577,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "採光管試件在人工光源下只能讀到透明集光罩的可見光透射率 0.90。採購報告要拿這個值直接當作「室外入光到室內出光」整體效率。應如何修正？",
+    "options": [
+      "透明罩單片透射率就是整組效率",
+      "把 0.90 除屋面材厚即可",
+      "只量擴散罩材色就能扣掉其餘損耗",
+      "還須取得管段及室內擴散端的可見光傳輸資料，別把單片值充作整組"
+    ],
+    "answer": 3,
+    "solution": "室外至室內的光路會經過集光罩、反射管和末端擴散構件。單測外罩只得到第一段的傳輸，整組值還受管壁反射損耗、其他構件和光線角度影響，因此不能從一片材料直接沿用。",
+    "explanation": "室外至室內的光路會經過集光罩、反射管和末端擴散構件。單測外罩只得到第一段的傳輸，整組值還受管壁反射損耗、其他構件和光線角度影響，因此不能從一片材料直接沿用。",
+    "optionExplanations": [
+      "少算後續部件傳輸",
+      "屋面厚度不是此比值的換算量",
+      "顏色不能補齊其餘透射損失",
+      "正確：用完整傳輸路徑判斷整體效率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 官方工程參考｜管式採光的光學及熱模型",
+        "url": "https://bigladdersoftware.com/epx/docs/22-1/engineering-reference/daylighting-devices.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1578",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1578,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "題設只看一束理想可見光；經 8 次管壁反射而每次保留前一次的 0.97，不計其他介面損失。出射光約為原光束多少？",
+    "options": [
+      "78%",
+      "76%",
+      "97%",
+      "24%"
+    ],
+    "answer": 0,
+    "solution": "每一次的保留比例都乘在上一次剩下的光量上，因此須連乘八次而不是一次扣掉八份原光量。0.97 的八次方約為 0.784，按題要求取整約 78%；此值不含真正設備的其他光損。",
+    "explanation": "每一次的保留比例都乘在上一次剩下的光量上，因此須連乘八次而不是一次扣掉八份原光量。0.97 的八次方約為 0.784，按題要求取整約 78%；此值不含真正設備的其他光損。",
+    "optionExplanations": [
+      "正確：連乘八次後取整",
+      "以 1−8×0.03 近似，並非題示精確乘法",
+      "只算一次反射",
+      "把線性失量當成剩餘光量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 官方工程參考｜管式採光的光學及熱模型",
+        "url": "https://bigladdersoftware.com/epx/docs/22-1/engineering-reference/daylighting-devices.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1579",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1579,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "設計提供某一指定入射角的簡化可見光鏈：外罩 0.80、反射管有效 0.75、室內出光罩 0.60。各值皆相對該段輸入，不考慮多段交互反射。整體該角度透過比例為何？",
+    "options": [
+      "71.7%",
+      "60%",
+      "36%",
+      "13.3%"
+    ],
+    "answer": 2,
+    "solution": "三道串聯的比例均作用在上一段剩餘的光量上，整體透過比例相乘為 0.80×0.75×0.60＝0.36。平均三段的標稱數字或只拿最小一道，都不能代表此串聯能量帳。",
+    "explanation": "三道串聯的比例均作用在上一段剩餘的光量上，整體透過比例相乘為 0.80×0.75×0.60＝0.36。平均三段的標稱數字或只拿最小一道，都不能代表此串聯能量帳。",
+    "optionExplanations": [
+      "這是段數平均而非連續傳光",
+      "只看末段，未扣前兩道",
+      "正確：按同一光線通過的順序連乘",
+      "不是題給比例的乘積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 官方工程參考｜管式採光的光學及熱模型",
+        "url": "https://bigladdersoftware.com/epx/docs/22-1/engineering-reference/daylighting-devices.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1580",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1580,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "同一採光管型錄同時提供可見光透射和太陽輻射傳輸。顧問把可見光透射係數直接乘總太陽輻射來估算房間得熱，理由是兩者都是「透過」。為什麼要更正？",
+    "options": [
+      "可見光與太陽熱屬不同加權範圍，熱量模型應用適當的太陽能量資料",
+      "只要是透過比例就一律相同",
+      "保留可見光係數即可推算全部吸收熱",
+      "把可見光係數平方就能得到太陽能係數"
+    ],
+    "answer": 0,
+    "solution": "採光計算關注人眼可見的響應，熱平衡則處理太陽光譜的能量傳遞與構件吸收。在資料未證明兩種比例完全一致時，不能用照明的可見比例替代熱傳輸與熱吸收的模型輸入。",
+    "explanation": "採光計算關注人眼可見的響應，熱平衡則處理太陽光譜的能量傳遞與構件吸收。在資料未證明兩種比例完全一致時，不能用照明的可見比例替代熱傳輸與熱吸收的模型輸入。",
+    "optionExplanations": [
+      "正確：正確區別光度及熱量輸入",
+      "比例皆無因次不代表相等",
+      "只掌握可見光不能分清總太陽熱去哪",
+      "沒有通用平方換算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 官方工程參考｜管式採光的光學及熱模型",
+        "url": "https://bigladdersoftware.com/epx/docs/22-1/engineering-reference/daylighting-devices.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1581",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1581,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "頂層兩根管式集光器高度相同。甲緊鄰屋頂設備屏風，某些日照時刻受遮蔽；乙外罩可見天空較多。比較「室內端能收到幾小時日光」時首先應改哪個模型輸入？",
+    "options": [
+      "只有室內地板顏色",
+      "只將甲出光罩直徑改為零",
+      "只套用名目管材反射率，不輸入屋頂遮蔽",
+      "按各外罩位置建入實際可見天空及障礙遮影"
+    ],
+    "answer": 3,
+    "solution": "集光器的可見天空與障礙物會決定它在各時刻可接收的直射或散射光。若只比較型錄反射率，就漏掉外端的入光差異；比較應先依真實位置和角度建入屋頂遮影條件。",
+    "explanation": "集光器的可見天空與障礙物會決定它在各時刻可接收的直射或散射光。若只比較型錄反射率，就漏掉外端的入光差異；比較應先依真實位置和角度建入屋頂遮影條件。",
+    "optionExplanations": [
+      "地板反射和室外入光時序是兩回事",
+      "這會捏造整天封閉，不是實際遮影",
+      "管材不能說明外罩被遮的時段",
+      "正確：以外部實際光環境重新建立比較"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 官方工程參考｜管式採光的光學及熱模型",
+        "url": "https://bigladdersoftware.com/epx/docs/22-1/engineering-reference/daylighting-devices.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1582",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1582,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "室內的出光端換了擴散罩，量測發現同一入光下總出光通量相同，但新罩把光分得更廣。若只問走廊中心線和兩側工作面的照度，有何影響？",
+    "options": [
+      "每處照度必與換前完全相同",
+      "總光通量相同不保證各點照度相同，應補量分布",
+      "光分得更廣一定使每處照度加倍",
+      "中心線和邊界只能同等一起變亮"
+    ],
+    "answer": 1,
+    "solution": "總通量描述整個出光量，出光方向分布則關係到光落在哪些表面。即使新舊擴散罩傳入房間的總量一樣，只要角分布變動，不同工作面的照度就可能不同，應保留測點比較。",
+    "explanation": "總通量描述整個出光量，出光方向分布則關係到光落在哪些表面。即使新舊擴散罩傳入房間的總量一樣，只要角分布變動，不同工作面的照度就可能不同，應保留測點比較。",
+    "optionExplanations": [
+      "漏看角分布與位置",
+      "正確：將通量和各點照度分開判定",
+      "通量相同不支持處處增加",
+      "不同位置的照度可以有不同響應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 官方工程參考｜管式採光的光學及熱模型",
+        "url": "https://bigladdersoftware.com/epx/docs/22-1/engineering-reference/daylighting-devices.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1583",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1583,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "示範用採光管安裝出光罩前後，固定光源下量得相同工作面三點（中心、兩側）照度為 480、180、180 lx 和 360、240、240 lx。題定均勻度為最小值除以等權平均。何者正確？",
+    "options": [
+      "兩種平均皆 300 lx，前者更均勻",
+      "後者平均較高，均勻度不變",
+      "兩種平均皆 280 lx，後者更均勻",
+      "後者最小照度比前者低"
+    ],
+    "answer": 2,
+    "solution": "前者和後者的總和都為 840 lx，等權平均同為 280 lx。最小值分別為 180 與 240 lx，除以相同平均後，後者的均勻度較高。這只代表三個測點，不是完整平面保證。",
+    "explanation": "前者和後者的總和都為 840 lx，等權平均同為 280 lx。最小值分別為 180 與 240 lx，除以相同平均後，後者的均勻度較高。這只代表三個測點，不是完整平面保證。",
+    "optionExplanations": [
+      "平均計算錯，且前者最低值更低",
+      "平均不變而均勻度改變",
+      "正確：總和相同，但後者最低值提高",
+      "後者最低點由 180 提到 240"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 官方工程參考｜管式採光的光學及熱模型",
+        "url": "https://bigladdersoftware.com/epx/docs/22-1/engineering-reference/daylighting-devices.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1584",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1584,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "展廳採光管的熱模型畫出一段穿過有空調的展示區上方，另有一段穿過沒有空調的屋頂夾層。若模型以途經空間來分配管體吸收的太陽熱，何者適當？",
+    "options": [
+      "依模型定義明列兩段的所在區域和各段長度",
+      "把所有吸收熱放在室內擴散罩",
+      "將非空調夾層的管段刪掉，就能保留所有光熱守恆",
+      "每個空間只按地板面積占比分熱"
+    ],
+    "answer": 0,
+    "solution": "採光管既傳光也可能於管壁吸收熱。若採沿路途經熱區分配的模型，就要輸入各段對應位置和長度，以便區分展示區與屋頂夾層負荷；不能把所有熱都放在最後出光的位置。",
+    "explanation": "採光管既傳光也可能於管壁吸收熱。若採沿路途經熱區分配的模型，就要輸入各段對應位置和長度，以便區分展示區與屋頂夾層負荷；不能把所有熱都放在最後出光的位置。",
+    "optionExplanations": [
+      "正確：對應管段熱量分配模型",
+      "所有熱放一區會扭曲各區負荷",
+      "去掉經過的管段會改變熱量帳",
+      "題設是按途經管段非地板面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 官方工程參考｜管式採光的光學及熱模型",
+        "url": "https://bigladdersoftware.com/epx/docs/22-1/engineering-reference/daylighting-devices.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1585",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1585,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "題設概念模型把採光管壁吸收的 48 W 均勻分配給等長單位管段。管路共 6 m，其中室外 1 m、上方非空調夾層 2 m、空調區 3 m。只問分配給非空調夾層多少？",
+    "options": [
+      "8 W",
+      "24 W",
+      "32 W",
+      "16 W"
+    ],
+    "answer": 3,
+    "solution": "每米分配的熱量是 48÷6＝8 W/m，非空調夾層的管段長 2 m，因此分得 16 W。室外和空調區另分別為 8 和 24 W，不可因其中一區不納入空調負荷就把管段長度刪除。",
+    "explanation": "每米分配的熱量是 48÷6＝8 W/m，非空調夾層的管段長 2 m，因此分得 16 W。室外和空調區另分別為 8 和 24 W，不可因其中一區不納入空調負荷就把管段長度刪除。",
+    "optionExplanations": [
+      "這是室外一米的分配量",
+      "這是空調區三米的分配量",
+      "把非空調份額看得過大",
+      "正確：用整體長度分出 2 m 的比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 官方工程參考｜管式採光的光學及熱模型",
+        "url": "https://bigladdersoftware.com/epx/docs/22-1/engineering-reference/daylighting-devices.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1586",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1586,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "建築能耗模擬在冬夜把管式採光裝置的「照明出光」設為零。模型人員也把整組與屋面相接的熱傳路徑刪掉。如何審查？",
+    "options": [
+      "照明為零就決定沒有熱傳",
+      "仍須依系統的熱阻或熱傳資料計入傳熱，與沒有日光分開處理",
+      "只要沒有光源，空氣溫差也一定為零",
+      "是否熱傳只取決於擴散罩顏色"
+    ],
+    "answer": 1,
+    "solution": "夜間日光不輸入不等於構造熱流消失。當室外與室內溫度不同，屋面採光構件仍可能形成傳熱路徑。能耗模型應按裝置的熱傳資料描述這條路徑，不宜用夜間光輸出為零作為理由刪除。",
+    "explanation": "夜間日光不輸入不等於構造熱流消失。當室外與室內溫度不同，屋面採光構件仍可能形成傳熱路徑。能耗模型應按裝置的熱傳資料描述這條路徑，不宜用夜間光輸出為零作為理由刪除。",
+    "optionExplanations": [
+      "混淆光輸出和溫差傳熱",
+      "正確：保留物理上的熱傳路徑",
+      "室內外仍可能有較大溫差",
+      "熱傳還受構件、接點及系統熱阻影響"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 官方工程參考｜管式採光的光學及熱模型",
+        "url": "https://bigladdersoftware.com/epx/docs/22-1/engineering-reference/daylighting-devices.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1587",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1587,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "挑兩個採光管系統時，一份型錄只給屋面玻璃單片 U 值，另一份給完整管式裝置的等效熱傳值。要比較裝置在同樣冬季條件的傳熱，先做何事？",
+    "options": [
+      "拿兩個數字不管邊界直接排名",
+      "一律把管子尺寸當成熱阻",
+      "將比較邊界和面積基準對齊，取得兩者相容的整組熱資料",
+      "取面積較大的必是較省能者"
+    ],
+    "answer": 2,
+    "solution": "單片玻璃的熱傳值和包含其他部件的整組裝置參數不是同一比較邊界。應先查是否包含集光、管段和末端，以及所用面積基準，得到一致的系統值後，再在相同溫差下比較。",
+    "explanation": "單片玻璃的熱傳值和包含其他部件的整組裝置參數不是同一比較邊界。應先查是否包含集光、管段和末端，以及所用面積基準，得到一致的系統值後，再在相同溫差下比較。",
+    "optionExplanations": [
+      "量測尺度不同，不可直接排序",
+      "管尺寸不是完整裝置熱阻",
+      "正確：同一比較邊界能排除數字假差",
+      "面積不是熱傳表現的唯一因子"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 官方工程參考｜管式採光的光學及熱模型",
+        "url": "https://bigladdersoftware.com/epx/docs/22-1/engineering-reference/daylighting-devices.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1588",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1588,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "辦公樓加裝採光管後，照明回路的日間量測功率幾乎沒有變。現場確認雪白天花確實變亮，但原電燈一直以同功率亮著。何者最能解釋沒有出現照明節電？",
+    "options": [
+      "日光供給有增加，但電燈未減光或關燈，所以回路能耗未減",
+      "照明耗電量會因表面變亮而自動降低",
+      "電燈以相同功率同時能耗下降",
+      "必定是集光端完全沒有工作"
+    ],
+    "answer": 0,
+    "solution": "增添自然光本身會改變照度，並不會強制電燈降低輸出。若照明回路仍按同樣功率和時數運轉，就不會有由該回路量得的節電，應另看日光控制或占用者實際操作。",
+    "explanation": "增添自然光本身會改變照度，並不會強制電燈降低輸出。若照明回路仍按同樣功率和時數運轉，就不會有由該回路量得的節電，應另看日光控制或占用者實際操作。",
+    "optionExplanations": [
+      "正確：把日光增加與用電控制分開解釋",
+      "電氣系統沒有根據表面亮度自動反應",
+      "相同時間和功率的電力積分不變",
+      "現況已觀察到天花變亮"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室｜日光輔助與照明控制的節能組合",
+        "url": "https://www.nrel.gov/docs/fy14osti/60913.pdf#page=138"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1589",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1589,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "實測有採光管的無窗走廊。工作面中線處 sensor 只裝在出光罩正下方，用它調低整段的電燈；兩端在晴天常比獨立照度計的目標還暗。調整優先做什麼？",
+    "options": [
+      "將感測器更靠近出光罩提升讀值",
+      "刪除末端量測，只用中心點驗收",
+      "增加正下方集光量，電燈全段仍連動",
+      "用代表受光分區的測點校正，必要時分段控制以維持最不利區照度"
+    ],
+    "answer": 3,
+    "solution": "正下方測點可比遠端接收到更多日光，若用它代表整條走廊，可能過早調低各處燈具。較合理的方法是校核代表區的工作面並依日光分布分組控制，同時確認照明薄弱區不低於需求。",
+    "explanation": "正下方測點可比遠端接收到更多日光，若用它代表整條走廊，可能過早調低各處燈具。較合理的方法是校核代表區的工作面並依日光分布分組控制，同時確認照明薄弱區不低於需求。",
+    "optionExplanations": [
+      "可能加重代表性偏差",
+      "刪去重要的末端實測並不會改善",
+      "可能使中線更亮而兩端仍不足",
+      "正確：能按不同受光條件控制回路"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜照明與採光整合設計",
+        "url": "https://www.energy.gov/cmei/buildings/zeb-technologies-lighting-daylighting"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1590",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1590,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "屋面外罩會收集直射與天空散射光。兩日正午的室外水平照度接近，但晴日太陽高度與陰天的天空亮度分布差異很大。可否只憑水平照度斷言另一端出光也相同？",
+    "options": [
+      "可以，室外水平照度是所有裝置的唯一決定因子",
+      "不可以；外罩接收方向、管體投射角與直散射組成都會影響出光",
+      "可以，只要室內無外窗",
+      "只要把兩天總值相加便得到各日輸出"
+    ],
+    "answer": 1,
+    "solution": "同一水平照度可能來自不同的天空分布及直散射比例。設備對不同方向入光的傳輸不一定相同，因此兩天在外部量得相近水平照度，尚不能取代有代表性的採光端與出光端測試。",
+    "explanation": "同一水平照度可能來自不同的天空分布及直散射比例。設備對不同方向入光的傳輸不一定相同，因此兩天在外部量得相近水平照度，尚不能取代有代表性的採光端與出光端測試。",
+    "optionExplanations": [
+      "忽略外罩的方向響應",
+      "正確：說明同一標量不決定設備出光",
+      "其他窗無關於入光分布是否相同",
+      "合加兩個總值不能推算個別出光"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 官方工程參考｜管式採光的光學及熱模型",
+        "url": "https://bigladdersoftware.com/epx/docs/22-1/engineering-reference/daylighting-devices.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1591",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1591,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "走廊驗收在固定外部入射下得到出光罩前管端 1,500 lm、罩後 1,050 lm。若題問這片罩的光通量損失比例，不計其他路徑，應列何值？",
+    "options": [
+      "70%",
+      "45%",
+      "30%",
+      "42.9%"
+    ],
+    "answer": 2,
+    "solution": "罩的前後差為 1,500－1,050＝450 lm。損失率須除以罩之前的入光量，得到 450÷1,500＝0.30；若用剩餘通量除入光量，得到的是保留率而非損失率。",
+    "explanation": "罩的前後差為 1,500－1,050＝450 lm。損失率須除以罩之前的入光量，得到 450÷1,500＝0.30；若用剩餘通量除入光量，得到的是保留率而非損失率。",
+    "optionExplanations": [
+      "是保留比例",
+      "把差值看成百分比，未正確取分母",
+      "正確：以上游光通量作分母",
+      "以罩後通量作分母不合題意"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 官方工程參考｜管式採光的光學及熱模型",
+        "url": "https://bigladdersoftware.com/epx/docs/22-1/engineering-reference/daylighting-devices.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1592",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1592,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "館方以簡化模型假設採光管室內端全部為漫射，但新型端罩有透明透鏡，樣板曾在講桌上形成明顯銳利光斑。要研判該光斑位置，如何使用原模型？",
+    "options": [
+      "不可由全漫射模型直接預測銳利光斑；需取得實測光束或能表現透鏡的光學模型",
+      "全漫射等於直束照射，原模型已足夠",
+      "可把全漫射通量直接指定到一個任意桌面點",
+      "給模型輸入更厚屋面即可畫出光斑"
+    ],
+    "answer": 0,
+    "solution": "把通過的光全部視作漫射是一種模型假設，不能描述透鏡可能形成的集中光束。已觀察到明顯光斑時，須用合適的光學模型或樣本量測補足出光角度，再對照講桌實際位置。",
+    "explanation": "把通過的光全部視作漫射是一種模型假設，不能描述透鏡可能形成的集中光束。已觀察到明顯光斑時，須用合適的光學模型或樣本量測補足出光角度，再對照講桌實際位置。",
+    "optionExplanations": [
+      "正確：辨認模型假設與真實端罩的差異",
+      "漫射與方向集中直束並不相同",
+      "總通量不能任意集中到某點",
+      "屋面厚度不能補出透鏡光學分布"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 官方工程參考｜管式採光的光學及熱模型",
+        "url": "https://bigladdersoftware.com/epx/docs/22-1/engineering-reference/daylighting-devices.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1593",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1593,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "方案將原外窗全部改成只能提供高處散射出光的管式採光設備。業主希望住戶仍以原方式獲得景觀。哪項較合理？",
+    "options": [
+      "室內出光愈多，視野自然愈完整",
+      "一般擴散出光不等同外窗視景，需要分開檢討",
+      "出光罩越厚，越能清楚看見遠方街景",
+      "只要照度達標，就已經證明景觀功能相同"
+    ],
+    "answer": 1,
+    "solution": "管式裝置可將日光帶到缺外窗的位置，但擴散裝置通常不保留從室內直望室外的光學視線。若使用需求包含眺望或視覺連結，須另評估視景位置和構造，不能用工作面照度替代。",
+    "explanation": "管式裝置可將日光帶到缺外窗的位置，但擴散裝置通常不保留從室內直望室外的光學視線。若使用需求包含眺望或視覺連結，須另評估視景位置和構造，不能用工作面照度替代。",
+    "optionExplanations": [
+      "通量和能否直望室外不是同一條件",
+      "正確：照明與視景各有驗收目的",
+      "擴散罩不會恢復窗景影像",
+      "照度只回答光量，不證明景觀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室｜日光輔助與照明控制的節能組合",
+        "url": "https://www.nrel.gov/docs/fy14osti/60913.pdf#page=138"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1594",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1594,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "某設計在深處工作區選一支採光管，室內初測照度達標，但接近正午從閱覽座望去，出光罩看起來格外亮。若要判斷是否有不舒適眩光，還要測什麼？",
+    "options": [
+      "只量屋頂結構厚度",
+      "增加工作平面照度就一定能消除",
+      "檢查人眼視方向的出光面亮度、角尺寸與周邊亮度差",
+      "只比燈具外殼的重量"
+    ],
+    "answer": 2,
+    "solution": "工作面照度比較光落在平面上的量；眩光也依賴視野內亮源的亮度、位置和背景對比。雖已達照度門檻，仍需針對典型座位與視線方向觀察出光面，不可由單一照度值推論舒適度。",
+    "explanation": "工作面照度比較光落在平面上的量；眩光也依賴視野內亮源的亮度、位置和背景對比。雖已達照度門檻，仍需針對典型座位與視線方向觀察出光面，不可由單一照度值推論舒適度。",
+    "optionExplanations": [
+      "構件厚度不等於視野亮度",
+      "提升照度不足以判斷亮源對比",
+      "正確：量測和不舒適的視覺條件相符",
+      "外殼重量不能評估眩光"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜照明與採光整合設計",
+        "url": "https://www.energy.gov/cmei/buildings/zeb-technologies-lighting-daylighting"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1595",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1595,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管式自然採光",
+    "question": "集合住宅梯間規劃以採光管改善白天使用。草案把樓梯需在停電時具備的人工應急照明也刪掉，理由是裝置白天不必用電。僅按光源的可用時段與功能判斷，何者適當？",
+    "options": [
+      "只要晴天足夠明亮即可取代所有時段",
+      "改用較大集光罩即可保證夜間不缺光",
+      "採光管使用日光所以能在無日光時自行發光",
+      "日間自然採光與夜間或停電時的必要應急功能須分開設計，不能由一個代表另一個"
+    ],
+    "answer": 3,
+    "solution": "採光管本身依賴外部日光，並不儲存白天光線供夜間或外界光不足時使用。若空間另有停電或夜間的應急照明需求，須以能提供這項功能的獨立方案因應，不得以日間採光達標作替代。",
+    "explanation": "採光管本身依賴外部日光，並不儲存白天光線供夜間或外界光不足時使用。若空間另有停電或夜間的應急照明需求，須以能提供這項功能的獨立方案因應，不得以日間採光達標作替代。",
+    "optionExplanations": [
+      "未驗證夜間及外界無日光情境",
+      "放大外罩不能在夜間提供不存在的日光",
+      "被動傳光不是自主發光",
+      "正確：區分各照明資源的可用條件與用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜照明與採光整合設計",
+        "url": "https://www.energy.gov/cmei/buildings/zeb-technologies-lighting-daylighting"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1782",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1782,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市某臨交叉角基地側面依法須設騎樓，分區規定的基準寬度為8公尺，都市計畫書圖未另訂騎樓法定寬度。僅依畸零地自治條例第3條第二項，寬度認定基準為何？",
+    "options": [
+      "11.64公尺",
+      "8公尺",
+      "4.36公尺",
+      "12.80公尺"
+    ],
+    "answer": 0,
+    "solution": "臨交叉角不是一概加寬。本題已給側面依法必須設騎樓且計畫書圖無特別尺寸，故依第3條第2項在8公尺的分區寬度上加3.64公尺，得到11.64公尺。這是該款的認定基準，不是直接核准建築。",
+    "explanation": "臨交叉角不是一概加寬。本題已給側面依法必須設騎樓且計畫書圖無特別尺寸，故依第3條第2項在8公尺的分區寬度上加3.64公尺，得到11.64公尺。這是該款的認定基準，不是直接核准建築。",
+    "optionExplanations": [
+      "正確：A 正確，以8加3.64。",
+      "B 未加計本案側面法定騎樓寬度。",
+      "C 將應加項目誤扣。",
+      "D 將另款臨接建築線的4.8公尺誤當騎樓寬度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地使用自治條例第 3 條（民國 113/04/01 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL004107"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1783",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1783,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市一處基地已設截角，須依畸零地自治條例第3條第一項核算基地寬度及深度。此時以哪組尺寸為準？",
+    "options": [
+      "一律以截角後尺寸",
+      "按未截角的尺寸",
+      "以截角前後尺寸的平均值",
+      "由臨接道路較寬的一側單獨決定寬深"
+    ],
+    "answer": 1,
+    "solution": "第3條最後一項針對已有截角的建築基地，要求依該條第一項計算寬度或深度時，以未截角的尺寸為準。這只是畸零地認定時的測算規則，不能推成可取消設計中應有的截角。",
+    "explanation": "第3條最後一項針對已有截角的建築基地，要求依該條第一項計算寬度或深度時，以未截角的尺寸為準。這只是畸零地認定時的測算規則，不能推成可取消設計中應有的截角。",
+    "optionExplanations": [
+      "A 現況測量不能直接取代指定的未截角基準。",
+      "正確：B 正確，兩種尺寸都按未截角判定。",
+      "C 條文未採兩套尺寸平均。",
+      "D 道路寬度不取代法定的尺寸測算基準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地使用自治條例第 3 條（民國 113/04/01 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL004107"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1784",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1784,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市一處基地平均寬度符合分區規定、地界線整齊，深度正好11公尺。縱原分區深度標準大於11公尺，僅就畸零地自治條例第4條第一項第四款何者正確？",
+    "options": [
+      "深度須超過11公尺，等於仍不符此款",
+      "僅符合寬度，必須完成市地重劃才排除",
+      "因達到11公尺且其他題定條件具備，不屬畸零地",
+      "深度等於11公尺時要再以臨路長度代替深度"
+    ],
+    "answer": 2,
+    "solution": "第4條第一項第四款把地界線整齊、平均寬度符合分區規定且深度在11公尺以上的基地列為非畸零地。題目刻意用等於11公尺，處在包含邊界；非畸零地的認定不代表已符合其他應審查項目。",
+    "explanation": "第4條第一項第四款把地界線整齊、平均寬度符合分區規定且深度在11公尺以上的基地列為非畸零地。題目刻意用等於11公尺，處在包含邊界；非畸零地的認定不代表已符合其他應審查項目。",
+    "optionExplanations": [
+      "A 「以上」包含等於。",
+      "B 完成重劃屬其他款的情形，不是本款附加條件。",
+      "正確：C 正確，已符合該款三個事實。",
+      "D 本款不要求改用臨路長度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地使用自治條例第 4 條（民國 113/04/01 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL004107"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1785",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1785,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市狹小基地內只有一道已領雜項使用執照的圍牆，現計畫在原基地新設其他雜項工作物，不是申請建築圍牆。業主主張可直接用第4條第一項第七款排除畸零地。何者正確？",
+    "options": [
+      "任何使用執照都足以適用第七款",
+      "只要仍在原基地，圍牆執照就與建物使用執照相同",
+      "可用第八款，因基地曾經建過圍牆",
+      "不能僅憑這張執照用第七款；該款明文排除僅有圍牆雜項使用執照"
+    ],
+    "answer": 3,
+    "solution": "第4條第一項第七款雖涵蓋部分既有領照建築在原基地的工作，卻明確排除基地內僅有圍牆雜項使用執照的情形。本案也不是第八款所指的此次申請建築圍牆，不宜把兩個例外相互替代。",
+    "explanation": "第4條第一項第七款雖涵蓋部分既有領照建築在原基地的工作，卻明確排除基地內僅有圍牆雜項使用執照的情形。本案也不是第八款所指的此次申請建築圍牆，不宜把兩個例外相互替代。",
+    "optionExplanations": [
+      "A 無視第七款但書的圍牆例外。",
+      "B 回到原基地仍不能消除但書。",
+      "C 原來有圍牆與現在申請建築圍牆不同。",
+      "正確：D 正確，只憑圍牆雜項使用執照不足。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地使用自治條例第 4 條（民國 113/04/01 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL004107"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1786",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1786,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市畸零地協議合併時，鄰地上既有已設定的不動產役權。通知名冊草稿只列土地所有權人。僅依自治條例第5條定義何者正確？",
+    "options": [
+      "不動產役權人也屬權利關係人",
+      "只有土地所有權人是權利關係人",
+      "只要地主同意，役權人即不再是法定權利關係人",
+      "只有實際居住者和承租人屬權利關係人"
+    ],
+    "answer": 0,
+    "solution": "第5條的權利關係人並非只指土地所有人，也列入不動產役權人和地上權人等法定權利種類。即使土地所有權人已在草稿名冊上，也不能因此省略具有獨立不動產役權的人員身分。",
+    "explanation": "第5條的權利關係人並非只指土地所有人，也列入不動產役權人和地上權人等法定權利種類。即使土地所有權人已在草稿名冊上，也不能因此省略具有獨立不動產役權的人員身分。",
+    "optionExplanations": [
+      "正確：A 正確，條文明文列入。",
+      "B 定義另列不動產役權等身分。",
+      "C 地主同意沒有讓役權人退出法定定義。",
+      "D 居住或承租與否不是此條的判別方式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地使用自治條例第 5 條（民國 113/04/01 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL004107"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1787",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1787,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市一處非畸零地建築基地，是相鄰私有畸零地唯一合併地。無其他法定排除情形，起造人何時應依第8條辦理書面通知？",
+    "options": [
+      "建照核發後第一次樓版勘驗至屋頂版勘驗間",
+      "建造執照申請掛號後至申報放樣勘驗前",
+      "使用執照申請後、核發前",
+      "借用道路核准後至基地鑽探前"
+    ],
+    "answer": 1,
+    "solution": "第8條第一項的前提是本基地非畸零地，但為相鄰畸零地的唯一合併地。通知義務落在建造執照申請已掛號、尚未申報放樣勘驗的階段，起造人應書面通知畸零地所有權人並副知都發局。",
+    "explanation": "第8條第一項的前提是本基地非畸零地，但為相鄰畸零地的唯一合併地。通知義務落在建造執照申請已掛號、尚未申報放樣勘驗的階段，起造人應書面通知畸零地所有權人並副知都發局。",
+    "optionExplanations": [
+      "A 把後續變更設計可能涉及的樓版時點混為通知時點。",
+      "正確：B 正確，這是第8條第一項的界線。",
+      "C 使用執照階段已不是條文規範的通知窗口。",
+      "D 道路及鑽探都不是該條起訖條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地使用自治條例第 8 條（民國 113/04/01 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL004107"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1788",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1788,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市普通建照案依第8條通知相鄰私有畸零地所有權人，該所有權人按時書面表示願依建議價額出售，且其它條件均已完成。起造人如何處理變更設計？",
+    "options": [
+      "可等到第一次樓版勘驗後再完成",
+      "只須取得管理者同意，無須變更設計",
+      "負責承買合併，並於第一次樓版勘驗前完成變更設計",
+      "可於使用執照前把地籍套繪圖一併交件，不必正式變更"
+    ],
+    "answer": 2,
+    "solution": "第8條第三項在畸零地所有權人於期限內按建議價額書面表明出售意願時，使起造人負承買合併責任。變更設計須在第一次樓版勘驗前完成；選項若只說補套繪或延後到使用執照，均未達該項的要求。",
+    "explanation": "第8條第三項在畸零地所有權人於期限內按建議價額書面表明出售意願時，使起造人負承買合併責任。變更設計須在第一次樓版勘驗前完成；選項若只說補套繪或延後到使用執照，均未達該項的要求。",
+    "optionExplanations": [
+      "A 第一樓版勘驗是截止前界線，非事後起點。",
+      "B 規則要求承買合併且完成變更設計。",
+      "正確：C 正確，承買義務與變更期限皆符合。",
+      "D 地籍套繪不能取代正式變更設計。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地使用自治條例第 8 條（民國 113/04/01 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL004107"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1789",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1789,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市受通知的兩筆私有畸零地甲、乙串接本基地，只有甲緊鄰本基地。甲土地所有人無意讓售，致乙無法相連合併；乙所有人依法願出售。依第8條第七項，起造人義務為何？",
+    "options": [
+      "仍須承買乙，因乙曾按時表示同意",
+      "必須同時強制受讓甲與乙",
+      "應由都發局直接代為承買乙",
+      "因乙不能與建築基地相連合併，無須承買乙"
+    ],
+    "answer": 3,
+    "solution": "第8條第七項處理數筆畸零地中間阻斷的情形。一筆無意願讓售或合併，致其他筆土地不能與建築基地相連合併時，起造人就該等其他筆不負承買義務；乙的意願不會使欠缺的實際連接出現。",
+    "explanation": "第8條第七項處理數筆畸零地中間阻斷的情形。一筆無意願讓售或合併，致其他筆土地不能與建築基地相連合併時，起造人就該等其他筆不負承買義務；乙的意願不會使欠缺的實際連接出現。",
+    "optionExplanations": [
+      "A 忽略仍要能相連合併的前提。",
+      "B 本項不授權強制向無意願所有人取得土地。",
+      "C 不會因乙同意而轉由機關承買。",
+      "正確：D 正確，甲造成阻斷而乙無法相連。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地使用自治條例第 8 條（民國 113/04/01 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL004107"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1790",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1790,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市某基地辦畸零地檢討時，相鄰地與更新單元的銜接寬度低於法定最小寬度，顯不合理且無法合理使用。起造人或實施者擬適用自治條例第8條之1，何者正確？",
+    "options": [
+      "仍須提畸零地調處會全體委員會議審議通過，才得就全部或部分免用指定程序",
+      "只要建築師在圖說註明，就能自動免除所有畸零地程序",
+      "只須讓鄰地目前使用人簽名，即等同全體委員會同意",
+      "只要是都市更新單元即全部免除"
+    ],
+    "answer": 0,
+    "solution": "第8條之1所列實體情形只是免程序的理由，並非自動生效。本案如符合銜接過窄、合併顯不合理等條件，仍須提畸零地調處會全體委員會議通過，免除範圍限第8條前二項或第11條第二項所定程序。",
+    "explanation": "第8條之1所列實體情形只是免程序的理由，並非自動生效。本案如符合銜接過窄、合併顯不合理等條件，仍須提畸零地調處會全體委員會議通過，免除範圍限第8條前二項或第11條第二項所定程序。",
+    "optionExplanations": [
+      "正確：A 正確，審議先於免除，其範圍也有限。",
+      "B 建築師註記不代替全體委員會議審議。",
+      "C 使用人一般簽名不等同委員會決議。",
+      "D 都市更新身分本身並非概括免除事由。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地使用自治條例第 8-1 條（民國 113/04/01 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL004107"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1791",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1791,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市一處基地先前已依第8條辦理相鄰畸零地檢討，現在申請變更設計。基地周邊符合第8條的相鄰畸零地範圍沒有新增。何者正確？",
+    "options": [
+      "只要變更設計就一律重辦",
+      "原已辦理且相鄰畸零地範圍未新增，可免重新檢討",
+      "改由承造人通知，仍應重辦全部程序",
+      "免辦只適用核發使用執照，不適用變更設計"
+    ],
+    "answer": 1,
+    "solution": "第9條把是否新增符合第8條的相鄰畸零地範圍列為重新檢討的關鍵，並明列包括申請變更設計。原程序已辦且範圍未新增，免重辦該項檢討，但不等於免除變更設計申請本身的其他審查。",
+    "explanation": "第9條把是否新增符合第8條的相鄰畸零地範圍列為重新檢討的關鍵，並明列包括申請變更設計。原程序已辦且範圍未新增，免重辦該項檢討，但不等於免除變更設計申請本身的其他審查。",
+    "optionExplanations": [
+      "A 條文不是把所有變更設計都列入重辦。",
+      "正確：B 正確，抓到原辦理和範圍未新增的兩個條件。",
+      "C 改換通知人並非判斷免辦的基準。",
+      "D 第9條明確包含申請變更設計。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地使用自治條例第 9 條（民國 113/04/01 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL004107"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1792",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1792,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市某私有土地本身屬畸零地，唯一可合併的相鄰土地是公有。畸零地所有人已取得合併使用證明但申購未成。就此程序的結果何者正確？",
+    "options": [
+      "取得證明即等於已取得土地，可照常申請建築",
+      "申購未成仍可依第11條第二項逕求放樣",
+      "申購不成不得申請建築，因本地本身為畸零地，適用第11條第一項",
+      "只要付估價費，即以所付金額取得土地使用權"
+    ],
+    "answer": 2,
+    "solution": "第11條第一項規範本地是畸零地、鄰地為公有的情形。合併使用證明用途是向公產管理機關辦理申購，不能代替申購完成；申購不成不得申請建築。第二項放樣例外處理本基地本身非畸零地的反向情形。",
+    "explanation": "第11條第一項規範本地是畸零地、鄰地為公有的情形。合併使用證明用途是向公產管理機關辦理申購，不能代替申購完成；申購不成不得申請建築。第二項放樣例外處理本基地本身非畸零地的反向情形。",
+    "optionExplanations": [
+      "A 合併使用證明不是取得公有土地的證明。",
+      "B 把不同前提下的第二項誤套到第一項。",
+      "正確：C 正確，結果取決於本基地本身是畸零地。",
+      "D 估價費不會自行產生使用權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地使用自治條例第 11 條（民國 113/04/01 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL004107"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1793",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1793,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市非畸零地起造人依第8條通知相鄰畸零地所有人，但郵務送達失敗。按書面通知作業辦法，哪種方式可補行？",
+    "options": [
+      "改貼基地告示七日，即於張貼日生效",
+      "刊在一份地方報紙三日，刊期終止就生效",
+      "改寄基地鄰居並刊登網路社群文章",
+      "登載三家全國發行新聞紙連續三日，自末次登載日起經二十日生效"
+    ],
+    "answer": 3,
+    "solution": "作業辦法第3條第2項訂有特定送達失敗的公告替代程序。通知須登載三家全國發行新聞紙且連續三日，效力從最後登載日起經二十日才發生，不能把張貼或第一次刊登當作立即送達。",
+    "explanation": "作業辦法第3條第2項訂有特定送達失敗的公告替代程序。通知須登載三家全國發行新聞紙且連續三日，效力從最後登載日起經二十日才發生，不能把張貼或第一次刊登當作立即送達。",
+    "optionExplanations": [
+      "A 現場張貼不是本項指定的補行手段。",
+      "B 報紙範圍、數量及生效時點都不符。",
+      "C 社群公告與通知鄰居不替代法定刊登。",
+      "正確：D 正確，兼顧刊登數量、日數及生效日。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地書面通知及公辦調處作業辦法第 3 條（民國 109/02/20 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL093022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1794",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1794,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市畸零地私調失敗，業主擬申請公辦調處。除其他都已齊全的文件外，調處範圍地籍圖與土地登記謄本於申請前100日取得。就現有謄本何者正確？",
+    "options": [
+      "已超過最近九十日內的要求，應另取得合規謄本",
+      "日期不限，只要地主在謄本上簽名",
+      "只要不超過最近一百二十日即可",
+      "應在會議前才提出，申請時不檢附"
+    ],
+    "answer": 0,
+    "solution": "公辦調處作業辦法第4條第五款要求申請時附調處範圍最近九十日內的第一類或第三類土地登記謄本及地籍圖謄本。提前一百日的資料超過有效範圍十日，其他文件完整也不會讓該要求消失。",
+    "explanation": "公辦調處作業辦法第4條第五款要求申請時附調處範圍最近九十日內的第一類或第三類土地登記謄本及地籍圖謄本。提前一百日的資料超過有效範圍十日，其他文件完整也不會讓該要求消失。",
+    "optionExplanations": [
+      "正確：A 正確，這是申請時應備的近期資料。",
+      "B 簽名不能代替新近的登記公示資料。",
+      "C 上限是九十日，並非一百二十日。",
+      "D 謄本是申請文件而非只供開會出示。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地書面通知及公辦調處作業辦法第 4 條（民國 109/02/20 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL093022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1795",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1795,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市公辦調處申請已有內部繪製的地形調整草圖，但無人專業簽證。依文件規定，下列何者是合適的送件圖說？",
+    "options": [
+      "由不動產估價師簽章的調整地形圖說",
+      "由開業建築師簽證的合併使用或調整地形圖說",
+      "由承造人用印的工期排程表",
+      "地主間電子郵件截圖，不另檢附專業圖說"
+    ],
+    "answer": 1,
+    "solution": "作業辦法第4條第三款要求的是開業建築師簽證的合併使用或調整地形圖說。圖面用於表示具體空間處理範圍，不能用協議信件或其他專業人員負責的價格評估代替；也不因當事人已有草案就免除簽證。",
+    "explanation": "作業辦法第4條第三款要求的是開業建築師簽證的合併使用或調整地形圖說。圖面用於表示具體空間處理範圍，不能用協議信件或其他專業人員負責的價格評估代替；也不因當事人已有草案就免除簽證。",
+    "optionExplanations": [
+      "A 估價師處理價格意見，不是這項調整圖說的簽證人。",
+      "正確：B 正確，符合專業資格及圖說用途。",
+      "C 工期排程表不能表示法定土地調整圖說。",
+      "D 可作協議脈絡的資料不能替代要求的圖說。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地書面通知及公辦調處作業辦法第 4 條（民國 109/02/20 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL093022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1796",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1796,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市都發局通知公辦調處申請補正，申請人於期限屆滿前已完成補正。都發局三十日的案件審查期限，按辦法從何日重起？",
+    "options": [
+      "自最初收件日",
+      "自補正通知的發文日",
+      "自完成補正的次日",
+      "必須等補正期限屆滿的次日，即使早已補齊"
+    ],
+    "answer": 2,
+    "solution": "作業辦法第5條規定一般應於收件後三十日內完成審查，但有通知補正時要改算。如果申請人提前完成，從補正完成的次日起算；只有涉及補正期屆滿的另一情境，才按屆滿次日走。兩種起算點不能任意選較晚者。",
+    "explanation": "作業辦法第5條規定一般應於收件後三十日內完成審查，但有通知補正時要改算。如果申請人提前完成，從補正完成的次日起算；只有涉及補正期屆滿的另一情境，才按屆滿次日走。兩種起算點不能任意選較晚者。",
+    "optionExplanations": [
+      "A 忽略通知補正後改變起算點的規定。",
+      "B 發文日不是都發局續審期限起點。",
+      "正確：C 正確，已完成補正就採完成次日。",
+      "D 無須讓已補齊案件等至期限屆滿。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地書面通知及公辦調處作業辦法第 5 條（民國 109/02/20 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL093022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1797",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1797,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市公辦調處案件文件完整並經審查合格。都發局發送開會通知時，哪份資料是通知對象及送達地址的法定依據？",
+    "options": [
+      "建築師事務所提供的工地緊急聯繫名冊",
+      "鄰地管理員提供的實際住戶名單",
+      "價購提出人報稅表所列通訊地址",
+      "依辦法第4條第五款所定土地登記謄本及地籍圖謄本"
+    ],
+    "answer": 3,
+    "solution": "作業辦法第5條令都發局於審查合格後書面通知畸零地及鄰地所有權人，對象及送達地址以第4條第五款的申請文件為準。因此檢附合格土地登記且在有效日數內的資料也影響發送通知，並非只用來畫圖。",
+    "explanation": "作業辦法第5條令都發局於審查合格後書面通知畸零地及鄰地所有權人，對象及送達地址以第4條第五款的申請文件為準。因此檢附合格土地登記且在有效日數內的資料也影響發送通知，並非只用來畫圖。",
+    "optionExplanations": [
+      "A 工地名冊不具本程序指定的登記基礎。",
+      "B 實際住戶和土地所有權人可能不同。",
+      "C 特定申請人的報稅資料不作整個公調通知依據。",
+      "正確：D 正確，條文明確指向第4條第五款。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地書面通知及公辦調處作業辦法第 5 條（民國 109/02/20 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL093022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1798",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1798,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市公辦調處的鄰地所有權人因行程無法到會，但希望由友人出席。依辦法採委託出席時，應具備什麼？",
+    "options": [
+      "委託書及受託人身分證明文件",
+      "鄰地現況照片及工地入場證",
+      "只有建築師名片即可代表所有權人",
+      "只能把意願寫入土地登記簿，不得代理到會"
+    ],
+    "answer": 0,
+    "solution": "作業辦法第6條允許無法出席的土地所有權人委託他人。選擇代為出席這一路徑時，應備委託書和受託人身分證明，讓委員會核對授權及到會者。另可提書面意見或依法請求改期，並非只能代理。",
+    "explanation": "作業辦法第6條允許無法出席的土地所有權人委託他人。選擇代為出席這一路徑時，應備委託書和受託人身分證明，讓委員會核對授權及到會者。另可提書面意見或依法請求改期，並非只能代理。",
+    "optionExplanations": [
+      "正確：A 正確，這是辦法對代理出席明定的兩類資料。",
+      "B 工地文件不證明代理授權及身分。",
+      "C 專業名片不等於委託書或身分證明。",
+      "D 辦法並不禁止代理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地書面通知及公辦調處作業辦法第 6 條（民國 109/02/20 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL093022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1799",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1799,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市畸零地公調一方帶來開業不動產估價師的估價報告，要求畸零地調處會直接以該報告金額決定成交。按辦法何者正確？",
+    "options": [
+      "提出估價報告一方可據此單方定價",
+      "估價報告可供參考，價格仍由雙方依法定公開議價方式提出",
+      "調處會不得查看任何估價師報告",
+      "一律採公告土地現值作為成交價，不必詢問雙方"
+    ],
+    "answer": 1,
+    "solution": "作業辦法第7條要求查估附近市價供參酌並徵詢雙方意見，由雙方以公開議價方式出具願意承購、出售或合併的價格。估價師報告可參考，不會因有專業估價數字就排除另一方議價。",
+    "explanation": "作業辦法第7條要求查估附近市價供參酌並徵詢雙方意見，由雙方以公開議價方式出具願意承購、出售或合併的價格。估價師報告可參考，不會因有專業估價數字就排除另一方議價。",
+    "optionExplanations": [
+      "A 參考資料不授予單方定價權。",
+      "正確：B 正確，分辨估價證據與當事人議價的功能。",
+      "C 條文允許檢附開業不動產估價師報告。",
+      "D 省略當事人議價，且條文非一律用公告現值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地書面通知及公辦調處作業辦法第 7 條（民國 109/02/20 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL093022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1800",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1800,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市畸零地公辦調處不成立，提出人檢查徵收標售文件：建築師已簽證預定徵收地的地籍及現況圖並註明寬深，但比例為1:1000。何者正確？",
+    "options": [
+      "合規，簽證圖不受比例尺限制",
+      "不合規，改成1:2000才是放大",
+      "不合規，可改作1:500或比1:500更大的圖",
+      "合規，因1000這個分母大於500"
+    ],
+    "answer": 2,
+    "solution": "徵收標售作業辦法第3條第二款要求此處簽證地籍圖及現況圖比例尺不得小於1:500。1:1000的圖上同一段長度只有1:500的一半，故比例較小；應採1:500或如1:250的較大比例，並保留規定範圍標註。",
+    "explanation": "徵收標售作業辦法第3條第二款要求此處簽證地籍圖及現況圖比例尺不得小於1:500。1:1000的圖上同一段長度只有1:500的一半，故比例較小；應採1:500或如1:250的較大比例，並保留規定範圍標註。",
+    "optionExplanations": [
+      "A 建築師簽證不免除比例尺要求。",
+      "B 分母從1000加到2000會縮小圖面比例。",
+      "正確：C 正確，比例尺不低於1:500。",
+      "D 比的是比例而非單看分母整數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地徵收標售作業辦法第 3 條（民國 110/04/29 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL096412"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1801",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1801,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市畸零地與鄰地經公辦調處不成立，當事人要先「提出」徵收標售，尚未進入依委員會決議預繳價款的正式申請。提出期限何者正確？",
+    "options": [
+      "自建造執照掛號日起八個月",
+      "自首次私人協議日起三十日",
+      "自全體委員會決議函送達後三十日",
+      "自公辦調處不成立通知送達起八個月"
+    ],
+    "answer": 3,
+    "solution": "徵收標售作業辦法第3條第二項將第一次提出的期限訂為公辦調處不成立通知送達起八個月。待提出案符合規定、經會議確認範圍及預繳價款，才有第4條的三十日預繳申請時限，二者不是同一個起點。",
+    "explanation": "徵收標售作業辦法第3條第二項將第一次提出的期限訂為公辦調處不成立通知送達起八個月。待提出案符合規定、經會議確認範圍及預繳價款，才有第4條的三十日預繳申請時限，二者不是同一個起點。",
+    "optionExplanations": [
+      "A 建照掛號不是徵收標售提出的起算點。",
+      "B 私調時間不等於公辦調處不成立通知送達。",
+      "C 這屬第二階段預繳申請的時限，不是提出時限。",
+      "正確：D 正確，程序與期間均對應第3條。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地徵收標售作業辦法第 3 條（民國 110/04/29 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL096412"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1802",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1802,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市有兩件申請的畸零地應合併使用範圍相同，均已按時預繳。甲先到但文件須補正；乙後到且文件不須補正。兩案其它條件均相同。應優先核准何案？",
+    "options": [
+      "乙案，無須補正者優先，甲較早到不會反轉此順位",
+      "甲案，任何情況都以最初送件時間優先",
+      "兩件均核准，之後用預繳價款由高到低決定",
+      "以建築師公會推舉排序，不問文件是否齊全"
+    ],
+    "answer": 0,
+    "solution": "徵收標售作業辦法第4條對相同合併使用範圍有專門順位。先看有無須補正；多件均不須補才比送達早晚，均須補則比補正文件送達早晚。因此乙文件完整優先，甲首件雖較早到仍不能越過該順位。",
+    "explanation": "徵收標售作業辦法第4條對相同合併使用範圍有專門順位。先看有無須補正；多件均不須補才比送達早晚，均須補則比補正文件送達早晚。因此乙文件完整優先，甲首件雖較早到仍不能越過該順位。",
+    "optionExplanations": [
+      "正確：A 正確，完整性優先於跨組的到件順序。",
+      "B 最早到件只是在同為不須補正的組內比較。",
+      "C 只核准適用順位者，不以金額高低競爭此案。",
+      "D 規則以文件及到件時序排序，不由公會推舉。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地徵收標售作業辦法第 4 條（民國 110/04/29 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL096412"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1803",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1803,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市畸零地徵收標售申請案已核准，預定徵收土地需先分割。下列程序次序何者正確？",
+    "options": [
+      "先核計補償金，核計完成後才能測量",
+      "核計補償額前囑託地政局土地開發總隊分割測量，並會同都發局及申請人實地指界作成會勘紀錄",
+      "由申請人自己繪一張分割圖即可，不須現地指界",
+      "先發權利移轉證明書，取得所有權後再分割測量"
+    ],
+    "answer": 1,
+    "solution": "徵收標售作業辦法第5條規定，核准案若須分割，由都發局在核計徵收補償金額前囑託土地開發總隊測量。開發總隊會同都發局及申請人實地指界並留會勘紀錄，以確定用於後續金額計算的範圍。",
+    "explanation": "徵收標售作業辦法第5條規定，核准案若須分割，由都發局在核計徵收補償金額前囑託土地開發總隊測量。開發總隊會同都發局及申請人實地指界並留會勘紀錄，以確定用於後續金額計算的範圍。",
+    "optionExplanations": [
+      "A 將測量及核計的次序顛倒。",
+      "正確：B 正確，是核計前的法定測量與現場紀錄。",
+      "C 自繪不能取代囑託測量和會同指界。",
+      "D 權利移轉不是前置分割工作的先決條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地徵收標售作業辦法第 5 條（民國 110/04/29 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL096412"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1804",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1804,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市畸零地徵收標售申請人先預繳240萬元；都發局在核准後核計徵收補償價額為258萬元並送達通知。依辦法第5條應如何辦理？",
+    "options": [
+      "自通知送達起十日內補18萬元",
+      "不須補繳，預繳價在任何情形均固定",
+      "自通知送達之日起三十日內補繳18萬元",
+      "應在三十日內再付258萬元，原預繳金無法扣抵"
+    ],
+    "answer": 2,
+    "solution": "徵收標售作業辦法第5條區分預繳價款與之後實際核計的補償價額。後者高於前者，須就差額258－240＝18萬元補繳，並於都發局通知送達之日起三十日內完成；逾期都發局得廢止原核准。",
+    "explanation": "徵收標售作業辦法第5條區分預繳價款與之後實際核計的補償價額。後者高於前者，須就差額258－240＝18萬元補繳，並於都發局通知送達之日起三十日內完成；逾期都發局得廢止原核准。",
+    "optionExplanations": [
+      "A 差額正確，但此補繳期間不是十日。",
+      "B 忽略核計後高於預繳金須補差額的情況。",
+      "正確：C 正確，差額及送達起算期間皆合規。",
+      "D 條文要求補差額，非重新繳全部補償價額。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地徵收標售作業辦法第 5 條（民國 110/04/29 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL096412"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1805",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1805,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市畸零地經協議價購或徵收補償已辦理完成，尚未出售予最後承購人。按徵收標售作業辦法，此時登記的所有權人與管理機關為何？",
+    "options": [
+      "原所有權人與地政事務所",
+      "土地開發總隊與都發局",
+      "申請人與區公所",
+      "臺北市與都發局"
+    ],
+    "answer": 3,
+    "solution": "徵收標售作業辦法第8條先把完成價購或徵收補償的土地登記為臺北市所有，由都發局作管理機關。這是出售或標售之前的階段，不能因有申請人負擔承買價款，就先將他登記為所有權人。",
+    "explanation": "徵收標售作業辦法第8條先把完成價購或徵收補償的土地登記為臺北市所有，由都發局作管理機關。這是出售或標售之前的階段，不能因有申請人負擔承買價款，就先將他登記為所有權人。",
+    "optionExplanations": [
+      "A 價購或徵收完成後，不依本條繼續登原所有人。",
+      "B 開發總隊可參與測量，不是本條的登記所有權人。",
+      "C 申請人尚未經移轉程序取得所有權。",
+      "正確：D 正確，所有權人與管理機關須分開。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地徵收標售作業辦法第 8 條（民國 110/04/29 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL096412"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1806",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1806,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市都發局辦畸零地出售前完成公告；一名利害關係人在公告期間內提出異議。依程序接下來應採何種處置？",
+    "options": [
+      "轉為公開標售，並由都發局擬底價報市政府核定後公告",
+      "仍按公告價格直接出售給原申請人",
+      "原申請人和異議人各取得土地一半",
+      "只把公告延長十日，期限一到便自動移轉給原申請人"
+    ],
+    "answer": 0,
+    "solution": "徵收標售作業辦法第9條在出售前設公告，第10條規範期限內聲明異議的效果。此時應公開標售；都發局先擬標售底價報臺北市政府核定，再辦公開招標公告，不能把有及時異議當成毫無異議的個案處理。",
+    "explanation": "徵收標售作業辦法第9條在出售前設公告，第10條規範期限內聲明異議的效果。此時應公開標售；都發局先擬標售底價報臺北市政府核定，再辦公開招標公告，不能把有及時異議當成毫無異議的個案處理。",
+    "optionExplanations": [
+      "正確：A 正確，異議改變出售方式，也有底價核定程序。",
+      "B 直接出售是公告期滿無其他利害關係人異議的情況。",
+      "C 異議不產生取得土地二分之一的效果。",
+      "D 條文要求公開標售，不是延長原公告即自動移轉。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地徵收標售作業辦法第 10 條（民國 110/04/29 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL096412"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1807",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1807,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市某畸零地依法公告公開標售，核定標售底價320萬元。僅就作業辦法所設比例，公告押標金最低可為多少？",
+    "options": [
+      "16萬元",
+      "32萬元",
+      "64萬元",
+      "320萬元"
+    ],
+    "answer": 1,
+    "solution": "徵收標售作業辦法第10條第三項將押標金最低額設定為標售底價十分之一，不是依最後成交價回推。底價320萬元乘以0.1等於32萬元，問的是法定下限，不代表公告最多只能訂32萬元。",
+    "explanation": "徵收標售作業辦法第10條第三項將押標金最低額設定為標售底價十分之一，不是依最後成交價回推。底價320萬元乘以0.1等於32萬元，問的是法定下限，不代表公告最多只能訂32萬元。",
+    "optionExplanations": [
+      "A 是320萬元的5%，低於法定下限。",
+      "正確：B 正確，320÷10＝32萬元。",
+      "C 可高於下限，但64萬元不是最低額。",
+      "D 與標售底價相同，也不是比例下限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地徵收標售作業辦法第 10 條（民國 110/04/29 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL096412"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1808",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1808,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市畸零地公開標售時，最高合規標價480萬元，原徵收標售申請人前已繳承買價款425萬元。其擬依法行使優先承購權，何者正確？",
+    "options": [
+      "開標當日口頭說明願意承購便完成",
+      "開標日起三十日內繳425萬元即可",
+      "開標日後十日內書面向都發局行使，並補繳55萬元",
+      "只補55萬元，不必在期限內書面行使"
+    ],
+    "answer": 2,
+    "solution": "徵收標售作業辦法第12條第二項要求在開標日後十日內，書面向都發局行使優先承購權，並繳得標價與已繳承買價款的差額。本案480－425＝55萬元；逾期不行使或未繳差額，均視同放棄。",
+    "explanation": "徵收標售作業辦法第12條第二項要求在開標日後十日內，書面向都發局行使優先承購權，並繳得標價與已繳承買價款的差額。本案480－425＝55萬元；逾期不行使或未繳差額，均視同放棄。",
+    "optionExplanations": [
+      "A 條文要求書面且要繳清差額。",
+      "B 期限不是三十日，金額亦非重新付425萬元。",
+      "正確：C 正確，期限、形式及差額均符合。",
+      "D 有繳差額仍不能代替書面行使。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地徵收標售作業辦法第 12 條（民國 110/04/29 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL096412"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1809",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1809,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市畸零地使用與土地合併程序",
+    "question": "臺北市畸零地公開標售中，甲已繳押標金但未投標；乙有投標但未得標；丙得標且依法繳清價款。決標後押標金如何處理？",
+    "options": [
+      "只退乙，且須加計利息",
+      "甲、乙、丙三人均領回本金",
+      "甲、乙押標金不退；丙押標金可退",
+      "甲、乙無息退還；丙不另退還而抵充價款"
+    ],
+    "answer": 3,
+    "solution": "徵收標售作業辦法第14條把已繳押標金未投標與未得標並列，決標後均無息退還；得標且完成付款者，押標金直接抵充價款，不另行發還。這與得標後未按期付款的押標金處理並不同。",
+    "explanation": "徵收標售作業辦法第14條把已繳押標金未投標與未得標並列，決標後均無息退還；得標且完成付款者，押標金直接抵充價款，不另行發還。這與得標後未按期付款的押標金處理並不同。",
+    "optionExplanations": [
+      "A 已繳未投標者亦可無息取回。",
+      "B 得標人不能一面抵充價款一面要求另退押金。",
+      "C 把未投標、未得標與正常得標的處理顛倒。",
+      "正確：D 正確，兩種退款及一種抵充。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市畸零地徵收標售作業辦法第 14 條（民國 110/04/29 版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL096412"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1523",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1523,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土的分層自由抬升",
+    "question": "題定一維模型上層 0.7 m 濕潤後自由豎向膨脹 0.8%，下一層 1.1 m 膨脹 0.3%，再下方高度不變。忽略載重限制與各層相互作用，表面自由抬升為何？",
+    "options": [
+      "5.6 mm",
+      "8.9 mm",
+      "11.0 mm",
+      "14.4 mm"
+    ],
+    "answer": 1,
+    "solution": "各層的膨脹量為分層厚度乘該層豎向自由應變。上層 700×0.008＝5.6 mm，下一層 1,100×0.003＝3.3 mm，兩者加總 8.9 mm；題目假設不計上載壓制，不能當成實際地坪位移。",
+    "explanation": "各層的膨脹量為分層厚度乘該層豎向自由應變。上層 700×0.008＝5.6 mm，下一層 1,100×0.003＝3.3 mm，兩者加總 8.9 mm；題目假設不計上載壓制，不能當成實際地坪位移。",
+    "optionExplanations": [
+      "只計了上層，漏掉第二層的應變。",
+      "正確：兩層各自換算，再合成表面高度變化。",
+      "用平均值但沒有按不同厚度加權，不能重現指定分層。",
+      "把較大膨脹率直接套到全部 1.8 m。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：膨脹土活動層及季節性含水影響",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf#page=315"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1524",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1524,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土的初始含水狀態",
+    "question": "教學兩試片從同一膨脹性土層取樣，初始含水量不同，其餘條件題定相同，浸水後都到同一終態。報告應如何整理兩組膨脹量？",
+    "options": [
+      "同時保留初始含水狀態、加載及前後高度，以可比基準呈現",
+      "土樣同層即可將兩片的實測值強制填為相同",
+      "以含水量差直接代換所有膨脹位移",
+      "只列終態含水量，初始狀態不影響起迄變形"
+    ],
+    "answer": 0,
+    "solution": "膨脹是相對於起始試件狀態的尺寸變化。即使終態水量相同，不同初始含水、吸力或等效荷重仍可能令變幅不同。應保留這些變因及真正量得的前後尺寸，不以同來源或終態掩蓋歷程差異。",
+    "explanation": "膨脹是相對於起始試件狀態的尺寸變化。即使終態水量相同，不同初始含水、吸力或等效荷重仍可能令變幅不同。應保留這些變因及真正量得的前後尺寸，不以同來源或終態掩蓋歷程差異。",
+    "optionExplanations": [
+      "正確：使用相同的試驗欄位維持可追溯性。",
+      "相同來源並不保證樣品初始狀態相同。",
+      "水量變化和應變非可無條件直接代換。",
+      "起始條件仍影響狀態變化的比較。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA LTPP：膨脹土與浸水膨脹試驗程序",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/07052/pro60.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1525",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1525,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土的基質吸力",
+    "question": "題定兩個未飽和土樣的孔隙氣壓皆為 +2 kPa。甲孔水壓 −28 kPa，乙孔水壓 −8 kPa。用基質吸力為孔氣壓減孔水壓的定義，兩者各多少？",
+    "options": [
+      "甲 −30、乙 −10 kPa",
+      "甲、乙皆為 2 kPa",
+      "甲 26、乙 6 kPa",
+      "甲 30、乙 10 kPa"
+    ],
+    "answer": 3,
+    "solution": "基質吸力是兩種孔壓的差，須保留孔隙水壓的正負號。甲為 2－(−28)＝30 kPa，乙為 2－(−8)＝10 kPa；兩個值只描述指定水氣條件，不直接等於作用在基礎上的接觸壓力。",
+    "explanation": "基質吸力是兩種孔壓的差，須保留孔隙水壓的正負號。甲為 2－(−28)＝30 kPa，乙為 2－(−8)＝10 kPa；兩個值只描述指定水氣條件，不直接等於作用在基礎上的接觸壓力。",
+    "optionExplanations": [
+      "把孔水壓減孔氣壓，顛倒定義。",
+      "只取共同的孔氣壓而未相減。",
+      "將負孔水壓的絕對值減去了氣壓。",
+      "正確：保留負號依差值定義計算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：基質吸力與膨脹特性的量測",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/05d.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1526",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1526,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土的恆定壓力試驗",
+    "question": "同一土試驗可採「固定上載浸水後量高度」或「保持原高度並量所需增載」。兩種讀值怎樣區分？",
+    "options": [
+      "保持高度便不會有任何膨脹趨勢",
+      "固定上載試驗只會給最大地基容許承載力",
+      "前者為變形反應，後者是在指定約束下的應力量",
+      "兩者均直接給完全自由膨脹量"
+    ],
+    "answer": 2,
+    "solution": "試驗邊界不同，觀察量也不同。給定上載允許土樣改變高度，可讀相應膨脹；保持高度則觀察抑制該變形所需的附加壓力。兩者可反映同種材料現象，但數值的物理意義與單位不同。",
+    "explanation": "試驗邊界不同，觀察量也不同。給定上載允許土樣改變高度，可讀相應膨脹；保持高度則觀察抑制該變形所需的附加壓力。兩者可反映同種材料現象，但數值的物理意義與單位不同。",
+    "optionExplanations": [
+      "約束抑制位移，但材料仍可能產生膨脹作用力。",
+      "所得膨脹反應不能直接等同承載力。",
+      "正確：分清控制的量及讀出的反應量。",
+      "固定高度的試驗讀的不是自由位移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：膨脹土室內測試與收縮指標",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/05a.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1527",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1527,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土的局部量測對照",
+    "question": "題定同種原狀土做一維浸水試驗。在低上載 25 kPa 有 +10 mm，高上載 75 kPa 有 +4 mm；相同起始高 200 mm。比較兩者膨脹應變，哪項正確？",
+    "options": [
+      "兩者都是 200%，因起始高一樣",
+      "低上載 5%、高上載 2%",
+      "低上載 10%、高上載 4%",
+      "低上載 2%、高上載 5%"
+    ],
+    "answer": 1,
+    "solution": "把各自量得的增高除以共同初始高度。25 kPa 時為 10/200＝5%；75 kPa 為 4/200＝2%。這兩組對照說的是指定應力下的變形資料，不可把它們直接當成不同土樣的材料分類。",
+    "explanation": "把各自量得的增高除以共同初始高度。25 kPa 時為 10/200＝5%；75 kPa 為 4/200＝2%。這兩組對照說的是指定應力下的變形資料，不可把它們直接當成不同土樣的材料分類。",
+    "optionExplanations": [
+      "同高度不使兩組應變量相同。",
+      "正確：以相同原高正規化，並保存對應上載。",
+      "把毫米增高直接標成百分值。",
+      "高低荷重所對應的變位讀值換位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA LTPP：膨脹土與浸水膨脹試驗程序",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/07052/pro60.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1528",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1528,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土的洗孔擾動",
+    "question": "為檢查原狀膨脹性土，現場第一次取樣時孔壁曾飽水沖洗，且樣本外圍明顯濕潤；另一孔用不同流程並保留密封原狀樣。若目標是原狀含水剖面，何種分法較可靠？",
+    "options": [
+      "把首孔可能受取樣水擾動者獨立標記，不與保水完整樣本直接混同",
+      "濕潤外圍一定就是原地層水量",
+      "把較高含水讀成較高膨脹壓力，不用試驗",
+      "兩孔合併平均，不需記錄取樣歷程"
+    ],
+    "answer": 0,
+    "solution": "取樣用水可在提取過程改變土樣的含水狀態，尤其靠外側可能與天然狀態不同。應把受擾條件和樣本位置記錄，與受保護樣品分開評估；不宜先平均掉作業引起的可能差異。",
+    "explanation": "取樣用水可在提取過程改變土樣的含水狀態，尤其靠外側可能與天然狀態不同。應把受擾條件和樣本位置記錄，與受保護樣品分開評估；不宜先平均掉作業引起的可能差異。",
+    "optionExplanations": [
+      "正確：保留是否擾動及原狀目標的證據分級。",
+      "濕潤可能是作業帶入，不是直接天然證據。",
+      "含水量不能直接當成量得的膨脹壓。",
+      "混合樣本會掩蓋取樣方式造成的偏差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：膨脹土活動層及季節性含水影響",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf#page=315"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1529",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1529,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土的卸載回彈",
+    "question": "教學基坑從取土前基準量到開挖後底部抬升，當時儀器未見土層含水增加。短期模型需要區分因挖除覆重的回彈與濕潤膨脹，哪個說法合適？",
+    "options": [
+      "沒有加水表示土完全不能向上動",
+      "只要挖土就必使土層同時飽和",
+      "現有抬升與卸載相關，不可僅因變位朝上就斷言是濕潤膨脹",
+      "朝上的位移必然證明土壤吸水"
+    ],
+    "answer": 2,
+    "solution": "開挖減少上方應力，可能讓土體產生卸載回彈；膨脹土也可能在增濕時隆起。兩者的位移方向類似，宜用荷載變動和含水觀測時程分辨，現況證據不足以單用位移方向宣告發生濕潤膨脹。",
+    "explanation": "開挖減少上方應力，可能讓土體產生卸載回彈；膨脹土也可能在增濕時隆起。兩者的位移方向類似，宜用荷載變動和含水觀測時程分辨，現況證據不足以單用位移方向宣告發生濕潤膨脹。",
+    "optionExplanations": [
+      "沒有增濕不排除機械回彈。",
+      "挖土不會無條件使土體達到飽和。",
+      "正確：比較兩個可同向但起因不同的機制。",
+      "向上變形也可能來自卸載。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-1-1905：淺基礎的膨脹、回彈與濕陷",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1905.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1530",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1530,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土層濕陷與膨脹的方向",
+    "question": "兩個教學土柱都保持相同固有上載再浸水。甲柱高度增加，乙柱高度降低。哪項敘述最符合資料？",
+    "options": [
+      "都應標成承載力破壞",
+      "只記兩根變位量的絕對值即可分類相同",
+      "土只會吸水膨脹，乙結果必定是錯誤",
+      "可能反映不同材料機制；濕潤在題定應力下可出現膨脹或濕陷"
+    ],
+    "answer": 3,
+    "solution": "土骨架在濕潤時對不同應力和材料狀態可有膨脹，也可能因原有骨架失去支撐而塌縮。試驗的變位方向及既有上載宜分開保留，不應因都加水就假設必向同一方向移動。",
+    "explanation": "土骨架在濕潤時對不同應力和材料狀態可有膨脹，也可能因原有骨架失去支撐而塌縮。試驗的變位方向及既有上載宜分開保留，不應因都加水就假設必向同一方向移動。",
+    "optionExplanations": [
+      "高度增減未必等於承載力破壞。",
+      "改用絕對值會抹去關鍵的變形方向。",
+      "濕潤造成的反應並非所有土型都相同。",
+      "正確：依測到的號誌和條件辨認兩種可能機制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：特殊地盤的膨脹、收縮與濕陷機制",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/07c.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1531",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1531,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土活動層的監測",
+    "question": "兩次季節循環量測：0.4 m 處含水率反覆變動，1.0 m 有較小但可辨變化，2.4 m 讀值落在儀器變動範圍內。若僅依這份證據，怎麼描述活動層？",
+    "options": [
+      "可以說 1.0 m 也受可見季節變化影響，尚不能把底界精確定在某一深度",
+      "活動層底界必精確在 1.0 m",
+      "凡量到 2.4 m 穩定就證明任何長期漏水都不能影響深層",
+      "只要 0.4 m 變化，就排除以下全部深度的膨脹"
+    ],
+    "answer": 0,
+    "solution": "活動層概念關心受到環境含水、吸力變動的區段。稀疏監測只支援已量位置及此段時間的判讀；已看到 1.0 m 仍有變化，但未取得 1.0 m 至 2.4 m 中間的足夠資料，不能精確劃線。",
+    "explanation": "活動層概念關心受到環境含水、吸力變動的區段。稀疏監測只支援已量位置及此段時間的判讀；已看到 1.0 m 仍有變化，但未取得 1.0 m 至 2.4 m 中間的足夠資料，不能精確劃線。",
+    "optionExplanations": [
+      "正確：保留測點間距與觀測期間的限制。",
+      "測點並非精確的唯一基底。",
+      "季節監測不能排除日後另有長時供水。",
+      "1.0 m 的資料已顯示更深仍有可能變化。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：膨脹土活動層及季節性含水影響",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf#page=315"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1532",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1532,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土的局部高程差",
+    "question": "教學地坪基準乾期邊緣 −4 mm、中央 +3 mm；濕期邊緣 +9 mm、中央 +6 mm，皆用同一固定基準。若只問「邊緣相對中央」從乾到濕增加多少？",
+    "options": [
+      "13 mm",
+      "4 mm",
+      "7 mm",
+      "10 mm"
+    ],
+    "answer": 3,
+    "solution": "先以每個時點的同期讀值求相對高程：乾期邊緣減中央為 −7 mm，濕期為 +3 mm，差量為 +10 mm。只看邊緣增高的 13 mm 會把同時發生的中央抬升也算進差動。",
+    "explanation": "先以每個時點的同期讀值求相對高程：乾期邊緣減中央為 −7 mm，濕期為 +3 mm，差量為 +10 mm。只看邊緣增高的 13 mm 會把同時發生的中央抬升也算進差動。",
+    "optionExplanations": [
+      "13 mm 是邊緣自身抬升，不是相對中央的增加。",
+      "用兩期的單側或絕對差值錯配，未保留原號誌。",
+      "7 mm 是乾期兩點的差值幅度。",
+      "正確：以相對高程的變化扣除共同升降。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-1-1905：淺基礎的膨脹、回彈與濕陷",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1905.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1533",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1533,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土地坪的露天邊界",
+    "question": "同一棟示範建築的外圍受雨及日曬，室內地坪下方長期被遮蓋。欲查地坪邊緣與中央是否因季節含水歷程不同而有差動，何種量測方案有辨識力？",
+    "options": [
+      "把兩區環境資料合為單一平均後刪掉位置",
+      "同時對照外緣和中央在多深度的含水與高程序列",
+      "只測室內一個位置的混凝土抗壓值",
+      "只看一次雨後室外地表顏色"
+    ],
+    "answer": 1,
+    "solution": "邊緣與中央可能有不同的供水、蒸發及時間延遲，直接依單一位置不足以分離差動。同期監測位置和深度，再連結荷重、地坪高程及外部水源事件，可比較哪一帶在何時先變化，並保留其他成因的檢查空間。",
+    "explanation": "邊緣與中央可能有不同的供水、蒸發及時間延遲，直接依單一位置不足以分離差動。同期監測位置和深度，再連結荷重、地坪高程及外部水源事件，可比較哪一帶在何時先變化，並保留其他成因的檢查空間。",
+    "optionExplanations": [
+      "平均會抹掉正欲辨識的兩區差。",
+      "正確：增加兩位置多年或多時點的對照，有助追蹤環境影響。",
+      "混凝土強度不是下方土的含水與差動觀測。",
+      "單一外觀沒有地下剖面與時程資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：膨脹土活動層及季節性含水影響",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf#page=315"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1534",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1534,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土的變形時間比較",
+    "question": "兩種題定膨脹土試片最終都抬升 8 mm。讀數顯示，第 2 天甲已抬升 6 mm、乙 2 mm。只問同時間完成最終膨脹的比例、而不推論試片是否安全，何者正確？",
+    "options": [
+      "甲乙 100%，因其終值相同",
+      "甲 25%、乙 75%",
+      "甲 75%、乙 25%",
+      "甲 6%、乙 2%"
+    ],
+    "answer": 2,
+    "solution": "參照題定各自終值 8 mm，第二天的完成比例分別是 6/8＝75% 與 2/8＝25%。相同最終量只說兩組長期幅度相同，不代表達成的速度或各階段的受力反應一致。",
+    "explanation": "參照題定各自終值 8 mm，第二天的完成比例分別是 6/8＝75% 與 2/8＝25%。相同最終量只說兩組長期幅度相同，不代表達成的速度或各階段的受力反應一致。",
+    "optionExplanations": [
+      "第 2 天兩支都尚未達終值。",
+      "錯調兩試片當日進展。",
+      "正確：同一時點與已知終值比，能辨識進展率。",
+      "把毫米值不經換算當百分數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA LTPP：膨脹土與浸水膨脹試驗程序",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/07052/pro60.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1535",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1535,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土地坪的氣隙接觸",
+    "question": "教學構件下方留有 18 mm 的空隙，土面後續向上位移 24 mm。題定構件在第一階段保持原高、忽略土的回壓並只核對幾何。若問土面是否跨過原有空隙、與未變形構件幾何重疊多少，答案為何？",
+    "options": [
+      "已跨越，重疊量 24 mm",
+      "已跨越，重疊量 42 mm",
+      "尚未接觸，仍有 6 mm 空隙",
+      "已跨越空隙，重疊量 6 mm"
+    ],
+    "answer": 3,
+    "solution": "初始土面距構件底 18 mm，題定向上位移 24 mm 時已吃完空隙。用自由位移減初始空隙得 6 mm 的幾何重疊需求，實際接觸會產生新反力或變形，不能把此值當成真實穿透。",
+    "explanation": "初始土面距構件底 18 mm，題定向上位移 24 mm 時已吃完空隙。用自由位移減初始空隙得 6 mm 的幾何重疊需求，實際接觸會產生新反力或變形，不能把此值當成真實穿透。",
+    "optionExplanations": [
+      "24 mm 是原自由抬升量，須先扣掉氣隙。",
+      "兩個量應相減才可檢查剩餘接觸。",
+      "24 mm 已大於 18 mm，剩餘不是正間隙。",
+      "正確：按模型先判接觸，再求自由變形超額。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-1-1905：淺基礎的膨脹、回彈與濕陷",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1905.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1536",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1536,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土的多層空隙比",
+    "question": "題定試樣橫截面和固體體積均不變，初始孔隙比 e₀＝0.60，濕潤後 e₁＝0.64。按一維幾何，總高與 1＋e 成正比，豎向自由增高率為何？",
+    "options": [
+      "6.67%",
+      "2.5%",
+      "4.0%",
+      "6.25%"
+    ],
+    "answer": 1,
+    "solution": "在題定固體體積與截面均不變時，總高可用固體體積所對應的高度乘 1＋e。膨脹率應為 (e₁－e₀)/(1＋e₀)＝0.04/1.60＝0.025，即 2.5%，不宜直接將孔隙比例變化當作總高度比例。",
+    "explanation": "在題定固體體積與截面均不變時，總高可用固體體積所對應的高度乘 1＋e。膨脹率應為 (e₁－e₀)/(1＋e₀)＝0.04/1.60＝0.025，即 2.5%，不宜直接將孔隙比例變化當作總高度比例。",
+    "optionExplanations": [
+      "以初始孔隙比當分母，忽略總體積內原有固體。",
+      "正確：以包含固體和孔隙的初始總高度作分母。",
+      "直接抄孔隙比差值為高度百分比。",
+      "以最終孔隙比作分母，並未包含固體高度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：膨脹土室內測試與收縮指標",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/05a.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1537",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1537,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土的接觸面範圍",
+    "question": "理想試驗以平均膨脹接觸壓力 22 kPa 作用於地坪試片下部分面積；確認有壓力處為 0.7 m×1.2 m，其餘未接觸。只求題給壓力合力大小，約為何？",
+    "options": [
+      "26.40 kN",
+      "31.43 kN",
+      "18.48 kN",
+      "22.00 kN"
+    ],
+    "answer": 2,
+    "solution": "以 22 kPa＝22 kN/m² 乘真實有效接觸面積 0.7×1.2＝0.84 m²，得 18.48 kN。此仍是題定的平均接觸壓力試算，實際接觸壓力若不均勻或接觸區改變，應再對應積分。",
+    "explanation": "以 22 kPa＝22 kN/m² 乘真實有效接觸面積 0.7×1.2＝0.84 m²，得 18.48 kN。此仍是題定的平均接觸壓力試算，實際接觸壓力若不均勻或接觸區改變，應再對應積分。",
+    "optionExplanations": [
+      "只採 1.2 而沒有乘另一直交尺寸。",
+      "將壓力除以寬度，沒有用整個接觸面積。",
+      "正確：指定接觸區的面積乘平均壓力。",
+      "22 是壓力數，不是合力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-1-1905：淺基礎的膨脹、回彈與濕陷",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1905.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1538",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1538,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土的材料篩查界限",
+    "question": "土質調查有塑性限、液性限和膨脹性礦物的描述，未做指定應力和含水路徑下的膨脹試驗。報告欲寫某地坪會向上 25 mm。應怎麼修正這項結論？",
+    "options": [
+      "保留篩查指標提示的潛勢，但 25 mm 需實測或可追溯模型證據",
+      "可直接用塑性指標數字換成毫米",
+      "礦物名稱已提供當地土層厚度與抬升量",
+      "沒做試驗就可宣告膨脹風險為零"
+    ],
+    "answer": 0,
+    "solution": "塑性和礦物資訊可提供是否值得檢查膨脹的線索，但抬升大小還取決於土層厚度、濕潤歷程、始末狀態及外載。沒有可支援數值的試驗或模型，就不能把指標變成精確的位移預測。",
+    "explanation": "塑性和礦物資訊可提供是否值得檢查膨脹的線索，但抬升大小還取決於土層厚度、濕潤歷程、始末狀態及外載。沒有可支援數值的試驗或模型，就不能把指標變成精確的位移預測。",
+    "optionExplanations": [
+      "正確：在情報不足時保留風險訊號及估算限制。",
+      "塑性指標不是位移，無法直接換單位。",
+      "礦物辨識不量到地層幾何或實際移動。",
+      "缺少資料不是風險消失的證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：特殊地盤的膨脹、收縮與濕陷機制",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/07c.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1539",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1539,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土活動層的薄層篩分",
+    "question": "教學剖面內 0 到 0.40 m 膨脹性細土在指定濕潤狀態有 1.2% 的豎向自由應變；0.40 到 0.90 m 是題給不膨脹的砂層；0.90 到 1.30 m 的另一細土層因水尚未到達而維持初態。問目前自由表面抬升多少？",
+    "options": [
+      "15.6 mm",
+      "4.8 mm",
+      "9.6 mm",
+      "10.8 mm"
+    ],
+    "answer": 1,
+    "solution": "本時點只有最上方 0.40 m 的土層同時具膨脹性且已濕潤，故當前自由抬升 0.40×0.012＝0.0048 m＝4.8 mm。砂層沒有膨脹應變，下方細土雖有膨脹潛勢但尚不應計作已發生。",
+    "explanation": "本時點只有最上方 0.40 m 的土層同時具膨脹性且已濕潤，故當前自由抬升 0.40×0.012＝0.0048 m＝4.8 mm。砂層沒有膨脹應變，下方細土雖有膨脹潛勢但尚不應計作已發生。",
+    "optionExplanations": [
+      "相當於將整個 1.30 m 都套用膨脹率。",
+      "正確：只將目前已達指定含水變化的膨脹層納入。",
+      "把下方尚未濕潤的細土提前加入。",
+      "誤把砂層也當作同膨脹率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：膨脹土活動層及季節性含水影響",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf#page=315"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1540",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1540,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土的局部反壓換算",
+    "question": "教學柱狀樣直徑 75 mm，在浸水調整荷重時保持高度不變。最終較起始多施加 0.45 kN。若題定以樣本整個平面面積均攤，只問增加的名義抑制壓力約多少？",
+    "options": [
+      "約 25.5 kPa",
+      "約 51 kPa",
+      "約 102 kPa",
+      "450 kPa"
+    ],
+    "answer": 2,
+    "solution": "試件平面面積為 π(0.075)²/4≈0.004418 m²，以增加的 0.45 kN 除此面積得約 101.9 kPa。量得是指定邊界條件的壓力增量，不是總荷重或自由膨脹應變。",
+    "explanation": "試件平面面積為 π(0.075)²/4≈0.004418 m²，以增加的 0.45 kN 除此面積得約 101.9 kPa。量得是指定邊界條件的壓力增量，不是總荷重或自由膨脹應變。",
+    "optionExplanations": [
+      "使用 πd² 相當於把直徑當半徑。",
+      "漏了圓形完整面積換算的一半。",
+      "正確：用直徑換成半徑、以正確面積除力。",
+      "把 0.45 kN 改寫成力值後直接加上壓力單位，未除面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：膨脹土室內測試與收縮指標",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/05a.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1541",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1541,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土的平衡終點",
+    "question": "浸水膨脹試驗預先指定達到觀察穩定後才記終值。某試片在開試後第一天已抬升 3 mm，第二天仍增加 1 mm，歷程還未趨穩。應如何標註第二天的 4 mm？",
+    "options": [
+      "一定是最終變位，因比第一天增加更少",
+      "可推定日後每天再增 1 mm，無需複驗",
+      "改除以天數即為正確終值",
+      "可標為目前累積量，但不是已符合穩定終點的總膨脹"
+    ],
+    "answer": 3,
+    "solution": "第二天少增一些只顯示當前速率和第一天不同，仍不能證明已到穩定。應保留 4 mm 的時程讀值與條件，等符合題定終點後才記穩定幅度，避免拿未達終態的試驗對照另一組終值。",
+    "explanation": "第二天少增一些只顯示當前速率和第一天不同，仍不能證明已到穩定。應保留 4 mm 的時程讀值與條件，等符合題定終點後才記穩定幅度，避免拿未達終態的試驗對照另一組終值。",
+    "optionExplanations": [
+      "增量變小不等於後續不再發生。",
+      "兩時點不能建立可永久外推的固定速率。",
+      "時間正規化是速率，不會變成終值。",
+      "正確：保留時點含義，未達判準不稱終值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA LTPP：膨脹土與浸水膨脹試驗程序",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/07052/pro60.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1542",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1542,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土層濕陷的加濕階段",
+    "question": "題定某濕陷性試片初始高 50.0 mm。加到指定上載但尚未浸水後為 49.6 mm；保持同上載浸水後穩定高 48.6 mm。以浸水前受載高度為分母，這次「濕潤增加的壓縮」約多少？",
+    "options": [
+      "2.0%",
+      "2.8%",
+      "4.0%",
+      "0.8%"
+    ],
+    "answer": 0,
+    "solution": "濕潤階段的變位量只取 49.6－48.6＝1.0 mm，分母是同上載下尚未加水的 49.6 mm。1.0/49.6≈2.0%。初始至加載的 0.4 mm 屬先前機械壓縮，不應合入題定濕潤增量。",
+    "explanation": "濕潤階段的變位量只取 49.6－48.6＝1.0 mm，分母是同上載下尚未加水的 49.6 mm。1.0/49.6≈2.0%。初始至加載的 0.4 mm 屬先前機械壓縮，不應合入題定濕潤增量。",
+    "optionExplanations": [
+      "正確：基準放在加載已定、浸水尚未開始的位置。",
+      "近似是從完全初始算的總壓縮比。",
+      "不符合題定浸水階段的一毫米差。",
+      "約為浸水前加載 0.4 mm 的變形比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-1-1905：淺基礎的膨脹、回彈與濕陷",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1905.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1543",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1543,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土的水路反證",
+    "question": "室內低矮牆腳旁連續監測：地坪變高之前，土樣水分已在鄰近暗管位置上升；靠建築周邊同深度未有同期變化。這是否足以確定暗管漏水？",
+    "options": [
+      "周邊沒同期變化便證明管線沒有漏水",
+      "僅有地坪變高足以證明排水設計必有錯誤",
+      "可保留為局部水源的線索，但需獨立查看暗管與其他供水機制",
+      "已能確定漏水位置及漏率"
+    ],
+    "answer": 2,
+    "solution": "空間與先後順序支持優先查看局部水源，但仍可能有其他水路、量測差異或先前含水歷程。需要獨立查驗管況、看是否隨運轉變化，並與土層變形位置對照，不應從相關直接寫成已找到原因。",
+    "explanation": "空間與先後順序支持優先查看局部水源，但仍可能有其他水路、量測差異或先前含水歷程。需要獨立查驗管況、看是否隨運轉變化，並與土層變形位置對照，不應從相關直接寫成已找到原因。",
+    "optionExplanations": [
+      "周邊沒有同時變化不能排除室內供水。",
+      "地坪高程本身不能直接認定所有排水細部。",
+      "正確：用相伴的時空資料縮小查證範圍，不代替直接核實。",
+      "局部含水變化不能反算唯一漏點與漏率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：膨脹土活動層及季節性含水影響",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf#page=315"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1544",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1544,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土的反覆乾濕差",
+    "question": "某教學土樣以固定零位量出四個狀態：起始 0 mm、第一循環濕態 +6 mm、第一次再乾 −1 mm、第二循環濕態 +5 mm。若只問第二次從乾態重新變濕的抬升量，為何？",
+    "options": [
+      "11 mm",
+      "4 mm",
+      "5 mm",
+      "6 mm"
+    ],
+    "answer": 3,
+    "solution": "第二循環的乾態起點是 −1 mm，而終點 +5 mm，抬升增量為 5－(−1)＝6 mm。不同時點也許共享同一全域零位，但比較單一階段的實際增量須使用該階段的起點，不能直接用端點座標。",
+    "explanation": "第二循環的乾態起點是 −1 mm，而終點 +5 mm，抬升增量為 5－(−1)＝6 mm。不同時點也許共享同一全域零位，但比較單一階段的實際增量須使用該階段的起點，不能直接用端點座標。",
+    "optionExplanations": [
+      "把前後兩次濕態讀值直接加總。",
+      "把乾態的負號改為正號。",
+      "只抄最後相對原零位的座標。",
+      "正確：從第二次濕潤起點算起，抬升 6 mm。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA LTPP：膨脹土與浸水膨脹試驗程序",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/07052/pro60.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1545",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1545,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土地坪的變形隔離",
+    "question": "輕隔間在設計示意依附一個題定不隨地坪隆起的上框，地坪則獨立抬升。註釋表示滑接只允許隔間底部相對地坪向上縮入少量。欲確認這個細部是否能隔離地坪的影響，哪項最值得釐清？",
+    "options": [
+      "各自位移方向、局部可動行程和位移超出後的接觸狀態",
+      "只看室內拍照時兩者顏色一樣",
+      "只看隔間材料強度推定不會頂到",
+      "不需確認相對自由度，因兩者屬不同工種"
+    ],
+    "answer": 0,
+    "solution": "隔離機制有賴兩側可相對移動，且所需的方向與行程落在實際細部可提供的範圍。地坪相對上框抬升時，若局部空間被吃完，可能再形成新受力。外觀或材料分類都不能替代位移條件。",
+    "explanation": "隔離機制有賴兩側可相對移動，且所需的方向與行程落在實際細部可提供的範圍。地坪相對上框抬升時，若局部空間被吃完，可能再形成新受力。外觀或材料分類都不能替代位移條件。",
+    "optionExplanations": [
+      "正確：按實際受水隆起和上框的不同運動檢查接頭。",
+      "顏色不能證明相對變位能力。",
+      "材料強度不決定行程是否留足。",
+      "工種不同仍可藉接頭互相拘束。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-1-1905：淺基礎的膨脹、回彈與濕陷",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1905.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1546",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1546,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹土的採測斷面定位",
+    "question": "一份調查把兩條含水曲線都標在「牆外 1 m」。核對照片後發現甲點在有覆蓋的雨遮內，乙點超出雨遮滴水線。若目標衡量濕潤邊界如何造成差異，最應補記什麼？",
+    "options": [
+      "只保留地坪完成面顏色即可分組",
+      "同步標記兩點相對滴水線、外排水及遮蓋範圍的位置",
+      "把兩曲線平均為牆外 1 m 的一條線，再刪除位置細節",
+      "相同離牆距離可證明兩處環境完全一致"
+    ],
+    "answer": 1,
+    "solution": "離牆距離相同，不代表同樣接收降雨、水流或蒸發條件。將測點對到遮蓋線、外排水和其他可能水源，再保留分開的時程，才有機會解讀差異；平均掉位置就會失去相關的邊界資訊。",
+    "explanation": "離牆距離相同，不代表同樣接收降雨、水流或蒸發條件。將測點對到遮蓋線、外排水和其他可能水源，再保留分開的時程，才有機會解讀差異；平均掉位置就會失去相關的邊界資訊。",
+    "optionExplanations": [
+      "外觀色澤不能建立測點邊界。",
+      "正確：保存真正可能左右含水條件的空間關係。",
+      "平均會抹去比較外部邊界的資訊。",
+      "資料反而指出其中一處有不同遮蓋。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：膨脹土活動層及季節性含水影響",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf#page=315"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ];
