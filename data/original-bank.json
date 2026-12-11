@@ -233528,5 +233528,3737 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1724",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1724,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型金屬吊頂放樣與收邊",
+    "question": "長條金屬天花的圖面以東西向表示板材長度，工場須依題定 MetalWorks Linear 室內系統放樣主承載龍骨。題設普通配置下主要方向為何？",
+    "options": [
+      "板材與龍骨皆東西向",
+      "板材東西、主承載龍骨南北",
+      "每隔一條龍骨任意轉向",
+      "主承載龍骨只沿周邊，不進入中間區"
+    ],
+    "answer": 1,
+    "solution": "對指定長條板系統，主承載龍骨要與板材長度垂直，讓板材跨過各支承位置並接到對應卡扣。東西向長板即應配南北向主承載龍骨。反射天花圖上通常主要表現外觀線條，仍要另核對骨架方向，不能由板面線誤推主龍骨。",
+    "explanation": "對指定長條板系統，主承載龍骨要與板材長度垂直，讓板材跨過各支承位置並接到對應卡扣。東西向長板即應配南北向主承載龍骨。反射天花圖上通常主要表現外觀線條，仍要另核對骨架方向，不能由板面線誤推主龍骨。",
+    "optionExplanations": [
+      "龍骨不應和板長平行",
+      "正確：板長與主承載龍骨互相垂直",
+      "方向性不能任意輪換",
+      "周邊收邊不是整區承載骨架"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Linear Assembly and Installation Instructions §§1–4",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-linear-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1725",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1725,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型金屬吊頂放樣與收邊",
+    "question": "兩條同位置橫跨長板的主龍骨，A 的第一號卡片距牆 280 mm，B 距牆 295 mm，檢查基準為同一條直線圖示上的 280 mm。問題是什麼？",
+    "options": [
+      "B 同一排卡片較基準錯開 15 mm，須核對卡扣網格",
+      "B 只差 5 mm",
+      "只要彼此平行，各龍骨卡片坐標無須一致",
+      "把長板切短 15 mm 必定可解決卡片錯位"
+    ],
+    "answer": 0,
+    "solution": "長板穿過多支主龍骨時，沿同一條直線板列的相應卡片應能接住同一道長邊。二百九十五減二百八十得到十五毫米，B 這個卡片向內偏離參考值。只看骨架互相平行不能證明卡片在同一橫向坐標，應查明截端及放樣過程。",
+    "explanation": "長板穿過多支主龍骨時，沿同一條直線板列的相應卡片應能接住同一道長邊。二百九十五減二百八十得到十五毫米，B 這個卡片向內偏離參考值。只看骨架互相平行不能證明卡片在同一橫向坐標，應查明截端及放樣過程。",
+    "optionExplanations": [
+      "正確：差額與對齊機制正確",
+      "十五不是五",
+      "平行沒有保證相應卡片對位",
+      "長板切短不會修正橫向卡片位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Linear Assembly and Installation Instructions §§1–4",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-linear-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1726",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1726,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型金屬吊頂放樣與收邊",
+    "question": "工場把長條板兩種工廠成形邊不分方向畫成同一符號。在本題原廠主龍骨系統中，為何有必要標出哪邊保留卡鉤？",
+    "options": [
+      "只為估算用油漆量",
+      "只因卡鉤可以做配色小樣",
+      "兩邊雖都直，對龍骨卡片及相鄰板的作用並不一樣",
+      "為了將每片上下面顛倒安裝"
+    ],
+    "answer": 2,
+    "solution": "長條板一側的卡鉤和另一側的翻邊在承接時分工不同，並非外觀看起來平行就能互換。核對邊部樣板時應標明工廠邊及裁邊分別對應哪個收邊或卡合配件，避免從現場裁掉仍要與主龍骨卡片配合的部位。",
+    "explanation": "長條板一側的卡鉤和另一側的翻邊在承接時分工不同，並非外觀看起來平行就能互換。核對邊部樣板時應標明工廠邊及裁邊分別對應哪個收邊或卡合配件，避免從現場裁掉仍要與主龍骨卡片配合的部位。",
+    "optionExplanations": [
+      "這是構造查驗非估價",
+      "顏色不用靠卡鉤決定",
+      "正確：說明邊型的不同接合功能",
+      "翻面不是指定安裝方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Linear Assembly and Installation Instructions §§1–4",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-linear-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1727",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1727,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬網板吊頂淨空查驗",
+    "question": "本案另用由上方傾入落座的金屬網板區，依核准原廠資料須在龍骨上方留 76.2 mm。放樣得到一般位置淨空 95 mm，剛好位於板塊傾入區的管線底只留 70 mm。哪個結論正確？",
+    "options": [
+      "一般區及管線處皆符合",
+      "全區平均 82.5 mm 即可放行",
+      "一般區不足 18.8 mm，管線處有餘 6.2 mm",
+      "一般區符合，管線處不足 6.2 mm，須協調局部淨空"
+    ],
+    "answer": 3,
+    "solution": "這類金屬網板需要龍骨上方的操作空間才能先傾入再落入格內，不是板面放得下就能安裝。九十五毫米超過要求，一般區符合；傾入範圍七十毫米比七十六點二少六點二，不能用別處較大的淨空平均抵銷，應先協調該管線或確認核准方案。",
+    "explanation": "這類金屬網板需要龍骨上方的操作空間才能先傾入再落入格內，不是板面放得下就能安裝。九十五毫米超過要求，一般區符合；傾入範圍七十毫米比七十六點二少六點二，不能用別處較大的淨空平均抵銷，應先協調該管線或確認核准方案。",
+    "optionExplanations": [
+      "管線處不滿足指定高度",
+      "安裝時會真正遇到局部障礙",
+      "兩個差值符號都讀反",
+      "正確：分開兩位置並對應傾入作業"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Mesh Installation Guide，§1.9 Plenum",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-mesh-installation-guide.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1728",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1728,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型金屬吊頂放樣與收邊",
+    "question": "核准案採長板隱藏接片；工場把兩片現場切出的端口直接相接，外表暫時齊平。該型號要求用工廠端及對應接片。驗收應怎麼處理？",
+    "options": [
+      "因現時目視齊可忽略端型與接片",
+      "查兩端是否保留核准工廠端，並核對相符接片及縫密合",
+      "重畫整條長板成單片，不再檢查已完成處",
+      "外露縫用同色膠充滿就證明接片已安裝"
+    ],
+    "answer": 1,
+    "solution": "隱藏接片的作用除了外觀對線，還要讓相鄰板端按認可方式接合。暫時看齊不會證明裁口具備工廠成型的貼合條件，也不能證明接片已安裝。以原廠該板寬的做法查兩個端部、對應接片及縫的位置才有據可驗。",
+    "explanation": "隱藏接片的作用除了外觀對線，還要讓相鄰板端按認可方式接合。暫時看齊不會證明裁口具備工廠成型的貼合條件，也不能證明接片已安裝。以原廠該板寬的做法查兩個端部、對應接片及縫的位置才有據可驗。",
+    "optionExplanations": [
+      "只看外觀會漏查接法",
+      "正確：同時查端型與相符接合配件",
+      "重畫不能彌補已施工紀錄",
+      "表面密封不證明背後連接"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Linear Assembly and Installation Instructions §§1–4",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-linear-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1729",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1729,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型金屬吊頂放樣與收邊",
+    "question": "懸浮長條造型的一端外露且無收邊槽，詳圖另列同型端蓋。驗收哪一項較有意義？",
+    "options": [
+      "隱藏於牆內的所有板都必須加這個端蓋",
+      "只要端蓋和隔壁樓層顏色相同",
+      "把端蓋當成長板的主要吊點",
+      "查外露截端是否方正平順，端蓋是否與板端齊"
+    ],
+    "answer": 3,
+    "solution": "沒有收邊槽時，面板截面和端頭本身是可見完成面，端蓋用來關閉並整理這個露口。應確認裁端是否平整方正、蓋片是否貼齊板末及是否為指定配件。端蓋不能直接被當成吊掛構件，也不代表隱藏端全需要同樣處理。",
+    "explanation": "沒有收邊槽時，面板截面和端頭本身是可見完成面，端蓋用來關閉並整理這個露口。應確認裁端是否平整方正、蓋片是否貼齊板末及是否為指定配件。端蓋不能直接被當成吊掛構件，也不代表隱藏端全需要同樣處理。",
+    "optionExplanations": [
+      "是否需要取決於外露及詳圖",
+      "配色一樣不足以判定線形",
+      "端蓋是收頭而非吊點",
+      "正確：直接檢查露口及端蓋定位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Linear Assembly and Installation Instructions §§1–4",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-linear-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1730",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1730,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型金屬吊頂放樣與收邊",
+    "question": "長條板採題定原廠工法。從牆端收邊至首支且唯一主龍骨的距離為 420 mm，這條板總長 900 mm。原廠要求此條件下板中點不得超過龍骨。如何判定？",
+    "options": [
+      "不符合；中點距收邊 450 mm，越過 30 mm",
+      "符合；只差 30 mm 不必算",
+      "符合；板中點距收邊 420 mm",
+      "不符合；中點越過 480 mm"
+    ],
+    "answer": 0,
+    "solution": "沿板長自牆端作同一基準，九百毫米的中點在四百五十毫米，而主龍骨在四百二十毫米，因此中點比龍骨遠離牆面三十毫米。不符合題設單支龍骨條件的原廠限制；四百八十毫米是龍骨外伸至板端的長度，不是本題所求中點差距。",
+    "explanation": "沿板長自牆端作同一基準，九百毫米的中點在四百五十毫米，而主龍骨在四百二十毫米，因此中點比龍骨遠離牆面三十毫米。不符合題設單支龍骨條件的原廠限制；四百八十毫米是龍骨外伸至板端的長度，不是本題所求中點差距。",
+    "optionExplanations": [
+      "正確：用同基準正確比較中點",
+      "題目限制並非給三十毫米允差",
+      "把龍骨位置當成中點",
+      "錯把外伸總長當中點偏差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Linear Assembly and Installation Instructions §§1–4",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-linear-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1731",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1731,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型金屬吊頂放樣與收邊",
+    "question": "若長板天花主區要求保留錯開板端接縫的外觀，班組擬把所有接片位置排成貫穿橫線，理由是料件好記。對樣板應怎麼核對？",
+    "options": [
+      "只核對同箱片數",
+      "用同批色漆遮掉全部接線",
+      "依核准外觀排版確認各列接縫位置是否錯開",
+      "主龍骨的方向對了，接縫就自動錯開"
+    ],
+    "answer": 2,
+    "solution": "錯縫是相鄰板列的端部位置關係，和板列互相平行、主龍骨方向正確是不同事項。在試裝區就應看各拼接落點是否符合核准圖與原廠接片作法。只為方便點料而讓所有接縫連成線，會改變原設計要的視覺效果。",
+    "explanation": "錯縫是相鄰板列的端部位置關係，和板列互相平行、主龍骨方向正確是不同事項。在試裝區就應看各拼接落點是否符合核准圖與原廠接片作法。只為方便點料而讓所有接縫連成線，會改變原設計要的視覺效果。",
+    "optionExplanations": [
+      "片數沒有處理接縫落點",
+      "塗色不能改變端接所在",
+      "正確：核對各列末端的相對關係",
+      "龍骨對向不會自動決定拼接位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Linear Assembly and Installation Instructions §§1–4",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-linear-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1732",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1732,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型金屬吊頂放樣與收邊",
+    "question": "指定長條系統的末側有一排裁寬板，原廠工序需從主承載龍骨上方配合該排。組長提議封完最後一排整幅板後再補周邊裁片。首要風險是什麼？",
+    "options": [
+      "最末周邊板會自然變長",
+      "上方的必要作業空間被末整排封住，應核對先後次序",
+      "五金必須因此改變金屬顏色",
+      "會自動把周邊裁片變成可任意下拉板"
+    ],
+    "answer": 1,
+    "solution": "特定周邊裁片的安裝需要保留在承載龍骨上方的操作空間，若先將最後一排完整板封起，可能無法按指定方法定位與查驗裁片。應用原廠末側安裝順序安排檢點，不能只以板子從入口依序排到底當作所有位置的通用做法。",
+    "explanation": "特定周邊裁片的安裝需要保留在承載龍骨上方的操作空間，若先將最後一排完整板封起，可能無法按指定方法定位與查驗裁片。應用原廠末側安裝順序安排檢點，不能只以板子從入口依序排到底當作所有位置的通用做法。",
+    "optionExplanations": [
+      "時間順序不改變板的長度",
+      "正確：指出末排的介面與工序依賴",
+      "五金顏色不會隨工序變",
+      "裁板可拆性不是這項工序自動提供"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Linear Assembly and Installation Instructions §§1–4",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-linear-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1733",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1733,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型金屬吊頂放樣與收邊",
+    "question": "一組 2 吋窄長板周邊裁片，送審人員擬引用其他板寬用的 CPSB 隱藏支承件。題定原廠指南寫此件不適用 2 吋窄板。應如何驗收？",
+    "options": [
+      "窄板更輕所以可以忽略限制",
+      "同廠牌就一定可螺接",
+      "只要現場看不到就先通過",
+      "按板寬核對核准適配件，不使用排除的支承件"
+    ],
+    "answer": 3,
+    "solution": "配件能否夾住或者維持卡合，須按實際板寬、裁邊型式和原廠適用資料判斷，不是由重量或廠牌推定。既然指定指南明列二吋窄板不使用這個支承件，便應改按該寬度核准的周邊固定方案，並正確反映於查驗表。",
+    "explanation": "配件能否夾住或者維持卡合，須按實際板寬、裁邊型式和原廠適用資料判斷，不是由重量或廠牌推定。既然指定指南明列二吋窄板不使用這個支承件，便應改按該寬度核准的周邊固定方案，並正確反映於查驗表。",
+    "optionExplanations": [
+      "重量不是配件相容證明",
+      "同一品牌也有使用範圍",
+      "不可見不等於已正確固定",
+      "正確：按指定板幅排除不相容件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Linear Assembly and Installation Instructions §§1–4",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-linear-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1734",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1734,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型金屬吊頂放樣與收邊",
+    "question": "一處造型採平直金屬長板排成弧面外觀，現場小樣可見板列的逐段邊界。用哪個概念比對題指定的原廠弧面系統？",
+    "options": [
+      "平直長板可藉分段輪廓近似弧面，不必把每片當一整體連續曲材",
+      "每片板一定要在全長連續扭成同一形狀",
+      "只有磨砂塗層才會有弧度",
+      "板列邊界代表原廠系統一定設錯方向"
+    ],
+    "answer": 0,
+    "solution": "有些線型天花用短幅的平面段跟隨承載骨架輪廓，讓一列列板近似設計曲面，而不要求板片在所有方向連成沒有折點的曲材。樣板應按核准分段、輪廓及視距判斷，以免將系統固有的幾何特徵誤認為材料扭曲。",
+    "explanation": "有些線型天花用短幅的平面段跟隨承載骨架輪廓，讓一列列板近似設計曲面，而不要求板片在所有方向連成沒有折點的曲材。樣板應按核准分段、輪廓及視距判斷，以免將系統固有的幾何特徵誤認為材料扭曲。",
+    "optionExplanations": [
+      "正確：區分分段近似與連續曲面",
+      "將不同曲面方案混為一談",
+      "塗層不形成幾何弧度",
+      "邊界也可能是核准的分段設計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Linear Assembly and Installation Instructions §§1–4",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-linear-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1735",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1735,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型金屬吊頂放樣與收邊",
+    "question": "圖面指定某條凹縫用黑色對比嵌條，樣板組只在上方骨架塗黑而沒用該配件。哪項判斷合適？",
+    "options": [
+      "黑影相似就等效",
+      "只要上方格柵吸音就可省略",
+      "依圖核對是否有指定嵌條及完成面的凹縫形狀",
+      "將所有凹縫打磨成亮面即可"
+    ],
+    "answer": 2,
+    "solution": "原廠對比嵌條和塗黑上方骨架是不同的做法，前者有確定的安裝位置與截面，會改變在指定視角下看到的表面型式。若核准圖明定此配件，應比對實物和樣板，不能用相近暗色影子推定已達到嵌條的要求。",
+    "explanation": "原廠對比嵌條和塗黑上方骨架是不同的做法，前者有確定的安裝位置與截面，會改變在指定視角下看到的表面型式。若核准圖明定此配件，應比對實物和樣板，不能用相近暗色影子推定已達到嵌條的要求。",
+    "optionExplanations": [
+      "外觀一時相似未證明是同部件",
+      "吸音不是指定嵌條的對應功能",
+      "正確：查配件位置及完成界面",
+      "亮面改變顏色而非補入配件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Linear Assembly and Installation Instructions §§1–4",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-linear-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1736",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1736,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型金屬吊頂放樣與收邊",
+    "question": "一排線型天花主承載龍骨中心間距上限 1,200 mm，牆至第一與最後龍骨各不得超過 600 mm；兩端恰放 600 mm，中間可均分，房長 4,940 mm。問最少幾支主龍骨？",
+    "options": [
+      "4 支",
+      "5 支",
+      "6 支",
+      "7 支"
+    ],
+    "answer": 1,
+    "solution": "扣除兩端各六百毫米後，第一與最後主龍骨須跨三千七百四十毫米。三千七百四十除一千二百需向上取四個間距，四個間距由五支龍骨圍成，均分時每距九百三十五毫米。若誤把間距數當根數，會少一支且無法滿足端距配置。",
+    "explanation": "扣除兩端各六百毫米後，第一與最後主龍骨須跨三千七百四十毫米。三千七百四十除一千二百需向上取四個間距，四個間距由五支龍骨圍成，均分時每距九百三十五毫米。若誤把間距數當根數，會少一支且無法滿足端距配置。",
+    "optionExplanations": [
+      "四支僅提供三個節距",
+      "正確：四間距對應五支",
+      "可用但非最少",
+      "多於最少而無題設需要"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Linear Assembly and Installation Instructions §§1–4",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-linear-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1737",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1737,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型金屬吊頂放樣與收邊",
+    "question": "線型長板存放時包裝沾污並受潮，打開有些板未裝便見刮傷。比對原廠搬運與儲放指引，應先辨識何者？",
+    "options": [
+      "因尚未施作，全部可由驗收不計",
+      "上漆前不必辨識損傷是何時發生",
+      "只看已組裝整片，刮傷單板無須記錄",
+      "依原廠包裝及乾燥儲放要求查核，標識受損片與到貨位置"
+    ],
+    "answer": 3,
+    "solution": "原廠要求長板在乾燥室內及安裝前保護於紙箱，搬運時避免污損。若入場即檢出異常，應區隔並記錄箱號、片號及受損狀態，才能在後續安裝前決定是否接受或更換。直接混入未損板會讓完成後難以區分影響範圍。",
+    "explanation": "原廠要求長板在乾燥室內及安裝前保護於紙箱，搬運時避免污損。若入場即檢出異常，應區隔並記錄箱號、片號及受損狀態，才能在後續安裝前決定是否接受或更換。直接混入未損板會讓完成後難以區分影響範圍。",
+    "optionExplanations": [
+      "未施作正是樣品篩檢時點",
+      "會使來源判定更困難",
+      "刮傷單片也會成為完成品問題",
+      "正確：保留位置識別並按保護要求查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Linear Assembly and Installation Instructions §§1–4",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-linear-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1738",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1738,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "扭簧金屬吊頂開啟驗收",
+    "question": "圖說採扭簧下翻式金屬天花，主龍骨送樣改用同寬但沒有對應槽位的普通 T 桿。最重要的差異是什麼？",
+    "options": [
+      "預製槽位須能容納板端扭簧，不能只按翼寬替換",
+      "同寬的 T 桿可支援所有可拆板",
+      "預製槽是油漆用的定位記號",
+      "只有布料背襯才和龍骨槽位有關"
+    ],
+    "answer": 0,
+    "solution": "這套室內天花製品的專用主龍骨預製槽和原廠預裝扭簧構成實際接點，面板藉此定位並能依工法下翻。普通龍骨就算翼幅相同，也不會因此具備槽和板簧對位條件。驗收應按成套系統核對所需規格及型號。",
+    "explanation": "這套室內天花製品的專用主龍骨預製槽和原廠預裝扭簧構成實際接點，面板藉此定位並能依工法下翻。普通龍骨就算翼幅相同，也不會因此具備槽和板簧對位條件。驗收應按成套系統核對所需規格及型號。",
+    "optionExplanations": [
+      "正確：對應扭簧與預製槽的功能",
+      "翼寬只是一項截面數字",
+      "槽位是結合設計而非裝飾",
+      "布料背襯不是板簧定位點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Torsion Spring Assembly and Installation Instructions §§1,3",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-torsion-spring-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1739",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1739,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "扭簧金屬吊頂開啟驗收",
+    "question": "店面要保留日後開啟能力。製品資料寫標準未切板向下可開，但靠牆另有裁切板。應如何選擇查驗位置？",
+    "options": [
+      "驗一片完整板，就推定所有裁切板相同",
+      "用實際配置及裁切板支承方式確認可開區，不能把完整板聲明延伸到各邊角",
+      "只測最近牆角、放棄主區",
+      "看產品宣傳圖片就不必量試裝位置"
+    ],
+    "answer": 1,
+    "solution": "原廠對下方可維修的聲明是以符合組合的未切面板為前提；邊部一旦裁切，支承、固定及原有扭簧位置可能跟整板不同。維修規劃與交接須注明實際可開的位置，並按核准詳圖核對周邊裁片，不能由主區樣板一次推定。",
+    "explanation": "原廠對下方可維修的聲明是以符合組合的未切面板為前提；邊部一旦裁切，支承、固定及原有扭簧位置可能跟整板不同。維修規劃與交接須注明實際可開的位置，並按核准詳圖核對周邊裁片，不能由主區樣板一次推定。",
+    "optionExplanations": [
+      "把聲明延伸到沒有確認的條件",
+      "正確：符合實際整板及周邊裁片區別",
+      "主區也應核實代表點",
+      "圖片不反映本案詳圖"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Torsion Spring Assembly and Installation Instructions §§1,3",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-torsion-spring-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1740",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1740,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "扭簧金屬吊頂開啟驗收",
+    "question": "金屬板面位在箱的外側，工班打算用畫線刀沿正面邊一次切開紙箱再依序拿料。原廠提醒的主要品質風險是？",
+    "options": [
+      "箱外通常對應的是面板背蓋",
+      "打開之後板幅一定增加",
+      "可能在未安裝前劃到貼近箱外側的完成面",
+      "紙箱一開，扭簧便不會再定位"
+    ],
+    "answer": 2,
+    "solution": "若裝箱方向使完成面接近紙箱外側，開箱時侵入過深便可能同時劃過板面。原廠特別提醒搬運與開箱時保護板面；因此點交作業應先辨認包裝方向，避免把包裝去除造成的破損和原供應瑕疵混在一起。",
+    "explanation": "若裝箱方向使完成面接近紙箱外側，開箱時侵入過深便可能同時劃過板面。原廠特別提醒搬運與開箱時保護板面；因此點交作業應先辨認包裝方向，避免把包裝去除造成的破損和原供應瑕疵混在一起。",
+    "optionExplanations": [
+      "未確認包法就下定論",
+      "開箱不會增加金屬板幅",
+      "正確：正確指出完成面刮損風險",
+      "開箱不會自然破壞全部扭簧"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Torsion Spring Assembly and Installation Instructions §§1,3",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-torsion-spring-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1741",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1741,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "扭簧金屬吊頂開啟驗收",
+    "question": "維修口所在的未切矩形面板以一邊下翻。依本案剖面，任何開啟階段最低位置距原天花 480 mm；下方設備頂距原天花 420 mm，且在同一掃掠範圍內。是否衝突？",
+    "options": [
+      "不衝突，設備距板面仍有 60 mm 可用",
+      "不衝突，板可以經上方取出",
+      "不衝突，完全閉合時沒碰撞",
+      "衝突，向下掃掠比可用淨距多 60 mm"
+    ],
+    "answer": 3,
+    "solution": "應核對面板向下打開的全行程，而非僅看閉合狀態。設備在掃掠範圍內且可用高度四百二十毫米，低於題給的最大向下占用四百八十毫米，相差六十毫米。即使該面板型號可下翻，這個現場位置也不代表可順利維修。",
+    "explanation": "應核對面板向下打開的全行程，而非僅看閉合狀態。設備在掃掠範圍內且可用高度四百二十毫米，低於題給的最大向下占用四百八十毫米，相差六十毫米。即使該面板型號可下翻，這個現場位置也不代表可順利維修。",
+    "optionExplanations": [
+      "六十毫米是超出的量，不是餘度",
+      "題給系統按向下動作查驗",
+      "關閉不碰不代表行程無碰",
+      "正確：方向與差值同時正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Torsion Spring Assembly and Installation Instructions §§1,3",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-torsion-spring-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1742",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1742,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "扭簧金屬吊頂開啟驗收",
+    "question": "同系列扭簧金屬天花有穿孔及不穿孔面板，核准穿孔樣帶背面黑色材料。現場不穿孔片顏色相同，工班想把背後吸音配件貼到這片代用。何者正確？",
+    "options": [
+      "應核對穿孔、背布及指定吸音填充的組合，不以面漆同色替代",
+      "背後有材料就一定與穿孔面板等效",
+      "不穿孔與穿孔只差包裝方式",
+      "顏色相同就可以維持已核定聲學組成"
+    ],
+    "answer": 0,
+    "solution": "穿孔面板與背面材料共同構成指定的空氣及聲能傳遞路徑，而實面板即使面漆相同也具有不同的表面連續性。驗收須辨認開孔形式及指定背布，也須另查有無明訂加填吸音件，不能因為某一樣材料相同便放行整組替代。",
+    "explanation": "穿孔面板與背面材料共同構成指定的空氣及聲能傳遞路徑，而實面板即使面漆相同也具有不同的表面連續性。驗收須辨認開孔形式及指定背布，也須另查有無明訂加填吸音件，不能因為某一樣材料相同便放行整組替代。",
+    "optionExplanations": [
+      "正確：核對會改變聲學組成的多個構件",
+      "背料存在不等於具相同孔與聲路",
+      "穿孔是面材特徵非包裝差異",
+      "顏色不能證明組合的聲學性能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Torsion Spring Assembly and Installation Instructions §§1,3",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-torsion-spring-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1743",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1743,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "扭簧金屬吊頂開啟驗收",
+    "question": "題設反射圖按中心定位一個工廠開孔的整合天花面板。板寬 600 mm，核定孔心應偏板中心 45 mm 向東，同一孔心距西邊實測 252 mm。偏差怎麼寫？",
+    "options": [
+      "向東偏差 93 mm",
+      "相對核定點向西偏 93 mm",
+      "相對核定點向西偏 48 mm",
+      "相對核定點向東偏 48 mm"
+    ],
+    "answer": 1,
+    "solution": "採板西邊為零，板中心位於三百毫米；核定孔心再向東四十五毫米，正確坐標三百四十五。實測二百五十二減三百四十五為負九十三，表示比核定點偏西九十三毫米。距板中心四十八不是距核定孔心的偏差。",
+    "explanation": "採板西邊為零，板中心位於三百毫米；核定孔心再向東四十五毫米，正確坐標三百四十五。實測二百五十二減三百四十五為負九十三，表示比核定點偏西九十三毫米。距板中心四十八不是距核定孔心的偏差。",
+    "optionExplanations": [
+      "大小對但方向寫反",
+      "正確：使用核定坐標而且正負正確",
+      "只算與板中心差額",
+      "誤把中心差額當核定差且方向錯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Torsion Spring Downlight Integration Installation Instructions，§1",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-torsion-spring-downlight-integration-installation.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1744",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1744,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "扭簧金屬吊頂開啟驗收",
+    "question": "指定場區於扭簧金屬板整合嵌燈，原廠例示配合特定燈具組件及工廠預開孔板型。施工方想拿同尺寸未列的標準無孔板代用。哪個決定妥當？",
+    "options": [
+      "板尺寸相同就繼續走同一整合細節",
+      "依口頭同意現場開孔不需列變更",
+      "核對板型、工廠孔及燈具配套是否列入核准組合，否則回到審查",
+      "只要燈具能亮就表示配套相符"
+    ],
+    "answer": 2,
+    "solution": "原廠嵌燈整合的說明以列名板型與工廠切口為對象，不是為所有同尺寸面板提供通用替代。若改無孔板，孔位、邊部構造與配件關係都應重新確認。即便燈具有供電且可點亮，也不能據此判斷天花整合節點合格。",
+    "explanation": "原廠嵌燈整合的說明以列名板型與工廠切口為對象，不是為所有同尺寸面板提供通用替代。若改無孔板，孔位、邊部構造與配件關係都應重新確認。即便燈具有供電且可點亮，也不能據此判斷天花整合節點合格。",
+    "optionExplanations": [
+      "尺寸相同未建立系統等效",
+      "口頭決定未提供配合詳圖",
+      "正確：依清單核對並保留改案審查",
+      "點亮只證明很有限的功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Torsion Spring Downlight Integration Installation Instructions，§1",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-torsion-spring-downlight-integration-installation.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1745",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1745,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "扭簧金屬吊頂開啟驗收",
+    "question": "原廠將指定扭簧板與嵌燈整合稱為逐步配合作業。工期表把板面全部完成放在燈具進場前兩週。哪項最需要修訂？",
+    "options": [
+      "只更改燈具型錄的封面日期",
+      "只有在全部牆面油漆後才需要協調",
+      "把驗收照片從燈具項移到油漆項即可",
+      "依整合組合安排板與燈同步分區，先分清兩班介面責任"
+    ],
+    "answer": 3,
+    "solution": "若整合工法要求面板與燈具逐步同時配合，將一項完全做完才進下一項，可能遮住後工序原本需要的界面。施工前協調應列出面板吊放、燈具配合與各批的檢驗時點及班組責任，這比等所有板裝完再拆回來更符合核准方法。",
+    "explanation": "若整合工法要求面板與燈具逐步同時配合，將一項完全做完才進下一項，可能遮住後工序原本需要的界面。施工前協調應列出面板吊放、燈具配合與各批的檢驗時點及班組責任，這比等所有板裝完再拆回來更符合核准方法。",
+    "optionExplanations": [
+      "文件外觀不是進場協調",
+      "與牆面油漆無必然聯繫",
+      "改檔名不能改善工序",
+      "正確：合理安排跨工種同步責任"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Torsion Spring Downlight Integration Installation Instructions，§1",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-torsion-spring-downlight-integration-installation.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1746",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1746,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "扭簧金屬吊頂開啟驗收",
+    "question": "一排扭簧天花板開關兩次後，復位時面板一端與相鄰板階差 3 mm，驗收限值 1 mm。另一側保持齊平。哪組記錄較恰當？",
+    "options": [
+      "該端復位超差 2 mm，並記錄所在板端與重開前後狀態",
+      "整片按兩端平均階差後即可忽略",
+      "復位合格，因面板可開啟",
+      "超差 3 mm，因限值不用扣抵"
+    ],
+    "answer": 0,
+    "solution": "面板下翻後能開啟不代表閉合復位正確。測得單端階差三毫米，依限值一毫米超過二毫米；應記明哪片面板哪個端部及操作前後，方便辨別卡合、調整或構件異常的來源。不能用其他端齊平來抵消此處超差。",
+    "explanation": "面板下翻後能開啟不代表閉合復位正確。測得單端階差三毫米，依限值一毫米超過二毫米；應記明哪片面板哪個端部及操作前後，方便辨別卡合、調整或構件異常的來源。不能用其他端齊平來抵消此處超差。",
+    "optionExplanations": [
+      "正確：差值及操作狀態記錄齊全",
+      "不得把兩端平均掩蓋單點超差",
+      "開啟與閉合復位是不同功能",
+      "三毫米是量測值，不是超限量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Torsion Spring Assembly and Installation Instructions §§1,3",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-torsion-spring-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1747",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1747,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "扭簧金屬吊頂開啟驗收",
+    "question": "不同走道分別裝室內和室外適用的扭簧金屬天花。同色室內版先到貨，採購認為可互換，因為吊裝外觀一致。驗收應抓住哪個差異？",
+    "options": [
+      "確認兩者的外殼顏色深淺即可",
+      "都使用金屬，因此外部適用自然相同",
+      "核對外部使用的專用型號、塗層和系統配置，不把室內外版相互推定",
+      "只按包裝片數決定交付分區"
+    ],
+    "answer": 2,
+    "solution": "同色同材面板在不同使用環境下可以採不同的塗裝、框架配置及配件。原廠有分別的室內和室外指引，採購收料應用正確型號核對核准環境及構造；外觀相似只能說明視覺，不能當作適用處所及品質文件。",
+    "explanation": "同色同材面板在不同使用環境下可以採不同的塗裝、框架配置及配件。原廠有分別的室內和室外指引，採購收料應用正確型號核對核准環境及構造；外觀相似只能說明視覺，不能當作適用處所及品質文件。",
+    "optionExplanations": [
+      "色差不足以證明戶外適用",
+      "同為金屬仍可有不同塗層系統",
+      "正確：核對具體的適用組合",
+      "片數不能辨識室外適用性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Torsion Spring for Exterior Applications，§1.3 Surface Finish",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-torsion-spring-for-exterior-applications-installation.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1748",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1748,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "扭簧金屬吊頂開啟驗收",
+    "question": "某室內金屬面板在合攏時無遮蔽，開啟卻會覆過另一片面板的開啟區。維護計畫要求兩片必須同時獨立開啟。應補哪項記錄？",
+    "options": [
+      "只記兩片各自打開一次就通過",
+      "以兩片同時開啟的範圍對照維護要求，另判定是否互相干涉",
+      "把兩片視為同一面板計數",
+      "只確認關閉時平整不露縫"
+    ],
+    "answer": 1,
+    "solution": "如果維護要同時接近相鄰兩區，只分別開一片並未重現要求的條件。應按使用狀態檢查兩片運動路徑與占用區，記錄是否能同時維持開啟而無干涉。不能將產品單片可下開的特性，誤讀成任何相鄰布置都可同時操作。",
+    "explanation": "如果維護要同時接近相鄰兩區，只分別開一片並未重現要求的條件。應按使用狀態檢查兩片運動路徑與占用區，記錄是否能同時維持開啟而無干涉。不能將產品單片可下開的特性，誤讀成任何相鄰布置都可同時操作。",
+    "optionExplanations": [
+      "只證明單片能開",
+      "正確：對應雙開的實際使用要求",
+      "合併計數會漏掉互相影響",
+      "閉合線形不涉及開啟掃掠"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Torsion Spring Assembly and Installation Instructions §§1,3",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-torsion-spring-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1749",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1749,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "扭簧金屬吊頂開啟驗收",
+    "question": "班組翻開扭簧金屬天花以驗收上方空間，收合後即在圖面寫「全區不用維修口」。最合理的文件修正哪一項？",
+    "options": [
+      "不必有任何修正",
+      "全區都用同一個定位點，不記錄裁板",
+      "只把實際示範的位置拍近照而不標圖",
+      "在竣工圖標出核對過的完整板開啟點及不能按相同方式開啟的區位"
+    ],
+    "answer": 3,
+    "solution": "原廠說明完整板可下方接近，不等於每一處設備都能從任一片板維修。管理文件應將實際驗過的開啟點與設備位置、周邊條件對照，明示受限位置。之後使用者即使沒有參加試裝，也可以按圖找到合理的接近點及限制。",
+    "explanation": "原廠說明完整板可下方接近，不等於每一處設備都能從任一片板維修。管理文件應將實際驗過的開啟點與設備位置、周邊條件對照，明示受限位置。之後使用者即使沒有參加試裝，也可以按圖找到合理的接近點及限制。",
+    "optionExplanations": [
+      "原寫法擴大已驗證範圍",
+      "會遺漏下翻條件不同的位置",
+      "近照沒有空間定位",
+      "正確：依查驗結果提供可重用的位置資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Torsion Spring Assembly and Installation Instructions §§1,3",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-torsion-spring-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1750",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1750,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬天花面板飾面保護",
+    "question": "某金屬天花板指定的透明保護膜上印有原廠小箭頭，工人想在定位前即撕掉所有膜。按該產品說明，哪項最有助保留正確方向與面層保護？",
+    "options": [
+      "安裝時使用膜上箭頭對位，安裝完成後再去膜檢查",
+      "一到場就去膜並僅按個人判斷分方向",
+      "將透明膜永久留作完成面",
+      "改在塗裝完成面刻箭頭取代保護膜"
+    ],
+    "answer": 0,
+    "solution": "透明膜的目的不只是在施工期間減少刮污，原廠還利用小箭頭表示有方向性的面板。按指定時間保留標示能讓相鄰面板定位一致，安裝後移除再查真實飾面，避免因隔著一層膜而誤判表面質地或把保護層當成永久面。",
+    "explanation": "透明膜的目的不只是在施工期間減少刮污，原廠還利用小箭頭表示有方向性的面板。按指定時間保留標示能讓相鄰面板定位一致，安裝後移除再查真實飾面，避免因隔著一層膜而誤判表面質地或把保護層當成永久面。",
+    "optionExplanations": [
+      "正確：同時保留方向標記與臨時保護",
+      "易失去方向資訊並裸露飾面",
+      "保護膜不是永久塗層",
+      "刻記會損傷完成面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Shapes for DESIGNFlex Tegular Panels Installation Instructions，p.3 保護膜註記",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-shapes-designflex-tegular-panels-installation.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1751",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1751,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外用扭簧金屬吊頂備品查核",
+    "question": "按題所採原廠室外扭簧金屬天花指南，無孔板用預塗鋁板，穿孔板用後塗鋁板。現場只剩同色的無孔預塗備片，擬自行開孔即交作室外穿孔備品。何者適當？",
+    "options": [
+      "同色就可將無孔備片一律現場改孔",
+      "只要孔的總面積接近即可",
+      "按穿孔後塗之核准成品追溯，不把現場改孔的預塗板當同規格",
+      "靠板背貼上原有標籤即可視為同產品"
+    ],
+    "answer": 2,
+    "solution": "題定系列的室外無孔、穿孔板除了孔型不同，也有先預塗或穿孔製造後再塗裝的產品區別。現場在預塗無孔板上開孔，並不能成為原著錄的後塗成品。即使完成面同色，仍須按指定板型與製造完成狀態核對可替換的備品。",
+    "explanation": "題定系列的室外無孔、穿孔板除了孔型不同，也有先預塗或穿孔製造後再塗裝的產品區別。現場在預塗無孔板上開孔，並不能成為原著錄的後塗成品。即使完成面同色，仍須按指定板型與製造完成狀態核對可替換的備品。",
+    "optionExplanations": [
+      "顏色沒有證明製造完成方式",
+      "開孔面積正確也不改變工序差異",
+      "正確：對應原廠區分及本案核准板型",
+      "標籤不會改變產品本體及塗裝順序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong World Industries・MetalWorks Torsion Spring for Exterior Applications，§1.3 Surface Finish",
+        "url": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-torsion-spring-for-exterior-applications-installation.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1476",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1476,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "某批燈具的送審資料只列 PstLM，採購方想同時用這個欄位證明頻閃效應指標 SVM 合格。未提供可獨立運算的波形時，怎麼審核才對？",
+    "options": [
+      "保留兩項各自的結果；不能從 PstLM 單值推出 SVM",
+      "用 PstLM 的平方當作 SVM",
+      "PstLM 合格便無需查約定的其他時間光指標",
+      "兩項量綱相同即可視為同一數值"
+    ],
+    "answer": 0,
+    "solution": "PstLM 著重光源引起的短期可見閃爍，SVM 著重光調變對移動物體可見效果的評估；模型對波形頻率成分的反應不同。即使兩項都用無因次數字表示，也不能把一個欄位當成另一個結果或代替採購所需佐證。",
+    "explanation": "PstLM 著重光源引起的短期可見閃爍，SVM 著重光調變對移動物體可見效果的評估；模型對波形頻率成分的反應不同。即使兩項都用無因次數字表示，也不能把一個欄位當成另一個結果或代替採購所需佐證。",
+    "optionExplanations": [
+      "正確：要求各模型相應的驗收證據。",
+      "兩項無這種固定換算。",
+      "一個合格並不涵蓋另有約定的指標。",
+      "無因次量不表示計算模型相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE TN 006:2016（含勘誤）：時變照明的視覺現象與量測模型",
+        "url": "https://www.cie.co.at/publications/visual-aspects-time-modulated-lighting-systems-incl-corrigendum-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1477",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1477,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "兩顆 LED 同一測點各有一份波形，數學模型中明亮與最暗值都相同，但一個波形的變化集中在 12 Hz，另一個集中在 340 Hz。只問能否用相同極差宣稱兩者的 PstLM 一定相同？",
+    "options": [
+      "能，任何波形只要極差相同，時間次序就不重要",
+      "不能，PstLM 對不同頻率的光調變反應並不相同",
+      "能，因為所有感知指標都只看峰谷差",
+      "不能，因為 PstLM 單位是 lx 而不是百分率"
+    ],
+    "answer": 1,
+    "solution": "光輸出的峰谷差只是振幅資訊，沒有說明變化在什麼頻率、波形持續多久。PstLM 依閃爍感知模型對時間信號作處理，同樣的極差移到不同頻段不會保證相同數值。因此應檢閱各自的模型結果，而不是只比較極值。",
+    "explanation": "光輸出的峰谷差只是振幅資訊，沒有說明變化在什麼頻率、波形持續多久。PstLM 依閃爍感知模型對時間信號作處理，同樣的極差移到不同頻段不會保證相同數值。因此應檢閱各自的模型結果，而不是只比較極值。",
+    "optionExplanations": [
+      "波形時間排序與頻譜會影響結果。",
+      "正確：抓到模型的頻率敏感性。",
+      "另有時間結構，不是極差足以描述。",
+      "PstLM 是指標而非照度讀值，不能用單位差來解釋。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部／PNNL：時間光調變的量測與指標處理報告",
+        "url": "https://www.energy.gov/sites/default/files/2023-05/bto-peer-2023-lightinghumanfactorsflicker-pnnl-royer.pdf"
+      },
+      {
+        "title": "PNNL・Tan 等：Temporal light modulation: Data processing and metric calculations",
+        "url": "https://journals.sagepub.com/doi/10.1177/14771535231172085"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1478",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1478,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "燈具固定週期為 8 ms，理想矩形波在每週期先以 480 lx 維持 2.5 ms，再以 80 lx 維持剩餘時間。這個位置完整週期的時間平均照度為何？",
+    "options": [
+      "280 lx",
+      "400 lx",
+      "205 lx",
+      "150 lx"
+    ],
+    "answer": 2,
+    "solution": "兩個照度階段所占的時間不同，不能把 480 與 80 各給相同權重。照度積分為 480×2.5＋80×5.5＝1,640 lx·ms，除以 8 ms 為 205 lx。結果只是平均量，不等於頻閃指標或瞬間峰值。",
+    "explanation": "兩個照度階段所占的時間不同，不能把 480 與 80 各給相同權重。照度積分為 480×2.5＋80×5.5＝1,640 lx·ms，除以 8 ms 為 205 lx。結果只是平均量，不等於頻閃指標或瞬間峰值。",
+    "optionExplanations": [
+      "把兩階段當成各占時間的一半。",
+      "這是亮暗兩階的落差，不是平均照度。",
+      "正確：以兩個台階各自持續時間加權。",
+      "只算亮階段對平均的貢獻，漏掉暗階段仍有 80 lx。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：Temporal Light Modulation 與波形量測",
+        "url": "https://www.energy.gov/cmei/ssl/flicker-research"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1479",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1479,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "一個理想的光輸出 PWM 驅動，週期 2.0 ms，亮脈衝 0.30 ms，暗段完全熄滅。下一檔只將亮脈衝加至 0.90 ms，週期和亮電平不變。就題設穩態，何者成立？",
+    "options": [
+      "兩檔的亮電平不變，平均光量不會改變",
+      "頻率變成 1,500 Hz，平均光量相同",
+      "頻率仍 500 Hz，平均光量只增 15%",
+      "頻率仍 500 Hz，平均光量為原來的 3 倍"
+    ],
+    "answer": 3,
+    "solution": "頻率由整個週期決定，1÷0.002 s＝500 Hz。兩檔的工作占空比分別為 0.30/2.0＝15% 與 0.90/2.0＝45%；暗段為零、亮電平相同，平均量因此成三倍。延長亮時間本身不是提高頻率。",
+    "explanation": "頻率由整個週期決定，1÷0.002 s＝500 Hz。兩檔的工作占空比分別為 0.30/2.0＝15% 與 0.90/2.0＝45%；暗段為零、亮電平相同，平均量因此成三倍。延長亮時間本身不是提高頻率。",
+    "optionExplanations": [
+      "平均量同時取決於亮電平與亮的時間占比。",
+      "把亮脈衝變長誤判成週期縮短。",
+      "15% 是原始占空比，不是平均光量增加的幅度。",
+      "正確：頻率取週期倒數，比例取亮脈衝時間之比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：Temporal Light Modulation 與波形量測",
+        "url": "https://www.energy.gov/cmei/ssl/flicker-research"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1480",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1480,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "某展台以兩組不同色光交替維持相同的光度照度，快響應照度計的總訊號近似一條平線。若策展人仍懷疑有時間色差，下列量測何者較能釐清？",
+    "options": [
+      "補做分色且有足夠時間解析度的輸出量測",
+      "只比較整天的耗電量",
+      "把光度訊號平坦視為所有波長輸出固定",
+      "只把單通道照度計換到另一個同亮度位置"
+    ],
+    "answer": 0,
+    "solution": "照度是對各波長作光視效率加權後得到的總量。兩群光的分佈可交替變動而維持相同的光度和，讓單通道照度波形看不出色度變動。若關切的是時間色差，應記錄分色或時間色度資訊，不能只延長平均照度的時間。",
+    "explanation": "照度是對各波長作光視效率加權後得到的總量。兩群光的分佈可交替變動而維持相同的光度和，讓單通道照度波形看不出色度變動。若關切的是時間色差，應記錄分色或時間色度資訊，不能只延長平均照度的時間。",
+    "optionExplanations": [
+      "正確：分色與快響應能捕捉單一總量掩蓋的變動。",
+      "總電量不會指出色光隨時間的變化。",
+      "光度和不變不能推導每個光譜成分不變。",
+      "相同量測原理仍可能只看到穩定總量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE TN 006:2016：時間色度與亮度變化",
+        "url": "https://files.cie.co.at/Pubs/TN/CIE_TN_006-2016.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1481",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1481,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "同一燈光場景在固定機位下，用一部逐列掃描錄影機看見橫向明暗條帶，另一部不同曝光設定的機器不明顯。想向學校回報人眼觀看品質，最適當寫法是哪一項？",
+    "options": [
+      "條帶越寬，現場每人的 PstLM 就一定等比例提高",
+      "影片條帶是設備與時間光變化的交互結果，不能單獨當人眼指標",
+      "沒條帶的錄影機已證明燈完全沒有時間調變",
+      "兩部所錄影片不同，代表現場燈光必定在兩次拍攝間壞掉"
+    ],
+    "answer": 1,
+    "solution": "逐列曝光的時間不同，週期光輸出可能讓不同列積分到不同亮度，曝光設定也可能減弱影像條帶。現場影像可提示需要查證，但人的視覺效應應依題設的光波形與相應指標評估，不是用影像條帶寬度直接推算。",
+    "explanation": "逐列曝光的時間不同，週期光輸出可能讓不同列積分到不同亮度，曝光設定也可能減弱影像條帶。現場影像可提示需要查證，但人的視覺效應應依題設的光波形與相應指標評估，不是用影像條帶寬度直接推算。",
+    "optionExplanations": [
+      "條帶的空間形狀亦受相機時序影響。",
+      "正確：先區分相機成像反應與人眼評估。",
+      "曝光可能把起伏平均掉，不代表光源恆定。",
+      "不同拍攝設定已能造成差異，不需假設燈具故障。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sony：相機逐段／逐列曝光下的 LED 條帶",
+        "url": "https://www.sony.com/electronics/support/cameras-camcorders-camcorders-and-video-cameras/articles/00122281"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1482",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1482,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "影像測試採一個理想連續週期光源，實測週期固定 4.0 ms。若每列為矩形時間積分，能設為 3.0、7.0、8.0 或 9.0 ms，不另計相機的其他效應。哪個曝光長度可藉由整數週期平均，讓積分理論上不受每列起始相位影響？",
+    "options": [
+      "3.0 ms",
+      "9.0 ms",
+      "8.0 ms",
+      "7.0 ms"
+    ],
+    "answer": 2,
+    "solution": "週期光源每一個完整週期的積分相同。曝光 8.0 ms 恰包含兩個完整週期，從哪個相位開始都包含同樣的週期總量；其他三個長度會包含不滿的週期尾段，對一般非恆定波形不能保證相位無關。",
+    "explanation": "週期光源每一個完整週期的積分相同。曝光 8.0 ms 恰包含兩個完整週期，從哪個相位開始都包含同樣的週期總量；其他三個長度會包含不滿的週期尾段，對一般非恆定波形不能保證相位無關。",
+    "optionExplanations": [
+      "不到完整週期。",
+      "比兩個週期多 1.0 ms，附加段仍受相位影響。",
+      "正確：恰為 4.0 ms 的兩倍。",
+      "包含不完整的後段，不能保證同一積分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sony：相機逐段／逐列曝光下的 LED 條帶",
+        "url": "https://www.sony.com/electronics/support/cameras-camcorders-camcorders-and-video-cameras/articles/00122281"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1483",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1483,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "在低照度展廳測試時，快速光接收器的輸出頂部連續數個點一律等於滿刻度；降低前端增益後，波形峰部重新出現。製作燈具評估報表應如何處理原紀錄？",
+    "options": [
+      "把所有讀值乘同一係數就能還原被截峰值",
+      "滿刻度就是燈具真實峰值，可直接套用指標",
+      "只保留被截的高值，其餘視為噪聲刪除",
+      "當成輸入飽和的無效波形，使用未截頂且噪聲可接受的量程重測"
+    ],
+    "answer": 3,
+    "solution": "偵測器或前端在量程上限截頂時，多個不同的真實峰部會被讀成同一數值，原波形失去振幅與形狀資訊。新的合適量程須有足夠解析度但不飽和；單純縮放舊數據只能縮小平頂，無法知道被截掉的樣點。",
+    "explanation": "偵測器或前端在量程上限截頂時，多個不同的真實峰部會被讀成同一數值，原波形失去振幅與形狀資訊。新的合適量程須有足夠解析度但不飽和；單純縮放舊數據只能縮小平頂，無法知道被截掉的樣點。",
+    "optionExplanations": [
+      "乘常數不可能從相同數字還原各點原幅度。",
+      "滿刻度只反映儀器上限。",
+      "丟棄未截樣點不能補回真峰值。",
+      "正確：用重新捕捉的未失真波形做判讀。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：Temporal Light Modulation 與波形量測",
+        "url": "https://www.energy.gov/cmei/ssl/flicker-research"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1484",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1484,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "同一支光感測器對短方波的峰值反應平滑而鈍，資料擷取器的每秒樣點數量已非常高。用快響應標準光源交叉測試後，懷疑感測器的頻率響應不足。何者是直接處理？",
+    "options": [
+      "檢查偵測器及前級量測頻寬，換用能保留所需波形成分的鏈路",
+      "改用較長時間平均值重建方波邊緣",
+      "只校一次直流照度即可證明高頻響應",
+      "再把資料擷取率加倍就保證補回前級濾掉的細節"
+    ],
+    "answer": 0,
+    "solution": "採樣端夠快與前端通過足夠頻寬是兩件事。如果感測器或前級已抑制脈衝高頻成分，數位化時看到的就是已變鈍的波形，再增加樣點也不能把已損失的高頻帶回來。應查整個光電量測鏈的時域和頻率特性。",
+    "explanation": "採樣端夠快與前端通過足夠頻寬是兩件事。如果感測器或前級已抑制脈衝高頻成分，數位化時看到的就是已變鈍的波形，再增加樣點也不能把已損失的高頻帶回來。應查整個光電量測鏈的時域和頻率特性。",
+    "optionExplanations": [
+      "正確：由物理前端修正波形損失。",
+      "平均會進一步抹平快速變化。",
+      "直流校正不證明交流頻率響應。",
+      "對已被低通的波形多取樣，只會更密地記同一失真。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部／PNNL：時間光調變的量測與指標處理報告",
+        "url": "https://www.energy.gov/sites/default/files/2023-05/bto-peer-2023-lightinghumanfactorsflicker-pnnl-royer.pdf"
+      },
+      {
+        "title": "PNNL・Tan 等：Temporal light modulation: Data processing and metric calculations",
+        "url": "https://journals.sagepub.com/doi/10.1177/14771535231172085"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1485",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1485,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "兩燈各自測得基頻 500 Hz 與 503 Hz 的正弦小振幅變化，疊加至同一工作面且振幅接近。若在簡化線性模型觀察振幅包絡的重複強弱，何者成立？",
+    "options": [
+      "平均照度必以 500 Hz 改成負值",
+      "強弱拍頻約 3 Hz，但不等同於每燈獨立發出 3 Hz 成分",
+      "拍頻約 1,003 Hz，每燈都新增該頻率",
+      "兩燈頻率不相等時，合成振幅一定恆定"
+    ],
+    "answer": 1,
+    "solution": "頻率相近的兩項相加，會因兩波相位差隨時間逐漸改變而時強時弱；強弱重複的拍頻為 503−500＝3 Hz。在固定係數的線性相加下，原訊號頻譜不必另外出現 3 Hz 線譜；包絡和原始頻譜須分開描述。",
+    "explanation": "頻率相近的兩項相加，會因兩波相位差隨時間逐漸改變而時強時弱；強弱重複的拍頻為 503−500＝3 Hz。在固定係數的線性相加下，原訊號頻譜不必另外出現 3 Hz 線譜；包絡和原始頻譜須分開描述。",
+    "optionExplanations": [
+      "平均照度是光輸出基線，沒有題設支持變成負值。",
+      "正確：區分時域包絡與每燈的實際基頻。",
+      "1,003 Hz 是兩頻率的和，不是拍頻。",
+      "相位差滑移正是合成振幅不同的原因。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部／PNNL：時間光調變的量測與指標處理報告",
+        "url": "https://www.energy.gov/sites/default/files/2023-05/bto-peer-2023-lightinghumanfactorsflicker-pnnl-royer.pdf"
+      },
+      {
+        "title": "OpenStax Physics §14.4：相近同類訊號疊加的拍頻關係",
+        "url": "https://openstax.org/books/physics/pages/14-4-sound-interference-and-resonance"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1486",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1486,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "同一 LED 樣板用快速感測器在相同工況實測：熄燈遮住時的暗電子偏置固定 +14 單位；亮燈紀錄峰值 134、谷值 54，無飽和。題設百分調變為（峰−谷）／（峰＋谷）×100%。扣固定偏置後，這項量測應是多少？",
+    "options": [
+      "42.6%",
+      "65%",
+      "50%",
+      "約 37.9%"
+    ],
+    "answer": 2,
+    "solution": "暗偏置是儀器額外加到每一筆的常量，應分別自峰、谷扣除。修正後峰 120、谷 40，差值仍是 80，但兩者總和由 188 降到 160，因此調變比為 80/160＝50%。不扣常量會在這個例子低估相對調變。",
+    "explanation": "暗偏置是儀器額外加到每一筆的常量，應分別自峰、谷扣除。修正後峰 120、谷 40，差值仍是 80，但兩者總和由 188 降到 160，因此調變比為 80/160＝50%。不扣常量會在這個例子低估相對調變。",
+    "optionExplanations": [
+      "直接套用未扣暗偏置的讀值。",
+      "先扣量測基準再求比，不能當成直接加百分點。",
+      "正確：用校正後幅度計算，分母為 160。",
+      "只修正峰值而保留未校正的谷值，會得到約 37.9%，漏掉谷值的偏置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部／PNNL：時間光調變的量測與指標處理報告",
+        "url": "https://www.energy.gov/sites/default/files/2023-05/bto-peer-2023-lightinghumanfactorsflicker-pnnl-royer.pdf"
+      },
+      {
+        "title": "PNNL・Tan 等：Temporal light modulation: Data processing and metric calculations",
+        "url": "https://journals.sagepub.com/doi/10.1177/14771535231172085"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1487",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1487,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "監測一般閱覽區的照明，五分鐘內有兩種事件：規則的每秒數百次光訊號、以及一次由人按鍵瞬間調暗且後續穩定。若目的是分開報告定態光調變及控制反應，資料應怎麼整理？",
+    "options": [
+      "將按鍵的時間戳刪除以得到純穩態證據",
+      "把單次跳階當成燈具穩態基頻",
+      "只留每分鐘平均一筆即可重建兩類事件",
+      "保留完整記錄，將按鍵前後穩態波形與按鍵瞬變分段報告"
+    ],
+    "answer": 3,
+    "solution": "週期性起伏與一次控制跳階不同。將整段混作不變工況會讓瞬變及其頻譜一併污染穩態解讀。保留原始時間資料、控制命令時間戳和分段結果，才能讓讀者分別核對常態波形及過渡期間的照明行為。",
+    "explanation": "週期性起伏與一次控制跳階不同。將整段混作不變工況會讓瞬變及其頻譜一併污染穩態解讀。保留原始時間資料、控制命令時間戳和分段結果，才能讓讀者分別核對常態波形及過渡期間的照明行為。",
+    "optionExplanations": [
+      "刪除時間戳會降低區分事件的能力。",
+      "非週期的一次跳階不能據此當成穩態基頻。",
+      "每分鐘平均會抹掉短時訊號與瞬變。",
+      "正確：時間同步並分段可保留兩個問題的證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部／PNNL：時間光調變的量測與指標處理報告",
+        "url": "https://www.energy.gov/sites/default/files/2023-05/bto-peer-2023-lightinghumanfactorsflicker-pnnl-royer.pdf"
+      },
+      {
+        "title": "PNNL・Tan 等：Temporal light modulation: Data processing and metric calculations",
+        "url": "https://journals.sagepub.com/doi/10.1177/14771535231172085"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1488",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1488,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "某燈具實驗報告的 PstLM 恰低於專案上限，而量測不確定度區間跨越該上限。專案已規定以量測區間上端不超過上限才算符合。應如何登錄？",
+    "options": [
+      "尚不能按題設規則報合格，應記結果與區間",
+      "把不確定度列成儀器故障並丟掉原數值",
+      "跨界代表真值必超出上限",
+      "點估計略低就自動合格，不看已約定規則"
+    ],
+    "answer": 0,
+    "solution": "題目的判定規則要求不確定度區間上端不超限，並非只看點估計。當區間跨越界線時，不能以現有證據宣告合格，但也不能說真值一定在超限一側。應保留測值、區間和規則，視需要提高量測辨識度。",
+    "explanation": "題目的判定規則要求不確定度區間上端不超限，並非只看點估計。當區間跨越界線時，不能以現有證據宣告合格，但也不能說真值一定在超限一側。應保留測值、區間和規則，視需要提高量測辨識度。",
+    "optionExplanations": [
+      "正確：把證據不足與已證實超限分開。",
+      "不確定度是測量結果的一部分，並不自動代表設備故障。",
+      "跨界說明兩側皆不能排除，不是確證真值超限。",
+      "點估計判定與專案約定不符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ILAC G8：符合性判定規則與量測不確定度",
+        "url": "https://ilac.org/latest_ilac_news/revised-ilac-g8-published/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1489",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1489,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "從理想矩形照度的完整週期求題定閃爍指數：高值 300 lx 持續 1 ms、低值 100 lx 持續 3 ms，指數定為「波形高於平均線的超出面積／整週期波形對零線的面積」。應是多少？",
+    "options": [
+      "0.75",
+      "0.25",
+      "0.50",
+      "0.375"
+    ],
+    "answer": 1,
+    "solution": "一週期的總面積是 300×1＋100×3＝600 lx·ms，平均為 600/4＝150 lx。只有高值段超過平均線，面積是（300−150）×1＝150 lx·ms；所以指數為 150/600＝0.25。它與只用峰谷比的調變百分比是不同指標。",
+    "explanation": "一週期的總面積是 300×1＋100×3＝600 lx·ms，平均為 600/4＝150 lx。只有高值段超過平均線，面積是（300−150）×1＝150 lx·ms；所以指數為 150/600＝0.25。它與只用峰谷比的調變百分比是不同指標。",
+    "optionExplanations": [
+      "450/600 把平均線下方的總面積當成分子。",
+      "正確：正確算出平均線上方的超出部分再除總面積。",
+      "為峰谷的百分調變比，不是本題面積比計算。",
+      "150/400 將兩個照度相加作分母，單位及數值都不是整週期面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部／PNNL：時間光調變的量測與指標處理報告",
+        "url": "https://www.energy.gov/sites/default/files/2023-05/bto-peer-2023-lightinghumanfactorsflicker-pnnl-royer.pdf"
+      },
+      {
+        "title": "PNNL・Tan 等：Temporal light modulation: Data processing and metric calculations",
+        "url": "https://journals.sagepub.com/doi/10.1177/14771535231172085"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1490",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1490,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "某固定照明測點的燈光在每週期於 120 與 40 lx 間切換，窗外連續補光在整個測試時段恆為 60 lx。只算測點總照度，題設調變百分比為（峰−谷）／（峰＋谷）×100%，結果是多少？",
+    "options": [
+      "50%",
+      "0%",
+      "約 28.6%",
+      "約 57.1%"
+    ],
+    "answer": 2,
+    "solution": "恆定窗光會同時抬高峰值與谷值，光的差值不變。總照度峰 180、谷 100，差是 80，分母 280，因此調變約 28.6%。這是該點的混合效果，並不表示燈具單獨的波形改善；關窗、遮蔽或夜間會改變此比較。",
+    "explanation": "恆定窗光會同時抬高峰值與谷值，光的差值不變。總照度峰 180、谷 100，差是 80，分母 280，因此調變約 28.6%。這是該點的混合效果，並不表示燈具單獨的波形改善；關窗、遮蔽或夜間會改變此比較。",
+    "optionExplanations": [
+      "這是未加入日光時的燈具調變。",
+      "固定光只會稀釋，仍有非零的光輸出起伏。",
+      "正確：用同一測點的合成峰谷計算相對調變。",
+      "若誤把峰谷差加倍為 160 lx，就會把 28.6% 加倍成 57.1%。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部／PNNL：時間光調變的量測與指標處理報告",
+        "url": "https://www.energy.gov/sites/default/files/2023-05/bto-peer-2023-lightinghumanfactorsflicker-pnnl-royer.pdf"
+      },
+      {
+        "title": "PNNL・Tan 等：Temporal light modulation: Data processing and metric calculations",
+        "url": "https://journals.sagepub.com/doi/10.1177/14771535231172085"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1491",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1491,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "燈具甲的已出報告的測試環境為指定穩定電源，現場卻只在同一回路啟動其他設備當刻發生短暫光跌落。若要查證安裝後現象的來源，哪份現場紀錄最有辨識力？",
+    "options": [
+      "用出廠穩定電源報告取代現場的同步紀錄",
+      "只比較燈具固定色溫的前後差異",
+      "直接把任何短暫光跌落歸因於 LED 晶粒品質",
+      "同步記錄燈光波形與供電電壓、設備運轉時點，多次重現"
+    ],
+    "answer": 3,
+    "solution": "穩定測試下的資料不一定涵蓋共用回路切換產生的暫態。同步記錄光輸出、供電及設備時序能查看哪一事件先出現、是否重複出現，再決定是否為供電或驅動反應；單有時間相關也不宜直接認定唯一原因。",
+    "explanation": "穩定測試下的資料不一定涵蓋共用回路切換產生的暫態。同步記錄光輸出、供電及設備時序能查看哪一事件先出現、是否重複出現，再決定是否為供電或驅動反應；單有時間相關也不宜直接認定唯一原因。",
+    "optionExplanations": [
+      "出廠工況和這個現場供電事件不同。",
+      "色溫不揭露暫態的時序關係。",
+      "在沒有供電資料時歸責過早。",
+      "正確：同時取得不同訊號，提高分辨原因的能力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：Temporal Light Modulation 與波形量測",
+        "url": "https://www.energy.gov/cmei/ssl/flicker-research"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1492",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1492,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "同一空間的發光燈箱邊緣與另一個擴散面在同工況均有調變。題目要求調查「坐在指定位置看見的燈箱表面」而不是桌面接收到的全部光。優先選何種量測對象？",
+    "options": [
+      "固定觀察幾何，量指定燈箱視區的亮度隨時間變化",
+      "只記總光通量，忽略光在哪個方向出射",
+      "把面板最大照度乘房間面積即等於視區的亮度",
+      "用全室工作面平均照度替代指定表面亮度"
+    ],
+    "answer": 0,
+    "solution": "亮度描述特定表面在指定方向對觀察者呈現的光；工作面照度則加總到達工作平面的光，可能混入其他燈具與日光。關切某面板視區時，需要記錄觀察方向、視野與其快速亮度波形，而不能只量全室的平均照度。",
+    "explanation": "亮度描述特定表面在指定方向對觀察者呈現的光；工作面照度則加總到達工作平面的光，可能混入其他燈具與日光。關切某面板視區時，需要記錄觀察方向、視野與其快速亮度波形，而不能只量全室的平均照度。",
+    "optionExplanations": [
+      "正確：時間與空間量測範圍都對應所問對象。",
+      "總光通量不顯示指定方向與視區的亮度。",
+      "照度乘面積不會轉換成特定表面的亮度。",
+      "桌面照度可能混入很多非燈箱光。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE TN 006:2016（含勘誤）：時變照明的視覺現象與量測模型",
+        "url": "https://www.cie.co.at/publications/visual-aspects-time-modulated-lighting-systems-incl-corrigendum-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1493",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1493,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "一段測試波形用示波器儲存後，報告軟體套用很強的移動平均，再輸出 SVM。有些頻率成分在處理後低於雜訊，但原始波形可取得。審核前最妥當的作法？",
+    "options": [
+      "以更長平均窗確保去掉所有光變化並視為真值",
+      "回到原資料，按指定量測及計算方法重算，並記錄所有濾波",
+      "只要平滑曲線較好看，輸出的指標必更準確",
+      "在同張圖從曲線低點量一個高度代替 SVM"
+    ],
+    "answer": 1,
+    "solution": "移動平均會抑制部分頻率，不只去除儀器雜訊，也可能刪去原本應由 SVM 模型評估的調變。須保留原波形，確認合法的前端頻寬、數位處理和指標算法，讓結果可重現。好看的曲線並不等於可用於評估的訊號。",
+    "explanation": "移動平均會抑制部分頻率，不只去除儀器雜訊，也可能刪去原本應由 SVM 模型評估的調變。須保留原波形，確認合法的前端頻寬、數位處理和指標算法，讓結果可重現。好看的曲線並不等於可用於評估的訊號。",
+    "optionExplanations": [
+      "把所有起伏消掉只是改寫觀測資料。",
+      "正確：避免未記錄的前處理改變頻譜。",
+      "視覺平順不證明有保留有效頻率。",
+      "SVM 不是單點高度，不能由畫面谷值取代。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部／PNNL：時間光調變的量測與指標處理報告",
+        "url": "https://www.energy.gov/sites/default/files/2023-05/bto-peer-2023-lightinghumanfactorsflicker-pnnl-royer.pdf"
+      },
+      {
+        "title": "PNNL・Tan 等：Temporal light modulation: Data processing and metric calculations",
+        "url": "https://journals.sagepub.com/doi/10.1177/14771535231172085"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1494",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1494,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "三具樣品在相同規定工況分別量得 SVM 0.21、0.33、0.51。驗收條件是「每一受測樣品都不得高於題設 0.40」。下列批次摘要哪項正確？",
+    "options": [
+      "平均 0.35 即全數合格",
+      "最大值 0.40、三具均未超標",
+      "平均 0.35，但有 1 具超標，不能按題設判為全數合格",
+      "三具全未達要求，因為只要有一具超標就要改寫各燈的讀值"
+    ],
+    "answer": 2,
+    "solution": "三具各自的讀值都保留。算術平均為（0.21＋0.33＋0.51）÷3＝0.35，但個別最大值是 0.51，已高於 0.40。題設以每一具為判定單位，因此應寫明兩具符合、一具超標，而非用平均數抵銷個別結果。",
+    "explanation": "三具各自的讀值都保留。算術平均為（0.21＋0.33＋0.51）÷3＝0.35，但個別最大值是 0.51，已高於 0.40。題設以每一具為判定單位，因此應寫明兩具符合、一具超標，而非用平均數抵銷個別結果。",
+    "optionExplanations": [
+      "批平均不是這次約定的統計判定單位。",
+      "0.40 是題設上限，不是已量到的最大值。",
+      "正確：同時保留平均摘要與依單具門檻的檢查。",
+      "批次不符合全數通過不代表三具個別都不符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ILAC G8：符合性判定規則與量測不確定度",
+        "url": "https://ilac.org/latest_ilac_news/revised-ilac-g8-published/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1495",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1495,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間光調變與量測",
+    "question": "教室照明規格已提供 PstLM、SVM 及色品質資料。使用者在快速改變視線時另有不適，評估人員打算以「SVM 低」直接結案，不再檢查可能現象。哪種做法更嚴謹？",
+    "options": [
+      "只要沒影響靜態平均照度，就沒有可描述的現象",
+      "SVM 低可覆蓋所有可能的視覺、相機及個體反應",
+      "只有色溫變化才能在改變視線時產生不同反應",
+      "釐清視線運動下的現象與量測條件；SVM 低不能排除所有時間光效應"
+    ],
+    "answer": 3,
+    "solution": "不同時間光效應有不同觀察條件及可見性模型。SVM 的主要用途是評估移動物體相關的頻閃可見性，不能把它當成眼球快速移動相關效應、相機成像或個人反應的總指標。應先把實際情境描述清楚，再決定額外驗證方式。",
+    "explanation": "不同時間光效應有不同觀察條件及可見性模型。SVM 的主要用途是評估移動物體相關的頻閃可見性，不能把它當成眼球快速移動相關效應、相機成像或個人反應的總指標。應先把實際情境描述清楚，再決定額外驗證方式。",
+    "optionExplanations": [
+      "空間平均照度沒有描述快速時間變動。",
+      "把模型用途不當外推到所有評估目標。",
+      "視線移動與時間光變化的交互不以色溫變化為必要。",
+      "正確：保留已有指標但釐清它未覆蓋的觀測條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部收錄・PNNL/Tan 等：A Phantom Array Visibility Measure",
+        "url": "https://www.energy.gov/sites/default/files/2024-05/ssl-tan-etal-2024-lrt_tlm.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1642",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1642,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "某人已領到不動產估價師證書，也有兩年實務經驗，但尚未領開業證書，擬自行獨立承接建物估價工作。依《不動產估價師法》第 5 條，何者正確？",
+    "options": [
+      "須領開業證書後才可執行業務",
+      "持不動產估價師證書即可先辦理",
+      "完成兩年經驗時即自動取得開業證書",
+      "委託人願意等待報告就能先執行"
+    ],
+    "answer": 0,
+    "solution": "取得資格證書及有估價經驗，代表可按條件申請開業證書，並不等於已得到執業許可。第 5 條明定未領得開業證書之前不得執行業務，不能用累積年資或委託人是否同意來取代。",
+    "explanation": "取得資格證書及有估價經驗，代表可按條件申請開業證書，並不等於已得到執業許可。第 5 條明定未領得開業證書之前不得執行業務，不能用累積年資或委託人是否同意來取代。",
+    "optionExplanations": [
+      "正確：符合資格與開業是兩個階段",
+      "資格證書仍不足以開始業務",
+      "年資只是申請條件之一",
+      "委託人的同意無法免除法定證書"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價師法第 5 條（民國 113/8/7 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060076&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1643",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1643,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "估價師擬把事務所由臺北市遷至新北市。依《不動產估價師法》第 10 條，跨縣市開業登記中的法定流程為何？",
+    "options": [
+      "備查地址後原開業證書即在新市繼續使用",
+      "向原登記主管機關申請核轉，由遷入地核發新證，並通知原地註銷舊證",
+      "直接寄回證書給中央機關，由中央以原地名義續發",
+      "兩地原開業證書應同時保留"
+    ],
+    "answer": 1,
+    "solution": "開業登記跨越原核定行政區時，應檢附原證向其主管機關申請核轉遷移登記。遷入地接獲通知後核發開業證書，並回告原主管機關註銷舊證；不是原縣市證書保持雙重有效的地址更新。",
+    "explanation": "開業登記跨越原核定行政區時，應檢附原證向其主管機關申請核轉遷移登記。遷入地接獲通知後核發開業證書，並回告原主管機關註銷舊證；不是原縣市證書保持雙重有效的地址更新。",
+    "optionExplanations": [
+      "本題跨轄區須核轉與換發",
+      "正確：申請入口、新證與舊證的處置均正確",
+      "中央不是此條的發證流程主體",
+      "同條要求原證註銷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價師法第 10 條（民國 113/8/7 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060076&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1644",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1644,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "受託估價的是一棟既有建築物，不包含土地或其他權利；某建築師宣稱該案屬其依法得辦理的建築物估價。僅看《不動產估價師法》第 14 條，下列哪項判斷正確？",
+    "options": [
+      "只要有建築相關文憑，任何人皆可承辦此法所定估價",
+      "建築師的職權因此延伸至所有土地估價",
+      "建築師依《建築師法》辦理建築物估價，屬一般估價資格限制的明文例外",
+      "第 14 條完全未承認建築師的例外"
+    ],
+    "answer": 2,
+    "solution": "《不動產估價師法》一般要求依資格辦理土地、建物、農作改良物及其權利的估價，但第 14 條明留建築師依建築師法辦理建築物估價的空間。重點是法定身分、依法辦理及標的類型，不是泛指各種不動產。",
+    "explanation": "《不動產估價師法》一般要求依資格辦理土地、建物、農作改良物及其權利的估價，但第 14 條明留建築師依建築師法辦理建築物估價的空間。重點是法定身分、依法辦理及標的類型，不是泛指各種不動產。",
+    "optionExplanations": [
+      "建築相關學歷不是例外的法定身分",
+      "例外只及依法辦理建築物估價",
+      "正確：正確描述例外而未擴張到土地",
+      "條文但書明文設有例外"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價師法第 14 條（民國 113/8/7 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060076&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1645",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1645,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "估價師先做完整勘估，打算交報告時才口頭商談工作範圍與費用。依《不動產估價師法》第 15 條，哪種安排合適？",
+    "options": [
+      "事前只口頭說好報酬即可",
+      "應於交件後才以書面補範圍",
+      "只把工作範圍寫明、酬金不寫即可",
+      "應在辦理之前，就工作範圍及應收酬金與委託人訂立書面契約"
+    ],
+    "answer": 3,
+    "solution": "估價師接受委託辦理業務時，事前應以書面與委託人確立要做哪些工作以及所收酬金。此規定兼顧時點、書面形式及兩個內容，避免先完成估價而後才發生對範圍或費用的理解落差。",
+    "explanation": "估價師接受委託辦理業務時，事前應以書面與委託人確立要做哪些工作以及所收酬金。此規定兼顧時點、書面形式及兩個內容，避免先完成估價而後才發生對範圍或費用的理解落差。",
+    "optionExplanations": [
+      "未採書面且未確定完整內容",
+      "不符事前時點",
+      "漏掉同樣須確定的酬金",
+      "正確：三項法定要素均完整"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價師法第 15 條（民國 113/8/7 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060076&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1646",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1646,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "估價事務所聘僱符合資格的估價助理員後，想以「助理是具資格的職員」為由免除主辦估價師監督。依《不動產估價師法》第 18-1 條，何者正確？",
+    "options": [
+      "估價師仍負有對協助其執行業務的助理員善盡管理監督的責任",
+      "資格合格即可完全獨立，不須監督",
+      "僅行政主管負責監督，估價師不用",
+      "只在委託人書面要求後才需監督"
+    ],
+    "answer": 0,
+    "solution": "第 18-1 條容許事務所聘僱估價助理員協助工作，並把這種合作模式下的管理監督責任配置給估價師。助理員有法定資格是聘僱或協助的前提，不是讓執行業務的估價師卸除監督的條件。",
+    "explanation": "第 18-1 條容許事務所聘僱估價助理員協助工作，並把這種合作模式下的管理監督責任配置給估價師。助理員有法定資格是聘僱或協助的前提，不是讓執行業務的估價師卸除監督的條件。",
+    "optionExplanations": [
+      "正確：指出制度容許聘僱但保留監督責任",
+      "具資格不等於主辦人可不監督",
+      "條文直接指向估價師",
+      "責任依法發生，無須個別要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價師法第 18-1 條（民國 113/8/7 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060076&flno=18-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1647",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1647,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "估價師事務所與符合資格的助理員終止僱傭關係，打算到年度結束才集中辦理異動。依《不動產估價師法》第 18-2 條，應採何作法？",
+    "options": [
+      "只告知委託人，不須登錄",
+      "自終止之日起十日內，向不動產估價師公會全國聯合會登錄",
+      "一律在三十日內向地方建築主管機關登錄",
+      "只在僱用開始時登錄，終止免辦"
+    ],
+    "answer": 1,
+    "solution": "同條對一般助理員僱用的開始與終止，均採事件進行後的期限管理。事務所須在開始或終止日起十日內向不動產估價師公會全國聯合會辦理，不能把資料留到年度結算才一次處理，也非向建築機關登錄。",
+    "explanation": "同條對一般助理員僱用的開始與終止，均採事件進行後的期限管理。事務所須在開始或終止日起十日內向不動產估價師公會全國聯合會辦理，不能把資料留到年度結算才一次處理，也非向建築機關登錄。",
+    "optionExplanations": [
+      "客戶通知不代替法定登錄",
+      "正確：主體、期間及對象均正確",
+      "期限及收件機關皆不符",
+      "終止是獨立的登錄事件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價師法第 18-2 條（民國 113/8/7 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060076&flno=18-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1648",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1648,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "估價案已交付，所內擬於第十二年銷毀該案委託書及估價工作記錄。假設無其他較長保存規定，只問《不動產估價師法》第 19 條，何者正確？",
+    "options": [
+      "只要報告已交付即可立即銷毀",
+      "委託書保存十年，工作記錄不必保留",
+      "委託書及估價工作記錄資料均至少保存十五年",
+      "須保存永久，不許於任何情形清理"
+    ],
+    "answer": 2,
+    "solution": "第 19 條除了報告的製作與交付，也要求保有委託來源及專業推算過程的資料。委託書和估價工作記錄是並列的保存項目，法定期間均至少十五年，報告已交付不能提前終止保存。",
+    "explanation": "第 19 條除了報告的製作與交付，也要求保有委託來源及專業推算過程的資料。委託書和估價工作記錄是並列的保存項目，法定期間均至少十五年，報告已交付不能提前終止保存。",
+    "optionExplanations": [
+      "交付報告不免保存工作資料",
+      "期限及保存項目均不足",
+      "正確：兩類文件的法定最低保存期間正確",
+      "十五年是法定最低值，不是一律永久"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價師法第 19 條（民國 113/8/7 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060076&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1649",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1649,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "估價師在開業證書四年效期內完成主管機關認可的 36 小時訓練，但未在期滿前換證。就《不動產估價師法》第 20 條，期滿後哪項作法正確？",
+    "options": [
+      "自動延長開業證書四年",
+      "可用受訓證明代替開業證書執業",
+      "補繳公會會費就恢復原證",
+      "須按規定重新申請開業登記及發證，並檢附最近四年的規定訓練證明"
+    ],
+    "answer": 3,
+    "solution": "在有效期間內辦的是換證。如果證書已屆期而沒有換證，法律改要求備具申請書及最近四年達法定訓練時數或相當的證明，依開業登記程序重辦。訓練合格不是延長舊證或取代新證的方式。",
+    "explanation": "在有效期間內辦的是換證。如果證書已屆期而沒有換證，法律改要求備具申請書及最近四年達法定訓練時數或相當的證明，依開業登記程序重辦。訓練合格不是延長舊證或取代新證的方式。",
+    "optionExplanations": [
+      "受訓不會自動延長",
+      "證明文件是申請材料而不是執照",
+      "公會費用不能恢復屆期證書",
+      "正確：符合屆期未換證時的法定處理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價師法第 20 條（民國 113/8/7 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060076&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1650",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1650,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "某案價格日期設定在年前，現場勘察發生在今年。委託目的須估計特定價格。依《不動產估價技術規則》第 6 條，報告應怎麼做？",
+    "options": [
+      "以原定價格日期估價，說明特定價格的條件，並同時估計正常價格",
+      "用勘察日取代價格日期，不用交代",
+      "特定價格只須提供單一數字，不必估正常價格",
+      "只要標示「特定」，不必說明所採條件"
+    ],
+    "answer": 0,
+    "solution": "估價須切合價格日期當時的價值，現場勘察日期不能當然取代已確定的基準。對採特定價格的案件，規則另要求交代導致該價格的估價條件，並同時提供正常價格，讓使用者能看出條件造成的差異。",
+    "explanation": "估價須切合價格日期當時的價值，現場勘察日期不能當然取代已確定的基準。對採特定價格的案件，規則另要求交代導致該價格的估價條件，並同時提供正常價格，讓使用者能看出條件造成的差異。",
+    "optionExplanations": [
+      "正確：時間與特定價格的揭露均正確",
+      "勘察日與價格日期不同",
+      "特定價格仍須同時估正常價格",
+      "名稱不足以解釋特定條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 6 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1651",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1651,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "某倉庫已登記，但委託人只要就其中一部分面積估價。依《不動產估價技術規則》第 7 條，何者正確？",
+    "options": [
+      "直接使用整棟的登記面積，無須註明部分範圍",
+      "因為估的是部分面積，應調查並註明",
+      "採仲介廣告中較小的面積即可",
+      "已登記建物制度上禁止只估部分面積"
+    ],
+    "answer": 1,
+    "solution": "規則以登記面積為已辦登記標的的通常面積依據，但同條對未登記或以部分面積估價的情形，另有調查與註明要求。本案估價標的並非全棟，不能把整棟登記面積直接填入當成實際採用的範圍。",
+    "explanation": "規則以登記面積為已辦登記標的的通常面積依據，但同條對未登記或以部分面積估價的情形，另有調查與註明要求。本案估價標的並非全棟，不能把整棟登記面積直接填入當成實際採用的範圍。",
+    "optionExplanations": [
+      "擴張了委託標的的面積",
+      "正確：部分面積例外正適用本案",
+      "行銷面積不代替調查確認",
+      "條文承認部分面積可估並須註明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 7 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1652",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1652,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "估價委託開案會還沒開始蒐集資料，主持人要先確認「估價基本事項」而非安排工作週數。依《不動產估價技術規則》第 9 條，何組內容完整對應此步驟？",
+    "options": [
+      "預估人力、時間、作業費及進度表",
+      "現場照片、登記謄本、租約與修繕單",
+      "勘估標的、價格日期、價格種類及條件、估價目的",
+      "比較標的、每平方公尺單價、發包費與完工期"
+    ],
+    "answer": 2,
+    "solution": "作業開始應先釐清估什麼、以何時的價值為基準、採哪一種價格及條件，以及估價用於何目的。這一組會影響其後的資料選擇、估價方法及報告寫法；時間與人力是下一步擬定計畫的事項。",
+    "explanation": "作業開始應先釐清估什麼、以何時的價值為基準、採哪一種價格及條件，以及估價用於何目的。這一組會影響其後的資料選擇、估價方法及報告寫法；時間與人力是下一步擬定計畫的事項。",
+    "optionExplanations": [
+      "是估價計畫資源安排並非基本事項",
+      "是資料內容，並非指定四項",
+      "正確：完整列出第 9 條基本事項",
+      "包含執行與工程細節而非所定四項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 9 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1653",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1653,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "勘估標的在某工業區，用途受工業分區管制，價格日期是去年底。挑選比較實例時，哪個組合最符合《不動產估價技術規則》第 12 條？",
+    "options": [
+      "當地郊外農地，雖管制迥異但剛成交",
+      "不同供需圈的住宅，兩年前成交",
+      "同一供需圈的同類工業用地，成交早十餘年且另有同類近況實例可選",
+      "同一供需圈類似地區、使用及管制相近，且在價格日期附近的一般條件成交"
+    ],
+    "answer": 3,
+    "solution": "選比較實例宜同時顧及價格形成條件、供需圈、使用性質或管制，以及交易形成時間。題中相近工業環境、同類使用、一段相近時間及一般成交條件的組合，比只有地點較近或用途近但時間差異過大的資料適合。",
+    "explanation": "選比較實例宜同時顧及價格形成條件、供需圈、使用性質或管制，以及交易形成時間。題中相近工業環境、同類使用、一段相近時間及一般成交條件的組合，比只有地點較近或用途近但時間差異過大的資料適合。",
+    "optionExplanations": [
+      "成交近不能抵銷用途與管制差異",
+      "供需圈、用途與時間均較不相近",
+      "用途相近但價格時間差大且有更接近的資料",
+      "正確：多項法定選樣原則皆吻合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 12 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1654",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1654,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "委託人沒有領勘，估價師完成外部觀察，但無法進入室內確認格局。依《不動產估價技術規則》第 13 條，報告應怎樣寫？",
+    "options": [
+      "敘明未能進入室內勘察的限制",
+      "可以合成一張室內影像再當作實勘照片",
+      "一律把推測格局當作已確認事項",
+      "外部觀察已做，不須揭露未能入內"
+    ],
+    "answer": 0,
+    "solution": "現勘應核實標的狀態並做紀錄。因委託方未領勘而不能進入室內，會限制能確認的內容；第 13 條要求在報告敘明這項限制，而不是用推測或補製影像把尚未實勘的部分冒充為既確認。",
+    "explanation": "現勘應核實標的狀態並做紀錄。因委託方未領勘而不能進入室內，會限制能確認的內容；第 13 條要求在報告敘明這項限制，而不是用推測或補製影像把尚未實勘的部分冒充為既確認。",
+    "optionExplanations": [
+      "正確：符合條文的限制揭露要求",
+      "不得用非實勘資料冒充證據",
+      "推估與已確認事實須區分",
+      "外觀觀察不消除室內未勘限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 13 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1655",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1655,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "某估價標的具有特殊性，實際無法採用兩種以上估價方法。依《不動產估價技術規則》第 14 條，如何處理？",
+    "options": [
+      "即使客觀無法適用，也須硬湊方法",
+      "得在估價報告敘明特殊情況及不能採兩種以上方法，再採適用方法",
+      "只要是估價師個人喜好，就可刪除第二種方法且不用解釋",
+      "規則明定所有案件都必須固定三種"
+    ],
+    "answer": 1,
+    "solution": "規則以兼採兩種以上方法為原則，目的是用不同估價邏輯交叉檢查。客觀情況特殊而無法兼採時可以適用例外，但應把不能採用的情況說明於報告中，不能無理由地省略，也不應虛構不可行的方法。",
+    "explanation": "規則以兼採兩種以上方法為原則，目的是用不同估價邏輯交叉檢查。客觀情況特殊而無法兼採時可以適用例外，但應把不能採用的情況說明於報告中，不能無理由地省略，也不應虛構不可行的方法。",
+    "optionExplanations": [
+      "法律有可以說明後適用的例外",
+      "正確：符合情況特殊與報告揭露兩要件",
+      "個人偏好不等於客觀特殊情況",
+      "原則是兩種以上，不固定三種"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 14 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1656",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1656,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "估價師以兩種方法得到差距顯著的試算結果，資料可信度亦有明顯差異。依《不動產估價技術規則》第 15 條，哪種作法較符合？",
+    "options": [
+      "直接取算術平均，無須任何說明",
+      "只保留較接近委託人期待的結果",
+      "重新檢討顯著差異，考量資料可信度及估價目的等後決定，詳敘理由",
+      "法定一律選較小者"
+    ],
+    "answer": 2,
+    "solution": "估價結論不是把方法結果機械平均。規則要求對金額顯著不同者重新檢討，再按資料可信度、種類、目的、條件及價格形成因素相近性等作整合判斷，並詳述為何採該結論，所以不能單以數字高低選擇。",
+    "explanation": "估價結論不是把方法結果機械平均。規則要求對金額顯著不同者重新檢討，再按資料可信度、種類、目的、條件及價格形成因素相近性等作整合判斷，並詳述為何採該結論，所以不能單以數字高低選擇。",
+    "optionExplanations": [
+      "平均前仍須檢討，不是法定免說明方式",
+      "委託人期望不是法定決定因素",
+      "正確：涵蓋重檢、判斷及揭露理由",
+      "沒有一律以較低數值作結論"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 15 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1657",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1657,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "一般受託的辦公大樓估價報告已列估價金額，但沒有寫價格日期、勘察日期與估算過程。依《不動產估價技術規則》第 16 條，應如何修正？",
+    "options": [
+      "只在封底補公司章即可",
+      "只補一張示意圖即可取代全部",
+      "日期屬保密資料，不得寫",
+      "補記價格日、勘察日、估價方法及其估算過程與決定理由"
+    ],
+    "answer": 3,
+    "solution": "一般估價報告不只是交付一個估定金額。第 16 條要求列出價格日、勘察日等基本資料，也須說明方法、估算過程與決定理由。必要圖說仍另有檢附要求，不能以一張圖或蓋章替代文字及推算依據。",
+    "explanation": "一般估價報告不只是交付一個估定金額。第 16 條要求列出價格日、勘察日等基本資料，也須說明方法、估算過程與決定理由。必要圖說仍另有檢附要求，不能以一張圖或蓋章替代文字及推算依據。",
+    "optionExplanations": [
+      "形式簽章與內容要求並存",
+      "圖說須配合，不是整份文字與算式替代",
+      "兩種日期均是應載資料",
+      "正確：恰好補足缺漏的法定內容"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 16 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1658",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1658,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "某比較案例和勘估標的位於同一近鄰地區，交易條件相當，唯一要修正的是成交比價格日期早一年，期間市場水準上升。依《不動產估價技術規則》第 19 條，哪一類調整適當？",
+    "options": [
+      "價格日期調整",
+      "區域因素調整",
+      "個別因素調整",
+      "特殊交易情況調整"
+    ],
+    "answer": 0,
+    "solution": "這項差異來自比較實例成交日與勘估價格日期之間的市場變動，並非兩地區位或標的本身條件不同。因此以適當變動率或金額，把比較案件的價格移到勘估所指定的價格日期，是價格日期調整。",
+    "explanation": "這項差異來自比較實例成交日與勘估價格日期之間的市場變動，並非兩地區位或標的本身條件不同。因此以適當變動率或金額，把比較案件的價格移到勘估所指定的價格日期，是價格日期調整。",
+    "optionExplanations": [
+      "正確：直接對應市場時點差異",
+      "題中在同一近鄰地區",
+      "沒有設定個別標的條件差",
+      "題中交易條件相當，不涉及特殊情況"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 19 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1659",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1659,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "估價師用含 8 個自變數的迴歸模型做比較法分析。若暫只檢核《不動產估價技術規則》第 20 條的比較標的數量下限，且不考慮模型其他條件，至少多少件？",
+    "options": [
+      "32 件",
+      "40 件",
+      "48 件",
+      "64 件"
+    ],
+    "answer": 1,
+    "solution": "第 20 條對比較法的計量模型分析設有最低比較標的數，至少是關係式自變數數量的五倍。題設自變數八個，以 8×5 計算為 40 件；符合個數仍要另外檢查適用的迴歸品質條件。",
+    "explanation": "第 20 條對比較法的計量模型分析設有最低比較標的數，至少是關係式自變數數量的五倍。題設自變數八個，以 8×5 計算為 40 件；符合個數仍要另外檢查適用的迴歸品質條件。",
+    "optionExplanations": [
+      "只相當四件／每個自變數",
+      "正確：符合五倍的最低件數",
+      "雖超過下限，但並非「至少」問的最小值",
+      "八倍不是規則要求的最小值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 20 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1660",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1660,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "估價師蒐得一件親友交易的比較標的，已確認關係會影響價格，但無法有效掌握及量化。依《不動產估價技術規則》第 23 條，該案例怎麼處理？",
+    "options": [
+      "一律假設影響零，照原價列入",
+      "只要另寫一段說明就必須採用",
+      "不予採用，因必要的影響調整做不到",
+      "按一般案件直接平均，避免判斷關係影響"
+    ],
+    "answer": 2,
+    "solution": "親友間交易不必然一律排除，關鍵在特殊交易條件若影響價格，能否掌握並作合宜調整。題中明確不能有效掌握及量化，不能故作無影響，也不能僅靠文字補充取代調整，應不予採用。",
+    "explanation": "親友間交易不必然一律排除，關鍵在特殊交易條件若影響價格，能否掌握並作合宜調整。題中明確不能有效掌握及量化，不能故作無影響，也不能僅靠文字補充取代調整，應不予採用。",
+    "optionExplanations": [
+      "已知影響不能按零處理",
+      "文字揭露不會讓未知影響變為可量化",
+      "正確：結果正合無法有效調整時的規定",
+      "平均不會消除該件案例的系統偏差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 23 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1661",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1661,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "兩件比較標的經重新檢討後的試算價格為 900 萬與 1,100 萬。依《不動產估價技術規則》第 26 條，若只判斷是否達規定的試算價格差距，何者正確？",
+    "options": [
+      "未達，因 200÷1,100 約為 18.18％",
+      "未達，因須超過 20％，等於不算",
+      "達 22.22％，應用低價作分母",
+      "達 20％，因價差 200 萬除以高低平均 1,000 萬"
+    ],
+    "answer": 3,
+    "solution": "本條使用高低價格的平均值為分母，不用最高或最低一項作分母。兩價相差 200 萬，平均為 1,000 萬，相除等於 20％。檢討後仍達 20％以上已中門檻，而非只有嚴格大於才算。",
+    "explanation": "本條使用高低價格的平均值為分母，不用最高或最低一項作分母。兩價相差 200 萬，平均為 1,000 萬，相除等於 20％。檢討後仍達 20％以上已中門檻，而非只有嚴格大於才算。",
+    "optionExplanations": [
+      "使用最高價為分母不符規定",
+      "以上包含等於",
+      "拿最低價當分母不符合本條",
+      "正確：平均值與是否達門檻皆正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 26 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1662",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1662,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "對普通勘估標的，某比較實例的區域與個別因素調整分別為 8％、12％，兩類內單獨項目均未超過 15％，但含其他調整的總調整率已算得 31％。不適用特殊例外時，依《不動產估價技術規則》第 25 條應怎麼辦？",
+    "options": [
+      "因總調整率大於 30％，即使單項沒有超限，也應排除該比較標的",
+      "各類皆不大於 15％，必須保留",
+      "只能待總調整率超過 50％時排除",
+      "總調整率過高只會改變報告顏色，不影響選樣"
+    ],
+    "answer": 0,
+    "solution": "規則以各類及單獨調整項目的過大變動，以及全部調整的過大變動，分別檢查案例是否具代表性。題中單項雖未超限，總調整率 31％已大於 30％，而且沒有題定的特殊情形，因此仍應排除。",
+    "explanation": "規則以各類及單獨調整項目的過大變動，以及全部調整的過大變動，分別檢查案例是否具代表性。題中單項雖未超限，總調整率 31％已大於 30％，而且沒有題定的特殊情形，因此仍應排除。",
+    "optionExplanations": [
+      "正確：總調整率是另一項獨立門檻",
+      "各類或單項合格不能抵銷總額超限",
+      "法定總調整門檻不是 50％",
+      "超過門檻會影響比較標的可採性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 25 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=25"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1663",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1663,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "一般比較法估價已有三個可採比較標的，三件資料可信度不一，與勘估標的的價格形成條件也有遠近差。依《不動產估價技術規則》第 27 條，應如何決定比較價格？",
+    "options": [
+      "逐件檢討後必須平均，不可衡量品質",
+      "考量資料可信度及價格形成因素相近程度，並把比較修正內容寫明",
+      "只選成交價最高的標的",
+      "結果必須由委託人指定最喜歡的一件"
+    ],
+    "answer": 1,
+    "solution": "規則要求使用三件以上比較標的，並由經過推算與檢討的試算價格作判斷。決定比較價格時應視各案資料可靠與條件相近性，並交代比較修正，並非只因件數達標就可以不判斷資料品質或直接等權。",
+    "explanation": "規則要求使用三件以上比較標的，並由經過推算與檢討的試算價格作判斷。決定比較價格時應視各案資料可靠與條件相近性，並交代比較修正，並非只因件數達標就可以不判斷資料品質或直接等權。",
+    "optionExplanations": [
+      "規則未要求一律等權平均",
+      "正確：符合品質判斷與報告揭露",
+      "原始高價不等於最可比較",
+      "不是由委託人任選結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 27 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=27"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1664",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1664,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "成本法估價的標的是建物連同基地。工程成本表已納入施工、設計、管理及其他相關費用。只依《不動產估價技術規則》第 52 條，基地在總成本另如何處理？",
+    "options": [
+      "土地成本因有附著建物而完全不列",
+      "按多年前的地主取得價作唯一依據",
+      "加計價格日期當時的土地價格",
+      "按未來完工後假定的土地價格加計"
+    ],
+    "answer": 2,
+    "solution": "成本估價總成本除規則列舉的各項費用、利息及利潤等之外，當勘估標的本身是土地或包含土地時，須另加計土地價格。基準是價格日期當時，而非原購日期或假設未來出售時點，以免成本與價格時點不一致。",
+    "explanation": "成本估價總成本除規則列舉的各項費用、利息及利潤等之外，當勘估標的本身是土地或包含土地時，須另加計土地價格。基準是價格日期當時，而非原購日期或假設未來出售時點，以免成本與價格時點不一致。",
+    "optionExplanations": [
+      "包含土地的案子未排除土地",
+      "歷史取得費用不是條文指定基準",
+      "正確：標的範圍與價格時點皆符合",
+      "不是以未來時點取代價格日期"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 52 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=52"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1665",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1665,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "估價師依《不動產估價技術規則》第 55 條的單位工程法，只有兩項細部工程：項目一 30 m²、單價 6,000 元／m²；項目二 50 m²、單價 4,000 元／m²。假設兩單價已達題目所需完整項目，何者為合計？",
+    "options": [
+      "300,000 元",
+      "320,000 元",
+      "400,000 元",
+      "380,000 元"
+    ],
+    "answer": 3,
+    "solution": "單位工程法逐項以細部工程單價乘對應施工量再合計。此處第一項為 30×6,000＝180,000 元，第二項為 50×4,000＝200,000 元，兩項相加為 380,000 元；不得把單價先做未加權平均再乘總量。",
+    "explanation": "單位工程法逐項以細部工程單價乘對應施工量再合計。此處第一項為 30×6,000＝180,000 元，第二項為 50×4,000＝200,000 元，兩項相加為 380,000 元；不得把單價先做未加權平均再乘總量。",
+    "optionExplanations": [
+      "低於兩項合計，無法由正確單價與量得到",
+      "相當於錯用 4,000 元乘全部 80 m²",
+      "相當於未加權平均單價 5,000 元乘 80 m²",
+      "正確：180,000＋200,000 正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 55 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=55"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1666",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1666,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "某建物的實際營造施工費為新臺幣 3,200 萬元。若僅採《不動產估價技術規則》第 57 條用施工費比例推估規劃設計費之途徑，何者為推估區間？",
+    "options": [
+      "64 萬至 96 萬元",
+      "32 萬至 64 萬元",
+      "96 萬至 128 萬元",
+      "固定 160 萬元"
+    ],
+    "answer": 0,
+    "solution": "第 57 條另容許按實際營造施工費的百分之二至百分之三推估建物規劃設計費。以題中 3,200 萬為同一分母，兩端是 3,200×0.02 與 3,200×0.03，分別得 64 萬及 96 萬；並非實案報酬的一律定價。",
+    "explanation": "第 57 條另容許按實際營造施工費的百分之二至百分之三推估建物規劃設計費。以題中 3,200 萬為同一分母，兩端是 3,200×0.02 與 3,200×0.03，分別得 64 萬及 96 萬；並非實案報酬的一律定價。",
+    "optionExplanations": [
+      "正確：依選定推估途徑的兩端率計算正確",
+      "用 1％至 2％，不符所定區間",
+      "用 3％至 4％，偏高",
+      "誤採固定 5％且漏掉區間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 57 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=57"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1667",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1667,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "一棟建物申報估價時未完工，已有實際完成範圍紀錄。依《不動產估價技術規則》第 63 條，哪一種方式合乎規定？",
+    "options": [
+      "因未取使照須按價值為零",
+      "依實際完成部分估價，或以標準建物費表為基礎參考工程進度比例估算",
+      "以全部完工工程費直接當作已完成部分，不扣未作工程",
+      "只能採未請款金額，不得使用任何進度資料"
+    ],
+    "answer": 1,
+    "solution": "規則承認未完工建物仍可估算，要求按實際完成的部分作價，或依標準建物營造施工費標準表，參照工程進度費用比例推估。不能把發包承諾、最終完工成本或付款歷程當作現場完成量。",
+    "explanation": "規則承認未完工建物仍可估算，要求按實際完成的部分作價，或依標準建物營造施工費標準表，參照工程進度費用比例推估。不能把發包承諾、最終完工成本或付款歷程當作現場完成量。",
+    "optionExplanations": [
+      "未完工並不等於零",
+      "正確：兩種取法皆為該條所定",
+      "全額混入未作部分",
+      "請款額不當然代表完成進度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 63 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=63"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1668",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1668,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "老舊倉儲建物結構還能使用，但因其功能及效益衰退，持續使用已不具經濟合理性。依《不動產估價技術規則》第 65 條，折舊年數的基本選擇何者正確？",
+    "options": [
+      "只看結構物理耗損，不問效益",
+      "物理耐用年數必須固定等於經濟耐用年數",
+      "估算折舊以經濟耐用年數為主，必要時才採物理耐用年數",
+      "實際經歷年數逾經濟耐用年數時也永遠不能重估"
+    ],
+    "answer": 2,
+    "solution": "第 65 條把功能及效益衰退的經濟耐用年數，與耗損到結構不堪利用的物理年數分開。建物折舊原則採前者，必要時才用後者；實際經歷若超過經濟耐用年數，規則亦要求重新調整。",
+    "explanation": "第 65 條把功能及效益衰退的經濟耐用年數，與耗損到結構不堪利用的物理年數分開。建物折舊原則採前者，必要時才用後者；實際經歷若超過經濟耐用年數，規則亦要求重新調整。",
+    "optionExplanations": [
+      "排除了原則應看的經濟效益",
+      "兩種年數的意義不同，無須相等",
+      "正確：正確辨認原則與例外",
+      "超過時規則要求重新調整"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 65 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=65"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1669",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1669,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物估價與執業程序",
+    "question": "某建物到經濟耐用年數終止時，可出售的剩餘設備材料有價，但還需支出清除成本。依《不動產估價技術規則》第 67 條，運用殘餘價格率計算殘餘價格時怎麼處理？",
+    "options": [
+      "只看可出售總價，不可考量清除成本",
+      "因有可售物，一律採總成本的 10％",
+      "只要是舊建物就必定沒有任何殘值",
+      "應一併考量耐用年數終止後預估的清理或清除成本"
+    ],
+    "answer": 3,
+    "solution": "殘餘價格率反映經濟耐用年數屆滿後仍可出售的結構材料與內部設備價值相對建物總成本的比例。按率推算殘餘價格時，依第 67 條還應考量屆期後的清理或清除成本，不能僅看可售物的名目價。",
+    "explanation": "殘餘價格率反映經濟耐用年數屆滿後仍可出售的結構材料與內部設備價值相對建物總成本的比例。按率推算殘餘價格時，依第 67 條還應考量屆期後的清理或清除成本，不能僅看可售物的名目價。",
+    "optionExplanations": [
+      "條文要求納入清理或清除的成本因素",
+      "10％為原則上限，不是固定值",
+      "能否出售須看個案，不能以屋齡斷言",
+      "正確：正確說明殘餘價格的成本考量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題列臺灣官方已施行版本，僅供估價概念演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產估價技術規則第 67 條（民國 102/12/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060077&flno=67"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1403",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1403,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的校尺與尺度",
+    "question": "教學梁試驗的兩台相機各自拍到一把與量測面同平面的 80 mm 校尺，A 圖跨 640 px、B 圖跨 400 px。兩張相機各自的像素座標已對齊同一水平正方向；標記位移分別為 +4.0、+3.0 px。只看轉成實長的位移，何者正確？",
+    "options": [
+      "A 較大，因像素位移數值較大",
+      "A 0.50 mm、B 0.60 mm，B 較大",
+      "A 0.80 mm、B 0.375 mm，A 較大",
+      "A、B 都位移 0.50 mm"
+    ],
+    "answer": 1,
+    "solution": "應先用同平面校尺為每張相機建立獨立的尺度。A 為 80/640＝0.125 mm/px，4 px 即 0.50 mm；B 為 80/400＝0.20 mm/px，3 px 即 0.60 mm。影像像素較多不一定代表實體移動較大。",
+    "explanation": "應先用同平面校尺為每張相機建立獨立的尺度。A 為 80/640＝0.125 mm/px，4 px 即 0.50 mm；B 為 80/400＝0.20 mm/px，3 px 即 0.60 mm。影像像素較多不一定代表實體移動較大。",
+    "optionExplanations": [
+      "比較單位未統一的像素數會得出相反排序。",
+      "正確：用各自尺度乘像素位移，B 的物理位移較大。",
+      "把 A、B 相機的尺度互換使用。",
+      "兩台尺度不同，應各自換算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "iDICs：數位影像相關量測實務指引，第二版",
+        "url": "https://idics.org/guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1404",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1404,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的校尺位置",
+    "question": "單相機試驗鎖定焦距。校尺離鏡頭較近，結構試件面較遠；兩者不在同一平面，也未使用可修正深度的模型。若把校尺得到的 mm/px 直接用在試件面，近似透視下會如何？",
+    "options": [
+      "低估：較近校尺每個像素對應的實距較小",
+      "高估：較近校尺每個像素對應的實距較大",
+      "不影響：固定焦距讓所有深度顯現相同尺度",
+      "只會改位移正負，不影響大小"
+    ],
+    "answer": 0,
+    "solution": "一般透視下，離鏡頭越近，同長度物體占用的像素越多，所以較近的校尺換算為每像素毫米數會較小。將此較小的尺度乘上遠端試件的像素移動，會低估試件面上的實際位移；應使校尺與試件面尺度對應。",
+    "explanation": "一般透視下，離鏡頭越近，同長度物體占用的像素越多，所以較近的校尺換算為每像素毫米數會較小。將此較小的尺度乘上遠端試件的像素移動，會低估試件面上的實際位移；應使校尺與試件面尺度對應。",
+    "optionExplanations": [
+      "正確：近處影像放大較多，因此 mm/px 較小。",
+      "把遠近的影像放大方向倒置。",
+      "焦距固定不會消除透視與觀察距離的影響。",
+      "錯誤的比例尺改幅值，通常不會自己反轉正負。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "iDICs：數位影像相關量測實務指引，第二版",
+        "url": "https://idics.org/guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1405",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1405,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的畸變驗證",
+    "question": "標定後在兩個位置做同樣的實體平移。題定真實均為 1.00 mm；相機中央區讀出 1.02 mm，外緣區讀出 0.83 mm，而且重複時差異相近。哪項解讀較適當？",
+    "options": [
+      "外緣構件一定比中央多縮短 0.19 mm",
+      "只量中央一次即可解釋所有區域",
+      "兩讀值平均 0.925 mm，即可把整個視野的誤差改為零",
+      "已有位置相關殘差的線索，先查尺度/畸變修正而非宣告真位移不同"
+    ],
+    "answer": 3,
+    "solution": "題目明定兩處的真實平移相同，量得差異仍隨視野位置重複，表示存在位置相關的量測偏差線索。應查成像模型、標定殘差和目標深度，並重做確認；單一平均值無法消除空間變化的誤差。",
+    "explanation": "題目明定兩處的真實平移相同，量得差異仍隨視野位置重複，表示存在位置相關的量測偏差線索。應查成像模型、標定殘差和目標深度，並重做確認；單一平均值無法消除空間變化的誤差。",
+    "optionExplanations": [
+      "平移真值相同，不能是試件真的相對縮短。",
+      "中央資料沒有驗證外緣。",
+      "取平均不能讓各位置各自對回已知真值。",
+      "正確：位置相關殘差優先指向量測模型或條件待查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "iDICs：DIC 量測設定、標定與剛體運動驗證流程",
+        "url": "https://idics.org/courses/dic101/iDICs-DIC101-Combined.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1406",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1406,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的非平面運動",
+    "question": "在單相機 2D 影像相關試驗中，板面沒有明顯面內變形，卻向鏡頭移近。影像上各點看似向中心外展。哪項解釋最適當？",
+    "options": [
+      "圖像外展證明面內拉伸已排除深度影響",
+      "只要影像數量夠多就能以原尺度完全還原深度",
+      "視角尺度變大可能形成假面內應變，不應直接報為板面伸長",
+      "向前移動會讓所有像素位置相同"
+    ],
+    "answer": 2,
+    "solution": "試件移近相機會使投影尺寸變大，即使表面點實體間距沒有拉長，也可能看到向外展開的像素運動。單相機平面模型依賴小的面外運動；若面外不容忽略，須採可量深度的成像配置或獨立交叉量測。",
+    "explanation": "試件移近相機會使投影尺寸變大，即使表面點實體間距沒有拉長，也可能看到向外展開的像素運動。單相機平面模型依賴小的面外運動；若面外不容忽略，須採可量深度的成像配置或獨立交叉量測。",
+    "optionExplanations": [
+      "影像外展本身不排除深度尺度效應。",
+      "加張數不等於增加獨立視角或深度資訊。",
+      "正確：把透視尺度變化和材料真應變區分。",
+      "沿深度位移也會改變像點投影，尤其非中心點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "iDICs：數位影像相關量測實務指引，第二版",
+        "url": "https://idics.org/guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1407",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1407,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的標定狀態",
+    "question": "雙相機已完成標定，試驗第一天最後兩張都讀值正常。第二天其中一個相機支架曾被移動後再固定，軟體裡仍有舊標定檔。開試驗前最切合的動作為何？",
+    "options": [
+      "只改圖的解析度使兩張像素一樣大",
+      "先以新配置驗證，必要時重做雙相機標定",
+      "照舊標定檔直接分析，因鏡頭型號沒換",
+      "把一台相機影像複製到另一台的資料夾"
+    ],
+    "answer": 1,
+    "solution": "立體 DIC 不只使用鏡頭本身資訊，還依賴兩台相機的相對位置與方位。即使鏡頭沒換，支架移動可能使舊立體幾何失效，應先以新配置驗證已知量，必要時重新標定。",
+    "explanation": "立體 DIC 不只使用鏡頭本身資訊，還依賴兩台相機的相對位置與方位。即使鏡頭沒換，支架移動可能使舊立體幾何失效，應先以新配置驗證已知量，必要時重新標定。",
+    "optionExplanations": [
+      "改解析度不會恢復新配置下的立體幾何。",
+      "正確：移動相機的相對姿態需要重新驗證。",
+      "同鏡頭仍可能有不同外部方位與位置。",
+      "複製畫面不會提供另一個實際視角。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "iDICs：DIC 量測設定、標定與剛體運動驗證流程",
+        "url": "https://idics.org/courses/dic101/iDICs-DIC101-Combined.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1408",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1408,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的標記紋理",
+    "question": "兩組小試件的相機、尺寸與曝光都相同。甲表面是規律等距方點，乙是大小與位置有控制的隨機高對比斑點。當相鄰幾格圖案可能互認時，為何乙通常較有利？",
+    "options": [
+      "各局部窗口較容易擁有獨特特徵，降低週期性錯配",
+      "規律圖案沒有任何位移，不能被攝影",
+      "隨機斑點會直接提高混凝土強度",
+      "乙不需要全畫面可清楚對焦"
+    ],
+    "answer": 0,
+    "solution": "影像相關是在後續畫面尋找最相似的局部紋理。規律點列可能在多個相隔一個週期的位置同樣相似，造成錯配；含可靠對比且配置非週期的斑點，有助區分各窗口，但仍須對焦並符合所需空間尺度。",
+    "explanation": "影像相關是在後續畫面尋找最相似的局部紋理。規律點列可能在多個相隔一個週期的位置同樣相似，造成錯配；含可靠對比且配置非週期的斑點，有助區分各窗口，但仍須對焦並符合所需空間尺度。",
+    "optionExplanations": [
+      "正確：非週期且可辨識紋理，能提升窗口配對唯一性。",
+      "規律圖案也會隨試件移動，問題是匹配可能不唯一。",
+      "表面圖樣是量測設計，不是材料補強。",
+      "乙仍需要穩定曝光與對焦。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "iDICs：數位影像相關量測實務指引，第二版",
+        "url": "https://idics.org/guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1409",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1409,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的雙畫面同步",
+    "question": "兩相機畫面已立體標定，但一次彎曲試驗中兩張對應影像的曝光時差為 12 ms。假定試件標記在這段等速移動 50 mm/s。兩張曝光之間標記已移多少，對資料有何意義？",
+    "options": [
+      "0.0042 mm，等同相機原始位移分辨率",
+      "0 mm，同一組檔名即為同時曝光",
+      "0.60 mm，可能把不同時點匹配成假立體位移",
+      "6.0 mm，且可忽略因已校尺度"
+    ],
+    "answer": 2,
+    "solution": "12 ms＝0.012 s。乘 50 mm/s 可得 0.60 mm 的物理運動量；立體重建若把前後時點當成同一形狀，就可能將這段運動混入三維定位。這是同期性問題，並未因完成幾何標定而消除。",
+    "explanation": "12 ms＝0.012 s。乘 50 mm/s 可得 0.60 mm 的物理運動量；立體重建若把前後時點當成同一形狀，就可能將這段運動混入三維定位。這是同期性問題，並未因完成幾何標定而消除。",
+    "optionExplanations": [
+      "除法或誤換單位，並非實際移動量。",
+      "檔名不能證明鏡頭曝光同步。",
+      "正確：速度乘實際曝光差，得到兩張畫面之間的運動。",
+      "時差換成秒有一位數錯誤，且比例標定不能解決時差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "iDICs：DIC 量測設定、標定與剛體運動驗證流程",
+        "url": "https://idics.org/courses/dic101/iDICs-DIC101-Combined.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1410",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1410,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的處理網格",
+    "question": "梁面 DIC 的分析窗口中心每隔 5 px 輸出一值，影像換算為 0.20 mm/px，但每個窗口本身寬 25 px。某報表稱「0.20 mm 是相鄰輸出點間距，且每一點都完全獨立」。哪個判讀正確？",
+    "options": [
+      "輸出點間距為 0.20 mm；窗口同樣寬 0.20 mm",
+      "輸出點間距為 5.0 mm；窗口約寬 1.0 mm",
+      "輸出點間距為 1.0 mm；所以相鄰窗口完全不重疊",
+      "輸出點間距為 1.0 mm；窗口約寬 5.0 mm，存在重疊"
+    ],
+    "answer": 3,
+    "solution": "0.20 mm/px 是單像素尺度。中心節距 5 px 換成 1.0 mm，窗口寬 25 px 則是 5.0 mm，因此相鄰窗口以題定配置共用一部分影像資訊。輸出格點較密並不證明存在同等的獨立空間劃分。",
+    "explanation": "0.20 mm/px 是單像素尺度。中心節距 5 px 換成 1.0 mm，窗口寬 25 px 則是 5.0 mm，因此相鄰窗口以題定配置共用一部分影像資訊。輸出格點較密並不證明存在同等的獨立空間劃分。",
+    "optionExplanations": [
+      "把影像像素與求解窗口、輸出格點的尺度混為一談。",
+      "把窗口寬與格點節距對調。",
+      "窗口寬大於格距，不能宣稱完全不重疊。",
+      "正確：輸出網格和取樣窗口是不同尺度，且明顯重疊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "iDICs：數位影像相關量測實務指引，第二版",
+        "url": "https://idics.org/guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1411",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1411,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的虛擬標距",
+    "question": "同一裂縫兩側，題定除了跨縫有 0.12 mm 的位移跳量，完整材料另有均勻拉應變 200 με。選擇中心都在裂縫的 20 與 60 mm 虛擬標距。兩個標距的表觀拉應變之差為何？",
+    "options": [
+      "4,000 με",
+      "6,000 με",
+      "400 με",
+      "2,000 με"
+    ],
+    "answer": 0,
+    "solution": "兩種平均結果皆包含原來均勻的 200 με。裂縫跳量卻各被除以自己的標距，故差值為 0.12/20－0.12/60＝0.004＝4,000 με；均勻分量消去。跨裂縫的表觀應變包含位移不連續，不當成材料點應變。",
+    "explanation": "兩種平均結果皆包含原來均勻的 200 με。裂縫跳量卻各被除以自己的標距，故差值為 0.12/20－0.12/60＝0.004＝4,000 με；均勻分量消去。跨裂縫的表觀應變包含位移不連續，不當成材料點應變。",
+    "optionExplanations": [
+      "正確：由兩種標距對同一位移跳量的平均差形成。",
+      "6,000 με 只計短標距的裂縫分量，未扣另一項。",
+      "不能以均勻應變的倍數描述裂縫項。",
+      "2,000 με 為 60 mm 標距內的裂縫分量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "iDICs：數位影像相關量測實務指引，第二版",
+        "url": "https://idics.org/guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1412",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1412,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的裂縫法向",
+    "question": "裂縫兩側相對位移由影像得到 (0.24,0.18) mm；題定裂縫法向單位向量為 (0.8,0.6)，正值表示張開。切向單位向量與之正交。哪項描述正確？",
+    "options": [
+      "法向 0.24 mm，切向 0.18 mm",
+      "法向張開 0.42 mm，切向為零",
+      "法向 0.18 mm，切向 0.24 mm",
+      "法向張開 0.30 mm，切向分量為零"
+    ],
+    "answer": 3,
+    "solution": "相對位移是 0.30×(0.8,0.6)，故完全沿裂縫法向，大小 0.30 mm；與法向正交的切向投影是零。若裂縫是斜向，影像水平和垂直分量不能直接以張開及滑移取代。",
+    "explanation": "相對位移是 0.30×(0.8,0.6)，故完全沿裂縫法向，大小 0.30 mm；與法向正交的切向投影是零。若裂縫是斜向，影像水平和垂直分量不能直接以張開及滑移取代。",
+    "optionExplanations": [
+      "0.24 和 0.18 是影像全域坐標分量，不是裂縫坐標。",
+      "直接相加兩個正交分量不能求向量大小。",
+      "將全域兩坐標互換也不等於法、切方向。",
+      "正確：由相對位移向量與裂縫法線方向一致判讀。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "iDICs：數位影像相關量測實務指引，第二版",
+        "url": "https://idics.org/guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1413",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1413,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的拉壓號誌",
+    "question": "影像座標的列號往下增加。在朝上的實體梁軸取兩個標點，其初始列號為下點 500、上點 300；加載後下點 501、上點 298。題定尺度為 0.20 mm/px，不計轉動。沿實體朝上軸取變形號誌，兩點距離的變化為何？",
+    "options": [
+      "縮短 0.20 mm",
+      "伸長 0.60 mm",
+      "縮短 0.60 mm",
+      "伸長 0.20 mm"
+    ],
+    "answer": 1,
+    "solution": "初始兩點間距為 500－300＝200 px，後來變為 501－298＝203 px。距離多 3 px，即多 0.60 mm。朝上方向與列號增加方向相反，所以對變位分量取號時要轉換，但兩標點的物理距離確實變大。",
+    "explanation": "初始兩點間距為 500－300＝200 px，後來變為 501－298＝203 px。距離多 3 px，即多 0.60 mm。朝上方向與列號增加方向相反，所以對變位分量取號時要轉換，但兩標點的物理距離確實變大。",
+    "optionExplanations": [
+      "既漏掉上點讀值，也錯置距離變化方向。",
+      "正確：依上下點的實際間距變化判定為伸長。",
+      "將遞增列號誤作向上的實體位移，倒置伸縮。",
+      "兩點各自都有動，不應只用下點的單一像素。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "iDICs：數位影像相關量測實務指引，第二版",
+        "url": "https://idics.org/guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1414",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1414,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的相關配對斷面",
+    "question": "DIC 的一個分析窗口剛好跨過逐漸張開的裂縫。軟體假定每個窗口內的點都以連續平滑的方式運動。此時窗口的匹配信心降低，最妥的處理是什麼？",
+    "options": [
+      "把所有窗口尺寸擴到整個試件，再求裂縫張開",
+      "把低信心區直接補成位移為零",
+      "將裂縫兩側分開追蹤並確認跳變，不把跨縫窗口的平滑數值視為實測連續變形",
+      "只調高配對接受門檻使裂縫從圖中消失"
+    ],
+    "answer": 2,
+    "solution": "張開裂縫使窗口內兩側可以產生位移不連續，違反題定的平滑映射假設。此時應檢查配對品質，改用兩側可分離的追蹤或專門的不連續分析，再將兩側相對位移對回實物觀察。",
+    "explanation": "張開裂縫使窗口內兩側可以產生位移不連續，違反題定的平滑映射假設。此時應檢查配對品質，改用兩側可分離的追蹤或專門的不連續分析，再將兩側相對位移對回實物觀察。",
+    "optionExplanations": [
+      "擴大窗口會更容易跨到不同運動區。",
+      "低信心不等於被測點未移動。",
+      "正確：將配對窗口和跨裂縫力學狀態分開處理。",
+      "信心門檻不能改變裂縫本身的物理運動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "iDICs：數位影像相關量測實務指引，第二版",
+        "url": "https://idics.org/guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1415",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1415,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的剛體檢查",
+    "question": "教學量測系統用剛性板做平移驗證。不考慮轉動、材料確實不變形，而兩相鄰點同時量得 +1.06 與 +1.00 mm。對這個差值的解讀是？",
+    "options": [
+      "必定代表試驗剛性板已開裂 0.06 mm",
+      "只要兩個位移都同號，其差值必應當物理真伸長",
+      "較小的讀值是完全正確的真值，不用比對",
+      "兩點讀值差可作量測偏差或不確定度線索，不是材料真應變"
+    ],
+    "answer": 3,
+    "solution": "理想剛體平移使各點物理位移相同，兩點距離並未改變。已知不變形時，讀值差提醒應查相機標定、圖像品質和估算不確定度；不能由量測差直接宣告剛性板產生真實材料應變。",
+    "explanation": "理想剛體平移使各點物理位移相同，兩點距離並未改變。已知不變形時，讀值差提醒應查相機標定、圖像品質和估算不確定度；不能由量測差直接宣告剛性板產生真實材料應變。",
+    "optionExplanations": [
+      "題定試件不變形，也沒有開裂的獨立證據。",
+      "同號不會消除不同點的讀值誤差。",
+      "兩個讀值均待對照，不能隨選一個宣稱真值。",
+      "正確：理想案例可用來估計量測鏈帶入的誤差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST：數位影像相關的機械試驗與量測不確定度",
+        "url": "https://www.nist.gov/publications/proposed-standardization-effort-digital-image-correlation-mechanical-testing"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1416",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1416,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的梯度估計",
+    "question": "沿梁軸同距 10 mm 的三點，換算後軸向位移依序 0.010、0.024、0.046 mm。用最外兩點跨越中點的對稱差商，估中點小應變為何？",
+    "options": [
+      "1,400 με",
+      "1,800 με",
+      "2,200 με",
+      "3,600 με"
+    ],
+    "answer": 1,
+    "solution": "對稱差商用外兩點，位移差 0.046－0.010＝0.036 mm，而它們間距是兩段合計的 20 mm。除得 0.0018，即 1,800 με。只取中點與相鄰一點會分別得左右單側差商，不是題定結果。",
+    "explanation": "對稱差商用外兩點，位移差 0.046－0.010＝0.036 mm，而它們間距是兩段合計的 20 mm。除得 0.0018，即 1,800 με。只取中點與相鄰一點會分別得左右單側差商，不是題定結果。",
+    "optionExplanations": [
+      "是左半段單側差商。",
+      "正確：用最外兩點差量除兩段合計標距。",
+      "是右半段單側差商。",
+      "位移差用了兩端，分母卻錯用單一段 10 mm。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "iDICs：數位影像相關量測實務指引，第二版",
+        "url": "https://idics.org/guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1417",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1417,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的斑點尺寸對照",
+    "question": "先導試片使用直徑約 0.6 mm 的表面斑點，成像時每斑點寬約 4 px。正式試驗在像素總寬不變的情況下，把涵蓋視野寬加倍。若要維持斑點在影像上約 4 px，題定幾何相似處理應如何？",
+    "options": [
+      "像素總寬不變，物理斑點大小也完全不用改",
+      "只增加曝光時間，斑點就會變成原本的兩倍像素",
+      "物理斑點直徑約加倍",
+      "物理斑點直徑約減半"
+    ],
+    "answer": 2,
+    "solution": "同樣像素數涵蓋兩倍實體視野，則每毫米對應的像素量減半。若仍希望相同的圖像斑點寬度，需令物理斑點直徑約由 0.6 增至 1.2 mm。仍要另行確認斑點對比與焦距，題目只問幾何比例。",
+    "explanation": "同樣像素數涵蓋兩倍實體視野，則每毫米對應的像素量減半。若仍希望相同的圖像斑點寬度，需令物理斑點直徑約由 0.6 增至 1.2 mm。仍要另行確認斑點對比與焦距，題目只問幾何比例。",
+    "optionExplanations": [
+      "視野不同使原有相機的像素尺度也改變。",
+      "曝光時間主要影響亮度與模糊，不改變幾何比例。",
+      "正確：在每毫米像素數減半時，物理斑點直徑加倍可補回。",
+      "直徑減半會讓圖像斑點更小。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "iDICs：數位影像相關量測實務指引，第二版",
+        "url": "https://idics.org/guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1418",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1418,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的位移微分",
+    "question": "同一張構件圖上保存逐點位移圖及從它求出的應變色帶。已知位移量有微小高頻空間雜訊。哪個輸出更可能受到局部差分而放大雜訊？",
+    "options": [
+      "應變圖，因需估位移空間梯度",
+      "兩張必完全同樣雜訊，因共用同一影像",
+      "兩張均無雜訊，因已畫出色帶",
+      "直接位置讀值必受較大差分雜訊"
+    ],
+    "answer": 0,
+    "solution": "應變由位移隨位置的變化率求出。很小的空間間隔除法會放大兩點之間的噪聲差，因此應變圖的局部雜訊可能比直接位移圖更顯著。適當的平滑或標距選擇可改善穩定性，但也可能降低空間解析度。",
+    "explanation": "應變由位移隨位置的變化率求出。很小的空間間隔除法會放大兩點之間的噪聲差，因此應變圖的局部雜訊可能比直接位移圖更顯著。適當的平滑或標距選擇可改善穩定性，但也可能降低空間解析度。",
+    "optionExplanations": [
+      "正確：點間差再除短距離，會放大局部雜訊。",
+      "共用來源不等於經過相同的運算濾波。",
+      "繪圖方法不會移除量測雜訊。",
+      "位置場本身未執行求應變的空間微分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "iDICs：數位影像相關量測實務指引，第二版",
+        "url": "https://idics.org/guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1419",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1419,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的訊號延遲",
+    "question": "相機系統記錄某裂縫初次出現的時間戳 1.240 s，荷重系統的同步觸發記為 0.000 s；獨立校正顯示相機時鐘比荷重時鐘快 0.020 s。換到荷重時鐘，事件時間約為何？",
+    "options": [
+      "1.200 s",
+      "1.220 s",
+      "1.240 s",
+      "1.260 s"
+    ],
+    "answer": 1,
+    "solution": "在同一物理時刻，相機時鐘會顯示比荷重時鐘多 0.020 s。故將相機事件戳換回荷重基準時應減去這個差，得 1.220 s。兩套資料有同步標記仍應檢查實際時基偏差及其正負。",
+    "explanation": "在同一物理時刻，相機時鐘會顯示比荷重時鐘多 0.020 s。故將相機事件戳換回荷重基準時應減去這個差，得 1.220 s。兩套資料有同步標記仍應檢查實際時基偏差及其正負。",
+    "optionExplanations": [
+      "等同扣了兩次時鐘差。",
+      "正確：相機讀值偏快，需減去已知正偏。",
+      "直接沿用相機碼，沒有轉基準。",
+      "把應扣的時基差加回去。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "iDICs：DIC 量測設定、標定與剛體運動驗證流程",
+        "url": "https://idics.org/courses/dic101/iDICs-DIC101-Combined.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1420",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1420,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的時間區間",
+    "question": "畫面取樣間隔為 10 ms。第 120 張未見裂縫，第 121 張首次見同位置明確裂縫。題定畫面間沒有補拍。哪項適合用在資料表？",
+    "options": [
+      "假定裂縫在第 120 張前已出現很久",
+      "把真實出現時刻寫成第 121 張精確瞬間，無誤差",
+      "按相鄰兩次曝光夾出事件時間區間，不報比採樣還精確的時間",
+      "取 120 和 121 的整數平均就能精確還原事件"
+    ],
+    "answer": 2,
+    "solution": "已知的是前一曝光尚未見，下一曝光已明確見到；在題定可見性和拍攝條件下，事件只能落在這兩個時點之間。第一張看見的時刻可另行保留為觀測指標，卻不能當成完整的真實起裂時間。",
+    "explanation": "已知的是前一曝光尚未見，下一曝光已明確見到；在題定可見性和拍攝條件下，事件只能落在這兩個時點之間。第一張看見的時刻可另行保留為觀測指標，卻不能當成完整的真實起裂時間。",
+    "optionExplanations": [
+      "前一張未見，無足夠證據推論已長時間存在。",
+      "首見影格不是高於取樣精度的瞬間證據。",
+      "正確：以兩張曝光時間限制事件的範圍。",
+      "區間中點可以是估計，並非可證明的唯一時刻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST：數位影像相關的機械試驗與量測不確定度",
+        "url": "https://www.nist.gov/publications/proposed-standardization-effort-digital-image-correlation-mechanical-testing"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1421",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1421,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的可見表面",
+    "question": "相機從試件外露的東面量得完整位移場，西面被模板遮擋，厚度內部未布感測器。報告如何描述這份資料最精確？",
+    "options": [
+      "單面表面量到位移即可直接證明全厚應力分布",
+      "西側無資料，所以必定沒有變形",
+      "已直接量得三維實體內每一點的變化",
+      "可說量到東側可見表面；另一面和內部仍須其他證據"
+    ],
+    "answer": 3,
+    "solution": "一般表面 DIC 依據可見影像追蹤表面紋理。即使立體配置能重建表面點三維坐標，也不等於可看入材料內部或被遮擋面；若要外推，須另有材料模型及能佐證的量測。",
+    "explanation": "一般表面 DIC 依據可見影像追蹤表面紋理。即使立體配置能重建表面點三維坐標，也不等於可看入材料內部或被遮擋面；若要外推，須另有材料模型及能佐證的量測。",
+    "optionExplanations": [
+      "由表面位移求全厚應力仍需材料及力學假設。",
+      "缺少西面資料不支持西面未變形。",
+      "厚度內部與遮擋區未有影像證據。",
+      "正確：明示量測覆蓋範圍，而不是把表面當成體積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "iDICs：數位影像相關量測實務指引，第二版",
+        "url": "https://idics.org/guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1422",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1422,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的合成不確定度",
+    "question": "DIC 兩點的 x 位移各有 0.02 mm 的標準不確定度。題定兩筆誤差獨立、忽略尺度共同誤差。求兩點差值的標準不確定度，哪個數值最合理？",
+    "options": [
+      "約 0.028 mm",
+      "0.040 mm",
+      "0 mm",
+      "0.020 mm"
+    ],
+    "answer": 0,
+    "solution": "獨立誤差相減時，變異數相加，不是標準差直接相減。差值的標準不確定度為 √(0.02²＋0.02²)≈0.028 mm。若是完全共同的偏差則可能部分抵銷，但題目已指定兩筆獨立。",
+    "explanation": "獨立誤差相減時，變異數相加，不是標準差直接相減。差值的標準不確定度為 √(0.02²＋0.02²)≈0.028 mm。若是完全共同的偏差則可能部分抵銷，但題目已指定兩筆獨立。",
+    "optionExplanations": [
+      "正確：按獨立誤差的變異數傳遞求得。",
+      "直接相加適合保守界限式思路，不是本題獨立標準不確定度。",
+      "相同大小的隨機誤差不會彼此完全抵銷。",
+      "只沿用單點的不確定度，沒有合成兩筆。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST：數位影像相關的機械試驗與量測不確定度",
+        "url": "https://www.nist.gov/publications/proposed-standardization-effort-digital-image-correlation-mechanical-testing"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1423",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1423,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的虛擬應變平滑",
+    "question": "同份 DIC 結果採短虛擬標距時能看出窄區域的應變峰，改用較長標距後峰值變小且帶狀分布變寬。對這一差異，哪項判斷較適當？",
+    "options": [
+      "長標距才能自動找出任何尺度的尖峰",
+      "只要圖案更光滑，該圖必定更接近無限小點應變",
+      "長標距平均可能稀釋窄峰，不應只憑峰值降低宣告材料改變",
+      "換標距會使試件在過去物理上轉為更強"
+    ],
+    "answer": 2,
+    "solution": "虛擬標距會改變空間平均範圍。當高度集中區窄於標距時，較長的範圍納入周圍較低應變，顯示的峰可變低且展寬；同一原影像重新分析不會改變材料當時的力學狀態。",
+    "explanation": "虛擬標距會改變空間平均範圍。當高度集中區窄於標距時，較長的範圍納入周圍較低應變，顯示的峰可變低且展寬；同一原影像重新分析不會改變材料當時的力學狀態。",
+    "optionExplanations": [
+      "長標距可能無法解析比它更窄的特徵。",
+      "平滑度與局部解析度常有取捨。",
+      "正確：峰值變化可來自分析解析度而非實物改變。",
+      "資料後處理不會回溯改變試件材料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "iDICs：數位影像相關量測實務指引，第二版",
+        "url": "https://idics.org/guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1424",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1424,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的表面圖樣移轉",
+    "question": "某預鑄試件漆的斑點層和母材有局部脫開。有一片斑點在鏡頭前仍清晰可追蹤，但同期可見斑點層滑過底層。就該位置結果，何項合理？",
+    "options": [
+      "有清楚匹配便證明斑點永遠與基材完全同移",
+      "斑點層滑開一定代表混凝土內部已破壞",
+      "只需提高相機像素，不用檢查塗層黏附",
+      "配對再清楚也可能量到標記層運動，而不是真實基材變位"
+    ],
+    "answer": 3,
+    "solution": "影像分析追的是可見紋理，紋理必須隨所欲量測的材料表面一起移動。如果斑點塗層相對母材滑開，即使圖案相關性很好，其位移也不再能直接作為基材的位移，應註記並以其他證據確認。",
+    "explanation": "影像分析追的是可見紋理，紋理必須隨所欲量測的材料表面一起移動。如果斑點塗層相對母材滑開，即使圖案相關性很好，其位移也不再能直接作為基材的位移，應註記並以其他證據確認。",
+    "optionExplanations": [
+      "影像配對品質不會證明塗層黏附無缺陷。",
+      "塗料層滑移不是母材內部破壞的充分條件。",
+      "增加像素數不會使鬆脫的標記黏回。",
+      "正確：先確認量到的標記對應誰的物理運動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST：影像斑點劣化對數位影像相關不確定度的影響",
+        "url": "https://www.nist.gov/publications/uncertainties-digital-image-correlation-due-pattern-degradation-large-strain"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1425",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1425,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的取景與解析取捨",
+    "question": "同一相機影像在水平向總寬 2,000 px。甲配置涵蓋 400 mm，乙涵蓋 1,000 mm。若某表面裂縫跳量為 0.50 mm 且近乎水平，理想幾何換算兩配置約占多少像素，並如何比較？",
+    "options": [
+      "甲 2.5 px、乙 1.0 px，乙對同跳量像素較少",
+      "甲 1.0 px、乙 2.5 px，乙較容易辨識微小跳量",
+      "兩者都 0.5 px，因相機寬相同",
+      "甲 5 px、乙 2 px，因須將兩側位移加倍"
+    ],
+    "answer": 0,
+    "solution": "相機像素數固定時，涵蓋視野越寬，每毫米可分得的像素越少。甲為 2,000/400＝5 px/mm，乙為 2 px/mm，因此 0.50 mm 分別是 2.5、1.0 px。這是理想投影換算，不等於已確認追蹤精度。",
+    "explanation": "相機像素數固定時，涵蓋視野越寬，每毫米可分得的像素越少。甲為 2,000/400＝5 px/mm，乙為 2 px/mm，因此 0.50 mm 分別是 2.5、1.0 px。這是理想投影換算，不等於已確認追蹤精度。",
+    "optionExplanations": [
+      "正確：比較兩種視野對同一細部的空間取樣。",
+      "把大小視野所對應的空間比例倒置。",
+      "相機像素寬固定，不代表 mm/px 固定。",
+      "0.50 mm 已是裂縫兩側的跳量，不能再乘二。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "iDICs：數位影像相關量測實務指引，第二版",
+        "url": "https://idics.org/guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1426",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1426,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影像量測的共同位移誤差",
+    "question": "某個 DIC 畫面遭相機整機微移。題定這幅圖對所有分析點造成同樣 +0.10 mm 的 x 偏差，並無旋轉或尺度變化。若以同畫面右點量值減左點量值求相對變位，這個共同偏差有何影響？",
+    "options": [
+      "只要用差值，旋轉與尺度誤差也必然抵銷",
+      "會全部抵銷，但單點絕對位移仍可能偏移",
+      "使相對變位偏差一律為 +0.20 mm",
+      "使相對變位一律變成零"
+    ],
+    "answer": 1,
+    "solution": "右點和左點量值都含相同加法偏差，兩個 +0.10 mm 在作差時相互抵銷。然而單點絕對讀值仍含偏差，且此結論只適用題定共同平移；會隨位置變化的尺度或轉動誤差未必抵銷。",
+    "explanation": "右點和左點量值都含相同加法偏差，兩個 +0.10 mm 在作差時相互抵銷。然而單點絕對讀值仍含偏差，且此結論只適用題定共同平移；會隨位置變化的尺度或轉動誤差未必抵銷。",
+    "optionExplanations": [
+      "位置相關偏差不符合題定完全共同。",
+      "正確：同畫面共同平移是此差分的共模量。",
+      "把兩個共同偏差相加，而不是相減。",
+      "只有偏差抵銷，真實的相對量仍存在。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST：數位影像相關的機械試驗與量測不確定度",
+        "url": "https://www.nist.gov/publications/proposed-standardization-effort-digital-image-correlation-mechanical-testing"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
