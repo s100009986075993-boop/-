@@ -3782,5 +3782,3705 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2816",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2816,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇構造查驗",
+    "question": "鋁合金入口雨庇底面互扣板與採購要求的下方照明整合，承包商說互扣接合後即可把燈具直接固定在任何一片板上。如何審查？",
+    "options": [
+      "照核定圖查燈荷重是否有專設支承，不把互扣當吊點許可",
+      "互扣完就一定能承托任何燈具",
+      "只要燈具藏在下面便可施工",
+      "板面和燈殼同色即可直接固定"
+    ],
+    "answer": 0,
+    "solution": "互扣板接頭主要解決棚面連續性及產品指定的構造功能。另加燈具會改變受力與固定細節，須查核定圖是否有相應支承並確定負載如何傳至棚架，不可僅憑互扣外形或設備不外露就放行固定。",
+    "explanation": "互扣板接頭主要解決棚面連續性及產品指定的構造功能。另加燈具會改變受力與固定細節，須查核定圖是否有相應支承並確定負載如何傳至棚架，不可僅憑互扣外形或設備不外露就放行固定。",
+    "optionExplanations": [
+      "正確：依實際荷重確認支承與連接安排",
+      "互扣不代表任一點都核准吊掛",
+      "外露程度與負載確認是不同問題",
+      "顏色是外觀資訊，不是承載證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AlumaSky｜Pre-Engineered Aluminum Canopies guide specification, 10 73 16",
+        "url": "https://alumasky.com/wp-content/uploads/2025/12/AlumaSky_Aluminum_PreEngineered_Canopies_Specification.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2817",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2817,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇構造查驗",
+    "question": "Rusco 雨棚有可收水的整合邊框 R524，亦有僅飾面的收邊框 R594。交貨標籤錯置，哪項查法最能避免將兩者互換？",
+    "options": [
+      "以外露兩面同色為合格",
+      "依核定剖面核對型號、承托及收水構造，再對實件",
+      "確認長度同樣能裁即可",
+      "兩者完整封膠除後都一樣能擋水"
+    ],
+    "answer": 1,
+    "solution": "同一棚架周邊可同時有整合梁和集水功能的型材，也有以收邊為主的型材。分辨它們要核對實體截面及核定圖功能，不能只看完成後的飾面寬度。若送錯邊框，可能讓棚板支承和導水介面同時改變。",
+    "explanation": "同一棚架周邊可同時有整合梁和集水功能的型材，也有以收邊為主的型材。分辨它們要核對實體截面及核定圖功能，不能只看完成後的飾面寬度。若送錯邊框，可能讓棚板支承和導水介面同時改變。",
+    "optionExplanations": [
+      "色澤不能辨識隱藏截面",
+      "正確：用構造與料號交叉核對功能",
+      "可切到同長並不同於相同構件",
+      "封膠不能增加缺失的集水截面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rusco Custom Canopies｜Section 10530/10 73 00，擠型雨庇製作與安裝",
+        "url": "https://www.swbrownco.com/section-10530-10-73-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2818",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2818,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇構造查驗",
+    "question": "Rusco 工程採 R576 與 R577 配套板條；缺料時，包商想以更多件 R576 完成原排板。哪個理由最能指出不能如此直接替換？",
+    "options": [
+      "板條一旦出廠就不許補貨",
+      "多一件會使鋁的實際合金成分改變",
+      "配套板靠指定邊緣互扣，重複同件須證明仍能接合及接到邊框",
+      "所有互扣板只可用焊接組成"
+    ],
+    "answer": 2,
+    "solution": "該雨棚規範把兩種板列為配套，連接靠既定的配對扣邊幾何以及棚板和邊框的介面。單獨增加同一款會改變排列組成，先查展開圖、料號及扣合樣件，不能因總件數或覆蓋面積未變便視為等效。",
+    "explanation": "該雨棚規範把兩種板列為配套，連接靠既定的配對扣邊幾何以及棚板和邊框的介面。單獨增加同一款會改變排列組成，先查展開圖、料號及扣合樣件，不能因總件數或覆蓋面積未變便視為等效。",
+    "optionExplanations": [
+      "補貨本身沒有被排除",
+      "增加件數不改原板材合金",
+      "正確：配套的互扣幾何才是能否接合的核心",
+      "原系統靠機械互扣而非全焊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rusco Custom Canopies｜Section 10530/10 73 00，擠型雨庇製作與安裝",
+        "url": "https://www.swbrownco.com/section-10530-10-73-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2819",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2819,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇構造查驗",
+    "question": "前角完成面四十五度拼口很平順，拆保護包後卻看到現場加覆角片遮住未切斜角的型材。依指定 Rusco 製作規範如何判定？",
+    "options": [
+      "只記錄飾面看不到接縫即可",
+      "改貼厚一點的裝飾角片作永久補救",
+      "只要下雨不漏水就等同工廠切角",
+      "與原型材本體工廠斜接要求不符，不以現場覆角替代"
+    ],
+    "answer": 3,
+    "solution": "該產品規範將轉角形成方式寫入加工要求，轉角由邊框型材本體在工廠斜切完成，並另外說明接合與封密。現場覆上一個角件可改善表面觀感，卻沒有滿足原接縫構法，不能只看外表允收。",
+    "explanation": "該產品規範將轉角形成方式寫入加工要求，轉角由邊框型材本體在工廠斜切完成，並另外說明接合與封密。現場覆上一個角件可改善表面觀感，卻沒有滿足原接縫構法，不能只看外表允收。",
+    "optionExplanations": [
+      "外觀平順不證明所定製法",
+      "加厚覆角沒形成型材本體斜口",
+      "不漏水未同時證明轉角構件合規",
+      "正確：按指定角件來源與構造辦理查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rusco Custom Canopies｜Section 10530/10 73 00，擠型雨庇製作與安裝",
+        "url": "https://www.swbrownco.com/section-10530-10-73-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2820",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2820,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇構造查驗",
+    "question": "鋁雨庇出貨清單寫「整套鋁製」，但核定圖有與鋁件鄰接的鋼支承件。封蓋前優先查何項？",
+    "options": [
+      "異金屬界面是否依核定細部有隔離墊、襯套或隔離塗層",
+      "只量兩者可見面是否齊平",
+      "要求一律拆掉鋼支承以保持全鋁",
+      "把隔離墊換成普通紙片抵銷間隙"
+    ],
+    "answer": 0,
+    "solution": "預製雨庇可同時有鋁擠型及鋼附件，產品規格對異金屬接觸列出隔離材料與介面處理。仍應沿實際接觸路徑看核定的隔離件有無遺漏，避免外觀都遮住後才發現金屬直接接觸。",
+    "explanation": "預製雨庇可同時有鋁擠型及鋼附件，產品規格對異金屬接觸列出隔離材料與介面處理。仍應沿實際接觸路徑看核定的隔離件有無遺漏，避免外觀都遮住後才發現金屬直接接觸。",
+    "optionExplanations": [
+      "正確：按核定截面查實際接觸與絕緣材料",
+      "齊平不表示沒有直接金屬接觸",
+      "移除支承是未經核定的構造變更",
+      "普通紙片不是核准的耐候隔離件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AlumaSky｜Pre-Engineered Aluminum Canopies guide specification, 10 73 16",
+        "url": "https://alumasky.com/wp-content/uploads/2025/12/AlumaSky_Aluminum_PreEngineered_Canopies_Specification.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2821",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2821,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇構造查驗",
+    "question": "AlumaSky 工作圖有鋁中空梁的接頭內襯補強板，現場因外面看不到而主張省略。應選哪個查驗動作？",
+    "options": [
+      "把外部封邊做厚一點即可",
+      "封閉前核對內襯件料號、位置及連接，異動必須重審",
+      "外觀平直時即可省略補強",
+      "只要鄰跨有同類補強板就算合格"
+    ],
+    "answer": 1,
+    "solution": "產品規範允許依連接需求配置內襯補強件；本案核定圖已明示需要，便不能把它當外觀配件。既然完工後會遮蔽，應在可看見時確認料件、位置及連接，再允許封閉，或以核定替代細部施工。",
+    "explanation": "產品規範允許依連接需求配置內襯補強件；本案核定圖已明示需要，便不能把它當外觀配件。既然完工後會遮蔽，應在可看見時確認料件、位置及連接，再允許封閉，或以核定替代細部施工。",
+    "optionExplanations": [
+      "封邊與內襯有不同位置和作用",
+      "正確：查隱蔽構件與設計接頭相符",
+      "直線外表不能確認內部補強",
+      "每個指定接頭須有對應構件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AlumaSky｜Pre-Engineered Aluminum Canopies guide specification, 10 73 16",
+        "url": "https://alumasky.com/wp-content/uploads/2025/12/AlumaSky_Aluminum_PreEngineered_Canopies_Specification.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2822",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2822,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇構造查驗",
+    "question": "梁的近牆支承在圖上使用結構牆，實際牆面改為厚外飾板再加空腔。雨庇尺寸未變，發料前應釐清什麼？",
+    "options": [
+      "只把飾板鑽孔和連接件位置喬齊",
+      "自動把飾板視同原圖的結構牆",
+      "核實反力傳到哪個承重構件，請設計方確認新介面可行",
+      "只更新雨庇表面烤漆色號"
+    ],
+    "answer": 2,
+    "solution": "廠商檢查要求確認支承能承受雨庇傳入的反力；外飾材料及其空腔不能被假定可直接承力。須先釐清承重底件與核定連接如何穿越改動的外牆層次，再決定固定位置及相關防雨細節。",
+    "explanation": "廠商檢查要求確認支承能承受雨庇傳入的反力；外飾材料及其空腔不能被假定可直接承力。須先釐清承重底件與核定連接如何穿越改動的外牆層次，再決定固定位置及相關防雨細節。",
+    "optionExplanations": [
+      "孔位對得上不等於能承力",
+      "幕後空腔與飾板未證明具有原牆承載能力",
+      "正確：核對完整傳力路徑並由專責人員確認",
+      "烤漆和外牆支承無關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AlumaSky｜模組、錨固位置與支承反力",
+        "url": "https://alumasky.com/wp-content/uploads/2025/12/AlumaSky_Aluminum_PreEngineered_Canopies_Specification.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2823",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2823,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇構造查驗",
+    "question": "組裝雨庇的一處牆內側背板將被新裝內牆封住。下列哪種工序最能保留核定牆體穿栓接頭的查驗機會？",
+    "options": [
+      "封牆後靠外側塗記確認背板",
+      "交給只查外露螺帽的一般驗收程序",
+      "完工後向內牆噴水來認定背板有無",
+      "先查內側背板、墊件與穿栓，再放行遮蔽"
+    ],
+    "answer": 3,
+    "solution": "Mapes 示例詳圖的牆連接含位於牆體另一側的背板等構件。當裝修將遮住該面，單查室外露出的螺栓只能確認部分構造。應將背板、實際貼合與核定連接的查驗安排在內側仍可接近時進行。",
+    "explanation": "Mapes 示例詳圖的牆連接含位於牆體另一側的背板等構件。當裝修將遮住該面，單查室外露出的螺栓只能確認部分構造。應將背板、實際貼合與核定連接的查驗安排在內側仍可接近時進行。",
+    "optionExplanations": [
+      "外部記號不能反映內部實際裝配",
+      "只看外螺帽漏查規定背板",
+      "淋水試驗不辨識內側機械接頭",
+      "正確：保留遮蔽前可核對之視線與進入空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mapes｜Super Lumideck 懸臂雨庇平底板施工樣圖，第 3–6 張",
+        "url": "https://mapescanopies.com/wp-content/uploads/2019/12/CANTILEVER-SUPER-LUMIDECK-FS.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2824",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2824,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇構造查驗",
+    "question": "某雨庇剖面同時有上方互扣棚面和下方平底飾面。工班打算以外觀接近的下層板整批當上層用。審查建議為何？",
+    "options": [
+      "分清兩部位的板號、支承與排水詳圖後才能放行代用",
+      "兩層質感相同就等價",
+      "下層板朝上就會自動形成上層搭接",
+      "只比表面投影面積足不足"
+    ],
+    "answer": 0,
+    "solution": "多層雨庇剖面常把棚面與棚底飾面分開表達，兩者所接的構件、支承位置及接縫與水路並不一定相同。無法以質感或尺寸相似就代替逐層比對；應查核定剖面對兩種板位置的要求。",
+    "explanation": "多層雨庇剖面常把棚面與棚底飾面分開表達，兩者所接的構件、支承位置及接縫與水路並不一定相同。無法以質感或尺寸相似就代替逐層比對；應查核定剖面對兩種板位置的要求。",
+    "optionExplanations": [
+      "正確：依部位功能而不是表面相似度選板",
+      "質感同樣不證明構造可替換",
+      "轉向不會改變板緣既有構形",
+      "面積相同未確認支承和排水介面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mapes｜Super Lumideck 懸臂雨庇平底板施工樣圖，第 3–6 張",
+        "url": "https://mapescanopies.com/wp-content/uploads/2019/12/CANTILEVER-SUPER-LUMIDECK-FS.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2825",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2825,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇構造查驗",
+    "question": "Rusco 工程兩根柱腳基面，乙比甲高 12 毫米。上方同一橫梁按核定圖指定水平，工班準備用相同露出長度從各自柱腳量到梁。應如何判斷？",
+    "options": [
+      "相同露出長度必使梁水平",
+      "應使用共同標高控制，乙處接合點若照原法會高 12 毫米",
+      "兩個柱腳取平均後不須再量梁端",
+      "只要柱子各自垂直，梁必水平"
+    ],
+    "answer": 1,
+    "solution": "若用各自不同高程的柱腳作起點，再加同一段長度，上端仍相差十二毫米。型材須依核定圖的共同標高查兩端，柱腳不平應按允許的調整細部修正，而不能把基面誤差直接累加到梁的完成標高。",
+    "explanation": "若用各自不同高程的柱腳作起點，再加同一段長度，上端仍相差十二毫米。型材須依核定圖的共同標高查兩端，柱腳不平應按允許的調整細部修正，而不能把基面誤差直接累加到梁的完成標高。",
+    "optionExplanations": [
+      "起點高差會保留而非消失",
+      "正確：直接追蹤共用基準及高差",
+      "平均基面不能確認兩接點實際高程",
+      "鉛垂和水平分屬兩項測量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rusco Custom Canopies｜Section 10530/10 73 00，擠型雨庇製作與安裝",
+        "url": "https://www.swbrownco.com/section-10530-10-73-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2826",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2826,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇構造查驗",
+    "question": "Mapes 一個特殊雨庇由牆上兩個固定點展開四支斜拉桿，下方連到棚面四處。承包商以「反正四根桿」提議改成四個牆掛點。審查時應注意什麼？",
+    "options": [
+      "桿件數未變即可直接重放樣",
+      "外觀左右對稱就比原設計可靠",
+      "改變牆掛點與桿位可能變更負載傳入位置，應按新配置重審",
+      "棚面尺寸未變就不涉及牆體"
+    ],
+    "answer": 2,
+    "solution": "原廠實例利用斜向展開的桿件，把四處棚面支承接到兩個牆體固定位置。替換成四個牆掛點會改變桿件幾何和建築承受反力的位置，即使桿數與棚面尺寸未變，也需核對新構造。",
+    "explanation": "原廠實例利用斜向展開的桿件，把四處棚面支承接到兩個牆體固定位置。替換成四個牆掛點會改變桿件幾何和建築承受反力的位置，即使桿數與棚面尺寸未變，也需核對新構造。",
+    "optionExplanations": [
+      "固定點位置和桿數不能相互替代",
+      "外觀對稱不代表牆底件條件相同",
+      "正確：核對幾何變更會影響哪個支承",
+      "棚面尺寸不變仍可能重新分配反力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mapes｜Hermitage 專案特殊斜撐吊桿及整合框",
+        "url": "https://mapescanopies.com/projects/offices-of-economic-development-hermitage-pa/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2827",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2827,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇構造查驗",
+    "question": "在 AlumaSky 工地清潔前查驗，某邊梁不是小擦痕而已有明顯永久凹折。下列何者符合規範所區分的處理？",
+    "options": [
+      "完全用同色漆遮掉凹折即可",
+      "加厚擦痕修補漆，把截面補回",
+      "把凹折轉到看不見的一側即可",
+      "分開記錄輕微擦痕與構件損傷，受損構件依核定更換"
+    ],
+    "answer": 3,
+    "solution": "產品規範准用核定補塗處置較輕的擦傷，但另要求更換受損構件。永久折痕影響外形甚至截面條件，與塗層表面的擦痕不是同一類缺失；需記錄位置及狀況並按核定圖照顧構件功能。",
+    "explanation": "產品規範准用核定補塗處置較輕的擦傷，但另要求更換受損構件。永久折痕影響外形甚至截面條件，與塗層表面的擦痕不是同一類缺失；需記錄位置及狀況並按核定圖照顧構件功能。",
+    "optionExplanations": [
+      "補色不能回復已永久變形的金屬",
+      "補漆不是型材截面修復方法",
+      "移至隱蔽側並未消除變形",
+      "正確：依缺失種類選擇產品允許的處置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AlumaSky｜Pre-Engineered Aluminum Canopies guide specification, 10 73 16",
+        "url": "https://alumasky.com/wp-content/uploads/2025/12/AlumaSky_Aluminum_PreEngineered_Canopies_Specification.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2828",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2828,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇構造查驗",
+    "question": "以工廠預製定位的鋁雨庇發現現場牆孔與模組接點不符。分包商提出直接在現場改接合方式。如何在發料與施工之間處理？",
+    "options": [
+      "先確認實測介面和核定詳圖，取得變更核准才改製件",
+      "不必複測，直接以標準件尺寸推測",
+      "增大所有現場孔即可包容，不用再查",
+      "只因安裝進度緊就可以不走變更程序"
+    ],
+    "answer": 0,
+    "solution": "工廠模組讓部分組裝在出貨前完成，現場仍須核對支承與錨固位置。遇偏差應把實測值、底件及連接細部標在對照圖上，取得設計和原廠對替代安排的確認，而非改做後才請求追認。",
+    "explanation": "工廠模組讓部分組裝在出貨前完成，現場仍須核對支承與錨固位置。遇偏差應把實測值、底件及連接細部標在對照圖上，取得設計和原廠對替代安排的確認，而非改做後才請求追認。",
+    "optionExplanations": [
+      "正確：把差異具體化後依核定方案辦理",
+      "標準尺寸不能推測真實支承位置",
+      "擴孔會改變原連接細部",
+      "進度不等於工程變更的許可"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AlumaSky｜Pre-Engineered Aluminum Canopies guide specification, 10 73 16",
+        "url": "https://alumasky.com/wp-content/uploads/2025/12/AlumaSky_Aluminum_PreEngineered_Canopies_Specification.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2829",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2829,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇構造查驗",
+    "question": "兩套外觀相同的雨庇方案，甲設計是板條沿走廊長向，乙為板條橫跨且周邊集水。包商用乙的邊框與甲的排板疊合。最先需要哪張圖查核？",
+    "options": [
+      "正面烤漆色票",
+      "棚面板條方向、支承線與周邊框接合關係的整合圖",
+      "施工人員進場名冊",
+      "室內頂棚燈色配置圖"
+    ],
+    "answer": 1,
+    "solution": "原廠對長向布板與橫向布板配周界集水框列為不同方案。混用時應先查板端朝向何種支承和收水邊，使型材和端接真正相容；只比外形或房間內的裝修圖無法回答棚板端預定落點。",
+    "explanation": "原廠對長向布板與橫向布板配周界集水框列為不同方案。混用時應先查板端朝向何種支承和收水邊，使型材和端接真正相容；只比外形或房間內的裝修圖無法回答棚板端預定落點。",
+    "optionExplanations": [
+      "色票不提供構件關係",
+      "正確：可讀出板端落向、支承及集水介面",
+      "名冊不能辨識排板方向",
+      "室內燈色不是雨庇主體剖面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gulf South Metals｜Walkway Canopies 長向及橫向棚板系統",
+        "url": "https://gulfsouthmetals.com/walkway-canopies/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2830",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2830,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇與整合排水",
+    "question": "入口上方採整圈集水邊框雨庇。施工展開圖僅標前角有吐水口，沒有說明靠牆端棚板低點怎樣連到邊框。何者最具決定性？",
+    "options": [
+      "查吐水口外露塗裝同不同色",
+      "只比前緣有吐水口便認定已排完",
+      "以整套剖面追棚板低點、進框孔及最終出口是否連通",
+      "增加另一個裝飾出水口以求對稱"
+    ],
+    "answer": 2,
+    "solution": "這類系統並非只有外部看得見的出水口，水還必須由棚面進入邊框後到出口。要把板向及低點、設計進框細部與實際出口放在同一條路徑查核，才知道封住某段後是否會殘留積水。",
+    "explanation": "這類系統並非只有外部看得見的出水口，水還必須由棚面進入邊框後到出口。要把板向及低點、設計進框細部與實際出口放在同一條路徑查核，才知道封住某段後是否會殘留積水。",
+    "optionExplanations": [
+      "可見塗裝不反映內部水路",
+      "只確認下游出口會漏查入框端",
+      "正確：全面檢查連續排水路線",
+      "多一個外觀件不保證與水路相通"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Peachtree Protective Covers｜有梁或整合邊框的步道及雨庇排水系統",
+        "url": "https://peachtreecovers.com/products/walkway-covers-canopies/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2831",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2831,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇與整合排水",
+    "question": "有人看到一款棚架的前緣型材在俯視圖是連續的，就要取消靠牆泛水。設計剖面顯示導水由懸臂梁承擔、邊框三面只遮棚板。應如何判定？",
+    "options": [
+      "整圈飾面相連即可去掉靠牆泛水",
+      "用延長前端飾條替代牆側泛水",
+      "懸臂梁有排水，所以任何牆縫都不用處理",
+      "保留核定的靠牆防水界面，不把三側遮邊誤作全周收水框"
+    ],
+    "answer": 3,
+    "solution": "原廠列有利用梁體集水、三側型材遮棚板的雨庇方案，而靠建築物側另用泛水收水。俯視連線的表達不足以確認棚面和外牆交接已防水；應分辨梁、飾邊和靠牆防水件各自的剖面功能。",
+    "explanation": "原廠列有利用梁體集水、三側型材遮棚板的雨庇方案，而靠建築物側另用泛水收水。俯視連線的表達不足以確認棚面和外牆交接已防水；應分辨梁、飾邊和靠牆防水件各自的剖面功能。",
+    "optionExplanations": [
+      "飾線連續不代表靠牆縫已防水",
+      "前方飾條不覆蓋牆與棚板的交接",
+      "梁的水路與牆緣入水是不同路徑",
+      "正確：依其功能保留原設計所要的牆側防水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Peachtree Protective Covers｜有梁或整合邊框的步道及雨庇排水系統",
+        "url": "https://peachtreecovers.com/products/walkway-covers-canopies/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2832",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2832,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇與整合排水",
+    "question": "Bakers 雨庇例以後緣整合槽接往牆內雨水立管。一個類似專案的雨庇裝好，但建築方牆內立管未接。如何驗收才能不漏掉跨工種接口？",
+    "options": [
+      "核對棚槽出口至牆內立管的實接與通水，再完成整體驗收",
+      "只以雨棚側表面沒有裂紋結案",
+      "把後槽低點暫時塞住並視作可用",
+      "等待屋主發現牆內積水後再決定是否接管"
+    ],
+    "answer": 0,
+    "solution": "這類後緣排水的最後一段位在建築物內，完工外觀可能看不出接續是否完成。要協調雨庇與建築排水分工，確認兩者真正接通，並按核定方法通水查有無外溢，不能用造型完工作為排水驗收。",
+    "explanation": "這類後緣排水的最後一段位在建築物內，完工外觀可能看不出接續是否完成。要協調雨庇與建築排水分工，確認兩者真正接通，並按核定方法通水查有無外溢，不能用造型完工作為排水驗收。",
+    "optionExplanations": [
+      "正確：涵蓋不同承包範圍間的實際接頭",
+      "外觀平順只證明部分工作",
+      "暫堵在運轉中會阻斷水路",
+      "應在交付前辨識隱蔽漏接"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mapes｜Bakers 專案靠牆收水槽接室內立管",
+        "url": "https://mapescanopies.com/projects/bakers/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2833",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2833,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇與整合排水",
+    "question": "某雨庇露出吐水口改移至正對自動門入口，圖說卻要求雨水落在可接收排水的一側。即使封膠完好，如何判定？",
+    "options": [
+      "只要確實會出水，就不必考慮落點",
+      "核對出口落點，不得只因水由端口排出就接受落在門口",
+      "增加出水流速後就不算排在門口",
+      "把自動門停用就能以原雨庇圖完工"
+    ],
+    "answer": 1,
+    "solution": "前角吐水是這類雨庇可用的排出方式，但其出流最後落在哪裡仍需符合工程配置。水若落到題設要保護的入口，即使棚內排得出也未達設計目的；應同時查排水出口、落點及受水界面。",
+    "explanation": "前角吐水是這類雨庇可用的排出方式，但其出流最後落在哪裡仍需符合工程配置。水若落到題設要保護的入口，即使棚內排得出也未達設計目的；應同時查排水出口、落點及受水界面。",
+    "optionExplanations": [
+      "會出流不能取代流向與受水條件",
+      "正確：把驗收從棚體延伸到題設出流終點",
+      "增加流速不改變出口是否朝向門區",
+      "停用門並非認可雨庇接口的程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Peachtree Protective Covers｜有梁或整合邊框的步道及雨庇排水系統",
+        "url": "https://peachtreecovers.com/products/walkway-covers-canopies/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2834",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2834,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇與整合排水",
+    "question": "核定雨庇節點用棚板廠製缺口把水送入集水梁。飾面改版後封邊已跨過缺口，外露螺釘位置無變。何者最適當？",
+    "options": [
+      "螺釘未移位即不須重查",
+      "缺口只為減重量，跨封增加防水",
+      "在封閉前驗證缺口與集水梁有效開口並未被遮擋",
+      "全用填縫材補平所有可見開口"
+    ],
+    "answer": 2,
+    "solution": "部分預製雨庇以廠內加工的棚板開口控制入梁水路。任何飾邊疊合若覆蓋該開口，會讓水到不了集水梁；因此必須重疊剖面確認有效入水區，不可僅憑螺釘位置或面材邊緣未改判讀。",
+    "explanation": "部分預製雨庇以廠內加工的棚板開口控制入梁水路。任何飾邊疊合若覆蓋該開口，會讓水到不了集水梁；因此必須重疊剖面確認有效入水區，不可僅憑螺釘位置或面材邊緣未改判讀。",
+    "optionExplanations": [
+      "螺釘不是入水開口檢查基準",
+      "題設缺口是排水構造而非減重",
+      "正確：查明可過水的接口是否實際保留",
+      "填平把本來所需的入口也堵住"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AlumaSky｜Pre-Engineered Aluminum Canopies guide specification, 10 73 16",
+        "url": "https://alumasky.com/wp-content/uploads/2025/12/AlumaSky_Aluminum_PreEngineered_Canopies_Specification.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2835",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2835,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇與整合排水",
+    "question": "雨庇柱同時作為落水通道。Rusco 工程柱腳灌漿後，柱內的側出流口被整段埋住。應依何項原則處理？",
+    "options": [
+      "整段灌滿最高強度漿即可",
+      "只看柱底有沒有晃動",
+      "把不出水視為柱接頭已水密",
+      "依核定柱腳細部修正灌漿頂面與出流口，不讓出口被封住"
+    ],
+    "answer": 3,
+    "solution": "這類雨庇可讓水經柱內向下流，再由柱底附近排出。原廠對灌漿與出流口標高有配合要求，既要讓柱腳按圖固定，也不可把計畫中的出流通道封死；不可只依外觀看柱腳是否穩固。",
+    "explanation": "這類雨庇可讓水經柱內向下流，再由柱底附近排出。原廠對灌漿與出流口標高有配合要求，既要讓柱腳按圖固定，也不可把計畫中的出流通道封死；不可只依外觀看柱腳是否穩固。",
+    "optionExplanations": [
+      "強度不能補回被堵的出水口",
+      "柱穩固與柱內排水要分別查",
+      "不出水不等同水走到指定路徑",
+      "正確：同時恢復核定的固定及出流標高"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rusco Custom Canopies｜Section 10530/10 73 00，擠型雨庇製作與安裝",
+        "url": "https://www.swbrownco.com/section-10530-10-73-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2836",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2836,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇與整合排水",
+    "question": "雨庇邊梁組裝後，工班發現一端梁帽未到貨，提議先用現場剩料膠帶遮住，並辦理最終水路驗收。如何回應？",
+    "options": [
+      "核對指定端封構件到位及接縫封密，再做進水與出水檢查",
+      "膠帶不容易看到即可正式交付",
+      "只檢查邊梁下面沒有水印",
+      "取消端封可讓任何位置自由洩水"
+    ],
+    "answer": 0,
+    "solution": "預製鋁雨庇梁端與棚板端封的作用之一是控制水留在設計的流路。臨時覆蓋不能證明等同設計端帽的連接和密封，應照核定規格把構件補齊，並檢查水能順利流往指定出口後辦理驗收。",
+    "explanation": "預製鋁雨庇梁端與棚板端封的作用之一是控制水留在設計的流路。臨時覆蓋不能證明等同設計端帽的連接和密封，應照核定規格把構件補齊，並檢查水能順利流往指定出口後辦理驗收。",
+    "optionExplanations": [
+      "正確：先完成控制端部水流的既定細部",
+      "藏起臨時材料不會讓它變成永久配件",
+      "無試水時無痕不表明流路有效",
+      "任水亂流背離題設受水配置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rusco Custom Canopies｜Section 10530/10 73 00，擠型雨庇製作與安裝",
+        "url": "https://www.swbrownco.com/section-10530-10-73-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2837",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2837,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇與整合排水",
+    "question": "檢查懸臂雨庇角部出水短管詳圖。圖上「短管尺寸」與「現場配合的開孔」標了兩個不同尺寸。下列做法何者正確？",
+    "options": [
+      "把相異兩尺寸取平均作為所有部位尺寸",
+      "按各自標註區分成品短管與相接開孔，再確認可裝配",
+      "以較小值同時取消大孔與安裝餘裕",
+      "用外露欄板厚度作為開孔直徑"
+    ],
+    "answer": 1,
+    "solution": "Mapes 雨庇詳圖會分別給出排水短管和配合開孔的資訊。裝配孔是讓配件通過或接合的加工界面，不必等於短管的圖面標稱尺寸；應讀相對的圖說與零件標註，按核定詳圖核對實件。",
+    "explanation": "Mapes 雨庇詳圖會分別給出排水短管和配合開孔的資訊。裝配孔是讓配件通過或接合的加工界面，不必等於短管的圖面標稱尺寸；應讀相對的圖說與零件標註，按核定詳圖核對實件。",
+    "optionExplanations": [
+      "兩尺寸各有所指，平均不能用於任一介面",
+      "正確：按圖面對應角色核對可否裝配",
+      "把孔改小可能使指定配件無法就位",
+      "欄板厚度與短管接口毫無對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mapes｜Super Lumideck 懸臂雨庇平底板施工樣圖，第 3–6 張",
+        "url": "https://mapescanopies.com/wp-content/uploads/2019/12/CANTILEVER-SUPER-LUMIDECK-FS.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2838",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2838,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇與整合排水",
+    "question": "兩片長鋁雨棚模組送審時，圖面顯示每片外形尺寸都在工廠允差內，卻沒有驗證兩片接合後的企口對位。何者最適當？",
+    "options": [
+      "個別長寬符合即代表兩片企口一定可扣合",
+      "只查模組兩個飾面是否相同",
+      "在核定接合部位核對試排、相對位置與接縫控制",
+      "只把允差數字加倍就當已查過企口"
+    ],
+    "answer": 2,
+    "solution": "原廠把預製模組的長寬和方正度分項管制。跨模組的接合還牽涉到邊件位置與相對偏移，不能用單件長寬測量取代。依核定細部試排或量對接位置，可在固定前找出無法正確咬合的狀況。",
+    "explanation": "原廠把預製模組的長寬和方正度分項管制。跨模組的接合還牽涉到邊件位置與相對偏移，不能用單件長寬測量取代。依核定細部試排或量對接位置，可在固定前找出無法正確咬合的狀況。",
+    "optionExplanations": [
+      "合規的外框尺寸不保證其局部接點對位",
+      "表面相似未檢查相對幾何",
+      "正確：把跨件接合當獨立查驗項目",
+      "改允差文字不能確認實件是否扣合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AlumaSky｜Pre-Engineered Aluminum Canopies guide specification, 10 73 16",
+        "url": "https://alumasky.com/wp-content/uploads/2025/12/AlumaSky_Aluminum_PreEngineered_Canopies_Specification.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2839",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2839,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇與整合排水",
+    "question": "核定圖要求的是傳至立柱內部的隱密落水，不可外露直管。竣工前改成外露同徑落水管，且水流正常。哪個判斷最完整？",
+    "options": [
+      "只要同徑即沒有任何變更",
+      "有排水結果就不用對照核定圖",
+      "只重新比對棚底顏色",
+      "出流功能可能正常，但系統介面和外觀已變更，仍需走變更確認"
+    ],
+    "answer": 3,
+    "solution": "規格把內藏及按圖外露分列為不同安排。不只流量，實際接管位置、立柱內部配置、維護及外觀也屬交付界面。某一項試水正常不能自動覆蓋這些差異，應依工程要求確認變更。",
+    "explanation": "規格把內藏及按圖外露分列為不同安排。不只流量，實際接管位置、立柱內部配置、維護及外觀也屬交付界面。某一項試水正常不能自動覆蓋這些差異，應依工程要求確認變更。",
+    "optionExplanations": [
+      "管徑相同只描述一個尺寸",
+      "試水只驗證部分性能",
+      "棚底顏色與外露管位置不等價",
+      "正確：比對已核定排水路徑與外觀條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AlumaSky｜Pre-Engineered Aluminum Canopies guide specification, 10 73 16",
+        "url": "https://alumasky.com/wp-content/uploads/2025/12/AlumaSky_Aluminum_PreEngineered_Canopies_Specification.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2840",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2840,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇與整合排水",
+    "question": "對一段走廊雨庇，核定排板設定棚面重複模數 152 毫米，兩側收邊合計占 46 毫米。若清冊採 17 個完整模數，且不計其他公差，總包覆尺寸是多少？",
+    "options": [
+      "2,630 毫米",
+      "2,584 毫米",
+      "2,676 毫米",
+      "2,478 毫米"
+    ],
+    "answer": 0,
+    "solution": "把核定的有效重複模數乘十七，棚板區寬是二千五百八十四毫米，再加一次兩側合計四十六毫米，得到二千六百三十毫米。收邊另列且為合計，不能從模數區扣掉，也不能再乘二。",
+    "explanation": "把核定的有效重複模數乘十七，棚板區寬是二千五百八十四毫米，再加一次兩側合計四十六毫米，得到二千六百三十毫米。收邊另列且為合計，不能從模數區扣掉，也不能再乘二。",
+    "optionExplanations": [
+      "正確：棚板區加一次合計收邊尺寸",
+      "只算棚板區，漏掉邊框",
+      "把已是合計的邊框再加了一次",
+      "未依題設的十七個模數與合計值計算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rusco Custom Canopies｜Section 10530/10 73 00，擠型雨庇製作與安裝",
+        "url": "https://www.swbrownco.com/section-10530-10-73-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2841",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2841,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇與整合排水",
+    "question": "在雨庇集水梁找漏時，工班先向槽內直接放水，出口順暢；雨天仍會從棚板和槽之間溢出。下一個檢查最能區分問題？",
+    "options": [
+      "增加向槽末端投水量，不必接觸棚板",
+      "在棚面上游按核定方法布水，觀察水能否由板端進入集水梁",
+      "從出口往外灑水，確認地磚濕了",
+      "測量邊框表面烤漆厚度來判定有無溢流"
+    ],
+    "answer": 1,
+    "solution": "直接向槽內加水，只檢查槽後半段至出口的通暢。雨水原本還須從棚面經板端轉入集水梁，兩個試水位置所檢查的範圍不同；應重現上游起點並觀察轉接處，才能判斷溢流是否發生在入槽介面。",
+    "explanation": "直接向槽內加水，只檢查槽後半段至出口的通暢。雨水原本還須從棚面經板端轉入集水梁，兩個試水位置所檢查的範圍不同；應重現上游起點並觀察轉接處，才能判斷溢流是否發生在入槽介面。",
+    "optionExplanations": [
+      "仍略過棚面至槽間的疑似缺點",
+      "正確：把未被直接投槽檢查的入口納入",
+      "地面能被灑濕不代表雨庇入口通暢",
+      "塗膜厚度不是本次轉接流路的判讀項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Peachtree Protective Covers｜有梁或整合邊框的步道及雨庇排水系統",
+        "url": "https://peachtreecovers.com/products/walkway-covers-canopies/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2842",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2842,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇與整合排水",
+    "question": "同一長條雨庇有左右兩個獨立集水分區，驗收清冊只保留「雨棚通水一次、合格」。哪項資料補記能證明實測確實覆蓋兩區？",
+    "options": [
+      "記錄不同作業人員的手套尺寸",
+      "只拍兩個出口外觀，完全不見水流",
+      "分區記錄投入試水的棚面、對應明確出口以及非指定出流觀察",
+      "把一次試驗的照片複製兩份並變更檔名"
+    ],
+    "answer": 2,
+    "solution": "系統正常須確定每段棚面能排到指定出口，單一合格紀錄無法指出沒做分區的試水。把試水起點、對應出口與異常現象逐區寫清楚，才能覆蓋兩段不同流路，也便於複驗時重現檢查條件。",
+    "explanation": "系統正常須確定每段棚面能排到指定出口，單一合格紀錄無法指出沒做分區的試水。把試水起點、對應出口與異常現象逐區寫清楚，才能覆蓋兩段不同流路，也便於複驗時重現檢查條件。",
+    "optionExplanations": [
+      "個人裝具不對應雨棚分區試驗",
+      "只拍靜態出口未證明各源頭通到該處",
+      "正確：用區位和流路把試驗結果連回實際構造",
+      "複製紀錄無法查證兩獨立分區"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rusco Custom Canopies｜Section 10530/10 73 00，擠型雨庇製作與安裝",
+        "url": "https://www.swbrownco.com/section-10530-10-73-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2843",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2843,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋁合金組裝雨庇與整合排水",
+    "question": "一組定型鋁雨庇正面要求供維護人員不用拆棚面即可辨認隱藏排水方向，完工圖不能只見屏蔽型材。哪一種新增標註最有用？",
+    "options": [
+      "標型材外觀色號與保護膜樣式",
+      "只列鋁材牌號，不說各件用在哪裡",
+      "只給雨庇總長與棚底完成高度",
+      "標各出水點的用途、截面水路、管線到外露出水或接管的終點"
+    ],
+    "answer": 3,
+    "solution": "雨庇排水可能在邊框、梁或柱內，實物外觀看不到完整去向。竣工圖若標清水由哪一片棚面進到何處、再由哪裡排出，能讓維護人員查對內藏介面，不必依顏色、材質和立面外形推測。",
+    "explanation": "雨庇排水可能在邊框、梁或柱內，實物外觀看不到完整去向。竣工圖若標清水由哪一片棚面進到何處、再由哪裡排出，能讓維護人員查對內藏介面，不必依顏色、材質和立面外形推測。",
+    "optionExplanations": [
+      "外觀識別不能指出內部的導水方向",
+      "材料牌號不能代替配置圖",
+      "整體尺寸沒有給出流路與維護位置",
+      "正確：用出水點及剖面描述可隨圖追蹤的水路"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Peachtree Protective Covers｜有梁或整合邊框的步道及雨庇排水系統",
+        "url": "https://peachtreecovers.com/products/walkway-covers-canopies/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2256",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2256,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "遮陽百葉夾在雙層帷幕之間。判讀其熱行為時，哪一組構成最完整？",
+    "options": [
+      "內外表皮、夾層氣流、夾層遮陽",
+      "只有內層玻璃及室內風速",
+      "只有空調回風及室外風速",
+      "將兩層玻璃合併為單一等溫表面"
+    ],
+    "answer": 0,
+    "solution": "兩道表皮及中間空腔各有作用；空腔可密閉或通風，百葉可改變日射傳遞並在腔內放熱。因此不能只把組合視為單片玻璃，仍要確認日射、氣流與實際操作狀態。",
+    "explanation": "兩道表皮及中間空腔各有作用；空腔可密閉或通風，百葉可改變日射傳遞並在腔內放熱。因此不能只把組合視為單片玻璃，仍要確認日射、氣流與實際操作狀態。",
+    "optionExplanations": [
+      "正確：同時保留表皮、腔流及日射控制的作用",
+      "遺漏腔體與外層",
+      "沒有交代建築表皮與遮陽",
+      "合併等溫會抹去層間差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 44：Responsive Building Elements，雙層表皮與熱平衡",
+        "url": "https://iea-ebc.org/Data/publications/EBC_Annex_44_SotAr_RBE_Vol_2A.pdf#page=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2257",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2257,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "剖面上空氣由室外從下口進腔，吸熱後從上口排回室外，內層窗保持關閉。這是哪一種運轉？",
+    "options": [
+      "排風型",
+      "室外空氣幕",
+      "室內空氣幕",
+      "送風型"
+    ],
+    "answer": 1,
+    "solution": "循環的來源和終點都在室外，因此屬室外空氣幕。它能讓夾層換氣帶走部分吸收的熱，但內皮保持關閉時，這股夾層氣流不等於室內新風。",
+    "explanation": "循環的來源和終點都在室外，因此屬室外空氣幕。它能讓夾層換氣帶走部分吸收的熱，但內皮保持關閉時，這股夾層氣流不等於室內新風。",
+    "optionExplanations": [
+      "排風型起點在室內",
+      "正確：以兩端皆連室外判定",
+      "室內型進出口都在室內",
+      "送風型終點在室內"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 34：雙層表皮氣流模式及腔體物理",
+        "url": "https://www.iea-shc.org/Data/Sites/1/publications/Task34-Double_Skin_Facades_A_Literature_Review1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2258",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2258,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "某剖面只以室內空氣進入帷幕夾層，沿腔流動後排至室外。這個箭頭在圖例應標成什麼？",
+    "options": [
+      "靜止空腔",
+      "室外空氣幕",
+      "排風型",
+      "送風型"
+    ],
+    "answer": 2,
+    "solution": "排風型是在空腔內建立由室內通向室外的排氣路徑。這跟室外空氣只在腔內循環不同。實際操作還要核對室內補風及壓力平衡，不能只依圖中排風箭頭定送風量。",
+    "explanation": "排風型是在空腔內建立由室內通向室外的排氣路徑。這跟室外空氣只在腔內循環不同。實際操作還要核對室內補風及壓力平衡，不能只依圖中排風箭頭定送風量。",
+    "optionExplanations": [
+      "有效流動不同於靜止腔體",
+      "室外空氣幕不由室內抽氣",
+      "正確：以室內至室外的順序辨識",
+      "送風型方向相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 34：雙層表皮氣流模式及腔體物理",
+        "url": "https://www.iea-shc.org/Data/Sites/1/publications/Task34-Double_Skin_Facades_A_Literature_Review1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2259",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2259,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "幕牆兩處開口向同一空調房間，室內氣流經腔體又回到該房；外皮沒有開口。應如何估算新風？",
+    "options": [
+      "將兩個內開口的流量相加",
+      "把回到房間的流量都列為外氣",
+      "依玻璃總面積折算新風量",
+      "這條循環對外氣量的直接貢獻為零"
+    ],
+    "answer": 3,
+    "solution": "氣流來源與終點均為室內，屬室內空氣幕；空氣雖穿過夾層，卻沒有經此路徑從室外引進。室內循環量與外氣供給必須分開計算，房間可能另需獨立新風系統。",
+    "explanation": "氣流來源與終點均為室內，屬室內空氣幕；空氣雖穿過夾層，卻沒有經此路徑從室外引進。室內循環量與外氣供給必須分開計算，房間可能另需獨立新風系統。",
+    "optionExplanations": [
+      "內部循環量不能相加成外氣",
+      "回流不是引入室外空氣",
+      "玻璃面積不能代替路徑與流量",
+      "正確：依流向判定沒有跨越外皮"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 34：雙層表皮氣流模式及腔體物理",
+        "url": "https://www.iea-shc.org/Data/Sites/1/publications/Task34-Double_Skin_Facades_A_Literature_Review1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2260",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2260,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "清晨空調還在供暖。外氣先通過日照加熱的夾層，再進入送風系統，何種條件最能支持預熱節能？",
+    "options": [
+      "在需要供暖時腔體出口比外氣暖，且須計入相關風機與控制消耗",
+      "腔體出口比外氣冷，且排到室外",
+      "外皮玻璃有顏色但無進氣路徑",
+      "進風溫度較高但流量為零"
+    ],
+    "answer": 0,
+    "solution": "預熱節能取決於有實際送風量且有可用溫升，並且當時確有供暖需求。若使用風機或風閥，還要將運轉耗電和其他負荷變化一起納入整體比較。",
+    "explanation": "預熱節能取決於有實際送風量且有可用溫升，並且當時確有供暖需求。若使用風機或風閥，還要將運轉耗電和其他負荷變化一起納入整體比較。",
+    "optionExplanations": [
+      "正確：溫升可減少新風加熱且不漏算輔機",
+      "沒有供暖可利用的空氣",
+      "不能單由玻璃顏色推斷",
+      "零流量就沒有送風顯熱收益"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 44：Responsive Building Elements，雙層表皮與熱平衡",
+        "url": "https://iea-ebc.org/Data/publications/EBC_Annex_44_SotAr_RBE_Vol_2A.pdf#page=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2261",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2261,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "同一立面全年分三種模式試算。哪種做法能避免把晴天的夾層預熱效益錯算成全年的節能？",
+    "options": [
+      "只累計溫升而不判斷當時冷暖需求",
+      "以逐時天氣和實際切換條件計算全年能耗",
+      "取晴日正午的最高腔溫乘全年時數",
+      "用單一冬日測量代表夏冬工況"
+    ],
+    "answer": 1,
+    "solution": "日射、室外溫度與風況隨時變動，冷暖需求和風閥狀態也會改變。逐時比較才有機會看出預熱、夏季排熱或停用何時有利，不能將特定有利時段的測量外推全年。",
+    "explanation": "日射、室外溫度與風況隨時變動，冷暖需求和風閥狀態也會改變。逐時比較才有機會看出預熱、夏季排熱或停用何時有利，不能將特定有利時段的測量外推全年。",
+    "optionExplanations": [
+      "同一溫升在供暖與冷房情境作用不同",
+      "正確：根據逐時氣象與具體控制求和",
+      "極值不能代表全年",
+      "季節運轉目的不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 44：Responsive Building Elements，雙層表皮與熱平衡",
+        "url": "https://iea-ebc.org/Data/publications/EBC_Annex_44_SotAr_RBE_Vol_2A.pdf#page=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2262",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2262,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "送風型雙層帷幕在某時段的乾空氣流量為 0.8 kg/s，夾層使送風自 12°C 升到 17°C。取定壓比熱 1.0 kJ/(kg·K)，忽略濕度，顯熱預熱功率約為多少？",
+    "options": [
+      "9.6 kW",
+      "13.6 kW",
+      "4 kW",
+      "5 kW"
+    ],
+    "answer": 2,
+    "solution": "以送風跨越夾層前後的溫差計算，流量乘比熱乘五度得每秒四千焦耳，也就是四千瓦。這是此時段顯熱收益，尚未扣掉風機耗電，也不包含潛熱或建築全年效益。",
+    "explanation": "以送風跨越夾層前後的溫差計算，流量乘比熱乘五度得每秒四千焦耳，也就是四千瓦。這是此時段顯熱收益，尚未扣掉風機耗電，也不包含潛熱或建築全年效益。",
+    "optionExplanations": [
+      "用入口溫度代替溫差",
+      "用出口溫度代替溫差",
+      "正確：0.8 乘 1.0 乘 5 得 4 kW",
+      "遺漏質量流量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 44：Responsive Building Elements，雙層表皮與熱平衡",
+        "url": "https://iea-ebc.org/Data/publications/EBC_Annex_44_SotAr_RBE_Vol_2A.pdf#page=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2263",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2263,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "在夏季室外空氣幕模式下，進口 30°C、排出口 42°C，質量流量 0.25 kg/s。以比熱 1.0 kJ/(kg·K) 估算且不計潛熱，哪一項報告敘述對？",
+    "options": [
+      "室內冷房必然省 3 kW",
+      "氣流帶走 10.5 kW 顯熱",
+      "氣流帶走 7.5 kW 顯熱",
+      "氣流由腔體帶走約 3 kW 顯熱，不能直接當作室內冷房節省"
+    ],
+    "answer": 3,
+    "solution": "出口與入口溫差是十二度，乘以流量與比熱得三千瓦的氣流顯熱變化。室內負荷還受到窗面傳熱及透射日射等因素左右，須與有意義的基準比較後才能談冷房節省。",
+    "explanation": "出口與入口溫差是十二度，乘以流量與比熱得三千瓦的氣流顯熱變化。室內負荷還受到窗面傳熱及透射日射等因素左右，須與有意義的基準比較後才能談冷房節省。",
+    "optionExplanations": [
+      "腔體顯熱移除不等同室內冷負荷差",
+      "錯用出口溫度",
+      "錯用入口溫度",
+      "正確：流量、溫差與物理邊界均正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 44：Responsive Building Elements，雙層表皮與熱平衡",
+        "url": "https://iea-ebc.org/Data/publications/EBC_Annex_44_SotAr_RBE_Vol_2A.pdf#page=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2264",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2264,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "懸在空腔中的深色百葉能降低室內直射日光，但夏季夾層溫度卻變高。哪個說明最合理？",
+    "options": [
+      "百葉吸收了部分短波日射，經對流與長波輻射向周圍放熱",
+      "百葉擋光表示腔內沒有任何熱源",
+      "腔溫升高只可能由空調供暖造成",
+      "可見眩光下降就保證冷房負荷同幅下降"
+    ],
+    "answer": 0,
+    "solution": "百葉遮擋直射也可能吸收日射能量，變熱後和玻璃及空氣交換熱量。照度和眩光改善不代表熱被完全排除，還要看吸收位置、排熱效果及向室內傳遞的熱量。",
+    "explanation": "百葉遮擋直射也可能吸收日射能量，變熱後和玻璃及空氣交換熱量。照度和眩光改善不代表熱被完全排除，還要看吸收位置、排熱效果及向室內傳遞的熱量。",
+    "optionExplanations": [
+      "正確：可見光控制與腔內熱平衡並不矛盾",
+      "吸收的太陽能可成為腔內熱源",
+      "太陽輻射也可升高腔溫",
+      "兩種物理量與評估目標不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 44：Responsive Building Elements，雙層表皮與熱平衡",
+        "url": "https://iea-ebc.org/Data/publications/EBC_Annex_44_SotAr_RBE_Vol_2A.pdf#page=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2265",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2265,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "將同組百葉從內皮旁移到外皮旁後，業主想知道冷房會不會下降。哪種比較較能回答？",
+    "options": [
+      "只比較室外氣溫平均值",
+      "同日射及開口工況下比較透射、內皮表面溫度與進入室內的總熱量",
+      "只比較外層玻璃的顏色",
+      "只比較百葉是否位於夾層"
+    ],
+    "answer": 1,
+    "solution": "百葉位置會改變日射能量吸收後的對流及輻射分配。固定邊界條件並比較進室內的總熱量才能對應冷房問題，腔溫或百葉位置本身都不是冷房負荷的直接代理。",
+    "explanation": "百葉位置會改變日射能量吸收後的對流及輻射分配。固定邊界條件並比較進室內的總熱量才能對應冷房問題，腔溫或百葉位置本身都不是冷房負荷的直接代理。",
+    "optionExplanations": [
+      "忽略了遮陽後的傳熱與日射",
+      "正確：量測與比較項目直接指向熱得",
+      "顏色不能包含氣流和長波交換",
+      "位置是變因不是結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 44：Responsive Building Elements，雙層表皮與熱平衡",
+        "url": "https://iea-ebc.org/Data/publications/EBC_Annex_44_SotAr_RBE_Vol_2A.pdf#page=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2266",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2266,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "自動控制把夏季外排模式的風閥開度由 30% 調到 60%。為什麼不應把換氣量直接乘二？",
+    "options": [
+      "只要開度加倍，壓差必定恆定且流量等比",
+      "因為開口尺寸和流量完全無關",
+      "開度、有效通風截面、流動阻力與兩端壓差不一定線性對應",
+      "開度百分比等於風速百分比"
+    ],
+    "answer": 2,
+    "solution": "風閥標示的開度不一定代表同百分比的有效通風面積。夾層與兩端開口共同形成阻力，且壓差隨風或熱浮力變動；應用特性曲線和壓力條件或現場量測判斷。",
+    "explanation": "風閥標示的開度不一定代表同百分比的有效通風面積。夾層與兩端開口共同形成阻力，且壓差隨風或熱浮力變動；應用特性曲線和壓力條件或現場量測判斷。",
+    "optionExplanations": [
+      "前提不成立且仍須看有效面積",
+      "開口仍是流阻網絡的一部分",
+      "正確：同時考量幾何、阻力及驅動力",
+      "開度的位置尺度不是風速"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 34：雙層表皮氣流模式及腔體物理",
+        "url": "https://www.iea-shc.org/Data/Sites/1/publications/Task34-Double_Skin_Facades_A_Literature_Review1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2267",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2267,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "同一款雙層帷幕分別做成每層獨立腔與跨多層相通腔。哪個參數在浮力模型中應重新設定？",
+    "options": [
+      "一律採大樓總高度",
+      "永遠採單片玻璃的寬度",
+      "保持相同，不論隔板是否切斷氣流",
+      "實際連通流路的有效高差與分段阻力"
+    ],
+    "answer": 3,
+    "solution": "高度要對應真正能連通的流路，而非照圖面外觀選取整棟樓高度。改成分段腔會改變進出口高差和阻力，跨層連通另須依實際開口及控制情況仔細建模。",
+    "explanation": "高度要對應真正能連通的流路，而非照圖面外觀選取整棟樓高度。改成分段腔會改變進出口高差和阻力，跨層連通另須依實際開口及控制情況仔細建模。",
+    "optionExplanations": [
+      "分層時整樓高度會高估",
+      "水平方向玻璃寬度不是流路高差",
+      "隔板可能根本改變流路",
+      "正確：符合浮力驅動壓差採用的流路"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 34：雙層表皮氣流模式及腔體物理",
+        "url": "https://www.iea-shc.org/Data/Sites/1/publications/Task34-Double_Skin_Facades_A_Literature_Review1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2268",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2268,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "設定穩態冬季模型時，外氣很乾，但室內潮氣可能進入空腔。若要判斷外皮內側是否凝結，哪兩個量應在該面附近對照？",
+    "options": [
+      "外皮內側表面溫度與鄰近腔氣露點",
+      "室內設定溫度與室外露點一律直接相比",
+      "腔內平均相對濕度與百葉長度",
+      "玻璃總厚度與送風流量"
+    ],
+    "answer": 0,
+    "solution": "凝結由近接空氣水氣狀態及被接觸表面的溫度共同決定。外皮內面可能比腔內空氣冷，而且腔內露點可能由室內滲氣改變，應比較局部條件而不是任取室內外平均。",
+    "explanation": "凝結由近接空氣水氣狀態及被接觸表面的溫度共同決定。外皮內面可能比腔內空氣冷，而且腔內露點可能由室內滲氣改變，應比較局部條件而不是任取室內外平均。",
+    "optionExplanations": [
+      "正確：表溫低於局部露點才有該面凝結風險",
+      "用了不同位置且不是玻璃表溫",
+      "相對濕度單獨不能定表面結露",
+      "兩者不是表溫與露點的判據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 44：Responsive Building Elements，雙層表皮與熱平衡",
+        "url": "https://iea-ebc.org/Data/publications/EBC_Annex_44_SotAr_RBE_Vol_2A.pdf#page=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2269",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2269,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "南向幕牆測得風向轉變時夾層上口偶爾進氣。為了確認運轉模式，下一次試驗最應同步記錄什麼？",
+    "options": [
+      "只看建築剖面上原設計箭頭",
+      "兩端氣流方向、風況與各開口狀態",
+      "只記上口的無方向平均風速",
+      "只記昨日日射總量"
+    ],
+    "answer": 1,
+    "solution": "自然驅動的腔流可能受風壓及浮力競合而改變，完工箭頭只是設計意圖。同步量測有方向的氣流及風況，並核對風閥開關，才能分辨倒流還是控制模式切換。",
+    "explanation": "自然驅動的腔流可能受風壓及浮力競合而改變，完工箭頭只是設計意圖。同步量測有方向的氣流及風況，並核對風閥開關，才能分辨倒流還是控制模式切換。",
+    "optionExplanations": [
+      "箭頭不能代替現地驗證",
+      "正確：能辨識氣流方向並追查驅動與控制",
+      "絕對值平均掩蓋倒流",
+      "不能連結倒流發生時刻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 34：雙層表皮氣流模式及腔體物理",
+        "url": "https://www.iea-shc.org/Data/Sites/1/publications/Task34-Double_Skin_Facades_A_Literature_Review1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2270",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2270,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "概念設計已有每時段的腔溫，但無風速資料；顧問卻要估算風機耗電與室內新風。還缺什麼關鍵資訊？",
+    "options": [
+      "最熱時的腔溫再取一次",
+      "只要提高腔溫紀錄到每秒即可",
+      "進排氣路徑、兩端實際流量，以及風機運轉資料",
+      "玻璃表面平均顏色"
+    ],
+    "answer": 2,
+    "solution": "腔溫只描述熱狀態，無法說明空氣走向與室內外交換量。要拆分通風效益和耗能，還要有質量流量、室內外流路與風機功率或性能曲線及時程。",
+    "explanation": "腔溫只描述熱狀態，無法說明空氣走向與室內外交換量。要拆分通風效益和耗能，還要有質量流量、室內外流路與風機功率或性能曲線及時程。",
+    "optionExplanations": [
+      "新增單一溫度仍無法推導流路",
+      "提高頻率不能補上缺少的物理量",
+      "正確：能據此界定新風與風機耗能",
+      "不提供氣流或耗能依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 34：雙層表皮氣流模式及腔體物理",
+        "url": "https://www.iea-shc.org/Data/Sites/1/publications/Task34-Double_Skin_Facades_A_Literature_Review1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2271",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2271,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "兩個方案的中央玻璃 U 值相同，但一個具有可通風空腔和內置可調百葉。如何評估冷房負荷差？",
+    "options": [
+      "只要 U 相同就直接判定全年相同",
+      "比較玻璃重量即可",
+      "把較厚玻璃視為零日射得熱",
+      "加入系統日射得熱、腔流及遮陽控制，與相同室內條件的基準比較"
+    ],
+    "answer": 3,
+    "solution": "U 值反映測試條件下由溫差造成的傳熱，不能取代日射得熱或夾層通風效果。全系統比較須納入透光遮陽、控制狀態，以及相同使用條件下的實際得熱。",
+    "explanation": "U 值反映測試條件下由溫差造成的傳熱，不能取代日射得熱或夾層通風效果。全系統比較須納入透光遮陽、控制狀態，以及相同使用條件下的實際得熱。",
+    "optionExplanations": [
+      "同一 U 值不保證同一日射與氣流",
+      "玻璃重量不是冷負荷指標",
+      "厚度不等於阻絕全部日射",
+      "正確：分開溫差與太陽得熱、且比較條件一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 44：Responsive Building Elements，雙層表皮與熱平衡",
+        "url": "https://iea-ebc.org/Data/publications/EBC_Annex_44_SotAr_RBE_Vol_2A.pdf#page=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2272",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2272,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "室外正值高露點，冷房運轉中。控制器想直接把較涼的外氣經帷幕引進室內，還應評估什麼？",
+    "options": [
+      "外氣含濕與潛熱負荷，並判斷室內空氣品質及引入條件",
+      "只看乾球較低就全開",
+      "不看氣流方向，只看玻璃內側溫度",
+      "將腔內流量全算為免除濕的冷量"
+    ],
+    "answer": 0,
+    "solution": "乾球較低不代表引入的空氣可無負擔地冷卻室內；潮濕外氣可能增加除濕與結露風險。對照外氣含濕與室內要求，再決定是引進室內或僅讓室外空氣掃過夾層。",
+    "explanation": "乾球較低不代表引入的空氣可無負擔地冷卻室內；潮濕外氣可能增加除濕與結露風險。對照外氣含濕與室內要求，再決定是引進室內或僅讓室外空氣掃過夾層。",
+    "optionExplanations": [
+      "正確：納入空氣濕度和實際引入限制",
+      "忽略潛熱和濕度風險",
+      "無法確認新風來源或品質",
+      "引入潮濕空氣不一定提供淨冷卻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 44：Responsive Building Elements，雙層表皮與熱平衡",
+        "url": "https://iea-ebc.org/Data/publications/EBC_Annex_44_SotAr_RBE_Vol_2A.pdf#page=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2273",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2273,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "以兩套雙層帷幕模型比較自然氣流，兩者總進氣口面積相同。一套下口大但上口特別小。何以不能判斷風量相同？",
+    "options": [
+      "穩態時流出量可以長期小於流入量而不影響腔體",
+      "進、出流阻依各開口及壓差分配，小上口仍可能限制整體流量",
+      "只要進氣口相等，排出口尺寸無關",
+      "上口縮小則流量必然變大"
+    ],
+    "answer": 1,
+    "solution": "整條氣流路徑的阻力需把入口、腔體和出口一起處理。在簡化的穩態質量守恆下，進流等於出流，仍可能受特別狹小的出口限制；相同入口不代表相同運轉流量。",
+    "explanation": "整條氣流路徑的阻力需把入口、腔體和出口一起處理。在簡化的穩態質量守恆下，進流等於出流，仍可能受特別狹小的出口限制；相同入口不代表相同運轉流量。",
+    "optionExplanations": [
+      "穩態不能持續累積質量",
+      "正確：將各段流阻和壓差視為一個系統",
+      "出口也是流阻之一",
+      "可能局部速度改變，不代表總流量增加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 34：雙層表皮氣流模式及腔體物理",
+        "url": "https://www.iea-shc.org/Data/Sites/1/publications/Task34-Double_Skin_Facades_A_Literature_Review1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2274",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2274,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "對照兩個同規格分段空腔，上午一個被鄰棟遮蔭，另一個受日照。怎樣運用量測才不會把差異誤認為產品效率？",
+    "options": [
+      "將受蔭棟當成兩者共同的日射值",
+      "夾層溫度高的直接列為節能較好",
+      "同步記錄各測段有效日射、風況與控制狀態，再以邊界條件校正比較",
+      "只選互不相同的最熱時點相減"
+    ],
+    "answer": 2,
+    "solution": "日射及遮蔭是夾層熱平衡的重要邊界，風壓與控制也會變動。若不在可比邊界下比較，溫差可能只代表測量時的環境差異，無法據此評出帷幕本身優劣。",
+    "explanation": "日射及遮蔭是夾層熱平衡的重要邊界，風壓與控制也會變動。若不在可比邊界下比較，溫差可能只代表測量時的環境差異，無法據此評出帷幕本身優劣。",
+    "optionExplanations": [
+      "忽略局部日射差別",
+      "溫度高不必然代表對建築有利",
+      "正確：把干擾因子與欲比較的設計效果分開",
+      "不同時段不能隔離干擾因子"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 34：雙層表皮氣流模式及腔體物理",
+        "url": "https://www.iea-shc.org/Data/Sites/1/publications/Task34-Double_Skin_Facades_A_Literature_Review1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2275",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2275,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雙層帷幕熱環境",
+    "question": "同一腔體某 30 分鐘送風預熱功率近似為 6 kW，該段風機電功率 0.4 kW。不比較熱源效率時，報告應列哪兩個量？",
+    "options": [
+      "6 kWh 顯熱預熱；0.4 kWh 風機電耗",
+      "3 kWh 顯熱預熱；0.40 kWh 風機電耗",
+      "6 kWh 顯熱預熱；0.20 kWh 風機電耗",
+      "3 kWh 顯熱預熱；0.20 kWh 風機電耗"
+    ],
+    "answer": 3,
+    "solution": "電功率與熱功率都要乘零點五小時得到各自的能量，得到三千瓦時熱量與零點二千瓦時電耗。熱量與電力不可任意相減就宣稱省電，還須知道原加熱系統的效率。",
+    "explanation": "電功率與熱功率都要乘零點五小時得到各自的能量，得到三千瓦時熱量與零點二千瓦時電耗。熱量與電力不可任意相減就宣稱省電，還須知道原加熱系統的效率。",
+    "optionExplanations": [
+      "兩項皆未乘運轉時間",
+      "只有熱量乘半小時",
+      "只有電耗乘半小時",
+      "正確：功率乘半小時並分列熱量與電力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 44：Responsive Building Elements，雙層表皮與熱平衡",
+        "url": "https://iea-ebc.org/Data/publications/EBC_Annex_44_SotAr_RBE_Vol_2A.pdf#page=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2734",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2734,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "工地主任拿到一份個人承裝技工工作證，能否據此把持證者本人登錄為本規則的下水道承裝商？",
+    "options": [
+      "不能，承裝商是符合資格且有營業許可的公司或商號",
+      "可以，工作證與營業許可效力相同",
+      "可以，工作證只要登在施工日誌上即可",
+      "不能，而且只能由股份有限公司承裝"
+    ],
+    "answer": 0,
+    "solution": "第2條規範的是承攬用戶排水裝修業務的公司或商號，須符合資格並取得承裝商的營業許可。自然人持有技工工作證是不同層級的身分文件，不能單憑該證把個人視為已獲營業許可。",
+    "explanation": "第2條規範的是承攬用戶排水裝修業務的公司或商號，須符合資格並取得承裝商的營業許可。自然人持有技工工作證是不同層級的身分文件，不能單憑該證把個人視為已獲營業許可。",
+    "optionExplanations": [
+      "正確：區分營業主體與個人證件",
+      "類型與核准目的不同",
+      "施工紀錄不是營業許可",
+      "商號並未被排除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第2條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2735",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2735,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "受僱者拿出訓練單位發的出席時數表，尚未參加或通過測驗。此資料符合第3條的訓練合格定義嗎？",
+    "options": [
+      "不符合，但由監造簽收就能取代測驗",
+      "不符合，還需經測驗合格並領有合格證書",
+      "符合，有出席紀錄即可",
+      "符合，由雇主補上用印即可"
+    ],
+    "answer": 1,
+    "solution": "第3條並非單靠出席次數來認定合格。當事人須參加中央主管機關或受委託單位辦理的訓練，通過測驗並領取合格證書；出席證明只能說明參訓，不能取代合格資格文件。",
+    "explanation": "第3條並非單靠出席次數來認定合格。當事人須參加中央主管機關或受委託單位辦理的訓練，通過測驗並領取合格證書；出席證明只能說明參訓，不能取代合格資格文件。",
+    "optionExplanations": [
+      "監造簽收不是訓練機關核證",
+      "正確：同時具備測驗與證書才吻合",
+      "把參訓等同合格",
+      "雇主用印不能證明法定測驗合格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第3條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2736",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2736,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "擬設立的承裝商資本額120萬元，負責人有承裝技工資格且將自任專任，另依法聘一名合格專任。單就第4條是否符合？",
+    "options": [
+      "不符合，資本額須150萬元",
+      "符合，但資本額條件只在未聘技工時適用",
+      "符合，負責人能計入兩名專任且資本額達門檻",
+      "不符合，負責人不能算在兩名內"
+    ],
+    "answer": 2,
+    "solution": "第4條要求資本額至少新臺幣100萬元並有兩名以上專任承裝技工，合格負責人可自行擔任其一。題設120萬元已達標，負責人加另一人為兩名；這只確認設立條件之一部分，不能據此逕行營業。",
+    "explanation": "第4條要求資本額至少新臺幣100萬元並有兩名以上專任承裝技工，合格負責人可自行擔任其一。題設120萬元已達標，負責人加另一人為兩名；這只確認設立條件之一部分，不能據此逕行營業。",
+    "optionExplanations": [
+      "誤抬高資本額門檻",
+      "資本額與人數須同時符合",
+      "正確：120大於等於100且一加一為二",
+      "法律明許合格負責人自任"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第4條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2737",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2737,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "公司平時工程量穩定，想把其中一個專任承裝技工缺額長期用反覆簽訂的定期勞動契約補足。只看第5條第1項，這個做法如何判斷？",
+    "options": [
+      "合規，因技工沒有受聘別家",
+      "合規，只要契約相加超過一年",
+      "不合規，但把定期契約交業主簽認即可補正",
+      "不合規則，專任技工應是繼續性從業，不能為定期契約勞工"
+    ],
+    "answer": 3,
+    "solution": "第5條第1項同時要求只專任一家承裝商及為繼續性從業人員，並明定不得為定期契約勞工。是否身兼別家是另一項審查，不能用沒有兼任或累計聘期較長來替代僱用型態條件。",
+    "explanation": "第5條第1項同時要求只專任一家承裝商及為繼續性從業人員，並明定不得為定期契約勞工。是否身兼別家是另一項審查，不能用沒有兼任或累計聘期較長來替代僱用型態條件。",
+    "optionExplanations": [
+      "只處理一人一商而未處理契約型態",
+      "並無累計一年即符合的規定",
+      "業主簽認不改變勞動契約屬性",
+      "正確：具繼續性及非定期是獨立條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第5條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2738",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2738,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "題設時間為118年1月，已跨過112年11月3日修正施行起五年的過渡期。技工持110年訓練合格證書但從未回訓，公司擬聘他為專任。應先確認哪項資格？",
+    "options": [
+      "最近五年內的回訓合格證明",
+      "換發身分證即可",
+      "只檢附原合格證書，不需回訓",
+      "由公司安排自辦課程並出具出席證明即可"
+    ],
+    "answer": 0,
+    "solution": "第5條的回訓規定對原訓練合格逾五年者，要求取得最近五年內的回訓合格證明。題設已跨過自112年11月3日起五年的過渡期，且原證距118年已逾五年，不能只拿舊證擔任專任。",
+    "explanation": "第5條的回訓規定對原訓練合格逾五年者，要求取得最近五年內的回訓合格證明。題設已跨過自112年11月3日起五年的過渡期，且原證距118年已逾五年，不能只拿舊證擔任專任。",
+    "optionExplanations": [
+      "正確：另須通過合規回訓並證明",
+      "身分證不是回訓證明",
+      "忽略證書逾五年及過渡期",
+      "公司自辦證明不等於訓練機關合格證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第5條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2739",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2739,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "承裝技工的回訓合格證明遺失，但地方發的技工工作證仍在。就這次遺失的文件，向何機關申請補發？",
+    "options": [
+      "工作場所所在的勞檢單位",
+      "中央主管機關",
+      "原工作證發證的地方主管機關",
+      "社區管理委員會"
+    ],
+    "answer": 1,
+    "solution": "第6條處理原訓練合格證書及回訓合格證明的遺失或毀損，補發窗口是中央主管機關。不同機關發出的營業證冊與技工工作證，適用另一補發條文；應先認清本題遺失的是回訓合格證明。",
+    "explanation": "第6條處理原訓練合格證書及回訓合格證明的遺失或毀損，補發窗口是中央主管機關。不同機關發出的營業證冊與技工工作證，適用另一補發條文；應先認清本題遺失的是回訓合格證明。",
+    "optionExplanations": [
+      "不是條文指定窗口",
+      "正確：符合訓練資格證件的補發分工",
+      "混淆回訓證明與工作證",
+      "沒有行政核發權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第6條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2740",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2740,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "從未有自來水管承裝資格的新公司準備走一般設立程序。依法核發的下水道承裝商籌設許可文件效期多久？",
+    "options": [
+      "一年",
+      "五年",
+      "六個月",
+      "三個月"
+    ],
+    "answer": 2,
+    "solution": "第7條第3項規定地方主管機關核發的籌設許可文件效期六個月。籌設許可僅是辦理後續登記的前階段，不是第14條的營業許可證書；不同階段的文件不能套用同一屆滿日期。",
+    "explanation": "第7條第3項規定地方主管機關核發的籌設許可文件效期六個月。籌設許可僅是辦理後續登記的前階段，不是第14條的營業許可證書；不同階段的文件不能套用同一屆滿日期。",
+    "optionExplanations": [
+      "規定並非一年期",
+      "五年是營業許可證書而非籌設",
+      "正確：正確辨認籌設許可效期",
+      "將有效時間縮短"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第7條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2741",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2741,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "一般新設承裝商已拿到籌設許可，打算等第一個建案接洽完成再辦公司登記。登記時間應如何控制？",
+    "options": [
+      "先做完第一案再登記",
+      "等營業許可核發後辦妥",
+      "只要許可到期前開始填登記申請表",
+      "在籌設許可有效期限內辦妥"
+    ],
+    "answer": 3,
+    "solution": "第8條要求取得籌設許可的申請人，在許可有效期限內完成公司或商業登記。它對應的是登記完成這個節點，不只是填表或內部開案；完成後才進入一般路徑的營業許可申請程序。",
+    "explanation": "第8條要求取得籌設許可的申請人，在許可有效期限內完成公司或商業登記。它對應的是登記完成這個節點，不只是填表或內部開案；完成後才進入一般路徑的營業許可申請程序。",
+    "optionExplanations": [
+      "開工或結案都不延長窗口",
+      "倒置一般設立程序",
+      "填表不等於完成登記",
+      "正確：注意期限內須辦妥"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第8條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2742",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2742,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "一般新設下水道承裝商已完成公司登記。要依第9條辦理營業許可，六個月窗口從何時起算？",
+    "options": [
+      "從辦妥公司或商業登記起",
+      "從第一個承攬契約起",
+      "從負責人筆試合格起",
+      "從首次獲得籌設許可起"
+    ],
+    "answer": 0,
+    "solution": "第9條採兩段申請，一般新設者須在公司或商業登記辦妥後六個月內，向地方主管機關申請營業許可。第7條籌設許可自己的六個月有效期是另一回事，不能把兩個起算點併成一個。",
+    "explanation": "第9條採兩段申請，一般新設者須在公司或商業登記辦妥後六個月內，向地方主管機關申請營業許可。第7條籌設許可自己的六個月有效期是另一回事，不能把兩個起算點併成一個。",
+    "optionExplanations": [
+      "正確：以登記完成作為本階段起點",
+      "承攬契約不是起點且可能尚不能營業",
+      "個人考試不是公司申請起算事件",
+      "混淆籌設有效期和營業申請窗口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第9條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2743",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2743,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "有自來水管承裝營業許可的公司符合第4條，走第10條途徑取得下水道營業證書、手冊及工作證，但公司登記尚未變更。可否立刻承裝？",
+    "options": [
+      "不可，且此路徑必須另設新公司",
+      "不可，還要完成公司或商業變更登記",
+      "可以，憑自來水管承裝許可即可",
+      "可以，因已取下水道營業證冊就足夠"
+    ],
+    "answer": 1,
+    "solution": "第10條為已有自來水管營業許可者設不同申請途徑，但規則仍要求領取下水道的許可證書、工程手冊和工作證並完成公司或商業變更登記後，才可辦理承裝；兩項程序均須完成。",
+    "explanation": "第10條為已有自來水管營業許可者設不同申請途徑，但規則仍要求領取下水道的許可證書、工程手冊和工作證並完成公司或商業變更登記後，才可辦理承裝；兩項程序均須完成。",
+    "optionExplanations": [
+      "可由符合條件的既有承裝商申請",
+      "正確：變更登記是尚缺的開業條件",
+      "自來水管許可不能通用代替",
+      "漏掉登記變更"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第10條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2744",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2744,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "承裝商遷址到另一縣市，遷入地主管機關已准變更營業許可。依第11條，機關還應做什麼？",
+    "options": [
+      "只通知遷入地公所",
+      "請技工個別申請重新籌設",
+      "通知遷出地直轄市或縣市主管機關",
+      "一律限期停業直到中央再核准"
+    ],
+    "answer": 2,
+    "solution": "第11條列出了跨市縣遷址和其他變更的登記與許可程序，並專對跨轄遷移要求作成核准的主管機關通知原遷出地主管機關。這是兩地的行政銜接，不是要求改由中央核准。",
+    "explanation": "第11條列出了跨市縣遷址和其他變更的登記與許可程序，並專對跨轄遷移要求作成核准的主管機關通知原遷出地主管機關。這是兩地的行政銜接，不是要求改由中央核准。",
+    "optionExplanations": [
+      "只通知遷入端漏掉遷出端銜接",
+      "技工不是商號籌設的申請人",
+      "正確：符合跨轄變更許可後的通知義務",
+      "條文未要求中央再核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第11條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2745",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2745,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "同一獨資下水道承裝商號讓原負責人退出，由另一人接任。其營業許可和籌設許可如何處理？",
+    "options": [
+      "只按公司更換負責人辦變更營業許可",
+      "只換發技工工作證",
+      "只重辦籌設許可不辦營業許可",
+      "須重新申請籌設許可及營業許可"
+    ],
+    "answer": 3,
+    "solution": "第12條對獨資商號負責人更換另設規則：兩種許可都須重新申請。它不同於第11條的公司或合夥組織更換負責人，不能看見名稱仍與原來一樣，就把獨資案也只視為變更許可。",
+    "explanation": "第12條對獨資商號負責人更換另設規則：兩種許可都須重新申請。它不同於第11條的公司或合夥組織更換負責人，不能看見名稱仍與原來一樣，就把獨資案也只視為變更許可。",
+    "optionExplanations": [
+      "把公司或合夥規定套給獨資",
+      "個人工作證不能替代商號申請",
+      "少了營業許可仍不完整",
+      "正確：兩階段都要重新申請"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第12條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2746",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2746,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "變更營業許可申請資料少了必備證明，機關確認書件不符合規定。依第13條的正常處理順序為何？",
+    "options": [
+      "通知限期補正，逾期不補或未補完則駁回",
+      "收件隨即免審許可",
+      "第一個缺件一律立即駁回",
+      "只要補任一文件就必須核准"
+    ],
+    "answer": 0,
+    "solution": "第13條要求地方主管機關審查書件不合規定時先給限期補正機會；只有逾期不補正或補正沒有完成，才駁回申請。審查的是整套必備書件是否已補正，不是曾經回覆一次就等同通過。",
+    "explanation": "第13條要求地方主管機關審查書件不合規定時先給限期補正機會；只有逾期不補正或補正沒有完成，才駁回申請。審查的是整套必備書件是否已補正，不是曾經回覆一次就等同通過。",
+    "optionExplanations": [
+      "正確：符合先補正再駁回的順序",
+      "書件問題不能無條件免審",
+      "忽略法定限期補正環節",
+      "補正必須完成而不是任補一項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第13條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2747",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2747,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "承裝商的營業許可證書快到五年效期，會計想準備正常換發的文件。哪份是第14條明列的證明？",
+    "options": [
+      "下水道設備配置圖",
+      "最近一期完稅證明",
+      "最近一次工地驗收照片",
+      "全員回訓的簽到表"
+    ],
+    "answer": 1,
+    "solution": "第14條對正常換發規定應在屆滿前三個月內向原發證機關提出，書件包括申請書、最近一期完稅證明和原營業許可證書。工地資料或訓練出席是不同目的的證據，不能用來替代近期完稅證明。",
+    "explanation": "第14條對正常換發規定應在屆滿前三個月內向原發證機關提出，書件包括申請書、最近一期完稅證明和原營業許可證書。工地資料或訓練出席是不同目的的證據，不能用來替代近期完稅證明。",
+    "optionExplanations": [
+      "設備圖用於工程審查而非本題換照",
+      "正確：是本項明列換發附件",
+      "工程照片不是換發清單的一項",
+      "訓練資料不替代完稅文件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第14條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2748",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2748,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "承裝商登記仍正常，但承辦工程手冊破損無法辨讀。哪個是第15條的補發窗口？",
+    "options": [
+      "完工建案所在地公所",
+      "工地的監造單位",
+      "原發證的直轄市或縣市主管機關",
+      "中央主管機關的訓練單位"
+    ],
+    "answer": 2,
+    "solution": "第15條把營業許可證書、工程手冊與技工工作證的遺失破損，交由原發證的直轄市或縣市主管機關補發。回訓證明的補發另屬第6條，本題文件是承裝商所領的工程手冊，不歸訓練端。",
+    "explanation": "第15條把營業許可證書、工程手冊與技工工作證的遺失破損，交由原發證的直轄市或縣市主管機關補發。回訓證明的補發另屬第6條，本題文件是承裝商所領的工程手冊，不歸訓練端。",
+    "optionExplanations": [
+      "原建案所在地不是指定依據",
+      "監造無發證與補發權",
+      "正確：向地方原發證者申請",
+      "把訓練文件程序套到手冊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第15條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2749",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2749,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "一家公司擬自行暫停承裝業務45天，不是終止營業。依第16條應如何處理？",
+    "options": [
+      "未滿六個月不用申請",
+      "立即以永久終止名義辦廢止且不可復業",
+      "只通知合作建築師即可",
+      "向原發證地方主管機關申請停業並繳交法定證冊"
+    ],
+    "answer": 3,
+    "solution": "第16條要求自行停業達三十日以上者申請停業，向原發證地方主管機關交回營業許可證書、工程手冊及技工工作證。45日已達門檻，暫時停業及第17條終止營業是不同的行政狀態。",
+    "explanation": "第16條要求自行停業達三十日以上者申請停業，向原發證地方主管機關交回營業許可證書、工程手冊及技工工作證。45日已達門檻，暫時停業及第17條終止營業是不同的行政狀態。",
+    "optionExplanations": [
+      "六個月不是本項判準",
+      "暫停並不必然終止營業",
+      "通知契約相對人不替代申請",
+      "正確：45日大於等於30日且需交證冊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第16條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2750",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2750,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "公司決議永久結束下水道承裝業務。就承裝營業許可，何者是第17條的要求？",
+    "options": [
+      "終止營業一個月內申請廢止並繳還所領證冊",
+      "終止後一年內申請復業即可",
+      "等營業許可證發滿五年再處理",
+      "只在企業網站公告停業"
+    ],
+    "answer": 0,
+    "solution": "第17條的重點是終止營業後一個月內向地方主管機關申請廢止並繳回營業證書、工程手冊及技工工作證。逾期未辦由主管機關逕行廢止等處理；它不等同第16條保留復業可能的暫停。",
+    "explanation": "第17條的重點是終止營業後一個月內向地方主管機關申請廢止並繳回營業證書、工程手冊及技工工作證。逾期未辦由主管機關逕行廢止等處理；它不等同第16條保留復業可能的暫停。",
+    "optionExplanations": [
+      "正確：時限及證冊處理都正確",
+      "復業規則不是終止營業處理",
+      "不能等證件自然失效才辦",
+      "公開公告不等於向主管機關申辦"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第17條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2751",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2751,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "專任承裝技工已離職，原雇主沒有依規定收回工作證並報請註銷。依第18條第三項，離職者可以做什麼？",
+    "options": [
+      "改向中央主管機關補發訓練證書以終結原工作證",
+      "附離職相關證明向地方主管機關報請註銷",
+      "自行把原證蓋章轉給新雇主",
+      "請業主在工地日誌刪去姓名代替"
+    ],
+    "answer": 1,
+    "solution": "第18條通常由承裝商在技工離職等情形收回工作證並於十五日內報主管機關註銷；承裝商未辦理時，有讓技工自行檢具離職相關證明報請地方主管機關註銷的途徑。工作證不能私下轉用。",
+    "explanation": "第18條通常由承裝商在技工離職等情形收回工作證並於十五日內報主管機關註銷；承裝商未辦理時，有讓技工自行檢具離職相關證明報請地方主管機關註銷的途徑。工作證不能私下轉用。",
+    "optionExplanations": [
+      "訓練證書與工作證程序不同",
+      "正確：是雇主未申報時的法定途徑",
+      "工作證不因私下蓋章轉用",
+      "施工日誌不同於工作證登記"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第18條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2752",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2752,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "因原技工工作證遭註銷，承裝商專任人數自當日起不足，仍有工程需續作。第19條容許在不足期間如何安排？",
+    "options": [
+      "可無限期以外委取代新聘專任",
+      "委託沒有承裝技工資格的現場班長即可",
+      "續作工程的專任工作可委由未受聘其他下水道承裝商的承裝技工擔任",
+      "任由另一承裝商的專任技工同時兼任"
+    ],
+    "answer": 2,
+    "solution": "第19條要求承裝商於專任人數不足之日起三個月內另聘，只有不足期間的繼續施工工程可按條文委由未受聘於其他下水道承裝商的承裝技工擔任，不能變成永久外包或由無資格者補位。",
+    "explanation": "第19條要求承裝商於專任人數不足之日起三個月內另聘，只有不足期間的繼續施工工程可按條文委由未受聘於其他下水道承裝商的承裝技工擔任，不能變成永久外包或由無資格者補位。",
+    "optionExplanations": [
+      "短期例外不消滅補足人數義務",
+      "受託者仍須是承裝技工",
+      "正確：符合工程續作和受託人條件",
+      "已有其他下水道承裝受聘者被排除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第19條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2753",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2753,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "地方主管機關發現承裝商未依第19條第一項按期另聘專任技工。僅就第20條明定的處理順序為何？",
+    "options": [
+      "發現即公開而不通知改善",
+      "只交由工地業主自行決定",
+      "在公司自行宣傳頁刊登就算完成",
+      "通知限期改善，逾期未改善時在中央指定網站公開違規"
+    ],
+    "answer": 3,
+    "solution": "第20條針對未按期補足專任等事由，應先由直轄市、縣市主管機關通知限期改善，屆期仍沒改善才在中央主管機關指定網站公開違規情事。題目考的是先給改善期與期滿公開的順序。",
+    "explanation": "第20條針對未按期補足專任等事由，應先由直轄市、縣市主管機關通知限期改善，屆期仍沒改善才在中央主管機關指定網站公開違規情事。題目考的是先給改善期與期滿公開的順序。",
+    "optionExplanations": [
+      "少了通知限期改善階段",
+      "主管機關有明定義務",
+      "這不是廠商自行挑選網站",
+      "正確：符合通知改善後公開的順序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第20條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2754",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2754,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "同一件變更營業許可案要換發一份營業許可證書、一份承辦工程手冊和兩份技工工作證；不適用免繳，依第21條審查費及證冊費合計多少？",
+    "options": [
+      "2,800元",
+      "2,200元",
+      "800元",
+      "4,000元"
+    ],
+    "answer": 0,
+    "solution": "第21條本件是一次變更營業許可，審查費為2,000元；證冊費按份數，每份200元。題設共有一加一加二等於四份，證冊費800元，連同一次審查費總共2,800元。",
+    "explanation": "第21條本件是一次變更營業許可，審查費為2,000元；證冊費按份數，每份200元。題設共有一加一加二等於四份，證冊費800元，連同一次審查費總共2,800元。",
+    "optionExplanations": [
+      "正確：一次審查費加四份證冊費",
+      "僅計一份證冊費",
+      "漏掉審查費",
+      "沒有依題設份數乘200"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第21條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2755",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2755,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "一般新設承裝商提出籌設案，已附兩名技工的資格證明，但沒附兩人的受聘僱同意書。該如何處理？",
+    "options": [
+      "由負責人簽名即足夠",
+      "仍須補兩份受聘僱同意書",
+      "資格證明即可",
+      "等領到營業許可再交"
+    ],
+    "answer": 1,
+    "solution": "第7條第1項第3款分別要求受聘僱同意書及資格證明。資格文件說明個人是否符合技工條件，同意書則證明該人願受聘為申請人的專任技工。兩者不同，不能僅憑合格文件推定同意。",
+    "explanation": "第7條第1項第3款分別要求受聘僱同意書及資格證明。資格文件說明個人是否符合技工條件，同意書則證明該人願受聘為申請人的專任技工。兩者不同，不能僅憑合格文件推定同意。",
+    "optionExplanations": [
+      "負責人單方簽名不是個人同意",
+      "正確：同意與資格兩類缺一不可",
+      "合格不表示同意受聘",
+      "籌設時即須檢附"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第7條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2756",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2756,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "承裝商在同一縣市內遷址，核准變更公司登記後仍留原營業證冊，依法還須做何事？",
+    "options": [
+      "僅需通知技工",
+      "等下次換發五年證書一併辦",
+      "自核准變更登記日起三十日內申請變更營業許可並換發證冊",
+      "同縣市遷址不必申請"
+    ],
+    "answer": 2,
+    "solution": "第11條第1項第2款將同轄區遷址列為變更事由。辦妥變更登記只是第一階段，還應自登記主管機關核准之日起三十日內向所在地主管機關申請變更營業許可及換發相關證冊。",
+    "explanation": "第11條第1項第2款將同轄區遷址列為變更事由。辦妥變更登記只是第一階段，還應自登記主管機關核准之日起三十日內向所在地主管機關申請變更營業許可及換發相關證冊。",
+    "optionExplanations": [
+      "通知員工不是法定申辦",
+      "例行換照不能延後遷址變更",
+      "正確：同轄遷址及期限判斷均正確",
+      "同轄亦屬明文事由"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第11條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2757",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2757,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "承裝商未在有效期內申請換發證書，主張尚未收廢止通知所以證書仍有效。何者正確？",
+    "options": [
+      "原證自動延長三個月",
+      "須等收件才失效",
+      "原證永遠有效",
+      "原證屆滿即失效，機關另應廢止營業許可並通知登記主管機關"
+    ],
+    "answer": 3,
+    "solution": "第14條的逾期未申請或申請未獲核准，令原證書自期限屆滿失效。地方主管機關另應廢止營業許可並通知公司或商業登記主管機關，不能把後續公文到達或登記通知視為證書效期延長。",
+    "explanation": "第14條的逾期未申請或申請未獲核准，令原證書自期限屆滿失效。地方主管機關另應廢止營業許可並通知公司或商業登記主管機關，不能把後續公文到達或登記通知視為證書效期延長。",
+    "optionExplanations": [
+      "無自動延長規定",
+      "不以實際收通知作有效期起訖",
+      "營業許可證有五年期限",
+      "正確：區分屆滿與機關後續程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第14條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2758",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2758,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "承裝商人數不足後已補聘合格專任，何時向地方主管機關為新人申請工作證？",
+    "options": [
+      "自聘僱日起十五日內",
+      "從前技工離職日起三個月內只報姓名",
+      "等換發營業許可再辦",
+      "直接交給新人使用前任證件"
+    ],
+    "answer": 0,
+    "solution": "第19條將補聘專任與申請工作證分開。完成另聘之後，應自聘僱日起十五日內備妥申請書、受聘僱同意與各項資格文件，向所在地地方主管機關申請工作證。不能沿用離職者的個人工作證。",
+    "explanation": "第19條將補聘專任與申請工作證分開。完成另聘之後，應自聘僱日起十五日內備妥申請書、受聘僱同意與各項資格文件，向所在地地方主管機關申請工作證。不能沿用離職者的個人工作證。",
+    "optionExplanations": [
+      "正確：以新聘為起點且期限正確",
+      "混淆補聘期間和新人申證期間",
+      "不是等營業證書到期",
+      "工作證連結個人資格及聘僱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第19條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2759",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2759,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "承裝商未實際遷址，僅因政府調整門牌而換發證冊。依第21條有何收費規則？",
+    "options": [
+      "兩項均須加倍",
+      "得免繳審查費及證冊費",
+      "只能免審查費",
+      "只能免證冊費"
+    ],
+    "answer": 1,
+    "solution": "第21條第2項針對行政區域調整或門牌變更所致的證冊換發，允許免繳審查費與證冊費。題設不是業者自行遷址或自行改名；應分辨行政調整造成的換發和普通變更申請，不能一概套用通常收費。",
+    "explanation": "第21條第2項針對行政區域調整或門牌變更所致的證冊換發，允許免繳審查費與證冊費。題設不是業者自行遷址或自行改名；應分辨行政調整造成的換發和普通變更申請，不能一概套用通常收費。",
+    "optionExplanations": [
+      "沒有加倍規則",
+      "正確：兩項費用均涵蓋",
+      "漏掉證冊費",
+      "漏掉審查費"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第21條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2760",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2760,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "下水道排水設備承裝資格與管理",
+    "question": "兩張私人傳單對承裝技工回訓課程與費用說法不同。承裝商依第6條應核對誰發布的正式公告？",
+    "options": [
+      "承裝商自己",
+      "回訓學員自行公告",
+      "中央主管機關",
+      "個別工程定作人"
+    ],
+    "answer": 2,
+    "solution": "第6條第2項規定訓練機關、委託事項、課程、時數和費用由中央主管機關公告。受委託的訓練單位與負責依法發布公告的主管機關是不同角色，學員或廠商自行刊登的資訊不能代替正式公告。",
+    "explanation": "第6條第2項規定訓練機關、委託事項、課程、時數和費用由中央主管機關公告。受委託的訓練單位與負責依法發布公告的主管機關是不同角色，學員或廠商自行刊登的資訊不能代替正式公告。",
+    "optionExplanations": [
+      "企業自編資料不是法定公告",
+      "學員記錄無正式公告效力",
+      "正確：中央有法定公告責任",
+      "工程定作人不能自訂法定課程"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道用戶排水設備承裝商管理規則第6條（112/11/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070169&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2761",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2761,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築用戶排水行政程序",
+    "question": "以下四案均為架構與使用情形已確定的建築。就細則第18條，何案的下水道設備得依該條由原建築設計建築師併同設計？",
+    "options": [
+      "六層非供公眾使用新建建築",
+      "四層供公眾使用新建建築",
+      "既有兩層店面室內裝修案",
+      "五層非供公眾使用新建建築"
+    ],
+    "answer": 3,
+    "solution": "細則第18條同時限定五層以下、非供公眾使用及新建，才得適用由該建築物建築師一併設計的規定。五層正好在範圍內，但低樓層不足以取代用途與新建性質的另外兩項條件。",
+    "explanation": "細則第18條同時限定五層以下、非供公眾使用及新建，才得適用由該建築物建築師一併設計的規定。五層正好在範圍內，但低樓層不足以取代用途與新建性質的另外兩項條件。",
+    "optionExplanations": [
+      "六層已超出該條範圍",
+      "供公眾使用不符合用途限制",
+      "題設是既有裝修不是新建",
+      "正確：樓層用途新建三項皆符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "下水道用戶排水設備承裝商管理規則（民國 112/11/03 版；第22條自發布日施行）；下水道法施行細則（民國 96/06/05 版；第20條自發布日施行）。各題適用法源見解析。",
+    "explanationSources": [
+      {
+        "title": "下水道法施行細則第18條（96/06/05）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070059&flno=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2339",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2339,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "設備在接收樓板上做相同頻率兩次教學運轉，兩次均維持同一激振力幅 200 N，甲量得傳入樓板的同頻動力幅 50 N，乙為 20 N。只比較力傳遞率，乙相對甲減少多少個百分點？",
+    "options": [
+      "30 個百分點",
+      "15 個百分點",
+      "60 個百分點",
+      "10 個百分點"
+    ],
+    "answer": 1,
+    "solution": "將兩次傳入樓板的力分別除以共同的激振幅，可得傳遞率百分之二十五和百分之十。兩者相減是十五個百分點；若改問相對於甲減少的百分比，才會以兩者差再除以甲的傳遞率。",
+    "explanation": "將兩次傳入樓板的力分別除以共同的激振幅，可得傳遞率百分之二十五和百分之十。兩者相減是十五個百分點；若改問相對於甲減少的百分比，才會以兩者差再除以甲的傳遞率。",
+    "optionExplanations": [
+      "取了牛頓數值差而未除以共同輸入幅",
+      "正確：比較兩個百分數的絕對差",
+      "這是相對於甲的減少百分比",
+      "是乙的傳遞率而非兩次之差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals：聲音與振動、機械隔振與傳遞率",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch08/F25_Ch08_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2340",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2340,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "同一教學機組甲方案與乙方案的總質量比為一比二。乙增設慣性座後，也把所有彈簧等效剛度恰好提高至甲的兩倍。在剛底板、線性單自由度的假設下，有哪項相等？",
+    "options": [
+      "兩者的垂直自然頻率",
+      "兩者的機組總重量",
+      "兩者在同一位移下傳給底板的彈簧力",
+      "兩者全部樓板反力的靜態合量"
+    ],
+    "answer": 0,
+    "solution": "自然頻率由等效剛度除以總移動質量再取平方根得出。乙的剛度與質量都增加同樣倍數，所以比值不變，靜壓縮量也不變；不過乙總重量較大，同位移所需的彈簧力亦較大。",
+    "explanation": "自然頻率由等效剛度除以總移動質量再取平方根得出。乙的剛度與質量都增加同樣倍數，所以比值不變，靜壓縮量也不變；不過乙總重量較大，同位移所需的彈簧力亦較大。",
+    "optionExplanations": [
+      "正確：剛度質量同比變化，自然頻率維持",
+      "總質量翻倍後自重也翻倍",
+      "同位移時乙的等效剛度較高",
+      "靜態樓板反力總和須平衡較大的自重"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals：聲音與振動、機械隔振與傳遞率",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch08/F25_Ch08_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2341",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2341,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "環控機組轉軸的兩種運轉狀態中，激振來自每轉出現一次的質量不平衡。由 540 rpm 改到 900 rpm，而設備支承固有頻率 10 Hz。哪一個狀態較接近此固有頻率？",
+    "options": [
+      "900 rpm",
+      "兩者一樣近",
+      "無法比較，因每轉一次不能換算成赫茲",
+      "540 rpm"
+    ],
+    "answer": 3,
+    "solution": "每轉一次的作用等於每秒轉數，因此以每分鐘轉數除六十。兩個工作點分別是九赫茲和十五赫茲，距十赫茲的差各為一及五。這是比較激振頻率與固有頻率的差，尚未用到阻尼或實際激振幅。",
+    "explanation": "每轉一次的作用等於每秒轉數，因此以每分鐘轉數除六十。兩個工作點分別是九赫茲和十五赫茲，距十赫茲的差各為一及五。這是比較激振頻率與固有頻率的差，尚未用到阻尼或實際激振幅。",
+    "optionExplanations": [
+      "十五赫茲與十赫茲相差五赫茲",
+      "兩頻差分別是一與五",
+      "每轉一次非常適合以每秒轉數換算",
+      "正確：九赫茲與十赫茲只差一赫茲"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals：聲音與振動、機械隔振與傳遞率",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch08/F25_Ch08_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2342",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2342,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "單自由度機組在剛性樓板上受幅值固定的諧和力，位移頻率為自身頻率兩倍，忽略阻尼。以力傳遞率 T＝1/絕對值(1−r²)，激振力振幅 180 N 時，動力傳到樓板的振幅約多少？",
+    "options": [
+      "360 N",
+      "45 N",
+      "60 N",
+      "180 N"
+    ],
+    "answer": 2,
+    "solution": "題定比值是激振頻率除自然頻率，所以二的平方為四，分母絕對值為三。動態力傳遞率是三分之一，因此樓板動力振幅為六十牛頓；這項計算沒有把機組的靜重量加入振幅。",
+    "explanation": "題定比值是激振頻率除自然頻率，所以二的平方為四，分母絕對值為三。動態力傳遞率是三分之一，因此樓板動力振幅為六十牛頓；這項計算沒有把機組的靜重量加入振幅。",
+    "optionExplanations": [
+      "把頻率比錯當為力振幅比",
+      "以頻率比平方為分母而漏掉一",
+      "正確：按無阻尼題式得三分之一",
+      "把所有動力都當作直接傳給樓板"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals：聲音與振動、機械隔振與傳遞率",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch08/F25_Ch08_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2343",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2343,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "在線性受諧和力的機組模型，阻尼器與彈簧並聯通向同一固定底板。比較低阻尼和高阻尼：哪個說法能同時解釋接近共振與遠高於共振的情況？",
+    "options": [
+      "阻尼既與速度相關，便沒有任何傳力到支承的可能",
+      "增加阻尼可控制共振峰，但高頻時阻尼支路也能傳力，未必改善隔離",
+      "增加阻尼不論頻率一定減少傳力",
+      "高阻尼消除所有的靜重量"
+    ],
+    "answer": 1,
+    "solution": "靠近共振時，阻尼讓位移和共振峰不致無限增加；但阻尼元件也把速度差形成的力直接送到地板。在高頻隔離區內不能只看耗能，仍要合計彈簧力和阻尼力的動態傳遞。",
+    "explanation": "靠近共振時，阻尼讓位移和共振峰不致無限增加；但阻尼元件也把速度差形成的力直接送到地板。在高頻隔離區內不能只看耗能，仍要合計彈簧力和阻尼力的動態傳遞。",
+    "optionExplanations": [
+      "速度差正能使黏滯元件產生傳力",
+      "正確：區分通過共振與高頻隔離區",
+      "忽略高頻時的阻尼力支路",
+      "阻尼作用不會抵銷機組自重"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals：聲音與振動、機械隔振與傳遞率",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch08/F25_Ch08_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2344",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2344,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "有一個標稱隔振良好的慣性座，四腳均為彈簧。但底下施工臨時墊塊尚接觸剛性樓板，運轉時壓緊。下一步報告應保留哪一個力學狀態？",
+    "options": [
+      "臨時墊塊形成與彈簧並聯的傳力路，不可只用四彈簧模型",
+      "原設定彈簧在圖說上存在，實際旁路可不記",
+      "墊塊若不在設備中線，便絕不會把振動傳給樓板",
+      "只能把現象視為空氣傳聲而非結構傳力"
+    ],
+    "answer": 0,
+    "solution": "隔振有效的前提是設備與結構之間沒有不符假設的剛性跨接。已和機座、樓板壓緊的墊塊增加並聯力路，有時會改變搖擺支承與局部樓板作用，並使原彈簧計算不能描述現場狀態。",
+    "explanation": "隔振有效的前提是設備與結構之間沒有不符假設的剛性跨接。已和機座、樓板壓緊的墊塊增加並聯力路，有時會改變搖擺支承與局部樓板作用，並使原彈簧計算不能描述現場狀態。",
+    "optionExplanations": [
+      "正確：辨認施工殘留可能短接隔振",
+      "圖說不代表竣工後實際接觸成立",
+      "偏心接觸亦可傳力甚至引起轉動",
+      "剛性墊塊是結構力路的直接候選"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications：測試、調整與平衡；基座短接與運轉隔振量測",
+        "url": "https://handbook.ashrae.org/handbooks/A19/SI/a19_ch39/a19_ch39_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2345",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2345,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "同一教學基座正向上下位移 0.4 mm。四組主隔振器合計剛度是 10 kN/mm，另有一個非預期支撐接觸，假定此位移範圍內也是與主彈簧並聯的線性 30 kN/mm。旁支分得總恢復力的比例為何？",
+    "options": [
+      "33%",
+      "100%",
+      "75%",
+      "25%"
+    ],
+    "answer": 2,
+    "solution": "兩支路在平移模型中經歷相同位移，所以力的比例就是剛度所占比例。非預期支撐為三十，總剛度為四十，得到四分之三；移動零點四毫米的數值會在求比例時約去，不需重算頻率。",
+    "explanation": "兩支路在平移模型中經歷相同位移，所以力的比例就是剛度所占比例。非預期支撐為三十，總剛度為四十，得到四分之三；移動零點四毫米的數值會在求比例時約去，不需重算頻率。",
+    "optionExplanations": [
+      "把其中剛度錯除以旁支本身",
+      "主隔振器仍傳遞一部分彈簧力",
+      "正確：並聯相容而旁路剛度占四分之三",
+      "這是主隔振器的比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications：測試、調整與平衡；基座短接與運轉隔振量測",
+        "url": "https://handbook.ashrae.org/handbooks/A19/SI/a19_ch39/a19_ch39_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2346",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2346,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "兩種教具中，相同的激振力頻譜施加在同一機組，但乙的樓板可振動、甲的樓板可視為固定。報告若把固定底板的隔振曲線直接當成乙的任何樓板位置振幅，缺少什麼？",
+    "options": [
+      "只缺機組外殼顏色",
+      "缺少地心引力的數字，所以不能量任何振動",
+      "已知傳到樓板的力就等於已知所有樓板位置的加速度",
+      "樓板本身的模態、力施加位置及受力後的動態柔度"
+    ],
+    "answer": 3,
+    "solution": "固定支承模型只能提供某些理想化條件下的傳力關係，位於不同位置的樓板仍有各自的動態柔度和振型。即使輸入力相同，不同局部位置的反應也不相同，所以不能把力傳遞率當作整片樓板的位移或加速度。",
+    "explanation": "固定支承模型只能提供某些理想化條件下的傳力關係，位於不同位置的樓板仍有各自的動態柔度和振型。即使輸入力相同，不同局部位置的反應也不相同，所以不能把力傳遞率當作整片樓板的位移或加速度。",
+    "optionExplanations": [
+      "顏色不描述樓板振動",
+      "重力數字不能補足樓板模態",
+      "力資料需配合接收構造的質量與剛度",
+      "正確：力幅與受力結構響應是不同層次"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals：聲音與振動、機械隔振與傳遞率",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch08/F25_Ch08_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2347",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2347,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "理想剛性設備基座的左右力感測器相距 1.0 m。某一瞬間，與靜止時相比，左支點反力增 3 kN，右支點反力減 3 kN。忽略其他力，支承動態豎向合力和對中心的力矩量值是多少？",
+    "options": [
+      "合力 0 kN，力矩 3 kN·m",
+      "合力 6 kN，力矩 0 kN·m",
+      "合力 0 kN，力矩 0 kN·m",
+      "合力 3 kN，力矩 6 kN·m"
+    ],
+    "answer": 0,
+    "solution": "左右變量一正一負，所以相加的豎直動力為零；它們卻隔開一公尺，形成反向力的力偶。以中心取矩時，兩邊的半跨力矩同向相加便等於一份三千牛頓力乘整個間距，不能因合力為零就刪去轉動作用。",
+    "explanation": "左右變量一正一負，所以相加的豎直動力為零；它們卻隔開一公尺，形成反向力的力偶。以中心取矩時，兩邊的半跨力矩同向相加便等於一份三千牛頓力乘整個間距，不能因合力為零就刪去轉動作用。",
+    "optionExplanations": [
+      "正確：兩相反力的合力為零，但間距使其成力偶",
+      "把相反方向的增量合成同向也漏掉力偶",
+      "空間上力線不同，會對中心形成力矩",
+      "力及力矩兩種量沒有按相應幾何計算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals：聲音與振動、機械隔振與傳遞率",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch08/F25_Ch08_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2348",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2348,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "對稱基座由兩個相同垂直彈簧支承，各組剛度 10 kN/mm。彈簧離轉軸的距離均為 0.5 m，且互在兩側。小轉角 0.002 rad 時，若基座沒有任何垂直平移，恢復力矩量值為何？",
+    "options": [
+      "5 kN·m",
+      "20 kN·m",
+      "0 kN·m",
+      "10 kN·m"
+    ],
+    "answer": 3,
+    "solution": "轉動時兩端變位各為零點五乘轉角，皆為一毫米而方向相反。兩個彈簧各形成十千牛頓，兩力形成的力矩同向反抗轉動，各乘半公尺再加總得到十千牛頓公尺。",
+    "explanation": "轉動時兩端變位各為零點五乘轉角，皆為一毫米而方向相反。兩個彈簧各形成十千牛頓，兩力形成的力矩同向反抗轉動，各乘半公尺再加總得到十千牛頓公尺。",
+    "optionExplanations": [
+      "只計一邊的恢復力矩",
+      "將每一邊的力臂錯當成全組距離",
+      "相反力雖無豎向合力但仍形成力矩",
+      "正確：兩處彈簧形成成對恢復力矩"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals：聲音與振動、機械隔振與傳遞率",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch08/F25_Ch08_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2349",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2349,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "對稱兩組豎向隔振器原與基座的重心移動方向對齊，調整配置後彈簧剛度中心偏離基座重心水平投影。即使外力作用線通過重心，哪種簡化可能不再充分？",
+    "options": [
+      "用小振幅作線性擾動分析",
+      "只保留豎向平移而完全排除搖擺與平移耦合",
+      "維持力和力矩平衡",
+      "仍應在重心處列集中質量"
+    ],
+    "answer": 1,
+    "solution": "偏離重心的等效彈簧反力在豎向位移時也可能形成力矩，引發基座搖擺。即便激振力本身通過重心且不直接施加外力矩，恢復力的作用線若不重合，平移與轉動就可能出現耦合。",
+    "explanation": "偏離重心的等效彈簧反力在豎向位移時也可能形成力矩，引發基座搖擺。即便激振力本身通過重心且不直接施加外力矩，恢復力的作用線若不重合，平移與轉動就可能出現耦合。",
+    "optionExplanations": [
+      "小變形下仍可線性化含耦合的方程",
+      "正確：保留偏心恢復力引起的自由度耦合",
+      "新配置仍須滿足基本平衡原則",
+      "質量中心定義不因彈簧位置改變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals：聲音與振動、機械隔振與傳遞率",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch08/F25_Ch08_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2350",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2350,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "簡化模型在同一接收點有兩條振動力路徑，輸出的同頻豎向力振幅個別是 8 N 和 6 N，兩力相差半週期且方向共同以向上為正。兩路的穩態合力振幅為何？",
+    "options": [
+      "10 N",
+      "7 N",
+      "2 N",
+      "14 N"
+    ],
+    "answer": 2,
+    "solution": "同頻兩個諧和力若相差半週期，則各自達正峰和負峰的時刻恰好相對，疊加後相互抵去一部分。因本例共用同一方向與同一測點，合力振幅為八與六之差，而非兩路幅度直接相加。",
+    "explanation": "同頻兩個諧和力若相差半週期，則各自達正峰和負峰的時刻恰好相對，疊加後相互抵去一部分。因本例共用同一方向與同一測點，合力振幅為八與六之差，而非兩路幅度直接相加。",
+    "optionExplanations": [
+      "此結果需要直角相位差而不是半週期",
+      "直接取兩個輸出幅值的平均沒有力學依據",
+      "正確：半週期反相，同方向分量相減",
+      "同相才可將峰值直接相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals：聲音與振動、機械隔振與傳遞率",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch08/F25_Ch08_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2351",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2351,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "機組柔性接管從停機變到穩定送風時，被風推力拉到近乎拉直，對小額外位移量測顯示比原來更硬。如何反映在結構模型？",
+    "options": [
+      "因標示柔性，兩狀態都可一律視為零剛度",
+      "停機測到的鬆弛量可永遠代表運轉時柔度",
+      "氣流狀態不同表示連接完全不會受力",
+      "把運轉平衡點附近的切線剛度與停機狀態分別描述"
+    ],
+    "answer": 3,
+    "solution": "被拉直的柔性連接可能由原本鬆弛的狀態轉為拉張，使微小位移時的恢復力關係改變。評估運轉振動時要用運轉平衡點附近的局部特性，不能以停機時看起來很鬆的外觀取代。",
+    "explanation": "被拉直的柔性連接可能由原本鬆弛的狀態轉為拉張，使微小位移時的恢復力關係改變。評估運轉振動時要用運轉平衡點附近的局部特性，不能以停機時看起來很鬆的外觀取代。",
+    "optionExplanations": [
+      "柔性件仍可有有限及不同狀態剛度",
+      "停機和運轉的幾何鬆緊可能不同",
+      "拉直後反而可能明顯開始傳力",
+      "正確：剛度隨平衡張力和幾何狀態而變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications：噪音與振動控制、柔性接頭和限位",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2352",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2352,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "教學模型中四組彈簧在運轉時壓縮約 12 mm；安裝前每座自由高度不同。現場只有四個運轉高度的照片。若要用靜壓縮量估各彈簧狀態，另外應取得哪個資料？",
+    "options": [
+      "設備單向振幅放大圖即可得到各座靜壓縮量",
+      "各座對應的未受荷載自由高度與量測基準",
+      "樓板色票與天花板高度",
+      "只要一座的設計高度，可代替其他所有座"
+    ],
+    "answer": 1,
+    "solution": "靜態壓縮是同一個彈簧在未承重與實際承重狀態下的高度差，不是運轉高度本身。若自由高度並不相同，不能用任一彈簧的初始值代表其他三座，應以對應元件和一致位置配對。",
+    "explanation": "靜態壓縮是同一個彈簧在未承重與實際承重狀態下的高度差，不是運轉高度本身。若自由高度並不相同，不能用任一彈簧的初始值代表其他三座，應以對應元件和一致位置配對。",
+    "optionExplanations": [
+      "動態振幅與靜態變形是不同數量",
+      "正確：需要有配對的初始長度計變形",
+      "裝修資料與彈簧靜變位無直接對應",
+      "同類元件也可有不同的自由高度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications：測試、調整與平衡；基座短接與運轉隔振量測",
+        "url": "https://handbook.ashrae.org/handbooks/A19/SI/a19_ch39/a19_ch39_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2353",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2353,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "在維持同一受力定義的模型，機組振動位移為連續諧和，位移振幅相同的兩次試驗頻率分別為 6 及 12 Hz。若只比較同一位移測點的加速度振幅，高頻值是低頻值幾倍？",
+    "options": [
+      "相同",
+      "1/4 倍",
+      "4 倍",
+      "2 倍"
+    ],
+    "answer": 2,
+    "solution": "對諧和位移取兩次時間微分，加速度振幅等於位移振幅乘角頻率平方。在題設位移振幅相同時，頻率翻倍會使加速度振幅變成四倍，這也說明不能直接用一張位移振幅表替代兩頻段的加速度比較。",
+    "explanation": "對諧和位移取兩次時間微分，加速度振幅等於位移振幅乘角頻率平方。在題設位移振幅相同時，頻率翻倍會使加速度振幅變成四倍，這也說明不能直接用一張位移振幅表替代兩頻段的加速度比較。",
+    "optionExplanations": [
+      "位移同幅並未消除頻率平方",
+      "把較高頻率的影響方向弄反",
+      "正確：符合二階時間微分的平方比例",
+      "一次比例屬速度振幅而非加速度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals：聲音與振動、機械隔振與傳遞率",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch08/F25_Ch08_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2354",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2354,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "普通空調設備從停機逐步加速到穩定轉速，而最終工作頻率遠高於單自由度系統自然頻率。在結構診斷中，若記錄只保留最後固定轉速一段，下列哪項不能直接保證？",
+    "options": [
+      "加速過程也必然沒有顯著振動峰",
+      "最後記錄可描述最後這個穩定狀態",
+      "轉速變化可能掃過另一個頻率區",
+      "過程峰值若只在升速時發生需要專門記錄"
+    ],
+    "answer": 0,
+    "solution": "穩定時位於高頻隔離區，並不排除升速途中曾接近自然頻率或遇到其他機樓耦合模態。過程反應也受升速率及阻尼控制，僅保存最後平台的資料，不能拿來證明整個運轉循環無峰值。",
+    "explanation": "穩定時位於高頻隔離區，並不排除升速途中曾接近自然頻率或遇到其他機樓耦合模態。過程反應也受升速率及阻尼控制，僅保存最後平台的資料，不能拿來證明整個運轉循環無峰值。",
+    "optionExplanations": [
+      "正確：只用穩定段就把結論外推到未觀察的過程",
+      "該資料確為穩定狀態的觀測",
+      "持續上升的轉速會歷經不同頻率",
+      "若只出現在過程，最後穩定資料通常看不到"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals：聲音與振動、機械隔振與傳遞率",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch08/F25_Ch08_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2355",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2355,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "兩個機座範例都用同一設備與彈簧支承，新增配重質量相等且左右對稱。甲的配重靠近轉軸，乙的配重放在較外側；彈簧和轉軸的位置不變。忽略耦合時何者正確？",
+    "options": [
+      "乙的平移自然頻率必下降而轉動頻率不變",
+      "平移自然頻率可相同，乙因質量轉動慣量較大而轉動自然頻率較低",
+      "乙的轉動自然頻率一定較高，因較外側較重",
+      "因總質量相同，所以兩者全部自然頻率必相同"
+    ],
+    "answer": 1,
+    "solution": "總配重與等效平移剛度相同，可得到相同的平移動態比值；但配重距轉軸越遠，就提供越大的轉動慣量。原彈簧位置不變，轉動恢復剛度同樣時，轉動自然頻率會隨轉動慣量變大而降低。",
+    "explanation": "總配重與等效平移剛度相同，可得到相同的平移動態比值；但配重距轉軸越遠，就提供越大的轉動慣量。原彈簧位置不變，轉動恢復剛度同樣時，轉動自然頻率會隨轉動慣量變大而降低。",
+    "optionExplanations": [
+      "平移剛度與質量沒變，不需因此降低",
+      "正確：辨別平移質量與轉動慣量不是同一個參數",
+      "較大的慣量對同剛度的頻率是降低",
+      "總質量不能唯一決定轉動慣量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals：聲音與振動、機械隔振與傳遞率",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch08/F25_Ch08_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2356",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2356,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "機座有一個平常不接觸的垂直限位器，正常諧和位移振幅為 0.8 mm，但另一次測試達 1.5 mm，限位間隙 1.0 mm。如何說明第二次可能的力路？",
+    "options": [
+      "第二次整個循環可視為限位器永久貼合",
+      "只需把第二次自然頻率乘固定倍數，不必管接觸",
+      "只有進入間隙後的部分時段可能接觸，須保留片段性非線性",
+      "兩次都可視為限位器全時無力"
+    ],
+    "answer": 2,
+    "solution": "在相對位移未超過間隙時，限位器沒有沿該方向的接觸力；較大的一次超過一毫米，只有該循環到達限位位置後才會啟動接觸。這種力路啟閉不能一律當作全時間固定線性剛度。",
+    "explanation": "在相對位移未超過間隙時，限位器沒有沿該方向的接觸力；較大的一次超過一毫米，只有該循環到達限位位置後才會啟動接觸。這種力路啟閉不能一律當作全時間固定線性剛度。",
+    "optionExplanations": [
+      "較大峰值也不代表整個循環持續接觸",
+      "非線性啟閉不能只用固定頻率倍率描述",
+      "正確：清楚區別接觸前後的傳力機制",
+      "第二次振幅已超過一毫米"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications：噪音與振動控制、柔性接頭和限位",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2357",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2357,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "取模型剛性底座的兩個垂直感測點，分居中央兩側且各距中心 0.4 m。某同一瞬間左側相對平衡位置 +0.25 mm，右側 −0.15 mm。假設小轉角，取量值，垂直位移和轉角各約多少？",
+    "options": [
+      "中心 0.20 mm、轉角 0.000125 rad",
+      "中心 0.10 mm、轉角 0.00025 rad",
+      "中心 0.05 mm、轉角 0.0050 rad",
+      "中心 0.05 mm、轉角 0.00050 rad"
+    ],
+    "answer": 3,
+    "solution": "兩支點的位移平均是平移量，得零點零五毫米。剛性底座的小轉角則由兩支點差量除以相距，兩處差量零點四毫米除以八百毫米，為零點零零零五弧度；正負則需另外定義旋向。",
+    "explanation": "兩支點的位移平均是平移量，得零點零五毫米。剛性底座的小轉角則由兩支點差量除以相距，兩處差量零點四毫米除以八百毫米，為零點零零零五弧度；正負則需另外定義旋向。",
+    "optionExplanations": [
+      "把平均、半差的功能混淆",
+      "平均漏除二，且轉角的位移差不足",
+      "長度換算多出十倍",
+      "正確：平均分離平移，差值和距離給轉角"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals：聲音與振動、機械隔振與傳遞率",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch08/F25_Ch08_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2358",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2358,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "慣性座沒有帶來新的分隔空氣層。模型中某牆的噪音頻譜繼續看見運轉頻率；同時樓板振動卻已降低。何種推論較好？",
+    "options": [
+      "需區分結構力路和空氣音路，單靠樓板振動降幅不能判定全部聽感等幅降低",
+      "只要有聲音便必定代表彈簧沒有作用",
+      "慣性座唯一機制是增加空氣隔音量",
+      "反過來看，樓板振動降低也不可能是真實測量"
+    ],
+    "answer": 0,
+    "solution": "振動隔離的主要比較往往是機械力進入接收結構的程度，接收者仍可能受到進氣口、風管或外殼的空氣聲。兩組量測不可代替對方，宜各自與運轉頻譜、位置和傳遞路徑配對解讀。",
+    "explanation": "振動隔離的主要比較往往是機械力進入接收結構的程度，接收者仍可能受到進氣口、風管或外殼的空氣聲。兩組量測不可代替對方，宜各自與運轉頻譜、位置和傳遞路徑配對解讀。",
+    "optionExplanations": [
+      "正確：把不同類傳播媒介分別檢核",
+      "還有空氣聲和其他結構旁路",
+      "慣性座主要改變機械系統的反應",
+      "空氣聲仍在不否定已降低的結構振動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications：噪音與振動控制、柔性接頭和限位",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2359",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2359,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "風機教具轉速 600 rpm，葉片有五片。若某頻率峰來自每片葉通過固定點各激振一次，該葉片通過頻率為多少？",
+    "options": [
+      "120 Hz",
+      "3000 Hz",
+      "50 Hz",
+      "10 Hz"
+    ],
+    "answer": 2,
+    "solution": "先將六百轉每分鐘換成十轉每秒。每轉由五片葉造成五次周期作用，所以固定點每秒接收五十次，同一頻譜還可能看到每轉一次所對應的十赫茲峰，但兩個物理來源不能混在一起。",
+    "explanation": "先將六百轉每分鐘換成十轉每秒。每轉由五片葉造成五次周期作用，所以固定點每秒接收五十次，同一頻譜還可能看到每轉一次所對應的十赫茲峰，但兩個物理來源不能混在一起。",
+    "optionExplanations": [
+      "用葉片數當作除數而未處理事件",
+      "得到每分鐘事件數後未換成每秒",
+      "正確：每秒轉數乘每轉事件次數",
+      "這是單次每轉的基頻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals：聲音與振動、機械隔振與傳遞率",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch08/F25_Ch08_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2360",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2360,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "測試報告記錄同一頻率下，有風管固定架時樓板與設備同相而反應較大；把固定架機構改為另一已驗證的隔離狀態後，樓板反應下降。設備自身振幅未變。何者最符合資料？",
+    "options": [
+      "設備振幅沒變就證明樓板絕不能變化",
+      "樓板響應下降表示設備運轉力一定同比下降",
+      "兩組只要同頻就無須記錄任何相位或測點",
+      "資料支持接收側傳力路徑改變的可能，不必先假定激振源本身變小"
+    ],
+    "answer": 3,
+    "solution": "設備側幅度相近且變更從設備到樓板的連接途徑，會讓傳遞力與接收位置響應改變。不能憑樓板的單一降幅就推回激振源減弱，尤其來源沒有直接力量測；兩側比較需要保留相位與位置。",
+    "explanation": "設備側幅度相近且變更從設備到樓板的連接途徑，會讓傳遞力與接收位置響應改變。不能憑樓板的單一降幅就推回激振源減弱，尤其來源沒有直接力量測；兩側比較需要保留相位與位置。",
+    "optionExplanations": [
+      "接收構造仍可能因路徑改變而反應不同",
+      "下降不等於來源力必按相同比例改變",
+      "同頻仍可有不同相位及空間響應",
+      "正確：區分激振源及傳遞路徑改變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications：測試、調整與平衡；基座短接與運轉隔振量測",
+        "url": "https://handbook.ashrae.org/handbooks/A19/SI/a19_ch39/a19_ch39_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2361",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2361,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "教學振動力訊號包含平均向下重力與一個純諧和增量。靜態支承反力 8 kN，動力上下波動的振幅 0.8 kN，保持接觸且無其他荷載。瞬時反力範圍為何？",
+    "options": [
+      "7.2 至 8.8 kN",
+      "−0.8 至 +0.8 kN",
+      "0 至 0.8 kN",
+      "8.0 至 8.8 kN"
+    ],
+    "answer": 0,
+    "solution": "持續存在的靜重量給反力平均值，動力增量可在平均值上加或減一個振幅。把八千牛頓分別加減零點八便得到上界與下界；隔振的動力作用大小與靜重仍須在報告中區分。",
+    "explanation": "持續存在的靜重量給反力平均值，動力增量可在平均值上加或減一個振幅。把八千牛頓分別加減零點八便得到上界與下界；隔振的動力作用大小與靜重仍須在報告中區分。",
+    "optionExplanations": [
+      "正確：在靜力平均值上加減動態振幅",
+      "只是去除平均以後的動部分",
+      "既非全反力範圍也漏掉增量負半週",
+      "忽略由平均反力向下的那一半波動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals：聲音與振動、機械隔振與傳遞率",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch08/F25_Ch08_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2362",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2362,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "機電設備基座振動隔離",
+    "question": "一次設備驗收教學只報告樓板上的最高加速度，卻未標示頻率、感測方向與測點。一段時間後再量到不同數字，何種比較做法最能避免誤判？",
+    "options": [
+      "再拍設備照片即可把兩次數據換成相同方向",
+      "先用相同方向、測點、頻帶、運轉條件與統計定義配對比較",
+      "只要加速度單位相同，兩個峰值必有同樣的物理意義",
+      "頻率只影響顏色，不影響結構反應"
+    ],
+    "answer": 1,
+    "solution": "機座振動可沿不同方向耦合進樓板，不同頻帶和測點對局部振型也不同，另外峰值與均方根不能混用。要比較改變前後的效果，應將量測位置、方向、頻譜和運轉狀態保留下來，使用一致口徑。",
+    "explanation": "機座振動可沿不同方向耦合進樓板，不同頻帶和測點對局部振型也不同，另外峰值與均方根不能混用。要比較改變前後的效果，應將量測位置、方向、頻譜和運轉狀態保留下來，使用一致口徑。",
+    "optionExplanations": [
+      "照片不能補回真正的感測軸或量測頻帶",
+      "正確：跨次比較先對齊測量與運轉前提",
+      "單位一致仍可能測不同頻率與振型",
+      "頻率直接影響對結構模態的響應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications：測試、調整與平衡；基座短接與運轉隔振量測",
+        "url": "https://handbook.ashrae.org/handbooks/A19/SI/a19_ch39/a19_ch39_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
