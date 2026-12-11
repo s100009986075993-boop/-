@@ -14355,5 +14355,3705 @@ for (const item of [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2200",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2200,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音板飾面與接縫品管",
+    "question": "無縫吸音頂板的工廠削薄邊與工地裁切邊已無法從箱外識別。查驗板間平接縫時何者正確？",
+    "options": [
+      "依該系統要求用工廠削薄邊相接，裁切邊配置於外周或器具旁",
+      "板間隨機混用，缺口一律用厚面漆補",
+      "裁切邊只可互接在室內中央",
+      "只看板上文字排向即可放行"
+    ],
+    "answer": 0,
+    "solution": "此系統依工廠削薄邊預留填縫材料的空間，避免板間收邊形成局部凸起。工地裁邊按原廠指示宜出現在周邊及設備介面，而板間接縫使用核准的工廠邊，不能等噴面層時才用視覺方式掩蓋不符。",
+    "explanation": "此系統依工廠削薄邊預留填縫材料的空間，避免板間收邊形成局部凸起。工地裁邊按原廠指示宜出現在周邊及設備介面，而板間接縫使用核准的工廠邊，不能等噴面層時才用視覺方式掩蓋不符。",
+    "optionExplanations": [
+      "正確：符合兩種板邊的配置區別",
+      "厚噴面層不是製品板邊替代方式",
+      "與工地裁邊指定位置相反",
+      "文字朝向不足以辨識接縫輪廓"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong｜AcoustiBuilt 無縫吸音面板施工原廠指南",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/223578.pdf/download/installation-instructions-acoustibuilt.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2201",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2201,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音板飾面與接縫品管",
+    "question": "同一吸音頂板系統的手工接縫材料表同時列網帶和紙帶。工班提議平面接縫和陰角都用紙帶。何者符合此原廠指引？",
+    "options": [
+      "兩個位置都可用紙，差別只在顏色",
+      "分開用料，平面用指定網帶，紙帶只留角部",
+      "平面不用任何接縫帶",
+      "把紙帶貼在所有板面可提升吸音"
+    ],
+    "answer": 1,
+    "solution": "原廠對手工平接縫及角部給出不同的帶材配置，紙帶限定於角部而不應用於平接縫。材料審查應記清施作方式與實際部位，不能因兩者都慣稱為接縫帶，或其他板材系統可以使用紙帶，便逕行挪用。",
+    "explanation": "原廠對手工平接縫及角部給出不同的帶材配置，紙帶限定於角部而不應用於平接縫。材料審查應記清施作方式與實際部位，不能因兩者都慣稱為接縫帶，或其他板材系統可以使用紙帶，便逕行挪用。",
+    "optionExplanations": [
+      "忽略不同部位的禁用限制",
+      "正確：按本系統手工工法區分帶材",
+      "平接縫仍須指定帶材",
+      "增加不必要覆蓋不是吸音增益方法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong｜AcoustiBuilt 無縫吸音面板施工原廠指南",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/223578.pdf/download/installation-instructions-acoustibuilt.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2202",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2202,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音板飾面與接縫品管",
+    "question": "依題設原廠規範，平接縫處理帶完成寬不得超過 8 in，現場並列實測 186、210、201 mm。採 1 in＝25.4 mm 判定，哪些超過？",
+    "options": [
+      "三處全超過",
+      "186 與 210 mm 皆超過",
+      "只有 210 mm 超過",
+      "201 及 210 mm 都超過"
+    ],
+    "answer": 2,
+    "solution": "八英寸換算為二百零三點二毫米。三個量測值中二百一十大於上限，另外兩處都未超過。按這一原廠要求限制局部補土的寬度，是為保留板面吸音部分；三個位置要個別比較，不可用平均值掩蓋超差。",
+    "explanation": "八英寸換算為二百零三點二毫米。三個量測值中二百一十大於上限，另外兩處都未超過。按這一原廠要求限制局部補土的寬度，是為保留板面吸音部分；三個位置要個別比較，不可用平均值掩蓋超差。",
+    "optionExplanations": [
+      "兩個數值在容許值以內",
+      "一百八十六低於上限",
+      "正確：依同一單位及逐點判定得到正確結果",
+      "二百零一低於二百零三點二"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong｜AcoustiBuilt 無縫吸音面板施工原廠指南",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/223578.pdf/download/installation-instructions-acoustibuilt.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2203",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2203,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音板飾面與接縫品管",
+    "question": "消音頂板板中螺絲補土原應只做小點狀，但承商順手將整列連成寬長帶。此做法最直接偏離哪項要求？",
+    "options": [
+      "需要把螺絲都改成黑色",
+      "修補線應照音樂聲的方向",
+      "必須用最大片木板遮所有螺點",
+      "補土控制在局部，勿把各螺點連續成條"
+    ],
+    "answer": 3,
+    "solution": "這類產品的板面要維持大部分有效的吸音表面，板中的螺絲頭只需針對各點填補。與一般為了看起來平順而可擴大補整的經驗不同，原廠要求施工者限制局部補土範圍，不把整排螺絲處理成連續條帶。",
+    "explanation": "這類產品的板面要維持大部分有效的吸音表面，板中的螺絲頭只需針對各點填補。與一般為了看起來平順而可擴大補整的經驗不同，原廠要求施工者限制局部補土範圍，不把整排螺絲處理成連續條帶。",
+    "optionExplanations": [
+      "螺絲顏色不是題目缺失",
+      "填補不以聲音方向為依據",
+      "木板覆蓋並非指定工法",
+      "正確：符合點狀減少遮蔽的要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong｜AcoustiBuilt 無縫吸音面板施工原廠指南",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/223578.pdf/download/installation-instructions-acoustibuilt.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2204",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2204,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音板飾面與接縫品管",
+    "question": "噴面層前首層接縫料還未完全乾，工班為搶工要立刻加下一道。原廠無縫板的說法是哪一項？",
+    "options": [
+      "各道接縫料應先完全乾燥，不能假設與一般石膏板等速",
+      "接縫料只有表層濕時才能做下道",
+      "一律依現場下班鐘點決定是否乾透",
+      "乾透只在完工後才檢查"
+    ],
+    "answer": 0,
+    "solution": "本系統的接縫料可能較一般石膏板接縫料需要更久才乾，產品指南要求每道完全乾後才施作下一薄層。施工排程要保留時間依實際狀況確認，不能只把一般材料的估工時間原封不動搬過來。",
+    "explanation": "本系統的接縫料可能較一般石膏板接縫料需要更久才乾，產品指南要求每道完全乾後才施作下一薄層。施工排程要保留時間依實際狀況確認，不能只把一般材料的估工時間原封不動搬過來。",
+    "optionExplanations": [
+      "正確：按材料特性及工序乾燥條件查核",
+      "與完全乾燥的要求相反",
+      "固定時刻不足以證明材料已乾",
+      "中間工序也需查而不是只看完工"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong｜AcoustiBuilt 無縫吸音面板施工原廠指南",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/223578.pdf/download/installation-instructions-acoustibuilt.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2205",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2205,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音板飾面與接縫品管",
+    "question": "無縫吸音板接縫已補平，現場預檢只靠一盞從正下方垂直照射的燈，看不太出落差。何者較符合這個型號的噴前查驗？",
+    "options": [
+      "取消板面查驗直接噴塗",
+      "在噴前用低角度檢查各向高低凹凸並修正",
+      "用噴完的色卡檢查板翹",
+      "完全禁止側面光以免缺失顯眼"
+    ],
+    "answer": 1,
+    "solution": "微小凸起或凹陷在近垂直光線下可能不明顯，原廠把低角度光作為噴前檢查手段，要求沿不同方向看並在新塗層前補整。此作法是讓標準真正看得到缺失，不是為了改變完成面建築照明的設計。",
+    "explanation": "微小凸起或凹陷在近垂直光線下可能不明顯，原廠把低角度光作為噴前檢查手段，要求沿不同方向看並在新塗層前補整。此作法是讓標準真正看得到缺失，不是為了改變完成面建築照明的設計。",
+    "optionExplanations": [
+      "缺失被覆後仍可能存在",
+      "正確：能辨識細部不平並保留修正窗口",
+      "色卡不能診斷高低不順",
+      "這正好排除原廠指定的檢查方法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong｜AcoustiBuilt 無縫吸音面板施工原廠指南",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/223578.pdf/download/installation-instructions-acoustibuilt.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2206",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2206,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音板飾面與接縫品管",
+    "question": "同色塗裝的兩桶產品，一桶是一般室內乳膠漆，另一桶是核定無縫吸音板細紋面層。班組問可否整面省料用一般乳膠漆。哪項正確？",
+    "options": [
+      "色卡相同就可替代",
+      "加一層漆量即可保證相同吸音",
+      "原廠限用配套細紋面層，不能以色號判定等效",
+      "乳膠漆應先混入接縫料再整面使用"
+    ],
+    "answer": 2,
+    "solution": "無縫吸音飾面除了顏色，還要照顧表面開放與系統測得的聲學表現。原廠對該板限制使用配套面層，一般漆即便顏色相合也沒有這個系統的性能證據，不能為了收斂色差便私自整面替代。",
+    "explanation": "無縫吸音飾面除了顏色，還要照顧表面開放與系統測得的聲學表現。原廠對該板限制使用配套面層，一般漆即便顏色相合也沒有這個系統的性能證據，不能為了收斂色差便私自整面替代。",
+    "optionExplanations": [
+      "色值不證明材料及系統表現相同",
+      "增加漆量可能遮蓋功能表面",
+      "正確：符合面層材料與性能配套要求",
+      "混合未核定材料不符合該做法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong｜AcoustiBuilt 無縫吸音面板施工原廠指南",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/223578.pdf/download/installation-instructions-acoustibuilt.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2207",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2207,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音板飾面與接縫品管",
+    "question": "題設某無縫吸音頂面共 5 道配套輕薄面層，原廠列相鄰每道至少乾燥 40 分鐘。忽略每次施工本身，從第一道完成至第五道開始至少有多少等待時間？",
+    "options": [
+      "80 分鐘",
+      "120 分鐘",
+      "200 分鐘",
+      "160 分鐘"
+    ],
+    "answer": 3,
+    "solution": "五道之間有四個間隔，依次為第一到第二、第二到第三、第三到第四及第四到第五。每段至少四十分鐘，合計一百六十分鐘。題目未包含第五道之後的最終乾燥，實案另須依現場溫濕度與核定資料辦理。",
+    "explanation": "五道之間有四個間隔，依次為第一到第二、第二到第三、第三到第四及第四到第五。每段至少四十分鐘，合計一百六十分鐘。題目未包含第五道之後的最終乾燥，實案另須依現場溫濕度與核定資料辦理。",
+    "optionExplanations": [
+      "只計了兩個間隔",
+      "漏計一道之間的等待",
+      "把末道完工後也算進題設",
+      "正確：正確依相鄰施作間隔計算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong｜AcoustiBuilt 無縫吸音面板施工原廠指南",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/223578.pdf/download/installation-instructions-acoustibuilt.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2208",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2208,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音板飾面與接縫品管",
+    "question": "板件按原廠樣板噴到第三道，局部仍辨得到板縫輪廓。工班想突然加一厚道遮住。對照指南何者更妥？",
+    "options": [
+      "按指定細薄道次逐道與校正樣對照，勿用一厚道取代",
+      "一次厚噴必然更能保留孔隙",
+      "只要表面純白就不須繼續按樣比較",
+      "在板縫位置刷上一寬道接縫料即可"
+    ],
+    "answer": 0,
+    "solution": "配套噴層靠多道薄塗達到均勻細紋，原廠指出接縫可能到中途道次仍可辨識，並要求逐道與校正樣核對。臨時改用一厚道不等同足夠的均勻覆蓋，也可能改變應保留的表面特性，不能只以當下見縫來取消原工序。",
+    "explanation": "配套噴層靠多道薄塗達到均勻細紋，原廠指出接縫可能到中途道次仍可辨識，並要求逐道與校正樣核對。臨時改用一厚道不等同足夠的均勻覆蓋，也可能改變應保留的表面特性，不能只以當下見縫來取消原工序。",
+    "optionExplanations": [
+      "正確：符合逐道薄噴及校正樣板的要求",
+      "漆厚增加沒有保孔的保證",
+      "白度不能說明肌理與均勻覆蓋",
+      "寬覆補土不屬已核定的面層修補工法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong｜AcoustiBuilt 無縫吸音面板施工原廠指南",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/223578.pdf/download/installation-instructions-acoustibuilt.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2209",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2209,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音板飾面與接縫品管",
+    "question": "無縫吸音頂面跟同間室內的一般飾板差了 12 mm，使燈具嵌邊原來和頂面齊平的高度不再成立。哪項交接需更新？",
+    "options": [
+      "維持原吊點不查實際板面即可",
+      "以新板厚及完成面調整器具的安裝標高，另維持其原有合法支承",
+      "讓板材承托整個燈具重量",
+      "用裝飾塗料塗到凸出邊緣便沒有落差"
+    ],
+    "answer": 1,
+    "solution": "面板厚度變更會改變設備口與成品頂面的相對位置，故配管、燈具與出風口等需以已核定的完成標高複核。原廠並明示吸音板非設備承重構件，調標高不表示可以把設備荷重改交板面直接承擔。",
+    "explanation": "面板厚度變更會改變設備口與成品頂面的相對位置，故配管、燈具與出風口等需以已核定的完成標高複核。原廠並明示吸音板非設備承重構件，調標高不表示可以把設備荷重改交板面直接承擔。",
+    "optionExplanations": [
+      "不更新標高可能留下凸出或凹陷",
+      "正確：同時考量完成面和器具承托",
+      "板型用途不包含直接承托設備",
+      "塗料不能吸收器具安裝高度偏差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong｜AcoustiBuilt 無縫吸音面板施工原廠指南",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/223578.pdf/download/installation-instructions-acoustibuilt.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2210",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2210,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音板飾面與接縫品管",
+    "question": "班組用小直尺檢查吸音頂面試段，發現接縫料已磨穿到板面。哪一說法適當？",
+    "options": [
+      "磨穿是露出吸音孔的正常作法",
+      "等面層均勻後便不需再查",
+      "精細修整應只使接縫料與板面銜順，不宜磨穿表面",
+      "改用更粗研磨材一定能讓板面回復"
+    ],
+    "answer": 2,
+    "solution": "原廠要求在接縫料乾燥後用細砂材輕磨並把邊緣羽化，目的是使補整過渡平順，不是把板面原有表層磨除。若已磨穿，應依產品規定確認受損範圍與可用修整方法後再施作終飾，不應深化破壞。",
+    "explanation": "原廠要求在接縫料乾燥後用細砂材輕磨並把邊緣羽化，目的是使補整過渡平順，不是把板面原有表層磨除。若已磨穿，應依產品規定確認受損範圍與可用修整方法後再施作終飾，不應深化破壞。",
+    "optionExplanations": [
+      "板面磨穿不屬項目指定的目標",
+      "受損處在覆面前更容易判定",
+      "正確：區分修平接縫與傷及表面的界線",
+      "粗磨可能擴大缺損而非修復"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong｜AcoustiBuilt 無縫吸音面板施工原廠指南",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/223578.pdf/download/installation-instructions-acoustibuilt.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2211",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2211,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音板飾面與接縫品管",
+    "question": "曲面吊頂品牌原允許常規凹凸配置最小半徑 50 英尺且需指定曲折主軌，本案訂成 46 英尺。何項正確？",
+    "options": [
+      "曲率更大更適用，不須重選",
+      "只要換成白色就能貼合",
+      "核定主軌可將最小值自動解除",
+      "半徑小 4 英尺，超出標準曲面適用範圍，須另核系統"
+    ],
+    "answer": 3,
+    "solution": "曲面板與主軌的原廠配置限制最小半徑，半徑越小曲面越急。四十六英尺比五十少四英尺，不能因差距看起來不大就直接沿用標準詳圖；應重新對應可用做法、型材及實際曲率能力。",
+    "explanation": "曲面板與主軌的原廠配置限制最小半徑，半徑越小曲面越急。四十六英尺比五十少四英尺，不能因差距看起來不大就直接沿用標準詳圖；應重新對應可用做法、型材及實際曲率能力。",
+    "optionExplanations": [
+      "更小半徑代表較急曲面",
+      "顏色不改板型彎曲能力",
+      "指定主軌是必要條件但不消除半徑限制",
+      "正確：把實際數據正確比到最小半徑限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong｜AcoustiBuilt 無縫吸音面板施工原廠指南",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/223578.pdf/download/installation-instructions-acoustibuilt.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2212",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2212,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音板飾面與接縫品管",
+    "question": "雜項補板改從膠泥批次習慣使用發泡膠，型錄卻明列斜面系統黏著劑不可為發泡型。怎麼查？",
+    "options": [
+      "按原廠相容性及斜面設定放行，不能只看桶上寫建材通用",
+      "會膨脹就能使板面更精準",
+      "只要顏色白且靠螺絲更緊就通過",
+      "先黏完成後再用乾燥時間倒推有無符合"
+    ],
+    "answer": 0,
+    "solution": "此型在斜面使用黏著材料要對應金屬支承及規定性能，原廠明示不可用發泡型。黏劑是否符合應從現場料號及技術證明先查，不能以任意替代品的外觀顏色、名稱或黏上後暫時沒掉下作為合格依據。",
+    "explanation": "此型在斜面使用黏著材料要對應金屬支承及規定性能，原廠明示不可用發泡型。黏劑是否符合應從現場料號及技術證明先查，不能以任意替代品的外觀顏色、名稱或黏上後暫時沒掉下作為合格依據。",
+    "optionExplanations": [
+      "正確：先查產品實際符合斜面用料的條件",
+      "膨脹非原指定找平機制",
+      "另加螺絲不能使禁用產品變合格",
+      "工序後的乾燥不是配方識別證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong｜AcoustiBuilt 無縫吸音面板施工原廠指南",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/223578.pdf/download/installation-instructions-acoustibuilt.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2213",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2213,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音板飾面與接縫品管",
+    "question": "工區擬把檢修門飾成與無縫頂面同樣的觀感，卻順手把開啟邊線全部封填。應如何驗收？",
+    "options": [
+      "同樣無分縫感比能維修更優先",
+      "依核定可檢修框門安排嵌入，確認仍能依設計開啟",
+      "檢修門的功能由旁邊燈具補足",
+      "全面封死後用竣工圖標示便可代替開口"
+    ],
+    "answer": 1,
+    "solution": "原廠有可與無縫板相配的檢修門細部，目的是讓介面外觀整合但仍保留使用功能。嵌縫時採核准構造，驗收應核對門框與成品高度、開啟邊界與維修通道，不能用視覺連續作為封住可動邊的理由。",
+    "explanation": "原廠有可與無縫板相配的檢修門細部，目的是讓介面外觀整合但仍保留使用功能。嵌縫時採核准構造，驗收應核對門框與成品高度、開啟邊界與維修通道，不能用視覺連續作為封住可動邊的理由。",
+    "optionExplanations": [
+      "破壞檢修用途不合題設",
+      "正確：同時保留美觀與實際功能",
+      "燈具不自動提供所需通道",
+      "位置有註記不能代替實體可開啟"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong｜AcoustiBuilt 無縫吸音面板施工原廠指南",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/223578.pdf/download/installation-instructions-acoustibuilt.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2214",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2214,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音抹面選型與維護查驗",
+    "question": "品質計畫採 BASWA Phon Classic Top，現場擬逕把 Top 當唯一抹層上到基板。依製造商本文何者正確？",
+    "options": [
+      "任何標示 Top 的料都指只上一道",
+      "基板顏色淺就不用底層",
+      "此 Top 選項是兩層系統，仍要核對指定的底層與末層",
+      "可以把最後一道當成黏著基板的膠材"
+    ],
+    "answer": 2,
+    "solution": "製造商將某些吸音抹層列為單層選項，也將 Top 末層限制為含底層的 Classic Top 系統。即使現場想達到同樣光滑肌理，也不能略去成套規格中的底層；施工層序及各料件須按核可系統追蹤。",
+    "explanation": "製造商將某些吸音抹層列為單層選項，也將 Top 末層限制為含底層的 Classic Top 系統。即使現場想達到同樣光滑肌理，也不能略去成套規格中的底層；施工層序及各料件須按核可系統追蹤。",
+    "optionExplanations": [
+      "產品稱號不是施作用量的依據",
+      "基面顏色不解除底層要求",
+      "正確：符合特定末層在雙層組合的位置",
+      "末層用途與基板黏著不相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BASWA｜Phon 無縫吸音抹面設計與維護技術手冊",
+        "url": "https://www.baswa.com/en/download/12832/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2215",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2215,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音抹面選型與維護查驗",
+    "question": "一個吸音天花在固定背板以下可提供 64 mm 淨深，另有不同工種的介面需用其中 11 mm。題設某系列可選成品厚 30、40、50、70 mm。只就高度，還可容納的最大成品厚為何？",
+    "options": [
+      "30 mm",
+      "40 mm",
+      "53 mm",
+      "50 mm"
+    ],
+    "answer": 3,
+    "solution": "總淨深六十四毫米扣除介面要占的十一毫米後，只剩五十三毫米供系統本身使用。由現有的四種成品厚度中選不超過五十三的最大值五十毫米，剩三毫米未分配；此尺寸篩選不代表聲學等其他要求均已驗證。",
+    "explanation": "總淨深六十四毫米扣除介面要占的十一毫米後，只剩五十三毫米供系統本身使用。由現有的四種成品厚度中選不超過五十三的最大值五十毫米，剩三毫米未分配；此尺寸篩選不代表聲學等其他要求均已驗證。",
+    "optionExplanations": [
+      "可放入但不是最大可供值",
+      "也可放入但仍有較厚的合用尺寸",
+      "五十三是空間餘量而非可供的產品厚度",
+      "正確：在界面扣除後仍可裝設的最大標準厚度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BASWA｜Phon 無縫吸音抹面設計與維護技術手冊",
+        "url": "https://www.baswa.com/en/download/12832/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2216",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2216,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音抹面選型與維護查驗",
+    "question": "驗收對象是有自然礦粒的微孔成品，設計希望確定分別在 Base、Fine、Top 中哪一款最光滑。用什麼文件正確比對？",
+    "options": [
+      "依原廠面型分級及核定樣板核對 Top，不拿統一漆面外觀代替",
+      "選 Base 因為名字較簡短",
+      "用厚度最大的吸音板即可保證表面最光滑",
+      "由底層包裝重量推斷面層礦粒"
+    ],
+    "answer": 0,
+    "solution": "原廠把 Base、Fine、Top 的礦粒及成品肌理依粗細列開，其中 Top 是所列較平滑的末層。結構厚度或罩面色澤不同於表面粒度的證據，應把核定面型、塗層代號與實體樣板逐項比對，以免外觀看似接近就換款。",
+    "explanation": "原廠把 Base、Fine、Top 的礦粒及成品肌理依粗細列開，其中 Top 是所列較平滑的末層。結構厚度或罩面色澤不同於表面粒度的證據，應把核定面型、塗層代號與實體樣板逐項比對，以免外觀看似接近就換款。",
+    "optionExplanations": [
+      "正確：以指定資料確認相對肌理及實際樣板",
+      "名稱長短與顆粒無關",
+      "載體板厚不決定末層粒度",
+      "包裝重量不能辨識指定成品肌理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BASWA｜Phon Classic Top 表面粒度與曲面規格",
+        "url": "https://www.baswa.com/en/product/baswa-phon-classic-top/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2217",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2217,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音抹面選型與維護查驗",
+    "question": "牆頂曲面段採 BASWA Phon Classic，工地收到依直面備料的未加工基板，承包商說面層較柔可直接彎出雙曲造型。何者適當？",
+    "options": [
+      "只要面漆柔軟就能彎任意曲面",
+      "應核對曲面用板背加工、所選半徑與底末兩層細部",
+      "把曲面最急處只畫一條陰影線",
+      "將雙層末飾取消就能彎板"
+    ],
+    "answer": 1,
+    "solution": "製造商對所選吸音板的曲面作法要求按造型處理背面，Classic 在曲面仍由底層與終飾層組成。不能靠最後一層抹料厚薄矯正不合形板，也不應省略規定層次；複曲形的樣版須另外核對各區曲率與接合。",
+    "explanation": "製造商對所選吸音板的曲面作法要求按造型處理背面，Classic 在曲面仍由底層與終飾層組成。不能靠最後一層抹料厚薄矯正不合形板，也不應省略規定層次；複曲形的樣版須另外核對各區曲率與接合。",
+    "optionExplanations": [
+      "柔性面料不代表芯材能彎指定形狀",
+      "正確：符合曲面用板與成品層序要求",
+      "陰影不提供製作資料",
+      "少做面層不會使未加工板相容"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BASWA｜Phon 無縫吸音抹面設計與維護技術手冊",
+        "url": "https://www.baswa.com/en/download/12832/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2218",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2218,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音抹面選型與維護查驗",
+    "question": "同一 30 mm 吸音抹面系統，原廠兩種安裝的 NRC 均為 0.80，但 125 Hz 頻帶的吸音係數，A 組為 0.10、E-200 組為 0.25。只比較該頻帶，E-200 比 A 高多少，施工要查什麼？",
+    "options": [
+      "0.00，因兩者 NRC 一樣",
+      "0.10，取 A 的係數即可",
+      "0.15，仍須核對施工安裝與試驗一致",
+      "0.35，要加總兩種安裝的數據"
+    ],
+    "answer": 2,
+    "solution": "依題設同一 125 Hz 頻帶，差值是 0.25−0.10＝0.15。兩種安裝的摘要 NRC 相同也不能推出各頻帶都一樣。審查須確認實際安裝構造與所引用的試驗組合一致。",
+    "explanation": "依題設同一 125 Hz 頻帶，差值是 0.25−0.10＝0.15。兩種安裝的摘要 NRC 相同也不能推出各頻帶都一樣。審查須確認實際安裝構造與所引用的試驗組合一致。",
+    "optionExplanations": [
+      "NRC 是摘要指標，不能取代指定低頻的測值。",
+      "比較要扣除 A 的係數，不是把 A 當差值。",
+      "正確：以題給 125 Hz 係數相減，結果只適用相符的構造。",
+      "兩種安裝是互斥方案，不把係數相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BASWA Phon 規劃資料：Classic Base 各厚度、安裝型態及頻帶吸音",
+        "url": "https://www.baswa.com/en/download/12832/#page=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2219",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2219,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音抹面選型與維護查驗",
+    "question": "標案明列大廳老化表面先試作 BASWA Fresh，業主誤認它可把現有淺灰抹面直接改成深藍。如何回應？",
+    "options": [
+      "只要改成深藍越深越像新",
+      "此材料只拿來做背板黏結",
+      "只要增加足夠遍數即可保證新色無差",
+      "該更新材針對原色老化改善，不適用作現有整面改色"
+    ],
+    "answer": 3,
+    "solution": "原廠把 Fresh 定位為老化、褪色的外觀更新，供料接近原色而不保證與現況精準一致，亦明示不是重訂既有吸音面的顏色。若目標是改成新色，須另核適用整修系統及效果，不能當作一般改色漆。",
+    "explanation": "原廠把 Fresh 定位為老化、褪色的外觀更新，供料接近原色而不保證與現況精準一致，亦明示不是重訂既有吸音面的顏色。若目標是改成新色，須另核適用整修系統及效果，不能當作一般改色漆。",
+    "optionExplanations": [
+      "與指定用途相反",
+      "不是板件黏合材料",
+      "增加道數沒有改色保證且可能改變面質",
+      "正確：分清原色改善與另作新色的不同項目"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BASWA｜Phon 無縫吸音抹面設計與維護技術手冊",
+        "url": "https://www.baswa.com/en/download/12832/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2220",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2220,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音抹面選型與維護查驗",
+    "question": "既有吸音天花只在一個設備搬運碰撞點出現破凹，其餘頂面完整。下列最合理的初步規劃是什麼？",
+    "options": [
+      "先評估局部修復可能及受損範圍，再按原廠系統查能否保留大面",
+      "一律拆除全廳頂面當成唯一工法",
+      "只用清潔劑就能補回失去的材質",
+      "只確認門框材質再決定"
+    ],
+    "answer": 0,
+    "solution": "機械撞擊可能傷及面層或更深的吸音載體，整修前要局部調查深度和邊界。原廠提供機械損傷的局部修補選項，較嚴重才考量復原或大面整修；依損傷等級選法可減少不必要的拆裝並保留完整區域。",
+    "explanation": "機械撞擊可能傷及面層或更深的吸音載體，整修前要局部調查深度和邊界。原廠提供機械損傷的局部修補選項，較嚴重才考量復原或大面整修；依損傷等級選法可減少不必要的拆裝並保留完整區域。",
+    "optionExplanations": [
+      "正確：先判定失損程度再調配工法",
+      "其他區域完好未必需一併拆換",
+      "去污不能補回機械破洞",
+      "門框材質與破點深度無關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BASWA｜吸音表面清理、修復及浸潤保護",
+        "url": "https://www.baswa.com/en/worth-knowing/maintenance-renovation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2221",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2221,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音抹面選型與維護查驗",
+    "question": "同一廳的吸音抹面一區沾飲品、另一區是乾灰，交接單用「全部濕擦」統一處理。依原廠維護說明何者正確？",
+    "options": [
+      "所有污染均按一般油漆面水洗",
+      "分出乾灰與有機污漬，依相應核定方式，不把局部污垢硬揉入孔內",
+      "只用紙張遮所有污漬便結案",
+      "用抹布把污染推進去以保護外觀"
+    ],
+    "answer": 1,
+    "solution": "開放細孔表面維護須先分辨污染型態，乾灰可以依原廠列的乾式方式處理，有機污漬應用相應核定清理系統。強行濕擦或揉抹可能使污物深入孔隙，不應只因清潔表格簡單就對不同區域用同一手段。",
+    "explanation": "開放細孔表面維護須先分辨污染型態，乾灰可以依原廠列的乾式方式處理，有機污漬應用相應核定清理系統。強行濕擦或揉抹可能使污物深入孔隙，不應只因清潔表格簡單就對不同區域用同一手段。",
+    "optionExplanations": [
+      "一般漆面水洗不等於多孔材料適用",
+      "正確：按污染類型做對應處理並避免破壞",
+      "遮住不會清理或改善污染",
+      "會把污染推得更深入而非保護"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BASWA｜Phon 無縫吸音抹面設計與維護技術手冊",
+        "url": "https://www.baswa.com/en/download/12832/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2222",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2222,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音抹面選型與維護查驗",
+    "question": "更衣區核定選用維持原廠聲學表現的 BASWA Protect，承商拿一般防水光膜當等效替代。支配判斷的資料是哪項？",
+    "options": [
+      "光亮表示一定更不堵孔",
+      "兩種只要可滴水測試就能完全互代",
+      "原產品為配套深入浸潤處理，替代要有對孔隙及性能相容的證據",
+      "只看材料桶重量就知道透氣性"
+    ],
+    "answer": 2,
+    "solution": "原廠產品以符合該吸音表面需求的浸潤處理降低液體與污物吸入，同時保持使用性能。一般光膜的機理可能不同，會改變空隙條件；核對不能只看表面是否撥水，還要查所選替代物對原系統的相容證明。",
+    "explanation": "原廠產品以符合該吸音表面需求的浸潤處理降低液體與污物吸入，同時保持使用性能。一般光膜的機理可能不同，會改變空隙條件；核對不能只看表面是否撥水，還要查所選替代物對原系統的相容證明。",
+    "optionExplanations": [
+      "光亮不代表開放度",
+      "短時間撥水不能證明維持吸音",
+      "正確：用作用機制及性能驗證相容",
+      "單桶重量不量測表面孔隙或透氣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BASWA｜吸音表面清理、修復及浸潤保護",
+        "url": "https://www.baswa.com/en/worth-knowing/maintenance-renovation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2223",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2223,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音抹面選型與維護查驗",
+    "question": "同廠系統的吸音面與木質牆緊貼，接縫示意有分離切口。工班用相同吸音抹面連續跨過兩種材料。何者是保留分離線的理由？",
+    "options": [
+      "只因木牆顏色深",
+      "避免把木牆面造成無光澤",
+      "取代吸音材與光學設備的接線",
+      "減少不同基材伸縮振動將不規則裂縫帶入抹面"
+    ],
+    "answer": 3,
+    "solution": "木質與乾式隔間在溫濕度及使用振動下的變形，與吸音抹層不一定同步，因此原廠圖示有分離切口或分隔材料。把兩材界面以硬性抹層連成一體，不會消除相對移動，反而可能形成無法控制的裂線。",
+    "explanation": "木質與乾式隔間在溫濕度及使用振動下的變形，與吸音抹層不一定同步，因此原廠圖示有分離切口或分隔材料。把兩材界面以硬性抹層連成一體，不會消除相對移動，反而可能形成無法控制的裂線。",
+    "optionExplanations": [
+      "顏色不會造成構件伸縮差",
+      "目的不是改變牆的光澤",
+      "分離線不涉及機電配線",
+      "正確：正確指出異材界面及裂縫的關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BASWA｜Phon 無縫吸音抹面設計與維護技術手冊",
+        "url": "https://www.baswa.com/en/download/12832/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2224",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2224,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音抹面選型與維護查驗",
+    "question": "原廠礦砂吸音抹面需要做閃點裝飾效果，供貨者已送含雲母的配套表面處理。但樣板只有反射式平光，業主說看不到亮點。何者先查？",
+    "options": [
+      "核看設計是否有配合原廠要求的直接照明，再評估樣板效果",
+      "增加亮點材的層數後必然出現效果",
+      "由面層吸音數值直接判定是否會亮",
+      "用一般亮漆全面覆蓋就不必修燈"
+    ],
+    "answer": 0,
+    "solution": "原廠閃點表面處理依賴雲母等材料在特定光線下呈現效果，產品指引要求配合直接照明。看不見亮點時應先比對所選光線與樣板是否和設計條件一致，而非直接加厚塗層或用可能封孔的其他表材掩蓋。",
+    "explanation": "原廠閃點表面處理依賴雲母等材料在特定光線下呈現效果，產品指引要求配合直接照明。看不見亮點時應先比對所選光線與樣板是否和設計條件一致，而非直接加厚塗層或用可能封孔的其他表材掩蓋。",
+    "optionExplanations": [
+      "正確：先驗證效果形成的光線條件",
+      "加量不能自動修正光線方向",
+      "聲學性能與觀察閃點不同",
+      "一般亮漆不是核定配套處理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BASWA｜Phon 無縫吸音抹面設計與維護技術手冊",
+        "url": "https://www.baswa.com/en/download/12832/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2225",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2225,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音抹面選型與維護查驗",
+    "question": "設計資料列白色 Base 面反光率 0.75，Top 為 0.79。假設同面積同光束入射 1000 lm，題目只作理想化一次反射估算，Top 多反射多少？",
+    "options": [
+      "4 lm",
+      "40 lm",
+      "75 lm",
+      "790 lm"
+    ],
+    "answer": 1,
+    "solution": "兩個標示值的差為零點零四，也就是四個百分點。在同樣的入射光通量一千流明下，僅按一次反射簡化計算，多反射四十流明。此數不包含燈具分布、視線或其他表面的反射，不能直接當整個房間的照度增加。",
+    "explanation": "兩個標示值的差為零點零四，也就是四個百分點。在同樣的入射光通量一千流明下，僅按一次反射簡化計算，多反射四十流明。此數不包含燈具分布、視線或其他表面的反射，不能直接當整個房間的照度增加。",
+    "optionExplanations": [
+      "把百分點數字直接當流明",
+      "正確：零點零四乘一千得到四十",
+      "把基準反射率數字混作差值",
+      "這是 Top 反射的估算總量而非增量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BASWA｜Phon 無縫吸音抹面設計與維護技術手冊",
+        "url": "https://www.baswa.com/en/download/12832/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2226",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2226,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音抹面選型與維護查驗",
+    "question": "同一標案有 BASWA 基本型及傳統 Phon 兩種系統，承商把「基本型板縫免填」援用到所有區域。哪項適合查驗？",
+    "options": [
+      "只要是同廠牌就有普遍免填",
+      "全面加填最厚接縫料才安全",
+      "依每區正式選型分別核對板縫工法，不跨系統套用",
+      "只問面層使用哪種顏色就可判免填"
+    ],
+    "answer": 2,
+    "solution": "同一廠牌產品可能用不同載體板及接縫機理，基本型免填縫屬於該系統的構造特徵。傳統型仍應依其核可圖解及材料表進行，驗收宜按區標出系統與所需工序，避免用某型的省工標示改動其他區域。",
+    "explanation": "同一廠牌產品可能用不同載體板及接縫機理，基本型免填縫屬於該系統的構造特徵。傳統型仍應依其核可圖解及材料表進行，驗收宜按區標出系統與所需工序，避免用某型的省工標示改動其他區域。",
+    "optionExplanations": [
+      "廠牌一致不表示各產品構造相同",
+      "過量填縫不一定符合孔隙及美觀要求",
+      "正確：按實際區域選型驗證工法",
+      "顏色無法識別是否要填板縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BASWA｜Basic 系統與免填板縫安裝細節",
+        "url": "https://www.baswa.com/en/new-baswa-basic/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2227",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2227,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "無縫吸音抹面選型與維護查驗",
+    "question": "用配套噴抹層局部翻修既有受污且有小破損的吸音面。施工方擬直接自面上噴滿遮蔽，原廠整修原則何者適宜？",
+    "options": [
+      "所有硬損都可由輕薄噴層直接填平",
+      "噴前故意留著污漬有助黏著",
+      "以燈光不足看不到傷痕就放行",
+      "先按要求清理污損並局部修補，再決定後續配套噴抹更新"
+    ],
+    "answer": 3,
+    "solution": "配套噴抹更新仍以可接受的原表面作為基底，原廠要求受污或損壞部分須先做相容清潔及局部修補。直接噴覆可能隱藏查驗證據，且不能補足深處掉落或未去除的污染，故須依整修程序分階段處理。",
+    "explanation": "配套噴抹更新仍以可接受的原表面作為基底，原廠要求受污或損壞部分須先做相容清潔及局部修補。直接噴覆可能隱藏查驗證據，且不能補足深處掉落或未去除的污染，故須依整修程序分階段處理。",
+    "optionExplanations": [
+      "薄層工作不是替所有深損補形",
+      "未除污可能影響外觀及接合",
+      "刻意調暗光線沒有修復缺失",
+      "正確：符合先處理基底再做後續終飾的原則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BASWA｜Phon 無縫吸音抹面設計與維護技術手冊",
+        "url": "https://www.baswa.com/en/download/12832/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1816",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1816,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "暖房空調箱的蒸汽噴管後 0.7 m 就是濾網；原廠資料在本案最不利的進氣條件下，預估吸收距離 1.2 m。應如何處理？",
+    "options": [
+      "把加濕器移到能留足吸收段的位置，或重選有代表工況證據的短吸收分配器",
+      "以濾網攔下未蒸發水滴，維持現況",
+      "僅換更高等級濾網，吸收段可維持不變",
+      "只要空間濕度控制達標，就不必查濾網前的水氣狀態"
+    ],
+    "answer": 0,
+    "solution": "吸收距離是蒸汽被氣流充分吸收、避免打濕下游構件所需的長度，並隨風況及蒸汽注入量變化。0.7 m 小於製造商依題設所需的 1.2 m，應改配置或以適配工況的新選型補證。",
+    "explanation": "吸收距離是蒸汽被氣流充分吸收、避免打濕下游構件所需的長度，並隨風況及蒸汽注入量變化。0.7 m 小於製造商依題設所需的 1.2 m，應改配置或以適配工況的新選型補證。",
+    "optionExplanations": [
+      "正確：在風道碰到濾網前取得所需吸收段。",
+      "濾網不是安全的蒸汽吸收或排水設備。",
+      "更換濾網不能補足吸收所需的空間。",
+      "房間平均值可能掩蓋近端風管降溫或濕點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：蒸汽加濕設備與分配",
+        "url": "https://handbook.ashrae.org/handbooks/S24/SI/s24_ch22/s24_ch22_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1817",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1817,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "題設乾空氣流量 2.0 kg/s，加濕前含濕量 3.5 g/kg 乾空氣，出口要求 5.0 g/kg。若蒸汽完全吸收且無漏氣，所需蒸汽量為何？",
+    "options": [
+      "3.00 kg/h",
+      "10.80 kg/h",
+      "21.60 kg/h",
+      "54.00 kg/h"
+    ],
+    "answer": 1,
+    "solution": "每公斤乾空氣須增 1.5 g 水；每秒通過 2.0 kg 乾空氣，共須注入 3.0 g/s。再乘 3600 s/h 並由克換成公斤，得 10.8 kg/h，這是水質量而不是蒸汽熱功率。",
+    "explanation": "每公斤乾空氣須增 1.5 g 水；每秒通過 2.0 kg 乾空氣，共須注入 3.0 g/s。再乘 3600 s/h 並由克換成公斤，得 10.8 kg/h，這是水質量而不是蒸汽熱功率。",
+    "optionExplanations": [
+      "3.0 是每秒克數，非每小時公斤。",
+      "正確：乾空氣量乘含濕量增量，再換算時間及質量單位。",
+      "相當於將題設水量再算一次。",
+      "使用錯誤的含濕量差，沒有扣掉入口原有水量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：蒸汽加濕設備與分配",
+        "url": "https://handbook.ashrae.org/handbooks/S24/SI/s24_ch22/s24_ch22_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1818",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1818,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "會議室感測器要求增加濕度，但風管供氣端的獨立高限感測器觸發。正常控制如何處理兩者？",
+    "options": [
+      "以房內加濕需求覆寫風管高限",
+      "將兩個感測器讀值平均，再決定加濕",
+      "按系統設計限制或停止加濕，並追查高限原因",
+      "解除所有濕度感測器改連續運轉"
+    ],
+    "answer": 2,
+    "solution": "房間控制決定是否需要加濕，供氣風管高限另負責保護風管不過濕。高限動作時不能以室內需求覆寫，應依設計抑制或停止出汽，並核對感測位置、風量和輸出是否匹配。",
+    "explanation": "房間控制決定是否需要加濕，供氣風管高限另負責保護風管不過濕。高限動作時不能以室內需求覆寫，應依設計抑制或停止出汽，並核對感測位置、風量和輸出是否匹配。",
+    "optionExplanations": [
+      "室內需求不能取消濕度安全限制。",
+      "平均會把局部高限警訊稀釋。",
+      "正確：保留獨立限制並找出高限原因。",
+      "盲目連續運轉會失去保護及控制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：空氣處理箱與濕度控制",
+        "url": "https://handbook.ashrae.org/handbooks/S24/IP/s24_ch04/s24_ch04_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1819",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1819,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "空調箱顯示送風機有運轉命令，但皮帶故障，蒸汽控制卻仍允許出汽。要修正這項問題，連鎖最適合作何判斷？",
+    "options": [
+      "以日程啟用為證明",
+      "只查送風機有無運轉指令",
+      "以室內相對濕度偏低當作有流量",
+      "以空氣流動證明訊號作運轉許可，風量不足時禁止出汽"
+    ],
+    "answer": 3,
+    "solution": "「有運轉命令」只代表控制已發出要求，不能證實空氣真的流過。加濕器須由適當的風量或氣流證明連鎖，在失去實際氣流時切斷蒸汽，避免集中加濕造成濕潤與積水。",
+    "explanation": "「有運轉命令」只代表控制已發出要求，不能證實空氣真的流過。加濕器須由適當的風量或氣流證明連鎖，在失去實際氣流時切斷蒸汽，避免集中加濕造成濕潤與積水。",
+    "optionExplanations": [
+      "日程可發命令但不能量到氣流。",
+      "正是題中失效的假設。",
+      "低濕度是需求訊號，不是氣流證明。",
+      "正確：用實際氣流證據控制安全許可。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Condair：蒸汽加濕原廠安裝與保護控制",
+        "url": "https://www.condair.com/consense/condair-el/im_el_2582302_en_condair-ltd.pdf#page=43"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1820",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1820,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "風量調低到原本的 40%；題設新舊進氣含濕量與風管允許的最高含濕量相同，乾空氣流量與風量成比例。只考穩態水量上限，新檔可接受的蒸汽量為原先多少？",
+    "options": [
+      "40%",
+      "60%",
+      "100%",
+      "250%"
+    ],
+    "answer": 0,
+    "solution": "在相同入口和允許出口含濕量下，每公斤乾空氣可增加的水量不變。乾空氣流量只剩原先的四成，可增加的總水量也僅四成。實際分配未充分或吸收距離增加時，還要另外限量。",
+    "explanation": "在相同入口和允許出口含濕量下，每公斤乾空氣可增加的水量不變。乾空氣流量只剩原先的四成，可增加的總水量也僅四成。實際分配未充分或吸收距離增加時，還要另外限量。",
+    "optionExplanations": [
+      "正確：以相同含濕量差乘新舊乾空氣質量流率比例。",
+      "60% 是減少幅度，而非剩餘量。",
+      "忽略每秒接受蒸汽的乾空氣已減少。",
+      "用倒數會增加每公斤乾空氣的水負荷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：蒸汽加濕設備與分配",
+        "url": "https://handbook.ashrae.org/handbooks/S24/SI/s24_ch22/s24_ch22_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1821",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1821,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "設計因機房狹小改用多管蒸汽分配架。它通常能縮短吸收段，但另有什麼取捨應核算？",
+    "options": [
+      "多管一定兼具零熱傳並降低凝結水",
+      "管外表面積增加，應核對氣流顯熱及分配器內蒸汽凝結損失",
+      "風量必增加一倍，需調高額定濕度",
+      "因吸收段縮短，可取消下游防過濕措施"
+    ],
+    "answer": 1,
+    "solution": "多管可使蒸汽在風道截面分布更均勻，但亦可能增加蒸汽管與供氣的熱交換面積，產生額外顯熱及管內凝結。縮短吸收距離的好處應和熱損、回收與維護一起比較。",
+    "explanation": "多管可使蒸汽在風道截面分布更均勻，但亦可能增加蒸汽管與供氣的熱交換面積，產生額外顯熱及管內凝結。縮短吸收距離的好處應和熱損、回收與維護一起比較。",
+    "optionExplanations": [
+      "增加表面積不等同熱傳或凝結歸零。",
+      "正確：對應多管分布及增大表面的選型取捨。",
+      "管數不直接決定風量倍數。",
+      "防過濕連鎖仍有獨立的保護目的。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：蒸汽加濕設備與分配",
+        "url": "https://handbook.ashrae.org/handbooks/S24/SI/s24_ch22/s24_ch22_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1822",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1822,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "感測器直接設在蒸汽噴口後不遠處，操作紀錄出現短時間濕度峰值與反覆啟停，遠端空間卻偏乾。下列哪個檢查優先？",
+    "options": [
+      "永久把高限調到 100%",
+      "增加蒸汽量至現有出口反覆潮濕",
+      "確認探頭已越過濕氣尚未均勻的區段並符合原廠建議，再查控制",
+      "只換室內牆面顏色"
+    ],
+    "answer": 2,
+    "solution": "噴口後的局部蒸汽濃度、凝滴及尚未均勻的氣流會使感測值不具代表性。應按選型工況與原廠要求查吸收距離及探頭位置，保護連鎖本身不能隨意取消。",
+    "explanation": "噴口後的局部蒸汽濃度、凝滴及尚未均勻的氣流會使感測值不具代表性。應按選型工況與原廠要求查吸收距離及探頭位置，保護連鎖本身不能隨意取消。",
+    "optionExplanations": [
+      "修改限制值不會修復量測位置的錯誤。",
+      "在誤讀未排除前加大輸出可能加劇凝結。",
+      "正確：先核對探頭尺度和干擾來源再調控制。",
+      "室內表面顏色與下游濕度峰值無關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Condair：蒸汽加濕原廠安裝與保護控制",
+        "url": "https://www.condair.com/consense/condair-el/im_el_2582302_en_condair-ltd.pdf#page=43"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1823",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1823,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "回風感測器兼當全區加濕需求的代表，卻被移到緊貼茶水區、常受局部水氣干擾的支管。最合理的查核為何？",
+    "options": [
+      "假設高讀值代表全區都達標",
+      "將原風管高限取消，避免控制互相打架",
+      "把探頭移到局部熱水設備正上方取更高值",
+      "查代表性並對照多點房區量測，選不受局部水氣影響的位置"
+    ],
+    "answer": 3,
+    "solution": "控制主探頭應反映所服務濕度區域，不宜只讀局部發濕熱源。對照多個代表位置可辨認偏差，再選合適的房間或回風量測點；保護風管的高限仍應留在適當位置。",
+    "explanation": "控制主探頭應反映所服務濕度區域，不宜只讀局部發濕熱源。對照多個代表位置可辨認偏差，再選合適的房間或回風量測點；保護風管的高限仍應留在適當位置。",
+    "optionExplanations": [
+      "局部高讀值未必代表全部房區。",
+      "獨立高限用途不同，不能彌補需求探頭偏差。",
+      "移得更靠局部源會讓讀值更偏。",
+      "正確：用有代表性的量測調整需求感測器的位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：蒸汽加濕設備與分配",
+        "url": "https://handbook.ashrae.org/handbooks/S24/SI/s24_ch22/s24_ch22_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1824",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1824,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "風管蒸汽加濕後的空氣露點為 13°C，保溫中斷處的內壁測得 11°C；採題設穩態，其他內壁均為 16°C。該段應如何解讀？",
+    "options": [
+      "11°C 的內壁有凝結風險，即使平均風管壁較暖",
+      "因供氣溫度高於 13°C，所有內壁都不可能凝結",
+      "只有 16°C 的內壁會先凝結",
+      "空氣尚未達 100% 相對濕度，任一表面都不會凝結"
+    ],
+    "answer": 0,
+    "solution": "判斷表面結露要比局部表面溫度與接觸空氣露點。保溫中斷的 11°C 低於 13°C，附近空氣冷卻可達飽和。平均壁溫或遠處乾球溫度不能排除這個局部冷點。",
+    "explanation": "判斷表面結露要比局部表面溫度與接觸空氣露點。保溫中斷的 11°C 低於 13°C，附近空氣冷卻可達飽和。平均壁溫或遠處乾球溫度不能排除這個局部冷點。",
+    "optionExplanations": [
+      "正確：以局部最低表面溫度對照露點。",
+      "供氣溫度不能代表每一個局部內壁溫度。",
+      "16°C 高於題設露點。",
+      "未飽和空氣碰到冷表面仍可降溫至飽和。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：空氣處理箱與濕度控制",
+        "url": "https://handbook.ashrae.org/handbooks/S24/IP/s24_ch04/s24_ch04_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1825",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1825,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "加濕噴管移到彎頭外側極近處後，風道壁上出現單邊水痕。風量計仍顯示總風量正常。應優先核對什麼？",
+    "options": [
+      "是否提高蒸汽壓力讓水痕乾得更快",
+      "僅總風量，因此現象與空調箱無關",
+      "風門外殼油漆濕膜厚度",
+      "迎面噴管及彎頭的局部速度、渦流和噴汽路徑"
+    ],
+    "answer": 3,
+    "solution": "總風量不能描述彎頭近旁的速度分布。分離或回流可把尚未充分吸收的蒸汽帶向局部風道壁。應按製造商的適用安裝段、噴管方向及直管條件回查，不能只靠總風量判為合格。",
+    "explanation": "總風量不能描述彎頭近旁的速度分布。分離或回流可把尚未充分吸收的蒸汽帶向局部風道壁。應按製造商的適用安裝段、噴管方向及直管條件回查，不能只靠總風量判為合格。",
+    "optionExplanations": [
+      "升高供汽不會矯正氣流分布，可能加劇打濕。",
+      "局部缺陷可能和平均風量正常同時存在。",
+      "不是題設主要蒸汽接觸機制。",
+      "正確：可找出截面局部回流使水集中一側的原因。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：蒸汽加濕設備與分配",
+        "url": "https://handbook.ashrae.org/handbooks/S24/SI/s24_ch22/s24_ch22_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1826",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1826,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "採電極式蒸汽加濕器，維護人員為減水垢改接幾乎不導電的超純水。設備一直無法輸出正常蒸汽。何者合理？",
+    "options": [
+      "所有電加熱型加濕器都只允許超純水",
+      "先核對該機型允許的導電度範圍，電極式需水本身導電加熱",
+      "用相同機型提高室內濕度設定即可",
+      "電極式的電流不經過水，供水品質不可能相關"
+    ],
+    "answer": 1,
+    "solution": "電極型以水作導電介質，導電度太低時電極間電流不足，可能無法正常加熱。應按製造商規定選擇水質，不把電阻加熱器或其他原理的水質條件套到此類裝置。",
+    "explanation": "電極型以水作導電介質，導電度太低時電極間電流不足，可能無法正常加熱。應按製造商規定選擇水質，不把電阻加熱器或其他原理的水質條件套到此類裝置。",
+    "optionExplanations": [
+      "不同蒸汽發生方式的適用水質不同。",
+      "正確：導電度是電極式直接發熱的重要條件。",
+      "需求更高仍無法改變水的導電度。",
+      "電極式正是透過水中的導電路徑提供熱量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：蒸汽加濕設備與分配",
+        "url": "https://handbook.ashrae.org/handbooks/S24/SI/s24_ch22/s24_ch22_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1827",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1827,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "比較兩類都以電力產生蒸汽的設備。甲以水本身形成電極間導電路徑；乙用密閉電熱元件隔著外殼傳熱。若供水導電度下降，何者不能直接跨機型推論？",
+    "options": [
+      "兩者可都產生蒸汽",
+      "兩者各需遵守供水品質要求",
+      "乙的發熱也會像甲那樣因水導電度下降而直接失去電流",
+      "礦物硬度與設備維護皆可作選型評估"
+    ],
+    "answer": 2,
+    "solution": "密閉電熱元件的電流在加熱元件內通過，不是把供水直接當電路。供水仍可能影響結垢、腐蝕和維護，但不能將電極式以水作電路的輸出依賴直接移到另一型式。",
+    "explanation": "密閉電熱元件的電流在加熱元件內通過，不是把供水直接當電路。供水仍可能影響結垢、腐蝕和維護，但不能將電極式以水作電路的輸出依賴直接移到另一型式。",
+    "optionExplanations": [
+      "兩者的製汽目標相同不表示電路相同。",
+      "設備仍有供水限制，應各自查核。",
+      "正確：把直接通電和間接加熱混為一談。",
+      "水垢與保養可影響兩者的實務運作。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：蒸汽加濕設備與分配",
+        "url": "https://handbook.ashrae.org/handbooks/S24/SI/s24_ch22/s24_ch22_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1828",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1828,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "換掉蒸汽管線後出現成股的水從噴管口噴出，機組出口濕點集中在啟動時。實測蒸汽管路增加了一段沒有排水的低窪。先該查哪一點？",
+    "options": [
+      "更高房間設定能否消除噴水",
+      "原有下游高限是否可以取消",
+      "風管外保溫的顏色規格",
+      "冷凝水是否在低窪累積並被蒸汽帶出，按機型修正坡向與排水"
+    ],
+    "answer": 3,
+    "solution": "管路與分配器會有凝結水。未設適當導流或排水的低處可能收集水，運轉時被帶到噴口。應先依原廠檢查管線走向、支架及冷凝排放，用量測確認現象而非提高設定。",
+    "explanation": "管路與分配器會有凝結水。未設適當導流或排水的低處可能收集水，運轉時被帶到噴口。應先依原廠檢查管線走向、支架及冷凝排放，用量測確認現象而非提高設定。",
+    "optionExplanations": [
+      "改變空間設定不會修復蒸汽管內低窪。",
+      "取消高限不能解決冷凝水來源。",
+      "外保溫顏色不是觀察到積水的首要原因。",
+      "正確：症狀和低窪積水一致，須檢查排水及配管。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：蒸汽加濕設備與分配",
+        "url": "https://handbook.ashrae.org/handbooks/S24/SI/s24_ch22/s24_ch22_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1829",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1829,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "一座風道氣體溫度接近穩定，蒸汽發生器輸出 12 kg/h。5% 在進噴管前已凝結並由排水排掉；題設其餘全部進入 1.9 kg/s 的乾空氣。供氣含濕量增量約為何？",
+    "options": [
+      "1.67 g/kg 乾空氣",
+      "1.75 g/kg 乾空氣",
+      "6.00 g/kg 乾空氣",
+      "6.32 g/kg 乾空氣"
+    ],
+    "answer": 0,
+    "solution": "進入氣流的蒸汽是 12×0.95＝11.4 kg/h。乾空氣為 1.9×3600＝6840 kg/h；相除得 0.001667 kg/kg，換成 1.67 g/kg。因先排掉凝結水，不可把發生量當成風側有效注入量。",
+    "explanation": "進入氣流的蒸汽是 12×0.95＝11.4 kg/h。乾空氣為 1.9×3600＝6840 kg/h；相除得 0.001667 kg/kg，換成 1.67 g/kg。因先排掉凝結水，不可把發生量當成風側有效注入量。",
+    "optionExplanations": [
+      "正確：有效進入的水量除乾空氣質量流量後正確換算。",
+      "以全部 12 kg/h 代入而漏掉冷凝排放。",
+      "未正確換算 kg/h 與 kg/s。",
+      "12÷1.9 是混用了時間基準，且忽略實際有效量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：蒸汽加濕設備與分配",
+        "url": "https://handbook.ashrae.org/handbooks/S24/SI/s24_ch22/s24_ch22_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1830",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1830,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "同型加濕器標示的吸收距離是用 23°C、較高速送氣工況取得。冬季系統計畫在 12°C、最低風量時維持同樣蒸汽量。規劃審查應如何處理？",
+    "options": [
+      "只看室內設定的相對濕度即可",
+      "請依低溫、低風量、當時進口含濕量與實際蒸汽量重新確認可用吸收段",
+      "把原距離乘上 12/23 就可確定",
+      "只要冬季濕度需求大，就不須另核吸收"
+    ],
+    "answer": 1,
+    "solution": "吸收距離不是設備唯一固定常數，送氣乾球、含濕量、速度分布、注汽強度均會影響它。應把最有凝結風險的實際工況交由適當的選型資料核對，而不是沿用暖風大流量的結果。",
+    "explanation": "吸收距離不是設備唯一固定常數，送氣乾球、含濕量、速度分布、注汽強度均會影響它。應把最有凝結風險的實際工況交由適當的選型資料核對，而不是沿用暖風大流量的結果。",
+    "optionExplanations": [
+      "濕度設定不是風管內的運轉工況。",
+      "正確：按真實條件重核吸收及控制風險。",
+      "攝氏數值的線性比例沒有物理依據。",
+      "需求增加不代表低溫氣流可承受同量蒸汽。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：蒸汽加濕設備與分配",
+        "url": "https://handbook.ashrae.org/handbooks/S24/SI/s24_ch22/s24_ch22_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1831",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1831,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "同一風管先加蒸汽、後經過除濕冷卻盤管。過程檢測顯示盤管排水上升，但房間濕度未上升。若目標是有效增加供氣濕度，應先從哪一點理解？",
+    "options": [
+      "前端加進的水量不可能在下游被移除",
+      "只要補更多蒸汽便可忽略盤管運轉",
+      "先檢查加濕位置及時序，避免剛加進的水被低於露點的盤管擷取",
+      "把凝結排水直接計為房間蒸汽量"
+    ],
+    "answer": 2,
+    "solution": "在加濕後若把氣流再冷卻到露點以下，部分蒸汽可能凝成盤管排水，未成為最終送到房區的水分。先查加濕與除濕段順序、可用吸收空間及控制時序，再決定是否改置。",
+    "explanation": "在加濕後若把氣流再冷卻到露點以下，部分蒸汽可能凝成盤管排水，未成為最終送到房區的水分。先查加濕與除濕段順序、可用吸收空間及控制時序，再決定是否改置。",
+    "optionExplanations": [
+      "冷卻到露點以下便可能除去水分。",
+      "增加注汽可能只是增加排水及能耗。",
+      "正確：以空氣處理路徑定位加濕未到達房區的原因。",
+      "排水不是留在供氣中的水蒸汽。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：空氣處理箱與濕度控制",
+        "url": "https://handbook.ashrae.org/handbooks/S24/IP/s24_ch04/s24_ch04_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1832",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1832,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "採購稱「機房蒸汽總管可直接接入舒適性空調，不用查任何水處理資料」。評估時最重要的問題是什麼？",
+    "options": [
+      "該總管的標誌是否仍是舊色",
+      "現場有無足夠的蒸汽壓力就算完成",
+      "供水機房是否被建築外牆遮住",
+      "蒸汽若直接進送風，須查來源處理藥劑適用性，必要時改用與供氣分離的二次蒸汽發生方式"
+    ],
+    "answer": 3,
+    "solution": "直接注入的蒸汽會成為人員所接觸供氣的一部分。設備蒸汽是否適合這個用途，要確認來源、水處理及可被帶入空氣的成分；壓力與流量合格只說明能供汽，不能證明適用。",
+    "explanation": "直接注入的蒸汽會成為人員所接觸供氣的一部分。設備蒸汽是否適合這個用途，要確認來源、水處理及可被帶入空氣的成分；壓力與流量合格只說明能供汽，不能證明適用。",
+    "optionExplanations": [
+      "標誌顏色無法說明蒸汽成分。",
+      "足夠壓力不是供人環境的蒸汽品質證據。",
+      "位置遮蔽與水處理適用性無直接關係。",
+      "正確：若來源品質不適合，可採與一次側隔離的產汽設計。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：蒸汽加濕設備與分配",
+        "url": "https://handbook.ashrae.org/handbooks/S24/SI/s24_ch22/s24_ch22_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1833",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1833,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "風管兩支路經過同一平均濕度控制。A 支路乾空氣 1.2 kg/s、B 支路 0.8 kg/s；題設分配器在分流處未混勻，將 75% 蒸汽送往 A，其餘往 B。兩側入口含濕量相同，哪一側含濕量增加較大？",
+    "options": [
+      "相同，只要同一總管便必完全均勻",
+      "B，因風量小所以任何注汽分配下都升較多",
+      "A，其蒸汽份額除乾空氣量較高",
+      "無法比較，必須先知道房間樓高"
+    ],
+    "answer": 2,
+    "solution": "看每公斤乾空氣得到的水量。A 的相對配比為 0.75÷1.2＝0.625；B 為 0.25÷0.8＝0.3125。A 每公斤得到約兩倍蒸汽，兩支路的濕度條件不能假定均勻。",
+    "explanation": "看每公斤乾空氣得到的水量。A 的相對配比為 0.75÷1.2＝0.625；B 為 0.25÷0.8＝0.3125。A 每公斤得到約兩倍蒸汽，兩支路的濕度條件不能假定均勻。",
+    "optionExplanations": [
+      "共用總管在尚未混勻分流時仍可能有濕差。",
+      "只看流量，漏掉蒸汽分配不均。",
+      "正確：蒸汽分配比除各自的乾空氣質量流量可得相對增量。",
+      "比較風路含濕量增量不需要房間樓高。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：蒸汽加濕設備與分配",
+        "url": "https://handbook.ashrae.org/handbooks/S24/SI/s24_ch22/s24_ch22_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1834",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1834,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "更新圖送審時，原風管有蒸汽分配器的接水盤，新版圖刪掉，理由是產品可排自身冷凝水。何種審查更合理？",
+    "options": [
+      "冷凝排放管一存在，風管水風險必為零",
+      "需區別分配器內冷凝排放與風管段偶發漏水或凝水的接排保護",
+      "接盤可以補足所有吸收段，審查只要有盤",
+      "原廠沒有替本案計算冬季濕度就一定否決任何方案"
+    ],
+    "answer": 1,
+    "solution": "分配器內排水用於排除管內冷凝，外部接水盤是對局部凝結或意外漏水的另一層保護。是否留盤要查具體配置和使用要求，也不能把接盤當成允許不符合吸收距離的理由。",
+    "explanation": "分配器內排水用於排除管內冷凝，外部接水盤是對局部凝結或意外漏水的另一層保護。是否留盤要查具體配置和使用要求，也不能把接盤當成允許不符合吸收距離的理由。",
+    "optionExplanations": [
+      "內排水無法防止風道結露及接頭外漏。",
+      "正確：兩種排水對應不同位置和失效情況。",
+      "接盤處理水，不等於消除吸收段問題。",
+      "是否適用應依運轉工況證據，非只看一文件缺項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：蒸汽加濕設備與分配",
+        "url": "https://handbook.ashrae.org/handbooks/S24/SI/s24_ch22/s24_ch22_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1835",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1835,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備與控制｜風管蒸汽加濕",
+    "question": "調試時房間濕度控制、風管高限、氣流證明接點均在圖上，但尚未功能試驗。哪個驗收紀錄最能證實整合運轉達成？",
+    "options": [
+      "在淨空與安全程序下逐項驗證有需求正常出汽、高限觸發抑制、失去氣流禁止出汽",
+      "檢查盤上有三個名稱相同的端子",
+      "只做滿負荷出汽，便可推知所有停機功能",
+      "僅校正房間探頭並確認畫面有讀值"
+    ],
+    "answer": 0,
+    "solution": "圖面或端子標示不能證實程式正確處理各種狀態。分情境監測輸出與警示可驗證需求控制和高限、氣流保護各自有效，避免正常負荷測試掩蓋失效時仍出汽的問題。",
+    "explanation": "圖面或端子標示不能證實程式正確處理各種狀態。分情境監測輸出與警示可驗證需求控制和高限、氣流保護各自有效，避免正常負荷測試掩蓋失效時仍出汽的問題。",
+    "optionExplanations": [
+      "正確：覆蓋正常輸出及兩種實際保護情境。",
+      "端子存在不代表邏輯串接及動作正確。",
+      "正常出汽不能證明故障時會停止。",
+      "單一探頭讀值不檢查保護鏈。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Condair：蒸汽加濕原廠安裝與保護控制",
+        "url": "https://www.condair.com/consense/condair-el/im_el_2582302_en_condair-ltd.pdf#page=43"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2118",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2118,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "縣轄某鎮的鎮計畫由鎮公所擬定，題設無需縣府代測。依本辦法，都市計畫樁通常由何機關測定？",
+    "options": [
+      "該鎮公所",
+      "依法一律由縣地政事務所",
+      "所有鎮計畫都由內政部測定",
+      "當地建築師公會"
+    ],
+    "answer": 0,
+    "solution": "第2條以都市計畫種類與原擬定機關分配測定工作。題設鎮計畫由鎮公所擬定，通常即由該鎮公所測定；必要時縣府有代測空間，但本題明示不考該例外，不能逕將測定交其他機關。",
+    "explanation": "第2條以都市計畫種類與原擬定機關分配測定工作。題設鎮計畫由鎮公所擬定，通常即由該鎮公所測定；必要時縣府有代測空間，但本題明示不考該例外，不能逕將測定交其他機關。",
+    "optionExplanations": [
+      "正確：鎮公所擬定條件已明示",
+      "地政參與後續分割不等同樁位初測",
+      "中央不是所有鎮計畫的測定機關",
+      "公會無本條指定測定權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 2 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2119",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2119,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "建築基地查對時，圖上標示的是都市計畫內一處鄰里公園用地與周圍住宅區的界線。用於標定公園用地邊界的樁屬哪一類？",
+    "options": [
+      "道路副樁",
+      "公共設施用地界樁",
+      "都市計畫範圍界樁",
+      "道路中心樁"
+    ],
+    "answer": 1,
+    "solution": "第3條區分都市計畫外邊界、公共設施用地邊界及一般土地使用分區邊界。題設是都市計畫內部的公園公共設施用地邊界，不是計畫本身的外部範圍，亦不是道路中心線所在。",
+    "explanation": "第3條區分都市計畫外邊界、公共設施用地邊界及一般土地使用分區邊界。題設是都市計畫內部的公園公共設施用地邊界，不是計畫本身的外部範圍，亦不是道路中心線所在。",
+    "optionExplanations": [
+      "副樁是指示虛樁位置而非此分類",
+      "正確：依標定對象屬公共設施用地界樁",
+      "公園不是都市計畫全區外界",
+      "不存在題設所稱的中心線定位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 3 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2120",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2120,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "一樁點因固定地物阻礙無法實地到達，法定圖上位置仍須明確，且附近有適合點位。不考得免副樁的特殊情況，應如何處理？",
+    "options": [
+      "省略坐標也不記錄位置",
+      "在原點固定實體標石才承認有樁位",
+      "設虛樁只測定坐標，另在附近設副樁指示",
+      "任意把原樁點移到可及位置"
+    ],
+    "answer": 2,
+    "solution": "第4條針對地形地物阻礙或極易損毀的點，容許以虛樁保存原定位置的坐標，而不必在該點埋標石；一般要另設副樁指示。二者角色不同，副樁並不是以新點取代原坐標。",
+    "explanation": "第4條針對地形地物阻礙或極易損毀的點，容許以虛樁保存原定位置的坐標，而不必在該點埋標石；一般要另設副樁指示。二者角色不同，副樁並不是以新點取代原坐標。",
+    "optionExplanations": [
+      "虛樁仍要測定坐標",
+      "虛樁本來不埋設標石",
+      "正確：原坐標與現場指示得分開保存",
+      "可另設指示點而不改原樁位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 4 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2121",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2121,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "一處既有都市計畫樁位圖僅實施局部重新測製。規定是否容許續用原公告的測量基準及參考系統？",
+    "options": [
+      "一律不得採原公告系統",
+      "可任意改用設計軟體內部原點",
+      "必須改採另案工地臨時坐標",
+      "得依原公告系統辦理"
+    ],
+    "answer": 3,
+    "solution": "第6條通常要求依基本測量實施規則第35條所定基準及參考系統，但局部重新測製另允許使用原已公告的體系。這是延續可追溯的官方基準，並非自由採用任意建築模型坐標。",
+    "explanation": "第6條通常要求依基本測量實施規則第35條所定基準及參考系統，但局部重新測製另允許使用原已公告的體系。這是延續可追溯的官方基準，並非自由採用任意建築模型坐標。",
+    "optionExplanations": [
+      "未注意但書",
+      "繪圖軟體原點不是原公告體系",
+      "另一工程坐標不能代替法定基準",
+      "正確：符合局部重測的特別規定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 6 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2122",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2122,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "辦理都市計畫樁位測定的設備管理，衛星定位接收儀已超過三年未經具資格實驗室校正。哪個處置符合本辦法？",
+    "options": [
+      "送符合規定的實驗室校正並取得報告",
+      "只由操作人記錄功能正常",
+      "量到同一點兩次便視同校正",
+      "只在儀器故障後才補校正"
+    ],
+    "answer": 0,
+    "solution": "第7條對衛星定位接收儀及電子測距經緯儀要求至少每三年送合資格實驗室校正一次，並出具校正報告。現場重複觀測對查錯有幫助，但不會更新法定儀器校正紀錄。",
+    "explanation": "第7條對衛星定位接收儀及電子測距經緯儀要求至少每三年送合資格實驗室校正一次，並出具校正報告。現場重複觀測對查錯有幫助，但不會更新法定儀器校正紀錄。",
+    "optionExplanations": [
+      "正確：符合法定週期、機構及紀錄三要素",
+      "功能正常的聲明不等於實驗室校正",
+      "複驗不是正式校正",
+      "定期校正不以前次故障為前提"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 7 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2123",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2123,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "都市計畫樁已完成測釘及檢查校正。承辦人將「三十日內辦理」與「公告三十日」當成同一期間，哪一種解讀正確？",
+    "options": [
+      "只須在三十日內編製成果，不用公開公告",
+      "前者是完竣後辦理時限，後者是成果公告期間",
+      "兩者均自都市計畫草案提出日算",
+      "公告只要三日，因報紙刊登三日"
+    ],
+    "answer": 1,
+    "solution": "第8條先要求測釘並經檢查校正完竣後三十日內辦成果公告，其公告本身為三十日。當地新聞紙另有刊登公告地點及日期三日的規定；刊登時長不能取代成果供閱覽的公告期間。",
+    "explanation": "第8條先要求測釘並經檢查校正完竣後三十日內辦成果公告，其公告本身為三十日。當地新聞紙另有刊登公告地點及日期三日的規定；刊登時長不能取代成果供閱覽的公告期間。",
+    "optionExplanations": [
+      "成果須依法公告",
+      "正確：正確區別兩個三十日與刊登",
+      "與草案提出日無關",
+      "報紙刊登與成果公告不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 8 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2124",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2124,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "某土地權利關係人閱覽公告圖後，認為附近界樁測定有誤，公告尚未屆滿。要啟動本辦法的複測機制應如何做？",
+    "options": [
+      "向建管人員交建照申請書代替",
+      "直接請鄰地所有權人修改公告坐標",
+      "公告期間內書面向測定機關申請並繳複測費",
+      "公告結束後只口頭告知監造人"
+    ],
+    "answer": 2,
+    "solution": "第9條賦予土地權利關係人在公告期間以書面向該管測定機關申請複測並繳費的途徑。此程序處理樁位測定的疑義，不是建築許可或協商改設計，複測費標準由地方政府訂定。",
+    "explanation": "第9條賦予土地權利關係人在公告期間以書面向該管測定機關申請複測並繳費的途徑。此程序處理樁位測定的疑義，不是建築許可或協商改設計，複測費標準由地方政府訂定。",
+    "optionExplanations": [
+      "建照申請不會觸發本條複測",
+      "私人不能替機關更改公告成果",
+      "正確：時點、方式及對象均符合",
+      "口頭向監造反映非正式申請"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 9 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2125",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2125,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "測定機關依地主申請實地複測，確認某界樁確有錯誤。改正後應如何公告？",
+    "options": [
+      "只告知原申請人，不須重公告",
+      "只公告申請人姓名及地址",
+      "原錯誤樁位保留，另在圖上加警語即可",
+      "重公告更正後樁位及鄰近有關樁位"
+    ],
+    "answer": 3,
+    "solution": "第10條區別複測無錯誤的書面通知與確認有錯誤的處理。確有錯誤要立即更正，並對更正後樁位與鄰近相關樁位重新公告，因修正可能影響不只申請人一筆土地。",
+    "explanation": "第10條區別複測無錯誤的書面通知與確認有錯誤的處理。確有錯誤要立即更正，並對更正後樁位與鄰近相關樁位重新公告，因修正可能影響不只申請人一筆土地。",
+    "optionExplanations": [
+      "書面知結果屬無錯誤時的處理",
+      "公告標的是權界成果而非個人資料",
+      "警語不能取代正式更正與公告",
+      "正確：更正與重公告範圍均符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 10 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2126",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2126,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "某界樁早已公告確定，原測定機關事後發現有錯誤，且更正會改變實地樁位。何者正確？",
+    "options": [
+      "更正、重新公告，並通知土地及建物所有權人",
+      "公告確定後永不能改",
+      "只修改內部檔案即可",
+      "須由地主先申請建物登記才可改"
+    ],
+    "answer": 0,
+    "solution": "第11條要求原測定機關即時更正確定後發現的錯誤。若更正使現地樁位變動或與原地籍分割不一致，還須重辦公告並通知土地及建物所有權人，而非只更新機關自己的坐標表。",
+    "explanation": "第11條要求原測定機關即時更正確定後發現的錯誤。若更正使現地樁位變動或與原地籍分割不一致，還須重辦公告並通知土地及建物所有權人，而非只更新機關自己的坐標表。",
+    "optionExplanations": [
+      "正確：現地變動觸發本條追加程序",
+      "公告確定不排除更正",
+      "外部權利人應獲通知",
+      "更正不是建物登記的附屬程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 11 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2127",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2127,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "新舊坐標參考系統轉換完成數值換算，但尚未檢查校正空間位置關係。何者是法定下一步？",
+    "options": [
+      "待一年後的定期重測才可公告",
+      "先完成空間位置關係檢查校正，再於完竣後30日內辦公告程序",
+      "換算日直接替換公開成果，不需要公告",
+      "只要兩張圖有相同樁號就免檢校"
+    ],
+    "answer": 1,
+    "solution": "第12條要求轉換坐標系統時仍須檢查校正空間位置關係，完竣後三十日內走第8條公告程序。由於坐標換算和現地相對位置正確是兩個問題，不能把換算成功當成依法完成公告。",
+    "explanation": "第12條要求轉換坐標系統時仍須檢查校正空間位置關係，完竣後三十日內走第8條公告程序。由於坐標換算和現地相對位置正確是兩個問題，不能把換算成功當成依法完成公告。",
+    "optionExplanations": [
+      "一年不是此公告時限",
+      "正確：順序與公告時限均正確",
+      "不能略去檢校或公告",
+      "樁號相同不代表位置關係正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 12 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2128",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2128,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "45公頃測區僅有4個可供細部測量用的基本或加密控制點。依本辦法的平均密度標準，如何判斷？",
+    "options": [
+      "4點就是法定固定下限，不依面積變化",
+      "只要曾辦基本控制測量即可不檢查密度",
+      "平均每11.25公頃一點，密度不足，應辦加密控制測量",
+      "平均每9公頃一點，已足夠"
+    ],
+    "answer": 2,
+    "solution": "第13條以平均十公頃一點為細部測量的密度判準。45÷4＝11.25公頃才有一點，間距換算後的面積負擔比標準大，表示點密度不足，應依基本測量規則辦理加密。",
+    "explanation": "第13條以平均十公頃一點為細部測量的密度判準。45÷4＝11.25公頃才有一點，間距換算後的面積負擔比標準大，表示點密度不足，應依基本測量規則辦理加密。",
+    "optionExplanations": [
+      "法規採面積密度而非固定點數",
+      "已有測量仍要確認密度",
+      "正確：平均面積大於10即代表點較疏",
+      "45除4不是9"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 13 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2129",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2129,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "用交會法施測導線點，地勢無限制。計畫A用三方向、各線310公尺、交會角均介於40至110度。B只有兩方向；C有三方向但最小角25度；D有三方向但一線250公尺。何者符合本條明列條件？",
+    "options": [
+      "只有B",
+      "只有C",
+      "只有D",
+      "只有A"
+    ],
+    "answer": 3,
+    "solution": "第15條交會法每點至少三方向，角度範圍30至120度，方向線長至少300公尺，受地勢限制時才有調整空間。題目沒有地勢例外，因此三個條件都合格者只有A。",
+    "explanation": "第15條交會法每點至少三方向，角度範圍30至120度，方向線長至少300公尺，受地勢限制時才有調整空間。題目沒有地勢例外，因此三個條件都合格者只有A。",
+    "optionExplanations": [
+      "少於最低方向數",
+      "25度低於30度",
+      "250公尺低於300公尺",
+      "正確：方向數、角度、線長均符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 15 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2130",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2130,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "道路交叉口的截角線怎麼在都市計畫樁選位時處理？題設都市計畫書圖沒有另外敘明或標示截角。",
+    "options": [
+      "依截角規定於指定建築線時測定，不另設樁",
+      "每個截角端點均須另豎實體樁",
+      "由施工單位放樣後任選截角線",
+      "一律等道路完成通車後才定"
+    ],
+    "answer": 0,
+    "solution": "第20條第3款第5目把交叉口截角留到指定建築線時依截角規定測定，原則不另設樁；若都市計畫書圖另有敘明及標示才從其規定。題目排除了該例外，因此不可將一般邊界轉折點的處理直接套用。",
+    "explanation": "第20條第3款第5目把交叉口截角留到指定建築線時依截角規定測定，原則不另設樁；若都市計畫書圖另有敘明及標示才從其規定。題目排除了該例外，因此不可將一般邊界轉折點的處理直接套用。",
+    "optionExplanations": [
+      "正確：符合一般規則及無另行書圖規定的題意",
+      "不另設樁是本項原則",
+      "不是施工單位可自行選定",
+      "法定時點是指定建築線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 20 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2131",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2131,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "某市都市計畫測出道路中心樁與界樁，編號表卻將其混為一套全市連號。依本辦法如何調整？",
+    "options": [
+      "依測定人員工號編號即可",
+      "兩類分別採分區統一編號",
+      "保留全市混合成一套連號",
+      "依地價高低予以分組"
+    ],
+    "answer": 1,
+    "solution": "第21條的編號制度先按都市計畫類型和樁種區分。市都市計畫中的道路中心樁與界樁應各自採分區統一編號，不同於鄉街或鎮計畫分樁種採全區統一編號的規則。",
+    "explanation": "第21條的編號制度先按都市計畫類型和樁種區分。市都市計畫中的道路中心樁與界樁應各自採分區統一編號，不同於鄉街或鎮計畫分樁種採全區統一編號的規則。",
+    "optionExplanations": [
+      "測定者身分非編號標準",
+      "正確：符合市都市計畫及兩類分列",
+      "混排不符市計畫規定",
+      "地價不是樁編號因素"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 21 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2132",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2132,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "道路中心樁交會得到兩個候選平面坐標(5.00,8.00)及(5.30,8.00)公尺，均為同一目標的定位結果。只考第22條的平均條件，採何值？",
+    "options": [
+      "(5.00,8.15)公尺",
+      "(10.30,16.00)公尺",
+      "(5.15,8.00)公尺",
+      "(5.30,8.00)公尺，差距剛好30公分不得平均"
+    ],
+    "answer": 2,
+    "solution": "第22條以相交道路中心線交會點定位為原則；有兩點以上且彼此距離在三十公分以內取平均。本例差在第一坐標0.30公尺，恰為30公分，含於門檻內；平均為(5.15,8.00)。",
+    "explanation": "第22條以相交道路中心線交會點定位為原則；有兩點以上且彼此距離在三十公分以內取平均。本例差在第一坐標0.30公尺，恰為30公分，含於門檻內；平均為(5.15,8.00)。",
+    "optionExplanations": [
+      "變動在第一坐標而非第二坐標",
+      "加總不是平均",
+      "正確：平均座標與門檻皆正確",
+      "以內含等於，不能因此只用第二點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 22 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2133",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2133,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "某新界樁需要測定坐標，欲採第23條的引點法。引測點距測站恰100公尺且只引一點，其他觀測條件皆合規。下列正確？",
+    "options": [
+      "100公尺一律排除，必須未滿100公尺",
+      "一次至少要引兩點",
+      "可免測坐標，因引點不屬坐標測定",
+      "符合距離與一次引測點數原則"
+    ],
+    "answer": 3,
+    "solution": "第23條所列引點法以距測站不超過一百公尺、每次引測一點為原則，測角與量距另按支導線規定。題設剛好100公尺並非超過，一點符合本條預設方式。",
+    "explanation": "第23條所列引點法以距測站不超過一百公尺、每次引測一點為原則，測角與量距另按支導線規定。題設剛好100公尺並非超過，一點符合本條預設方式。",
+    "optionExplanations": [
+      "不超過包含相等",
+      "每次以一點為原則",
+      "引點本身就是坐標測定方法之一",
+      "正確：兩項條件都合於原則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 23 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2134",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2134,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "某區已完成地籍分割，且公園已依都市計畫開闢完成。依第24條，設樁配置是否仍必須一律滿額測釘？",
+    "options": [
+      "得視實際情況減釘或免釘",
+      "只要已開闢公設，必須移除所有樁",
+      "無論現況均須全部加倍設樁",
+      "減釘前必須先廢除該公共設施用地"
+    ],
+    "answer": 0,
+    "solution": "第24條對已完成地籍分割的特定地區提供減釘或免釘選項，包含已依都市計畫開闢完成的公共設施用地。這是視現況裁量，不是應摧除既有樁，也不以廢除設施劃定為前提。",
+    "explanation": "第24條對已完成地籍分割的特定地區提供減釘或免釘選項，包含已依都市計畫開闢完成的公共設施用地。這是視現況裁量，不是應摧除既有樁，也不以廢除設施劃定為前提。",
+    "optionExplanations": [
+      "正確：同時符合地籍分割及使用種類要件",
+      "法規只有裁量選項並非必定全拆",
+      "無加倍規定",
+      "廢除用地不是本條要件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 24 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2135",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2135,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "特定區管理機關於必要時依法測定其特定區計畫樁位，完竣後維護巡查由誰承擔？",
+    "options": [
+      "附近施工廠商共同負永久管理",
+      "該特定區管理機關",
+      "一律改由該區的個別建築物所有權人",
+      "一律改由當地警察機關"
+    ],
+    "answer": 1,
+    "solution": "第28條以測定機關負責管理維護並定期實地查對、作成紀錄為原則，特定區由特定區管理機關測定者，明文由該管理機關管理維護。權利人或施工廠商並非因此接手永久保養。",
+    "explanation": "第28條以測定機關負責管理維護並定期實地查對、作成紀錄為原則，特定區由特定區管理機關測定者，明文由該管理機關管理維護。權利人或施工廠商並非因此接手永久保養。",
+    "optionExplanations": [
+      "廠商有施工義務不等同永久管理",
+      "正確：符合特定區自行測定時的法定分工",
+      "土地或建物權屬不是本條管理分派",
+      "警察機關不是本案指定機關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 28 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2136",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2136,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "公共建設施工需暫時覆蓋一處都市計畫樁位。施工單位要完成哪些前置程序才能覆蓋？",
+    "options": [
+      "完工後再通知相關機關，不用先同意",
+      "自行留照，毋須同意或繳費",
+      "洽樁位管理維護機關同意，並向樁位測定機關繳納重建工料費",
+      "只向監造報告後即可"
+    ],
+    "answer": 2,
+    "solution": "第29條先要求施工單位洽樁位管理維護機關同意，再向樁位測定機關繳納重建工料費，才可移動、挖除或覆蓋。工地內部照片可留存紀錄，不能取代法定同意與繳費，施工中另須維持樁位功能。",
+    "explanation": "第29條先要求施工單位洽樁位管理維護機關同意，再向樁位測定機關繳納重建工料費，才可移動、挖除或覆蓋。工地內部照片可留存紀錄，不能取代法定同意與繳費，施工中另須維持樁位功能。",
+    "optionExplanations": [
+      "本條明訂事前辦理",
+      "照片不具備代替的法律效果",
+      "正確：同意及繳費的對象分別正確",
+      "監造內部通知不能替代行政同意"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 29 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2137",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2137,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "竣工後定期巡查發現某樁位未位移，但凸出路面妨礙通行。其處理屬何類？",
+    "options": [
+      "一律視為都市計畫線位變更",
+      "屬定期公告手續，無須現場處理",
+      "應請建物所有權人以新坐標自行復測",
+      "埋設不良，由管理維護機關洽測定機關重行埋設"
+    ],
+    "answer": 3,
+    "solution": "第30條對毀損、滅失、移位與埋設不良規定不同。樁位高出或低陷路面而妨礙交通，屬埋設不良，由管理維護機關洽測定機關重埋；它並未改變都市計畫線位。",
+    "explanation": "第30條對毀損、滅失、移位與埋設不良規定不同。樁位高出或低陷路面而妨礙交通，屬埋設不良，由管理維護機關洽測定機關重埋；它並未改變都市計畫線位。",
+    "optionExplanations": [
+      "樁位未移且須處理的是埋設",
+      "有實體重埋的明文程序",
+      "本條不把重埋交付地主",
+      "正確：對準題設的高低差及處理機關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 30 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=30"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2138",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2138,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "某界線轉折點經查屬當初漏釘，而不是原有實體樁損毀。補建後須做何事？",
+    "options": [
+      "與相關樁位聯測後，辦理樁位公告",
+      "不用聯測，因計畫已存在",
+      "只拍照留存不公告",
+      "只按鄰人現場指示另定新線"
+    ],
+    "answer": 0,
+    "solution": "第31條對不足或漏釘樁位由測定機關按釘樁規定補建，再與相關樁位聯測後辦公告。這不同於已設樁位毀損以查證原樁位資料為重點的恢復程序，也不是藉補釘取得自行改線的權限。",
+    "explanation": "第31條對不足或漏釘樁位由測定機關按釘樁規定補建，再與相關樁位聯測後辦公告。這不同於已設樁位毀損以查證原樁位資料為重點的恢復程序，也不是藉補釘取得自行改線的權限。",
+    "optionExplanations": [
+      "正確：補建、聯測、公告三步正確",
+      "漏釘補建仍要求聯測",
+      "照片不能取代公告",
+      "法定測定不是由鄰人選線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 31 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2139",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2139,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "建築團隊拿到「都市計畫樁位公告圖」，想了解它如何標繪樁的位置。依第33條何者正確？",
+    "options": [
+      "只畫剖面不記樁號",
+      "複製都市計畫原圖，依坐標概略標上樁位並註記樁號",
+      "直接用建照平面圖畫精確地界",
+      "以空白說明表取代地圖"
+    ],
+    "answer": 1,
+    "solution": "第33條使樁位公告圖以都市計畫原圖的複製圖為底，將樁坐標轉成圖上的概略位置並加註樁號。圖與坐標表各有角色，不能把公告圖的概略標記視為個案施工精確座標或直接取代建照圖。",
+    "explanation": "第33條使樁位公告圖以都市計畫原圖的複製圖為底，將樁坐標轉成圖上的概略位置並加註樁號。圖與坐標表各有角色，不能把公告圖的概略標記視為個案施工精確座標或直接取代建照圖。",
+    "optionExplanations": [
+      "樁號是公告圖法定註記",
+      "正確：正確交代圖底、位置精度及註記",
+      "建照圖不同於公告圖",
+      "法規規定須有公告圖底"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 33 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2140",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2140,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "成果交件已包含紙本樁位圖，團隊是否還應製作電腦圖形檔？",
+    "options": [
+      "應製作照片檔，但不需資料標準",
+      "只須輸出個人軟體專案，不需送備查",
+      "應依國家地理資訊系統相關計畫定的格式建置並送中央備查",
+      "不必，紙本樁位圖即是全部成果"
+    ],
+    "answer": 2,
+    "solution": "第35條除要求比例尺、展繪及圖式相關規格，也明定相關資料製作電腦圖形檔，採國家地理資訊系統相關計畫所定資料格式送中央備查。紙本與數位檔案並不是兩擇一的替代品。",
+    "explanation": "第35條除要求比例尺、展繪及圖式相關規格，也明定相關資料製作電腦圖形檔，採國家地理資訊系統相關計畫所定資料格式送中央備查。紙本與數位檔案並不是兩擇一的替代品。",
+    "optionExplanations": [
+      "任意影像不能代替規格資料",
+      "須兼顧資料格式及函送要求",
+      "正確：符合數位圖檔及備查的規定",
+      "只交紙本仍少數位圖檔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 35 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=35"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2141",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2141,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "某城市界樁附近50公尺內，有足夠明顯且可辨的主要地物點。繪製樁位指示圖至少應選幾個？",
+    "options": [
+      "1點",
+      "2點",
+      "一律全部列入，點數至少10點",
+      "3點"
+    ],
+    "answer": 3,
+    "solution": "第36條規定在樁附近五十公尺以內有明顯地物時，選三點以上的主要地物繪製樁位指示圖，藉方向或距離等幾何關係供日後查找。這裡是在問指示圖參考點，不是所有地物普查。",
+    "explanation": "第36條規定在樁附近五十公尺以內有明顯地物時，選三點以上的主要地物繪製樁位指示圖，藉方向或距離等幾何關係供日後查找。這裡是在問指示圖參考點，不是所有地物普查。",
+    "optionExplanations": [
+      "單點未達明列下限",
+      "兩點仍未達三點",
+      "規定擇主要地物，未要求至少十點",
+      "正確：條文下限是三點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 36 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=36"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2142",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2142,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "以樁位附近地物檢測，圖上一處地物平面位置誤差0.48毫米、兩地物間圖上距離誤差0.72毫米。依第39條何者正確？",
+    "options": [
+      "平面位置合格，距離誤差超標，應由有關單位會同處理",
+      "兩項均合格，因皆未滿1毫米",
+      "只有平面位置超標",
+      "兩項均超標，因標準都是0.4毫米"
+    ],
+    "answer": 0,
+    "solution": "第39條把地物平面位置誤差上限設為0.5毫米，兩地物之圖上距離誤差上限設為0.7毫米。0.48≤0.5但0.72＞0.7，因此第二項超限，應依條文由有關單位會同檢測處理。",
+    "explanation": "第39條把地物平面位置誤差上限設為0.5毫米，兩地物之圖上距離誤差上限設為0.7毫米。0.48≤0.5但0.72＞0.7，因此第二項超限，應依條文由有關單位會同檢測處理。",
+    "optionExplanations": [
+      "正確：把兩種誤差與上限分別對照",
+      "法規不採共同1毫米上限",
+      "顛倒超標項目",
+      "兩項不是同一個0.4毫米標準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 39 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2143",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2143,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "地方機關檢測在民國105年4月12日修正施行前已完成測定及公告地區的原有樁位。依該條過渡條款可否採原公告的檢測規定？",
+    "options": [
+      "一律不能用舊規，即使此前已公告完成",
+      "得依原公告時本辦法相應檢測規定辦理",
+      "所有舊樁必須拆除重埋才能檢測",
+      "只能依其他縣市的當年規範"
+    ],
+    "answer": 1,
+    "solution": "第40條第2項特就105年4月12日修正施行前，已完成樁位測定及公告的地區，允許原有樁位檢測依原公告時本辦法的相應規定。適用取決於題設兩事均完成，不只是樁的年齡。",
+    "explanation": "第40條第2項特就105年4月12日修正施行前，已完成樁位測定及公告的地區，允許原有樁位檢測依原公告時本辦法的相應規定。適用取決於題設兩事均完成，不只是樁的年齡。",
+    "optionExplanations": [
+      "忽視明文的得依舊規",
+      "正確：正確掌握過渡規則與範圍",
+      "無一律拆重埋要求",
+      "指的是原公告時本辦法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 40 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2144",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2144,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "地籍圖展點已扣除圖紙伸縮成數，樁位間距和樁位圖的圖上距離比較，相差0.21毫米。依第42條何者正確？",
+    "options": [
+      "直接修訂都市計畫道路寬度",
+      "改用實地丈量公尺值與圖上毫米不換算直接比較",
+      "應查明更正，因超過0.20毫米",
+      "不必更正，須大於0.50毫米才更正"
+    ],
+    "answer": 2,
+    "solution": "第42條規定展點間距在排除紙張伸縮因素後，與樁位圖記載距離相比，圖上差超過0.2毫米須查明更正。0.21比0.20大0.01毫米，這是在檢查展點圖面誤差，不是改變計畫道路設計。",
+    "explanation": "第42條規定展點間距在排除紙張伸縮因素後，與樁位圖記載距離相比，圖上差超過0.2毫米須查明更正。0.21比0.20大0.01毫米，這是在檢查展點圖面誤差，不是改變計畫道路設計。",
+    "optionExplanations": [
+      "查明圖面錯誤不等於改計畫道路",
+      "須在相同尺度及單位判讀",
+      "正確：符合已校正紙伸縮及超過門檻的情境",
+      "0.50屬其他圖面比較，不可混用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 42 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=42"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2145",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2145,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市計畫樁位與建築基地查核",
+    "question": "依樁位製作分割測量原圖，除了直接涉分割的各地號地籍經界與已檢查樁位展點，還應移繪哪些範圍？",
+    "options": [
+      "只要移繪室內隔間線",
+      "應剔除與分割地相鄰的所有地籍線",
+      "改用開發範圍外最遠街廓作底圖",
+      "鄰接周圍適當範圍內的地籍經界"
+    ],
+    "answer": 3,
+    "solution": "第43條的原圖應精密移繪分割相關地號及鄰接周圍適當範圍的地籍經界，以及核對無誤的樁位坐標展點位置。鄰近地籍線提供分割線如何銜接的依據，不能以室內圖說替代。",
+    "explanation": "第43條的原圖應精密移繪分割相關地號及鄰接周圍適當範圍的地籍經界，以及核對無誤的樁位坐標展點位置。鄰近地籍線提供分割線如何銜接的依據，不能以室內圖說替代。",
+    "optionExplanations": [
+      "室內隔間非地籍資料",
+      "不應一律剔除鄰接經界",
+      "以鄰接適當範圍為準，非最遠街廓",
+      "正確：鄰接經界是本條列入原圖範圍者"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《都市計畫樁測定及管理辦法》105 年 4 月 12 日修正發布版本；核對至 2026-12-11。依各題所引條文及題設條件。",
+    "explanationSources": [
+      {
+        "title": "都市計畫樁測定及管理辦法第 43 條（民國 105/04/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070002&flno=43"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1811",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1811,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的密度與作用",
+    "question": "某教學用結構輕質混凝土試件體積 0.012 m³，移到指定狀態後實測質量 22.2 kg。這一狀態的密度是多少？",
+    "options": [
+      "18,500 kg/m³",
+      "1,850 kg/m³",
+      "266.4 kg/m³",
+      "185 kg/m³"
+    ],
+    "answer": 1,
+    "solution": "質量密度等於質量除以體積，22.2/0.012=1,850 kg/m³。數值只代表該次規定狀態；若要和乾燥或新拌密度比較，仍需確認定義一致，不能把每次直接互換。",
+    "explanation": "質量密度等於質量除以體積，22.2/0.012=1,850 kg/m³。數值只代表該次規定狀態；若要和乾燥或新拌密度比較，仍需確認定義一致，不能把每次直接互換。",
+    "optionExplanations": [
+      "把重力換算誤加到仍以 kg/m³ 表示的質量密度。",
+      "正確：質量除體積並保留 kg/m³。",
+      "未按除以 0.012 m³ 正確換算。",
+      "少了一個十倍量級。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C567/C567M：結構輕質混凝土密度的試驗定義",
+        "url": "https://store.astm.org/standards/c567"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1812",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1812,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的密度與作用",
+    "question": "假想同尺寸樓板厚 180 mm，普通和輕質混凝土的服務狀態密度分別為 2,400 與 1,850 kg/m³。取 g=10 m/s²，只問每平方米樓板自重減量。",
+    "options": [
+      "0.99 kPa",
+      "4.32 kPa",
+      "3.33 kPa",
+      "5.50 kPa"
+    ],
+    "answer": 0,
+    "solution": "只比較相同厚度下的材料質量差：每平方米減少 550×0.18=99 kg，乘 g 後為 990 N/m²，也就是 0.99 kPa。樓板另外的固定載重或使用載重不會因材料換用而自動減少。",
+    "explanation": "只比較相同厚度下的材料質量差：每平方米減少 550×0.18=99 kg，乘 g 後為 990 N/m²，也就是 0.99 kPa。樓板另外的固定載重或使用載重不會因材料換用而自動減少。",
+    "optionExplanations": [
+      "正確：使用兩密度差及相同樓板厚度換算。",
+      "為原普通混凝土樓板自重。",
+      "為換用後的輕質混凝土板自重。",
+      "只換單位重差，未乘樓板體積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1813",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1813,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的密度與作用",
+    "question": "一座簡化樓板模型的原固定面荷載共 6.0 kPa，其中板自重 4.2 kPa、其餘永久層 1.8 kPa。相同體積換用材料，板自重只剩原值的 80%，其餘固定層不改。新的固定面荷載為何？",
+    "options": [
+      "4.80 kPa",
+      "3.36 kPa",
+      "5.64 kPa",
+      "5.16 kPa"
+    ],
+    "answer": 3,
+    "solution": "先將指定有變動的板自重改為 4.2×0.80=3.36 kPa；其他永久層仍是 1.8 kPa，合計 5.16 kPa。不同荷載分類的調整依題意有限定，不能把整張表一律乘 0.8。",
+    "explanation": "先將指定有變動的板自重改為 4.2×0.80=3.36 kPa；其他永久層仍是 1.8 kPa，合計 5.16 kPa。不同荷載分類的調整依題意有限定，不能把整張表一律乘 0.8。",
+    "optionExplanations": [
+      "把所有永久層一起打八折。",
+      "是新板自重，漏算其餘固定層。",
+      "把減重比例套錯到 1.8 kPa 的未更換部分。",
+      "正確：只調整混凝土板自重，再加未改的永久層。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1814",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1814,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的密度與作用",
+    "question": "同一批輕質混凝土教具試件先後在兩個規定條件下秤重。體積在本題視為固定 0.020 m³，先重 37.6 kg、後重 36.8 kg。兩次量測的密度差大小是多少？",
+    "options": [
+      "80 kg/m³",
+      "1,840 kg/m³",
+      "40 kg/m³",
+      "0.80 kg/m³"
+    ],
+    "answer": 2,
+    "solution": "兩次秤重的質量差為 0.8 kg，因採相同體積，比較密度時可直接把質量差除以 0.020 m³，得到 40 kg/m³。這個差值不能用來指定未曾測量的其他濕度狀態。",
+    "explanation": "兩次秤重的質量差為 0.8 kg，因採相同體積，比較密度時可直接把質量差除以 0.020 m³，得到 40 kg/m³。這個差值不能用來指定未曾測量的其他濕度狀態。",
+    "optionExplanations": [
+      "沒有用題給的 0.020 m³ 正確相除。",
+      "這是後一次的密度，不是前後差。",
+      "正確：先取質量差，再用固定試體體積換算。",
+      "0.80 是質量差而不是密度差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C567/C567M：結構輕質混凝土密度的試驗定義",
+        "url": "https://store.astm.org/standards/c567"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1815",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1815,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的密度與作用",
+    "question": "某報告把輕質混凝土「新拌現場密度」與已硬固材料的「規定平衡密度」列為同一數字，但只附新拌量測。合理要求為何？",
+    "options": [
+      "只要顏色和骨材粒徑相同即可保證平衡密度",
+      "明示兩個密度的狀態與相應依據，不能以一張新拌紀錄同時證實",
+      "只要試件來自同一批，兩個密度定義必相同",
+      "新拌密度是質量而非密度，必須刪除"
+    ],
+    "answer": 1,
+    "solution": "新拌階段和後續平衡狀態的材料含水狀況不同，標準針對兩者有不同檢測或計算用途。要把密度用於結構荷載或交付查核，應保留狀態、測法與適用數值。",
+    "explanation": "新拌階段和後續平衡狀態的材料含水狀況不同，標準針對兩者有不同檢測或計算用途。要把密度用於結構荷載或交付查核，應保留狀態、測法與適用數值。",
+    "optionExplanations": [
+      "顏色與粒徑不足以確定內部水分與密度。",
+      "正確：要求能重建指定狀態與試法的資料。",
+      "同一批也不能消除含水量與狀態差異。",
+      "新拌混凝土有可測的質量密度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C567/C567M：結構輕質混凝土密度的試驗定義",
+        "url": "https://store.astm.org/standards/c567"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1816",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1816,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的密度與作用",
+    "question": "某複合板教具的上層 60 mm 密度 2,350 kg/m³，下層 100 mm 密度 1,750 kg/m³；兩層面積相同且實心，忽略鋼筋。若只求整體的體積平均密度，為何？",
+    "options": [
+      "1,975 kg/m³",
+      "2,050 kg/m³",
+      "1,750 kg/m³",
+      "2,350 kg/m³"
+    ],
+    "answer": 0,
+    "solution": "單位面積的兩層質量為 2,350×0.06=141 kg/m² 與 1,750×0.10=175 kg/m²。總量 316 kg/m² 除以總厚 0.16 m，得 1,975 kg/m³。只有層體積相等時才可直接平均兩密度。",
+    "explanation": "單位面積的兩層質量為 2,350×0.06=141 kg/m² 與 1,750×0.10=175 kg/m²。總量 316 kg/m² 除以總厚 0.16 m，得 1,975 kg/m³。只有層體積相等時才可直接平均兩密度。",
+    "optionExplanations": [
+      "正確：採各層實際厚度作為體積權重。",
+      "直接平均兩個密度，忽略層厚不同。",
+      "只取輕質層密度，遺漏上層。",
+      "只取普通層密度，遺漏下層。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1817",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1817,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的密度與作用",
+    "question": "教具中將 0.45 m³ 輕質混凝土自梁中段移到水平座標更靠柱的區域；密度不變、其他材料無移動。若比較全構件的重量及重力作用線，何者正確？",
+    "options": [
+      "重量會下降，因材料移到靠近支點處",
+      "重量會上升，因柱旁局部變厚",
+      "總重量不變；重力作用線隨重心向柱方向偏移",
+      "重量和作用線都必與原來相同"
+    ],
+    "answer": 2,
+    "solution": "總質量與材料體積及密度相關，移位並未改變這兩項總量，所以重量不變。重力合力通過重心；移動質量向柱方向的水平座標改變，其他質量位置維持不變，合力作用線因而向柱方向偏移。",
+    "explanation": "總質量與材料體積及密度相關，移位並未改變這兩項總量，所以重量不變。重力合力通過重心；移動質量向柱方向的水平座標改變，其他質量位置維持不變，合力作用線因而向柱方向偏移。",
+    "optionExplanations": [
+      "位置距支點較近只可能改變某些力矩，非重量。",
+      "局部變厚的體積來自另一區，總體積未增加。",
+      "正確：總量與分布位置是兩項不同的靜力資訊。",
+      "總重不變不代表靜矩不變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1818",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1818,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的密度與作用",
+    "question": "兩個材料資料都列「單位重 18.7 kN/m³」與一個「密度」。取 g=10 m/s²，若欲確認兩者互相一致，對應質量密度應為何？",
+    "options": [
+      "187 kg/m³",
+      "18,700 kg/m³",
+      "18.7 kg/m³",
+      "1,870 kg/m³"
+    ],
+    "answer": 3,
+    "solution": "18.7 kN/m³ 先換為 18,700 N/m³，再除以 10 m/s²，得到 1,870 kg/m³。單位重是每體積的重力，密度是每體積的質量；兩者記錄應注明是否採相同材料狀態。",
+    "explanation": "18.7 kN/m³ 先換為 18,700 N/m³，再除以 10 m/s²，得到 1,870 kg/m³。單位重是每體積的重力，密度是每體積的質量；兩者記錄應注明是否採相同材料狀態。",
+    "optionExplanations": [
+      "額外少了一個十倍。",
+      "將 N 數值直接當成 kg，漏除 g。",
+      "漏做 kN 到 N 的換算，也沒有正確除 g。",
+      "正確：將重量密度換成一致單位後除以重力加速度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C567/C567M：結構輕質混凝土密度的試驗定義",
+        "url": "https://store.astm.org/standards/c567"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1819",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1819,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的剛度與變形",
+    "question": "教學試驗報表中兩種混凝土的抗壓強度同為 35 MPa，但其中一種使用多孔輕質粗骨材。只憑抗壓強度能否確定兩種材料的彈性模數相同？",
+    "options": [
+      "不能，骨材本身及組成會影響初始彈性反應",
+      "能，抗壓強度一樣即表示相同彈性模數",
+      "能，混凝土不論組成彈性模數均等同鋼材",
+      "不能，因強度相同的兩種材料不可能有相同模數"
+    ],
+    "answer": 0,
+    "solution": "抗壓強度與彈性模數描述了材料反應的不同面向。骨材的性質、比例和材料密度可使同抗壓強度混凝土的剛度不同；是否相同仍要靠合適的估算關係或量測，不可直接等同。",
+    "explanation": "抗壓強度與彈性模數描述了材料反應的不同面向。骨材的性質、比例和材料密度可使同抗壓強度混凝土的剛度不同；是否相同仍要靠合適的估算關係或量測，不可直接等同。",
+    "optionExplanations": [
+      "正確：確認強度並非彈性模數的唯一變數。",
+      "將兩個不同的性質以單一強度值畫上等號。",
+      "普通與輕質混凝土的模數都不由鋼材模數代替。",
+      "題目資料不足，但不是物理上絕不可能恰好相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1820",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1820,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的剛度與變形",
+    "question": "普通與輕質混凝土的直桿試件長度和截面面積相同，各受相同軸向壓力且未受損傷。若其中一支的軸向壓縮量和另一支相比為 1.25 倍，依均質線彈性模型其 E 為另一支的多少倍？",
+    "options": [
+      "1.25 倍",
+      "1.00 倍",
+      "0.25 倍",
+      "0.80 倍"
+    ],
+    "answer": 3,
+    "solution": "均勻的直桿軸向變形為 PL/(EA)，相同軸力、長度和面積下，變形與模數成反比。較大壓縮量所對應的模數比為 1/1.25=0.80，不需把任一支材料先假定為較硬。",
+    "explanation": "均勻的直桿軸向變形為 PL/(EA)，相同軸力、長度和面積下，變形與模數成反比。較大壓縮量所對應的模數比為 1/1.25=0.80，不需把任一支材料先假定為較硬。",
+    "optionExplanations": [
+      "把變形比例直接當模數比例，反向關係錯了。",
+      "條件均同且量到變形不同，模數不相同。",
+      "只用增量 0.25，沒有取完整比例的倒數。",
+      "正確：用軸向線彈性關係從變形反推模數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1821",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1821,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的剛度與變形",
+    "question": "一個同形同支承的簡支教具，只比較未開裂線彈性均布作用。更換混凝土後，整體工作線載重變為原先 0.72 倍，彈性模數變為 0.80 倍，I 不變。跨中彈性撓度變為原來的多少？",
+    "options": [
+      "0.92 倍",
+      "0.90 倍",
+      "0.576 倍",
+      "1.111 倍"
+    ],
+    "answer": 1,
+    "solution": "同一均布載重形狀及梁條件下，撓度與 q/(EI) 成正比。兩項改變同時算入，新舊比為 0.72/0.80=0.90。不能只用減重幅度推論撓度，也不能將模數變小視為使撓度減少。",
+    "explanation": "同一均布載重形狀及梁條件下，撓度與 q/(EI) 成正比。兩項改變同時算入，新舊比為 0.72/0.80=0.90。不能只用減重幅度推論撓度，也不能將模數變小視為使撓度減少。",
+    "optionExplanations": [
+      "直接相加減兩比例，不是線彈性關係。",
+      "正確：載重與模數影響方向相反，要用其比例相除。",
+      "把兩種比例相乘，剛度降低的影響方向用錯。",
+      "把新舊撓度比顛倒了。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1822",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1822,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的剛度與變形",
+    "question": "教學用低應力無損傷試件先承受 0.025 mm 的瞬間縮短；維持應力後的 14 天總縮短為 0.045 mm。假定無乾燥收縮及儀器漂移。只問這段期間的遲延縮短相對於瞬間縮短為何？",
+    "options": [
+      "約 44%",
+      "約 56%",
+      "80%",
+      "180%"
+    ],
+    "answer": 2,
+    "solution": "遲延變形只是維持應力期間額外發生之量，為 0.045−0.025=0.020 mm。以瞬間 0.025 mm 為比較基準，比例為 0.80。題意排除乾燥及儀器效應，並未將總讀值都算成遲延。",
+    "explanation": "遲延變形只是維持應力期間額外發生之量，為 0.045−0.025=0.020 mm。以瞬間 0.025 mm 為比較基準，比例為 0.80。題意排除乾燥及儀器效應，並未將總讀值都算成遲延。",
+    "optionExplanations": [
+      "分子取對，但分母用了總縮短。",
+      "這是瞬間縮短占總縮短的比例。",
+      "正確：分離瞬間與後期分量，再用前者作基準。",
+      "這是總縮短相對瞬間縮短的比例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1823",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1823,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的剛度與變形",
+    "question": "混凝土圓柱在指定同一無損傷荷載範圍，兩對應壓應力為 5、14 MPa，壓縮應變大小為 200、560 με。依本題定義該段割線模數為何？",
+    "options": [
+      "0.025 GPa",
+      "39 GPa",
+      "3.24 GPa",
+      "25 GPa"
+    ],
+    "answer": 3,
+    "solution": "取兩應力差 9 MPa 與兩應變差 360×10⁻⁶。兩者相除得 25,000 MPa，等於 25 GPa。採用同向壓縮的大小時要分別取差，並把微應變轉成無因次應變。",
+    "explanation": "取兩應力差 9 MPa 與兩應變差 360×10⁻⁶。兩者相除得 25,000 MPa，等於 25 GPa。採用同向壓縮的大小時要分別取差，並把微應變轉成無因次應變。",
+    "optionExplanations": [
+      "錯將微應變和模數表示的量級換算。",
+      "用高應力除以應變差，兩狀態取法不一致。",
+      "將應力差與微應變數值用成近似乘積。",
+      "正確：正確保留微應變與 MPa 到 GPa 的轉換。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1824",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1824,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的剛度與變形",
+    "question": "一份資料有輕質混凝土超音波或共振反推的動力模數，也有靜力載重試驗定義的割線模數。若題目用割線模數作特定載重區間變形近似，應如何取值？",
+    "options": [
+      "兩筆數值相加才是單一靜態模數",
+      "使用同定義、同區間的靜力資料，不能不加檢查用動力模數代替",
+      "兩者名稱相近，所以任一個數可直接照抄",
+      "只取較大值可永遠保證撓度不被低估"
+    ],
+    "answer": 1,
+    "solution": "不同測法的應變範圍、時間尺度與反推關係不同，結果不能單憑名稱直接互換。既然題目指定靜態區間的割線關係，應採對應試驗或經驗證的轉換，保留條件與範圍。",
+    "explanation": "不同測法的應變範圍、時間尺度與反推關係不同，結果不能單憑名稱直接互換。既然題目指定靜態區間的割線關係，應採對應試驗或經驗證的轉換，保留條件與範圍。",
+    "optionExplanations": [
+      "兩種測值不會因加總變成同一項材料屬性。",
+      "正確：材料參數要與分析模型的定義相配。",
+      "同名詞不代表同一試驗條件及物理尺度。",
+      "模數愈大會讓給定外載的彈性撓度預測較小。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1825",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1825,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的剛度與變形",
+    "question": "某試驗板以相同幾何換用輕質混凝土，假定有效剛度降為 0.85 倍，指定模態質量也恰降為 0.85 倍。只按單自由度無阻尼模型，頻率如何改變？",
+    "options": [
+      "降低 15%",
+      "變為 0.7225 倍",
+      "不變",
+      "提高約 8.5%"
+    ],
+    "answer": 2,
+    "solution": "頻率與 √(k/m) 成正比。題設剛度和模態質量按相同比例縮小，k/m 保持不變，所以自然頻率不變。這不代表真實樓板換料時其他模態或阻尼也必定不變。",
+    "explanation": "頻率與 √(k/m) 成正比。題設剛度和模態質量按相同比例縮小，k/m 保持不變，所以自然頻率不變。這不代表真實樓板換料時其他模態或阻尼也必定不變。",
+    "optionExplanations": [
+      "把剛度或質量比例直接當作頻率比例。",
+      "兩比例不應相乘，且頻率取平方根。",
+      "正確：依剛度和模態質量比值，而非各自單看。",
+      "只算質量下降造成的效應，無視剛度亦下降。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1826",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1826,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的剛度與變形",
+    "question": "兩支同尺寸展示梁的質量和彈性模數資料都齊，另有一次載重卸除後位移讀值。若只想估「同一次卸載前後恢復的撓度」，哪個資料組合最直接？",
+    "options": [
+      "同一量測點的卸載前讀數及卸載後讀數之差",
+      "只用重量差，無須看撓度紀錄",
+      "兩梁的初始抗壓強度之和",
+      "以不同量測基準的一個跨中值和一個支承值直接相減"
+    ],
+    "answer": 0,
+    "solution": "卸載回復是同一物理點在該事件前後的位移增量，須用同一基準與讀值時刻定義。材料模數和自重可幫助解釋結果，但不能代替已有的兩次位移量測。",
+    "explanation": "卸載回復是同一物理點在該事件前後的位移增量，須用同一基準與讀值時刻定義。材料模數和自重可幫助解釋結果，但不能代替已有的兩次位移量測。",
+    "optionExplanations": [
+      "正確：同點同基準取差最能取得所問回復量。",
+      "重量不能說明同一次實測回復變形。",
+      "強度並不給卸載前後的位移值。",
+      "不同點與基準混合可能把基準差當作變形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1827",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1827,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的抗拉與試驗",
+    "question": "兩種混凝土的抗壓強度均為題給的 32 MPa；輕質配比的劈裂強度實測為 2.45 MPa、普通配比為 3.10 MPa。只求前者相對後者的劈裂強度比例，約是多少？",
+    "options": [
+      "100%",
+      "79%",
+      "126%",
+      "65%"
+    ],
+    "answer": 1,
+    "solution": "以輕質配比的劈裂強度除以普通配比的劈裂強度，2.45/3.10≈0.790。抗壓強度恰巧相同不會改變這個計算，也不能把這一組試件的比例一概當成任何材料通用係數。",
+    "explanation": "以輕質配比的劈裂強度除以普通配比的劈裂強度，2.45/3.10≈0.790。抗壓強度恰巧相同不會改變這個計算，也不能把這一組試件的比例一概當成任何材料通用係數。",
+    "optionExplanations": [
+      "用兩配比相同的抗壓強度取代不同的劈裂強度。",
+      "正確：依要求以前者的劈裂值除以後者。",
+      "把分子分母顛倒。",
+      "0.65 為兩值相差的 MPa 數值，不是百分比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1828",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1828,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的抗拉與試驗",
+    "question": "某教育模型將一個「僅供題用」的無因次係數 0.82 乘在普通混凝土的無筋剪力分項 75 kN，鋼筋分項 45 kN 不適用該係數。依本題純算術定義，新兩分項合計多少？",
+    "options": [
+      "61.5 kN",
+      "111.9 kN",
+      "106.5 kN",
+      "98.4 kN"
+    ],
+    "answer": 2,
+    "solution": "題設係數只修正 75 kN 的分項，得到 75×0.82=61.5 kN；鋼筋分項仍以 45 kN 加總，合計 106.5 kN。這個結果不是法規值，重點是先辨認係數適用於哪個物理分量。",
+    "explanation": "題設係數只修正 75 kN 的分項，得到 75×0.82=61.5 kN；鋼筋分項仍以 45 kN 加總，合計 106.5 kN。這個結果不是法規值，重點是先辨認係數適用於哪個物理分量。",
+    "optionExplanations": [
+      "只算混凝土分項，未加完整合計。",
+      "錯將減少 18% 套到 45 kN 的鋼筋分項。",
+      "正確：先調整被指定的混凝土分項，再加原鋼筋分項。",
+      "把整個 120 kN 同時乘以 0.82。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1829",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1829,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的抗拉與試驗",
+    "question": "輕質混凝土的兩組試件均有抗壓結果，其中一組的劈裂拉力結果未完成。若研究問題要比較兩配比在指定條件下的實測抗拉差異，何者最嚴謹？",
+    "options": [
+      "兩組抗壓相同就可在報告寫抗拉實測也相同",
+      "先任填另一配比的抗拉值，列入兩組測平均",
+      "使用密度的數字直接當成抗拉強度的 MPa 數值",
+      "指出缺少一組抗拉類量測，不能由相等抗壓值代替該組實測結果"
+    ],
+    "answer": 3,
+    "solution": "抗壓試驗和劈裂試驗的受力狀態不同。若目標是比較實測抗拉類性質，必須有適當試法、對應試件及結果；可另外清楚標記估算值，但不能將估算當成缺少的測試。",
+    "explanation": "抗壓試驗和劈裂試驗的受力狀態不同。若目標是比較實測抗拉類性質，必須有適當試法、對應試件及結果；可另外清楚標記估算值，但不能將估算當成缺少的測試。",
+    "optionExplanations": [
+      "抗壓相同不足以宣告另一種試驗結果。",
+      "移植另一配比讀值不具量測證據。",
+      "密度和強度的量綱本來不同。",
+      "正確：把直接證據與尚待補測分開。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1830",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1830,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的抗拉與試驗",
+    "question": "一系列普通與輕質混凝土試驗，劈裂組的幾何完全相同。文書班想用一個常數換算不同尺寸的圓柱，並說破壞力更大必是劈裂強度更高。何種判讀能正確區別？",
+    "options": [
+      "同尺寸下可比較破壞力；跨尺寸須按受力公式及試驗條件換算",
+      "任何尺寸一律能把破壞力數值當成強度",
+      "尺寸一改變，任何兩組抗拉結果都不可能比較",
+      "只要配比相同，兩個不同尺寸的破壞力必一樣"
+    ],
+    "answer": 0,
+    "solution": "在相同測法與尺寸下，破壞力的比例能對應到劈裂強度比例；跨尺寸時受力的直徑與長度等因素進入計算，不能只看破壞荷重。本題只談試驗結果的比較，不是指定合格門檻。",
+    "explanation": "在相同測法與尺寸下，破壞力的比例能對應到劈裂強度比例；跨尺寸時受力的直徑與長度等因素進入計算，不能只看破壞荷重。本題只談試驗結果的比較，不是指定合格門檻。",
+    "optionExplanations": [
+      "正確：比較時保留幾何、試驗方法和單位的差異。",
+      "力與應力不同，尺寸會影響換算。",
+      "有適合的換算和尺寸效果考慮後，仍可有條件比較。",
+      "相同材料性質不表示不同幾何的總破壞力不變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1831",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1831,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的抗拉與試驗",
+    "question": "某吸水輕骨材被評估作為內部養護來源。研究人員只知道加拌前有預吸水，尚未量釋水行為。是否能宣稱所有吸收的水在拌和當下都立刻算成自由拌和水？",
+    "options": [
+      "能；輕骨材孔隙永遠不留水",
+      "不能；骨材吸收的水在任何情況都絕不釋出",
+      "不能；骨材孔隙的水與立即可用拌和水不必等同",
+      "能；水一經稱重就會在瞬間全進入水泥漿"
+    ],
+    "answer": 2,
+    "solution": "內部養護涉及骨材儲存水及硬化過程中可釋出的部分。是否、何時釋放與材料狀態及水分遷移關係有關，不能把預吸水全部視為當下自由水，也不能斷言永遠沒有後續釋出。",
+    "explanation": "內部養護涉及骨材儲存水及硬化過程中可釋出的部分。是否、何時釋放與材料狀態及水分遷移關係有關，不能把預吸水全部視為當下自由水，也不能斷言永遠沒有後續釋出。",
+    "optionExplanations": [
+      "多孔骨材可以保留所吸收的水。",
+      "忽略了後續釋水供水泥系統使用的可能性。",
+      "正確：區分骨材孔隙水與當下可參與的自由水。",
+      "秤得有水不代表瞬間離開骨材孔隙。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1832",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1832,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的抗拉與試驗",
+    "question": "在相同培養條件下，某組輕質混凝土收縮試棒具有 200 mm 的量測基長，第二個參考點相對第一個縮近 0.06 mm。僅就這段的平均收縮應變大小，是多少？",
+    "options": [
+      "30 με",
+      "0.06 με",
+      "3,333 με",
+      "300 με"
+    ],
+    "answer": 3,
+    "solution": "平均應變為長度變化除以基長，0.06/200=0.00030。換算微應變需乘 10⁶，所以大小是 300 με；若取伸長為正，帶符號值應為 −300 με。這只是試棒該段的平均值。",
+    "explanation": "平均應變為長度變化除以基長，0.06/200=0.00030。換算微應變需乘 10⁶，所以大小是 300 με；若取伸長為正，帶符號值應為 −300 με。這只是試棒該段的平均值。",
+    "optionExplanations": [
+      "微應變換算少一個十倍。",
+      "把長度變化量直接當應變。",
+      "把分母分子量級弄混，不能作正確的比值。",
+      "正確：同一長度單位先取無因次比，再換算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1833",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1833,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的抗拉與試驗",
+    "question": "研究人員記錄兩組同齡期混凝土的收縮，但輕質試件養護期保持濕潤，另一組較早移到乾燥室。想由試驗比較骨材種類本身的影響，下列何者適當？",
+    "options": [
+      "需控制或補充共同的養護及乾燥紀錄，否則材料與環境效應混在一起",
+      "同齡期就一定是控制完備的比較",
+      "只要重量相近，兩組濕度差會自動抵消",
+      "含水狀況只造成顏色變化，不影響收縮比較"
+    ],
+    "answer": 0,
+    "solution": "收縮受材料組成、養護及濕度歷程共同影響。兩組同齡期並不能取代相同濕潤、乾燥暴露條件，若目的要隔離骨材種類就須控制其他變數或清楚承認混雜。",
+    "explanation": "收縮受材料組成、養護及濕度歷程共同影響。兩組同齡期並不能取代相同濕潤、乾燥暴露條件，若目的要隔離骨材種類就須控制其他變數或清楚承認混雜。",
+    "optionExplanations": [
+      "正確：維持可比較的試驗設計，不把多項差異歸給單一因素。",
+      "齡期不是養護歷程。",
+      "質量相近不能證明蒸散或內部水分梯度相同。",
+      "含水與乾燥歷史正是收縮的相關條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1834",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1834,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構輕質混凝土的抗拉與試驗",
+    "question": "非承重展示牆也使用「輕質混凝土」作標示。若另一件示範構件指定結構輕質混凝土，是否能只從同樣是輕質的標示判定兩種產品等效？",
+    "options": [
+      "不能，只要混凝土較輕就永遠不能用於任何結構",
+      "不能，須核對密度所屬狀態、力學性能和原核准用途",
+      "可以，兩者用相同的形容詞即可",
+      "可以，因輕質材料一律具有相同的抗裂和鋼筋握裹能力"
+    ],
+    "answer": 1,
+    "solution": "「輕質」首先是材料類別的描述，不能替代該構件要求的承載、變形和耐久等性能證據。結構型輕質混凝土確有其適用範圍，但不能用非承重產品的名稱或外觀來證明等效。",
+    "explanation": "「輕質」首先是材料類別的描述，不能替代該構件要求的承載、變形和耐久等性能證據。結構型輕質混凝土確有其適用範圍，但不能用非承重產品的名稱或外觀來證明等效。",
+    "optionExplanations": [
+      "確有依適用要求設計和查核的結構輕質混凝土。",
+      "正確：核對用途與相應試驗或規格才有可比性。",
+      "產品名稱相似不能取代結構性能證明。",
+      "材料類別跨度大，不必然具有相同抗裂性或握裹。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-213-14(23)：結構輕骨材混凝土指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?ItemID=213U14&Language=English&Units=Metric"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
