@@ -259525,5 +259525,3705 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1920",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1920,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "禮堂固定觀眾椅放樣與交接",
+    "question": "禮堂固定座椅送審平面只有座號，沒有列每椅尺寸及座旁通道。按題示 Smithsonian 設計規格，下一步應補什麼？",
+    "options": [
+      "座號排列供訂票即可，不需再補",
+      "加上任一型號的照片就能量到實地尺寸",
+      "提供各座型、尺寸、通道及現場量測能互核的完整座椅配置",
+      "以椅布色卡代替平面和剖面"
+    ],
+    "answer": 2,
+    "solution": "固定座椅從製造到安裝得同時對應場館實際空間、每張座椅的外廓及留給人員通行的位置。完整的座椅平面應以核准圖及實測資料釐清各型座的尺寸、位置和通道。座號有助定位，但不能證明各座尺寸與實地空間配合。",
+    "explanation": "固定座椅從製造到安裝得同時對應場館實際空間、每張座椅的外廓及留給人員通行的位置。完整的座椅平面應以核准圖及實測資料釐清各型座的尺寸、位置和通道。座號有助定位，但不能證明各座尺寸與實地空間配合。",
+    "optionExplanations": [
+      "座號不包含空間占用資訊",
+      "型錄照片不是本案實測或定位",
+      "正確：提供型號尺寸與安裝界面所需的配置證據",
+      "色卡只能說明外觀的一部分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Smithsonian Institution・Design Standards 2021 Vol. 1，12.3.4.1 Fixed Auditorium Seating",
+        "url": "https://www.wbdg.org/FFC/SI/si_sds_vol1.pdf#page=370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1921",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1921,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "禮堂固定觀眾椅放樣與交接",
+    "question": "觀眾席有逐排向外張開的扇形邊界。採購擬把各排椅橫向位置複製成同一組，因為座椅款式一樣。指定設計要保持走道側端架排列順暢。怎樣核對？",
+    "options": [
+      "全棟一律調整同一排起點就會自動到位",
+      "需依逐排尺寸實放，查兩側端架沿各自通道線的對位",
+      "椅款相同可無視通道幾何變化",
+      "以活動椅填補所有端架剩餘空隙"
+    ],
+    "answer": 1,
+    "solution": "扇形座席的每排有效寬及兩側與走道的交會位置可能不同。為使端架沿造型線排列，應按各排核准的椅尺寸、側向及弧形位置驗證，不能把中間排的模組原樣套到全部。必要的實地放樣要在固定前做，以便發現尺寸或排列矛盾。",
+    "explanation": "扇形座席的每排有效寬及兩側與走道的交會位置可能不同。為使端架沿造型線排列，應按各排核准的椅尺寸、側向及弧形位置驗證，不能把中間排的模組原樣套到全部。必要的實地放樣要在固定前做，以便發現尺寸或排列矛盾。",
+    "optionExplanations": [
+      "只改單排不足以控制整個扇形",
+      "正確：依逐排側邊形狀和核准椅尺度重查",
+      "座椅同款不代表安裝範圍相同",
+      "活動椅會改變通行及承諾配置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Smithsonian Institution・Design Standards 2021 Vol. 1，12.3.4.1 Fixed Auditorium Seating",
+        "url": "https://www.wbdg.org/FFC/SI/si_sds_vol1.pdf#page=370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1922",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1922,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "禮堂固定觀眾椅放樣與交接",
+    "question": "椅具定著可以選鎖在踏面或承於階梯垂直面，圖面已採後者。到貨卻是同造型但僅具踏面底座的款式。應如何驗收？",
+    "options": [
+      "兩種固定基準與承托形狀不同，按原核准級面安裝型號查",
+      "任何椅腳只轉 90° 就一定可用",
+      "只要座面水平可自動改踏面孔",
+      "用椅墊厚度作為型號相符證據"
+    ],
+    "answer": 0,
+    "solution": "固定座椅可配不同承座截面及固定位置，地板承底式和階梯立面承托式並不是單純轉向就能互換。選擇應對應原來送審的椅架、固定面與現地構造。即使椅背、座墊看起來相同，承托系統仍是需要分開核對的要項。",
+    "explanation": "固定座椅可配不同承座截面及固定位置，地板承底式和階梯立面承托式並不是單純轉向就能互換。選擇應對應原來送審的椅架、固定面與現地構造。即使椅背、座墊看起來相同，承托系統仍是需要分開核對的要項。",
+    "optionExplanations": [
+      "正確：用以區分實際固定部位及承座",
+      "轉向不會改變型號構造",
+      "表面水平不表示固定細節可改",
+      "座墊不代表椅架接點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Irwin Seating・Auditorium Design Basics（Row Spacing, Chair Envelope and Mounting）",
+        "url": "https://www.irwinseating.com/resources/auditorium-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1923",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1923,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "禮堂固定觀眾椅放樣與交接",
+    "question": "座席每兩排的定位基準相距 970 mm；核准剖面某兩椅相對該基準沿通行方向合計侵入 615 mm，增列寫字板收合時另侵入 27 mm。不計其他障礙，只核對本案要求 340 mm 的淨通行。結果如何？",
+    "options": [
+      "餘 355 mm，通過",
+      "餘 328 mm，超過 12 mm",
+      "餘 970 mm，通過",
+      "淨 328 mm，短缺 12 mm"
+    ],
+    "answer": 3,
+    "solution": "排距是兩條定位基準的長度，不等於兩排椅外形之間剩餘的走行空間。九百七十減相向座椅占去的六百一十五，再扣寫字板二十七，得三百二十八毫米。比本案要求少十二；只取新增寫字板前的淨長會高估通路尺寸。",
+    "explanation": "排距是兩條定位基準的長度，不等於兩排椅外形之間剩餘的走行空間。九百七十減相向座椅占去的六百一十五，再扣寫字板二十七，得三百二十八毫米。比本案要求少十二；只取新增寫字板前的淨長會高估通路尺寸。",
+    "optionExplanations": [
+      "漏扣寫字板所占空間",
+      "淨寬算對但不及限值",
+      "排距未扣任何侵入",
+      "正確：按全數侵入計算及判定正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Irwin Seating・Auditorium Design Basics（Row Spacing, Chair Envelope and Mounting）",
+        "url": "https://www.irwinseating.com/resources/auditorium-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1924",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1924,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "禮堂固定觀眾椅放樣與交接",
+    "question": "查觀眾椅端座時，標配杯架在原核准椅外廓內，改規格杯架卻突出到側走道。製品的椅背寬度沒有改。合宜的驗收怎麼做？",
+    "options": [
+      "改用椅背寬度重新平均所有走道寬度",
+      "只確認杯架顏色不會影響方向",
+      "將突出的杯架納入實際淨空包絡，重新核對核准走道",
+      "椅背寬相同，因此配件永遠不改變通行"
+    ],
+    "answer": 2,
+    "solution": "固定椅的空間使用界面要看所有裝上去的部件，而非只參考椅背圖上的主體寬度。當杯架或其它附件超出核准外廓，就要把凸出部分視為測量條件，核對真實可行走的空間。使用時的包絡應在正式固定前確認。",
+    "explanation": "固定椅的空間使用界面要看所有裝上去的部件，而非只參考椅背圖上的主體寬度。當杯架或其它附件超出核准外廓，就要把凸出部分視為測量條件，核對真實可行走的空間。使用時的包絡應在正式固定前確認。",
+    "optionExplanations": [
+      "平均無法回答單點侵入",
+      "顏色不影響幾何外廓",
+      "正確：配件已超出原外廓需計入",
+      "低估座位的整體外緣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Irwin Seating・Auditorium Design Basics（Row Spacing, Chair Envelope and Mounting）",
+        "url": "https://www.irwinseating.com/resources/auditorium-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1925",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1925,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "禮堂固定觀眾椅放樣與交接",
+    "question": "曲排禮堂現況反映各排踏面實作線不完全吻合施工底圖。座椅尚未鎖上，原廠送審圖已核定。施工方先按核定圖打孔再調整適用位置。較妥當的順序是？",
+    "options": [
+      "直接固定再用木楔遮孔",
+      "在實際踏面重現座位排布線，先核對尺寸偏差並釐清後固定",
+      "照片裡似對得上便留到完工再驗",
+      "把排位差值全部用調椅面布料消除"
+    ],
+    "answer": 1,
+    "solution": "座位施工圖核准建立了原設計的配置；實際放樣則確認這套配置能落在完工的踏階幾何上。當施工尺寸有差，要以實測覆核椅架與端位並在有權責的程序內調整，在正式固定前留有修正機會，而不是先打孔導致可用位置受到限制。",
+    "explanation": "座位施工圖核准建立了原設計的配置；實際放樣則確認這套配置能落在完工的踏階幾何上。當施工尺寸有差，要以實測覆核椅架與端位並在有權責的程序內調整，在正式固定前留有修正機會，而不是先打孔導致可用位置受到限制。",
+    "optionExplanations": [
+      "過早固定增加返工",
+      "正確：符合按現地實放與核對的工序",
+      "照片不取代實測放樣",
+      "布料無法修正位置差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Smithsonian Institution・Design Standards 2021 Vol. 1，12.3.4.1 Fixed Auditorium Seating",
+        "url": "https://www.wbdg.org/FFC/SI/si_sds_vol1.pdf#page=370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1926",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1926,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "禮堂固定觀眾椅放樣與交接",
+    "question": "接縫修改後的一排座號牌仍全數到齊，但座椅次序與售票平面有兩張互換。現場驗收最有力的方式是？",
+    "options": [
+      "沿實地逐席核對排號、座號及售票圖的對應，包括跳號位置",
+      "整箱座號牌件數一樣便合格",
+      "只從最遠入口目測色卡相近",
+      "核對座椅數量和票數即可不看座位位置"
+    ],
+    "answer": 0,
+    "solution": "固定座號和實際位置的對應能讓觀眾在場內找到正確椅位。只點牌數或場內總席數不能查出票號互換或施工時跳號。驗收應沿各排固定方向比對完整圖表和椅牌，有保留、不連號或特殊席時要另註相應座標。",
+    "explanation": "固定座號和實際位置的對應能讓觀眾在場內找到正確椅位。只點牌數或場內總席數不能查出票號互換或施工時跳號。驗收應沿各排固定方向比對完整圖表和椅牌，有保留、不連號或特殊席時要另註相應座標。",
+    "optionExplanations": [
+      "正確：驗證票號與實體位置",
+      "數量不辨識順序",
+      "檢查顏色與該問題無關",
+      "票數不會揭露實際位置交換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GSA／WBDG・Auditorium Space Type and Construction Criteria（座號與排號）",
+        "url": "https://www.wbdg.org/FFC/GSA/gsa_constr_criteria_auditorium.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1927",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1927,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "禮堂固定觀眾椅放樣與交接",
+    "question": "看台座椅航期到貨較早，裝修工班還要在正上方塗裝。一般施工安排何者可降低對椅背和織布表面的後續損害？",
+    "options": [
+      "座墊只要淺灰即天然抗污染",
+      "讓工人站在已安裝座椅上施工上方",
+      "取消外罩可使布料免受粉塵",
+      "協調上方工序與落座時程，對已入場座背按指定方式保護"
+    ],
+    "answer": 3,
+    "solution": "座椅大批到位後，若上方仍有砂磨或塗裝工作，滴落與施工物品會造成表面缺陷。一般宜讓容易受損的椅面在主要上方作業後才完成安裝，若交叉施工不得避免，應依指定方式遮護並複查，而不是把色澤當作不需保護的理由。",
+    "explanation": "座椅大批到位後，若上方仍有砂磨或塗裝工作，滴落與施工物品會造成表面缺陷。一般宜讓容易受損的椅面在主要上方作業後才完成安裝，若交叉施工不得避免，應依指定方式遮護並複查，而不是把色澤當作不需保護的理由。",
+    "optionExplanations": [
+      "色深淺不能保證免於污染",
+      "椅具不是供站立的平台",
+      "移除保護增加暴露",
+      "正確：藉工序與保護共同降低表面風險"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Smithsonian Institution・Design Standards 2021 Vol. 1，12.3.4.1 Fixed Auditorium Seating",
+        "url": "https://www.wbdg.org/FFC/SI/si_sds_vol1.pdf#page=370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1928",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1928,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "禮堂固定觀眾椅放樣與交接",
+    "question": "椅端列近牆的兩張座椅，原核准配置所用的是不同標稱寬度。到貨是兩個相同寬度且合計剛好等於原兩件總寬。可直接互換嗎？",
+    "options": [
+      "只要合計不變，任何結構接點都不變",
+      "查各椅中心、扶手和端架等局部定位，不能用同總寬證明等效",
+      "只從樣品相簿查椅布紋理",
+      "只量外圍牆而不用查座椅位置"
+    ],
+    "answer": 1,
+    "solution": "相鄰椅總寬一致並不表示每張椅的中心、扶手與端架投影仍在核准位置。不同寬度縮配可影響內部坐標，也可能與走道側的標號、固定點和排布比例衝突。驗收前須逐件對照座椅尺寸和布置，而不能只確認兩端看起來塞得下。",
+    "explanation": "相鄰椅總寬一致並不表示每張椅的中心、扶手與端架投影仍在核准位置。不同寬度縮配可影響內部坐標，也可能與走道側的標號、固定點和排布比例衝突。驗收前須逐件對照座椅尺寸和布置，而不能只確認兩端看起來塞得下。",
+    "optionExplanations": [
+      "總量相同仍可能移動內部接點",
+      "正確：同時核對每件局部基準及接點",
+      "椅布外觀不能判斷定位",
+      "牆邊界不足以驗證座椅布局"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Smithsonian Institution・Design Standards 2021 Vol. 1，12.3.4.1 Fixed Auditorium Seating",
+        "url": "https://www.wbdg.org/FFC/SI/si_sds_vol1.pdf#page=370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1929",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1929,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "禮堂固定觀眾椅放樣與交接",
+    "question": "某禮堂既有座席用可收折寫字板。維修零件表把非寫字板的同色普通扶手列作替換。審核應查看哪個差異？",
+    "options": [
+      "只核對表面的色碼",
+      "扶手都能承同一種附件",
+      "以有無設計整合的收納寫字配件和相符承座型式核對",
+      "普通扶手和寫字板只差地板高程"
+    ],
+    "answer": 2,
+    "solution": "寫字板配套與普通扶手的構件功能不同，可能占用不同的內部空間並依專用承座固定。更換備件前應對照該位置實際裝配、產品部品及要求的收合外廓，不可用同色或外觀接近選代用品，否則原本核准的位置可能失去寫字功能。",
+    "explanation": "寫字板配套與普通扶手的構件功能不同，可能占用不同的內部空間並依專用承座固定。更換備件前應對照該位置實際裝配、產品部品及要求的收合外廓，不可用同色或外觀接近選代用品，否則原本核准的位置可能失去寫字功能。",
+    "optionExplanations": [
+      "色碼不決定功能或支承",
+      "不同產品可能不適配",
+      "正確：同時查附件及其對應承座",
+      "地板高程不表示扶手配件型別"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Irwin Seating・Auditorium Design Basics（Row Spacing, Chair Envelope and Mounting）",
+        "url": "https://www.irwinseating.com/resources/auditorium-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1930",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1930,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "禮堂固定觀眾椅放樣與交接",
+    "question": "靠走道端架的引導照明端點已按土建平面設在扶手外側。座椅商的核准接頭位置圖把它放在走道端架與首支內側中架間的座椅下。靜態審圖先做什麼？",
+    "options": [
+      "核對設備交界及產品定位圖，在座椅施工前釐清盒位，勿改按裝飾布面定位",
+      "測燈色接近即可無視接頭平面位置",
+      "座位多做一張即可移動接點",
+      "完工後把箱蓋漆同色互相抵銷"
+    ],
+    "answer": 0,
+    "solution": "走道端架、第一個內側中架及座底之間的配置，是座椅供應商安排端部照明接口的位置基準。土建點位若落在外側，要在座椅固定前依核准定位圖協調。接頭不是由可見布面決定，也不能藉改表面顏色回復要求位置。",
+    "explanation": "走道端架、第一個內側中架及座底之間的配置，是座椅供應商安排端部照明接口的位置基準。土建點位若落在外側，要在座椅固定前依核准定位圖協調。接頭不是由可見布面決定，也不能藉改表面顏色回復要求位置。",
+    "optionExplanations": [
+      "正確：由座架定位及機電界面預先協調",
+      "色溫不能改變盒位",
+      "增加座數不等於正確改接口",
+      "漆色不能搬移盒位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Irwin Seating・J-Box Placement for Aisle Lighting",
+        "url": "https://www.irwinseating.com/resources/auditorium-design/aisle-lighting/j-box-placement"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1931",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1931,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "禮堂固定觀眾椅放樣與交接",
+    "question": "一區觀眾席的座面與椅背織布一致，甲廠證書卻只涵蓋原椅背件，承包商要當作新座椅組合的全部測試文件。應怎麼回？",
+    "options": [
+      "同色纖維便自動適用任一椅架",
+      "椅背資料只能支持所覆蓋的構件，應另核對本次核定整椅要求及報告樣件",
+      "把證書頁數增加兩倍即可代表整套",
+      "直接使用椅背的型號碼命名所有部件"
+    ],
+    "answer": 1,
+    "solution": "測試證明具有樣件及適用範圍。織布或椅背可能符合某項要求，但新椅架與座面組合是否符合另一個整椅要求，仍應查核完整試驗範圍和實際型號。不能因為椅具分件外觀同色，讓只有一種部件的資料取代整個座位。",
+    "explanation": "測試證明具有樣件及適用範圍。織布或椅背可能符合某項要求，但新椅架與座面組合是否符合另一個整椅要求，仍應查核完整試驗範圍和實際型號。不能因為椅具分件外觀同色，讓只有一種部件的資料取代整個座位。",
+    "optionExplanations": [
+      "共有色紋不會擴充證明的適用範圍",
+      "正確：比對報告到底涵蓋部件還是整椅",
+      "頁數不是試件組成",
+      "換品名不能產生完整試驗資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Smithsonian Institution・Design Standards 2021 Vol. 1，12.3.4.1 Fixed Auditorium Seating",
+        "url": "https://www.wbdg.org/FFC/SI/si_sds_vol1.pdf#page=370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1932",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1932,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "禮堂固定觀眾椅放樣與交接",
+    "question": "改裝禮堂最後一排的背後是矮牆。座椅商送來較高、後仰更大的椅背，但地面排線不變。靜態驗收重要的是什麼？",
+    "options": [
+      "原排線沒變，椅背自然沒干涉",
+      "只看椅布顏色與牆同深",
+      "把椅墊收起必定消除所有椅背干涉",
+      "核對新椅背外伸及高度與後牆的實際關係"
+    ],
+    "answer": 3,
+    "solution": "固定座椅的地面排線是各座定位，不能表達椅背在剖面內的後傾和後延。改款後即使承座使用同樣位置，也可能使高處或後端更接近矮牆。查驗應疊合新椅的工廠剖面和完工牆的位置，先確認有無碰撞及影響原所需空間。",
+    "explanation": "固定座椅的地面排線是各座定位，不能表達椅背在剖面內的後傾和後延。改款後即使承座使用同樣位置，也可能使高處或後端更接近矮牆。查驗應疊合新椅的工廠剖面和完工牆的位置，先確認有無碰撞及影響原所需空間。",
+    "optionExplanations": [
+      "排線只決定低處位置",
+      "色相不涉及物件外形",
+      "收座面不一定改變固定椅背",
+      "正確：把後背外廓與相鄰構造一起查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Irwin Seating・Auditorium Design Basics（Row Spacing, Chair Envelope and Mounting）",
+        "url": "https://www.irwinseating.com/resources/auditorium-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1933",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1933,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "禮堂固定觀眾椅放樣與交接",
+    "question": "禮堂有完成驗收、裝箱出廠、最後安裝三個日期。題設合約採 Smithsonian 模式，椅具一般材工保證從最終驗收起算，另有重力回位部件保證。文件應怎麼填？",
+    "options": [
+      "選最早裝箱日給兩者統一起算",
+      "用最晚一次打掃取代驗收日期",
+      "列出指定驗收起算日，分開基本材工和特定回位部件的保證範圍",
+      "直接把兩個保證合併成其中較短的期限"
+    ],
+    "answer": 2,
+    "solution": "特定合約可就一般材料工藝和座面重力回位部件列不同保證條件。交接應如實記錄契約所選的起算事件及每一項範圍，便於日後判定何種故障有相應保證。出廠和完工日期本身不必然就是合同明定的最終驗收。",
+    "explanation": "特定合約可就一般材料工藝和座面重力回位部件列不同保證條件。交接應如實記錄契約所選的起算事件及每一項範圍，便於日後判定何種故障有相應保證。出廠和完工日期本身不必然就是合同明定的最終驗收。",
+    "optionExplanations": [
+      "合同沒有選出廠起算",
+      "打掃並非契約事件",
+      "正確：分列起點、類別與相應範圍",
+      "合併為較短時間可能遺漏已核定內容"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Smithsonian Institution・Design Standards 2021 Vol. 1，12.3.4.1 Fixed Auditorium Seating",
+        "url": "https://www.wbdg.org/FFC/SI/si_sds_vol1.pdf#page=370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1934",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1934,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "伸縮觀眾看台配置與靜態查驗",
+    "question": "體育館允許換成後側自立、以地面承接的收納看台款，原牆面是不能用來承托的飾牆。進場核對重點是什麼？",
+    "options": [
+      "確認背柱與地面由核准支承承接，不把飾牆當成固定靠背支點",
+      "有一面牆在後方就代表可用牆附式",
+      "只查後牆顏色是否足以隱蔽",
+      "將所有支承備件併入前排踢腳附件便成立"
+    ],
+    "answer": 0,
+    "solution": "自立的地面承接布局是讓後柱等構件依核准方式在地面承托，與要求後牆具固定能力的牆附式不同。背後看到一面牆不等於具備錨定和受力條件，應按送審系統來比對真正支承界面，而不因外觀靠牆便改判支承路徑。",
+    "explanation": "自立的地面承接布局是讓後柱等構件依核准方式在地面承托，與要求後牆具固定能力的牆附式不同。背後看到一面牆不等於具備錨定和受力條件，應按送審系統來比對真正支承界面，而不因外觀靠牆便改判支承路徑。",
+    "optionExplanations": [
+      "正確：辨識該款真正承接界面",
+      "飾牆不一定有承托能力",
+      "隱蔽外觀不表示固定方式",
+      "踢腳不應用來取代整套支承"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hussey Seating・MAXAM Telescopic Gym Seating: Product Configurations and Design Options",
+        "url": "https://www.husseyseating.com/products/maxam/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1935",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1935,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "伸縮觀眾看台配置與靜態查驗",
+    "question": "嵌入式多排看台收合後，企圖與室內牆面接近齊平。工場只用各排開啟時深度來量牆凹槽，連閉合的蓋板和導向配件厚度都沒列。怎麼查？",
+    "options": [
+      "展開深度即是最小凹槽，不需任何其它數據",
+      "牆厚越少就一定可放下所有縮回構件",
+      "依核准收合總外廓、凹槽和導向組合一併查配合",
+      "把看台色彩改深可以代替嵌槽尺寸修正"
+    ],
+    "answer": 2,
+    "solution": "嵌入式的凹槽要容納收合後的系統及其周邊零件，而打開供觀眾就坐時的長度服務不同功能。應以指定型號收起的輪廓、保留的檢查空間及導向片位置尺寸去比對現場凹槽，不能拿打開後佔地尺寸單獨定全套施工界面。",
+    "explanation": "嵌入式的凹槽要容納收合後的系統及其周邊零件，而打開供觀眾就坐時的長度服務不同功能。應以指定型號收起的輪廓、保留的檢查空間及導向片位置尺寸去比對現場凹槽，不能拿打開後佔地尺寸單獨定全套施工界面。",
+    "optionExplanations": [
+      "兩個狀態的幾何不同",
+      "牆厚少不保證凹槽深且合型",
+      "正確：核對收合值及嵌槽組件介面",
+      "色度無法增加凹槽深度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Irwin Seating・Recessed VersaTract Platform, closure and mounting",
+        "url": "https://www.irwinseating.com/products/collections/recessed"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1936",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1936,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "伸縮觀眾看台配置與靜態查驗",
+    "question": "依題的核准尺寸表，基本閉合深度 1,240 mm，嵌入方案須比它多留 157 mm；現況可用 1,365 mm。只以此條件判定？",
+    "options": [
+      "符合，因基準深度低於現況",
+      "尚餘 125 mm，可調整用途",
+      "符合，因早已超過嵌入增量",
+      "至少需 1,397 mm，尚差 32 mm"
+    ],
+    "answer": 3,
+    "solution": "凹槽深度要同時計入基本閉合量和指定嵌入增加值，兩者相加得一千三百九十七毫米。現況一千三百六十五少三十二，不能把比基本深度多的一百二十五全部看成餘量，因規格加出的嵌槽條件比它較大。",
+    "explanation": "凹槽深度要同時計入基本閉合量和指定嵌入增加值，兩者相加得一千三百九十七毫米。現況一千三百六十五少三十二，不能把比基本深度多的一百二十五全部看成餘量，因規格加出的嵌槽條件比它較大。",
+    "optionExplanations": [
+      "基準未含嵌入增量",
+      "這是只扣原基本深度的差額",
+      "只看增量沒有計入設備本體",
+      "正確：基準、追加值及短缺正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hussey Seating・MAXAM Dimensional Data，p.2 閉合／展開增量",
+        "url": "https://www.husseyseating.com/content/MAXAM/MAXAM-Dim-Data.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1937",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1937,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "伸縮觀眾看台配置與靜態查驗",
+    "question": "二樓觀眾看台指定反向收合型，收納端和一般牆附向外型不同。施工圖把原核准圖反向收合的工作區畫成普通型。該怎麼處理？",
+    "options": [
+      "座椅樣式仍相同即可",
+      "回到反向型的原廠收合方向及樓層條件核對平面與剖面",
+      "全部看台都只能朝同一側收合",
+      "把二樓最遠的觀眾座改編號就能使路徑正確"
+    ],
+    "answer": 1,
+    "solution": "反向收合是一種特別的配置方式，不是單純在平面圖把座椅方向符號反著畫。它會改變收納設備靠向位置與場館邊界介面，應用本型號的閉合、展開圖和應供安裝的位置再比對，避免套用普通牆附型造成場地空間矛盾。",
+    "explanation": "反向收合是一種特別的配置方式，不是單純在平面圖把座椅方向符號反著畫。它會改變收納設備靠向位置與場館邊界介面，應用本型號的閉合、展開圖和應供安裝的位置再比對，避免套用普通牆附型造成場地空間矛盾。",
+    "optionExplanations": [
+      "座椅外觀不決定收合方式",
+      "正確：查本產品型式和現場樓層空間",
+      "產品可有不同的收納方向",
+      "座椅號碼不改變設備路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hussey Seating・MAXAM Telescopic Gym Seating: Product Configurations and Design Options",
+        "url": "https://www.husseyseating.com/products/maxam/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1938",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1938,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "伸縮觀眾看台配置與靜態查驗",
+    "question": "嵌入式看台型錄若列有分開收納的端欄與轉接踏階選項，採購表只看到椅面尺寸就賭全部標準內含。何者適當？",
+    "options": [
+      "應逐項比對核准配置及供貨界線，確認端欄和轉接階是否已列入",
+      "任何看台的所有附件都是標準必附",
+      "只要椅面寬度合格就每件都驗收完成",
+      "配件不用點件，場館可用裝飾物代替"
+    ],
+    "answer": 0,
+    "solution": "同一系統可以搭不同端欄、踏階及其他附件，訂購內容要以該工程核准表及訂單為準。座席面尺寸相同不能證明附件到場齊全。需分別將哪一個附件配在哪個看台組或端部寫清楚，避免使用前才發現規格所列的接口漏件。",
+    "explanation": "同一系統可以搭不同端欄、踏階及其他附件，訂購內容要以該工程核准表及訂單為準。座席面尺寸相同不能證明附件到場齊全。需分別將哪一個附件配在哪個看台組或端部寫清楚，避免使用前才發現規格所列的接口漏件。",
+    "optionExplanations": [
+      "正確：根據本批供貨與位置辨認",
+      "選配未必隨主件附送",
+      "椅面查核不包含端部配件",
+      "裝飾物不能取代有功能的附件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hussey Seating・MAXAM Telescopic Gym Seating: Product Configurations and Design Options",
+        "url": "https://www.husseyseating.com/products/maxam/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1939",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1939,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "伸縮觀眾看台配置與靜態查驗",
+    "question": "某配置的彈性前排可換成球隊席、記錄席或預留清空區。管理者用椅面全裝的最大席數當作三種情況共同容量。應怎麼修正？",
+    "options": [
+      "只要同一組都以最大席數代表",
+      "只在展開後數前方立柱即可",
+      "除全裝外還應按各核准布局分列實際固定席及開放區，不以最大數概括",
+      "讓座號在不同模式印成同一人使用可保持容量"
+    ],
+    "answer": 2,
+    "solution": "可調整用途的前排會在不同布置間增減座椅或調整特定開放空間，最大座席數只對應實際採滿座布置的狀態。交接應用各核准平面分別確認座位及保留區，不能讓所有模式都套同一數字，而失去現場真正的座席資訊。",
+    "explanation": "可調整用途的前排會在不同布置間增減座椅或調整特定開放空間，最大座席數只對應實際採滿座布置的狀態。交接應用各核准平面分別確認座位及保留區，不能讓所有模式都套同一數字，而失去現場真正的座席資訊。",
+    "optionExplanations": [
+      "忽略不同狀態中被置換的座位",
+      "立柱數不等於座位數或開放區",
+      "正確：對應實際布置及使用資訊",
+      "標牌不會增加可用的物理座席"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hussey Seating・MAXAM Telescopic Gym Seating: Product Configurations and Design Options",
+        "url": "https://www.husseyseating.com/products/maxam/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1940",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1940,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "伸縮觀眾看台配置與靜態查驗",
+    "question": "看台開放格局顯示 12 排每排 22 席；核准為記錄桌讓出一排局部 8 席，兩個各佔 3 席的轉角另不設座。其他皆安裝。該格局固定實席何者正確？",
+    "options": [
+      "258 席",
+      "264 席",
+      "256 席",
+      "250 席"
+    ],
+    "answer": 3,
+    "solution": "先用排數乘每排完整座位數得二百六十四席。再扣同一核准平面上的記錄桌八席以及兩個轉角共六席，為二百五十席。容量應與被指定的實際座位和用途配置一致，而不是看高一級的總格數或只扣除一類未設位置。",
+    "explanation": "先用排數乘每排完整座位數得二百六十四席。再扣同一核准平面上的記錄桌八席以及兩個轉角共六席，為二百五十席。容量應與被指定的實際座位和用途配置一致，而不是看高一級的總格數或只扣除一類未設位置。",
+    "optionExplanations": [
+      "只扣去轉角合計六席",
+      "把滿排總容量當實席",
+      "只扣去記錄桌八席",
+      "正確：完整扣除兩類被取消位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hussey Seating・MAXAM Telescopic Gym Seating: Product Configurations and Design Options",
+        "url": "https://www.husseyseating.com/products/maxam/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1941",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1941,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "伸縮觀眾看台配置與靜態查驗",
+    "question": "可移位收納式看台的地板和其預定停靠位是不同區。放樣只簽認室內收存房空間，沒有核對使用時停靠位置的地面承接和核准組構。何者合理？",
+    "options": [
+      "收存空間合適即代表任何工作位都可停用",
+      "依實際使用配置與地板接口查核，不以收納位代替運轉與就坐位置",
+      "用輪子顏色核對即可",
+      "在圖上另畫一個儲存間便能證明場上適用"
+    ],
+    "answer": 1,
+    "solution": "移動型看台在存置時的外形和正式使用時的支承狀態不同，停靠及使用位置要按原廠和場館核定圖查證。存放空調房大小合適不能證明場上地面、周邊界面與配置也符合，應分別交付兩種狀態的資料與現場查核。",
+    "explanation": "移動型看台在存置時的外形和正式使用時的支承狀態不同，停靠及使用位置要按原廠和場館核定圖查證。存放空調房大小合適不能證明場上地面、周邊界面與配置也符合，應分別交付兩種狀態的資料與現場查核。",
+    "optionExplanations": [
+      "存收條件不證明使用界面",
+      "正確：分清收存與實際就坐位置的組合",
+      "顏色不是支承證明",
+      "新增畫面沒有驗證設備接口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hussey Seating・MAXAM Telescopic Gym Seating: Product Configurations and Design Options",
+        "url": "https://www.husseyseating.com/products/maxam/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1942",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1942,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "伸縮觀眾看台配置與靜態查驗",
+    "question": "展開試查時，沿看台邊的端欄有一段與設計選用的中間通道欄位置互換。照片上所有欄杆顏色仍相同。何者妥當？",
+    "options": [
+      "按核准圖逐一核對端欄、中間欄及其位置，不能用顏色與總節數代替",
+      "只改兩件編號就能還原欄位",
+      "能看到足夠欄杆就不用確認位置",
+      "端部和中央作用完全等效，可以自由換"
+    ],
+    "answer": 0,
+    "solution": "不同位置的欄件配合看台端面或中間通道，可能採各自的構件與接口。總數相同不會讓調換後的欄位符合原核定配置，應在安全、靜態的檢查下，按現場編號及核准圖核對每一段所在及相應效果，避免只拍一張整體顏色照。",
+    "explanation": "不同位置的欄件配合看台端面或中間通道，可能採各自的構件與接口。總數相同不會讓調換後的欄位符合原核定配置，應在安全、靜態的檢查下，按現場編號及核准圖核對每一段所在及相應效果，避免只拍一張整體顏色照。",
+    "optionExplanations": [
+      "正確：按真正使用位置辨識配件",
+      "重新命名不會修正實際調換",
+      "總節數無法查位置",
+      "位置與功能不是任意同等"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hussey Seating・MAXAM Telescopic Gym Seating: Product Configurations and Design Options",
+        "url": "https://www.husseyseating.com/products/maxam/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1943",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1943,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "伸縮觀眾看台配置與靜態查驗",
+    "question": "體育館看台岸邊的布簾可以遮蔽收納後的底部側面，工地想把它以護欄名目替代原核准端欄。何者合理？",
+    "options": [
+      "有同色布就可以抵抗需要欄的受力",
+      "端簾和端欄為不同功能配件，需分別核對，不因遮住畫面就當欄使用",
+      "只要布簾夠長即可符合",
+      "用布簾現場外觀推定端欄已施工"
+    ],
+    "answer": 1,
+    "solution": "端簾是外觀遮罩或圖像展示等用途，不能從面積、色澤或垂落高度判定具有端欄所需的阻擋功能。指定工程若兩件都有標註，應分開確認本體、位置和相鄰構件，不可讓可見的布層掩飾原核准欄件缺少。",
+    "explanation": "端簾是外觀遮罩或圖像展示等用途，不能從面積、色澤或垂落高度判定具有端欄所需的阻擋功能。指定工程若兩件都有標註，應分開確認本體、位置和相鄰構件，不可讓可見的布層掩飾原核准欄件缺少。",
+    "optionExplanations": [
+      "布簾的色彩不表示承載條件",
+      "正確：正確區分附件的實際用途",
+      "長度不能代表阻擋性能",
+      "遮覆不會形成端欄"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hussey Seating・MAXAM Telescopic Gym Seating: Product Configurations and Design Options",
+        "url": "https://www.husseyseating.com/products/maxam/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1944",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1944,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "伸縮觀眾看台配置與靜態查驗",
+    "question": "體育館指定原廠 Classic Wood 長凳板，材料護理表卻附同系列 CourtSide 模製座殼的表面說明。交付要怎樣補正？",
+    "options": [
+      "木凳和模成座殼都屬同看台，所以面層說明可共用",
+      "只要所在排相同，木板的指接與表面處理無須核對",
+      "比較兩款最長的型號名稱即可代替家具樣品",
+      "按已訂的座面材料及工廠飾面分列維護方式，不能用同平台配件互代"
+    ],
+    "answer": 3,
+    "solution": "同一收納看台平台可以選不同座面。指定的木凳板有木板接續與工廠表面塗裝等特徵，模製座殼則是另一種製品。交付應讓已裝座面及其加工飾面和供應商所給的維護說明對上，不能拿平台名稱相同來移用另一款座面的產品說明。",
+    "explanation": "同一收納看台平台可以選不同座面。指定的木凳板有木板接續與工廠表面塗裝等特徵，模製座殼則是另一種製品。交付應讓已裝座面及其加工飾面和供應商所給的維護說明對上，不能拿平台名稱相同來移用另一款座面的產品說明。",
+    "optionExplanations": [
+      "平台相同而座面材不同",
+      "排別不能證明座面用料和處理",
+      "型號名稱長短跟表面無關",
+      "正確：對應真正安裝的座面系統及製品資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hussey Seating・MAXAM Telescopic Gym Seating: Product Configurations and Design Options",
+        "url": "https://www.husseyseating.com/products/maxam/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1945",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1945,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "伸縮觀眾看台配置與靜態查驗",
+    "question": "題設原廠表列八排伸縮看台，逐排升高 244 mm 型的最高座面為 2,143 mm，逐排升高 295 mm 型為 2,499 mm。兩組座位位在同一地坪。用前者的剖面估後者的最高座面，會低估多少？",
+    "options": [
+      "51 mm",
+      "2,143 mm",
+      "356 mm",
+      "4,642 mm"
+    ],
+    "answer": 2,
+    "solution": "這裡要的是整套最高座面標高的差，不是單一階的升高差。依題採用的原廠表，兩組地面基準同高，可用最高座面報值二千四百九十九減二千一百四十三，得到三百五十六毫米。不能拿兩種相鄰排的階高差五十一直接當成累積後差值。",
+    "explanation": "這裡要的是整套最高座面標高的差，不是單一階的升高差。依題採用的原廠表，兩組地面基準同高，可用最高座面報值二千四百九十九減二千一百四十三，得到三百五十六毫米。不能拿兩種相鄰排的階高差五十一直接當成累積後差值。",
+    "optionExplanations": [
+      "只是單階高差",
+      "只引用第一組最高座面高",
+      "正確：兩組最高座面用同基準相減",
+      "把兩組高度加總，不是低估值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hussey Seating・MAXAM Dimensional Data，p.2 閉合／展開增量",
+        "url": "https://www.husseyseating.com/content/MAXAM/MAXAM-Dim-Data.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1946",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1946,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "伸縮觀眾看台配置與靜態查驗",
+    "question": "學校體育館加裝前方抬高通道，看台廠另列可選配過渡踏階。平面顯示前方人流仍與原館平面交會，施工收尾還應查什麼？",
+    "options": [
+      "查前走道與建築既有過渡的實際高程及指定踏階／銜接構件",
+      "只核對抬高通道和看台椅面顏色",
+      "抬高層可用分區號碼辨別，無須檢查接口",
+      "將建築標高改成座椅售票編號後即可放行"
+    ],
+    "answer": 0,
+    "solution": "通道抬高後，前端需與原地面、入口或其它核准路徑銜接；平面可見相接，不證明高程上一樣可以使用。驗收應查看現地標高及選配過渡構件是否配合設計，保留不同配置下的出入口狀態與防絆界面紀錄。",
+    "explanation": "通道抬高後，前端需與原地面、入口或其它核准路徑銜接；平面可見相接，不證明高程上一樣可以使用。驗收應查看現地標高及選配過渡構件是否配合設計，保留不同配置下的出入口狀態與防絆界面紀錄。",
+    "optionExplanations": [
+      "正確：直接查落差及過渡做法",
+      "顏色不能反映高差",
+      "編號不表示接口的幾何狀態",
+      "售票編號不具施工高度基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hussey Seating・MAXAM Telescopic Gym Seating: Product Configurations and Design Options",
+        "url": "https://www.husseyseating.com/products/maxam/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1947",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1947,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "伸縮觀眾看台配置與靜態查驗",
+    "question": "體育館交付文件只附某型可收合看台的宣傳照。館方要知道哪個組用壁附式、哪個用後部落地式，以及最後選用的兩個附件選項。應該補什麼？",
+    "options": [
+      "宣傳照有同色就能確定該位置",
+      "以到貨總台數猜每列的裝配",
+      "只要保固期限一致就可以不留構造文件",
+      "逐組標識安裝型式、核准圖版號、附件和相應使用維護資料"
+    ],
+    "answer": 3,
+    "solution": "同一系列可有多種安裝與配件，宣傳照可能並非工程特定的裝配方式。交付資料需讓維護者能從看台位置找出核准形式、配件清單及原廠使用和維護文件，再追到相應型號。件數或同一保固範圍不會自動提供這種位置對應。",
+    "explanation": "同一系列可有多種安裝與配件，宣傳照可能並非工程特定的裝配方式。交付資料需讓維護者能從看台位置找出核准形式、配件清單及原廠使用和維護文件，再追到相應型號。件數或同一保固範圍不會自動提供這種位置對應。",
+    "optionExplanations": [
+      "照片只展示某一配置的外觀",
+      "數量不是位置和型式的證明",
+      "保固文件不取代竣工資料",
+      "正確：便於正確辨認各組及附件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hussey Seating・MAXAM Telescopic Gym Seating: Product Configurations and Design Options",
+        "url": "https://www.husseyseating.com/products/maxam/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1616",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1616,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "高節能外牆的真空隔熱板（VIP）把多孔芯材包在維持低壓的薄膜內。相較同尺寸、但已充入空氣的芯材，低壓狀態主要抑制哪個熱傳來源？",
+    "options": [
+      "室外長波輻射必完全消失",
+      "孔內氣體導熱降低",
+      "板外所有固體部件停止導熱",
+      "牆面兩側溫度必相同"
+    ],
+    "answer": 1,
+    "solution": "抽氣降低多孔芯材中氣體的壓力，使氣體導熱減少，於有限厚度取得較高熱阻。但芯材固體與外緣包膜等仍可傳熱，裝進牆後也不能把表面熱交換及其他熱橋設成零。",
+    "explanation": "抽氣降低多孔芯材中氣體的壓力，使氣體導熱減少，於有限厚度取得較高熱阻。但芯材固體與外緣包膜等仍可傳熱，裝進牆後也不能把表面熱交換及其他熱橋設成零。",
+    "optionExplanations": [
+      "充氣少不會讓外表面輻射消失",
+      "正確：指出真空條件主要改善的熱傳項",
+      "固體或邊框仍能構成導熱路徑",
+      "隔熱的兩側仍可能存在溫差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國際能源署 EBC Annex 39｜真空隔熱板芯材與封邊熱工",
+        "url": "https://iea-ebc.org/projects/project?AnnexID=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1617",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1617,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "既有建築內保溫因門扇活動只剩 25 mm 可用，有人提案用真空隔熱板替代較厚的傳統板材。設計上應怎麼界定這樣選的理由？",
+    "options": [
+      "只要板薄就能忽略接縫和保護",
+      "VIP 可以擴張房屋構造深度而不占空間",
+      "保溫材料的厚度愈薄熱阻必然愈高",
+      "有限構造厚度下有取得較高熱阻的機會，但要按整體構造的證據比較"
+    ],
+    "answer": 3,
+    "solution": "這類板材在受限厚度內可能提供較高熱阻，適合以既有洞口及室內空間不能大改的情境來比較。實際熱性能仍取決於接縫、外膜保護和施工方式，不能只依一張芯材標稱值選用。",
+    "explanation": "這類板材在受限厚度內可能提供較高熱阻，適合以既有洞口及室內空間不能大改的情境來比較。實際熱性能仍取決於接縫、外膜保護和施工方式，不能只依一張芯材標稱值選用。",
+    "optionExplanations": [
+      "接縫及保護仍左右裝完後能力",
+      "隔熱板仍占有實際厚度",
+      "熱阻同時與厚度及導熱係數有關",
+      "正確：正確描述厚度受限時的選材動機"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "橡樹嶺國家實驗室｜建築構件整合真空隔熱板的長期性能",
+        "url": "https://www.ornl.gov/publications/long-term-performance-of-vacuum-insulation-panels-integrated-into-building-components/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1618",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1618,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "一塊常規真空隔熱板運送時包膜被尖角刺穿，仍保持平整、厚度也未變。驗收可否沿用未損板的低導熱參數？",
+    "options": [
+      "不可直接沿用，包膜破損可能讓氣體進入，須依缺陷程序確認",
+      "只要平整可直接採用原低導熱數據",
+      "覆上一片外飾板就已重新建立真空",
+      "穿刺只改外觀、不會改變孔內狀態"
+    ],
+    "answer": 0,
+    "solution": "這類板的隔熱性能仰賴低壓包封完整。破孔即使不造成尺寸或外觀大變化，也可能逐步讓氣體進入並拉高導熱係數；不應以表面仍平整作為保溫性能合格的證明。",
+    "explanation": "這類板的隔熱性能仰賴低壓包封完整。破孔即使不造成尺寸或外觀大變化，也可能逐步讓氣體進入並拉高導熱係數；不應以表面仍平整作為保溫性能合格的證明。",
+    "optionExplanations": [
+      "正確：將封包健全與熱性能驗收相連",
+      "幾何外觀不能證明仍為低壓",
+      "一般遮蓋不會把芯材抽氣密封",
+      "破損的主要問題正是氣體進入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜真空隔熱板保氣外膜與破損效應",
+        "url": "https://www.energy.gov/cmei/buildings/articles/self-healing-films-improve-durability-vips-situ-remediation-film-defects"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1619",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1619,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "忽略接縫、薄膜邊緣及表面熱阻。某板芯厚 18 mm，未老化導熱係數 0.0045 W/(m·K)，題定老化後變為 0.0075。在一維模型下，老化前後芯材熱阻各多少？",
+    "options": [
+      "2.4、4.0 m²·K/W",
+      "4.0、2.4 m²·K/W",
+      "0.25、0.42 m²·K/W",
+      "40、24 m²·K/W"
+    ],
+    "answer": 1,
+    "solution": "一維熱阻取厚度除以導熱係數，厚度要換成 0.018 m。初期為 0.018/0.0045＝4.0，老化後為 0.018/0.0075＝2.4 m²·K/W；導熱係數增加時，同厚度熱阻下降。",
+    "explanation": "一維熱阻取厚度除以導熱係數，厚度要換成 0.018 m。初期為 0.018/0.0045＝4.0，老化後為 0.018/0.0075＝2.4 m²·K/W；導熱係數增加時，同厚度熱阻下降。",
+    "optionExplanations": [
+      "時序倒置",
+      "正確：正確換算公尺並除各階段導熱係數",
+      "把本題所求熱阻取了倒數",
+      "厚度位數增加了一個數量級"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國際能源署 EBC Annex 39｜真空隔熱板芯材與封邊熱工",
+        "url": "https://iea-ebc.org/projects/project?AnnexID=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1620",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1620,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "牆面估算只拿 VIP 芯中央的受測 U 值，且全牆在詳細圖上有一排排金屬化封邊與板縫。何者是較合理的整牆校正？",
+    "options": [
+      "把芯中央 U 值乘牆高即可",
+      "只取最佳板心值作整面交付",
+      "另納入封邊、縫與其他熱橋造成的傳熱，不能把板心視為全牆",
+      "將所有封邊畫為無厚度便沒有導熱"
+    ],
+    "answer": 2,
+    "solution": "板中央可展現高效芯材，但面板邊緣的包膜及構造縫可能有不同的熱傳路徑。整牆評估應反映面積和線性邊緣等影響，重要連接亦須一併考慮，以免高估外殼的隔熱效能。",
+    "explanation": "板中央可展現高效芯材，但面板邊緣的包膜及構造縫可能有不同的熱傳路徑。整牆評估應反映面積和線性邊緣等影響，重要連接亦須一併考慮，以免高估外殼的隔熱效能。",
+    "optionExplanations": [
+      "乘牆高沒有建立面積與線性傳熱模型",
+      "最好的局部不等於整體性能",
+      "正確：把局部熱橋納入隔熱評估",
+      "薄膜畫法不會消除它的熱傳作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國際能源署 EBC Annex 39｜真空隔熱板芯材與封邊熱工",
+        "url": "https://iea-ebc.org/projects/project?AnnexID=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1621",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1621,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "板系統的簡化修正為總 UA＝U心×A＋ψ邊×L。題設 U心 0.18 W/(m²·K)、面積 12 m²、ψ邊 0.018 W/(m·K)、累計邊長 20 m。換算等效 U 值約多少？",
+    "options": [
+      "0.18 W/(m²·K)",
+      "0.20 W/(m²·K)",
+      "0.36 W/(m²·K)",
+      "0.21 W/(m²·K)"
+    ],
+    "answer": 3,
+    "solution": "先計算面積傳熱 0.18×12＝2.16 W/K，再加線性邊緣傳熱 0.018×20＝0.36 W/K。總傳熱係數 2.52 W/K 除以所比的面積 12 m²，得到等效 U 值 0.21 W/(m²·K)。",
+    "explanation": "先計算面積傳熱 0.18×12＝2.16 W/K，再加線性邊緣傳熱 0.018×20＝0.36 W/K。總傳熱係數 2.52 W/K 除以所比的面積 12 m²，得到等效 U 值 0.21 W/(m²·K)。",
+    "optionExplanations": [
+      "直接用了板心值，未加線性項",
+      "相加與除面積結果不是 0.20",
+      "這是邊緣項 W/K，單位不同",
+      "正確：完整計入兩種傳熱後再換每平方米"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國際能源署 EBC Annex 39｜真空隔熱板芯材與封邊熱工",
+        "url": "https://iea-ebc.org/projects/project?AnnexID=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1622",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1622,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "同樣一平方米保溫區，甲用一片 1×1 m VIP，乙用四片 0.5×0.5 m VIP。此題以「每片各自封邊」計算，不合併相鄰板的邊。若其他條件相同，兩者累計封邊長分別是多少？",
+    "options": [
+      "甲 4 m、乙 8 m",
+      "甲 4 m、乙 4 m",
+      "甲 8 m、乙 4 m",
+      "甲 1 m、乙 1 m"
+    ],
+    "answer": 0,
+    "solution": "一片一米見方的板周長是 4 m。小板的單片周長是 2 m，四片為 8 m。面積相同時，使用較多分割小板可能增加實際封邊長，因此不能只把牆外框當作板材總邊界。",
+    "explanation": "一片一米見方的板周長是 4 m。小板的單片周長是 2 m，四片為 8 m。面積相同時，使用較多分割小板可能增加實際封邊長，因此不能只把牆外框當作板材總邊界。",
+    "optionExplanations": [
+      "正確：按每片封邊長度加總",
+      "把乙的內部及相鄰板邊漏掉",
+      "將大板和多片小板的數值對調",
+      "面積值被錯當成周長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國際能源署 EBC Annex 39｜真空隔熱板芯材與封邊熱工",
+        "url": "https://iea-ebc.org/projects/project?AnnexID=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1623",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1623,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "窗旁已有核准規格的普通不可裁 VIP。現地空間多出 38 mm 的不規則窄帶，班組打算切掉相鄰 VIP 的一角塞進去。比較妥當的處置是？",
+    "options": [
+      "任意剪下並當做保溫性能沒有改變",
+      "用較小原裝規格板或適合的補條處理，並納入窄帶熱工檢核",
+      "切到芯即可，外膜是否連續不必管",
+      "將窄帶一律畫成超高熱阻空腔"
+    ],
+    "answer": 1,
+    "solution": "常規板不能像普通泡棉現場任意裁切，因破壞外膜會損害真空狀態。需改板材排版或以適用保溫補條銜接，並檢查不規則窄帶是否增加局部或整體熱傳。",
+    "explanation": "常規板不能像普通泡棉現場任意裁切，因破壞外膜會損害真空狀態。需改板材排版或以適用保溫補條銜接，並檢查不規則窄帶是否增加局部或整體熱傳。",
+    "optionExplanations": [
+      "破壞包膜會改變低壓條件",
+      "正確：處理尺寸限制並保留完整板材",
+      "膜是否連續是主要限制",
+      "不能將未驗證空腔當作高效板"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜真空隔熱板保氣外膜與破損效應",
+        "url": "https://www.energy.gov/cmei/buildings/articles/self-healing-films-improve-durability-vips-situ-remediation-film-defects"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1624",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1624,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "室內改造採薄型 VIP，案場之後還要在同一牆面掛櫃和增加服務管線。若目標是避免後續施工傷到隔熱層，最佳協調方式為何？",
+    "options": [
+      "等裝潢到時讓各工班任意判斷可打孔點",
+      "用較長的固定件直接穿過板芯",
+      "先規劃可固定的獨立支承及服務帶，圖面標出不可穿刺區域",
+      "取消所有竣工圖以免圖示分格被看見"
+    ],
+    "answer": 2,
+    "solution": "板材封包是否完好會影響使用性能，後續螺絲及穿管可能使隱蔽保溫失效。設計宜先協調另外的支承或管線路徑，把不可穿刺的板區標示在施工和維護資料中，方便日後查驗。",
+    "explanation": "板材封包是否完好會影響使用性能，後續螺絲及穿管可能使隱蔽保溫失效。設計宜先協調另外的支承或管線路徑，把不可穿刺的板區標示在施工和維護資料中，方便日後查驗。",
+    "optionExplanations": [
+      "隱蔽板區不能靠臨場猜位置",
+      "穿過芯可能破壞密封",
+      "正確：把保溫和後續固定功能分開安排",
+      "竣工記錄能減少未知的破壞風險"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜真空隔熱板保氣外膜與破損效應",
+        "url": "https://www.energy.gov/cmei/buildings/articles/self-healing-films-improve-durability-vips-situ-remediation-film-defects"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1625",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1625,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "試算外牆不同路徑導熱：完好 VIP 面積 9 m²，其構造 U＝0.24 W/(m²·K)；已查明不含 VIP 補條 1 m²，U＝0.90。假定並聯同溫差，暫不計線性邊緣，面積加權 U 為何？",
+    "options": [
+      "0.57 W/(m²·K)",
+      "0.24 W/(m²·K)",
+      "0.90 W/(m²·K)",
+      "0.306 W/(m²·K)"
+    ],
+    "answer": 3,
+    "solution": "同一內外溫差下，各路徑傳熱可相加。總 UA 是 9×0.24＋1×0.90＝3.06 W/K；用總面積 10 m² 相除，得 U 約 0.306 W/(m²·K)，線性熱橋之後若需要再另加。",
+    "explanation": "同一內外溫差下，各路徑傳熱可相加。總 UA 是 9×0.24＋1×0.90＝3.06 W/K；用總面積 10 m² 相除，得 U 約 0.306 W/(m²·K)，線性熱橋之後若需要再另加。",
+    "optionExplanations": [
+      "錯用兩個 U 值等權平均",
+      "忽略補條路徑",
+      "只用了較差一路的值",
+      "正確：以各路徑面積加權再除總面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國際能源署 EBC Annex 39｜真空隔熱板芯材與封邊熱工",
+        "url": "https://iea-ebc.org/projects/project?AnnexID=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1626",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1626,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "產品研究分別在剛出廠和模擬長期暴露後測試導熱係數。設計規格寫要估算使用期能耗，但送審只列最初的最低導熱係數。哪一項補件最有用？",
+    "options": [
+      "與預計使用條件相容的設計或老化性能及其測試依據",
+      "另一產品包裝顏色",
+      "最初數值再多留兩位小數",
+      "只補板材到貨日期，不補任何性能資料"
+    ],
+    "answer": 0,
+    "solution": "初始導熱係數不一定代表使用期間的性能，因氣體和水氣長期穿透或包封構造差異，真空隔熱板能力可能變動。估算時需要有依據的老化或設計熱工參數及適用暴露條件。",
+    "explanation": "初始導熱係數不一定代表使用期間的性能，因氣體和水氣長期穿透或包封構造差異，真空隔熱板能力可能變動。估算時需要有依據的老化或設計熱工參數及適用暴露條件。",
+    "optionExplanations": [
+      "正確：能支持使用期性能假設",
+      "外觀不量化老化",
+      "有效數字增加不能補資料缺口",
+      "到貨時點不能取代長期性能資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "橡樹嶺國家實驗室｜包膜與環境暴露對真空板老化的影響",
+        "url": "https://www.ornl.gov/publication/effect-barrier-films-and-exposure-aging-vacuum-insulation-panels-fumed-silica-cores"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1627",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1627,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "同一種 VIP 芯材用不同包封膜測得甲初始導熱較低，但老化幅度大；乙初始略高，老化較小。若只掌握此方向描述而未有使用年期的量值，註記何者較妥？",
+    "options": [
+      "甲必然全期最佳",
+      "不得先排序長期性能，應比同一時點、暴露及量測條件的數值",
+      "把老化幅度直接算為施工厚度",
+      "只用兩者顏色判斷障壁效果"
+    ],
+    "answer": 1,
+    "solution": "一開始的導熱值和隨時間上升程度是不同資料，兩者都有可能改變特定設計年期的優劣。應查同年期和相容暴露條件的測試或模型值，不能從高低方向但無量值作唯一排序。",
+    "explanation": "一開始的導熱值和隨時間上升程度是不同資料，兩者都有可能改變特定設計年期的優劣。應查同年期和相容暴露條件的測試或模型值，不能從高低方向但無量值作唯一排序。",
+    "optionExplanations": [
+      "只由起始狀態外推過多",
+      "正確：用可比條件支持真正的長期排名",
+      "性能隨時間變化不等同厚度",
+      "膜外觀無法提供有效老化量值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "橡樹嶺國家實驗室｜包膜與環境暴露對真空板老化的影響",
+        "url": "https://www.ornl.gov/publication/effect-barrier-films-and-exposure-aging-vacuum-insulation-panels-fumed-silica-cores"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1628",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1628,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "屋頂板系統長期覆蓋下檢查不易。設計有兩個候選位置，一個板面在較高溫且可能長時潮濕的界面，另一個環境較穩定。要做耐久比較，應索取哪一資料？",
+    "options": [
+      "只須同品牌，不必分位置",
+      "把兩位置的曝曬資料平均後取消細部",
+      "需有板面溫濕度等暴露條件與對應的老化感度資料",
+      "判斷屋頂朝向就等於量到材料耐久"
+    ],
+    "answer": 2,
+    "solution": "真空板的阻氣包封與芯材在不同溫濕條件的老化速率可能不一。同樣材料放在不同外殼界面，不一定有相同服役條件；應用板周圍的環境紀錄與對應材料證據，不靠地點名稱代替。",
+    "explanation": "真空板的阻氣包封與芯材在不同溫濕條件的老化速率可能不一。同樣材料放在不同外殼界面，不一定有相同服役條件；應用板周圍的環境紀錄與對應材料證據，不靠地點名稱代替。",
+    "optionExplanations": [
+      "品牌相同不代表暴露一樣",
+      "平均會掩蔽一個位置的較嚴苛條件",
+      "正確：需要吻合構造位置的老化資料",
+      "朝向僅是多項環境因子之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國際能源署 EBC Annex 65｜真空隔熱板濕熱暴露與耐久評估",
+        "url": "https://www.iea-ebc.org/Data/publications/EBC_Annex_65_Subtask_3.pdf#page=75"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1629",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1629,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "既有外牆用泡棉包覆 VIP 的複合板，試驗分別量好「中間芯區」、「只有泡棉的邊帶」，以及含兩者的整片。開發者欲提供簡化整牆模型輸入。要注意什麼？",
+    "options": [
+      "同時標註各測試的面積及位置，不把芯區數值當成整片試驗",
+      "三個值無論標何處都代表同一資料",
+      "只留測試中最好的數值即能預估所有部位",
+      "泡棉外包使芯區和組件外邊必完全熱等效"
+    ],
+    "answer": 0,
+    "solution": "同一種複合板內可能有 VIP 區及普通泡棉區，熱流路徑與面積各異。試驗資料的測點、面積和邊界須保留，在模型裡才能選對局部參數或代表整片的性能，並避免重複扣算。",
+    "explanation": "同一種複合板內可能有 VIP 區及普通泡棉區，熱流路徑與面積各異。試驗資料的測點、面積和邊界須保留，在模型裡才能選對局部參數或代表整片的性能，並避免重複扣算。",
+    "optionExplanations": [
+      "正確：先辨明每項試驗的比較邊界",
+      "局部和整體不可無條件互換",
+      "高性能區不能代表其他部位",
+      "外包不會自動令兩區熱性能相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "橡樹嶺國家實驗室｜泡棉包覆真空隔熱板複合組件的熱性能",
+        "url": "https://impact.ornl.gov/en/publications/development-and-thermal-performance-verification-of-composite-ins/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1630",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1630,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "在同一構造模型下，熱流方向一致。甲板心與邊區修正後總 UA＝2.6 W/K；乙 3.1 W/K。若相同內外溫差 18 K，只比在該工況下甲比乙少多少傳熱率？",
+    "options": [
+      "0.5 W",
+      "4.7 W",
+      "0.028 W",
+      "9 W"
+    ],
+    "answer": 3,
+    "solution": "兩案的傳熱率差等於總 UA 差乘同一溫差。乙減甲為 0.5 W/K，乘 18 K 得 9 W。不能直接將 UA 的差值寫成 W，因該比值仍需要帶入設計溫差。",
+    "explanation": "兩案的傳熱率差等於總 UA 差乘同一溫差。乙減甲為 0.5 W/K，乘 18 K 得 9 W。不能直接將 UA 的差值寫成 W，因該比值仍需要帶入設計溫差。",
+    "optionExplanations": [
+      "只是 UA 的差，單位仍 W/K",
+      "不是依題設兩總 UA 相減再乘溫差",
+      "把溫差錯當分母",
+      "正確：以 0.5 W/K 乘 18 K"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國際能源署 EBC Annex 39｜真空隔熱板芯材與封邊熱工",
+        "url": "https://iea-ebc.org/projects/project?AnnexID=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1631",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1631,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "圍護構造用紅外熱影像做完成面初查，冷天發現一條異常溫度帶恰與 VIP 接縫重合。報告預備直接判定所有相鄰真空板穿孔。何者較合理？",
+    "options": [
+      "只要在接縫看見溫差就可判每片已破",
+      "先分辨邊緣熱橋、接縫材料和板失真空等可能性，再做相應檢查",
+      "溫差一定由板色不同造成，所以忽略",
+      "不用記錄內外溫差、表面等量測條件"
+    ],
+    "answer": 1,
+    "solution": "熱影像呈現的是表面溫度分布，不直接量到每片板的內部壓力。封邊、縫隙或局部缺陷都可能形成熱異常；分析須核對位置和實際工況，並採合適的替代或進一步檢測。",
+    "explanation": "熱影像呈現的是表面溫度分布，不直接量到每片板的內部壓力。封邊、縫隙或局部缺陷都可能形成熱異常；分析須核對位置和實際工況，並採合適的替代或進一步檢測。",
+    "optionExplanations": [
+      "把熱像現象誤當真空完整性的直接證據",
+      "正確：先區分有相似熱像的候選原因",
+      "顏色不是唯一可能原因",
+      "環境與表面狀態是判讀所需背景"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國際能源署 EBC Annex 39｜真空隔熱板芯材與封邊熱工",
+        "url": "https://iea-ebc.org/projects/project?AnnexID=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1632",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1632,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "建築材料發包規格所列的是一般 VIP，廠商拿一篇研究型可自修復外膜報告，主張所有型號都可允許被螺絲穿過。應如何查驗這項主張？",
+    "options": [
+      "接受，研究存在就代表全商品",
+      "只看研究圖片有沒有板材",
+      "以所供同型號的驗證與保固條件為據，不能把研發結果泛化到常規板",
+      "把未測或未核准的產品也列可穿刺"
+    ],
+    "answer": 2,
+    "solution": "自修復與耐穿刺屬於特定材料、做法及試驗條件的研究表現，不是所有真空板的通用性能。應確認交付產品是否就是經該驗證的型號，並依核准固定及保固限制查驗。",
+    "explanation": "自修復與耐穿刺屬於特定材料、做法及試驗條件的研究表現，不是所有真空板的通用性能。應確認交付產品是否就是經該驗證的型號，並依核准固定及保固限制查驗。",
+    "optionExplanations": [
+      "研究材料不能代表市場所有型號",
+      "報告圖片無法證明同款性能",
+      "正確：符合產品證據應與實際交付相符的原則",
+      "沒有相符驗證時不得自行放寬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜真空隔熱板保氣外膜與破損效應",
+        "url": "https://www.energy.gov/cmei/buildings/articles/self-healing-films-improve-durability-vips-situ-remediation-film-defects"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1633",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1633,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "兩案為了改善窗框周邊熱工。甲只提高離窗口很遠處的 VIP 板心性能；乙擬保持平面值但重做窗返口的保溫連續性。設計目標是減少窗邊室內表面的局部低溫，較有用的查核是？",
+    "options": [
+      "就窗周的實際剖面與熱橋算局部表面溫度，不能只比最遠板心指標",
+      "只比較主牆外觀顏色",
+      "認定任何板心提高都能等量抬高窗角",
+      "用加權平均 U 值直接當窗角最低溫"
+    ],
+    "answer": 0,
+    "solution": "窗周溫度取決於保溫是否跨過框邊及角部等幾何熱橋。不鄰近窗口的一維板心值不足以描述此局部表面；宜按實際返口、框材和保溫連續性評估窗周的溫度條件。",
+    "explanation": "窗周溫度取決於保溫是否跨過框邊及角部等幾何熱橋。不鄰近窗口的一維板心值不足以描述此局部表面；宜按實際返口、框材和保溫連續性評估窗周的溫度條件。",
+    "optionExplanations": [
+      "正確：評估的是指定低溫位置的實際熱路",
+      "外觀無法量化返口熱橋",
+      "板心改善不會保證局部等量改善",
+      "平均 U 不是局部的表面溫度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國際能源署 EBC Annex 39｜真空隔熱板芯材與封邊熱工",
+        "url": "https://iea-ebc.org/projects/project?AnnexID=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1634",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1634,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "某專案持有 10 m² VIP 原裝板，設計有效覆蓋需求為 8.0 m²。因開孔改版，1.7 m² 的板須另行更換不能切割；進場又有 0.6 m² 已確認破損，且兩者不重疊。未補料前合格原裝面積為何？",
+    "options": [
+      "8.0 m² 正好足夠",
+      "9.4 m² 有餘",
+      "8.3 m² 足夠",
+      "7.7 m²，少 0.3 m²"
+    ],
+    "answer": 3,
+    "solution": "兩類不能用的板面沒有重疊，故從 10 m² 分別扣除 1.7 和 0.6，剩 7.7 m²。與需求 8.0 m² 比較少 0.3 m²，不能靠將已知破損的板納回用量來達到圖面覆蓋。",
+    "explanation": "兩類不能用的板面沒有重疊，故從 10 m² 分別扣除 1.7 和 0.6，剩 7.7 m²。與需求 8.0 m² 比較少 0.3 m²，不能靠將已知破損的板納回用量來達到圖面覆蓋。",
+    "optionExplanations": [
+      "未按兩個不重疊損失扣除",
+      "僅扣已知破損，沒有扣開孔改版",
+      "只扣掉 1.7 m² 的規格不符面積",
+      "正確：完整扣除並比較覆蓋缺口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜真空隔熱板保氣外膜與破損效應",
+        "url": "https://www.energy.gov/cmei/buildings/articles/self-healing-films-improve-durability-vips-situ-remediation-film-defects"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1635",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1635,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "真空隔熱板與構造熱工",
+    "question": "模型原以每個板邊的線性傳熱另行加入；新到的測試則提供含邊緣與板縫的同樣分格組件等效 U 值。若直接改用這個 U 值，應如何避免模型高估傳熱？",
+    "options": [
+      "含邊與不含邊的值一律相加",
+      "確認試驗已包含哪些邊縫後，僅對尚未涵蓋的介面另作修正",
+      "等效 U 值忽略面積即可",
+      "取消所有其他構造熱橋，不用核對測試邊界"
+    ],
+    "answer": 1,
+    "solution": "組件等效 U 值若已含同分格下的線性邊緣與接縫，就不應將完全同一熱路再加一次。要先查試驗的構造、分格和邊界，只保留真實工程額外、尚未被試驗表示的熱橋。",
+    "explanation": "組件等效 U 值若已含同分格下的線性邊緣與接縫，就不應將完全同一熱路再加一次。要先查試驗的構造、分格和邊界，只保留真實工程額外、尚未被試驗表示的熱橋。",
+    "optionExplanations": [
+      "會把已含的同一傳熱路徑重複計列",
+      "正確：先識別比較邊界再補未涵蓋熱路",
+      "用 U 算總傳熱仍需面積",
+      "其他熱橋可能並未包含，不能全刪"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國際能源署 EBC Annex 39｜真空隔熱板芯材與封邊熱工",
+        "url": "https://iea-ebc.org/projects/project?AnnexID=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1838",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1838,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "機關準備在辦公樓改設檔案庫房。依檔案法施行細則，審查典藏場所與設備方案時應參照什麼？",
+    "options": [
+      "檔案中央主管機關訂定的檔案庫房設施基準等相關規定",
+      "只要符合檔案複製收費標準就可施工",
+      "只需比照圖書採購辦法，不必查庫房設施",
+      "以原辦公室租賃契約作唯一設計標準"
+    ],
+    "answer": 0,
+    "solution": "檔案法施行細則第9條把檔案典藏場所及設備的設置，連結到檔案中央主管機關訂定的檔案庫房設施基準等規定。原租賃或辦公條件仍可作現況資料，但不取代對典藏功能及相關法規的檢討。",
+    "explanation": "檔案法施行細則第9條把檔案典藏場所及設備的設置，連結到檔案中央主管機關訂定的檔案庫房設施基準等規定。原租賃或辦公條件仍可作現況資料，但不取代對典藏功能及相關法規的檢討。",
+    "optionExplanations": [
+      "正確：A 正確，典藏場所及設備皆在細則指引內。",
+      "B 複製收費不是庫房設置規範。",
+      "C 圖書採購不是典藏場所及設備的法定參照。",
+      "D 租賃條件不能取代全套應適用的規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案法施行細則第 9 條（民國 109/08/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030085&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1839",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1839,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "機關要把檔案架直接放到人員固定值勤的開放辦公區，準備用桌面標籤稱為庫房。依庫房基準第2點，何者較符合？",
+    "options": [
+      "加一張值日表即可視為已區隔",
+      "設置檔案庫房，與辦公室和其他技術用房舍作必要區隔",
+      "只在各檔案架上畫界線，不必檢討辦公空間",
+      "一律將值勤辦公區改稱檔案室便已符合法規"
+    ],
+    "answer": 1,
+    "solution": "庫房設施基準第2點要求機關為保管檔案設置庫房，且與其他技術用房舍及辦公室做必要區隔。這是空間安排而非名稱或標籤變更，設計仍須依建築法相關規定並注意耐震措施。",
+    "explanation": "庫房設施基準第2點要求機關為保管檔案設置庫房，且與其他技術用房舍及辦公室做必要區隔。這是空間安排而非名稱或標籤變更，設計仍須依建築法相關規定並注意耐震措施。",
+    "optionExplanations": [
+      "A 值日表不是空間區隔。",
+      "正確：B 正確，庫房用途與辦公用途有明確區隔需求。",
+      "C 架櫃標示有管理作用，但不能取代必要的空間區隔。",
+      "D 重新命名不會改變空間混用現況。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案庫房設施基準第 2 點（105/05/17 修正版本）",
+        "url": "https://www.archives.gov.tw/wSite/public/Attachment/0/f1716286570855.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1840",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1840,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "機關保存紙本圖說、照片底片與電子媒體。因空間有限，提案把所有媒體放在同一種通用架櫃。依第4點，何種規劃正確？",
+    "options": [
+      "只需以檔案大小分架，無須依媒體檢討",
+      "一律先掃描，就可不區分現存媒體的保管環境",
+      "依媒體類型分設保管空間，或分別配置適當保管設備",
+      "電子媒體必須和紙本同放，照片才需另置"
+    ],
+    "answer": 2,
+    "solution": "庫房基準第4點要求按紙質、攝影、錄影錄音及電子媒體等類型分區設保管空間，或分別配置保管設備。這是依不同載體的保管需求而分，空間有限時仍可考慮各類設備分別配置，不等於只能全面混放。",
+    "explanation": "庫房基準第4點要求按紙質、攝影、錄影錄音及電子媒體等類型分區設保管空間，或分別配置保管設備。這是依不同載體的保管需求而分，空間有限時仍可考慮各類設備分別配置，不等於只能全面混放。",
+    "optionExplanations": [
+      "A 媒體類型的保存條件不由尺寸取代。",
+      "B 掃描不表示現存媒體不需妥善保管。",
+      "正確：C 正確，空間分區和設備分設皆屬可採配置。",
+      "D 條文並無電子媒體須同紙本存放的要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案庫房設施基準第 4 點（105/05/17 修正版本）",
+        "url": "https://www.archives.gov.tw/wSite/public/Attachment/0/f1716286570855.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1841",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1841,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "新建機關檔案庫房擬設密集式檔案架，已按設備與典藏需求核算得每平方公尺1,080公斤。若只比較第5點兩個載重條件，初步設計不得低於多少？",
+    "options": [
+      "650公斤／平方公尺",
+      "950公斤／平方公尺",
+      "把兩下限相加為1,600公斤／平方公尺",
+      "1,080公斤／平方公尺"
+    ],
+    "answer": 3,
+    "solution": "庫房基準第5點對密集式架要求依實際需求計算，並以950公斤／平方公尺為下限。本題由實需計得1,080，已高於下限130，所以只按這兩個條件應取較大者1,080，而非以最低值向下覆蓋需求。",
+    "explanation": "庫房基準第5點對密集式架要求依實際需求計算，並以950公斤／平方公尺為下限。本題由實需計得1,080，已高於下限130，所以只按這兩個條件應取較大者1,080，而非以最低值向下覆蓋需求。",
+    "optionExplanations": [
+      "A 650是一般庫房的基準，且不符密集式實需。",
+      "B 是密集式架的下限，不等於需求已較高時的設計值。",
+      "C 不以一般下限與密集式下限相加。",
+      "正確：D 正確，實需1,080高於法定底線950。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案庫房設施基準第 5 點（105/05/17 修正版本）",
+        "url": "https://www.archives.gov.tw/wSite/public/Attachment/0/f1716286570855.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1842",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1842,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "機關比較兩個候選庫房：甲在地勢較高、排水良好的地上層；乙在洪泛地帶，且是場地地下室。僅就庫房設施基準第6點的選址原則，何者較合適？",
+    "options": [
+      "甲，應避開洪泛地帶，且地下室、排水不良處原則不宜",
+      "乙，地下室可免檢視場地排水",
+      "乙，洪泛地帶只要是政府所有即可",
+      "兩者無差異，因基準只規範室內架櫃"
+    ],
+    "answer": 0,
+    "solution": "庫房基準第6點從場地水害防護出發，要求避開洪泛地帶並選地勢較高處，也指出地下室與排水不良處不宜設置。題目只依此篩選候選位置，並未因此斷定甲已通過所有設計與使用檢討。",
+    "explanation": "庫房基準第6點從場地水害防護出發，要求避開洪泛地帶並選地勢較高處，也指出地下室與排水不良處不宜設置。題目只依此篩選候選位置，並未因此斷定甲已通過所有設計與使用檢討。",
+    "optionExplanations": [
+      "正確：A 正確，甲較符合地勢、排水和樓層選址要求。",
+      "B 地下室沒有免檢視場地排水的待遇。",
+      "C 公有土地不排除洪泛地帶的規定。",
+      "D 第6點有明確選址原則。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案庫房設施基準第 6 點（105/05/17 修正版本）",
+        "url": "https://www.archives.gov.tw/wSite/public/Attachment/0/f1716286570855.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1843",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1843,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "機關將既有樓層改作檔案庫房，庫房內外原地坪同高，樓地板面已有經確認適當的防止外部溢水流入設施。第9點如何適用？",
+    "options": [
+      "任何情形仍須抬高六公分",
+      "符合既成建物且有適當防溢流設施，可不受內地坪抬高至少二公分的要求",
+      "只要是既有建物，不裝防溢流設施亦一律免抬高",
+      "既有建物的庫房地坪只能低於走道"
+    ],
+    "answer": 1,
+    "solution": "庫房基準第9點原則上要求庫房內地坪比同層外部高至少二公分以降低溢水流入風險；既成建物若已有適當防止溢水流入的設施，可適用例外。並非所有既有建物均自動免除抬高要求。",
+    "explanation": "庫房基準第9點原則上要求庫房內地坪比同層外部高至少二公分以降低溢水流入風險；既成建物若已有適當防止溢水流入的設施，可適用例外。並非所有既有建物均自動免除抬高要求。",
+    "optionExplanations": [
+      "A 二公分是基準所列一般高度，不是六公分。",
+      "正確：B 正確，同時滿足既成建物和適當設施兩項。",
+      "C 忽略防止溢水流入的條件。",
+      "D 條文無一律低於走道的要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案庫房設施基準第 9 點（105/05/17 修正版本）",
+        "url": "https://www.archives.gov.tw/wSite/public/Attachment/0/f1716286570855.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1844",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1844,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "機關檔案庫房有空調，管理人員打算只在異常公告後量一次溫溼度。依基準第13點，何者適當？",
+    "options": [
+      "有空調就可免設紀錄儀表",
+      "必須等紙張變形才可開始測量",
+      "設定溫溼度紀錄儀表並定期記錄，異常時即時採取必要處置",
+      "只需記錄室外氣象，不需在庫房記錄"
+    ],
+    "answer": 2,
+    "solution": "庫房基準第13點除附表環境條件外，還要求配置溫、溼度紀錄儀表並定期記載。這讓管理者掌握變動過程，發現異常應立即作必要處理，不能把空調存在當成實際達標或定期記錄的替代。",
+    "explanation": "庫房基準第13點除附表環境條件外，還要求配置溫、溼度紀錄儀表並定期記載。這讓管理者掌握變動過程，發現異常應立即作必要處理，不能把空調存在當成實際達標或定期記錄的替代。",
+    "optionExplanations": [
+      "A 空調是調節設備，不替代監測紀錄。",
+      "B 要主動發現異常而非等檔案已受損。",
+      "正確：C 正確，常態監測與異常處理都具備。",
+      "D 室外量值不能反映庫房存放環境。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案庫房設施基準第 13 點（105/05/17 修正版本）",
+        "url": "https://www.archives.gov.tw/wSite/public/Attachment/0/f1716286570855.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1845",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1845,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "某一般機關的紙質圖檔庫房，不比照國家檔案條件。紀錄儀表穩定讀為26°C、相對溼度62%。僅與庫房基準第13點附表的紙質機關檔案上限比較，何者正確？",
+    "options": [
+      "溫、溼均在上限內",
+      "溼度合宜，但溫度超標",
+      "溫、溼均超過上限",
+      "溫度在上限內，溼度比上限高2個百分點"
+    ],
+    "answer": 3,
+    "solution": "附表紙質類「機關檔案」一欄以溫度27°C以下及相對溼度60%以下評估。26°C未超，62%比60%高2個百分點，所以本次只有相對溼度超過；不可把國家檔案紙類的不同溫溼度範圍套來判斷。",
+    "explanation": "附表紙質類「機關檔案」一欄以溫度27°C以下及相對溼度60%以下評估。26°C未超，62%比60%高2個百分點，所以本次只有相對溼度超過；不可把國家檔案紙類的不同溫溼度範圍套來判斷。",
+    "optionExplanations": [
+      "A 相對溼度62%大於上限60%。",
+      "B 26°C合於機關紙檔溫度上限，超的是相對溼度。",
+      "C 只超過溼度，要分開比兩項。",
+      "正確：D 正確，62減60為2個百分點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案庫房設施基準第 13 點附表（105/05/17 修正版本）",
+        "url": "https://www.archives.gov.tw/wSite/public/Attachment/0/f1716286570855.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1846",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1846,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "機關檔案庫房照明設計暫採一般照明用螢光燈，地面照度已列入檢核。依基準第15點，設備規格還應採何者？",
+    "options": [
+      "加裝濾紫外線裝置，並維持低紫外線與良好散熱的要求",
+      "只把照明開關移到門外，無須調整燈具",
+      "一般螢光燈不需任何濾紫外線措施，因照度已符合",
+      "用窗外日光直接照向檔案，即可取代設備要求"
+    ],
+    "answer": 0,
+    "solution": "庫房基準第15點除照度建議，也要求照明設備低紫外線且散熱良好。用一般照明用螢光燈時另應加濾紫外線裝置；照度符合推薦值並不證明光源紫外線受控，兩種檢核不能互相代替。",
+    "explanation": "庫房基準第15點除照度建議，也要求照明設備低紫外線且散熱良好。用一般照明用螢光燈時另應加濾紫外線裝置；照度符合推薦值並不證明光源紫外線受控，兩種檢核不能互相代替。",
+    "optionExplanations": [
+      "正確：A 正確，一般照明用螢光燈需增濾紫外線裝置。",
+      "B 開關配置並未改變照射到檔案的紫外線。",
+      "C 照度與紫外線是不同的條件。",
+      "D 日光直接照射並不替代低紫外線燈具要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案庫房設施基準第 15 點（105/05/17 修正版本）",
+        "url": "https://www.archives.gov.tw/wSite/public/Attachment/0/f1716286570855.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1847",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1847,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "庫房設架有兩處牆面可用：甲牆乾燥且無日曬；乙牆有日曬和滲水跡象。就基準第17點，哪種架櫃配置能符合題列條件？",
+    "options": [
+      "使用甲牆，但架背距牆只有5公分",
+      "使用甲牆，架背距牆10公分",
+      "使用乙牆，架背距牆10公分即無須考量日曬滲水",
+      "使用乙牆，架背貼牆以防水氣滲進背板"
+    ],
+    "answer": 1,
+    "solution": "庫房基準第17點要求架櫃離牆至少八公分，也要遠離受到日曬或有滲水跡象的牆面。甲無兩種風險，後方十公分也高於八公分；若距離足夠但牆有日曬、滲水跡象，仍未符合完整條件。",
+    "explanation": "庫房基準第17點要求架櫃離牆至少八公分，也要遠離受到日曬或有滲水跡象的牆面。甲無兩種風險，後方十公分也高於八公分；若距離足夠但牆有日曬、滲水跡象，仍未符合完整條件。",
+    "optionExplanations": [
+      "A 雖選對牆面，五公分小於八公分。",
+      "正確：B 正確，十公分及牆面條件均符合。",
+      "C 合格距離不取代遠離日曬或滲水牆的要求。",
+      "D 貼牆既不符八公分也不能消除牆面風險。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案庫房設施基準第 17 點（105/05/17 修正版本）",
+        "url": "https://www.archives.gov.tw/wSite/public/Attachment/0/f1716286570855.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1848",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1848,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "機關檔案庫房已完成設備驗收，承辦人想將電路、消防系統和校驗作業全部延到設備故障才辦。依庫房基準第22點何者正確？",
+    "options": [
+      "只有庫房新設時需校驗一次",
+      "只有館藏搬遷時須維護",
+      "電路、消防、電器設備及各項儀器仍應定期檢修、保養與校驗",
+      "電器只做故障換新，消防只看外觀即可符合此點"
+    ],
+    "answer": 2,
+    "solution": "庫房基準第22點將電路系統、消防系統、電器設備和各項儀器列為定期管理項目，要求檢修、保養及校驗。工程驗收是交付時確認，不能取代庫房開始運轉後的例行維護，也不必等故障才施作。",
+    "explanation": "庫房基準第22點將電路系統、消防系統、電器設備和各項儀器列為定期管理項目，要求檢修、保養及校驗。工程驗收是交付時確認，不能取代庫房開始運轉後的例行維護，也不必等故障才施作。",
+    "optionExplanations": [
+      "A 驗收或第一次校驗不能代替定期作業。",
+      "B 基準沒有把定期維護只限於館藏搬遷。",
+      "正確：C 正確，管理內容和設備範圍都符合。",
+      "D 故障換新或外觀檢查不代表各項定期作業完成。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案庫房設施基準第 22 點（105/05/17 修正版本）",
+        "url": "https://www.archives.gov.tw/wSite/public/Attachment/0/f1716286570855.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1849",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1849,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "機關新大樓已編列建築工程費，但打算以「大家輪流」保管機關檔案，沒有指定專責單位或人員，也無年度檔案計畫。依檔案法第4條何者正確？",
+    "options": [
+      "只要建築工程費足夠，就可不規劃檔案管理",
+      "須外聘廠商，不得指定自身人員",
+      "有庫房就取代年度計畫及預算",
+      "仍應設置或指定專責單位或人員，並編列年度計畫與預算"
+    ],
+    "answer": 3,
+    "solution": "檔案法第4條要求機關明確安排行政責任，設置或指定專責單位或人員，並以年度計畫與預算支應。不指定責任、只臨時輪流或只編硬體建造預算，都不能完整對應條文要求的管理安排。",
+    "explanation": "檔案法第4條要求機關明確安排行政責任，設置或指定專責單位或人員，並以年度計畫與預算支應。不指定責任、只臨時輪流或只編硬體建造預算，都不能完整對應條文要求的管理安排。",
+    "optionExplanations": [
+      "A 建築工程費只涵蓋設施，不取代管理計畫。",
+      "B 條文允許機關設置或指定，不是一律外包。",
+      "C 實體空間不替代年度計畫與預算。",
+      "正確：D 正確，兼顧責任分工和年度資源。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案法第 4 條（民國 97/07/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030134&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1850",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1850,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "機關依檔案法規儲存之建築圖檔紀錄已由管理該檔案的機關確認；由該紀錄製成的複製品也由該機關確認。第9條對兩者如何區分？",
+    "options": [
+      "前者視同原檔案，後者推定其為真正",
+      "兩者只要有圖片格式，不確認也視同原檔案",
+      "前者推定為真正，後者反而視同原檔案",
+      "確認後只代表掃描品質高，無條文所述法律效果"
+    ],
+    "answer": 0,
+    "solution": "檔案法第9條對依規定儲存的紀錄與該紀錄的複製品設定不同效果：前者由管理機關確認後視同原檔案，後者同樣經確認後則推定為真正。把確認機關、省略要件或把兩個法律效果對換都不合條文。",
+    "explanation": "檔案法第9條對依規定儲存的紀錄與該紀錄的複製品設定不同效果：前者由管理機關確認後視同原檔案，後者同樣經確認後則推定為真正。把確認機關、省略要件或把兩個法律效果對換都不合條文。",
+    "optionExplanations": [
+      "正確：A 正確，按紀錄與複製品分別適用。",
+      "B 檔案格式本身不會替代相關辦法及機關確認。",
+      "C 兩者的法律效果顛倒。",
+      "D 除技術品質外，法條明定視同或推定的效果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案法第 9 條（民國 97/07/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030134&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1851",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1851,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "機關欲清出定期保存、保存年限已屆滿的建築行政檔案。按檔案法第12條，何項仍是銷毀前的必要行政程序？",
+    "options": [
+      "保存期滿當天可直接清運",
+      "先訂銷毀計畫及銷毀檔案目錄，送檔案中央主管機關審核",
+      "只由承造人確認資料已交付即可自行銷毀",
+      "先銷毀，之後用清運紀錄補列檔案目錄"
+    ],
+    "answer": 1,
+    "solution": "檔案法第12條將保存年限與法定銷毀程序都列作限制。即使定期檔案已滿保存年限，機關仍應先制定銷毀計畫及目錄，送檔案中央主管機關審核；必要時，經核准後仍先做電子儲存才銷毀。",
+    "explanation": "檔案法第12條將保存年限與法定銷毀程序都列作限制。即使定期檔案已滿保存年限，機關仍應先制定銷毀計畫及目錄，送檔案中央主管機關審核；必要時，經核准後仍先做電子儲存才銷毀。",
+    "optionExplanations": [
+      "A 年限屆滿不等於法定程序完成。",
+      "正確：B 正確，先以計畫和清冊送審。",
+      "C 承造人交付確認與中央主管機關審核不同。",
+      "D 事後補列不能倒置依法先審後辦的順序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案法第 12 條（民國 97/07/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030134&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1852",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1852,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "一家民間建築事務所持有具永久保存價值的原稿，希望檔案中央主管機關保存在公共檔案體系，但不一定移轉所有權。依檔案法第14條，下列何者是可行的取得方式之一？",
+    "options": [
+      "只限依法沒收",
+      "只能先強制取得產權，不能受託",
+      "可受託保管；另得接受捐贈或收購",
+      "永久保存價值的民間原稿一律不在該機關權限內"
+    ],
+    "answer": 2,
+    "solution": "檔案法第14條對有永久保存價值的私人或團體文件，允許檔案中央主管機關接受捐贈、受託保管或收購。不希望移轉所有權時，受託保管是條文明列的一個方向；有保存價值本身不意味機關能強制取得。",
+    "explanation": "檔案法第14條對有永久保存價值的私人或團體文件，允許檔案中央主管機關接受捐贈、受託保管或收購。不希望移轉所有權時，受託保管是條文明列的一個方向；有保存價值本身不意味機關能強制取得。",
+    "optionExplanations": [
+      "A 本條不是沒收授權。",
+      "B 明定受託保管，並非都要先取得所有權。",
+      "正確：C 正確，三種取得或保管方式均屬法定範圍。",
+      "D 條文恰好涵蓋此類民間資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案法第 14 條（民國 97/07/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030134&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1853",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1853,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "民眾的建築檔案應用申請已正式受理且不需補正。機關若決定駁回，依法應如何通知？",
+    "options": [
+      "於案卷歸檔時口頭說明即可",
+      "自首次電話詢問日起十五日內用簡訊通知",
+      "由原承辦建築師決定通知時點，不必說理由",
+      "自受理日起三十日內書面通知並敘明駁回理由"
+    ],
+    "answer": 3,
+    "solution": "檔案法第19條規定檔案申請准駁原則自受理日起三十日內書面通知。案件若被駁回應敘明理由，不能改以口頭作法或交由圖檔原設計者任意決定。題目已排除補正，故無須改從補正日起算。",
+    "explanation": "檔案法第19條規定檔案申請准駁原則自受理日起三十日內書面通知。案件若被駁回應敘明理由，不能改以口頭作法或交由圖檔原設計者任意決定。題目已排除補正，故無須改從補正日起算。",
+    "optionExplanations": [
+      "A 口頭不符書面通知要求。",
+      "B 正式受理與電話詢問不同，法定期限非十五日。",
+      "C 受理機關負准駁通知責任，而且駁回須有理由。",
+      "正確：D 正確，期間、形式與理由均正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案法第 19 條（民國 97/07/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030134&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1854",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1854,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "民眾獲准到機關指定場所抄錄可閱覽的建築圖檔，想把原始裝訂拆開、再圈註要看的頁。依檔案法第20條何者正確？",
+    "options": [
+      "不得拆散已裝訂檔案或在原件圈點，應於指定處所按規定閱覽抄錄",
+      "只要當天復原裝訂，就可暫時拆散",
+      "圈點可使用鉛筆，不需機關許可",
+      "只要核准者本人在場，可任意移去不需抄錄的頁面"
+    ],
+    "answer": 0,
+    "solution": "檔案法第20條允許在機關指定時間和處所閱覽或抄錄，並禁止添註、圈點、抽取及拆散已裝訂檔案等。機關核准的是閱覽或抄錄行為，不是允許改變、拆散原件；鉛筆或打算復原不會使行為合法。",
+    "explanation": "檔案法第20條允許在機關指定時間和處所閱覽或抄錄，並禁止添註、圈點、抽取及拆散已裝訂檔案等。機關核准的是閱覽或抄錄行為，不是允許改變、拆散原件；鉛筆或打算復原不會使行為合法。",
+    "optionExplanations": [
+      "正確：A 正確，沒有以核准抄錄擴張原件操作權。",
+      "B 條文沒有可以暫拆、事後復原的例外。",
+      "C 鉛筆圈點仍是圈點。",
+      "D 抽取原件頁面也是明文禁止行為。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案法第 20 條（民國 97/07/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030134&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1855",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1855,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "某市政府機關只把一部分建築管理業務移撥另一機關，其餘業務仍在原機關。依檔案法施行細則第15條，這部分業務的相關檔案如何處理？",
+    "options": [
+      "所有機關檔案都必須一次移給新機關",
+      "相關檔案應隨移撥業務一同移交",
+      "業務移撥後原機關應銷毀相關檔案",
+      "只移撥人員，檔案不須辦移交"
+    ],
+    "answer": 1,
+    "solution": "檔案法施行細則第15條有裁撤、改組及部分業務移撥等分支。本題只有部分業務改由其他機關辦理，應隨業務移交其相關檔案，保留承接機關辦理該部分業務所需的紀錄，不必因此搬走所有其他業務檔案。",
+    "explanation": "檔案法施行細則第15條有裁撤、改組及部分業務移撥等分支。本題只有部分業務改由其他機關辦理，應隨業務移交其相關檔案，保留承接機關辦理該部分業務所需的紀錄，不必因此搬走所有其他業務檔案。",
+    "optionExplanations": [
+      "A 將部分業務移撥誤作機關全部改組。",
+      "正確：B 正確，檔案隨對應的業務移交。",
+      "C 業務移撥不是逕行銷毀的原因。",
+      "D 不能只處理人員而留下相關業務檔案。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案法施行細則第 15 條（民國 109/08/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030085&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1856",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1856,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "機關準備向民間建築事務所請求提供圖稿，讓機關複製成檔案，但不是要求捐出原件。依檔案法施行細則第16條，書面除依據、目的及複製方式外，還應說明什麼？",
+    "options": [
+      "機關辦公室壁面色票和庫房型號",
+      "將捐贈所有權移交給機關的日子",
+      "授權使用範圍及歸還日期",
+      "圖稿的會計折舊率及測量儀器型號"
+    ],
+    "answer": 2,
+    "solution": "細則第16條要求請求提供資料時以書面說明請求依據、目的、複製方式、授權使用範圍及歸還日期。機關將提供資料複製成檔案不等於取得原件的所有權，故應讓提供者知道用途和正本何時返還。",
+    "explanation": "細則第16條要求請求提供資料時以書面說明請求依據、目的、複製方式、授權使用範圍及歸還日期。機關將提供資料複製成檔案不等於取得原件的所有權，故應讓提供者知道用途和正本何時返還。",
+    "optionExplanations": [
+      "A 不屬提供資料請求的法定事項。",
+      "B 請求複製和捐贈所有權是不同程序。",
+      "正確：C 正確，補上條文明定的範圍和返還時點。",
+      "D 成本或儀器型號不替代授權與返還資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案法施行細則第 16 條（民國 109/08/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030085&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1857",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1857,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "某建築圖檔案卷一部分含依法限制應用的內容；其餘內容可分離，且沒有其他限制事由。依細則第17條，申請案的處理何者正確？",
+    "options": [
+      "只要同卷任一頁有限制，就必須一律全卷拒絕",
+      "應在全份未遮蔽的正本上開放，再要求申請人自行跳過",
+      "機關必須先把可閱部分升級為永久保存才可提供",
+      "僅就其餘無限制的部分提供，避免將受限制內容一併交付"
+    ],
+    "answer": 3,
+    "solution": "檔案法施行細則第17條把申請單位和開放範圍分開：可按案件或案卷申請，但內容含有限制應用事項時，僅就其他部分提供。題設資料可分離，故不必因一部分有限制而整卷拒絕，也不能未加區分而全部交付。",
+    "explanation": "檔案法施行細則第17條把申請單位和開放範圍分開：可按案件或案卷申請，但內容含有限制應用事項時，僅就其他部分提供。題設資料可分離，故不必因一部分有限制而整卷拒絕，也不能未加區分而全部交付。",
+    "optionExplanations": [
+      "A 誤把案卷申請單位當成全卷一體拒絕。",
+      "B 不可將受限制內容一併公開。",
+      "C 提供與否不取決於是否改列永久保存。",
+      "正確：D 正確，符合細則對部分提供的處理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案法施行細則第 17 條（民國 109/08/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030085&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1858",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1858,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "研究者希望閱覽建築圖檔的原件，而非機關通常提供的複製品，因要辨認複製品未能呈現的製圖痕跡。依細則應如何申請？",
+    "options": [
+      "申請時敘明需要使用原件的理由",
+      "只要先出示會員證就能調出原件",
+      "即使有必要，仍一概不得申請原件",
+      "等獲准後再逕行翻閱原件，不須事先提出理由"
+    ],
+    "answer": 0,
+    "solution": "檔案法施行細則第17條採提供複製品為一般原則；有使用原件必要，應在申請時記載其事由。機關才有機會判斷需要與保管限制，不能因一般提供複製品就否定原件例外，也不等於寫了理由必然核准。",
+    "explanation": "檔案法施行細則第17條採提供複製品為一般原則；有使用原件必要，應在申請時記載其事由。機關才有機會判斷需要與保管限制，不能因一般提供複製品就否定原件例外，也不等於寫了理由必然核准。",
+    "optionExplanations": [
+      "正確：A 正確，應在申請時敘明原件必要性。",
+      "B 會員身份不是這項程序的替代要件。",
+      "C 忽略可在必要時提出理由的例外。",
+      "D 不可先無條件翻閱原件再事後補理由。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案法施行細則第 17 條（民國 109/08/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030085&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1859",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1859,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "民眾申請閱覽機關建築圖檔，因資料不全收到補正通知；後已如期補齊。關於補正及機關准駁計時，何者正確？",
+    "options": [
+      "補正期三十日；准駁期限仍從最初受理日起算",
+      "應通知七日內補正；三十日准駁期間自補正之日起算",
+      "補正期七日；機關從補正期限最後一日才開始，不理提前補正",
+      "資料不全就一律立即駁回，無須給補正機會"
+    ],
+    "answer": 1,
+    "solution": "細則第19條對申請程式不合或資料不足，設定通知於七日內補正；有補正案件，檔案法第19條的三十日從實際補正之日起算。因此本題已補齊時，不以原受理日或補正期限終日作為新的起算點。",
+    "explanation": "細則第19條對申請程式不合或資料不足，設定通知於七日內補正；有補正案件，檔案法第19條的三十日從實際補正之日起算。因此本題已補齊時，不以原受理日或補正期限終日作為新的起算點。",
+    "optionExplanations": [
+      "A 補正期限及補正後的起算點都錯。",
+      "正確：B 正確，七日與三十日是兩個行政階段。",
+      "C 提早補齊時從補正日開始，不等期限末日。",
+      "D 規則先設通知補正，未補或不能補方得駁回。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案法施行細則第 19 條（民國 109/08/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030085&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1860",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1860,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "機關核准民眾到館閱覽建築圖檔，準備寄核准通知。下列哪組資訊是除核准意旨外，依細則應讓申請人知道的事項？",
+    "options": [
+      "庫房換鎖日期、設備保養承包商員工名冊",
+      "機關全年圖說總量、保管成本及設備報廢紀錄",
+      "檔案應用方式、時間處所、注意事項、收費標準及應攜證明",
+      "僅來館日期即可，其餘均非依法通知事項"
+    ],
+    "answer": 2,
+    "solution": "細則第20條要求核准通知除了准許意旨，也要說明檔案應用方式、時間及處所、應用注意事項與收費標準、以及到場應攜帶的相關證明。這些資訊是讓申請人能實際完成閱覽，不是將機關內部營運資訊對外列報。",
+    "explanation": "細則第20條要求核准通知除了准許意旨，也要說明檔案應用方式、時間及處所、應用注意事項與收費標準、以及到場應攜帶的相關證明。這些資訊是讓申請人能實際完成閱覽，不是將機關內部營運資訊對外列報。",
+    "optionExplanations": [
+      "A 庫房運作與員工名冊不屬法定通知欄。",
+      "B 總量和管理成本不是閱覽通知內容。",
+      "正確：C 正確，涵蓋條文指定的應用及到場資訊。",
+      "D 日期只是其中一項，不能省略其他要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案法施行細則第 20 條（民國 109/08/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030085&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1861",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1861,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "機關設計對外檔案應用服務空間，希望評估閱覽、抄錄及複製之外是否可設建築檔案展覽。依細則第21條何者正確？",
+    "options": [
+      "檔案使用只能抄錄，機關不得安排展覽或諮詢",
+      "每座檔案庫房都必須另建常設展館",
+      "可展覽，但規定完全不必考量個人權益",
+      "除設置閱覽等處所外，得視業務需要安排展覽等服務，並注意公共利益與個人權益"
+    ],
+    "answer": 3,
+    "solution": "檔案法施行細則第21條把閱覽、抄錄、複製的處所和可選擇的服務項目分開。機關可按業務需要辦展覽、諮詢或研究出版，但辦理時仍應注意維護公共利益與個人權益，並非要求每一庫房都建展示館。",
+    "explanation": "檔案法施行細則第21條把閱覽、抄錄、複製的處所和可選擇的服務項目分開。機關可按業務需要辦展覽、諮詢或研究出版，但辦理時仍應注意維護公共利益與個人權益，並非要求每一庫房都建展示館。",
+    "optionExplanations": [
+      "A 細則明列展覽與諮詢可作為推廣。",
+      "B 展覽視需要，不是每一庫房必備。",
+      "C 同條仍要求注意個人權益。",
+      "正確：D 正確，兼顧服務彈性及公共利益。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案法施行細則第 21 條（民國 109/08/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030085&flno=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1862",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1862,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "一卷國家檔案有1990年、1992年及1996年產生的三份文件，無特殊延長或其他例外。按細則第23條，三十年期限按哪一個基準計？",
+    "options": [
+      "以整個案卷為單位，從最晚產生即1996年的文件日期計",
+      "以最早1990年建卷年度為準",
+      "以三份日期平均為1992又三分之二年",
+      "從移往新庫房之日起重算三十年"
+    ],
+    "answer": 0,
+    "solution": "檔案法施行細則第23條以案卷為國家檔案三十年期限的計算單位，並以該卷產生日最晚的文件為準。在三個文件年代中，1996年最晚；起算仍要按該文件實際產生日，並非只憑所給年份推定某月某日。",
+    "explanation": "檔案法施行細則第23條以案卷為國家檔案三十年期限的計算單位，並以該卷產生日最晚的文件為準。在三個文件年代中，1996年最晚；起算仍要按該文件實際產生日，並非只憑所給年份推定某月某日。",
+    "optionExplanations": [
+      "正確：A 正確，符合案卷之最晚文件規則。",
+      "B 最早年度不是明定基準。",
+      "C 平均年代不能取代最後一件的產生日。",
+      "D 遷庫只是搬運保管，不改變文件產生日。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案法施行細則第 23 條（民國 109/08/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030085&flno=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1863",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1863,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "機關在準備把老建築圖檔辦理移轉前，判斷是否依細則列入保存價值鑑定。按第13條何者正確？",
+    "options": [
+      "任何類型移轉都不需鑑定，只有銷毀前才可能需要",
+      "辦理檔案移轉屬條文明列應辦保存價值鑑定的情形",
+      "所有檔案只需計算文件厚度，不能辦鑑定",
+      "早期資料一律可不經鑑定即銷毀"
+    ],
+    "answer": 1,
+    "solution": "檔案法施行細則第13條區分必須進行保存價值鑑定與部分須視必要的事由。辦理檔案移轉本身就列在明文應辦情形，不必改用銷毀的條件解讀；文件厚度不能判斷資料的永久價值或行政用途。",
+    "explanation": "檔案法施行細則第13條區分必須進行保存價值鑑定與部分須視必要的事由。辦理檔案移轉本身就列在明文應辦情形，不必改用銷毀的條件解讀；文件厚度不能判斷資料的永久價值或行政用途。",
+    "optionExplanations": [
+      "A 漏看移轉本身就是列舉的鑑定情形。",
+      "正確：B 正確，屬第13條第一項第二款。",
+      "C 保存價值並非物理尺寸即可認定。",
+      "D 年代久遠難判保存年限，反而可能屬應鑑定情形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案法施行細則第 13 條（民國 109/08/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030085&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1864",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1864,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "建築部門同仁為辦理公務，依機關權責核定向檔案管理人員借調同機關已歸檔的舊施工圖參閱。依細則第6條，此作業應稱什麼？",
+    "options": [
+      "銷毀",
+      "點收",
+      "檢調",
+      "編目"
+    ],
+    "answer": 2,
+    "solution": "細則第6條把檢調定義為機關內或機關間因業務需要提出借調或調用，由檔案人員依權責核定檢取供參閱。題目中的施工圖已經歸檔，作業目的在因公務而借閱，不是首次收件，也不是製作目錄或銷毀。",
+    "explanation": "細則第6條把檢調定義為機關內或機關間因業務需要提出借調或調用，由檔案人員依權責核定檢取供參閱。題目中的施工圖已經歸檔，作業目的在因公務而借閱，不是首次收件，也不是製作目錄或銷毀。",
+    "optionExplanations": [
+      "A 此處沒有清理或終止保存。",
+      "B 點收是清點受領辦畢歸檔的案件。",
+      "正確：C 正確，屬依權責核定的機關內借調。",
+      "D 編目是整理著錄成目錄，不是檢取借閱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案法施行細則第 6 條（民國 109/08/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030085&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1865",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1865,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築圖檔管理與檔案庫房",
+    "question": "直轄市政府所屬建管機關完成應定期送交的非機密建築檔案目錄。依細則，該目錄原則上如何送交？",
+    "options": [
+      "逐年直接寄交中央目的事業主管部會",
+      "每月送交該市議會",
+      "每兩年由建管機關各自送交國家圖書館",
+      "每半年層報直轄市政府彙整，再送交檔案中央主管機關備查"
+    ],
+    "answer": 3,
+    "solution": "檔案法施行細則第10條要求機關檔案目錄每半年依層級送交檔案中央主管機關備查；直轄市政府所屬機關由直轄市政府彙整送交。題目明示非機密，故不適用同條機密檔案目錄排除規定。",
+    "explanation": "檔案法施行細則第10條要求機關檔案目錄每半年依層級送交檔案中央主管機關備查；直轄市政府所屬機關由直轄市政府彙整送交。題目明示非機密，故不適用同條機密檔案目錄排除規定。",
+    "optionExplanations": [
+      "A 非逐年，也不是所屬建管機關直接寄任一中央部會。",
+      "B 規定的間隔非每月，送交對象也不同。",
+      "C 國家圖書館不是主管機關，兩年也非規定頻率。",
+      "正確：D 正確，頻率、彙整層級、備查對象均符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "檔案法施行細則第 10 條（民國 109/08/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030085&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1571",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1571,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承重斷熱接頭的荷載分工",
+    "question": "同樣分隔兩段樓板的保溫帶，甲只是填入不承力保溫材，乙則含經技術評估的拉件、壓塊及剪力構造。只問能否以甲代替乙轉交懸挑陽台的內力。何者最合理？",
+    "options": [
+      "可，只要兩保溫材料厚度相等",
+      "不可逕代；降低熱橋和建立彎矩、剪力等力路是不同要求",
+      "可，因保溫材阻熱同時必然具有錨固",
+      "不可，因有保溫帶的構造一律不能承重"
+    ],
+    "answer": 1,
+    "solution": "承重斷熱連接需要讓特定內力經拉件、壓接或剪力構造跨越隔熱帶。只填非承力保溫材即使外觀及隔熱長度相近，也沒有這些已確認的力路；應將熱工功能和結構功能分別核對。",
+    "explanation": "承重斷熱連接需要讓特定內力經拉件、壓接或剪力構造跨越隔熱帶。只填非承力保溫材即使外觀及隔熱長度相近，也沒有這些已確認的力路；應將熱工功能和結構功能分別核對。",
+    "optionExplanations": [
+      "相同厚度不提供所需承載機制。",
+      "正確：先辨明有無承重元件及驗證的作用型式。",
+      "阻熱功能不證明有抗拉錨固。",
+      "經驗證的承重斷熱件可以依其指定方式承重。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA EAD 050001-01-0301：陽台與樓板間承重隔熱連接件評估",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1572",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1572,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭的力偶容量對照",
+    "question": "題定陽台接頭的正向彎矩模型完全依一對等大拉壓力。拉路可提供 105 kN、壓路最多 80 kN；成對力線垂距 0.20 m。只依題給模型，能形成的力偶上限為多少？",
+    "options": [
+      "16 kN·m",
+      "21 kN·m",
+      "37 kN·m",
+      "40 kN·m"
+    ],
+    "answer": 0,
+    "solution": "純力偶中拉與壓的大小必須相等，故整組可達的共同力受較小的 80 kN 限制。乘上 0.20 m 力臂得 16 kN·m。不能各取各的最大值相加，因 105 kN 與 80 kN 不等大，不是題設純力偶。",
+    "explanation": "純力偶中拉與壓的大小必須相等，故整組可達的共同力受較小的 80 kN 限制。乘上 0.20 m 力臂得 16 kN·m。不能各取各的最大值相加，因 105 kN 與 80 kN 不等大，不是題設純力偶。",
+    "optionExplanations": [
+      "正確：同一對作用力由較弱的力路控制。",
+      "只取拉路上限，沒有等大的壓力。",
+      "將兩條互平衡的力路上限重複相加。",
+      "無法由題定的最大共同力推得。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA：陽台斷熱連接的拉筋、壓座與轉角",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf#page=62"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1573",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1573,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭的作用方向",
+    "question": "一種接件的報告列有懸挑向下載重工況，上側拉件與下側壓塊參與承載。但模型改成偶爾有使陽台抬起的反向彎矩。何種說法精確？",
+    "options": [
+      "位移向上表示所有接件只會增加壓力",
+      "增厚保溫層即可證明反向力路完備",
+      "可不查，正負彎矩容量只需取同一絕對值",
+      "應追蹤反向後哪一側拉壓角色對調，並確認已有相應構造與證據"
+    ],
+    "answer": 3,
+    "solution": "彎矩方向反轉會使截面的拉力側與壓力側互換。正向試驗只證明審查範圍內的正向性能，不能保證另一面具有相應拉件或壓路。應把荷載號誌和組件的位置、傳力性能逐一對照。",
+    "explanation": "彎矩方向反轉會使截面的拉力側與壓力側互換。正向試驗只證明審查範圍內的正向性能，不能保證另一面具有相應拉件或壓路。應把荷載號誌和組件的位置、傳力性能逐一對照。",
+    "optionExplanations": [
+      "抬升下仍可能有成對拉壓力。",
+      "保溫層厚度不代替反向接合的抗力構造。",
+      "以絕對值等同處理會掩蓋構造方向性。",
+      "正確：查正負彎矩是否由不同組件接續。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA EAD 050001-01-0301：陽台與樓板間承重隔熱連接件評估",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1574",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1574,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭的剪力與彎矩範圍",
+    "question": "供應資料只說明某接件在兩側有獨立支承時可傳遞指定竪剪力。教學新方案把它用在無外端柱的懸挑陽台並欲直接認列根部抗彎。哪項合理？",
+    "options": [
+      "乘以陽台長度即可把產品剪力額度轉成已證實的接頭抗彎容量",
+      "能傳剪等同任何彎矩都可傳",
+      "需另外確認此型式確有跨縫拉壓組件和對應抗彎試驗",
+      "剪力數字較大就可不看資料中的適用端條件"
+    ],
+    "answer": 2,
+    "solution": "一個接件的評估可以涵蓋指定受力而不包含所有組合。兩側有支承的型式與懸挑根部抗彎的力路未必相同；新方案需要證明能在縫兩側形成所需力偶，不能由剪力額度推論另有足額抗彎。",
+    "explanation": "一個接件的評估可以涵蓋指定受力而不包含所有組合。兩側有支承的型式與懸挑根部抗彎的力路未必相同；新方案需要證明能在縫兩側形成所需力偶，不能由剪力額度推論另有足額抗彎。",
+    "optionExplanations": [
+      "乘上外部長度可算需求力矩，並非接頭的已驗證容量。",
+      "可傳的內力分量不同，不能互相代換。",
+      "正確：以實際模型和接件評估所列的力分量逐一配對。",
+      "支承配置和荷載作用方式都是適用條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA EAD 050001-01-0301：陽台與樓板間承重隔熱連接件評估",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1575",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1575,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭的拉壓變形合成",
+    "question": "為觀察陽台接頭小轉角，題定跨縫上側拉件伸長 0.24 mm，下側基準間距受壓縮短 0.12 mm。上下兩測線相距 160 mm，忽略其他位移。接頭轉角大小約多少？",
+    "options": [
+      "1.50 mrad",
+      "2.25 mrad",
+      "3.60 mrad",
+      "0.75 mrad"
+    ],
+    "answer": 1,
+    "solution": "上伸長及下縮短具有相反號誌，兩測線間的相對張開差為 0.24－(−0.12)＝0.36 mm。小角度下除以 160 mm 得 0.00225 rad，即 2.25 mrad；不能把兩個幅值直接相減。",
+    "explanation": "上伸長及下縮短具有相反號誌，兩測線間的相對張開差為 0.24－(−0.12)＝0.36 mm。小角度下除以 160 mm 得 0.00225 rad，即 2.25 mrad；不能把兩個幅值直接相減。",
+    "optionExplanations": [
+      "只取上側拉件的變形。",
+      "正確：有號差除以量測線距。",
+      "把變形讀值直接補零，沒有用角度幾何比例。",
+      "使用兩幅值相減，會低估整體開口差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA：陽台斷熱連接的拉筋、壓座與轉角",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf#page=62"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1576",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1576,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭的懸臂端位移",
+    "question": "題定一片長 1.8 m 的陽台在使用荷載下，板本身彎曲造成端點下撓 4.0 mm，不含連接柔度。接縫另外量到下轉 1.5 mrad，轉軸無竪向平移。採小轉角，合計端點下移為何？",
+    "options": [
+      "6.7 mm",
+      "2.7 mm",
+      "4.0 mm",
+      "5.5 mm"
+    ],
+    "answer": 0,
+    "solution": "接頭轉角乘端點距離，得到額外下移 0.0015×1.8＝0.0027 m＝2.7 mm。它與板的下撓同向相加，為 6.7 mm。只有接頭的部分不應取代板本身彎曲變形。",
+    "explanation": "接頭轉角乘端點距離，得到額外下移 0.0015×1.8＝0.0027 m＝2.7 mm。它與板的下撓同向相加，為 6.7 mm。只有接頭的部分不應取代板本身彎曲變形。",
+    "optionExplanations": [
+      "正確：以小轉角把兩來源換成同向位移再合成。",
+      "只計接頭轉角造成的額外端位移。",
+      "只計板本身彎曲。",
+      "錯把 mrad 的數值當可直接加上的毫米量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA：陽台斷熱連接的拉筋、壓座與轉角",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf#page=62"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1577",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1577,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭的不同壓座型式",
+    "question": "某套斷熱產品有混凝土壓座和鋼壓座兩種型式，外觀厚度相近。教學驗證看到報告中的壓座材與試件實際不同。若要用報告支持局部受壓性能，下列何者恰當？",
+    "options": [
+      "壓座在保溫帶中，無須追溯其種類",
+      "厚度一樣就可一律混用兩種壓座數據",
+      "先對照報告所載型式、受壓試件及使用條件，不以外觀代替",
+      "只看材料屬鋼或混凝土即可直接反算所有接件抗力"
+    ],
+    "answer": 2,
+    "solution": "壓接組件的材料、尺寸及支承周圍的構造都可能影響局部受壓反應。技術評估的性能需要和實物型式相符；無證據時，不能以同一隔熱厚度或相同產品族稱直接移用不同壓座的結果。",
+    "explanation": "壓接組件的材料、尺寸及支承周圍的構造都可能影響局部受壓反應。技術評估的性能需要和實物型式相符；無證據時，不能以同一隔熱厚度或相同產品族稱直接移用不同壓座的結果。",
+    "optionExplanations": [
+      "位置在隔熱帶並不消除傳力作用。",
+      "外框厚度不是局部壓座的驗證條件。",
+      "正確：把實際型式對準評估試件及適用條件。",
+      "材料種類單獨不足以給接頭局部抗力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA ETA 17/0261：陽台斷熱連接件及不同壓接元件技術評估",
+        "url": "https://www.eota.eu/etassessments/23849"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1578",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1578,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭的版本變更",
+    "question": "同一產品的圖冊更新後，總寬度和保溫材名稱都不變，但下方局部承壓墊的平面尺寸變小。原模型沿用舊平均接觸應力。何項核對最直接？",
+    "options": [
+      "只查顏色有無更新，便可推知接觸面有無影響",
+      "把較小的壓墊按外包保溫面積計受壓即可",
+      "保溫層一樣，整個斷熱接頭的壓應力必相同",
+      "按題定的傳力總量與有效接觸尺寸，重新查看局部壓應力"
+    ],
+    "answer": 3,
+    "solution": "平均接觸應力與真正受壓面積有關，不依外包接頭寬度直接決定。若受力相同而壓墊有效面積減少，名義平均壓力會升高；仍須核對局部接觸與相鄰混凝土條件，不宜只看整套產品外觀。",
+    "explanation": "平均接觸應力與真正受壓面積有關，不依外包接頭寬度直接決定。若受力相同而壓墊有效面積減少，名義平均壓力會升高；仍須核對局部接觸與相鄰混凝土條件，不宜只看整套產品外觀。",
+    "optionExplanations": [
+      "顏色不是結構接觸證據。",
+      "會把未承壓的保溫介面誤算進有效面積。",
+      "保溫材不提供全部有效的壓接面積。",
+      "正確：分離整件外輪廓與實際承壓界面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA：承重隔熱連接件的局部破壞及評估工況",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1579",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1579,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "陽台斷熱接頭的並列分擔",
+    "question": "同一剛性陽台根部有兩組並列斷熱接件，題定只承同號彎矩，每組轉動剛度為 800 和 1,200 kN·m/rad，兩組最終轉角相同。總彎矩 30 kN·m，各組分得多少？",
+    "options": [
+      "依序 12、18 kN·m",
+      "依序 8、12 kN·m",
+      "各 15 kN·m",
+      "依序 18、12 kN·m"
+    ],
+    "answer": 0,
+    "solution": "兩接件的相容轉角相同，支路的彎矩正比於各自剛度。總剛度 2,000 kN·m/rad，故同轉角 0.015 rad，分別承 800×0.015＝12、1,200×0.015＝18 kN·m。位置數量相同不意味分力相同。",
+    "explanation": "兩接件的相容轉角相同，支路的彎矩正比於各自剛度。總剛度 2,000 kN·m/rad，故同轉角 0.015 rad，分別承 800×0.015＝12、1,200×0.015＝18 kN·m。位置數量相同不意味分力相同。",
+    "optionExplanations": [
+      "正確：按共同轉角與各自剛度求反力矩。",
+      "兩項合計只有 20 kN·m，無法平衡外力矩。",
+      "不能在不同剛度下假設各半。",
+      "把高低剛度對應彎矩反了。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA：陽台斷熱連接的拉筋、壓座與轉角",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf#page=62"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1580",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1580,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭彎剪的共同篩選",
+    "question": "教學資料給出示例接件模型的彎矩及剪力限額 30 kN·m 和 40 kN，並指定聯合式 M/30＋V/40 ≤1，只取同號正需求。若同時有 12 kN·m 及 28 kN，如何判讀？",
+    "options": [
+      "聯合值 0.70，以較大利用率為準即可",
+      "聯合值 0.28，因把兩利用率相乘",
+      "兩個單獨均小於限額，所以聯合也滿足",
+      "聯合值 1.10，超過題定上限"
+    ],
+    "answer": 3,
+    "solution": "依題定的示例聯合方式，彎矩項為 12/30＝0.40，剪力項為 28/40＝0.70；相加得 1.10，逾 1。兩項分開均低於各自限額，不能覆蓋同時作用時另有聯合低限。這不是任何實際產品通用公式。",
+    "explanation": "依題定的示例聯合方式，彎矩項為 12/30＝0.40，剪力項為 28/40＝0.70；相加得 1.10，逾 1。兩項分開均低於各自限額，不能覆蓋同時作用時另有聯合低限。這不是任何實際產品通用公式。",
+    "optionExplanations": [
+      "只取大項不符合指定相加。",
+      "乘積並非題定聯合指標。",
+      "漏掉題目適用的聯合方式。",
+      "正確：兩個需求比相加即 1.10。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA EAD 050001-01-0301：陽台與樓板間承重隔熱連接件評估",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1581",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1581,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭的厚度與拉桿柔度",
+    "question": "題定兩模型的斷熱接頭以同一拉桿材料及截面承相同拉力，但二號拉桿真正可自由伸長段由 90 mm 增至 120 mm。某工況一號拉件伸長 0.36 mm，忽略其他變形。二號該段伸長為何？",
+    "options": [
+      "0.36 mm",
+      "0.48 mm",
+      "0.60 mm",
+      "0.27 mm"
+    ],
+    "answer": 1,
+    "solution": "在相同拉力和 EA 下，線彈性伸長與有效自由長成正比。長度從 90 增到 120 mm，比值為 4/3，所以伸長成 0.36×4/3＝0.48 mm。此只描述拉件的指定段，不含其他構件或接頭滑移。",
+    "explanation": "在相同拉力和 EA 下，線彈性伸長與有效自由長成正比。長度從 90 增到 120 mm，比值為 4/3，所以伸長成 0.36×4/3＝0.48 mm。此只描述拉件的指定段，不含其他構件或接頭滑移。",
+    "optionExplanations": [
+      "以材料、截面相同誤判有效長度不影響伸長。",
+      "正確：按有效自由段長度比換算。",
+      "題定長度並未增加到會變成 0.60 mm 的程度。",
+      "將 90/120 的比例倒著用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA：陽台斷熱連接的拉筋、壓座與轉角",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf#page=62"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1582",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1582,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭的使用狀態轉角識別",
+    "question": "在陽台上同時測得靠接頭板面轉角與靠欄杆邊板面轉角。荷重後靠根部與邊部分別有不同轉角；室內樓板本身也在轉。若要分出「跨接頭的相對轉動」，最直接的兩個測點在何處？",
+    "options": [
+      "只記最外邊絕對轉角",
+      "取陽台寬度兩端而不量室內側",
+      "接頭靠內外兩側相鄰界面",
+      "只取欄杆中點與地板中央"
+    ],
+    "answer": 2,
+    "solution": "接頭轉角應由兩側的鄰近基準截面取相對量，才能扣除室內板與外部板共同轉動的部分。外端轉角還可能累積整段陽台彎曲，不可直接充當接縫兩側的相對變位。",
+    "explanation": "接頭轉角應由兩側的鄰近基準截面取相對量，才能扣除室內板與外部板共同轉動的部分。外端轉角還可能累積整段陽台彎曲，不可直接充當接縫兩側的相對變位。",
+    "optionExplanations": [
+      "單一絕對角量不能得出接縫差角。",
+      "仍缺接頭室內側作基準。",
+      "正確：兩側近界面資料可分離接頭轉角。",
+      "遠離界面會將其他段的變形混入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA：陽台斷熱連接的拉筋、壓座與轉角",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf#page=62"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1583",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1583,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭的材料與局部端部",
+    "question": "材料廠報告保證拉件強度，接頭系統另於同一試件的室內樓板邊緣先出現裂落。哪個結論與觀測相符？",
+    "options": [
+      "裂落必表示拉件抗拉材料已消失",
+      "只增加材料抗拉值就一定修復樓板邊緣",
+      "鋼拉件未斷，所以跨接頭系統沒有任何失效",
+      "系統可能由鄰近混凝土端部控制，需分開記錄材料和整體破壞"
+    ],
+    "answer": 3,
+    "solution": "產品本體材料的性能與接頭嵌入樓板後的系統抗力不等同。相鄰混凝土邊緣若先破壞，可能中斷力的傳入路徑，縱使金屬拉件仍完整，也不能報為系統毫無損失。",
+    "explanation": "產品本體材料的性能與接頭嵌入樓板後的系統抗力不等同。相鄰混凝土邊緣若先破壞，可能中斷力的傳入路徑，縱使金屬拉件仍完整，也不能報為系統毫無損失。",
+    "optionExplanations": [
+      "混凝土裂落並不是拉件拉斷證明。",
+      "增加拉件材性不一定增強相鄰基材破壞模式。",
+      "拉件只是跨接合傳力的其中一環。",
+      "正確：用實際破壞位置辨認系統可能的主導機制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA：承重隔熱連接件的局部破壞及評估工況",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1584",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1584,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭的壓接與螺栓",
+    "question": "某鋼翼板斷熱細部的技術評估明列隔熱墊僅承壓，整體接合由穿透螺栓等構造提供其他作用。在反向荷重使其中一區張開時，哪種模型合理？",
+    "options": [
+      "仍把隔熱墊設成已驗證抗拉部件",
+      "分開記錄隔熱墊受壓接觸與實際螺栓抗拉路徑",
+      "把螺栓拿掉，保溫材仍可照舊替代所有傳力",
+      "只記熱傳系數就能計出全部拉力"
+    ],
+    "answer": 1,
+    "solution": "題定墊層的評估僅包含壓力，張開時不能自行提供抗拉。若設計要傳其他作用，應接續到真正可傳力的螺栓和翼板，並核對人為夾緊或鬆脫情況。熱工性能不能證明機械邊界。",
+    "explanation": "題定墊層的評估僅包含壓力，張開時不能自行提供抗拉。若設計要傳其他作用，應接續到真正可傳力的螺栓和翼板，並核對人為夾緊或鬆脫情況。熱工性能不能證明機械邊界。",
+    "optionExplanations": [
+      "與題目列出的壓接使用條件矛盾。",
+      "正確：不同作用由有能力的實物元件分擔。",
+      "墊層沒有題定螺栓角色。",
+      "熱傳係數不給接合的力路或強度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA EAD 041877-00-0301：特定鋼翼板接合的隔熱壓接元件",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-04-1877%2Ffor+ojeu%2Fead+041877-00-0301_ojeu+2025.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1585",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1585,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭缺壓座的診斷",
+    "question": "題定一片示範陽台有四個相同壓接塊，在剛性板下壓力可均分。總壓力 96 kN。現場其中一個尚未接觸；只在剩三塊均分時，每塊會比原四塊平均多承多少？",
+    "options": [
+      "32 kN",
+      "4 kN",
+      "8 kN",
+      "24 kN"
+    ],
+    "answer": 2,
+    "solution": "原先四塊平均各 96/4＝24 kN；少一塊後，題定仍接觸的三塊各 96/3＝32 kN。兩者相差 8 kN。只作指定均分模型的算術比較，並不表示真實接觸力均勻或接頭為安全。",
+    "explanation": "原先四塊平均各 96/4＝24 kN；少一塊後，題定仍接觸的三塊各 96/3＝32 kN。兩者相差 8 kN。只作指定均分模型的算術比較，並不表示真實接觸力均勻或接頭為安全。",
+    "optionExplanations": [
+      "32 kN 是新的每塊荷重，不是增加量。",
+      "用未對應的支承數去算份額差。",
+      "正確：原平均與改後平均相減為 8 kN。",
+      "24 kN 是原來每塊的荷重。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA：承重隔熱連接件的局部破壞及評估工況",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1586",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1586,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭臨時支撐的荷載",
+    "question": "澆置前的陽台斷熱件已定位，室內與陽台樓板混凝土還未形成可共同承載的構造。團隊欲用產品的使用期抗彎報告直接取消臨時支撐。哪項說法較恰當？",
+    "options": [
+      "使用期報告須以已完成的相鄰樓板、錨固等為條件；未成形階段應另辨認支撐力路",
+      "只要鋼件送達就完全具有終局力偶",
+      "保溫帶能作任何施工荷載的固定支座",
+      "未達強度只會影響色澤，不會改受力條件"
+    ],
+    "answer": 0,
+    "solution": "承重連接的評估應連同相鄰混凝土及組件的完成狀態來看。未形成相應錨固和承壓條件的階段，不能單憑使用期產品性能認列完整抗彎。施工期應以已存在的支撐和已達的材料狀態建立力路。",
+    "explanation": "承重連接的評估應連同相鄰混凝土及組件的完成狀態來看。未形成相應錨固和承壓條件的階段，不能單憑使用期產品性能認列完整抗彎。施工期應以已存在的支撐和已達的材料狀態建立力路。",
+    "optionExplanations": [
+      "正確：把施工期與使用期的構件狀態分開。",
+      "未成形的相鄰結構不能自動提供成對力。",
+      "保溫帶不會自動成為施工固定座。",
+      "材料狀態會影響力傳遞及可認列支承。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA EAD 050001-01-0301：陽台與樓板間承重隔熱連接件評估",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1587",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1587,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭的兩種邊界證據",
+    "question": "接頭室內端原用厚板，外端接陽台板。現場為管線把室內板局部變薄，但接件成品未改，報告的試件對相鄰板厚有明示條件。對這一變更最適合的查核為何？",
+    "options": [
+      "保持產品編號就代表鄰板條件仍符合",
+      "核對變薄位置的錨固、支承及現場板厚是否仍落在評估範圍",
+      "只核對陽台外側的板厚，室內側不參與傳力",
+      "把變薄尺寸填成最初厚度即可沿用原報告"
+    ],
+    "answer": 1,
+    "solution": "跨斷熱帶的力仍須傳入兩側結構，室內鄰板的有效厚度影響可佈置的錨固與局部壓接路徑。接件編號不變並不能替代兩側基材條件的核對，須比對實際變更的位置和適用範圍。",
+    "explanation": "跨斷熱帶的力仍須傳入兩側結構，室內鄰板的有效厚度影響可佈置的錨固與局部壓接路徑。接件編號不變並不能替代兩側基材條件的核對，須比對實際變更的位置和適用範圍。",
+    "optionExplanations": [
+      "成品識別只給產品本身資訊。",
+      "正確：查兩側鄰構造以及關鍵局部幾何。",
+      "室內側正是接受跨縫反力的構件之一。",
+      "改寫資料無法恢復現場的受力截面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA：承重隔熱連接件的局部破壞及評估工況",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1588",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1588,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭的水平作用分區",
+    "question": "教學陽台沿邊線分三段。題定只有左、右兩段的接件可傳沿縫水平力，內力各為 +4、+7 kN，中段只具竪向剪力構造。若室內樓板須承接的同向水平外力總和為 14 kN，已列水平路徑差多少？",
+    "options": [
+      "11 kN",
+      "2 kN",
+      "3 kN",
+      "7 kN"
+    ],
+    "answer": 2,
+    "solution": "把可傳所問方向的分支加總，只有左右兩段的 4＋7＝11 kN。於題定控制自由體的 14 kN 需求相比，還有 3 kN 未說明去處；不能因中段另能承竪向剪力，就把它當成已證實的水平出口。",
+    "explanation": "把可傳所問方向的分支加總，只有左右兩段的 4＋7＝11 kN。於題定控制自由體的 14 kN 需求相比，還有 3 kN 未說明去處；不能因中段另能承竪向剪力，就把它當成已證實的水平出口。",
+    "optionExplanations": [
+      "這是已列出來的傳力量，不是差值。",
+      "不是需求減去兩實際水平反力的結果。",
+      "正確：沿縫方向合計僅 11 kN，距外力平衡差 3 kN。",
+      "這只是右段所提供的分量，而不是缺額。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA EAD 050001-01-0301：陽台與樓板間承重隔熱連接件評估",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1589",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1589,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭的量測已鎖死",
+    "question": "同一陽台接件做兩套熱循環試驗。甲讓兩側結構沿縫方向自由滑動；乙在該方向固定。兩套溫度曲線相同。若要比較是否有拘束熱作用，哪一看法正確？",
+    "options": [
+      "固定後仍必與自由試件有正好相同的相對伸長",
+      "只要有斷熱件，就不可能傳遞任何熱致結構反力",
+      "溫度曲線相同便代表任何接頭反力相同",
+      "需區分自由伸縮與受拘束狀態，乙可能因兼容要求有額外反力"
+    ],
+    "answer": 3,
+    "solution": "同樣溫差即使產生類似自由伸縮趨勢，實際變形仍受端部是否允許滑動影響。固定試件需要由機械變形和反力滿足變位相容，而自由試件能藉位移釋放部分作用；溫度曲線一致並不決定反力相同。",
+    "explanation": "同樣溫差即使產生類似自由伸縮趨勢，實際變形仍受端部是否允許滑動影響。固定試件需要由機械變形和反力滿足變位相容，而自由試件能藉位移釋放部分作用；溫度曲線一致並不決定反力相同。",
+    "optionExplanations": [
+      "拘束若真的作用，就不能沿用自由相對伸長。",
+      "有隔熱材料不代表結構力路全部消失。",
+      "差別在力學邊界而非只在溫度數據。",
+      "正確：先分辨可自由伸長和需滿足拘束的狀態。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA EAD 050001-01-0301：陽台與樓板間承重隔熱連接件評估",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1590",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1590,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭的回復與殘留轉角",
+    "question": "某斷熱接頭的教學試驗，施加彎矩前讀到 +0.2 mrad；達到峰值時 +2.4 mrad，完全卸載後讀到 +0.7 mrad。只問此循環新增的殘留轉角，占本次峰前新增轉角的比例。",
+    "options": [
+      "約 22.7%",
+      "約 29.2%",
+      "約 31.8%",
+      "約 70.8%"
+    ],
+    "answer": 0,
+    "solution": "試驗起點並非零。增量峰值為 2.4－0.2＝2.2 mrad，新增殘量是 0.7－0.2＝0.5 mrad，其比例 0.5/2.2 約 22.7%。應先用共同初始基線換算兩個變化量，再比較。",
+    "explanation": "試驗起點並非零。增量峰值為 2.4－0.2＝2.2 mrad，新增殘量是 0.7－0.2＝0.5 mrad，其比例 0.5/2.2 約 22.7%。應先用共同初始基線換算兩個變化量，再比較。",
+    "optionExplanations": [
+      "正確：先由同一零位得到兩個增量，再求比例。",
+      "直接用試後絕對值除最大絕對值，並非本次增量。",
+      "只扣峰值基線而未扣殘留的原有偏差。",
+      "以 2.4 為分母並用卸載回復量 1.7 作分子，非題求兩項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA：陽台斷熱連接的拉筋、壓座與轉角",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf#page=62"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1591",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1591,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭的直列變形份額",
+    "question": "接頭與相鄰支承在一簡化方向串聯，指定位移下接頭本體出現 0.9 mm 變形，其中與鋼拉件有關的試算量 0.6 mm。另量到相鄰支承變形 0.3 mm。問鋼拉件部分占接頭與支承總位移多少？",
+    "options": [
+      "75%",
+      "33%",
+      "50%",
+      "67%"
+    ],
+    "answer": 2,
+    "solution": "題定接頭的 0.9 mm 已含拉件的 0.6 mm。沿同一串聯方向，整段位移是 0.9＋0.3＝1.2 mm，拉件占 0.6/1.2＝50%。不能再把 0.6 加到總變位，或以接頭本體當全段分母。",
+    "explanation": "題定接頭的 0.9 mm 已含拉件的 0.6 mm。沿同一串聯方向，整段位移是 0.9＋0.3＝1.2 mm，拉件占 0.6/1.2＝50%。不能再把 0.6 加到總變位，或以接頭本體當全段分母。",
+    "optionExplanations": [
+      "近似是接頭本體占全段的比例，非拉件。",
+      "重複將拉件加進總量常得到把份額壓得更小的錯誤結果。",
+      "正確：按已包含的子分量除以正確完整總量。",
+      "只把接頭本體當作全段，漏相鄰支承。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA：陽台斷熱連接的拉筋、壓座與轉角",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf#page=62"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1592",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1592,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭的量測附件",
+    "question": "跨保溫帶試驗為防相機晃動，臨時從內外樓板各鎖住同一支剛性相機架。板本來要透過承重接頭相對轉動。何種處理結論合理？",
+    "options": [
+      "附件不屬結構計算書，所以物理上不會傳力",
+      "只要照片清晰即可視為原力學模型已驗證",
+      "相機架只要不承相機以外重量，就不可能干擾",
+      "若相機架能傳相對位移約束，試驗可能額外建立旁通力路，應先辨識或改架設方式"
+    ],
+    "answer": 3,
+    "solution": "測試裝置若僅量測不施約束，影響應很小；但同一剛性架固定於兩側可產生額外連接，使相對轉角與反力不再只由原接頭決定。應確認附件的力學干擾及量測基準，不能以名字叫相機架就忽略。",
+    "explanation": "測試裝置若僅量測不施約束，影響應很小；但同一剛性架固定於兩側可產生額外連接，使相對轉角與反力不再只由原接頭決定。應確認附件的力學干擾及量測基準，不能以名字叫相機架就忽略。",
+    "optionExplanations": [
+      "報告分類不會改變是否有實物連接。",
+      "照片品質不是受力邊界驗證。",
+      "有相對變位時附件仍可能產生力。",
+      "正確：辨別儀器配架是否形成非預期拘束。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA：承重隔熱連接件的局部破壞及評估工況",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1593",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1593,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭的性能簽認界限",
+    "question": "樣件已提供斷熱性能測試及包裝位置圖，兩項都對得到工廠出貨型號。現場另要求確知接頭在某個方向能承地板剪力，但製造資料尚無該方向。應如何寫？",
+    "options": [
+      "熱性能與出貨對應可先確認，但指定方向的結構性能仍待補資料",
+      "熱性能數據已同時證明全向抗剪",
+      "包裝圖雖非結構圖，也可直接替代力學資料",
+      "沒有剪力資料就要否認已驗證的熱性能"
+    ],
+    "answer": 0,
+    "solution": "可追溯的熱測與工件編碼能支持各自明示的資訊，但方向性抗剪需要相應構造和性能證明。把已完成的確認保留，並獨立列出尚缺的方向性構造資料，不把不同性能混成一項通過。",
+    "explanation": "可追溯的熱測與工件編碼能支持各自明示的資訊，但方向性抗剪需要相應構造和性能證明。把已完成的確認保留，並獨立列出尚缺的方向性構造資料，不把不同性能混成一項通過。",
+    "optionExplanations": [
+      "正確：依證據對應的目標，就事論事列出未證明事項。",
+      "熱流與剪切承載是不同物理量。",
+      "包裝映射沒有載入力、變形或破壞證據。",
+      "缺力學資料不會抹去已有的熱工量測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA EAD 050001-01-0301：陽台與樓板間承重隔熱連接件評估",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1594",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1594,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斷熱接頭的承載偏差與嵌入",
+    "question": "兩個接件樣本的裸露保溫帶尺寸相同，甲拉件在內外兩側的有效嵌入都已查明，乙只有室內一側的資料。題定抗彎以拉壓力偶傳入兩板。就乙的拉路連續性，何項可支持？",
+    "options": [
+      "沒有室外側資料則可確定室內側從未錨固",
+      "只查到一側不足以確認整條拉力路徑，應核對另一側",
+      "有一端錨固就能保證另一端同樣傳力",
+      "保溫帶尺寸相同即等於兩端嵌入相同"
+    ],
+    "answer": 1,
+    "solution": "力偶所需的拉力要跨越接頭並能進入兩邊樓板，若只知道一端嵌入，不能證明另一端也有適當拉力反力。室內已知的資料可以保留，室外端則仍在待確認範圍。",
+    "explanation": "力偶所需的拉力要跨越接頭並能進入兩邊樓板，若只知道一端嵌入，不能證明另一端也有適當拉力反力。室內已知的資料可以保留，室外端則仍在待確認範圍。",
+    "optionExplanations": [
+      "另一側未知不會否定已查清的一側。",
+      "正確：按力路的串接關係分辨已知端與未知端。",
+      "單端資料不能建立兩端姿態。",
+      "保溫幾何與兩側錨固細部是不同的輸入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EOTA EAD 050001-01-0301：陽台與樓板間承重隔熱連接件評估",
+        "url": "https://www.eota.eu/download?file=%2F2020%2F20-05-0048%2Ffor+ojeu%2Fead+050001-01-0301_ojeu+2025.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ];
