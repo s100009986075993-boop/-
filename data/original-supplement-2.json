@@ -11098,5 +11098,4013 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2312",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2312,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "麻莖石灰非承重填充及抹面施工品管",
+    "question": "教材模型採麻莖碎料與石灰基結合材做框架內填料，設計圖卻把它列為直接承托上層樓板的主構件。哪項說明適當？",
+    "options": [
+      "依題設它是非承重填料，樓板荷重應由設計骨架承擔",
+      "所有名稱有混凝土的材料都可當主梁或承重牆",
+      "填料能保持形狀即代表已確認樓載",
+      "只有外層裝飾材料負責傳遞上層荷重"
+    ],
+    "answer": 0,
+    "solution": "麻莖石灰填料可在適當框架內形成保溫層，但題示國外附錄分類為非結構牆內填料。填滿框架空隙並不表示可接收樓板重量，施工界面須按各構件的設計責任查驗，不能把完整外觀誤當承重能力。",
+    "explanation": "麻莖石灰填料可在適當框架內形成保溫層，但題示國外附錄分類為非結構牆內填料。填滿框架空隙並不表示可接收樓板重量，施工界面須按各構件的設計責任查驗，不能把完整外觀誤當承重能力。",
+    "optionExplanations": [
+      "正確：引出填料與真正構架的分工",
+      "材料通稱不證明其構造用途",
+      "自持形狀不等於可承樓載",
+      "裝飾表層不是題設的主受力系統"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Washington State Register｜華盛頓州公報 2026 年住宅規則草案 Appendix BL（構造示例）",
+        "url": "https://lawfilesext.leg.wa.gov/law/wsr/2026/10/26-10-071.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2313",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2313,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "麻莖石灰非承重填充及抹面施工品管",
+    "question": "測驗採 IRC 2024 的麻莖石灰填充牆示例：待做終飾的一面在 38 mm 深，各點以指定探針測 17%、22%、21%。規定每牆平均不大於 20%。就數值何者正確？",
+    "options": [
+      "因有兩點超過 20%，即依平均條文判定超標",
+      "平均恰為 20%，此項達標，但不是其他驗收已完成",
+      "平均 19%，所以所有測點都低於上限",
+      "應取最大值 22% 當成規定的平均"
+    ],
+    "answer": 1,
+    "solution": "將題設同一牆及同一深度所測數值相加，得到六十，除以三正好等於百分之二十。依題目明訂的平均門檻，不大於二十即達到此項，仍須留存個別量測及其他分項資料，不應把一項平均證明擴成全牆完工合格。",
+    "explanation": "將題設同一牆及同一深度所測數值相加，得到六十，除以三正好等於百分之二十。依題目明訂的平均門檻，不大於二十即達到此項，仍須留存個別量測及其他分項資料，不應把一項平均證明擴成全牆完工合格。",
+    "optionExplanations": [
+      "誤把平均判準改成每點上限",
+      "正確：平均數和驗收範圍均判對",
+      "加總除三不是十九，且有個別高值",
+      "最大值有資訊但不是條文所指平均"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Washington State Building Code Council｜2024 IRC Appendix BL 條文對照",
+        "url": "https://sbcc.wa.gov/sites/default/files/2025-08/IRC%20TAG%20Signifacnt%20Changes%20Report_Edited080202025_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2314",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2314,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "麻莖石灰非承重填充及抹面施工品管",
+    "question": "麻莖石灰牆外表顏色均勻，施工方隔著另一面以不同深度測完後將結果複製到待抹面這邊。題採 IRC 2024 示例，何者正確？",
+    "options": [
+      "任何位置的濕度值都可跨面等同",
+      "看表面變白即可不用探針",
+      "需從實際待做終飾的一面，以指定深度及探針法重核",
+      "把其他牆的平均濕度借來即可"
+    ],
+    "answer": 2,
+    "solution": "此示例要求從預定覆飾的一面量到指定深度，並按照所列的探針量測方式。兩面曝曬、空氣條件和乾燥速度可有不同，不宜把反向或別件量測在表格上複製過去；目視外觀主要只能當輔助觀察。",
+    "explanation": "此示例要求從預定覆飾的一面量到指定深度，並按照所列的探針量測方式。兩面曝曬、空氣條件和乾燥速度可有不同，不宜把反向或別件量測在表格上複製過去；目視外觀主要只能當輔助觀察。",
+    "optionExplanations": [
+      "兩面乾燥條件可能不同",
+      "目視不足以取代量測",
+      "正確：符合指定測試面、深度和方法",
+      "其他牆的平均不能代表此牆"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Washington State Building Code Council｜2024 IRC Appendix BL 條文對照",
+        "url": "https://sbcc.wa.gov/sites/default/files/2025-08/IRC%20TAG%20Signifacnt%20Changes%20Report_Edited080202025_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2315",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2315,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "麻莖石灰非承重填充及抹面施工品管",
+    "question": "題設採麻莖石灰牆飾面透濕率至少 5 perms，且文件明列 ASTM E96 程序 B。甲報 5.2 perms 但只做程序 A，乙報程序 B 得 4.8。何者準確？",
+    "options": [
+      "可取二者平均 5.0 共同通過",
+      "甲數值較大即可無視測法",
+      "乙有指定程序所以不必看數值",
+      "兩者都不能現有資料放行，甲測法未對，乙數值未達"
+    ],
+    "answer": 3,
+    "solution": "標準同時限定測試方法與最低結果，不能只看其中一項。甲的表列數值較大，但不是題設指定程序所得；乙雖用正確程序，四點八卻低於五。兩份材料報告應分開審，不可取平均代替單一產品的試驗。",
+    "explanation": "標準同時限定測試方法與最低結果，不能只看其中一項。甲的表列數值較大，但不是題設指定程序所得；乙雖用正確程序，四點八卻低於五。兩份材料報告應分開審，不可取平均代替單一產品的試驗。",
+    "optionExplanations": [
+      "不能合併兩種型號或程序的數字",
+      "方法是適用門檻的一部分",
+      "符合方法不代表符合性能值",
+      "正確：分別辨識兩份報告各自不合之處"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Washington State Building Code Council｜2024 IRC Appendix BL 條文對照",
+        "url": "https://sbcc.wa.gov/sites/default/files/2025-08/IRC%20TAG%20Signifacnt%20Changes%20Report_Edited080202025_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2316",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2316,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "麻莖石灰非承重填充及抹面施工品管",
+    "question": "一個構造細部在麻莖石灰填充料與外抹層中間加了一整面薄膜，理由是其它種類的外牆都有防水層。依題採 IRC 附錄的一般直接抹面細部，怎麼看？",
+    "options": [
+      "一般直接抹面不應任意夾膜；局部另有准許或要求才可採用",
+      "屋面有膜，所以任何牆飾都須夾同樣材料",
+      "加一層膜可代替表面抹層本身",
+      "只要膜透明就保持兩層直接接觸"
+    ],
+    "answer": 0,
+    "solution": "附錄所述直接抹面方式是抹層貼到麻莖石灰填料表面，另在個別節點規定准許或要求的膜不屬同一情境。為了帶入其它外牆工法而一律加夾膜，可能改變接觸與透濕，所以應查明題設適用位置及例外。",
+    "explanation": "附錄所述直接抹面方式是抹層貼到麻莖石灰填料表面，另在個別節點規定准許或要求的膜不屬同一情境。為了帶入其它外牆工法而一律加夾膜，可能改變接觸與透濕，所以應查明題設適用位置及例外。",
+    "optionExplanations": [
+      "正確：同時保留通常規定與局部例外",
+      "屋面做法不能跨系統套用",
+      "膜不具有全部抹層的用途",
+      "透明膜仍是實際隔開的材料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Washington State Building Code Council｜2024 IRC Appendix BL 條文對照",
+        "url": "https://sbcc.wa.gov/sites/default/files/2025-08/IRC%20TAG%20Signifacnt%20Changes%20Report_Edited080202025_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2317",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2317,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "麻莖石灰非承重填充及抹面施工品管",
+    "question": "同種麻莖石灰牆可用透濕的石灰抹面，點交時業主提議用不透濕厚膜作為節能升級。為何應先核對？",
+    "options": [
+      "透濕愈低即保證原保溫構造不變",
+      "面層可能改變水蒸氣進出與乾燥，應維持核准的透濕做法",
+      "只需核對兩者色票是否接近",
+      "加厚膜不會影響牆體水分行為"
+    ],
+    "answer": 1,
+    "solution": "這類牆可吸收及釋放部分室內水氣，適用的透濕飾面讓材料仍有原規劃的乾燥路徑。厚封閉膜即使外觀相似，也可能讓乾燥條件與原設不同，因此要先看完整牆組合的透濕與核定工法，而非按宣傳詞決定。",
+    "explanation": "這類牆可吸收及釋放部分室內水氣，適用的透濕飾面讓材料仍有原規劃的乾燥路徑。厚封閉膜即使外觀相似，也可能讓乾燥條件與原設不同，因此要先看完整牆組合的透濕與核定工法，而非按宣傳詞決定。",
+    "optionExplanations": [
+      "低透濕不保證維持原牆功能",
+      "正確：能指出終飾更換的關鍵影響",
+      "顏色無法驗證透濕量",
+      "覆層可能改變蒸氣傳遞"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UK Hempcrete｜麻莖石灰填料與透濕飾面的技術說明",
+        "url": "https://www.ukhempcrete.com/faq/what-do-you-mean-when-you-say-vapour-permeable-or-breathable/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2318",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2318,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "麻莖石灰非承重填充及抹面施工品管",
+    "question": "教材 IRC 示例的麻莖石灰預鑄塊，除非另有製造商核准規格，題設各方向至少 76 mm。試件資料寫 80×230×74 mm。哪項判定正確？",
+    "options": [
+      "總體積充分，不須再看單向尺寸",
+      "平均大於 76 mm 就可",
+      "74 mm 的方向少 2 mm，不符題示尺寸",
+      "80 mm 要減少到恰等於 76 mm"
+    ],
+    "answer": 2,
+    "solution": "規定文字適用於塊體各向的最小尺寸，不能把各向平均或以體積代替。八十和二百三十毫米的兩個方向超過最小值，七十四則未達七十六，故該向少二毫米。此項查核仍有題目所述核准替代規格的前提。",
+    "explanation": "規定文字適用於塊體各向的最小尺寸，不能把各向平均或以體積代替。八十和二百三十毫米的兩個方向超過最小值，七十四則未達七十六，故該向少二毫米。此項查核仍有題目所述核准替代規格的前提。",
+    "optionExplanations": [
+      "體積充足仍可能有一向過薄",
+      "平均掩蓋最薄方向",
+      "正確：正確用逐向尺寸門檻比較",
+      "七十六為最低不是指定固定尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Washington State Building Code Council｜2024 IRC Appendix BL 條文對照",
+        "url": "https://sbcc.wa.gov/sites/default/files/2025-08/IRC%20TAG%20Signifacnt%20Changes%20Report_Edited080202025_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2319",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2319,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "麻莖石灰非承重填充及抹面施工品管",
+    "question": "題採 IRC 附錄中預鑄麻莖石灰塊填在骨架之間的做法。相鄰塊間使用填實砂漿，但框邊處未填而預計以油漆遮住。哪項正確？",
+    "options": [
+      "填縫只管塊和塊，框邊越空越好",
+      "框架周邊用一樣色漆即可合格",
+      "只要塊體搭錯縫便不用查框邊",
+      "框邊留隙亦須按指定上限及砂漿填實要求查驗"
+    ],
+    "answer": 3,
+    "solution": "塊與塊之間的飽滿接縫、塊體與框架之間的收邊間隙是兩種需要分開驗證的界面。附錄示例對框邊間隙亦有上限及填實配套要求，表面上漆不能修正未填的深部連接，也不能代替核定材料。",
+    "explanation": "塊與塊之間的飽滿接縫、塊體與框架之間的收邊間隙是兩種需要分開驗證的界面。附錄示例對框邊間隙亦有上限及填實配套要求，表面上漆不能修正未填的深部連接，也不能代替核定材料。",
+    "optionExplanations": [
+      "漏掉框邊明列的構造條件",
+      "顏色一致不能證明內側有填實",
+      "砌法正確並不代表周邊完成",
+      "正確：符合框邊界面的實際驗收範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Washington State Building Code Council｜2024 IRC Appendix BL 條文對照",
+        "url": "https://sbcc.wa.gov/sites/default/files/2025-08/IRC%20TAG%20Signifacnt%20Changes%20Report_Edited080202025_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2320",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2320,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "麻莖石灰非承重填充及抹面施工品管",
+    "question": "試作一段麻莖石灰內襯，題示採手抹的薄襯做法，但首件查驗完全沒有承接面黏結底層。依此附錄何者妥當？",
+    "options": [
+      "按選用手抹薄襯的底層規定查驗，不以外觀看似附著當成完成",
+      "「薄襯」表示所有底層都不需要",
+      "加厚最後一道飾面可把底層補回",
+      "以成品色澤判定底層黏結方式"
+    ],
+    "answer": 0,
+    "solution": "薄層內襯在本題案例是抹在既有受材牆面的另一種施工方式，手抹法有其黏結底層要求。成品外觀穩定只代表目前看起來平整，不能證明背面的界面已依工法完成，首件應在覆蓋前確認底層資料。",
+    "explanation": "薄層內襯在本題案例是抹在既有受材牆面的另一種施工方式，手抹法有其黏結底層要求。成品外觀穩定只代表目前看起來平整，不能證明背面的界面已依工法完成，首件應在覆蓋前確認底層資料。",
+    "optionExplanations": [
+      "正確：同時核對手抹工法及其底層要求",
+      "薄是厚度級別，不代表無黏結需求",
+      "外面新增的層無法取代接觸面的底層",
+      "顏色看不出隱蔽的介面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Washington State Building Code Council｜2024 IRC Appendix BL 條文對照",
+        "url": "https://sbcc.wa.gov/sites/default/files/2025-08/IRC%20TAG%20Signifacnt%20Changes%20Report_Edited080202025_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2321",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2321,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "麻莖石灰非承重填充及抹面施工品管",
+    "question": "既有牆上新增題設麻莖石灰隔熱襯層，工地擬把兩面模板都永久留下，其中一面並非承接舊牆側。按 IRC 所述 lining 示意，哪項正確？",
+    "options": [
+      "兩面模板留下必更符合所有形式",
+      "非承接牆一側不許用永久模板，應先重核截面配置",
+      "在模板上做淺色漆可取代查驗",
+      "只要襯層是這種材料，模板永遠無任何限制"
+    ],
+    "answer": 1,
+    "solution": "用在既有牆的內外襯層有指定的承接側，示例對不與既有受材牆相接的另一側，限制永久模板的使用。驗收要確認哪個面才是承接牆側及成品留下的層次，不能把多設一面永模當成只是造型變更。",
+    "explanation": "用在既有牆的內外襯層有指定的承接側，示例對不與既有受材牆相接的另一側，限制永久模板的使用。驗收要確認哪個面才是承接牆側及成品留下的層次，不能把多設一面永模當成只是造型變更。",
+    "optionExplanations": [
+      "使用越多並不必然符合材料限制",
+      "正確：符合題設非承接牆側的明確限制",
+      "油漆不能改變模板留用條件",
+      "該工法已有針對兩面的不同規定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Washington State Building Code Council｜2024 IRC Appendix BL 條文對照",
+        "url": "https://sbcc.wa.gov/sites/default/files/2025-08/IRC%20TAG%20Signifacnt%20Changes%20Report_Edited080202025_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2322",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2322,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "麻莖石灰非承重填充及抹面施工品管",
+    "question": "某回填樣段的是噴置式麻莖石灰工法，檢查紀錄卻沒有標開始位置，班組表示可由頂部開始，不影響核定工序。題採 IRC 示例如何檢核？",
+    "options": [
+      "任何噴置法都須從中間開始",
+      "可由任意方向起始，示例不分層",
+      "核對是否按指定由底部向上施作及所用系統文件",
+      "看最後表面顏色即可判定施作順序"
+    ],
+    "answer": 2,
+    "solution": "題採的噴置型式指明起噴須由底往上，並依相應設備及結合材說明執行。查驗紀錄應包含起始部位與完成狀態，不能只在完工後因表面已找平就認定工序符合，也不宜把此規定外推到未採同法的工法。",
+    "explanation": "題採的噴置型式指明起噴須由底往上，並依相應設備及結合材說明執行。查驗紀錄應包含起始部位與完成狀態，不能只在完工後因表面已找平就認定工序符合，也不宜把此規定外推到未採同法的工法。",
+    "optionExplanations": [
+      "題設未指定由中段起始",
+      "示例對方向確有規定",
+      "正確：正確依所選工法而非任意排序",
+      "顏色無法回推實際施作起點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Washington State Building Code Council｜2024 IRC Appendix BL 條文對照",
+        "url": "https://sbcc.wa.gov/sites/default/files/2025-08/IRC%20TAG%20Signifacnt%20Changes%20Report_Edited080202025_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2323",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2323,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "麻莖石灰非承重填充及抹面施工品管",
+    "question": "外牆已有可透水蒸氣的抹層，給排水管穿過麻莖石灰外牆時，承包商說牆要透氣，所以管周不應有密封。何者正確？",
+    "options": [
+      "透濕功能要求孔洞保持全通",
+      "是否要密封只由管材顏色決定",
+      "只要管徑小就可以不查套口",
+      "透濕不等於讓管周漏風漏水，仍應依該穿越節點使用核准封材"
+    ],
+    "answer": 3,
+    "solution": "水蒸氣可穿過材料的性能與管周是否容許空氣及液態水貫通，是不同物理路徑。附錄的穿透部位仍須依所採條件處理，外側使用核准封材或墊件，不可用牆體可透濕的特性作為周界不密封的理由。",
+    "explanation": "水蒸氣可穿過材料的性能與管周是否容許空氣及液態水貫通，是不同物理路徑。附錄的穿透部位仍須依所採條件處理，外側使用核准封材或墊件，不可用牆體可透濕的特性作為周界不密封的理由。",
+    "optionExplanations": [
+      "混淆蒸氣傳輸與局部穿孔",
+      "管色不是密封條件",
+      "小孔仍可能成為水與氣通道",
+      "正確：正確區分材料透濕和穿透節點封閉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Washington State Register｜華盛頓州公報 2026 年住宅規則草案 Appendix BL（構造示例）",
+        "url": "https://lawfilesext.leg.wa.gov/law/wsr/2026/10/26-10-071.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2324",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2324,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "麻莖石灰非承重填充及抹面施工品管",
+    "question": "外牆麻莖石灰方案附有某材料自己的火焰蔓延試驗，承商將它當需驗證的整牆耐火時效的唯一證據。怎麼查？",
+    "options": [
+      "查完整牆體採用的列示組合或指定耐火證據，不以材料單項報告代替",
+      "材料表面試驗一合格整牆時效必為一小時",
+      "單個試驗數據可加總所有層取得時效",
+      "同一廠牌任何抹面與框架都可套相同時間"
+    ],
+    "answer": 0,
+    "solution": "材料的火焰蔓延測試和構造整體耐火時效的證明不同。題示附錄對整體組合有特定列示做法，其他構造須採相應測試或核准判定；不應用成分的單項結果證明框件、抹面及接縫均得到同等時效。",
+    "explanation": "材料的火焰蔓延測試和構造整體耐火時效的證明不同。題示附錄對整體組合有特定列示做法，其他構造須採相應測試或核准判定；不應用成分的單項結果證明框件、抹面及接縫均得到同等時效。",
+    "optionExplanations": [
+      "正確：應用實際構造組合的耐火證據",
+      "表面火焰蔓延不證明持續時效",
+      "整體時效不宜把單項試驗相加",
+      "框架及抹層改變可能影響整體表現"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Washington State Register｜華盛頓州公報 2026 年住宅規則草案 Appendix BL（構造示例）",
+        "url": "https://lawfilesext.leg.wa.gov/law/wsr/2026/10/26-10-071.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2325",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2325,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "麻莖石灰非承重填充及抹面施工品管",
+    "question": "題採 IRC 培訓示例測麻莖石灰乾密度，六英寸乘六英寸乘十二英寸的長方試體乾重 5.0 lb，不含容器。密度約何者？",
+    "options": [
+      "5 lb/ft³",
+      "20 lb/ft³",
+      "10 lb/ft³",
+      "40 lb/ft³"
+    ],
+    "answer": 1,
+    "solution": "試體幾何先統一成英呎，兩邊各為半英呎，高一英呎，所以體積零點二五立方英呎。將五磅淨乾重除以零點二五，得二十磅每立方英呎；實務仍要按指定方法選樣及量測，這一題只算單一試體。",
+    "explanation": "試體幾何先統一成英呎，兩邊各為半英呎，高一英呎，所以體積零點二五立方英呎。將五磅淨乾重除以零點二五，得二十磅每立方英呎；實務仍要按指定方法選樣及量測，這一題只算單一試體。",
+    "optionExplanations": [
+      "未用實際體積除質量",
+      "正確：先換單位再做密度除算",
+      "相當於錯以為體積為半立方英呎",
+      "將體積低估一半"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Washington State Building Code Council｜2024 IRC Appendix BL 條文對照",
+        "url": "https://sbcc.wa.gov/sites/default/files/2025-08/IRC%20TAG%20Signifacnt%20Changes%20Report_Edited080202025_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2326",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2326,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "非承重輕稻草黏土牆工序與面層品管",
+    "question": "一個輕稻草黏土施工小樣，把成綑草捆直接疊放與把鬆散稻草經泥漿包覆後填進骨架視為同一做法。哪項是本題材料特徵？",
+    "options": [
+      "使用成捆草材直接按照受力磚壘砌",
+      "以膠木板的表面木紋代替鬆散草",
+      "以鬆散草材與黏土泥漿形成非承重填充物",
+      "只要看起來有草紋，就和黏土抹面一樣"
+    ],
+    "answer": 2,
+    "solution": "輕稻草黏土示例用鬆散草絲和泥漿形成可成形填充物，和施作整個打包草捆的系統在原料形態與施工步驟上不同。要先確認受審的是哪種牆內填料，再依該章的邊界查核，不可只從有草和黏土的外表判斷。",
+    "explanation": "輕稻草黏土示例用鬆散草絲和泥漿形成可成形填充物，和施作整個打包草捆的系統在原料形態與施工步驟上不同。要先確認受審的是哪種牆內填料，再依該章的邊界查核，不可只從有草和黏土的外表判斷。",
+    "optionExplanations": [
+      "將輕稻草黏土與另外的草捆牆混用",
+      "膠木板不是此型填充材料",
+      "正確：符合本體與非承重填充用途",
+      "表面外觀不足以識別材料構造"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC｜2022 California Residential Code（2024 補編）Appendix AR 輕稻草黏土",
+        "url": "https://codes.iccsafe.org/content/CARC2022P3/appendix-ar-light-straw-clay-construction"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2327",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2327,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "非承重輕稻草黏土牆工序與面層品管",
+    "question": "輕稻草黏土樣料裡仍有一批看得出完全沒有包覆的草梗。承包商以「投入泥漿總量正確」為由申請通過。題採加州附錄，應查哪一項？",
+    "options": [
+      "泥漿重量達到即所有成分合格",
+      "只要草絲著色深，便可忽略包覆比例",
+      "無泥漿草梗越多越能證明攪拌充分",
+      "查混合後未被泥漿包覆的草料比例是否符合規定"
+    ],
+    "answer": 3,
+    "solution": "題示材料要讓鬆散草絲與泥漿結合並形成足夠包覆。即使原用料總質量出現在單據上，還是可能有局部沒拌到而出現裸草，故查驗需要看拌合後的整體狀態，不能僅靠進料表就推定實際包覆充分。",
+    "explanation": "題示材料要讓鬆散草絲與泥漿結合並形成足夠包覆。即使原用料總質量出現在單據上，還是可能有局部沒拌到而出現裸草，故查驗需要看拌合後的整體狀態，不能僅靠進料表就推定實際包覆充分。",
+    "optionExplanations": [
+      "原始秤重不能證明分布",
+      "草色深淺不是未包覆比例",
+      "未包覆量多反映混合可能不足",
+      "正確：須直接核對規格所列成品拌合條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC｜2022 California Residential Code（2024 補編）Appendix AR 輕稻草黏土",
+        "url": "https://codes.iccsafe.org/content/CARC2022P3/appendix-ar-light-straw-clay-construction"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2328",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2328,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "非承重輕稻草黏土牆工序與面層品管",
+    "question": "依題設加州輕稻草黏土填築分層上限 152 mm。若教材模型須完成 590 mm 高度，每層逐次查驗，不設虛位，最少用幾層？",
+    "options": [
+      "4 層",
+      "3 層",
+      "5 層",
+      "6 層"
+    ],
+    "answer": 0,
+    "solution": "三層若達到最大高度也只有四百五十六毫米，不足以填滿五百九十。四層可例如前三層各一百五十二、末層一百三十四毫米，均不超過上限，故最少四層；試算不代表可略去每層搗實及查驗。",
+    "explanation": "三層若達到最大高度也只有四百五十六毫米，不足以填滿五百九十。四層可例如前三層各一百五十二、末層一百三十四毫米，均不超過上限，故最少四層；試算不代表可略去每層搗實及查驗。",
+    "optionExplanations": [
+      "正確：能完成總高且各層不越限",
+      "最大合計仍不足",
+      "五層可施作但不是最少",
+      "同樣不是滿足條件的最小數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC｜2022 California Residential Code（2024 補編）Appendix AR 輕稻草黏土",
+        "url": "https://codes.iccsafe.org/content/CARC2022P3/appendix-ar-light-straw-clay-construction"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2329",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2329,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "非承重輕稻草黏土牆工序與面層品管",
+    "question": "首件輕稻草黏土樣段，臨時模板向外凸，工班只打算在拆模後抹更厚的飾面遮住變形。何者最妥？",
+    "options": [
+      "等抹完就可驗證模板曾符合",
+      "先查模具是否能抵抗填料按壓時的鼓出，再複核牆面尺寸及空隙",
+      "用較厚飾層取代模板承力即可",
+      "尺寸只有在移交後才需要丈量"
+    ],
+    "answer": 1,
+    "solution": "這類濕混合填料在入模整形時會對臨時模板施力，模面鼓起便會使成品輪廓改變，也可能伴隨未填實的區域。應先針對模板整體與接合的變形原因查核，不能把最後抹面加厚當作合格的填築證據。",
+    "explanation": "這類濕混合填料在入模整形時會對臨時模板施力，模面鼓起便會使成品輪廓改變，也可能伴隨未填實的區域。應先針對模板整體與接合的變形原因查核，不能把最後抹面加厚當作合格的填築證據。",
+    "optionExplanations": [
+      "抹好後多數條件已不可見",
+      "正確：同時追模板功能和填料結果",
+      "終飾材料不能補做成形階段的支承",
+      "首件階段就要確認幾何"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC｜2022 California Residential Code（2024 補編）Appendix AR 輕稻草黏土",
+        "url": "https://codes.iccsafe.org/content/CARC2022P3/appendix-ar-light-straw-clay-construction"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2330",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2330,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "非承重輕稻草黏土牆工序與面層品管",
+    "question": "依加州示例，非承重輕稻草黏土樣牆拆開臨時模板後，有可見的洞且準備上抹層。何項工序較符合規定？",
+    "options": [
+      "先上面漆以顏色遮住空隙",
+      "只在洞口放紙箱做標記就完成修補",
+      "抹面前依規定用適用稻草黏土填料或其他核准保溫材補空隙",
+      "先繼續封起來，到完工再從牆面鑽孔看"
+    ],
+    "answer": 2,
+    "solution": "這套做法把可見空隙的填實放在抹層前，讓保溫層連續並提供較完整的受材面。表面遮蓋不代表深部洞已補好，應以適用填料把空隙範圍修補，再核對含水及終飾前其他條件。",
+    "explanation": "這套做法把可見空隙的填實放在抹層前，讓保溫層連續並提供較完整的受材面。表面遮蓋不代表深部洞已補好，應以適用填料把空隙範圍修補，再核對含水及終飾前其他條件。",
+    "optionExplanations": [
+      "面漆不是可用的填實材料",
+      "只作定位沒有修復保溫層",
+      "正確：符合隱蔽前修補空隙的順序",
+      "待完工才鑽查會讓應先發現的問題隱蔽"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC｜2022 California Residential Code（2024 補編）Appendix AR 輕稻草黏土",
+        "url": "https://codes.iccsafe.org/content/CARC2022P3/appendix-ar-light-straw-clay-construction"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2331",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2331,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "非承重輕稻草黏土牆工序與面層品管",
+    "question": "培訓題以加州附錄例示：480.6 kg/m³ 以上的輕稻草黏土，在每側距表面約 102 mm 確認含水不高於 20%。題設採 500 kg/m³，兩面實測 18% 與 22%。何者正確？",
+    "options": [
+      "兩面平均 20%，可直接做全牆抹面",
+      "使用較輕資料的收縮規則，不需理會濕度",
+      "以濕的一側總平均抵銷乾的一側",
+      "密度達較重組，22% 一面未達題設各側要求"
+    ],
+    "answer": 3,
+    "solution": "五百公斤每立方公尺高於題示分類的四百八十點六，所以依較重組從每側查指定深度。十八符合而二十二超出；條件要求兩側都達，不允許取兩者平均後一併放行，應分別記錄測面與深度。",
+    "explanation": "五百公斤每立方公尺高於題示分類的四百八十點六，所以依較重組從每側查指定深度。十八符合而二十二超出；條件要求兩側都達，不允許取兩者平均後一併放行，應分別記錄測面與深度。",
+    "optionExplanations": [
+      "平均掩蓋一側未達要求",
+      "題示密度不是低於界線組",
+      "不同側的讀數不能相抵",
+      "正確：正確先選密度類別再看各側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC｜2022 California Residential Code（2024 補編）Appendix AR 輕稻草黏土",
+        "url": "https://codes.iccsafe.org/content/CARC2022P3/appendix-ar-light-straw-clay-construction"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2332",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2332,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "非承重輕稻草黏土牆工序與面層品管",
+    "question": "題設輕稻草黏土乾密度 420 kg/m³，低於加州該例 480.6 kg/m³。大面抹面前，依低密度類別要注意哪種乾燥判斷？",
+    "options": [
+      "應確認整體收縮已達尺寸穩定，不直接套另一組的相同判條",
+      "表面一摸乾就能不管整體變化",
+      "不論整體仍收縮，一律過一天即放行",
+      "顏色較深就可當成量測證據"
+    ],
+    "answer": 0,
+    "solution": "該示例對較高密度和較低密度填充的抹面前查核不同。較低密度者仍須乾到整體收縮已達可接受的尺寸穩定，不能只看外表乾燥，或把另一密度組的測試值當成唯一可用的規定。",
+    "explanation": "該示例對較高密度和較低密度填充的抹面前查核不同。較低密度者仍須乾到整體收縮已達可接受的尺寸穩定，不能只看外表乾燥，或把另一密度組的測試值當成唯一可用的規定。",
+    "optionExplanations": [
+      "正確：符合低密度組看整體收縮的條件",
+      "表面乾不能說明整面尺寸穩定",
+      "固定一天未證明乾燥達成",
+      "色值不是可追的長度變化證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC｜2022 California Residential Code（2024 補編）Appendix AR 輕稻草黏土",
+        "url": "https://codes.iccsafe.org/content/CARC2022P3/appendix-ar-light-straw-clay-construction"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2333",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2333,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "非承重輕稻草黏土牆工序與面層品管",
+    "question": "樣牆原依加州示例於接觸混凝土底座處設隔潮材料，臨時新開一個施工孔。開孔後如何處理才不破壞題示機能？",
+    "options": [
+      "只要隱蔽看不到就可不處理",
+      "核對孔及接縫仍依指定封合，以維持底部隔潮連續",
+      "開孔越多就能提高底板隔潮",
+      "改用外露抹層蓋住即可不用處理膜"
+    ],
+    "answer": 1,
+    "solution": "輕稻草黏土的底部需和直接承接的砌石或混凝土底座隔開，膜孔與接縫另須封合。既有配置雖原本連續，新穿孔仍可能形成潮氣的短路，應在遮住前查清隔潮材料及封合界面，而不是以整片曾有膜作為完成證明。",
+    "explanation": "輕稻草黏土的底部需和直接承接的砌石或混凝土底座隔開，膜孔與接縫另須封合。既有配置雖原本連續，新穿孔仍可能形成潮氣的短路，應在遮住前查清隔潮材料及封合界面，而不是以整片曾有膜作為完成證明。",
+    "optionExplanations": [
+      "隱蔽件一樣需處理破損",
+      "正確：抓到底膜孔口及縫的特定要求",
+      "增加孔數不會提升隔潮效果",
+      "可見抹層不一定位在底部正確截面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC｜2022 California Residential Code（2024 補編）Appendix AR 輕稻草黏土",
+        "url": "https://codes.iccsafe.org/content/CARC2022P3/appendix-ar-light-straw-clay-construction"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2334",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2334,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "非承重輕稻草黏土牆工序與面層品管",
+    "question": "室外透雨立面採輕稻草黏土上的泥抹層。班組以室內裸泥樣板當完成標準，完全不做指定的表面保護。何者適當？",
+    "options": [
+      "外泥面沒有本體色就要用任意樹脂膜",
+      "以厚度再加一倍替代指定表層",
+      "雨露外泥抹層需按題設規定核對石灰基或矽酸鹽礦物面層",
+      "室內樣板一樣即可證明裸抹外牆合格"
+    ],
+    "answer": 2,
+    "solution": "加州示例對雨會打到的外露泥抹層另有表面保護條件，室內面材樣板只能用來比較一部分色澤及觸感。應查實際選用的合適外層及其施作，而非看到基底平整就把室內終飾工序直接搬到室外。",
+    "explanation": "加州示例對雨會打到的外露泥抹層另有表面保護條件，室內面材樣板只能用來比較一部分色澤及觸感。應查實際選用的合適外層及其施作，而非看到基底平整就把室內終飾工序直接搬到室外。",
+    "optionExplanations": [
+      "任意封膜不是列示的外表面做法",
+      "泥層加厚不等於指定表面保護",
+      "正確：有依材料及雨曝環境驗證相應工序",
+      "室內樣板未考慮室外曝雨要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC｜2022 California Residential Code（2024 補編）Appendix AR 輕稻草黏土",
+        "url": "https://codes.iccsafe.org/content/CARC2022P3/appendix-ar-light-straw-clay-construction"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2335",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2335,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "非承重輕稻草黏土牆工序與面層品管",
+    "question": "教材採加州例示的異質基底接縫，跨接材料須在左右各覆蓋至少 102 mm。裁一條 200 mm 寬材料對接縫置中。單就覆蓋結果哪項正確？",
+    "options": [
+      "兩邊達標，因總寬大於一百零二",
+      "右側需多二、左側完全合格",
+      "總寬已逾最低值四毫米",
+      "每側只有 100 mm，各短 2 mm"
+    ],
+    "answer": 3,
+    "solution": "題設最小值是對接縫兩側各自適用，對中後兩百毫米會在每邊各給一百毫米。與一百零二的要求相比每側少兩毫米，合計至少需兩百零四，不能以布寬已大於單側門檻為由來放行。",
+    "explanation": "題設最小值是對接縫兩側各自適用，對中後兩百毫米會在每邊各給一百毫米。與一百零二的要求相比每側少兩毫米，合計至少需兩百零四，不能以布寬已大於單側門檻為由來放行。",
+    "optionExplanations": [
+      "把單側門檻誤作總寬要求",
+      "置中代表兩邊相同且都不足",
+      "總寬是短四毫米而非超過",
+      "正確：兩邊覆蓋及差額都正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC｜2022 California Residential Code（2024 補編）Appendix AR 輕稻草黏土",
+        "url": "https://codes.iccsafe.org/content/CARC2022P3/appendix-ar-light-straw-clay-construction"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2336",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2336,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "非承重輕稻草黏土牆工序與面層品管",
+    "question": "輕稻草黏土外牆採外板加通風空隙，檢查已看到龍骨和間隙，卻無出入口防蟲構件。依題設查驗範圍，何者正確？",
+    "options": [
+      "還須兼顧通風空隙頂及底的指定防蟲，不應只看到有空隙就結案",
+      "通風空隙只要地面看不到就能省略防蟲",
+      "用泥抹層封死頂及底即可代替指定構造",
+      "只需在龍骨中央加一片網"
+    ],
+    "answer": 0,
+    "solution": "這是由外板與基材保留間隙的通風構造，除了核對間隙連續，也要查兩端按要求設防蟲件。防蟲不等同封死氣路；應在查到頂部與底部的配套件正確之後，才可以說這項規定已達成。",
+    "explanation": "這是由外板與基材保留間隙的通風構造，除了核對間隙連續，也要查兩端按要求設防蟲件。防蟲不等同封死氣路；應在查到頂部與底部的配套件正確之後，才可以說這項規定已達成。",
+    "optionExplanations": [
+      "正確：完整對應空隙及其兩端進出界面",
+      "肉眼能否從地面看到無法免除要求",
+      "硬封會取消有效的通氣路徑",
+      "單一中段網不足以對應兩端要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC｜2022 California Residential Code（2024 補編）Appendix AR 輕稻草黏土",
+        "url": "https://codes.iccsafe.org/content/CARC2022P3/appendix-ar-light-straw-clay-construction"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2337",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2337,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "非承重輕稻草黏土牆工序與面層品管",
+    "question": "加州輕稻草黏土系統允許填料直接鄰接未處理木構件，工班因此略過同樣接觸填料的普通鋼件防護。何者合適？",
+    "options": [
+      "只要稻草黏土允許碰木，所有鋼件也一律可裸接",
+      "木與非木構件規定不同，碰到金屬仍要核對耐蝕性或批准保護",
+      "把鋼件外觀染成木色即可",
+      "取一個木框厚度就能證明鋼件耐蝕"
+    ],
+    "answer": 1,
+    "solution": "該示例對木構件可接觸的說明，沒有涵蓋鋼或其他非木構材；非木構件需本身耐蝕或有核准保護。材料驗收要按接觸部位的本體分類逐一查驗，不能由木件的規定推論所有金屬也完全不需防護。",
+    "explanation": "該示例對木構件可接觸的說明，沒有涵蓋鋼或其他非木構材；非木構件需本身耐蝕或有核准保護。材料驗收要按接觸部位的本體分類逐一查驗，不能由木件的規定推論所有金屬也完全不需防護。",
+    "optionExplanations": [
+      "把木的允許條件過度擴張到其他材質",
+      "正確：按材料類別查對適用規定",
+      "顏色不能使鋼耐蝕",
+      "厚度無法證明實際表面防護"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC｜2022 California Residential Code（2024 補編）Appendix AR 輕稻草黏土",
+        "url": "https://codes.iccsafe.org/content/CARC2022P3/appendix-ar-light-straw-clay-construction"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2338",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2338,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "非承重輕稻草黏土牆工序與面層品管",
+    "question": "題採加州示例，稻草黏土外飾下緣以最終室外完成地坪為基準至少高 203 mm。查核前鋪面標高比原計畫增高 35 mm，原立面留 220 mm。何者正確？",
+    "options": [
+      "實際仍為 220 mm，不用重查",
+      "增高後距地坪有 255 mm",
+      "實際只剩 185 mm，短 18 mm",
+      "差值等於 17 mm，所以仍合格"
+    ],
+    "answer": 2,
+    "solution": "外飾下緣位置不變，而量測基準的完成鋪面往上移三十五毫米，原間距需扣成一百八十五。和門檻二百零三相比缺十八毫米，即使舊圖標二百二十仍不能作為現況證明，應核對新完工標高與下緣位置。",
+    "explanation": "外飾下緣位置不變，而量測基準的完成鋪面往上移三十五毫米，原間距需扣成一百八十五。和門檻二百零三相比缺十八毫米，即使舊圖標二百二十仍不能作為現況證明，應核對新完工標高與下緣位置。",
+    "optionExplanations": [
+      "基準面已變不能沿用舊圖差值",
+      "增高鋪面會縮短其上方淨高",
+      "正確：以正確基準重算實際差距",
+      "可扣掉的十七是原本裕量，非現況差距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC｜2022 California Residential Code（2024 補編）Appendix AR 輕稻草黏土",
+        "url": "https://codes.iccsafe.org/content/CARC2022P3/appendix-ar-light-straw-clay-construction"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2339",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2339,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "非承重輕稻草黏土牆工序與面層品管",
+    "question": "輕稻草黏土抹面依加州題例規定成品厚至少 12.7 且不逾 25 mm，並至少兩道。現場量 18 mm，但確定只用一道。何者適切？",
+    "options": [
+      "厚度符合便可用單道證明合格",
+      "厚度合格與道次不合格可以平均成通過",
+      "因 18 低於 20 必定以厚度判退",
+      "厚度項達標，但未完成所列最少道次，應分項記錄"
+    ],
+    "answer": 3,
+    "solution": "同一作法可同時列有厚薄範圍和施作道次兩條規定，厚度十八在允許區間，單道卻未達題示至少兩道。應將兩項結果分列保留，不能用最後量得尺寸剛好便推認其他工序，或虛增資料表沒有的二十毫米門檻。",
+    "explanation": "同一作法可同時列有厚薄範圍和施作道次兩條規定，厚度十八在允許區間，單道卻未達題示至少兩道。應將兩項結果分列保留，不能用最後量得尺寸剛好便推認其他工序，或虛增資料表沒有的二十毫米門檻。",
+    "optionExplanations": [
+      "只判厚度而略過另一項工序規定",
+      "兩項不能互相折抵",
+      "題設最低值不是二十毫米",
+      "正確：清楚記錄一項符合、另一項不足"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC｜2022 California Residential Code（2024 補編）Appendix AR 輕稻草黏土",
+        "url": "https://codes.iccsafe.org/content/CARC2022P3/appendix-ar-light-straw-clay-construction"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1896",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1896,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "在水／溴化鋰吸收式冷水機的機房原理圖上，要分別標記能蒸發製冷的流體與吸收蒸氣的物質。哪個標記正確？",
+    "options": [
+      "水為冷媒、溴化鋰為吸收劑",
+      "溴化鋰為冷媒、水為吸收劑",
+      "冷卻塔水為冷媒、空氣為吸收劑",
+      "兩者輪流當冷媒，不能單獨標記"
+    ],
+    "answer": 0,
+    "solution": "水在低壓蒸發器蒸發，從冰水迴路吸熱；溴化鋰溶液在吸收器接收這些水蒸氣。兩者雖同在機器內循環，作用不同，外部冷卻水也沒有進入冷媒側。",
+    "explanation": "水在低壓蒸發器蒸發，從冰水迴路吸熱；溴化鋰溶液在吸收器接收這些水蒸氣。兩者雖同在機器內循環，作用不同，外部冷卻水也沒有進入冷媒側。",
+    "optionExplanations": [
+      "正確：水的相變負責製冷，鹽溶液吸收水蒸氣。",
+      "把冷媒與吸收劑倒置。",
+      "冷卻水在換熱管路內帶走熱量。",
+      "循環過程的濃度會變，物質角色不互換。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Refrigeration §18 Absorption Equipment",
+        "url": "https://handbook.ashrae.org/Handbooks/R22/SI/r22_ch18/r22_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1897",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1897,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "工地人員看見水／溴化鋰冷水機的蒸發器絕對壓力遠低於大氣壓，認為水要到 100°C 才會沸騰，設備必有故障。何者可解釋此讀值？",
+    "options": [
+      "水的沸點只受建築海拔影響",
+      "真正起作用的是溴化鋰在蒸發器沸騰",
+      "低絕對壓力降低水的飽和溫度",
+      "只有在正壓下水才能持續蒸發"
+    ],
+    "answer": 2,
+    "solution": "水的飽和溫度取決於壓力。100°C 是約一標準大氣壓的沸點，並非固定值。蒸發器維持適當低絕對壓力，可使冷媒水在冷房所需的低溫蒸發。",
+    "explanation": "水的飽和溫度取決於壓力。100°C 是約一標準大氣壓的沸點，並非固定值。蒸發器維持適當低絕對壓力，可使冷媒水在冷房所需的低溫蒸發。",
+    "optionExplanations": [
+      "海拔只是外部大氣壓背景，不決定密閉蒸發器的壓力。",
+      "蒸發器的冷媒是水，不是溴化鋰。",
+      "正確：對照蒸發器實際絕對壓力與水的飽和性質才有意義。",
+      "低壓正是水在低溫蒸發的條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Refrigeration §18 Absorption Equipment",
+        "url": "https://handbook.ashrae.org/Handbooks/R22/SI/r22_ch18/r22_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1898",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1898,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "水／溴化鋰機組的吸收器進、出口溶液採樣都正確。題問溶液吸收冷媒後，不考慮其他支流，溴化鋰質量分率如何變化？",
+    "options": [
+      "增加，因冷媒進入的是鹽",
+      "減少，因進入溶液的是水",
+      "先固定不變，只有壓力改變",
+      "無法判斷，必須先知道冷卻塔風量"
+    ],
+    "answer": 1,
+    "solution": "吸收器並未在此段補入鹽，水蒸氣被溶液吸收，使總溶液質量增加而鹽量不變，故以溴化鋰質量除以溶液質量所得的分率下降。此結論不依賴冷卻塔風量。",
+    "explanation": "吸收器並未在此段補入鹽，水蒸氣被溶液吸收，使總溶液質量增加而鹽量不變，故以溴化鋰質量除以溶液質量所得的分率下降。此結論不依賴冷卻塔風量。",
+    "optionExplanations": [
+      "吸收器接收水蒸氣，不是溴化鋰。",
+      "正確：鹽量不變、水量增加，濃度降低。",
+      "壓力作用不會消除質量平衡。",
+      "風量影響運轉，但非這道質量平衡的前提。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Refrigeration §18 Absorption Equipment",
+        "url": "https://handbook.ashrae.org/Handbooks/R22/SI/r22_ch18/r22_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1899",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1899,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "技師正在核對單效吸收機溶液換熱器的兩個流向。只問正常回收顯熱時，哪一股溶液提供熱量？",
+    "options": [
+      "由吸收器去發生器的較冷稀溶液",
+      "由冷卻塔送進的散熱水",
+      "蒸發器去負載的冰水",
+      "由發生器回吸收器的較熱濃溶液"
+    ],
+    "answer": 3,
+    "solution": "發生器流出的濃溶液仍較熱，經溶液換熱器預熱去發生器的稀溶液，自己則先降溫再往吸收器。這是兩股內部溶液的顯熱回收，並非把外部水路直接混合。",
+    "explanation": "發生器流出的濃溶液仍較熱，經溶液換熱器預熱去發生器的稀溶液，自己則先降溫再往吸收器。這是兩股內部溶液的顯熱回收，並非把外部水路直接混合。",
+    "optionExplanations": [
+      "由吸收器來的稀液是受熱端。",
+      "冷卻水有自己的散熱路徑。",
+      "冰水屬於外部負載迴路。",
+      "正確：熱的濃液是換熱器熱端。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Refrigeration §18 Absorption Equipment",
+        "url": "https://handbook.ashrae.org/Handbooks/R22/SI/r22_ch18/r22_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1900",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1900,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "一座既有醫院準備改用雙效吸收機，設備商提案沿用原單效機的低溫熱水。兩者尚無匹配資料，設計審查應先排除哪種誤判？",
+    "options": [
+      "雙效通常涉及較高品位熱源，須核對實際可用熱源溫度與機組工況",
+      "雙效只多接一座冷卻塔，因此原熱源必合用",
+      "只要熱源總 kWh 相同，達到的溫度一定無關",
+      "先把冰水泵流量加倍即可不核對熱源"
+    ],
+    "answer": 0,
+    "solution": "雙效的高溫級還要利用其熱量驅動另一段發生過程，一般要求較高的供熱溫度或蒸汽壓力。低溫熱水有足夠總熱量，也不代表能滿足機器所需的溫度條件。",
+    "explanation": "雙效的高溫級還要利用其熱量驅動另一段發生過程，一般要求較高的供熱溫度或蒸汽壓力。低溫熱水有足夠總熱量，也不代表能滿足機器所需的溫度條件。",
+    "optionExplanations": [
+      "正確：應依可用熱源品質與設備實測或選型資料核對。",
+      "雙效與級間熱利用有關，不是冷卻塔數量。",
+      "能源量與其可利用溫度不是同一項。",
+      "冰水流量不能提升驅動熱源的品位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 DOE：CHP Technology Fact Sheet — Absorption Chillers",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/CHP_Absorption_Chillers.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1901",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1901,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "冰水與熱源流量均符合原設計，吸收機的排氣裝置每天啟動次數卻明顯上升。準備維修時優先採用哪項解讀？",
+    "options": [
+      "機器製得過多冷媒水，因此排氣多",
+      "這是直接量到吸收劑濃度升高",
+      "應查真空側漏入空氣或內部腐蝕產氣的可能",
+      "排氣是向外部冰水主迴路補水，與氣體無關"
+    ],
+    "answer": 2,
+    "solution": "水／溴化鋰設備的排氣裝置用來排除不凝結氣體。因機內壓力低，空氣可由不氣密處進入，腐蝕也可能產生氣體；頻率變化是診斷線索，不是單靠頻率便可確認原因。",
+    "explanation": "水／溴化鋰設備的排氣裝置用來排除不凝結氣體。因機內壓力低，空氣可由不氣密處進入，腐蝕也可能產生氣體；頻率變化是診斷線索，不是單靠頻率便可確認原因。",
+    "optionExplanations": [
+      "排氣不是排出多餘液態冷媒。",
+      "啟動頻率不是濃度量測值。",
+      "正確：應查漏氣及產氣，並依實際設備診斷。",
+      "排氣與外部冰水補水不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Refrigeration §18 Absorption Equipment",
+        "url": "https://handbook.ashrae.org/Handbooks/R22/SI/r22_ch18/r22_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1902",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1902,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "在某工作點，流經溶液換熱器的濃溶液質量分率近似不變。操作員把它冷到低於該濃度的溶解度界線所對應溫度。最直接的風險是什麼？",
+    "options": [
+      "冷媒水的結冰點必升到室溫",
+      "溴化鋰析晶，可能阻塞流路",
+      "熱源蒸汽壓力自行降低到大氣壓",
+      "外部冰水必與濃溶液直接混合"
+    ],
+    "answer": 1,
+    "solution": "溴化鋰溶液能保持溶解的濃度與溫度有關。已知濃度不變，若冷卻越過該濃度對應的溶解度界線，會有鹽晶體析出風險，可能在流道和換熱器內形成堵塞。",
+    "explanation": "溴化鋰溶液能保持溶解的濃度與溫度有關。已知濃度不變，若冷卻越過該濃度對應的溶解度界線，會有鹽晶體析出風險，可能在流道和換熱器內形成堵塞。",
+    "optionExplanations": [
+      "所述界線是鹽的溶解度，不是冷媒的冰點。",
+      "正確：在題設濃度下過冷，存在析晶風險。",
+      "並未指定蒸汽壓力會跟著改變。",
+      "這不是外部冰水迴路破管的證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Refrigeration §18 Absorption Equipment",
+        "url": "https://handbook.ashrae.org/Handbooks/R22/SI/r22_ch18/r22_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1903",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1903,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "備援電源設計把吸收機列為跳電即全斷；維護手冊則要求正常停機執行稀釋循環。建築機電協調應如何處理？",
+    "options": [
+      "將手冊稀釋程序改為每月一次即可",
+      "未做稀釋不會影響停機後狀態",
+      "緊急停機時一律保持最大驅動熱量",
+      "按該機型確認停機稀釋需求、斷電保護與所需電源"
+    ],
+    "answer": 3,
+    "solution": "部分機組停機程序讓高濃度溶液稀釋，避免靜置降溫後越過析晶界線；驟然斷電可能中止循環。應核對原廠保護措施與現場備援需求，不能一概要求不停機供熱。",
+    "explanation": "部分機組停機程序讓高濃度溶液稀釋，避免靜置降溫後越過析晶界線；驟然斷電可能中止循環。應核對原廠保護措施與現場備援需求，不能一概要求不停機供熱。",
+    "optionExplanations": [
+      "稀釋是停機程序的一部分，不是每月保養可替代。",
+      "停機後降溫正會影響高濃度溶液。",
+      "事故後持續最大供熱不是通用保護。",
+      "正確：依具體機型和斷電策略驗證才可制定備援。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Refrigeration §18 Absorption Equipment",
+        "url": "https://handbook.ashrae.org/Handbooks/R22/SI/r22_ch18/r22_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1904",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1904,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "同一套設備要為低於 0°C 的二次冷媒供冷。只談冷媒選擇的基本限制，下列吸收系統比較何者合理？",
+    "options": [
+      "水作冷媒會受低溫結冰限制，可評估氨作冷媒的系統及其安全條件",
+      "水／溴化鋰機組只要增加鹽量，蒸發器內純水便可任意低溫",
+      "兩種工質組合只要熱輸入相同，適用溫區必相同",
+      "改用氨水時氨是吸收劑，所以蒸發器仍靠水結冰製冷"
+    ],
+    "answer": 0,
+    "solution": "水／溴化鋰系統在蒸發器使用水作冷媒，不宜把純水的工作溫度當成可任意下調。氨／水吸收系統以氨為冷媒，可評估較低溫應用，但需另核對設備及安全條件。",
+    "explanation": "水／溴化鋰系統在蒸發器使用水作冷媒，不宜把純水的工作溫度當成可任意下調。氨／水吸收系統以氨為冷媒，可評估較低溫應用，但需另核對設備及安全條件。",
+    "optionExplanations": [
+      "正確：工質選型要同時看可達溫區與安全。",
+      "增加溶液鹽量不等於在冷媒水中加防凍鹽。",
+      "工質物性不同，熱輸入相同不能保證溫域相同。",
+      "氨在此組合中是冷媒，水才是吸收劑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 DOE：CHP Technology Fact Sheet — Absorption Chillers",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/CHP_Absorption_Chillers.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1905",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1905,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "某蒸汽驅動機組改成引擎外部缸套熱水供熱，沒有新增機內燃燒器。新版設備表應把這種供熱型式列在哪一類？",
+    "options": [
+      "直接燃燒式，因熱量仍源自燃料",
+      "電驅機組，因存在溶液泵",
+      "間接加熱式，外部熱水向發生器傳熱",
+      "自然通風式，因不再接蒸汽管"
+    ],
+    "answer": 2,
+    "solution": "直接燃燒式指機組整合燃燒器直接供發生器所需熱量；經外部缸套熱水迴路將熱輸入發生器，仍是間接加熱。熱水上游由燃料設備加熱，不改變此分類。",
+    "explanation": "直接燃燒式指機組整合燃燒器直接供發生器所需熱量；經外部缸套熱水迴路將熱輸入發生器，仍是間接加熱。熱水上游由燃料設備加熱，不改變此分類。",
+    "optionExplanations": [
+      "分類依熱如何送入發生器，不看上游能量原始來源。",
+      "電力輔機不等於電力驅動主要循環。",
+      "正確：外供熱水或蒸汽均可屬間接加熱。",
+      "供熱型式不由機房通風方式決定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 DOE：CHP Technology Fact Sheet — Absorption Chillers",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/CHP_Absorption_Chillers.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1906",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1906,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "發生器穩定輸入 420 kW，冰水側實測取得 280 kW 冷量，溶液泵在機殼邊界內另輸入 4 kW。忽略對機房散熱，該機殼經冷卻水側的總排熱率為多少？",
+    "options": [
+      "696 kW",
+      "704 kW",
+      "700 kW",
+      "424 kW"
+    ],
+    "answer": 1,
+    "solution": "控制體包含機組與溶液泵。穩態下，從冰水移來的熱量與發生器熱輸入、泵功都進入控制體，故散熱迴路需移走 280＋420＋4＝704 kW。外部冷卻塔風機不在題設邊界。",
+    "explanation": "控制體包含機組與溶液泵。穩態下，從冰水移來的熱量與發生器熱輸入、泵功都進入控制體，故散熱迴路需移走 280＋420＋4＝704 kW。外部冷卻塔風機不在題設邊界。",
+    "optionExplanations": [
+      "將泵功從能量輸入中扣除，方向不符題設。",
+      "正確：三項均為機殼邊界的輸入，必須相加。",
+      "忽略了題目明列的機殼內泵功。",
+      "忽略蒸發器從負載移走的熱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Refrigeration §18 Absorption Equipment",
+        "url": "https://handbook.ashrae.org/Handbooks/R22/SI/r22_ch18/r22_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1907",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1907,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "取發生器前的稀溶液每秒 12 kg，其中溴化鋰為 55%（質量比）；發生器只逸出純水蒸氣，離開的濃液為 60%。穩態時逸出多少水蒸氣？",
+    "options": [
+      "0.60 kg/s",
+      "6.60 kg/s",
+      "11.00 kg/s",
+      "1.00 kg/s"
+    ],
+    "answer": 3,
+    "solution": "每秒鹽量為 12×0.55＝6.60 kg。濃液攜帶同一鹽量，因此濃液流率是 6.60÷0.60＝11.00 kg/s，其餘 1.00 kg/s 是從發生器逸出的純水蒸氣。",
+    "explanation": "每秒鹽量為 12×0.55＝6.60 kg。濃液攜帶同一鹽量，因此濃液流率是 6.60÷0.60＝11.00 kg/s，其餘 1.00 kg/s 是從發生器逸出的純水蒸氣。",
+    "optionExplanations": [
+      "直接乘濃度差不是溶液的完整質量平衡。",
+      "6.60 是鹽流率，並非逸出水。",
+      "11.00 是濃液流率。",
+      "正確：稀溶液流率扣除濃液流率，差額即逸出水。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Refrigeration §18 Absorption Equipment",
+        "url": "https://handbook.ashrae.org/Handbooks/R22/SI/r22_ch18/r22_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1908",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1908,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "混合能源方案有可用餘熱的時間表，也有全年冷房尖峰圖。欲估算機房需不需要另一台冷機，哪種比對最有資訊？",
+    "options": [
+      "逐時比對冷負荷、可用餘熱及機組在當時條件的製冷量",
+      "只比較全年可回收熱量和全年冷量",
+      "用熱源額定輸出當成任何時段都有效",
+      "直接把吸收機名義容量等同備用冷量"
+    ],
+    "answer": 0,
+    "solution": "吸收機需要在負載發生時取得符合條件的熱源，而熱源和冷房高峰未必同步。預估可供冷量須同時考慮時序、可用熱量和溫度、散熱限制與機組性能，比年度總量更能找出缺口。",
+    "explanation": "吸收機需要在負載發生時取得符合條件的熱源，而熱源和冷房高峰未必同步。預估可供冷量須同時考慮時序、可用熱量和溫度、散熱限制與機組性能，比年度總量更能找出缺口。",
+    "optionExplanations": [
+      "正確：同一時段才可對應供應與需求。",
+      "年度總量會遮蔽同時性缺口。",
+      "額定輸出不等於熱源實際可分配給機組的輸出。",
+      "備援需按缺口、設備可用情境判定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 DOE：CHP Technology Fact Sheet — Absorption Chillers",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/CHP_Absorption_Chillers.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1909",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1909,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "機房平面重排時，有人把外供熱水、冷卻水和送往室內末端的冰水誤畫成一條串接水路。三者的正確分工是什麼？",
+    "options": [
+      "熱水排熱，冰水驅動，冷卻水送室內",
+      "冰水送發生器，熱水送末端，冷卻水接蒸發器",
+      "熱水驅動、冷卻水帶走排熱、冰水在末端取熱",
+      "三條都通向末端，只在水泵出口分開"
+    ],
+    "answer": 2,
+    "solution": "吸收機在發生器接受外部熱源，在蒸發器冷卻建築冰水，在吸收器和冷凝器將熱排給冷卻側。三者藉設備換熱而耦合，並不是同一股水在三個用途間輪流流動。",
+    "explanation": "吸收機在發生器接受外部熱源，在蒸發器冷卻建築冰水，在吸收器和冷凝器將熱排給冷卻側。三者藉設備換熱而耦合，並不是同一股水在三個用途間輪流流動。",
+    "optionExplanations": [
+      "各流體功能完全顛倒。",
+      "發生器、末端與蒸發器的介面均誤接。",
+      "正確：這是三個對外水系的主要能量功能。",
+      "冷卻水及驅動熱水不等於末端冰水。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 DOE：CHP Technology Fact Sheet — Absorption Chillers",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/CHP_Absorption_Chillers.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1910",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1910,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "兩台選型額定值相同的吸收機，兩個機房的夏季冷卻水進水條件相差很大。若其他條件近似，評估能否達到指定供冷量，哪個作法正確？",
+    "options": [
+      "只校正熱水供水溫度，冷卻條件不列入",
+      "依各自冷卻水條件及製造商性能資料選型",
+      "高溫冷卻水自然會提高吸收、冷凝的可用溫差",
+      "直接採兩台相同的型錄額定容量"
+    ],
+    "answer": 1,
+    "solution": "吸收器與冷凝器需向冷卻水排熱。冷卻水入口條件改變會影響吸收及冷凝的運轉點，級配與可用容量須依該機型性能驗證；不能僅用冷卻水較熱就定量推論缺額。",
+    "explanation": "吸收器與冷凝器需向冷卻水排熱。冷卻水入口條件改變會影響吸收及冷凝的運轉點，級配與可用容量須依該機型性能驗證；不能僅用冷卻水較熱就定量推論缺額。",
+    "optionExplanations": [
+      "驅動條件與散熱條件都影響實際性能。",
+      "正確：應以實際進水、流量與性能資料核對。",
+      "較熱的冷卻水不會自動改善排熱溫差。",
+      "同型錄額定不等於不同現場工況相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Refrigeration §18 Absorption Equipment",
+        "url": "https://handbook.ashrae.org/Handbooks/R22/SI/r22_ch18/r22_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1911",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1911,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "建築需區分快速啟停的電動冷機與熱水驅動吸收機。要做設計審查，哪一說法正確區分主要驅動與輔助耗電？",
+    "options": [
+      "吸收機的冷媒蒸氣仍由同規格電動壓縮機加壓",
+      "是否熱驅動只由冰水是否流過水泵決定",
+      "因為機組不靠電壓縮機，建築電氣完全不用接這套系統",
+      "吸收機主要靠供熱維持循環，但仍須計入泵與控制等用電"
+    ],
+    "answer": 3,
+    "solution": "熱源使冷媒從溶液釋出，配合吸收、溶液泵與其餘交換程序，提供循環所需條件。這與以馬達驅動冷媒壓縮機不同，但不能把機內泵及控制或外部系統用電視為零。",
+    "explanation": "熱源使冷媒從溶液釋出，配合吸收、溶液泵與其餘交換程序，提供循環所需條件。這與以馬達驅動冷媒壓縮機不同，但不能把機內泵及控制或外部系統用電視為零。",
+    "optionExplanations": [
+      "混淆了吸收循環與蒸氣壓縮循環。",
+      "冰水泵不是判斷冷凍循環驅動類別的根據。",
+      "即使熱驅動，仍可能有多種用電設備。",
+      "正確：主要驅動與輔助電耗必須分項核對。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 DOE：CHP Technology Fact Sheet — Absorption Chillers",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/CHP_Absorption_Chillers.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1912",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1912,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "測試以低壓熱水取代發生器蒸汽，熱水進出溫差為 12 K、質量流率是 9.0 kg/s。取水比熱 4.18 kJ/(kg·K)，且無旁通耗散。熱水提供多少熱率？",
+    "options": [
+      "451 kW（約）",
+      "37.6 kW（約）",
+      "108 kW（約）",
+      "4,514 kW（約）"
+    ],
+    "answer": 0,
+    "solution": "熱水的顯熱釋放率為質量流率乘比熱與供回水溫差，即 9.0×4.18×12＝451.44 kJ/s，換成 kW 約為 451。此值是熱源側輸入率，不是冰水側製冷率。",
+    "explanation": "熱水的顯熱釋放率為質量流率乘比熱與供回水溫差，即 9.0×4.18×12＝451.44 kJ/s，換成 kW 約為 451。此值是熱源側輸入率，不是冰水側製冷率。",
+    "optionExplanations": [
+      "正確：換算熱率為約 451 kW。",
+      "只相乘流率與比熱，漏掉溫差。",
+      "只相乘流率與溫差，漏掉比熱。",
+      "小數位放大十倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Refrigeration §18 Absorption Equipment",
+        "url": "https://handbook.ashrae.org/Handbooks/R22/SI/r22_ch18/r22_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1913",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1913,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "氨／水吸收式冷水機的發生器出口裝有精餾部位。依循環目的，最合理的用途是什麼？",
+    "options": [
+      "把冷卻塔外氣混進冷媒",
+      "用溴化鋰替換純水作冷媒",
+      "去除富氨蒸氣所夾帶的水分，提高進入冷凝器的氨純度",
+      "把進入壓縮機的冷媒完全變成乾燥空氣"
+    ],
+    "answer": 2,
+    "solution": "氨／水系統中，吸收劑水也有揮發性，從發生器逸出的蒸氣不必然是純氨。精餾提高蒸氣中的氨比例、限制水隨冷媒走向冷凝及蒸發側，不是製造不凝結氣體。",
+    "explanation": "氨／水系統中，吸收劑水也有揮發性，從發生器逸出的蒸氣不必然是純氨。精餾提高蒸氣中的氨比例、限制水隨冷媒走向冷凝及蒸發側，不是製造不凝結氣體。",
+    "optionExplanations": [
+      "引入外氣不可能達到冷媒純化的目的。",
+      "此循環的工質組合不需用溴化鋰。",
+      "正確：精餾保留較富氨的蒸氣並使部分水返回。",
+      "吸收循環沒有題述的電動冷媒壓縮機。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Refrigeration §18 Absorption Equipment",
+        "url": "https://handbook.ashrae.org/Handbooks/R22/SI/r22_ch18/r22_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1914",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1914,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "設計者希望靠冷卻塔低溫運轉增加效能，要求不設最低進機水溫，夜間快速降溫也不調流量。對水／溴化鋰設備，合理的會審意見為何？",
+    "options": [
+      "冷卻水愈低必定愈安全，無須檢核",
+      "按機組規格確認最低進水溫度及下降速率的控制",
+      "取消冷卻水泵才能避免溶液析晶",
+      "把低溫冷卻水誤認為低濃度吸收液後可直接混合"
+    ],
+    "answer": 1,
+    "solution": "冷卻水過低或降溫太快會改變機組平衡，ASHRAE 指出部分工況有溶液析晶或液滴夾帶風險。設計宜按特定機型的安全水溫範圍與控制方案檢核，不能把更低水溫當通用目標。",
+    "explanation": "冷卻水過低或降溫太快會改變機組平衡，ASHRAE 指出部分工況有溶液析晶或液滴夾帶風險。設計宜按特定機型的安全水溫範圍與控制方案檢核，不能把更低水溫當通用目標。",
+    "optionExplanations": [
+      "可改善某些運轉條件不代表沒有低溫限制。",
+      "正確：依設備限制確認溫度、變動速率與控制。",
+      "停泵會妨礙排熱，不是通用保護。",
+      "冷卻水與吸收溶液是不同路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Refrigeration §18 Absorption Equipment",
+        "url": "https://handbook.ashrae.org/Handbooks/R22/SI/r22_ch18/r22_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1915",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1915,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸收式冷水機",
+    "question": "基於熱電共生的選型，一組蒸汽可通過熱回收再驅動外部吸收機，另一組則可以供醫院消毒。兩項用途無法同時使用。決定是否採吸收冷房時，哪項判斷合理？",
+    "options": [
+      "熱是免費副產，一律不必列入其他用途",
+      "只有冷量大的方案才需要算替代效益",
+      "把同一股蒸汽同時列入完整的消毒節能和完整的冷房節能",
+      "比較兩種互斥用途及其各自替代的能源，避免把熱量算兩次"
+    ],
+    "answer": 3,
+    "solution": "此蒸汽有實際的可替代用途，因此分配給吸收式冷房時可能犧牲消毒端的效益。用共同的比較邊界與時段，按兩用途各自替代的熱或電分析，不能沿用無其他用途的餘熱假設。",
+    "explanation": "此蒸汽有實際的可替代用途，因此分配給吸收式冷房時可能犧牲消毒端的效益。用共同的比較邊界與時段，按兩用途各自替代的熱或電分析，不能沿用無其他用途的餘熱假設。",
+    "optionExplanations": [
+      "有替代用途即不能先假設機會成本為零。",
+      "不論規模，只要互斥就應使用一致的比較邊界。",
+      "是同一可分配熱源，雙列會重算效益。",
+      "正確：應做互斥使用的系統比較。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 DOE：CHP Technology Fact Sheet — Absorption Chillers",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/CHP_Absorption_Chillers.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2230",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2230,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "稽核小組依法為採購監督向相關機關調閱有關資料，無其他法律另作規定。被請求機關可以拒絕嗎？",
+    "options": [
+      "不得拒絕",
+      "可一律拒絕，因屬不同機關",
+      "只要案件尚未決標即可拒絕",
+      "必須先由廠商同意才可提供"
+    ],
+    "answer": 0,
+    "solution": "採購稽核小組作業規則第2條容許稽核小組就採購書面、資訊網路或其他相關資料監督，為此得向相關機關調閱；被請求機關原則不得拒絕，題設已排除其他法律優先的例外。",
+    "explanation": "採購稽核小組作業規則第2條容許稽核小組就採購書面、資訊網路或其他相關資料監督，為此得向相關機關調閱；被請求機關原則不得拒絕，題設已排除其他法律優先的例外。",
+    "optionExplanations": [
+      "正確：符合一般協力義務",
+      "不同機關不是明文拒絕理由",
+      "監督並不限於已決標案件",
+      "無廠商同意的一般前提"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組作業規則第 2 條（民國 108/09/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030101&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2231",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2231,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "採購稽核委員正在查看公共設施採購文件。業務單位想請他直接代本機關訂定底價。依作業規則何者正確？",
+    "options": [
+      "必須全部底價都改由稽核小組事前編列",
+      "不可，稽核不得代採購機關直接訂定底價",
+      "可以，稽核委員是各案的替代執行人",
+      "可以，只要最後印章仍由採購機關蓋"
+    ],
+    "answer": 1,
+    "solution": "採購稽核小組作業規則第4條把監督和承辦分開，明文禁止稽核委員代採購機關訂定底價、審查投標文件、評選廠商等。事後用原招標機關的印章並不能消除稽核者角色越界。",
+    "explanation": "採購稽核小組作業規則第4條把監督和承辦分開，明文禁止稽核委員代採購機關訂定底價、審查投標文件、評選廠商等。事後用原招標機關的印章並不能消除稽核者角色越界。",
+    "optionExplanations": [
+      "各案底價不交稽核小組編列",
+      "正確：是條文明列的不當代辦事項",
+      "稽核不取代採購機關",
+      "只換簽章不改實際代辦"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組作業規則第 4 條（民國 108/09/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030101&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2232",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2232,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "公共場館工程已完成驗收並開始使用。機關主張採購稽核只及尚未完成的程序，本案不得再查使用。何者正確？",
+    "options": [
+      "只能稽核下一個採購案",
+      "只要完成付款就沒有採購使用階段",
+      "已完成或進行中的使用階段仍可屬稽核範圍",
+      "驗收後永久免受採購稽核"
+    ],
+    "answer": 2,
+    "solution": "第6條列有進行中或已完成的招標、開標、履約、驗收及使用各階段，稽核小組可就各階段或可能異常階段進行稽核。因此場館完成、開始使用並不因此當然結束稽核可能性。",
+    "explanation": "第6條列有進行中或已完成的招標、開標、履約、驗收及使用各階段，稽核小組可就各階段或可能異常階段進行稽核。因此場館完成、開始使用並不因此當然結束稽核可能性。",
+    "optionExplanations": [
+      "可查既有案件而非只能看未來",
+      "付款不排除後續使用階段",
+      "正確：正確涵蓋使用階段及已完成案件",
+      "驗收不是監督終點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組作業規則第 6 條（民國 108/09/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030101&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2233",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2233,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "稽核人員檢視已啟用的公共展場，想判斷原規劃使用計畫與實際結果差距。此比較屬哪個法定稽核重點？",
+    "options": [
+      "開標階段的標封密封",
+      "招標階段的押標金格式",
+      "訂約前的投標截止時間",
+      "使用階段的實際使用、維護與效益和原計畫之差異"
+    ],
+    "answer": 3,
+    "solution": "採購稽核小組作業規則第7條把重點按不同採購階段分類。已啟用設施的使用、維護及效益相對原計畫的差距，正是使用階段的比較項目，不會因設計原計畫編於招標前就被歸成招標階段。",
+    "explanation": "採購稽核小組作業規則第7條把重點按不同採購階段分類。已啟用設施的使用、維護及效益相對原計畫的差距，正是使用階段的比較項目，不會因設計原計畫編於招標前就被歸成招標階段。",
+    "optionExplanations": [
+      "標封和啟用效益是不同階段",
+      "押標金不等於日後維護差異",
+      "截止時間不能代表已使用成效",
+      "正確：是第7條使用階段明列工作"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組作業規則第 7 條（民國 108/09/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030101&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2234",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2234,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "公共館舍已啟用，有資料顯示長期閒置、使用情形欠佳。依採購稽核規則第8條，該情形是否構成加強稽核的理由？",
+    "options": [
+      "是，資料所示使用欠佳或閒置是加強稽核事由",
+      "否，必須仍在招標中才可加強",
+      "否，只有廠商主動書面承認才可",
+      "只要已付款，就不能考量閒置"
+    ],
+    "answer": 0,
+    "solution": "採購稽核第8條將有資料顯示使用情形欠佳或閒置的案件列為應加強稽核監督，目的在檢視採購結果而不只看招標程序。票據支付、設施啟用或廠商沒有陳述，都不是排除條件。",
+    "explanation": "採購稽核第8條將有資料顯示使用情形欠佳或閒置的案件列為應加強稽核監督，目的在檢視採購結果而不只看招標程序。票據支付、設施啟用或廠商沒有陳述，都不是排除條件。",
+    "optionExplanations": [
+      "正確：符合已查有資料的明文事由",
+      "加強稽核不限招標中",
+      "可依資料，無需當事人承認",
+      "付款不阻卻使用狀況監督"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組作業規則第 8 條（民國 108/09/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030101&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2235",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2235,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "公共工程採最有利標決標，評選結果中不同委員的分數有明顯差異。就採購稽核第9條，哪項是要檢查的重點？",
+    "options": [
+      "只看案名就可判斷有無程序缺失",
+      "是否有明顯差異以及如何處理該差異",
+      "由稽核員一律重新評分以取代原分",
+      "刪除最低分，無須查原會議紀錄"
+    ],
+    "answer": 1,
+    "solution": "第9條對最有利標稽核不只看最後得標結果，也看評分差異有無及其處理、評選程序與紀錄。稽核是檢視機關如何辦理，而非稽核委員取得自行重新評選或任意刪分的權限。",
+    "explanation": "第9條對最有利標稽核不只看最後得標結果，也看評分差異有無及其處理、評選程序與紀錄。稽核是檢視機關如何辦理，而非稽核委員取得自行重新評選或任意刪分的權限。",
+    "optionExplanations": [
+      "案名無法證明會議程序",
+      "正確：差異與處理經過都是查核的重點",
+      "稽核不直接代替原評選",
+      "無明文可任意刪分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組作業規則第 9 條（民國 108/09/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030101&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2236",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2236,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "某工程採評分及格最低標並訂有底價。稽核小組除了看評審過程，還應檢視什麼？",
+    "options": [
+      "參與現場會勘者的交通路線",
+      "該地以後可能申請的建築門牌",
+      "底價如何訂定",
+      "前一案件得標者的家庭資料"
+    ],
+    "answer": 2,
+    "solution": "採購稽核規則第10條列評分及格最低標的監督重點，其中有訂底價者，應納入底價訂定。還須看審查基準與工作小組等事項，並非僅檢查最終低價的廠商通過了多少分。",
+    "explanation": "採購稽核規則第10條列評分及格最低標的監督重點，其中有訂底價者，應納入底價訂定。還須看審查基準與工作小組等事項，並非僅檢查最終低價的廠商通過了多少分。",
+    "optionExplanations": [
+      "交通路線非本條重點",
+      "門牌與底價訂定無關",
+      "正確：是本條針對有底價案的列項",
+      "不涉及相關私人資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組作業規則第 10 條（民國 108/09/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030101&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2237",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2237,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "公共工程稽核專案小組已完成稽核監督。依第13條，報告需要如何提交？",
+    "options": [
+      "完成後15日曆日內直接送廠商生效",
+      "半年內送設計顧問保管即可",
+      "不必書面報告，只口頭向承辦說明",
+      "完成後15工作日內先送稽核小組，經核定後函送採購機關"
+    ],
+    "answer": 3,
+    "solution": "第13條要求專案小組完成稽核監督後十五工作日內向稽核小組提出報告，待核定後始函送採購機關。時限採工作日、收件人先為稽核小組，也不能以函送施工廠商取代。",
+    "explanation": "第13條要求專案小組完成稽核監督後十五工作日內向稽核小組提出報告，待核定後始函送採購機關。時限採工作日、收件人先為稽核小組，也不能以函送施工廠商取代。",
+    "optionExplanations": [
+      "誤用日曆天且對象錯誤",
+      "非半年也不是顧問歸檔",
+      "規則要求提交稽核監督報告",
+      "正確：期限、首位收件及核定順序皆明確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組作業規則第 13 條（民國 108/09/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030101&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2238",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2238,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "採購稽核確認機關有違反政府採購法的情形，先不考犯罪或情節重大等特例。稽核小組函知改正後還有何義務？",
+    "options": [
+      "副知上級機關、主管機關及審計機關，並追蹤管制執行情形",
+      "只交給違規承辦人私下結案",
+      "只能揭露給工地全體施工人員",
+      "對提出改正通知後的執行情形不得追蹤"
+    ],
+    "answer": 0,
+    "solution": "第14條除依法處理外，要求函知採購機關採行改正措施，並副知其上級機關、主管機關與審計機關；稽核小組應追蹤執行情形。改正通知不是流程終點，也不能以未公告給工地人員免除。",
+    "explanation": "第14條除依法處理外，要求函知採購機關採行改正措施，並副知其上級機關、主管機關與審計機關；稽核小組應追蹤執行情形。改正通知不是流程終點，也不能以未公告給工地人員免除。",
+    "optionExplanations": [
+      "正確：法定副知對象與後續追蹤均正確",
+      "不符函知及副知要求",
+      "工地人員不是本條指定知會對象",
+      "恰相反，規則要求追蹤管制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組作業規則第 14 條（民國 108/09/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030101&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2239",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2239,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "稽核委員兩年前曾在甲機關任職，現要參與針對甲機關的公共工程採購稽核，題設無其他事實。如何處理？",
+    "options": [
+      "可由原機關的口頭表示使迴避義務消失",
+      "應行迴避，不依規定迴避由召集人令迴避並另指定人員",
+      "離職即免所有迴避",
+      "只有目前任職須迴避，過去三年不計"
+    ],
+    "answer": 1,
+    "solution": "第15條除準用政府採購法的迴避制度，另明列本人目前或過去三年內任職機關的採購事項需要迴避。兩年前落在此期間內，未依規定自行迴避時，由召集人令其迴避並另指委員。",
+    "explanation": "第15條除準用政府採購法的迴避制度，另明列本人目前或過去三年內任職機關的採購事項需要迴避。兩年前落在此期間內，未依規定自行迴避時，由召集人令其迴避並另指委員。",
+    "optionExplanations": [
+      "口頭表示不能取消法定迴避",
+      "正確：符合期間及後續更換程序",
+      "離職仍可能在三年內",
+      "過去三年明列"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組作業規則第 15 條（民國 108/09/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030101&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2240",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2240,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "採購稽核專案涉及設備功能約定，專案小組需要專業判讀。第16條允許何種協助安排？",
+    "options": [
+      "必須把機關全案決標權交專家才可諮詢",
+      "只能向當初得標廠商取得意見並照其判斷",
+      "得邀有關機關人員或學者專家諮詢，必要時得委託專業人士協助稽核",
+      "不得尋求任何外部專業意見"
+    ],
+    "answer": 2,
+    "solution": "第16條允許稽核小組及專案小組因業務需要聽取有關機關人員、學者或專家意見，必要時可委託專業人士協助。諮詢與協助不是代機關重作採購決定，兩者在行政程序上有別。",
+    "explanation": "第16條允許稽核小組及專案小組因業務需要聽取有關機關人員、學者或專家意見，必要時可委託專業人士協助。諮詢與協助不是代機關重作採購決定，兩者在行政程序上有別。",
+    "optionExplanations": [
+      "專業協助不包含移轉決標權",
+      "並不限定向得標者諮詢",
+      "正確：是規則允許的兩種支援",
+      "規則明許引入專業協助"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組作業規則第 16 條（民國 108/09/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030101&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2241",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2241,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "縣政府設立的採購稽核小組完成有關公共整修案的正式文書。依第17條，發文名義應如何？",
+    "options": [
+      "用稽核委員個人名義",
+      "用工程承造廠商名義",
+      "改以受稽核機關的承辦人名義",
+      "以設立該小組的縣政府名義"
+    ],
+    "answer": 3,
+    "solution": "採購稽核作業規則第17條規定稽核小組發文以設立機關名義為之。題設的設立機關是縣政府，稽核委員參與或受稽核機關收件皆不會改變公文主體，因兩者不是小組的設立機關。",
+    "explanation": "採購稽核作業規則第17條規定稽核小組發文以設立機關名義為之。題設的設立機關是縣政府，稽核委員參與或受稽核機關收件皆不會改變公文主體，因兩者不是小組的設立機關。",
+    "optionExplanations": [
+      "個人受聘不等於發文機關",
+      "廠商不代表行政稽核發文",
+      "受稽核承辦人非以設立機關發文",
+      "正確：題設縣府具法定設立機關身分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組作業規則第 17 條（民國 108/09/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030101&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2242",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2242,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "某行政院所屬部會附屬機關較多，擬專設部會採購稽核小組。依準則第2條，由誰報核？",
+    "options": [
+      "政府採購法主管機關報行政院核定",
+      "附屬機關無需報核，可各自宣布設立",
+      "由承攬公務工程的廠商核定",
+      "由承辦建照機關向法院報核"
+    ],
+    "answer": 0,
+    "solution": "採購稽核小組組織準則第2條對部會小組採主管機關報行政院核定的作法，設立後並冠以部會名稱。方案有大量附屬機關是考量，不意味部會或其附屬機關可逕自宣布完成法定設立。",
+    "explanation": "採購稽核小組組織準則第2條對部會小組採主管機關報行政院核定的作法，設立後並冠以部會名稱。方案有大量附屬機關是考量，不意味部會或其附屬機關可逕自宣布完成法定設立。",
+    "optionExplanations": [
+      "正確：符合法定報核層級",
+      "部會小組有明定核定程序",
+      "承攬商非設立核准者",
+      "不是建築許可或司法程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組組織準則第 2 條（民國 114/08/08 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030100&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2243",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2243,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "沒有本身採購稽核小組的某中央機關，委託地方機關辦理公共建物修繕採購，本案無重大異常。依準則第3條，中央採購稽核小組可否納入？",
+    "options": [
+      "可以，但只能查地方機關的人事資料",
+      "可，未設部會小組的其他中央機關委託採購有明列管轄",
+      "不可，凡委託地方辦理就排除中央",
+      "不可，一律須先有重大異常"
+    ],
+    "answer": 1,
+    "solution": "組織準則第3條對已有部會小組者和其餘中央機關的採購範圍作區分。題設屬後者，中央機關委託地方機關辦理採購即在中央小組範圍，不須另外借用其他款的重大異常門檻。",
+    "explanation": "組織準則第3條對已有部會小組者和其餘中央機關的採購範圍作區分。題設屬後者，中央機關委託地方機關辦理採購即在中央小組範圍，不須另外借用其他款的重大異常門檻。",
+    "optionExplanations": [
+      "稽核範圍是採購而非一般人事",
+      "正確：正確辨認無部會小組一類",
+      "委託地方可在明列範圍",
+      "不是對所有類型都要求重大異常"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組組織準則第 3 條（民國 114/08/08 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030100&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2244",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2244,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "直轄市機關委託民間團體辦理公共設施採購。單就第3條，該直轄市採購稽核小組的範圍是否可及此案？",
+    "options": [
+      "必須等中央先成立專案小組",
+      "僅能稽核該團體與本案無關的活動",
+      "可以，直轄市機關委託團體的採購也在範圍內",
+      "不可以，僅能看局處自行完成事項"
+    ],
+    "answer": 2,
+    "solution": "第3條把直轄市小組的範圍分為市各機關自行辦理與市各機關補助或委託法人、團體辦理兩類。題目符合委託團體情形，不能把執行單位是民間直接等同排除地方稽核。",
+    "explanation": "第3條把直轄市小組的範圍分為市各機關自行辦理與市各機關補助或委託法人、團體辦理兩類。題目符合委託團體情形，不能把執行單位是民間直接等同排除地方稽核。",
+    "optionExplanations": [
+      "本題沒有中央啟動前置條件",
+      "監督對象仍是採購事項",
+      "正確：為直轄市稽核的明文範圍",
+      "範圍不只機關自行辦理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組組織準則第 3 條（民國 114/08/08 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030100&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2245",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2245,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "地方政府的採購稽核小組長期監督公共工程及服務採購。依第4條多久彙報辦理結果，對象為何？",
+    "options": [
+      "每季向公共工程施工查核小組彙報",
+      "每年向當地承造人協會報備",
+      "只在有司法案件時個別彙報",
+      "每月向政府採購法主管機關彙報"
+    ],
+    "answer": 3,
+    "solution": "組織準則第4條要求各部會及地方採購稽核小組將每月辦理結果向採購法主管機關彙報，以供考核。這不是施工品質查核小組的季度報送制度，兩種小組的定期資料不可混用。",
+    "explanation": "組織準則第4條要求各部會及地方採購稽核小組將每月辦理結果向採購法主管機關彙報，以供考核。這不是施工品質查核小組的季度報送制度，兩種小組的定期資料不可混用。",
+    "optionExplanations": [
+      "混淆不同小組與週期",
+      "協會不是主管機關",
+      "沒有等司法案件才報的例外",
+      "正確：時距及法定彙報對象皆正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組組織準則第 4 條（民國 114/08/08 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030100&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2246",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2246,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "建築採購案稽核委員任期將滿。依組織準則第5條，一般任期和續派如何安排？",
+    "options": [
+      "任期二年，期滿得續派聘，必要時可隨時改派聘",
+      "任期一年且任何人不得續聘",
+      "任期四年，任何情況不得改派",
+      "一律無任期，由委員本人自行決定"
+    ],
+    "answer": 0,
+    "solution": "第5條固定一般派聘委員任期二年，允許期滿續派聘，也容許視需要隨時改派。同一條的召集人及副召集人另有由設立機關首長或其指定高級人員兼任的安排，不宜混為同一人事規則。",
+    "explanation": "第5條固定一般派聘委員任期二年，允許期滿續派聘，也容許視需要隨時改派。同一條的召集人及副召集人另有由設立機關首長或其指定高級人員兼任的安排，不宜混為同一人事規則。",
+    "optionExplanations": [
+      "正確：三項任期、人選續任及改任規定均吻合",
+      "任期與續聘說法均錯",
+      "無四年或禁止改派的規則",
+      "規範有一般任期與指定權責"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組組織準則第 5 條（民國 114/08/08 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030100&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2247",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2247,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "採購稽核小組共有9名委員，其中2名是召集人與副召集人。只考第5條的採購專業人員身分門檻，其餘7人至少須有幾名？",
+    "options": [
+      "7名",
+      "4名",
+      "3名",
+      "5名"
+    ],
+    "answer": 1,
+    "solution": "第5條要求除去正副召集人後，其他委員至少半數為採購專業人員。剩餘7人乘二分之一是3.5人，實際人數須向上達4人，不可把9人全數當此資格比例的分母。",
+    "explanation": "第5條要求除去正副召集人後，其他委員至少半數為採購專業人員。剩餘7人乘二分之一是3.5人，實際人數須向上達4人，不可把9人全數當此資格比例的分母。",
+    "optionExplanations": [
+      "沒有要求全數具資格",
+      "正確：以7人之半數向上取整",
+      "3人不及半數",
+      "5不是最低且誤用總人數基數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組組織準則第 5 條（民國 114/08/08 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030100&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2248",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2248,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "115年1月1日後，採購稽核小組有10名委員。只考組織準則第5條任一性別不得低於總數三分之一，較少一方至少須幾名？",
+    "options": [
+      "2名",
+      "5名",
+      "4名",
+      "3名"
+    ],
+    "answer": 2,
+    "solution": "自115年1月1日起，準則第5條的任一性別比例以委員總數為分母。10÷3約3.33，最少須4名；不能把只用於採購專業資格的正副召集人排除方式混用到性別比例。",
+    "explanation": "自115年1月1日起，準則第5條的任一性別比例以委員總數為分母。10÷3約3.33，最少須4名；不能把只用於採購專業資格的正副召集人排除方式混用到性別比例。",
+    "optionExplanations": [
+      "依性別比例不應再減去正副召集人",
+      "法條閾值不是二分之一",
+      "正確：整數4達總數三分之一",
+      "3只占30％"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組組織準則第 5 條（民國 114/08/08 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030100&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2249",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2249,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "採購稽核小組編配9名稽查人員，執行秘書另計。只問第6條的採購專業人員比例，至少須幾名稽查人員符合？",
+    "options": [
+      "6名",
+      "5名",
+      "8名",
+      "7名"
+    ],
+    "answer": 3,
+    "solution": "第6條要求稽查人員至少百分之七十為採購專業人員。本題9×0.70＝6.3，故最少7名。執行秘書和稽查人員角色在本條分列，不能把秘書自行加入本題的稽查人員分母。",
+    "explanation": "第6條要求稽查人員至少百分之七十為採購專業人員。本題9×0.70＝6.3，故最少7名。執行秘書和稽查人員角色在本條分列，不能把秘書自行加入本題的稽查人員分母。",
+    "optionExplanations": [
+      "6/9不到七成",
+      "5/9更不到門檻",
+      "8雖合格，但不是最低",
+      "正確：向上取整後滿足70％"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組組織準則第 6 條（民國 114/08/08 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030100&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2250",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2250,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "某地方稽核小組欲配置執行秘書，負責日常事務。依第6條何種人選與派任方式合規？",
+    "options": [
+      "由設立機關從具採購專門知識的自家高級人員派兼",
+      "由受稽核的得標廠商指定其員工全權擔任",
+      "只要是設立機關場地管理員即可，不問專業或層級",
+      "必由市議會另行選出一人，不需機關參與"
+    ],
+    "answer": 0,
+    "solution": "第6條把執行秘書設為一人，由設立機關從有採購相關專門知識的高級人員中派兼，承召集人之命處理日常事務。這不是由工程廠商或外部民意機關指派的工作。",
+    "explanation": "第6條把執行秘書設為一人，由設立機關從有採購相關專門知識的高級人員中派兼，承召集人之命處理日常事務。這不是由工程廠商或外部民意機關指派的工作。",
+    "optionExplanations": [
+      "正確：人員層級、專業及機關均符合",
+      "受稽核廠商無派任權",
+      "規定有層級與專門知識雙重條件",
+      "設立機關才是派兼者"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組組織準則第 6 條（民國 114/08/08 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030100&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2251",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2251,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "一名專門職業人員仍在停止執行業務的處分期間，擬受聘為採購稽核委員。依第7條資格如何？",
+    "options": [
+      "只有財務專業受停業才排除建築專業",
+      "不得擔任",
+      "只要違規不是同一工地就可擔任",
+      "可先受聘，投票當天不發言即可"
+    ],
+    "answer": 1,
+    "solution": "組織準則第7條把專門職業人員受停止執行業務或撤銷、廢止執業執照等處分列為不得擔任指定人員的事由。題設處分仍有效，不能以不同工程或不實際表決規避資格。",
+    "explanation": "組織準則第7條把專門職業人員受停止執行業務或撤銷、廢止執業執照等處分列為不得擔任指定人員的事由。題設處分仍有效，不能以不同工程或不實際表決規避資格。",
+    "optionExplanations": [
+      "法條未因職業領域限縮",
+      "正確：落入第7條明列資格限制",
+      "資格限制不限原案場地",
+      "不能只限制發言來取代資格判斷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組組織準則第 7 條（民國 114/08/08 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030100&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2252",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2252,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "設立機關發現公共採購作業有重大異常。依採購稽核小組作業規則第3條，可如何啟動專案稽核？",
+    "options": [
+      "由參標廠商自行組成機關稽核小組",
+      "自行指定監造重新核發建造執照",
+      "由召集人指定稽核委員組成專案小組",
+      "原得標廠商指定仲裁人代稽核"
+    ],
+    "answer": 2,
+    "solution": "第3條規定稽核小組發現採購重大異常，得經召集人指定稽核委員組專案小組；主管機關或設立機關發現亦有相同指定途徑。專案監督不等同工程廠商自行仲裁或重新取得建照。",
+    "explanation": "第3條規定稽核小組發現採購重大異常，得經召集人指定稽核委員組專案小組；主管機關或設立機關發現亦有相同指定途徑。專案監督不等同工程廠商自行仲裁或重新取得建照。",
+    "optionExplanations": [
+      "自行組隊無本條稽核資格",
+      "建造執照無關採購專案稽核",
+      "正確：明列的指定者及小組成員來源",
+      "廠商不是法定指定者"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組作業規則第 3 條（民國 108/09/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030101&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2253",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2253,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "採購稽核委員在監督市立圖書館採購時，向館方索取與查核目的無關的讀者名冊供私人研究。就作業規則第 4 條，哪項處理正確？",
+    "options": [
+      "資料保存在機關，就可要求提供",
+      "只要研究不公開，委員可以取得",
+      "名冊不是採購文件，因此由委員自行判定為已公開",
+      "可要求與採購監督相關資料，但不得藉稽核蒐集無關資料"
+    ],
+    "answer": 3,
+    "solution": "採購稽核的調閱權須用於監督目的。名冊與採購案件無關，且需求來自委員的私人研究，依第 4 條不得利用稽核身分取得。這不是機關是否備有資料或委員是否對外公開的問題。",
+    "explanation": "採購稽核的調閱權須用於監督目的。名冊與採購案件無關，且需求來自委員的私人研究，依第 4 條不得利用稽核身分取得。這不是機關是否備有資料或委員是否對外公開的問題。",
+    "optionExplanations": [
+      "機關持有資料不是概括調閱授權。",
+      "不公開不能使無關調閱合法。",
+      "不是採購文件並不表示是公開資訊。",
+      "正確：應區別監督相關資料與私人研究目的。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組作業規則第 4 條（民國 108/09/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030101&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2254",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2254,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "採購稽核檢視公共建築修繕案底價的形成。第11條所列何項可用來確認估算依據？",
+    "options": [
+      "預估金額及其分析資料",
+      "完工後才申請的新門牌",
+      "得標廠商居住地照片",
+      "只有作品集美術排版"
+    ],
+    "answer": 0,
+    "solution": "第11條列底價稽核的時機、作業、預估金額及其分析，以及底價保密等重點。檢查預估金額與分析能了解訂價依據是否可追溯，與完工後門牌或廠商個人事項無關。",
+    "explanation": "第11條列底價稽核的時機、作業、預估金額及其分析，以及底價保密等重點。檢查預估金額與分析能了解訂價依據是否可追溯，與完工後門牌或廠商個人事項無關。",
+    "optionExplanations": [
+      "正確：是條文明列的底價分析資訊",
+      "門牌不構成估算資料",
+      "私人居住地不是本項要件",
+      "排版不等於金額分析"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組作業規則第 11 條（民國 108/09/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030101&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2255",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2255,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "區公所的公共空間改善採購正辦理中。設立機關收到有人提前披露依法應保密的稽核時間及對象的具體證據。依作業規則第 4 條，稽核委員這項行為如何評價？",
+    "options": [
+      "僅施工現場查核的行程有保密規則",
+      "即使沒有透露採購底價，仍不得洩漏應保密的稽核時間與對象",
+      "若未外洩底價，便不受限制",
+      "只須事後在稽核報告補列公告日期"
+    ],
+    "answer": 1,
+    "solution": "作業規則分別約束稽核獲得的保密資訊，以及依法應保密的稽核時間、地點和對象。本題已確認應保密，提前外洩即碰到後一類禁止，不必再證明有底價資料外洩。",
+    "explanation": "作業規則分別約束稽核獲得的保密資訊，以及依法應保密的稽核時間、地點和對象。本題已確認應保密，提前外洩即碰到後一類禁止，不必再證明有底價資料外洩。",
+    "optionExplanations": [
+      "採購稽核自己就有此職務限制。",
+      "正確：題設明定應保密，委員不得洩漏。",
+      "底價與稽核行程是不同的保密事項。",
+      "補列日期不能補正已發生的洩漏。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組作業規則第 4 條（民國 108/09/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030101&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2256",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2256,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "某採購經稽核查知違法且有犯罪嫌疑。只問法定去向，不能以一般行政改正替代的程序為何？",
+    "options": [
+      "只要重新刊登公告即無需移送",
+      "先請投標商代作司法認定",
+      "移送該管司法機關處理",
+      "僅將資料交內部行政留存"
+    ],
+    "answer": 2,
+    "solution": "採購稽核作業規則第14條對違法要求改正與追蹤；如涉及犯罪嫌疑另須移送該管司法機關。移送是交有權機關處理，不等同稽核小組已認定犯罪，亦非改公告或私下約定可取代。",
+    "explanation": "採購稽核作業規則第14條對違法要求改正與追蹤；如涉及犯罪嫌疑另須移送該管司法機關。移送是交有權機關處理，不等同稽核小組已認定犯罪，亦非改公告或私下約定可取代。",
+    "optionExplanations": [
+      "改正不排斥應移送程序",
+      "投標商無權作司法處理",
+      "正確：有犯罪嫌疑時明文應移送",
+      "內部留存不足以完成法定移送"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組作業規則第 14 條（民國 108/09/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030101&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2257",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2257,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程採購稽核與職責",
+    "question": "民間投標人希望政府採購稽核小組替機關簽約。依組織準則第4條，該小組的法定任務是什麼？",
+    "options": [
+      "為機關與每一廠商直接簽投標契約",
+      "代替建管機關核發全案使用執照",
+      "替私人事務所追討設計費",
+      "稽核監督機關辦理採購有無違反政府採購法令"
+    ],
+    "answer": 3,
+    "solution": "組織準則第4條界定採購稽核小組的任務是監督機關採購是否遵守法令。稽核所見可啟動改正等法定流程，不表示小組取得採購簽約、建築發照或處理私人報酬的行政權限。",
+    "explanation": "組織準則第4條界定採購稽核小組的任務是監督機關採購是否遵守法令。稽核所見可啟動改正等法定流程，不表示小組取得採購簽約、建築發照或處理私人報酬的行政權限。",
+    "optionExplanations": [
+      "稽核不是簽約主體",
+      "建築管理發照另有主管權責",
+      "私人設計費追收不屬監督任務",
+      "正確：直接對應監督機關採購合法性的任務"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "採購稽核小組組織準則",
+        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
+        "pcode": "A0030100"
+      },
+      {
+        "title": "採購稽核小組作業規則",
+        "version": "民國108年9月23日修正發布",
+        "pcode": "A0030101"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "採購稽核小組組織準則第 4 條（民國 114/08/08 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030100&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1907",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1907,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯桁架端座的結構力路",
+    "question": "電扶梯示範件某端支座圖標註「傳入建築梁的豎向荷載 30 kN」。作用線偏離梁縱向扭轉參考軸 0.12 m。若將此力平移到參考軸表示，應再加多少外扭矩大小？",
+    "options": [
+      "30 kN·m",
+      "3.6 kN·m",
+      "250 kN·m",
+      "0 kN·m"
+    ],
+    "answer": 1,
+    "solution": "將力的作用線平移到參考軸時，應保留原豎力，再補一個等效的力偶。此處扭矩大小為 30 kN×0.12 m=3.6 kN·m。這是由端座偏心輸入的外扭矩，並非在求建築梁的抗扭能力。",
+    "explanation": "將力的作用線平移到參考軸時，應保留原豎力，再補一個等效的力偶。此處扭矩大小為 30 kN×0.12 m=3.6 kN·m。這是由端座偏心輸入的外扭矩，並非在求建築梁的抗扭能力。",
+    "optionExplanations": [
+      "漏乘偏心，直接將力改成力矩。",
+      "正確：按垂直力臂乘合力求等效外扭矩。",
+      "把垂直力臂改放在分母。",
+      "原力線沒有通過參考軸，不能漏列等效力偶。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schindler 電扶梯及移動步道規劃：結構支承與界面",
+        "url": "https://www.schindler.in/content/dam/website/in/docs/schindler-planning-guide-for-escalators-and-moving-walks-en.pdf/_jcr_content/renditions/original./schindler-planning-guide-for-escalators-and-moving-walks-en.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1908",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1908,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯桁架端座的結構力路",
+    "question": "某電扶梯桁架教具沿斜身每公尺承受 3.75 kN 豎向均布重力，斜長 10 m、水平投影 8 m。若轉成沿水平投影長度均布的豎向線載重，每公尺多少？",
+    "options": [
+      "4.6875 kN/m",
+      "3.0000 kN/m",
+      "3.7500 kN/m",
+      "37.5000 kN/m"
+    ],
+    "answer": 0,
+    "solution": "把同一筆荷載先在斜長上積分，得到 37.5 kN 總重，再平均到 8 m 的水平投影長，得到 4.6875 kN/m。作用方向依舊豎直，只有線荷載使用的長度分母改變。",
+    "explanation": "把同一筆荷載先在斜長上積分，得到 37.5 kN 總重，再平均到 8 m 的水平投影長，得到 4.6875 kN/m。作用方向依舊豎直，只有線荷載使用的長度分母改變。",
+    "optionExplanations": [
+      "正確：以總力不變從斜長換到水平長。",
+      "把數值乘投影比，方向應是用縮短後的分母放大。",
+      "仍沿用原斜長每米的數值。",
+      "是試件總力，還未換成每米水平長。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KONE 電扶梯與電動步道規劃指南：端座與中間支承",
+        "url": "https://distributors.kone.com/en/Images/KONE-Escalator-Planning-Guide_tcm90-100695.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1909",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1909,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯桁架端座的結構力路",
+    "question": "教具的上端、下端各有左右兩點豎向支承。已知分析表只給上端端座合計反力 40 kN，沒有橫向荷載分布或接觸資料。哪項讀法可靠？",
+    "options": [
+      "認定每點皆為 40 kN",
+      "雙點必等分，與任何安裝偏差及橫向作用無關",
+      "上端有兩支點，故下端反力必為零",
+      "上端兩點合力為 40 kN，但不能保證各為 20 kN"
+    ],
+    "answer": 3,
+    "solution": "端座合計反力描述同端的總豎力，並不決定左右分配。橫向重心、接觸與支承剛度均可能影響兩點如何分擔；若要核對單點荷載，需有對應資料或對稱假設。",
+    "explanation": "端座合計反力描述同端的總豎力，並不決定左右分配。橫向重心、接觸與支承剛度均可能影響兩點如何分擔；若要核對單點荷載，需有對應資料或對稱假設。",
+    "optionExplanations": [
+      "把合計反力指定給每個點會造成重複計數。",
+      "等分需要對稱受載及支承等額外條件。",
+      "同側點數無法讓另一端必然不受力。",
+      "正確：區分端座整體與單側座點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KONE 電扶梯與電動步道規劃指南：端座與中間支承",
+        "url": "https://distributors.kone.com/en/Images/KONE-Escalator-Planning-Guide_tcm90-100695.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1910",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1910,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯桁架端座的結構力路",
+    "question": "某一落地端支座在試驗中有兩側反力點，寬度方向相隔 1.20 m。端座向下合力 48 kN，重心作用線由中央往右 0.15 m；題定兩點均接觸且只承豎力。右反力為何？",
+    "options": [
+      "18 kN",
+      "36 kN",
+      "30 kN",
+      "24 kN"
+    ],
+    "answer": 2,
+    "solution": "右反力的力臂相對左點為 1.20 m，而合力作用線距左點 0.60+0.15=0.75 m。取矩得右反力 48×0.75/1.20=30 kN；左點承 18 kN。偏心在端座寬度方向，也須分開檢視。",
+    "explanation": "右反力的力臂相對左點為 1.20 m，而合力作用線距左點 0.60+0.15=0.75 m。取矩得右反力 48×0.75/1.20=30 kN；左點承 18 kN。偏心在端座寬度方向，也須分開檢視。",
+    "optionExplanations": [
+      "是重心偏右下的左支點反力。",
+      "對作用線偏心的作用幅度估得過大。",
+      "正確：由同一基準取力矩，不必先猜平均分配。",
+      "是無橫向偏心才可採的半數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schindler 電扶梯及移動步道規劃：結構支承與界面",
+        "url": "https://www.schindler.in/content/dam/website/in/docs/schindler-planning-guide-for-escalators-and-moving-walks-en.pdf/_jcr_content/renditions/original./schindler-planning-guide-for-escalators-and-moving-walks-en.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1911",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1911,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯桁架端座的結構力路",
+    "question": "一張電扶梯機械配置圖顯示最外側樓梯收邊踏板，但結構座點另位於桁架端部的承壓鋼板。哪個位置應用來讀取桁架反力進入建築之處？",
+    "options": [
+      "只取樓層標註引線的箭頭",
+      "圖示承壓鋼板與指定支承座點",
+      "最外側踏板趾端必然是主反力線",
+      "只取圖面上的扶手端點"
+    ],
+    "answer": 1,
+    "solution": "桁架端反力沿實際支承界面傳給建築。收邊、踏板與扶手標示不是座點的證明；要對照機械支承與結構圖，確認承壓部位、相對高程及後續支承構件。",
+    "explanation": "桁架端反力沿實際支承界面傳給建築。收邊、踏板與扶手標示不是座點的證明；要對照機械支承與結構圖，確認承壓部位、相對高程及後續支承構件。",
+    "optionExplanations": [
+      "尺寸或高程標註箭頭不會承載。",
+      "正確：確認真正的結構接觸界面及座點。",
+      "踏板自由端可以遠離桁架承壓位置。",
+      "扶手線是設備幾何，未指定承壓路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schindler 電扶梯及移動步道規劃：結構支承與界面",
+        "url": "https://www.schindler.in/content/dam/website/in/docs/schindler-planning-guide-for-escalators-and-moving-walks-en.pdf/_jcr_content/renditions/original./schindler-planning-guide-for-escalators-and-moving-walks-en.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1912",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1912,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯桁架端座的結構力路",
+    "question": "配置圖標有電扶梯底坑及端部結構梁，其中底坑只按題設提供設備淨空、與桁架未接觸。工程師為了降低端梁反力，在模型中直接給坑底一個向上的支承。何者是正確的模型檢查？",
+    "options": [
+      "坑底未連接或接觸，不應憑空指派已生效支承",
+      "底坑較低，所以一定承受全部桁架自重",
+      "有混凝土坑底就必然有豎向反力",
+      "底坑防水範圍可以直接當作設備軸力承載面"
+    ],
+    "answer": 0,
+    "solution": "支承需透過有足夠傳力能力的實體接觸或連接才可生效。題設的底坑只是淨空，將它當支點會把原應由端座傳入建築的作用分到不存在的反力路徑。",
+    "explanation": "支承需透過有足夠傳力能力的實體接觸或連接才可生效。題設的底坑只是淨空，將它當支點會把原應由端座傳入建築的作用分到不存在的反力路徑。",
+    "optionExplanations": [
+      "正確：把經證實的荷載路徑與幾何配置分開看。",
+      "高程較低不等於與桁架相接。",
+      "坑底存在不能證明對桁架有反力。",
+      "防水與結構承壓是兩項不同功能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schindler 電扶梯及移動步道規劃：結構支承與界面",
+        "url": "https://www.schindler.in/content/dam/website/in/docs/schindler-planning-guide-for-escalators-and-moving-walks-en.pdf/_jcr_content/renditions/original./schindler-planning-guide-for-escalators-and-moving-walks-en.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1913",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1913,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯桁架端座的結構力路",
+    "question": "桁架示範件有左右落地端。在同一模型，兩端各受一個與豎向無關的水平作用，分別 +6 kN 和 −6 kN；兩個作用點的垂直高差為 3 m。只問這兩水平力對系統的合力及力偶大小。",
+    "options": [
+      "水平合力零，力偶 9 kN·m",
+      "水平合力 6 kN，力偶 18 kN·m",
+      "水平合力零，力偶 18 kN·m",
+      "水平合力 12 kN，力偶零"
+    ],
+    "answer": 2,
+    "solution": "兩力方向相反且等大，合力為零。然而兩條水平作用線相隔 3 m，因此形成力偶，大小為任一力量 6 kN 乘兩力線距離，等於 18 kN·m；不同高程不可視為共線。",
+    "explanation": "兩力方向相反且等大，合力為零。然而兩條水平作用線相隔 3 m，因此形成力偶，大小為任一力量 6 kN 乘兩力線距離，等於 18 kN·m；不同高程不可視為共線。",
+    "optionExplanations": [
+      "以一個中點力臂計算後漏掉另一半。",
+      "只保留其中一個水平力作為整體合力。",
+      "正確：合力與力偶都按帶方向的作用判讀。",
+      "把兩相反水平力錯加成同向，又忽略作用線高差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KONE 電扶梯與電動步道規劃指南：端座與中間支承",
+        "url": "https://distributors.kone.com/en/Images/KONE-Escalator-Planning-Guide_tcm90-100695.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1914",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1914,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯桁架端座的結構力路",
+    "question": "一組課堂用端梁在梁長方向有兩連續落點。已知一部電扶梯的端座合力作用在梁跨中，另一部作用在同一端梁由左端起算的四分之一跨處；兩合力大小同為 35 kN。想由一個 70 kN 集中力代表兩者並保留整體取矩，合力離該梁同一左端多少相對跨度？",
+    "options": [
+      "1/2 跨",
+      "1/4 跨",
+      "3/4 跨",
+      "3/8 跨"
+    ],
+    "answer": 3,
+    "solution": "兩力等大，等效合力線在兩原作用位置的平均，(1/2+1/4)/2=3/8 跨。合力 70 kN 作用在此可保留整體的垂直總力及一階矩，但未必保留兩原荷載間的局部內力分布。",
+    "explanation": "兩力等大，等效合力線在兩原作用位置的平均，(1/2+1/4)/2=3/8 跨。合力 70 kN 作用在此可保留整體的垂直總力及一階矩，但未必保留兩原荷載間的局部內力分布。",
+    "optionExplanations": [
+      "只使用跨中那一套設備的位置。",
+      "只使用較靠左一套設備的位置。",
+      "只加原作用位置，未除以總力相對權重。",
+      "正確：比較兩個同向等力的總量與合力靜矩。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schindler 電扶梯及移動步道規劃：結構支承與界面",
+        "url": "https://www.schindler.in/content/dam/website/in/docs/schindler-planning-guide-for-escalators-and-moving-walks-en.pdf/_jcr_content/renditions/original./schindler-planning-guide-for-escalators-and-moving-walks-en.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1915",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1915,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯端座的相容與座點",
+    "question": "一個電扶梯桁架教具採下端固定、上端沿跨度方向可滾動。教具中上端仍有豎向接觸。若問上端滾座的作用，何者正確？",
+    "options": [
+      "可承豎向反力並允許指定的水平運動",
+      "水平可滑動就一定不承豎向力",
+      "一定提供和固接等值的水平反力矩",
+      "若上端可滑便不需要下端支承"
+    ],
+    "answer": 0,
+    "solution": "上端的滾動只釋放題設水平方向的運動，不排除垂直接觸受壓。在不同運動方向上連接約束可不同；水平可動並非整個支點從自由體消失，也不能因此忽略實體承壓面的接觸條件。",
+    "explanation": "上端的滾動只釋放題設水平方向的運動，不排除垂直接觸受壓。在不同運動方向上連接約束可不同；水平可動並非整個支點從自由體消失，也不能因此忽略實體承壓面的接觸條件。",
+    "optionExplanations": [
+      "正確：辨認支座釋放的軸向與仍拘束的豎向。",
+      "把一個方向可滑誤讀為所有反力均無。",
+      "滾座不自動提供轉動固接或同樣的水平力。",
+      "下端仍是題設桁架支承和定位系統的一部分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KONE 電扶梯與電動步道規劃指南：端座與中間支承",
+        "url": "https://distributors.kone.com/en/Images/KONE-Escalator-Planning-Guide_tcm90-100695.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1916",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1916,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯端座的相容與座點",
+    "question": "動線演示裝置的樓層端座原圖為西側固定、東側可動，收邊石材被改成剛性連接，實際跨過東側止滑座與機體之間。若此連接在水平位移時已接觸，最需要核對何項？",
+    "options": [
+      "石材顏色可決定桁架軸力",
+      "東端原有名稱「可動」故實體跨接沒有影響",
+      "只量兩樓的層高，不必確認收邊如何固定",
+      "新增收邊是否限制原本允許的運動或另形成傳力路徑"
+    ],
+    "answer": 3,
+    "solution": "可動支點的表現由實際幾何與連接決定。剛性收邊若在水平運動中跨接桁架和樓面，可能新增拘束，改變移動及水平力；不能只靠原圖名稱判斷仍然能滑。",
+    "explanation": "可動支點的表現由實際幾何與連接決定。剛性收邊若在水平運動中跨接桁架和樓面，可能新增拘束，改變移動及水平力；不能只靠原圖名稱判斷仍然能滑。",
+    "optionExplanations": [
+      "外觀配色不是判斷支承功能的資訊。",
+      "構造修改可改變原名義支承。",
+      "層高不會說明新收邊是否跨接。",
+      "正確：查是否有繞過原可動端的短路力流。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schindler 電扶梯及移動步道規劃：結構支承與界面",
+        "url": "https://www.schindler.in/content/dam/website/in/docs/schindler-planning-guide-for-escalators-and-moving-walks-en.pdf/_jcr_content/renditions/original./schindler-planning-guide-for-escalators-and-moving-walks-en.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1917",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1917,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯端座的相容與座點",
+    "question": "教具中上端滑座的固定支承板支承長度 100 mm，滑動塊原位覆蓋其中 72 mm。荷載造成滑動塊朝減少重疊的方向移 18 mm，而且滑動始終在同一直線上。本題不給規定最小承長，只求重疊。",
+    "options": [
+      "28 mm",
+      "54 mm",
+      "82 mm",
+      "90 mm"
+    ],
+    "answer": 1,
+    "solution": "實際重疊長度以兩件實際相交的區段計算，原為 72 mm，沿題指定方向移 18 mm 後減成 54 mm。支承板名義長度 100 mm 不等於起始重疊，也不能由幾何計算判定合法或可用。",
+    "explanation": "實際重疊長度以兩件實際相交的區段計算，原為 72 mm，沿題指定方向移 18 mm 後減成 54 mm。支承板名義長度 100 mm 不等於起始重疊，也不能由幾何計算判定合法或可用。",
+    "optionExplanations": [
+      "是原先支承板未覆蓋的 28 mm，不是新的重疊。",
+      "正確：從已知重疊扣滑動增量，方向與題設一致。",
+      "把名義支承板長當成原重疊。",
+      "偏移方向是減少重疊，不是增加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schindler 電扶梯及移動步道規劃：結構支承與界面",
+        "url": "https://www.schindler.in/content/dam/website/in/docs/schindler-planning-guide-for-escalators-and-moving-walks-en.pdf/_jcr_content/renditions/original./schindler-planning-guide-for-escalators-and-moving-walks-en.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1918",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1918,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯端座的相容與座點",
+    "question": "兩樓層的結構接縫測得相對移動向東 13 mm，機械端座依題設只允許南北方向滑動。若座點東西向沒有其他釋放，哪項推論正確？",
+    "options": [
+      "東西移動可無損換算為南北滑動",
+      "兩方向都是水平，故不必區分",
+      "不能由南北滑動行程值判定已容納東西相對移動",
+      "只要滑座標有 20 mm 行程，就已容納所有方向"
+    ],
+    "answer": 2,
+    "solution": "滑座的行程有方向，南北可動只釋放該方向位移。東西相對移動若無對應的自由度，可能產生額外接觸與受力；不能比較沒有方向資訊的一個最大行程數字。",
+    "explanation": "滑座的行程有方向，南北可動只釋放該方向位移。東西相對移動若無對應的自由度，可能產生額外接觸與受力；不能比較沒有方向資訊的一個最大行程數字。",
+    "optionExplanations": [
+      "不同方向的移動無法互相替代。",
+      "同一平面中的兩方向仍獨立。",
+      "正確：按實際自由度對照兩支承面的相對運動。",
+      "行程大於 13 mm 的結論僅在方向與基準一致時才有意義。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KONE 電扶梯與電動步道規劃指南：端座與中間支承",
+        "url": "https://distributors.kone.com/en/Images/KONE-Escalator-Planning-Guide_tcm90-100695.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1919",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1919,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯端座的相容與座點",
+    "question": "一件教具桁架的水平參考長 9.0 m，題給線熱膨脹係數 12×10⁻⁶/°C、均勻溫升 25°C。若一端完全可滑、兩樓層底座固定，只問該水平長的自由增量。",
+    "options": [
+      "0.27 mm",
+      "27.0 mm",
+      "0 mm",
+      "2.70 mm"
+    ],
+    "answer": 3,
+    "solution": "在題給自由熱變形模型中，增量為 αLΔT。代入 12×10⁻⁶×9×25=0.0027 m，約 2.70 mm。一端可動會容納此長度變化，而非強迫長度不變。",
+    "explanation": "在題給自由熱變形模型中，增量為 αLΔT。代入 12×10⁻⁶×9×25=0.0027 m，約 2.70 mm。一端可動會容納此長度變化，而非強迫長度不變。",
+    "optionExplanations": [
+      "長度換算少一個十倍。",
+      "長度換算多一個十倍。",
+      "無自由增量需另有條件，本題已經允許滑動。",
+      "正確：把膨脹係數、參考長及溫升換得毫米值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KONE 電扶梯與電動步道規劃指南：端座與中間支承",
+        "url": "https://distributors.kone.com/en/Images/KONE-Escalator-Planning-Guide_tcm90-100695.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1920",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1920,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯端座的相容與座點",
+    "question": "原機械圖的極限狀態要求另提供長向與豎向端座反力表，現有送審版本只有豎向重力表。如果只用該表核對兩端的長向預埋件，何者恰當？",
+    "options": [
+      "重力表沒有附長向力，就代表任何時刻長向力為零",
+      "豎向表不能證明長向預埋件受力，應追索對應方向與工況的資料",
+      "把豎向反力數字以長向方向重新標註即可",
+      "兩份端座反力只要相同單位就可以互換"
+    ],
+    "answer": 1,
+    "solution": "反力需知道方向、工況與作用位置。豎向表反映的是已列豎力，不能說其他方向無力或用同數字代替。核對預埋件須使用與其實際受力方向及安裝狀態相符的文件。",
+    "explanation": "反力需知道方向、工況與作用位置。豎向表反映的是已列豎力，不能說其他方向無力或用同數字代替。核對預埋件須使用與其實際受力方向及安裝狀態相符的文件。",
+    "optionExplanations": [
+      "未列資料代表未證實，不代表該分量為零。",
+      "正確：缺的是另一方向或工況的明確力學輸入。",
+      "更改標籤不會將豎向荷載轉成水平作用。",
+      "相同單位不能消除向量方向的差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schindler 電扶梯及移動步道規劃：結構支承與界面",
+        "url": "https://www.schindler.in/content/dam/website/in/docs/schindler-planning-guide-for-escalators-and-moving-walks-en.pdf/_jcr_content/renditions/original./schindler-planning-guide-for-escalators-and-moving-walks-en.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1921",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1921,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯端座的相容與座點",
+    "question": "上、下兩個端座由不同構架支承。實驗紀錄下端絕對下沉 3 mm，上端下沉 8 mm，桁架兩端原有高差 4.000 m。忽略水平移動，現在的高差為何？",
+    "options": [
+      "3.992 m",
+      "4.005 m",
+      "3.995 m",
+      "3.989 m"
+    ],
+    "answer": 2,
+    "solution": "兩高程都下降，但上端多下降 8−3=5 mm，因此兩端相對高差縮小 5 mm。4.000 m 減去 0.005 m 得 3.995 m，不能把兩個同向位移全算成落差縮小。",
+    "explanation": "兩高程都下降，但上端多下降 8−3=5 mm，因此兩端相對高差縮小 5 mm。4.000 m 減去 0.005 m 得 3.995 m，不能把兩個同向位移全算成落差縮小。",
+    "optionExplanations": [
+      "只扣上端下沉並把下端當固定。",
+      "上端下降較多使高差變小，而非變大。",
+      "正確：以同一基準下的相對端座變動決定。",
+      "將同向下沉量加總後誤當成高差改變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KONE 電扶梯與電動步道規劃指南：端座與中間支承",
+        "url": "https://distributors.kone.com/en/Images/KONE-Escalator-Planning-Guide_tcm90-100695.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1922",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1922,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯端座的相容與座點",
+    "question": "若教學試件把某端座原允許的水平滑動完全鎖住，而該端所在樓面會相對另端移動，直接採用原可滑動模型的桁架軸力結論有何問題？",
+    "options": [
+      "新增位移拘束可改變軸力，先前模型未表示該變形條件",
+      "只要重量相同，軸力就不受端座條件影響",
+      "水平鎖住會自動使所有豎向荷載消失",
+      "原模型已可滑，故鎖住不會改變任何受力"
+    ],
+    "answer": 0,
+    "solution": "桁架端部運動改為受限後，樓層相對位移可能透過接點傳入桁架，形成不同的變形相容條件與軸力。重力不變不代表反力不變，必須檢查新版邊界和荷載組合。",
+    "explanation": "桁架端部運動改為受限後，樓層相對位移可能透過接點傳入桁架，形成不同的變形相容條件與軸力。重力不變不代表反力不變，必須檢查新版邊界和荷載組合。",
+    "optionExplanations": [
+      "正確：軸向相容條件改變，須重新求力。",
+      "不同拘束可以讓同一位移或荷載產生不同內力。",
+      "水平拘束不會刪除已存在的豎向重力。",
+      "可滑與鎖定是兩個不同的邊界條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KONE 電扶梯與電動步道規劃指南：端座與中間支承",
+        "url": "https://distributors.kone.com/en/Images/KONE-Escalator-Planning-Guide_tcm90-100695.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1923",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1923,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯的中間支承與驗證",
+    "question": "一組較長示範桁架增加中間托座。設計報表新多出此托座反力，但有人仍把不加中間托座時的兩端反力原值全數列入，並將新增反力另外加上。以相同外載比較，這會出現何種錯誤？",
+    "options": [
+      "只需改桁架型號即可同時保留兩套不相容反力",
+      "重複分配同一總荷載，須採第三支點生效後的一致反力組",
+      "因支點增加，總外載本來就必增加同樣大小",
+      "只要新增托座，兩端就必都變成零"
+    ],
+    "answer": 1,
+    "solution": "中間支點的加入會改變反力分配，但相同荷載的豎向反力總和仍須平衡同一總力。不能把舊兩支承的完整反力組與新系統的第三反力疊加，應由同一邊界的分析取三值。",
+    "explanation": "中間支點的加入會改變反力分配，但相同荷載的豎向反力總和仍須平衡同一總力。不能把舊兩支承的完整反力組與新系統的第三反力疊加，應由同一邊界的分析取三值。",
+    "optionExplanations": [
+      "設備代號無法令兩套邊界的反力同時成立。",
+      "正確：固定總荷載下，改變的是分擔而非平白增加作用。",
+      "支點本身不等於新增指定外載。",
+      "三支點同時工作也可能都各有反力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KONE 電扶梯與電動步道規劃指南：端座與中間支承",
+        "url": "https://distributors.kone.com/en/Images/KONE-Escalator-Planning-Guide_tcm90-100695.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1924",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1924,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯的中間支承與驗證",
+    "question": "一個教學桁架模型加中間托座後，回報下端 24 kN、中間 38 kN、上端 27 kN，皆向上。試驗給向下總荷載 94 kN，未列其他支承或垂直作用。最合理的核對是？",
+    "options": [
+      "三點合計 89 kN 可直接寫成 94 kN，因都是整數",
+      "不能作垂直力平衡，因桁架有坡度",
+      "已列三點合計 89 kN，與外載差 5 kN，須查缺項或工況",
+      "反力和恰為 94 kN，資料已閉合"
+    ],
+    "answer": 2,
+    "solution": "把所有向上的已列反力相加得 24+38+27=89 kN；若同工況唯一向下總力為 94 kN，仍短少 5 kN。應查表格是否漏列反力、工況不一致或取值有其他規約。",
+    "explanation": "把所有向上的已列反力相加得 24+38+27=89 kN；若同工況唯一向下總力為 94 kN，仍短少 5 kN。應查表格是否漏列反力、工況不一致或取值有其他規約。",
+    "optionExplanations": [
+      "不能無據修改數值使報表看似相等。",
+      "構件有坡度仍必符合豎向力平衡。",
+      "正確：以同一工況全自由體做向量分量的平衡。",
+      "三項實際相加不是 94 kN。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KONE 電扶梯與電動步道規劃指南：端座與中間支承",
+        "url": "https://distributors.kone.com/en/Images/KONE-Escalator-Planning-Guide_tcm90-100695.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1925",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1925,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯的中間支承與驗證",
+    "question": "教學中桁架曲線的兩支點連線中點高程為 2.020 m，同一載重時實測跨中高程 2.011 m。假定應報「相對於當時支點連線」的撓度，大小是多少？",
+    "options": [
+      "20 mm",
+      "11 mm",
+      "31 mm",
+      "9 mm"
+    ],
+    "answer": 3,
+    "solution": "以同時的兩座點連線為基準，空間幾何的撓度是 2.020−2.011=0.009 m，即跨中在該連線下 9 mm。若與地面固定整數高程直接相減，得到的是不同物理意義。",
+    "explanation": "以同時的兩座點連線為基準，空間幾何的撓度是 2.020−2.011=0.009 m，即跨中在該連線下 9 mm。若與地面固定整數高程直接相減，得到的是不同物理意義。",
+    "optionExplanations": [
+      "用 2.000 m 抄得名義基準差，非撓度。",
+      "是跨中高於 2.000 m 的偏差。",
+      "把兩個相對 2.000 m 的讀值錯加。",
+      "正確：直接按指定支承連線扣掉中點實測值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KONE 電扶梯與電動步道規劃指南：端座與中間支承",
+        "url": "https://distributors.kone.com/en/Images/KONE-Escalator-Planning-Guide_tcm90-100695.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1926",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1926,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯的中間支承與驗證",
+    "question": "現場紀錄只顯示電扶梯空載的端座沉陷不明顯。有一份報告要以此證明在指定載客荷載下桁架中段撓度也一定在範圍內。哪項查驗最切中問題？",
+    "options": [
+      "在對應工況下，以支承基準評估中段撓度，或提供相應的驗證分析",
+      "只證明空載時座點高程不變即可",
+      "量設備外殼的光澤度可取代撓度量測",
+      "空載看不到沉陷即表示所有跨內曲率均為零"
+    ],
+    "answer": 0,
+    "solution": "座點沉陷與跨中彎曲是不同位移量，空載和載客的內力條件也不同。因此要查指定服務狀態的桁架變形，應對照與座點同一時刻的跨內撓度，或採用經驗證的工況分析。",
+    "explanation": "座點沉陷與跨中彎曲是不同位移量，空載和載客的內力條件也不同。因此要查指定服務狀態的桁架變形，應對照與座點同一時刻的跨內撓度，或採用經驗證的工況分析。",
+    "optionExplanations": [
+      "正確：補足正確的荷載組合及位移量。",
+      "空載檢查沒有代表載客時的跨內反應。",
+      "外觀表面不是結構撓度資料。",
+      "端部不沉陷仍可有跨內變形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KONE 電扶梯與電動步道規劃指南：端座與中間支承",
+        "url": "https://distributors.kone.com/en/Images/KONE-Escalator-Planning-Guide_tcm90-100695.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1927",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1927,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯的中間支承與驗證",
+    "question": "完成後的系統由兩端及中間托座承擔。在吊裝定位的某一階段，桁架尚懸吊，三個永久座點均未接觸。哪個說法對該階段受力最準確？",
+    "options": [
+      "桁架未放下意味沒有任何自重",
+      "若未接觸永久座點，所有吊點也必定無力",
+      "須用當下實際吊點反力及階段荷載，不可把未接觸座點的永久反力照抄",
+      "永遠可把三個永久座點都設定有效"
+    ],
+    "answer": 2,
+    "solution": "吊裝中與就座後的支承系統不同。尚未發生接觸的永久座點不能承壓，當下重量經實際吊點送到臨時系統；完成期的反力表不能代表此階段。本題不對任何實物吊裝方式作核定。",
+    "explanation": "吊裝中與就座後的支承系統不同。尚未發生接觸的永久座點不能承壓，當下重量經實際吊點送到臨時系統；完成期的反力表不能代表此階段。本題不對任何實物吊裝方式作核定。",
+    "optionExplanations": [
+      "自重與是否就座無關。",
+      "吊點正是尚未就座時的主要承載途徑之一。",
+      "正確：保留施工各階段真實的支承邊界。",
+      "接觸未生效的支點不能供反力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schindler 電扶梯及移動步道規劃：結構支承與界面",
+        "url": "https://www.schindler.in/content/dam/website/in/docs/schindler-planning-guide-for-escalators-and-moving-walks-en.pdf/_jcr_content/renditions/original./schindler-planning-guide-for-escalators-and-moving-walks-en.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1928",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1928,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯的中間支承與驗證",
+    "question": "教學用桁架由兩套對稱夾具暫時連到架體，但試驗前只確認其中一個量測器工作正常。出具「兩側分擔一致」結論之前，最適合追加什麼資料？",
+    "options": [
+      "只量桁架塗裝與欄杆顏色",
+      "單側反力直接乘二就能證明另一側也相同",
+      "把不同測試時間的讀值平均，不需確認工況",
+      "同步獨立量測各側反力，並確認無未計的其他反力途徑"
+    ],
+    "answer": 3,
+    "solution": "幾何對稱可提出兩側等分的模型假定，但不能代替試驗已實測的證據。實際作動可能偏心或有其他接觸，應按同一工況記錄左右反力及總平衡，不將單側外推視為驗證。",
+    "explanation": "幾何對稱可提出兩側等分的模型假定，但不能代替試驗已實測的證據。實際作動可能偏心或有其他接觸，應按同一工況記錄左右反力及總平衡，不將單側外推視為驗證。",
+    "optionExplanations": [
+      "表面狀態無法證實載重反應。",
+      "乘二只是推估，不能驗證另一點。",
+      "不同時刻的反應不能替代同時力分配。",
+      "正確：同工況同步兩側量測可獨立檢查分擔。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schindler 電扶梯及移動步道規劃：結構支承與界面",
+        "url": "https://www.schindler.in/content/dam/website/in/docs/schindler-planning-guide-for-escalators-and-moving-walks-en.pdf/_jcr_content/renditions/original./schindler-planning-guide-for-escalators-and-moving-walks-en.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1929",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1929,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯的中間支承與驗證",
+    "question": "一份端座模型把合成向下作用 (F) 先分成設備恆重 (F_1) 與使用人群作用 (F_2)。報表明示工況 X 只施加 (F_1)，工況 Y 是 (F_1+F_2)。在同模型可疊加且反力表給 X 為 15 kN、Y 為 23 kN 時，只問人群造成的反力增量。",
+    "options": [
+      "8 kN",
+      "15 kN",
+      "23 kN",
+      "38 kN"
+    ],
+    "answer": 0,
+    "solution": "在邊界及參考未變的線性模型，人群荷載由 Y 相對 X 的差表示。反力增量是 23−15=8 kN。把累積工況的 23 kN 與基準工況再相加，會把設備恆重作用計算兩遍。",
+    "explanation": "在邊界及參考未變的線性模型，人群荷載由 Y 相對 X 的差表示。反力增量是 23−15=8 kN。把累積工況的 23 kN 與基準工況再相加，會把設備恆重作用計算兩遍。",
+    "optionExplanations": [
+      "正確：使用相當工況的反力差抽出增量。",
+      "只代表已含設備本體的基準工況。",
+      "此是兩筆作用皆已計入的合計。",
+      "將基準恆重作用重複疊加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KONE 電扶梯與電動步道規劃指南：端座與中間支承",
+        "url": "https://distributors.kone.com/en/Images/KONE-Escalator-Planning-Guide_tcm90-100695.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1930",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1930,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電扶梯的中間支承與驗證",
+    "question": "設備技師提供端座反力時標明數字是「每支承點」，建築構架的荷載表卻註記「每個端座合計」，每個端座畫有兩個反力點。核對時最佳做法為何？",
+    "options": [
+      "端座有兩點就一定不必提供位置資料",
+      "按同一工況與端座，逐點對位並核對合計，而不是直接抄數",
+      "只要兩表符號是 kN，數字必然可逐列互換",
+      "所有每點數值都除以二可變成端座合計"
+    ],
+    "answer": 1,
+    "solution": "相同單位仍可能有不同的統計邊界。要將每點反力轉到端座合計，需確認同一端的每個作用點、方向及工況，再合成模型需要的力和力矩，避免少算或把已是合計的值再次重複。",
+    "explanation": "相同單位仍可能有不同的統計邊界。要將每點反力轉到端座合計，需確認同一端的每個作用點、方向及工況，再合成模型需要的力和力矩，避免少算或把已是合計的值再次重複。",
+    "optionExplanations": [
+      "點的位置可能控制端梁扭矩與各部局部作用。",
+      "正確：將資料定義和實體反力點精確對接。",
+      "單位相同不表示每點與合計相同。",
+      "合計應按適用點相加，而非任意除二。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schindler 電扶梯及移動步道規劃：結構支承與界面",
+        "url": "https://www.schindler.in/content/dam/website/in/docs/schindler-planning-guide-for-escalators-and-moving-walks-en.pdf/_jcr_content/renditions/original./schindler-planning-guide-for-escalators-and-moving-walks-en.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
