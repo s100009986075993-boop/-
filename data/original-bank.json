@@ -244724,5 +244724,3705 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1808",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1808,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "楓木運動地板施工與場館交接",
+    "question": "籃球館圖面以面材清單載明「硬楓木運動地板」。有人提出只更換下部承托墊，不重核文件，因為楓木面材外觀不變。較合理的驗收立場是？",
+    "options": [
+      "下部變更不會影響運動性能",
+      "應核對面層與承托層形成的整套地板，而非只比面材",
+      "只要顏色一致即可改",
+      "最外層完成後便不必追蹤墊材"
+    ],
+    "answer": 1,
+    "solution": "運動地板的回彈、變形和腳下感受不只來自上表面的木材，也受下方構造與支承特性影響。更換承托墊可能使完整組合不再對應原有文件，因此應以預定堆疊與核准整套系統為查驗對象，不以木種或外觀相同替代。",
+    "explanation": "運動地板的回彈、變形和腳下感受不只來自上表面的木材，也受下方構造與支承特性影響。更換承托墊可能使完整組合不再對應原有文件，因此應以預定堆疊與核准整套系統為查驗對象，不以木種或外觀相同替代。",
+    "optionExplanations": [
+      "下部承托會參與系統反應",
+      "正確：核對的是被驗證的完整組合",
+      "顏色不能判定承托性能",
+      "完工後仍需要隱蔽部位資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Maple Flooring Manufacturers Association・Performance Based Floor System",
+        "url": "https://www.maplefloor.org/en/performance-based-floor-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1809",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1809,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "楓木運動地板施工與場館交接",
+    "question": "看台球場地坪高程 150.000 m，核准地板組合自結構板頂到楓木完成面總厚 74 mm；現測結構板頂為 149.938 m。忽略局部允差，只核對交界，按原剖面完成會如何？",
+    "options": [
+      "完成面高出 12 mm",
+      "完成面低 12 mm",
+      "剛好接平",
+      "完成面高出 74 mm"
+    ],
+    "answer": 0,
+    "solution": "從完成高程回推，所需板頂為一百四十九點九二六公尺。現測板頂高十二毫米；維持指定七十四毫米總厚，完成後會到一百五十點零一二公尺，因此比看台地面高十二毫米。不能在沒有核准時把楓木或墊層任意減薄。",
+    "explanation": "從完成高程回推，所需板頂為一百四十九點九二六公尺。現測板頂高十二毫米；維持指定七十四毫米總厚，完成後會到一百五十點零一二公尺，因此比看台地面高十二毫米。不能在沒有核准時把楓木或墊層任意減薄。",
+    "optionExplanations": [
+      "正確：總組合與板頂高程核對正確",
+      "方向相反",
+      "預留僅六十二毫米",
+      "七十四毫米是構造厚度，不是界面偏差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Maple Flooring Manufacturers Association・Performance Based Floor System",
+        "url": "https://www.maplefloor.org/en/performance-based-floor-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1810",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1810,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "楓木運動地板施工與場館交接",
+    "question": "義工把球場周邊的透氣弧踢腳以同色不透氣條帶沿口封滿，理由是較好打掃。指定 MFMA 體系原圖用通風踢腳。查核何者合理？",
+    "options": [
+      "顏色相同即可，不影響使用",
+      "封滿愈多，通風愈強",
+      "不要用便利理由遮住指定通風路徑，按原核准作法復核",
+      "踢腳通風只與特定球色有關"
+    ],
+    "answer": 2,
+    "solution": "此系統指定帶通風構造的地腳收邊，表示完成節點除了外觀也有留通氣通路的功能。用連續不透氣帶封住該部位已改變核准的組合，應辨識被遮住的通風路徑，不應僅憑同色或易於清理就認為施工及保養要求仍然成立。",
+    "explanation": "此系統指定帶通風構造的地腳收邊，表示完成節點除了外觀也有留通氣通路的功能。用連續不透氣帶封住該部位已改變核准的組合，應辨識被遮住的通風路徑，不應僅憑同色或易於清理就認為施工及保養要求仍然成立。",
+    "optionExplanations": [
+      "裝飾色不表示通風作用",
+      "封住孔隙不會增加有效通路",
+      "正確：按有功能的周邊節點復核",
+      "球色不是通風條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Maple Flooring Manufacturers Association・Performance Based Floor System",
+        "url": "https://www.maplefloor.org/en/performance-based-floor-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1811",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1811,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "楓木運動地板施工與場館交接",
+    "question": "排球柱預埋件穿過楓木地坪，圖示周邊斷開保留可動間隙；包商把木條緊貼預埋件。哪一項是主要錯誤？",
+    "options": [
+      "會使所有楓木天生變成硬 PVC",
+      "問題只有地面清潔線不對",
+      "只要柱件牢固，木地板可直接卡緊",
+      "未給地板相對固定穿出物移動的空間"
+    ],
+    "answer": 3,
+    "solution": "固定的套管或地板盒穿出物相對楓木地板不能跟隨木材伸縮。運動地坪的位移空間不只在四周，也會出現在垂直阻礙周圍；把木板緊卡其上可能限制正常變形。應按專案圖核對預留及覆蓋件，不能把牢固器具當成地板的固定邊界。",
+    "explanation": "固定的套管或地板盒穿出物相對楓木地板不能跟隨木材伸縮。運動地坪的位移空間不只在四周，也會出現在垂直阻礙周圍；把木板緊卡其上可能限制正常變形。應按專案圖核對預留及覆蓋件，不能把牢固器具當成地板的固定邊界。",
+    "optionExplanations": [
+      "不會改變木種",
+      "清潔不是主要功能問題",
+      "固定物不應替代地板位移空間",
+      "正確：正確指出穿出物的相對位移限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Maple Flooring Manufacturers Association・Glossary: expansion spacing, expansion voids, end matched",
+        "url": "https://www.maplefloor.org/en/glossary-of-terms/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1812",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1812,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "楓木運動地板施工與場館交接",
+    "question": "木運動地坪剛進場所量的楓木含水和預期年內變化範圍，和另一地區同館型不同；現場想直接複製另一館的中段伸縮間距。應怎樣要求？",
+    "options": [
+      "所有體育館都一律同寬分隔",
+      "以本工程木材當下含水及預期季節變化核對原核准配置",
+      "只用通用木紋顏色選間距",
+      "先封好只靠隔年目視判定"
+    ],
+    "answer": 1,
+    "solution": "中間留出的伸縮間隔要容納實際木材在預期環境中的尺寸變動。由於地區與營運環境不同，即使木種與館型相同，進場木材含水和一年的變化範圍也未必相同。宜查對本案專用計畫與測值，不能無條件套用其他工程的位置和間隔。",
+    "explanation": "中間留出的伸縮間隔要容納實際木材在預期環境中的尺寸變動。由於地區與營運環境不同，即使木種與館型相同，進場木材含水和一年的變化範圍也未必相同。宜查對本案專用計畫與測值，不能無條件套用其他工程的位置和間隔。",
+    "optionExplanations": [
+      "不承認專案間的含水差異",
+      "正確：貼合 MFMA 的環境設計依據",
+      "顏色不能判斷應預留間距",
+      "封板後才查不利於修正"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Maple Flooring Manufacturers Association・Glossary: expansion spacing, expansion voids, end matched",
+        "url": "https://www.maplefloor.org/en/glossary-of-terms/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1813",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1813,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "楓木運動地板施工與場館交接",
+    "question": "新館有錦標賽用木地坪，承包商以全年平均室內相對濕度 46% 稱環境穩定。監測另一頁標示季節曾在 32% 與 61% 間變動。若本案照計畫只容許最大波動範圍 15 個百分點，如何判定？",
+    "options": [
+      "29 個百分點，超過 14 個百分點",
+      "29%，但平均值在中間故必然合格",
+      "15 個百分點，正好合格",
+      "61 個百分點，因最高值就是波動"
+    ],
+    "answer": 0,
+    "solution": "相對濕度範圍應以最高讀值減最低讀值，而不是用全年均值證明波動小。題中六十一減三十二得到二十九個百分點，較允許跨度十五多十四。即使平均接近適用區間中間，兩端極端濕度仍可能影響木材伸縮控制。",
+    "explanation": "相對濕度範圍應以最高讀值減最低讀值，而不是用全年均值證明波動小。題中六十一減三十二得到二十九個百分點，較允許跨度十五多十四。即使平均接近適用區間中間，兩端極端濕度仍可能影響木材伸縮控制。",
+    "optionExplanations": [
+      "正確：範圍及超出量皆正確",
+      "平均不能抵銷峰谷",
+      "抄入允許值不是量測結果",
+      "峰值本身不是波幅"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Maple Flooring Manufacturers Association・Humidity and Temperature Guidelines (2026)",
+        "url": "https://www.maplefloor.org/en/humidity-and-temperature-guidelines/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1814",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1814,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "楓木運動地板施工與場館交接",
+    "question": "場館一條新比賽線的顏色已經核准，但畫線承商提案改用未確認的普通漆。工地主任應先要求什麼？",
+    "options": [
+      "若是相同色卡就推定和最外層相容",
+      "比賽線改用色帶便可以不查",
+      "確認比賽線漆與核准封閉、面層材料相容，而非只驗色樣",
+      "使用越厚的漆即可覆蓋所有問題"
+    ],
+    "answer": 2,
+    "solution": "比賽線會是整個運動地坪表面處理的一部分，不是獨立的裝飾色彩。若線漆與地坪面層材料不相容，塗層界面仍可能異常，即使一開始顏色與線寬正確。應查核面層供應商對線漆的相容建議及原本的工序文件。",
+    "explanation": "比賽線會是整個運動地坪表面處理的一部分，不是獨立的裝飾色彩。若線漆與地坪面層材料不相容，塗層界面仍可能異常，即使一開始顏色與線寬正確。應查核面層供應商對線漆的相容建議及原本的工序文件。",
+    "optionExplanations": [
+      "色卡不是化學及黏結證據",
+      "未核准材料仍需檢查",
+      "正確：以完整面層系統驗線漆適用性",
+      "增加厚度無法證明相容"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Maple Flooring Manufacturers Association・Performance Based Floor System",
+        "url": "https://www.maplefloor.org/en/performance-based-floor-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1815",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1815,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "楓木運動地板施工與場館交接",
+    "question": "館中央深色實塗大徽標冬季更容易看見細白縫，毗鄰透明飾面處看起來少很多。已無翹起，哪個初步推論符合 MFMA 通則？",
+    "options": [
+      "有圖案處一定沒有木材收縮",
+      "深色面會永久黏住木條",
+      "看得到每條白縫就足以認定下層鬆脫",
+      "實塗色和縫隙對比可使正常超細收縮縫更顯眼，仍應查實際狀況"
+    ],
+    "answer": 3,
+    "solution": "實塗的深色圖案使木條之間因濕度造成的細縫更容易被看見，不必然表示只有徽標下的木材變形。應對照附近材面實際的縫寬分布與環境紀錄，再看有無局部突變或木條損傷，不能純憑目視對比判定下層結構失效。",
+    "explanation": "實塗的深色圖案使木條之間因濕度造成的細縫更容易被看見，不必然表示只有徽標下的木材變形。應對照附近材面實際的縫寬分布與環境紀錄，再看有無局部突變或木條損傷，不能純憑目視對比判定下層結構失效。",
+    "optionExplanations": [
+      "油漆不會使木材免於伸縮",
+      "面漆不能替木條提供永久拘束",
+      "局部對比不證明承托層鬆脫",
+      "正確：區分觀感及真正地坪狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Maple Flooring Manufacturers Association・Solid Painted Areas on Maple Gym Floors",
+        "url": "https://www.maplefloor.org/en/solid-painted-areas-on-maple-gym-floors/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1816",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1816,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "楓木運動地板施工與場館交接",
+    "question": "木運動地板施工查驗計畫寫面層長向平行主要球場。一套場館同畫籃球及次要橫向練習線，放樣班照次要線決定平行方向。需怎麼修正？",
+    "options": [
+      "先選較粗的線當主場",
+      "先識別圖面核准的主場方向並據此核對木條長向",
+      "所有球場線都應同一方向",
+      "擦除次要線即已修正鋪面方向"
+    ],
+    "answer": 1,
+    "solution": "多功能館可疊加不同朝向的運動線，但指定地板板長的基準通常有一個清楚的主要活動場。木條方向會決定視覺、伸縮及相關設計配置，所以應先回到核准主要場地的方位查驗，不能因次要線較明顯而更改面材放樣基線。",
+    "explanation": "多功能館可疊加不同朝向的運動線，但指定地板板長的基準通常有一個清楚的主要活動場。木條方向會決定視覺、伸縮及相關設計配置，所以應先回到核准主要場地的方位查驗，不能因次要線較明顯而更改面材放樣基線。",
+    "optionExplanations": [
+      "線條粗細不決定主場",
+      "正確：依原核准方向選基線",
+      "多種場地可以不同朝向",
+      "更改線條不會使已鋪木條旋轉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Maple Flooring Manufacturers Association・Performance Based Floor System",
+        "url": "https://www.maplefloor.org/en/performance-based-floor-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1817",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1817,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "楓木運動地板施工與場館交接",
+    "question": "題定 MFMA 楓木運動地板剖面需以防潮片覆蓋整個混凝土板。平面圖有 26.0 m × 14.0 m 的專用範圍，現場測出施工留下一條全長 26.0 m、寬 0.18 m 的裸露帶，其他位置已覆蓋，不計搭接廢料。依題設要補哪個記錄？",
+    "options": [
+      "裸露帶沒有接縫，故可視為已覆蓋",
+      "應記漏鋪 0.18 m²",
+      "應記漏鋪 4.68 m²，查完整覆蓋及接口後再封",
+      "整個 364 m² 都未覆蓋"
+    ],
+    "answer": 2,
+    "solution": "此項查驗的對象是所需區域內連續的防潮覆蓋，不是已完成部分是否平整。漏鋪長二十六公尺乘寬零點一八公尺得到四點六八平方公尺。這只是漏鋪的淨面積，真正用料還要依核准接縫及邊界處理，不能拿淨面積推定無搭接需求。",
+    "explanation": "此項查驗的對象是所需區域內連續的防潮覆蓋，不是已完成部分是否平整。漏鋪長二十六公尺乘寬零點一八公尺得到四點六八平方公尺。這只是漏鋪的淨面積，真正用料還要依核准接縫及邊界處理，不能拿淨面積推定無搭接需求。",
+    "optionExplanations": [
+      "裸露不會因沒有縫就變成已覆蓋",
+      "把寬度當成面積",
+      "正確：面積計算及查驗時點正確",
+      "三百六十四是整個專用範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Maple Flooring Manufacturers Association・Performance Based Floor System",
+        "url": "https://www.maplefloor.org/en/performance-based-floor-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1818",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1818,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "楓木運動地板施工與場館交接",
+    "question": "新完成木球場封閉層按核准資料仍處固化時段。館方原擬為方便次日搭台，今天就用重物滿鋪固定遮布。查驗應怎麼解讀？",
+    "options": [
+      "裝飾面下方的木基材乾就可立即使用",
+      "遮布蓋得密閉可保證加速固化",
+      "只要沒有氣味就代表完成養護",
+      "依面層製品所需固化與通風條件安排保護和開放，避免把保護當成提前使用許可"
+    ],
+    "answer": 3,
+    "solution": "地板面漆看似已乾或氣味降低，未必等同完成可受壓與可覆蓋的固化。保護方式、鋪設時機、換氣及允許進場應配合核准塗層指引，避免在尚未完成的面上留下覆蓋印或其他表面缺損。交接記錄應清楚註明開放條件。",
+    "explanation": "地板面漆看似已乾或氣味降低，未必等同完成可受壓與可覆蓋的固化。保護方式、鋪設時機、換氣及允許進場應配合核准塗層指引，避免在尚未完成的面上留下覆蓋印或其他表面缺損。交接記錄應清楚註明開放條件。",
+    "optionExplanations": [
+      "基材與塗層是不同放行項",
+      "密閉不一定符合通風要求",
+      "氣味不是產品固化驗收值",
+      "正確：配合層固化與保護條件再開放"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Maple Flooring Manufacturers Association・Protecting Your Newly Finished Maple Sport Floor",
+        "url": "https://www.maplefloor.org/en/protecting-your-newly-finished-maple-sport-floor/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1819",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1819,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "楓木運動地板施工與場館交接",
+    "question": "體育館長假期間不開放使用，已發現楓木板曾局部起拱。機電交接表說「無人即完全停止環境控制」，地板保養需要改哪項？",
+    "options": [
+      "無人期間仍按場館規定維持所需的氣候控制和空氣循環",
+      "只需加派保全而不用監測室內氣候",
+      "縮短場上畫線即可改善季節起拱",
+      "長假期間只在運動地面增加清水"
+    ],
+    "answer": 0,
+    "solution": "木地板不會因場館閉館就停止和環境交換水分。長時間停止環控可能使室內相對濕度超過日常管理範圍，影響板條膨縮，恢復開放時才看到縫隙或起拱。保養移交宜包含無人期間的環境操作與巡查，而不是只訂開館模式。",
+    "explanation": "木地板不會因場館閉館就停止和環境交換水分。長時間停止環控可能使室內相對濕度超過日常管理範圍，影響板條膨縮，恢復開放時才看到縫隙或起拱。保養移交宜包含無人期間的環境操作與巡查，而不是只訂開館模式。",
+    "optionExplanations": [
+      "正確：維持木材使用環境的連續管理",
+      "保全不能替代濕度管控",
+      "畫線長度不是尺寸變化原因",
+      "直接加水並不等同控制室內氣候"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Maple Flooring Manufacturers Association・Humidity and Temperature Guidelines (2026)",
+        "url": "https://www.maplefloor.org/en/humidity-and-temperature-guidelines/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1820",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1820,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "楓木運動地板施工與場館交接",
+    "question": "同一款楓木硬木地板寫「榫槽」與「端頭也以相同方式咬合」。造冊人以為榫槽沿長邊即可，因此取樣只看長邊。據 MFMA 術語，應補確認何者？",
+    "options": [
+      "直接填成端頭為任意平切",
+      "拉長取樣長度可不檢查端口",
+      "區分長邊的榫槽配置及端頭成型（end-matched）是否也提供接合",
+      "只看地板表面透明漆有沒有蓋過接縫"
+    ],
+    "answer": 2,
+    "solution": "長邊榫槽描述板條相鄰長側如何咬合，端頭成型另描述兩塊板的短端是否具有一致的榫槽接合。當圖表把兩項都指定時，樣品應查兩方向的截面及端口，不可拿一段長邊合格推論所有短端加工都已完成。",
+    "explanation": "長邊榫槽描述板條相鄰長側如何咬合，端頭成型另描述兩塊板的短端是否具有一致的榫槽接合。當圖表把兩項都指定時，樣品應查兩方向的截面及端口，不可拿一段長邊合格推論所有短端加工都已完成。",
+    "optionExplanations": [
+      "限縮了本案明列的端部條件",
+      "長度不能反映末端截面",
+      "正確：按照指定的兩種邊分開查核",
+      "透明面層不能辨認隱蔽端榫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Maple Flooring Manufacturers Association・Glossary: expansion spacing, expansion voids, end matched",
+        "url": "https://www.maplefloor.org/en/glossary-of-terms/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1821",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1821,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "楓木運動地板施工與場館交接",
+    "question": "硬楓木地板仍未磨製，供貨等級烙印被批次附件藏在背側，監造只有一塊已透明漆的樣板。查核原材等級應再取什麼？",
+    "options": [
+      "只從上漆後的棕色深淺判斷",
+      "查相應板條或包裝的可追溯等級標記與批次文件",
+      "用場館完工時間決定等級",
+      "以面層線漆合格自動取得指定木材等級"
+    ],
+    "answer": 1,
+    "solution": "木料等級是按木材變異特徵分類，且系統指定製品有可追溯的製造商或等級標記。已磨塗的一片樣面可確認部分觀感，但不能代替一批板料等級。應在遮蔽前核對各批標記和對應資料，同時查出是否有不同等級混入本批。",
+    "explanation": "木料等級是按木材變異特徵分類，且系統指定製品有可追溯的製造商或等級標記。已磨塗的一片樣面可確認部分觀感，但不能代替一批板料等級。應在遮蔽前核對各批標記和對應資料，同時查出是否有不同等級混入本批。",
+    "optionExplanations": [
+      "色深會受塗層等因素影響",
+      "正確：把等級識別與實際批次相連",
+      "時間與材料等級不同",
+      "線漆不能替代原木分類"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Maple Flooring Manufacturers Association・Performance Based Floor System",
+        "url": "https://www.maplefloor.org/en/performance-based-floor-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1822",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1822,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內彈性運動地板施工驗收",
+    "question": "室內彈性運動地板的產品說明可用於某些高含水狀況，但現地溢水調查顯示地底有水壓。這段產品說明能證明可直接安裝嗎？",
+    "options": [
+      "不能；容許特定含水狀態不等於承受靜水壓，需由專業人員依現況另確認",
+      "能，凡含水率字樣即包含全部地下水來源",
+      "只要提高卷材厚度就必定能解決",
+      "有運動地板品牌便不用查水的進入途徑"
+    ],
+    "answer": 0,
+    "solution": "某些產品可在較高含水條件搭配適合的底材與黏著系統，但這不是承受持續施加水壓的保證。指定產品指南明列靜水或滲透壓限制。遇這類跡象應先調查水源和場地條件，不能把適黏濕度的說明替代針對壓力的適用審查。",
+    "explanation": "某些產品可在較高含水條件搭配適合的底材與黏著系統，但這不是承受持續施加水壓的保證。指定產品指南明列靜水或滲透壓限制。遇這類跡象應先調查水源和場地條件，不能把適黏濕度的說明替代針對壓力的適用審查。",
+    "optionExplanations": [
+      "正確：區分背景含水與水壓兩種使用條件",
+      "產品的條件不是所有水分都可忽略",
+      "厚度不是對地下水壓的驗證",
+      "品牌不能替代現地調查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gerflor・Taraflex Sport Flooring Installation Instructions, 6/18/24, §§1–3,5,9",
+        "url": "https://cdn.gerflor.com/media/2/47239/installation%20instructions%20-%20taraflex%C3%82%C2%AE.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1823",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1823,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內彈性運動地板施工驗收",
+    "question": "球場卷材乾排時，現場縫留約 6.4 mm。班長認為此時看齊已完成接縫定位，可直接照此縫寬進入焊接。應怎麼判斷？",
+    "options": [
+      "越寬越能容納焊材，宜保持",
+      "每道縫都一樣寬就必定可焊",
+      "只要黏著料已到貨就不必改排",
+      "乾排的暫留配置和焊前合攏縫要求不同，應分階段核對"
+    ],
+    "answer": 3,
+    "solution": "指定製品乾放卷材時會預留臨時間隔，讓卷材有舒展及移位空間。進入貼合與焊接準備的永久接縫則有相應的較小允收，不能將前一階段的空隙當成最後可焊的寬度。查驗表要明確記錄量測所處的工序。",
+    "explanation": "指定製品乾放卷材時會預留臨時間隔，讓卷材有舒展及移位空間。進入貼合與焊接準備的永久接縫則有相應的較小允收，不能將前一階段的空隙當成最後可焊的寬度。查驗表要明確記錄量測所處的工序。",
+    "optionExplanations": [
+      "寬縫有可能損及焊縫品質",
+      "一致不代表達到設計寬度",
+      "到貨狀況不能改變焊接條件",
+      "正確：按工序使用正確的不同間隙規格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gerflor・Taraflex Sport Flooring Installation Instructions, 6/18/24, §§1–3,5,9",
+        "url": "https://cdn.gerflor.com/media/2/47239/installation%20instructions%20-%20taraflex%C3%82%C2%AE.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1824",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1824,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內彈性運動地板施工驗收",
+    "question": "印木紋運動卷材有樣本外觀，設計表卻擬把「兩卷端部紋理完全接續」當為必備原廠承諾。原廠指出捲繞後可能有微幅伸展。該怎麼回應？",
+    "options": [
+      "任一卷材的圖案都會在伸展後自動完全對上",
+      "查型號可承諾的拼紋程度，若必須全對花需先以廠商和樣板驗證",
+      "直接裁掉缺口再宣布全卷有完全對紋",
+      "只要標稱卷材同寬，就不會存在圖案誤差"
+    ],
+    "answer": 1,
+    "solution": "圖紋對齊涉及重複紋樣、卷材在捲收與展開時的細微變動，以及鋪面接縫配置。指定產品不保證側縫或端縫完全匹配；若建築造型需全對花，要在發包前確認製品或施工方法可達，不能直接把樣本圖紋當成工程驗收承諾。",
+    "explanation": "圖紋對齊涉及重複紋樣、卷材在捲收與展開時的細微變動，以及鋪面接縫配置。指定產品不保證側縫或端縫完全匹配；若建築造型需全對花，要在發包前確認製品或施工方法可達，不能直接把樣本圖紋當成工程驗收承諾。",
+    "optionExplanations": [
+      "材料伸展可能讓花樣落點改變",
+      "正確：按型號確認可承諾的品質",
+      "局部裁剪不保證全區一致",
+      "同寬和對花精度是兩項資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gerflor・Taraflex Sport Flooring Installation Instructions, 6/18/24, §§1–3,5,9",
+        "url": "https://cdn.gerflor.com/media/2/47239/installation%20instructions%20-%20taraflex%C3%82%C2%AE.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1825",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1825,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內彈性運動地板施工驗收",
+    "question": "多功能場館接縫設計可以選一條與場線重合的長縫，或使用兩條跨越活動區的橫接縫。若只考慮題設原廠的接縫布置原則，如何決定？",
+    "options": [
+      "橫接縫越多越容易落成",
+      "無限制增加所有接縫，便於日後打掃",
+      "優先減少接縫及橫接，能配合時將縫配置在場線位置",
+      "焊縫方向可以取代場線放樣"
+    ],
+    "answer": 2,
+    "solution": "指定指南建議讓卷材接縫盡量少，特別是橫接可避免則避免，適當時可藉球場線的位置整合可見縫線。核對施工排版也要兼顧卷料設定、實際尺寸與運動線位，不可以為了縮短裁切就任意把接縫散在場內。",
+    "explanation": "指定指南建議讓卷材接縫盡量少，特別是橫接可避免則避免，適當時可藉球場線的位置整合可見縫線。核對施工排版也要兼顧卷料設定、實際尺寸與運動線位，不可以為了縮短裁切就任意把接縫散在場內。",
+    "optionExplanations": [
+      "橫接多不是原廠偏好",
+      "數量影響外觀與作業品質",
+      "正確：符合接縫數量與位置的原則",
+      "有焊縫不代表各場線已定位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gerflor・Taraflex Sport Flooring Installation Instructions, 6/18/24, §§1–3,5,9",
+        "url": "https://cdn.gerflor.com/media/2/47239/installation%20instructions%20-%20taraflex%C3%82%C2%AE.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1826",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1826,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內彈性運動地板施工驗收",
+    "question": "運動卷材在某塊原廠長邊有明顯崩角，安裝員說工廠邊向來可直接接縫。依題設指南，主要缺漏為什麼？",
+    "options": [
+      "只要是工廠邊，任何狀態都可直接使用",
+      "用地板下方略增黏著料可以不查可見邊",
+      "試作必須不用任何工廠邊",
+      "正常工廠邊可以用，但有損區應先判定並按工法整理或隔離"
+    ],
+    "answer": 3,
+    "solution": "工廠裁邊通常可作接縫用，但原廠仍要求在塗膠及接合前辨認邊口受損和畸變。損壞邊直接合攏可能出現不連續或超出接縫條件，不能因產地而忽略狀態。應依核准方法切除不可用區或把損材隔離，保留檢查記錄。",
+    "explanation": "工廠裁邊通常可作接縫用，但原廠仍要求在塗膠及接合前辨認邊口受損和畸變。損壞邊直接合攏可能出現不連續或超出接縫條件，不能因產地而忽略狀態。應依核准方法切除不可用區或把損材隔離，保留檢查記錄。",
+    "optionExplanations": [
+      "把通常可用誤解為無例外",
+      "增加膠量不會恢復邊形",
+      "規範未禁止完好工廠邊",
+      "正確：同時辨認正常及受損邊的不同處置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gerflor・Taraflex Sport Flooring Installation Instructions, 6/18/24, §§1–3,5,9",
+        "url": "https://cdn.gerflor.com/media/2/47239/installation%20instructions%20-%20taraflex%C3%82%C2%AE.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1827",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1827,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內彈性運動地板施工驗收",
+    "question": "一區運動卷材於週三 10:30 按資料完成使用題設膠系統的安裝。原廠對此系統要求 24h 不得一般通行、72h 不得施加滾動載重。週四 11:00 時如何判斷？",
+    "options": [
+      "一般通行時限已過；重滾動載重仍要等到週六 10:30",
+      "兩種通行皆可在週四 11:00",
+      "一般通行尚需等至週六，滾動先不受限",
+      "兩項均在週五 10:30 結束"
+    ],
+    "answer": 0,
+    "solution": "從指定區域完成的時刻開始算，二十四小時到週四十時三十分，七十二小時到週六十時三十分。週四十一時已過一般通行的時限，但還沒有達到滾動載重的較長等待條件。這須依題中指定膠系統判斷，不可套用到不同產品。",
+    "explanation": "從指定區域完成的時刻開始算，二十四小時到週四十時三十分，七十二小時到週六十時三十分。週四十一時已過一般通行的時限，但還沒有達到滾動載重的較長等待條件。這須依題中指定膠系統判斷，不可套用到不同產品。",
+    "optionExplanations": [
+      "正確：兩種時限及到時各自核對",
+      "把一般通行和滾動載重混為一談",
+      "將長短時限對調",
+      "週五是四十八小時，非兩條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gerflor・Taraflex Sport Flooring Installation Instructions, 6/18/24, §§1–3,5,9",
+        "url": "https://cdn.gerflor.com/media/2/47239/installation%20instructions%20-%20taraflex%C3%82%C2%AE.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1828",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1828,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內彈性運動地板施工驗收",
+    "question": "球場觀眾席的移動看台通道和一般場地採同顏色卷材，發包清冊想把看台專用底部處理省略。題定原廠另有看台區安裝文件。何者合理？",
+    "options": [
+      "顏色相同即合格",
+      "應另按看台區的工法與荷載條件審查，不以一般場區設定代替",
+      "將看台顏色改深可消除滾動作用",
+      "可先安裝，再以球回彈一次證明所有載重可承受"
+    ],
+    "answer": 1,
+    "solution": "看台輪或支點作用在相對小面積上，和一般運動區的人員使用條件並不相同。指定原廠有專用資訊，應在放樣、材料和交接時把看台路徑或支承區標出並核對組構。面色一致或一般運動性能合格不能直接代表局部荷載符合。",
+    "explanation": "看台輪或支點作用在相對小面積上，和一般運動區的人員使用條件並不相同。指定原廠有專用資訊，應在放樣、材料和交接時把看台路徑或支承區標出並核對組構。面色一致或一般運動性能合格不能直接代表局部荷載符合。",
+    "optionExplanations": [
+      "色澤不會認證特殊部位",
+      "正確：按特定使用場景選核准組構",
+      "顏色改變不會改變輪載",
+      "球回彈和看台作用的性能不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gerflor・Taraflex Sport Flooring Installation Instructions, 6/18/24, §§1–3,5,9",
+        "url": "https://cdn.gerflor.com/media/2/47239/installation%20instructions%20-%20taraflex%C3%82%C2%AE.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1829",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1829,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內彈性運動地板施工驗收",
+    "question": "指定高含水環境使用的運動卷材已按機械方式粗化混凝土，手擦仍明顯沾粉，工場卻把「已粗化」記為所有基面工作完成。何者合理？",
+    "options": [
+      "基底已有紋理即表示沒有污染物",
+      "地板底色深就可容許浮粉",
+      "粗化與清潔是不同檢核，浮粉仍需按指引處理後才驗黏結面",
+      "可把污染蓋在面材下即完成處置"
+    ],
+    "answer": 2,
+    "solution": "基面粗化是取得適合的表面輪廓，清理則要去掉會妨礙黏結的粉塵或污染物。即使已完成機械作業也可能殘留灰粉，應分開查粗糙度、清潔狀態和其它核准條件，再簽認可進入黏著工序，不能讓其中一項取代全部。",
+    "explanation": "基面粗化是取得適合的表面輪廓，清理則要去掉會妨礙黏結的粉塵或污染物。即使已完成機械作業也可能殘留灰粉，應分開查粗糙度、清潔狀態和其它核准條件，再簽認可進入黏著工序，不能讓其中一項取代全部。",
+    "optionExplanations": [
+      "表面輪廓不能證明清潔達標",
+      "底色不影響界面接觸",
+      "正確：把兩個必驗條件分開",
+      "覆蓋不是消除浮粉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gerflor・Taraflex Sport Flooring Installation Instructions, 6/18/24, §§1–3,5,9",
+        "url": "https://cdn.gerflor.com/media/2/47239/installation%20instructions%20-%20taraflex%C3%82%C2%AE.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1830",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1830,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內彈性運動地板施工驗收",
+    "question": "某合成運動地板的示範試件在局部負載作用時，只有受力點附近很小一圈變形。相較大片地板共同撓動，這個觀察最接近哪種教材分類？",
+    "options": [
+      "大面積下沉的區域彈性",
+      "地板本身毫無變形",
+      "從表面受力位置推論材面顏色",
+      "變形較集中於作用點附近的點彈性"
+    ],
+    "answer": 3,
+    "solution": "點彈性強調變形通常較集中於作用位置周邊，而區域彈性有較大面積共同撓動的特徵。題中只要求在示意條件辨識變形型態，不能單靠目測一個小試件就宣稱整場已取得某正式等級，仍要以指定測法與完整試件為準。",
+    "explanation": "點彈性強調變形通常較集中於作用位置周邊，而區域彈性有較大面積共同撓動的特徵。題中只要求在示意條件辨識變形型態，不能單靠目測一個小試件就宣稱整場已取得某正式等級，仍要以指定測法與完整試件為準。",
+    "optionExplanations": [
+      "與描述的局部作用範圍相反",
+      "題示已有可觀察變形",
+      "顏色和受力擴散不是同一項",
+      "正確：符合題意中變形集中位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gerflor・Sport technical brochure: EN 14904 tests and point-elastic taxonomy",
+        "url": "https://cdn.gerflor.com/media/2/41060/gerflor-brochure-sport.pdf#page=25"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1831",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1831,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內運動地板施工與性能驗收",
+    "question": "室內球館規格引用指定產品的表面摩擦讀值區間 80–110，並明定每個點分別判定。現地兩區讀值為甲 74、乙 116。只依題設區間，如何記錄？",
+    "options": [
+      "甲低、乙高，各超出下限或上限 6",
+      "兩點都通過，因算術平均在區間內",
+      "只記甲不合格，乙超過上限代表更防滑",
+      "只記乙不合格，甲不足 10 可不記"
+    ],
+    "answer": 0,
+    "solution": "摩擦驗收是有上下限的區間，不是讀值愈大愈好。甲讀值 74 低於下限 80，差 6；乙讀值 116 高於上限 110，也差 6。題目規定個別判定，兩處即使平均落在範圍內也不能抵銷。",
+    "explanation": "摩擦驗收是有上下限的區間，不是讀值愈大愈好。甲讀值 74 低於下限 80，差 6；乙讀值 116 高於上限 110，也差 6。題目規定個別判定，兩處即使平均落在範圍內也不能抵銷。",
+    "optionExplanations": [
+      "正確：74 比 80 少 6，116 比 110 多 6",
+      "每一點判定不能以平均代替",
+      "高於上限也不符合題設區間",
+      "題意沒有小偏差免記的例外"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gerflor｜Taraflex Sport Evolution 產品性能聲明：摩擦區間",
+        "url": "https://www.gerflor.com/media/dop/dop_005-1013-3_en-14904_tx-sport-evolution_15-12-2020.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1832",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1832,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內彈性運動地板施工驗收",
+    "question": "同一多用途球場招標另要求最低球反彈及一定的衝擊吸收。承包商用「反彈測試很高」作為不必做其他測項的理由。應如何查？",
+    "options": [
+      "高反彈同時證明所有性能",
+      "衝擊吸收一定和反彈高度相同",
+      "地坪顏色可用來推算相關指標",
+      "把球類反彈與地板降低衝擊的不同測項分開驗證"
+    ],
+    "answer": 3,
+    "solution": "球反彈量度與球接觸面後的回彈結果；衝擊吸收反映對專用負載下作用力降低的程度。兩個要求可能一起出現在規格中，但並無一項自動替代另一項的條件。應以同一核准組構的相應資料個別核對，避免用高讀值擔保無關性能。",
+    "explanation": "球反彈量度與球接觸面後的回彈結果；衝擊吸收反映對專用負載下作用力降低的程度。兩個要求可能一起出現在規格中，但並無一項自動替代另一項的條件。應以同一核准組構的相應資料個別核對，避免用高讀值擔保無關性能。",
+    "optionExplanations": [
+      "高讀值只支持其對應測項",
+      "物理定義及方法不同",
+      "色彩不是力學性質",
+      "正確：保持各測項單獨判定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gerflor・Sport technical brochure: EN 14904 tests and point-elastic taxonomy",
+        "url": "https://cdn.gerflor.com/media/2/41060/gerflor-brochure-sport.pdf#page=25"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1833",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1833,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內彈性運動地板施工驗收",
+    "question": "某地坪型錄列 6.2 mm 與 7.5 mm 兩款同系列卷材。館內已按特定型號送審，卻僅以「同系列厚款性能一定可以直接升級」為由變更。怎麼回覆？",
+    "options": [
+      "依厚薄一項數字立刻加價通過",
+      "另核對該型號的性能、收邊高度及整套核准系統，不能從系列與厚度推定等效",
+      "能覆蓋更多面積便可替代",
+      "只要球線用同顏色即可合格"
+    ],
+    "answer": 1,
+    "solution": "厚度差會改變與周邊門口或相鄰地板的界面尺寸，而使用性能還取決於材料、構造及該製品資料。換用同系列不同厚度要重新核對關鍵要求、附件及標高，不能將厚一點一概當作能無條件替換或相當於同一核准型號。",
+    "explanation": "厚度差會改變與周邊門口或相鄰地板的界面尺寸，而使用性能還取決於材料、構造及該製品資料。換用同系列不同厚度要重新核對關鍵要求、附件及標高，不能將厚一點一概當作能無條件替換或相當於同一核准型號。",
+    "optionExplanations": [
+      "厚度不是整套性能證明",
+      "正確：同時查功能資料及高程界面",
+      "覆蓋面積不是本題替代條件",
+      "場線色相不能證明基材相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gerflor・Taraflex Sport Flooring Installation Instructions, 6/18/24, §§1–3,5,9",
+        "url": "https://cdn.gerflor.com/media/2/47239/installation%20instructions%20-%20taraflex%C3%82%C2%AE.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1834",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1834,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內彈性運動地板施工驗收",
+    "question": "工地交接時一區已焊卷材數道，巡檢人員抽看最平直的一道就寫全部查驗完成。題設原廠要求完工每道焊縫皆驗，應補何項？",
+    "options": [
+      "只有每種顏色見一處就能代表全區",
+      "改抽最短的一道，以免浪費時間",
+      "依場區位置逐道查核並留下缺失與修復紀錄",
+      "只將照片命名焊縫均已完成即可"
+    ],
+    "answer": 2,
+    "solution": "每道焊縫受到材料邊口及個別操作狀態影響，一條漂亮的縫沒有證據代表其他縫也合格。原廠要求完工逐道確認，應以圖示或區段編號完整留下現場可見的連續性、缺失及複查結果，不應只有一個被挑中的樣本。",
+    "explanation": "每道焊縫受到材料邊口及個別操作狀態影響，一條漂亮的縫沒有證據代表其他縫也合格。原廠要求完工逐道確認，應以圖示或區段編號完整留下現場可見的連續性、缺失及複查結果，不應只有一個被挑中的樣本。",
+    "optionExplanations": [
+      "抽一色不等於每道實查",
+      "短縫仍不代表全部",
+      "正確：按指定逐道查驗並展開記錄",
+      "照片命名不能提供未查證事實"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gerflor・Taraflex Sport Flooring Installation Instructions, 6/18/24, §§1–3,5,9",
+        "url": "https://cdn.gerflor.com/media/2/47239/installation%20instructions%20-%20taraflex%C3%82%C2%AE.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1835",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1835,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內彈性運動地板施工驗收",
+    "question": "施工圖列某門框底需收邊，卷材驗收組僅核對場內連續焊縫，說門框接邊屬另一專案。指定原廠試查還應加哪一項？",
+    "options": [
+      "檢查各垂直阻礙處的捲材裁口及相應封接，和場內焊縫分開記",
+      "只增加卷材場內平均厚度檢測",
+      "更改門框顏色以隱藏周邊空隙",
+      "選一處無門框的大空間代表所有垂直阻礙"
+    ],
+    "answer": 0,
+    "solution": "場內卷材的焊縫查驗和門框等垂直物周圍的收邊是不同位置。依題引指南，安裝完成要看這些切口是否適當修整及封接；若工程有分包介面，仍需將責任與位置註明，不能只因大面縫合格而跳過門框。",
+    "explanation": "場內卷材的焊縫查驗和門框等垂直物周圍的收邊是不同位置。依題引指南，安裝完成要看這些切口是否適當修整及封接；若工程有分包介面，仍需將責任與位置註明，不能只因大面縫合格而跳過門框。",
+    "optionExplanations": [
+      "正確：可追蹤垂直界面的不同缺失",
+      "場內厚度不能代表門口封接",
+      "色彩不解決空隙",
+      "沒有阻礙的區域不能代表接邊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gerflor・Taraflex Sport Flooring Installation Instructions, 6/18/24, §§1–3,5,9",
+        "url": "https://cdn.gerflor.com/media/2/47239/installation%20instructions%20-%20taraflex%C3%82%C2%AE.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1536",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1536,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "音樂排練室一組牆面做法希望打散集中於單一方向的反射，但又不希望把同量反射聲全吸收。送審時最切題的是哪一組資料？",
+    "options": [
+      "只看隔牆空氣音隔聲量",
+      "反射方向分布，並另查吸音量",
+      "只比較表面明度",
+      "只量擴散板自重"
+    ],
+    "answer": 1,
+    "solution": "設計要同時知道反射聲被分配到哪些方向，以及反射聲還保留多少。方向分布對應聲擴散，吸音數據回答聲能損失；隔聲是穿到另一側的問題，不能代替同一房間的反射測試。",
+    "explanation": "設計要同時知道反射聲被分配到哪些方向，以及反射聲還保留多少。方向分布對應聲擴散，吸音數據回答聲能損失；隔聲是穿到另一側的問題，不能代替同一房間的反射測試。",
+    "optionExplanations": [
+      "隔聲不能描述反射方向",
+      "正確：兼得反射分布與能量保留資訊",
+      "明度不量測聲場",
+      "自重不能單獨推定聲反射"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cox 等｜室內聲學表面散射及擴散係數研究",
+        "url": "https://orbi.uliege.be/handle/2268/22992"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1537",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1537,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "小劇場取得兩種牆板的隨機入射散射係數，同一頻帶甲與乙皆為 0.70。設計團隊要確認哪一種會較均勻地把聲能分向多個角度。應如何使用這份資料？",
+    "options": [
+      "先判甲較均勻",
+      "兩者每個方向必等量",
+      "把散射值除面積就得到每角度能量",
+      "另比方向性反射或擴散係數，不由相同散射值推斷均勻程度"
+    ],
+    "answer": 3,
+    "solution": "散射係數比較離開鏡面方向的反射份量，不說明那部分聲能是否集中到另一個方向。不同角分布可有同樣散射值，應另查相同頻帶、相同入射條件下的方向量測結果。",
+    "explanation": "散射係數比較離開鏡面方向的反射份量，不說明那部分聲能是否集中到另一個方向。不同角分布可有同樣散射值，應另查相同頻帶、相同入射條件下的方向量測結果。",
+    "optionExplanations": [
+      "數據沒有提供甲較均勻的依據",
+      "同一份量可以有不同方向分配",
+      "係數除面積不是角分布",
+      "正確：另比對真正描述分散程度的資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cox 等｜室內聲學表面散射及擴散係數研究",
+        "url": "https://orbi.uliege.be/handle/2268/22992"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1538",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1538,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "題定 100 單位入射聲能，有 25 單位因吸音移除。留下的反射聲中有 60% 屬非鏡面反射。忽略穿透，非鏡面與鏡面反射各為多少單位？",
+    "options": [
+      "45、30",
+      "60、15",
+      "60、40",
+      "30、45"
+    ],
+    "answer": 0,
+    "solution": "應先由入射 100 減吸收 25，得到反射總量 75。非鏡面額度為 75×0.60＝45，剩下的鏡面反射為 75×0.40＝30；兩者與 25 的吸音能量合計回到 100。",
+    "explanation": "應先由入射 100 減吸收 25，得到反射總量 75。非鏡面額度為 75×0.60＝45，剩下的鏡面反射為 75×0.40＝30；兩者與 25 的吸音能量合計回到 100。",
+    "optionExplanations": [
+      "正確：兩項以反射總量 75 為基準計算",
+      "把 60% 用在入射量而非反射量",
+      "忽略吸音造成的能量移除",
+      "交換了非鏡面及鏡面數值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cox 等｜室內聲學表面散射及擴散係數研究",
+        "url": "https://orbi.uliege.be/handle/2268/22992"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1539",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1539,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "兩份板面報告的非鏡面反射能皆為 30 單位，甲反射總量 60、乙反射總量 75。題定散射係數只用反射總量作分母，兩者數值各為多少？",
+    "options": [
+      "0.30、0.30",
+      "0.40、0.50",
+      "0.50、0.40",
+      "2.00、2.50"
+    ],
+    "answer": 2,
+    "solution": "散射量要和同一試樣可用的反射總量相除。甲是 30/60＝0.50，乙為 30/75＝0.40。兩者的非鏡面聲能雖然相同，散射係數還受到其反射總量影響。",
+    "explanation": "散射量要和同一試樣可用的反射總量相除。甲是 30/60＝0.50，乙為 30/75＝0.40。兩者的非鏡面聲能雖然相同，散射係數還受到其反射總量影響。",
+    "optionExplanations": [
+      "無理由把共同的量 30 直接當比例",
+      "前後兩板數值對調了",
+      "正確：各以本身的反射總量為分母",
+      "分子與分母顛倒了"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cox 等｜室內聲學表面散射及擴散係數研究",
+        "url": "https://orbi.uliege.be/handle/2268/22992"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1540",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1540,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "聲擴散壁投標的一份譜線是每次指定一個入射方向，用自由場量到的反射角分布計算方向性擴散係數。哪個方法與這項資料最直接對應？",
+    "options": [
+      "ISO 17497-2",
+      "ISO 354 只測吸音量",
+      "比較建材抗彎試條",
+      "把現場背景噪音換算為隔聲量"
+    ],
+    "answer": 0,
+    "solution": "ISO 17497-2 的對象是自由場的方向性擴散係數，量測要處理指定入射條件下各方向的反射。材料吸音量和構造隔音是不同性能，不能當作同一份方向性擴散報告。",
+    "explanation": "ISO 17497-2 的對象是自由場的方向性擴散係數，量測要處理指定入射條件下各方向的反射。材料吸音量和構造隔音是不同性能，不能當作同一份方向性擴散報告。",
+    "optionExplanations": [
+      "正確：對應自由場的方向性方法",
+      "是殘響室吸音方法",
+      "抗彎試驗不描述反射角",
+      "背景聲不能代替此次方向性量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 17497-2｜自由場方向性擴散測量",
+        "url": "https://www.iso.org/standard/55293.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1541",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1541,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "材料實驗室想用殘響室評估表面粗糙造成的隨機入射散射係數。下列哪組依據可作為指定工作方法？",
+    "options": [
+      "只量建材表面反光度",
+      "只做自由場單角度的方向性擴散",
+      "以隔音室的聲透射等級取代",
+      "指定 ISO 17497-1 殘響室方法"
+    ],
+    "answer": 3,
+    "solution": "隨機入射散射係數的殘響室方法歸在 ISO 17497-1，目的在估計由表面粗糙引起的偏離鏡面反射比例。自由場的方向性試驗提供另一類輸出，不能視為在殘響室取得相同數值。",
+    "explanation": "隨機入射散射係數的殘響室方法歸在 ISO 17497-1，目的在估計由表面粗糙引起的偏離鏡面反射比例。自由場的方向性試驗提供另一類輸出，不能視為在殘響室取得相同數值。",
+    "optionExplanations": [
+      "光學反光和聲散射不是同一結果",
+      "方法和輸出型態都與題意不同",
+      "隔音不測室內表面散射",
+      "正確：符合所指定的聲場與指標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 17497-1｜殘響室隨機入射散射係數",
+        "url": "https://www.iso.org/standard/31397.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1542",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1542,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "試驗人員同時量得樣板方向性擴散係數 0.64、平坦基準板 0.20。題示正規化式是（樣板值－基準值）÷（1－基準值）。應列多少？",
+    "options": [
+      "0.44",
+      "0.55",
+      "0.64",
+      "0.80"
+    ],
+    "answer": 1,
+    "solution": "先扣由平坦基準板量得的 0.20，差值是 0.44；再以基準以上的可用範圍 1－0.20＝0.80 相除，所以得到 0.55。直接抄原值、只扣不除，都不是題示正規化結果。",
+    "explanation": "先扣由平坦基準板量得的 0.20，差值是 0.44；再以基準以上的可用範圍 1－0.20＝0.80 相除，所以得到 0.55。直接抄原值、只扣不除，都不是題示正規化結果。",
+    "optionExplanations": [
+      "只做了扣基準的第一步",
+      "正確：兩個運算步驟都正確",
+      "仍是原始樣板值",
+      "是分母，不是結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 17497-2｜自由場方向性擴散測量",
+        "url": "https://www.iso.org/standard/55293.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1543",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1543,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "兩面板都量了方向性擴散極座標圖。甲樣板寬 1.8 m，所用平基準板寬 1.8 m；乙樣板寬 0.9 m，卻沿用甲的基準板。若要合理比較相對於平板的改善，下一步為何？",
+    "options": [
+      "把兩值直接平均",
+      "把乙的頻率座標加倍就一定可比較",
+      "為乙採與其外形和尺度對應的平面基準，保持其他測試條件一致",
+      "乙與基準尺寸不同不影響邊緣聲繞射"
+    ],
+    "answer": 2,
+    "solution": "有限尺度的平板也能產生邊緣繞射，方向分布不只由表面紋路決定。改用與被測件尺度及外形相符的參照，可把基準幾何效應和表面構造差異區分；不能沿用另一尺寸就視作相同基準。",
+    "explanation": "有限尺度的平板也能產生邊緣繞射，方向分布不只由表面紋路決定。改用與被測件尺度及外形相符的參照，可把基準幾何效應和表面構造差異區分；不能沿用另一尺寸就視作相同基準。",
+    "optionExplanations": [
+      "落差來源未處理",
+      "只改頻率不會補上匹配的參照條件",
+      "正確：匹配參照可降低幾何尺寸混因",
+      "板尺寸及邊緣確會影響分布"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 17497-2｜自由場方向性擴散測量",
+        "url": "https://www.iso.org/standard/55293.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1544",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1544,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "題定一個方向性均勻指標 D＝〔（各方向能量總和）的平方－各能量平方的總和〕÷〔（方向數－1）×各能量平方的總和〕。三個方向能量為 2、2、0，D 為何？",
+    "options": [
+      "0.50",
+      "0.33",
+      "0.67",
+      "1.00"
+    ],
+    "answer": 0,
+    "solution": "能量總和是 4，其平方 16；平方和為 4＋4＋0＝8。分子為 8，分母為（3－1）×8＝16，得到 0.50。兩個角度雖然同樣強，第三個為零，不能當成三個方向全均勻。",
+    "explanation": "能量總和是 4，其平方 16；平方和為 4＋4＋0＝8。分子為 8，分母為（3－1）×8＝16，得到 0.50。兩個角度雖然同樣強，第三個為零，不能當成三個方向全均勻。",
+    "optionExplanations": [
+      "正確：以能量和及平方和代入公式",
+      "不能用某一方向單純除總數",
+      "只是有能量角度數的比例",
+      "只有全部所比較角度均勻才會達到此端值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cox 等｜室內聲學表面散射及擴散係數研究",
+        "url": "https://orbi.uliege.be/handle/2268/22992"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1545",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1545,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "以線性反射能量畫極座標圖：樣板甲在四個角度量到 1、1、1、1；乙量到 4、0、0、0，總量都為 4。只就同一組量測角的均勻性，下列何者合適？",
+    "options": [
+      "乙較均勻因最大值較大",
+      "兩者同樣均勻因總量相同",
+      "兩者都是均勻分布",
+      "甲較均勻；相同總反射量不保證方向分布相同"
+    ],
+    "answer": 3,
+    "solution": "極座標方向分布須比較各測點之間的差距，不只看所有方向總和。甲的四個測點一致，乙的能量集中於單一測點，因此甲在這組條件下較均勻；沒有量到的角度則不自行外推。",
+    "explanation": "極座標方向分布須比較各測點之間的差距，不只看所有方向總和。甲的四個測點一致，乙的能量集中於單一測點，因此甲在這組條件下較均勻；沒有量到的角度則不自行外推。",
+    "optionExplanations": [
+      "尖峰愈大反可代表集中",
+      "總量不能提供均勻資料",
+      "乙三個測點沒有能量",
+      "正確：符合題目限定的各角方向性觀察"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cox 等｜室內聲學表面散射及擴散係數研究",
+        "url": "https://orbi.uliege.be/handle/2268/22992"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1546",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1546,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "同一木質凹槽反射板在近似正向入射時量測優良；實際藝文教室的主要聲線從舞台側面斜向射入。何者較合適作為選板依據？",
+    "options": [
+      "直接套用唯一正入射曲線到所有入射角",
+      "補斜入射下的方向圖，按舞台與聽眾區幾何配置比較",
+      "把正入射資料乘樣板自重即可",
+      "只要木種相同，任何入射角都不改變反射分布"
+    ],
+    "answer": 1,
+    "solution": "相同表面對不同入射位置與角度，反射分布可能不同；單一正入射圖不足以表示舞台斜向聲線的實際反應。須更新代表現場的入射條件，再按聽眾方位比較結果。",
+    "explanation": "相同表面對不同入射位置與角度，反射分布可能不同；單一正入射圖不足以表示舞台斜向聲線的實際反應。須更新代表現場的入射條件，再按聽眾方位比較結果。",
+    "optionExplanations": [
+      "取樣角不足以代表斜入射",
+      "正確：增測條件與設計需求一致",
+      "自重不能轉換入射條件",
+      "材料相同不會取消幾何角度效應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 17497-2｜自由場方向性擴散測量",
+        "url": "https://www.iso.org/standard/55293.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1547",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1547,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "在 1:5 幾何相似模型中，假定模型與原尺寸聲速相同，只用波長對應來模擬原尺寸 800 Hz 的散射。應在模型上選用何頻率？",
+    "options": [
+      "160 Hz",
+      "800 Hz",
+      "4,000 Hz",
+      "20,000 Hz"
+    ],
+    "answer": 2,
+    "solution": "縮小五倍時，要維持構造尺寸與波長的比，模型波長也須縮短為原本五分之一。聲速假定相同，頻率與波長成反比，因此模型頻率為 800×5＝4,000 Hz；這只是尺度換算。",
+    "explanation": "縮小五倍時，要維持構造尺寸與波長的比，模型波長也須縮短為原本五分之一。聲速假定相同，頻率與波長成反比，因此模型頻率為 800×5＝4,000 Hz；這只是尺度換算。",
+    "optionExplanations": [
+      "頻率應乘以五而不是除五",
+      "相同頻率不能維持幾何相似",
+      "正確：用相同聲速、五倍頻率對應縮尺",
+      "多乘了一次尺度比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 17497-2｜自由場方向性擴散測量",
+        "url": "https://www.iso.org/standard/55293.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1548",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1548,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "展演室新作單向長槽背板，廠商只提供截面橫跨槽列的測角資料。設計想知道沿槽方向的座位能否獲得相似效果，哪一步合理？",
+    "options": [
+      "至少補一組正交測向資料，不能由一張切面外推三維分布",
+      "兩方向均直接採橫向測得值",
+      "只量沿槽的長度不用量聲",
+      "把原角度圖旋轉九十度當成另一方向的實測"
+    ],
+    "answer": 0,
+    "solution": "單向條槽屬有方向的表面幾何。橫跨槽列與沿槽方向的深度變化不同，反射分布可能不一樣；至少要量另一個正交平面，或在所需角域補更完整的三維量測資料。",
+    "explanation": "單向條槽屬有方向的表面幾何。橫跨槽列與沿槽方向的深度變化不同，反射分布可能不一樣；至少要量另一個正交平面，或在所需角域補更完整的三維量測資料。",
+    "optionExplanations": [
+      "正確：用另向測量判定方向性",
+      "忽略槽構造改變方向反應",
+      "幾何長度不能代替散射測試",
+      "旋轉同一數據不是另方向量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 17497-2｜自由場方向性擴散測量",
+        "url": "https://www.iso.org/standard/55293.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1549",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1549,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "曲面模型的吸音係數已按殘響室方法算出，建模人員想把同一數值填入「散射係數」欄位。應如何處理？",
+    "options": [
+      "兩值永遠相同，可直接輸入",
+      "補同尺度適用條件的散射資料，兩項分別填寫",
+      "將吸音係數平方就是散射係數",
+      "數值都介於比例範圍，所以物理意義相同"
+    ],
+    "answer": 1,
+    "solution": "吸音係數表達測試條件下聲能有多少被吸收；散射描述留下的反射聲偏離鏡面方向的份額。兩者可有不同大小，且在模型中分屬能量損失和反射分配，不能互相替代。",
+    "explanation": "吸音係數表達測試條件下聲能有多少被吸收；散射描述留下的反射聲偏離鏡面方向的份額。兩者可有不同大小，且在模型中分屬能量損失和反射分配，不能互相替代。",
+    "optionExplanations": [
+      "兩種物理量沒有凡相等的關係",
+      "正確：需各有符合目標用途的資料",
+      "不存在題述通用換算",
+      "相同的無因次表示不等於同一意義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cox 等｜室內聲學表面散射及擴散係數研究",
+        "url": "https://orbi.uliege.be/handle/2268/22992"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1550",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1550,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "某試樣在 1、2 kHz 標示較佳，但業主要的是 250 Hz 的低頻擴散。送審只有高頻圖，哪項判斷比較合理？",
+    "options": [
+      "總厚度看起來夠就能保證低頻達標",
+      "用高頻峰值作為所有頻帶的最低保證",
+      "先不主張 250 Hz 達標，索取該頻帶的適用測次和條件",
+      "把缺值一律補為 1.00"
+    ],
+    "answer": 2,
+    "solution": "不規則表面的散射與入射波長相對構造尺寸有關，因而擴散表現可能隨頻帶改變。只在 1、2 kHz 有數據，並不能聲明波長更長的 250 Hz 合格，應要求補測或依正當資料評估。",
+    "explanation": "不規則表面的散射與入射波長相對構造尺寸有關，因而擴散表現可能隨頻帶改變。只在 1、2 kHz 有數據，並不能聲明波長更長的 250 Hz 合格，應要求補測或依正當資料評估。",
+    "optionExplanations": [
+      "單憑總厚度沒有保證",
+      "頻率反應不是由高頻峰值外推",
+      "正確：明確限制資料可支撐的頻帶",
+      "缺測不代表理想擴散"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cox 等｜室內聲學表面散射及擴散係數研究",
+        "url": "https://orbi.uliege.be/handle/2268/22992"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1551",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1551,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "在反射方向測試中，接收器同時量到了揚聲器直達脈衝、試樣回波和側牆反射。下列哪一種改進最能避免把其他兩項誤算為試樣擴散？",
+    "options": [
+      "提高測距但不檢查時序",
+      "把聲壓計全時段積分",
+      "同一測次只保留最高峰當試樣",
+      "在量測幾何允許時以到達時序分離試樣反射，並查對基準與空場"
+    ],
+    "answer": 3,
+    "solution": "本題指標要反映試樣引起的反射角分布。即使三種訊號都收進脈衝資料，仍需依幾何與時間分離，並用空場或基準確認要保留的時間區間；直接積分或選最大值可能拿到直達聲。",
+    "explanation": "本題指標要反映試樣引起的反射角分布。即使三種訊號都收進脈衝資料，仍需依幾何與時間分離，並用空場或基準確認要保留的時間區間；直接積分或選最大值可能拿到直達聲。",
+    "optionExplanations": [
+      "改距不能保證清除混入回波",
+      "全段會納入非試樣成分",
+      "最強脈衝不一定來自試樣",
+      "正確：實際分辨來源後再計算方向分布"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DAGA｜聲擴散模型與反射時序分離",
+        "url": "https://pub.dega-akustik.de/DAGA_2020/data/articles/000554.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1552",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1552,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "比較兩處排練室牆面配置時，甲的量測麥克風只有中心線一點，乙卻有沿等距弧的多個測點。若要以反射角均勻性作比較，至少需要什麼？",
+    "options": [
+      "兩試樣在相同入射及接收角集合量測",
+      "只比較各自的最大聲壓",
+      "各取一個恰好最高的角度",
+      "把甲單一點複製到各角度"
+    ],
+    "answer": 0,
+    "solution": "均勻性依賴不同方向的實測差距，只有中心點無法知道偏離中心後能量怎麼變。兩款要在相同入射與接收角網格比較，才不會把採樣差異當成牆面造成的差異。",
+    "explanation": "均勻性依賴不同方向的實測差距，只有中心點無法知道偏離中心後能量怎麼變。兩款要在相同入射與接收角網格比較，才不會把採樣差異當成牆面造成的差異。",
+    "optionExplanations": [
+      "正確：固定採樣方式後才可比較",
+      "最大值不能量均勻度",
+      "只取峰值不看角分布",
+      "複製缺乏量測依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 17497-2｜自由場方向性擴散測量",
+        "url": "https://www.iso.org/standard/55293.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1553",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1553,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "兩個組裝選項具有相同名義凹槽深度，甲按同方向密排；乙每隔一塊把表面旋轉，且外框邊界也改了。廠商想把甲整體牆面的角分布直接套給乙，怎麼處理？",
+    "options": [
+      "只要單塊深度一致，整牆結果必同",
+      "先取得符合乙組裝排列與邊界的量測，或註明資料不能直接通用",
+      "把甲值除以乙的總塊數即可",
+      "只測某一塊即可把重複排列的效應排除"
+    ],
+    "answer": 1,
+    "solution": "組裝牆面的反射包含各單元形狀、方向、排列與邊界一起造成的效果。樣板的參數並未完整描述施工後的組裝，因此應把實際圖面與試驗樣板核對；若兩者不同，不可無條件移用整體角分布。",
+    "explanation": "組裝牆面的反射包含各單元形狀、方向、排列與邊界一起造成的效果。樣板的參數並未完整描述施工後的組裝，因此應把實際圖面與試驗樣板核對；若兩者不同，不可無條件移用整體角分布。",
+    "optionExplanations": [
+      "未考量排列與外框",
+      "正確：把量測和實際組裝條件對齊",
+      "沒有這種數量換算法",
+      "單塊試驗無法表示所有組裝效應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cox 等｜室內聲學表面散射及擴散係數研究",
+        "url": "https://orbi.uliege.be/handle/2268/22992"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1554",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1554,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "聲學顧問發現某弧形反射構件把回聲集中在幾排座位，其餘座位不足；如果需求是保留對聽眾有用的反射並減少集中，第一步應怎麼驗證改造？",
+    "options": [
+      "增加所有表面吸音直到回聲為零",
+      "只比較改造前後的表面顏色",
+      "比較不同座位的早期反射強度和方向，確認沒有把集中區僅移到別處",
+      "只量集中區一個座位變小就叫成功"
+    ],
+    "answer": 2,
+    "solution": "座位集中的問題是反射在聽眾區的空間分布。改變幾何後應用多個代表座位與相同聲源做比較，評估反射是否變得較均衡，也要確認原本有用的聲能未被不必要地移除。",
+    "explanation": "座位集中的問題是反射在聽眾區的空間分布。改變幾何後應用多個代表座位與相同聲源做比較，評估反射是否變得較均衡，也要確認原本有用的聲能未被不必要地移除。",
+    "optionExplanations": [
+      "不等於同時達到保留有用聲能",
+      "顏色測試不回答座位聲場",
+      "正確：用多點檢驗空間分布與反射保留",
+      "單點減少可能只是把集中轉移到別處"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cox 等｜室內聲學表面散射及擴散係數研究",
+        "url": "https://orbi.uliege.be/handle/2268/22992"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1555",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1555,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學擴散",
+    "question": "完工室內裝了一小片實驗室散射係數很高的擴散牆。顧問如果要把整間室內近似成擴散聲場，還要先查什麼？",
+    "options": [
+      "任一牆片係數高即可保證全室條件",
+      "只查那片牆的長度，不量其他位置",
+      "只要設了擴散牆，吸音量就必定為零",
+      "還要檢查代表性聲源和座位的現場響應，牆片性質不能直接證明全室聲場"
+    ],
+    "answer": 3,
+    "solution": "牆片試驗描述特定表面與測試條件的反射，不涵蓋完整空間的形狀、材料分布或聲源位置。若模型需要近似均勻的室內聲場，應以多位置現場響應與模擬假設相互檢查，不能由單一產品係數直接推出。",
+    "explanation": "牆片試驗描述特定表面與測試條件的反射，不涵蓋完整空間的形狀、材料分布或聲源位置。若模型需要近似均勻的室內聲場，應以多位置現場響應與模擬假設相互檢查，不能由單一產品係數直接推出。",
+    "optionExplanations": [
+      "局部表面不代表整室聲場條件",
+      "單一構件幾何不足以建立全空間假設",
+      "有擴散表面仍可有吸音聲能損失",
+      "正確：依房間條件與多位置觀察判斷而非只看構件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cox 等｜室內聲學表面散射及擴散係數研究",
+        "url": "https://orbi.uliege.be/handle/2268/22992"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1726",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1726,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "集合住宅希望在管理維護計畫中分開列出一般事務與設備類的服務人員。依《公寓大廈管理服務人管理辦法》第 2 條，何者屬技術服務人員的分類之一？",
+    "options": [
+      "設備安全管理人員",
+      "事務管理人員",
+      "所有區分所有權人",
+      "不具認可證的一般臨時行政員"
+    ],
+    "answer": 0,
+    "solution": "第 2 條把管理服務人員分為事務管理與技術服務兩類，技術服務再分防火避難設施管理與設備安全管理。服務人員是在取得相應認可證後依法執行對應服務，房屋權利人或行政臨時員不會因工作名稱便取得這個分類。",
+    "explanation": "第 2 條把管理服務人員分為事務管理與技術服務兩類，技術服務再分防火避難設施管理與設備安全管理。服務人員是在取得相應認可證後依法執行對應服務，房屋權利人或行政臨時員不會因工作名稱便取得這個分類。",
+    "optionExplanations": [
+      "正確：明列在技術服務的兩個分項之一",
+      "一般事務是並列而非技術服務分項",
+      "所有權身分不會生法定專業分類",
+      "欠缺認可證或法定身分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公寓大廈管理服務人管理辦法第 2 條（民國 112/12/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070132&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1727",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1727,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "申請人已符合事務管理人員的學歷及相關條件，並經事務管理人員講習測驗合格、取得結業證書。依管理辦法第 3 條，可否僅持該結業證書開始擔任？",
+    "options": [
+      "可，結業證書等同執業認可證",
+      "不可，仍須檢具書件向中央主管機關申領認可證",
+      "可，等累計五年服務再申領",
+      "只有簽僱用契約就能代替認可證"
+    ],
+    "answer": 1,
+    "solution": "講習測驗合格及結業證書是證明受訓成果，並不是中央主管機關核發的認可證。符合資格者還須備申請書、資格證明與講習結業證書規定份數，取得認可證之後才可擔任事務管理人員。",
+    "explanation": "講習測驗合格及結業證書是證明受訓成果，並不是中央主管機關核發的認可證。符合資格者還須備申請書、資格證明與講習結業證書規定份數，取得認可證之後才可擔任事務管理人員。",
+    "optionExplanations": [
+      "結業與認可是兩個階段",
+      "正確：明確補足最後發證步驟",
+      "不能把申領延後至執業多年",
+      "僱用合約不替代認可證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公寓大廈管理服務人管理辦法第 3 條（民國 112/12/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070132&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1728",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1728,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "一名普通高中畢業者畢業後只有一年土木工程經驗，無其他相關證照、學歷或公共安全檢查講習證明，且無認可證廢止紀錄。只比較管理辦法第 4 條第一項以學歷加經驗的申請資格，何者正確？",
+    "options": [
+      "兩類都只承認電機經驗，均不符合",
+      "一年經驗可同時符合防火避難設施及設備安全兩類",
+      "可符合防火避難設施管理一類的該目資格，不能以土木經驗符合設備安全管理的該目資格",
+      "應先有三年土木經驗，且兩類一律相同"
+    ],
+    "answer": 2,
+    "solution": "普通高中畢業者採學歷加經驗途徑時，年資門檻是一年以上。防火避難設施一類接受相關土木經驗，設備安全一類此目只列電機、機械工程經驗。故同一份年資只適用前類，且尚不能等同已獲認可證。",
+    "explanation": "普通高中畢業者採學歷加經驗途徑時，年資門檻是一年以上。防火避難設施一類接受相關土木經驗，設備安全一類此目只列電機、機械工程經驗。故同一份年資只適用前類，且尚不能等同已獲認可證。",
+    "optionExplanations": [
+      "前類另列土木經驗",
+      "設備類的經驗領域不同",
+      "正確：正確比較資格途徑而未推論已有認可證",
+      "三年對應國中畢業的年資，兩類領域也不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公寓大廈管理服務人管理辦法第 4 條（民國 112/12/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070132&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1729",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1729,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "申請人以建築物公共安全專業檢查人員講習結業證書為管理辦法第 4 條第一項第一款或第二款的第四目資格，且符合其他前提。僅問第 4 條所定申請程序，何者正確？",
+    "options": [
+      "自動成為技術服務人員，不需申請",
+      "必須先再修兩次同一專業檢查人員講習才能申請",
+      "向管理委員會換發認可證即可",
+      "備申請書和該講習結業證書正、影本向中央主管機關申請認可證"
+    ],
+    "answer": 3,
+    "solution": "第 4 條把資格途徑分為前面各目及以專業檢查講習結業證書提出的第四目。後者有另列的書件程序，不宜直接套用其他資格的技術服務人員講習流程，但仍應向中央申請核發認可證，領證後方可擔任。",
+    "explanation": "第 4 條把資格途徑分為前面各目及以專業檢查講習結業證書提出的第四目。後者有另列的書件程序，不宜直接套用其他資格的技術服務人員講習流程，但仍應向中央申請核發認可證，領證後方可擔任。",
+    "optionExplanations": [
+      "專業檢查講習文件不會自動轉換認可證",
+      "此途徑未規定重複多次同一講習",
+      "管委會不是核發機關",
+      "正確：書件、對象與申請程序均符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公寓大廈管理服務人管理辦法第 4 條（民國 112/12/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070132&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1730",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1730,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "某管理服務人員依法向受委託的相關團體辦理認可證補發。同事認為登記證與認可證的核發或補換永遠只能由中央親自受件。依管理辦法第 6 條，何者正確？",
+    "options": [
+      "中央主管機關得委託相關機構或團體辦理核發、補換等事項",
+      "地方各管委會不必授權即可自行發證",
+      "中央只可委託印刷，不可委託核補換",
+      "任何民間公司自稱受託就可核發"
+    ],
+    "answer": 0,
+    "solution": "規則允許中央主管機關委託相關機構或團體辦理登記證、認可證的核發、補發、換發及相關業務。並不是一般團體或社區因此自然具有資格，須先有主管機關的合法委託，補發才屬法定範圍。",
+    "explanation": "規則允許中央主管機關委託相關機構或團體辦理登記證、認可證的核發、補發、換發及相關業務。並不是一般團體或社區因此自然具有資格，須先有主管機關的合法委託，補發才屬法定範圍。",
+    "optionExplanations": [
+      "正確：明確區分可委託與自行取得權限",
+      "管委會無當然發證權",
+      "委託不限印製而包含核補換",
+      "自稱受託不成立合法委託"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公寓大廈管理服務人管理辦法第 6 條（民國 112/12/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070132&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1731",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1731,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "管理維護公司把六個月定期勞動契約的聘僱人員，當成《公寓大廈管理條例》第 43 條第一款的「繼續性從業管理服務人員」。只問管理辦法第 7 條的用語，何者正確？",
+    "options": [
+      "任何工讀生均符合",
+      "該用語指勞動基準法第 9 條的不定期契約勞工",
+      "只有定期契約勞工才符合",
+      "判斷只取決於公司每月是否發薪"
+    ],
+    "answer": 1,
+    "solution": "管理辦法第 7 條對繼續性從業作有明確連結，依勞動基準法第 9 條所稱的不定期契約勞工認定。題目只分辨契約種類，不是由公司在名冊上使用某名稱，或以薪資發放方式來判定。",
+    "explanation": "管理辦法第 7 條對繼續性從業作有明確連結，依勞動基準法第 9 條所稱的不定期契約勞工認定。題目只分辨契約種類，不是由公司在名冊上使用某名稱，或以薪資發放方式來判定。",
+    "optionExplanations": [
+      "工讀並不因此直接符合定義",
+      "正確：法定要件精確對應不定期契約",
+      "定期與不定期剛好顛倒",
+      "是否發薪不能代替契約種類判斷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公寓大廈管理服務人管理辦法第 7 條（民國 112/12/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070132&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1732",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1732,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "擬設的公寓大廈管理維護公司要選名稱，打算只在服務名片使用「公寓大廈管理維護」，正式公司名稱不包含這組字樣。依管理辦法第 8 條，何者正確？",
+    "options": [
+      "名片有這組字即可",
+      "公司簡稱任意，正式名稱也沒有規範",
+      "正式公司名稱中應標示公寓大廈管理維護字樣",
+      "只在契約封底標示便已符合"
+    ],
+    "answer": 2,
+    "solution": "第 8 條的要求直接指向管理維護公司的公司名稱，並不是對服務簡介、廣告或契約封底的標示要求。名稱要讓外部從正式組織身分辨識行業，不能僅在名片或說明文字中加註。",
+    "explanation": "第 8 條的要求直接指向管理維護公司的公司名稱，並不是對服務簡介、廣告或契約封底的標示要求。名稱要讓外部從正式組織身分辨識行業，不能僅在名片或說明文字中加註。",
+    "optionExplanations": [
+      "名片不會改變正式公司名稱",
+      "正式名稱受第 8 條規範",
+      "正確：標示處所與字樣均正確",
+      "契約文字與公司名稱不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公寓大廈管理服務人管理辦法第 8 條（民國 112/12/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070132&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1733",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1733,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "設立管理維護公司向中央申請許可，已有申請書、資本額證明、人員名冊與資格文件。依管理辦法第 10 條，哪份與實際履行管理工作相關的材料也應檢附？",
+    "options": [
+      "社區每一戶最新權狀",
+      "住戶個人消費單據",
+      "事務所網站的完工相簿",
+      "受託管理維護計畫書"
+    ],
+    "answer": 3,
+    "solution": "中央主管機關審查許可，除申請書、資本及人員條件外，第 10 條要求受託管理維護計畫書，以檢視預計如何履行管理工作。它不是用社區全戶登記資料、消費紀錄或公司形象資料代替的申請材料。",
+    "explanation": "中央主管機關審查許可，除申請書、資本及人員條件外，第 10 條要求受託管理維護計畫書，以檢視預計如何履行管理工作。它不是用社區全戶登記資料、消費紀錄或公司形象資料代替的申請材料。",
+    "optionExplanations": [
+      "全戶權狀未列為該項內容",
+      "私人消費單不說明物業履約規劃",
+      "作品相簿不是受託管理計畫",
+      "正確：明文列在申請許可所需資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公寓大廈管理服務人管理辦法第 10 條（民國 112/12/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070132&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1734",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1734,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "新設管理維護公司行政人員把公司的登記證和員工個人的認可證都登錄成五年到期。依管理辦法第 14 條，只查公司的登記證，何者正確？",
+    "options": [
+      "有效期限三年，應屆滿前持規定文件向中央申請換發",
+      "效期也是五年，直接套用個人認可證",
+      "有效期限一年，到期不可以換發",
+      "已完成公司登記，後續登記證無效期"
+    ],
+    "answer": 0,
+    "solution": "公司登記證與個人認可證分屬不同的管理程序。第 14 條規定管理維護公司的登記證效期三年，須在滿期前持原證、人員名冊資格、公司登記資料等向中央申請換發。不能因個人證照效期較長就合併登錄。",
+    "explanation": "公司登記證與個人認可證分屬不同的管理程序。第 14 條規定管理維護公司的登記證效期三年，須在滿期前持原證、人員名冊資格、公司登記資料等向中央申請換發。不能因個人證照效期較長就合併登錄。",
+    "optionExplanations": [
+      "正確：公司證照的年限及換發程序正確",
+      "混用了個人認可證期限",
+      "期限不是一年且可依法換發",
+      "公司登記不消除業務登記證效期"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公寓大廈管理服務人管理辦法第 14 條（民國 112/12/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070132&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1735",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1735,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "管理維護公司接管社區後，確認一項重大管理維護缺失，卻不願告知客戶，認為只有在修完才須說明。依管理辦法第 16 條第四款，何者正確？",
+    "options": [
+      "只要預算還沒編列，得不告知",
+      "應坦誠告知客戶，不因尚未修復就可略過",
+      "只須記於公司內部，不應向客戶反映",
+      "只有替管理公司承保的保險公司有知悉權"
+    ],
+    "answer": 1,
+    "solution": "第 16 條把重要防範注意事項及公寓大廈管理維護的重大缺失列為應坦誠告知客戶的事項。發現與告知可以在修復前發生，而且維修尚未完成並非法定不告知理由；公司內部紀錄不能替代客戶的知情。",
+    "explanation": "第 16 條把重要防範注意事項及公寓大廈管理維護的重大缺失列為應坦誠告知客戶的事項。發現與告知可以在修復前發生，而且維修尚未完成並非法定不告知理由；公司內部紀錄不能替代客戶的知情。",
+    "optionExplanations": [
+      "編列預算與告知屬不同程序",
+      "正確：符合重大缺失的告知義務",
+      "只有內部紀錄仍沒告知客戶",
+      "條文的告知對象是客戶"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公寓大廈管理服務人管理辦法第 16 條（民國 112/12/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070132&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1736",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1736,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "管理維護公司受任處理住戶交接爭議，主管想取消書面紀錄，只在每月會議口頭報告建議。依管理辦法第 16 條第七款，何者正確？",
+    "options": [
+      "既然每月有會議，紀錄都可不留",
+      "僅擬寄住戶問卷即可替代",
+      "應留書面紀錄與報告，提出建議也應以書面為之",
+      "有監視畫面就能永遠免書面"
+    ],
+    "answer": 2,
+    "solution": "規則對受任執行業務的事務處理，要求留下書面紀錄與報告，而且建議本身亦應以書面提出。這些資料可用於回查處理經過及交接結果，不能僅以會議口頭說明或不含處理過程的材料代替。",
+    "explanation": "規則對受任執行業務的事務處理，要求留下書面紀錄與報告，而且建議本身亦應以書面提出。這些資料可用於回查處理經過及交接結果，不能僅以會議口頭說明或不含處理過程的材料代替。",
+    "optionExplanations": [
+      "會議並不免去保存書面",
+      "問卷不能代替處理紀錄與報告",
+      "正確：對紀錄、報告和建議三項皆符合",
+      "影像不替代法定書面文件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公寓大廈管理服務人管理辦法第 16 條（民國 112/12/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070132&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1737",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1737,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "中央主管機關擬委託辦理公寓大廈管理服務人員訓練。僅比較管理辦法第 19 條第一、二款的組織及行政人員條件，何者符合？",
+    "options": [
+      "營利顧問商號無正式行政人員",
+      "非營利團體只有兼職行政人員",
+      "未立案教育團體有三名行政人員，且無其他身分",
+      "立案私立大學有一位大專畢業的專任行政人員"
+    ],
+    "answer": 3,
+    "solution": "第 19 條對訓練受委託者，要求非營利性質的法人團體或公立、立案私立大學校院，並有至少一位大專以上畢業的專任行政人員。本題只問前兩款，具立案的大學與合格專任行政人員的組合符合。",
+    "explanation": "第 19 條對訓練受委託者，要求非營利性質的法人團體或公立、立案私立大學校院，並有至少一位大專以上畢業的專任行政人員。本題只問前兩款，具立案的大學與合格專任行政人員的組合符合。",
+    "optionExplanations": [
+      "營利商號及沒行政人員都不符合",
+      "欠缺專任行政人員",
+      "人多不彌補組織資格不足",
+      "正確：組織種類及人力皆符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公寓大廈管理服務人管理辦法第 19 條（民國 112/12/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070132&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1738",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1738,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "某管理服務人員初訓課程打算安排共同科目 13 小時、專業科目 20 小時。依管理辦法第 20 條的時數限制，何者正確？",
+    "options": [
+      "即使總計 33 小時，共同科目仍至少要補 1 小時",
+      "總數超過 30 小時，所以兩類沒各自下限",
+      "共同科目須再補 3 小時才合規",
+      "應把專業科目再補 4 小時，就能代替共同時數"
+    ],
+    "answer": 0,
+    "solution": "初訓須同時符合總計至少三十小時、共同科目至少十四、專業科目至少十六三道門檻。題中總計已達三十三且專業時數足夠，但共同科目只有十三，仍缺一小時，不能以其他科目的多餘時數抵銷。",
+    "explanation": "初訓須同時符合總計至少三十小時、共同科目至少十四、專業科目至少十六三道門檻。題中總計已達三十三且專業時數足夠，但共同科目只有十三，仍缺一小時，不能以其他科目的多餘時數抵銷。",
+    "optionExplanations": [
+      "正確：少一小時恰對應共同科目不足",
+      "忽略共同及專業各自限制",
+      "共同門檻為十四，不是十六",
+      "增加專業時數仍無法補共同科目"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公寓大廈管理服務人管理辦法第 20 條（民國 112/12/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070132&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1739",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1739,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "受委託辦理訓練的公寓大廈管理服務團體，擬於三年後清除講習資格文件、結業證書清冊與出席紀錄。依管理辦法第 21 條，應如何處理？",
+    "options": [
+      "只保留出席表一年即可",
+      "應保存建檔至少五年，原打算三年清除不合規",
+      "可在課程考試結束後立即刪除全部",
+      "條文一律要求保存二十年"
+    ],
+    "answer": 1,
+    "solution": "第 21 條要求受託訓練者依委託契約辦理，並對講習人員資格文件、結業證書清冊及出席紀錄建立保存制度。至少五年才達規定；已結業或成績公布不影響可供主管機關查驗的保存義務。",
+    "explanation": "第 21 條要求受託訓練者依委託契約辦理，並對講習人員資格文件、結業證書清冊及出席紀錄建立保存制度。至少五年才達規定；已結業或成績公布不影響可供主管機關查驗的保存義務。",
+    "optionExplanations": [
+      "漏掉其他資料且一年不足",
+      "正確：文件範圍及五年下限正確",
+      "考試完成不會解除保存義務",
+      "條文沒有二十年的普遍最低值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公寓大廈管理服務人管理辦法第 21 條（民國 112/12/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070132&flno=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1740",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1740,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "一名事務管理人員申請首次核發認可證，另一人遺失認可證只申請補發。依管理辦法第 22 條第一項，兩人合計應繳多少？只算該項列出的費用。",
+    "options": [
+      "1,000 元",
+      "2,000 元",
+      "1,500 元",
+      "4,500 元"
+    ],
+    "answer": 2,
+    "solution": "個人事務或技術服務人員首次核發認可證時，每件應繳認可費 500 元及證照費 500 元；僅補發者只繳證照費 500 元。因此合計為 500＋500＋500＝1,500 元，與管理維護公司登記證收費分開。",
+    "explanation": "個人事務或技術服務人員首次核發認可證時，每件應繳認可費 500 元及證照費 500 元；僅補發者只繳證照費 500 元。因此合計為 500＋500＋500＝1,500 元，與管理維護公司登記證收費分開。",
+    "optionExplanations": [
+      "只算首次核發，漏補發費",
+      "誤把補發也加列認可費",
+      "正確：正確區分兩類費目",
+      "把公司登記證收費混入個人認可證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公寓大廈管理服務人管理辦法第 22 條（民國 112/12/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070132&flno=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1741",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1741,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "地方政府為督導轄內公寓大廈管理維護公司，擬抽查該公司的管理業務文件及要求說明。只依管理辦法第 23 條，何者正確？",
+    "options": [
+      "因管理公司登記證是中央核發，地方必然不具任何督導權",
+      "只能經住戶表決通過才得抽查",
+      "只能查繳稅收據，不得命提出相關文件",
+      "地方主管機關應督導，必要時得隨時抽查並命其提供業務文件與說明"
+    ],
+    "answer": 3,
+    "solution": "登記證核發與日常業務督導有各自職權。第 23 條明定地方主管機關應督導其轄區公寓大廈管理維護公司的業務，必要時能抽查並要求提出業務相關文件與說明；不能只因公司由中央核發證照就排除地方職責。",
+    "explanation": "登記證核發與日常業務督導有各自職權。第 23 條明定地方主管機關應督導其轄區公寓大廈管理維護公司的業務，必要時能抽查並要求提出業務相關文件與說明；不能只因公司由中央核發證照就排除地方職責。",
+    "optionExplanations": [
+      "核證層級不等於地方無督導權",
+      "不是此條抽查權的法定前置條件",
+      "資料得及於業務文件與說明",
+      "正確：完整符合地方的督導及必要調查權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公寓大廈管理服務人管理辦法第 23 條（民國 112/12/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070132&flno=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1742",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1742,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "社區想參考管理服務人受僱或受任辦理管理維護事務的法定契約範本，不確定它由誰訂定。依管理辦法第 24 條，何者正確？",
+    "options": [
+      "由中央主管機關定之",
+      "由任一管理維護公司單方公告作全國範本",
+      "由每一公寓大廈的住戶輪流訂定全國範本",
+      "僅由地方法院在發生爭議後製作"
+    ],
+    "answer": 0,
+    "solution": "管理服務人的受僱或受任契約，會涉及服務內容、責任及雙方的安排。管理辦法第 24 條將此種契約範本的訂定交由中央主管機關，並不是各公司或社區可單方以自身契約替代全國的行政範本。",
+    "explanation": "管理服務人的受僱或受任契約，會涉及服務內容、責任及雙方的安排。管理辦法第 24 條將此種契約範本的訂定交由中央主管機關，並不是各公司或社區可單方以自身契約替代全國的行政範本。",
+    "optionExplanations": [
+      "正確：與第 24 條指明的機關一致",
+      "公司可擬自身契約但不是法定範本訂定者",
+      "住戶可議約但不能定全國範本",
+      "不是法院待糾紛發生才提供"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公寓大廈管理服務人管理辦法第 24 條（民國 112/12/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070132&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1743",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1743,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "小型公寓未設管理委員會，由依法選出的管理負責人執行管理，想依法委任有中央認可證的管理服務人員。依《公寓大廈管理條例》第 42 條，何者正確？",
+    "options": [
+      "未組管委會就完全不能委任",
+      "管理負責人屬得委任或僱傭的主體，可依法辦理",
+      "必須由地方公所代為僱用",
+      "只能由任意一位住戶以私人名義聘用全棟人員"
+    ],
+    "answer": 1,
+    "solution": "第 42 條不是只授權管理委員會。它列有管理委員會、管理負責人與區分所有權人會議，得依法委任或僱傭領有證照的公司或管理服務人員。本題管理負責人確實落在法定主體範圍。",
+    "explanation": "第 42 條不是只授權管理委員會。它列有管理委員會、管理負責人與區分所有權人會議，得依法委任或僱傭領有證照的公司或管理服務人員。本題管理負責人確實落在法定主體範圍。",
+    "optionExplanations": [
+      "漏列管理負責人",
+      "正確：正確對應委任主體與證照條件",
+      "公所不是此條委任行為的替代主體",
+      "個別住戶並不因此取得全棟委任權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公寓大廈管理條例第 42 條（民國 111/5/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070118&flno=42"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1744",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1744,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "縣政府籌設公寓大廈爭議事件調處委員會，已有業務主管、資深律師與其他跨領域專家，認為遇到技術案件再找建築師即可，所以委員內不聘建築師。依組織準則第 2 條，何者正確？",
+    "options": [
+      "只須律師，建築師可一直不聘",
+      "有地政業務主管就自動抵充建築師",
+      "應聘一位資深建築師，這是明列的委員組成",
+      "必須由外聘建築師獨任調處"
+    ],
+    "answer": 2,
+    "solution": "組織準則在委員組成中分別列有公寓大廈或建築管理、地政、法規主管，另有資深建築師及資深律師等。建築師是明列的一位委員，不是遇到技術案才偶爾請來列席，亦不能用不同領域的公務主管抵充。",
+    "explanation": "組織準則在委員組成中分別列有公寓大廈或建築管理、地政、法規主管，另有資深建築師及資深律師等。建築師是明列的一位委員，不是遇到技術案才偶爾請來列席，亦不能用不同領域的公務主管抵充。",
+    "optionExplanations": [
+      "法律及建築兩種專業並列",
+      "地政主管另列，不是建築師資格替代",
+      "正確：符合明定的委員專業配置",
+      "規則以委員會組織運作，非單一建築師獨任"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）公寓大廈爭議事件調處委員會組織準則第 2 條（民國 95/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000141&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1745",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1745,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "公寓大廈爭議事件調處委員會要辦理通知、排會及紀錄等幕僚事務。依組織準則第 3 條，幕僚人員應如何配置？",
+    "options": [
+      "委由每案申請人臨時選一位親友辦理",
+      "任一社區保全當然是執行秘書",
+      "主席可把公權力文件交任一住戶代辦",
+      "置執行秘書一人及幹事若干，由地方政府首長就相關業務人員派兼"
+    ],
+    "answer": 3,
+    "solution": "第 3 條將調處委員會的幕僚作業交給一位執行秘書與若干幹事，由直轄市或縣市政府首長從相關業務人員派兼。申請人、個案社區住戶或保全並不是這些委員會幕僚職務的當然人選。",
+    "explanation": "第 3 條將調處委員會的幕僚作業交給一位執行秘書與若干幹事，由直轄市或縣市政府首長從相關業務人員派兼。申請人、個案社區住戶或保全並不是這些委員會幕僚職務的當然人選。",
+    "optionExplanations": [
+      "當事人不能自行決定政府幕僚身分",
+      "工作名稱不會產生委員會秘書身分",
+      "主席無任意指定住戶替代制度",
+      "正確：符合員額種類及派兼機關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）公寓大廈爭議事件調處委員會組織準則第 3 條（民國 95/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000141&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1746",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1746,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "一場公寓大廈調處會議原由主任委員召集，當天他無法出席。僅依調處委員會組織準則第 4 條，會議主席代理應如何安排？",
+    "options": [
+      "由主任委員指定一位委員代理",
+      "由申請人與相對人協議任一人代理",
+      "由承辦收件的行政人員當然代理",
+      "依出席者年資最高者自動代理"
+    ],
+    "answer": 0,
+    "solution": "準則以主任委員召集並任主席為一般程序，主任委員不能出席時，改由其指定一名委員代理。指定權仍有明確主體，不能僅憑赴會先後、出席年資或當事人同意，就讓不符資格者擔任主席。",
+    "explanation": "準則以主任委員召集並任主席為一般程序，主任委員不能出席時，改由其指定一名委員代理。指定權仍有明確主體，不能僅憑赴會先後、出席年資或當事人同意，就讓不符資格者擔任主席。",
+    "optionExplanations": [
+      "正確：符合指定程序及代理人身分",
+      "當事人沒有選主席的權限",
+      "不因收件職務自動成為主席",
+      "準則採指定，不採自動年資次序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）公寓大廈爭議事件調處委員會組織準則第 4 條（民國 95/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000141&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1747",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1747,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "一名以機關代表身分兼任調處委員的人無法出席，由他依法指派代表且已通知委員會。依組織準則第 5 條，該代表在當次會議的權限為何？",
+    "options": [
+      "只能旁聽，不能算出席",
+      "列入出席人數，且得發言及表決",
+      "可發言，但不算出席且不能表決",
+      "可列出席人數，但絕對不能表決"
+    ],
+    "answer": 1,
+    "solution": "準則原則要求委員親自出席，但機關代表兼任委員有明文例外，可在無法親到時指派代表並通知。依法到場的指派代表會列入出席人數，也有參與發言及表決的地位，不是列席的觀察人員。",
+    "explanation": "準則原則要求委員親自出席，但機關代表兼任委員有明文例外，可在無法親到時指派代表並通知。依法到場的指派代表會列入出席人數，也有參與發言及表決的地位，不是列席的觀察人員。",
+    "optionExplanations": [
+      "代表不是旁聽身分",
+      "正確：計入人數與兩種參與權均正確",
+      "漏計法定出席身分及表決權",
+      "準則明許指派代表參與表決"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）公寓大廈爭議事件調處委員會組織準則第 5 條（民國 95/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000141&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1748",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1748,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "公寓大廈爭議調處委員與其中一方有應依法檢查是否迴避的關係。只問組織準則第 6 條指明的迴避依據，何者正確？",
+    "options": [
+      "由物業公司自行訂的規約取代一切",
+      "只有民法繼承篇適用",
+      "依行政程序法第 32 條及第 33 條規定迴避",
+      "以會議主席口頭默許完全代替迴避審查"
+    ],
+    "answer": 2,
+    "solution": "調處委員的利益衝突並不是由個別管理公司臨時制定標準。第 6 條明確援用行政程序法第三十二條及第三十三條，適用迴避制度。本題只問法源，不代替對具體關係依兩條作事實與法律認定。",
+    "explanation": "調處委員的利益衝突並不是由個別管理公司臨時制定標準。第 6 條明確援用行政程序法第三十二條及第三十三條，適用迴避制度。本題只問法源，不代替對具體關係依兩條作事實與法律認定。",
+    "optionExplanations": [
+      "私部門規約無法取代公法迴避制度",
+      "並非以民法繼承規定為依據",
+      "正確：與準則援用的兩條相符",
+      "主席默許不是法定迴避程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）公寓大廈爭議事件調處委員會組織準則第 6 條（民國 95/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000141&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1749",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1749,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "共用部分使用爭議交由地方公寓大廈調處委員會開會，承辦擬只讀書面且不通知兩方。就組織準則第 7 條，何者合適？",
+    "options": [
+      "只要已有照片就可不通知兩方",
+      "任何案件都必須先現勘，不必聽當事人",
+      "只通知管理公司，不必通知爭議當事人",
+      "應通知當事人列席陳述意見；得視需要現勘或邀相關單位列席"
+    ],
+    "answer": 3,
+    "solution": "第 7 條把當事人陳述與補充調查的義務程度分開。開會應通知當事人列席陳述；是否現勘或另邀相關機關、管理組織代表，依個案需要決定。現場照片可能有助於釐清，但不能代替通知當事人。",
+    "explanation": "第 7 條把當事人陳述與補充調查的義務程度分開。開會應通知當事人列席陳述；是否現勘或另邀相關機關、管理組織代表，依個案需要決定。現場照片可能有助於釐清，但不能代替通知當事人。",
+    "optionExplanations": [
+      "影像資料不能解除通知義務",
+      "現勘是得依需要，並非一律先行",
+      "管理公司列席不取代通知當事人",
+      "正確：「應」通知與「得」現勘均用對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）公寓大廈爭議事件調處委員會組織準則第 7 條（民國 95/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000141&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1750",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1750,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "相同公寓大廈管理爭議已由一方訴請法院，仍在審理中且尚無判決，另一方想就相同事項另申請地方調處。只依調處委員會組織準則第 8 條，應如何處理？",
+    "options": [
+      "應不予調處，已在法院審理中即屬列明情況",
+      "必須等判決確定才不得調處，審理中應受理",
+      "由當事人自行驗證同意後就一定能調處",
+      "應強制委員會先代替法院判決"
+    ],
+    "answer": 0,
+    "solution": "第 8 條不予調處的列舉事由包含已訴請法院審理中的案件，也包括經法院和解、調解或判決確定的情形。題目雖尚未有判決，法院已開始審理，所以仍屬條文明列應不予調處的事由。",
+    "explanation": "第 8 條不予調處的列舉事由包含已訴請法院審理中的案件，也包括經法院和解、調解或判決確定的情形。題目雖尚未有判決，法院已開始審理，所以仍屬條文明列應不予調處的事由。",
+    "optionExplanations": [
+      "正確：審理中本身即為明文事由",
+      "不須等判決確定才適用",
+      "當事人意願不排除組織準則的明文",
+      "地方調處不是法院判決的替代機關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）公寓大廈爭議事件調處委員會組織準則第 8 條（民國 95/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000141&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1751",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1751,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "公寓大廈爭議調處申請人接到證明文件補正通知，第 12 日只補一項，到第 15 日仍未完整補齊。只依組織準則第 8 條，何者正確？",
+    "options": [
+      "只要在期限內交任何一份資料，就必須調處",
+      "接到通知起十五日內未完全補正，應不予調處",
+      "未補全須再給一輪固定三十日",
+      "十五日從第一次擬申請但未送件時起算"
+    ],
+    "answer": 1,
+    "solution": "規則不只要求有提出補件的動作，還要求從接到補正通知書之日起十五日內，把指定事項補正完整。部分補件雖發生於期間內，期滿仍漏補，就落入未依補正事項完全補正的應不予調處事由。",
+    "explanation": "規則不只要求有提出補件的動作，還要求從接到補正通知書之日起十五日內，把指定事項補正完整。部分補件雖發生於期間內，期滿仍漏補，就落入未依補正事項完全補正的應不予調處事由。",
+    "optionExplanations": [
+      "有補件不代表完全補正",
+      "正確：期限、起點與法律效果皆符合",
+      "未規定必須再次給三十日",
+      "起算點為接到補正通知書"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）公寓大廈爭議事件調處委員會組織準則第 8 條（民國 95/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000141&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1752",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1752,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "雙方完成地方公寓大廈調處程序，委員會須留下正式紀錄。依組織準則第 9 條，應如何處理？",
+    "options": [
+      "只有調處成功才需要紀錄",
+      "當日口頭告知即不必發文",
+      "調處後十日內作成調處紀錄，並以書面通知當事人",
+      "三個月內才需在社區布告欄公告"
+    ],
+    "answer": 2,
+    "solution": "調處紀錄是程序完成後用以證明處理情形及使當事人知悉結果的文件。依第 9 條，委員會須在調處後十日內作成調處紀錄，並以書面通知當事人。題目未給成功與否，這不是免做紀錄的區別。",
+    "explanation": "調處紀錄是程序完成後用以證明處理情形及使當事人知悉結果的文件。依第 9 條，委員會須在調處後十日內作成調處紀錄，並以書面通知當事人。題目未給成功與否，這不是免做紀錄的區別。",
+    "optionExplanations": [
+      "條文未限定只有成功才做",
+      "口頭不符合書面通知要求",
+      "正確：符合時限、紀錄與通知方式",
+      "時限及通知方法均不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）公寓大廈爭議事件調處委員會組織準則第 9 條（民國 95/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000141&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1753",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1753,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓大廈管理服務與爭議調處",
+    "question": "地方公寓大廈爭議事件調處委員會完成文書準備對外行文。依組織準則第 12 條，應採哪個名義？",
+    "options": [
+      "申請住戶的私人名義",
+      "社區管理公司名義",
+      "任何受聘委員的事務所名義",
+      "直轄市或縣市政府名義"
+    ],
+    "answer": 3,
+    "solution": "委員會雖負責公寓大廈爭議調處，對外行文仍依組織準則第 12 條使用直轄市或縣市政府名義。這跟承辦人、當事人或受聘專家屬於何機關或團體不同，不能以其私人或公司抬頭取代。",
+    "explanation": "委員會雖負責公寓大廈爭議調處，對外行文仍依組織準則第 12 條使用直轄市或縣市政府名義。這跟承辦人、當事人或受聘專家屬於何機關或團體不同，不能以其私人或公司抬頭取代。",
+    "optionExplanations": [
+      "申請住戶是當事人，不是發文機關",
+      "管理公司不是委員會的法定行文者",
+      "委員事務所不能取代政府名義",
+      "正確：正確識別對外機關名義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）公寓大廈爭議事件調處委員會組織準則第 12 條（民國 95/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000141&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1475",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1475,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梯段兩種載重分母",
+    "question": "教學樓梯斜長 5 m、水平展開 4 m、寬 1.2 m。面層重量題定依斜面面積計 0.8 kN/m²，使用荷載另依水平投影計 3.0 kN/m²。只求兩項合計總竪力。",
+    "options": [
+      "18.24 kN",
+      "19.2 kN",
+      "22.8 kN",
+      "14.4 kN"
+    ],
+    "answer": 1,
+    "solution": "面層依斜面 5×1.2＝6.0 m² 計 4.8 kN；使用荷載依水平投影 4×1.2＝4.8 m² 計 14.4 kN，合計 19.2 kN。兩者同為面荷載，分母指定的面不同，須各自轉成總力再相加。",
+    "explanation": "面層依斜面 5×1.2＝6.0 m² 計 4.8 kN；使用荷載依水平投影 4×1.2＝4.8 m² 計 14.4 kN，合計 19.2 kN。兩者同為面荷載，分母指定的面不同，須各自轉成總力再相加。",
+    "optionExplanations": [
+      "混用同一面積來換算兩種定義的荷載。",
+      "正確：以各自指定面為分母換算，再把竪力相加。",
+      "兩種荷載都按實際斜面面積，會多計使用荷載。",
+      "只計使用荷載，沒有加面層重量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IGNOU：鋼筋混凝土梯板與平台的配筋細部教材",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/28753/1/Unit-3.pdf#page=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1476",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1476,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梯段斜腰板的自重",
+    "question": "教學 RC 梯段只計斜腰板，不含踏階三角部分。題定板厚 150 mm 沿斜面法向量測，斜長 4.5 m、梯寬 1.0 m，材料體積重 24 kN/m³。腰板自重多少？",
+    "options": [
+      "16.2 kN",
+      "24.0 kN",
+      "28.8 kN",
+      "13.5 kN"
+    ],
+    "answer": 0,
+    "solution": "斜腰板的體積是沿斜面面積乘其法向厚度，即 4.5×1.0×0.15＝0.675 m³。乘體積重 24 kN/m³ 得 16.2 kN。這與以平面投影定義的活載不同，本題只算斜板本身。",
+    "explanation": "斜腰板的體積是沿斜面面積乘其法向厚度，即 4.5×1.0×0.15＝0.675 m³。乘體積重 24 kN/m³ 得 16.2 kN。這與以平面投影定義的活載不同，本題只算斜板本身。",
+    "optionExplanations": [
+      "正確：斜面面積與垂直於該面方向的厚度配對。",
+      "單獨抄體積重的數字，不是總荷重。",
+      "把題目未包括的其他材料或成分加入。",
+      "用較短水平長代替斜長，會低估體積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IIT Tirupati：鋼筋混凝土梯段與斜腰板構造圖",
+        "url": "https://files.iittp.ac.in/pdfs/tenders/2024/NIT003_Drawings.pdf#page=42"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1477",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1477,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梯段踏階的增量自重",
+    "question": "題定有 10 個完全一樣的實心三角填階，皆位於斜腰板以外；每階沿梯向水平投影長 0.28 m、直角豎邊 0.16 m、梯寬 1.25 m。以體積重 24 kN/m³ 計這些填階合計自重。",
+    "options": [
+      "10.75 kN",
+      "13.44 kN",
+      "3.36 kN",
+      "6.72 kN"
+    ],
+    "answer": 3,
+    "solution": "單階垂直剖面面積為 0.28×0.16/2＝0.0224 m²，乘寬 1.25 m 與 10 階後，體積 0.28 m³。再乘體積重 24 可得 6.72 kN；題設只算腰板以外的實心三角部分。",
+    "explanation": "單階垂直剖面面積為 0.28×0.16/2＝0.0224 m²，乘寬 1.25 m 與 10 階後，體積 0.28 m³。再乘體積重 24 可得 6.72 kN；題設只算腰板以外的實心三角部分。",
+    "optionExplanations": [
+      "未以題給幾何的正確斷面與階數計算。",
+      "把三角形當作完整矩形。",
+      "將三角剖面已除二的結果再除一次。",
+      "正確：用每階三角剖面乘寬、階數，再由體積換算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IIT Tirupati：鋼筋混凝土梯段與斜腰板構造圖",
+        "url": "https://files.iittp.ac.in/pdfs/tenders/2024/NIT003_Drawings.pdf#page=42"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1478",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1478,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梯段支反力的取矩距",
+    "question": "斜梯模型左、右支承水平距 4 m，兩者相差高度 3 m。左端水平反力為零，右端只向上反力。某一竪向荷重 15 kN 距左端沿斜梯長 3.0 m（梯段斜長 5 m）。右端竪向反力為何？",
+    "options": [
+      "15.0 kN",
+      "5.4 kN",
+      "9.0 kN",
+      "11.25 kN"
+    ],
+    "answer": 2,
+    "solution": "荷重方向竪直，至左端的垂直力臂是水平距 3×4/5＝2.4 m。以左端取矩，右反力乘水平距 4 m 平衡 15×2.4，故得 9 kN。可以用斜距比，但分子和分母必須一致。",
+    "explanation": "荷重方向竪直，至左端的垂直力臂是水平距 3×4/5＝2.4 m。以左端取矩，右反力乘水平距 4 m 平衡 15×2.4，故得 9 kN。可以用斜距比，但分子和分母必須一致。",
+    "optionExplanations": [
+      "荷重不在右端，左端仍分擔反力。",
+      "2.4 m 再進一步縮小會低估力距。",
+      "正確：用同一幾何基準且取力的垂直力臂。",
+      "用 3 m 斜距與 4 m 水平臂混配。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Design Guide 34：鋼樓梯構件與結構支承技術",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?productid=1390"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1479",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1479,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梯段斜向剪力分解",
+    "question": "斜梯梁上升角為 30°。截面從下端向上定局部軸線，已知該截面內力在全域只有 20 kN 竪向分量。只比較相對斜梯的軸向和垂直於梯軸的分量大小，何者正確？",
+    "options": [
+      "軸向 20、垂直 20 kN",
+      "軸向 10、垂直約 17.3 kN",
+      "軸向約 17.3、垂直 10 kN",
+      "軸向 0、垂直 20 kN"
+    ],
+    "answer": 1,
+    "solution": "斜梁軸線和水平夾 30°，竪向力沿斜梁軸的投影為 20 sin30°＝10 kN，垂直梯軸的投影為 20 cos30°≈17.3 kN。以全域竪向力作題定輸入，不能把整個力直接當局部剪力。",
+    "explanation": "斜梁軸線和水平夾 30°，竪向力沿斜梁軸的投影為 20 sin30°＝10 kN，垂直梯軸的投影為 20 cos30°≈17.3 kN。以全域竪向力作題定輸入，不能把整個力直接當局部剪力。",
+    "optionExplanations": [
+      "兩個分量不可能各等於非對齊合力的全量。",
+      "正確：先釐清參考軸，再取所需的正交分量。",
+      "用水平與竪向的角度定義對反。",
+      "斜軸並不與竪力完全垂直。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Design Guide 34：鋼樓梯構件與結構支承技術",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?productid=1390"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1480",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1480,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梯段支承線的幾何收斂",
+    "question": "一跑既有鋼梯在新教學模型中作水平平面投影。兩梯梁中心線在下端橫距 1,200 mm，在上端橫距 1,176 mm，兩端之間線性收斂。若每一踏板連到兩梁中心，位於從下端量起五分之一的踏板，正確的兩接點中心距約多少？",
+    "options": [
+      "1,195.2 mm",
+      "1,200.0 mm",
+      "1,180.8 mm",
+      "1,188.0 mm"
+    ],
+    "answer": 0,
+    "solution": "從下端到上端的總橫距減量是 24 mm。五分之一處按題定線性變化，減量是 4.8 mm，所以該踏板兩支承中心距為 1,200－4.8＝1,195.2 mm。整跑梯段不可用固定一個平均寬度描述所有踏板的支承距離。",
+    "explanation": "從下端到上端的總橫距減量是 24 mm。五分之一處按題定線性變化，減量是 4.8 mm，所以該踏板兩支承中心距為 1,200－4.8＝1,195.2 mm。整跑梯段不可用固定一個平均寬度描述所有踏板的支承距離。",
+    "optionExplanations": [
+      "正確：將總減量依踏板所在位置線性分配。",
+      "只取下端尺寸，未納入題定收斂。",
+      "相當於用總長的五分之四而非五分之一。",
+      "這是梯段中點的支承中心距。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Design Guide 34：鋼樓梯構件與結構支承技術",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?productid=1390"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1481",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1481,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "轉折平台的受力邊界",
+    "question": "一跑樓梯自下樓板連到平台，平台再與下一跑相接。建築平面沒有顯示平台底下任何梁或牆。若有人因此在每個梯段末端都畫獨立簡支，下一步最合理的是？",
+    "options": [
+      "畫水平平台線就等於畫出可達基礎的力路",
+      "平台只要是水平即可當地基支承",
+      "確認平台如何連到真正支承，及平台與梯段是連續還是分離接合",
+      "兩跑轉折角不同必有一跑反力為零"
+    ],
+    "answer": 2,
+    "solution": "幾何轉折點並不等於有外部支承，平台反力須能傳到實體承載構件。應讀相關剖面與結構圖，辨認兩梯段是與平台連續、各自落座或有其他框架支撐，避免在圖形轉折處臆設節點支承。",
+    "explanation": "幾何轉折點並不等於有外部支承，平台反力須能傳到實體承載構件。應讀相關剖面與結構圖，辨認兩梯段是與平台連續、各自落座或有其他框架支撐，避免在圖形轉折處臆設節點支承。",
+    "optionExplanations": [
+      "平台線不能回答它如何支撐。",
+      "水平幾何不能提供外部反力。",
+      "正確：先查清楚構件連接及反力的去處。",
+      "梯段轉向不會使竪向荷載自行消失。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IGNOU：鋼筋混凝土梯板與平台的配筋細部教材",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/28753/1/Unit-3.pdf#page=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1482",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1482,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梯段的模型邊界",
+    "question": "兩座外觀相同的樓梯中，甲為梯板與平台一體澆置，有與題定連續模型對應的配筋；乙為獨立預鑄梯段，明確採可自由轉動的落座模型。哪項敘述正確？",
+    "options": [
+      "兩梯段的兩端始終都是無彎矩簡支",
+      "兩梯段因皆連至平台，所以端部完全固定",
+      "有混凝土就能直接認列任意方向的端力",
+      "只憑外觀不宜用同端彎矩條件，應根據實際接合與題定模型"
+    ],
+    "answer": 3,
+    "solution": "梯段端部的相對轉動與內力傳遞取決於配筋、接面及實際模型。題設甲與乙的端部相容條件不同，即使外輪廓相同也不能一律使用同種彎矩邊界；本題只辨認模型條件，不對實際設計背書。",
+    "explanation": "梯段端部的相對轉動與內力傳遞取決於配筋、接面及實際模型。題設甲與乙的端部相容條件不同，即使外輪廓相同也不能一律使用同種彎矩邊界；本題只辨認模型條件，不對實際設計背書。",
+    "optionExplanations": [
+      "甲具有題定連續彎曲路徑，不必然是簡支。",
+      "乙明示可自由轉動，不能直接當固定端。",
+      "材質不能單獨確立任意方向的傳力途徑。",
+      "正確：以相接構造和轉動自由度決定端部模型。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IGNOU：鋼筋混凝土梯板與平台的配筋細部教材",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/28753/1/Unit-3.pdf#page=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1483",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1483,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梯段落座的開合區分",
+    "question": "某教學梯端向縫內移為正；初始開合淨縫 25 mm。題定向正最大移動 28 mm、向負最大移動 40 mm。只問哪個時點可能先碰到原縫對側的擋面，不考慮其他構件。何者正確？",
+    "options": [
+      "正向時，因 28 mm 超過閉合淨縫",
+      "負向時，因 40 mm 大於 28 mm",
+      "兩方向都會撞原縫對側，因取絕對值都超過 25 mm",
+      "兩方向都不會，因最大位移的平均不超過 40 mm"
+    ],
+    "answer": 0,
+    "solution": "題定正向才會縮小這一道縫，正峰值 28 mm 超過原 25 mm，因此正向有接觸可能。負向反而打開原縫，雖位移幅值較大，不能用同一條「撞擋面」判準；它要另對照落座剩餘長度。",
+    "explanation": "題定正向才會縮小這一道縫，正峰值 28 mm 超過原 25 mm，因此正向有接觸可能。負向反而打開原縫，雖位移幅值較大，不能用同一條「撞擋面」判準；它要另對照落座剩餘長度。",
+    "optionExplanations": [
+      "正確：有號位移須對到對應的幾何邊界。",
+      "負向運動打開這道縫，不是撞此擋面。",
+      "兩邊的機制不同，不能只比較絕對值。",
+      "平均極值不能回答哪一方向的間隙耗盡。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE：樓梯端部落座及相對位移查核技術提醒",
+        "url": "https://www.building.govt.nz/building-code-compliance/d-access/d1-access-routes/practice-advisory-13-egress-stairs-earthquake-checks-needed-for-some"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1484",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1484,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梯段落座餘量的差值",
+    "question": "題定試模樓梯落座有效長 90 mm，以同一落座軸計，正向允許面往外滑動 38 mm，量測另發現外緣原已有 12 mm 無法實際承壓。單看最不利向外位移後的有效長度，為多少？",
+    "options": [
+      "52 mm",
+      "64 mm",
+      "116 mm",
+      "40 mm"
+    ],
+    "answer": 3,
+    "solution": "從初始圖定有效長度扣除既有無法承壓的外緣 12 mm，再扣向外滑動 38 mm，餘長為 90－12－38＝40 mm。此只算題定幾何的剩餘接觸長，不等同安全驗證或規範門檻。",
+    "explanation": "從初始圖定有效長度扣除既有無法承壓的外緣 12 mm，再扣向外滑動 38 mm，餘長為 90－12－38＝40 mm。此只算題定幾何的剩餘接觸長，不等同安全驗證或規範門檻。",
+    "optionExplanations": [
+      "只扣向外滑動，漏扣已有無效區。",
+      "與所給兩個扣除量的合計不符。",
+      "向外移會減少重疊，不是增加。",
+      "正確：兩項都減少剩餘有效落座。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE：樓梯端部落座及相對位移查核技術提醒",
+        "url": "https://www.building.govt.nz/building-code-compliance/d-access/d1-access-routes/practice-advisory-13-egress-stairs-earthquake-checks-needed-for-some"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1485",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1485,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梯段與相鄰樓層的相對量",
+    "question": "同一地震歷時點的兩平台全域水平位移分別為 (+28,−6) 和 (+12,+14) mm。梯段軸線在平面往 x 正向，模型下端以第二值作基準。題定只問上端相對下端的梯軸向和橫向位移。何者正確？",
+    "options": [
+      "(+28,−6) mm",
+      "(+16,−20) mm",
+      "(+40,+8) mm",
+      "(−16,+20) mm"
+    ],
+    "answer": 1,
+    "solution": "上端相對於下端，須將上端全域向量減去同一時點下端的向量，得到 (28－12,−6－14)＝(+16,−20) mm。梯軸在 x 正向，所以兩分量可以直接對應，不應錯拿一個平台的全域讀值作梯段的需求。",
+    "explanation": "上端相對於下端，須將上端全域向量減去同一時點下端的向量，得到 (28－12,−6－14)＝(+16,−20) mm。梯軸在 x 正向，所以兩分量可以直接對應，不應錯拿一個平台的全域讀值作梯段的需求。",
+    "optionExplanations": [
+      "只使用上端，此值包含兩樓層共同移動的部分。",
+      "正確：按同步的帶號向量作差。",
+      "把上下平台相加，沒有得到相對移動。",
+      "這是下端相對上端，順序反了。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE：樓梯等次構件的受力和位移查核",
+        "url": "https://www.building.govt.nz/building-code-compliance/b-stability/b1-structure/practice-advisory-20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1486",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1486,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梯段落座的未指定方向",
+    "question": "樓梯滑動端的縱向位移額度已核對，模型另一工況有垂直梯軸的樓層相對移動。文件沒有交代該方向的承座淨距與約束。哪項判斷精確？",
+    "options": [
+      "橫向需求可以直接設定為零",
+      "縱向驗證足夠，能替代橫向所有條件",
+      "應分別核對橫向位移、剩餘接觸與傳力，不能只看縱向",
+      "只要有水平滑動設計，所有水平方向均無限制，也不再承豎力"
+    ],
+    "answer": 2,
+    "solution": "一個方向允許多少滑動取決於該方向的幾何與連接，並不能自動推知另一方向的淨距或剩餘支承。按題給的實際工況，應獨立核對橫向移動後的接觸及約束；豎向承托也不是由水平可移動性取代。",
+    "explanation": "一個方向允許多少滑動取決於該方向的幾何與連接，並不能自動推知另一方向的淨距或剩餘支承。按題給的實際工況，應獨立核對橫向移動後的接觸及約束；豎向承托也不是由水平可移動性取代。",
+    "optionExplanations": [
+      "缺少資料不是需求等於零。",
+      "資料的方向適用性有限。",
+      "正確：依每個實際運動方向核對相關邊界。",
+      "滑動方向和豎向支承是不同自由度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE：樓梯等次構件的受力和位移查核",
+        "url": "https://www.building.govt.nz/building-code-compliance/b-stability/b1-structure/practice-advisory-20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1487",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1487,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梯段接縫的隱蔽阻擋",
+    "question": "樓梯滑動端完成後，石材收邊與牆面的可見縫仍存在；底下構造照片卻顯示一段剛性墊材跨到兩側。最合理的查核優先順序？",
+    "options": [
+      "剛性墊材位於看不到的地方就不能傳水平力",
+      "把內部未查明的區域先填成零力即可驗收",
+      "只要從外側看有縫，就確認滑動全程不受阻",
+      "核對看不見的內部作法是否侵入滑動區並重畫實際接觸邊界"
+    ],
+    "answer": 3,
+    "solution": "可見的飾面縫只是最外層幾何，內部剛性填件仍可能在滑動路徑上提早接觸，改變原設計的位移淨距及受力。在解讀現況前應辨認內部構造、位置及運動方向，不宜用外觀替代力學條件。",
+    "explanation": "可見的飾面縫只是最外層幾何，內部剛性填件仍可能在滑動路徑上提早接觸，改變原設計的位移淨距及受力。在解讀現況前應辨認內部構造、位置及運動方向，不宜用外觀替代力學條件。",
+    "optionExplanations": [
+      "是否可見與是否能傳力無關。",
+      "未知界面不能無依據地視為無力。",
+      "可見縫不涵蓋所有隱蔽的限位構造。",
+      "正確：實際互相接觸的位置才決定位移條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE：樓梯端部落座及相對位移查核技術提醒",
+        "url": "https://www.building.govt.nz/building-code-compliance/d-access/d1-access-routes/practice-advisory-13-egress-stairs-earthquake-checks-needed-for-some"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1488",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1488,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓梯支承的先後加載",
+    "question": "一跑鋼梯在運送模型以兩個中間臨時托架支承；裝到樓層後只在上下端落座。模型擬直接採同一張竪向反力和彎矩圖。何者較精確？",
+    "options": [
+      "有固定截面幾何即可省略兩階段的支承",
+      "兩階段重量相同，未必有相同力圖，應依實際支承位置分開建模",
+      "重量相同即能沿用原彎矩圖",
+      "安裝後荷重竪直，運送時自重必然相反"
+    ],
+    "answer": 1,
+    "solution": "外部反力與彎矩分布不只由自重支配，也取決於支承位置和自由度。中間托架常留下支點外的懸出段；端部落座則跨度及反力線都改變，因此須分階段辨認力路，而非套同一圖。",
+    "explanation": "外部反力與彎矩分布不只由自重支配，也取決於支承位置和自由度。中間托架常留下支點外的懸出段；端部落座則跨度及反力線都改變，因此須分階段辨認力路，而非套同一圖。",
+    "optionExplanations": [
+      "斷面只是一項輸入，不能替代邊界條件。",
+      "正確：相同重量不會抵銷支承位置變更的影響。",
+      "彎矩沿梯長的分布會隨受力邊界不同。",
+      "兩階段自重都向下，差在支點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Design Guide 34：鋼樓梯構件與結構支承技術",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?productid=1390"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1489",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1489,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓梯平台的內力混讀",
+    "question": "兩跑梯段的端反力都落在同一中間平台梁，但一跑位在梁的左翼側，另一跑位在右翼側。反力資料只列合計竪力 42 kN，不列各自位置。若要檢核平台梁的扭轉需求，還需什麼？",
+    "options": [
+      "左右各有一跑表示兩個反力一定相同且抵銷",
+      "只需 42 kN，即可確定扭矩大小與方向",
+      "需知道每一作用力相對梁抗扭參考軸的有號力臂和分配",
+      "把兩跑梯寬相加即可知道梁扭矩"
+    ],
+    "answer": 2,
+    "solution": "平台梁的扭轉與每道反力相對抗扭參考軸的偏心有關。即使都向下，左右兩側可能形成反向扭矩，但是否抵銷取決於各反力及其垂直力臂。只有合計竪力不足以定位淨扭矩。",
+    "explanation": "平台梁的扭轉與每道反力相對抗扭參考軸的偏心有關。即使都向下，左右兩側可能形成反向扭矩，但是否抵銷取決於各反力及其垂直力臂。只有合計竪力不足以定位淨扭矩。",
+    "optionExplanations": [
+      "力及力臂均未知，不能由左右有梯就宣告抵銷。",
+      "沒有力臂及分配就推不出扭矩。",
+      "正確：使用各力的有號偏心矩求和。",
+      "梯寬未必就是力線相對梁的偏心。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Design Guide 34：鋼樓梯構件與結構支承技術",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?productid=1390"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1490",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1490,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓梯兩跑的分期荷重",
+    "question": "平台直接支承兩跑梯段，本次試驗甲跑給平台 18 kN，乙跑已就位但尚有臨時架承去其原設計 24 kN 反力的一半。平台同時有自重 6 kN。現時已傳入平台的竪向合力是多少？",
+    "options": [
+      "36 kN",
+      "42 kN",
+      "48 kN",
+      "30 kN"
+    ],
+    "answer": 0,
+    "solution": "這一施工階段甲傳 18 kN，乙只傳 24/2＝12 kN，另加入平台自重 6 kN，所以已到平台的合力為 36 kN。未卸除的臨時架仍有自己的力路，不能把乙終局反力全部算入平台。",
+    "explanation": "這一施工階段甲傳 18 kN，乙只傳 24/2＝12 kN，另加入平台自重 6 kN，所以已到平台的合力為 36 kN。未卸除的臨時架仍有自己的力路，不能把乙終局反力全部算入平台。",
+    "optionExplanations": [
+      "正確：按工序計算已入平台的分擔及平台重量。",
+      "不對應臨時架的半數分擔。",
+      "相當於已把乙的終局反力全部計入。",
+      "只計梯段已傳的 30 kN，漏平台自重。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IGNOU：鋼筋混凝土梯板與平台的配筋細部教材",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/28753/1/Unit-3.pdf#page=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1491",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1491,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓梯振動的勁度比對",
+    "question": "兩個教學梯段在相同單自由度近似採同一有效振動質量。乙加裝構件後，題定只使該振型的剛度成為甲的 1.44 倍，阻尼不計。其自然頻率比 f乙/f甲 為何？",
+    "options": [
+      "2.07",
+      "1.20",
+      "1.44",
+      "0.83"
+    ],
+    "answer": 1,
+    "solution": "同一有效質量下，簡化自然頻率與剛度平方根成正比；直接以 √1.44 得 1.20。這描述頻率移動，不單獨證明樓梯在任何踩踏下的振幅一定下降。",
+    "explanation": "同一有效質量下，簡化自然頻率與剛度平方根成正比；直接以 √1.44 得 1.20。這描述頻率移動，不單獨證明樓梯在任何踩踏下的振幅一定下降。",
+    "optionExplanations": [
+      "把 1.44 再平方，與題定關係相反。",
+      "正確：頻率比應取勁度比例平方根。",
+      "直接把剛度比當頻率比，少了開方。",
+      "把兩個頻率比前後倒置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC：鋼結構建築樓梯振動技術說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/facts-for-steel-buildings-5-vibrations.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1492",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1492,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓梯振動的扶手拘束",
+    "question": "相同重量的鋼樓梯樣式，甲的側扶手有連續且可傳力的貼接，乙以鬆配裝飾點固定且沒有剛度佐證。若比較振動模型的柔度，何項最有根據？",
+    "options": [
+      "扶手只要存在就可一律視剛性支撐",
+      "扶手不是主要重力梁，因此有證據也不能納入剛度",
+      "各按已證實的扶手與梯梁共同作用建模，而非依外觀相同就輸入同剛度",
+      "同重量表示扶手連接對模態沒有任何影響"
+    ],
+    "answer": 2,
+    "solution": "樓梯振動與可能共同提供側或竪向剛度的細部有關。扶手若有足夠連接且能和梯梁相容變形，可能影響模型；若僅裝飾定位則不宜直接認列同一剛度。兩者外觀與質量相符，不代表連接剛度相同。",
+    "explanation": "樓梯振動與可能共同提供側或竪向剛度的細部有關。扶手若有足夠連接且能和梯梁相容變形，可能影響模型；若僅裝飾定位則不宜直接認列同一剛度。兩者外觀與質量相符，不代表連接剛度相同。",
+    "optionExplanations": [
+      "連接有差異，不能一律當剛性或無鬆動。",
+      "非主要重力梁也可能在特定振型參與剛度。",
+      "正確：以實物連接與作用方向決定是否共同參與。",
+      "質量相同不排除空間剛度不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC：鋼結構建築樓梯振動技術說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/facts-for-steel-buildings-5-vibrations.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1493",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1493,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓梯振動的加速度比較",
+    "question": "兩場梯段測試有近似單頻的正弦位移。最大位移幅度相同，乙主頻 6 Hz、甲 4 Hz。只問加速度振幅比乙／甲。何者正確？",
+    "options": [
+      "0.67",
+      "相同",
+      "1.50",
+      "2.25"
+    ],
+    "answer": 3,
+    "solution": "正弦位移 x＝X sin(2πft) 連續微分兩次後，加速度幅度為 (2πf)²X。位移幅度相同時，比例只看頻率平方，(6/4)²＝2.25。相同最大可見位移不表示人感到的加速度相同。",
+    "explanation": "正弦位移 x＝X sin(2πft) 連續微分兩次後，加速度幅度為 (2πf)²X。位移幅度相同時，比例只看頻率平方，(6/4)²＝2.25。相同最大可見位移不表示人感到的加速度相同。",
+    "optionExplanations": [
+      "這是 4/6 的未開方比例且方向相反。",
+      "頻率不同會改變加速度。",
+      "只用頻率的一次比例。",
+      "正確：由同位移幅度下的頻率平方關係求得。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC：鋼結構建築樓梯振動技術說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/facts-for-steel-buildings-5-vibrations.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1494",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1494,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓梯振動的方向輸出",
+    "question": "同一樓梯同距測點甲記錄鉛直加速度，乙只記錄橫向加速度，而且圖紙把兩者以 mg 標示。若目標是比較鉛直方向的服務反應，應怎麼處理？",
+    "options": [
+      "先統一感測器方向與測點機制；不能用橫向結果代換鉛直",
+      "以兩分量絕對值相加視為同期鉛直峰",
+      "將乙波形畫得較細就可排除方向問題",
+      "兩者同單位就能直接代表鉛直反應"
+    ],
+    "answer": 0,
+    "solution": "感測器的讀值對應其測軸，鉛直與橫向加速度可能來自不同振動變形。同一單位不改變方向。若須比較鉛直服務性，應使用對應鉛直的紀錄並核對方向轉換和測點，不能把異向讀值列為同一量。",
+    "explanation": "感測器的讀值對應其測軸，鉛直與橫向加速度可能來自不同振動變形。同一單位不改變方向。若須比較鉛直服務性，應使用對應鉛直的紀錄並核對方向轉換和測點，不能把異向讀值列為同一量。",
+    "optionExplanations": [
+      "正確：比較前先對準方向與量測位置。",
+      "合成向量也不是鉛直分量，且未必同期。",
+      "繪圖線寬不會改變感測器軸。",
+      "同單位不能消除坐標差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC：鋼結構建築樓梯振動技術說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/facts-for-steel-buildings-5-vibrations.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1495",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1495,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梯段剪力圖的載重區辨識",
+    "question": "斜樓梯梁以相同水平全域坐標繪圖。題定同一竪載在踏階區沿投影每米 8 kN、平台區每米 4 kN，兩區都是連續均布。忽略界面處的集中力，只問全域竪向剪力圖在轉折點的變化。",
+    "options": [
+      "因梯段改水平，剪力整段皆歸零",
+      "只有彎矩改變，剪力斜率在兩區永遠相同",
+      "剪力值連續，但圖的斜率依荷載強度改變",
+      "剪力在轉折點必跳 4 kN"
+    ],
+    "answer": 2,
+    "solution": "在同一全域方向下，剪力變化率與分布荷載強度相對應。兩區的分布荷載不同，使剪力圖斜率改變；轉折點未施加集中竪力，所以全域竪向剪力不因幾何折角自動產生有限跳量。",
+    "explanation": "在同一全域方向下，剪力變化率與分布荷載強度相對應。兩區的分布荷載不同，使剪力圖斜率改變；轉折點未施加集中竪力，所以全域竪向剪力不因幾何折角自動產生有限跳量。",
+    "optionExplanations": [
+      "變成水平平台並不令先前的剪力消失。",
+      "分布荷載強度不同，剪力斜率也應不同。",
+      "正確：分布強度改變的是斜率，非立即跳躍。",
+      "要有集中力才會在竪剪力圖造成指定跳量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IGNOU：鋼筋混凝土梯板與平台的配筋細部教材",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/28753/1/Unit-3.pdf#page=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1496",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1496,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓梯牆與梯段交界",
+    "question": "試驗模型踏步由兩側梯梁支承。完工後其中一側梯梁新增貼牆縫填料，未證明能穩定傳重；模型想刪掉原梯梁，把整排踏步改算由旁牆承托。何者較有根據？",
+    "options": [
+      "縫填料只要填滿即可取代所有梯梁反力",
+      "由牆面漆色就能判定它承擔踏步荷重",
+      "若旁牆厚就不需看梯板與旁牆連接",
+      "外觀靠牆並不代表新增結構支承，仍應以已證實的連接與力路建模"
+    ],
+    "answer": 3,
+    "solution": "踏步重量依可核實的接觸與連接傳到支承。填縫可能只處理間隙或裝修，並不建立經驗證的落座、抗剪或錨固。需要查明實際力路才能改模型，不能把鄰近牆面和受力支承等同。",
+    "explanation": "踏步重量依可核實的接觸與連接傳到支承。填縫可能只處理間隙或裝修，並不建立經驗證的落座、抗剪或錨固。需要查明實際力路才能改模型，不能把鄰近牆面和受力支承等同。",
+    "optionExplanations": [
+      "填滿縫並非已提供可靠的重力支承。",
+      "漆色不顯示實際接頭或抗力。",
+      "厚牆未接到踏步就沒有題定的力路。",
+      "正確：要求對應接觸或連接證據才改分力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Design Guide 34：鋼樓梯構件與結構支承技術",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?productid=1390"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1497",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1497,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓梯平台的壓接槓桿",
+    "question": "平台邊梁受一跑梯端反力 12 kN，採兩個沿梁頂寬度方向分離的壓接墊，間距 160 mm。題定荷載原通過兩墊中間，改圖後向左偏 40 mm，兩墊仍均與座面接觸。相較原均分，左墊反力增加多少？",
+    "options": [
+      "3.0 kN",
+      "6.0 kN",
+      "9.0 kN",
+      "1.5 kN"
+    ],
+    "answer": 0,
+    "solution": "總力未變，反力增加與減少形成抵銷偏心的力偶。新增偏心力矩 12×0.04＝0.48 kN·m，除兩墊間距 0.16 m，得左增 3 kN、右減 3 kN。左側總力變成 9 kN，但題問相較原均分的增加量。",
+    "explanation": "總力未變，反力增加與減少形成抵銷偏心的力偶。新增偏心力矩 12×0.04＝0.48 kN·m，除兩墊間距 0.16 m，得左增 3 kN、右減 3 kN。左側總力變成 9 kN，但題問相較原均分的增加量。",
+    "optionExplanations": [
+      "正確：以偏心矩除兩墊的力偶臂。",
+      "使用半距與原總力矩，不合力偶幾何。",
+      "9 kN 是左墊新的總反力。",
+      "誤把完整有效間距再放大兩倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Design Guide 34：鋼樓梯構件與結構支承技術",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?productid=1390"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1498",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1498,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓梯落座的安全報告語句",
+    "question": "施工抽看樓梯一個端部，確認當日無荷載時有接觸，尚未查另一端、其他標高的相對位移或隱藏堵塞。這份資料對報告支持到哪裡？",
+    "options": [
+      "抽查尚未涵蓋各點，故當日所見必等同虛構",
+      "只支持受查點當日狀態，不能直接確認全樓梯或其變位能力",
+      "已能支持樓梯整體所有工況的承載",
+      "只看一端就證明另一端一定同樣落座"
+    ],
+    "answer": 1,
+    "solution": "單點現場觀察可支持的是指定位置、時點和條件下所見的初步狀態。全梯段的傳力和運動能力還涉及兩端細部、相對變位和隱藏接觸。應分清巡查資料和完整檢核須具備的證據。",
+    "explanation": "單點現場觀察可支持的是指定位置、時點和條件下所見的初步狀態。全梯段的傳力和運動能力還涉及兩端細部、相對變位和隱藏接觸。應分清巡查資料和完整檢核須具備的證據。",
+    "optionExplanations": [
+      "證據有限並不代表已觀測資料沒有價值。",
+      "正確：忠實保留局部查驗範圍和未確認項目。",
+      "當日單點的靜態接觸不能跨到所有工況。",
+      "兩端構造及淨距可以不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE：樓梯端部落座及相對位移查核技術提醒",
+        "url": "https://www.building.govt.nz/building-code-compliance/d-access/d1-access-routes/practice-advisory-13-egress-stairs-earthquake-checks-needed-for-some"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
