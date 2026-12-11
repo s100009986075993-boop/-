@@ -218632,5 +218632,3705 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1612",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1612,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外複合地板｜槽邊與方邊識別",
+    "question": "公園露台的中間板列指定槽邊板配隱藏扣件，外緣則指定方邊板配另一套核准緊固。現場因兩款顏色一樣，領料單寫可混領。哪項處置適合？",
+    "options": [
+      "改用隱藏扣件固定所有板，因它本來看不到",
+      "把各板的槽邊在工地任意磨平，當作方邊使用",
+      "按截面及區位分料，使用各板邊類型的核准固定方式",
+      "只看表面色名即可混用"
+    ],
+    "answer": 2,
+    "solution": "槽邊和方邊的產品有不同幾何與緊固介面，即使表面色澤相同，槽位有無仍影響原廠扣件能否按圖工作。應將核准排板、完工外露邊與各配套件連到來料型號並分開儲放，不自行加工或跨用原未核准的扣具。",
+    "explanation": "槽邊和方邊的產品有不同幾何與緊固介面，即使表面色澤相同，槽位有無仍影響原廠扣件能否按圖工作。應將核准排板、完工外露邊與各配套件連到來料型號並分開儲放，不自行加工或跨用原未核准的扣具。",
+    "optionExplanations": [
+      "隱藏只是外觀，不能補足方邊所無的槽。",
+      "磨去板邊可能改變原材和驗證狀態。",
+      "正確：按實際界面對應核准排板及固定。",
+      "色名不能代表截面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trex 複合鋪板：方邊、槽邊及固定系統",
+        "url": "https://www.trex.com/products/decking/enhance/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1613",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1613,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外複合地板｜周框排版與下骨架",
+    "question": "設計的周框板沿平台外側環繞，方向與大部分中間板垂直；實際放上周框板後，看見其中一段不能與原有下層擱柵相交。封板前最重要要確認什麼？",
+    "options": [
+      "只核對周框內緣與中間板的花紋是否連續",
+      "周框的周邊及板端仍有指定支承與固定位置，必要時先補核准下構造",
+      "同色足以讓周框板落位",
+      "把周框一律黏到中間板當作主要下托"
+    ],
+    "answer": 1,
+    "solution": "周框轉向後不能只照拷中間板在原方向的支承。可能出現端點、側邊或轉角沒有對應的下托，需在板件覆蓋前核對搭配的骨架、支承點與能按核准方式固定的空間。外表連續不是荷重路徑已完成的證據。",
+    "explanation": "周框轉向後不能只照拷中間板在原方向的支承。可能出現端點、側邊或轉角沒有對應的下托，需在板件覆蓋前核對搭配的骨架、支承點與能按核准方式固定的空間。外表連續不是荷重路徑已完成的證據。",
+    "optionExplanations": [
+      "紋理連續屬外觀，不是可靠支點。",
+      "正確：檢查不同板向下的真正承托與固定節點。",
+      "相同外色不顯示任何下托。",
+      "相鄰板通常不是核准的承托替代件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trex 周框排版：方邊板、方向、邊部與下構造",
+        "url": "https://www.trex.com/academy/how-to-guides/all-guides/picture-framing-deck/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1614",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1614,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外複合地板｜鋪板角度與跨距",
+    "question": "本案的擱柵中心距垂直擱柵方向量為 320 mm。鋪板改成其長向與擱柵成 45°，且原廠核准的最大板跨是沿板長向量的 420 mm。忽略連接形成的其他變化，何者正確？",
+    "options": [
+      "實際板跨約 453 mm，超出 420 mm",
+      "實際板跨 320 mm，符合",
+      "實際板跨約 226 mm，符合",
+      "實際板跨為 0，因可取任一斜角"
+    ],
+    "answer": 0,
+    "solution": "三百二十毫米是垂直擱柵方向的投影，不是沿斜板量到相鄰擱柵的實際距離。沿板長的支承跨距應除以四十五度的正弦值，得到約四百五十三毫米。和本案允許四百二十相比過大，應協調核准的擱柵配置或鋪板方向。",
+    "explanation": "三百二十毫米是垂直擱柵方向的投影，不是沿斜板量到相鄰擱柵的實際距離。沿板長的支承跨距應除以四十五度的正弦值，得到約四百五十三毫米。和本案允許四百二十相比過大，應協調核准的擱柵配置或鋪板方向。",
+    "optionExplanations": [
+      "正確：沿板長計算並正確判斷超出。",
+      "用垂直投影冒充實際斜跨。",
+      "用乘的會把變長的跨距錯縮短。",
+      "斜角不會使相鄰擱柵距離消失。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trex 鋪板安裝指南：斜鋪角度和支承跨度",
+        "url": "https://www.trex.com/content/dam/trex/literature/product-installation/2022-trex-decking-installation-guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1615",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1615,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外複合地板｜端縫而非側縫",
+    "question": "核准詳圖分板端對接縫和長邊板間縫兩種間隔。樣板端縫要依施工溫度決定；工班使用相同的隱藏側邊扣具帶出固定長邊縫後，也把相同尺寸套到所有端對接。如何判斷？",
+    "options": [
+      "若板面同色就不必查端縫",
+      "長邊縫符合時端縫必相同",
+      "兩種縫都改為板長的平均百分比，就不需原廠資料",
+      "把側邊與端部配置分開，按核准原廠溫度及接縫方式查驗"
+    ],
+    "answer": 3,
+    "solution": "長側邊與端部接縫在方向、動作及固定限制上不同。側邊扣具形成的均勻間距不代表端對接也必須同數值。應依本案批准的產品文件比對做法及施工條件，分別量有效間隙並保存紀錄，不以其中一項合格代替兩項。",
+    "explanation": "長側邊與端部接縫在方向、動作及固定限制上不同。側邊扣具形成的均勻間距不代表端對接也必須同數值。應依本案批准的產品文件比對做法及施工條件，分別量有效間隙並保存紀錄，不以其中一項合格代替兩項。",
+    "optionExplanations": [
+      "材色不決定留縫。",
+      "側縫和端縫功能及需留量不同。",
+      "題設已有各別核准方式，不應擬一個通用值。",
+      "正確：核對各方向對應的溫度及間距規則。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trex 安裝手冊：複合外板、收邊及板端預留間隙",
+        "url": "https://www.trex.com/content/dam/trex/literature/product-installation/2022-trex-decking-installation-guide.pdf#page=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1616",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1616,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外複合地板｜墊臺封邊通風",
+    "question": "通風式露台核准在側面保留乾燥與排水路徑。工班為遮住下方地面，在裙板後新增連續不通氣封閉片，且下端貼到完成地坪。何者恰當？",
+    "options": [
+      "增加板面厚度就能代替下面乾燥條件",
+      "先查飾面完成後仍保有核准空氣及排水路徑，未經審查不能封閉",
+      "只要面板上還有縫，任何側面都可密封",
+      "靠牆側刷同色即可補回通風"
+    ],
+    "answer": 1,
+    "solution": "側面新增封閉片會改變板下的乾燥和水分逸出路徑。面板上縫仍在不代表下部整組通道同樣有效。需於完工剖面確認原核准進出及排放位置都能工作，避免只以足下看不見為由把指定空間堵住。",
+    "explanation": "側面新增封閉片會改變板下的乾燥和水分逸出路徑。面板上縫仍在不代表下部整組通道同樣有效。需於完工剖面確認原核准進出及排放位置都能工作，避免只以足下看不見為由把指定空間堵住。",
+    "optionExplanations": [
+      "厚度不是空間通風條件。",
+      "正確：以完整剖面核對兩種水氣管理條件。",
+      "上表面部位有縫不能保證板下整體通路。",
+      "塗裝沒有增加氣流或排水通道。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trex 原廠安裝手冊：露台通風與排水間隙",
+        "url": "https://www.trex.com/content/dam/trex/literature/product-installation/2022-trex-decking-installation-guide.pdf#page=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1617",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1617,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外複合地板｜鐵屑與完工面痕跡",
+    "question": "同一天有複合地板面層與金屬飾件加工。日後看到板面細小紅褐點集中在加工臺周邊；同批未施工備料沒有。工班說地板原色本來如此。先做哪項？",
+    "options": [
+      "僅由色名判斷整批原色相同",
+      "保留現地分佈和工序證據，用適用維護方法及相同料對照，查有無工地粒屑污染",
+      "全區用不明強效清洗劑沖完才拍照",
+      "把備料也灑在同一加工區，使外觀相近"
+    ],
+    "answer": 1,
+    "solution": "紅褐點的分布與金屬加工區相符，應先保留範圍、時間及同批未受影響的材料當對照，再查是否外來碎屑和核准清潔方式。若先全區任意清洗，可能破壞原因證據或造成新的色差及傷痕。",
+    "explanation": "紅褐點的分布與金屬加工區相符，應先保留範圍、時間及同批未受影響的材料當對照，再查是否外來碎屑和核准清潔方式。若先全區任意清洗，可能破壞原因證據或造成新的色差及傷痕。",
+    "optionExplanations": [
+      "色名不能判斷現地新增斑點。",
+      "正確：用對照與工序紀錄縮小原因。",
+      "任用清洗產品既可能傷面也破壞證據。",
+      "故意污染備料無助查驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trex：複合面板的清潔、污點和保養",
+        "url": "https://www.trex.com/customer-support/trex-owners/care-and-cleaning/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1618",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1618,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外複合地板｜現成長度下料",
+    "question": "周框一段需一支至少 2.96 m 的成品，原板標稱 3.00 m。首件自然端需各裁 24 mm 與 21 mm 成直切，再做定長。本題不准對接續長。如何判讀？",
+    "options": [
+      "剩 2.979 m，足夠",
+      "剩 3.045 m，足夠",
+      "剩 2.955 m，短 5 mm",
+      "剩 2.976 m，足夠"
+    ],
+    "answer": 2,
+    "solution": "兩個自然端各要去除若干不合格部分，都不再屬於同一支完成板的可用範圍。從三公尺扣零點零二四及零點零二一，剩二點九五五公尺，和最低二點九六相差五毫米。不能只扣其中一個端，或用題設明文禁止的接合補長。",
+    "explanation": "兩個自然端各要去除若干不合格部分，都不再屬於同一支完成板的可用範圍。從三公尺扣零點零二四及零點零二一，剩二點九五五公尺，和最低二點九六相差五毫米。不能只扣其中一個端，或用題設明文禁止的接合補長。",
+    "optionExplanations": [
+      "只去除另一端的二十一毫米。",
+      "去除料長應相減，不應相加。",
+      "正確：兩端合計損失四十五毫米，實際短五。",
+      "只去除一端的二十四毫米。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trex 周框排版：方邊板、方向、邊部與下構造",
+        "url": "https://www.trex.com/academy/how-to-guides/all-guides/picture-framing-deck/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1619",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1619,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外複合地板｜舊木骨架改鋪",
+    "question": "露台計畫拆舊實木板換複合面板，外圍金屬固定件皆可保留的假設尚未查。露出後局部擱柵已有鋪板孔反覆加工及變形。如何處置？",
+    "options": [
+      "只核對新板顏色和過去保持一致",
+      "複合面板較新便能補足老擱柵的所有缺陷",
+      "停在可視階段查既有構件、間距及固定界面，適用合格根據才可覆蓋",
+      "舊板能走，所有擱柵一定可直接沿用"
+    ],
+    "answer": 2,
+    "solution": "換面板不是替舊骨架更新容量與完整性。原面板拆開後才看得到的過度加工或變形會影響實際座面、扣件及支承條件。應確認既有構造仍符合現行核准商品的安裝配置並處置損傷，不能先封板再追查。",
+    "explanation": "換面板不是替舊骨架更新容量與完整性。原面板拆開後才看得到的過度加工或變形會影響實際座面、扣件及支承條件。應確認既有構造仍符合現行核准商品的安裝配置並處置損傷，不能先封板再追查。",
+    "optionExplanations": [
+      "顏色只關乎外觀。",
+      "新板不會使下部缺損自動消失。",
+      "正確：把覆蓋前的可見時段用來查真正支承。",
+      "以往使用不能證明改裝後的組合符合要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trex：舊露台改用複合面板前的骨架與固定核查",
+        "url": "https://www.trex.com/academy/how-to-guides/all-guides/how-to-resurface-a-wood-deck-with-trex-transcend-composite-decking/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1620",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1620,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外複合地板｜接縫與下構件共用",
+    "question": "同一排面板在中間對接時，核准細部要求兩個板端各自有足夠托承和可用的緊固區域。現場只有單窄支承，一側雖可固定，另一側剛要跨離。怎麼處置？",
+    "options": [
+      "只加強已固定的一側，另一側可漂浮",
+      "把兩端縫封死使其成一支連續構件",
+      "按核准接續位置恢復兩個端的托承及扣件空間，不能只看縫線齊",
+      "用同色線膏補在縫口便可驗收支承"
+    ],
+    "answer": 2,
+    "solution": "兩板對接並不會自然把兩片合成連續面材，每一個端仍依核准細部取得支承和固定。一側可靠不代表另一側已驗證。應查下托寬、固定界面與原核准端縫都保留後再裝，不以外表齊整或封縫代替承載。",
+    "explanation": "兩板對接並不會自然把兩片合成連續面材，每一個端仍依核准細部取得支承和固定。一側可靠不代表另一側已驗證。應查下托寬、固定界面與原核准端縫都保留後再裝，不以外表齊整或封縫代替承載。",
+    "optionExplanations": [
+      "一個端點的加強不會為另一端補出托座。",
+      "封端可能妨礙動作，不能作成連續構件。",
+      "正確：逐端確認真正能承受的界面及留縫。",
+      "視覺收縫不表示支承恢復。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trex 安裝手冊：複合外板、收邊及板端預留間隙",
+        "url": "https://www.trex.com/content/dam/trex/literature/product-installation/2022-trex-decking-installation-guide.pdf#page=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1621",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1621,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外複合地板｜更換控制批幅",
+    "question": "平臺中段一塊板需補換，原地板使用具背槽的同款系列。倉庫物件外面相同，但新批的固定槽深與原扣件對應資料尚未查。怎樣做？",
+    "options": [
+      "把原扣件變薄讓新板塞入即可",
+      "看名字含同系列就立即換",
+      "先用核准表或供應商確認槽型與原扣件及位置相容，保留可追溯紀錄",
+      "只要長度能放進去，扣件不用查"
+    ],
+    "answer": 2,
+    "solution": "面材的系列、外色與名義寬度不一定說明背槽的深度及嵌入方式。現場更換必須保留原支承和配套功能，宜先把原產品及扣件版本與備板比對，確定在實物上可按核准程序固定，再查板上平順與原留縫。",
+    "explanation": "面材的系列、外色與名義寬度不一定說明背槽的深度及嵌入方式。現場更換必須保留原支承和配套功能，宜先把原產品及扣件版本與備板比對，確定在實物上可按核准程序固定，再查板上平順與原留縫。",
+    "optionExplanations": [
+      "磨薄可能失去已驗證的扣固條件。",
+      "系列名稱不能證明每一期截面完全相同。",
+      "正確：保存原配套並查相容性再更換。",
+      "可置入不等於仍可固定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trex 複合鋪板：方邊、槽邊及固定系統",
+        "url": "https://www.trex.com/products/decking/enhance/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1622",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1622,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外複合地板｜垂直罩板固定的角色",
+    "question": "外緣原核准有罩住擱柵端頭的複合色帶，供外觀修飾。改案提議拿同款垂直罩板水平使用來填夜間使用的短踏面。何者適當？",
+    "options": [
+      "兩片同厚同色即能通用",
+      "用兩層罩板一起鋪，即免查產品是否適用踏面",
+      "只要平時很少碰就可通用",
+      "區分罩板與可供踏行的樣式，需以原廠核准用途和承托來查驗"
+    ],
+    "answer": 3,
+    "solution": "罩板用在外緣或垂直遮蔽，並不能由外形和材料大類推論其可作承受步行的面板。不同產品有各自固定、跨度與用途要求，應選已批准可承踏的成品形式和支承配置。不應把同色外觀、配件重疊作為替代力學證明。",
+    "explanation": "罩板用在外緣或垂直遮蔽，並不能由外形和材料大類推論其可作承受步行的面板。不同產品有各自固定、跨度與用途要求，應選已批准可承踏的成品形式和支承配置。不應把同色外觀、配件重疊作為替代力學證明。",
+    "optionExplanations": [
+      "尺寸和顏色不能證明適用荷重。",
+      "兩層也未經驗證，不能自行推定。",
+      "使用頻率較低不取消踏行需要。",
+      "正確：依實際功能與核准資料辨件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trex 安裝手冊：複合外板、收邊及板端預留間隙",
+        "url": "https://www.trex.com/content/dam/trex/literature/product-installation/2022-trex-decking-installation-guide.pdf#page=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1623",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1623,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外複合地板｜重複壓紋排樣",
+    "question": "本案設計要求把同一款長複合板的重複木節壓紋錯開；工廠板件符號說明兩端保護外觀不同，不是任何板都可調頭。本案暫定排版將所有中間板用同向同端起鋪，樣段同一位置重複七處木節。權宜做法是？",
+    "options": [
+      "同一色號就不需查重複紋理",
+      "一律隔板翻面，以未核准背側充作正式表面",
+      "用手工現場雕刻木節，代替工廠驗收樣板",
+      "按核准面向及可用料長預排起點，調整可允許的錯位後重新比對樣段"
+    ],
+    "answer": 3,
+    "solution": "同款複合板的壓紋可能按工廠模具週期重複，排版時如果各板用同一端作起點，重複節點會形成一條可見線。應在遵守正反面和端件限制下，先調整可變的起鋪位置及次序，用足量實料和指定視距確認，不改造原產品表面。",
+    "explanation": "同款複合板的壓紋可能按工廠模具週期重複，排版時如果各板用同一端作起點，重複節點會形成一條可見線。應在遵守正反面和端件限制下，先調整可變的起鋪位置及次序，用足量實料和指定視距確認，不改造原產品表面。",
+    "optionExplanations": [
+      "相同色並不會抹消規則紋理。",
+      "翻到背面可能不具核准用途。",
+      "自行雕刻可能損壞原表面及保護層。",
+      "正確：預排可同時保留產品限制和核准視覺效果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trex 周框排版：方邊板、方向、邊部與下構造",
+        "url": "https://www.trex.com/academy/how-to-guides/all-guides/picture-framing-deck/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1624",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1624,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外複合地板｜施工溫區查表",
+    "question": "題設產品表規定安裝時量得的板材表面若低於 15°C，端縫取至少 8 mm；15°C 以上取至少 5 mm。施工點在上午到場氣溫 18°C，當下板面實測為 13°C，已試排端縫 6 mm。何者正確？",
+    "options": [
+      "按兩者平均 15.5°C，端縫夠",
+      "以氣溫 18°C 查表，六毫米超下限一毫米且不需看板面",
+      "應按板面 13°C 查表，端縫少 2 mm",
+      "以氣溫與板溫兩數的差五度當成所需端縫"
+    ],
+    "answer": 2,
+    "solution": "應依題設指定的實際板材表面溫度，不能改用氣溫或兩者平均。十三度低於十五度，需至少八毫米；六毫米少二。這些數值只屬例題指定產品和合同，現場應查實物說明及安裝時對應的量測條件。",
+    "explanation": "應依題設指定的實際板材表面溫度，不能改用氣溫或兩者平均。十三度低於十五度，需至少八毫米；六毫米少二。這些數值只屬例題指定產品和合同，現場應查實物說明及安裝時對應的量測條件。",
+    "optionExplanations": [
+      "平均不是本案核准控制量。",
+      "用非規格指定的環境讀值查表。",
+      "正確：正確辨認指定溫度及間隙下限。",
+      "兩溫度之差不是接縫寬度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trex 安裝手冊：複合外板、收邊及板端預留間隙",
+        "url": "https://www.trex.com/content/dam/trex/literature/product-installation/2022-trex-decking-installation-guide.pdf#page=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1625",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1625,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外複合地板｜清潔方法可追溯",
+    "question": "新平台兩種同品牌面板，一種有包覆表層，另一種可表面整修的產品。在交屋時只交同一張通用掃洗說明，未註明強污處及表面處置差異。如何交接較佳？",
+    "options": [
+      "以實際區位和型號對應原廠允許的清潔及表面維護方式",
+      "只保留產品系列名字，各場所按經驗處置",
+      "以型錄顏色近似為由省去型號區分",
+      "在所有複合板上使用同一強烈研磨方式"
+    ],
+    "answer": 0,
+    "solution": "不同表面構造的複合板，即使同品牌也未必允許完全相同的清潔與磨耗處理。交接資料應讓人能從板面位置辨認實際產品及其適用方法，避免把一款接受的維護操作搬到另一款，造成表層受到不可逆的刮傷或損害。",
+    "explanation": "不同表面構造的複合板，即使同品牌也未必允許完全相同的清潔與磨耗處理。交接資料應讓人能從板面位置辨認實際產品及其適用方法，避免把一款接受的維護操作搬到另一款，造成表層受到不可逆的刮傷或損害。",
+    "optionExplanations": [
+      "正確：維護方法與真正成品可互相追溯。",
+      "系列名稱不一定能分開產品細節。",
+      "外觀近似仍須保留實際用料差異。",
+      "未核准研磨可能破壞表面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trex：複合面板的清潔、污點和保養",
+        "url": "https://www.trex.com/customer-support/trex-owners/care-and-cleaning/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1626",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1626,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "纖維水泥外牆板｜每列外露高度",
+    "question": "水平搭接纖維水泥板的毛高 210 mm，每列與下一列重疊 32 mm，無須額外折減。圖面第一列全高露出，其上要再安裝四列，且上端無切料。這五列的完成覆蓋高為何？",
+    "options": [
+      "922 mm",
+      "890 mm",
+      "840 mm",
+      "1,050 mm"
+    ],
+    "answer": 0,
+    "solution": "第一列依題設用全部二百一十毫米，其上的每列需扣與下列的重疊三十二，故每列只增加一百七十八。四列共七百一十二，加底列二百一十得到九百二十二。式子只扣四個接合，不應扣第五個未出現的搭接。",
+    "explanation": "第一列依題設用全部二百一十毫米，其上的每列需扣與下列的重疊三十二，故每列只增加一百七十八。四列共七百一十二，加底列二百一十得到九百二十二。式子只扣四個接合，不應扣第五個未出現的搭接。",
+    "optionExplanations": [
+      "正確：底列全高加四列淨增加量。",
+      "錯把底列也當只有外露一百七十八。",
+      "把全列誤作每片固定毛長小於題設。",
+      "五列毛高相加，漏扣四道重疊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "James Hardie：搭接纖維水泥覆條的施工、起始條及接縫泛水",
+        "url": "https://www.jameshardie.com/blog/for-siding-pros/tips-for-installing-james-hardie-lap-siding/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1627",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1627,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "纖維水泥外牆板｜首列墊條對坡",
+    "question": "一面水平覆條樓牆採核准搭接安裝，首列下方的引導墊條明定需設，作用是讓首列外斜近似上部已搭接的每一列。現場首片直接平貼防護層，外觀下緣仍水平。怎麼驗收？",
+    "options": [
+      "首列用更深的色號補償",
+      "將首列再加長，必能得到相同面傾",
+      "水平即表示斜向也相同",
+      "查核准首列墊條的實體及板緣剖面位置，不用線形水平代替搭接角度"
+    ],
+    "answer": 3,
+    "solution": "水平控制看的是上下沿線高低，首列板在剖面的傾角則受墊條和搭配件位置控制。若缺引導墊條，單從長向水平不能判斷首列與上方接續的角度。應查核准首列細部及實際下托，不用配色或改板長掩蓋。",
+    "explanation": "水平控制看的是上下沿線高低，首列板在剖面的傾角則受墊條和搭配件位置控制。若缺引導墊條，單從長向水平不能判斷首列與上方接續的角度。應查核准首列細部及實際下托，不用配色或改板長掩蓋。",
+    "optionExplanations": [
+      "色澤不能修正托持。",
+      "加長板件不會重建剖面角度。",
+      "長向水平與剖面傾角屬不同幾何。",
+      "正確：直接比對核准所需要的起始墊托。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "James Hardie：搭接纖維水泥覆條的施工、起始條及接縫泛水",
+        "url": "https://www.jameshardie.com/blog/for-siding-pros/tips-for-installing-james-hardie-lap-siding/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1628",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1628,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "纖維水泥外牆板｜背層與素板分工",
+    "question": "整排纖維水泥外牆板已鎖好，完工表面無裂紋。送審的牆剖面原要求連續防水防風雨背層，施工方只提交表面材料合格證。何者恰當？",
+    "options": [
+      "只增加面層固定件即可補足防雨",
+      "材料標稱可作外牆，便能省背層",
+      "另查原核准的背部防護層及接口連續性，外觀合格不會互代",
+      "表面沒裂就可以證明背層完備"
+    ],
+    "answer": 2,
+    "solution": "外牆板作為表面飾材與背部防護層的功能不同。完工外觀無裂不能直接看見後方牆體是否按核准方法搭接與封收。應分別保留面板及背層查驗證據，針對需隱蔽的界面確認連續性及必要的上游下游接續。",
+    "explanation": "外牆板作為表面飾材與背部防護層的功能不同。完工外觀無裂不能直接看見後方牆體是否按核准方法搭接與封收。應分別保留面板及背層查驗證據，針對需隱蔽的界面確認連續性及必要的上游下游接續。",
+    "optionExplanations": [
+      "固定件增多不能替代另一層材料。",
+      "須符合核准整組防護。",
+      "正確：把牆剖面的各組成功能分開驗證。",
+      "外表無裂與背層有無不是同一檢項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WBDG：外牆覆材、耐水層與泛水構造",
+        "url": "https://www.wbdg.org/resources/residential-building-enclosure"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1629",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1629,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "纖維水泥外牆板｜單節端頭排水細部",
+    "question": "本案水平覆條板端頭對接處的圖面指定一片獨立背墊泛水片；工班已把對接縫外面勾平，不另設背片。何者適當？",
+    "options": [
+      "勾縫平順自動具備任何核准背部防護",
+      "用夠厚的塗料蓋住前面就是同構造",
+      "在封覆前依核准詳圖查端縫背片及導水方向，不能用外面看起來平順替代",
+      "只到室內看沒有漏水便不必驗背片"
+    ],
+    "answer": 2,
+    "solution": "板端對接處的外觀縫和後方泛水片分別有不同角色。題設背片是將越過前側的水導向核准排出位置的部件，外側接縫整齊不會證明後方這條水路存在。應在遮住界面之前核對實板、方向和搭接紀錄，再決定能否續作。",
+    "explanation": "板端對接處的外觀縫和後方泛水片分別有不同角色。題設背片是將越過前側的水導向核准排出位置的部件，外側接縫整齊不會證明後方這條水路存在。應在遮住界面之前核對實板、方向和搭接紀錄，再決定能否續作。",
+    "optionExplanations": [
+      "勾縫外觀不證明背片已設。",
+      "多塗不是按圖建立第二道水路。",
+      "正確：在仍可查驗時恢復指定的避水構造。",
+      "一時室內乾燥可因尚未有相應暴露。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "James Hardie：搭接纖維水泥覆條的施工、起始條及接縫泛水",
+        "url": "https://www.jameshardie.com/blog/for-siding-pros/tips-for-installing-james-hardie-lap-siding/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1630",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1630,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "纖維水泥外牆板｜臨時鉛垂與起步面",
+    "question": "同一面立牆首列從局部裝飾面量取，末端逐列跟著前列往上排，最後各片直縫在長向逐漸累積偏向。核准圖以主建築控制軸為準。怎麼查？",
+    "options": [
+      "只查板片標稱高一致，其餘都是視錯覺",
+      "依附屬牆的角線重定義圖面零位",
+      "用最末一片的位置回認全部已正確",
+      "重設共同控制軸，查各列及主轉折的位置，找出前列誤差是否累積"
+    ],
+    "answer": 3,
+    "solution": "如果每一列依上一列的位置轉量，早期偏差可一層層傳到末端，即使鄰片少量位置偏移不明顯，跨多列仍會累積。應使用核准主建築控制軸量測起始、各列組件以及主要轉角的真正位置，再針對偏差項進行調整。",
+    "explanation": "如果每一列依上一列的位置轉量，早期偏差可一層層傳到末端，即使鄰片少量位置偏移不明顯，跨多列仍會累積。應使用核准主建築控制軸量測起始、各列組件以及主要轉角的真正位置，再針對偏差項進行調整。",
+    "optionExplanations": [
+      "材料高一致仍可能被逐列放錯。",
+      "不可擅用另外一面未核准的基準。",
+      "末片的結果不能追認前段沒有偏差。",
+      "正確：以共同控制線分辨誤差起點與累積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "James Hardie：建築纖維水泥板鋪設、固定、淨距及現切端面查驗",
+        "url": "https://www.jameshardie.com/blog/for-siding-pros/how-to-install-hardie-architectural-panels/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1631",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1631,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "纖維水泥外牆板｜頭部排水間隙",
+    "question": "纖維水泥覆牆遇窗頭時，核准剖面要求頭部折件上方保留排出水的間隙，不得用可壓膠條封死。外觀分包擬用同色膠填齊。何者適當？",
+    "options": [
+      "縫能填滿才代表外牆防護一定更強",
+      "同色膠可以完全代替原剖面",
+      "查核窗頭經批准的導排關係及具功能的間隙，非經審查不封死",
+      "以排水在窗框正下方一定可運作句子補上紀錄即可"
+    ],
+    "answer": 2,
+    "solution": "窗頭間隙若被設計作上方牆腔的排水出口，封閉它有可能使水滯留或從旁繞入不預期區域。應從實際剖面查水路及折件關係，保留指定條件，再用被核准的外觀收束。相同膠的顏色不能替代水路審查。",
+    "explanation": "窗頭間隙若被設計作上方牆腔的排水出口，封閉它有可能使水滯留或從旁繞入不預期區域。應從實際剖面查水路及折件關係，保留指定條件，再用被核准的外觀收束。相同膠的顏色不能替代水路審查。",
+    "optionExplanations": [
+      "封縫不是所有部位的正確防雨方法。",
+      "同色不恢復應保持開放的空間。",
+      "正確：使窗頭功能、原核准界面均能驗證。",
+      "紀錄未經核查的推測不能當排水證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "James Hardie：建築纖維水泥板鋪設、固定、淨距及現切端面查驗",
+        "url": "https://www.jameshardie.com/blog/for-siding-pros/how-to-install-hardie-architectural-panels/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1632",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1632,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "纖維水泥外牆板｜釘頭就位觀察",
+    "question": "核准的外牆板工法採隱藏緊固，上覆下一列後看不到釘頭。現地首件發現有幾支釘頭在下列板面壓出明顯凹陷，承包商說總是會被蓋住。該如何處理？",
+    "options": [
+      "把壓得太深的部位完全包進封膠後直接續做",
+      "以飾面顏色是否相同判斷緊固合格",
+      "只要日後看不到，壓穿痕跡可以不管",
+      "在覆蓋前查緊固件依原廠要求的就位狀態，依核准補正再續作"
+    ],
+    "answer": 3,
+    "solution": "隱藏式安裝只是使緊固不顯眼，仍需在指定的板位置和夾持方式發揮作用。若釘頭明顯過沉或壓傷板材，不應拿下一列遮蔽作為放行理由。應在可檢查時對照核准產品作法，必要時換相關受損板件及查重作結果。",
+    "explanation": "隱藏式安裝只是使緊固不顯眼，仍需在指定的板位置和夾持方式發揮作用。若釘頭明顯過沉或壓傷板材，不應拿下一列遮蔽作為放行理由。應在可檢查時對照核准產品作法，必要時換相關受損板件及查重作結果。",
+    "optionExplanations": [
+      "覆上封膠會掩蓋需做判斷的實物。",
+      "色澤無法證明固定件所處深度。",
+      "遮蔽並不代表安裝力學條件正確。",
+      "正確：在真正可見狀態驗緊固介面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "James Hardie：搭接纖維水泥覆條的施工、起始條及接縫泛水",
+        "url": "https://www.jameshardie.com/blog/for-siding-pros/tips-for-installing-james-hardie-lap-siding/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1633",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1633,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "纖維水泥外牆板｜完工距地的局部變更",
+    "question": "外牆板下緣距粗整地面 192 mm。本案設計的完工最低離地限定為 155 mm；庭園固定鋪層將使同位置升高 43 mm，覆條板下緣不變。單就此項如何判讀？",
+    "options": [
+      "完成後 149 mm，短 6 mm",
+      "完成後 155 mm，恰好通過",
+      "完成後 235 mm，通過",
+      "完成後 192 mm，通過"
+    ],
+    "answer": 0,
+    "solution": "核准要求使用將來真正的完成地面。鋪面增加四十三毫米使地面變高，外牆下緣保持原標高，所以需從原一百九十二減四十三，剩一百四十九。對照最低一百五十五，少六毫米，應由界面工項確認如何依核准方式修正。",
+    "explanation": "核准要求使用將來真正的完成地面。鋪面增加四十三毫米使地面變高，外牆下緣保持原標高，所以需從原一百九十二減四十三，剩一百四十九。對照最低一百五十五，少六毫米，應由界面工項確認如何依核准方式修正。",
+    "optionExplanations": [
+      "正確：正確換成完成地面基準。",
+      "不足六毫米，並非恰合格。",
+      "把地面升高錯當可用高度增加。",
+      "保留了粗整地而忽略新增層。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "James Hardie：建築纖維水泥板鋪設、固定、淨距及現切端面查驗",
+        "url": "https://www.jameshardie.com/blog/for-siding-pros/how-to-install-hardie-architectural-panels/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1634",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1634,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "纖維水泥外牆板｜板件類型機械相容",
+    "question": "改作覆牆時梁側原有連續隔熱面，不適合作為本案板材需使用的可釘基材。分包打算將原設計的緊固件直接止在隔熱中。哪份變更資料最重要？",
+    "options": [
+      "以較長的同一淡色釘，現場穿多深不留紀錄",
+      "補送原廠與設計所需的下構造、固定到可靠基材及配件相容證明",
+      "減掉隔熱計畫用量，任何直釘位置均可",
+      "只換板面顏色，隔熱層位置可不看"
+    ],
+    "answer": 1,
+    "solution": "纖維水泥板的固定需要按產品與設計傳入可承載的構造；隔熱材料的外觀和厚度不能證明可承接全部面板作用。透過核准的背架、長度、嵌入與連接細部比對可靠基材，為變更設計的必要前置，不是任意改釘或刪隔熱。",
+    "explanation": "纖維水泥板的固定需要按產品與設計傳入可承載的構造；隔熱材料的外觀和厚度不能證明可承接全部面板作用。透過核准的背架、長度、嵌入與連接細部比對可靠基材，為變更設計的必要前置，不是任意改釘或刪隔熱。",
+    "optionExplanations": [
+      "長度單增不會證明本來需要的有效嵌入。",
+      "正確：提供能確認連接作用到可靠基材的配套證據。",
+      "扣減隔熱不是相容的鬆綁方式。",
+      "外表處理不能帶來承托。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WBDG：外牆覆材、耐水層與泛水構造",
+        "url": "https://www.wbdg.org/resources/residential-building-enclosure"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1635",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1635,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "纖維水泥外牆板｜不相容品項進料",
+    "question": "同選用抗候表面的一案，面板表面大小一致，來料卻一種為平口板，另一種為特定搭接緣的型號。圖上只有後者獲准以原卡合細部使用。怎麼管控？",
+    "options": [
+      "切掉所有特殊板邊，都當成同一種平板施工",
+      "只要量總板寬相同便視為統一型號",
+      "用面色區分後即任意通用",
+      "從板邊截面、原廠料號、核准位置查對兩種配套，分區放行"
+    ],
+    "answer": 3,
+    "solution": "表面長寬相似不表示板端剖面或卡合機制相同。應按牌號、來料批次及實物查是否為核准帶搭接緣的特定品項，再對照施工位置及接口細部進行分流。不能以切除原邊把產品變為未審查的造型。",
+    "explanation": "表面長寬相似不表示板端剖面或卡合機制相同。應按牌號、來料批次及實物查是否為核准帶搭接緣的特定品項，再對照施工位置及接口細部進行分流。不能以切除原邊把產品變為未審查的造型。",
+    "optionExplanations": [
+      "現場使所有板變形失去原配套。",
+      "總寬不能證明截面可互相接續。",
+      "色澤相似不可作接口判斷。",
+      "正確：恢復核准型號對成品接口的追溯。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "James Hardie：建築纖維水泥板鋪設、固定、淨距及現切端面查驗",
+        "url": "https://www.jameshardie.com/blog/for-siding-pros/how-to-install-hardie-architectural-panels/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1636",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1636,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "纖維水泥外牆板｜搬運應力與裂罅",
+    "question": "已交付的大片纖維水泥板被平拿過狹窄轉角後，單片從固定孔附近有毛細裂。照片首件交付前完整。工班要用拋光遮住裂痕後再裝。怎麼處理適當？",
+    "options": [
+      "保留來料與搬運證據，隔離破損片依原廠及本案程序確認處置或更換",
+      "依固定孔附近的色差決定是否放行",
+      "只要拋光後正面看不出就可以",
+      "把更多緊固加到裂痕邊立即安裝"
+    ],
+    "answer": 0,
+    "solution": "孔附近出現裂縫可能影響完工固定的可靠性，不能單以表面拋光消除視覺就當原片無損。應在安裝前保留製品、受損位置與操作紀錄，並依核准程序調查實際原因和更換或允許的處置，不隨便增加固定掩蓋疑慮。",
+    "explanation": "孔附近出現裂縫可能影響完工固定的可靠性，不能單以表面拋光消除視覺就當原片無損。應在安裝前保留製品、受損位置與操作紀錄，並依核准程序調查實際原因和更換或允許的處置，不隨便增加固定掩蓋疑慮。",
+    "optionExplanations": [
+      "正確：止用有疑慮面件並保留可追查記錄。",
+      "色差不能評估裂縫對固定的影響。",
+      "表面看不出不代表實材裂縫消失。",
+      "加緊固可能造成新應力且非核准辦法。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "James Hardie：建築纖維水泥板鋪設、固定、淨距及現切端面查驗",
+        "url": "https://www.jameshardie.com/blog/for-siding-pros/how-to-install-hardie-architectural-panels/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1637",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1637,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "纖維水泥外牆板｜排水折件重疊方向",
+    "question": "兩段窗頭折件需要銜接同一外牆水路。施工照片記錄其外表兩片搭上，但上游水方向指向接縫的開口邊，可能從灌入搭接內。最宜怎麼查驗？",
+    "options": [
+      "任何搭接只要夠多就能任意反向",
+      "按核准的淌水方向核對各段泛水的搭接及排出口，確認接縫不使水逆入",
+      "將導水出路改向後牆但不登記變更",
+      "只檢查折件的表面顏色與牆板相同"
+    ],
+    "answer": 1,
+    "solution": "折件的搭接是一種水流 介面，外觀兩片接觸不必然表示順著排水路。若開口逆水，水可從接頭進到背面。應核對批准的方向、端部及出口連續性，讓水流向預定處，並保留遮蔽前的剖面與照片。",
+    "explanation": "折件的搭接是一種水流 介面，外觀兩片接觸不必然表示順著排水路。若開口逆水，水可從接頭進到背面。應核對批准的方向、端部及出口連續性，讓水流向預定處，並保留遮蔽前的剖面與照片。",
+    "optionExplanations": [
+      "搭量不能取代正確的方向。",
+      "正確：查實際排水方向與搭接的順逆。",
+      "任意改出口可能導致二次滲漏。",
+      "相同色澤與水流介面無關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WBDG：外牆覆材、耐水層與泛水構造",
+        "url": "https://www.wbdg.org/resources/residential-building-enclosure"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1638",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1638,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "纖維水泥外牆板｜斷面防護的工序",
+    "question": "某通風覆板案的原廠書面要求現場切配後的裸露端面依產品程序封護，正式外露面多為出廠預塗。現場完工圖只保留各片正面顏色。如何確認交接？",
+    "options": [
+      "若端面會藏在外飾條後即可免除規格",
+      "在加工到安裝的檢查點記錄裸端實際封護，按原廠相容用品與藏露位置對照",
+      "在端面附近拍一張測試色票，當作封護紀錄",
+      "預塗板面好就不須看現切斷面"
+    ],
+    "answer": 1,
+    "solution": "工廠預塗主要描述原有表面的保護，現配切口會露出原本未被塗層覆蓋的材料。題設既有直接適用的書面要求，應在可視時查切配位置與特定封護，再允許安裝遮蔽，而不是以面料顏色或相鄰飾條的存在取代證據。",
+    "explanation": "工廠預塗主要描述原有表面的保護，現配切口會露出原本未被塗層覆蓋的材料。題設既有直接適用的書面要求，應在可視時查切配位置與特定封護，再允許安裝遮蔽，而不是以面料顏色或相鄰飾條的存在取代證據。",
+    "optionExplanations": [
+      "後來看不到仍要符合原工法。",
+      "正確：查封護在真實斷面成立並記錄。",
+      "色票不會證明端部已依允許方式實際處理。",
+      "正面塗層無法包住重新切出的端面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "James Hardie：建築纖維水泥板鋪設、固定、淨距及現切端面查驗",
+        "url": "https://www.jameshardie.com/blog/for-siding-pros/how-to-install-hardie-architectural-panels/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1639",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1639,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "纖維水泥外牆板｜交接濕區主張",
+    "question": "門廳看到一款纖維水泥覆板可裝在遮雨外牆，業主另問相同面板是否能直接用在定期沖洗的相鄰內房，本案未審核新用途。較對的說法？",
+    "options": [
+      "既然是外牆材料，各種水負荷均適用",
+      "應另查實際曝露、支承及接縫系統是否適用，不能以原外牆單件通過代替",
+      "內房只要不受陽光就自動符合",
+      "將同一個色板放內房即可成為新用途合格證明"
+    ],
+    "answer": 1,
+    "solution": "遮雨外牆的核准構造不一定涵蓋頻繁沖洗、長時間含水或不同收頭條件。應按照實際使用狀況和完整的板件、背層與接縫系統，檢查有沒有相應准許或測試，而不是用外部位置或同色的猜測推定適用。",
+    "explanation": "遮雨外牆的核准構造不一定涵蓋頻繁沖洗、長時間含水或不同收頭條件。應按照實際使用狀況和完整的板件、背層與接縫系統，檢查有沒有相應准許或測試，而不是用外部位置或同色的猜測推定適用。",
+    "optionExplanations": [
+      "不同水源與持續時間的暴露不可一概等效。",
+      "正確：以新工況及完整配套重新確認。",
+      "沒有直射光不能補證沖水界面。",
+      "色板只是外觀，不顯示組合性能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WBDG：外牆覆材、耐水層與泛水構造",
+        "url": "https://www.wbdg.org/resources/residential-building-enclosure"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1396",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1396,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "一間展廳將暖白燈的「色溫 2,700 K」直接填入設備熱負荷表的燈殼最高工作溫度欄。應如何更正？",
+    "options": [
+      "直接將額定光通量換成燈殼溫度便可",
+      "色溫較高的燈具一定讓空間產生更多顯熱",
+      "相關色溫是白光外觀指標，熱負荷或燈殼溫度須另查熱／電性能",
+      "把 2,700 K 換算成攝氏即可視為外殼溫度"
+    ],
+    "answer": 2,
+    "solution": "白光 LED 的相關色溫來自色度位置對參考黑體外觀的比較，不是燈殼的物理熱度。熱評估須使用實際輸入功率及相關熱資料、製造商規格或量測，不能以色溫轉換後代填。",
+    "explanation": "白光 LED 的相關色溫來自色度位置對參考黑體外觀的比較，不是燈殼的物理熱度。熱評估須使用實際輸入功率及相關熱資料、製造商規格或量測，不能以色溫轉換後代填。",
+    "optionExplanations": [
+      "光通量不能直接推出外殼溫度",
+      "光色較冷不等於耗電或放熱較多",
+      "正確：辨識同用 K 但物理含義不同的兩項數值",
+      "攝氏換算沒有改變指標本質"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE：LED 光色及色彩一致性",
+        "url": "https://www.energy.gov/cmei/ssl/led-basics"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1397",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1397,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "走廊相鄰兩組白光的相關色溫牌值相同。色度報告分別為 Duv +0.003 與 −0.003。單看這項資料，哪個說法最準確？",
+    "options": [
+      "正值者的相關色溫必是負值者的兩倍",
+      "在所用度量中離黑體軌跡的帶符號方向相反",
+      "兩組在軌跡的同一側，因為絕對值一樣",
+      "Duv 絕對值相同代表顯色百分數必一致"
+    ],
+    "answer": 1,
+    "solution": "Duv 是色度相對於參考黑體軌跡帶正負號的偏離。兩讀值大小相同，但正負相反，表示在軌跡兩側；它不是溫度也不是顯色指數，不能用它單獨推論其他性能。",
+    "explanation": "Duv 是色度相對於參考黑體軌跡帶正負號的偏離。兩讀值大小相同，但正負相反，表示在軌跡兩側；它不是溫度也不是顯色指數，不能用它單獨推論其他性能。",
+    "optionExplanations": [
+      "Duv 不是開爾文比例",
+      "正確：帶符號數值區分軌跡的兩側",
+      "只看絕對值會丟掉偏離方向",
+      "絕對偏離量不代表物體呈色"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE：Color and Spectrum 光色、色度及呈色的研究",
+        "url": "https://www.energy.gov/cmei/ssl/color-and-spectrum"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1398",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1398,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "業主把 Duv 偏差和兩盞燈相互間的完整色度差視為同一量：甲乙都有 Duv +0.001，遂填「兩燈完全同色」。甲乙測得相關色溫分別 3,000 K 及 4,000 K。怎麼更正？",
+    "options": [
+      "相同 Duv 只表示相對軌跡偏離相同，不能代替兩點間的色度比較",
+      "不同相關色溫但 Duv 相等代表亮度則必同",
+      "相同 Duv 已證明兩個色度坐標相同",
+      "可直接以兩個 Duv 相減得到完整兩點色差"
+    ],
+    "answer": 0,
+    "solution": "兩燈可能分別在黑體軌跡不同位置附近，卻具有相同方向及大小的偏離。要判斷色度差，須查看同一色度空間中的完整坐標或適用的色差標準，不能只對 Duv 做減法。",
+    "explanation": "兩燈可能分別在黑體軌跡不同位置附近，卻具有相同方向及大小的偏離。要判斷色度差，須查看同一色度空間中的完整坐標或適用的色差標準，不能只對 Duv 做減法。",
+    "optionExplanations": [
+      "正確：相同偏離不代表沿曲線的位置相同",
+      "色度資訊不能推出亮度",
+      "忽略了題設兩者色溫不同",
+      "同 Duv 的兩點仍可能沿軌跡分得很遠"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE：Color and Spectrum 光色、色度及呈色的研究",
+        "url": "https://www.energy.gov/cmei/ssl/color-and-spectrum"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1399",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1399,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "某標準色度點附近的替換燈管公差已以同一橢圓族標示，甲在二步範圍，乙在四步範圍。只就本題所指的公差範圍，何者合理？",
+    "options": [
+      "兩款相同色度公差，步數只表功率",
+      "二步等於 2 K、四步等於 4 K",
+      "甲採較緊的色度分檔，但不能據此保證任何擺位均不可察覺",
+      "乙採更緊的分檔，因步數愈大限制愈嚴"
+    ],
+    "answer": 2,
+    "solution": "在相同中心與同一橢圓定義下，較小步數的容許區域較小，可用來收緊色度一致性。步數不是直接的色溫或功率，實際能不能察覺還會受視野、位置、光強和觀察條件影響。",
+    "explanation": "在相同中心與同一橢圓定義下，較小步數的容許區域較小，可用來收緊色度一致性。步數不是直接的色溫或功率，實際能不能察覺還會受視野、位置、光強和觀察條件影響。",
+    "optionExplanations": [
+      "橢圓是在色度空間描述一致性",
+      "色度步數不是開爾文單位",
+      "正確：能比較同一中心下的色度公差寬窄",
+      "較大的步數代表更寬而不是更緊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE：LED 色度一致性與 MacAdam 橢圓公差",
+        "url": "https://www.energy.gov/sites/default/files/2022-02/2022-ssl-manufacturing-status-opportunities_0.pdf#page=85"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1400",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1400,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "同一展品的兩款候選燈在簡報中各有一個 Rf，但甲由現品光譜計算、乙由設計軟體的通用白光模板生成。若要用 Rf 選實際產品，最先該補什麼？",
+    "options": [
+      "只確認乙有合格照度，模板就可代替其光譜",
+      "取乙現品在對應工況的光譜，兩者用一致版本和設定重新基準比較",
+      "先把各自數值除以色溫，便可消除資料來源差異",
+      "直接比兩個整數即可，Rf 不依輸入光譜"
+    ],
+    "answer": 1,
+    "solution": "顯色計算依輸入光譜和採用的方法。通用白光模板不必然反映乙燈的實物，也可能在不同工況有差；應補實測與一樣的計算版本，才能將比較落在實際選用的資料上。",
+    "explanation": "顯色計算依輸入光譜和採用的方法。通用白光模板不必然反映乙燈的實物，也可能在不同工況有差；應補實測與一樣的計算版本，才能將比較落在實際選用的資料上。",
+    "optionExplanations": [
+      "照度合格不驗證實體光譜",
+      "正確：讓兩款使用可比的實體與計算依據",
+      "任意除色溫不能修正代表性不足",
+      "光譜不同會影響呈色結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE／PNNL：TM-30 平均色保真、色域及局部色向量技術導讀",
+        "url": "https://www.energy.gov/sites/default/files/2022-04/ssl-royer-leukos-tm-30-tutorial-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1401",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1401,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "教學示意某相同版 TM-30 分析的兩色域：參考光所包圍的相對面積為 0.80，試驗光為 0.84。題定僅按面積比乘 100。整體 Rg 是多少？",
+    "options": [
+      "95",
+      "84",
+      "104",
+      "105"
+    ],
+    "answer": 3,
+    "solution": "Rg 類量值所用的是試驗面積除以參考面積，而非單看試驗圖的原測值。用 0.84÷0.80×100 得 105；這是整體面積尺度，並不把每個色向量的增減當成同一個比例。",
+    "explanation": "Rg 類量值所用的是試驗面積除以參考面積，而非單看試驗圖的原測值。用 0.84÷0.80×100 得 105；這是整體面積尺度，並不把每個色向量的增減當成同一個比例。",
+    "optionExplanations": [
+      "把分子分母反向且取近值",
+      "直接取試驗面積乘 100，未處理參考",
+      "把絕對面積差 0.04 當相對 4%",
+      "正確：以參考面積正規化試驗值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE／PNNL：TM-30 平均色保真、色域及局部色向量技術導讀",
+        "url": "https://www.energy.gov/sites/default/files/2022-04/ssl-royer-leukos-tm-30-tutorial-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1402",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1402,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "三盞白光燈都符合本案色溫範圍。選樣規定 Rf 至少 88、Rg 為 96 至 104。甲為 90/105，乙 89/101，丙 87/100。只問誰同時滿足這兩項？",
+    "options": [
+      "三盞皆符合",
+      "甲及乙",
+      "僅乙",
+      "僅丙"
+    ],
+    "answer": 2,
+    "solution": "逐一比對兩道門檻：甲的保真 90 達標但色域 105 超過上限；乙的 89 與 101 皆在允許範圍；丙雖色域合適，保真 87 不足。這裡的數值是本案設定條件，不是通用選燈法規。",
+    "explanation": "逐一比對兩道門檻：甲的保真 90 達標但色域 105 超過上限；乙的 89 與 101 皆在允許範圍；丙雖色域合適，保真 87 不足。這裡的數值是本案設定條件，不是通用選燈法規。",
+    "optionExplanations": [
+      "兩燈各有一個必要條件未達",
+      "甲的色域值過高",
+      "正確：乙兩項都在允許範圍",
+      "丙不符合保真下限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE／PNNL：TM-30 平均色保真、色域及局部色向量技術導讀",
+        "url": "https://www.energy.gov/sites/default/files/2022-04/ssl-royer-leukos-tm-30-tutorial-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1403",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1403,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "一組展燈需比對飽和紅色，但甲只公布傳統平均演色指數 Ra、乙同時附傳統特殊紅色指標 R9。採購員把甲的 Ra 直接和乙的 R9 數值相比，判定甲紅色更準。何者正確？",
+    "options": [
+      "兩欄不是同一量；應先取得同一版、同項指標及對應材料核對",
+      "只要額定功率一樣便可視為紅色相同",
+      "Ra 是 R9 的別名，可直接同尺度排名",
+      "把乙 R9 加回 Ra 的百分數即可求色溫"
+    ],
+    "answer": 0,
+    "solution": "一般演色指數為規定部分試樣的合成評價；特殊紅色指標評估的是另一指定試樣。不同對象的量不能拿兩個數字直接排高低。若實務問題涉及特定材料，還可另用相符光源條件作實物樣板。",
+    "explanation": "一般演色指數為規定部分試樣的合成評價；特殊紅色指標評估的是另一指定試樣。不同對象的量不能拿兩個數字直接排高低。若實務問題涉及特定材料，還可另用相符光源條件作實物樣板。",
+    "optionExplanations": [
+      "正確：比較需使用同一方法中對應的量",
+      "功率不推定紅色色度表現",
+      "一般評價不是特殊紅色試樣值",
+      "兩個顯色指標不能相加求白光色溫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE：Color and Spectrum 光色、色度及呈色的研究",
+        "url": "https://www.energy.gov/cmei/ssl/color-and-spectrum"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1404",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1404,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "某色向量圖以同一色相區在參考光下的點為起點。試驗光使平均點大致沿向外的徑向移動，角位移接近零。依這項圖解，最合理指向什麼？",
+    "options": [
+      "主要是轉色相，色度大幅降低",
+      "兩個色度坐標一定不變，只增加流明",
+      "主要是色度增強，色相角度變化較小",
+      "從向量方向可直接得知試驗光的瓦數"
+    ],
+    "answer": 2,
+    "solution": "在這類色相圖上，以色相角與至中心的距離分別解讀方向及色度。若平均位移近徑向向外且角位移不明顯，主要表現是較高的色度，不能由該方向推出照度、功耗或光源色溫。",
+    "explanation": "在這類色相圖上，以色相角與至中心的距離分別解讀方向及色度。若平均位移近徑向向外且角位移不明顯，主要表現是較高的色度，不能由該方向推出照度、功耗或光源色溫。",
+    "optionExplanations": [
+      "主要轉色相應較有角向分量",
+      "已量得點移動且指標不是流明",
+      "正確：徑向變長、角位移小",
+      "圖解不提供電氣功率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE／PNNL：TM-30 平均色保真、色域及局部色向量技術導讀",
+        "url": "https://www.energy.gov/sites/default/files/2022-04/ssl-royer-leukos-tm-30-tutorial-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1405",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1405,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "一個色向量圖同時有綠區向外與藍區向內。綠、藍兩方向的變化是否能在一個整體色域值中互相抵消到看似接近參考？",
+    "options": [
+      "兩個方向的移動都是相關色溫變化的量測",
+      "不可能，整體只要接近 100 便表示每個方向都零偏移",
+      "可能，所以可省掉所有局部資料決定呈色",
+      "可能，因此仍要看各方向的變化及所關心材料"
+    ],
+    "answer": 3,
+    "solution": "整體色域將多個方向包成一個面積，局部向外與向內的變化可能使總面積仍像參考，但形狀已不同。規格若在意某種材料或色區，應另看局部數值，不把整體接近視為局部皆相同。",
+    "explanation": "整體色域將多個方向包成一個面積，局部向外與向內的變化可能使總面積仍像參考，但形狀已不同。規格若在意某種材料或色區，應另看局部數值，不把整體接近視為局部皆相同。",
+    "optionExplanations": [
+      "這是呈色空間方向，非直接測白光色溫",
+      "整體值並沒有逐方向限制",
+      "越有抵消可能越需查局部",
+      "正確：面積相似而形狀可以有差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE／PNNL：TM-30 平均色保真、色域及局部色向量技術導讀",
+        "url": "https://www.energy.gov/sites/default/files/2022-04/ssl-royer-leukos-tm-30-tutorial-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1406",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1406,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "兩塊織物在一組選樣燈下看起來幾乎同色，換到另一組白光，保持相同照度與觀察幾何，兩塊顯出明顯不同。這個實驗最支持什麼？",
+    "options": [
+      "差異足以證明兩塊在任何條件一定同色",
+      "只要照度相同，顯色就與光譜完全無關",
+      "色樣可能在特定照明才有視覺同色，不宜把一次匹配當作所有光源皆同",
+      "必須是換燈後場地溫度改變才能出現差異"
+    ],
+    "answer": 2,
+    "solution": "物體色來自入射光譜與自身光譜反射特性的共同作用。兩塊在一種光源的視覺訊號可能相近，換另一種仍可分開；照度與觀察距離相同不是光譜條件完全相同的證據。",
+    "explanation": "物體色來自入射光譜與自身光譜反射特性的共同作用。兩塊在一種光源的視覺訊號可能相近，換另一種仍可分開；照度與觀察距離相同不是光譜條件完全相同的證據。",
+    "optionExplanations": [
+      "一次匹配的適用範圍有限",
+      "照度不是完整光譜",
+      "正確：符合光源變動引起的同色異譜現象",
+      "不需溫度就能由光譜改變呈色"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE：Color and Spectrum 光色、色度及呈色的研究",
+        "url": "https://www.energy.gov/cmei/ssl/color-and-spectrum"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1407",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1407,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "合約要求辦公桌燈於滿亮和最低可用亮度都保持相近的白光外觀。送審只附額定滿亮的一組色度。要完成驗證最缺什麼？",
+    "options": [
+      "只量調暗後維持相同色卡照片曝光，不核色度",
+      "直接用額定電壓與光輸出百分比推知色度不變",
+      "只補滿亮時的照度值即可",
+      "各指定調光點的色度資料及容許差，並確認測試控制方式與實裝一致"
+    ],
+    "answer": 3,
+    "solution": "某些燈具調光會刻意或非刻意改變光譜及白光色度。滿亮報告能覆蓋它的測試狀態，但不足以證明最暗點；應按實際使用的控制型式量出指定點並以相同度量比較容許變化。",
+    "explanation": "某些燈具調光會刻意或非刻意改變光譜及白光色度。滿亮報告能覆蓋它的測試狀態，但不足以證明最暗點；應按實際使用的控制型式量出指定點並以相同度量比較容許變化。",
+    "optionExplanations": [
+      "相機曝光無法單獨當成色度結果",
+      "亮度百分比不能推出光譜分布",
+      "又一個滿亮數據仍漏最低點",
+      "正確：實測需覆蓋題設要求的工況"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL CALiPER 23：可調白光 LED 的亮度與色度多工況測試",
+        "url": "https://www.pnnl.gov/publications/caliper-report-23-photometric-testing-white-tunable-led-luminaires"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1408",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1408,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "產品提供兩個獨立控制指令：甲選「白光設定」，乙選「光輸出比例」。系統整合只在 100% 亮度寫入三種白光場景，未驗證其餘組合。哪項是合理的測試設計？",
+    "options": [
+      "只驗每次滿亮即可證明所有低亮工況",
+      "用亮度與白光兩維挑代表工況，核對可達範圍，不以單一滿亮列外推全域",
+      "將兩指令永久綁定同一值即可證明獨立控制",
+      "只要有兩個指令，任何組合必可實現且光輸出不受影響"
+    ],
+    "answer": 1,
+    "solution": "兩個可分開設定的命令不等於設備在所有組合都具有相同可達範圍。把已驗的滿亮場景擴成涵蓋幾個亮度和白光設定的測試矩陣，能查出光量變化或極端混色時的性能與限制。",
+    "explanation": "兩個可分開設定的命令不等於設備在所有組合都具有相同可達範圍。把已驗的滿亮場景擴成涵蓋幾個亮度和白光設定的測試矩陣，能查出光量變化或極端混色時的性能與限制。",
+    "optionExplanations": [
+      "僅一列測試不涵蓋其他亮度",
+      "正確：在兩個控制維度中指定代表點",
+      "把兩參數鎖一起正好失去獨立測試能力",
+      "介面可下命令不等於照明實際達標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL CALiPER 23：可調白光 LED 的亮度與色度多工況測試",
+        "url": "https://www.pnnl.gov/publications/caliper-report-23-photometric-testing-white-tunable-led-luminaires"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1409",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1409,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "教學示意兩個 LED 通道的同一點色度資料，在相同絕對基準下的三刺激值 (X,Y,Z) 分別為 (36,40,24) 與 (12,20,18)。兩通道同時開啟且線性相加，求混合色度 x＝X/(X＋Y＋Z)。",
+    "options": [
+      "0.480",
+      "0.320",
+      "0.360",
+      "0.300"
+    ],
+    "answer": 1,
+    "solution": "先加各通道的三刺激值，得 X＝48、Y＝60、Z＝42，三值合計 150。x＝48÷150＝0.320。若先算每個通道的 x 再直接取平均，會漏掉兩通道刺激值總量不相同。",
+    "explanation": "先加各通道的三刺激值，得 X＝48、Y＝60、Z＝42，三值合計 150。x＝48÷150＝0.320。若先算每個通道的 x 再直接取平均，會漏掉兩通道刺激值總量不相同。",
+    "optionExplanations": [
+      "以第一通道總和值誤作混合分母",
+      "正確：先加絕對三刺激再歸一化",
+      "只用第一通道的色度 x",
+      "是兩通道色度 x 的無權重平均"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE：Color and Spectrum 光色、色度及呈色的研究",
+        "url": "https://www.energy.gov/cmei/ssl/color-and-spectrum"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1410",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1410,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "某教學色樣記錄在本題指定坐標系的兩點分別為 (0.216,0.478) 與 (0.219,0.474)。本題明定用平面歐氏距離作一致性檢核，門檻 0.0045。哪項符合題設？",
+    "options": [
+      "距離 0.0040，低於門檻",
+      "距離 0.0030，低於門檻",
+      "距離 0.0050，超過門檻",
+      "距離 0.0070，超過門檻"
+    ],
+    "answer": 2,
+    "solution": "兩軸差絕對值為 0.003 和 0.004。題定的直線距離是 √(0.003²＋0.004²)＝0.0050，大於 0.0045。實際照明產品若指定別的色差定義，不應拿這個簡化公式直接替代。",
+    "explanation": "兩軸差絕對值為 0.003 和 0.004。題定的直線距離是 √(0.003²＋0.004²)＝0.0050，大於 0.0045。實際照明產品若指定別的色差定義，不應拿這個簡化公式直接替代。",
+    "optionExplanations": [
+      "拿單一較大坐標差代替距離",
+      "只採較小的坐標差",
+      "正確：依兩軸差的平方和開根號，再比門檻",
+      "線性相加不是題設的直線距離"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE：Color and Spectrum 光色、色度及呈色的研究",
+        "url": "https://www.energy.gov/cmei/ssl/color-and-spectrum"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1411",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1411,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "同批洗牆燈的規格用均一白光，但下段量偏暖、上段量偏冷。現場確認沿牆面分別位在不同出光角。只依「已測光譜存在角向變化」，最有用的追加 QA 是什麼？",
+    "options": [
+      "只用燈具總流明判斷各角度色度相同",
+      "在對應實際牆面的多個出光角查色度，不能只看整燈積分讀數",
+      "無需量測，因同一盞燈所有角度必定同色",
+      "把牆面照度平均後當成各點都同色"
+    ],
+    "answer": 1,
+    "solution": "一盞燈的整體量測可反映總體光輸出，但斜角和正向光譜可能不一樣。題設已找到角向差異，應沿實際使用角度核對色度分布及實裝樣板，而不是用積分總值掩蓋一段冷、一段暖的現象。",
+    "explanation": "一盞燈的整體量測可反映總體光輸出，但斜角和正向光譜可能不一樣。題設已找到角向差異，應沿實際使用角度核對色度分布及實裝樣板，而不是用積分總值掩蓋一段冷、一段暖的現象。",
+    "optionExplanations": [
+      "總光通量不足以代表每個角度色度",
+      "正確：直接檢查實際用到的角向分布",
+      "同一盞燈不保證不同出光角相同",
+      "空間照度平均不是色度一致性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST：不同方向與全空間積分的 LED 色度量測",
+        "url": "https://www.nist.gov/programs-projects/solid-state-lighting-metrology"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1412",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1412,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "走道洗牆燈的外部光源型號及設定相同，但其中一組前方另加了淡琥珀色裝飾透片。送審只附沒有前片時的出光色度。若本案要求完工後兩組白光也要一致，還缺哪種證據？",
+    "options": [
+      "把有透片的一組照度提高便能保證白光外觀復原",
+      "在有、無透片的實裝配置下查輸出色度及差異，而非只看裸燈報告",
+      "裸燈色度一致即代表任意透片後也一致",
+      "只比兩組外殼尺寸，即可推知透片的顏色影響"
+    ],
+    "answer": 1,
+    "solution": "透片可能對不同波段有不同透射比例，因此裸燈相同並不代表通過透片後的色度相同。應按真正出光路徑比較有無附加光學元件下的量測，分開查光量折損與光色改變，不靠增加照度代替。",
+    "explanation": "透片可能對不同波段有不同透射比例，因此裸燈相同並不代表通過透片後的色度相同。應按真正出光路徑比較有無附加光學元件下的量測，分開查光量折損與光色改變，不靠增加照度代替。",
+    "optionExplanations": [
+      "增加光量不會必然取消波段選擇性",
+      "正確：使用能代表完工配置的光色證據",
+      "有色透片可能改變出射光譜",
+      "幾何尺寸不足以決定透射色度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE：Color and Spectrum 光色、色度及呈色的研究",
+        "url": "https://www.energy.gov/cmei/ssl/color-and-spectrum"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1413",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1413,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "一份展品照明報告列出不同光源下的 Rf，但所比較展品感受是「覺得更鮮明」。哪項推論相對謹慎？",
+    "options": [
+      "所有人偏好總是由最高 Rf 唯一決定",
+      "高保真必使所有物件比原先更飽和",
+      "高保真表示相對參考整體偏差較小，不等於觀者一定覺得更鮮明",
+      "觀者鮮明感等於 Rf 的百分數"
+    ],
+    "answer": 2,
+    "solution": "保真指標回答在測試與參考之間呈色有多相近，鮮明感則還與色域、各色區的色度改變、燈的情境及觀者偏好相關。保真高並不等同鮮明更強或普遍較受偏好。",
+    "explanation": "保真指標回答在測試與參考之間呈色有多相近，鮮明感則還與色域、各色區的色度改變、燈的情境及觀者偏好相關。保真高並不等同鮮明更強或普遍較受偏好。",
+    "optionExplanations": [
+      "偏好還受情境及其餘呈色特性影響",
+      "與參考近不表示比參考更飽和",
+      "正確：先區分測量目的和主觀感受",
+      "主觀鮮明不是同一尺度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE／PNNL：TM-30 平均色保真、色域及局部色向量技術導讀",
+        "url": "https://www.energy.gov/sites/default/files/2022-04/ssl-royer-leukos-tm-30-tutorial-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1414",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1414,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "甲、乙走道同樣訂 3,500 K，但甲側牆固定用海藍色耐擦面材，乙側牆為接近中性灰。燈具帳面色度一致，而完工甲牆的反射光在視覺上偏藍。最合理的檢查順序是什麼？",
+    "options": [
+      "先分清直接出射的光源色度和經材料反射後的光譜，再作樣板比較",
+      "先把兩牆照度設成相同就保證外觀同色",
+      "兩牆反射光差異只能是燈具老化不能是材料",
+      "只因牆偏藍就把實測燈具色度報告判作錯誤"
+    ],
+    "answer": 0,
+    "solution": "牆面並非完全中性的反射面，入射光經材料會改變光譜；光源讀值一致不代表不同色面都反射同樣的光。可在受控條件分別查直接白光及實際表面的反射效果，避免把面材效應誤記為燈批問題。",
+    "explanation": "牆面並非完全中性的反射面，入射光經材料會改變光譜；光源讀值一致不代表不同色面都反射同樣的光。可在受控條件分別查直接白光及實際表面的反射效果，避免把面材效應誤記為燈批問題。",
+    "optionExplanations": [
+      "正確：分開光源與照射表面並有針對性地比對",
+      "相同光量不消除材料反射光譜的差異",
+      "老化只是可能原因之一，題設已知材不同",
+      "材料可能解釋差異而不必先否定光源讀值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE：Color and Spectrum 光色、色度及呈色的研究",
+        "url": "https://www.energy.gov/cmei/ssl/color-and-spectrum"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1415",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1415,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明色度、調光及顯色",
+    "question": "圖書館更換同系列燈板後只在一側出現色度跳差，既有批與新批的原廠色溫牌值相同；牆上兩側亮度也已校得相近。若要確認是批次色度而非擺位與牆材，何種試驗更有辨識力？",
+    "options": [
+      "取兩批代表燈在同一量測位置與設定下比較，再交叉交換原位置",
+      "先換牆材直到差異看不出來，就證明兩批色度相同",
+      "量一側牆後用同牌值當作另一側讀數",
+      "只拍原位置各一張不同曝光的照片"
+    ],
+    "answer": 0,
+    "solution": "原位置同時包含方向、反射表面與水平照度等影響。先在一致條件對照兩批再將器具位置互換，若差異跟隨燈具而非位置，較能辨明是否為批次色度；相同標稱色溫並不排除分檔差。",
+    "explanation": "原位置同時包含方向、反射表面與水平照度等影響。先在一致條件對照兩批再將器具位置互換，若差異跟隨燈具而非位置，較能辨明是否為批次色度；相同標稱色溫並不排除分檔差。",
+    "optionExplanations": [
+      "正確：控制測試條件並用互換區分位置效應",
+      "遮蔽差異不等於照明器具的色度已相同",
+      "標稱牌值不是現場量測值",
+      "未控制曝光、位置及白平衡"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE：LED 光色及色彩一致性",
+        "url": "https://www.energy.gov/cmei/ssl/led-basics"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1530",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1530,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "甲住宅具有新建建造執照，領得使用執照已八個月，建物合法但剛簽首份買賣契約。依《住宅性能評估實施辦法》第 2 條，若此時分類，何者正確？",
+    "options": [
+      "屬新建住宅，因首次交易前都算新建",
+      "屬新建住宅，因建照種類已滿足全部條件",
+      "屬既有住宅，交易時間不會重啟領照六個月的期間",
+      "無法分類，首次點交前不屬合法住宅"
+    ],
+    "answer": 2,
+    "solution": "辦法的新建住宅定義要把建造執照性質與使用執照取得時間一起判斷。甲雖屬合法且有新建建照，但已超過取得使用執照六個月，分類為既有住宅。首次成交或點交不是這項定義的起算事件。",
+    "explanation": "辦法的新建住宅定義要把建造執照性質與使用執照取得時間一起判斷。甲雖屬合法且有新建建照，但已超過取得使用執照六個月，分類為既有住宅。首次成交或點交不是這項定義的起算事件。",
+    "optionExplanations": [
+      "首次交易不是時間條件",
+      "漏查使用執照的六個月門檻",
+      "正確：建照與使照期間都已查核",
+      "題目已表明合法，且仍可歸入既有住宅"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 2 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1531",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1531,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "規劃住宅性能報告目錄時，團隊已列入光環境與音環境，卻要把「空氣環境」改為「住戶售後滿意度」作為法定類別。依第 3 條，何者符合？",
+    "options": [
+      "空氣環境只在公共辦公建築評估，住宅不適用",
+      "只要加上防火安全，即可把其他類別任意改名",
+      "售後滿意度本來是法定類別，可替換空氣環境",
+      "空氣環境是獨立的法定性能類別，不因已有光、音兩類而消失"
+    ],
+    "answer": 3,
+    "solution": "第 3 條將不同的建築性能分為八類，各類依基準評出性能等級。空氣、光、音分別列為環境類別，不能互相代替；住戶滿意度即使對後續服務有參考價值，也不是此條列出的法定性能類別。",
+    "explanation": "第 3 條將不同的建築性能分為八類，各類依基準評出性能等級。空氣、光、音分別列為環境類別，不能互相代替；住戶滿意度即使對後續服務有參考價值，也不是此條列出的法定性能類別。",
+    "optionExplanations": [
+      "辦法明文適用住宅評估並包含空氣環境",
+      "共同出現在目錄不代表可改變法定類別",
+      "住戶滿意度不在八類清單",
+      "正確：空氣與光、音分列，名稱和功能不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 3 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1532",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1532,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "某新建住宅起造人只想提交音環境及光環境作為兩個自行選定的評估類別，並不申請結構安全單項。依第 4 條，何者正確？",
+    "options": [
+      "須先持有既有住宅評估報告，才可加入其餘類別",
+      "新建住宅除結構安全得單獨申請外，其他性能應一併申請",
+      "新建住宅可任選兩類，若同屬環境項目便足夠",
+      "新建住宅只要達到節能標準就可免其餘性能評估"
+    ],
+    "answer": 1,
+    "solution": "第 4 條針對新建住宅規定的是併同申請原則，例外只有結構安全可單獨提出。音及光雖為法定類別，並不能合成一個單獨申請的例外。既有住宅才允許依需求選擇項目，不可倒套到新建住宅。",
+    "explanation": "第 4 條針對新建住宅規定的是併同申請原則，例外只有結構安全可單獨提出。音及光雖為法定類別，並不能合成一個單獨申請的例外。既有住宅才允許依需求選擇項目，不可倒套到新建住宅。",
+    "optionExplanations": [
+      "既有住宅報告不是新建住宅的先決條件",
+      "正確：正確掌握新建住宅一併原則與例外",
+      "同屬環境範疇並無例外",
+      "節能達標不能替代該條申請方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 4 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1533",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1533,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "起造人在領取使用執照前完成新建住宅初步評估，施工只變更不涉及評估的內容，準備向原機構送查。依第 5 條，何種作法可適用文件例外？",
+    "options": [
+      "就不涉及評估的變更檢具說明書，可免附變更設計相關書圖",
+      "無須做任何書面說明，直接省略變更書圖",
+      "可把報告交不同機構補簽即取代原機構查核",
+      "既然改動不涉及評估，就免送查核確認全部文件"
+    ],
+    "answer": 0,
+    "solution": "文件例外有兩個條件：變更內容未涉及性能評估，且起造人檢具說明書。符合時只免附辦理變更設計的相關書圖，並未免除領照後送原機構查核的程序，也不等於核定竣工圖等其他資料一併免提。",
+    "explanation": "文件例外有兩個條件：變更內容未涉及性能評估，且起造人檢具說明書。符合時只免附辦理變更設計的相關書圖，並未免除領照後送原機構查核的程序，也不等於核定竣工圖等其他資料一併免提。",
+    "optionExplanations": [
+      "正確：符合例外而未擴張免附範圍",
+      "無說明書不符文件例外",
+      "原機構仍是規定的查核主體",
+      "免個別文件不是免整個確認程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 5 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1534",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1534,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "既有公寓大廈由管理委員會申請住宅性能評估，原使用執照影本一時找不到，但留有合法建築物證明。依第 6 條，可如何處理？",
+    "options": [
+      "一定要由全體所有權人各自申請，管委會不得申請",
+      "合法建築物證明不能作為使用執照影本的替代",
+      "管委會可備申請書、合法建築物證明及其他相關書圖向評估機構申請",
+      "持有證明後可跳過現場勘查直接取報告"
+    ],
+    "answer": 2,
+    "solution": "既有住宅既可由所有權人提出，也可由公寓大廈管理委員會提出。申請文件中，使用執照影本與合法建築物證明是可擇一的項目，仍須有申請書及其他相關書圖；評估機構也仍負有現場勘查與必要檢測責任。",
+    "explanation": "既有住宅既可由所有權人提出，也可由公寓大廈管理委員會提出。申請文件中，使用執照影本與合法建築物證明是可擇一的項目，仍須有申請書及其他相關書圖；評估機構也仍負有現場勘查與必要檢測責任。",
+    "optionExplanations": [
+      "條文容許管理委員會作申請人",
+      "兩類證明是選擇關係而非必須同時提交",
+      "正確：申請主體、替代文件及送件機構皆符合",
+      "證明合法性不代替評估現場程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 6 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1535",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1535,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "新建住宅初步評估通知書與最後性能評估報告書，在第 7 條指定記載的執照欄位上如何分配？",
+    "options": [
+      "兩文件均只填地號，不必列執照",
+      "兩者均只載建造執照",
+      "初步通知載建造執照核發日期及字號，最終報告載使用執照核發日期及字號",
+      "初步通知載使用執照、最終報告載建造執照"
+    ],
+    "answer": 2,
+    "solution": "初步評估可在使用執照核發前辦理，因此通知書的第 7 條指定執照資料是建造執照。正式的新建住宅性能評估報告對應完工使用階段，應記載使用執照的核發日期及字號；地址或地號屬其他記載事項。",
+    "explanation": "初步評估可在使用執照核發前辦理，因此通知書的第 7 條指定執照資料是建造執照。正式的新建住宅性能評估報告對應完工使用階段，應記載使用執照的核發日期及字號；地址或地號屬其他記載事項。",
+    "optionExplanations": [
+      "地號不取代執照資料",
+      "正式報告漏列使用執照資料",
+      "正確：精確對應兩階段文件各自欄位",
+      "初步與正式文件剛好填反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 7 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1536",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1536,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "住宅性能評估申請的第一次資料審查發現兩項缺漏。依第 8 條，評估機構應如何處理？",
+    "options": [
+      "只能由主管機關通知補正，評估機構無此工作",
+      "把缺漏拆成兩次通知並無限展延",
+      "發現缺漏當下必然拒絕，不通知補正",
+      "應一次通知補正；仍未補或未補全，得退回案件"
+    ],
+    "answer": 3,
+    "solution": "第 8 條規範文件不符時的先後處理。評估機構先集中告知待補資料，使申請人有一次補正機會；若沒有補正，或繳回的資料依舊不完整，才可依本條退回，不是任何文件不齊立即退件。",
+    "explanation": "第 8 條規範文件不符時的先後處理。評估機構先集中告知待補資料，使申請人有一次補正機會；若沒有補正，或繳回的資料依舊不完整，才可依本條退回，不是任何文件不齊立即退件。",
+    "optionExplanations": [
+      "明定評估機構應通知",
+      "原則是一次通知，不支持逐次分拆",
+      "不符規定先有補正處理",
+      "正確：正確反映通知義務與其後可退件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 8 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1537",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1537,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "申請一般住宅性能評估機構的法人聘有 22 名合格評估人員，但音環境類別僅有四名。只依第 9 條第 1 項人數條件，何者正確？",
+    "options": [
+      "可用行政人員抵音環境名額",
+      "總數達標，但音環境仍須至少五名評估人員",
+      "按各類人數平均五人即可",
+      "總人數達 20 即足夠"
+    ],
+    "answer": 1,
+    "solution": "一般指定須同時符合小組至少 20 名評估人員及各性能類別至少五名的條件。題中 22 人達總額，音環境四人卻未達類別下限；行政編制另有規定，不能移來抵充缺少的類別人力。",
+    "explanation": "一般指定須同時符合小組至少 20 名評估人員及各性能類別至少五名的條件。題中 22 人達總額，音環境四人卻未達類別下限；行政編制另有規定，不能移來抵充缺少的類別人力。",
+    "optionExplanations": [
+      "行政人員不是該類評估人力",
+      "正確：兩門檻都要檢查",
+      "平均會掩蓋單類不足",
+      "漏看各類別門檻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 9 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1538",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1538,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "一般住宅性能評估機構的申請計畫只寫「案件視情況派員」，未交代每案人數。依第 10 條，其評估作業流程要補哪項資料？",
+    "options": [
+      "只列評估小組名冊，不必列最低人數",
+      "指定獲准後才需要擬定作業流程",
+      "每年預估總案件量取代每案人數",
+      "每一申請案參與審查的最低評估人數"
+    ],
+    "answer": 3,
+    "solution": "執行計畫須具備評估作業流程，且第 10 條特別要求流程載明每申請案參與審查的評估人員最低人數。名冊只反映可派人數，年度預估只反映業務量，兩者不能取代每一件案子的最低審查配置。",
+    "explanation": "執行計畫須具備評估作業流程，且第 10 條特別要求流程載明每申請案參與審查的評估人員最低人數。名冊只反映可派人數，年度預估只反映業務量，兩者不能取代每一件案子的最低審查配置。",
+    "optionExplanations": [
+      "總人力不等於每案人力",
+      "計畫申請指定時已須提出",
+      "年度件數不是每案人力",
+      "正確：明定於流程中的細部要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 10 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1539",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1539,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "某人先在大學依第 11 條規定身分講授相關課程三年，後按該條研究員職類持續從事對應領域研究並有成果兩年，彼此不重疊。只問兩款年資能否合併，何者正確？",
+    "options": [
+      "第一款與第二款年資得合併，本題共五年",
+      "行政工作年資也可無條件合併",
+      "講授與研究分款規定，不可加總",
+      "先後不同職位須加權為十年"
+    ],
+    "answer": 0,
+    "solution": "第 11 條第 2 項允許第 1 項前兩款年資合併，題設三年講授與兩年研究不重複，共計五年。這個合計僅針對所列年資類型，也不能推論任何職類或任何領域的年資都能累加。",
+    "explanation": "第 11 條第 2 項允許第 1 項前兩款年資合併，題設三年講授與兩年研究不重複，共計五年。這個合計僅針對所列年資類型，也不能推論任何職類或任何領域的年資都能累加。",
+    "optionExplanations": [
+      "正確：3＋2＝5，且題目限定辦法適用的學術與研究年資",
+      "行政年資不在前兩款之內",
+      "不同款恰是第二項明定的合計對象",
+      "未設把年資加倍的規則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 11 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1540",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1540,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "一家既有住宅結構安全單項機構獲公告指定時，唯一所據的認可檢查證明自公告日起只剩兩年。單依第 13 條，此次指定期限最長多久？",
+    "options": [
+      "兩年",
+      "三年",
+      "一年",
+      "四年"
+    ],
+    "answer": 0,
+    "solution": "結構安全單項指定有自公告日起至多三年及不得超出認可檢查證明有效期的雙重限制。題中證明效期只有兩年，兩道上限取較短為兩年；不能直接把其他一般評估機構之四年套進來。",
+    "explanation": "結構安全單項指定有自公告日起至多三年及不得超出認可檢查證明有效期的雙重限制。題中證明效期只有兩年，兩道上限取較短為兩年；不能直接把其他一般評估機構之四年套進來。",
+    "optionExplanations": [
+      "正確：兩年同時符合兩項上限",
+      "三年上限仍受證明期限進一步約束",
+      "題目未提供使期限縮到一年的條件",
+      "四年是一般指定的規則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 13 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1541",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1541,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "評估機構已換代表人和營業地址，打算等下一次申請重新指定時再說。僅依第 15 條，哪項處理正確？",
+    "options": [
+      "自變更日起一個月內報請中央主管機關同意",
+      "只須在公司內部更新名冊",
+      "隨下一次半年統計彙報即可",
+      "等新案申請人詢問再說明就好"
+    ],
+    "answer": 0,
+    "solution": "代表人及地址均為第 15 條規定的申報變更事項。辦法以變更當日為期限起點，要求一個月內報中央主管機關同意，不能拖到重新指定或半年度統計才一併反映，也不能僅更新內部資料。",
+    "explanation": "代表人及地址均為第 15 條規定的申報變更事項。辦法以變更當日為期限起點，要求一個月內報中央主管機關同意，不能拖到重新指定或半年度統計才一併反映，也不能僅更新內部資料。",
+    "optionExplanations": [
+      "正確：對象、時點與動作均正確",
+      "內部更新不是向主管機關報請",
+      "半年統計是獨立程序",
+      "客戶溝通不代替法定報請"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 15 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1542",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1542,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "中央主管機關擬就某指定評估機構辦理一次不定期現場勘查。只依第 16 條，哪項說法正確？",
+    "options": [
+      "只能在核定期限屆滿當日勘查",
+      "不定期不等於不通知，辦理前仍應通知機構，並得要求相關資料",
+      "僅地方政府能實施勘查",
+      "勘查只看現場，不得索取資料"
+    ],
+    "answer": 1,
+    "solution": "中央主管機關可依需要不定期查核評估業務，並可要求機構提供與查核相關資料。但第 16 條也明定辦理前應通知受查機構。排程無固定週期與每次應事先通知，是兩項可同時成立的規則。",
+    "explanation": "中央主管機關可依需要不定期查核評估業務，並可要求機構提供與查核相關資料。但第 16 條也明定辦理前應通知受查機構。排程無固定週期與每次應事先通知，是兩項可同時成立的規則。",
+    "optionExplanations": [
+      "並沒有把現場查核限於屆期時點",
+      "正確：正確區分排程彈性與通知程序",
+      "此條授權中央主管機關",
+      "條文明列得要求相關資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 16 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1543",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1543,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "某機構被中央主管機關依第 17 條廢止指定，兩年後要重新申請。僅就同條期間限制，何者正確？",
+    "options": [
+      "只要設施改善即可重申",
+      "完成半年報後即可提出",
+      "仍在自廢止指定日起三年內，不得重申",
+      "期間從原指定公告日期起算"
+    ],
+    "answer": 2,
+    "solution": "指定被廢止後的重新申請限制以廢止指定當日為起算。三年內不得重新申請，而兩年仍在禁止範圍內。機構改善條件或例行彙報，不會提前結束這個期間，原指定也不是起算點。",
+    "explanation": "指定被廢止後的重新申請限制以廢止指定當日為起算。三年內不得重新申請，而兩年仍在禁止範圍內。機構改善條件或例行彙報，不會提前結束這個期間，原指定也不是起算點。",
+    "optionExplanations": [
+      "改善設施不會消滅期間限制",
+      "彙報週期不同於重新申請禁限",
+      "正確：兩年短於三年且起算正確",
+      "應從廢止日起算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 17 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1544",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1544,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "受指定評估機構每天更新案件台帳。依第 18 條，受理案件及其評估情形應依何種對外彙報辦理？",
+    "options": [
+      "每半年彙報中央主管機關備查",
+      "只在重新指定時報一次",
+      "每年報社區管委會",
+      "每月報地方核定"
+    ],
+    "answer": 0,
+    "solution": "日常台帳是機構內部管理措施，法定對外彙報另有週期和對象。第 18 條要求每半年向中央主管機關彙報受理案件、申請人名稱及評估情形，程序是備查，而非等每案核定或指定屆期。",
+    "explanation": "日常台帳是機構內部管理措施，法定對外彙報另有週期和對象。第 18 條要求每半年向中央主管機關彙報受理案件、申請人名稱及評估情形，程序是備查，而非等每案核定或指定屆期。",
+    "optionExplanations": [
+      "正確：半年與中央備查正是法定內容",
+      "重新指定不能取代例行彙報",
+      "管委會不是主管機關",
+      "頻率、主管機關與程序均不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 18 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1545",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1545,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "既有住宅已達中央公告屋齡並申請性能評估。團隊把此項補助列為保證到位的經費。依第 20 條，何者正確？",
+    "options": [
+      "已達屋齡就全額補助",
+      "既有住宅同時取得新建住宅獎牌",
+      "中央得視政府財源酌予補助評估費，不是當然核給",
+      "使照已取得即保證補助"
+    ],
+    "answer": 2,
+    "solution": "辦法區分新建住宅達一定等級的表揚措施，及既有住宅達一定屋齡的評估費用補助。後者的文字仍是依政府財源狀況酌給，符合屋齡不能直接推為確定領到，更不能推定補助金額為全部費用。",
+    "explanation": "辦法區分新建住宅達一定等級的表揚措施，及既有住宅達一定屋齡的評估費用補助。後者的文字仍是依政府財源狀況酌給，符合屋齡不能直接推為確定領到，更不能推定補助金額為全部費用。",
+    "optionExplanations": [
+      "不保證核給或全額",
+      "頒獎對象與補助對象有區別",
+      "正確：準確呈現酌予補助",
+      "取得執照不表示符合補助要件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 20 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1546",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1546,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "假設符合補助條件的既有住宅申請非結構類性能評估，評估費用為 80,000 元。只算第 21 條的一般比例上限，不考慮中央另訂更低比率或金額上限，最多多少？",
+    "options": [
+      "36,000 元",
+      "40,000 元",
+      "80,000 元",
+      "44,000 元"
+    ],
+    "answer": 0,
+    "solution": "一般既有住宅評估補助不得超過費用的 45％，結構安全類別才有提高比例的空間。題目明確排除該例外及另訂更低上限，將 80,000 乘以 0.45，即得比例上限 36,000 元，並不表示必定核給。",
+    "explanation": "一般既有住宅評估補助不得超過費用的 45％，結構安全類別才有提高比例的空間。題目明確排除該例外及另訂更低上限，將 80,000 乘以 0.45，即得比例上限 36,000 元，並不表示必定核給。",
+    "optionExplanations": [
+      "正確：正確適用一般 45％比例",
+      "誤用 50％",
+      "全額超過一般比例上限",
+      "55％為未補部分的對應比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 21 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1547",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1547,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "公寓大廈管理委員會向地方申請既有住宅性能評估費用補助。依第 22 條，其區分所有權人會議紀錄允許代替哪份文件，而非代替全份申請？",
+    "options": [
+      "土地與建物登記謄本",
+      "使用執照影本",
+      "評估申請書",
+      "需申撥補助評估費用表"
+    ],
+    "answer": 0,
+    "solution": "申請補助的法定文件中包含土地、建物登記謄本與使用執照影本。申請人為公寓大廈管理委員會時，可以區分所有權人會議紀錄替代的是謄本，不是同款的使用執照，也不是其他款規定的申請表件。",
+    "explanation": "申請補助的法定文件中包含土地、建物登記謄本與使用執照影本。申請人為公寓大廈管理委員會時，可以區分所有權人會議紀錄替代的是謄本，不是同款的使用執照，也不是其他款規定的申請表件。",
+    "optionExplanations": [
+      "正確：會議紀錄所能替代的是謄本",
+      "該文件與謄本同款列出，但未被代替",
+      "申請書仍為獨立項目",
+      "費用表仍應備齊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 22 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1548",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1548,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "既有住宅的評估補助已經核定，現已完成評估並取得報告。依第 23 條，何者負責向哪個機關申請核撥評估費？",
+    "options": [
+      "評估機構備文件向直轄市或縣市主管機關申請核撥",
+      "管理委員會向原設計人申請核撥",
+      "評估機構未完成評估前即可直接將補助列為收款",
+      "申請人一律向中央申請核撥"
+    ],
+    "answer": 0,
+    "solution": "第 23 條處理的是核定補助之後的撥款階段，與先前決定能否補助的申請不同。評估機構在完成性能評估後，持核准函、請撥領據、報告等文件，向地方主管機關提出核撥申請。",
+    "explanation": "第 23 條處理的是核定補助之後的撥款階段，與先前決定能否補助的申請不同。評估機構在完成性能評估後，持核准函、請撥領據、報告等文件，向地方主管機關提出核撥申請。",
+    "optionExplanations": [
+      "正確：主體、時點與主管機關皆符合",
+      "設計人無核撥權",
+      "完成評估是本條請撥前提",
+      "把申請階段主體和款項核撥混在一起"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 23 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1549",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1549,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "某既有住宅已受補助做結構安全單項初評，結果為需進行耐震能力詳細評估。依第 24 條，同類補助一次的原則對這項後續評估如何適用？",
+    "options": [
+      "不論何種性能，同類同住宅一律永久禁止第二次補助",
+      "初評結果認為無須詳細評估時也有相同例外",
+      "必須連同光、音等各類都申請才可續辦",
+      "符合結構安全單項且初評需詳細評估的例外，後續得予補助"
+    ],
+    "answer": 3,
+    "solution": "原則上同一性能類別只補助一次，但第 24 條對補助項目僅是結構安全、且初評發現需要耐震能力詳細評估的案件保留例外。這使後續詳細評估有補助可能，並非任何初評或任何其他類別都可以重複申請。",
+    "explanation": "原則上同一性能類別只補助一次，但第 24 條對補助項目僅是結構安全、且初評發現需要耐震能力詳細評估的案件保留例外。這使後續詳細評估有補助可能，並非任何初評或任何其他類別都可以重複申請。",
+    "optionExplanations": [
+      "漏掉條文明列的例外",
+      "必須有需進行詳細評估的初評結果",
+      "例外前提是結構安全單項，不是加報其他類別",
+      "正確：正確區分原則與特例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 24 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1550",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1550,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "既有住宅補助已撥付，後查得申報的評估類別及項目有浮報。僅依第 25 條，主管機關在補助款方面可採何措施？",
+    "options": [
+      "追回已撥付的全部或部分評估費補助",
+      "只能請機構補打一份附表，不能處理補助款",
+      "只准停止下一年度申請，已撥款一概不得追回",
+      "只有申請人同意退費才可能追回"
+    ],
+    "answer": 0,
+    "solution": "第 25 條把浮報性能類別或評估項目列為得追回的事由之一。已撥付的評估費補助並非不可處理，主管機關得依規定追回全部或部分；不必把浮報當成可用補打一份表格即消除的普通缺漏。",
+    "explanation": "第 25 條把浮報性能類別或評估項目列為得追回的事由之一。已撥付的評估費補助並非不可處理，主管機關得依規定追回全部或部分；不必把浮報當成可用補打一份表格即消除的普通缺漏。",
+    "optionExplanations": [
+      "正確：符合追回事由及範圍",
+      "補表不取代依法追回已撥款",
+      "條文明確允許處理已撥款",
+      "未以申請人同意作為要件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 25 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=25"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1551",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1551,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "某縣規劃補助保留民族特色的住宅屋舍修繕。就《住宅法》第 39 條的居住品質措施，何者正確？",
+    "options": [
+      "住宅必須是公有才可能採措施",
+      "只有取得古蹟指定才可辦理",
+      "只有新建案可採本條，既有屋舍修繕不在範圍",
+      "符合地方、民族特色或歷史原貌等要求者，主管機關得就相關住宅修繕辦理補助或獎勵"
+    ],
+    "answer": 3,
+    "solution": "第 39 條以營造住宅景觀及風貌為目的，將新建、增建、改建、修建與修繕納入可補助或獎勵的住宅工作。地方特色、民族特色或歷史原貌為其要件範圍，並不一般性限於公有案或已指定古蹟。",
+    "explanation": "第 39 條以營造住宅景觀及風貌為目的，將新建、增建、改建、修建與修繕納入可補助或獎勵的住宅工作。地方特色、民族特色或歷史原貌為其要件範圍，並不一般性限於公有案或已指定古蹟。",
+    "optionExplanations": [
+      "條文沒有普遍排除私有住宅",
+      "文化資產指定不是本條共同門檻",
+      "修繕明列在規定內",
+      "正確：兼顧特色條件、主管機關裁量和工程型態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅法第 39 條（民國 115/3/4 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070195&flno=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1552",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1552,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "縣府擬執行不符基本居住水準家戶的清查。依《住宅法》第 40 條，中央與地方的法定分工何者正確？",
+    "options": [
+      "基本居住水準頒布一次後不可修正",
+      "清查完全由住宅權利人自願向建築師申報，政府無義務",
+      "地方自行訂定全國水準，中央只做單戶清查",
+      "中央訂定水準且每四年檢視，地方負責清查，中央補助清查作業"
+    ],
+    "answer": 3,
+    "solution": "基本居住水準由中央依居住需求、公共安全衛生、社會經濟等條件訂定，並每四年檢視修正。地方主管機關則清查不符水準的家戶，可訂輔導改善執行計畫，中央依法補助地方辦理清查。",
+    "explanation": "基本居住水準由中央依居住需求、公共安全衛生、社會經濟等條件訂定，並每四年檢視修正。地方主管機關則清查不符水準的家戶，可訂輔導改善執行計畫，中央依法補助地方辦理清查。",
+    "optionExplanations": [
+      "條文明定週期檢視",
+      "地方依法負清查責任",
+      "顛倒中央及地方的權責",
+      "正確：正確區分訂定檢視與地方查訪"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅法第 40 條（民國 115/3/4 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070195&flno=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1553",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1553,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "一棟住宅已有正式性能評估報告，辦理所有權移轉或點交。就《住宅法》第 44 條，哪項交付方式完整？",
+    "options": [
+      "應一併交付住宅所有權人，以及公寓大廈管理委員會或管理負責人",
+      "只交管委會，所有權人不能取得",
+      "只交興建者，交屋只需告知評估等級",
+      "只給評估機構留存，相關人不須持有"
+    ],
+    "answer": 0,
+    "solution": "第 44 條要求已作成的報告在所有權移轉或點交時隨同交付，目的在讓後續住宅所有權人及社區法定管理主體都有完整性能資料。由機構保存底稿、通知等級或只交其中一個對象，均不能代替完整交付。",
+    "explanation": "第 44 條要求已作成的報告在所有權移轉或點交時隨同交付，目的在讓後續住宅所有權人及社區法定管理主體都有完整性能資料。由機構保存底稿、通知等級或只交其中一個對象，均不能代替完整交付。",
+    "optionExplanations": [
+      "正確：兩類接收主體均具備",
+      "漏了住宅所有權人",
+      "興建者交付時口頭告知無法替代報告",
+      "機構留底不等於交付"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅法第 44 條（民國 115/3/4 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070195&flno=44"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1554",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1554,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "住宅主管機關建立屋況資訊庫，有建議只發布交易量，完全不蒐集住宅環境風險和居住滿意度。依《住宅法》第 47 條，哪項回應正確？",
+    "options": [
+      "一律禁止蒐集環境風險，避免影響價格",
+      "住宅法只要求新屋門牌統計",
+      "居住品質、環境風險及滿意度屬法定應定期蒐集、分析及公布的住宅資訊",
+      "環境風險只能由營造廠自願發布"
+    ],
+    "answer": 2,
+    "solution": "第 47 條的住宅資訊不只包含買賣供需與價格，也包含居住品質狀況、住宅環境風險與居住滿意度。主管機關應定期處理並公布這類資訊，至於蒐集、運用與發布的方式仍須符合相關法令。",
+    "explanation": "第 47 條的住宅資訊不只包含買賣供需與價格，也包含居住品質狀況、住宅環境風險與居住滿意度。主管機關應定期處理並公布這類資訊，至於蒐集、運用與發布的方式仍須符合相關法令。",
+    "optionExplanations": [
+      "條文有蒐集義務，且仍受發布法令約束",
+      "住宅資訊範圍遠不止門牌",
+      "正確：正確列出法定品質類資訊",
+      "主管機關才負定期處理責任"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅法第 47 條（民國 115/3/4 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070195&flno=47"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1555",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1555,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "住宅興建公司先取得建造執照，隔一段時間才依法申報開工。依《住宅法》第 51 條，向住宅所在地地方主管機關提供相關統計資訊的 30 天期限從何事起算？",
+    "options": [
+      "與承造人簽約之日",
+      "領得使用執照",
+      "申報開工日",
+      "建造執照核發當日"
+    ],
+    "answer": 2,
+    "solution": "第 51 條的規範對象是從事住宅興建的公司或商號。取得建造執照是題設階段，但提交統計資訊的期限文字是從申報開工日起三十日內，收件機關為住宅所在地的直轄市或縣市主管機關。",
+    "explanation": "第 51 條的規範對象是從事住宅興建的公司或商號。取得建造執照是題設階段，但提交統計資訊的期限文字是從申報開工日起三十日內，收件機關為住宅所在地的直轄市或縣市主管機關。",
+    "optionExplanations": [
+      "私契生效日非申報開工日",
+      "使用執照是完工階段文件，非本條起點",
+      "正確：符合法定的 30 天起算事件",
+      "建照已取得與申報開工先後不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅法第 51 條（民國 115/3/4 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070195&flno=51"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1556",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1556,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "某政府興建的國宅社區為單一宗地，符合《住宅法》第 61 條第 1 項設施更名條件，且非都市計畫公共設施用地。甲戶專有部分 96 m²，全社區專有部分合計 4,800 m²。僅算甲戶個別所有權比率，為何？",
+    "options": [
+      "2％",
+      "4.8％",
+      "按戶數平均，無須計算面積",
+      "20％"
+    ],
+    "answer": 0,
+    "solution": "第 61 條第二項原則用個別專有部分樓地板面積除以社區全部專有部分樓地板面積。題目已限定單宗地，不需判斷多宗土地例外。將 96 除以 4,800 得 0.02，即 2％，不能加計共用面積或按戶數平分。",
+    "explanation": "第 61 條第二項原則用個別專有部分樓地板面積除以社區全部專有部分樓地板面積。題目已限定單宗地，不需判斷多宗土地例外。將 96 除以 4,800 得 0.02，即 2％，不能加計共用面積或按戶數平分。",
+    "optionExplanations": [
+      "正確：面積比例換算正確",
+      "並非指定分子與分母之商",
+      "基準為專有樓地板面積，而非戶數",
+      "小數轉百分比時多算十倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅法第 61 條（民國 115/3/4 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070195&flno=61"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1557",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1557,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅性能評估程序",
+    "question": "主管機關要開辦住宅性能評估制度的公開說明與評估人員訓練，考慮委託專業團體實施。依《住宅性能評估實施辦法》第 19 條，何者正確？",
+    "options": [
+      "只能委託住宅所有權人輪值主辦",
+      "主管機關得委託專業團體或機構協助宣導推廣及評估人員教育訓練",
+      "受委託訓練的團體因此自動成為所有評估案件的法定指定機構",
+      "只能辦宣導，訓練不得委託"
+    ],
+    "answer": 1,
+    "solution": "宣導推廣及評估人員教育訓練，均是第 19 條所列得委託專業團體或機構協助的工作。委託這兩類工作不等於指定住宅性能評估機構，不能以受訓或承辦訓練為由，直接認定團體已取得受理個案的資格。",
+    "explanation": "宣導推廣及評估人員教育訓練，均是第 19 條所列得委託專業團體或機構協助的工作。委託這兩類工作不等於指定住宅性能評估機構，不能以受訓或承辦訓練為由，直接認定團體已取得受理個案的資格。",
+    "optionExplanations": [
+      "一般住宅所有權人不是本條所列的專業委託對象",
+      "正確：正確辨認工作內容與可受託對象",
+      "受託範圍並不包含自動取得指定",
+      "訓練同樣明列為得委託範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "住宅性能評估實施辦法第 19 條（民國 115/7/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1307",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1307,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "生土牆的自重換算",
+    "question": "兩種教室生土牆模型皆高 2.4 m，每延米比較。甲厚 0.30 m、密度 1,800 kg/m³；乙厚 0.24 m。若希望乙每延米的自重與甲相同，忽略表層和含水變化，乙密度應為何？",
+    "options": [
+      "2,160 kg/m³",
+      "2,250 kg/m³",
+      "1,440 kg/m³",
+      "1,800 kg/m³"
+    ],
+    "answer": 1,
+    "solution": "同一牆高與重力加速度下，每延米自重正比於厚度乘體積密度。甲的乘積為 0.30×1,800＝540 kg/m²；以乙厚 0.24 m 除回，得 2,250 kg/m³。題目只平衡自重，不表示兩牆剛度或強度相同。",
+    "explanation": "同一牆高與重力加速度下，每延米自重正比於厚度乘體積密度。甲的乘積為 0.30×1,800＝540 kg/m²；以乙厚 0.24 m 除回，得 2,250 kg/m³。題目只平衡自重，不表示兩牆剛度或強度相同。",
+    "optionExplanations": [
+      "該值可能來自粗略加成，不能重現同一面密度。",
+      "正確：相同面密度除以新厚度即可。",
+      "把厚牆改薄的比例誤乘到密度。",
+      "同密度而厚度變小，自重會減少。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Standards New Zealand：2024 生土建築材料、施工與工程設計標準",
+        "url": "https://www.standards.govt.nz/news-and-updates/newly-revised-earth-building-standards-help-marry-future-solutions-with-traditional-techniques"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1308",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1308,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "生土牆的趾部名義應力",
+    "question": "課堂模型一段土坯牆長 1 m，題定線性壓應力沿厚度變化，截面保持全接觸。同一對外緣（數值順序依左、右）的壓應力由初始 50、30 kPa 變為 62、18 kPa。只據這組數字，整體壓力合力與作用線怎麼變？",
+    "options": [
+      "合力增大，作用線不變",
+      "合力不變，作用線向較大壓力一側移",
+      "合力減小，作用線向較小壓力側移",
+      "合力不變，作用線仍在厚度中央"
+    ],
+    "answer": 1,
+    "solution": "兩組平均壓應力皆為 40 kPa，截面幾何不變故合力不變。第二組兩側的差較大，其線性應力圖有更強的不對稱分量，壓力分布之形心向較大壓力的一側偏移更多。這不要求把非線性脫空的模型混入。",
+    "explanation": "兩組平均壓應力皆為 40 kPa，截面幾何不變故合力不變。第二組兩側的差較大，其線性應力圖有更強的不對稱分量，壓力分布之形心向較大壓力的一側偏移更多。這不要求把非線性脫空的模型混入。",
+    "optionExplanations": [
+      "平均仍 40 kPa，不支持合力增加。",
+      "正確：分別比較應力圖的面積與形心。",
+      "平均值未降低，且作用線往壓應力較大側偏。",
+      "兩組均非對稱分布，因此形心不在中線。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE CodeHub：生土建築工程設計的材料與力學範圍",
+        "url": "https://codehub.building.govt.nz/assets/_generated_pdfs/nzs-42972020-19548.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1309",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1309,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "夯土的分層孔隙線索",
+    "question": "夯土試牆由同批混合料逐層夯實。高度相鄰的兩等厚層乾燥後，每立方公尺平均乾質量分別 1,960 與 1,760 kg；題定固體顆粒密度相同。只問在題定假設下，哪項可支持？",
+    "options": [
+      "較低乾密度層完全沒有孔隙",
+      "兩層孔隙率相同，因來源相同",
+      "可直接認定較低乾密度層抗剪強度恰少 200 kPa",
+      "較低乾密度層的平均孔隙率較大"
+    ],
+    "answer": 3,
+    "solution": "乾密度表示單位整體體積內包含的乾固體質量。既然固體顆粒密度相同，較低的乾密度代表同一總體積內固體所占體積較少，因而平均孔隙率較大。這項推論不會直接給出力學強度數字。",
+    "explanation": "乾密度表示單位整體體積內包含的乾固體質量。既然固體顆粒密度相同，較低的乾密度代表同一總體積內固體所占體積較少，因而平均孔隙率較大。這項推論不會直接給出力學強度數字。",
+    "optionExplanations": [
+      "顆粒密度固定時，低乾密度不會意味無孔隙。",
+      "同樣顆粒來源仍可夯出不同孔隙。",
+      "200 kg/m³ 是密度差，不能改作剪強度差。",
+      "正確：按固體體積占比和孔隙體積互補作比較。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE CodeHub：NZS 4298 生土材料與試驗（技術背景）",
+        "url": "https://codehub.building.govt.nz/resources/42981998nzs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1310",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1310,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "夯土的品質取樣",
+    "question": "一面夯土試牆工法有兩種層厚；核對顯示較厚的層主要在頂部，較薄的都在底部。若均只在頂部取三個芯樣，下列何者最能改善「層厚是否影響材料表現」的判讀？",
+    "options": [
+      "另外製作不同厚度層在相近高度和相同夯實程序下的成對試區",
+      "把所有試樣的高度標記刪除",
+      "再在原三個孔旁多取同厚同高度試樣",
+      "單以牆總高度除以取樣數當作夯層厚度"
+    ],
+    "answer": 0,
+    "solution": "目前層厚與高度同時改變，故取頂部樣本不足以把材料差異歸因於層厚。安排相近高度、同材料及同一夯實程序的不同層厚試區，並分開保留位置，可較直接辨識這項變因。題目不依少數樣本推定整牆能力。",
+    "explanation": "目前層厚與高度同時改變，故取頂部樣本不足以把材料差異歸因於層厚。安排相近高度、同材料及同一夯實程序的不同層厚試區，並分開保留位置，可較直接辨識這項變因。題目不依少數樣本推定整牆能力。",
+    "optionExplanations": [
+      "正確：控制高度等條件後，有目的地改變層厚。",
+      "刪除會使高度與層厚混雜更難釐清。",
+      "增加相同工況的樣本沒有引入所需的對照。",
+      "取樣個數不是施工層數，無法反推每一層。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE CodeHub：NZS 4298 生土材料與試驗（技術背景）",
+        "url": "https://codehub.building.govt.nz/resources/42981998nzs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1311",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1311,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "生土牆的約束收縮",
+    "question": "教學兩段同材料夯土試體具有相同自由乾燥收縮量。甲兩端可自由移，乙端部被剛性試架拉住使標距不變；題定荷載未超出材料線性範圍。哪個判斷合乎變形分解？",
+    "options": [
+      "乙無總伸縮，但須有與自由收縮反號的機械應變",
+      "兩段端點位移相同且均無機械應變",
+      "甲端部會有較大拉力，因其縮短幅度較大",
+      "乙的材料必然完全沒有自由收縮趨勢"
+    ],
+    "answer": 0,
+    "solution": "總應變可寫成材料的自由收縮應變加上機械應變。甲可自由縮短，理想下不需軸向反力；乙在試架拘束下總應變為零，必須以機械拉應變補償負的收縮應變。這是題定線性初始模型，不等於實牆的裂縫判定。",
+    "explanation": "總應變可寫成材料的自由收縮應變加上機械應變。甲可自由縮短，理想下不需軸向反力；乙在試架拘束下總應變為零，必須以機械拉應變補償負的收縮應變。這是題定線性初始模型，不等於實牆的裂縫判定。",
+    "optionExplanations": [
+      "正確：總應變為零時，機械伸長分量抵銷材料自由縮短。",
+      "甲可移動而乙的標距不變，兩端變位不相同。",
+      "自由縮短不需拘束拉力，較大的反力反而出現在乙。",
+      "邊界阻止總縮短，不能取消材料的自由收縮趨勢。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE CodeHub：NZS 4298 生土材料與試驗（技術背景）",
+        "url": "https://codehub.building.govt.nz/resources/42981998nzs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1312",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1312,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "生土試件的觀察區分",
+    "question": "某生土小試件接受噴水沖蝕試驗後表面流失顆粒，但仍未量測純壓破壞荷載。報告最合適寫法是？",
+    "options": [
+      "既然沒有壓力曲線，表面也沒有受蝕",
+      "表面流失量就是單軸抗壓強度",
+      "噴頭壓力設定即等於牆體的承壓上限",
+      "能描述沖蝕反應，未能單獨給出抗壓強度"
+    ],
+    "answer": 3,
+    "solution": "噴水沖蝕與單軸抗壓使用不同作用方式、讀值及失效機制。已有試驗可以記錄表面耐久性相關反應，例如受蝕深度，但若要知道抗壓強度，仍需該力學性質對應的試驗證據。",
+    "explanation": "噴水沖蝕與單軸抗壓使用不同作用方式、讀值及失效機制。已有試驗可以記錄表面耐久性相關反應，例如受蝕深度，但若要知道抗壓強度，仍需該力學性質對應的試驗證據。",
+    "optionExplanations": [
+      "未量壓縮不否定噴水下的觀察事實。",
+      "沖蝕去除材料的深度或量不能直接換成強度。",
+      "噴頭設定描述外部試驗輸入，不是牆體承載值。",
+      "正確：把已量到的表面性質與缺少的力學性質區分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE CodeHub：NZS 4298 生土材料與試驗（技術背景）",
+        "url": "https://codehub.building.govt.nz/resources/42981998nzs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1313",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1313,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "生土試件的雙向收縮",
+    "question": "一塊夯土試片在平面兩方向乾燥收縮：長 200→196 mm，寬 100→99 mm。只比較投影面積，面積收縮率是多少？",
+    "options": [
+      "0.98%",
+      "2.00%",
+      "2.98%",
+      "3.02%"
+    ],
+    "answer": 2,
+    "solution": "初始投影面積為 200×100＝20,000 mm²，乾後為 196×99＝19,404 mm²，差 596 mm²，因此收縮 2.98%。直接把兩線收縮率 2% 與 1% 相加僅是近似，會漏掉兩方向乘積項。",
+    "explanation": "初始投影面積為 200×100＝20,000 mm²，乾後為 196×99＝19,404 mm²，差 596 mm²，因此收縮 2.98%。直接把兩線收縮率 2% 與 1% 相加僅是近似，會漏掉兩方向乘積項。",
+    "optionExplanations": [
+      "量到的是平面面積變化，不能只擇一方向。",
+      "相當於忽略了寬度的收縮。",
+      "正確：以乾後實際長寬相乘並除初始面積。",
+      "把乘積修正項錯加回收縮量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE CodeHub：NZS 4298 生土材料與試驗（技術背景）",
+        "url": "https://codehub.building.govt.nz/resources/42981998nzs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1314",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1314,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "生土牆的受壓面積判讀",
+    "question": "土坯牆帽在模型中以 30 kN 壓力作用於牆頂，長向接觸原定 0.60 m、厚 0.25 m。切片觀測顯示只有長向 0.45 m 確實接觸，全厚仍接觸。只取實際接觸區平均壓應力，為何？",
+    "options": [
+      "約 267 kPa",
+      "約 300 kPa",
+      "約 333 kPa",
+      "200 kPa"
+    ],
+    "answer": 0,
+    "solution": "應以真正接觸的面積去平均題定力，分母為 0.45×0.25＝0.1125 m²。30/0.1125＝266.7 kN/m²，約 267 kPa。原名義面積 0.15 m²所得 200 kPa 不能描述較小接觸面上的平均值。",
+    "explanation": "應以真正接觸的面積去平均題定力，分母為 0.45×0.25＝0.1125 m²。30/0.1125＝266.7 kN/m²，約 267 kPa。原名義面積 0.15 m²所得 200 kPa 不能描述較小接觸面上的平均值。",
+    "optionExplanations": [
+      "正確：30 kN 均攤至題定實際接觸面積。",
+      "忽略不同厚度方向的題給有效尺寸。",
+      "只有再假設額外接觸面積流失才會如此增加。",
+      "沿用 0.60 m 名義接觸長，與觀察不符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE CodeHub：生土建築工程設計的材料與力學範圍",
+        "url": "https://codehub.building.govt.nz/assets/_generated_pdfs/nzs-42972020-19548.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1315",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1315,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "夯土層面方向效應",
+    "question": "圓柱樣本分別跨越夯土層面與全取自單一夯層。兩組乾密度相近；沿垂直層面拉開時，跨層樣本常在施工層面分離。哪種結論最適合？",
+    "options": [
+      "應把層面分離另作一種方向與界面條件，不能只用層內數值",
+      "跨層樣本一旦裂開就代表單層土料抗壓極限",
+      "密度相近已證明兩組層面黏結相同",
+      "破壞面的方位不能作試驗紀錄"
+    ],
+    "answer": 0,
+    "solution": "試樣密度是體積尺度上的整體性質，並不直接量到層與層間的附著。跨層樣本的破壞集中在施工界面時，宜記錄裂紋方位與試驗方向，將此界面機制和單層內部材料的力學數值分開理解。",
+    "explanation": "試樣密度是體積尺度上的整體性質，並不直接量到層與層間的附著。跨層樣本的破壞集中在施工界面時，宜記錄裂紋方位與試驗方向，將此界面機制和單層內部材料的力學數值分開理解。",
+    "optionExplanations": [
+      "正確：按實際裂縫路徑和受力方向保留界面效應。",
+      "垂直界面拉開並不是單層抗壓試驗。",
+      "密度相近不保證跨層的抗拉傳遞相同。",
+      "破壞面方位能提供辨識作用機制的證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE CodeHub：NZS 4298 生土材料與試驗（技術背景）",
+        "url": "https://codehub.building.govt.nz/resources/42981998nzs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1316",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1316,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土坯接縫的取樣層級",
+    "question": "材料報告已有土坯磚塊抗壓試驗，但目前問題是土坯牆沿泥砂漿水平縫的滑移與剪切反應。哪項證據最符合這個目標？",
+    "options": [
+      "只用磚塊抗壓平均值代換水平縫剪切",
+      "用能保留泥砂漿與實際接面、且載入方向相符的組立試樣",
+      "去除砂漿後改作乾磚的純彎測試",
+      "只量現場磚的顏色深淺"
+    ],
+    "answer": 1,
+    "solution": "磚塊軸向受壓和砌縫滑移涉及不同材料、幾何與受力方向。若目標是砌體的水平縫性能，需要能代表界面與力方向的組立試體；單塊抗壓數值可補材料背景，但不能取代接縫試驗。",
+    "explanation": "磚塊軸向受壓和砌縫滑移涉及不同材料、幾何與受力方向。若目標是砌體的水平縫性能，需要能代表界面與力方向的組立試體；單塊抗壓數值可補材料背景，但不能取代接縫試驗。",
+    "optionExplanations": [
+      "試驗受力與破壞路徑和牆縫滑移不同。",
+      "正確：保留實際要驗證的砌縫材料與加載方向。",
+      "去除砂漿會刪掉主要待評估的界面。",
+      "顏色沒有量化所需的接縫力學反應。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE CodeHub：生土建築工程設計的材料與力學範圍",
+        "url": "https://codehub.building.govt.nz/assets/_generated_pdfs/nzs-42972020-19548.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1317",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1317,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "夯土牆的持續受潮觀察",
+    "question": "夯土試牆靠一處高側土面較容易受潮。雨歇兩天後表面已乾，但埋在厚度中段的含水傳感器讀值仍逐步上升。哪種表述最符合證據？",
+    "options": [
+      "目前只可說表面乾，室內側與厚度中段的濕度可能不同",
+      "一律把全部厚度列為含水量完全一致",
+      "表面乾就足以判定全牆都回復至初始強度",
+      "內部不可能較慢變化，所以感測器必壞"
+    ],
+    "answer": 0,
+    "solution": "表面與牆厚內部的濕度變化可有不同時程。現有量測指向表面和中段狀態不同，應區分位置並核對感測器，再釐清水分移動。不應只靠外觀模擬全截面已乾燥，更不能從外觀直接保證材料強度。",
+    "explanation": "表面與牆厚內部的濕度變化可有不同時程。現有量測指向表面和中段狀態不同，應區分位置並核對感測器，再釐清水分移動。不應只靠外觀模擬全截面已乾燥，更不能從外觀直接保證材料強度。",
+    "optionExplanations": [
+      "正確：分開記錄不同深度，不越級判定整體乾燥。",
+      "現有資料反而提示含水分布可能不均。",
+      "局部外觀不能替代全截面材料性能。",
+      "感測器可查校，但不是由局部表面乾燥就可排除內部變化。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE：生土建築外部濕氣 E2/AS2 第四版",
+        "url": "https://www.building.govt.nz/building-code-compliance/e-moisture/e2-external-moisture/acceptable-solutions-and-verification-methods/e2as2-4th-edition"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1318",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1318,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "生土牆的雨後監測配置",
+    "question": "保存試牆在颱風後出現明顯濕帶。研究者要區分由頂部入滲與自牆底往上傳輸的兩種假設；單一牆中點的含水讀數均可能相同。何者較有辨識力？",
+    "options": [
+      "改為只量牆中點的平均值",
+      "只拍雨後一次整體正面",
+      "比較牆頂、中段、底部的連續分時量測與降雨、排水來源紀錄",
+      "記錄現場天氣，但不做牆上分位置量測"
+    ],
+    "answer": 2,
+    "solution": "頂部入滲與由牆底補水的機制，在牆厚與高度上可能呈現不同先後與分布。應建立多高度的時間序列並記錄外部水來源，配對各點何時開始變濕；單一時點或單一位置不能確定來源。",
+    "explanation": "頂部入滲與由牆底補水的機制，在牆厚與高度上可能呈現不同先後與分布。應建立多高度的時間序列並記錄外部水來源，配對各點何時開始變濕；單一時點或單一位置不能確定來源。",
+    "optionExplanations": [
+      "單點平均會抹掉先濕的高度。",
+      "一次照片沒有連續時程可核對。",
+      "正確：空間與時間兩個維度可以互相驗證來源假設。",
+      "只知外部天氣還不能辨認牆內水從何處進入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家公園管理局：歷史土坯建築保存與受潮損傷",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-05-adobe.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1319",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1319,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土坯牆的侵蝕截面",
+    "question": "一段厚 300 mm 的教學土坯牆，題定沿全長在同一外側均勻侵蝕深度 25 mm，另一側不變。自原截面中心看，剩餘矩形截面的形心偏移多少？",
+    "options": [
+      "無偏移，厚度始終指原尺寸",
+      "向未受蝕側 25 mm",
+      "向受蝕側 12.5 mm",
+      "向未受蝕側 12.5 mm"
+    ],
+    "answer": 3,
+    "solution": "原中心離兩側各 150 mm。從一側移除 25 mm 後，矩形兩面的中點隨之移動去除厚度的一半，也就是向未受蝕側 12.5 mm。若外力線仍在原位置，這將改變相對新形心的偏心，而不只縮小面積。",
+    "explanation": "原中心離兩側各 150 mm。從一側移除 25 mm 後，矩形兩面的中點隨之移動去除厚度的一半，也就是向未受蝕側 12.5 mm。若外力線仍在原位置，這將改變相對新形心的偏心，而不只縮小面積。",
+    "optionExplanations": [
+      "名義厚度不能代替受蝕後的實際輪廓。",
+      "整個 25 mm 是外緣變化，形心只走一半。",
+      "移除的是受蝕側，留下的形心遠離該側。",
+      "正確：新截面兩外緣中點移動 25/2 mm。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家公園管理局：歷史土坯建築保存與受潮損傷",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-05-adobe.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1320",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1320,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土坯牆的修補相容性",
+    "question": "既有土坯牆的修護試區比較兩種補材。甲乾後和原牆的黏結完整，但受潮及再乾後，原牆交界處比補材本身變形大；乙兩側同步變化相近。就材料相容性觀察，哪個說法合理？",
+    "options": [
+      "應比較界面兩側差動及水分歷程，不只看起始黏附",
+      "第一次看見甲黏住即可忽略濕乾循環",
+      "只要甲本體較硬，原牆界面便一定較可靠",
+      "在補材顏色相同時，差動等於零"
+    ],
+    "answer": 0,
+    "solution": "材料初期能黏結，不表示長期在濕乾循環下彼此相容。交界兩側變形不一致會形成局部相容性問題，應按循環過程記錄變位差與原牆狀態。題目未提供足夠資料作整牆的驗收判斷。",
+    "explanation": "材料初期能黏結，不表示長期在濕乾循環下彼此相容。交界兩側變形不一致會形成局部相容性問題，應按循環過程記錄變位差與原牆狀態。題目未提供足夠資料作整牆的驗收判斷。",
+    "optionExplanations": [
+      "正確：以差動和循環條件作相容性判讀。",
+      "起始黏住不能代表經反覆變化後的界面行為。",
+      "較硬不等於和原牆的變形協調。",
+      "顏色並不測量濕乾變形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家公園管理局：歷史土坯建築保存與受潮損傷",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-05-adobe.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1321",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1321,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "夯土密度的調濕比較",
+    "question": "兩個體積均近似 1.00 L 的夯土試件，甲濕重 2.10 kg、乾重 1.83 kg，乙濕重 2.04 kg、乾重 1.90 kg；題定乾後體積仍相同。若以材料乾密度排序，何項對？",
+    "options": [
+      "甲乾密度較高，因濕重較大",
+      "乙乾密度較高，相差 60 kg/m³",
+      "兩組相同，因試件體積相同",
+      "乙乾密度較高，相差 70 kg/m³"
+    ],
+    "answer": 3,
+    "solution": "乾密度須排除含水質量。兩件乾燥後同體積 0.001 m³，分別為 1,830、1,900 kg/m³，乙較高 70 kg/m³。濕重排序正好相反，正顯示含水會混淆以濕重比較固體材料含量的結論。",
+    "explanation": "乾密度須排除含水質量。兩件乾燥後同體積 0.001 m³，分別為 1,830、1,900 kg/m³，乙較高 70 kg/m³。濕重排序正好相反，正顯示含水會混淆以濕重比較固體材料含量的結論。",
+    "optionExplanations": [
+      "濕重包含水，不能直接排序乾密度。",
+      "60 kg/m³ 來自濕重差，不是乾重差。",
+      "體積相同仍須比較質量。",
+      "正確：以 0.07 kg 的乾重差除以 0.001 m³。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE CodeHub：NZS 4298 生土材料與試驗（技術背景）",
+        "url": "https://codehub.building.govt.nz/resources/42981998nzs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1322",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1322,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "夯土牆的標準範圍",
+    "question": "甲為現場逐層夯築的未燒生土牆；乙為高溫燒製陶磚牆。只按紐西蘭 NZS 生土工程標準的材料範圍辨識，何項正確？",
+    "options": [
+      "兩者因都是黏土原料就適用同一生土工程標準",
+      "甲的材料型式屬生土範圍，乙不能只靠原料相同直接套用",
+      "只有乙屬這個範圍，因它由土製品砌成",
+      "兩者完全無需考慮材料製程"
+    ],
+    "answer": 1,
+    "solution": "生土工程標準的範圍針對未燒製夯土、土坯等類型，和用高溫燒成的陶磚不是同一產品類別。分類需看成型與固結方式，不能只論原料是土；本題僅辨識外國技術文件的材料範圍，不作臺灣法規判定。",
+    "explanation": "生土工程標準的範圍針對未燒製夯土、土坯等類型，和用高溫燒成的陶磚不是同一產品類別。分類需看成型與固結方式，不能只論原料是土；本題僅辨識外國技術文件的材料範圍，不作臺灣法規判定。",
+    "optionExplanations": [
+      "同原料並不保證工法或標準一致。",
+      "正確：以未燒製及生土工法辨識材料類型。",
+      "乙的高溫燒成不符合題定未燒生土範圍。",
+      "製程正是影響本題分類的重要條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE CodeHub：生土建築工程設計的材料與力學範圍",
+        "url": "https://codehub.building.govt.nz/assets/_generated_pdfs/nzs-42972020-19548.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1323",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1323,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "生土牆的差值基線",
+    "question": "一條夯土施工層界線在乾燥前已有 0.35 mm 的凹痕，乾燥後量到 0.55 mm。相鄰非層界位置兩次量得 0.10 與 0.15 mm。若要把層界增量扣除同區表面共同變化，差值為何？",
+    "options": [
+      "0.40 mm",
+      "0.15 mm",
+      "0.05 mm",
+      "0.20 mm"
+    ],
+    "answer": 1,
+    "solution": "先按位置各自扣掉原始基線，層界增量為 0.20 mm，相鄰位置增量為 0.05 mm。再減去兩者共同的參考表面增量，得 0.15 mm。這個比較指標並不表示界面有同量的結構性裂縫。",
+    "explanation": "先按位置各自扣掉原始基線，層界增量為 0.20 mm，相鄰位置增量為 0.05 mm。再減去兩者共同的參考表面增量，得 0.15 mm。這個比較指標並不表示界面有同量的結構性裂縫。",
+    "optionExplanations": [
+      "比較單一時點的差會忽略初始不平。",
+      "正確：雙重差值扣除最初基線及相鄰共同變化。",
+      "0.05 mm 是相鄰參考區的增量。",
+      "0.20 mm 只完成了層界自身基線扣除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE CodeHub：NZS 4298 生土材料與試驗（技術背景）",
+        "url": "https://codehub.building.govt.nz/resources/42981998nzs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1324",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1324,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "生土牆的表面與截面",
+    "question": "兩段土坯試牆的受蝕總體積估計相同；甲薄而廣，乙集中在中間短段並深入全厚約四分之一。若想了解牆體的局部承壓路徑，哪個資訊仍必須保存？",
+    "options": [
+      "保留空間位置、受損深度和剩餘有效截面",
+      "將兩個受損區投影拍成同尺寸照片，就不用厚度",
+      "換算平均色澤後推論強度",
+      "只保留總流失體積即可視為等效"
+    ],
+    "answer": 0,
+    "solution": "相同材料流失體積可以分布在不同範圍，對某一重要承壓截面的削減並不一樣。局部受力需要對回侵蝕的位置和深度，並檢查剩餘截面及是否有局部偏心；單看整牆的總體積會掩蓋集中缺口。",
+    "explanation": "相同材料流失體積可以分布在不同範圍，對某一重要承壓截面的削減並不一樣。局部受力需要對回侵蝕的位置和深度，並檢查剩餘截面及是否有局部偏心；單看整牆的總體積會掩蓋集中缺口。",
+    "optionExplanations": [
+      "正確：保留形狀與位置，才可能重建局部承壓路徑。",
+      "同倍率照片不能替代深度與實體尺度紀錄。",
+      "外觀顏色和剩餘幾何及力學反應並非可直接互換。",
+      "總量平均無法顯示局部最薄處。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家公園管理局：歷史土坯建築保存與受潮損傷",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-05-adobe.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1325",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1325,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "夯土層面試驗的統計單位",
+    "question": "取自同一面夯土試牆的 8 個試件都出現類似結果。報告打算把它們視為「8 個獨立工地」，後續預測不同執行小組的波動。哪種修正較合理？",
+    "options": [
+      "報告是同一試牆內的 8 筆，另取獨立工法批次才能觀察批間波動",
+      "將 8 筆結果解讀為已涵蓋不同執行小組",
+      "把一面牆沿高度區分八份，就等於八個獨立工地",
+      "把不同部位結果只求平均，不需存試牆識別"
+    ],
+    "answer": 0,
+    "solution": "同一試牆的試件共享材料及施工批次，能提供的是牆內或該批重複資訊。若目標是不同團隊或工地間差異，需有真正在該層級獨立的樣本；擴大同牆的取樣數不會自行引入批間變異。",
+    "explanation": "同一試牆的試件共享材料及施工批次，能提供的是牆內或該批重複資訊。若目標是不同團隊或工地間差異，需有真正在該層級獨立的樣本；擴大同牆的取樣數不會自行引入批間變異。",
+    "optionExplanations": [
+      "正確：保留採樣層級，並依研究問題增加真正獨立的來源。",
+      "全部試件只來自一支施工牆，未提供團隊對照。",
+      "空間分區無法改變共用同一工地和批次的事實。",
+      "刪除來源識別將使牆內及牆間差異無法區分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE CodeHub：NZS 4298 生土材料與試驗（技術背景）",
+        "url": "https://codehub.building.govt.nz/resources/42981998nzs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1326",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1326,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "生土牆的壓曲面判讀",
+    "question": "一段長度相同的土坯牆在役調查，上下端仍對齊；上三分之一的牆身中線偏出 4 mm、中央偏出 9 mm、下三分之一偏出 4 mm。若只描述牆身幾何，哪個名稱較合適？",
+    "options": [
+      "整段平面內剪變形已證實",
+      "牆身無位移，因兩端仍對齊",
+      "整段向外剛體平移 9 mm",
+      "牆身具有面外彎曲形狀，不能只擬成剛體傾斜"
+    ],
+    "answer": 3,
+    "solution": "若是整段剛體平移，上下終點應同步偏移；若是直線的剛體傾斜，位移會沿高度呈一次變化。兩端仍對齊而中段較凸，是牆中線呈彎曲形狀的線索；僅靠形狀不夠推論發生原因或承載餘度。",
+    "explanation": "若是整段剛體平移，上下終點應同步偏移；若是直線的剛體傾斜，位移會沿高度呈一次變化。兩端仍對齊而中段較凸，是牆中線呈彎曲形狀的線索；僅靠形狀不夠推論發生原因或承載餘度。",
+    "optionExplanations": [
+      "觀測指向面外偏移，與僅有平面內剪變形不同。",
+      "端部對齊不能排除中段偏出。",
+      "端點仍對齊，且各高程的偏出量不同。",
+      "正確：中段極值伴隨兩端回零，較符合面外彎曲幾何。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家公園管理局：歷史土坯建築保存與受潮損傷",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-05-adobe.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1327",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1327,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土坯牆的開口容積",
+    "question": "一段土坯牆的窗洞高 0.8 m、寬 1.2 m，原牆厚 0.35 m。試驗模型僅在厚度的外側 0.10 m 做凹入壁龕，而非把同正面輪廓全部打通。若比較材料體積減量，壁龕的減量為全厚開窗減量的幾成？",
+    "options": [
+      "約 3.50 成",
+      "約 2.86 成",
+      "10.0 成",
+      "約 7.14 成"
+    ],
+    "answer": 1,
+    "solution": "兩者的正面範圍相同，減少的體積依深度而變。壁龕移除 0.8×1.2×0.10，全厚窗移除 0.8×1.2×0.35，前者占後者的 0.10/0.35≈28.6%。這只是材料減量，不能以此比率代替剩餘牆體剛度或強度。",
+    "explanation": "兩者的正面範圍相同，減少的體積依深度而變。壁龕移除 0.8×1.2×0.10，全厚窗移除 0.8×1.2×0.35，前者占後者的 0.10/0.35≈28.6%。這只是材料減量，不能以此比率代替剩餘牆體剛度或強度。",
+    "optionExplanations": [
+      "0.35 m 是深度資料，不是移除量百分比。",
+      "正確：相同正面範圍抵消後是深度之比。",
+      "正視輪廓相同但挖除深度不同。",
+      "71.4% 是壁龕區未挖除的深度比例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE CodeHub：生土建築工程設計的材料與力學範圍",
+        "url": "https://codehub.building.govt.nz/assets/_generated_pdfs/nzs-42972020-19548.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1328",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1328,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土坯的量測可重現性",
+    "question": "同批土坯監測高度，第一期以硬地上的共同水平基準取讀值，第二期用表面可能潮濕隆起的局部地坪當零。兩期相減顯示牆基上升 4 mm。哪個說法適合？",
+    "options": [
+      "比較前先確認共同穩定基準與基準自身隨時間的變動",
+      "無須改正，因測得的單位都是 mm",
+      "只把數字改為正負兩倍便可合併",
+      "表面潮濕可保證此 4 mm 是重量增加造成的"
+    ],
+    "answer": 0,
+    "solution": "兩期對不同基準取讀值而且第二期基準可能變動，表觀差值會混入基準變化。應回到可追溯的共同穩定控制點或建立位置轉換，再判定觀察的 4 mm 是否來自實際結構。",
+    "explanation": "兩期對不同基準取讀值而且第二期基準可能變動，表觀差值會混入基準變化。應回到可追溯的共同穩定控制點或建立位置轉換，再判定觀察的 4 mm 是否來自實際結構。",
+    "optionExplanations": [
+      "正確：先分辨基準漂移與結構移動。",
+      "同樣單位不能消除不同基準造成的偏差。",
+      "隨意放大或取反無法估計基準位移。",
+      "讀值不獨立支持增重、潮濕膨脹或任何特定原因。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家公園管理局：歷史土坯建築保存與受潮損傷",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-05-adobe.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1329",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1329,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "生土牆的小試件加載",
+    "question": "教學比較兩個夯土試件的指定彈性區段。甲高度 200 mm，軸向應力從 0.10 增至 0.30 MPa 時，壓縮量增 0.40 mm；乙同高度同應力增量，壓縮只增 0.25 mm。題問二者這一段的割線模數，何者正確？",
+    "options": [
+      "甲 160 MPa、乙 100 MPa",
+      "甲 100 MPa、乙 160 MPa",
+      "甲 0.50 MPa、乙 0.80 MPa",
+      "兩者皆為 0.20 MPa"
+    ],
+    "answer": 1,
+    "solution": "應力增量均為 0.20 MPa。甲應變增量為 0.40/200＝0.002，乙為 0.25/200＝0.00125。於指定應力區段，用應力差除以應變差，得甲 100 MPa、乙 160 MPa；它不直接等於破壞強度。",
+    "explanation": "應力增量均為 0.20 MPa。甲應變增量為 0.40/200＝0.002，乙為 0.25/200＝0.00125。於指定應力區段，用應力差除以應變差，得甲 100 MPa、乙 160 MPa；它不直接等於破壞強度。",
+    "optionExplanations": [
+      "同應力增量下變形較小的乙模數反而較大。",
+      "正確：先將變位除標距，再用應力差換算。",
+      "把位移差當無因次應變，沒有除高度。",
+      "0.20 是應力增量，還未除應變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE CodeHub：NZS 4298 生土材料與試驗（技術背景）",
+        "url": "https://codehub.building.govt.nz/resources/42981998nzs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1330",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1330,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "生土牆的相容接合模型",
+    "question": "教室假定一層環梁縮短 2 mm，相鄰夯土牆頂的自由縮短量則為 5 mm，兩者均沿同一標距、從同一端固定來比較。若暫不拘束彼此且只問自由變形不相容量，是多少？",
+    "options": [
+      "2 mm",
+      "0 mm",
+      "3 mm",
+      "7 mm"
+    ],
+    "answer": 2,
+    "solution": "兩者自由縮短方向同向，故相對變形需求是兩個自由端位移之差的絕對值，為 5－2＝3 mm，不是 7 mm。若後續模型把接合鎖住，才需額外以構件和接頭剛度求內力；題目沒有給那些資料。",
+    "explanation": "兩者自由縮短方向同向，故相對變形需求是兩個自由端位移之差的絕對值，為 5－2＝3 mm，不是 7 mm。若後續模型把接合鎖住，才需額外以構件和接頭剛度求內力；題目沒有給那些資料。",
+    "optionExplanations": [
+      "2 mm 是單一構件縮短，並非不相容量。",
+      "同向不代表縮短幅度相同。",
+      "正確：兩自由端位移相減得到 3 mm。",
+      "相加相當於錯把變形看成反向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "紐西蘭 MBIE CodeHub：生土建築工程設計的材料與力學範圍",
+        "url": "https://codehub.building.govt.nz/assets/_generated_pdfs/nzs-42972020-19548.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
