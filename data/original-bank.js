@@ -263225,5 +263225,3705 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1948",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1948,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "停車場標線與反射材料驗收",
+    "question": "停車場新畫白線在白天很清楚，但管理單位要核對該區標線的夜間逆反射。從品管角度應如何安排？",
+    "options": [
+      "白天看起來白即可證明夜間讀值",
+      "分開日間外觀與指定夜間逆反射量測，不以白色鮮明代替",
+      "只用色票在正午比白度",
+      "增加地板圖上的線厚即可讓實物更亮"
+    ],
+    "answer": 1,
+    "solution": "日間辨識通常靠標線和路面顏色對比，夜間逆反射則關於光源照到標線後沿接近入射方向返回的能力。外觀亮白不是該量的測試結果，應依核准測法和表面狀態查讀值，另列日常可視程度，以便日後知道應維護的是哪種性能。",
+    "explanation": "日間辨識通常靠標線和路面顏色對比，夜間逆反射則關於光源照到標線後沿接近入射方向返回的能力。外觀亮白不是該量的測試結果，應依核准測法和表面狀態查讀值，另列日常可視程度，以便日後知道應維護的是哪種性能。",
+    "optionExplanations": [
+      "日間外觀不能驗證夜間測值",
+      "正確：把光學性能和日間外觀分開",
+      "白度不是同一測試項",
+      "圖面線粗不改變施工品性能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Federal Highway Administration・Methods for Maintaining Pavement Marking Retroreflectivity",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/2022-09/pm_methods_fhwasa22028.pdf#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1949",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1949,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "停車場標線與反射材料驗收",
+    "question": "試驗停車標線規定玻璃珠宜局部埋入塗膜，班組以「塗層要把每顆珠子完全蓋住，才不會掉落」作為目標。哪個觀念較正確？",
+    "options": [
+      "應在珠子被保留與可露出提供光學作用之間查核，不宜故意全淹沒",
+      "完全淹沒是逆反射的必要條件",
+      "玻珠不需被材料固定，越鬆越好",
+      "只要玻珠顆粒是白色就不用看接觸塗膜的比例"
+    ],
+    "answer": 0,
+    "solution": "玻璃珠要藉部分埋入附著在塗膜，又要有一部分與入射光接觸以產生逆反射。若全部遮於塗層內，不能依原設計作用；撒在完全不能抓持的表面也可能很快流失。試驗段查核宜比對分布、埋入及指定逆反射表現。",
+    "explanation": "玻璃珠要藉部分埋入附著在塗膜，又要有一部分與入射光接觸以產生逆反射。若全部遮於塗層內，不能依原設計作用；撒在完全不能抓持的表面也可能很快流失。試驗段查核宜比對分布、埋入及指定逆反射表現。",
+    "optionExplanations": [
+      "正確：兼顧附著與光學表面",
+      "全埋會降低玻珠應有的暴露",
+      "鬆散珠子易離開線面",
+      "顏色不能取代配置與深度查核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Federal Highway Administration・Methods for Maintaining Pavement Marking Retroreflectivity",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/2022-09/pm_methods_fhwasa22028.pdf#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1950",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1950,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "停車場標線與反射材料驗收",
+    "question": "某停車面線區塗料與玻璃珠屬本案指定試驗段配套。圓珠直徑 0.60 mm，目標珠徑的 50%–60% 埋入。顯微剖面顯示埋入 0.42 mm，只判讀此項何如？",
+    "options": [
+      "剛好 60%，符合",
+      "只有 42%，比下限少 8%",
+      "70%，超過上限 10 個百分點",
+      "表面露出 30%，故埋入 30%"
+    ],
+    "answer": 2,
+    "solution": "埋入比例須以埋入深度除以同顆珠子的直徑，零點四二除零點六得到百分之七十，比題設百分之六十上限多十個百分點。留在膜外約三成是另一部分，不可與埋入量互換。目標區間只是本案設定，不宜當各種標線的通用值。",
+    "explanation": "埋入比例須以埋入深度除以同顆珠子的直徑，零點四二除零點六得到百分之七十，比題設百分之六十上限多十個百分點。留在膜外約三成是另一部分，不可與埋入量互換。目標區間只是本案設定，不宜當各種標線的通用值。",
+    "optionExplanations": [
+      "未用兩個實測量相除",
+      "把毫米數直接當百分率",
+      "正確：比例與超額判讀正確",
+      "誤以外露部分代表埋入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 32 17 23.16 Road and Parking Lot Pavement Markings，Part 3",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2017%2023.16.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1951",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1951,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "停車場標線與反射材料驗收",
+    "question": "夜間反光停車線有乾燥與薄水膜兩種測試值。供應商只有乾燥合格，想用同一份資料證明全部雨天條件。何者妥適？",
+    "options": [
+      "乾燥通過自動表示各類降雨都更清楚",
+      "測濕值可直接從油漆色卡讀出",
+      "降雨不改變玻璃珠周圍光線傳播",
+      "分別核對乾與指定濕態，不能用乾態數據無條件外推"
+    ],
+    "answer": 3,
+    "solution": "水膜會改變玻璃珠周圍的光學環境，某些逆反射材料在乾面表現良好，濕後的回光可能降低，也有為改善濕態而特別設計的做法。若規格指定其中一種濕面狀態，應索取相應試驗或安排現場測定，不能將乾面數值移植。",
+    "explanation": "水膜會改變玻璃珠周圍的光學環境，某些逆反射材料在乾面表現良好，濕後的回光可能降低，也有為改善濕態而特別設計的做法。若規格指定其中一種濕面狀態，應索取相應試驗或安排現場測定，不能將乾面數值移植。",
+    "optionExplanations": [
+      "不同水況難從乾面推斷",
+      "色卡不包含濕態光學條件",
+      "水膜可能影響折射和返回光",
+      "正確：分開查乾濕光學性能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Federal Highway Administration・Safety Evaluation of Wet-Reflective Pavement Markings: Introduction",
+        "url": "https://www.fhwa.dot.gov/publications/research/safety/15065/002.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1952",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1952,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "停車場標線與反射材料驗收",
+    "question": "停車場完成路面清洗至表面看似無水，題採 UFGS 方法用透明薄膜封邊試查，第一輪在片內發現水霧。回復施工時應依什麼？",
+    "options": [
+      "地表肉眼不見積水即可立即劃線",
+      "依規定重新檢查，透明膜內沒有可見水分且取得適當放行",
+      "乾燥時間只按油漆桶重量換算",
+      "直接把最高的路面溫度當作測得含水量"
+    ],
+    "answer": 1,
+    "solution": "暫時肉眼見不到表面水窪並不證明路面可塗。這項題定檢查用封膜觀察內面是否仍有積濕或凝結；若有，就先等到條件可接受後依程序重驗並由指定人員放行，而不是把外觀乾當成隱含水氣已經不存在。",
+    "explanation": "暫時肉眼見不到表面水窪並不證明路面可塗。這項題定檢查用封膜觀察內面是否仍有積濕或凝結；若有，就先等到條件可接受後依程序重驗並由指定人員放行，而不是把外觀乾當成隱含水氣已經不存在。",
+    "optionExplanations": [
+      "沒有積水不表示測試通過",
+      "正確：與題設指定濕度查驗和放行程序相符",
+      "塗料桶重量不代表基面條件",
+      "溫度不能代替濕氣試驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 32 17 23.16 Road and Parking Lot Pavement Markings，Part 3",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2017%2023.16.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1953",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1953,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "停車場標線與反射材料驗收",
+    "question": "新畫的停車區一半是新瀝青，一半是既有混凝土；指定熱塑標線。班組把原本只給新瀝青的免底漆做法沿用至舊混凝土。審查何者正確？",
+    "options": [
+      "按基材及新舊狀態分開核對底塗，不沿用另一區的例外",
+      "只要兩區畫相同白線就能用同做法",
+      "舊混凝土上的色卡是底漆替代品",
+      "瀝青與混凝土均必定可免底塗"
+    ],
+    "answer": 0,
+    "solution": "熱塑材料和路面的接觸介面會因底材與其表面狀況而不同。題定規範備註可有新瀝青不需底塗的條件，既有面或混凝土則須按指定方案查核所需底塗。不能僅因同一個場或畫同樣標線就把一處的適用條件搬到另一處。",
+    "explanation": "熱塑材料和路面的接觸介面會因底材與其表面狀況而不同。題定規範備註可有新瀝青不需底塗的條件，既有面或混凝土則須按指定方案查核所需底塗。不能僅因同一個場或畫同樣標線就把一處的適用條件搬到另一處。",
+    "optionExplanations": [
+      "正確：正確區分底材和新舊路面",
+      "色彩不決定附著做法",
+      "色樣不提供黏結功能",
+      "將特殊條件誤擴成全部可免"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 32 17 23.16 Road and Parking Lot Pavement Markings，Part 3",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2017%2023.16.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1954",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1954,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "停車場標線與反射材料驗收",
+    "question": "指定工程圖以 4 m 有漆段加 8 m 空段為一個完整週期，沿 120 m 的區段由有漆段開始、剛好 10 個完整週期。線寬 120 mm，估計實際漆覆面積為何？",
+    "options": [
+      "14.4 m²",
+      "9.6 m²",
+      "1.2 m²",
+      "4.8 m²"
+    ],
+    "answer": 3,
+    "solution": "按題示十個完整週期，每週期只有四公尺真的要塗，實畫長四十公尺。線寬一百二十毫米等於零點一二公尺，兩者相乘為四點八平方公尺。不能把間隔的空段也用同一線寬計漆料面積，也不應把週期數直接當公尺數。",
+    "explanation": "按題示十個完整週期，每週期只有四公尺真的要塗，實畫長四十公尺。線寬一百二十毫米等於零點一二公尺，兩者相乘為四點八平方公尺。不能把間隔的空段也用同一線寬計漆料面積，也不應把週期數直接當公尺數。",
+    "optionExplanations": [
+      "把整段連空白都算進來",
+      "將空白長度當實畫長度",
+      "把十個週期直接當十公尺",
+      "正確：只量有漆的路段並換算線寬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 32 17 23.16 Road and Parking Lot Pavement Markings，Part 3",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2017%2023.16.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1955",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1955,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "停車場標線與反射材料驗收",
+    "question": "試劃段已確認某漆種與玻珠配置達到專案反射和濕膜要求，批量施工時白線維持原系統，但另一顏色改拿不同牌號，玻珠也同步更換。如何接受原試驗段？",
+    "options": [
+      "試驗段通過可不限型號及顏色",
+      "只要同寬即可沿用",
+      "原結果限對應配套，變更的標線與反射材料須有相應試行或核准證據",
+      "以路面清潔完成即給予所有組合相同合格"
+    ],
+    "answer": 2,
+    "solution": "題設試驗段建立的是實際材料和施作條件對指定表現的關係，不是驗過白線就保證改色改材仍相同。塗料與玻珠配置同時改變，應另證成其濕膜、珠量及反光等要求，或依已核准的變更條件核對，不應拿不相符試驗段直接放行。",
+    "explanation": "題設試驗段建立的是實際材料和施作條件對指定表現的關係，不是驗過白線就保證改色改材仍相同。塗料與玻珠配置同時改變，應另證成其濕膜、珠量及反光等要求，或依已核准的變更條件核對，不應拿不相符試驗段直接放行。",
+    "optionExplanations": [
+      "超出試驗受控的配置範圍",
+      "寬度為幾何量，不能證明反光",
+      "正確：依各型標線建立相應品管證據",
+      "基面清潔不代表改材料已被驗證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 32 17 23.16 Road and Parking Lot Pavement Markings，Part 3",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2017%2023.16.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1956",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1956,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "停車場標線與反射材料驗收",
+    "question": "改線後見同色面的原廠證書，惟工程指定還需取施作設備中的工地樣。該份現場樣較能回答哪一件事？",
+    "options": [
+      "標線唯有現場樣才能得知地形坡度",
+      "真正由這台設備施作的材料是否對應送審，而非僅製造原裝材料",
+      "現場樣會自動證明全線方向正確",
+      "一個樣桶能替代本案夜間反光試驗"
+    ],
+    "answer": 1,
+    "solution": "原廠證書可以確認證明所指的產品，但設備中的實際塗料可能經搬運、轉桶或調整。從施工設備在指定條件下取樣並保留批號，能供驗證現場使用的材料。不過樣桶只代表材料，無法替代每段幾何與成品光學性能的查核。",
+    "explanation": "原廠證書可以確認證明所指的產品，但設備中的實際塗料可能經搬運、轉桶或調整。從施工設備在指定條件下取樣並保留批號，能供驗證現場使用的材料。不過樣桶只代表材料，無法替代每段幾何與成品光學性能的查核。",
+    "optionExplanations": [
+      "漆料樣不是坡度量測",
+      "正確：區分工廠證據和現場實際用料",
+      "材料樣不能證明放樣方向",
+      "光學性能仍要依法定或契約測法查證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 32 17 23.16 Road and Parking Lot Pavement Markings，Part 3",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2017%2023.16.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1957",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1957,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "停車場標線與反射材料驗收",
+    "question": "地坪停車動線改版，舊標線若留下，雨後在斜光下仍可能誤認。施工班提議以黑漆薄薄蓋掉，因白紅對比不見。核准合約另要求舊線實體去除。怎麼監造？",
+    "options": [
+      "按指定去除舊線並查路面影像與基面品質，黑色覆漆不等同去除",
+      "黑色必然和所有潮濕路面同樣反光",
+      "新線夠亮即可保留全部舊線",
+      "只修改竣工平面圖，無須檢查地面"
+    ],
+    "answer": 0,
+    "solution": "地圖上的舊線取消不會使既有塗層從路面消失，黑色蓋塗也可能因附著或反光差異留下可辨痕跡。既然契約要求實體去除，就須按指定工法和成品條件核對，避免殘線與新動線同時可見而使場內使用者判讀混亂。",
+    "explanation": "地圖上的舊線取消不會使既有塗層從路面消失，黑色蓋塗也可能因附著或反光差異留下可辨痕跡。既然契約要求實體去除，就須按指定工法和成品條件核對，避免殘線與新動線同時可見而使場內使用者判讀混亂。",
+    "optionExplanations": [
+      "正確：遵守去線要求而不以覆色替代",
+      "兩者濕態反光不一定相同",
+      "舊線仍可能造成視覺混淆",
+      "圖面需對應已完成的實物"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 32 17 23.16 Road and Parking Lot Pavement Markings，Part 3",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2017%2023.16.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1958",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1958,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "停車場標線與反射材料驗收",
+    "question": "反射標線計畫指定在 18 m² 試驗塗布區平均散布 0.24 kg/m² 的玻珠，供料前後秤得少了 4.05 kg；題設假定皆落於指定區，不計飛散。實際比目標少多少？",
+    "options": [
+      "多 0.27 kg",
+      "差 4.32 kg",
+      "少 0.27 kg",
+      "少 0.015 kg"
+    ],
+    "answer": 2,
+    "solution": "十八乘每平方公尺零點二四得到規劃總重四點三二公斤，與供料秤重差四點零五相比少了零點二七公斤。若再把短缺值除以面積可得單位面積差，但題目問總量差，不能以每平方公尺數字作為全部差額。",
+    "explanation": "十八乘每平方公尺零點二四得到規劃總重四點三二公斤，與供料秤重差四點零五相比少了零點二七公斤。若再把短缺值除以面積可得單位面積差，但題目問總量差，不能以每平方公尺數字作為全部差額。",
+    "optionExplanations": [
+      "秤減量小於設計總量",
+      "四點三二是整區目標",
+      "正確：兩個總量相減所得短缺正確",
+      "這是單位面積的短缺量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 32 17 23.16 Road and Parking Lot Pavement Markings，Part 3",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2017%2023.16.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1959",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1959,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "停車場標線與反射材料驗收",
+    "question": "場內一處反射點要求使用凸起式標記。班組在路面尚濕且有清洗後積水時就黏貼，稱看不見標記底下水膜可先驗通過。怎麼處理？",
+    "options": [
+      "看得到標記正面即可接受",
+      "積水可充當黏著底層",
+      "反射面亮時黏結就夠，不用查基面",
+      "查明基面乾燥潔淨並依核准工法施作，不可因標記覆蓋而忽略"
+    ],
+    "answer": 3,
+    "solution": "題定規格不允許在仍有水或污染的表面黏貼凸起標記。黏接界面一旦被蓋住，正面外觀及反射能見度不會證明底層貼合可靠。應先依規定完成清理和乾燥檢查，再施作並查位置和黏結狀態。",
+    "explanation": "題定規格不允許在仍有水或污染的表面黏貼凸起標記。黏接界面一旦被蓋住，正面外觀及反射能見度不會證明底層貼合可靠。應先依規定完成清理和乾燥檢查，再施作並查位置和黏結狀態。",
+    "optionExplanations": [
+      "正面不能證明底部條件",
+      "水膜不是指定黏結材",
+      "可見性和附著力是兩項查驗",
+      "正確：以原規格的基面放行作施工前提"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 32 17 23.16 Road and Parking Lot Pavement Markings，Part 3",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2017%2023.16.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1960",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1960,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "停車場標線與反射材料驗收",
+    "question": "選用本案特定預成型反射帶，核准條件為空氣與路面均至少 15°C 且溫度正回升。紀錄空氣 16°C 正升，路面 17°C 正降；只核對這些條件如何？",
+    "options": [
+      "兩者都高於數字，必然可立即放行",
+      "路面目前雖過下限，但趨勢與題設不符，須待條件確認",
+      "環境比路面低 1°C 即自動合格",
+      "只需查最低路面溫度、不要記趨勢"
+    ],
+    "answer": 1,
+    "solution": "指定條件有絕對溫度值，也有溫度回升的限制；每一項都要和相應量測獨立查。題中路面十七度符合數值下限，但仍在降溫，未滿足趨勢要求。這是題定產品及工法的放行條件，不是將同一門檻普遍套到其他標線。",
+    "explanation": "指定條件有絕對溫度值，也有溫度回升的限制；每一項都要和相應量測獨立查。題中路面十七度符合數值下限，但仍在降溫，未滿足趨勢要求。這是題定產品及工法的放行條件，不是將同一門檻普遍套到其他標線。",
+    "optionExplanations": [
+      "只看瞬間數字漏掉時間趨勢",
+      "正確：正確分開溫度幅度和方向",
+      "空氣與路面的差不是驗收條件",
+      "題示已明列趨勢要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 32 17 23.16 Road and Parking Lot Pavement Markings，Part 3",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2017%2023.16.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1961",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1961,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "停車場標線與反射材料驗收",
+    "question": "場地整修規格選特定環氧標線；已有一區底下是另一種熱塑標線。前次維修記錄寫環氧可以按條件重塗已存在的環氧，班組把此例拿來直接覆在熱塑舊線上。題設 UFGS 怎麼判斷？",
+    "options": [
+      "原規則限原有環氧且另有重塗限制，不能直接覆於熱塑舊線",
+      "只需色號一樣便可直接覆任何舊線",
+      "熱塑更厚所以對所有環氧都適用",
+      "刪掉舊線材質欄就可套用原先許可"
+    ],
+    "answer": 0,
+    "solution": "同材重塗的限制並不是對異種材料的通用覆蓋許可。題定 UFGS 的環氧標線條款分開既有環氧及其它材質，不能依舊環氧可重塗的紀錄就在熱塑上覆工。應先識別原線材料，再按核准程序去除或確認基面後施作。",
+    "explanation": "同材重塗的限制並不是對異種材料的通用覆蓋許可。題定 UFGS 的環氧標線條款分開既有環氧及其它材質，不能依舊環氧可重塗的紀錄就在熱塑上覆工。應先識別原線材料，再按核准程序去除或確認基面後施作。",
+    "optionExplanations": [
+      "正確：辨識該例的有效範圍及異材界面",
+      "色號不是接合條件",
+      "厚度不能證明相容",
+      "刪資料不改變現場舊線材質"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 32 17 23.16 Road and Parking Lot Pavement Markings，Part 3",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2017%2023.16.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1962",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1962,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "車輪止擋選型與停車界面查驗",
+    "question": "停車場格內車輪止擋設在步道旁，業主指著路面白線說只要輪胎在白線內，車身也不可能占到步道。這項驗收說法有何缺漏？",
+    "options": [
+      "車輪和保險桿的伸出範圍不同，須檢核停妥車身不侵入核准步道淨寬",
+      "只要格線筆直就能限制保險桿位置",
+      "車輪止擋不影響停住的位置",
+      "機車區的地坪顏色可以替代車身範圍判讀"
+    ],
+    "answer": 0,
+    "solution": "車輪碰到止擋的位置並非車身最前端，保險桿或車頭仍可能越過輪胎的控制線。無障礙或一般行人路徑應看車輛停妥後還有多少淨寬，而不是只沿白線判定，必要時依核准車型外廓樣板和止擋的位置一起查核。",
+    "explanation": "車輪碰到止擋的位置並非車身最前端，保險桿或車頭仍可能越過輪胎的控制線。無障礙或一般行人路徑應看車輛停妥後還有多少淨寬，而不是只沿白線判定，必要時依核准車型外廓樣板和止擋的位置一起查核。",
+    "optionExplanations": [
+      "正確：考慮真正占用行人路徑的部位",
+      "白線只能分隔，不會控制車體伸出",
+      "止擋是控制輪胎所在的構件",
+      "顏色不能量到車身幾何包絡"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. Access Board・Guide to the ADA Accessibility Standards，Parking Spaces (vehicle overhang advisory)",
+        "url": "https://www.access-board.gov/guidelines-and-standards/buildings-and-sites/about-the-ada-standards/ada-standards/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1963",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1963,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "車輪止擋選型與停車界面查驗",
+    "question": "公共停車格依題設設計，止擋的輪胎控制線距步道邊 0.92 m；車頭向前最大伸出 0.74 m。題設要求停妥後保險桿與步道邊至少相距 0.25 m。如何判定？",
+    "options": [
+      "尚餘 1.66 m，合格",
+      "尚餘 0.92 m，不計車頭伸出",
+      "尚餘 0.18 m，比要求少 0.07 m",
+      "尚餘 0.18 m，比要求多 0.07 m"
+    ],
+    "answer": 2,
+    "solution": "題中車頭向著步道從車輪控制位置向前伸出，故要從零點九二公尺扣掉零點七四而非相加，得到實際清空零點一八。它少於零點二五要求七公分，應按核准設計調整，且不能把題給的預留值當作各種車或場地的法定通用尺寸。",
+    "explanation": "題中車頭向著步道從車輪控制位置向前伸出，故要從零點九二公尺扣掉零點七四而非相加，得到實際清空零點一八。它少於零點二五要求七公分，應按核准設計調整，且不能把題給的預留值當作各種車或場地的法定通用尺寸。",
+    "optionExplanations": [
+      "向步道伸出應縮小而非增加淨距",
+      "漏算車頭外伸",
+      "正確：伸出方向和比對正確",
+      "零點一八實際小於零點二五"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. Access Board・Guide to the ADA Accessibility Standards，Parking Spaces (vehicle overhang advisory)",
+        "url": "https://www.access-board.gov/guidelines-and-standards/buildings-and-sites/about-the-ada-standards/ada-standards/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1964",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1964,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "車輪止擋選型與停車界面查驗",
+    "question": "車輪止擋有供瀝青與供混凝土的不同固定配套，料單初版把兩者都簡寫為同一通用件。現場檢驗應先怎麼改？",
+    "options": [
+      "兩種路面都用最長的配件即可",
+      "凸緣顏色一樣便視為同一設計",
+      "只有止擋的重量重要，配件不用對底材",
+      "拆開實際鋪面區與製品認可固定類型逐一核對"
+    ],
+    "answer": 3,
+    "solution": "相同的止擋本體可能按鋪面材質選用不同的原廠固定件。到場清單應將鋪面區和對應配套分開，而不是讓所有區共用一個不明品名。實際固定型式須依核准圖與現場底材確認，特別是不可以為了用罄庫存就在兩處任意互換。",
+    "explanation": "相同的止擋本體可能按鋪面材質選用不同的原廠固定件。到場清單應將鋪面區和對應配套分開，而不是讓所有區共用一個不明品名。實際固定型式須依核准圖與現場底材確認，特別是不可以為了用罄庫存就在兩處任意互換。",
+    "optionExplanations": [
+      "長短單一參數不證明鋪面相容",
+      "可見色與底材關係不同",
+      "重量不是錨定方案的核對值",
+      "正確：按製品認可資料及鋪面分類"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RubberForm・Wheel Stops，固定配件與不得穿透表面的製品資料",
+        "url": "https://rubberform.com/frequently-asked-questions/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1965",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1965,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "車輪止擋選型與停車界面查驗",
+    "question": "車庫樓板防水面在新裝輪擋處規定不得穿刺。承商打算沿用一般露天場的穿地做法。此時怎麼做？",
+    "options": [
+      "先暫緩穿刺，和防水及本型號製品供應方確認已核准的無穿孔方案",
+      "只要孔徑小就不需查防水",
+      "滴水無法即刻看見，故可先安裝後驗",
+      "用輪擋遮住孔即可等同防水"
+    ],
+    "answer": 0,
+    "solution": "有通車防水面的樓板和一般露天路面有不同的限制，穿孔固定可能破壞連續保護層。產品可有指定的非穿透方案，但須按案場防水、底面、相容及荷載要求完整核對，不能僅說不鑽大孔或先壓住孔口就推定無漏水風險。",
+    "explanation": "有通車防水面的樓板和一般露天路面有不同的限制，穿孔固定可能破壞連續保護層。產品可有指定的非穿透方案，但須按案場防水、底面、相容及荷載要求完整核對，不能僅說不鑽大孔或先壓住孔口就推定無漏水風險。",
+    "optionExplanations": [
+      "正確：遵守不穿孔並保留核准查驗",
+      "小孔也可能造成膜層中斷",
+      "延後查驗可能讓問題先被遮蔽",
+      "覆蓋不表示原防水連續"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RubberForm・Wheel Stops，固定配件與不得穿透表面的製品資料",
+        "url": "https://rubberform.com/frequently-asked-questions/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1966",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1966,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "車輪止擋選型與停車界面查驗",
+    "question": "採用再生複材橡膠止擋後，新採購人員依在別案看到的預鑄混凝土止擋圖直接查重量與接件。這裡哪一項要更正？",
+    "options": [
+      "橡膠有再生料就無須看外形",
+      "以實際核准複材與其配套件文件核對，預鑄混凝土典型圖不自動適用",
+      "不同材質都可以送同一張出貨證明",
+      "只使用色帶的長度決定材質"
+    ],
+    "answer": 1,
+    "solution": "停車輪擋可能使用預鑄混凝土或製造商提供的橡膠複材，不同產製方式會對形狀、接孔、固定方式和保養提出不同需求。若工程已選一種型號，查驗應依本案的產品文件及樣品，不能憑它們功能近似就拿另一材料圖面要求現物。",
+    "explanation": "停車輪擋可能使用預鑄混凝土或製造商提供的橡膠複材，不同產製方式會對形狀、接孔、固定方式和保養提出不同需求。若工程已選一種型號，查驗應依本案的產品文件及樣品，不能憑它們功能近似就拿另一材料圖面要求現物。",
+    "optionExplanations": [
+      "材質也有各自外形及配件要求",
+      "正確：符合所送審的實際製品",
+      "材料組成不同須能各自追溯",
+      "反光色帶不是底材證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ingal Civil Products／Valmont・Ingal Wheel Stop Data Sheet",
+        "url": "https://webassetsprod.valmont.com/valmontproduction/docs/ingalcivilau2024libraries/product-documents/carpark-barriers/wheel-stops/wheel-stops-data-sheet.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1967",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1967,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "車輪止擋選型與停車界面查驗",
+    "question": "某型 rubber 止擋送樣圖已畫出固定孔，附單指出反光條只在迎車方向可見的一側。現場一排被掉頭裝反。驗收時最直接的改正資訊是什麼？",
+    "options": [
+      "反光條可在任何方位都發揮相同效果",
+      "橡膠製品的正反向永遠沒有功效差別",
+      "把長寬量兩次就可取代朝向檢查",
+      "用實際進車方向確認反光面與功能件的正確朝向"
+    ],
+    "answer": 3,
+    "solution": "當指定型號的可視配件只分配在有方向性的一側，它在入車視向能否被看見就與安裝朝向有關。即使止擋形狀和長度兩端相同，也應核對車子接近時看到的是哪個面，照核准詳圖校正而不只以矩形平面外廓確認。",
+    "explanation": "當指定型號的可視配件只分配在有方向性的一側，它在入車視向能否被看見就與安裝朝向有關。即使止擋形狀和長度兩端相同，也應核對車子接近時看到的是哪個面，照核准詳圖校正而不只以矩形平面外廓確認。",
+    "optionExplanations": [
+      "反射材料需確實向相關入射行車方位",
+      "材質相同仍有安裝面別",
+      "尺寸量測不會辨認面別",
+      "正確：按核准配置查反光面相對進入方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ingal Civil Products／Valmont・Ingal Wheel Stop Data Sheet",
+        "url": "https://webassetsprod.valmont.com/valmontproduction/docs/ingalcivilau2024libraries/product-documents/carpark-barriers/wheel-stops/wheel-stops-data-sheet.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1968",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1968,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "車輪止擋選型與停車界面查驗",
+    "question": "新車位靠近無障礙下車通道，為求止擋整排對齊，有人提議新增橫跨通道的單件擋塊。從本案已核准通行帶判斷，何者妥當？",
+    "options": [
+      "排線整齊就視為符合",
+      "增加擋塊後若漆成亮色即可侵入通道",
+      "擋塊不應進入指定下車通道，需保持核准淨空另查止擋定位",
+      "另把通道畫在輪擋背面即可無條件替代"
+    ],
+    "answer": 2,
+    "solution": "止擋設於車位內可以限制車身外伸，但自己若落進下車通道，也會減少通過需要的空間或形成絆處。應把車位、下車帶和相連路徑視為不同的已核准使用範圍，審查止擋投影不要進入要維持的淨空，而不能以對齊外觀優先。",
+    "explanation": "止擋設於車位內可以限制車身外伸，但自己若落進下車通道，也會減少通過需要的空間或形成絆處。應把車位、下車帶和相連路徑視為不同的已核准使用範圍，審查止擋投影不要進入要維持的淨空，而不能以對齊外觀優先。",
+    "optionExplanations": [
+      "整齊不是通行驗收條件",
+      "顏色不會消除實體障礙",
+      "正確：同時考慮止車功能及通行淨空",
+      "移動通道需有核准配置和現場可行性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. Access Board・Guide to the ADA Accessibility Standards，Parking Spaces (vehicle overhang advisory)",
+        "url": "https://www.access-board.gov/guidelines-and-standards/buildings-and-sites/about-the-ada-standards/ada-standards/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1969",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1969,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "車輪止擋選型與停車界面查驗",
+    "question": "車庫臨牆管線有一段超出原壁面，場內止擋定位圖只有到原牆基準線的距離。若要確認停妥後車頭不觸碰，還需要什麼？",
+    "options": [
+      "套原牆線即可，與後續較突出的部件無關",
+      "把真實凸出管線位置標在剖面，與停妥車體外廓核對",
+      "用圖例粗細猜測管道所在",
+      "只量輪擋一般色帶高度就可判斷不碰"
+    ],
+    "answer": 1,
+    "solution": "擋止的位置只限制車輪可能繼續前進的程度，真正安全間距要取車體外緣對實際障礙的最近位置。若施工將管道移出牆面，不能延用未更新的牆線距離。宜比對竣工實測剖面與規定車型包絡確認餘量。",
+    "explanation": "擋止的位置只限制車輪可能繼續前進的程度，真正安全間距要取車體外緣對實際障礙的最近位置。若施工將管道移出牆面，不能延用未更新的牆線距離。宜比對竣工實測剖面與規定車型包絡確認餘量。",
+    "optionExplanations": [
+      "原基準漏掉真正碰撞表面",
+      "正確：對照實體障礙與車頭可達的位置",
+      "圖例不是精準位置資料",
+      "擋塊色帶不表示車頭與管線的距離"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ingal Civil Products／Valmont・Ingal Wheel Stop Data Sheet",
+        "url": "https://webassetsprod.valmont.com/valmontproduction/docs/ingalcivilau2024libraries/product-documents/carpark-barriers/wheel-stops/wheel-stops-data-sheet.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1970",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1970,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "車輪止擋選型與停車界面查驗",
+    "question": "某場地輪擋旁另有核准反光標誌柱，其用途是引導行人入口。承商想去掉標誌柱，以橡膠擋塊上的反光條合併算一件。合理嗎？",
+    "options": [
+      "反光材料相同就表示功能相同",
+      "設備可見就是合法代替告示",
+      "貼一張反光材料樣片能取代兩種設施",
+      "反光條用於擋塊辨識，不能替代需在特定位置提供資訊的標誌"
+    ],
+    "answer": 3,
+    "solution": "擋塊反光面使駕駛能察覺地面上的限停件，標誌柱則在指定高度、方向供使用者辨識路徑或信息。兩者用相似反光材質不代表信息作用可以互相補足。查驗應按圖分別核對名稱、位置與完成功能，再處理任何想合併的變更。",
+    "explanation": "擋塊反光面使駕駛能察覺地面上的限停件，標誌柱則在指定高度、方向供使用者辨識路徑或信息。兩者用相似反光材質不代表信息作用可以互相補足。查驗應按圖分別核對名稱、位置與完成功能，再處理任何想合併的變更。",
+    "optionExplanations": [
+      "材料相似不等於訊息功能相同",
+      "查的是資訊及位置而非只可見",
+      "材料樣片沒有完成指定配置",
+      "正確：正確區分兩種設施的作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ingal Civil Products／Valmont・Ingal Wheel Stop Data Sheet",
+        "url": "https://webassetsprod.valmont.com/valmontproduction/docs/ingalcivilau2024libraries/product-documents/carpark-barriers/wheel-stops/wheel-stops-data-sheet.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1971",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1971,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "車輪止擋選型與停車界面查驗",
+    "question": "車庫輪擋完成後，預定以季節維護更換局部磨耗的止擋。本批有兩種長度顏色一樣，備料表只記總件數。怎樣整理？",
+    "options": [
+      "備料按實際長度、型號及相應固定套件分列，對到場內位號",
+      "只要備料總數相同，短件可以無限制取代長件",
+      "每種都不標型號，日後用油漆分辨",
+      "將固定套件放入不可開箱的倉庫，不留清單"
+    ],
+    "answer": 0,
+    "solution": "同一場的不同止擋尺寸可能用在不同車位，固定點與反光配置也可能改變。只記備品總量不能在更換時確定哪件可代用。應分列型號長度、所需底材配件與分區位置，保留供應文件以免裝到不相符的車格。",
+    "explanation": "同一場的不同止擋尺寸可能用在不同車位，固定點與反光配置也可能改變。只記備品總量不能在更換時確定哪件可代用。應分列型號長度、所需底材配件與分區位置，保留供應文件以免裝到不相符的車格。",
+    "optionExplanations": [
+      "正確：保留可直接用於實際替換的配對",
+      "總數不能抵銷型號差異",
+      "顏色辨識不是完整規格",
+      "不記配件會缺乏維護追溯資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RubberForm・Wheel Stops，固定配件與不得穿透表面的製品資料",
+        "url": "https://rubberform.com/frequently-asked-questions/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1972",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1972,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "車輪止擋選型與停車界面查驗",
+    "question": "題設所購某式輪擋出廠每件需 3 枚相應固定件。22 件輪擋中 18 件置於瀝青、4 件置於混凝土。現有瀝青型固定件 48 枚，混凝土型 15 枚，兩種不可混用。如何記補料？",
+    "options": [
+      "總枚數 63，不需再核對分區",
+      "瀝青少 6，混凝土多 3，需補指定瀝青件",
+      "瀝青多 6，混凝土少 3",
+      "混凝土需 66 枚，瀝青無須補"
+    ],
+    "answer": 1,
+    "solution": "十八件瀝青位需五十四枚，四件混凝土位需十二枚。庫存瀝青型四十八，因此短六；混凝土型十五，多三。兩者既不可互代，就不能合併後靠超買的混凝土件補瀝青需求，應把分區所需產品及差值同時傳給物料管理。",
+    "explanation": "十八件瀝青位需五十四枚，四件混凝土位需十二枚。庫存瀝青型四十八，因此短六；混凝土型十五，多三。兩者既不可互代，就不能合併後靠超買的混凝土件補瀝青需求，應把分區所需產品及差值同時傳給物料管理。",
+    "optionExplanations": [
+      "兩區不能以總數互相抵銷",
+      "正確：數量與分區品項皆已核對",
+      "正負關係全反",
+      "將滿場件數套到單一鋪面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ingal Civil Products／Valmont・Ingal Wheel Stop Data Sheet",
+        "url": "https://webassetsprod.valmont.com/valmontproduction/docs/ingalcivilau2024libraries/product-documents/carpark-barriers/wheel-stops/wheel-stops-data-sheet.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1973",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1973,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "車輪止擋選型與停車界面查驗",
+    "question": "低速停車場的橡膠輪擋已依圖供作車位距離控制。有施工班要求把它當作能擋住高速車撞向外牆的防護構造。技術審查如何解讀？",
+    "options": [
+      "橡膠本體有黑色就能承撞擊",
+      "每一種輪擋都可免另查結構",
+      "原產品資料只反映限停用途，不能據此認定已具其他類防護性能",
+      "加刷一層反光漆即變為有防撞等級的設備"
+    ],
+    "answer": 2,
+    "solution": "一般車格輪擋是讓車輛低速操作停到核准位置的設施；它所屬的產品說明並不會自動涵蓋另一類車輛衝擊防護需求。要按場地實際的安全功能另查是否需要有相應證明的構造，不能把限停產品描述擴大成全面替代。",
+    "explanation": "一般車格輪擋是讓車輛低速操作停到核准位置的設施；它所屬的產品說明並不會自動涵蓋另一類車輛衝擊防護需求。要按場地實際的安全功能另查是否需要有相應證明的構造，不能把限停產品描述擴大成全面替代。",
+    "optionExplanations": [
+      "顏色與特殊性能證據無關",
+      "各用途要由對應的組件和資料證明",
+      "正確：依額定用途判讀，不自行外推",
+      "反光漆不會增添認證等級"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ingal Civil Products／Valmont・Ingal Wheel Stop Data Sheet",
+        "url": "https://webassetsprod.valmont.com/valmontproduction/docs/ingalcivilau2024libraries/product-documents/carpark-barriers/wheel-stops/wheel-stops-data-sheet.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1974",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1974,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "車輪止擋選型與停車界面查驗",
+    "question": "戶外博物館停車場有冬季清雪作業。新輪擋布置看似合理，但和既有除雪通道掃過的位置交叉。規劃查驗應留何事？",
+    "options": [
+      "雪剷動線只在其他季節規劃",
+      "輪擋位置是否維持原活動區淨距即可，不必考慮保養介面",
+      "在擋塊加多一條反光貼即可消除機具接觸",
+      "協調輪擋及清雪計畫位置與作業空間，並按核准圖落實"
+    ],
+    "answer": 3,
+    "solution": "FHWA 場地規劃指引提醒，輪擋可限制車輛外伸，但可能和季節性除雪工作互相干擾。驗收不能只依日常停車的幾何配置，需要把維護作業將通過的邊界合理對照，維持必要止擋功能且不誤占管理端的預定清理區。",
+    "explanation": "FHWA 場地規劃指引提醒，輪擋可限制車輛外伸，但可能和季節性除雪工作互相干擾。驗收不能只依日常停車的幾何配置，需要把維護作業將通過的邊界合理對照，維持必要止擋功能且不誤占管理端的預定清理區。",
+    "optionExplanations": [
+      "季節操作須在定案前協調",
+      "日常停車用空間不是全部介面",
+      "更醒目不等於工具能通過",
+      "正確：保留使用及維護的雙重條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA Federal Lands・PDDM Chapter 9，Parking Design，p.81",
+        "url": "https://highways.dot.gov/federal-lands/pddm/Chapter_09.pdf#page=81"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1975",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1975,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "車輪止擋選型與停車界面查驗",
+    "question": "公共庫輪擋指定雙面反光的特別型號，工班送兩個單面款壓住中央孔位不合，認為兩種合起來反光面數相同便可等同。適當驗收為何？",
+    "options": [
+      "只要累加條數等於原值即可",
+      "把兩件接在一起不用新圖即可相同",
+      "應核對成品型式、固定位置和每件反光面配置，不以面數合計替代",
+      "反光面的材料色系能代替計算位置"
+    ],
+    "answer": 2,
+    "solution": "原定雙面型號通常在單一受核准止擋本體提供其指定方向的反光資訊，並有相符的安裝孔位。兩件單面款即使合計面數相同，組合後的孔位、視向及佔地仍可能不同。應與產品樣及布置逐項比對，不作無證據的現場拼組。",
+    "explanation": "原定雙面型號通常在單一受核准止擋本體提供其指定方向的反光資訊，並有相符的安裝孔位。兩件單面款即使合計面數相同，組合後的孔位、視向及佔地仍可能不同。應與產品樣及布置逐項比對，不作無證據的現場拼組。",
+    "optionExplanations": [
+      "合計面數忽略構造和位置",
+      "拼組屬未驗證的變更",
+      "正確：按核准型式和實際面別一起查",
+      "同色不能補足固定點不合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RubberForm・Wheel Stops，固定配件與不得穿透表面的製品資料",
+        "url": "https://rubberform.com/frequently-asked-questions/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1636",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1636,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "比較兩種內牆面材抑制教室濕度短時起伏的能力。試驗讓已調濕的試片輪流經較高及較低相對濕度，並量各階段的質量變化。這個做法最直接要取得什麼？",
+    "options": [
+      "牆材顏色對採光的影響",
+      "材料在循環中的吸放濕量",
+      "牆材的抗彎強度",
+      "牆材耐久壽命的唯一數值"
+    ],
+    "answer": 1,
+    "solution": "濕緩衝評估的是材料遇較濕室內空氣時能吸入多少水氣、遇較乾環境時又釋出多少。循環稱重就是用試片質量升降追蹤這項交換；不是檢查不變載重下的結構或光學性能。",
+    "explanation": "濕緩衝評估的是材料遇較濕室內空氣時能吸入多少水氣、遇較乾環境時又釋出多少。循環稱重就是用試片質量升降追蹤這項交換；不是檢查不變載重下的結構或光學性能。",
+    "optionExplanations": [
+      "採光光色不由濕度循環稱重得出",
+      "正確：以試片質量變動評估氣材交換",
+      "抗彎須用力與變形試驗",
+      "一次室內濕循環不直接給全部耐久年限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥科技大學｜NORDTEST 建材濕緩衝試驗",
+        "url": "https://orbit.dtu.dk/files/2415500/byg-r126.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1637",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1637,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "題定實用濕緩衝值 MBV 為一次吸濕質量變化除以有效暴露面積與相對濕度的百分點變化。一塊試片吸水 8.4 g、開放面 0.20 m²，空氣由 33% 升至 75% RH。MBV 為何？",
+    "options": [
+      "0.20 g/(m²·%RH)",
+      "2.00 g/(m²·%RH)",
+      "42.00 g/(m²·%RH)",
+      "1.00 g/(m²·%RH)"
+    ],
+    "answer": 3,
+    "solution": "試驗的相對濕度步階為 75－33＝42 個百分點，分母還要乘以有效開放面積 0.20 m²，為 8.4。吸濕質量 8.4 g 除以此分母，得到 1.00 g/(m²·%RH)。",
+    "explanation": "試驗的相對濕度步階為 75－33＝42 個百分點，分母還要乘以有效開放面積 0.20 m²，為 8.4。吸濕質量 8.4 g 除以此分母，得到 1.00 g/(m²·%RH)。",
+    "optionExplanations": [
+      "只除濕度步階，遺漏面積",
+      "並非以全部指定的濕度差求得",
+      "只除面積，未除濕度差",
+      "正確：正確採百分點步階與暴露面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥科技大學｜NORDTEST 建材濕緩衝試驗",
+        "url": "https://orbit.dtu.dk/files/2415500/byg-r126.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1638",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1638,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "兩份同一試片的計算表使用相同質量差與面積。正確報表以 RH 由 33 到 75 的「42 個百分點」當分母因子，另一份改填 0.42，但仍沿用 g/(m²·%RH) 標示。錯表的數字會變成多少倍？",
+    "options": [
+      "100 倍",
+      "10 倍",
+      "0.01 倍",
+      "1 倍"
+    ],
+    "answer": 0,
+    "solution": "若其他因子相同，錯表把分母中的濕度差縮小成 42 的百分之一，因此結果放大一百倍。使用 0 到 1 並非不可能，但其單位必須改成每單位相對濕度，不能用同一標籤比較。",
+    "explanation": "若其他因子相同，錯表把分母中的濕度差縮小成 42 的百分之一，因此結果放大一百倍。使用 0 到 1 並非不可能，但其單位必須改成每單位相對濕度，不能用同一標籤比較。",
+    "optionExplanations": [
+      "正確：分母縮小一百倍使數值放大一百倍",
+      "不是十倍的單位轉換",
+      "把分母變小的效果方向看反了",
+      "數值不變只可能在單位基準配合換算時"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥科技大學｜NORDTEST 建材濕緩衝試驗",
+        "url": "https://orbit.dtu.dk/files/2415500/byg-r126.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1639",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1639,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "某設計用 NORDTEST 型的參考日循環做內裝濕度緩衝試驗。操作者想把較濕與較乾階段都設成 12 小時，再和原試驗的直接數值比較。何者較妥？",
+    "options": [
+      "兩組都是 24 小時，因此完全相等",
+      "將高低濕階段平均成一個濕度即可",
+      "需保留原定高濕 8 小時、低濕 16 小時，或清楚標註這是不同程序",
+      "只要記最後一個質量，程序不必記"
+    ],
+    "answer": 2,
+    "solution": "循環總長相同不代表材料每次吸濕、放濕的時間相同。NORDTEST 參考做法使用高濕 8 小時及低濕 16 小時；改成對稱時長後，結果應按新程序解讀，不能冒充原可比報告。",
+    "explanation": "循環總長相同不代表材料每次吸濕、放濕的時間相同。NORDTEST 參考做法使用高濕 8 小時及低濕 16 小時；改成對稱時長後，結果應按新程序解讀，不能冒充原可比報告。",
+    "optionExplanations": [
+      "忽略高低濕暴露時數差異",
+      "平均值會消掉濕度循環的變化",
+      "正確：應一致或明確揭露程序差別",
+      "沒有程序就無法確認量測條件等同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥科技大學｜NORDTEST 建材濕緩衝試驗",
+        "url": "https://orbit.dtu.dk/files/2415500/byg-r126.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1640",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1640,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "飾面材的含濕試片第一循環因送達時特別乾，吸入 17 g。後續在相同房間週期穩定吸入約 10 g 並釋出約 10 g。用於長期反覆運行的條件，哪個選擇較妥？",
+    "options": [
+      "依指定的穩定循環結果建模，並保留初期調濕條件記錄",
+      "一律用首循環最大 17 g 當成每天永久吸收",
+      "兩數字相減即可推材料防水性",
+      "只看送到工地時試片外觀取代稱量"
+    ],
+    "answer": 0,
+    "solution": "初始過乾的試片可能在頭一輪有較大的吸濕變化，不能代表連續週期的交換量。穩定循環內吸放水分接近守恆，才較能代表它在指定濕度條件下反覆調節的能力。",
+    "explanation": "初始過乾的試片可能在頭一輪有較大的吸濕變化，不能代表連續週期的交換量。穩定循環內吸放水分接近守恆，才較能代表它在指定濕度條件下反覆調節的能力。",
+    "optionExplanations": [
+      "正確：符合反覆運行與可重現量測的要求",
+      "用一次初始效應冒充長期能力",
+      "吸濕量差不等於防止液水滲入性能",
+      "外觀不反映動態吸放濕量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Materials 研究｜初始調濕及近表面風速對 MBV 的影響",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10141992/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1641",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1641,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "試驗規定只開放前面 0.12 m²。實際試片側邊還有 0.03 m² 未封，稱量包含所有面吸濕。若要核對「只由正面吸放濕」的性能，如何處理？",
+    "options": [
+      "用稱到的總吸入量除 0.12 m² 就是正確正面性能",
+      "把側邊面積當虛數計入",
+      "不記暴露面，靠照片估算",
+      "重作側背封閉的試驗，避免把側面吸入量都歸到正面"
+    ],
+    "answer": 3,
+    "solution": "濕緩衝稱重來自所有可交換表面。側邊未封會讓試驗條件與指定的正面暴露不符，不能把包含側面交換的質量變動全算給正面；要驗證原條件，應依規定重做試驗。",
+    "explanation": "濕緩衝稱重來自所有可交換表面。側邊未封會讓試驗條件與指定的正面暴露不符，不能把包含側面交換的質量變動全算給正面；要驗證原條件，應依規定重做試驗。",
+    "optionExplanations": [
+      "分子仍包含側面水量",
+      "側邊是實際暴露路徑",
+      "沒有暴露面的紀錄不能核對來源",
+      "正確：修正漏封才能量到題定邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥科技大學｜NORDTEST 建材濕緩衝試驗",
+        "url": "https://orbit.dtu.dk/files/2415500/byg-r126.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1642",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1642,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "材料供應商比較兩種動態濕度緩衝結果，甲在低風速室，乙在風扇朝表面吹送處；此外試片與濕度步階相同。要把差異歸因於材料，應怎麼安排？",
+    "options": [
+      "直接比兩者質量差即可證明材質差異",
+      "用一致或可校正的試片近表面風速比較",
+      "放大兩種試片尺寸即可忽略風速",
+      "取風扇標稱馬達功率代替試片表面風速"
+    ],
+    "answer": 1,
+    "solution": "水蒸氣需要穿過近表面空氣層才能與材料交換，風速不同會改變表面傳質條件。用同樣的試片幾何還不夠，應固定或合理控制表面附近風況，才不將風速造成的差異錯歸於材料。",
+    "explanation": "水蒸氣需要穿過近表面空氣層才能與材料交換，風速不同會改變表面傳質條件。用同樣的試片幾何還不夠，應固定或合理控制表面附近風況，才不將風速造成的差異錯歸於材料。",
+    "optionExplanations": [
+      "忽略試驗有第二個變因",
+      "正確：降低不同近表面風速造成的比較偏差",
+      "改尺寸不會自動使兩處風況相同",
+      "馬達功率不能替代近表面速度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Materials 研究｜初始調濕及近表面風速對 MBV 的影響",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10141992/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1643",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1643,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "兩種板在同面積、同 42 個百分點的動態試驗中，一塊先吸 6 g、後放 6 g。題目要估算每完成一個循環後，板子從房間累積「永久留下」多少水。忽略其他路徑，答案為何？",
+    "options": [
+      "12 g",
+      "6 g",
+      "0 g",
+      "−6 g"
+    ],
+    "answer": 2,
+    "solution": "在同一循環中，吸入 6 g 使得板內水分暫時增加，後面再把 6 g 放回。周期期初至期末的儲水變化為 6－6＝0 g；總交換量雖可能大，不能當成移出房間的淨水量。",
+    "explanation": "在同一循環中，吸入 6 g 使得板內水分暫時增加，後面再把 6 g 放回。周期期初至期末的儲水變化為 6－6＝0 g；總交換量雖可能大，不能當成移出房間的淨水量。",
+    "optionExplanations": [
+      "把雙向交換的絕對量相加",
+      "只計入吸入階段",
+      "正確：兩階段淨儲水相消",
+      "只計入放出階段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥科技大學｜NORDTEST 建材濕緩衝試驗",
+        "url": "https://orbit.dtu.dk/files/2415500/byg-r126.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1644",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1644,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "一間滿載教室白天釋出水氣，吸濕內裝讓短時峰值比較低。有人提出永久關掉通風及排氣，理由是板材會一直把水留住。物理判斷何者正確？",
+    "options": [
+      "內裝多是暫時交換水分，不能代替必要的通風及淨除濕",
+      "緩衝材會將水永久轉成電能",
+      "只要一次吸濕，後續便能無限吸收",
+      "材料放濕時一定有一台設備把水排到室外"
+    ],
+    "answer": 0,
+    "solution": "濕緩衝是一種房內空氣與材料暫存交換的機制，對短時間的峰值可能有效，但水並沒有必然移出建築。若持續有人源濕負荷，仍要靠設計的通風、除濕或適用水氣控制來管理。",
+    "explanation": "濕緩衝是一種房內空氣與材料暫存交換的機制，對短時間的峰值可能有效，但水並沒有必然移出建築。若持續有人源濕負荷，仍要靠設計的通風、除濕或適用水氣控制來管理。",
+    "optionExplanations": [
+      "正確：分清暫存與排出水份",
+      "材料不會用此過程把水轉為電能",
+      "材料的可用儲濕能力有限",
+      "放濕不等於向室外排放"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥科技大學｜NORDTEST 建材濕緩衝試驗",
+        "url": "https://orbit.dtu.dk/files/2415500/byg-r126.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1645",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1645,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "小試片被用來判斷某館的內裝。假定每平方米可比吸濕量是在同一 8 小時及相同濕度程序下得到：展牆 14 g/m²、地板 5 g/m²，實際可交換面分別是 12 與 20 m²，只按題定估算總吸濕量。結果為何？",
+    "options": [
+      "19 g",
+      "140 g",
+      "200 g",
+      "268 g"
+    ],
+    "answer": 3,
+    "solution": "假定單位面積交換量適用於各實際外露面，先計算展牆 14×12＝168 g，以及地板 5×20＝100 g，再相加成 268 g。這是題定短時交換量，不表示一直維持同樣吸收量。",
+    "explanation": "假定單位面積交換量適用於各實際外露面，先計算展牆 14×12＝168 g，以及地板 5×20＝100 g，再相加成 268 g。這是題定短時交換量，不表示一直維持同樣吸收量。",
+    "optionExplanations": [
+      "把兩個單位面積數字直接相加",
+      "沒有把各自的可交換面積正確帶入",
+      "略掉部分展牆作用",
+      "正確：兩種材料按各自外露面積乘算再加總"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥科技大學｜室內構造的濕緩衝與使用時程",
+        "url": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/3606880/byg-r209.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1646",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1646,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "評選室內調濕板時，兩家資料分別是「可吸收液態雨水質量」和「室內兩階段相對濕度下稱得吸放濕質量」。若需求是室內水蒸氣的日循環緩衝，優先看何者？",
+    "options": [
+      "只比較浸水時的重量增加",
+      "優先採同濕度循環的動態吸放濕資料，液態吸水另列",
+      "液態水試驗其實可無條件當成 MBV",
+      "只看板厚即可且不用試驗"
+    ],
+    "answer": 1,
+    "solution": "液態水吸入與材料接收水氣、在濕度循環再放出的路徑不同。日循環的濕調節比較可用動態水氣吸放資料，試驗的濕度、時間和暴露面積應相容；液水受濕能力則是另一項性能。",
+    "explanation": "液態水吸入與材料接收水氣、在濕度循環再放出的路徑不同。日循環的濕調節比較可用動態水氣吸放資料，試驗的濕度、時間和暴露面積應相容；液水受濕能力則是另一項性能。",
+    "optionExplanations": [
+      "不符合實際的水氣使用狀態",
+      "正確：以題意同類型的動態資料比較",
+      "沒有可一概替代的關係",
+      "較厚也未必有更多表層在短時間參與"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥科技大學｜NORDTEST 建材濕緩衝試驗",
+        "url": "https://orbit.dtu.dk/files/2415500/byg-r126.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1647",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1647,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "同一種多孔性內牆構造有 8 與 24 mm 兩個面材厚度。供料方因厚度三倍，宣稱在一小時的脈衝基準下必有三倍吸濕量。應如何評估？",
+    "options": [
+      "一定三倍，因每一深度瞬間等濕",
+      "一定九倍，因厚度必須平方",
+      "短時間只可能有部分深度參與，需查目標時程的量測或模型",
+      "只能測最厚，不必看吸放時序"
+    ],
+    "answer": 2,
+    "solution": "短期擾動的水氣交換有時間性，內層不一定立即參與，也會受表面的傳質條件影響。要比較短期濕峰可用的性能，應以同一小時尺度的量測或合適模型比較，而不是用厚度比例直接外推。",
+    "explanation": "短期擾動的水氣交換有時間性，內層不一定立即參與，也會受表面的傳質條件影響。要比較短期濕峰可用的性能，應以同一小時尺度的量測或合適模型比較，而不是用厚度比例直接外推。",
+    "optionExplanations": [
+      "整個厚度不一定瞬間達平衡",
+      "沒有這種厚度平方通則",
+      "正確：納入濕度擾動深度和時程的限制",
+      "只測厚板也無法證明相對改善"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥科技大學｜室內構造的濕緩衝與使用時程",
+        "url": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/3606880/byg-r209.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1648",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1648,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "同一種抹灰材料在相同溫度與 55% RH 下，一組試片由低濕逐步吸濕到此狀態，另一組由高濕逐步放濕到此狀態。已確認稱重可靠，但平衡含水量略不同。建模時最該如何看待？",
+    "options": [
+      "吸濕與放濕路徑可能形成滯後，應保留測試路徑及對應的含水資料",
+      "相對濕度相同就保證材料含水必完全相同",
+      "把兩路線數值相減可直接得到水分流速",
+      "將不同含水量全部判定為秤重錯誤"
+    ],
+    "answer": 0,
+    "solution": "部分多孔建材的吸濕與放濕曲線可能有滯後，即同一溫濕度下的含水狀態仍受先前經歷影響。應先記錄試片往高濕或低濕的路徑，再選用適當資料；不能只因 RH 相同就忽略已觀察到的差異。",
+    "explanation": "部分多孔建材的吸濕與放濕曲線可能有滯後，即同一溫濕度下的含水狀態仍受先前經歷影響。應先記錄試片往高濕或低濕的路徑，再選用適當資料；不能只因 RH 相同就忽略已觀察到的差異。",
+    "optionExplanations": [
+      "正確：以材料經歷及曲線方向說明差異",
+      "忽略含水路徑的可能影響",
+      "含水量差本身不提供經過時間與流量",
+      "題目確認量測已檢查可靠"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥科技大學｜室內構造的濕緩衝與使用時程",
+        "url": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/3606880/byg-r209.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1649",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1649,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "一室因烹飪在短時新增 110 g 水氣，題定同一時段牆板吸入 36 g、排氣向外淨帶走 42 g，忽略其他交換。此時留在室內空氣中的新增水份是多少？",
+    "options": [
+      "74 g",
+      "68 g",
+      "78 g",
+      "32 g"
+    ],
+    "answer": 3,
+    "solution": "把室內空氣當作控制範圍，110 g 由烹飪進入空氣，36 g 暫存到板內，42 g 由排氣移出。只計這段時間，空氣淨增加 110－36－42＝32 g；板材以後仍可能放出水。",
+    "explanation": "把室內空氣當作控制範圍，110 g 由烹飪進入空氣，36 g 暫存到板內，42 g 由排氣移出。只計這段時間，空氣淨增加 110－36－42＝32 g；板材以後仍可能放出水。",
+    "optionExplanations": [
+      "只扣板材吸濕，沒扣通風",
+      "只扣排氣，沒扣板材吸濕",
+      "把兩種移除量相加而沒減去",
+      "正確：依題定有限時段做質量平衡"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥科技大學｜NORDTEST 建材濕緩衝試驗",
+        "url": "https://orbit.dtu.dk/files/2415500/byg-r126.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1650",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1650,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "模型驗證只記室內 RH 曲線，未記室溫。現場夜間溫度下降時 RH 上升，便直接判定內裝當時排出大量水分。先補查什麼才有根據？",
+    "options": [
+      "把 RH 上升幅度直接當公斤數",
+      "請同時核對室溫及空氣的水汽含量，才能分開溫度效應與放濕",
+      "不必室溫，因相對濕度不依溫度改變",
+      "改用兩間房的照度差解釋"
+    ],
+    "answer": 1,
+    "solution": "相對濕度同時受到實際水汽量與溫度下飽和水汽條件影響；降溫就可能使相對濕度上升，而不會自動增加水量。要推斷板材放濕，需查處於同時刻的溫度、水汽和其餘交換。",
+    "explanation": "相對濕度同時受到實際水汽量與溫度下飽和水汽條件影響；降溫就可能使相對濕度上升，而不會自動增加水量。要推斷板材放濕，需查處於同時刻的溫度、水汽和其餘交換。",
+    "optionExplanations": [
+      "濕度百分比本身不能換成公斤量",
+      "正確：補測變量後才可拆分可能機制",
+      "相對濕度與溫度相關",
+      "照度不是辨識水汽質量的主要量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥科技大學｜室內構造的濕緩衝與使用時程",
+        "url": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/3606880/byg-r209.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1651",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1651,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "某展間 RH 起伏改善，和同樣面材的他區不同，只因這一區實際開放可見牆面較多，另有高櫃遮住他區大片面材。模型在兩間房都輸入同一整面牆總面積，問題何在？",
+    "options": [
+      "材料裝在牆上就會從櫃背無限制交換",
+      "兩處材料相同當然可用一樣有效面積",
+      "應分清實際可與室內空氣交換的面積，不能把遮住處無條件全計",
+      "只靠改板材平均密度就能修正"
+    ],
+    "answer": 2,
+    "solution": "濕氣交換的面積基準是和空氣有接觸的表面。被密貼櫥櫃覆住的區域可能與室內空氣交換受限，不能在缺證據時照整牆外露計入；應按真實的通風間隙與完工佈置修正。",
+    "explanation": "濕氣交換的面積基準是和空氣有接觸的表面。被密貼櫥櫃覆住的區域可能與室內空氣交換受限，不能在缺證據時照整牆外露計入；應按真實的通風間隙與完工佈置修正。",
+    "optionExplanations": [
+      "靠櫃區有實際交換限制",
+      "材料相同不代表暴露面積相同",
+      "正確：用真實有效面核對模型",
+      "密度不是暴露面積的替代參數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥科技大學｜室內構造的濕緩衝與使用時程",
+        "url": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/3606880/byg-r209.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1652",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1652,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "室內空間在 8 小時高濕後，把材料安排在下一個較乾時段放濕。若營運改為幾乎全天持續潮濕，沒有較乾的回復時段，哪個影響應列入評估？",
+    "options": [
+      "短時緩衝可能因反覆回復不足而弱化，應另查持續濕負荷",
+      "材料連續高濕會自動長期增加無限儲水容量",
+      "濕緩衝值從此等同設備抽水量",
+      "只看最初兩分鐘的吸濕值便可代替連日檢核"
+    ],
+    "answer": 0,
+    "solution": "參考濕緩衝試驗假設有吸濕和較乾放濕的時段。若長時處於高濕環境，材料可能未適當回復，不能假設每天皆按原測量值工作；仍應追蹤持續負荷及可用的淨除濕途徑。",
+    "explanation": "參考濕緩衝試驗假設有吸濕和較乾放濕的時段。若長時處於高濕環境，材料可能未適當回復，不能假設每天皆按原測量值工作；仍應追蹤持續負荷及可用的淨除濕途徑。",
+    "optionExplanations": [
+      "正確：將回復條件與持續負荷一起考慮",
+      "材料不具無限吸放水能力",
+      "緩衝與排水是不同機制",
+      "當前速率不能證明幾天後仍可維持"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥科技大學｜NORDTEST 建材濕緩衝試驗",
+        "url": "https://orbit.dtu.dk/files/2415500/byg-r126.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1653",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1653,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "試驗在標準週期量得邊長相同的兩個平板樣本，甲僅一個面有效暴露 0.25 m²，乙正反兩個面合計 0.50 m²；吸入量依序 10.5、18.9 g，濕度差均 42 個百分點。按暴露面積換算，何者 MBV 較高？",
+    "options": [
+      "乙，因 18.9 大於 10.5",
+      "應為甲 1.00、乙 0.90 g/(m²·%RH)",
+      "兩者一樣，因試片外框相同",
+      "應為甲 0.50、乙 1.80 g/(m²·%RH)"
+    ],
+    "answer": 1,
+    "solution": "甲把 10.5 g 除以 0.25×42 得 1.00；乙以 18.9÷（0.50×42）得 0.90 g/(m²·%RH)。需要先用真正暴露的表面換算，不可由總質量交換直接比單位面積表現。",
+    "explanation": "甲把 10.5 g 除以 0.25×42 得 1.00；乙以 18.9÷（0.50×42）得 0.90 g/(m²·%RH)。需要先用真正暴露的表面換算，不可由總質量交換直接比單位面積表現。",
+    "optionExplanations": [
+      "比較的是原始總量，還沒做面積正規化",
+      "正確：分別使用正確暴露面積和濕度差",
+      "一片開一面、另一片開兩面，面積不同",
+      "將兩個暴露面積用錯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥科技大學｜NORDTEST 建材濕緩衝試驗",
+        "url": "https://orbit.dtu.dk/files/2415500/byg-r126.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1654",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1654,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "校舍設計院希望用任何已發布的 24 小時材料 MBV，直接預測淋浴房濕氣從尖峰到低點僅十分鐘的動態反應。哪個判斷較妥？",
+    "options": [
+      "已發布即適合所有時間尺度",
+      "數值必為短時準確，因含相對濕度",
+      "試驗週期和使用時程差異大，需用短時特性及現場通排風條件核對",
+      "把 24 小時縮寫成 10 分鐘即可直接套用"
+    ],
+    "answer": 2,
+    "solution": "較慢濕循環中可參與的材料深度和可交換水量，不等同十分鐘快速變化的情境。房間本身的通排風和水汽負荷也影響峰值，不能把材料試驗單值直接當成該浴室的完整響應。",
+    "explanation": "較慢濕循環中可參與的材料深度和可交換水量，不等同十分鐘快速變化的情境。房間本身的通排風和水汽負荷也影響峰值，不能把材料試驗單值直接當成該浴室的完整響應。",
+    "optionExplanations": [
+      "程序不同並不能保證數值外推有效",
+      "還缺切合題意的交換速度與時間資訊",
+      "正確：重視尺度以及其他室內水汽路徑",
+      "改文字時間並不改變試驗物理條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥科技大學｜室內構造的濕緩衝與使用時程",
+        "url": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/3606880/byg-r209.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1655",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1655,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建材調濕與濕度緩衝",
+    "question": "新牆曾被施工雨水淋濕，現在室內儀表的濕度下降後又回升。有人援引其飾面材的良好日循環濕緩衝，認定牆已不需管乾燥。較妥做法是？",
+    "options": [
+      "標示為高調濕材料就可隱蔽潮濕牆",
+      "先封閉兩側表面以免量到濕度",
+      "只比較短時室內濕度，不看牆內狀態",
+      "分開檢查施工殘餘水與乾燥路徑，不能把緩衝測值當作牆內已乾的證明"
+    ],
+    "answer": 3,
+    "solution": "材料濕緩衝測值描述在題定循環下的交換，不等於厚牆因施工淋濕後已乾至可封閉。應按構造檢查殘餘含水、空氣條件和可排乾路徑，避免把暫時室內讀值誤作牆體狀態。",
+    "explanation": "材料濕緩衝測值描述在題定循環下的交換，不等於厚牆因施工淋濕後已乾至可封閉。應按構造檢查殘餘含水、空氣條件和可排乾路徑，避免把暫時室內讀值誤作牆體狀態。",
+    "optionExplanations": [
+      "產品分類無法判定施工積水已乾",
+      "封閉未查明水分的構造可能妨礙乾燥",
+      "會漏掉真正關心的內部含水",
+      "正確：區分材料濕緩衝與受濕牆體乾燥"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥科技大學｜室內構造的濕緩衝與使用時程",
+        "url": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/3606880/byg-r209.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1866",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1866,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "新設甲住宿式身心障礙福利機構、乙日間式身心障礙福利機構，均規劃服務30人。依設置標準第4條，何者正確？",
+    "options": [
+      "甲屬一般機構；乙屬小型機構",
+      "甲、乙均屬小型機構",
+      "甲、乙均屬一般機構",
+      "甲屬小型機構；乙屬一般機構"
+    ],
+    "answer": 0,
+    "solution": "第4條以施設服務類型分開計算人數。住宿式小型未滿三十，一般型從三十人起；日間式小型未滿七十六，一般型才從七十六人起。同為三十人，不可把一種機構的類型界線套到另一種。",
+    "explanation": "第4條以施設服務類型分開計算人數。住宿式小型未滿三十，一般型從三十人起；日間式小型未滿七十六，一般型才從七十六人起。同為三十人，不可把一種機構的類型界線套到另一種。",
+    "optionExplanations": [
+      "正確：A 正確，甲達到一般門檻，乙仍落在小型區間。",
+      "B 住宿式滿三十人已不屬小型。",
+      "C 日間式三十人仍未達一般型門檻。",
+      "D 對調兩種機構的界線。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "身心障礙福利機構設置標準第 4 條（民國 112/06/21 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050048&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1867",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1867,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "規劃新建身心障礙福利機構，首案選在轉乘不便、附近也缺日常可使用設施的位置。僅依設置標準第8條的設置地點原則，何者正確？",
+    "options": [
+      "只須土地為申請人自有，交通及周邊服務不重要",
+      "須選交通便捷且附近有顧及身心障礙者使用方便及需要的設施",
+      "只須距行政中心最近，周邊服務並非法定考量",
+      "只要室內設電梯，設置地點原則必定已符合"
+    ],
+    "answer": 1,
+    "solution": "第8條不只檢查室內設施。第一款先從基地選址要求交通便捷，附近還要有讓身心障礙者方便使用並符合需求的各項設施。兩者宜同時檢查，單有室內電梯或土地所有權，並不能回答基地是否合適。",
+    "explanation": "第8條不只檢查室內設施。第一款先從基地選址要求交通便捷，附近還要有讓身心障礙者方便使用並符合需求的各項設施。兩者宜同時檢查，單有室內電梯或土地所有權，並不能回答基地是否合適。",
+    "optionExplanations": [
+      "A 自有地與對服務使用者是否便利是不同問題。",
+      "正確：B 正確，交通及周邊設施皆為選址要求。",
+      "C 與行政中心距離不是第一款的替代標準。",
+      "D 電梯屬室內活動條件，不證明基地周邊便利。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "身心障礙福利機構設置標準第 8 條（民國 112/06/21 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050048&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1868",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1868,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "新設住宿式身心障礙福利機構預計服務24人。圖上樓地板面積420㎡，含停車空間16㎡及員工宿舍10㎡。僅依設置標準第9條，第2、3款的面積檢討結果為何？",
+    "options": [
+      "可計420㎡，超過最低值24㎡",
+      "可計404㎡，超過最低值8㎡",
+      "可計394㎡，低於最低值2㎡",
+      "可計410㎡，超過最低值14㎡"
+    ],
+    "answer": 2,
+    "solution": "第9條住宿式服務每人至少16.5㎡，本案最低24×16.5＝396㎡。停車空間和員工宿舍都不納入，可計420－16－10＝394㎡，比最低值少2㎡。此數是機構總體面積檢討，不是個別寢室面積標準。",
+    "explanation": "第9條住宿式服務每人至少16.5㎡，本案最低24×16.5＝396㎡。停車空間和員工宿舍都不納入，可計420－16－10＝394㎡，比最低值少2㎡。此數是機構總體面積檢討，不是個別寢室面積標準。",
+    "optionExplanations": [
+      "A 沒有扣除兩種不計面積。",
+      "B 只扣停車空間，漏扣員工宿舍。",
+      "正確：C 正確，兩項都扣除後還差2㎡。",
+      "D 只扣員工宿舍，漏扣停車空間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "身心障礙福利機構設置標準第 9 條（民國 112/06/21 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050048&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1869",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1869,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "某案打算新設40人夜間型住宿式身心障礙福利機構。依設置標準第4條及第10條，何者正確？",
+    "options": [
+      "只要不超過100人便可設夜間型",
+      "夜間型與全日型均只能是一般機構",
+      "夜間型得直接按日間型小型門檻認定",
+      "夜間型限小型住宿式；40人已屬一般住宿式，不符該類型限制"
+    ],
+    "answer": 3,
+    "solution": "第10條把住宿式分全日型及夜間型，但夜間型只能設小型機構。依第4條，住宿式小型須未滿三十人，四十人已落在一般住宿式範圍，故不符合夜間型限制。不能借用日間式的人數門檻。",
+    "explanation": "第10條把住宿式分全日型及夜間型，但夜間型只能設小型機構。依第4條，住宿式小型須未滿三十人，四十人已落在一般住宿式範圍，故不符合夜間型限制。不能借用日間式的人數門檻。",
+    "optionExplanations": [
+      "A 一百人上限不表示所有規模均可夜間服務。",
+      "B 條文沒有反向限制為只能一般。",
+      "C 日間式人數界線不適用夜間型住宿式。",
+      "正確：D 正確，結合類型限制及住宿式人數界線。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "身心障礙福利機構設置標準第 10 條（民國 112/06/21 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050048&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1870",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1870,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "一般住宿式身心障礙福利機構規劃一間四床寢室，非特殊專區。圖上寢室及其專用浴廁合計31㎡，其中浴廁4㎡。就第15條寢室淨計面積何者正確？",
+    "options": [
+      "寢室可計27㎡，距四人所需28㎡還差1㎡",
+      "浴廁可計，所以31㎡比最低面積多3㎡",
+      "每人只須5㎡，故可計27㎡仍多7㎡",
+      "四床數量符合上限就不必再檢討面積"
+    ],
+    "answer": 0,
+    "solution": "第15條的寢室面積以服務人數算，一般機構每人應有7㎡，小型機構才是5㎡。浴廁面積排除，四人須28㎡，而31－4＝27㎡，尚差1㎡。四床未超常規床數上限，不代表面積也適法。",
+    "explanation": "第15條的寢室面積以服務人數算，一般機構每人應有7㎡，小型機構才是5㎡。浴廁面積排除，四人須28㎡，而31－4＝27㎡，尚差1㎡。四床未超常規床數上限，不代表面積也適法。",
+    "optionExplanations": [
+      "正確：A 正確，不計浴廁且使用一般機構係數。",
+      "B 專用浴廁仍不得計入。",
+      "C 誤套小型機構面積標準。",
+      "D 床數與寢室面積須分別檢討。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "身心障礙福利機構設置標準第 15 條（民國 112/06/21 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050048&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1871",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1871,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "新設小型住宿式身心障礙福利機構的樓層平面不足，設計師想讓客廳、餐廳及日常生活訓練室在同一空間分時使用。只就設置標準第15條，何者正確？",
+    "options": [
+      "這三處一律須做獨立房間",
+      "小型機構得合併設置這三種空間，綜合使用",
+      "可把所有寢室及衛浴也併到同一活動室",
+      "只有大於一百人的住宿式機構可合併這三種空間"
+    ],
+    "answer": 1,
+    "solution": "第15條第二項允許小型機構及專責提供植物人照顧服務的機構，將客廳、餐廳及日常生活訓練室合併設置綜合使用。例外只列到特定活動空間，不免除寢室、衛浴或其他應具配置及法規檢討。",
+    "explanation": "第15條第二項允許小型機構及專責提供植物人照顧服務的機構，將客廳、餐廳及日常生活訓練室合併設置綜合使用。例外只列到特定活動空間，不免除寢室、衛浴或其他應具配置及法規檢討。",
+    "optionExplanations": [
+      "A 忽略小型住宿式機構的合併例外。",
+      "正確：B 正確，範圍限條文列出的三種空間。",
+      "C 寢室及衛浴不是此項可併設的空間。",
+      "D 本項以小型身分等特定情形判斷，非人數逾一百。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "身心障礙福利機構設置標準第 15 條（民國 112/06/21 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050048&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1872",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1872,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "小型日間式身心障礙福利機構正好服務15人，想依第20條例外不單獨設會談（客）室。此理由是否成立？",
+    "options": [
+      "成立；十五也算未滿十五",
+      "成立；日間型一律免設會談室",
+      "不成立；不單設的例外以小型機構服務人數未滿十五為限",
+      "成立；有多功能活動室便可不問人數"
+    ],
+    "answer": 2,
+    "solution": "第20條第二項對兩件事設不同條件：小型機構多功能活動室得視功能綜合使用，會談室可不單獨設立則須服務人數未滿十五。題目為正好十五，不符合後一例外；不能把活動室可綜合使用推成會談室一定可免。",
+    "explanation": "第20條第二項對兩件事設不同條件：小型機構多功能活動室得視功能綜合使用，會談室可不單獨設立則須服務人數未滿十五。題目為正好十五，不符合後一例外；不能把活動室可綜合使用推成會談室一定可免。",
+    "optionExplanations": [
+      "A 未滿十五不包含等於十五。",
+      "B 第20條原則列會談室，僅有條件例外。",
+      "正確：C 正確，精確落在不符例外的邊界。",
+      "D 混淆多功能活動室與會談室的兩項規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "身心障礙福利機構設置標準第 20 條（民國 112/06/21 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050048&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1873",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1873,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "身心障礙福利服務中心的室內樓地板面積正好500㎡，計畫開始規劃日間服務。僅依設置標準第22條，何者正確？",
+    "options": [
+      "必須超過500㎡，剛好不行",
+      "一達面積即不用設任何日間服務設施",
+      "500㎡只許辦住宿，不能辦日間服務",
+      "已達面積門檻，得依相關規定設置必要設施後提供日間服務"
+    ],
+    "answer": 3,
+    "solution": "第22條第二項以室內樓地板面積達五百平方公尺以上作為可提供住宿、日間及其他社區服務的門檻，剛好五百包括在內。達面積不是已取得全案核准，仍應依各項相關規定配置服務所需設施。",
+    "explanation": "第22條第二項以室內樓地板面積達五百平方公尺以上作為可提供住宿、日間及其他社區服務的門檻，剛好五百包括在內。達面積不是已取得全案核准，仍應依各項相關規定配置服務所需設施。",
+    "optionExplanations": [
+      "A 「以上」包含剛好五百。",
+      "B 面積合格不免除另設必要的服務設備。",
+      "C 條文包含日間以及其他社區服務。",
+      "正確：D 正確，兼顧門檻與設施義務。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "身心障礙福利機構設置標準第 22 條（民國 112/06/21 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050048&flno=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1874",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1874,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "同一處所綜合設立日間式服務機構及福利服務中心，已用標線區分區域，但沒有固定隔間。就第23條，何者正確？",
+    "options": [
+      "人員及設施採較高標準，各類型的規模仍分開依其標準計算",
+      "只要地面標線分區，人員和設施即一律各自適用較低標準",
+      "兩種類型規模可合併成一個總名額，不需各類計算",
+      "只隨核准機構名稱選較低的一種標準"
+    ],
+    "answer": 0,
+    "solution": "第23條以劃分使用區域且有固定隔間作為人員設施可分開辦理的雙重條件。欠缺固定隔間就應採較高規定。此外規模仍按各類分別計算，不能因人員與設施採較高標準就把規模合併。",
+    "explanation": "第23條以劃分使用區域且有固定隔間作為人員設施可分開辦理的雙重條件。欠缺固定隔間就應採較高規定。此外規模仍按各類分別計算，不能因人員與設施採較高標準就把規模合併。",
+    "optionExplanations": [
+      "正確：A 正確，符合沒有固定隔間的分支及規模另算要求。",
+      "B 標線不是固定隔間。",
+      "C 無論是否有固定隔間，各類規模均另計。",
+      "D 不能以機構名稱規避較高標準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "身心障礙福利機構設置標準第 23 條（民國 112/06/21 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050048&flno=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1875",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1875,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "某既有身心障礙福利機構僅提供植物人照顧服務，將辦理遷移。只問設置標準第25條指向的法規，何者正確？",
+    "options": [
+      "遷移只能適用原設立許可所載標準",
+      "此類機構擴充或遷移，依長期照顧服務法及相關法規辦理",
+      "凡提供身心障礙服務者，一律用本標準辦遷移且無例外",
+      "遷移不需要任何機構設置法規，只核對土地所有權"
+    ],
+    "answer": 1,
+    "solution": "第25條原則上規定身心障礙福利機構的新設、擴充及遷移依本標準，但有一項就業務範圍和動作縮限的例外：僅提供植物人照顧服務者辦擴充或遷移，依長期照顧服務法及相關法規。這不是全部機構的通則。",
+    "explanation": "第25條原則上規定身心障礙福利機構的新設、擴充及遷移依本標準，但有一項就業務範圍和動作縮限的例外：僅提供植物人照顧服務者辦擴充或遷移，依長期照顧服務法及相關法規。這不是全部機構的通則。",
+    "optionExplanations": [
+      "A 原設立要求不會消除第25條明文分流。",
+      "正確：B 正確，題設業務及遷移動作都符合例外。",
+      "C 忽略「僅提供」該項服務者的遷移例外。",
+      "D 土地權利不是唯一的管制條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "身心障礙福利機構設置標準第 25 條（民國 112/06/21 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050048&flno=25"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1876",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1876,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "正籌設一間私立身心障礙福利機構，建築範圍跨甲、乙兩縣且已由乙縣主管機關受理申請。按管理辦法第2條，何者是此案主管機關？",
+    "options": [
+      "一律由人口數較高的縣市處理",
+      "依土地面積最大的縣市決定，與受理無關",
+      "由受理申請的乙縣主管機關主管",
+      "須改向中央主管機關重新提出，地方無主管權"
+    ],
+    "answer": 2,
+    "solution": "管理辦法第2條在籌設或設立的地點橫跨直轄市、縣市行政區域時，以受理申請的地方主管機關為主管機關。題目已特定乙受理，並不按樓地板面積、人口，或改由中央機關當然接手。",
+    "explanation": "管理辦法第2條在籌設或設立的地點橫跨直轄市、縣市行政區域時，以受理申請的地方主管機關為主管機關。題目已特定乙受理，並不按樓地板面積、人口，或改由中央機關當然接手。",
+    "optionExplanations": [
+      "A 人口統計不是管轄判準。",
+      "B 土地面積不是第2條的判準。",
+      "正確：C 正確，跨境案件按受理機關決定。",
+      "D 地點跨界不當然移由中央主管。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "私立身心障礙福利機構設立許可及管理辦法第 2 條（民國 111/12/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050059&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1877",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1877,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "新案申請私立身心障礙福利機構設立，繳的平面圖有尺寸，但沒有標每個隔間用途及平方公尺數。依管理辦法第5條何者正確？",
+    "options": [
+      "只要室內總面積在估價單上，平面圖可不補註",
+      "把圖縮放到1:1000並加指北針即可",
+      "只須附建照封面，其他圖說不用提供",
+      "應以指定1:500圖及平方公尺標示樓層、各隔間面積、用途與總面積"
+    ],
+    "answer": 3,
+    "solution": "管理辦法第5條第一項第六款要求建築物位置圖、平面圖及概況，以五百分之一比例圖，並以平方公尺註明樓層、各隔間面積、用途和總面積，另包括使用執照影本、竣工圖及消防圖說。只有尺寸無法代替法定標註。",
+    "explanation": "管理辦法第5條第一項第六款要求建築物位置圖、平面圖及概況，以五百分之一比例圖，並以平方公尺註明樓層、各隔間面積、用途和總面積，另包括使用執照影本、竣工圖及消防圖說。只有尺寸無法代替法定標註。",
+    "optionExplanations": [
+      "A 總面積不能取代各隔間用途和面積。",
+      "B 比例尺及標示內容均不符合指定。",
+      "C 建照封面不替代使用執照及規定圖說。",
+      "正確：D 正確，比例及四種主要標示都符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "私立身心障礙福利機構設立許可及管理辦法第 5 條（民國 111/12/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050059&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1878",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1878,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "新設一般型私立身心障礙福利機構，擬以非自有土地的「土地使用同意書」證明權源，而非公證租約。就管理辦法第5條何者正確？",
+    "options": [
+      "應備經公證的期間六年使用同意書、不得約定屆滿前任意終止，且須有同期間地上權設定登記證明",
+      "不需公證，只要土地所有人口頭允許",
+      "四年同意書且無地上權登記就符合一般型要求",
+      "只要契約有任意終止條款，便可用更長期間抵銷其限制"
+    ],
+    "answer": 0,
+    "solution": "管理辦法第5條對非自有土地的使用權文件設期限、公證和不得約定期滿前任意終止的要求。既採土地使用同意書而非租約，還須提出同期間的地上權設定登記證明；本題為一般型，不能使用小型機構三年以上的例外。",
+    "explanation": "管理辦法第5條對非自有土地的使用權文件設期限、公證和不得約定期滿前任意終止的要求。既採土地使用同意書而非租約，還須提出同期間的地上權設定登記證明；本題為一般型，不能使用小型機構三年以上的例外。",
+    "optionExplanations": [
+      "正確：A 正確，兼顧一般型期間、公證、條款及登記。",
+      "B 口頭允許不符合文件及公證要件。",
+      "C 四年不是此一般型條文期間，且欠登記。",
+      "D 較長期限不會讓任意終止條款成為合法。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "私立身心障礙福利機構設立許可及管理辦法第 5 條（民國 111/12/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050059&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1879",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1879,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "某社團法人計畫附設小型私立身心障礙福利機構，並擬用該附設機構名義對外募款。依管理辦法第6條何者正確？",
+    "options": [
+      "社團法人只可設一般型，不能附設小型",
+      "社團法人得申請附設小型，但不得以附設小型機構名義對外募捐",
+      "只要募款用於設備，附設名稱可免受限制",
+      "社團法人不得附設任何身心障礙福利機構"
+    ],
+    "answer": 1,
+    "solution": "管理辦法第6條第二項將社團法人申請附設限於私立小型身心障礙福利機構，並限制不得以該附設小型機構名義對外募捐。得申請附設和可換用附設名稱募款是兩件事，合於前者不使後者合法。",
+    "explanation": "管理辦法第6條第二項將社團法人申請附設限於私立小型身心障礙福利機構，並限制不得以該附設小型機構名義對外募捐。得申請附設和可換用附設名稱募款是兩件事，合於前者不使後者合法。",
+    "optionExplanations": [
+      "A 其可申請對象正是小型。",
+      "正確：B 正確，符合附設種類與募捐名義的限制。",
+      "C 設備用途沒有排除名義限制。",
+      "D 把有條件許可誤當完全禁止。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "私立身心障礙福利機構設立許可及管理辦法第 6 條（民國 111/12/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050059&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1880",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1880,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "私立身心障礙福利機構因用地不符土地使用分區管制，先取得籌設許可。期限內尚未調整完成，關於有效期與延長何者正確？",
+    "options": [
+      "許可六年有效，逾期可無限延展",
+      "許可一旦核發便等同用地變更獲准",
+      "原有效期間三年，期滿前有正當理由經核准得延長一次三年；期滿仍不符就失效",
+      "屆滿後只要補件，不須主管機關核准便回復效力"
+    ],
+    "answer": 2,
+    "solution": "管理辦法第7條的籌設許可不是直接變更土地使用，也不等同設立許可。效期三年，期滿前有正當理由且經地方主管機關核准，可延長一次三年；最後有效期屆滿而用地仍不符合規定，籌設許可失其效力。",
+    "explanation": "管理辦法第7條的籌設許可不是直接變更土地使用，也不等同設立許可。效期三年，期滿前有正當理由且經地方主管機關核准，可延長一次三年；最後有效期屆滿而用地仍不符合規定，籌設許可失其效力。",
+    "optionExplanations": [
+      "A 原來效期是三年，且延長最多一次。",
+      "B 籌設程序不會自動排除分區管制。",
+      "正確：C 正確，期滿前申請、延長幅度和期滿效果皆符合。",
+      "D 逾期補件非主管機關核准延長的法定路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "私立身心障礙福利機構設立許可及管理辦法第 7 條（民國 111/12/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050059&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1881",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1881,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "甲私立身心障礙福利機構「設立許可」、乙「籌設許可」的書件均已備齊。按管理辦法第8條，地方主管機關兩類案件的處理時程何者正確？",
+    "options": [
+      "甲、乙都應在一個月內完成審核",
+      "甲應在三個月內完成審核，乙在一個月內實勘",
+      "甲、乙皆從第一次洽詢日起算",
+      "甲一個月內會同實地勘查設備設施，乙三個月內會同完成審核"
+    ],
+    "answer": 3,
+    "solution": "管理辦法第8條分程序設定期間和應完成的動作。設立案件備齊文件後一個月內，應會同相關機關實地勘查設施設備；籌設案件備齊文件後三個月內，應會同完成審核。都從文件齊備而不是電話洽詢起算。",
+    "explanation": "管理辦法第8條分程序設定期間和應完成的動作。設立案件備齊文件後一個月內，應會同相關機關實地勘查設施設備；籌設案件備齊文件後三個月內，應會同完成審核。都從文件齊備而不是電話洽詢起算。",
+    "optionExplanations": [
+      "A 把設立現勘的時限套給了籌設審核。",
+      "B 兩種程序的期間及工作內容對調。",
+      "C 起點是備齊法定文件，不是首次洽詢。",
+      "正確：D 正確，兩類案件各自的期間及工作均精確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "私立身心障礙福利機構設立許可及管理辦法第 8 條（民國 111/12/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050059&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1882",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1882,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "一名經營者在原縣另申請第二間私立身心障礙福利機構，同縣既有機構最近一次評鑑為丙等。其他條件未發現問題。管理辦法第10條的效果為何？",
+    "options": [
+      "地方主管機關應敘明理由，以書面駁回同縣新增申請",
+      "既有機構只要尚未停業，新申請必須准許",
+      "現有機構成績只影響輔導，不影響同縣再申請",
+      "地方主管機關須將案件直接轉往中央核准"
+    ],
+    "answer": 0,
+    "solution": "第10條處理同一直轄市或縣市再次申請設立。若現有營運機構最近一次評鑑未達乙等以上，地方主管機關應書面駁回並敘明理由。丙低於乙，是否已停業不是本條設定的觸發條件。",
+    "explanation": "第10條處理同一直轄市或縣市再次申請設立。若現有營運機構最近一次評鑑未達乙等以上，地方主管機關應書面駁回並敘明理由。丙低於乙，是否已停業不是本條設定的觸發條件。",
+    "optionExplanations": [
+      "正確：A 正確，丙等符合此項書面駁回條件。",
+      "B 條文不以既有機構已停業為前提。",
+      "C 再申請明定受最近一次評鑑結果影響。",
+      "D 地方機關已有明確准駁義務，不是上轉中央核准。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "私立身心障礙福利機構設立許可及管理辦法第 10 條（民國 111/12/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050059&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1883",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1883,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "私立身心障礙福利機構取得籌設許可，還未取得設立許可，業者準備掛「籌備處」名義對外洽辦事務。管理辦法第11條如何判斷？",
+    "options": [
+      "已有籌設許可，可以籌備處名義對外洽辦",
+      "許可設立前不得以籌備處或其他名義對外洽辦事務",
+      "不寫全名、改用簡稱便可對外洽辦",
+      "只有未經許可的住宿型受限，日間型不受限制"
+    ],
+    "answer": 1,
+    "solution": "第11條以是否已經地方主管機關許可設立為界。籌設階段不是已許可設立，即使明白標示籌備處，在設立許可前仍不得以籌備處或其他名義對外洽辦事務，不能靠改招牌或簡稱移除約束。",
+    "explanation": "第11條以是否已經地方主管機關許可設立為界。籌設階段不是已許可設立，即使明白標示籌備處，在設立許可前仍不得以籌備處或其他名義對外洽辦事務，不能靠改招牌或簡稱移除約束。",
+    "optionExplanations": [
+      "A 籌設許可與設立許可不能混同。",
+      "正確：B 正確，名稱變體也不構成例外。",
+      "C 改簡稱仍屬其他名義。",
+      "D 此條未把限制只適用於住宿型。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "私立身心障礙福利機構設立許可及管理辦法第 11 條（民國 111/12/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050059&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1884",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1884,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "已開始營運的私立身心障礙福利機構整修入口，原本的設立許可證書未損壞。依管理辦法第12條，完成後應如何放置證書？",
+    "options": [
+      "只須放負責人私宅保管，不得對外揭示",
+      "只須保存在會計室保險箱，對外無須可見",
+      "應揭示於機構內足以辨識的明顯處所",
+      "可用裝修工程付款證明替代設立許可證書"
+    ],
+    "answer": 2,
+    "solution": "管理辦法第12條要求在機構內清楚揭示設立許可證書。此證書所載包括機構名稱、地址、業務規模、面積及服務對象等，設於明顯處所才具有辨識功能；內部留存或其他工程文件不能替代。",
+    "explanation": "管理辦法第12條要求在機構內清楚揭示設立許可證書。此證書所載包括機構名稱、地址、業務規模、面積及服務對象等，設於明顯處所才具有辨識功能；內部留存或其他工程文件不能替代。",
+    "optionExplanations": [
+      "A 私宅不屬機構內明顯處。",
+      "B 鎖在內部保險箱不具有揭示功能。",
+      "正確：C 正確，位置須在機構內且足以辨識。",
+      "D 工程付款證明不是設立許可證書。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "私立身心障礙福利機構設立許可及管理辦法第 12 條（民國 111/12/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050059&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1885",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1885,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "某私立身心障礙福利機構已領到設立許可證書四年，但從未開始營運。按管理辦法第13條何者正確？",
+    "options": [
+      "因證書並未毀損，可永久保有效力",
+      "僅要求每年補作營運報告即可",
+      "不需地方主管機關處理，只待權利人自行停業",
+      "已超過三年未營運的條件，地方主管機關應廢止設立許可並註銷證書"
+    ],
+    "answer": 3,
+    "solution": "第13條把設立許可後三年內未開始營運，列為地方主管機關應廢止許可及註銷證書的情形。此案已四年且未營運，達到該要件；證書完整只是物理狀態，不能保持一個依法應被廢止的設立許可。",
+    "explanation": "第13條把設立許可後三年內未開始營運，列為地方主管機關應廢止許可及註銷證書的情形。此案已四年且未營運，達到該要件；證書完整只是物理狀態，不能保持一個依法應被廢止的設立許可。",
+    "optionExplanations": [
+      "A 證書物理完整與營運期限無關。",
+      "B 補作報告不等同已經營運。",
+      "C 本條要求地方主管機關處理。",
+      "正確：D 正確，處分設立許可和註銷證書均需辦理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "私立身心障礙福利機構設立許可及管理辦法第 13 條（民國 111/12/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050059&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1886",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1886,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "同一幢建築內的私立身心障礙福利機構打算擴充，原處所占第3樓，新增區域只占第5樓，第4樓不在案內。只依管理辦法第14條第三項第二款的樓層條件，何者正確？",
+    "options": [
+      "不同樓層須直上、直下不超過一層，第5樓不符合題意條件",
+      "只要同一棟，樓層高低差不設限制",
+      "可用同一宗土地的例外套用同棟第5樓",
+      "若用同一電梯，法定樓層差可以忽略"
+    ],
+    "answer": 0,
+    "solution": "第14條第三項區分同棟及不同幢。位於同一棟，可於同層或直上、直下相差最多一層擴充；本題3樓到5樓差兩層。同宗土地地面層的安排屬不同幢條件，不能改用它迴避此案的樓層限制。",
+    "explanation": "第14條第三項區分同棟及不同幢。位於同一棟，可於同層或直上、直下相差最多一層擴充；本題3樓到5樓差兩層。同宗土地地面層的安排屬不同幢條件，不能改用它迴避此案的樓層限制。",
+    "optionExplanations": [
+      "正確：A 正確，相差兩層超過一層限制。",
+      "B 同棟並不意味所有樓層均可合併。",
+      "C 例外針對不同幢且地面層，不是同棟高樓。",
+      "D 有相同電梯不替代行政條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "私立身心障礙福利機構設立許可及管理辦法第 14 條（民國 111/12/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050059&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1887",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1887,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "原由甲市核准的私立身心障礙福利機構，計畫整體遷至乙縣繼續營運。不同於同區址變更，管理辦法第14條要求何者？",
+    "options": [
+      "只在原證書手寫新址即可",
+      "應重新申請設立許可；原主管機關廢止原許可並註銷原證書",
+      "由甲市保留主管權，乙縣不進行設立審查",
+      "辦理新址工商登記便等同遷移核准"
+    ],
+    "answer": 1,
+    "solution": "第14條就遷移跨越原許可主管機關行政區域另定分支，須依辦法重新申請設立許可，原主管機關並應廢止原許可、註銷原證書。跨界遷移不是在原證書新增地址，因此不能與同一區域內的變更混為一談。",
+    "explanation": "第14條就遷移跨越原許可主管機關行政區域另定分支，須依辦法重新申請設立許可，原主管機關並應廢止原許可、註銷原證書。跨界遷移不是在原證書新增地址，因此不能與同一區域內的變更混為一談。",
+    "optionExplanations": [
+      "A 手寫不具重新審查效力。",
+      "正確：B 正確，具備新設程序及原許可退場處理。",
+      "C 原許可主管機關依法處理原許可，不保留跨區許可。",
+      "D 工商登記不是身心障礙福利機構設立許可。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "私立身心障礙福利機構設立許可及管理辦法第 14 條（民國 111/12/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050059&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1888",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1888,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "某私立身心障礙福利機構依法停業後，停業期限已屆滿，欲重啟。依管理辦法第16條，在沒有另行展延的情況下應如何處理？",
+    "options": [
+      "只要未超過六個月便可自行開始收案",
+      "在十五日內向技師公會辦理復業備查",
+      "在期限屆滿後十五日內申請復業許可，經會同勘查設備、設施及工作人員合規始得許可",
+      "復業無須檢查工作人員，只驗收發票即可"
+    ],
+    "answer": 2,
+    "solution": "第16條要求停業期滿後十五日內向主管機關申請復業許可，機關會同相關機關勘查設備、設施及工作人員，符合才可許可。逾六個月未申請是可能廢止許可的法律效果，不是可不經檢查自動營業的寬限期。",
+    "explanation": "第16條要求停業期滿後十五日內向主管機關申請復業許可，機關會同相關機關勘查設備、設施及工作人員，符合才可許可。逾六個月未申請是可能廢止許可的法律效果，不是可不經檢查自動營業的寬限期。",
+    "optionExplanations": [
+      "A 把可能廢止的六個月條件誤當復業許可。",
+      "B 公會不是受理機關，復業亦非單純備查。",
+      "正確：C 正確，時限、許可及現場查核範圍都符合。",
+      "D 工作人員是明定勘查事項，發票不可替代。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "私立身心障礙福利機構設立許可及管理辦法第 16 條（民國 111/12/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050059&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1889",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1889,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "私立身心障礙福利機構要結束營運並拆除辦公隔間，想以工程開工通知替代歇業申請。依管理辦法第18條，哪一程序正確？",
+    "options": [
+      "改裝工程開工後十五日內告知即可",
+      "無須申請，只要承造人同意拆除",
+      "只遞交工程平面圖，不用說明服務對象安置",
+      "於歇業一個月前提出申請，敘明理由、現有服務對象安置計畫及日期，報經主管機關許可"
+    ],
+    "answer": 3,
+    "solution": "第18條要求機構歇業或解散於一個月前申請，書面說明理由、現有身心障礙者安置計畫及日期，主管機關許可後才能辦理。工程交接或拆除文件管的是房舍作業，無法取代保障現有服務使用者的機構歇業程序。",
+    "explanation": "第18條要求機構歇業或解散於一個月前申請，書面說明理由、現有身心障礙者安置計畫及日期，主管機關許可後才能辦理。工程交接或拆除文件管的是房舍作業，無法取代保障現有服務使用者的機構歇業程序。",
+    "optionExplanations": [
+      "A 顛倒先申請許可、後歇業的時序。",
+      "B 承造人同意不具主管機關許可效力。",
+      "C 工程圖沒有替代安置計畫的功能。",
+      "正確：D 正確，通知時間及檢附內容均符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "私立身心障礙福利機構設立許可及管理辦法第 18 條（民國 111/12/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050059&flno=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1890",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1890,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "一間公設民營身心障礙福利機構已完成開辦驗收，認為主管機關每年可只做一次預約設備檢查。僅依輔導查核評鑑及獎勵辦法第3條何者正確？",
+    "options": [
+      "每年至少應有二次不預先通知的查核，範圍包括建築物及設施設備等",
+      "完成設施驗收即不再接受查核",
+      "每四年才辦且必須預先通知",
+      "僅紙本財務查核，不包括設施設備"
+    ],
+    "answer": 0,
+    "solution": "評鑑及獎勵辦法第3條把定期輔導與年度查核列為機關責任，規定每年至少二次不預先通知查核，並納入建築物、設施設備等事項。開辦驗收只處理當時條件，不取消營運期間的例行查核。",
+    "explanation": "評鑑及獎勵辦法第3條把定期輔導與年度查核列為機關責任，規定每年至少二次不預先通知查核，並納入建築物、設施設備等事項。開辦驗收只處理當時條件，不取消營運期間的例行查核。",
+    "optionExplanations": [
+      "正確：A 正確，次數、通知方式及設施屬查核範圍都符合。",
+      "B 驗收不是後續查核豁免。",
+      "C 四年是一般評鑑週期的規定，不是年度查核。",
+      "D 查核包含設施等，非僅財務紙本。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "身心障礙福利機構輔導查核評鑑及獎勵辦法第 3 條（民國 109/02/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050058&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1891",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1891,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "身心障礙福利機構曾正式停業，現在依法復業。依輔導查核評鑑及獎勵辦法第4條特殊情形，重新接受評鑑的期間如何計？",
+    "options": [
+      "復業當日必須完成現場評鑑",
+      "從復業日起滿一年後的一年內應接受評鑑",
+      "一律要等下一個八年週期，不能另行評鑑",
+      "從原停業日起滿一年後的一年內可以選擇是否接受"
+    ],
+    "answer": 1,
+    "solution": "評鑑及獎勵辦法第4條分定各級與中央的通常週期，亦對曾停業或停辦再復業者設特殊時點。這類機構從復業日起滿一年後的一年內，應接受評鑑；不是從當初停業起算，也不是單純可以自行選擇。",
+    "explanation": "評鑑及獎勵辦法第4條分定各級與中央的通常週期，亦對曾停業或停辦再復業者設特殊時點。這類機構從復業日起滿一年後的一年內，應接受評鑑；不是從當初停業起算，也不是單純可以自行選擇。",
+    "optionExplanations": [
+      "A 復業日只是後續期間的起點。",
+      "正確：B 正確，須先滿一年再落在之後一年內。",
+      "C 忽略復業特殊期間。",
+      "D 起算事件及任意性均不符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "身心障礙福利機構輔導查核評鑑及獎勵辦法第 4 條（民國 109/02/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050058&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1892",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1892,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "身心障礙福利機構取得評鑑獎勵金，打算用於更新機構服務設備。辦法第10條另外要求何者？",
+    "options": [
+      "獎勵金可作負責人的私人投資，不需入帳",
+      "只能留在帳戶，不能用於任何設施",
+      "充實設施設備可用獎勵金，仍應詳細列帳",
+      "只准公立機構用於設備，私立機構不得使用"
+    ],
+    "answer": 2,
+    "solution": "評鑑及獎勵辦法第10條規定獎勵金專作身心障礙福利業務、充實設施設備或獎勵員工，並應詳細列帳。更新服務設備符合列舉用途，但不是使用後可以省略管控，帳目仍須足以呈現實際支出。",
+    "explanation": "評鑑及獎勵辦法第10條規定獎勵金專作身心障礙福利業務、充實設施設備或獎勵員工，並應詳細列帳。更新服務設備符合列舉用途，但不是使用後可以省略管控，帳目仍須足以呈現實際支出。",
+    "optionExplanations": [
+      "A 私人投資不是列舉用途，且不得免入帳。",
+      "B 充實設施設備就是可用方向之一。",
+      "正確：C 正確，兼顧用途與記帳要求。",
+      "D 該項用途不依公私立身分區分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "身心障礙福利機構輔導查核評鑑及獎勵辦法第 10 條（民國 109/02/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050058&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1893",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1893,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "身心障礙福利機構空間與設立",
+    "question": "身心障礙福利機構的評鑑結果為丁等，主管機關準備發文並於改善期滿後複評。依輔導查核評鑑及獎勵辦法第11條，何者正確？",
+    "options": [
+      "在複評前可擴大新收，只需補報表",
+      "改善期限得一律定為兩年",
+      "只須公開結果，不得要求改善計畫",
+      "應令不得新收，並令提出改善計畫限期改善，改善最長六個月"
+    ],
+    "answer": 3,
+    "solution": "第11條對丙、丁等指定兩項初步措施：不得新收身心障礙者，以及命提出改善計畫書並限期改善，改善不得逾六個月。改善期限屆至後另有複評；並非僅公告成績而讓新增收案不受影響。",
+    "explanation": "第11條對丙、丁等指定兩項初步措施：不得新收身心障礙者，以及命提出改善計畫書並限期改善，改善不得逾六個月。改善期限屆至後另有複評；並非僅公告成績而讓新增收案不受影響。",
+    "optionExplanations": [
+      "A 不得新收是明定措施。",
+      "B 改善期限上限六個月，不是兩年。",
+      "C 公告結果之外仍有命改善計畫的要求。",
+      "正確：D 正確，收案限制和改善期間均符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "身心障礙福利機構輔導查核評鑑及獎勵辦法第 11 條（民國 109/02/20 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050058&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1595",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1595,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋面雪層的積分密度",
+    "question": "教學平屋面的一平方公尺上有雙層雪，下層厚 0.10 m、單位重 3.0 kN/m³，上層厚 0.25 m、單位重 1.2 kN/m³。只問下層舊雪占兩層總重量比例。",
+    "options": [
+      "約 28.6%",
+      "50%",
+      "約 71.4%",
+      "25%"
+    ],
+    "answer": 1,
+    "solution": "兩層應各以其厚度乘單位重得到面荷載。下層為 0.10×3.0＝0.30 kPa，上層 0.25×1.2＝0.30 kPa，故各占一半。下層雖厚度較小，密度較高；不能單以雪層厚度作重量比例。",
+    "explanation": "兩層應各以其厚度乘單位重得到面荷載。下層為 0.10×3.0＝0.30 kPa，上層 0.25×1.2＝0.30 kPa，故各占一半。下層雖厚度較小，密度較高；不能單以雪層厚度作重量比例。",
+    "optionExplanations": [
+      "這接近下層占整個厚度的比例。",
+      "正確：各自換成面重後相同。",
+      "將上層厚度比誤套為下層重量比。",
+      "比值未使用兩層的實際重量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-957：屋面積雪、漂移和滑雪載重技術指南",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema957_snowload_guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1596",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1596,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋面積雪的水當量",
+    "question": "教學量測把屋面一處 250 mm 厚積雪完全融成水，不損失水分。量得每平方公尺的融水體積等於水深 65 mm。取水單位重 9.81 kN/m³，只問融化前此處代表的雪載大小。",
+    "options": [
+      "約 0.638 kPa",
+      "約 2.45 kPa",
+      "約 3.85 kPa",
+      "約 0.064 kPa"
+    ],
+    "answer": 0,
+    "solution": "同一平面範圍且融化不失質量時，融水和原雪總重量相同。以等效水深 0.065 m 乘水單位重 9.81 kN/m³ 得約 0.638 kN/m²。不能用雪原本厚度 0.25 m 乘液態水單位重。",
+    "explanation": "同一平面範圍且融化不失質量時，融水和原雪總重量相同。以等效水深 0.065 m 乘水單位重 9.81 kN/m³ 得約 0.638 kN/m²。不能用雪原本厚度 0.25 m 乘液態水單位重。",
+    "optionExplanations": [
+      "正確：以融水當量直接換算原雪總重。",
+      "把整個雪厚都當成實心水深。",
+      "沒有用水深和水的單位重配對。",
+      "把 65 mm 錯換為 0.0065 m。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-957：屋面積雪、漂移和滑雪載重技術指南",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema957_snowload_guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1597",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1597,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積雪壓密的質量檢查",
+    "question": "題定一片屋面上的雪層覆蓋面積不變，壓密後從厚 0.30 m 變成 0.20 m。試題明示沒有排水、融化後外流或新增雪。新舊平均單位重比和總竪向雪載比依序為何？",
+    "options": [
+      "1.0、1.5",
+      "0.67、1.0",
+      "1.5、1.5",
+      "1.5、1.0"
+    ],
+    "answer": 3,
+    "solution": "體積只剩 0.20/0.30＝2/3，總質量及重量題定無變化，平均單位重因此增為原本 1.5 倍。單位重變大正好抵銷厚度縮小，按同一面積計的總竪荷載仍為原本 1.0 倍。",
+    "explanation": "體積只剩 0.20/0.30＝2/3，總質量及重量題定無變化，平均單位重因此增為原本 1.5 倍。單位重變大正好抵銷厚度縮小，按同一面積計的總竪荷載仍為原本 1.0 倍。",
+    "optionExplanations": [
+      "把單位重和重量變化的兩個角色對調。",
+      "0.67 是厚度或體積比，不是單位重比。",
+      "體積重變高不代表無新增質量下總重量也變高。",
+      "正確：依質量守恆分別判讀體積重與總力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-957：屋面積雪、漂移和滑雪載重技術指南",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema957_snowload_guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1598",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1598,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋面積雪的分區載重",
+    "question": "模型屋面分成 80 m² 與 20 m² 兩區，雪重面荷載分別為 0.40 與 1.60 kPa。若用整面平均壓力，數值與較小區實際壓力相差多少？",
+    "options": [
+      "平均 0.40 kPa，小區超過平均 1.20 kPa",
+      "平均 1.60 kPa，小區不超過平均",
+      "平均 0.64 kPa，小區超過平均 0.96 kPa",
+      "平均 1.00 kPa，小區超過平均 0.60 kPa"
+    ],
+    "answer": 2,
+    "solution": "整面的面重是 (80×0.40＋20×1.60)/100＝0.64 kPa，不是兩個區域壓力的等權平均。較小區仍有 1.60 kPa 局部需求，高於平均 0.96 kPa；用全區平均只可保留總重量，不保留局部集中。",
+    "explanation": "整面的面重是 (80×0.40＋20×1.60)/100＝0.64 kPa，不是兩個區域壓力的等權平均。較小區仍有 1.60 kPa 局部需求，高於平均 0.96 kPa；用全區平均只可保留總重量，不保留局部集中。",
+    "optionExplanations": [
+      "將較大面積區完全代作整面平均。",
+      "把局部最大壓力套在全部屋面。",
+      "正確：以面積加權，然後與該區壓力實值作差。",
+      "忽略兩區面積不同而直接求二項平均。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE：屋面配置、風致漂移與高差處積雪",
+        "url": "https://www.asce.org/education-and-events/explore-education/on-demand-webinars/snow-loads-in-asce-7-22---what-s-new-and-different/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1599",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1599,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "滑雪堆積的來源核算",
+    "question": "教學情境中，上級屋面原雪總重 60 kN，部分滑落後上面仍留 42 kN；滑落量有三分之一落地，餘者均落入低屋面 8 m² 區域。忽略時間中新增的雪。這一行為給低屋面該區增加的平均面重多少？",
+    "options": [
+      "0.75 kPa",
+      "1.50 kPa",
+      "2.25 kPa",
+      "5.25 kPa"
+    ],
+    "answer": 1,
+    "solution": "上面減少 60－42＝18 kN，其中三分之一即 6 kN 落地，剩 12 kN 進入低屋面。除 8 m²，該區平均新增 1.50 kPa。不應把上屋面全部原重或未轉移的雪當成低屋面的新增載重。",
+    "explanation": "上面減少 60－42＝18 kN，其中三分之一即 6 kN 落地，剩 12 kN 進入低屋面。除 8 m²，該區平均新增 1.50 kPa。不應把上屋面全部原重或未轉移的雪當成低屋面的新增載重。",
+    "optionExplanations": [
+      "以落地的 6 kN 錯當送到低屋面。",
+      "正確：遵守題定雪重來源分配，再按落入面積正規化。",
+      "假定滑落的 18 kN 均到低屋面。",
+      "用仍然留在上層的 42 kN 去除面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-957：上層斜屋面向低屋面滑雪的機制",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema957_snowload_guide.pdf#page=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1600",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1600,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "滑雪和漂移的源區區分",
+    "question": "低屋面靠高牆一帶有雪堆。一組照片顯示上方屋面檐邊有連續滑移痕；另有風吹方向的局部堆積證據。對教學荷載模式，哪種敘述比較準確？",
+    "options": [
+      "分別辨認可能來源、累積範圍與同時性，不把影像自動當成雙重滿額荷載",
+      "只把既有雪堆標成屋面自重即可",
+      "若上層屋面有雪，低處積雪必然全部來自滑落",
+      "因兩種現象在同一地段，就證明它們是同一種機制"
+    ],
+    "answer": 0,
+    "solution": "向下滑移取決於上屋面坡度和雪層狀況，風漂則和風向及障礙幾何相關。兩種來源可能到同一區域，但照片不能直接量化各自份額或證明極值同期。應先明列待核證據，再依指定工況建立合理荷載。",
+    "explanation": "向下滑移取決於上屋面坡度和雪層狀況，風漂則和風向及障礙幾何相關。兩種來源可能到同一區域，但照片不能直接量化各自份額或證明極值同期。應先明列待核證據，再依指定工況建立合理荷載。",
+    "optionExplanations": [
+      "正確：雙機制需辨認分布與作用時點。",
+      "雪是環境作用，不會因出現在屋面上而變成構造自重。",
+      "低處也可能接受直接降雪或風漂。",
+      "同地點並不是源區和搬運方式相同的證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-957：上層斜屋面向低屋面滑雪的機制",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema957_snowload_guide.pdf#page=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1601",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1601,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "低屋面濕雪的排流線索",
+    "question": "一塊示範屋面在雨落到積雪上之後，觀測同一位置雪深沒有增加，放在下面的稱重盤卻逐步變重。哪種描述最符合現有資料？",
+    "options": [
+      "盤重增加一定是屋架尺寸變大",
+      "只要雪深不變，竪向總載必不變",
+      "積雪可能吸留液態水且平均單位重上升，不能只用深度評估",
+      "雨水進入雪中就必定立刻全部排走"
+    ],
+    "answer": 2,
+    "solution": "相同雪深並不代表單位面積重量不變。雨水可被暫時留在雪層、冰帶或排流不暢區，使平均密度和面重增加。需同時看重量、排流和時間；單一深度不足以代表所受的全部竪向作用。",
+    "explanation": "相同雪深並不代表單位面積重量不變。雨水可被暫時留在雪層、冰帶或排流不暢區，使平均密度和面重增加。需同時看重量、排流和時間；單一深度不足以代表所受的全部竪向作用。",
+    "optionExplanations": [
+      "稱盤數據不能證實屋架幾何變大。",
+      "忽略雪層水分和密度的變動。",
+      "正確：不把高度和單位面積重量混為一談。",
+      "是否積水要看排流與吸留條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-957：屋面積雪、漂移和滑雪載重技術指南",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema957_snowload_guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1602",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1602,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋面融雪的載重量平衡",
+    "question": "教學屋面原已有雪水混合層，其上另降雨 12 mm；題定在比較時點，只有其中 75% 已從排水出口真正離開屋面，沒有其他改變。取水單位重 10 kN/m³，新增的平均荷載多少？",
+    "options": [
+      "0.09 kPa",
+      "0.12 kPa",
+      "0.30 kPa",
+      "0.03 kPa"
+    ],
+    "answer": 3,
+    "solution": "降雨的 25% 尚留在屋面，等效水深是 12×0.25＝3 mm。以 0.003 m 乘 10 kN/m³ 得新增 0.03 kN/m²。融化本身不會讓重量自動離開屋面，要以題定已真正排出的水量扣減。",
+    "explanation": "降雨的 25% 尚留在屋面，等效水深是 12×0.25＝3 mm。以 0.003 m 乘 10 kN/m³ 得新增 0.03 kN/m²。融化本身不會讓重量自動離開屋面，要以題定已真正排出的水量扣減。",
+    "optionExplanations": [
+      "使用 75% 排出的部分當作仍留著。",
+      "完全忽略排出份額。",
+      "把毫米轉成公尺的倍率算錯。",
+      "正確：保留四分之一尚未排出的水重。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-957：屋面積雪、漂移和滑雪載重技術指南",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema957_snowload_guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1603",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1603,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋面不均積雪的作用線",
+    "question": "題定某跨度 6 m 的屋面以簡支單條代表。在左、右端起算位置 1.0 m 與 4.0 m，分別承兩區雪重等效竪力 9、15 kN。若指定只要求總荷重的作用線，距左端多少？",
+    "options": [
+      "2.88 m",
+      "3.25 m",
+      "4.00 m",
+      "2.50 m"
+    ],
+    "answer": 0,
+    "solution": "兩區合重為 24 kN，對左端的雪重總矩為 9×1＋15×4＝69 kN·m。總矩除以總重得作用線 69/24＝2.875 m，約 2.88 m。較重雪區位在右方，因此作用線應比兩作用點等權平均稍偏向右。",
+    "explanation": "兩區合重為 24 kN，對左端的雪重總矩為 9×1＋15×4＝69 kN·m。總矩除以總重得作用線 69/24＝2.875 m，約 2.88 m。較重雪區位在右方，因此作用線應比兩作用點等權平均稍偏向右。",
+    "optionExplanations": [
+      "正確：按雪重的力矩及合力定位。",
+      "不是此荷重組合的加權位置。",
+      "原右區較重，也仍有左區重量。",
+      "只平均兩位置，不管荷重不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE：屋面配置、風致漂移與高差處積雪",
+        "url": "https://www.asce.org/education-and-events/explore-education/on-demand-webinars/snow-loads-in-asce-7-22---what-s-new-and-different/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1604",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1604,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋面不均積雪的檢查截面",
+    "question": "教學模型以 4 m 的簡支屋架條帶比較兩個不併用的雪工況。甲總雪重 12 kN 沿全跨均布；乙同樣 12 kN，均布在距左支座最近的 2 m 內。只比較左支座反力，何者正確？",
+    "options": [
+      "甲 9 kN、乙 6 kN",
+      "甲 12 kN、乙 9 kN",
+      "甲乙都 6 kN",
+      "甲 6 kN、乙 9 kN"
+    ],
+    "answer": 3,
+    "solution": "甲合力在 2 m 跨中，左右各分一半為 6 kN。乙合力在左起 1 m，由左取矩得右側 12×1/4＝3 kN，故左側 9 kN。雪重總量相同不代表分布相同，局部支反力可因此提高。",
+    "explanation": "甲合力在 2 m 跨中，左右各分一半為 6 kN。乙合力在左起 1 m，由左取矩得右側 12×1/4＝3 kN，故左側 9 kN。雪重總量相同不代表分布相同，局部支反力可因此提高。",
+    "optionExplanations": [
+      "乙偏向左，要增加的是乙的左反力。",
+      "甲全跨對稱，左端不能承全部施力。",
+      "將乙的合力線也錯放在正跨中。",
+      "正確：按兩種荷載分布的作用線分別求反力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE 7：雪荷重與荷載組合的適用範圍",
+        "url": "https://www.asce.org/publications-and-news/codes-and-standards/asce-sei-7-22/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1605",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1605,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋面不均雪載的兩種判準",
+    "question": "題設甲工況雪重總量較大、對稱分布；乙雪重總量較小但集中在最靠左側的檐口。若要找「中央跨度彎矩」和「左側牆頂反力」各自最不利工況，何者較精確？",
+    "options": [
+      "可以只用總雪重較大的甲代表所有作用",
+      "兩個指標可能由不同分布控制，應依各自力學反應比較",
+      "乙必同時控制兩個指標，因集中載重一律更危險",
+      "直接對甲乙求平均再一次分析可找所有峰值"
+    ],
+    "answer": 1,
+    "solution": "跨中彎矩和靠左支承的反力對荷重位置的敏感性不同。總重量較大會影響整體力，但位置及分配仍會改變局部指標；應分工況檢核各個要求，單靠總量或一個平均圖不能包絡。",
+    "explanation": "跨中彎矩和靠左支承的反力對荷重位置的敏感性不同。總重量較大會影響整體力，但位置及分配仍會改變局部指標；應分工況檢核各個要求，單靠總量或一個平均圖不能包絡。",
+    "optionExplanations": [
+      "總量不能保證涵蓋偏心荷重的局部反應。",
+      "正確：用每個關鍵內力和支承反力分開比較工況。",
+      "偏向左檐不必然使跨中彎矩較大。",
+      "平均會掩蓋不同不均布荷載的峰值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE 7：雪荷重與荷載組合的適用範圍",
+        "url": "https://www.asce.org/publications-and-news/codes-and-standards/asce-sei-7-22/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1606",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1606,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋面漂移寬度的高度分區",
+    "question": "課堂將靠高屋面一帶的漂移雪分成兩區：從牆起 1 m 寬內平均附加 1.5 kPa，其外再 2 m 寬平均附加 0.3 kPa；沿牆長 5 m 各自均勻。只求附加雪重，不計原背景積雪。",
+    "options": [
+      "7.5 kN",
+      "9.0 kN",
+      "10.5 kN",
+      "22.5 kN"
+    ],
+    "answer": 2,
+    "solution": "第一區面積 1×5＝5 m²，附加 7.5 kN；第二區面積 2×5＝10 m²，附加 3.0 kN。總附加為 10.5 kN。題定使用分區平均值，不能假定整條漂移帶皆為牆邊最大壓力。",
+    "explanation": "第一區面積 1×5＝5 m²，附加 7.5 kN；第二區面積 2×5＝10 m²，附加 3.0 kN。總附加為 10.5 kN。題定使用分區平均值，不能假定整條漂移帶皆為牆邊最大壓力。",
+    "optionExplanations": [
+      "只計近牆高壓區。",
+      "未正確乘兩個不同寬度所對應的面積。",
+      "正確：按兩區壓力和相應面積求和。",
+      "把全部 3 m 寬均當成 1.5 kPa。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE：屋面配置、風致漂移與高差處積雪",
+        "url": "https://www.asce.org/education-and-events/explore-education/on-demand-webinars/snow-loads-in-asce-7-22---what-s-new-and-different/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1607",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1607,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋面障礙的作用範圍",
+    "question": "一片高低屋面原模型只有高差造成的漂移。新方案在低屋面裝一排設備屏，擬用「屋面總面積與所在地都不變」直接沿用原分區。哪個構造變更較值得另查？",
+    "options": [
+      "屋面總面積沒變，設備屏不能改變局部荷載",
+      "有設備屏即可把該帶雪荷載一律置零",
+      "設備屏只改變屋面顏色，無需看它的位置",
+      "設備屏可能改變局部迎風和背風積雪的堆置位置與分布"
+    ],
+    "answer": 3,
+    "solution": "屋面的漂移受障礙位置和風場影響，新增屏可能改變哪一側留雪與集中在哪一帶。屋面總面積和地點相同不足以保證原局部模型仍適用，應用新幾何和可能風向重新辨認必要的分區。",
+    "explanation": "屋面的漂移受障礙位置和風場影響，新增屏可能改變哪一側留雪與集中在哪一帶。屋面總面積和地點相同不足以保證原局部模型仍適用，應用新幾何和可能風向重新辨認必要的分區。",
+    "optionExplanations": [
+      "總面積不能反映雪的重新分配。",
+      "遮擋有可能使雪增加，不能逕當無雪。",
+      "屏的高度與位置是此題結構荷載的相關幾何。",
+      "正確：新增障礙改變了局部受風與累積的條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE：屋面配置、風致漂移與高差處積雪",
+        "url": "https://www.asce.org/education-and-events/explore-education/on-demand-webinars/snow-loads-in-asce-7-22---what-s-new-and-different/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1608",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1608,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋面高低交界的源距證據",
+    "question": "兩個模型的高低屋面高差相同，但甲的上游高屋面迎風方向可收集的長度遠大於乙。團隊用高差相同就宣稱漂移量必一致。哪項最適切？",
+    "options": [
+      "上游屋面總是與低處漂移無關",
+      "應核對風向、可供搬運雪的上游範圍與障礙條件，不只看高差",
+      "高度相同即可證明兩區的雪來源、風況及分布都完全相同",
+      "只量高差就能唯一得出實際雪重"
+    ],
+    "answer": 1,
+    "solution": "高差會影響漂移形成的位置與形狀，而可供風搬運的雪來源及其沿風向的範圍也可能不同。只有高差相同不能約束上游長度、風向或原覆雪；應保留各獨立的幾何及環境條件。",
+    "explanation": "高差會影響漂移形成的位置與形狀，而可供風搬運的雪來源及其沿風向的範圍也可能不同。只有高差相同不能約束上游長度、風向或原覆雪；應保留各獨立的幾何及環境條件。",
+    "optionExplanations": [
+      "風能把上游覆雪移入低側局部區域。",
+      "正確：需依配置檢查可供漂移的來源，也要對應風向。",
+      "共同一個幾何尺寸不會使其他條件都相同。",
+      "實際重涉及體積、密度及分布，不只高差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE：屋面配置、風致漂移與高差處積雪",
+        "url": "https://www.asce.org/education-and-events/explore-education/on-demand-webinars/snow-loads-in-asce-7-22---what-s-new-and-different/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1609",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1609,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "高屋面滑雪的落點偏離",
+    "question": "一個教室案例原假定滑落雪全部到低屋面。改圖使上層簷端向外延伸 1 m，但下方低屋面寬度不變。題目只問能否用原落雪區圖不改。何項合理？",
+    "options": [
+      "凡有挑簷即證明所有落雪全部落地",
+      "只要屋面風格相同，低屋面加載範圍就相同",
+      "需要重查上層末端和下層可接受區的幾何關係、以及落雪來源",
+      "挑簷延長不改原低屋面面積，因此落點必不變"
+    ],
+    "answer": 2,
+    "solution": "滑雪對低屋面造成多少集中載重，與上層落雪起點和下層接收面的相對位置有關。簷端移動可能改變落到低處的範圍或比例；不能只看低屋面平面面積不變，就沿用原來的落雪分布。",
+    "explanation": "滑雪對低屋面造成多少集中載重，與上層落雪起點和下層接收面的相對位置有關。簷端移動可能改變落到低處的範圍或比例；不能只看低屋面平面面積不變，就沿用原來的落雪分布。",
+    "optionExplanations": [
+      "單一幾何變更不足以證明全量改落地面。",
+      "風格和落點幾何沒有足夠對應。",
+      "正確：重新驗證兩級屋面的實際相對位置與可能落區。",
+      "低面不變但相對位置已變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-957：上層斜屋面向低屋面滑雪的機制",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema957_snowload_guide.pdf#page=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1610",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1610,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋面滑雪約束的力路",
+    "question": "模型上層屋面的防雪滑件能讓雪沿坡方向暫不下滑。送審文件只列它可減少落下到低屋面的雪量。就上層結構，還應核對哪一項？",
+    "options": [
+      "雪仍留在上面，滑件和固定構造如何把作用分配給上層屋架",
+      "只要低屋面減重，上層也必然同時零載重",
+      "止住滑移表示雪的重量已自動抵銷",
+      "產品安裝位置相同就無需確認連接力路"
+    ],
+    "answer": 0,
+    "solution": "保留雪的機構不會移走其重量；若滑件阻止沿坡運動，該構造和固定端也會接到相應作用，荷重終須送入屋面支承。不能把低屋面較少堆積，直接當成上層屋面無須檢核。",
+    "explanation": "保留雪的機構不會移走其重量；若滑件阻止沿坡運動，該構造和固定端也會接到相應作用，荷重終須送入屋面支承。不能把低屋面較少堆積，直接當成上層屋面無須檢核。",
+    "optionExplanations": [
+      "正確：保留上層屋架與固定件實際接到的環境作用。",
+      "壓留在上的雪使上層仍承載。",
+      "防滑是改變傳力方式，不會消除重量。",
+      "安裝位置不直接驗證固定力路。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-957：上層斜屋面向低屋面滑雪的機制",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema957_snowload_guide.pdf#page=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1611",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1611,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋面雪載圖的區域交集",
+    "question": "甲圖標明屋面上有一條 3 m 寬、8 m 長的均布背景區。修正版改在同一條帶末端，沿長度方向以最後 2 m 的區段採「取代的總值」、非增量。若初始全帶 0.50 kPa、末端改為 1.10 kPa，整帶總重增加多少？",
+    "options": [
+      "3.0 kN",
+      "3.6 kN",
+      "6.6 kN",
+      "14.4 kN"
+    ],
+    "answer": 1,
+    "solution": "只有末端面積 3×2＝6 m² 改變，且 1.10 kPa 是取代原 0.50 kPa 的總值。施加的增量只等於 1.10－0.50＝0.60 kPa，所以總重增加 6×0.60＝3.6 kN。剩餘 6 m 長的帶維持舊值。",
+    "explanation": "只有末端面積 3×2＝6 m² 改變，且 1.10 kPa 是取代原 0.50 kPa 的總值。施加的增量只等於 1.10－0.50＝0.60 kPa，所以總重增加 6×0.60＝3.6 kN。剩餘 6 m 長的帶維持舊值。",
+    "optionExplanations": [
+      "這是尾端原本的雪重。",
+      "正確：以改值和原值的差，乘實際有改變的交集區域。",
+      "這是尾端的新總雪重，未扣其原有值。",
+      "相當於將變動套到整條 8 m 長的區帶。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE 7：雪荷重與荷載組合的適用範圍",
+        "url": "https://www.asce.org/publications-and-news/codes-and-standards/asce-sei-7-22/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1612",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1612,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋面積雪的局部轉移模型",
+    "question": "原模型一區面重 0.70 kPa、面積 10 m²。改模型後，這一區有 4 kN 雪從左半邊移到右半邊，此處原兩半各自仍為 3.5 kN。就這個假定的物理可行性，何項判讀正確？",
+    "options": [
+      "把左半記成 −0.5 kN 的向下雪重即可",
+      "只要重新定義左半的面積，原條件可全數保持",
+      "不可直接成立，左半原量不足以移出指定的 4 kN",
+      "可以，整區的最終總量仍為 7 kN 就足夠"
+    ],
+    "answer": 2,
+    "solution": "守恆還要滿足個別區域的非負雪重。左半原有 3.5 kN，如果移走 4 kN 就會留下 −0.5 kN 雪重，不具原題的物理意義。應修正轉移量或補充新的雪來源，而非只檢查整區重量不變。",
+    "explanation": "守恆還要滿足個別區域的非負雪重。左半原有 3.5 kN，如果移走 4 kN 就會留下 −0.5 kN 雪重，不具原題的物理意義。應修正轉移量或補充新的雪來源，而非只檢查整區重量不變。",
+    "optionExplanations": [
+      "負的向下雪重不能用歸屬錯置來保留。",
+      "變更面積也會改變題定的初始條件。",
+      "正確：需同時符合總量守恆和每區的可移出量。",
+      "只檢查整體仍可能出現不合理的局部負存量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-957：屋面積雪、漂移和滑雪載重技術指南",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema957_snowload_guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1613",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1613,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋面光電與雪流空間",
+    "question": "兩片同型光電板的面材與面積相同，甲與坡面齊平，乙高架並形成台階和陣列下方空隙。若只用面板重量資料描述冬季荷載會漏什麼？",
+    "options": [
+      "沒有漏項，設備只改變自重，絕不改積雪分布",
+      "高架板會將雪載移除到場外，所以附近均無雪",
+      "同樣光電發電量可證明兩種屋面雪壓相同",
+      "漏掉光電板幾何改變附近屋面漂移、滑移和滯留區的可能性"
+    ],
+    "answer": 3,
+    "solution": "光電板增加自重之外，也可能改變風的阻擋、雪的滑落路徑及下方滯留空間。兩種高程與幾何不同，需辨認哪些屋面分區可能有新局部荷載，而非僅照抄面板自重作冬季狀態。",
+    "explanation": "光電板增加自重之外，也可能改變風的阻擋、雪的滑落路徑及下方滯留空間。兩種高程與幾何不同，需辨認哪些屋面分區可能有新局部荷載，而非僅照抄面板自重作冬季狀態。",
+    "optionExplanations": [
+      "設備的空間幾何可以影響雪如何積聚。",
+      "是否留在附近取決於落點與其他障礙。",
+      "發電量不是雪力學量測。",
+      "正確：把設備造成的環境載重分布變更納入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE：屋頂光電架構的平衡、滑移與風漂雪力學",
+        "url": "https://sp360.asce.org/personifyebusiness/Merchandise/Product-Details/productId/217483156"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1614",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1614,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋面光電的下方間隙",
+    "question": "教學屋面擬在兩排高架光電板間做冬季檢查。從屋簷拍的外觀只看到板上積雪，板下空間完全看不到。報告可否推定板下屋面無任何雪？",
+    "options": [
+      "不可；未見不是不存在，需另外確認被遮擋分區的積雪和作用位置",
+      "可，若板的外觀表面仍有雪則下方必完全無雪",
+      "可，因同一場所只能在一個高度留雪",
+      "板下有沒有雪可由外板顏色唯一判決"
+    ],
+    "answer": 0,
+    "solution": "高架板會遮擋檢視，板下仍可能被吹入雪，或在融化、滑落後累積。外側照片不能單獨覆蓋被遮住的物理空間；應辨認觀測範圍和未確認區域，不能把未看見填成零載。",
+    "explanation": "高架板會遮擋檢視，板下仍可能被吹入雪，或在融化、滑落後累積。外側照片不能單獨覆蓋被遮住的物理空間；應辨認觀測範圍和未確認區域，不能把未看見填成零載。",
+    "optionExplanations": [
+      "正確：局部缺測不要寫成已驗證的空載。",
+      "板上可留雪，不排除板下同時積雪。",
+      "在不同高度的各個表面可同時有堆積。",
+      "顏色不能提供遮擋處的直接證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE：屋頂光電架構的平衡、滑移與風漂雪力學",
+        "url": "https://sp360.asce.org/personifyebusiness/Merchandise/Product-Details/productId/217483156"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1615",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1615,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積雪試驗的樣本面積",
+    "question": "一次示範同時稱兩塊代表雪樣。甲取樣面積 0.04 m²，雪重 0.032 kN；乙取樣面積 0.10 m²，雪重 0.070 kN。只按樣本雪載強度比較，哪一項正確？",
+    "options": [
+      "甲 0.032 kPa，乙 0.070 kPa",
+      "兩者相同，因量測日相同",
+      "甲 0.80 kPa、乙 0.70 kPa，甲較大",
+      "乙較大，因稱重讀值 0.070 大於 0.032"
+    ],
+    "answer": 2,
+    "solution": "將每塊雪樣的重量各自除以取樣有效平面，甲為 0.032/0.04＝0.80 kN/m²；乙為 0.070/0.10＝0.70 kN/m²。乙總樣重較大是因取樣面積也大，不能不正規化就比局部面荷載。",
+    "explanation": "將每塊雪樣的重量各自除以取樣有效平面，甲為 0.032/0.04＝0.80 kN/m²；乙為 0.070/0.10＝0.70 kN/m²。乙總樣重較大是因取樣面積也大，不能不正規化就比局部面荷載。",
+    "optionExplanations": [
+      "以讀值的力單位直接標成壓力漏了面積。",
+      "相同日期不使不同位置雪層一致。",
+      "正確：用各自有效取樣面積正規化。",
+      "總樣重跨不同面積無法直接排序面重。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-957：屋面積雪、漂移和滑雪載重技術指南",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema957_snowload_guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1616",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1616,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋面融雪測試的位移基準",
+    "question": "某寒地示範屋面在雪水退去後，監測仍有局部下撓，但原本的無雪基線未在圖表附上。若欲分清初始拱度、載後殘餘及水仍滯留，哪一組資料最具鑑別力？",
+    "options": [
+      "只看退雪後一點的撓度，就認定是鋼材永遠變形",
+      "把殘餘撓度直接換算成雪厚",
+      "只問室外現在氣溫即可確認其他資料",
+      "補取同一參考的無雪起始／卸載後曲線，並對照退水量與現場積水"
+    ],
+    "answer": 3,
+    "solution": "現在的形狀可能包含原有幾何、尚未排空的水荷載與載入歷程留下的變化。須有相同基準下的時間序列及實際排水觀測，才有機會排除替代解釋；不可由單張卸載後曲線宣布變形性質。",
+    "explanation": "現在的形狀可能包含原有幾何、尚未排空的水荷載與載入歷程留下的變化。須有相同基準下的時間序列及實際排水觀測，才有機會排除替代解釋；不可由單張卸載後曲線宣布變形性質。",
+    "optionExplanations": [
+      "目前沒有證據排除原本形狀或仍有載重。",
+      "沒有力學模型與雪的性質，無從直接換算。",
+      "室外溫度不足以證明沒有殘水或原拱度。",
+      "正確：把荷載是否真的卸除和基準形狀需要的兩種資料補上。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-957：屋面積雪、漂移和滑雪載重技術指南",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema957_snowload_guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1617",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1617,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋面積雪監測的格網範圍",
+    "question": "兩次屋頂巡測沿同一縱向中線，每 1 m 量雪深。新增支架後，最深堆積改出現在偏離中線的邊緣狹帶，原中心樣本仍讀到相似雪深。欲核對變更後的局部雪區，何者較可靠？",
+    "options": [
+      "應按新障礙及風向加上橫向採點，避免只用中線覆蓋全部屋面",
+      "把中心點每列多讀一次，不用調整測線",
+      "將邊緣深度都填為中線平均才可比較",
+      "原中線讀數一致即可完全排除新增漂移"
+    ],
+    "answer": 0,
+    "solution": "漂移可能形成於新障礙旁的偏置狹帶，原有縱向線即使重複精確，也可能一直避開異常區。需要依新幾何及預期分布調整測點覆蓋，保留中線與邊緣位置的資料分工。",
+    "explanation": "漂移可能形成於新障礙旁的偏置狹帶，原有縱向線即使重複精確，也可能一直避開異常區。需要依新幾何及預期分布調整測點覆蓋，保留中線與邊緣位置的資料分工。",
+    "optionExplanations": [
+      "正確：增加能跨越疑似漂移帶的測線。",
+      "重複未命中位置不會消除取樣區域偏差。",
+      "填補平均會掩蓋正要查的局部差異。",
+      "中線資料無法排除線外新增荷載。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE：屋面配置、風致漂移與高差處積雪",
+        "url": "https://www.asce.org/education-and-events/explore-education/on-demand-webinars/snow-loads-in-asce-7-22---what-s-new-and-different/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1618",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1618,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "屋面雪載的時間重合",
+    "question": "課堂兩個明確時點的屋面甲乙區反力：時點一為 (28,6) kN、時點二為 (16,20) kN。若求這兩個時點之一真正發生的最大總雪反力，為何？",
+    "options": [
+      "34 kN",
+      "36 kN",
+      "48 kN",
+      "56 kN"
+    ],
+    "answer": 1,
+    "solution": "應先把同期的甲、乙區反力各自相加：第一時點 28＋6＝34 kN，第二時點 16＋20＝36 kN。兩者真實同期最大為 36 kN；將各區不同時點的最大值 28 和 20 相加，形成的是另一個未觀測的組合。",
+    "explanation": "應先把同期的甲、乙區反力各自相加：第一時點 28＋6＝34 kN，第二時點 16＋20＝36 kN。兩者真實同期最大為 36 kN；將各區不同時點的最大值 28 和 20 相加，形成的是另一個未觀測的組合。",
+    "optionExplanations": [
+      "只採第一時點的合計。",
+      "正確：比較由相同時點形成的兩組總量。",
+      "將兩區非同期最大值相加。",
+      "把單一區峰值加兩次，沒有位置或時點依據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE 7：雪荷重與荷載組合的適用範圍",
+        "url": "https://www.asce.org/publications-and-news/codes-and-standards/asce-sei-7-22/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ];
