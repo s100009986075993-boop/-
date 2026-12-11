@@ -4007,5 +4007,4153 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2368",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2368,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構水泥質噴敷防火層查驗",
+    "question": "金屬構件保護用的水泥質噴敷層，和外觀像面漆的受熱膨脹型塗層，規格書中都簡稱防火漆。應如何辨別？",
+    "options": [
+      "分列實際系統與核定構造；前者依設計厚度及密度隔熱，後者受熱形成隔熱膨脹層",
+      "兩者是同一材料只差色澤",
+      "只要都用噴塗，就可共用同一耐火報告",
+      "一般裝飾油漆只要厚塗都自動變成相同防火系統"
+    ],
+    "answer": 0,
+    "solution": "兩種被動防火系統都可用來保護構件，但水泥質或纖維型噴材以一定的敷層厚度與密度提供隔熱，膨脹型材料則在受熱時形成保護層。工法名稱不能代表完整性能，送審須依實際產品、構件及列示組合查核。",
+    "explanation": "兩種被動防火系統都可用來保護構件，但水泥質或纖維型噴材以一定的敷層厚度與密度提供隔熱，膨脹型材料則在受熱時形成保護層。工法名稱不能代表完整性能，送審須依實際產品、構件及列示組合查核。",
+    "optionExplanations": [
+      "正確：同時辨別保護機理及驗收範圍",
+      "名稱及用途類似不代表材料相同",
+      "施作方式不能代表耐火試驗對象一致",
+      "裝飾漆未必具有任何經核定的防火性能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜鋼構防火塗層及膨脹塗料認定指引",
+        "url": "https://www.ul.com/news/mastic-and-intumescent-coatings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2369",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2369,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構水泥質噴敷防火層查驗",
+    "question": "受測面做 SFRM 拉拔後，移除的試片附著力讀值偏低。記錄只寫「防火層不合格」，沒記斷面破壞位置。補記何項最有助追查？",
+    "options": [
+      "只量鋼梁長度即可找到失效原因",
+      "辨別斷面在材料內部、基底界面或測頭黏著處，並依規程判定結果",
+      "只記切下後防火層的顏色",
+      "把所有低值直接認定為基底油污染"
+    ],
+    "answer": 1,
+    "solution": "相同的低讀值可來自材料本體破壞、界面剝離或測具黏著失效。記錄破壞位置並按試驗規程判讀，可先確定讀到的是不是待評估的性能，避免把每個低值都歸因於某一施工條件。",
+    "explanation": "相同的低讀值可來自材料本體破壞、界面剝離或測具黏著失效。記錄破壞位置並按試驗規程判讀，可先確定讀到的是不是待評估的性能，避免把每個低值都歸因於某一施工條件。",
+    "optionExplanations": [
+      "梁長不能辨別拉拔破壞發生處。",
+      "正確：實際破壞面提供判讀與查因線索。",
+      "顏色不是內聚或附著失效的區分證據。",
+      "也可能為內聚或試驗端破壞，不能只猜單一原因。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 07 81 00｜噴敷式被動防火保護施工及檢驗",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2007%2081%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2370",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2370,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構水泥質噴敷防火層查驗",
+    "question": "工地監造要求補 SFRM 厚度、乾密度及黏結資料。下面哪組試驗方法的對應正確？",
+    "options": [
+      "E605 用在黏結，E736 查厚度",
+      "只有表面硬度可代表三項",
+      "E605 查厚度及密度，E736 查內聚／附著",
+      "所有項目均用一份表面火焰蔓延報告取代"
+    ],
+    "answer": 2,
+    "solution": "厚度及密度與噴材料本身的幾何及質量有關，ASTM E605 為相應試法；內聚及附著則由 ASTM E736 評估界面或材料本身的黏結反應。報告須依不同驗收項目對應，不宜用另一項通過的結果代替。",
+    "explanation": "厚度及密度與噴材料本身的幾何及質量有關，ASTM E605 為相應試法；內聚及附著則由 ASTM E736 評估界面或材料本身的黏結反應。報告須依不同驗收項目對應，不宜用另一項通過的結果代替。",
+    "optionExplanations": [
+      "兩個試驗對應弄反",
+      "硬度無法一次證明三種不同量測",
+      "正確：符合兩項標準各自試驗範圍",
+      "蔓延試驗用途不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 07 81 00｜噴敷式被動防火保護施工及檢驗",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2007%2081%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2371",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2371,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構水泥質噴敷防火層查驗",
+    "question": "同品牌 Z-156 和 Z-106/HY 的核定施工資料對附著媒介適用底材描述不同。承商擬將「一型的混凝土底材須用附著媒介」直接照搬為「另一型所有底材均免設」。合理作法是？",
+    "options": [
+      "同廠即所有底材使用完全相同",
+      "只需看鋼柱的防火時段",
+      "由已噴出的成品顏色判定是否需媒介",
+      "逐一按實際型號、承接底材及其核准附著作法查驗"
+    ],
+    "answer": 3,
+    "solution": "同廠水泥質防火噴材可有不同的配套媒介適用條件，例中一款列混凝土底材要求，另一款則活用於它所列接受噴敷的所有底材。不能從其中一款部分條件倒推出另一款的全部豁免，應讓材料證明及完工位置逐一對應。",
+    "explanation": "同廠水泥質防火噴材可有不同的配套媒介適用條件，例中一款列混凝土底材要求，另一款則活用於它所列接受噴敷的所有底材。不能從其中一款部分條件倒推出另一款的全部豁免，應讓材料證明及完工位置逐一對應。",
+    "optionExplanations": [
+      "品牌相同不能消除產品及底材差異",
+      "耐火時段不說明界面附著程序",
+      "顏色不能證明有用指定附著媒介",
+      "正確：同時核查型號與實際基層"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GCP｜MONOKOTE Z-106/HY 噴敷防火材料原廠技術表",
+        "url": "https://gcpat.com/en/solutions/products/monokote-fireproofing/monokote-z-106hy-product-data-sheet"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2372",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2372,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構水泥質噴敷防火層查驗",
+    "question": "題設採 2024 範例規格：每層已噴的樓地板組合每 93 m²（或不足一段）至少做 4 次厚度量測。A 樓 184 m²、B 樓 95 m²，最低合計幾次？",
+    "options": [
+      "16 次",
+      "12 次",
+      "8 次",
+      "20 次"
+    ],
+    "answer": 0,
+    "solution": "每一層都要獨立分段，A 樓一八四平方公尺分兩段，B 樓九十五也剛超出九十三，因此也須分兩段。四段各四次得十六次；先加總不同樓層再切段，可能少計到某層不足一段但不能省的量測要求。",
+    "explanation": "每一層都要獨立分段，A 樓一八四平方公尺分兩段，B 樓九十五也剛超出九十三，因此也須分兩段。四段各四次得十六次；先加總不同樓層再切段，可能少計到某層不足一段但不能省的量測要求。",
+    "optionExplanations": [
+      "正確：兩層各分兩段共四段",
+      "先合併樓層才分段會漏點",
+      "只各做一次四點量測不是依面積分段",
+      "誤增加一個不在題設的面積段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC｜2024 Belize Building Code 第 17 章特殊檢驗（課堂例）",
+        "url": "https://codes.iccsafe.org/content/BZBC2024P1/chapter-17-special-inspections-and-tests"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2373",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2373,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構水泥質噴敷防火層查驗",
+    "question": "教材品質計畫訂 SFRM 設計厚 22 mm，要求均值至少 22 mm，且單點不得低於設計厚 75%。實測 24、23、27、16 mm。何者正確？",
+    "options": [
+      "均值達標代表單點也達標",
+      "平均達標，但 16 mm 小於 16.5 mm，須按缺失處理",
+      "單點都通過，反而平均低於 22 mm",
+      "應以最大值替代 16 mm 再驗收"
+    ],
+    "answer": 1,
+    "solution": "四點相加九十，平均二十二點五毫米；最低點門檻是二十二乘零點七五為十六點五，十六仍較低。兩個指標須同時符合，平均較厚不能消除單處欠厚，應留存異常點位置與複查結果。",
+    "explanation": "四點相加九十，平均二十二點五毫米；最低點門檻是二十二乘零點七五為十六點五，十六仍較低。兩個指標須同時符合，平均較厚不能消除單處欠厚，應留存異常點位置與複查結果。",
+    "optionExplanations": [
+      "誤把平均當作可涵蓋局部不足",
+      "正確：兩道門檻數值及結論均正確",
+      "把通過與未通過項目顛倒",
+      "替換量測值會掩蓋真實缺失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 07 81 00｜噴敷式被動防火保護施工及檢驗",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2007%2081%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2374",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2374,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構水泥質噴敷防火層查驗",
+    "question": "某棟改造的 SFRM 已依厚度初驗後，後施工種沿管架碰掉了梁腹局部覆層。現場稱初驗蓋章即可直接封牆。何者適當？",
+    "options": [
+      "封牆可把已有破損隔絕，因此合格",
+      "繼續採用原初驗日期不再巡檢",
+      "在機電工作後與封閉前，復查破損、完成核定修補並重驗",
+      "只需畫一張走道圖而不用見實物"
+    ],
+    "answer": 2,
+    "solution": "先做的厚度驗收只證明檢查時的狀態，後續碰觸或安裝可能改變完工覆層。規格安排在相關機電作業完成且尚未覆蓋時再檢查，可看到新增的穴缺並依法定或專案程序修補；不能用先前簽章證明後來未變。",
+    "explanation": "先做的厚度驗收只證明檢查時的狀態，後續碰觸或安裝可能改變完工覆層。規格安排在相關機電作業完成且尚未覆蓋時再檢查，可看到新增的穴缺並依法定或專案程序修補；不能用先前簽章證明後來未變。",
+    "optionExplanations": [
+      "遮蔽不會恢復防火保護層",
+      "先前記錄不能驗後續施工所造成的缺陷",
+      "正確：完成後做覆蓋前的最後查驗",
+      "圖面無法證明修補成品狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 07 81 00｜噴敷式被動防火保護施工及檢驗",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2007%2081%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2375",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2375,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構水泥質噴敷防火層查驗",
+    "question": "一處 SFRM 表面已要求後加封面劑，工班想先完成封面再請第三方抽測及查補。這與指南有何差異？",
+    "options": [
+      "封面層永遠就是唯一的耐火層",
+      "先封面能使任何試驗更有代表性",
+      "封面劑取代了所有密度及黏結資料",
+      "按題設應在場測、缺失改正及修補之後才施作封面劑"
+    ],
+    "answer": 3,
+    "solution": "封面劑若是系統要求的一項配套，也應在指定次序施作。題述規格把場測以及需做的改正、修補放在前面，如先覆蓋，可能把待查部位遮住或讓後續重修須破壞此層，不能用已封表面的觀感替代測驗。",
+    "explanation": "封面劑若是系統要求的一項配套，也應在指定次序施作。題述規格把場測以及需做的改正、修補放在前面，如先覆蓋，可能把待查部位遮住或讓後續重修須破壞此層，不能用已封表面的觀感替代測驗。",
+    "optionExplanations": [
+      "封面層並不取代耐火噴材本身",
+      "已覆蓋可能不利於原施工狀態的查驗",
+      "多種性能仍須各自取得證據",
+      "正確：符合題述規格的施作順序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 07 81 00｜噴敷式被動防火保護施工及檢驗",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2007%2081%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2376",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2376,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構水泥質噴敷防火層查驗",
+    "question": "核定的鋼梁 SFRM 報告要求特定乾密度，施工班說可以用拍板壓緊的方式讓同批已噴材料達標。對題示 UFGS 指引，應怎麼看？",
+    "options": [
+      "不允許以夯壓達到密度；應核對核定工法和質量檢驗",
+      "越壓越密必然會提升經認定的耐火時段",
+      "只驗壓後厚度，不需復查均勻",
+      "用表面硬度取代乾密度即可"
+    ],
+    "answer": 0,
+    "solution": "噴敷材料經驗證的厚度和密度是連同指定的成形工法一起成立的。UFGS 不許為追求密度讀數而夯壓，因為材料的狀態及保護效果不必然與核定系統相同。驗收應同看作業實況、樣品與相應的測值。",
+    "explanation": "噴敷材料經驗證的厚度和密度是連同指定的成形工法一起成立的。UFGS 不許為追求密度讀數而夯壓，因為材料的狀態及保護效果不必然與核定系統相同。驗收應同看作業實況、樣品與相應的測值。",
+    "optionExplanations": [
+      "正確：明確遵守不以夯壓調密度的限制",
+      "壓密並未證明構造符合認證狀態",
+      "厚度與密度是獨立查驗項目",
+      "硬度與乾密度並非相同物理量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 07 81 00｜噴敷式被動防火保護施工及檢驗",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2007%2081%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2377",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2377,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構水泥質噴敷防火層查驗",
+    "question": "報告把梁底翼緣的合格密度結果複製成梁腹、樓承板與柱同批的合格值，因為都用同桶噴材。何者適當？",
+    "options": [
+      "同桶已充分證明每個方向的成品質量",
+      "按計畫在不同構件與指定部位各自取證，不能複製同一點",
+      "只查最高的一件柱就涵蓋其他部位",
+      "只要總耗料一樣就比實測可靠"
+    ],
+    "answer": 1,
+    "solution": "同一批噴材在不同構件部位的實際附著、敷層與成形條件不必相同。規格安排在多類構件及指定面取樣，應保留每筆資料的真實位置及結果，不可用一筆合格計入多個本未施測的接收部位。",
+    "explanation": "同一批噴材在不同構件部位的實際附著、敷層與成形條件不必相同。規格安排在多類構件及指定面取樣，應保留每筆資料的真實位置及結果，不可用一筆合格計入多個本未施測的接收部位。",
+    "optionExplanations": [
+      "同批原料不等於現場完成狀態一致",
+      "正確：正確遵守各部位取證",
+      "單柱的結果不涵蓋面積與位置",
+      "耗料不反映實際分布及密度品質"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 07 81 00｜噴敷式被動防火保護施工及檢驗",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2007%2081%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2378",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2378,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構水泥質噴敷防火層查驗",
+    "question": "檢查防火噴敷開工前，過去的承攬方習慣等做完才裝吊掛套件；題設鋼材區域有需先確定的支撐套管與夾件。工序核對重點是？",
+    "options": [
+      "噴敷後不必管套件固定的位置",
+      "只要把膠料增量即可代替任何夾件",
+      "與機電先核需要的附件位置，使其在相應敷層前按批准安排完成",
+      "所有附件應埋入表面造成越多凸起越好"
+    ],
+    "answer": 2,
+    "solution": "規格要求部分嵌件、吊掛與套件在噴敷前就位，以免事後反覆鑿開已驗的保護層並減少遮蓋障礙。施工交接要先查附件及介面是否確定，後續如有新增工作仍應依核定方法確保已敷材料完整。",
+    "explanation": "規格要求部分嵌件、吊掛與套件在噴敷前就位，以免事後反覆鑿開已驗的保護層並減少遮蓋障礙。施工交接要先查附件及介面是否確定，後續如有新增工作仍應依核定方法確保已敷材料完整。",
+    "optionExplanations": [
+      "忽略事後插入可能破壞完成面",
+      "增加噴材不具有附件固定功能",
+      "正確：先行協調有助避免重複破壞及漏敷",
+      "凸起不是驗收目標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 07 81 00｜噴敷式被動防火保護施工及檢驗",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2007%2081%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2379",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2379,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構水泥質噴敷防火層查驗",
+    "question": "水泥質噴敷材料批次標識已查核，但包裝堆放區雨後有數袋受潮硬結。工班認為拆碎拌回即可用。何者恰當？",
+    "options": [
+      "編號正確便可不管袋內狀況",
+      "結塊越多必表示強度越高",
+      "受潮僅影響裝運重量，不影響用途",
+      "分隔可疑批次並依原廠保存及放行要求判定，不逕行使用"
+    ],
+    "answer": 3,
+    "solution": "此類乾料的存放條件會影響進場狀態，批號確認只說明貨品身分，不表示曾受潮的成品粉料可正常拌和。發現硬結先分開或標示待查，依產品儲存及處置資料確認可否使用，避免把受影響材料混入其它正常批。",
+    "explanation": "此類乾料的存放條件會影響進場狀態，批號確認只說明貨品身分，不表示曾受潮的成品粉料可正常拌和。發現硬結先分開或標示待查，依產品儲存及處置資料確認可否使用，避免把受影響材料混入其它正常批。",
+    "optionExplanations": [
+      "批號不能顯示儲存中損傷",
+      "硬結不能推定強度提高",
+      "受潮可能改變拌和及成形",
+      "正確：保存追溯並按核定要求處理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GCP｜MONOKOTE MK-6 GF 原廠材料、貯存及鋼承板資料",
+        "url": "https://gcpat.com/en/solutions/products/monokote-fireproofing/monokote-mk-6-gf-product-data-sheet"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2380",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2380,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構水泥質噴敷防火層查驗",
+    "question": "金屬樓承板原是鍍鋅型；設計改為有塗裝者後，承商引用原廠說有「許多」構造允許改用，便不查本案。如何查驗？",
+    "options": [
+      "確認本案認定的樓板／屋面組合是否正好允許該表面，不用通稱推定",
+      "許多表示所有認定型號皆通用",
+      "改到深色塗裝可保證耐火等級不變",
+      "較薄或較厚表層都以相同材料表取代列示"
+    ],
+    "answer": 0,
+    "solution": "某些耐火組合允許使用指定塗裝樓承板，另一些有鍍鋅、底漆或本體表面限制。供應商所稱「許多可用」不是本案承諾，須把實際樓承板表面、噴材及同一認定構造逐項對照，再作放行判定。",
+    "explanation": "某些耐火組合允許使用指定塗裝樓承板，另一些有鍍鋅、底漆或本體表面限制。供應商所稱「許多可用」不是本案承諾，須把實際樓承板表面、噴材及同一認定構造逐項對照，再作放行判定。",
+    "optionExplanations": [
+      "正確：依本件實際核定構造確認允許的替代方式",
+      "許多不等於全部",
+      "顏色不能證明實際底材相容",
+      "材料表不取代列示構造的表面限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GCP｜MONOKOTE MK-6 GF 原廠材料、貯存及鋼承板資料",
+        "url": "https://gcpat.com/en/solutions/products/monokote-fireproofing/monokote-mk-6-gf-product-data-sheet"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2381",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2381,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構水泥質噴敷防火層查驗",
+    "question": "課堂密度紀錄的乾試件形狀為 0.20×0.10×0.04 m，乾淨重 0.192 kg。假設題設規定至少 250 kg/m³，只就此測點何者正確？",
+    "options": [
+      "250 kg/m³，恰好通過",
+      "240 kg/m³，少 10",
+      "192 kg/m³，少 58",
+      "260 kg/m³，通過"
+    ],
+    "answer": 1,
+    "solution": "試件淨體積為零點零零零八立方公尺，零點一九二公斤除以體積得二百四十公斤每立方公尺。它比題設的最小值低十公斤每立方公尺，這個測點的乾密度未達標，仍要按檢驗計畫辦理不合格處置。",
+    "explanation": "試件淨體積為零點零零零八立方公尺，零點一九二公斤除以體積得二百四十公斤每立方公尺。它比題設的最小值低十公斤每立方公尺，這個測點的乾密度未達標，仍要按檢驗計畫辦理不合格處置。",
+    "optionExplanations": [
+      "把判定門檻當成測得密度",
+      "正確：用乾質量與實體積比較並得正確差量",
+      "未將淨質量依實際體積換算",
+      "不符合數值運算結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 07 81 00｜噴敷式被動防火保護施工及檢驗",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2007%2081%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2382",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2382,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構膨脹型防火塗層乾膜與環境品管",
+    "question": "核定的鋼梁防火組合區分受拘束及不受拘束條件。建築端沒有可支持受拘束分類的詳細資料，承包商仍以該欄較長時效填寫報告。最適當為何？",
+    "options": [
+      "只要有防火面漆便自動成為受拘束",
+      "只靠選同品牌塗料便可採較有利欄位",
+      "先核對梁、支承與認定的拘束條件，未有證據不能直接用該欄",
+      "直接將較長時效視為同一構件的無條件額定"
+    ],
+    "answer": 2,
+    "solution": "受拘束與否是受火構造及其支承能否限制熱變形的分類，不是塗料顏色或面層特徵。據認定組合與實際構造查到相符的拘束證據，才有基礎選用其對應的防火時效欄。",
+    "explanation": "受拘束與否是受火構造及其支承能否限制熱變形的分類，不是塗料顏色或面層特徵。據認定組合與實際構造查到相符的拘束證據，才有基礎選用其對應的防火時效欄。",
+    "optionExplanations": [
+      "面漆不決定梁端熱變形的拘束。",
+      "品牌不是拘束證據。",
+      "正確：應按構造及列示條件選欄。",
+      "時效的適用條件不能省略。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL｜鋼構被動防火最佳實務與塗層厚度條件",
+        "url": "https://www.ul.com/sites/g/files/qbfpbp251/files/2019-04/Best-Practice-Guide-for-Passive-Fire-Protection-for-Structural-Steelwork.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2383",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2383,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構膨脹型防火塗層乾膜與環境品管",
+    "question": "外露入口雨棚與乾燥空調室內同時用膨脹塗層，承商只送一筆室內環境認定。哪項適當？",
+    "options": [
+      "入口雨棚同樣被油漆遮住即可沿用",
+      "落雨時暫時蓋住成品便可永久當室內",
+      "產品屬於被動防火所以無環境差異",
+      "分別查環境使用認定及相應配套，不能只用室內資料替代戶外"
+    ],
+    "answer": 3,
+    "solution": "認定可能依乾燥室內、一般室內或戶外曝露等條件分別試驗，有些材料受到濕氣或日曬後的保護表現會變化。外露雨棚需按實際環境核驗所選方案，不可拿空調室內的證明代替戶外條件的適用性。",
+    "explanation": "認定可能依乾燥室內、一般室內或戶外曝露等條件分別試驗，有些材料受到濕氣或日曬後的保護表現會變化。外露雨棚需按實際環境核驗所選方案，不可拿空調室內的證明代替戶外條件的適用性。",
+    "optionExplanations": [
+      "被油漆覆蓋不會自動成為室內見證條件",
+      "短期防護不等於使用期間一直符合室內",
+      "不同環境曝露有分開評估",
+      "正確：先核對實際使用環境再選證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜鋼構防火塗層及膨脹塗料認定指引",
+        "url": "https://www.ul.com/news/mastic-and-intumescent-coatings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2384",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2384,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構膨脹型防火塗層乾膜與環境品管",
+    "question": "走廊外露鋼柱已用膨脹層達指定樣板，建築師改選另一款裝飾罩面。承攬商說面漆不承受荷重所以可直接替換。何者適當？",
+    "options": [
+      "查罩面型號及核定厚度，避免將不相容的裝飾層影響系統反應",
+      "只要不承重就可任意更換",
+      "任何罩面厚度越多越耐火",
+      "將罩面與主膨脹層一起報材料總重即可"
+    ],
+    "answer": 0,
+    "solution": "有罩面的系統須依核定產品及厚度，原因不只是外觀；不相容的罩面可能干擾防火層的熱反應及持續保護。選色與光澤只能在相容條件內處理，不能把不承擔建築荷重當成豁免其性能查驗的理由。",
+    "explanation": "有罩面的系統須依核定產品及厚度，原因不只是外觀；不相容的罩面可能干擾防火層的熱反應及持續保護。選色與光澤只能在相容條件內處理，不能把不承擔建築荷重當成豁免其性能查驗的理由。",
+    "optionExplanations": [
+      "正確：納入材料型號及實際厚度兩項",
+      "不承重仍可干擾防火保護反應",
+      "超厚未必在認定範圍",
+      "總重量不足以識別分層厚度和材料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL｜鋼構被動防火最佳實務與塗層厚度條件",
+        "url": "https://www.ul.com/sites/g/files/qbfpbp251/files/2019-04/Best-Practice-Guide-for-Passive-Fire-Protection-for-Structural-Steelwork.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2385",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2385,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構膨脹型防火塗層乾膜與環境品管",
+    "question": "課堂範例以核定的膨脹防火有效層要求至少 600 μm；對同點量得底漆 70 μm、主層完成而未上罩面時總讀 640 μm。若量測規程准許以此差值，主層符合嗎？",
+    "options": [
+      "總厚 640 μm，主層一定通過",
+      "主層 570 μm，短 30 μm",
+      "主層 710 μm，增加底漆量",
+      "主層 70 μm，應以底漆值為有效層"
+    ],
+    "answer": 1,
+    "solution": "題目量測的總讀數包含底漆與有效防火層，故從六百四十減去同點七十，主防火層為五百七十微米。和要求的六百相比少三十，不能用兩層合計去代替指定只有膨脹保護層的有效厚度。",
+    "explanation": "題目量測的總讀數包含底漆與有效防火層，故從六百四十減去同點七十，主防火層為五百七十微米。和要求的六百相比少三十，不能用兩層合計去代替指定只有膨脹保護層的有效厚度。",
+    "optionExplanations": [
+      "總讀比有效層多計底漆",
+      "正確：正確扣除非有效防火層的厚度",
+      "把底漆反向加重一次",
+      "將底漆誤作膨脹防火材料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sherwin-Williams｜FIRETEX FX7002 膨脹材料施工與檢驗指南",
+        "url": "https://industrial.sherwin-williams.com/content/dam/pcg/sherwin-williams/protective-marine/na/us/en-us/pdfs/marketing-uploads/FIRETEX-FX7002-Application-Manual-SW.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2386",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2386,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構膨脹型防火塗層乾膜與環境品管",
+    "question": "塗層教學試板的核定產品體積固體分為 72%，一處濕膜厚 0.75 mm。假設未稀釋、無其它變因，估計乾膜厚約多少？",
+    "options": [
+      "0.75 mm",
+      "1.04 mm",
+      "0.54 mm",
+      "0.21 mm"
+    ],
+    "answer": 2,
+    "solution": "體積固體分表示濕膜揮發後仍剩下的體積比例，理想化估算用零點七五乘以零點七二得到零點五四毫米。這只是施作量管控時的估計，不等同正式乾膜量測，交驗還要依該成品及量測規程確認。",
+    "explanation": "體積固體分表示濕膜揮發後仍剩下的體積比例，理想化估算用零點七五乘以零點七二得到零點五四毫米。這只是施作量管控時的估計，不等同正式乾膜量測，交驗還要依該成品及量測規程確認。",
+    "optionExplanations": [
+      "把濕膜厚直接當成乾膜厚",
+      "以除法反算成另一個問題",
+      "正確：按非揮發體積比例正確估算",
+      "相當於只算揮發掉的部分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sherwin-Williams｜防火膨脹塗層乾濕膜厚施工示例",
+        "url": "https://www.sherwin-williams.com/painting-contractors/business-builders/build-your-business/types-of-fireproofing/coatings-process"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2387",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2387,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構膨脹型防火塗層乾膜與環境品管",
+    "question": "題設 FX 型產品手冊要求基底高於 41°F，且最少高出露點 5°F。記錄室內空氣 53°F，鋼材 47°F，露點 43°F。這兩項基底條件判定？",
+    "options": [
+      "鋼材 47 高於室溫，兩項通過",
+      "只用空氣 53 和露點差即可判定",
+      "鋼材低於 41 而不通過，露點差通過",
+      "鋼材溫度單項達標，但只高出露點 4°F，未達第二項"
+    ],
+    "answer": 3,
+    "solution": "製造商列的是鋼材基底的溫度條件，不是把空氣溫度代替鋼材讀數。四十七高於最低四十一，但四十七減四十三只差華氏四度，較指定最低溫差五度小；所以不能只因基本溫度通過便忽略凝露判斷。",
+    "explanation": "製造商列的是鋼材基底的溫度條件，不是把空氣溫度代替鋼材讀數。四十七高於最低四十一，但四十七減四十三只差華氏四度，較指定最低溫差五度小；所以不能只因基本溫度通過便忽略凝露判斷。",
+    "optionExplanations": [
+      "鋼材並不高於五十三度室溫",
+      "兩溫差須取鋼材而非室溫",
+      "基本溫度比較方向弄反",
+      "正確：同時分項核對最低溫及露點差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sherwin-Williams｜FIRETEX FX7002 膨脹材料施工與檢驗指南",
+        "url": "https://industrial.sherwin-williams.com/content/dam/pcg/sherwin-williams/protective-marine/na/us/en-us/pdfs/marketing-uploads/FIRETEX-FX7002-Application-Manual-SW.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2388",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2388,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構膨脹型防火塗層乾膜與環境品管",
+    "question": "有濕熱區的膨脹塗層已上表面達指觸乾，未查製造商所列的下道間隔。工班為縮期欲趕覆罩面。如何決定？",
+    "options": [
+      "依該型的乾燥條件及覆塗間隔複核，不以指觸乾替代放行",
+      "指觸乾必然證明內部物質完全揮發",
+      "厚膜只需要更短等待時間",
+      "顏色一樣不會受覆塗時間影響"
+    ],
+    "answer": 0,
+    "solution": "塗膜表面可先乾，但內部仍可能有揮發分，過早覆塗時厚膜可能起泡或裂開。應以實際工地的溫濕狀態、厚度與原廠文件訂的下道界線作檢查，不宜用一般接觸無沾印判斷所有部位可早進下道。",
+    "explanation": "塗膜表面可先乾，但內部仍可能有揮發分，過早覆塗時厚膜可能起泡或裂開。應以實際工地的溫濕狀態、厚度與原廠文件訂的下道界線作檢查，不宜用一般接觸無沾印判斷所有部位可早進下道。",
+    "optionExplanations": [
+      "正確：保留受環境及產品條件影響的覆塗判斷",
+      "表面乾無法證明厚膜內部狀態",
+      "厚膜不因較厚而保證更快可覆塗",
+      "色階與固化時程不能互代"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sherwin-Williams｜FIRETEX FX7002 膨脹材料施工與檢驗指南",
+        "url": "https://industrial.sherwin-williams.com/content/dam/pcg/sherwin-williams/protective-marine/na/us/en-us/pdfs/marketing-uploads/FIRETEX-FX7002-Application-Manual-SW.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2389",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2389,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構膨脹型防火塗層乾膜與環境品管",
+    "question": "列示厚度資料把同一種膨脹塗材的柱與水平梁分欄。承攬人取了直柱認定的較厚範圍放到水平梁使用。哪項較恰當？",
+    "options": [
+      "較厚一定同時適合所有方向",
+      "核對水平構造本身的上限與核定範圍，不能沿用柱欄",
+      "兩個型式的上限平均即可",
+      "水平梁外觀沒流掛即可不找認定"
+    ],
+    "answer": 1,
+    "solution": "UL 提醒水平受力構件的膨脹塗層不能超出該方向構造的公開認定厚度，因不能推定未按這樣厚度和受力條件試驗過的系統表現。柱與梁可有不同條件，應按實際方向和認定截面判斷，不是厚一些就更好。",
+    "explanation": "UL 提醒水平受力構件的膨脹塗層不能超出該方向構造的公開認定厚度，因不能推定未按這樣厚度和受力條件試驗過的系統表現。柱與梁可有不同條件，應按實際方向和認定截面判斷，不是厚一些就更好。",
+    "optionExplanations": [
+      "未驗證的超厚不當作安全增益",
+      "正確：直接核查水平構件自身的認定資料",
+      "不同構造的限值不取平均",
+      "塗裝外觀不是耐火試驗條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL｜鋼構被動防火最佳實務與塗層厚度條件",
+        "url": "https://www.ul.com/sites/g/files/qbfpbp251/files/2019-04/Best-Practice-Guide-for-Passive-Fire-Protection-for-Structural-Steelwork.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2390",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2390,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構膨脹型防火塗層乾膜與環境品管",
+    "question": "工程用 SFRM 的尺寸修正方程式估算噴敷保護層厚度，承包商欲用同方程式替另一種薄膜膨脹型材料決定厚度。何者正確？",
+    "options": [
+      "通用 SFRM 方程可用在所有耐火塗材",
+      "只要同樣以鋼柱為基材便可直接套",
+      "應查膨脹型材的專屬認定資料，不套用另一類材料的一般修正式",
+      "只需將濕膜厚依濃度換算，就得到構件不同的耐火需求"
+    ],
+    "answer": 2,
+    "solution": "認定指南指出某些按構件尺寸與質量修正的方程，適用範圍是特定的噴敷型材料，並不普遍適用於膨脹薄膜。必須用實際塗料與鋼構型式的專屬試驗或認定表，不能因都有被動防火用途就把方程互換。",
+    "explanation": "認定指南指出某些按構件尺寸與質量修正的方程，適用範圍是特定的噴敷型材料，並不普遍適用於膨脹薄膜。必須用實際塗料與鋼構型式的專屬試驗或認定表，不能因都有被動防火用途就把方程互換。",
+    "optionExplanations": [
+      "錯把專用公式當作普遍適用",
+      "基材相同仍有保護層機理差異",
+      "正確：符合 UL 認定指南所述適用範圍",
+      "乾濕膜換算不能決定不同構件的認定時效"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜鋼構防火塗層及膨脹塗料認定指引",
+        "url": "https://www.ul.com/news/mastic-and-intumescent-coatings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2391",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2391,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構膨脹型防火塗層乾膜與環境品管",
+    "question": "指定磁性乾膜儀已於實驗室完成校正。現場量測不同厚度時只拿量程較遠的一片墊片做單點確認，工班說全日都可直接量。哪項較符合原廠指南？",
+    "options": [
+      "已標校正日期即可省略現場確認",
+      "核對塗層光澤便可取代量器校正",
+      "只在量具摔傷後才可重查",
+      "在使用環境以已知厚度在預期值上下檢查，量測期間定期復查"
+    ],
+    "answer": 3,
+    "solution": "原廠乾膜厚量測指南要求在實際量測環境先核實量器，並使用在預期厚度上下的已知墊片，使讀值落在確認範圍。持續量測時應定期復核，不靠過往實驗室校正日期來代替現場狀態。",
+    "explanation": "原廠乾膜厚量測指南要求在實際量測環境先核實量器，並使用在預期厚度上下的已知墊片，使讀值落在確認範圍。持續量測時應定期復核，不靠過往實驗室校正日期來代替現場狀態。",
+    "optionExplanations": [
+      "校正日期不涵蓋現場使用環境",
+      "光澤不是膜厚儀驗證手段",
+      "導入定期復核不僅是跌落後做",
+      "正確：符合預期值兩側校樣及序列復查的作法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sherwin-Williams｜FIRETEX FX7002 膨脹材料施工與檢驗指南",
+        "url": "https://industrial.sherwin-williams.com/content/dam/pcg/sherwin-williams/protective-marine/na/us/en-us/pdfs/marketing-uploads/FIRETEX-FX7002-Application-Manual-SW.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2392",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2392,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構膨脹型防火塗層乾膜與環境品管",
+    "question": "工程有高處鋼梁與人行步道旁近視距的外露柱，工程發包規格都寫「優質表面」，樣板卻只比顏色。哪項交接最能避免爭議？",
+    "options": [
+      "事前按觀眾距離及成品樣板釐清不同構件的外觀標準，仍分開驗防火性能",
+      "所有鋼件一定用一樣觀察距離及表面質感",
+      "近距離可見的紋理都表示耐火不合格",
+      "把表面磨薄直到像一般漆再做時效推定"
+    ],
+    "answer": 0,
+    "solution": "原廠外露鋼構指南依觀察距離及設計重要程度提出不同外觀分類，可事先在樣板議定肌理和接受程度。距離近需要更仔細的外觀要求，不表示可磨去核定防火厚度；安全證據和視覺樣板應分列為不同驗收項目。",
+    "explanation": "原廠外露鋼構指南依觀察距離及設計重要程度提出不同外觀分類，可事先在樣板議定肌理和接受程度。距離近需要更仔細的外觀要求，不表示可磨去核定防火厚度；安全證據和視覺樣板應分列為不同驗收項目。",
+    "optionExplanations": [
+      "正確：把視覺目標寫清楚並守住性能要求",
+      "忽略不同觀察距離下的成品需要",
+      "外觀肌理不直接決定耐火時段",
+      "減薄可能破壞核定系統"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sherwin-Williams｜FIRETEX FX7002 膨脹材料施工與檢驗指南",
+        "url": "https://industrial.sherwin-williams.com/content/dam/pcg/sherwin-williams/protective-marine/na/us/en-us/pdfs/marketing-uploads/FIRETEX-FX7002-Application-Manual-SW.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2393",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2393,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構膨脹型防火塗層乾膜與環境品管",
+    "question": "兩條原廠膨脹塗裝構件已完成，車運墊點造成一處只是罩面受擦，另一處已露鋼。可否都以同色罩面補漆交付？",
+    "options": [
+      "只要顏色補到均勻就能證明兩處相同",
+      "應查損傷到哪一層；露鋼處依核定程序補基底及防火層並復驗",
+      "露鋼僅是表面光澤不同",
+      "將兩個受損面積相加，小於一個樣板即可都不理"
+    ],
+    "answer": 1,
+    "solution": "不同損傷深度所缺的構造層不同。只損罩面時應查外層處理，已露出鋼材則可能同時破壞附著底層和膨脹保護層，單靠罩面補色不會恢復核定膜厚。應留影、確認界面及適用修補工序，再復查成品。",
+    "explanation": "不同損傷深度所缺的構造層不同。只損罩面時應查外層處理，已露出鋼材則可能同時破壞附著底層和膨脹保護層，單靠罩面補色不會恢復核定膜厚。應留影、確認界面及適用修補工序，再復查成品。",
+    "optionExplanations": [
+      "色澤無法證明底層已恢復",
+      "正確：按受損層次確定所需修補",
+      "露鋼表示鋼材上至少部分覆層失去",
+      "面積不能用來互相抵銷破損深度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sherwin-Williams｜FIRETEX FX7002 膨脹材料施工與檢驗指南",
+        "url": "https://industrial.sherwin-williams.com/content/dam/pcg/sherwin-williams/protective-marine/na/us/en-us/pdfs/marketing-uploads/FIRETEX-FX7002-Application-Manual-SW.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2394",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2394,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構膨脹型防火塗層乾膜與環境品管",
+    "question": "查產品包裝標示有完整名牌與一份防火試驗影本，但契約要核對 UL 列示品的標誌與本案批次。何者較適當？",
+    "options": [
+      "有相近名稱的試驗報告便不必查貨品",
+      "以供應商的報價單號直接代替產品認定",
+      "核對實際包裝的認定標誌及產品身分，再對相應列示",
+      "只要成品看到同色即可追溯批次"
+    ],
+    "answer": 2,
+    "solution": "UL 說明包裝上的認定標誌可協助識別材料是在相應持續查核下的產品，試驗影本不一定對應眼前交付的內容。進場仍應查型號與資料及實際標誌，才能使產品身分和工程列示的構造版本連接起來。",
+    "explanation": "UL 說明包裝上的認定標誌可協助識別材料是在相應持續查核下的產品，試驗影本不一定對應眼前交付的內容。進場仍應查型號與資料及實際標誌，才能使產品身分和工程列示的構造版本連接起來。",
+    "optionExplanations": [
+      "舊測試可能不代表眼前材料",
+      "報價單別非認定產品標示",
+      "正確：同時驗證交付身分與所引用資料",
+      "塗層外觀不能追溯卷宗或批次"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜鋼構防火塗層及膨脹塗料認定指引",
+        "url": "https://www.ul.com/news/mastic-and-intumescent-coatings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2395",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2395,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構膨脹型防火塗層乾膜與環境品管",
+    "question": "工區把膨脹塗料 A、B 兩成分混合，教材假設該款產品在當下溫度的可使用時間為 20 分鐘。班組已等待 26 分鐘才準備噴塗，桶內表面仍看不出凝結。該如何處理？",
+    "options": [
+      "只要更換噴頭便可恢復材料性能",
+      "只要仍可流動便可以噴",
+      "補加一點溶劑可重算起始時間",
+      "按手冊的可使用時間判定，不以外觀續用逾時混合料"
+    ],
+    "answer": 3,
+    "solution": "混合後的工作時間基於材料反應及施工性能，不只是目測是否還會流動。題設已超出六分鐘，應依原廠隔離以及更換混合料，而不是把設備調整或稀釋當成有效回復。",
+    "explanation": "混合後的工作時間基於材料反應及施工性能，不只是目測是否還會流動。題設已超出六分鐘，應依原廠隔離以及更換混合料，而不是把設備調整或稀釋當成有效回復。",
+    "optionExplanations": [
+      "換噴頭無法逆轉桶內的化學反應。",
+      "外觀流動不能支持性能仍合格。",
+      "不得自行由稀釋重設材料反應時間。",
+      "正確：以製造商給定的溫度及時間控制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sherwin-Williams FIRETEX FX9502：雙成分膨脹塗料的施工時間與條件",
+        "url": "https://industrial.sherwin-williams.com/content/dam/pcg/sherwin-williams/protective-marine/na/us/en-us/pdfs/marketing-uploads/FIRETEX-FX9502-Application-Manual.pdf#page=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1936",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1936,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "空調水路採有內置壓差調節機構的機械式 PICV，兩個相鄰末端逐次關閉。單一末端保留同一開度命令，在閥的有效工作範圍內，設計目的為何？",
+    "options": [
+      "讓這個末端管路完全沒有壓損",
+      "降低共用管壓差波動對該末端流量的影響",
+      "保證末端水溫不變",
+      "不論開度，都一律保持最大流量"
+    ],
+    "answer": 1,
+    "solution": "相鄰閥切換會改變分配管壓差。機械式 PICV 在指定範圍內維持控制口較穩定的壓差，讓同一開度所對應的流量較穩；這不取消管路損失，也不強迫末端以最大流量運轉。",
+    "explanation": "相鄰閥切換會改變分配管壓差。機械式 PICV 在指定範圍內維持控制口較穩定的壓差，讓同一開度所對應的流量較穩；這不取消管路損失，也不強迫末端以最大流量運轉。",
+    "optionExplanations": [
+      "壓力獨立不是零壓損。",
+      "正確：在指定範圍內，調節機構減少外部壓差造成的流量偏差。",
+      "水溫受其他熱交換和主機控制。",
+      "流量仍受閥位及預設定影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Danfoss AB-QM 4.0：壓差控制、限流設定與水系統調節資料表",
+        "url": "https://assets.danfoss.com/documents/latest/198650/AI194086469170en-000401.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1937",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1937,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "示教 PICV 內部控制口與壓差調節段串聯。兩次在相同開度、相同流量測試，控制口均為 20 kPa、跨整閥先後為 38 和 54 kPa。只問調節段的壓降改變多少？",
+    "options": [
+      "增加 16 kPa",
+      "減少 16 kPa",
+      "增加 20 kPa",
+      "不變，因控制口壓差沒變"
+    ],
+    "answer": 0,
+    "solution": "在題設的串聯模型中，第一工況調節段為 38−20＝18 kPa，第二工況為 54−20＝34 kPa，差 16 kPa。調節段吸收分配管路的壓差改變，使控制口保持題設的壓差。",
+    "explanation": "在題設的串聯模型中，第一工況調節段為 38−20＝18 kPa，第二工況為 54−20＝34 kPa，差 16 kPa。調節段吸收分配管路的壓差改變，使控制口保持題設的壓差。",
+    "optionExplanations": [
+      "正確：兩次調節段分別為 18 和 34 kPa。",
+      "壓差改變的方向相反。",
+      "20 kPa 是內部控制口恆定壓差。",
+      "控制口不變不代表調節段亦不變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Danfoss AB-QM 4.0：壓差控制、限流設定與水系統調節資料表",
+        "url": "https://assets.danfoss.com/documents/latest/198650/AI194086469170en-000401.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1938",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1938,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "變流量水系統的泵速降低後，某高阻末端的調節閥已開到最大，但仍未達已核對的設定流量。哪項現場查測最有判別力？",
+    "options": [
+      "讀樓層的靜水壓後直接換成閥流量",
+      "量閥進出口的壓差，同時確認實流量和其他局部損失",
+      "只提高控制器顯示的溫度",
+      "更換盤管表面色彩以方便熱成像"
+    ],
+    "answer": 1,
+    "solution": "滿開且流量不足不一定是流量值設定錯誤；若閥兩端的可用壓差小於最低工作要求，已無補償餘度。應確認測點跨閥、流量實測，並排除濾網或其他部位造成的壓損。",
+    "explanation": "滿開且流量不足不一定是流量值設定錯誤；若閥兩端的可用壓差小於最低工作要求，已無補償餘度。應確認測點跨閥、流量實測，並排除濾網或其他部位造成的壓損。",
+    "optionExplanations": [
+      "管內靜壓不等於推動閥流量的壓差。",
+      "正確：壓差與流量一起量，才可區分供壓和設定問題。",
+      "只改溫度設定不提供水力證據。",
+      "盤管顏色不是水側故障判定依據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Danfoss AB-QM 4.0：壓差控制、限流設定與水系統調節資料表",
+        "url": "https://assets.danfoss.com/documents/latest/198650/AI194086469170en-000401.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1939",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1939,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "候選閥 A 的殼體最大靜壓足夠，資料卻未說其可在系統預估的最高壓差之下持續調節。哪個核對結論合適？",
+    "options": [
+      "兩者為相同測試，殼體耐壓合格即通過",
+      "最高調節壓差只須查盤管材質",
+      "殼體靜壓與可調節壓差是不同額定值，仍須查後者",
+      "只要泵設定變頻，所有最高壓差資料都不必查"
+    ],
+    "answer": 2,
+    "solution": "殼體允許靜壓關乎承壓能力，調節壓差則是閥進、出口壓力差在何範圍可維持功能。即使管路整體靜壓合理，局部壓差也可能異常或超出設備可調節區間。",
+    "explanation": "殼體允許靜壓關乎承壓能力，調節壓差則是閥進、出口壓力差在何範圍可維持功能。即使管路整體靜壓合理，局部壓差也可能異常或超出設備可調節區間。",
+    "optionExplanations": [
+      "測試對象和失效模式不同。",
+      "需要查實際閥組資料，不是僅盤管。",
+      "正確：至少應分開比對最大靜壓與功能壓差。",
+      "變頻控制不能保證每一閥均在規格內。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Danfoss AB-QM 4.0：壓差控制、限流設定與水系統調節資料表",
+        "url": "https://assets.danfoss.com/documents/latest/198650/AI194086469170en-000401.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1940",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1940,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "設計選型給同口徑 PICV 的低流量版與一般版。某風機盤管的設計水量低於一般版可設定的下限，何種選型較合理？",
+    "options": [
+      "挑可設定區間包含需求值且符合實際壓差的款式",
+      "挑最高最大流量的一款，就能保證低流量控制",
+      "兩種同口徑必有相同的刻度與可調範圍",
+      "改大口徑而不再查可設定流量"
+    ],
+    "answer": 0,
+    "solution": "公稱口徑只是連接規格，不能取代內部閥芯或調節機構的流量範圍。設計流量須在可設定區間內，同時滿足可用壓差、介質以及預期控制需求，才可選定實際型號。",
+    "explanation": "公稱口徑只是連接規格，不能取代內部閥芯或調節機構的流量範圍。設計流量須在可設定區間內，同時滿足可用壓差、介質以及預期控制需求，才可選定實際型號。",
+    "optionExplanations": [
+      "正確：以末端真實工況比對型錄可調區間。",
+      "最高流量不保證最低穩定控制。",
+      "同口徑仍可能有不同內件和設定值。",
+      "加大口徑不能單獨改善低流量特性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Danfoss AB-QM 4.0：壓差控制、限流設定與水系統調節資料表",
+        "url": "https://assets.danfoss.com/documents/latest/198650/AI194086469170en-000401.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1941",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1941,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "型錄對本題的 PICV 明訂最大流量預設百分比可線性換算。額定 720 L/h，末端須 0.15 L/s；不另作開度曲線換算，預設值為多少？",
+    "options": [
+      "20%",
+      "54%",
+      "75%",
+      "90%"
+    ],
+    "answer": 2,
+    "solution": "先統一單位，0.15 L/s 乘 3,600 s/h 為 540 L/h。按本題的線性預設規定，540 除以 720 等於 0.75，故預設 75%。實務上須依實際設備的曲線或標尺換算。",
+    "explanation": "先統一單位，0.15 L/s 乘 3,600 s/h 為 540 L/h。按本題的線性預設規定，540 除以 720 等於 0.75，故預設 75%。實務上須依實際設備的曲線或標尺換算。",
+    "optionExplanations": [
+      "這不是秒與小時換算後的比例。",
+      "540 L/h 不是百分比 54%。",
+      "正確：540 L/h 除以 720 L/h 等於 75%。",
+      "錯估所需流量與額定的比例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Danfoss AB-QM 4.0：壓差控制、限流設定與水系統調節資料表",
+        "url": "https://assets.danfoss.com/documents/latest/198650/AI194086469170en-000401.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1942",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1942,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "一個末端有閥桿的流量上限預設和接到控制器的調變訊號。試運轉時住宅房間冷負荷變小，何項說明正確？",
+    "options": [
+      "控制器每次降低訊號都要人員重設設計上限",
+      "設計上限與依負荷調變是兩層不同功能",
+      "只要預設最大流量，控制訊號便成為無效資料",
+      "訊號百分比在任何型號上都等於額定流量百分比"
+    ],
+    "answer": 1,
+    "solution": "設定上限用以限制此末端的最大供應水量，調變訊號則在可用行程內按需求改變流量。兩者不能互相取代。訊號與流量的映射還會依閥的控制特性和設定而異。",
+    "explanation": "設定上限用以限制此末端的最大供應水量，調變訊號則在可用行程內按需求改變流量。兩者不能互相取代。訊號與流量的映射還會依閥的控制特性和設定而異。",
+    "optionExplanations": [
+      "正常調變不應反覆更改驗收流量上限。",
+      "正確：一個定義最大值，一個隨負荷操作。",
+      "可限制上限而仍有調變功能。",
+      "須看閥和致動器的實際特性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Danfoss AB-QM 4.0：壓差控制、限流設定與水系統調節資料表",
+        "url": "https://assets.danfoss.com/documents/latest/198650/AI194086469170en-000401.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1943",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1943,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "維護紀錄以泵出口總表作為每台末端流量的唯一驗收資料。即使總流量吻合，哪項限制仍存在？",
+    "options": [
+      "只有泵出口才量得到流量，末端無需核對",
+      "每台流量必與設計相同，因總和一致",
+      "末端流量只能由室內濕度推回",
+      "不同支路的偏高與偏低可能互抵，仍需量或核對個別支路"
+    ],
+    "answer": 3,
+    "solution": "泵出口總表提供的是各平行支路的合計。若一台過流、另一台不足，總和仍可能恰巧正確；要驗證平衡和最大流量預設，須比對個別末端或有效量測點。",
+    "explanation": "泵出口總表提供的是各平行支路的合計。若一台過流、另一台不足，總和仍可能恰巧正確；要驗證平衡和最大流量預設，須比對個別末端或有效量測點。",
+    "optionExplanations": [
+      "可依設備與管路配置核對末端量測。",
+      "總和相等不保證各項相等。",
+      "濕度不是末端水量計。",
+      "正確：需要以個別末端證據辨識錯配。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Danfoss AB-QM 4.0：壓差控制、限流設定與水系統調節資料表",
+        "url": "https://assets.danfoss.com/documents/latest/198650/AI194086469170en-000401.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1944",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1944,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "一條支路設計水量 900 L/h。冷態實測跨閥 28 kPa，原廠有效區間依題設為 25 至 160 kPa。流量實測 840 L/h，驗收允差是設計值的 ±5%。哪一項正確？",
+    "options": [
+      "壓差符合，但流量低於 855 L/h 下限",
+      "壓差不符合，但流量達標",
+      "兩項均不符合",
+      "兩項均達標"
+    ],
+    "answer": 0,
+    "solution": "工作壓差 28 kPa 落在 25 至 160 kPa 內；流量的下限是 900×0.95＝855 L/h，實測 840 未達。壓差合格只排除壓差範圍不足一項，不證明流量設定已正確。",
+    "explanation": "工作壓差 28 kPa 落在 25 至 160 kPa 內；流量的下限是 900×0.95＝855 L/h，實測 840 未達。壓差合格只排除壓差範圍不足一項，不證明流量設定已正確。",
+    "optionExplanations": [
+      "正確：兩個驗收條件應獨立核對。",
+      "28 kPa 並未低於 25 kPa。",
+      "只有流量不足，壓差符合。",
+      "840 L/h 小於流量允收下限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Danfoss AB-QM 4.0：壓差控制、限流設定與水系統調節資料表",
+        "url": "https://assets.danfoss.com/documents/latest/198650/AI194086469170en-000401.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1945",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1945,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "閉式冰水系統改用四管末端，設計同時要求冷水與熱水分開平衡。會審時如何選擇 PICV 預設定？",
+    "options": [
+      "無論不同水路，都將末端同口徑閥設到刻度相同",
+      "只按室內設計溫度決定兩側流量",
+      "依冷與熱兩個水路各自的盤管設計水量和閥資料設定",
+      "以兩側最大流量平均設定作為一律標準"
+    ],
+    "answer": 2,
+    "solution": "四管末端的冷、熱盤管可以有不同設計負荷及溫差，需求流量不一定相同。若各路各有控制閥，應分別使用原盤管資料、管路工況與閥門預設定範圍校核。",
+    "explanation": "四管末端的冷、熱盤管可以有不同設計負荷及溫差，需求流量不一定相同。若各路各有控制閥，應分別使用原盤管資料、管路工況與閥門預設定範圍校核。",
+    "optionExplanations": [
+      "相同口徑不表示負荷或工況相同。",
+      "設定室溫不是兩側水量的直接依據。",
+      "正確：按冷熱側自己的盤管設計需求決定。",
+      "取平均值會使至少一側偏離需求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Danfoss AB-QM 4.0：壓差控制、限流設定與水系統調節資料表",
+        "url": "https://assets.danfoss.com/documents/latest/198650/AI194086469170en-000401.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1946",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1946,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "設備附三個測壓點，其中一對跨內部控制口，另一對跨整只閥。技師要確認整閥最低工作壓差，應採何種讀值？",
+    "options": [
+      "用泵的吸入口壓力扣室外大氣壓",
+      "用任意兩個口都可以",
+      "用廠家指示的整閥入口、出口測點配對",
+      "用單一入口表的靜壓代替壓差"
+    ],
+    "answer": 2,
+    "solution": "整閥包括調節機構與控制口的壓降，不等於只跨內部控制口。量測前要依原廠的測壓口圖指認上、下游位置，讓所得數字和性能表的規格使用同一個量測邊界。",
+    "explanation": "整閥包括調節機構與控制口的壓降，不等於只跨內部控制口。量測前要依原廠的測壓口圖指認上、下游位置，讓所得數字和性能表的規格使用同一個量測邊界。",
+    "optionExplanations": [
+      "不跨實際閥，量的是不同系統邊界。",
+      "不同孔位間可能包括不同零件。",
+      "正確：測壓範圍要與原廠的「整閥」定義一致。",
+      "一個壓力值不能表示兩端差值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Danfoss AB-QM 4.0：壓差控制、限流設定與水系統調節資料表",
+        "url": "https://assets.danfoss.com/documents/latest/198650/AI194086469170en-000401.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1947",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1947,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "原支路設計只在泵房給差壓資料，洗管後有一座末端的濾網被誤裝且發現堵塞。泵端讀值均正常。從水力角度為何仍可能無法達到設計流量？",
+    "options": [
+      "局部濾網壓降搶走末端可用壓差，泵端正常不足以排除",
+      "PICV 會自行增加能量以克服任意堵塞",
+      "堵塞只改變濾網外殼顏色，不影響流量",
+      "泵端壓差必等於所有末端閥的壓差"
+    ],
+    "answer": 0,
+    "solution": "同一水路中的部件會分攤供回兩端的可用壓差。堵塞使局部損失增大，可能讓控制閥落在最低壓差以下或讓實際流量下降；泵房壓差無法辨識所有支路局部阻力。",
+    "explanation": "同一水路中的部件會分攤供回兩端的可用壓差。堵塞使局部損失增大，可能讓控制閥落在最低壓差以下或讓實際流量下降；泵房壓差無法辨識所有支路局部阻力。",
+    "optionExplanations": [
+      "正確：需依水路逐段查測局部的壓力損失。",
+      "閥是調節元件，不是增壓設備。",
+      "堵塞會增加流動阻力。",
+      "泵房到末端還有共用管與配件損失。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Danfoss AB-QM 4.0：壓差控制、限流設定與水系統調節資料表",
+        "url": "https://assets.danfoss.com/documents/latest/198650/AI194086469170en-000401.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1948",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1948,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "某電子型閥用經校核的感測器量水量，並靠致動器反覆調整。基礎機械型設計相同限流目標但採膜片調節。選型時哪項說法合理？",
+    "options": [
+      "機械型必須使用與電子型相同的通訊介面",
+      "兩種型式的控制方式、斷電行為與驗證資料應按產品分開核對",
+      "電子型有感測器就不需最低水頭",
+      "兩者都能在任意差壓下完全相同地調節"
+    ],
+    "answer": 1,
+    "solution": "電子型可用回授調整閥位，機械型通常用內部感壓機構保持控制口壓差。兩者同樣要受閥尺寸、可用水頭等限制；斷電所處位置及通訊能力需依實際致動器或產品驗證。",
+    "explanation": "電子型可用回授調整閥位，機械型通常用內部感壓機構保持控制口壓差。兩者同樣要受閥尺寸、可用水頭等限制；斷電所處位置及通訊能力需依實際致動器或產品驗證。",
+    "optionExplanations": [
+      "機械壓差補償不必採同一電子通訊方式。",
+      "正確：須分別驗證控制、失電與量測特性。",
+      "控制演算法不能創造水頭。",
+      "「壓力獨立」仍有工作範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Belimo EPIV4 技術文件：電子流量計、回授控制及測試",
+        "url": "https://www.belimo.com/mam/americas/technical_documents/Tech%20docs/belimo_epiv4_technical-documentation_en-us.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1949",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1949,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "題設某電子流量控制閥的控制目標是 0.45 L/s，獨立校驗表讀出 0.50 L/s，閥的內建顯示為 0.45 L/s。只問內建值相對參考表的偏差比例為何？",
+    "options": [
+      "高估 11.1%",
+      "低估 5%",
+      "高估 10%",
+      "低估 10%"
+    ],
+    "answer": 3,
+    "solution": "以獨立校驗表 0.50 L/s 為基準，偏差是 0.45−0.50＝−0.05 L/s。將偏差除以基準 0.50 L/s 得 −0.10，即低估 10%，並非以目標值作分母。",
+    "explanation": "以獨立校驗表 0.50 L/s 為基準，偏差是 0.45−0.50＝−0.05 L/s。將偏差除以基準 0.50 L/s 得 −0.10，即低估 10%，並非以目標值作分母。",
+    "optionExplanations": [
+      "方向錯誤，也用了錯誤分母。",
+      "0.05 是流率差的數值，不是 5%。",
+      "比例大小對，但方向相反。",
+      "正確：以獨立校驗值為基準，讀值偏低。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Belimo EPIV4 技術文件：電子流量計、回授控制及測試",
+        "url": "https://www.belimo.com/mam/americas/technical_documents/Tech%20docs/belimo_epiv4_technical-documentation_en-us.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1950",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1950,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "現場看到型錄同時列允許關斷差壓及最大調節差壓。若僅問停機指令下閥門能否在預估差壓下可靠關閉，優先比對什麼？",
+    "options": [
+      "實際閥和致動器組合的關斷差壓額定值",
+      "只有盤管進水溫度",
+      "最大預設流量",
+      "產品型號中寫的管徑"
+    ],
+    "answer": 0,
+    "solution": "關斷是閥與致動器克服兩端差壓並達到關閉位置的能力，可能與正常調節差壓上限不同。應以實際裝配組合的額定值，比對可能的最高關斷差壓。",
+    "explanation": "關斷是閥與致動器克服兩端差壓並達到關閉位置的能力，可能與正常調節差壓上限不同。應以實際裝配組合的額定值，比對可能的最高關斷差壓。",
+    "optionExplanations": [
+      "正確：對照的是此工況所需的確實關閉能力。",
+      "水溫不直接給出致動器所能關閉的差壓。",
+      "限流值不證明關斷力足夠。",
+      "隨致動器和內件而異，管徑不是充分證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Danfoss AB-QM 4.0：壓差控制、限流設定與水系統調節資料表",
+        "url": "https://assets.danfoss.com/documents/latest/198650/AI194086469170en-000401.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1951",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1951,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "承包商將單向調節的控制閥反裝在盤管旁，表示「流量大小一樣即可，不用看管上的箭頭」。查驗應怎麼做？",
+    "options": [
+      "只看壓差是否為正的數值，不必追實際方向",
+      "依閥體箭頭與設計流向檢核，反向不得用正向性能表認列",
+      "型錄若有流量範圍即可推定兩方向一樣",
+      "把流量上限提高即可補償內部調節方向"
+    ],
+    "answer": 1,
+    "solution": "題設為單向調節型，內部節流與壓差調節是依設計方向組合。即使反安裝時有水通過，也不能以正向型錄主張有效調節，因此需要先查流向並修正。",
+    "explanation": "題設為單向調節型，內部節流與壓差調節是依設計方向組合。即使反安裝時有水通過，也不能以正向型錄主張有效調節，因此需要先查流向並修正。",
+    "optionExplanations": [
+      "壓差讀值不能免除安裝方向查驗。",
+      "正確：產品已明定方向，應據此比對。",
+      "未提供逆向驗證時無法作等效主張。",
+      "上限數字改變不了調節元件的方向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Danfoss AB-QM 4.0：壓差控制、限流設定與水系統調節資料表",
+        "url": "https://assets.danfoss.com/documents/latest/198650/AI194086469170en-000401.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1952",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1952,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "各末端改成確定有正確設定的 PICV 後，試運轉想適度降低循環泵壓頭。哪個基準較合理？",
+    "options": [
+      "以離泵最近的盤管出水溫度獨自決定",
+      "變頻泵應固定維持滿速",
+      "把所有末端閥都切為關閉確認最低壓力",
+      "在代表性負載下確認水力最不利支路仍有足夠壓差與流量"
+    ],
+    "answer": 3,
+    "solution": "最低供壓要讓真正的水力臨界路徑維持設計水量，並使其閥在調節下限之上。最遠不一定最不利，泵頭調整宜按代表性工況量測不利末端，避免過量供壓或輸出不足。",
+    "explanation": "最低供壓要讓真正的水力臨界路徑維持設計水量，並使其閥在調節下限之上。最遠不一定最不利，泵頭調整宜按代表性工況量測不利末端，避免過量供壓或輸出不足。",
+    "optionExplanations": [
+      "最近端通常無法代表水力不利路徑。",
+      "滿速不是低耗能運轉的必要條件。",
+      "全關工況不能證明有需要時流量足夠。",
+      "正確：查最不利路徑且兼顧可用壓頭。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Danfoss AB-QM 4.0：壓差控制、限流設定與水系統調節資料表",
+        "url": "https://assets.danfoss.com/documents/latest/198650/AI194086469170en-000401.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1953",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1953,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "一台變頻泵的設定點過高，網路大部分閥的壓差都在可調節範圍內。雖然末端不明顯過流，為何仍值得檢視泵壓頭？",
+    "options": [
+      "不過流不代表無多餘泵功；閥可能在消耗不必要的供壓",
+      "壓力獨立會令泵用電必為零",
+      "只要管徑不變，泵功與壓頭無關",
+      "只有逐台改成手動閥時才可降低泵程"
+    ],
+    "answer": 0,
+    "solution": "壓差控制能抑制因壓頭過多引起的過流，但多出水頭仍可能被閥耗散。只要保持不利端需要的工作壓差與水量，檢查泵的壓頭重設，仍可能降低泵耗電。",
+    "explanation": "壓差控制能抑制因壓頭過多引起的過流，但多出水頭仍可能被閥耗散。只要保持不利端需要的工作壓差與水量，檢查泵的壓頭重設，仍可能降低泵耗電。",
+    "optionExplanations": [
+      "正確：末端節流不等於泵已在最低合理壓頭。",
+      "泵仍需克服系統阻力。",
+      "在同流量及效率下，壓頭會影響泵功。",
+      "經驗證的自動閥可配合泵壓頭優化。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Danfoss AB-QM 4.0：壓差控制、限流設定與水系統調節資料表",
+        "url": "https://assets.danfoss.com/documents/latest/198650/AI194086469170en-000401.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1954",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1954,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "試車團隊想展示某閥的動態壓差補償效果。下列哪一種比較最直接？",
+    "options": [
+      "在靜止時只拍管線和閥門銘牌",
+      "保持同一閥位命令，改變跨閥差壓並同步記錄流量",
+      "同時改閥位與泵速，再比較前後室內溫度",
+      "量一次泵房壓力，不紀錄支路狀態"
+    ],
+    "answer": 1,
+    "solution": "要檢查壓差改變是否使流量偏移，需固定閥的控制命令，在設備正常範圍內改變跨閥壓差後直接測流，避免把閥位改變的正常流量反應同時混進試驗。",
+    "explanation": "要檢查壓差改變是否使流量偏移，需固定閥的控制命令，在設備正常範圍內改變跨閥壓差後直接測流，避免把閥位改變的正常流量反應同時混進試驗。",
+    "optionExplanations": [
+      "銘牌不能證明任一設備的動態性能。",
+      "正確：固定控制輸入，才能隔離壓差的影響。",
+      "兩變數一起改，不能分辨是何者造成差異。",
+      "只有泵房單點不能回答末端調節表現。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Danfoss AB-QM 4.0：壓差控制、限流設定與水系統調節資料表",
+        "url": "https://assets.danfoss.com/documents/latest/198650/AI194086469170en-000401.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1955",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1955,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統壓差控制閥",
+    "question": "某末端的實測低負荷長期在閥行程接近關閉處跳動，且最大流量設得遠高於實際需求。哪種改善先查證最有意義？",
+    "options": [
+      "用泵滿轉處理任何低負荷跳動",
+      "直接取消閥的低流量控制",
+      "依近關位置的有效控制、致動器相容性及選型流量範圍調查",
+      "只修改名稱，把末端標成低流量即可"
+    ],
+    "answer": 2,
+    "solution": "供水壓差穩定仍不保證低行程能正確調節。過大的額定範圍可能使有效控制集中在狹小行程，還要核對實際負荷、控制曲線、致動器及校準狀態再調整。",
+    "explanation": "供水壓差穩定仍不保證低行程能正確調節。過大的額定範圍可能使有效控制集中在狹小行程，還要核對實際負荷、控制曲線、致動器及校準狀態再調整。",
+    "optionExplanations": [
+      "提高泵速不必然改善低行程解析度。",
+      "取消控制不能驗明問題根因。",
+      "正確：實際低水量與閥組可控制範圍要相符。",
+      "標籤改動不改變設備能力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Danfoss AB-QM 4.0：壓差控制、限流設定與水系統調節資料表",
+        "url": "https://assets.danfoss.com/documents/latest/198650/AI194086469170en-000401.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2286",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2286,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "公立學校辦理紀念建築再利用，甲案只有解體調查和規劃設計，乙案為實際再利用施工。依特別採購辦法如何分類？",
+    "options": [
+      "甲屬勞務採購、乙屬工程採購",
+      "甲乙皆為勞務採購",
+      "甲乙皆為工程採購",
+      "甲屬財物採購、乙屬勞務採購"
+    ],
+    "answer": 0,
+    "solution": "採購辦法第2條把修復或再利用計畫、解體調查、規劃設計、監造與工作報告書列在勞務範圍，實際搶修、修復與再利用施工則屬工程範圍。應看交付內容，不能因同一棟建築就一併歸類。",
+    "explanation": "採購辦法第2條把修復或再利用計畫、解體調查、規劃設計、監造與工作報告書列在勞務範圍，實際搶修、修復與再利用施工則屬工程範圍。應看交付內容，不能因同一棟建築就一併歸類。",
+    "optionExplanations": [
+      "正確：分別對照兩種採購標的",
+      "乙實際施工不是勞務分類",
+      "甲不執行修復施工",
+      "調查與設計不是單純財物供應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 2 條（民國 114/10/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170059&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2287",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2287,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "歷史建築再利用邀標方案把規劃設計、修復工程與監造都包在一起。只問第3條哪一項不得放進兼含勞務與工程的併案？",
+    "options": [
+      "與設計相關的調查",
+      "監造",
+      "規劃設計",
+      "修復工程"
+    ],
+    "answer": 1,
+    "solution": "第3條允許單純勞務多項併辦，也允許混合勞務與工程採購的若干併案，但對監造作出明文排除。檢查併案範圍不能只看是否同一修復計畫，還應先把監造角色從這種混合併案中辨別出來。",
+    "explanation": "第3條允許單純勞務多項併辦，也允許混合勞務與工程採購的若干併案，但對監造作出明文排除。檢查併案範圍不能只看是否同一修復計畫，還應先把監造角色從這種混合併案中辨別出來。",
+    "optionExplanations": [
+      "調查屬勞務，非監造除外",
+      "正確：是混合併案的明文排除",
+      "規劃設計非該條排除項",
+      "工程是此混合併案的一部分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 3 條（民國 114/10/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170059&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2288",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2288,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "事務所已取得古蹟解體調查勞務，想另投該案的工作報告書勞務，並符合該第二項採購資格。只有第4條時，第一案得標是否限制它？",
+    "options": [
+      "第二案無須任何資格審查就優先給它",
+      "第一案契約自動包含第二項服務",
+      "不因第一案得標而排除，可參加但不保證得標",
+      "一律禁投同一古蹟的任何其他勞務"
+    ],
+    "answer": 2,
+    "solution": "第4條允許列舉勞務的得標者，在符合其他勞務採購資格時另行參與投標。它既沒有設定全面排除，也沒有取消後一案資格及評選要求；第一項得標不是第二份合約當然成立的原因。",
+    "explanation": "第4條允許列舉勞務的得標者，在符合其他勞務採購資格時另行參與投標。它既沒有設定全面排除，也沒有取消後一案資格及評選要求；第一項得標不是第二份合約當然成立的原因。",
+    "optionExplanations": [
+      "參與不等於優先或免審查",
+      "個別勞務的得標不自動擴張契約",
+      "正確：兼顧資格與參與投標的範圍",
+      "法條允許符合資格者另投"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 4 條（民國 114/10/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170059&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2289",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2289,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "辦理普通古蹟修復工程，題設無緊急搶救或特殊修復專業技術情形。依第5條第1項，何種招標方式得到明文允許？",
+    "options": [
+      "工程採購只能限制性招標",
+      "工程採購一律得免競爭簽約",
+      "工程採購不可採選擇性招標",
+      "工程採購得採選擇性招標"
+    ],
+    "answer": 3,
+    "solution": "第5條第1項允許文資修復或再利用的工程採購採選擇性招標；古蹟勞務另列限制性招標，而第2項特別規則涉及緊急措施或特殊修復技術。題設不以第2項例外作普通工程的通例。",
+    "explanation": "第5條第1項允許文資修復或再利用的工程採購採選擇性招標；古蹟勞務另列限制性招標，而第2項特別規則涉及緊急措施或特殊修復技術。題設不以第2項例外作普通工程的通例。",
+    "optionExplanations": [
+      "不是本項一般工程強制方式",
+      "本條沒有一律免競爭規則",
+      "與明文可選擇性招標相反",
+      "正確：是工程採購的第1項明文"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 5 條（民國 114/10/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170059&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2290",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2290,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "某紀念建築修復勞務經主管機關認定為特殊技術單項修復。依委託順位如何選擇專業？",
+    "options": [
+      "優先遴選傳統匠師或專業技術人員，且優先聘請已認定保存者",
+      "只依一般工班日薪最低者決定",
+      "必須完全排除傳統匠師",
+      "只找圖面軟體供應商即可"
+    ],
+    "answer": 0,
+    "solution": "第6條在主管機關已認定特殊技術單項修復時，要求優先遴選傳統匠師或專業技術人員，並優先聘請經認定的文化資產保存技術保存者。這是保留具有可追溯專業的選任要求。",
+    "explanation": "第6條在主管機關已認定特殊技術單項修復時，要求優先遴選傳統匠師或專業技術人員，並優先聘請經認定的文化資產保存技術保存者。這是保留具有可追溯專業的選任要求。",
+    "optionExplanations": [
+      "正確：兩層優先措施均有條文依據",
+      "最低日薪不能取代資格重點",
+      "傳統匠師正是優先專業之一",
+      "軟體代理身分非此專業要件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 6 條（民國 114/10/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170059&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2291",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2291,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "業主已能明確界定古蹟圖面整理及規劃設計勞務的範圍和內容。依第8條，總包價計費可否選用？",
+    "options": [
+      "只能按建築地價百分比計費",
+      "得採總包價法",
+      "必須限定按小時支給",
+      "只有內容完全無法界定才得總包價"
+    ],
+    "answer": 1,
+    "solution": "第8條對該類修復或再利用勞務列出工作範圍或內容可明確界定時，得採總包價法。條文提供選項，並不要求此情況必定以總包價，亦不是將土地價格當作服務費率的基數。",
+    "explanation": "第8條對該類修復或再利用勞務列出工作範圍或內容可明確界定時，得採總包價法。條文提供選項，並不要求此情況必定以總包價，亦不是將土地價格當作服務費率的基數。",
+    "optionExplanations": [
+      "沒有以基地地價計費的本條規則",
+      "正確：題設明確界定，符合得採條件",
+      "不是唯一依法方法",
+      "將採用條件反向解讀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 8 條（民國 114/10/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170059&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2292",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2292,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "古蹟設計勞務總包價200萬元，契約未另訂有關追加費算法；已查明追加非設計或監造責任。工程變更設計金額300萬元，工程結算3,000萬元。按第8條參考比例試算，為多少？",
+    "options": [
+      "200萬元",
+      "300萬元",
+      "20萬元",
+      "30萬元"
+    ],
+    "answer": 2,
+    "solution": "第8條容許就非設計、監造責任之追加，參考工程變更設計金額占結算金額之比例。題設300÷3,000＝10％，乘勞務總包價200萬元得20萬元；這是參考試算，不表示任何情形均應無條件給付。",
+    "explanation": "第8條容許就非設計、監造責任之追加，參考工程變更設計金額占結算金額之比例。題設300÷3,000＝10％，乘勞務總包價200萬元得20萬元；這是參考試算，不表示任何情形均應無條件給付。",
+    "optionExplanations": [
+      "未套追加比率",
+      "工程變更額與勞務追加額不同",
+      "正確：正確以工程比例乘原勞務總包價",
+      "非直接拿變更額的一成"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 8 條（民國 114/10/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170059&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2293",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2293,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "文化資產再利用工程無底價、也無評審委員會建議金額。工程預算2,500萬元，內含營業稅100萬元及物價指數調整款40萬元，無其他排除項。第8條之1的百分比法基礎金額是多少？",
+    "options": [
+      "2,500萬元",
+      "2,400萬元",
+      "2,460萬元",
+      "2,360萬元"
+    ],
+    "answer": 3,
+    "solution": "第8條之1使兩種核定基準都不存在時得以工程預算代替，但仍須扣除法定排除費用。題設要扣營業稅100萬及物價指數調整款40萬，故2,500－100－40＝2,360萬元，再以此基數計費。",
+    "explanation": "第8條之1使兩種核定基準都不存在時得以工程預算代替，但仍須扣除法定排除費用。題設要扣營業稅100萬及物價指數調整款40萬，故2,500－100－40＝2,360萬元，再以此基數計費。",
+    "optionExplanations": [
+      "誤把全部預算視作適用基數",
+      "漏扣物價調整",
+      "漏扣營業稅",
+      "正確：兩項排除都已扣除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 8-1 條（民國 114/10/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170059&flno=8-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2294",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2294,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "市府委託文資勞務，承辦人打算等最終文件交付才首次查驗，契約也不寫分段內容。依第9條何者正確？",
+    "options": [
+      "分段查驗內容應定於契約，結果供驗收使用",
+      "不得在驗收前分段查驗",
+      "分段查驗只由廠商自填，不寫契約",
+      "一旦分段查驗就永久免正式驗收"
+    ],
+    "answer": 0,
+    "solution": "第9條要求依契約內容分段查驗，並將分段查驗結果作為驗收依據之一；查驗內容應在契約中先行約定。查驗有助於分階段確認工作成果，但不能推論驗收程序已因此完成。",
+    "explanation": "第9條要求依契約內容分段查驗，並將分段查驗結果作為驗收依據之一；查驗內容應在契約中先行約定。查驗有助於分階段確認工作成果，但不能推論驗收程序已因此完成。",
+    "optionExplanations": [
+      "正確：契約先列項及後續驗收均符合",
+      "辦法已明列分段查驗",
+      "分段查驗非廠商任意自定",
+      "供驗收使用不等同免驗收"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 9 條（民國 114/10/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170059&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2295",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2295,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "某古蹟施工依法成立工程施工查核小組，在7位聘請的查核委員中至少須有幾位具相應文資修復專業經驗？",
+    "options": [
+      "7位",
+      "4位",
+      "3位",
+      "2位"
+    ],
+    "answer": 1,
+    "solution": "採購辦法第10條對依法成立施工查核小組的文資修復或再利用工程，要求聘請委員至少半數具相關修復專業經驗。7×1/2＝3.5，按整數人數必須達4位才符比例。",
+    "explanation": "採購辦法第10條對依法成立施工查核小組的文資修復或再利用工程，要求聘請委員至少半數具相關修復專業經驗。7×1/2＝3.5，按整數人數必須達4位才符比例。",
+    "optionExplanations": [
+      "7雖符合，但並非最低",
+      "正確：4人達7人的半數以上",
+      "3人不到半數",
+      "2人亦未達半數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 10 條（民國 114/10/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170059&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2296",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2296,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "文資修復採購的契約草案表示「所有依法應列冊送藏的修復相關資料，廠商可於履約完全結束後自行判斷要不要交」。依第11條如何調整？",
+    "options": [
+      "資料是否送藏完全取決於廠商",
+      "以竣工日取代所有文件繳交義務",
+      "將法定列冊送主管機關收藏納為履約完成必要條件",
+      "只需交一張現場名片便可完成"
+    ],
+    "answer": 2,
+    "solution": "第11條要求依文化資產保存法第10條第1項應列冊並由主管機關收藏的資料納為履約完成的必要條件。工程做完與保存資料交接完成是兩件事，不能讓依法應有的紀錄由廠商任意省略。",
+    "explanation": "第11條要求依文化資產保存法第10條第1項應列冊並由主管機關收藏的資料納為履約完成的必要條件。工程做完與保存資料交接完成是兩件事，不能讓依法應有的紀錄由廠商任意省略。",
+    "optionExplanations": [
+      "並非廠商自由處分的履約條件",
+      "竣工不當然完成文件義務",
+      "正確：符合資料列冊與履約條件的連結",
+      "名片不能代替資料清冊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 11 條（民國 114/10/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170059&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2297",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2297,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "古蹟工程同時涉及水管、電氣、室內裝修及營繕，機關沒有取得主管機關同意分開辦理。只考第12條採購如何規劃？",
+    "options": [
+      "只要自行簽核，即可拆成四案",
+      "營繕與室內裝修必須各自單獨發包",
+      "主管機關同意與否從不影響分合",
+      "應合併辦理採購"
+    ],
+    "answer": 3,
+    "solution": "第12條規定文資工程同時涉及四種列舉工程時應合併辦理採購；因特殊狀況且經主管機關同意者才有例外。題設缺乏同意，故不能把分項發包視為可任選的一般方式。",
+    "explanation": "第12條規定文資工程同時涉及四種列舉工程時應合併辦理採購；因特殊狀況且經主管機關同意者才有例外。題設缺乏同意，故不能把分項發包視為可任選的一般方式。",
+    "optionExplanations": [
+      "自行簽核非例外條件所要的同意",
+      "正文採合併而非一律分案",
+      "同意是特殊例外的明文條件",
+      "正確：符合四類工程併辦的一般規則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 12 條（民國 114/10/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170059&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2298",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2298,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "承辦修復採購時遇到本特別辦法完全沒規定的採購程序問題。依第13條下一步應看什麼規定？",
+    "options": [
+      "適用政府採購法及其相關法令",
+      "只套用機關往年慣例，不問法令",
+      "特別辦法未規定即表示無任何規則",
+      "一律交由得標人訂定採購程序"
+    ],
+    "answer": 0,
+    "solution": "第13條建立規範接續：古蹟等文資修復或再利用採購，有特別規定時依該辦法；其未規定的事項適用政府採購法及相關法令。不能把特別法適用解讀成完全沒有一般法補充。",
+    "explanation": "第13條建立規範接續：古蹟等文資修復或再利用採購，有特別規定時依該辦法；其未規定的事項適用政府採購法及相關法令。不能把特別法適用解讀成完全沒有一般法補充。",
+    "optionExplanations": [
+      "正確：是明文補充規範",
+      "慣例不能取代法定補充路徑",
+      "未規定不等於沒有一般規則",
+      "得標廠商非規則決定者"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 13 條（民國 114/10/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170059&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2299",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2299,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "一棟公有歷史建築已修復，管理機關計畫提出日常管理維護補助。依公有文化資產補助辦法第2條，何者正確？",
+    "options": [
+      "既已修復即不能再有維護補助項目",
+      "管理維護本身是明列補助項目",
+      "只有拆除才可以申請",
+      "公有歷史建築只能申請售價補差"
+    ],
+    "answer": 1,
+    "solution": "公有文化資產補助辦法第2條將公有古蹟、歷史建築、紀念建築的修復再利用、管理維護及研究教育等分列。館舍已修復不會讓管理維護喪失項目資格，但仍須提出申請並經審查。",
+    "explanation": "公有文化資產補助辦法第2條將公有古蹟、歷史建築、紀念建築的修復再利用、管理維護及研究教育等分列。館舍已修復不會讓管理維護喪失項目資格，但仍須提出申請並經審查。",
+    "optionExplanations": [
+      "修復後仍有持續管理維護需求",
+      "正確：管理維護獨立列入",
+      "拆除不是此處所考項目",
+      "售價補差未被列入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "公有文化資產補助辦法第 2 條（民國 105/12/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170115&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2300",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2300,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "公有聚落建築群管理單位擬依補助辦法申請登錄範圍內的全境巡察，而非只看一戶私人住宅。第3條是否列此項目？",
+    "options": [
+      "有，但只限登錄範圍外的巡察",
+      "必須先取消聚落登錄才能提出",
+      "有，登錄範圍內的全境巡察明列可補助",
+      "沒有，僅能申請單棟裝修"
+    ],
+    "answer": 2,
+    "solution": "第3條就公有聚落建築群列出保存再發展計畫、登錄範圍內修復等工作，也單列登錄範圍內的全境巡察。它不同於只針對某戶室內的維護，不以取消登錄或越出登錄範圍為條件。",
+    "explanation": "第3條就公有聚落建築群列出保存再發展計畫、登錄範圍內修復等工作，也單列登錄範圍內的全境巡察。它不同於只針對某戶室內的維護，不以取消登錄或越出登錄範圍為條件。",
+    "optionExplanations": [
+      "規定指登錄範圍內",
+      "取消登錄並非申請前提",
+      "正確：正確掌握範圍與列舉項目",
+      "補助不只單棟裝修"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "公有文化資產補助辦法第 3 條（民國 105/12/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170115&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2301",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2301,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "某公有考古遺址計畫在既有依法管理園區新設出土物典藏展示空間。只問第4條列舉的補助內容，何者正確？",
+    "options": [
+      "只能領取出版費，空間一律排除",
+      "只對辦理購買私人藏品可補助",
+      "補助內容只限道路的定期油漆",
+      "典藏展示空間及設施設備相關的規劃設計、監造與施工可列入"
+    ],
+    "answer": 3,
+    "solution": "第4條對公有考古遺址的發掘、監管及活化利用，明列遺址公園或文化園區、出土遺物典藏展示和其設備的規劃設計、監造、施工等。此為項目範圍，非個案一定獲款的保證。",
+    "explanation": "第4條對公有考古遺址的發掘、監管及活化利用，明列遺址公園或文化園區、出土遺物典藏展示和其設備的規劃設計、監造、施工等。此為項目範圍，非個案一定獲款的保證。",
+    "optionExplanations": [
+      "出版是另項，不排除空間",
+      "私人藏品採購非題述列項",
+      "條文不是工程單項油漆專款",
+      "正確：符合活化利用明列的空間及相關服務"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "公有文化資產補助辦法第 4 條（民國 105/12/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170115&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2302",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2302,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "公有史蹟的管理單位擬把保存規劃與登錄內建物及環境修復相連，申請依法列舉的補助。哪一項最符合第5條？",
+    "options": [
+      "保存維護計畫、規劃設計及登錄範圍內建物與環境修復",
+      "登錄範圍外一般商場增建，無保存關係",
+      "私人為購車申請交通補助",
+      "把所有申請限縮為工匠培訓，不許任何空間修復"
+    ],
+    "answer": 0,
+    "solution": "第5條針對公有史蹟與文化景觀，涵蓋保存維護或保存計畫、規劃設計、登錄範圍內建物及環境的修復再利用。補助的空間範圍須與登錄及保存目的相連，不能用來辦無關私人支出。",
+    "explanation": "第5條針對公有史蹟與文化景觀，涵蓋保存維護或保存計畫、規劃設計、登錄範圍內建物及環境的修復再利用。補助的空間範圍須與登錄及保存目的相連，不能用來辦無關私人支出。",
+    "optionExplanations": [
+      "正確：屬同條所列計畫與保存工程",
+      "非登錄內而且不具保存目的",
+      "購車非本條指定工作",
+      "培訓並非唯一可補助項目"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "公有文化資產補助辦法第 5 條（民國 105/12/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170115&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2303",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2303,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "公有文資管理機關因緊急情狀無法在通常所定期限內送補助案。依第8條，該期限是否一概不能例外？",
+    "options": [
+      "逾正常期限必定不得依本辦法申請",
+      "有緊急情狀的期限例外，仍非自動核准",
+      "緊急案一律永久免計畫與審查",
+      "所有補助均無期限"
+    ],
+    "answer": 1,
+    "solution": "第8條一般由所有人或管理機關構檢具計畫在所定期限內申請，遇有緊急情狀者不受這項一般限制。這是申請時限的特殊處理，不是略過後續補助審查或承諾無條件給付。",
+    "explanation": "第8條一般由所有人或管理機關構檢具計畫在所定期限內申請，遇有緊急情狀者不受這項一般限制。這是申請時限的特殊處理，不是略過後續補助審查或承諾無條件給付。",
+    "optionExplanations": [
+      "忽略緊急情狀明文例外",
+      "正確：辨明期限例外與補助核准不同",
+      "條文未給永久免審查",
+      "一般仍有主管機關所定期限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "公有文化資產補助辦法第 8 條（民國 105/12/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170115&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2304",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2304,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "地方主管機關同時收到多案公有文化資產維護補助需求。依第9條，如何依程序決定是否補助與金額？",
+    "options": [
+      "由申請機關自行決定自己可領多少",
+      "只看最先到件就依法必須全額補助",
+      "主管機關得組審查小組，核定補助及金額",
+      "只要文件份數正確便自動全額給付"
+    ],
+    "answer": 2,
+    "solution": "第9條規定主管機關受理後得組成審查小組，審查以核定補助及金額，並可自行定申請格式、份數及附件。申請資料齊備只是可進行審查，不同於主管機關已同意全部金額。",
+    "explanation": "第9條規定主管機關受理後得組成審查小組，審查以核定補助及金額，並可自行定申請格式、份數及附件。申請資料齊備只是可進行審查，不同於主管機關已同意全部金額。",
+    "optionExplanations": [
+      "金額由主管機關核定",
+      "首件優先全額未見於條文",
+      "正確：符合審查及核定的明文程序",
+      "文件齊全不自動產生給付決定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "公有文化資產補助辦法第 9 條（民國 105/12/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170115&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2305",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2305,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "一件公有歷史建築補助已撥款，受補助單位將部分經費挪作無關辦公支出。依第10條主管機關得如何處置？",
+    "options": [
+      "僅能記載備查，不得追繳",
+      "可以主動增加金額掩蓋挪用",
+      "只要原建物仍開放就無法處理",
+      "撤銷或廢止補助，並命返還已發給金額"
+    ],
+    "answer": 3,
+    "solution": "第10條對不當挪用補助經費或不履行條件者，允許主管機關撤銷或廢止並命其返還已發款項。補助曾核定及設施仍營運，不會使補助經費用途的條件或後續監督停止適用。",
+    "explanation": "第10條對不當挪用補助經費或不履行條件者，允許主管機關撤銷或廢止並命其返還已發款項。補助曾核定及設施仍營運，不會使補助經費用途的條件或後續監督停止適用。",
+    "optionExplanations": [
+      "可命返還而非只備查",
+      "增加補助不是條文效果",
+      "開放經營不能排除經費義務",
+      "正確：符合補助違規的認定及法定處置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "公有文化資產補助辦法第 10 條（民國 105/12/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170115&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2306",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2306,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "一處公有資產依法列為自然紀念物。其管理單位想直接援用公有文化資產補助辦法申請該自然紀念物的維護補助。只問適用範圍，何者正確？",
+    "options": [
+      "此辦法不適用公有自然紀念物",
+      "只要公有就無例外全適用",
+      "公有自然紀念物一律按古蹟的份額給付",
+      "只要改稱文化場域就一定適用"
+    ],
+    "answer": 0,
+    "solution": "第11條將公有自然地景與自然紀念物明列排除於本辦法適用範圍。題目只判斷可否以此辦法作申請依據，不代表自然紀念物永遠沒有其他管理或補助法制可適用。",
+    "explanation": "第11條將公有自然地景與自然紀念物明列排除於本辦法適用範圍。題目只判斷可否以此辦法作申請依據，不代表自然紀念物永遠沒有其他管理或補助法制可適用。",
+    "optionExplanations": [
+      "正確：為本辦法的法定排除客體",
+      "公有仍要看類別限制",
+      "不能直接套古蹟補助類別",
+      "名稱不能變更法定身分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "公有文化資產補助辦法第 11 條（民國 105/12/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170115&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2307",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2307,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "聚落建築群的規劃案擬保留建物之外的整體巷道與院落配置，團隊疑惑整體空間紋理是否屬修復再利用標的。依其辦法何者正確？",
+    "options": [
+      "聚落一律須先拆後建才有標的",
+      "整體空間紋理為明列標的",
+      "只能處理個別室內陳設",
+      "沒有屋頂即不屬任何保存標的"
+    ],
+    "answer": 1,
+    "solution": "聚落建築群修復及再利用辦法第4條除建築與構造物，也列整體空間紋理，以及保存再利用必要公用設備與公共設施。題述的院落和巷道關係可服務紋理保留，不限個別房屋裝修。",
+    "explanation": "聚落建築群修復及再利用辦法第4條除建築與構造物，也列整體空間紋理，以及保存再利用必要公用設備與公共設施。題述的院落和巷道關係可服務紋理保留，不限個別房屋裝修。",
+    "optionExplanations": [
+      "保存標的並不以先行拆除取得",
+      "正確：第4條直接列舉整體空間紋理",
+      "將聚落窄化成室內個體",
+      "開放空間可以形成紋理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "聚落建築群修復及再利用辦法第 4 條（民國 108/08/16 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170137&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2308",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2308,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "聚落建築群擬定「修復或再利用計畫」時，保存及再發展計畫已劃定不同保存強度及分級。第6條要求如何用這些資料？",
+    "options": [
+      "只用分級做行銷，不進計畫",
+      "等竣工多年後才反推修復範圍",
+      "依分區與分級設定擬訂修復或再利用範圍及內容",
+      "一律採相同介入強度，無須看分區"
+    ],
+    "answer": 2,
+    "solution": "第6條將保存及再發展計畫中的保存強度分區與分級轉入個別修復或再利用計畫，作為擬定工作範圍及內容依據。這讓介入尺度能回到保存價值，而不是在施工後才決定。",
+    "explanation": "第6條將保存及再發展計畫中的保存強度分區與分級轉入個別修復或再利用計畫，作為擬定工作範圍及內容依據。這讓介入尺度能回到保存價值，而不是在施工後才決定。",
+    "optionExplanations": [
+      "這些資料是計畫基礎非行銷",
+      "應在擬計畫時用而非事後反推",
+      "正確：正確銜接上位計畫的分區與分級",
+      "抹去分區分級的法定作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "聚落建築群修復及再利用辦法第 6 條（民國 108/08/16 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170137&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2309",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2309,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "聚落建築群已核定修復或再利用計畫，進入其後的規劃設計。團隊只提供理想方案，未做現況圖或必要差異分析。依第7條應如何？",
+    "options": [
+      "後階段可不看前階段計畫",
+      "有理想方案即可任意省略所有測繪",
+      "只提供建材樣本即可完成法定設計內容",
+      "依既有計畫進行規劃設計，納入現況測繪、圖說及必要差異分析"
+    ],
+    "answer": 3,
+    "solution": "第7條的規劃設計依前一階段修復或再利用計畫為之，並列現況測繪、圖說繪製與必要差異分析。設計方案的優劣須能與現有條件比較，只有新設概念或材料樣本不構成完整交件。",
+    "explanation": "第7條的規劃設計依前一階段修復或再利用計畫為之，並列現況測繪、圖說繪製與必要差異分析。設計方案的優劣須能與現有條件比較，只有新設概念或材料樣本不構成完整交件。",
+    "optionExplanations": [
+      "法條要求以前計畫為依據",
+      "測繪及必要分析是明列項目",
+      "樣本不等同現況與設計的對照資料",
+      "正確：前後階段連結及設計要件都符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "聚落建築群修復及再利用辦法第 7 條（民國 108/08/16 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170137&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2310",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2310,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "聚落建築群修復工程經費恰5,000萬元，某候選工地負責人只有一年半該類工程經驗，沒有營造業法規定的工地主任執業證。何者正確？",
+    "options": [
+      "相關經驗已足仍不能單獨符合此案，另須工地主任執業證",
+      "可以，5,000萬元要嚴格超過才須證照",
+      "可以，一年半經驗必然代替任何執業證",
+      "不可以，只因經驗門檻必須五年"
+    ],
+    "answer": 0,
+    "solution": "第9條一般允許一年以上相關經驗或指定訓練證明，另規定修復再利用工程經費達5,000萬元以上者，工地負責人並須領工地主任執業證。題例金額恰達，工作經驗不能取代追加條件。",
+    "explanation": "第9條一般允許一年以上相關經驗或指定訓練證明，另規定修復再利用工程經費達5,000萬元以上者，工地負責人並須領工地主任執業證。題例金額恰達，工作經驗不能取代追加條件。",
+    "optionExplanations": [
+      "正確：已達經費門檻須另持證",
+      "達與以上均包含相等",
+      "經驗不豁免高額工程另置要件",
+      "一般經驗門檻是一年以上"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "聚落建築群修復及再利用辦法第 9 條（民國 108/08/16 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170137&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2311",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2311,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "施工廠商已量測並彙整聚落建築群的修復構件尺寸。監造團隊就該成果的具體工作，依第11條是什麼？",
+    "options": [
+      "待竣工才以招標時預估值取代實測",
+      "校驗廠商的修復構件量測成果",
+      "把廠商資料一律直接存檔，不可檢查",
+      "只負責地籍公告，不能校驗構件"
+    ],
+    "answer": 1,
+    "solution": "第11條把對施工廠商修復構件量測成果的校驗列為監造內容，與第8條施工端所做量測彙整構成交互檢核。監造並非只收文件，更不能用初期預估代替來自現場的尺寸證據。",
+    "explanation": "第11條把對施工廠商修復構件量測成果的校驗列為監造內容，與第8條施工端所做量測彙整構成交互檢核。監造並非只收文件，更不能用初期預估代替來自現場的尺寸證據。",
+    "optionExplanations": [
+      "預估不能當作已校驗實測結果",
+      "正確：符合監造對施工成果的校驗角色",
+      "僅存檔缺少要求的檢核",
+      "地籍公告與此監造內容無關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "聚落建築群修復及再利用辦法第 11 條（民國 108/08/16 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170137&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2312",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2312,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "聚落修復的施工過程使用了經許可的科技工法。依第12條，工作紀錄中應保存哪組資料以供日後驗證？",
+    "options": [
+      "只寫工法名稱，無須過程與檢測",
+      "全部改成無日期的心得摘要",
+      "相關實驗、施工過程及檢測報告紀錄",
+      "只留促銷海報"
+    ],
+    "answer": 2,
+    "solution": "第12條要求工作紀錄包含所採科技工法的實驗、施工過程和檢測報告等紀錄。這三部分能分別追溯工法事前依據、現場施作及事後確認，並非只以名稱或成果照片替代。",
+    "explanation": "第12條要求工作紀錄包含所採科技工法的實驗、施工過程和檢測報告等紀錄。這三部分能分別追溯工法事前依據、現場施作及事後確認，並非只以名稱或成果照片替代。",
+    "optionExplanations": [
+      "名稱省略了必要證據",
+      "摘要無法代替原有實驗及報告",
+      "正確：三種資料均見明文",
+      "促銷不提供驗證資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "聚落建築群修復及再利用辦法第 12 條（民國 108/08/16 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170137&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2313",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2313,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "文資修復採購、補助與履約",
+    "question": "僅涉及聚落建築群中的一小段既有建築修復，不屬整體性修復。團隊希望簡化特定程序。依第14條，是否可由團隊逕自決定？",
+    "options": [
+      "非整體性就自動免所有文資規定",
+      "只要經費較低即可無條件免審",
+      "只能在竣工之後要求追認全部省略",
+      "不能逕決，須主管機關審查核定後，再依實際情形簡化"
+    ],
+    "answer": 3,
+    "solution": "第14條對因應聚落特殊性或非整體性修復再利用，提供經主管機關審查核定後的簡化途徑，排除範圍也限定第5至12條。題設雖非整體性，仍應先取得核定，不得自行宣布整套規則失效。",
+    "explanation": "第14條對因應聚落特殊性或非整體性修復再利用，提供經主管機關審查核定後的簡化途徑，排除範圍也限定第5至12條。題設雖非整體性，仍應先取得核定，不得自行宣布整套規則失效。",
+    "optionExplanations": [
+      "不會自動免除全部法規",
+      "金額低不是自主免審要件",
+      "規定不是先施工後追認所有省略",
+      "正確：核定與實際簡化範圍均正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": [
+      {
+        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
+        "version": "114/10/03",
+        "pcode": "H0170059"
+      },
+      {
+        "title": "公有文化資產補助辦法",
+        "version": "105/12/01",
+        "pcode": "H0170115"
+      },
+      {
+        "title": "聚落建築群修復及再利用辦法",
+        "version": "108/08/16",
+        "pcode": "H0170137"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "聚落建築群修復及再利用辦法第 14 條（民國 108/08/16 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170137&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1955",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1955,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠重力牆的自重與斷面",
+    "question": "石籠示範完全浸在靜止水中，開孔容許水自由進出，並忽略網重與封閉空氣。題給石材實體體積 1.4 m³，實體總重量 36.4 kN，水單位重 10 kN/m³。只問扣除浮力後的有效重量。",
+    "options": [
+      "16.4 kN",
+      "22.4 kN",
+      "36.4 kN",
+      "14.0 kN"
+    ],
+    "answer": 1,
+    "solution": "水可自由進入孔隙，所以取代水的是實體材料體積，浮力為 10×1.4=14.0 kN。以石料重量 36.4 kN 扣浮力，得 22.4 kN。此處不含牆前後水頭差引起的外側壓力。",
+    "explanation": "水可自由進入孔隙，所以取代水的是實體材料體積，浮力為 10×1.4=14.0 kN。以石料重量 36.4 kN 扣浮力，得 22.4 kN。此處不含牆前後水頭差引起的外側壓力。",
+    "optionExplanations": [
+      "相當於把未指定且不排水的更大外包體積代入。",
+      "正確：對入水的實體體積取阿基米德浮力。",
+      "未扣除靜止水的浮力。",
+      "只答浮力，不是有效重量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WisDOT Bridge Manual §14.8：石籠單位重及重力式擋牆",
+        "url": "https://trust.dot.state.wi.us/ftp/dtsd/structures/pub/BM%202019/ch-vol1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1956",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1956,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠重力牆的自重與斷面",
+    "question": "試驗牆原自重 48 kN/m、合力距趾 0.75 m。局部掉落的石料為 8 kN/m，原本的作用線遠至 1.10 m。對趾取矩，剩餘自重的作用線距離為何？",
+    "options": [
+      "0.68 m",
+      "0.75 m",
+      "0.90 m",
+      "1.10 m"
+    ],
+    "answer": 0,
+    "solution": "剩餘力為 48−8=40 kN/m；原靜矩 48×0.75=36 kN·m/m，扣去流失分項 8×1.10=8.8 kN·m/m。新作用線為 27.2/40=0.68 m，向趾側移近。",
+    "explanation": "剩餘力為 48−8=40 kN/m；原靜矩 48×0.75=36 kN·m/m，扣去流失分項 8×1.10=8.8 kN·m/m。新作用線為 27.2/40=0.68 m，向趾側移近。",
+    "optionExplanations": [
+      "正確：總重量及一階矩都按流失位置扣減。",
+      "原合力線沒有扣除偏外的石料損失。",
+      "只減總重量，忘記扣流失分項的靜矩。",
+      "這是已流失材料原本的位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WisDOT Bridge Manual §14.8：石籠單位重及重力式擋牆",
+        "url": "https://trust.dot.state.wi.us/ftp/dtsd/structures/pub/BM%202019/ch-vol1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1957",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1957,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠重力牆的自重與斷面",
+    "question": "比較兩種乾填料：甲實體單位重 25 kN/m³、成籠空隙率 25%；乙實體單位重 28 kN/m³、成籠空隙率 35%。網重忽略，僅比較同毛體積的自重。哪種結果正確？",
+    "options": [
+      "甲 25、乙 28 kN/m³，乙較重",
+      "甲 6.25、乙 9.80 kN/m³，乙較重",
+      "甲 18.75、乙 21.00 kN/m³，乙較重",
+      "甲 18.75、乙 18.20 kN/m³，甲略重"
+    ],
+    "answer": 3,
+    "solution": "填料實體與孔隙共同占毛體積，乾籠單位重是實體單位重乘以非空隙比例。甲得 25×0.75=18.75，乙得 28×0.65=18.20 kN/m³，填料密度較高的乙不一定讓整籠更重。",
+    "explanation": "填料實體與孔隙共同占毛體積，乾籠單位重是實體單位重乘以非空隙比例。甲得 25×0.75=18.75，乙得 28×0.65=18.20 kN/m³，填料密度較高的乙不一定讓整籠更重。",
+    "optionExplanations": [
+      "把顆粒本身的單位重當成整籠單位重。",
+      "乘的是空隙率而非實體比例。",
+      "錯讓乙沿用甲的空隙率。",
+      "正確：分別計入兩組不同的固體占比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WisDOT Bridge Manual §14.8：石籠單位重及重力式擋牆",
+        "url": "https://trust.dot.state.wi.us/ftp/dtsd/structures/pub/BM%202019/ch-vol1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1958",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1958,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠重力牆的自重與斷面",
+    "question": "某階梯狀石籠牆以牆趾為零。下層每米牆長重 24 kN/m，形心離牆趾 0.60 m；上層重 12 kN/m，形心離牆趾 0.90 m。自重合力離牆趾多少？",
+    "options": [
+      "0.80 m",
+      "1.50 m",
+      "0.70 m",
+      "0.75 m"
+    ],
+    "answer": 2,
+    "solution": "兩層合重為 36 kN/m，對趾的重量靜矩為 24×0.60+12×0.90=25.2 kN·m/m。作用線距離為 25.2/36=0.70 m。較重的下層會讓結果更靠近下層形心。",
+    "explanation": "兩層合重為 36 kN/m，對趾的重量靜矩為 24×0.60+12×0.90=25.2 kN·m/m。作用線距離為 25.2/36=0.70 m。較重的下層會讓結果更靠近下層形心。",
+    "optionExplanations": [
+      "把較大重量錯配到較遠的上層。",
+      "將兩座標相加但未按合力加權。",
+      "正確：使用各層重量比例而非高度本身。",
+      "只是兩位置的等權平均。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NYSDOT Geotechnical Design Manual Ch.17：石籠重力牆與整體穩定",
+        "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/geotechnical-engineering-bureau/geotech-eng-repository/GDM_Ch-17_Abuts_Ret_Walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1959",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1959,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠重力牆的自重與斷面",
+    "question": "一片示範石籠牆單位長重量分別是牆頭段 20 kN/m、牆尾段 35 kN/m。牆頭長 2 m、牆尾長 4 m，忽略端部搭接及其他構件。總自重多少？",
+    "options": [
+      "210 kN",
+      "180 kN",
+      "55 kN",
+      "165 kN"
+    ],
+    "answer": 1,
+    "solution": "因兩段實際牆長不同，先將各段每米重量乘本段長度：牆頭 20×2=40 kN，牆尾 35×4=140 kN，加總 180 kN。不能將每米重量先不加權平均後乘全長。",
+    "explanation": "因兩段實際牆長不同，先將各段每米重量乘本段長度：牆頭 20×2=40 kN，牆尾 35×4=140 kN，加總 180 kN。不能將每米重量先不加權平均後乘全長。",
+    "optionExplanations": [
+      "全長皆視為較重的 35 kN/m。",
+      "正確：逐段換成相應總重後相加。",
+      "相加的是每米重量，不是總重量。",
+      "由兩段重量等權平均再乘 6 m，忽略牆尾較長。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WisDOT Bridge Manual §14.8：石籠單位重及重力式擋牆",
+        "url": "https://trust.dot.state.wi.us/ftp/dtsd/structures/pub/BM%202019/ch-vol1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1960",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1960,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠重力牆的自重與斷面",
+    "question": "課堂用等高矩形石籠牆較重的一側加一個垂直壓重 16 kN/m。提案甲放在距趾 0.30 m 處，乙放在距趾 1.10 m 處；相同方向向下且其他完全相同。關於僅此壓重的抗傾覆矩差異何者正確？",
+    "options": [
+      "乙多 12.8 kN·m/m",
+      "甲多 12.8 kN·m/m",
+      "兩者矩相同，因壓重一樣",
+      "乙多 22.4 kN·m/m"
+    ],
+    "answer": 0,
+    "solution": "以同一牆趾作參考，垂直力的力臂是水平距離。乙的力臂比甲長 0.80 m，故矩差為 16×0.80=12.8 kN·m/m；這只是壓重分項，不能代替整體穩定判定。",
+    "explanation": "以同一牆趾作參考，垂直力的力臂是水平距離。乙的力臂比甲長 0.80 m，故矩差為 16×0.80=12.8 kN·m/m；這只是壓重分項，不能代替整體穩定判定。",
+    "optionExplanations": [
+      "正確：同重不同作用線，用力臂差算矩差。",
+      "方向顛倒，較遠側的壓重提供較大力矩。",
+      "力相同不代表其作用線或力矩相同。",
+      "把兩個力臂相加，而非求差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NYSDOT Geotechnical Design Manual Ch.17：石籠重力牆與整體穩定",
+        "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/geotechnical-engineering-bureau/geotech-eng-repository/GDM_Ch-17_Abuts_Ret_Walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1961",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1961,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠重力牆的自重與斷面",
+    "question": "假想模型乾石籠的外框尺寸不變，一段局部網破造成石材流失、空隙增加。只問為何不能把此區重量持續當成原本填密的值？",
+    "options": [
+      "石材散失後自重會增加，因孔隙較多",
+      "石材重量在被網籠包住時始終與空隙無關",
+      "外框未變並不保證實體石材體積未減少",
+      "外框一樣便一定維持原自重"
+    ],
+    "answer": 2,
+    "solution": "乾石籠的自重由仍然存在的實體材料提供，不是由其最外輪廓決定。石材流失可能減少重量並改變分布，即使外框暫時不塌，也不能把當前狀態當成原填充狀態。",
+    "explanation": "乾石籠的自重由仍然存在的實體材料提供，不是由其最外輪廓決定。石材流失可能減少重量並改變分布，即使外框暫時不塌，也不能把當前狀態當成原填充狀態。",
+    "optionExplanations": [
+      "題設忽略孔隙水，增加孔隙不會補回石重。",
+      "實體體積比例正會影響單位毛體積的自重。",
+      "正確：將外部尺寸與填料數量這兩個資料分開。",
+      "網體輪廓不是原石重仍存在的證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WisDOT Bridge Manual §14.8：石籠單位重及重力式擋牆",
+        "url": "https://trust.dot.state.wi.us/ftp/dtsd/structures/pub/BM%202019/ch-vol1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1962",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1962,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠重力牆的自重與斷面",
+    "question": "某分層石籠模型名義底寬 2.0 m。在試驗檯上觀察因墊層局部凹陷，只在牆趾一側 1.20 m 壓合。用來把向上反力換成已接觸面積上的平均壓力，哪個寬度合理？",
+    "options": [
+      "2.00 m 的外包全寬",
+      "0.80 m 的開離區",
+      "一律各以 1.00 m 作半寬",
+      "1.20 m 的已接觸區"
+    ],
+    "answer": 3,
+    "solution": "在題給的單側接觸試驗中，沒有貼合的區域不會提供所述接觸反力。若求已接觸面的平均壓力，分母只取牆長乘作用寬 1.20 m；這仍不是最大局部壓力。",
+    "explanation": "在題給的單側接觸試驗中，沒有貼合的區域不會提供所述接觸反力。若求已接觸面的平均壓力，分母只取牆長乘作用寬 1.20 m；這仍不是最大局部壓力。",
+    "optionExplanations": [
+      "以未傳力區一起平均，改變題目要的量。",
+      "開離區不能作受壓面積分母。",
+      "沒有資料要求按半寬均分。",
+      "正確：用真正接受壓合的區域定義平均。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NYSDOT Geotechnical Design Manual Ch.17：石籠重力牆與整體穩定",
+        "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/geotechnical-engineering-bureau/geotech-eng-repository/GDM_Ch-17_Abuts_Ret_Walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1963",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1963,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠牆外部平衡的分項",
+    "question": "教學石籠牆底面淨豎向反力為 45 kN/m，題設滑動介面摩擦係數 0.50，另不計黏聚及被動土壓。僅底面名義摩擦抗力多少？",
+    "options": [
+      "22.5 kN/m",
+      "45.0 kN/m",
+      "90.0 kN/m",
+      "0.50 kN/m"
+    ],
+    "answer": 0,
+    "solution": "摩擦抗力按題給模型為摩擦係數乘接觸面的有效法向力，0.50×45=22.5 kN/m。值只代表指定分項，尚未與水平需求、其他模式或適用安全標準比較。",
+    "explanation": "摩擦抗力按題給模型為摩擦係數乘接觸面的有效法向力，0.50×45=22.5 kN/m。值只代表指定分項，尚未與水平需求、其他模式或適用安全標準比較。",
+    "optionExplanations": [
+      "正確：以無因次摩擦係數乘底面有效法向反力。",
+      "直接採用完整法向力，漏乘摩擦係數。",
+      "誤把摩擦係數放在分母。",
+      "係數自己不能作抗力大小。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NYSDOT Geotechnical Design Manual Ch.17：石籠重力牆與整體穩定",
+        "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/geotechnical-engineering-bureau/geotech-eng-repository/GDM_Ch-17_Abuts_Ret_Walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1964",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1964,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠牆外部平衡的分項",
+    "question": "兩個教具工況的石籠牆淨底部豎力分別為甲 50 kN/m、乙 40 kN/m。在這兩個獨立工況中，題定底面摩擦係數分別為 0.40、0.55，且只比較底部摩擦作用。何者較大、差多少？",
+    "options": [
+      "甲較大 10 kN/m",
+      "乙較大 0.15 kN/m",
+      "兩者相同",
+      "乙較大 2 kN/m"
+    ],
+    "answer": 3,
+    "solution": "分別用各工況的有效法向力與係數。甲得 50×0.40=20 kN/m，乙得 40×0.55=22 kN/m；雖然乙的法向力較小，配對的係數較大，使名義摩擦多出 2 kN/m。",
+    "explanation": "分別用各工況的有效法向力與係數。甲得 50×0.40=20 kN/m，乙得 40×0.55=22 kN/m；雖然乙的法向力較小，配對的係數較大，使名義摩擦多出 2 kN/m。",
+    "optionExplanations": [
+      "這只比較法向力，而非底面摩擦力。",
+      "是摩擦係數差，不是兩抗力之差。",
+      "兩個乘積為 20 與 22 kN/m，不等。",
+      "正確：在各自工況內正確配對兩個因數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NYSDOT Geotechnical Design Manual Ch.17：石籠重力牆與整體穩定",
+        "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/geotechnical-engineering-bureau/geotech-eng-repository/GDM_Ch-17_Abuts_Ret_Walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1965",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1965,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠牆外部平衡的分項",
+    "question": "某石籠牆示範剖面背側同時有兩筆水平作用：一筆 20 kN/m 作用於底部以上 0.60 m，另一筆 10 kN/m 在 1.60 m 高，方向相同。以牆趾取總轉矩大小多少？",
+    "options": [
+      "12 kN·m/m",
+      "28 kN·m/m",
+      "30 kN·m/m",
+      "33 kN·m/m"
+    ],
+    "answer": 1,
+    "solution": "兩筆力雖同方向，但作用高度不同，須分別取矩。底部以上的力臂分別 0.60、1.60 m，因此 20×0.60+10×1.60=28 kN·m/m。總力的數字不等於總矩。",
+    "explanation": "兩筆力雖同方向，但作用高度不同，須分別取矩。底部以上的力臂分別 0.60、1.60 m，因此 20×0.60+10×1.60=28 kN·m/m。總力的數字不等於總矩。",
+    "optionExplanations": [
+      "只有較低的一筆力貢獻的力矩。",
+      "正確：用各幅力的不同作用高度算靜矩。",
+      "這是同方向水平力的合計。",
+      "用兩作用高度等權平均後乘總力，忽略不同力值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NYSDOT Geotechnical Design Manual Ch.17：石籠重力牆與整體穩定",
+        "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/geotechnical-engineering-bureau/geotech-eng-repository/GDM_Ch-17_Abuts_Ret_Walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1966",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1966,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠牆外部平衡的分項",
+    "question": "同一教學石籠牆已知牆背作用的水平合力，位置由離底 0.80 m 移到 1.20 m，大小不改變；牆重與底面模型暫固定。只從自由體看，哪些需求會有何變化？",
+    "options": [
+      "水平合力變小，力矩一定不變",
+      "水平合力增加，但矩不會隨高度變化",
+      "水平合力需求不變，但對牆趾的傾覆矩增加",
+      "水平合力與傾覆矩都下降"
+    ],
+    "answer": 2,
+    "solution": "以相同牆趾為基準，水平力大小固定，所以水平平衡所需的總反力不變；作用高度提高，對牆趾的力臂加長，傾覆矩變大。需分開核對力與力矩兩組條件。",
+    "explanation": "以相同牆趾為基準，水平力大小固定，所以水平平衡所需的總反力不變；作用高度提高，對牆趾的力臂加長，傾覆矩變大。需分開核對力與力矩兩組條件。",
+    "optionExplanations": [
+      "同樣的水平力不會因位置移動而變小。",
+      "力大小未變，而且矩確實隨力臂更改。",
+      "正確：保持力不變並反映增加的力臂。",
+      "力固定且作用高度提高，不能有這個結論。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NYSDOT Geotechnical Design Manual Ch.17：石籠重力牆與整體穩定",
+        "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/geotechnical-engineering-bureau/geotech-eng-repository/GDM_Ch-17_Abuts_Ret_Walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1967",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1967,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠牆外部平衡的分項",
+    "question": "假想牆背原有既定水平土壓對趾矩 17 kN·m/m。局部積水工況另帶來同向水壓合力 8 kN/m，其作用線離底 0.55 m。題設其他量保持原值，只問合計對趾矩。",
+    "options": [
+      "25.0 kN·m/m",
+      "17.0 kN·m/m",
+      "12.6 kN·m/m",
+      "21.4 kN·m/m"
+    ],
+    "answer": 3,
+    "solution": "指定水壓與原有土壓轉矩同向，因此應加上新增分項 8×0.55=4.4 kN·m/m，合計 21.4 kN·m/m。本題把原土壓固定作示範，不表示真實積水只能影響這一項。",
+    "explanation": "指定水壓與原有土壓轉矩同向，因此應加上新增分項 8×0.55=4.4 kN·m/m，合計 21.4 kN·m/m。本題把原土壓固定作示範，不表示真實積水只能影響這一項。",
+    "optionExplanations": [
+      "將 8 kN/m 的力直接當成力矩加上。",
+      "忽略新加入的水壓分項。",
+      "將同方向的水平作用錯扣。",
+      "正確：先將新水壓換為同參考點的力矩再加總。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NYSDOT Geotechnical Design Manual Ch.17：石籠重力牆與整體穩定",
+        "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/geotechnical-engineering-bureau/geotech-eng-repository/GDM_Ch-17_Abuts_Ret_Walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1968",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1968,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠牆外部平衡的分項",
+    "question": "某石籠牆教具確認不會整團水平滑動。若仍擔心連同牆後坡體沿較深曲面一起滑走，原本的證據能否排除該情形？",
+    "options": [
+      "不能，但無需任何地盤資料即可給出整體滑動荷載",
+      "不能，牆底界面滑動與更大範圍的地盤變形是兩種不同模式",
+      "能，只要牆底不滑，全坡體絕不可能移動",
+      "能，因石籠是透水構造就沒有坡體滑動模式"
+    ],
+    "answer": 1,
+    "solution": "牆底局部滑動針對一個接觸界面；更深的地盤破壞面可穿過牆基及回填的更大範圍。兩種平衡都涉及支承和土壤，但由不同自由體控制，不能用一個試驗結論互相代替。",
+    "explanation": "牆底局部滑動針對一個接觸界面；更深的地盤破壞面可穿過牆基及回填的更大範圍。兩種平衡都涉及支承和土壤，但由不同自由體控制，不能用一個試驗結論互相代替。",
+    "optionExplanations": [
+      "要檢核更深的滑面仍須地層及荷載資料。",
+      "正確：區分局部界面和坡體工況的範圍。",
+      "底面證據不足以約束深部滑面。",
+      "透水與整體地盤是否穩定無必然等同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NYSDOT Geotechnical Design Manual Ch.17：石籠重力牆與整體穩定",
+        "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/geotechnical-engineering-bureau/geotech-eng-repository/GDM_Ch-17_Abuts_Ret_Walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1969",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1969,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠牆外部平衡的分項",
+    "question": "用水槽演示石籠牆背排水失效。不積水的舊反力表只含被確認的土壓；後續測得堵塞區的水頭升高。若尚未重算整體工況，何種處置最合理？",
+    "options": [
+      "只用牆體自重增加來代表所有水平水壓",
+      "將舊表中的土側反力整列歸零即可",
+      "另外辨識水壓及水位分布，不能直接聲稱舊土壓已涵蓋新積水",
+      "石籠石料有孔隙，因此結構背後任何積水都不產生壓力"
+    ],
+    "answer": 2,
+    "solution": "石籠透水不代表整個回填與出水路徑在所有情況都通暢。若排水受阻，水頭上升會改變水平水壓，也可能間接影響土壓及有效接觸，故模型需以新水位及邊界檢視。",
+    "explanation": "石籠透水不代表整個回填與出水路徑在所有情況都通暢。若排水受阻，水頭上升會改變水平水壓，也可能間接影響土壓及有效接觸，故模型需以新水位及邊界檢視。",
+    "optionExplanations": [
+      "水平水壓不能以只增垂直重量替代。",
+      "土側荷載不會因積水自動消失。",
+      "正確：使載重模型反映具證據的堵塞工況。",
+      "孔隙存在並不代表沒有阻塞或壓頭。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NYSDOT Geotechnical Design Manual Ch.17：石籠重力牆與整體穩定",
+        "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/geotechnical-engineering-bureau/geotech-eng-repository/GDM_Ch-17_Abuts_Ret_Walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1970",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1970,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠牆外部平衡的分項",
+    "question": "某分層石籠牆的底座未動，但上方兩層接縫在水平載重下相對錯動。對於將整面牆假設永遠為一塊剛體，哪項觀察最直接構成疑問？",
+    "options": [
+      "層間已有相對變位，層界及連接的實際傳力須獨立追查",
+      "底座沒有動就必證明各層都如整塊剛體",
+      "錯動代表構件完全沒有水平力",
+      "同一塊石樣目視堅硬便能消除相對變位"
+    ],
+    "answer": 0,
+    "solution": "剛體假定意味各局部不會有內部相對變形，但層間錯動就是實際的相對運動證據。只看底座是否位移不足以確認每層都協同；須檢查箱體與界面連接、剩餘剛度及實際載重。",
+    "explanation": "剛體假定意味各局部不會有內部相對變形，但層間錯動就是實際的相對運動證據。只看底座是否位移不足以確認每層都協同；須檢查箱體與界面連接、剩餘剛度及實際載重。",
+    "optionExplanations": [
+      "正確：直接找出剛體假定與量測現象的差異。",
+      "底面不動不會限制所有上層之間的相對運動。",
+      "相對變位反而可能與水平作用路徑相關。",
+      "石料硬度與箱間傳力不等同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WisDOT Bridge Manual §14.8：石籠單位重及重力式擋牆",
+        "url": "https://trust.dot.state.wi.us/ftp/dtsd/structures/pub/BM%202019/ch-vol1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1971",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1971,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠牆的組態與觀測證據",
+    "question": "課堂以兩塊石籠接縫示範拉壓作用。在一組循環推力試驗，接縫微張直到相對位移達控制點，之後才看到連結件開始受拉。何者適合建立這段模型？",
+    "options": [
+      "將接面視為不論開閉皆傳相同拉應力",
+      "接觸壓力與繫件張拉應分別依有無接觸及啟動位移建模",
+      "只依平均填石粒徑推斷繫件是否先受力",
+      "以底部支承的反力替代接縫張拉的量測"
+    ],
+    "answer": 1,
+    "solution": "接縫張開會使壓縮接觸消失，但有間隙的繫件也要在相對位移累積後才會受拉。模型應分開描述兩種施力條件；無底部整體滑移也不能掩蓋這段界面空行程。",
+    "explanation": "接縫張開會使壓縮接觸消失，但有間隙的繫件也要在相對位移累積後才會受拉。模型應分開描述兩種施力條件；無底部整體滑移也不能掩蓋這段界面空行程。",
+    "optionExplanations": [
+      "開口的接縫並不自動傳拉。",
+      "正確：區分方向、接觸與啟動位移可反映題設試驗。",
+      "粒徑不表示連結件的空行程。",
+      "地基反力和接縫件張力是不同量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NYSDOT Geotechnical Design Manual Ch.17：石籠重力牆與整體穩定",
+        "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/geotechnical-engineering-bureau/geotech-eng-repository/GDM_Ch-17_Abuts_Ret_Walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1972",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1972,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠牆的組態與觀測證據",
+    "question": "同一石籠透排水試件在出水口關閉與打開時，背側兩感測位置均取同一個標高。關閉時水頭高出感測位置 0.90 m，開啟並穩定後高出 0.30 m。取水單位重 10 kN/m³，只問同標高的靜水壓力減量。",
+    "options": [
+      "3 kPa",
+      "12 kPa",
+      "6 kPa",
+      "9 kPa"
+    ],
+    "answer": 2,
+    "solution": "在同一感測高程，使用相同的大氣表壓基準，壓力改變只由水面深度差產生。開啟後高度差減少 0.60 m，故靜壓減少 10×0.60=6 kPa；不能當成全牆的合力減量。",
+    "explanation": "在同一感測高程，使用相同的大氣表壓基準，壓力改變只由水面深度差產生。開啟後高度差減少 0.60 m，故靜壓減少 10×0.60=6 kPa；不能當成全牆的合力減量。",
+    "optionExplanations": [
+      "此為開啟穩定後的餘壓力。",
+      "將兩個正壓相加，並非取差。",
+      "正確：以同一標高的水頭差換算局部靜壓。",
+      "此為關閉時的原壓力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oregon DOT Geotechnical Design Manual：石籠界面、反濾與排水",
+        "url": "https://www.oregon.gov/odot/GeoEnvironmental/Docs_GeologyGeotech/GDM_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1973",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1973,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠牆的組態與觀測證據",
+    "question": "示範牆某一條籠室隔片在填石後鬆脫；外框沿總長仍看似完整。由於要辨認填石是否已縱向移動並降低某一段的填充重量，哪項觀測最適當？",
+    "options": [
+      "只量單整箱的最外長度",
+      "只看牆的最高點有沒有變",
+      "將原先全箱石料供貨重量視作各段目前的重量",
+      "分段核對隔片位置、填料高度及是否有沿籠體移料"
+    ],
+    "answer": 3,
+    "solution": "隔室失效可允許顆粒在籠內重新分布，即使籠體外輪廓暫時相同、總填料也未離開外箱。需分段記錄材料位置和填充狀態，不能從整個外框或總供貨量推出每段重量仍一致。",
+    "explanation": "隔室失效可允許顆粒在籠內重新分布，即使籠體外輪廓暫時相同、總填料也未離開外箱。需分段記錄材料位置和填充狀態，不能從整個外框或總供貨量推出每段重量仍一致。",
+    "optionExplanations": [
+      "外長不反映內部分隔及填料分布。",
+      "單一最高點不足以辨認某一區的減載。",
+      "總重量相同也可能重新分配到不同區。",
+      "正確：按控制區段檢查重配，而非只做整箱紀錄。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NYSDOT Geotechnical Design Manual Ch.17：石籠重力牆與整體穩定",
+        "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/geotechnical-engineering-bureau/geotech-eng-repository/GDM_Ch-17_Abuts_Ret_Walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1974",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1974,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠牆的組態與觀測證據",
+    "question": "某石籠牆的層間只接觸部分網籠，另有若干已確認仍有效的錨繫件。若模型要分辨滑力是由接觸摩擦或錨繫傳入，何項做法有辨識力？",
+    "options": [
+      "分列兩種路徑及各自啟動條件，避免把同一反力重算",
+      "兩個路徑總應分得完全相同的力",
+      "接觸一消失，所有已知錨繫也必同時無法作用",
+      "只將兩路徑的個別最大值相加，視作同時量測值"
+    ],
+    "answer": 0,
+    "solution": "接觸摩擦需存在法向壓合，連接件則依其實際受力方向、位移及連結狀態傳力。若以模型將兩者並列，要對照各自邊界和相容條件，不可用相同的反力重複代表兩個分項。",
+    "explanation": "接觸摩擦需存在法向壓合，連接件則依其實際受力方向、位移及連結狀態傳力。若以模型將兩者並列，要對照各自邊界和相容條件，不可用相同的反力重複代表兩個分項。",
+    "optionExplanations": [
+      "正確：依路徑各自的啟動條件核對受力資料。",
+      "缺少等剛度相容及傳力證據，不能逕稱等分。",
+      "兩路徑可有不同的啟動條件。",
+      "分項峰值不保證同時發生，不能當成同期測值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NYSDOT Geotechnical Design Manual Ch.17：石籠重力牆與整體穩定",
+        "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/geotechnical-engineering-bureau/geotech-eng-repository/GDM_Ch-17_Abuts_Ret_Walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1975",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1975,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠牆的組態與觀測證據",
+    "question": "牆背反濾與底部出水口完工後，現場只有「排出水量」的數據，沒有出水混濁度、細粒沉積或牆背局部空洞紀錄。下列哪個宣稱無法單靠排水量支持？",
+    "options": [
+      "出水口在觀測期間出現液體外流",
+      "還需另看土粒保留的對應資料",
+      "排水時細粒一定沒有流失，回填也不可能出現內部侵蝕",
+      "已有一組指定期間的排出水量"
+    ],
+    "answer": 2,
+    "solution": "出水量只能表明特定位置與期間的流量，不能說明水中有沒有夾帶土粒，也不能排除內部沖刷或背填局部空洞。是否保留細粒需要不同量測或觀察來判斷。",
+    "explanation": "出水量只能表明特定位置與期間的流量，不能說明水中有沒有夾帶土粒，也不能排除內部沖刷或背填局部空洞。是否保留細粒需要不同量測或觀察來判斷。",
+    "optionExplanations": [
+      "排出液體可由排水量記錄支持。",
+      "這是基於資料缺口的合理程序，而不是過度結論。",
+      "正確：這一結論跨出了流量測試能證實的範圍。",
+      "有排水量記錄，可以支持這個狹義事實。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oregon DOT Geotechnical Design Manual：石籠界面、反濾與排水",
+        "url": "https://www.oregon.gov/odot/GeoEnvironmental/Docs_GeologyGeotech/GDM_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1976",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1976,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠牆的組態與觀測證據",
+    "question": "石籠護坡教具在牆趾附近新增一個人工凹坑。開挖後頂面的標高還與原基準一樣，設計者便說支承反力分布也一定不變。何項最適當？",
+    "options": [
+      "只要牆頂標高沒改，不論底部被挖多少都不影響反力",
+      "底部凹坑在模型中會自動用牆自重填回",
+      "頂面沒有運動即表示牆趾的土壓為零",
+      "應核對趾部接觸、凹坑位置及底面受力，頂高相同不能自行證明支承不變"
+    ],
+    "answer": 3,
+    "solution": "牆趾附近的支承可能因地下局部缺失先發生變化，即使目前表面量測仍未看出位移。要判斷受力需查接觸條件和可用承載區，並視需要持續追蹤變形，不可用單一頂高替代。",
+    "explanation": "牆趾附近的支承可能因地下局部缺失先發生變化，即使目前表面量測仍未看出位移。要判斷受力需查接觸條件和可用承載區，並視需要持續追蹤變形，不可用單一頂高替代。",
+    "optionExplanations": [
+      "現況標高暫時不變不代表不會重新分配。",
+      "自重不能補回被移走的底土材料。",
+      "頂面位移和土壓並非可直接互推的兩個數。",
+      "正確：先確認反力能否在原作用區內傳入地盤。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NYSDOT Geotechnical Design Manual Ch.17：石籠重力牆與整體穩定",
+        "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/geotechnical-engineering-bureau/geotech-eng-repository/GDM_Ch-17_Abuts_Ret_Walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1977",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1977,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠牆的組態與觀測證據",
+    "question": "一座模型牆由三層獨立的石籠組成，只有最下層側面壓力可由牆趾測力盤核對。若分析要看「上層與中層接面」的切向作用，切自由體時哪個做法合適？",
+    "options": [
+      "隔離接面以上的部分，列入作用在該自由體上的外力與接面反力",
+      "直接照抄整體牆底的總剪力，因任何截面的剪力都一樣",
+      "辦法只是把牆底剪力除以三層",
+      "只列全牆重量，忽略上層實際水平作用"
+    ],
+    "answer": 0,
+    "solution": "不同截面切出的自由體所包住的外作用不一樣。上部兩層以下的力不應無條件全部套入指定接面；應按欲隔離部分的範圍，列出實際作用並以局部平衡求接面傳力。",
+    "explanation": "不同截面切出的自由體所包住的外作用不一樣。上部兩層以下的力不應無條件全部套入指定接面；應按欲隔離部分的範圍，列出實際作用並以局部平衡求接面傳力。",
+    "optionExplanations": [
+      "正確：用接面所在自由體的外力與邊界定義求解。",
+      "整體底座的剪力包括接面以下作用，未必相同。",
+      "層數不提供剪力均分的證據。",
+      "若目的問水平切向作用，水平外力不可忽略。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NYSDOT Geotechnical Design Manual Ch.17：石籠重力牆與整體穩定",
+        "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/geotechnical-engineering-bureau/geotech-eng-repository/GDM_Ch-17_Abuts_Ret_Walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1978",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1978,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "石籠牆的組態與觀測證據",
+    "question": "石籠牆的研究要比較兩個層間繫件在相同加載過程下的滑動–反力。現有相片只證實其有無上漆。哪一組新資料能直接回答研究量？",
+    "options": [
+      "石籠填料供貨重量表，不保留任何測力歷程",
+      "各界面兩側相對位移的有序讀值及相應反力",
+      "兩塊相片的平均亮度與色標",
+      "整面牆的名義箱數與最大高度"
+    ],
+    "answer": 1,
+    "solution": "滑動–反力曲線不是外觀驗收量。每個量測階段需要把同一界面兩側位移差和對應的受力一起紀錄，才能比較曲線、啟動點和剛度，而不被整體平移或發生時序混淆。",
+    "explanation": "滑動–反力曲線不是外觀驗收量。每個量測階段需要把同一界面兩側位移差和對應的受力一起紀錄，才能比較曲線、啟動點和剛度，而不被整體平移或發生時序混淆。",
+    "optionExplanations": [
+      "供貨重量不含接件隨荷載的運動及反力。",
+      "正確：以對應時間、位置與受力配對直接形成曲線。",
+      "相片亮度不是力或相對位移。",
+      "箱數和高度無法產生完整荷載–變形資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NYSDOT Geotechnical Design Manual Ch.17：石籠重力牆與整體穩定",
+        "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/geotechnical-engineering-bureau/geotech-eng-repository/GDM_Ch-17_Abuts_Ret_Walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
