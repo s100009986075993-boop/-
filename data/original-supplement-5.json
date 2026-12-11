@@ -7818,5 +7818,3901 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2620",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2620,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯製造與裝配查驗",
+    "question": "預製鋼槽盤樓梯廠送來的製造圖完全複印建築合約圖，沒有梯桁尺寸、板槽折形或焊接接點。應如何審查？",
+    "options": [
+      "退回補成可供製造及安裝的詳圖",
+      "只要圖框相同就可批准",
+      "焊接位置由安裝工自行猜測",
+      "將合約平面放大印就能替代"
+    ],
+    "answer": 0,
+    "solution": "合約圖表達設計意圖，製造圖則要把梯桁、槽盤及接頭轉成可加工和可查驗的資料。缺了構件尺寸、折形和連接資訊，照圖無法確定工廠製作與現場裝配應如何銜接；放大原版並不會提供漏掉的資料。",
+    "explanation": "合約圖表達設計意圖，製造圖則要把梯桁、槽盤及接頭轉成可加工和可查驗的資料。缺了構件尺寸、折形和連接資訊，照圖無法確定工廠製作與現場裝配應如何銜接；放大原版並不會提供漏掉的資料。",
+    "optionExplanations": [
+      "正確：查驗製造圖應有的深度",
+      "相同圖框不代表內容足夠",
+      "不應把技術決定交現場猜",
+      "列印比例不會創造詳圖"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：製造詳圖與品管、工廠組裝",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2621",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2621,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯製造與裝配查驗",
+    "question": "預製鋼槽盤樓梯製造圖為避讓某鋼梁而修改原接頭，承包商改好但未在圖上提示。最合適的送審處理？",
+    "options": [
+      "未畫雲形之前就依新版加工",
+      "明確標示偏離原圖的位置並說明理由，核准後才製作",
+      "擅改後只在牆上貼通知",
+      "只調整製造圖頁數"
+    ],
+    "answer": 1,
+    "solution": "製造圖應使審查者明確看到與合約圖不同的部分，而不只是交出一份沒有註明差異的新圖。接頭改動可能牽涉承托構件及鄰近界面，應指明位置和理由、取得核准，再回到圖號和版次可追溯的生產安排。",
+    "explanation": "製造圖應使審查者明確看到與合約圖不同的部分，而不只是交出一份沒有註明差異的新圖。接頭改動可能牽涉承托構件及鄰近界面，應指明位置和理由、取得核准，再回到圖號和版次可追溯的生產安排。",
+    "optionExplanations": [
+      "未核准不應先行製造",
+      "正確：符合差異揭露及核准流程",
+      "通知未取代設計同意",
+      "頁數看不出接頭改動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：製造詳圖與品管、工廠組裝",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2622",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2622,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯製造與裝配查驗",
+    "question": "鋼槽盤樓梯接到現澆混凝土，製造圖有梯桁節點但缺埋件定位樣板。現場混凝土尚未澆置。哪項工作應先完成？",
+    "options": [
+      "先澆，之後按出貨位置決定預埋件",
+      "只確認鋼板出廠色號",
+      "核對埋板定位圖及樣板與樓梯支接座標後再埋設",
+      "把支承板改設在室內飾面上"
+    ],
+    "answer": 2,
+    "solution": "澆置前是確認預埋件位置且仍可修正的階段。梯桁詳圖只能說明鋼件接法，還要有埋件定位、樣板和建築基準對應，才能確保混凝土工項與鋼梯安裝互相符合；不能事後以鋼件已運到來回推原預埋座標。",
+    "explanation": "澆置前是確認預埋件位置且仍可修正的階段。梯桁詳圖只能說明鋼件接法，還要有埋件定位、樣板和建築基準對應，才能確保混凝土工項與鋼梯安裝互相符合；不能事後以鋼件已運到來回推原預埋座標。",
+    "optionExplanations": [
+      "已錯過預埋控制時點",
+      "色號不表達位置",
+      "正確：澆置前協調兩工項的位置",
+      "飾面不能默認作承托體"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：製造詳圖與品管、工廠組裝",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2623",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2623,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯製造與裝配查驗",
+    "question": "兩座外形相同的製造鋼梯為運輸拆成多段，落地時沒有保留工廠預組的段號。如何恢復可控安裝？",
+    "options": [
+      "全部依現場手感配對",
+      "每段長度相近則可隨意互換",
+      "將未標構件統一給同一編號",
+      "先按製造圖識別樓層、方向和配對段，再重建裝配標示"
+    ],
+    "answer": 3,
+    "solution": "工廠能預組的部位應先配合確認，運輸拆卸後仍需可靠辨別回裝關係。兩段看似相同並不證明接孔、標高和承托相同；應以圖號、樓層、接口等資料逐件辨識，再在可追溯狀態下恢復裝配。",
+    "explanation": "工廠能預組的部位應先配合確認，運輸拆卸後仍需可靠辨別回裝關係。兩段看似相同並不證明接孔、標高和承托相同；應以圖號、樓層、接口等資料逐件辨識，再在可追溯狀態下恢復裝配。",
+    "optionExplanations": [
+      "試湊可能錯配",
+      "名義長度不能證明接頭幾何",
+      "同號反而失去識別",
+      "正確：恢復工廠預組對照"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：製造詳圖與品管、工廠組裝",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2624",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2624,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯製造與裝配查驗",
+    "question": "預製鋼槽盤梯製造商的標準明細有起步豎板、中段踏面和頂步豎板。採購把它們全部列成中段同料。首先要補什麼？",
+    "options": [
+      "分開核對首、中、末步形狀與樓板界面",
+      "只多加中段踏板數量",
+      "將頂步和首步任意對調",
+      "用通用灰色油漆區分三者功能"
+    ],
+    "answer": 0,
+    "solution": "鋼梯最先及最後的槽盤與樓板或平台有特定的接續形狀，中段反覆盤件則服務標準步距。料表應逐段比對起步、標準踏步和頂步的零件圖，避免名義數量對了卻在兩個端部都沒有正確的接續型件。",
+    "explanation": "鋼梯最先及最後的槽盤與樓板或平台有特定的接續形狀，中段反覆盤件則服務標準步距。料表應逐段比對起步、標準踏步和頂步的零件圖，避免名義數量對了卻在兩個端部都沒有正確的接續型件。",
+    "optionExplanations": [
+      "正確：針對三類實際接口分料",
+      "數量增加不能補端部型件",
+      "端部方向與形狀可能不同",
+      "配色無法解決缺件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "National Stair Products 鋼梯踏板與槽盤原廠構造用途及型錄",
+        "url": "https://nationalstair.com/metal-stair-treads-pans/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2625",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2625,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯製造與裝配查驗",
+    "question": "UFGS 示範的鋼槽盤樓梯由梯桁、用於踏步盤的承托角件、踏步槽盤與平台框架構成。樣板只有槽盤夾在梯桁中間，沒有圖定承托角件。該如何判定？",
+    "options": [
+      "只要槽盤寬度足便放行",
+      "核對梯桁與槽盤間的圖定承托及連接件，不以外觀代替",
+      "把踏步填充材料當承托角件",
+      "表面有油漆就可免看支點"
+    ],
+    "answer": 1,
+    "solution": "在所採用的施工剖面，承托角件用以形成踏步槽盤與梯桁的結構銜接。看到槽盤坐在兩側之間並不證明已有承托，後灌填充也不會自動形成圖定的角件；需按核准剖面看是否存在且接裝到位。",
+    "explanation": "在所採用的施工剖面，承托角件用以形成踏步槽盤與梯桁的結構銜接。看到槽盤坐在兩側之間並不證明已有承托，後灌填充也不會自動形成圖定的角件；需按核准剖面看是否存在且接裝到位。",
+    "optionExplanations": [
+      "寬度與承托路徑不同",
+      "正確：查實盤與梯桁之間的界面",
+      "填充料不代替鋼承托件",
+      "塗裝不證明支承"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：槽盤、平台、保護與構件",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2626",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2626,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯製造與裝配查驗",
+    "question": "某工地採用 UFGS 編選後核准的鋼踏槽盤有普通結構鋼和鍍鋅結構鋼兩備選條文。本案只核准後者。到貨證明只列同厚未鍍鋅板，可怎麼處置？",
+    "options": [
+      "相同板厚就能互用",
+      "先刷同色油漆視為鍍鋅",
+      "核對核定的材料與鍍層要求，不以手冊同頁備選放行",
+      "由工班選擇喜好即可"
+    ],
+    "answer": 2,
+    "solution": "示範文件的方括號備選不是已經全部准許使用的選項。工程選定鍍鋅板時，厚度以外還要確認材料與所指定表面處理的相應證明；普通板若擬代替，應另提核准程序，而不能用外觀接近或同頁出現來視為合格。",
+    "explanation": "示範文件的方括號備選不是已經全部准許使用的選項。工程選定鍍鋅板時，厚度以外還要確認材料與所指定表面處理的相應證明；普通板若擬代替，應另提核准程序，而不能用外觀接近或同頁出現來視為合格。",
+    "optionExplanations": [
+      "僅吻合厚度一項",
+      "油漆不是所列的金屬鍍層",
+      "正確：依編選後的專案規格驗收",
+      "材料替代不是工班自行決定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：槽盤、平台、保護與構件",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2627",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2627,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯製造與裝配查驗",
+    "question": "鋼槽盤梯的外露梯桁末端是中空槽形，核准圖標有封閉終端件。製造圖列了一支開口梯桁但漏掉封件。需要怎麼辦？",
+    "options": [
+      "等填充混凝土順便流進去即可",
+      "把開口當排水孔一律保留",
+      "只轉動梯桁朝牆就算完成",
+      "依詳圖補查外露梯桁端部的封閉件"
+    ],
+    "answer": 3,
+    "solution": "示例對外露梯桁端部另有封閉要求，並非所有槽形鋼件端面都要露出。應在工廠或現場裝配前核對封件及其對應端位，不能用灌樓梯填料的作業或轉向藏住孔口代替圖定的終端構造。",
+    "explanation": "示例對外露梯桁端部另有封閉要求，並非所有槽形鋼件端面都要露出。應在工廠或現場裝配前核對封件及其對應端位，不能用灌樓梯填料的作業或轉向藏住孔口代替圖定的終端構造。",
+    "optionExplanations": [
+      "填料不應擅自流入梯桁",
+      "原圖是封端並非排水孔",
+      "視線遮蔽不是完成零件",
+      "正確：按核准型件完備外露端"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：槽盤、平台、保護與構件",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2628",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2628,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯製造與裝配查驗",
+    "question": "工程採通常鋼踏步槽盤鉚接至承托角件、平台槽盤焊在平台框架的核准詳圖。樣板把平台也改成踏步鉚接法。什麼是正確判定？",
+    "options": [
+      "依平台和踏步的各自詳圖檢查，非經核准不得交換接法",
+      "踏步鉚接可用，平台一律可用",
+      "只要兩處皆鋼料即可",
+      "把平台稱為大踏步就不用再核對"
+    ],
+    "answer": 0,
+    "solution": "踏步槽盤連到承托角件、平台槽盤連到平台框架，是不同受力與裝配界面。題設核准方法分別是鉚接和焊接，不可因同屬槽盤就整批套同一工序；應保留原圖或先取得替代接法的工程核准。",
+    "explanation": "踏步槽盤連到承托角件、平台槽盤連到平台框架，是不同受力與裝配界面。題設核准方法分別是鉚接和焊接，不可因同屬槽盤就整批套同一工序；應保留原圖或先取得替代接法的工程核准。",
+    "optionExplanations": [
+      "正確：按部位區分連接要求",
+      "不當類推不同位置",
+      "鋼材相同不代表接頭相同",
+      "換名不能變更構造"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：槽盤、平台、保護與構件",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2629",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2629,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯製造與裝配查驗",
+    "question": "沿梯桁側面有一段開口要切讓結構梁，本案樓梯製造圖已列出碰到的構件但未標切讓長度或位置。製造前宜補充什麼？",
+    "options": [
+      "只標需要小心二字",
+      "在製造細部明定核准的挖切形狀、尺寸及基準",
+      "先在現地切開一個大洞就可",
+      "按樓梯面漆色號決定切口"
+    ],
+    "answer": 1,
+    "solution": "梯桁切讓範圍會影響構件與相交物的實際配合。製造圖須能精確定位核准的切口，讓加工和現場檢查以同一尺寸基準作業；僅告知有衝突或先任意加大切口，不是完整的加工指示。",
+    "explanation": "梯桁切讓範圍會影響構件與相交物的實際配合。製造圖須能精確定位核准的切口，讓加工和現場檢查以同一尺寸基準作業；僅告知有衝突或先任意加大切口，不是完整的加工指示。",
+    "optionExplanations": [
+      "文字提示未提供工廠尺寸",
+      "正確：有可重現的加工位置依據",
+      "擅自擴切會改動核准部位",
+      "油漆不能推得切割尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：製造詳圖與品管、工廠組裝",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2630",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2630,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯製造與裝配查驗",
+    "question": "鋼梯製造圖某節點以 1:4 出圖，列印後量出紙面 22 mm，圖上正式標註卻是 90 mm。此時可否直接按比例下料 88 mm？",
+    "options": [
+      "能，比例尺一定優先",
+      "同時加工兩件當替代",
+      "不能，應以核准標註核對不一致處並請確認",
+      "按紙色決定是否縮印"
+    ],
+    "answer": 2,
+    "solution": "如果紙面按一比四換算，確是八十八毫米，但列印縮放和圖形繪製可能造成差值。製造查驗依核准尺寸標註及正確版次，發現尺寸和繪圖不一致要請確認；不能用尺量圖上幾何自行凌駕正式標註。",
+    "explanation": "如果紙面按一比四換算，確是八十八毫米，但列印縮放和圖形繪製可能造成差值。製造查驗依核准尺寸標註及正確版次，發現尺寸和繪圖不一致要請確認；不能用尺量圖上幾何自行凌駕正式標註。",
+    "optionExplanations": [
+      "比例受出圖環境影響",
+      "重做兩件不能釐清正確值",
+      "正確：確認核准尺寸及來源",
+      "紙色不能判讀列印比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：製造詳圖與品管、工廠組裝",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2631",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2631,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯製造與裝配查驗",
+    "question": "某預製鋼槽盤樓梯下單前，實測平台梁與圖定位差 35 mm。廠商擬在工廠按舊圖做完，到場再擴孔硬套。應如何回覆？",
+    "options": [
+      "預留擴孔即可省去各部複量",
+      "只改面層厚，不查梁及孔",
+      "鋼梯能搬到現場便可放行",
+      "先核對現地座標與承接修正方案，批准後再加工"
+    ],
+    "answer": 3,
+    "solution": "規範示例要求製造前做必要的現地量測，且固定孔不良對位可能是拒收原因。已知平台梁偏差時應先協調核准的接頭與尺寸，避免成品到場後用未審擴孔硬套，造成實際支接界面和原送審完全不同。",
+    "explanation": "規範示例要求製造前做必要的現地量測，且固定孔不良對位可能是拒收原因。已知平台梁偏差時應先協調核准的接頭與尺寸，避免成品到場後用未審擴孔硬套，造成實際支接界面和原送審完全不同。",
+    "optionExplanations": [
+      "非核准擴孔不是允收程序",
+      "改面層沒有改善結構支接",
+      "搬運可行不等於能按圖裝配",
+      "正確：在製造前校正界面資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：現場量測、裝配及塗層交接",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2632",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2632,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯製造與裝配查驗",
+    "question": "本案鋼槽盤踏步需澆築填料，同層另有菱紋鋼面步板作成品。供貨照片都呈金屬質感。下單要如何區分？",
+    "options": [
+      "依剖面核對作填充模槽或本身是可踩成品的板型",
+      "金屬件一律都要灌混凝土",
+      "率先到貨者一律當成品",
+      "只看兩者鋼色判斷"
+    ],
+    "answer": 0,
+    "solution": "槽盤接受設計填料後才形成指定踏步頂面；菱紋板型可按圖直接作成品的踏面。兩類產品在未裝時都可能呈鋼色，但工序和終面不同，提料時應對應專案剖面及製造型號而非供應順序。",
+    "explanation": "槽盤接受設計填料後才形成指定踏步頂面；菱紋板型可按圖直接作成品的踏面。兩類產品在未裝時都可能呈鋼色，但工序和終面不同，提料時應對應專案剖面及製造型號而非供應順序。",
+    "optionExplanations": [
+      "正確：用截面和用途區別",
+      "成品板不都需填料",
+      "到貨順序不是設計分類",
+      "同鋼色可有不同用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "National Stair Products 鋼梯踏板與槽盤原廠構造用途及型錄",
+        "url": "https://nationalstair.com/metal-stair-treads-pans/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2633",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2633,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯製造與裝配查驗",
+    "question": "某鋼槽盤完成面採由核准方案指定的預製獨立踏板，所用產品是平盤承托型。現場收到用於灌填的深盤，應如何辨認差異？",
+    "options": [
+      "兩者能掛在梯桁上就完全等效",
+      "依核准剖面和完工層次核對承預製踏板的平盤與填料深盤",
+      "以灌滿槽盤後的重量判斷",
+      "兩盤只差塗色，可直接交換"
+    ],
+    "answer": 1,
+    "solution": "產品系列可能同時提供承接預製完成踏板的平盤，及用來容納現地填充的成形槽。兩種板件所服務的完成層次、支承位置與深度不相同，應在採購及到料時對上核准剖面，不能因都能接梯桁就放行。",
+    "explanation": "產品系列可能同時提供承接預製完成踏板的平盤，及用來容納現地填充的成形槽。兩種板件所服務的完成層次、支承位置與深度不相同，應在採購及到料時對上核准剖面，不能因都能接梯桁就放行。",
+    "optionExplanations": [
+      "同一梯桁不保證步面配置一樣",
+      "正確：回到兩種踏步構造目的",
+      "重量不能驗底部幾何",
+      "兩者差異不是配色"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "National Stair Products 鋼梯踏板與槽盤原廠構造用途及型錄",
+        "url": "https://nationalstair.com/metal-stair-treads-pans/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2634",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2634,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯完成面及現場交接查驗",
+    "question": "鋼槽盤樓梯填充前要協調改成石材頂面，訂料單只有裸鋼踏步高程。最關鍵缺少哪一資訊？",
+    "options": [
+      "石材未切前色卡的紙張大小",
+      "鋼板所在國家的時區",
+      "各踏步完成面、石材與濕作料的層厚及對應盤深",
+      "成品牆面容易清潔的顏色"
+    ],
+    "answer": 2,
+    "solution": "裸鋼槽盤高程不是使用者踏到的完成面。改用石材時，應一起查石材、固定或填充層的厚度以及金屬盤頂和平台完成面的關係，從剖面分配深度；只看裸鋼尺寸可能在完工後造成第一級或最後一級不合。",
+    "explanation": "裸鋼槽盤高程不是使用者踏到的完成面。改用石材時，應一起查石材、固定或填充層的厚度以及金屬盤頂和平台完成面的關係，從剖面分配深度；只看裸鋼尺寸可能在完工後造成第一級或最後一級不合。",
+    "optionExplanations": [
+      "色卡大小不提供層次",
+      "時區不決定截面",
+      "正確：包含控制完工高程的所有層",
+      "牆色與踏步剖面無關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "National Stair Products 鋼梯踏板與槽盤原廠構造用途及型錄",
+        "url": "https://nationalstair.com/metal-stair-treads-pans/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2635",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2635,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯完成面及現場交接查驗",
+    "question": "一段金屬槽盤梯的底槽基準為 15.260 m，設計完成面須在 15.310 m，頂部石材和砂漿合計 22 mm，題設其下不含其他層。填充層所需厚度多少？",
+    "options": [
+      "22 mm",
+      "50 mm",
+      "72 mm",
+      "28 mm"
+    ],
+    "answer": 3,
+    "solution": "完成面高程減槽底高程為五十毫米的總構造深度，其中二十二毫米已分配給石材與砂漿，因此可分配給填充層的是二十八毫米。計算只是題設的層厚核對，施工仍須確認填料及其容許厚度符合核准剖面。",
+    "explanation": "完成面高程減槽底高程為五十毫米的總構造深度，其中二十二毫米已分配給石材與砂漿，因此可分配給填充層的是二十八毫米。計算只是題設的層厚核對，施工仍須確認填料及其容許厚度符合核准剖面。",
+    "optionExplanations": [
+      "這是上部合計厚度",
+      "是全部構造深度",
+      "多加一次上部厚度",
+      "正確：先求總深度再扣飾面層"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "National Stair Products 鋼梯踏板與槽盤原廠構造用途及型錄",
+        "url": "https://nationalstair.com/metal-stair-treads-pans/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2636",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2636,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯完成面及現場交接查驗",
+    "question": "某樓梯預製槽盤下單時已預留踏步面層，現場卻將上平台完成面抬高 8 mm，踏步不變。與完成梯級何處最直接相關？",
+    "options": [
+      "最後一級應以新平台完成面接續核對",
+      "只有樓梯長邊塗色受影響",
+      "所有中間級高度一定同樣增加 8 mm",
+      "只要槽盤都一樣，頂步不會變"
+    ],
+    "answer": 0,
+    "solution": "梯級實際踏高以相鄰兩個完成面為準。平台單獨加厚，與其直接相接的最末梯級高差先受影響，其餘中段完成面沒有在題中改變。施工應用最新完成剖面核對該終端接口，而不能沿用裸鋼相等的判斷。",
+    "explanation": "梯級實際踏高以相鄰兩個完成面為準。平台單獨加厚，與其直接相接的最末梯級高差先受影響，其餘中段完成面沒有在題中改變。施工應用最新完成剖面核對該終端接口，而不能沿用裸鋼相等的判斷。",
+    "optionExplanations": [
+      "正確：正確找出受改動的上端高程界面",
+      "塗色不是本題改動",
+      "中段不因單一平台加厚全都變化",
+      "槽盤相同不等於平台高程不變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "National Stair Products 鋼梯踏板與槽盤原廠構造用途及型錄",
+        "url": "https://nationalstair.com/metal-stair-treads-pans/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2637",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2637,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯完成面及現場交接查驗",
+    "question": "本案未含首末異形盤，標準踏步每片核准槽內填充體積為 0.012 m³。兩段各有 10 片，另一段有 8 片；不計耗損，標準踏步共需多少？",
+    "options": [
+      "0.240 m³",
+      "0.336 m³",
+      "0.120 m³",
+      "3.360 m³"
+    ],
+    "answer": 1,
+    "solution": "計算的範圍只有三段標準踏步，共有十加十加八，等於二十八片。以每片零點零一二立方公尺相乘，得零點三三六立方公尺；首末特殊盤、平台以及澆築耗損並不在這個估算內。",
+    "explanation": "計算的範圍只有三段標準踏步，共有十加十加八，等於二十八片。以每片零點零一二立方公尺相乘，得零點三三六立方公尺；首末特殊盤、平台以及澆築耗損並不在這個估算內。",
+    "optionExplanations": [
+      "只計了兩段各十片",
+      "正確：把三段標準盤片數正確加總",
+      "只計一段十片",
+      "小數點偏移十倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "National Stair Products 鋼梯踏板與槽盤原廠構造用途及型錄",
+        "url": "https://nationalstair.com/metal-stair-treads-pans/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2638",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2638,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯完成面及現場交接查驗",
+    "question": "鋼樓梯底面另有抹灰吊頂，核准剖面要求有附孔的鋼扣件供副骨架連接。金屬梯廠說梯桁已完成就不需預留扣件。怎樣核對？",
+    "options": [
+      "只看樓梯上面的填充厚",
+      "將抹灰附著於油漆即可",
+      "查梯下吊頂副骨架的專用扣件位置及與踏盤、平台界面",
+      "木色接近即可改用黏貼收藏線"
+    ],
+    "answer": 2,
+    "solution": "梯步和平台的承托用於樓梯本體，梯下抹灰另要透過核准扣件和副骨架連接。梯桁完成並不能證明吊頂設備已有固定位置，應在樓梯底部可見時確認附孔扣件、分布及支承責任，不可用油漆或抹灰本身承托。",
+    "explanation": "梯步和平台的承托用於樓梯本體，梯下抹灰另要透過核准扣件和副骨架連接。梯桁完成並不能證明吊頂設備已有固定位置，應在樓梯底部可見時確認附孔扣件、分布及支承責任，不可用油漆或抹灰本身承托。",
+    "optionExplanations": [
+      "上踏面不是吊頂連接",
+      "油漆不代替吊頂固定",
+      "正確：查核另工項的專用界面",
+      "顏色不能提供結構接合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：槽盤、平台、保護與構件",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2639",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2639,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯完成面及現場交接查驗",
+    "question": "鋼槽盤梯底抹灰扣件的中心距契約要求沿斜面量、上限 300 mm。相鄰中心水平投影 240 mm、高差 180 mm，以題設點位計算，判定如何？",
+    "options": [
+      "實距 240 mm，未到上限",
+      "實距 420 mm，超過上限",
+      "實距 60 mm，未到上限",
+      "實距 300 mm，恰在上限"
+    ],
+    "answer": 3,
+    "solution": "因契約看的是沿斜梯底面的中心距，而兩中心水平差及高差互相垂直，應取平方和開根號。二百四十與一百八十形成三比四比五型的直角三角形，斜距正好三百毫米，等於本案的上限但未超過。",
+    "explanation": "因契約看的是沿斜梯底面的中心距，而兩中心水平差及高差互相垂直，應取平方和開根號。二百四十與一百八十形成三比四比五型的直角三角形，斜距正好三百毫米，等於本案的上限但未超過。",
+    "optionExplanations": [
+      "只量水平投影",
+      "把兩個互相垂直的量直接加總",
+      "把水平差與高度差直接相減",
+      "正確：用斜面實距與上限比較"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：槽盤、平台、保護與構件",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2640",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2640,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯完成面及現場交接查驗",
+    "question": "薄鋼槽盤梯的檢查紀錄指出，大面外露鋼上有軋印與凹痕，而已排定進廠塗面漆。最恰當的處理？",
+    "options": [
+      "依規範先判外露面缺陷，採核准修整後再清潔與塗裝",
+      "多加一道塗裝當整平",
+      "不查凹痕，因油漆色已批",
+      "先安裝，隱蔽後便可視為修好"
+    ],
+    "answer": 0,
+    "solution": "露在視線中的鋼面宜依施工規範修整應去除的製造痕及表面缺陷，再進行清理和表面處理。塗裝只是後續保護與外觀工序，不能掩蓋需要由鋼材工項修正的底面狀況，應於施塗前留下辨識紀錄。",
+    "explanation": "露在視線中的鋼面宜依施工規範修整應去除的製造痕及表面缺陷，再進行清理和表面處理。塗裝只是後續保護與外觀工序，不能掩蓋需要由鋼材工項修正的底面狀況，應於施塗前留下辨識紀錄。",
+    "optionExplanations": [
+      "正確：工序順序與缺陷查驗相符",
+      "塗漆不等同修整鋼面",
+      "色票不驗凹痕狀況",
+      "遮蔽不會消除瑕疵"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：製造詳圖與品管、工廠組裝",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2641",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2641,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯完成面及現場交接查驗",
+    "question": "某鋼槽盤梯在契約明定普通工廠底漆，但同條款把日後埋入混凝土、現場焊接和指定高強螺栓接觸面列為例外。檢查怎麼做？",
+    "options": [
+      "只問工廠有無把全部都刷滿",
+      "依部位勾稽底漆範圍與例外遮留，不套一種表面要求",
+      "把例外視為全部鋼件不用防護",
+      "用同色薄膜遮住驗收即可"
+    ],
+    "answer": 1,
+    "solution": "工廠底漆條款的適用範圍由核准設計和接觸界面決定。有些指定混凝土或連接工作面需要另作處理，不能因整廠施工方便一律覆蓋。應查圖和說明分清要塗、例外及現場續作部位，避免兩個工項互相干擾。",
+    "explanation": "工廠底漆條款的適用範圍由核准設計和接觸界面決定。有些指定混凝土或連接工作面需要另作處理，不能因整廠施工方便一律覆蓋。應查圖和說明分清要塗、例外及現場續作部位，避免兩個工項互相干擾。",
+    "optionExplanations": [
+      "刷滿可能覆掉指定例外",
+      "正確：把防護要求與接合面配對",
+      "將部分例外錯推成通則",
+      "薄膜遮住無法驗證工序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：槽盤、平台、保護與構件",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2642",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2642,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯完成面及現場交接查驗",
+    "question": "某預製鋼槽盤梯核准熱浸鍍鋅，搬運划傷一段並在核准現地切端露出鋼底。承包商從室內塗料倉拿同灰面漆補。應怎麼處理？",
+    "options": [
+      "塗上同色即恢復鍍層",
+      "只記修色時間即可",
+      "按核准鍍層修補材料及工序處理損傷，不能看同色",
+      "把所有原有鍍層一併去掉"
+    ],
+    "answer": 2,
+    "solution": "鍍鋅鋼材的切端和摩擦處失去原表面，原規範示例要求依可用的鋅質修復材料或核准成品處理。一般同灰漆只可能外觀接近，不能據此判定防護已恢復；應記錄受損位置、實用修補材料與查驗結果。",
+    "explanation": "鍍鋅鋼材的切端和摩擦處失去原表面，原規範示例要求依可用的鋅質修復材料或核准成品處理。一般同灰漆只可能外觀接近，不能據此判定防護已恢復；應記錄受損位置、實用修補材料與查驗結果。",
+    "optionExplanations": [
+      "顏色不證明防護方式",
+      "欠缺材料和部位證據",
+      "正確：回到指定鍍層修補作法",
+      "未給出全面去除原鍍層的理由"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：槽盤、平台、保護與構件",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2643",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2643,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯完成面及現場交接查驗",
+    "question": "本案金屬樓梯安裝後，下包要交施工完成面。現場僅對原工廠未受損漆面複驗，未查現場焊好和磨擦處。應補哪些項目？",
+    "options": [
+      "只重看工廠色票",
+      "只查梯井牆面漏水",
+      "讓填充料覆住所有損傷",
+      "查現場焊接處、螺栓接點及受擦磨處的清理與修補"
+    ],
+    "answer": 3,
+    "solution": "工廠塗裝檢查不代表現場接頭與搬運損傷已補好。適用的示範工序要求安裝後處理現場焊接區、螺栓接點及擦傷處，宜分區對應圖面記錄清理與後續補塗，不能只由原漆面出廠時合格推論安裝完整。",
+    "explanation": "工廠塗裝檢查不代表現場接頭與搬運損傷已補好。適用的示範工序要求安裝後處理現場焊接區、螺栓接點及擦傷處，宜分區對應圖面記錄清理與後續補塗，不能只由原漆面出廠時合格推論安裝完整。",
+    "optionExplanations": [
+      "色票不是現場修復記錄",
+      "與本工項無直接對應",
+      "覆蓋不是按圖處理受損塗層",
+      "正確：能查真正在現場改變的部位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：現場量測、裝配及塗層交接",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2644",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2644,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯完成面及現場交接查驗",
+    "question": "題設鋼梯現場補漆契約採最小乾膜厚度 0.051 mm，交來濕膜規讀值 75 μm，沒有乾膜資料或換算條件。結果應如何判？",
+    "options": [
+      "先取得合約所需乾膜量測，不以濕膜數字直接比較",
+      "75 大於 51，所以必合格",
+      "0.051 小於 75，無需換單位",
+      "拿鄰近未補漆處厚度代替"
+    ],
+    "answer": 0,
+    "solution": "零點零五一毫米是五十一微米，但題目規定比較的是補漆乾燥後的乾膜厚度。濕膜會隨材料與乾燥過程變化，無換算依據時不能單憑七十五微米濕值放行；應依契約要求在實際補漆點取得乾膜證據。",
+    "explanation": "零點零五一毫米是五十一微米，但題目規定比較的是補漆乾燥後的乾膜厚度。濕膜會隨材料與乾燥過程變化，無換算依據時不能單憑七十五微米濕值放行；應依契約要求在實際補漆點取得乾膜證據。",
+    "optionExplanations": [
+      "正確：先取得正確狀態及部位的證據",
+      "比較了不同材料狀態的讀數",
+      "數字量綱和狀態均不能略過",
+      "原工廠面不表示現補面足厚"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：現場量測、裝配及塗層交接",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2645",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2645,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯完成面及現場交接查驗",
+    "question": "鋼槽盤樓梯將接到鋼平台，受託的連接設計送審已納入本案。交件只列連接荷載數值但沒標 ASD 或 LRFD。下一步？",
+    "options": [
+      "兩種方法的荷載可隨意互換",
+      "要求補設計荷載基準與核准的連接設計資料",
+      "按較亮的油漆面計荷載",
+      "不用留基準，只問有無兩顆螺絲"
+    ],
+    "answer": 1,
+    "solution": "連接荷載的數值需與使用的容許應力或荷載強度設計基準相配。若不說明是哪一個基準，審查者不能確認傳遞的數值與接頭計算屬同一體系。應先補送相應設計資料，不把接件數量或圖面外觀當成核定證據。",
+    "explanation": "連接荷載的數值需與使用的容許應力或荷載強度設計基準相配。若不說明是哪一個基準，審查者不能確認傳遞的數值與接頭計算屬同一體系。應先補送相應設計資料，不把接件數量或圖面外觀當成核定證據。",
+    "optionExplanations": [
+      "兩種基準的數值不能任意等同",
+      "正確：補上連接資料的解讀條件",
+      "塗裝無法提供力的基準",
+      "只數螺絲不表示設計資料齊全"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：製造詳圖與品管、工廠組裝",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2646",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2646,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯完成面及現場交接查驗",
+    "question": "某鋼槽盤梯核准的節點使用混凝土預埋件，供貨商拿相同尺寸的螺帽作通用替代。監造應查什麼？",
+    "options": [
+      "螺帽開口同尺寸即可",
+      "普遍配件越容易買越合格",
+      "按預埋件型式和其相配頭形、螺紋及圖定用途核對整組",
+      "只看混凝土澆置顏色是否近似"
+    ],
+    "answer": 2,
+    "solution": "預埋件可以是螺紋式、楔形或有槽的構造，選型會決定與其相接的頭形與螺接方式。相同扳手口徑或名義尺寸不足以證明可以成套配合，應回到該鋼梯核准的固定型式及製造圖，先識別配件再報驗。",
+    "explanation": "預埋件可以是螺紋式、楔形或有槽的構造，選型會決定與其相接的頭形與螺接方式。相同扳手口徑或名義尺寸不足以證明可以成套配合，應回到該鋼梯核准的固定型式及製造圖，先識別配件再報驗。",
+    "optionExplanations": [
+      "外部扳手口徑不能判斷配套",
+      "採購便利不證明適配",
+      "正確：檢查實際構件接口",
+      "混凝土色無關固定件型式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 05 51 00 金屬樓梯：槽盤、平台、保護與構件",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2051%2000.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2647",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2647,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼槽盤樓梯完成面及現場交接查驗",
+    "question": "兩段外觀一致的鋼槽盤梯在樓梯間有不同接點：一段固定於鋼梁，另一段接現澆混凝土埋件。竣工資料只用同一張「鋼梯已固定」遠照。最有效的追加材料是？",
+    "options": [
+      "再增加遠照張數",
+      "拿工廠材料證書取代所有現場接口",
+      "只量每段梯桁長度作接頭證明",
+      "依實際基材分開留節點位置、配套和可辨識的隱蔽查驗證據"
+    ],
+    "answer": 3,
+    "solution": "兩段的面貌相似不代表固定到同樣的基材，鋼梁接頭與埋件接口有各自構造與施工證據。應將細照及查驗資訊對應樓梯段號、接點位置和核准詳圖；只用遠照很難驗出整個接頭是依哪個方案完成。",
+    "explanation": "兩段的面貌相似不代表固定到同樣的基材，鋼梁接頭與埋件接口有各自構造與施工證據。應將細照及查驗資訊對應樓梯段號、接點位置和核准詳圖；只用遠照很難驗出整個接頭是依哪個方案完成。",
+    "optionExplanations": [
+      "仍不能辨識接頭構造",
+      "證明材料而非現地裝配",
+      "長度不能追溯實際固定方式",
+      "正確：把兩類承接條件分開證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Irwin Steel 混凝土框架內的鋼槽盤梯，埋件、鋼梯及平台原廠圖示",
+        "url": "https://www.irwinsteel.net/steel-stair-in-concrete-frame/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2116",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2116,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "辦公園區的季節蓄冷圖畫有冷、暖兩口井，地下水抽出流過隔離換熱器後回灌。它與密封地埋管換熱最關鍵的差別是什麼？",
+    "options": [
+      "前者抽取及回灌地下水，後者只在密封管內循環熱媒",
+      "地埋管必把地下水送到空調末端",
+      "兩者都需把地下水永遠排掉",
+      "前者靠在井內安裝電池儲能"
+    ],
+    "answer": 0,
+    "solution": "含水層蓄熱是在許可與地質條件下，利用抽灌地下水將熱量搬入或搬出地下儲區。密封地埋管則把循環液留在管內，透過管壁與地層換熱。兩者都可能有地面泵，但對地下水的直接作用不同。",
+    "explanation": "含水層蓄熱是在許可與地質條件下，利用抽灌地下水將熱量搬入或搬出地下儲區。密封地埋管則把循環液留在管內，透過管壁與地層換熱。兩者都可能有地面泵，但對地下水的直接作用不同。",
+    "optionExplanations": [
+      "正確：正確區分開放抽灌與密封循環",
+      "密封環路不需將地下水當作循環液",
+      "回灌是題目已給的設計流程",
+      "此處是熱儲存而非井內電化學儲存"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜地熱熱能儲存與含水層蓄熱",
+        "url": "https://www.energy.gov/hgeo/geothermal/geothermal-energy-storage"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2117",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2117,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "圖面標示含水層冷井及暖井。夏季以冷井供建物換熱降溫，按典型季節循環吸熱後的水去哪裡？",
+    "options": [
+      "原封不動回冷井以維持其最低溫",
+      "回注暖井以儲存升溫後的熱量",
+      "進入飲用水槽",
+      "只要冷房就一定放流"
+    ],
+    "answer": 1,
+    "solution": "夏季可抽冷井水吸收建物的熱，暖化的水回注暖井。冬季可採相反循環，利用暖儲區的熱並回補冷儲區。這種井別判斷是以題設典型雙井流程為基礎，不能直接拿來代替個案水文或許可審查。",
+    "explanation": "夏季可抽冷井水吸收建物的熱，暖化的水回注暖井。冬季可採相反循環，利用暖儲區的熱並回補冷儲區。這種井別判斷是以題設典型雙井流程為基礎，不能直接拿來代替個案水文或許可審查。",
+    "optionExplanations": [
+      "把升溫水回注冷井會混淆儲區目的",
+      "正確：與題設冷井取水及暖井蓄熱的方向一致",
+      "地下循環水不是生活給水",
+      "典型系統有回灌，不以永久放流為必需"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜含水層與鑽孔地下熱儲系統",
+        "url": "https://www.energy.gov/sites/default/files/2015/11/f27/fupwg_fall2015_hammock.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2118",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2118,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "冬季同一系統由暖井水供熱泵蒸發側；暖井水經熱交換後變冷。這股水在題設季節循環中合理的去向是？",
+    "options": [
+      "直接流經建築淋浴末端",
+      "排入雨水井不再計量",
+      "回注冷井，形成下一冷房季的冷儲區",
+      "把冷水再注入正在取熱的暖井頂部"
+    ],
+    "answer": 2,
+    "solution": "暖井抽出的水先將部分熱給建築側，出換熱器後水溫較低，於冷井回注有助建立後續可用冷儲量。兩側熱媒按圖隔離，地下水不因具有可用熱量就適合作為建築飲用或衛生用水。",
+    "explanation": "暖井抽出的水先將部分熱給建築側，出換熱器後水溫較低，於冷井回注有助建立後續可用冷儲量。兩側熱媒按圖隔離，地下水不因具有可用熱量就適合作為建築飲用或衛生用水。",
+    "optionExplanations": [
+      "建築用水和含水層循環水是不同系統",
+      "忽略回注亦未按題設季節流程",
+      "正確：較冷回注可建立冷儲區",
+      "把冷水混入暖井會削弱暖儲狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜含水層與鑽孔地下熱儲系統",
+        "url": "https://www.energy.gov/sites/default/files/2015/11/f27/fupwg_fall2015_hammock.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2119",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2119,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "某抽灌迴路流量 6 kg/s，供冷前冷井出水 12°C，過換熱器後 17°C。比熱 4.2 kJ/(kg·K)，忽略熱損。水側吸收熱率多少？",
+    "options": [
+      "24 kW",
+      "30 kW",
+      "71.4 kW",
+      "126 kW"
+    ],
+    "answer": 3,
+    "solution": "水側由 12°C 升到 17°C，代表吸收的熱量。質量流率乘比熱與 5 K 溫差為 6×4.2×5＝126 kW。若此截面與建物迴路間有旁通或泵熱，則建物端實際取得冷量還需另作平衡。",
+    "explanation": "水側由 12°C 升到 17°C，代表吸收的熱量。質量流率乘比熱與 5 K 溫差為 6×4.2×5＝126 kW。若此截面與建物迴路間有旁通或泵熱，則建物端實際取得冷量還需另作平衡。",
+    "optionExplanations": [
+      "未按三個題給變數相乘",
+      "少了比熱 4.2",
+      "使用單一溫度而非正確水溫差",
+      "正確：正確計入 5 K 溫升、流率及比熱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜含水層與鑽孔地下熱儲系統",
+        "url": "https://www.energy.gov/sites/default/files/2015/11/f27/fupwg_fall2015_hammock.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2120",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2120,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "蓄熱帳務規則以同一參考地層溫度與同一一年期，計入暖井回收熱 312 MWh、注入 480 MWh，補熱器另有 42 MWh 未入井。暖井熱回收率為多少？",
+    "options": [
+      "65%",
+      "60%",
+      "74%",
+      "87%"
+    ],
+    "answer": 0,
+    "solution": "暖井的回收比依題意是已回收 312 除以注入 480 MWh，等於 65%。地面末端另用的補熱未進這個井儲存的控制體，不能混進分母；若要評整體供熱，則應另報設備與供熱端其他指標。",
+    "explanation": "暖井的回收比依題意是已回收 312 除以注入 480 MWh，等於 65%。地面末端另用的補熱未進這個井儲存的控制體，不能混進分母；若要評整體供熱，則應另報設備與供熱端其他指標。",
+    "optionExplanations": [
+      "正確：同一井儲存邊界的回收除以注入",
+      "把未經井的補熱加入分母會改變指標",
+      "把未入井的熱加到已回收熱會高估",
+      "不等於題設數值的井回收比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBL｜含水層熱能儲存的建築系統模型研究",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/maccarini-low-order_aquifer_thermal_energy_storage_model_for_geothermal_system_simulation-173_a.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2121",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2121,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "某井連續兩小時抽水，每小時為 30 m³。題設回灌每小時 28 m³，剩量先留在地面密閉暫存桶，無漏失。當兩小時結束，暫存桶淨增加多少？",
+    "options": [
+      "2 m³",
+      "4 m³",
+      "56 m³",
+      "60 m³"
+    ],
+    "answer": 1,
+    "solution": "以地面控制體的水量平衡，抽出由地下進地面，回注由地面回地下。兩個小時都以每小時 2 m³ 差值留在桶內，故淨增加 4 m³。水量平衡與蓄熱能量平衡需各自記錄，不可混算。",
+    "explanation": "以地面控制體的水量平衡，抽出由地下進地面，回注由地面回地下。兩個小時都以每小時 2 m³ 差值留在桶內，故淨增加 4 m³。水量平衡與蓄熱能量平衡需各自記錄，不可混算。",
+    "optionExplanations": [
+      "是每小時差值，未乘時間",
+      "正確：以抽取和回灌的積算差計得",
+      "是兩小時回注量",
+      "是兩小時抽取量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜地熱熱能儲存與含水層蓄熱",
+        "url": "https://www.energy.gov/hgeo/geothermal/geothermal-energy-storage"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2122",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2122,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "簡化含水層熱容量模型把同一代表體積內水和固體礦物的溫度視為相同。該區有效水熱容量 24 MJ/K，固體骨架 36 MJ/K，平均相對背景升溫 5 K。估計此區增加的顯熱量？",
+    "options": [
+      "120 MJ",
+      "180 MJ",
+      "300 MJ",
+      "60 MJ"
+    ],
+    "answer": 2,
+    "solution": "這是同一控制體中的兩項蓄熱容量，不應只計已抽出的水。按共同升溫假設，先把水和固體骨架有效熱容量加為 60 MJ/K，再乘 5 K 得 300 MJ。實案仍需根據水文與溫度分布校正簡化模型。",
+    "explanation": "這是同一控制體中的兩項蓄熱容量，不應只計已抽出的水。按共同升溫假設，先把水和固體骨架有效熱容量加為 60 MJ/K，再乘 5 K 得 300 MJ。實案仍需根據水文與溫度分布校正簡化模型。",
+    "optionExplanations": [
+      "只計入水的顯熱",
+      "只計固體骨架的顯熱",
+      "正確：水和固體兩項都應計入同一控制體",
+      "只是熱容量的數值，不是已增加的熱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBL｜含水層熱能儲存的建築系統模型研究",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/maccarini-low-order_aquifer_thermal_energy_storage_model_for_geothermal_system_simulation-173_a.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2123",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2123,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "監測看到冷井出水在同一次供冷期間升溫，換熱器已清洗且流量不變。哪個觀察有助分辨是儲區溫度變化，而不是地面設備測點誤差？",
+    "options": [
+      "只看機房壁面溫度",
+      "量樓頂風速",
+      "用暖井泵的型錄推定",
+      "同步用校正測點測冷井出水與換熱器兩側，搭配抽灌與季節趨勢"
+    ],
+    "answer": 3,
+    "solution": "井口溫度是地下儲區實際送到地面的狀態；換熱器各端的進出溫度可檢查地面換熱。配合流量、抽灌時序與校正紀錄，才能把井出水狀態變化和地面側污染、旁通或感測偏差分開。",
+    "explanation": "井口溫度是地下儲區實際送到地面的狀態；換熱器各端的進出溫度可檢查地面換熱。配合流量、抽灌時序與校正紀錄，才能把井出水狀態變化和地面側污染、旁通或感測偏差分開。",
+    "optionExplanations": [
+      "牆溫不表示井口水溫",
+      "風速不能確認地下儲區現況",
+      "暖井型錄無法驗證冷井狀態",
+      "正確：分段同步測點能辨別不同原因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBL｜含水層熱能儲存的建築系統模型研究",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/maccarini-low-order_aquifer_thermal_energy_storage_model_for_geothermal_system_simulation-173_a.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2124",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2124,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "辦公室末端原為密封水環，設計者另加一個板式換熱器銜接含水層抽灌迴路。板式換熱器的主要界面作用為何？",
+    "options": [
+      "交換熱量而不讓兩側正常循環液直接混合",
+      "把抽灌系統完全改成地埋密封管",
+      "把地下水淨化成可飲水",
+      "讓兩側流量永遠必須完全相等"
+    ],
+    "answer": 0,
+    "solution": "換熱器藉板壁將熱從一側傳到另一側，正常情況下保持水路各自封閉或按本身的抽灌設計運作。這有助於管理水質及建築側壓力，但不會自動保證飲用水品質，也不表示兩側流量相等。",
+    "explanation": "換熱器藉板壁將熱從一側傳到另一側，正常情況下保持水路各自封閉或按本身的抽灌設計運作。這有助於管理水質及建築側壓力，但不會自動保證飲用水品質，也不表示兩側流量相等。",
+    "optionExplanations": [
+      "正確：換熱與水路隔離可以同時達成",
+      "含水層側仍在抽取與回注",
+      "換熱器不是飲水處理設備",
+      "熱平衡由流率與各側溫差共同決定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜含水層與鑽孔地下熱儲系統",
+        "url": "https://www.energy.gov/sites/default/files/2015/11/f27/fupwg_fall2015_hammock.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2125",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2125,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "某案冷井水溫 13°C，室內水側供水目標 10°C，指定該時刻只有被動板式換熱、不允許機械補冷。可否靠增加板片就一定達標？",
+    "options": [
+      "可以，增加面積會讓冷側更冷",
+      "不行，沒有更冷熱匯下難以把用戶供水降到低於井側入口",
+      "可以，只要把循環泵提高到額定",
+      "可否與水溫無關，只看井徑"
+    ],
+    "answer": 1,
+    "solution": "被動換熱需要有溫差推動熱流，熱側水只能趨近較低的冷側入口溫度，並仍需要有限接近溫差。井水是 13°C 時，增大面積不能令另一側供水無中生有降到 10°C；應另查合法可用的更冷來源或補冷。",
+    "explanation": "被動換熱需要有溫差推動熱流，熱側水只能趨近較低的冷側入口溫度，並仍需要有限接近溫差。井水是 13°C 時，增大面積不能令另一側供水無中生有降到 10°C；應另查合法可用的更冷來源或補冷。",
+    "optionExplanations": [
+      "面積提升只會改善接近溫差",
+      "正確：在無其他冷源的熱力條件下無法跨過冷端入口",
+      "更大流量不能把設定變得低於冷源",
+      "井徑不是被動換熱的最低溫度界線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜含水層與鑽孔地下熱儲系統",
+        "url": "https://www.energy.gov/sites/default/files/2015/11/f27/fupwg_fall2015_hammock.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2126",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2126,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "冷井連續兩個時段供冷，一小時流率 2 kg/s，吸熱溫升 4 K；接續兩小時流率 1 kg/s，吸熱溫升 2 K。比熱 4.2，忽略其他損失。合計水側吸熱量為？",
+    "options": [
+      "33.6 kWh",
+      "42.0 kWh",
+      "50.4 kWh",
+      "84.0 kWh"
+    ],
+    "answer": 2,
+    "solution": "第一段功率為 2×4.2×4＝33.6 kW，乘一小時即 33.6 kWh；第二段功率 1×4.2×2＝8.4 kW 持續兩小時，為 16.8 kWh。兩段相加 50.4 kWh，不能把兩段都視為一小時。",
+    "explanation": "第一段功率為 2×4.2×4＝33.6 kW，乘一小時即 33.6 kWh；第二段功率 1×4.2×2＝8.4 kW 持續兩小時，為 16.8 kWh。兩段相加 50.4 kWh，不能把兩段都視為一小時。",
+    "optionExplanations": [
+      "遺漏第二段",
+      "第二段只算了一小時",
+      "正確：逐段算功率再乘各段時間",
+      "將兩段不同工況錯當成相同功率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBL｜含水層熱能儲存的建築系統模型研究",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/maccarini-low-order_aquifer_thermal_energy_storage_model_for_geothermal_system_simulation-173_a.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2127",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2127,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "模型年報顯示夏季向暖井注熱長年多於冬季回收，且未見補償熱量途徑。若要評估連續十年，哪項做法合理？",
+    "options": [
+      "只用第一年最佳日時工況",
+      "以暖井井口標牌顏色預測",
+      "忽略熱量累積，因地下不會變溫",
+      "做多年熱預算與水文模擬，評估溫漂和可用熱區"
+    ],
+    "answer": 3,
+    "solution": "含水層熱儲的多年狀態不只取決於第一年的系統性能。冷、暖季若持續失衡，井或周邊地層的熱狀態可能漂移；應將來源、需求、熱傳導及地下流動納入，並以監測校正長期模型。",
+    "explanation": "含水層熱儲的多年狀態不只取決於第一年的系統性能。冷、暖季若持續失衡，井或周邊地層的熱狀態可能漂移；應將來源、需求、熱傳導及地下流動納入，並以監測校正長期模型。",
+    "optionExplanations": [
+      "單日高效不能驗證長期平衡",
+      "標牌與地下熱狀態無關",
+      "地層可儲熱故有溫度演變",
+      "正確：多年評估可看出累積影響"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBL｜含水層熱能儲存的建築系統模型研究",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/maccarini-low-order_aquifer_thermal_energy_storage_model_for_geothermal_system_simulation-173_a.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2128",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2128,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "第 2 年計得注水與抽水體積相同。業主因此判斷熱儲也完全平衡。哪項反例可推翻這個推論？",
+    "options": [
+      "水量相同但相對背景溫度的進出熱差不同",
+      "兩個體積均用同一單位",
+      "有裝壓力計",
+      "井口水管直徑一致"
+    ],
+    "answer": 0,
+    "solution": "水量守恆比較流出與流入的質量，熱量衡算還需要各自流體相對同一參考狀態的溫度差。等量水可在不同溫度下帶入與帶出不同的熱，且地層內還可能有導熱與對流損失。",
+    "explanation": "水量守恆比較流出與流入的質量，熱量衡算還需要各自流體相對同一參考狀態的溫度差。等量水可在不同溫度下帶入與帶出不同的熱，且地層內還可能有導熱與對流損失。",
+    "optionExplanations": [
+      "正確：同質量並不保證攜帶同能量",
+      "單位一致是記帳基本要求，不構成反例",
+      "壓力監測不能單獨證明熱是否平衡",
+      "管徑相同與熱狀態無必然關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBL｜含水層熱能儲存的建築系統模型研究",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/maccarini-low-order_aquifer_thermal_energy_storage_model_for_geothermal_system_simulation-173_a.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2129",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2129,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "使用地下水的蓄冷方案，地質報告只描述「有含水層」，未給可抽量或回灌試驗。哪個判斷最適當？",
+    "options": [
+      "只要含水層存在，就可任意採用所需流量",
+      "應取得抽灌能力、水質與適用許可等資料再確認可行性",
+      "用屋頂水塔容量取代含水層試驗",
+      "同意有井就不必考慮鄰近取水"
+    ],
+    "answer": 1,
+    "solution": "有地下水不等於地層可以在所需時段供應與接受相同流量，也不能推定水質相容或對鄰地無影響。概念設計應補查地質、水文與環境限制，由負責的專業人員確認許可與測試。",
+    "explanation": "有地下水不等於地層可以在所需時段供應與接受相同流量，也不能推定水質相容或對鄰地無影響。概念設計應補查地質、水文與環境限制，由負責的專業人員確認許可與測試。",
+    "optionExplanations": [
+      "「有水」無法界定可持續抽注能力",
+      "正確：評估應補足水源、水質及主管機關要求",
+      "屋頂儲水不是地層透水性試驗",
+      "鄰近井的保護須按在地條件評估"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜地熱熱能儲存與含水層蓄熱",
+        "url": "https://www.energy.gov/hgeo/geothermal/geothermal-energy-storage"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2130",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2130,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "暖井首次充熱共回注 160 m³ 的水，密度取 1,000 kg/m³，比熱 4.2 kJ/(kg·K)。回注均為 20°C，按背景水溫 14°C 估注入熱量，暫不扣地層散失。求熱量約多少？",
+    "options": [
+      "186.7 kWh",
+      "6,720 kWh",
+      "1,120 kWh",
+      "4,032 kWh"
+    ],
+    "answer": 2,
+    "solution": "先用體積乘密度得到 160,000 kg；相對背景升溫是 6 K。乘比熱和溫差得到 4,032,000 kJ，再除以每 kWh 3,600 kJ，得到 1,120 kWh。這是相對背景的注入顯熱，不是保證可用的回收量。",
+    "explanation": "先用體積乘密度得到 160,000 kg；相對背景升溫是 6 K。乘比熱和溫差得到 4,032,000 kJ，再除以每 kWh 3,600 kJ，得到 1,120 kWh。這是相對背景的注入顯熱，不是保證可用的回收量。",
+    "optionExplanations": [
+      "只相當於按每公斤升溫 1 K 的熱量",
+      "把 6 K 重複乘入",
+      "正確：正確使用背景差與 kJ 到 kWh 的換算",
+      "把 MJ 數值直接當成 kWh"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBL｜含水層熱能儲存的建築系統模型研究",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/maccarini-low-order_aquifer_thermal_energy_storage_model_for_geothermal_system_simulation-173_a.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2131",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2131,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "設定同樣 4 kg/s 流量，井泵改造前揚程 21 m、改造後 15 m，兩者總效率相同。只看同一抽灌服務下的泵電功，哪項正確？",
+    "options": [
+      "降低 6 個百分點固定值",
+      "流量相同所以完全不變",
+      "增加約 29%",
+      "約降低 29%"
+    ],
+    "answer": 3,
+    "solution": "在流量與效率保持不變時，泵輸入功率與揚程成正比。由 21 m 降為 15 m，相對下降 6÷21＝28.6%。這只比較同一服務點的泵電，不表示全案能源改善 29%，也不能推定井水溫有同樣變化。",
+    "explanation": "在流量與效率保持不變時，泵輸入功率與揚程成正比。由 21 m 降為 15 m，相對下降 6÷21＝28.6%。這只比較同一服務點的泵電，不表示全案能源改善 29%，也不能推定井水溫有同樣變化。",
+    "optionExplanations": [
+      "6 的單位是公尺，不是百分點",
+      "揚程已改變會影響輸入功",
+      "變化方向相反",
+      "正確：取原揚程為分母得到約 29%"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜地熱熱能儲存與含水層蓄熱",
+        "url": "https://www.energy.gov/hgeo/geothermal/geothermal-energy-storage"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2132",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2132,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "展示板把含水層季節蓄冷稱作「地底發電」。正確的功能描述是？",
+    "options": [
+      "把熱或冷暫時儲於地下，供後續空調使用，泵等設備仍可能耗電",
+      "把水加壓後直接送電上網",
+      "只要地下有水，全案就零耗電",
+      "每次取出地下水都必須轉成蒸氣發電"
+    ],
+    "answer": 0,
+    "solution": "這類建築系統的地下部分主要儲存和轉移熱量，不是直接產生電力。跨季節取得的冷或熱可替代一部分常規空調處理，但抽水、回注、地面交換或熱泵仍有電力需求，應列入績效。",
+    "explanation": "這類建築系統的地下部分主要儲存和轉移熱量，不是直接產生電力。跨季節取得的冷或熱可替代一部分常規空調處理，但抽水、回注、地面交換或熱泵仍有電力需求，應列入績效。",
+    "optionExplanations": [
+      "正確：清楚界定熱儲與所有輔助用電",
+      "題設沒有轉換電力的設備",
+      "泵與機械設備通常須供電",
+      "低溫儲區常服務空調而非蒸氣輪機"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜地熱熱能儲存與含水層蓄熱",
+        "url": "https://www.energy.gov/hgeo/geothermal/geothermal-energy-storage"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2133",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2133,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "第一年報告用監測到的 16°C 背景水溫為參考，第二年草案卻改用末端供水設定 8°C 當作參考。若比較兩年含水層冷量回收率，首要避免什麼？",
+    "options": [
+      "兩年都記量測時段",
+      "在兩年分子和分母中任意切換參考溫度或測量邊界",
+      "保留兩年資料來源",
+      "用同一單位表示能量"
+    ],
+    "answer": 1,
+    "solution": "含水層的有效蓄冷可按水溫相對同一背景或約定參考的差量積分。年度間若隨意改變參考狀態或截面，有可能在物理過程相同時算出不同效率；須先統一指標定義再比較變化。",
+    "explanation": "含水層的有效蓄冷可按水溫相對同一背景或約定參考的差量積分。年度間若隨意改變參考狀態或截面，有可能在物理過程相同時算出不同效率；須先統一指標定義再比較變化。",
+    "optionExplanations": [
+      "保留時段讓計算可追蹤",
+      "正確：基準和邊界不一致會直接改變結果",
+      "來源備註有利重現",
+      "單位一致是必要工作"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBL｜含水層熱能儲存的建築系統模型研究",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/maccarini-low-order_aquifer_thermal_energy_storage_model_for_geothermal_system_simulation-173_a.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2134",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2134,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "管儀圖示意抽灌井本身可換季交換角色。冬轉夏時控制室要核對的是什麼？",
+    "options": [
+      "只檢查上月累積電費",
+      "默認所有閥位不改也會自動符合",
+      "依核准序列驗證實際抽注方向、閥狀態與入回水測點",
+      "不量方向，只量同一溫度"
+    ],
+    "answer": 2,
+    "solution": "季節切換涉及冷暖儲區的充放角色，若指令與現地閥位不一致，可能抽錯或回灌到不應接收的儲區。驗收宜比對控制命令、水流方向和各端水溫，確認實際行為而非只讀畫面標示。",
+    "explanation": "季節切換涉及冷暖儲區的充放角色，若指令與現地閥位不一致，可能抽錯或回灌到不應接收的儲區。驗收宜比對控制命令、水流方向和各端水溫，確認實際行為而非只讀畫面標示。",
+    "optionExplanations": [
+      "電費不能確認改季流向",
+      "閥位關係須按正式流程核對",
+      "正確：共同驗證命令與實際流動可防誤判",
+      "同溫讀值不能識別抽注方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜含水層與鑽孔地下熱儲系統",
+        "url": "https://www.energy.gov/sites/default/files/2015/11/f27/fupwg_fall2015_hammock.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2135",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2135,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "含水層季節蓄熱 ATES",
+    "question": "某季蓄冷結果同時報井側回收 400 MWh 熱等效冷量、建築端實際服務 332 MWh、泵與熱泵合計耗電 92 MWh。若要算題設「建築服務冷量÷全部系統用電」，取哪一組？",
+    "options": [
+      "400／92",
+      "332／400",
+      "400／332",
+      "332／92"
+    ],
+    "answer": 3,
+    "solution": "題目把服務邊界設在建築端，分子是實際 332 MWh 冷量，分母是含泵與熱泵的用電 92 MWh，約為 3.61。400 MWh 是井側回收，作為儲區性能資料有用，但不能冒充建築最後得到的服務。",
+    "explanation": "題目把服務邊界設在建築端，分子是實際 332 MWh 冷量，分母是含泵與熱泵的用電 92 MWh，約為 3.61。400 MWh 是井側回收，作為儲區性能資料有用，但不能冒充建築最後得到的服務。",
+    "optionExplanations": [
+      "分子用了井側能量",
+      "只表示建築與井側的冷量數值比",
+      "不是以系統用電為分母",
+      "正確：與服務和用電兩個邊界相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBL｜含水層熱能儲存的建築系統模型研究",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/maccarini-low-order_aquifer_thermal_energy_storage_model_for_geothermal_system_simulation-173_a.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2538",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2538,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "一筆基地依法在臺北市都市計畫說明書明列需經審議之地區，面積不足大規模建築門檻。依第2條，面積不足是否即完全免都審？",
+    "options": [
+      "不能如此推論，因都市計畫說明書已有獨立的審議依據",
+      "面積不足就當然不在適用範圍",
+      "必須且只能依建管執照金額判斷",
+      "只有公有土地才可能適用"
+    ],
+    "answer": 0,
+    "solution": "第2條把都市計畫說明書載明需經審議的地區與大規模等其他案件並列。即使不符第3條某一面積門檻，尚須依本基地的都市計畫適用情形判斷，不是單看建築物規模。",
+    "explanation": "第2條把都市計畫說明書載明需經審議的地區與大規模等其他案件並列。即使不符第3條某一面積門檻，尚須依本基地的都市計畫適用情形判斷，不是單看建築物規模。",
+    "optionExplanations": [
+      "正確：明列地區仍可能符合第2條第一款",
+      "漏掉不同的審議依據",
+      "建照金額非法定判斷方式",
+      "適用範圍不以公有土地為限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 2 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2539",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2539,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市一開發案基地6,000平方公尺，總樓地板29,900平方公尺，不涉及其他事由。就第3條第一款，何者正確？",
+    "options": [
+      "不符合，因基地須嚴格大於6000平方公尺",
+      "不符合，基地達標但總樓地板少100平方公尺",
+      "符合，基地達6000即可",
+      "符合，兩種面積擇一達標即可"
+    ],
+    "answer": 1,
+    "solution": "第3條第一款採雙門檻，以基地達6,000且總樓地板達30,000平方公尺為要件。前者恰達、後者尚差100，所以不能依本款列為大規模案件，也不是基地必須超出本數。",
+    "explanation": "第3條第一款採雙門檻，以基地達6,000且總樓地板達30,000平方公尺為要件。前者恰達、後者尚差100，所以不能依本款列為大規模案件，也不是基地必須超出本數。",
+    "optionExplanations": [
+      "達包含本數",
+      "正確：兩項要同時符合，且量差計算正確",
+      "漏核總樓地板面積",
+      "誤把且讀成或"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 3 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2540",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2540,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市公共設施用地上一處公園整體規劃案，基地正好10,000平方公尺。僅問第3條第三款的門檻，何者正確？",
+    "options": [
+      "不符合，計算應改看總樓地板面積",
+      "不符合，公園只可能適用私人建築門檻",
+      "符合，門檻用「達」而包含等於10,000",
+      "不符合，必須嚴格超過10,000"
+    ],
+    "answer": 2,
+    "solution": "第3條第三款以公共設施用地的廣場或公園整體規劃為對象，計算的是開發基地面積。題設已說明用途及案件性質，面積等於10,000，即達本款所定門檻。",
+    "explanation": "第3條第三款以公共設施用地的廣場或公園整體規劃為對象，計算的是開發基地面積。題設已說明用途及案件性質，面積等於10,000，即達本款所定門檻。",
+    "optionExplanations": [
+      "本款不是樓地板面積門檻",
+      "明文涵蓋公共設施用地公園",
+      "正確：適用對象及面積本數均符合",
+      "將達誤讀為超過"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 3 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2541",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2541,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市一棟商業建物附設立體停車空間，開發基地6,200平方公尺。僅問第3條第四款能否以該停車場本身列入應審議。",
+    "options": [
+      "可以，只要基地超過6,000即不問附屬性質",
+      "可以，所有建築物附屬停車位都構成立體停車專案",
+      "不能，因本款門檻為一萬平方公尺",
+      "不能，該款明文排除建築物附屬停車場"
+    ],
+    "answer": 3,
+    "solution": "第3條第四款將基地達6,000平方公尺的立體停車場納入，但排除建築物附屬停車場。題設雖達面積門檻，仍須先辨別是否獨立的立體停車場；本題不排除其他依法應審議事由。",
+    "explanation": "第3條第四款將基地達6,000平方公尺的立體停車場納入，但排除建築物附屬停車場。題設雖達面積門檻，仍須先辨別是否獨立的立體停車場；本題不排除其他依法應審議事由。",
+    "optionExplanations": [
+      "只看面積漏掉但書",
+      "附屬停車場被本款排除",
+      "六千才是本款面積門檻",
+      "正確：面積達標仍須查明附屬停車場排除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 3 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2542",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2542,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市政府新建社會住宅已興建完成，原基地擬增建，新增樓地板面積4,900平方公尺。若只檢視第3條第九款，何者正確？",
+    "options": [
+      "不符合該款，新增部分少於5,000平方公尺",
+      "應把原樓地板加總至5,000後就符合",
+      "政府新建社宅完成後所有增建不論面積均適用",
+      "不符合，須新增15,000才達第九款"
+    ],
+    "answer": 0,
+    "solution": "第3條第八款屬一定規模的公有建物等新建，第九款則看前款建物興建完成後坐落基地的新建、增改修建樓地板面積。題設新增4,900，差100平方公尺而未達後者的5,000。",
+    "explanation": "第3條第八款屬一定規模的公有建物等新建，第九款則看前款建物興建完成後坐落基地的新建、增改修建樓地板面積。題設新增4,900，差100平方公尺而未達後者的5,000。",
+    "optionExplanations": [
+      "正確：核對完成後的本次工程規模",
+      "不應以既有總面積取代本次面積",
+      "第九款仍有面積要件",
+      "一萬五千是第八款基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 3 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2543",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2543,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "依法辦理容積移轉的一處臺北市基地原基準容積對應4,000平方公尺，申請移入1,200平方公尺。僅問第3條第十二款何者正確？",
+    "options": [
+      "無法判斷，條文用移出基地容積為基準",
+      "已達原基準容積30%，落入本款",
+      "尚未達，須移入1,201才符合",
+      "尚未達，須與移轉後總容積比較"
+    ],
+    "answer": 1,
+    "solution": "第3條第十二款看移入容積與接受基地原基準容積的比率。1,200除4,000為30%，達即包含等於；用移轉後增加的總量當分母，或換成移出基地資料都不合本款。",
+    "explanation": "第3條第十二款看移入容積與接受基地原基準容積的比率。1,200除4,000為30%，達即包含等於；用移轉後增加的總量當分母，或換成移出基地資料都不合本款。",
+    "optionExplanations": [
+      "基準是接受基地",
+      "正確：使用正確分母與包含本數的條件",
+      "不必高於門檻",
+      "不能把移轉後上升的總量列作基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 3 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2544",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2544,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市都審申請前，設計團隊對某重大設計原則及容積獎勵有疑義。依第4條可否請委員會先看書圖？",
+    "options": [
+      "只有小型標示細節可以先審",
+      "先行審查後即必然不需正式都審",
+      "得在提出申請前檢具書圖送委員會先行審查",
+      "一定要在建照核發後才能詢問"
+    ],
+    "answer": 2,
+    "solution": "第4條容許申請人在正式提出都審前，檢具書圖請委員會先處理原則性、重大性設計、法規或容積獎勵等疑義。這是前期釐清機制，不等於免除正式審議。",
+    "explanation": "第4條容許申請人在正式提出都審前，檢具書圖請委員會先處理原則性、重大性設計、法規或容積獎勵等疑義。這是前期釐清機制，不等於免除正式審議。",
+    "optionExplanations": [
+      "重大設計內容本可先行審查",
+      "先審與正式都審效力不同",
+      "正確：題示疑義正屬先行審查範圍",
+      "倒置條文明定的申請前時點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 4 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2545",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2545,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市都審電子送件缺少檢核表列的圖件，市府已通知限期補正；到期仍補不全。依第5條機關可如何處理？",
+    "options": [
+      "必須視為無缺件並核准",
+      "應無限次接受補正而不可駁回",
+      "可以直接發建造執照代替都審",
+      "得駁回其申請"
+    ],
+    "answer": 3,
+    "solution": "第5條要求依指定圖件檢核表檢具完整書圖、文件，欠缺者可通知限期補正。屆期未補正或補正仍不全，市府得駁回；不是機關只能等待，也無法把未達要求的程序視同完成。",
+    "explanation": "第5條要求依指定圖件檢核表檢具完整書圖、文件，欠缺者可通知限期補正。屆期未補正或補正仍不全，市府得駁回；不是機關只能等待，也無法把未達要求的程序視同完成。",
+    "optionExplanations": [
+      "缺件不是法定核准事由",
+      "沒有無限補正的權利",
+      "都審和建照並非互相替代",
+      "正確：符合補正期限屆滿後的權限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 5 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2546",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2546,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市一件已確認應都審的非公有土地開發，基地5,000平方公尺、總樓地板9,700平方公尺，無其他分類因素。依第6條採何程序？",
+    "options": [
+      "一般審議",
+      "專案審議",
+      "簡化審議",
+      "幹事會審議"
+    ],
+    "answer": 0,
+    "solution": "第6條第一項第一款第一目以非公有土地或非公有建築物的開發基地面積達5,000為一般程序。不能忽略基地這一項，只因樓地板9,700便改用較低層級的程序。",
+    "explanation": "第6條第一項第一款第一目以非公有土地或非公有建築物的開發基地面積達5,000為一般程序。不能忽略基地這一項，只因樓地板9,700便改用較低層級的程序。",
+    "optionExplanations": [
+      "正確：基地面積已達一般程序門檻",
+      "非公有專案的樓地板條件也尚未達一萬",
+      "不能只用樓地板面積略過一般層級",
+      "不在未達三千的條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 6 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2547",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2547,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "私有商辦依都市計畫已須送臺北市都審。簡報把 10,000 平方公尺整數的樓地板總量歸到「未達一萬」；基地 4,800 平方公尺，未觸發更高層級。第6條要求改列哪個程序？",
+    "options": [
+      "幹事會審議",
+      "專案審議",
+      "一般審議",
+      "簡化審議"
+    ],
+    "answer": 1,
+    "solution": "第6條先依較高層級檢核。非公有開發基地4,800未達一般所定5,000，總樓地板10,000恰達專案審議的門檻。簡化在未達10,000時才按其他條件考慮。",
+    "explanation": "第6條先依較高層級檢核。非公有開發基地4,800未達一般所定5,000，總樓地板10,000恰達專案審議的門檻。簡化在未達10,000時才按其他條件考慮。",
+    "optionExplanations": [
+      "總樓地板遠高於三千",
+      "正確：同時檢核基地和總樓地板兩種門檻",
+      "基地尚未達五千",
+      "一萬本數不落在未達一萬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 6 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2548",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2548,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "已依法須都審的臺北市公立學校新建案，總樓地板正好3,000平方公尺，無其他較高層級理由。第6條適用何種程序？",
+    "options": [
+      "幹事會審議",
+      "一般審議",
+      "專案審議",
+      "簡化審議"
+    ],
+    "answer": 2,
+    "solution": "第6條就公私立學校等案件，總樓地板達3,000但未達10,000平方公尺者適用專案。三千整數在「達」的範圍內，不屬「未達三千」的簡化程序。",
+    "explanation": "第6條就公私立學校等案件，總樓地板達3,000但未達10,000平方公尺者適用專案。三千整數在「達」的範圍內，不屬「未達三千」的簡化程序。",
+    "optionExplanations": [
+      "幹事會面積規定針對非公有案件",
+      "尚未達一萬",
+      "正確：恰達專案下限且未到一般門檻",
+      "簡化的三千要件為未達"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 6 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2549",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2549,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市某應都審的公園規劃，基地9,999平方公尺，無較高層級事由。只問第6條的分級，應採何程序？",
+    "options": [
+      "一般審議",
+      "只因低於一萬就完全免審",
+      "簡化審議",
+      "專案審議"
+    ],
+    "answer": 3,
+    "solution": "第6條對進入都審的公園綠地廣場，達一萬採一般，未達一萬採專案。題設已確認都審適用性，不應反過來以分級臨界值不足，推論該案違反規則也不能審查。",
+    "explanation": "第6條對進入都審的公園綠地廣場，達一萬採一般，未達一萬採專案。題設已確認都審適用性，不應反過來以分級臨界值不足，推論該案違反規則也不能審查。",
+    "optionExplanations": [
+      "相差一平方公尺而未達門檻",
+      "分級規則不同於應否都審",
+      "此類未達一萬者明列專案",
+      "正確：9,999未達一萬的面積層級"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 6 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2550",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2550,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "一件臺北市依法必須交委員會審議的廣告物申請案，沒有其他高層級情況，依第6條採何程序？",
+    "options": [
+      "專案審議",
+      "一律一般審議",
+      "一律簡化審議",
+      "以設計者書面承諾取代審議"
+    ],
+    "answer": 0,
+    "solution": "第6條專案程序明列依法須經委員會審議的廣告物案。本題先假設依別的法令已確定要送審，第6條此處只決定程序層級，不能擴大理解為各種招牌都必須都審。",
+    "explanation": "第6條專案程序明列依法須經委員會審議的廣告物案。本題先假設依別的法令已確定要送審，第6條此處只決定程序層級，不能擴大理解為各種招牌都必須都審。",
+    "optionExplanations": [
+      "正確：適用廣告物案件的專案項目",
+      "條文未把面積不明的廣告案列一般",
+      "不因標的是廣告而一律簡化",
+      "私人承諾無法替代法定審議"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 6 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2551",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2551,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "某臺北市應都審案件只涉及依法應送的立面修繕，無其他高層級或複雜情況。依第6條何種程序及分工正確？",
+    "options": [
+      "直接送專案委員會且不得先審",
+      "簡化委員會逕行審議，幹事會協助審查",
+      "由幹事會逕行審議後不須任何委員會",
+      "必須提一般委員會，幹事會無任何角色"
+    ],
+    "answer": 1,
+    "solution": "依第6條，立面修繕或變更原列簡化程序。該程序由簡化委員會逕行審議，並由幹事會協助審查，所以不能把幹事會協助看作幹事會單獨處理整個案件。",
+    "explanation": "依第6條，立面修繕或變更原列簡化程序。該程序由簡化委員會逕行審議，並由幹事會協助審查，所以不能把幹事會協助看作幹事會單獨處理整個案件。",
+    "optionExplanations": [
+      "不是專案程序",
+      "正確：程序類型和機關分工均正確",
+      "混同幹事會程序與簡化程序",
+      "沒有更高層級事由不必升一般"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 6 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2552",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2552,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市一個受指定都市計畫管制的小型私人基地，基地 1,200 平方公尺、總樓地板 2,950 平方公尺，確定已受都審管制且沒有較高層級事由。依第6條，通知書該如何說明審議及備查機關的分工？",
+    "options": [
+      "簡化委員會依法不得告知幹事會",
+      "只可能交專案委員會，不得備查",
+      "幹事會逕行審議，提委員會備查",
+      "委員會以一般審議重新初審"
+    ],
+    "answer": 2,
+    "solution": "第6條所定幹事會程序適用總樓地板未達3,000平方公尺的非公有土地或建築物，題示基地也未達一般層級下限。由幹事會逕審後仍須提送委員會備查。",
+    "explanation": "第6條所定幹事會程序適用總樓地板未達3,000平方公尺的非公有土地或建築物，題示基地也未達一般層級下限。由幹事會逕審後仍須提送委員會備查。",
+    "optionExplanations": [
+      "本案並非簡化審議",
+      "專案不因面積小即適用",
+      "正確：正確適用面積及程序分工",
+      "不符合一般程序的非公有基地門檻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 6 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2553",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2553,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "依臺北市第6條原採簡化審議，審查中發現開發對環境有重大影響之虞。是否可依法改變審議層級？",
+    "options": [
+      "不得，原分類在送件後永久鎖定",
+      "得改成不審議",
+      "只能改成本府內部存查",
+      "得變更適用較高層級程序"
+    ],
+    "answer": 3,
+    "solution": "第6條末項容許一般程序以外的案件，於內容複雜、具爭議或恐有重大環境影響時，提高審議層級。初始案型仍有分類功能，但不能從初步簡化直接推論日後永遠不升級。",
+    "explanation": "第6條末項容許一般程序以外的案件，於內容複雜、具爭議或恐有重大環境影響時，提高審議層級。初始案型仍有分類功能，但不能從初步簡化直接推論日後永遠不升級。",
+    "optionExplanations": [
+      "條文明定可以變更",
+      "升級機制不是免審機制",
+      "內部存查不是更高層級審議",
+      "正確：符合重大影響之虞所定例外"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 6 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2554",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2554,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市專案都審申請人收到幹事會紀錄；未申請展期。之後經專案委員會審完並收到會議紀錄。依第7條，兩階段期限為何？",
+    "options": [
+      "各自從其會議紀錄收受日起三十日內辦理",
+      "兩階段都從第一次送件日起共三十日",
+      "先送市府核定，之後不受期限限制",
+      "一律從申請建照之日回推三十日"
+    ],
+    "answer": 0,
+    "solution": "第7條就一般或專案程序設定兩個起算時點。收到幹事會紀錄後三十日內送相應委員會，收到最終審議委員會紀錄後另在三十日內送市府核定，不是共用同一時鐘。",
+    "explanation": "第7條就一般或專案程序設定兩個起算時點。收到幹事會紀錄後三十日內送相應委員會，收到最終審議委員會紀錄後另在三十日內送市府核定，不是共用同一時鐘。",
+    "optionExplanations": [
+      "正確：兩次期限分開起算",
+      "誤把階段期限合併",
+      "申請核定屬第二階段且有期限",
+      "建照不是前兩階段起算點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 7 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2555",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2555,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市都審兩階段各可依法申請一次展期，申請人已在第一階段用60日。假設第二階段此前未申請且理由成立，最多還可在第二階段申請幾日？",
+    "options": [
+      "不能有第二階段展期",
+      "30日",
+      "90日",
+      "60日"
+    ],
+    "answer": 1,
+    "solution": "第7條規定各階段展期以一次為限，所有階段的展期期間合計不得超過90日。第一階段已用60日，剩餘空間為30日，不是每階段都另給九十日，仍須提出理由。",
+    "explanation": "第7條規定各階段展期以一次為限，所有階段的展期期間合計不得超過90日。第一階段已用60日，剩餘空間為30日，不是每階段都另給九十日，仍須提出理由。",
+    "optionExplanations": [
+      "不同階段可申請，前提是尚有額度",
+      "正確：以合計90減已用60",
+      "誤把合計上限當第二階段獨立上限",
+      "合計將達120日"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 7 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2556",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2556,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市簡化審議案已收受簡化委員會會議紀錄，未申請展期也未於所定期間送市府核定。依第7條後續為何？",
+    "options": [
+      "能直接持委員會紀錄申請建照以補救",
+      "一定可事後追加第二次展期",
+      "案件視為終結，如要續辦需重新申請",
+      "等同本府已核定"
+    ],
+    "answer": 2,
+    "solution": "第7條把未依規定期限送審議或送核定的效果定為都審案視為終結，申請人須重新提出。先前找過簡化委員會並不等於市府核定已完成，也不能以手上的會議紀錄替代。",
+    "explanation": "第7條把未依規定期限送審議或送核定的效果定為都審案視為終結，申請人須重新提出。先前找過簡化委員會並不等於市府核定已完成，也不能以手上的會議紀錄替代。",
+    "optionExplanations": [
+      "會議紀錄不能取代核定函",
+      "條文沒有自動追加展期",
+      "正確：合乎未在期限送核定的效果",
+      "沉默不等同核定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 7 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2557",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2557,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市都審案已收受市府核定函，但收受後一年內都沒有申請建築執照。依第7條，核定函何時失效？",
+    "options": [
+      "自核定函寄發當日即失效",
+      "可一直有效直到完工",
+      "自核定函收受後六個月起自動失效",
+      "一年申請期間屆滿的次日起失效"
+    ],
+    "answer": 3,
+    "solution": "第7條以收受核定函為起點，給一年提出建照申請。若未於該一年內申請，法律效果是核定函自期間屆滿的次日起無效，而非收到核定時或實際取得建照翌日起算。",
+    "explanation": "第7條以收受核定函為起點，給一年提出建照申請。若未於該一年內申請，法律效果是核定函自期間屆滿的次日起無效，而非收到核定時或實際取得建照翌日起算。",
+    "optionExplanations": [
+      "寄發不代表應立即失效",
+      "核定函有效期受建照申請期限限制",
+      "六個月不是本條規定",
+      "正確：同時辨明一年及屆滿次日"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 7 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2558",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2558,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市一處基地依都市計畫被指定為土地開發許可地區，現提出該區的開發許可案。即使不是大規模建築，按第2條可否屬本規則適用範圍？",
+    "options": [
+      "可，土地開發許可地區的開發許可案件另行列入",
+      "不可，只有大規模建築物可送審",
+      "可，但只限已取得使用執照的舊建物",
+      "不可，指定開發許可地區即表示免接受都審"
+    ],
+    "answer": 0,
+    "solution": "第2條第二款獨立規範都市計畫指定土地開發許可地區的開發許可案件。局部基地即便不符合大規模類別的面積條件，也不能單以未達規模排除這個另外的適用原因。",
+    "explanation": "第2條第二款獨立規範都市計畫指定土地開發許可地區的開發許可案件。局部基地即便不符合大規模類別的面積條件，也不能單以未達規模排除這個另外的適用原因。",
+    "optionExplanations": [
+      "正確：符合第二款之指定及案件類型",
+      "把不同適用原因合併成單一門檻",
+      "本款並未要求使用執照",
+      "指定區並非免送審的標記"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 2 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2559",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2559,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市都審案核定後擬變更使用用途，但不會影響原核定方案或停車位配置，也不違反土地使用分區管制、都市計畫或原案決議。依第8條，這次都審變更如何判斷？",
+    "options": [
+      "原方案不受影響仍必然須重新審議，只要車位存在",
+      "得適用用途變更的例外，不必依本條再申請審議",
+      "任何用途變更一律無例外再審",
+      "能免審是因原有都審決議可一併廢止"
+    ],
+    "answer": 1,
+    "solution": "第8條原則要求核定案變更設計再審，但用途變更不影響原核定方案及停車配置，且不違反上位管制與原決議者，可適用例外。這不代表其他使用或建築程序也一併免辦。",
+    "explanation": "第8條原則要求核定案變更設計再審，但用途變更不影響原核定方案及停車配置，且不違反上位管制與原決議者，可適用例外。這不代表其他使用或建築程序也一併免辦。",
+    "optionExplanations": [
+      "車位的存在不是再審標準，須看配置影響",
+      "正確：題設同時滿足特定及共同條件",
+      "法規列有用途變更例外",
+      "不違反原決議恰是適用前提"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 8 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2560",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2560,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市都審核定案擬變更附屬設施，已確認不影響景觀，但和原都審案決議明顯牴觸。依第8條第三款，是否可免再審？",
+    "options": [
+      "可以，所有附屬設施均自動免審",
+      "不能，原因是任何附屬設施都不可能適用例外",
+      "不能，仍須滿足不違反原都審決議的共同條件",
+      "可以，景觀不變即可忽略原決議"
+    ],
+    "answer": 2,
+    "solution": "第8條允許未影響景觀的附屬設施調整適用例外，但前提仍是不違反分區管制、都市計畫及原都審案決議。本題有明確牴觸，單符合景觀面不足以免除再審。",
+    "explanation": "第8條允許未影響景觀的附屬設施調整適用例外，但前提仍是不違反分區管制、都市計畫及原都審案決議。本題有明確牴觸，單符合景觀面不足以免除再審。",
+    "optionExplanations": [
+      "並非任何附屬設施一概免審",
+      "不影響景觀且其他條件均符者仍可能免審",
+      "正確：正確檢視共同條件和類別要件",
+      "漏核不違反原決議"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 8 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2561",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2561,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市都審核定案只想把原計畫樹種換成另一種樹種，不涉及改成草種，也不違反原都審決議、都市計畫及土地使用管制。依第8條第四款何者正確？",
+    "options": [
+      "只要換任何樹種一律重新審議",
+      "把樹改草也一定屬同種別替換",
+      "不必查核任何都審決議也能自動免審",
+      "得適用同種別植栽調整例外"
+    ],
+    "answer": 3,
+    "solution": "第8條第四款容許綠化設施同一種別植栽種類變更，例如在樹種之間替換，並須同時檢核共同前提。本案已排除違反原決議等情形，因此可依該款，不必將所有植栽調整視為同類。",
+    "explanation": "第8條第四款容許綠化設施同一種別植栽種類變更，例如在樹種之間替換，並須同時檢核共同前提。本案已排除違反原決議等情形，因此可依該款，不必將所有植栽調整視為同類。",
+    "optionExplanations": [
+      "法規不是一律重新審議",
+      "樹種改草種不是題示同種別情形",
+      "共同管制與原決議仍須檢核",
+      "正確：符合同種別及共同要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 8 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2562",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2562,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "一件臺北市都審核定案原有指定留設的開放空間；設計調整後面積不減，但增加實體阻隔，使一般行人不再能到達。是否可用第8條第五款免再審？",
+    "options": [
+      "不可，須同時維持可視性及可及性，面積持平不等於合格",
+      "可以，面積不減即符合第五款",
+      "可以，能從外面看見就足夠",
+      "不可，因任何開放空間調整都沒有例外"
+    ],
+    "answer": 0,
+    "solution": "第8條第五款看的是指定開放空間的可視性及可及性功能有無變更。題設維持面積，卻讓民眾無法到達，改變可及性，已不能適用本款，即使空間仍能從外部清楚看見亦然。",
+    "explanation": "第8條第五款看的是指定開放空間的可視性及可及性功能有無變更。題設維持面積，卻讓民眾無法到達，改變可及性，已不能適用本款，即使空間仍能從外部清楚看見亦然。",
+    "optionExplanations": [
+      "正確：可及性條件不成立",
+      "面積不是第五款的唯一或替代條件",
+      "可視性合格不能補足可及性",
+      "兩項功能都無變更時仍可能適用例外"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 8 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2563",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2563,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市核定的都審案須依規定再次送變更設計審議。施工團隊以為變更設計沒有任何第7條的送審與核定程序。依第8條末項如何判斷？",
+    "options": [
+      "有第一次核定就可省略全部變更程序",
+      "變更設計作業程序準用第7條",
+      "變更設計永遠免於申請時間規範",
+      "只依工程承包契約，市府不審"
+    ],
+    "answer": 1,
+    "solution": "第8條在明列再審原則、例外後，末項另外規定變更設計程序準用前一條，也就是第7條。已核定不是所有修正都直接生效；一旦依法須再送審，仍有相應行政程序。",
+    "explanation": "第8條在明列再審原則、例外後，末項另外規定變更設計程序準用前一條，也就是第7條。已核定不是所有修正都直接生效；一旦依法須再送審，仍有相應行政程序。",
+    "optionExplanations": [
+      "第一次核定不免除應辦的變更審議",
+      "正確：直接對應第8條末項",
+      "準用第7條不能概括免期限",
+      "私人契約不能取代準用程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 8 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2564",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2564,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市一件都審案已經幹事會初審，分類確定屬一般審議，而不是專案或簡化。依第6條第二項下一步由誰審議？",
+    "options": [
+      "幹事會全權逕審後只備查",
+      "直接交簡化委員會",
+      "提送委員會審議",
+      "交專案委員會逕行審議"
+    ],
+    "answer": 2,
+    "solution": "第6條的程序差異不只在案型，也在初審後送交何種會議。一般審議是在幹事會初審後提送委員會；幹事會逕審再備查另有適用案型，不能通用於所有案件。",
+    "explanation": "第6條的程序差異不只在案型，也在初審後送交何種會議。一般審議是在幹事會初審後提送委員會；幹事會逕審再備查另有適用案型，不能通用於所有案件。",
+    "optionExplanations": [
+      "這是幹事會程序而非一般",
+      "簡化委員會不是一般審議機關",
+      "正確：符合一般審議的後續權責",
+      "這是專案程序的分工"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 6 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2565",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2565,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市都市設計審議與變更",
+    "question": "臺北市一都審案在第一個作業階段取得20日展期，該額度用完後，提出同一階段第二次10日展期，所有階段累計仍低於90日。依第7條能否適用？",
+    "options": [
+      "可以，只要合計天數少於90日",
+      "可以，第一次不滿30日就能再次申請",
+      "一開始無論理由都不得申請第一次展期",
+      "不能，同階段展期最多一次，合計未超也不例外"
+    ],
+    "answer": 3,
+    "solution": "第7條以「各階段一次」限制展期次數，另以「各階段合計不得超過90日」限制期間。兩個條件應一併符合，20與10日相加雖少於90，不能讓同階段獲第二次展期。",
+    "explanation": "第7條以「各階段一次」限制展期次數，另以「各階段合計不得超過90日」限制期間。兩個條件應一併符合，20與10日相加雖少於90，不能讓同階段獲第二次展期。",
+    "optionExplanations": [
+      "只驗天數漏掉次數",
+      "單次少於三十日並非再次申請事由",
+      "理由成立得依法提出一次",
+      "正確：正確將次數限制與天數上限分開"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則",
+        "pcode": "FL025899",
+        "version": "112/12/29",
+        "effect": "第10條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺北市都市設計及土地使用開發許可審議規則第 7 條（民國 112/12/29 版本）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL025899"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2171",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2171,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "橋式天車跑道：輪壓與分配",
+    "question": "示範橋架的兩跑道間距 8 m。同一筆 24 kN 小車荷載由距左跑道 2 m 移至距左 5 m，橋架自重不變。右跑道豎向反力增加多少？",
+    "options": [
+      "24 kN",
+      "9 kN",
+      "15 kN",
+      "−9 kN"
+    ],
+    "answer": 1,
+    "solution": "對左跑道的外力矩增加 24×(5−2)=72 kN·m，再除兩跑道間距得到右支承增量 9 kN。移動之後該筆小車荷載對右跑道的反力合計 15 kN，但不是所問的增量。",
+    "explanation": "對左跑道的外力矩增加 24×(5−2)=72 kN·m，再除兩跑道間距得到右支承增量 9 kN。移動之後該筆小車荷載對右跑道的反力合計 15 kN，但不是所問的增量。",
+    "optionExplanations": [
+      "小車重量沒變，支點只是重新分擔。",
+      "正確：依力臂改變計算分項反力的變量。",
+      "這是移動後的分項全量。",
+      "小車向右移動，右支承反力上升而非下降。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大鋼構協會：Crane-Supporting Steel Structures 第四版",
+        "url": "https://www.cisc-icca.ca/engineers-corner-crane-supporting-steel-structures-4th-edition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2172",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2172,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "橋式天車跑道：輪壓與分配",
+    "question": "一個天車示範中，對稱的橋架自重 40 kN，另有一筆小車與吊載合力 24 kN，作用於左右跑道之間距左 6 m、距右 2 m 處。只求右跑道整邊承受的橋架與小車兩項豎力合計。",
+    "options": [
+      "38 kN",
+      "18 kN",
+      "20 kN",
+      "64 kN"
+    ],
+    "answer": 0,
+    "solution": "對稱橋架自重分一半給右側，為 20 kN。小車合力對左取矩，在總寬 8 m 下，右側分得 24×6/8=18 kN；疊加得右跑道 38 kN。整邊反力還不等於單輪輪壓。",
+    "explanation": "對稱橋架自重分一半給右側，為 20 kN。小車合力對左取矩，在總寬 8 m 下，右側分得 24×6/8=18 kN；疊加得右跑道 38 kN。整邊反力還不等於單輪輪壓。",
+    "optionExplanations": [
+      "正確：保留橋架均分與小車偏心兩種分項。",
+      "只有偏心小車分項，漏掉橋架自重。",
+      "只有橋架自重的一半。",
+      "這是整個天車兩項的總力，未分到兩邊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大鋼構協會：Crane-Supporting Steel Structures 第四版",
+        "url": "https://www.cisc-icca.ca/engineers-corner-crane-supporting-steel-structures-4th-edition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2173",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2173,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "橋式天車跑道：輪壓與分配",
+    "question": "同一側跑道受天車端車的合力 46 kN，端車前、後輪依題設不對稱，供應紀錄只給整側合力，沒有兩輪位置及荷載分配。哪項是可直接採用的結論？",
+    "options": [
+      "可將每輪都填為 46 kN",
+      "兩輪必各 23 kN，和重心與構造無關",
+      "整側合力只可用作水平作用，不能用於豎向",
+      "可知整側合力，但單輪輪壓需其他資料，不任意均分"
+    ],
+    "answer": 3,
+    "solution": "一邊的總反力是兩輪作用的合成，並不能唯一決定各輪大小。要核對局部輪載、腹板或軌道，需要輪距及受力資料。按件數均分不是題已提供的事實。",
+    "explanation": "一邊的總反力是兩輪作用的合成，並不能唯一決定各輪大小。要核對局部輪載、腹板或軌道，需要輪距及受力資料。按件數均分不是題已提供的事實。",
+    "optionExplanations": [
+      "將合計誤填成每輪會使荷載重複。",
+      "均分需要另外證明對稱或相應分配條件。",
+      "題給的合力本來就是豎向。",
+      "正確：區分端車整側合計與單輪的作用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大鋼構協會：Crane-Supporting Steel Structures 第四版",
+        "url": "https://www.cisc-icca.ca/engineers-corner-crane-supporting-steel-structures-4th-edition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2174",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2174,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "橋式天車跑道：輪壓與分配",
+    "question": "題設跑道梁兩輪向下 35、45 kN，第一輪在當下跨內距左 1.5 m，第二輪距左 3.5 m。這兩個輪載若以同一豎向合力代表，只為保留對支承的整體平衡，合力位置距左約多少？",
+    "options": [
+      "3.500 m",
+      "5.000 m",
+      "2.625 m",
+      "2.500 m"
+    ],
+    "answer": 2,
+    "solution": "輪壓合計 80 kN，對左端的一階矩為 35×1.5+45×3.5=210 kN·m。作用位置是 210/80=2.625 m。等效合力能保留整體力矩，但不能保證兩輪間梁內力的細節與原模型相同。",
+    "explanation": "輪壓合計 80 kN，對左端的一階矩為 35×1.5+45×3.5=210 kN·m。作用位置是 210/80=2.625 m。等效合力能保留整體力矩，但不能保證兩輪間梁內力的細節與原模型相同。",
+    "optionExplanations": [
+      "只取較大輪壓的作用點。",
+      "直接加兩位置，沒有求以合力為基準的作用線。",
+      "正確：用實際輪壓作為作用位置的權重。",
+      "這只是兩輪位置不加權的平均。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大鋼構協會：Crane-Supporting Steel Structures 第四版",
+        "url": "https://www.cisc-icca.ca/engineers-corner-crane-supporting-steel-structures-4th-edition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2175",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2175,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "橋式天車跑道：輪壓與分配",
+    "question": "一個教學走行梁的簡支跨度為 6 m。由左端量，在某時刻第一輪 32 kN 位於 x=1 m、第二輪 48 kN 位於 x=4 m。忽略梁重，右支承豎向反力約多少？",
+    "options": [
+      "80.00 kN",
+      "37.33 kN",
+      "42.67 kN",
+      "40.00 kN"
+    ],
+    "answer": 1,
+    "solution": "對左端取矩，右座反力乘 6 m，平衡 32×1+48×4=224 kN·m，故右支承反力約 37.33 kN。另一側反力由 80−37.33 得 42.67 kN。這是題給輪組當下位置的求值。",
+    "explanation": "對左端取矩，右座反力乘 6 m，平衡 32×1+48×4=224 kN·m，故右支承反力約 37.33 kN。另一側反力由 80−37.33 得 42.67 kN。這是題給輪組當下位置的求值。",
+    "optionExplanations": [
+      "是兩輪作用總量，未分左右。",
+      "正確：按兩輪位置各自取矩，再除支承跨度。",
+      "這是左側反力。",
+      "不應在兩輪及其位置非對稱時直接均分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大鋼構協會：Crane-Supporting Steel Structures 第四版",
+        "url": "https://www.cisc-icca.ca/engineers-corner-crane-supporting-steel-structures-4th-edition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2176",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2176,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "橋式天車跑道：輪壓與分配",
+    "question": "橋式天車教具同一輪組的兩輪剛好跨過一個走行梁的端接頭。左輪已在左側獨立跨，右輪在右側獨立跨，題定兩跨端部並非連續鋼梁。手算某一跨的單跨自由體時，何者正確？",
+    "options": [
+      "先確認哪幾個輪位真正落在該跨，不把跨外輪當成同跨集中力",
+      "只要兩輪屬同一台天車，便應把兩輪都加在所取任一跨",
+      "支承旁的輪壓必忽略，因沒有彎矩臂",
+      "把兩輪各一半均分到每一跨，一定可得到當下支反力"
+    ],
+    "answer": 0,
+    "solution": "輪壓透過實際軌道與跑道梁支承進入結構。若兩跨按題獨立分析，每一輪是否作用於某跨由它所在的位置決定，不能只按機械是否屬一組或見到鄰近支承便跨界複製作用。",
+    "explanation": "輪壓透過實際軌道與跑道梁支承進入結構。若兩跨按題獨立分析，每一輪是否作用於某跨由它所在的位置決定，不能只按機械是否屬一組或見到鄰近支承便跨界複製作用。",
+    "optionExplanations": [
+      "正確：與正在分析的自由體幾何邊界相符。",
+      "同一台設備可同時對不同跨施力。",
+      "即使對一端的力臂很短，輪壓仍可能有支座反力和局部效應。",
+      "跨別與位置不能以無條件均分代替。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大鋼構協會：Crane-Supporting Steel Structures 第四版",
+        "url": "https://www.cisc-icca.ca/engineers-corner-crane-supporting-steel-structures-4th-edition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2177",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2177,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "橋式天車跑道：輪壓與分配",
+    "question": "示範荷載工況中，輪壓表的靜態橋架與小車/吊載分項分別為 42、18 kN。本題指定只把 18 kN 的分項乘 1.2，其餘不改。此工況合成單輪輪壓為何？",
+    "options": [
+      "60.0 kN",
+      "21.6 kN",
+      "63.6 kN",
+      "72.0 kN"
+    ],
+    "answer": 2,
+    "solution": "題目的倍率只加到明示的第二分項，得到 18×1.2=21.6 kN，再加前項 42 kN，合計 63.6 kN。不能把課堂指定倍率當成適用真實設計的通用規定，也不能乘到整個原合力。",
+    "explanation": "題目的倍率只加到明示的第二分項，得到 18×1.2=21.6 kN，再加前項 42 kN，合計 63.6 kN。不能把課堂指定倍率當成適用真實設計的通用規定，也不能乘到整個原合力。",
+    "optionExplanations": [
+      "仍是兩原靜態分項相加，漏計指定修正。",
+      "為第二分項放大後的值，未加入橋架作用。",
+      "正確：每一係數先確認作用的分項，再加總。",
+      "將題目未允許放大的第一分項也乘倍率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大鋼構協會：Crane-Supporting Steel Structures 第四版",
+        "url": "https://www.cisc-icca.ca/engineers-corner-crane-supporting-steel-structures-4th-edition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2178",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2178,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "橋式天車跑道：輪壓與分配",
+    "question": "同一走行梁的驗證檔案只有滿載時最高單輪壓力，人員要因此認定所有支點與截面都已取得最不利工況。哪一項需要補查？",
+    "options": [
+      "單輪最大值所在位置即可證明所有部位已最不利",
+      "只要軌道水平，最大彎矩與最大支承反力必在同一台車位置",
+      "可忽略其他輪，只將數值最高一輪永遠放到跨中",
+      "輪位和間距在不同位置產生的反力、剪力及矩不必同時最大"
+    ],
+    "answer": 3,
+    "solution": "移動輪載作用的結構反應除了單輪大小，也受輪組位置、輪距與欲查反應的影響。跨中彎矩及支承附近剪力的最不利排列可能不同，須就各反應追蹤輪組而非只看一筆峰值。",
+    "explanation": "移動輪載作用的結構反應除了單輪大小，也受輪組位置、輪距與欲查反應的影響。跨中彎矩及支承附近剪力的最不利排列可能不同，須就各反應追蹤輪組而非只看一筆峰值。",
+    "optionExplanations": [
+      "一筆輪載極值不足以證明其他位置、反應已驗算。",
+      "不同反應的影響分布不同，軌道平不消除差異。",
+      "這會漏掉其他同時在跨內的輪和非跨中的控制工況。",
+      "正確：最大輪載不會唯一決定每個反應的控制位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大鋼構協會：Crane-Supporting Steel Structures 第四版",
+        "url": "https://www.cisc-icca.ca/engineers-corner-crane-supporting-steel-structures-4th-edition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2179",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2179,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "跑道側力、偏心與止擋力路",
+    "question": "教室模型某輪的豎向壓力 52 kN，軌中心線相對梁腹板線橫向偏 40 mm。若把該輪力移到腹板中心線表示，需加上多少等效力偶？",
+    "options": [
+      "2.08 kN·m",
+      "52.0 kN·m",
+      "0.208 kN·m",
+      "1,300 kN·m"
+    ],
+    "answer": 0,
+    "solution": "移置輪力到腹板中心線時要保留同樣的垂直力，另補原作用線偏心所形成的力偶。以 40 mm=0.04 m 乘 52 kN，得 2.08 kN·m。此處只算有偏心的輸入作用。",
+    "explanation": "移置輪力到腹板中心線時要保留同樣的垂直力，另補原作用線偏心所形成的力偶。以 40 mm=0.04 m 乘 52 kN，得 2.08 kN·m。此處只算有偏心的輸入作用。",
+    "optionExplanations": [
+      "正確：以垂直輪力乘橫向偏心距。",
+      "漏用偏心距，力的數值並非力矩。",
+      "毫米轉米時少了一個量級。",
+      "把偏距放到分母而非乘上。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal：跑道梁輪壓、軌道偏心及支承",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/388/387"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2180",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2180,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "跑道側力、偏心與止擋力路",
+    "question": "走行軌承受橫向向東 12 kN 的水平作用，作用線在剪心上方 0.22 m。另有一個輪壓分項恰好過剪心維持中心，題目只問繞梁縱軸的外加力矩大小。",
+    "options": [
+      "0 kN·m",
+      "12.0 kN·m",
+      "約 54.5 kN·m",
+      "2.64 kN·m"
+    ],
+    "answer": 3,
+    "solution": "剪心上方的水平力與縱向取矩軸相距 0.22 m，形成扭矩 12×0.22=2.64 kN·m。通過剪心的垂直輪力不提供此分項，但不能因此排除同時存在的偏心水平力。",
+    "explanation": "剪心上方的水平力與縱向取矩軸相距 0.22 m，形成扭矩 12×0.22=2.64 kN·m。通過剪心的垂直輪力不提供此分項，但不能因此排除同時存在的偏心水平力。",
+    "optionExplanations": [
+      "忽略了水平力作用線的高度差。",
+      "把水平力數值直接當成力矩。",
+      "誤用除法換算力矩。",
+      "正確：按水平側力與其垂直力臂求軸向矩。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal：跑道梁輪壓、軌道偏心及支承",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/388/387"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2181",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2181,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "跑道側力、偏心與止擋力路",
+    "question": "在指定基準座標下，某時刻跑道系統有縱向水平 8 kN、橫向水平 6 kN，兩者正交且同時。只問可用來描述該瞬間的水平合力大小。",
+    "options": [
+      "48 kN",
+      "10 kN",
+      "14 kN",
+      "2 kN"
+    ],
+    "answer": 1,
+    "solution": "縱橫方向互相垂直，需用向量長度 √(8²+6²)=10 kN。這是兩個同時分量的水平合力，不表示兩方向的支撐路徑相同，也不能直接作為單一錨件的需求。",
+    "explanation": "縱橫方向互相垂直，需用向量長度 √(8²+6²)=10 kN。這是兩個同時分量的水平合力，不表示兩方向的支撐路徑相同，也不能直接作為單一錨件的需求。",
+    "optionExplanations": [
+      "乘積也不是合力的單位。",
+      "正確：以正交分量的平方和開根號。",
+      "這是同方向的代數和，不是正交合力。",
+      "把兩個垂直方向當互相抵銷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大鋼構協會：Crane-Supporting Steel Structures 第四版",
+        "url": "https://www.cisc-icca.ca/engineers-corner-crane-supporting-steel-structures-4th-edition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2182",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2182,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "跑道側力、偏心與止擋力路",
+    "question": "一套天車跑道已有足夠的豎向梁支承，而軌端另設可接收試驗水平方向荷載的止擋。若要驗證止擋的縱向力能否傳到地基，哪路徑要優先核對？",
+    "options": [
+      "垂直梁標示尺寸一樣，就視為縱向力流已通過",
+      "直接沿用輪壓下的豎向反力作縱向支承力",
+      "止擋固定、跑道梁或集力構件、縱向支撐與基座的連續連接",
+      "只有軌道的頂面高程"
+    ],
+    "answer": 2,
+    "solution": "止擋作用是另一方向的外力，不能靠已知的垂直支承結果推論。要逐一辨認力如何由止擋接到收集水平力的構件、傳入側牆或支撐，最後再由足以承受該方向作用的基座送到地盤。",
+    "explanation": "止擋作用是另一方向的外力，不能靠已知的垂直支承結果推論。要逐一辨認力如何由止擋接到收集水平力的構件、傳入側牆或支撐，最後再由足以承受該方向作用的基座送到地盤。",
+    "optionExplanations": [
+      "相同的梁尺寸不是跨向支撐連通的憑據。",
+      "不同方向的反力及分析邊界不應互換。",
+      "正確：完整描述縱向作用需要的各節點和構件。",
+      "軌高資訊不能證明力能向下傳。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大鋼構協會：Crane-Supporting Steel Structures 第四版",
+        "url": "https://www.cisc-icca.ca/engineers-corner-crane-supporting-steel-structures-4th-edition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2183",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2183,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "跑道側力、偏心與止擋力路",
+    "question": "跑道梁上方另有側向穩定連接，沿軌方向允許熱伸縮，但橫向受力可傳遞。對這個課堂連接，可否把同一零件同時標成各方向都有效的剛性支座？",
+    "options": [
+      "可以，只要有固定螺栓便在三方向都剛接",
+      "可動方向與固定方向都是水平，不用區分",
+      "熱伸縮槽必在橫向也完全自由，無法承擔任何側力",
+      "不可，應依被限制與被放行的方向分設自由度"
+    ],
+    "answer": 3,
+    "solution": "連接具有方向性，沿軌可滑不代表橫向沒有拘束，也不代表其餘自由度都固定。模型要按構造用途和實際連結分配各向反力，避免動員並不存在的軌向抗力。",
+    "explanation": "連接具有方向性，沿軌可滑不代表橫向沒有拘束，也不代表其餘自由度都固定。模型要按構造用途和實際連結分配各向反力，避免動員並不存在的軌向抗力。",
+    "optionExplanations": [
+      "有螺栓並不能證明所有方向都有拘束。",
+      "不同水平軸向仍是不同的自由度。",
+      "槽的方向與實際橫向構造還須對照，不能一律全放行。",
+      "正確：可動與可傳力方向需在模型中分別指定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大鋼構協會：Crane-Supporting Steel Structures 第四版",
+        "url": "https://www.cisc-icca.ca/engineers-corner-crane-supporting-steel-structures-4th-edition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2184",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2184,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "跑道側力、偏心與止擋力路",
+    "question": "某跑道梁教具的軌道施加橫向 10 kN，這股力依題由一支高出下方對應支撐 0.30 m 的集力構件承接；另一截然不同的改版把有效距離減為 0.10 m，其餘同一分項不變。只問此距離造成的力矩減量。",
+    "options": [
+      "0.20 kN·m",
+      "2.0 kN·m",
+      "3.0 kN·m",
+      "1.0 kN·m"
+    ],
+    "answer": 1,
+    "solution": "同一橫向力之力矩隨其對比較基準的垂直力臂而變。原為 10×0.30=3，新為 10×0.10=1 kN·m；減量 2 kN·m。這是指定分項比較，非新構造的總矩值。",
+    "explanation": "同一橫向力之力矩隨其對比較基準的垂直力臂而變。原為 10×0.30=3，新為 10×0.10=1 kN·m；減量 2 kN·m。這是指定分項比較，非新構造的總矩值。",
+    "optionExplanations": [
+      "僅算出力臂差但未乘 10 kN。",
+      "正確：以兩工況力臂差乘不變的水平力。",
+      "這是舊方案的全量。",
+      "這是新方案的全量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal：跑道梁輪壓、軌道偏心及支承",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/388/387"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2185",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2185,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "跑道側力、偏心與止擋力路",
+    "question": "同一個輪組測試，橫向水平力作用時亦同時有垂直輪力。兩種作用會經不同的軌連接和抗側構件進入梁板。若提供的資料只有「軌道下的最大豎向壓縮」，用它判斷橫向阻擋件的力會有什麼缺口？",
+    "options": [
+      "因橫向力通常較小，可直接設定為零",
+      "軌在梁頂，兩方向的傳力環節都不需個別檢查",
+      "資料缺少對應橫向作用、分攤及接點幾何，豎向壓力無法直接代替",
+      "只要兩種作用同時發生，量值便一定相等"
+    ],
+    "answer": 2,
+    "solution": "豎向輪壓主要進入軌座和腹板，橫向作用還受扣件、上翼緣和橫支承的構造影響。只列豎向反力不會把橫向分量和分配補齊；就算兩筆同時存在，方向與大小也不可互換。",
+    "explanation": "豎向輪壓主要進入軌座和腹板，橫向作用還受扣件、上翼緣和橫支承的構造影響。只列豎向反力不會把橫向分量和分配補齊；就算兩筆同時存在，方向與大小也不可互換。",
+    "optionExplanations": [
+      "沒有橫向量測不能用零值替代。",
+      "位置相同仍需辨認不同方向的力流。",
+      "正確：保留橫向作用所需的獨立力量和附屬連接資料。",
+      "同時不代表相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大鋼構協會：Crane-Supporting Steel Structures 第四版",
+        "url": "https://www.cisc-icca.ca/engineers-corner-crane-supporting-steel-structures-4th-edition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2186",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2186,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "跑道側力、偏心與止擋力路",
+    "question": "現場照片的跑道軌上表面和舊梁中心線視覺接近，卻沒有軌到腹板中心線的相對尺寸，也未查看墊片及連接。若目標是取消輪壓偏心扭矩分項，這種照片能直接支持嗎？",
+    "options": [
+      "不能，應量出軌線與受力參考線的偏距，並查是否有水平力及其他作用線",
+      "能，只要拍照時看起來平順，工程上所有偏心必為零",
+      "只確認同一軌型號可推定同一偏心",
+      "不能，但只需要確認軌道顏色即可補足資料"
+    ],
+    "answer": 0,
+    "solution": "軌道外觀對齊不足以定量證明力線穿過構件的指定參考位置，仍需配合實際坐標、固定件及作用施加高程。如果有水平作用，亦可能因高程差形成其他扭矩。",
+    "explanation": "軌道外觀對齊不足以定量證明力線穿過構件的指定參考位置，仍需配合實際坐標、固定件及作用施加高程。如果有水平作用，亦可能因高程差形成其他扭矩。",
+    "optionExplanations": [
+      "正確：以量測幾何和實際力線核實能否忽略。",
+      "目視平直不會排除小的橫向偏心。",
+      "同一型號也可能在不同位置固定。",
+      "塗色無法提供偏距或水平力資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal：跑道梁輪壓、軌道偏心及支承",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/388/387"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2187",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2187,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "走行梁查驗：位移、循環與模型",
+    "question": "示範兩條等高跑道橫距 4.0 m，載重後軌頂分別下降 3 和 9 mm。只問兩軌連線偏離原水平線的小角度大小。",
+    "options": [
+      "0.75 mrad",
+      "1.50 mrad",
+      "2.25 mrad",
+      "3.00 mrad"
+    ],
+    "answer": 1,
+    "solution": "同向沉陷的差動為 9−3=6 mm，以兩軌距離 4,000 mm 作分母，得 0.0015 rad，即 1.50 mrad。若直接使用單一軌道的對地位移，便將共同沉陷混作兩軌的相對傾斜。",
+    "explanation": "同向沉陷的差動為 9−3=6 mm，以兩軌距離 4,000 mm 作分母，得 0.0015 rad，即 1.50 mrad。若直接使用單一軌道的對地位移，便將共同沉陷混作兩軌的相對傾斜。",
+    "optionExplanations": [
+      "只用下沉 3 mm 的單一數值。",
+      "正確：採用兩軌的位移差與實際軌距。",
+      "只用下沉 9 mm 的單一數值。",
+      "把兩個同向下沉相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大鋼構協會：Crane-Supporting Steel Structures 第四版",
+        "url": "https://www.cisc-icca.ca/engineers-corner-crane-supporting-steel-structures-4th-edition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2188",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2188,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "走行梁查驗：位移、循環與模型",
+    "question": "教具端梁支承的縱向力通道在一次測試同時報「整列在東端一個止擋傳 24 kN，西端止擋未接觸」。若報表準備把這 24 kN 各取一半給兩止擋，主要錯誤為何？",
+    "options": [
+      "西邊未接觸表示東邊也必無作用",
+      "只要水平總力正確，任何分配都能滿足個別接觸狀態",
+      "未接觸的止擋不能在此工況先假設分擔；應沿已接觸端追查力流",
+      "兩端各 12 kN 一定正確，因構造有兩個止擋"
+    ],
+    "answer": 2,
+    "solution": "接觸式止擋要在對應側的間隙已關閉後才會動員。題設同時紀錄只有東邊有接觸及受力，不能按硬體數量任意等分；需用真實工況的作用方向及連接核對。",
+    "explanation": "接觸式止擋要在對應側的間隙已關閉後才會動員。題設同時紀錄只有東邊有接觸及受力，不能按硬體數量任意等分；需用真實工況的作用方向及連接核對。",
+    "optionExplanations": [
+      "題給兩端有不同接觸狀態。",
+      "整體總量不能代替每個接點各自的力學邊界。",
+      "正確：逐端判定接觸在當下是否生效。",
+      "兩個實體存在不代表兩個都在同時工作。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大鋼構協會：Crane-Supporting Steel Structures 第四版",
+        "url": "https://www.cisc-icca.ca/engineers-corner-crane-supporting-steel-structures-4th-edition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2189",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2189,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "走行梁查驗：位移、循環與模型",
+    "question": "走行梁一處細節的試驗應力最大值 +46 MPa、最小值 +18 MPa，兩值來自同一次往返的有號時間歷程。若另一次兩極值升為 +56 和 +28 MPa，只比較應力範圍，何者正確？",
+    "options": [
+      "第二次大 10 MPa，因峰值大 10 MPa",
+      "第一次 64 MPa、第二次 84 MPa",
+      "兩次相同都為 10 MPa",
+      "兩次皆 28 MPa，雖平均應力不同"
+    ],
+    "answer": 3,
+    "solution": "應力範圍為一次循環內的最大有號值減最小有號值，依序為 46−18=28 與 56−28=28 MPa。兩個整體讀值一起平移 10 MPa，平均應力會提高但範圍不變；本題未評定疲勞合格。",
+    "explanation": "應力範圍為一次循環內的最大有號值減最小有號值，依序為 46−18=28 與 56−28=28 MPa。兩個整體讀值一起平移 10 MPa，平均應力會提高但範圍不變；本題未評定疲勞合格。",
+    "optionExplanations": [
+      "只比較峰值，漏掉最低應力也上升。",
+      "相加後不會得到循環範圍。",
+      "這是兩工況的共同抬高量。",
+      "正確：比較每圈的極值差，而非跨圈峰值差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大鋼構協會：Crane-Supporting Steel Structures 第四版",
+        "url": "https://www.cisc-icca.ca/engineers-corner-crane-supporting-steel-structures-4th-edition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2190",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2190,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "走行梁查驗：位移、循環與模型",
+    "question": "在教具記錄中，橋架往返一趟時，每次通過同一測點會分別出現兩個可明辨的相同循環（兩次通過共四個循環）。一小時完整往返 18 趟。只按題給計數規則，這一小時的循環數為多少？",
+    "options": [
+      "72",
+      "36",
+      "18",
+      "144"
+    ],
+    "answer": 0,
+    "solution": "一趟往返含去、回兩次通過，每次依題兩個循環，故一趟為 4 圈；18 趟共 18×4=72 圈。這是指定辨識規則的數學計數，真實的應力循環仍要依軌道位置與資料歷程檢視。",
+    "explanation": "一趟往返含去、回兩次通過，每次依題兩個循環，故一趟為 4 圈；18 趟共 18×4=72 圈。這是指定辨識規則的數學計數，真實的應力循環仍要依軌道位置與資料歷程檢視。",
+    "optionExplanations": [
+      "正確：把每趟、每次通過、每次辨識的層級都計入。",
+      "漏掉雙向通過或漏掉每次兩個循環。",
+      "把每趟直接視為一圈，無視題設的子循環。",
+      "在完成乘法後又對同一因素重複加倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大鋼構協會：Crane-Supporting Steel Structures 第四版",
+        "url": "https://www.cisc-icca.ca/engineers-corner-crane-supporting-steel-structures-4th-edition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2191",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2191,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "走行梁查驗：位移、循環與模型",
+    "question": "走行梁報表只量到豎向撓度，擬用來確認同工況下對軌道橫向偏移另給的服務界限。下列何者合理？",
+    "options": [
+      "豎向小代表任何方向皆小",
+      "改欄位名稱就能驗收",
+      "橫向界限應查對應的橫向位移，不可挪用豎向讀值",
+      "同用 mm 為單位就可互換"
+    ],
+    "answer": 2,
+    "solution": "走行梁在垂直及橫向可能有不同的作用與剛度，也可能由不同構件提供支承。報表沒有包含另一軸向的位移，不能直接證明橫向服務界限已滿足；須以對應位置及方向的資料核對。",
+    "explanation": "走行梁在垂直及橫向可能有不同的作用與剛度，也可能由不同構件提供支承。報表沒有包含另一軸向的位移，不能直接證明橫向服務界限已滿足；須以對應位置及方向的資料核對。",
+    "optionExplanations": [
+      "一個分量不足以求得另一分量。",
+      "改報表不能產生另一軸的物理資料。",
+      "正確：以幾何和方向相符的量測作驗證。",
+      "同一單位不能忽略向量方向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大鋼構協會：Crane-Supporting Steel Structures 第四版",
+        "url": "https://www.cisc-icca.ca/engineers-corner-crane-supporting-steel-structures-4th-edition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2192",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2192,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "走行梁查驗：位移、循環與模型",
+    "question": "同一跑道量測系統的左軌表面與右軌表面兩個高程都在往返後記錄，唯量測員換了儀器零點卻未做基準銜接。若欲判定幾次測試之間的相對高程差趨勢，應先確認什麼？",
+    "options": [
+      "兩段紀錄都用 mm，無需確認零點",
+      "先將歷史讀值全部乘二，反覆試驗才可比較",
+      "只看報告的最大輪壓即可找出軌間高差",
+      "核對同一時刻跨軌的共同高程基準與前後測次的定義"
+    ],
+    "answer": 3,
+    "solution": "同次左右相對高差可以消除確定共同的基準偏移；但若一側或兩次在未紀錄的基準下更換，不能當作可直接比較。要保持每次量測位置、左右軌共同基準及實際時刻一致。",
+    "explanation": "同次左右相對高差可以消除確定共同的基準偏移；但若一側或兩次在未紀錄的基準下更換，不能當作可直接比較。要保持每次量測位置、左右軌共同基準及實際時刻一致。",
+    "optionExplanations": [
+      "單位一致不能排除參考基準更改。",
+      "任意倍增不會恢復量測基準。",
+      "輪壓大小無法讀出兩軌的高程差。",
+      "正確：確認兩軌與不同測次的資料可追溯。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大鋼構協會：Crane-Supporting Steel Structures 第四版",
+        "url": "https://www.cisc-icca.ca/engineers-corner-crane-supporting-steel-structures-4th-edition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2193",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2193,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "走行梁查驗：位移、循環與模型",
+    "question": "示範台架正對某一輪壓行進點，腹板外側先看到很局部的變形，而全梁跨中撓度尚小。若目標是辨認該點輪壓在梁上的局部效應，應加什麼資料？",
+    "options": [
+      "同時記錄輪位置、軌與腹板近處變形及承壓幾何，對照整體撓度",
+      "只把跨中撓度報成平均值便可辨認輪下局部應力",
+      "用兩條軌的外觀顏色推知腹板作用",
+      "暫把輪位置移為跨中，就算實體不在那裡也可代表實測"
+    ],
+    "answer": 0,
+    "solution": "整體跨中撓度可以很小，但輪載局部仍可能使軌下翼緣及腹板附近變形。要辨認受力，需要輪載實際位置與幾何、近處相對變形，再和全梁量測分開比較而非互代。",
+    "explanation": "整體跨中撓度可以很小，但輪載局部仍可能使軌下翼緣及腹板附近變形。要辨認受力，需要輪載實際位置與幾何、近處相對變形，再和全梁量測分開比較而非互代。",
+    "optionExplanations": [
+      "正確：以控制區域的對應輪位置與局部測量研究機制。",
+      "跨中單點不足以定位靠近輪下的局部變化。",
+      "顏色不表示承壓及板的變位。",
+      "移動模型作用線會改變欲驗證的實際工況。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal：跑道梁輪壓、軌道偏心及支承",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/388/387"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2194",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2194,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "走行梁查驗：位移、循環與模型",
+    "question": "屋架試驗的天車供應資料上，兩張輪載圖對同一側端車分別註明「運送拆解狀態」與「正常組裝狀態」。建立正常跑道梁模型時何項判斷合宜？",
+    "options": [
+      "只要選較低者就一定代表最可驗證的使用工況",
+      "應辨識每表的工況和荷載邊界，不將不同狀態的輪壓與位置混作同一組",
+      "只要兩表數值都以 kN 表示便可直接混用",
+      "兩張表的每輪最大值都應同時代入"
+    ],
+    "answer": 1,
+    "solution": "運送狀態可能拆除了部分部件，輪組的載重乃至輪距也可能不同。不同工況資料不可互相拼湊，需選出實際運行的界限和配套位置，並令整個模型在同一當下平衡。",
+    "explanation": "運送狀態可能拆除了部分部件，輪組的載重乃至輪距也可能不同。不同工況資料不可互相拼湊，需選出實際運行的界限和配套位置，並令整個模型在同一當下平衡。",
+    "optionExplanations": [
+      "選較小不能證明其圖像符合實際用途。",
+      "正確：使用同一實體狀態及其成套數據。",
+      "量綱一樣不能替代工況吻合。",
+      "不同工況的各自峰值未必是物理上可同時出現的組合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大鋼構協會：Crane-Supporting Steel Structures 第四版",
+        "url": "https://www.cisc-icca.ca/engineers-corner-crane-supporting-steel-structures-4th-edition/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
