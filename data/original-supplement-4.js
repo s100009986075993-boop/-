@@ -8183,5 +8183,4069 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2508",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2508,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板承托與組裝查驗",
+    "question": "木質面結構保溫牆板在混凝土基礎上安裝。本工程已核准木底座及毛細隔離層，想省掉隔離層因面板不會直接看到地面。怎麼判定？",
+    "options": [
+      "依核准剖面維持牆底的毛細隔離",
+      "面材藏起來就無須隔離",
+      "只在外表重新上色即可",
+      "底板比面板厚就自然阻水"
+    ],
+    "answer": 0,
+    "solution": "毛細隔離處理混凝土和木質構件接觸界面的水分路徑，和能不能看見面板無關。應在木底座與基礎遮蔽前查明材料、位置及連續性符合核准詳圖；外側上色不能代替牆底界面的分隔。",
+    "explanation": "毛細隔離處理混凝土和木質構件接觸界面的水分路徑，和能不能看見面板無關。應在木底座與基礎遮蔽前查明材料、位置及連續性符合核准詳圖；外側上色不能代替牆底界面的分隔。",
+    "optionExplanations": [
+      "正確：檢查所需隱蔽層",
+      "可見性不改水分路徑",
+      "外表顏料不位於該界面",
+      "厚度不自動形成隔離"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "R-Control／SIPA 木面結構保溫複合板施工實務 §7",
+        "url": "https://rcontrolsips.com/resources/sip-best-practices/sip-panel-installation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2509",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2509,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板承托與組裝查驗",
+    "question": "原廠示例要求木質面 SIP 牆底板從樓板邊往內退 12 mm，以使外木面與樓板邊齊平。施工放樣目前標出的底板外邊只退 5 mm，需要將外邊再往內調多少？",
+    "options": [
+      "5 mm",
+      "7 mm",
+      "12 mm",
+      "17 mm"
+    ],
+    "answer": 1,
+    "solution": "應比較同一個樓板邊到牆底板外邊的退縮尺寸，目標十二毫米減掉已有的五毫米，尚需七毫米。這是依題示外側面材與樓板邊的配合，重新放樣後仍須確認實際板面及內側配置可與同一剖面相符。",
+    "explanation": "應比較同一個樓板邊到牆底板外邊的退縮尺寸，目標十二毫米減掉已有的五毫米，尚需七毫米。這是依題示外側面材與樓板邊的配合，重新放樣後仍須確認實際板面及內側配置可與同一剖面相符。",
+    "optionExplanations": [
+      "目前已有退縮量",
+      "正確：目標和現況的差",
+      "重複加上整個目標",
+      "把目標和現況相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Enercept SIP 原廠施工規範示例 §3.2",
+        "url": "https://enercept.com/wp-content/uploads/2025/04/Enercept-RTA-SIP-Specification-2-8-24-1-compressed.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2510",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2510,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板承托與組裝查驗",
+    "question": "木質 SIP 底板放樣時發現混凝土角部不方正，局部底座突出基礎，且兩側木面板的承托因此不完整。最適當的 QA 措施？",
+    "options": [
+      "用外裝飾板遮住外伸位置",
+      "直接假設突出段也和其他位置同承載",
+      "標出欠托範圍，暫停該段並請工程師及廠商複核底座構造",
+      "將外側木面板切掉以配合基礎"
+    ],
+    "answer": 2,
+    "solution": "底座既要提供安裝基準，也需符合兩側面板在剖面上的承托設計。局部凸出使接觸條件改變，應實測影響範圍、釐清是基礎誤差或節點需變更，再按專業核准修正；遮掩或切除木面會留下未檢明的構造。",
+    "explanation": "底座既要提供安裝基準，也需符合兩側面板在剖面上的承托設計。局部凸出使接觸條件改變，應實測影響範圍、釐清是基礎誤差或節點需變更，再按專業核准修正；遮掩或切除木面會留下未檢明的構造。",
+    "optionExplanations": [
+      "不恢復承托",
+      "基材失去對應就不可推定",
+      "正確：先保存實測及專業判斷",
+      "切蒙皮會改變結構板"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "R-Control／SIPA 木面結構保溫複合板施工實務 §7",
+        "url": "https://rcontrolsips.com/resources/sip-best-practices/sip-panel-installation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2511",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2511,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板承托與組裝查驗",
+    "question": "SIP 牆底板已定位，裡面有木屑和碎石。為何查驗應先要求清理，再進行上板？",
+    "options": [
+      "木屑多可提高板色均勻性",
+      "碎屑可以當定位榫常設",
+      "把碎屑藏起來就是成品保護",
+      "雜物會頂住底板界面，影響板縫配合和密封"
+    ],
+    "answer": 3,
+    "solution": "底板是牆板進入定位與密封的界面，碎屑存在時會形成局部隔墊，使板件未坐實或密封膠無法可靠接觸。原廠要求安裝前把承托位置清乾淨；不應指望板重壓平雜物，也不應把木屑當成核准的填充物。",
+    "explanation": "底板是牆板進入定位與密封的界面，碎屑存在時會形成局部隔墊，使板件未坐實或密封膠無法可靠接觸。原廠要求安裝前把承托位置清乾淨；不應指望板重壓平雜物，也不應把木屑當成核准的填充物。",
+    "optionExplanations": [
+      "雜物與板色無關",
+      "隔墊不是定位零件",
+      "覆蓋只讓缺陷難查",
+      "正確：指出承托和密封風險"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Enercept SIP 原廠施工規範示例 §3.2",
+        "url": "https://enercept.com/wp-content/uploads/2025/04/Enercept-RTA-SIP-Specification-2-8-24-1-compressed.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2512",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2512,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板承托與組裝查驗",
+    "question": "一棟簡單低樓 SIP 建築由角板開始，但角部兩片暫時豎直、彼此未成直角。若要避免多片板拼到最後才發現封不攏，先查哪項？",
+    "options": [
+      "在展開牆列前同時查相鄰面垂直與平面方正",
+      "只核對板材高度標籤",
+      "量兩片板的平均顏色",
+      "先固定其餘牆再微調門框"
+    ],
+    "answer": 0,
+    "solution": "兩片板各自鉛直，不代表它們在平面形成設計角度。角板是後續兩條牆線的共同起點，早期應按核准放樣同時驗垂直與方正；等牆列全部接完才改門框，不能消除原先從角部一路累積的幾何偏差。",
+    "explanation": "兩片板各自鉛直，不代表它們在平面形成設計角度。角板是後續兩條牆線的共同起點，早期應按核准放樣同時驗垂直與方正；等牆列全部接完才改門框，不能消除原先從角部一路累積的幾何偏差。",
+    "optionExplanations": [
+      "正確：檢核兩個獨立方向",
+      "高度不證明平面角度",
+      "色差不是幾何證據",
+      "誤差可能早已傳到封口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "R-Control／SIPA 木面結構保溫複合板施工實務 §7",
+        "url": "https://rcontrolsips.com/resources/sip-best-practices/sip-panel-installation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2513",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2513,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板承托與組裝查驗",
+    "question": "某山牆 SIP 的中央預留屋脊梁承接凹座。施工計畫原擬由兩端往中間組裝。依 SIPA 指引，遇這個中央定位重點可另外考慮哪項？",
+    "options": [
+      "不測凹座，讓梁把板推正",
+      "用中央凹座作定位起點並事前核對與相對山牆的軸線",
+      "只依屋簷外輪廓的照片",
+      "將凹座移到離備料區最近的板件"
+    ],
+    "answer": 1,
+    "solution": "普通牆常由轉角定位，但山牆若有屋脊梁指定的中央承接凹座，中央可以是更關鍵的定位基準。先確認兩端對應承接位置和梁軸線，再按核准施工次序安排牆板，可避免兩側累積偏差都集中到最後的中央開口。",
+    "explanation": "普通牆常由轉角定位，但山牆若有屋脊梁指定的中央承接凹座，中央可以是更關鍵的定位基準。先確認兩端對應承接位置和梁軸線，再按核准施工次序安排牆板，可避免兩側累積偏差都集中到最後的中央開口。",
+    "optionExplanations": [
+      "不應用梁強迫定位",
+      "正確：符合此例外定位重點",
+      "看外輪廓不能驗凹座中心",
+      "承接位置不能由搬運方便決定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "R-Control／SIPA 木面結構保溫複合板施工實務 §7",
+        "url": "https://rcontrolsips.com/resources/sip-best-practices/sip-panel-installation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2514",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2514,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板承托與組裝查驗",
+    "question": "一件木面 SIP 到貨後兩側木皮明顯受損且浸水，承包商想先封入牆列再補。原廠工程規範示例應怎麼處理？",
+    "options": [
+      "只在外面蓋一層板",
+      "先安裝再觀察若干年",
+      "隔離可疑板並依核准程序移除、替換嚴重受損板",
+      "把問題板放在最後即可"
+    ],
+    "answer": 2,
+    "solution": "木面、膠層與芯材為成套構件，過度濕損或明顯破壞的板不應先封進牆裡。原廠示例要求在延續施工前處理與更換；記錄板號與受損範圍可避免受損板混回合格批次。",
+    "explanation": "木面、膠層與芯材為成套構件，過度濕損或明顯破壞的板不應先封進牆裡。原廠示例要求在延續施工前處理與更換；記錄板號與受損範圍可避免受損板混回合格批次。",
+    "optionExplanations": [
+      "覆板會遮蔽損壞",
+      "事後難查且不符工序",
+      "正確：隔離並保留追溯",
+      "安裝順序不會修好板"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Enercept SIP 原廠施工規範示例 §3.2",
+        "url": "https://enercept.com/wp-content/uploads/2025/04/Enercept-RTA-SIP-Specification-2-8-24-1-compressed.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2515",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2515,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板承托與組裝查驗",
+    "question": "兩片木質 SIP 用板槽連接，外側 OSB 已互碰，但從可視板端看見兩芯層仍分開。如何做最符合系統查驗？",
+    "options": [
+      "外皮接上就全面合格",
+      "用面漆算成芯層接觸",
+      "直接加大力量直到木面變形",
+      "將芯層未貼合列入缺失並請核對接榫與板槽配合"
+    ],
+    "answer": 3,
+    "solution": "木質結構保溫板的皮面相碰，不能證明板內左右芯材也按該詳圖就位。應由仍可檢查的板端查明未接合的原因，在適當處置得到核准前，不可僅靠外觀或用過度的壓力讓板面受損。",
+    "explanation": "木質結構保溫板的皮面相碰，不能證明板內左右芯材也按該詳圖就位。應由仍可檢查的板端查明未接合的原因，在適當處置得到核准前，不可僅靠外觀或用過度的壓力讓板面受損。",
+    "optionExplanations": [
+      "只看到面皮",
+      "漆不是芯層",
+      "強迫可能傷害板件",
+      "正確：實地驗證隱藏接合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "R-Control／SIPA 木面結構保溫複合板施工實務 §7",
+        "url": "https://rcontrolsips.com/resources/sip-best-practices/sip-panel-installation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2516",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2516,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板承托與組裝查驗",
+    "question": "某 SIP 牆已進到臨時支撐需移交下一工種的階段。現場以「牆板已鉛直」作為允許拆掉支撐的唯一紀錄，監造應補核哪個條件？",
+    "options": [
+      "按核准工序確認永久系統已建立且達拆撐條件",
+      "只查牆面顏色一致",
+      "把臨時支撐視為固定裝飾",
+      "只問作業面是否乾燥"
+    ],
+    "answer": 0,
+    "solution": "鉛直量測只證明當時幾何，不能證明其穩定不仰賴臨時支撐。原廠及行業指引把臨時支撐視為完整系統建成前的施工穩定措施，移除應依核准工序查永久連接等條件，不能以單次垂直量測代替。",
+    "explanation": "鉛直量測只證明當時幾何，不能證明其穩定不仰賴臨時支撐。原廠及行業指引把臨時支撐視為完整系統建成前的施工穩定措施，移除應依核准工序查永久連接等條件，不能以單次垂直量測代替。",
+    "optionExplanations": [
+      "正確：確認結構狀態而非只量角度",
+      "色澤不提供穩定證據",
+      "用途不同",
+      "乾燥與能否拆除無直接關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "R-Control／SIPA 木面結構保溫複合板施工實務 §7",
+        "url": "https://rcontrolsips.com/resources/sip-best-practices/sip-panel-installation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2517",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2517,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板承托與組裝查驗",
+    "question": "Enercept 工程規範示例採 SIP 專用螺絲時，進入指定承托材深度至少 25.4 mm。題設 125 mm 螺絲有 103 mm 才抵達承托材，略去端型差異，判定如何？",
+    "options": [
+      "進入 103 mm，可接受",
+      "進入 22 mm，短少 3.4 mm",
+      "進入 28.4 mm，可接受",
+      "進入 125 mm，可接受"
+    ],
+    "answer": 1,
+    "solution": "有效進入深度只算螺絲到達指定承托材之後的部分。以總長一百二十五毫米減到達承托材前的一百零三毫米，剩二十二毫米，比本題核准下限二十五點四毫米少三點四毫米；不能以螺絲全長代替。",
+    "explanation": "有效進入深度只算螺絲到達指定承托材之後的部分。以總長一百二十五毫米減到達承托材前的一百零三毫米，剩二十二毫米，比本題核准下限二十五點四毫米少三點四毫米；不能以螺絲全長代替。",
+    "optionExplanations": [
+      "這段在承托材之前",
+      "正確：總長扣除非承托路徑",
+      "沒有對應題設差值",
+      "漏扣面板等材料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Enercept SIP 原廠施工規範示例 §3.2",
+        "url": "https://enercept.com/wp-content/uploads/2025/04/Enercept-RTA-SIP-Specification-2-8-24-1-compressed.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2518",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2518,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板承托與組裝查驗",
+    "question": "木面 SIP 接縫旁兩側有釘固，試裝卻完全沒用核准的 SIP 封膠。金屬緊固件齊全能否視為接縫密封合格？",
+    "options": [
+      "可，釘頭會把整條縫連續封起來",
+      "可，板型證書涵蓋所有工序",
+      "不能，機械固定與密封都應按原廠詳圖查證",
+      "只要使用較長釘就無需封膠"
+    ],
+    "answer": 2,
+    "solution": "釘或螺絲把板件、接榫與底座連結，但它們出現在離散點位，不能將連續接縫封氣。原廠要求依指定放置封膠並用適合的固定件；應在接縫遮蔽前核對兩種工序，而不是用更多釘子代替一條膠。",
+    "explanation": "釘或螺絲把板件、接榫與底座連結，但它們出現在離散點位，不能將連續接縫封氣。原廠要求依指定放置封膠並用適合的固定件；應在接縫遮蔽前核對兩種工序，而不是用更多釘子代替一條膠。",
+    "optionExplanations": [
+      "離散釘點不是氣密線",
+      "出廠文件不證明現場用膠",
+      "正確：正確分開兩項要求",
+      "較長不會產生連續密封"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Enercept SIP 原廠施工規範示例 §3.2",
+        "url": "https://enercept.com/wp-content/uploads/2025/04/Enercept-RTA-SIP-Specification-2-8-24-1-compressed.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2519",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2519,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板承托與組裝查驗",
+    "question": "兩片外觀相近的木面結構保溫板接頭，一處圖定薄面嵌條，另一處傳遞集中荷載指定木構件型嵌條。料件不足時，哪種做法適當？",
+    "options": [
+      "一律用薄面嵌條降低熱橋",
+      "任選同深度的板條頂替",
+      "同品牌的接頭都能自由互換",
+      "按各接頭核准用途核對材件，變更須經專業確認"
+    ],
+    "answer": 3,
+    "solution": "面嵌條和木構件型嵌條的配置與責任不同，有的重視熱橋，有的要配合節點承擔指定作用。料件厚度、顏色或品牌都不能證明用途等效，應守住接頭圖逐點配對；若因短缺改選他料，先提核准變更。",
+    "explanation": "面嵌條和木構件型嵌條的配置與責任不同，有的重視熱橋，有的要配合節點承擔指定作用。料件厚度、顏色或品牌都不能證明用途等效，應守住接頭圖逐點配對；若因短缺改選他料，先提核准變更。",
+    "optionExplanations": [
+      "熱橋改善不等於結構等效",
+      "外形不證明設計性能",
+      "同牌仍有不同接頭功能",
+      "正確：依節點用途而非通用外觀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America Solution Center（PNNL），結構保溫板外殼施工",
+        "url": "https://basc.pnnl.gov/resource-guides/structural-insulated-panels-sips"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2520",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2520,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板承托與組裝查驗",
+    "question": "木面 SIP 安裝組提出「任何現場缺口皆先切再送審」。已核准的產品評估資料限定只能作核准圖上標示的開槽或切割。監造怎麼處理？",
+    "options": [
+      "先標示衝突並等核准文件更新，再處理所需改動",
+      "所有小缺口都推定可以切",
+      "鄰板同厚便可借用其開口",
+      "完成後只在表面補漆即可"
+    ],
+    "answer": 0,
+    "solution": "現場整板開槽或切割可能改掉已核准的蒙皮、支承與開口構造，不能由工班自行定義安全缺口。若圖未列改動，需先保留原板、將實測衝突送交設計和原廠確認，拿到適用的核准細部後才能實施。",
+    "explanation": "現場整板開槽或切割可能改掉已核准的蒙皮、支承與開口構造，不能由工班自行定義安全缺口。若圖未列改動，需先保留原板、將實測衝突送交設計和原廠確認，拿到適用的核准細部後才能實施。",
+    "optionExplanations": [
+      "正確：正確把核准置於切割之前",
+      "尺寸小不等於不涉及性能",
+      "同厚板用途可能不同",
+      "表面補漆不恢復構造"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES ESR-4693：Enercept SIP 核准切割、保護與室內熱屏障",
+        "url": "https://enercept.com/wp-content/uploads/esr-4693.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2521",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2521,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板承托與組裝查驗",
+    "question": "木面 SIP 送審要求第三方標籤並以單一核准製造商成套供應。到場兩批外觀一樣，其中一批標籤來源不明。可怎麼處理？",
+    "options": [
+      "將兩批重新貼同一工地標籤就放行",
+      "分開隔離並向供應文件查該批的認證及成套來源",
+      "因表皮木色相同可直接混裝",
+      "僅比對板面手感即可"
+    ],
+    "answer": 1,
+    "solution": "第三方標示的目的在於讓已交付的個別板件能回對核准來源及產品證明。來源不明的貨即使外觀相同，也應先分區識別並查送審與到貨文件；工地自印標籤不能補足製造端認證。",
+    "explanation": "第三方標示的目的在於讓已交付的個別板件能回對核准來源及產品證明。來源不明的貨即使外觀相同，也應先分區識別並查送審與到貨文件；工地自印標籤不能補足製造端認證。",
+    "optionExplanations": [
+      "自貼不等於原證據",
+      "正確：保留追溯後核對",
+      "木色不能識別原廠體系",
+      "手感不是第三方證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Enercept SIP 原廠施工規範示例 §3.2",
+        "url": "https://enercept.com/wp-content/uploads/2025/04/Enercept-RTA-SIP-Specification-2-8-24-1-compressed.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2522",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2522,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板機電與外殼查驗",
+    "question": "木面 SIP 牆板的豎向配線槽在廠內已形成。現場底板有一個開孔但不在槽中心線上。合板前先查什麼？",
+    "options": [
+      "換較細配線就當合格",
+      "把板號倒貼以改方位",
+      "按核准製造圖核對底板孔和內部槽的實際對位",
+      "封上後再任意切走外側皮面"
+    ],
+    "answer": 2,
+    "solution": "預製線槽埋在保溫芯材中，底板引入口必須能與槽實際連通。應在板到位遮蔽前依核准圖核對孔、槽與板號，錯位應採核准方式處理而不是隨意破壞木質蒙皮；外表量到孔並不等於下游路徑連續。",
+    "explanation": "預製線槽埋在保溫芯材中，底板引入口必須能與槽實際連通。應在板到位遮蔽前依核准圖核對孔、槽與板號，錯位應採核准方式處理而不是隨意破壞木質蒙皮；外表量到孔並不等於下游路徑連續。",
+    "optionExplanations": [
+      "細線不使兩孔相接",
+      "板號不是槽位改造",
+      "正確：查驗穿過隱蔽界面的路徑",
+      "隨意切面材違反核准條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "R-Control／SIPA 木面結構保溫複合板施工實務 §7",
+        "url": "https://rcontrolsips.com/resources/sip-best-practices/sip-panel-installation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2523",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2523,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板機電與外殼查驗",
+    "question": "兩片木面 SIP 的芯材橫向線槽在同一高程，但中間的連接嵌條沒有圖定通孔。這段查驗怎麼判？",
+    "options": [
+      "兩側槽等高已證明貫通",
+      "把定位膠倒在兩端即可",
+      "只要有預留開關盒就可放行",
+      "接頭仍堵斷，應查嵌條依核准圖預留及兩端連通"
+    ],
+    "answer": 3,
+    "solution": "線槽在兩塊板各自存在並不會穿過中間的實體嵌條，若沒有已核准的穿越配置，仍會留下不通的一段。裝板前要核對配線高程和接頭嵌條的配套條件，不能只從各板的槽等高推論水平路徑已完成。",
+    "explanation": "線槽在兩塊板各自存在並不會穿過中間的實體嵌條，若沒有已核准的穿越配置，仍會留下不通的一段。裝板前要核對配線高程和接頭嵌條的配套條件，不能只從各板的槽等高推論水平路徑已完成。",
+    "optionExplanations": [
+      "同標高不等於有連續空間",
+      "膠不構成槽",
+      "盒體存在不能證明中間暢通",
+      "正確：檢查阻斷點本身"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "R-Control／SIPA 木面結構保溫複合板施工實務 §7",
+        "url": "https://rcontrolsips.com/resources/sip-best-practices/sip-panel-installation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2524",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2524,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板機電與外殼查驗",
+    "question": "在木面 SIP 外牆需要增加一個設備點，製造圖沒有對應豎槽。哪種重新協調做法較合理？",
+    "options": [
+      "先檢討由室內服務層或內牆改走，必要時提原廠核准的改圖",
+      "先把蒙皮切出沿牆長的槽",
+      "挖掉任意承托嵌條以借道",
+      "把底板連續段都切開以便日後選路"
+    ],
+    "answer": 0,
+    "solution": "製造後新增的線路路徑不應以任意破壞 SIP 木皮或連接材為前提。可先協調由室內服務層或內牆提供替代路徑，再將必要衝突交原廠與設計端確認；如此把配線需求和已核准的牆構造分開處理。",
+    "explanation": "製造後新增的線路路徑不應以任意破壞 SIP 木皮或連接材為前提。可先協調由室內服務層或內牆提供替代路徑，再將必要衝突交原廠與設計端確認；如此把配線需求和已核准的牆構造分開處理。",
+    "optionExplanations": [
+      "正確：優先做不破壞蒙皮的協調",
+      "會切斷連續面材",
+      "未核准削去接頭構件",
+      "開大底板違背安裝圖"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America Solution Center（PNNL），結構保溫板外殼施工",
+        "url": "https://basc.pnnl.gov/resource-guides/structural-insulated-panels-sips"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2525",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2525,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板機電與外殼查驗",
+    "question": "木面 SIP 外牆的預留電盒已有配線，牆內線槽在盒周直接對室內開放。氣密施工交接要查什麼？",
+    "options": [
+      "只量盒子的裝飾面板寬",
+      "核對盒周及線槽的核准密封，不堵塞配件功能",
+      "關閉牆面燈具開關即算氣密",
+      "只記線越少越不會漏風"
+    ],
+    "answer": 1,
+    "solution": "配線路線完成後仍可能經電盒四周與芯層槽形成空氣通道。應在內裝封閉前依核准詳圖檢查適用密封材料是否連續，同時保留電盒功能並符合相關配件要求；按鍵開關或面板尺寸不是氣密性證據。",
+    "explanation": "配線路線完成後仍可能經電盒四周與芯層槽形成空氣通道。應在內裝封閉前依核准詳圖檢查適用密封材料是否連續，同時保留電盒功能並符合相關配件要求；按鍵開關或面板尺寸不是氣密性證據。",
+    "optionExplanations": [
+      "外框大小不驗漏路",
+      "正確：處理從線槽到室內的通道",
+      "開關管制電路，不封空氣",
+      "漏氣不是依線條數判定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America Solution Center（PNNL），結構保溫板外殼施工",
+        "url": "https://basc.pnnl.gov/resource-guides/structural-insulated-panels-sips"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2526",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2526,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板機電與外殼查驗",
+    "question": "木面 SIP 牆樣板的所有拼接縫都有氣密膠，但圖定外裝前的排水層在基腳處沒有接到向外排水的收邊。怎麼判定？",
+    "options": [
+      "內側膠施工合格即等同外側排水合格",
+      "外裝遮住便可",
+      "另查外排水層到基腳收邊的連續性",
+      "把內側膠加厚就能排外水"
+    ],
+    "answer": 2,
+    "solution": "氣密膠控制空氣經板縫流動，外側排水構造則引導已經進入飾面背後的水回到外部。基腳收邊未接續排水層時，外側水路仍不清楚，不能用內部氣密合格推定所有雨水界面同時合格。",
+    "explanation": "氣密膠控制空氣經板縫流動，外側排水構造則引導已經進入飾面背後的水回到外部。基腳收邊未接續排水層時，外側水路仍不清楚，不能用內部氣密合格推定所有雨水界面同時合格。",
+    "optionExplanations": [
+      "混淆兩個控制層",
+      "覆蓋未補排水路徑",
+      "正確：從排水面查到向外出口",
+      "內部膠不接外側出水路"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America Solution Center（PNNL），結構保溫板外殼施工",
+        "url": "https://basc.pnnl.gov/resource-guides/structural-insulated-panels-sips"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2527",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2527,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板機電與外殼查驗",
+    "question": "木面 SIP 完成安裝後，本案規劃在石膏板遮蔽前做氣密排查。壓差設備已就位，哪項應施作較合理？",
+    "options": [
+      "只看屋外風向",
+      "用牆面平整度代替氣密",
+      "等全屋固定家具完成才首次查接縫",
+      "利用可接近狀態沿接縫定位漏氣，再修復並複驗"
+    ],
+    "answer": 3,
+    "solution": "整棟壓差測試可顯示外殼有多少空氣滲漏，但要修復仍需在可見位置定位漏縫。內裝前接合界面較易接近，適合結合壓差與核准漏點檢查方法找出問題，完成修復再測；延後到封板後會失去早期查驗機會。",
+    "explanation": "整棟壓差測試可顯示外殼有多少空氣滲漏，但要修復仍需在可見位置定位漏縫。內裝前接合界面較易接近，適合結合壓差與核准漏點檢查方法找出問題，完成修復再測；延後到封板後會失去早期查驗機會。",
+    "optionExplanations": [
+      "風向不是檢測結果",
+      "平面度與漏氣是不同指標",
+      "延後增加遮蔽",
+      "正確：結合整體量測與局部定位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America Solution Center（PNNL），結構保溫板外殼施工",
+        "url": "https://basc.pnnl.gov/resource-guides/structural-insulated-panels-sips"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2528",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2528,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板機電與外殼查驗",
+    "question": "木面 SIP 外殼以同一壓差及相同邊界測得封補前漏氣量 840、封補後 630 m³/h，約定至少下降 20%。結果如何？",
+    "options": [
+      "下降 25%，達標",
+      "下降 33.3%，達標",
+      "下降 210%，達標",
+      "下降 75%，未達標"
+    ],
+    "answer": 0,
+    "solution": "差值八百四十減六百三十，為每小時二百一十立方公尺。以封補前的基準分母八百四十計算，下降百分之二十五，超過約定的百分之二十；只在壓差、測試邊界和條件相同時可如此解讀前後改善。",
+    "explanation": "差值八百四十減六百三十，為每小時二百一十立方公尺。以封補前的基準分母八百四十計算，下降百分之二十五，超過約定的百分之二十；只在壓差、測試邊界和條件相同時可如此解讀前後改善。",
+    "optionExplanations": [
+      "正確：正確使用原值為分母",
+      "錯以改善後為分母",
+      "差值不是百分比",
+      "七十五是剩餘比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America Solution Center（PNNL），結構保溫板外殼施工",
+        "url": "https://basc.pnnl.gov/resource-guides/structural-insulated-panels-sips"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2529",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2529,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板機電與外殼查驗",
+    "question": "木面 SIP 產品評估報告把核准熱屏障列為隔開泡沫芯與室內的構造層，樣板只上了木質表面的透明塗料。如何判定？",
+    "options": [
+      "泡沫在板中間，油漆可自動算成核准屏障",
+      "核對核准內側熱屏障構造，不能把未列入的飾面自行取代",
+      "只要不露出泡沫顆粒便可放行",
+      "熱屏障只用在出貨運輸時"
+    ],
+    "answer": 1,
+    "solution": "適用的產品評估文件把室內熱屏障列作特定構造要求，和表面看起來有一道裝飾塗層不同。應對照本案核准評估和施工圖檢查內側材料與裝設；未列入的透明漆不能因美觀或遮住材質就當成合格替代。",
+    "explanation": "適用的產品評估文件把室內熱屏障列作特定構造要求，和表面看起來有一道裝飾塗層不同。應對照本案核准評估和施工圖檢查內側材料與裝設；未列入的透明漆不能因美觀或遮住材質就當成合格替代。",
+    "optionExplanations": [
+      "不能從芯層位置推定屏障",
+      "正確：回到核准構造及材料",
+      "不見芯料不等於有核准層",
+      "這是永久構造要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES ESR-4693：Enercept SIP 核准切割、保護與室內熱屏障",
+        "url": "https://enercept.com/wp-content/uploads/esr-4693.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2530",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2530,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板機電與外殼查驗",
+    "question": "內裝圖定要求 SIP 木面縫與石膏板豎縫最少相隔 150 mm。SIP 縫為 900、2,100、3,300 mm，室內縫擬設 1,020、2,335、3,410 mm，每條只與最近 SIP 縫比，哪兩條不足？",
+    "options": [
+      "第一與第二",
+      "只有第二",
+      "第一與第三",
+      "第二與第三"
+    ],
+    "answer": 2,
+    "solution": "以最近的兩層縫定位差計算，三處依序為一百二十、二百三十五、一百一十毫米。第一和第三都小於要求的一百五十毫米，應調整這兩道內裝接縫；不能只以三處平均偏距作為是否錯縫的依據。",
+    "explanation": "以最近的兩層縫定位差計算，三處依序為一百二十、二百三十五、一百一十毫米。第一和第三都小於要求的一百五十毫米，應調整這兩道內裝接縫；不能只以三處平均偏距作為是否錯縫的依據。",
+    "optionExplanations": [
+      "第二處有足夠錯開，第三也不能漏",
+      "第二是三處中距離最大者",
+      "正確：兩個不足處都選到了",
+      "第一不應漏查且第二合格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America Solution Center（PNNL），結構保溫板外殼施工",
+        "url": "https://basc.pnnl.gov/resource-guides/structural-insulated-panels-sips"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2531",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2531,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板機電與外殼查驗",
+    "question": "某外飾面供應商的通用固定表原為固定在木立柱，但工地剖面沒有對位立柱，緊固件將只進入 SIP 外層 OSB。應如何確認？",
+    "options": [
+      "把 OSB 視為全牆同厚實木",
+      "只需查飾面本身顏色",
+      "把原立柱表的標題換成 OSB 即可",
+      "查實際承托基材，對照外飾原廠要求及適用的木面固定依據"
+    ],
+    "answer": 3,
+    "solution": "外飾固定表可能以螺絲進入木立柱為假設，僅進入薄木皮時，緊固件有效接合條件不同。應按實際 SIP 外層及飾面系統查適用的固定及原廠資料，必要時由專業確認；換標題或增加裝飾料不會改善固定基材。",
+    "explanation": "外飾固定表可能以螺絲進入木立柱為假設，僅進入薄木皮時，緊固件有效接合條件不同。應按實際 SIP 外層及飾面系統查適用的固定及原廠資料，必要時由專業確認；換標題或增加裝飾料不會改善固定基材。",
+    "optionExplanations": [
+      "薄木面不是立柱等效物",
+      "飾面顏色無承載證明",
+      "改標題不改物理條件",
+      "正確：核對固定路徑及適用依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America Solution Center（PNNL），結構保溫板外殼施工",
+        "url": "https://basc.pnnl.gov/resource-guides/structural-insulated-panels-sips"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2532",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2532,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板機電與外殼查驗",
+    "question": "建材管理計畫把含溶劑的維護品放在 SIP 裸露芯材旁，承包商表示標籤說可清洗金屬即可採用。哪項最先要辨認？",
+    "options": [
+      "與指定泡沫芯材及裸露邊界的相容性",
+      "金屬清洗力越高越好",
+      "面材名稱含木，所有溶劑均相容",
+      "只靠將瓶子換標籤避免風險"
+    ],
+    "answer": 0,
+    "solution": "木面 SIP 的裸露邊口仍可能接觸芯材，對金屬適用的清潔品不一定適用於指定泡沫或膠結界面。原廠要求避免芯材受不相容溶劑與蒸氣影響，需核對相容資料、清理方式及儲放分隔，不能只看金屬使用標籤。",
+    "explanation": "木面 SIP 的裸露邊口仍可能接觸芯材，對金屬適用的清潔品不一定適用於指定泡沫或膠結界面。原廠要求避免芯材受不相容溶劑與蒸氣影響，需核對相容資料、清理方式及儲放分隔，不能只看金屬使用標籤。",
+    "optionExplanations": [
+      "正確：查真正接觸的材料",
+      "清洗力不代表相容",
+      "表皮材不等於芯材",
+      "換標不改內容物"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Enercept SIP 原廠施工規範示例 §3.2",
+        "url": "https://enercept.com/wp-content/uploads/2025/04/Enercept-RTA-SIP-Specification-2-8-24-1-compressed.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2533",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2533,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板機電與外殼查驗",
+    "question": "木面 SIP 設備都待最後封板，有人主張把粗給水管藏入原廠只作配線的芯層通道。怎樣辦較符合一般查驗？",
+    "options": [
+      "既有管道一律可作任意用途",
+      "優先改排於內牆或獨立服務空間，必要更動先核准",
+      "先切底板以容納給水設備",
+      "把所有接頭留在芯層中不必檢視"
+    ],
+    "answer": 1,
+    "solution": "原設線槽是給定配置，不應改成粗給水及其接頭的安裝空間。把需檢修的給水安排在適當內牆或服務空間，可減少對外殼及蒙皮開口的影響；任何改動原板材的管線方案都要先照核准程序處理。",
+    "explanation": "原設線槽是給定配置，不應改成粗給水及其接頭的安裝空間。把需檢修的給水安排在適當內牆或服務空間，可減少對外殼及蒙皮開口的影響；任何改動原板材的管線方案都要先照核准程序處理。",
+    "optionExplanations": [
+      "不同用途的通道要求不同",
+      "正確：提供不任意破壞面板的合理路徑",
+      "切底板須先審核",
+      "隱藏接頭沒有解決可維護性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America Solution Center（PNNL），結構保溫板外殼施工",
+        "url": "https://basc.pnnl.gov/resource-guides/structural-insulated-panels-sips"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2534",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2534,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板機電與外殼查驗",
+    "question": "工廠預製木面 SIP 組套的門窗粗開口已按製造圖訂好。現場只看窗框品牌，打算等到封板才查開口座標。較恰當的品質關卡？",
+    "options": [
+      "等飾面完成後才查差異",
+      "比較窗框箱的體積即可",
+      "在組板與遮蔽前，把板號、開口中心和粗開口尺寸對回核准圖",
+      "先將所有窗往同方向平移"
+    ],
+    "answer": 2,
+    "solution": "預製組套的開口位置、尺寸與板號在製造和構造方案中就已相互連動。宜在固定與遮蔽前核對粗開口坐標和實寸，才有機會識別板件放錯或製造偏差；窗框品牌或紙箱尺寸不代表牆體開口正確。",
+    "explanation": "預製組套的開口位置、尺寸與板號在製造和構造方案中就已相互連動。宜在固定與遮蔽前核對粗開口坐標和實寸，才有機會識別板件放錯或製造偏差；窗框品牌或紙箱尺寸不代表牆體開口正確。",
+    "optionExplanations": [
+      "錯過可查及可調時點",
+      "包裝不代表粗開口",
+      "正確：直接更新實測與構件識別",
+      "平移可能新增其他衝突"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America Solution Center（PNNL），結構保溫板外殼施工",
+        "url": "https://basc.pnnl.gov/resource-guides/structural-insulated-panels-sips"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2535",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2535,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木面結構保溫板機電與外殼查驗",
+    "question": "木面 SIP 某一個板縫詳圖要求 4 道連續封膠，各道沿 3.2 m 板高。若共有 5 個同型板縫，忽略轉接和耗損，理論膠線長度是多少？",
+    "options": [
+      "16 m",
+      "20 m",
+      "48 m",
+      "64 m"
+    ],
+    "answer": 3,
+    "solution": "單一板縫有四道各三點二公尺的封膠路線，共十二點八公尺。五道同型板縫合計六十四公尺，只表示估算的線長，不能換算成瓶數，除非另知道管口、截面與供應量；更不能拿總用量來證明每道線未中斷。",
+    "explanation": "單一板縫有四道各三點二公尺的封膠路線，共十二點八公尺。五道同型板縫合計六十四公尺，只表示估算的線長，不能換算成瓶數，除非另知道管口、截面與供應量；更不能拿總用量來證明每道線未中斷。",
+    "optionExplanations": [
+      "將每個接點誤作一道",
+      "計到道數但未乘板高",
+      "不符五個同型板縫",
+      "正確：以縫數乘道數再乘每道長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America Solution Center（PNNL），結構保溫板外殼施工",
+        "url": "https://basc.pnnl.gov/resource-guides/structural-insulated-panels-sips"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2036",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2036,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "新建門廳的循環風機裝置有一段給氣流裡微粒帶電，另一段有相對帶電的金屬板。圖說詢問這些板最主要用來做什麼？",
+    "options": [
+      "作為蓄水填料，使氣流增加含濕量",
+      "將已帶電微粒收集到板上，供設備定期維護",
+      "用板面光線直接分解所有氣體污染物",
+      "把帶電粒子全部重新送回門廳"
+    ],
+    "answer": 1,
+    "solution": "靜電集塵器先使氣流中的微粒帶電，再以收集區電場把帶電顆粒移向集塵板，使粒子離開流過設備的空氣；未收集的粒子仍可能穿透而出，這也不等於氣態污染物已移除。",
+    "explanation": "靜電集塵器先使氣流中的微粒帶電，再以收集區電場把帶電顆粒移向集塵板，使粒子離開流過設備的空氣；未收集的粒子仍可能穿透而出，這也不等於氣態污染物已移除。",
+    "optionExplanations": [
+      "這不是此類設備的基本集塵機理。",
+      "正確：集塵板提供可維護的顆粒收集面。",
+      "不能由金屬收集板推定所有氣體會分解。",
+      "將所有顆粒送回去與收集原理相反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：住宅空氣清淨設備技術摘要，第 3 版",
+        "url": "https://www.epa.gov/sites/default/files/2018-07/documents/residential_air_cleaners_-_a_technical_summary_3rd_edition.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2037",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2037,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "兩種房間裝置均會使微粒帶電。甲有裝在氣路內的收集板，乙沒有專用收集板。乙運轉後發現牆角積灰增加。這個差異可怎麼解讀？",
+    "options": [
+      "乙的牆角積灰是所有氣態污染物已分解的證據",
+      "甲乙均無法讓顆粒附著到任何表面",
+      "乙可能讓帶電微粒落在房間表面，不能等同甲在設備內收集",
+      "乙既然沒有板，室內顆粒不可能沉積"
+    ],
+    "answer": 2,
+    "solution": "無集塵板的離子裝置也可能使粒子附著在牆面、家具或其他物體。量測到空氣中懸浮量降低與設備內可清除的捕集是不同機制；應查沉積位置與測試條件，不把房間表面當作設備集塵板。",
+    "explanation": "無集塵板的離子裝置也可能使粒子附著在牆面、家具或其他物體。量測到空氣中懸浮量降低與設備內可清除的捕集是不同機制；應查沉積位置與測試條件，不把房間表面當作設備集塵板。",
+    "optionExplanations": [
+      "積灰屬顆粒附著，不能證明氣體去除。",
+      "顆粒可依電場或其他機制被表面收集。",
+      "正確：房間表面沉積不同於設備內集塵。",
+      "無板不表示所有顆粒仍懸浮在空氣裡。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：住宅空氣清淨設備技術摘要，第 3 版",
+        "url": "https://www.epa.gov/sites/default/files/2018-07/documents/residential_air_cleaners_-_a_technical_summary_3rd_edition.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2038",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2038,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "儀器以相同體積基準量得集塵器指定粒徑帶入口 3,200 個/L、出口 800 個/L。已確認沒有補風稀釋也無背景飄移。同一工況的一次通過粒數去除效率為何？",
+    "options": [
+      "75%",
+      "25%",
+      "80%",
+      "400%"
+    ],
+    "answer": 0,
+    "solution": "對題設同一粒徑帶，以入口為基準扣除穿透出口，效率是（3,200−800）÷3,200＝0.75。這是指定流量條件、指定粒徑的一次通過結果，不等於所有大小粒子的總去除率。",
+    "explanation": "對題設同一粒徑帶，以入口為基準扣除穿透出口，效率是（3,200−800）÷3,200＝0.75。這是指定流量條件、指定粒徑的一次通過結果，不等於所有大小粒子的總去除率。",
+    "optionExplanations": [
+      "正確：以入口粒數作分母求被去除部分。",
+      "這是出口除以入口所得的穿透率。",
+      "不是題設兩筆讀數算得的比例。",
+      "把入口和出口倒除，並非去除效率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：住宅空氣清淨設備技術摘要，第 3 版",
+        "url": "https://www.epa.gov/sites/default/files/2018-07/documents/residential_air_cleaners_-_a_technical_summary_3rd_edition.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2039",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2039,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "承包商拿一份電子集塵單元效率報告，但只列粒徑約 3 µm 的過濾結果；設計驗收另要求 0.3 µm。哪一項最適當？",
+    "options": [
+      "將 3 µm 的效率直接移用，因為是同一台機器",
+      "將 3 µm 的結果除以十即可",
+      "換成設備風量大小就不必查粒徑",
+      "取得本案要求粒徑與運行工況的測試資料，不直接外推"
+    ],
+    "answer": 3,
+    "solution": "顆粒充電、移動和被收集的效果可隨粒徑或運轉條件改變。只測 3 µm 不能證明 0.3 µm 能達到同值；應按驗收要求取得目標粒徑帶、風量、測試狀態與所用方法的可核對資料。",
+    "explanation": "顆粒充電、移動和被收集的效果可隨粒徑或運轉條件改變。只測 3 µm 不能證明 0.3 µm 能達到同值；應按驗收要求取得目標粒徑帶、風量、測試狀態與所用方法的可核對資料。",
+    "optionExplanations": [
+      "同設備對不同粒徑的性能不必相同。",
+      "粒徑比例不能直接線性地轉成去除率。",
+      "風量重要，但不能取代指定粒徑測試。",
+      "正確：需目標粒徑與對應工況的資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：住宅空氣清淨設備技術摘要，第 3 版",
+        "url": "https://www.epa.gov/sites/default/files/2018-07/documents/residential_air_cleaners_-_a_technical_summary_3rd_edition.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2040",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2040,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "某風管 800 m³/h 均勻含塵，其中 600 m³/h 穿過測得去除效率 80% 的集塵單元，另外 200 m³/h 漏過框邊，未受清淨。兩股流重新混合且沒有其他源，整段效率是多少？",
+    "options": [
+      "80%",
+      "60%",
+      "75%",
+      "20%"
+    ],
+    "answer": 1,
+    "solution": "應以同入口濃度下各股流量加權，經單元的 600 m³/h 有 80% 的粒子被去除，漏過部分沒有去除。整段結果是 600×0.80 除以 800，等於 60%，可見元件效果和實際裝機效果不同。",
+    "explanation": "應以同入口濃度下各股流量加權，經單元的 600 m³/h 有 80% 的粒子被去除，漏過部分沒有去除。整段結果是 600×0.80 除以 800，等於 60%，可見元件效果和實際裝機效果不同。",
+    "optionExplanations": [
+      "這僅是單元內部效率，未算旁通。",
+      "正確：以整段流量作分母，旁通的去除貢獻為零。",
+      "這是進單元的流量分率，不是去除率。",
+      "沒有依兩股流量與各自去除率合計。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：住宅空氣清淨設備技術摘要，第 3 版",
+        "url": "https://www.epa.gov/sites/default/files/2018-07/documents/residential_air_cleaners_-_a_technical_summary_3rd_edition.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2041",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2041,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "圖書館採電子集塵設備，機器顆粒測試合格。但審查項目另要求知道設備是否有臭氧排放。哪個文件最直接？",
+    "options": [
+      "取得所選實際模式的獨立臭氧排放測試，和顆粒效果分開判讀",
+      "只交顆粒效率，達標可證明無臭氧",
+      "以人員聞不到特殊氣味當零排放",
+      "用風機瓦數直接估出臭氧濃度"
+    ],
+    "answer": 0,
+    "solution": "顆粒收集和產生某些氣體副產物是兩個不同現象。即使出風微粒變少，也不能由此推知臭氧排放。應查對該裝置及使用模式所適用的排放測試，不能以氣味、風量或單一清淨效率替代。",
+    "explanation": "顆粒收集和產生某些氣體副產物是兩個不同現象。即使出風微粒變少，也不能由此推知臭氧排放。應查對該裝置及使用模式所適用的排放測試，不能以氣味、風量或單一清淨效率替代。",
+    "optionExplanations": [
+      "正確：需專門的排放證據，不能從粒子效果反推。",
+      "顆粒測試並非臭氧檢測。",
+      "是否聞到不是可量測的排放證據。",
+      "輸入功率不能直接換算排放濃度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：室內空氣清淨選型與顆粒、氣態污染物指引",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2042",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2042,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "在無額外粒源的簡化試驗，收集單元甲對同一粒徑去除 50%，接在後面的乙能去掉其入口粒子 60%。沒有旁通且兩率固定。合併的一次通過效率是？",
+    "options": [
+      "110%",
+      "55%",
+      "80%",
+      "30%"
+    ],
+    "answer": 2,
+    "solution": "第一段剩下 50%，第二段對這些餘粒再去除 60%，即留下這股餘粒的 40%。兩段後的穿透比是 0.50×0.40＝0.20，因此總去除 80%；不能把兩段報告上的效率相加。",
+    "explanation": "第一段剩下 50%，第二段對這些餘粒再去除 60%，即留下這股餘粒的 40%。兩段後的穿透比是 0.50×0.40＝0.20，因此總去除 80%；不能把兩段報告上的效率相加。",
+    "optionExplanations": [
+      "第二段基準是第一段出口，不是原入口量。",
+      "等權平均不描述串聯穿透。",
+      "正確：先乘穿透率，再由一減去。",
+      "把兩段的去除率相乘並不等於總去除率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：住宅空氣清淨設備技術摘要，第 3 版",
+        "url": "https://www.epa.gov/sites/default/files/2018-07/documents/residential_air_cleaners_-_a_technical_summary_3rd_edition.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2043",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2043,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "室內有顆粒和部分氣態污染物，原設計只選一個以集塵板收粒子的模式，報告卻稱也達到氣態污染物去除目標。合理作法是？",
+    "options": [
+      "只要粒子有帶電就會帶走所有氣體",
+      "讀取入口濃度下降就能區分何種污染物被去除",
+      "取顆粒效率的折半當氣態效率",
+      "針對指定氣態污染物取得適用去除證據或改採對應措施"
+    ],
+    "answer": 3,
+    "solution": "通常以靜電集塵器處理的是顆粒，氣態物需要與其特性相符的控制或去除方式。設備對顆粒的試驗不構成氣態性能證明，應核對感測器和測試項目是否確實對應設計要求的目標物。",
+    "explanation": "通常以靜電集塵器處理的是顆粒，氣態物需要與其特性相符的控制或去除方式。設備對顆粒的試驗不構成氣態性能證明，應核對感測器和測試項目是否確實對應設計要求的目標物。",
+    "optionExplanations": [
+      "充電集塵不能據以推論所有氣態物也被移除。",
+      "入口變化沒有資料證明氣態物去除。",
+      "不存在這樣的換算關係。",
+      "正確：以目標污染物選取和核對證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：室內空氣清淨選型與顆粒、氣態污染物指引",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2044",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2044,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "收集板清潔前後在相同一次通過試驗量得穿透比例分別 0.38 及 0.20。問單次去除效率增加多少個百分點？",
+    "options": [
+      "增加 47.4 個百分點",
+      "增加 18 個百分點",
+      "增加 20 個百分點",
+      "降低 18 個百分點"
+    ],
+    "answer": 1,
+    "solution": "去除效率等於一減穿透率。清潔前是 62%，清潔後是 80%，相減為 18 個百分點。不能把穿透降低比例和去除效率的百分點差混為一談，也不應將該試驗單獨外推到所有運行狀態。",
+    "explanation": "去除效率等於一減穿透率。清潔前是 62%，清潔後是 80%，相減為 18 個百分點。不能把穿透降低比例和去除效率的百分點差混為一談，也不應將該試驗單獨外推到所有運行狀態。",
+    "optionExplanations": [
+      "這接近穿透比相對降低，非去除百分點差。",
+      "正確：從 62% 升到 80%，差 18 個百分點。",
+      "20% 是清潔後的穿透，不是效率升幅。",
+      "去除率提高，方向不是降低。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：住宅空氣清淨設備技術摘要，第 3 版",
+        "url": "https://www.epa.gov/sites/default/files/2018-07/documents/residential_air_cleaners_-_a_technical_summary_3rd_edition.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2045",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2045,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "兩台同型集塵器一台新清洗，另一台已長期運轉。欲比較長期效能，設備維護紀錄比哪一項最有意義？",
+    "options": [
+      "同一設備規定負載下的收集面清洗週期、工況與性能復測",
+      "櫃門表面顏色與工班人數",
+      "每天目視出風格柵是否有反光",
+      "首次型錄效率一項，可永久取代維護趨勢"
+    ],
+    "answer": 0,
+    "solution": "電子收集表面會逐漸累積粒子，長期效果應按適用要求維護並復驗。若要歸因於使用或清潔，必須記下清潔事件、運轉流量、負載、使用模式和前後的量測，才能辨識現況與初始性能差異。",
+    "explanation": "電子收集表面會逐漸累積粒子，長期效果應按適用要求維護並復驗。若要歸因於使用或清潔，必須記下清潔事件、運轉流量、負載、使用模式和前後的量測，才能辨識現況與初始性能差異。",
+    "optionExplanations": [
+      "正確：記錄能把狀態、處置和效果對得上。",
+      "這些資訊無法證明集塵性能變化。",
+      "格柵反光不是集塵板性能數據。",
+      "首次檢核不能取代使用後的清潔和實測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：住宅空氣清淨設備技術摘要，第 3 版",
+        "url": "https://www.epa.gov/sites/default/files/2018-07/documents/residential_air_cleaners_-_a_technical_summary_3rd_edition.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2046",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2046,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "透過設備前後靜壓取樣，甲電子收集段阻力低於乙纖維濾段。供應商因此說甲對指定粒徑一定收更多顆粒。下列何者較完整？",
+    "options": [
+      "壓損低一半即去除率高一倍",
+      "低阻力的部件對所有粒徑都能相同地淨化",
+      "壓損說明氣流阻力，顆粒去除仍需在指定流量測驗",
+      "壓損較低就可以免去額定風量及污染物資料"
+    ],
+    "answer": 2,
+    "solution": "風管阻力會影響風機工況，但靜電、纖維等不同收集方式的壓力損失與顆粒效率沒有通用的直接換算。應在符合設計的流量下各別取得壓損及對應粒徑的效率，避免把低阻力當作清淨性能證明。",
+    "explanation": "風管阻力會影響風機工況，但靜電、纖維等不同收集方式的壓力損失與顆粒效率沒有通用的直接換算。應在符合設計的流量下各別取得壓損及對應粒徑的效率，避免把低阻力當作清淨性能證明。",
+    "optionExplanations": [
+      "沒有按此倍數換算的物理依據。",
+      "低壓損不能保證個別粒徑具有相同捕集。",
+      "正確：分開驗風機負荷及顆粒效果。",
+      "工程選型仍須知道目標流量與處理項目。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：住宅空氣清淨設備技術摘要，第 3 版",
+        "url": "https://www.epa.gov/sites/default/files/2018-07/documents/residential_air_cleaners_-_a_technical_summary_3rd_edition.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2047",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2047,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "同粒徑帶的台架測試，低檔 240 m³/h 乘粒數去除率 85%；高檔 380 m³/h 乘 65%。題設簡化有效潔淨氣量＝流量乘效率，其餘因素相同。哪一檔在此指標較高、差多少？",
+    "options": [
+      "低檔高 20 m³/h",
+      "高檔高 43 m³/h",
+      "高檔高 140 m³/h",
+      "兩檔相等"
+    ],
+    "answer": 1,
+    "solution": "低檔有效氣量是 240×0.85＝204 m³/h，高檔是 380×0.65＝247 m³/h，差 43 m³/h。較高一次通過效率不一定對應較大有效氣量，選用時仍依該粒徑帶與題定同工況比較。",
+    "explanation": "低檔有效氣量是 240×0.85＝204 m³/h，高檔是 380×0.65＝247 m³/h，差 43 m³/h。較高一次通過效率不一定對應較大有效氣量，選用時仍依該粒徑帶與題定同工況比較。",
+    "optionExplanations": [
+      "20 是效率的百分點差，不是有效體積流量。",
+      "正確：把各檔有效氣量各自算完再相減。",
+      "140 只比較原始風量，沒計去除不同。",
+      "計得 204 和 247，並不相等。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：住宅空氣清淨設備技術摘要，第 3 版",
+        "url": "https://www.epa.gov/sites/default/files/2018-07/documents/residential_air_cleaners_-_a_technical_summary_3rd_edition.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2048",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2048,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "走道風管的集塵元件需要定期抽出維護。最新天花圖雖有小檢修孔可看面板，維護人員卻無法沿抽拔方向取出整個元件。圖說還缺什麼？",
+    "options": [
+      "增加蓋板照明，不需更動抽拔方向",
+      "只做一個能伸手操作開關的孔即可",
+      "依吊頂美觀封閉，日後直接更換整條風管",
+      "按設備抽拔向檢討淨空、可安全維護的檢修口及運送動線"
+    ],
+    "answer": 3,
+    "solution": "可目視和能完整抽出、清潔及復裝是不同維護條件。若門口狹窄或抽拔路徑遭結構機電阻擋，清潔計畫就難落實；平面及剖面需保留實際所需空間，並可依設備要求安全停機後操作。",
+    "explanation": "可目視和能完整抽出、清潔及復裝是不同維護條件。若門口狹窄或抽拔路徑遭結構機電阻擋，清潔計畫就難落實；平面及剖面需保留實際所需空間，並可依設備要求安全停機後操作。",
+    "optionExplanations": [
+      "照明不能取代必要的抽拔距離。",
+      "可以觸及開關不等於可取出收集組件。",
+      "永久封閉使週期維護無法依計畫完成。",
+      "正確：須驗證整套維護所需的路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：住宅空氣清淨設備技術摘要，第 3 版",
+        "url": "https://www.epa.gov/sites/default/files/2018-07/documents/residential_air_cleaners_-_a_technical_summary_3rd_edition.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2049",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2049,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "測試報告比較甲設備在實驗室入口的懸浮粒子和乙設備在有人活動房間中央的粒子讀數，打算直接排名單次捕集率。哪項是合理的更正？",
+    "options": [
+      "用相同入口／出口測試邊界及粒徑工況，不用現場環境濃度替代",
+      "先把讀數全部四捨五入到千位即可排名",
+      "任意將人員活動當作等於零的常數",
+      "只有靠窗位置才能代表任何機組的入口"
+    ],
+    "answer": 0,
+    "solution": "房間濃度受人員、外氣、混合及表面沉降等影響，並非機組一次通過測試的入口和出口聯合讀值。要比較元件捕集率，需統一粒徑測試、流量及量測位置，才可分離運行環境的變數。",
+    "explanation": "房間濃度受人員、外氣、混合及表面沉降等影響，並非機組一次通過測試的入口和出口聯合讀值。要比較元件捕集率，需統一粒徑測試、流量及量測位置，才可分離運行環境的變數。",
+    "optionExplanations": [
+      "正確：在可比較的邊界下才能對元件排名。",
+      "數字進位不會消除測試方法差異。",
+      "沒有這種無依據的假定。",
+      "設備真正的入風位置應依設置選取。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：住宅空氣清淨設備技術摘要，第 3 版",
+        "url": "https://www.epa.gov/sites/default/files/2018-07/documents/residential_air_cleaners_-_a_technical_summary_3rd_edition.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2050",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2050,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "電子清淨器有可獨立開關的離子功能和機械濾網。業主希望報告只驗證離子段開啟後額外移除的顆粒量。試驗設計哪項合理？",
+    "options": [
+      "在一天測整套機器，在另一季完全停機，差值都算離子段",
+      "只測離子開啟、濾網移除，直接拿來代表正常混合運行",
+      "同流量同濾網及相同粒源下只改離子功能，再看兩者差異",
+      "用設備新舊售價的差額當作功能增益"
+    ],
+    "answer": 2,
+    "solution": "若要分離離子功能的額外貢獻，應固定機械濾網狀況、風量、粒源和室內環境等條件，只切換離子段比較。這樣量到的是指定混合設備條件的增量，也不能順帶推論臭氧或他種污染物結果。",
+    "explanation": "若要分離離子功能的額外貢獻，應固定機械濾網狀況、風量、粒源和室內環境等條件，只切換離子段比較。這樣量到的是指定混合設備條件的增量，也不能順帶推論臭氧或他種污染物結果。",
+    "optionExplanations": [
+      "兩個時期的粒源可能根本不同。",
+      "拔掉濾網會改變正常模式與流量邊界。",
+      "正確：保留其餘因素只改所要比較的功能。",
+      "售價不代表顆粒測試結果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：住宅空氣清淨設備技術摘要，第 3 版",
+        "url": "https://www.epa.gov/sites/default/files/2018-07/documents/residential_air_cleaners_-_a_technical_summary_3rd_edition.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2051",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2051,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "清淨設備頁面只說離子功能「無味」。設計書已規定取樣時需標示設備檔位、室外背景及儀器檢出下限。若低檔結果寫「低於檢出下限」，合理的報告結論是？",
+    "options": [
+      "裝置在全年度全年所有工況均為零排放",
+      "在此量測條件下未能定量到該下限以上，不能當成絕對零或代表其他檔位",
+      "可直接用來證明高檔數值也等於零",
+      "濃度不需有量測單位或方法"
+    ],
+    "answer": 1,
+    "solution": "低於檢出下限指的是該方法及工況無法證實有高於可辨識界線的量，不證明實際值等於零。其他檔位可能改變運行條件，也需要自己的有效資料；報告應保存檔位、方法與背景以便解讀。",
+    "explanation": "低於檢出下限指的是該方法及工況無法證實有高於可辨識界線的量，不證明實際值等於零。其他檔位可能改變運行條件，也需要自己的有效資料；報告應保存檔位、方法與背景以便解讀。",
+    "optionExplanations": [
+      "一次低檔測量不能外推全年。",
+      "正確：維持量測界線和工況限制。",
+      "高檔未驗不能把低檔結果直接沿用。",
+      "量測方法與單位是界定結果必要資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：室內空氣清淨選型與顆粒、氣態污染物指引",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2052",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2052,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "室內清潔前後，工程師用粗灰塵集塵重量表示細顆粒數量的變化。這個替代為何不穩妥？",
+    "options": [
+      "顆粒重量及特定粒徑數量是不同度量，少量大粒子也可能支配重量",
+      "大粒子和小粒子永遠等重",
+      "重量測量一定比任何粒數測量更差，不能使用",
+      "重量和數量可以在不知粒徑與粒子性質下直接互換"
+    ],
+    "answer": 0,
+    "solution": "同一顆粒群裡大粒子通常有較大單顆質量，可能由數量不多的大粒子主宰總重量。若目標是細粒子的數量或去除趨勢，應使用對應粒徑量測，並視標準分辨質量濃度與粒數濃度的用途。",
+    "explanation": "同一顆粒群裡大粒子通常有較大單顆質量，可能由數量不多的大粒子主宰總重量。若目標是細粒子的數量或去除趨勢，應使用對應粒徑量測，並視標準分辨質量濃度與粒數濃度的用途。",
+    "optionExplanations": [
+      "正確：粒徑分布會使兩種指標反映不同現象。",
+      "兩種尺寸通常不具有同等質量。",
+      "重量可評估需要質量的目標，非一律無效。",
+      "缺乏分布與物性不能直接換算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：住宅空氣清淨設備技術摘要，第 3 版",
+        "url": "https://www.epa.gov/sites/default/files/2018-07/documents/residential_air_cleaners_-_a_technical_summary_3rd_edition.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2053",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2053,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "場館希望循環集塵機既處理顆粒，也替代維持館內人數所需的規定室外通風。以本題設備沒有外氣入口且不處理 CO₂ 為前提，判讀為何？",
+    "options": [
+      "能替代，因為穿過風機都是外氣",
+      "能替代，因為帶電粒子落到板上會產生新風",
+      "不能用顆粒去除等同室外通風，清淨與換入外氣需分別核對",
+      "可以將 CADR 當實際外氣流量去驗新風量"
+    ],
+    "answer": 2,
+    "solution": "內循環集塵可減少它能捕集的顆粒，但不會引入室外空氣，題設也不移除二氧化碳。因此等效顆粒清淨量不能當作物理上的外氣量；規定外氣流量與污染物控制應各有證據。",
+    "explanation": "內循環集塵可減少它能捕集的顆粒，但不會引入室外空氣，題設也不移除二氧化碳。因此等效顆粒清淨量不能當作物理上的外氣量；規定外氣流量與污染物控制應各有證據。",
+    "optionExplanations": [
+      "室內循環風和外氣是不同來源。",
+      "粒子沉積不會生成室外空氣。",
+      "正確：分開核對機器的顆粒作用和通風。",
+      "以某污染物的有效清淨量不等同實際室外風。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：室內空氣清淨選型與顆粒、氣態污染物指引",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2054",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2054,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "某機組測試時清淨面板與風機各有開關。報告要確認「面板未通電但風機仍運轉」的警報，哪個證據能區分仍有流量和仍能電子收集？",
+    "options": [
+      "用風機有聲音當兩者皆正常",
+      "同時讀取氣流與面板狀態，並安排同工況顆粒性能查驗",
+      "以氣流正常判斷高壓元件必然正常",
+      "只要總配電箱通電，分項功能就不必查"
+    ],
+    "answer": 1,
+    "solution": "風機仍轉不代表充電和收集部位正在正常運行，且混合裝置在面板停用時可能仍有少量機械作用。應分開監測氣流、電子模組狀態及實際效果，才能找到差異是出自空氣量還是收集功能。",
+    "explanation": "風機仍轉不代表充電和收集部位正在正常運行，且混合裝置在面板停用時可能仍有少量機械作用。應分開監測氣流、電子模組狀態及實際效果，才能找到差異是出自空氣量還是收集功能。",
+    "optionExplanations": [
+      "聲響僅是風機活動的線索。",
+      "正確：跨越各個功能均需各自驗證。",
+      "氣流和電子元件可以獨立失效。",
+      "上游供電不能證明末端各單元正常。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：住宅空氣清淨設備技術摘要，第 3 版",
+        "url": "https://www.epa.gov/sites/default/files/2018-07/documents/residential_air_cleaners_-_a_technical_summary_3rd_edition.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2055",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2055,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "靜電集塵與室內空氣清淨",
+    "question": "供應商把「粒子沉積到附近家具」當作設備內永久捕集的證明。若清潔家具時又有顆粒回到空氣，哪個解讀較合理？",
+    "options": [
+      "這證明裝置已去除所有外氣污染",
+      "只要新清潔的家具又沾灰就與氣流無關",
+      "家具沉積即使會再飄仍等同封閉集塵",
+      "室內表面沉積不保證永久移除，應查沉積後的清潔與再懸浮"
+    ],
+    "answer": 3,
+    "solution": "從懸浮狀態轉移到環境表面，與把粒子從空間永久移除是不同情況。若受到走動、搬動或清潔而再次揚起，懸浮濃度可回升；評估要區分設備內收集、表面沉積和後續管理。",
+    "explanation": "從懸浮狀態轉移到環境表面，與把粒子從空間永久移除是不同情況。若受到走動、搬動或清潔而再次揚起，懸浮濃度可回升；評估要區分設備內收集、表面沉積和後續管理。",
+    "optionExplanations": [
+      "回到室內空氣不能證明所有污染已去除。",
+      "表面的粒子可能重新進入氣流。",
+      "再懸浮說明並非永久封閉捕集。",
+      "正確：檢查沉積及後續移除或再揚起的過程。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：住宅空氣清淨設備技術摘要，第 3 版",
+        "url": "https://www.epa.gov/sites/default/files/2018-07/documents/residential_air_cleaners_-_a_technical_summary_3rd_edition.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2426",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2426,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "風景特定區管理上的一項建築事項，查不到《風景特定區管理規則》的專屬規定。依第1條應如何理解？",
+    "options": [
+      "依其他適用法令辦理，不因本規則沉默而免管",
+      "以沒有專屬條文為由免除其他法律義務",
+      "一律停辦，直到本規則增列條文",
+      "完全以個別經營契約取代法令"
+    ],
+    "answer": 0,
+    "solution": "管理規則第1條設有補充適用原則。先按該規則處理風景特定區管理；未規定事項仍須找依法適用的其他法令，不能把一部專屬規則未規定的情況，解讀成免除一切公法要求。",
+    "explanation": "管理規則第1條設有補充適用原則。先按該規則處理風景特定區管理；未規定事項仍須找依法適用的其他法令，不能把一部專屬規則未規定的情況，解讀成免除一切公法要求。",
+    "optionExplanations": [
+      "正確：專屬規則留有其他法令的補充適用空間",
+      "沒有專屬條文不代表免管",
+      "有其他適用法令時無須等待修法",
+      "契約不能概括取代公法規範"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "風景特定區管理規則第 1 條（民國 113/05/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110007&flno=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2427",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2427,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "縣府著手風景特定區開發，工作說明書應明確要求遵循哪一計畫所定原則，才符合管理規則第3條？",
+    "options": [
+      "只看過去遊憩收費表",
+      "觀光產業綜合開發計畫",
+      "單一店家年度招商計畫",
+      "投標廠商自行擬定的品牌計畫"
+    ],
+    "answer": 1,
+    "solution": "第3條確立風景特定區開發應依觀光產業綜合開發計畫的原則辦理。開發規劃的方向不能由個別商家的營業安排決定，也不能以既有的收費資料代替上位開發原則。",
+    "explanation": "第3條確立風景特定區開發應依觀光產業綜合開發計畫的原則辦理。開發規劃的方向不能由個別商家的營業安排決定，也不能以既有的收費資料代替上位開發原則。",
+    "optionExplanations": [
+      "收費資料未必反映開發規劃原則",
+      "正確：此為條文直接指定的計畫來源",
+      "店家招商只涉及自身經營",
+      "廠商品牌提案不是上位計畫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "風景特定區管理規則第 3 條（民國 113/05/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110007&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2428",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2428,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "規劃機關擬正式變更既有風景特定區範圍。依管理規則第4條第一項，誰受交通部委任，會同相關機關並邀專家學者組成評鑑小組？",
+    "options": [
+      "任一設計顧問公司",
+      "該區土地所有權人自組委員會",
+      "交通部觀光署",
+      "當地建築師公會"
+    ],
+    "answer": 2,
+    "solution": "第4條第一項涉及等級、範圍的劃設和變更，也涉及廢止。交通部委任觀光署辦理評鑑，由觀光署會同相關機關及邀集專家學者，不是地方或設計者自行認定區界即可完成。",
+    "explanation": "第4條第一項涉及等級、範圍的劃設和變更，也涉及廢止。交通部委任觀光署辦理評鑑，由觀光署會同相關機關及邀集專家學者，不是地方或設計者自行認定區界即可完成。",
+    "optionExplanations": [
+      "顧問團隊不是法定評鑑召集機關",
+      "地主意見不是主管機關評鑑",
+      "正確：符合委任對象與跨機關評鑑機制",
+      "專業團體無法取代受委任機關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "風景特定區管理規則第 4 條（民國 113/05/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110007&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2429",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2429,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "於原住民族基本法施行後，擬在原住民族地區劃設國家級風景特定區。依管理規則第4條第二項，評鑑外還要處理什麼？",
+    "options": [
+      "只需由設計者座談紀錄記載一名住戶意見",
+      "劃設後再由行政機關單方面決定管理",
+      "評鑑通過即自動取得當地原住民族同意",
+      "依法徵得當地原住民族同意並建立共同管理機制"
+    ],
+    "answer": 3,
+    "solution": "第4條第二項對題示時點、地區與國家級區劃設，設定依原住民族基本法徵得同意並建立共同管理的要求。專家評鑑處理區位與功能判斷，不能替代當地同意或共同管理。",
+    "explanation": "第4條第二項對題示時點、地區與國家級區劃設，設定依原住民族基本法徵得同意並建立共同管理的要求。專家評鑑處理區位與功能判斷，不能替代當地同意或共同管理。",
+    "optionExplanations": [
+      "個別意見不能等同法定同意",
+      "否定共同管理且錯置程序",
+      "評鑑與同意本為不同事項",
+      "正確：同時保留同意與共同管理兩項要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "風景特定區管理規則第 4 條（民國 113/05/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110007&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2430",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2430,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "甲案經評鑑為國家級風景特定區，乙案經評鑑為縣級。依管理規則第5條，兩案的核定與公告程序如何區分？",
+    "options": [
+      "甲由觀光署報交通部轉行政院核定後公告；乙由觀光署報交通部核定後由所在地縣政府公告",
+      "兩案均由行政院核定後由縣府公告",
+      "甲僅縣府核定，乙報行政院",
+      "兩案由評鑑小組直接公告，不須另核定"
+    ],
+    "answer": 0,
+    "solution": "第5條把國家級與地方級分開：國家級經觀光署報交通部核轉行政院；縣級案則由觀光署報交通部核定，後續由所在地縣政府公告。評鑑結論並未替代核定公告。",
+    "explanation": "第5條把國家級與地方級分開：國家級經觀光署報交通部核轉行政院；縣級案則由觀光署報交通部核定，後續由所在地縣政府公告。評鑑結論並未替代核定公告。",
+    "optionExplanations": [
+      "正確：分開處理兩種層級的核定程序",
+      "縣級不必轉行政院核定",
+      "把國家與地方層級倒置",
+      "漏去法定的核定環節"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "風景特定區管理規則第 5 條（民國 113/05/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110007&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2431",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2431,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "風景特定區已評定等級並公告。評估是否有必要成立專門經營管理機構，依管理規則第6條何者正確？",
+    "options": [
+      "先有專設機構才能評定等級及公告",
+      "該管主管機關得視該區性質專設機構",
+      "公告翌日一律自動設立固定編制",
+      "只有私人經營者能成立管理機構"
+    ],
+    "answer": 1,
+    "solution": "第6條把專設機構規定成評定等級公告後，由該管機關依區域性質選擇的管理工具。它不是每一區必設的組織，也不是區域送評鑑前預先成立才可申請的機關。",
+    "explanation": "第6條把專設機構規定成評定等級公告後，由該管機關依區域性質選擇的管理工具。它不是每一區必設的組織，也不是區域送評鑑前預先成立才可申請的機關。",
+    "optionExplanations": [
+      "倒置了評定公告與組織安排",
+      "正確：正確保留主管機關的裁量及時點",
+      "「得」不等於一律自動設立",
+      "設立決定由主管機關依性質評估"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "風景特定區管理規則第 6 條（民國 113/05/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110007&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2432",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2432,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "山谷與海岸兩處風景特定區擬訂個別計畫，顧問說兩案計畫項目必須一模一樣。依管理規則第7條如何看？",
+    "options": [
+      "只要業者同意就無須參考附表",
+      "僅能以土地所有權人名單作為計畫",
+      "有附表所列計畫項目，擬定時得斟酌實際狀況決定",
+      "必須兩區各項完全相同"
+    ],
+    "answer": 2,
+    "solution": "第7條提出附表二的計畫項目，也明定計畫擬定可考量實際狀況決定項目。因此應以規定的計畫架構為依據，再按場址條件調整，而非抄成所有風景區一樣。",
+    "explanation": "第7條提出附表二的計畫項目，也明定計畫擬定可考量實際狀況決定項目。因此應以規定的計畫架構為依據，再按場址條件調整，而非抄成所有風景區一樣。",
+    "optionExplanations": [
+      "經營者不同意也不能使法規的附表不存在",
+      "產權名單不能代替整體規劃項目",
+      "正確：同時反映附表與具體情況兩個要求",
+      "忽略依實際狀況決定的空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "風景特定區管理規則第 7 條（民國 113/05/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110007&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2433",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2433,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "某地方級風景特定區擬興建簡易步道服務亭。承辦認為有目的事業機關願意負責，即不必由風景特定區主管端審查。依管理規則第9條第一項，何者正確？",
+    "options": [
+      "只要建造經費已列預算即可建造",
+      "只看最終使用人是否願意管理",
+      "只經目的事業機關內部同意即替代所定會商",
+      "填申請書，由該管主管機關會商各目的事業主管機關審查同意"
+    ],
+    "answer": 3,
+    "solution": "第9條第一項對區內興建設施要求提出申請，由該管主管機關會商相關目的事業主管機關審查。公共設施的營運意願及預算支持分別只是其他工作條件，無法取代會商審查。",
+    "explanation": "第9條第一項對區內興建設施要求提出申請，由該管主管機關會商相關目的事業主管機關審查。公共設施的營運意願及預算支持分別只是其他工作條件，無法取代會商審查。",
+    "optionExplanations": [
+      "預算核列不等同設施同意",
+      "管理承諾不是機關許可",
+      "不能省略該管主管機關的角色",
+      "正確：符合表件與審查分工"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "風景特定區管理規則第 9 條（民國 113/05/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110007&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2434",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2434,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "風景特定區管理機關輔導服務站內販售商品，商家希望可不貼價目表、視遊客個別情況臨時議價。依管理規則第12條，主管機關應輔導何種做法？",
+    "options": [
+      "公開標價並依所標價格交易",
+      "一律不准區內販售商品",
+      "只在事後收據列示價格",
+      "只對套裝團體提供不公開價目"
+    ],
+    "answer": 0,
+    "solution": "第12條要求主管機關輔導區內業者採公開標價，且依已標示的價格交易。重點是使價格在購買前可知並具一致性，並不是禁止商品販售或只在收據上補列成交價。",
+    "explanation": "第12條要求主管機關輔導區內業者採公開標價，且依已標示的價格交易。重點是使價格在購買前可知並具一致性，並不是禁止商品販售或只在收據上補列成交價。",
+    "optionExplanations": [
+      "正確：兼顧事前公開與依標價交易",
+      "本條不禁止商品販售",
+      "事後收據不能取代公開標價",
+      "限定特定團體不符合公開性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "風景特定區管理規則第 12 條（民國 113/05/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110007&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2435",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2435,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "某風景特定區已核定由公部門興建三年期遊客服務公共設施，沒有私人投資。依管理規則第15條宜採何種預算與執行方式？",
+    "options": [
+      "一律由私人出資，不存在公辦方式",
+      "由主管機關或公共設施管理機構按核定計畫投資並分年編列預算",
+      "施工末年才一次補列全部預算",
+      "由曾委託設計的建築師自籌全部資金"
+    ],
+    "answer": 1,
+    "solution": "第15條就非私人投資興建的公共設施，明定主管機關或公共設施管理機構應依核定計畫投資興建，並以分年預算執行。即使工程跨多年，也不是容許無預算先做再補列。",
+    "explanation": "第15條就非私人投資興建的公共設施，明定主管機關或公共設施管理機構應依核定計畫投資興建，並以分年預算執行。即使工程跨多年，也不是容許無預算先做再補列。",
+    "optionExplanations": [
+      "排除題設應適用的公辦規定",
+      "正確：符合責任主體和分年執行要求",
+      "倒置先編列預算再執行的安排",
+      "設計委託不會移轉公共投資責任"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "風景特定區管理規則第 15 條（民國 113/05/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110007&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2436",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2436,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "一般風景特定區公共設施的收費基準已有備查，經營者調整費用後打算隔一天就生效。不是受獎勵私人投資設施。依第16條即使重新報備查，何者正確？",
+    "options": [
+      "首次收費才須公告，調整時永遠不用",
+      "在年末集中補公告即可",
+      "還應在實施前三日公告並於明顯處所懸示",
+      "只要重新備查即可隔日實施"
+    ],
+    "answer": 2,
+    "solution": "第16條將收費基準由經營者或專設機構訂定後報備查，調整也須按相同程序。一般收費基準還有實施前三日公告和明顯處所懸示的公示義務，主管機關備查不能取代讓民眾知悉。",
+    "explanation": "第16條將收費基準由經營者或專設機構訂定後報備查，調整也須按相同程序。一般收費基準還有實施前三日公告和明顯處所懸示的公示義務，主管機關備查不能取代讓民眾知悉。",
+    "optionExplanations": [
+      "調整時也受本條程序約束",
+      "事後補公告無法補足事前知悉",
+      "正確：調整仍須完成公示及等待期",
+      "備查不等於公告"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "風景特定區管理規則第 16 條（民國 113/05/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110007&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2437",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2437,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "某風景特定區公眾展望平台由私人投資興建，且已依發展觀光條例予以獎勵。該公共設施的收費基準由誰依管理規則第16條第二項核定？",
+    "options": [
+      "私人經營者自行定案且無須送審",
+      "所在地鄉鎮市區公所",
+      "一般地方主管機關備查即完成專案核定",
+      "中央主管機關"
+    ],
+    "answer": 3,
+    "solution": "第16條第二項以私人投資興建且依發展觀光條例受獎勵為特別條件；該情形的公共設施收費基準由中央主管機關核定。不能把第一項一般設施報備查的安排逕用在本案。",
+    "explanation": "第16條第二項以私人投資興建且依發展觀光條例受獎勵為特別條件；該情形的公共設施收費基準由中央主管機關核定。不能把第一項一般設施報備查的安排逕用在本案。",
+    "optionExplanations": [
+      "私投且受獎勵並不免審",
+      "不屬公所依本項核定的事項",
+      "備查不是本項指定的中央核定",
+      "正確：正確辨別特別規則的核定主體"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "風景特定區管理規則第 16 條（民國 113/05/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110007&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2438",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2438,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "風景特定區清潔維護費已依法編列預算。擬選一個用途，不另外假設其他財源。依管理規則第17條以下何者相符？",
+    "options": [
+      "該區步道休憩設施的維護和觀光設施建設",
+      "移作其他縣市完全無關工程",
+      "直接發作私人投資人分紅",
+      "不經預算編列直接交由收費櫃台自由支用"
+    ],
+    "answer": 0,
+    "solution": "第17條規範清潔維護費等收入依法編列預算後的用途，以該風景特定區的管理維護及觀光設施建設為限。題目中的步道休憩改善與該區管理相連，其他項目不是所定支用方向。",
+    "explanation": "第17條規範清潔維護費等收入依法編列預算後的用途，以該風景特定區的管理維護及觀光設施建設為限。題目中的步道休憩改善與該區管理相連，其他項目不是所定支用方向。",
+    "optionExplanations": [
+      "正確：符合指定地區和支出目的",
+      "缺少與該特定區的連結",
+      "投資人分紅不是第17條用途",
+      "忽略法定預算程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "風景特定區管理規則第 17 條（民國 113/05/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110007&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2439",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2439,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "地方風景特定區擬獎勵民間投資公共遊客中心。承辦以為主管機關可不經上級核准直接承諾獎勵。按管理規則第18條何者正確？",
+    "options": [
+      "地方機關獎勵公共設施得不適用任何其他法令",
+      "報上級主管機關核准後，依都市計畫法等相關獎勵投資規定辦理",
+      "只要設計競圖選出優勝者就有獎勵",
+      "私人願出資即自動取得獎勵"
+    ],
+    "answer": 1,
+    "solution": "第18條容許獎勵私人或團體出資興建公共設施，但該管機關須先報上級主管機關核准，並依都市計畫法及其他相關法令辦理。取得民間出資意願並不能代替這些程序。",
+    "explanation": "第18條容許獎勵私人或團體出資興建公共設施，但該管機關須先報上級主管機關核准，並依都市計畫法及其他相關法令辦理。取得民間出資意願並不能代替這些程序。",
+    "optionExplanations": [
+      "條文反而要求依相關規定",
+      "正確：先核准再循適用法令",
+      "競圖結果不等於行政核准",
+      "出資意向不是獎勵核定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "風景特定區管理規則第 18 條（民國 113/05/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110007&flno=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2440",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2440,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "受獎勵投資風景特定區公共設施的公告草案，只有設施名稱、基地位置和申請期限。依管理規則第19條，稿件至少還缺哪一組資訊？",
+    "options": [
+      "區內所有店家商品價格",
+      "預計每天遊客的姓名",
+      "面積及土地權屬使用限制",
+      "建築師偏好和材料顏色"
+    ],
+    "answer": 2,
+    "solution": "第19條要求該管主管機關擬訂獎勵投資標的的名稱、位置、面積、土地權屬及使用限制、期限等，報上級核定後公告。面積與土地相關限制直接影響申請者能否有效評估標的。",
+    "explanation": "第19條要求該管主管機關擬訂獎勵投資標的的名稱、位置、面積、土地權屬及使用限制、期限等，報上級核定後公告。面積與土地相關限制直接影響申請者能否有效評估標的。",
+    "optionExplanations": [
+      "商家價格另有管理規則",
+      "遊客名單與投資標的無關",
+      "正確：正是草案尚未列的法定資訊",
+      "不是本條擬訂公告的指定資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "風景特定區管理規則第 19 條（民國 113/05/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110007&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2441",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2441,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "民間團體為投資公共服務設施，希望風景特定區主管機關提供技術指導並協助取得所需公有土地使用權。依管理規則第20條何者正確？",
+    "options": [
+      "受輔導就應無條件取得土地所有權",
+      "主管機關只得提供現金補貼，不能提供技術指導",
+      "主管機關一旦協助，土地權源程序可全部免除",
+      "可協助依法取得公有地使用權及提供技術指導，但不等於直接移轉所有權"
+    ],
+    "answer": 3,
+    "solution": "第20條列舉獎勵投資可提供的協助，包含依法取得公地使用權、技術協助與指導。用語保留「依法」及「使用權」，不是機關擔保移轉土地所有權或使原有土地程序失效。",
+    "explanation": "第20條列舉獎勵投資可提供的協助，包含依法取得公地使用權、技術協助與指導。用語保留「依法」及「使用權」，不是機關擔保移轉土地所有權或使原有土地程序失效。",
+    "optionExplanations": [
+      "使用權協助不是所有權贈與",
+      "法規明列技術協助和指導",
+      "仍須依土地使用權相關法令辦理",
+      "正確：協助類型及法律效果正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "風景特定區管理規則第 20 條（民國 113/05/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110007&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2442",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2442,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "風景特定區的一處公共設施經營服務成績優異，管理單位擬嘉許經營者。依管理規則第21條，何者正確？",
+    "options": [
+      "主管機關得予獎勵或表揚",
+      "主管機關必須自動延長全部契約",
+      "主管機關必須免除所有費用",
+      "只有民間同業公會可表揚"
+    ],
+    "answer": 0,
+    "solution": "第21條使主管機關得對風景特定區公共設施服務表現優異者加以獎勵或表揚。法規沒有把表現優異直接連結到當然續約或全部費用豁免，實際措施仍有主管機關判斷空間。",
+    "explanation": "第21條使主管機關得對風景特定區公共設施服務表現優異者加以獎勵或表揚。法規沒有把表現優異直接連結到當然續約或全部費用豁免，實際措施仍有主管機關判斷空間。",
+    "optionExplanations": [
+      "正確：符合條文讓主管機關嘉許的權限",
+      "表揚不是法定續約原因",
+      "未賦予一律免除費用的效果",
+      "本條明定主管機關得辦理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "風景特定區管理規則第 21 條（民國 113/05/02 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110007&flno=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2443",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2443,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "在風景特定區的市集設置一個固定舖位，擺攤者已取得攤販主管機關的營業許可。依設置規劃限制辦法第2條最適合歸類為何？",
+    "options": [
+      "必須先是連鎖店才稱攤位",
+      "攤位",
+      "只因固定就一律歸為廣告物",
+      "只要販售地方物產就沒有類別"
+    ],
+    "answer": 1,
+    "solution": "設置規劃限制辦法第2條對攤位採兩個關鍵條件，指取得攤販主管機關許可營業者所設的固定舖位。本題同時提供營業許可與固定舖位，不需再以販售種類或商店規模判斷。",
+    "explanation": "設置規劃限制辦法第2條對攤位採兩個關鍵條件，指取得攤販主管機關許可營業者所設的固定舖位。本題同時提供營業許可與固定舖位，不需再以販售種類或商店規模判斷。",
+    "optionExplanations": [
+      "條文沒有經營規模門檻",
+      "正確：兩個定義條件都有",
+      "固定特性不足以把舖位改作招牌分類",
+      "商品產地不會消除設置的類別"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法第 2 條（民國 93/04/07 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110010&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2444",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2444,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "甲案在一般觀光地區，乙案在直轄市級風景特定區。依設置規劃限制辦法第3條第一項，建築特色規劃的主管機關如何區分？",
+    "options": [
+      "甲為直轄市政府，乙為各目的事業主管機關",
+      "甲乙都是所在地鄉鎮市區公所",
+      "甲為各目的事業主管機關，乙為直轄市政府",
+      "甲乙都是交通部"
+    ],
+    "answer": 2,
+    "solution": "第3條對一般觀光地區採目的事業主管機關的分工，直轄市級風景特定區則以直轄市政府為主管機關。交通部在這個辦法另有國家級案件角色，不能以相同觀光性質一概適用。",
+    "explanation": "第3條對一般觀光地區採目的事業主管機關的分工，直轄市級風景特定區則以直轄市政府為主管機關。交通部在這個辦法另有國家級案件角色，不能以相同觀光性質一概適用。",
+    "optionExplanations": [
+      "把兩案的指定機關倒置",
+      "未依法規的區域分工判定",
+      "正確：正確按區域法律類型區分",
+      "交通部並非兩案一律主管"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法第 3 條（民國 93/04/07 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110010&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2445",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2445,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "主管機關想讓風景特定區部分街廓施行建物色彩及廣告配置限制。依設置規劃限制辦法第4條，應走哪一程序？",
+    "options": [
+      "只有觀光網站張貼宣傳文章即可",
+      "只向現有所有權人口頭通知",
+      "由承攬顧問決定範圍，不須納入任何適用計畫",
+      "會商建築、區域計畫、都市計畫等主管機關，依法劃定公告後落實於土地使用計畫"
+    ],
+    "answer": 3,
+    "solution": "第4條的實施與範圍須由主管機關會商建築、區域計畫、都市計畫等機關劃定並公告，再依法落實於該管土地使用計畫。這不是單靠觀光風格手冊或顧問簡報即可生效。",
+    "explanation": "第4條的實施與範圍須由主管機關會商建築、區域計畫、都市計畫等機關劃定並公告，再依法落實於該管土地使用計畫。這不是單靠觀光風格手冊或顧問簡報即可生效。",
+    "optionExplanations": [
+      "宣傳不等於劃定公告及落實",
+      "私下通知不能取代跨機關法定流程",
+      "顧問提案不具現行計畫的法定效力",
+      "正確：有會商、公告與土地計畫落實三段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法第 4 條（民國 93/04/07 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110010&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2446",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2446,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "在已適用設置規劃限制的湖岸地區，規劃留設縱深26公尺的公共使用空間；沒有都市計畫、區域計畫另定或依建築法完成規劃設計與審查許可等例外。依第5條尚差多少？",
+    "options": [
+      "4公尺",
+      "0公尺",
+      "6公尺",
+      "14公尺"
+    ],
+    "answer": 0,
+    "solution": "第5條第三款對海岸、湖岸和河畔等水邊地區，設定縱深三十公尺以上的公共使用空間要求。題設排除法定例外，因此以三十減去二十六，得尚差四公尺，仍須供公共使用。",
+    "explanation": "第5條第三款對海岸、湖岸和河畔等水邊地區，設定縱深三十公尺以上的公共使用空間要求。題設排除法定例外，因此以三十減去二十六，得尚差四公尺，仍須供公共使用。",
+    "optionExplanations": [
+      "正確：30減26等於4",
+      "26尚未達最低縱深",
+      "不是以32公尺為門檻",
+      "誤用40公尺門檻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法第 5 條（民國 93/04/07 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110010&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2447",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2447,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "一項風景特定區導覽亭外觀與自然環境配色協調，但打算擺在主景觀平台前方，量體確實遮住公眾眺望。僅就第5條規劃原則何者正確？",
+    "options": [
+      "保有屋頂照明便能替代量體檢討",
+      "即使色彩調和，位置和量體仍不得有礙視野眺望",
+      "配色合宜就可忽略位置",
+      "只要設有購票入口即排除眺望原則"
+    ],
+    "answer": 1,
+    "solution": "規劃限制辦法第5條將設計與周圍自然調和和位置量體高度不妨礙公眾眺望，列為須共同滿足的原則。配色符合要求不能彌補確定的阻擋視野，仍應檢討位置或體量。",
+    "explanation": "規劃限制辦法第5條將設計與周圍自然調和和位置量體高度不妨礙公眾眺望，列為須共同滿足的原則。配色符合要求不能彌補確定的阻擋視野，仍應檢討位置或體量。",
+    "optionExplanations": [
+      "照明與遮擋眺望是不同問題",
+      "正確：分開檢查自然調和和視野影響",
+      "忽略位置、量體要求",
+      "收費安排不會消除物理遮擋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法第 5 條（民國 93/04/07 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110010&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2448",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2448,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "主管機關編製風景特定區建築特色計畫，打算只列全區統一色卡，不評估各建築用途、位置和背景。依第6條何者正確？",
+    "options": [
+      "計畫只能衡量建築物的產權性質",
+      "所有建物一律以同一造型即可免做計畫",
+      "除配色外，還應衡量位置、用途、量體與背景等條件",
+      "建築特色計畫只需統一色卡"
+    ],
+    "answer": 2,
+    "solution": "第6條要求建築造型、構造與色彩表現地方特色，並配合基地及環境。特色計畫的衡量面向包含位置、特性、用途、量體、配色與背景，不能壓縮成單一色彩名單。",
+    "explanation": "第6條要求建築造型、構造與色彩表現地方特色，並配合基地及環境。特色計畫的衡量面向包含位置、特性、用途、量體、配色與背景，不能壓縮成單一色彩名單。",
+    "optionExplanations": [
+      "產權性質無法代替法定衡量面向",
+      "形式一致不免除特色規劃",
+      "正確：兼顧個別建築與環境條件",
+      "只處理色彩並不完整"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法第 6 條（民國 93/04/07 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110010&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2449",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2449,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "主管機關想為觀光地區公有遊客服務館及公有廁所訂造型、構造與色彩的執行要點。依第7條要如何做？",
+    "options": [
+      "依法不得為公有建築訂要點",
+      "須完全照搬其他城市設計指引",
+      "只能針對私有建物實施，公有館舍不適用",
+      "得考量整體環境、當地特色與用途特性，會商機關訂定"
+    ],
+    "answer": 3,
+    "solution": "第7條明定對區內公有建築，主管機關可依整體環境、當地特色與用途、特性等因素，會商有關機關擬定執行要點。這是依地制宜的機制，不是強制全國規劃成相同風格。",
+    "explanation": "第7條明定對區內公有建築，主管機關可依整體環境、當地特色與用途、特性等因素，會商有關機關擬定執行要點。這是依地制宜的機制，不是強制全國規劃成相同風格。",
+    "optionExplanations": [
+      "本條明文容許制定",
+      "其他城市條件不等於本案條件",
+      "第7條恰是公有建物的規定",
+      "正確：主管機關及制定方式符合第7條"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法第 7 條（民國 93/04/07 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110010&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2450",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2450,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "觀光區商店想做懸出式招牌，設計方說採地方特色材料就可忽略突出建築線的範圍。依第8條何者正確？",
+    "options": [
+      "須就位置、面積與突出建築線範圍按建築及廣告法令辦理",
+      "只要地方特色鮮明就免查",
+      "只核對看板文字，不核對設置位置",
+      "只有立在地面的廣告才有位置限制"
+    ],
+    "answer": 0,
+    "solution": "第8條要求把廣告設置與地方特色配合，但同時就位置、面積及突出建築線的範圍依建築與廣告相關規定處理。使用合宜材料是設計考量，不是免除幾何範圍查核的法定例外。",
+    "explanation": "第8條要求把廣告設置與地方特色配合，但同時就位置、面積及突出建築線的範圍依建築與廣告相關規定處理。使用合宜材料是設計考量，不是免除幾何範圍查核的法定例外。",
+    "optionExplanations": [
+      "正確：明列應查的設置因素及適用法令",
+      "把設計原則誤作法規例外",
+      "廣告內容和設置尺度有別",
+      "壁面市招也屬本辦法所稱廣告物"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法第 8 條（民國 93/04/07 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110010&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2451",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2451,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "風景特定區擬設常態攤位，執行人員僅排定營業時段，打算讓業者自行決定每攤面積和位置。依第9條，法定規劃應涵蓋什麼？",
+    "options": [
+      "由廣告公司僅限制招牌面積即可",
+      "由主管機關會商有關機關擬訂攤位設置面積與區位限制計畫",
+      "只要排定營業時段",
+      "交由各攤自行畫線即可"
+    ],
+    "answer": 1,
+    "solution": "規劃限制辦法第9條要求攤位設置的面積與區位限制應由主管機關會商有關機關後以計畫辦理。營業日程或招牌規則都是另外事項，不能代替固定攤位占用範圍的規劃。",
+    "explanation": "規劃限制辦法第9條要求攤位設置的面積與區位限制應由主管機關會商有關機關後以計畫辦理。營業日程或招牌規則都是另外事項，不能代替固定攤位占用範圍的規劃。",
+    "optionExplanations": [
+      "招牌面積不等於攤位面積及區位",
+      "正確：完整納入兩類空間限制與會商",
+      "營業時間與設置空間無法互相替代",
+      "私下自行畫線未經會商與計畫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法第 9 條（民國 93/04/07 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110010&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2452",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2452,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "兩塊山坡地同在該辦法適用風景特定區，甲坡度正好30%，乙31%。先單看設置規劃限制辦法第10條第八款，不論其他限制，何者正確？",
+    "options": [
+      "兩基地均未落入，須達35%才排除",
+      "甲被排除，乙反而不受限制",
+      "乙落入本款，甲沒有因本款的坡度條件直接被排除",
+      "甲乙均因本款排除"
+    ],
+    "answer": 2,
+    "solution": "第10條第八款排除坡度超過百分之三十的山坡地，使用的是嚴格大於而非達到。乙比三十多一個百分點，因此適用；甲只能說未因第八款被排除，不等於整體規劃必然可行。",
+    "explanation": "第10條第八款排除坡度超過百分之三十的山坡地，使用的是嚴格大於而非達到。乙比三十多一個百分點，因此適用；甲只能說未因第八款被排除，不等於整體規劃必然可行。",
+    "optionExplanations": [
+      "35%不是條文門檻",
+      "反向讀取了坡度比較",
+      "正確：正確辨別超過與等於",
+      "甲恰為本數，不屬超過"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法第 10 條（民國 93/04/07 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110010&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2453",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2453,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "風景特定區規劃與建築管理",
+    "question": "一處風景特定區內的私人建物群欲改善立面，主管機關打算用地方獎勵要點輔導造型、構造與色彩。依第11條可否採取？",
+    "options": [
+      "只能對公有建物，私人不得納入",
+      "一定要把建物先徵收為公有",
+      "條文規定設計者可直接豁免全部土地使用限制",
+      "得訂獎勵要點輔導"
+    ],
+    "answer": 3,
+    "solution": "第11條允許主管機關針對區域內私有建築物的造型、構造和色彩擬定獎勵要點加以輔導。這種輔導的法源與公有建築的執行要點不同，也不會改變建築的所有權或免除其他限制。",
+    "explanation": "第11條允許主管機關針對區域內私有建築物的造型、構造和色彩擬定獎勵要點加以輔導。這種輔導的法源與公有建築的執行要點不同，也不會改變建築的所有權或免除其他限制。",
+    "optionExplanations": [
+      "混淆第7條公有規範與本條",
+      "沒有須先取得所有權的條件",
+      "獎勵輔導並非土地使用管制豁免",
+      "正確：正是針對私有建物的輔導規定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "風景特定區管理規則",
+        "pcode": "K0110007",
+        "version": "113/05/02",
+        "effect": "第24條：自發布日施行"
+      },
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
+        "pcode": "K0110010",
+        "version": "93/04/07",
+        "effect": "第12條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法第 11 條（民國 93/04/07 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110010&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2075",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2075,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖光柵：應變與溫度分離",
+    "question": "某貼附梁試驗的光纖光柵獲得 +82 pm 波長偏移；同位置機械隔離的熱參考換算出感測支路的熱偏移 +34 pm。若校正後機械靈敏度為 1.20 pm/με，且兩成分可線性相加，所求是機械應變。",
+    "options": [
+      "−40 με",
+      "+40 με",
+      "約 +68.3 με",
+      "約 +96.7 με"
+    ],
+    "answer": 1,
+    "solution": "先用同一波長基準扣除熱偏移，留下 +82−34=+48 pm 的機械分量，再除 1.20 pm/με 得 +40 με。原始光學訊號不能全歸給受力，方向也要跟隨校正後的殘差。",
+    "explanation": "先用同一波長基準扣除熱偏移，留下 +82−34=+48 pm 的機械分量，再除 1.20 pm/με 得 +40 με。原始光學訊號不能全歸給受力，方向也要跟隨校正後的殘差。",
+    "optionExplanations": [
+      "校正後仍為正，不能讀成壓縮方向。",
+      "正確：以相同單位扣熱後再做感測靈敏度換算。",
+      "直接將含熱效應的總偏移都當機械。",
+      "將同方向熱分量又加一次。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Temperature Compensation of Fiber Bragg Grating Sensors in Smart Strand（原始實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9106026/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2076",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2076,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖光柵：應變與溫度分離",
+    "question": "另一個教具梁的光柵總波長幾乎未變，熱參考卻記到確定的 +24 pm，且其他擾動忽略。若線性模型的波長偏移為熱項與機械項之和，哪項合理？",
+    "options": [
+      "機械波長分量約 −24 pm，兩種分量相互抵銷",
+      "總值近零代表溫度及機械變形均為零",
+      "機械波長分量約 +24 pm，因都應與熱同方向",
+      "光學訊號不可能在構件變形中恰巧近零"
+    ],
+    "answer": 0,
+    "solution": "觀測量是兩個分量的代數和，不是兩者各自的絕對值。已知總量約為零且熱貢獻正，餘下的機械分量須為近似等大的負值；仍要用機械靈敏度另換為應變。",
+    "explanation": "觀測量是兩個分量的代數和，不是兩者各自的絕對值。已知總量約為零且熱貢獻正，餘下的機械分量須為近似等大的負值；仍要用機械靈敏度另換為應變。",
+    "optionExplanations": [
+      "正確：從總讀值扣除已辨識的熱分量。",
+      "總讀值可能由不同號誌的物理作用抵銷。",
+      "同方向分量會讓總值離零更遠。",
+      "不同來源對同一光學輸出可互相補償。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Temperature Compensation of Fiber Bragg Grating Sensors in Smart Strand（原始實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9106026/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2077",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2077,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖光柵：應變與溫度分離",
+    "question": "兩個獨立光柵配置在同一量測位置，題設它們都讀到同一機械應變 ε（με）與溫變 ΔT（°C）。波長校正式 A：Δλ=ε+10ΔT，B：Δλ=2ε+10ΔT，單位 pm。若 A 為 70 pm、B 為 100 pm，兩未知為何？",
+    "options": [
+      "40 με、3°C",
+      "70 με、0°C",
+      "−30 με、10°C",
+      "30 με、4°C"
+    ],
+    "answer": 3,
+    "solution": "由於兩感測的熱係數相同，用 B 減 A 消去熱項，100−70=ε=30 με。再回代 A，得 70−30=10ΔT，故 ΔT=4°C；回代到 B 同樣符合 2×30+10×4=100 pm。",
+    "explanation": "由於兩感測的熱係數相同，用 B 減 A 消去熱項，100−70=ε=30 με。再回代 A，得 70−30=10ΔT，故 ΔT=4°C；回代到 B 同樣符合 2×30+10×4=100 pm。",
+    "optionExplanations": [
+      "代入 A 恰等 70，但 B 將成 110 pm。",
+      "把 A 的全部波長偏移當成應變，無法滿足 B。",
+      "將差值方向弄反，兩原式無法同時符合。",
+      "正確：兩式消元後代回可同時驗證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Temperature Compensation of Fiber Bragg Grating Sensors in Smart Strand（原始實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9106026/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2078",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2078,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖光柵：應變與溫度分離",
+    "question": "研究小組放兩個感測器以估兩個未知：機械應變與溫變。第二個的機械和熱靈敏度恰都等於第一個的兩倍；兩訊號可視為同步且量測噪聲忽略。能否只靠它們唯一分離兩個未知？",
+    "options": [
+      "能，只要把兩筆讀值相減即可分離",
+      "不能，因任何光纖系統不可能同時處理兩個量",
+      "不能，第二式只是第一式的倍數，沒有獨立熱或應變資訊",
+      "能，原則上式子有兩條就一定可解兩個未知"
+    ],
+    "answer": 2,
+    "solution": "若第二個感測器對兩變數的靈敏度同時倍增，它的方程式與第一支線性相依。兩測值只約束同一個混合量，仍需不同靈敏度組合或獨立參考量才能辨認兩個未知。",
+    "explanation": "若第二個感測器對兩變數的靈敏度同時倍增，它的方程式與第一支線性相依。兩測值只約束同一個混合量，仍需不同靈敏度組合或獨立參考量才能辨認兩個未知。",
+    "optionExplanations": [
+      "直接相減在此只保留同一混合訊號的縮放。",
+      "選用不同傳感關係仍可建立可辨識的模型。",
+      "正確：兩筆不同數字不必然代表兩條獨立關係。",
+      "方程數量足夠前還須相互獨立。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Temperature Compensation of Fiber Bragg Grating Sensors in Smart Strand（原始實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9106026/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2079",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2079,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖光柵：應變與溫度分離",
+    "question": "橋式教具一個光纖光柵黏貼在承力梁表面，另一個作溫度參考。參考元件若也黏在同一受拉位置並一起受拉，直接把它當作只對溫度反應會有什麼問題？",
+    "options": [
+      "光纖只量室內照度，與拉伸無關",
+      "參考訊號也可能有機械應變，直接扣除會把真實力學分量一起消去",
+      "參考元件能量到受拉會自動讓熱分量精確為零",
+      "只要在同位置就可證明參考元件沒有任何力"
+    ],
+    "answer": 1,
+    "solution": "溫度參考需與感測點具有可比較熱環境，又要避免動員欲分離的機械變形。若參考一併黏貼承受拉應變，其波長偏移並不是純溫度，不能不加驗證就直接拿來相減。",
+    "explanation": "溫度參考需與感測點具有可比較熱環境，又要避免動員欲分離的機械變形。若參考一併黏貼承受拉應變，其波長偏移並不是純溫度，不能不加驗證就直接拿來相減。",
+    "optionExplanations": [
+      "光柵波長會隨伸長以及溫度等條件變化。",
+      "正確：辨認熱近接與機械隔離是兩件不同的條件。",
+      "材料受拉不會讓溫度貢獻消失。",
+      "位置相同不代表參考被機械隔離。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Temperature Compensation of Fiber Bragg Grating Sensors in Smart Strand（原始實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9106026/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2080",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2080,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖光柵：應變與溫度分離",
+    "question": "在簡化試驗中，某鋼試條均勻升溫 20°C 且完全可以自由伸長。熱參考已從光纖讀值扣除感測器自身的直接熱光學偏移，但變形分量仍包含鋼試條的熱伸長。若目標是從變形推估軸應力，還要考量什麼？",
+    "options": [
+      "還須區分試條的自由熱應變與產生應力的機械應變",
+      "扣除光學熱項後任何變形必都對應非零軸力",
+      "只要溫度讀值上升，軸壓力就必等於整條鋼的重量",
+      "自由伸長會使題設鋼試條無法測得變形"
+    ],
+    "answer": 0,
+    "solution": "溫度可影響光纖波長，也可使構件本身實際變長。前者修正只是光學解讀；在熱彈性關係中，還要從總的構件應變區分自由熱應變，才可判定應力，無拘束均勻升溫不必有軸力。",
+    "explanation": "溫度可影響光纖波長，也可使構件本身實際變長。前者修正只是光學解讀；在熱彈性關係中，還要從總的構件應變區分自由熱應變，才可判定應力，無拘束均勻升溫不必有軸力。",
+    "optionExplanations": [
+      "正確：分開感測器的熱交叉靈敏度與結構熱應變。",
+      "校正光學訊號不等於已扣去試條的自由伸長。",
+      "軸應力取決於拘束及應變相容，不由重量直接決定。",
+      "自由伸長本身就是一種真實而可感測的變形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Temperature Compensation of Fiber Bragg Grating Sensors in Smart Strand（原始實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9106026/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2081",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2081,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖光柵：應變與溫度分離",
+    "question": "一支光柵貼在靠窗日照梁面，熱參考卻放在同樓層陰影處。兩通道都校準正確，但午後熱環境不同。對扣熱後的殘差下何判讀較恰當？",
+    "options": [
+      "每台儀器校準通過就保證比對位置無關",
+      "參考離得越遠就必然越準確",
+      "可能留下未扣完或扣錯的溫差效應，不能立即宣稱是荷載應變",
+      "同在一個房間便保證兩點溫度相同"
+    ],
+    "answer": 2,
+    "solution": "熱補償需的是能代表感測位置的實際溫度歷程，不只是同層標記或各自校準。日照與陰影可讓局部溫度不同，造成修正殘差；應查局部溫度或使用能代表感測點的熱參考。",
+    "explanation": "熱補償需的是能代表感測位置的實際溫度歷程，不只是同層標記或各自校準。日照與陰影可讓局部溫度不同，造成修正殘差；應查局部溫度或使用能代表感測點的熱參考。",
+    "optionExplanations": [
+      "校準正確也不能修補不同位置的工況。",
+      "距離較遠往往更不易代表局部熱行為。",
+      "正確：在對應熱環境下才適合進行補償。",
+      "不同日照條件的兩點可能有明顯溫差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Temperature Compensation of Fiber Bragg Grating Sensors in Smart Strand（原始實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9106026/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2082",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2082,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖光柵：應變與溫度分離",
+    "question": "某光纖儀在初始狀況的反射物理波長是 1550.000 nm，載重後是 1550.045 nm。若題目要與以 pm 表示的熱補償量比較，載重後相對初始的偏移多少？",
+    "options": [
+      "+0.045 pm",
+      "+4.5 pm",
+      "+45,000 pm",
+      "+45 pm"
+    ],
+    "answer": 3,
+    "solution": "先做兩個光譜峰值之差，1550.045−1550.000=0.045 nm。奈米到皮米的比例為 1 nm=1,000 pm，因此偏移為正 45 pm，不能用滿刻度波長直接作為波長變化。",
+    "explanation": "先做兩個光譜峰值之差，1550.045−1550.000=0.045 nm。奈米到皮米的比例為 1 nm=1,000 pm，因此偏移為正 45 pm，不能用滿刻度波長直接作為波長變化。",
+    "optionExplanations": [
+      "數字正確但仍是 nm 數值，單位誤標。",
+      "省少一位小數級的換算。",
+      "把小數波長差誤成 45 nm 後再轉換。",
+      "正確：取變化量，並轉到與參考相同的單位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN1768：光纖結構量測與分布式感測方法",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1768.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2083",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2083,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖佈設：標距與空間解析",
+    "question": "示範梁用一條沿縱向的分布式光纖，取樣間距 5 mm，但設備說明有效空間解析長度為 25 mm。若要分辨兩個只相距 8 mm 的應變尖峰，哪個判讀較好？",
+    "options": [
+      "較密的取樣不保證能分辨兩峰，還要看有效解析長度",
+      "取樣每 5 mm 等於解析度必定 5 mm",
+      "兩個尖峰之間有定點讀值便必然是個別峰",
+      "解析長度只影響採樣時間，不影響空間辨識"
+    ],
+    "answer": 0,
+    "solution": "取樣間距表示資料輸出的點和點相隔多久或多遠；空間解析長度則反映實際量測對一段距離內的平均或平滑。兩峰若落在同一有效解析區，讀點較密仍可能只是重疊的平滑結果。",
+    "explanation": "取樣間距表示資料輸出的點和點相隔多久或多遠；空間解析長度則反映實際量測對一段距離內的平均或平滑。兩峰若落在同一有效解析區，讀點較密仍可能只是重疊的平滑結果。",
+    "optionExplanations": [
+      "正確：區分讀值座標密度和實際可辨的細節。",
+      "輸出點距不是等效響應區的寬度。",
+      "兩讀值可為重疊量測，仍無法解析兩峰。",
+      "這裡題設稱空間解析，屬長度特性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN1768：光纖結構量測與分布式感測方法",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1768.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2084",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2084,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖佈設：標距與空間解析",
+    "question": "教學試件的分布式光纖在題設中作等權平均，一個 40 mm 的有效標距內，只有中間 10 mm 機械應變為 800 με，其餘 30 mm 為零。所顯示的標距平均值是多少？",
+    "options": [
+      "800 με",
+      "600 με",
+      "80 με",
+      "200 με"
+    ],
+    "answer": 3,
+    "solution": "等權於長度積分時，瘦窄高值段只占平均區的四分之一。將 800 με×10 mm 除以全部 40 mm 得 200 με；如果直接引用 800 με 就會把真實局部值當成感測平均。",
+    "explanation": "等權於長度積分時，瘦窄高值段只占平均區的四分之一。將 800 με×10 mm 除以全部 40 mm 得 200 με；如果直接引用 800 με 就會把真實局部值當成感測平均。",
+    "optionExplanations": [
+      "實體峰值不等於設備的區段平均。",
+      "誤將零值的 30 mm 變成高值。",
+      "沒有正確使用標距和高值段的長度比例。",
+      "正確：按高值在整個平均長度的占比求讀值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN1768：光纖結構量測與分布式感測方法",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1768.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2085",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2085,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖佈設：標距與空間解析",
+    "question": "一條分布式光纖繞過梁上的角點，儀器里程從引線接頭起算。引線長 0.60 m，之後直走 1.20 m 才到角點，再沿垂直邊走 0.40 m 到感測位置 P。若忽略轉彎弧長，P 對應的光纖里程為何？",
+    "options": [
+      "1.80 m",
+      "2.20 m",
+      "1.60 m",
+      "約 1.86 m"
+    ],
+    "answer": 1,
+    "solution": "分布式儀器的空間座標沿實際光纖路徑增加，不是起終點直線距離。記錄基準從引線接頭起，所以三段 0.60、1.20、0.40 m 須加總成 2.20 m。若要回標圖面，才按實體走向作座標轉換。",
+    "explanation": "分布式儀器的空間座標沿實際光纖路徑增加，不是起終點直線距離。記錄基準從引線接頭起，所以三段 0.60、1.20、0.40 m 須加總成 2.20 m。若要回標圖面，才按實體走向作座標轉換。",
+    "optionExplanations": [
+      "只算到角點，漏最後一段。",
+      "正確：把各段纖路長度按同一里程起點加總。",
+      "漏掉量測里程包含的 0.60 m 引線。",
+      "把橫豎支路當成端點直線距離。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN1768：光纖結構量測與分布式感測方法",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1768.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2086",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2086,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖佈設：標距與空間解析",
+    "question": "一片教具梁上的光柵已確認能在其黏貼範圍內量到軸向伸縮。現場有兩個遠離該光柵的開口，每個距離都超過其有效標距。能否只用這個局部讀值保證兩個開口都未受損？",
+    "options": [
+      "能，讀值只要低於門檻即可排除任何其他位置的局部異常",
+      "不能，單點試驗完全沒有任何有效資訊",
+      "不能，局部光柵並不直接提供標距外的應變資訊",
+      "能，任一點量到正常就能推定全梁狀況相同"
+    ],
+    "answer": 2,
+    "solution": "局部感測器的證據只涵蓋其定位區及對應方向的變形，除非另有充分的整體模型或監測配置，否則不能由一點正常外推到不同的開口位置；局部讀值仍對所在處有用。",
+    "explanation": "局部感測器的證據只涵蓋其定位區及對應方向的變形，除非另有充分的整體模型或監測配置，否則不能由一點正常外推到不同的開口位置；局部讀值仍對所在處有用。",
+    "optionExplanations": [
+      "任何異常也可能發生於該標距之外。",
+      "該點本身仍可有有效且可校準的資料。",
+      "正確：正確限定這筆局部資料的空間範圍。",
+      "全梁未必同應變，不支持局部結果外推。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN1768：光纖結構量測與分布式感測方法",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1768.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2087",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2087,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖佈設：標距與空間解析",
+    "question": "試驗梁在同一位置有一支平行梁軸貼附的光柵，另一支沿斜向。記得兩支校正方法都適當，且目標是讀取同一材料面的梁軸方向應變。何者正確？",
+    "options": [
+      "兩支在同一位置便必量得同一方向的變形",
+      "斜向光柵只要放在上下緣之間，就一律與水平光柵相同",
+      "以兩個讀值取絕對值後平均，可不分方向求梁軸分量",
+      "應依兩支的實際感測方向判讀，斜向讀值不能直接當梁軸分量"
+    ],
+    "answer": 3,
+    "solution": "光柵主要響應其軸線方向的變形，斜向讀值反映沿斜線的應變，可能混合不同分量。相同安裝位置並不能移除方向性；要取得梁軸方向，須用對應軸向或有足夠且可驗證的轉換資訊。",
+    "explanation": "光柵主要響應其軸線方向的變形，斜向讀值反映沿斜線的應變，可能混合不同分量。相同安裝位置並不能移除方向性；要取得梁軸方向，須用對應軸向或有足夠且可驗證的轉換資訊。",
+    "optionExplanations": [
+      "位置相同不是方向相同。",
+      "高程不能把斜貼變成軸向貼附。",
+      "任意平均無法依力學轉換出梁軸分量。",
+      "正確：施測方向是應變分量定義的一部分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN1768：光纖結構量測與分布式感測方法",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1768.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2088",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2088,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖佈設：標距與空間解析",
+    "question": "一支已黏貼的光柵在原本平直鋼條的軸向量得 180 με；題給實驗已獨立校正這種貼附方式只轉移基材真實軸應變的 75%，且熱補償已處理。只求基材應變估值。",
+    "options": [
+      "255 με",
+      "240 με",
+      "135 με",
+      "180 με"
+    ],
+    "answer": 1,
+    "solution": "依題給的轉移關係，感測應變等於基材應變乘 0.75。從感測值反推，180/0.75=240 με；反向計算應是除以傳遞率，不能再乘一次同一折減。",
+    "explanation": "依題給的轉移關係，感測應變等於基材應變乘 0.75。從感測值反推，180/0.75=240 με；反向計算應是除以傳遞率，不能再乘一次同一折減。",
+    "optionExplanations": [
+      "用機械應變與百分率直接相加。",
+      "正確：把經驗轉移因子用於正確反推方向。",
+      "將折減乘在已折減的量測數上。",
+      "假設完全傳遞，違反題設。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN1768：光纖結構量測與分布式感測方法",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1768.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2089",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2089,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖佈設：標距與空間解析",
+    "question": "光纖從設備沿梁面走過一段未牢固貼附的引線，接著才是專門固定的標距段。若空間量測顯示引線附近一筆讀值不隨載重變化，哪項判讀恰當？",
+    "options": [
+      "光纖訊號未變證明全梁不彎曲",
+      "把引線量測當參考值就立刻證明所有標距正常",
+      "不能用未貼附段的讀值判定梁該處沒有應變，須查量測是不是耦合在基材上",
+      "只要光纖就在梁旁邊便可量梁應變"
+    ],
+    "answer": 2,
+    "solution": "要把光纖的應變當成結構基材應變，必須確認該段的固定與應變轉移。引線若只用於導光且未黏貼，可能不跟隨梁面縮伸；訊號不變無法證明該處梁材的力學變形為零。",
+    "explanation": "要把光纖的應變當成結構基材應變，必須確認該段的固定與應變轉移。引線若只用於導光且未黏貼，可能不跟隨梁面縮伸；訊號不變無法證明該處梁材的力學變形為零。",
+    "optionExplanations": [
+      "一段引線毫無反應不能代表全梁。",
+      "參考用途與應變量測功能須有不同的驗證。",
+      "正確：讀值和實體基材之間需有應變耦合。",
+      "靠近構件不等於黏結或接觸傳力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN1768：光纖結構量測與分布式感測方法",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1768.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2090",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2090,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖佈設：標距與空間解析",
+    "question": "展架驗收要求追蹤孔邊附近的局部應變。原指定短標距改用長標距，但量測系統仍回報平滑連續的曲線。哪個查核最切中要求？",
+    "options": [
+      "核對新標距是否會把局部最大值平均掉，必要時用對應解析度補測",
+      "曲線越平滑就表示局部峰值越精確",
+      "資料量只要同樣多，就不必辨認有效標距",
+      "將橫坐標畫細一點可補回被平均的峰值"
+    ],
+    "answer": 0,
+    "solution": "局部峰值在量測後可能已被長標距的平均弱化，即使輸出的曲線平滑且點數多，也不代表近孔的峰值已被辨認。需以欲查的空間尺度對照量測的有效標距及貼附情形。",
+    "explanation": "局部峰值在量測後可能已被長標距的平均弱化，即使輸出的曲線平滑且點數多，也不代表近孔的峰值已被辨認。需以欲查的空間尺度對照量測的有效標距及貼附情形。",
+    "optionExplanations": [
+      "正確：先核對儀器測得的實體範圍是否適合孔邊。",
+      "平滑有時正是解析能力不足的結果。",
+      "資料點數不能補足量測作用長度的改變。",
+      "圖表分辨率不會增加原始物理解析能力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN1768：光纖結構量測與分布式感測方法",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1768.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2091",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2091,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖結構監測：驗證與資料識別",
+    "question": "同一根光纖上排有多個光柵，初始反射波長互不相同；靠近的兩反射峰隨載重移動到讀取儀的分辨能力以下而重疊。此時應如何處理兩支各自的讀值？",
+    "options": [
+      "只要兩光柵還在同一根光纖就永遠能單獨辨識",
+      "避免強行把單一合峰指派給兩支，需用其他可驗證資訊重新辨識",
+      "把兩峰各自都設為合峰的中心即可代表各支訊號",
+      "峰高較大的一定是讀值較大的機械應變"
+    ],
+    "answer": 1,
+    "solution": "同纖多點量測靠可區分的光譜特徵或其他設計識別各感測器。若兩種特徵在儀器上合併，單一合峰位置通常不是任一支已知的讀值，更不能由峰高判斷其應變。",
+    "explanation": "同纖多點量測靠可區分的光譜特徵或其他設計識別各感測器。若兩種特徵在儀器上合併，單一合峰位置通常不是任一支已知的讀值，更不能由峰高判斷其應變。",
+    "optionExplanations": [
+      "可多工不等於在所有受載下必有足夠峰距。",
+      "正確：保留通道身份的可辨識界線，不能憑空拆峰。",
+      "設定相同中心不能證明各自波長真正相同。",
+      "強度還受光功率或耦合等影響，機械量需按波長與校正。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN1768：光纖結構量測與分布式感測方法",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1768.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2092",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2092,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖結構監測：驗證與資料識別",
+    "question": "兩個光柵的無載中心波長差為 90 pm。試驗中甲峰向乙靠近 38 pm、乙峰也向甲靠近 27 pm。假定兩個方向沿同一波長軸，實際峰距剩多少？",
+    "options": [
+      "63 pm",
+      "155 pm",
+      "25 pm",
+      "52 pm"
+    ],
+    "answer": 2,
+    "solution": "兩個峰都朝向另一個移動，因此峰距同時減少甲的 38 pm 與乙的 27 pm。由 90−38−27=25 pm；是否仍能各自辨認，還須與儀器實際光譜解析條件比較。",
+    "explanation": "兩個峰都朝向另一個移動，因此峰距同時減少甲的 38 pm 與乙的 27 pm。由 90−38−27=25 pm；是否仍能各自辨認，還須與儀器實際光譜解析條件比較。",
+    "optionExplanations": [
+      "只計乙峰的位移。",
+      "將兩個靠近量當成增加峰距。",
+      "正確：兩個同時靠近的位移都要從初始距離扣減。",
+      "只計甲峰的位移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN1768：光纖結構量測與分布式感測方法",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1768.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2093",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2093,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖結構監測：驗證與資料識別",
+    "question": "單端讀取的光纖監測鏈以光線依序通到串列的第 1、2、3、4 個感測點，沒有第二端或另一條路徑。若纖路在第 2 與第 3 點中間完全斷開，反射光能否到達讀取器？",
+    "options": [
+      "只有第 3、4 點會繼續正常，因它們在斷點後方",
+      "各點本身會反射，所以四點一定都還可正確讀取",
+      "全部讀值會被迫變成相同波長",
+      "第 1、2 點仍可能正常，第 3、4 點的信號因路徑中斷而無法返回"
+    ],
+    "answer": 3,
+    "solution": "單端系統的訊號必須能從讀取器傳至感測點並返回。纖路若在中段完全斷開，讀取端至前兩點的路徑還可存在，後兩點則沒有返回通道；缺讀並不證明後段結構本身沒有應變。",
+    "explanation": "單端系統的訊號必須能從讀取器傳至感測點並返回。纖路若在中段完全斷開，讀取端至前兩點的路徑還可存在，後兩點則沒有返回通道；缺讀並不證明後段結構本身沒有應變。",
+    "optionExplanations": [
+      "後段正是無法連通讀取器的一側。",
+      "有反射能力不等於反射光能穿越斷點。",
+      "中斷會遺失信號，不會使反射物理波長都相等。",
+      "正確：按讀取端到每個感測點的光路逐一判讀。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN1768：光纖結構量測與分布式感測方法",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1768.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2094",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2094,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖結構監測：驗證與資料識別",
+    "question": "在一段貼附式光纖試驗中，資料欄 A 是「無反射訊號」，資料欄 B 是「已正常反射且相對參考波長偏移為零」。兩欄能否都作零應變輸入？",
+    "options": [
+      "不能，A 是缺資料；B 也須按校正及熱應變條件才能物理解讀",
+      "能，因沒有數字和數字是零都同義",
+      "能，訊號斷掉比正常回波更能證明未變形",
+      "不能，但兩欄皆應改填最大應變"
+    ],
+    "answer": 0,
+    "solution": "沒有反射訊號代表無法取得該通道波長，可能由纖路、接合或儀器造成。反射存在且偏移為零才是一筆可用量測，仍須辨認熱及機械擾動，不能把資料缺失或抵銷情形直接視作無力。",
+    "explanation": "沒有反射訊號代表無法取得該通道波長，可能由纖路、接合或儀器造成。反射存在且偏移為零才是一筆可用量測，仍須辨認熱及機械擾動，不能把資料缺失或抵銷情形直接視作無力。",
+    "optionExplanations": [
+      "正確：辨別量測品質與可讀出的物理量。",
+      "缺資料不是數值為零。",
+      "斷訊不反映構件的應變大小。",
+      "將兩者填為最大同樣會捏造力學證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN1768：光纖結構量測與分布式感測方法",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1768.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2095",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2095,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖結構監測：驗證與資料識別",
+    "question": "同一試驗中，光纖資料把某個可辨識的短載重事件標在 12.4 秒；標準載重計則把同一事件標在 11.9 秒。題明只有固定時鐘偏差、兩軸速率相同，且要以載重計為基準。光纖時間戳如何修正？",
+    "options": [
+      "每筆乘以 11.9/12.4",
+      "每筆都改成 11.9 秒",
+      "每筆減去 0.5 秒",
+      "每筆增加 0.5 秒"
+    ],
+    "answer": 2,
+    "solution": "在固定偏差假設下，同事件的兩時戳差是 12.4−11.9=0.5 秒。把光纖整段時間向前移 0.5 秒，可對到載重計且維持測點時間間距；不需要再改變取樣速率或重縮放時間。",
+    "explanation": "在固定偏差假設下，同事件的兩時戳差是 12.4−11.9=0.5 秒。把光纖整段時間向前移 0.5 秒，可對到載重計且維持測點時間間距；不需要再改變取樣速率或重縮放時間。",
+    "optionExplanations": [
+      "乘法會改變時鐘時間尺度，與固定偏移假設不同。",
+      "只對齊共同事件，不是把所有時刻合併。",
+      "正確：以共同事件的時差校正固定時間偏移。",
+      "加時間會使光纖時間標得更晚。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN1768：光纖結構量測與分布式感測方法",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1768.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2096",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2096,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖結構監測：驗證與資料識別",
+    "question": "一個溫度已補償的梁試驗在加載前與加載後各讀一次光纖；確認儀器中間無意重設了參考，讓兩個段落不是同一零點。若要取得可核對的載重應變增量，最重要的是什麼？",
+    "options": [
+      "不同零點也直接相減，誤差一定會互相抵消",
+      "只看兩段各自的平均，便可直接忽略重設",
+      "把負數全改成正數可補回遺失的零點",
+      "恢復共同參考，或用跨重設的可追溯原始波長及同步資料銜接"
+    ],
+    "answer": 3,
+    "solution": "載重增量須由同一基線的前後訊號得到。當儀器重設參考，表格兩段的零點可能不同，簡單相減會混入基線差；需用原始波長、事件記錄及重疊參考重新比對。",
+    "explanation": "載重增量須由同一基線的前後訊號得到。當儀器重設參考，表格兩段的零點可能不同，簡單相減會混入基線差；需用原始波長、事件記錄及重疊參考重新比對。",
+    "optionExplanations": [
+      "不同基線會留下偏移，不保證抵消。",
+      "各段平均仍屬不同參考，不能自動對齊。",
+      "任意改號不能恢復正確基準。",
+      "正確：補回共同量測基線才可比較兩段。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN1768：光纖結構量測與分布式感測方法",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1768.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2097",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2097,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖結構監測：驗證與資料識別",
+    "question": "一個梁試驗在跨中貼光柵量測實際應變，並同時有載重計與位移計。一份報告想只用單次 FBG 大值認定跨中發生材料降伏，最缺乏的證據是什麼？",
+    "options": [
+      "應變校正、載重歷程及材料反應或卸載殘留等相符的機制證據",
+      "設備外殼字樣應更加清楚",
+      "光纖外觀顏色需要逐點相同",
+      "單一極值本身便是材料降伏的證明"
+    ],
+    "answer": 0,
+    "solution": "大應變可能來自真實受載、局部集中、溫度、貼附或儀器條件。要識別降伏，應在對應的材料及載重狀態下查可說明非彈性反應的證據，不可把一筆感測最大值直接當失效模式。",
+    "explanation": "大應變可能來自真實受載、局部集中、溫度、貼附或儀器條件。要識別降伏，應在對應的材料及載重狀態下查可說明非彈性反應的證據，不可把一筆感測最大值直接當失效模式。",
+    "optionExplanations": [
+      "正確：將量測現象與材料力學證據相互交叉驗證。",
+      "外殼標示不會證明試件是否降伏。",
+      "光纖顏色不能給機械臨界現象。",
+      "單一極值不足以確定這一種破壞機制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Temperature Compensation of Fiber Bragg Grating Sensors in Smart Strand（原始實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9106026/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2098",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2098,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "光纖結構監測：驗證與資料識別",
+    "question": "一段主要量孔邊應變的光纖換新後，儀器讀值回到表面不同位置且固定長度改變；報表欲把歷史和新感測曲線逐點直接相減。若目標是辨認同一實體位置是否惡化，哪項應先完成？",
+    "options": [
+      "只要換新光纖，所有歷史基準都變得更精確",
+      "建立新舊座標、有效標距、貼附與基準變更的對照",
+      "兩條曲線同以微應變表示就能逐點直接相減",
+      "只選兩條曲線各自的最高點，不必確認是否同部位"
+    ],
+    "answer": 1,
+    "solution": "相同物理單位不表示新舊量測在同位置、以同一標距取平均，或有相同應變轉移。要作同部位的趨勢比較，須先界定各測點代表哪一段實物及其基準，否則差值會混入安裝變更。",
+    "explanation": "相同物理單位不表示新舊量測在同位置、以同一標距取平均，或有相同應變轉移。要作同部位的趨勢比較，須先界定各測點代表哪一段實物及其基準，否則差值會混入安裝變更。",
+    "optionExplanations": [
+      "新元件不能反向重設原始物理量測條件。",
+      "正確：以位置、量測方式與基準的對照建立可比性。",
+      "量綱相同不足以消除空間與轉移差異。",
+      "最高點位置可能因感測器重裝而改變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN1768：光纖結構量測與分布式感測方法",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1768.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
