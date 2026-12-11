@@ -207449,5 +207449,3773 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1528",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1528,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築百葉｜產品性能與洞口",
+    "question": "某普通通風百葉的外框尺寸符合洞口，但合約另要求自由面積至少 0.46 m²。供應報告列外框投影 0.96 m²、自由面積 0.41 m²。僅按此項，何者正確？",
+    "options": [
+      "要將兩個欄位相加才會得到有效面積",
+      "通過，兩個面積可以取平均",
+      "自由面積不足 0.05 m²，不因外框尺寸合格而放行",
+      "通過，外框投影大於要求"
+    ],
+    "answer": 2,
+    "solution": "外框投影包含葉片與框料遮擋區，自由面積只描述產品可開放的截面。此處要比較的是零點四一，不是零點九六；低於下限零點四六，少零點零五平方公尺。兩個欄位描述不同範圍，在報告應各自保留。",
+    "explanation": "外框投影包含葉片與框料遮擋區，自由面積只描述產品可開放的截面。此處要比較的是零點四一，不是零點九六；低於下限零點四六，少零點零五平方公尺。兩個欄位描述不同範圍，在報告應各自保留。",
+    "optionExplanations": [
+      "相加會計入同一構造的不同欄位。",
+      "平均並非任何一個規格的定義。",
+      "正確：比較合約真正載明的自由面積。",
+      "外框面積不能代表可用穿流截面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AMCA：建築通風百葉的自由面積、阻力與入水等性能",
+        "url": "https://www.amca.org/assets/resources/public/pdf/White%20Papers/Introduction%20to%20Intake%20and%20Exhaust%20Louvers.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1529",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1529,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築百葉｜型錄尺寸外推",
+    "question": "候選百葉型錄只列 1.2 m × 1.2 m 測試件的自由面積百分比。項目實際選用較窄框且有中柱的組合，供應方想直接套同比例。該如何核對？",
+    "options": [
+      "較小百葉假定一定有更高自由面積比例",
+      "取得對應實際尺寸與中柱配置的自由面積資料，不以單一試件百分比直接外推",
+      "自由面積比例無論尺寸和中柱都必然不變",
+      "以產品顏色相同比對取代面積資料"
+    ],
+    "answer": 1,
+    "solution": "每種尺寸的外框及中柱占面比例未必相同，標準試驗件的自由面積百分比不保證適用於所有訂貨尺寸。需核對型錄中對應實物配置或由製造商提供對應證明，再查外框分格、葉片和任何額外阻擋物是否一致。",
+    "explanation": "每種尺寸的外框及中柱占面比例未必相同，標準試驗件的自由面積百分比不保證適用於所有訂貨尺寸。需核對型錄中對應實物配置或由製造商提供對應證明，再查外框分格、葉片和任何額外阻擋物是否一致。",
+    "optionExplanations": [
+      "較小框所占遮擋比例反而可能增加。",
+      "正確：查對實際配置而非任意比例換算。",
+      "中柱和外框占比會隨組合改變。",
+      "顏色不能證明開放截面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AMCA：建築通風百葉的自由面積、阻力與入水等性能",
+        "url": "https://www.amca.org/assets/resources/public/pdf/White%20Papers/Introduction%20to%20Intake%20and%20Exhaust%20Louvers.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1530",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1530,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築百葉｜壓降查核的合格餘裕",
+    "question": "本案對百葉在指定風量的壓降上限為 42 Pa。核對與實物一致的認證曲線，在指定風量讀出百葉單件 34 Pa；工程另允許以已核准的配套網層增壓 11 Pa 直接與其相加。只按此簡化條件如何判定？",
+    "options": [
+      "不合格，整組預估 45 Pa，超出 3 Pa",
+      "合格，取兩個壓降平均僅 22.5 Pa",
+      "不合格，整組預估 53 Pa，超出 11 Pa",
+      "合格，單件壓降低 8 Pa"
+    ],
+    "answer": 0,
+    "solution": "題設兩個構造在同一空氣路徑，並明許以兩件對應工況的壓降數值相加，因此用三十四加十一得到四十五帕。在整組上限四十二帕之下，超出三帕。單件低八帕只是原件餘裕，不能抵消全部十一帕的新增阻力。",
+    "explanation": "題設兩個構造在同一空氣路徑，並明許以兩件對應工況的壓降數值相加，因此用三十四加十一得到四十五帕。在整組上限四十二帕之下，超出三帕。單件低八帕只是原件餘裕，不能抵消全部十一帕的新增阻力。",
+    "optionExplanations": [
+      "正確：按指定工況相加並正確比較限值。",
+      "題目指定相加，不是合成平均。",
+      "把不同欄位混加，超額不等於網本身壓降。",
+      "只查單件，漏掉另加網層。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AMCA：建築通風百葉的自由面積、阻力與入水等性能",
+        "url": "https://www.amca.org/assets/resources/public/pdf/White%20Papers/Introduction%20to%20Intake%20and%20Exhaust%20Louvers.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1531",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1531,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築百葉｜防雨和通風的分開查驗",
+    "question": "設計的牆百葉在本案同時需要規定通風阻力與風驅雨性能。報告只有相同尺寸的壓降曲線，沒有雨測條件。應怎麼判讀？",
+    "options": [
+      "用施工時百葉很乾的照片替代性能測試",
+      "通風阻力只是其中一項，仍需相同型式及適用工況的風驅雨證據",
+      "有兩份壓降報告就等於有兩個性能項",
+      "壓降低通常可直接視為雨測通過"
+    ],
+    "answer": 1,
+    "solution": "壓降曲線說明空氣在不同條件下通過產品的阻力，不足以得知不同風雨狀況下水分會有多少穿越葉片。本案明列兩種性能，需要各自檢附與實物型號、尺寸及要求工況可比的證據，不能以其中一項代替另一項。",
+    "explanation": "壓降曲線說明空氣在不同條件下通過產品的阻力，不足以得知不同風雨狀況下水分會有多少穿越葉片。本案明列兩種性能，需要各自檢附與實物型號、尺寸及要求工況可比的證據，不能以其中一項代替另一項。",
+    "optionExplanations": [
+      "當天無雨不是產品的模擬工況。",
+      "正確：保留兩項試驗及適用條件的對應。",
+      "兩份同類證據不涵蓋另一個目的。",
+      "阻力與風雨表現不是同一測試量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AMCA：百葉防風驅雨測試與認證的適用條件",
+        "url": "https://www.amca.org/educate/articles-and-technical-papers/amca-inmotion-articles/application-of-amca-550-rated-wind-driven-rain-resistant-louvers.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1532",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1532,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築百葉｜有水槽葉片的方向",
+    "question": "採用出廠排水型葉片的百葉，某模組被工班上下轉向以配合外觀。開口照常可見，但框內集水端已不再落到下方出水位置。何者適當？",
+    "options": [
+      "將排水孔轉到最高處可提高集水容量",
+      "在室內一側追加紗網即可修正框內水路",
+      "有葉片外觀就表示能照樣排水",
+      "以產品加工圖確認上、下方向並恢復核准集排水構造"
+    ],
+    "answer": 3,
+    "solution": "排水型百葉需依葉片、直框集水及下方排水細部相接工作，整片翻轉可能使水路中斷，即使可讓空氣通過。應依原廠標記及安裝圖查上下朝向、排出口位置和復位後的連續性，不用視覺相同推定功能保持。",
+    "explanation": "排水型百葉需依葉片、直框集水及下方排水細部相接工作，整片翻轉可能使水路中斷，即使可讓空氣通過。應依原廠標記及安裝圖查上下朝向、排出口位置和復位後的連續性，不用視覺相同推定功能保持。",
+    "optionExplanations": [
+      "排水方向須由產品構造決定，不能抬高來蓄水。",
+      "紗網不另提供連續排水通道。",
+      "葉片幾何可見不是有效排水證據。",
+      "正確：把出水方向與安裝結點對回核准狀態。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 08 91 00：建築金屬百葉的組件、性能與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/08%2091%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1533",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1533,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築百葉｜額外網層影響",
+    "question": "原送審百葉的資料包含原外框及葉片，未含現場另加的密紗。工程要求裝網後仍符合送風壓降。應做什麼？",
+    "options": [
+      "查實際百葉與密紗組合的性能或經核准補證，不能當原報告已有密紗",
+      "只把原有自由面積數據除以樓層數",
+      "把紗網顏色改淡即不影響通風",
+      "視網絲很細，驗收條件一律不變"
+    ],
+    "answer": 0,
+    "solution": "新增網層是實際空氣要再通過的介面，可能改變開放條件與整組氣流阻力。核准的裸百葉性能曲線若沒有該網，不能直接當成安裝後的結果。應核對網片型號和開孔、組合資料及計畫允許的耗壓再送審。",
+    "explanation": "新增網層是實際空氣要再通過的介面，可能改變開放條件與整組氣流阻力。核准的裸百葉性能曲線若沒有該網，不能直接當成安裝後的結果。應核對網片型號和開孔、組合資料及計畫允許的耗壓再送審。",
+    "optionExplanations": [
+      "正確：按完成後的串聯構造驗證性能。",
+      "樓層數與這個組件的有效通風無直接換算。",
+      "顏色不是影響氣流的材料開孔資料。",
+      "細絲本身不能判斷實際遮擋與阻力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AMCA：建築通風百葉的自由面積、阻力與入水等性能",
+        "url": "https://www.amca.org/assets/resources/public/pdf/White%20Papers/Introduction%20to%20Intake%20and%20Exhaust%20Louvers.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1534",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1534,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築百葉｜排水閥孔不誤封",
+    "question": "完工清潔時，填縫工打算沿百葉所有孔口打膠。框下有一個核准詳圖明確標為排水出口，未查驗前何者妥？",
+    "options": [
+      "凡孔都填好才能提高防水",
+      "在室內打穿任意孔便可抵銷原排水口被封",
+      "出口裝透明塞更耐看即可",
+      "查清需封的框邊與需留通的排水口，分別依核准功能完成"
+    ],
+    "answer": 3,
+    "solution": "排水型百葉並不是靠封死所有空隙達成外牆防護，部分孔洞本來用於使聚集水分離開框件。應從批准的剖面明確區分外周需要封閉的接口和必須通暢的出水部位，覆蓋前保存查驗紀錄。",
+    "explanation": "排水型百葉並不是靠封死所有空隙達成外牆防護，部分孔洞本來用於使聚集水分離開框件。應從批准的剖面明確區分外周需要封閉的接口和必須通暢的出水部位，覆蓋前保存查驗紀錄。",
+    "optionExplanations": [
+      "所有封孔可能讓應排的水滯留。",
+      "任意增洞可能導水入錯誤區域。",
+      "透明與否不改變流路被堵。",
+      "正確：不同構件孔口的功能要分開查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 08 91 00：建築金屬百葉的組件、性能與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/08%2091%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1535",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1535,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築百葉｜更換面片的認證條件",
+    "question": "業主已核准某室外百葉型號。變更案提交另一製造商「同系列」型錄，外框長寬一致，但試驗報告上的完整型號和現品不一致。怎麼放行合適？",
+    "options": [
+      "先追到現品所對應的認證與有效適用配置，無相應證據暫不放行",
+      "一次目視遮光能力即可取代報告",
+      "相同系列名稱就自動沿用性能",
+      "顏色與原型號接近即可"
+    ],
+    "answer": 0,
+    "solution": "性能認證應能連回完整產品型號及試驗組合，外框相同並不能證實內部葉片、分格和排水件均一致。先核對現品身份、報告載明的配置與適用條件，再依代用品流程處理；不要把同系列商標或一次外觀觀察當認證。",
+    "explanation": "性能認證應能連回完整產品型號及試驗組合，外框相同並不能證實內部葉片、分格和排水件均一致。先核對現品身份、報告載明的配置與適用條件，再依代用品流程處理；不要把同系列商標或一次外觀觀察當認證。",
+    "optionExplanations": [
+      "正確：須用可追溯資料確認認證對象。",
+      "所見透光程度不是完整通風或入雨性能。",
+      "同系列可能有不同構造型式。",
+      "顏色無法證明報告涵蓋實物。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AMCA：百葉防風驅雨測試與認證的適用條件",
+        "url": "https://www.amca.org/educate/articles-and-technical-papers/amca-inmotion-articles/application-of-amca-550-rated-wind-driven-rain-resistant-louvers.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1536",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1536,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築百葉｜洞口轉接風管",
+    "question": "外牆百葉周圍的外圈接縫平順；檢視背面時，與下游風管的轉接盒卻只覆到百葉框中部，有一層間空隙可讓風進入預定以外的吊頂區。下一步較恰當的是？",
+    "options": [
+      "外圈密封合格就證明背面沒有旁通",
+      "把葉片開角調小就會自動接通風管",
+      "只用更厚飾片蓋住正面即可",
+      "按核准百葉和風管接口查轉接封閉及連續流路，外部收邊不能代替"
+    ],
+    "answer": 3,
+    "solution": "外框外露周邊與背部風管接續處在不同剖面，前者好看且密合，仍不能保證吸送氣流只走指定路徑。應先檢查背盒有效開口、固定與封閉是否照核准接口，讓風管及外牆工項各自提供可追溯的查驗。",
+    "explanation": "外框外露周邊與背部風管接續處在不同剖面，前者好看且密合，仍不能保證吸送氣流只走指定路徑。應先檢查背盒有效開口、固定與封閉是否照核准接口，讓風管及外牆工項各自提供可追溯的查驗。",
+    "optionExplanations": [
+      "外密封與內側旁通可同時存在。",
+      "葉片角度不是轉接盒的固定與封閉方式。",
+      "前飾片不能修補背盒的接口。",
+      "正確：確認後側完整傳輸路徑與可能的旁通。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 08 91 00：建築金屬百葉的組件、性能與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/08%2091%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1537",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1537,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築百葉｜相鄰裝飾遮擋",
+    "question": "本案百葉前方原需保留通風面，景觀改版相鄰裝了近距離的大號實心飾牌，遮住百葉左下象限。原件本身已驗收。如何處理？",
+    "options": [
+      "比對實際完成的鄰近遮擋對入口及排水的影響，依核准條件協調飾牌位置",
+      "既有驗收已通過，後裝飾牌不需查",
+      "將百葉外框改成和飾牌同色即可",
+      "只計飾牌重量，不用看投影範圍"
+    ],
+    "answer": 0,
+    "solution": "產品的性能報告多針對給定測試配置，外側近設實心物可能造成局部流動路徑、雨水接觸或清潔受限。應在成品一起就位的狀態查前方空間和發生遮擋的部位，並保留原設計需要的通風條件，不能只保留已完成的孤立百葉驗收。",
+    "explanation": "產品的性能報告多針對給定測試配置，外側近設實心物可能造成局部流動路徑、雨水接觸或清潔受限。應在成品一起就位的狀態查前方空間和發生遮擋的部位，並保留原設計需要的通風條件，不能只保留已完成的孤立百葉驗收。",
+    "optionExplanations": [
+      "正確：重新核對與運轉相關的相鄰介面。",
+      "後裝物已改變實際使用工況。",
+      "同色並不移除實體遮擋。",
+      "重量與開放高度或遮蔽區不是同一量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AMCA：建築通風百葉的自由面積、阻力與入水等性能",
+        "url": "https://www.amca.org/assets/resources/public/pdf/White%20Papers/Introduction%20to%20Intake%20and%20Exhaust%20Louvers.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1538",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1538,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築百葉｜標籤與安裝面選擇",
+    "question": "兩樘外觀顏色一樣的百葉分別送一間乾式室內儲室及外部可能受雨的位置。本案核准前者無排水葉片、後者需排水。包裝條碼仍在但工班只打算先裝外觀相似的兩件。如何管控？",
+    "options": [
+      "只查外框厚度就能認定防雨型",
+      "看灰階較深者一律分到外牆",
+      "依每樘序號和核准排板表分開點交，另查外牆件配套排水方向",
+      "先裝錯也沒關係，外觀通過再補資料"
+    ],
+    "answer": 2,
+    "solution": "顏色及外部框尺寸未必能區分有無排水葉片。應按包裝與原廠可追溯標記辨認實際型號，配回核准的房區用途，並在安裝外牆型之前查排水細部及方位，免得裝後遮住可檢查部位才發現兩樘互換。",
+    "explanation": "顏色及外部框尺寸未必能區分有無排水葉片。應按包裝與原廠可追溯標記辨認實際型號，配回核准的房區用途，並在安裝外牆型之前查排水細部及方位，免得裝後遮住可檢查部位才發現兩樘互換。",
+    "optionExplanations": [
+      "外框厚不直接說明葉片水路。",
+      "顏色不能證明產品構造功能。",
+      "正確：逐件管控型號、區位及外牆配套。",
+      "放行前應確認，不能以後補資料掩蓋不對型號。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 08 91 00：建築金屬百葉的組件、性能與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/08%2091%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1539",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1539,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築百葉｜曲線上的失水門檻",
+    "question": "本案某外側百葉要求在設計的自由面流速下仍未達報告定義的「開始入水」條件。選型資料列開始入水門檻為 2.10 m/s，設計現況自由面速 1.85 m/s；計畫可能另擴量使同一開口速度增 0.30 m/s。只按題設門檻如何比較？",
+    "options": [
+      "到 2.10 m/s 恰好相等",
+      "改後為 2.05 m/s，未達",
+      "改後為 2.15 m/s，已比門檻高 0.05 m/s",
+      "改後仍為 1.85 m/s，未達"
+    ],
+    "answer": 2,
+    "solution": "門檻值應比較變更後的實際自由面速度，不可直接沿用原風量工況結論。以一點八五加零點三零得到二點一五，大於二點一零，差零點零五公尺每秒。這只說明越過報告定義的初始條件，不用作推算全部會漏多少水。",
+    "explanation": "門檻值應比較變更後的實際自由面速度，不可直接沿用原風量工況結論。以一點八五加零點三零得到二點一五，大於二點一零，差零點零五公尺每秒。這只說明越過報告定義的初始條件，不用作推算全部會漏多少水。",
+    "optionExplanations": [
+      "不等於門檻，而是高零點零五。",
+      "少加了零點一速度增量。",
+      "正確：按更新條件正確比較報告門檻。",
+      "沒有加入題設的增加量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AMCA：百葉防風驅雨測試與認證的適用條件",
+        "url": "https://www.amca.org/educate/articles-and-technical-papers/amca-inmotion-articles/application-of-amca-550-rated-wind-driven-rain-resistant-louvers.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1540",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1540,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築百葉｜完工可清潔面",
+    "question": "送審組合包含由室內側可定期清潔的網片，構造完成後檢修區被新壁櫃的固定背板遮住。使用單位原流程要求不拆壁櫃可完成保養。如何點交？",
+    "options": [
+      "在實際完工狀態驗證網片可取及復位路徑，若遇阻按程序協調",
+      "先把網片取除便可永遠不用保養",
+      "只有機電班有手小的成員即可忽略可達要求",
+      "把保養手冊刪到沒有提及網片"
+    ],
+    "answer": 0,
+    "solution": "百葉本體及網片可裝上，不代表完工的室內裝修仍保留取出和復位所需空間。原設計要求不拆固定壁櫃即可清潔，應以完整配置做維護實作，紀錄剩餘操作空間並指示核准調整。不能刪除本來要管理的構件來迴避問題。",
+    "explanation": "百葉本體及網片可裝上，不代表完工的室內裝修仍保留取出和復位所需空間。原設計要求不拆固定壁櫃即可清潔，應以完整配置做維護實作，紀錄剩餘操作空間並指示核准調整。不能刪除本來要管理的構件來迴避問題。",
+    "optionExplanations": [
+      "正確：把日常清潔路徑納入真正完工查驗。",
+      "擅移網片改變核准組合。",
+      "專人手型不替代例行維護的明訂要求。",
+      "少寫手冊不能增加可達空間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 08 91 00：建築金屬百葉的組件、性能與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/08%2091%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1541",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1541,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築百葉｜多項報告的單位",
+    "question": "一個風量資料欄採 1.44 m³/s，現場驗收表要求同一數據改填 L/s，不能把它和面風速混填。哪個換算正確？",
+    "options": [
+      "1,440 L/s",
+      "1.44 L/s",
+      "144 L/s",
+      "0.00144 L/s"
+    ],
+    "answer": 0,
+    "solution": "一立方公尺定義為一千公升，每秒仍是原時間單位，因此一點四四立方公尺每秒等於一千四百四十公升每秒。改列公升時不改變物理量，仍是體積流率而非公尺每秒的速度，填報應保留正確欄位。",
+    "explanation": "一立方公尺定義為一千公升，每秒仍是原時間單位，因此一點四四立方公尺每秒等於一千四百四十公升每秒。改列公升時不改變物理量，仍是體積流率而非公尺每秒的速度，填報應保留正確欄位。",
+    "optionExplanations": [
+      "正確：一立方公尺一千公升，時間基準不變。",
+      "單位改了，數字不能直接沿用。",
+      "只乘上一百，少一個量級。",
+      "把由大體積單位轉成小單位誤作除千。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AMCA：建築通風百葉的自由面積、阻力與入水等性能",
+        "url": "https://www.amca.org/assets/resources/public/pdf/White%20Papers/Introduction%20to%20Intake%20and%20Exhaust%20Louvers.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1542",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1542,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築伸縮縫蓋｜槽寬與開口寬",
+    "question": "設計的中央結構開口寬 54 mm，兩側各做一段 42 mm 的框件凹槽。型錄另外有「適用開口」和「總凹槽寬」欄。忽略其他條件，凹槽總寬的理論值為？",
+    "options": [
+      "54 mm",
+      "96 mm",
+      "84 mm",
+      "138 mm"
+    ],
+    "answer": 3,
+    "solution": "中央開口是兩側構造物之間的實體分隔，兩側嵌框槽各佔四十二毫米，兩數不是型錄中相同欄位。沿剖面總凹槽等於五十四加四十二再加四十二，得一百三十八。適用開口仍按五十四另查，不可拿總寬選位移型號。",
+    "explanation": "中央開口是兩側構造物之間的實體分隔，兩側嵌框槽各佔四十二毫米，兩數不是型錄中相同欄位。沿剖面總凹槽等於五十四加四十二再加四十二，得一百三十八。適用開口仍按五十四另查，不可拿總寬選位移型號。",
+    "optionExplanations": [
+      "這是中央開口，不含兩側凹槽。",
+      "只加一側凹槽。",
+      "只計兩側槽，未含中央開口。",
+      "正確：開口與兩側安裝槽均要計入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction Specialties GFPS：地坪伸縮縫蓋、開口及安裝槽",
+        "url": "https://www.c-sgroup.com/product/interior-cover-solutions/gfps"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1543",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1543,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築伸縮縫蓋｜表面蓋與下部構造",
+    "question": "分段牆面裝修用表面縫蓋使縫線整齊，圖面另有獨立的防護層考量。本案只收到表面金屬蓋的樣品，主管表示這即可證明整個縫的所有要求。哪項恰當？",
+    "options": [
+      "金屬硬度越高所有功能自然適用",
+      "表面做完整就不需要核對縫內構造",
+      "把外表板試片加厚即可變通證明下部系統",
+      "分別核對外露蓋、可動細部及本案各自要求的下部構造與證明"
+    ],
+    "answer": 3,
+    "solution": "伸縮縫的表面組件與背後需配置的各種構造不一定是同一供應範圍。金屬面蓋可改善經過時的接續及外觀，不等於已提供背層構造或其它性能。應在送審清單中拆開處理各要求，並以完成剖面及實際產品資料驗證。",
+    "explanation": "伸縮縫的表面組件與背後需配置的各種構造不一定是同一供應範圍。金屬面蓋可改善經過時的接續及外觀，不等於已提供背層構造或其它性能。應在送審清單中拆開處理各要求，並以完成剖面及實際產品資料驗證。",
+    "optionExplanations": [
+      "單材硬度不能證明組合功能齊全。",
+      "表面遮住後反而難檢查下部。",
+      "改試片厚度與下方實際配置不同。",
+      "正確：對所有設計功能各取得相應證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction Specialties：伸縮縫蓋功能、支承、活動方向及工序",
+        "url": "https://www.c-sgroup.com/category/expansion-joint-solutions/expansion-joint-faq"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1544",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1544,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築伸縮縫蓋｜單邊固定與滑移側",
+    "question": "核准剖面要求牆面縫蓋一側固定，另一側在貼合座上保持相對滑移。安裝師傅見兩側都能鑽孔，擬把整板兩邊均鎖到各自結構上。如何判斷？",
+    "options": [
+      "不得擅鎖滑移側，按核准取向確定固定側與動作空間",
+      "兩邊多鎖一定提高合格機率",
+      "保持滑移不重要，只要蓋板無聲",
+      "改用同色密封膠封死滑動面，能增加移動能力"
+    ],
+    "answer": 0,
+    "solution": "兩條結構邊會因設計狀況而相對位移，題設一固定一滑移是讓金屬面蓋不拘束兩側的特定工法。兩邊鎖死會消除原准許動作、引入額外作用。須查核識別的固定端、可動端及其相鄰飾面在實際完成時仍不互卡。",
+    "explanation": "兩條結構邊會因設計狀況而相對位移，題設一固定一滑移是讓金屬面蓋不拘束兩側的特定工法。兩邊鎖死會消除原准許動作、引入額外作用。須查核識別的固定端、可動端及其相鄰飾面在實際完成時仍不互卡。",
+    "optionExplanations": [
+      "正確：保留已驗證的固定與自由度配置。",
+      "更多螺件可能違反所需動作。",
+      "無響不表示滑動端仍可活動。",
+      "封死滑動面不會增加位移性能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction Specialties GFS：平面／牆交界縫蓋與原廠裝設資料",
+        "url": "https://www.c-sgroup.com/product/interior-cover-solutions/gfs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1545",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1545,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築伸縮縫蓋｜平齊型和表面型安裝",
+    "question": "室內走廊拆除舊面層後沒有可用的嵌槽，原選型是嵌入完成面平齊的產品。承商想改為表面固定型，但須維持通行過渡。何者適當？",
+    "options": [
+      "直接把嵌入型翻面裝成表面型",
+      "重新核對表面型的實際凸出、兩側過渡及法定或本案條件，履行變更審查",
+      "符合顏色即可免查出入方向與行走界面",
+      "兩產品功能相似就一定互換"
+    ],
+    "answer": 1,
+    "solution": "嵌入與表面安裝的佔用空間不同，沒有原嵌槽時，改表面型可能增加完成面突起並影響輪行。不能只以兩者同是縫蓋便接受，應對照現地完成高程、產品收邊及相關使用條件，經核准後按確認方案施工。",
+    "explanation": "嵌入與表面安裝的佔用空間不同，沒有原嵌槽時，改表面型可能增加完成面突起並影響輪行。不能只以兩者同是縫蓋便接受，應對照現地完成高程、產品收邊及相關使用條件，經核准後按確認方案施工。",
+    "optionExplanations": [
+      "產品不可自行翻轉成另一安裝型式。",
+      "正確：先補實際幾何及使用條件的審查。",
+      "顏色不影響跨越縫蓋的高程幾何。",
+      "目的相似，完工過渡未必相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction Specialties GFS：表面型縫蓋",
+        "url": "https://www.c-sgroup.com/product/interior-cover-solutions/gfs"
+      },
+      {
+        "title": "Construction Specialties GFPS：嵌槽式縫蓋",
+        "url": "https://www.c-sgroup.com/product/interior-cover-solutions/gfps"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1546",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1546,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築伸縮縫蓋｜接續轉角配件",
+    "question": "一條可動縫由樓地板轉上牆面，兩個正面蓋各自的產品報告皆足。完工轉角處卻用一般方形飾條硬連兩個會相對移動的蓋面。最合適查驗是？",
+    "options": [
+      "把角部外觀拍正就能證明位移充足",
+      "兩片單獨都合格，連接任意方式都可以",
+      "依核准轉角配件同時查兩方向動作及接續，不能硬接使兩面牽制",
+      "轉角範圍不大可全灌硬膠，變形小就不用驗"
+    ],
+    "answer": 2,
+    "solution": "平面縫蓋和牆面縫蓋在各自方向有驗證的性能，兩個構造交會的位置仍需特定轉接才不妨礙動作。硬鎖轉角可能將各面原來允許的移動相互拘束，應在完整界面的首件按核准型式確認接續和變位路徑。",
+    "explanation": "平面縫蓋和牆面縫蓋在各自方向有驗證的性能，兩個構造交會的位置仍需特定轉接才不妨礙動作。硬鎖轉角可能將各面原來允許的移動相互拘束，應在完整界面的首件按核准型式確認接續和變位路徑。",
+    "optionExplanations": [
+      "正面照片沒有示出功能行程。",
+      "產品各自合格不代表系統接口已核查。",
+      "正確：保留轉角兩種實際作用與接續。",
+      "硬灌可能取消設計需要的可動機制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction Specialties GFS：平面／牆交界縫蓋與原廠裝設資料",
+        "url": "https://www.c-sgroup.com/product/interior-cover-solutions/gfs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1547",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1547,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築伸縮縫蓋｜多軸位移資料查讀",
+    "question": "產品送審只列可以容許開口方向反覆開合，題設另一條平行於縫線的滑移量也必須由同一組件適應。資料齊否？",
+    "options": [
+      "有開合數值即可套作平行滑移",
+      "縫線方向不同就把數字乘二，報兩個方向",
+      "只量蓋板外部寬度推算平行位移",
+      "缺了平行於縫的能力證明，應取得對應方向與組態的資料"
+    ],
+    "answer": 3,
+    "solution": "結構接縫的開與合描述某一個方向的變化，沿縫兩側的相對滑移是另一個自由度。材料在一個方向的試驗能力不代表另一方向相同。應依實際型號與核准構造附上每項必需的運動方向及接續證據。",
+    "explanation": "結構接縫的開與合描述某一個方向的變化，沿縫兩側的相對滑移是另一個自由度。材料在一個方向的試驗能力不代表另一方向相同。應依實際型號與核准構造附上每項必需的運動方向及接續證據。",
+    "optionExplanations": [
+      "不同方向的構造行程未必相等。",
+      "任意乘除不能換算另一自由度。",
+      "寬度不能證明沿縫的實際行程。",
+      "正確：專案要求的每個方向都須有資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction Specialties：伸縮縫蓋功能、支承、活動方向及工序",
+        "url": "https://www.c-sgroup.com/category/expansion-joint-solutions/expansion-joint-faq"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1548",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1548,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築伸縮縫蓋｜內嵌飾材重量",
+    "question": "某嵌飾面縫蓋的活動盒可承覆特定地坪面材。設計改用重型石片，板面厚度未改但單位面積重量更高，施工單擬直接沿用活動盒與扣件。宜如何核對？",
+    "options": [
+      "把石片磨成同色就不需再查",
+      "板厚一樣，重量變化不影響組件",
+      "在盒底加固定螺絲使其不再移動，可代替查荷重",
+      "按實際完成總重和核准吊掛／支承試項重新驗證，並確認仍可按規定活動"
+    ],
+    "answer": 3,
+    "solution": "面層即使同厚，密度變大會增加可動盒負荷，可能改變支承及滑動功能。應依核准產品的允許裝飾面與實際完工組合，重新查總重及適用試驗，必要時辦理變更；把需活動的部件鎖住並不是足以接受的補救。",
+    "explanation": "面層即使同厚，密度變大會增加可動盒負荷，可能改變支承及滑動功能。應依核准產品的允許裝飾面與實際完工組合，重新查總重及適用試驗，必要時辦理變更；把需活動的部件鎖住並不是足以接受的補救。",
+    "optionExplanations": [
+      "顏色與材料負荷不直接相關。",
+      "同厚未必同重。",
+      "鎖死去除了核准功能。",
+      "正確：質量與活動功能都要保持在已核准範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction Specialties GFPS：地坪伸縮縫蓋、開口及安裝槽",
+        "url": "https://www.c-sgroup.com/product/interior-cover-solutions/gfps"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1549",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1549,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築伸縮縫蓋｜縫內清理時點",
+    "question": "成品縫蓋平整，蓋前保留的照片顯示一段縫內有未清的砂漿碎塊。計畫要求縫芯在使用範圍內不被堅硬異物拘束。何者妥當？",
+    "options": [
+      "按核准方式恢復檢查縫內，清除會拘束的異物並複查功能後再點交",
+      "外表平整即代表縫內乾淨",
+      "增加板面清潔頻率，可令縫內碎塊不再限制變形",
+      "用同色貼片蓋住該起點照片即可"
+    ],
+    "answer": 0,
+    "solution": "伸縮空間受碎塊或硬填堵塞時，縫蓋表面仍可能在靜止時看似良好。題設既有照片顯示異物，就須透過合適的核准拆查方法恢復實際空隙，並按預期行程核對。切勿把外觀或清洗板面當成隱蔽空間的驗收。",
+    "explanation": "伸縮空間受碎塊或硬填堵塞時，縫蓋表面仍可能在靜止時看似良好。題設既有照片顯示異物，就須透過合適的核准拆查方法恢復實際空隙，並按預期行程核對。切勿把外觀或清洗板面當成隱蔽空間的驗收。",
+    "optionExplanations": [
+      "正確：直接恢復有效空間並確認功能。",
+      "平整外觀不證明沒有內部障礙。",
+      "面層清洗不會移除縫芯的硬塊。",
+      "修改照片會掩蓋真實問題。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction Specialties GFS：表面型縫蓋",
+        "url": "https://www.c-sgroup.com/product/interior-cover-solutions/gfs"
+      },
+      {
+        "title": "Construction Specialties GFPS：嵌槽式縫蓋",
+        "url": "https://www.c-sgroup.com/product/interior-cover-solutions/gfps"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1550",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1550,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築伸縮縫蓋｜下部轉接排水分工",
+    "question": "露天人行連接處有經核准的上部縫蓋及下方集水構造。承包商驗收只申報上部面板可行走，也能正常拆換。如何查檔？",
+    "options": [
+      "只補一張同色金屬片照片，證明排水已完成",
+      "灑水會被板遮住，不需檢驗水路",
+      "上部越耐踩便一定能收集排水",
+      "把縫蓋運動與下方收排水的連續性分開逐項確認"
+    ],
+    "answer": 3,
+    "solution": "上部蓋板提供通行過渡和依核准條件的動作能力，下方集水層另需在適當位置連接與排出。上部能通行及拆換只證明部分要求，應依各功能分別查剖面與實際接口，不要將可踩踏自動視為雨水已有去處。",
+    "explanation": "上部蓋板提供通行過渡和依核准條件的動作能力，下方集水層另需在適當位置連接與排出。上部能通行及拆換只證明部分要求，應依各功能分別查剖面與實際接口，不要將可踩踏自動視為雨水已有去處。",
+    "optionExplanations": [
+      "照片未顯示通路或出水界面。",
+      "看不見水進出不等於排水已符合。",
+      "耐踩與收排水是不同工況。",
+      "正確：用個別證據對應不同系統的完成狀態。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction Specialties HB：外部縫構造與下方密封配置",
+        "url": "https://www.c-sgroup.com/product/exterior-cover-solutions/hb"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1551",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1551,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築伸縮縫蓋｜伸縮中心線定位",
+    "question": "五個相鄰縫蓋模組都有可目視確認的中心標記。核准規格只比較每個蓋板中心到其應對的縫中心偏差，允許絕對值至多 2 mm；測得三片為 +1、−2、−3 mm，另兩片未測。就已測樣本如何記錄？",
+    "options": [
+      "只有一片通過，因負號都不合格",
+      "已測兩片通過、一片不通過；餘兩片未測不能預列放行",
+      "第二、三片都不合格，因負值絕對不可用",
+      "三片都通過，因符號平均介於範圍內"
+    ],
+    "answer": 1,
+    "solution": "定位規格用絕對偏差來控制距中心多遠，而不是只允許正號。三片偏差的絕對值為一、二、三毫米，前兩片含等號符合，第三片超過一。兩片尚未量測者沒有此項驗收證據，不能拿其他片的平均或整體外觀代填。",
+    "explanation": "定位規格用絕對偏差來控制距中心多遠，而不是只允許正號。三片偏差的絕對值為一、二、三毫米，前兩片含等號符合，第三片超過一。兩片尚未量測者沒有此項驗收證據，不能拿其他片的平均或整體外觀代填。",
+    "optionExplanations": [
+      "負號只表示方向，絕對值二仍在內。",
+      "正確：逐件判讀並保留待查範圍。",
+      "二毫米恰等於上限且題目允許。",
+      "跨片平均不適用於逐片的偏差限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction Specialties GFPS：地坪伸縮縫蓋、開口及安裝槽",
+        "url": "https://www.c-sgroup.com/product/interior-cover-solutions/gfps"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1552",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1552,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築伸縮縫蓋｜完整定位與拆換圖",
+    "question": "施工中有兩種樓地板縫蓋，一種的罩片需從指定端退出，另一種可在裝設點翻開。成品長寬相似，專案要求日後能不破壞飾面維修。移交重點是什麼？",
+    "options": [
+      "留兩本型錄但不對應施工位置即可",
+      "只記長寬，相同就能用相同動作拆卸",
+      "按各段實際型號及可用拆卸路徑記錄，並做代表性核准操作確認",
+      "所有區都要求由中部撬起，不管產品"
+    ],
+    "answer": 2,
+    "solution": "可拆部件的真正維護方式取決於型式和完成後的可用空間。外形相似不代表可由同一側退出或翻起。應以完工位置連到型號及核准拆換路徑，查驗有無被相鄰飾面卡住，並留存配套紀錄供日後使用。",
+    "explanation": "可拆部件的真正維護方式取決於型式和完成後的可用空間。外形相似不代表可由同一側退出或翻起。應以完工位置連到型號及核准拆換路徑，查驗有無被相鄰飾面卡住，並留存配套紀錄供日後使用。",
+    "optionExplanations": [
+      "兩本文件沒有區位索引不利維護。",
+      "尺寸相同不代表活動形式相同。",
+      "正確：把真正可用的拆換方法對上實物。",
+      "擅撬可能破壞飾面和固定部件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction Specialties：伸縮縫蓋功能、支承、活動方向及工序",
+        "url": "https://www.c-sgroup.com/category/expansion-joint-solutions/expansion-joint-faq"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1553",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1553,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築伸縮縫蓋｜滑動面塗裝介入",
+    "question": "縫蓋組件在核准樣板有露出裝飾面和內部滑動面。油漆班要同時塗裝兩面以統一顏色，產品只允許在指定外露飾面操作。如何安排？",
+    "options": [
+      "依原廠核准範圍隔開內部滑動面，以免改變配合，再複查活動件",
+      "同色更好看，所以所有滑道都應一併塗滿",
+      "只量蓋板表面寬度就不用看滑動件",
+      "軌道加更多漆可消除所有阻力"
+    ],
+    "answer": 0,
+    "solution": "滑動配件的間隙與接觸材料是其功能條件，增加未核准的塗膜可能改變尺寸、摩擦或黏連。油漆應在批准的裝飾面作業，並照指定方式保護運動部位；完工仍需確認蓋面能依核准方式滑移。",
+    "explanation": "滑動配件的間隙與接觸材料是其功能條件，增加未核准的塗膜可能改變尺寸、摩擦或黏連。油漆應在批准的裝飾面作業，並照指定方式保護運動部位；完工仍需確認蓋面能依核准方式滑移。",
+    "optionExplanations": [
+      "正確：保護原配合並驗證施工前後可動。",
+      "外觀統一不是覆塗活動介面的理由。",
+      "板面寬度並不能識別滑動件是否被漆堵。",
+      "加厚膜可能產生相反影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction Specialties GFS：平面／牆交界縫蓋與原廠裝設資料",
+        "url": "https://www.c-sgroup.com/product/interior-cover-solutions/gfs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1554",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1554,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築伸縮縫蓋｜露面與牌示分開",
+    "question": "某跨縫地板上要印貼一條由甲區延伸到乙區的導引線。施工班打算把一整段低伸長黏貼帶連續跨過兩個活動件，製造商的文件有禁止跨黏的說明。何者妥當？",
+    "options": [
+      "只要將條帶的色彩選對，活動部位也可連貼",
+      "將兩個活動件黏合，標線便不會斷",
+      "同色導引線不具受力作用，任意連貼總可",
+      "維持核准活動邊界，與導視工項協調分段及視覺接續，不讓黏貼帶約束縫蓋"
+    ],
+    "answer": 3,
+    "solution": "地面導引線是視覺服務，縫蓋在同一界面卻有結構相對移動的功能。把低伸長黏貼材料直接跨黏兩個活動件，可能拉扯、脫落或妨礙原操作。應保留產品明定的活動邊界，再協調標線分段外觀與正常使用狀態。",
+    "explanation": "地面導引線是視覺服務，縫蓋在同一界面卻有結構相對移動的功能。把低伸長黏貼材料直接跨黏兩個活動件，可能拉扯、脫落或妨礙原操作。應保留產品明定的活動邊界，再協調標線分段外觀與正常使用狀態。",
+    "optionExplanations": [
+      "配色不會取消條帶跨黏的機械影響。",
+      "黏死活動件違反原核准功能。",
+      "貼片的變形和膠著仍可能限制配合。",
+      "正確：保留位移需求並用視覺規範處理導視。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction Specialties GFS：表面型縫蓋",
+        "url": "https://www.c-sgroup.com/product/interior-cover-solutions/gfs"
+      },
+      {
+        "title": "Construction Specialties GFPS：嵌槽式縫蓋",
+        "url": "https://www.c-sgroup.com/product/interior-cover-solutions/gfps"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1555",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1555,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築伸縮縫蓋｜抽核產品試件界面",
+    "question": "某表面裝設型縫蓋會與移動輪車接觸，送驗報告只列中間金屬片拉伸性能，沒有提供本案要求的成組越縫試驗。何者妥適？",
+    "options": [
+      "量金屬片寬度，愈寬便可直接放行",
+      "只從型錄看材料名就算了解輪子對縫蓋的作用",
+      "金屬片拉力高即等於實際輪行穩固",
+      "按核准工況確認完整面蓋、側框及支承組合的跨越資料，材料試驗不是成組試驗"
+    ],
+    "answer": 3,
+    "solution": "小輪越縫時先後接觸蓋面、側框及鄰接完成面，受力取決於整組實際構造，不只是金屬本體抗拉能力。若本案需要成組性能證明，應清楚對到型號與安裝狀態，取得可代表實際輪型及通行條件的資料再查。",
+    "explanation": "小輪越縫時先後接觸蓋面、側框及鄰接完成面，受力取決於整組實際構造，不只是金屬本體抗拉能力。若本案需要成組性能證明，應清楚對到型號與安裝狀態，取得可代表實際輪型及通行條件的資料再查。",
+    "optionExplanations": [
+      "尺寸大小不能直接換算輪行表現。",
+      "材料名稱不提供成組試驗結果。",
+      "單材性質不能代表安裝界面。",
+      "正確：產品組合和測試條件必須對上現場。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction Specialties GFPS：地坪伸縮縫蓋、開口及安裝槽",
+        "url": "https://www.c-sgroup.com/product/interior-cover-solutions/gfps"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1336",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1336,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "比較兩個接在同一封閉熱水區的可換容器：甲為剛性且已完全充水的容器，乙以隔膜分隔可壓縮氣室與水。題設忽略水的可壓縮性與金屬變形。哪個可接納熱膨脹量？",
+    "options": [
+      "只有甲，因容器內沒有可壓縮物質",
+      "兩者都不能，因隔膜一定阻斷水側連通",
+      "只有乙，因水進入時氣室可縮小",
+      "兩者同可接納等於總容積的水量"
+    ],
+    "answer": 2,
+    "solution": "在理想模型裡，完全充水的剛性密閉容器沒有可縮減的有效空間；隔膜槽水側則能在熱膨脹時進水，並讓另一側氣體被壓縮。兩者即使外殼一樣大，功能也不相同。",
+    "explanation": "在理想模型裡，完全充水的剛性密閉容器沒有可縮減的有效空間；隔膜槽水側則能在熱膨脹時進水，並讓另一側氣體被壓縮。兩者即使外殼一樣大，功能也不相同。",
+    "optionExplanations": [
+      "沒有可壓縮物質反而缺乏補償",
+      "隔膜只分隔氣水兩側，不阻斷水側接管",
+      "正確：氣體的可壓縮性提供可接納容積",
+      "總容積不等於可新增進水量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Service Water Heating",
+        "url": "https://handbook.ashrae.org/Handbooks/a15/IP/A15_CH50/a15_ch50_ip.aspx"
+      },
+      {
+        "title": "A. O. Smith Technical Bulletin 45, Thermal Expansion",
+        "url": "https://www.hotwater.com/info-center/technical-bulletins/bulletin-45.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1337",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1337,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "示意系統由進水、逆止閥、A 三通、常開隔離閥、儲熱器依序串接。B 三通在逆止閥上游，C 三通在另一支被常閉閥隔開的管段。膨脹槽要與儲熱器封閉段連通，何處最符合題設？",
+    "options": [
+      "C 三通",
+      "A 三通",
+      "B 三通",
+      "任一位置只要共用進水水表"
+    ],
+    "answer": 1,
+    "solution": "A 位於阻止回流的元件之下游，而常開隔離閥不會阻絕它與熱水器的常態連通。B 在上游，增加的水體積過不了逆止元件；C 隔離關閉。同讀一只水表不代表各支間仍是同一水力區。",
+    "explanation": "A 位於阻止回流的元件之下游，而常開隔離閥不會阻絕它與熱水器的常態連通。B 在上游，增加的水體積過不了逆止元件；C 隔離關閉。同讀一只水表不代表各支間仍是同一水力區。",
+    "optionExplanations": [
+      "關閉的閥阻斷容積交換",
+      "正確：同在逆止閥下游且水路連通",
+      "回推時會被逆止閥隔斷",
+      "水表共同無法證明水路連通"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Service Water Heating",
+        "url": "https://handbook.ashrae.org/Handbooks/a15/IP/A15_CH50/a15_ch50_ip.aspx"
+      },
+      {
+        "title": "A. O. Smith Technical Bulletin 45, Thermal Expansion",
+        "url": "https://www.hotwater.com/info-center/technical-bulletins/bulletin-45.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1338",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1338,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "理想化儲水 240 L，按題設加熱後比容增加 1.8%，期間水質量不變，忽略容器變形。相對原水體積多出多少？",
+    "options": [
+      "4.32 L",
+      "1.80 L",
+      "43.20 L",
+      "2.40 L"
+    ],
+    "answer": 0,
+    "solution": "在水的質量維持不變的前提下，體積與比容同比變化。初始 240 L 取 1.8% 即 240×0.018＝4.32 L。此量是水的熱膨脹體積，不直接等於膨脹槽的標稱總容積。",
+    "explanation": "在水的質量維持不變的前提下，體積與比容同比變化。初始 240 L 取 1.8% 即 240×0.018＝4.32 L。此量是水的熱膨脹體積，不直接等於膨脹槽的標稱總容積。",
+    "optionExplanations": [
+      "正確：百分率轉小數後乘初始體積",
+      "把百分率數字直接當公升",
+      "小數點錯移一位",
+      "使用 1% 而非 1.8%"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Service Water Heating",
+        "url": "https://handbook.ashrae.org/Handbooks/a15/IP/A15_CH50/a15_ch50_ip.aspx"
+      },
+      {
+        "title": "A. O. Smith Technical Bulletin 45, Thermal Expansion",
+        "url": "https://www.hotwater.com/info-center/technical-bulletins/bulletin-45.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1339",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1339,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "設備表上有兩個相同外殼容積的膨脹槽。甲在設計壓力範圍內可接納 3.5 L，乙可接納 5.2 L。計入題設餘裕後要求 4.1 L，這一項應如何判斷？",
+    "options": [
+      "兩個都足夠",
+      "只乙足夠",
+      "兩個皆不足",
+      "只甲足夠"
+    ],
+    "answer": 1,
+    "solution": "選型此項比較的是設計壓力區間內可被接納的水量，不是外殼看起來幾公升。甲的 3.5 L 比要求小，乙的 5.2 L 大於 4.1 L；仍須另核工作壓力和其他適用條件。",
+    "explanation": "選型此項比較的是設計壓力區間內可被接納的水量，不是外殼看起來幾公升。甲的 3.5 L 比要求小，乙的 5.2 L 大於 4.1 L；仍須另核工作壓力和其他適用條件。",
+    "optionExplanations": [
+      "總容積相同不表示可接納量相同",
+      "正確：僅乙的有效接納量超過 4.1 L",
+      "乙有 1.1 L 餘裕",
+      "甲仍缺 0.6 L"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Service Water Heating",
+        "url": "https://handbook.ashrae.org/Handbooks/a15/IP/A15_CH50/a15_ch50_ip.aspx"
+      },
+      {
+        "title": "A. O. Smith Technical Bulletin 45, Thermal Expansion",
+        "url": "https://www.hotwater.com/info-center/technical-bulletins/bulletin-45.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1340",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1340,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "理想示意兩個同型氣水隔膜槽並聯在同一封閉區，一個接管的隔離閥開啟，另一個已隔離。每只有效可接納 2.8 L，題設需 4.0 L。以當下狀態判斷如何？",
+    "options": [
+      "有效 2.8 L，少 1.2 L",
+      "有效 5.6 L，餘 1.6 L",
+      "有效 4.0 L，恰可通過",
+      "有效 0 L，少 4.0 L"
+    ],
+    "answer": 0,
+    "solution": "在題設壓力區間內，與封閉區水路連通的槽才會分擔受熱膨脹。雖然現場有兩具設備，關閉的隔離閥讓其中一具無法進水，實際只有 2.8 L 有效，與需求差 1.2 L。",
+    "explanation": "在題設壓力區間內，與封閉區水路連通的槽才會分擔受熱膨脹。雖然現場有兩具設備，關閉的隔離閥讓其中一具無法進水，實際只有 2.8 L 有效，與需求差 1.2 L。",
+    "optionExplanations": [
+      "正確：只計實際連通的一只槽",
+      "把隔離的槽也算成可用",
+      "將需求誤當可用能力",
+      "另一只仍與該區連通"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Service Water Heating",
+        "url": "https://handbook.ashrae.org/Handbooks/a15/IP/A15_CH50/a15_ch50_ip.aspx"
+      },
+      {
+        "title": "A. O. Smith Technical Bulletin 45, Thermal Expansion",
+        "url": "https://www.hotwater.com/info-center/technical-bulletins/bulletin-45.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1341",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1341,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "一槽在冷態有 10 L 氣側體積，起點表壓 3 bar，限制終點表壓 7 bar；大氣為 1 bar。只按題設等溫近似，還能接納多少水量？",
+    "options": [
+      "2.5 L",
+      "5.7 L",
+      "5.0 L",
+      "4.3 L"
+    ],
+    "answer": 2,
+    "solution": "計算氣體壓縮必須先把兩端換成絕對壓力 4 和 8 bar。終點氣側體積是 10×4／8＝5 L，因此可再進水 5.0 L；以 3／7 代替絕壓比會高估可接納量。",
+    "explanation": "計算氣體壓縮必須先把兩端換成絕對壓力 4 和 8 bar。終點氣側體積是 10×4／8＝5 L，因此可再進水 5.0 L；以 3／7 代替絕壓比會高估可接納量。",
+    "optionExplanations": [
+      "把壓力換算同體積比混為一談",
+      "誤將兩端表壓直接作氣壓比",
+      "正確：絕壓加大氣後求出減少的氣量",
+      "是誤用表壓後算出的剩餘氣量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Service Water Heating",
+        "url": "https://handbook.ashrae.org/Handbooks/a15/IP/A15_CH50/a15_ch50_ip.aspx"
+      },
+      {
+        "title": "A. O. Smith Technical Bulletin 45, Thermal Expansion",
+        "url": "https://www.hotwater.com/info-center/technical-bulletins/bulletin-45.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1342",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1342,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "示意管路有正常膨脹槽，驗收有人提議因此刪掉熱水器原指定的超溫超壓安全閥。哪個觀念正確？",
+    "options": [
+      "槽一裝好就無需任何設備安全保護",
+      "安全閥負責調整熱水正常使用溫度",
+      "安全閥在所有情況都應改為常態膨脹排水",
+      "膨脹補償與異常狀態安全釋放功能不同"
+    ],
+    "answer": 3,
+    "solution": "膨脹槽的作用是接納常態熱脹的水量、限制壓力變動；溫度壓力安全閥另有設備異常時的安全釋放功能。題設兩件元件不是替代關係，也不應把安全閥當作例行調壓器。",
+    "explanation": "膨脹槽的作用是接納常態熱脹的水量、限制壓力變動；溫度壓力安全閥另有設備異常時的安全釋放功能。題設兩件元件不是替代關係，也不應把安全閥當作例行調壓器。",
+    "optionExplanations": [
+      "裝槽不免除既有安全保護",
+      "熱水正常調溫另有控制元件",
+      "不能以安全元件長期排水代替膨脹管理",
+      "正確：兩者作用情境與保護機制不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Service Water Heating",
+        "url": "https://handbook.ashrae.org/Handbooks/a15/IP/A15_CH50/a15_ch50_ip.aspx"
+      },
+      {
+        "title": "A. O. Smith Technical Bulletin 45, Thermal Expansion",
+        "url": "https://www.hotwater.com/info-center/technical-bulletins/bulletin-45.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1343",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1343,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "示意支路只有直管、兩只已同步的壓力感測器，左端近幹管、右端近末端器具。忽略反射時，某次同一正波前先到右端，0.030 s 後才到左端；波速題定 800 m/s。哪組最符合這段資料？",
+    "options": [
+      "波由右向左，兩感測器沿管距約 24 m",
+      "波由右向左，兩感測器沿管距約 12 m",
+      "波由左向右，兩感測器沿管距約 24 m",
+      "波由左向右，兩感測器沿管距約 48 m"
+    ],
+    "answer": 0,
+    "solution": "同一波前時間戳可判斷先後，右端先記到代表波正由右向左在兩測點間傳遞。間距用波速乘單程時間差 800×0.030＝24 m，這段並沒有到邊界後折返，不能多乘或少除兩倍。",
+    "explanation": "同一波前時間戳可判斷先後，右端先記到代表波正由右向左在兩測點間傳遞。間距用波速乘單程時間差 800×0.030＝24 m，這段並沒有到邊界後折返，不能多乘或少除兩倍。",
+    "optionExplanations": [
+      "正確：先到端判方向，再以單程時間求距",
+      "把單程時間誤當往返再折半",
+      "距離對但傳遞方向顛倒",
+      "方向顛倒且多算了往返距離"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. Bureau of Reclamation 水力暫態試驗：壓升和波反射時間",
+        "url": "https://www.usbr.gov/tsc/techreferences/hydraulics_lab/pubs/PAP/PAP-0325.pdf#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1344",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1344,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "熱水設備停過夜、回溫時每次都出現緩升；現場只有每分鐘記一點的壓力資料，要另查末端關閥瞬間有無尖峰。最有用的補充是什麼？",
+    "options": [
+      "在疑似支路記錄足以辨識短暫變化的壓力並對時閥動作",
+      "只比較停機前後水質顏色",
+      "設不同時區但維持相同取樣間隔",
+      "改為每小時記錄一次並做全天平均"
+    ],
+    "answer": 0,
+    "solution": "每分鐘一次適合觀察較慢的回溫改變，通常不足以分辨與閥動作同時出現的短時尖峰。需提高時間解析度並與關閥事件同步，才不會把尖峰漏掉或誤與不相干的加熱週期連結。",
+    "explanation": "每分鐘一次適合觀察較慢的回溫改變，通常不足以分辨與閥動作同時出現的短時尖峰。需提高時間解析度並與關閥事件同步，才不會把尖峰漏掉或誤與不相干的加熱週期連結。",
+    "optionExplanations": [
+      "正確：同時改善時間取樣及事件比對",
+      "水色不能代表水壓波形",
+      "改時區沒有改變實際時間解析度",
+      "更疏的取樣將進一步掩蓋瞬變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief HydraRester 原廠產品表：器具單位分級與接頭",
+        "url": "https://siouxchief.com/Products/ClassDetails/133"
+      },
+      {
+        "title": "U.S. Bureau of Reclamation 水力暫態試驗：壓升和波反射時間",
+        "url": "https://www.usbr.gov/tsc/techreferences/hydraulics_lab/pubs/PAP/PAP-0325.pdf#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1345",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1345,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "兩只候選槽有效接納量都足夠，但甲型號的核准最高工作壓力低於題設該段可能達到的壓力，乙符合。這一項採購條件應如何處理？",
+    "options": [
+      "應提升管路運轉壓力使甲槽比較好進水",
+      "甲較好，額定較低代表更早自行安全洩壓",
+      "甲不能只因可接納量足就放行，壓力額定應獨立查",
+      "甲乙均足夠，因狀態只由進水的公升數決定"
+    ],
+    "answer": 2,
+    "solution": "有效接納量是容積指標，最高工作壓力是容許使用條件。滿足膨脹容積並不能證明槽可在該壓力下正常使用；本題甲至少在額定條件不符合，不應靠改動設備工作壓力補救。",
+    "explanation": "有效接納量是容積指標，最高工作壓力是容許使用條件。滿足膨脹容積並不能證明槽可在該壓力下正常使用；本題甲至少在額定條件不符合，不應靠改動設備工作壓力補救。",
+    "optionExplanations": [
+      "升壓會使不符合條件更嚴重",
+      "槽的額定壓力不是安全閥釋放設定",
+      "正確：把使用條件與容量分開作必要查驗",
+      "體積不同於承壓上限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Service Water Heating",
+        "url": "https://handbook.ashrae.org/Handbooks/a15/IP/A15_CH50/a15_ch50_ip.aspx"
+      },
+      {
+        "title": "A. O. Smith Technical Bulletin 45, Thermal Expansion",
+        "url": "https://www.hotwater.com/info-center/technical-bulletins/bulletin-45.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1346",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1346,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "給水完成圖上有兩個相鄰廁間：甲的閥構造快速閉合，乙的閥為漸關型。兩者平時流量相同，水錘風險判斷宜先比較什麼？",
+    "options": [
+      "實際關閉時間與所在支管水流條件",
+      "僅靜止時壓力正負號，不查流量",
+      "閥門外徑相同即判風險必相同",
+      "兩套閥外殼顏色與廠牌字體"
+    ],
+    "answer": 0,
+    "solution": "水錘取決於既有的流動和閥門使流速改變的速度，相同的穩定流量不能保證兩種關閉模式產生同一壓力波。實際關閉時間、支路的流速與傳波條件才是此案的比較起點。",
+    "explanation": "水錘取決於既有的流動和閥門使流速改變的速度，相同的穩定流量不能保證兩種關閉模式產生同一壓力波。實際關閉時間、支路的流速與傳波條件才是此案的比較起點。",
+    "optionExplanations": [
+      "正確：時間與支路水流是相關的水力條件",
+      "靜壓不能完整描述瞬變錘擊",
+      "同外徑不表示關閉模式相同",
+      "外觀不代表流速改變過程"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief HydraRester 原廠產品表：器具單位分級與接頭",
+        "url": "https://siouxchief.com/Products/ClassDetails/133"
+      },
+      {
+        "title": "U.S. Bureau of Reclamation 水力暫態試驗：壓升和波反射時間",
+        "url": "https://www.usbr.gov/tsc/techreferences/hydraulics_lab/pubs/PAP/PAP-0325.pdf#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1347",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1347,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "快速關閥的理想線性估算採 Δp＝ρaΔv；ρ 為 1,000 kg/m³，a 為 900 m/s，速度降低量 0.4 m/s。依題式瞬時正壓升多大？",
+    "options": [
+      "1,300 kPa",
+      "36 kPa",
+      "360 kPa",
+      "900 kPa"
+    ],
+    "answer": 2,
+    "solution": "題式的三量相乘為 1,000×900×0.4＝360,000 Pa，也就是 360 kPa。這是理想快速關閥的單一波估算，沒有把原有靜壓、反射、管線摩擦或複雜邊界當成已知。",
+    "explanation": "題式的三量相乘為 1,000×900×0.4＝360,000 Pa，也就是 360 kPa。這是理想快速關閥的單一波估算，沒有把原有靜壓、反射、管線摩擦或複雜邊界當成已知。",
+    "optionExplanations": [
+      "把波速與密度的值做加減不合量綱",
+      "漏掉一個十倍因子",
+      "正確：以題給速度變化計算並正確換成 kPa",
+      "相當於把速度變化誤設為 1 m/s"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. Bureau of Reclamation 水力暫態試驗：壓升和波反射時間",
+        "url": "https://www.usbr.gov/tsc/techreferences/hydraulics_lab/pubs/PAP/PAP-0325.pdf#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1348",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1348,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "波由末端閥傳到定壓邊界的管路長 72 m，兩向波速均為 900 m/s。忽略其他支路，閥到邊界後回到閥的時間約多少？",
+    "options": [
+      "12.5 s",
+      "0.08 s",
+      "0.16 s",
+      "1.60 s"
+    ],
+    "answer": 2,
+    "solution": "由閥到邊界並回到原位是兩段 72 m，合計傳播路徑 144 m。以該距離除以波速， 144÷900＝0.16 s。只算單程才是 0.08 s。",
+    "explanation": "由閥到邊界並回到原位是兩段 72 m，合計傳播路徑 144 m。以該距離除以波速， 144÷900＝0.16 s。只算單程才是 0.08 s。",
+    "optionExplanations": [
+      "把波速除以距離，單位不是秒",
+      "僅算單程",
+      "正確：按 2L/a 計算往返",
+      "將 0.16 s 的小數點誤移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. Bureau of Reclamation 水力暫態試驗：壓升和波反射時間",
+        "url": "https://www.usbr.gov/tsc/techreferences/hydraulics_lab/pubs/PAP/PAP-0325.pdf#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1349",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1349,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "同一測點在近似瞬間停流，兩種管路早期波速分別為 1,000 與 650 m/s，流體密度與流速減量相同。依 Δp＝ρaΔv，後者壓升相對前者是多少？",
+    "options": [
+      "約 154%",
+      "約 65%",
+      "相同 100%",
+      "約 35%"
+    ],
+    "answer": 1,
+    "solution": "密度與速度減量在兩邊相同，取壓升比時可以約掉，剩下波速比 650÷1,000＝0.65。35% 是相對前者少掉的比例，不是後者剩餘的壓升百分比。",
+    "explanation": "密度與速度減量在兩邊相同，取壓升比時可以約掉，剩下波速比 650÷1,000＝0.65。35% 是相對前者少掉的比例，不是後者剩餘的壓升百分比。",
+    "optionExplanations": [
+      "分子與分母反向",
+      "正確：按後者與前者的波速比例",
+      "不同波速使題式的結果不同",
+      "這是減少比例而非剩餘比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. Bureau of Reclamation 水力暫態試驗：壓升和波反射時間",
+        "url": "https://www.usbr.gov/tsc/techreferences/hydraulics_lab/pubs/PAP/PAP-0325.pdf#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1350",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1350,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "示意承壓支路使用機械式水錘吸收器。它與一個純牆面吸音板的功能差異為何？",
+    "options": [
+      "兩者放在同一空間任何位置皆可互代",
+      "前者吸收室內室外所有聲音，後者壓縮管內流體",
+      "前者以順應性容積調節管內瞬時壓力，後者只改室內聲傳",
+      "兩者均主要把供水靜壓調到恆定值"
+    ],
+    "answer": 2,
+    "solution": "水錘吸收器透過與流體相通的容積緩衝快速壓力波，作用在噪聲發生的水力路徑。吸音板處理的是既已傳入空間的聲能，不提供連到給水支管的容積與壓力緩衝。",
+    "explanation": "水錘吸收器透過與流體相通的容積緩衝快速壓力波，作用在噪聲發生的水力路徑。吸音板處理的是既已傳入空間的聲能，不提供連到給水支管的容積與壓力緩衝。",
+    "optionExplanations": [
+      "功能與連接界面不同，不能互代",
+      "顛倒各裝置的功能",
+      "正確：區分管內控制與空間聲學",
+      "都不能直接視為穩態調壓閥"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief HydraRester 原廠產品表：器具單位分級與接頭",
+        "url": "https://siouxchief.com/Products/ClassDetails/133"
+      },
+      {
+        "title": "U.S. Bureau of Reclamation 水力暫態試驗：壓升和波反射時間",
+        "url": "https://www.usbr.gov/tsc/techreferences/hydraulics_lab/pubs/PAP/PAP-0325.pdf#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1351",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1351,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "同系列中兩款水錘吸收器接頭口徑剛好相同，但原廠尺寸分級不同。要用另一款替換，應優先查什麼？",
+    "options": [
+      "只看總樓地板面積，忽略支路",
+      "只比接頭能否鎖入，不查器具負荷",
+      "原選型所需承擔的器具集合、額定條件和產品分級",
+      "只核外殼長度，不查可保護的器具"
+    ],
+    "answer": 2,
+    "solution": "接頭能裝上只代表機械接口對得上，不能證明該產品的緩衝能力適合支路。原廠依器具負荷與安裝工況的選型資料，才是比較同口徑不同分級產品是否相容的依據。",
+    "explanation": "接頭能裝上只代表機械接口對得上，不能證明該產品的緩衝能力適合支路。原廠依器具負荷與安裝工況的選型資料，才是比較同口徑不同分級產品是否相容的依據。",
+    "optionExplanations": [
+      "總面積不能代表同一支路的負荷",
+      "接口一致不能證明容量一致",
+      "正確：同時驗證裝設條件與產品性能",
+      "外殼長度不是唯一性能參數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief HydraRester 原廠產品表：器具單位分級與接頭",
+        "url": "https://siouxchief.com/Products/ClassDetails/133"
+      },
+      {
+        "title": "U.S. Bureau of Reclamation 水力暫態試驗：壓升和波反射時間",
+        "url": "https://www.usbr.gov/tsc/techreferences/hydraulics_lab/pubs/PAP/PAP-0325.pdf#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1352",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1352,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "圖上兩個快關設備同在某支管，但施工將緩衝元件接到另一支已由逆止元件分開的支管，理由是兩者與公用幹管距離相同。哪個判斷較周全？",
+    "options": [
+      "離共同幹管距離相同足以證明等效",
+      "應核對受保護閥的相通支路、阻隔元件與安裝依據",
+      "水錘保護取決於平面直線距離，與管路無關",
+      "支管既有緩衝器即自動保護所有設備"
+    ],
+    "answer": 1,
+    "solution": "緩衝能力能否作用須看壓力波的水力通路與裝置位置，不能只比較圖上離共用幹管的距離。若改跨到不同支路且有隔離或單向元件，應依產品與工程條件重核，不能假定等效。",
+    "explanation": "緩衝能力能否作用須看壓力波的水力通路與裝置位置，不能只比較圖上離共用幹管的距離。若改跨到不同支路且有隔離或單向元件，應依產品與工程條件重核，不能假定等效。",
+    "optionExplanations": [
+      "與幹管同距不代表同位置效用",
+      "正確：查真正的水力路徑和設備條件",
+      "平面尺量不能代替管路連接",
+      "一處設有元件不證明能保護各處"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief HydraRester 原廠產品表：器具單位分級與接頭",
+        "url": "https://siouxchief.com/Products/ClassDetails/133"
+      },
+      {
+        "title": "U.S. Bureau of Reclamation 水力暫態試驗：壓升和波反射時間",
+        "url": "https://www.usbr.gov/tsc/techreferences/hydraulics_lab/pubs/PAP/PAP-0325.pdf#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1353",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1353,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "某止回元件常態運轉時仍有短促撞擊，壓力記錄顯示在泵停止後出現一次反向流跡象，隨後才快速截止。為何僅更換空間隔音板不能處理成因？",
+    "options": [
+      "隔音板只要加厚自然能使閥改變閉合特性",
+      "聲波在空間反射會先讓水泵倒轉才使壓力變化",
+      "撞擊與停泵後逆流被突然截斷相關，須先辨認水力暫態",
+      "停泵後出聲即表明是熱膨脹，不需看流向"
+    ],
+    "answer": 2,
+    "solution": "題目記錄指出流路在泵停止後有逆流，再經止回元件迅速切斷，符合水力暫態可能造成閥與管路聲振的次序。室內隔音可能改聽感，卻不會改變水流方向、閥運動或瞬間壓力。",
+    "explanation": "題目記錄指出流路在泵停止後有逆流，再經止回元件迅速切斷，符合水力暫態可能造成閥與管路聲振的次序。室內隔音可能改聽感，卻不會改變水流方向、閥運動或瞬間壓力。",
+    "optionExplanations": [
+      "隔音材料不改閥動力學",
+      "沒有證據顯示空間反射驅動水力變化",
+      "正確：根因線索在停泵及逆流截斷",
+      "時序更支持暫態而非慢速升溫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. Bureau of Reclamation 水力暫態試驗：壓升和波反射時間",
+        "url": "https://www.usbr.gov/tsc/techreferences/hydraulics_lab/pubs/PAP/PAP-0325.pdf#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1354",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1354,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "同一快速停流事件用理想式估得閥端額外正壓升 225 kPa，事件前該點表壓為 300 kPa，忽略反射及損失。就瞬間表壓的第一估值是多少？",
+    "options": [
+      "75 kPa",
+      "300 kPa",
+      "525 kPa",
+      "225 kPa"
+    ],
+    "answer": 2,
+    "solution": "225 kPa 是瞬變造成的增量，不是量表在事件當下的全部讀值。依題設只疊加同點初值及正壓升，得到 300＋225＝525 kPa。實際多次反射與系統時序則須另行評估。",
+    "explanation": "225 kPa 是瞬變造成的增量，不是量表在事件當下的全部讀值。依題設只疊加同點初值及正壓升，得到 300＋225＝525 kPa。實際多次反射與系統時序則須另行評估。",
+    "optionExplanations": [
+      "將正增量誤作負增量扣除",
+      "只保留事件前表壓",
+      "正確：同基準下把起點與正壓升相加",
+      "只算壓升未含起點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. Bureau of Reclamation 水力暫態試驗：壓升和波反射時間",
+        "url": "https://www.usbr.gov/tsc/techreferences/hydraulics_lab/pubs/PAP/PAP-0325.pdf#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1355",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1355,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水壓力與暫態",
+    "question": "同一設計法把膨脹槽初次驗收拆成「冷態基線」及「加熱前後觀察」。溫度未變且數處用水剛停止的流動讀值，可否直接替代冷態靜壓？",
+    "options": [
+      "可，只要讀值時間較早就一定等於靜壓",
+      "不可，因為冷態下永遠無法量到靜壓",
+      "可，只要出水溫度讀值一致便是同一基線",
+      "不可，應在題定無水流且狀態穩定時建立基線"
+    ],
+    "answer": 3,
+    "solution": "「冷」描述溫度而「靜」描述沒有流動且壓力已穩定。用水剛結束的瞬間仍可能有回復或波動，因此測點要等到題設狀態成立再記基線，否則會把流動或暫態誤納入設計比較。",
+    "explanation": "「冷」描述溫度而「靜」描述沒有流動且壓力已穩定。用水剛結束的瞬間仍可能有回復或波動，因此測點要等到題設狀態成立再記基線，否則會把流動或暫態誤納入設計比較。",
+    "optionExplanations": [
+      "時間早晚不是無流證據",
+      "冷態和無流可以同時滿足",
+      "溫度感受不能決定壓力是否穩定",
+      "正確：分辨穩態溫度與靜水測量條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook, Service Water Heating",
+        "url": "https://handbook.ashrae.org/Handbooks/a15/IP/A15_CH50/a15_ch50_ip.aspx"
+      },
+      {
+        "title": "A. O. Smith Technical Bulletin 45, Thermal Expansion",
+        "url": "https://www.hotwater.com/info-center/technical-bulletins/bulletin-45.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1446",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1446,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "某醫療機構目前規劃僅提供門診，無病房收治住院病人。依《醫療法》第 12 條的機構分類，何者最符合？",
+    "options": [
+      "非以診治為目的的其他醫療機構",
+      "是否有病房與分類無關",
+      "診所",
+      "醫院"
+    ],
+    "answer": 2,
+    "solution": "第 12 條以醫療服務型態區分醫院、診所與其他醫療機構。有病房收治住院病人的是醫院，僅應門診的是診所。題設只是門診，不能因招牌規模或等候區大小就改分類為醫院。",
+    "explanation": "第 12 條以醫療服務型態區分醫院、診所與其他醫療機構。有病房收治住院病人的是醫院，僅應門診的是診所。題設只是門診，不能因招牌規模或等候區大小就改分類為醫院。",
+    "optionExplanations": [
+      "明確提供門診，並非不直接診治的其他機構。",
+      "有無病房及是否收治與法定區分直接相關。",
+      "正確：僅提供門診符合本條診所的定義。",
+      "題設沒有醫院分類所指的病房收治。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫療法 第 12 條（民國 115/9/23 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020021&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1447",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1447,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "某設立者規劃新建既有醫院的分院，想先提出建造執照申請，再向衛生主管機關補辦分院設立許可。依《醫療法》第 14 條，何者正確？",
+    "options": [
+      "應先經主管機關許可，再依建築法申請建築執照",
+      "分院一律不用申請設立許可",
+      "已有本院的使用執照，就可取代分院程序",
+      "因不是本院，得先申請建照"
+    ],
+    "answer": 0,
+    "solution": "第 14 條要求設立或擴充醫院先取得主管機關許可，再依建築法辦理執照，且明文將設立分院納入。這是機構審查與建管順序的問題，不能挪用本院原有的使用執照或許可來顛倒流程。",
+    "explanation": "第 14 條要求設立或擴充醫院先取得主管機關許可，再依建築法辦理執照，且明文將設立分院納入。這是機構審查與建管順序的問題，不能挪用本院原有的使用執照或許可來顛倒流程。",
+    "optionExplanations": [
+      "正確：正確指出許可在先、建築執照申請在後。",
+      "條文同時適用分院設立。",
+      "使用執照與分院設立許可各有對象及效力。",
+      "分院並未獲准跳過前置程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫療法 第 14 條（民國 115/9/23 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020021&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1448",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1448,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "虛構診所已取得建築物使用執照，但地方主管機關尚未核發診所的開業執照。只依《醫療法》第 15 條，何時才可以開業？",
+    "options": [
+      "可先營業，滿三十日再補辦第一次開業申請",
+      "向所在地直轄市或縣市主管機關申請核准登記，取得開業執照後才可",
+      "醫師已完成招牌設計即可",
+      "一拿到建築物使用執照便可"
+    ],
+    "answer": 1,
+    "solution": "第 15 條規定醫療機構開業要向所在地主管機關申請核准登記，並取得開業執照。建築物使用執照是不同程序的文件，並不等於醫療機構獲准開業；三十日是登記事項變更的程序期限，不是先行開業的寬限。",
+    "explanation": "第 15 條規定醫療機構開業要向所在地主管機關申請核准登記，並取得開業執照。建築物使用執照是不同程序的文件，並不等於醫療機構獲准開業；三十日是登記事項變更的程序期限，不是先行開業的寬限。",
+    "optionExplanations": [
+      "把變更登記時限當成無照開業寬限。",
+      "正確：地方核准登記及核發開業執照均符合。",
+      "招牌設計不是法律上的開業授權。",
+      "建築物使照未必代表已完成衛生主管機關開業查核。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫療法 第 15 條（民國 115/9/23 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020021&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1449",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1449,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "診所入口整修，業主計畫把開業執照及診療時間全部放在員工才可進入的行政檔案櫃。依《醫療法》第 20 條，何者正確？",
+    "options": [
+      "只在每年盤點時給檢查員看即可",
+      "只公告急診時間，不需開業執照",
+      "應將開業執照、診療時間等揭示於明顯處所",
+      "只要有留存即可"
+    ],
+    "answer": 2,
+    "solution": "第 20 條關注的是民眾能在場所看見基本開業和診療資訊，而不只是機構有保存資料。收在非公開的行政櫃內無法達到揭示功能，因此應將執照、診療時間及相關診療事項放於明顯處所。",
+    "explanation": "第 20 條關注的是民眾能在場所看見基本開業和診療資訊，而不只是機構有保存資料。收在非公開的行政櫃內無法達到揭示功能，因此應將執照、診療時間及相關診療事項放於明顯處所。",
+    "optionExplanations": [
+      "配合機關檢查並不能替代平時應有的揭示。",
+      "限縮到急診時間會漏掉本條所列資訊。",
+      "正確：涵蓋內容及位置兩方面。",
+      "行政保存與對外揭示不是同一義務。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫療法 第 20 條（民國 115/9/23 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020021&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1450",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1450,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "一所醫療機構依法開始停業，並已按期報備。現已逾最長停業期間，擬不辦歇業、繼續保留停業狀態。僅依《醫療法》第 23 條，何者正確？",
+    "options": [
+      "停業一經報備即可維持不限年限",
+      "不論停業多久都只需更新建物使用執照",
+      "逾一年自動視為復業",
+      "停業以一年為限，逾一年應於屆至日起三十日內辦理歇業"
+    ],
+    "answer": 3,
+    "solution": "第 23 條即使在已依法完成停業備查的情形，仍以一年為停業期限。超過一年須自該期間屆至日起三十日內辦歇業；若未按規定辦理，主管機關依法得逕予歇業，不會無限延續停業。",
+    "explanation": "第 23 條即使在已依法完成停業備查的情形，仍以一年為停業期限。超過一年須自該期間屆至日起三十日內辦歇業；若未按規定辦理，主管機關依法得逕予歇業，不會無限延續停業。",
+    "optionExplanations": [
+      "停業備查沒有把一年上限免掉。",
+      "使照不處理醫療機構的停歇業備查。",
+      "復業須準用開業規定，不能由時間經過自動產生。",
+      "正確：期間上限與後續歇業時點均符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫療法 第 23 條（民國 115/9/23 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020021&flno=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1451",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1451,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "某公立醫療機構新建院舍已完成，團隊準備提開業。依《醫療法施行細則》第 6 條，誰是此公立醫療機構的開業申請人？",
+    "options": [
+      "施工承攬廠商",
+      "土地登記機關",
+      "機構代表人",
+      "負責設計的建築師"
+    ],
+    "answer": 2,
+    "solution": "細則第 6 條依機構性質區分開業申請人。公立醫療機構由代表人提出，私立機構則是負責醫師，醫療法人設立或法人附設的機構為法人。建築師可參與文件製作，但不因監造身分成為法定申請人。",
+    "explanation": "細則第 6 條依機構性質區分開業申請人。公立醫療機構由代表人提出，私立機構則是負責醫師，醫療法人設立或法人附設的機構為法人。建築師可參與文件製作，但不因監造身分成為法定申請人。",
+    "optionExplanations": [
+      "施工方角色不等於醫療開業申請主體。",
+      "地政機關無本條所定的申請人身分。",
+      "正確：與公立機構的法定申請人相同。",
+      "設計工作不會使建築師成為機構代表人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫療法施行細則 第 6 條（民國 113/7/30 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020023&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1452",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1452,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "某一般醫院開業申請文件備齊，承辦擬全程只做書面審查並直接核發執照。依《醫療法施行細則》第 7 條，何者正確？",
+    "options": [
+      "書面齊全即可直接核發，不必到場",
+      "現場履勘由土地所有權人自行選擇是否辦理",
+      "由施工單位自填表代替機關現場核查",
+      "直轄市或縣市主管機關應派員履勘，審查合格後核發"
+    ],
+    "answer": 3,
+    "solution": "細則第 7 條除醫療機構申請開業應備文件，包括使照與平面簡圖外，也要求地方主管機關派員履勘，經審查合格後才發執照。因此文件齊全只是進入審查的基礎，不能直接推論可以省略履勘。",
+    "explanation": "細則第 7 條除醫療機構申請開業應備文件，包括使照與平面簡圖外，也要求地方主管機關派員履勘，經審查合格後才發執照。因此文件齊全只是進入審查的基礎，不能直接推論可以省略履勘。",
+    "optionExplanations": [
+      "只符合書件階段，未履行實地勘查。",
+      "是否履勘並非由私人土地所有人決定。",
+      "施工方紀錄不能替代依法應由地方派員履勘。",
+      "正確：正確掌握機關、現場查核與核發順序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫療法施行細則 第 7 條（民國 113/7/30 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020023&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1453",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1453,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "醫院設立許可核准後，動工前把整座院舍的設立地點移到另一基地，病床數及面積均不變。依《醫療法施行細則》第 4 條第 3 項，應如何處理？",
+    "options": [
+      "床數不變就不屬法定變更",
+      "原許可自動隨設計合約轉用",
+      "因設立地點變更而應重新申請許可",
+      "只需告知承攬人，不須重新申請"
+    ],
+    "answer": 2,
+    "solution": "細則第 4 條把核准後的設立或擴充地點、病床數、總樓地板面積變更分列，只要其中一項變動即應重新申請。題設雖維持房間與床數配置，實際換了基地，仍不能直接沿用原許可。",
+    "explanation": "細則第 4 條把核准後的設立或擴充地點、病床數、總樓地板面積變更分列，只要其中一項變動即應重新申請。題設雖維持房間與床數配置，實際換了基地，仍不能直接沿用原許可。",
+    "optionExplanations": [
+      "地點本身是獨立的重新申請事由。",
+      "醫院設立許可與指定基地相關，不是設計合約權利。",
+      "正確：題設更動設立地點，須依法重申請。",
+      "承攬者收到通知無法代替主管機關審查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫療法施行細則 第 4 條（民國 113/7/30 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020023&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1454",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1454,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "某醫療機構開業資料正在建置，需核對依法登記的建築規模。只依《醫療法施行細則》第 8 條，哪項是列舉的登記事項？",
+    "options": [
+      "頂樓室外機廠牌",
+      "醫療機構總樓地板面積",
+      "外牆主要塗裝色號",
+      "前院植栽樹種比"
+    ],
+    "answer": 1,
+    "solution": "細則第 8 條列出醫療機構名稱、地址、床數、科別及設施設備等登記事項，其中第 6 款為總樓地板面積。裝修完成面的顏色或植栽分類可以出現在工程圖冊，並不是本款所定的建築規模登記數據。",
+    "explanation": "細則第 8 條列出醫療機構名稱、地址、床數、科別及設施設備等登記事項，其中第 6 款為總樓地板面積。裝修完成面的顏色或植栽分類可以出現在工程圖冊，並不是本款所定的建築規模登記數據。",
+    "optionExplanations": [
+      "機械廠牌與總樓地板面積不是同一項。",
+      "正確：總樓地板面積為本條明文的登記事項。",
+      "色號是設計及施工資料，不是本款法定規模資訊。",
+      "景觀植栽比例未列為本條規模登記欄。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫療法施行細則 第 8 條（民國 113/7/30 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020023&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1455",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1455,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "一間診所正式歇業並依規辦理，而不是單純短期停業。依《醫療法施行細則》第 13 條，門面上的診所招牌需如何處理？",
+    "options": [
+      "應拆除",
+      "歇業後可只蓋布，並永久保留原招牌",
+      "只有換房屋所有權人時才須拆除",
+      "應維持到房屋租約期滿"
+    ],
+    "answer": 0,
+    "solution": "細則第 13 條針對醫療機構歇業，或開業執照遭撤銷、廢止的案件，要求拆除招牌。這是關閉機構後的獨立事項，不由房屋租期或產權轉移決定，也不能把短期停業的情形混用。",
+    "explanation": "細則第 13 條針對醫療機構歇業，或開業執照遭撤銷、廢止的案件，要求拆除招牌。這是關閉機構後的獨立事項，不由房屋租期或產權轉移決定，也不能把短期停業的情形混用。",
+    "optionExplanations": [
+      "正確：題設正式歇業，直接適用本條。",
+      "遮布與拆除是不同做法，不能作永久替代。",
+      "房屋所有人變動並非本條觸發條件。",
+      "是否到租期不影響歇業後應拆除的義務。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫療法施行細則 第 13 條（民國 113/7/30 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020023&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1456",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1456,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "某公立醫院擬只擴充門診館的總樓地板面積，不增減一般或國際醫療病床。依《醫院設立或擴充許可辦法》第 2 條，何者正確？",
+    "options": [
+      "總樓地板面積擴充本身即須申請，可由公立醫院代表人提出",
+      "建造執照核發等同衛生主管機關擴充許可",
+      "沒有增加病床便一律不用申請擴充許可",
+      "由設計人以個人資格提出即可"
+    ],
+    "answer": 0,
+    "solution": "第 2 條把總樓地板面積擴充列為應申請許可事由，並未將其限定為同時增加一般病床。公立醫院的申請人是代表人；所以純門診空間擴建雖不變床數，仍須循院舍擴充的許可程序。",
+    "explanation": "第 2 條把總樓地板面積擴充列為應申請許可事由，並未將其限定為同時增加一般病床。公立醫院的申請人是代表人；所以純門診空間擴建雖不變床數，仍須循院舍擴充的許可程序。",
+    "optionExplanations": [
+      "正確：正確辨認觸發條件及申請人身分。",
+      "建造執照和醫院擴充許可是不同決定。",
+      "漏掉獨立的總樓地板面積擴充要件。",
+      "公立醫院代表人才是本條的申請人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫院設立或擴充許可辦法 第 2 條（民國 114/2/4 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020163&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1457",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1457,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "公立醫院原有 86 張一般病床，申請擴增 14 張，無其他例外。依《醫院設立或擴充許可辦法》第 3 條，一般病床許可由哪個層級作成？",
+    "options": [
+      "由申請醫院選擇要送中央或地方",
+      "既有床數低於 99 就由地方許可",
+      "只看新增 14 張，由地方逕許可",
+      "由地方擬具意見，報中央主管機關許可"
+    ],
+    "answer": 3,
+    "solution": "第 3 條對公立醫院看的是擴充完成後的一般病床總數，不是原有數或單次增量。86＋14＝100，已達一百床門檻，應向所在地地方主管機關提出，由其擬具意見後報中央主管機關許可。",
+    "explanation": "第 3 條對公立醫院看的是擴充完成後的一般病床總數，不是原有數或單次增量。86＋14＝100，已達一百床門檻，應向所在地地方主管機關提出，由其擬具意見後報中央主管機關許可。",
+    "optionExplanations": [
+      "床數與設立者身分決定程序，不能自由選擇。",
+      "原有床數低於門檻，但擴充後已達。",
+      "新增量不是判斷中央或地方的分母。",
+      "正確：一百床以上的公立醫院適用地方報中央程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫院設立或擴充許可辦法 第 3 條（民國 114/2/4 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020163&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1458",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1458,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "某醫院有 150 張一般病床，最近三年總平均占床率 64%，床位全數開放，亦無其他條文例外或事由。只依《醫院設立或擴充許可辦法》第 4 條第 1 項第 1 款，能否申請增設一般病床？",
+    "options": [
+      "能，因占床率只比 65% 少一點",
+      "能，因全數床位已開放",
+      "不能，床數達 100 且三年總平均占床率未達 65%",
+      "不能，唯一理由是醫院已達 500 床"
+    ],
+    "answer": 2,
+    "solution": "第 4 條的這一款採兩個同時成立的前提：一般病床達一百張，且最近三年總平均占床率未達百分之六十五。題給一百五十床及百分之六十四，已符合不得申請事由；全數開放並不能消除這個獨立限制。",
+    "explanation": "第 4 條的這一款採兩個同時成立的前提：一般病床達一百張，且最近三年總平均占床率未達百分之六十五。題給一百五十床及百分之六十四，已符合不得申請事由；全數開放並不能消除這個獨立限制。",
+    "optionExplanations": [
+      "法條沒有僅少一個百分點的寬容例外。",
+      "全數開放不代表低占床率這一款就排除。",
+      "正確：床位規模與占床率的比較都吻合限制。",
+      "本題未達五百床，且第一款門檻是一百床。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫院設立或擴充許可辦法 第 4 條（民國 114/2/4 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020163&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1459",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1459,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "某醫院只申請減少一般病床，準備依《醫院設立或擴充許可辦法》第 5 條編製計畫書。這種申請可以免附哪一組資料？",
+    "options": [
+      "可免附所有硬體配置資料",
+      "可免附病人來源分析及營運後三年內醫療業務概況預估",
+      "無須提出任何計畫書",
+      "可免附所有最近三年財務報告"
+    ],
+    "answer": 1,
+    "solution": "第 5 條對減少一般病床設定特定資料減免，容許免附病人來源分析及三年內醫療業務概況預估。並非把減床案視為不用規劃，前後配置對照及法定財務資料等原仍應按減少規模的要求備齊。",
+    "explanation": "第 5 條對減少一般病床設定特定資料減免，容許免附病人來源分析及三年內醫療業務概況預估。並非把減床案視為不用規劃，前後配置對照及法定財務資料等原仍應按減少規模的要求備齊。",
+    "optionExplanations": [
+      "硬體工程與前後配置對照仍有應載明義務。",
+      "正確：正是第 5 條所列可免資料的完整組合。",
+      "減床仍須提計畫書及計畫摘要。",
+      "減少者仍列入應提出最近三年財報之規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫院設立或擴充許可辦法 第 5 條（民國 114/2/4 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020163&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1460",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1460,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "某次醫療區域人口 160,000 人，題設不屬醫療資源缺乏專案或過渡例外。只按《醫院設立或擴充許可辦法》第 7 條第 1 項第 1 款第 1 目，急性一般病床上限是多少？",
+    "options": [
+      "50 床",
+      "8,000 床",
+      "500 床",
+      "800 床"
+    ],
+    "answer": 3,
+    "solution": "此處適用次醫療區域的急性一般病床管制，每萬人口不得逾五十床。十六萬人口等於十六個一萬人，故上限為 16×50＝800 床。題設不考慮特例，此結果也不是任一家醫院可直接獲許可的床數。",
+    "explanation": "此處適用次醫療區域的急性一般病床管制，每萬人口不得逾五十床。十六萬人口等於十六個一萬人，故上限為 16×50＝800 床。題設不考慮特例，此結果也不是任一家醫院可直接獲許可的床數。",
+    "optionExplanations": [
+      "五十床是每萬人口的單位上限，不是本區總量。",
+      "把十六萬換算成一百六十個一萬人。",
+      "錯採其他條件下出現的五百床門檻。",
+      "正確：人口換算及每萬五十床的乘積正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫院設立或擴充許可辦法 第 7 條（民國 114/2/4 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020163&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1461",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1461,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "衛生主管機關已准某醫院擴充總樓地板面積，病床未異動。依《醫院設立或擴充許可辦法》第 10 條，主管機關後續應通知誰？",
+    "options": [
+      "只通知全體院內員工",
+      "應由核定的主管機關通知醫院所在地建築主管機關",
+      "只通知工務承攬商",
+      "因未增加床數，無須做任何機關間通知"
+    ],
+    "answer": 1,
+    "solution": "第 10 條的行政通知包含設立、擴充樓地板面積及一般病床增減。題設雖未更動床數，但已核准擴充樓地板面積，核定的主管機關仍應通知醫院所在地建築主管機關，以銜接後續建管程序。",
+    "explanation": "第 10 條的行政通知包含設立、擴充樓地板面積及一般病床增減。題設雖未更動床數，但已核准擴充樓地板面積，核定的主管機關仍應通知醫院所在地建築主管機關，以銜接後續建管程序。",
+    "optionExplanations": [
+      "內部知會不等於機關間的法定通知。",
+      "正確：依條文辨認通知主體及通知對象。",
+      "承攬人與所在地建築主管機關不是同一角色。",
+      "漏掉樓地板面積擴充本身在條文範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫院設立或擴充許可辦法 第 10 條（民國 114/2/4 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020163&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1462",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1462,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "醫院某批經許可病床已由機關指定完成開放使用的期日，屆期未完成。只依《醫院設立或擴充許可辦法》第 11 條，何項正確？",
+    "options": [
+      "屆期即須一律增加許可床位",
+      "核定機關得廢止許可或減少許可床數",
+      "機關只能收存文件，不得調整許可",
+      "因早先許可過，之後床數不得變動"
+    ],
+    "answer": 1,
+    "solution": "第 11 條容許核定機關就已許可病床設定完成開放期限。如果屆期沒有完成，法律效果是機關「得」廢止許可或減少病床數，有裁量而非床位當然全部失效，也不是永遠保留原額度。",
+    "explanation": "第 11 條容許核定機關就已許可病床設定完成開放期限。如果屆期沒有完成，法律效果是機關「得」廢止許可或減少病床數，有裁量而非床位當然全部失效，也不是永遠保留原額度。",
+    "optionExplanations": [
+      "依法可能減少或廢止，並非逾期即增加。",
+      "正確：兩種處分方向及法律用語均正確。",
+      "忽略本條授予核定機關的處分選項。",
+      "既有許可不能排除未按期限開放的法定效果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫院設立或擴充許可辦法 第 11 條（民國 114/2/4 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020163&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1463",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1463,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "醫院已獲許可，因不可抗力災害致不能如期取得使用執照，且已備妥分期及進度等證明。依《醫院設立或擴充許可辦法》第 13 條，就「取得使用執照」這一階段，得申請展延幾次？",
+    "options": [
+      "一次；相關三階段各自以一次為限",
+      "三次，因設立共有三個階段",
+      "無限次，只要理由一致",
+      "不能展延，僅建造執照階段可申請"
+    ],
+    "answer": 0,
+    "solution": "第 13 條將不可抗力災害列為可提出展延的事由，並對第 12 條第 1 項前三款的各階段分別設每階段一次上限。此題只計算取得使用執照這一階段，不應把其他階段的機會總計後用在這一階段。",
+    "explanation": "第 13 條將不可抗力災害列為可提出展延的事由，並對第 12 條第 1 項前三款的各階段分別設每階段一次上限。此題只計算取得使用執照這一階段，不應把其他階段的機會總計後用在這一階段。",
+    "optionExplanations": [
+      "正確：本階段在條文範圍，申請上限一次。",
+      "各階段一次不表示任一階段可用三次。",
+      "有法定次數上限，不是理由相同即可反覆。",
+      "取得使用執照階段同屬可申請情形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫院設立或擴充許可辦法 第 13 條（民國 114/2/4 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020163&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1464",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1464,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "某院申請設國際醫療病床，平面配置將其不加區隔、逐床插入既有一般病房。依《醫院設立或擴充許可辦法》第 14 條的設置位置，何者正確？",
+    "options": [
+      "床頭貼特殊名稱即符合",
+      "須設於院內獨立區域，與非國際醫療病床明顯區隔",
+      "只要仍在同一醫院，就能隨意交錯",
+      "應一律在醫院外的獨立商業建築"
+    ],
+    "answer": 1,
+    "solution": "第 14 條將國際醫療病床的位置規劃為院內獨立區域，並要求與其他病床有明顯區隔。這不是在床頭標示名字即可達到的配置要求，但也不等同另設院外獨立建築。",
+    "explanation": "第 14 條將國際醫療病床的位置規劃為院內獨立區域，並要求與其他病床有明顯區隔。這不是在床頭標示名字即可達到的配置要求，但也不等同另設院外獨立建築。",
+    "optionExplanations": [
+      "標籤無法取代空間的獨立區域。",
+      "正確：正確結合院內位置與區隔要求。",
+      "設在同院只是條件之一，仍須有明顯區隔。",
+      "條文要求在院內，不是院外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫院設立或擴充許可辦法 第 14 條（民國 114/2/4 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020163&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1465",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1465,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "聯合診所甲乙各自看診，空間方案把兩家診療室排成無明確隔間的同一大室。僅依《聯合診所管理辦法》第 3 條，何項判斷正確？",
+    "options": [
+      "同一場所即可共用無隔間診療室",
+      "診療室隔間應與其他診所明確區隔",
+      "任何候診設施都應獨立",
+      "只須用不同桌牌區分"
+    ],
+    "answer": 1,
+    "solution": "聯合診所雖可使用共同設施，仍保留各診所的獨立診療與登記。第 3 條把診療室隔間設為各自獨立事項，須明確區隔其他診所。題設同一大室沒有明確界隔，不能以桌牌辨認或輪流使用替代。",
+    "explanation": "聯合診所雖可使用共同設施，仍保留各診所的獨立診療與登記。第 3 條把診療室隔間設為各自獨立事項，須明確區隔其他診所。題設同一大室沒有明確界隔，不能以桌牌辨認或輪流使用替代。",
+    "optionExplanations": [
+      "同址不會免除診療室的區隔要求。",
+      "正確：依第 3 條應保留各診所的診療隔間。",
+      "候診場所屬另列的共同使用事項。",
+      "桌牌只能標示使用者，並非題定的明確隔間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "聯合診所管理辦法 第 3 條（民國 94/11/7 發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020084&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1466",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1466,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "聯合診所甲乙依核准方式設共用觀察區，草案於共用區放九張觀察病床，另外甲診所再設一張單獨觀察床。只依《聯合診所管理辦法》第 4 條，何者正確？",
+    "options": [
+      "只要甲的追加病床不對外公告就合格",
+      "個別診所最多各可另設九張",
+      "共用上限十張，故兩區相加十張合格",
+      "共用九張在上限內，但甲不得另設觀察病床"
+    ],
+    "answer": 3,
+    "solution": "第 4 條把觀察病床列入共同設置使用項目，九張以下是共用的上限，並明定個別診所不得另設。草案共用九張本身符合數量門檻，但甲單獨加一床就與共用管理規定牴觸。",
+    "explanation": "第 4 條把觀察病床列入共同設置使用項目，九張以下是共用的上限，並明定個別診所不得另設。草案共用九張本身符合數量門檻，但甲單獨加一床就與共用管理規定牴觸。",
+    "optionExplanations": [
+      "有無公告並不改變個別另設的事實。",
+      "九張上限不是給每一家各自計算。",
+      "十張涉及另一類產科病床，非觀察床門檻。",
+      "正確：同時分辨共用數量及個別診所禁止另設。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "聯合診所管理辦法 第 4 條（民國 94/11/7 發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020084&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1467",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1467,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "聯合診所甲乙擬將電子取號等共同設施登記於甲。一份草案也將依法屬乙獨立設置的設施一併全登記在甲名下。依《聯合診所管理辦法》第 6 條，如何修正？",
+    "options": [
+      "共同及獨立設施都可一律登記於甲",
+      "共同設施可登記於任一家；乙的獨立設施仍登記於乙",
+      "共同設施不得登記於任何一家",
+      "獨立設施由哪家付款就登記給哪家"
+    ],
+    "answer": 1,
+    "solution": "第 6 條將共同使用設施與各診所獨立設施分開。共同使用項目可登記於任一家診所，獨立設置的設施則應登記在各該診所；負擔費用的人或電子文件由何人保管，不是獨立設施登記歸屬的基準。",
+    "explanation": "第 6 條將共同使用設施與各診所獨立設施分開。共同使用項目可登記於任一家診所，獨立設置的設施則應登記在各該診所；負擔費用的人或電子文件由何人保管，不是獨立設施登記歸屬的基準。",
+    "optionExplanations": [
+      "共同可由一家登記，不代表獨立設施也可移列。",
+      "正確：同時符合兩種設施各自適用的方式。",
+      "共同設施可以登記於任一家。",
+      "付款來源無法取代設施獨立設置的歸屬。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "聯合診所管理辦法 第 6 條（民國 94/11/7 發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020084&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1468",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1468,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "甲乙兩家聯合診所各自辦理開業後，打算只以一張不標共同設施位置的租約證明分工。依《聯合診所管理辦法》第 8 條，何種送件內容正確？",
+    "options": [
+      "共同合約書只填租金金額",
+      "各自開業後只需口頭約定",
+      "檢具共同合約書及共同責任切結書，合約載有共同設施的位置簡圖及管理責任等",
+      "聘同一設計人即可免向衛生主管機關核備"
+    ],
+    "answer": 2,
+    "solution": "第 8 條要求各自的開業執照之外，另送共同合約書與負共同責任切結書給所在地衛生主管機關核備。合約內容須說明共同設施及管理責任，並包含各機構與共同設施配置簡圖，不能只用租約金額表示分工。",
+    "explanation": "第 8 條要求各自的開業執照之外，另送共同合約書與負共同責任切結書給所在地衛生主管機關核備。合約內容須說明共同設施及管理責任，並包含各機構與共同設施配置簡圖，不能只用租約金額表示分工。",
+    "optionExplanations": [
+      "租金不是共同設施管理責任及配置簡圖。",
+      "口頭協議不符合共同合約書及切結書的要求。",
+      "正確：兩類文件、空間資訊及管理責任均相符。",
+      "設計人相同不免除文件核備程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "聯合診所管理辦法 第 8 條（民國 94/11/7 發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020084&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1469",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1469,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "某公立醫院已依法完成擴充等程序，附設門診部位於同一縣內、不同鄉鎮。只問《醫療機構設置標準》第 13 條所定門診部是否另請領開業執照，何者正確？",
+    "options": [
+      "同屬一縣行政區域，無須另行請領",
+      "每一鄉鎮不同就須另領",
+      "另領與否只看有無住院病床",
+      "不論是否跨縣市，所有門診部都不用另領"
+    ],
+    "answer": 0,
+    "solution": "第 13 條的另領門診部開業執照規則以同一直轄市或縣市行政區域為界。兩處雖分在不同鄉鎮，仍屬同一縣，因此按題定門診部身分無須另領；這不表示先前的醫院擴充許可可以跳過。",
+    "explanation": "第 13 條的另領門診部開業執照規則以同一直轄市或縣市行政區域為界。兩處雖分在不同鄉鎮，仍屬同一縣，因此按題定門診部身分無須另領；這不表示先前的醫院擴充許可可以跳過。",
+    "optionExplanations": [
+      "正確：同一縣符合無須另領的法定前提。",
+      "鄉鎮並非本項採取的行政區域層級。",
+      "條文所問的是行政區域，不以住院床位判斷。",
+      "跨縣市時須分別向所在地主管機關請領。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫療機構設置標準 第 13 條（民國 115/7/8 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020025&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1470",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1470,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "某醫院計畫使慢性病房分設在 2、4 樓，急性病房在中間的 3 樓；各房間均有門可關。只依《醫療機構設置標準》第 14 條，何者正確？",
+    "options": [
+      "條文規定慢性病房永遠只能設一層",
+      "方案不符；慢性病房多樓層應連續，且不得與急性病房交叉樓層",
+      "兩類病房只要同一棟就不得設立",
+      "房間有門即可，不須檢核樓層"
+    ],
+    "answer": 1,
+    "solution": "第 14 條同時要求急性及慢性病房有獨立空間區隔，並規範慢性病房使用多層時應連續，不得與急性病房交叉。安排二、四樓慢性病房且中間三樓是急性病房，兩項樓層限制均不符合。",
+    "explanation": "第 14 條同時要求急性及慢性病房有獨立空間區隔，並規範慢性病房使用多層時應連續，不得與急性病房交叉。安排二、四樓慢性病房且中間三樓是急性病房，兩項樓層限制均不符合。",
+    "optionExplanations": [
+      "多層可以合規，但應符合連續設置等條件。",
+      "正確：指出配置的連續及交叉樓層缺失。",
+      "條文是要求區隔與連續，不禁止兩類全面設在同棟。",
+      "門可關不能改變跨樓層交錯的事實。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫療機構設置標準 第 14 條（民國 115/7/8 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020025&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1471",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1471,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "某新設醫院目前許可一般病床 96 床，草案想登記開放一般病床 100 床；題設並無其他案已核准增床。只依《醫療機構設置標準》第 16 條，結果如何？",
+    "options": [
+      "可超出四床，兩種登記互不相干",
+      "不能以現行許可登記開放 100 床，超出原許可 4 床",
+      "一般病床一律只能開放許可數的一半",
+      "若新增區域已完成圖說，就能跳過原許可上限"
+    ],
+    "answer": 1,
+    "solution": "第 16 條將許可床數和開放床數分開登記，但兩者不是互相無關：一般病床開放登記不能超過原有許可。100 較 96 多 4 床，現有許可條件不允許，不能以建築圖可容納額外床位替代床數許可。",
+    "explanation": "第 16 條將許可床數和開放床數分開登記，但兩者不是互相無關：一般病床開放登記不能超過原有許可。100 較 96 多 4 床，現有許可條件不允許，不能以建築圖可容納額外床位替代床數許可。",
+    "optionExplanations": [
+      "分開登記不代表沒有原許可床數的上限。",
+      "正確：正確比較許可與開放床數，差額四床。",
+      "條文未把一般病床開放床數限定為許可的一半。",
+      "圖說空間和床位許可是不同事項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫療機構設置標準 第 16 條（民國 115/7/8 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020025&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1472",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1472,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "一間非聯合的一般診所，方案有獨立診療室與候診處，但診療室入口現無門，並未設法隔音。依《醫療機構設置標準》附表（七）「三、（一）基本設施」及其備註，何者正確？",
+    "options": [
+      "除獨立診療室及候診處外，須有適當隔音、入口以門隔開等隱私設施",
+      "只要分房即符合隱私規定",
+      "只閉門不需考量隔音，通用標準禁止隔音",
+      "僅需號碼機將姓名匿名，空間設施不用改"
+    ],
+    "answer": 0,
+    "solution": "附表（七）分別要求獨立診療室、候診場所及適當維護隱私的設施。其備註對空間列出適當隔音、診間入口有門隔開，以及檢查或處置場所應有屏障等，因此不能只因平面圖有分房就認為隱私項已完成。",
+    "explanation": "附表（七）分別要求獨立診療室、候診場所及適當維護隱私的設施。其備註對空間列出適當隔音、診間入口有門隔開，以及檢查或處置場所應有屏障等，因此不能只因平面圖有分房就認為隱私項已完成。",
+    "optionExplanations": [
+      "正確：正確把獨立空間和門、隔音等隱私事項分開核對。",
+      "分房是基本要求，但仍須核對列明的隱私效果。",
+      "條文並未禁止隔音，備註反而明列須適當隔音。",
+      "稱呼方式與診療場所的物理隱私要求不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫療機構設置標準 第 9 條附表（七）診所設置基準（115/7/8 修正；隱私設施）",
+        "url": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000334872&lan=C"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1473",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1473,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "醫療機構設置與院舍管理",
+    "question": "一間牙醫診所已依醫療機構電子病歷製作及管理辦法全面實施電子病歷。只查《醫療機構設置標準》附表（七）「三、（一）基本設施」的病歷放置場所，何者正確？",
+    "options": [
+      "題設可免設病歷放置場所，但不免除電子病歷依法管理",
+      "免設病歷放置場所代表亦可不保存電子病歷",
+      "只要部分病歷掃描就請求一律免設",
+      "全部診所一律仍須設紙本病歷放置場所"
+    ],
+    "answer": 0,
+    "solution": "附表（七）對診所基本設施原則要求設病歷放置場所；依法全面實施電子病歷的診所，可免設該放置場所。這是針對館舍設施的例外，而不是取消病歷紀錄及其資料管理義務，部分電子化也不能等同全面實施。",
+    "explanation": "附表（七）對診所基本設施原則要求設病歷放置場所；依法全面實施電子病歷的診所，可免設該放置場所。這是針對館舍設施的例外，而不是取消病歷紀錄及其資料管理義務，部分電子化也不能等同全面實施。",
+    "optionExplanations": [
+      "正確：符合全面實施前提且未把空間豁免過度延伸。",
+      "免的是物理放置場所，不是紀錄管理。",
+      "僅部分掃描不符合全面實施的前提。",
+      "附表已就依法全面實施的情形設例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "醫療機構設置標準 第 9 條附表（七）診所設置基準（115/7/8 修正；病歷放置場所）",
+        "url": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000334872&lan=C"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1235",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1235,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的形狀係數",
+    "question": "課堂矩形支承墊的單一橡膠層為 150×100 mm、厚 10 mm，四側均自由鼓脹。按受壓面積除以自由鼓脹側面積，形狀係數為何？",
+    "options": [
+      "3.0",
+      "1.5",
+      "6.0",
+      "15.0"
+    ],
+    "answer": 0,
+    "solution": "一層受壓平面面積為 150×100＝15,000 mm²，能向外鼓出的四周側面總面積為 2(150＋100)×10＝5,000 mm²，相除得無因次的 3.0。上下兩個受壓面不是自由鼓脹側面。",
+    "explanation": "一層受壓平面面積為 150×100＝15,000 mm²，能向外鼓出的四周側面總面積為 2(150＋100)×10＝5,000 mm²，相除得無因次的 3.0。上下兩個受壓面不是自由鼓脹側面。",
+    "optionExplanations": [
+      "正確：用一面平面及全部自由側面得 3。",
+      "將受壓面積又除以二，會少算一半。",
+      "只記兩面或漏算一半周長會得到偏大的值。",
+      "將平面邊長和一層厚度直接相比，並非兩種面積之比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：橡膠逐層形狀係數與受壓剛度",
+        "url": "https://www.fhwa.dot.gov/bridge/lrfd/us_ds6.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1236",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1236,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的形狀係數",
+    "question": "同一矩形橡膠支承試體，平面不變；由 A 的三層、每層 12 mm 改成 B 的六層、每層 6 mm。鋼夾板不計入可剪切橡膠厚度。B 的單層形狀係數和總橡膠厚度相較 A 如何？",
+    "options": [
+      "形狀係數加倍，總厚不變",
+      "兩者都加倍",
+      "形狀係數減半，總厚不變",
+      "形狀係數不變，總厚減半"
+    ],
+    "answer": 0,
+    "solution": "公式的分母使用一層厚度，因此分層加密使自由鼓脹側面積逐層減半，單層形狀係數加倍。相對地，整體可剪切橡膠厚度分別為 3×12＝36 mm 及 6×6＝36 mm。把兩種厚度分開才不會誤判。",
+    "explanation": "公式的分母使用一層厚度，因此分層加密使自由鼓脹側面積逐層減半，單層形狀係數加倍。相對地，整體可剪切橡膠厚度分別為 3×12＝36 mm 及 6×6＝36 mm。把兩種厚度分開才不會誤判。",
+    "optionExplanations": [
+      "正確：單層減厚提高形狀係數，而層數上升恰抵銷總厚。",
+      "可剪切橡膠總厚仍為 36 mm。",
+      "單層自由鼓脹側面積減半，形狀係數反而上升。",
+      "以總厚算形狀係數是誤用，且總厚未變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：橡膠逐層形狀係數與受壓剛度",
+        "url": "https://www.fhwa.dot.gov/bridge/lrfd/us_ds6.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1237",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1237,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的形狀係數",
+    "question": "題定圓環橡膠試片外半徑 100 mm、內半徑 25 mm、厚 10 mm，內孔側壁與外周側壁皆可自由鼓出。受壓平面面積除以全部可鼓脹側面積是多少？",
+    "options": [
+      "4.69",
+      "5.00",
+      "3.75",
+      "6.67"
+    ],
+    "answer": 2,
+    "solution": "受壓面應扣除中間孔洞，為 π(100²－25²)；側面則同時有外圓周及孔內圓周，合計 2π(100＋25)×10。兩式消去 π 並約分，可直接寫成 (100－25)/(2×10)＝3.75。此為題定自由邊界的幾何量。",
+    "explanation": "受壓面應扣除中間孔洞，為 π(100²－25²)；側面則同時有外圓周及孔內圓周，合計 2π(100＋25)×10。兩式消去 π 並約分，可直接寫成 (100－25)/(2×10)＝3.75。此為題定自由邊界的幾何量。",
+    "optionExplanations": [
+      "雖扣孔洞面積，但漏掉內孔可自由鼓出的側面。",
+      "等於把有孔試片當成無孔實心圓。",
+      "正確：扣除孔洞面積並加計孔壁後是 3.75。",
+      "把內孔邊界錯從外圓周扣除，且沒有扣除孔洞受壓面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：橡膠逐層形狀係數與受壓剛度",
+        "url": "https://www.fhwa.dot.gov/bridge/lrfd/us_ds6.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1238",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1238,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的鼓脹觀察",
+    "question": "在未滑移的矩形黏結橡膠試體中，兩端鋼板始終保持平行。受壓後，同一自由側面的中段往外移，接近上下黏結板處則外移較小。這項位移形狀最能區分哪兩件事？",
+    "options": [
+      "兩塊剛板各自滑動且橡膠沒有變形",
+      "整層橡膠因降溫均勻縮小與壓力消失",
+      "兩端發生同方向等量橫移與底面傾斜",
+      "側面局部鼓脹與整層剛體橫移"
+    ],
+    "answer": 3,
+    "solution": "同一側面的側向位移隨厚度位置改變，表示材料本身有非均勻變形；若整層只以剛體方式橫移，各點應具有相同的平移分量。黏結面附近受拘束與中段自由外鼓，正好提供辨識這兩種現象的觀察線索。",
+    "explanation": "同一側面的側向位移隨厚度位置改變，表示材料本身有非均勻變形；若整層只以剛體方式橫移，各點應具有相同的平移分量。黏結面附近受拘束與中段自由外鼓，正好提供辨識這兩種現象的觀察線索。",
+    "optionExplanations": [
+      "題設兩端仍黏結，且側面本身有變形。",
+      "局部外鼓不是整層均勻縮小的證據。",
+      "量到的是厚度內位移變化，不是板的共同平移。",
+      "正確：位移沿厚度不一致正是局部變形的特徵。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：彈性體支承量測和巡查紀錄",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/052.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1239",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1239,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的剪切變形",
+    "question": "架空走道的橡膠墊正在做標記追蹤。題定上下板相對水平移動 12 mm，場測另見橡膠上表面相對上板滑了 3 mm，兩者均沿同一移動方向（上板超前），底面無滑移。兩層橡膠厚各 15 mm，平均工程剪應變為何？",
+    "options": [
+      "0.30",
+      "0.40",
+      "0.20",
+      "0.50"
+    ],
+    "answer": 0,
+    "solution": "參與橡膠剪切的是上下橡膠面彼此的水平位移差。上板相對底板的 12 mm 包含上板比橡膠表面多走的 3 mm，故橡膠實際變形為 9 mm；除以 30 mm 總橡膠厚度得 0.30。界面滑移應單獨記錄。",
+    "explanation": "參與橡膠剪切的是上下橡膠面彼此的水平位移差。上板相對底板的 12 mm 包含上板比橡膠表面多走的 3 mm，故橡膠實際變形為 9 mm；除以 30 mm 總橡膠厚度得 0.30。界面滑移應單獨記錄。",
+    "optionExplanations": [
+      "正確：先扣界面滑移，再以 9 除以 30，得 0.30。",
+      "直接以 12 除以 30，把界面滑移算入材料剪切。",
+      "利用同向作用時沒有理由把滑移扣除兩次。",
+      "把上板超前的 3 mm 加回，會反向分解位移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：彈性體支承量測和巡查紀錄",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/052.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1240",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1240,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的剪切變形",
+    "question": "題定支承上方的兩塊等面積橡膠層串聯，厚度各 10 mm、剪切模數分別 0.6 與 1.2 MPa。介面完全黏結，總水平剪切變形 9 mm，忽略邊界效應。模數較低層本身分得多少位移？",
+    "options": [
+      "6.0 mm",
+      "4.5 mm",
+      "9.0 mm",
+      "3.0 mm"
+    ],
+    "answer": 0,
+    "solution": "兩層串聯傳遞相同的水平力，等面積時剪應力亦相同。線性近似下各層位移與 t/G 成比例，同厚而模數相差兩倍，較軟層應占總位移的 2/3，故為 6.0 mm；較硬層仍有 3.0 mm。",
+    "explanation": "兩層串聯傳遞相同的水平力，等面積時剪應力亦相同。線性近似下各層位移與 t/G 成比例，同厚而模數相差兩倍，較軟層應占總位移的 2/3，故為 6.0 mm；較硬層仍有 3.0 mm。",
+    "optionExplanations": [
+      "正確：按柔度比分配，較軟層占 2/3。",
+      "等厚不能消除剪切模數的差異。",
+      "除非較硬層理想為無限剛，否則也會變形。",
+      "3.0 mm 是較硬層的變形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：彈性體層剪切、壓縮與轉動（橋梁設計案例，作力學延伸）",
+        "url": "https://www.fhwa.dot.gov/Bridge/lrfd/pscus06.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1241",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1241,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的剪切變形",
+    "question": "教室模型在同一剛性梁底並放兩墊，共同受到 4 mm 的水平移動。題定兩墊面積、材料均相同，A 的橡膠總厚為 B 的兩倍，兩端均不滑移。若線性近似，A、B 水平反力之比為何？",
+    "options": [
+      "1：1",
+      "1：2",
+      "2：1",
+      "4：1"
+    ],
+    "answer": 1,
+    "solution": "兩墊並聯，梁的剛性使支承端有相同的水平位移。線性純剪模型有 V＝GAΔ/t；材料與面積相同時反力只對橡膠總厚成反比，故厚度較大的 A 反力較小，是 B 的一半。",
+    "explanation": "兩墊並聯，梁的剛性使支承端有相同的水平位移。線性純剪模型有 V＝GAΔ/t；材料與面積相同時反力只對橡膠總厚成反比，故厚度較大的 A 反力較小，是 B 的一半。",
+    "optionExplanations": [
+      "平行放置保證本題等位移，不保證兩者等力。",
+      "正確：同位移下，厚墊的剪應變及反力均為薄墊的一半。",
+      "把反力誤認為和厚度正比。",
+      "這裡沒有涉及厚度平方的因子。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：彈性體層剪切、壓縮與轉動（橋梁設計案例，作力學延伸）",
+        "url": "https://www.fhwa.dot.gov/Bridge/lrfd/pscus06.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1242",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1242,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的剪切變形",
+    "question": "支承墊在兩個正交平面方向量得的可回復線性水平反力係數為 2 及 5 kN/mm，且不互相耦合。若頂板同時位移 (＋6, −2) mm，哪個是橡膠墊施加在頂板上的水平力？",
+    "options": [
+      "(−30, ＋4) kN",
+      "(−12, −10) kN",
+      "(＋12, −10) kN",
+      "(−12, ＋10) kN"
+    ],
+    "answer": 3,
+    "solution": "對每一獨立方向，墊施加在頂板的恢復力與位移反向。將各分量分別乘以對應剛度再帶負號，得 (−2×6, −5×(−2))＝(−12,＋10) kN。先保留分量才能判讀方向與反力傳遞。",
+    "explanation": "對每一獨立方向，墊施加在頂板的恢復力與位移反向。將各分量分別乘以對應剛度再帶負號，得 (−2×6, −5×(−2))＝(−12,＋10) kN。先保留分量才能判讀方向與反力傳遞。",
+    "optionExplanations": [
+      "錯將兩方向剛度互換。",
+      "第二方向位移為負，該方向恢復力應為正。",
+      "這是維持位移所需的反向外力，不是墊對頂板的力。",
+      "正確：分方向配用剛度並使反力反向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：支承機制分類與設計手冊",
+        "url": "https://rosap.ntl.bts.gov/view/dot/42711"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1243",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1243,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的轉角",
+    "question": "題定同一薄橡膠支承上下承板無水平滑移，落座後以上板中點為轉動中心，轉動方向跨越墊的 180 mm 寬度。上板相對底板有小轉角 0.010 rad。只看幾何，兩對邊的垂直高差是多少？",
+    "options": [
+      "0.90 mm",
+      "18.0 mm",
+      "1.80 mm",
+      "3.60 mm"
+    ],
+    "answer": 2,
+    "solution": "小轉角下兩對邊的垂直相對變位近似為轉角乘上兩邊的全跨 180 mm，所以為 1.80 mm。若以中心為基準，單邊位移大小才是 0.90 mm；兩邊符號相反。這只是幾何高差，不等於墊的實際壓縮量。",
+    "explanation": "小轉角下兩對邊的垂直相對變位近似為轉角乘上兩邊的全跨 180 mm，所以為 1.80 mm。若以中心為基準，單邊位移大小才是 0.90 mm；兩邊符號相反。這只是幾何高差，不等於墊的實際壓縮量。",
+    "optionExplanations": [
+      "這是單邊相對中心的量。",
+      "以 0.10 rad 代替題給的小轉角會多十倍。",
+      "正確：使用整個跨距算兩側相對變位，得 1.80 mm。",
+      "把完整跨距造成的位移再重複加一次。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：彈性體層剪切、壓縮與轉動（橋梁設計案例，作力學延伸）",
+        "url": "https://www.fhwa.dot.gov/Bridge/lrfd/pscus06.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1244",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1244,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的斜面落座",
+    "question": "連廊梁端模型已有固定坡度，底部座面維持水平。試裝時若兩者直接夾住平厚橡膠墊，空載即呈一側先接觸。何種處理概念可在不削去橡膠工作層的前提下，先消化這個固定初始夾角？",
+    "options": [
+      "先將既有橡膠局部磨薄至剛好貼合",
+      "在墊一側堆疊散墊片留局部點接觸",
+      "以剛性斜率調整板作為幾何過渡，讓橡膠的工作接觸面依試題配置保持平行",
+      "把固定初始角當作會自行消失的室溫橫移"
+    ],
+    "answer": 2,
+    "solution": "梁端初始坡度是構件表面的幾何夾角，和日後橡膠受到的平移不是同一件事。按題意，用足面承壓的剛性過渡件吸收固定落座夾角，便能把橡膠的起始幾何與服務時的轉動需求分開；不代表可以省略後者的模型檢核。",
+    "explanation": "梁端初始坡度是構件表面的幾何夾角，和日後橡膠受到的平移不是同一件事。按題意，用足面承壓的剛性過渡件吸收固定落座夾角，便能把橡膠的起始幾何與服務時的轉動需求分開；不代表可以省略後者的模型檢核。",
+    "optionExplanations": [
+      "題目禁止削減工作層，且會改變其受力。",
+      "散片造成不連續承壓，不能保證題定全面落座。",
+      "正確：用剛性幾何件配合初始角，保留橡膠工作層。",
+      "固定斜率不會因假設室溫移動而自動消失。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：支承機制分類與設計手冊",
+        "url": "https://rosap.ntl.bts.gov/view/dot/42711"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1245",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1245,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的方向診斷",
+    "question": "圓形墊上下板的偏移紀錄以「上減下」表示。甲次為 (6,8) mm，乙次為 (−6,8) mm。若要評估偏移是否可能碰到僅位於 x 負向的固定側限，何項讀法最合理？",
+    "options": [
+      "乙次的 x 方向偏移才指向側限",
+      "兩次沒有差別，因偏移量長度皆 10 mm",
+      "兩次皆朝側限，因 y 分量相同",
+      "甲次指向側限，因其 x 分量為正"
+    ],
+    "answer": 0,
+    "solution": "兩次水平偏移向量的大小確實均為 √(6²＋8²)＝10 mm，但 x 分量的號誌相反。側限只在 x 負向，乙次的偏移朝向它。這只辨識方向；若沒有側限淨距與始點位置，尚不能判斷是否接觸。",
+    "explanation": "兩次水平偏移向量的大小確實均為 √(6²＋8²)＝10 mm，但 x 分量的號誌相反。側限只在 x 負向，乙次的偏移朝向它。這只辨識方向；若沒有側限淨距與始點位置，尚不能判斷是否接觸。",
+    "optionExplanations": [
+      "正確：乙次的 x 為 −6 mm，方向確實朝負側。",
+      "純量長度相等不能回答哪一側淨空在減少。",
+      "共同的 y 分量不能判斷負 x 側接近與否。",
+      "甲的正 x 會遠離負側。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：彈性體支承量測和巡查紀錄",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/052.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1246",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1246,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的受壓比對",
+    "question": "兩墊是同一塊材料的樣片。A 為恆定表觀受壓模數 80 MPa、總橡膠厚 24 mm；B 的表觀模數同為 80 MPa、總橡膠厚 32 mm。給兩墊不同平面積，使平均壓應力相同為 5 MPa；假設仍是線性均勻壓縮。若 A 的量測軟體卻顯示與 B 一樣的壓縮位移，應優先核對哪一項？",
+    "options": [
+      "是否把實際厚度逐試體輸入，避免把應變直接當位移",
+      "是否漏將兩墊厚度相加，作為各自的應變分母",
+      "是否為平面積不同，因此在題設相同壓應力下不能計應變",
+      "是否把相同壓應力改為相同總力，如此位移一定相同"
+    ],
+    "answer": 0,
+    "solution": "同受壓模數與平均應力，理想應變均為 5/80＝0.0625；但換算位移時，A 為 1.5 mm，B 為 2.0 mm。若系統把相同應變顯成相同位移，先查換算所用標距或厚度，不要因輸出相同就忽略各自尺寸。",
+    "explanation": "同受壓模數與平均應力，理想應變均為 5/80＝0.0625；但換算位移時，A 為 1.5 mm，B 為 2.0 mm。若系統把相同應變顯成相同位移，先查換算所用標距或厚度，不要因輸出相同就忽略各自尺寸。",
+    "optionExplanations": [
+      "正確：線性應變相同但位移應隨各自厚度改變。",
+      "兩墊各自受壓，不是跨兩墊量同一個應變標距。",
+      "試題已直接給應力，面積不同並不阻止換算。",
+      "同總力不能保證同應力，更不能保證位移相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：彈性體層剪切、壓縮與轉動（橋梁設計案例，作力學延伸）",
+        "url": "https://www.fhwa.dot.gov/Bridge/lrfd/pscus06.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1247",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1247,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的壓縮測讀",
+    "question": "在支承墊的平行量測試驗中，試體平均壓縮應變由左、右兩面各自的初始局部厚度作等權換算。左面厚 18→17.4 mm，右面厚 22→21.0 mm，以壓縮為正。平均工程壓縮應變約為多少？",
+    "options": [
+      "4.55%",
+      "3.33%",
+      "3.94%",
+      "4.00%"
+    ],
+    "answer": 2,
+    "solution": "左面壓縮應變為 (18－17.4)/18＝3.333%，右面為 (22－21)/22＝4.545%。題目要求各按各的初始厚度換算後等權平均，因此為 3.939%。先平均厚度和變化量再相除會變成加權結果。",
+    "explanation": "左面壓縮應變為 (18－17.4)/18＝3.333%，右面為 (22－21)/22＝4.545%。題目要求各按各的初始厚度換算後等權平均，因此為 3.939%。先平均厚度和變化量再相除會變成加權結果。",
+    "optionExplanations": [
+      "這只保留右面。",
+      "這只保留左面。",
+      "正確：各位置就地換算再等權平均，約 3.94%。",
+      "4.0% 是總厚度比，兩面等權時不能如此計算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：彈性體支承量測和巡查紀錄",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/052.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1248",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1248,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的偏心受力",
+    "question": "某小型剛性承板由左右兩墊承重，左右兩個豎向作用線間距 400 mm。兩墊實測反力都是 80 kN，但左墊壓縮 0.8 mm、右墊 1.6 mm；量測前兩承板相對初始高差已從讀值扣除。忽略板彎曲，最合理的判斷是？",
+    "options": [
+      "同反力即必為同壓縮，兩個變形值不可並存",
+      "右墊的實測割線剛度約是左墊一半，頂板小轉角約 2 mrad",
+      "總壓縮量相加再除間距，必得 6 mrad",
+      "右墊剛度是左墊兩倍，頂板不轉動"
+    ],
+    "answer": 1,
+    "solution": "同樣 80 kN 下，左割線剛度為 80/0.8＝100 kN/mm，右為 80/1.6＝50 kN/mm。剛體板兩測點差動量為 0.8 mm，小轉角約是 0.8/400＝0.002 rad。等力並不排除剛度和位移不同。",
+    "explanation": "同樣 80 kN 下，左割線剛度為 80/0.8＝100 kN/mm，右為 80/1.6＝50 kN/mm。剛體板兩測點差動量為 0.8 mm，小轉角約是 0.8/400＝0.002 rad。等力並不排除剛度和位移不同。",
+    "optionExplanations": [
+      "不同剛度可以在同力下出現不同位移。",
+      "正確：同力下由割線剛度與兩點差值同時判讀。",
+      "用相加而非相減會把共同平移誤當成轉動。",
+      "右墊變形較大，剛度較小，且已有差動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：彈性體層剪切、壓縮與轉動（橋梁設計案例，作力學延伸）",
+        "url": "https://www.fhwa.dot.gov/Bridge/lrfd/pscus06.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1249",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1249,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的軸向熱移",
+    "question": "兩端均由可剪切橡膠支承的水平連廊因均勻加熱，題定上部必自由伸長 8 mm，豎向效應忽略，沒有外加水平力。左右支承基座固定，水平剛度分別 2、6 kN/mm，無滑移。上部左右端應如何水平移動（向右為正）？",
+    "options": [
+      "(0,＋8) mm",
+      "(−2,＋6) mm",
+      "(−6,＋2) mm",
+      "(−4,＋4) mm"
+    ],
+    "answer": 2,
+    "solution": "設兩端位移 uL、uR，伸長條件為 uR－uL＝8；整體沒有外加水平力，所以 2uL＋6uR＝0。解得 uL＝−6 mm、uR＝＋2 mm，兩端各施回復力 12 kN、方向相反。較硬右端移動反而較小。",
+    "explanation": "設兩端位移 uL、uR，伸長條件為 uR－uL＝8；整體沒有外加水平力，所以 2uL＋6uR＝0。解得 uL＝−6 mm、uR＝＋2 mm，兩端各施回復力 12 kN、方向相反。較硬右端移動反而較小。",
+    "optionExplanations": [
+      "左端未鎖死；不補另一水平力會失衡。",
+      "伸長雖對，但把較柔端與較硬端的位移對調。",
+      "正確：伸長與水平力平衡兩條件均滿足。",
+      "只有兩端剛度相同才有此對稱分配。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：彈性體層剪切、壓縮與轉動（橋梁設計案例，作力學延伸）",
+        "url": "https://www.fhwa.dot.gov/Bridge/lrfd/pscus06.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1250",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1250,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的量測基準",
+    "question": "雨棚連通廊上下支承板的相對偏移，早晨 15°C 讀 2 mm、午後 34°C 讀 7 mm，題定未有同溫基線與當時梁端位置。若想區分正常可回復移動與永久滑移，哪項補充證據最直接？",
+    "options": [
+      "將午後讀值減去上午的值，直接當成材料永久變形",
+      "在相近溫度復測同一對基準標記，並比對墊與板界面位移",
+      "只量橡膠表面的顏色是否印上刻度",
+      "只拍下午的偏移照片，推定已永久滑移"
+    ],
+    "answer": 1,
+    "solution": "一次升溫期間的兩筆讀數混有熱伸長、橡膠剪切以及可能的界面滑移。回到可比較溫度時，按同一基準復測，並分開辨識橡膠與承板界面的相對位移，可檢查變化是否回復，以及殘留偏移在哪一層。",
+    "explanation": "一次升溫期間的兩筆讀數混有熱伸長、橡膠剪切以及可能的界面滑移。回到可比較溫度時，按同一基準復測，並分開辨識橡膠與承板界面的相對位移，可檢查變化是否回復，以及殘留偏移在哪一層。",
+    "optionExplanations": [
+      "差值包含可回復熱移，不是永久量的直接證據。",
+      "正確：控制溫度與標記基準並檢查界面，有助隔離來源。",
+      "顏色無法提供位移的可重現量測。",
+      "沒有回復段，單張照片無法分辨暫時或永久。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：彈性體支承量測和巡查紀錄",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/052.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1251",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1251,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的巡查判讀",
+    "question": "橡膠墊側緣有凸起，四個自由側面在不同溫度攝影中外觀相近，局部沒有明顯界面開口。僅憑一張當日照片，哪項是可靠的紀錄說法？",
+    "options": [
+      "四側外觀類似即證明沒有任何壓力",
+      "可記錄鼓脹形狀與尺寸，尚不能只憑外觀確認內部脫層",
+      "已證明所有內部鋼夾板健全",
+      "鼓脹存在就等於板與橡膠已完全脫離"
+    ],
+    "answer": 1,
+    "solution": "受壓橡膠在自由邊緣本可側向鼓脹，外觀形狀不直接等於內部黏結狀況。照片與尺寸可成為可比的外觀資料；要推論內部脫層，仍應有其他證據。題目沒有荷重、材料及原狀數據，不能從一張照片宣告安全或失效。",
+    "explanation": "受壓橡膠在自由邊緣本可側向鼓脹，外觀形狀不直接等於內部黏結狀況。照片與尺寸可成為可比的外觀資料；要推論內部脫層，仍應有其他證據。題目沒有荷重、材料及原狀數據，不能從一張照片宣告安全或失效。",
+    "optionExplanations": [
+      "形狀類似無法逆算出橡膠壓力為零。",
+      "正確：描述可觀察結果，但不將其越級解讀為內部狀況。",
+      "外觀紀錄不足以否定內部缺陷。",
+      "自由側面正常也可能出現鼓脹。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：彈性體支承量測和巡查紀錄",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/052.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1252",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1252,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的局部滑移",
+    "question": "支承試驗循環後，頂、底兩剛板回到原水平位置。上橡膠面相對上板殘留 +2 mm，下橡膠面相對下板殘留 −1 mm（兩者都以同一全域正方向記錄）。在橡膠總厚 30 mm、初始剪切為零時，橡膠本身平均殘留工程剪應變為何？",
+    "options": [
+      "＋0.067",
+      "＋0.10",
+      "−0.10",
+      "＋0.033"
+    ],
+    "answer": 1,
+    "solution": "兩塊剛板已回到起始位置，故橡膠上下表面各自的全域殘留量就是其對板的殘留量。橡膠自身相對變形應是上面減下面，即 2－(−1)＝3 mm；再除橡膠總厚 30 mm，得正 0.10。",
+    "explanation": "兩塊剛板已回到起始位置，故橡膠上下表面各自的全域殘留量就是其對板的殘留量。橡膠自身相對變形應是上面減下面，即 2－(−1)＝3 mm；再除橡膠總厚 30 mm，得正 0.10。",
+    "optionExplanations": [
+      "只使用了上表面的殘留讀值。",
+      "正確：求上下橡膠面的差值，才是墊本身的剪切變形。",
+      "此值將上減下的取向弄反。",
+      "把兩個帶符號讀值直接相加而非求相對位移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：彈性體支承量測和巡查紀錄",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/052.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1253",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1253,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的操作狀態",
+    "question": "題定連廊承板與橡膠墊本身有剪切剛度，另並聯一組雙側導向擋塊：正向淨距 5 mm、負向淨距 2 mm。擋塊不受拉。以未受力位置為零，先試 +4 mm，再獨立試 −3 mm。哪項判讀正確？",
+    "options": [
+      "正向由橡膠墊，負向會另外由抵住的擋塊傳力",
+      "正向測試會接觸擋塊，負向不會",
+      "兩種都只有擋塊，橡膠墊不傳力",
+      "兩種都只有橡膠墊"
+    ],
+    "answer": 0,
+    "solution": "正向位移 4 mm 尚未吃完正側的 5 mm 淨距，擋塊不參與；負向位移幅值 3 mm 則大於負側淨距 2 mm，另一側擋塊已加入反力路徑。題定橡膠墊並聯，接觸後也不會從模型中憑空消失。",
+    "explanation": "正向位移 4 mm 尚未吃完正側的 5 mm 淨距，擋塊不參與；負向位移幅值 3 mm 則大於負側淨距 2 mm，另一側擋塊已加入反力路徑。題定橡膠墊並聯，接觸後也不會從模型中憑空消失。",
+    "optionExplanations": [
+      "正確：負向超過局部淨距，形成新增受力路徑。",
+      "把兩側不同的淨距對調了。",
+      "正向未接觸，且負向橡膠仍有反力。",
+      "負向已過其單側淨距。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：支承機制分類與設計手冊",
+        "url": "https://rosap.ntl.bts.gov/view/dot/42711"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1254",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1254,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的滑面定位",
+    "question": "連通廊底部為串聯的滑動面與橡膠墊。題定滑動面在試驗中持續滑動，剪力絕對值固定 12 kN；橡膠墊保持線性水平剛度 4 kN/mm，其他部位不變形。若同方向總位移從 9 增到 13 mm，新增 4 mm 主要去向何處？",
+    "options": [
+      "兩部件皆未變形，是豎向壓縮增加",
+      "全部新增在橡膠墊剪切",
+      "全部新增在滑面相對滑移",
+      "滑面與墊各新增 2 mm"
+    ],
+    "answer": 2,
+    "solution": "持續滑動時，題定串聯路徑剪力大小維持 12 kN，因此橡膠的可回復剪切位移始終為 12/4＝3 mm。總位移由 9 增至 13 mm，滑面位移由 6 增至 10 mm；兩段之間的差量全發生在滑面。",
+    "explanation": "持續滑動時，題定串聯路徑剪力大小維持 12 kN，因此橡膠的可回復剪切位移始終為 12/4＝3 mm。總位移由 9 增至 13 mm，滑面位移由 6 增至 10 mm；兩段之間的差量全發生在滑面。",
+    "optionExplanations": [
+      "已知變化方向為水平，位移須由串聯機構吸收。",
+      "橡膠增加 4 mm 會使串聯剪力增加，違反題設。",
+      "正確：固定剪力下橡膠變形不變，全部增量流向滑面。",
+      "橡膠剛度非零且力固定，不能又多走 2 mm。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：支承機制分類與設計手冊",
+        "url": "https://rosap.ntl.bts.gov/view/dot/42711"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1255",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1255,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的滑面起動",
+    "question": "在一位移控制試驗前，支承滑動面仍靜止，橡膠水平剛度為 2 kN/mm。儀器先量得已存在的剪切反力為 +4 kN（以施加方向記號）。若沿正向使力達 10 kN 才起滑，且起滑前新增位移只發生在橡膠，尚需增加多少位移？",
+    "options": [
+      "7 mm",
+      "2 mm",
+      "5 mm",
+      "3 mm"
+    ],
+    "answer": 3,
+    "solution": "起滑判準比較的是同方向總反力，橡膠在開始追加位移前已承傳 +4 kN。因此尚須增加 10－4＝6 kN；在題給線性區，以 6/2＝3 mm 換算。這比從無預剪切開始所需的 5 mm 小，兩者不可混淆。",
+    "explanation": "起滑判準比較的是同方向總反力，橡膠在開始追加位移前已承傳 +4 kN。因此尚須增加 10－4＝6 kN；在題給線性區，以 6/2＝3 mm 換算。這比從無預剪切開始所需的 5 mm 小，兩者不可混淆。",
+    "optionExplanations": [
+      "把同向預剪力加到目標門檻。",
+      "2 mm 是起始反力對應、而非需要再加的位移。",
+      "假定從零力起步，遺漏目前正向反力。",
+      "正確：以剩餘剪力需求除以橡膠剛度，得 3 mm。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：支承機制分類與設計手冊",
+        "url": "https://rosap.ntl.bts.gov/view/dot/42711"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1256",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1256,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的邊緣變位",
+    "question": "等厚橡膠墊沿寬度外側有三個相對位移讀值（頂板相對底板），左、中、右三點等距，分別為 +7、+4、+1 mm。若把這三點先用「均勻相對平移加上沿寬度呈線性變化」描述，哪個是正確的初步分解？",
+    "options": [
+      "均勻 +4 mm；線性部分為左 +3、中 0、右 −3 mm",
+      "均勻 +7 mm；線性部分為左 0、中 0、右 −6 mm",
+      "均勻 +4 mm；線性部分是一律 +3 mm",
+      "均勻 0 mm；線性部分必為左 +7、中 +7、右 +1 mm"
+    ],
+    "answer": 0,
+    "solution": "線性部分以寬度中點為零時，中心的讀數 +4 mm 正是均勻分量。各點減去這個分量後，得到左 +3、中 0、右 −3 mm，符合三點等距時一次分布的形狀。單憑三點分解不等同辨認出實際內部作用機制。",
+    "explanation": "線性部分以寬度中點為零時，中心的讀數 +4 mm 正是均勻分量。各點減去這個分量後，得到左 +3、中 0、右 −3 mm，符合三點等距時一次分布的形狀。單憑三點分解不等同辨認出實際內部作用機制。",
+    "optionExplanations": [
+      "正確：以中點為線性項零點，各點扣掉 +4 mm 得所列分量。",
+      "套回後中點成 +7 mm，與量測不符。",
+      "若三處同為 +3 mm，它仍是均勻而非寬度線性變化。",
+      "它也無法重現中點 +4 mm。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：彈性體支承量測和巡查紀錄",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/052.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1257",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1257,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的約束差異",
+    "question": "若教學試體採用有方向導向機構的支承，允許 x 向平移而限制 y 向平移；另經確認可在題定角度範圍內轉動。建模時哪種說法合理？",
+    "options": [
+      "會沿 x 滑，所以支承不能傳任意豎向壓力",
+      "y 的平移限制自動代表三個轉角全拘束",
+      "應按方向區分平移邊界，不能用轉角自由直接推論無水平反力",
+      "只要會轉動，就必在 x、y 均無水平反力"
+    ],
+    "answer": 2,
+    "solution": "平移和轉動是不同自由度；導向機構可以限制其中一個水平平移方向，同時保留另一方向平移與指定轉動。建模應逐一核對作用方向與支承機理。題目沒有要求將全部反力刪除，也沒有設定全部轉角都放開。",
+    "explanation": "平移和轉動是不同自由度；導向機構可以限制其中一個水平平移方向，同時保留另一方向平移與指定轉動。建模應逐一核對作用方向與支承機理。題目沒有要求將全部反力刪除，也沒有設定全部轉角都放開。",
+    "optionExplanations": [
+      "滑動面和承壓面可以共存。",
+      "限制一個平移方向不會自動鎖住三個轉角。",
+      "正確：應按自由度、方向與邊界機理分開設定。",
+      "轉動自由和兩向水平平移自由不等價。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：支承機制分類與設計手冊",
+        "url": "https://rosap.ntl.bts.gov/view/dot/42711"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1258",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1258,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性體支承的試驗記錄",
+    "question": "一組黏結橡膠支承有兩套水平試驗：甲固定 90 kN 壓力後水平循環，乙沒有施加豎向預壓且部分行程上板翹動。若要判斷甲乙水平力差異是否來自橡膠批次，哪個下一步具辨識力？",
+    "options": [
+      "控制相同豎向力、接觸邊界及位移歷程後再比較試體",
+      "把有翹動的位移全部歸類為橡膠剪切",
+      "直接以峰值力較大者判為較硬批次",
+      "將兩種工況的位移取最大值後直接比較"
+    ],
+    "answer": 0,
+    "solution": "兩試驗除了試體外，還同時改變了預壓與接觸狀態；翹動可能令位移量包含垂直及轉角影響。應控制試驗邊界與歷程後再比較水平力反應，並保留觀測以辨識接觸變化，才有可能將差異連回批次。",
+    "explanation": "兩試驗除了試體外，還同時改變了預壓與接觸狀態；翹動可能令位移量包含垂直及轉角影響。應控制試驗邊界與歷程後再比較水平力反應，並保留觀測以辨識接觸變化，才有可能將差異連回批次。",
+    "optionExplanations": [
+      "正確：使接觸、預壓與路徑可比較，再討論材料差異。",
+      "翹動不等同橡膠均勻水平剪切。",
+      "峰力混了預壓和接觸差異，不能直接歸因。",
+      "只選最大值無法排除測試邊界的混雜。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：彈性體層剪切、壓縮與轉動（橋梁設計案例，作力學延伸）",
+        "url": "https://www.fhwa.dot.gov/Bridge/lrfd/pscus06.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ];
