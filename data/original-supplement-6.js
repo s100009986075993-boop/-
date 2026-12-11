@@ -7399,5 +7399,3717 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9641) for (co
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2732",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2732,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板選型、肋向及端封查驗",
+    "question": "垂直外屏用單面抗 UV 的中空 PC 板，收料辨識已根據原廠板邊印字完成。安裝時該面朝哪邊？",
+    "options": [
+      "朝內保護印字",
+      "依成品透明度任意定向",
+      "朝核准的室外曝日側",
+      "交錯內外以分散曝曬"
+    ],
+    "answer": 2,
+    "solution": "單面抗紫外線板的功能層有指定方向，板邊標記是原廠供定位用的證據。垂直外屏應將已核對的抗紫外線面朝外，不能以透明程度或面板顏色來判斷；也不應把單面處理誤作兩面都可任意使用。",
+    "explanation": "單面抗紫外線板的功能層有指定方向，板邊標記是原廠供定位用的證據。垂直外屏應將已核對的抗紫外線面朝外，不能以透明程度或面板顏色來判斷；也不應把單面處理誤作兩面都可任意使用。",
+    "optionExplanations": [
+      "將功能面背對曝候側",
+      "肉眼透明不代表耐候面",
+      "正確：依原廠功能面佈置",
+      "仍有一部分板會反向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 多壁聚碳酸酯板原廠技術手冊，安裝、截面及封口",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2733",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2733,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板選型、肋向及端封查驗",
+    "question": "某外屏來貨改為雙面抗 UV 多壁 PC 板，供應商說此後不必分辨板格肋的方向。說法何處不妥？",
+    "options": [
+      "表面抗 UV 定向與板格肋排凝結水是不同查驗",
+      "透明板不會有水汽進入空腔",
+      "橫肋更容易沿重力出水",
+      "雙面 UV 也必須只認外側印字才能工作"
+    ],
+    "answer": 0,
+    "solution": "雙面抗紫外線主要解除因耐候面而來的表裏方向限制，並不改變多壁板內的空腔走向。外屏仍須按指定方向讓肋腔能向下排水，不能以面材兩面都耐曝曬作為懸置水平空腔的理由。",
+    "explanation": "雙面抗紫外線主要解除因耐候面而來的表裏方向限制，並不改變多壁板內的空腔走向。外屏仍須按指定方向讓肋腔能向下排水，不能以面材兩面都耐曝曬作為懸置水平空腔的理由。",
+    "optionExplanations": [
+      "正確：正確分清兩個方向的功能",
+      "原廠說空腔仍可能有凝結",
+      "水平腔不提供沿腔重力坡度",
+      "題設已核准雙面保護"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 多壁聚碳酸酯板原廠技術手冊，安裝、截面及封口",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2734",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2734,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板選型、肋向及端封查驗",
+    "question": "外屏採指定外側抗 UV、內側單面 no-drop 的中空板。兩面都透明，交底只標「抗結露」不標方向。應如何改？",
+    "options": [
+      "同一片各側同樣有 no-drop",
+      "將兩面磨成同樣粗細即可",
+      "標明抗 UV 面朝外而水膜展延面按原廠朝內",
+      "no-drop 功能層必朝陽"
+    ],
+    "answer": 2,
+    "solution": "兩種層所針對的界面不同：耐候層位於曝日側，指定防滴面在室內側使水較易展開成膜。應把板號和朝向註記在圖與驗收表，避免用同透明外觀推論兩種表面功能可以對換。",
+    "explanation": "兩種層所針對的界面不同：耐候層位於曝日側，指定防滴面在室內側使水較易展開成膜。應把板號和朝向註記在圖與驗收表，避免用同透明外觀推論兩種表面功能可以對換。",
+    "optionExplanations": [
+      "忽略產品為單面防滴",
+      "打磨可能破壞面層功能",
+      "正確：兩層作用與方向都正確",
+      "把防滴面放錯側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon Multi UV no drop 原廠功能面與材料說明",
+        "url": "https://www.exolongroup.com/en/72/Multi-UV-no-drop.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2735",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2735,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板選型、肋向及端封查驗",
+    "question": "指定 no-drop 多壁 PC 板的功能面方向裝對，完工首日仍不容易形成連續水膜。原廠資料另提功能面的暫時保護處理，應查什麼？",
+    "options": [
+      "把整片板反面朝內",
+      "用任意強溶劑把面板處理掉",
+      "一律將 no-drop 功能層磨掉",
+      "核對原廠所述保護層是否已清除並完成啟用狀態"
+    ],
+    "answer": 3,
+    "solution": "有些防滴面出廠另覆可去除的暫時保護，原廠說明在它完全去除後水膜作用才會充分表現。功能朝向已對仍未完全表現時，應依核准資料驗證該面是否就緒，不宜翻面或以磨削、任意溶劑作處置。",
+    "explanation": "有些防滴面出廠另覆可去除的暫時保護，原廠說明在它完全去除後水膜作用才會充分表現。功能朝向已對仍未完全表現時，應依核准資料驗證該面是否就緒，不宜翻面或以磨削、任意溶劑作處置。",
+    "optionExplanations": [
+      "反向與核准功能方向相反",
+      "不相容處理有損傷風險",
+      "永久功能層不應去除",
+      "正確：查使用初期特有的啟用條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 多壁聚碳酸酯板原廠技術手冊，安裝、截面及封口",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2736",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2736,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板選型、肋向及端封查驗",
+    "question": "PC 多壁板暫存出廠端口有一條保護膠帶。工班以「工廠已封好」為由保留原端口包裝，未依核准圖改裝正式端封。哪項判定正確？",
+    "options": [
+      "原廠包裝等於永久防候",
+      "只要包裝沒有裂就可視為通氣帶",
+      "把工地標籤當成新的端口膠帶",
+      "運輸封帶要與服役端封分開，按核准配置更換"
+    ],
+    "answer": 3,
+    "solution": "出廠端口保護帶用於運輸及堆放時避免空腔進灰，不表示滿足竣工後的排潮與耐候條件。裝設階段須依所選系統改用適合的上端及下端配套，不能憑原封未破或紙標仍在就算完成工序。",
+    "explanation": "出廠端口保護帶用於運輸及堆放時避免空腔進灰，不表示滿足竣工後的排潮與耐候條件。裝設階段須依所選系統改用適合的上端及下端配套，不能憑原封未破或紙標仍在就算完成工序。",
+    "optionExplanations": [
+      "用途與耐候責任不同",
+      "未破不表示具指定透氣功能",
+      "工地標籤未具性能依據",
+      "正確：區分暫存配件與長期構造"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 多壁聚碳酸酯板原廠技術手冊，安裝、截面及封口",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2737",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2737,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板選型、肋向及端封查驗",
+    "question": "垂直中空 PC 外屏圖採頂端實封帶、底端透氣防塵膠帶。材料工班認為都用實封更防水。應回覆什麼？",
+    "options": [
+      "實封防水層愈多必愈好",
+      "保持兩端不同指定膠帶，下端仍需處理腔內凝結水",
+      "改成兩端都不封便等效",
+      "只要兩膠帶顏色相同即可"
+    ],
+    "answer": 1,
+    "solution": "上端連續封口偏重阻止外界顆粒和水進入；設計的底端防塵透氣帶則保留水氣交換及凝結水處理條件。全部實封會改變底端機制而未消除水汽來源，應依核准端帶配套及端框保護查驗。",
+    "explanation": "上端連續封口偏重阻止外界顆粒和水進入；設計的底端防塵透氣帶則保留水氣交換及凝結水處理條件。全部實封會改變底端機制而未消除水汽來源，應依核准端帶配套及端框保護查驗。",
+    "optionExplanations": [
+      "封死可破壞底端排濕",
+      "正確：符合上、下端分工",
+      "開放並未防止髒物或昆蟲",
+      "色彩不是透氣孔隙證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Palram SUNLITE 原廠中空板端封、孔位與安裝資料",
+        "url": "https://www.palram.com/us/product/sunlite-polycarbonate-multi-wall/?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2738",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2738,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板選型、肋向及端封查驗",
+    "question": "多壁 PC 下端採核准可透氣端帶，試裝時塞入收口型材刮破一角，完工後外面會看不見。怎麼驗收？",
+    "options": [
+      "把端框加厚即可不恢復端帶",
+      "在遮蔽前依原廠更換受損端帶並檢查型材能完整覆護",
+      "用螺絲補鎖到破口即等效",
+      "看不見的破口可放行"
+    ],
+    "answer": 1,
+    "solution": "端帶還在型材內發揮作用，遭刮裂可能讓雜質由破口進腔，不會因外部看不到就恢復。應退回遮蔽前查驗，依原廠方式更換受損帶並確認端型材覆蓋適當，同時不把指定的透氣機制一起取消。",
+    "explanation": "端帶還在型材內發揮作用，遭刮裂可能讓雜質由破口進腔，不會因外部看不到就恢復。應退回遮蔽前查驗，依原廠方式更換受損帶並確認端型材覆蓋適當，同時不把指定的透氣機制一起取消。",
+    "optionExplanations": [
+      "只加型材不補破口",
+      "正確：處理現狀及預防再次刮傷",
+      "螺絲不能恢復帶完整",
+      "視線遮蔽不會修復破面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 多壁聚碳酸酯板原廠技術手冊，安裝、截面及封口",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2739",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2739,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板選型、肋向及端封查驗",
+    "question": "中空 PC 板的縱裁邊有尖角，在試貼端帶時容易被割破。哪個處置最符合製造商的品質重點？",
+    "options": [
+      "乾脆留在下一工序處理",
+      "只將尖角轉到背側即可",
+      "以膠帶越厚就越不用管板角",
+      "貼端帶前核對板邊已依核准工法整理平滑"
+    ],
+    "answer": 3,
+    "solution": "板邊的尖角容易刺破或造成端帶黏合不完整，之後即使帶面平順也難辨背後傷口。原廠要求在貼正式端帶前整理板邊，並在型材就位時查帶的保護；不應單用標稱厚度或改位置當作消除尖角的替代方法。",
+    "explanation": "板邊的尖角容易刺破或造成端帶黏合不完整，之後即使帶面平順也難辨背後傷口。原廠要求在貼正式端帶前整理板邊，並在型材就位時查帶的保護；不應單用標稱厚度或改位置當作消除尖角的替代方法。",
+    "optionExplanations": [
+      "遮蔽後更不易處理",
+      "轉向未排除刺破",
+      "帶厚不能抵銷尖角",
+      "正確：按對應時點驗板邊品質"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 多壁聚碳酸酯板原廠技術手冊，安裝、截面及封口",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2740",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2740,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板選型、肋向及端封查驗",
+    "question": "一片原做室內恆溫區、無預期明顯溫差的水平肋 PC 隔片改到室外直立屏風。設計覆核首先分辨哪點？",
+    "options": [
+      "內區可能使用的水平布置不等於適合外屏，重查重力排水肋向",
+      "外側溫度有差時更不需排凝水",
+      "原版室內用過即能全案通用",
+      "可用深色板讓水跡看不見"
+    ],
+    "answer": 0,
+    "solution": "原廠說在無明顯溫差的室內條件下有不同安裝例外，不能將該例外擴到室外。若改為直立外屏，板腔可能受溫濕差影響而凝水，應重查肋格是否可順重力通往核准端部。",
+    "explanation": "原廠說在無明顯溫差的室內條件下有不同安裝例外，不能將該例外擴到室外。若改為直立外屏，板腔可能受溫濕差影響而凝水，應重查肋格是否可順重力通往核准端部。",
+    "optionExplanations": [
+      "正確：正確區分室內例外及新環境",
+      "外側溫差更可能需查排潮",
+      "僅證明原處可用",
+      "外觀遮住不修水路"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 多壁聚碳酸酯板原廠技術手冊，安裝、截面及封口",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2741",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2741,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板選型、肋向及端封查驗",
+    "question": "題設多壁 PC 長 2.8 m，製造商線膨脹係數 0.065 mm/(m·K)。用於受熱最大增溫 30 K 的假設尺寸核對，估計全長自由伸長多少？",
+    "options": [
+      "2.80 mm",
+      "0.546 mm",
+      "5.46 mm",
+      "54.6 mm"
+    ],
+    "answer": 2,
+    "solution": "係數已按每公尺、每開爾文會改變多少毫米表示，因此二點八乘三十再乘零點零六五等於五點四六毫米。這是板自身的總自由伸長，不是已分配到某一邊的框內縫量，還須使用核准構造計畫檢查約束。",
+    "explanation": "係數已按每公尺、每開爾文會改變多少毫米表示，因此二點八乘三十再乘零點零六五等於五點四六毫米。這是板自身的總自由伸長，不是已分配到某一邊的框內縫量，還須使用核准構造計畫檢查約束。",
+    "optionExplanations": [
+      "只是原板公尺數",
+      "計算少了一個十倍",
+      "正確：正確用係數乘原長與溫差",
+      "計算多了一個十倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 原廠技術手冊，展縮量及槽端容納要求",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf#page=47"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2742",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2742,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板選型、肋向及端封查驗",
+    "question": "同一片垂直中空板在 18°C 裝設，估最高 48°C、最低 −2°C。本案以裝設長度 2.0 m 與 0.065 mm/(m·K) 估自由變位；向熱伸長與向冷收縮各多少？",
+    "options": [
+      "熱 2.60 mm、冷 3.90 mm",
+      "熱 3.90 mm、冷 2.60 mm",
+      "兩向均為 6.50 mm",
+      "熱 6.50 mm、冷 0 mm"
+    ],
+    "answer": 1,
+    "solution": "以施工當時作為基準，升溫三十度及降溫二十度是兩個不同的偏移。每度的全長變化為零點一三毫米，分別乘三十和二十得到三點九零及二點六零；整個高低跨度的總差不應同時填為熱、冷各方向位移。",
+    "explanation": "以施工當時作為基準，升溫三十度及降溫二十度是兩個不同的偏移。每度的全長變化為零點一三毫米，分別乘三十和二十得到三點九零及二點六零；整個高低跨度的總差不應同時填為熱、冷各方向位移。",
+    "optionExplanations": [
+      "兩方向算反",
+      "正確：依安裝基準分別取差",
+      "總幅不能用於每個方向",
+      "全幅與向冷位移皆判錯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 原廠技術手冊，展縮量及槽端容納要求",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf#page=47"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2743",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2743,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板選型、肋向及端封查驗",
+    "question": "多壁 PC 夾框樣板在室溫時置入深度合格，但板端已頂死槽底。該處屬本案需保留熱伸縮的滑移端。正確判定？",
+    "options": [
+      "貼同色裝飾蓋便可",
+      "插得深越不會受熱損傷",
+      "同時核對置入量和向熱留空，不能用加深置入抵銷零空間",
+      "因已有置入深度，所以不用留間隙"
+    ],
+    "answer": 2,
+    "solution": "槽端置入量主要維持板邊被扣持，槽底留空則讓板升溫能按計畫移動。已頂死的部位不會因本來插得更深而多出熱隙；需要同看核准夾持和端部間隙，避免把兩個不同方向的需求互相抵銷。",
+    "explanation": "槽端置入量主要維持板邊被扣持，槽底留空則讓板升溫能按計畫移動。已頂死的部位不會因本來插得更深而多出熱隙；需要同看核准夾持和端部間隙，避免把兩個不同方向的需求互相抵銷。",
+    "optionExplanations": [
+      "外蓋不增加槽內空間",
+      "頂死仍可能限制膨脹",
+      "正確：同時管制扣持與滑移",
+      "把兩個不同要求混用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 原廠技術手冊，展縮量及槽端容納要求",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf#page=47"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2744",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2744,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板選型、肋向及端封查驗",
+    "question": "中空 PC 屏板型錄只寫表面淡白，卻有同色導光及多種中空肋格結構。安裝放樣可否靠顏色當剖面型號？",
+    "options": [
+      "只量一片是否透光即可",
+      "不行，按厚度和肋格結構對照板件品號與適用框型",
+      "同色就表示每個空腔尺寸相同",
+      "改照照片像素粗估即可"
+    ],
+    "answer": 1,
+    "solution": "多壁 PC 系列可在相近顏色中提供不同層數、肋距或厚度，這些尺寸會影響端口帶的配合與槽內扣持。應將實際截面與核准的板件及型材圖連起來，不能從透光顏色相同推回結構截面相同。",
+    "explanation": "多壁 PC 系列可在相近顏色中提供不同層數、肋距或厚度，這些尺寸會影響端口帶的配合與槽內扣持。應將實際截面與核准的板件及型材圖連起來，不能從透光顏色相同推回結構截面相同。",
+    "optionExplanations": [
+      "透光不是槽框配套資料",
+      "正確：以實際截面與品號核對",
+      "顏色與腔格不同",
+      "照片不足以證明加工尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon 產品技術總表：多壁板型、厚度及肋距",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/240101_overview_en.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2745",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2745,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板選型、肋向及端封查驗",
+    "question": "多壁 PC 已貼端封，頂端和底端也都套了金屬型材，但安裝檢查只留兩張從正面的照片，不能辨認封條與底部功能。應追加什麼？",
+    "options": [
+      "從另棟拷貝同材料照片",
+      "提高照片飽和度",
+      "按板號留下兩端部配套與安裝前帶別的辨識資料",
+      "把整個下框油漆起來"
+    ],
+    "answer": 2,
+    "solution": "完工外觀照片常不顯示被端框蓋住的封帶種類，沒辦法證明同一面板的上封及下端排潮安排都有完成。應在封閉前保留有板號的截面或端口近照，並與安裝位置相對應，不以其他位置的外觀佐證。",
+    "explanation": "完工外觀照片常不顯示被端框蓋住的封帶種類，沒辦法證明同一面板的上封及下端排潮安排都有完成。應在封閉前保留有板號的截面或端口近照，並與安裝位置相對應，不以其他位置的外觀佐證。",
+    "optionExplanations": [
+      "他處配件不能證明本位置",
+      "照片色彩不能揭露隱蔽構造",
+      "正確：紀錄應可追到實際面板及端部",
+      "塗裝會增加遮蔽"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 多壁聚碳酸酯板原廠技術手冊，安裝、截面及封口",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2746",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2746,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板夾框與加工查驗",
+    "question": "多壁 PC 立面板縱切後，夾持區外緣有一段只有上下薄面皮、沒有完整封閉肋格。承托咬入應從哪條基準核對？",
+    "options": [
+      "從第一條完整封閉肋的位置核對有效槽深",
+      "自尖角保護膜邊開始量",
+      "把整個薄面片懸空邊都計入",
+      "由型材最外側裝飾線量"
+    ],
+    "answer": 0,
+    "solution": "縱切後留在第一完整肋外的部分可能只剩伸出的薄面皮。原廠指出這一段雖占槽深，卻不應被視為有效夾持區；因此要由第一封閉肋判斷板邊在槽內的有效承托，而不由切邊總長直接計。",
+    "explanation": "縱切後留在第一完整肋外的部分可能只剩伸出的薄面皮。原廠指出這一段雖占槽深，卻不應被視為有效夾持區；因此要由第一封閉肋判斷板邊在槽內的有效承托，而不由切邊總長直接計。",
+    "optionExplanations": [
+      "正確：扣除無有效肋的外段",
+      "保護膜不表示肋位置",
+      "會高估板邊受托尺寸",
+      "裝飾線不是板材承托基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 多壁聚碳酸酯板原廠技術手冊，安裝、截面及封口",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2747",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2747,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板夾框與加工查驗",
+    "question": "多壁 PC 外屏樣板在安裝溫度時，已量得可承托有效咬入 23 mm。題設冷縮後全部由本端退出 4 mm，冷端要求至少仍保有 20 mm，結果？",
+    "options": [
+      "冷端 19 mm，合格",
+      "冷端 19 mm，不足 1 mm",
+      "冷端 23 mm，合格",
+      "冷端 27 mm，合格"
+    ],
+    "answer": 1,
+    "solution": "題設已將該片的冷縮移動量全部分配在本端，則這一端剩餘的有效咬入是二十三減四等於十九毫米。比較二十毫米下限仍少一毫米；不能用裝設時合格直接代表最低溫度時也有足夠承托。",
+    "explanation": "題設已將該片的冷縮移動量全部分配在本端，則這一端剩餘的有效咬入是二十三減四等於十九毫米。比較二十毫米下限仍少一毫米；不能用裝設時合格直接代表最低溫度時也有足夠承托。",
+    "optionExplanations": [
+      "算出十九但與二十下限判錯",
+      "正確：須驗低溫仍留有有效咬入",
+      "未扣除冷縮退出量",
+      "將冷縮退出誤當深入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 原廠技術手冊，展縮量及槽端容納要求",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf#page=47"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2748",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2748,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板夾框與加工查驗",
+    "question": "多壁 PC 夾框樣板上口膠條在固定後擠出槽外，工班說壓得愈緊必然愈密。依原廠說明，宜先查什麼？",
+    "options": [
+      "依規格確認膠條接觸壓力均勻且沒有過壓移位",
+      "膠條露越多水越不會進",
+      "只把凸出的膠條剪平",
+      "所有螺絲再轉緊到最大"
+    ],
+    "answer": 0,
+    "solution": "夾壓力要由型材經由彈性墊條均勻傳給板材。過壓可能使較軟膠條鼓出甚至離開設計位置，反而不易維持原先密封。應按配套工法檢核壓力控制及墊條就位，而不是以露出長短代替驗收。",
+    "explanation": "夾壓力要由型材經由彈性墊條均勻傳給板材。過壓可能使較軟膠條鼓出甚至離開設計位置，反而不易維持原先密封。應按配套工法檢核壓力控制及墊條就位，而不是以露出長短代替驗收。",
+    "optionExplanations": [
+      "正確：針對原廠密封機制",
+      "擠出是過壓徵象而非密封證明",
+      "剪平未恢復密封位置",
+      "任意加壓可能更擠出"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 多壁聚碳酸酯板原廠技術手冊，安裝、截面及封口",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2749",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2749,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板夾框與加工查驗",
+    "question": "多壁 PC 用型材詳圖畫有在固定件中的限距環。施工員稱此環用來填住所有板端膨脹空間，打算把其餘槽隙封掉。何項查法？",
+    "options": [
+      "限距環與板端預留是一件事",
+      "分清限距環控制夾壓行程，板端滑移空間另查",
+      "用一層外漆代替全部間距",
+      "限距環應改成裝飾面"
+    ],
+    "answer": 1,
+    "solution": "限距環讓夾件以受控距離組合，從而限制墊條和板材所承受的壓力；它不是拿來堵住板端熱滑移位置的材料。檢查需同時對照組件各自所在的方向和型材剖面，不能因看見有圓環就省略端部間隙。",
+    "explanation": "限距環讓夾件以受控距離組合，從而限制墊條和板材所承受的壓力；它不是拿來堵住板端熱滑移位置的材料。檢查需同時對照組件各自所在的方向和型材剖面，不能因看見有圓環就省略端部間隙。",
+    "optionExplanations": [
+      "把不同尺寸方向混為一談",
+      "正確：分清夾壓控制和溫度空間",
+      "漆無法當工廠限距件",
+      "挪到外飾面失去位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 多壁聚碳酸酯板原廠技術手冊，安裝、截面及封口",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2750",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2750,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板夾框與加工查驗",
+    "question": "多壁 PC 屏固在相鄰兩種框料，一種為易滑移，另一種被額外跨縫膠黏死。供應商說鋁條也會熱伸縮，兩者必同量移動。工程核對？",
+    "options": [
+      "須考量板與框膨脹特性差異，查未獲核准的固定約束",
+      "只量面板裸色不用查邊框",
+      "所有材料有同一線膨脹係數",
+      "金屬膨脹一定是 PC 的兩倍"
+    ],
+    "answer": 0,
+    "solution": "原廠提醒多壁聚碳酸酯的線膨脹大於常用框料，而且成套約束方法會決定相對移動。鋁框本身會熱脹不代表能與板在跨縫硬黏後完全同動，應對照原核准滑移機構和實際膠線位置。",
+    "explanation": "原廠提醒多壁聚碳酸酯的線膨脹大於常用框料，而且成套約束方法會決定相對移動。鋁框本身會熱脹不代表能與板在跨縫硬黏後完全同動，應對照原核准滑移機構和實際膠線位置。",
+    "optionExplanations": [
+      "正確：核對相對移動與接頭約束",
+      "色澤不提供伸縮界面資料",
+      "各材料係數不同",
+      "題干不支持且方向未必對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 原廠技術手冊，展縮量及槽端容納要求",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf#page=47"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2751",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2751,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板夾框與加工查驗",
+    "question": "外屏 PC 的核准工法使用比桿徑大的預留孔讓板材位移，搬運後有一處用相同桿徑緊密鑽孔。要驗哪項？",
+    "options": [
+      "拋光螺絲帽讓外觀一致",
+      "只要固定件穿得過就沒差",
+      "以加長螺桿維持孔徑即可",
+      "確認孔徑與相容配套按核准留滑移空間，不拿普通等徑孔代用"
+    ],
+    "answer": 3,
+    "solution": "指定的孔不只讓固定件可插入，也作為板材隨溫度移動所需的孔內餘量。等桿徑孔即使能組裝，仍可能把原需滑移的點固定死；應核對核准孔徑、緊固構造和實際加工狀態。",
+    "explanation": "指定的孔不只讓固定件可插入，也作為板材隨溫度移動所需的孔內餘量。等桿徑孔即使能組裝，仍可能把原需滑移的點固定死；應核對核准孔徑、緊固構造和實際加工狀態。",
+    "optionExplanations": [
+      "螺絲外觀不是孔徑",
+      "只查能否插入",
+      "螺桿長短不增孔間隙",
+      "正確：符合此接點的雙重需求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Palram SUNLITE 原廠中空板端封、孔位與安裝資料",
+        "url": "https://www.palram.com/us/product/sunlite-polycarbonate-multi-wall/?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2752",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2752,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板夾框與加工查驗",
+    "question": "某板扣接原廠只准用於平板，以使配套墊件貼好。設計改將它用在冷彎立面曲板上，且保持同孔徑。怎樣評估？",
+    "options": [
+      "只查曲面透光率",
+      "孔徑未改就必符合",
+      "查固定件有無在該曲面適用的原廠證據，不以平板配置代替",
+      "以薄霧膜蓋住一圈即可"
+    ],
+    "answer": 2,
+    "solution": "原廠特定板扣靠配套墊件貼在指定表面，曲面可能使接觸幾何及密封狀態改變。孔徑正確仍不足以證明平板用附件在曲板也能保持有效接觸；應檢討核准圖另有何種適合安裝作法。",
+    "explanation": "原廠特定板扣靠配套墊件貼在指定表面，曲面可能使接觸幾何及密封狀態改變。孔徑正確仍不足以證明平板用附件在曲板也能保持有效接觸；應檢討核准圖另有何種適合安裝作法。",
+    "optionExplanations": [
+      "透光率不驗固定點密封",
+      "孔徑只是單一尺寸",
+      "正確：對照附件使用面的條件",
+      "罩膜不能等同原廠接點配套"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 多壁聚碳酸酯板原廠技術手冊，安裝、截面及封口",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2753",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2753,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板夾框與加工查驗",
+    "question": "PC 外屏完工清潔計畫指定一款清潔品標為「可清潔一般聚碳酸酯」，但沒有寫適合原廠抗 UV 面。如何回覆？",
+    "options": [
+      "一般 PC 可用便涵蓋每一表面功能層",
+      "直接看用量越少便一律安全",
+      "尚應查該製品耐候面相容性及原廠允許清潔方式",
+      "只看清潔品顏色是否透明"
+    ],
+    "answer": 2,
+    "solution": "原廠提醒適用於普通聚碳酸酯的清潔成分也未必適合特定耐候功能面。維護交接要對照實際板件型式及其表層核對相容性，並用允許的方法清理；透明或少量都不是不傷害塗層的證據。",
+    "explanation": "原廠提醒適用於普通聚碳酸酯的清潔成分也未必適合特定耐候功能面。維護交接要對照實際板件型式及其表層核對相容性，並用允許的方法清理；透明或少量都不是不傷害塗層的證據。",
+    "optionExplanations": [
+      "基材相容不一定包括功能面",
+      "少量仍可能傷害表層",
+      "正確：逐層核對清潔限制",
+      "外觀顏色無法判斷相容性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 原廠技術手冊，凝結、肋向及清潔",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf#page=63"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2754",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2754,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板夾框與加工查驗",
+    "question": "中空 PC 板周邊的某柔性墊條造型和核准件相同，但原料含增塑 PVC。未記錄其對原廠板的相容性。驗收應如何？",
+    "options": [
+      "核對原廠禁忌與實際材料，而不是只量槽口配合",
+      "為保護板子把墊條移到所有接點之外",
+      "有同截面就能接受",
+      "凡是軟料都相容"
+    ],
+    "answer": 0,
+    "solution": "夾框墊條除了形狀需吻合，也與聚碳酸酯長期接觸。製造商指出不相容材料可能引起細裂，特別列出增塑聚氯乙烯等不宜接觸的材料；不能僅憑能嵌入型槽就認定相容及有效密封。",
+    "explanation": "夾框墊條除了形狀需吻合，也與聚碳酸酯長期接觸。製造商指出不相容材料可能引起細裂，特別列出增塑聚氯乙烯等不宜接觸的材料；不能僅憑能嵌入型槽就認定相容及有效密封。",
+    "optionExplanations": [
+      "正確：同時檢查幾何與材料禁忌",
+      "任意移除會改掉核准密封",
+      "外形相同不能證明耐接觸",
+      "軟硬不是相容判準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 原廠技術手冊，配套材料的化學相容性",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf#page=38"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2755",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2755,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板夾框與加工查驗",
+    "question": "多壁 PC 外屏接縫已做相容性樣本。另一工種將含強溶劑的材料在旁施工，雖未滴在板面，但靠近未封端孔。監造應怎麼看？",
+    "options": [
+      "連續以油漆遮過端孔即止",
+      "液體沒碰到便沒有問題",
+      "只要屋面不存在就不用怕",
+      "應評估不相容蒸氣進空腔的途徑與原廠隔離條件"
+    ],
+    "answer": 3,
+    "solution": "原廠兼顧直接接觸及不相容蒸氣進入多壁空腔的影響，是否滴在板表面不是唯一判斷。應在飾面工項並行前核對產品材料、時點和端部保護，避免核准封填之外的材料從空腔界面造成應力裂紋。",
+    "explanation": "原廠兼顧直接接觸及不相容蒸氣進入多壁空腔的影響，是否滴在板表面不是唯一判斷。應在飾面工項並行前核對產品材料、時點和端部保護，避免核准封填之外的材料從空腔界面造成應力裂紋。",
+    "optionExplanations": [
+      "任意封孔可能影響端部排氣",
+      "忽略逸散蒸氣的情境",
+      "安裝方向不排除曝露",
+      "正確：針對鄰近工序與空腔防護"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 原廠技術手冊，配套材料的化學相容性",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf#page=38"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2756",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2756,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板夾框與加工查驗",
+    "question": "外屏多壁 PC 的出廠表面保護薄膜上有印字，工班想用普通刀沿面板划開薄膜，直接切在抗 UV 功能面上。檢查應如何交代？",
+    "options": [
+      "越淺的刮痕都無需管制",
+      "先在表面用粗砂面畫切線",
+      "功能面下方有墨字因此不會傷",
+      "禁止把鋒利工具直接在板面切保護膜，按原廠允許方式拆膜"
+    ],
+    "answer": 3,
+    "solution": "表面的防護薄膜用於搬運與裝配，不代表在其上直接落刀不會傷到薄膜下的功能面。原廠明確提醒不能用銳具直接在板上切膜，查驗要防止清除包裝的工序反而把已核准色面或耐候面刮傷。",
+    "explanation": "表面的防護薄膜用於搬運與裝配，不代表在其上直接落刀不會傷到薄膜下的功能面。原廠明確提醒不能用銳具直接在板上切膜，查驗要防止清除包裝的工序反而把已核准色面或耐候面刮傷。",
+    "optionExplanations": [
+      "傷痕深淺不是可擅切的理由",
+      "粗砂會另造成表面傷害",
+      "印字不提供抗刮隔檔",
+      "正確：符合避免板面刀傷的要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 多壁聚碳酸酯板原廠技術手冊，安裝、截面及封口",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2757",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2757,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板夾框與加工查驗",
+    "question": "多壁 PC 室內側表面出現霧狀水氣，外側沒有雨，工班直接宣告「下端封口一定漏雨」。如何追查較準確？",
+    "options": [
+      "沒有下雨也必須只查外側孔",
+      "先區分室內表面結露與腔內積水的位置和工況再判",
+      "立即把全部通氣端封死",
+      "用外側表面光澤判定"
+    ],
+    "answer": 1,
+    "solution": "室內面溫度偏低時可以在面上凝水，板腔也可能有另一種內部凝結。應先辨明水出現在哪一側或哪個腔格，配合當時溫濕及端封狀態追查；不能從霧氣一項現象就判定外側雨水穿透。",
+    "explanation": "室內面溫度偏低時可以在面上凝水，板腔也可能有另一種內部凝結。應先辨明水出現在哪一側或哪個腔格，配合當時溫濕及端封狀態追查；不能從霧氣一項現象就判定外側雨水穿透。",
+    "optionExplanations": [
+      "忽略室內表面成因",
+      "正確：先辨位置與使用工況",
+      "封死可能妨礙腔內水氣排出",
+      "光澤不能辨水分位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 原廠技術手冊，凝結、肋向及清潔",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf#page=63"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2758",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2758,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板夾框與加工查驗",
+    "question": "多壁 PC 擬作一面冷彎透光牆，某型產品原廠給許用最小冷彎半徑。本案型材圖的半徑比核准值更小，單片樣板仍能勉強推入。能否放行？",
+    "options": [
+      "只驗板厚名義值就可",
+      "推入等同符合耐久及型式",
+      "增加幾片墊條就不用查彎曲",
+      "不能，以原廠該型半徑和肋向要求核對，不靠勉強裝入"
+    ],
+    "answer": 3,
+    "solution": "原廠最小彎曲半徑因板型而定，用以限制板內產生的過大應力。某片材能臨時被推進型槽，不能證明長期配置與冷彎肋向符合產品條件；應要求按核准半徑和系統資料調整設計，而非接受硬彎。",
+    "explanation": "原廠最小彎曲半徑因板型而定，用以限制板內產生的過大應力。某片材能臨時被推進型槽，不能證明長期配置與冷彎肋向符合產品條件；應要求按核准半徑和系統資料調整設計，而非接受硬彎。",
+    "optionExplanations": [
+      "厚度不能單獨證明冷彎適用",
+      "把可裝當成符合條件",
+      "墊條不調整曲率門檻",
+      "正確：遵守產品半徑及肋向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 多壁聚碳酸酯板原廠技術手冊，安裝、截面及封口",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2759",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2759,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多壁聚碳酸酯壁板夾框與加工查驗",
+    "question": "多壁 PC 加工完畢後立刻準備封端，透過面板已看到一串鋸屑留在孔腔。現場望以深色端型材遮邊。哪一處理適當？",
+    "options": [
+      "在正式封端前按配套方法查清內腔切屑並保留可辨識紀錄",
+      "用螺釘堵住開口以免看見",
+      "允許留屑，只要正面不易看",
+      "把端框換成不透明可處置"
+    ],
+    "answer": 0,
+    "solution": "切屑若在封端時已進入空腔，完工後容易被困住並影響外觀；有些外來金屬屑還可能留下污斑。應在通道仍可接近時按原廠指引清潔與查驗，不是用深色配件把加工遺留物藏在成品內。",
+    "explanation": "切屑若在封端時已進入空腔，完工後容易被困住並影響外觀；有些外來金屬屑還可能留下污斑。應在通道仍可接近時按原廠指引清潔與查驗，不是用深色配件把加工遺留物藏在成品內。",
+    "optionExplanations": [
+      "正確：趁未封閉時處理並確認",
+      "封堵不清除孔腔中的切屑",
+      "外觀認知不能消除雜屑",
+      "不透明端件只是遮住位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Exolon multi UV 多壁聚碳酸酯板原廠技術手冊，安裝、截面及封口",
+        "url": "https://www.exolongroup.com/index.php/fuseaction/download/lrn_file/mf0340_e_230602.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2196",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2196,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "串級熱泵的兩個冷媒迴路",
+    "question": "一台熱泵以低溫段從室外取熱，再經串級換熱器供高溫段製備熱水。換熱器兩側的相變角色為何？",
+    "options": [
+      "兩段冷媒同時冷凝",
+      "低段冷媒蒸發、高段冷媒冷凝",
+      "兩段冷媒混合後共同膨脹",
+      "低段冷媒冷凝、高段冷媒蒸發"
+    ],
+    "answer": 3,
+    "solution": "熱從室外進入低溫迴路後，在該迴路的高壓側由冷媒冷凝而送出。這股熱又是高溫迴路在低壓側蒸發所需的熱源；兩側藉壁面換熱，不混合冷媒。",
+    "explanation": "熱從室外進入低溫迴路後，在該迴路的高壓側由冷媒冷凝而送出。這股熱又是高溫迴路在低壓側蒸發所需的熱源；兩側藉壁面換熱，不混合冷媒。",
+    "optionExplanations": [
+      "高段在此需吸熱而非放熱。",
+      "將兩段在此的吸放熱方向顛倒。",
+      "串級換熱器用熱耦合，不需混流。",
+      "正確：冷凝放熱供另一側蒸發吸收。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串級空氣源熱泵熱水器實驗與控制",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1359431116315356"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2197",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2197,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "工作壓比與配置",
+    "question": "選型時把兩台壓縮機畫在流程圖上。一張圖中間只有隔壁式換熱器，另一張圖的同一股冷媒依序進入兩級壓縮元件。下列分類何者合理？",
+    "options": [
+      "第一張圖的兩段須共用同一壓力",
+      "第一張圖是兩個獨立冷媒迴路串級，第二張圖才是同一流體的分級壓縮",
+      "只要提供熱水，兩張圖都是單級",
+      "只要有兩台壓縮機，兩張圖必然等同"
+    ],
+    "answer": 1,
+    "solution": "機組分類取決於工質如何通過元件，不只看壓縮機的台數。隔壁式串級換熱只傳熱，讓各迴路各有高低壓；同一冷媒流通兩級壓縮時，則是另一種分級架構。",
+    "explanation": "機組分類取決於工質如何通過元件，不只看壓縮機的台數。隔壁式串級換熱只傳熱，讓各迴路各有高低壓；同一冷媒流通兩級壓縮時，則是另一種分級架構。",
+    "optionExplanations": [
+      "同一熱交換器不強制兩側冷媒同壓。",
+      "正確：可藉是否跨冷媒迴路判斷。",
+      "用途不決定循環拓樸。",
+      "台數相同不代表循環相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水側溫升對串級熱泵性能的影響",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1359431114002117"
+      },
+      {
+        "title": "串級空氣源熱泵熱水器實驗與控制",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1359431116315356"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2198",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2198,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "串級中間溫度",
+    "question": "在串級交換器內，低溫段的冷凝溫度與高溫段的蒸發溫度如何配合，才有有限面積下被動傳熱的驅動力？",
+    "options": [
+      "兩側飽和溫度嚴格相等時傳熱驅動力最大",
+      "低段冷凝應高於高段蒸發",
+      "高段蒸發永遠高於低段冷凝",
+      "兩側壓力必須相同"
+    ],
+    "answer": 1,
+    "solution": "低溫段在交換器內是熱源，高溫段在此是受熱側。要在有限的傳熱面積完成熱交換，就要留有正溫差。名稱中的高、低段是指兩個迴路，不代表同一交換器中高段的冷媒溫度一定較高。",
+    "explanation": "低溫段在交換器內是熱源，高溫段在此是受熱側。要在有限的傳熱面積完成熱交換，就要留有正溫差。名稱中的高、低段是指兩個迴路，不代表同一交換器中高段的冷媒溫度一定較高。",
+    "optionExplanations": [
+      "溫差為零時不能提供最大的驅動力。",
+      "正確：此溫度順序符合壁面傳熱方向。",
+      "將熱端和受熱端對調。",
+      "傳熱要求溫差，非兩側壓力相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串級空氣源熱泵熱水器實驗與控制",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1359431116315356"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2199",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2199,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱量邊界",
+    "question": "低溫段自室外吸取 18 kW，輸入功率 4 kW。中間換熱器向非調節室散熱 2 kW，高段輸入 6 kW。忽略其他損失，送入使用端的熱功率為何？",
+    "options": [
+      "22 kW",
+      "24 kW",
+      "28 kW",
+      "26 kW"
+    ],
+    "answer": 3,
+    "solution": "低段先把吸收熱與軸功合成二十二千瓦的排熱。扣掉不能交付高段的兩千瓦，跨級實際只傳二十千瓦；再加入高段輸入的六千瓦，使用端熱功率是二十六千瓦。",
+    "explanation": "低段先把吸收熱與軸功合成二十二千瓦的排熱。扣掉不能交付高段的兩千瓦，跨級實際只傳二十千瓦；再加入高段輸入的六千瓦，使用端熱功率是二十六千瓦。",
+    "optionExplanations": [
+      "是低段散熱前的冷凝熱，並非末端供熱。",
+      "只加室外熱與高段功率，漏算低段功與中間損失。",
+      "沒有扣掉中間散熱。",
+      "正確：十八加四減二再加六。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串級空氣源熱泵熱水器實驗與控制",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1359431116315356"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2200",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2200,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "COP 功率邊界",
+    "question": "教室比較兩套串級熱泵，約定以使用端所收熱量除以整台用電。某一穩定工況供熱 42 kW、兩段壓縮機功率 5 kW 與 7 kW、機組輔機 2 kW，報表的總供熱 COP 為何？",
+    "options": [
+      "3.50",
+      "3.00",
+      "6.00",
+      "8.40"
+    ],
+    "answer": 1,
+    "solution": "既然分子是送到使用端的熱功率，分母就應用同一工況下交付這股熱所需的整機用電。兩級及輔機一起計十四千瓦，四十二除以十四是三，不能使用只含部分壓縮機的分母。",
+    "explanation": "既然分子是送到使用端的熱功率，分母就應用同一工況下交付這股熱所需的整機用電。兩級及輔機一起計十四千瓦，四十二除以十四是三，不能使用只含部分壓縮機的分母。",
+    "optionExplanations": [
+      "只加兩段壓縮機，排除了輔機。",
+      "正確：完整採用約定的量測邊界。",
+      "只計七千瓦。",
+      "只計五千瓦。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部，熱泵效率與能源評估",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-air-source-heat-pumps"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2201",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2201,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分段 COP 合成",
+    "question": "某理想串級系統只計壓縮機，低級供熱 COP 為 4、高級供熱 COP 為 2.5。若級間完全無熱損且沒有其他熱源，整體供熱 COP 約為何？",
+    "options": [
+      "2.50",
+      "3.25",
+      "1.82",
+      "10.00"
+    ],
+    "answer": 2,
+    "solution": "以高段輸出十千瓦為基準，高段用四千瓦，故需從中間吸六千瓦。這也就是低段的輸出，需用一點五千瓦。十除以五點五約一點八二；低級的熱是中間產物，不能再與終端供熱加總。",
+    "explanation": "以高段輸出十千瓦為基準，高段用四千瓦，故需從中間吸六千瓦。這也就是低段的輸出，需用一點五千瓦。十除以五點五約一點八二；低級的熱是中間產物，不能再與終端供熱加總。",
+    "optionExplanations": [
+      "這是高段而非整體的比值。",
+      "兩個局部 COP 不可直接取平均。",
+      "正確：以共同的終端輸出與兩段用電計算。",
+      "相乘不符合能量與功率邊界。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串級空氣源熱泵熱水器實驗與控制",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1359431116315356"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2202",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2202,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "中間溫度的選擇",
+    "question": "熱源及供水需求固定，量測發現抬高中間溫度後，高段功率下降、低段功率上升。下一步如何評估是否值得調高？",
+    "options": [
+      "以總用電與最終實際供熱比較，並核對兩段運轉限制",
+      "以兩段功率數值最接近的點判定最省電",
+      "比較高段壓比即可，不用核對熱水側",
+      "只要高段功率下降就立即採用"
+    ],
+    "answer": 0,
+    "solution": "調整中間溫度通常會重新分配兩段的溫升及工作負擔；某一台的改善可能被另一台抵銷。應在相同的終端工作需求下以總功率和熱量比對，再排除超出任一段設備運轉範圍的工況。",
+    "explanation": "調整中間溫度通常會重新分配兩段的溫升及工作負擔；某一台的改善可能被另一台抵銷。應在相同的終端工作需求下以總功率和熱量比對，再排除超出任一段設備運轉範圍的工況。",
+    "optionExplanations": [
+      "正確：同時反映系統目標與可行性。",
+      "兩段平衡的功率不保證總和最小。",
+      "高段壓比只反映部分工況限制。",
+      "沒有計算低段增加的耗電。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串級熱泵的中間溫度實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0894177713000319"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2203",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2203,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水溫與出力",
+    "question": "甲乙兩次試驗使用相同質量流率的水；甲從 20 加熱到 50°C，乙從 35 加熱到 55°C。忽略比熱差異，哪一組的送水熱功率較大？",
+    "options": [
+      "相同，因水流量相同",
+      "乙，出水較熱",
+      "甲，水側溫升是 30 K",
+      "乙，進水較熱"
+    ],
+    "answer": 2,
+    "solution": "對水側取控制體積，供熱功率是質量流率乘比熱再乘進出水溫差。甲的溫差三十度、乙二十度，因此相同流率下是甲交付的熱功率較大；出水最高不等於加熱功率最高。",
+    "explanation": "對水側取控制體積，供熱功率是質量流率乘比熱再乘進出水溫差。甲的溫差三十度、乙二十度，因此相同流率下是甲交付的熱功率較大；出水最高不等於加熱功率最高。",
+    "optionExplanations": [
+      "在比熱相同時仍要比較溫升。",
+      "出水溫度不能單獨代表所加熱量。",
+      "正確：以同流率下的實際溫升比較。",
+      "起始溫度較高反而仍須扣除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水側溫升對串級熱泵性能的影響",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1359431114002117"
+      },
+      {
+        "title": "串級空氣源熱泵熱水器實驗與控制",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1359431116315356"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2204",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2204,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變動工況量測",
+    "question": "兩種串級熱泵控制方式，哪一種比較程序最適合判斷整個採暖季的供熱用電差異？",
+    "options": [
+      "以相同的負載及外氣分布統計累計交付熱量與總耗電",
+      "只在最高出水溫度時各取一筆 COP",
+      "對每筆瞬時 COP 做不加權平均，包含待機分母為零的時段",
+      "只比較壓縮機的銘牌最大輸入"
+    ],
+    "answer": 0,
+    "solution": "設備跨季節常經歷不同室外溫度及負荷，交付熱量也隨時間改變，因此應累積同一服務邊界下的有用熱量與電耗。除霜、待機或附屬功耗只要在這個邊界內都應納入。",
+    "explanation": "設備跨季節常經歷不同室外溫度及負荷，交付熱量也隨時間改變，因此應累積同一服務邊界下的有用熱量與電耗。除霜、待機或附屬功耗只要在這個邊界內都應納入。",
+    "optionExplanations": [
+      "正確：對時間之間的熱量及用電正確合計。",
+      "單一極端狀態不等於整季。",
+      "會扭曲不同負載與無供熱時段。",
+      "無法代表長期控制與實際負載。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部，熱泵效率與能源評估",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-air-source-heat-pumps"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2205",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2205,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "換熱器與監測",
+    "question": "設備改造後，低段排熱計與高段吸熱計之間的讀值差偶爾短時變大。最合理的初步判讀是什麼？",
+    "options": [
+      "先查時間同步、量測邊界與換熱器暫態蓄熱，再判斷有無持續損失",
+      "一律認為熱量未滿足守恆",
+      "立即判定高段壓縮機機械故障",
+      "直接將兩個讀值都算入使用端供熱"
+    ],
+    "answer": 0,
+    "solution": "瞬態中介質及設備金屬有熱容量，兩側累積量不像穩定時立即等值；若時戳不同，讀值更可能錯位。宜先對齊時間及邊界，並在穩態或足夠長的區間重算，再追查散熱或量測偏差。",
+    "explanation": "瞬態中介質及設備金屬有熱容量，兩側累積量不像穩定時立即等值；若時戳不同，讀值更可能錯位。宜先對齊時間及邊界，並在穩態或足夠長的區間重算，再追查散熱或量測偏差。",
+    "optionExplanations": [
+      "正確：同時考慮蓄熱及儀測誤差。",
+      "把暫態流率差誤判成守恆失效。",
+      "一次差值不能定位到壓縮機。",
+      "將中間能量誤作終端交付且雙算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串級空氣源熱泵熱水器實驗與控制",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1359431116315356"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2206",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2206,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵應用情境",
+    "question": "建築改造要供應較高水溫，且冬日熱源偏冷。就系統選型而言，設計師把串級熱泵納入比較，哪個理由最合理？",
+    "options": [
+      "分配較大的總溫升至各迴路，但仍需比較實際性能及成本",
+      "串級名稱已證明免驗證負載",
+      "高段可以永遠保持無熱源運轉",
+      "任何高溫水需求都可無條件保證較省電"
+    ],
+    "answer": 0,
+    "solution": "串級架構使冷熱兩端距離很大時，可以把取熱及供熱安排在不同迴路，並各自對應不同的設備工作範圍。不過中間換熱有代價，是否比較省電要看負載、溫度與整廠實測資料。",
+    "explanation": "串級架構使冷熱兩端距離很大時，可以把取熱及供熱安排在不同迴路，並各自對應不同的設備工作範圍。不過中間換熱有代價，是否比較省電要看負載、溫度與整廠實測資料。",
+    "optionExplanations": [
+      "正確：描述可比較的技術理由而非保證。",
+      "名稱不能取代負荷或出力驗證。",
+      "高段需要蒸發側熱源。",
+      "沒有單靠架構就適用於所有案場的結論。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串級熱泵的中間溫度實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0894177713000319"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2207",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2207,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱水儲槽分層",
+    "question": "兩座等體積熱水槽的平均水溫相同；第一座上層已達供水要求、下層較冷，第二座整槽均溫且低於出水設定。若皆從頂部取水，何者可推知？",
+    "options": [
+      "第二座水溫平均，故出水必然較熱",
+      "第一座可先交付部分達設定的熱水，但不能推論可供整槽",
+      "兩座都可交付整槽設定溫度的熱水",
+      "兩座現時的可用熱水量必然相同"
+    ],
+    "answer": 1,
+    "solution": "平均溫度可估算一部分儲熱量資訊，卻不能取代出水高度的溫度分布。從頂部供水且不另加熱時，分層槽的頂部先可使用；抽水後冷熱分界會移動，達標水量須另看分層與補水情況。",
+    "explanation": "平均溫度可估算一部分儲熱量資訊，卻不能取代出水高度的溫度分布。從頂部供水且不另加熱時，分層槽的頂部先可使用；抽水後冷熱分界會移動，達標水量須另看分層與補水情況。",
+    "optionExplanations": [
+      "均溫只是分布，不保證出口比有熱層者更熱。",
+      "正確：依實際出水口溫度與可用區體積判斷。",
+      "下層偏冷及均溫低於設定使此推論不成立。",
+      "同平均值不代表同達標水量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串級空氣源熱泵熱水器控制實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1359431116315356"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2208",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2208,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "供暖機組控制",
+    "question": "串級熱泵的高段開始快速拉高中間換熱負荷，低段受設備功率上限限制。題設無其他可補熱源。長時間要達成穩態，操作策略應如何因應？",
+    "options": [
+      "限制高段取熱量或調整目標，不讓中間熱需求長期超逾低段可交付量",
+      "高段取熱與低段交付熱量可完全獨立指定",
+      "只要加大中間緩衝體積就可永久維持所有目標",
+      "換熱器會自行提供缺少的持續熱量"
+    ],
+    "answer": 0,
+    "solution": "兩段在中間換熱器以熱流耦合，緩衝可消化短時落差，但長期穩定時必須讓需求與供應相容，且要考慮散熱。若低段輸出已到上限，高段運轉點或末端供熱目標就必須依可供熱量調整。",
+    "explanation": "兩段在中間換熱器以熱流耦合，緩衝可消化短時落差，但長期穩定時必須讓需求與供應相容，且要考慮散熱。若低段輸出已到上限，高段運轉點或末端供熱目標就必須依可供熱量調整。",
+    "optionExplanations": [
+      "正確：維持耦合能量守恆與硬體限制。",
+      "各有迴路並不消除熱量關聯。",
+      "更大緩衝只延長失衡可以持續的時間。",
+      "交換器不是淨能源供應裝置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串級空氣源熱泵熱水器控制實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1359431116315356"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2209",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2209,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "季節性能計算",
+    "question": "串級機組在一日兩個區段，向末端交付熱量分別 36 kWh 與 18 kWh，各段實耗電量 9 kWh 與 9 kWh。另有同日無供熱待機耗電 2 kWh。包含待機的一日比值為何？",
+    "options": [
+      "3.00",
+      "2.00",
+      "4.00",
+      "2.70"
+    ],
+    "answer": 3,
+    "solution": "以一日整體為邊界，兩段有效供熱合計五十四千瓦小時，總用電還要加無供熱時的待機耗電，為二十千瓦小時。五十四除以二十等於二點七；不能把兩個出力時段各自的比值直接當作全日結果。",
+    "explanation": "以一日整體為邊界，兩段有效供熱合計五十四千瓦小時，總用電還要加無供熱時的待機耗電，為二十千瓦小時。五十四除以二十等於二點七；不能把兩個出力時段各自的比值直接當作全日結果。",
+    "optionExplanations": [
+      "忽略待機耗電。",
+      "只取供熱較低時段的局部比值。",
+      "只取供熱較高時段的局部比值。",
+      "正確：以全部交付熱量除以完整用電。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部，熱泵效率與能源評估",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-air-source-heat-pumps"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2210",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2210,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "可比的選型資料",
+    "question": "廠商甲只提供整機最高 COP，廠商乙提供多組取熱溫度與出水溫度下的出力、功耗。若要釐清某既有建築能否用兩段熱泵滿足高溫需求，最應追加哪一組資料？",
+    "options": [
+      "各挑出最漂亮的 COP 並直接排序",
+      "要求兩台名目水箱等容積即可",
+      "要求甲也提供本案溫度條件下的可用出力、功率與限制",
+      "改以壓縮機數量多寡決定供熱能力"
+    ],
+    "answer": 2,
+    "solution": "最高 COP 往往並非建築最需要高供水溫度的運轉點。可比選型應同時看低溫熱源、目標供水、實際出力和機組用電，並核對設備允許範圍；否則既不能判斷滿足負荷，也不能公平比較能源。",
+    "explanation": "最高 COP 往往並非建築最需要高供水溫度的運轉點。可比選型應同時看低溫熱源、目標供水、實際出力和機組用電，並核對設備允許範圍；否則既不能判斷滿足負荷，也不能公平比較能源。",
+    "optionExplanations": [
+      "可能是在不同測試條件取得。",
+      "容積不是機組在目標溫度下的出力。",
+      "正確：讓兩家都在本案工況接受比較。",
+      "台數不能推定熱功率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串級熱泵的中間溫度實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0894177713000319"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2211",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2211,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "中間端夾點",
+    "question": "既有串級換熱器在相同的級間負荷下因污垢使傳熱能力降低。若運行仍能把相同熱量送給高段，根據簡化傳熱式，較合理的是什麼？",
+    "options": [
+      "兩側只要改為等溫就能把同樣熱量送完",
+      "維持同一熱負荷即可證明整機 COP 必然相同",
+      "更小的有效溫差可補償污垢",
+      "需要更大的有效溫差，因此不能假定壓縮機工作條件不變"
+    ],
+    "answer": 3,
+    "solution": "在穩態換熱的簡化表達中，熱流量約為整體傳熱係數、面積與有效溫差的乘積。污垢使傳熱能力降低而熱流仍要維持，便須加大熱端與冷端間的有效溫差；這也可能改變兩段的壓縮條件。",
+    "explanation": "在穩態換熱的簡化表達中，熱流量約為整體傳熱係數、面積與有效溫差的乘積。污垢使傳熱能力降低而熱流仍要維持，便須加大熱端與冷端間的有效溫差；這也可能改變兩段的壓縮條件。",
+    "optionExplanations": [
+      "無正溫差時不具同樣的傳熱驅動力。",
+      "相同出力仍可能需要更多或較少功率。",
+      "會與傳熱能力降低共同使熱流變小。",
+      "正確：從約化傳熱式直接得出趨勢。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串級空氣源熱泵熱水器實驗與控制",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1359431116315356"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2212",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2212,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "相同終端服務比較",
+    "question": "有兩種設備流程，一是先以單級熱泵預熱，再以電阻加熱補至末端設定；另一是完整雙迴路串級。要算同一棟樓熱水的用電，何者最合宜？",
+    "options": [
+      "把各階段供熱 COP 相加得到整體 COP",
+      "比較相同水量與進出水條件下，各流程所有加熱級的用電",
+      "只量預熱器，因補熱不屬於熱水設備",
+      "只比較最高出口水溫，不問水量及電耗"
+    ],
+    "answer": 1,
+    "solution": "預熱與補熱是同一項熱水服務的不同階段。兩個方案需用相同交付量及溫度邊界比較，並累計所有級的耗電；把其中一段排除或相加局部 COP 都不代表同一末端服務的用電。",
+    "explanation": "預熱與補熱是同一項熱水服務的不同階段。兩個方案需用相同交付量及溫度邊界比較，並累計所有級的耗電；把其中一段排除或相加局部 COP 都不代表同一末端服務的用電。",
+    "optionExplanations": [
+      "局部比值不可線性相加。",
+      "正確：控制可比條件與系統邊界。",
+      "補熱電耗仍在使用端取得熱水的邊界內。",
+      "忽略熱量及能源，無法回答耗電。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部，熱泵效率與能源評估",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-air-source-heat-pumps"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2213",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2213,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水側流率與溫升",
+    "question": "串級熱泵在兩個準穩態設定的水側交付熱功率相同、進水溫度也相同。當設定二水量是設定一的兩倍，忽略比熱差異，出口相對進口的溫升如何？",
+    "options": [
+      "約為兩倍",
+      "相等",
+      "約為一半",
+      "出水的攝氏溫度本身必為一半"
+    ],
+    "answer": 2,
+    "solution": "水側熱功率等於質量流率乘比熱並乘進出口溫差。題設熱功率不變，流率加倍，溫差就降到一半。這裡是溫升的比例，不能把出口的攝氏讀值本身直接比成一半。",
+    "explanation": "水側熱功率等於質量流率乘比熱並乘進出口溫差。題設熱功率不變，流率加倍，溫差就降到一半。這裡是溫升的比例，不能把出口的攝氏讀值本身直接比成一半。",
+    "optionExplanations": [
+      "流率已加倍，溫升再加倍會讓水側熱功率變成四倍。",
+      "加倍流量又保持溫差會使熱功率加倍。",
+      "正確：熱功率固定使溫差與流率反比。",
+      "攝氏出口值還包括相同的進水溫度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水側溫升對串級熱泵性能的影響",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1359431114002117"
+      },
+      {
+        "title": "串級空氣源熱泵熱水器實驗與控制",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1359431116315356"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2214",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2214,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "壓比與工質選擇",
+    "question": "評估串級兩段使用不同工質，哪個論點是正確的？",
+    "options": [
+      "串級配置必須讓低段冷媒進入高段壓縮機",
+      "同一交換器內只要溫度接近，兩種工質的飽和壓力必相同",
+      "不同工質就不能透過固體壁面傳熱",
+      "在各自迴路運轉時可依該段溫度與設備條件選擇，各段壓力無須相同"
+    ],
+    "answer": 3,
+    "solution": "不同工質的飽和溫度與壓力關係可不同，而串級換熱器靠兩側的溫差及壁面傳熱。工質保持隔離，所以可針對低段與高段的實際工作需求各自選配，不能由相近溫度推定壓力相同。",
+    "explanation": "不同工質的飽和溫度與壓力關係可不同，而串級換熱器靠兩側的溫差及壁面傳熱。工質保持隔離，所以可針對低段與高段的實際工作需求各自選配，不能由相近溫度推定壓力相同。",
+    "optionExplanations": [
+      "描述的是冷媒串接流動，不是隔離雙迴路。",
+      "同溫飽和壓力仍取決於工質。",
+      "壁面傳熱不要求工質相同。",
+      "正確：符合兩個封閉迴路的熱耦合原理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串級熱泵的中間溫度實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0894177713000319"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2215",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2215,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱源與電力占比",
+    "question": "整台無熱損的串級熱泵在穩態量得用電 12 kW，對末端供熱 33 kW。報告要列出從外部低溫熱源吸收的功率和占供熱的比例，哪項正確？",
+    "options": [
+      "45 kW，約 136%",
+      "12 kW，約 36%",
+      "21 kW，約 64%",
+      "33 kW，100%"
+    ],
+    "answer": 2,
+    "solution": "以兩段全機一起畫控制邊界，串級換熱器只是內部熱交換；外界提供的是低溫源熱量和電力。三十三減十二得到二十一千瓦，再除以交付的三十三，比例約百分之六十四。",
+    "explanation": "以兩段全機一起畫控制邊界，串級換熱器只是內部熱交換；外界提供的是低溫源熱量和電力。三十三減十二得到二十一千瓦，再除以交付的三十三，比例約百分之六十四。",
+    "optionExplanations": [
+      "供熱功率與耗電再加總不等於來源吸熱。",
+      "是電功與其占比，不是抽取的熱量。",
+      "正確：依全機能量守恆，且以交付量為分母。",
+      "等於把電力貢獻忽略。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串級空氣源熱泵熱水器實驗與控制",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1359431116315356"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2650",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2650,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "一處具有地方人文特色的舊倉庫準備作為環境教育場所。依管理辦法第2條，僅有特色建築之外，還需具備何種服務條件？",
+    "options": [
+      "整合環境教育人力、課程方案及經營管理，以提供專業服務",
+      "只要設為新建而不是再利用即可",
+      "擁有特色外牆即足以符合定義",
+      "加裝售票機便可取代課程與人力"
+    ],
+    "answer": 0,
+    "solution": "第2條以提供環境教育專業服務為目標，要求把專業人力、課程方案及經營管理結合於具自然或人文特色的場域。特色建築可提供基礎，仍不能代替設施所需的教育運作。",
+    "explanation": "第2條以提供環境教育專業服務為目標，要求把專業人力、課程方案及經營管理結合於具自然或人文特色的場域。特色建築可提供基礎，仍不能代替設施所需的教育運作。",
+    "optionExplanations": [
+      "正確：完整符合場域與服務的結合",
+      "既有場域並未被排除",
+      "外觀不等於教育服務",
+      "售票設備和人力、課程功能有別"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 2 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2651",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2651,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "擬設環境教育場所的基地已具備可利用的地方自然景觀，設計者提議另外大量鋪設不必要的人工設施。依第3條，規劃原則何者正確？",
+    "options": [
+      "場地認證必須以人工舖面覆蓋現有自然地表",
+      "應結合在地資源及特色並避免不必要人工裝置、鋪設或設備",
+      "本辦法禁止興建所有必要設備",
+      "有地方特色就不限制不必要的工程"
+    ],
+    "answer": 1,
+    "solution": "第3條要求設置場所時尊重生命、維護生態和環境，並就地結合資源與特色。條文的重點是避免不必要的人工工程，而非一律禁止因教育或正常使用確有需求的設施。",
+    "explanation": "第3條要求設置場所時尊重生命、維護生態和環境，並就地結合資源與特色。條文的重點是避免不必要的人工工程，而非一律禁止因教育或正常使用確有需求的設施。",
+    "optionExplanations": [
+      "與避免不必要鋪設的方向相反",
+      "正確：符合在地及保護原則",
+      "不必要是限制關鍵，不是所有設備",
+      "在地特色與避免不必要工程仍須同時考慮"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 3 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2652",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2652,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "一個團體合法租用既有場地，打算以該處申請環境教育設施場所認證。依第4條第一項第二款，是否只有自有產權才能作權源證明？",
+    "options": [
+      "不是，但只要口頭描述使用即可免證明",
+      "是，管理權與合法使用權均不得列入",
+      "不是，可證明所有權、管理權或使用權",
+      "是，沒有所有權狀一律不受理"
+    ],
+    "answer": 2,
+    "solution": "第4條第一項第二款第一目將設施場所權源列為證明文件，容許所有、管理或使用權三種情況。認證不要求人人購地，但仍要以適切資料證明其對場地具有合法權源。",
+    "explanation": "第4條第一項第二款第一目將設施場所權源列為證明文件，容許所有、管理或使用權三種情況。認證不要求人人購地，但仍要以適切資料證明其對場地具有合法權源。",
+    "optionExplanations": [
+      "有使用權也須提出證明資料",
+      "管理權及使用權都在條文明列",
+      "正確：合法使用權是條文承認的證明途徑",
+      "限產權會排除明定的其他權源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 4 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2653",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2653,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "申請人本身已依法成立，擬申請認證的場館依其目的事業法規尚須取得營運許可。依第4條，是否可只附團體設立登記證明？",
+    "options": [
+      "可以，只需另附員工名單",
+      "可以，法人設立登記永遠取代場所許可",
+      "不行，唯一能補的文件是所有人私下同意函",
+      "不行，依法須許可的場所還應附營運許可證明"
+    ],
+    "answer": 3,
+    "solution": "第4條第一項第二款把申請人依法設立登記的證明與場所依法許可始得營運的證明分別列出。成立團體只證明申請人身分合法，不表示場館已取得其所需的營運許可。",
+    "explanation": "第4條第一項第二款把申請人依法設立登記的證明與場所依法許可始得營運的證明分別列出。成立團體只證明申請人身分合法，不表示場館已取得其所需的營運許可。",
+    "optionExplanations": [
+      "員工資料不證明許可",
+      "登記證無法替代個別營運許可",
+      "私人同意也不能證明政府已准營運",
+      "正確：區分組織資格及場所許可"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 4 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2654",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2654,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "場館配置唯一一名已取得認證的環境教育人員，但該人員連續三年未曾依環境教育法配置於機構或設施場所。依第4條末項仍要補哪種資料？",
+    "options": [
+      "任一家私人公司的上班年資證明",
+      "只要有早年的認證證書，不必再補任何資料",
+      "三年前自行閱讀教材兩小時的紀錄",
+      "該員於申請前一年內參加所定法規或政策訓練達三小時的證明"
+    ],
+    "answer": 3,
+    "solution": "第4條末項針對連續三年以上未依法配置者，要求提出申請日前一年內、由各級主管機關或其委託機構辦理的環境教育法規或政策相關訓練至少三小時證明。原認證資格不足以替代這項近期要求。",
+    "explanation": "第4條末項針對連續三年以上未依法配置者，要求提出申請日前一年內、由各級主管機關或其委託機構辦理的環境教育法規或政策相關訓練至少三小時證明。原認證資格不足以替代這項近期要求。",
+    "optionExplanations": [
+      "一般工作年資不等同指定訓練",
+      "忽略長期未配置的附加條件",
+      "期間、訓練方式及時數都不符",
+      "正確：同時符合訓練主題、期間及時數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 4 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2655",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2655,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "設施場所認證計畫已載營運目標和課程，經營管理段落沒有寫安全維護及環境負荷。依第4條第三款第四目可否用課程表替代？",
+    "options": [
+      "只能要求寫營運收入，不能問安全維護",
+      "可，課程表自動證明場所管理",
+      "環境負荷只有確定有污染才須說明",
+      "不能，安全維護及環境負荷均須納入經營管理規劃"
+    ],
+    "answer": 3,
+    "solution": "第4條第三款把課程方案與經營管理規劃列為不同項目。經營管理規劃應包括安全維護、環境負荷與財務等面向，旨在理解場所持續服務的能力，不是提供課程表就能取代。",
+    "explanation": "第4條第三款把課程方案與經營管理規劃列為不同項目。經營管理規劃應包括安全維護、環境負荷與財務等面向，旨在理解場所持續服務的能力，不是提供課程表就能取代。",
+    "optionExplanations": [
+      "規定明確列安全維護",
+      "課程不是經營管理全文",
+      "條文未把環境負荷說明限為已污染案件",
+      "正確：相關事項均屬明列規劃內容"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 4 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2656",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2656,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "某場館第一次提出設施場所認證申請，不是展延，依管理辦法第5條應繳的審查費為多少？",
+    "options": [
+      "新臺幣500元",
+      "新臺幣5,000元",
+      "免繳任何審查費",
+      "新臺幣2,500元"
+    ],
+    "answer": 1,
+    "solution": "第5條就首次依第4條提出認證申請，明定審查費為新臺幣五千元。展延另有二千五百元的費率及鄰近屆滿的申請時點，不能把兩種收費用同一個數字處理。",
+    "explanation": "第5條就首次依第4條提出認證申請，明定審查費為新臺幣五千元。展延另有二千五百元的費率及鄰近屆滿的申請時點，不能把兩種收費用同一個數字處理。",
+    "optionExplanations": [
+      "非本條明定金額",
+      "正確：符合首次認證收費",
+      "首次申請明定應繳納費用",
+      "是另一種展延費率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 5 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2657",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2657,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "認證文件和審查費在同日收齊，中央主管機關另通知補正；案情需要延長。第6條對審查時間的計算何者正確？",
+    "options": [
+      "從收齊次日起算，原則三個月，延長合計最多六個月，補正日數不計入",
+      "從申請人寫完申請書當日起算，最多只能一個月",
+      "應從認證證書印出日回推三個月，無期限上限",
+      "補正日數一律計入，總期間可以延長到九個月"
+    ],
+    "answer": 0,
+    "solution": "第6條以中央主管機關收齊申請文件及審查費次日起算，通常三個月內完成，必要時延長後合計不得超過六個月，補正日數不計。審查時鐘不能從申請人自行填件日開始。",
+    "explanation": "第6條以中央主管機關收齊申請文件及審查費次日起算，通常三個月內完成，必要時延長後合計不得超過六個月，補正日數不計。審查時鐘不能從申請人自行填件日開始。",
+    "optionExplanations": [
+      "正確：完整區分起算、延長及補正日數",
+      "起算事件及時限均不符",
+      "印證日不是審查起點",
+      "錯列補正期間並突破法定上限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 6 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2658",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2658,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "場館首次認證審查被通知限期補正，依期限提出了一部分，但經確認仍未補全。依第6條規定如何處理？",
+    "options": [
+      "應視為通過認證",
+      "一定要延長至下一個年度繼續補",
+      "駁回其申請",
+      "只減少審查費，不得駁回"
+    ],
+    "answer": 2,
+    "solution": "第6條明列逾期未補正、補正不完全或無法補正，均屬駁回事由。已送交部分資料只能證明曾回覆機關，不能使仍缺必備內容的申請自動取得認證或法定延長。",
+    "explanation": "第6條明列逾期未補正、補正不完全或無法補正，均屬駁回事由。已送交部分資料只能證明曾回覆機關，不能使仍缺必備內容的申請自動取得認證或法定延長。",
+    "optionExplanations": [
+      "仍缺必要材料無從視為通過",
+      "沒有不完整必再延至下年度的規則",
+      "正確：補正不完全是明列的駁回事由",
+      "審查費與補正結果是不同事項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 6 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2659",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2659,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "審查環境教育設施場所的認證時，承辦想成立審查會。依第7條，何者符合規定？",
+    "options": [
+      "只准場館的承攬商投票決定認證",
+      "應邀相關機關及專家學者參與，得成立審查會辦理相關作業",
+      "所有案件都不可先徵詢專家",
+      "一律只能由申請人自行評鑑"
+    ],
+    "answer": 1,
+    "solution": "第7條要求中央主管機關辦理認證時，邀相關機關及專家學者參與審查，並得成立審查會。開會前也可徵詢各方意見、召開初審，最後仍由審查會或法定機關依權責處理。",
+    "explanation": "第7條要求中央主管機關辦理認證時，邀相關機關及專家學者參與審查，並得成立審查會。開會前也可徵詢各方意見、召開初審，最後仍由審查會或法定機關依權責處理。",
+    "optionExplanations": [
+      "承攬商沒有認證決定權",
+      "正確：區分必須邀集參與與得成立審查會",
+      "法規容許會前徵詢",
+      "申請人自行評估不能代理認證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 7 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2660",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2660,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "環境教育認證證明已核發，場館考慮把正本放在不對外的儲藏室。依第8條第二項何者正確？",
+    "options": [
+      "只要館方保管，完全不用展示",
+      "認證由承攬商登錄，現場不須有文件",
+      "認證證明文件應陳列於設施場所明顯處",
+      "只在主管機關網站刊載，就可取代現場陳列"
+    ],
+    "answer": 2,
+    "solution": "第8條第一項列出認證證明的場所名稱、核發資訊、有效期限等事項，第二項要求在設施場所明顯處陳列。主管機關另有網站公開義務，但機關公開不能取代場館的現場陳列。",
+    "explanation": "第8條第一項列出認證證明的場所名稱、核發資訊、有效期限等事項，第二項要求在設施場所明顯處陳列。主管機關另有網站公開義務，但機關公開不能取代場館的現場陳列。",
+    "optionExplanations": [
+      "保管不等於在明顯處陳列",
+      "承攬方登錄不是現場陳列",
+      "正確：符合證明文件的陳列位置",
+      "兩種不同主體的公開義務不能互相取代"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 8 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2661",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2661,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "某場館於認證屆滿前五個月依規定備齊文件、繳費申請展延，主管機關至認證屆滿仍未審查完成。依第9條如何辦理？",
+    "options": [
+      "可在審查期間依原認證內容辦理",
+      "認證自動核給新五年，不須等審查",
+      "審查期間可自行擴張為任何課程內容",
+      "屆滿當日一律停止使用認證名義"
+    ],
+    "answer": 0,
+    "solution": "第9條第一項把合法展延窗口定為屆滿前三至六個月。依該期間送件且期滿尚未審完時，第二項允許在審查期間按原認證內容辦理，並非免審自動取得更新證明。",
+    "explanation": "第9條第一項把合法展延窗口定為屆滿前三至六個月。依該期間送件且期滿尚未審完時，第二項允許在審查期間按原認證內容辦理，並非免審自動取得更新證明。",
+    "optionExplanations": [
+      "正確：符合依期送件及期滿未審完兩項要件",
+      "審查中的原內容續辦不是展延核定",
+      "續辦只能在原認證內容內",
+      "屆滿停止限制需區分送件時點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 9 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2662",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2662,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "環境教育場所在認證屆滿前只剩兩個月時才提出展延，期滿當天主管機關仍沒完成審查。依第9條第三項有何效果？",
+    "options": [
+      "雖未依規定窗口，仍當然可繼續用原名義",
+      "自動延長五年",
+      "自期限屆滿時起，應停止以認證設施場所名義經營業務",
+      "自送展延當天起得無限期經營"
+    ],
+    "answer": 2,
+    "solution": "第9條第三項針對未在屆滿前三至六個月期間申請，而認證屆滿尚未審查完成者，要求在期限屆滿時停用認證名義。曾趕在屆滿前送件，不等同享有依法定窗口申請的暫續安排。",
+    "explanation": "第9條第三項針對未在屆滿前三至六個月期間申請，而認證屆滿尚未審查完成者，要求在期限屆滿時停用認證名義。曾趕在屆滿前送件，不等同享有依法定窗口申請的暫續安排。",
+    "optionExplanations": [
+      "誤用按時申請的例外",
+      "提出不會自動授予五年有效期",
+      "正確：切合申請過晚且屆滿未審完的規定",
+      "不存在無期限的暫續"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 9 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2663",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2663,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "一處設施完全未在認證有效期限內提出展延，如今認證已屆滿，想恢復以認證場所名義營運。依第9條第四項應如何做？",
+    "options": [
+      "沿用原證但免去名稱中的一個字",
+      "只繳展延費，舊證必定追溯恢復效力",
+      "原認證屆滿失效，要繼續使用認證名義應重新申請認證",
+      "補印舊認證證明便可恢復"
+    ],
+    "answer": 2,
+    "solution": "第9條第四項針對屆滿前完全沒有申請展延者，規定屆滿時失效。後續若要再以認證場所名義經營，應重新申請認證，不是透過補印證明或補繳審查費就使原證復效。",
+    "explanation": "第9條第四項針對屆滿前完全沒有申請展延者，規定屆滿時失效。後續若要再以認證場所名義經營，應重新申請認證，不是透過補印證明或補繳審查費就使原證復效。",
+    "optionExplanations": [
+      "調整稱呼不能復效",
+      "繳費與作成新認證不是同一件事",
+      "正確：正確區分失效及重新申請",
+      "文件補印不能恢復行政效力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 9 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2664",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2664,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "場館已繳認證審查費後決定停止申請，想把費用保留作日後新案。題設沒有規費法得申請退還的情形。依第10條何者正確？",
+    "options": [
+      "可以一律把費用移至任何他人申請案",
+      "只要尚未印證，一律退一半",
+      "主管機關須把款項改列場地租金",
+      "不得任意要求退費或保留"
+    ],
+    "answer": 3,
+    "solution": "第10條對首次及展延審查費採同一原則：除依規費法可申請退還的情形，不能因任意理由要求退費或保留。本題已排除規費法例外，不得只憑計畫取消或暫緩而移作別案。",
+    "explanation": "第10條對首次及展延審查費採同一原則：除依規費法可申請退還的情形，不能因任意理由要求退費或保留。本題已排除規費法例外，不得只憑計畫取消或暫緩而移作別案。",
+    "optionExplanations": [
+      "不能任意保留，更無移作他人費用的權利",
+      "有無印證不是本條退費標準",
+      "場租和認證規費性質不同",
+      "正確：符合規費法例外以外的規定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 10 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2665",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2665,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "中央主管機關認為有必要調訓某場館依規定配置的環境教育人員。場館以排班不便不准其參訓。依第11條何者正確？",
+    "options": [
+      "機關必要時得調訓，場館不得妨礙該員參訓",
+      "場館可一律以排班理由阻擋",
+      "調訓須全體遊客同意",
+      "只有員工自行找課才可參訓"
+    ],
+    "answer": 0,
+    "solution": "第11條給中央主管機關必要時調訓場館配置人員的權限，並以不得用任何方式妨礙參訓課予設施場所相應義務。內部的人力和排班安排，不能成為否定這項調訓的通用方式。",
+    "explanation": "第11條給中央主管機關必要時調訓場館配置人員的權限，並以不得用任何方式妨礙參訓課予設施場所相應義務。內部的人力和排班安排，不能成為否定這項調訓的通用方式。",
+    "optionExplanations": [
+      "正確：與調訓權限及不妨礙義務一致",
+      "排班不便不能一概排除參訓",
+      "條文未要求訪客同意",
+      "不是只允許個人自行參訓"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 11 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2666",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2666,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "經認證的環境教育場所擬替換原申請書內與保護環境連結的環境教育課程方案。按第12條，應何時辦理主管程序？",
+    "options": [
+      "在網站自行公告就可",
+      "先改後十五日內備查即足",
+      "須先報請中央主管機關核准才可變更",
+      "下次展延時再補不影響現有變更"
+    ],
+    "answer": 2,
+    "solution": "第12條原則要求申請文件變動後十五日內報備，但特別把第4條第一項第三款第三目所指的環境教育課程方案，改採中央主管機關核准後才能變更。本題應走較嚴格的事前核准。",
+    "explanation": "第12條原則要求申請文件變動後十五日內報備，但特別把第4條第一項第三款第三目所指的環境教育課程方案，改採中央主管機關核准後才能變更。本題應走較嚴格的事前核准。",
+    "optionExplanations": [
+      "自行公告不等於機關核准",
+      "錯把一般變動備查期用於特別核准項目",
+      "正確：切合課程方案的明定例外",
+      "展延留待日後不能取代事前程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 12 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2667",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2667,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "某認證場館的經營管理規劃文件有異動，並不改變環境教育課程方案。依第12條，一般多久內、向何方備查？",
+    "options": [
+      "僅告知清潔承攬商，無法定時限",
+      "等五年後展延才處理",
+      "異動前必須一律報地方政府核准",
+      "異動後十五日內報中央主管機關備查"
+    ],
+    "answer": 3,
+    "solution": "第12條通常以文件異動後十五日作為報中央主管機關備查的期限。課程方案另有先核准的例外，題設已排除該情形，不能把所有文件異動都用同一種事前同意來處理。",
+    "explanation": "第12條通常以文件異動後十五日作為報中央主管機關備查的期限。課程方案另有先核准的例外，題設已排除該情形，不能把所有文件異動都用同一種事前同意來處理。",
+    "optionExplanations": [
+      "私人通知不是向主管機關備查",
+      "異動後已有法定期限",
+      "核准方式及機關均錯",
+      "正確：符合一般文件異動的規則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 12 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2668",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2668,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "場館秘書決定每年紙本寄送環境教育成果一次。依第13條，申報頻率、範圍與管道應怎麼調整？",
+    "options": [
+      "每年按紙本申報下一年計畫",
+      "每季依指定格式用網路申報前一季成果",
+      "只在展延申請時用口頭報告",
+      "每月在牆上張貼當月成果即可"
+    ],
+    "answer": 1,
+    "solution": "第13條要求認證設施場所按季，用中央主管機關要求的格式，以網路傳輸申報前一季執行成果。這是持續管理的資料義務，不能以年度計畫、現地張貼或展延口述替代。",
+    "explanation": "第13條要求認證設施場所按季，用中央主管機關要求的格式，以網路傳輸申報前一季執行成果。這是持續管理的資料義務，不能以年度計畫、現地張貼或展延口述替代。",
+    "optionExplanations": [
+      "年報及下一年計畫不符",
+      "正確：頻率、所報期間及方式均符合",
+      "展延程序與季度成果申報不同",
+      "現地張貼不算指定格式網路申報"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 13 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2669",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2669,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "認證場館認為主管機關只能在評鑑當天來訪，平日不應索取實施資料。依第14條何者正確？",
+    "options": [
+      "主管機關得隨時派員訪查並命提供必要資料",
+      "只能五年一次訪查且不得索取資料",
+      "只有施工期間方可訪查認證場所",
+      "必須先經遊客投票同意才可查"
+    ],
+    "answer": 0,
+    "solution": "第14條的訪查屬日常管理權限，中央主管機關得隨時派員並要求提供與環境教育實施狀況有關的必要資料。它和特定年度的正式評鑑不同，不受評鑑當日的限制。",
+    "explanation": "第14條的訪查屬日常管理權限，中央主管機關得隨時派員並要求提供與環境教育實施狀況有關的必要資料。它和特定年度的正式評鑑不同，不受評鑑當日的限制。",
+    "optionExplanations": [
+      "正確：主體、時點及資料限於必要都齊全",
+      "未設五年才能查的限制",
+      "已認證場所也屬可訪查對象",
+      "訪查權不以遊客投票為前置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 14 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2670",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2670,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "一處環境教育場所於民國115年取得認證，沒有提前展延。依第15條按通過之日當年起算，哪一年度可安排該次評鑑？",
+    "options": [
+      "118年",
+      "116年",
+      "117年",
+      "120年"
+    ],
+    "answer": 2,
+    "solution": "第15條採通過認證或展延之日當年起算第三年。題設115年就是第一年，116年第二，117年第三。不能從下一年度才把第一年算入，也不能誤用五年證期屆滿才評鑑。",
+    "explanation": "第15條採通過認證或展延之日當年起算第三年。題設115年就是第一年，116年第二，117年第三。不能從下一年度才把第一年算入，也不能誤用五年證期屆滿才評鑑。",
+    "optionExplanations": [
+      "漏算當年將遲一年",
+      "116年是第二年",
+      "正確：計入通過的當年後是117年",
+      "混淆認證有效期限與評鑑年度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 15 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2671",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2671,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "取得認證後，中央主管機關查明當初認證申請的權源文件虛偽不實。單按第16條，主管機關的處置何者正確？",
+    "options": [
+      "續按原證營運，等五年屆滿再處理",
+      "應撤銷認證",
+      "只補正該文件就一律免任何處置",
+      "依法只能依裁量廢止且必須先等待一年"
+    ],
+    "answer": 1,
+    "solution": "第16條針對依第4條或第9條第一項提出的認證或展延申請文件虛偽不實，規定中央主管機關應撤銷認證。不能把第17條營運後某些事項的得廢止方式直接套入原申請不實。",
+    "explanation": "第16條針對依第4條或第9條第一項提出的認證或展延申請文件虛偽不實，規定中央主管機關應撤銷認證。不能把第17條營運後某些事項的得廢止方式直接套入原申請不實。",
+    "optionExplanations": [
+      "本條不以等到有效期屆滿為條件",
+      "正確：與原申請文件不實及應撤銷的明文相符",
+      "事後補件沒有消除法定效果的規定",
+      "混用不同條文的處置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 16 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2672",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2672,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "環境教育場所認證原本合法，該機構唯一的場地使用權其後已依法終止，也沒有所有權或管理權。依第17條第一項第三款，主管機關得如何處理？",
+    "options": [
+      "得廢止認證",
+      "應以原申請文件虛偽為由當然撤銷",
+      "場地使用權依法自動回復以配合原認證",
+      "原有認證一律不變到期，因最初合法"
+    ],
+    "answer": 0,
+    "solution": "第17條第一項第三款把喪失對場地的所有權、管理權或使用權列為得廢止的理由。題設屬認證後權源消失，不是原申請資料虛偽；先前合法不代表認證與現況脫離後仍依法維持。",
+    "explanation": "第17條第一項第三款把喪失對場地的所有權、管理權或使用權列為得廢止的理由。題設屬認證後權源消失，不是原申請資料虛偽；先前合法不代表認證與現況脫離後仍依法維持。",
+    "optionExplanations": [
+      "正確：屬後發的喪失權源事由",
+      "不能把依法終止誤判原文件虛偽",
+      "行政認證不能恢復已終了的私法權源",
+      "條文容許主管機關在有效期內處置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 17 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2673",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2673,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "環境教育場所連續恰滿一年沒有提供環境教育服務，認證期限尚未屆滿。依第17條第一項第六款何者正確？",
+    "options": [
+      "須超過一年一天才能考慮廢止",
+      "一年未提供服務就一定是原申請文件不實",
+      "只要證還沒到期，主管機關依法不得處理",
+      "達一年以上，中央主管機關得廢止其認證"
+    ],
+    "answer": 3,
+    "solution": "第17條第一項第六款的停止提供服務門檻為持續達一年以上，一年整已算達標。主管機關是得依法廢止，不是以未服務必然推定初始文件虛偽，也不必等到認證自然到期。",
+    "explanation": "第17條第一項第六款的停止提供服務門檻為持續達一年以上，一年整已算達標。主管機關是得依法廢止，不是以未服務必然推定初始文件虛偽，也不必等到認證自然到期。",
+    "optionExplanations": [
+      "誤把達讀成超過",
+      "後續服務中斷不等於原申請資料不實",
+      "可在有效期內對營運狀態處理",
+      "正確：一年含本數，法律效果是得廢止"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 17 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2674",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2674,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "認證場館疏於維護管理，已影響環境教育服務品質，主管機關尚未命改善。只按第17條第一項第八款，何者正確？",
+    "options": [
+      "只要見到任何待修項目即應當場撤銷",
+      "須先等申請人的所有權消滅，才可命改善",
+      "一旦認證，品質維護一律不會被列入管理",
+      "本款仍須經命限期改善且屆期未完成，始有該款廢止的完整事由"
+    ],
+    "answer": 3,
+    "solution": "第17條第一項第八款要求疏於維護管理已影響服務品質，並且經命限期改善仍逾期未完成。題設前者成立，仍少限期改善及違期結果，不能以此款跳過該條件。",
+    "explanation": "第17條第一項第八款要求疏於維護管理已影響服務品質，並且經命限期改善仍逾期未完成。題設前者成立，仍少限期改善及違期結果，不能以此款跳過該條件。",
+    "optionExplanations": [
+      "忽略影響與限期改善且誤用撤銷",
+      "經命改善不以權源消失為限",
+      "本款正把維護管理納入",
+      "正確：同時考量品質受影響及改善程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 17 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2675",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2675,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "認證期限尚有兩年，場館自願轉作其他用途，確定不再經營環境教育業務。依第17條第二項何者正確？",
+    "options": [
+      "直接轉售認證給第三方即可",
+      "應以書面向中央主管機關申請廢止其認證",
+      "須等證書期滿才首次通知",
+      "將證書取下即完成法定程序"
+    ],
+    "answer": 1,
+    "solution": "第17條第二項專對有效期內由設施場所決定不再經營環境教育業務，要求以書面向中央主管機關申請廢止。取下證書只變成當場看不見，不會完成法定廢止的申請。",
+    "explanation": "第17條第二項專對有效期內由設施場所決定不再經營環境教育業務，要求以書面向中央主管機關申請廢止。取下證書只變成當場看不見，不會完成法定廢止的申請。",
+    "optionExplanations": [
+      "認證不能私自作為轉售標的",
+      "正確：啟動法定主動申請機制",
+      "條文要求有效期限內停止時辦理",
+      "現地撤下證書不是書面申請"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 17 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2676",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2676,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "民眾查詢某場館是否仍具有環境教育場所認證，網站管理人員以為只能公布首次核發，不能更新撤銷或廢止。依第18條，何者正確？",
+    "options": [
+      "只公開核發，不公開撤銷或廢止",
+      "核發、撤銷及廢止均應公開於中央主管機關網站",
+      "均須等原證書副本由場館自行銷毀才可公開",
+      "只能公布在場館門口，不得用網站"
+    ],
+    "answer": 1,
+    "solution": "第18條要求將認證核發、撤銷及廢止公開在中央主管機關網站，讓外界能查到處分狀態。這與場館在明顯處陳列認證證明的義務不同，前者不能只公布開始、不公布效力變動。",
+    "explanation": "第18條要求將認證核發、撤銷及廢止公開在中央主管機關網站，讓外界能查到處分狀態。這與場館在明顯處陳列認證證明的義務不同，前者不能只公布開始、不公布效力變動。",
+    "optionExplanations": [
+      "後兩種同樣有公開義務",
+      "正確：三種行政狀態都在公開範圍",
+      "沒有等場館自行銷毀的前提",
+      "網站是本條直接指定的渠道"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 18 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2677",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2677,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "環境教育場所設置與認證",
+    "question": "中央主管機關擬請另一個中央目的事業主管機關，辦理其所主管場域的認證與後續評鑑。依第19條何者正確？",
+    "options": [
+      "得依法委託該中央目的事業主管機關，並限其所屬或主管業務範圍",
+      "可不受主管業務範圍限制，任意委給任何團體",
+      "法規一律不許委託其他中央機關",
+      "被委託後必須全部免收法定審查費"
+    ],
+    "answer": 0,
+    "solution": "第19條允許中央主管機關委託中央目的事業主管機關，在其所屬或主管業務範圍辦理認證、評鑑及管理等。受託者的審查收費另準用規定，並非因委託而一律免收。",
+    "explanation": "第19條允許中央主管機關委託中央目的事業主管機關，在其所屬或主管業務範圍辦理認證、評鑑及管理等。受託者的審查收費另準用規定，並非因委託而一律免收。",
+    "optionExplanations": [
+      "正確：符合受託主體、權責及業務範圍",
+      "未授權任意不受範圍之委託",
+      "已有明文允許",
+      "第二項準用審查收費基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《環境教育設施場所認證及管理辦法》民國 112 年 8 月 11 日修正發布，第 20 條規定自發布日施行；依官方現行版本。",
+    "explanationSources": [
+      {
+        "title": "環境教育設施場所認證及管理辦法第 19 條（民國 112/08/11 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0120004&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2267",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2267,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "普通展廳的外露拉桿模型中，調整筒兩端分別為右牙和左牙。兩根桿不轉，只轉中間筒。這個組合的主要功能是什麼？",
+    "options": [
+      "讓整根拉桿轉為承彎梁",
+      "使兩端同時有效進牙或退牙，改變整件長度",
+      "只改變銷軸直徑",
+      "使一端進牙另一端等量退出，因此長度固定"
+    ],
+    "answer": 1,
+    "solution": "相反旋向讓同一次筒體旋轉對左右兩端具有成對的進退牙效果，提供端距調整。它不改變桿材的截面或接頭孔徑，也不保證調長後已有預力，這仍取決於是否消除鬆弛及兩端的拘束。",
+    "explanation": "相反旋向讓同一次筒體旋轉對左右兩端具有成對的進退牙效果，提供端距調整。它不改變桿材的截面或接頭孔徑，也不保證調長後已有預力，這仍取決於是否消除鬆弛及兩端的拘束。",
+    "optionExplanations": [
+      "調整螺筒不等於提高端部抗彎拘束",
+      "正確：符合相反旋向的運動",
+      "銷徑是另件幾何尺寸",
+      "混淆相反旋向與同向移動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Macalloy 原廠：可調拉桿組件、螺筒與叉耳",
+        "url": "https://macalloy.com/pre-assembled-tension-rod-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2268",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2268,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "一個理想雙頭調整器的兩端螺紋都是單線，導程分別為 1.5、2.0 mm/圈、旋向相反。每轉一圈針對整件會使兩端同時縮進。轉四分之三圈時，自由端距縮短多少？",
+    "options": [
+      "2.625 mm",
+      "3.500 mm",
+      "0.375 mm",
+      "1.500 mm"
+    ],
+    "answer": 0,
+    "solution": "兩根螺桿不轉且兩端同時向中間縮進，因此將兩端每圈軸移動量相加，再乘轉過的圈數。每圈合計三點五毫米，四分之三圈時縮短二點六二五毫米，不應將兩導程互相扣除。",
+    "explanation": "兩根螺桿不轉且兩端同時向中間縮進，因此將兩端每圈軸移動量相加，再乘轉過的圈數。每圈合計三點五毫米，四分之三圈時縮短二點六二五毫米，不應將兩導程互相扣除。",
+    "optionExplanations": [
+      "正確：雙邊加總後乘實際圈數",
+      "這是完整一圈的端距改變",
+      "誤將兩端縮進視為反向貢獻",
+      "只用其中一端的導程"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Macalloy 原廠：可調拉桿組件、螺筒與叉耳",
+        "url": "https://macalloy.com/pre-assembled-tension-rod-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2269",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2269,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "一件已鎖緊的可調拉桿，在彈性範圍內同時量得全組端到端伸長 0.50 mm，並用局部規距確認桿身（不含兩端接頭）整段對應伸長 0.36 mm。忽略量具柔度，兩端連接合計軸向變形是多少？",
+    "options": [
+      "0.36 mm",
+      "0.86 mm",
+      "0.50 mm",
+      "0.14 mm"
+    ],
+    "answer": 3,
+    "solution": "同一路徑的總相對位移包含桿身及扣除桿身量測區域後的兩端變形。用總位移減去桿身位移，可分離出合計零點一四毫米的連接變形；不能從這個合計值進一步認定兩端各占一半。",
+    "explanation": "同一路徑的總相對位移包含桿身及扣除桿身量測區域後的兩端變形。用總位移減去桿身位移，可分離出合計零點一四毫米的連接變形；不能從這個合計值進一步認定兩端各占一半。",
+    "optionExplanations": [
+      "是桿身對應的讀值",
+      "把被包在總量內的量再加一次",
+      "包含桿身和兩端，還未分離",
+      "正確：由已知的總量扣除相同力路中的桿身量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Macalloy 原廠：可調拉桿組件、螺筒與叉耳",
+        "url": "https://macalloy.com/pre-assembled-tension-rod-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2270",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2270,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "模型拉桿的軸向剛度為 100 kN/mm，支承結構沿同一力路的等效彈簧剛度為 25 kN/mm。兩者在張拉力下各貢獻正向相對位移量。若調整長度 0.75 mm，且無初始間隙，拉力增加多少？",
+    "options": [
+      "15 kN",
+      "18.75 kN",
+      "75 kN",
+      "93.75 kN"
+    ],
+    "answer": 0,
+    "solution": "調整量由拉桿伸長與支承位移共同吸收。兩者受相同力，合計柔度為一除以一百加一除以二十五，等效剛度二十千牛頓每毫米；乘以零點七五毫米才是力，不可把支承直接當成無限剛。",
+    "explanation": "調整量由拉桿伸長與支承位移共同吸收。兩者受相同力，合計柔度為一除以一百加一除以二十五，等效剛度二十千牛頓每毫米；乘以零點七五毫米才是力，不可把支承直接當成無限剛。",
+    "optionExplanations": [
+      "正確：使用相容將兩段變形列在同一力路",
+      "相當於忽略桿件本身的柔度",
+      "相當於假設支承完全剛性",
+      "錯把共同力下的兩剛度相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Macalloy 原廠：可調拉桿組件、螺筒與叉耳",
+        "url": "https://macalloy.com/pre-assembled-tension-rod-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2271",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2271,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "兩根同材質拉桿在模型中轉過相同圈數且導程相同，確認仍有不同的鎖定後拉力。以下哪個理由在力學上成立？",
+    "options": [
+      "初始鬆弛、支承變形或裝配就位量不同",
+      "長度調整與拘束狀況毫無關係",
+      "相同圈數在任何組件都保證相同力",
+      "若銷軸外形看起來相同，力一定相同"
+    ],
+    "answer": 0,
+    "solution": "轉數可用來估計自由端距改變，但鎖定力來源是實際超過空隙後、被限制的相對伸長。兩套組立的孔隙、支承柔度或就位量若不同，即使螺筒位移相同，也可能得到不同軸力。",
+    "explanation": "轉數可用來估計自由端距改變，但鎖定力來源是實際超過空隙後、被限制的相對伸長。兩套組立的孔隙、支承柔度或就位量若不同，即使螺筒位移相同，也可能得到不同軸力。",
+    "optionExplanations": [
+      "正確：辨認出位移與力不是直接一一固定",
+      "位移受阻程度直接影響產生的拉力",
+      "只有其他邊界和剛度都已核實才可比較",
+      "銷外形無法證明系統變形相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Macalloy 原廠：可調拉桿組件、螺筒與叉耳",
+        "url": "https://macalloy.com/pre-assembled-tension-rod-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2272",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2272,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "雙端調整器兩側的可見咬合刻線顯示剩餘向外退出行程各為 4 與 1 mm；兩端導程相同，同時各退出 1 mm 則整件加長 2 mm。只按此示意刻線，到第一端觸及退出界限之前最多能增加多少端距？",
+    "options": [
+      "2 mm",
+      "8 mm",
+      "4 mm",
+      "5 mm"
+    ],
+    "answer": 0,
+    "solution": "對稱進退時兩端在同一圈會退出一樣多，能轉到哪裡由較少剩餘行程的一端控制。最短一側只能退出一毫米，所以另一側同時也退出一毫米；總端距增加兩毫米，不能把不會同時用完的兩側餘量直接相加。",
+    "explanation": "對稱進退時兩端在同一圈會退出一樣多，能轉到哪裡由較少剩餘行程的一端控制。最短一側只能退出一毫米，所以另一側同時也退出一毫米；總端距增加兩毫米，不能把不會同時用完的兩側餘量直接相加。",
+    "optionExplanations": [
+      "正確：弱側先達界限且兩側合共兩毫米",
+      "讓較短一側超過刻線仍繼續退出",
+      "把較大餘量誤當整件許可行程",
+      "未考慮兩端同步退出"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Macalloy 原廠可調拉桿技術資料：調整行程、叉耳及銷接",
+        "url": "https://macalloy.com/wp-content/uploads/2025/04/Macalloy_Tension_Structures_Data_Sheet_UK_V4.9_03_25.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2273",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2273,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "兩套叉耳模型的總拉力、銷材、銷徑與外耳中心距都相同。一套採窄中央拉片，另一套假設同樣的中央拉力沿銷軸由更寬的中央接觸帶對稱分布。哪句最合理？",
+    "options": [
+      "銷徑相同便可將中央接觸反力視為零",
+      "同總拉力必有相同的每點彎矩",
+      "加寬中央接觸帶必使左右外耳各負擔不同的力",
+      "外耳總反力相同，但應重算銷的內部彎矩圖"
+    ],
+    "answer": 3,
+    "solution": "對稱中央接觸的合力位置不變，所以外耳反力仍各承一半；但是取銷某個截面平衡時，截面左邊已遇到多少分布荷載會隨接觸帶寬度改變，故銷內剪力及彎矩圖不能僅由總力套用。",
+    "explanation": "對稱中央接觸的合力位置不變，所以外耳反力仍各承一半；但是取銷某個截面平衡時，截面左邊已遇到多少分布荷載會隨接觸帶寬度改變，故銷內剪力及彎矩圖不能僅由總力套用。",
+    "optionExplanations": [
+      "總中央力非零且銷徑不使它消失",
+      "比較截面內力仍需知道力的分布",
+      "加寬但保持對稱不會造成兩邊反力不同",
+      "正確：整體反力相同不等於內力圖相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 370-21 §J7–J8 與評註：銷接承壓、剪力及局部彎曲模型（案例借用機理，非台灣設計限值）",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a370-21w.pdf#page=352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2274",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2274,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "教學叉耳銷的兩外耳反力理想化成兩個相距 24 mm 的集中力，中央拉片傳入 36 kN 且位於正中。視銷為兩端簡支小梁，中央名目彎矩為何？",
+    "options": [
+      "864 kN·mm",
+      "432 kN·mm",
+      "216 kN·mm",
+      "0 kN·mm"
+    ],
+    "answer": 2,
+    "solution": "雖然三處接觸在整體上平衡，銷軸上的施力點並不共面，因此會在間隔中彎曲。中央截面左側反力十八千牛頓，力臂為兩外耳間距的一半，所以名目彎矩為二百一十六千牛頓毫米。",
+    "explanation": "雖然三處接觸在整體上平衡，銷軸上的施力點並不共面，因此會在間隔中彎曲。中央截面左側反力十八千牛頓，力臂為兩外耳間距的一半，所以名目彎矩為二百一十六千牛頓毫米。",
+    "optionExplanations": [
+      "以總力乘全跨並非中央截面內力",
+      "漏掉反力只分得一半或力臂只半跨",
+      "正確：正確以半反力乘半跨",
+      "整體力矩平衡不等於銷內彎矩為零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 370-21 §J7–J8 與評註：銷接承壓、剪力及局部彎曲模型（案例借用機理，非台灣設計限值）",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a370-21w.pdf#page=352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2275",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2275,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "教學用叉耳外耳中心距為 40 mm；中央拉片因示意配合位置偏置，對銷的 50 kN 力作用點距左外耳 16 mm。把銷視為只有三個垂向集中力，左、右耳反力為何？",
+    "options": [
+      "左 20 kN，右 30 kN",
+      "左 30 kN，右 20 kN",
+      "左 25 kN，右 25 kN",
+      "左 50 kN，右 0 kN"
+    ],
+    "answer": 1,
+    "solution": "兩外耳反力相加為五十千牛頓；對左耳位置取矩，右耳反力乘四十毫米須等於五十乘十六，因此右耳二十，左耳三十。兩剪切位置的內力也因偏置而不同，不可只因外觀是叉耳就各取一半。",
+    "explanation": "兩外耳反力相加為五十千牛頓；對左耳位置取矩，右耳反力乘四十毫米須等於五十乘十六，因此右耳二十，左耳三十。兩剪切位置的內力也因偏置而不同，不可只因外觀是叉耳就各取一半。",
+    "optionExplanations": [
+      "交換左右而違反對左耳取矩",
+      "正確：由靜力與力矩平衡得到不均分",
+      "只有荷載作用在正中央才會均分",
+      "外力並未與左耳力線共線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 370-21 §J7–J8 與評註：銷接承壓、剪力及局部彎曲模型（案例借用機理，非台灣設計限值）",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a370-21w.pdf#page=352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2276",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2276,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "對稱叉耳兩片外耳各在拉桿力路分得 30 kN；每片耳板厚 8 mm，銷的名目直徑 20 mm。若僅求其中一片耳板的平均投影承壓應力，應取何值？",
+    "options": [
+      "93.75 MPa",
+      "187.5 MPa",
+      "375 MPa",
+      "62.5 MPa"
+    ],
+    "answer": 1,
+    "solution": "耳板承壓採用銷在該板上的投影面積，即板厚乘銷直徑。每片只計自己分到的三十千牛頓，除以一百六十平方毫米得一百八十七點五兆帕；它並不是沿銷周面均布的實際接觸應力。",
+    "explanation": "耳板承壓採用銷在該板上的投影面積，即板厚乘銷直徑。每片只計自己分到的三十千牛頓，除以一百六十平方毫米得一百八十七點五兆帕；它並不是沿銷周面均布的實際接觸應力。",
+    "optionExplanations": [
+      "已採每片分力後又除以二",
+      "正確：分力除以自身的承壓投影面積",
+      "把兩片耳板的力加到同一片",
+      "不當用銷圓周或額外倍數當投影寬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 370-21 §J7–J8 與評註：銷接承壓、剪力及局部彎曲模型（案例借用機理，非台灣設計限值）",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a370-21w.pdf#page=352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2277",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2277,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "教具拉桿各縱向元件串成同一條力路，設計審查僅拿桿身材料強度當總成力上限。教材該怎麼補正？",
+    "options": [
+      "只看肉眼最大的調整筒外徑",
+      "只用最短元件的長度決定上限",
+      "把銷、叉耳、端部螺紋和連接板分別列為待檢核的力路元件",
+      "只檢核拉桿中段彈性模數，不必讀接頭狀況"
+    ],
+    "answer": 2,
+    "solution": "雖然理想串聯結構各件承同一軸力，對應破壞模式卻不同，包括銷的剪彎、耳板承壓與螺紋受力。一個部件先失效就會中斷整條力路，不能因桿身強度充足就跳過其餘元件。",
+    "explanation": "雖然理想串聯結構各件承同一軸力，對應破壞模式卻不同，包括銷的剪彎、耳板承壓與螺紋受力。一個部件先失效就會中斷整條力路，不能因桿身強度充足就跳過其餘元件。",
+    "optionExplanations": [
+      "筒外觀大小不是接頭全部破壞模式",
+      "短件也可能因局部接頭控制而失效",
+      "正確：完整追蹤力從桿身到支承",
+      "模數只描述剛度而不提供接頭極限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 370-21 §J7–J8 與評註：銷接承壓、剪力及局部彎曲模型（案例借用機理，非台灣設計限值）",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a370-21w.pdf#page=352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2278",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2278,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "拉桿中間設一個螺紋接筒把兩段同線桿接成一件。另一方案使用可同步調端距的雙端調整器。哪個構造差異真正關係到端距調節？",
+    "options": [
+      "接筒和調整器都一定把桿端允許旋轉角鎖到零",
+      "接筒一定比任何調整器承載較大",
+      "只要外觀都是圓筒，裝配功能就無差別",
+      "調整器兩端的螺紋運動可在桿端不隨筒轉動時提供長度微調"
+    ],
+    "answer": 3,
+    "solution": "一般直線接筒用來把兩節桿連成一條連續的拉力路徑；題定的雙端調整器另具有改變兩端相對位置的運動關係。兩種零件縱使外觀相似，也不能因此推定承載、轉動約束或可調行程相同。",
+    "explanation": "一般直線接筒用來把兩節桿連成一條連續的拉力路徑；題定的雙端調整器另具有改變兩端相對位置的運動關係。兩種零件縱使外觀相似，也不能因此推定承載、轉動約束或可調行程相同。",
+    "optionExplanations": [
+      "旋轉取決於端部連接，非兩筒一律鎖死",
+      "題目沒給能力，不能由類名排序",
+      "外觀不能代替螺紋相對運動",
+      "正確：正確辨別接續與調距功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Macalloy 原廠可調拉桿技術資料：調整行程、叉耳及銷接",
+        "url": "https://macalloy.com/wp-content/uploads/2025/04/Macalloy_Tension_Structures_Data_Sheet_UK_V4.9_03_25.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2279",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2279,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "一件固定兩端的理想拉桿組原先有 32 kN 鎖定拉力，等效軸剛度 40 kN/mm。之後實測接頭就位使整件無力自由長增加 0.20 mm，跨度不變且仍張緊。終態拉力多少？",
+    "options": [
+      "40 kN",
+      "32 kN",
+      "8 kN",
+      "24 kN"
+    ],
+    "answer": 3,
+    "solution": "就位使自由長增加，但兩端實際距離不變，等效縮減原本受拘束伸長。剛度乘以零點二毫米是八千牛頓的拉力損失，因此由原先三十二降到二十四千牛頓，仍符合題定未鬆弛的線性模型。",
+    "explanation": "就位使自由長增加，但兩端實際距離不變，等效縮減原本受拘束伸長。剛度乘以零點二毫米是八千牛頓的拉力損失，因此由原先三十二降到二十四千牛頓，仍符合題定未鬆弛的線性模型。",
+    "optionExplanations": [
+      "自由長增加抵銷而非增加拉力",
+      "固定跨度並不保證力不因自由長改變",
+      "這是變化量而非終值",
+      "正確：在原鎖定拉力上減去就位造成的損失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Macalloy 原廠：可調拉桿組件、螺筒與叉耳",
+        "url": "https://macalloy.com/pre-assembled-tension-rod-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2280",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2280,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "模型拉桿有 2 mm 初始自由間隙，未碰合時不傳軸力。第一次調整縮短 1.2 mm，第二次在同一方向縮短 1.1 mm。兩端接觸後的軸向等效剛度 30 kN/mm。兩次完成後拉力為何？",
+    "options": [
+      "9 kN",
+      "0 kN",
+      "33 kN",
+      "69 kN"
+    ],
+    "answer": 0,
+    "solution": "兩次共縮短二點三毫米，前兩毫米只用於消除自由間隙，不造成桿件彈性伸長。剩餘零點三毫米才會在題定支承下成為受拘束伸長，乘三十千牛頓每毫米，終態便有九千牛頓的拉力。",
+    "explanation": "兩次共縮短二點三毫米，前兩毫米只用於消除自由間隙，不造成桿件彈性伸長。剩餘零點三毫米才會在題定支承下成為受拘束伸長，乘三十千牛頓每毫米，終態便有九千牛頓的拉力。",
+    "optionExplanations": [
+      "正確：先扣兩毫米空隙再算彈性作用",
+      "總縮短已超過初始間隙",
+      "只計第二次調整且未扣除先填的孔隙",
+      "把全部兩次調整都作成彈性伸長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Macalloy 原廠：可調拉桿組件、螺筒與叉耳",
+        "url": "https://macalloy.com/pre-assembled-tension-rod-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2281",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2281,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "一組可調拉桿教具的銷孔完全貼合後，量測調距與軸力在升載階段呈直線。由 12 kN 增到 30 kN，配套量測端距控制值增加 0.45 mm。要與另一套設備比較線性等效剛度，這段斜率約為何？",
+    "options": [
+      "40 kN/mm",
+      "0.025 kN/mm",
+      "26.7 kN/mm",
+      "66.7 kN/mm"
+    ],
+    "answer": 0,
+    "solution": "線性區的剛度是同一段荷載增量除以相應位移增量；兩個力點差十八千牛頓，配對位移差零點四五毫米，所以得到四十。使用力的末值直接除位移增量，會把升載前已存在的力一起錯算。",
+    "explanation": "線性區的剛度是同一段荷載增量除以相應位移增量；兩個力點差十八千牛頓，配對位移差零點四五毫米，所以得到四十。使用力的末值直接除位移增量，會把升載前已存在的力一起錯算。",
+    "optionExplanations": [
+      "正確：力差除同一時段位移差",
+      "是柔度數字而且量綱應反過來",
+      "用初力而非新增力",
+      "用終力而非新增力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Macalloy 原廠：可調拉桿組件、螺筒與叉耳",
+        "url": "https://macalloy.com/pre-assembled-tension-rod-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2282",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2282,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "一支已鎖定的鋼拉桿只在中段一處貼有單面應變計；同點若同時存在軸向拉伸與彎曲，如何更好辨識純軸向應變？",
+    "options": [
+      "將兩側相減就一定得到純軸向應變",
+      "裝一個和原件形狀相同的銷並讀取孔徑",
+      "把原來的單面讀值一律乘二",
+      "在同一截面相對兩側各量一支，於線性平截面假設下取平均"
+    ],
+    "answer": 3,
+    "solution": "截面兩側的彎曲應變在對稱量測位置等值反號，平均後可抵銷彎曲分量並保留同號的軸向應變。若取差，反而會去掉共同的軸向項、保留彎曲差量，因此兩種組合不能互換。",
+    "explanation": "截面兩側的彎曲應變在對稱量測位置等值反號，平均後可抵銷彎曲分量並保留同號的軸向應變。若取差，反而會去掉共同的軸向項、保留彎曲差量，因此兩種組合不能互換。",
+    "optionExplanations": [
+      "相減會把兩個相同的軸向分量抵銷",
+      "孔徑不能辨識桿身應變的分解",
+      "倍增單側訊號仍混有彎曲",
+      "正確：平均可消除反向的彎曲分量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 370-21 §J7–J8 與評註：銷接承壓、剪力及局部彎曲模型（案例借用機理，非台灣設計限值）",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a370-21w.pdf#page=352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2283",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2283,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "兩條已張緊的模型平行拉桿連接剛性端板且有相同端距；甲桿有 8 kN 初始力、乙桿有 2 kN。兩根的軸向剛度均為 10 kN/mm。端板再遠離 0.4 mm 時，哪個描述正確？",
+    "options": [
+      "兩桿均為 9 kN，因之後的變位相同",
+      "甲 12 kN、乙 6 kN，初始差值維持不變",
+      "甲與乙均為 4 kN，初始值不再存在",
+      "甲 16 kN、乙 10 kN，兩支一次分配全部增量"
+    ],
+    "answer": 1,
+    "solution": "共同的新增伸長乘相同剛度，讓兩根桿新增力都為四千牛頓，卻不必清掉各自不同的初始拉力。把增量分別加回原有值，就得到十二與六千牛頓，兩桿的六千牛頓力差保持不變。",
+    "explanation": "共同的新增伸長乘相同剛度，讓兩根桿新增力都為四千牛頓，卻不必清掉各自不同的初始拉力。把增量分別加回原有值，就得到十二與六千牛頓，兩桿的六千牛頓力差保持不變。",
+    "optionExplanations": [
+      "相同新增位移無法讓初始力自動平均",
+      "正確：逐件保留鎖定力再疊加等值新增力",
+      "附加力不是終態總拉力",
+      "把兩桿新增力總和重複加到個別桿"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Macalloy 原廠：可調拉桿組件、螺筒與叉耳",
+        "url": "https://macalloy.com/pre-assembled-tension-rod-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2284",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2284,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "兩根僅受拉的拉桿接在相同的兩片剛性端板間。甲有 12 kN 初拉，剛度 20 kN/mm；乙有 10 kN 初拉，剛度 10 kN/mm。端板漸靠近，不計孔隙，何者先不再傳力？",
+    "options": [
+      "甲與乙同時，因端板位移相同",
+      "乙，因初拉力 10 kN 較小",
+      "甲，縮近 0.60 mm 時先歸零",
+      "乙，縮近 0.50 mm 即歸零"
+    ],
+    "answer": 2,
+    "solution": "比較何時歸零要把各自的初始拉力除以各自的軸向剛度。甲的門檻為零點六毫米，乙是一毫米；即使甲最初拉力較高，每毫米卸力也更快，所以甲先進入不傳力的鬆弛狀態。",
+    "explanation": "比較何時歸零要把各自的初始拉力除以各自的軸向剛度。甲的門檻為零點六毫米，乙是一毫米；即使甲最初拉力較高，每毫米卸力也更快，所以甲先進入不傳力的鬆弛狀態。",
+    "optionExplanations": [
+      "相同位移不代表各桿歸零門檻相同",
+      "忽略乙每毫米卸力較少",
+      "正確：拉力歸零門檻取決於拉力與剛度兩者",
+      "乙的門檻為一毫米而非半毫米"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Macalloy 原廠：可調拉桿組件、螺筒與叉耳",
+        "url": "https://macalloy.com/pre-assembled-tension-rod-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2285",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2285,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "組立示意中，一塊薄中央拉片和叉耳左右兩片間有側向留寬。方案乙在中央片兩邊對稱加入同厚墊件，仍未指定墊件能傳設計軸力。以下哪個模型判讀最合理？",
+    "options": [
+      "增加兩片墊件就等於增加兩根完整平行拉桿",
+      "總力不變所以所有局部接觸位置都必相同",
+      "可改善位置對中，但不能只因加墊就把墊件另計成一條設計拉力路",
+      "有墊件後中央拉片與左右外耳都不再經銷傳力"
+    ],
+    "answer": 2,
+    "solution": "側墊有機會讓中央拉片在叉耳中維持較好的位置與對稱性，卻不代表它具備獨立跨越接頭傳力的固定或強度。沒有題設的接觸與能力證據前，只能保留它的定位功能，不能移除主要銷接力路。",
+    "explanation": "側墊有機會讓中央拉片在叉耳中維持較好的位置與對稱性，卻不代表它具備獨立跨越接頭傳力的固定或強度。沒有題設的接觸與能力證據前，只能保留它的定位功能，不能移除主要銷接力路。",
+    "optionExplanations": [
+      "墊件不會憑數量變成連續拉桿",
+      "局部對中與接觸可能因加墊而改變",
+      "正確：定位和承力是不同驗證事項",
+      "原來由銷與耳板傳遞的作用仍存在"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Macalloy 原廠可調拉桿技術資料：調整行程、叉耳及銷接",
+        "url": "https://macalloy.com/wp-content/uploads/2025/04/Macalloy_Tension_Structures_Data_Sheet_UK_V4.9_03_25.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2286",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2286,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "教具叉耳與連接板間有孔隙，銷接構造在端部軸向作用反轉時出現一段很小位移但沒有可辨識的反力。若不計摩擦，哪個理想機制最直接？",
+    "options": [
+      "材料彈性模數在零應力時自動趨近零",
+      "銷兩面的剪力始終相等所以都完全抵銷",
+      "承壓接觸由孔的一側換到另一側，跨越間隙時不受力",
+      "連接檢測有此現象就表示金屬已斷裂"
+    ],
+    "answer": 2,
+    "solution": "力反轉時，原本貼住的孔壁先卸載，銷需經過孔與銷之間的有效間隙再接觸對側。兩壁都未抵住前沒有這條承壓力路；這種空行程是幾何與接觸狀態所致，不等同材料模數改變或斷裂。",
+    "explanation": "力反轉時，原本貼住的孔壁先卸載，銷需經過孔與銷之間的有效間隙再接觸對側。兩壁都未抵住前沒有這條承壓力路；這種空行程是幾何與接觸狀態所致，不等同材料模數改變或斷裂。",
+    "optionExplanations": [
+      "模數不因應力過零而按題定突然變成零",
+      "剪切內力不會解釋兩側接觸前的自由位移",
+      "正確：符合兩側輪流接觸的機制",
+      "存在接觸間隙本身不證明斷裂"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 370-21 §J7–J8 與評註：銷接承壓、剪力及局部彎曲模型（案例借用機理，非台灣設計限值）",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a370-21w.pdf#page=352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2287",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2287,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "一個示意叉耳的銷軸允許在紙面轉動，但拉桿端部的力中心和接板力中心在板厚方向錯開。哪一項模型假設仍應保留？",
+    "options": [
+      "只要桿受拉，局部偏心可以永久忽略",
+      "把銷接視為完全剛接即可自動消除偏心",
+      "力線偏心可對接板造成次彎矩，不能因平面銷接就一律刪去",
+      "平面上能轉動表示各方向都不會有偏心效應"
+    ],
+    "answer": 2,
+    "solution": "銷接釋放某一轉動方向，不會把幾何上錯開的兩條力線移成重合。作用力對接板參考面若有垂直的偏心量，局部需多一條抵抗相應力矩的力路；支承轉動自由與偏心力矩要分開判讀。",
+    "explanation": "銷接釋放某一轉動方向，不會把幾何上錯開的兩條力線移成重合。作用力對接板參考面若有垂直的偏心量，局部需多一條抵抗相應力矩的力路；支承轉動自由與偏心力矩要分開判讀。",
+    "optionExplanations": [
+      "拉力也能因偏心引起板件彎曲",
+      "改模型拘束不能抹除實際幾何偏心",
+      "正確：不混淆運動釋放與荷載偏心",
+      "銷的轉軸不代表任意三維自由度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 370-21 §J7–J8 與評註：銷接承壓、剪力及局部彎曲模型（案例借用機理，非台灣設計限值）",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a370-21w.pdf#page=352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2288",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2288,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "教學測試比較桿端量測的扭轉角與拉桿張力，兩次螺筒的轉角相同但實際桿端軸移不同；其中一次桿件跟著調整器轉動。哪個量宜優先用來判斷有效進退牙？",
+    "options": [
+      "用相同外觀直徑直接換算成相同軸移",
+      "只讀螺筒相對地面的角度",
+      "只看桿表面的局部轉漆顏色",
+      "螺筒相對於每根桿的轉角，不是工作臺的絕對角度"
+    ],
+    "answer": 3,
+    "solution": "螺紋副產生軸移要用兩件配對螺紋之間的相對旋轉量。若桿件也一起轉，工作臺看到的螺筒角度無法代表每一端有多少實際相對轉數，所以須把兩端相對角度分開記錄。",
+    "explanation": "螺紋副產生軸移要用兩件配對螺紋之間的相對旋轉量。若桿件也一起轉，工作臺看到的螺筒角度無法代表每一端有多少實際相對轉數，所以須把兩端相對角度分開記錄。",
+    "optionExplanations": [
+      "外徑無法辨認相對角度與螺紋導程",
+      "不能扣除桿件跟轉",
+      "外觀顏色不是可比較的軸位移量",
+      "正確：直接取得螺紋副的運動量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Macalloy 原廠：可調拉桿組件、螺筒與叉耳",
+        "url": "https://macalloy.com/pre-assembled-tension-rod-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2289",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2289,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "一顆理想叉耳銷的兩外耳傳力中心距維持不變；與兩端自由轉動模型比較，另一分析假設端部板可對銷施加轉動拘束。題給三個接觸力位置不變，何結果不能直接沿用？",
+    "options": [
+      "銷沿軸的幾何長度",
+      "銷的簡支彎矩分布，因端彎矩邊界已不同",
+      "材料楊氏模數的單位",
+      "外力總和必須平衡的原則"
+    ],
+    "answer": 1,
+    "solution": "當其中一個模型把端部視為只供平移反力，另一個模型還允許傳入端彎矩，彎矩圖就不能共用簡支模型。外力平衡與幾何資料仍應保留，實際差異要用新的旋轉邊界求解，而非僅看接觸位置。",
+    "explanation": "當其中一個模型把端部視為只供平移反力，另一個模型還允許傳入端彎矩，彎矩圖就不能共用簡支模型。外力平衡與幾何資料仍應保留，實際差異要用新的旋轉邊界求解，而非僅看接觸位置。",
+    "optionExplanations": [
+      "改的是邊界而非銷的幾何",
+      "正確：端轉角約束可能改變彎矩圖",
+      "力學模型不改變模數單位",
+      "新邊界仍必須符合靜力平衡"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 370-21 §J7–J8 與評註：銷接承壓、剪力及局部彎曲模型（案例借用機理，非台灣設計限值）",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a370-21w.pdf#page=352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2290",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2290,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可調拉桿與銷接",
+    "question": "銷、叉耳板與端部固定件均在示意組立資料裡。某次觀測看到銷尾的止退件完好。關於拉桿的主要軸力路，哪結論合適？",
+    "options": [
+      "有止退件即可把銷受力簡化成沒有剪力與彎矩",
+      "止退件在位證明防脫配置存在，但不能據此當作橫向主要受剪面或證明主力路承載力",
+      "銷未脫出便等於耳板承壓已驗證",
+      "止退件應直接承擔中央拉桿全部軸力"
+    ],
+    "answer": 1,
+    "solution": "銷接主要由中央拉片、銷體及外耳的承壓接觸傳遞橫向力，止退件通常有防止銷沿自身軸線退出的組裝用途。看見它完整不會讓其他接觸分量消失，也不能代替核對銷體與耳板的傳力。",
+    "explanation": "銷接主要由中央拉片、銷體及外耳的承壓接觸傳遞橫向力，止退件通常有防止銷沿自身軸線退出的組裝用途。看見它完整不會讓其他接觸分量消失，也不能代替核對銷體與耳板的傳力。",
+    "optionExplanations": [
+      "仍有橫向接觸力所以不能刪除銷內力",
+      "正確：區分防脫功能與主力路",
+      "不同失效模式須分開驗證",
+      "忽略主要的銷與耳承壓路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Macalloy 原廠可調拉桿技術資料：調整行程、叉耳及銷接",
+        "url": "https://macalloy.com/wp-content/uploads/2025/04/Macalloy_Tension_Structures_Data_Sheet_UK_V4.9_03_25.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
