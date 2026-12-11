@@ -214917,5 +214917,3721 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1584",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1584,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線性排水溝｜槽段序號方向",
+    "question": "工程已核准使用工廠預製底坡的模組槽。各段外緣高度看來相近，內底深淺依序號不同，現場四段其他尺寸皆合格卻由出口向上游採相反順序排列。應如何處置？",
+    "options": [
+      "依核准出水方向對照槽段序號、底深及放樣高程，修正後再封埋",
+      "把外部鋪面坡度加陡即可補償槽內模組排列",
+      "只將格柵的圖樣箭頭翻轉，槽底不用改",
+      "外緣能維持平順，因此可維持反向順序"
+    ],
+    "answer": 0,
+    "solution": "預製底坡型槽依相鄰模組內底順接才能形成通往出口的坡度。外框看似平整只驗外側完成面，不能證明槽內沒有高坎或逆坡。應利用原廠識別與核准標高，沿水流查每段內底，於遮蔽前按原配置修正。",
+    "explanation": "預製底坡型槽依相鄰模組內底順接才能形成通往出口的坡度。外框看似平整只驗外側完成面，不能證明槽內沒有高坎或逆坡。應利用原廠識別與核准標高，沿水流查每段內底，於遮蔽前按原配置修正。",
+    "optionExplanations": [
+      "正確：驗查真正需承接水流的底坡。",
+      "外鋪面坡不能改變槽內相接處標高。",
+      "轉格柵不會調整排水槽幾何。",
+      "外緣高度和內槽底坡是兩種量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACO KlassikDrain：預坡及等深模組、編號與格柵配套",
+        "url": "https://www.acousa.com/products/categories/stormwater-management/commercial-trench-drains/general-purpose-drains/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1585",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1585,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線性排水溝｜側向支承與格柵證據",
+    "question": "車行入口的候選格柵有單件荷重報告，但本案溝槽外圍的支承又改成不同的側托配置。監造要求整組符合原核准荷重使用。哪項妥適？",
+    "options": [
+      "格柵外面重塗同色，便等同原支承",
+      "以施工時一輛空車通過當作取代組合送審",
+      "核對格柵、邊框、溝體和實際包覆支承是否為受驗證的成組配置",
+      "只驗單件格柵合格，側托可不記"
+    ],
+    "answer": 2,
+    "solution": "輪載從格柵傳到承座、溝體及兩側包覆，不只由可見格柵單獨承受。單件試驗不會自動涵蓋不同側托或施工界面。設置前要把報告的試驗配置、現地成組詳圖及實際工況核對，依法定和本案要求查證明。",
+    "explanation": "輪載從格柵傳到承座、溝體及兩側包覆，不只由可見格柵單獨承受。單件試驗不會自動涵蓋不同側托或施工界面。設置前要把報告的試驗配置、現地成組詳圖及實際工況核對，依法定和本案要求查證明。",
+    "optionExplanations": [
+      "塗色不會恢復原側支承。",
+      "一次輕載不涵蓋要求的設計工況。",
+      "正確：確認組成和合格工況才可比較。",
+      "單件證據不查下方荷重路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACO 原廠：聚合物混凝土線性排水溝安裝與支承圖",
+        "url": "https://www.acousa.com/wp-content/uploads/2021/07/DR700A-Polymer-Concrete-Installation-Manual.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1586",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1586,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線性排水溝｜排水口移動與端板",
+    "question": "預製排水溝原設計從端部接管。新建的鄰近牆基改位置後，設計方提議另從底部出水，尚需更改詳圖。承包商想保留舊端端板的開孔讓水自然滲到基礎旁。哪個處置合理？",
+    "options": [
+      "把出水位置留給地坪完成後再猜，先封住所有孔",
+      "只要管色相同，就不用查出口確實位置",
+      "以核准新出水界面封閉原不用的開口，並核對槽體、端板及下游銜接",
+      "底部有出水，舊孔可任意滲排"
+    ],
+    "answer": 2,
+    "solution": "原端部開口在變更使用後不應成為不受控制的排放點。應把原端封、新的指定出口、接管及相鄰基礎列在同一核准剖面，確認水只從核准位置離去。不能依外觀或其他部位有孔就推定水流界面完整。",
+    "explanation": "原端部開口在變更使用後不應成為不受控制的排放點。應把原端封、新的指定出口、接管及相鄰基礎列在同一核准剖面，確認水只從核准位置離去。不能依外觀或其他部位有孔就推定水流界面完整。",
+    "optionExplanations": [
+      "全封會使原核准排水路徑也失去。",
+      "管色不能證明出水路徑。",
+      "正確：依批准圖確認保留與取消的接口。",
+      "舊孔可能讓水跑到非指定空間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACO 原廠：聚合物混凝土線性排水溝安裝與支承圖",
+        "url": "https://www.acousa.com/wp-content/uploads/2021/07/DR700A-Polymer-Concrete-Installation-Manual.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1587",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1587,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線性排水溝｜整段底深平均坡度",
+    "question": "室外試作某直段長 8.0 m，格柵頂均在高程 20.000 m，從格柵面至槽底上游深 0.125 m、下游深 0.175 m。只由兩端差值估算槽底平均坡度，何者正確？",
+    "options": [
+      "6.25%，水流向上游",
+      "0%，因格柵面同高",
+      "0.625%，水流向下游較深端",
+      "0.50%，因長度剛好是八公尺"
+    ],
+    "answer": 2,
+    "solution": "兩端格柵面同高，深度相差五十毫米，因此槽底下游低零點零五公尺。用高差除水平距離八公尺，得到零點零零六二五，即百分之零點六二五。此為兩端平均，尚不能判定每個接續部位皆無局部逆坡。",
+    "explanation": "兩端格柵面同高，深度相差五十毫米，因此槽底下游低零點零五公尺。用高差除水平距離八公尺，得到零點零零六二五，即百分之零點六二五。此為兩端平均，尚不能判定每個接續部位皆無局部逆坡。",
+    "optionExplanations": [
+      "百分比量級及水流方向都錯。",
+      "格柵面水平仍可配底坡。",
+      "正確：內底向較深端下落，計算正確。",
+      "用五十毫米除八公尺並不是百分之零點五。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACO KlassikDrain：預坡及等深模組、編號與格柵配套",
+        "url": "https://www.acousa.com/products/categories/stormwater-management/commercial-trench-drains/general-purpose-drains/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1588",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1588,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線性排水溝｜上覆格柵開口與接觸",
+    "question": "公共室外通行區的排水格柵本案指定開口寬度和長槽方向都須查驗。現場寬度合格；安裝班把鋪板轉向，將長槽方向和放樣圖所指定的主要通行方向對應關係改變。何者適當？",
+    "options": [
+      "另按指定行走來向查長槽方向，不能用開口寬度代替方向驗收",
+      "寬度已合格，所以任一方向都一定符合",
+      "把格柵塗成地坪色即可略過方向",
+      "將金屬格柵重量作為行走朝向指標"
+    ],
+    "answer": 0,
+    "solution": "開口的大小及長槽相對行路的方向各是不同的使用介面。格柵旋轉後可能仍量得同一槽寬卻影響輪行或步行，所以應按契約確認主要動線、實際長槽及產品分格的相對方向，不引用另一項數值代替。",
+    "explanation": "開口的大小及長槽相對行路的方向各是不同的使用介面。格柵旋轉後可能仍量得同一槽寬卻影響輪行或步行，所以應按契約確認主要動線、實際長槽及產品分格的相對方向，不引用另一項數值代替。",
+    "optionExplanations": [
+      "正確：依核准方向和實際交通驗證。",
+      "寬度不能判斷長軸朝向。",
+      "色與方向無關。",
+      "重量不說明與通行方向的關係。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 Access Board：地面開口及長槽方向的技術參考",
+        "url": "https://www.access-board.gov/ada/guides/chapter-3-floor-and-ground-surfaces/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1589",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1589,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線性排水溝｜清潔集渣介面",
+    "question": "購置的集水箱原核准格下有可取出的集渣配件。本案清潔時必須由上方格口取出，現場卻在格口旁加一支跨上方的鋼桿。怎麼交接？",
+    "options": [
+      "用上部格柵的大照片代替維護試作",
+      "集渣配件放得進去即可，不試取出",
+      "按最終成品狀態驗證取渣的開啟與提升路線，協調鋼桿的合適位置",
+      "將集渣件黏在底部，表示固定更好"
+    ],
+    "answer": 2,
+    "solution": "有集渣件只代表設計具備收集功能，清運仍需靠人從核准開口取出並可復位。固定件如果擋住提升路線，後續會增加格柵下清理困難。應以完整安裝狀態試驗移除及復裝，確定可安全實施工法再入交接表。",
+    "explanation": "有集渣件只代表設計具備收集功能，清運仍需靠人從核准開口取出並可復位。固定件如果擋住提升路線，後續會增加格柵下清理困難。應以完整安裝狀態試驗移除及復裝，確定可安全實施工法再入交接表。",
+    "optionExplanations": [
+      "照片看不到清潔動作包絡。",
+      "裝得進去與日後可取出的路線有時不同。",
+      "正確：真實完工狀態查核可維護性。",
+      "黏死會直接取消已核准的可取出功能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACO：線性排水用集水箱及維護/接續配置",
+        "url": "https://www.acousa.com/products/stormwater-management/commercial-trench-drains/multi-system-catch-basins/sump-box-2-x-2-x-2/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1590",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1590,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線性排水溝｜鋪面的坡向確認",
+    "question": "廣場裝了中央線性排水溝，核准剖面讓兩側表面坡向溝口。試澆水後觀察，一側流向溝、一側卻往牆邊匯集；溝槽本體暫無阻塞。具體哪個查驗最有用？",
+    "options": [
+      "只查格柵材質，與表面坡無關",
+      "看到槽底乾淨就推定兩側表面坡都正確",
+      "以共同標高複核兩側完成面的方向與局部低處，查是否能收至溝口",
+      "把槽加深就可以不用修表面坡向"
+    ],
+    "answer": 2,
+    "solution": "線性溝需要周邊表面把水送達入口，槽體本身能通水不表示兩邊地表已坡向它。一側反流時應先用標高及實際流向找錯坡或局部積點，並在核准的地坪界面調整，而不是拿溝的斷面尺寸推論地表水路。",
+    "explanation": "線性溝需要周邊表面把水送達入口，槽體本身能通水不表示兩邊地表已坡向它。一側反流時應先用標高及實際流向找錯坡或局部積點，並在核准的地坪界面調整，而不是拿溝的斷面尺寸推論地表水路。",
+    "optionExplanations": [
+      "材料名稱還不能判定實際流向。",
+      "驗證槽內狀態沒有涵蓋兩側面坡。",
+      "正確：查完成面可量測的方向與低處。",
+      "加深槽底不會讓外側反坡自動改向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACO：線性排水的鋪面收水條件",
+        "url": "https://www.aco.com/en/solutions/surface-water-drainage/linear-drainage"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1591",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1591,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線性排水溝｜側面包裹偏移",
+    "question": "模組溝要與兩側包覆材料成為對稱的支承配置。封埋前發現有一段模組外框被移偏，一側包覆空間大幅縮窄，中心線可見但格柵仍能扣上。應怎麼做？",
+    "options": [
+      "依核准構造複查左右座深及包覆尺寸，未達先復位再澆封",
+      "先封埋，厚度不足屬于看不到的問題",
+      "格柵可以扣上就足以放行",
+      "在較窄一側刷與格柵同色油漆即可"
+    ],
+    "answer": 0,
+    "solution": "格柵就位代表上部配合可用，不證明兩側仍留有指定的包覆與受力空間。當模組偏移導致一側減少，應按核准剖面和共同定位線確認並在封埋前復位，保留後續查驗可能，而非接受隱蔽構造不符。",
+    "explanation": "格柵就位代表上部配合可用，不證明兩側仍留有指定的包覆與受力空間。當模組偏移導致一側減少，應按核准剖面和共同定位線確認並在封埋前復位，保留後續查驗可能，而非接受隱蔽構造不符。",
+    "optionExplanations": [
+      "正確：在仍可調整時恢復實際兩側構造。",
+      "封埋後較難直接查與修正不符合部位。",
+      "上部能扣不等於支承介面達標。",
+      "油漆不能增加包覆厚度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACO 原廠：聚合物混凝土線性排水溝安裝與支承圖",
+        "url": "https://www.acousa.com/wp-content/uploads/2021/07/DR700A-Polymer-Concrete-Installation-Manual.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1592",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1592,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線性排水溝｜延伸縮短的端配件",
+    "question": "一條連續排水溝需佔用洞口全長 3.48 m；核准為 3 段各 1.00 m 的完整槽、一個 0.42 m 的切尾段，另需端配件各 0.05 m。題設無搭接折減。若完全按此下料，何者正確？",
+    "options": [
+      "合計 3.47 m，少 0.01 m",
+      "合計 3.48 m，恰好滿足",
+      "合計 3.52 m，超過 0.04 m",
+      "合計 3.42 m，少 0.06 m"
+    ],
+    "answer": 2,
+    "solution": "整槽排法是三個整段共三公尺，另加零點四二公尺尾段及兩個各零點零五公尺的端配件。總長是三點五二公尺，比洞口三點四八多零點零四。在不任改配件的情況下需依批准圖修正尾段或排法。",
+    "explanation": "整槽排法是三個整段共三公尺，另加零點四二公尺尾段及兩個各零點零五公尺的端配件。總長是三點五二公尺，比洞口三點四八多零點零四。在不任改配件的情況下需依批准圖修正尾段或排法。",
+    "optionExplanations": [
+      "只加一個端配件。",
+      "把需要的洞口當成實際組裝長度。",
+      "正確：把兩個端配件都加進占用長度。",
+      "漏計兩端組件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACO 原廠：聚合物混凝土線性排水溝安裝與支承圖",
+        "url": "https://www.acousa.com/wp-content/uploads/2021/07/DR700A-Polymer-Concrete-Installation-Manual.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1593",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1593,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線性排水溝｜可替換格柵型號",
+    "question": "維護備品盒只有兩款稱為同「系列」的格柵；實物外廓相同，一款的扣件與側承座配對，另一款使用不同接口。臨時換片前最重要的證據是？",
+    "options": [
+      "查原核准格柵、扣件及框座的相容資料，按現場型號換片後複查",
+      "把扣件省去以使整排都能使用",
+      "尺寸一樣即可裝進所有溝槽",
+      "備品顏色相同即可視為同款"
+    ],
+    "answer": 0,
+    "solution": "格柵外廓一致可能仍有不同的扣合位置、承座或核准荷重配套。更換前應從完工識別查實際框座和原格柵組合，使用對應的備件，復位後確認承托及扣固，不任意移除原先具有作用的配件。",
+    "explanation": "格柵外廓一致可能仍有不同的扣合位置、承座或核准荷重配套。更換前應從完工識別查實際框座和原格柵組合，使用對應的備件，復位後確認承托及扣固，不任意移除原先具有作用的配件。",
+    "optionExplanations": [
+      "正確：核對實際作用的介面並保持可追溯。",
+      "扣件是核准裝配一部分，不能擅省。",
+      "長寬一樣不是配合的完整證明。",
+      "顏色不能辨識隱蔽扣件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACO KlassikDrain：預坡及等深模組、編號與格柵配套",
+        "url": "https://www.acousa.com/products/categories/stormwater-management/commercial-trench-drains/general-purpose-drains/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1594",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1594,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線性排水溝｜點位拖緣與淨水路",
+    "question": "工地須核對新槽和既有排水接管之間的尺寸：槽出口中心向右偏 18 mm；核准轉接配件表列可調範圍向兩側各 12 mm，另無核准縮徑。怎麼判斷？",
+    "options": [
+      "兩邊共 24 mm 大於 18 mm，所以本次可直接裝",
+      "開較大的孔後塞膠即可視為符合",
+      "只要外觀可遮住，管內可以任意偏接",
+      "此方向超出單側可調範圍 6 mm，需重新協調中心或適用配件"
+    ],
+    "answer": 3,
+    "solution": "各側十二毫米指的是從中立位置往任一方向可調的量。向右偏十八應與向右可用的十二相比，不可把兩側共二十四當成同一個方向。現有條件尚差六毫米，切莫以任意偏接讓流路及密合狀況脫離核准。",
+    "explanation": "各側十二毫米指的是從中立位置往任一方向可調的量。向右偏十八應與向右可用的十二相比，不可把兩側共二十四當成同一個方向。現有條件尚差六毫米，切莫以任意偏接讓流路及密合狀況脫離核准。",
+    "optionExplanations": [
+      "總行程不能集中使用在一側。",
+      "不是題設允許的配件調整。",
+      "界面不應任意縮窄或偏離核准結合。",
+      "正確：單側能力和偏心值比較正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACO 原廠：聚合物混凝土線性排水溝安裝與支承圖",
+        "url": "https://www.acousa.com/wp-content/uploads/2021/07/DR700A-Polymer-Concrete-Installation-Manual.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1595",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1595,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "景觀線性排水施工查驗",
+    "question": "室外步道排水格柵的採購條件分開要求孔型和濕面止滑。替代件的長槽方向已合格，卻只有乾燥平面上的測試摘要，且測試片不是此次的面層。哪項處理合理？",
+    "options": [
+      "補具同面層、適用濕面條件的止滑證明，再按兩項各自查驗",
+      "用原品乾面摘要直接放行所有濕態替代面",
+      "用格柵開口數乘重量替代濕面測試",
+      "依長槽方向已合格認定濕面止滑也合格"
+    ],
+    "answer": 0,
+    "solution": "長槽幾何和表面止滑是在使用中控制不同問題的兩種證據。題設要求可受雨時的性能，應核對報告測試的材料表面、工況及與現品的一致性，不可把乾態或別種面層的結果直接互換。",
+    "explanation": "長槽幾何和表面止滑是在使用中控制不同問題的兩種證據。題設要求可受雨時的性能，應核對報告測試的材料表面、工況及與現品的一致性，不可把乾態或別種面層的結果直接互換。",
+    "optionExplanations": [
+      "正確：兩項各自核對，濕面證據須對應實品",
+      "既非同濕態也非同面層",
+      "重量及孔數無法推出題定摩擦性能",
+      "槽向合格不代表走在濕面上的摩擦"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACO 原廠：行人排水格柵的濕態防滑條件與測試",
+        "url": "https://www.acobuildline.com.au/product-support/choosing-the-right-system/?id=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1596",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1596,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線性排水溝｜小水量放流查驗",
+    "question": "景觀溝放入少量試水，水從目視核對的接頭附近向外消失；末端出口未見出水，圖紙又沒有滲透用途。最合理調查為何？",
+    "options": [
+      "消退即代表水已到核准出口，免追查",
+      "以上游槽體寬度大於出管直徑作為有流出的證據",
+      "核對接頭、槽身及正式出口的連續性，不能把水消退就記作正常排放",
+      "加裝顏色更深的格柵即可"
+    ],
+    "answer": 2,
+    "solution": "一段表面水位降低可能是進入預期出口，也可能從未核准的接縫逸出。題目已指明末端沒有看到水，應按核准試驗程序確認水流路徑及接合狀況，必要時分段查，不能用局部消退本身推論全線排水符合。",
+    "explanation": "一段表面水位降低可能是進入預期出口，也可能從未核准的接縫逸出。題目已指明末端沒有看到水，應按核准試驗程序確認水流路徑及接合狀況，必要時分段查，不能用局部消退本身推論全線排水符合。",
+    "optionExplanations": [
+      "水消退不會揭示最後出口。",
+      "尺寸關係不能證明這次水真正到了末端。",
+      "正確：區分預期的連通和非預期漏失。",
+      "格柵顏色不影響接頭密合判讀。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACO 原廠：聚合物混凝土線性排水溝安裝與支承圖",
+        "url": "https://www.acousa.com/wp-content/uploads/2021/07/DR700A-Polymer-Concrete-Installation-Manual.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1597",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1597,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線性排水溝｜格柵底清理的狀態紀錄",
+    "question": "社區戶外有三段長槽：環車道、平台及牆邊。外表類似，牆邊段是帶集渣箱的專用清潔段。移交表只說一律一樣養護。應補哪項才可被使用？",
+    "options": [
+      "統計全案格柵螺絲數即可",
+      "只以材色畫圖，不標對應清潔構造",
+      "按各段編號列集渣位置、格柵開啟方式及核准保養注意事項",
+      "把製造商品牌從所有表格刪掉"
+    ],
+    "answer": 2,
+    "solution": "相似的線性格柵外觀可能覆蓋不一樣的底部配置，維護組需要找得到需提渣及正確開啟的區段。應讓完工圖、格件型號及實際可接近的位置彼此對應；不能用整案同一週期的泛稱取代具體清查程序。",
+    "explanation": "相似的線性格柵外觀可能覆蓋不一樣的底部配置，維護組需要找得到需提渣及正確開啟的區段。應讓完工圖、格件型號及實際可接近的位置彼此對應；不能用整案同一週期的泛稱取代具體清查程序。",
+    "optionExplanations": [
+      "零件總數不會告知集渣位置。",
+      "色澤並不等於保養構造相同。",
+      "正確：將維護方式對應現場可識別段落。",
+      "製造商資料對合適用具有價值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACO：線性排水用集水箱及維護/接續配置",
+        "url": "https://www.acousa.com/products/stormwater-management/commercial-trench-drains/multi-system-catch-basins/sump-box-2-x-2-x-2/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1598",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1598,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "景觀網狀圍欄｜坡地放樣設定",
+    "question": "校園低型景觀網欄經核准設於坡地，圖面要求每跨依斜坡順貼上緣及地線，不用分級階段。施工班按水平模組逐段組好，板底只在一端貼近地坪。現況如何處理？",
+    "options": [
+      "凡坡地使用水平模組皆相同",
+      "把離地的一端埋入隨手堆土，即可免修改圖面",
+      "有中心柱便可視為符合",
+      "按核准斜坡配置復核欄頂、下緣與地線，必要時採受核准的坡地件"
+    ],
+    "answer": 3,
+    "solution": "坡地網欄有不同的核准布置，沿坡或作分級會改變上緣、底部間距及相鄰件配合。原核准沿坡連續，現場水平短跨做法不能直接等效。應以完成地線及實際構件配合重查，並依設計確認修正，而不藉任意堆土改變場地。",
+    "explanation": "坡地網欄有不同的核准布置，沿坡或作分級會改變上緣、底部間距及相鄰件配合。原核准沿坡連續，現場水平短跨做法不能直接等效。應以完成地線及實際構件配合重查，並依設計確認修正，而不藉任意堆土改變場地。",
+    "optionExplanations": [
+      "地形使不同布置有不同結果。",
+      "堆土可能破壞地坪坡或維護界面。",
+      "有柱不證明順坡幾何符合。",
+      "正確：以地線及設計形態查驗並依核准調整。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 32 31 13：一般鏈網欄材料、柱位、固定與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2031%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1599",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1599,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "景觀網狀圍欄｜鋼線包覆與線徑",
+    "question": "來料量到綠色外包鋼線的外徑為 4.0 mm；本案只接受標註鋼芯名義徑至少 3.0 mm，護層厚度未證實。現場怎麼判定？",
+    "options": [
+      "要求原廠有追溯的鋼芯與包覆規格，必要時按核准方式查驗，不拿外徑當芯徑",
+      "將外徑隨意減去 0.2 mm 當作實測",
+      "外包顏色正常，厚度一律為零",
+      "外徑比下限大，所以鋼芯必達標"
+    ],
+    "answer": 0,
+    "solution": "外徑含金屬芯及外部包覆層，不能由四毫米直接得知鋼芯是否滿足指定下限。應保存批次並查批准的材料資料及記錄，若合同另要核查，採其允許的確認方法，避免用量測對象錯誤的數字驗收。",
+    "explanation": "外徑含金屬芯及外部包覆層，不能由四毫米直接得知鋼芯是否滿足指定下限。應保存批次並查批准的材料資料及記錄，若合同另要核查，採其允許的確認方法，避免用量測對象錯誤的數字驗收。",
+    "optionExplanations": [
+      "正確：將材料本體與表面構造分開驗證。",
+      "題設沒有許容任意扣值。",
+      "顏色不能證明無包層。",
+      "材料包層厚度未明，不能直接推定鋼芯。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CLFMI：普通景觀鏈網欄的線徑、網目和表面配套",
+        "url": "https://chainlinkinfo.org/residential-quality-and-specification/"
+      },
+      {
+        "title": "UFGS 32 31 13：一般鏈網欄材料、柱位、固定與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2031%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1600",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1600,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "景觀網狀圍欄｜轉角柱與中間柱區別",
+    "question": "本案裝飾網欄的轉角處在核准表上有專用柱及附屬件，直線的中間柱外觀顏色一樣。施工隊為節省品項打算全程按中間柱領料。要如何處置？",
+    "options": [
+      "將所有位置都標為中間柱便可施工",
+      "只要外徑相近，轉角柱的配件可以省略",
+      "按配置圖辨認轉角與直線位置及專用件，缺件應核准處置",
+      "顏色一樣表示同一受力用途"
+    ],
+    "answer": 2,
+    "solution": "轉角處相鄰兩面有不同的向向和連接需求，中間柱通常在單一直線跨中支承使用，配套未必相同。應以設計及供應商適用的組件資料比對確切位置，按圖清點種類，不可以色澤或一個平面尺寸推定可互換。",
+    "explanation": "轉角處相鄰兩面有不同的向向和連接需求，中間柱通常在單一直線跨中支承使用，配套未必相同。應以設計及供應商適用的組件資料比對確切位置，按圖清點種類，不可以色澤或一個平面尺寸推定可互換。",
+    "optionExplanations": [
+      "改圖名不是核准構造變更。",
+      "外徑未說明端與角的附屬固定。",
+      "正確：安裝位置決定需要哪些核准材料。",
+      "外觀不表示受力工況相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 32 31 13：一般鏈網欄材料、柱位、固定與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2031%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1601",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1601,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "景觀網狀圍欄｜底部淨距逐點",
+    "question": "題設園區圍欄底緣與完成地面間距規格為 25 至 45 mm。順地線測得一跨左、中、右三點各 31、47、28 mm；該跨須各點符合。哪項正確？",
+    "options": [
+      "平均約 35.3 mm，在範圍內所以全跨合格",
+      "中點超過上限 2 mm，另兩點符合",
+      "只有最小點 28 mm 合格，其他不必記錄",
+      "左、中兩點都超過上限"
+    ],
+    "answer": 1,
+    "solution": "下緣間距逐點和題設下限、上限相比即可。三十一和二十八均在二十五至四十五內，中點四十七比上限高二。平均數看來在範圍內仍會掩蓋局部不符合，應保留每點實際位置，查地面或網欄界面是否需依圖調整。",
+    "explanation": "下緣間距逐點和題設下限、上限相比即可。三十一和二十八均在二十五至四十五內，中點四十七比上限高二。平均數看來在範圍內仍會掩蓋局部不符合，應保留每點實際位置，查地面或網欄界面是否需依圖調整。",
+    "optionExplanations": [
+      "題目不允許用平均取代逐點測量。",
+      "正確：指出唯一超限點及差額。",
+      "兩點符合但中點不可省略。",
+      "左點三十一未超過四十五。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 32 31 13：一般鏈網欄材料、柱位、固定與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2031%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1602",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1602,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "景觀網狀圍欄｜網線頭部狀態",
+    "question": "人行步徑旁的低網欄核准用折回的無銳端收邊，進料發現有一包上緣改為鋼線小尖端，網目與顏色均相同。監造較適當的做法為何？",
+    "options": [
+      "區分網目及邊緣完成型式，該包先保留待核准相容處理或更換",
+      "先把尖端朝人行道，從側面看會較美",
+      "抽換型錄封面，將銳端視為供應商變更",
+      "以網目和色號均符合就接受"
+    ],
+    "answer": 0,
+    "solution": "人可碰觸的邊緣與網目或色澤是不同驗收點。銳端可能有勾擦風險，本案明確要求折回處理，不應從同色同網目的資料推定邊部也符合。應保留批號和實物，待有核准成品粗細、固定及不露銳邊的處置後再放行。",
+    "explanation": "人可碰觸的邊緣與網目或色澤是不同驗收點。銳端可能有勾擦風險，本案明確要求折回處理，不應從同色同網目的資料推定邊部也符合。應保留批號和實物，待有核准成品粗細、固定及不露銳邊的處置後再放行。",
+    "optionExplanations": [
+      "正確：把問題料批隔開且照實核查規格。",
+      "朝人行道會增加可能接觸。",
+      "更換文件不會改變實際邊緣。",
+      "外觀色與網目不能代替安全收頭。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CLFMI：普通網狀圍欄不露銳端的收邊選項",
+        "url": "https://chainlinkinfo.org/residential-design-options/"
+      },
+      {
+        "title": "UFGS 32 31 13：一般鏈網欄材料、柱位、固定與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2031%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1603",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1603,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "景觀網狀圍欄｜兩端張緊相對作用",
+    "question": "網欄樣板在兩端有本案圖定的網片固定及中段上方導桿。中段有垂弛，班組要把上方導桿加厚便宣布已張緊。哪項查驗最有針對性？",
+    "options": [
+      "線形若從遠處看不出就不需查",
+      "查核准固定端、網片張緊與導桿各自作用，不以增加導桿厚度替代張緊查驗",
+      "導桿變厚自行提供等效張緊",
+      "把網片顏色改深就能矯正垂弛"
+    ],
+    "answer": 1,
+    "solution": "上方導桿提供已核准的定位與構架作用，網面順直還受端部固定、實際張力與網片狀態影響。導桿變厚不是中跨網面已達核准張緊的證明。應在指定工序查固定端與網面，按原廠與設計要求調整後查成品。",
+    "explanation": "上方導桿提供已核准的定位與構架作用，網面順直還受端部固定、實際張力與網片狀態影響。導桿變厚不是中跨網面已達核准張緊的證明。應在指定工序查固定端與網面，按原廠與設計要求調整後查成品。",
+    "optionExplanations": [
+      "遠距外觀可能隱藏局部垂弛。",
+      "正確：分清各部分功能後針對缺失處理。",
+      "導桿尺寸未代表網片受力或張緊。",
+      "色澤不能改變網面形狀。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 32 31 13：一般鏈網欄材料、柱位、固定與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2031%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1604",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1604,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "景觀網狀圍欄｜柵段呼應草坪箱口",
+    "question": "公園植床旁的圍欄要求施工線不得遮到核准灑水閥箱蓋。樣板總長符合，卻有一個中間柱正落在閥箱方角，箱蓋需要抬升。如何處理？",
+    "options": [
+      "園區可以清楚看到閥箱便可放行",
+      "將箱蓋切成兩塊，不需與水電及景觀核准",
+      "同時查實際柱腳占位和箱蓋開啟，按批准方案調整，不以總長證明互不干涉",
+      "在箱蓋印製圍欄型號即可"
+    ],
+    "answer": 2,
+    "solution": "圍欄落位與草坪維護是不同專業，總長正確不代表任何柱坐標都不會妨礙既有設備。應在放樣階段把設施開啟高度、方向與柱腳、支撐投影放在同一場景查核，事情確定後才走核准變更，不以臨時切割代替協調。",
+    "explanation": "圍欄落位與草坪維護是不同專業，總長正確不代表任何柱坐標都不會妨礙既有設備。應在放樣階段把設施開啟高度、方向與柱腳、支撐投影放在同一場景查核，事情確定後才走核准變更，不以臨時切割代替協調。",
+    "optionExplanations": [
+      "可見性不是可完全打開的證據。",
+      "擅改設備罩不是既核准的必要處置。",
+      "正確：查使用空間與真正構件位置。",
+      "標示不會移開柱腳。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 32 31 13：一般鏈網欄材料、柱位、固定與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2031%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1605",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1605,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "景觀網狀圍欄｜外傷塗層辨別",
+    "question": "一段戶外網欄的網線外層成片剝離，露出底層材料。核准規格另外允許表面「無露底」的輕微色差。這兩類情況如何處理？",
+    "options": [
+      "把外層剝得均勻，色差便不見",
+      "將露底列保護層受損，依核准處理；允許色差以樣板另查",
+      "兩者都是顏色變化，因此同樣合格",
+      "一律只需用同色貼紙遮住"
+    ],
+    "answer": 1,
+    "solution": "色差合不合主要取決於核准外觀樣板與使用區，而剝離露底是實際的表面保護中斷。應區分受損位置、供應批次與環境，依原廠或本案資料判定合法修補或更換方式；均勻色澤不能證明保護層仍完整。",
+    "explanation": "色差合不合主要取決於核准外觀樣板與使用區，而剝離露底是實際的表面保護中斷。應區分受損位置、供應批次與環境，依原廠或本案資料判定合法修補或更換方式；均勻色澤不能證明保護層仍完整。",
+    "optionExplanations": [
+      "剝除剩餘塗層會擴大缺失。",
+      "正確：以露底標準分辨外觀與保護功能。",
+      "同樣見到變色，原因和處置不同。",
+      "貼紙不是核准長期保護層。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CLFMI：普通景觀鏈網欄的線徑、網目和表面配套",
+        "url": "https://chainlinkinfo.org/residential-quality-and-specification/"
+      },
+      {
+        "title": "UFGS 32 31 13：一般鏈網欄材料、柱位、固定與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2031%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1606",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1606,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "景觀網狀圍欄｜線形轉折控制",
+    "question": "遊園區網欄圖上依三條直線形成折點，測量只標了頭尾的兩個坐標。工班拉直總線後會跨進原來要保留的花圃。哪份追加資料最有用？",
+    "options": [
+      "只比頭尾兩支柱標高是否相同",
+      "從照片選最短走法作為設計線",
+      "只用頭尾當唯一控制值算總長",
+      "將個別折點坐標、相鄰跨構造與花圃邊界加入放樣和查驗"
+    ],
+    "answer": 3,
+    "solution": "頭尾定位不一定唯一決定中間線形，兩直點間可以有不同折線，這會改變占地和花圃接口。核准圖既有折點，就應在施工前先補布點記錄、真實邊界和各跨適用件，不能用直線替代。",
+    "explanation": "頭尾定位不一定唯一決定中間線形，兩直點間可以有不同折線，這會改變占地和花圃接口。核准圖既有折點，就應在施工前先補布點記錄、真實邊界和各跨適用件，不能用直線替代。",
+    "optionExplanations": [
+      "端部高程不能決定中間平面走向。",
+      "最短不代表滿足保護範圍及設計。",
+      "總長不能恢復中間轉折。",
+      "正確：正式控制由頭尾與各折點共同構成。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 32 31 13：一般鏈網欄材料、柱位、固定與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2031%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1607",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1607,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "景觀網狀圍欄｜立柱數量與共用端",
+    "question": "一條直的景觀網欄設成 6 跨，跨與跨之間只有一支共用柱，最左及最右各有一支端柱，中間沒有開口。總柱數及中間柱數為何？",
+    "options": [
+      "總 12、中央 10",
+      "總 7、中間 5",
+      "總 6、中央 4",
+      "總 8、中央 6"
+    ],
+    "answer": 1,
+    "solution": "六跨之間共有五個內部分界，每個分界只用一柱；兩個端點各須一支端柱，計七柱，其中五柱在中央分界。不能把每跨兩個端點直接倍算，因為相鄰跨的界柱在本題由兩跨共用。",
+    "explanation": "六跨之間共有五個內部分界，每個分界只用一柱；兩個端點各須一支端柱，計七柱，其中五柱在中央分界。不能把每跨兩個端點直接倍算，因為相鄰跨的界柱在本題由兩跨共用。",
+    "optionExplanations": [
+      "每跨兩支重複計入內部共用柱。",
+      "正確：內部五個分界加兩個物理端部即七支。",
+      "將跨數當成總柱數，少算端與共用關係。",
+      "把跨數當成中央分界數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 32 31 13：一般鏈網欄材料、柱位、固定與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2031%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1608",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1608,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "景觀網狀圍欄｜掛布造成的用途變更",
+    "question": "通風網欄已驗收，管理方事後想用大幅不透風的藝術布滿掛全跨。原設計未把布面受風納入欄件和地面固定。如何回應？",
+    "options": [
+      "網目原可透風，所以新布必不影響",
+      "布本身很輕，即使風大也不用查",
+      "不可僅由原網欄合格推定滿掛也合格，需審查新增受風及配套",
+      "把布色改淺，風作用便不會變"
+    ],
+    "answer": 2,
+    "solution": "開放網面和連續布面迎風的狀態不同，運轉中新增的荷載可能影響原本的支承配置。原欄件驗收只是題設網狀使用，不代表布幕組合已驗證，先釐清風作用、附著條件與核准程序，再決定是否適合挂設。",
+    "explanation": "開放網面和連續布面迎風的狀態不同，運轉中新增的荷載可能影響原本的支承配置。原欄件驗收只是題設網狀使用，不代表布幕組合已驗證，先釐清風作用、附著條件與核准程序，再決定是否適合挂設。",
+    "optionExplanations": [
+      "被布覆蓋的狀態不再等同原網目。",
+      "布的自重不代表受風作用。",
+      "正確：新用途改變工況，另須對應資料。",
+      "材色不是足夠證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 32 31 13：一般鏈網欄材料、柱位、固定與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2031%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1609",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1609,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "景觀網狀圍欄｜完成前後的柱距量法",
+    "question": "明細以相鄰兩柱同一高度的中心距控管，設計容許上限 2.35 m。現場只量到兩柱相向的近側邊緣淨距 2.30 m，左柱在量測方向尺寸 50 mm，右柱尺寸 70 mm。兩柱均平直且截面對稱，何者正確？",
+    "options": [
+      "中心距 2.42 m，高出上限 0.07 m",
+      "中心距 2.36 m，高出上限 0.01 m",
+      "中心距 2.24 m，符合",
+      "中心距就是 2.30 m，符合"
+    ],
+    "answer": 1,
+    "solution": "由兩柱近側量到的淨距不含每柱從相向邊到自身中心的一半柱寬。左半二十五、右半三十五毫米合六十毫米，加到二點三零得二點三六公尺，比上限二點三五高零點零一。應先依正確量測定義再判查驗結果。",
+    "explanation": "由兩柱近側量到的淨距不含每柱從相向邊到自身中心的一半柱寬。左半二十五、右半三十五毫米合六十毫米，加到二點三零得二點三六公尺，比上限二點三五高零點零一。應先依正確量測定義再判查驗結果。",
+    "optionExplanations": [
+      "把每個柱的全寬加進。",
+      "正確：兩半寬相加並正確比較上限。",
+      "應增加到兩中線，不應減去。",
+      "此為兩柱表面之間的淨空。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 32 31 13：一般鏈網欄材料、柱位、固定與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2031%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1610",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1610,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "景觀網狀圍欄｜外露圖示的保養區位",
+    "question": "本案景觀網欄有兩種表面處理，一種在水景附近、另一種在乾區。維護表只寫使用一般金屬清潔方式，並沒有將限制和區位標出。怎麼移交？",
+    "options": [
+      "只列柱數，不應保留表面產品資料",
+      "全部用同一方式清潔，顏色一致即可",
+      "保留分區完成圖、正確表面型號及原廠允許的清潔或補塗方式",
+      "把水景區照片移到乾區即可正確識別"
+    ],
+    "answer": 2,
+    "solution": "表面處理的清潔與修補適用於實際設備材別，而水景暴露條件可能使兩區採用的系統不同。應以可辨識的位置、批次型號及原廠方式建立維護指示，不可讓使用人只按外觀或統一週期來找一種通行的處理。",
+    "explanation": "表面處理的清潔與修補適用於實際設備材別，而水景暴露條件可能使兩區採用的系統不同。應以可辨識的位置、批次型號及原廠方式建立維護指示，不可讓使用人只按外觀或統一週期來找一種通行的處理。",
+    "optionExplanations": [
+      "柱數不能幫助辨認護層及修補方式。",
+      "色彩相似不能證明可用同一維護材料。",
+      "正確：資訊與現存分區裝設相符，可以安全移交。",
+      "錯配照片會使維護參考更不可靠。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CLFMI：普通景觀鏈網欄的線徑、網目和表面配套",
+        "url": "https://chainlinkinfo.org/residential-quality-and-specification/"
+      },
+      {
+        "title": "UFGS 32 31 13：一般鏈網欄材料、柱位、固定與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2031%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1611",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1611,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "景觀網狀圍欄｜護柱歪斜分辨",
+    "question": "已裝的某跨上緣看來和鄰跨一樣連續，實測一支柱卻朝植床方向傾斜，且本案有逐柱垂直度要求。承商以連續上緣合格要求放行。判斷何者較妥？",
+    "options": [
+      "調整網片的顏色會修復柱的實際垂直度",
+      "用整排柱的平均垂直度可忽略單一傾斜",
+      "上緣好看就不需檢查柱位",
+      "將此柱垂直度另按規格查驗及處置，不以整列上緣外觀替代"
+    ],
+    "answer": 3,
+    "solution": "連續上緣是多件構件配合後的群組外觀，單柱的傾斜可能在頂部線形仍看不出來。每一柱若另有垂直度要求，就應就其本體按基準量測並記錄位置，依核准要求調整後再復查相鄰跨功能。",
+    "explanation": "連續上緣是多件構件配合後的群組外觀，單柱的傾斜可能在頂部線形仍看不出來。每一柱若另有垂直度要求，就應就其本體按基準量測並記錄位置，依核准要求調整後再復查相鄰跨功能。",
+    "optionExplanations": [
+      "改色不會修復物理傾斜。",
+      "平均不能替代逐柱要求。",
+      "上緣和柱體姿態是不同檢項。",
+      "正確：保留獨立的垂直度測項及複驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 32 31 13：一般鏈網欄材料、柱位、固定與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2032%2031%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1376",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1376,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "兩個辦公層的地板都有出風口。甲用架高地板空腔作加壓供氣、地面小噴流形成下部混合區；乙採大面積低速末端、設計重點是維持明顯的垂直溫度分層。哪個解讀合理？",
+    "options": [
+      "只看回風格柵顏色即可判斷熱分層",
+      "末端都在低處不代表混合強度與溫度分布相同",
+      "只要出風口在地面，兩套系統必完全同型",
+      "兩者送風時一定沒有垂直溫差"
+    ],
+    "answer": 1,
+    "solution": "送風位置是判別的一項線索，還要比較出風幾何、噴流速度和室內上升熱流。題設甲可在低處先混合並保留上層溫差，乙是低速並以分層為設計重點，不能僅由出風口高度認為相同。",
+    "explanation": "送風位置是判別的一項線索，還要比較出風幾何、噴流速度和室內上升熱流。題設甲可在低處先混合並保留上層溫差，乙是低速並以分層為設計重點，不能僅由出風口高度認為相同。",
+    "optionExplanations": [
+      "回風口顏色不影響熱分層判別",
+      "正確：混合程度還由風口特性與熱浮力決定",
+      "同高度無法代表同氣流路徑",
+      "分層空調本來可能有可辨的垂直溫差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內氣流分配、架高地板送風與溫度分層",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch58/A23_Ch58_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1377",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1377,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "校舍用架高地板箱分配冷風，主機出口 16.0°C，地板腔入口 16.8°C，遠端末端出風 19.1°C。只問從地板腔入口至此末端的溫升，不含主機至入腔管線。答案為何？",
+    "options": [
+      "1.5 K",
+      "2.3 K",
+      "0.8 K",
+      "3.1 K"
+    ],
+    "answer": 1,
+    "solution": "題目先界定要查地板腔這一段，故起點為腔入口 16.8°C，終點是遠端出風 19.1°C。相減得 2.3 K，不要把主機到入腔前 0.8 K 的管路溫升也併入。",
+    "explanation": "題目先界定要查地板腔這一段，故起點為腔入口 16.8°C，終點是遠端出風 19.1°C。相減得 2.3 K，不要把主機到入腔前 0.8 K 的管路溫升也併入。",
+    "optionExplanations": [
+      "把兩段變化互相扣除不代表所求段",
+      "正確：比較同一限定段的起訖測點",
+      "只有主機到腔口的上游段",
+      "用主機點計入了上游管線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE：架高地板送風設計及空腔熱性能",
+        "url": "https://cbe.berkeley.edu/research/underfloor-air-distribution-design-guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1378",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1378,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "兩個共用樓板的樓層採架高地板供冷。量測確認上層空腔供氣從入腔到出風升溫，下層吊頂附近同時有冷卻現象。模型將樓板換熱全部計入兩層各自的外部熱源。應如何懷疑？",
+    "options": [
+      "上層氣溫升高即證明下層與樓板無關",
+      "同一樓板在任何計算邊界都只能寫成零熱流",
+      "兩層只要室外溫度相同就不必對樓板處理",
+      "共用板兩側熱交換是兩層間的耦合，應按各邊界的方向查量，不能兩次認列成獨立外部熱源"
+    ],
+    "answer": 3,
+    "solution": "樓板是一個熱容量與傳能界面，按單獨區域建帳要記各邊界與方向，合併看整棟則跨區傳能不能再當兩份新引入的熱量。題設的變化同時發生只是線索，仍應比對測點與能量收支。",
+    "explanation": "樓板是一個熱容量與傳能界面，按單獨區域建帳要記各邊界與方向，合併看整棟則跨區傳能不能再當兩份新引入的熱量。題設的變化同時發生只是線索，仍應比對測點與能量收支。",
+    "optionExplanations": [
+      "上層量測不排除樓板和下層互有影響",
+      "跨區邊界可以有非零熱流",
+      "外溫相同不消除分區動態蓄熱",
+      "正確：須區分區帳與全棟合併帳，避免雙計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE：架高地板送風設計及空腔熱性能",
+        "url": "https://cbe.berkeley.edu/research/underfloor-air-distribution-design-guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1379",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1379,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "遠近兩個出風口的實測質量流量相同，附近空間氣溫皆 25°C，但遠端出風比近端高 3 K。只比較這兩口的顯冷效果，每口 0.22 kg/s、空氣比熱 1.0 kJ/(kg·K)，差多少？",
+    "options": [
+      "遠端多 0.66 kW",
+      "遠端少 0.66 kW",
+      "遠端少 3.00 kW",
+      "容量一定相同"
+    ],
+    "answer": 1,
+    "solution": "在相同室溫、相同流量之下，較暖的末端送風使房間到送風的溫差減少 3 K。由顯熱關係得遠端少 0.22×1.0×3＝0.66 kW。不能以相同風量就推論兩地冷量也相同。",
+    "explanation": "在相同室溫、相同流量之下，較暖的末端送風使房間到送風的溫差減少 3 K。由顯熱關係得遠端少 0.22×1.0×3＝0.66 kW。不能以相同風量就推論兩地冷量也相同。",
+    "optionExplanations": [
+      "差值大小對但方向相反",
+      "正確：供風溫升減少顯熱驅動溫差",
+      "沒把溫差乘上流量及比熱",
+      "相同風量不排除送風溫度不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE：架高地板送風設計及空腔熱性能",
+        "url": "https://cbe.berkeley.edu/research/underfloor-air-distribution-design-guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1380",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1380,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "同一教學空間，坐姿頭部及腳踝測點分別為 25.2°C、22.8°C；天花回風為 29.5°C。題設舒適檢核只比坐姿兩測點且上限 2.5 K。結果為何？",
+    "options": [
+      "2.5 K，恰等於題設門檻",
+      "6.7 K，超過題設門檻",
+      "2.4 K，達題設上限要求",
+      "4.3 K，超過題設門檻"
+    ],
+    "answer": 2,
+    "solution": "檢核依題設定義比較頭部與腳踝，而非天花回風與任一人體測點。因此溫差為 25.2－22.8＝2.4 K，比題定 2.5 K 小 0.1 K。題設上限不是所有用途與標準的通用數字。",
+    "explanation": "檢核依題設定義比較頭部與腳踝，而非天花回風與任一人體測點。因此溫差為 25.2－22.8＝2.4 K，比題定 2.5 K 小 0.1 K。題設上限不是所有用途與標準的通用數字。",
+    "optionExplanations": [
+      "把規格上限當作實際量得差值",
+      "誤拿天花回風對腳踝",
+      "正確：兩人體測點的差符合單項要求",
+      "誤拿天花回風對頭部"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內氣流分配、架高地板送風與溫度分層",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch58/A23_Ch58_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1381",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1381,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "挑高展廳原只在首層供站立參觀，上方熱分層區沒有人。新計畫增加可久坐的夾層座位，但保留同一組低處風口與溫控。哪個原判定最需要重查？",
+    "options": [
+      "原風量若沒改，使用模式與溫度分層便永遠相同",
+      "首層原有舒適點足以證明夾層也舒適",
+      "原本不占用的高處已成為占用層，宜對新增座位檢查溫度、氣流與負荷",
+      "高度一增加便可假定座位溫度一定變低"
+    ],
+    "answer": 2,
+    "solution": "分層送風的評估依人實際停留的高度和位置。原不占用而可有較暖空氣的上層，改為久坐席後其熱環境不再能排除於占用範圍之外；這需要再確認負荷與局部量測，不能沿用首層結論。",
+    "explanation": "分層送風的評估依人實際停留的高度和位置。原不占用而可有較暖空氣的上層，改為久坐席後其熱環境不再能排除於占用範圍之外；這需要再確認負荷與局部量測，不能沿用首層結論。",
+    "optionExplanations": [
+      "同一風量不能保證改裝前後條件相同",
+      "低處測值不代表夾層的局部條件",
+      "正確：新增使用高度改變評估邊界",
+      "溫度方向由送風與現場熱條件決定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內氣流分配、架高地板送風與溫度分層",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch58/A23_Ch58_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1382",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1382,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "以相同溫度探頭量同一立線，0.10 m 處為 22.1°C、0.60 m 為 22.3°C、1.10 m 為 22.5°C、1.60 m 為 24.1°C。僅比較三個等高段的局部增溫率，最大在哪段？",
+    "options": [
+      "0.60～1.10 m，1.6 K/m",
+      "1.10～1.60 m，3.2 K/m",
+      "三段相同，因每段高差都是 0.50 m",
+      "0.10～0.60 m，0.4 K/m"
+    ],
+    "answer": 1,
+    "solution": "三段高差都為 0.50 m，局部溫度增量分別是 0.2、0.2 和 1.6 K，換成梯度就是 0.4、0.4、3.2 K/m。不能把整立線平均梯度代替第三段較急的溫度上升。",
+    "explanation": "三段高差都為 0.50 m，局部溫度增量分別是 0.2、0.2 和 1.6 K，換成梯度就是 0.4、0.4、3.2 K/m。不能把整立線平均梯度代替第三段較急的溫度上升。",
+    "optionExplanations": [
+      "次段同樣只升 0.2 K",
+      "正確：末段差 1.6 K 除 0.50 m 最大",
+      "相同高差可有不同溫度增量",
+      "該段數值對但不是最大"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內氣流分配、架高地板送風與溫度分層",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch58/A23_Ch58_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1383",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1383,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "決定是否有吹腳不適時，一個地板風口出風面平均 0.65 m/s。這份報告沒有測離風口旁固定座椅腳踝處的速度和溫度。為何不能直接判定座位一定不舒服？",
+    "options": [
+      "風口面速度不是坐姿腳踝處的實際速度，還須看距離及局部溫度",
+      "風口面速度不論位置一律等於房間平均",
+      "腳踝只感受濕度，完全不受風速與溫度影響",
+      "只要把同一風口關小便可替代舒適驗證"
+    ],
+    "answer": 0,
+    "solution": "出風後的空氣射流會擴散、混入周圍空氣並衰減，因此標示的出風面速度與固定座椅的位置不能互代。應針對座位腿腳所在的占用點，搭配速度、局部溫度和時段判讀。",
+    "explanation": "出風後的空氣射流會擴散、混入周圍空氣並衰減，因此標示的出風面速度與固定座椅的位置不能互代。應針對座位腿腳所在的占用點，搭配速度、局部溫度和時段判讀。",
+    "optionExplanations": [
+      "正確：量對位置才能討論個別工位的吹風感",
+      "整室非均勻，風口速度不等於平均",
+      "吹風感與局部速度和溫度都相關",
+      "先有局部證據才知道調整後效果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內氣流分配、架高地板送風與溫度分層",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch58/A23_Ch58_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1384",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1384,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "風口原核准位置在走道旁，家具布置改成風口正上方是密封底座。其他風口維持原狀。地板設備總送風量目前與原稿接近，是否表示這個工位的供氣一定正常？",
+    "options": [
+      "可以，密封底座只改外觀不影響運動空氣",
+      "不能，且所有下游風口的流量必等比下降",
+      "不能，總量可以維持但局部出風可能受遮擋而再分配",
+      "可以，只看主機總量就等於各工位量測已達標"
+    ],
+    "answer": 2,
+    "solution": "主機總流量是若干支流的加總，不代表每個風口都維持原分配。遮住一個出口可能讓它的氣流受阻並移向其他路徑；應比對現況家具、局部風口及工位，不能只看總表。",
+    "explanation": "主機總流量是若干支流的加總，不代表每個風口都維持原分配。遮住一個出口可能讓它的氣流受阻並移向其他路徑；應比對現況家具、局部風口及工位，不能只看總表。",
+    "optionExplanations": [
+      "不透氣物體可造成局部流路阻擋",
+      "無法由題設確定所有末端以相同比例變化",
+      "正確：總量不能排除局部供風被改動",
+      "以總表代替末端會漏掉重新分配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內氣流分配、架高地板送風與溫度分層",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch58/A23_Ch58_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1385",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1385,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "測試時機組送進某地板腔 1.50 m³/s，核對到所有指定風口總和為 1.32 m³/s。題設穩態、同一密度、沒有二次補氣，另有漏氣且量測無誤。出口外的流量占供入比例為何？",
+    "options": [
+      "12%",
+      "13.6%",
+      "88%",
+      "18%"
+    ],
+    "answer": 0,
+    "solution": "穩態、等密度使體積流量可直接做平衡，未由指定末端送出的量是 1.50－1.32＝0.18 m³/s。分母按題意是供入量 1.50 m³/s，所以比例 12%，這與是否通過指定末端有關。",
+    "explanation": "穩態、等密度使體積流量可直接做平衡，未由指定末端送出的量是 1.50－1.32＝0.18 m³/s。分母按題意是供入量 1.50 m³/s，所以比例 12%，這與是否通過指定末端有關。",
+    "optionExplanations": [
+      "正確：用差額除以供入總量",
+      "誤以指定風口的流量作分母",
+      "88% 是已到達指定風口的比例",
+      "把差額的數字直接當百分比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內氣流分配、架高地板送風與溫度分層",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch58/A23_Ch58_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1386",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1386,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "一個地板腔原以靜壓感測器放在遠端調風。改造把感測器移到進風口旁；在同樣讀到 25 Pa 的控制設定下，末端整體出風變了。哪項測試能排除「量的不是同一參考控制點」？",
+    "options": [
+      "先將兩個探頭都校零後便不量兩點空間差",
+      "用過去的入口溫度估算兩點靜壓，不用實測",
+      "以每個探頭 Pa 名稱一致判定兩位置實際壓力必一樣",
+      "用一致的室內壓力基準同時量兩個腔內位置，並比對各口流量"
+    ],
+    "answer": 3,
+    "solution": "感測位置可能讓回授目標從遠端改成入口。儀表同樣顯示 25 Pa 仍不保證整個腔內分布相同，應共同參考室壓、在相同狀態同步量兩處與末端流量，比對位置差與校正誤差。",
+    "explanation": "感測位置可能讓回授目標從遠端改成入口。儀表同樣顯示 25 Pa 仍不保證整個腔內分布相同，應共同參考室壓、在相同狀態同步量兩處與末端流量，比對位置差與校正誤差。",
+    "optionExplanations": [
+      "正確零點不能使物理測點變成同一處",
+      "溫度不能直接推回局部靜壓",
+      "相同單位不代表數值及取樣點相同",
+      "正確：同基準對時可辨別位置差及其末端結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內氣流分配、架高地板送風與溫度分層",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch58/A23_Ch58_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1387",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1387,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "甲乙兩區的地板送風空腔按設計互相獨立。竣工時隔板下發現一處洞口；兩區壓差方向已由儀器確認為由甲指向乙。哪項最值得先列入功能核查？",
+    "options": [
+      "兩區溫度一定完全相同，只因有一處開口",
+      "甲乙所有風口能力必同時提高",
+      "只要量測在同一天，隔板洞口不影響風量平衡",
+      "隔板漏通讓分區供氣可跨區，原本獨立平衡應重新核對"
+    ],
+    "answer": 3,
+    "solution": "分區隔板用來限制未設計的旁通。洞口若與區間壓力差同時存在，送風可能跨區而改變各區原定流量和控制關係；但題設沒有足夠資料量化跨流或斷言區溫、每口流量一定改成什麼值。",
+    "explanation": "分區隔板用來限制未設計的旁通。洞口若與區間壓力差同時存在，送風可能跨區而改變各區原定流量和控制關係；但題設沒有足夠資料量化跨流或斷言區溫、每口流量一定改成什麼值。",
+    "optionExplanations": [
+      "開口不能保證兩區熱環境相同",
+      "跨流不表示所有末端都獲益",
+      "量測日期不會消除開口的流路",
+      "正確：查各自平衡與實際空腔連通"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內氣流分配、架高地板送風與溫度分層",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch58/A23_Ch58_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1388",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1388,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "同一外牆帶西曬區的地板風口實測溫度比內區高，西曬區也有更多熱負荷。比較兩區冷量時，若以主機出口溫度作兩區共同的末端送風溫度，最可能忽略什麼？",
+    "options": [
+      "主機和末端的溫度只能以外牆方位推回精確值",
+      "只要同一主機就不能有分區熱負荷差",
+      "地板風口溫度已經更暖，代表末端顯冷必更多",
+      "進入室內前的腔內換熱與各區實際出風溫度差"
+    ],
+    "answer": 3,
+    "solution": "架高腔體送風沿途可能與結構板和地板換熱，且路徑、接觸與區域工況不同。顯冷比較應用各區實際送風溫度及室側條件，不能把上游主機一個讀值當成所有末端讀數。",
+    "explanation": "架高腔體送風沿途可能與結構板和地板換熱，且路徑、接觸與區域工況不同。顯冷比較應用各區實際送風溫度及室側條件，不能把上游主機一個讀值當成所有末端讀數。",
+    "optionExplanations": [
+      "方位是影響因子而非精確量測結果",
+      "同主機的服務區仍可有不同負荷",
+      "較暖供風在其他相同時反而提供較小顯冷",
+      "正確：區分上游輸送與末端實際條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE：架高地板送風設計及空腔熱性能",
+        "url": "https://cbe.berkeley.edu/research/underfloor-air-distribution-design-guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1389",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1389,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "要分辨地板腔中「路徑長度」與「樓板溫度」何者與運行溫升較相關。甲遠路同時經過較暖的板段，乙路徑短且板溫低；只比較這兩條路不能排除什麼？",
+    "options": [
+      "兩影響同時變動，宜用另組控制相同板溫或路徑的資料",
+      "只能是板溫造成，不須記錄路徑",
+      "只能是路徑長度造成，由兩組就可排除板溫",
+      "兩者都不能影響送風熱變化，測值必錯"
+    ],
+    "answer": 0,
+    "solution": "遠路同時有較暖板面，兩個影響在現有資料中沒有分離，單次兩組比較不能建立各自的效應。可補一組在相同板溫下比較不同路徑，或固定路徑比較不同板溫，並保持其他條件可比。",
+    "explanation": "遠路同時有較暖板面，兩個影響在現有資料中沒有分離，單次兩組比較不能建立各自的效應。可補一組在相同板溫下比較不同路徑，或固定路徑比較不同板溫，並保持其他條件可比。",
+    "optionExplanations": [
+      "正確：以對照方式拆開原本共變的兩因素",
+      "同樣沒有獨立控制路徑",
+      "原資料沒有獨立控制板溫",
+      "兩者都可能影響地板腔換熱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE：架高地板送風設計及空腔熱性能",
+        "url": "https://cbe.berkeley.edu/research/underfloor-air-distribution-design-guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1390",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1390,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "一間試驗室轉換了地板風口型式。前後總風量相同，但原用亂流擴散風口，新用較垂直且射程更高的型式。其他條件可比。什麼結果不能用「風量相同」直接排除？",
+    "options": [
+      "高低層的溫度差能由風量唯一確定",
+      "下部混合區高度、溫度剖面與局部風感不同",
+      "若發生溫度差一定因主機增加風量",
+      "所有測點流速和溫度必與原來完全相同"
+    ],
+    "answer": 1,
+    "solution": "等流量只讓通過風口的總體積相同。出風方向和射程可改變氣流向上延伸、混入室內空氣的程度與占用層的狀態，因而需要用固定測點重新檢查熱分層與局部風感。",
+    "explanation": "等流量只讓通過風口的總體積相同。出風方向和射程可改變氣流向上延伸、混入室內空氣的程度與占用層的狀態，因而需要用固定測點重新檢查熱分層與局部風感。",
+    "optionExplanations": [
+      "溫度剖面還受熱負荷布置和末端型式影響",
+      "正確：同流量並不固定射流方向及有效射程",
+      "題設風量相同，不能把差異自動歸給增量",
+      "不同型式可改變局部速度及溫度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內氣流分配、架高地板送風與溫度分層",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch58/A23_Ch58_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1391",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1391,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "某展館有坐式閱讀區及站式展覽區。該次調整只量離地 0.6 m 的同一排探頭，位置相隔很多，但沒有其他高度。何者是最直接的缺口？",
+    "options": [
+      "把每點乘以展廳層高可代替頭腳溫差",
+      "只要量同一高度愈多點便可直接得到垂直梯度",
+      "水平方向有多點，仍缺各種使用姿態的垂直剖面",
+      "站姿區一定不需要考量高度差"
+    ],
+    "answer": 2,
+    "solution": "橫向多點能顯示 0.6 m 高度的平面差異，卻不能得出同一工位向上或向下的溫度改變。要評估坐、站人員所處的分層，需要針對其占用高度選擇代表位置並量測多個高度。",
+    "explanation": "橫向多點能顯示 0.6 m 高度的平面差異，卻不能得出同一工位向上或向下的溫度改變。要評估坐、站人員所處的分層，需要針對其占用高度選擇代表位置並量測多個高度。",
+    "optionExplanations": [
+      "乘層高不能創造未知的頭踝實測差",
+      "同一高度的差不是垂直梯度",
+      "正確：平面測點數不解決所欠的高度變項",
+      "站式區同樣存在不同人體高度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內氣流分配、架高地板送風與溫度分層",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch58/A23_Ch58_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1392",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1392,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "改裝展廳用活動地板原可彈性移動風口，業主新加一段下沉設備台。台下外殼由架高地板面延至樓板，占去送風腔截面。外殼透氣性未知。圖面協調先看哪項？",
+    "options": [
+      "原有地板腔流路是否仍連續，必要時重查分配與各區壓力",
+      "設備顏色比跨腔截面的實際占用更重要",
+      "台面標高能完全說明腔內流況",
+      "樓板負荷不增加就表示空調沒有影響"
+    ],
+    "answer": 0,
+    "solution": "做為供氣路徑的地板空腔不只是設備藏放處。新盒體若截斷通路或縮小有效截面，就可能改變通過條件和區間分配；應先確認剖面、通路和設計後的壓力/風量。",
+    "explanation": "做為供氣路徑的地板空腔不只是設備藏放處。新盒體若截斷通路或縮小有效截面，就可能改變通過條件和區間分配；應先確認剖面、通路和設計後的壓力/風量。",
+    "optionExplanations": [
+      "正確：查空腔氣流連通和可用截面",
+      "外觀無助於確認空氣有效通路",
+      "一項標高無法告訴你通路是否被截斷",
+      "結構負荷與供氣流路是不同檢核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE：架高地板送風設計及空腔熱性能",
+        "url": "https://cbe.berkeley.edu/research/underfloor-air-distribution-design-guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1393",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1393,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "夜間後第一次啟停測試測到新風口溫度異常偏高，隔天因前一天持續運轉，首次讀值較低。欲用這兩筆比較設備改版成效應先查什麼？",
+    "options": [
+      "第一次讀值一定等於整日穩態，因此不必記起動狀態",
+      "兩筆之差全是外氣溫度，無需核對其他狀態",
+      "開機前樓板及空腔熱狀態和該次運行時間是否可比",
+      "直接以日曆相鄰推論樓板蓄熱相同"
+    ],
+    "answer": 2,
+    "solution": "架高地板供風沿途和樓板、腔體換熱，前一段運轉可讓結構蓄熱狀態不同。比較兩次改版成效須辨別是在相同起始熱狀況與同一開機時間點，還是在比較彼此不相當的暖機過程。",
+    "explanation": "架高地板供風沿途和樓板、腔體換熱，前一段運轉可讓結構蓄熱狀態不同。比較兩次改版成效須辨別是在相同起始熱狀況與同一開機時間點，還是在比較彼此不相當的暖機過程。",
+    "optionExplanations": [
+      "起動過程和穩態不是一回事",
+      "缺乏證據不能把全部差值歸給外氣",
+      "正確：先控制熱歷史及測量時間",
+      "日期相鄰不保證蓄熱相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE：架高地板送風設計及空腔熱性能",
+        "url": "https://cbe.berkeley.edu/research/underfloor-air-distribution-design-guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1394",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1394,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "某辦公樓的地板腔全層共用一個壓力控制，但周邊加裝可獨立輸出熱量的末端。早晨內區需要供冷，周邊靠窗座位需少量供熱。如果把整層供氣一起改暖來服務周邊，最直接要重新查什麼？",
+    "options": [
+      "內區冷量會自動增加，因共同空腔壓差設定與原來相同",
+      "共用供氣溫度的變動是否削弱內區冷量，以及周邊末端能否獨立滿足其負荷",
+      "只查建築屋頂平均色澤，不必比各區負荷",
+      "只要周邊變舒適就無須查內區"
+    ],
+    "answer": 1,
+    "solution": "各區可在同一時段有方向不同的熱需求。把共用供氣一起變暖可能讓原本受冷的內區失去部分顯冷，壓力設定未變也不能消除供氣溫度的影響。應將共同供氣與周邊獨立末端的角色分開檢查。",
+    "explanation": "各區可在同一時段有方向不同的熱需求。把共用供氣一起變暖可能讓原本受冷的內區失去部分顯冷，壓力設定未變也不能消除供氣溫度的影響。應將共同供氣與周邊獨立末端的角色分開檢查。",
+    "optionExplanations": [
+      "原壓差不保證原顯冷功率",
+      "正確：先追蹤共同控制對不同需求區的影響",
+      "屋頂顏色不足以此處取代分區熱負荷比較",
+      "周邊結果不能代表內區服務品質"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內氣流分配、架高地板送風與溫度分層",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch58/A23_Ch58_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1395",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1395,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "架高地板送風與熱分層",
+    "question": "下部供冷系統調整後，走道溫度降了但可移動隔板後的桌位沒變。條件可比，若要回報成效，何項比只給整層平均溫度有用？",
+    "options": [
+      "只取兩地中較低讀值代表全層",
+      "把原始測點全部刪掉只保留總送風量",
+      "分別給走道和桌位的前後差，並標出相對風口與隔板位置",
+      "只量吊頂回風就等同桌位資料"
+    ],
+    "answer": 2,
+    "solution": "對使用者而言，桌位的實際熱環境不會被不同位置較佳的平均值取代。分區呈現前後差並記錄風口、家具與隔屏等條件，有助判斷冷量變化究竟落在哪個空間和占用位置。",
+    "explanation": "對使用者而言，桌位的實際熱環境不會被不同位置較佳的平均值取代。分區呈現前後差並記錄風口、家具與隔屏等條件，有助判斷冷量變化究竟落在哪個空間和占用位置。",
+    "optionExplanations": [
+      "挑最冷點會掩蓋桌位狀態",
+      "送風總量不足以定位局部效果",
+      "正確：把改善與未改善地帶分開保留",
+      "吊頂位置與坐姿工位不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內氣流分配、架高地板送風與溫度分層",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch58/A23_Ch58_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1502",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1502,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "私立普通型高中分別研究直轄市甲地及非直轄市的乙縣兩個設校方案。若僅比較《高級中等教育法》第 4 條的設立程序，何者正確？",
+    "options": [
+      "甲乙都由地方主管機關核定後報中央備查",
+      "甲由直轄市主管機關核定後報中央備查，乙由中央主管機關核定",
+      "甲乙皆由中央核定",
+      "甲由中央核定，乙由縣核定後報中央備查"
+    ],
+    "answer": 1,
+    "solution": "私立高中不能直接套用地方公立高中依設立層級核定的規則。第 4 條就私校按設校地區分流：直轄市仍由市主管機關作核定決定，再報中央備查；非直轄市的縣市案件則由中央直接核定。",
+    "explanation": "私立高中不能直接套用地方公立高中依設立層級核定的規則。第 4 條就私校按設校地區分流：直轄市仍由市主管機關作核定決定，再報中央備查；非直轄市的縣市案件則由中央直接核定。",
+    "optionExplanations": [
+      "非直轄市私校不是地方核定",
+      "正確：正確比較兩地的決定機關",
+      "忽略直轄市私校的地方核定",
+      "兩地均錯置核定層級"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "高級中等教育法第 4 條（民國 115/9/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0060043&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1503",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1503,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "一所普通型高中擬在相鄰縣設新據點，經營上需要完整的教學單位，也規劃完整的獨立行政單位。只就《高級中等以下學校及其分校分部設立變更停辦辦法》第 3 條，這套組織構想最符合哪一種？",
+    "options": [
+      "同一校區硬體擴建，無須區分組織類型",
+      "分部，因任何跨縣教學點皆屬分部",
+      "短期借用社區設施，不構成校務單位",
+      "分校"
+    ],
+    "answer": 3,
+    "solution": "法規區分的是組織與地點，不是建築物數量。跨縣市單獨設置，而教學與行政皆完整，符合分校特徵；分部則是隸屬本校的教學單位，必要時可設行政分支，而非以完整的獨立行政架構界定。",
+    "explanation": "法規區分的是組織與地點，不是建築物數量。跨縣市單獨設置，而教學與行政皆完整，符合分校特徵；分部則是隸屬本校的教學單位，必要時可設行政分支，而非以完整的獨立行政架構界定。",
+    "optionExplanations": [
+      "另縣設完整組織並非單純擴建",
+      "跨縣非分部的唯一判定條件",
+      "借用設施與設置完整學校組織不同",
+      "正確：符合地點與單位兩項特徵"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "高級中等以下學校及其分校分部設立變更停辦辦法第 3 條（民國 112/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0060030&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1504",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1504,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "私立國民小學規劃 244 名學生，不申請任何社區公共設施面積酌減。就設立基準的校地可開發使用面積，最低多少？",
+    "options": [
+      "2,700 m²",
+      "3,050 m²",
+      "3,500 m²",
+      "3,840 m²"
+    ],
+    "answer": 2,
+    "solution": "應先採用私立國小前 180 名學生的 2,700 平方公尺基準，再對 244−180＝64 人逐一加計 12.5 平方公尺，增加量為 800 平方公尺。最低可開發使用面積為 3,500 平方公尺，不是地籍面積總和即當然合格。",
+    "explanation": "應先採用私立國小前 180 名學生的 2,700 平方公尺基準，再對 244−180＝64 人逐一加計 12.5 平方公尺，增加量為 800 平方公尺。最低可開發使用面積為 3,500 平方公尺，不是地籍面積總和即當然合格。",
+    "optionExplanations": [
+      "漏算超過 180 人的增加量",
+      "混用其他人數界線所致，並非加計 64 人",
+      "正確：2,700＋64×12.5＝3,500",
+      "在本題人數及所定單價下無此結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "高級中等以下學校及其分校分部設立變更停辦辦法第 7 條（民國 112/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0060030&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1505",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1505,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "新設普通型高中只有 580 名學生。校方取得對鄰近社區公共體育設施 1,200 m² 的使用同意證明，主管機關核准就可提供面積按法定最高比例酌減，且不觸及五分之一上限。僅就此項計算，酌減後最低校地可開發使用面積為何？",
+    "options": [
+      "20,000 m²",
+      "18,800 m²",
+      "19,800 m²",
+      "19,400 m²"
+    ],
+    "answer": 3,
+    "solution": "學生未超過 600 人，適用 2 公頃的校地基準，即 20,000 平方公尺。主管機關核准依可提供公共設施面積乘二分之一酌減，減量為 600 平方公尺。題目交代未觸及另一項上限，故最低可開發使用面積為 19,400 平方公尺。",
+    "explanation": "學生未超過 600 人，適用 2 公頃的校地基準，即 20,000 平方公尺。主管機關核准依可提供公共設施面積乘二分之一酌減，減量為 600 平方公尺。題目交代未觸及另一項上限，故最低可開發使用面積為 19,400 平方公尺。",
+    "optionExplanations": [
+      "未扣核准的酌減量",
+      "錯將可提供設施面積全額扣除",
+      "低於 600 人不按差額逐人扣減",
+      "正確：20,000−1,200÷2＝19,400"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "高級中等以下學校及其分校分部設立變更停辦辦法第 9 條（民國 112/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0060030&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1506",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1506,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "農業類技術型高中以 560 名學生擬新設，有 2.1 公頃可開發校地，但目前未規劃另外的實習農場用地。假定沒有例外或校地酌減，哪項意見符合本辦法第 10 條？",
+    "options": [
+      "一般校地基準縱已滿足，仍應另有至少 5 公頃實習農場用地",
+      "校地與農場面積合計達 5 公頃即可",
+      "只有學生超過 600 人才需要實習農場用地",
+      "可在既有 2.1 公頃校地中畫一塊模型農場，因法規未要求另備用地"
+    ],
+    "answer": 0,
+    "solution": "560 人所適用的一般校地門檻是 2 公頃，2.1 公頃已超過這項門檻。但農業類技術型高中的實習農場屬另外的用地要求，面積至少 5 公頃；600 人是一般校地加計的界線，不是農場義務的起點。",
+    "explanation": "560 人所適用的一般校地門檻是 2 公頃，2.1 公頃已超過這項門檻。但農業類技術型高中的實習農場屬另外的用地要求，面積至少 5 公頃；600 人是一般校地加計的界線，不是農場義務的起點。",
+    "optionExplanations": [
+      "正確：適當區分一般校地與額外用地",
+      "把兩種獨立門檻錯合為共同總額",
+      "農場與學生數的加計門檻無此連結",
+      "違反「另有」的要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "高級中等以下學校及其分校分部設立變更停辦辦法第 10 條（民國 112/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0060030&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1507",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1507,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "主管機關指定一所新設公立高中辦理學校型態實驗教育。計畫提到校地、校舍與設備實際需求不同於一般高中；就本辦法第 10-1 條，何者正確？",
+    "options": [
+      "得專案報主管機關許可，但學生學習活動面積仍有實驗教育法規底線",
+      "專案只容許調整師資，不涉及校地或校舍",
+      "公私立既有高中均自動享有相同例外",
+      "只要冠實驗教育之名即可自行排除面積規定"
+    ],
+    "answer": 0,
+    "solution": "第 10-1 條是在法定指定新設公立高中辦理實驗教育的前提下，容許依實際需求對校地、校舍及設備申請專案許可。即使核准，學生學習活動用面積仍不能低於該條轉引的學校型態實驗教育實施條例標準。",
+    "explanation": "第 10-1 條是在法定指定新設公立高中辦理實驗教育的前提下，容許依實際需求對校地、校舍及設備申請專案許可。即使核准，學生學習活動用面積仍不能低於該條轉引的學校型態實驗教育實施條例標準。",
+    "optionExplanations": [
+      "正確：完整保留專案程序與面積底線",
+      "法規明列校地、校舍及其他設備",
+      "忽略指定、新設及公立等前提",
+      "例外須主管機關許可"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "高級中等以下學校及其分校分部設立變更停辦辦法第 10-1 條（民國 112/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0060030&flno=10-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1508",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1508,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "既有學校法人規劃其第二所私立學校，工程團隊將完工和立案里程碑直接排為「重新從法人原登記日起算三年」。就設立變更停辦辦法第 11 條，哪項修正正確？",
+    "options": [
+      "改以校務會議同意後三年起算",
+      "第二所可先立案，籌設期限並不適用",
+      "依學校主管機關許可的籌設期限完成籌設與立案許可",
+      "改以建照核發後三年起算"
+    ],
+    "answer": 2,
+    "solution": "三年由法人設立登記起算，對應的是學校法人依擬籌設計畫首先設立的學校。既有法人後續增設學校，應以學校主管機關核許的籌設期限為排程基準，須在該期限內同時完成學校籌設及立案許可。",
+    "explanation": "三年由法人設立登記起算，對應的是學校法人依擬籌設計畫首先設立的學校。既有法人後續增設學校，應以學校主管機關核許的籌設期限為排程基準，須在該期限內同時完成學校籌設及立案許可。",
+    "optionExplanations": [
+      "校務會議並非所定增設期限基準",
+      "立案與籌設都在期限要求內",
+      "正確：正確辨別首辦與增設兩種期限",
+      "條文未用建照作增設期限的起點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "高級中等以下學校及其分校分部設立變更停辦辦法第 11 條（民國 112/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0060030&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1509",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1509,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "私立高中擬在不同縣市另設分部，已完成籌設計畫、校務會議及董事會同意。就設立變更停辦辦法第 12 條，本校主管機關核定前還有哪項跨域程序？",
+    "options": [
+      "由分部所在地里辦公處先核發學校設立許可",
+      "須先徵得分部所在地主管機關同意",
+      "由所在地主管機關單獨核定，以取代本校主管機關",
+      "直接核定，再由所在地主管機關補作備查"
+    ],
+    "answer": 1,
+    "solution": "學校內部會議是送審前的治理程序，並不能替代跨域主管機關協調。學校設分校或跨直轄市、縣市設分部時，由本校主管機關於核定之前徵得據點所在地主管機關同意，仍由本校主管機關辦理核定。",
+    "explanation": "學校內部會議是送審前的治理程序，並不能替代跨域主管機關協調。學校設分校或跨直轄市、縣市設分部時，由本校主管機關於核定之前徵得據點所在地主管機關同意，仍由本校主管機關辦理核定。",
+    "optionExplanations": [
+      "里辦公處不是此程序的同意機關",
+      "正確：符合跨域據點的先同意、後核定程序",
+      "所在地主管機關同意不取代本校主管機關核定",
+      "同意須在核定之前，不是事後備查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "高級中等以下學校及其分校分部設立變更停辦辦法第 12 條（民國 112/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0060030&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1510",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1510,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "普通型高中本校原定服務 850 人，擬新設同縣的分部。只依設立變更停辦辦法第 15 條，以該類學校法定最低校地基準計算，不加計特定學生規模，也不考慮酌減。分部校地最低多少？",
+    "options": [
+      "10,000 m²",
+      "20,000 m²",
+      "11,250 m²",
+      "4,000 m²"
+    ],
+    "answer": 0,
+    "solution": "分部採該級、該類學校設立的最低校地面積二分之一。普通型高中的最低基準為 2 公頃，即 20,000 平方公尺。題目限定按最低基準，不能將本校規劃的 850 人代入另一項加計公式，所以分部基準為 10,000 平方公尺。",
+    "explanation": "分部採該級、該類學校設立的最低校地面積二分之一。普通型高中的最低基準為 2 公頃，即 20,000 平方公尺。題目限定按最低基準，不能將本校規劃的 850 人代入另一項加計公式，所以分部基準為 10,000 平方公尺。",
+    "optionExplanations": [
+      "正確：20,000÷2＝10,000",
+      "未按分部折半",
+      "套入本校規模再折半，非題定基準",
+      "誤用五分之一而非二分之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "高級中等以下學校及其分校分部設立變更停辦辦法第 15 條（民國 112/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0060030&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1511",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1511,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "既有高中在甲縣有本校，於乙縣核准設立跨縣分部。校舍團隊為新據點製作設置報告，須敘明依本辦法第 17 條應以哪個行政區域辦理該分部招生事宜？",
+    "options": [
+      "分部所在地乙縣",
+      "總校地址甲縣",
+      "由兩縣人口較多者決定",
+      "取主要經費補助機關辦公地址"
+    ],
+    "answer": 0,
+    "solution": "規則以實際設置分部的地理位置決定跨域分部招生事宜的辦理區域。甲縣的本校雖仍是上級校務組織，但不能因此以本校所在地取代位在乙縣的分部；經費機關與人口規模也不是該條要件。",
+    "explanation": "規則以實際設置分部的地理位置決定跨域分部招生事宜的辦理區域。甲縣的本校雖仍是上級校務組織，但不能因此以本校所在地取代位在乙縣的分部；經費機關與人口規模也不是該條要件。",
+    "optionExplanations": [
+      "正確：應用分部所在地的行政區域",
+      "跨縣分部不以本校所在地作此判定",
+      "條文不比較兩地人口",
+      "經費來源不是招生區域依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "高級中等以下學校及其分校分部設立變更停辦辦法第 17 條（民國 112/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0060030&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1512",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1512,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "一所高中僅改名，不更換學校類型、校地或組織級別。私立學校主管機關與學校法人主管機關不同。依設立變更停辦辦法第 20 條，哪項先後分工正確？",
+    "options": [
+      "既然未動校址，學校主管機關可全程不與法人主管機關聯繫",
+      "核定後才徵詢，核定前應先通知",
+      "兩機關分別核定改名",
+      "學校主管機關審議時徵詢法人主管機關，核定時通知之"
+    ],
+    "answer": 3,
+    "solution": "第 20 條處理的是主管機關分立時的程序，而不是校舍是否施工。學校主管機關在審議改名時應先徵詢法人主管機關意見，在決定核定改名時再將結果通知法人主管機關；被徵詢機關並不因此取得第二個核定權。",
+    "explanation": "第 20 條處理的是主管機關分立時的程序，而不是校舍是否施工。學校主管機關在審議改名時應先徵詢法人主管機關意見，在決定核定改名時再將結果通知法人主管機關；被徵詢機關並不因此取得第二個核定權。",
+    "optionExplanations": [
+      "無施工不免除改名程序",
+      "調換了徵詢及通知時點",
+      "徵詢不是再發一次核定",
+      "正確：符合兩階段的分工"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "高級中等以下學校及其分校分部設立變更停辦辦法第 20 條（民國 112/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0060030&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1513",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1513,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "私立高中申請改制，經專案小組初審通過。設計團隊問何時安排校舍實地訪視，並問複審通過可否省略私校諮詢。依本辦法第 23 條，何者正確？",
+    "options": [
+      "初審前必先完成複審，之後才訪視",
+      "複審可完全以圖面取代訪視，校方自行決定",
+      "初審通過後先實地訪視再複審；私校複審通過後仍應送諮詢會提供意見",
+      "初審通過即核定，私校不須再複審"
+    ],
+    "answer": 2,
+    "solution": "第 23 條以初審作為進入現場核對與複審的先決程序，經初審通過才訪視，訪視後複審。私立學校通過複審仍應送諮詢會取得意見供主管機關參考，諮詢不是把核定權轉交該會。",
+    "explanation": "第 23 條以初審作為進入現場核對與複審的先決程序，經初審通過才訪視，訪視後複審。私立學校通過複審仍應送諮詢會取得意見供主管機關參考，諮詢不是把核定權轉交該會。",
+    "optionExplanations": [
+      "倒置訪視及複審順序",
+      "此情境訪視不是學校可任意省略的文件程序",
+      "正確：時點及私校程序皆正確",
+      "漏掉初審後法定程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "高級中等以下學校及其分校分部設立變更停辦辦法第 23 條（民國 112/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0060030&flno=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1514",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1514,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "某附設國中部的私立高中計畫改制為國中，既有教學大樓可沿用。僅按設立變更停辦辦法第 24 條，校地校舍基準應怎麼選？",
+    "options": [
+      "一律沿用改制前高中全部設立規定",
+      "應一律套用分部校地折半規則",
+      "改制自動排除所有設立規定，只要建物存在即可",
+      "準用改制後各該級學校的設立規定"
+    ],
+    "answer": 3,
+    "solution": "高中附設國中部改制為國中，是本條明列準用規則的情形之一。即使規劃繼續使用原有校舍，檢討基準仍要指向改制後的國中設立規定，原高中校舍及空間並不因既存就免於這項檢查。",
+    "explanation": "高中附設國中部改制為國中，是本條明列準用規則的情形之一。即使規劃繼續使用原有校舍，檢討基準仍要指向改制後的國中設立規定，原高中校舍及空間並不因既存就免於這項檢查。",
+    "optionExplanations": [
+      "現有設施不代表應套原級別基準",
+      "整校改制與另設分部不是同一制度",
+      "條文本身要求準用設立規定",
+      "正確：按改制後的教育級別選擇"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "高級中等以下學校及其分校分部設立變更停辦辦法第 24 條（民國 112/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0060030&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1515",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1515,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "私立高中在其他縣市設立分校，設置文件已有本校全名，但新據點對外標示未指明是分校，也未冠上所在地行政區域名稱。僅依設立變更停辦辦法第 13 條，何者正確？",
+    "options": [
+      "應冠上本校所在地，而非分校所在地",
+      "可對外標示為完全獨立的學校名稱",
+      "須標明為本校分校，並冠上分校所在行政區域名稱",
+      "只需附校徽，法規不管名稱"
+    ],
+    "answer": 2,
+    "solution": "分校的名稱用於向公眾同時辨識組織關係及所在區域。依第 13 條，須標明其隸屬本校的分校身分，並冠以分校所在地行政區域的名稱；使用本校校徽、沿用本校地址或假設分校為獨立學校都不能滿足。",
+    "explanation": "分校的名稱用於向公眾同時辨識組織關係及所在區域。依第 13 條，須標明其隸屬本校的分校身分，並冠以分校所在地行政區域的名稱；使用本校校徽、沿用本校地址或假設分校為獨立學校都不能滿足。",
+    "optionExplanations": [
+      "地區基準錯置",
+      "忽略分校與本校的關係",
+      "正確：同時符合隸屬標示與地區標示",
+      "視覺識別不能替代法規要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "高級中等以下學校及其分校分部設立變更停辦辦法第 13 條（民國 112/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0060030&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1516",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1516,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "同一學校法人旗下兩所不同級私立學校合併，其他適用要件均滿足。依設立變更停辦辦法第 28 條，哪一份文件因此無須擬訂？",
+    "options": [
+      "經會計師查核簽證的資產負債表",
+      "經會計師查核簽證的財產目錄",
+      "合併契約",
+      "合併計畫"
+    ],
+    "answer": 2,
+    "solution": "同一法人所設私校不論同級或不同級，彼此合併時有免擬合併契約的例外。但這個例外只針對合併契約，學校法人仍須有合併計畫，且財產目錄及資產負債表仍應備妥並依條文完成查核簽證。",
+    "explanation": "同一法人所設私校不論同級或不同級，彼此合併時有免擬合併契約的例外。但這個例外只針對合併契約，學校法人仍須有合併計畫，且財產目錄及資產負債表仍應備妥並依條文完成查核簽證。",
+    "optionExplanations": [
+      "資產負債表仍須依規檢附",
+      "免擬契約不免財產文件",
+      "正確：同法人旗下學校合併所明定的例外",
+      "合併計畫仍是審議材料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "高級中等以下學校及其分校分部設立變更停辦辦法第 28 條（民國 112/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0060030&flno=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1517",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1517,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "兩所高中準備合併，提報文件已有緣由、時程、師生權益及預期效益，但完全沒寫合併後兩個校區如何配置、哪些教室須調整。只依設立變更停辦辦法第 29 條，何者正確？",
+    "options": [
+      "建築空間不屬合併計畫事項",
+      "須在合併規劃中補述校區規劃及校舍空間配置與調整",
+      "按資產負債表列總價即可取代校舍規劃",
+      "因原校舍合法存在，計畫不必交代其用途"
+    ],
+    "answer": 1,
+    "solution": "合併計畫不只是核定日期和人員移撥清冊。合併後將如何使用不同校區、既有校舍是否要交換功能或重配空間，屬第 29 條明列的規劃內容，不能以既有校舍合法或財務表中有其帳面價值來代替。",
+    "explanation": "合併計畫不只是核定日期和人員移撥清冊。合併後將如何使用不同校區、既有校舍是否要交換功能或重配空間，屬第 29 條明列的規劃內容，不能以既有校舍合法或財務表中有其帳面價值來代替。",
+    "optionExplanations": [
+      "第 29 條明列空間工作",
+      "正確：應補的正是配置與調整資訊",
+      "價格表不能說明空間如何服務校務",
+      "既有合法性不免計畫揭露"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "高級中等以下學校及其分校分部設立變更停辦辦法第 29 條（民國 112/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0060030&flno=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1518",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1518,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "私立高中校方已在停辦計畫中說明原因、人員離退及學生轉學，但物業團隊發現沒有校舍設施、設備及檔案在停辦期間的管理維護方式。依設立變更停辦辦法第 33 條，何者正確？",
+    "options": [
+      "有學生轉學方案即符合，不必列設施或檔案",
+      "只有恢復辦理前才開始規劃保管",
+      "設施需列明，檔案一律留待停辦後再議",
+      "應補入停辦計畫並報學校主管機關核定"
+    ],
+    "answer": 3,
+    "solution": "停辦計畫必須處理教職員工與學生安排，也須交代停止教學後如何維持設施設備並照管檔案。這是主管機關核定前應檢查的計畫內容；建物不再教學，也不能把資產維護或檔案保管問題留到停辦後才補。",
+    "explanation": "停辦計畫必須處理教職員工與學生安排，也須交代停止教學後如何維持設施設備並照管檔案。這是主管機關核定前應檢查的計畫內容；建物不再教學，也不能把資產維護或檔案保管問題留到停辦後才補。",
+    "optionExplanations": [
+      "學生安排不是唯一必備事項",
+      "保管涵蓋停辦期間，不能等復辦再規劃",
+      "檔案資料與設施設備均明列",
+      "正確：補述內容與送核定程序皆正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "高級中等以下學校及其分校分部設立變更停辦辦法第 33 條（民國 112/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0060030&flno=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1519",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1519,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "某高中僅停辦分部，本校持續運作。就設立變更停辦辦法第 36 條，原分部學籍、人事及會計資料原則由哪一方妥善保存？",
+    "options": [
+      "分部所在的地方檔案館一律優先接管",
+      "任由學生自行取回與保管",
+      "停辦即應集中銷毀",
+      "本校"
+    ],
+    "answer": 3,
+    "solution": "第 36 條分別規範分校或分部停止、學校本身停止、合併後原校消滅三種情況。題目只停辦分部，本校仍存續，因此分部的學籍、人事、會計帳證及其他相關資料都由本校妥善保存，不能套用整校停辦的點交做法。",
+    "explanation": "第 36 條分別規範分校或分部停止、學校本身停止、合併後原校消滅三種情況。題目只停辦分部，本校仍存續，因此分部的學籍、人事、會計帳證及其他相關資料都由本校妥善保存，不能套用整校停辦的點交做法。",
+    "optionExplanations": [
+      "一般分部停辦未規定由檔案館接管",
+      "個人保管不是保管責任移轉的方式",
+      "停辦並不等於可銷毀檔案",
+      "正確：屬於分部停辦時明列的保存主體"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "高級中等以下學校及其分校分部設立變更停辦辦法第 36 條（民國 112/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0060030&flno=36"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1520",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1520,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "高中某已停辦分部要在原址恢復教學，校舍並未拆除。僅依設立變更停辦辦法第 37 條第 1 項，程序應怎麼判斷？",
+    "options": [
+      "可直接恢復，不必再申請",
+      "須申請但只能改按改名程序",
+      "得申請主管機關核定，程序準用設立規定",
+      "只能另設與原校毫無隸屬的學校"
+    ],
+    "answer": 2,
+    "solution": "保留原校舍並不足以恢復教學身分。第 37 條容許已停辦的學校、分校或分部經申請核定後恢復辦理，且程序準用設立規定。因此毋須把「恢復辦理」改成名稱調整，也不能省略主管機關核定。",
+    "explanation": "保留原校舍並不足以恢復教學身分。第 37 條容許已停辦的學校、分校或分部經申請核定後恢復辦理，且程序準用設立規定。因此毋須把「恢復辦理」改成名稱調整，也不能省略主管機關核定。",
+    "optionExplanations": [
+      "原校舍存在不會自動恢復資格",
+      "改名不是指定的準用程序",
+      "正確：符合恢復的核定及設立程序",
+      "分部也可適用恢復辦理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "高級中等以下學校及其分校分部設立變更停辦辦法第 37 條（民國 112/10/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0060030&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1521",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1521,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "地方政府評選公立國中基地，有人只以取得成本排序，主張《國民教育法》第 7 條完全未要求把都市計畫及社區發展納入建校土地規劃。何者正確？",
+    "options": [
+      "直轄市或縣市主管機關應視都市計畫及社區發展需要優先規劃，核准設校主管機關得依法撥用或徵收",
+      "選址可用一份設計契約直接移轉基地產權",
+      "地方不必顧及社區發展，只須土地已屬公有",
+      "此條規劃責任只屬中央"
+    ],
+    "answer": 0,
+    "solution": "國民教育需用土地不是採購成本表上的單一排序。第 7 條要求地方主管機關考量都市計畫與社區發展來優先規劃；核准公立學校設立的主管機關有依法撥用或徵收的可能，但不是任一選址決定即可移轉產權。",
+    "explanation": "國民教育需用土地不是採購成本表上的單一排序。第 7 條要求地方主管機關考量都市計畫與社區發展來優先規劃；核准公立學校設立的主管機關有依法撥用或徵收的可能，但不是任一選址決定即可移轉產權。",
+    "optionExplanations": [
+      "正確：分別說明優先規劃與依法取得",
+      "設計契約不能代替土地取得程序",
+      "土地權屬不能取代社區需求的考量",
+      "條文明定地方主管機關的規劃角色"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "國民教育法第 7 條（民國 112/6/21 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070001&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1522",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1522,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "公立國小併入另一校，原校不再有獨立法定地位，成為對方分校；原校址繼續教學。依《公立國民小學及國民中學變更或停辦準則》第 3 條，何種分類合適？",
+    "options": [
+      "新設校，因兩校都有校舍",
+      "合併，而非原址停止教學的停辦",
+      "停辦，因校名從此不再獨立",
+      "例行改名，因學生留在原址上課"
+    ],
+    "answer": 1,
+    "solution": "判斷本案要把「學校獨立地位」和「原校址是否繼續教學」分開。原校併入後不具獨立地位而作為分校，符合準則列舉的合併形式；原址仍有教學，不可因不再獨立就按停辦理解。",
+    "explanation": "判斷本案要把「學校獨立地位」和「原校址是否繼續教學」分開。原校併入後不具獨立地位而作為分校，符合準則列舉的合併形式；原址仍有教學，不可因不再獨立就按停辦理解。",
+    "optionExplanations": [
+      "建物數不決定是否新設學校",
+      "正確：正確區分校址續用與學校組織變化",
+      "失去獨立地位不是停辦的充分條件",
+      "不是單純更名，而是組織合併"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "公立國民小學及國民中學變更或停辦準則第 3 條（民國 112/12/18 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070070&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1523",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1523,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "地方公立國小三年級目前只有一名學生，有人建議在自治法規中規定不足五人一律不成班。依變更或停辦準則第 7 條，哪項處理正確？",
+    "options": [
+      "可訂五人，混齡教學與否由家長表決",
+      "一名必須改分發，不可能於原校就學",
+      "最少三人才開班，但可免報自治規則",
+      "一名仍須開班，可依規定辦理混齡；不得訂少於五人即不予成班"
+    ],
+    "answer": 3,
+    "solution": "第 7 條先保障有學生的年級開班：新生或某年級學生達一人就應開班。同條容許以混齡編班、教學因應小規模學校，並明文禁止地方另定人數門檻排除成班，所以一名學生仍可保有就學安排。",
+    "explanation": "第 7 條先保障有學生的年級開班：新生或某年級學生達一人就應開班。同條容許以混齡編班、教學因應小規模學校，並明文禁止地方另定人數門檻排除成班，所以一名學生仍可保有就學安排。",
+    "optionExplanations": [
+      "自治法規不得自訂不足一定人數不成班",
+      "條文沒有因人少就強制改分發",
+      "三人門檻與法定一人衝突",
+      "正確：同時掌握一人與混齡兩點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "公立國民小學及國民中學變更或停辦準則第 7 條（民國 112/12/18 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070070&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1524",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1524,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "甲鄉唯一國小仍有適齡兒童，學區內設籍的選舉權人總計 428 名，恰有 214 名完成書面同意停辦連署。只就變更或停辦準則第 8 條的阻卻及例外，哪項判斷正確？",
+    "options": [
+      "有適齡學生就一律不得適用連署例外",
+      "應改以全縣選舉權人總數作分母",
+      "214÷428＝二分之一，符合該條的例外門檻，但不表示其他停辦程序已完成",
+      "須至少 215 名才是二分之一以上"
+    ],
+    "answer": 2,
+    "solution": "同一鄉只有一所國小是原則不得停辦的情況，但學區內具戶籍的選舉權人書面連署達二分之一以上同意，即屬例外之一。428 的一半為 214，等於門檻就符合；這只判斷第 8 條，並不直接完成停辦。",
+    "explanation": "同一鄉只有一所國小是原則不得停辦的情況，但學區內具戶籍的選舉權人書面連署達二分之一以上同意，即屬例外之一。428 的一半為 214，等於門檻就符合；這只判斷第 8 條，並不直接完成停辦。",
+    "optionExplanations": [
+      "無適齡學生是另一項例外，不是連署例外必要條件",
+      "分母是本題學區的設籍選舉權人",
+      "正確：算式及程序範圍正確",
+      "規定是以上，包含等於"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "公立國民小學及國民中學變更或停辦準則第 8 條（民國 112/12/18 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070070&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1525",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1525,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "一所位於原住民地區、但非原住民重點學校的地方公立國中，依變更或停辦準則辦理合併專案評估。地方政府已邀請學者專家、家長、教職員與社區人士；依第 9 條，還須確保小組有何種代表？",
+    "options": [
+      "該校學區內的原住民族代表",
+      "任何相鄰學區居民都可取代",
+      "只須再加負責校舍竣工查驗的技術人員",
+      "全國性建築師公會代表"
+    ],
+    "answer": 0,
+    "solution": "此處條件是評估涉及位於原住民地區的學校，並非只察看是否具有原住民重點學校資格。依第 9 條，在一般成員之外，還應確保學區內原住民族代表參與評估；一般社區人士並不當然符合這項代表性要求。",
+    "explanation": "此處條件是評估涉及位於原住民地區的學校，並非只察看是否具有原住民重點學校資格。依第 9 條，在一般成員之外，還應確保學區內原住民族代表參與評估；一般社區人士並不當然符合這項代表性要求。",
+    "optionExplanations": [
+      "正確：符合額外組成要求",
+      "任意鄰區居民不足以符合學區代表條件",
+      "工程人員無法代替法定代表",
+      "未要求由全國建築師公會代表"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "公立國民小學及國民中學變更或停辦準則第 9 條（民國 112/12/18 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070070&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1526",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1526,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "地方公立國小停辦，校園原有教學機能不再運作，既有校園空間利用計畫擬作社區用途。依變更或停辦準則第 12 條，校園的後續管理責任何者正確？",
+    "options": [
+      "核准停辦即停止對原址利用的檢視",
+      "只要學生分發完成，校園活化由居民自行負責",
+      "原址必須立即出售，不得計畫公共再利用",
+      "地方主管機關應依利用計畫活化，並定期檢視及檢討利用情形"
+    ],
+    "answer": 3,
+    "solution": "準則將學生轉入新環境的協助，與原址後續利用分別處理。地方主管機關對停辦校園仍須依既有校園空間利用計畫使其發揮功能，且日後要持續定期檢視與檢討，不能把一次點交當作全部工作。",
+    "explanation": "準則將學生轉入新環境的協助，與原址後續利用分別處理。地方主管機關對停辦校園仍須依既有校園空間利用計畫使其發揮功能，且日後要持續定期檢視與檢討，不能把一次點交當作全部工作。",
+    "optionExplanations": [
+      "停辦後仍有空間利用檢討責任",
+      "人員分發不能終止政府對原址的責任",
+      "條文並未規定立即出售",
+      "正確：精確包含計畫、活化與後續定期檢討"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "公立國民小學及國民中學變更或停辦準則第 12 條（民國 112/12/18 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070070&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1527",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1527,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "地方公立國中停辦案的審議於 5 月完成，原址預計另作規劃。單就變更或停辦準則第 14 條，生效日以什麼作基準？",
+    "options": [
+      "新用途完成點交之日",
+      "最後一次教審會開會當日",
+      "學年度起始日",
+      "校舍騰空之日"
+    ],
+    "answer": 2,
+    "solution": "學校變更或停辦須和學年度安排配合，因此準則指定學年度的第一日為生效日。作成審議決議、騰空校舍及後續點交都可能發生在不同時點，應另行排定，並不是本條所定的生效時點。",
+    "explanation": "學校變更或停辦須和學年度安排配合，因此準則指定學年度的第一日為生效日。作成審議決議、騰空校舍及後續點交都可能發生在不同時點，應另行排定，並不是本條所定的生效時點。",
+    "optionExplanations": [
+      "後續利用的點交不是停辦生效起點",
+      "審議與生效是不同階段",
+      "正確：正式生效與學年度作業銜接",
+      "騰空屬物理移轉作業"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "公立國民小學及國民中學變更或停辦準則第 14 條（民國 112/12/18 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070070&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1528",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1528,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "規劃一所 30 班的公立國中，預估 840 名學生。在《國民小學及國民中學設施設備基準》第 6 點的初步校舍樓地板面積估算中，依規定每生面積推算約多少？不比較土地面積或個別教室。",
+    "options": [
+      "15,120 m²",
+      "14,280 m²",
+      "30,000 m²",
+      "15,960 m²"
+    ],
+    "answer": 0,
+    "solution": "先用國中規模判讀適用級距，再用學生人數乘每生樓地板面積。30 班落於 25 至 47 班，採 18 平方公尺／生；840 乘以 18 得 15,120 平方公尺。這是樓地板面積估算，不是校地面積表或教室室內面積。",
+    "explanation": "先用國中規模判讀適用級距，再用學生人數乘每生樓地板面積。30 班落於 25 至 47 班，採 18 平方公尺／生；840 乘以 18 得 15,120 平方公尺。這是樓地板面積估算，不是校地面積表或教室室內面積。",
+    "optionExplanations": [
+      "正確：正確級距與乘積",
+      "誤用 48 班以上的 17 平方公尺／生",
+      "非依題定人數及適用樓地板指標所得",
+      "誤套 24 班以下的 19 平方公尺／生"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "國民小學及國民中學設施設備基準第 6 點（民國 108/7/24 修正，108/8/1 生效）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000314"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1529",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1529,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "校地校舍及學校設立管理",
+    "question": "公立國小某班 21 人，已可依實際需求酌減普通教室面積。僅依《國民小學及國民中學設施設備基準》第 8 點的兩項室內面積下限，這間教室室內面積至少多少？不計走廊。",
+    "options": [
+      "50.4 m²",
+      "48.0 m²",
+      "49.4 m²",
+      "46.2 m²"
+    ],
+    "answer": 0,
+    "solution": "酌減後要同時守住每間室內至少 48 平方公尺，以及每位學生至少 2.4 平方公尺兩條下限。21 人的人均條件換算為 50.4 平方公尺，較整間 48 平方公尺的底線嚴格，因此所求為 50.4，且不可由走廊補足。",
+    "explanation": "酌減後要同時守住每間室內至少 48 平方公尺，以及每位學生至少 2.4 平方公尺兩條下限。21 人的人均條件換算為 50.4 平方公尺，較整間 48 平方公尺的底線嚴格，因此所求為 50.4，且不可由走廊補足。",
+    "optionExplanations": [
+      "正確：兩項同時成立，取較大值 50.4",
+      "只顧整間下限，除以 21 不足每生 2.4",
+      "雖達單間 48，仍未達 21×2.4",
+      "兩項下限皆未滿足"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "國民小學及國民中學設施設備基準第 8 點（民國 108/7/24 修正，108/8/1 生效）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000314"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1283",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1283,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹結構的標準範圍",
+    "question": "甲教學房架以完整圓竹稈作主要承重架；乙以膠合竹層板作所有承重構件。只問 ISO 22156:2021 的材料範圍，何者合理？",
+    "options": [
+      "甲的材料型式屬其標準範圍，乙不可直接沿用圓竹稈條文",
+      "只可能涵蓋乙，因甲不是工程產品",
+      "兩者均不屬，因標準只管非承重裝飾",
+      "兩者都屬於，因原料同為竹"
+    ],
+    "answer": 0,
+    "solution": "這項國際標準的材料範圍是以圓竹稈為主要承重構件，或以圓竹為框架的剪力板系統，另有條文限制。膠合竹等工程竹材屬另外一種產品，不可只看原料名稱相同就移用圓竹條文。本題不判斷實案合規。",
+    "explanation": "這項國際標準的材料範圍是以圓竹稈為主要承重構件，或以圓竹為框架的剪力板系統，另有條文限制。膠合竹等工程竹材屬另外一種產品，不可只看原料名稱相同就移用圓竹條文。本題不判斷實案合規。",
+    "optionExplanations": [
+      "正確：區分圓竹稈與工程竹材，並保留其餘適用限制。",
+      "主要承重圓竹稈正是該標準的材料。",
+      "標準的主題是承重結構，而非只管裝飾。",
+      "同一植物來源不是適用範圍的充分條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 22156:2021：圓竹稈結構設計適用範圍",
+        "url": "https://www.iso.org/standard/73831.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1284",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1284,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹稈的端部幾何",
+    "question": "兩處圓竹量得外徑均為 100 mm；甲的壁厚為 10 mm，乙為 6 mm。題定都可理想成均勻同心圓環。乙的淨材料截面積約為甲的多少？",
+    "options": [
+      "100%",
+      "60.0%",
+      "62.7%",
+      "46.0%"
+    ],
+    "answer": 2,
+    "solution": "用外徑與內徑算圓環面積，甲內徑為 80 mm，乙為 88 mm。公因數 π/4 抵銷後是 (100²－88²)/(100²－80²)＝2256/3600，約 62.7%。厚度比只可作薄壁近似，並非本題要求的精確圓環比。",
+    "explanation": "用外徑與內徑算圓環面積，甲內徑為 80 mm，乙為 88 mm。公因數 π/4 抵銷後是 (100²－88²)/(100²－80²)＝2256/3600，約 62.7%。厚度比只可作薄壁近似，並非本題要求的精確圓環比。",
+    "optionExplanations": [
+      "外徑相同不代表竹壁淨面積相同。",
+      "將厚度比直接代替精確面積比。",
+      "正確：由兩圓環的外圓與孔洞差得到。",
+      "不是用內徑差直接當面積差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IStructE：圓竹結構設計手冊（ISO 22156 技術說明）",
+        "url": "https://www.istructe.org/sitefiles/handlers/downloadfile.ashx?productid=10844"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1285",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1285,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹孔洞區的淨截面",
+    "question": "一根竹稈某螺栓孔截面的完整圓環面積題定為 2,000 mm²。按題給簡化投影，每一個穿過壁厚的位置各扣掉孔徑 12 mm 乘當地壁厚；同一螺栓孔穿過 8 與 6 mm 兩側。只問淨截面平均軸應力模型應使用多少面積？",
+    "options": [
+      "2,000 mm²",
+      "1,904 mm²",
+      "1,832 mm²",
+      "1,928 mm²"
+    ],
+    "answer": 2,
+    "solution": "這個孔在竹稈兩側各穿過一片竹壁，因此要從完整圓環面積扣除兩個局部投影開口。題定扣除量為 12(8＋6)＝168 mm²，淨面積 1,832 mm²。此僅為題定淨面積示範，並不代表已完成局部應力和接頭驗證。",
+    "explanation": "這個孔在竹稈兩側各穿過一片竹壁，因此要從完整圓環面積扣除兩個局部投影開口。題定扣除量為 12(8＋6)＝168 mm²，淨面積 1,832 mm²。此僅為題定淨面積示範，並不代表已完成局部應力和接頭驗證。",
+    "optionExplanations": [
+      "使用毛面積，沒有反映投影開口。",
+      "只扣較厚一側。",
+      "正確：同一孔穿過兩壁，應同時扣兩處。",
+      "只扣較薄一側。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IStructE：圓竹結構設計手冊（ISO 22156 技術說明）",
+        "url": "https://www.istructe.org/sitefiles/handlers/downloadfile.ashx?productid=10844"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1286",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1286,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹稈的橢圓度",
+    "question": "一支圓竹在同一截面的兩正交外徑讀到 94 與 102 mm，題定橢圓度指標為「二值差除以二值平均」。下批檢核依兩軸均須取樣，這次指標約多少？",
+    "options": [
+      "4.1%",
+      "8.2%",
+      "16.3%",
+      "7.8%"
+    ],
+    "answer": 1,
+    "solution": "兩條外徑的平均為 (94＋102)/2＝98 mm，差為 8 mm。依本題明定的幾何指標，8/98＝0.08163，約 8.2%。它是指定截面上的不圓程度，不能自動當成材料強度折減。",
+    "explanation": "兩條外徑的平均為 (94＋102)/2＝98 mm，差為 8 mm。依本題明定的幾何指標，8/98＝0.08163，約 8.2%。它是指定截面上的不圓程度，不能自動當成材料強度折減。",
+    "optionExplanations": [
+      "用半個差值作分子，會少一半。",
+      "正確：依差值除以二軸平均得到 8.2%。",
+      "把兩個相對平均值的偏差重複計數。",
+      "用最大外徑當分母，與題意不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 22157：竹稈物理與力學性質試驗",
+        "url": "https://www.iso.org/standard/65950.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1287",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1287,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹稈的截面選點",
+    "question": "同一受彎圓竹試件的兩截面有題定彈性斷面係數 Z：A 為 22,000 mm³、B 為 16,000 mm³。對應同時彎矩大小為 0.66、0.56 kN·m，忽略次效應。何處計算彎應力較大？",
+    "options": [
+      "A，因其彎矩較大便必然控制",
+      "兩處相同，因是同一支竹稈",
+      "A，30 MPa 高於 B 的 25 MPa",
+      "B，35 MPa 高於 A 的 30 MPa"
+    ],
+    "answer": 3,
+    "solution": "線彈性彎應力依各截面的 M/Z 比較。A 為 660,000/22,000＝30 MPa，B 為 560,000/16,000＝35 MPa。竹稈沿長度的截面會變，最大彎矩與最大名義應力的位置不一定相同。",
+    "explanation": "線彈性彎應力依各截面的 M/Z 比較。A 為 660,000/22,000＝30 MPa，B 為 560,000/16,000＝35 MPa。竹稈沿長度的截面會變，最大彎矩與最大名義應力的位置不一定相同。",
+    "optionExplanations": [
+      "A 彎矩雖較大，斷面係數也較大。",
+      "同支構材不代表每處 Z 或 M 一樣。",
+      "B 的除數較小，不能用 A 的係數替代。",
+      "正確：用各自實際斷面係數後 B 的比值較大。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IStructE：圓竹結構設計手冊（ISO 22156 技術說明）",
+        "url": "https://www.istructe.org/sitefiles/handlers/downloadfile.ashx?productid=10844"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1288",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1288,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹稈的取樣位置",
+    "question": "一批竹料提供三支等高取樣結果，全部取自竹稈中段。模型要檢核較細的上端接合段，發現資料只給中段的平均壁厚。何項最適合補齊？",
+    "options": [
+      "只重新測中段的外部顏色",
+      "把中段平均值直接當成每一處都一樣",
+      "直接把上端淨面積定為零，不取樣",
+      "在擬使用位置量測多向外徑及壁厚，保留高度標記"
+    ],
+    "answer": 3,
+    "solution": "自然竹稈的直徑與壁厚可能沿高度和方向改變，一個高度的批材平均不能代表另一接合位置。量測使用位置並保留高度及方向對照，才可把工程模型的幾何值對回實物，也便於判讀材料變異。",
+    "explanation": "自然竹稈的直徑與壁厚可能沿高度和方向改變，一個高度的批材平均不能代表另一接合位置。量測使用位置並保留高度及方向對照，才可把工程模型的幾何值對回實物，也便於判讀材料變異。",
+    "optionExplanations": [
+      "外觀顏色不是壁厚量測。",
+      "中段平均沒有證明上端的截面尺寸。",
+      "把淨面積當零不符合已知是中空有壁的構件。",
+      "正確：按所用位置與材料方向補量，才能建立對照。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 22157：竹稈物理與力學性質試驗",
+        "url": "https://www.iso.org/standard/65950.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1289",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1289,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹試樣的幾何變化",
+    "question": "同一圓竹節間的近端外徑 100 mm、遠端同方向外徑 88 mm，兩量測點沿稈相距 0.60 m。另一方向外徑都為 94 mm。若將各方向錐度用「每公尺直徑變化」表示，何者合理？",
+    "options": [
+      "兩方向均縮 20 mm/m",
+      "第一方向縮 12 mm/m，另一方向無變化",
+      "兩方向均無變化，因平均直徑是 94 mm",
+      "第一方向縮 20 mm/m，另一方向無變化"
+    ],
+    "answer": 3,
+    "solution": "第一方向由 100 降為 88 mm，在長 0.60 m 上差 12 mm，等於每公尺縮 20 mm。另一軸雖與兩端第一軸的尺寸互有差別，但其自身沿長度不變。不能把兩方向的變化混成單一理想圓錐。",
+    "explanation": "第一方向由 100 降為 88 mm，在長 0.60 m 上差 12 mm，等於每公尺縮 20 mm。另一軸雖與兩端第一軸的尺寸互有差別，但其自身沿長度不變。不能把兩方向的變化混成單一理想圓錐。",
+    "optionExplanations": [
+      "一軸的變化不能自動分配到另一軸。",
+      "12 mm 是整段差值，還未除長度。",
+      "代表尺寸可能接近 94 mm，仍不能排除方向變化。",
+      "正確：分方向以直徑差除以量測長度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 22157：竹稈物理與力學性質試驗",
+        "url": "https://www.iso.org/standard/65950.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1290",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1290,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹稈的含水比較",
+    "question": "同一竹稈試件以乾基表示含水率。取樣時 120 g，依試驗程序乾燥至恆重為 100 g；另一片報表寫濕基。此片兩種基準下數值分別為何？",
+    "options": [
+      "乾基 20.0%，濕基 16.7%",
+      "乾基 16.7%，濕基 20.0%",
+      "兩者 20.0%",
+      "兩者 16.7%"
+    ],
+    "answer": 0,
+    "solution": "測得的質量差為 20 g。乾基含水率以乾燥後的 100 g 當分母，得 20.0%；濕基以初始 120 g 為分母，得約 16.7%。分母基準不同，同批結果須統一基準再作比較。",
+    "explanation": "測得的質量差為 20 g。乾基含水率以乾燥後的 100 g 當分母，得 20.0%；濕基以初始 120 g 為分母，得約 16.7%。分母基準不同，同批結果須統一基準再作比較。",
+    "optionExplanations": [
+      "正確：乾基除乾重，濕基除濕重。",
+      "把乾基與濕基的兩種分母對調。",
+      "只用乾重分母同時報兩個基準。",
+      "只用濕重分母同時報兩個基準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 22157：竹稈物理與力學性質試驗",
+        "url": "https://www.iso.org/standard/65950.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1291",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1291,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹節部與節間的比較",
+    "question": "兩種圓竹試片採取自相鄰高度。一批保留竹節與內隔膜，另一批全來自節間。研究者想比較兩類的橫向壓縮反應。何項紀錄不可省略？",
+    "options": [
+      "只報平均纖維顏色",
+      "保留節部位置、載入方向及試件幾何",
+      "只寫試件全部來自同一物種",
+      "只把各組最高力平均成單一值"
+    ],
+    "answer": 1,
+    "solution": "竹節的幾何與內隔膜使它和中空節間不是同一種局部構形。若要理解橫向受壓差異，需把節的位置、材料方向和幾何一起紀錄；只報高峰力或物種，讀者無法釐清兩組到底比較了哪些條件。",
+    "explanation": "竹節的幾何與內隔膜使它和中空節間不是同一種局部構形。若要理解橫向受壓差異，需把節的位置、材料方向和幾何一起紀錄；只報高峰力或物種，讀者無法釐清兩組到底比較了哪些條件。",
+    "optionExplanations": [
+      "外觀顏色不足以辨識節的幾何與試驗方向。",
+      "正確：可建立節的位置與載入機制的對應。",
+      "同一物種內仍有節部和截面變化。",
+      "去掉樣本分組後無法比較節與節間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 22157：竹稈物理與力學性質試驗",
+        "url": "https://www.iso.org/standard/65950.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1292",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1292,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹接頭的局部辨識",
+    "question": "圓竹接頭試體的螺栓保持完整，但初次明顯降載後，裂縫從孔緣沿竹稈長向伸展。對首個已見的局部徵象，何項描述相宜？",
+    "options": [
+      "記為螺栓剪斷",
+      "直接記為竹稈全長軸向壓碎",
+      "只要螺栓沒斷就視為接頭未破壞",
+      "先記為孔旁竹壁的長向劈裂，並獨立檢查螺栓與其他機制"
+    ],
+    "answer": 3,
+    "solution": "裂縫從孔緣沿竹稈長向發展，是圓竹接頭可能出現的局部劈裂表徵；鋼連接件仍完整，不能把降載全歸給螺栓剪斷。可先依觀測部位與方向記錄，再確認其他同時存在的變形或破壞。",
+    "explanation": "裂縫從孔緣沿竹稈長向發展，是圓竹接頭可能出現的局部劈裂表徵；鋼連接件仍完整，不能把降載全歸給螺栓剪斷。可先依觀測部位與方向記錄，再確認其他同時存在的變形或破壞。",
+    "optionExplanations": [
+      "題定螺栓仍完整，與剪斷不符。",
+      "所見是局部長裂，不等於全長壓碎。",
+      "竹壁可先失去接合能力，螺栓未斷不代表接頭無損。",
+      "正確：孔緣長裂應按材料和位置描述。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IStructE：圓竹結構設計手冊（ISO 22156 技術說明）",
+        "url": "https://www.istructe.org/sitefiles/handlers/downloadfile.ashx?productid=10844"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1293",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1293,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹接頭的方向位移",
+    "question": "兩個圓竹接頭的外部總伸長均為 4 mm。由相鄰標記點分離出稈本身軸向伸長：甲 1.5 mm、乙 0.8 mm；題定其餘皆為接頭相對運動。兩者的接頭位移何者較大？",
+    "options": [
+      "乙較大 0.7 mm",
+      "兩者都等於 4 mm",
+      "甲較大 0.7 mm",
+      "乙較大 2.3 mm"
+    ],
+    "answer": 0,
+    "solution": "量到的總位移包含稈本體伸長和接頭位移。甲接頭分量為 4－1.5＝2.5 mm，乙為 4－0.8＝3.2 mm。雖整體伸長相同，乙實際給接頭的位移較多，兩者相差 0.7 mm。",
+    "explanation": "量到的總位移包含稈本體伸長和接頭位移。甲接頭分量為 4－1.5＝2.5 mm，乙為 4－0.8＝3.2 mm。雖整體伸長相同，乙實際給接頭的位移較多，兩者相差 0.7 mm。",
+    "optionExplanations": [
+      "正確：由各自總值扣本體伸長，乙多 0.7 mm。",
+      "不能把本體軸向變形也全計入接頭。",
+      "甲竹稈伸長較多，分給接頭的量反而較少。",
+      "2.3 mm 是兩支竹稈伸長量之和，不是接頭差值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IStructE：圓竹結構設計手冊（ISO 22156 技術說明）",
+        "url": "https://www.istructe.org/sitefiles/handlers/downloadfile.ashx?productid=10844"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1294",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1294,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹接頭的受壓與拉力",
+    "question": "教學屋架圓竹斜撐的末端是嵌在承座上的貼合端面，未有任何抗拉連接。題定端面能傳壓力且不可承拉。反向試驗中斜撐從受壓改為受拉，首先要核對哪個模型假定？",
+    "options": [
+      "接觸可能張開，原端面拉力路徑不能認列",
+      "拉力時剛度會自動成兩倍",
+      "只改反力正負但不須檢查接觸狀態",
+      "端面仍能以原有壓力路徑傳拉"
+    ],
+    "answer": 0,
+    "solution": "題定接觸端面只能在閉合時靠承壓傳力。負荷反向改要求拉力時，端面可能分離，原有力路徑便不能按對稱拉壓沿用。這反映邊界條件隨作用方向而變，不是把壓力方程式變號即可。",
+    "explanation": "題定接觸端面只能在閉合時靠承壓傳力。負荷反向改要求拉力時，端面可能分離，原有力路徑便不能按對稱拉壓沿用。這反映邊界條件隨作用方向而變，不是把壓力方程式變號即可。",
+    "optionExplanations": [
+      "正確：先判讀單向接觸是否仍成立。",
+      "題設沒有任何證據能支持拉向剛度翻倍。",
+      "只有記號變號，沒有更新接觸條件。",
+      "已明定端面沒有拉力機制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 22156:2021：圓竹稈結構設計適用範圍",
+        "url": "https://www.iso.org/standard/73831.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1295",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1295,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹接頭的環束機制",
+    "question": "某圓竹模型接頭外設環向束帶，只在竹稈外徑擴大後張緊。若想區分它在這個模型主要約束的是圓周張開還是竹稈軸向伸長，何種量測最能驗證？",
+    "options": [
+      "同時比較接頭旁斷面的徑向開口與兩軸向標距的伸長",
+      "單量總重，無須看方向",
+      "用單筆軸力反推兩種位移都為零",
+      "只量上方無關梁的轉角"
+    ],
+    "answer": 0,
+    "solution": "環束可能改變截面向外張開的自由程度，但不等同直接規定稈的軸向伸長。分別設徑向開口與軸向標距，才能比較哪種位移受影響；僅靠外力或整體重量無法把反應分解成兩個方向。",
+    "explanation": "環束可能改變截面向外張開的自由程度，但不等同直接規定稈的軸向伸長。分別設徑向開口與軸向標距，才能比較哪種位移受影響；僅靠外力或整體重量無法把反應分解成兩個方向。",
+    "optionExplanations": [
+      "正確：依環向與軸向設獨立觀察量，才可定性比較。",
+      "重量對兩方向局部位移並無辨識力。",
+      "單筆外力不足以證明兩類位移均為零。",
+      "無關構件轉角未對準待辨識的局部行為。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IStructE：圓竹結構設計手冊（ISO 22156 技術說明）",
+        "url": "https://www.istructe.org/sitefiles/handlers/downloadfile.ashx?productid=10844"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1296",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1296,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹接頭的樣本標記",
+    "question": "檢視兩個孔位相同名義直徑的竹稈試件：甲孔距最近竹節 18 mm，距管端 52 mm；乙孔距竹節 52 mm，距管端 18 mm。若試驗結果不同，能否把兩者簡化成同一個「18 mm 邊距」試驗？",
+    "options": [
+      "可以，因兩筆較大距離都是 52 mm",
+      "不可，因一支竹稈不可能同時有節及管端",
+      "不可；節部位置和自由管端是不同邊界，須各自紀錄",
+      "可以，取所有距離的最小值即可"
+    ],
+    "answer": 2,
+    "solution": "竹節是局部幾何與纖維配置改變的區域，自由管端則是構件結束的邊界。兩者雖共享同一個最小數值 18 mm，但統計量遺失了該距離所對應的邊界類型。應分別記錄孔到端部及竹節的相對位置。",
+    "explanation": "竹節是局部幾何與纖維配置改變的區域，自由管端則是構件結束的邊界。兩者雖共享同一個最小數值 18 mm，但統計量遺失了該距離所對應的邊界類型。應分別記錄孔到端部及竹節的相對位置。",
+    "optionExplanations": [
+      "較長距離相同也不能把近端與近節配置視為同一樣本。",
+      "同一根試件完全可能同時含有竹節和切端。",
+      "正確：兩種距離不可互代，應保持樣本資料可辨識。",
+      "只保留最小數值會遺失邊界類型。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IStructE：圓竹結構設計手冊（ISO 22156 技術說明）",
+        "url": "https://www.istructe.org/sitefiles/handlers/downloadfile.ashx?productid=10844"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1297",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1297,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹接頭的可見與隱蔽",
+    "question": "某多稈接頭試件的正面以相機監測，兩根外側竹稈都未出現滑移；背面連接處完全被金屬板遮住。報告要描述所有接合面的滑移狀態，怎麼寫最恰當？",
+    "options": [
+      "把外側無滑移擴大寫成所有界面均無滑移",
+      "因背面看不到，所以必定存在滑移",
+      "把影像沒有紀錄以零值填補後求平均",
+      "只寫可見且有量測的兩處未檢出，背面狀況尚不能判定"
+    ],
+    "answer": 3,
+    "solution": "可見面量測能支持的只是被監測位置、範圍與解析度內的觀察。金屬板後被遮蔽的界面可能有不同的局部運動；若報告須覆蓋該處，應補可追溯的局部量測線索，而不是把無資料當零。",
+    "explanation": "可見面量測能支持的只是被監測位置、範圍與解析度內的觀察。金屬板後被遮蔽的界面可能有不同的局部運動；若報告須覆蓋該處，應補可追溯的局部量測線索，而不是把無資料當零。",
+    "optionExplanations": [
+      "測點沒有覆蓋被遮蔽的界面。",
+      "無資料也不能逆向證明一定滑移。",
+      "把遺漏填零會不當縮小估計值。",
+      "正確：保留位置、監測範圍與證據限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IStructE：圓竹結構設計手冊（ISO 22156 技術說明）",
+        "url": "https://www.istructe.org/sitefiles/handlers/downloadfile.ashx?productid=10844"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1298",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1298,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹材料的質量與體積",
+    "question": "同一節間段採均勻同心圓環模型，外徑 100 mm、內徑 80 mm，長 250 mm，乾燥質量為 420 g。若定義為「乾質量除以竹壁材料體積」，密度約多少？",
+    "options": [
+      "420 kg/m³",
+      "214 kg/m³",
+      "594 kg/m³",
+      "660 kg/m³"
+    ],
+    "answer": 2,
+    "solution": "竹壁體積為 π(100²－80²)/4×250≈706,858 mm³，即 0.0007069 m³。用乾質量 0.420 kg 相除得約 594 kg/m³。若改用外包圓柱體積，得到的是另一定義的外包平均密度，不能混用。",
+    "explanation": "竹壁體積為 π(100²－80²)/4×250≈706,858 mm³，即 0.0007069 m³。用乾質量 0.420 kg 相除得約 594 kg/m³。若改用外包圓柱體積，得到的是另一定義的外包平均密度，不能混用。",
+    "optionExplanations": [
+      "將質量的克數直接照抄成密度。",
+      "以整個外圓柱為分母會得約 214，沒有扣除中空。",
+      "正確：用題定竹壁體積及對應單位求得。",
+      "0.420 kg 除以精確圓環體積並非 660。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 22157：竹稈物理與力學性質試驗",
+        "url": "https://www.iso.org/standard/65950.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1299",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1299,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹接頭的壁面受力",
+    "question": "圓竹螺栓承壓模型中，兩側壁均有接觸。題定側壁有效承壓面積分別為 96、72 mm²，且受力比由感測器量得為厚側 0.6、薄側 0.4。若總水平傳力 4.8 kN，哪側平均承壓應力大？",
+    "options": [
+      "兩側相等，因總力平均分配",
+      "厚側；約 30.0 對 26.7 MPa",
+      "薄側；約 30.0 對 26.7 MPa",
+      "厚側；60.0 對 53.3 MPa"
+    ],
+    "answer": 1,
+    "solution": "厚側承力 0.6×4,800＝2,880 N，除以 96 得 30.0 MPa。薄側為 1,920/72≈26.7 MPa。雖然厚側面積較大，這組量測分配比下它承力增加的比例更大，平均值也較高。",
+    "explanation": "厚側承力 0.6×4,800＝2,880 N，除以 96 得 30.0 MPa。薄側為 1,920/72≈26.7 MPa。雖然厚側面積較大，這組量測分配比下它承力增加的比例更大，平均值也較高。",
+    "optionExplanations": [
+      "題定分配是六比四，不是平均。",
+      "正確：按每側的實際量測分力和面積計算。",
+      "應力大小數值正確但把對應的壁面顛倒。",
+      "將每側荷載等比例誤加倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IStructE：圓竹結構設計手冊（ISO 22156 技術說明）",
+        "url": "https://www.istructe.org/sitefiles/handlers/downloadfile.ashx?productid=10844"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1300",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1300,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹接頭的滑移分量",
+    "question": "某竹架接頭的相對位移由全域座標記錄為 (6,−2) mm。沿竹稈的單位向量由孔 A 指向 B 為 (0.6,0.8)。只求沿稈軸 A→B 的有號滑移量，應取何值？",
+    "options": [
+      "＋6.32 mm",
+      "−2.0 mm",
+      "＋5.2 mm",
+      "＋2.0 mm"
+    ],
+    "answer": 3,
+    "solution": "位移在竹稈軸線上的分量取全域向量與稈軸單位向量的內積。6×0.6＋(−2)×0.8＝＋2.0 mm。全域位移的長度不含方向資訊，不能代替指定稈軸上的有號讀值。",
+    "explanation": "位移在竹稈軸線上的分量取全域向量與稈軸單位向量的內積。6×0.6＋(−2)×0.8＝＋2.0 mm。全域位移的長度不含方向資訊，不能代替指定稈軸上的有號讀值。",
+    "optionExplanations": [
+      "這是全域位移向量長度，不是軸向投影。",
+      "把 A→B 的軸向正方向倒置。",
+      "忽略了第二分量本來是負值。",
+      "正確：保留各全域分量的正負後求投影。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IStructE：圓竹結構設計手冊（ISO 22156 技術說明）",
+        "url": "https://www.istructe.org/sitefiles/handlers/downloadfile.ashx?productid=10844"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1301",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1301,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹構架的多稈加載",
+    "question": "兩支並列竹稈在剛性承板下共同受壓。題定甲先貼合、剛度 4 kN/mm；乙初始短 1 mm，接觸後剛度 6 kN/mm。當承板位移 1.8 mm 時，乙分擔總力多少比例？",
+    "options": [
+      "60%",
+      "67%",
+      "40%",
+      "50%"
+    ],
+    "answer": 2,
+    "solution": "甲全程壓縮 1.8 mm，力為 7.2 kN；乙前 1 mm 只有閉合空隙，實際壓縮 0.8 mm，受力 4.8 kN。故乙占 4.8/(7.2＋4.8)＝40%。不能把甲、乙不同的開始接觸時點當成同一個零位。",
+    "explanation": "甲全程壓縮 1.8 mm，力為 7.2 kN；乙前 1 mm 只有閉合空隙，實際壓縮 0.8 mm，受力 4.8 kN。故乙占 4.8/(7.2＋4.8)＝40%。不能把甲、乙不同的開始接觸時點當成同一個零位。",
+    "optionExplanations": [
+      "僅按兩剛度比例，漏掉乙的空隙。",
+      "將乙力除以甲力得到約 67%，分母應是總力。",
+      "正確：分別扣各元件初始淨距，可得總力 12 kN。",
+      "兩根同受承板位移，不等同壓縮量與分力相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IStructE：圓竹結構設計手冊（ISO 22156 技術說明）",
+        "url": "https://www.istructe.org/sitefiles/handlers/downloadfile.ashx?productid=10844"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1302",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1302,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹材料的長度重量",
+    "question": "圓竹桿分成 0.40 m 與 0.80 m 兩段，質量各為 0.44 kg 與 0.64 kg，題問原桿的全長平均線質量，何者正確？",
+    "options": [
+      "0.90 kg/m",
+      "0.80 kg/m",
+      "1.10 kg/m",
+      "0.95 kg/m"
+    ],
+    "answer": 0,
+    "solution": "全長平均線質量用兩段質量合計除以總長，為 (0.44＋0.64)/(0.40＋0.80)＝0.90 kg/m。各段本身的線質量為 1.10 和 0.80 kg/m；它們長度不等，所以不能直接取兩數的算術平均。",
+    "explanation": "全長平均線質量用兩段質量合計除以總長，為 (0.44＋0.64)/(0.40＋0.80)＝0.90 kg/m。各段本身的線質量為 1.10 和 0.80 kg/m；它們長度不等，所以不能直接取兩數的算術平均。",
+    "optionExplanations": [
+      "正確：以總質量除以全長，等同按長度加權。",
+      "這是較長段本身的線質量。",
+      "這只代表較短段的局部平均。",
+      "直接平均兩個局部線質量，未考慮段長不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 22157：竹稈物理與力學性質試驗",
+        "url": "https://www.iso.org/standard/65950.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1303",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1303,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹構架的截面判讀",
+    "question": "某竹柱在一個水準沿同一對正反方向各量一次壁厚，分別為 5 與 10 mm，模型的預測卻須針對較薄壁附近的一個孔緣。下列哪項最恰當？",
+    "options": [
+      "可直接用 7.5 mm 代表孔緣，不用確認孔所在方向",
+      "應把孔邊當地厚度與該處局部受力對照，平均厚度不足代替",
+      "只用厚側 10 mm，因其為最大可測值",
+      "竹稈外徑相同，孔邊局部壁厚必相同"
+    ],
+    "answer": 1,
+    "solution": "不均勻的竹壁在整體簡化與孔緣局部模型所需資料不同。題目已知相對方向的厚度差達一倍，應記錄所分析孔緣的實際方向和局部厚度，再匹配相應受力；平均值不能提供該點確切狀態。",
+    "explanation": "不均勻的竹壁在整體簡化與孔緣局部模型所需資料不同。題目已知相對方向的厚度差達一倍，應記錄所分析孔緣的實際方向和局部厚度，再匹配相應受力；平均值不能提供該點確切狀態。",
+    "optionExplanations": [
+      "7.5 mm 是兩測點的平均，而非確證的孔邊尺寸。",
+      "正確：局部評估應以正確位置的量測值為先。",
+      "取厚側作未核對的孔緣值會掩蓋薄部位。",
+      "外包尺寸不會限制內輪廓厚度相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IStructE：圓竹結構設計手冊（ISO 22156 技術說明）",
+        "url": "https://www.istructe.org/sitefiles/handlers/downloadfile.ashx?productid=10844"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1304",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1304,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹構架的分組檢驗",
+    "question": "研究者比較兩批圓竹的順纖抗拉試驗，A 組多採中段，B 組多採上段。想把強度差解釋成兩個產區差異，下一次怎麼安排更有辨識力？",
+    "options": [
+      "將產區標記刪去，不記取樣高度",
+      "兩組各只測一根最大外徑的竹稈",
+      "兩產區都按相同高度分層取樣，並控制調濕與試驗流程",
+      "A 選更低位置、B 選更高位置以放大差值"
+    ],
+    "answer": 2,
+    "solution": "現有資料把產區與取樣高度混在一起，不能只把差異解讀為產區效應。每一產區在對應高度都有代表性樣本，並採一致的含水狀態與試驗程序，可支持同高度比較，進而檢查是否存在穩定產區差異。",
+    "explanation": "現有資料把產區與取樣高度混在一起，不能只把差異解讀為產區效應。每一產區在對應高度都有代表性樣本，並採一致的含水狀態與試驗程序，可支持同高度比較，進而檢查是否存在穩定產區差異。",
+    "optionExplanations": [
+      "刪掉分組依據將無法核對產區效應。",
+      "單支最大徑無法代表分布與批次變異。",
+      "正確：高度分層與一致試驗程序可拆開本題混雜。",
+      "刻意放大兩組高度差，反使兩種效應更難分離。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 22157：竹稈物理與力學性質試驗",
+        "url": "https://www.iso.org/standard/65950.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1305",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1305,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹構架的節部備料",
+    "question": "兩支圓竹稈名義上外徑相同，教室設計的套件需要由稈端伸進中空節間 150 mm，且不得穿破竹節內隔膜。甲第一道隔膜離端 125 mm；乙為 175 mm。只依淨插入長度，何者正確？",
+    "options": [
+      "兩者均符合，因外徑相同",
+      "只有乙符合",
+      "只有甲符合",
+      "兩者均不符，因均有隔膜"
+    ],
+    "answer": 1,
+    "solution": "這項檢核是沿竹稈內部的無障礙深度，而非外徑。甲在 125 mm 已遇到隔膜，短於 150 mm；乙到 175 mm 才遇到，因此就這個條件可保有 25 mm 深度餘量。這不代表乙其他幾何或接合性能已驗證。",
+    "explanation": "這項檢核是沿竹稈內部的無障礙深度，而非外徑。甲在 125 mm 已遇到隔膜，短於 150 mm；乙到 175 mm 才遇到，因此就這個條件可保有 25 mm 深度餘量。這不代表乙其他幾何或接合性能已驗證。",
+    "optionExplanations": [
+      "外徑不能證明內部連續空腔深度。",
+      "正確：乙的隔膜比目標插入長度更遠。",
+      "甲的第一道隔膜先於要求深度出現。",
+      "隔膜存在不等於必然位於所需插入範圍內。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IStructE：圓竹結構設計手冊（ISO 22156 技術說明）",
+        "url": "https://www.istructe.org/sitefiles/handlers/downloadfile.ashx?productid=10844"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1306",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1306,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓竹構架的破壞外推",
+    "question": "某單稈接頭在單向試驗的最大力已量到，建築教學模型的另一工況會多次改變施力方向。只問這份單向峰力能支持的範圍，何項較精確？",
+    "options": [
+      "若單向峰力大，反向位移必為零",
+      "可作單向峰值資訊，無法單憑它說明反向滑移與反覆退化",
+      "可直接證明反覆荷載下不會發生剛度變化",
+      "峰力一旦取得，就不必分試件形式或連接方向"
+    ],
+    "answer": 1,
+    "solution": "最大力是指定試件和載入歷程的指標。反向後接觸面可能切換，較大往復還可能帶來滑移或累積損傷。要描述反覆行為，需要能捕捉換向與多循環反應的資料；單一方向的峰值不提供這些資訊。",
+    "explanation": "最大力是指定試件和載入歷程的指標。反向後接觸面可能切換，較大往復還可能帶來滑移或累積損傷。要描述反覆行為，需要能捕捉換向與多循環反應的資料；單一方向的峰值不提供這些資訊。",
+    "optionExplanations": [
+      "單向力值不能推導反向位移等於零。",
+      "正確：限定所能支持的試驗工況，並辨認缺少的資訊。",
+      "峰值未追蹤反覆次序與剛度。",
+      "構造及方向本身是解讀試驗結果的條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IStructE：圓竹結構設計手冊（ISO 22156 技術說明）",
+        "url": "https://www.istructe.org/sitefiles/handlers/downloadfile.ashx?productid=10844"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ];
