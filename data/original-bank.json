@@ -266924,5 +266924,3705 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1976",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1976,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圖書館固定懸臂書架製品驗收",
+    "question": "公共閱覽區選前緣不受柱件阻擋的懸臂書架。送來的剖面把層板靠前邊再加兩支落地柱，稱仍是原型。驗收該怎樣判斷？",
+    "options": [
+      "形式與原核准後側支承、前緣開放的書架不同，須核對完整支架",
+      "前緣柱顏色相同就當原型",
+      "層板稍窄就可忽略新增柱",
+      "柱越多一律可等效且不必送審"
+    ],
+    "answer": 0,
+    "solution": "指定懸臂架的特徵是層板由後部構架及相應支架承接，前緣保持開放便於拿取較大資料。新增落地柱不只是外觀差異，也會改變取書動線以及與相鄰模組的界面。應比照核准的書架剖面、支架類型及可用空間再判。",
+    "explanation": "指定懸臂架的特徵是層板由後部構架及相應支架承接，前緣保持開放便於拿取較大資料。新增落地柱不只是外觀差異，也會改變取書動線以及與相鄰模組的界面。應比照核准的書架剖面、支架類型及可用空間再判。",
+    "optionExplanations": [
+      "正確：對照懸臂支承與操作空間兩個要點",
+      "顏色不是書架構造證據",
+      "架寬和前攔部件是不同檢核",
+      "新增構件可能改變使用並非通用等效"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Cantilever Shelving，規格尺寸與後側懸臂支承",
+        "url": "https://www.spacesaver.com/products/shelving/cantilever-shelving"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1977",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1977,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圖書館固定懸臂書架製品驗收",
+    "question": "指定書架的表列名義寬為 36 in、標準淨寬 35.5 in。實測一只箱外寬 35.7 in，需整箱不受擠壓地放入單層。僅據名義資料怎麼判斷？",
+    "options": [
+      "比標稱 36 in 短 0.3 in，所以可放",
+      "比淨寬多 0.2 in，不應依標稱值直接判可放",
+      "和淨寬一樣，可正好放進去",
+      "比淨寬少 0.2 in，有餘位"
+    ],
+    "answer": 1,
+    "solution": "放置檔案箱需要實際可用淨寬，而不是下訂時識別模組的名義數字。三十五點七減三十五點五得到正零點二吋，表示箱子超過型錄淨寬。還要留意實物配件有無再占用層板端部，必要時另選適合淨寬的配置。",
+    "explanation": "放置檔案箱需要實際可用淨寬，而不是下訂時識別模組的名義數字。三十五點七減三十五點五得到正零點二吋，表示箱子超過型錄淨寬。還要留意實物配件有無再占用層板端部，必要時另選適合淨寬的配置。",
+    "optionExplanations": [
+      "錯與名義寬比較",
+      "正確：使用正確淨寬且判定方向正確",
+      "兩者值不同",
+      "相減的餘量正負相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Cantilever Shelving，規格尺寸與後側懸臂支承",
+        "url": "https://www.spacesaver.com/products/shelving/cantilever-shelving"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1978",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1978,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圖書館固定懸臂書架製品驗收",
+    "question": "單面靠牆的懸臂書架與閱覽區要從前後兩面取書的書架，型錄共用相同立柱系列。哪一點應另外檢查？",
+    "options": [
+      "只要立柱號相同便能在兩面都放層板",
+      "排列顏色一樣，可讓所有書正反混放",
+      "按核准單面／雙面構成核對底座、層板方向和兩側使用空間",
+      "只量每行的頂高，不管背面是牆還是走道"
+    ],
+    "answer": 2,
+    "solution": "同系列立柱可以用於不同配置，但單面和雙面組裝牽涉層板及支架方向、底部配置及與人員通道的關係。若兩面都需取用，背側必須和雙面配置的製品圖對應，不能因外觀或零件系列相同就把單面架擺在兩側使用位置。",
+    "explanation": "同系列立柱可以用於不同配置，但單面和雙面組裝牽涉層板及支架方向、底部配置及與人員通道的關係。若兩面都需取用，背側必須和雙面配置的製品圖對應，不能因外觀或零件系列相同就把單面架擺在兩側使用位置。",
+    "optionExplanations": [
+      "共同立柱沒有證明完整架型準備",
+      "書籍排列非支承查驗",
+      "正確：按核准架型查兩側功能及底部構件",
+      "總高度不能回答存取界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Cantilever Shelving，規格尺寸與後側懸臂支承",
+        "url": "https://www.spacesaver.com/products/shelving/cantilever-shelving"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1979",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1979,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圖書館固定懸臂書架製品驗收",
+    "question": "書架樣品為後側可調槽掛片，層板支臂與後架的掛合位置有一處只掛住部分，簽收人員說因為前緣看來齊就可。何者正確？",
+    "options": [
+      "只需比較前緣金屬色",
+      "掛合不足可用多放書來壓實",
+      "前緣線齊可取代支架完整接合試驗",
+      "先卸除使用荷載，按核准系統查後側支架的完整接合"
+    ],
+    "answer": 3,
+    "solution": "懸臂層架的支承從後側構件傳遞，前緣外觀看似水平不能證明兩側支臂與後架都正確掛住。應在空載狀態按核准組構查出不正確的插入位置，回復後再按程序驗收。不能用書重量去迫使構件入位。",
+    "explanation": "懸臂層架的支承從後側構件傳遞，前緣外觀看似水平不能證明兩側支臂與後架都正確掛住。應在空載狀態按核准組構查出不正確的插入位置，回復後再按程序驗收。不能用書重量去迫使構件入位。",
+    "optionExplanations": [
+      "色彩和受力接點無關",
+      "載書可能增加不正常作用",
+      "前緣線只能反映局部外觀",
+      "正確：查真正支承部位並先排除荷載"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Cantilever Shelving，規格尺寸與後側懸臂支承",
+        "url": "https://www.spacesaver.com/products/shelving/cantilever-shelving"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1980",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1980,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圖書館固定懸臂書架製品驗收",
+    "question": "圖書館標準書架每單層名義深 300 mm，題設 B 區改為展示有突出護角的盒具。從原板前緣往內有 16 mm 造型折邊，背面設限又占 9 mm。只以沿深度使用空間核對，最多可容 280 mm 深資料盒嗎？",
+    "options": [
+      "可，因層板仍稱 300 mm",
+      "淨深 275 mm，差 5 mm",
+      "淨深 284 mm，餘 4 mm",
+      "淨深 291 mm，餘 11 mm"
+    ],
+    "answer": 1,
+    "solution": "使用淨深須分別扣除前側造型邊和後側阻礙，由三百毫米扣十六與九得到二百七十五毫米。二百八十的盒具多出五毫米；對特殊箱型也要保留可放入與取出的操作空間，不能單照產品在型錄標示的名義深度認定。",
+    "explanation": "使用淨深須分別扣除前側造型邊和後側阻礙，由三百毫米扣十六與九得到二百七十五毫米。二百八十的盒具多出五毫米；對特殊箱型也要保留可放入與取出的操作空間，不能單照產品在型錄標示的名義深度認定。",
+    "optionExplanations": [
+      "名義尺寸不是實際可使用量",
+      "正確：兩個阻礙皆扣除後與盒深比較",
+      "只扣前側",
+      "只扣後側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Cantilever Shelving，規格尺寸與後側懸臂支承",
+        "url": "https://www.spacesaver.com/products/shelving/cantilever-shelving"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1981",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1981,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圖書館固定懸臂書架製品驗收",
+    "question": "圖書館收書架的木紋端飾板已裝上，但端飾板和鋼立柱的功能被寫成同一件。原廠有兩者的不同部品，驗核應分辨何者？",
+    "options": [
+      "裝飾端板和承載層板的後架用途不同，必須各對應其尺寸與固定",
+      "端飾板是主要懸臂支架，立柱只配色",
+      "外飾同樣做鋼就可省略所有結構柱",
+      "將兩件共用同一條保潔作法就等效"
+    ],
+    "answer": 0,
+    "solution": "書架端板可提供遮收構件及介面飾面，鋼立柱及支臂才是指定書架層板的承托組合。兩件常外觀相連，不能把端板提供的遮飾當成承載能力。核對資料時應分別查結構件及見光飾面，確保零部件和安裝位置皆如核准。",
+    "explanation": "書架端板可提供遮收構件及介面飾面，鋼立柱及支臂才是指定書架層板的承托組合。兩件常外觀相連，不能把端板提供的遮飾當成承載能力。核對資料時應分別查結構件及見光飾面，確保零部件和安裝位置皆如核准。",
+    "optionExplanations": [
+      "正確：正確區分收飾和構造件",
+      "把兩種作用顛倒",
+      "鋼材也不代表具同設計功能",
+      "清潔方式不能定義結構等效"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Cantilever Shelving，規格尺寸與後側懸臂支承",
+        "url": "https://www.spacesaver.com/products/shelving/cantilever-shelving"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1982",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1982,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圖書館固定懸臂書架製品驗收",
+    "question": "書架外形相近，甲區用途展示當期刊物表面封面，乙區用完整平板整理合訂本。發包把兩區標成同一款水平層板。需怎麼修正？",
+    "options": [
+      "封面與平放必然使用同一造型",
+      "將兩區全部改成固定平放以保留同色",
+      "對照用途分辨面向閱覽者的展示件與平板層板，再列在確切分區",
+      "同是紙媒便只驗層板承重，不查展示功能"
+    ],
+    "answer": 2,
+    "solution": "展示當期封面的層架要讓讀者看到選擇面，有時採斜面或可掀展示部件；平放合訂本通常是水平置物面。即使同樣使用懸臂立柱，外掛層板仍可有多種用途，送審材料應列出相應位置及配件，不能僅依媒體的材質合併兩類。",
+    "explanation": "展示當期封面的層架要讓讀者看到選擇面，有時採斜面或可掀展示部件；平放合訂本通常是水平置物面。即使同樣使用懸臂立柱，外掛層板仍可有多種用途，送審材料應列出相應位置及配件，不能僅依媒體的材質合併兩類。",
+    "optionExplanations": [
+      "不同展示方向需要不同實際介面",
+      "會改變原功能要求",
+      "正確：把用途和指定層板型式對應",
+      "承重不是唯一功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・St. Louis Central Library Renovation，刊物展示及複合端面配置",
+        "url": "https://www.spacesaver.com/case-study/library-repurposing-showcase-st-louis-public-library"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1983",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1983,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圖書館固定懸臂書架製品驗收",
+    "question": "174 cm 高的書架希望有六個可藏書層間；題設每間可用高度 24 cm，每道位於相鄰兩格之間的內部層板厚 2 cm，另保留底座和最頂部的共同淨距總計 16 cm。總高是否足夠？",
+    "options": [
+      "總需 172 cm，剛好",
+      "總需 174 cm，無餘裕",
+      "總需 168 cm，餘 6 cm",
+      "總需 170 cm，餘 4 cm"
+    ],
+    "answer": 3,
+    "solution": "六個可用層間合計一百四十四公分，相鄰兩格間有五道內板，再加十公分。題又指定已另計的共同淨距十六公分，總高度為一百七十公分，在一百七十四內尚餘四。若把六個開口各配一片內板，便會把其中一端的邊界重複算進來。",
+    "explanation": "六個可用層間合計一百四十四公分，相鄰兩格間有五道內板，再加十公分。題又指定已另計的共同淨距十六公分，總高度為一百七十公分，在一百七十四內尚餘四。若把六個開口各配一片內板，便會把其中一端的邊界重複算進來。",
+    "optionExplanations": [
+      "把六格誤配六片內板",
+      "未正確計算各層加總",
+      "少算一片內部層板",
+      "正確：區別六個開口與五片內板，並列共同淨距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Cantilever Shelving，規格尺寸與後側懸臂支承",
+        "url": "https://www.spacesaver.com/products/shelving/cantilever-shelving"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1984",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1984,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圖書館固定懸臂書架製品驗收",
+    "question": "題設某完整配置，單塊可層承重 50 kg，整個書架單面（包括四層的載書合計）允許 160 kg，每層原計要放 43 kg。忽略其他條件，查驗哪項是？",
+    "options": [
+      "各層合格但一側四層合 172 kg，超單面上限 12 kg",
+      "每層低於 50 kg 即全側合格",
+      "總量僅 129 kg，整側合格",
+      "超過十二公斤可在任一層再添一個端板就通過"
+    ],
+    "answer": 0,
+    "solution": "額定文件內的各層允載和一整側允載於題設同時有效。單層四十三小於五十，但四層共有一百七十二，比單側一百六十多十二公斤。不能因每層都未超過自己的值，就把總載重已超視為接受，也不能任意增加飾板以更改額定。",
+    "explanation": "額定文件內的各層允載和一整側允載於題設同時有效。單層四十三小於五十，但四層共有一百七十二，比單側一百六十多十二公斤。不能因每層都未超過自己的值，就把總載重已超視為接受，也不能任意增加飾板以更改額定。",
+    "optionExplanations": [
+      "正確：逐項檢查單層及單側總值",
+      "漏核單側限制",
+      "少計一層",
+      "端飾板未獲核可不能調升額定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Cantilever Shelving，規格尺寸與後側懸臂支承",
+        "url": "https://www.spacesaver.com/products/shelving/cantilever-shelving"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1985",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1985,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圖書館固定懸臂書架製品驗收",
+    "question": "共用文件室的書架需存放較高直立的期刊封套，目前調整圖只提供孔與孔相距，不示哪兩個孔位裝支臂及層板厚度。驗收何項可回答封套是否放得進？",
+    "options": [
+      "只查預留孔總數",
+      "放不進時能橫放就證明原本合格",
+      "確認裝好層板後的實際垂直空間和存放操作餘量",
+      "量立柱頂高後平均除以總層數"
+    ],
+    "answer": 2,
+    "solution": "孔距提供可選擇的調整步階，但最終層間淨空仍會扣掉層板的厚度及可能的支承凸出。要查直立存放，應使用指定孔位裝板後量可用高度，並核對取放空間。架高除層數只給近似配置，不能代表每一層的實測淨空。",
+    "explanation": "孔距提供可選擇的調整步階，但最終層間淨空仍會扣掉層板的厚度及可能的支承凸出。要查直立存放，應使用指定孔位裝板後量可用高度，並核對取放空間。架高除層數只給近似配置，不能代表每一層的實測淨空。",
+    "optionExplanations": [
+      "孔總數未說板實際落在哪裡",
+      "改成橫放不符合原用途",
+      "正確：按完成後的有效空間判斷",
+      "簡單平均藏住不等層高和障礙"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Cantilever Shelving，規格尺寸與後側懸臂支承",
+        "url": "https://www.spacesaver.com/products/shelving/cantilever-shelving"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1986",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1986,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圖書館固定懸臂書架製品驗收",
+    "question": "樓梯下的固定書架只核對整排總長，卻漏看上方斜頂使其中一端的外框最高處伸進斜面。施工放樣應補哪項？",
+    "options": [
+      "先以外觀照片想像高度",
+      "用原始架子長向做水平放樣即可",
+      "從地面到頂選一處高點代表整排",
+      "按逐段架體最高部件及斜頂低點的實際剖面核對"
+    ],
+    "answer": 3,
+    "solution": "平面長度合格不會保證垂直方向有足夠安裝餘裕。斜頂在每個坐標的高度不同，應把架體頂部、接頭或裝配所需的空間放入同一剖面比較，特別注意低端。單量最高點可能錯將只能用在較高位置的書架交付到矮端。",
+    "explanation": "平面長度合格不會保證垂直方向有足夠安裝餘裕。斜頂在每個坐標的高度不同，應把架體頂部、接頭或裝配所需的空間放入同一剖面比較，特別注意低端。單量最高點可能錯將只能用在較高位置的書架交付到矮端。",
+    "optionExplanations": [
+      "照片無法代替逐點尺寸核對",
+      "水平放樣缺少高度資訊",
+      "高點不能代表最不利位置",
+      "正確：使用竣工剖面與實際構件外廓核實"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Cantilever Shelving，規格尺寸與後側懸臂支承",
+        "url": "https://www.spacesaver.com/products/shelving/cantilever-shelving"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1987",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1987,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圖書館固定懸臂書架製品驗收",
+    "question": "遊走式書架需不定期移位，另一閱覽區是固定懸臂架。兩區的上架看來接近，工場想訂同一底座且不列底部配件。怎麼回應？",
+    "options": [
+      "腳架隱藏後便可忽略有無移位功能",
+      "按各區核准的固定或移動方式，確認實際底座附件及相符上部架",
+      "反正載書量差不多，所以基礎構件也都一樣",
+      "從正面拍照一次就可辨認所有隱藏底座"
+    ],
+    "answer": 1,
+    "solution": "同樣的懸臂層板可由不同底座承接，成套固定架和具移位功能的書架不能只按上面外觀分辨。交付應列實際核准配置、底部相容件和使用限制，特別是外觀刻意把腳部藏起時，還要有能追到原型號及附件的資料。",
+    "explanation": "同樣的懸臂層板可由不同底座承接，成套固定架和具移位功能的書架不能只按上面外觀分辨。交付應列實際核准配置、底部相容件和使用限制，特別是外觀刻意把腳部藏起時，還要有能追到原型號及附件的資料。",
+    "optionExplanations": [
+      "隱藏不等於沒有功能",
+      "正確：按用途及配件成套審查",
+      "承載近似不證明支承相同",
+      "正面照不能提供隱藏品項證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Cantilever Shelving，規格尺寸與後側懸臂支承",
+        "url": "https://www.spacesaver.com/products/shelving/cantilever-shelving"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1988",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1988,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圖書館固定懸臂書架製品驗收",
+    "question": "圖書館固定架核准樣板和型錄寫明鋼層板採三次折邊成形。供貨替代截面改成平片，厚度名義值仍一樣。主要查驗意見為何？",
+    "options": [
+      "板厚相同就等於使用時撓度一定相同",
+      "把替代板描色成原樣即可",
+      "平片永遠比折邊型剛，因此可直接接收",
+      "折邊形狀是原層板構造的一部分，應按完整截面比較，不以厚度相同直接判等效"
+    ],
+    "answer": 3,
+    "solution": "板的厚度只是幾何參數，折邊形狀也會改變截面深度、剛度和邊緣支撐特性。若核准製品有指定的折邊，平板即使同厚，也不能推定保留原有變形及強度表現。應用原核准部品圖和實物截面比較，必要時依程序審查。",
+    "explanation": "板的厚度只是幾何參數，折邊形狀也會改變截面深度、剛度和邊緣支撐特性。若核准製品有指定的折邊，平板即使同厚，也不能推定保留原有變形及強度表現。應用原核准部品圖和實物截面比較，必要時依程序審查。",
+    "optionExplanations": [
+      "厚度相同不足以建立完整截面等效",
+      "顏色不改變折邊形狀",
+      "不能無條件宣稱平片較剛",
+      "正確：查核指定截面及原配套製品"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Cantilever Shelving，規格尺寸與後側懸臂支承",
+        "url": "https://www.spacesaver.com/products/shelving/cantilever-shelving"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1989",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1989,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圖書館固定懸臂書架製品驗收",
+    "question": "同樣一百公分寬的固定書架，有一區從鑽固到交付都維持原核准架；另區為裝超寬書匣，拆掉指定書箱擋件。業主說寬度不變，應可一同認定無變更。何者合理？",
+    "options": [
+      "仍應查改動是否影響原先製品配套與藏品限位，不因外形不變自動通過",
+      "同總寬就證明每件配件無須分列",
+      "拆掉配件表示承載必定提高",
+      "把超寬書匣色號對上即可檢查"
+    ],
+    "answer": 0,
+    "solution": "一樣的外緣尺寸不表示層板內部限位情況仍符合原方案。指定擋件可能用於保持資料箱位置或避免物品伸過邊界，拆除之前需按用途確認核准替代與本型號是否容許。驗收應識別這一項變更，而不是以寬度符合涵蓋所有配件。",
+    "explanation": "一樣的外緣尺寸不表示層板內部限位情況仍符合原方案。指定擋件可能用於保持資料箱位置或避免物品伸過邊界，拆除之前需按用途確認核准替代與本型號是否容許。驗收應識別這一項變更，而不是以寬度符合涵蓋所有配件。",
+    "optionExplanations": [
+      "正確：核對功能附件和替代適用性",
+      "外廓不證明組合附件完整",
+      "移除限件未證明允載變大",
+      "顏色不構成限位要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Cantilever Shelving，規格尺寸與後側懸臂支承",
+        "url": "https://www.spacesaver.com/products/shelving/cantilever-shelving"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1990",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1990,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "密集移動書架軌道與靜態界面查驗",
+    "question": "館藏密集書庫平面圖有五個相鄰移動架面，使用要求同一時間只開一條工作通道。工場把每面前都當作固定保留通道寬。這樣怎樣修正？",
+    "options": [
+      "每個架面前在任何狀態都必須保持相同開道",
+      "以核准位置的移流空間和單一工作通道核對，不把固定書架的每條永久通道套入",
+      "工作通道完全不占地，因此整區只算架子底面",
+      "以書架色碼選通道位置即可"
+    ],
+    "answer": 1,
+    "solution": "密集移動式書架允許在多架間依需求形成一條通道，和固定式每排都長期留走道的平面邏輯不同。核對時仍需確保指定的工作通道及入口保持可使用，而不是取消所有通行空間或反過來把所有可開啟位置都估為同時開放。",
+    "explanation": "密集移動式書架允許在多架間依需求形成一條通道，和固定式每排都長期留走道的平面邏輯不同。核對時仍需確保指定的工作通道及入口保持可使用，而不是取消所有通行空間或反過來把所有可開啟位置都估為同時開放。",
+    "optionExplanations": [
+      "忽略移動式配置的專用工作狀態",
+      "正確：兼顧動作空間和指定開放通道",
+      "開啟的工作通道仍實際占地",
+      "色碼不能建立真實使用空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Standard High-Density Mobile Systems，軌道、工作通道和安全配件",
+        "url": "https://www.spacesaver.com/products/high-density-mobile-systems/standard-mobile-system"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1991",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1991,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "密集移動書架軌道與靜態界面查驗",
+    "question": "圖書館既有樓板不允許開槽，技術提案提出表面式軌道配低型底車。主要的介面核對原則是？",
+    "options": [
+      "既然低型，入口標高就一定和原地面相同",
+      "任何表面軌均可無需樓板承載資料",
+      "查表面軌、模組地坪及進入處的實際高差和支承，不推定不用處理",
+      "把嵌槽圖和表面軌圖重疊即可施工"
+    ],
+    "answer": 2,
+    "solution": "低型底車能減少部分總高，但軌道和完成地面仍會形成專屬界面。不能在已有禁槽限制的樓板上任意施作另一種作法，也不能以低型字樣推定入口會接平；要以核准的表面軌、地坪構造和過渡做實測對照。",
+    "explanation": "低型底車能減少部分總高，但軌道和完成地面仍會形成專屬界面。不能在已有禁槽限制的樓板上任意施作另一種作法，也不能以低型字樣推定入口會接平；要以核准的表面軌、地坪構造和過渡做實測對照。",
+    "optionExplanations": [
+      "低型只表示較低，不保證齊平",
+      "荷載仍作用在實際樓板",
+      "正確：處理施工可行性和入口過渡",
+      "兩種系統細部不同不可重疊套圖"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Low-Profile Mobile Shelving System，底車、軌道、模組地坪",
+        "url": "https://www.spacesaver.com/products/high-density-mobile-systems/low-profile-mobile-shelving"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1992",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1992,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "密集移動書架軌道與靜態界面查驗",
+    "question": "新建閱覽館的嵌入軌道資料到場遲，混凝土地坪就快進入下一工序。負責人主張等完工後再決定預留槽位置，因架體採可調。應如何處理？",
+    "options": [
+      "在相關工序前先對位確認軌道、預埋及地坪條件，不以架高可調代替",
+      "先做地板，有需要可以不依圖任意切槽",
+      "用書架端板花色決定軌道要不要預留",
+      "開不了工作道時再更改竣工圖"
+    ],
+    "answer": 0,
+    "solution": "嵌式軌道的位置和預留深度是樓板與書架之間的施工介面，架上層板的可調或底部微調並不能補上漏做的預留。應在相關樓板工序前協調核准槽、預埋及平整要求，以便保留查驗證據，避免完工後擅改構造。",
+    "explanation": "嵌式軌道的位置和預留深度是樓板與書架之間的施工介面，架上層板的可調或底部微調並不能補上漏做的預留。應在相關樓板工序前協調核准槽、預埋及平整要求，以便保留查驗證據，避免完工後擅改構造。",
+    "optionExplanations": [
+      "正確：在隱蔽前協調真正的軌道與樓板界面",
+      "任意切槽可能不符合核准做法",
+      "花色不影響軌道介面需求",
+      "事後改圖不消除現場難點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Smithsonian Institution・Design Standards Volume 1 §10.2.3 Mobile Storage",
+        "url": "https://www.wbdg.org/FFC/SI/si_sds_vol1.pdf#page=333"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1993",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1993,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "密集移動書架軌道與靜態界面查驗",
+    "question": "館方想以書架上層板允重，直接作為移動底座對結構樓板的設計荷載。哪一項是正確的傳遞概念？",
+    "options": [
+      "書籍直接把荷載傳給上方天花",
+      "檔案架只由周圍牆均勻分布",
+      "只要知道層板長便可無需軌道資料",
+      "載物經架體、移動底車、輪和軌道傳到結構；支承分布須另查"
+    ],
+    "answer": 3,
+    "solution": "單塊層板允重只代表某種配置下的部件要求，書架整組還有自重和多層載物。同一組的力會由架體、底車和輪分到軌道，最後傳至樓板。審查應用核准的系統荷載圖與實際結構條件核對，不應把其中一層的數字直接套給整個結構。",
+    "explanation": "單塊層板允重只代表某種配置下的部件要求，書架整組還有自重和多層載物。同一組的力會由架體、底車和輪分到軌道，最後傳至樓板。審查應用核准的系統荷載圖與實際結構條件核對，不應把其中一層的數字直接套給整個結構。",
+    "optionExplanations": [
+      "本題書架由地坪系統承接",
+      "未從周圍牆平均傳遞",
+      "層板長無法建立軌道反力",
+      "正確：順序正確並指出須另核對支承分布"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Floor Loading 101: High-Density Mobile System，傳力及軌道反力",
+        "url": "https://www.spacesaver.com/blog/floor-loading-101"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1994",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1994,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "密集移動書架軌道與靜態界面查驗",
+    "question": "題設四條軌道的核准最不利反力量值為 27、30、30、33 kN。承包商把總重除四標成每軌都 30 kN。結構圖要求施工時以實際各軌資料校對。何者合理？",
+    "options": [
+      "三十就是平均，因此可當每軌最大",
+      "最大是 33 kN，比現行標註高 3 kN，不能以平均值取代分布",
+      "標註的三十需全部改成二十七",
+      "只錄一百二十千牛不需對軌位置"
+    ],
+    "answer": 1,
+    "solution": "四個反力相加一百二十千牛，平均三十並沒有算錯，問題是把平均誤當每軌實際反力。題定最大三十三比現標記高三，且落於特定位置；須把各軌反力和樓板支承位置一起送核對，否則只留總量或平均可能掩掉局部作用。",
+    "explanation": "四個反力相加一百二十千牛，平均三十並沒有算錯，問題是把平均誤當每軌實際反力。題定最大三十三比現標記高三，且落於特定位置；須把各軌反力和樓板支承位置一起送核對，否則只留總量或平均可能掩掉局部作用。",
+    "optionExplanations": [
+      "平均不等於最大值",
+      "正確：區分平均和按位置分配的真實資料",
+      "二十七只是最小反力",
+      "結構資料亦需對應荷載位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Floor Loading 101: High-Density Mobile System，傳力及軌道反力",
+        "url": "https://www.spacesaver.com/blog/floor-loading-101"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1995",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1995,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "密集移動書架軌道與靜態界面查驗",
+    "question": "兩區新裝密集架，一區上方沒有公用設備，另一區上方原有空調散流器及吊燈。開工表說只核對地板條件，頂部是其他工種毋須查。何者正確？",
+    "options": [
+      "地板有檢查就能證明頭上不會互相干涉",
+      "只要圖書館走道亮便無須看吊燈位置",
+      "對照頂部實際淨高、照明與機電分布，確認其和已核准架位的界面",
+      "調節上層書箱顏色可避免干涉"
+    ],
+    "answer": 2,
+    "solution": "密集架不只有地面軌道介面，實體高度亦受室內上部設備與天花完成面限制。施工交會時應疊合架位的外廓及場內設備位置，在架體尚未裝置前釐清衝突，不能因頂部由另一工種負責就視為自動符合。",
+    "explanation": "密集架不只有地面軌道介面，實體高度亦受室內上部設備與天花完成面限制。施工交會時應疊合架位的外廓及場內設備位置，在架體尚未裝置前釐清衝突，不能因頂部由另一工種負責就視為自動符合。",
+    "optionExplanations": [
+      "只覆核一個方向不足以查頂部",
+      "明亮程度不證明實物位置配合",
+      "正確：對照公用設備與高度界面",
+      "顏色不消除實際干涉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Smithsonian Institution・Design Standards Volume 1 §10.2.3 Mobile Storage",
+        "url": "https://www.wbdg.org/FFC/SI/si_sds_vol1.pdf#page=333"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1996",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1996,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "密集移動書架軌道與靜態界面查驗",
+    "question": "同一系列密集架提供手動、機械助力和電動型。館方核准電動型，送審表只列相同的軌道外觀和架體尺寸，卻在型號欄換成手動型。採購驗收怎麼處理？",
+    "options": [
+      "軌道外觀相同就能視為規格等同",
+      "只比較每座架的容納量，操作型式不屬採購要求",
+      "把手動型標成電動即可放行",
+      "按核准的實際操作型式及配套部件核對，非同一型不得僅靠外觀同意代用"
+    ],
+    "answer": 3,
+    "solution": "同系列可有不同的移動操作選項，外觀和屋內占地相近並不代表交付功能相同。驗收應看所選的實際操作型式及其配套文件，有變更則依正常程序核准，不把尺寸相同當作功能等效。",
+    "explanation": "同系列可有不同的移動操作選項，外觀和屋內占地相近並不代表交付功能相同。驗收應看所選的實際操作型式及其配套文件，有變更則依正常程序核准，不把尺寸相同當作功能等效。",
+    "optionExplanations": [
+      "軌道外表不能證明整組操作型式",
+      "容量相同仍可能缺指定的操作方式",
+      "改標示不會改變實際部件",
+      "正確：按型式和核准文件查整組供貨"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Standard High-Density Mobile Systems，軌道、工作通道和安全配件",
+        "url": "https://www.spacesaver.com/products/high-density-mobile-systems/standard-mobile-system"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1997",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1997,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "密集移動書架軌道與靜態界面查驗",
+    "question": "密集書庫一組移動架有多個可開口。設計要求目前使用位置的開口須按完成外廓實測。量得兩側底車基準距 1,120 mm，左右已核准加件分別向通道突 28 mm 與 34 mm，題目要求淨寬 1,080 mm。如何判定？",
+    "options": [
+      "淨距 1,058 mm，少 22 mm",
+      "淨距 1,120 mm，餘 40 mm",
+      "淨距 1,182 mm，因配件使距離增大",
+      "淨距 1,092 mm，餘 12 mm"
+    ],
+    "answer": 0,
+    "solution": "量得的底車基準距並非使用者真正通過的尺寸。兩側配件各伸入此間，應各扣二十八及三十四毫米，淨得一千零五十八。低於一千零八十的題定要求二十二毫米。查驗還要確認在實際工作位置，不能只用並排樣品的基準尺寸。",
+    "explanation": "量得的底車基準距並非使用者真正通過的尺寸。兩側配件各伸入此間，應各扣二十八及三十四毫米，淨得一千零五十八。低於一千零八十的題定要求二十二毫米。查驗還要確認在實際工作位置，不能只用並排樣品的基準尺寸。",
+    "optionExplanations": [
+      "正確：從兩側完成外廓剔除突出物",
+      "漏計兩件突出",
+      "應扣材料所占空間而非相加",
+      "只扣除左側一件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Standard High-Density Mobile Systems，軌道、工作通道和安全配件",
+        "url": "https://www.spacesaver.com/products/high-density-mobile-systems/standard-mobile-system"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1998",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1998,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "密集移動書架軌道與靜態界面查驗",
+    "question": "密集架施工班規劃驗收動作安全功能，原廠資料宣稱採購配置含型式指定的感測裝置。有人說拉得動且不出噪音就表示感測也正常。何者妥當？",
+    "options": [
+      "以外部音量估感測元件是否有效",
+      "由具資格人員依原廠核准程序分別驗證已指定的安全功能，不憑動得了代替",
+      "感測元件不外露，可略過全部確認",
+      "依使用手冊的圖片數量來判合格"
+    ],
+    "answer": 1,
+    "solution": "基本移動功能只證明架體能依指令做部分動作，不足以證明指定的保護功能已安裝且依設定運作。相關驗證應由具資格人員依核准測試程序、安全區域與交接條件辦理。應記下測試名稱和結果，不能依噪音或可移動性猜測。",
+    "explanation": "基本移動功能只證明架體能依指令做部分動作，不足以證明指定的保護功能已安裝且依設定運作。相關驗證應由具資格人員依核准測試程序、安全區域與交接條件辦理。應記下測試名稱和結果，不能依噪音或可移動性猜測。",
+    "optionExplanations": [
+      "音量不會驗證指定感測",
+      "正確：按安全測試和基本作動分類驗收",
+      "隱蔽功能仍須有證據",
+      "圖片不能證明現場功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Standard High-Density Mobile Systems，軌道、工作通道和安全配件",
+        "url": "https://www.spacesaver.com/products/high-density-mobile-systems/standard-mobile-system"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1999",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1999,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "密集移動書架軌道與靜態界面查驗",
+    "question": "既有書庫採表面軌道與系統模組地坪，因房間邊界非正交，有一段擬把不配套的木板填到金屬軌上緣，作為兩條軌中間完成面。驗收重點何在？",
+    "options": [
+      "面材顏色相似就可以取代模組地坪",
+      "照片看得到木紋即證明輪軌疊接正確",
+      "查軌與模組地坪的相符接口細部、完成面及物理干涉，不以填滿外觀取代",
+      "既有牆不正交就把軌本身任意彎向牆邊"
+    ],
+    "answer": 2,
+    "solution": "軌道與周邊地坪交界不只影響行走外觀，也不能阻礙底車、輪及相關部件的原有活動空間。若使用非原配置填料，須先查明場地詳圖及產品適用方式，確保完成標高與移動包絡均符合，不能目視填平後便自行用相似材料代替。",
+    "explanation": "軌道與周邊地坪交界不只影響行走外觀，也不能阻礙底車、輪及相關部件的原有活動空間。若使用非原配置填料，須先查明場地詳圖及產品適用方式，確保完成標高與移動包絡均符合，不能目視填平後便自行用相似材料代替。",
+    "optionExplanations": [
+      "僅滿足視覺不證實真實接口",
+      "不能由表面顏色確認輪軌幾何",
+      "正確：與底車活動空間共同檢查",
+      "軌道不能隨牆角任意變更路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Low-Profile Mobile Shelving System，底車、軌道、模組地坪",
+        "url": "https://www.spacesaver.com/products/high-density-mobile-systems/low-profile-mobile-shelving"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2000",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2000,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "密集移動書架軌道與靜態界面查驗",
+    "question": "廠商圖把薄型軌道系統的底板高度標為距軌頂 108 mm。測得軌頂距既有地坪 32 mm，班組將罐箱底面估為距既有地坪 108 mm。僅按同一垂直線的題示尺度應為何？",
+    "options": [
+      "76 mm，扣除軌頂位置",
+      "108 mm，因兩量用同基準",
+      "32 mm，只看軌頂",
+      "140 mm，須將兩段高度加總"
+    ],
+    "answer": 3,
+    "solution": "設備的底層高度有一個基準在軌道頂面，而場地日常使用的基準是既有地坪。軌頂已比地坪高三十二毫米，底板再比軌頂高一百零八毫米，故總高一百四十。不能只把型錄的軌頂基準數值當作原地坪基準。",
+    "explanation": "設備的底層高度有一個基準在軌道頂面，而場地日常使用的基準是既有地坪。軌頂已比地坪高三十二毫米，底板再比軌頂高一百零八毫米，故總高一百四十。不能只把型錄的軌頂基準數值當作原地坪基準。",
+    "optionExplanations": [
+      "兩段高差方向都向上",
+      "誤認產品與建築共用基準",
+      "只有其中一段高度",
+      "正確：從原地坪一路加到架底正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Low-Profile Mobile Shelving System，底車、軌道、模組地坪",
+        "url": "https://www.spacesaver.com/products/high-density-mobile-systems/low-profile-mobile-shelving"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2001",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2001,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "密集移動書架軌道與靜態界面查驗",
+    "question": "密集書架原核准為檔案紙盒，管理者日後想用相同外尺寸的玻璃裝訂冊替換，认为每格仍是同樣大小即不需更新資料。應如何建議？",
+    "options": [
+      "外尺寸相同不代表載重相同，先以新類藏品及實際布置複核額定和結構條件",
+      "只有檔案盒顏色不同才會改變荷載",
+      "不管改存什麼，軌道固定後的許可載重都可視為無限",
+      "以外表看不到變形代表已驗證新庫藏全部荷重"
+    ],
+    "answer": 0,
+    "solution": "儲物重量會隨密度與件數改變，外尺寸相同的容器或書冊不必然有等重。移動密集架在一處累積荷載會影響架體、底車及軌道所傳的反力，擴大用途前應核對新的重量和布置是否仍在原批准額定及樓板條件內。",
+    "explanation": "儲物重量會隨密度與件數改變，外尺寸相同的容器或書冊不必然有等重。移動密集架在一處累積荷載會影響架體、底車及軌道所傳的反力，擴大用途前應核對新的重量和布置是否仍在原批准額定及樓板條件內。",
+    "optionExplanations": [
+      "正確：查真實載物及原設計限制",
+      "顏色不是重量判定",
+      "固定後仍受額定限制",
+      "未見外觀變形不足以替代查核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Floor Loading 101: High-Density Mobile System，傳力及軌道反力",
+        "url": "https://www.spacesaver.com/blog/floor-loading-101"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2002",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2002,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "密集移動書架軌道與靜態界面查驗",
+    "question": "一批密集檔案架進場，兩個架組使用相同層架外殼，但地面軌道、底車及所配通道裝置不同。完工資料收哪種最具可用性？",
+    "options": [
+      "只給一張層架外殼色票",
+      "分組保留實際軌道圖、底車識別、通道配套與各架可追溯的資料",
+      "用任一架照片可代表其他架所有配置",
+      "軌道藏在地板內，所以不用標記位置"
+    ],
+    "answer": 1,
+    "solution": "維護人員需要從室內哪一組架體查到現實的搭配，才能知道零件、底車接點、軌道位置和通道裝置適用哪份原廠資料。相同外殼只能說明外觀系列，不能推定下部組合也一致。將資料依架組定位可避免維修時採錯配套。",
+    "explanation": "維護人員需要從室內哪一組架體查到現實的搭配，才能知道零件、底車接點、軌道位置和通道裝置適用哪份原廠資料。相同外殼只能說明外觀系列，不能推定下部組合也一致。將資料依架組定位可避免維修時採錯配套。",
+    "optionExplanations": [
+      "色票不覆蓋下部組構和通道裝置",
+      "正確：按實際設備編組留可查資料",
+      "照片未必顯示實際型號與軌道",
+      "隱蔽更需要正確定位資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spacesaver・Standard High-Density Mobile Systems，軌道、工作通道和安全配件",
+        "url": "https://www.spacesaver.com/products/high-density-mobile-systems/standard-mobile-system"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2003",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2003,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "密集移動書架軌道與靜態界面查驗",
+    "question": "某圖庫車架每次只能開一條核准工作道。初審希望從正前進入，交付配置卻讓開口時的動線被固定館藏櫃端頭阻斷；車架本身可以順利形成該工作道。應如何分類？",
+    "options": [
+      "機構能開形成工作道就完全驗收合格",
+      "只處理車架控制顏色，不用改空間",
+      "工作道形成和能由既定路徑進入是兩個查驗條件，須補查通路位置與端頭障礙",
+      "只計設備存放盒數即可消除入口問題"
+    ],
+    "answer": 2,
+    "solution": "移動底車可以打開所需架間空間，只表示系統內某一條工作道存在。若人員從房間入口到該工作道的通路被固定櫃阻斷，仍未符合實際使用需要。驗收應把產生工作道的設備功能與外部可達路徑分開，並用核准平面釐清位置。",
+    "explanation": "移動底車可以打開所需架間空間，只表示系統內某一條工作道存在。若人員從房間入口到該工作道的通路被固定櫃阻斷，仍未符合實際使用需要。驗收應把產生工作道的設備功能與外部可達路徑分開，並用核准平面釐清位置。",
+    "optionExplanations": [
+      "欠缺外部通路證據",
+      "控制顏色不能排開實體障礙",
+      "正確：區分車架內部作動和場館連通性",
+      "載物數量不會影響該端障礙"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Smithsonian Institution・Design Standards Volume 1 §10.2.3 Mobile Storage",
+        "url": "https://www.wbdg.org/FFC/SI/si_sds_vol1.pdf#page=333"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1656",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1656,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "開放辦公區的吊扇測試只在扇心正下方取一個較高風速，驗收表用它代表所有桌位。若要求有人區風速分布符合設計，較合理的改法是？",
+    "options": [
+      "把這個最高風速當所有桌位預設值",
+      "在代表性座位與位置量風速分布，分別檢查不足及過高點",
+      "改用葉片直徑代替風速測量",
+      "取室外風速當所有室內桌位的讀值"
+    ],
+    "answer": 1,
+    "solution": "吊扇會形成具有空間差異的風速場，正下方一點不能代表邊緣桌位或重疊流區。應在實際使用高度及代表位置取樣，才能同時發現風速不足和過風，而非只列一個有利數值。",
+    "explanation": "吊扇會形成具有空間差異的風速場，正下方一點不能代表邊緣桌位或重疊流區。應在實際使用高度及代表位置取樣，才能同時發現風速不足和過風，而非只列一個有利數值。",
+    "optionExplanations": [
+      "扇心點不代表各座位",
+      "正確：能核對有人區分布和局部極端值",
+      "葉徑只是產生流場的參數之一",
+      "室外讀值不是吊扇送風的室內分布"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE｜吊扇配置與實測風速分布",
+        "url": "https://cbe.berkeley.edu/research/advanced-ceiling-fan-design-tool/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1657",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1657,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "同一標準化測試高度的甲方案四席風速 0.2、0.2、0.8、0.8 m/s，乙為 0.4、0.5、0.5、0.6 m/s。題定目標 0.30–0.70 m/s，每席個別判定。何者正確？",
+    "options": [
+      "兩案四席皆合格，因平均一樣",
+      "甲有兩席合格，乙有四席",
+      "甲四席合格，乙兩席",
+      "甲零席、乙四席；平均相同也不代表覆蓋相同"
+    ],
+    "answer": 3,
+    "solution": "平均值都為 0.5 m/s，但這項需求是逐席判定。甲兩個 0.2 低於下限，兩個 0.8 高於上限；乙四席都落於題定區間。所以均值相同仍可能有完全不同的符合席次。",
+    "explanation": "平均值都為 0.5 m/s，但這項需求是逐席判定。甲兩個 0.2 低於下限，兩個 0.8 高於上限；乙四席都落於題定區間。所以均值相同仍可能有完全不同的符合席次。",
+    "optionExplanations": [
+      "以均值替代個別門檻，判法不符",
+      "甲的兩端都不在範圍",
+      "對調了符合與不符合的分布",
+      "正確：逐席檢查後的席數正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE｜吊扇配置與實測風速分布",
+        "url": "https://cbe.berkeley.edu/research/advanced-ceiling-fan-design-tool/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1658",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1658,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "多功能室吊扇快速下吹在主桌附近很夠，其餘空間則是展示區，設計任務只要求有人桌位的風速合適，並非每平方米均勻。敷設時如何選擇驗收區？",
+    "options": [
+      "先依家具和預期停留位置，界定有人測區及其舒適條件",
+      "以均分整室面積為唯一目標，不看人在哪",
+      "每面牆中央一點即可代表人員",
+      "全部驗收點移至天花板"
+    ],
+    "answer": 0,
+    "solution": "配置由設計目的決定：要改善實際有人位置的舒適，就須以主要工作或停留區建立測試範圍。其他區可能因功能而不需同一送風密度。仍應核對其他位置是否出現不希望的過風。",
+    "explanation": "配置由設計目的決定：要改善實際有人位置的舒適，就須以主要工作或停留區建立測試範圍。其他區可能因功能而不需同一送風密度。仍應核對其他位置是否出現不希望的過風。",
+    "optionExplanations": [
+      "正確：將風速需求和空間使用相連",
+      "案例不要求每平方米均勻",
+      "牆面中央不一定是有人位置",
+      "天花高度不代表體感測區"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE｜吊扇配置與實測風速分布",
+        "url": "https://cbe.berkeley.edu/research/advanced-ceiling-fan-design-tool/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1659",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1659,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "教室既有空調在測試期耗電 15.0 kWh。加裝扇並調整空調設定後，空調耗電變為 12.2 kWh，另測扇耗電 0.9 kWh。同等使用條件，僅算這兩套回路的淨節電，答案為何？",
+    "options": [
+      "2.8 kWh",
+      "3.7 kWh",
+      "1.9 kWh",
+      "0.9 kWh"
+    ],
+    "answer": 2,
+    "solution": "空調回路本身少耗 15.0－12.2＝2.8 kWh，但新增加的扇耗電為 0.9 kWh，須從節省的量中扣除。兩回路總差就是 15.0－（12.2＋0.9）＝1.9 kWh。",
+    "explanation": "空調回路本身少耗 15.0－12.2＝2.8 kWh，但新增加的扇耗電為 0.9 kWh，須從節省的量中扣除。兩回路總差就是 15.0－（12.2＋0.9）＝1.9 kWh。",
+    "optionExplanations": [
+      "這只描述空調回路，不是淨值",
+      "錯把新增耗電也加到節省量",
+      "正確：完整計入兩回路後的比較",
+      "只報新風扇耗電，未比較兩工況"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE｜吊扇與空調控制整合實證",
+        "url": "https://cbe.berkeley.edu/research/epic-integrating-smart-ceiling-fans-study/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1660",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1660,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "共享辦公室用吊扇配冷房，局部座位偏好較多風，另一群有紙本工作而不希望太大風。若要改善兩者體感，控制配置先考慮什麼？",
+    "options": [
+      "分區可調風速及就近操作，並確認各區仍達到預期的舒適條件",
+      "將所有扇固定在最高速",
+      "只以一個人體感取代所有需求",
+      "把扇全關後仍按最大風速計舒適"
+    ],
+    "answer": 0,
+    "solution": "局部風速偏好會因工作性質和個人條件不同。設計可用分區操作和適度可調範圍來減少互相干擾，再測得各座位的風速與舒適反應，避免用統一高速覆蓋所有使用者。",
+    "explanation": "局部風速偏好會因工作性質和個人條件不同。設計可用分區操作和適度可調範圍來減少互相干擾，再測得各座位的風速與舒適反應，避免用統一高速覆蓋所有使用者。",
+    "optionExplanations": [
+      "正確：可在各用風區分別反映需求",
+      "可能使部分工作位置過風",
+      "忽略個別和區域差異",
+      "關機的實際氣流不等於設計最大風速"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE｜使用風扇改善人體舒適設計指南",
+        "url": "https://cbe.berkeley.edu/research/guidebook-on-fans-for-cooling-people/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1661",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1661,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "一間辦公室向甲方案報出「每座位空氣速度」，乙方案只報「吊扇空氣體積流量」。若要以人體位置的風感作比較，何者合理？",
+    "options": [
+      "兩個量只差小數點，可直接用流量當風速",
+      "大流量必在每一席風速都最高",
+      "用體積流量除以總室體積可直接得每桌速度",
+      "需把兩案的有人區局部風速以同條件比較，流量和局部速度不是同一量"
+    ],
+    "answer": 3,
+    "solution": "扇的總體積流量表達整體移動空氣的量，人在個別座位感受到的是局部速度。風場受扇型、配置及障礙物影響，即使流量大也未必每處風速大，應補齊能代表使用位置的資料。",
+    "explanation": "扇的總體積流量表達整體移動空氣的量，人在個別座位感受到的是局部速度。風場受扇型、配置及障礙物影響，即使流量大也未必每處風速大，應補齊能代表使用位置的資料。",
+    "optionExplanations": [
+      "兩者物理量與單位皆不同",
+      "流場不會必然均勻分布",
+      "流量除體積不是局部速度",
+      "正確：比較真正關係到使用者的變量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE｜吊扇配置與實測風速分布",
+        "url": "https://cbe.berkeley.edu/research/advanced-ceiling-fan-design-tool/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1662",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1662,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "排審時發現兩台吊扇與燈具位置重疊，其中一台的葉片掃過燈和視點之間的路徑。除空氣速率外，最適合優先核對哪項？",
+    "options": [
+      "遮住燈具的亮度傳感器即可",
+      "疊合吊扇葉片掃掠範圍與燈具位置，檢查不希望的移動陰影",
+      "只核對扇的產品顏色",
+      "將「燈已亮」當成不會有視覺干擾"
+    ],
+    "answer": 1,
+    "solution": "葉片通過光線路徑會改變人所見的光影，不一定是燈本身的電源閃爍。應在天花圖上協調燈與扇的位置及使用視線，避免轉動時反覆遮光並同時檢查安裝間距。",
+    "explanation": "葉片通過光線路徑會改變人所見的光影，不一定是燈本身的電源閃爍。應在天花圖上協調燈與扇的位置及使用視線，避免轉動時反覆遮光並同時檢查安裝間距。",
+    "optionExplanations": [
+      "遮測點不改變空間裡的光影",
+      "正確：直接查造成移動影子的幾何關係",
+      "顏色不是交織光路的主要判據",
+      "燈可穩定點亮但光路仍可能被遮"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE｜使用風扇改善人體舒適設計指南",
+        "url": "https://cbe.berkeley.edu/research/guidebook-on-fans-for-cooling-people/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1663",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1663,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "辦公區第二小時的風扇測試被認為特別有效。但第二小時也有不同人員活動量、室內日照和輻射環境。要歸因於風速調整，宜如何安排複測？",
+    "options": [
+      "保持其他熱舒適條件與占用可比較，並量風速及主要變量",
+      "任意兩時段只問是否有人感覺涼",
+      "只量空調開關，不記日射和活動",
+      "直接假定服裝與輻射完全相同"
+    ],
+    "answer": 0,
+    "solution": "人的熱感受到風速以外的乾球、輻射、濕度、衣著和活動影響。要辨認風速的效果，應在其他條件可比時重複量測，並記錄不能控制的變項，不可以兩次不同工況的主觀結果直接歸因。",
+    "explanation": "人的熱感受到風速以外的乾球、輻射、濕度、衣著和活動影響。要辨認風速的效果，應在其他條件可比時重複量測，並記錄不能控制的變項，不可以兩次不同工況的主觀結果直接歸因。",
+    "optionExplanations": [
+      "正確：把風速效果和其他熱舒適變因分開",
+      "人員與工況不一致導致混因",
+      "未記主要可能變數",
+      "假定一致不能代替驗證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 55｜人體熱環境條件與評估因素",
+        "url": "https://www.ashrae.org/technical-resources/bookstore/standard-55-thermal-environmental-conditions-for-human-occupancy"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1664",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1664,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "有兩個吊扇組合供相同工位。甲在有人 6 h 以 30 W 運轉，乙在有人 6 h 以 22 W、但無人仍有 4 h 以 15 W 運轉。只看此日耗電，何者正確？",
+    "options": [
+      "乙少 48 Wh",
+      "兩組相同",
+      "甲 180 Wh、乙 192 Wh，甲較少",
+      "甲 192 Wh、乙 180 Wh"
+    ],
+    "answer": 2,
+    "solution": "甲僅有人時運轉，耗電 30×6＝180 Wh。乙有人耗 22×6＝132 Wh，無人又耗 15×4＝60 Wh，合計 192 Wh。乙的有人時功率較低，但多餘運轉讓每日總量較高。",
+    "explanation": "甲僅有人時運轉，耗電 30×6＝180 Wh。乙有人耗 22×6＝132 Wh，無人又耗 15×4＝60 Wh，合計 192 Wh。乙的有人時功率較低，但多餘運轉讓每日總量較高。",
+    "optionExplanations": [
+      "只比較有人部分，漏算空室",
+      "兩者總消耗不同",
+      "正確：把每段功率乘各時數相加後得正確排序",
+      "兩案數字對調了"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE｜吊扇與空調控制整合實證",
+        "url": "https://cbe.berkeley.edu/research/epic-integrating-smart-ceiling-fans-study/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1665",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1665,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "討論冬季挑高門廳的分層，天花附近氣溫高、站立區較冷。若考慮用風扇混合空氣，運轉前應如何設定評估目標？",
+    "options": [
+      "只比較風扇名牌最大風量",
+      "把地板、頭部及上部的溫度差與有人區風速同時納入",
+      "要求把暖氣全關，不必量溫度",
+      "以室外地面溫度代替所有室內測點"
+    ],
+    "answer": 1,
+    "solution": "冬季混合旨在減少垂直溫度分層，不是單純讓人感受更大冷風。應測不同高度溫差，並確認站立區風速不造成新的吹風不適；這樣才能判斷是否在改善同一個問題。",
+    "explanation": "冬季混合旨在減少垂直溫度分層，不是單純讓人感受更大冷風。應測不同高度溫差，並確認站立區風速不造成新的吹風不適；這樣才能判斷是否在改善同一個問題。",
+    "optionExplanations": [
+      "扇名牌不表示現場混合效果",
+      "正確：同時照顧垂直分層與使用區舒適",
+      "無溫度量測無法檢驗分層",
+      "室外溫度不代表門廳內部剖面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE｜吊扇與空調控制整合實證",
+        "url": "https://cbe.berkeley.edu/research/epic-integrating-smart-ceiling-fans-study/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1666",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1666,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "試驗比較冬季大廳的混合：第一方案天花 29°C、站立高度 19°C；第二方案天花 25°C、站立高度 21°C。只以垂直溫差判讀，哪項正確？",
+    "options": [
+      "第一方案溫差 10 K、第二 4 K，減少 6 K",
+      "兩組都差 8 K",
+      "第二方案差 6 K，第一差 2 K",
+      "只要平均溫度接近，垂直溫差就一定同樣大"
+    ],
+    "answer": 0,
+    "solution": "以天花溫度減去站立處溫度，第一組為 29－19＝10 K，第二組為 25－21＝4 K，因此垂直溫差減少 6 K。這只回答分層程度，不會自行檢驗其他熱舒適條件。",
+    "explanation": "以天花溫度減去站立處溫度，第一組為 29－19＝10 K，第二組為 25－21＝4 K，因此垂直溫差減少 6 K。這只回答分層程度，不會自行檢驗其他熱舒適條件。",
+    "optionExplanations": [
+      "正確：按照兩案各自的上下部實測比較",
+      "兩者皆非 8 K",
+      "兩組溫差數值均誤",
+      "平均相同也容許上下部位置不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE｜吊扇與空調控制整合實證",
+        "url": "https://cbe.berkeley.edu/research/epic-integrating-smart-ceiling-fans-study/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1667",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1667,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "同一間教室配置四扇和六扇的兩案。校方想以「每扇低速時有效」就推論一開六扇，所有坐席速度都等於單扇量測的六倍。應如何改正？",
+    "options": [
+      "線性六倍對任何位置均成立",
+      "只要扇是同一型號，空氣不會混合",
+      "單扇總量愈小，任何多扇布置都無法通風",
+      "須評估多扇布局及流場重疊的占用區速度，不能把單點風速直接倍乘"
+    ],
+    "answer": 3,
+    "solution": "不同風扇會在空間產生位置、方向和速度有別的流場，並受牆與家具干擾。全體同開的各點速度不能由一台某點的讀值直接線性倍乘，需要對多台實際配置做估算和量測。",
+    "explanation": "不同風扇會在空間產生位置、方向和速度有別的流場，並受牆與家具干擾。全體同開的各點速度不能由一台某點的讀值直接線性倍乘，需要對多台實際配置做估算和量測。",
+    "optionExplanations": [
+      "缺乏把不同位置的流場線性外推之依據",
+      "不同風扇流場仍可能互相影響",
+      "型錄大小不能用來否定所有組合",
+      "正確：要測多機實際情境和真正位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE｜吊扇配置與實測風速分布",
+        "url": "https://cbe.berkeley.edu/research/advanced-ceiling-fan-design-tool/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1668",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1668,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "一個既有房間先試用與空調連動的吊扇。調校後要求冷房溫度設定可以提高，但設定值的變更不得讓使用者在沒有風扇輔助時長時間偏熱。最低限度應檢核何者？",
+    "options": [
+      "吊扇是否用了同一色號",
+      "只核對控制面板能上下調數字",
+      "連動邏輯能反映目前扇的可用狀態，停機時有適合的回退控制",
+      "把冷房永久固定在最高設定"
+    ],
+    "answer": 2,
+    "solution": "提高冷房設定是建立在使用時間有足夠空氣移動的前提。若扇未運轉、故障或使用者關停，原設定未必仍舒適；控制設計與驗收應檢查這些工況及適合的回退策略。",
+    "explanation": "提高冷房設定是建立在使用時間有足夠空氣移動的前提。若扇未運轉、故障或使用者關停，原設定未必仍舒適；控制設計與驗收應檢查這些工況及適合的回退策略。",
+    "optionExplanations": [
+      "外觀不證明運轉連動",
+      "面板數字可改不保證策略正確",
+      "正確：實驗控制前提被破壞時仍要保障舒適",
+      "忽略風扇不可用的情況"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE｜吊扇與空調控制整合實證",
+        "url": "https://cbe.berkeley.edu/research/epic-integrating-smart-ceiling-fans-study/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1669",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1669,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "普通館舍吊扇比較測試均在四小時區隔。甲兩小時用 34 W、兩小時用 18 W；乙四小時固定用 25 W。只比較這四小時的耗電，哪案較省、差多少？",
+    "options": [
+      "甲較省 4 Wh",
+      "乙較省 4 Wh",
+      "兩案完全相同",
+      "乙較省 18 Wh"
+    ],
+    "answer": 1,
+    "solution": "甲消耗 34×2＋18×2＝104 Wh；乙為 25×4＝100 Wh，因此乙少耗 4 Wh。若討論使用者舒適還要比較相對應的風場與時程，本題只比較兩案的電能。",
+    "explanation": "甲消耗 34×2＋18×2＝104 Wh；乙為 25×4＝100 Wh，因此乙少耗 4 Wh。若討論使用者舒適還要比較相對應的風場與時程，本題只比較兩案的電能。",
+    "optionExplanations": [
+      "差額對但排序顛倒",
+      "正確：按分段耗電得乙較低 4 Wh",
+      "加權平均功率不是完全相同",
+      "誤用某時段功率差作總耗電差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE｜使用風扇改善人體舒適設計指南",
+        "url": "https://cbe.berkeley.edu/research/guidebook-on-fans-for-cooling-people/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1670",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1670,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "挑高空間原本的天花空調送風已按無扇工況量好。改裝後有人反映只有吊扇和空調同開時，特定座位的直吹感明顯。怎麼設計測試才能分辨兩套設備互動？",
+    "options": [
+      "比較空調單獨、吊扇單獨及同開三種工況的有人區速度分布",
+      "只記錄兩設備的名牌功率",
+      "把同開的風速固定認成一個乘積",
+      "只測無人夜間的室外風速"
+    ],
+    "answer": 0,
+    "solution": "吊扇下吹與空調射流可能改變彼此的風向和局部速度。要看問題在哪種工況才發生，應在相同測點及可比條件下量單獨與同開三種狀態，再按有人區的實際變化協調配置。",
+    "explanation": "吊扇下吹與空調射流可能改變彼此的風向和局部速度。要看問題在哪種工況才發生，應在相同測點及可比條件下量單獨與同開三種狀態，再按有人區的實際變化協調配置。",
+    "optionExplanations": [
+      "正確：透過分開及同開的對照辨認互動",
+      "名牌功率不能表現佔用區風速",
+      "沒有通用的乘積換算",
+      "不能驗證室內的兩系統互動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE｜使用風扇改善人體舒適設計指南",
+        "url": "https://cbe.berkeley.edu/research/guidebook-on-fans-for-cooling-people/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1671",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1671,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "冷房有風扇的閱覽區用送風速度設計提高體感舒適。改期後整天有較多靜態閱讀席，原型錄的條件卻是高活動量。計算熱舒適時應如何處理？",
+    "options": [
+      "活動量與衣著不屬熱舒適輸入",
+      "把高活動值自動套到每個讀者",
+      "依預期活動和衣著條件重算，並核對使用者可調風速",
+      "只用設備電功率判舒適"
+    ],
+    "answer": 2,
+    "solution": "整體熱舒適由環境變數及人的活動、衣著共同形成。活動量改變時，即使同一房間和相同風速，也不能假定相同體感；應選擇代表現況的個人變數重算並查核人可採取的控制。",
+    "explanation": "整體熱舒適由環境變數及人的活動、衣著共同形成。活動量改變時，即使同一房間和相同風速，也不能假定相同體感；應選擇代表現況的個人變數重算並查核人可採取的控制。",
+    "optionExplanations": [
+      "兩者均會影響體感熱平衡",
+      "高活動不一定代表靜態閱讀者",
+      "正確：按真實使用條件重新檢討",
+      "電功率不代表人的熱感"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 55｜人體熱環境條件與評估因素",
+        "url": "https://www.ashrae.org/technical-resources/bookstore/standard-55-thermal-environmental-conditions-for-human-occupancy"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1672",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1672,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "門廳要兼有頒獎、課桌和空場三種使用模式。吊扇位置受天花樑、燈具和其他設備限制。評選時哪個原則較合理？",
+    "options": [
+      "只看葉片直徑，把設備碰撞留給施工",
+      "選最大扇並放在任何倒空區",
+      "先畫全室完美均勻，再要求設備遷就且不檢查實際使用",
+      "把各模式的有人區、扇葉與設備間距一同列入，實測妥協配置"
+    ],
+    "answer": 3,
+    "solution": "配置應從使用需求開始，辨明各模式須照顧的位置，再與天花設備和構造協調。若均勻配置不能完全做到，可用代表工況的現場風速核對妥協方案，不以單一理想圖替代施工及使用。",
+    "explanation": "配置應從使用需求開始，辨明各模式須照顧的位置，再與天花設備和構造協調。若均勻配置不能完全做到，可用代表工況的現場風速核對妥協方案，不以單一理想圖替代施工及使用。",
+    "optionExplanations": [
+      "不宜將界面衝突保留到後續",
+      "最大扇不一定適合位置與功能",
+      "只追求均勻而漏掉施工約束",
+      "正確：一併評估使用、安裝及量測結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE｜使用風扇改善人體舒適設計指南",
+        "url": "https://cbe.berkeley.edu/research/guidebook-on-fans-for-cooling-people/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1673",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1673,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "兩份現場報告都寫「0.6 m/s」，一份用離地適當的坐姿測點平均，另一份是靠近出風口 5 cm 的短測峰值。要用於同一熱舒適判讀，何者合理？",
+    "options": [
+      "須說清取樣位置、人體高度及時間統計，單一同數字不能直接比較",
+      "任何位置的 0.6 都代表一樣的體感",
+      "峰值應總是代替占用區平均",
+      "近設備的速度一定是所有座位的保證"
+    ],
+    "answer": 0,
+    "solution": "熱舒適需要的是人實際所處位置和時間內的氣流條件，不同測點、取樣時間和統計方式可產生相同表面數值但物理意義不同。應按一致的有人區程序補量，才可一起比較。",
+    "explanation": "熱舒適需要的是人實際所處位置和時間內的氣流條件，不同測點、取樣時間和統計方式可產生相同表面數值但物理意義不同。應按一致的有人區程序補量，才可一起比較。",
+    "optionExplanations": [
+      "正確：完整辨認兩份速度數值的取樣差異",
+      "忽略位置與代表時段",
+      "峰值和平均值並非一種量",
+      "距出風口很近不代表人的實際位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook｜空氣速度量測方法",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/f25_ch38/f25_ch38_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1674",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1674,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "設計比較兩處工作區。甲報十二個席位都在設計風速帶內，但漏測四角工作位；乙量了所有十六席，有一席偏低。若要先比較「有證據證實在設計帶內的場地座位百分比」，何者正確？",
+    "options": [
+      "甲與乙都達 100%",
+      "甲目前可證明 75%，乙 93.75%；其餘不得假定",
+      "甲可證明 93.75%，乙 75%",
+      "甲十二個點都合格，所以整場一定更好"
+    ],
+    "answer": 1,
+    "solution": "甲十六席中只有十二席有已合格證據，已確認比例為 12/16＝75%；沒測的不能列為已合格也不能直接判不合格。乙有十五席在帶內，已確認比例為 15/16＝93.75%。",
+    "explanation": "甲十六席中只有十二席有已合格證據，已確認比例為 12/16＝75%；沒測的不能列為已合格也不能直接判不合格。乙有十五席在帶內，已確認比例為 15/16＝93.75%。",
+    "optionExplanations": [
+      "漏測和偏低席皆不應認列",
+      "正確：正確以完整場地座位數作分母",
+      "兩案比例對調",
+      "只涵蓋實測點的合格率不等於整場"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE｜吊扇配置與實測風速分布",
+        "url": "https://cbe.berkeley.edu/research/advanced-ceiling-fan-design-tool/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1675",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1675,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吊扇配置與熱舒適",
+    "question": "供應商提供風速分布資料來自空無家具的高廳，實際案場改成設有大量高隔屏的教學工作室。要按原報告驗收工作位，應怎麼做？",
+    "options": [
+      "有相同設備型號就視為完全等同",
+      "只把最高風速換成平均即可",
+      "在家具和隔屏定位後複查各工作區風速或重新建立符合案場的模型",
+      "隔屏只影響光，不可能改變風場"
+    ],
+    "answer": 2,
+    "solution": "隔屏、家具、空間高度等會影響氣流循環和局部風速。即使用的是同款吊扇，空館量測也不能代表安裝家具後各席的狀態。應用實際構成的模型或現地量測完成確認。",
+    "explanation": "隔屏、家具、空間高度等會影響氣流循環和局部風速。即使用的是同款吊扇，空館量測也不能代表安裝家具後各席的狀態。應用實際構成的模型或現地量測完成確認。",
+    "optionExplanations": [
+      "設備相同不代表幾何與流場相同",
+      "改統計形式不會校正空館與案場差異",
+      "正確：將建築實際布置納入驗收",
+      "氣流可受隔屏遮擋或改向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE｜吊扇配置與實測風速分布",
+        "url": "https://cbe.berkeley.edu/research/advanced-ceiling-fan-design-tool/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1894",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1894,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "辦理一筆尚未登記的原住民保留地第一次所有權登記。依原住民保留地開發管理辦法第5條，初始權利標示何者正確？",
+    "options": [
+      "所有權人登記中華民國，中央主管機關為管理機關，並註明保留地",
+      "所有權人及管理機關均填該鄉公所",
+      "土地權利審查委員會為所有權人，再交國產署管理",
+      "受理申請的地政事務所成為所有權人"
+    ],
+    "answer": 0,
+    "solution": "第5條的第一次登記由直轄市或縣市主管機關囑託登記機關辦理，所有權人記載中華民國，管理機關記載中央主管機關，同時於土地標示部其他登記事項欄標出保留地身分。登記程序角色與管理身分並不相同。",
+    "explanation": "第5條的第一次登記由直轄市或縣市主管機關囑託登記機關辦理，所有權人記載中華民國，管理機關記載中央主管機關，同時於土地標示部其他登記事項欄標出保留地身分。登記程序角色與管理身分並不相同。",
+    "optionExplanations": [
+      "正確：A 正確，所有人、管理機關及附註三項皆相符。",
+      "B 鄉公所是執行機關，但不是初始所有人。",
+      "C 審查會沒有取得該土地所有權。",
+      "D 地政事務所負責登記，不因此取得權利。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 5 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1895",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1895,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "公所依法設置原住民保留地土地權利審查委員會，假設有15席。只按第6條的原住民委員比例條件，應有多少席為原住民？",
+    "options": [
+      "9席",
+      "12席",
+      "10席",
+      "11席"
+    ],
+    "answer": 1,
+    "solution": "第6條設定委員中原住民的比例為五分之四。在題定總數十五席時，15÷5＝3，每份三席，取四份得到十二席。題目是套用比例，不是主張所有審查會都固定由十五位委員組成。",
+    "explanation": "第6條設定委員中原住民的比例為五分之四。在題定總數十五席時，15÷5＝3，每份三席，取四份得到十二席。題目是套用比例，不是主張所有審查會都固定由十五位委員組成。",
+    "optionExplanations": [
+      "A 九席僅五分之三。",
+      "正確：B 正確，十五乘五分之四等於十二。",
+      "C 十席為三分之二，不符比例。",
+      "D 十一席未達十二席。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 6 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1896",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1896,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "原住民保留地分配申請須經土地權利審查委員會辦理，但公所及委員會法定處理期間均已屆滿，仍無審查意見。按第6條，公所如何處理？",
+    "options": [
+      "視為申請依法核准並即行登記",
+      "無限期暫停，直到委員會提出任何意見",
+      "得逕行報請直轄市、縣市主管機關核定",
+      "應直接出售土地給申請人，事後補作紀錄"
+    ],
+    "answer": 2,
+    "solution": "第6條要求公所依限送審、委員會依限完成審查並提出意見，各於必要時有延長一個月的規定。期間已用盡仍未提意見，公所可逕報直轄市或縣市主管機關核定，這不是自動核准，也不是公所自行處分土地的授權。",
+    "explanation": "第6條要求公所依限送審、委員會依限完成審查並提出意見，各於必要時有延長一個月的規定。期間已用盡仍未提意見，公所可逕報直轄市或縣市主管機關核定，這不是自動核准，也不是公所自行處分土地的授權。",
+    "optionExplanations": [
+      "A 逾期不產生直接核准及登記效果。",
+      "B 條文明有逕報機制，不必無限等待。",
+      "正確：C 正確，仍保留地方主管機關核定。",
+      "D 公所不能以後補紀錄取代法定權限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 6 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1897",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1897,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "原住民一戶依第10條申請無償取得依法得建築使用的原住民保留地；不涉及其他用地類別。申請1,080㎡，單看本款的面積上限，超出多少？",
+    "options": [
+      "沒有超出，每戶上限1,500㎡",
+      "超出780㎡，上限為300㎡",
+      "沒有超出，每戶上限10,000㎡",
+      "超出80㎡，每戶上限1,000㎡"
+    ],
+    "answer": 3,
+    "solution": "依第10條第一項第三款，依法得建築使用的土地無償取得上限為每戶0.1公頃。一公頃等於10,000平方公尺，0.1公頃是1,000平方公尺，故1,080超出80。農作造林的限額及合併規定不能改用到本題。",
+    "explanation": "依第10條第一項第三款，依法得建築使用的土地無償取得上限為每戶0.1公頃。一公頃等於10,000平方公尺，0.1公頃是1,000平方公尺，故1,080超出80。農作造林的限額及合併規定不能改用到本題。",
+    "optionExplanations": [
+      "A 一點五公頃另有用途，不是本款，且不等於1,500㎡。",
+      "B 300㎡是另一類自住租地條款的數量級。",
+      "C 10,000㎡等於一公頃而非0.1公頃。",
+      "正確：D 正確，換算出1,000㎡並相減。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 10 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1898",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1898,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "原住民擬依第13條在依法得為建築使用的原住民保留地經營工商業。租賃程序與期限何者正確？",
+    "options": [
+      "擬具事業計畫向公所申請，經審查委員會擬意見、地方主管機關核准；每一租期最多九年，期滿得續租",
+      "檢附營業登記向地政機關辦第一次所有權登記",
+      "直接向中央主管機關申請永久無償使用，不經公所",
+      "每次最多二十年，事業計畫可免審"
+    ],
+    "answer": 0,
+    "solution": "第13條是工商業租用路徑。申請人擬具事業計畫向公所申請，土地權利審查委員會擬具意見，再報直轄市或縣市主管機關核准。每期不能逾九年，期滿後得續租，並非直接授予土地所有權或永久無償使用。",
+    "explanation": "第13條是工商業租用路徑。申請人擬具事業計畫向公所申請，土地權利審查委員會擬具意見，再報直轄市或縣市主管機關核准。每期不能逾九年，期滿後得續租，並非直接授予土地所有權或永久無償使用。",
+    "optionExplanations": [
+      "正確：A 正確，申請、審查、核准及租期都符合。",
+      "B 工商業租地不等於申請無償取得所有權。",
+      "C 此條規定的是租用，而且有公所及審查程序。",
+      "D 期限與事業計畫要求均不符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 13 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1899",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1899,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "原住民擬興辦宗教建築設施，其他程序尚待辦理。假設使用權依第14條申請，擬使用面積2,700㎡。僅比較面積與權利類型，何者正確？",
+    "options": [
+      "已超過上限300㎡，只能改租",
+      "不超過上限3,000㎡，可依規定申請無償使用",
+      "面積不足3,000㎡，不得申請無償使用",
+      "不超過上限，所以自動取得所有權"
+    ],
+    "answer": 1,
+    "solution": "第14條規範宗教建築設施無償使用依法得建築的保留地，面積不得逾0.3公頃，換算是3,000平方公尺。2,700少300，屬上限內，但仍須主管宗教機關核准並循地方申請，不會自動變成土地所有權。",
+    "explanation": "第14條規範宗教建築設施無償使用依法得建築的保留地，面積不得逾0.3公頃，換算是3,000平方公尺。2,700少300，屬上限內，但仍須主管宗教機關核准並循地方申請，不會自動變成土地所有權。",
+    "optionExplanations": [
+      "A 300㎡並非本類宗教設施的面積上限。",
+      "正確：B 正確，2,700㎡未超過且屬無償使用申請。",
+      "C 3,000㎡為上限，不是最低面積。",
+      "D 無償使用不是土地所有權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 14 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1900",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1900,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "縣府依第14條之1取得中央核准，為災後復原重建用地無償使用國有原住民保留地；快屆期仍需使用。何者符合續行程序？",
+    "options": [
+      "向公所口頭確認後即永久延長",
+      "改按個人承租流程申請展期，無需中央核准",
+      "在期滿前二個月重新擬訂需用土地計畫，報請中央主管機關核准",
+      "等原核准期限過了再用，期滿不用另作程序"
+    ],
+    "answer": 2,
+    "solution": "第14條之1針對地方政府為法定災害目的的無償使用，單次使用不得逾九年。屆期仍有必要，須在期滿前二個月重新擬需用土地計畫，報中央主管機關核准，不因原來批准過就無條件續行。",
+    "explanation": "第14條之1針對地方政府為法定災害目的的無償使用，單次使用不得逾九年。屆期仍有必要，須在期滿前二個月重新擬需用土地計畫，報中央主管機關核准，不因原來批准過就無條件續行。",
+    "optionExplanations": [
+      "A 公所口頭確認不替代中央核准，也沒有永久延長。",
+      "B 本案為地方政府無償使用，不是個人承租。",
+      "正確：C 正確，續行需新計畫及重新報核。",
+      "D 不得以期滿後直接續用取代事前程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 14-1 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=14-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1901",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1901,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "甲違反第15條的原住民保留地承租權轉讓限制；乙違反同條且其依法設定的地上權已登記。按第16條，兩者就契約／登記如何處理？",
+    "options": [
+      "甲、乙均只終止租約",
+      "甲、乙均須訴請法院塗銷地上權",
+      "甲行政罰鍰即可，乙以公所口頭通知自動塗銷",
+      "甲終止契約；乙訴請法院塗銷地上權登記"
+    ],
+    "answer": 3,
+    "solution": "第16條就違反前條之限制，除公所得收回土地外，依權利性質處理。租用或無償使用者終止其契約；有耕作權、地上權或農育權登記者則訴請法院塗銷。不是每一類都已登記同一權利。",
+    "explanation": "第16條就違反前條之限制，除公所得收回土地外，依權利性質處理。租用或無償使用者終止其契約；有耕作權、地上權或農育權登記者則訴請法院塗銷。不是每一類都已登記同一權利。",
+    "optionExplanations": [
+      "A 乙的地上權登記須走塗銷，非以終止租約代替。",
+      "B 甲只有承租權，不會有該項地上權登記。",
+      "C 口頭通知不具有訴請法院塗銷的效果。",
+      "正確：D 正確，已登記權利與契約處理不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 16 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1902",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1902,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "甲以原住民保留地上既有自住房屋申請無償取得，乙以保留地上依法設定的農育權申請；兩案都非新劃編或增編地。就第17條免公告規定何者正確？",
+    "options": [
+      "乙得免三十日公告；甲不因自住房屋當然適用該免公告條款",
+      "只要有任何地上改良物，兩案都當然免公告",
+      "甲得免公告，乙須公告六十日",
+      "乙雖可免公告，仍不能向登記機關辦理移轉"
+    ],
+    "answer": 0,
+    "solution": "第17條第一項第二款涵蓋原有自住房屋，第三款涵蓋依法設定耕作權、地上權或農育權。第三項讓以第三款申請者以及劃編增編地適用三十日公告例外；甲不因屋主身分自動擁有這項例外。免公告仍不是免核定或移轉。",
+    "explanation": "第17條第一項第二款涵蓋原有自住房屋，第三款涵蓋依法設定耕作權、地上權或農育權。第三項讓以第三款申請者以及劃編增編地適用三十日公告例外；甲不因屋主身分自動擁有這項例外。免公告仍不是免核定或移轉。",
+    "optionExplanations": [
+      "正確：A 正確，甲、乙基礎不同，只有乙符合題定例外。",
+      "B 地上物存在不是第三項獨立例外。",
+      "C 將兩類結果倒置且誤增公告日數。",
+      "D 免一項公告不撤銷移轉登記程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 17 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1903",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1903,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "依法在原住民保留地設定地上權的原住民，申請無償取得所有權時，地上權存續期間剛屆滿。只問第17條關於期滿的效果，何者正確？",
+    "options": [
+      "屆滿即排除任何所有權移轉登記",
+      "第三款權利期滿仍得辦理所有權移轉登記，不可僅因期滿駁回",
+      "須先把基地編為新劃編保留地才能申請",
+      "直接將土地視為申請人所有，無須登記"
+    ],
+    "answer": 1,
+    "solution": "第17條第五項明示第一項第三款權利期滿仍得辦理所有權移轉登記。因此既有地上權有效期間屆滿，不是此路徑自動消滅的理由；但其「仍得」並非直接取得，其他資格和申請程序仍須檢查。",
+    "explanation": "第17條第五項明示第一項第三款權利期滿仍得辦理所有權移轉登記。因此既有地上權有效期間屆滿，不是此路徑自動消滅的理由；但其「仍得」並非直接取得，其他資格和申請程序仍須檢查。",
+    "optionExplanations": [
+      "A 忽略第五項明文保留期滿者的途徑。",
+      "正確：B 正確，沒有把期滿變成必然駁回。",
+      "C 無須因時間屆滿就改成劃編案件。",
+      "D 不會取代審查核定與登記。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 17 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1904",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1904,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "某原住民已取得原住民保留地所有權，擬在沒有政府指定特定用途的普通私人移轉案中，將土地轉讓給未具原住民身分者。按第18條何者正確？",
+    "options": [
+      "取得所有權後承受人立即不受任何限制",
+      "只要原地主持有九年，承受人無身分限制",
+      "原則以原住民為承受人；題設並非政府指定特定用途例外",
+      "受讓人只要設籍同一鄉，不分身分均可取得所有權"
+    ],
+    "answer": 2,
+    "solution": "第18條保留取得所有權後的受讓限制。除政府指定特定用途外，承受人以原住民為限，特定用途係條文明列政府得承受的情形，不是私人用途的自由例外。題設普通私人移轉沒有政府指定用途。",
+    "explanation": "第18條保留取得所有權後的受讓限制。除政府指定特定用途外，承受人以原住民為限，特定用途係條文明列政府得承受的情形，不是私人用途的自由例外。題設普通私人移轉沒有政府指定用途。",
+    "optionExplanations": [
+      "A 將所有權取得誤作承受人限制解除。",
+      "B 沒有持有九年後自由移轉的規定。",
+      "正確：C 正確，普通私人移轉受身分限制。",
+      "D 設籍可能涉及不同租用條件，不能代替承受資格。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 18 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1905",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1905,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "甲鄉擬訂的一件原住民保留地分配計畫土地總面積剛好20公頃。只以面積條件判斷，最終核定層級何者正確？",
+    "options": [
+      "20不超過20，可由公所自行生效",
+      "委員會作成意見即終局，不必報核",
+      "只有多出1公頃時才需中央核定",
+      "達二十公頃以上，應層報地方主管機關轉陳中央主管機關核定"
+    ],
+    "answer": 3,
+    "solution": "第20條就分配計畫規定特定案須經中央核定，其中包含土地總面積二十公頃以上。剛好二十已在範圍內，應由公所循地方主管機關轉陳中央核定；判斷對象是計畫土地總面積，不是每一申請戶面積。",
+    "explanation": "第20條就分配計畫規定特定案須經中央核定，其中包含土地總面積二十公頃以上。剛好二十已在範圍內，應由公所循地方主管機關轉陳中央核定；判斷對象是計畫土地總面積，不是每一申請戶面積。",
+    "optionExplanations": [
+      "A 條文是二十以上而非超過二十。",
+      "B 審查意見不是中央核定。",
+      "C 不必達到二十一才轉陳。",
+      "正確：D 正確，符合門檻與層報順序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 20 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1906",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1906,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "某政府學校需用公有原住民保留地作校園設施，適用第23條的一般撥用程序。何者最完整？",
+    "options": [
+      "需地機關作計畫向公所申請，委員會擬意見，公所報地方主管機關再轉請中央同意後辦撥用",
+      "直接向登記機關申請將所有權轉為校長個人",
+      "以學校內部設計核定代替所有土地程序",
+      "僅向中央主管機關寄平面圖，無需公所或地權審查"
+    ],
+    "answer": 0,
+    "solution": "第23條第一項的撥用由需地機關提出用地計畫，公所受理、土地權利審查委員會擬具意見，公所報地方主管機關轉請中央主管機關同意，之後辦理撥用。公共目的不能當然跳過地權審議。",
+    "explanation": "第23條第一項的撥用由需地機關提出用地計畫，公所受理、土地權利審查委員會擬具意見，公所報地方主管機關轉請中央主管機關同意，之後辦理撥用。公共目的不能當然跳過地權審議。",
+    "optionExplanations": [
+      "正確：A 正確，計畫、審議、轉報及同意順序皆相符。",
+      "B 公用撥用不是將土地轉成校長的私人權利。",
+      "C 校內設計核定不同於土地撥用審查。",
+      "D 將前段審查與層報不當略過。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 23 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1907",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1907,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "某管理機關原依計畫使用公有原住民保留地作展覽設施，擬改為另一項公用用途，沒有出租或移轉。按第23條何者正確？",
+    "options": [
+      "兩種均屬公用，可由現管理機關只改門牌就生效",
+      "即使仍為公用，變更用途仍依第一項的申請審查程序辦理",
+      "只有改作私人出租才須報告，其餘可直接變更",
+      "須先把土地轉為私有再提出變更"
+    ],
+    "answer": 1,
+    "solution": "第23條第三項針對已依計畫使用公有保留地的管理機關，申請變更其他公用用途時仍準用同條第一項程序。公用不只是一個概括名稱，法定審議仍須確認變更後用途及其用地計畫。",
+    "explanation": "第23條第三項針對已依計畫使用公有保留地的管理機關，申請變更其他公用用途時仍準用同條第一項程序。公用不只是一個概括名稱，法定審議仍須確認變更後用途及其用地計畫。",
+    "optionExplanations": [
+      "A 門牌變更不代替土地用途審查。",
+      "正確：B 正確，公用轉公用仍須跑法定程序。",
+      "C 沒有出租不是此項排除條件。",
+      "D 保持公有並不妨礙循規定申請。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 23 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1908",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1908,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "原住民團體申請依第24條承租保留地興辦原住民族文化保存事業。用地配置圖已標註在1:10,000地形圖及同尺度地籍套繪圖。就比例要求何者正確？",
+    "options": [
+      "合格，分母10,000大於5,000",
+      "合格，只須在圖上附有比例尺符號",
+      "不合格；圖應用至少1:5,000的比例，1:10,000較小",
+      "改用1:20,000即可放大到合格"
+    ],
+    "answer": 2,
+    "solution": "第24條第三項要求把用地配置標示在比例尺不小於五千分之一的地形圖和地籍套繪圖。對相同實距，1:10,000的圖上長度只有1:5,000的一半；分母更大代表比例更小，所以須調整圖件。",
+    "explanation": "第24條第三項要求把用地配置標示在比例尺不小於五千分之一的地形圖和地籍套繪圖。對相同實距，1:10,000的圖上長度只有1:5,000的一半；分母更大代表比例更小，所以須調整圖件。",
+    "optionExplanations": [
+      "A 比例尺大小不是直接比較分母。",
+      "B 有註記不代表比例本身已符合。",
+      "正確：C 正確，1:10,000小於法定比例。",
+      "D 分母再加倍只會令比例更小。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 24 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1909",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1909,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "原住民保留地開發案由不屬原住民機構、法人或團體的企業申請承租。按第24條第四項，何種情形才可接續依該條辦理？",
+    "options": [
+      "和地方業者達成共識即可，不必公告",
+      "先招標十日，原住民申請可不予受理",
+      "直接核准，僅要求事後提出回饋文件",
+      "公所先公告三十日，期滿沒有原住民或原住民機構、法人、團體申請"
+    ],
+    "answer": 3,
+    "solution": "第24條將非原住民申請列於優先機制之後。公所要先公告三十日，在期滿沒有原住民或原住民機構、法人或團體申請時，才可依同條前二項規定辦理。這是進入審查的條件，不是公告一完就自動取得租地。",
+    "explanation": "第24條將非原住民申請列於優先機制之後。公所要先公告三十日，在期滿沒有原住民或原住民機構、法人或團體申請時，才可依同條前二項規定辦理。這是進入審查的條件，不是公告一完就自動取得租地。",
+    "optionExplanations": [
+      "A 私下共識不代替公告。",
+      "B 公告期限不是十日，且不可排除優先申請。",
+      "C 並非先核准後補回饋即可。",
+      "正確：D 正確，符合公告期間和結果條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 24 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1910",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1910,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "一件依第24條核准的保留地事業租約辦續租；範圍、開發方式及所需文件均與原案相同，並於續租申請書敘明參用原文件。依第25條，何者正確？",
+    "options": [
+      "得免重新檢送相關書件，並免依第24條第四項重作該公告程序",
+      "原核准範圍相同時，開發方式即使改變也必須免全部審查",
+      "須先辦理全部退租，再以新案重新申請",
+      "變更計畫並增加面積亦一概可參用舊件"
+    ],
+    "answer": 0,
+    "solution": "第25條是續租程序的限定簡化：範圍須屬原核准，方式未變，應檢文件相同，且於申請書敘明參用，才得免再送相關書件和免第24條第四項程序。這是簡化送件，不是自動續約或新計畫免審。",
+    "explanation": "第25條是續租程序的限定簡化：範圍須屬原核准，方式未變，應檢文件相同，且於申請書敘明參用，才得免再送相關書件和免第24條第四項程序。這是簡化送件，不是自動續約或新計畫免審。",
+    "optionExplanations": [
+      "正確：A 正確，題設具備全部簡化前提。",
+      "B 開發方式相同是必要前提，非只看範圍。",
+      "C 法條明列續租簡化，不要求先全面退租。",
+      "D 增面積或變更方式不能直接當成原核准範圍及方式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 25 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=25"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1911",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1911,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "保留地承租人未依事業計畫使用，未報准變更；已被通知限期改正，屆期仍未改正。依第27條何者正確？",
+    "options": [
+      "只降低租金，不得終止租約",
+      "應終止租約並收回土地，投資設施不予補償",
+      "須先全額補償投資設施後才可限期改正",
+      "只要繳了當期租金，就不得收回"
+    ],
+    "answer": 1,
+    "solution": "第27條就未按興辦事業計畫使用且未報准變更等情形設改正前置程序。題目已通知限期且屆期仍未改，應終止租約、收回土地，況且同條明定已投資各項設施不予補償。租金繳納不能取代計畫履行。",
+    "explanation": "第27條就未按興辦事業計畫使用且未報准變更等情形設改正前置程序。題目已通知限期且屆期仍未改，應終止租約、收回土地，況且同條明定已投資各項設施不予補償。租金繳納不能取代計畫履行。",
+    "optionExplanations": [
+      "A 條文效果不是減租。",
+      "正確：B 正確，正好符合逾期未改的處理。",
+      "C 條文不要求先全額補償，且明文不補償。",
+      "D 繳租不消除未按計畫使用的違反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 27 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=27"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1912",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1912,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "非原住民甲在有原住民保留地的鄉內設籍，欲在同鄉租用依法可供建築的國有保留地作自住，擬租325㎡。只按第28條的面積上限檢核，何者正確？",
+    "options": [
+      "上限1,000㎡，沒有超出",
+      "上限3,000㎡，沒有超出",
+      "上限300㎡，超出25㎡",
+      "上限30㎡，超出295㎡"
+    ],
+    "answer": 2,
+    "solution": "第28條第三項規定此類自住房屋基地租用每戶不得超過0.03公頃。以一公頃10,000平方公尺換算，0.03等於300平方公尺，325比上限多25。題目限面積，不因此判定其他資格或用地管制。",
+    "explanation": "第28條第三項規定此類自住房屋基地租用每戶不得超過0.03公頃。以一公頃10,000平方公尺換算，0.03等於300平方公尺，325比上限多25。題目限面積，不因此判定其他資格或用地管制。",
+    "optionExplanations": [
+      "A 1,000㎡是另一無償取得建築用地情形的面積數。",
+      "B 把0.03公頃錯成0.3公頃。",
+      "正確：C 正確，換算及超額計算皆正確。",
+      "D 將公頃與平方公尺的比率少算十倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 28 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1913",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1913,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "政府興辦公共設施而限制原住民使用的保留地及其所有地上改良物，題設已造成權益受損，但沒有進行土地所有權徵收。僅依辦法第41條，何者正確？",
+    "options": [
+      "非徵收案件一律無補償",
+      "只能對土地權利人勸導，不得編補償",
+      "只補公共工程增加的款項，不補受影響權益",
+      "符合公共設施限制使用致權益受損，依規定應予補償"
+    ],
+    "answer": 3,
+    "solution": "第41條的條件是政府興辦公共設施限制相關使用或林木採伐並致權益受損，不以政府已完成土地所有權徵收為必須。因此本題已給定限制與損害，應依規定補償，惟本條不是可以直接算出補償金額的公式。",
+    "explanation": "第41條的條件是政府興辦公共設施限制相關使用或林木採伐並致權益受損，不以政府已完成土地所有權徵收為必須。因此本題已給定限制與損害，應依規定補償，惟本條不是可以直接算出補償金額的公式。",
+    "optionExplanations": [
+      "A 規定處理限制使用損害，無須先徵收所有權。",
+      "B 條文明定應予補償，而非只勸導。",
+      "C 條文關心權益受損，未限於公共工程增支。",
+      "正確：D 正確，完整對應第41條的要件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "原住民保留地開發管理辦法第 41 條（民國 114/01/13 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060026&flno=41"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1914",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1914,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "一件已確認須諮商的土地開發有五個關係部落，分別召開合法會議；其中三個各自議決通過同一同意事項。僅就同意參與辦法第4條的跨部落門檻，何者正確？",
+    "options": [
+      "三個超過五個的一半，已達該門檻",
+      "恰須四個，三個必然不足",
+      "只計全案村里人口，無須按關係部落計",
+      "仍須五個全部同意才達門檻"
+    ],
+    "answer": 0,
+    "solution": "同意參與辦法第4條以過半數關係部落依辦法召開部落會議並通過計算，不直接加總不同部落的家戶代表票數。五個的一半為二點五，三個已過半；本題只判斷跨部落門檻，不推論其他開發許可。",
+    "explanation": "同意參與辦法第4條以過半數關係部落依辦法召開部落會議並通過計算，不直接加總不同部落的家戶代表票數。五個的一半為二點五，三個已過半；本題只判斷跨部落門檻，不推論其他開發許可。",
+    "optionExplanations": [
+      "正確：A 正確，3大於5除以2。",
+      "B 五個部落的過半下限是三，不是四。",
+      "C 條文以關係部落為判斷單位。",
+      "D 需要過半而非全數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "諮商取得原住民族部落同意參與辦法第 4 條（民國 112/01/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0130031&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1915",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1915,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "已確認須召集部落會議的土地開發申請，送件只有建築量體圖，欠缺具體參與安排。按同意參與辦法第13條，還應備什麼重要資料？",
+    "options": [
+      "只要預計完工日期便可取代全部機制",
+      "同意事項的計畫及當地原住民族利益分享、共同參與或管理機制等資料",
+      "只交工程承包商的估價單",
+      "只由負責人提出發言稿，免實質計畫"
+    ],
+    "answer": 1,
+    "solution": "第13條要求申請人送交同意事項的計畫、措施或法令草案，也要提出當地原住民族利益分享機制、共同參與或管理機制及其他相關事項。只有量體圖並未交代同意事項內容或利益與治理安排，無法補足應備資料。",
+    "explanation": "第13條要求申請人送交同意事項的計畫、措施或法令草案，也要提出當地原住民族利益分享機制、共同參與或管理機制及其他相關事項。只有量體圖並未交代同意事項內容或利益與治理安排，無法補足應備資料。",
+    "optionExplanations": [
+      "A 施工時程不代替參與或利益分享。",
+      "正確：B 正確，包含法定計畫及參與機制資料。",
+      "C 估價單表示價格，不能替代部落參與機制。",
+      "D 發言稿本身不免除提交法定文件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "諮商取得原住民族部落同意參與辦法第 13 條（民國 112/01/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0130031&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1916",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1916,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "某土地開發的所在基地位於甲部落，但衍生影響已確認擴及乙部落區域。依同意參與辦法第14條，何者正確？",
+    "options": [
+      "只能認定甲，地號不在乙就無從納入乙",
+      "乙可納入，但甲縱有基地也必須排除",
+      "所在地公所認定關係部落時，座落範圍與衍生影響均須納入考量",
+      "不能列甲乙，只有讓地方議會指定第三部落才有效"
+    ],
+    "answer": 2,
+    "solution": "第14條將同意事項的座落地或實施範圍位於部落區域，以及衍生影響擴及部落區域，列為兩個認定原則。故公所不能只看基地地號而忽視乙的受影響範圍；有認定困難則依規定報中央原住民族主管機關。",
+    "explanation": "第14條將同意事項的座落地或實施範圍位於部落區域，以及衍生影響擴及部落區域，列為兩個認定原則。故公所不能只看基地地號而忽視乙的受影響範圍；有認定困難則依規定報中央原住民族主管機關。",
+    "optionExplanations": [
+      "A 基地不在乙不是排除衍生影響的理由。",
+      "B 甲的設施座落事實仍可形成關係部落依據。",
+      "正確：C 正確，兩種查核維度都應納入。",
+      "D 地方議會並非此條指定的一般認定機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "諮商取得原住民族部落同意參與辦法第 14 條（民國 112/01/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0130031&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1917",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1917,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "某部落開發同意事項，鄉公所和縣政府都是申請人；關係部落主席收受通知逾二個月仍未召集。按第15條應轉請誰代行召集？",
+    "options": [
+      "公所自己直接代行召集",
+      "同為申請人的縣政府代行召集",
+      "由營造廠在開工說明會代行",
+      "中央原住民族主管機關代行召集"
+    ],
+    "answer": 3,
+    "solution": "第15條的代行召集重視申請與召集角色區隔。通常由公所代行；若公所也是申請人，轉地方法定政府；兩者同為申請人，則轉中央原住民族主管機關。本題的兩個地方層級都已是申請者。",
+    "explanation": "第15條的代行召集重視申請與召集角色區隔。通常由公所代行；若公所也是申請人，轉地方法定政府；兩者同為申請人，則轉中央原住民族主管機關。本題的兩個地方層級都已是申請者。",
+    "optionExplanations": [
+      "A 公所為申請人時，不能直接走一般分支。",
+      "B 縣政府也為申請人，須再轉中央。",
+      "C 承造廠不是本條任一法定代行機關。",
+      "正確：D 正確，符合兩級地方機關同為申請人的分支。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "諮商取得原住民族部落同意參與辦法第 15 條（民國 112/01/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0130031&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1918",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1918,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "已依法向關係部落說明開發內容並邀各方陳述意見。按第16條，申請人如何交付彙整後的意見？",
+    "options": [
+      "於關係部落召集會議前二十日，送關係部落所在地公所備查",
+      "僅在會議散會後送承包商留存",
+      "在領得建築執照後才由建管機關收件",
+      "只要自行保留意見，無須送任何機關"
+    ],
+    "answer": 0,
+    "solution": "依同意參與辦法第16條，申請人在會前須有效說明計畫、共同參與與利益分享機制及利弊，並邀相關人士陳述。收集後另有文件送件工作，須彙整並於召集部落會議前二十日，送關係部落所在地公所備查。",
+    "explanation": "依同意參與辦法第16條，申請人在會前須有效說明計畫、共同參與與利益分享機制及利弊，並邀相關人士陳述。收集後另有文件送件工作，須彙整並於召集部落會議前二十日，送關係部落所在地公所備查。",
+    "optionExplanations": [
+      "正確：A 正確，送件人、時間及受理公所均符合。",
+      "B 會後才送施工單位不能回應會前資訊要求。",
+      "C 建照程序不是該意見備查的起算辦法。",
+      "D 內部留存不取代送公所備查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "諮商取得原住民族部落同意參與辦法第 16 條（民國 112/01/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0130031&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1919",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1919,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "某次開發同意事項的部落會議召集前，關係部落所在地公所將法定文件置於適當場所，供公眾閱覽、複印。按第17條，應在何時完成這個公開動作？",
+    "options": [
+      "召集前五日",
+      "召集前十日",
+      "召集前十五日",
+      "召集前二十日"
+    ],
+    "answer": 1,
+    "solution": "同意參與辦法第17條有兩條平行的通知／公開時程：主席應於召集前十五日書面通知家戶和申請人；公所把通知書、申請文件和相關意見等置供公眾閱覽、複印，則應於召集前十日完成。",
+    "explanation": "同意參與辦法第17條有兩條平行的通知／公開時程：主席應於召集前十五日書面通知家戶和申請人；公所把通知書、申請文件和相關意見等置供公眾閱覽、複印，則應於召集前十日完成。",
+    "optionExplanations": [
+      "A 會前五日短於公所公開文件的規定。",
+      "正確：B 正確，十日適用公開置放程序。",
+      "C 十五日是主席另作書面通知的期限。",
+      "D 二十日涉及申請人彙整意見備查，非公所公開置放。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "諮商取得原住民族部落同意參與辦法第 17 條（民國 112/01/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0130031&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1920",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1920,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "某部落共有40名原住民家戶代表，會議實際出席22名；同意事項有11名出席代表贊成。依第19條，結果如何？",
+    "options": [
+      "22不夠成立會議，因出席須達三分之二",
+      "已通過，因贊成恰為出席的一半",
+      "達到出席門檻，但贊成未過出席半數，未通過",
+      "已通過，因全體四分之一贊成即足夠"
+    ],
+    "answer": 2,
+    "solution": "第19條有兩個過半門檻：出席數以全體家戶代表為分母，22大於40的一半20；同意數以實際出席為分母，11恰為22的一半，不是過半。故可開會但該事項未通過，至少十二票才過出席半數。",
+    "explanation": "第19條有兩個過半門檻：出席數以全體家戶代表為分母，22大於40的一半20；同意數以實際出席為分母，11恰為22的一半，不是過半。故可開會但該事項未通過，至少十二票才過出席半數。",
+    "optionExplanations": [
+      "A 法定出席門檻不是三分之二。",
+      "B 恰一半不符合「過半」。",
+      "正確：C 正確，兩個分母與結果各自判斷。",
+      "D 同意門檻不以全體四分之一計。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "諮商取得原住民族部落同意參與辦法第 19 條（民國 112/01/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0130031&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1921",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1921,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "原住民保留地建築用地與部落諮商",
+    "question": "某部落會議依法通過共同參與及利益分享機制，目的事業主管機關即將作成同意事項的行政處分。按第22條如何確保履行？",
+    "options": [
+      "只在新聞稿摘要，不列處分或其他文件",
+      "視為申請人自願慈善捐款，日後可隨意取消",
+      "機關不得於處分記載該機制",
+      "目的事業主管機關作成該行政處分時，應把議決通過的機制列為附款"
+    ],
+    "answer": 3,
+    "solution": "同意參與辦法第22條就已議決的共同參與或管理、利益分享機制建立履行方式。由目的事業主管機關作成相關行政處分時，該機制應列為附款；此外地方機關另有納入行政契約的工具。公關承諾不能取代這些制度。",
+    "explanation": "同意參與辦法第22條就已議決的共同參與或管理、利益分享機制建立履行方式。由目的事業主管機關作成相關行政處分時，該機制應列為附款；此外地方機關另有納入行政契約的工具。公關承諾不能取代這些制度。",
+    "optionExplanations": [
+      "A 新聞稿不是與處分連結的法律工具。",
+      "B 依法議決及附款不是可單方取消的慈善承諾。",
+      "C 條文明文要求列入行政處分附款。",
+      "正確：D 正確，主管機關依法在處分內連結義務。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "諮商取得原住民族部落同意參與辦法第 22 條（民國 112/01/05 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0130031&flno=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1619",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1619,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 的堆疊方向",
+    "question": "有一塊題定從正面到背面為 x／y／x 三層的交叉層壓木板。單元面內轉 90°，建築座標不動。哪項標記才對應安裝後實際木紋？",
+    "options": [
+      "x／y／x，因板厚沒有改變",
+      "y／x／y，光靠正方形外框無法辨認此變更",
+      "x／x／y，因只轉最外層",
+      "y／y／y，因旋轉使所有層方向相同"
+    ],
+    "answer": 1,
+    "solution": "旋轉的是整塊板，每層木纖維方向都跟著面內轉向 90°。建築座標不轉，所以原 x 向的兩個外層對到 y 向，原 y 向的中央層對到 x 向。縱橫標記用於結構屬性，不是外框形狀標記。",
+    "explanation": "旋轉的是整塊板，每層木纖維方向都跟著面內轉向 90°。建築座標不轉，所以原 x 向的兩個外層對到 y 向，原 y 向的中央層對到 x 向。縱橫標記用於結構屬性，不是外框形狀標記。",
+    "optionExplanations": [
+      "板厚不改變，但材料軸對外部坐標的對應確實改變。",
+      "正確：每一層的木紋均跟著板件轉向。",
+      "不能只轉動單一層的方向。",
+      "旋轉整體不改變層間原有交互角度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "APA：ANSI/APA PRG 320 交叉層壓木板產品、層配置、測試及標記",
+        "url": "https://www.apawood.org/what-we-do/standards-development/ansiapa-prg-320-standard-for-performance-rated-cross-laminated-timber/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1620",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1620,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 的主要跨向辨識",
+    "question": "兩塊 CLT 外框尺寸、厚度、木種皆相同；一塊的主要平板抗彎剛度在建築 x 向，另一塊因旋轉在 y 向。現場只在 x 軸兩端有承托線，兩側自由。模型欲使用沿單一跨向的產品資料，哪項正確？",
+    "options": [
+      "先核對實際跨向所對應的主或次方向性能，不用外形代換",
+      "木種同就允許無條件套同一方向數值",
+      "只查兩片總厚，不需要識別木紋",
+      "將 x、y 兩方向數值平均即可等同任一方向"
+    ],
+    "answer": 0,
+    "solution": "題定結構只在 x 向兩端有可認列的反力，須把該方向對到安裝產品的主或次方向數值。外框相同不一定是等剛的各向同性板，任意用方向平均會讓模型不再對應給定的跨向與層方向。",
+    "explanation": "題定結構只在 x 向兩端有可認列的反力，須把該方向對到安裝產品的主或次方向數值。外框相同不一定是等剛的各向同性板，任意用方向平均會讓模型不再對應給定的跨向與層方向。",
+    "optionExplanations": [
+      "正確：方向化數據須對回實際安裝與承托配置。",
+      "木種相同不代表層配置方向造成的剛度差消失。",
+      "厚度資訊不能確定主或次軸方向。",
+      "平均不會重現一個確定方向的性能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "APA：CLT 產品評估的跨向勁度與層配置資料",
+        "url": "https://www.apawood.org/download_pdf.ashx?bp=1&pubid=5730e0ef-4156-4415-a0c6-e24b1c55c904"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1621",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1621,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 層號與面朝向",
+    "question": "一塊教具以自上而下厚度順序 20、35、40、25、15 mm 疊成五層，厚度及初始木紋依序為 x／y／x／y／x。若僅把原上表面往下翻，題定不改板面內 x、y 軸的取向，新的最上兩層厚度與木紋為何？",
+    "options": [
+      "15 mm y、25 mm x",
+      "40 mm x、25 mm y",
+      "20 mm x、35 mm y",
+      "15 mm x、25 mm y"
+    ],
+    "answer": 3,
+    "solution": "題定只交換上下表面，因此原來最下面的第 5 層成為最上面，原第 4 層成為新第二層。兩層厚度各 15、25 mm；未旋轉板面內材料軸，木紋標記仍分別是 x、y。",
+    "explanation": "題定只交換上下表面，因此原來最下面的第 5 層成為最上面，原第 4 層成為新第二層。兩層厚度各 15、25 mm；未旋轉板面內材料軸，木紋標記仍分別是 x、y。",
+    "optionExplanations": [
+      "翻面未使 x、y 兩個方向交換。",
+      "取到的不是原始最下兩層。",
+      "沿用翻面前的最上層資料。",
+      "正確：將全厚層次順序反轉，但不改題定的面內軸。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "APA：ANSI/APA PRG 320 交叉層壓木板產品、層配置、測試及標記",
+        "url": "https://www.apawood.org/what-we-do/standards-development/ansiapa-prg-320-standard-for-performance-rated-cross-laminated-timber/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1622",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1622,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 的彎剪撓度分量",
+    "question": "題定兩塊 CLT 試條的外層配置相同，所測純彎曲撓度分量都是 4 mm。A 橫層剪切撓度為 1 mm，B 為 3 mm，忽略其他位移。B 比 A 的總撓度多多少百分比？",
+    "options": [
+      "200%",
+      "25%",
+      "40%",
+      "50%"
+    ],
+    "answer": 2,
+    "solution": "先各自合併彎曲與剪切：A 總 5 mm，B 總 7 mm。以 A 總值作基準，比值增加 (7－5)/5＝40%。只拿兩者的剪切增量比，會回答成橫層分量變化，而非題求整個試條總撓度。",
+    "explanation": "先各自合併彎曲與剪切：A 總 5 mm，B 總 7 mm。以 A 總值作基準，比值增加 (7－5)/5＝40%。只拿兩者的剪切增量比，會回答成橫層分量變化，而非題求整個試條總撓度。",
+    "optionExplanations": [
+      "這是剪切分量本身由 1 增至 3 的增幅。",
+      "把 2 mm 增量除以不相關的長度。",
+      "正確：以 A 的整體撓度作比較基準，可得 40%。",
+      "把 2 mm 除以共同的彎曲分量 4 mm。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FPInnovations：CLT Handbook 的滾剪柔度及分層模型",
+        "url": "https://web.fpinnovations.ca/wp-content/uploads/clt-handbook-complete-version-en-low.pdf#page=158"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1623",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1623,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 橫層變化的剪應力比較",
+    "question": "同一教學板截面採兩個有相同正剪應力 0.24 MPa 的橫層區，題定局部線性剪切模數分別 60 與 120 MPa。不問整板撓度，只問哪個區的剪應變較大及數值。",
+    "options": [
+      "較低模數區較小，0.002 對 0.004",
+      "較低模數區較大，0.004 對 0.002",
+      "較高模數區較大，0.004 對 0.002",
+      "兩區相同，各為 0.24"
+    ],
+    "answer": 1,
+    "solution": "依局部線性模型 γ＝τ/G，同一剪應力下低模數區的剪切畸變較大，0.24/60＝0.004；高模數區為 0.24/120＝0.002。這只比較區域應變，未將分布或各區厚度換成板的總撓度。",
+    "explanation": "依局部線性模型 γ＝τ/G，同一剪應力下低模數區的剪切畸變較大，0.24/60＝0.004；高模數區為 0.24/120＝0.002。這只比較區域應變，未將分布或各區厚度換成板的總撓度。",
+    "optionExplanations": [
+      "把兩個區域應變大小的對應方向反了。",
+      "正確：用各區對應的剪切模數計算無因次應變。",
+      "較大的模數在同應力下使應變較小。",
+      "0.24 是剪應力，沒有除以模數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FPInnovations：CLT Handbook 的滾剪柔度及分層模型",
+        "url": "https://web.fpinnovations.ca/wp-content/uploads/clt-handbook-complete-version-en-low.pdf#page=158"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1624",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1624,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 分層模型的膠線確認",
+    "question": "橫層試件的剪切試驗分兩組。甲破壞發生在木材橫層本體內；乙沿層間膠接面剝開。若目標比較兩組的本體滾剪強度，哪項適切？",
+    "options": [
+      "應分記木材本體破壞與層間黏結破壞，不能將乙逕報為同一項本體值",
+      "沿膠線破壞代表木材一定完全沒有剪應力",
+      "試驗既有峰值，就不用記破壞部位",
+      "兩者不區分破壞路徑即可把峰值當本體強度"
+    ],
+    "answer": 0,
+    "solution": "試驗峰值只反映該試件在其實際失效機制下的系統反應。木材本體內的滾剪與層間黏著失效不同；若要估材料本體的性能，需先確認控制面的性質，不能用不同機制的峰值直接比較。",
+    "explanation": "試驗峰值只反映該試件在其實際失效機制下的系統反應。木材本體內的滾剪與層間黏著失效不同；若要估材料本體的性能，需先確認控制面的性質，不能用不同機制的峰值直接比較。",
+    "optionExplanations": [
+      "正確：先保留兩種破壞的證據分級。",
+      "膠線先失效不表示木層此前沒有受剪。",
+      "部位正是判讀試驗的關鍵資料。",
+      "峰值出現不等於失效機制一致。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "APA：ANSI/APA PRG 320 交叉層壓木板產品、層配置、測試及標記",
+        "url": "https://www.apawood.org/what-we-do/standards-development/ansiapa-prg-320-standard-for-performance-rated-cross-laminated-timber/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1625",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1625,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 的層組配置信息",
+    "question": "同厚五層 CLT 的兩份型錄，有一份按各層厚度及木材強度等級列明配置，另一份只印總厚度。欲輸入各向性力學模型，哪項最直接判斷可否互換？",
+    "options": [
+      "全部軸向與剪切模數都採一次較大的值",
+      "總厚相同就必然有同樣方向化力學屬性",
+      "要確認層次厚度、朝向、等級及對應的產品性能",
+      "只把木材名稱改成同一個通用名字"
+    ],
+    "answer": 2,
+    "solution": "同總厚的 CLT 可由不同厚度、木紋方向及等級的層次組成，主次方向的抗彎及剪切反應可能不同。宜追查配置及經驗證的方向化性能，不能從一個外形尺度反推各向同性或等效。",
+    "explanation": "同總厚的 CLT 可由不同厚度、木紋方向及等級的層次組成，主次方向的抗彎及剪切反應可能不同。宜追查配置及經驗證的方向化性能，不能從一個外形尺度反推各向同性或等效。",
+    "optionExplanations": [
+      "任意使用大值可能高估較弱方向。",
+      "總厚無法唯一確定層間配置。",
+      "正確：對照實際層序與材料數據，才可比較。",
+      "改名稱無法改變產品的疊層或力學資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "APA：ANSI/APA PRG 320-2025 性能級 CLT 標準",
+        "url": "https://www.apawood.org/guides-tools-training/technical-document-library/standards/ansiapa-prg-320-2025-standard-for-performance-rated-cross-laminated-timber/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1626",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1626,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 的認列方向量測",
+    "question": "教室模型以同一塊 CLT 的主向和次向小力學試驗對照。主向力增 9 kN 時端位移增 3 mm；次向力增 6 kN 時端位移增 4 mm。按指定 secant 段，哪一項是主／次方向的測得剛度比？",
+    "options": [
+      "3.00",
+      "0.50",
+      "1.50",
+      "2.00"
+    ],
+    "answer": 3,
+    "solution": "主向在該段的剛度為 9/3＝3 kN/mm，次向為 6/4＝1.5 kN/mm，所以比值為 2。兩種載入力增量不同，不能只由測到的位移或最大外力的單一比值認為是方向化剛度。",
+    "explanation": "主向在該段的剛度為 9/3＝3 kN/mm，次向為 6/4＝1.5 kN/mm，所以比值為 2。兩種載入力增量不同，不能只由測到的位移或最大外力的單一比值認為是方向化剛度。",
+    "optionExplanations": [
+      "3 kN/mm 是主向一項物理量，不是對次向的比。",
+      "這是次向除以主向。",
+      "可能只取力增量比或次向剛度，未完成剛度比。",
+      "正確：先分別換成剛度，再照指定順序相除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "APA：CLT 產品評估的跨向勁度與層配置資料",
+        "url": "https://www.apawood.org/download_pdf.ashx?bp=1&pubid=5730e0ef-4156-4415-a0c6-e24b1c55c904"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1627",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1627,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 雙向板的支承證據",
+    "question": "某矩形 CLT 預計以雙向板模型分析，東西兩側有連續梁，南北側只見隔間，沒有設計為竪向支承。原結構圖卻在四邊同時設相同反力條件。何種核對最關鍵？",
+    "options": [
+      "區分板本身可雙向抗彎的能力和現場是否有雙向可用支承",
+      "每一種木板都只可能單向，無須查圖",
+      "有四條建築格線就可認列四條支承線",
+      "板有次向剛度就不用外部支承，四邊可直接完全相同"
+    ],
+    "answer": 0,
+    "solution": "除了材料在兩方向具備剛度，雙向傳力仍需落到對應位置的反力路徑。兩個側面只有非承重隔間時，不能只憑形狀或雙向材料數據把每一邊等同有竪向支承。須先對照實物的連接和支承能力。",
+    "explanation": "除了材料在兩方向具備剛度，雙向傳力仍需落到對應位置的反力路徑。兩個側面只有非承重隔間時，不能只憑形狀或雙向材料數據把每一邊等同有竪向支承。須先對照實物的連接和支承能力。",
+    "optionExplanations": [
+      "正確：分別確認材料方向與支承路徑。",
+      "CLT 可以有一定次向剛度，支承條件仍需辨識。",
+      "格線只是定位，不是結構承座。",
+      "材料有剛度不會憑空建立構件邊界。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：CLT 雙向跨越與支承力流",
+        "url": "https://www.woodworks.org/resources/design-strategies-for-two-way-spanning-cross-laminated-timber/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1628",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1628,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 雙向板的合力資料沖突",
+    "question": "兩份試驗各對相同屋板施 20 kN 竪載。甲的四邊反力讀值為 5、7、4、4 kN；乙僅在其中兩邊安裝荷重計，記得 8、6 kN，其他兩邊有支承但沒儀器。若要解釋乙的力平衡，何項正確？",
+    "options": [
+      "可直接斷言兩邊各自是 3 kN",
+      "其餘兩邊一定零反力，乙屋板只承 14 kN",
+      "把甲兩邊讀值平均後即可替代乙的缺測",
+      "可知乙未量兩邊合計須承剩下 6 kN，但無法分辨各自多少"
+    ],
+    "answer": 3,
+    "solution": "依題定總量 20 kN，乙已量 8＋6＝14 kN，剩餘兩邊合計應為 6 kN。沒有額外量測、對稱或相容資料，無法將這 6 kN 唯一分解成兩邊各自的力量；甲試驗不能代替乙缺失的測點。",
+    "explanation": "依題定總量 20 kN，乙已量 8＋6＝14 kN，剩餘兩邊合計應為 6 kN。沒有額外量測、對稱或相容資料，無法將這 6 kN 唯一分解成兩邊各自的力量；甲試驗不能代替乙缺失的測點。",
+    "optionExplanations": [
+      "沒有兩邊動作相同的前提，不能任由均分。",
+      "已知外力 20 kN，剩餘支承仍須平衡。",
+      "另一試驗的分配不提供本次未知條件。",
+      "正確：整體平衡只決定兩筆未知的和。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：CLT 雙向跨越與支承力流",
+        "url": "https://www.woodworks.org/resources/design-strategies-for-two-way-spanning-cross-laminated-timber/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1629",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1629,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 雙向板的柱端力路",
+    "question": "一小片 CLT 夾在上、下層木柱之間。原設金屬連接件把柱軸力經兩柱端接續，不通過樓板厚向承壓；新模型把金屬件移除但仍假定原柱軸力路徑不變。何者較合理？",
+    "options": [
+      "移除金屬件不改力路，因樓板還存在",
+      "應查柱力是否改經板的厚向接觸，且需辨認局部順橫紋作用",
+      "同一柱位就不會有任何板內力",
+      "只需多設一支位移計便能視為連接等效"
+    ],
+    "answer": 1,
+    "solution": "原連接可使柱軸力藉已建立的接頭跨過樓板，而非令面板直接承受厚方向壓力。移除接件可能使力改走木板局部接觸，須按實際材料方向與局部接觸機制重新辨認，不可套用原模型。",
+    "explanation": "原連接可使柱軸力藉已建立的接頭跨過樓板，而非令面板直接承受厚方向壓力。移除接件可能使力改走木板局部接觸，須按實際材料方向與局部接觸機制重新辨認，不可套用原模型。",
+    "optionExplanations": [
+      "構造仍在，但其參與傳力的方式可能已變。",
+      "正確：新路徑若透過木板厚度，要核對該方向的行為。",
+      "柱位對齊不能證明軸力完全繞過樓板。",
+      "量測儀器不會補上失去的接件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：CLT 雙向跨越與支承力流",
+        "url": "https://www.woodworks.org/resources/design-strategies-for-two-way-spanning-cross-laminated-timber/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1630",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1630,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 兩向分區的局部反力",
+    "question": "某九宮格的小型板模型，兩區域壓力分別是 x 向支承主導的 1.5 kPa×3 m² 與 y 向支承主導的 2.0 kPa×2 m²。題定兩區不重疊，區內竪力各全由所標方向承托。只問整體合力與 x 類反力比例。",
+    "options": [
+      "9.5 kN，約 53%",
+      "3.5 kN，約 43%",
+      "8.5 kN，約 53%",
+      "8.5 kN，約 47%"
+    ],
+    "answer": 2,
+    "solution": "兩區竪力分別為 4.5 與 4.0 kN，總和 8.5 kN；x 類承受 4.5/8.5 約 52.9%。真實雙向板分配需要相容與板模型，但本題已指定各區的理想分工，應先由壓力乘實際平面面積。",
+    "explanation": "兩區竪力分別為 4.5 與 4.0 kN，總和 8.5 kN；x 類承受 4.5/8.5 約 52.9%。真實雙向板分配需要相容與板模型，但本題已指定各區的理想分工，應先由壓力乘實際平面面積。",
+    "optionExplanations": [
+      "兩筆總重加總不應得 9.5 kN。",
+      "將面荷載數字直接加總，未乘以對應面積。",
+      "正確：依各區的指定支承路徑及壓力面積合成。",
+      "這是 y 類反力所占比例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：CLT 雙向跨越與支承力流",
+        "url": "https://www.woodworks.org/resources/design-strategies-for-two-way-spanning-cross-laminated-timber/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1631",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1631,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 接縫的呈現尺度",
+    "question": "一座 CLT 樓面構成兩個房跨，板片各自的試驗報告只列整片板的面外抗彎。新模型要讓相鄰板相互分擔次向外荷載，須另核對什麼？",
+    "options": [
+      "面外板試驗已證明樓面的所有現場拼縫全剛",
+      "兩塊產品同名即可把所有拼縫改成固定端",
+      "只要跨縫有外觀填條就自動可承完整彎矩",
+      "只認列每片自身剛度，不能默認跨縫連續；應查拼縫的相對剛度和可傳的分量"
+    ],
+    "answer": 3,
+    "solution": "單片檢測反映的是板本體在該試驗邊界下的性能。組合樓面若要求跨縫分載，需有實際相容條件及能傳對應彎剪的拼縫。產品一樣、外觀平整都不會替代現場接合證據。",
+    "explanation": "單片檢測反映的是板本體在該試驗邊界下的性能。組合樓面若要求跨縫分載，需有實際相容條件及能傳對應彎剪的拼縫。產品一樣、外觀平整都不會替代現場接合證據。",
+    "optionExplanations": [
+      "單片試驗沒有在現場拼縫施加所問作用。",
+      "產品名稱未定義拼縫自由度。",
+      "填條可只是封縫，未必提供力偶路徑。",
+      "正確：保留板本體與樓面系統的兩個層級。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：CLT 雙向跨越與支承力流",
+        "url": "https://www.woodworks.org/resources/design-strategies-for-two-way-spanning-cross-laminated-timber/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1632",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1632,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 壓接的方向平衡",
+    "question": "教學 CLT 局部柱座承受 45 kN 竪向壓力。支承面原 120×100 mm，但查明局部空隙，使寬方向 20 mm 自始至終無接觸，長方向完整。只求題定均勻的平均厚向壓應力。",
+    "options": [
+      "3.75 MPa",
+      "約 4.69 MPa",
+      "5.625 MPa",
+      "9.00 MPa"
+    ],
+    "answer": 1,
+    "solution": "有效接觸面為 120×(100－20)＝9,600 mm²，45,000/9,600＝4.6875 MPa。約為 4.69 MPa；壓應力要以實際接觸面分攤，不能以毛平面計算，也不是實際峰值或產品承載等級。",
+    "explanation": "有效接觸面為 120×(100－20)＝9,600 mm²，45,000/9,600＝4.6875 MPa。約為 4.69 MPa；壓應力要以實際接觸面分攤，不能以毛平面計算，也不是實際峰值或產品承載等級。",
+    "optionExplanations": [
+      "以全部 120×100 mm² 分攤，未扣無接觸區。",
+      "正確：從壓力方向核對到較小的實際承壓面。",
+      "將另一邊或過多面積再扣除。",
+      "題目未給有效面積減半或相應前提。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：CLT 雙向跨越與支承力流",
+        "url": "https://www.woodworks.org/resources/design-strategies-for-two-way-spanning-cross-laminated-timber/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1633",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1633,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 的物性與熱濕觀測",
+    "question": "同一 CLT 地板兩次重複試驗，第二次試件曾在開窗、高濕環境暫置，且板間接頭明顯不同。若想釐清材料的濕度影響，哪項對照最適當？",
+    "options": [
+      "將所有相對變形直接定為滾剪",
+      "略掉含水與接頭資料，仍能完成機理判定",
+      "讓兩組保持相同層配置、接頭與載入，再管理試件含水條件",
+      "同時改掉接頭與試件含水，差異容易唯一歸因"
+    ],
+    "answer": 2,
+    "solution": "濕度歷程和接頭細部皆可能影響整體變形。若一次更改兩種條件，不易辨認是材料變化還是接頭柔度差；應控制其他變因並確實記錄含水狀態及量測方向，再比較有針對性的力學試驗。",
+    "explanation": "濕度歷程和接頭細部皆可能影響整體變形。若一次更改兩種條件，不易辨認是材料變化還是接頭柔度差；應控制其他變因並確實記錄含水狀態及量測方向，再比較有針對性的力學試驗。",
+    "optionExplanations": [
+      "整體位移可能還含彎曲及接頭，不能全掛到滾剪。",
+      "省略關鍵條件反而無法追溯。",
+      "正確：控制接頭與構造，才有機會單獨看含水變因。",
+      "同時改兩項會形成混雜。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "APA：ANSI/APA PRG 320-2025 性能級 CLT 標準",
+        "url": "https://www.apawood.org/guides-tools-training/technical-document-library/standards/ansiapa-prg-320-2025-standard-for-performance-rated-cross-laminated-timber/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1634",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1634,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 平面方向的表列項目",
+    "question": "某板有方向化性能欄。「面內剪切剛度」是樓板作為集力隔板的資料；「平板面外剪切剛度」供竪載模型使用。若只取得前者，能否直接填入另一欄？",
+    "options": [
+      "不能，先核對變形平面、產品方向及試驗或模型的定義",
+      "能，只要板材厚度一樣，兩數應相同",
+      "不能，因 CLT 沒有面內抗剪能力",
+      "能，名稱都寫剪切剛度"
+    ],
+    "answer": 0,
+    "solution": "面內剪切會使板在自身平面內歪斜並傳水平力，面外剪切則和竪載下分層截面的變形有關。兩欄即使都叫剪切剛度，也不可不核對方向和定義就互代；應使用對應的產品欄位。",
+    "explanation": "面內剪切會使板在自身平面內歪斜並傳水平力，面外剪切則和竪載下分層截面的變形有關。兩欄即使都叫剪切剛度，也不可不核對方向和定義就互代；應使用對應的產品欄位。",
+    "optionExplanations": [
+      "正確：依用途選對相符試驗資料。",
+      "厚度相同不表示兩種作用有相同勁度。",
+      "CLT 可以提供面內抗剪，但不等同面外。",
+      "相近名稱不能消除作用平面的不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "APA：CLT 產品評估的跨向勁度與層配置資料",
+        "url": "https://www.apawood.org/download_pdf.ashx?bp=1&pubid=5730e0ef-4156-4415-a0c6-e24b1c55c904"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1635",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1635,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 牆板的乾縮與搖擺觀測",
+    "question": "教學牆在面內剛體搖擺近似下，兩個底腳間距 1.6 m；由同基準量到左腳上升 3.0 mm、右腳上升 0.6 mm。只求足部差動對應的小轉角大小，不計共同升移。",
+    "options": [
+      "0.375 mrad",
+      "1.50 mrad",
+      "1.875 mrad",
+      "2.25 mrad"
+    ],
+    "answer": 1,
+    "solution": "差動為 3.0－0.6＝2.4 mm；除兩腳間距 1,600 mm 為 0.0015 rad，即 1.50 mrad。兩腳整體一起抬升的分量不造成這項相對轉角，不能用單側位移替代差值。",
+    "explanation": "差動為 3.0－0.6＝2.4 mm；除兩腳間距 1,600 mm 為 0.0015 rad，即 1.50 mrad。兩腳整體一起抬升的分量不造成這項相對轉角，不能用單側位移替代差值。",
+    "optionExplanations": [
+      "僅用右腳上升量。",
+      "正確：取兩端差並以真實底腳間距換算。",
+      "只用左腳上升，漏扣共同移動。",
+      "把兩腳的同向上升量相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：CLT 剪力牆方向與搖擺接點",
+        "url": "https://www.woodworks.org/resources/clt-shear-wall-options-in-the-u-s/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1636",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1636,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 牆板的基底剪力鍵",
+    "question": "某教學 CLT 牆的設計將抗滑水平剪力與搖擺抬升分給不同的基底連接。活動接件在豎向可移，但水平有限位。整體分析軟體若將這個活動接件的所有平移自由度放開，哪項更適當？",
+    "options": [
+      "豎向可動等於可視為全固定",
+      "基底剪力鍵與牆面材料方向無關，不用設定自由度",
+      "僅放開可證實的豎向方向，保留能傳水平力的題定限位",
+      "只要一個方向可動就必放開其餘方向"
+    ],
+    "answer": 2,
+    "solution": "剪力鍵或相應接點可在保留位移方向的同時，於另一方向傳遞作用。不應因標註「可動」便把實際有的水平抵抗刪除，否則模型無法呈現牆體同時搖擺與傳水平剪力的兩種機制。",
+    "explanation": "剪力鍵或相應接點可在保留位移方向的同時，於另一方向傳遞作用。不應因標註「可動」便把實際有的水平抵抗刪除，否則模型無法呈現牆體同時搖擺與傳水平剪力的兩種機制。",
+    "optionExplanations": [
+      "豎向可動不符合題定完全固定。",
+      "無論板材方向，實際接點的自由度仍須設定。",
+      "正確：逐方向對齊題定的接頭功能。",
+      "可動條件有方向及行程，並非任意釋放。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：CLT 剪力牆方向與搖擺接點",
+        "url": "https://www.woodworks.org/resources/clt-shear-wall-options-in-the-u-s/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1637",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1637,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 牆板的樓層位移拆解",
+    "question": "教學模型的 CLT 牆板頂水平位移相對底座為 11 mm。儀器分離出底座水平滑移 2 mm、搖擺造成頂點分量 5 mm。題設三分量同向，剩餘為牆板本身剪切型變位。它占總量多少？",
+    "options": [
+      "約 45.5%",
+      "約 63.6%",
+      "約 18.2%",
+      "約 36.4%"
+    ],
+    "answer": 3,
+    "solution": "在題設相容的模型中總位移包括滑移、搖擺和板本體變形。扣掉 2 與 5 mm，得到板本體 4 mm，占 4/11 約 36.4%。此為指定位置的模式分解，不能將牆頂總位移全部當作木板材料剪切。",
+    "explanation": "在題設相容的模型中總位移包括滑移、搖擺和板本體變形。扣掉 2 與 5 mm，得到板本體 4 mm，占 4/11 約 36.4%。此為指定位置的模式分解，不能將牆頂總位移全部當作木板材料剪切。",
+    "optionExplanations": [
+      "是搖擺分量所占比例。",
+      "這是滑移與搖擺的合計占比。",
+      "是底座滑移所占比例。",
+      "正確：取同方向總量扣除其他運動分量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：CLT 剪力牆方向與搖擺接點",
+        "url": "https://www.woodworks.org/resources/clt-shear-wall-options-in-the-u-s/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1638",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1638,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 牆板的抬腳與軸壓",
+    "question": "某架教學牆由自重預壓，底部固定示意本來左右皆接觸。水平側推一個方向後，右端仍緊貼、左端有測到張開。如何判讀壓力力路？",
+    "options": [
+      "右側仍可作題定壓接，左側不可用原全面接觸繼續分攤壓力",
+      "任一側張開後，全牆都不再有任何壓力支承",
+      "左端既然張開就必當成壓力更大的一端",
+      "同一面牆有自重，兩端壓力仍須各等於一半"
+    ],
+    "answer": 0,
+    "solution": "搖擺荷載可能使一側壓接集中，另一側則張開。題定右端仍接觸可形成壓力路徑，左端不能按原有全面接觸分壓；左端若另有抗拔件，則應另以其受拉機制分析，不把兩種作用混在一起。",
+    "explanation": "搖擺荷載可能使一側壓接集中，另一側則張開。題定右端仍接觸可形成壓力路徑，左端不能按原有全面接觸分壓；左端若另有抗拔件，則應另以其受拉機制分析，不把兩種作用混在一起。",
+    "optionExplanations": [
+      "正確：接觸與張開區分開建模。",
+      "右端仍接觸，不表示全牆無承壓。",
+      "張開是不再壓接的幾何線索。",
+      "受側推後多出力矩，兩側可以改成不等。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：CLT 剪力牆方向與搖擺接點",
+        "url": "https://www.woodworks.org/resources/clt-shear-wall-options-in-the-u-s/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1639",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1639,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 樓面跨縫的支承軸向",
+    "question": "一條雙向板帶的兩片木板在短邊正好緊貼，無縫填料；拼縫垂直支承梁且剖面只有接觸面，未見抗拉接件。工程分析卻把它當成可承反向彎矩的連續面。哪項查核最直接？",
+    "options": [
+      "只要木板可彼此頂住，就可以證實它們也可相互拉住",
+      "緊貼表示所有相對轉角都恆為零",
+      "反向彎矩所需拉、壓力偶中，拉力支路是否有可驗證接合",
+      "只查兩片接觸面外觀平整度即可"
+    ],
+    "answer": 2,
+    "solution": "未受力時緊貼可能只提供某些受壓狀態的接觸，但彎矩傳遞還可能需反向作用的拉力。應按題定彎矩方向建立成對路徑，查明是否有跨縫的拉接，再決定可認列的彎矩關係及轉角拘束。",
+    "explanation": "未受力時緊貼可能只提供某些受壓狀態的接觸，但彎矩傳遞還可能需反向作用的拉力。應按題定彎矩方向建立成對路徑，查明是否有跨縫的拉接，再決定可認列的彎矩關係及轉角拘束。",
+    "optionExplanations": [
+      "承壓接觸不會自動提供抗拉接合。",
+      "緊貼不能證明相對轉角被完全限制。",
+      "正確：查層間或跨縫真正能提供力偶的構造。",
+      "平整外觀只說接面幾何，不證明抗拉。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：CLT 雙向跨越與支承力流",
+        "url": "https://www.woodworks.org/resources/design-strategies-for-two-way-spanning-cross-laminated-timber/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1640",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1640,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 兩層受拉的面積換算",
+    "question": "教具在一低應變受拉段中，兩層同沿 x 木紋的外層厚各 25 mm，板條寬 240 mm；內部一層橫層厚 40 mm。題定模型只認列兩縱向外層為軸向傳力面積。若總順向拉力 24 kN，縱向層平均名義應力為何？",
+    "options": [
+      "4.00 MPa",
+      "10.0 MPa",
+      "約 1.11 MPa",
+      "2.00 MPa"
+    ],
+    "answer": 3,
+    "solution": "兩片有效縱向層面積為 2×25×240＝12,000 mm²。用 24,000 N 除以有效面積為 2.0 MPa。題定模型略去橫層的此項主軸應力，在其他模型則須依材料資料，不能把此假定當成通用規定。",
+    "explanation": "兩片有效縱向層面積為 2×25×240＝12,000 mm²。用 24,000 N 除以有效面積為 2.0 MPa。題定模型略去橫層的此項主軸應力，在其他模型則須依材料資料，不能把此假定當成通用規定。",
+    "optionExplanations": [
+      "只計一片外層承接全部拉力。",
+      "不符合題給面積和軸力。",
+      "將橫層也併入截面，分母過大。",
+      "正確：依題定只有縱向兩外層傳遞此分量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FPInnovations：CLT Handbook 的滾剪柔度及分層模型",
+        "url": "https://web.fpinnovations.ca/wp-content/uploads/clt-handbook-complete-version-en-low.pdf#page=158"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1641",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1641,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 的彎曲資料長度效應",
+    "question": "兩次 CLT 教學試驗都以同載荷下的彎曲模型反推表觀 EI。第一次用較短跨度，剪切撓度占比較高；第二次用較長跨度，剪切占比較低。但兩次反算都沒有扣剪切分量。只問較短跨度反算結果可能有何偏差？",
+    "options": [
+      "可能把更多剪切變形誤認為彎曲，反算的表觀 EI 較偏低",
+      "較短跨的剪切分量高就一定反算得較高 EI",
+      "忽略剪切會使表觀 EI 精確等於材料 E",
+      "只由跨度長短可確定膠線已剝離"
+    ],
+    "answer": 0,
+    "solution": "只用彎曲模型反推 EI 時，若整體位移含剪切等額外分量，計算會以較低的 EI 才能重現較大的量測位移。題定短跨的剪切占比較高，所以這個誤差較值得注意；它不是木材材性真的下降的充分證明。",
+    "explanation": "只用彎曲模型反推 EI 時，若整體位移含剪切等額外分量，計算會以較低的 EI 才能重現較大的量測位移。題定短跨的剪切占比較高，所以這個誤差較值得注意；它不是木材材性真的下降的充分證明。",
+    "optionExplanations": [
+      "正確：額外位移混入分母可拉低表觀剛度。",
+      "較大位移在同彎曲荷載模型中不會導出較高剛度。",
+      "EI 是彎曲剛度，不是材料 E，且兩者仍受模型使用限制。",
+      "跨距不證明層間接合有破壞。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FPInnovations：CLT Handbook 的滾剪柔度及分層模型",
+        "url": "https://web.fpinnovations.ca/wp-content/uploads/clt-handbook-complete-version-en-low.pdf#page=158"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1642",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1642,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "CLT 的使用狀態與產品標記",
+    "question": "產線文件上兩組板均有產品等級，但一組的主方向標記搬運後磨損。外側表層後續又被飾板遮住。哪項資料最能協助恢復結構用的方向？",
+    "options": [
+      "用定位後地坪水平度判斷內部纖維方向",
+      "原製造件號、層配置圖與裝卸轉向追蹤的對應",
+      "只看兩片飾板的顏色",
+      "將所有標記不清者按板短邊猜為主向"
+    ],
+    "answer": 1,
+    "solution": "主方向是層配置和安裝轉向共同決定的。外表看不到時，件號與生產圖可幫助對回出廠材料軸，再用裝卸紀錄確定現場姿態。若這條連結缺失，應標註待核實，而非憑外觀猜測。",
+    "explanation": "主方向是層配置和安裝轉向共同決定的。外表看不到時，件號與生產圖可幫助對回出廠材料軸，再用裝卸紀錄確定現場姿態。若這條連結缺失，應標註待核實，而非憑外觀猜測。",
+    "optionExplanations": [
+      "完成地坪水平並不量到材料軸。",
+      "正確：可建立原製造方向與現場坐標的可追溯關係。",
+      "飾板並非判讀承重層木紋的可靠資料。",
+      "板的外框短邊未必對到主要木層方向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "APA：ANSI/APA PRG 320-2025 性能級 CLT 標準",
+        "url": "https://www.apawood.org/guides-tools-training/technical-document-library/standards/ansiapa-prg-320-2025-standard-for-performance-rated-cross-laminated-timber/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
