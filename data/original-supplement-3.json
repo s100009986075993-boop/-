@@ -8154,5 +8154,3873 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2396",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2396,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃粒料地坪下施工",
+    "question": "泡沫玻璃粒料鋪在細粒土上，剖面指定下方鋪非織造地工織物。這一層首先負責什麼？",
+    "options": [
+      "隔離細粒原地土與粒料",
+      "把粒料固結成混凝土",
+      "作為地坪面層",
+      "提供連續氣密隔汽"
+    ],
+    "answer": 0,
+    "solution": "下部織物位於土基與泡沫玻璃粒料之間，作用是維持兩層材料的分界，減少使用或施工擾動時細粒土向上混入。材料圖上若另有隔汽膜，仍需分開核對，不能將透水分隔織物當成氣密材料。",
+    "explanation": "下部織物位於土基與泡沫玻璃粒料之間，作用是維持兩層材料的分界，減少使用或施工擾動時細粒土向上混入。材料圖上若另有隔汽膜，仍需分開核對，不能將透水分隔織物當成氣密材料。",
+    "optionExplanations": [
+      "正確：符合土基分隔功能",
+      "織物不是膠結材料",
+      "所在位置不供人行",
+      "織物不代替密封膜"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Glavel 泡沫玻璃粒料施工規範範例，§§2.1–3.2",
+        "url": "https://www.glavel.com/wp-content/uploads/2026/01/Glavel-3-Part-Specification.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2397",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2397,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃粒料地坪下施工",
+    "question": "送審表把泡沫玻璃粒料逐篩累計通過率寫成 100%、82%、18%，本案由大到小的三個篩孔限值依序為 100%、85–100%、0–15%。判定為何？",
+    "options": [
+      "三篩均合格",
+      "後兩篩均不合格",
+      "只有第一篩不合格",
+      "只有第二篩不合格"
+    ],
+    "answer": 1,
+    "solution": "第一篩實測百分之一百達到指定值；第二篩低於本案設定的百分之八十五下限，表示相對該篩孔的較大顆粒偏多；第三篩高於百分之十五上限，表示較細部分亦偏多。不能把兩個偏差相抵，也不能把累計通過率當成各篩獨立留存量。",
+    "explanation": "第一篩實測百分之一百達到指定值；第二篩低於本案設定的百分之八十五下限，表示相對該篩孔的較大顆粒偏多；第三篩高於百分之十五上限，表示較細部分亦偏多。不能把兩個偏差相抵，也不能把累計通過率當成各篩獨立留存量。",
+    "optionExplanations": [
+      "忽略第二與第三篩",
+      "正確：逐篩比對的結果",
+      "第一篩實際達標",
+      "第三篩同樣超限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Glavel 泡沫玻璃粒料施工規範範例，§§2.1–3.2",
+        "url": "https://www.glavel.com/wp-content/uploads/2026/01/Glavel-3-Part-Specification.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2398",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2398,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃粒料地坪下施工",
+    "question": "同批泡沫玻璃粒料的出廠乾鬆堆密度為 14 pcf，到場含濕鬆堆密度為 19 pcf。契約仿原廠範例分別限制 15 及 18 pcf，該怎麼判？",
+    "options": [
+      "兩項均超限",
+      "換成壓實密度後一律合格",
+      "乾項達標，但到場含濕項超限",
+      "取兩值平均後判定達標"
+    ],
+    "answer": 2,
+    "solution": "乾與含濕鬆堆密度針對不同材料狀態，施工驗收應各與對應上限比較。乾值十四低於十五，但到場值十九已高於十八；應按契約程序留置並查核，不能平均掉超限值，也不能用壓實後另測的數字替換這兩項。",
+    "explanation": "乾與含濕鬆堆密度針對不同材料狀態，施工驗收應各與對應上限比較。乾值十四低於十五，但到場值十九已高於十八；應按契約程序留置並查核，不能平均掉超限值，也不能用壓實後另測的數字替換這兩項。",
+    "optionExplanations": [
+      "乾值沒有超上限",
+      "壓實不是指定試驗狀態",
+      "正確：逐項比較各自上限",
+      "平均掩蓋到場超限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Glavel 泡沫玻璃粒料施工規範範例，§§2.1–3.2",
+        "url": "https://www.glavel.com/wp-content/uploads/2026/01/Glavel-3-Part-Specification.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2399",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2399,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃粒料地坪下施工",
+    "question": "場地有局部積水與鬆軟帶，工班主張泡沫玻璃骨材輕又能排水，可先鋪再驗。監造應要求什麼？",
+    "options": [
+      "先用織物遮過鬆軟帶",
+      "先倒骨材把積水擠出",
+      "鋪完只看地板完成面",
+      "先清除積水並按設計處理不穩定土基"
+    ],
+    "answer": 3,
+    "solution": "輕質填料減少它自身的新增重量，但不能修復底下已受擾動或失去穩定的土基。施工順序要先排除積水、處理軟弱部位，並按設計高程與密實要求確認承接面，再鋪分隔織物和泡沫玻璃粒料。",
+    "explanation": "輕質填料減少它自身的新增重量，但不能修復底下已受擾動或失去穩定的土基。施工順序要先排除積水、處理軟弱部位，並按設計高程與密實要求確認承接面，再鋪分隔織物和泡沫玻璃粒料。",
+    "optionExplanations": [
+      "遮蔽不等於修復",
+      "骨材排水不等於排除現況積水",
+      "完成面不能證明基底穩定",
+      "正確：先完成下承層驗收"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Glavel 泡沫玻璃粒料施工規範範例，§§2.1–3.2",
+        "url": "https://www.glavel.com/wp-content/uploads/2026/01/Glavel-3-Part-Specification.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2400",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2400,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃粒料地坪下施工",
+    "question": "本案要求泡沫玻璃粒料下的織物搭接至少 300 mm，或採核准縫接法。某處量得裸搭 260 mm、未縫，宜如何處理？",
+    "options": [
+      "覆蓋前補足搭接或改核准縫接",
+      "補上層隔汽膜即可接受",
+      "在表面噴水使織物密貼即可接受",
+      "用粒料填平即可接受"
+    ],
+    "answer": 0,
+    "solution": "此處有兩種已核准的接合做法，但實測裸搭短於契約下限且沒有縫接。不應靠上方構造補救下方分隔層的不連續；在覆蓋前返工，使搭接達標或按核准程序縫接，並在接縫可見時完成查驗。",
+    "explanation": "此處有兩種已核准的接合做法，但實測裸搭短於契約下限且沒有縫接。不應靠上方構造補救下方分隔層的不連續；在覆蓋前返工，使搭接達標或按核准程序縫接，並在接縫可見時完成查驗。",
+    "optionExplanations": [
+      "正確：滿足契約任一接合法",
+      "上膜不是下織物",
+      "貼合不增加搭接長度",
+      "填平不修正織物接縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Glavel 泡沫玻璃粒料施工規範範例，§§2.1–3.2",
+        "url": "https://www.glavel.com/wp-content/uploads/2026/01/Glavel-3-Part-Specification.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2401",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2401,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃粒料地坪下施工",
+    "question": "試鋪區完成層目標厚 240 mm，核准計量方式定義「鬆鋪厚度÷壓實厚度＝1.25」。若底部標高不變，所需鬆鋪厚度為何？",
+    "options": [
+      "192 mm",
+      "300 mm",
+      "320 mm",
+      "264 mm"
+    ],
+    "answer": 1,
+    "solution": "題目直接將比值定為鬆鋪除以壓實，不是百分之二十五的鬆鋪厚度減量。把完工厚二百四十毫米乘以一點二五，得到三百毫米；現場驗證時應以同一底面標高為基準，分別記錄兩次厚度。",
+    "explanation": "題目直接將比值定為鬆鋪除以壓實，不是百分之二十五的鬆鋪厚度減量。把完工厚二百四十毫米乘以一點二五，得到三百毫米；現場驗證時應以同一底面標高為基準，分別記錄兩次厚度。",
+    "optionExplanations": [
+      "反向用除法",
+      "正確：依比值乘回鬆鋪厚度",
+      "誤當鬆鋪厚度減少四分之一",
+      "只增加十分之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Glavel 樓板下泡沫玻璃粒料應用與安裝指南",
+        "url": "https://www.glavel.com/applications/subslab-insulation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2402",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2402,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃粒料地坪下施工",
+    "question": "核准泡沫玻璃粒料工法要求四次完整覆蓋。同一段返走四趟後，記錄顯示邊帶從未壓到。應怎麼認定？",
+    "options": [
+      "所有區域均已合格",
+      "每趟平均速度合格就可接受",
+      "邊帶沒有完成規定覆蓋，應依核准方式補作與記錄",
+      "邊帶改用較細粒料就不需再查"
+    ],
+    "answer": 2,
+    "solution": "泡沫玻璃粒料的完整通過次數是針對每層整個目標面積，不是只計機具在某條行駛線上的趟數。邊帶始終未被覆蓋，表示該處缺乏工序證據；應依核准方法處理邊帶，並確認完成高程與表面是否仍符合要求。",
+    "explanation": "泡沫玻璃粒料的完整通過次數是針對每層整個目標面積，不是只計機具在某條行駛線上的趟數。邊帶始終未被覆蓋，表示該處缺乏工序證據；應依核准方法處理邊帶，並確認完成高程與表面是否仍符合要求。",
+    "optionExplanations": [
+      "把路線趟數當全面積",
+      "速度不能替代覆蓋",
+      "正確：能補足漏區工序及記錄",
+      "改材料不能代替壓實查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Glavel 泡沫玻璃粒料施工規範範例，§§2.1–3.2",
+        "url": "https://www.glavel.com/wp-content/uploads/2026/01/Glavel-3-Part-Specification.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2403",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2403,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃粒料地坪下施工",
+    "question": "本案泡沫玻璃粒料的核准工法中，壓實設備與既有管頂之垂直距離下限 150 mm。局部測得 130 mm 且管線仍可改標高，覆蓋前應如何處理？",
+    "options": [
+      "把水平管距也加進來湊足",
+      "把織物厚度當作 20 mm 墊層計入",
+      "繼續壓實，只要事後無漏水",
+      "先停該處並由工程師核定保護或適用工法"
+    ],
+    "answer": 3,
+    "solution": "下限指垂直淨距，不能加上任何不屬於該距離的尺寸。機具可能使管線位移或受損，在未覆蓋時應重新核對位置並採經核准的保護或替代工法；完工漏水檢查也不能代替施工中的管頂距離管制。",
+    "explanation": "下限指垂直淨距，不能加上任何不屬於該距離的尺寸。機具可能使管線位移或受損，在未覆蓋時應重新核對位置並採經核准的保護或替代工法；完工漏水檢查也不能代替施工中的管頂距離管制。",
+    "optionExplanations": [
+      "水平不是指定方向",
+      "織物不能虛增量測值",
+      "事後試水不防止位移",
+      "正確：先核准修正及防護方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Glavel 泡沫玻璃粒料施工規範範例，§§2.1–3.2",
+        "url": "https://www.glavel.com/wp-content/uploads/2026/01/Glavel-3-Part-Specification.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2404",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2404,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃粒料地坪下施工",
+    "question": "泡沫玻璃粒料完成整平後，圖說在其上先加地工織物，再鋪隔汽膜。最合理的解讀是？",
+    "options": [
+      "上織物作保護分隔，隔汽由接縫密封的膜負責",
+      "織物密封水氣，隔汽膜只遮色",
+      "兩層都是澆入粒料的液體",
+      "膜應割開一點方便和骨材咬合"
+    ],
+    "answer": 0,
+    "solution": "這個構造以織物把有起伏的粒料表面與薄膜分開，減少薄膜受施工磨擦或刺損的機會；連續隔汽則依靠薄膜本體及接縫密封。兩者分工不同，查驗不能只看上面舖了某種捲材，也不能刻意破壞薄膜連續性。",
+    "explanation": "這個構造以織物把有起伏的粒料表面與薄膜分開，減少薄膜受施工磨擦或刺損的機會；連續隔汽則依靠薄膜本體及接縫密封。兩者分工不同，查驗不能只看上面舖了某種捲材，也不能刻意破壞薄膜連續性。",
+    "optionExplanations": [
+      "正確：正確區分兩層任務",
+      "把功能倒置了",
+      "兩者都是離散卷材層",
+      "割開會形成不連續"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Glavel 樓板下泡沫玻璃粒料應用與安裝指南",
+        "url": "https://www.glavel.com/applications/subslab-insulation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2405",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2405,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃粒料地坪下施工",
+    "question": "某區泡沫玻璃粒料已壓實但未覆蓋，搬運車輪留下局部深痕。準備澆置地坪時最合理的做法為何？",
+    "options": [
+      "只在輪痕處把上方地坪混凝土加厚",
+      "按核准粒料工法修復受擾區並重查高程",
+      "保留輪痕讓混凝土多一個齒鍵",
+      "僅貼回完整隔汽膜即放行"
+    ],
+    "answer": 1,
+    "solution": "輪痕是已整平粒料層遭到局部再壓實或移動的跡象，可能改變完工厚度及支承條件。應先按核准方法修復並重新查驗該區，才施作後續覆蓋；增加上層混凝土或換膜都不能證明下一層已恢復。",
+    "explanation": "輪痕是已整平粒料層遭到局部再壓實或移動的跡象，可能改變完工厚度及支承條件。應先按核准方法修復並重新查驗該區，才施作後續覆蓋；增加上層混凝土或換膜都不能證明下一層已恢復。",
+    "optionExplanations": [
+      "改錯了構造層",
+      "正確：回復受擾層後複驗",
+      "輪痕不是設計齒鍵",
+      "換膜不補足受損粒料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Glavel 泡沫玻璃粒料施工規範範例，§§2.1–3.2",
+        "url": "https://www.glavel.com/wp-content/uploads/2026/01/Glavel-3-Part-Specification.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2406",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2406,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃粒料地坪下施工",
+    "question": "本案以同一固定基準測泡沫玻璃粒料厚度，底面 10.120 m、鬆鋪面 10.430 m、壓實面 10.365 m。壓實後實際層厚是多少？",
+    "options": [
+      "65 mm",
+      "310 mm",
+      "245 mm",
+      "365 mm"
+    ],
+    "answer": 2,
+    "solution": "完成層厚取同一測點的完成頂面減底面，以十點三六五公尺減十點一二零公尺，得零點二四五公尺。鬆鋪面留作工法比對；用鬆面減完成面只能求下沉量，不能拿它當成實際留下的保溫厚度。",
+    "explanation": "完成層厚取同一測點的完成頂面減底面，以十點三六五公尺減十點一二零公尺，得零點二四五公尺。鬆鋪面留作工法比對；用鬆面減完成面只能求下沉量，不能拿它當成實際留下的保溫厚度。",
+    "optionExplanations": [
+      "是壓實前後高差",
+      "是初始鬆層厚",
+      "正確：使用完成面與底面",
+      "把相對基準誤作層厚"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GLAPOR 泡沫玻璃粒料施工與壓實尺寸核對",
+        "url": "https://glapor.com/en/produkte/glapor-cellular-glass-gravel/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2407",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2407,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃粒料地坪下施工",
+    "question": "某底板核准以 240 mm 壓實泡沫玻璃粒料形成保溫層，轉角分兩工作區交接。哪種紀錄能最直接查核交界是否形成局部薄帶？",
+    "options": [
+      "只查兩區分開的進貨總重",
+      "只對照各區平均厚度",
+      "拍攝已完成的混凝土頂面",
+      "把交線兩側及交線上標定為查驗點並記錄層厚"
+    ],
+    "answer": 3,
+    "solution": "粒料層厚可能在不同施工區交界局部改變，即便各區平均值或總材料量符合，也可能漏掉一條薄帶。應將界線和兩側測點反映在圖上，保留同基準的底與頂高程或對應厚度，才能對照轉角連續性。",
+    "explanation": "粒料層厚可能在不同施工區交界局部改變，即便各區平均值或總材料量符合，也可能漏掉一條薄帶。應將界線和兩側測點反映在圖上，保留同基準的底與頂高程或對應厚度，才能對照轉角連續性。",
+    "optionExplanations": [
+      "總重無法定位薄帶",
+      "平均可能掩蓋局部",
+      "混凝土已遮蔽粒料",
+      "正確：交界測點直接證明連續性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GLAPOR 泡沫玻璃粒料施工與壓實尺寸核對",
+        "url": "https://glapor.com/en/produkte/glapor-cellular-glass-gravel/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2408",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2408,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃粒料地坪下施工",
+    "question": "泡沫玻璃粒料施工方案原核准的迴轉區振實設備進不去。改用另一機種與每層厚度時，何者是事前適當作法？",
+    "options": [
+      "提出替代工法與可比的壓實或減容證據，取得工程師書面同意",
+      "名稱也屬振動式便可直接換",
+      "把原施工記錄中的機種欄留白",
+      "加倍通過次數必然等效"
+    ],
+    "answer": 0,
+    "solution": "機具、鋪層厚度與覆蓋方式共同決定粒料層的密實狀態；容許現場另提工法不等於自行替換。應先提交試作或可比較資料說明體積減量與密度，讓負責人核可後才適用該區，避免完工後無從判別差異。",
+    "explanation": "機具、鋪層厚度與覆蓋方式共同決定粒料層的密實狀態；容許現場另提工法不等於自行替換。應先提交試作或可比較資料說明體積減量與密度，讓負責人核可後才適用該區，避免完工後無從判別差異。",
+    "optionExplanations": [
+      "正確：提出證據再核准",
+      "同振動原理不等效",
+      "留白使作業無法追溯",
+      "次數不能任意替代其他變數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Glavel 泡沫玻璃粒料施工規範範例，§§2.1–3.2",
+        "url": "https://www.glavel.com/wp-content/uploads/2026/01/Glavel-3-Part-Specification.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2409",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2409,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃粒料地坪下施工",
+    "question": "基礎設計把地坪下管線與清掃口都設在泡沫玻璃粒料層的施工範圍，何時完成管位查驗及定位較合理？",
+    "options": [
+      "地坪面層驗收後再做",
+      "在粒料覆蓋遮蔽前",
+      "填料壓實後就可不查",
+      "只等全區混凝土硬化再用標籤代替"
+    ],
+    "answer": 1,
+    "solution": "施工宜按核准順序先定位底板下的管線與清掃口，再鋪設粒料。覆蓋前應確認設計位置及必要的保護安排，這時仍可修正錯位，也能留存可追溯紀錄；事後僅印標籤不能證明管段已依圖固定且未受擾動。",
+    "explanation": "施工宜按核准順序先定位底板下的管線與清掃口，再鋪設粒料。覆蓋前應確認設計位置及必要的保護安排，這時仍可修正錯位，也能留存可追溯紀錄；事後僅印標籤不能證明管段已依圖固定且未受擾動。",
+    "optionExplanations": [
+      "時點在遮蔽之後",
+      "正確：能查明埋設條件",
+      "壓實不會自動核對管位",
+      "標籤不能替代隱蔽查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Glavel 泡沫玻璃粒料施工規範範例，§§2.1–3.2",
+        "url": "https://www.glavel.com/wp-content/uploads/2026/01/Glavel-3-Part-Specification.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2410",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2410,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃保溫板地坪施工",
+    "question": "既有一樓地坪的室內翻修採用剛性泡沫玻璃作樓板上方保溫，與樓板下粒料保溫相比，竣工圖首先應反映何者？",
+    "options": [
+      "兩者都視為在基礎土上",
+      "粒料與板材都標成同一填充代號即可",
+      "保溫實際位於既有板上，並交代室內牆腳接續",
+      "只把室內面層加厚並保持舊剖面"
+    ],
+    "answer": 2,
+    "solution": "室內側保溫把熱阻放在既有結構板上方，其保溫線、地面完成高度與牆腳界面都會跟基礎下方方案不同。竣工圖應反映真實層位和接續方式，不能只用統一材料名稱或地坪厚度欄位遮蔽更動。",
+    "explanation": "室內側保溫把熱阻放在既有結構板上方，其保溫線、地面完成高度與牆腳界面都會跟基礎下方方案不同。竣工圖應反映真實層位和接續方式，不能只用統一材料名稱或地坪厚度欄位遮蔽更動。",
+    "optionExplanations": [
+      "把室內板上與板下混淆",
+      "同一代號無法表達不同層位",
+      "正確：直接反映實際層位接續",
+      "只標面層不能說明熱阻位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FOAMGLAS 室內樓板保溫系統應用",
+        "url": "https://www.foamglas.com/en-gb/applications-and-solutions/in-contact-with-the-ground/above-foundation-slab/b-cwg-beneath-foundation"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2411",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2411,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃保溫板地坪施工",
+    "question": "選用泡沫玻璃 S3 板資料標示抗壓強度至少 900 kPa。設備點載重換算名義壓力為 850 kPa 時，選料審核的正確結論是？",
+    "options": [
+      "直接可接受，剩餘 50 kPa 即法定裕度",
+      "所有同厚度泡沫玻璃均自動可用",
+      "把抗壓強度值視為板下膠層的剪力容量",
+      "尚須工程師依試驗基準、荷載分配與安全因素確認，不得直接等同允許壓力"
+    ],
+    "answer": 3,
+    "solution": "產品名義抗壓強度是指定產品試驗指標，並非成品構造按各類荷載可直接採用的允許壓力。設備底座有效支承、局部應力、分配層及設計安全依據仍要核對；兩數相減只能得到表面差額，不等於設計裕度。",
+    "explanation": "產品名義抗壓強度是指定產品試驗指標，並非成品構造按各類荷載可直接採用的允許壓力。設備底座有效支承、局部應力、分配層及設計安全依據仍要核對；兩數相減只能得到表面差額，不等於設計裕度。",
+    "optionExplanations": [
+      "差額沒有設計安全依據",
+      "同厚度可有不同等級",
+      "板的壓縮與膠的剪切不同",
+      "正確：正確分清試驗值與可用設計值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FOAMGLAS S3 泡沫玻璃保溫板產品技術資料",
+        "url": "https://www.foamglas.com/en-gb/products/fgbs3slabs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2412",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2412,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃保溫板地坪施工",
+    "question": "依 FOAMGLAS 樓板下乾式板系統的示例，施工遇到素混凝土上局部凹凸，使未黏板材搖晃，應怎麼處理？",
+    "options": [
+      "先調整找平層使板有平穩支承再鋪",
+      "僅在板上防水層加厚",
+      "只把相鄰板黏成一大片",
+      "讓之後澆置的樓板把板材壓貼平整"
+    ],
+    "answer": 0,
+    "solution": "這種乾鋪做法仍仰賴適當的承托面，找平層用來消除局部凹凸，使剛性泡沫玻璃板不致擺動或局部懸空。表面防水以及上方樓板各有功能，都不可作為就位前允許底面不平的理由。",
+    "explanation": "這種乾鋪做法仍仰賴適當的承托面，找平層用來消除局部凹凸，使剛性泡沫玻璃板不致擺動或局部懸空。表面防水以及上方樓板各有功能，都不可作為就位前允許底面不平的理由。",
+    "optionExplanations": [
+      "正確：回到板底支承問題",
+      "上防水不是底面找平",
+      "相鄰黏結未消除局部空隙",
+      "上部荷載不會可靠修正下部凹凸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FOAMGLAS 技術做法 1.1.2，樓板下乾鋪保溫板與防水",
+        "url": "https://www.foamglas.com/-/media/project/foamglas/public/shared/files/tds/tds-1102/tds-1-1-2-int-en.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2413",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2413,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃保溫板地坪施工",
+    "question": "某案採泡沫玻璃板樓板下乾鋪防水式樣，完工隱蔽照片只見板，承包商主張板材本身不透水所以可省略圖上的防水膜。應如何審查？",
+    "options": [
+      "只在有可見水的地方打矽利康",
+      "不可從板材性質推翻配置，應按核准系統驗查獨立防水膜及界面",
+      "保溫板改加厚便可省膜",
+      "泡沫玻璃板不燃足以取代防水膜"
+    ],
+    "answer": 1,
+    "solution": "封閉孔結構屬板材性能，未必代表整體板縫、邊緣穿越及其他構造都已形成連續防水。該乾鋪剖面另配置防水層，查驗應對照核准詳圖與防水細部，不能從產品型錄的一項材料敘述推導免除構造層。",
+    "explanation": "封閉孔結構屬板材性能，未必代表整體板縫、邊緣穿越及其他構造都已形成連續防水。該乾鋪剖面另配置防水層，查驗應對照核准詳圖與防水細部，不能從產品型錄的一項材料敘述推導免除構造層。",
+    "optionExplanations": [
+      "局部封膠未驗系統連續",
+      "正確：獨立防水層是圖定驗收項目",
+      "板厚不是防水膜功能",
+      "耐燃與止水不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FOAMGLAS 技術做法 1.1.2，樓板下乾鋪保溫板與防水",
+        "url": "https://www.foamglas.com/-/media/project/foamglas/public/shared/files/tds/tds-1102/tds-1-1-2-int-en.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2414",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2414,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃保溫板地坪施工",
+    "question": "泡沫玻璃剛性板的型錄把 S3 片材列為 600×450 mm，樓板下乾鋪詳圖卻列另一板型 1200×600 mm。排版與到貨怎麼查核？",
+    "options": [
+      "沿用任何型錄首頁的尺寸",
+      "取兩種規格的平均值",
+      "依核准完整型號與板型核對尺寸，再編排施工圖",
+      "都按紙本圖樣量比例推回板尺寸"
+    ],
+    "answer": 2,
+    "solution": "同品牌可能提供板面尺寸不同的片材與大板，且不同系統文件列的適用型號並不一定相同。收料與排版應核對送審型號、產品文件及實物尺寸是否一致，不能因為材料名稱相同，就以不同板型的尺寸替代。",
+    "explanation": "同品牌可能提供板面尺寸不同的片材與大板，且不同系統文件列的適用型號並不一定相同。收料與排版應核對送審型號、產品文件及實物尺寸是否一致，不能因為材料名稱相同，就以不同板型的尺寸替代。",
+    "optionExplanations": [
+      "首頁代表不了所有板型",
+      "平均會得到不存在的板型",
+      "正確：把核准型號對上實物",
+      "示意圖不充當尺寸文件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FOAMGLAS S3 泡沫玻璃保溫板產品技術資料",
+        "url": "https://www.foamglas.com/en-gb/products/fgbs3slabs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2415",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2415,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃保溫板地坪施工",
+    "question": "縱向每列已錯縫的雙層滿黏泡沫玻璃板，其中兩層板線卻上下完全重合。按內部地坪 3.1.2 做法應如何驗收？",
+    "options": [
+      "層內有錯縫已足夠",
+      "只要多上一次膠面塗層就放行",
+      "僅檢查面層顏色是否均勻",
+      "層間也須錯縫，遮蔽前修正層間排板"
+    ],
+    "answer": 3,
+    "solution": "雙層系統的板縫管制有兩個方向的比較：同一層相鄰列不能只排成通縫，上下兩層也要避免直接疊縫。原廠滿黏地坪做法同時要求這兩項；層內合格不能抵銷板縫從下層一路對到上層的缺陷。",
+    "explanation": "雙層系統的板縫管制有兩個方向的比較：同一層相鄰列不能只排成通縫，上下兩層也要避免直接疊縫。原廠滿黏地坪做法同時要求這兩項；層內合格不能抵銷板縫從下層一路對到上層的缺陷。",
+    "optionExplanations": [
+      "只驗了要求的一部分",
+      "面塗層不改板縫位置",
+      "顏色與層間排板無關",
+      "正確：補查並修正上下疊縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FOAMGLAS 技術做法 3.1.2，室內地坪冷膠滿黏保溫板",
+        "url": "https://www.foamglas.com/-/media/project/foamglas/public/shared/files/tds/tds-3102/tds-3-1-2-uk.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2416",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2416,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃保溫板地坪施工",
+    "question": "FOAMGLAS 室內冷黏地坪 3.1.2 做法規劃底漆用量約 0.3 L/m²。底面有效面積 86 m²，按該值且未計耗損，底漆估計多少？",
+    "options": [
+      "25.8 L",
+      "28.7 L",
+      "258 L",
+      "86.3 L"
+    ],
+    "answer": 0,
+    "solution": "底漆的體積單位耗用是每平方公尺零點三公升，和泡沫玻璃板膠的質量用量不同。以八十六平方公尺乘每平方公尺零點三公升，得二十五點八公升；實際備料可以另列耗損，但不能先把係數混成公斤。",
+    "explanation": "底漆的體積單位耗用是每平方公尺零點三公升，和泡沫玻璃板膠的質量用量不同。以八十六平方公尺乘每平方公尺零點三公升，得二十五點八公升；實際備料可以另列耗損，但不能先把係數混成公斤。",
+    "optionExplanations": [
+      "正確：面積乘底漆體積係數",
+      "換成其他係數了",
+      "小數點偏移十倍",
+      "用相加而非單位耗量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FOAMGLAS 技術做法 3.1.2，室內地坪冷膠滿黏保溫板",
+        "url": "https://www.foamglas.com/-/media/project/foamglas/public/shared/files/tds/tds-3102/tds-3-1-2-uk.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2417",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2417,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃保溫板地坪施工",
+    "question": "FOAMGLAS 室內滿黏泡沫玻璃地坪做法，計畫估滿黏及填縫冷膠 6 kg/m²，另估板面塗層 2 kg/m²；底漆不計。62.5 m² 理論膠料總質量為何？",
+    "options": [
+      "375 kg",
+      "500 kg",
+      "125 kg",
+      "625 kg"
+    ],
+    "answer": 1,
+    "solution": "滿黏和接縫項每平方公尺六公斤，板面追加兩公斤，合計每平方公尺八公斤。乘以六十二點五平方公尺為五百公斤；這是施工計畫的理論用量，不能拿總用量證明每一板的底面和邊緣都有塗好。",
+    "explanation": "滿黏和接縫項每平方公尺六公斤，板面追加兩公斤，合計每平方公尺八公斤。乘以六十二點五平方公尺為五百公斤；這是施工計畫的理論用量，不能拿總用量證明每一板的底面和邊緣都有塗好。",
+    "optionExplanations": [
+      "漏計板面用量",
+      "正確：把兩個面積係數相加後乘面積",
+      "只計板面塗層",
+      "把其中一項重複計入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FOAMGLAS 技術做法 3.1.2，室內地坪冷膠滿黏保溫板",
+        "url": "https://www.foamglas.com/-/media/project/foamglas/public/shared/files/tds/tds-3102/tds-3-1-2-uk.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2418",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2418,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃保溫板地坪施工",
+    "question": "室內滿黏泡沫玻璃地坪樣板翻驗時，膠只在四角與中心，板底其他部分乾淨。依 3.1.2 系統，這種狀況最主要不符合什麼？",
+    "options": [
+      "只缺板材批號貼紙",
+      "只欠上部水泥地坪厚度",
+      "板底要求滿面黏結，不應改成點黏",
+      "僅需要更換相同尺寸的板"
+    ],
+    "answer": 2,
+    "solution": "原廠指定滿黏的室內泡沫玻璃樓板做法要求板底整面形成黏結。翻驗顯示只有少數膠點，其餘無膠，不能以整板平整或人體站測無明顯晃動放行；板邊填膠另有要求，亦不能替代底面滿黏。",
+    "explanation": "原廠指定滿黏的室內泡沫玻璃樓板做法要求板底整面形成黏結。翻驗顯示只有少數膠點，其餘無膠，不能以整板平整或人體站測無明顯晃動放行；板邊填膠另有要求，亦不能替代底面滿黏。",
+    "optionExplanations": [
+      "標籤與黏著面積無關",
+      "上層厚度不能修復點黏",
+      "正確：膠點不符合滿面黏著",
+      "同尺寸新板仍可能點黏"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FOAMGLAS 技術做法 3.1.2，室內地坪冷膠滿黏保溫板",
+        "url": "https://www.foamglas.com/-/media/project/foamglas/public/shared/files/tds/tds-3102/tds-3-1-2-uk.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2419",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2419,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃保溫板地坪施工",
+    "question": "某地坪冷膠泡沫玻璃板做法標示固化約三天，且視溫濕度。工班在潮冷環境下剛滿三天要立即蓋隔離層，宜如何安排？",
+    "options": [
+      "可直接覆蓋，三天是任何環境的保證值",
+      "以隔離層把尚未固化的膠壓住",
+      "只要泡沫玻璃板表面乾即可",
+      "查實冷膠是否按適用工序完成固化，再覆蓋"
+    ],
+    "answer": 3,
+    "solution": "近似工期是排程參考，冷膠固化仍受周遭環境影響。須保存當時溫濕度及工序紀錄，按核准方法確認固化條件，不能以日數倒數或硬板表面乾燥判定冷膠已可被覆蓋；後續隔離層也不負責促成固化。",
+    "explanation": "近似工期是排程參考，冷膠固化仍受周遭環境影響。須保存當時溫濕度及工序紀錄，按核准方法確認固化條件，不能以日數倒數或硬板表面乾燥判定冷膠已可被覆蓋；後續隔離層也不負責促成固化。",
+    "optionExplanations": [
+      "把估計值誤作保證",
+      "覆蓋不能替代固化",
+      "板面乾不證明膠已固化",
+      "正確：先驗固化再做遮蔽"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FOAMGLAS 技術做法 3.1.2，室內地坪冷膠滿黏保溫板",
+        "url": "https://www.foamglas.com/-/media/project/foamglas/public/shared/files/tds/tds-3102/tds-3-1-2-uk.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2420",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2420,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃保溫板地坪施工",
+    "question": "本案冷黏泡沫玻璃產品資料指定施工時，承托面和周遭均不低於 5°C。記錄空氣 8°C、樓板面 3°C，哪項判定正確？",
+    "options": [
+      "承托面不滿足本做法，不宜只看室溫放行",
+      "兩值平均 5.5°C 故合格",
+      "室溫比板面重要，因此必合格",
+      "樓板已養護三天所以不受施工溫度限制"
+    ],
+    "answer": 0,
+    "solution": "原廠工法以承托面與環境各自作為條件，兩者都要達到給定值。現場空氣八度雖過門檻，承托面三度仍不符；平均溫度不能補足接觸面條件，應待基層也符合或依核准的替代施工安排處理。",
+    "explanation": "原廠工法以承托面與環境各自作為條件，兩者都要達到給定值。現場空氣八度雖過門檻，承托面三度仍不符；平均溫度不能補足接觸面條件，應待基層也符合或依核准的替代施工安排處理。",
+    "optionExplanations": [
+      "正確：兩處各自比對",
+      "平均值不適用",
+      "忽略承托面條件",
+      "原板養護不改新膠要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FOAMGLAS 技術做法 3.1.2，室內地坪冷膠滿黏保溫板",
+        "url": "https://www.foamglas.com/-/media/project/foamglas/public/shared/files/tds/tds-3102/tds-3-1-2-uk.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2421",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2421,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃保溫板地坪施工",
+    "question": "泡沫玻璃板名義密度 123 kg/m³。擬在 37.5 m² 地板區鋪 80 mm 單層，忽略膠材與損耗，其保溫板質量估算為何？",
+    "options": [
+      "46.1 kg",
+      "369 kg",
+      "3,690 kg",
+      "295.2 kg"
+    ],
+    "answer": 1,
+    "solution": "先將八十毫米換成零點零八公尺，乘以三十七點五平方公尺得三立方公尺。再依指定名義密度，每立方公尺一百二十三公斤相乘，得到三百六十九公斤；估算只含泡沫玻璃板，不是整體鋪面自重。",
+    "explanation": "先將八十毫米換成零點零八公尺，乘以三十七點五平方公尺得三立方公尺。再依指定名義密度，每立方公尺一百二十三公斤相乘，得到三百六十九公斤；估算只含泡沫玻璃板，不是整體鋪面自重。",
+    "optionExplanations": [
+      "不是題示面積與厚度的體積",
+      "正確：三立方公尺乘名義密度",
+      "小數點大一位",
+      "使用不同厚度計算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FOAMGLAS S3 泡沫玻璃保溫板產品技術資料",
+        "url": "https://www.foamglas.com/en-gb/products/fgbs3slabs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2422",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2422,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃保溫板地坪施工",
+    "question": "乾鋪泡沫玻璃板的地坪下系統在已裝設的防水層與上方樓板之間，指定有搭接的分隔層。此處查驗哪項最有關？",
+    "options": [
+      "乾鋪板片的商品標籤朝上",
+      "分隔層必須黏到泡沫玻璃板底面",
+      "分隔層在指定位置且保持接合搭接連續",
+      "下部整平層與分隔層只能二選一"
+    ],
+    "answer": 2,
+    "solution": "此系統的找平層位於板下負責穩定承托，分隔層依圖放在防水層與上方地坪之間，兩者位置與功能不同。應在澆置前查明分隔層位於指定位置，接合處符合核准搭接做法，並注意施工有沒有造成移位。",
+    "explanation": "此系統的找平層位於板下負責穩定承托，分隔層依圖放在防水層與上方地坪之間，兩者位置與功能不同。應在澆置前查明分隔層位於指定位置，接合處符合核准搭接做法，並注意施工有沒有造成移位。",
+    "optionExplanations": [
+      "不影響搭接層狀態",
+      "顛倒位置",
+      "正確：依剖面查驗分隔接續",
+      "底面找平不能取代上部分隔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FOAMGLAS 技術做法 1.1.2，樓板下乾鋪保溫板與防水",
+        "url": "https://www.foamglas.com/-/media/project/foamglas/public/shared/files/tds/tds-1102/tds-1-1-2-int-en.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2423",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2423,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "泡沫玻璃保溫板地坪施工",
+    "question": "核准地坪剖面採板下乾鋪泡沫玻璃並另設防水；實際開挖發現地下水條件高於採用該標準詳圖的假設。現場適當做法為何？",
+    "options": [
+      "水位越高越應把防水膜省掉",
+      "光用高抗壓等級板就能判定防水",
+      "只加倍整平材料厚度",
+      "提出水況變更並由專業人員複核完整系統"
+    ],
+    "answer": 3,
+    "solution": "原廠乾鋪示例明確要求在高地下水位或高水壓情況尋求專業評估。材料抗壓及單板抗水性不能說明防水接縫、底板穿越與其他系統界面是否仍適用，也不能從增加找平厚度推得相同效果；應先複核再放行。",
+    "explanation": "原廠乾鋪示例明確要求在高地下水位或高水壓情況尋求專業評估。材料抗壓及單板抗水性不能說明防水接縫、底板穿越與其他系統界面是否仍適用，也不能從增加找平厚度推得相同效果；應先複核再放行。",
+    "optionExplanations": [
+      "取消膜不能解決水況變更",
+      "板抗壓不驗整體防水",
+      "厚度變更未涵蓋水壓界面",
+      "正確：正確回到系統使用條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FOAMGLAS 技術做法 1.1.2，樓板下乾鋪保溫板與防水",
+        "url": "https://www.foamglas.com/-/media/project/foamglas/public/shared/files/tds/tds-1102/tds-1-1-2-int-en.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1956",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1956,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "一座新成屋外觀沒有發霉，也沒有氣味。承商以此認定最低常用樓層沒有室內氡問題。哪種證據能直接回答這項判斷？",
+    "options": [
+      "只驗證牆面顏色一致",
+      "比較室內外相對濕度",
+      "依適用量測程序取得該樓層室內氡濃度",
+      "記下建物是否有地下室"
+    ],
+    "answer": 2,
+    "solution": "氡無色無臭，表面沒有水氣或霉菌不等同濃度低。地盤、構造和換氣會影響室內濃度；應以符合位置、時間和設備要求的濃度量測直接查驗。",
+    "explanation": "氡無色無臭，表面沒有水氣或霉菌不等同濃度低。地盤、構造和換氣會影響室內濃度；應以符合位置、時間和設備要求的濃度量測直接查驗。",
+    "optionExplanations": [
+      "外觀不是放射性氣體濃度的量測。",
+      "濕度不是氡濃度替代指標。",
+      "正確：使用合用量測程序可直接取得濃度資料。",
+      "地下室類型可供規劃，但不足以確定濃度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：Home Buyer’s and Seller’s Guide to Radon",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1019REH.TXT"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1957",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1957,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "隔壁兩棟同型住宅使用同一樓板做法。一棟在有效測試中濃度低，另一棟尚未量測。技師能否以第一棟直接結案？",
+    "options": [
+      "能，標準圖相同便使濃度相同",
+      "不能，應就第二棟實測，因地盤、滲漏及通風仍可能不同",
+      "只要兩棟面積相同便能替代量測",
+      "可將第一棟數值除以二來估第二棟"
+    ],
+    "answer": 1,
+    "solution": "即使同一建築型式，土壤出氣、基礎縫隙、穿孔和操作條件也未必一致。鄰棟低值不能證明未測住家已符合目標，只能作為與相關背景一起解讀的旁證。",
+    "explanation": "即使同一建築型式，土壤出氣、基礎縫隙、穿孔和操作條件也未必一致。鄰棟低值不能證明未測住家已符合目標，只能作為與相關背景一起解讀的旁證。",
+    "optionExplanations": [
+      "標準圖不包含所有地盤及實際氣流差異。",
+      "正確：應取第二棟自身的有效濃度量測。",
+      "面積相同不等於滲漏與壓力相同。",
+      "沒有這種除法可推得另一棟濃度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：Home Buyer’s and Seller’s Guide to Radon",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1019REH.TXT"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1958",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1958,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "一間原本用來放雜物的地下一層將整修成每天使用的居家辦公室。既有報告只在二樓測過室內氡。設計評估優先補哪個資料？",
+    "options": [
+      "整修後最低預定常用樓層的有效濃度量測",
+      "二樓地板傳熱係數",
+      "地下層地毯色彩",
+      "比較四周建物的高度"
+    ],
+    "answer": 0,
+    "solution": "使用方式改變後，地下一層變成長期暴露的室內空間。上層量測無法排除接地樓層的情況；應安排適合預定常用區的量測，並把施工前後工況分開記錄。",
+    "explanation": "使用方式改變後，地下一層變成長期暴露的室內空間。上層量測無法排除接地樓層的情況；應安排適合預定常用區的量測，並把施工前後工況分開記錄。",
+    "optionExplanations": [
+      "正確：這個位置關聯到實際使用情境。",
+      "傳熱係數不表示氡濃度。",
+      "裝修色彩與氡量測不是同類資料。",
+      "樓高比較無法代替室內檢測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：Home Buyer’s and Seller’s Guide to Radon",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1019REH.TXT"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1959",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1959,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "題採某公衛機構的住宅短期測試程序，前提是維持規定的門窗條件。住戶於測試第二天長時間開窗，其他測試條件均未改。如何記錄這筆資料？",
+    "options": [
+      "依開窗面積直接加回固定濃度",
+      "刪除當天時間便一定有效",
+      "把較低數值當作正常年度平均",
+      "註記工況偏離，依量測程序評估有效性並重測"
+    ],
+    "answer": 3,
+    "solution": "通風會改變室內氡的稀釋與壓力狀態。短測結論依賴指定門窗條件，不能事後用簡單幾何修正或挑掉資料，應依適用方法記錄偏離並確認是否需重測。",
+    "explanation": "通風會改變室內氡的稀釋與壓力狀態。短測結論依賴指定門窗條件，不能事後用簡單幾何修正或挑掉資料，應依適用方法記錄偏離並確認是否需重測。",
+    "optionExplanations": [
+      "開窗影響無固定比例可直接回算。",
+      "刪除時段不一定滿足方法規定。",
+      "短期不合規工況不能代表全年。",
+      "正確：記錄偏離並按同一測試程序處理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：Home Buyer’s and Seller’s Guide to Radon",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1019REH.TXT"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1960",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1960,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "開發商希望估計住宅一般生活條件下的全年代表性，現有紀錄只有一段氣候穩定的數日。怎樣改善取樣？",
+    "options": [
+      "按量測規範用長期或涵蓋不同季節的適用量測，保留條件資訊",
+      "把數日的平均乘以一年天數",
+      "只加測同週另一房間即可取代時間涵蓋",
+      "用居住坪數校正成年度值"
+    ],
+    "answer": 0,
+    "solution": "氡濃度受季節、風壓、熱浮力與操作條件影響，一段短期量測只代表有限時段。要估計一般生活的時間代表性，需使用專門的長期測試或具季節代表性的合規量測。",
+    "explanation": "氡濃度受季節、風壓、熱浮力與操作條件影響，一段短期量測只代表有限時段。要估計一般生活的時間代表性，需使用專門的長期測試或具季節代表性的合規量測。",
+    "optionExplanations": [
+      "正確：這能處理測試時段與年度代表性的差異。",
+      "把濃度乘時間改變量綱，不是年度平均。",
+      "只補空間，不補時間的代表性。",
+      "面積不提供跨季節運轉資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WHO：住宅氡參考值與適用範圍",
+        "url": "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/gho-phe-radon-database-reference-level-for-dwellings-bq-m3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1961",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1961,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "同面板的住宅氡表用 pCi/L，研究庫用 Bq/m³。題給 1 pCi/L＝37 Bq/m³，不作健康或法律判定。讀到 3.2 pCi/L 約是多少 Bq/m³？",
+    "options": [
+      "11.8 Bq/m³",
+      "118 Bq/m³",
+      "0.086 Bq/m³",
+      "1,184 Bq/m³"
+    ],
+    "answer": 1,
+    "solution": "這是同一濃度更換單位，不需乘測試時間。按題設係數以 3.2×37 得 118.4 Bq/m³，約 118 Bq/m³。換算結果不代表符合任何地區的法定標準。",
+    "explanation": "這是同一濃度更換單位，不需乘測試時間。按題設係數以 3.2×37 得 118.4 Bq/m³，約 118 Bq/m³。換算結果不代表符合任何地區的法定標準。",
+    "optionExplanations": [
+      "比正確值少一個十倍。",
+      "正確：係數及有效位數與題設相符。",
+      "誤將數字除以 37。",
+      "比正確值多一個十倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WHO：住宅氡參考值與適用範圍",
+        "url": "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/gho-phe-radon-database-reference-level-for-dwellings-bq-m3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1962",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1962,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "資料彙整將某點分為兩個等條件的有效時段：30 日平均 90 Bq/m³，60 日平均 150 Bq/m³。只問兩期間按天數合為 90 日的平均。",
+    "options": [
+      "120 Bq/m³",
+      "150 Bq/m³",
+      "130 Bq/m³",
+      "240 Bq/m³"
+    ],
+    "answer": 2,
+    "solution": "第二段持續時間是第一段兩倍，不宜直接對兩個平均數再作等權平均。把兩段的濃度日數相加，再除以總天數： (30×90＋60×150)÷90＝130 Bq/m³。",
+    "explanation": "第二段持續時間是第一段兩倍，不宜直接對兩個平均數再作等權平均。把兩段的濃度日數相加，再除以總天數： (30×90＋60×150)÷90＝130 Bq/m³。",
+    "optionExplanations": [
+      "是把兩時段錯當等長。",
+      "僅引用長的一段，忽略前 30 日。",
+      "正確：依時間權重得 130 Bq/m³。",
+      "將兩個濃度相加並不構成平均。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WHO：住宅氡參考值與適用範圍",
+        "url": "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/gho-phe-radon-database-reference-level-for-dwellings-bq-m3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1963",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1963,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "基礎細部有一層連通的乾淨粒料，上方另有連續遮氣膜。繪圖人員想用一項足夠厚的粒料取代遮氣膜。兩層的機能如何理解？",
+    "options": [
+      "兩者都靠增加材料重量降低氣體透過",
+      "粒料是樓板排氣層，膜只為裝修找平",
+      "遮氣膜主要使板下土氣進入室內後稀釋",
+      "粒料提供板下氣體通至排氣系統的路徑，膜限制氣體直接進入室內"
+    ],
+    "answer": 3,
+    "solution": "透氣粒料和遮氣膜面對不同的氣流方向；前者有利板下壓力或氣流連通，後者減少氣體跨樓板進入室內。粒料厚度再大也不能單憑這一點取代應有的連續遮氣層。",
+    "explanation": "透氣粒料和遮氣膜面對不同的氣流方向；前者有利板下壓力或氣流連通，後者減少氣體跨樓板進入室內。粒料厚度再大也不能單憑這一點取代應有的連續遮氣層。",
+    "optionExplanations": [
+      "重量不是兩者設置的主要原因。",
+      "膜不是室內飾面找平層。",
+      "遮氣是限制進入，不是先讓它進入。",
+      "正確：一層利於板下導流，另一層限制向室內滲入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：Radon-Resistant Construction Basics and Techniques",
+        "url": "https://www.epa.gov/radon/radon-resistant-construction-basics-and-techniques"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1964",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1964,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "既有住宅的集水坑另經專業評估擬接入一套土氣抽排設計。設備更換後要驗收坑體介面。哪一項最符合雙重機能的原則？",
+    "options": [
+      "同時驗證排水排泵能工作及集水坑遮氣完整",
+      "優先封死排水泵出口，避免空氣進出",
+      "讓集水坑永久敞開，以便目視水位",
+      "只量井蓋厚度，不核對電纜穿越和維護需求"
+    ],
+    "answer": 0,
+    "solution": "一個既有集水坑若納入專業規劃的土氣抽排系統，需保持原有集水與抽水功能，還要避免井口及介面變成通往入住區的漏氣路徑。兩種機能須各自做驗收，並保留檢修能力。",
+    "explanation": "一個既有集水坑若納入專業規劃的土氣抽排系統，需保持原有集水與抽水功能，還要避免井口及介面變成通往入住區的漏氣路徑。兩種機能須各自做驗收，並保留檢修能力。",
+    "optionExplanations": [
+      "正確：雙重用途不能犧牲其中任一功能。",
+      "原本的排水用途仍要維持。",
+      "敞開會破壞題設的隔氣目的。",
+      "井蓋厚度不是連續性或操作功能的充分證明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：Consumer’s Guide to Radon Reduction",
+        "url": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1965",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1965,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "阻氡設計的立管由板下引出。有人想在閣樓把末端終止於通風百葉內側，不再穿出屋頂。就 EPA 住宅示例的原理，何者較適當？",
+    "options": [
+      "閣樓只要未納入住區即可任意排入",
+      "應核對原核准的室外安全排放端點，不讓管內土氣排入室內空間",
+      "只要有百葉，排放端點就與原圖完全等效",
+      "將氡管改接空調回風可均勻稀釋"
+    ],
+    "answer": 1,
+    "solution": "阻氡立管是將板下氣體引到室外，而不是移到另一個建築內部空間。閣樓通風不能當成直接、安全的室外排放證據，也可能有和室內連通的路徑。",
+    "explanation": "阻氡立管是將板下氣體引到室外，而不是移到另一個建築內部空間。閣樓通風不能當成直接、安全的室外排放證據，也可能有和室內連通的路徑。",
+    "optionExplanations": [
+      "非主要住區不能免除排放端的要求。",
+      "正確：需按原核准的外部排放配置與相關細部查核。",
+      "百葉不是等同於密閉立管排出建築外。",
+      "空調回風可能把來源送回占用區。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：Radon-Resistant Construction Basics and Techniques",
+        "url": "https://www.epa.gov/radon/radon-resistant-construction-basics-and-techniques"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1966",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1966,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "圖說將雙區接地基礎下的導氣層畫成連通，但實際有一條連續基礎梁阻斷粒料，只有一區有排氣點。要判斷另一區是否同樣受到保護，優先看什麼？",
+    "options": [
+      "只看基礎梁混凝土強度",
+      "只查共用空調啟動時間",
+      "確認兩區板下導氣與壓力作用是否能跨過阻隔，不以圖面連通當證據",
+      "以已接排氣的一區測量結果除以二"
+    ],
+    "answer": 2,
+    "solution": "板下抽排的壓力作用依賴實際連通；基礎梁可能分隔不同的導氣區。看見一端排氣不代表另一端受到同一作用，應依適用的查驗方法確認跨區傳遞及配置。",
+    "explanation": "板下抽排的壓力作用依賴實際連通；基礎梁可能分隔不同的導氣區。看見一端排氣不代表另一端受到同一作用，應依適用的查驗方法確認跨區傳遞及配置。",
+    "optionExplanations": [
+      "混凝土強度不是板下氣流連通證據。",
+      "室內空調啟動不證明板下區之間連通。",
+      "正確：要辨認分隔的氣流區域再評估排氣服務範圍。",
+      "不能由分割算式推得實際濃度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：Consumer’s Guide to Radon Reduction",
+        "url": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1967",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1967,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "既有住宅的被動排氣立管擬保留未來加裝風機的選項。圖說預留可用電力與檢修位置。這項預留的用途何者正確？",
+    "options": [
+      "只要有電源，原被動系統就已成為主動系統",
+      "可以不做任何初期量測",
+      "可將地坪遮氣層改成開孔板材",
+      "後續如量測證據與專業設計顯示有需要，可方便增設主動設備"
+    ],
+    "answer": 3,
+    "solution": "電力與可維修位置是未來加裝風機的預備介面，不代表風機已裝或性能確立。是否需要主動化應依有效量測與適用指引決定，現有穿孔封阻及初期驗證仍需完成。",
+    "explanation": "電力與可維修位置是未來加裝風機的預備介面，不代表風機已裝或性能確立。是否需要主動化應依有效量測與適用指引決定，現有穿孔封阻及初期驗證仍需完成。",
+    "optionExplanations": [
+      "有插座不等於已供主動抽排。",
+      "預留不能取代入住工況的量測。",
+      "遮氣層仍應維持設計的防氣機能。",
+      "正確：保留可依證據進行升級的建築接口。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：Radon-Resistant Construction Basics and Techniques",
+        "url": "https://www.epa.gov/radon/radon-resistant-construction-basics-and-techniques"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1968",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1968,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "紀錄的主動系統警示表有兩個讀數：啟用前差壓 0 Pa、啟用後差壓 45 Pa。設施管理員擬填「室內氡濃度降了 45 Bq/m³」。何者恰當？",
+    "options": [
+      "壓差只能提供運轉或流路證據，濃度仍須量測",
+      "Pa 可直接和 Bq/m³ 一比一交換",
+      "啟用後固定加 45 即可作濃度改善量",
+      "只有噪音可以顯示設備是否有運轉"
+    ],
+    "answer": 0,
+    "solution": "Pa 是單位面積受力所表示的壓差，Bq/m³ 則為放射性活度濃度。差壓可以幫助追蹤運轉狀態，但無法單獨轉成室內濃度，也不能據此核定實際的改善幅度。",
+    "explanation": "Pa 是單位面積受力所表示的壓差，Bq/m³ 則為放射性活度濃度。差壓可以幫助追蹤運轉狀態，但無法單獨轉成室內濃度，也不能據此核定實際的改善幅度。",
+    "optionExplanations": [
+      "正確：運轉與污染濃度是不同層級的驗證。",
+      "物理維度不同，無此直接換算。",
+      "不能把壓差數字照抄到濃度欄。",
+      "除了噪音，差壓或設備訊號亦能查運轉。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：Consumer’s Guide to Radon Reduction",
+        "url": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1969",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1969,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "竣工氡量測資料的兩個同位置裝置，一個用規定日期回收，另一個提前取走且不符合指定布放時長。彙整時應如何做？",
+    "options": [
+      "把兩筆視為同等可靠，直接取平均",
+      "未達方法時長的資料另註偏離，不用無條件平均",
+      "用裝置顏色決定採哪筆",
+      "數值較低的報告一律視作有效"
+    ],
+    "answer": 1,
+    "solution": "裝置依方法規定的布放時間取得可判讀數值。不足時並不能直接靠另一筆資料補足，應依測試方法註記原始資料的有效性，只有依規定可用的資料才能進入比較。",
+    "explanation": "裝置依方法規定的布放時間取得可判讀數值。不足時並不能直接靠另一筆資料補足，應依測試方法註記原始資料的有效性，只有依規定可用的資料才能進入比較。",
+    "optionExplanations": [
+      "不能用平均使不符合程序的報告變有效。",
+      "正確：應先確定每筆的測試有效性。",
+      "顏色與取樣時間無關。",
+      "濃度高低不是判定方法有效性的標準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：Home Buyer’s and Seller’s Guide to Radon",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1019REH.TXT"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1970",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1970,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "一處住宅地下室增設大風量單向排風，未增加有設計的補風。關於單靠排風可能使室內氡降低的說法，應如何驗證？",
+    "options": [
+      "排風必會等量降低氡，不需實測",
+      "排風只關係室內溫度，對壓力與濃度無影響",
+      "同時考量稀釋與室內負壓可能帶入更多土氣，按實際運轉量測",
+      "有排風即等同板下獨立抽排"
+    ],
+    "answer": 2,
+    "solution": "額外換氣可能有稀釋作用，但室內缺少補風時也可能形成負壓，把更多土氣拉進樓板縫隙。淨效應受建物和運轉條件影響，不應以風機額定風量直接判定濃度變化。",
+    "explanation": "額外換氣可能有稀釋作用，但室內缺少補風時也可能形成負壓，把更多土氣拉進樓板縫隙。淨效應受建物和運轉條件影響，不應以風機額定風量直接判定濃度變化。",
+    "optionExplanations": [
+      "忽略新增土氣滲入的可能。",
+      "排風會改變室內外壓力關係。",
+      "正確：需用實際工況查稀釋與壓力效果。",
+      "抽室內空氣與板下抽排不是同一流路。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：Consumer’s Guide to Radon Reduction",
+        "url": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1971",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1971,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "新建案有阻隔土氣的防護層和被動通氣預備。驗收報告只有施工照片，沒有占用工況濃度。何者是照片能證明的範圍？",
+    "options": [
+      "保證全年濃度最高值",
+      "保證無需後續測試",
+      "只讀照片便可判定健康影響",
+      "可證部分構造細節已做，不能代替實際濃度查驗"
+    ],
+    "answer": 3,
+    "solution": "構造照片有利追查材料與施工是否依圖，但無法反映完成後的通風、氣壓、不可見滲漏及土壤出氣。施工查驗和入住條件的性能量測應分開記錄。",
+    "explanation": "構造照片有利追查材料與施工是否依圖，但無法反映完成後的通風、氣壓、不可見滲漏及土壤出氣。施工查驗和入住條件的性能量測應分開記錄。",
+    "optionExplanations": [
+      "照片不含任何全年濃度時間序列。",
+      "有防護構造也仍需確認濃度。",
+      "影響評估不能由構造照片單獨推得。",
+      "正確：證據支持構造，不能延伸為濃度保證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：Radon-Resistant Construction Basics and Techniques",
+        "url": "https://www.epa.gov/radon/radon-resistant-construction-basics-and-techniques"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1972",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1972,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "同一住宅兩個量測結果分別來自改善前的冬季與改善後的夏季，而且門窗操作方式也不同。要用此評估改善措施本身，何者較合適？",
+    "options": [
+      "把數值差全部歸因於措施",
+      "紀錄並控制可比較的時段與工況，排除季節及操作差異後再評估",
+      "把濃度較高的一筆一律刪除",
+      "將兩次不同房間的結果平均即可證明成效"
+    ],
+    "answer": 1,
+    "solution": "這是前後比較，但季節與操作也同時改變。即使數值有變，仍須核對一致的取樣位置、時間條件及實際使用方式，才能把資料合理地用於評估改善措施。",
+    "explanation": "這是前後比較，但季節與操作也同時改變。即使數值有變，仍須核對一致的取樣位置、時間條件及實際使用方式，才能把資料合理地用於評估改善措施。",
+    "optionExplanations": [
+      "多項原因均改變，不能直接做單因子歸因。",
+      "正確：提高前後測試可比較性再作解讀。",
+      "刪除高值沒有改善方法。",
+      "不同房間可能存在空間分布差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：Home Buyer’s and Seller’s Guide to Radon",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1019REH.TXT"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1973",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1973,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "題目給的是美國 EPA 住宅行動水準資料，設計者擬把它直接抄成跨國辦公室的法定上限。應怎麼做？",
+    "options": [
+      "確認使用類型、管轄地與規範性質，再分別引用，不把住宅指引冒稱法定通則",
+      "只要使用相同濃度單位就適用全球",
+      "住宅指引一定等於所有辦公室的法規",
+      "更換單位後便可稱為臺灣法定值"
+    ],
+    "answer": 0,
+    "solution": "指引的用途與適用場所取決於發布機構和各地規定。美國住宅的行動水準不能在未查法源及用途前，變成全球工作場所或臺灣的法定上限。換算單位不改變法源。",
+    "explanation": "指引的用途與適用場所取決於發布機構和各地規定。美國住宅的行動水準不能在未查法源及用途前，變成全球工作場所或臺灣的法定上限。換算單位不改變法源。",
+    "optionExplanations": [
+      "正確：先區分參考值、行動水準和當地法定要求。",
+      "相同單位不表示管轄和適用對象相同。",
+      "住宅及工作場所須按各自來源。",
+      "單位轉換無法賦予法定效力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WHO：住宅氡參考值與適用範圍",
+        "url": "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/gho-phe-radon-database-reference-level-for-dwellings-bq-m3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1974",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1974,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "教學案例在同類工況下改善前 200 Bq/m³，改善後 140 Bq/m³。題目只問相對於改善前的降低率，不評估是否達標。答案為何？",
+    "options": [
+      "70%",
+      "42.9%",
+      "30%",
+      "60%"
+    ],
+    "answer": 2,
+    "solution": "改善前濃度為基準，兩次差值是 60 Bq/m³。以 60÷200 得 0.30，為 30% 的降低率。改善後現值是原值的 70%，是剩餘比例，不是降低率。",
+    "explanation": "改善前濃度為基準，兩次差值是 60 Bq/m³。以 60÷200 得 0.30，為 30% 的降低率。改善後現值是原值的 70%，是剩餘比例，不是降低率。",
+    "optionExplanations": [
+      "是目前值占原始值的比率。",
+      "把改善後濃度當成分母。",
+      "正確：以改善前基準作分母，得降低 30%。",
+      "60 是濃度差值的數字，不是百分比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：Consumer’s Guide to Radon Reduction",
+        "url": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1975",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1975,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氡與建築查驗",
+    "question": "管理者後續要整修地坪並增加給排水穿孔。原有主動抽排設備指示正常，且上一次測試也符合專案目標。下一階段最合理的核對是什麼？",
+    "options": [
+      "只換新標籤，無須追查工程介面",
+      "沿用整修前濃度，因風機沒有變",
+      "為了避免施工誤判延後補回密封",
+      "完成核定的穿孔處理並重新確認系統及濃度"
+    ],
+    "answer": 3,
+    "solution": "大型改造會改變地坪的氣密與空間使用，舊報告只證明先前測試的條件。工程後應恢復防護細部並按適用方法確認系統及濃度，不能因風機沒有更換就假定保護效果不變。",
+    "explanation": "大型改造會改變地坪的氣密與空間使用，舊報告只證明先前測試的條件。工程後應恢復防護細部並按適用方法確認系統及濃度，不能因風機沒有更換就假定保護效果不變。",
+    "optionExplanations": [
+      "標籤不能維持導流層和遮氣層機能。",
+      "新增氣流路徑可能使舊數字不具代表性。",
+      "未還原的穿孔不是可接受的最終狀態。",
+      "正確：工程後應有構造及量測兩種驗證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：Consumer’s Guide to Radon Reduction",
+        "url": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2314",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2314,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "事務所先確認臺中市普通道路挖掘業務處理機關：自治條例指定主管機關為誰？",
+    "options": [
+      "臺中市政府建設局",
+      "臺中市所有地政事務所",
+      "施工所在地的里辦公處",
+      "承辦建築許可的民間事務所"
+    ],
+    "answer": 0,
+    "solution": "第2條指定臺中市政府建設局為主管機關，並可視區域與道路特性將列舉權限委任所屬機關或委由區公所執行。法定主管機關與受委執行單位要區分，不能以現地聯絡窗口直接代替。",
+    "explanation": "第2條指定臺中市政府建設局為主管機關，並可視區域與道路特性將列舉權限委任所屬機關或委由區公所執行。法定主管機關與受委執行單位要區分，不能以現地聯絡窗口直接代替。",
+    "optionExplanations": [
+      "正確：建設局是條文明定主管機關",
+      "地政事務所非此業務的主管機關",
+      "里辦公處可受施工通知，非主管機關",
+      "民間設計單位不具主管地位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 2 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2315",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2315,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "某市政配合工程已納入管線埋設人年度規劃，且無需即刻處理的現地故障。只問依法應按何類挖掘辦理？",
+    "options": [
+      "道路挖掘無法定分類",
+      "計畫性挖掘",
+      "必然緊急性挖掘",
+      "一律一般性挖掘"
+    ],
+    "answer": 1,
+    "solution": "第3條以依發展計畫或年度規劃籌辦的專案工程界定計畫性挖掘，緊急性挖掘另有臨時重大損壞等條件，一般性是前兩類以外的情形。題目明示年度專案，且排除此種緊急事實。",
+    "explanation": "第3條以依發展計畫或年度規劃籌辦的專案工程界定計畫性挖掘，緊急性挖掘另有臨時重大損壞等條件，一般性是前兩類以外的情形。題目明示年度專案，且排除此種緊急事實。",
+    "optionExplanations": [
+      "自治條例明分三種",
+      "正確：符合年度規劃及專案特質",
+      "沒有題設緊急事由",
+      "該類是前兩類以外的案件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 3 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2316",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2316,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "臺中市計畫性工程須配合公共建設辦理普通管線遷移。是否一定要和公共工程完全分開提出挖掘申請？",
+    "options": [
+      "必須先完工再一律補辦",
+      "申請可由鄰地住戶書面同意取代",
+      "得併同該公共建設工程提出申請，仍須依法取得許可",
+      "只要配合公共建設即當然免許可"
+    ],
+    "answer": 2,
+    "solution": "第6條以利用管理系統申請並獲許可為施工前原則，配合公共建設遷埋管線則可併同該工程提出申請。合併是送件形式的彈性，不會因工程主辦者是公部門而解除許可。",
+    "explanation": "第6條以利用管理系統申請並獲許可為施工前原則，配合公共建設遷埋管線則可併同該工程提出申請。合併是送件形式的彈性，不會因工程主辦者是公部門而解除許可。",
+    "optionExplanations": [
+      "普通計畫工程沒有一概事後申請",
+      "住戶同意不能取代主管機關許可",
+      "正確：同時掌握併案與許可兩層",
+      "併同申請不代表免許可"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 6 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2317",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2317,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "臺中市非緊急挖掘的申請範圍恰跨兩條道路，申請者準備只有一份總進度，無分段安排。哪項資料及執行方式需補足？",
+    "options": [
+      "兩條道路不符合，至少三條才分段",
+      "只須增加全案施工預算表",
+      "以口頭分區說明即可而無須按進度辦理",
+      "擬訂分期分段施工方案及分段進度，並按進度分期分段做"
+    ],
+    "answer": 3,
+    "solution": "第6條對跨兩條道路以上或長度超過一街廓的挖掘，要求分期分段方案和分段進度，施工也須照該安排。跨兩條就達條文門檻，不必同時超過一街廓，兩要件是擇一。",
+    "explanation": "第6條對跨兩條道路以上或長度超過一街廓的挖掘，要求分期分段方案和分段進度，施工也須照該安排。跨兩條就達條文門檻，不必同時超過一街廓，兩要件是擇一。",
+    "optionExplanations": [
+      "兩條道路以上包含相等",
+      "預算表不是分段方案及進度",
+      "應依進度落實分段",
+      "正確：符合跨路門檻及兩種文件要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 6 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2318",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2318,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "某團隊準備臺中市下一年度的計畫性道路挖掘，建設局未另定期限。依第8條，應何時以管理系統提出年度計畫？",
+    "options": [
+      "前一年11月30日前",
+      "當年一月底以前",
+      "工程開工後三個工作天",
+      "任一年12月31日之後都可"
+    ],
+    "answer": 0,
+    "solution": "第8條要求計畫性挖掘以管理系統附工程概要、施工位置及其他文件，在前一年十一月三十日前或建設局另定期限提出。題目排除另訂期限，因此不能套用緊急個案的補辦期程。",
+    "explanation": "第8條要求計畫性挖掘以管理系統附工程概要、施工位置及其他文件，在前一年十一月三十日前或建設局另定期限提出。題目排除另訂期限，因此不能套用緊急個案的補辦期程。",
+    "optionExplanations": [
+      "正確：是無另定期限時的規定",
+      "不是計畫性挖掘的本條期限",
+      "三工作天來自不同情境",
+      "逾期不再受理，非全年任選"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 8 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2319",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2319,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "臺中市有四件普通挖掘申請，各已許可且均不適用免收許可費；不計修復費及養護費。挖掘許可費總額多少？",
+    "options": [
+      "2,400元",
+      "1,200元",
+      "300元",
+      "600元"
+    ],
+    "answer": 1,
+    "solution": "第9條許可費係每一申請案件新臺幣300元，費用原則須逐案繳納。四件各按一案計，即4×300＝1,200元；修復與養護是另項費用，不用道路面積決定本題許可費。",
+    "explanation": "第9條許可費係每一申請案件新臺幣300元，費用原則須逐案繳納。四件各按一案計，即4×300＝1,200元；修復與養護是另項費用，不用道路面積決定本題許可費。",
+    "optionExplanations": [
+      "函列的每案基準不是600元",
+      "正確：按四件各300元相加",
+      "誤把多案只當一案",
+      "僅算了兩案"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 9 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2320",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2320,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "某挖掘案未採自行修復，完工按實作面積核算修復費25,000元，無加倍費用。單問道路養護費是多少？",
+    "options": [
+      "25,000元",
+      "30,000元",
+      "5,000元",
+      "20,000元"
+    ],
+    "answer": 2,
+    "solution": "第10條道路養護費按一般核定修復費加收百分之二十計算，無加倍費時用25,000×0.20＝5,000元。30,000元是修復費和養護費相加的結果，而不是本題單問的一個費目。",
+    "explanation": "第10條道路養護費按一般核定修復費加收百分之二十計算，無加倍費時用25,000×0.20＝5,000元。30,000元是修復費和養護費相加的結果，而不是本題單問的一個費目。",
+    "optionExplanations": [
+      "把計費基準誤當養護費",
+      "這是兩種費用的合計",
+      "正確：按修復費20％算得",
+      "不是取修復費80％"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 10 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2321",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2321,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "某案經建設局依第10條許可自行刨除修復道路。依該條例外，哪兩項費用得免繳？",
+    "options": [
+      "許可費及全案所有監造費",
+      "許可費及全部後續保固責任",
+      "一切與道路有關的公私支出",
+      "修復費及道路養護費"
+    ],
+    "answer": 3,
+    "solution": "第10條讓經建設局許可自行刨除修復的案件得免修復費及道路養護費。兩個費目與第9條的許可費各有依據，免繳這兩項也不表示履約、道路品質或對外損害責任當然消滅。",
+    "explanation": "第10條讓經建設局許可自行刨除修復的案件得免修復費及道路養護費。兩個費目與第9條的許可費各有依據，免繳這兩項也不表示履約、道路品質或對外損害責任當然消滅。",
+    "optionExplanations": [
+      "許可費及監造費非本項免收",
+      "保固是責任而非本項費目",
+      "不能把列舉例外擴及其他費用",
+      "正確：是本條明列例外的兩個費目"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 10 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2322",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2322,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "臺中市公共道路工程報表顯示已收修復費與道路養護費。第12條指定這兩項收入應在哪一種基金架構管理？",
+    "options": [
+      "臺中市管線工程統一挖補作業基金",
+      "廠商自有工程周轉基金",
+      "一般建管執照費存款帳戶",
+      "各區公所的私人代收帳戶"
+    ],
+    "answer": 0,
+    "solution": "第12條指定修復費及道路養護費由臺中市管線工程統一挖補作業基金管理，接續第13條管制用途。費用由建設局核算並不代表可由個別承攬商或不相干行政專戶任意管理。",
+    "explanation": "第12條指定修復費及道路養護費由臺中市管線工程統一挖補作業基金管理，接續第13條管制用途。費用由建設局核算並不代表可由個別承攬商或不相干行政專戶任意管理。",
+    "optionExplanations": [
+      "正確：名稱及費目與法條吻合",
+      "廠商基金非市府指定基金",
+      "建照費屬不同事項",
+      "非交區公所私帳管理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 12 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2323",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2323,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "主管機關檢核道路挖掘修復費與養護費的支用計畫。下列何項明列可支用？",
+    "options": [
+      "營造商個人投資部位虧損",
+      "市內道路封層和查驗工程",
+      "私人室內家具汰換",
+      "與道路無關的私人買地交易"
+    ],
+    "answer": 1,
+    "solution": "第13條把此類費用用途連結道路路面修復、刨除翻修、封層與查驗，以及其他道路和附屬設施維管。支出須能指出與道路及交通安全維護的關聯，並非可任意補貼私人開發成本。",
+    "explanation": "第13條把此類費用用途連結道路路面修復、刨除翻修、封層與查驗，以及其他道路和附屬設施維管。支出須能指出與道路及交通安全維護的關聯，並非可任意補貼私人開發成本。",
+    "optionExplanations": [
+      "個人投資與用途規範無關",
+      "正確：市內道路封層與查驗屬法定列項",
+      "私人家具無道路維護目的",
+      "私人買地非修復養護"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 13 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2324",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2324,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "臺中市一段普通瀝青道路只是全幅刨封，未新建或拓寬，已重新開放公眾通行8個月，題設沒有其他例外。依第14條現在是否仍處禁止挖掘期？",
+    "options": [
+      "否，任何道路開放後立即不受限制",
+      "是，以承攬商請款日起算三年",
+      "是，重新開放公眾通行起一年內禁止",
+      "否，全幅刨封只管三個月"
+    ],
+    "answer": 2,
+    "solution": "第14條將新建或拓寬的三年、全幅刨封的一年分開，皆從開放公眾通行日起算。題目僅全幅刨封，八個月尚未達一年；施工契約的請款日不是本條的計時事件。",
+    "explanation": "第14條將新建或拓寬的三年、全幅刨封的一年分開，皆從開放公眾通行日起算。題目僅全幅刨封，八個月尚未達一年；施工契約的請款日不是本條的計時事件。",
+    "optionExplanations": [
+      "開放日是起算，不是停止管制",
+      "三年屬另一類且起點也錯",
+      "正確：八個月仍在全幅刨封一年內",
+      "期限不是三個月"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 14 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2325",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2325,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "市府的公共工程主辦機關剛完成一段普通道路拓寬。第15條有關工程資訊的行政義務為何？",
+    "options": [
+      "只保留在自己的工務日報，不公開",
+      "等到下次有人申挖後才首次建檔",
+      "法定資訊由承造人私人平台代為永久保管",
+      "將資訊登錄管理系統並主動公開"
+    ],
+    "answer": 3,
+    "solution": "第15條對新闢、拓寬及全幅刨封的資訊，要求公共工程主辦機關登錄於管理系統，並主動公開。用途是使規劃與行政審查有可核對的道路狀態資訊，非僅散存在個別工程日報。",
+    "explanation": "第15條對新闢、拓寬及全幅刨封的資訊，要求公共工程主辦機關登錄於管理系統，並主動公開。用途是使規劃與行政審查有可核對的道路狀態資訊，非僅散存在個別工程日報。",
+    "optionExplanations": [
+      "內部留存不能代替主動公開",
+      "不能以收到下一件申請才建立為前提",
+      "管理系統依法指定，非廠商私平台",
+      "正確：正確辨別建檔與公開的責任"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 15 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2326",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2326,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "一件合法臺中市道路挖掘工期內無法完工，距許可屆滿尚有五日，且之前未申請展期。依第16條應如何提出？",
+    "options": [
+      "屆滿前經管理系統敘理由與上傳證明，申請展期，以一次為限",
+      "期限屆滿後再口頭告知即可",
+      "可由監造自行更改期限無須申請",
+      "只要未完工即可自動無限展延"
+    ],
+    "answer": 0,
+    "solution": "第16條要求因故未能在許可期限內施工或完工者，在期限屆滿前於管理系統說明原因並上傳相關證據，向建設局申請展期或註銷，以一次為限。工程有理由遲延不意味效力自動延長。",
+    "explanation": "第16條要求因故未能在許可期限內施工或完工者，在期限屆滿前於管理系統說明原因並上傳相關證據，向建設局申請展期或註銷，以一次為限。工程有理由遲延不意味效力自動延長。",
+    "optionExplanations": [
+      "正確：期限、方式及次數皆合乎條文",
+      "已逾期限且口頭不符一般作法",
+      "監造不能逕改主管機關許可",
+      "本條有申請程序且限一次"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 16 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2327",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2327,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "開工後每天有進場與撤場紀錄。臺中市第16條對申挖人的施工動態通報頻率有何要求？",
+    "options": [
+      "工程完工再統計，不須現場期間通報",
+      "每日進場前與撤場收工後分別登錄",
+      "每月只報一次總進度",
+      "只在第一天進場後報一次"
+    ],
+    "answer": 1,
+    "solution": "第16條先要求開工前通知有關里辦公處並公告施工路段，另外施工期間每日於進場前和撤場收工後分別辦理動態登錄。前置公告與逐日通報是不同的法定安排，不能用最終竣工資料替代。",
+    "explanation": "第16條先要求開工前通知有關里辦公處並公告施工路段，另外施工期間每日於進場前和撤場收工後分別辦理動態登錄。前置公告與逐日通報是不同的法定安排，不能用最終竣工資料替代。",
+    "optionExplanations": [
+      "竣工不是動態通報的替代方式",
+      "正確：兩個每日節點皆正確",
+      "月報不符逐日要求",
+      "不是只做一次且應進場前辦理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 16 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2328",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2328,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "建設局在臺中市普通道路挖掘完工後的保固期派員查驗。廠商以已完工為理由拒絕後續品質稽查，何者正確？",
+    "options": [
+      "須改由相鄰業主自行認定缺失",
+      "因保固未完，任何修復都不得查核",
+      "保固期仍可現場稽查，發現缺失可通知限期改善",
+      "稽查權限一律施工完畢即終止"
+    ],
+    "answer": 2,
+    "solution": "第19條將施工期間與保固期間都納入建設局得派員現場稽查的範圍。主管機關發現缺失應通知限期改善，屆期仍不改善另有停工及回復原狀等處理權限，非完工便停止監督。",
+    "explanation": "第19條將施工期間與保固期間都納入建設局得派員現場稽查的範圍。主管機關發現缺失應通知限期改善，屆期仍不改善另有停工及回復原狀等處理權限，非完工便停止監督。",
+    "optionExplanations": [
+      "相鄰人不能取代行政稽查",
+      "保固期正是條文列及時段",
+      "正確：保固期與限期改正均在規定範圍",
+      "完工不代表稽查權終止"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 19 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2329",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2329,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "已取得臺中市道路挖掘許可的團隊，因施工造成第三人財產損害。經辦認為市府發照便免責。依第20條正確觀念是什麼？",
+    "options": [
+      "有許可即對所有第三人免責",
+      "合法許可會把責任全部轉給里辦公處",
+      "只須退還許可費即同時清償第三人損害",
+      "許可只授予道路挖掘的資格，損害仍依情形依法負責"
+    ],
+    "answer": 3,
+    "solution": "第20條明示挖掘許可的效果限於道路挖掘本身，不會免除施工或保固中造成生命、身體或財產損害的責任。應依具體情況依法處理，不能把行政許可等同民事或其他法律的免責。",
+    "explanation": "第20條明示挖掘許可的效果限於道路挖掘本身，不會免除施工或保固中造成生命、身體或財產損害的責任。應依具體情況依法處理，不能把行政許可等同民事或其他法律的免責。",
+    "optionExplanations": [
+      "無全面免責規定",
+      "里辦公處不是自動承接責任者",
+      "行政規費與第三人損害不同",
+      "正確：許可與事後責任必須分開"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 20 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2330",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2330,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "臺中市普通挖掘工程施工中需要安排廢料去向。依第23條，刨除的瀝青混凝土及挖掘廢棄物如何處理？",
+    "options": [
+      "即運至合法堆置處理場",
+      "放在相鄰無人空地即可",
+      "直接掩埋回新路面下",
+      "以領有挖掘許可主張廢料不再受管理"
+    ],
+    "answer": 0,
+    "solution": "第23條對挖掘產生的土石、刨除後瀝青混凝土及廢棄物，要求管線埋設人立即運往合法堆置處理場。挖掘是在道路上的施工允許，並不包含任意暫放、埋設或處置廢料的授權。",
+    "explanation": "第23條對挖掘產生的土石、刨除後瀝青混凝土及廢棄物，要求管線埋設人立即運往合法堆置處理場。挖掘是在道路上的施工允許，並不包含任意暫放、埋設或處置廢料的授權。",
+    "optionExplanations": [
+      "正確：正確辨明廢料去向的法定要求",
+      "未經合法處理的空地不合規",
+      "路基不等同合法堆置場",
+      "挖掘許可不同於廢料處理資格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 23 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2331",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2331,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "臺中市道路挖掘以砂石級配料回填，抽驗相對壓實度94.8％，題設該百分數可直接比較、不另進位。只考第23條是否符合？",
+    "options": [
+      "無法比較，法規完全沒有壓實度標準",
+      "未達下限，差0.2個百分點",
+      "達標，因標準是90％",
+      "達標，因只要距離95％不足1％即可"
+    ],
+    "answer": 1,
+    "solution": "第23條對砂石級配料分層壓實的相對壓實度設百分之九十五以上。就題給可直接比較的94.8％，與95.0％間差0.2個百分點，尚未達下限，不因差距小就判定合格。",
+    "explanation": "第23條對砂石級配料分層壓實的相對壓實度設百分之九十五以上。就題給可直接比較的94.8％，與95.0％間差0.2個百分點，尚未達下限，不因差距小就判定合格。",
+    "optionExplanations": [
+      "本條確有量化壓實標準",
+      "正確：95.0−94.8＝0.2個百分點",
+      "條文下限為95％而非90％",
+      "本條無題述容許差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 23 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2332",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2332,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "臺中市某瀝青混凝土道路恰寬6.0公尺，普通挖掘案按第24條第1項第1款修復，不考其他條件。應採何者？",
+    "options": [
+      "必須超過6公尺才需道路全寬",
+      "只補深5毫米的表層即可",
+      "道路全寬銑刨重鋪5公分厚面層",
+      "只修挖掘溝寬，5公分厚"
+    ],
+    "answer": 2,
+    "solution": "第24條將寬度六公尺含以下的瀝青混凝土道路列為道路全寬重鋪五公分面層。題設為6.0公尺，仍在第一款；超過六公尺才改看挖掘範圍內的車道全寬等其他條件。",
+    "explanation": "第24條將寬度六公尺含以下的瀝青混凝土道路列為道路全寬重鋪五公分面層。題設為6.0公尺，仍在第一款；超過六公尺才改看挖掘範圍內的車道全寬等其他條件。",
+    "optionExplanations": [
+      "判斷門檻方向顛倒",
+      "5公分等於50毫米而非5毫米",
+      "正確：邊界值和重鋪厚度均正確",
+      "道路全寬不等同溝寬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 24 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2333",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2333,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "團隊提出以不同材料重鋪普通道路面層，檢測顯示品質較原材料優。依第24條需要什麼條件才可不以同材質為限？",
+    "options": [
+      "只要價格較便宜",
+      "有較優品質即可自行決定無須許可",
+      "只需換顏色並由承造人同意",
+      "經建設局許可且新材料品質優於原材料"
+    ],
+    "answer": 3,
+    "solution": "第24條的面層材質原則是使用與原路面相同材料，例外須經建設局許可，且替代材料品質優於原材料。題設只有證明品質，還不是核准；造價或顏色不能單獨滿足雙重條件。",
+    "explanation": "第24條的面層材質原則是使用與原路面相同材料，例外須經建設局許可，且替代材料品質優於原材料。題設只有證明品質，還不是核准；造價或顏色不能單獨滿足雙重條件。",
+    "optionExplanations": [
+      "價格不是法定例外",
+      "漏掉主管機關許可",
+      "施工者自身同意不等於建設局許可",
+      "正確：兩條件是累積要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 24 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2334",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2334,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "臺中市道路挖掘完成且今日開始開放公眾通行。依第25條第一項，申報竣工與報請審查的兩個時點如何安排？",
+    "options": [
+      "開放後七日內申報、申報完成後三十日內上傳文件報審",
+      "開放後三十日內才首次申報，文件不用上傳",
+      "申報與文件一概應在道路開放前七日完成",
+      "等保固期滿再申報及報審"
+    ],
+    "answer": 0,
+    "solution": "第25條第1項在挖掘完成且開放公眾通行後，先要求七日內於管理系統申報竣工；從申報完成後起算三十日內，再填報上傳所規範文件報建設局審查。不能混用起點。",
+    "explanation": "第25條第1項在挖掘完成且開放公眾通行後，先要求七日內於管理系統申報竣工；從申報完成後起算三十日內，再填報上傳所規範文件報建設局審查。不能混用起點。",
+    "optionExplanations": [
+      "正確：兩段期限及各自起算時點正確",
+      "延後首階段且漏報審",
+      "本條以開放後為首段起點",
+      "保固期滿不是申報起點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 25 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2335",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2335,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "臺中市普通道路挖掘修復剛完工，團隊為業主準備道路保固台帳。依第26條，挖掘修復與路面修復的條例保固期多久？",
+    "options": [
+      "路面修復後一律沒有保固",
+      "修復完工後三年",
+      "首次領取道路許可後七日",
+      "初次申請資料送件日起一年"
+    ],
+    "answer": 1,
+    "solution": "第26條明定挖掘修復及路面修復於修復完工後均由管線埋設人負責保固三年。期限著眼於修復完成及其後路面狀況，不從申請或領許可日起算，也不因費用已繳而移除。",
+    "explanation": "第26條明定挖掘修復及路面修復於修復完工後均由管線埋設人負責保固三年。期限著眼於修復完成及其後路面狀況，不從申請或領許可日起算，也不因費用已繳而移除。",
+    "optionExplanations": [
+      "路面修復也列入保固責任",
+      "正確：責任種類、期間及起算吻合",
+      "七日不是保固期",
+      "申請日不是起算點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 26 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2336",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2336,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "臺中市普通道路在保固期間突然產生龜裂和凹陷，主辦機關認情形急迫。只問第26條的行政處理，何者正確？",
+    "options": [
+      "建設局即使情況急迫也絕不能代修",
+      "費用由前來通行的居民共同分攤",
+      "建設局得逕行修復，修復費用由管線埋設人負擔",
+      "只能等例行年度會議後才可修復"
+    ],
+    "answer": 2,
+    "solution": "第26條通常在通知限期改善、屆期未改善後，才由建設局視情況代修；若情形急迫得逕行修復。題設已明定急迫，費用依同條仍由管線埋設人負擔，不表示行政代修即由公庫最終吸收。",
+    "explanation": "第26條通常在通知限期改善、屆期未改善後，才由建設局視情況代修；若情形急迫得逕行修復。題設已明定急迫，費用依同條仍由管線埋設人負擔，不表示行政代修即由公庫最終吸收。",
+    "optionExplanations": [
+      "條文明定急迫時得逕行",
+      "居民不是法定費用負擔人",
+      "正確：符合法定急迫例外及費用歸屬",
+      "不能因會議時點拖延急迫修復"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 26 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2337",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2337,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "臺中市某計畫性挖掘案無第15條規定例外，承辦預計同年10月施工完成。第27條下何者正確？",
+    "options": [
+      "符合，須於當年10月至12月才施工",
+      "符合，因送件已在前一年",
+      "符合，只要仍在同一年即可",
+      "不符，原則應於當年4月至9月施工完成"
+    ],
+    "answer": 3,
+    "solution": "第27條將計畫性挖掘的施工完成期限制在當年四月至九月，符合第15條者另有例外。題目排除該例外，十月已在通常期間外；年度申請送件有自己的期限，不能改變施工期要求。",
+    "explanation": "第27條將計畫性挖掘的施工完成期限制在當年四月至九月，符合第15條者另有例外。題目排除該例外，十月已在通常期間外；年度申請送件有自己的期限，不能改變施工期要求。",
+    "optionExplanations": [
+      "不是四月至九月期間",
+      "申請期與施工期不同",
+      "同一年不是唯一條件",
+      "正確：十月超過九月的通常期間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 27 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2338",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2338,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "一件臺中市道路挖掘在開工後發現涉及公私土地產權爭議，仍持有效挖掘許可。依第28條先採何種作法？",
+    "options": [
+      "即停工，待協調解決後始得復工",
+      "有許可即可做完再處理",
+      "只需發通知但可持續施工",
+      "改變工程名稱即可立即復工"
+    ],
+    "answer": 0,
+    "solution": "第28條要求已核發許可後若涉及公私土地產權爭議，管線埋設人仍須立即停工，經協調解決後始得復工，建設局並得廢止許可。行政許可不能作為排除私權或公產爭議的證明。",
+    "explanation": "第28條要求已核發許可後若涉及公私土地產權爭議，管線埋設人仍須立即停工，經協調解決後始得復工，建設局並得廢止許可。行政許可不能作為排除私權或公產爭議的證明。",
+    "optionExplanations": [
+      "正確：忠實反映爭議期間及復工條件",
+      "許可不使爭議自動消失",
+      "發通知不能代替停工",
+      "工程名稱不改變產權狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 28 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2339",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2339,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "臺中市道路挖掘管理系統故障，團隊需要提出一件普通、非緊急挖掘申請。只考第31條應改採何方式？",
+    "options": [
+      "等工程完工後再補報普通申請",
+      "書面申請",
+      "自行宣布核准後逕行施工",
+      "僅留內部口頭備忘便視同申請"
+    ],
+    "answer": 1,
+    "solution": "第31條在管理系統故障或不能使用時提供書面申請途徑，並非因此免除一般挖掘的申請和許可。題目排除緊急性通報程序，故不能把緊急通報的彈性搬用到普通申請。",
+    "explanation": "第31條在管理系統故障或不能使用時提供書面申請途徑，並非因此免除一般挖掘的申請和許可。題目排除緊急性通報程序，故不能把緊急通報的彈性搬用到普通申請。",
+    "optionExplanations": [
+      "普通案件並無一律事後補辦",
+      "正確：是系統故障的法定替代途徑",
+      "不因故障即可自行核准",
+      "內部備忘非正式書面申請"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 31 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2340",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2340,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "某案屬未按核准位置施工，已被建設局依第36條通知限期改善三次仍未改善。法條允許機關何種措施？",
+    "options": [
+      "先退全部申請人費用才可復原",
+      "由鄰地住戶代為負擔復原費",
+      "得廢止許可並代為復原，費用由管線埋設人負擔",
+      "必須維持許可且永遠只准勸說"
+    ],
+    "answer": 2,
+    "solution": "第36條對列舉違規且期限改善通知達三次仍未改善，容許建設局廢止道路挖掘許可並代為恢復道路原狀，費用由管線埋設人負擔。這是特定多次未改善的後續措施，不是無條件一律廢止。",
+    "explanation": "第36條對列舉違規且期限改善通知達三次仍未改善，容許建設局廢止道路挖掘許可並代為恢復道路原狀，費用由管線埋設人負擔。這是特定多次未改善的後續措施，不是無條件一律廢止。",
+    "optionExplanations": [
+      "沒有先退費前置條件",
+      "費用責任不歸鄰人",
+      "正確：符合條文構成與費用負擔",
+      "條文正授權廢止及代為回復"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 36 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2341",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2341,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路挖掘與修復行政",
+    "question": "工程需要在臺中市建設局管理的公園用地挖掘。承辦人認為不是車道，就完全不必看道路挖掘自治條例。哪個敘述正確？",
+    "options": [
+      "一律準用所有章節逐字不差",
+      "任何公園一概免依本條例",
+      "只準用自治條例目的條款，其他均排除",
+      "應準用自治條例第二章至第四章的規定"
+    ],
+    "answer": 3,
+    "solution": "第37條專門處理建設局管理的公園、綠地或其他公共設施用地挖掘，要求準用第二章至第四章。管理機關與實際用地均須辨明，不能因不是車道就把明文準用範圍忽略。",
+    "explanation": "第37條專門處理建設局管理的公園、綠地或其他公共設施用地挖掘，要求準用第二章至第四章。管理機關與實際用地均須辨明，不能因不是車道就把明文準用範圍忽略。",
+    "optionExplanations": [
+      "條文沒一律涵蓋全部章節",
+      "公園在列舉範圍中",
+      "不是只準用目的條款",
+      "正確：正確指出管理條件與準用章節"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "臺中市道路挖掘管理自治條例",
+        "version": "113/08/30",
+        "pcode": "GL002696"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "臺中市道路挖掘管理自治條例第 37 條（民國 113/08/30 版本）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002696"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1979",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1979,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：構件與地層力流",
+    "question": "普通建築的螺旋基樁示範模型，柱腳反力經有承載功能的樁帽接件進入樁軸，最後由埋置螺旋葉片作用到地層。若只確認葉片材料夠強，仍不足以知道什麼？",
+    "options": [
+      "不必再確認載重方向，因所有連接均可等雙向",
+      "樁帽接件、樁軸與地層等其他環節是否也能傳遞該作用",
+      "系統不會再由任何其他部位控制",
+      "葉片能承壓便保證全部焊縫和土層同步合格"
+    ],
+    "answer": 1,
+    "solution": "承載需完整力流。葉片鋼材有足夠性能，只證明特定部件的能力；沿途的接頭、樁軸、葉片連接與地層也都可能限制系統，且受拉、受壓及側向的路徑或條件未必相同。",
+    "explanation": "承載需完整力流。葉片鋼材有足夠性能，只證明特定部件的能力；沿途的接頭、樁軸、葉片連接與地層也都可能限制系統，且受拉、受壓及側向的路徑或條件未必相同。",
+    "optionExplanations": [
+      "各作用方向的力流及能力可能不同。",
+      "正確：要核對系統每個相關環節，不能只查一片葉片。",
+      "單一部件資料無法排除其他限制。",
+      "土壤材料及焊縫須各依實際資料評估。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1980",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1980,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：構件與地層力流",
+    "question": "教學螺旋葉片取水平投影圓環，外徑 320 mm、中心軸徑 80 mm。只問投影面積扣除中心軸遮蔽的淨面積約多少？忽略螺距對投影的改變。",
+    "options": [
+      "0.0754 m²",
+      "0.0804 m²",
+      "0.0452 m²",
+      "0.1257 m²"
+    ],
+    "answer": 0,
+    "solution": "圓環面積為 π(D²−d²)/4。將外徑與軸徑換成 0.32 和 0.08 m，代入得到約 0.0754 m²。此為題設幾何投影，不表示地層都同時承壓，更未依它給出實樁容量。",
+    "explanation": "圓環面積為 π(D²−d²)/4。將外徑與軸徑換成 0.32 和 0.08 m，代入得到約 0.0754 m²。此為題設幾何投影，不表示地層都同時承壓，更未依它給出實樁容量。",
+    "optionExplanations": [
+      "正確：先求兩圓面積，再用外圓扣除軸的圓面積。",
+      "只算外圓，沒有扣除軸遮蔽。",
+      "將兩直徑先相減後當成新的圓直徑。",
+      "未正確使用外徑、軸徑及半徑換算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1981",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1981,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：構件與地層力流",
+    "question": "兩片等有效投影面積的螺旋葉片，題設在此教具完全獨立作用，各為 0.08 m²。從兩片所在的模擬土層各自給定平均承壓 250 與 420 kPa；忽略樁身其他作用。兩葉片承壓量相差多少？",
+    "options": [
+      "170 kN",
+      "33.6 kN",
+      "53.6 kN",
+      "13.6 kN"
+    ],
+    "answer": 3,
+    "solution": "分別將所給的平均承壓乘該片有效面積，第一片承壓為 20 kN，第二片為 33.6 kN。兩片承壓量相差 13.6 kN；本題已特別假定兩片互不干擾，實際多葉片不能直接照搬。",
+    "explanation": "分別將所給的平均承壓乘該片有效面積，第一片承壓為 20 kN，第二片為 33.6 kN。兩片承壓量相差 13.6 kN；本題已特別假定兩片互不干擾，實際多葉片不能直接照搬。",
+    "optionExplanations": [
+      "是壓力差的數值，單位應為 kPa。",
+      "為第二片的承壓量，不是兩片差。",
+      "為兩片加起來的承壓量。",
+      "正確：將平均壓力差乘兩片相同的有效面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1982",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1982,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：構件與地層力流",
+    "question": "一個螺旋基樁試驗組將第二片葉片向第一片靠近，兩片直徑不變。有人仍要求照原模型把兩片地層承壓上限個別加總，並不檢查葉片間介質。何項較合理？",
+    "options": [
+      "同一根內的兩片必然互不干擾",
+      "間距變小一定精確使總容量加倍",
+      "應查兩片的影響區是否重疊，不能把不具獨立性當成兩個可直接相加的作用",
+      "葉片直徑不變，所以間距永遠不影響傳力"
+    ],
+    "answer": 2,
+    "solution": "多葉片的地層荷載傳遞會受葉片間距、尺寸和地層條件影響，受力區可能合併或交互干擾。僅保持單片尺寸，不能阻止介質變形範圍重疊，因此需另行確認原獨立承壓假設。",
+    "explanation": "多葉片的地層荷載傳遞會受葉片間距、尺寸和地層條件影響，受力區可能合併或交互干擾。僅保持單片尺寸，不能阻止介質變形範圍重疊，因此需另行確認原獨立承壓假設。",
+    "optionExplanations": [
+      "共用一段樁身和地層的兩片並非必然獨立。",
+      "沒有任何資料支持加倍的量化結論。",
+      "正確：把多片互相影響列為獨立檢查。",
+      "直徑相同仍不保證各影響範圍分開。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1983",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1983,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：構件與地層力流",
+    "question": "教學模型同一荷載方向下，四個串行的可用上限為樁帽 85 kN、軸身 130 kN、葉片連接 105 kN、模擬地層 78 kN，已全部換成同一評估基準。模型的控制可用力是多少？",
+    "options": [
+      "398 kN",
+      "78 kN",
+      "85 kN",
+      "99.5 kN"
+    ],
+    "answer": 1,
+    "solution": "串行力流中同一外力必經各環節，在相同基準下不得超過任何一處上限，因此取四數的最小值 78 kN，控制在地層。不是將各環節當成平行的支承容量相加。",
+    "explanation": "串行力流中同一外力必經各環節，在相同基準下不得超過任何一處上限，因此取四數的最小值 78 kN，控制在地層。不是將各環節當成平行的支承容量相加。",
+    "optionExplanations": [
+      "將串行上限相加不符合共同荷載路徑。",
+      "正確：任何串行環節先達上限都限制全系統。",
+      "樁帽比地層的指定上限高，不是最先控制。",
+      "平均容量無法滿足較弱環節。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1984",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1984,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：構件與地層力流",
+    "question": "螺旋基樁教具的樁頭托座施加一個 56 kN 豎向力，其作用線距軸心 0.025 m。問在樁軸頂端以軸心為基準須一起考慮的偏心彎矩大小。",
+    "options": [
+      "1.4 kN·m",
+      "56 kN·m",
+      "2,240 kN·m",
+      "0 kN·m"
+    ],
+    "answer": 0,
+    "solution": "把外力的作用線改到樁軸中心表達，要保留原豎向力，再加入等效力偶。偏心距與豎向力垂直，彎矩大小 56×0.025=1.4 kN·m；不因力是豎直而自動成為中心壓力。",
+    "explanation": "把外力的作用線改到樁軸中心表達，要保留原豎向力，再加入等效力偶。偏心距與豎向力垂直，彎矩大小 56×0.025=1.4 kN·m；不因力是豎直而自動成為中心壓力。",
+    "optionExplanations": [
+      "正確：正確取軸心至原力線的垂直距離。",
+      "未乘指定偏心力臂。",
+      "以除法處理距離，量綱也不符。",
+      "只有作用線穿過樁軸中心才沒有該偏心矩。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1985",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1985,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：構件與地層力流",
+    "question": "兩個螺旋樁試件分別用同一種托座與截面。甲的設計作用為沿軸心向下，乙另有側向外力。若只拿甲的同心壓縮紀錄來證明乙都適用，哪項結論最合理？",
+    "options": [
+      "因兩樁同截面，橫向土反力一定等於軸向抗力",
+      "把試驗軸壓值同時填入側力與彎矩欄便可驗證",
+      "乙的側向及軸力組合仍需查驗，甲的試驗不足以直接代表",
+      "只要托座一樣，不必查看作用方向"
+    ],
+    "answer": 2,
+    "solution": "同心向下與同時具側向作用的工況會有不同的位移、內力方向及地層反力。只在一個載重方向成功，不代表托座、樁身及地層已在不同作用方向和組合中得到證實。",
+    "explanation": "同心向下與同時具側向作用的工況會有不同的位移、內力方向及地層反力。只在一個載重方向成功，不代表托座、樁身及地層已在不同作用方向和組合中得到證實。",
+    "optionExplanations": [
+      "地層軸向與橫向受力機制不等同。",
+      "不能將單一壓縮力數值移植到不同量綱或方向。",
+      "正確：按實際載重方向和組合界定證據。",
+      "同一接件可以在不同方向有很不同的表現。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1986",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1986,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：構件與地層力流",
+    "question": "模擬螺旋樁的底部葉片穿過鬆土後進到較硬層，而上部葉片仍在鬆土。只憑樁底抵達硬層，能否在模型把所有葉片都指定同一硬層的材料參數？",
+    "options": [
+      "能，最深片的土種一律代表整組葉片",
+      "能，鋼材相同代表周圍土層相同",
+      "不能，所以作任何地層調查也無法分辨",
+      "不能，各片所在深度和其力影響範圍仍需辨認"
+    ],
+    "answer": 3,
+    "solution": "螺旋葉片的反力由其周圍正在動員的介質提供，葉片位置及其影響範圍可跨層。只有樁底抵達硬層的資訊，不能證明別的葉片都在同樣地層條件下工作。",
+    "explanation": "螺旋葉片的反力由其周圍正在動員的介質提供，葉片位置及其影響範圍可跨層。只有樁底抵達硬層的資訊，不能證明別的葉片都在同樣地層條件下工作。",
+    "optionExplanations": [
+      "以最低點取代全部葉片的實際材料邊界。",
+      "樁材料和土層屬性是不同資料。",
+      "地層及樁位資料仍可協助釐清問題。",
+      "正確：將各片位置與對應地層分開辨識。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1987",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1987,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：旋入扭矩與容量資料",
+    "question": "「只供本題」的經驗關係以軸向極限荷載 Q=KtT 計算，試驗適用的 Kt=8 m⁻¹。若安裝扭矩 T=5.5 kN·m，這條指定式算出的 Q 為何？",
+    "options": [
+      "44 kN",
+      "0.6875 kN",
+      "13.5 kN",
+      "44 kN·m"
+    ],
+    "answer": 0,
+    "solution": "把同一經驗式的適用係數與扭矩相乘，8 m⁻¹×5.5 kN·m=44 kN。長度單位相消，輸出是力，不是扭矩。此題只演練已指明條件的式子，不能由此推定現地設計荷載。",
+    "explanation": "把同一經驗式的適用係數與扭矩相乘，8 m⁻¹×5.5 kN·m=44 kN。長度單位相消，輸出是力，不是扭矩。此題只演練已指明條件的式子，不能由此推定現地設計荷載。",
+    "optionExplanations": [
+      "正確：按乘法計算並正確得到力單位。",
+      "錯把經驗係數放在分母。",
+      "把兩種不同量綱的數值相加。",
+      "數值對，但輸出量仍誤標為扭矩。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1988",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1988,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：旋入扭矩與容量資料",
+    "question": "相同教學樁型在兩個已完成載重試驗的地層中，試驗一的極限軸向力 120 kN、安裝扭矩 12 kN·m；試驗二為 96 kN、8 kN·m。若僅比較兩筆試驗的力／扭矩比，哪個較高？",
+    "options": [
+      "試驗一，120 kN 大於 96 kN",
+      "相同，均為 10 m⁻¹",
+      "試驗一，12 大於 8 kN·m",
+      "試驗二，12 m⁻¹ 大於 10 m⁻¹"
+    ],
+    "answer": 3,
+    "solution": "以同一指標分別計算，試驗一為 120/12=10 m⁻¹，試驗二為 96/8=12 m⁻¹。原始承載與扭矩各自較大的第一組，未必有較大的比例，且兩個比值仍各有其地層及試驗範圍。",
+    "explanation": "以同一指標分別計算，試驗一為 120/12=10 m⁻¹，試驗二為 96/8=12 m⁻¹。原始承載與扭矩各自較大的第一組，未必有較大的比例，且兩個比值仍各有其地層及試驗範圍。",
+    "optionExplanations": [
+      "只比較破壞力，不是比較比例。",
+      "第二組實算不等於第一組。",
+      "只比較安裝扭矩，量綱也不是 m⁻¹。",
+      "正確：以相對應的載重除以同根試樁的扭矩。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1989",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1989,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：旋入扭矩與容量資料",
+    "question": "螺旋樁型錄的經驗扭矩相關資料只涵蓋指定尺寸的方軸；新試件同葉片直徑但改為不同尺寸圓管。要採老經驗係數，最應先確認什麼？",
+    "options": [
+      "把圓管和方軸型錄封面改為同色即可互換",
+      "係數來源是否涵蓋新軸型、尺寸及對應測試與地層條件",
+      "葉片尺寸相同就可不查軸身",
+      "安裝機品牌一樣便能免除所有驗證"
+    ],
+    "answer": 1,
+    "solution": "安裝扭矩是旋入過程的實測反應，和軸徑、軸形、葉片及地層都有關。經驗係數的適用範圍由相應試驗支持，不可僅由葉片單一幾何相同，便外推到不同軸身構造。",
+    "explanation": "安裝扭矩是旋入過程的實測反應，和軸徑、軸形、葉片及地層都有關。經驗係數的適用範圍由相應試驗支持，不可僅由葉片單一幾何相同，便外推到不同軸身構造。",
+    "optionExplanations": [
+      "文件外觀不改變技術規格。",
+      "正確：先確認實證的構件及測試範圍相符。",
+      "軸身也參與旋入阻力與結構限制。",
+      "設備品牌不是關係式適用性的證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1990",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1990,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：旋入扭矩與容量資料",
+    "question": "兩份螺旋樁的扭矩–深度表，甲只在每 0.5 m 寫一筆平均值，乙保存高頻歷程。若要確認某 5 cm 薄層是否曾造成短暫扭矩尖峰，最合理的是什麼？",
+    "options": [
+      "用整根的最大樁長推算每個深度的扭矩",
+      "取兩份紀錄的平均扭矩即可證明任何薄層不存在",
+      "使用能解析該深度尺度、與深度同步且有校驗的紀錄",
+      "有 0.5 m 平均值便足以精確重建 5 cm 峰值"
+    ],
+    "answer": 2,
+    "solution": "較粗的取樣或平均值可隱藏短尺度峰值，且扭矩與深度資料若未同步也難定位事件。要辨識薄層時，應使用有足夠解析度、量測品質且對應深度的歷程，而非由平均值反推精確峰值。",
+    "explanation": "較粗的取樣或平均值可隱藏短尺度峰值，且扭矩與深度資料若未同步也難定位事件。要辨識薄層時，應使用有足夠解析度、量測品質且對應深度的歷程，而非由平均值反推精確峰值。",
+    "optionExplanations": [
+      "樁長無法重建扭矩隨深度的變化。",
+      "整體平均也不能排除局部特徵。",
+      "正確：按要辨識的事件尺度與儀器品質選資料。",
+      "平均會折減尖峰並遺失其位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1991",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1991,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：旋入扭矩與容量資料",
+    "question": "題定一個教學螺旋樁資料表以最後三段「相同深度長度」的安裝扭矩平均作代表值，三筆分別為 5、7、12 kN·m。若軸身旋入作用另看這三筆中的最高值，何組（代表平均、此紀錄的最高讀值）正確？",
+    "options": [
+      "12、8 kN·m",
+      "7、12 kN·m",
+      "24、12 kN·m",
+      "8、12 kN·m"
+    ],
+    "answer": 3,
+    "solution": "在題給三等長段用等權平均時，代表扭矩為 (5+7+12)/3=8 kN·m。最高的單筆讀值為 12 kN·m，代表不同的檢查量；平均取樣規則只適用本題，不能代替工地規格或型式要求。",
+    "explanation": "在題給三等長段用等權平均時，代表扭矩為 (5+7+12)/3=8 kN·m。最高的單筆讀值為 12 kN·m，代表不同的檢查量；平均取樣規則只適用本題，不能代替工地規格或型式要求。",
+    "optionExplanations": [
+      "兩項的統計定義被顛倒。",
+      "7 是中位數，並非等權平均。",
+      "24 是三段讀值的和而不是平均。",
+      "正確：分開計算等權平均與單筆最大值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1992",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1992,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：旋入扭矩與容量資料",
+    "question": "課堂的旋入模型在一段 2.0 m 深度中記錄 40 圈；理想葉片螺距 0.075 m。若比較「實際每圈平均前進量／理想每圈螺距」，是多少？",
+    "options": [
+      "0.075",
+      "約 0.667",
+      "1.50",
+      "0.050"
+    ],
+    "answer": 1,
+    "solution": "先將整段實際前進 2.0 m 除以 40 圈，得到 0.050 m/圈。再以螺距 0.075 m/圈作基準，相對比為 0.050/0.075≈0.667，代表這段平均每圈的前進量較小，不能只從比值判定承載力。",
+    "explanation": "先將整段實際前進 2.0 m 除以 40 圈，得到 0.050 m/圈。再以螺距 0.075 m/圈作基準，相對比為 0.050/0.075≈0.667，代表這段平均每圈的前進量較小，不能只從比值判定承載力。",
+    "optionExplanations": [
+      "為理想螺距本身，不是比例。",
+      "正確：先算實際單圈量，再用理想螺距正規化。",
+      "分子、分母顛倒。",
+      "為實際單圈前進公尺數，未作無因次比較。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1993",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1993,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：旋入扭矩與容量資料",
+    "question": "在教室裝置，同一根軸一小段旋轉時扭矩理想固定 4 kN·m，轉角為 π/2 rad。只求對該段旋轉的外功大小。",
+    "options": [
+      "4.00 kJ",
+      "約 12.57 kJ",
+      "約 6.28 kJ",
+      "約 2.55 kJ"
+    ],
+    "answer": 2,
+    "solution": "固定扭矩做的轉動功是 T 乘弧度角 θ。代入 4×π/2=2π kN·m，能量單位等於 kJ，約 6.28 kJ。即使單位的基本量綱相同，扭矩讀值本身不是已作的功。",
+    "explanation": "固定扭矩做的轉動功是 T 乘弧度角 θ。代入 4×π/2=2π kN·m，能量單位等於 kJ，約 6.28 kJ。即使單位的基本量綱相同，扭矩讀值本身不是已作的功。",
+    "optionExplanations": [
+      "以扭矩數字代替轉過指定角度的功。",
+      "等於用了 π rad 的兩倍角度。",
+      "正確：以弧度角乘固定扭矩。",
+      "誤將轉角放到分母。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1994",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1994,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：旋入扭矩與容量資料",
+    "question": "在同一示範版安裝表上，同時有「軸身允許安裝扭矩」及「驗證試驗得到的使用軸向力」。關於兩欄的用途，何者正確？",
+    "options": [
+      "前者約束施工旋入的扭轉作用，後者描述在相應條件下的軸向承載資訊",
+      "兩欄都只是樁端相同的豎向力",
+      "若旋入峰值讀值較大，即可直接替換設計壓力",
+      "兩欄的單位和物理意義可以直接互換"
+    ],
+    "answer": 0,
+    "solution": "旋入扭矩描述施工時軸身與接頭受到的旋轉作用；驗證所得軸向力是指定工況的承載資料。即使存在經驗相關性，也不能將兩者當成同一量，或忽略傳力系統的其他限制。",
+    "explanation": "旋入扭矩描述施工時軸身與接頭受到的旋轉作用；驗證所得軸向力是指定工況的承載資料。即使存在經驗相關性，也不能將兩者當成同一量，或忽略傳力系統的其他限制。",
+    "optionExplanations": [
+      "正確：施工旋轉需求與使用期的軸向作用是分開的證據。",
+      "扭矩不是沿軸方向的力。",
+      "相關式和其適用範圍需另有驗證，不能直接代換。",
+      "扭矩與力在量綱及工況皆有區別。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1995",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1995,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：試載與量測判讀",
+    "question": "同一教學小樁的軸向試載報告寫「所施 36 kN、量得沉陷 6 mm；卸載後沉陷仍剩 2 mm」。以原無載高程為基準，卸載時恢復的位移是多少？",
+    "options": [
+      "8 mm",
+      "4 mm",
+      "2 mm",
+      "6 mm"
+    ],
+    "answer": 1,
+    "solution": "當峰值試載時有 6 mm 沉陷，卸載後回到較接近初始的位置但仍下沉 2 mm，所以回復 6−2=4 mm。殘留量和可回復量不可混用，也不是單靠一筆就能判定系統強度。",
+    "explanation": "當峰值試載時有 6 mm 沉陷，卸載後回到較接近初始的位置但仍下沉 2 mm，所以回復 6−2=4 mm。殘留量和可回復量不可混用，也不是單靠一筆就能判定系統強度。",
+    "optionExplanations": [
+      "將兩筆同向沉陷加總。",
+      "正確：從總沉陷扣卸載後殘留的沉陷。",
+      "是殘留沉陷，不是已回復量。",
+      "這是峰值荷載下的總位移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1996",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1996,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：試載與量測判讀",
+    "question": "同一支軸向試樁在單調加載時，荷載 40 kN 處總沉陷 3 mm，60 kN 處總沉陷 8 mm。依本題定義的該段割線剛度，何者正確？",
+    "options": [
+      "約 13.3 kN/mm",
+      "12 kN/mm",
+      "4 kN/mm",
+      "7.5 kN/mm"
+    ],
+    "answer": 2,
+    "solution": "指定斜率的分子是荷載差 60−40=20 kN，分母是同區間位移差 8−3=5 mm，所以為 4 kN/mm。從原點直接連到任一個測點給的是另一種割線，不能混為一談。",
+    "explanation": "指定斜率的分子是荷載差 60−40=20 kN，分母是同區間位移差 8−3=5 mm，所以為 4 kN/mm。從原點直接連到任一個測點給的是另一種割線，不能混為一談。",
+    "optionExplanations": [
+      "把原點至 40 kN 的比值當成該段剛度。",
+      "用 60 kN 除以位移差，分子未取同區間。",
+      "正確：取兩個資料點在相同區段的差值。",
+      "把原點至 60 kN 的比值當成該段剛度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1997",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1997,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：試載與量測判讀",
+    "question": "某螺旋基樁上拔測試只加到 50 kN 後就主動停止，當時位移尚在記錄範圍內且沒有觀察到破壞。下列何項可以直接由這個觀測支持？",
+    "options": [
+      "實際極限剛好是 50 kN",
+      "樁的實際極限必然是 100 kN",
+      "向上 50 kN 記錄代表向下所有壓縮工況也等同",
+      "在相應測試條件下達到指定 50 kN，不能因此確定實際極限荷載"
+    ],
+    "answer": 3,
+    "solution": "終止荷載是試驗執行到的最高載重，不必然是系統失效點。未觀察到破壞只能說在所述試驗邊界達到該荷載，不能從一筆紀錄外推尚未量得的極限或受壓能力。",
+    "explanation": "終止荷載是試驗執行到的最高載重，不必然是系統失效點。未觀察到破壞只能說在所述試驗邊界達到該荷載，不能從一筆紀錄外推尚未量得的極限或受壓能力。",
+    "optionExplanations": [
+      "主動停止並不等同於材料或地層破壞。",
+      "報告沒有驗證尚未施加的荷載。",
+      "上拔資料不是受壓的對應驗證。",
+      "正確：保留試驗終點與真正破壞點的差別。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1998",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1998,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：試載與量測判讀",
+    "question": "對照建築的小型樁試載，反力裝置的支腳離試件太近。若兩者的土體變形區可能互相影響，哪個說法恰當？",
+    "options": [
+      "需核對反力系統是否擾動試樁的地層反應，不應只看荷載計數字",
+      "反力架只用來施力，位置永遠不影響試驗",
+      "土壤影響區只辨認樁帽尺寸即可完全確定",
+      "反力架愈接近試樁才必然愈能排除土體影響"
+    ],
+    "answer": 0,
+    "solution": "在載重試驗中，反力也須由支腳或反力樁傳給地層。若兩個影響區重疊，量得的位移或承載可能包含試驗布置本身的效應，需要查反力系統的位置與試樁之間的相互作用。",
+    "explanation": "在載重試驗中，反力也須由支腳或反力樁傳給地層。若兩個影響區重疊，量得的位移或承載可能包含試驗布置本身的效應，需要查反力系統的位置與試樁之間的相互作用。",
+    "optionExplanations": [
+      "正確：試驗架也有荷載路徑及地層邊界。",
+      "位置可能影響試樁周邊變形和反力。",
+      "構件尺寸之外還需地層與載重資料。",
+      "靠近並不自動隔離土體作用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1999",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1999,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：試載與量測判讀",
+    "question": "樁頂試驗有兩支豎向位移計，對稱於樁軸且同基準。某一加載後左側向上 5 mm、右側向上 7 mm。若樁帽簡化為剛體且只估中心豎向平移，不用計算轉角，何者正確？",
+    "options": [
+      "2 mm 向上",
+      "無法估，因兩讀值只要不相等就不能分離中心平移",
+      "6 mm 向上",
+      "12 mm 向上"
+    ],
+    "answer": 2,
+    "solution": "在剛體小轉角的簡化下，兩個對稱測點的轉動分量大小相等、方向相反，以平均去除轉動分量：(5+7)/2=6 mm 向上。兩點的差則反映旋轉所造成的高差。",
+    "explanation": "在剛體小轉角的簡化下，兩個對稱測點的轉動分量大小相等、方向相反，以平均去除轉動分量：(5+7)/2=6 mm 向上。兩點的差則反映旋轉所造成的高差。",
+    "optionExplanations": [
+      "是兩讀值的差，不是中心位移。",
+      "對稱且剛體的指定模型正好允許分離平均值。",
+      "正確：兩個對稱位置的平均可估其中心平移。",
+      "將兩點同時的變位相加，沒有用對稱平均。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2000",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2000,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：試載與量測判讀",
+    "question": "試樁報表在固定荷載 40 kN 的三個時刻，位移依序為 t=0、5、15 分鐘時的 1.0、1.8、2.4 mm。只問相同持載下，後 10 分鐘的平均位移速率相對前 5 分鐘為何？",
+    "options": [
+      "0.60 大於 0.16 mm/min",
+      "0.06 與 0.06 mm/min 相同",
+      "0.24 大於 0.20 mm/min",
+      "0.06 小於 0.16 mm/min"
+    ],
+    "answer": 3,
+    "solution": "以前五分鐘位移增量 0.8 mm 除以 5，得 0.16 mm/min；後段增量 0.6 mm 除以 10，得 0.06 mm/min。比較的是兩段速率而非位移總數，也不能僅由這兩段就推知長期趨勢。",
+    "explanation": "以前五分鐘位移增量 0.8 mm 除以 5，得 0.16 mm/min；後段增量 0.6 mm 除以 10，得 0.06 mm/min。比較的是兩段速率而非位移總數，也不能僅由這兩段就推知長期趨勢。",
+    "optionExplanations": [
+      "拿後段增量直接當成速率。",
+      "前段速度錯用了後段增量與時間。",
+      "把終點讀值當成區段增量，基準錯置。",
+      "正確：每段以實際位移差除以自己的時間跨度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2001",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2001,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：試載與量測判讀",
+    "question": "同一試驗報告顯示，一支螺旋樁只做過向下軸向試載。提案將試驗讀到的「壓縮極限力」直接當作同支樁的上拔極限值。哪項判讀恰當？",
+    "options": [
+      "向上與向下的動員地層及接件受力可不同，需按上拔條件查驗",
+      "壓縮及上拔僅差符號，極限量一定相同",
+      "只要葉片為圓形，極限承載兩向必相同",
+      "上拔不涉及地層反力，所以直接用鋼材自重即可"
+    ],
+    "answer": 0,
+    "solution": "軸向反轉時，葉片可能在另一側動員土體，樁頭和樁身連接也承受不同方向的作用。壓縮的單向試驗不代表已驗證上拔；須保留尺寸、地層、載重方向和測法的適用條件。",
+    "explanation": "軸向反轉時，葉片可能在另一側動員土體，樁頭和樁身連接也承受不同方向的作用。壓縮的單向試驗不代表已驗證上拔；須保留尺寸、地層、載重方向和測法的適用條件。",
+    "optionExplanations": [
+      "正確：先查上拔方向所需的獨立證據。",
+      "地層和接件可能具有方向性的反應。",
+      "葉片外形對稱不能保證土的分布和邊界亦對稱。",
+      "上拔可以動員葉片及周圍地層反力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2002",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2002,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "螺旋基樁：試載與量測判讀",
+    "question": "某改建教學模型的樁長和安裝扭矩紀錄保存良好，但載重試驗報告沒有完整記錄荷載增量各自維持多久。若目的是比較位移是否隨持載時間持續增加，何者為必要資訊？",
+    "options": [
+      "只列一次位移峰值便能重建每一級持載變形",
+      "要回查每級力值、持載時刻及同步位移序列",
+      "只用施工時的最後總轉數",
+      "只比較最終深度，越深便代表沒有長期變形"
+    ],
+    "answer": 1,
+    "solution": "持載時的位移變化是時間相關資料，需對出同一載重級的起訖和各時刻位移。安裝深度與扭矩可支援別的查核，不能代替試驗中某一荷載持續作用的時序和變形。",
+    "explanation": "持載時的位移變化是時間相關資料，需對出同一載重級的起訖和各時刻位移。安裝深度與扭矩可支援別的查核，不能代替試驗中某一荷載持續作用的時序和變形。",
+    "optionExplanations": [
+      "單一峰值不會告知何時出現或持載反應。",
+      "正確：直接取能檢查同荷載隨時間變動的對應資料。",
+      "施工轉數不是試載時間。",
+      "深度不能證明位移對時間不變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC-ES AC358：螺旋基樁系統、旋入扭矩與載重試驗評估",
+        "url": "https://icc-es.org/wp-content/uploads/acceptance-criteria/AC358.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
