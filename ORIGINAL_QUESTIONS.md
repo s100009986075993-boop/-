@@ -40,10 +40,13 @@ node scripts/check_original.cjs
 
 ## 題庫檔案與分卷載入
 
-截至第 195 批的固定原創庫保留在 `data/original-bank.json`；第 196–200 批保留在
-`data/original-supplement.json`；第 201 批起的新增題放在 `data/original-supplement-2.json`。
-各卷的同名 JavaScript 依序載入，再啟動作答程式。前兩卷的檔案和快取版本固定；
-第二卷只在前兩卷都載入後接續加入，避免缺卷跳號。
+截至第 195 批的 7,553 題保留於 `data/original-bank.json`。第 196–200 批在
+`data/original-supplement.json`；第 201–204、205–208、209–212、213–216 批
+依序位於 `data/original-supplement-2.json` 至 `data/original-supplement-5.json`。
+第 217 批起用第六補充卷 `data/original-supplement-6.json`。
+
+各卷同名 JavaScript 必須依序載入，再啟動作答程式。凍結卷的檔案與快取版本不變；
+若前卷未完整載入，後卷不會接續，避免缺卷跳號。第六補充卷從前累計 9,641 題接續。
 
 維護時合併各卷查重，按科延續題號，以同一資料生成 JSON 和 JavaScript。
 發布時更新現行補充卷與首頁版本，執行 `npm test` 和實際作答測試，
