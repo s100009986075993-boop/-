@@ -11715,5 +11715,3705 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2648",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2648,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後置暗框檢修口安裝查驗",
+    "question": "同批 BAUCO Plus II 方形後置框可從四邊放入牆面割口。試裝人員認為只要外框方正，壁面型上下顛倒也無妨。驗收應查哪項？",
+    "options": [
+      "只核對框內無施工垃圾",
+      "方框外形對稱即可任意放",
+      "選擇漆面較亮的一邊朝下",
+      "依原廠壁裝圖辨識上、下方向並核對面葉鉸接邊配置"
+    ],
+    "answer": 3,
+    "solution": "外框雖可能在外形上接近對稱，正常壁裝時門葉及其鉸接仍有規定的上下方向。施工前應按原廠壁裝圖與核准剖面辨別實際件，不能用方正或顏色推論四向皆可。方向查核可與外框平直的幾何量測分開。",
+    "explanation": "外框雖可能在外形上接近對稱，正常壁裝時門葉及其鉸接仍有規定的上下方向。施工前應按原廠壁裝圖與核准剖面辨別實際件，不能用方正或顏色推論四向皆可。方向查核可與外框平直的幾何量測分開。",
+    "optionExplanations": [
+      "清潔無法檢查鉸接朝向",
+      "對稱外形不表示五金對稱",
+      "漆色不是方向依據",
+      "正確：核對門葉與框的壁裝方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BAUCO Plus II 原廠型錄與後置外框安裝、批土交接說明",
+        "url": "https://bauco.com/wp-content/uploads/BAUCO-Product-Catalog.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2649",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2649,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後置暗框檢修口安裝查驗",
+    "question": "BAUCO Plus II 示意：石膏板割口在淨口每一尺度加 3/8 in，骨架最小毛胚口加 2½ in。淨口 18×24 in，兩種開口的寬高怎麼列？",
+    "options": [
+      "兩者皆為 18⅜×24⅜ in",
+      "割口 18⅜×24⅜、骨架 20½×26½ in",
+      "割口 20½×26½、骨架 18⅜×24⅜ in",
+      "兩者皆為 20½×26½ in"
+    ],
+    "answer": 1,
+    "solution": "石膏板割口與骨架空間服務不同零件，不能使用同一增加量。把十八與二十四分別加八分之三得到割口；各加二又二分之一得到最小毛胚骨架口。施工圖宜把兩種框線同時畫出並加註檢查對象。",
+    "explanation": "石膏板割口與骨架空間服務不同零件，不能使用同一增加量。把十八與二十四分別加八分之三得到割口；各加二又二分之一得到最小毛胚骨架口。施工圖宜把兩種框線同時畫出並加註檢查對象。",
+    "optionExplanations": [
+      "未預留足夠骨架空間",
+      "正確：各自套用正確加量",
+      "把兩個尺寸顛倒",
+      "會將板面割得過大"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BAUCO Plus II 原廠英制名義門尺寸、板面割口與骨架毛胚口",
+        "url": "https://bauco.com/wp-content/uploads/BAUCO-Product-Catalog.pdf#page=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2650",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2650,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後置暗框檢修口安裝查驗",
+    "question": "後置式暗框檢修口供板材向內搭邊承托。現場把石膏板沿骨架毛胚口整圈切掉，門框雖能穿過卻沒有後置接觸邊。如何處理？",
+    "options": [
+      "改靠完成門扇壓住骨架空口",
+      "能穿過即可",
+      "整圈多補一道油漆代替",
+      "先恢復依核准詳圖所需的板面搭邊，再固定後置框"
+    ],
+    "answer": 3,
+    "solution": "後置外框須坐到石膏板背面並依原廠螺釘方式接合，因此板割口不能任意滿切至毛胚骨架線。缺少承接的石膏板唇緣時，框穿過只是放得進去，並不代表存在核准固定面；應先使開口恢復相應剖面。",
+    "explanation": "後置外框須坐到石膏板背面並依原廠螺釘方式接合，因此板割口不能任意滿切至毛胚骨架線。缺少承接的石膏板唇緣時，框穿過只是放得進去，並不代表存在核准固定面；應先使開口恢復相應剖面。",
+    "optionExplanations": [
+      "門扇不是外框承托",
+      "放得進去不等於能固定",
+      "油漆不提供板邊",
+      "正確：恢復外框可接合的搭邊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BAUCO Plus II 原廠型錄與後置外框安裝、批土交接說明",
+        "url": "https://bauco.com/wp-content/uploads/BAUCO-Product-Catalog.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2651",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2651,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後置暗框檢修口安裝查驗",
+    "question": "一批後置式檢修口採臨時定位掛件，安裝人員已將外框暫掛在骨架，但未施作原廠要求的穿板永久固定。應判為？",
+    "options": [
+      "僅完成暫時定位，仍應補核准永久固定",
+      "掛件裝越多就能取消螺釘",
+      "等油漆乾即可",
+      "掛件有金屬材質所以永久合格"
+    ],
+    "answer": 0,
+    "solution": "定位掛件幫助施工期間維持外框位置，製造商特別說明不能取代石膏板與外框的永久固定。板材安裝後須依圖施作適用螺釘並保留查驗資料；掛件或面漆的外觀不表示外框完成所有固定工序。",
+    "explanation": "定位掛件幫助施工期間維持外框位置，製造商特別說明不能取代石膏板與外框的永久固定。板材安裝後須依圖施作適用螺釘並保留查驗資料；掛件或面漆的外觀不表示外框完成所有固定工序。",
+    "optionExplanations": [
+      "正確：辨認臨時與永久固定差異",
+      "數量不改掛件角色",
+      "油漆不提供固定",
+      "金屬等於材質不是構造證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BAUCO Plus II 原廠型錄與後置外框安裝、批土交接說明",
+        "url": "https://bauco.com/wp-content/uploads/BAUCO-Product-Catalog.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2652",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2652,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後置暗框檢修口安裝查驗",
+    "question": "檢修口外框本身可略微變形。試樣框口四邊外觀已貼近開孔，但門扇裝回後斜角摩擦。驗收應優先加查？",
+    "options": [
+      "把門扇外緣用力磨小即可",
+      "框的方正、平直及固定後形狀",
+      "面漆色號細微差別",
+      "該面積採購單總額"
+    ],
+    "answer": 1,
+    "solution": "可撓的外框可能在固定過程中被拉成不方正，即使各邊看似靠板，也會讓實際口形與原先門扇無法配合。應先查對角、直線及周圍承托條件，不能將門扇磨小來掩飾框形和固定的問題。",
+    "explanation": "可撓的外框可能在固定過程中被拉成不方正，即使各邊看似靠板，也會讓實際口形與原先門扇無法配合。應先查對角、直線及周圍承托條件，不能將門扇磨小來掩飾框形和固定的問題。",
+    "optionExplanations": [
+      "會破壞成品卻不修框",
+      "正確：針對裝配摩擦的根因",
+      "配色與口形無關",
+      "價款不是幾何量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BAUCO Plus II 原廠型錄與後置外框安裝、批土交接說明",
+        "url": "https://bauco.com/wp-content/uploads/BAUCO-Product-Catalog.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2653",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2653,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後置暗框檢修口安裝查驗",
+    "question": "某石膏板暗框檢修口的安裝樣本邊框長寬為 300、400 mm，假設原本是矩形，對角應為多少？若兩條實量 492 與 508 mm，如何判？",
+    "options": [
+      "理論 700 mm；兩量均合格",
+      "理論 100 mm；直接加墊門扇",
+      "兩量平均 500 mm，便能證明框方正",
+      "理論 500 mm；兩條量測差異提示框未方正"
+    ],
+    "answer": 3,
+    "solution": "矩形對角為三百及四百兩邊平方和的平方根，也就是五百毫米。現場一長一短，即使平均恰為五百，仍不能完成方正查驗；應復核基準、量測與框在螺釘鎖固後的形狀，不宜用平均值放行。",
+    "explanation": "矩形對角為三百及四百兩邊平方和的平方根，也就是五百毫米。現場一長一短，即使平均恰為五百，仍不能完成方正查驗；應復核基準、量測與框在螺釘鎖固後的形狀，不宜用平均值放行。",
+    "optionExplanations": [
+      "加長寬不是對角線",
+      "兩邊差不是對角線",
+      "平均掩蓋框變形",
+      "正確：同時使用理論幾何與各自量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BAUCO Plus II 原廠型錄與後置外框安裝、批土交接說明",
+        "url": "https://bauco.com/wp-content/uploads/BAUCO-Product-Catalog.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2654",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2654,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後置暗框檢修口安裝查驗",
+    "question": "檢修口的門扇來貨有核准 1/2 in 石膏嵌板和 5/8 in 兩種版本，工地固定外框處選了後者。哪件事先確定？",
+    "options": [
+      "兩體都是石膏就沒差",
+      "不要查版次，直接補厚整面牆",
+      "門扇採較重者一定沒問題",
+      "施工位置的板厚及核准門扇版型能否共同形成齊平面"
+    ],
+    "answer": 3,
+    "solution": "暗框檢修口的門扇嵌板和周圍板材形成同一完成平面，產品厚度也影響凹入量及收口。應用核准型號核對所在位置的板厚和完成面，不能以材料名稱相同、較重或較厚取代剖面相容的確認。",
+    "explanation": "暗框檢修口的門扇嵌板和周圍板材形成同一完成平面，產品厚度也影響凹入量及收口。應用核准型號核對所在位置的板厚和完成面，不能以材料名稱相同、較重或較厚取代剖面相容的確認。",
+    "optionExplanations": [
+      "同材不代表同厚同深",
+      "擅改牆厚會影響其他界面",
+      "重量與所需標高不同",
+      "正確：核對板厚與完成平面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BAUCO Plus II 原廠檢修口選型與板厚資料",
+        "url": "https://bauco.com/products/bauco-plus-ii/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2655",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2655,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後置暗框檢修口安裝查驗",
+    "question": "天花板檢修門的工序要拆下面葉方便批土；完成後忘記接回原廠防墜安全索。工班說正常關著就不會掉。應如何驗收？",
+    "options": [
+      "關著不掉即可",
+      "依原廠工法恢復安全索與接點再完成交付",
+      "只需在框上貼一張標籤",
+      "把索收入吊頂當剩料"
+    ],
+    "answer": 1,
+    "solution": "可開啟的天花門葉在維修動作中可能失去正常閉合的限制，因此安全索有獨立的作用，不能由關閉狀態代替。重新裝回門葉後應確認索、端頭及接點回復核准配置，不能把拆封板時暫時取除的零件遺漏。",
+    "explanation": "可開啟的天花門葉在維修動作中可能失去正常閉合的限制，因此安全索有獨立的作用，不能由關閉狀態代替。重新裝回門葉後應確認索、端頭及接點回復核准配置，不能把拆封板時暫時取除的零件遺漏。",
+    "optionExplanations": [
+      "只看當下關閉狀態",
+      "正確：恢復應有的保護部件",
+      "標貼不會防止門葉掉落",
+      "收起未形成防墜連接"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BAUCO Plus II 原廠型錄與後置外框安裝、批土交接說明",
+        "url": "https://bauco.com/wp-content/uploads/BAUCO-Product-Catalog.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2656",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2656,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後置暗框檢修口安裝查驗",
+    "question": "某暗框檢修口收邊已依型錄批土，完工後補土高出外框收邊緣呈高唇。施工者想把門扇再磨薄以補償。宜如何處理？",
+    "options": [
+      "門扇越薄越好",
+      "先修正補土高度，避免超越原廠框邊",
+      "把框旁全部貼膠帶維持現況",
+      "包一層新塗料就能回復原面"
+    ],
+    "answer": 1,
+    "solution": "原廠把外框及門扇邊緣當作找平的界線，完工層不應高出指定框緣。高唇可能干擾開閉及門面齊平，需先回到造成高差的補土層處理；擅磨門扇不能讓超高收邊與核准剖面一致。",
+    "explanation": "原廠把外框及門扇邊緣當作找平的界線，完工層不應高出指定框緣。高唇可能干擾開閉及門面齊平，需先回到造成高差的補土層處理；擅磨門扇不能讓超高收邊與核准剖面一致。",
+    "optionExplanations": [
+      "減薄門扇未修補土",
+      "正確：直接處理超高的工項",
+      "膠帶不處理完成面高差",
+      "疊塗可能更高"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BAUCO Plus II 原廠型錄與後置外框安裝、批土交接說明",
+        "url": "https://bauco.com/wp-content/uploads/BAUCO-Product-Catalog.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2657",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2657,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後置暗框檢修口安裝查驗",
+    "question": "BAUCO Plus II 外框四周固定點圖定不大於 4 in；陰角及特定配件另有要求。若一段普通直邊的相鄰固定點為 3¾、4¼、4 in 間距，何者正確？",
+    "options": [
+      "以三跨平均 4 in 即可放行",
+      "只有 3¾ in 那跨不合格",
+      "4¼ in 那跨超出 ¼ in，其餘符合題設上限",
+      "4 in 那跨也超限"
+    ],
+    "answer": 2,
+    "solution": "直邊固定距離是對相鄰固定點間距逐跨檢查。四又四分之一英吋比四英吋大四分之一，其他兩跨未超；不能用一跨較密補償另一跨偏稀，更不能把分開查驗的位置合成一個平均結果。",
+    "explanation": "直邊固定距離是對相鄰固定點間距逐跨檢查。四又四分之一英吋比四英吋大四分之一，其他兩跨未超；不能用一跨較密補償另一跨偏稀，更不能把分開查驗的位置合成一個平均結果。",
+    "optionExplanations": [
+      "平均不能抵銷局部間距",
+      "比較方向錯誤",
+      "正確：正確找出超限區",
+      "等於上限不是超過"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BAUCO Plus II 原廠型錄與後置外框安裝、批土交接說明",
+        "url": "https://bauco.com/wp-content/uploads/BAUCO-Product-Catalog.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2658",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2658,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後置暗框檢修口安裝查驗",
+    "question": "一面裝修牆的後置檢修口本身不歪，但門框所在板面受按壓便隨骨架移動。工務計畫只把門片換厚，不檢查背後。應優先如何處理？",
+    "options": [
+      "查周圍骨架補強、硬式承托或板材是否按核准配置達剛性",
+      "用標籤提醒維修人員不要碰牆",
+      "加厚門片便可解決部件搖動",
+      "增加最外面色油漆厚度"
+    ],
+    "answer": 0,
+    "solution": "檢修門的外框連到石膏板與周圍骨架，需要穩定的承托環境。若輕推板面就帶著框移動，更厚的門片不會修正骨架或板緣受托不足；應辨明周圍補強及支承狀態，在條件改正後再試開閉。",
+    "explanation": "檢修門的外框連到石膏板與周圍骨架，需要穩定的承托環境。若輕推板面就帶著框移動，更厚的門片不會修正骨架或板緣受托不足；應辨明周圍補強及支承狀態，在條件改正後再試開閉。",
+    "optionExplanations": [
+      "正確：針對外框所依附的整體構造",
+      "警示沒有改善安裝條件",
+      "門厚不是背面骨架的剛性",
+      "漆層無法支撐板面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BAUCO Plus II 原廠型錄與後置外框安裝、批土交接說明",
+        "url": "https://bauco.com/wp-content/uploads/BAUCO-Product-Catalog.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2659",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2659,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後置暗框檢修口安裝查驗",
+    "question": "標準未完成石膏門葉和原廠 paint-ready 預底漆門葉都能用在同系列框。預底漆版到貨時，裝修工還打算在它上面再加與普通門葉等厚的批土。適合說法？",
+    "options": [
+      "只換面漆顏色就能解決",
+      "所有門葉必須做相同批土",
+      "辨識預底漆選項，按其工法處理門葉，外框仍需完成",
+      "將門扇後面全部批厚可平衡"
+    ],
+    "answer": 2,
+    "solution": "預底漆門葉的供貨目的在於減少門葉現場找平及底塗工序，與標準原板供貨不相同。仍須按核准方式完成周圍外框的收口，不能把預底漆門葉當成須與未完成門葉等量批補，否則可能引入不必要的厚差。",
+    "explanation": "預底漆門葉的供貨目的在於減少門葉現場找平及底塗工序，與標準原板供貨不相同。仍須按核准方式完成周圍外框的收口，不能把預底漆門葉當成須與未完成門葉等量批補，否則可能引入不必要的厚差。",
+    "optionExplanations": [
+      "顏色不是加工工法",
+      "不同供貨選項工序不一",
+      "正確：分開核對門扇已完成層和外框",
+      "加厚背面不能保證前側齊平"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BAUCO XL 原廠前置框、裝飾完成與單葉尺寸資料",
+        "url": "https://bauco.com/products/bauco-xl/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2660",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2660,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後置暗框檢修口安裝查驗",
+    "question": "BAUCO XL 原廠型錄列牆裝版每一門葉最大 22 ft²。設計擬製成寬 4½ ft、高 5 ft 的單門葉，依題設單葉面積判定如何？",
+    "options": [
+      "面積是 9.5 ft²，合格",
+      "單扇不需驗面積",
+      "面積 22.5 ft²，多 0.5 ft²，應檢討改為多扇或其他核准版型",
+      "面積取整成 22 ft²，合格"
+    ],
+    "answer": 2,
+    "solution": "四點五英尺乘五英尺等於二十二點五平方英尺，比這個原廠款列出的每片最大面積多零點五。不應把超出量用取整消掉，應請廠方協調多扇或其他適用方案；此處只判本文給定的單葉面積限制。",
+    "explanation": "四點五英尺乘五英尺等於二十二點五平方英尺，比這個原廠款列出的每片最大面積多零點五。不應把超出量用取整消掉，應請廠方協調多扇或其他適用方案；此處只判本文給定的單葉面積限制。",
+    "optionExplanations": [
+      "把尺寸相加誤當面積",
+      "原廠明列單葉限制",
+      "正確：正確比較每片面積",
+      "取整掩蓋超限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BAUCO XL 原廠型錄：牆裝版單葉面積上限",
+        "url": "https://bauco.com/wp-content/uploads/BAUCO-Product-Catalog.pdf#page=58"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2661",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2661,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後置暗框檢修口安裝查驗",
+    "question": "後框檢修口的板面收邊排版，四條常規板接縫正好都在檢修口角點收尾。安裝手冊說可行時避免在角部留接縫。設計交底怎麼說較好？",
+    "options": [
+      "只把板縫名字改成伸縮縫",
+      "檢討重排板片，使接縫避開四個框角再依圖固定",
+      "改讓角部懸空可取消接縫",
+      "角部本來就應統一集中板縫"
+    ],
+    "answer": 1,
+    "solution": "外框會固定在周圍板材，開口角部也是幾何及材料變化集中之處。原廠建議在可行下不要讓石膏板接縫端落在四角，應在排版時先處理板片分界並保持合格的承托，而不是靠改名或少固定來減少可見接點。",
+    "explanation": "外框會固定在周圍板材，開口角部也是幾何及材料變化集中之處。原廠建議在可行下不要讓石膏板接縫端落在四角，應在排版時先處理板片分界並保持合格的承托，而不是靠改名或少固定來減少可見接點。",
+    "optionExplanations": [
+      "改名不改接縫位置",
+      "正確：先協調板面分格與框角",
+      "懸空會破壞承托及固定",
+      "與原廠建議相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BAUCO Plus II 原廠型錄與後置外框安裝、批土交接說明",
+        "url": "https://bauco.com/wp-content/uploads/BAUCO-Product-Catalog.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2662",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2662,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "檢修口飾面配套及前置框安裝查驗",
+    "question": "乾式石膏板檢修口 DW-5040 與粉刷抹灰專用 PS-5030 同時進場，配套裝修工序各不同。如何安排？",
+    "options": [
+      "兩款都安排在抹灰完成後安裝",
+      "兩款一律都可把框後翼拆掉再裝",
+      "按已裝石膏板的型式與抹灰前預裝的型式分開排程",
+      "兩款都先埋好再裝所有石膏板"
+    ],
+    "answer": 2,
+    "solution": "石膏板收邊型是為板材就位後安裝而設計，抹灰版的配套灰網要在抹灰前布置。兩種產品都可做齊平效果，不代表先後工序相同。交底應按基層及配件進度分段安排，讓必要的界面在遮蔽前可查。",
+    "explanation": "石膏板收邊型是為板材就位後安裝而設計，抹灰版的配套灰網要在抹灰前布置。兩種產品都可做齊平效果，不代表先後工序相同。交底應按基層及配件進度分段安排，讓必要的界面在遮蔽前可查。",
+    "optionExplanations": [
+      "錯過抹灰前裝配窗口",
+      "擅去掉後翼會改變核准構造",
+      "正確：按照產品界面分配工序",
+      "與已裝石膏板的條件不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acudor PS-5030 抹灰用檢修門原廠構造及工序",
+        "url": "https://acudor.com/products/specialty-access-doors/ps-5030"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2663",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2663,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "檢修口飾面配套及前置框安裝查驗",
+    "question": "抹灰專用檢修口的產品剖面列有鍍鋅收邊灰網及凹入的收灰深度。到貨品只有平滑金屬翼板，材質相同。應如何看？",
+    "options": [
+      "同材質即可當同型",
+      "量門葉厚度便全數接受",
+      "補同顏色的貼紙即可",
+      "依核准剖面查灰網及其與粉刷層的嵌接深度"
+    ],
+    "answer": 3,
+    "solution": "抹灰版收邊需提供粉刷系統能包入的灰網與相配凹槽，不能只因金屬材質同為鍍鋅就視為一樣。應對照外框構造，查網件位置及可容納施工厚度的凹入界面，不能以平翼或門葉厚度代替。",
+    "explanation": "抹灰版收邊需提供粉刷系統能包入的灰網與相配凹槽，不能只因金屬材質同為鍍鋅就視為一樣。應對照外框構造，查網件位置及可容納施工厚度的凹入界面，不能以平翼或門葉厚度代替。",
+    "optionExplanations": [
+      "材質不能說明配件形狀",
+      "門葉厚度不提供框周構造",
+      "貼紙不會增加灰網",
+      "正確：正確針對濕作收邊界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acudor PS-5030 抹灰用檢修門原廠構造及工序",
+        "url": "https://acudor.com/products/specialty-access-doors/ps-5030"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2664",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2664,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "檢修口飾面配套及前置框安裝查驗",
+    "question": "抹灰專用檢修口的題設收灰凹入為 ¾ in，現場核准抹灰層名義 16 mm。先依名義值算，凹入與面層厚度差最接近多少？",
+    "options": [
+      "0.75 mm",
+      "16.75 mm",
+      "19.05 mm",
+      "3.05 mm"
+    ],
+    "answer": 3,
+    "solution": "四分之三英吋乘每英吋二十五點四毫米，等於十九點零五毫米。再減十六毫米的名義面層，差約三點零五毫米；這只是剖面協調計算，是否齊平仍要量實際框面基準及完成層，不能任意靠加厚補足。",
+    "explanation": "四分之三英吋乘每英吋二十五點四毫米，等於十九點零五毫米。再減十六毫米的名義面層，差約三點零五毫米；這只是剖面協調計算，是否齊平仍要量實際框面基準及完成層，不能任意靠加厚補足。",
+    "optionExplanations": [
+      "漏換算且未求差",
+      "錯把英吋當成毫米加上",
+      "只取得凹入深度",
+      "正確：先換單位再相減"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acudor PS-5030 抹灰用檢修門原廠構造及工序",
+        "url": "https://acudor.com/products/specialty-access-doors/ps-5030"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2665",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2665,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "檢修口飾面配套及前置框安裝查驗",
+    "question": "瓷磚牆的內凹檢修門選用原廠設計配 5/8 in 水泥背板型。工地採購想改訂一般內凹石膏板門版，理由兩者標稱板厚相同。正確處理？",
+    "options": [
+      "核對瓷磚版的基材、門扇承飾面方式與剖面凹量",
+      "只比對門把顏色",
+      "把水泥背板刮薄到任何產品都可裝",
+      "板厚同即可交換"
+    ],
+    "answer": 0,
+    "solution": "同樣標示五分之八英吋不代表門型相同，瓷磚牆的版本涉及水泥背板及門葉嵌面配合。應比對底材剖面、預留凹入深度與整套承飾面方式，不以板厚一個欄位或外觀相近判定完全可換。",
+    "explanation": "同樣標示五分之八英吋不代表門型相同，瓷磚牆的版本涉及水泥背板及門葉嵌面配合。應比對底材剖面、預留凹入深度與整套承飾面方式，不以板厚一個欄位或外觀相近判定完全可換。",
+    "optionExplanations": [
+      "正確：核對用於濕作貼磚的界面",
+      "顏色不提供相容性證據",
+      "擅削背板會改變核准基材",
+      "只符合一個名義尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acudor DW-5058-TD 貼磚用內凹檢修門原廠資料",
+        "url": "https://acudor.com/products/drywall-recessed-access-doors/dw-5058-td"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2666",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2666,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "檢修口飾面配套及前置框安裝查驗",
+    "question": "磁磚面檢修口原廠希望與相鄰磁磚面齊平，題設門葉凹入量 14 mm、磚厚 9 mm、指定黏層完成厚 4 mm。哪項數值及後續查核合理？",
+    "options": [
+      "黏層可忽略，僅由磚尺寸決定",
+      "高出 1 mm，可直接接受",
+      "磚面名義低 1 mm，做樣板覆核允差與實際收口",
+      "磚離設計面 14 mm，須把整門截短"
+    ],
+    "answer": 2,
+    "solution": "門葉需要的飾面堆疊含九毫米磚與四毫米黏層，合計十三毫米，放入十四毫米凹量後名義面低一毫米。施工前應以樣板查實際厚度、目標齊平及核准公差，不能只用單塊磚厚推得完成面。",
+    "explanation": "門葉需要的飾面堆疊含九毫米磚與四毫米黏層，合計十三毫米，放入十四毫米凹量後名義面低一毫米。施工前應以樣板查實際厚度、目標齊平及核准公差，不能只用單塊磚厚推得完成面。",
+    "optionExplanations": [
+      "忽略黏著完成層",
+      "把高差方向反了",
+      "正確：正確分配飾面兩層並保留現場查核",
+      "凹入量不是完工差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acudor DW-5058-TD 貼磚用內凹檢修門原廠資料",
+        "url": "https://acudor.com/products/drywall-recessed-access-doors/dw-5058-td"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2667",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2667,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "檢修口飾面配套及前置框安裝查驗",
+    "question": "Acudor DW-5040 有一個預穿孔的石膏板收邊翼。到料圖沒畫出此翼，圖面只有一片折邊金屬門。工務要先查什麼？",
+    "options": [
+      "核對原廠收邊翼有無、型式及其與石膏板接合方式",
+      "只看門板使用同樣鋼材",
+      "只量門板對角線即可",
+      "門板漆色較亮就可放行"
+    ],
+    "answer": 0,
+    "solution": "該石膏版外框的預穿孔收邊翼是接入板面收邊系統的配件，不是門葉鋼材顏色能替代。應確認供貨產品和核准詳圖包含此翼，以及預穿孔位置能配合指定固定與批覆，不能只查門葉鋼材。",
+    "explanation": "該石膏版外框的預穿孔收邊翼是接入板面收邊系統的配件，不是門葉鋼材顏色能替代。應確認供貨產品和核准詳圖包含此翼，以及預穿孔位置能配合指定固定與批覆，不能只查門葉鋼材。",
+    "optionExplanations": [
+      "正確：直接核對配套收口翼",
+      "鋼材相同不等於有收邊部件",
+      "對角量測不查零件",
+      "光澤不能辨別翼板"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acudor DW-5040 石膏板收邊翼式檢修門原廠資料",
+        "url": "https://acudor.com/products/flush-access-doors/dw-5040"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2668",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2668,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "檢修口飾面配套及前置框安裝查驗",
+    "question": "GFRG 檢修口一款成品標為供天花板向下取出的可取式，另一款廠家明列有壁面適用的鉸接。要裝在豎直牆上，如何查驗？",
+    "options": [
+      "材質同為 GFRG 就可通用",
+      "依產品適用方向與鉸接版送審，不把天花取出版直接轉用",
+      "倒轉可取式門葉就和鉸接版相同",
+      "只查門扇外觀提供類比"
+    ],
+    "answer": 1,
+    "solution": "同系列玻璃纖維石膏檢修口可有不同的保持與承托方式。牆面裝設應查原廠明列可用於壁面的鉸接款及相應剖面，不能由同樣材料、相同角部造型或轉動安裝方向來假設天花版本適用。",
+    "explanation": "同系列玻璃纖維石膏檢修口可有不同的保持與承托方式。牆面裝設應查原廠明列可用於壁面的鉸接款及相應剖面，不能由同樣材料、相同角部造型或轉動安裝方向來假設天花版本適用。",
+    "optionExplanations": [
+      "同材仍可能有不同用途",
+      "正確：按實際方向及保持構造選件",
+      "改方向不會增設鉸接",
+      "外觀未說明工作方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acudor GFRG-RH 玻璃纖維石膏鉸接檢修口原廠資料",
+        "url": "https://acudor.com/products/glass-fiber-doors/gfrg-rh"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2669",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2669,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "檢修口飾面配套及前置框安裝查驗",
+    "question": "天花板 GFRG 檢修口標示內門葉為圓角型，廠商卻將外部開孔也依內角半徑作圓角切割，未讀完整型錄。查驗應做什麼？",
+    "options": [
+      "把骨架改成圓柱就可",
+      "查內角造型和外框割口分別的製造尺寸與框線",
+      "一律按門葉顏色選槽型",
+      "圓角門所有截面都應為圓形"
+    ],
+    "answer": 1,
+    "solution": "原廠門葉造型的名稱是說完成後見到的內側形狀，不必然等於外框所需的板面割線。放樣必須核對所採版本的詳細外框尺寸、安裝面及角部造型，避免把可識別的門葉特徵錯拿去裁切支承開口。",
+    "explanation": "原廠門葉造型的名稱是說完成後見到的內側形狀，不必然等於外框所需的板面割線。放樣必須核對所採版本的詳細外框尺寸、安裝面及角部造型，避免把可識別的門葉特徵錯拿去裁切支承開口。",
+    "optionExplanations": [
+      "形狀變更需依詳圖",
+      "正確：按各自可核對的尺寸放樣",
+      "顏色不定義框線幾何",
+      "內外框是兩個不同構件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acudor GFRG-R 圓角玻璃纖維石膏檢修口原廠資料",
+        "url": "https://www.acudor.com/products/glass-fiber-doors/gfrg-r"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2670",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2670,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "檢修口飾面配套及前置框安裝查驗",
+    "question": "玻璃纖維石膏暗框檢修口四周做有漸薄邊。油漆師傅問這個薄邊是留做裝飾凹線嗎？",
+    "options": [
+      "不宜作一般裝飾槽；它配合原廠要求的接縫帶及找平",
+      "用它替代全部吊頂吊筋",
+      "是，因此完全不得與板面整併",
+      "可任意擴大當通風縫"
+    ],
+    "answer": 0,
+    "solution": "出廠漸薄邊為接合帶與批料提供過渡空間，目的是讓產品周圍接入石膏板完成面。它不是門葉活動的裂線，也不是允許現場挖出更多空隙的裝飾槽；應依製造商收邊交底查清其功能。",
+    "explanation": "出廠漸薄邊為接合帶與批料提供過渡空間，目的是讓產品周圍接入石膏板完成面。它不是門葉活動的裂線，也不是允許現場挖出更多空隙的裝飾槽；應依製造商收邊交底查清其功能。",
+    "optionExplanations": [
+      "正確：符合接縫材料的設計用途",
+      "薄邊不能作吊掛承托",
+      "誤認其目的要露著",
+      "不是供通風的開口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acudor GFRG-R 圓角玻璃纖維石膏檢修口原廠資料",
+        "url": "https://www.acudor.com/products/glass-fiber-doors/gfrg-r"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2671",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2671,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "檢修口飾面配套及前置框安裝查驗",
+    "question": "大尺寸前置式暗框檢修口的原廠說明，要求固定穿過收邊翼和板材至周邊立材。若螺釘入翼後只到石膏板內，認為可採後置式安裝要求來驗收。應怎樣判定？",
+    "options": [
+      "和板面平齊已表示釘入立材",
+      "多刷漆可以改善固定",
+      "本前置版仍要按其剖面確認進入指定周圍骨架",
+      "任何暗框都用同一固定路徑"
+    ],
+    "answer": 2,
+    "solution": "這一前置框的安裝條件是把固定件穿過翼緣及板材，連入適用周邊立材。後置型即使也能做到暗框，固定方式未必相同，不能用另一款的做法放行；應對照實際長度、構造以及所在型號的要求。",
+    "explanation": "這一前置框的安裝條件是把固定件穿過翼緣及板材，連入適用周邊立材。後置型即使也能做到暗框，固定方式未必相同，不能用另一款的做法放行；應對照實際長度、構造以及所在型號的要求。",
+    "optionExplanations": [
+      "齊平不表示有足夠固定深度",
+      "塗層不取代連接",
+      "正確：回到前置版原廠固定路徑",
+      "忽略前置框與後置框不同構造"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BAUCO XL 原廠前置框、裝飾完成與單葉尺寸資料",
+        "url": "https://bauco.com/products/bauco-xl/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2672",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2672,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "檢修口飾面配套及前置框安裝查驗",
+    "question": "某前置框原廠要求固定件越過收邊翼及石膏板後還要進入周圍立材。本案題設翼板加板材厚 18 mm，核准最小進入深度 25 mm。理論螺釘總長至少多少？",
+    "options": [
+      "43 mm",
+      "18 mm",
+      "7 mm",
+      "25 mm"
+    ],
+    "answer": 0,
+    "solution": "固定件要先穿過不算進入立材的十八毫米，再在立材中提供題設二十五毫米的有效進入。理論合計四十三毫米，採料還要照核准螺釘長度與適用基材選型；不應把支件長度直接理解成已進入的深度。",
+    "explanation": "固定件要先穿過不算進入立材的十八毫米，再在立材中提供題設二十五毫米的有效進入。理論合計四十三毫米，採料還要照核准螺釘長度與適用基材選型；不應把支件長度直接理解成已進入的深度。",
+    "optionExplanations": [
+      "正確：須兼顧前段厚度及進入深度",
+      "只算前段材料",
+      "誤以相減求全長",
+      "漏算翼板與石膏板"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BAUCO XL 原廠前置框、裝飾完成與單葉尺寸資料",
+        "url": "https://bauco.com/products/bauco-xl/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2673",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2673,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "檢修口飾面配套及前置框安裝查驗",
+    "question": "石膏檢修天花的構件資料寫有表面火焰蔓延分類，清單卻擬把它作為整組規定時效的防火檢修口。報驗應如何處理？",
+    "options": [
+      "分開核對材料表面分類及本案另需的成套開口證明",
+      "用板厚乘兩倍換成小時數",
+      "兩者都是防火詞彙可互用",
+      "擴大孔徑就能提高防火時效"
+    ],
+    "answer": 0,
+    "solution": "材料表面火焰蔓延讀值和整組檢修口的時效是不同測試目的及組裝邊界。若工程要求開口和周圍組構有指定性能，應取得與實際安裝方向、構造匹配的核准證明；不能用一張表面分類標示取代。",
+    "explanation": "材料表面火焰蔓延讀值和整組檢修口的時效是不同測試目的及組裝邊界。若工程要求開口和周圍組構有指定性能，應取得與實際安裝方向、構造匹配的核准證明；不能用一張表面分類標示取代。",
+    "optionExplanations": [
+      "正確：分清材料與整組開口證據",
+      "厚度不能任意換算時效",
+      "測試對象及意義不同",
+      "孔徑改動不會自動改善性能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acudor GFRG-R 圓角玻璃纖維石膏檢修口原廠資料",
+        "url": "https://www.acudor.com/products/glass-fiber-doors/gfrg-r"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2674",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2674,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "檢修口飾面配套及前置框安裝查驗",
+    "question": "某產品表把圓角 GFRG 門標稱尺寸 18×18 in，外層天花割口欄為 24×24 in。另一型號的普通薄板檢修口需要小得多的割口。能否按一般薄板表統一裁？",
+    "options": [
+      "永遠按較小尺寸以免天花壞掉",
+      "都按門葉 18×18 in 裁切即可",
+      "所有檢修門使用同一放樣公式",
+      "應依實際型號外框表，圓角 GFRG 此例用列明的 24×24 in"
+    ],
+    "answer": 3,
+    "solution": "原廠對這一 GFRG 構件列的門尺寸與天花割口相差六英吋，係屬配套外框的安裝需求。另一薄板型用較小的加量，不能移套至此；施工應以同一產品的放樣欄及圖號為準，不可拿門標稱直接當割口。",
+    "explanation": "原廠對這一 GFRG 構件列的門尺寸與天花割口相差六英吋，係屬配套外框的安裝需求。另一薄板型用較小的加量，不能移套至此；施工應以同一產品的放樣欄及圖號為準，不可拿門標稱直接當割口。",
+    "optionExplanations": [
+      "較小可能裝不進去",
+      "漏了外框安裝空間",
+      "不同外框構造沒有通用公式",
+      "正確：正確對應型號與割口表"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acudor GFRG-R 圓角玻璃纖維石膏檢修口原廠資料",
+        "url": "https://www.acudor.com/products/glass-fiber-doors/gfrg-r"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2675",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2675,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "檢修口飾面配套及前置框安裝查驗",
+    "question": "某大型檢修框在石膏板上安裝前，原廠建議查框周受托面平整。樣板有一個骨架螺頭凸出使板面局部墊高；找平工擬以較厚表面批料蓋平。應優先採取哪項？",
+    "options": [
+      "只在同一側加厚門板",
+      "用外側收口層掩蓋結構板失平",
+      "依核准方式處理骨架凸頭與背後墊平，恢復板面承托",
+      "改顏色使凸起不易察覺"
+    ],
+    "answer": 2,
+    "solution": "骨架螺頭凸出會讓板材偏離原應平整的接觸面，外框就算裝好也可能被帶變形。應處理造成起伏的後方承托位置，再核對板面與框形；在外側增加厚料或補色只是改表面而未修正受托狀態。",
+    "explanation": "骨架螺頭凸出會讓板材偏離原應平整的接觸面，外框就算裝好也可能被帶變形。應處理造成起伏的後方承托位置，再核對板面與框形；在外側增加厚料或補色只是改表面而未修正受托狀態。",
+    "optionExplanations": [
+      "門厚不能修正承托凸點",
+      "前層找平可能遮缺陷",
+      "正確：查實背面承托及板位",
+      "顏色不是幾何修正"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BAUCO Plus II 原廠型錄與後置外框安裝、批土交接說明",
+        "url": "https://bauco.com/wp-content/uploads/BAUCO-Product-Catalog.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2136",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2136,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "辦公室兩席工作面均是 650 lx，但面窗座位可見狹窄明亮天空帶。哪一補測最能區分兩席的日光不適眩光？",
+    "options": [
+      "比較兩席照明燈具的額定瓦數",
+      "將照度計水平移至桌面四角再平均",
+      "分別記錄座椅上方的天花反射率",
+      "在兩席眼位依工作視線量測垂直眼照度與視野輝度"
+    ],
+    "answer": 3,
+    "solution": "水平工作面讀值未描述坐姿視域中的高輝度區、其面積及位置。以各席位實際視線取得垂直眼照度與以眼位為中心的輝度分布，才可依研究模型比較相同日期時刻下的日光不適眩光。",
+    "explanation": "水平工作面讀值未描述坐姿視域中的高輝度區、其面積及位置。以各席位實際視線取得垂直眼照度與以眼位為中心的輝度分布，才可依研究模型比較相同日期時刻下的日光不適眩光。",
+    "optionExplanations": [
+      "燈具瓦數是能耗資料，並非日光視域量測",
+      "平面更多點仍不表示視野方向差異",
+      "僅量天花無法描述窗帶或其所在視域",
+      "正確：同時取得日光眩光模型所需的方向性資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wienold 與 Christoffersen：DGP 原始模型及日光視野量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378778806000715"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2137",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2137,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "灰卡照片與量測輝度圖都能標出亮窗。若要把窗區的像素值輸入眩光分析，何者具備正確物理意義？",
+    "options": [
+      "以 cd/m² 校準且保留亮度範圍的影像",
+      "經手機自動美化的 8 位元 JPEG",
+      "將窗區設為最大 RGB 的二值圖",
+      "以 lx 標在窗區各像素上的普通照片"
+    ],
+    "answer": 0,
+    "solution": "光源項需要視線所見的輝度，不是照片中任意縮放的色階。以有物理校準的高動態範圍影像保留亮區及暗區，可結合投影幾何估計光源的立體角以及其相對視線位置。",
+    "explanation": "光源項需要視線所見的輝度，不是照片中任意縮放的色階。以有物理校準的高動態範圍影像保留亮區及暗區，可結合投影幾何估計光源的立體角以及其相對視線位置。",
+    "optionExplanations": [
+      "正確：輝度校準與動態範圍符合影像分析所需",
+      "自動曝光和色調映射沒有固定輝度比例",
+      "二值遮罩最多指出範圍，沒有實際輝度",
+      "照度量測落在某個面上的光通量密度，不能充當影像輝度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wienold 與 Christoffersen：DGP 原始模型及日光視野量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378778806000715"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2138",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2138,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "採原始日光眩光模型；現場眼照度 2,000 lx，已算得對數括號內整體值為 10。依 DGP＝0.16＋0.0000587×Eᵥ＋0.0918×log₁₀(括號值)，保留三位小數是多少？",
+    "options": [
+      "0.277",
+      "0.369",
+      "0.209",
+      "0.463"
+    ],
+    "answer": 1,
+    "solution": "眼照度項為 0.1174；括號值是 10，所以常用對數為 1，光源項為 0.0918。加上截距得 0.3692，三位小數為 0.369。例題是模型算值，沒有用這個值推定個人感受或法規符合。",
+    "explanation": "眼照度項為 0.1174；括號值是 10，所以常用對數為 1，光源項為 0.0918。加上截距得 0.3692，三位小數為 0.369。例題是模型算值，沒有用這個值推定個人感受或法規符合。",
+    "optionExplanations": [
+      "只加截距與眼照度項",
+      "正確：三項都依題設計入",
+      "漏掉截距",
+      "常用對數應是 1，不能另外放大光源項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wienold 與 Christoffersen：DGP 原始模型及日光視野量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378778806000715"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2139",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2139,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "紀錄人員把發亮的百葉與暗縫都畫成一個窗面光源。若亮片可在原圖辨識，哪一複核較能避免平均值掩蓋峰值？",
+    "options": [
+      "改以玻璃名義透射率代替所有亮片資料",
+      "按窗洞外框以單一平均輝度重算即可",
+      "以經校準的原圖檢查光源遮罩，再比對細部亮片影響",
+      "只調高最暗像素，保持外框內平均不變"
+    ],
+    "answer": 2,
+    "solution": "單一外框平均在高低輝度混雜時會改變光源項所表示的集中亮源，因為模型不把每個光源輝度當線性權重。應用一致的偵測準則和影像抽查，確認暗縫沒有被當成亮片的一部分。",
+    "explanation": "單一外框平均在高低輝度混雜時會改變光源項所表示的集中亮源，因為模型不把每個光源輝度當線性權重。應用一致的偵測準則和影像抽查，確認暗縫沒有被當成亮片的一部分。",
+    "optionExplanations": [
+      "透射率未提供當下亮片的視向輝度",
+      "外框固定並不能防止平均掩蓋峰值",
+      "正確：檢查遮罩可識別辨識方法造成的偏差",
+      "任意調整像素會破壞原有量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wienold 與 Christoffersen：DGP 原始模型及日光視野量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378778806000715"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2140",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2140,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "同張校準魚眼影像中，視野邊緣和中央各有占 120 像素的亮區。求它們相對眼位的立體角前應先確認什麼？",
+    "options": [
+      "兩區所在牆體的名義長度",
+      "檔案是否採印刷用 CMYK",
+      "兩區所代表的圖面面積是否相等",
+      "鏡頭投影及每個像素對應的立體角"
+    ],
+    "answer": 3,
+    "solution": "相同像素數不必然代表同立體角，除非投影具有相應的等立體角性質。做影像眩光分析前，須用已知鏡頭投影或校正資料，加總各亮區像素的立體角，而不是直接相除。",
+    "explanation": "相同像素數不必然代表同立體角，除非投影具有相應的等立體角性質。做影像眩光分析前，須用已知鏡頭投影或校正資料，加總各亮區像素的立體角，而不是直接相除。",
+    "optionExplanations": [
+      "牆長不含眼位幾何，不能回答像素權重",
+      "印刷色彩模式與角度積分無直接關係",
+      "光源的實體平面面積不代表眼位角面積",
+      "正確：投影映射決定像素如何換成立體角"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wienold 與 Christoffersen：DGP 原始模型及日光視野量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378778806000715"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2141",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2141,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "兩扇窗對同一視線的 Eᵥ 及位置指數相同。甲的亮區 8,000 cd/m²、0.02 sr；乙 4,000 cd/m²、0.05 sr。依 L²ω 比較各自的光源項分子，何者正確？",
+    "options": [
+      "甲為乙的 1.6 倍",
+      "兩者相同",
+      "甲為乙的 2 倍",
+      "乙為甲的 2.5 倍"
+    ],
+    "answer": 0,
+    "solution": "在共同分母下，甲分子是 8,000²×0.02＝1,280,000，乙為 4,000²×0.05＝800,000，甲為乙的 1.6 倍。此比值只比較對數內兩個分子，不表示整個 DGP 會增加同樣倍數。",
+    "explanation": "在共同分母下，甲分子是 8,000²×0.02＝1,280,000，乙為 4,000²×0.05＝800,000，甲為乙的 1.6 倍。此比值只比較對數內兩個分子，不表示整個 DGP 會增加同樣倍數。",
+    "optionExplanations": [
+      "正確：輝度平方與立體角兩項都已比較",
+      "數值重新代入可知兩項不互相抵銷",
+      "只比較輝度會得到甲的 2 倍",
+      "只比較立體角會得到乙的 2.5 倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wienold 與 Christoffersen：DGP 原始模型及日光視野量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378778806000715"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2142",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2142,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "若外部控制使亮源的位置指數從 1.2 變成 2.4，輝度、立體角及垂直眼照度皆依題設不變，原始 DGP 的該光源加項變成多少？",
+    "options": [
+      "原加項的 2 倍",
+      "原加項的 4 倍",
+      "原加項的 1/4",
+      "原加項的 1/2"
+    ],
+    "answer": 2,
+    "solution": "原模型的光源加項以位置指數平方作為分母之一；指數加倍時，這一分母因子變為四倍，該加項降為原來的四分之一。總 DGP 還包含截距與照度項及對數，不能照此換算。",
+    "explanation": "原模型的光源加項以位置指數平方作為分母之一；指數加倍時，這一分母因子變為四倍，該加項降為原來的四分之一。總 DGP 還包含截距與照度項及對數，不能照此換算。",
+    "optionExplanations": [
+      "兩倍沒有考慮分母，方向亦相反",
+      "將平方用在分子才得到四倍",
+      "正確：分母平方使該項成為四分之一",
+      "分母不是一次次方"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wienold 與 Christoffersen：DGP 原始模型及日光視野量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378778806000715"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2143",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2143,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "日光模擬用對著正窗的眼位影像，但實際操作台面向側牆且相差約 90°。應如何處理模型對照？",
+    "options": [
+      "將工作台水平照度按角度比例縮小",
+      "以實際視線向量重新建立眼位視野並估算",
+      "保持影像不變，只把工作台移到圖紙中央",
+      "把剛才算出的 DGP 值除以二"
+    ],
+    "answer": 1,
+    "solution": "視覺任務方向影響窗面在視野中的位置、可見的反射及眼位垂直照度。更改工作方向後要以相同時刻和遮蔽狀態重做對應的視域，而非用任意倍數修補原值。",
+    "explanation": "視覺任務方向影響窗面在視野中的位置、可見的反射及眼位垂直照度。更改工作方向後要以相同時刻和遮蔽狀態重做對應的視域，而非用任意倍數修補原值。",
+    "optionExplanations": [
+      "工作面照度與視向轉換的問題不同",
+      "正確：重設視向才能重新求出正確場景量",
+      "紙面操作不會更正實際攝影朝向",
+      "DGP 並非隨角度呈線性縮放"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL Radiance dcglare：眼位、視向與逐時 DGP",
+        "url": "https://floyd.lbl.gov/radiance/man_html/dcglare.1.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2144",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2144,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "同一時刻使用校準亮度相機拍一組包圍曝光。所有曝光中的太陽局部都飽和，應怎麼處置這組圖？",
+    "options": [
+      "增加符合量測範圍的短曝光或經校準的減光，否則標示亮源不確定",
+      "用相機內建自動 HDR 填補唯一真實亮度",
+      "在影像軟體把最高色階設成測得的室外水平照度",
+      "保留最長曝光並將該區亮度直接當量程上限"
+    ],
+    "answer": 0,
+    "solution": "各曝光皆飽和時，沒有未剪截的觀測值可重建該亮源輝度；把上限當真值會壓低輸入。改用可校準的短曝光或減光才有量測依據，無法補測就應揭露量測限制。",
+    "explanation": "各曝光皆飽和時，沒有未剪截的觀測值可重建該亮源輝度；把上限當真值會壓低輸入。改用可校準的短曝光或減光才有量測依據，無法補測就應揭露量測限制。",
+    "optionExplanations": [
+      "正確：補足相機量測上限或清楚標記結果不可確定",
+      "全組都剪截時任何 HDR 演算法都缺少觀測",
+      "水平照度的單位與物理量都不相同",
+      "量程上限只是保守地指出至少到達該值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wienold 與 Christoffersen：DGP 原始模型及日光視野量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378778806000715"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2145",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2145,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "調整北向閱覽區遮陽後，桌面仍有日光，問題是上方一條可見亮天隙。哪種控制比較能針對問題驗證且保留採光？",
+    "options": [
+      "降低電燈輸出，即認定窗面光源項同步降低",
+      "由同一平均工作面照度推出已沒有亮天隙",
+      "先測試只遮擋該視線範圍的遮陽設定，並複測工作面與眼位",
+      "把所有可調遮陽整天收起以維持最大透光"
+    ],
+    "answer": 2,
+    "solution": "亮天隙是有方向的亮源，先針對亮源所占視角試驗局部遮擋，再分別檢查日光不適眩光和工作面需求，能判斷是否兼顧兩者。順便比較其他具代表性的眼位，以免控制只對單一位子有效。",
+    "explanation": "亮天隙是有方向的亮源，先針對亮源所占視角試驗局部遮擋，再分別檢查日光不適眩光和工作面需求，能判斷是否兼顧兩者。順便比較其他具代表性的眼位，以免控制只對單一位子有效。",
+    "optionExplanations": [
+      "調低電燈不保證改變日光進來的方向或源強",
+      "工作面平均不排除局部視域亮源",
+      "正確：局部遮陽加雙指標複測能分開檢核",
+      "讓所有亮源一直可見，並未針對眩光成因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL：兩區遮陽系統與量測的 DGP",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/lbnl_dual-zone_shades_lbnl2001196.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2146",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2146,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "須比較兩案年度眩光的「有人使用且 DGP 超過題設門檻」時數占比。同一座位資料中，4,000 筆逐時記錄有 1,250 小時有人；全部高於門檻 370 小時，其中 95 小時有人。該占比是多少？",
+    "options": [
+      "2.38%",
+      "7.60%",
+      "29.60%",
+      "9.25%"
+    ],
+    "answer": 1,
+    "solution": "題目指標是以實際有人時段為母體，所以以 95 個同時滿足使用與超標的時數作分子，除以 1,250 個有人使用的時數，得 7.60%。不把空間無人時的亮窗納入使用者暴露。",
+    "explanation": "題目指標是以實際有人時段為母體，所以以 95 個同時滿足使用與超標的時數作分子，除以 1,250 個有人使用的時數，得 7.60%。不把空間無人時的亮窗納入使用者暴露。",
+    "optionExplanations": [
+      "以全部記錄作分母",
+      "正確：分子、分母屬同一使用母體",
+      "分子包括無人時超標",
+      "以總時數衡量不附帶使用條件的超標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL Radiance dcglare：眼位、視向與逐時 DGP",
+        "url": "https://floyd.lbl.gov/radiance/man_html/dcglare.1.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2147",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2147,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "比較雙層遮陽系統時，兩模型的工作面照度相近，其中僅一個模型把直射太陽的視野亮斑分開求解。應如何判斷兩個模型能否互換來分析眩光？",
+    "options": [
+      "另外用眼位輝度影像或驗證過的直接日光演算，比較亮斑及 DGP",
+      "將太陽亮斑從兩案影像都刪除後才比較使用者感受",
+      "用立面可見光透射率比值乘上較低 DGP",
+      "只比較年度桌面照度平均，差異小即互換"
+    ],
+    "answer": 0,
+    "solution": "複雜窗系統的視向光分布對太陽直射處理敏感，即使面照度近似，亮斑位置與光源輝度仍可不同。應針對視域模型的直接分量做量測或較可靠的運算對照，不能由工作面結果單獨認定等效。",
+    "explanation": "複雜窗系統的視向光分布對太陽直射處理敏感，即使面照度近似，亮斑位置與光源輝度仍可不同。應針對視域模型的直接分量做量測或較可靠的運算對照，不能由工作面結果單獨認定等效。",
+    "optionExplanations": [
+      "正確：眼位與直接亮源的對照才驗證所需光場",
+      "刪除亮斑會移除可能造成不適的重要光源",
+      "材料透射率不是整個非線性指標換算係數",
+      "年平均掩蓋時刻與視角差別"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL：複雜窗系統五相法與實測驗證",
+        "url": "https://eta.lbl.gov/publications/validation-five-phase-method"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2148",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2148,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "日照反射從淺色窗台轉到相鄰展示玻璃，在觀眾方向可見刺眼反射。建立眩光來源清單時如何記錄？",
+    "options": [
+      "玻璃不是照明器，排除在來源清單",
+      "只以天空方位判定有無眩光",
+      "把朝向觀眾的高輝度反射區列為可能的視野光源",
+      "以立面面積最大表面作唯一亮源"
+    ],
+    "answer": 2,
+    "solution": "評估的是眼位所見光場，不限於自身發光的光源。鏡面反射形成的亮斑如果確實落入使用者視域，應以它在該視角下的輝度、位置及幾何大小來檢視。",
+    "explanation": "評估的是眼位所見光場，不限於自身發光的光源。鏡面反射形成的亮斑如果確實落入使用者視域，應以它在該視角下的輝度、位置及幾何大小來檢視。",
+    "optionExplanations": [
+      "反射表面也可能有極高視向輝度",
+      "天空方位不能取代反射路徑與視角",
+      "正確：依觀者所見納入可疑反射源",
+      "大的面積不是可靠的亮源判定準則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL Radiance findglare：辨識視域亮源",
+        "url": "https://radsite.lbl.gov/radiance/man_html/findglare.1.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2149",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2149,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "眩光模型顯示適中，但下午值班人員指出強烈不舒服。下列何者最適合寫進模型檢核紀錄？",
+    "options": [
+      "記下投訴時刻與座位、重現實際視向及遮陽狀態，保留模型與觀察差異",
+      "將該時刻模型分數直接改為 1 並刪掉原值",
+      "模型機率值既已算出，現場感受不必採集",
+      "把一名人員的主觀反應記作全部人的確定結果"
+    ],
+    "answer": 0,
+    "solution": "日光不適眩光指標是經觀察建立的預測模型，不會預報每位使用者的確定反應。把投訴時的天空、視向、操作與遮陽位置納入複測，可區分模擬場景偏差和模型本身的限制。",
+    "explanation": "日光不適眩光指標是經觀察建立的預測模型，不會預報每位使用者的確定反應。把投訴時的天空、視向、操作與遮陽位置納入複測，可區分模擬場景偏差和模型本身的限制。",
+    "optionExplanations": [
+      "正確：紀錄條件和差異便於複測確認",
+      "覆寫原始值會喪失偏差診斷依據",
+      "預測不取代觀察",
+      "單一反應不能代表整體母體"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wienold 與 Christoffersen：DGP 原始模型及日光視野量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378778806000715"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2150",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2150,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "某估算方法僅用眼位垂直照度，兩案同為 1,800 lx；甲視野較均勻，乙有一塊小而極亮的光斑。何種比較最能檢查簡化估算的不足？",
+    "options": [
+      "兩案的 1,800 lx 一致，直接認定完整模型必定相同",
+      "用景觀方向角的平均值代入同一照度公式",
+      "把乙的色溫改成和甲一樣後不再驗證",
+      "固定同一參考視線，用具光源辨識的影像型 DGP 再分析"
+    ],
+    "answer": 3,
+    "solution": "只以垂直眼照度估算時，輸入相同就無法反映亮源的空間構成。完整影像分析仍可根據輝度、立體角及位置辨識高對比亮區，因此能檢查簡化模型是否掩蓋兩案差異。",
+    "explanation": "只以垂直眼照度估算時，輸入相同就無法反映亮源的空間構成。完整影像分析仍可根據輝度、立體角及位置辨識高對比亮區，因此能檢查簡化模型是否掩蓋兩案差異。",
+    "optionExplanations": [
+      "完整模型還有亮源項",
+      "調整方位數字不會提供場景各亮源特徵",
+      "色溫不補足缺少的輝度及立體角",
+      "正確：影像型評估可驗證小亮斑影響"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wienold 與 Christoffersen：DGP 原始模型及日光視野量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378778806000715"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2151",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2151,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "會議室有三種可調電動簾狀態，模型的系統效益要按照實際控制規則估算。為避免高估改善，應如何做？",
+    "options": [
+      "全年套用晴天中午的最深遮陽，再解讀為按需控制",
+      "從年度最大照度反推每月固定的眩光機率",
+      "每小時從三種狀態挑最低 DGP 拼成年度結果",
+      "每小時採用依控制條件會出現的簾位，並另外記錄控制未響應的敏感度"
+    ],
+    "answer": 3,
+    "solution": "求控制效果時要模擬策略在可得輸入及當時狀態下會選擇的簾位。每小時擇取事後最低分會忽略亮度要求、控制條件和響應限制，不能當成真實控制的年度表現。",
+    "explanation": "求控制效果時要模擬策略在可得輸入及當時狀態下會選擇的簾位。每小時擇取事後最低分會忽略亮度要求、控制條件和響應限制，不能當成真實控制的年度表現。",
+    "optionExplanations": [
+      "全年最深遮陽不是依條件切換",
+      "單一極值無法還原逐時行為",
+      "事後選擇不必然是實際可行策略",
+      "正確：保持控制序列並檢查偏差情境"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL：兩區遮陽系統與量測的 DGP",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/lbnl_dual-zone_shades_lbnl2001196.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2152",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2152,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "工具依座位輸出逐時 DGP。業主要確認哪個固定座位在整個工作年最常超標，而不是比較整室人時。哪一讀表方式符合要求？",
+    "options": [
+      "按每小時超標座位總數求空間平均",
+      "分座位計算占用時段超標比例，再比較各座位比例",
+      "逐時計算全室平均 DGP，再對平均量做門檻判定",
+      "找全年任何座位的單點 DGP 最大值"
+    ],
+    "answer": 1,
+    "solution": "先在同一固定座位的時間序列中依占用及門檻作統計，才能辨識反覆發生問題的座位。全室平均與單次最大值各自可用於其他分析，但不能回答座位的時間暴露頻率。",
+    "explanation": "先在同一固定座位的時間序列中依占用及門檻作統計，才能辨識反覆發生問題的座位。全室平均與單次最大值各自可用於其他分析，但不能回答座位的時間暴露頻率。",
+    "optionExplanations": [
+      "總人時或平均會混合座位，不能指明問題位置",
+      "正確：每個固定位置各自累積後再比較",
+      "平均會掩蔽持續存在的局部問題",
+      "最高嚴重程度不是超標頻率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL Radiance dcglare：眼位、視向與逐時 DGP",
+        "url": "https://floyd.lbl.gov/radiance/man_html/dcglare.1.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2153",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2153,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "團隊把僅日光場景的 DGP 報表直接當作夜間下照燈眩光評估。這個解讀有何問題？",
+    "options": [
+      "正確，任何眼視覺舒適指標都可交換",
+      "精進方法只是把日間結果換成同數值的百分比",
+      "應依日光模型適用範圍與夜間電燈情境分開選評估方法",
+      "只有燈具光色改變才需重算"
+    ],
+    "answer": 2,
+    "solution": "日光不適眩光模型是針對特定日光環境和觀察條件建立，夜間電燈的光源分布與明暗適應可能不同。須另以適合該照明情境的指標和實際光場評估，而不能只沿用日間結果。",
+    "explanation": "日光不適眩光模型是針對特定日光環境和觀察條件建立，夜間電燈的光源分布與明暗適應可能不同。須另以適合該照明情境的指標和實際光場評估，而不能只沿用日間結果。",
+    "optionExplanations": [
+      "模型驗證與適用範圍不同",
+      "改顯示單位不會解決模型問題",
+      "正確：分開挑選方法能避免將模型超出適用範圍",
+      "光源型態及適應狀況不限於光色"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wienold 與 Christoffersen：DGP 原始模型及日光視野量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378778806000715"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2154",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2154,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "玻璃展示櫃測的是暈光使視標辨識變差，訪談問的是覺得刺眼。下列哪項描述可防止把兩種結果混用？",
+    "options": [
+      "只要刺眼抱怨低就可推定無視覺辨識損失",
+      "辨識能力下降與主觀不舒服應分別紀錄，並選擇對應方法",
+      "以單一照度差作兩項測試的通用真值",
+      "兩者都是同一反應，只需保留訪談"
+    ],
+    "answer": 1,
+    "solution": "視覺表現受到干擾與主觀不適是兩個不同的評估對象，可能同時出現但不能互相取代。設計檢核應把視標辨識條件和主觀眩光資料分開，以免錯誤斷言某一種控制改善了另一種結果。",
+    "explanation": "視覺表現受到干擾與主觀不適是兩個不同的評估對象，可能同時出現但不能互相取代。設計檢核應把視標辨識條件和主觀眩光資料分開，以免錯誤斷言某一種控制改善了另一種結果。",
+    "optionExplanations": [
+      "低抱怨不證明視標表現不受影響",
+      "正確：區分視覺功能與不適評估",
+      "照度差沒涵蓋對比損失與主觀反應",
+      "兩種終點與量測方法並不相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：主觀不適眩光量測研究",
+        "url": "https://www.energy.gov/cmei/ssl/articles/achieving-better-measurement-discomfort-glare"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2155",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2155,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光與視覺舒適",
+    "question": "顧問將同一窗邊工作位的眩光影像裁去側緣，只保留畫面中央並照原鏡頭規格運算。這會帶來什麼問題？",
+    "options": [
+      "附上縮圖即可保證物理結果不變",
+      "若畫面中央照度沒變即可忽視",
+      "裁掉區域只影響檔案容量",
+      "視野積分與像素方向可能改變，應保留完整校準影像作分析"
+    ],
+    "answer": 3,
+    "solution": "眼位垂直照度及光源偵測依賴已知的圖像視角和投影。把側緣裁掉再當成原視野，不僅可能漏掉可見亮源，還可能讓保留區域的角度映射錯誤。可裁展示圖，仍用原視場做計算。",
+    "explanation": "眼位垂直照度及光源偵測依賴已知的圖像視角和投影。把側緣裁掉再當成原視野，不僅可能漏掉可見亮源，還可能讓保留區域的角度映射錯誤。可裁展示圖，仍用原視場做計算。",
+    "optionExplanations": [
+      "縮圖展示不等於保留計算所需的鏡頭資訊",
+      "視場的整體輝度不能由中央一點代表",
+      "裁切同時改變可計算的視域",
+      "正確：保有校準參考可使分析視角對應正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wienold 與 Christoffersen：DGP 原始模型及日光視野量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378778806000715"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2566",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2566,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "一棟臺北市公寓尚未成立管理委員會，區分所有權人想申請老舊建物外牆安全整新補助。只看作業規範第2點，哪種人身分可作申請人？",
+    "options": [
+      "施工廠商自行指定的主任",
+      "由施工範圍內建築物的區分所有權人選定的一名代表人",
+      "任一自願的承租住戶",
+      "鄰棟住戶推舉的代表"
+    ],
+    "answer": 1,
+    "solution": "第2點除了公寓大廈管理委員會和管理負責人，還列有由施工範圍內建築物區分所有權人選定的一名代表人。尚未成立管委會不等於沒有申請管道，但也不是任一工地或鄰居代表都能提出。",
+    "explanation": "第2點除了公寓大廈管理委員會和管理負責人，還列有由施工範圍內建築物區分所有權人選定的一名代表人。尚未成立管委會不等於沒有申請管道，但也不是任一工地或鄰居代表都能提出。",
+    "optionExplanations": [
+      "施工廠商指定的人不是此類申請人",
+      "正確：以施工範圍內的權利人選定為基礎",
+      "承租住戶不當然是選定代表人",
+      "鄰棟不是該範圍內的選定權利人"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 2 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2567",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2567,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "臺北市一棟合法建物住宅使用比例正好50%，自使用執照發照已滿20年且無排除事由。依規範第3點第一項，就外牆安全整新補助基本條件何者正確？",
+    "options": [
+      "屋齡必須滿21年",
+      "同時達二分之一及二十年兩項門檻",
+      "住宅比例必須嚴格大於50%",
+      "屋齡改從建造執照申請日算，使用執照發照日無關"
+    ],
+    "answer": 1,
+    "solution": "第3點第一項外牆整新一般案件看整棟有無二分之一以上住宅使用及屋齡是否滿二十年。屋齡以使用執照發照日為準，兩項門檻採「達」，因此正好二分之一與滿二十年均計入。",
+    "explanation": "第3點第一項外牆整新一般案件看整棟有無二分之一以上住宅使用及屋齡是否滿二十年。屋齡以使用執照發照日為準，兩項門檻採「達」，因此正好二分之一與滿二十年均計入。",
+    "optionExplanations": [
+      "法定基本門檻不是二十一年",
+      "正確：兩項基準與起算資料都符合",
+      "以上包含本數",
+      "使用執照發照日才是指定日期"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 3 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2568",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2568,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "臺北市一棟合法建物屋齡只有15年、住宅使用比40%，但在市府公告的都市更新整建或維護策略地區，無其他排除事由。就外牆整新第3點第二項如何判斷？",
+    "options": [
+      "須列為拆除重建的高氯離子建物才有例外",
+      "得不受第一項住宅使用比例與屋齡限制",
+      "只能免住宅比例，屋齡無法例外",
+      "只能免屋齡，住宅比例仍一律須至少50%"
+    ],
+    "answer": 1,
+    "solution": "第3點第二項對外牆安全列管或位在市府公告整建維護策略地區的建物，放寬第一項的住宅比例及屋齡限制。這項例外不是全部無條件核准；其他排除事由和申請程序仍須核對。",
+    "explanation": "第3點第二項對外牆安全列管或位在市府公告整建維護策略地區的建物，放寬第一項的住宅比例及屋齡限制。這項例外不是全部無條件核准；其他排除事由和申請程序仍須核對。",
+    "optionExplanations": [
+      "列管須拆除重建反而是另項排除事由",
+      "正確：兩項限制均有放寬",
+      "屋齡也明列在例外內",
+      "低估該項例外範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 3 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2569",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2569,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "一幢合法建物全幢住宅使用600平方公尺、總計1,800平方公尺，且依法評估未達一定耐震標準但具改善效益，無排除事由。就第3點第三項結構安全補強補助何者正確？",
+    "options": [
+      "600÷1,800等於三分之一，達住宅比例，題示評估也符合",
+      "住宅比例充足時不必核對改善效益",
+      "只有房屋空置率低於三分之一才可申請",
+      "住宅比例必須過半，故不合"
+    ],
+    "answer": 0,
+    "solution": "第3點第三項補強一般案件依全幢住宅比例三分之一以上及合格評估結果檢核。600除以1,800恰為三分之一，且題目已交代未達一定標準但具改善效益，不可套入外牆整新的二分之一。",
+    "explanation": "第3點第三項補強一般案件依全幢住宅比例三分之一以上及合格評估結果檢核。600除以1,800恰為三分之一，且題目已交代未達一定標準但具改善效益，不可套入外牆整新的二分之一。",
+    "optionExplanations": [
+      "正確：用正確分母並同時檢核評估要件",
+      "比例與具改善效益須分別符合",
+      "空置率不是本項所定條件",
+      "把外牆整新門檻誤用於補強"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 3 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2570",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2570,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "臺北市補強申請案於災害後經緊急評估，市府已張貼所定黃色危險標誌。依第3點第四項該標誌影響哪些補助限制？",
+    "options": [
+      "不論有何排除事由均必定核准",
+      "只免補申請書，其餘都不變",
+      "不受第三項住宅使用比例和結構安全性能評估結果的限制",
+      "直接同時免除外牆整新的一切審核"
+    ],
+    "answer": 2,
+    "solution": "第3點第四項就市府依緊急評估張貼黃色危險標誌的案件，放寬補強一般案件的住宅比及性能評估結果限制。它不會自動免除全部附件，也不會使同點其他排除條件失效。",
+    "explanation": "第3點第四項就市府依緊急評估張貼黃色危險標誌的案件，放寬補強一般案件的住宅比及性能評估結果限制。它不會自動免除全部附件，也不會使同點其他排除條件失效。",
+    "optionExplanations": [
+      "放寬特定條件不等於當然獲准",
+      "不是針對申請書的例外",
+      "正確：精確指出所放寬的兩項補強限制",
+      "不是免除外牆整新全套審核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 3 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2571",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2571,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "某臺北市合法老公寓已進行都市更新重建，事業計畫已報核；其餘外牆整新條件都符合。依第3點第五項何者正確？",
+    "options": [
+      "完成報核後一定同時取得整新補助",
+      "事業計畫愈往前推進補助愈優先",
+      "重建只要尚未開工就仍可申請",
+      "屬不得依本規範申請補助的事由"
+    ],
+    "answer": 3,
+    "solution": "第3點第五項排除已進入都市更新重建程序且事業計畫已報核的建物。題設兩個狀態都成立，不能單憑尚未動工就忽略這項排除，也不能以屋齡及使用比例符合來取代排除檢核。",
+    "explanation": "第3點第五項排除已進入都市更新重建程序且事業計畫已報核的建物。題設兩個狀態都成立，不能單憑尚未動工就忽略這項排除，也不能以屋齡及使用比例符合來取代排除檢核。",
+    "optionExplanations": [
+      "兩項行政程序並不自動相連",
+      "條文未提供重建優先補助",
+      "排除條件不以實際開工為起點",
+      "正確：完整符合所列排除情形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 3 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2572",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2572,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "同一棟臺北市建物過去就相同外牆項目依其他法令取得補助，後因天然災害造成新的災損。第3點第五項第六款對過去受相同項目補助如何看？",
+    "options": [
+      "天然災損使所有原本不能申請的條件都消失",
+      "一旦受過相同項目補助，不論何種災損一律排除",
+      "凡不同機關發給的補助就從來不受同項目限制",
+      "天然災害造成災損有例外，但其他資格仍須檢查"
+    ],
+    "answer": 3,
+    "solution": "第3點第五項第六款以同一棟或幢就相同項目已獲補助為一般排除，但對天然災害造成的災損另設例外。判斷的是這一項不得重複補助條件，其他資格及文件應另行查核。",
+    "explanation": "第3點第五項第六款以同一棟或幢就相同項目已獲補助為一般排除，但對天然災害造成的災損另設例外。判斷的是這一項不得重複補助條件，其他資格及文件應另行查核。",
+    "optionExplanations": [
+      "僅是某項排除的例外",
+      "忽略第六款明定但書",
+      "同項目限制也可涵蓋依其他法令已獲核准者",
+      "正確：保留天然災損例外並不擴張"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 3 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2573",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2573,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "臺北市外牆安全整新部份工程，想將工程監造費列為實施工程費用。只看第4點的三類補助，一般應列何類？",
+    "options": [
+      "間接工程費用",
+      "實施工程費用",
+      "規劃設計費用",
+      "任何類別皆不得申報"
+    ],
+    "answer": 2,
+    "solution": "第4點第一項明確將工程監造費與設計、簽證及相關許可費列入規劃設計費用。監造活動發生於工程期間，仍不能據此改列為實際工程費用或管理費、營造保險等間接費。",
+    "explanation": "第4點第一項明確將工程監造費與設計、簽證及相關許可費列入規劃設計費用。監造活動發生於工程期間，仍不能據此改列為實際工程費用或管理費、營造保險等間接費。",
+    "optionExplanations": [
+      "與間接工程費的性質及清單不同",
+      "作業發生在施工期不等於此費用類別",
+      "正確：監造費是該款明列項目",
+      "有明文可在該費用類別申請"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 4 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2574",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2574,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "外牆整新實施工程總費用900萬元，規範要求的立面及屋頂突出物修繕與老舊招牌等拆除兩類均有，合計290萬元。第4點第二項的比例檢核結果如何？",
+    "options": [
+      "少40萬元，門檻是330萬元",
+      "有列兩類就不必看費用比例",
+      "差10萬元才達門檻300萬元",
+      "290萬元達門檻，因已超過四分之一"
+    ],
+    "answer": 2,
+    "solution": "第4點第二項要求兩類指定工程都要有，且費用合計占實施工程總額三分之一以上。900萬的三分之一是300萬，290萬還差10萬；兩類工程有做仍要另外檢驗支出比例。",
+    "explanation": "第4點第二項要求兩類指定工程都要有，且費用合計占實施工程總額三分之一以上。900萬的三分之一是300萬，290萬還差10萬；兩類工程有做仍要另外檢驗支出比例。",
+    "optionExplanations": [
+      "九百的三分之一不是三百三十",
+      "工程類別和費用比例是累積條件",
+      "正確：正確計算分母及差額",
+      "錯把比例降為四分之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 4 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2575",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2575,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "同一臺北市建物希望同時申請外牆安全整新與結構安全補強這兩類補助。第5點就兩案一同送件如何規定？",
+    "options": [
+      "兩案合併後不用核對原先資格",
+      "其中一案合格即自動補助兩案",
+      "只能二擇一永遠不得併申請",
+      "可以併同申請，但資格和額度分別檢討"
+    ],
+    "answer": 3,
+    "solution": "第5點允許整新補助與補強補助併同提出，但仍須分別審查每一類資格與補助額度。便利送件形式與實質門檻互不抵銷，不能沿用其中一案的審核結果概括處理另一案。",
+    "explanation": "第5點允許整新補助與補強補助併同提出，但仍須分別審查每一類資格與補助額度。便利送件形式與實質門檻互不抵銷，不能沿用其中一案的審核結果概括處理另一案。",
+    "optionExplanations": [
+      "併送不會消滅各自門檻",
+      "兩案審查不相互取代",
+      "忽略允許併同申請的規定",
+      "正確：送件可一併，實質各自檢討"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 5 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2576",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2576,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "臺北市老舊建物尚有未處理的既存違章建築。審查人員在適用當年公告時，須如何理解第5點所稱25%？",
+    "options": [
+      "完全不需以安全和景觀影響評估",
+      "一有違建無條件固定減25%",
+      "按違建對環境安全及都市景觀影響定酌減幅度，原則不逾25%",
+      "無論公告內容，法律規定最多只可減10%"
+    ],
+    "answer": 2,
+    "solution": "第5點將酌減幅度列為市府每年公告事項，並要求視既存違章建築對環境安全及都市景觀的影響決定，以不逾25%為原則。這不是全案都自動減固定比例的機制。",
+    "explanation": "第5點將酌減幅度列為市府每年公告事項，並要求視既存違章建築對環境安全及都市景觀的影響決定，以不逾25%為原則。這不是全案都自動減固定比例的機制。",
+    "optionExplanations": [
+      "影響程度正是條文明列考量",
+      "原則上限不是固定扣減值",
+      "正確：反映公告及個別影響因素，保留原則限制",
+      "原則數字不是10%"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 5 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2577",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2577,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "承辦臺北市外牆整新補助，申請人聯繫設計單位後打算年底寄到區公所。依第6點第一項，正式申請應於何時向哪個機關提出？",
+    "options": [
+      "工程完工後任何時間向區公所提出",
+      "市府公告受理期間內向臺北市都市更新處提出",
+      "每年固定元旦向地政事務所提出",
+      "在收到撥款後向主管機關補提正式申請"
+    ],
+    "answer": 1,
+    "solution": "第6點第一項把受理期間交由市府公告，並指定臺北市都市更新處收件。即使建築許可由都市發展局核發，也不能把申請補助和申請建築許可視為同一個送件窗口。",
+    "explanation": "第6點第一項把受理期間交由市府公告，並指定臺北市都市更新處收件。即使建築許可由都市發展局核發，也不能把申請補助和申請建築許可視為同一個送件窗口。",
+    "optionExplanations": [
+      "區公所不是指定窗口，時間也非法定",
+      "正確：時間與受理機關皆符合",
+      "沒有固定元旦及地政送件要求",
+      "正式申請先於核准、撥款"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 6 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2578",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2578,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "補助由選定代表人提出，施工範圍內有12名區分所有權人；已有7人簽委託書，應有部分合計正好50%。依第6點第二項，是否符合替代文件的人數與持分要求？",
+    "options": [
+      "符合，兩項只要一項過半",
+      "符合，應有部分50%已過半",
+      "尚不符合，7人過半但應有部分等於半數而非過半",
+      "尚不符合，原因是12人必須全數簽同意"
+    ],
+    "answer": 2,
+    "solution": "第6點第二項讓選定代表人以委託書改代管理組織報備及會議紀錄，但委託人數及其持分合計均須過半。7除以12大於50%，持分卻正好50%，所以此時憑該份文件仍不足。",
+    "explanation": "第6點第二項讓選定代表人以委託書改代管理組織報備及會議紀錄，但委託人數及其持分合計均須過半。7除以12大於50%，持分卻正好50%，所以此時憑該份文件仍不足。",
+    "optionExplanations": [
+      "兩項都必須符合",
+      "正好一半不是過半",
+      "正確：辨明人數達標但持分未達",
+      "沒有全數都要簽的明文"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 6 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2579",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2579,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "臺北市建物因天然災害造成災損申請整新補助，第6點第一項第七款本要求未曾受補助切結書。此案應改附何種資料？",
+    "options": [
+      "天然災害造成災損的相關證明",
+      "一律同時附原切結與租約作為替代",
+      "可完全無資料，由承包商口頭說明即可",
+      "一般住戶關心公共安全的聯署"
+    ],
+    "answer": 0,
+    "solution": "第6點末項專對天然災損，免本點第一項第七款的切結書，改附證明天然災害造成災損的資料。免附一種文件有指定替代項目，且沒有放寬到不需證明災害或省去其他文件。",
+    "explanation": "第6點末項專對天然災損，免本點第一項第七款的切結書，改附證明天然災害造成災損的資料。免附一種文件有指定替代項目，且沒有放寬到不需證明災害或省去其他文件。",
+    "optionExplanations": [
+      "正確：符合受災案明定的替代文件",
+      "條文沒有要求以租約代替",
+      "不是完全免除文件義務",
+      "聯署不能證明天然災損"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 6 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2580",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2580,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "申請臺北市老舊建物外牆安全整新補助，文件已齊。按第7點前兩款由誰審查、誰發核准函？",
+    "options": [
+      "更新處書面審查；通過後由都發局核發補助核准函",
+      "區公所先審，地政事務所發核准函",
+      "都發局收到文件即由承攬人自行發核准函",
+      "施工委員會審查後直接撥款，不必核准函"
+    ],
+    "answer": 0,
+    "solution": "第7點由都市更新處就申請文件作書面審查，通過後由都市發展局發給補助核准函。該函才是後續洽辦請款的基礎，不會因已報件或領建築許可而取代補助核准。",
+    "explanation": "第7點由都市更新處就申請文件作書面審查，通過後由都市發展局發給補助核准函。該函才是後續洽辦請款的基礎，不會因已報件或領建築許可而取代補助核准。",
+    "optionExplanations": [
+      "正確：正確區分兩個工作角色",
+      "不是本點指定機關",
+      "私人承攬人不能核發行政核准函",
+      "撥款必須循補助程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 7 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2581",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2581,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "外牆整新補助在初審仍缺資料，且能補正。按第7點，都發局兩次書面通知的補正期限各是多少？",
+    "options": [
+      "第一次14日，第二次30日",
+      "第一次30日，第二次14日",
+      "第一次和第二次一律30日",
+      "任一階段只准7日"
+    ],
+    "answer": 1,
+    "solution": "第7點對補助申請可補正的案件，設定二次上限，第一次三十日、第二次十四日。第二次到期未補或仍補不全，得駁回；不能把兩次等量配置或索取第三次視為當然。",
+    "explanation": "第7點對補助申請可補正的案件，設定二次上限，第一次三十日、第二次十四日。第二次到期未補或仍補不全，得駁回；不能把兩次等量配置或索取第三次視為當然。",
+    "optionExplanations": [
+      "顛倒兩次期限",
+      "正確：與規範兩次期限相符",
+      "第二次期間較短，不是三十日",
+      "七日不是本點所定期間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 7 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2582",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2582,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "補助核准函已送達兩個月，核准補助款為160萬元，申請人備妥第8點第一項第一款要求資料。依該款此階段最高可申請多少？",
+    "options": [
+      "80萬元",
+      "40萬元",
+      "160萬元",
+      "120萬元"
+    ],
+    "answer": 0,
+    "solution": "第8點第一項第一款允許自核准函送達起三個月內提出先行撥款，但上限為核准補助款的一半。160萬元乘50%為80萬元，這不是重新調整核准總金額，也不是請領全部補助的時點。",
+    "explanation": "第8點第一項第一款允許自核准函送達起三個月內提出先行撥款，但上限為核准補助款的一半。160萬元乘50%為80萬元，這不是重新調整核准總金額，也不是請領全部補助的時點。",
+    "optionExplanations": [
+      "正確：按核准額上限一半計算",
+      "誤把上限定為四分之一",
+      "在此階段不能先請領全部",
+      "等於75%，超過本款"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 8 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2583",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2583,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "補助核准函送達後尚未取得使用許可。按照第8點第一項第二款，標準情形下申請使用許可與之後請尾款的期間從何時起算？",
+    "options": [
+      "兩者都從補助核准函送達起三個月內",
+      "收款後一年內再申請使用許可",
+      "只要已申請使用許可，尾款沒有時間限制",
+      "核准函送達起一年內申請使用許可；取得該許可後三個月內申請撥款"
+    ],
+    "answer": 3,
+    "solution": "規範分別要求自核准函送達起一年內向都發局申請使用許可，取得許可後再於三個月內申請剩餘或全額撥付。可依規定申請展期，但不能把起算時點合成同一項。",
+    "explanation": "規範分別要求自核准函送達起一年內向都發局申請使用許可，取得許可後再於三個月內申請剩餘或全額撥付。可依規定申請展期，但不能把起算時點合成同一項。",
+    "optionExplanations": [
+      "遺漏申請使用許可的一年期",
+      "把撥款及取得使用許可的順序顛倒",
+      "取得許可後仍有請款期間",
+      "正確：指出兩件事各自期限與起算點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 8 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2584",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2584,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "整新補助案已依法及時申請並取得使用許可，且未曾申請預撥。依第8點，在取得許可後三個月內資料齊全時可以怎麼請？",
+    "options": [
+      "不得請領，因未在三個月內先請第一階段款",
+      "必須先回溯取得第一次預撥，再請第二筆",
+      "可一次申請撥付全部核准補助款",
+      "充其量可領核准額的50%，另一半自動失效"
+    ],
+    "answer": 2,
+    "solution": "第8點第一項第二款允許取得使用許可後，在三個月內檢附應備文件請領剩餘款或一次領取全部核准補助款。第一款的預撥是得申請而非強制，所以沒有預撥不構成失權。",
+    "explanation": "第8點第一項第二款允許取得使用許可後，在三個月內檢附應備文件請領剩餘款或一次領取全部核准補助款。第一款的預撥是得申請而非強制，所以沒有預撥不構成失權。",
+    "optionExplanations": [
+      "把得申請的選項誤作必辦程序",
+      "預撥不是領款必要前置程序",
+      "正確：一次撥付路徑已有明文",
+      "不適用預撥階段的50%上限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 8 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2585",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2585,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "臺北市外牆整新取得使用許可後，請領剩餘補助款。與先行預撥的文件相比，哪一組資料屬第8點尾款階段明定且有助驗證完成成果？",
+    "options": [
+      "任何階段都只需要核准函",
+      "只須屋齡自填表",
+      "只須施工廠商通訊地址，無須成果資料",
+      "都發局受理使用許可證明及核發的許可影本、具竣工書圖及電子檔的成果報告"
+    ],
+    "answer": 3,
+    "solution": "第8點第一項第一款先行撥款只取第三款第一目至第六目；第二款在取得使用許可後請款，須按第三款完整送件。使用許可的受理、核發證據及竣工圖檔，讓機關核對成果。",
+    "explanation": "第8點第一項第一款先行撥款只取第三款第一目至第六目；第二款在取得使用許可後請款，須按第三款完整送件。使用許可的受理、核發證據及竣工圖檔，讓機關核對成果。",
+    "optionExplanations": [
+      "核准函不能證明成果已完成",
+      "屋齡資料不代替成果文件",
+      "廠商聯絡資訊不是法定最後階段檢附要件",
+      "正確：正是全部請款新增的完成證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 8 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2586",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2586,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "依規範第8點第一項第二款的使用許可申請期限，申請人已經就此事項取得兩次展期，想第三次申請十五日。何者正確？",
+    "options": [
+      "不能再依該項取得第三次，短於三個月也不例外",
+      "可以，因本次只有十五日",
+      "可以，只要三次合計不超過一年",
+      "應把第一次展期期限改名為撥款期限再展延"
+    ],
+    "answer": 0,
+    "solution": "第8點第二項對申請使用許可及申請撥款的展期分別限制次數，各以二次為限，所准展期不得超過三個月。就同一使用許可申請事項已用兩次，不能以新申請的日數短而突破次數。",
+    "explanation": "第8點第二項對申請使用許可及申請撥款的展期分別限制次數，各以二次為限，所准展期不得超過三個月。就同一使用許可申請事項已用兩次，不能以新申請的日數短而突破次數。",
+    "optionExplanations": [
+      "正確：分開檢驗各事項的次數與期間",
+      "日數再短也仍是第三次",
+      "沒有一年合計取代次數的安排",
+      "兩種期限用途不同不能改名挪用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 8 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2587",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2587,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "補助案已獲核准，卻從未依第8點第二項申請展期，且超過第一項第二款請款期間後才提出尾款申請。依第8點第四項由都發局如何處理？",
+    "options": [
+      "得駁回申請",
+      "一定要全額撥付，因核准函已送達",
+      "須自動核給展期後再必然准請款",
+      "必須追繳完全未撥付的全部金額"
+    ],
+    "answer": 0,
+    "solution": "第8點第四項就未依法申請展期、展期後仍屆期未提出或繳件補正不全等情形，給都發局駁回申請的權限。補助核准並不代表領款可無期限進行，仍須依當階段請款時點。",
+    "explanation": "第8點第四項就未依法申請展期、展期後仍屆期未提出或繳件補正不全等情形，給都發局駁回申請的權限。補助核准並不代表領款可無期限進行，仍須依當階段請款時點。",
+    "optionExplanations": [
+      "正確：符合請款階段逾期且未展期的處理",
+      "核准函不取代請款期限",
+      "展期須敘明理由申請，不是自動",
+      "未撥付與返還已支付補助責任不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 8 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2588",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2588,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "受補助的臺北市老舊建物整新完成，管委會認為只要施工廠商仍在保固，公共部分可完全不做管理。第9點何者正確？",
+    "options": [
+      "更新處須每日接管並代管大樓",
+      "廠商保固完全取代後續管理",
+      "補助撥付後環境維護不再有人負責",
+      "管理委員會等仍應善盡後續管理維護責任"
+    ],
+    "answer": 3,
+    "solution": "第9點把持續管理維護責任交給管委會、管理負責人或施工範圍內區分所有權人等。工程保固是承攬品質責任，與平時公共部位管理義務不同，不會因仍在保固而被完全移轉。",
+    "explanation": "第9點把持續管理維護責任交給管委會、管理負責人或施工範圍內區分所有權人等。工程保固是承攬品質責任，與平時公共部位管理義務不同，不會因仍在保固而被完全移轉。",
+    "optionExplanations": [
+      "機關檢查不等於日常代管",
+      "保固與日常維護不是相同責任",
+      "條文明定後續責任仍存在",
+      "正確：依法回到指定管理主體"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 9 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2589",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2589,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "臺北市都市更新處規劃對獲准補助建物進行事後查核。依第9點，例行書面檢查應多久，是否一律須每次現勘？",
+    "options": [
+      "每月必須實地查核，免書面檢查",
+      "每五年才首次書面檢查",
+      "領款後不能再查詢或訪查",
+      "每半年書面檢查，實地訪查視情況"
+    ],
+    "answer": 3,
+    "solution": "第9點要求更新處每半年辦理書面檢查，實地訪查則由更新處視情況派員。書面檢查是固定追蹤節奏，不應理解為現勘每次都必須進行，也不能變成只有期滿一次查核。",
+    "explanation": "第9點要求更新處每半年辦理書面檢查，實地訪查則由更新處視情況派員。書面檢查是固定追蹤節奏，不應理解為現勘每次都必須進行，也不能變成只有期滿一次查核。",
+    "optionExplanations": [
+      "條文不是每月必現勘",
+      "五年不是書面檢查的週期",
+      "核准和發款沒有終止事後查核",
+      "正確：正確區分固定書面檢查與按需現勘"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 9 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2590",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2590,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "某臺北市補助案撥款滿四年，受補助人無天然災害或其他經都發局同意的理由，任意拆除受補助工程項目。依第10點何者正確？",
+    "options": [
+      "毋須看情節，一律命返還兩倍",
+      "都發局得視情節撤銷或廢止全部或部分補助，並命返還已撥款",
+      "只能提醒，不得處理已撥金額",
+      "領款超過三年後可無條件拆除"
+    ],
+    "answer": 1,
+    "solution": "第10點對撥款後五年內擅自拆除或變更指定受補助工程設有追繳機制，除非因天然災害或其他因素經同意。四年仍在五年內，得視情節撤銷或廢止並命返還全額或部分。",
+    "explanation": "第10點對撥款後五年內擅自拆除或變更指定受補助工程設有追繳機制，除非因天然災害或其他因素經同意。四年仍在五年內，得視情節撤銷或廢止並命返還全額或部分。",
+    "optionExplanations": [
+      "沒有兩倍金額且須視情節",
+      "正確：限制期間與裁量方式皆符",
+      "已撥款也在可能返還範圍",
+      "條文不是以三年為期限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 10 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2591",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2591,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "臺北市已核准的補助案在事後查核時，管理單位沒有正當理由，拒絕更新處派員實地訪查。依第10點何者正確？",
+    "options": [
+      "屬得視情節撤銷或廢止補助及命返還相應款項的事由",
+      "只有自然災害造成拒絕時，才會成立追繳事由",
+      "只要原來申請文件真的，就永遠不能處理補助",
+      "拒絕現勘只影響後續其他建物的申請"
+    ],
+    "answer": 0,
+    "solution": "第10點第三款把無正當理由規避、妨礙或拒絕實地訪查列為獨立事由。即使申請文件完全真實，已領補助仍須配合合理的事後查核；處置範圍由都發局視情節決定。",
+    "explanation": "第10點第三款把無正當理由規避、妨礙或拒絕實地訪查列為獨立事由。即使申請文件完全真實，已領補助仍須配合合理的事後查核；處置範圍由都發局視情節決定。",
+    "optionExplanations": [
+      "正確：拒絕訪查本身符合所列情況",
+      "本款看拒絕是否有正當理由，不要求天然災害",
+      "文件不實只是一種事由",
+      "本案的原補助也可能被處置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 10 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2592",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2592,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "臺北市都市更新基金當年度補助預算已用罄，但仍有熱心住戶要送老舊建物整新案。依第11點可由都發局如何處理？",
+    "options": [
+      "讓管委會自行決定調用任何一項市府預算",
+      "只能永久停止此補助，不能等下年度",
+      "得公告停止受理，或移至下年度辦理",
+      "預算用罄仍必須當年度全額核給"
+    ],
+    "answer": 2,
+    "solution": "第11點的補助經費由臺北市都市更新基金支應，並受當年度預算額度限制。年度經費用罄後，都發局得公告停止受理或移到下一年度辦理，而非沒有預算仍須立即核給。",
+    "explanation": "第11點的補助經費由臺北市都市更新基金支應，並受當年度預算額度限制。年度經費用罄後，都發局得公告停止受理或移到下一年度辦理，而非沒有預算仍須立即核給。",
+    "optionExplanations": [
+      "民間管委會無權自行調度市府預算",
+      "條文允許下一年度辦理",
+      "正確：符合基金預算用罄的兩種處理",
+      "忽略當年度預算上限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 11 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2593",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2593,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市老舊建物整新補助",
+    "question": "臺北市補助個案有一項預算執行事項未在本作業規範規定。依第13點，接續應查哪一層地方規定？",
+    "options": [
+      "只能由申請人自行決定",
+      "臺北市政府各機關（基金）對民間團體及個人補（捐）助預算執行應注意事項",
+      "不必有任何補充規定，直接當作不受拘束",
+      "以施工廠商標準報價單代替補充行政規則"
+    ],
+    "answer": 1,
+    "solution": "第13點指定規範未規定的事項，應依臺北市政府各機關（基金）對民間團體及個人補（捐）助預算執行應注意事項辦理。不存在特別規定，不表示承辦人可把財務處理交私人自由處置。",
+    "explanation": "第13點指定規範未規定的事項，應依臺北市政府各機關（基金）對民間團體及個人補（捐）助預算執行應注意事項辦理。不存在特別規定，不表示承辦人可把財務處理交私人自由處置。",
+    "optionExplanations": [
+      "申請人不能自行制定政府預算執行規則",
+      "正確：對應規範明定的補充依據",
+      "有指定的補充規則可查",
+      "廠商報價不是補助預算執行依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市地方補助行政規則 FL088307；114 年 12 月 8 日修正，第 8 點自同年 12 月 22 日生效。年度受理期與額度以市府公告為準。",
+    "explanationSources": [
+      {
+        "title": "臺北市協助老舊建築物外牆安全整新及結構安全補強補助作業規範第 13 點（114/12/08 版）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL088307"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2195",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2195,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "一片牆、同批同齡的自由試件及跨越狹窄接縫的位移計在冷卻期間同步量測。要估計牆的軸向機械應變，還需要哪項配對？",
+    "options": [
+      "僅牆上兩個溫度值",
+      "僅縫兩側相對位移除以牆長",
+      "僅同批試件抗壓強度",
+      "同方向同量測時段的牆體總應變與試件自由應變"
+    ],
+    "answer": 3,
+    "solution": "牆體總應變包括溫度、收縮及受拘束引起的機械應變。若自由試件有可比的溫濕歷程，可將其自由應變從同時段牆體總應變扣除以估計機械分量；接縫相對位移不是牆身連續量測的替代。",
+    "explanation": "牆體總應變包括溫度、收縮及受拘束引起的機械應變。若自由試件有可比的溫濕歷程，可將其自由應變從同時段牆體總應變扣除以估計機械分量；接縫相對位移不是牆身連續量測的替代。",
+    "optionExplanations": [
+      "溫度資訊只涵蓋自由變形的一部分",
+      "跨縫量測把局部開口混入",
+      "抗壓強度無法分解應變",
+      "正確：兩項相減能分離自由變形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：早齡混凝土行為及熱濕變形",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/04122/02.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2196",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2196,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "教學模型中，新牆與舊基座視為無滑移並聯的兩軸桿；端部可共同移動，整組不受軸向外力。新牆自由應變 −300 με，舊座為 0，兩構件 EA 分別為 2 與 3 倍同一基準。牆的約束機械應變？",
+    "options": [
+      "0 με",
+      "+180 με",
+      "+120 με",
+      "−180 με"
+    ],
+    "answer": 1,
+    "solution": "相容條件要求兩桿總應變相同；無外力使兩內力相加為零。用各軸向剛度加權得共同應變 −120 με，新牆機械應變為 −120−(−300)＝+180 με，表示新牆受拉而舊座受壓。共同縮短不代表構件內力為零。",
+    "explanation": "相容條件要求兩桿總應變相同；無外力使兩內力相加為零。用各軸向剛度加權得共同應變 −120 με，新牆機械應變為 −120−(−300)＝+180 με，表示新牆受拉而舊座受壓。共同縮短不代表構件內力為零。",
+    "optionExplanations": [
+      "整體無外力仍能有自平衡內力",
+      "正確：兼顧平衡與相容後正確",
+      "120 是共同縮短量的量值",
+      "符號反向為機械壓縮"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-2-2002：混凝土熱變形與內外拘束",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2002.pdf#page=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2197",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2197,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "假想長稜柱兩端自由、斷面溫度沿深度完全線性，溫度沿長向不變，採小變形平截面且共同線膨脹係數。不計端區及額外約束，哪個描述正確？",
+    "options": [
+      "只要斷面有溫差即必生軸拉應力",
+      "平均伸縮與自由彎曲可同時容納該溫度場",
+      "自由彎曲後仍須保留均勻熱軸力",
+      "端部自由所以不能出現曲率"
+    ],
+    "answer": 1,
+    "solution": "線性溫度場產生常數加一次項的自由應變，恰可由平均伸縮和截面轉動所形成的線性應變分布完全配合。本題在理想平截面模型沒有剩餘機械應變；非線性溫度場或轉角被擋則不一定。",
+    "explanation": "線性溫度場產生常數加一次項的自由應變，恰可由平均伸縮和截面轉動所形成的線性應變分布完全配合。本題在理想平截面模型沒有剩餘機械應變；非線性溫度場或轉角被擋則不一定。",
+    "optionExplanations": [
+      "溫差本身不保證形變受拘束",
+      "正確：自由形變可逐點相容",
+      "無應變差也無淨軸力",
+      "端部自由容許溫度曲率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-2-2002：混凝土熱變形與內外拘束",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2002.pdf#page=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2198",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2198,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "假想對稱三帶斷面，兩外帶加中央帶面積及彈性模數均相同，兩外帶自由熱應變均 −150 με，中央帶為 0。構件無外力、平截面；忽略泊松效應。何者是機械應變？",
+    "options": [
+      "外帶各 +50 με、中央 −100 με",
+      "外帶各 −150 με、中央 0",
+      "外帶各 +150 με、中央 0",
+      "三帶各 −100 με"
+    ],
+    "answer": 0,
+    "solution": "溫度場對稱使曲率為零，無軸向外力則斷面機械應變加總為零。共同總應變是三帶自由應變的平均 −100 με，外帶欲縮更多而受拉，中央反被外帶拖縮而受壓。",
+    "explanation": "溫度場對稱使曲率為零，無軸向外力則斷面機械應變加總為零。共同總應變是三帶自由應變的平均 −100 με，外帶欲縮更多而受拉，中央反被外帶拖縮而受壓。",
+    "optionExplanations": [
+      "正確：相加為零且逐帶相容",
+      "這組是給定的自由應變",
+      "未滿足整個斷面的內力平衡",
+      "共同總應變不等於逐帶機械應變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-2-2002：混凝土熱變形與內外拘束",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2002.pdf#page=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2199",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2199,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "兩面混凝土試驗牆截面平均溫度下降相同。甲核心與表面溫差小但底部黏結牢固；乙與基座可自由滑移但表面快速降溫且核心仍熱。哪項機制比較可信？",
+    "options": [
+      "兩者只受相同外拘束",
+      "甲一定沒有熱應力",
+      "乙一定沒有熱應力",
+      "甲可有外拘束應力，乙可有內拘束應力"
+    ],
+    "answer": 3,
+    "solution": "外部拘束是基座等鄰接構件限制整體伸縮；內拘束由截面不同部位自由變形不一致且變形需相容引起。甲與乙雖平均降溫相同，卻分別保留外拘束與內拘束的來源，不能由平均值判定。",
+    "explanation": "外部拘束是基座等鄰接構件限制整體伸縮；內拘束由截面不同部位自由變形不一致且變形需相容引起。甲與乙雖平均降溫相同，卻分別保留外拘束與內拘束的來源，不能由平均值判定。",
+    "optionExplanations": [
+      "平均降溫不表示邊界相同",
+      "溫差小不代表基座放開",
+      "可滑不排除不同深度互相拘束",
+      "正確：辨別了兩種限制來源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-2-2002：混凝土熱變形與內外拘束",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2002.pdf#page=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2200",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2200,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "一根全拘束試驗桿於 22°C 入模，最高 46°C，觀測確認冷卻經 41°C 時軸力通過零。簡化模型只算該時起至 27°C 的降溫，以 α＝10 με/°C、E＝20 GPa、不計鬆弛。所得拉應力為何？",
+    "options": [
+      "3.8 MPa",
+      "2.8 MPa",
+      "1.0 MPa",
+      "−2.8 MPa"
+    ],
+    "answer": 1,
+    "solution": "題目指定以量得的零應力狀態起算，冷卻幅度為 41−27＝14°C，受阻的自由收縮為 140 με。用指定的固定彈性模數相乘得 2.8 MPa 拉應力，不能以入模或最高溫取代指定起點。入模時材料尚可能沒有題定的有效拘束。",
+    "explanation": "題目指定以量得的零應力狀態起算，冷卻幅度為 41−27＝14°C，受阻的自由收縮為 140 με。用指定的固定彈性模數相乘得 2.8 MPa 拉應力，不能以入模或最高溫取代指定起點。入模時材料尚可能沒有題定的有效拘束。",
+    "optionExplanations": [
+      "誤用最高溫 46°C",
+      "正確：使用量得起點和張拉符號",
+      "誤用入模溫度差的量值",
+      "冷卻被擋是拉不是壓"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：HIPERPAV 早齡行為現場驗證與應力鬆弛",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/execsumm/execsumm.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2201",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2201,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "全拘束試驗件有兩段溫降：先降 8°C、該段 E＝10 GPa，後降 6°C、該段 E＝25 GPa；α＝10 με/°C。按題設增量模型，既有應力不因 E 改變而重算，從零起不計徐變收縮。終值應力？",
+    "options": [
+      "1.5 MPa",
+      "1.4 MPa",
+      "3.5 MPa",
+      "2.3 MPa"
+    ],
+    "answer": 3,
+    "solution": "先段增量 10000×80×10⁻⁶＝0.8 MPa，後段增量 25000×60×10⁻⁶＝1.5 MPa，冷卻都造成拉應力，合計 2.3 MPa。該答案依題定歷程模型成立，不把終齡模數乘回早期的全部溫降。兩階段先各算自由應變再決定應力增量，切勿先取兩段模數的算術平均。",
+    "explanation": "先段增量 10000×80×10⁻⁶＝0.8 MPa，後段增量 25000×60×10⁻⁶＝1.5 MPa，冷卻都造成拉應力，合計 2.3 MPa。該答案依題定歷程模型成立，不把終齡模數乘回早期的全部溫降。兩階段先各算自由應變再決定應力增量，切勿先取兩段模數的算術平均。",
+    "optionExplanations": [
+      "漏掉第一段已累積拉應力",
+      "以首段模數算全部冷卻",
+      "以最後模數算完整 14°C",
+      "正確：是同號增量正確相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：早齡混凝土行為及熱濕變形",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/04122/02.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2202",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2202,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "三時點的同齡軸拉強度與預估拉應力如下：12 h 為 1.0 與 0.85 MPa；18 h 為 1.4 與 1.12 MPa；24 h 為 2.0 與 1.60 MPa。按應力除以同齡強度，何時最接近 1？",
+    "options": [
+      "三個相同",
+      "18 h",
+      "12 h",
+      "24 h"
+    ],
+    "answer": 2,
+    "solution": "三時點的拉應力與同齡抗拉強度之比依序為 0.85、0.80、0.80。風險比較需相對於當時的抗力，而非直接看絕對應力大小；題中比值是離散時點指標，不代表時點之間也都安全。",
+    "explanation": "三時點的拉應力與同齡抗拉強度之比依序為 0.85、0.80、0.80。風險比較需相對於當時的抗力，而非直接看絕對應力大小；題中比值是離散時點指標，不代表時點之間也都安全。",
+    "optionExplanations": [
+      "後兩點同值但第一點不同",
+      "比值只有 0.80",
+      "正確：0.85 最大",
+      "應力最大但強度亦較高"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：早齡混凝土行為及熱濕變形",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/04122/02.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2203",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2203,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "假想新牆平面中水平方向因底部與舊座黏結而成為近似唯一主拉方向。若觀察的是理想張開型初裂面，從牆正面最可能看到哪種走向？",
+    "options": [
+      "表面不可能看見裂縫",
+      "近水平裂縫",
+      "近垂直裂縫",
+      "與水平正交的兩組裂縫必同時生成"
+    ],
+    "answer": 2,
+    "solution": "單一水平主拉應力下，理想張開型裂面法向大致沿主拉方向，牆面裂線因此近垂直。這是由題定主應力判斷方向，不等同於憑現場裂縫方向即可唯一診斷成因。",
+    "explanation": "單一水平主拉應力下，理想張開型裂面法向大致沿主拉方向，牆面裂線因此近垂直。這是由題定主應力判斷方向，不等同於憑現場裂縫方向即可唯一診斷成因。",
+    "optionExplanations": [
+      "若表面達張拉條件可以觀察到裂線",
+      "水平線更符合近垂直張拉",
+      "正確：裂面法向近水平故表面裂線近垂直",
+      "未給兩向同時達到張開條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-2-2002：混凝土熱變形與內外拘束",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2002.pdf#page=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2204",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2204,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "密封未受力試件與不密封試件來自同批，溫度歷程已匹配。密封總縮短 90 με，未密封總縮短 150 με；假定密封只消除外界水分逸散，不改變其他作用。此比較能直接估哪項？",
+    "options": [
+      "溫度應變恰為 90 με",
+      "全部自生收縮 150 με",
+      "額外乾燥收縮 60 με",
+      "額外乾燥收縮 240 με"
+    ],
+    "answer": 2,
+    "solution": "兩支試件的共同溫度及自生變形在作差後互相抵銷，不密封試件多縮短 150−90＝60 με。此值是題設控制下的乾燥差量，不能據此把密封試件所有應變都歸成某一成分。",
+    "explanation": "兩支試件的共同溫度及自生變形在作差後互相抵銷，不密封試件多縮短 150−90＝60 με。此值是題設控制下的乾燥差量，不能據此把密封試件所有應變都歸成某一成分。",
+    "optionExplanations": [
+      "90 仍可能包含自生收縮",
+      "150 是未密封總縮短",
+      "正確：正確扣除同時段共同成分",
+      "扣除共同成分不是把兩量相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：早齡混凝土行為及熱濕變形",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/04122/02.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2205",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2205,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "一支完全封閉的試體沒有外水交換，溫度由控制箱保持不變，但確認水泥仍在水化，未受力試件出現持續縮短。已排除量測偏差，哪個機制沒有被排除？",
+    "options": [
+      "外界蒸發導致的乾燥收縮",
+      "完全拘束反力",
+      "降溫收縮",
+      "自生收縮"
+    ],
+    "answer": 3,
+    "solution": "封閉條件限制與外界的水分交換，卻不能阻止材料內部因持續水化而改變孔隙濕度與體積；在恆溫無荷載試體發生的自由縮短，仍可能包含常稱為自生收縮的成分。",
+    "explanation": "封閉條件限制與外界的水分交換，卻不能阻止材料內部因持續水化而改變孔隙濕度與體積；在恆溫無荷載試體發生的自由縮短，仍可能包含常稱為自生收縮的成分。",
+    "optionExplanations": [
+      "題設已排除與外界交換",
+      "未受力自由試體不存在此端部反力",
+      "題中溫度沒有下降",
+      "正確：可由水化與內部自乾燥造成"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-2-2002：混凝土熱變形與內外拘束",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2002.pdf#page=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2206",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2206,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "假想剛性夾具原先留有 0.5 mm 軸向空隙，桿在升溫時先自由伸長，熱峰值時若無拘束，總自由伸長應為 0.9 mm。接觸後不滑動，E＝18 GPa，長 3 m。峰值均勻應力？",
+    "options": [
+      "約 +2.4 MPa",
+      "0 MPa",
+      "約 −5.4 MPa",
+      "約 −2.4 MPa"
+    ],
+    "answer": 3,
+    "solution": "先用自由伸長填滿端部空隙，只有剩餘 0.9−0.5＝0.4 mm 的伸長被擋。軸向機械應變為 −0.4/3000，與題設模數相乘得 −2.4 MPa，負值代表接觸後形成壓應力。這項結論限於題設剛性夾具，不涵蓋接觸面局部承壓。",
+    "explanation": "先用自由伸長填滿端部空隙，只有剩餘 0.9−0.5＝0.4 mm 的伸長被擋。軸向機械應變為 −0.4/3000，與題設模數相乘得 −2.4 MPa，負值代表接觸後形成壓應力。這項結論限於題設剛性夾具，不涵蓋接觸面局部承壓。",
+    "optionExplanations": [
+      "本題頂住後不能伸長產生壓縮",
+      "自由伸長已大於間隙",
+      "錯把所有自由伸長視為受阻",
+      "正確：扣去閉合前自由行程且符號正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-2-2002：混凝土熱變形與內外拘束",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2002.pdf#page=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2207",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2207,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "混凝土試驗桿突然降溫後端部始終固定，溫度隨後保持不變；已排除其他自由收縮。量測顯示 2 小時後拉力低於剛降溫時，且確認未裂。哪個解釋符合基本時變材料行為？",
+    "options": [
+      "固定總應變下出現應力鬆弛",
+      "持續降溫使機械伸長增加",
+      "拘束突然反向成壓應力",
+      "固定應力下的徐變量測"
+    ],
+    "answer": 0,
+    "solution": "端點固定使總應變維持不變，但徐變分量可逐漸發展，並由減少的彈性應變予以平衡，因而觀察到拉應力衰減。這個邊界狀態稱應力鬆弛，不是固定荷載試驗。",
+    "explanation": "端點固定使總應變維持不變，但徐變分量可逐漸發展，並由減少的彈性應變予以平衡，因而觀察到拉應力衰減。這個邊界狀態稱應力鬆弛，不是固定荷載試驗。",
+    "optionExplanations": [
+      "正確：固定變形而應力隨時間減少",
+      "題中後續溫度不再下降",
+      "應力變小不代表由拉變壓",
+      "題中量到的是變力不是固定力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：HIPERPAV 早齡行為現場驗證與應力鬆弛",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/execsumm/execsumm.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2208",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2208,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "一根全拘束試驗桿先因降溫帶有 2.0 MPa 拉應力。之後溫度固定、拘束解除，並已量得解除後端部可自由且不接觸其他物件。在不計慣性及塑性下，軸力變化為何？",
+    "options": [
+      "原夾具反力解除；桿可釋放部分彈性伸長，平衡軸力回零",
+      "原拉應力由桿長永久保留",
+      "均勻應力仍在，因解除沒有改變溫度",
+      "必產生同值均勻壓應力"
+    ],
+    "answer": 0,
+    "solution": "降溫造成的自由應變沒有因解除而改變，但原先拉應力來自夾具限制變位。撤去軸向反力後，均勻一維桿可變位以釋放彈性分量；平衡時不再維持原有均勻拉應力。",
+    "explanation": "降溫造成的自由應變沒有因解除而改變，但原先拉應力來自夾具限制變位。撤去軸向反力後，均勻一維桿可變位以釋放彈性分量；平衡時不再維持原有均勻拉應力。",
+    "optionExplanations": [
+      "正確：去除力路後可調整變形",
+      "原長不再由端部約束鎖定",
+      "維持溫度不等於維持拘束",
+      "自由桿無自平衡均勻壓力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-2-2002：混凝土熱變形與內外拘束",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2002.pdf#page=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2209",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2209,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "成熟度示例採線性溫時因子 M＝Σ(T−T₀)Δt，基準 T₀＝−10°C。第一個 4 h 平均 20°C，後 8 h 平均 30°C。M 為何？",
+    "options": [
+      "440°C·h",
+      "560°C·h",
+      "320°C·h",
+      "420°C·h"
+    ],
+    "answer": 0,
+    "solution": "每一階段都先從平均溫度扣除基準，再乘持續時間。四小時貢獻 30×4＝120，後八小時貢獻 40×8＝320，因此累計 440°C·h；此數字仍須專屬材料標定才可換成強度。停留時間不同，不應先把兩個溫度視為同權重。",
+    "explanation": "每一階段都先從平均溫度扣除基準，再乘持續時間。四小時貢獻 30×4＝120，後八小時貢獻 40×8＝320，因此累計 440°C·h；此數字仍須專屬材料標定才可換成強度。停留時間不同，不應先把兩個溫度視為同權重。",
+    "optionExplanations": [
+      "正確：兩階段按各自時間加權並使用基準",
+      "重複加計基準位移",
+      "計入後段但漏前段",
+      "誤用無時間權重的平均溫度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-06-004：成熟度試驗、溫時因子與配比標定",
+        "url": "https://www.fhwa.dot.gov/pavement/pccp/pubs/06004/06004.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2210",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2210,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "兩試件的線性成熟度指標相同，但配比與骨材不同；團隊僅以甲的同配比試驗建立成熟度至抗壓強度曲線。哪個報告結論合理？",
+    "options": [
+      "不能逕把甲的標定曲線轉用到乙，更不能把抗壓曲線直接當抗拉曲線",
+      "兩者都必有 28 天強度",
+      "相同成熟度保證等彈性模數",
+      "相同成熟度保證等抗拉強度"
+    ],
+    "answer": 0,
+    "solution": "成熟度是把溫度與齡期歷程合併的索引，不是強度的直接量測；轉換關係取決於混凝土配比、使用的定義與已標定性能。即使甲能估抗壓強度，也不能無相應資料推給乙或改判抗拉。",
+    "explanation": "成熟度是把溫度與齡期歷程合併的索引，不是強度的直接量測；轉換關係取決於混凝土配比、使用的定義與已標定性能。即使甲能估抗壓強度，也不能無相應資料推給乙或改判抗拉。",
+    "optionExplanations": [
+      "正確：保留配比與性能的標定邊界",
+      "同成熟度不等於特定標準齡期",
+      "模數是獨立材料性能",
+      "同索引沒有提供抗拉資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-06-004：成熟度試驗、溫時因子與配比標定",
+        "url": "https://www.fhwa.dot.gov/pavement/pccp/pubs/06004/06004.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2211",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2211,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "覺得混凝土塊核心最高溫越高，則表面在同一時刻必越受拉。要評估這個推論，以下哪組觀測比單一核心峰值更有辨識力？",
+    "options": [
+      "附近室內相對濕度的七天平均",
+      "同時段多深度溫度、表面應變與可比自由應變",
+      "再增加一支放在同一位置的核心溫度計",
+      "完成後只量永久尺寸"
+    ],
+    "answer": 1,
+    "solution": "核心峰值無法代表同一時刻的溫度分布、表面自由縮短量或拘束條件。跨深度同步溫度提供熱場線索，再把表面總應變和適當參考變形比對，比單一峰值更能辨認表面拉應力的可能來源。",
+    "explanation": "核心峰值無法代表同一時刻的溫度分布、表面自由縮短量或拘束條件。跨深度同步溫度提供熱場線索，再把表面總應變和適當參考變形比對，比單一峰值更能辨認表面拉應力的可能來源。",
+    "optionExplanations": [
+      "周圍濕度平均不等於構件熱場",
+      "正確：兼顧梯度與機械應變",
+      "重複核心點無法量到深度分布",
+      "只量終點會丟失早齡峰值時機"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-2-2002：混凝土熱變形與內外拘束",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2002.pdf#page=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2212",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2212,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "試驗厚板上下表面都較中央冷，面積對稱。在某時刻實測上下表面與中央溫度分別為 30、30、55°C。以此時的對稱資料，不計兩端效應，哪個選法最不適當？",
+    "options": [
+      "同時檢查厚向梯度和支承條件",
+      "把表層與中央應變分開量測",
+      "只用兩表面溫差為零就排除內拘束",
+      "把中央至表面的溫差列入熱場"
+    ],
+    "answer": 2,
+    "solution": "上下相等只代表厚度兩端的量值相同，不是整個斷面等溫。中央比表面高二十五度且分布非線性，內外變形仍可能互拘；若只保留表面兩點，就會把這個非線性熱場錯判成無溫差。",
+    "explanation": "上下相等只代表厚度兩端的量值相同，不是整個斷面等溫。中央比表面高二十五度且分布非線性，內外變形仍可能互拘；若只保留表面兩點，就會把這個非線性熱場錯判成無溫差。",
+    "optionExplanations": [
+      "有助分辨內部與外部拘束",
+      "可直接比對不同深度的反應",
+      "正確：此作法遺漏中央與兩表面的溫差",
+      "可辨識厚度中間有額外峰值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-2-2002：混凝土熱變形與內外拘束",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2002.pdf#page=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2213",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2213,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "同一年齡的甲、乙教學材料在相同溫差下，α 分別為 8 和 12 με/°C，E 分別為 27 和 18 GPa。兩根全拘束、均勻降溫且線彈性；哪個說法正確？",
+    "options": [
+      "甲拉應力較大因其模數較高",
+      "兩根熱拉應力相同但自由收縮不同",
+      "乙為壓應力、甲為拉應力",
+      "乙拉應力較大因其線膨脹係數較高"
+    ],
+    "answer": 1,
+    "solution": "相同降溫量下，拘束熱應力與彈性模數和線膨脹係數的乘積成正比；兩者分別為二十七乘八、十八乘十二，乘積相同。若移除拘束卻會因線膨脹係數不同而有不同自由縮短。",
+    "explanation": "相同降溫量下，拘束熱應力與彈性模數和線膨脹係數的乘積成正比；兩者分別為二十七乘八、十八乘十二，乘積相同。若移除拘束卻會因線膨脹係數不同而有不同自由縮短。",
+    "optionExplanations": [
+      "只看模數而遺漏線膨脹係數",
+      "正確：同乘積但兩自由應變大小有別",
+      "兩根降溫都被擋故都受拉",
+      "只看線膨脹係數而遺漏模數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-2-2002：混凝土熱變形與內外拘束",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2002.pdf#page=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2214",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2214,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "三支獨立且同齡的假想牆條帶 A、B、C，在簡化一維模型中的「總應變、自由應變」分別為 A：(−70, −100)、B：(−100, −200)、C：(−40, −100) με。E 相同，哪支在量測時最可能具有較高軸拉應力？",
+    "options": [
+      "A",
+      "全部相同",
+      "C",
+      "B"
+    ],
+    "answer": 3,
+    "solution": "各測區局部機械應變用總應變扣除相應自由應變，得到三十、一百與六十微應變。於同齡且彈性模數相同的局部判讀，最能反映拉應力大小的是機械分量，不是絕對縮短或自由縮短。",
+    "explanation": "各測區局部機械應變用總應變扣除相應自由應變，得到三十、一百與六十微應變。於同齡且彈性模數相同的局部判讀，最能反映拉應力大小的是機械分量，不是絕對縮短或自由縮短。",
+    "optionExplanations": [
+      "拉應變三十微應變較小",
+      "相同模數並不使不同機械應變變成相同應力",
+      "拉應變六十微應變居中",
+      "正確：機械應變一百微應變最大"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：早齡混凝土行為及熱濕變形",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/04122/02.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2215",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2215,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "兩根小試驗桿最終都降到 20°C；A 齡期初即全長定位，B 可先自由冷卻，直到 23°C 用無初始力方式鎖定。題設兩者鎖定後模型相同、A 的零應力溫度為 36°C。哪支終態拉應力較大？",
+    "options": [
+      "A，因鎖定後降溫幅度較大",
+      "兩者必相同，因終溫相等",
+      "B 完全無應力，因鎖定前未受拘束",
+      "B，因其較晚鎖定"
+    ],
+    "answer": 0,
+    "solution": "判斷受阻縮短要從各自真正開始鎖定的零應力狀態算起。甲自三十六度降至二十度，而乙只在二十三度以下受拘束；在共同線性且不鬆弛的題設中，甲更長的受阻降溫會產生更大拉應力。",
+    "explanation": "判斷受阻縮短要從各自真正開始鎖定的零應力狀態算起。甲自三十六度降至二十度，而乙只在二十三度以下受拘束；在共同線性且不鬆弛的題設中，甲更長的受阻降溫會產生更大拉應力。",
+    "optionExplanations": [
+      "正確：按各自拘束生效點比較",
+      "終態須結合載入路徑與零狀態",
+      "二十三降至二十度仍受拘束",
+      "較晚裝夾少掉一段受阻縮短"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：HIPERPAV 早齡行為現場驗證與應力鬆弛",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/execsumm/execsumm.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2216",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2216,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "教學試件先在完全拘束下，由零應力狀態均勻冷卻 8°C；隨後不解拘束再升溫 5°C。材料為同一常數 E、α 無徐變，並不計收縮。最後哪個敘述正確？",
+    "options": [
+      "總共相當於降溫 13°C 的拉應力",
+      "回到零應力，因曾經歷膨脹",
+      "剩下相當於自零基準降溫 3°C 的拉應力",
+      "相當於升溫 5°C 的壓應力"
+    ],
+    "answer": 2,
+    "solution": "線彈性題設的降溫先增拉，返溫則產生反向應力增量並抵銷其中一部分。溫度與原先零應力基準仍差三度，因此保留拉應力；若發生鬆弛、裂縫或拘束變更，才不可這樣相抵。",
+    "explanation": "線彈性題設的降溫先增拉，返溫則產生反向應力增量並抵銷其中一部分。溫度與原先零應力基準仍差三度，因此保留拉應力；若發生鬆弛、裂縫或拘束變更，才不可這樣相抵。",
+    "optionExplanations": [
+      "把相反方向增量無條件相加",
+      "升溫未返回起算狀態",
+      "正確：保留尚未抵銷的冷卻拉應力",
+      "只計返溫增量而漏掉既有應力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：HIPERPAV 早齡行為現場驗證與應力鬆弛",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/execsumm/execsumm.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2217",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2217,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "某假想薄牆原可沿長向在接縫滑移。保持配比及熱輸入不變，在模型中把該接縫改為可傳遞軸力且不許滑移的連接。這項改動首先改變哪項分析輸入？",
+    "options": [
+      "實際的環境溫度時程必被固定",
+      "水泥化學反應的本質",
+      "邊界允許的相對位移及相應拘束力路",
+      "自由熱應變公式中的有效線膨脹係數必變為零"
+    ],
+    "answer": 2,
+    "solution": "理想化滑移改剛接，直接改變的是相鄰構件的位移相容條件與可傳力路徑，並不改變混凝土無拘束的材料熱變形規律。因此即便輸入完全相同的溫度資料，計算反力也可能不同。",
+    "explanation": "理想化滑移改剛接，直接改變的是相鄰構件的位移相容條件與可傳力路徑，並不改變混凝土無拘束的材料熱變形規律。因此即便輸入完全相同的溫度資料，計算反力也可能不同。",
+    "optionExplanations": [
+      "環境熱輸入不由剛接強制固定",
+      "題設沒有改配比或水化",
+      "正確：屬於幾何相容與傳力邊界變動",
+      "自由熱變形仍取決於材料和溫差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-2-2002：混凝土熱變形與內外拘束",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2002.pdf#page=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2218",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2218,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "早齡混凝土熱拘束",
+    "question": "未受外荷載的試體於表面尚未硬化時因蒸發過快形成細裂，另一塊已硬化的厚牆於表面冷卻而核心仍熱時形成細裂。哪項分類最精確？",
+    "options": [
+      "兩者都由既有結構基礎沉陷造成",
+      "前者可屬塑性收縮裂縫，後者可屬早齡溫差拘束裂縫",
+      "兩者都必為鋼筋受拉降伏",
+      "兩者必能只用硬化彈性模數與全截面平均溫降解釋"
+    ],
+    "answer": 1,
+    "solution": "前一現象發生在未硬化的新拌狀態，與表面失水造成的塑性收縮相符；後一現象已形成固體承力骨架，核心與表面不同的自由熱變形可引起應力。材料階段與變形來源應分開判讀。",
+    "explanation": "前一現象發生在未硬化的新拌狀態，與表面失水造成的塑性收縮相符；後一現象已形成固體承力骨架，核心與表面不同的自由熱變形可引起應力。材料階段與變形來源應分開判讀。",
+    "optionExplanations": [
+      "題設沒有基礎沉陷事件",
+      "正確：根據發生階段與機制分類",
+      "未提供鋼筋降伏的量測或條件",
+      "彈性熱模型不能描述兩類裂縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：早齡混凝土行為及熱濕變形",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/04122/02.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
