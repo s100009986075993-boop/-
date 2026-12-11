@@ -222333,5 +222333,3721 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1640",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1640,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "輕隔間骨架與封板查驗",
+    "question": "普通辦公室隔間的核准詳圖在牆頭畫滑動槽，現場提議改成固定角鐵，理由是石膏板不承重。驗收最應確認哪一點？",
+    "options": [
+      "牆腳放軟墊即可補償",
+      "牆頭仍須容許上部結構相對豎向位移",
+      "牆面完成色一致即可",
+      "角鐵與原槽同寬即可"
+    ],
+    "answer": 1,
+    "solution": "不承重表示隔間並非上部樓板的設計支承，並不表示樓板沒有撓度。滑動牆頭兼顧必要側向約束與相對豎向位移。臨時改成剛接可能把位移傳入板面，因此應按核准節點核對做法，而非以外觀或材寬代替功能。",
+    "explanation": "不承重表示隔間並非上部樓板的設計支承，並不表示樓板沒有撓度。滑動牆頭兼顧必要側向約束與相對豎向位移。臨時改成剛接可能把位移傳入板面，因此應按核准節點核對做法，而非以外觀或材寬代替功能。",
+    "optionExplanations": [
+      "牆腳墊片不是核准牆頭的替代",
+      "正確：相對位移才是節點功能",
+      "色差無法表明連接性能",
+      "同寬不等於有滑移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 22 00 Supports for Plaster and Gypsum Board，2.1、3.1–3.2",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2022%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1641",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1641,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "輕隔間骨架與封板查驗",
+    "question": "特定牆頭核准向上可移動 9 mm、向下可移動 17 mm。圖說需求為向上 11 mm、向下 12 mm，哪一項是正確查核？",
+    "options": [
+      "向上少 2 mm、向下多 5 mm",
+      "向上多 2 mm、向下少 5 mm",
+      "僅向下少 5 mm",
+      "兩向皆符合"
+    ],
+    "answer": 0,
+    "solution": "可移量應與同一方向的需求逐項比較。向上九減十一為負二，向下十七減十二為正五，故向上不足二毫米。總行程雖較大，也不能將向下的餘額直接當作向上的可用量，應先釐清節點設置與核准條件。",
+    "explanation": "可移量應與同一方向的需求逐項比較。向上九減十一為負二，向下十七減十二為正五，故向上不足二毫米。總行程雖較大，也不能將向下的餘額直接當作向上的可用量，應先釐清節點設置與核准條件。",
+    "optionExplanations": [
+      "正確：兩個方向的差額均正確",
+      "把比較差值方向寫反",
+      "向下有餘不是不足",
+      "向上尚有缺口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 22 00 Supports for Plaster and Gypsum Board，2.1、3.1–3.2",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2022%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1642",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1642,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "輕隔間骨架與封板查驗",
+    "question": "收料單只寫龍骨「寬 75 mm」，核准送審另載基材厚度。哪一項是可靠的比對方法？",
+    "options": [
+      "比較兩支構件長度即可",
+      "以鋅層外觀代替厚度文件",
+      "量截面寬度就算核對厚度",
+      "核對型號及可追溯的基材厚度資料"
+    ],
+    "answer": 3,
+    "solution": "龍骨斷面寬度和鋼片基材厚度是兩個獨立參數，尺寸標稱一樣時仍可能有不同系列。收料應使實物標示、送審型號及厚度證明對應；若量測條件與基材定義不同，不能直接把包含表面層的讀值視為基材厚度。",
+    "explanation": "龍骨斷面寬度和鋼片基材厚度是兩個獨立參數，尺寸標稱一樣時仍可能有不同系列。收料應使實物標示、送審型號及厚度證明對應；若量測條件與基材定義不同，不能直接把包含表面層的讀值視為基材厚度。",
+    "optionExplanations": [
+      "長度不反映板厚",
+      "外觀不能量化厚度",
+      "斷面寬非鋼片厚",
+      "正確：型號及資料可形成追溯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 22 00 Supports for Plaster and Gypsum Board，2.1、3.1–3.2",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2022%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1643",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1643,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "輕隔間骨架與封板查驗",
+    "question": "牆身骨架放樣可偏離指定軸線 6 mm，支承面對基準平面的偏差上限也為 6 mm。兩結果分別為 4 mm、8 mm，如何判定？",
+    "options": [
+      "相加後平均是 6 mm 故通過",
+      "放樣通過，支承面超差 2 mm",
+      "放樣超差 2 mm，支承面通過",
+      "兩者都超差"
+    ],
+    "answer": 1,
+    "solution": "放樣量度的是牆在平面上的所在位置，支承面量度的是各骨架表面相對理想平面的偏差。四毫米不超過放樣上限，八毫米則比支承面上限大二毫米，不能把兩種結果平均。若未處理支承面就封板，完成面品質仍可能不合格。",
+    "explanation": "放樣量度的是牆在平面上的所在位置，支承面量度的是各骨架表面相對理想平面的偏差。四毫米不超過放樣上限，八毫米則比支承面上限大二毫米，不能把兩種結果平均。若未處理支承面就封板，完成面品質仍可能不合格。",
+    "optionExplanations": [
+      "不同指標不得平均",
+      "正確：兩項各自判定正確",
+      "將兩量測項目誤置",
+      "放樣沒有超限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 22 00 Supports for Plaster and Gypsum Board，2.1、3.1–3.2",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2022%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1644",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1644,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "輕隔間骨架與封板查驗",
+    "question": "一段無開口牆，兩端龍骨中心相距 2,360 mm，核准龍骨最大中心距 400 mm。包含兩端，最少需要幾支？",
+    "options": [
+      "7 支",
+      "6 支",
+      "8 支",
+      "5 支"
+    ],
+    "answer": 0,
+    "solution": "先求間隔：二千三百六十除以四百等於五點九，向上取六個間隔，平均約三百九十三點三毫米。兩端都已有位置的直線排列，龍骨支數是間隔數加一，所以為七支；本題未另外計算轉角及開口補強。",
+    "explanation": "先求間隔：二千三百六十除以四百等於五點九，向上取六個間隔，平均約三百九十三點三毫米。兩端都已有位置的直線排列，龍骨支數是間隔數加一，所以為七支；本題未另外計算轉角及開口補強。",
+    "optionExplanations": [
+      "正確：六間隔對應七支",
+      "六支只有五個間隔",
+      "八支可用但並非最少",
+      "五支只得到四個間隔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 22 00 Supports for Plaster and Gypsum Board，2.1、3.1–3.2",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2022%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1645",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1645,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "輕隔間骨架與封板查驗",
+    "question": "牆內預埋的背襯是供接待台側的壁掛展示盒固定；第一面板已立好，另一面準備封。哪一項最適合此時查驗？",
+    "options": [
+      "背襯位置、標高、固定及與最終孔位的關係",
+      "展示盒紙箱標示",
+      "已完成牆面的接縫批土",
+      "展示盒油漆光澤"
+    ],
+    "answer": 0,
+    "solution": "背襯的價值在於讓指定位置的固定點能接到可承接的構造，僅目視有一塊板不夠。封第二面之前應核對位置和固定狀況，並保留與圖面和最終孔位相對應的紀錄。封板後即使面層完好，也無法據此證明牆內背襯有對到孔位。",
+    "explanation": "背襯的價值在於讓指定位置的固定點能接到可承接的構造，僅目視有一塊板不夠。封第二面之前應核對位置和固定狀況，並保留與圖面和最終孔位相對應的紀錄。封板後即使面層完好，也無法據此證明牆內背襯有對到孔位。",
+    "optionExplanations": [
+      "正確：封閉前可直接核對隱蔽構造",
+      "紙箱不反映牆內位置",
+      "批土查驗時點較後",
+      "光澤屬完成飾面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 29 00 Gypsum Board，3.1、3.2、3.4",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2029%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1646",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1646,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "輕隔間骨架與封板查驗",
+    "question": "同一開口詳圖標示完成淨寬最小 940 mm。核准左、右側完成層自骨架口各占 16、20 mm，現場骨架淨寬 978 mm，判斷為何？",
+    "options": [
+      "完成淨寬 942 mm，餘 2 mm",
+      "完成淨寬 958 mm，餘 18 mm",
+      "完成淨寬 998 mm，餘 58 mm",
+      "完成淨寬 978 mm，餘 38 mm"
+    ],
+    "answer": 0,
+    "solution": "骨架開口不是最終可用的開口寬度。左右面層都伸入開口，故應從現場骨架淨寬分別扣掉十六及二十毫米，再與最低需求比較。結果是九百四十二毫米，比九百四十多二毫米；忽略任一側都會把施工餘裕看得過大。",
+    "explanation": "骨架開口不是最終可用的開口寬度。左右面層都伸入開口，故應從現場骨架淨寬分別扣掉十六及二十毫米，再與最低需求比較。結果是九百四十二毫米，比九百四十多二毫米；忽略任一側都會把施工餘裕看得過大。",
+    "optionExplanations": [
+      "正確：扣除兩側並正確比較",
+      "只扣去一側",
+      "把完成層誤作擴大開口",
+      "未扣任何完成層"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 22 00 Supports for Plaster and Gypsum Board，2.1、3.1–3.2",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2022%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1647",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1647,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "輕隔間骨架與封板查驗",
+    "question": "砌體牆前改用核准的獨立骨架方案。有人沿用原本貼附於牆的襯骨架檢查表，只確認與砌體牆的距離。應如何修正？",
+    "options": [
+      "改測砌體牆表面顏色",
+      "兩種系統可沿用完全相同的固定項目",
+      "不必檢查，因兩種方案外觀相同",
+      "依獨立方案另核對首尾連接與板面支承配置"
+    ],
+    "answer": 3,
+    "solution": "貼附式襯骨架和獨立骨架可能形成相似的完成面，卻不是同一個支承與連接系統。驗收表應以核准的獨立方案為準，查其端部連接、構件間隔、開口以及板材的支承位置。單量背面距離無從證明骨架連接及面板支承完整。",
+    "explanation": "貼附式襯骨架和獨立骨架可能形成相似的完成面，卻不是同一個支承與連接系統。驗收表應以核准的獨立方案為準，查其端部連接、構件間隔、開口以及板材的支承位置。單量背面距離無從證明骨架連接及面板支承完整。",
+    "optionExplanations": [
+      "顏色不影響支承判定",
+      "有相同外觀仍不是同一連接",
+      "會漏掉藏於板後的連接部位",
+      "正確：檢查項目跟隨核准系統"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 22 00 Supports for Plaster and Gypsum Board，2.1、3.1–3.2",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2022%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1648",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1648,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "輕隔間骨架與封板查驗",
+    "question": "接待區半高石膏隔牆因未到頂，承包商建議按普通滿高走道隔牆表單結案。最重要的區別是？",
+    "options": [
+      "滿高牆與半高牆只能以板材顏色區別",
+      "半高牆一定可以少驗底部",
+      "半高牆應核對其特別核准的端部或地面連接",
+      "半高牆多一層批土即可補償頂端無支承"
+    ],
+    "answer": 2,
+    "solution": "半高牆沒有通常滿高隔牆的上部拘束，不能假設兩者以一樣方式維持穩定。驗收重點應落在半高牆自己的核准連接及現場相符性，例如特別注明的底部節點與端部拘束。若沒有設計依據，不能以增加表面工序當作連接。",
+    "explanation": "半高牆沒有通常滿高隔牆的上部拘束，不能假設兩者以一樣方式維持穩定。驗收重點應落在半高牆自己的核准連接及現場相符性，例如特別注明的底部節點與端部拘束。若沒有設計依據，不能以增加表面工序當作連接。",
+    "optionExplanations": [
+      "色彩與支承方式無關",
+      "可見牆較低不代表底部可免驗",
+      "正確：區分連接受力條件",
+      "批土不能形成所需拘束"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 22 00 Supports for Plaster and Gypsum Board，2.1、3.1–3.2",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2022%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1649",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1649,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "輕隔間骨架與封板查驗",
+    "question": "樣本中同一牆型指定底槽下有密合墊片，現場發現兩盤槽材交接處有一段沒鋪。查核以何為主？",
+    "options": [
+      "槽材長度整齊即合格",
+      "墊片有開收據即可",
+      "沿指定界面確認墊片實際連續並記錄缺處",
+      "兩側都封板後再看油漆"
+    ],
+    "answer": 2,
+    "solution": "墊片設在底槽與混凝土間，核對的是界面是否依圖完成，不是現場是否購入材料。缺段即使被底槽及飾條遮住，仍是未照核准細部施工；最有用的是在遮蔽之前沿實際位置確認，並清楚記錄缺段的範圍及復驗。",
+    "explanation": "墊片設在底槽與混凝土間，核對的是界面是否依圖完成，不是現場是否購入材料。缺段即使被底槽及飾條遮住，仍是未照核准細部施工；最有用的是在遮蔽之前沿實際位置確認，並清楚記錄缺段的範圍及復驗。",
+    "optionExplanations": [
+      "長度無法證明墊片連續",
+      "收據不證明各段安裝",
+      "正確：直接對應底部界面及隱蔽工程",
+      "完工漆面看不到槽下"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 22 00 Supports for Plaster and Gypsum Board，2.1、3.1–3.2",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2022%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1650",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1650,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "輕隔間骨架與封板查驗",
+    "question": "設計為兩排分開的普通聲學隔間龍骨，現場為暫時對位留下一支連接兩排的鋼片，核准詳圖並無此連接。哪個處置最適當？",
+    "options": [
+      "封板前依核准組構查明該鋼片並處理不符",
+      "鋼片不外露就原樣保留",
+      "調暗照明以弱化牆面不平",
+      "只多填吸音棉當作等效"
+    ],
+    "answer": 0,
+    "solution": "雙排分離的隔間要靠核准組構達成預期聲學表現，未列入的剛性連接可能形成振動傳遞途徑。是否允許該件應依核准組構確認，不能只因看不見就保留。孔隙內多一些纖維材料與消除不當剛性連接並非相同的改善。",
+    "explanation": "雙排分離的隔間要靠核准組構達成預期聲學表現，未列入的剛性連接可能形成振動傳遞途徑。是否允許該件應依核准組構確認，不能只因看不見就保留。孔隙內多一些纖維材料與消除不當剛性連接並非相同的改善。",
+    "optionExplanations": [
+      "正確：消除遮蔽前的組構差異風險",
+      "可見性與傳振無關",
+      "照明不能改變聲學路徑",
+      "吸音材料不一定消除剛橋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 22 00 Supports for Plaster and Gypsum Board，2.1、3.1–3.2",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2022%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1651",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1651,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "輕隔間放樣與封板查驗",
+    "question": "走道三段隔間都用同款龍骨，核准圖卻依牆段指定不同方向讓企口接近或遠離設備管。收料點只核尺寸，組裝照片顯示第二段整排方向反了。封板前哪項最有用？",
+    "options": [
+      "以牆段編號對照核准截面朝向與設備淨讓，修正後留紀錄",
+      "同一型號只需收料查尺寸，方向不用查",
+      "等板面封閉後只用油漆色差尋找方向",
+      "靠牆長總量推知每支龍骨朝向必相同"
+    ],
+    "answer": 0,
+    "solution": "同型材的兩個截面方向與其他工種介面可有不同空間關係，方向是圖面配置的一項而非另種商品。封板前能對牆段查截面朝向、設備間距和連續支承，通常比完工後靠飾面外觀推測更直接。",
+    "explanation": "同型材的兩個截面方向與其他工種介面可有不同空間關係，方向是圖面配置的一項而非另種商品。封板前能對牆段查截面朝向、設備間距和連續支承，通常比完工後靠飾面外觀推測更直接。",
+    "optionExplanations": [
+      "正確：查驗單元要對到牆段與真實設備接口",
+      "型材尺寸一致不保證排裝方向正確",
+      "油漆不能呈現隱蔽骨架朝向",
+      "牆長不提供個別型材方向資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 22 00 Supports for Plaster and Gypsum Board，2.1、3.1–3.2",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2022%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1652",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1652,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "輕隔間骨架與封板查驗",
+    "question": "牆頭的滑動軌道已驗到，之後查見面板上端卻被某支面板固定件跨接兩個應可相對移動的部位。應如何記錄？",
+    "options": [
+      "列為節點整體不符，查固定件有無鎖住相對位移",
+      "只在完工顏色欄扣分",
+      "只記軌道產品合格",
+      "視為增加固定一律更好"
+    ],
+    "answer": 0,
+    "solution": "滑動是整體完成節點才能具有的功能，不是軌道產品出廠時有槽就永久成立。若另有固定件把原應分開移動的部位綁在一起，可能讓槽帶來的位移能力失效；應依核准圖核對跨接及正確的接板安排後再放行。",
+    "explanation": "滑動是整體完成節點才能具有的功能，不是軌道產品出廠時有槽就永久成立。若另有固定件把原應分開移動的部位綁在一起，可能讓槽帶來的位移能力失效；應依核准圖核對跨接及正確的接板安排後再放行。",
+    "optionExplanations": [
+      "正確：查出後續跨接對功能的影響",
+      "顏色欄不能反映相對移動",
+      "只能證實單件而非組合",
+      "更多固定也可能適得其反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 22 00 Supports for Plaster and Gypsum Board，2.1、3.1–3.2",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2022%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1653",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1653,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "輕隔間骨架與封板查驗",
+    "question": "交班記錄只說「各牆有背襯」，但一樓同時有三面外觀相同的走廊牆。哪一款封板照片最有助於後續準確尋找背襯？",
+    "options": [
+      "以牆號、固定基準及尺寸標示對應位置的照片",
+      "一張廠牌標籤特寫",
+      "一張無牆號的正面特寫",
+      "一張只拍完成油漆的照片"
+    ],
+    "answer": 0,
+    "solution": "好紀錄要讓未參與封板的人仍能識別實物及相對位置。把附尺照片與牆號、標高或固定端等明確基準一起保存，可在日後安裝展示用品時對應圖面。單純記載有做或拍攝局部而未記位置，無法區別數面相似的牆。",
+    "explanation": "好紀錄要讓未參與封板的人仍能識別實物及相對位置。把附尺照片與牆號、標高或固定端等明確基準一起保存，可在日後安裝展示用品時對應圖面。單純記載有做或拍攝局部而未記位置，無法區別數面相似的牆。",
+    "optionExplanations": [
+      "正確：可回到特定牆及定位基準",
+      "只能識別物料來源",
+      "特寫缺乏定位資訊",
+      "完成照片看不到隱蔽物"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 29 00 Gypsum Board，3.1、3.2、3.4",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2029%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1654",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1654,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板排板與飾面驗收",
+    "question": "走廊預定做亮面漆，日間側窗光沿石膏牆面斜照。若專案沿用 UFGS 的飾面原則，前道板面品質宜如何安排？",
+    "options": [
+      "在現場以局部暗處代表整區驗收",
+      "改用較粗接縫膠帶，面層等級不變",
+      "採 Level 5，並以接近使用條件的樣板核對",
+      "只增最後一層亮漆厚度"
+    ],
+    "answer": 2,
+    "solution": "斜向光易把板面細小紋理差異轉為陰影，亮面塗層也容易顯出底材不均。整面薄批可減輕紙面與接縫材料之間的差異；在代表性的光源、位置和塗層下確認樣板，可及早發現白天與現場暫用照明不同的效果。",
+    "explanation": "斜向光易把板面細小紋理差異轉為陰影，亮面塗層也容易顯出底材不均。整面薄批可減輕紙面與接縫材料之間的差異；在代表性的光源、位置和塗層下確認樣板，可及早發現白天與現場暫用照明不同的效果。",
+    "optionExplanations": [
+      "暗處不能代表斜光環境",
+      "改膠帶不是達成等級的方法",
+      "正確：等級及評估條件都符合問題",
+      "增加亮漆不能取代底層整面處理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 29 00 Gypsum Board，3.1、3.2、3.4",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2029%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1655",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1655,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板排板及飾面查驗",
+    "question": "普通儲物夾層的非外露石膏板區，專案明定採 UFGS 09 29 00 的 Level 1。班組把自黏帶只貼在平縫外表，沒有依核准工法將帶嵌入接縫料。單就接縫這項，何者合理？",
+    "options": [
+      "只要沒有人看到，黏帶可一律代替接縫料",
+      "Level 1 一定完全不用接縫帶",
+      "因未全表面薄批，這項必須直接改判為 Level 5",
+      "仍須確認接縫帶嵌入接縫料，不能把低飾面等級理解成只貼帶"
+    ],
+    "answer": 3,
+    "solution": "完成等級較低表示允許外觀與後續處理程度不同，不代表可跳過該等級本來要求的接縫作業。此規格的 Level 1 包含把接縫帶嵌進接縫料；不需將低等級方案任意拉到全面薄批。",
+    "explanation": "完成等級較低表示允許外觀與後續處理程度不同，不代表可跳過該等級本來要求的接縫作業。此規格的 Level 1 包含把接縫帶嵌進接縫料；不需將低等級方案任意拉到全面薄批。",
+    "optionExplanations": [
+      "不可見不是取消契約工序的理由",
+      "將較低等級錯解為不必嵌帶",
+      "全面薄批是不相同的飾面規格，不應自動替換",
+      "正確：依題設等級仍須完成基本嵌帶"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "National Gypsum：石膏板飾面等級與施工條件",
+        "url": "https://www.nationalgypsum.com/ngconnects/blog/building-knowledge/gypsum-board-finish-levels"
+      },
+      {
+        "title": "UFGS 09 29 00 §3.4：照明工況及飾面等級",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2029%2000.pdf#page=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1656",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1656,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板排板與飾面驗收",
+    "question": "兩份材料表把同款石膏板分別列為「一層板／Level 5」及「雙層板／Level 4」。初學者說後者不可能，因板層越多等級就越高。怎麼回應？",
+    "options": [
+      "Level 4 必須是四張板",
+      "Level 5 是較高強度的板材分類",
+      "應用板厚大小判斷等級",
+      "板層數是組構條件，飾面等級描述表面處理"
+    ],
+    "answer": 3,
+    "solution": "板層數、厚度和固定方式由牆體組構需求決定；飾面等級則用來說明接縫、固定件與板面應處理到何種程度。二者不能彼此推導，應在圖說及估價分開核對。只憑雙層板並無法判定面層有沒有按指定範圍批覆。",
+    "explanation": "板層數、厚度和固定方式由牆體組構需求決定；飾面等級則用來說明接縫、固定件與板面應處理到何種程度。二者不能彼此推導，應在圖說及估價分開核對。只憑雙層板並無法判定面層有沒有按指定範圍批覆。",
+    "optionExplanations": [
+      "等級數字不表示板張數",
+      "等級不證明板材強度",
+      "板厚不是飾面檢查值",
+      "正確：正確區分組構與完成要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 29 00 Gypsum Board，3.1、3.2、3.4",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2029%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1657",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1657,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板排板與飾面驗收",
+    "question": "教室牆 48 m²，指定全表面薄批區只在展示牆 17 m² 與入口牆 8 m²，其餘按已核准的較低等級。整面薄批增加單價 75 元/m²，暫不計耗損，應如何加價？",
+    "options": [
+      "3,600 元",
+      "1,275 元",
+      "1,875 元",
+      "1,725 元"
+    ],
+    "answer": 2,
+    "solution": "先分開各分區應做的等級，只有展示牆及入口牆共二十五平方公尺需要增加這筆整面薄批費。二十五乘每平方公尺七十五元為一千八百七十五元；全室面積可以用於普通牆面估算，但不能套入只對特定分區發生的增價。",
+    "explanation": "先分開各分區應做的等級，只有展示牆及入口牆共二十五平方公尺需要增加這筆整面薄批費。二十五乘每平方公尺七十五元為一千八百七十五元；全室面積可以用於普通牆面估算，但不能套入只對特定分區發生的增價。",
+    "optionExplanations": [
+      "把增價錯套全室",
+      "漏計入口牆",
+      "正確：僅對兩塊指定區增價",
+      "是其餘二十三平方公尺的價款"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 29 00 Gypsum Board，3.1、3.2、3.4",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2029%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1658",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1658,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板排板與飾面驗收",
+    "question": "暗處看不到、白天側光下可見一條接縫。判斷是否為工序問題之前，下列哪組證據比較完整？",
+    "options": [
+      "只量塗料色票色差",
+      "對核准樣板的同光線觀察、平面檢查及底層工序紀錄",
+      "只有承包商拍的近照",
+      "關閉所有門窗後重拍一張照片"
+    ],
+    "answer": 1,
+    "solution": "接縫容易顯現可能與板面高度、質地與光線條件同時相關。應先在與核准樣板可比的視點及照明下觀察，再加上尺測及工序紀錄，才能分辨是幾何凸脊、局部底層不足或不同光線的結果。只用照片不容易得知其成因。",
+    "explanation": "接縫容易顯現可能與板面高度、質地與光線條件同時相關。應先在與核准樣板可比的視點及照明下觀察，再加上尺測及工序紀錄，才能分辨是幾何凸脊、局部底層不足或不同光線的結果。只用照片不容易得知其成因。",
+    "optionExplanations": [
+      "色差數值不能分辨凸脊",
+      "正確：可同時檢驗樣板、幾何與工序",
+      "近拍也會放大或改變觀感",
+      "移除實際光源掩蓋疑因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "National Gypsum：石膏板飾面等級與施工條件",
+        "url": "https://www.nationalgypsum.com/ngconnects/blog/building-knowledge/gypsum-board-finish-levels"
+      },
+      {
+        "title": "UFGS 09 29 00 §3.4：照明工況及飾面等級",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2029%2000.pdf#page=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1659",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1659,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板排板與飾面驗收",
+    "question": "展牆 Level 5 完工前，監造量得骨架或面板交界已有可見階差。施工方提議直接以正常全表面薄批作找平。何者合理？",
+    "options": [
+      "先上亮漆後看不見即可",
+      "薄批愈薄越能填補大階差",
+      "先確認和修正基底幾何，薄批主要用於一致表面處理",
+      "省略跨在階差的所有接縫工序"
+    ],
+    "answer": 2,
+    "solution": "整面薄批是使外露紙面及填縫區接近均質的表面工序，並不是以不受限制厚度去矯正支承面或板緣階差。應先辨識階差來自骨架、板材或接縫，再按核准方法處理基底；否則即使薄批確有施作，仍可能顯出外形缺陷。",
+    "explanation": "整面薄批是使外露紙面及填縫區接近均質的表面工序，並不是以不受限制厚度去矯正支承面或板緣階差。應先辨識階差來自骨架、板材或接縫，再按核准方法處理基底；否則即使薄批確有施作，仍可能顯出外形缺陷。",
+    "optionExplanations": [
+      "亮漆常會凸顯不連續",
+      "薄層並非大幅找平",
+      "正確：先解決形狀再做表面處理",
+      "省略接縫工序不會改善階差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "National Gypsum：石膏板飾面等級與施工條件",
+        "url": "https://www.nationalgypsum.com/ngconnects/blog/building-knowledge/gypsum-board-finish-levels"
+      },
+      {
+        "title": "UFGS 09 29 00 §3.4：照明工況及飾面等級",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2029%2000.pdf#page=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1660",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1660,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板排板與飾面驗收",
+    "question": "石膏板在普通乾燥走道作黏貼式襯板，核准使用黏結系統。放行前見砌面有舊油污且未清。何者最適合？",
+    "options": [
+      "直接先封板，讓夾層自然吸收油污",
+      "先使受黏面乾燥且無油污等干擾，再依核准工法",
+      "只清板材外側就足夠",
+      "改用更深色漆遮油污"
+    ],
+    "answer": 1,
+    "solution": "黏貼系統須在砂漿牆面與板材之間形成有效的接合。若接合表面已有油污或脫模殘留，後續即使表面塗得均勻，也不能證明黏結可靠。應先把受黏表面的狀態處理到規範及產品要求再施作，並保留放行紀錄。",
+    "explanation": "黏貼系統須在砂漿牆面與板材之間形成有效的接合。若接合表面已有油污或脫模殘留，後續即使表面塗得均勻，也不能證明黏結可靠。應先把受黏表面的狀態處理到規範及產品要求再施作，並保留放行紀錄。",
+    "optionExplanations": [
+      "封閉會保留而非證明去除污染",
+      "正確：正確要求適合黏著的基面",
+      "真正接合的砌面仍未清理",
+      "外層顏色不改善界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 29 00 Gypsum Board，3.1、3.2、3.4",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2029%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1661",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1661,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板排板與飾面驗收",
+    "question": "石膏板橫貼詳圖要求相鄰兩列的端縫錯位至少 300 mm，相鄰列實際端縫在同基準 1,800 mm 與 2,020 mm。依題設差多少？",
+    "options": [
+      "多 80 mm",
+      "少 80 mm",
+      "多 220 mm",
+      "少 220 mm"
+    ],
+    "answer": 1,
+    "solution": "兩條相鄰端縫的錯位用同一基準位置相減，即二千零二十減一千八百得到二百二十毫米。與三百毫米最低要求相比還差八十毫米，應釐清排板後再施工。不能用兩片板各自的長度或兩個座標相加當作錯位。",
+    "explanation": "兩條相鄰端縫的錯位用同一基準位置相減，即二千零二十減一千八百得到二百二十毫米。與三百毫米最低要求相比還差八十毫米，應釐清排板後再施工。不能用兩片板各自的長度或兩個座標相加當作錯位。",
+    "optionExplanations": [
+      "二百二十未達要求",
+      "正確：正確的短少量",
+      "把實際錯位當成正餘量",
+      "二百二十是實際錯位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 29 00 Gypsum Board，3.1、3.2、3.4",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2029%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1662",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1662,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板排板與飾面驗收",
+    "question": "一條 7.3 m 長的高牆，在題設的垂直滿高排板中標準板寬 1.2 m，末片不得小於 300 mm。備選中哪個收邊組合可達要求且覆蓋足長？",
+    "options": [
+      "六片 1.2 m 加最後 0.1 m",
+      "五片 1.2 m 加 0.50 m 與 0.60 m",
+      "五片 1.2 m 加最後 1.3 m，自另一張標準板切",
+      "五片 1.2 m 加 0.65 m 與 0.65 m，兩裁片另取"
+    ],
+    "answer": 3,
+    "solution": "五片標準寬度先覆蓋六公尺，尚待補一點三公尺。將兩張標準板各裁成零點六五公尺可補足，且末片不小於三百毫米；該方案仍應配合核准的骨架定位。兩片零點六五合計超過一張標準板寬，所以不能假設由一張裁出。",
+    "explanation": "五片標準寬度先覆蓋六公尺，尚待補一點三公尺。將兩張標準板各裁成零點六五公尺可補足，且末片不小於三百毫米；該方案仍應配合核准的骨架定位。兩片零點六五合計超過一張標準板寬，所以不能假設由一張裁出。",
+    "optionExplanations": [
+      "雖覆蓋足長但末片過窄",
+      "總長只有七點一公尺",
+      "單張標準板不夠寬",
+      "正確：覆蓋與末片條件均滿足"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 29 00 Gypsum Board，3.1、3.2、3.4",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2029%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1663",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1663,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板排板與飾面驗收",
+    "question": "工地在已認可的石膏板接縫系統外，擬將自黏玻纖網帶改配另一種自然乾燥型填縫料。專案採用 UFGS 第 3.4 節的限制。應如何審查？",
+    "options": [
+      "不以各材料分別合格代替整套相容性，按核准系統",
+      "兩者顏色接近就表示匹配",
+      "只要最上層為硬化型即不必核對底層搭配",
+      "網帶和填縫料等寬即可"
+    ],
+    "answer": 0,
+    "solution": "網帶與填縫材料的相容是整個接縫系統的要求，不能分別看產品各自通過就推論搭配可靠。依題設規格，自黏玻纖網帶不得與一般自然乾燥型接縫料直接搭配；要以相符的接縫組合及送審資料查驗，而非拿顏色或表層混用推定。",
+    "explanation": "網帶與填縫材料的相容是整個接縫系統的要求，不能分別看產品各自通過就推論搭配可靠。依題設規格，自黏玻纖網帶不得與一般自然乾燥型接縫料直接搭配；要以相符的接縫組合及送審資料查驗，而非拿顏色或表層混用推定。",
+    "optionExplanations": [
+      "正確：按系統規定核對",
+      "顏色不影響規定的搭配",
+      "表層材料不會替底層的搭配背書",
+      "等寬不是材料相容測試"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 29 00 Gypsum Board，3.1、3.2、3.4",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2029%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1664",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1664,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板排板與飾面驗收",
+    "question": "兩區都採普通非特殊組構。甲區預計非常厚重的紋理裝飾，乙區無嚴重掠光且預計平光漆。若專案採 UFGS 3.4 相應預設，哪組配對合宜？",
+    "options": [
+      "甲 5、乙 2",
+      "甲 3、乙 4",
+      "甲 4、乙 1",
+      "甲 2、乙 3"
+    ],
+    "answer": 1,
+    "solution": "厚重紋理的下層通常按不同於平光漆的飾面等級規劃。採題指定的美軍工程導則時，厚紋理對應 Level 3，而在沒有嚴重掠光的情況下平光塗層對應 Level 4。實際專案應回到選定條文，不把題設技術規格解讀為各地通用法定值。",
+    "explanation": "厚重紋理的下層通常按不同於平光漆的飾面等級規劃。採題指定的美軍工程導則時，厚紋理對應 Level 3，而在沒有嚴重掠光的情況下平光塗層對應 Level 4。實際專案應回到選定條文，不把題設技術規格解讀為各地通用法定值。",
+    "optionExplanations": [
+      "乙偏低且甲選用非題設配對",
+      "正確：符合兩種裝飾條件的設計預設",
+      "平光漆不是第一級的用途",
+      "兩區都比題設對應低一級"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 29 00 Gypsum Board，3.1、3.2、3.4",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2029%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1665",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1665,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板排板與飾面驗收",
+    "question": "兩區牆使用同色同批漆。驗收先比較一般平光區與亮面直射區，發現前者接縫看不出，但後者明顯；材料證明都一致。最先排除哪個錯誤推論？",
+    "options": [
+      "應調出不同區的等級表",
+      "觀察條件應列入記錄",
+      "雖是同批漆，光源與表面品質可能不同",
+      "同一批漆即可證明不同區底材與完成效果一樣"
+    ],
+    "answer": 3,
+    "solution": "同批的面漆只提供一項來源一致性，並不會使兩區底材幾何、整面工序、裝飾光澤及受光方式相同。應依分區指定的底層等級、實際工序及代表性照明分開查驗，不能用平光區的結果替代另一區的實際目視觀察。",
+    "explanation": "同批的面漆只提供一項來源一致性，並不會使兩區底材幾何、整面工序、裝飾光澤及受光方式相同。應依分區指定的底層等級、實際工序及代表性照明分開查驗，不能用平光區的結果替代另一區的實際目視觀察。",
+    "optionExplanations": [
+      "分區等級不同時必須核對",
+      "列照明可增加可比性，並非錯誤",
+      "是描述可能成因的合理推論",
+      "正確：把材料一致性錯等同面層驗收一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "National Gypsum：石膏板飾面等級與施工條件",
+        "url": "https://www.nationalgypsum.com/ngconnects/blog/building-knowledge/gypsum-board-finish-levels"
+      },
+      {
+        "title": "UFGS 09 29 00 §3.4：照明工況及飾面等級",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2029%2000.pdf#page=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1666",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1666,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板排板與飾面驗收",
+    "question": "依核准計畫，每個乾區接縫在外觀查核達標後才可封存紀錄。總共查了 32 段；初驗 27 段合格，後續 4 段複驗合格，最後 1 段沒有複驗。兩個數字應如何分列？",
+    "options": [
+      "初驗 27 段，結案 32 段",
+      "初驗 31 段，結案 31 段",
+      "初驗 32 段，確認合格 27 段",
+      "初驗 27 段，確認合格 31 段"
+    ],
+    "answer": 3,
+    "solution": "初驗記錄要保存當時的實際結果，不能用後來的結果回填成初驗合格。現時確認合格數為原先合格二十七加上複驗合格四共三十一段；尚未複驗的一段不能自動算合格，應保留待確認狀態以免錯封存。",
+    "explanation": "初驗記錄要保存當時的實際結果，不能用後來的結果回填成初驗合格。現時確認合格數為原先合格二十七加上複驗合格四共三十一段；尚未複驗的一段不能自動算合格，應保留待確認狀態以免錯封存。",
+    "optionExplanations": [
+      "把未複驗的一段算入完成",
+      "把四段複驗混入初驗",
+      "抽查總數不是初驗合格數",
+      "正確：分清首次狀態及累計合格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 29 00 Gypsum Board，3.1、3.2、3.4",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2029%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1667",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1667,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板排板與飾面驗收",
+    "question": "施工團隊把「損耗另計」寫上市場估價單，並以每區板面淨面積統計整面薄批。會議有人提議以接縫總長取代這項面積。怎麼判斷？",
+    "options": [
+      "按接縫長即可，兩者計量完全等同",
+      "按油漆顏色種數即可換算",
+      "保留按板面面積，因整面薄批不只在縫上",
+      "改按板材張數，無需說明板尺寸"
+    ],
+    "answer": 2,
+    "solution": "接縫延伸公尺反映的是局部處理路線，整面薄批則覆蓋接縫以外的整個板面。即使兩區接縫長度相同，也可能有不同的面積與施工量。既已按專案約定以淨面積計量整面工序，就不應將扣除損耗後的量直接換為接縫長度。",
+    "explanation": "接縫延伸公尺反映的是局部處理路線，整面薄批則覆蓋接縫以外的整個板面。即使兩區接縫長度相同，也可能有不同的面積與施工量。既已按專案約定以淨面積計量整面工序，就不應將扣除損耗後的量直接換為接縫長度。",
+    "optionExplanations": [
+      "線長不能取代面積",
+      "顏色沒有提供覆蓋範圍",
+      "正確：計量單位與施作範圍一致",
+      "張數需尺寸且仍不等於淨面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USACE／NAVFAC／AFCEC・UFGS 09 29 00 Gypsum Board，3.1、3.2、3.4",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2029%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1416",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1416,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "教學泳池在閉館時停止對水面的擾動，但未將水面覆蓋，水溫仍維持。設計表直接把此時的蒸發設為零。何者合理？",
+    "options": [
+      "無人在場且水面平靜即可保證不蒸發",
+      "靜止仍可能蒸發，應另區分無活動與加蓋條件",
+      "蒸發只有在池水沸騰才發生",
+      "有室內照明關閉就不可能再有濕負荷"
+    ],
+    "answer": 1,
+    "solution": "液面與周圍空氣之間仍可能有水蒸氣壓差，因此平靜水面即使無人活動也可繼續蒸發。沒有活動能降低擾動影響，但不等同設置能抑制蒸發的水面覆材或把濕負荷消除。",
+    "explanation": "液面與周圍空氣之間仍可能有水蒸氣壓差，因此平靜水面即使無人活動也可繼續蒸發。沒有活動能降低擾動影響，但不等同設置能抑制蒸發的水面覆材或把濕負荷消除。",
+    "optionExplanations": [
+      "水面平靜不表示蒸氣壓差消失",
+      "正確：分清水面活動率與是否覆蓋",
+      "未沸騰亦能從表面蒸發",
+      "燈光無法直接終止水面質量交換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池的蒸發、結露與水熱負荷",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/A23_Ch06/A23_Ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1417",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1417,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "兩份泳池時段記錄有相同池水表面溫度。甲表填空氣露點，乙表卻將空氣乾球填在同一欄，兩表都要查空氣水蒸氣分壓。哪項修正最適合？",
+    "options": [
+      "水溫既一樣，空氣水蒸氣分壓也必相同",
+      "兩表直接用單一乾球或露點的較大者求分壓",
+      "用露點對應的飽和蒸氣壓作現有分壓，或用乾球和適當的濕度資料求值",
+      "把乾球和露點直接取平均當作水蒸氣分壓"
+    ],
+    "answer": 2,
+    "solution": "空氣露點定義為在含水狀態給定下達到飽和的溫度，所以可從露點查其水蒸氣分壓。單一乾球只能決定該溫度的飽和量，不代表空氣真的飽和；乙表需補實際濕度條件才可比較。",
+    "explanation": "空氣露點定義為在含水狀態給定下達到飽和的溫度，所以可從露點查其水蒸氣分壓。單一乾球只能決定該溫度的飽和量，不代表空氣真的飽和；乙表需補實際濕度條件才可比較。",
+    "optionExplanations": [
+      "池水狀態不決定空氣實際含水",
+      "兩溫度物理意義不同",
+      "正確：修正輸入代表量而非混用兩種溫度",
+      "溫度平均不是壓力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池的蒸發、結露與水熱負荷",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/A23_Ch06/A23_Ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1418",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1418,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "模型池面飽和蒸氣壓題給 3.6 kPa，空氣露點對應分壓 2.1 kPa。調整後池溫不變，空氣分壓升至 2.6 kPa。若蒸發率與兩者壓差成正比，其他條件相同，調整後是原先幾分之幾？",
+    "options": [
+      "三分之一",
+      "三分之二",
+      "三分之二的倒數",
+      "保持完全不變"
+    ],
+    "answer": 1,
+    "solution": "原本的驅動壓差為 3.6－2.1＝1.5 kPa，調整後是 3.6－2.6＝1.0 kPa。題設明定同一比例係數，蒸發率比為 1.0／1.5＝三分之二，而不是比較空氣分壓本身的比值。",
+    "explanation": "原本的驅動壓差為 3.6－2.1＝1.5 kPa，調整後是 3.6－2.6＝1.0 kPa。題設明定同一比例係數，蒸發率比為 1.0／1.5＝三分之二，而不是比較空氣分壓本身的比值。",
+    "optionExplanations": [
+      "三分之一是減少比例",
+      "正確：用調整後壓差除原壓差",
+      "把原值與後值的分母分子互換",
+      "兩時段壓差並不相等"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池的蒸發、結露與水熱負荷",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/A23_Ch06/A23_Ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1419",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1419,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "泳池 140 m² 的水面現已覆蓋其中 105 m²；此示意題設覆蓋區單位面積蒸發只剩原來的 10%，未覆蓋區不變，各處原蒸發通量一致。總蒸發為原來多少比例？",
+    "options": [
+      "25.0%",
+      "32.5%",
+      "75.0%",
+      "10.0%"
+    ],
+    "answer": 1,
+    "solution": "覆蓋的 105 m² 以 10% 通量計入，等效 10.5 m²；未覆蓋的 35 m² 仍全量。總計等效 45.5 m²，以原始面積 140 m² 為分母，得到 32.5%。覆蓋區並非完全零蒸發。",
+    "explanation": "覆蓋的 105 m² 以 10% 通量計入，等效 10.5 m²；未覆蓋的 35 m² 仍全量。總計等效 45.5 m²，以原始面積 140 m² 為分母，得到 32.5%。覆蓋區並非完全零蒸發。",
+    "optionExplanations": [
+      "把覆蓋區的剩餘蒸發漏算",
+      "正確：兩個面積區分別乘上各自的比例",
+      "這是覆蓋面積比例而非總蒸發率",
+      "將覆蓋區通量比例套到全池"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池的蒸發、結露與水熱負荷",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/A23_Ch06/A23_Ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1420",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1420,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "一段運行有兩類可蒸發區：池面與濕地坪。閉館把池面全覆蓋，但地坪尚留有一層清潔後的水。統計式只消去池面項。地坪部分怎麼處理？",
+    "options": [
+      "兩區物理上同時加蓋，因都在同一屋頂下",
+      "不能因池面加蓋就一併刪除，應按地坪的濕態時段另估",
+      "濕地坪不在池體內，所以不可能產生室內濕負荷",
+      "把地坪趕水項當作機組顯冷量即可"
+    ],
+    "answer": 1,
+    "solution": "水面覆材只改變覆蓋區的蒸發條件。室內仍可能有未被覆蓋的濕地坪，在水膜消失之前會與空氣交換水分；模型要按實際濕表面的面積及時間保留這項，而不是照池面的狀態一併歸零。",
+    "explanation": "水面覆材只改變覆蓋區的蒸發條件。室內仍可能有未被覆蓋的濕地坪，在水膜消失之前會與空氣交換水分；模型要按實際濕表面的面積及時間保留這項，而不是照池面的狀態一併歸零。",
+    "optionExplanations": [
+      "同在屋頂下不代表同時受封閉覆材覆蓋",
+      "正確：分開核計兩個來源而非同一開關",
+      "池外可暴露的水同樣可能蒸發",
+      "地坪蒸發是水分與潛熱負荷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池的蒸發、結露與水熱負荷",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/A23_Ch06/A23_Ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1421",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1421,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "教學池有兩組量測：甲有清楚的自然蒸發水量，乙只記池水降溫但期間有開啟補水閥、及向較冷的池壁傳熱。若想從水溫變化反算蒸發量，乙還要補哪項？",
+    "options": [
+      "扣除補水與其他顯熱交換，或另作水量平衡，不能把所有降溫都歸於蒸發",
+      "除以池面積即可將全部溫度變化轉成蒸發水量",
+      "用水溫讀值代替實際時間及水量紀錄即可",
+      "池水只要降溫即等於水面蒸發造成，補水不需查"
+    ],
+    "answer": 0,
+    "solution": "蒸發帶走潛熱，但水溫同時受補水、外牆傳熱、加熱器與操作時程影響。只有釐清這些能量路徑或先以質量平衡估去向，才可能由既有資料合理推定水面蒸發的份額。",
+    "explanation": "蒸發帶走潛熱，但水溫同時受補水、外牆傳熱、加熱器與操作時程影響。只有釐清這些能量路徑或先以質量平衡估去向，才可能由既有資料合理推定水面蒸發的份額。",
+    "optionExplanations": [
+      "正確：區分與蒸發同時存在的能量路徑",
+      "面積不能消去其他熱量去向",
+      "單一水溫不能取代完整量測",
+      "補水溫度及質量會影響水溫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池的蒸發、結露與水熱負荷",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/A23_Ch06/A23_Ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1422",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1422,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "理想能量帳裡泳池用除濕設備於一段時間移除水汽，熱端可用總熱為 14 kW；其中明定分配給池水 8 kW，餘下給室內空氣，且忽略設備其他散熱。空氣側最多分得多少？",
+    "options": [
+      "22 kW",
+      "14 kW",
+      "6 kW",
+      "8 kW"
+    ],
+    "answer": 2,
+    "solution": "題設的 14 kW 是可分配總量，先撥 8 kW 給池水後，可給空氣的剩餘是 6 kW。同一熱端容量不能在水與空氣兩側各完整認列，這題也不假設可以從電力銘牌另多算一份熱量。",
+    "explanation": "題設的 14 kW 是可分配總量，先撥 8 kW 給池水後，可給空氣的剩餘是 6 kW。同一熱端容量不能在水與空氣兩側各完整認列，這題也不假設可以從電力銘牌另多算一份熱量。",
+    "optionExplanations": [
+      "二次重複加上已分配的熱量",
+      "把水側用到的部分仍留給空氣",
+      "正確：同一熱端按各分支加總受限",
+      "8 kW 是題定的池水路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內泳池機械除濕及熱回收應用",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch25/S24_Ch25_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1423",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1423,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "某水側回收換熱器在 5 分鐘內使池水循環支線的回水溫度從 26°C 升到 28°C，只有溫差資訊，流量表失效。經理說「固定升 2 K，因此總回收功率一定是 2 kW」。哪項正確？",
+    "options": [
+      "還要知道流經換熱器的水質量流率與比熱，溫差本身不是熱功率",
+      "只要運轉了五分鐘就不需要量水流量",
+      "用泳池水面面積乘 2 就能得到換熱器功率",
+      "只要溫度以 K 表示便可與 kW 直接互換"
+    ],
+    "answer": 0,
+    "solution": "水側熱傳率是順流通過的水量、比熱與進出水溫差相乘。題設溫差為 2 K，但未取得質量流率，同樣溫升可以對應多種功率。面積或量測時間不能代替支路的流量條件。",
+    "explanation": "水側熱傳率是順流通過的水量、比熱與進出水溫差相乘。題設溫差為 2 K，但未取得質量流率，同樣溫升可以對應多種功率。面積或量測時間不能代替支路的流量條件。",
+    "optionExplanations": [
+      "正確：用同一換熱器兩端的量測及質量流率計算",
+      "運行時間不能推出瞬時水流",
+      "池面面積不等於通過設備的流率",
+      "溫差和功率不是同單位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內泳池機械除濕及熱回收應用",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch25/S24_Ch25_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1424",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1424,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "某室內泳池設備把已冷卻除濕的送風用密閉熱交換器再熱。題設再熱段無凝結、加濕、混氣或洩漏。只看再熱段的入口和出口，哪項成立？",
+    "options": [
+      "乾球上升、含濕量維持、相對濕度下降",
+      "乾球上升就表示水分又被加回去",
+      "含濕量自動降低，因相對濕度下降",
+      "相對濕度與含濕量均上升，因設備正供熱"
+    ],
+    "answer": 0,
+    "solution": "密閉乾式再熱只向這股空氣加入顯熱，在沒有水分交換時，乾空氣每單位質量攜帶的水分不變。乾球升高使同個分壓相對飽和量較低，故相對濕度降低，但這段沒有額外移除水分。",
+    "explanation": "密閉乾式再熱只向這股空氣加入顯熱，在沒有水分交換時，乾空氣每單位質量攜帶的水分不變。乾球升高使同個分壓相對飽和量較低，故相對濕度降低，但這段沒有額外移除水分。",
+    "optionExplanations": [
+      "正確：顯熱升溫和水分比不變可以共存",
+      "沒有加濕路徑就沒有新增水分",
+      "相對濕度降低不必伴隨含濕量降低",
+      "題設排除水量增加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內泳池機械除濕及熱回收應用",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch25/S24_Ch25_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1425",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1425,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "模型先用窗玻璃的整體 U 值比較兩種組件。甲名目 U 值較低，但沒有窗框與周邊接合的內側表面溫度資料。這是否足以保證泳池外窗所有角落都不會結露？",
+    "options": [
+      "不足，仍須針對局部接合冷點求內表面溫度再與露點核對",
+      "足夠，整體 U 值較低等同每個冷點皆高於露點",
+      "足夠，玻璃厚度若大於原案便自動沒有結露",
+      "不足，但只要窗框色澤變白就不用再量測"
+    ],
+    "answer": 0,
+    "solution": "整體 U 值可反映一個組件的平均傳熱，但局部轉角、金屬框或安裝接口可能有不同內表面溫度。評估是否凝水要選對服務工況和最可能的冷表面，另比當處的空氣露點。",
+    "explanation": "整體 U 值可反映一個組件的平均傳熱，但局部轉角、金屬框或安裝接口可能有不同內表面溫度。評估是否凝水要選對服務工況和最可能的冷表面，另比當處的空氣露點。",
+    "optionExplanations": [
+      "正確：平均傳熱指標不提供所有局部冷點",
+      "較低的 U 值不直接保證露點餘裕",
+      "厚度不能替代全部模組與縫邊檢核",
+      "顏色不提供局部表面接近露點的證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池的蒸發、結露與水熱負荷",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/A23_Ch06/A23_Ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1426",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1426,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "室內泳池大廳的玻璃一樣乾，但天花夾層發現潮痕。工程師說玻璃既然沒有凝水，牆體與屋頂組織中的表面一定也安全。何者合理？",
+    "options": [
+      "玻璃結果不足以判斷隱蔽界面，仍要查組件溫濕分布及氣密連續性",
+      "只要玻璃乾就能排除整棟有凝結",
+      "應把全部潮痕視為室外直接漏雨，不必查室內水汽路徑",
+      "屋頂僅需看材料名稱，不能由工況檢討"
+    ],
+    "answer": 0,
+    "solution": "不同部位的溫度、含濕狀態與界面構造會不同。表面玻璃一時無凝結不能排除隱蔽冷面或其他水路；應辨認可能的水分入口並檢查實際的溫濕及空氣通過界面之狀況。",
+    "explanation": "不同部位的溫度、含濕狀態與界面構造會不同。表面玻璃一時無凝結不能排除隱蔽冷面或其他水路；應辨認可能的水分入口並檢查實際的溫濕及空氣通過界面之狀況。",
+    "optionExplanations": [
+      "正確：分開檢查可見外表與組件內部",
+      "玻璃不是所有隱蔽處的代表點",
+      "未取得來源證據不宜只判漏雨",
+      "相同材料可在不同邊界有不同結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池的蒸發、結露與水熱負荷",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/A23_Ch06/A23_Ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1427",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1427,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "一段水除濕設備在固定條件下每小時移除 18 kg 水汽，機組電表讀得 6 kW。只按題設給的機組用電，這一測試點的每 kWh 除水量是多少？",
+    "options": [
+      "3.0 kg/kWh",
+      "0.33 kg/kWh",
+      "108 kg/kWh",
+      "18 kg/kWh"
+    ],
+    "answer": 0,
+    "solution": "在穩態維持 1 小時，除水量為 18 kg，機組電能為 6 kWh；相除得 3.0 kg/kWh。這只是指定工況與用電範圍內的效能指標，不表示整座館的季節總能效或任何操作點都相同。",
+    "explanation": "在穩態維持 1 小時，除水量為 18 kg，機組電能為 6 kWh；相除得 3.0 kg/kWh。這只是指定工況與用電範圍內的效能指標，不表示整座館的季節總能效或任何操作點都相同。",
+    "optionExplanations": [
+      "正確：以同一時段的除水質量除用電量",
+      "將比率的方向倒過來",
+      "把兩個數值相乘而不除",
+      "未把時間基準的電能納入分母"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內泳池機械除濕及熱回收應用",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch25/S24_Ch25_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1428",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1428,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "兩個分開控制的同尺寸池原先都由穩定水面蒸發，工程表中的單位面積通量系數相同。甲池增加表面活動係數後的蒸發為 9 kg/h，乙仍是 6 kg/h。試算要讓兩池的總蒸發少 20%，且只能從甲池等量減少，甲池要降到多少？",
+    "options": [
+      "12 kg/h",
+      "7.2 kg/h",
+      "6 kg/h",
+      "3 kg/h"
+    ],
+    "answer": 2,
+    "solution": "先算目前總量為 9＋6＝15 kg/h；總目標為 15×0.8＝12 kg/h。既然乙池仍是 6 kg/h，甲池需降到 12－6＝6 kg/h。不能把總體的 20% 直接當成甲池個別的下降比例。",
+    "explanation": "先算目前總量為 9＋6＝15 kg/h；總目標為 15×0.8＝12 kg/h。既然乙池仍是 6 kg/h，甲池需降到 12－6＝6 kg/h。不能把總體的 20% 直接當成甲池個別的下降比例。",
+    "optionExplanations": [
+      "12 kg/h 是兩池合計目標",
+      "只對甲池自身乘八成",
+      "正確：按總目標扣掉固定的乙池",
+      "3 kg/h 是甲需要減少量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池的蒸發、結露與水熱負荷",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/A23_Ch06/A23_Ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1429",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1429,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "同一池館有兩時段：甲的最大除濕量需求為 26 kg/h、當時機組用電 13 kW；乙的除濕需求 21 kg/h、用電 16 kW。只在這兩點找各自最大。何者正確？",
+    "options": [
+      "兩種最大值都在甲",
+      "兩種最大值都在乙",
+      "除濕需求最大在甲，用電最大在乙",
+      "除濕量可直接當成同數值的用電功率"
+    ],
+    "answer": 2,
+    "solution": "除濕需求是每小時需要移除的水分，電力需求是設備的功率。這兩個量受不同運行條件影響，不必同時達峰；題目要按各欄的實際數字分別找出高值，而不是直接由一欄推知另一欄。",
+    "explanation": "除濕需求是每小時需要移除的水分，電力需求是設備的功率。這兩個量受不同運行條件影響，不必同時達峰；題目要按各欄的實際數字分別找出高值，而不是直接由一欄推知另一欄。",
+    "optionExplanations": [
+      "乙的 16 kW 高於甲",
+      "甲的 26 kg/h 高於乙",
+      "正確：分開找水分負荷和電力兩項最大值",
+      "水量速率與電力不在同一物理尺度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內泳池機械除濕及熱回收應用",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch25/S24_Ch25_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1430",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1430,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "教學池冷風測試發現送風設計變更後，水面上方風速比原來大，但露點及池水溫度未明顯變動。重新估蒸發時應採哪個想法？",
+    "options": [
+      "蒸發只由溫度決定，任何風速都無關",
+      "風速增加必以等倍比例增加蒸發，無須看經驗關係",
+      "只要風量變大，池水總會加熱至沸騰",
+      "水面氣流也影響蒸發，不能只因露點和水溫同就沿用結果"
+    ],
+    "answer": 3,
+    "solution": "蒸氣壓差提供水分交換的驅動，水面附近空氣交換程度同樣可能改變實測蒸發量。兩組若局部流速不同，需按適用的計算假設或量測重新確認，不可宣稱用原數或用線性倍數換算必然正確。",
+    "explanation": "蒸氣壓差提供水分交換的驅動，水面附近空氣交換程度同樣可能改變實測蒸發量。兩組若局部流速不同，需按適用的計算假設或量測重新確認，不可宣稱用原數或用線性倍數換算必然正確。",
+    "optionExplanations": [
+      "忽略水面附近速度變動",
+      "題設沒給任何可直接套用的比例",
+      "改氣流不構成必然升水溫的熱源",
+      "正確：蒸發同時有驅動及邊界交換條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池的蒸發、結露與水熱負荷",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/A23_Ch06/A23_Ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1431",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1431,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "一座水池長期試運轉的監測器掛在天花回風口。管理上希望辨認清晨外牆角部冷表面是否接近結露，只有回風的平均室溫。哪項量測最直接？",
+    "options": [
+      "只把同一回風溫度計多讀幾次",
+      "只量模型的玻璃厚度並代替露點",
+      "只測池水的平均溫度，不量牆面",
+      "同時記外牆角表面溫度及鄰近空氣露點"
+    ],
+    "answer": 3,
+    "solution": "結露判斷必須以所關心的冷表面和它接觸的空氣成對比較。回風口的平均乾球不代表外角的表面狀態，也沒有包含附近水分資訊；同步的表面溫度和局部露點能對應此問題。",
+    "explanation": "結露判斷必須以所關心的冷表面和它接觸的空氣成對比較。回風口的平均乾球不代表外角的表面狀態，也沒有包含附近水分資訊；同步的表面溫度和局部露點能對應此問題。",
+    "optionExplanations": [
+      "重複量不等於改正量測位置或物理量",
+      "玻璃厚不會給出空氣露點",
+      "池水溫不代表角部實際表面溫度",
+      "正確：兩個量和冷面時段直接相配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池的蒸發、結露與水熱負荷",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/A23_Ch06/A23_Ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1432",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1432,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "泳池建模時用「本月補水 20 m³」當作同期間的蒸發量。維運紀錄顯示排空清潔用了 7 m³、外濺後未回流的廢水 2 m³，月底庫存比月初多 1 m³，題設無其他水路。水面蒸發應估為多少？",
+    "options": [
+      "13 m³",
+      "20 m³",
+      "19 m³",
+      "10 m³"
+    ],
+    "answer": 3,
+    "solution": "水池總量平衡的流入 20 m³ 必同時彌補其他排出與仍留在池中的增量。扣掉清潔 7、外濺 2 和庫存增加 1，剩 10 m³ 才符合題設蒸發路徑。直接用補水會把其他去向也當成蒸發。",
+    "explanation": "水池總量平衡的流入 20 m³ 必同時彌補其他排出與仍留在池中的增量。扣掉清潔 7、外濺 2 和庫存增加 1，剩 10 m³ 才符合題設蒸發路徑。直接用補水會把其他去向也當成蒸發。",
+    "optionExplanations": [
+      "只扣清潔用水",
+      "把全部補水都當蒸發，未做去向分解",
+      "只扣庫存增加",
+      "正確：補水扣全部既知非蒸發去向及庫存增量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池的蒸發、結露與水熱負荷",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/A23_Ch06/A23_Ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1433",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1433,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "一個泳池展示牆面在檢測時表面有水珠。已知檢測前有人清洗該牆面，當時仍無同步表面溫度、空氣露點紀錄。怎麼區分是清潔濺水還是凝結？",
+    "options": [
+      "只靠一張照片一般可取代全部溫濕時序",
+      "僅以水珠透明程度判斷所有都是凝結",
+      "比對清潔時序及未清潔時的表面溫度、露點與潮痕演變",
+      "只要在泳池就不可能是清潔留下的水"
+    ],
+    "answer": 2,
+    "solution": "兩種水分都能造成表面可見水珠，只靠一次外觀不足以歸因。分開記清洗的事件時間、未清洗的對照時段與表面是否低於當地露點，較能辨認哪一項機制與反覆的現象相符。",
+    "explanation": "兩種水分都能造成表面可見水珠，只靠一次外觀不足以歸因。分開記清洗的事件時間、未清洗的對照時段與表面是否低於當地露點，較能辨認哪一項機制與反覆的現象相符。",
+    "optionExplanations": [
+      "單一影像無法知道水珠形成前後條件",
+      "水珠透明與否不是來源證據",
+      "正確：以對照時段加實際相變條件區分",
+      "施工與維護也可能造成表面水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池的蒸發、結露與水熱負荷",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/A23_Ch06/A23_Ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1434",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1434,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "泳池水側在某時段的蒸發熱損失為 9.5 kW。題設其餘池水淨損失 2.0 kW，補熱端實際送進池水的回收熱是 7.0 kW，即時無蓄放熱。還需多少有效輔助熱功率？",
+    "options": [
+      "4.5 kW",
+      "11.5 kW",
+      "18.5 kW",
+      "2.5 kW"
+    ],
+    "answer": 0,
+    "solution": "為保持池水熱平衡，此時要補足的總損失為 9.5＋2.0＝11.5 kW。題設 7 kW 已是送達水側的熱，可從需求中扣除，尚少 4.5 kW；不應把回收熱當額外消耗加進去。",
+    "explanation": "為保持池水熱平衡，此時要補足的總損失為 9.5＋2.0＝11.5 kW。題設 7 kW 已是送達水側的熱，可從需求中扣除，尚少 4.5 kW；不應把回收熱當額外消耗加進去。",
+    "optionExplanations": [
+      "正確：先合計兩項水側損失，再扣已補熱",
+      "是補熱總需求，還沒有扣回收",
+      "把已送達的回收熱誤加為損失",
+      "只補蒸發與回收之間差值，漏其他損失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內泳池機械除濕及熱回收應用",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch25/S24_Ch25_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1435",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1435,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內泳池空調與水熱平衡",
+    "question": "一座室內泳池的屋頂已加保溫，圖上還畫有一條連續防潮層。施工中為走新管割破該層，完工後看不到開口，複驗人只查保溫厚度達標。何者妥當？",
+    "options": [
+      "另查防潮與氣密界面在穿越位置的連續性，不能以保溫厚度替代",
+      "保溫層越厚就必然能封住所有管線穿孔",
+      "將池水水溫保持原值就能證明防潮層已恢復",
+      "只要管線藏住，水蒸氣便不可能通過切口"
+    ],
+    "answer": 0,
+    "solution": "保溫控制熱傳，連續的防潮及氣密界面則按設計限制水汽與空氣跨越。穿孔打斷其功能時不應只核熱阻；應按已核准的構造分別查穿越界面及保溫，避免濕空氣沿隱蔽路徑接觸冷處。",
+    "explanation": "保溫控制熱傳，連續的防潮及氣密界面則按設計限制水汽與空氣跨越。穿孔打斷其功能時不應只核熱阻；應按已核准的構造分別查穿越界面及保溫，避免濕空氣沿隱蔽路徑接觸冷處。",
+    "optionExplanations": [
+      "正確：不同屋面層的用途應分項查驗",
+      "厚度不能證明接縫及穿孔封閉",
+      "池水溫度不代表施工界面狀態",
+      "看不見不表示路徑密封"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池的蒸發、結露與水熱負荷",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/A23_Ch06/A23_Ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1558",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1558,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "營造完成已有使用執照的一戶住宅從未售出，起造人現在委託經紀業出售。依《不動產經紀業管理條例》第 4 條，這戶在該條例中屬於何者？",
+    "options": [
+      "交易完成前只是土地，不屬條例中的房屋",
+      "成屋，首次出售並不改變使用執照所對應的分類",
+      "預售屋，因是由起造人委託出售",
+      "預售屋，因從未賣給任何人"
+    ],
+    "answer": 1,
+    "solution": "該條例判斷成屋、預售屋，看標的建造及領照狀況；已有使用執照，符合成屋定義，沒有「必須曾出售」的條件。已領建造執照而尚未完工、以未來完成的建築物為標的，才是此處的預售屋。",
+    "explanation": "該條例判斷成屋、預售屋，看標的建造及領照狀況；已有使用執照，符合成屋定義，沒有「必須曾出售」的條件。已領建造執照而尚未完工、以未來完成的建築物為標的，才是此處的預售屋。",
+    "optionExplanations": [
+      "尚未出售不會讓已有使照的建物變成土地",
+      "正確：符合第 4 條成屋定義",
+      "委託方身分不改變建造狀態",
+      "交易次數不是分類條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產經紀業管理條例第 4 條（民國 110/1/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060066&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1559",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1559,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "經紀公司擬在新建案旁另外開設非本店的固定營業處所，公司及原店登記均有效。僅依《不動產經紀業管理條例》第 5 條，新處所應辦理什麼？",
+    "options": [
+      "現場公告原店許可即可",
+      "就分設的營業處所向直轄市或縣市政府申請備查",
+      "向中央主管機關提報土地的使用分區即可取代備查",
+      "只通知房屋所有權人，不用報主管機關"
+    ],
+    "answer": 1,
+    "solution": "公司或商業登記處理的是經營組織，另設營業處所則另有第 5 條的申請備查。即使原店或公司有效登記，分設處所仍應向直轄市或縣市政府備查；公告既有許可或提出基地分區資訊不是同一事務。",
+    "explanation": "公司或商業登記處理的是經營組織，另設營業處所則另有第 5 條的申請備查。即使原店或公司有效登記，分設處所仍應向直轄市或縣市政府備查；公告既有許可或提出基地分區資訊不是同一事務。",
+    "optionExplanations": [
+      "原店許可無法免除新處所程序",
+      "正確：主管層級與程序均符合",
+      "分區與經紀營業處所備查不同",
+      "業主同意不能替代備查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產經紀業管理條例第 5 條（民國 110/1/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060066&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1560",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1560,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "起造人尚未與一家代銷業簽委託契約書，經紀業想先發布正式建案廣告並招售。僅依《不動產經紀業管理條例》第 21 條，何者正確？",
+    "options": [
+      "給廣告註明公司名稱即可取代簽約",
+      "若圖面已簽章，可先發布廣告",
+      "應先與委託人簽訂委託契約書，才能刊登廣告及銷售",
+      "口頭有委託意向，就不必簽委託契約書"
+    ],
+    "answer": 2,
+    "solution": "第 21 條把簽訂委託契約書放在經紀業刊登廣告及銷售之前。廣告內容據實及註明經紀業名稱是另有的內容要求，與正式取得委託是兩件事，不能用已核定的建築圖面或公司署名補足先後順序。",
+    "explanation": "第 21 條把簽訂委託契約書放在經紀業刊登廣告及銷售之前。廣告內容據實及註明經紀業名稱是另有的內容要求，與正式取得委託是兩件事，不能用已核定的建築圖面或公司署名補足先後順序。",
+    "optionExplanations": [
+      "廣告署名與委託契約是不同要求",
+      "圖面簽章不是委託契約",
+      "正確：先取得書面委託才進入招售",
+      "口頭意向不能替代明定程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產經紀業管理條例第 21 條（民國 110/1/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060066&flno=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1561",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1561,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "代銷公司受起造人委託銷售預售屋，檢核《不動產經紀業管理條例》第 22 條第 1、2 項。下列哪一件仍在經紀業指派經紀人簽章的列舉文件中，不因代銷而排除？",
+    "options": [
+      "不動產廣告稿",
+      "不動產承租要約書",
+      "不動產承購要約書",
+      "不動產出租委託契約書"
+    ],
+    "answer": 0,
+    "solution": "第 22 條第一項列出六類文件，其中第一款的出租、出售委託契約及第二款的承租、承購要約，在經營代銷業務時排除。廣告稿屬第四款，未因代銷而排除；仍須由經紀業指派經紀人簽章。",
+    "explanation": "第 22 條第一項列出六類文件，其中第一款的出租、出售委託契約及第二款的承租、承購要約，在經營代銷業務時排除。廣告稿屬第四款，未因代銷而排除；仍須由經紀業指派經紀人簽章。",
+    "optionExplanations": [
+      "正確：第四款仍適用簽章要求",
+      "同為第二款的要約文件",
+      "屬第二款，代銷例外",
+      "屬第一款，代銷例外"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產經紀業管理條例第 22 條（民國 110/1/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060066&flno=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1562",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1562,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "成屋仲介的經紀人員要以不動產說明書向買方解說，委賣人尚未在說明書上簽章。只依《不動產經紀業管理條例》第 23 條，應如何安排？",
+    "options": [
+      "買方先簽即可略過委託人簽章",
+      "成交後再補委託人簽章才是規定順序",
+      "先由委託人簽章，再向交易相對人解說",
+      "只做電話口頭解說即可，不用說明書"
+    ],
+    "answer": 2,
+    "solution": "在向交易相對人解說的不動產說明書上，法規先要求委託人簽章。解說使用的文件不是只由仲介口頭敘述可取代；買方於簽約時的說明書簽章也屬另一階段，而非委託人在解說前確認的替代程序。",
+    "explanation": "在向交易相對人解說的不動產說明書上，法規先要求委託人簽章。解說使用的文件不是只由仲介口頭敘述可取代；買方於簽約時的說明書簽章也屬另一階段，而非委託人在解說前確認的替代程序。",
+    "optionExplanations": [
+      "交易相對人不是這階段簽章主體",
+      "應在提供解說前完成，不是事後補",
+      "正確：符合第 23 條所定人員與時序",
+      "缺少依法應使用的說明書"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產經紀業管理條例第 23 條（民國 110/1/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060066&flno=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1563",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1563,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "買方在不動產買賣契約簽訂時依法收到並簽章確認不動產說明書，雙方未另在封面列附件名稱。依《不動產經紀業管理條例》第 24 條，該說明書的法律地位為何？",
+    "options": [
+      "須另簽補充契約才可能發生該條效力",
+      "一律只是展示道具",
+      "視為買賣契約書的一部分",
+      "等所有權登記後才成為契約的一部分"
+    ],
+    "answer": 2,
+    "solution": "簽訂租賃或買賣契約時，經紀人須交付說明書給交易相對人並由其簽章。第 24 條直接把該說明書視為契約書的一部分，因此不以另列附件清冊或等所有權移轉登記為此條的成立條件。",
+    "explanation": "簽訂租賃或買賣契約時，經紀人須交付說明書給交易相對人並由其簽章。第 24 條直接把該說明書視為契約書的一部分，因此不以另列附件清冊或等所有權移轉登記為此條的成立條件。",
+    "optionExplanations": [
+      "無須另簽才發生此條效果",
+      "說明書有法定契約地位",
+      "正確：屬於條文規定的契約組成",
+      "地位不以登記後才開始"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產經紀業管理條例第 24 條（民國 110/1/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060066&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1564",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1564,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "起造人與代銷業先變更委託代銷契約，數日後才與第一位買方簽預售屋買賣契約。依《不動產經紀業管理條例》第 24-1 條第 2 項，兩項期限應怎麼分開？",
+    "options": [
+      "代銷契約相關書件由變更日起三十日內報備查，成交資訊由買賣契約簽訂日起三十日內申報",
+      "變更契約免報備查，只處理買賣契約",
+      "都等首戶正式點交後三十日",
+      "兩項皆自建照核發日起算三十日"
+    ],
+    "answer": 0,
+    "solution": "條文分別管理委託代銷關係和買賣成交資訊。代銷契約經簽訂、變更或終止均有相關書件備查義務；買賣契約簽訂則另起成交資訊申報時鐘。兩者雖都採三十日，但對應不同事件與申報行為。",
+    "explanation": "條文分別管理委託代銷關係和買賣成交資訊。代銷契約經簽訂、變更或終止均有相關書件備查義務；買賣契約簽訂則另起成交資訊申報時鐘。兩者雖都採三十日，但對應不同事件與申報行為。",
+    "optionExplanations": [
+      "正確：分別指出事件與程序，並未混用",
+      "變更也是代銷契約的備查觸發條件",
+      "點交不是條文列舉的起算點",
+      "建照不是任一事件的起算點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產經紀業管理條例第 24-1 條（110/1/27 公布，110/7/1 施行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060066&flno=24-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1565",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1565,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "仲介已取得租賃雙方書面同意接受雙方委託。承租人希望查核一處依仲介專業應查知的建物瑕疵，仲介稱「出租人不同意說，我就不用處理」。依《不動產經紀業管理條例》第 24-2 條，何者正確？",
+    "options": [
+      "仍應告知承租人依仲介專業應查知的瑕疵，並協助必要檢查",
+      "協助檢查只適用買賣，不適用租賃",
+      "仲介只須傳達對承租人有利的資訊，無須揭露瑕疵",
+      "雙方書面同意後即可避開對承租人的資訊義務"
+    ],
+    "answer": 0,
+    "solution": "雙方書面同意是仲介可同時接案的前提，不是解除資訊義務的同意書。條例明文涵蓋承租人，經營者須告知按仲介專業應查知的瑕疵，並協助對不動產作必要檢查，不可把同時受託當作不揭露的理由。",
+    "explanation": "雙方書面同意是仲介可同時接案的前提，不是解除資訊義務的同意書。條例明文涵蓋承租人，經營者須告知按仲介專業應查知的瑕疵，並協助對不動產作必要檢查，不可把同時受託當作不揭露的理由。",
+    "optionExplanations": [
+      "正確：符合雙方委託後仍應履行的義務",
+      "租賃相對人也納入保護",
+      "瑕疵是條文明列應告知內容",
+      "書面同意不會免掉告知或檢查協助"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "不動產經紀業管理條例第 24-2 條（民國 110/1/27 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060066&flno=24-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1566",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1566,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "成屋銷售標的不動產說明書要填已完成第一次登記的房屋建築完成日期。謄本未記載，但有使用執照影本，依內政部應記載事項第 2 點宜如何填？",
+    "options": [
+      "採第一次房屋稅實繳日，不論其他文件",
+      "依使用執照影本等相關文件記載，不能改填賣方取得日",
+      "填仲介現勘日即可",
+      "因謄本未載就永久留白"
+    ],
+    "answer": 1,
+    "solution": "已辦建物第一次登記時，建築完成日期優先取自登記謄本。若謄本未列明，規定允許依使用執照影本或稅籍資料等相關文件記載。建造完成本身有其證據，與銷售、現勘或所有權移轉的時間不能混用。",
+    "explanation": "已辦建物第一次登記時，建築完成日期優先取自登記謄本。若謄本未列明，規定允許依使用執照影本或稅籍資料等相關文件記載。建造完成本身有其證據，與銷售、現勘或所有權移轉的時間不能混用。",
+    "optionExplanations": [
+      "繳稅日不當然就是建築完成日",
+      "正確：依公布的文件順位與替代資料",
+      "現勘日期只能代表查訪時間",
+      "已有相關文件可供核對，不應直接留白"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 2 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1567",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1567,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "現勘發現成屋賣方將房屋改擺為接待式辦公格局，行銷要直接填「法定用途：辦公」。依內政部應記載事項第 2 點，何者正確？",
+    "options": [
+      "現況擺設即為法定用途",
+      "由建案新名稱替代用途欄即可",
+      "以售價高低決定用途欄",
+      "應以使用執照、登記謄本或其他足證法定用途文件佐證，另記現況格局"
+    ],
+    "answer": 3,
+    "solution": "第 2 點分開記載建物用途及現況格局。現況隔間與使用方式是查訪資料，並不能證明法定用途被變更。說明書的用途須依使用執照、建物登記謄本或其他可證明法定用途的文件載明，例如適當的竣工平面圖。",
+    "explanation": "第 2 點分開記載建物用途及現況格局。現況隔間與使用方式是查訪資料，並不能證明法定用途被變更。說明書的用途須依使用執照、建物登記謄本或其他可證明法定用途的文件載明，例如適當的竣工平面圖。",
+    "optionExplanations": [
+      "現況與法定用途不同",
+      "取名無法證明法定使用狀態",
+      "交易金額不具用途證明效力",
+      "正確：兼顧用途證明及現況欄位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 2 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1568",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1568,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "成屋說明書填報時發現基地旁部分建物疑有占用他人土地，測量成果圖已足以記載占用情形。僅問應記載事項第 2 點的揭露該如何做？",
+    "options": [
+      "依測量成果圖或登記謄本等相關文件，敘明占用他人土地情形",
+      "待法院確定紛爭後才能寫，現有圖面不可記載",
+      "只描述有無被他人占用，不必反向查明",
+      "只寫室內實測面積就涵蓋占用情形"
+    ],
+    "answer": 0,
+    "solution": "成屋目前管理與使用情況分列建物有無占用他人土地和有無被他人占用。題目指向前者，且已有測量成果圖可供判斷，說明書應依相關文件敘明。室內面積不表示占用範圍，更不必先以判決確定才作揭露。",
+    "explanation": "成屋目前管理與使用情況分列建物有無占用他人土地和有無被他人占用。題目指向前者，且已有測量成果圖可供判斷，說明書應依相關文件敘明。室內面積不表示占用範圍，更不必先以判決確定才作揭露。",
+    "optionExplanations": [
+      "正確：揭露方向與證據皆符合",
+      "規定可依測量或登記文件記載",
+      "混淆占用與被占用",
+      "室內面積與跨越土地權利範圍不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 2 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1569",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1569,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "成屋辦公大樓的使用執照記載有因獎勵容積而提供公共使用的開放空間，銷售文案稱「住戶專用庭園」。只按應記載事項第 2 點，說明書應如何記錄？",
+    "options": [
+      "按使用執照揭露獎勵容積開放空間提供公共使用的情形",
+      "只填開放空間總面積，無須說明公共使用",
+      "只核對所有權謄本，不用看使用執照",
+      "照銷售文案改列住戶專用"
+    ],
+    "answer": 0,
+    "solution": "這一欄要告知開放空間是否因獎勵容積而須供公共使用，資料依使用執照記載。單從基地所有權歸屬或把面積填列完整，都不能替代公共使用資訊；也不能以行銷名稱掩蓋現行的使用限制。",
+    "explanation": "這一欄要告知開放空間是否因獎勵容積而須供公共使用，資料依使用執照記載。單從基地所有權歸屬或把面積填列完整，都不能替代公共使用資訊；也不能以行銷名稱掩蓋現行的使用限制。",
+    "optionExplanations": [
+      "正確：記載來源與揭露內容相符",
+      "漏掉應敘明的公共使用性質",
+      "此目明指依使用執照記載",
+      "行銷命名不能變更公共使用要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 2 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1570",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1570,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "成屋現勘有增設夾層，業主稱「隔間漂亮即可，不用看是否合法」。依應記載事項第 2 點，說明書須特別記載什麼？",
+    "options": [
+      "填全戶房間數就能替代",
+      "有夾層只填其裝修材質",
+      "記載是否施作夾層；如有，應寫其面積及合法性",
+      "設置已超過一年便不必列"
+    ],
+    "answer": 2,
+    "solution": "成屋建物管理使用欄把有無施作夾層列為獨立揭露事項。確認夾層存在時，不能僅表示室內有更多空間，而須補充夾層面積及合法性；這與房間數的現況格局記載不同，也不因持有時間而省略。",
+    "explanation": "成屋建物管理使用欄把有無施作夾層列為獨立揭露事項。確認夾層存在時，不能僅表示室內有更多空間，而須補充夾層面積及合法性；這與房間數的現況格局記載不同，也不因持有時間而省略。",
+    "optionExplanations": [
+      "格局不是夾層合法性欄",
+      "裝修材質不能替代法定項目",
+      "正確：完整回答有無、面積和合法性",
+      "條文沒有以設置一年作為免記門檻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 2 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1571",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1571,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "集合住宅已有決議要大修共用設備，區分所有權人需另外付費；修繕尚未發包。依應記載事項第 2 點，成屋說明書應如何辦理？",
+    "options": [
+      "應敘明決議內容，不能以尚未發包為由略過",
+      "只寫一般月管理費，已足以代表所有費用",
+      "等完工付款後才說",
+      "只寫設施的保固年限，不必描述決議"
+    ],
+    "answer": 0,
+    "solution": "成屋不動產說明書對公寓大廈另有特殊使用與限制的欄位。已有公共設施重大修繕且所有權人須另付費的決議，就應載明決議內容；規定著重已形成的費用安排，不以實際發包或付款為起點。",
+    "explanation": "成屋不動產說明書對公寓大廈另有特殊使用與限制的欄位。已有公共設施重大修繕且所有權人須另付費的決議，就應載明決議內容；規定著重已形成的費用安排，不以實際發包或付款為起點。",
+    "optionExplanations": [
+      "正確：已有決議即須敘明內容",
+      "一般管理費與額外大修費不同",
+      "披露不能延至付費後",
+      "保固不能交代決議的要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 2 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1572",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1572,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "成屋交易時，住宅已附受評取得的建築能效標示。依 115/4/1 生效之應記載事項第 2 點，除有無取得外，尚須敘明何者？",
+    "options": [
+      "僅抄錄使照字號",
+      "只有上年度住戶電費",
+      "由仲介按屋齡自行命名等級",
+      "能效標示等級、核發日期及證書效期"
+    ],
+    "answer": 3,
+    "solution": "115 年版成屋說明書新增建築能效欄。已取得能效標示的房屋不能只做有無勾選，還須依證書敘明等級、核發日期及效期。住戶電費、使用執照與房屋年齡均非替代這些標示資訊的依據。",
+    "explanation": "115 年版成屋說明書新增建築能效欄。已取得能效標示的房屋不能只做有無勾選，還須依證書敘明等級、核發日期及效期。住戶電費、使用執照與房屋年齡均非替代這些標示資訊的依據。",
+    "optionExplanations": [
+      "使照字號不是所列三項資料",
+      "電費不等於能效證書",
+      "等級應依取得的標示記載",
+      "正確：完整符合揭露項目"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 2 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1573",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1573,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "成屋附機械式車位，規劃說明書已載型式、樓層、長寬淨高和位置圖，但漏了機械設備可承載重量。就應記載事項第 2 點，何者正確？",
+    "options": [
+      "照片可代替載重資料",
+      "須補記可承載的重量，因這是機械車位的額外揭露事項",
+      "重量非交易資訊，填車位淨高即可",
+      "只在車位未編號時才要填重量"
+    ],
+    "answer": 1,
+    "solution": "應記載事項在停車位型式與位置這一欄，除了列舉位置圖、樓層及尺寸，也特別要求機械式停車位交代可承載重量。淨高只反映空間條件，不能推得設備荷重；車位編號也不是可免記重量的條件。",
+    "explanation": "應記載事項在停車位型式與位置這一欄，除了列舉位置圖、樓層及尺寸，也特別要求機械式停車位交代可承載重量。淨高只反映空間條件，不能推得設備荷重；車位編號也不是可免記重量的條件。",
+    "optionExplanations": [
+      "照片不能定量說明重量",
+      "正確：同時辨別機械式條件與新增資料",
+      "淨高與荷重屬不同欄位",
+      "編號不足以決定是否免載重"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 2 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1574",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1574,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "成屋停車位確定隨案附售，但核對現有資料後，仍無法辨識是法定、自設或獎勵增設。就應記載事項第 2 點，性質欄應如何辦理？",
+    "options": [
+      "隨附平面圖即可推定為自行增設",
+      "一律推定屬獎勵增設",
+      "既然無法辨識，把整個停車位部分一概刪除",
+      "敘明無法辨識，不能任意填為法定"
+    ],
+    "answer": 3,
+    "solution": "有停車位與無法辨識其性質是不同狀態。就性質欄，文件查核不足以確定該車位屬法定、自設或獎勵增設時，規定明定應表明無法辨識，不應自作推定；其他已知的停車位資訊仍須分別記載。",
+    "explanation": "有停車位與無法辨識其性質是不同狀態。就性質欄，文件查核不足以確定該車位屬法定、自設或獎勵增設時，規定明定應表明無法辨識，不應自作推定；其他已知的停車位資訊仍須分別記載。",
+    "optionExplanations": [
+      "平面圖存在不足以證明性質",
+      "性質不得以預設類別補上",
+      "有車位不適用無車位免填",
+      "正確：應按規定揭露不確定性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 2 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1575",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1575,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "成屋所在大樓有依法設置的中繼幫浦機械室，物件簡介有建築總樓層，但沒有設備所在樓層。依應記載事項第 2 點其他重要事項，應補何資訊？",
+    "options": [
+      "只補室內設計平面圖",
+      "敘明中繼幫浦機械室所在樓層",
+      "只補設備銘牌照片",
+      "有機械室可不記，只有屋頂水箱才要敘明"
+    ],
+    "answer": 1,
+    "solution": "該欄要求查明本棟建物有無依法設置的中繼幫浦機械室或水箱；如有，應敘明其所在樓層。建築總樓層不能定位設備，照片或出售戶隔間圖也不能替代設備所在層的資訊。",
+    "explanation": "該欄要求查明本棟建物有無依法設置的中繼幫浦機械室或水箱；如有，應敘明其所在樓層。建築總樓層不能定位設備，照片或出售戶隔間圖也不能替代設備所在層的資訊。",
+    "optionExplanations": [
+      "戶內平面圖不是設備樓層記載",
+      "正確：法定欄位要指出設備樓層",
+      "照片不能替代樓層敘明",
+      "條文同時涵蓋中繼幫浦機械室及水箱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 2 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1576",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1576,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "預售屋一戶主建物為 72 m²、附屬建物 8 m²、共有部分 20 m²。題目假設三者均可登記且僅此三項，依應記載事項第 3 點，主建物面積占本戶得登記總面積的比率為何？",
+    "options": [
+      "64％",
+      "90％",
+      "80％",
+      "72％"
+    ],
+    "answer": 3,
+    "solution": "該欄分子是主建物，分母是本戶建物得登記總面積。題設分母為 72＋8＋20＝100 平方公尺，分子不把附屬建物或共有部分加進去，所以比率為 72÷100＝72％。並非只在專有使用範圍內算。",
+    "explanation": "該欄分子是主建物，分母是本戶建物得登記總面積。題設分母為 72＋8＋20＝100 平方公尺，分子不把附屬建物或共有部分加進去，所以比率為 72÷100＝72％。並非只在專有使用範圍內算。",
+    "optionExplanations": [
+      "不是上述資料所能得到的面積比",
+      "把共有部分從分母排除，成了 72÷80",
+      "把附屬建物 8 m² 加入分子",
+      "正確：分子與分母皆依題定欄位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 3 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1577",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1577,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "預售公寓大廈的不動產說明書編製到規約草約。目前確有約定專用及約定共用部分，團隊只想勾「有」而不畫範圍。依應記載事項第 3 點，何者正確？",
+    "options": [
+      "只記每個部分的名稱，使用方法可略",
+      "應註明相關部分的標示範圍及使用方式",
+      "只需列公共基金金額",
+      "只需提示未來可能由管理委員會調整"
+    ],
+    "answer": 1,
+    "solution": "預售屋的管理與使用規劃包括規約草約。草約如果有約定專用或約定共用，除表明有無外，仍要把涉及的範圍及使用方式註明。只寫名稱或管理費，買方不能從中得知哪一塊空間有哪些約定。",
+    "explanation": "預售屋的管理與使用規劃包括規約草約。草約如果有約定專用或約定共用，除表明有無外，仍要把涉及的範圍及使用方式註明。只寫名稱或管理費，買方不能從中得知哪一塊空間有哪些約定。",
+    "optionExplanations": [
+      "名稱不等於空間範圍或使用方式",
+      "正確：符合實際有約定時的揭露條件",
+      "基金是另一資訊項目",
+      "未來管理不替代當前草約揭露"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 3 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1578",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1578,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "預售屋配置與廣告圖已出，但說明書檢核表缺少主要建材的廠牌及規格，只寫「同等品」。依應記載事項第 3 點的建物項目，何者正確？",
+    "options": [
+      "主要建材只在取得使用執照後才需揭露",
+      "提供廠商網站即可不記建材",
+      "應在說明書記載主要建材及廠牌、規格",
+      "只要載明結構形式，不用記主要建材廠牌及規格"
+    ],
+    "answer": 2,
+    "solution": "應記載事項把主要建材及相應廠牌、規格列為預售屋建物的重要資訊，與結構、高度及樓層配置分列。因此不能因建物未完工，或以一句同等品或廠商網址，代替應讓買方理解的主要建材資訊。",
+    "explanation": "應記載事項把主要建材及相應廠牌、規格列為預售屋建物的重要資訊，與結構、高度及樓層配置分列。因此不能因建物未完工，或以一句同等品或廠商網址，代替應讓買方理解的主要建材資訊。",
+    "optionExplanations": [
+      "規範目的正是預售階段也能知悉",
+      "外部網址不是說明書應載內容",
+      "正確：呼應第 3 點各資訊欄位",
+      "結構體系不能取代材料規格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 3 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1579",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1579,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "預售屋銷售說明書只填了開工與取得使用執照的期限，未交代通知交屋時間。依應記載事項第 3 點，何者正確？",
+    "options": [
+      "工程進度欄還應記載通知交屋期限，兩者不是同一資訊",
+      "通知交屋期限應從現勘照片日期推定，不必寫明",
+      "取得使用執照期限足以取代通知交屋期限",
+      "只要承諾保固，交屋通知期限可免"
+    ],
+    "answer": 0,
+    "solution": "預售屋工程進度的揭露把開工、取得使用執照、通知交屋分別處理，並另列保固期限與範圍。使照核發表示進入不同的法定階段，不代表買方已收到通知。因此說明書不能以使照期限或保固承諾取代通知交屋期限。",
+    "explanation": "預售屋工程進度的揭露把開工、取得使用執照、通知交屋分別處理，並另列保固期限與範圍。使照核發表示進入不同的法定階段，不代表買方已收到通知。因此說明書不能以使照期限或保固承諾取代通知交屋期限。",
+    "optionExplanations": [
+      "正確：符合工程進度欄的明列項目",
+      "照片時間無法代表通知期限",
+      "使照與通知交屋分列",
+      "保固與交屋通知是各自資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 3 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1580",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1580,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "某預售集合住宅的說明書在建物瑕疵擔保欄，準備只寫「混凝土外觀正常」。依 115/4/1 生效之應記載事項第 3 點，哪項資訊仍應揭露？",
+    "options": [
+      "只算交屋時柱面缺陷數",
+      "只說明建築師是否到場",
+      "交屋時有無檢附建築物混凝土氯離子含量檢測報告、施工中建物無放射性污染證明；如無應敘明原因",
+      "只要有學術單位寫材料介紹，就不涉及證明是否檢附"
+    ],
+    "answer": 2,
+    "solution": "應記載事項要提供交屋時是否有檢附指定檢測報告與證明的資訊，欠缺時應敘明原因。題目只問交易文件揭露，不問材料現場檢測做法；一般的外觀敘述也不能證明檢測報告或其他證明會隨屋提出。",
+    "explanation": "應記載事項要提供交屋時是否有檢附指定檢測報告與證明的資訊，欠缺時應敘明原因。題目只問交易文件揭露，不問材料現場檢測做法；一般的外觀敘述也不能證明檢測報告或其他證明會隨屋提出。",
+    "optionExplanations": [
+      "柱面外觀不是法定文件項目",
+      "到場情形不能代替文件有無",
+      "正確：按目前版本指認應敘事項及無文件時原因",
+      "材料介紹不同於個案檢測報告與證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 3 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1581",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1581,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "某預售案基地內因鄰地是袋地而已有通行權，並非一般面向公眾的道路。依應記載事項第 3 點的基地管理與使用欄，應如何處理？",
+    "options": [
+      "報整個基地地號即可，不必指出通行權位置",
+      "只有道路對公眾開放才要揭露",
+      "有通行權必須在銷售前先把它消滅",
+      "應確認有無此類通行權，已有者須敘明其位置"
+    ],
+    "answer": 3,
+    "solution": "預售屋基地管理使用欄要求查明兩類情況，一是供公眾通行的私有道路，二是鄰地因袋地而有的通行權。有任一情形，要敘明其位置。題目只考說明書揭露，不能把要求寫明誤當作必須先改變土地權利。",
+    "explanation": "預售屋基地管理使用欄要求查明兩類情況，一是供公眾通行的私有道路，二是鄰地因袋地而有的通行權。有任一情形，要敘明其位置。題目只考說明書揭露，不能把要求寫明誤當作必須先改變土地權利。",
+    "optionExplanations": [
+      "基地地號未說明權利涉及哪裡",
+      "鄰地通行權亦明列，不以開放公眾為限",
+      "條文要求揭露，不命先終止",
+      "正確：位置資訊讓買方辨識基地受影響之處"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 3 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1582",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1582,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "預售案已辦理容積移轉。說明書的設計管制表只寫增加後的樓地板面積，沒有交代移轉內容及受限事項。依應記載事項第 3 點，何者正確？",
+    "options": [
+      "記總容積結果即可，其他資訊可省",
+      "仍須敘明容積移轉內容及受限制之事項",
+      "要敘明受限事項只限獎勵容積，容積移轉從不適用",
+      "只標基地地號就可替代"
+    ],
+    "answer": 1,
+    "solution": "預售屋的基地使用管制欄把容積移轉、開放空間設計或其他獎勵容積列為確認項目，有其情形時要敘明內容與受限制事項。結果面積本身看不出取得方式及限制，不能代替這一項資訊。",
+    "explanation": "預售屋的基地使用管制欄把容積移轉、開放空間設計或其他獎勵容積列為確認項目，有其情形時要敘明內容與受限制事項。結果面積本身看不出取得方式及限制，不能代替這一項資訊。",
+    "optionExplanations": [
+      "只呈現最終量而欠缺法定補充",
+      "正確：依管制欄說明移轉及限制",
+      "容積移轉與其他獎勵均在查明範圍",
+      "地號是標示資料，不交代移轉內涵"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 3 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1583",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1583,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "預售案毗鄰基地已有領取建造執照但尚未開工的建案。依應記載事項第 3 點其他重要事項，何種說明最符合？",
+    "options": [
+      "只把本案自己的建造執照附上",
+      "因未開工，不在查明範圍",
+      "敘明其地點、總樓地板面積、地上地下層數、樓層高度與建物用途",
+      "只在鄰案取得使用執照後記其門牌"
+    ],
+    "answer": 2,
+    "solution": "此項針對毗鄰範圍內已領建造執照而尚未開工或施工中的工程。題中的相鄰案已達查明條件，須以具體建案地點、用途、層數、高度及樓地板面積交代，不是以出售標的自己的建照取代。",
+    "explanation": "此項針對毗鄰範圍內已領建造執照而尚未開工或施工中的工程。題中的相鄰案已達查明條件，須以具體建案地點、用途、層數、高度及樓地板面積交代，不是以出售標的自己的建照取代。",
+    "optionExplanations": [
+      "本案不是此欄查明的鄰案",
+      "尚未開工明文納入",
+      "正確：涵蓋該目指定的各類鄰案資訊",
+      "毗鄰施工資訊不以領得使照為前提"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 3 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1584",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1584,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "一預售案在建案說明書資料截止日前四年，距基地水平約 250 公尺的地點曾有申請水災淹水救助的紀錄。只依應記載事項第 3 點其他重要事項，是否落入本欄應敘明範圍？",
+    "options": [
+      "是，但依法只須列水災保險理賠，不列救助申請",
+      "否，只有基地地號內才算",
+      "否，只回溯前三年",
+      "是，近期五年內且位於周邊 300 公尺半徑範圍"
+    ],
+    "answer": 3,
+    "solution": "本欄同時設時間與範圍條件，查最近五年且在基地周邊半徑 300 公尺範圍內有無申請水災淹水救助紀錄。四年小於五年，250 公尺小於 300 公尺，題中兩條件都成立；所查是救助申請紀錄，而非保險。",
+    "explanation": "本欄同時設時間與範圍條件，查最近五年且在基地周邊半徑 300 公尺範圍內有無申請水災淹水救助紀錄。四年小於五年，250 公尺小於 300 公尺，題中兩條件都成立；所查是救助申請紀錄，而非保險。",
+    "optionExplanations": [
+      "保險理賠不等於水災淹水救助申請",
+      "規範延伸到基地周邊",
+      "四年落在五年範圍內",
+      "正確：時間、半徑與紀錄種類相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 3 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1585",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1585,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產交易與建物資訊揭露",
+    "question": "成屋的不動產說明書打算只列房屋權屬，並忽略基地已有土地信託登記。依應記載事項第 2 點，基地登記狀態應補述什麼？",
+    "options": [
+      "登記為信託就不再查基地登記事項",
+      "僅列地點及地號就能完整呈現信託",
+      "信託為私約，一律不得提主要條款",
+      "敘明有信託登記，並依登記謄本及信託專簿說明信託契約主要條款"
+    ],
+    "answer": 3,
+    "solution": "成屋與基地是說明書中獨立檢查的兩類標的。就基地登記狀態，如信託已登記，應依登記謄本與信託專簿敘明信託契約主要條款。單獨列地號或只列成屋本身權屬，均未揭露題設基地的信託狀態。",
+    "explanation": "成屋與基地是說明書中獨立檢查的兩類標的。就基地登記狀態，如信託已登記，應依登記謄本與信託專簿敘明信託契約主要條款。單獨列地號或只列成屋本身權屬，均未揭露題設基地的信託狀態。",
+    "optionExplanations": [
+      "信託登記本身正是此欄應檢查項目",
+      "地號不說明權利關係",
+      "條文明定有此登記時揭露主要條款",
+      "正確：依指定文件補足基地信託資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "內政部《不動產說明書應記載及不得記載事項》應記載第 2 點（115/1/13 發布，115/4/1 生效）",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=145&s=336119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1331",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1331,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的證明可追溯性",
+    "question": "拆下兩支外型相同的鋼梁，一支能連回原材料證明，另一支的工地標籤遺失。兩梁現存同一物料架，材料證明上的爐號只出現在第一支。何種記錄方式合理？",
+    "options": [
+      "直接把兩支都寫成材證對應之爐號",
+      "分開記錄可追溯與待確認者，不以共用物料架替代來源識別",
+      "把證明銷毀，讓兩支記錄一致",
+      "用斷面名字當作新的爐號即可"
+    ],
+    "answer": 1,
+    "solution": "材料證明的使用前提是能將文件和特定實物可靠連結。同外型、同架存放只說明外部狀況，本身不足以確立來源或材料性質。可保留已確認梁的證明，另標記第二支待確認，依後續評估與試驗補足。",
+    "explanation": "材料證明的使用前提是能將文件和特定實物可靠連結。同外型、同架存放只說明外部狀況，本身不足以確立來源或材料性質。可保留已確認梁的證明，另標記第二支待確認，依後續評估與試驗補足。",
+    "optionExplanations": [
+      "共用物料架不足以還原材料爐號。",
+      "正確：獨立保留可追溯程度，避免將一紙材證擴大到未證實構件。",
+      "丟棄已知資料會降低查核能力。",
+      "斷面尺寸代號不能代替材料批號。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P427 第二版：再用鋼材調查、試驗與設計原則",
+        "url": "https://portal.steel-sci.com/shop.html?sku=427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1332",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1332,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的零件來源釐清",
+    "question": "庫存有十支完整回收鋼梁，逐支量得六支截面及原來源均符合 A 群；兩支只知道原來源與 A 群相同，但截面不同；另外兩支截面相同卻未確認原來源。若試題的 A 候選群須同時滿足來源與截面兩條件，目前最多可明確認列幾支？",
+    "options": [
+      "8 支",
+      "4 支",
+      "10 支",
+      "6 支"
+    ],
+    "answer": 3,
+    "solution": "題目以兩個要件的交集定義候選：原來源已確認相符，且截面也相符。目前只有六支同時具備；來源相同但截面不同，或截面相同但來源不明，都不能列為已確認。這只是候選分組的例子，不是正式認證資格。",
+    "explanation": "題目以兩個要件的交集定義候選：原來源已確認相符，且截面也相符。目前只有六支同時具備；來源相同但截面不同，或截面相同但來源不明，都不能列為已確認。這只是候選分組的例子，不是正式認證資格。",
+    "optionExplanations": [
+      "只用其中一條件就可能錯認兩支。",
+      "四支是目前不能明確認列的數量。",
+      "把未符合或未證實的四支也加了進去。",
+      "正確：兩個判準逐支查核，只有六支落在交集。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P427 第二版：再用鋼材調查、試驗與設計原則",
+        "url": "https://portal.steel-sci.com/shop.html?sku=427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1333",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1333,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的試驗分組",
+    "question": "拆自同一棚架的 18 支梁中，有 12 支原安裝圖與加工細節一致；另外 6 支是後期更換，同斷面，但來源與施工年不同。若擬針對材料性質建立代表性試驗組，何種做法最有根據？",
+    "options": [
+      "直接從 18 支中挑外觀最新者代表所有",
+      "至少先區分原裝與後換候選群，再依來源及其他證據確認能否分組",
+      "只因截面相同即合併適用同組試驗",
+      "全部任意分成兩組，不記原裝或後換"
+    ],
+    "answer": 1,
+    "solution": "分組的理由是組內關鍵材料來源及製造條件有足夠證據接近。相同斷面不能消除新舊更換的來源差異。宜先分開保留原裝與後換的追溯，並在核對實物及證據後決定試驗群。",
+    "explanation": "分組的理由是組內關鍵材料來源及製造條件有足夠證據接近。相同斷面不能消除新舊更換的來源差異。宜先分開保留原裝與後換的追溯，並在核對實物及證據後決定試驗群。",
+    "optionExplanations": [
+      "外觀新舊不是組員來源及力學性能的證明。",
+      "正確：先阻止未經證實的代表性跨批轉移。",
+      "截面相同僅為幾何同類，非同一材料來源。",
+      "任意分組不能支持試驗可外推。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI：再用鋼構評估、材料分組及試驗技術背景",
+        "url": "https://www.steel-sci.com/assets/downloads/steel-reuse-protocol-v06.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1334",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1334,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的試片母體",
+    "question": "一批再用梁已知部分翼板曾換修。實驗室收到從替換翼板切下的兩片試片，其抗拉數據一致。研究問題是原梁腹板的強度。下列哪項是合理的利用方式？",
+    "options": [
+      "直接套到原梁腹板，因都在同一支梁",
+      "用兩翼板試片強度的平均代替腹板厚度",
+      "只適合作為替換翼板試片的資料；原腹板應對應本身來源或代表試驗",
+      "抗拉數據一致已證明所有焊縫韌性"
+    ],
+    "answer": 2,
+    "solution": "試片對應的是取樣母材與所在部位。既有替換的翼板可能與未換的腹板不同源，同梁上兩個翼板試片一致只能加強翼板試樣的資訊，不能跨越材料界面推定腹板強度。亦不應代替焊縫的專門證據。",
+    "explanation": "試片對應的是取樣母材與所在部位。既有替換的翼板可能與未換的腹板不同源，同梁上兩個翼板試片一致只能加強翼板試樣的資訊，不能跨越材料界面推定腹板強度。亦不應代替焊縫的專門證據。",
+    "optionExplanations": [
+      "同一構件不代表更換前後材料同源。",
+      "材料強度不可用來取代幾何厚度讀值。",
+      "正確：依構件區域和材料履歷分開運用試驗。",
+      "抗拉試片不能直接證明接合區或其低溫韌性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI：再用鋼構評估、材料分組及試驗技術背景",
+        "url": "https://www.steel-sci.com/assets/downloads/steel-reuse-protocol-v06.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1335",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1335,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的硬度證據",
+    "question": "候選再用構件經表面硬度篩查，三個位置讀值相近。提報人打算單靠這些數值宣稱已證明低溫缺口衝擊韌性。何者正確？",
+    "options": [
+      "硬度一致即代表衝擊韌性也一致",
+      "不必記表面處理，硬度天然不受試驗條件影響",
+      "硬度供篩查，但無法取代目標工況的缺口衝擊證據",
+      "可將硬度數值直接填入衝擊能量欄"
+    ],
+    "answer": 2,
+    "solution": "硬度與缺口衝擊韌性分別反映不同的材料反應與試驗條件。幾處硬度接近可作初步分組或篩查線索，卻無法直接量出有缺口、指定溫度下的吸能。若用途關心這項性能，仍需相應資料。",
+    "explanation": "硬度與缺口衝擊韌性分別反映不同的材料反應與試驗條件。幾處硬度接近可作初步分組或篩查線索，卻無法直接量出有缺口、指定溫度下的吸能。若用途關心這項性能，仍需相應資料。",
+    "optionExplanations": [
+      "相似硬度不證明吸能相同。",
+      "表面狀態等因素應保留以便對照。",
+      "正確：明確限定硬度篩查所能支持的結論。",
+      "數值的物理意義和單位均不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI：再用鋼構評估、材料分組及試驗技術背景",
+        "url": "https://www.steel-sci.com/assets/downloads/steel-reuse-protocol-v06.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1336",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1336,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的加工適應性",
+    "question": "再用梁的抗拉性能資料已齊全，但後續方案需新增焊接接頭，沒有原材料成分資料。哪項是新增工作前應區分的技術問題？",
+    "options": [
+      "需查核材料成分、可焊性與接頭要求，不能以母材抗拉直接代換",
+      "只看梁上原漆顏色即可確定焊接性能",
+      "母材抗拉試驗合格就表示任何焊接程序皆適用",
+      "將所有未知成分寫成零等於完成材料查核"
+    ],
+    "answer": 0,
+    "solution": "母材強度與焊接加工適應性屬不同問題。焊接熱歷程作用於母材和接頭區，需有對應於材料成分、原構件情況及新接頭要求的技術依據；題中既無所需成分資料，不能由單一抗拉結果將其視為已知。",
+    "explanation": "母材強度與焊接加工適應性屬不同問題。焊接熱歷程作用於母材和接頭區，需有對應於材料成分、原構件情況及新接頭要求的技術依據；題中既無所需成分資料，不能由單一抗拉結果將其視為已知。",
+    "optionExplanations": [
+      "正確：按欲新增的加工工作補足可焊性證據。",
+      "油漆顏色不證明材料成分。",
+      "抗拉合格不能證實新接頭與焊接程序均適用。",
+      "未知值不能以零取代而視為量測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P427 第二版：再用鋼材調查、試驗與設計原則",
+        "url": "https://portal.steel-sci.com/shop.html?sku=427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1337",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1337,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的硬度空間分布",
+    "question": "同一拆回鋼板上採點硬度，遠離既有焊接的母材位置讀值接近，鄰近電弧焊接的一個狹窄帶顯著較高。比較原母材特性的資料時，何項判讀合理？",
+    "options": [
+      "直接以最高讀值代表整板原母材",
+      "該高值足以證明鋼板原來由兩家供應",
+      "把異常區與母材分區記錄，先驗證位置與局部熱歷程",
+      "只要一個狹窄帶較硬，即可判定整板拉伸延性加倍"
+    ],
+    "answer": 2,
+    "solution": "既有焊道周圍可能出現因熱歷程形成的局部性能差異。若狹窄高值區和焊接位置重合，應保留座標並分區驗證；把它與遠處母材不分區混合平均，或直接當原母材代表值，都會混淆材料來源與加工影響。",
+    "explanation": "既有焊道周圍可能出現因熱歷程形成的局部性能差異。若狹窄高值區和焊接位置重合，應保留座標並分區驗證；把它與遠處母材不分區混合平均，或直接當原母材代表值，都會混淆材料來源與加工影響。",
+    "optionExplanations": [
+      "最高局部讀值不能代表整個母材區域。",
+      "局部高值不證明供應商不同。",
+      "正確：保留位置資訊是辨認加工影響的前提。",
+      "硬度分布無法據此定量推論整板延性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI：再用鋼構評估、材料分組及試驗技術背景",
+        "url": "https://www.steel-sci.com/assets/downloads/steel-reuse-protocol-v06.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1338",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1338,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的尺寸適用性",
+    "question": "候選鋼梁檔案完整可證明原 H 型鋼系列。但是局部磨耗後，翼板厚度最薄處比型錄少 18%。對新用途進行截面檢核時，哪項資料最直接關係該局部？",
+    "options": [
+      "只列原採購型號就可視為仍有原厚度",
+      "把差異記在油漆色卡，不必移到力學模型",
+      "若更新鋼材強度，就能無視磨耗幾何",
+      "依磨耗位置、範圍與實測斷面更新局部幾何"
+    ],
+    "answer": 3,
+    "solution": "原文件回答材料原始規格，但磨耗後有效截面可能和型錄不同。應把厚度損失的深度及範圍對回模型所需截面，並視受力區域判讀；材證或新強度數值不能自動還原缺失的截面。",
+    "explanation": "原文件回答材料原始規格，但磨耗後有效截面可能和型錄不同。應把厚度損失的深度及範圍對回模型所需截面，並視受力區域判讀；材證或新強度數值不能自動還原缺失的截面。",
+    "optionExplanations": [
+      "原採購尺寸不是磨耗後剩餘尺寸。",
+      "油漆資訊不能反映承力斷面縮減。",
+      "強度與有效幾何是不同輸入。",
+      "正確：用實測位置與範圍維持模型和現況一致。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P427 第二版：再用鋼材調查、試驗與設計原則",
+        "url": "https://portal.steel-sci.com/shop.html?sku=427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1339",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1339,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的原始與新增孔位",
+    "question": "課堂再用鋼板受軸向拉力，某垂直於荷載的截面共穿過兩個不同的既有孔洞，各自扣除的有效寬度為 20 與 16 mm；其餘開孔不在該截面。板寬 220 mm、厚 10 mm。以平均淨截面應力估計，力 138 kN 時約多少？",
+    "options": [
+      "90.0 MPa",
+      "75.0 MPa",
+      "62.7 MPa",
+      "69.0 MPa"
+    ],
+    "answer": 1,
+    "solution": "只扣除該條指定截面穿過的兩個孔洞，淨寬為 220－20－16＝184 mm，淨面積 1,840 mm²。138,000 N 除以此面積為 75 MPa。題目只計該截面的名義應力，不可代替判定其他可能斷裂路徑。",
+    "explanation": "只扣除該條指定截面穿過的兩個孔洞，淨寬為 220－20－16＝184 mm，淨面積 1,840 mm²。138,000 N 除以此面積為 75 MPa。題目只計該截面的名義應力，不可代替判定其他可能斷裂路徑。",
+    "optionExplanations": [
+      "扣得比兩孔合計更寬，無題設依據。",
+      "正確：在指定截面同時扣兩孔後計算。",
+      "這相當於採毛截面，忽略題定既有開孔。",
+      "只扣一個 20 mm 孔會得到此值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P427 第二版：再用鋼材調查、試驗與設計原則",
+        "url": "https://portal.steel-sci.com/shop.html?sku=427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1340",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1340,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的裸材質量盤點",
+    "question": "回收兩種不同尺寸梁。甲原重 3.0 t，已確認其中 76% 可直接納入候選；乙原重 2.0 t，其中 90% 可納入。若只問兩批合併的候選質量率，答案為何？",
+    "options": [
+      "81.6%",
+      "90.0%",
+      "85.4%",
+      "83.0%"
+    ],
+    "answer": 0,
+    "solution": "甲的候選質量是 3.0×0.76＝2.28 t，乙為 2.0×0.90＝1.80 t。合計 4.08 t 除以原總重 5.00 t 為 81.6%。應按各批原質量加權，不按兩批等權平均；此比率也不等於整案已核准再用率。",
+    "explanation": "甲的候選質量是 3.0×0.76＝2.28 t，乙為 2.0×0.90＝1.80 t。合計 4.08 t 除以原總重 5.00 t 為 81.6%。應按各批原質量加權，不按兩批等權平均；此比率也不等於整案已核准再用率。",
+    "optionExplanations": [
+      "正確：以所有候選質量除以兩批原始總質量。",
+      "只使用乙的比例，漏掉較重的甲批。",
+      "高比例的乙批較輕，不應得到偏向乙批的這個值。",
+      "直接平均百分率，忽略批重不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IStructE：結構鋼再用的追溯與工程指引",
+        "url": "https://www.istructe.org/sitefiles/handlers/downloadfile.ashx?productid=10279"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1341",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1341,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的端部加工限界",
+    "question": "回收梁長 6.20 m，兩端各有一段 0.25 m 的既有異質附件區，題定兩段都不算可用。新示範梁兩端各另外需要 0.10 m 加工餘量。只按幾何，最大可用成品長為何？",
+    "options": [
+      "5.70 m",
+      "5.50 m",
+      "5.60 m",
+      "5.95 m"
+    ],
+    "answer": 1,
+    "solution": "左右各扣去 0.25 m 不能使用的附件區後，連續可用段為 6.20－0.50＝5.70 m。再扣左右各 0.10 m 的加工餘量，成品長 5.50 m。這只是切料長度問題，不代表新構件其他結構條件合格。",
+    "explanation": "左右各扣去 0.25 m 不能使用的附件區後，連續可用段為 6.20－0.50＝5.70 m。再扣左右各 0.10 m 的加工餘量，成品長 5.50 m。這只是切料長度問題，不代表新構件其他結構條件合格。",
+    "optionExplanations": [
+      "扣了原附件區，尚未扣新加工餘量。",
+      "正確：兩端的不可用區與各端加工餘量均須扣除。",
+      "只扣單端的 0.10 m 加工餘量。",
+      "只扣一端的附件區，漏掉其他條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P427 第二版：再用鋼材調查、試驗與設計原則",
+        "url": "https://portal.steel-sci.com/shop.html?sku=427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1342",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1342,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的孔距與重疊",
+    "question": "一片回收鋼板須新增三孔，但某連接位置已有一原孔。原孔與最近新增孔的中心座標相差水平 18 mm、垂直 24 mm。題定兩孔直徑皆 16 mm。只問兩圓孔邊緣最短間隔，為何？",
+    "options": [
+      "46 mm",
+      "22 mm",
+      "30 mm",
+      "14 mm"
+    ],
+    "answer": 3,
+    "solution": "兩孔中心距為 √(18²＋24²)＝30 mm。兩圓孔的最短材料間距在連心線上，由中心距扣兩孔半徑各 8 mm，得 14 mm。這是題定幾何，不是孔間剩餘承載力或法定最小間距。",
+    "explanation": "兩孔中心距為 √(18²＋24²)＝30 mm。兩圓孔的最短材料間距在連心線上，由中心距扣兩孔半徑各 8 mm，得 14 mm。這是題定幾何，不是孔間剩餘承載力或法定最小間距。",
+    "optionExplanations": [
+      "把孔半徑加到中心距而非扣除。",
+      "只扣掉一個孔半徑。",
+      "這是中心距，尚未扣孔占用範圍。",
+      "正確：沿連心線減兩個半徑，可求出最短間隔。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P427 第二版：再用鋼材調查、試驗與設計原則",
+        "url": "https://portal.steel-sci.com/shop.html?sku=427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1343",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1343,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的殘餘幾何",
+    "question": "長跨回收梁在卸載支撐上量到中央拱起，原有圖說顯示製作時可能有預拱。現場未找到出廠參考曲線。要判斷該量值是否為服役塑性變形，何者合理？",
+    "options": [
+      "量到的形狀需和原預拱、支承條件及歷史紀錄對照才能定因",
+      "中央高起一律是塑性變形",
+      "以構件現長替代撓曲形狀，即可分辨成因",
+      "預拱可能存在，所以一定沒有永久變形"
+    ],
+    "answer": 0,
+    "solution": "當前卸載形狀反映原加工幾何、當前量測支承條件以及可能的殘餘變形。若缺少基準，不宜只靠中央一筆高差就認定是哪一種來源。應保留適合重現的測量及歷史證據，評估候選構件的後續用途。",
+    "explanation": "當前卸載形狀反映原加工幾何、當前量測支承條件以及可能的殘餘變形。若缺少基準，不宜只靠中央一筆高差就認定是哪一種來源。應保留適合重現的測量及歷史證據，評估候選構件的後續用途。",
+    "optionExplanations": [
+      "正確：先建立對照再解讀其成因。",
+      "出廠預拱與量測支承也可能呈同方向幾何。",
+      "只有長度不足以描述原弧線與現弧線差異。",
+      "可能有預拱不能排除另有永久變形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI：再用鋼構評估、材料分組及試驗技術背景",
+        "url": "https://www.steel-sci.com/assets/downloads/steel-reuse-protocol-v06.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1344",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1344,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的軸向剩餘厚度",
+    "question": "一回收鋼條的有效工作長度 1 m，其中前 0.80 m 的截面積為 800 mm²，最後 0.20 m 剩 400 mm²。與等長、全段均為 800 mm² 的同材鋼條相比，在相同線彈性軸力下，變形量為幾倍？",
+    "options": [
+      "1.00",
+      "1.20",
+      "2.00",
+      "1.12"
+    ],
+    "answer": 1,
+    "solution": "各段承同軸力，變形與 L/A 成正比。以完整截面的全長柔度作單位，原完整段貢獻 0.80，減半截面段貢獻 0.20×2＝0.40，合計 1.20。不可把局部變薄整段套用，也不能忽略該區。",
+    "explanation": "各段承同軸力，變形與 L/A 成正比。以完整截面的全長柔度作單位，原完整段貢獻 0.80，減半截面段貢獻 0.20×2＝0.40，合計 1.20。不可把局部變薄整段套用，也不能忽略該區。",
+    "optionExplanations": [
+      "忽略了末段截面減半。",
+      "正確：軸力相同的各分段按柔度相加。",
+      "把末段的減半截面誤套到全長。",
+      "直接用平均截面倒數會得到不同結果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI：再用鋼構評估、材料分組及試驗技術背景",
+        "url": "https://www.steel-sci.com/assets/downloads/steel-reuse-protocol-v06.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1345",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1345,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的螺栓孔方向",
+    "question": "舊梁端板保留水平長孔，新設備要求在垂直方向容許位移。按題意，螺栓沿槽的長向才有可用淨距，不允許其他滑動。只問直接沿用舊孔的機制，下列何者合理？",
+    "options": [
+      "長孔不分方向都可提供相同位移",
+      "水平長孔不能以其長向淨距作為垂直行程",
+      "只把圖上的設備箭頭旋轉即可得到垂直行程",
+      "垂直反力必定消失，因水平是長孔"
+    ],
+    "answer": 1,
+    "solution": "槽孔提供的幾何淨距具方向性。這一排原孔的額外淨距沿水平方向，其長向尺寸不能直接當作垂直方向的許可行程。應對回新位移方向與實際孔緣限位，不以旋轉圖示改變實物約束。",
+    "explanation": "槽孔提供的幾何淨距具方向性。這一排原孔的額外淨距沿水平方向，其長向尺寸不能直接當作垂直方向的許可行程。應對回新位移方向與實際孔緣限位，不以旋轉圖示改變實物約束。",
+    "optionExplanations": [
+      "槽長和槽寬決定的方向淨距不同。",
+      "正確：先核對舊孔長軸與新允許位移的方向。",
+      "改圖不會讓實物槽孔轉向。",
+      "有水平行程並不意謂端板無法傳垂直反力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P427 第二版：再用鋼材調查、試驗與設計原則",
+        "url": "https://portal.steel-sci.com/shop.html?sku=427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1346",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1346,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的驗證優先順序",
+    "question": "一批回收工作平台鋼構中，兩支曾用作靜載地坪梁；另有兩支有明確紀錄曾承受高頻設備荷載。欲給相同的新用途分類證據，第一步何者最妥？",
+    "options": [
+      "四支依固定字母次序即可推知原循環載重",
+      "外觀一樣就刪除舊服役資訊",
+      "保留原荷載歷程並區分候選來源，不以幾何同類掩蓋既有疲勞需求",
+      "新用途是靜載就等於過去循環效應已不存在"
+    ],
+    "answer": 2,
+    "solution": "曾重複受力的構件可能有另一套須核對的服役歷程與細部。應在分組及查核時保留原用途資料，決定需補哪些證據；搬到較靜的用途並不會清除之前的受力歷史，外觀相同也不會使其消失。",
+    "explanation": "曾重複受力的構件可能有另一套須核對的服役歷程與細部。應在分組及查核時保留原用途資料，決定需補哪些證據；搬到較靜的用途並不會清除之前的受力歷史，外觀相同也不會使其消失。",
+    "optionExplanations": [
+      "編號本身不含力學資訊。",
+      "來源與服役不同是評估的有用證據。",
+      "正確：用原荷載歷程支援分組和後續查證。",
+      "新用途不會回溯抹除舊材料的載荷歷史。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P427 第二版：再用鋼材調查、試驗與設計原則",
+        "url": "https://portal.steel-sci.com/shop.html?sku=427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1347",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1347,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的長向定位",
+    "question": "原梁自標記端量測，在 0.9 m 與 4.4 m 處各有舊孔中心。示範模型從標記端切除 0.30 m、從另一端切除 0.50 m，剩長 4.80 m，並將成品掉頭，以原另一端為新座標零點。原 4.4 m 的孔新座標是多少？",
+    "options": [
+      "0.70 m",
+      "4.10 m",
+      "1.00 m",
+      "0.40 m"
+    ],
+    "answer": 0,
+    "solution": "先從原標記端切除量換算，該孔在剩餘構件的原方向座標為 4.4－0.30＝4.10 m。掉頭後以另一端為零，應再做 4.80－4.10＝0.70 m。兩次原點切換不可省成直接照抄舊值。",
+    "explanation": "先從原標記端切除量換算，該孔在剩餘構件的原方向座標為 4.4－0.30＝4.10 m。掉頭後以另一端為零，應再做 4.80－4.10＝0.70 m。兩次原點切換不可省成直接照抄舊值。",
+    "optionExplanations": [
+      "正確：先換到切後舊向，再以成品長反轉座標。",
+      "只處理切除未處理掉頭。",
+      "多減一次標記端切除量會使新座標偏大。",
+      "漏把標記端已切掉的長度納入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P427 第二版：再用鋼材調查、試驗與設計原則",
+        "url": "https://portal.steel-sci.com/shop.html?sku=427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1348",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1348,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的製程證據",
+    "question": "回收舊梁原先有工廠紀錄可確認是熱軋斷面。後續在場內加熱整形，但既無整形紀錄，也不知是否做過額外焊補。哪種資料最能補足「現在」的材料狀態？",
+    "options": [
+      "把整形與焊修經過標明並確認相關部位後，建立對應驗證紀錄",
+      "只傳一份熱軋產品通用型錄",
+      "直接以同型號新梁的證明替代",
+      "只錄影梁端搬運，不標出整形位置"
+    ],
+    "answer": 0,
+    "solution": "可確認的原出廠製程仍是背景，但後來的整形或局部焊修也可能改變實際狀態。保存後續加工的位置和歷程，並針對相關部位補足證據，才能使材料資料對應到現況，而非只有出廠條件。",
+    "explanation": "可確認的原出廠製程仍是背景，但後來的整形或局部焊修也可能改變實際狀態。保存後續加工的位置和歷程，並針對相關部位補足證據，才能使材料資料對應到現況，而非只有出廠條件。",
+    "optionExplanations": [
+      "正確：保留後製區段與目標性能的資料連結。",
+      "同型錄無法追溯構件後續加工。",
+      "新梁材證與這支舊梁是不同實物。",
+      "搬運畫面不會識別材料熱加工過程。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P427 第二版：再用鋼材調查、試驗與設計原則",
+        "url": "https://portal.steel-sci.com/shop.html?sku=427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1349",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1349,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的方向化取樣",
+    "question": "一份舊鋼板檢測報告只記有試片一支，卻沒有報試片相對於板材原軋延方向。若設計工作需要比較板材兩方向延伸率，對本試片結果如何表述？",
+    "options": [
+      "能提供此一未知方向的讀值，尚不能對兩方向分類或排序",
+      "因方向未知即代表兩向延伸率均為零",
+      "試片不記方向即可視為正交兩向都已測",
+      "從斷面尺度可唯一反推試片取向"
+    ],
+    "answer": 0,
+    "solution": "延伸率試驗結果須能連回試片方向和材料原方位，才可對方向性作比較。單筆數據若沒有原方向記錄，可以保留作未指定方向的結果，但不是兩方向測試的替代，也不能靠尺寸任意補上取向。",
+    "explanation": "延伸率試驗結果須能連回試片方向和材料原方位，才可對方向性作比較。單筆數據若沒有原方向記錄，可以保留作未指定方向的結果，但不是兩方向測試的替代，也不能靠尺寸任意補上取向。",
+    "optionExplanations": [
+      "正確：承認證據仍有價值，同時限制可用的方向推論。",
+      "缺測不等於數值為零。",
+      "未標方向的一筆試片不是兩筆方向資料。",
+      "斷面尺寸不構成取樣方向的識別標記。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI：再用鋼構評估、材料分組及試驗技術背景",
+        "url": "https://www.steel-sci.com/assets/downloads/steel-reuse-protocol-v06.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1350",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1350,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的承載模型轉換",
+    "question": "舊梁在原用途的壓縮翼板沿全長有樓板提供側向支承，新展示模型不連樓板，也沒有另外的側撐。對照原有強度計算報告，何項推論適切？",
+    "options": [
+      "材質與跨度相同，就直接抄原抗彎耐力",
+      "未支撐長度一定縮短，因新構造較少",
+      "保留原梁外漆可補回遺失的側向支撐",
+      "需重對新舊側向拘束與有效未支撐段，不以原支承假定沿用"
+    ],
+    "answer": 3,
+    "solution": "原抗彎檢核包含其支承配置，壓翼的側向拘束若取消，與側移或扭轉失穩相關的未支撐段可能改變。即使鋼材、跨長和截面相同，也不能把原設計的邊界條件附著在單獨拆回的梁上。",
+    "explanation": "原抗彎檢核包含其支承配置，壓翼的側向拘束若取消，與側移或扭轉失穩相關的未支撐段可能改變。即使鋼材、跨長和截面相同，也不能把原設計的邊界條件附著在單獨拆回的梁上。",
+    "optionExplanations": [
+      "截面與材料未變不代表側向支承相同。",
+      "移除側撐通常不會使有效未支撐段變短。",
+      "油漆不具替代側向受力路徑的功能。",
+      "正確：需重新辨識側向力傳到何處及可認列的拘束。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P427 第二版：再用鋼材調查、試驗與設計原則",
+        "url": "https://portal.steel-sci.com/shop.html?sku=427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1351",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1351,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的孔距工序比對",
+    "question": "既有回收端板的孔中心距為 80.0 mm；新教學組件的配合件實測 82.5 mm。題定兩組孔均為圓孔且不改孔，單一接點允許兩對孔在各自中心上的偏差最大 1.0 mm，且兩組可選最佳整體平移。兩對孔能否同時滿足？",
+    "options": [
+      "能，只看其中一對孔對齊即算完成",
+      "不能，最佳置中後各差 1.25 mm，超過 1.0 mm",
+      "能，因實測孔距差小於兩孔直徑總和",
+      "能，最佳置中後兩端各差 1.25 mm，符合 1.0 mm"
+    ],
+    "answer": 1,
+    "solution": "兩件的孔距相差 2.5 mm。只要採用最佳置中，兩端相反方向各分得一半誤差，即各 1.25 mm；如果把其中一端對齊，另一端反而要吃掉全差 2.5 mm。最好的配置仍超過題定每端允許值。",
+    "explanation": "兩件的孔距相差 2.5 mm。只要採用最佳置中，兩端相反方向各分得一半誤差，即各 1.25 mm；如果把其中一端對齊，另一端反而要吃掉全差 2.5 mm。最好的配置仍超過題定每端允許值。",
+    "optionExplanations": [
+      "單端對齊並不能保證另一端誤差。",
+      "正確：整體平移可均分差距，但無法消除孔距差。",
+      "題定判準是孔中心配對允差，不以直徑總和代換。",
+      "1.25 mm 大於允許的 1.0 mm。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P427 第二版：再用鋼材調查、試驗與設計原則",
+        "url": "https://portal.steel-sci.com/shop.html?sku=427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1352",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1352,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的變形檢測型式",
+    "question": "取回舊鋼梁有兩筆形狀資料：甲為上翼板邊線的平面直度，乙為截面以量規量得的轉角。甲近似直線，乙沿跨變化。哪項可支持？",
+    "options": [
+      "甲筆直已證明整支沒有扭轉",
+      "乙若有轉角，甲必然呈完全相同曲線",
+      "不用保存兩筆，將它們平均即可",
+      "乙的方位變化仍須分開記錄，不能以單一邊線的直度否認"
+    ],
+    "answer": 3,
+    "solution": "一條邊線的直度與沿長度的截面方位不是同一量測。單一投影直線不能完整描述三維姿態；若截面量規顯示方位變化，宜分開保留空間基準和兩種資料，再核對是否存在扭轉或量測偏差。",
+    "explanation": "一條邊線的直度與沿長度的截面方位不是同一量測。單一投影直線不能完整描述三維姿態；若截面量規顯示方位變化，宜分開保留空間基準和兩種資料，再核對是否存在扭轉或量測偏差。",
+    "optionExplanations": [
+      "投影直度不能單憑一條邊線排除扭轉。",
+      "兩資料的方向與物理量不同，未必同樣呈現。",
+      "平均直度與轉角沒有共同量綱。",
+      "正確：分開描述截面轉角和線形資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI：再用鋼構評估、材料分組及試驗技術背景",
+        "url": "https://www.steel-sci.com/assets/downloads/steel-reuse-protocol-v06.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1353",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1353,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的材料屬性分離",
+    "question": "拆回一件原先可辨識為軋製 H 梁，焊有另外加工的加勁板。文件能對回梁本體，但加勁板沒有來源。新教學模型要計加勁板局部受力，對兩件材料最適切的建模方式是？",
+    "options": [
+      "分開列母梁及加勁板證據；尚不能以母梁材證直接給加勁板定級",
+      "只把整支梁的最大量測值給所有零件",
+      "兩件因焊在一起，來源和材料強度自然合併",
+      "有焊縫就把加勁板列為比母梁高兩級"
+    ],
+    "answer": 0,
+    "solution": "組合構件可能是多個原料與製程共同組立。現有材證僅追溯母梁，加勁板即使與母梁焊接也沒有因此產生材料等同性。應把兩個零件證據分開，再依加勁板具體受力需求補足資料。",
+    "explanation": "組合構件可能是多個原料與製程共同組立。現有材證僅追溯母梁，加勁板即使與母梁焊接也沒有因此產生材料等同性。應把兩個零件證據分開，再依加勁板具體受力需求補足資料。",
+    "optionExplanations": [
+      "正確：將證據對到正確零件是局部建模前提。",
+      "最大讀值不具保證所有元件的代表性。",
+      "固定關係不建立相同材料來源。",
+      "焊縫不能證明板材屬更高鋼級。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P427 第二版：再用鋼材調查、試驗與設計原則",
+        "url": "https://portal.steel-sci.com/shop.html?sku=427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1354",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1354,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再用鋼材的取樣破壞位置",
+    "question": "同批舊梁試片中，一支拉伸試片的既有鑽孔未移除，裂縫從孔緣起；另一支無孔試片在均勻區頸縮。若目的在比較母材原始均質拉伸反應，最適切的判斷為何？",
+    "options": [
+      "有孔與無孔只要相同毛面積即為同類試片",
+      "只使用有孔試片核定所有無孔構件",
+      "記錄既有孔可能造成局部應力集中，不能把兩種試片峰值直接等同為材性差",
+      "把兩支差異直接認定為母材鋼級不同"
+    ],
+    "answer": 2,
+    "solution": "既有孔使截面及應力分布不再均勻，孔緣先裂可反映局部幾何效應。無孔試片的均勻區頸縮屬另一種試驗條件；若目的是材料本身比較，應先使試片幾何和取樣代表性可比。",
+    "explanation": "既有孔使截面及應力分布不再均勻，孔緣先裂可反映局部幾何效應。無孔試片的均勻區頸縮屬另一種試驗條件；若目的是材料本身比較，應先使試片幾何和取樣代表性可比。",
+    "optionExplanations": [
+      "毛面積相同仍不能排除孔緣的局部效應。",
+      "有孔結果不可直接移作無孔材料的代表值。",
+      "正確：分離幾何弱點和均質母材性能。",
+      "試片形狀的差異本身已足以形成混雜。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI：再用鋼構評估、材料分組及試驗技術背景",
+        "url": "https://www.steel-sci.com/assets/downloads/steel-reuse-protocol-v06.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ];
