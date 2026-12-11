@@ -6954,5 +6954,3705 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2144",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2144,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場布幕製作尺寸與收邊品管",
+    "question": "劇場前沿新做主幕，兩家報價同寫 8 m，一家報布料展開寬、一家報褶後完成寬。為何不能直接比較？",
+    "options": [
+      "二者對應不同生產階段，須統一完成寬及加褶比例",
+      "任何布幕完成寬都等於裁布寬",
+      "報價只要使用相同長度單位就可直接比",
+      "褶量只改高度，不改原布幅需求"
+    ],
+    "answer": 0,
+    "solution": "布幕下料常需在完成可見寬之外加入形成褶皺的布量，製造圖可能各別標示展開寬與完成寬。比較報價時需統一尺寸的量測階段、指定褶量與是否含收邊，否則看似一樣的八公尺可能代表不同涵蓋寬及供料量。",
+    "explanation": "布幕下料常需在完成可見寬之外加入形成褶皺的布量，製造圖可能各別標示展開寬與完成寬。比較報價時需統一尺寸的量測階段、指定褶量與是否含收邊，否則看似一樣的八公尺可能代表不同涵蓋寬及供料量。",
+    "optionExplanations": [
+      "正確：以同一基準比數量及構成",
+      "有褶時兩種寬度通常不同",
+      "單位相同仍可能量的是不同對象",
+      "褶量直接影響水平方向所需布幅"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ShowTex｜劇場布幕褶型及加褶率技術說明",
+        "url": "https://www.showtex.com/en/knowledge-hub/curtain-pleats-and-fullness"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2145",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2145,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場布幕製作尺寸與收邊品管",
+    "question": "舞台左右成品布幕共寬 9.6 m。左幅占成品寬 60%，褶量 75%；右幅褶量 50%。不計接縫及損耗，所需布料的展開寬合計多少？",
+    "options": [
+      "14.40 m",
+      "15.84 m",
+      "16.80 m",
+      "19.20 m"
+    ],
+    "answer": 1,
+    "solution": "左幅完成寬為五點七六公尺，乘一點七五得十點零八；右幅完成寬為三點八四，乘一點五得五點七六。兩幅相加為十五點八四公尺；不能直接套同一比例到總寬，因左右兩幅的成品分配及加褶比例不同。",
+    "explanation": "左幅完成寬為五點七六公尺，乘一點七五得十點零八；右幅完成寬為三點八四，乘一點五得五點七六。兩幅相加為十五點八四公尺；不能直接套同一比例到總寬，因左右兩幅的成品分配及加褶比例不同。",
+    "optionExplanations": [
+      "相當於誤用全幕百分之五十",
+      "正確：分幅計算後相加得到題設數值",
+      "相當於誤用全幕百分之七十五",
+      "相當於誤用全幕百分之一百"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ShowTex｜劇場布幕褶型及加褶率技術說明",
+        "url": "https://www.showtex.com/en/knowledge-hub/curtain-pleats-and-fullness"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2146",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2146,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場布幕製作尺寸與收邊品管",
+    "question": "製造單以 18 m 展開淨布幅製作 12 m 完成寬的布幕。廠商稱成品為「150% 褶量」，依本題採用的額外布幅定義哪項正確？",
+    "options": [
+      "150% 正確，數值即展開寬比",
+      "75% 正確，只須將兩者相減後換算",
+      "加褶比例為 50%，展開布幅才是成品寬的 150%",
+      "成品必屬無褶平幕"
+    ],
+    "answer": 2,
+    "solution": "加褶比例指額外加入的布料相對於成品平面所需布幅，十八公尺比十二多六，六除以十二為百分之五十。十八除以十二得到的一點五是總用料倍率，不是加褶比例的數字；兩種欄位要清楚分開。",
+    "explanation": "加褶比例指額外加入的布料相對於成品平面所需布幅，十八公尺比十二多六，六除以十二為百分之五十。十八除以十二得到的一點五是總用料倍率，不是加褶比例的數字；兩種欄位要清楚分開。",
+    "optionExplanations": [
+      "將總量倍率錯寫成增加量",
+      "沒有依題設除以成品寬",
+      "正確：增加百分之五十對應總量一點五倍",
+      "布幅大於完成寬已有額外加褶布量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ShowTex｜劇場布幕褶型及加褶率技術說明",
+        "url": "https://www.showtex.com/en/knowledge-hub/curtain-pleats-and-fullness"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2147",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2147,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場布幕製作尺寸與收邊品管",
+    "question": "某演藝廳既有主幕的褶在正面較窄，往背面的較寬。為換新照原觀眾側效果，應避免將哪一細部搞混？",
+    "options": [
+      "紗布透明度和布帶長度",
+      "折角的成品高程與長條紋色澤",
+      "主幕底袋在幕面內外的位置",
+      "正箱褶與反箱褶正背面寬度的對應"
+    ],
+    "answer": 3,
+    "solution": "正箱褶和反箱褶可有相同名義褶量，朝觀眾側的可見褶寬卻相反。若原設定正面較窄、往背面較寬，不能在不調整輪廓的情況下改用正面較寬的反箱褶，送審圖應以觀眾視向說明正反。",
+    "explanation": "正箱褶和反箱褶可有相同名義褶量，朝觀眾側的可見褶寬卻相反。若原設定正面較窄、往背面較寬，不能在不調整輪廓的情況下改用正面較寬的反箱褶，送審圖應以觀眾視向說明正反。",
+    "optionExplanations": [
+      "兩者不是決定褶向的關鍵",
+      "標高及色澤不能識別箱褶型方向",
+      "底袋是與箱褶方向不同的細節",
+      "正確：需核對正背面的箱褶幾何"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ShowTex｜劇場布幕褶型及加褶率技術說明",
+        "url": "https://www.showtex.com/en/knowledge-hub/curtain-pleats-and-fullness"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2148",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2148,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場布幕製作尺寸與收邊品管",
+    "question": "圖紙標某幕為懸掛後可形成褶皺，但到貨平放時沒有縫死的褶子，只有成組扣孔。根據原廠「tied in fullness」工法，正確查驗方向為何？",
+    "options": [
+      "確認成組扣孔如何共同連到對應掛件，不能僅按平放無縫褶退件",
+      "只要布幕平放即認定不可形成褶皺",
+      "每扣孔都必須各有一獨立掛件",
+      "把前後兩幅布完全縫合即可達到該效果"
+    ],
+    "answer": 0,
+    "solution": "這種形式的褶皺可藉兩個扣孔共用掛件在懸掛狀態形成，不一定事前把所有褶子縫固定。應依核定吊掛與孔位圖核對配件和相對位置，並在樣板中查看成品分布，不能只憑卸貨時布片平放就認定缺製作。",
+    "explanation": "這種形式的褶皺可藉兩個扣孔共用掛件在懸掛狀態形成，不一定事前把所有褶子縫固定。應依核定吊掛與孔位圖核對配件和相對位置，並在樣板中查看成品分布，不能只憑卸貨時布片平放就認定缺製作。",
+    "optionExplanations": [
+      "正確：用實際形成褶皺的扣孔配置判定",
+      "平放狀態不代表吊掛狀態",
+      "原示例可兩扣孔共用一個掛件",
+      "不是將兩幅幕縫合成褶的構造"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ShowTex｜劇場布幕褶型及加褶率技術說明",
+        "url": "https://www.showtex.com/en/knowledge-hub/curtain-pleats-and-fullness"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2149",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2149,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場布幕製作尺寸與收邊品管",
+    "question": "採購單想把反向捏褶布幕的設計改成垂在軌道外側，並稱軌的位置與褶型無關。該原廠褶型資料怎麼說？",
+    "options": [
+      "該型只適用軌道上方的鋪平布",
+      "這個褶型須在軌道下方懸垂，位置變更前應重核",
+      "只要袋口能放進軌件就能任意改",
+      "只限制布的顏色，從未限制軌道關係"
+    ],
+    "answer": 1,
+    "solution": "原廠將反向捏褶列為在軌道下方懸掛才適用的形式，其開合及收疊效果與掛點位置有關。要改成其他框側佈置，應先核對是否仍能達到樣板的外觀及收納條件，而不能保留同一褶型名稱就直接換位置。",
+    "explanation": "原廠將反向捏褶列為在軌道下方懸掛才適用的形式，其開合及收疊效果與掛點位置有關。要改成其他框側佈置，應先核對是否仍能達到樣板的外觀及收納條件，而不能保留同一褶型名稱就直接換位置。",
+    "optionExplanations": [
+      "顛倒其下懸的適用條件",
+      "正確：型錄對懸垂方式有明確限制",
+      "袋口相容不證明褶皺可順利工作",
+      "褶型條件不只有顏色"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ShowTex｜劇場布幕褶型及加褶率技術說明",
+        "url": "https://www.showtex.com/en/knowledge-hub/curtain-pleats-and-fullness"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2150",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2150,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場布幕製作尺寸與收邊品管",
+    "question": "書面簡報將「厚重而多孔的吸音幕」與「有不透氣重質內層的隔音幕」視為同一品項。應用何種方式釐清？",
+    "options": [
+      "只看布幕顏色能否調成同一色",
+      "兩者只要每平方公尺重量一樣即可互換",
+      "區分降低室內殘響與降低兩側聲音傳遞的功能及證據",
+      "柔性布料不可能具有任何聲學功能"
+    ],
+    "answer": 2,
+    "solution": "控制殘響偏重讓聲能進入布面並耗散，限制聲音穿過布幕則著重完整的不透氣及重質隔離層。兩者可在複合產品中併用，卻不可只用名稱或單張吸音資料就替代隔聲證明，應針對空間所需的性能分開確認。",
+    "explanation": "控制殘響偏重讓聲能進入布面並耗散，限制聲音穿過布幕則著重完整的不透氣及重質隔離層。兩者可在複合產品中併用，卻不可只用名稱或單張吸音資料就替代隔聲證明，應針對空間所需的性能分開確認。",
+    "optionExplanations": [
+      "顏色不說明聲能傳遞",
+      "面密度一項不能替代完整構造",
+      "正確：把不同聲學用途與核對證據分開",
+      "不同布材和組合可有不同聲學效果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ShowTex｜多層聲學布幕與襯層",
+        "url": "https://www.showtex.com/en/products/soft-goods/masking-draping/acoustic-solutions/multi-layered-curtain"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2151",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2151,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場布幕製作尺寸與收邊品管",
+    "question": "某廳幕採原廠特定多層聲學試樣，因視覺調整改用另一種面層布。供應商直接把原試樣的測值寫成替代品的保證值。何者恰當？",
+    "options": [
+      "因只換一層，數據必然不變",
+      "只量布幕外框高度就能證明聲學結果",
+      "相同廠牌同樣有測試值，可任選代用",
+      "記明測值所對應的層組合，替換後另核適用性能證據"
+    ],
+    "answer": 3,
+    "solution": "測試結果對應某些特定布種與組裝層次，面層的厚度、通透性和褶量可能影響試驗表現。原廠可提供外觀替代選項，但可選不等於數據自動沿用，應依專案性能要求核對替換後的完整組合。",
+    "explanation": "測試結果對應某些特定布種與組裝層次，面層的厚度、通透性和褶量可能影響試驗表現。原廠可提供外觀替代選項，但可選不等於數據自動沿用，應依專案性能要求核對替換後的完整組合。",
+    "optionExplanations": [
+      "忽略外層改變可能影響試樣",
+      "高度不足以代表試樣組成",
+      "廠牌相同不表示測試組合相同",
+      "正確：保留試樣與成品構成的對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ShowTex｜多層聲學布幕與襯層",
+        "url": "https://www.showtex.com/en/products/soft-goods/masking-draping/acoustic-solutions/multi-layered-curtain"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2152",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2152,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場布幕製作尺寸與收邊品管",
+    "question": "在進出舞台的觀眾斜視位置可看見主幕前緣翻出襯底。指定製作圖採翻邊細節。它首先針對何問題？",
+    "options": [
+      "遮蔽觀眾可能看到的幕背及襯裡",
+      "支承整片天花自重",
+      "增加幕布的垂直完成高度",
+      "把舞台空間隔成永久防水區"
+    ],
+    "answer": 0,
+    "solution": "橫向主幕的前緣可使用加寬的回折布料，使觀眾從斜角仍主要看到指定面布而非背面襯裡。驗收應對照設計的視線與前緣收邊工法，不能把轉回布邊的目的僅理解成把最外側縫合防散邊。",
+    "explanation": "橫向主幕的前緣可使用加寬的回折布料，使觀眾從斜角仍主要看到指定面布而非背面襯裡。驗收應對照設計的視線與前緣收邊工法，不能把轉回布邊的目的僅理解成把最外側縫合防散邊。",
+    "optionExplanations": [
+      "正確：對應回折邊改善斜視背露的目的",
+      "不是構造承重部件",
+      "回折寬度不等於增加垂直高度",
+      "布幕前緣不是防水隔間構造"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rose Brand｜劇場幕上、側、下收邊及襯裡",
+        "url": "https://www.rosebrand.com/custom-curtain-services/curtain-finishes-and-linings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2153",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2153,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場布幕製作尺寸與收邊品管",
+    "question": "設計將頂部織帶、扣孔與附件統稱「上收邊」，採購以固定懸掛用綁帶款直接替換軌道用款。哪項應先確認？",
+    "options": [
+      "選同一顏色就可安裝",
+      "核對靜止或軌道懸掛型式、對應介面及觀眾視線",
+      "只看原布料顏色深淺",
+      "只需找孔徑最大的上收邊"
+    ],
+    "answer": 1,
+    "solution": "布幕上收邊除了加強布邊，還要配合所掛物與附掛零件，固定與軌道式掛法通常需分開考量。若上端是否可見也有要求，附件外露與否亦須在樣板確認，不能僅憑同一織帶顏色互換。",
+    "explanation": "布幕上收邊除了加強布邊，還要配合所掛物與附掛零件，固定與軌道式掛法通常需分開考量。若上端是否可見也有要求，附件外露與否亦須在樣板確認，不能僅憑同一織帶顏色互換。",
+    "optionExplanations": [
+      "同色不能使兩種附件互配",
+      "正確：同時檢視吊掛類型及觀眾可見性",
+      "布面色澤不能說明上端五金",
+      "孔大不一定對應核准掛件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rose Brand｜劇場幕上、側、下收邊及襯裡",
+        "url": "https://www.rosebrand.com/custom-curtain-services/curtain-finishes-and-linings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2154",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2154,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場布幕製作尺寸與收邊品管",
+    "question": "戲劇教室定作褶幕還有平整投影布各一。下收邊工法原廠資料列出不同方式，哪一項典型配對適當？",
+    "options": [
+      "平布一律不用任何底邊處理",
+      "直接用投影布的印刷網點做褶幕配重",
+      "平布可採通長套管袋，褶幕常採柔性重量帶或鏈型底邊",
+      "兩種都只在左下角塞硬塊"
+    ],
+    "answer": 2,
+    "solution": "底緣的作用之一是讓幕布有適度重量並收平底線，平幕常以通長底袋容納可用的配重構件；有褶的幕布為維持可摺性，原廠常配柔性重量帶或鏈型底邊。實際仍需依核定設計並核對成品的行走面間距。",
+    "explanation": "底緣的作用之一是讓幕布有適度重量並收平底線，平幕常以通長底袋容納可用的配重構件；有褶的幕布為維持可摺性，原廠常配柔性重量帶或鏈型底邊。實際仍需依核定設計並核對成品的行走面間距。",
+    "optionExplanations": [
+      "平布同樣可能指定底緣配重",
+      "印刷不是底緣構造",
+      "正確：按褶皺的柔性需求區分底緣細節",
+      "單點配重無法使通長底緣一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rose Brand｜劇場幕上、側、下收邊及襯裡",
+        "url": "https://www.rosebrand.com/custom-curtain-services/curtain-finishes-and-linings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2155",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2155,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場布幕製作尺寸與收邊品管",
+    "question": "幕面與襯布受室內相對濕度變化的長度反應不同，原廠方案允許襯布側邊繫縛。其理由較接近何者？",
+    "options": [
+      "側邊繫縛會黏死兩層阻止任何變化",
+      "僅用於讓布幕更透明",
+      "能把兩層纖維改成相同含水率",
+      "使兩層得以在不拉壞外觀的情況下容許各自變化"
+    ],
+    "answer": 3,
+    "solution": "面布與襯裡可能在濕度或溫度不同時有不一致的變形。使用設計允許的側邊繫縛，而非整邊死縫，是為留給兩層一些相對調適以減少皺扯。交付應核對牽繫方式與位置是否按核定樣板完成，不要任意縫死。",
+    "explanation": "面布與襯裡可能在濕度或溫度不同時有不一致的變形。使用設計允許的側邊繫縛，而非整邊死縫，是為留給兩層一些相對調適以減少皺扯。交付應核對牽繫方式與位置是否按核定樣板完成，不要任意縫死。",
+    "optionExplanations": [
+      "與設計容許相對變化的功能相反",
+      "與透光變化不是同一作用",
+      "物理連接不能改變纖維自身含水性質",
+      "正確：說明避免面布與內襯互相拉扯的目的"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rose Brand｜劇場幕上、側、下收邊及襯裡",
+        "url": "https://www.rosebrand.com/custom-curtain-services/curtain-finishes-and-linings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2156",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2156,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場布幕製作尺寸與收邊品管",
+    "question": "館方發現原幕布外觀仍好，但送審的新襯裡報告只有另一款單面原布資料。該如何查對消防相關產品資料？",
+    "options": [
+      "按專案規定核對實際面布與襯裡的適用報告及組合證明",
+      "外觀一樣就不用查襯裡或複合構造",
+      "幕布有褶即自動符合當地要求",
+      "只要深色布即可視為證明"
+    ],
+    "answer": 0,
+    "solution": "表演空間可能按當地規定和契約要求驗證幕料的阻燃性能。更換襯裡後應比對報告涵蓋的材料、處理及安裝組合，不能拿另一款單面原布的試驗證明新組合，也不能由造型顏色或觸感推定符合。",
+    "explanation": "表演空間可能按當地規定和契約要求驗證幕料的阻燃性能。更換襯裡後應比對報告涵蓋的材料、處理及安裝組合，不能拿另一款單面原布的試驗證明新組合，也不能由造型顏色或觸感推定符合。",
+    "optionExplanations": [
+      "正確：把證明範圍對應到實際交付材料",
+      "外觀不能確認反應火的物性與組成",
+      "褶量不是消防合格證明",
+      "深色並不代表特定試驗結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ShowTex｜劇場布幕類型、遮景及材質指南",
+        "url": "https://www.showtex.com/en/knowledge-hub/stage-curtains-theatres-thorough-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2157",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2157,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場布幕製作尺寸與收邊品管",
+    "question": "一件布幕在指定靠頂織帶處附有小塊同材樣布。接手團隊打算視為裝錯部品拆掉。應先了解的用途是？",
+    "options": [
+      "用於以異規格布料修補褶面",
+      "提供相應布料識別或後續要求的測試樣件",
+      "承擔整個布幕拉力",
+      "取代材料證書及所有場地點交紀錄"
+    ],
+    "answer": 1,
+    "solution": "部分布幕製造商會將小片同料樣布置於頂帶或側縫，讓專案在要求查驗時可以取對應的材料樣，而不把成品大面剪開。它是追溯與查驗的一環，並不單靠這片樣布就證明已符合全部性能或文件要求。",
+    "explanation": "部分布幕製造商會將小片同料樣布置於頂帶或側縫，讓專案在要求查驗時可以取對應的材料樣，而不把成品大面剪開。它是追溯與查驗的一環，並不單靠這片樣布就證明已符合全部性能或文件要求。",
+    "optionExplanations": [
+      "不是專為不相容補料裁製",
+      "正確：保存對應材質以供必要查驗",
+      "小樣不是承重附件",
+      "不同文件與成品確認仍不可少"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rose Brand｜劇場幕上、側、下收邊及襯裡",
+        "url": "https://www.rosebrand.com/custom-curtain-services/curtain-finishes-and-linings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2158",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2158,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場遮景布幕與背景幕成品查驗",
+    "question": "小劇場正對投影的背景幕必須平整，翻新採購單沿用前幕的大量褶皺規格。哪項修正較契合用途？",
+    "options": [
+      "往幕上增加三層垂直裝飾褶",
+      "選主幕已核定色彩即可",
+      "依需求設成平幅，並控制可見拼接及表面平整",
+      "把所有表面改成強反光即可"
+    ],
+    "answer": 2,
+    "solution": "作為圖像投射或景片塗飾的背景幕通常按平幅設計，有時還需要盡量避免畫面可見的接縫。舞台前幕的豐富褶皺主要服務視覺造型，直接搬到投影布可能使畫面投在不同面向，無法符合題設的平整要求。",
+    "explanation": "作為圖像投射或景片塗飾的背景幕通常按平幅設計，有時還需要盡量避免畫面可見的接縫。舞台前幕的豐富褶皺主要服務視覺造型，直接搬到投影布可能使畫面投在不同面向，無法符合題設的平整要求。",
+    "optionExplanations": [
+      "增褶與平整目的相反",
+      "色彩不能取代實際平整與接縫控制",
+      "正確：符合投影及平面圖像載體所需面型",
+      "強反光不能解決褶皺與拼縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rose Brand｜劇場幕片、背景幕及圓景幕說明",
+        "url": "https://www.rosebrand.com/custom-curtain-services/stage-curtains-backdrops-drapery/stage-curtains"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2159",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2159,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場遮景布幕與背景幕成品查驗",
+    "question": "施工圖把舞台側邊狹長遮幕與舞台頂部水平短幕都寫成「主幕」，製作廠已開始估料。最需要補什麼資料？",
+    "options": [
+      "僅把全套尺寸單位換公分",
+      "只要求兩者黑色即可",
+      "厚度可用同一數值，無須分部位",
+      "按側邊與上部各自標示遮擋方向、完成尺寸及視線範圍"
+    ],
+    "answer": 3,
+    "solution": "側邊遮幕遮擋觀眾對翼側器材或後台的視線，上方短遮幕則處理較高處的舞台範圍。名稱混寫可能讓布料朝向和完成尺寸錯置，宜把部位、遮擋邊界與實際視線要求在施工圖及訂單上明確對應。",
+    "explanation": "側邊遮幕遮擋觀眾對翼側器材或後台的視線，上方短遮幕則處理較高處的舞台範圍。名稱混寫可能讓布料朝向和完成尺寸錯置，宜把部位、遮擋邊界與實際視線要求在施工圖及訂單上明確對應。",
+    "optionExplanations": [
+      "同一單位不會補齊遮擋目標",
+      "黑色不證明尺寸及位置正確",
+      "厚度不分有可能讓功能及尺寸錯置",
+      "正確：正確區分側遮與頂遮的不同任務"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ShowTex｜劇場布幕類型、遮景及材質指南",
+        "url": "https://www.showtex.com/en/knowledge-hub/stage-curtains-theatres-thorough-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2160",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2160,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場遮景布幕與背景幕成品查驗",
+    "question": "設計規定主幕前緣合攏後需重疊 240 mm。舞台開口淨寬 8500 mm，左右兩幅成品相同，其餘無側邊預留且恰覆蓋開口。每幅成品寬為何？",
+    "options": [
+      "4370 mm",
+      "4250 mm",
+      "4490 mm",
+      "4130 mm"
+    ],
+    "answer": 0,
+    "solution": "左右兩幅合計必須覆蓋完整開口並加上重疊的那段，因此合計為八千五百加二百四十，得八千七百四十毫米。由兩片等分每片四千三百七十毫米；重疊量是總寬多算一次，不是左右各增加二百四十。",
+    "explanation": "左右兩幅合計必須覆蓋完整開口並加上重疊的那段，因此合計為八千五百加二百四十，得八千七百四十毫米。由兩片等分每片四千三百七十毫米；重疊量是總寬多算一次，不是左右各增加二百四十。",
+    "optionExplanations": [
+      "正確：總寬加一次重疊再除以二",
+      "未計中間覆疊寬",
+      "將二百四十重複加給左右",
+      "錯把重疊當成要扣除的布量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rose Brand｜劇場幕片、背景幕及圓景幕說明",
+        "url": "https://www.rosebrand.com/custom-curtain-services/stage-curtains-backdrops-drapery/stage-curtains"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2161",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2161,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場遮景布幕與背景幕成品查驗",
+    "question": "同款棉絨主幕的一幅布由三片縫合，靠中央一片的絨毛方向反轉，看起來略淺。應先釐清何事？",
+    "options": [
+      "先把全幅用不同量的清潔水浸透調整色澤",
+      "核對毛向與布片方向，不能立即判定染批不合格",
+      "更改每件的完成高度即可除去差色",
+      "以支座是否水平辨識絨毛"
+    ],
+    "answer": 1,
+    "solution": "某些棉絨劇場面布有方向性的絨面，毛向倒轉時即使同染批也可能反光不同。發現局部色調改變，先按設計視向比對各布片毛向、布批及縫合方向，再判斷是否屬染色差或需改善製作。",
+    "explanation": "某些棉絨劇場面布有方向性的絨面，毛向倒轉時即使同染批也可能反光不同。發現局部色調改變，先按設計視向比對各布片毛向、布批及縫合方向，再判斷是否屬染色差或需改善製作。",
+    "optionExplanations": [
+      "任意水洗非鑑別毛向的方式",
+      "正確：先區分方向性反光與染批差異",
+      "高度不重新安排絨毛方向",
+      "支承水平與局部毛向不能互證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ShowTex｜劇場布幕類型、遮景及材質指南",
+        "url": "https://www.showtex.com/en/knowledge-hub/stage-curtains-theatres-thorough-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2162",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2162,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場遮景布幕與背景幕成品查驗",
+    "question": "原廠圓景幕為燈光效果布面，業主臨時改為要直接在布上做景片繪製。何種資料最能支持是否可沿用？",
+    "options": [
+      "標出幕名為圓景幕即可",
+      "加上舞台高度圖即完成審查",
+      "核對所選布材、表面平整與是否適於指定塗飾，必要時提供實作樣",
+      "只看能不能把布全部摺疊"
+    ],
+    "answer": 2,
+    "solution": "圓景幕屬於背景布的一種，但適合表現燈光效果不必然等於可接受指定油墨或塗飾且仍維持平整。用途改成繪製景片後，要用實際布材資料、拼接與表面效果評估，必要時以小樣觀察附著、色澤及輪廓。",
+    "explanation": "圓景幕屬於背景布的一種，但適合表現燈光效果不必然等於可接受指定油墨或塗飾且仍維持平整。用途改成繪製景片後，要用實際布材資料、拼接與表面效果評估，必要時以小樣觀察附著、色澤及輪廓。",
+    "optionExplanations": [
+      "命名不證明材料對新用途適合",
+      "舞台高度不回答繪製性能",
+      "正確：依新用途檢查布料與布面的特性",
+      "可摺疊不說明能否塗飾"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rose Brand｜劇場幕片、背景幕及圓景幕說明",
+        "url": "https://www.rosebrand.com/custom-curtain-services/stage-curtains-backdrops-drapery/stage-curtains"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2163",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2163,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場遮景布幕與背景幕成品查驗",
+    "question": "劇場遮黑側幕某樣品顏色很深，但正入射時反光明顯。下列何者對遮景成品查驗最完整？",
+    "options": [
+      "顏色深即可，不必看反光",
+      "量完成寬不看設備是否被布幕遮住",
+      "只要有布料就足以形成完全黑盒",
+      "同時查遮線範圍、透光與面材反射特性"
+    ],
+    "answer": 3,
+    "solution": "舞台遮幕除了要遮住翼側或道具的位置，還牽涉透過布料的光量與布面反射。若只看深色而不查波及觀眾方向的反光及實際遮擋範圍，可能文字上是黑幕但觀眾仍能辨認不預期的場外資訊。",
+    "explanation": "舞台遮幕除了要遮住翼側或道具的位置，還牽涉透過布料的光量與布面反射。若只看深色而不查波及觀眾方向的反光及實際遮擋範圍，可能文字上是黑幕但觀眾仍能辨認不預期的場外資訊。",
+    "optionExplanations": [
+      "深色與低反射可能是不同特性",
+      "平面尺寸不能單獨證明遮線效果",
+      "不同材料不會都達同一遮光性能",
+      "正確：綜合驗證位置及光學表現"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ShowTex｜劇場布幕類型、遮景及材質指南",
+        "url": "https://www.showtex.com/en/knowledge-hub/stage-curtains-theatres-thorough-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2164",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2164,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場遮景布幕與背景幕成品查驗",
+    "question": "兩批新的布幕平鋪後在邊緣可看到不同顏色的襯布，設計只核定單色面布。能否因此退料？",
+    "options": [
+      "以核定視線、回折收邊及實際內襯規格合併查，看是否為未批准差異",
+      "只要平鋪能見襯布，實際一定是錯品",
+      "把裡材拆掉即能修復所有問題",
+      "用重褶遮住即可不用查襯材"
+    ],
+    "answer": 0,
+    "solution": "布幕平放時從背面或邊部看見襯裡，未必等於觀眾側裝好後會露出。應分別核對襯材是否按單據交貨，以及完成後前緣回折能否在規定視線遮蔽襯背，不能把外觀及材料符合性混成單一觀察。",
+    "explanation": "布幕平放時從背面或邊部看見襯裡，未必等於觀眾側裝好後會露出。應分別核對襯材是否按單據交貨，以及完成後前緣回折能否在規定視線遮蔽襯背，不能把外觀及材料符合性混成單一觀察。",
+    "optionExplanations": [
+      "正確：分開檢驗料件與成品可見狀態",
+      "平鋪視向和實際觀眾視向不同",
+      "拆襯可能破壞性能及原核定構成",
+      "外露被遮不等於可以不查襯材"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rose Brand｜劇場幕上、側、下收邊及襯裡",
+        "url": "https://www.rosebrand.com/custom-curtain-services/curtain-finishes-and-linings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2165",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2165,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場遮景布幕與背景幕成品查驗",
+    "question": "原核定一組有褶面布配可拆的平襯裡。承商說「襯裡也要同樣加褶，否則設計必然裝不下」。在原廠選項中何者正確？",
+    "options": [
+      "面層與襯層一定要用相同褶量",
+      "有褶面布也可配平襯；是否選它須依空間、拆換及性能要求",
+      "平襯只能接窗簾不能接劇場幕",
+      "加褶必然需要較少空間"
+    ],
+    "answer": 1,
+    "solution": "原廠提供平襯與有褶面布合用的選項，可用於後方空間受限或希望襯布拆換的需求。面層與襯層是否同樣加褶要看聲光要求、造型及安裝界面，不是看到面布有褶就只能選同樣褶高的內襯。",
+    "explanation": "原廠提供平襯與有褶面布合用的選項，可用於後方空間受限或希望襯布拆換的需求。面層與襯層是否同樣加褶要看聲光要求、造型及安裝界面，不是看到面布有褶就只能選同樣褶高的內襯。",
+    "optionExplanations": [
+      "忽略平襯可配有褶面布的產品選項",
+      "正確：符合原廠例並保留實際需求的核定",
+      "品類不限制平襯只在窗幕使用",
+      "褶層增多不保證節省空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rose Brand｜劇場幕上、側、下收邊及襯裡",
+        "url": "https://www.rosebrand.com/custom-curtain-services/curtain-finishes-and-linings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2166",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2166,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場遮景布幕與背景幕成品查驗",
+    "question": "一側方位的新布幕成品寬 4.2 m、加褶 50%，另一側成品寬 3.6 m、加褶 50%。題設在每幅展開布之外另加左右各 0.12 m 包邊用量。哪個總下料寬正確？",
+    "options": [
+      "11.70 m",
+      "11.94 m",
+      "12.18 m",
+      "12.42 m"
+    ],
+    "answer": 2,
+    "solution": "兩幅的成品寬合計七點八公尺，同樣的五成褶量使展開淨布合計十一點七公尺。每幅有兩道側邊包邊，兩幅共四道，每道另加零點一二公尺，總增零點四八，故題設下料寬為十二點一八。",
+    "explanation": "兩幅的成品寬合計七點八公尺，同樣的五成褶量使展開淨布合計十一點七公尺。每幅有兩道側邊包邊，兩幅共四道，每道另加零點一二公尺，總增零點四八，故題設下料寬為十二點一八。",
+    "optionExplanations": [
+      "只算褶量未加每幅側邊",
+      "只加了一幅的兩道包邊",
+      "正確：淨布料及四道側邊尺寸皆計入",
+      "多加了不存在的兩道側邊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ShowTex｜劇場布幕褶型及加褶率技術說明",
+        "url": "https://www.showtex.com/en/knowledge-hub/curtain-pleats-and-fullness"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2167",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2167,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場遮景布幕與背景幕成品查驗",
+    "question": "承商說只要把舞台兩側幕都換成更高單位重量的遮光布，便可保證新幕背不再被任一座位看見。怎麼校核？",
+    "options": [
+      "核對布重就可完成全部查驗",
+      "最前排可見即可代替全部座位",
+      "諸座位視線完全由面布的顏色決定",
+      "查布幕遮光，也另畫側向座位至舞台的視線並核幕邊實際位置"
+    ],
+    "answer": 3,
+    "solution": "布重本身不會移動幕的幾何邊界，某些座椅從側向可能繞過遮幕看到背景。即使新布本體不透光，也要用指定視線與實際帷幕邊位置查驗遮景是否適切，不能把材料遮光和幾何遮擋混為一談。",
+    "explanation": "布重本身不會移動幕的幾何邊界，某些座椅從側向可能繞過遮幕看到背景。即使新布本體不透光，也要用指定視線與實際帷幕邊位置查驗遮景是否適切，不能把材料遮光和幾何遮擋混為一談。",
+    "optionExplanations": [
+      "布重未涵蓋視線位置",
+      "不同座位有不同視線及邊界",
+      "與幕體位置和長度均有關",
+      "正確：把材料與布置造成的兩種效果各自核對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ShowTex｜劇場布幕類型、遮景及材質指南",
+        "url": "https://www.showtex.com/en/knowledge-hub/stage-curtains-theatres-thorough-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2168",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2168,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場遮景布幕與背景幕成品查驗",
+    "question": "靜止的遮幕圖上未標頂帶黑色或白色，這一小段上緣在觀眾席實際可見。製作樣板最適合證明什麼？",
+    "options": [
+      "上收邊及掛件在指定視線中的可見狀態符合核定外觀",
+      "看不到即代表所有掛件承載全面已經驗證",
+      "頂帶顏色可決定全部布料的聲學性能",
+      "用觀眾椅的椅腳高程替代整套實測"
+    ],
+    "answer": 0,
+    "solution": "頂帶選擇除了布料、框件及掛法，還需考量觀眾是否會看見附件。實體樣板可從指定視線檢查材料顏色及藏掛設計是否達成，這種外觀查驗與連接的性能資料是兩回事，不宜用同一張目視紀錄包辦。",
+    "explanation": "頂帶選擇除了布料、框件及掛法，還需考量觀眾是否會看見附件。實體樣板可從指定視線檢查材料顏色及藏掛設計是否達成，這種外觀查驗與連接的性能資料是兩回事，不宜用同一張目視紀錄包辦。",
+    "optionExplanations": [
+      "正確：符合樣板可直接查驗的外觀目標",
+      "可見性不代表承載性能",
+      "聲學性能不能由頂帶顏色推定",
+      "椅腳高程不足以驗證整體位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rose Brand｜劇場幕上、側、下收邊及襯裡",
+        "url": "https://www.rosebrand.com/custom-curtain-services/curtain-finishes-and-linings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2169",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2169,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場遮景布幕與背景幕成品查驗",
+    "question": "原設舞台布幕下緣有藏袋裙邊。供應商只提供觀眾側立面，沒有背面圖。收料前最需要什麼？",
+    "options": [
+      "原幕報價頁數",
+      "下袋口、藏裙位置與配重件的背面剖細部",
+      "幕面印刷字型資料",
+      "舞台兩側燈具產品圖"
+    ],
+    "answer": 1,
+    "solution": "底邊裝飾裙片可能把實際袋口遮住，只看觀眾側立面無法知道袋口利用何處插入、配重構件怎麼承放等。交貨前應備有可供比對的背面剖細部，以確認外觀遮藏及內部構造均符合核定。",
+    "explanation": "底邊裝飾裙片可能把實際袋口遮住，只看觀眾側立面無法知道袋口利用何處插入、配重構件怎麼承放等。交貨前應備有可供比對的背面剖細部，以確認外觀遮藏及內部構造均符合核定。",
+    "optionExplanations": [
+      "頁數與實際構造無關",
+      "正確：可核對看不見的袋口、裙片與配件相對位置",
+      "字型不說明收邊",
+      "燈具資料不驗證底袋構造"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rose Brand｜劇場幕上、側、下收邊及襯裡",
+        "url": "https://www.rosebrand.com/custom-curtain-services/curtain-finishes-and-linings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2170",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2170,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場遮景布幕與背景幕成品查驗",
+    "question": "採購原布幅比前一批寬，供應商稱可省力沿用前一批裁布圖，卻不查背景幕原本要求畫面重點區無接縫。何者正確？",
+    "options": [
+      "幅寬變大必然保證整幕無縫",
+      "只算總布面積即可",
+      "重排實際布幅和可見縫位置，則可核對畫面區是否維持無縫",
+      "先行裁完再看縫是否落在畫面中央"
+    ],
+    "answer": 2,
+    "solution": "背景幕可由多幅布料拼成，也可能因視覺要求控制接縫。取得更寬的布料時，拼接位置和邊料使用方式可能改變，須按可見畫幅重新繪出裁布排版，再對照應避免有接縫的區段，不只比較布幅或總面積。",
+    "explanation": "背景幕可由多幅布料拼成，也可能因視覺要求控制接縫。取得更寬的布料時，拼接位置和邊料使用方式可能改變，須按可見畫幅重新繪出裁布排版，再對照應避免有接縫的區段，不只比較布幅或總面積。",
+    "optionExplanations": [
+      "寬幅仍可能小於完成尺寸或有布局限制",
+      "總面積不會標出接縫落點",
+      "正確：接縫控制須回到實際排版",
+      "事後才查可能須重做大面布料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rose Brand｜劇場幕片、背景幕及圓景幕說明",
+        "url": "https://www.rosebrand.com/custom-curtain-services/stage-curtains-backdrops-drapery/stage-curtains"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2171",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2171,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "劇場遮景布幕與背景幕成品查驗",
+    "question": "同一戲劇場地把遮邊黑幕改成可展示影片的背景布。有一款新幕光學面與背面接近，試裝時哪一項比對可避免誤判？",
+    "options": [
+      "只核對布袋重量",
+      "兩面的背光陰影相近即全案合格",
+      "取消產品在送驗時的面別標示",
+      "明確標註投影使用面及對應的實際布樣，按新功能查畫面"
+    ],
+    "answer": 3,
+    "solution": "遮景用布著重阻光及控制低反射，投影面則可能要讓光線以適當方式反射或分散，不同面別也可能具有不同實際作用。更換用途時應保存正反面識別及布樣，以指定視向做對應驗收，不能按布袋或基本色判定。",
+    "explanation": "遮景用布著重阻光及控制低反射，投影面則可能要讓光線以適當方式反射或分散，不同面別也可能具有不同實際作用。更換用途時應保存正反面識別及布樣，以指定視向做對應驗收，不能按布袋或基本色判定。",
+    "optionExplanations": [
+      "重量與指定投影面不是同一事",
+      "背面陰影不能驗證正面顯像功能",
+      "面別標示反而可預防裝反",
+      "正確：從新用途與實際面材一起檢查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ShowTex｜舞台背景幕選擇及光學性能查核",
+        "url": "https://www.showtex.com/en/knowledge-hub/how-choose-stage-and-event-backdrop"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1776",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1776,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "浴室甲以花灑連續用水，浴室乙先注滿浴缸，停止補水二十分鐘後才放水。同一具不含蓄熱槽的即時式排水換熱器在哪一邊較能回收熱量？",
+    "options": [
+      "甲，溫排水與受預熱的冷水同時流過",
+      "乙，因單次排放水量可較大",
+      "兩者必相同，只看全天總用水量",
+      "兩者都不能運作，除非以循環泵驅動"
+    ],
+    "answer": 0,
+    "solution": "換熱器必須同時有可放熱的暖排水與可吸熱的供水。甲在淋浴期間持續補水與排水，兩股水較能重疊；乙放水時已停止補水，沒有蓄熱又沒有其他同時需求，總排水再多也不代表可回收。",
+    "explanation": "換熱器必須同時有可放熱的暖排水與可吸熱的供水。甲在淋浴期間持續補水與排水，兩股水較能重疊；乙放水時已停止補水，沒有蓄熱又沒有其他同時需求，總排水再多也不代表可回收。",
+    "optionExplanations": [
+      "正確：甲有重疊流量，符合即時換熱條件。",
+      "大量排水不等於同步存在冷端需求。",
+      "全天總量無法反映用水時序。",
+      "被動式裝置可以靠既有供水壓力和重力排水。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大環境與氣候變遷部：排水熱回收及同時用水",
+        "url": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/drain-water-heat-recovery.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1777",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1777,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "某健身中心量得預熱側以 0.15 kg/s 連續運轉，冷水由 16°C 升至 24°C；比熱取 4.2 kJ/(kg·K)。水側吸收的熱功率為何？",
+    "options": [
+      "1.19 kW",
+      "5.04 kW",
+      "33.60 kW",
+      "15.12 kW"
+    ],
+    "answer": 1,
+    "solution": "水側以質量流率乘比熱與溫升求得熱量率。兩端差為 8 K，因此功率為 0.15×4.2×8＝5.04 kJ/s，也就是 5.04 kW。這是流動中的熱功率，不是一天的熱能或設備耗電。",
+    "explanation": "水側以質量流率乘比熱與溫升求得熱量率。兩端差為 8 K，因此功率為 0.15×4.2×8＝5.04 kJ/s，也就是 5.04 kW。這是流動中的熱功率，不是一天的熱能或設備耗電。",
+    "optionExplanations": [
+      "把冷水側的乘積少算。",
+      "正確：以兩端溫差計算，所得量綱為 kW。",
+      "未乘上每秒真正流過的質量。",
+      "以出口攝氏值代替溫升。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "英國能源安全與淨零部：即時式排水熱回收，測試、預熱管損、安裝與壓損",
+        "url": "https://etl.energysecurity.gov.uk/products/wastewater-heat-recovery-systems/wastewater-heat-recovery-systems-instantaneous"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1778",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1778,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "24 間宿舍浴室裝有即時回收器，每間每天有 12 分鐘的有效重疊時間，每一有效時段的預熱功率為 2.0 kW。忽略損失，合計每天回收多少熱能？",
+    "options": [
+      "0.4 kWh",
+      "48.0 kWh",
+      "9.6 kWh",
+      "576 kWh"
+    ],
+    "answer": 2,
+    "solution": "換算 12 分鐘為 0.2 小時，每間每天回收 2.0×0.2＝0.4 kWh；24 間共 9.6 kWh。這是加熱用水得到的熱能；若要估一次能源、電費或碳排，尚須知道原加熱設備及供能方式。",
+    "explanation": "換算 12 分鐘為 0.2 小時，每間每天回收 2.0×0.2＝0.4 kWh；24 間共 9.6 kWh。這是加熱用水得到的熱能；若要估一次能源、電費或碳排，尚須知道原加熱設備及供能方式。",
+    "optionExplanations": [
+      "這是單間，不是全棟。",
+      "把 24 間的功率總和誤當單日熱能。",
+      "正確：正確換算有效時間並加總。",
+      "把分鐘直接乘 kW，未除以 60。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：熱水器選型與排水熱回收",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-water-heaters"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1779",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1779,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "同型換熱器可設在服務 A 或 B 的立管。A 接許多洗面盆但暖排水多在午間，受熱供水於夜間；B 僅接八間沐浴間，並與同時冷水補給短距離配管。選址應優先實測哪一項？",
+    "options": [
+      "排水立管的總高度",
+      "排水設備累計個數",
+      "每支熱水管的最高額定壓力",
+      "各方案同時冷、熱流量及溫度的時程"
+    ],
+    "answer": 3,
+    "solution": "熱回收量取決於兩邊流量、可用溫差及彼此重疊時間。同時資料可積分比較實際熱量，並與短距離配管方案對照。立管高或服務設備多，並不必然意味著有較高可回收量。",
+    "explanation": "熱回收量取決於兩邊流量、可用溫差及彼此重疊時間。同時資料可積分比較實際熱量，並與短距離配管方案對照。立管高或服務設備多，並不必然意味著有較高可回收量。",
+    "optionExplanations": [
+      "高度不是兩側熱量與時段的替代量。",
+      "設備數不說明暖排水和受熱供水是否重疊。",
+      "額定壓力用於安全選型，不能預測每日回收量。",
+      "正確：時序可將溫差、流量及同步條件一併評估。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大環境與氣候變遷部：排水熱回收及同時用水",
+        "url": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/drain-water-heat-recovery.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1780",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1780,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "浴室將換熱器預熱出口分接至熱水器補水及同一花灑混合器的冷端，該花灑是兩分支唯一負載。穩定時，無旁通且無蓄水變化，為何這接法較接近等流量？",
+    "options": [
+      "冷水側包含匯成花灑出水的冷、熱兩路質量流率",
+      "把加熱器設定溫度調到與排水同溫即可",
+      "冷端與排水端的入口溫度一定相同",
+      "熱端壓力等於冷端壓力，故兩端流量一定相同"
+    ],
+    "answer": 0,
+    "solution": "兩路預熱水分別經加熱器與混合器冷端，最後同從花灑流出。若忽略留在人體或蒸發的水量，排水近似全部花灑流量；換熱器預熱側流量為這兩路的合計，因此兩側近似平衡。",
+    "explanation": "兩路預熱水分別經加熱器與混合器冷端，最後同從花灑流出。若忽略留在人體或蒸發的水量，排水近似全部花灑流量；換熱器預熱側流量為這兩路的合計，因此兩側近似平衡。",
+    "optionExplanations": [
+      "正確：合流前的兩股流量都已經過預熱器。",
+      "設定溫度不能保證兩側流量相等。",
+      "低溫供水要比暖排水冷才有預熱驅動。",
+      "不同側的流道阻力和壓力差不是這個質量平衡。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大自然資源部：High Performance Housing Guide for Southern Manitoba，等／不等流與串接",
+        "url": "https://www.canada.ca/content/dam/eccc/documents/pdf/oee/16-149_HighPerformanceHousing_E.pdf#page=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1781",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1781,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "同一花灑的穩定總流量 9 L/min 中，5 L/min 經加熱器，4 L/min 走混合器冷端。若只有加熱器補水接預熱，暖排水取 9 L/min，應用何種換熱器性能資料？",
+    "options": [
+      "直接採兩側皆 9 L/min 的測試點",
+      "優先使用預熱側 5、排水側 9 L/min 的不等流量資料",
+      "用兩側都 5 L/min 的測試點，不必校核",
+      "只需核對產品尺寸，不必查性能資料"
+    ],
+    "answer": 1,
+    "solution": "預熱只走加熱器分支，所以預熱側是 5 L/min；進入暖排水的仍近似全部 9 L/min。兩邊的流量和溫度會影響換熱器量測表現，不能用另一組等流量工況不經校核直接套值。",
+    "explanation": "預熱只走加熱器分支，所以預熱側是 5 L/min；進入暖排水的仍近似全部 9 L/min。兩邊的流量和溫度會影響換熱器量測表現，不能用另一組等流量工況不經校核直接套值。",
+    "optionExplanations": [
+      "錯把未經預熱的冷端也算入。",
+      "正確：與現場接管實際的兩側流量一致。",
+      "雖抓對預熱側，但低估暖排水側流量。",
+      "尺寸不能代表在指定流量配對的效率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大自然資源部：High Performance Housing Guide for Southern Manitoba，等／不等流與串接",
+        "url": "https://www.canada.ca/content/dam/eccc/documents/pdf/oee/16-149_HighPerformanceHousing_E.pdf#page=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1782",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1782,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "某即熱式電熱水器接收回收器預熱水，平常熱水輸出很穩，但夏天水溫高、低流量時頻繁停啟。應先核對何項設備限制？",
+    "options": [
+      "樓板最小厚度與立管直徑的比值",
+      "冷水溫變與整棟排水總量的比值",
+      "熱水器容許入口溫度、啟動流量及最低可調功率",
+      "只要功率更大就能避免所有停啟"
+    ],
+    "answer": 2,
+    "solution": "低流量且入口較暖時，達到目標溫度所需功率較低，可能進入加熱器不能穩定調節的區間。選型應核對供水溫度上限、啟動與調節工況，並以實際溫度和流量測試檢查適配。",
+    "explanation": "低流量且入口較暖時，達到目標溫度所需功率較低，可能進入加熱器不能穩定調節的區間。選型應核對供水溫度上限、啟動與調節工況，並以實際溫度和流量測試檢查適配。",
+    "optionExplanations": [
+      "不是控制器啟停的性能參數。",
+      "全棟總排水量不能判斷該器具低負荷運轉。",
+      "正確：檢查入口條件及最小可控輸出可定位問題。",
+      "最大功率不會自動降低最小調節負荷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "英國能源安全與淨零部：淋浴器與回收系統配合",
+        "url": "https://etl.energysecurity.gov.uk/products/showers/showers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1783",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1783,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "整修案僅有低矮浴室架高層。廠商想把原本標示立式裝設的同一機型平放在排水盤正下方，其餘接管不變。審核最適切的答覆為何？",
+    "options": [
+      "任何被動換熱器都能任意旋轉",
+      "只需坡度符合即可沿用立式測試效率",
+      "只要外形能放入就保證水膜接觸相同",
+      "改用允許水平安裝並有相應試驗資料的機型，另檢查排水配置"
+    ],
+    "answer": 3,
+    "solution": "裝設方向會影響重力排水及受熱面潤濕，水平型與立式型是不同產品配置。不能用立式額定值推定轉置後性能；應按該機型的方向限制檢核尺度、水力及性能。",
+    "explanation": "裝設方向會影響重力排水及受熱面潤濕，水平型與立式型是不同產品配置。不能用立式額定值推定轉置後性能；應按該機型的方向限制檢核尺度、水力及性能。",
+    "optionExplanations": [
+      "被動式不等於方向不限。",
+      "坡度不能補足未確認的裝置工況性能。",
+      "同一外形在不同方向不保證同樣水膜。",
+      "正確：相符的機型、試驗工況與接管是必要證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "英國能源安全與淨零部：即時式排水熱回收，測試、預熱管損、安裝與壓損",
+        "url": "https://etl.energysecurity.gov.uk/products/wastewater-heat-recovery-systems/wastewater-heat-recovery-systems-instantaneous"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1784",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1784,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "設計者要縮短回收器預熱出水到混合器的管線，並維持路徑可檢修。對間歇短淋浴，這項修改直接改善哪個量？",
+    "options": [
+      "出水前需要置換的冷卻滯留水量",
+      "加熱器燃料的固定低位發熱量",
+      "設備本體額定排水通徑",
+      "排水中清潔劑的濃度"
+    ],
+    "answer": 0,
+    "solution": "同內徑下管長越短，非使用期間留存在管中的水量越小。下次開啟時較快把這段水推出，讓預熱較早抵達混合器；理論上的換熱器穩態效率不因這個理由自動改變。",
+    "explanation": "同內徑下管長越短，非使用期間留存在管中的水量越小。下次開啟時較快把這段水推出，讓預熱較早抵達混合器；理論上的換熱器穩態效率不因這個理由自動改變。",
+    "optionExplanations": [
+      "正確：管內容積隨管長縮小，可減少初期置換。",
+      "燃料特性不會因接管縮短而改變。",
+      "縮短預熱支管不改變換熱器排水通徑。",
+      "該調整未改變使用者排水成分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "英國能源安全與淨零部：即時式排水熱回收，測試、預熱管損、安裝與壓損",
+        "url": "https://etl.energysecurity.gov.uk/products/wastewater-heat-recovery-systems/wastewater-heat-recovery-systems-instantaneous"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1785",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1785,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "運動館提案以實驗室指定流量的換熱效率 55%，直接宣稱整棟總用電將少 55%。對這項宣稱應如何校正？",
+    "options": [
+      "只把 55% 改稱能源效率即可",
+      "先估可服務的熱水負荷與有效重疊，再依設備供能方式換算全棟能耗",
+      "把 55% 乘整棟樓地板面積即可得百分比",
+      "只看排水溫度，假設照明耗電同比例減少"
+    ],
+    "answer": 1,
+    "solution": "換熱效率的分母是試驗工況下可供回收的熱量，不是全棟用電。先估淋浴熱水占量、流量與重疊時段及熱損，再按加熱設備效率換算能耗，非熱水用途不會直接隨之下降。",
+    "explanation": "換熱效率的分母是試驗工況下可供回收的熱量，不是全棟用電。先估淋浴熱水占量、流量與重疊時段及熱損，再按加熱設備效率換算能耗，非熱水用途不會直接隨之下降。",
+    "optionExplanations": [
+      "改名稱不能修正比較邊界。",
+      "正確：由設備試驗量逐步換算到系統與整棟尺度。",
+      "面積不能取代熱水時序與設備效能。",
+      "沒有理由假設與水無關的照明同降。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：熱水器選型與排水熱回收",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-water-heaters"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1786",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1786,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "兩台合格回收器串接於同一暖排水上，冷側各有同溫獨立補水。承包商把兩台各自於未降溫排水下的標示回收熱功率直接加總。這種做法的首要誤差是什麼？",
+    "options": [
+      "串接一定會使排水壓力加倍",
+      "第二台冷水端必然比第一台熱端更高溫",
+      "第二台熱端流入的是首台已取熱的排水，入口溫差通常變小",
+      "同一產品只要裝兩台，其中一台必經旁通"
+    ],
+    "answer": 2,
+    "solution": "第一台已抽取暖排水的焓，第二台面對的是較冷熱源。即使冷端供水同溫，第二台換熱驅動力也不同於單獨測試。應以串接後的溫度與流量逐段核算，避免把同一份可用熱計入兩次。",
+    "explanation": "第一台已抽取暖排水的焓，第二台面對的是較冷熱源。即使冷端供水同溫，第二台換熱驅動力也不同於單獨測試。應以串接後的溫度與流量逐段核算，避免把同一份可用熱計入兩次。",
+    "optionExplanations": [
+      "不是判斷重複採計熱量的核心。",
+      "題設冷端入口同溫，不能推得超過首台熱端。",
+      "正確：反映熱源串接時逐段降溫的能量平衡。",
+      "是否旁通要看實際管路，並非必然。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大自然資源部：High Performance Housing Guide for Southern Manitoba，等／不等流與串接",
+        "url": "https://www.canada.ca/content/dam/eccc/documents/pdf/oee/16-149_HighPerformanceHousing_E.pdf#page=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1787",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1787,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "在不考慮壓損變化的初步估算，回收器一個月交付 120 kWh 預熱。原熱泵熱水器於該負荷區間 COP 固定 3.0，其他耗電不變。預期少用多少電？",
+    "options": [
+      "120 kWh",
+      "360 kWh",
+      "123 kWh",
+      "40 kWh"
+    ],
+    "answer": 3,
+    "solution": "原熱泵每用 1 kWh 電可供 3 kWh 熱，省去 120 kWh 要加給水的熱量，對應的用電少 120÷3＝40 kWh。不能把熱端少加的量直接當電表減少量。",
+    "explanation": "原熱泵每用 1 kWh 電可供 3 kWh 熱，省去 120 kWh 要加給水的熱量，對應的用電少 120÷3＝40 kWh。不能把熱端少加的量直接當電表減少量。",
+    "optionExplanations": [
+      "是減少的供熱量，不是等效電量。",
+      "COP 應以熱除以電的定義反算，不是乘回去。",
+      "COP 無量綱，不是可與 kWh 加總的數值。",
+      "正確：在題設恆 COP 假設下換算正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：熱水器選型與排水熱回收",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-water-heaters"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1788",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1788,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "既有淋浴間尚有兩台候選機。甲熱回收率較高，但在設計流量下預熱側壓降較大；乙回收率略低，支管可用壓頭有限。選型哪項最合理？",
+    "options": [
+      "將兩台的壓降納入最不利混合器前可用壓力檢核，再比較可達成的熱回收表現",
+      "回收率最高必定優先，不用核對出水",
+      "換熱不需要用電，所以供水側一定沒有壓降",
+      "改以設備外殼的耐壓值代替實際壓降"
+    ],
+    "answer": 0,
+    "solution": "流體經過換熱器會耗損壓力，若熱水器與混合器在設計流量下剩餘壓頭不足，即使試驗回收率高也無法正常使用。熱性能與水力性能要在同一實際工況共同核對。",
+    "explanation": "流體經過換熱器會耗損壓力，若熱水器與混合器在設計流量下剩餘壓頭不足，即使試驗回收率高也無法正常使用。熱性能與水力性能要在同一實際工況共同核對。",
+    "optionExplanations": [
+      "正確：同時滿足服務壓頭與熱回收工況。",
+      "忽略可用壓頭會使器具流量不足。",
+      "無用電和沒有摩擦壓降是不同概念。",
+      "耐壓是結構安全能力，不是流動時的損失。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "英國能源安全與淨零部：即時式排水熱回收，測試、預熱管損、安裝與壓損",
+        "url": "https://etl.energysecurity.gov.uk/products/wastewater-heat-recovery-systems/wastewater-heat-recovery-systems-instantaneous"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1789",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1789,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "驗收時發現某模組的熱交換夾層泄漏指示口被包覆封死。採用可將夾層漏水導出並可見的雙壁設計，本案應怎麼處理？",
+    "options": [
+      "加保溫即可，不必調整該口",
+      "依機型要求恢復可排放、可檢視的泄漏指示路徑",
+      "用單壁旁通跨接供水與排水",
+      "改口名叫清潔孔，保留封堵即可"
+    ],
+    "answer": 1,
+    "solution": "雙壁及開放的指示路徑用於污染防護：一壁失效時讓漏水排出並可察覺，而非讓兩股水因此相通。封住檢漏口會破壞這個預期功能，應依核准的裝置及管路細節修正。",
+    "explanation": "雙壁及開放的指示路徑用於污染防護：一壁失效時讓漏水排出並可察覺，而非讓兩股水因此相通。封住檢漏口會破壞這個預期功能，應依核准的裝置及管路細節修正。",
+    "optionExplanations": [
+      "保溫不能恢復排漏功能。",
+      "正確：保留裝置的污染隔離與漏水示警能力。",
+      "跨接反而造成污染風險。",
+      "更名無法改變物理封堵。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "英國能源安全與淨零部：即時式排水熱回收，測試、預熱管損、安裝與壓損",
+        "url": "https://etl.energysecurity.gov.uk/products/wastewater-heat-recovery-systems/wastewater-heat-recovery-systems-instantaneous"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1790",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1790,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "熱回收器清潔前後要比較冷側吸收熱量，為排除使用者習慣變化造成的假象，現場應採何種方法？",
+    "options": [
+      "只比較兩天各自的熱水帳單",
+      "只摸表面溫度，體感較熱就表示效率提高",
+      "使兩側流量與入口溫度在穩態時相近，並紀錄預熱側升溫",
+      "在清潔前測高流量，清潔後只測低流量"
+    ],
+    "answer": 2,
+    "solution": "以相近流量與兩側入口溫度工況，紀錄冷側入口、出口和流量，才能以同一基礎計算吸熱量。如果直接比較不同使用量或瞬時溫度，負荷和溫差的變動會與清潔效果混在一起。",
+    "explanation": "以相近流量與兩側入口溫度工況，紀錄冷側入口、出口和流量，才能以同一基礎計算吸熱量。如果直接比較不同使用量或瞬時溫度，負荷和溫差的變動會與清潔效果混在一起。",
+    "optionExplanations": [
+      "帳單還含其他負荷與用水變動。",
+      "觸摸不是可比的熱量量測。",
+      "正確：控制邊界並量測冷側熱量所需變數。",
+      "刻意更換流量讓結果不能歸因於清潔。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "英國能源安全與淨零部：即時式排水熱回收，測試、預熱管損、安裝與壓損",
+        "url": "https://etl.energysecurity.gov.uk/products/wastewater-heat-recovery-systems/wastewater-heat-recovery-systems-instantaneous"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1791",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1791,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "忽略熱損和量測誤差的穩態試驗，暖排水側 0.20 kg/s 從 36°C 降至 30°C，預熱供水側 0.10 kg/s；兩側水的比熱取相等。供水側約應升幾度？",
+    "options": [
+      "3 K",
+      "6 K",
+      "9 K",
+      "12 K"
+    ],
+    "answer": 3,
+    "solution": "穩態且無額外熱損時，暖水側減熱等於冷側增熱。約掉比熱後可得 0.20×6＝0.10×ΔT，預熱側約升 12 K。此比較不必假設兩股水的流量或溫升相等。",
+    "explanation": "穩態且無額外熱損時，暖水側減熱等於冷側增熱。約掉比熱後可得 0.20×6＝0.10×ΔT，預熱側約升 12 K。此比較不必假設兩股水的流量或溫升相等。",
+    "optionExplanations": [
+      "反用流量比，給更小的預熱溫升。",
+      "只在兩側流量相等時會得到同量變溫。",
+      "與兩側熱量守恆不符。",
+      "正確：冷側流量一半，吸同一熱量時溫升兩倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "英國能源安全與淨零部：即時式排水熱回收，測試、預熱管損、安裝與壓損",
+        "url": "https://etl.energysecurity.gov.uk/products/wastewater-heat-recovery-systems/wastewater-heat-recovery-systems-instantaneous"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1792",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1792,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "評估宿舍某回收器一年裝設效益時，冬季自來水比夏季冷，但淋浴排水溫度約一樣。在流量、工作時間和換熱器有效度視為相同時，何者合理？",
+    "options": [
+      "冬季與暖排水的入口溫差較大，回收熱量率可能較高；全年須按各季估算",
+      "冬季入水較冷，預熱功率一定比較低",
+      "全年只需代入水溫最高那天，結果最準確",
+      "暖排水同溫則供水入口溫度完全無關"
+    ],
+    "answer": 0,
+    "solution": "熱交換的推動力取決於溫差，而不是暖排水單側溫度。按題設，冷端更低會增加可用入口溫差；計算年量應按季節統計，不宜將設備的單點條件全年套用。",
+    "explanation": "熱交換的推動力取決於溫差，而不是暖排水單側溫度。按題設，冷端更低會增加可用入口溫差；計算年量應按季節統計，不宜將設備的單點條件全年套用。",
+    "optionExplanations": [
+      "正確：在題設限定其他因素相同時，反映溫差的季節差異。",
+      "把冷端較低錯看成較小溫差。",
+      "單個極端值不能代表全年。",
+      "暖排水同溫也要比較冷端的入口狀態。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "英國能源安全與淨零部：即時式排水熱回收，測試、預熱管損、安裝與壓損",
+        "url": "https://etl.energysecurity.gov.uk/products/wastewater-heat-recovery-systems/wastewater-heat-recovery-systems-instantaneous"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1793",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1793,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "學校於暑假長期停用淋浴，維管單位準備重新啟用含預熱支管的系統。最適切的管理原則為何？",
+    "options": [
+      "雙壁已能解決停滯水問題，不須維護",
+      "將預熱支管納入既有用水管理、避免無用死端，並依管理程序重新啟用",
+      "只檢查暖排水是否通暢，不用檢查供水",
+      "以提高換熱器回收率取代水質管理"
+    ],
+    "answer": 1,
+    "solution": "供水側仍是建築用水系統的一部分。長期停用、滯留支管及水溫變化均需納入水質風險管理；換熱器的熱性能、雙壁隔離與停滯水管理是不同問題，不能彼此取代。",
+    "explanation": "供水側仍是建築用水系統的一部分。長期停用、滯留支管及水溫變化均需納入水質風險管理；換熱器的熱性能、雙壁隔離與停滯水管理是不同問題，不能彼此取代。",
+    "optionExplanations": [
+      "雙壁防止兩側污染相通，不能排除供水停滯。",
+      "正確：將新支路納入整體用水管理並縮減死端。",
+      "排水正常不代表供水側水質受控。",
+      "提高節能表現不是衛生對策。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大衛生部：建築供水水質與停滯管理",
+        "url": "https://www.canada.ca/en/health-canada/services/publications/healthy-living/guidance-residential-premise-plumbing-pathogens-water-quality.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1794",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1794,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "某產品只有指定流量、穩定排水下的穩態性能，設計場域為反覆開停的短時清洗。哪份補充量測最能改善估算？",
+    "options": [
+      "同一機型印刷型錄的重量",
+      "整棟非用水設備的待機用電",
+      "每次啟動後兩側流量與溫度隨時間的曲線",
+      "另外一棟辦公室不使用回收器的全年水費"
+    ],
+    "answer": 2,
+    "solution": "短循環的暖排水與冷水供給可能未同步起始，管內原有水與裝置熱容量也會拖慢有效換熱。用實際的啟停時序量測可積分每次交付熱量，避免用穩態比值高估短時段。",
+    "explanation": "短循環的暖排水與冷水供給可能未同步起始，管內原有水與裝置熱容量也會拖慢有效換熱。用實際的啟停時序量測可積分每次交付熱量，避免用穩態比值高估短時段。",
+    "optionExplanations": [
+      "型錄重量不能取代實際的溫度和流量歷程。",
+      "別的待機設備與這個裝置熱量無直接關係。",
+      "正確：時間序列可反映啟動、拖延和間歇效應。",
+      "不同用途的水費不描述本案短循環熱性能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "英國能源安全與淨零部：即時式排水熱回收，測試、預熱管損、安裝與壓損",
+        "url": "https://etl.energysecurity.gov.uk/products/wastewater-heat-recovery-systems/wastewater-heat-recovery-systems-instantaneous"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1795",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1795,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備節能｜即時式淋浴排水熱回收",
+    "question": "集體浴室方案改成回收器把水預熱至混合器冷端。熱源側供水仍維持 60°C、花灑定在 40°C、總流量不變；原冷端 20°C，預熱後為 30°C。忽略損失，熱水在混出水中的流量占比如何變？",
+    "options": [
+      "從 1/2 升至 2/3",
+      "從 1/3 升至 1/2",
+      "保持 1/2",
+      "從 1/2 降至 1/3"
+    ],
+    "answer": 3,
+    "solution": "溫度混合以熱水占比等於混水與冷端溫差除以熱端與冷端溫差。原先為 (40−20)/(60−20)=1/2；預熱後為 (40−30)/(60−30)=1/3。供冷端變暖，為同一混水溫度便可少調入熱水。",
+    "explanation": "溫度混合以熱水占比等於混水與冷端溫差除以熱端與冷端溫差。原先為 (40−20)/(60−20)=1/2；預熱後為 (40−30)/(60−30)=1/3。供冷端變暖，為同一混水溫度便可少調入熱水。",
+    "optionExplanations": [
+      "冷端升溫後混水所需熱水比應降低。",
+      "兩組數值的前後順序顛倒。",
+      "總流量不變，不表示組成也不變。",
+      "正確：符合兩期各自的流量與能量平衡。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大自然資源部：High Performance Housing Guide for Southern Manitoba，等／不等流與串接",
+        "url": "https://www.canada.ca/content/dam/eccc/documents/pdf/oee/16-149_HighPerformanceHousing_E.pdf#page=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2062",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2062,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "公辦重劃的工程驗收、地籍測量及登記已完成，但尚未完成實地指界及土地交接。依法是否已到重劃完成日？",
+    "options": [
+      "尚未，須等指界與交接等程序均完成",
+      "是，工程驗收日即完成日",
+      "是，登記後可不考量交接",
+      "是，只要重劃計畫書已公告"
+    ],
+    "answer": 0,
+    "solution": "第3條之1以地籍測量、土地登記、工程驗收、實地指界與交接土地等工作全部完成作為判準。建築團隊可分開記錄工程交付、地籍成果與土地交接，不能將其中一項完成視為重劃整體完成。",
+    "explanation": "第3條之1以地籍測量、土地登記、工程驗收、實地指界與交接土地等工作全部完成作為判準。建築團隊可分開記錄工程交付、地籍成果與土地交接，不能將其中一項完成視為重劃整體完成。",
+    "optionExplanations": [
+      "正確：題目仍欠兩項工作",
+      "工程驗收只是其中一項",
+      "法規並未排除交接",
+      "計畫公告遠早於重劃全部完成"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 3-1 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=3-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2063",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2063,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "市地重劃範圍初勘走都市計畫道路邊界；無都市計畫附帶重劃條件。現有一條計畫路寬恰為8公尺，可否考慮納入全寬？",
+    "options": [
+      "必須整條道路全寬納入，不能按中心線",
+      "可以，8公尺以下含8公尺本身",
+      "不可以，須嚴格小於8公尺",
+      "不可以，只能以道路外緣劃界"
+    ],
+    "answer": 1,
+    "solution": "依第7條，計畫道路中心線是邊界原則之一；路寬在八公尺以下，或有都市計畫附帶以市地重劃方式開發的情形，可納入全寬。八公尺恰落在以下的含等號範圍，但法規是「得」而非一律納入。",
+    "explanation": "依第7條，計畫道路中心線是邊界原則之一；路寬在八公尺以下，或有都市計畫附帶以市地重劃方式開發的情形，可納入全寬。八公尺恰落在以下的含等號範圍，但法規是「得」而非一律納入。",
+    "optionExplanations": [
+      "例外用語不是強制",
+      "正確：含臨界值且具裁量",
+      "以下包含等於",
+      "中心線為原則之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 7 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2064",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2064,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "選定的市地重劃區尚無細部計畫，但其主要計畫已具都市計畫法第22條第1項所列內容。如何排定兩項作業？",
+    "options": [
+      "完全不用主要或細部計畫",
+      "一定得先領全區建造執照",
+      "得先依主要計畫辦重劃，配合擬定細部計畫",
+      "一定要先等細部計畫發布，不可能例外"
+    ],
+    "answer": 2,
+    "solution": "第9條一般要求重劃前完成細部計畫擬定或變更；例外是主要計畫已具指定細部內容，得先依主要計畫辦重劃來配合擬定細部計畫。因此不是脫離都市計畫，也不是要求先發各基地建造執照。",
+    "explanation": "第9條一般要求重劃前完成細部計畫擬定或變更；例外是主要計畫已具指定細部內容，得先依主要計畫辦重劃來配合擬定細部計畫。因此不是脫離都市計畫，也不是要求先發各基地建造執照。",
+    "optionExplanations": [
+      "例外仍須以主要計畫為依據",
+      "全區建照不是此次序要件",
+      "正確：適用題設已具法定內容的例外",
+      "忽略第9條但書"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 9 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2065",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2065,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "縣市政府公告市地重劃禁建前，一棟住宅已有合法建照且正在施工。覆核確認不妨礙重劃工程與土地交換分配，如何處理？",
+    "options": [
+      "依法必須立即拆除",
+      "得逕擴大規模後繼續施工",
+      "一律停工直到全區交接",
+      "得准其依原建照繼續施工"
+    ],
+    "answer": 3,
+    "solution": "第13條不是把禁建公告前依法領照且正在施工者全部停工，而是審查是否妨礙重劃工程及土地交換分配。不妨礙者得依原建造執照繼續；這不等於允許超過原核准內容另作施工。",
+    "explanation": "第13條不是把禁建公告前依法領照且正在施工者全部停工，而是審查是否妨礙重劃工程及土地交換分配。不妨礙者得依原建造執照繼續；這不等於允許超過原核准內容另作施工。",
+    "optionExplanations": [
+      "無妨礙不當然須拆除",
+      "僅可按原核發執照施工",
+      "本條並未一律停工",
+      "正確：符合事前合法狀態與審核條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 13 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2066",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2066,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "主管機關已選定市地重劃地區。欲邀土地所有權人參加重劃計畫前的座談，法定通知需讓地主先掌握哪一項？",
+    "options": [
+      "預計重劃平均負擔比率",
+      "各宗建地最終核發的建造執照",
+      "最後一次換發土地權狀日期",
+      "所有完工道路的養護紀錄"
+    ],
+    "answer": 0,
+    "solution": "第14條為使所有權人在座談前理解預計範圍與成本，要求書面列重劃區範圍、公共設施用地負擔、工程與經費等，其中含預計平均負擔比率。這是計畫前的概估資訊，不是完工或每宗建照資料。",
+    "explanation": "第14條為使所有權人在座談前理解預計範圍與成本，要求書面列重劃區範圍、公共設施用地負擔、工程與經費等，其中含預計平均負擔比率。這是計畫前的概估資訊，不是完工或每宗建照資料。",
+    "optionExplanations": [
+      "正確：法定座談通知包含此項",
+      "座談時建照並非已發",
+      "換狀是地籍整理後事項",
+      "道路養護屬完工後事項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 14 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2067",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2067,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "某重劃計畫執行確有困難，但重劃土地分配結果已公告期滿確定。此時能否用第17條的困難程序修訂重劃計畫圖？",
+    "options": [
+      "一定要先撤銷重劃，再沿用既有分配結果",
+      "不得以該程序修訂，分配結果已確定",
+      "仍可只修圖、不修文字",
+      "只須向地主寄明信片即可修訂"
+    ],
+    "answer": 1,
+    "solution": "第17條允許在重劃確有困難時依理由報核並公告通知，但以土地分配結果尚未公告期滿確定為界。題設已確定，條文明定不得再依這一程序撤銷、廢止或修訂重劃計畫書、圖。",
+    "explanation": "第17條允許在重劃確有困難時依理由報核並公告通知，但以土地分配結果尚未公告期滿確定為界。題設已確定，條文明定不得再依這一程序撤銷、廢止或修訂重劃計畫書、圖。",
+    "optionExplanations": [
+      "同條也排除確定後撤銷",
+      "正確：分配確定為禁止修訂的界線",
+      "條文同時限定書與圖",
+      "通知不能消除實體限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 17 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2068",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2068,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "重劃計畫書已核定公告滿30日，接續要編製各筆土地的現況清冊。主管機關應啟動什麼工作？",
+    "options": [
+      "等待所有建築拆除才准調查",
+      "先核發建造執照才開始現況測量",
+      "測量區域、設施用地及使用現況，並調查各宗使用",
+      "直接沿用原使用資料不得調查"
+    ],
+    "answer": 2,
+    "solution": "第19條要求核定公告滿三十日後立即進行重劃區範圍、設施用地與土地使用現況測量，另調查各宗土地現況編造清冊。法定工作不是只取舊地籍資料，也不須先滿足建照核發。",
+    "explanation": "第19條要求核定公告滿三十日後立即進行重劃區範圍、設施用地與土地使用現況測量，另調查各宗土地現況編造清冊。法定工作不是只取舊地籍資料，也不須先滿足建照核發。",
+    "optionExplanations": [
+      "全區拆除不是先行條件",
+      "建照核發不是現況測量前提",
+      "正確：符合時點與應作工作",
+      "法規明定實地測量及現況調查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 19 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2069",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2069,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "公辦重劃地價查估工作要分重劃前、後兩欄。重劃後的查估成果主要採哪一型式？",
+    "options": [
+      "逕採每宗重劃前公告現值，無須評議",
+      "以施工標案總價代替地價",
+      "由各土地所有人自行先確定買賣價",
+      "估計重劃後各路街路線價或區段價，再送地價評議"
+    ],
+    "answer": 3,
+    "solution": "第20條將重劃前逐宗查估與重劃後路線價或區段價區分。後者須參酌新街廓位置、地勢、道路寬度、公共設施及用途等影響，完成估價後送地價評議委員會評定，非直接套用重劃前現值。",
+    "explanation": "第20條將重劃前逐宗查估與重劃後路線價或區段價區分。後者須參酌新街廓位置、地勢、道路寬度、公共設施及用途等影響，完成估價後送地價評議委員會評定，非直接套用重劃前現值。",
+    "optionExplanations": [
+      "舊現值不能取代重劃後評定",
+      "工程造價不是法定估價成果",
+      "個人交易意向不能代替價格評定",
+      "正確：符合重劃後估價單位與評定程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 20 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2070",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2070,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "重劃後分回的臨街地面對6公尺寬道路，整條道路都參與重劃且非已開闢公有道路。只考正面道路的臨街地特別負擔，每側按等效路寬幾公尺計？",
+    "options": [
+      "1公尺",
+      "1.5公尺",
+      "2公尺",
+      "3公尺"
+    ],
+    "answer": 0,
+    "solution": "依第26條，面臨逾四公尺而未滿八公尺的道路，兩側各按其逾四公尺部分之一半負擔。六公尺適用此段，因此每一側的等效寬度為（6－4）÷2＝1公尺，題目尚未乘上沿街長度。",
+    "explanation": "依第26條，面臨逾四公尺而未滿八公尺的道路，兩側各按其逾四公尺部分之一半負擔。六公尺適用此段，因此每一側的等效寬度為（6－4）÷2＝1公尺，題目尚未乘上沿街長度。",
+    "optionExplanations": [
+      "正確：取超過四公尺部分再平分",
+      "誤用8公尺以上的四分之一",
+      "算的是兩側合計責任",
+      "誤平分全路寬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 26 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2071",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2071,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "一塊重劃分回基地是街角地，其側面道路18公尺寬，整條均參與重劃。只考側面臨街地特別負擔，應按幾公尺計？",
+    "options": [
+      "9公尺",
+      "2.25公尺",
+      "4.5公尺",
+      "5公尺"
+    ],
+    "answer": 1,
+    "solution": "第26條先以18公尺落入八公尺以上未滿二十公尺級距，按路寬四分之一得4.5公尺；但這是街角地的側面，還須依側面特別規則折半，故為18÷4÷2＝2.25公尺。",
+    "explanation": "第26條先以18公尺落入八公尺以上未滿二十公尺級距，按路寬四分之一得4.5公尺；但這是街角地的側面，還須依側面特別規則折半，故為18÷4÷2＝2.25公尺。",
+    "optionExplanations": [
+      "誤直接將整條路寬折半",
+      "正確：正確完成一般級距與側面折半",
+      "只算到正面的一般標準",
+      "五公尺是至少二十公尺道路的一般標準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 26 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2072",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2072,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "某片基地分配於重劃區內，其正面是一條已開闢的公有道路，路寬16公尺。僅就這一側要不要列臨街地特別負擔？",
+    "options": [
+      "計5公尺，因寬度超過8公尺",
+      "計8公尺，由側向基地分攤一半",
+      "不計，因為是已開闢之公有道路",
+      "計4公尺，完全不問道路是否已開闢"
+    ],
+    "answer": 2,
+    "solution": "依第27條第2項，面臨已開闢公有道路的臨街地不計此種特別負擔。應先檢查排除事由，再決定是否適用第26條各種路寬公式，不能只看16公尺就直接乘四分之一。",
+    "explanation": "依第27條第2項，面臨已開闢公有道路的臨街地不計此種特別負擔。應先檢查排除事由，再決定是否適用第26條各種路寬公式，不能只看16公尺就直接乘四分之一。",
+    "optionExplanations": [
+      "錯用路寬規則且忽略排除",
+      "沒有在此例平分全寬的規定",
+      "正確：已開闢且公有是明列排除事由",
+      "16÷4僅在可計情形才有意義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 27 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=27"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2073",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2073,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "重劃前已有既成巷道供公共通行，規劃判斷應保留，且同時屬建築法定空地。重劃分配要怎麼處理它？",
+    "options": [
+      "一律與道路用地合併，取消原空地",
+      "只保留原面積，應移往其他街廓",
+      "只能折價納抵費地，不維持原位置",
+      "照原位置、原面積分給原所有權人，該部分不計重劃負擔"
+    ],
+    "answer": 3,
+    "solution": "第28條將應保留的既成巷道或私設巷道原則視為增設巷道；如果兼具法定空地性質，另要求按原位置及面積分給原所有權人，且不計重劃負擔。題設的空地性質是改採例外的關鍵。",
+    "explanation": "第28條將應保留的既成巷道或私設巷道原則視為增設巷道；如果兼具法定空地性質，另要求按原位置及面積分給原所有權人，且不計重劃負擔。題設的空地性質是改採例外的關鍵。",
+    "optionExplanations": [
+      "未承認法定空地的例外",
+      "位置也須維持",
+      "不採強制折價或改配",
+      "正確：符合地點、面積及負擔安排"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 28 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2074",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2074,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "某重劃街廓的面積已達主管機關草擬的最小值，但草案最小深度仍低於該地都市計畫規定。草案可否如此定案？",
+    "options": [
+      "不得以面積符合為由降低法定深度",
+      "可以，面積達標就不再檢查形狀",
+      "可以，深度要求只在工程完工後適用",
+      "可一律改採鄰近街廓較小深度"
+    ],
+    "answer": 0,
+    "solution": "第30條容許主管機關在規劃設計中按街廓使用及分配需求定最小分配標準，但寬度、深度及面積均不能低於畸零地規則及都市計畫要求。達到面積一項，並不抵銷深度不足。",
+    "explanation": "第30條容許主管機關在規劃設計中按街廓使用及分配需求定最小分配標準，但寬度、深度及面積均不能低於畸零地規則及都市計畫要求。達到面積一項，並不抵銷深度不足。",
+    "optionExplanations": [
+      "正確：法定維度需各自滿足",
+      "面積不能抵換法定深度",
+      "標準在規劃分配時就要符合",
+      "鄰近街廓不能取代適用規定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 30 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=30"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2075",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2075,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "某地主有同一宗土地跨分配線。重劃後兩側應分配面積各180與105平方公尺，兩側適用之原街廓原路街線最小分配標準都為120平方公尺，無其他例外。如何分配？",
+    "options": [
+      "兩側都改領現金，不考慮合併",
+      "向180平方公尺的一側合併分配",
+      "兩側都各自配回",
+      "向105平方公尺的一側合併分配"
+    ],
+    "answer": 1,
+    "solution": "第31條第1項第3款先比較分配線兩側是否各達原街廓原路街線最小面積。180達120，105未達120，因此不能按各側單獨分配；按本款應向應分配面積較大的180平方公尺側合併。",
+    "explanation": "第31條第1項第3款先比較分配線兩側是否各達原街廓原路街線最小面積。180達120，105未達120，因此不能按各側單獨分配；按本款應向應分配面積較大的180平方公尺側合併。",
+    "optionExplanations": [
+      "本款在題設提供明確合併方式",
+      "正確：較小側未達門檻，合向較大側",
+      "須雙側均達門檻才分開",
+      "違反向較大側的方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 31 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2076",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2076,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "規劃已確認三筆未建築公有地均可依法指配，分屬本縣、重劃區所在的本鄉及國有，均無第33條排除因素。哪一筆優先提供？",
+    "options": [
+      "本鄉有土地",
+      "三者不分先後，依面積大小排序",
+      "本縣有土地",
+      "國有土地"
+    ],
+    "answer": 2,
+    "solution": "第32條列公有地的指配供應順序，先本直轄市或縣市有，再本鄉鎮有，再國有。題設三筆均具可供指配資格，因此直接按所有權層級排序，而非自行改用地價、面積或需求急迫程度。",
+    "explanation": "第32條列公有地的指配供應順序，先本直轄市或縣市有，再本鄉鎮有，再國有。題設三筆均具可供指配資格，因此直接按所有權層級排序，而非自行改用地價、面積或需求急迫程度。",
+    "optionExplanations": [
+      "本鄉有不是第一順位",
+      "條文明定先後順序",
+      "正確：本縣有是第一順位",
+      "國有順位在本鄉有之後"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 32 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2077",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2077,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "計畫書核定之前，一筆公有土地已報經核定、列管作社會住宅用地。辦理公辦重劃的公有土地指配時是否包含它？",
+    "options": [
+      "包含，所有公有土地一律提供",
+      "包含，只要尚未核發社宅建照",
+      "暫時包含，等社宅營運後才排除",
+      "不包含，屬明列排除項目"
+    ],
+    "answer": 3,
+    "solution": "第33條原則上容許符合條件的公有地參與指配，並列數項例外。核定重劃計畫前已報奉核定列管的社宅用地就是排除項，重點是計畫核定前的列管狀態，未要求社宅已發照或營運。",
+    "explanation": "第33條原則上容許符合條件的公有地參與指配，並列數項例外。核定重劃計畫前已報奉核定列管的社宅用地就是排除項，重點是計畫核定前的列管狀態，未要求社宅已發照或營運。",
+    "optionExplanations": [
+      "公有不是唯一判斷條件",
+      "建照狀態非本項要件",
+      "無需等到投入營運",
+      "正確：符合社宅用地法定排除條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 33 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2078",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2078,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "一筆非共同負擔的公共設施用地，重劃區公有地不足供指配；範圍內私有地主提出按原位置分配。主管機關能否強行用抵費地指配？",
+    "options": [
+      "不得強行指配",
+      "一定要強行指配，因公地不足",
+      "可逕把用地改為共同負擔",
+      "先強行指配，再要求私地主自行換地"
+    ],
+    "answer": 0,
+    "solution": "第34條雖允許公有地不足時考慮以抵費地等方式填補，但對範圍內私有地主主張原位置或原位次分配設有保護。題設已主張原位置，因此不得用抵費地強行指配，不能以公有地短缺排除此限制。",
+    "explanation": "第34條雖允許公有地不足時考慮以抵費地等方式填補，但對範圍內私有地主主張原位置或原位次分配設有保護。題設已主張原位置，因此不得用抵費地強行指配，不能以公有地短缺排除此限制。",
+    "optionExplanations": [
+      "正確：地主原位主張觸發禁強配規則",
+      "公地不足只是後續選項前提",
+      "共同負擔涉及其他法定程序",
+      "事後換地不能補救禁止強配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 34 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2079",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2079,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "公辦市地重劃分配結果公告期間，地主適時提出書面異議，經主管機關查處仍不服，權利不是分別共有改分單獨所有。下一步為何？",
+    "options": [
+      "由個別承辦人取代合議一次定案",
+      "採合議制調處；不成報上級主管機關裁決",
+      "逕以原結果在公告期滿確定",
+      "直接改由現場測量單位裁決"
+    ],
+    "answer": 1,
+    "solution": "第35條對公告期內書面異議提供查處後的處理路徑。查處後仍有異議者，應依第2條採合議制調處；調處不成，由主管機關整理處理意見和紀錄報上級裁決。題設已排除可不調處的特別情形。",
+    "explanation": "第35條對公告期內書面異議提供查處後的處理路徑。查處後仍有異議者，應依第2條採合議制調處；調處不成，由主管機關整理處理意見和紀錄報上級裁決。題設已排除可不調處的特別情形。",
+    "optionExplanations": [
+      "法定程序要求合議，而非一人核定",
+      "正確：是查處未解決後的兩級續行程序",
+      "有適時異議不適用無異議的確定規則",
+      "測量單位不是裁決機關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 35 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=35"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2080",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2080,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "土地重劃開工時已確定計畫書，但應補償的改良物所有人未領款，補償金亦未存入專戶。僅就第40條，重劃工程可否立即施工？",
+    "options": [
+      "可以，若先把現場移交承造人",
+      "不可，必須等每一所有人親自領款，不能專戶保管",
+      "不可，還須補償款已領取或存入專戶",
+      "可以，計畫書公告確定便足夠"
+    ],
+    "answer": 2,
+    "solution": "第40條把重劃工程施工與補償程序連結，施工前不只須計畫書公告確定，相關改良物或墳墓補償金還須已領取或存入專戶。未領取不一定永遠不能施工，但題設又未專戶保管，因此目前條件不足。",
+    "explanation": "第40條把重劃工程施工與補償程序連結，施工前不只須計畫書公告確定，相關改良物或墳墓補償金還須已領取或存入專戶。未領取不一定永遠不能施工，但題設又未專戶保管，因此目前條件不足。",
+    "optionExplanations": [
+      "施工移交不代替專戶程序",
+      "專戶保管是條文明列替代方式",
+      "正確：符合公告確定與補償兩道要件",
+      "漏掉補償狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 40 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2081",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2081,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "重劃分配清冊載面積320.00平方公尺，地籍測量為320.50平方公尺。依第42條，能否僅因差距微小，依「未達0.5平方公尺」辦地價款免繳？",
+    "options": [
+      "可以，0.5平方公尺以下均免",
+      "可以，不滿1平方公尺即免",
+      "連分配清冊也可保持320.00不更正",
+      "不能，差距恰等於0.50平方公尺，未落入門檻"
+    ],
+    "answer": 3,
+    "solution": "第42條要求照地籍測量結果釐正分配清冊，並對差距未達0.5平方公尺的地價款設得免處理規則。320.50－320.00＝0.50，等於門檻而非未達；清冊仍應依實測改正。",
+    "explanation": "第42條要求照地籍測量結果釐正分配清冊，並對差距未達0.5平方公尺的地價款設得免處理規則。320.50－320.00＝0.50，等於門檻而非未達；清冊仍應依實測改正。",
+    "optionExplanations": [
+      "把未達誤作以下",
+      "門檻是0.5而非1",
+      "地價款例外不等於免釐正清冊",
+      "正確：未達為嚴格小於，不含相等"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 42 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=42"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2082",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2082,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "重劃後的舊既成巷道已在都市計畫劃為可供建築土地，附近計畫道路已開闢可通行，舊巷不再有公眾通行必要。接下來依法如何處理？",
+    "options": [
+      "主管機關通知有關機關按重劃分配結果辦理公告廢止",
+      "新道路開通時舊巷立即自動廢止",
+      "地主逕關閉即可，無須任何公告",
+      "一律須等新建物拿到使用執照才可廢止"
+    ],
+    "answer": 0,
+    "solution": "第43條同時看都市計畫分區、鄰近計畫道路已開闢可供通行及舊巷不再需公共通行。符合題設後並非現場自動消失，應由主管機關通知有關機關依法按重劃分配結果完成公告廢止。",
+    "explanation": "第43條同時看都市計畫分區、鄰近計畫道路已開闢可供通行及舊巷不再需公共通行。符合題設後並非現場自動消失，應由主管機關通知有關機關依法按重劃分配結果完成公告廢止。",
+    "optionExplanations": [
+      "正確：有條件並須依法公告",
+      "道路開通只有部分要件",
+      "地主不能代替公告廢止",
+      "新建物使用執照非本條條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 43 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=43"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2083",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2083,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "公辦市地重劃分回土地有應繳差額地價，主管機關依法辦理權利變更登記並加註未繳清限制。註記仍在時，所有權移轉的法定例外是什麼？",
+    "options": [
+      "以交換名義與自有他地對調",
+      "繼承",
+      "贈與配偶",
+      "買賣給隔鄰地主"
+    ],
+    "answer": 1,
+    "solution": "第44條要求登記總簿載明未繳差額地價時的移轉限制，例外僅為繼承；繳清後則由主管機關立即通知登記機關註銷。在註記有效期間，即使是親屬間贈與或鄰地整併，也不能把交易視同繼承。",
+    "explanation": "第44條要求登記總簿載明未繳差額地價時的移轉限制，例外僅為繼承；繳清後則由主管機關立即通知登記機關註銷。在註記有效期間，即使是親屬間贈與或鄰地整併，也不能把交易視同繼承。",
+    "optionExplanations": [
+      "交換不在例外",
+      "正確：繼承是註記明列例外",
+      "配偶贈與仍是移轉而非繼承",
+      "買賣不在例外"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 44 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=44"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2084",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2084,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "一棟早已辦完第一次登記的建築，因市地重劃依法部分拆除，剩餘合法部分仍存在。相關登記何者合宜？",
+    "options": [
+      "只更新稅籍不須處理地籍登記",
+      "只能等屋主出售後才可換狀",
+      "由主管機關列冊送登記機關按情形辦標示變更",
+      "部分拆除就一律將整棟全數消滅登記"
+    ],
+    "answer": 2,
+    "solution": "第45條明列已第一次登記建築因重劃全部或部分拆除時，主管機關列冊送登記機關逕作消滅或標示變更登記。題設仍有建築部分存在，應按現況辦標示變更，不以出售為前提。",
+    "explanation": "第45條明列已第一次登記建築因重劃全部或部分拆除時，主管機關列冊送登記機關逕作消滅或標示變更登記。題設仍有建築部分存在，應按現況辦標示變更，不以出售為前提。",
+    "optionExplanations": [
+      "稅籍不能代替本條建物登記",
+      "主管機關應安排登記及換狀通知",
+      "正確：符合部分拆除有存續標的之處理",
+      "未全部拆除不應一律作整棟消滅"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 45 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=45"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2085",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2085,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "某地由中央主管機關辦理公辦市地重劃。只考由重劃取得的抵費地，其所有權登記及管理機關如何？",
+    "options": [
+      "登記當地市有，由原地主共同管理",
+      "登記國有，由公設的使用人直接管理",
+      "一律登記當地市有並由國有財產管理機關管理",
+      "登記國有，由中央主管機關管理"
+    ],
+    "answer": 3,
+    "solution": "第50條原則把重劃取得的公共設施用地與抵費地登記為當地直轄市或縣市有，但中央主管機關辦理時，抵費地另登記為國有並由中央主管機關管理。題設不考公共設施用地的不同安排。",
+    "explanation": "第50條原則把重劃取得的公共設施用地與抵費地登記為當地直轄市或縣市有，但中央主管機關辦理時，抵費地另登記為國有並由中央主管機關管理。題設不考公共設施用地的不同安排。",
+    "optionExplanations": [
+      "誤用地方原則且管理主體錯誤",
+      "使用人不是法定抵費地管理機關",
+      "忽略中央辦理抵費地的特則",
+      "正確：中央辦理時抵費地的特別規則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 50 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=50"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2086",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2086,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "地籍測量後，地主應分配280平方公尺，實際交付283平方公尺；評定重劃後地價每平方公尺6萬元，無其他例外。差額地價如何？",
+    "options": [
+      "地主應繳18萬元",
+      "主管機關應補償地主18萬元",
+      "地主應繳1680萬元",
+      "地主不須處理差額，因已交付"
+    ],
+    "answer": 0,
+    "solution": "第52條將實配多於應配的部分按評定重劃後地價計，通知地主限期繳納。題例超配3平方公尺，3×60,000＝180,000元，主管機關應在重劃土地接管後三十日內通知，計價不是按全宗應分配面積。",
+    "explanation": "第52條將實配多於應配的部分按評定重劃後地價計，通知地主限期繳納。題例超配3平方公尺，3×60,000＝180,000元，主管機關應在重劃土地接管後三十日內通知，計價不是按全宗應分配面積。",
+    "optionExplanations": [
+      "正確：以超配差乘評定後地價，且方向為繳納",
+      "地主不是短配",
+      "把全宗面積當成差額面積",
+      "交接後仍有差額清償程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 52 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=52"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2087",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2087,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "市地重劃出售抵費地共收入3,200萬元，先抵重劃總費用後剩800萬元。依第56條應如何使用盈餘？",
+    "options": [
+      "1,600萬由實施平均地權基金支應，不計實際盈餘",
+      "400萬撥實施平均地權基金，400萬用於該區公共設施建設、管理、維護",
+      "800萬全部退給地主",
+      "800萬全部納入主管機關一般公務預算"
+    ],
+    "answer": 1,
+    "solution": "第56條將出售抵費地收入優先用於抵付重劃總費用。題設剩下800萬元才是分配基礎，兩半各為400萬元，一半撥基金，另一半供該重劃區公共設施建設、管理及維護。",
+    "explanation": "第56條將出售抵費地收入優先用於抵付重劃總費用。題設剩下800萬元才是分配基礎，兩半各為400萬元，一半撥基金，另一半供該重劃區公共設施建設、管理及維護。",
+    "optionExplanations": [
+      "把收入總額與盈餘混為一談",
+      "正確：以盈餘均分並符合法定用途",
+      "法定盈餘未規定全數退地主",
+      "不是一般公務預算任意支用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 56 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=56"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2088",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2088,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "一個市地重劃區已完成結算並公告。重劃報告及有關圖冊的法定備查安排為何？",
+    "options": [
+      "從第一戶新建物使用時起一年內交地政機關",
+      "只需完成結算公告，毋須重劃報告",
+      "結算後六個月內撰寫報告並層報中央主管機關備查",
+      "自計畫書公告後六個月內交當地公所核定"
+    ],
+    "answer": 2,
+    "solution": "第57條規定報告在市地重劃完成結算後六個月內編寫，連同有關圖冊按行政層級報中央主管機關備查。這與第55條帳務結算公告的期限與起點不同，不得只做帳務公告就視為完成報告義務。",
+    "explanation": "第57條規定報告在市地重劃完成結算後六個月內編寫，連同有關圖冊按行政層級報中央主管機關備查。這與第55條帳務結算公告的期限與起點不同，不得只做帳務公告就視為完成報告義務。",
+    "optionExplanations": [
+      "建築啟用與結算報告期限無關",
+      "結算公告與撰寫報告是不同工作",
+      "正確：期限、起點及備查機關均正確",
+      "計畫公告不是報告起點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 57 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=57"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2089",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2089,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公辦市地重劃與建築基地",
+    "question": "公辦市地重劃的土地分配結果曾被地主在公告期間以書面提出異議，嗣經合議調處成立。要核對重劃負擔總費用證明書的對象，以何日為準？",
+    "options": [
+      "一律以公告期滿之日",
+      "第一次異議收文之日",
+      "地籍測量現場埋界之日",
+      "調處成立之日"
+    ],
+    "answer": 3,
+    "solution": "第36條的一般規則以公告期滿日登記簿所載土地所有權人為準；但依法對分配結果提出異議時，另改以調處或裁決成立日為準。題例是調處成立，因此不能仍以一般公告期滿日核定對象。",
+    "explanation": "第36條的一般規則以公告期滿日登記簿所載土地所有權人為準；但依法對分配結果提出異議時，另改以調處或裁決成立日為準。題例是調處成立，因此不能仍以一般公告期滿日核定對象。",
+    "optionExplanations": [
+      "一般原則不及於題設例外",
+      "異議收文並非成立",
+      "界標作業與證明書對象判定不同",
+      "正確：是有異議且調處成立的特定時點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《市地重劃實施辦法》111 年 9 月 1 日修正發布版本（第 60 條：自發布日施行），核對至 2026-12-11；係公辦重劃練習，不替代個案認定。",
+    "explanationSources": [
+      {
+        "title": "市地重劃實施辦法第 36 條（民國 111/09/01 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060011&flno=36"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1763",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1763,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "儲水容器的靜力模型",
+    "question": "理想矩形教具水槽中，一段高 1.8 m、寬 2 m 的垂直側壁，水面恰齊側壁頂緣。採水單位重 10 kN/m³，忽略動水效應，側壁水平合力大小為何？",
+    "options": [
+      "36.0 kN",
+      "32.4 kN",
+      "64.8 kN",
+      "18.0 kN"
+    ],
+    "answer": 1,
+    "solution": "側壁壓力從水面零線性增加至底部 18 kPa。三角載重的深度方向平均壓力為 9 kPa，乘受壓側壁面積 3.6 m² 得 32.4 kN。這不包含任何活動液體的額外荷載。",
+    "explanation": "側壁壓力從水面零線性增加至底部 18 kPa。三角載重的深度方向平均壓力為 9 kPa，乘受壓側壁面積 3.6 m² 得 32.4 kN。這不包含任何活動液體的額外荷載。",
+    "optionExplanations": [
+      "未同時採用正確受壓面積和平均壓力。",
+      "正確：使用隨深度增加的平均水壓。",
+      "把最大底部水壓當成整面均一壓力。",
+      "這是底部壓力的數值，不是合力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1764",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1764,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "儲水容器的靜力模型",
+    "question": "一塊浸在儲水槽內的小型水平浮盤，以約束保持位置不變。平面面積 0.30 m²，浸沒等厚 0.20 m，忽略導桿阻力；水單位重 10 kN/m³。淨向上水作用為何？",
+    "options": [
+      "0.60 kN",
+      "1.50 kN",
+      "3.00 kN",
+      "0 kN"
+    ],
+    "answer": 0,
+    "solution": "浸沒體積為 0.30×0.20=0.06 m³，因此水提供向上作用 10×0.06=0.60 kN。亦可將底面與頂面壓力差 10×0.20 kPa 乘面積得到同一結果；約束作用或浮盤本身重量需另加。",
+    "explanation": "浸沒體積為 0.30×0.20=0.06 m³，因此水提供向上作用 10×0.06=0.60 kN。亦可將底面與頂面壓力差 10×0.20 kPa 乘面積得到同一結果；約束作用或浮盤本身重量需另加。",
+    "optionExplanations": [
+      "正確：取排水體積乘水的單位重。",
+      "用面積除以厚度，無法得到浸沒體積。",
+      "只取水單位重乘面積，漏掉浸沒厚度。",
+      "頂底深度不同，兩面壓力不會完全抵消。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1765",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1765,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "儲水容器的靜力模型",
+    "question": "透明分層教具槽上層液厚 0.30 m、單位重 8 kN/m³；下層液厚 0.70 m、單位重 10 kN/m³。兩液不互混、自由表面開放，問槽底的靜水表壓。",
+    "options": [
+      "10.0 kPa",
+      "7.0 kPa",
+      "18.0 kPa",
+      "9.4 kPa"
+    ],
+    "answer": 3,
+    "solution": "槽底表壓是各液層垂直厚度乘各自單位重後相加。上層提供 8×0.30=2.4 kPa，下層再增 10×0.70=7.0 kPa，合計 9.4 kPa；不需要把大氣壓加到表壓。",
+    "explanation": "槽底表壓是各液層垂直厚度乘各自單位重後相加。上層提供 8×0.30=2.4 kPa，下層再增 10×0.70=7.0 kPa，合計 9.4 kPa；不需要把大氣壓加到表壓。",
+    "optionExplanations": [
+      "把全深都視為單位重 10 kN/m³。",
+      "只有下層造成的壓力增量，漏了上層。",
+      "直接加兩個單位重，沒有乘以各層厚度。",
+      "正確：不同單位重各乘本層厚度，再合成壓力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1766",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1766,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "儲水容器的靜力模型",
+    "question": "理想化樑高座標 z 自教具側壁底面量起。原水深 1 m，後來增至 1.5 m；壁寬相同，無溢流且採靜水狀態。對側壁底緣的外力矩比值（新：舊）是多少？",
+    "options": [
+      "1.50",
+      "4.50",
+      "3.375",
+      "2.25"
+    ],
+    "answer": 2,
+    "solution": "側壁靜水合力與水深平方成正比，而其相對底緣力臂是水深三分之一，故底緣外矩隨深度三次方增加。理想模型的比值為 (1.5/1)³=3.375；此比值不是槽壁強度比。",
+    "explanation": "側壁靜水合力與水深平方成正比，而其相對底緣力臂是水深三分之一，故底緣外矩隨深度三次方增加。理想模型的比值為 (1.5/1)³=3.375；此比值不是槽壁強度比。",
+    "optionExplanations": [
+      "只算水深或力臂的比值。",
+      "沒有按三角壓力隨深度變化推導。",
+      "正確：合力增幅還要乘同時增長的力臂。",
+      "只算到了合力增幅，漏掉力臂變長。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1767",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1767,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "儲水容器的靜力模型",
+    "question": "兩組常密度水的教具水槽，槽底標高及水平底面面積相同，液面同高；一槽上方往外擴成寬口，另一槽上窄。只問底板上承受的靜水壓力合力。何者正確？",
+    "options": [
+      "兩槽底板水力均為零，側壁承受全部水重",
+      "兩者相同，為水單位重乘液深與底面積",
+      "寬口槽的底板力必大，因槽水總重較大",
+      "窄口槽的每點底壓較大，因體積較小"
+    ],
+    "answer": 1,
+    "solution": "同一高程、同一液體且液面同高，底面靜水壓力皆為單位重乘垂直液深；底面積相同，所以底板合力相同。不同總水重還可由斜側壁反力的垂直分量平衡。",
+    "explanation": "同一高程、同一液體且液面同高，底面靜水壓力皆為單位重乘垂直液深；底面積相同，所以底板合力相同。不同總水重還可由斜側壁反力的垂直分量平衡。",
+    "optionExplanations": [
+      "有正深度的水平底面承受正壓力。",
+      "正確：底面水壓看液深，不直接看槽內總水重。",
+      "忽略斜側壁可有垂直支承分量。",
+      "體積不改變指定位置至自由水面的高差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1768",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1768,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "儲水容器的靜力模型",
+    "question": "水槽壁的兩支側向壓力計在同一高程，分別朝向槽內東壁與西壁。靜止、水密度均勻且無其他加壓時，關於讀值與主體受力方向何者正確？",
+    "options": [
+      "壓力大小相同；液體對相對兩側壁的法向作用方向相反",
+      "壓力讀值在相反壁一個為正一個為負",
+      "方向由水流往哪邊決定，本題靜止所以都無力",
+      "東西方向的壓力只取決於兩面側壁面積"
+    ],
+    "answer": 0,
+    "solution": "靜水壓力是隨垂直深度變化的量，同高程壓力大小相同。液體對容器壁的力垂直於各壁且推向壁外，所以相對兩面壁上的力方向相反，這不代表壓力計必讀出負壓。",
+    "explanation": "靜水壓力是隨垂直深度變化的量，同高程壓力大小相同。液體對容器壁的力垂直於各壁且推向壁外，所以相對兩面壁上的力方向相反，這不代表壓力計必讀出負壓。",
+    "optionExplanations": [
+      "正確：區分壓力大小與表面作用力向量。",
+      "反向的是側壁受力方向，不是相對同一壓力基準的大小。",
+      "靜水不流動仍會施加法向壓力。",
+      "面積影響區域合力，並非同深度的局部壓力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1769",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1769,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "儲水容器的靜力模型",
+    "question": "小型水槽側壁被隔板分成兩個靜水區，隔板兩側都是水。左液面在隔板底緣以上 1.4 m，右側以上 0.9 m。若關注底緣同一水平點，採水單位重 10 kN/m³，兩側淨壓力為何？",
+    "options": [
+      "5 kPa，推向左",
+      "零，因兩側都是水",
+      "5 kPa，推向右",
+      "23 kPa，推向右"
+    ],
+    "answer": 2,
+    "solution": "同一底緣深度相對於兩側液面分別為 1.4 及 0.9 m，因此左側 14 kPa 向右、右側 9 kPa 向左。兩作用相反，淨壓力為 5 kPa 向右；沿整高的壓差尚需另分區討論。",
+    "explanation": "同一底緣深度相對於兩側液面分別為 1.4 及 0.9 m，因此左側 14 kPa 向右、右側 9 kPa 向左。兩作用相反，淨壓力為 5 kPa 向右；沿整高的壓差尚需另分區討論。",
+    "optionExplanations": [
+      "壓力較大的是左側，合向指右。",
+      "同液體的密度相同，但是兩個液面高度不等。",
+      "正確：在同一點用相反方向的壓力相減。",
+      "壓力方向相反，不應相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1770",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1770,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "儲水容器的靜力模型",
+    "question": "水中一個小孔的量測正常，兩個感測器卻分別輸出表壓與絕對壓。水面開放，當地大氣壓 100 kPa；同深位置的表壓是 12 kPa。依此，絕對壓是多少？",
+    "options": [
+      "88 kPa",
+      "12 kPa",
+      "100 kPa",
+      "112 kPa"
+    ],
+    "answer": 3,
+    "solution": "表壓從周圍大氣壓開始計，而絕對壓從真空零壓開始計。水面開放且當地大氣壓為 100 kPa，同一測點的絕對壓應為 100+12=112 kPa。判讀前要確認感測器的零點定義。",
+    "explanation": "表壓從周圍大氣壓開始計，而絕對壓從真空零壓開始計。水面開放且當地大氣壓為 100 kPa，同一測點的絕對壓應為 100+12=112 kPa。判讀前要確認感測器的零點定義。",
+    "optionExplanations": [
+      "正表壓表示高於大氣，不應相減。",
+      "這仍然是從當地大氣壓起算的讀值。",
+      "這只是水面的大氣壓，不包括該深處水壓。",
+      "正確：把大氣壓基準加到表壓上。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1771",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1771,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "自由液面與動水分量",
+    "question": "同一儲水槽晃動教具的等效模型由一個隨槽壁快速運動的質點與一個透過彈簧在容器內運動的質點組成。哪一個較適合代表自由水面波動的主要等效分量？",
+    "options": [
+      "透過彈簧的晃動分量",
+      "固定隨壁運動的質點，彈簧質點代表水槽本體",
+      "只看儲水槽外殼自重即可",
+      "兩個質點都必須以槽壁相同運動表示"
+    ],
+    "answer": 0,
+    "solution": "典型等效模型把與容器運動耦合較緊的液體慣性部分和自由表面的晃動部分分開；後者以有相對運動的彈簧質點表達。兩者是分析上的等效表示，不是把水分成永久互不混合的兩層。",
+    "explanation": "典型等效模型把與容器運動耦合較緊的液體慣性部分和自由表面的晃動部分分開；後者以有相對運動的彈簧質點表達。兩者是分析上的等效表示，不是把水分成永久互不混合的兩層。",
+    "optionExplanations": [
+      "正確：彈性耦合質點可以相對容器作動。",
+      "固定質點較貼近隨容器運動的慣性型態。",
+      "外殼重量不代表自由液面的動力現象。",
+      "強制同動會消去所要表示的晃動自由度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1772",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1772,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "自由液面與動水分量",
+    "question": "教具報告已提供同一時刻的水平動水力分量：隨壁慣性分量向東 26 kN、自由液面晃動分量向西 11 kN，空槽壁本體慣性另向東 5 kN。三者同一參考方向下的淨力為何？",
+    "options": [
+      "42 kN 向東",
+      "15 kN 向東",
+      "20 kN 向西",
+      "20 kN 向東"
+    ],
+    "answer": 3,
+    "solution": "同一時刻的作用可直接用帶符號數值合成。取東正，26−11+5=20 kN，故淨向東。若資料給的是各分量各自發生的峰值，就不能預設它們在同一時刻。",
+    "explanation": "同一時刻的作用可直接用帶符號數值合成。取東正，26−11+5=20 kN，故淨向東。若資料給的是各分量各自發生的峰值，就不能預設它們在同一時刻。",
+    "optionExplanations": [
+      "把西向動水力的絕對值也當東向。",
+      "少加單獨列出的槽體慣性。",
+      "大小對，卻把所選座標的正方向讀反。",
+      "正確：合成三個同時力，並保留西向負號。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1773",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1773,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "自由液面與動水分量",
+    "question": "題設採等效質量與該模態指定加速度相乘。慣性型質量 2.0 t、加速度 0.8 m/s²；晃動型質量 1.6 t、加速度 0.25 m/s²。只問兩模態各自的水平力峰值，不問組合值，依序為何？",
+    "options": [
+      "2.88、0.90 kN",
+      "1.60、0.40 kN",
+      "1.60、1.28 kN",
+      "0.50、0.40 kN"
+    ],
+    "answer": 1,
+    "solution": "兩質量分別使用自己的模態加速度，因此峰值分別為 2.0×0.8=1.60 kN，以及 1.6×0.25=0.40 kN。公噸乘 m/s² 數字對應 kN；兩峰值是否同時發生則未給。",
+    "explanation": "兩質量分別使用自己的模態加速度，因此峰值分別為 2.0×0.8=1.60 kN，以及 1.6×0.25=0.40 kN。公噸乘 m/s² 數字對應 kN；兩峰值是否同時發生則未給。",
+    "optionExplanations": [
+      "每一分量都誤用兩等效質量的總和。",
+      "正確：各質量乘所屬分量的加速度。",
+      "晃動分量誤用了慣性型的 0.8 m/s²。",
+      "慣性分量誤用了晃動型的 0.25 m/s²。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1774",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1774,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "自由液面與動水分量",
+    "question": "水槽教具的晃動量測主波峰連續出現在 1.0、3.4、5.8 秒。忽略其他模態，只依紀錄估計主晃動頻率應是多少？",
+    "options": [
+      "約 0.208 Hz",
+      "約 1.2 Hz",
+      "約 0.417 Hz",
+      "2.4 Hz"
+    ],
+    "answer": 2,
+    "solution": "相鄰同相波峰間隔為 2.4 秒，第二和第三波峰也給相同間隔。振動頻率是每秒循環數，即週期倒數 1/2.4≈0.417 Hz，而不是把週期的秒數直接寫成頻率。",
+    "explanation": "相鄰同相波峰間隔為 2.4 秒，第二和第三波峰也給相同間隔。振動頻率是每秒循環數，即週期倒數 1/2.4≈0.417 Hz，而不是把週期的秒數直接寫成頻率。",
+    "optionExplanations": [
+      "用兩週期時間 4.8 秒直接作一週期。",
+      "混用了半週期的時間數值和頻率單位。",
+      "正確：先求連續峰間的週期，再取倒數。",
+      "這是週期 2.4 秒的數字。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1775",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1775,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "自由液面與動水分量",
+    "question": "理想晃動彈簧質點模型的等效質量保持不變。若擬合的新等效側向剛度是舊值的 1/4，單自由度無阻尼自然週期變為多少？",
+    "options": [
+      "1/2 倍",
+      "4 倍",
+      "1/4 倍",
+      "2 倍"
+    ],
+    "answer": 3,
+    "solution": "由 T=2π√(m/k) 可知，質量相同時週期與剛度平方根成反比。新模型剛度為四分之一，因此週期比是 √4=2。這是在已給等效參數下比較，不是在宣稱改某項實物尺寸就得到此剛度比。",
+    "explanation": "由 T=2π√(m/k) 可知，質量相同時週期與剛度平方根成反比。新模型剛度為四分之一，因此週期比是 √4=2。這是在已給等效參數下比較，不是在宣稱改某項實物尺寸就得到此剛度比。",
+    "optionExplanations": [
+      "這是頻率的比值，不是週期。",
+      "將週期錯當成與剛度的一次方成反比。",
+      "直接抄剛度比，未做動力關係換算。",
+      "正確：正確使用週期對剛度的平方根反比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1776",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1776,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "自由液面與動水分量",
+    "question": "練習假定兩個互不關聯的水平響應峰值 12、5 kN，明示本題用平方和開根號法估計組合響應。場內觀測另有同時值 +7、−2 kN。依題分別得到「峰值組合估計、該瞬間合力」為何？",
+    "options": [
+      "7、+13 kN",
+      "13、+5 kN",
+      "17、+5 kN",
+      "13、+9 kN"
+    ],
+    "answer": 1,
+    "solution": "題設的統計式組合估計為 √(12²+5²)=13 kN；同一時刻的實測分量則應保留正負號，合成 +7−2=+5 kN。兩種數值對應不同資料，不能拿組合峰值當單一時刻的讀數。",
+    "explanation": "題設的統計式組合估計為 √(12²+5²)=13 kN；同一時刻的實測分量則應保留正負號，合成 +7−2=+5 kN。兩種數值對應不同資料，不能拿組合峰值當單一時刻的讀數。",
+    "optionExplanations": [
+      "將峰值差與瞬間結果互相混用。",
+      "正確：按給定規則分開處理峰值與瞬時資料。",
+      "對峰值用了絕對值直接相加，而非指定方法。",
+      "瞬時的 −2 應抵消 +7 的一部分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1777",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1777,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "自由液面與動水分量",
+    "question": "兩樣水槽教具外殼位置相同且重量相等。甲封蓋下方保有自由液面，乙在理想模型中完全充滿不可壓液體，槽不變形、沒有任何氣袋。只針對「自由液面波」而言，哪一項正確？",
+    "options": [
+      "兩者殼重相同，所以流體模式必相同",
+      "甲只要有封蓋，就不可能有自由液面",
+      "甲可出現自由液面晃動；不應把同樣的自由表面模式直接套到乙",
+      "乙沒有自由表面，所以液體也不提供任何慣性作用"
+    ],
+    "answer": 2,
+    "solution": "自由表面波需要液氣界面可變形。甲即使有封蓋，蓋下尚有液氣界面；乙以完全充滿且剛槽為假設，無此表面波自由度，但其中液體仍有慣性，兩者不能混為一談。",
+    "explanation": "自由表面波需要液氣界面可變形。甲即使有封蓋，蓋下尚有液氣界面；乙以完全充滿且剛槽為假設，無此表面波自由度，但其中液體仍有慣性，兩者不能混為一談。",
+    "optionExplanations": [
+      "殼重相同不能決定液體的邊界與自由度。",
+      "未貼住水面的封蓋不會自動消除液氣界面。",
+      "正確：辨認液氣界面是否存在，而非只看封蓋。",
+      "沒有自由面波不等於同動液體沒有慣性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1778",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1778,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "自由液面與動水分量",
+    "question": "題設教具液面在同一瞬間的左、右相對高差分別為左端 +34 mm、右端 −26 mm，槽底保持水平。有人要以兩端算術平均代表這一瞬間的最大液面變化，何者正確？",
+    "options": [
+      "平均是 +4 mm，但兩測點中最大上升是 +34 mm",
+      "平均是 +30 mm，最大上升是 +4 mm",
+      "平均為零，因此兩點液面都處於初始高度",
+      "平均是 +4 mm，所以各點都只上升 4 mm"
+    ],
+    "answer": 0,
+    "solution": "保留讀值的正負可求兩端平均 (34−26)/2=+4 mm。這是描述兩端均值，不是局部極值；在有量測的兩點中，左端上升 34 mm 才是最大的上升，槽內其他點仍需另查。",
+    "explanation": "保留讀值的正負可求兩端平均 (34−26)/2=+4 mm。這是描述兩端均值，不是局部極值；在有量測的兩點中，左端上升 34 mm 才是最大的上升，槽內其他點仍需另查。",
+    "optionExplanations": [
+      "正確：區分帶符號平均與測點中的上升極值。",
+      "把一升一降的大小平均，混淆均值與極值。",
+      "兩值大小並不等，也不能由均值倒推每點。",
+      "平均接近零不表示兩側都接近平均。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1779",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1779,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "水槽荷載路徑與試驗判讀",
+    "question": "槽頂下緣有局部下凸肋。測點 A 的初始水面淨距 170 mm、局部水峰上升 140 mm；測點 B 的淨距 95 mm、水峰上升 110 mm。假定各自最高值是在對應位置量得。何者最符合證據？",
+    "options": [
+      "兩點都有至少 30 mm 的剩餘間隙",
+      "B 存在觸及風險，即使 A 的水峰上升量較大",
+      "A 與 B 都不必看局部淨距，只比較哪個波高較大",
+      "A 因上升量最大必先碰到"
+    ],
+    "answer": 1,
+    "solution": "A 的波峰仍低於局部最低障礙 170−140=30 mm；B 的預測幾何餘隙則為 95−110=−15 mm。B 會達到接觸條件，不能只用最大波高位置判斷；接觸後未必真能再向上穿過結構 15 mm。",
+    "explanation": "A 的波峰仍低於局部最低障礙 170−140=30 mm；B 的預測幾何餘隙則為 95−110=−15 mm。B 會達到接觸條件，不能只用最大波高位置判斷；接觸後未必真能再向上穿過結構 15 mm。",
+    "optionExplanations": [
+      "A 尚有 30 mm，不代表 B 也未達接觸條件。",
+      "正確：用各處局部淨距與各自水面變化對照。",
+      "兩處障礙標高不同，不只看波高。",
+      "A 有更大的上升，但其可用淨距也更大。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1780",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1780,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "水槽荷載路徑與試驗判讀",
+    "question": "在示範槽裡，已知某液面波輕觸固定蓋板。有人想把開敞槽計得的自由液面變位當成蓋板衝擊壓力，不新增任何資料。何者恰當？",
+    "options": [
+      "觸及蓋板後只需算原有靜水深度，其他效應都必為零",
+      "只要液面有振盪，蓋板必定持續承受最大壓力",
+      "位移可指出接觸條件，但不能直接當作壓力，需有相應模型或量測",
+      "把位移的毫米數直接當成 kPa"
+    ],
+    "answer": 2,
+    "solution": "開敞槽變位能用來核對液面是否達到頂部幾何限制，卻不包含接觸時的時間特性、壓力分布與水體運動。實際衝擊壓力與位移又是不同物理量，不可在沒有額外關係時互相替代。",
+    "explanation": "開敞槽變位能用來核對液面是否達到頂部幾何限制，卻不包含接觸時的時間特性、壓力分布與水體運動。實際衝擊壓力與位移又是不同物理量，不可在沒有額外關係時互相替代。",
+    "optionExplanations": [
+      "接觸可有動力效應，不只既有靜水載重。",
+      "短暫觸及不等於壓力常時維持峰值。",
+      "正確：分清接觸判斷與接觸力評估。",
+      "長度和壓力的量綱不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1781",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1781,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "水槽荷載路徑與試驗判讀",
+    "question": "練習只算某一時刻的槽台底部外力矩。槽壁水平動力 16 kN 向東、作用線高 1.8 m；水槽另一等效分量同時向西 7 kN、高 2.4 m。以向東力造成的底矩方向為正，底矩合計多少？",
+    "options": [
+      "+45.6 kN·m",
+      "+16.2 kN·m",
+      "−12.0 kN·m",
+      "+12.0 kN·m"
+    ],
+    "answer": 3,
+    "solution": "兩個水平力的參考點相同，分別依自己的作用高取矩；正向 16×1.8=28.8 kN·m，反向 7×2.4=16.8 kN·m，抵消後為 +12.0 kN·m。淨水平力與淨外力矩不能用同一個任意高度互換。",
+    "explanation": "兩個水平力的參考點相同，分別依自己的作用高取矩；正向 16×1.8=28.8 kN·m，反向 7×2.4=16.8 kN·m，抵消後為 +12.0 kN·m。淨水平力與淨外力矩不能用同一個任意高度互換。",
+    "optionExplanations": [
+      "把兩個相反的彎矩都加為正向。",
+      "先把兩力相減，再用單一的 1.8 m 取矩，失去不同高度資訊。",
+      "大小正確，取矩的正負方向弄反。",
+      "正確：各力乘各自力臂後保留荷載的方向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1782",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1782,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "水槽荷載路徑與試驗判讀",
+    "question": "某理想水槽平台的兩側向上支承線間距 2.0 m，原來各反力 30 kN。示範再加一個 18 kN·m 的純外力偶，且明知兩處仍接觸，不改變豎向總力。兩反力的大小變為何？",
+    "options": [
+      "39 與 21 kN",
+      "48 與 12 kN",
+      "39 與 39 kN",
+      "21 與 21 kN"
+    ],
+    "answer": 0,
+    "solution": "附加純力偶不增加垂直合力，因此一側增加多少，另一側就減少多少。兩項等大反向反力增量以 2.0 m 為完整作用線間距，所需增量是 18/2.0=9 kN；疊加到兩個 30 kN。",
+    "explanation": "附加純力偶不增加垂直合力，因此一側增加多少，另一側就減少多少。兩項等大反向反力增量以 2.0 m 為完整作用線間距，所需增量是 18/2.0=9 kN；疊加到兩個 30 kN。",
+    "optionExplanations": [
+      "正確：反力增減互補，合力不變且形成需要的力偶。",
+      "反力變化取了整個矩數值，沒有除以力臂。",
+      "兩側同時增加會改變豎向合力。",
+      "兩側同時減少也無法用代數和維持原總力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1783",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1783,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "水槽荷載路徑與試驗判讀",
+    "question": "搖台測試比較兩個有自由水面的樣品，甲液位量尺固定在試件側壁，乙影像尺度固定在試驗室地面。若想公平比較液面相對槽壁的高度變化，應怎麼處理？",
+    "options": [
+      "把兩次液位讀值相加，平均後可消除任何參考差",
+      "只比较兩次最大的單幀讀值就一定不受基準影響",
+      "把乙的液面與槽壁運動換算到同一組槽壁基準，再比較",
+      "兩支儀器的長度單位相同即可直接比較"
+    ],
+    "answer": 2,
+    "solution": "兩種量測可能對同一地面運動給出不同讀值，因為量尺所在基準一個隨槽壁、一個不隨槽壁。先把水面和槽壁的運動放到同一參考與時間軸，才能取出要比較的相對高度。",
+    "explanation": "兩種量測可能對同一地面運動給出不同讀值，因為量尺所在基準一個隨槽壁、一個不隨槽壁。先把水面和槽壁的運動放到同一參考與時間軸，才能取出要比較的相對高度。",
+    "optionExplanations": [
+      "不同試件和基準的數值不能靠平均消除物理差異。",
+      "從峰值發生時刻也未必能重建槽壁相對運動。",
+      "正確：先統一基準，再由水面與槽壁的量測求相對值。",
+      "同一單位不代表量測原點及參考系相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1784",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1784,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "水槽荷載路徑與試驗判讀",
+    "question": "一個矩形槽內依題設裝上有開孔的薄隔板。只知靜止很久後兩側水位齊平，尚未做動態試驗。可否因此把動態模型看作隔板無作用？",
+    "options": [
+      "可以；靜水水位相同就是零流阻的證明",
+      "不可；只要有隔板便永遠代表兩槽完全分開",
+      "可以；同水位表示兩側水質量和速度時程必相同",
+      "不可；靜態可逐漸均衡，晃動時仍可能有流動阻力與相位差"
+    ],
+    "answer": 3,
+    "solution": "開孔讓靜態兩側的液面逐漸等高，不等於運動時水流可快速無阻地通過。是否形成顯著動力耦合，須辨識孔口與晃動條件，不能拿長時間靜水平衡直接取代時變反應。",
+    "explanation": "開孔讓靜態兩側的液面逐漸等高，不等於運動時水流可快速無阻地通過。是否形成顯著動力耦合，須辨識孔口與晃動條件，不能拿長時間靜水平衡直接取代時變反應。",
+    "optionExplanations": [
+      "最終同水位無法辨認流阻有多大。",
+      "孔口仍可允許液體互通，不能先當成完全分隔。",
+      "即使同水位，兩側幾何與時變速度仍可不同。",
+      "正確：同時保留孔口可通與短時流動受阻兩個可能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1785",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1785,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "水槽荷載路徑與試驗判讀",
+    "question": "示範槽用一座獨立置於台面的支架，管線另固定於旁邊框架。兩組在同一次響應中不同步。若只記錄槽與支架的水平作用而想說明管穿接點的移動，還需哪項資料？",
+    "options": [
+      "槽接管點與管線固定端同一時刻、同方向的相對移動",
+      "槽殼油漆顏色與管線名義口徑",
+      "將槽的水平絕對位移同時等同於兩端位移",
+      "管內用水量整日平均值即可取代動作量測"
+    ],
+    "answer": 0,
+    "solution": "接管點可能把兩個不同支承的運動耦合起來。管接頭受到的是兩端相對的運動及其方向；只量槽側的水平作用或位移，不會自動得知另一端是否同動、反向或滯後。",
+    "explanation": "接管點可能把兩個不同支承的運動耦合起來。管接頭受到的是兩端相對的運動及其方向；只量槽側的水平作用或位移，不會自動得知另一端是否同動、反向或滯後。",
+    "optionExplanations": [
+      "正確：把兩個連接端用共同基準與時間同步量測。",
+      "外觀及名義尺寸無法提供兩端運動。",
+      "題設不同步，不能把同一筆絕對移動直接配兩端。",
+      "平均流量不是接頭移動歷程的替代資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1786",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1786,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "水槽荷載路徑與試驗判讀",
+    "question": "下列何者最能隔開水槽台架的空載傾斜與加水引起的額外變形？題設兩回合室溫與儀器架均維持相同。",
+    "options": [
+      "直接把滿水讀數以全槽體積相除",
+      "在同一測點與同一參考基準分別記空載、加水後讀值，再求差",
+      "只拍加水後變形的正面照片",
+      "對比兩個不同測點的一次讀數，不記初始值"
+    ],
+    "answer": 1,
+    "solution": "同一測點在共同基準下的空載讀值能保留原始幾何與儀器零位；與加水後取差，比較的是這項工況變更所伴隨的額外運動。沒有配對初值的量測不能將原先傾斜和加水效應分開。",
+    "explanation": "同一測點在共同基準下的空載讀值能保留原始幾何與儀器零位；與加水後取差，比較的是這項工況變更所伴隨的額外運動。沒有配對初值的量測不能將原先傾斜和加水效應分開。",
+    "optionExplanations": [
+      "體積正規化不能移除原本的傾斜讀值。",
+      "正確：用同點同基準的兩工況差值辨識增量。",
+      "單張照片沒有初始形狀可以扣除。",
+      "不同測點的幾何高差不能取代同點變化。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NZSEE：Seismic Design of Storage Tanks（儲水槽動力與自由液面）",
+        "url": "https://www.nzsee.org.nz/wp-content/uploads/2019/05/2009-Final-including-Figures2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
