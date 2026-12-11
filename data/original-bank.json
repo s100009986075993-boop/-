@@ -226048,5 +226048,3733 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1668",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1668,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外伸縮布篷查驗與照護",
+    "question": "同一立面有兩扇寬度相同但窗台位置不同的窗，設計要進場核對伸縮布篷。哪兩個尺寸應先分開標示，避免把伸出量讀成沿牆尺寸？",
+    "options": [
+      "收殼顏色與布紋密度",
+      "沿立面方向的篷體寬度與離牆方向的伸出尺寸",
+      "布料捲徑與牆面漆膜厚度",
+      "兩扇窗的玻璃厚度與把手長度"
+    ],
+    "answer": 1,
+    "solution": "布篷寬度決定沿立面可覆蓋多長，伸出尺寸則決定布面往外展開多遠。兩者即使在型錄上以相同單位列出，仍是不同方向的尺度。勘查及圖面上應分別註明方向與基準，才能把設計遮蔽範圍和現場障礙物位置放在一起比較。",
+    "explanation": "布篷寬度決定沿立面可覆蓋多長，伸出尺寸則決定布面往外展開多遠。兩者即使在型錄上以相同單位列出，仍是不同方向的尺度。勘查及圖面上應分別註明方向與基準，才能把設計遮蔽範圍和現場障礙物位置放在一起比較。",
+    "optionExplanations": [
+      "材色和布紋不是平面尺度",
+      "正確：沿牆及離牆兩個方向都被識別",
+      "捲徑不表示完全展開的伸出",
+      "窗本身材料不是篷體尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "markilux・布篷布料技術與限定小雨使用條件",
+        "url": "https://www.markilux.com/en-us/service/fabric-finder"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1669",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1669,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外伸縮布篷查驗與照護",
+    "question": "放樣採水平投影，外牆面至篷前緣 2.4 m；前緣低於後緣 0.60 m。這條篷面的坡度以垂直落差除以水平投影為何？",
+    "options": [
+      "14%",
+      "4%",
+      "40%",
+      "25%"
+    ],
+    "answer": 3,
+    "solution": "以剖面上前後緣的高差除以對應的水平距離，零點六除以二點四等於零點二五，故為百分之二十五。這個百分率不是角度；要換角度須另用反正切。若把量到的布面斜長當水平投影，所得數字便不再符合題設的坡度定義。",
+    "explanation": "以剖面上前後緣的高差除以對應的水平距離，零點六除以二點四等於零點二五，故為百分之二十五。這個百分率不是角度；要換角度須另用反正切。若把量到的布面斜長當水平投影，所得數字便不再符合題設的坡度定義。",
+    "optionExplanations": [
+      "近似角度，不是百分率",
+      "把分母分子關係混淆",
+      "與指定高差及水平距離不符",
+      "正確：高差除以投影長再乘百"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "markilux・布篷布料技術與限定小雨使用條件",
+        "url": "https://www.markilux.com/en-us/service/fabric-finder"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1670",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1670,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外伸縮布篷查驗與照護",
+    "question": "某戶外篷體總寬 3,740 mm，但核准資料標示布幅左右各比外殼內縮 75 mm。窗口兩端相距 3,620 mm，且正對中。只以布幅判斷，哪個結論正確？",
+    "options": [
+      "外殼長 120 mm，布面也各多 60 mm",
+      "布幅與窗同寬",
+      "布幅長 45 mm，對中後各端多約 22.5 mm",
+      "布幅短 30 mm，對中後各端短約 15 mm"
+    ],
+    "answer": 3,
+    "solution": "遮蓋只能用有效布幅比較，不是以外殼的兩端作邊界。總寬三千七百四十扣去兩側各七十五得三千五百九十，再和三千六百二十相比，總共短三十毫米。既然篷體與窗同中線，缺少的寬度就各落在窗兩端十五毫米。",
+    "explanation": "遮蓋只能用有效布幅比較，不是以外殼的兩端作邊界。總寬三千七百四十扣去兩側各七十五得三千五百九十，再和三千六百二十相比，總共短三十毫米。既然篷體與窗同中線，缺少的寬度就各落在窗兩端十五毫米。",
+    "optionExplanations": [
+      "把外殼當有效布面",
+      "兩者實際總寬不同",
+      "只扣一邊內縮",
+      "正確：先扣兩邊再比較，對中分配正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "markilux・布篷布料技術與限定小雨使用條件",
+        "url": "https://www.markilux.com/en-us/service/fabric-finder"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1671",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1671,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外伸縮布篷查驗與照護",
+    "question": "入口圖把具撥水整理的活動布篷列為雨天唯一遮護，但產品資料僅稱在特定坡度與短時小雨下具耐雨性。哪個查核結論合理？",
+    "options": [
+      "顏色越深越能取代永久雨庇",
+      "表面撥水就有永久防水層",
+      "把遮陽產品的耐雨條件與本案全天候遮護需求分開核對",
+      "只換窗簾圖說即可"
+    ],
+    "answer": 2,
+    "solution": "製品即使具撥水整理，也可能只在特定坡度和降雨程度下維持預期表現。若入口明列為持續遮雨使用，須檢視選定系統完整的額定使用條件並讓設計確認，而不能把對小雨的限定描述直接等同永久雨庇的需求。",
+    "explanation": "製品即使具撥水整理，也可能只在特定坡度和降雨程度下維持預期表現。若入口明列為持續遮雨使用，須檢視選定系統完整的額定使用條件並讓設計確認，而不能把對小雨的限定描述直接等同永久雨庇的需求。",
+    "optionExplanations": [
+      "顏色不能提供耐雨等級",
+      "所稱性能有使用條件",
+      "正確：比較額定使用和專案要求",
+      "立面雨篷問題不是更換窗簾可解決"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "markilux・布篷布料技術與限定小雨使用條件",
+        "url": "https://www.markilux.com/en-us/service/fabric-finder"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1672",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1672,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外伸縮布篷查驗與照護",
+    "question": "活動布篷確認全開與收合都不碰外開窗，但樣品表顯示折臂在中間行程經過窗扇附近。驗收要補哪一項？",
+    "options": [
+      "確認外殼的色號",
+      "只拍全開與收合的同一張遠照",
+      "依核准圖核對中間行程的占用範圍及窗扇開啟範圍",
+      "只量窗戶關閉時的平面尺寸"
+    ],
+    "answer": 2,
+    "solution": "用兩個終端位置只可確認終端沒有干涉，未必能代表折臂通過整段行程時的輪廓。與窗口等會移動的部件協調，宜疊合兩者的活動範圍，在可控制且符合產品說明的情況核對中間位置，不能以靜態單一視圖判定整段都無衝突。",
+    "explanation": "用兩個終端位置只可確認終端沒有干涉，未必能代表折臂通過整段行程時的輪廓。與窗口等會移動的部件協調，宜疊合兩者的活動範圍，在可控制且符合產品說明的情況核對中間位置，不能以靜態單一視圖判定整段都無衝突。",
+    "optionExplanations": [
+      "色號不能檢查干涉",
+      "照片仍缺中間位置資訊",
+      "正確：涵蓋兩者的運動範圍",
+      "關窗無法反映窗扇的掃掠"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "weinor・Kubata 製品技術資料（外殼與折臂）",
+        "url": "https://www.weinor.com/kubata/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1673",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1673,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外伸縮布篷查驗與照護",
+    "question": "一塊剛完成的篷布接縫旁出現均勻細波，但接縫完整、展開功能正常。哪項最符合原廠織物技術說明？",
+    "options": [
+      "以加一條遮飾帶即可判定瑕疵已修復",
+      "布上有接縫就是安裝方向錯誤",
+      "所有細波一律等於織物撕裂",
+      "雙層接縫捲繞路徑不同可形成輕微波紋，仍要依樣板與條件判定"
+    ],
+    "answer": 3,
+    "solution": "篷布常由多片材料拼接，接縫疊層捲起時的周長與旁邊單層位置不同，會帶來輕微波浪。檢查不宜把正常製程現象當成裂損，也不能把真的脫縫混入允收範圍。應看程度、分布、縫線完整和對功能的影響。",
+    "explanation": "篷布常由多片材料拼接，接縫疊層捲起時的周長與旁邊單層位置不同，會帶來輕微波浪。檢查不宜把正常製程現象當成裂損，也不能把真的脫縫混入允收範圍。應看程度、分布、縫線完整和對功能的影響。",
+    "optionExplanations": [
+      "遮住外觀不等於診斷或修復",
+      "多片拼縫可屬正常製造",
+      "輕微波浪不等於斷裂",
+      "正確：機制及檢查條件完整"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "weinor・布篷織物加工及接縫捲繞技術說明",
+        "url": "https://www.weinor.com/service/limits-of-the-manufacturing-technology/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1674",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1674,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外伸縮布篷查驗與照護",
+    "question": "中庭以一塊矩形布面估計表面保養單價。外伸水平 2.4 m、全幅 3.1 m、兩邊高差 0.70 m；不計捲入量、邊包與垂簾。布面面積為何？",
+    "options": [
+      "9.61 m²",
+      "2.17 m²",
+      "7.75 m²",
+      "7.44 m²"
+    ],
+    "answer": 2,
+    "solution": "求實際斜面覆蓋面積時，要先由水平伸出與垂直高差算出斜長。二點四的平方加零點七的平方等於六點二五，開根號得二點五公尺；再乘以未傾斜方向的三點一公尺，得到七點七五平方公尺。不能用平面投影直接代替保養面。",
+    "explanation": "求實際斜面覆蓋面積時，要先由水平伸出與垂直高差算出斜長。二點四的平方加零點七的平方等於六點二五，開根號得二點五公尺；再乘以未傾斜方向的三點一公尺，得到七點七五平方公尺。不能用平面投影直接代替保養面。",
+    "optionExplanations": [
+      "把幅寬乘自身",
+      "誤用高差當布面斜長",
+      "正確：用斜長乘實際寬度",
+      "這是水平投影面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "markilux・布篷布料技術與限定小雨使用條件",
+        "url": "https://www.markilux.com/en-us/service/fabric-finder"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1675",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1675,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外伸縮布篷查驗與照護",
+    "question": "塗層布篷顏色核定只用平放小布樣。要減少業主對條紋方向和遮蔽後觀感的誤解，進場樣板應加什麼？",
+    "options": [
+      "以另一品牌同價格型錄替代",
+      "在可代表斜角及日光的展開狀態確認花型方向和接縫外觀",
+      "僅提供相同色名的油漆樣",
+      "只在收合狀態記錄外殼"
+    ],
+    "answer": 1,
+    "solution": "布面的反光和透光觀感會隨光線方向、展開角與紋樣方向改變，平放小樣通常也看不到相鄰布片拼接後的整體關係。把布按設計方向及姿態展示，可先確認條紋及接縫如何出現在立面，後續驗收也有可比的參考。",
+    "explanation": "布面的反光和透光觀感會隨光線方向、展開角與紋樣方向改變，平放小樣通常也看不到相鄰布片拼接後的整體關係。把布按設計方向及姿態展示，可先確認條紋及接縫如何出現在立面，後續驗收也有可比的參考。",
+    "optionExplanations": [
+      "不同品牌樣不代表核准材料",
+      "正確：樣板提供接近使用條件的視覺基準",
+      "油漆不能代表布織物透反光",
+      "收合看不到主要布面觀感"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "weinor・布篷織物加工及接縫捲繞技術說明",
+        "url": "https://www.weinor.com/service/limits-of-the-manufacturing-technology/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1676",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1676,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外伸縮布篷查驗與照護",
+    "question": "同款篷布被迫在口袋狀的遮篷殼內短暫濕收；天氣恢復平穩後，依原廠照護原則應優先安排什麼？",
+    "options": [
+      "先拆除原有日期標記",
+      "立刻以封膜把濕氣鎖住",
+      "安排適當時機重新展開風乾並紀錄異常痕跡",
+      "維持濕收直到半年保養"
+    ],
+    "answer": 2,
+    "solution": "捲起後布層彼此緊貼，水氣比布面展開時更不易散出。短暫濕收後，原廠建議在合宜天候重新展開讓布完全乾燥，可減少霉斑或潮痕。這是產品保養步驟，不是要在仍不符合操作條件時勉強展開使用。",
+    "explanation": "捲起後布層彼此緊貼，水氣比布面展開時更不易散出。短暫濕收後，原廠建議在合宜天候重新展開讓布完全乾燥，可減少霉斑或潮痕。這是產品保養步驟，不是要在仍不符合操作條件時勉強展開使用。",
+    "optionExplanations": [
+      "日期紀錄有助追查濕收與外觀",
+      "封膜更不利於乾燥",
+      "正確：恢復展開通風並保留紀錄",
+      "延長潮濕停留時間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "markilux・布篷布料技術與限定小雨使用條件",
+        "url": "https://www.markilux.com/en-us/service/fabric-finder"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1677",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1677,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外伸縮布篷查驗與照護",
+    "question": "使用單位擦拭篷布後發現清潔劑仍有泡沫，準備拍照驗收。對採用 Sunbrella 指南的一般清潔，下一步最合適？",
+    "options": [
+      "以黏貼新布樣蓋住起泡部位",
+      "充分清水沖去殘留並自然乾燥",
+      "直接收進盒中避風",
+      "加入第二種清潔劑至不再起泡"
+    ],
+    "answer": 1,
+    "solution": "清潔流程並不是把洗液塗到有泡沫就完成。殘留皂液可能留下痕跡或影響後續外觀判讀，應依相應產品指南用清水徹底沖去並自然乾燥。等乾後再在可比較的光線下判斷有沒有殘跡，才能把真正的變色與暫時濕痕區別。",
+    "explanation": "清潔流程並不是把洗液塗到有泡沫就完成。殘留皂液可能留下痕跡或影響後續外觀判讀，應依相應產品指南用清水徹底沖去並自然乾燥。等乾後再在可比較的光線下判斷有沒有殘跡，才能把真正的變色與暫時濕痕區別。",
+    "optionExplanations": [
+      "遮蔽不能使殘留清潔劑消失",
+      "正確：符合原廠一般清潔收尾",
+      "捲收對排濕不利",
+      "混用不能取代沖洗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sunbrella・布篷織物清潔照護指南",
+        "url": "https://www.sunbrella.com/clean-sunbrella-shade-fabrics"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1678",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1678,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外伸縮布篷查驗與照護",
+    "question": "整幅篷布更換時，報價單雖有相同顏色，但沒列原布的料號與具有塗層的一面。圖說明訂需換同構造。確認哪一項最優先？",
+    "options": [
+      "等完工後由遠處看顏色",
+      "材號、塗層面方向及送審樣是否和原核定相符",
+      "布面亮度接近即可",
+      "只比較每公尺單價"
+    ],
+    "answer": 1,
+    "solution": "同一色名可對應不同底布、塗層或表面處理，外觀接近不能證明能按原用途清潔或具同樣性能。若要求同構造，應由有效產品資料和送審樣核對料號及有方向性的表面，再判定替換品如何標識和使用。",
+    "explanation": "同一色名可對應不同底布、塗層或表面處理，外觀接近不能證明能按原用途清潔或具同樣性能。若要求同構造，應由有效產品資料和送審樣核對料號及有方向性的表面，再判定替換品如何標識和使用。",
+    "optionExplanations": [
+      "完工遠觀無法識別材料方向",
+      "正確：材號及指定處理方向納入追溯",
+      "亮度並不識別塗層構造",
+      "價格遇促銷也會變，非性能證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sunbrella・布篷織物清潔照護指南",
+        "url": "https://www.sunbrella.com/clean-sunbrella-shade-fabrics"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1679",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1679,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外伸縮布篷查驗與照護",
+    "question": "兩個候選布篷在同一水平伸出 2.0 m 下，甲高差 0.46 m、乙高差 0.55 m。假設本案型號需至少 14° 才具原廠的小雨條件，且 tan 14° 約 0.249，只以坡度比較如何？",
+    "options": [
+      "甲乙皆達",
+      "僅乙達",
+      "僅甲達",
+      "甲乙皆不達"
+    ],
+    "answer": 1,
+    "solution": "將高差各除以兩公尺，可得甲零點二三、乙零點二七五。指定角度的正切為零點二四九，故甲低於門檻、乙高於門檻。此結果只是比較坡度條件，不能據此宣稱已證明排水或滿足任何雨況，仍須依指定產品的完整使用條件。",
+    "explanation": "將高差各除以兩公尺，可得甲零點二三、乙零點二七五。指定角度的正切為零點二四九，故甲低於門檻、乙高於門檻。此結果只是比較坡度條件，不能據此宣稱已證明排水或滿足任何雨況，仍須依指定產品的完整使用條件。",
+    "optionExplanations": [
+      "甲的坡度比門檻低",
+      "正確：兩者與正切門檻比較正確",
+      "把坡度方向判反",
+      "乙已超過門檻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "markilux・布篷布料技術與限定小雨使用條件",
+        "url": "https://www.markilux.com/en-us/service/fabric-finder"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1680",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1680,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外伸縮布篷查驗與照護",
+    "question": "試裝完準備交付保養檔，其中只保存篷布和平面圖。要讓後續表面問題能按照原廠建議定位到現場，哪項附件最有用？",
+    "options": [
+      "一份通用住宅窗簾清潔傳單",
+      "全區統一的油漆品牌表",
+      "逐樘篷體編號、布料型號、展開樣況和對應照護文件",
+      "不標位置，只列採購總量"
+    ],
+    "answer": 2,
+    "solution": "同一建築內不同篷可能採不同布種，清潔和少量雨水接觸的條件也可能不同。把每一樘編號、型號和示範觀察情況與其照護文件相連，就能針對某一樘的具體狀態使用正確資料，不至於拿其它布種的處理方式誤用。",
+    "explanation": "同一建築內不同篷可能採不同布種，清潔和少量雨水接觸的條件也可能不同。把每一樘編號、型號和示範觀察情況與其照護文件相連，就能針對某一樘的具體狀態使用正確資料，不至於拿其它布種的處理方式誤用。",
+    "optionExplanations": [
+      "通用窗簾文件不等於型號指引",
+      "油漆資料不能識別篷布",
+      "正確：建立位置到產品與照護的對照",
+      "總量不能定位到有異狀的篷位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sunbrella・布篷織物清潔照護指南",
+        "url": "https://www.sunbrella.com/clean-sunbrella-shade-fabrics"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1681",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1681,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外活動布篷施工查驗",
+    "question": "同一外廊連續設三樘伸縮布篷。核准立面要求各樘前緣的垂簾底線連續，但安裝隊只照篷殼的上邊同標高放樣，各樘展開投影與傾角並不相同。最直接應補查什麼？",
+    "options": [
+      "僅比較收合時外殼長度就能代替展開查驗",
+      "在核准的展開位置量各樘垂簾底線，並對照各自伸出、傾角和掛點",
+      "只有布料顏色會影響垂簾底線",
+      "篷殼同高即足以證明所有展開前緣同高"
+    ],
+    "answer": 1,
+    "solution": "掛點的高度只是展開幾何的起點。伸出量、傾角及垂簾的構造均可改變前緣標高，即使篷殼完全同高也可能在使用位置不齊；應按立面要驗收的實際展開狀態查讀。",
+    "explanation": "掛點的高度只是展開幾何的起點。伸出量、傾角及垂簾的構造均可改變前緣標高，即使篷殼完全同高也可能在使用位置不齊；應按立面要驗收的實際展開狀態查讀。",
+    "optionExplanations": [
+      "收合長度不能說明展開後垂簾的高度",
+      "正確：往使用位置對到實際要核對的幾何線",
+      "顏色不決定幾何標高",
+      "同一起點可因不同投影和傾角得到不同前緣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "weinor・Kubata 製品技術資料（外殼與折臂）",
+        "url": "https://www.weinor.com/kubata/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1682",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1682,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "彈性踢腳與交界查驗",
+    "question": "查驗教室和走廊的彈性踢腳，兩區同色卻分別鋪滿黏地毯及彈性片材。按題設採 UFGS 指定標準配置，應核對哪一組？",
+    "options": [
+      "地毯與片材一律只看高度",
+      "兩區都以板面色票替代剖面核對",
+      "地毯直型；彈性片材用弧腳型",
+      "地毯用弧腳型；片材才用直型"
+    ],
+    "answer": 2,
+    "solution": "踢腳下端的剖面要與完成地坪的材質與收邊方式配合，不能只用同色就統一。依題指定的配置，地毯適用直型，彈性片材地坪配弧腳型。兩處仍須在門框或不同地坪交界實際核對收頭，避免材料進場後才發現式樣錯置。",
+    "explanation": "踢腳下端的剖面要與完成地坪的材質與收邊方式配合，不能只用同色就統一。依題指定的配置，地毯適用直型，彈性片材地坪配弧腳型。兩處仍須在門框或不同地坪交界實際核對收頭，避免材料進場後才發現式樣錯置。",
+    "optionExplanations": [
+      "高度相同不能證明腳部剖面相同",
+      "色票看不到剖面功能",
+      "正確：符合題設兩種典型配對",
+      "對調題設的配置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 65 00 Resilient Flooring，2.10、3.14、3.16、3.18",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2065%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1683",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1683,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "彈性踢腳與交界查驗",
+    "question": "詳圖要求卷材從地面一路翻上牆形成一體式弧腳，現場送樣是另售的弧腳踢腳條。哪個說法正確？",
+    "options": [
+      "上翻高度相同就無須核對交界",
+      "只要踢腳有弧度就是一體式",
+      "兩者差別只在顏色",
+      "應核對地坪是否本身連續上翻，不可只因獨立踢腳條外形相似就替代"
+    ],
+    "answer": 3,
+    "solution": "一體式弧腳的特點是地坪材料在交界處延續至牆面，依選定做法配合弧背與上端收口。獨立踢腳雖然也有弧型腳部，但它與地坪仍是不同件。應依詳圖辨認材料連續性及接縫所在，不能只看彎曲外形。",
+    "explanation": "一體式弧腳的特點是地坪材料在交界處延續至牆面，依選定做法配合弧背與上端收口。獨立踢腳雖然也有弧型腳部，但它與地坪仍是不同件。應依詳圖辨認材料連續性及接縫所在，不能只看彎曲外形。",
+    "optionExplanations": [
+      "高度不能反映接縫位置",
+      "弧度不代表以同材料一體上翻",
+      "剖面組構也不同",
+      "正確：直接識別地坪與踢腳的連續性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 65 00 Resilient Flooring，2.10、3.14、3.16、3.18",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2065%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1684",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1684,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "彈性踢腳與交界查驗",
+    "question": "獨立彈性踢腳驗收時，直角轉角的黏著劑多量擠出，使角件浮起。按專案採用的 UFGS 工法，最合理的說法是？",
+    "options": [
+      "轉角應避免過量，並查角件是否貼合與黏牢",
+      "角件浮起可靠油漆消除",
+      "黏著劑越多必定越好",
+      "只需檢查牆中央用膠量"
+    ],
+    "answer": 0,
+    "solution": "在角部加入過量黏著劑不會自動改善接合，堆積反而可能使角件高出牆面，並露出溢料。應依指定材料的施工說明處理轉角並檢查貼合，檢查要同時對準角件與相鄰直段，不能因為牆中央貼好了就將角部列合格。",
+    "explanation": "在角部加入過量黏著劑不會自動改善接合，堆積反而可能使角件高出牆面，並露出溢料。應依指定材料的施工說明處理轉角並檢查貼合，檢查要同時對準角件與相鄰直段，不能因為牆中央貼好了就將角部列合格。",
+    "optionExplanations": [
+      "正確：兼顧用量與貼合狀態",
+      "油漆不能消除基材浮起",
+      "用量須服從系統，不是越多越好",
+      "中央檢查無法反映角部"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 65 00 Resilient Flooring，2.10、3.14、3.16、3.18",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2065%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1685",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1685,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "彈性踢腳與交界查驗",
+    "question": "一房間四邊指定踢腳長合計 19.80 m，兩座門各占 0.92 m、1.16 m，另有深 0.24 m 的凹槽兩側需要踢腳且未計入。忽略耗損，淨長為何？",
+    "options": [
+      "18.20 m",
+      "19.80 m",
+      "18.88 m",
+      "17.72 m"
+    ],
+    "answer": 0,
+    "solution": "沿指定的實際施作路線計量。先自總長扣掉沒有踢腳的兩段門口，共二點零八公尺；未列到的凹槽兩面再加零點四八公尺，得十八點二公尺。同一個平面區有省略也有增加，取房間原始周長並不能代表施工淨量。",
+    "explanation": "沿指定的實際施作路線計量。先自總長扣掉沒有踢腳的兩段門口，共二點零八公尺；未列到的凹槽兩面再加零點四八公尺，得十八點二公尺。同一個平面區有省略也有增加，取房間原始周長並不能代表施工淨量。",
+    "optionExplanations": [
+      "正確：完整扣除並補列需施作段",
+      "沒有處理任何增減項",
+      "只扣第一座門，也漏凹槽",
+      "扣門後漏加凹槽兩側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 65 00 Resilient Flooring，2.10、3.14、3.16、3.18",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2065%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1686",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1686,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "彈性踢腳與交界查驗",
+    "question": "圖說指定弧腳型，巡查發現垂直面附著良好，但踢腳的趾部在一段平坦地坪上呈蛇形。下列何者最適合當作復驗項目？",
+    "options": [
+      "只用手滾輪壓上面，不看趾部",
+      "先確認踢腳的顏色最深",
+      "只檢查天花板到踢腳的高差",
+      "趾部與相鄰地坪是否平齊順直，另記錄垂直面附著"
+    ],
+    "answer": 3,
+    "solution": "彈性踢腳在牆上貼牢只是其中一項；趾部仍可能因放置方式或沒有順直壓合而出現不平整。復驗應把腳趾線形與地坪交界和垂直面貼合作分項觀察，才不會以某一面已附著來掩蓋另一面實際上線形不良。",
+    "explanation": "彈性踢腳在牆上貼牢只是其中一項；趾部仍可能因放置方式或沒有順直壓合而出現不平整。復驗應把腳趾線形與地坪交界和垂直面貼合作分項觀察，才不會以某一面已附著來掩蓋另一面實際上線形不良。",
+    "optionExplanations": [
+      "只壓垂直面不能確認趾部線形",
+      "深淺不表示對齊",
+      "離天花的尺寸與缺點不直接相關",
+      "正確：直接查出缺陷所在的界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 65 00 Resilient Flooring，2.10、3.14、3.16、3.18",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2065%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1687",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1687,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "彈性踢腳與交界查驗",
+    "question": "館舍使用獨立橡膠踢腳。完工保護期間有數處上緣已與牆分離，修繕班建議只勾一條表面填縫膠後就報驗。依題設指定 UFGS，應怎麼判斷？",
+    "options": [
+      "可用顏色較深的膠改判合格",
+      "牆材的出廠證明可取代黏著驗收",
+      "只要無人看得出來就通過",
+      "查明黏著問題，將不緊貼或未牢黏的踢腳按要求更換"
+    ],
+    "answer": 3,
+    "solution": "上緣開口可能只表現部分現象，若踢腳本體未與牆貼牢，就不能把補一條膠視為有可靠接合。依採用條文，未貼緊或未牢黏的踢腳應處置並按要求更換；若遇砌體不平造成的上緣小空隙，須分清它不是材料已鬆脫。",
+    "explanation": "上緣開口可能只表現部分現象，若踢腳本體未與牆貼牢，就不能把補一條膠視為有可靠接合。依採用條文，未貼緊或未牢黏的踢腳應處置並按要求更換；若遇砌體不平造成的上緣小空隙，須分清它不是材料已鬆脫。",
+    "optionExplanations": [
+      "膠的色彩不改善基材黏著",
+      "出廠與現場黏貼是不同階段",
+      "視覺隱藏不是品質符合",
+      "正確：按指定保護驗收標準處理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 65 00 Resilient Flooring，2.10、3.14、3.16、3.18",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2065%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1688",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1688,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "彈性踢腳與交界查驗",
+    "question": "核准踢腳為高 100 mm 的弧腳型，另有相同顏色同材料的直型庫存。兩者高度相同。這項替代為何不能由工地直接做？",
+    "options": [
+      "彈性材質決定所有截面可以互換",
+      "腳部形狀會改變與地坪交接，應對核准節點重新確認",
+      "同色時以較便宜的可直接替換",
+      "只要少切幾刀就不需核准"
+    ],
+    "answer": 1,
+    "solution": "材料與高度相同只滿足部分條件，弧腳與直型貼合地坪的位置及收口線不一樣。圖上安排的相鄰地坪厚度與接縫型式未必能配合直型，工地要以圖、樣品與實際交界再送確認，不可在驗收前因倉庫有料就直接互換。",
+    "explanation": "材料與高度相同只滿足部分條件，弧腳與直型貼合地坪的位置及收口線不一樣。圖上安排的相鄰地坪厚度與接縫型式未必能配合直型，工地要以圖、樣品與實際交界再送確認，不可在驗收前因倉庫有料就直接互換。",
+    "optionExplanations": [
+      "材質不決定截面可等同",
+      "正確：辨識實際界面的差異並送確認",
+      "價格不會建立假定等效",
+      "裁切便利不影響核准責任"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 65 00 Resilient Flooring，2.10、3.14、3.16、3.18",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2065%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1689",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1689,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "彈性踢腳與交界查驗",
+    "question": "砌體牆表面局部不平，踢腳垂直面已有可靠黏著，只有上緣留窄空隙。若採 UFGS 第 3.14 節配置，哪個結論最適合？",
+    "options": [
+      "依指定上緣作填縫處理，並確認本身沒有脫黏",
+      "在所有踢腳的下側也必須留一條開口",
+      "把不平的上緣整段一律拆成小段",
+      "調整地坪標高以掩蓋所有上緣空隙"
+    ],
+    "answer": 0,
+    "solution": "砌體表面的小幅不規整可能在踢腳頂部留下開口。採用題設條文時應填補指定部位，但前提是踢腳仍符合附著要求；若確認整段鬆離，就應用另一個缺失類別處理。上緣收口與固定可靠性不能混在同一個判定。",
+    "explanation": "砌體表面的小幅不規整可能在踢腳頂部留下開口。採用題設條文時應填補指定部位，但前提是踢腳仍符合附著要求；若確認整段鬆離，就應用另一個缺失類別處理。上緣收口與固定可靠性不能混在同一個判定。",
+    "optionExplanations": [
+      "正確：區分填縫與鬆脫處理",
+      "下側應配合地坪而非預留開口",
+      "局部收口不必然需要切短",
+      "改地面不能處理牆頂間隙"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 65 00 Resilient Flooring，2.10、3.14、3.16、3.18",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2065%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1690",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1690,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "彈性踢腳與交界查驗",
+    "question": "以兩段各 7.50 m 的直牆估算連續卷料，每段各須預留 40 mm 裁切餘量，且每卷 15.00 m，禁止每段有拼縫。最少備卷數為何？",
+    "options": [
+      "3 卷",
+      "2 卷",
+      "1 卷",
+      "4 卷"
+    ],
+    "answer": 1,
+    "solution": "每段長度須先加四十毫米，成為七點五四公尺。兩段加起來是十五點零八公尺，超過單卷可供出的十五公尺，且不得以跨卷拼縫補足單段。兩卷各切一完整段即能達成，不能只看未算裁切需求的牆總長恰巧等於一卷。",
+    "explanation": "每段長度須先加四十毫米，成為七點五四公尺。兩段加起來是十五點零八公尺，超過單卷可供出的十五公尺，且不得以跨卷拼縫補足單段。兩卷各切一完整段即能達成，不能只看未算裁切需求的牆總長恰巧等於一卷。",
+    "optionExplanations": [
+      "兩卷就足夠",
+      "正確：兩卷各供一段且符合無接縫",
+      "一卷短八十毫米",
+      "多算兩卷沒有技術必要"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 65 00 Resilient Flooring，2.10、3.14、3.16、3.18",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2065%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1691",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1691,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "彈性踢腳施工與驗收",
+    "question": "一份踢腳送審表在高度欄把 UFGS 類型規格中的候選值 100 mm 和 150 mm 全部照抄，未記項目實際採用哪一值。現場已放樣兩種不同的上緣標高。何者優先？",
+    "options": [
+      "範本文字同時列兩個值已證明兩種高度都可自行使用",
+      "只量地坪厚度即可取代上翻高度核准",
+      "核對專案已選的上翻高度及適用區位，再把範本選項轉成明確放樣值",
+      "對所有區段取兩數平均作 125 mm 就能施工"
+    ],
+    "answer": 2,
+    "solution": "可供編輯的技術規格範本會列出不同高度選項，不代表專案允許承商任意選擇。應從核准文件釐清各區的實際上翻高度、基準面及收口，再檢核現場標線；不可平均或拿地坪厚度代填。",
+    "explanation": "可供編輯的技術規格範本會列出不同高度選項，不代表專案允許承商任意選擇。應從核准文件釐清各區的實際上翻高度、基準面及收口，再檢核現場標線；不可平均或拿地坪厚度代填。",
+    "optionExplanations": [
+      "保留多個候選不是批准任意選用",
+      "地坪厚度與沿牆上翻尺寸不同",
+      "正確：先把規格選項對到實際區段和基準",
+      "平均值未見核准，不能自行使用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 65 00 Resilient Flooring，2.10、3.14、3.16、3.18",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2065%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1692",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1692,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "彈性踢腳與交界查驗",
+    "question": "獨立踢腳由同廠推出兩款黏著劑，核准表一款用於多孔牆，另一款用於已塗層基底。兩段用料外觀相同，驗收應先比對什麼？",
+    "options": [
+      "只用手拉未貼過的踢腳段",
+      "按實際牆面與指定產品說明核對相容性及施作紀錄",
+      "統一為價格較高的黏著劑",
+      "比黏著劑的包裝顏色"
+    ],
+    "answer": 1,
+    "solution": "同一種踢腳的背面材料不變，牆側的孔隙性和原有塗層卻可能改變黏著劑的適用性。施工應讓現場基面、核准黏著劑和原廠安裝指引一致，並以批次或位置記錄可追溯，不能僅因為兩處完工外觀相似就推定作法相同。",
+    "explanation": "同一種踢腳的背面材料不變，牆側的孔隙性和原有塗層卻可能改變黏著劑的適用性。施工應讓現場基面、核准黏著劑和原廠安裝指引一致，並以批次或位置記錄可追溯，不能僅因為兩處完工外觀相似就推定作法相同。",
+    "optionExplanations": [
+      "未施工樣無法證實基面接著",
+      "正確：對應製品資料及分段工法",
+      "價格不是基面相容指標",
+      "包裝用途須從資料查，不能由色辨"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 65 00 Resilient Flooring，2.10、3.14、3.16、3.18",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2065%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1693",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1693,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "彈性踢腳與交界查驗",
+    "question": "一段走道門口從橡膠地坪轉入地毯，核准兩區配不同踢腳型材。交接紀錄都寫已完成，仍最該補看哪點？",
+    "options": [
+      "只把兩種踢腳上色一致",
+      "只量走道全長",
+      "到門口核對停止線、端部、標高與實際地坪交界",
+      "只比較兩種地坪的出廠日期"
+    ],
+    "answer": 2,
+    "solution": "材料改變通常同時出現地坪界線與踢腳端部，兩種踢腳各自合格也不表示兩者的過渡完整。應到門口把端部位置、設計停止線和相鄰完成面一起查驗，避免在圖面上已對位，現場卻出現可見錯位或收頭缺段。",
+    "explanation": "材料改變通常同時出現地坪界線與踢腳端部，兩種踢腳各自合格也不表示兩者的過渡完整。應到門口把端部位置、設計停止線和相鄰完成面一起查驗，避免在圖面上已對位，現場卻出現可見錯位或收頭缺段。",
+    "optionExplanations": [
+      "同色不能矯正停止線錯位",
+      "走道總長看不到門口剖面",
+      "正確：完整比對分界處細部",
+      "出廠日不是界面驗收值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 65 00 Resilient Flooring，2.10、3.14、3.16、3.18",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2065%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1694",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1694,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "彈性踢腳與交界查驗",
+    "question": "抽查 18 m 合格直牆後要實際抽查角件；一組房型有 22 個角，其中 5 個未抽，17 個已抽中 2 個不貼合。報告應如何寫？",
+    "options": [
+      "角件全查，只有 15 個合格",
+      "總體必然有 2 個不合格，其餘皆合格",
+      "角件 15 合格、2 不合格、5 未查；不以直牆查驗補足",
+      "把 18 m 換算成 18 個合格角"
+    ],
+    "answer": 2,
+    "solution": "直牆用線長記錄，轉角用件數記錄，不能混為同一抽查母數。已抽十七個中扣掉兩個不合格後有十五個合格，尚有五個沒有實測；合理報告保留這三種狀態，不會直接用樣本結果宣稱全部項目一定只有兩個不合格。",
+    "explanation": "直牆用線長記錄，轉角用件數記錄，不能混為同一抽查母數。已抽十七個中扣掉兩個不合格後有十五個合格，尚有五個沒有實測；合理報告保留這三種狀態，不會直接用樣本結果宣稱全部項目一定只有兩個不合格。",
+    "optionExplanations": [
+      "仍有五個沒查",
+      "把未驗當成合格",
+      "正確：按抽查實況分類列示",
+      "線長與角件數無法直接換算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 65 00 Resilient Flooring，2.10、3.14、3.16、3.18",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2065%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1695",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1695,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "彈性踢腳與交界查驗",
+    "question": "一體上翻型弧腳，核准剖面已標指定的上端壓條。做上端查驗時，最該確認的是什麼？",
+    "options": [
+      "上端收口與壓條確為核准配置，不只看牆面是否滿高",
+      "把踢腳顏色納入驗收就能推定壓條已裝",
+      "只核對地面接縫線的總長",
+      "底部弧形漂亮即可免驗上端"
+    ],
+    "answer": 0,
+    "solution": "一體上翻的曲率與上端收口是不同部分，弧腰平順不會自動讓上緣有正確結束方式。專案若要求壓條，應直接查是否按剖面把上緣完整收住，並比對固定、線形及鄰接牆完成面的關係，而非僅憑其餘部位合格推論。",
+    "explanation": "一體上翻的曲率與上端收口是不同部分，弧腰平順不會自動讓上緣有正確結束方式。專案若要求壓條，應直接查是否按剖面把上緣完整收住，並比對固定、線形及鄰接牆完成面的關係，而非僅憑其餘部位合格推論。",
+    "optionExplanations": [
+      "正確：直接核對獨立的上端節點",
+      "顏色資料不表明有無壓條",
+      "地面接縫不能證明上端完成",
+      "弧形和上緣用不同配件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 65 00 Resilient Flooring，2.10、3.14、3.16、3.18",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2065%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1436",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1436,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "某普通教室的相對聲級衰減線在 −5 dB 為 0.08 s，−25 dB 為 0.28 s，中間可視為直線。題定以 T20 的擬合區間外推 60 dB。結果是多少？",
+    "options": [
+      "0.20 s",
+      "0.30 s",
+      "0.84 s",
+      "0.60 s"
+    ],
+    "answer": 3,
+    "solution": "這 20 dB 的衰減發生在 0.28−0.08＝0.20 s。用同一斜率外推至 60 dB 時將區間時間乘三，得到 0.60 s；不將激發聲停止至 −25 dB 的時間直接當成擬合耗時。",
+    "explanation": "這 20 dB 的衰減發生在 0.28−0.08＝0.20 s。用同一斜率外推至 60 dB 時將區間時間乘三，得到 0.60 s；不將激發聲停止至 −25 dB 的時間直接當成擬合耗時。",
+    "optionExplanations": [
+      "這是 20 dB 有效區間的時間",
+      "誤用 30 dB 的二倍比例",
+      "把 −25 dB 的時間戳誤作耗時",
+      "正確：以兩端時間差表示 20 dB 再外推"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NTi Audio：室內殘響時間量測、區間擬合與背景限制",
+        "url": "https://www.nti-audio.com/en/applications/room-building-acoustics/reverberation-time"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1437",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1437,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "一間講堂同點的 T20 為 0.72 s、T30 為 0.94 s，兩種都符合題設量測範圍，背景穩定。工程師要用這反推一條完美等速的衰減線。哪項改法較合理？",
+    "options": [
+      "保留兩種擬合與對應曲線，查不同區段的斜率或量測不確定度",
+      "T30 必等於 T20 的 1.5 倍，不需查曲線",
+      "只保留較小值並當作全段實測下降 60 dB",
+      "把兩讀值直接加成 1.66 s 作為等速衰減"
+    ],
+    "answer": 0,
+    "solution": "T20 和 T30 都外推到相同的 60 dB 尺度；在真正同一斜率時兩者應相近。出現差異應先看所用區間、資料穩健度與檢測條件，不宜由兩個不同擬合值硬定一個等速模型。",
+    "explanation": "T20 和 T30 都外推到相同的 60 dB 尺度；在真正同一斜率時兩者應相近。出現差異應先看所用區間、資料穩健度與檢測條件，不宜由兩個不同擬合值硬定一個等速模型。",
+    "optionExplanations": [
+      "正確：不同擬合區間可能呈不同斜率或誤差",
+      "兩個值不是只量 20 或 30 dB 的原始時間",
+      "較小值仍是外推量且不能代表全段",
+      "兩者不是前後兩段可加的耗時"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NTi Audio：室內殘響時間量測、區間擬合與背景限制",
+        "url": "https://www.nti-audio.com/en/applications/room-building-acoustics/reverberation-time"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1438",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1438,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "標準量測儀的 T20 與 EDT 都報「秒」，表單編輯者想將兩欄合併，因為數字有相同單位。應如何處理？",
+    "options": [
+      "T20 已包含 EDT 的平均，因此應將後者固定填零",
+      "保留量測區間及標籤，兩者包含不同段落的衰減資訊",
+      "EDT 是整點絕對時間，不能表示聲級下降",
+      "共用秒就等同相同評估方法"
+    ],
+    "answer": 1,
+    "solution": "雖同樣把衰減尺度表達成時間，EDT 主要取最初衰減，T20 則以較後的指定區間擬合。室內反射或散射若讓衰減速率隨時間變化，兩個值並不能只因同單位就代表相同量。",
+    "explanation": "雖同樣把衰減尺度表達成時間，EDT 主要取最初衰減，T20 則以較後的指定區間擬合。室內反射或散射若讓衰減速率隨時間變化，兩個值並不能只因同單位就代表相同量。",
+    "optionExplanations": [
+      "T20 不包含這種把 EDT 歸零的定義",
+      "正確：保留不同評估窗的資訊",
+      "EDT 不是鐘面讀數",
+      "同一單位可用於不同過程"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ODEON／Rindel：由脈衝響應求初期衰減和早晚能量",
+        "url": "https://odeon.dk/pdf/C155-Rindel_BNAM2024.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1439",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1439,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "教學脈衝紀錄，0 到 −10 dB 的早段耗 0.15 s，後一段 −5 到 −25 dB 的擬合耗 0.24 s。題設兩段各用自身斜率外推 60 dB，哪組讀值對應 EDT、T20？",
+    "options": [
+      "0.45 s、0.48 s",
+      "0.72 s、0.90 s",
+      "0.90 s、0.72 s",
+      "0.15 s、0.24 s"
+    ],
+    "answer": 2,
+    "solution": "EDT 依早段 10 dB 得 0.15×6＝0.90 s；T20 用 20 dB 段，得 0.24×3＝0.72 s。兩個評估窗可以有不同斜率，題定要把兩者各自換到 60 dB 的共同尺度。",
+    "explanation": "EDT 依早段 10 dB 得 0.15×6＝0.90 s；T20 用 20 dB 段，得 0.24×3＝0.72 s。兩個評估窗可以有不同斜率，題定要把兩者各自換到 60 dB 的共同尺度。",
+    "optionExplanations": [
+      "使用與 10 或 20 dB 不符的倍數",
+      "把各值對應方法互換",
+      "正確：依兩段不同擬合長度各自換算",
+      "只列擬合段耗時，沒有外推"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ODEON／Rindel：由脈衝響應求初期衰減和早晚能量",
+        "url": "https://odeon.dk/pdf/C155-Rindel_BNAM2024.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1440",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1440,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "教學測試要求擬合的最低聲級至少高於背景 10 dB。峰值的相對值定為 0 dB，背景在 −33 dB。−5 至 −25 dB 的整段是否符合這一條動態範圍要求？",
+    "options": [
+      "不符合，因終點低於背景 8 dB",
+      "符合，只要擬合窗寬 20 dB 就夠",
+      "符合，因起點離背景有 28 dB",
+      "不符合，終點離背景只有 8 dB"
+    ],
+    "answer": 3,
+    "solution": "要判斷全段是否保留足夠餘裕，需看最靠近背景的擬合終點。−25 到 −33 dB 相差 8 dB，仍高於背景但不到題定 10 dB；起點餘裕足夠不能補救終點不符。",
+    "explanation": "要判斷全段是否保留足夠餘裕，需看最靠近背景的擬合終點。−25 到 −33 dB 相差 8 dB，仍高於背景但不到題定 10 dB；起點餘裕足夠不能補救終點不符。",
+    "optionExplanations": [
+      "終點比背景高 8 dB，不是低 8 dB",
+      "評估窗長不代表終點高於背景多少",
+      "只查起點忽略更易受影響的末端",
+      "正確：在最深的擬合點比較題設餘裕"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NTi Audio：室內殘響時間量測、區間擬合與背景限制",
+        "url": "https://www.nti-audio.com/en/applications/room-building-acoustics/reverberation-time"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1441",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1441,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "加裝可移動吸音簾後，初測 T30 在 125 Hz 無法穩定擬合，500 Hz 卻可重複。兩頻帶都是同一場測試。應如何報告？",
+    "options": [
+      "把無法擬合一律改填 0 秒",
+      "用所有頻帶共通的 500 Hz 結果代表 125 Hz",
+      "將 125 Hz 的資料只用轉換單位修正到合格",
+      "分頻帶標示可用範圍與量測限制，不拿 500 Hz 值補列 125 Hz"
+    ],
+    "answer": 3,
+    "solution": "衰減訊號、背景餘裕和實際蓄聲均可隨頻帶變動。500 Hz 資料合格不證明低頻也合格；應清楚標記不可靠的低頻結果，必要時在符合規程的條件補測，不能自行填零或套值。",
+    "explanation": "衰減訊號、背景餘裕和實際蓄聲均可隨頻帶變動。500 Hz 資料合格不證明低頻也合格；應清楚標記不可靠的低頻結果，必要時在符合規程的條件補測，不能自行填零或套值。",
+    "optionExplanations": [
+      "缺資料不表示立即衰減",
+      "不同頻帶不應互用時間值",
+      "換單位不改善原本的擬合條件",
+      "正確：分帶處理使可用結果不掩蓋限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NTi Audio：室內殘響時間量測、區間擬合與背景限制",
+        "url": "https://www.nti-audio.com/en/applications/room-building-acoustics/reverberation-time"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1442",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1442,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "測試發現量測麥克風在聲源開啟時飽和削波，關閉後尾端看似正常，報告想只依尾段宣告整次量測完整。何者較合理？",
+    "options": [
+      "尾端正常外觀保證所有早段指標可用",
+      "標記原量測的過載，先改善量程並以合適工況重新取得有效曲線",
+      "保留削波峰值並直接由它估計任何初期衰減",
+      "把所有曲線的相對零點改成最後一點即可修復"
+    ],
+    "answer": 1,
+    "solution": "過載時儀器不能忠實保留原壓力波形，初始基準及靠前的衰減可能受影響。只靠末段看來平順不能確認完整資料有效；應留過載記錄，依規程重測並核對量程。",
+    "explanation": "過載時儀器不能忠實保留原壓力波形，初始基準及靠前的衰減可能受影響。只靠末段看來平順不能確認完整資料有效；應留過載記錄，依規程重測並核對量程。",
+    "optionExplanations": [
+      "尾端正常不能證明早段沒有削波",
+      "正確：重測以消除儀器失真，不臆填舊資料",
+      "削波會破壞峰值等時間資訊",
+      "移動零點不會復原失去的訊號"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NTi Audio：室內殘響時間量測、區間擬合與背景限制",
+        "url": "https://www.nti-audio.com/en/applications/room-building-acoustics/reverberation-time"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1443",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1443,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "兩次驗收均用 T20，前次為空教室無窗簾，後次處於課程中且簾已拉起。有人將兩次數值直接相減，宣稱所有改善均由新增吸音板造成。哪項資料最欠缺？",
+    "options": [
+      "相同測試方法已足以排除座席人員和窗簾差異",
+      "只要後次數值較低，就不需再保存場況資料",
+      "相同使用狀態下的前後對照，或對各因素另作分組驗證",
+      "換算成相同時間單位即可唯一歸因於吸音板"
+    ],
+    "answer": 2,
+    "solution": "到場人數、窗簾狀態和新增吸音板都可能影響室內聲音衰減。前後這些變項一起改變時，直接相減只能描述兩次條件的總差，不能獨立分離新增吸音板的份額。",
+    "explanation": "到場人數、窗簾狀態和新增吸音板都可能影響室內聲音衰減。前後這些變項一起改變時，直接相減只能描述兩次條件的總差，不能獨立分離新增吸音板的份額。",
+    "optionExplanations": [
+      "測試方法一致不等於物理場況一致",
+      "結果變好不等於唯一原因明確",
+      "正確：控制其他條件才有因果對照",
+      "相同單位不能控制其他變量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NTi Audio：室內殘響時間量測、區間擬合與背景限制",
+        "url": "https://www.nti-audio.com/en/applications/room-building-acoustics/reverberation-time"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1444",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1444,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "教學報表三個座區的有效 T20 都成立，約為 0.55、0.70、0.95 s。若合約要求所有座區驗收點皆不得超過 0.80 s，哪種回報有用？",
+    "options": [
+      "只報 0.55 s，因最短結果代表所有點",
+      "列最高測點 0.95 s 未達上限要求，不以平均代替逐點",
+      "平均約 0.73 s，所以三點必都合格",
+      "合計 2.20 s，小於三點都量過的預期"
+    ],
+    "answer": 1,
+    "solution": "逐點最大值限制不是平均值限制。雖然三個值的平均為約 0.73 s，最長的一點已讀到 0.95 s，仍比題定上限 0.80 s 高；報表應保留位置與每點數值。",
+    "explanation": "逐點最大值限制不是平均值限制。雖然三個值的平均為約 0.73 s，最長的一點已讀到 0.95 s，仍比題定上限 0.80 s 高；報表應保留位置與每點數值。",
+    "optionExplanations": [
+      "最短值代表不了較長的座區",
+      "正確：把限制套在要求的每一驗收點",
+      "平均通過不能保證各點通過",
+      "合計不是題設比較的指標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NTi Audio：室內殘響時間量測、區間擬合與背景限制",
+        "url": "https://www.nti-audio.com/en/applications/room-building-acoustics/reverberation-time"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1445",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1445,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "兩個開放辦公區都能穩定量到關閉激發聲後的衰減時間。業主要比較在同一發話源持續時，聲級自近桌到遠桌的衰減。最需要何者？",
+    "options": [
+      "只增錄兩次量測的日期作空間比較",
+      "把兩區的秒數直接改名為每倍距離 dB",
+      "在受控源下量不同距離的穩定語音聲級，而非只比關聲後的時間",
+      "增加一點的 T20 紀錄就可推出所有座距的衰減"
+    ],
+    "answer": 2,
+    "solution": "室內時間衰減是聲源停止後的變化，開放辦公區的空間衰減關心源持續時跨座位的差異。需要依統一布置取得不同距離的聲級資料，不能用時間軸的斜率代替距離軸。",
+    "explanation": "室內時間衰減是聲源停止後的變化，開放辦公區的空間衰減關心源持續時跨座位的差異。需要依統一布置取得不同距離的聲級資料，不能用時間軸的斜率代替距離軸。",
+    "optionExplanations": [
+      "日期不是聲級或距離",
+      "兩個量的單位和物理含義均不同",
+      "正確：量測方式對應空間而非時間衰減",
+      "同一點的 T20 沒有跨位置資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 3382-3:2022：開放式辦公室的空間語音衰減",
+        "url": "https://www.iso.org/standard/77437.html"
+      },
+      {
+        "title": "Eindhoven TU：開放辦公室語音空間衰減量測研究",
+        "url": "https://pure.tue.nl/ws/files/9192990/2015_Spatial_decay_rate_of_speech_in_open_plan_offices_Wenmaekers_Hak.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1446",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1446,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "開放辦公區示意量測沿一條同向路徑，在距發話測試器 2、4、8 m 得 58、53、48 dBA，題定三點符合等倍距離等差。每倍距離衰減率是多少？",
+    "options": [
+      "2 dB／倍距離",
+      "3 dB／倍距離",
+      "10 dB／倍距離",
+      "5 dB／倍距離"
+    ],
+    "answer": 3,
+    "solution": "距離由 2→4→8 m 共加倍兩次，聲級分別下降 5 和 5 dB。兩次合計 10 dB 需除以兩個倍距離區間，得 5 dB／倍距離，而不是以末初公尺差作每倍距離分母。",
+    "explanation": "距離由 2→4→8 m 共加倍兩次，聲級分別下降 5 和 5 dB。兩次合計 10 dB 需除以兩個倍距離區間，得 5 dB／倍距離，而不是以末初公尺差作每倍距離分母。",
+    "optionExplanations": [
+      "將加倍率的次數錯當成衰減值",
+      "題設實測不是其他理想聲源的固定規則",
+      "是兩次加倍累計衰減",
+      "正確：兩個等倍距離各下降 5 dB"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 3382-3:2022：開放式辦公室的空間語音衰減",
+        "url": "https://www.iso.org/standard/77437.html"
+      },
+      {
+        "title": "Eindhoven TU：開放辦公室語音空間衰減量測研究",
+        "url": "https://pure.tue.nl/ws/files/9192990/2015_Spatial_decay_rate_of_speech_in_open_plan_offices_Wenmaekers_Hak.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1447",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1447,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "某開放辦公量測結果表明每隔 2 m，語音聲級大約下降相同 dB：量點在 2、4、6、8 m。工程師寫成「每倍距離衰減固定，因四點相隔相同」。何者應更正？",
+    "options": [
+      "只要公尺間隔相同，每步必是距離加倍",
+      "等公尺間隔不是等倍率間隔；應以距離的對數座標檢查倍距離模型",
+      "最後一段從 6 到 8 m 翻倍，故可直接代表每步",
+      "只把距離單位從 m 換成 cm 就能得到相同倍率"
+    ],
+    "answer": 1,
+    "solution": "每倍距離使用的是距離比而不是絕對距離差。這三個相鄰比值為 2、1.5 與約 1.33；即使各段聲級差相同，也不代表對數距離上的斜率固定，需用正確座標比較。",
+    "explanation": "每倍距離使用的是距離比而不是絕對距離差。這三個相鄰比值為 2、1.5 與約 1.33；即使各段聲級差相同，也不代表對數距離上的斜率固定，需用正確座標比較。",
+    "optionExplanations": [
+      "同加 2 m 不能保持相同比值",
+      "正確：對數距離才對應題問的倍距離",
+      "6 到 8 m 不等於加倍",
+      "單位變換不改距離比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 3382-3:2022：開放式辦公室的空間語音衰減",
+        "url": "https://www.iso.org/standard/77437.html"
+      },
+      {
+        "title": "Eindhoven TU：開放辦公室語音空間衰減量測研究",
+        "url": "https://pure.tue.nl/ws/files/9192990/2015_Spatial_decay_rate_of_speech_in_open_plan_offices_Wenmaekers_Hak.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1448",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1448,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "配置圖把開放區所有周邊座位都併作同一條測線。試測顯示沿走道的遠處位和繞過一列吸音屏風的等距位置，語音聲級不同。哪項記錄能保留此差異？",
+    "options": [
+      "只留數值最高點，其他路徑全刪去",
+      "不必留屏風配置，因距離是唯一變數",
+      "將路徑、屏風與接收點對應位置分開紀錄，避免任意合成單一距離點",
+      "距離一樣便要把兩點硬改成相同聲級"
+    ],
+    "answer": 2,
+    "solution": "幾何距離相同仍可能有不同反射、遮擋和繞射路徑。以不同布置測線分開報告可保留這種實際差別，避免把距離相同誤解成聲學等價。題設也不表明需要人為修正任一原始測值。",
+    "explanation": "幾何距離相同仍可能有不同反射、遮擋和繞射路徑。以不同布置測線分開報告可保留這種實際差別，避免把距離相同誤解成聲學等價。題設也不表明需要人為修正任一原始測值。",
+    "optionExplanations": [
+      "刪除其餘路徑可能漏掉代表性資料",
+      "布置可能改變由源到受測點的路徑",
+      "正確：將有效量測與路線、界面一同保存",
+      "實測差異可以有合理的物理成因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 3382-3:2022：開放式辦公室的空間語音衰減",
+        "url": "https://www.iso.org/standard/77437.html"
+      },
+      {
+        "title": "Eindhoven TU：開放辦公室語音空間衰減量測研究",
+        "url": "https://pure.tue.nl/ws/files/9192990/2015_Spatial_decay_rate_of_speech_in_open_plan_offices_Wenmaekers_Hak.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1449",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1449,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "若兩條量測路線推得相同的每倍距離衰減率，但乙線在 4 m 已比甲線高 5 dB，在題設範圍內兩者斜率保持相同。哪項結論合理？",
+    "options": [
+      "兩線斜率相同不代表同距離的實際聲級一樣，乙仍高約 5 dB",
+      "斜率相同代表從任何距離起兩線都相同",
+      "應將兩路的 dB 直接相加以取得斜率",
+      "距離每加倍，原來 5 dB 的差必每次再增加 5 dB"
+    ],
+    "answer": 0,
+    "solution": "每倍距離衰減率描述線的下降程度，而 4 m 聲級是基準。只要兩條曲線在題定範圍有相同斜率，從同一基準距離向外時各自減少相同 dB，故兩條線原來的 5 dB 差會保留。",
+    "explanation": "每倍距離衰減率描述線的下降程度，而 4 m 聲級是基準。只要兩條曲線在題定範圍有相同斜率，從同一基準距離向外時各自減少相同 dB，故兩條線原來的 5 dB 差會保留。",
+    "optionExplanations": [
+      "正確：區分趨勢斜率與絕對聲級基準",
+      "相同斜率仍可有不同截距",
+      "相加聲級不是這種斜率估計方式",
+      "每次兩條都扣相同，差值不會再加倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 3382-3:2022：開放式辦公室的空間語音衰減",
+        "url": "https://www.iso.org/standard/77437.html"
+      },
+      {
+        "title": "Eindhoven TU：開放辦公室語音空間衰減量測研究",
+        "url": "https://pure.tue.nl/ws/files/9192990/2015_Spatial_decay_rate_of_speech_in_open_plan_offices_Wenmaekers_Hak.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1450",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1450,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "開放式閱覽區天花更新了吸音板，檢測另開啟新的均勻背景聲系統。為分辨「語音聲級降低」與「語音較難辨認」是哪項改善，哪組對照更合理？",
+    "options": [
+      "背景聲提高必定等於語音物理聲級下降",
+      "單用一個合計聲級即可知道每項改了多少",
+      "不需保留設備時段，兩種改善完全同義",
+      "保持發話源相同，且分別記語音、背景聲級與相關清晰度資訊"
+    ],
+    "answer": 3,
+    "solution": "材料吸音可能改變傳來的語音能量，新增背景聲則可改變相對可懂度，不必同時降低該語音成分。前後測試要分開記錄背景和語音條件，再以相符指標判讀，才能拆分兩種效果。",
+    "explanation": "材料吸音可能改變傳來的語音能量，新增背景聲則可改變相對可懂度，不必同時降低該語音成分。前後測試要分開記錄背景和語音條件，再以相符指標判讀，才能拆分兩種效果。",
+    "optionExplanations": [
+      "遮蔽不等於源語音能量減少",
+      "加總後單值不足以反推各成分",
+      "設備運轉是會影響資料可比性的條件",
+      "正確：需要分開觀察音源、背景及接收效果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 3382-3:2022：開放式辦公室的空間語音衰減",
+        "url": "https://www.iso.org/standard/77437.html"
+      },
+      {
+        "title": "Eindhoven TU：開放辦公室語音空間衰減量測研究",
+        "url": "https://pure.tue.nl/ws/files/9192990/2015_Spatial_decay_rate_of_speech_in_open_plan_offices_Wenmaekers_Hak.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1451",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1451,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "量測員想直接比較兩條路徑的聲級，甲的標準聲源輸出基準設定比乙高 3 dB，且未正規化。若只問空間本身的指標，哪個修正最合理？",
+    "options": [
+      "只把兩個受測點改成相同高度即可消除源差",
+      "甲聲級較高就直接判它的空間吸音較差",
+      "一致化源輸出及方向，或依方法確認可正規化後再比路徑",
+      "由源的 3 dB 結論必能在所有未量路線套用"
+    ],
+    "answer": 2,
+    "solution": "接收聲級由發聲幅度及傳播條件共同決定。源設定不同會和空間差異混在一起；依同一聲源基準及方向重做，或滿足方法條件再正規化，才有機會把路線的傳播特性單獨比較。",
+    "explanation": "接收聲級由發聲幅度及傳播條件共同決定。源設定不同會和空間差異混在一起；依同一聲源基準及方向重做，或滿足方法條件再正規化，才有機會把路線的傳播特性單獨比較。",
+    "optionExplanations": [
+      "相同接收高度不會改變音源原輸出",
+      "把已知源差誤當材料差",
+      "正確：先建立相同或可換算的試驗源基準",
+      "一個源基準差不是未量路徑的完整證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 3382-3:2022：開放式辦公室的空間語音衰減",
+        "url": "https://www.iso.org/standard/77437.html"
+      },
+      {
+        "title": "Eindhoven TU：開放辦公室語音空間衰減量測研究",
+        "url": "https://pure.tue.nl/ws/files/9192990/2015_Spatial_decay_rate_of_speech_in_open_plan_offices_Wenmaekers_Hak.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1452",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1452,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "聚會空間只以一個脈衝響應求兩類指標。兩個接收點的 T20 相似，但 A 點早到能量占比高，B 點晚到成分較集中。就量測意義，何者較合理？",
+    "options": [
+      "只看聲源停止時間便能完全確定各點的早能量比",
+      "T20 相同必證明兩點的早期反射也逐一一樣",
+      "相同衰減時間仍可有不同早晚能量分布，需保留兩項資訊",
+      "早到能量只由隔牆隔音等級決定"
+    ],
+    "answer": 2,
+    "solution": "殘響時間反映衰減速度，而早到、晚到能量描述響應隨時間的組成。兩點在選定擬合窗的斜率相似，仍可能在早期直達聲或反射量不同，故應分開檢視衰減指標與能量分布。",
+    "explanation": "殘響時間反映衰減速度，而早到、晚到能量描述響應隨時間的組成。兩點在選定擬合窗的斜率相似，仍可能在早期直達聲或反射量不同，故應分開檢視衰減指標與能量分布。",
+    "optionExplanations": [
+      "停止時間無法告訴接收端的各波到達情形",
+      "相同衰減斜率不保證個別反射時間與強度",
+      "正確：時間斜率與早晚能量並非同一量",
+      "室內吸散射與座距也影響早到成分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ODEON／Rindel：由脈衝響應求初期衰減和早晚能量",
+        "url": "https://odeon.dk/pdf/C155-Rindel_BNAM2024.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1453",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1453,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "題設用 50 ms 分隔早晚能量。試驗波形的同一反射在第一次被系統記為 53 ms；校核發現記錄的直達聲零點比真正零點早了 8 ms。校正後這反射該列哪一邊？",
+    "options": [
+      "53 ms，分類不變且無須校正",
+      "45 ms，改列早到",
+      "8 ms，因修正值即是反射延遲",
+      "61 ms，仍列晚到"
+    ],
+    "answer": 1,
+    "solution": "記錄表的零點早了 8 ms，使所記的到達延遲比正確基準多 8 ms。從 53 ms 減去偏差後為 45 ms，小於題定 50 ms 的切點。這類指標必須先把時間基準對到直達訊號。",
+    "explanation": "記錄表的零點早了 8 ms，使所記的到達延遲比正確基準多 8 ms。從 53 ms 減去偏差後為 45 ms，小於題定 50 ms 的切點。這類指標必須先把時間基準對到直達訊號。",
+    "optionExplanations": [
+      "沒有修正共同時間基準",
+      "正確：校正早置零點造成的正偏差",
+      "零點偏差不是該反射的全部時間",
+      "把本來偏大的值再加大"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ODEON／Rindel：由脈衝響應求初期衰減和早晚能量",
+        "url": "https://odeon.dk/pdf/C155-Rindel_BNAM2024.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1454",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1454,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "一個室內量測報告稱 50 ms 前的能量為晚段的 4 倍，在同一整合範圍內晚段含了其餘所有能量。若另要以 D50 表示早段占總能量，應填多少？",
+    "options": [
+      "80%",
+      "75%",
+      "25%",
+      "400%"
+    ],
+    "answer": 0,
+    "solution": "把晚段能量當一份，早段有四份，全部共有五份。D50 的分母為早、晚兩段總和，所以等於四除以五，即 80%。原報告的 4 倍是早對晚，不能直接當成早對全程的比例。",
+    "explanation": "把晚段能量當一份，早段有四份，全部共有五份。D50 的分母為早、晚兩段總和，所以等於四除以五，即 80%。原報告的 4 倍是早對晚，不能直接當成早對全程的比例。",
+    "optionExplanations": [
+      "正確：由早晚比轉成早段除以總和",
+      "沒有按已知的四對一能量換算",
+      "是晚對早的比值",
+      "把早對晚當成早對總"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ODEON／Rindel：由脈衝響應求初期衰減和早晚能量",
+        "url": "https://odeon.dk/pdf/C155-Rindel_BNAM2024.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1455",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1455,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲場衰減量測與開放空間語音",
+    "question": "兩次脈衝測試用同一室內環境。第一次發聲與記錄期間門一直關閉；第二次尾段的聲級似乎下降較快，但記錄中途有人打開門。測試人員宜如何辦？",
+    "options": [
+      "僅從最後一個時間戳判定房間吸音能力已永久增加",
+      "把開門視為場況改變，補取關門全段滿足條件的對照紀錄",
+      "因同一接收點所以門態不影響比較",
+      "把第二次整段當固定房況中的自然衰減"
+    ],
+    "answer": 1,
+    "solution": "測試衰減曲線通常要對應一個相對固定的房間邊界和設備狀態。尾段開門可能引入出入聲音及改變能量逸散，不能單以該曲線推知材料或房間原有狀態；宜記下事件並補同條件的測試。",
+    "explanation": "測試衰減曲線通常要對應一個相對固定的房間邊界和設備狀態。尾段開門可能引入出入聲音及改變能量逸散，不能單以該曲線推知材料或房間原有狀態；宜記下事件並補同條件的測試。",
+    "optionExplanations": [
+      "一個時間點不足以證明永久性能改變",
+      "正確：保持場況一致才可解讀兩次差異",
+      "接收點相同不排除房間變了",
+      "中途改變邊界不是原先單一固定房況"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NTi Audio：室內殘響時間量測、區間擬合與背景限制",
+        "url": "https://www.nti-audio.com/en/applications/room-building-acoustics/reverberation-time"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1586",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1586,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "設計團隊比較犬、貓及兔子的商業寄養空間。只問《特定寵物業管理辦法》第 2 條指定的適用種類，何者正確？",
+    "options": [
+      "犬、貓",
+      "只有犬",
+      "只要用同樣的欄舍，兔也自動納入",
+      "所有用於陪伴的脊椎動物"
+    ],
+    "answer": 0,
+    "solution": "這一題須區分《動物保護法》的一般寵物概念與特定寵物業管理辦法的指定種類。管理辦法第 2 條明定特定寵物為犬、貓，不按店家自稱寵物或使用相似欄舍認定；其他動物並不是本條的指定種類。",
+    "explanation": "這一題須區分《動物保護法》的一般寵物概念與特定寵物業管理辦法的指定種類。管理辦法第 2 條明定特定寵物為犬、貓，不按店家自稱寵物或使用相似欄舍認定；其他動物並不是本條的指定種類。",
+    "optionExplanations": [
+      "正確：犬與貓均明列在本辦法中",
+      "漏掉貓",
+      "欄舍構造不會改變物種適用範圍",
+      "擴張超出本辦法所列範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "特定寵物業管理辦法第 2 條（民國 106/10/16 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060031&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1587",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1587,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "同一設計者分別承作 A 犬貓繁殖場和 B 單純寄養場所。依《特定寵物業管理辦法》第 3 條，應對照哪一份設施附表？",
+    "options": [
+      "皆按場地面積決定，無附表區分",
+      "兩案皆適用附表一",
+      "繁殖場看附表一，寄養場所看附表二",
+      "繁殖場看附表二，寄養看附表一"
+    ],
+    "answer": 2,
+    "solution": "第 3 條把設施要求按營業活動分流。經營繁殖的場所檢查附表一，經營特定寵物買賣或寄養的場所檢查附表二。即便兩場都照顧犬貓，適用附表仍由實際經營項目定，不由建物坪數決定。",
+    "explanation": "第 3 條把設施要求按營業活動分流。經營繁殖的場所檢查附表一，經營特定寵物買賣或寄養的場所檢查附表二。即便兩場都照顧犬貓，適用附表仍由實際經營項目定，不由建物坪數決定。",
+    "optionExplanations": [
+      "以面積區分的說法無條文依據",
+      "寄養不適用繁殖場附表",
+      "正確：符合兩種活動的附表分流",
+      "兩套對應顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "特定寵物業管理辦法第 3 條（民國 106/10/16 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060031&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1588",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1588,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "具有畜牧技師證書的負責人同時經營兩間特定寵物寄養場所，想用自己作為兩間各自唯一的專任人員。依《特定寵物業管理辦法》第 4 條，何者正確？",
+    "options": [
+      "只要兩處同縣市即可都兼任",
+      "任何負責人都不得兼任專任人員",
+      "有證書即可兼任任意場所",
+      "有資格得兼任，但限一處；另一處須另備合格專任人員"
+    ],
+    "answer": 3,
+    "solution": "第 4 條以每一營業場所各有合格專任人員為原則。具畜牧技師證書的負責人有資格兼任，但此例外明文以兼任一場為限。所以即使兩家為同一負責人或位在同一轄區，另一場所仍要另配置合格人員。",
+    "explanation": "第 4 條以每一營業場所各有合格專任人員為原則。具畜牧技師證書的負責人有資格兼任，但此例外明文以兼任一場為限。所以即使兩家為同一負責人或位在同一轄區，另一場所仍要另配置合格人員。",
+    "optionExplanations": [
+      "規範不是按行政區域合併人力",
+      "規則容許符合所列特定資格者兼任",
+      "證照不排除一場上限",
+      "正確：同時符合資格條件和兼任上限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "特定寵物業管理辦法第 4 條（民國 106/10/16 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060031&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1589",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1589,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "業者租用店面辦理犬貓寄養許可，平面圖未寫地址及面積，也未提出合法使用店面的證明。就《特定寵物業管理辦法》第 5 條，哪項補件最符合？",
+    "options": [
+      "補齊載明場所名稱、地址、面積的區位及配置圖，另提出合法使用的證明",
+      "提交有地址的圖即可，租用無須證明",
+      "只附室內照片",
+      "只附店名設計稿"
+    ],
+    "answer": 0,
+    "solution": "申請時應有可指明營業處所名稱、地址及面積的位置圖、平面配置圖。場地土地或建物若非負責人單獨所有，還要檢附合法使用證明。兩份資料分別交代空間配置及使用權源，所以不能以其中一份代替另外一份。",
+    "explanation": "申請時應有可指明營業處所名稱、地址及面積的位置圖、平面配置圖。場地土地或建物若非負責人單獨所有，還要檢附合法使用證明。兩份資料分別交代空間配置及使用權源，所以不能以其中一份代替另外一份。",
+    "optionExplanations": [
+      "正確：同時補足圖件和權源資料",
+      "租用正是須證明合法使用的情境",
+      "照片不完整呈現圖件及合法使用",
+      "設計稿不證明場地配置或權源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "特定寵物業管理辦法第 5 條（民國 106/10/16 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060031&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1590",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1590,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "地方主管機關收到特定寵物業申請，發現位置圖缺少數項資訊且可補正。單依《特定寵物業管理辦法》第 6 條，何種處理合規？",
+    "options": [
+      "應通知限期補正；逾期沒補或補不完全，得不予受理",
+      "只能請申請人等下年度再送",
+      "立即退件，不應通知補正",
+      "所有可補正案件都應逕予受理並核發"
+    ],
+    "answer": 0,
+    "solution": "第 6 條對文件不齊而可補的情況，要求地方主管機關先通知並指定補正期限。欠缺沒有在期限內補齊，機關才得不予受理。補正處理不是已核准，亦非應將所有第一次送件有缺漏的案件立即退回。",
+    "explanation": "第 6 條對文件不齊而可補的情況，要求地方主管機關先通知並指定補正期限。欠缺沒有在期限內補齊，機關才得不予受理。補正處理不是已核准，亦非應將所有第一次送件有缺漏的案件立即退回。",
+    "optionExplanations": [
+      "正確：順序與裁量均符合條文",
+      "沒有等年度改送的安排",
+      "可補應先給期限",
+      "應先補程序與所需文件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "特定寵物業管理辦法第 6 條（民國 106/10/16 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060031&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1591",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1591,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "新設特定寵物業許可證的草稿已載場所名稱及經營業務項目，卻省略核准的最大飼養數量與適用寵物種類。依《特定寵物業管理辦法》第 7 條，何者正確？",
+    "options": [
+      "核准時只列種類，數量等稽查後決定",
+      "只需列出業者公司統一編號即可",
+      "特定寵物種類及最大飼養數量均應載明",
+      "兩者都是業者內部管理，不用載在許可證"
+    ],
+    "answer": 2,
+    "solution": "第 7 條把許可證的內容按場所、負責人及專任人員、經營項目、寵物種類與最大飼養數量及效期等區分。即使主管機關已有業者內部申報資料，種類與最大數量也需反映在許可證，不宜留到查核時再補。",
+    "explanation": "第 7 條把許可證的內容按場所、負責人及專任人員、經營項目、寵物種類與最大飼養數量及效期等區分。即使主管機關已有業者內部申報資料，種類與最大數量也需反映在許可證，不宜留到查核時再補。",
+    "optionExplanations": [
+      "數量與種類應一併載證",
+      "統一編號不能替代動物種類或數量",
+      "正確：完整列出漏項",
+      "兩項均屬法定證載內容"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "特定寵物業管理辦法第 7 條（民國 106/10/16 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060031&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1592",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1592,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "特定寵物寄養場所把隔壁店面納入營業面積，門牌未改、負責人不變。依《特定寵物業管理辦法》第 8 條，何種程序適用？",
+    "options": [
+      "未改門牌便可免辦任何程序",
+      "面積變更屬應重新申請許可的事項",
+      "只要事前向招租仲介報備即可",
+      "在現場張貼新版平面圖即可"
+    ],
+    "answer": 1,
+    "solution": "第 8 條把部分證載事項變動納入變更登記，但另列負責人、營業地址或面積變更為應重新申請許可的事項。題中即便地址未變，擴大營業範圍已改變准許面積，所以不能只作內部更新。",
+    "explanation": "第 8 條把部分證載事項變動納入變更登記，但另列負責人、營業地址或面積變更為應重新申請許可的事項。題中即便地址未變，擴大營業範圍已改變准許面積，所以不能只作內部更新。",
+    "optionExplanations": [
+      "門牌沒有變不影響面積項目的適用",
+      "正確：精確掌握面積亦為獨立觸發項目",
+      "不動產仲介不是主管機關",
+      "新版圖面是資料，不是重新許可"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "特定寵物業管理辦法第 8 條（民國 106/10/16 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060031&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1593",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1593,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "寄養店因店面整修暫停營業八個月，已有正當理由且下一階段可能無法於停業期限內復業。若要延長停業，單就《特定寵物業管理辦法》第 9 條，何者正確？",
+    "options": [
+      "有正當理由就能反覆自動展延",
+      "只有停業超過兩年才能報請延長",
+      "以營造契約工期作行政延長，不必報主管機關",
+      "得報地方主管機關核准延長，延長不超過一年且以一次為限"
+    ],
+    "answer": 3,
+    "solution": "在無法按停業期限復業，且理由正當時，辦法容許報請管轄地方主管機關核准延長。這不是工程延誤就自動生效；經核准的延長期間最長是一年，且只可辦一次。兩道限制都要隨整修排程一起評估。",
+    "explanation": "在無法按停業期限復業，且理由正當時，辦法容許報請管轄地方主管機關核准延長。這不是工程延誤就自動生效；經核准的延長期間最長是一年，且只可辦一次。兩道限制都要隨整修排程一起評估。",
+    "optionExplanations": [
+      "仍要主管機關核准且限一次",
+      "必須針對不能按期復業作申請，不以兩年為門檻",
+      "施工契約不能代替許可決定",
+      "正確：要件與期間限制均正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "特定寵物業管理辦法第 9 條（民國 106/10/16 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060031&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1594",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1594,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "業者將特定寵物業許可證鎖在行政櫃內，對外只顯示店名。就《特定寵物業管理辦法》第 10 條，設計上的證照展示應如何調整？",
+    "options": [
+      "把許可證懸掛在營業場所內明顯處",
+      "改由公司其他門市展示總公司證照即可",
+      "許可證放在抽屜即符規定，只在查核時取出",
+      "以店外商標圖樣代替"
+    ],
+    "answer": 0,
+    "solution": "法規要求的是將核發的許可證懸掛在營業場所內顯眼處，民眾可就該營業空間辨識許可資訊。證件並非只供內部檔案保管，公司的商標或其他據點的證照也不是這個場所的揭露方式。",
+    "explanation": "法規要求的是將核發的許可證懸掛在營業場所內顯眼處，民眾可就該營業空間辨識許可資訊。證件並非只供內部檔案保管，公司的商標或其他據點的證照也不是這個場所的揭露方式。",
+    "optionExplanations": [
+      "正確：展示標的、地點和可見度正確",
+      "應對應本營業場所展示",
+      "內藏無法達到明顯處要求",
+      "商標不是許可證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "特定寵物業管理辦法第 10 條（民國 106/10/16 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060031&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1595",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1595,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "某特定寵物店接受所在地政府依專門辦法評鑑，已經連續兩次評為丙等。就《特定寵物業管理辦法》第 14 條第 1 項，何者正確？",
+    "options": [
+      "只列一般建議，因評鑑不影響許可",
+      "須連續三次丙等才開始適用",
+      "地方主管機關應廢止許可",
+      "全國公會得改發原許可"
+    ],
+    "answer": 2,
+    "solution": "不同違規事由有「應」廢止及「得」廢止的區別。依地方主管機關依評鑑辦法辦理而連續兩次採丙等，屬第 14 條第一項明定應廢止的情形；此處不必再等第三次，也非由商業公會作許可決定。",
+    "explanation": "不同違規事由有「應」廢止及「得」廢止的區別。依地方主管機關依評鑑辦法辦理而連續兩次採丙等，屬第 14 條第一項明定應廢止的情形；此處不必再等第三次，也非由商業公會作許可決定。",
+    "optionExplanations": [
+      "法定結果不只是建議",
+      "條文規定兩次而非三次",
+      "正確：符合指定次數和應廢止效果",
+      "公會不是核發或廢止機關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "特定寵物業管理辦法第 14 條（民國 106/10/16 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060031&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1596",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1596,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "動物收容處所總樓地板面積 940 m²，其中只有 675 m² 屬可供動物活動區域。依《動物收容處所設置組織準則》第 2 條，收容量為多少隻？",
+    "options": [
+      "188 隻",
+      "94 隻",
+      "135 隻",
+      "187 隻"
+    ],
+    "answer": 2,
+    "solution": "該準則以可供動物活動的區域面積計算收容量，每隻動物須有五平方公尺，而非直接用含其他用途的總樓地板面積。按題設可用區域 675 平方公尺除以五，得 135 隻，並未把辦公等空間算入。",
+    "explanation": "該準則以可供動物活動的區域面積計算收容量，每隻動物須有五平方公尺，而非直接用含其他用途的總樓地板面積。按題設可用區域 675 平方公尺除以五，得 135 隻，並未把辦公等空間算入。",
+    "optionExplanations": [
+      "誤用總樓地板面積 940÷5",
+      "未採法定面積分母與活動區分子",
+      "正確：675÷5 得 135",
+      "仍把非活動區域誤納，非題定結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "動物收容處所設置組織準則第 2 條（民國 104/12/8 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0130029&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1597",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1597,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "某公立收容處所收容量為 200 隻。依《動物收容處所設置組織準則》第 3 條，不計較高的自訂人力需求，最低主管、獸醫、工作人員各為多少？",
+    "options": [
+      "2、2、5",
+      "1、1、5",
+      "1、2、5",
+      "1、2、4"
+    ],
+    "answer": 2,
+    "solution": "場所應有一位主管。獸醫人數按每一百隻至少一人；工作人員每四十隻至少一人。200 隻分別除以一百與四十，得到兩名獸醫及五名工作人員。工作人員不含主管，不能以主管抵掉名額。",
+    "explanation": "場所應有一位主管。獸醫人數按每一百隻至少一人；工作人員每四十隻至少一人。200 隻分別除以一百與四十，得到兩名獸醫及五名工作人員。工作人員不含主管，不能以主管抵掉名額。",
+    "optionExplanations": [
+      "主管法定配置一名，非按收容量倍增",
+      "200 隻需兩名獸醫",
+      "正確：完整套用主管和兩項人力比例",
+      "依 200÷40 需五名工作人員"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "動物收容處所設置組織準則第 3 條（民國 104/12/8 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0130029&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1598",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1598,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "公立動物收容處所改建，設計者把認領養作業全部放在辦公入口，未在動物舍配置任何認領養區。只問《動物收容處所設置組織準則》第 4 條的空間規定，何者正確？",
+    "options": [
+      "場所有任何辦公桌即可取代動物舍分區",
+      "認領養區僅向私營寵物店要求",
+      "認領養區是動物舍明定應含的分區，僅有入口辦公櫃檯不能取代",
+      "運動場面積加大可免規劃認領養區"
+    ],
+    "answer": 2,
+    "solution": "第 4 條同時有整體設施清單及動物舍的分區要求。認領養區屬後者，應於動物舍規劃可供認領養使用的區域；辦公入口的文書櫃檯可配合作業，但不能用來消去動物舍中應配置的分區。",
+    "explanation": "第 4 條同時有整體設施清單及動物舍的分區要求。認領養區屬後者，應於動物舍規劃可供認領養使用的區域；辦公入口的文書櫃檯可配合作業，但不能用來消去動物舍中應配置的分區。",
+    "optionExplanations": [
+      "辦公室與動物舍的需求不能互抵",
+      "此條適用收容處所設施",
+      "正確：正確區分行政接待與動物舍分區",
+      "沒有運動區替代認領養區的規定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "動物收容處所設置組織準則第 4 條（民國 104/12/8 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0130029&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1599",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1599,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "地方動物收容處所在大門放置開放參訪與認領養的時間、服務電話，但網站未公告，安排也沒包含任何例假日。依《公立動物收容處所管理規則》第 3 條，何者正確？",
+    "options": [
+      "只規定電話，時間不用公開",
+      "應在出入口及網站均公開，開放與辦理時段應含例假日",
+      "門口有告示就足夠",
+      "只要網站設一個無電話的表格即可"
+    ],
+    "answer": 1,
+    "solution": "規則要求民眾在到訪前與到場時都找得到資訊，因此出入口及網站都應公開開放參訪、辦理認領及認養的時間與服務電話。安排的開放及辦理時段須包括例假日，不能把例假日全部排除。",
+    "explanation": "規則要求民眾在到訪前與到場時都找得到資訊，因此出入口及網站都應公開開放參訪、辦理認領及認養的時間與服務電話。安排的開放及辦理時段須包括例假日，不能把例假日全部排除。",
+    "optionExplanations": [
+      "時間及服務電話均須揭露",
+      "正確：兩種公開渠道和例假日要求均符合",
+      "還欠網站公開及假日安排",
+      "缺電話，且仍須出入口公告"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "公立動物收容處所管理規則第 3 條（民國 104/8/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060082&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1600",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1600,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "民眾希望在公立動物收容處所已開放的參訪區拍照。就《公立動物收容處所管理規則》第 4 條，哪個規則適用？",
+    "options": [
+      "一律禁止，即使依規登記也不行",
+      "民眾經申報登記後，可在開放參訪區域拍照或攝影",
+      "只要門口看得到就可在非開放區自由拍攝",
+      "只有被委託做工程紀錄的人可拍"
+    ],
+    "answer": 1,
+    "solution": "本題限定在開放參訪區，並非詢問所有空間可否任意進入。規則容許一般民眾報登記後在該區拍照、攝影；有開放可拍的條件，不表示未登記可以直接拍，也不能把參訪區的許可擴張到其他範圍。",
+    "explanation": "本題限定在開放參訪區，並非詢問所有空間可否任意進入。規則容許一般民眾報登記後在該區拍照、攝影；有開放可拍的條件，不表示未登記可以直接拍，也不能把參訪區的許可擴張到其他範圍。",
+    "optionExplanations": [
+      "規則明文容許經登記拍攝",
+      "正確：登記與開放區域兩項均符合",
+      "能看見與依法屬開放參訪區並不相同",
+      "不須具有工程委託身分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "公立動物收容處所管理規則第 4 條（民國 104/8/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060082&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1601",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1601,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "某公立動物收容所改造欄舍，一案有適當通風、排水與照明，並依氣候提供散熱或保暖；另一案僅將設備改成美觀外觀，未改善上述環境條件。依《公立動物收容處所管理規則》第 13 條第 6 款，何者正確？",
+    "options": [
+      "只要通風就無須排水和照明",
+      "應滿足通風、排水、照明，並依氣候提供適當散熱或保暖",
+      "氣候變化完全不在此款考量內",
+      "可用裝修外觀替代通風"
+    ],
+    "answer": 1,
+    "solution": "第 13 條對欄舍明列應維持的空間環境，包括適當通風、排水及照明，並要按氣候變化提供散熱或保暖。良好的外觀有其用途，但不能補足工作環境與動物居住空間缺少的設施功能。",
+    "explanation": "第 13 條對欄舍明列應維持的空間環境，包括適當通風、排水及照明，並要按氣候變化提供散熱或保暖。良好的外觀有其用途，但不能補足工作環境與動物居住空間缺少的設施功能。",
+    "optionExplanations": [
+      "排水、照明同屬明列條件",
+      "正確：精確列出基本及氣候因應要求",
+      "條文要求隨氣候調整",
+      "裝修美觀不是通風要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "公立動物收容處所管理規則第 13 條（民國 104/8/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060082&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1602",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1602,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "一間犬貓寄養店適用《寵物業查核及評鑑辦法》，主張純寄養不繁殖買賣，因此評鑑完全不檢查飼養場所與主要設施。依第 6 條何者正確？",
+    "options": [
+      "只要沒有買賣，評鑑不看任何設施",
+      "只看營業額即可",
+      "場所及主要設施仍是評鑑項目，不屬寄養業排除項目",
+      "寄養業不用參加任何評鑑"
+    ],
+    "answer": 2,
+    "solution": "第 6 條把寵物飼養場所與主要設施列在第一款；對寄養業的排除僅及第三款至第七款。因為第一款未被排除，純寄養仍須接受場所與設施評鑑，不是所有項目都按繁殖買賣的方式審查。",
+    "explanation": "第 6 條把寵物飼養場所與主要設施列在第一款；對寄養業的排除僅及第三款至第七款。因為第一款未被排除，純寄養仍須接受場所與設施評鑑，不是所有項目都按繁殖買賣的方式審查。",
+    "optionExplanations": [
+      "純寄養不免第一款",
+      "營業額不能代替場所設施評鑑",
+      "正確：正確辨識一般評鑑與寄養例外界線",
+      "例外只限部分項目，不是全部評鑑免除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "寵物業查核及評鑑辦法第 6 條（民國 98/1/10 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060077&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1603",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1603,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "地方政府辦理一處特定寵物場所的查核與評鑑，業者擬只讓當天負責售票的臨時人員陪同，專任人員不用到場。依《寵物業查核及評鑑辦法》第 7 條，何者正確？",
+    "options": [
+      "場所有開門即可，不要求人員",
+      "該寵物業的專任人員應在場協助",
+      "當日可以用客服電話取代到場",
+      "只在有消費爭議時才需專任人員"
+    ],
+    "answer": 1,
+    "solution": "查核與評鑑不只考量能否進入場所，也需要有熟悉設施與照顧作業的人配合。第 7 條將在場協助義務配置給寵物業的專任人員，臨時售票人員陪同、電話協助或單純開門均不能取代。",
+    "explanation": "查核與評鑑不只考量能否進入場所，也需要有熟悉設施與照顧作業的人配合。第 7 條將在場協助義務配置給寵物業的專任人員，臨時售票人員陪同、電話協助或單純開門均不能取代。",
+    "optionExplanations": [
+      "法規另有專任人員到場要求",
+      "正確：人員身分與行為均符合",
+      "電話不符合在場",
+      "不是只有有爭議才適用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "寵物業查核及評鑑辦法第 7 條（民國 98/1/10 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060077&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1604",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1604,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "動物展示案把公開展示廳放在固定營業場所內，但稱動物的日常飼養空間一定不屬於展演場所。只依《動物展演管理辦法》第 2 條的定義與基地原則，何者正確？",
+    "options": [
+      "只要取得商業登記，無須符合土地及建築法規",
+      "有飼養空間就可在任意移動點對外展演",
+      "只有開放購票區才屬展演場所",
+      "展演空間與該動物飼養場所同屬定義範圍，並須位於固定營業場所及符合土地、建築相關規定"
+    ],
+    "answer": 3,
+    "solution": "該辦法對展演場所的範圍並不限於遊客能看見的空間，亦含該動物的飼養場所。空間須在固定營業場所內，且符合土地及建築相關規定，因此展示區與日常飼養區要一併納入規劃與檢核。",
+    "explanation": "該辦法對展演場所的範圍並不限於遊客能看見的空間，亦含該動物的飼養場所。空間須在固定營業場所內，且符合土地及建築相關規定，因此展示區與日常飼養區要一併納入規劃與檢核。",
+    "optionExplanations": [
+      "商業登記不等於符合土地與建築規定",
+      "有飼養空間不表示可任意移設展演",
+      "售票動線不能取代法定空間範圍",
+      "正確：場所定義和地點條件均符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "動物展演管理辦法第 2 條（民國 115/2/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060090&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1605",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1605,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "動物展演營運計畫目前只有售票與展示區平面配置，未納入飼養籠舍及相關環境。依《動物展演管理辦法》第 6 條第 1 項第 1 款，應補什麼？",
+    "options": [
+      "只補門面招牌的立面圖",
+      "把展演場所、飼養籠舍、建築物與環境納入配置圖，並詳述設施",
+      "法定用途文件可完全取代營運配置圖",
+      "只補公司廣告型錄"
+    ],
+    "answer": 1,
+    "solution": "營運計畫的配置圖須完整交代動物與展演關聯的場域，而非只畫給顧客使用的一段。該款把展演場所、飼養籠舍、建築物及相關環境通通納入，並要求設施詳細說明。門面行銷圖不具備這些用途。",
+    "explanation": "營運計畫的配置圖須完整交代動物與展演關聯的場域，而非只畫給顧客使用的一段。該款把展演場所、飼養籠舍、建築物及相關環境通通納入，並要求設施詳細說明。門面行銷圖不具備這些用途。",
+    "optionExplanations": [
+      "只畫招牌缺少後場與環境",
+      "正確：完整符合應呈現的配置範圍",
+      "其他證照與營運配置圖各有用途",
+      "型錄不能交代各空間及設施"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "動物展演管理辦法第 6 條（民國 115/2/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060090&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1606",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1606,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "地方主管機關審查展演動物營運計畫，擬只聘兩位專家讀圖，而且不作實地勘查。依《動物展演管理辦法》第 7 條，哪項修正符合規定？",
+    "options": [
+      "只要主管機關書審通過，即不必請專家",
+      "改由業者自行選一名員工驗證",
+      "增加第三名設計者就好，全部可免現勘",
+      "從中央專家學者資料庫遴選至少三人，至少勘查一次，並有各類物種對應及動物福利領域專家"
+    ],
+    "answer": 3,
+    "solution": "第 7 條要求地方主管機關依中央建立的資料庫遴選三位以上專家，除提供專業意見外，至少進行一次實地勘查。成員也須包括各類展演動物物種對應領域與動物福利領域的專家，各至少一位。",
+    "explanation": "第 7 條要求地方主管機關依中央建立的資料庫遴選三位以上專家，除提供專業意見外，至少進行一次實地勘查。成員也須包括各類展演動物物種對應領域與動物福利領域的專家，各至少一位。",
+    "optionExplanations": [
+      "依法應有專家協助，不是純書面裁量",
+      "由業者員工自查不能代替審查制度",
+      "至少一次實地勘查不可省，領域亦須合規",
+      "正確：符合來源、人數、領域及現勘門檻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "動物展演管理辦法第 7 條（民國 115/2/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060090&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1607",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1607,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "動物展演申請的營運計畫列 120 隻，均應計入保證金，且不包含附表動物。依《動物展演管理辦法》第 8 條，只算基本保證金，金額為何？",
+    "options": [
+      "30 萬元",
+      "100 萬元",
+      "75 萬元",
+      "50 萬元"
+    ],
+    "answer": 3,
+    "solution": "以應計入的 120 隻對照級距，落在一百隻以上、未滿三百隻，基本保證金為新臺幣 50 萬元。題目排除附表動物，所以無須再加計百分之五十；也沒有其他減列動物可把數量降到較低級距。",
+    "explanation": "以應計入的 120 隻對照級距，落在一百隻以上、未滿三百隻，基本保證金為新臺幣 50 萬元。題目排除附表動物，所以無須再加計百分之五十；也沒有其他減列動物可把數量降到較低級距。",
+    "optionExplanations": [
+      "30 萬元對應十隻以上未滿百隻",
+      "100 萬元是三百隻以上未滿六百隻的級距",
+      "誤加發生於附表動物的加額",
+      "正確：120 落在第 3 款級距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "動物展演管理辦法第 8 條（民國 115/2/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060090&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1608",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1608,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "展演申請人依法檢附租用展演場所的合法使用證明，證明期限從申請核定日算只剩兩年。假設其餘要件完備，依《動物展演管理辦法》第 12 條，許可證最長到何時？",
+    "options": [
+      "自核定日起七年",
+      "自核定日起五年，與合法使用期限無關",
+      "不得逾所證明的合法使用期間，題中最長兩年",
+      "期限固定三年，任何情況都不變"
+    ],
+    "answer": 2,
+    "solution": "動物展演許可管理有兩道期間限制：一般上限五年，以及不得超過法定證明文件所載的合法使用期間。本題合法使用剩兩年，比一般五年上限早到，因此核准期間不能超出兩年，且非一律核給五年。",
+    "explanation": "動物展演許可管理有兩道期間限制：一般上限五年，以及不得超過法定證明文件所載的合法使用期間。本題合法使用剩兩年，比一般五年上限早到，因此核准期間不能超出兩年，且非一律核給五年。",
+    "optionExplanations": [
+      "超過五年通則與兩年文件時限",
+      "忽視合法使用期間的獨立限制",
+      "正確：取兩道上限中較短者",
+      "沒有不論文件內容一律三年的規定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "動物展演管理辦法第 12 條（民國 115/2/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060090&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1609",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1609,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "動物展演場所已依法懸掛許可證。另印紙質尺寸為 200 mm×280 mm 的宣傳卡，材質適合印刷。依《動物展演管理辦法》第 13 條第 1 項，卡片上得否省略許可證字號？",
+    "options": [
+      "只要已在現場懸掛，任何尺寸紙卡都免印許可證字號",
+      "可，因卡片面積低於該條門檻，但場所內懸掛義務仍獨立存在",
+      "可以，且連現場懸掛亦可省略",
+      "不得，因材質適合印刷就排除面積例外"
+    ],
+    "answer": 1,
+    "solution": "宣傳載體面積小於 210×297＝62,370 平方毫米，或材質不適合揭露，任一即可免在該載體揭露。本題紙卡 200×280＝56,000 平方毫米，雖可印刷仍符合面積例外；現場懸掛則不因這張卡的大小免除。",
+    "explanation": "宣傳載體面積小於 210×297＝62,370 平方毫米，或材質不適合揭露，任一即可免在該載體揭露。本題紙卡 200×280＝56,000 平方毫米，雖可印刷仍符合面積例外；現場懸掛則不因這張卡的大小免除。",
+    "optionExplanations": [
+      "現場懸掛不普遍免除宣傳揭露",
+      "正確：數字及現場義務皆正確",
+      "例外只及宣傳載體字號揭露",
+      "面積和材質是擇一的例外依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "動物展演管理辦法第 13 條（民國 115/2/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060090&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1610",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1610,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "動物展演營運計畫所載的展演空間為 150 m²。已縮減 32 m²，本次再縮減 18 m²，假設相對原計畫計算且尚未因既有縮減完成變更。依《動物展演管理辦法》第 14 條，何者正確？",
+    "options": [
+      "本次僅 18 m²，不須計前次",
+      "累計減少恰達原計畫的三分之一，應向發證機關申請許可變更",
+      "只要總營業樓地板所有權不變，縮減不必檢查",
+      "必須超過三分之一，等於不算"
+    ],
+    "answer": 1,
+    "solution": "該款採累計減少，且門檻為達三分之一。兩次合計減少 32＋18＝50 平方公尺，以原列展演空間 150 平方公尺作分母，恰為三分之一，所以已進到須申請許可變更的範圍，不能拆成兩次分別看。",
+    "explanation": "該款採累計減少，且門檻為達三分之一。兩次合計減少 32＋18＝50 平方公尺，以原列展演空間 150 平方公尺作分母，恰為三分之一，所以已進到須申請許可變更的範圍，不能拆成兩次分別看。",
+    "optionExplanations": [
+      "規定要求合計既有減少量",
+      "正確：累計及等於門檻均正確",
+      "變更看營運計畫空間，不看所有權是否改變",
+      "條文用達，包含恰等於"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "動物展演管理辦法第 14 條（民國 115/2/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060090&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1611",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1611,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "動物展演業者遺失紙本許可證，需要補發。依《動物展演管理辦法》第 16 條，哪種作法符合這種情況？",
+    "options": [
+      "只須向房東請求影本，無須申請",
+      "填申請書、檢附規定文件及遺失切結書，向發證機關申請",
+      "張貼自行影印的許可證即完成補發",
+      "必須繳回已遺失的許可證正本"
+    ],
+    "answer": 1,
+    "solution": "第 16 條把換發及補發的共同申請與文件要求列在一起，再針對遺失而補發的情形另准提交遺失切結書。故業者毋須繳回已不存在的正本，但仍須填具申請書、附相關文件並送發證機關。",
+    "explanation": "第 16 條把換發及補發的共同申請與文件要求列在一起，再針對遺失而補發的情形另准提交遺失切結書。故業者毋須繳回已不存在的正本，但仍須填具申請書、附相關文件並送發證機關。",
+    "optionExplanations": [
+      "房東不是補發機關",
+      "正確：符合補發文件與正確申請機關",
+      "自行影印沒有發證機關的補發效果",
+      "補發時可用遺失切結，並非繳回遺失正本"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "動物展演管理辦法第 16 條（民國 115/2/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060090&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1612",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1612,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "動物展演場所歇業，預定把動物安置於另一經同意的展演場所。依《動物展演管理辦法》第 17 條第 1 項第 3 款，安置文件還要說明什麼？",
+    "options": [
+      "接收場所所有人或管理人同意代管，且接受發證機關稽查",
+      "提出收受意向即可，不能記載後續稽查",
+      "只需目的場所照片",
+      "只要提交車資估價單"
+    ],
+    "answer": 0,
+    "solution": "法規並不將歇業遷出視為動物安置責任終點。安置於其他展演場所或交他人管領，業者應有接收方所有人或管理人的文件，證明願意代管，並接受原發證機關稽查，讓後續照護安排可核對。",
+    "explanation": "法規並不將歇業遷出視為動物安置責任終點。安置於其他展演場所或交他人管領，業者應有接收方所有人或管理人的文件，證明願意代管，並接受原發證機關稽查，讓後續照護安排可核對。",
+    "optionExplanations": [
+      "正確：代管及接受稽查皆有書面依據",
+      "單純代管意向缺少接受稽查",
+      "照片無法證明同意兩項事項",
+      "費用資料不能證明接收同意"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "動物展演管理辦法第 17 條（民國 115/2/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060090&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1613",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1613,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "寵物及動物設施管理",
+    "question": "展演動物者原以有效租約使用動物展演場所，後依法終止租用且已喪失場地使用權。依《動物展演管理辦法》第 21 條，何者正確？",
+    "options": [
+      "地方主管機關應因喪失展演場所土地或建物使用權而廢止許可",
+      "可用其他分店的租約直接維持原址許可",
+      "即使場地使用權消失，原許可應無條件繼續",
+      "只有超過許可本身效期才可能失效"
+    ],
+    "answer": 0,
+    "solution": "許可的成立不表示營業人從此永久具有展演場所使用權。第 21 條明定取得許可後，若喪失展演場所內土地或建物使用權利，屬地方主管機關應廢止的情況，不必等證照票面效期屆滿，也不能用不相干的場地代替。",
+    "explanation": "許可的成立不表示營業人從此永久具有展演場所使用權。第 21 條明定取得許可後，若喪失展演場所內土地或建物使用權利，屬地方主管機關應廢止的情況，不必等證照票面效期屆滿，也不能用不相干的場地代替。",
+    "optionExplanations": [
+      "正確：符合使用權喪失後的明定效果",
+      "其他場所租約未恢復原址權利",
+      "使用權喪失是法定廢止事由",
+      "效期不是唯一影響許可的因素"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列臺灣官方已施行版本，僅供題設演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "動物展演管理辦法第 21 條（民國 115/2/12 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0060090&flno=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1355",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1355,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的堆疊荷載會計",
+    "question": "四個相同單元在教學模型串疊，每個單元一個指定角點分擔 42 kN 自重。題定同一直線各樓層承點完全對齊、沒有其他分流；第二高的單元上下界面壓力差為何？",
+    "options": [
+      "168 kN",
+      "84 kN",
+      "42 kN",
+      "126 kN"
+    ],
+    "answer": 2,
+    "solution": "把第二高單元單獨取作自由體，其指定角點由上方接過荷重，並額外加入本單元的 42 kN，故下界面比上界面多出 42 kN。累積層數會改變兩界面的絕對值，不改變本層荷載所造成的差值。",
+    "explanation": "把第二高單元單獨取作自由體，其指定角點由上方接過荷重，並額外加入本單元的 42 kN，故下界面比上界面多出 42 kN。累積層數會改變兩界面的絕對值，不改變本層荷載所造成的差值。",
+    "optionExplanations": [
+      "這對應更下方全疊累計，不是相鄰界面差。",
+      "84 kN 是此單元下界面的絕對力。",
+      "正確：自由體上下力之差就是本層加入的自重分量。",
+      "相當於記入另外一層，也不是本層力差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST 收錄 NEHRP 技術文件：建築力流與連接的連續性",
+        "url": "https://nehrpsearch.nist.gov/static/files/NIST/PB2002104220.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1356",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1356,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的錯層累計",
+    "question": "上層模組某壓力路徑總反力為 96 kN，其中 36 kN 由中層轉移梁送至第二條下層支承，原路徑其餘向下；中層在原路徑另加入自重 24 kN。若中層以下不再有分流，原路徑通過下接口是多少？",
+    "options": [
+      "96 kN",
+      "120 kN",
+      "84 kN",
+      "60 kN"
+    ],
+    "answer": 2,
+    "solution": "上方入流 96 kN 先扣轉移到另一支承的 36 kN，留 60 kN，再增加中層自身送入此路徑的 24 kN，合為 84 kN。可用中層自由體平衡驗核：96＋24＝36＋84，能區分橫向改道與新增荷載。",
+    "explanation": "上方入流 96 kN 先扣轉移到另一支承的 36 kN，留 60 kN，再增加中層自身送入此路徑的 24 kN，合為 84 kN。可用中層自由體平衡驗核：96＋24＝36＋84，能區分橫向改道與新增荷載。",
+    "optionExplanations": [
+      "套用上界面力，忽略中段流入與流出。",
+      "未扣掉轉移至別支承的 36 kN。",
+      "正確：扣除分流後加上此路徑承擔的自重。",
+      "只計上方原路徑剩餘，不含中層新增的 24 kN。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST 收錄 NEHRP 技術文件：建築力流與連接的連續性",
+        "url": "https://nehrpsearch.nist.gov/static/files/NIST/PB2002104220.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1357",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1357,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的界面勘誤",
+    "question": "模組出廠品質查驗已記錄框四角各自標高。安裝後須確認承壓面是否同時接觸；報告只有吊裝就位前兩個不同模組的角點標高。哪項資料最直接補上？",
+    "options": [
+      "就位後用同一基準測最終接口相對標高與實際接觸",
+      "將兩模組出廠標高取平均，視為界面已貼合",
+      "再印出原模組型錄首頁",
+      "看外牆接縫線是否漂亮，忽略角點"
+    ],
+    "answer": 0,
+    "solution": "最終接觸由兩個配合件在現場的相對位置與接合細部共同決定。出廠數值可查單體幾何，但不能取代現場落座狀態。應以可比基準量測相對標高，並直接記錄實際接觸區或殘留縫隙。",
+    "explanation": "最終接觸由兩個配合件在現場的相對位置與接合細部共同決定。出廠數值可查單體幾何，但不能取代現場落座狀態。應以可比基準量測相對標高，並直接記錄實際接觸區或殘留縫隙。",
+    "optionExplanations": [
+      "正確：須補最終階段實際接口的配對量測。",
+      "平均值可能掩蓋不同角的相對高差。",
+      "型錄無法提供本案現場落座反應。",
+      "外裝線條不提供角點接觸證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC/MBI 1205：離場建築製造與現場查驗",
+        "url": "https://shop.iccsafe.org/media/wysiwyg/material/7058S21-Sample.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1358",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1358,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的裝配間隙預算",
+    "question": "某教學模組接縫名義寬 20 mm。左模組端線向接縫內偏 5 mm，右模組配合面也向縫內偏 3 mm。依圖題定須保留至少 14 mm 淨寬，才可納入示範接合件。何者正確？",
+    "options": [
+      "實際淨寬 12 mm，少 2 mm",
+      "實際淨寬 28 mm，可納入",
+      "實際淨寬 18 mm，可納入",
+      "實際淨寬 15 mm，剛超過限制"
+    ],
+    "answer": 0,
+    "solution": "兩個配合面都朝中間接縫移動，會各自減少空隙，故餘寬為 20－5－3＝12 mm。按題定要求，和 14 mm 相比少 2 mm。不應只把左右偏量做差，因兩者雖來自反方向構件，卻同樣侵占淨縫。",
+    "explanation": "兩個配合面都朝中間接縫移動，會各自減少空隙，故餘寬為 20－5－3＝12 mm。按題定要求，和 14 mm 相比少 2 mm。不應只把左右偏量做差，因兩者雖來自反方向構件，卻同樣侵占淨縫。",
+    "optionExplanations": [
+      "正確：對每一側分別扣減，再與題定需求比較。",
+      "加上兩個偏值相當於兩側都遠離中縫。",
+      "兩側都侵入，用差 5－3 當總侵入錯誤。",
+      "只扣左模組，漏掉右側偏量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC／NYIT CfOC：模組外框與模組接口標準計畫（技術背景）",
+        "url": "https://www.iccsafe.org/about/periodicals-and-newsroom/international-code-council-and-center-for-offsite-construction-collaborate-to-establish-modular-interface-standards/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1359",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1359,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的閉合驗證",
+    "question": "兩個平面模組各自固定後，一支工廠加工的跨縫桿件未能無力貼合。現場量得兩銷孔中心在全域坐標相比差 6 mm，其中支承架有 4 mm 的同期平移錄值，兩銷孔都相對同支架。只問該共同平移是否能解釋孔中心差。何者正確？",
+    "options": [
+      "不能計算，因所有量測須改成英制",
+      "能，因先將 6 mm 減掉 4 mm 後只差 2 mm",
+      "能，兩孔中心總差應為 10 mm",
+      "不能，共同平移在兩孔的相對坐標中會抵消"
+    ],
+    "answer": 3,
+    "solution": "共同平移同時加在兩個孔的全域位置上，由兩孔位置相減時會消除。若 6 mm 已是兩孔間的相對偏差，就不能再扣一次共同平移。仍需查各孔的相對安裝位置、整體轉動或其他不共同的變形。",
+    "explanation": "共同平移同時加在兩個孔的全域位置上，由兩孔位置相減時會消除。若 6 mm 已是兩孔間的相對偏差，就不能再扣一次共同平移。仍需查各孔的相對安裝位置、整體轉動或其他不共同的變形。",
+    "optionExplanations": [
+      "單位換算不影響相對座標關係。",
+      "4 mm 已在相對值換算中抵銷，不能再扣。",
+      "把共同移動重複加入相對偏差。",
+      "正確：分清全域位移與配合面之間的相對量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC／NYIT CfOC：模組外框與模組接口標準計畫（技術背景）",
+        "url": "https://www.iccsafe.org/about/periodicals-and-newsroom/international-code-council-and-center-for-offsite-construction-collaborate-to-establish-modular-interface-standards/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1360",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1360,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的荷載面分離",
+    "question": "兩個模組間以一組件承壓，另一組件提供接縫水平方向連接。一次運輸階段的分析尚未裝上第二組件。就橫向荷載模型，何者合理？",
+    "options": [
+      "把工廠與現場兩種接法平均，得運輸階段剛度",
+      "承壓面積足夠即可忽略其他方向的荷載",
+      "已設承壓組件就等於所有橫向連接也到位",
+      "按該工序的已裝構造辨認可用橫向力路，不把尚未裝件認列"
+    ],
+    "answer": 3,
+    "solution": "受壓傳力與沿界面的水平連接不同，且工序決定哪些零件存在和哪些方向受拘束。運輸模型應採用當時的實際構造與其他已確認的傳力路徑，不能把終局才出現的接合納入暫態模型。",
+    "explanation": "受壓傳力與沿界面的水平連接不同，且工序決定哪些零件存在和哪些方向受拘束。運輸模型應採用當時的實際構造與其他已確認的傳力路徑，不能把終局才出現的接合納入暫態模型。",
+    "optionExplanations": [
+      "不同工序不能靠平均成為真實的條件。",
+      "垂直承壓能力不能替代水平力路的確認。",
+      "承壓存在不代表題定水平方向件已裝。",
+      "正確：模型與施工階段一致才有適當的邊界。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC/MBI 1200：離場及模組化建築之設計、製造與組裝",
+        "url": "https://codes-conv.iccsafe.org/content/ICC12002021P1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1361",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1361,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的接住與接續",
+    "question": "模型中四個角支點的垂直反力為 22、24、27、27 kN，所有水平轉接件未裝。裝配需另做一個平面內剪切試驗。只問本組反力紀錄能提供什麼？",
+    "options": [
+      "能證明四角垂直剛度完全相同",
+      "只支援這次垂直總力 100 kN 的分配，不證明未測的平面內剪切接口",
+      "必有 100 kN 的平面內剪力已在接縫上",
+      "能同時證明平面內剪力可經接縫傳遞"
+    ],
+    "answer": 1,
+    "solution": "將四個豎向反力相加得 100 kN，對應這次垂直傳力和各角受力。它不包含平面內剪力連接是否作用的資料，尤其題定另一組件未裝。即使荷載方向分量的數值同為 kN，所支持的受力機制也不同。",
+    "explanation": "將四個豎向反力相加得 100 kN，對應這次垂直傳力和各角受力。它不包含平面內剪力連接是否作用的資料，尤其題定另一組件未裝。即使荷載方向分量的數值同為 kN，所支持的受力機制也不同。",
+    "optionExplanations": [
+      "反力對剛度的推論還需位移與輸入條件。",
+      "正確：限於測到的方向與試驗時構造，不能越級外推。",
+      "總反力的方向為豎向，不能直接改列水平力。",
+      "垂直承壓資料不是水平連接的測試。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC/MBI 1205：離場建築製造與現場查驗",
+        "url": "https://shop.iccsafe.org/media/wysiwyg/material/7058S21-Sample.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1362",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1362,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的結構分類",
+    "question": "兩間工廠製作的衛浴盒送到工地。甲只承受本身設備並由宿主樓板支承，乙依契約圖書兼作上層的主要承力盒體。哪種說法最有根據？",
+    "options": [
+      "有給排水就不能承受任何力",
+      "應由構件是否參與大樓的主要力流來區分，不能只看盒狀外觀",
+      "凡工廠製衛浴盒必為主要結構模組",
+      "外形相同即可交換承重用途"
+    ],
+    "answer": 1,
+    "solution": "外形及預製地點不直接界定構造任務。甲是由宿主結構承托的設備空間，乙則依題定另外參與上層主要承重。辨識時要核對圖說的界面與受力路徑，不把設備模組和承重模組混認。",
+    "explanation": "外形及預製地點不直接界定構造任務。甲是由宿主結構承托的設備空間，乙則依題定另外參與上層主要承重。辨識時要核對圖說的界面與受力路徑，不把設備模組和承重模組混認。",
+    "optionExplanations": [
+      "甲仍有自身及設備重量，需由宿主承擔。",
+      "正確：照圖示受力功能及邊界辨識。",
+      "相同出廠方式並不指定結構身份。",
+      "外形相似不能證明承重與連接可互換。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC/MBI 1200：離場及模組化建築之設計、製造與組裝",
+        "url": "https://codes-conv.iccsafe.org/content/ICC12002021P1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1363",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1363,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "模組框的支承和懸空幾何",
+    "question": "某模型模組質量均勻，長 6 m，儲放時兩根橫梁以左右對稱位置支承。方案甲各距端部 1.0 m，方案乙各距端部 1.5 m；兩方案同承自重，端部皆為懸出。只比較端部均布重造成的左支點懸出負彎矩，乙／甲為何？",
+    "options": [
+      "2.25",
+      "1.50",
+      "1.00",
+      "3.00"
+    ],
+    "answer": 0,
+    "solution": "取左側懸出段作自由體。均布重的合力為 wL，作用點在距支點 L/2，故負彎矩的大小為 wL²/2。兩案比較比值為 (1.5/1.0)²＝2.25；對稱支承反力相同並不使各位置的構件內力相同。",
+    "explanation": "取左側懸出段作自由體。均布重的合力為 wL，作用點在距支點 L/2，故負彎矩的大小為 wL²/2。兩案比較比值為 (1.5/1.0)²＝2.25；對稱支承反力相同並不使各位置的構件內力相同。",
+    "optionExplanations": [
+      "正確：同一均布重下懸出負彎矩與懸出長度平方成比。",
+      "只使用荷重合力的長度比，漏掉力臂。",
+      "兩方案反力可相同，支點外的懸出長度不同。",
+      "平方項不是長度以其他倍率任意相乘。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC/MBI 1200：離場及模組化建築之設計、製造與組裝",
+        "url": "https://codes-conv.iccsafe.org/content/ICC12002021P1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1364",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1364,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的牆面配置",
+    "question": "上層單元本身可抗一個方向的側移，但現場配置使其端牆落在下一層開放長廊上方，下一樓層正下沒有相對應豎向抗側構件。模型最需額外辨認哪項？",
+    "options": [
+      "上層端牆是否能經已設計的轉移途徑把水平力送到下層抗側系統",
+      "端牆移位必使上一層受力完全消失",
+      "把下層走廊上的活動櫃體算抗側構件",
+      "上層牆有板材就不必考慮下一層"
+    ],
+    "answer": 0,
+    "solution": "上一層端牆承得的水平力仍要傳向基礎。若下一層不在同一抵抗線上，必須能辨認樓板、集力構件或經核定的轉接結合是否把力送至另一抵抗線；僅知道上端牆自身有效，尚未證明下游路徑。",
+    "explanation": "上一層端牆承得的水平力仍要傳向基礎。若下一層不在同一抵抗線上，必須能辨認樓板、集力構件或經核定的轉接結合是否把力送至另一抵抗線；僅知道上端牆自身有效，尚未證明下游路徑。",
+    "optionExplanations": [
+      "正確：將上下層不對位的落差化為一個需要查清的力流。",
+      "荷載路徑改變，不意味上層荷載消失。",
+      "活動家具不能自動作為核實的抗側構件。",
+      "上層材料不回答如何連到下一層支承。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST 收錄 NEHRP 技術文件：建築力流與連接的連續性",
+        "url": "https://nehrpsearch.nist.gov/static/files/NIST/PB2002104220.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1365",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1365,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的上下面位移",
+    "question": "某模組組合試驗以同一基準同時量 3 個水平站點。自地面起為底側接口 +1 mm、模組上框 +7 mm、上層相鄰模組下框 +9 mm，方向同一。只就已量到的變形分解，下面模組自身框架側移與上接縫相對滑移量依序為何？",
+    "options": [
+      "6、2 mm",
+      "6、8 mm",
+      "8、2 mm",
+      "7、9 mm"
+    ],
+    "answer": 0,
+    "solution": "模組本體的上下端位移差為 7－1＝6 mm。上接縫的兩側相鄰量點在 7 和 9 mm，因此相對滑移量為 9－7＝2 mm。若直接拿各站的絕對讀值當構件變位，就會把整體平移分量重複折入。",
+    "explanation": "模組本體的上下端位移差為 7－1＝6 mm。上接縫的兩側相鄰量點在 7 和 9 mm，因此相對滑移量為 9－7＝2 mm。若直接拿各站的絕對讀值當構件變位，就會把整體平移分量重複折入。",
+    "optionExplanations": [
+      "正確：按本體與界面分別取所屬量測點之差。",
+      "把已含框架變形的總差重複放到接縫欄。",
+      "8 mm 是由最低到最高所量到的總相對位移。",
+      "使用絕對位移而非同段兩端差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC／NYIT CfOC：模組外框與模組接口標準計畫（技術背景）",
+        "url": "https://www.iccsafe.org/about/periodicals-and-newsroom/international-code-council-and-center-for-offsite-construction-collaborate-to-establish-modular-interface-standards/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1366",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1366,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的固定基線",
+    "question": "工廠用四邊平面夾具把箱體保持方正才量兩條對角線；拆夾具後未測。工地裝設前發現自由狀態其中一條對角比另一條長。比對兩階段時哪個說法可靠？",
+    "options": [
+      "不等對角必定由長途運輸造成",
+      "夾持讀到方正便已證明所有自由狀態也方正",
+      "工廠夾持與自由狀態邊界不同，應按相同基線再比較",
+      "把兩次不同狀態的對角線均值相減即可消除夾具影響"
+    ],
+    "answer": 2,
+    "solution": "夾具可以暫時施加位置拘束，而拆夾具後模組可能受原始幾何、殘餘變形或儲運條件影響。若要定位何時出現差異，須在可比較支承及拘束下重測並追溯狀態，不能用一筆夾持讀數確定成因。",
+    "explanation": "夾具可以暫時施加位置拘束，而拆夾具後模組可能受原始幾何、殘餘變形或儲運條件影響。若要定位何時出現差異，須在可比較支承及拘束下重測並追溯狀態，不能用一筆夾持讀數確定成因。",
+    "optionExplanations": [
+      "目前缺少出廠時的自由狀態資料，不能唯一定位。",
+      "當時被夾住的幾何不等於卸夾後幾何。",
+      "正確：多出或少掉拘束本身就改變量測條件。",
+      "幾何平均不能辨識夾具造成的狀態差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC/MBI 1205：離場建築製造與現場查驗",
+        "url": "https://shop.iccsafe.org/media/wysiwyg/material/7058S21-Sample.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1367",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1367,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的階段差額",
+    "question": "現場教室原型有兩道可個別銷接的側框連接件。題定同一方向試驗時，只有左件鎖緊測得側向反力 11 kN；兩件都鎖緊時，在完全同樣的位移和邊界下量得總反力 27 kN。若題定兩件獨立並聯，右件反力貢獻是多少？",
+    "options": [
+      "11 kN",
+      "16 kN",
+      "13.5 kN",
+      "38 kN"
+    ],
+    "answer": 1,
+    "solution": "獨立並聯且維持相同位移，左件在第二試驗仍提供 11 kN。故兩次反力差 27－11＝16 kN 可在本題中歸給右件。若鎖上後會重新改變左件位移或接觸狀態，就不能直接採差值歸因。",
+    "explanation": "獨立並聯且維持相同位移，左件在第二試驗仍提供 11 kN。故兩次反力差 27－11＝16 kN 可在本題中歸給右件。若鎖上後會重新改變左件位移或接觸狀態，就不能直接採差值歸因。",
+    "optionExplanations": [
+      "這是左件單獨作用時的力，不是新增反力。",
+      "正確：利用題定獨立並聯與等位移求新增貢獻。",
+      "將總力平均分給兩件，題目沒有給剛度相同。",
+      "把兩次試驗的總力再加在一起，重複計左件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC／NYIT CfOC：模組外框與模組接口標準計畫（技術背景）",
+        "url": "https://www.iccsafe.org/about/periodicals-and-newsroom/international-code-council-and-center-for-offsite-construction-collaborate-to-establish-modular-interface-standards/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1368",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1368,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的邊框共同作用",
+    "question": "兩上層模組原模型將相鄰側框結點設為共用自由度。現場只有兩個離散節點以螺栓接合，其餘節點之間是機電空隙。作為模型校核，下列何者最妥？",
+    "options": [
+      "保留全長完全共同位移，因有兩處螺栓",
+      "將整排節點全部移除，含兩處核定螺栓",
+      "機電空隙本身提供無窮剛性",
+      "按實際離散傳力位置與可滑動方向調整，而不是憑空共有整排節點"
+    ],
+    "answer": 3,
+    "solution": "共有自由度在模型中施加的是指定方向的完整位移相容。只有兩處離散接合時，其他位置的共同位移需要獨立證據，不能以整排剛接代替。維持已確認連接，並把其方向、位置和實際間隙回寫模型。",
+    "explanation": "共有自由度在模型中施加的是指定方向的完整位移相容。只有兩處離散接合時，其他位置的共同位移需要獨立證據，不能以整排剛接代替。維持已確認連接，並把其方向、位置和實際間隙回寫模型。",
+    "optionExplanations": [
+      "兩點的連接不能自動延伸成全長剛接。",
+      "以全不連代替也無法反映確實有的螺栓。",
+      "空隙不會主動傳力。",
+      "正確：將力流拘束放在存在的實物連接上。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC／NYIT CfOC：模組外框與模組接口標準計畫（技術背景）",
+        "url": "https://www.iccsafe.org/about/periodicals-and-newsroom/international-code-council-and-center-for-offsite-construction-collaborate-to-establish-modular-interface-standards/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1369",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1369,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的反力成對取值",
+    "question": "試驗把兩盒的接頭內力分開輸出。就同一接觸對，A 對 B 的傳力輸出為朝右 9 kN；B 端的報表也寫「9 kN」，卻未說是本體受力或對外作用力。擬製作同一張整體自由體圖，何者恰當？",
+    "options": [
+      "只要兩數相同，就證明 A、B 皆無其他外力",
+      "先統一定義，同一接觸對的作用與反作用在整體自由體中抵銷",
+      "把 B 報表刪掉，就有 9 kN 的對地外力",
+      "把 9＋9＝18 kN 當成外力"
+    ],
+    "answer": 1,
+    "solution": "成對接觸力是兩模組彼此作用，個別自由體上的方向相反。在 A+B 的整體自由體，這對內力相互抵銷，不加入總外力。輸出只列絕對值，須判明作用對象和符號，不能把同一對力重複加總。",
+    "explanation": "成對接觸力是兩模組彼此作用，個別自由體上的方向相反。在 A+B 的整體自由體，這對內力相互抵銷，不加入總外力。輸出只列絕對值，須判明作用對象和符號，不能把同一對力重複加總。",
+    "optionExplanations": [
+      "內力成對不排除各模組另有外部作用。",
+      "正確：統一報表對象及正負後，在整體圖排除內力。",
+      "少一筆報表不會把內力變成地面外力。",
+      "將同一成對內力錯列為兩個外部載荷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST 收錄 NEHRP 技術文件：建築力流與連接的連續性",
+        "url": "https://nehrpsearch.nist.gov/static/files/NIST/PB2002104220.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1370",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1370,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的細部受力依據",
+    "question": "同一接頭上下都有構造，但施工文件只查得下方承壓板的配置，而上方的防拔連接件缺少安裝證明。模型出現上拔作用。報告怎麼說最精確？",
+    "options": [
+      "把承壓板強度數據直接當防拔容量",
+      "沒有上拔資料就可把上拔作用改為零",
+      "應分開記錄重力路徑已知、上拔力路仍待證實",
+      "已證明有承壓板，所以能確定抵抗上拔"
+    ],
+    "answer": 2,
+    "solution": "承壓與上拔的傳力方向和可能接觸狀態不同。下方承壓構造的資料可支持重力路徑的查核，卻不能證明上方防拔件已施工及能接續其他承力件。應按作用方向列出確知的界面與仍缺的驗證。",
+    "explanation": "承壓與上拔的傳力方向和可能接觸狀態不同。下方承壓構造的資料可支持重力路徑的查核，卻不能證明上方防拔件已施工及能接續其他承力件。應按作用方向列出確知的界面與仍缺的驗證。",
+    "optionExplanations": [
+      "材料強度不會自動建立完整上拔路徑。",
+      "缺資料不是外部作用消失的證據。",
+      "正確：先維持荷載與查證機制分離。",
+      "下方承壓板有資料，不代表反向抗拉裝置已確認。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC/MBI 1205：離場建築製造與現場查驗",
+        "url": "https://shop.iccsafe.org/media/wysiwyg/material/7058S21-Sample.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1371",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1371,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的量測支持條件",
+    "question": "同一盒體工廠階段由完整底框連續支承，現場靜載檢查僅在四角落座。同一荷載位置下中央變形較大，哪項推論最合理？",
+    "options": [
+      "只要工廠量過，現場較大變形一定是材料壞了",
+      "兩次測量語意不同，可直接選較美觀讀值",
+      "四角支承有多點，理論上變形必為零",
+      "先核對連續支承和角支承的模型差異，不能把支承影響直接當材料退化"
+    ],
+    "answer": 3,
+    "solution": "底框連續支承和只有四角承力，會在框架內改變跨度與相對變形。兩試驗即使荷重一致，支承配置不同也可能得到不同撓度。先在相同邊界比較或量化已知邊界變化，再歸因材料或加工的變化。",
+    "explanation": "底框連續支承和只有四角承力，會在框架內改變跨度與相對變形。兩試驗即使荷重一致，支承配置不同也可能得到不同撓度。先在相同邊界比較或量化已知邊界變化，再歸因材料或加工的變化。",
+    "optionExplanations": [
+      "未排除支承條件差異，不能宣布材料受損。",
+      "應擇可比資料，不是依外觀取捨。",
+      "多個離散支點仍可能留下可彎曲的跨距。",
+      "正確：模型先和兩次測試的支承條件配對。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC/MBI 1205：離場建築製造與現場查驗",
+        "url": "https://shop.iccsafe.org/media/wysiwyg/material/7058S21-Sample.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1372",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1372,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的樓板受力拼接",
+    "question": "兩片上層模組地板在平面上拼接後，模型總水平力 64 kN 由兩個指定跨縫連接點傳出。題定現有兩點能傳的同向獨立試算力上限各 26、30 kN，沒有其他路徑。就總力平衡，至少還差幾 kN？",
+    "options": [
+      "8 kN",
+      "34 kN",
+      "26 kN",
+      "4 kN"
+    ],
+    "answer": 0,
+    "solution": "兩個指定通道就算都充分動員，合計上限也只有 26＋30＝56 kN。與 64 kN 的題定總水平需求相比，至少缺 8 kN。是否同時達到各上限還可能取決於相容性，但不會令此上限總和提高。",
+    "explanation": "兩個指定通道就算都充分動員，合計上限也只有 26＋30＝56 kN。與 64 kN 的題定總水平需求相比，至少缺 8 kN。是否同時達到各上限還可能取決於相容性，但不會令此上限總和提高。",
+    "optionExplanations": [
+      "正確：總容量上界 56 kN，不足 8 kN。",
+      "只扣 30 kN 一點，遺漏另一條已知路徑。",
+      "這是其中一點的上限而非系統差值。",
+      "4 kN 是兩連接點上限之差，不是需求缺額。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST 收錄 NEHRP 技術文件：建築力流與連接的連續性",
+        "url": "https://nehrpsearch.nist.gov/static/files/NIST/PB2002104220.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1373",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1373,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的有號界面修正",
+    "question": "兩層模組的配合接口在工廠尚未組合時，沿同一全域方向 A 側誤差為 +3 mm，B 側為 −4 mm。試題定義偏差 e＝B−A。若現場只調 B 側，可沿正方向移 5 mm。調完後 e 為多少？",
+    "options": [
+      "＋4 mm",
+      "−12 mm",
+      "＋2 mm",
+      "−2 mm"
+    ],
+    "answer": 3,
+    "solution": "調整前，偏差是 −4－3＝−7 mm。只將 B 向正移 5 mm，B 變成 +1 mm，扣除 A 的 +3 mm 後，e＝−2 mm。需保持同一工程坐標正方向，不能把雙方偏差大小直接相加代替平移後位置。",
+    "explanation": "調整前，偏差是 −4－3＝−7 mm。只將 B 向正移 5 mm，B 變成 +1 mm，扣除 A 的 +3 mm 後，e＝−2 mm。需保持同一工程坐標正方向，不能把雙方偏差大小直接相加代替平移後位置。",
+    "optionExplanations": [
+      "只看 B 的變化或錯誤合併正負值。",
+      "把正向調整錯算成更負。",
+      "對調題定 B−A 的順序。",
+      "正確：使用調整後 B＝+1 mm 減掉 A＝+3 mm。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC／NYIT CfOC：模組外框與模組接口標準計畫（技術背景）",
+        "url": "https://www.iccsafe.org/about/periodicals-and-newsroom/international-code-council-and-center-for-offsite-construction-collaborate-to-establish-modular-interface-standards/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1374",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1374,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的方位與接口圖",
+    "question": "一個矩形模組有東側與北側兩種不同的連接細部，工廠圖只保存區分兩側的全域方向。運抵時單元被原地旋轉 180°，現場仍按原全域東側調取配置。就實物，何項成立？",
+    "options": [
+      "原東側與北側互換",
+      "原東側不變，只有北側變成南側",
+      "兩側只能視為未知，平面旋轉無法映射方向",
+      "原東側變到現場西側，原北側變到南側"
+    ],
+    "answer": 3,
+    "solution": "繞豎軸作 180° 平面旋轉，兩個水平坐標分量均反號。因此原東側落到全域西側、原北側落到全域南側。吊裝或轉向後應依實物與圖的方向對照，不能只靠相同矩形外形認列接口配置。",
+    "explanation": "繞豎軸作 180° 平面旋轉，兩個水平坐標分量均反號。因此原東側落到全域西側、原北側落到全域南側。吊裝或轉向後應依實物與圖的方向對照，不能只靠相同矩形外形認列接口配置。",
+    "optionExplanations": [
+      "交換兩軸常見於四分之一轉或鏡像，與本題不同。",
+      "180° 並非只在一個軸上反號。",
+      "已知方向及旋轉角，可作確定的映射。",
+      "正確：180° 平面旋轉令兩個方向同時反向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC／NYIT CfOC：模組外框與模組接口標準計畫（技術背景）",
+        "url": "https://www.iccsafe.org/about/periodicals-and-newsroom/international-code-council-and-center-for-offsite-construction-collaborate-to-establish-modular-interface-standards/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1375",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1375,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的外框與設備干涉",
+    "question": "鋼盒間原有 18 mm 的限位淨距。後加機電固定件穿過該空隙，硬件離另一側固定構件只有 6 mm；兩側的預計相對移動為 9 mm，且朝間隙縮小方向。哪個對傳力最關鍵？",
+    "options": [
+      "硬質零件有可能先接觸，形成原模型未計的限位路徑",
+      "因未達 18 mm，就能保證兩盒間一律無接觸",
+      "新增固定件只影響外觀，不可能改水平力路",
+      "只能以原空隙作為唯一可能首接觸位置"
+    ],
+    "answer": 0,
+    "solution": "模型的有效首接觸位置由最先耗盡淨空的實物決定，不一定還是原有 18 mm 限位。新增硬件僅容許 6 mm，而題設相對移 9 mm，故可能提前接觸並帶來未計及的力路。應重新查核新增接口，而非只沿用原縫。",
+    "explanation": "模型的有效首接觸位置由最先耗盡淨空的實物決定，不一定還是原有 18 mm 限位。新增硬件僅容許 6 mm，而題設相對移 9 mm，故可能提前接觸並帶來未計及的力路。應重新查核新增接口，而非只沿用原縫。",
+    "optionExplanations": [
+      "正確：9 mm 超過就位後局部淨距 6 mm。",
+      "舊設計 18 mm 不能概括所有局部干涉。",
+      "剛性設備零件若跨縫接觸，可形成不同機制。",
+      "有新增更小淨距時，原限位不再是唯一線索。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC／NYIT CfOC：模組外框與模組接口標準計畫（技術背景）",
+        "url": "https://www.iccsafe.org/about/periodicals-and-newsroom/international-code-council-and-center-for-offsite-construction-collaborate-to-establish-modular-interface-standards/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1376",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1376,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的轉接幾何投影",
+    "question": "假想單元跨縫連接桿與水平夾角 30°，題定一維受拉且其水平分力需恰為 12 kN。此時豎向分力大小約為多少？",
+    "options": [
+      "6.9 kN",
+      "20.8 kN",
+      "6.0 kN",
+      "10.4 kN"
+    ],
+    "answer": 0,
+    "solution": "水平分力 12 kN 是桿力乘 cos30°，而非桿力本身。豎向分力等於水平分力乘 tan30°，為 12×0.577≈6.9 kN。計算結果提示斜桿把水平舊接口力傳遞出去時，也會在豎向產生伴隨分力。",
+    "explanation": "水平分力 12 kN 是桿力乘 cos30°，而非桿力本身。豎向分力等於水平分力乘 tan30°，為 12×0.577≈6.9 kN。計算結果提示斜桿把水平舊接口力傳遞出去時，也會在豎向產生伴隨分力。",
+    "optionExplanations": [
+      "正確：用正切關係將已知水平分力對到豎向分力。",
+      "將 30° 當與豎向夾角，用餘切得到相反關係。",
+      "直接以水平分力乘 sin30°，漏掉桿力的換算。",
+      "誤以 12×cos30° 為豎向分力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST 收錄 NEHRP 技術文件：建築力流與連接的連續性",
+        "url": "https://nehrpsearch.nist.gov/static/files/NIST/PB2002104220.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1377",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1377,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的待測輸出可比性",
+    "question": "一份模組接合試驗同時有內部接頭滑移與牆頂側移曲線。第一組報告只提供接頭滑移，第二組只提供牆頂位移，都在相同水平荷載比較。哪個處理合理？",
+    "options": [
+      "目測推算缺測資料並標記為儀器實測",
+      "將兩條曲線各自最大值倒數比較即可",
+      "兩種數據以同一個 mm 為單位，可以直接判定哪個模組較剛",
+      "須確認共同量測位置或補齊兩種輸出，現有曲線不能當同一自由度"
+    ],
+    "answer": 3,
+    "solution": "接頭局部滑移與整面牆頂側移由不同座標定義，後者還可含框架和其他接合變形。雖然兩條都以毫米表示，仍不能直接拿分量與總量排名整組剛度。應取得同一量測點與邊界，或明確並列不同機制。",
+    "explanation": "接頭局部滑移與整面牆頂側移由不同座標定義，後者還可含框架和其他接合變形。雖然兩條都以毫米表示，仍不能直接拿分量與總量排名整組剛度。應取得同一量測點與邊界，或明確並列不同機制。",
+    "optionExplanations": [
+      "估算不得標記為實測。",
+      "只用最大值或倒數不會消除輸出差別。",
+      "同單位不代表同一測量位置和物理量。",
+      "正確：共同自由度是直接比較力位移曲線的必要條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC/MBI 1205：離場建築製造與現場查驗",
+        "url": "https://shop.iccsafe.org/media/wysiwyg/material/7058S21-Sample.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1378",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1378,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "盒式模組的支承資料整合",
+    "question": "一組教室組裝模型按工序共有三次紀錄：到位後的空載四角標高、第一輪加載中的四角反力、卸載後的其中一角殘留變位。要區分初始幾何偏差與受力後殘留變形，哪些做法更可靠？",
+    "options": [
+      "使用同一載前載後基準，並補測所有相關角點的卸載結果",
+      "只保留第一輪加載反力就能算所有空載尺寸",
+      "把空載標高全改成零，推定初始完全相同",
+      "直接將最後一角資料平均給四角"
+    ],
+    "answer": 0,
+    "solution": "初始幾何、載入反力和卸載後殘留幾何是不同階段的證據。當前只掌握一角卸載資料，不能據以補全其他角。按同一基準逐角配對載前、載後讀值，再以反力資料輔助判讀，才能減少基準混雜。",
+    "explanation": "初始幾何、載入反力和卸載後殘留幾何是不同階段的證據。當前只掌握一角卸載資料，不能據以補全其他角。按同一基準逐角配對載前、載後讀值，再以反力資料輔助判讀，才能減少基準混雜。",
+    "optionExplanations": [
+      "正確：保留基線並完成同位置的卸載對照。",
+      "載入反力不會提供各角初始標高。",
+      "任意歸零會刪除需辨認的初始偏差。",
+      "不同角的幾何和受力未必相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC/MBI 1205：離場建築製造與現場查驗",
+        "url": "https://shop.iccsafe.org/media/wysiwyg/material/7058S21-Sample.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
