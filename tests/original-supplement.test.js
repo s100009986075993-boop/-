@@ -6,23 +6,27 @@ const read=(p)=>fs.readFileSync(p,'utf8');
 const json=(p)=>JSON.parse(read(p));
 const base='data/original-bank';
 const supplement='data/original-supplement';
+const nextVolume='data/original-supplement-2';
 test('original archive and supplement load before the app in dependency order',()=>{
   const tags=[...read('index.html').matchAll(/<script\b[^>]+src="([^"]+)"[^>]*>/g)];
   const i=tags.findIndex(x=>x[1].startsWith(base+'.js?'));
   assert.ok(i>=0);
   assert.equal(tags[i][1],base+'.js?v=study-20261207-195');
   const version=read('index.html').match(/<meta name="app-version" content="([^"]+)">/)[1];
-  assert.equal(tags[i+1][1],supplement+'.js?v='+version);
+  assert.equal(tags[i+1][1],supplement+'.js?v=study-20261207-200');
+  assert.equal(tags[i+2][1],nextVolume+'.js?v='+version);
   const app=tags.findIndex(x=>x[1].startsWith('app.js?'));
-  assert.ok(app>i+1);
-  for (const tag of tags.slice(i,i+2)) assert.doesNotMatch(tag[0],/\b(?:async|type="module")\b/);
+  assert.ok(app>i+2);
+  for (const tag of tags.slice(i,i+3)) assert.doesNotMatch(tag[0],/\b(?:async|type="module")\b/);
 });
 test('each supplemental record appends to the archived bank without changing IDs, order or source',()=>{
-  const archive=json(base+'.json'), extra=json(supplement+'.json');
+  const archive=json(base+'.json'), first=json(supplement+'.json'), second=json(nextVolume+'.json');
+  const extra=[...first,...second];
   const expected=[...archive,...extra];
   const context=vm.createContext({});
   vm.runInContext(read(base+'.js'),context);
   vm.runInContext(read(supplement+'.js'),context);
+  vm.runInContext(read(nextVolume+'.js'),context);
   assert.deepEqual(JSON.parse(vm.runInContext('JSON.stringify(originalBank)',context)),expected);
   assert.equal(new Set(expected.map(q=>q.id)).size,expected.length);
   const counts=new Map();
@@ -38,6 +42,23 @@ test('each supplemental record appends to the archived bank without changing IDs
     assert.equal(q.optionExplanations.length,4);
     counts.set(q.slug,next);
   }
-  const manifest=json('data/original-release-20261207-196.json');
-  for(const id of manifest.questionIds) assert.ok(extra.some(q=>q.id===id));
+  for (const batch of ['196','200','201']) {
+    const manifest=json('data/original-release-20261207-'+batch+'.json');
+    for (const id of manifest.questionIds)
+      assert.ok((batch==='201' ? second : first).some(q=>q.id===id));
+  }
+  assert.equal(first.length,488);
+  assert.ok(second.length>=100);
+});
+test('a later volume does not append when an earlier volume did not load',()=>{
+  for (const files of [[],[base]]) {
+    const context=vm.createContext({});
+    for (const vol of files) vm.runInContext(read(vol+'.js'),context);
+    vm.runInContext(read(nextVolume+'.js'),context);
+    assert.equal(vm.runInContext('typeof originalBank === "undefined" ? 0 : originalBank.length',context),files.length ? 7553 : 0);
+  }
+  const archived=vm.createContext({});
+  vm.runInContext(read(base+'.js'),archived);
+  vm.runInContext(read(supplement+'.js'),archived);
+  assert.equal(vm.runInContext('originalBank.length',archived),8041);
 });
