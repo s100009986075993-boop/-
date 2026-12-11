@@ -3698,5 +3698,3705 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2256",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2256,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪材料、基底與卷料審查",
+    "question": "景觀人工草坪料表寫「表面紗重」，承包商提交整片草皮含底布與背膠的總重量。應如何處理？",
+    "options": [
+      "另補背襯以上的紗重，不能由總重量直接代入",
+      "整片重量必等於紗重",
+      "材料愈重就不須查送審項目",
+      "只有底布可計入表面紗重"
+    ],
+    "answer": 0,
+    "solution": "表面紗重專指背襯以上的紗線重量，通常依單位面積表示，會受草絨高度與簇列密度影響。整片總重另包含底布及背膠，不能用來證明表面紗重符合規格；應核對資料所採的定義與量測口徑。",
+    "explanation": "表面紗重專指背襯以上的紗線重量，通常依單位面積表示，會受草絨高度與簇列密度影響。整片總重另包含底布及背膠，不能用來證明表面紗重符合規格；應核對資料所採的定義與量測口徑。",
+    "optionExplanations": [
+      "正確：依指定項目核對背襯以上的重量",
+      "整片與表面紗重的物料範圍不同",
+      "較重也可能是背襯較重",
+      "底布不屬於表面紗線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Turf Council｜一般景觀人工草採購與品質技術指引",
+        "url": "https://www.syntheticturfcouncil.org/resource/resmgr/guidelines/STC_Considerations_When_Buyi.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2257",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2257,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪材料、基底與卷料審查",
+    "question": "草坪剖面標初級底布供簇絨加工，其下另有第二層背膠。第二層背膠的主要驗收關聯是什麼？",
+    "options": [
+      "標定草絨朝向的箭頭",
+      "將纖維簇固持在背襯中，提供抗脫簇能力",
+      "在基地挖排水溝",
+      "取代全部接縫連結配件"
+    ],
+    "answer": 1,
+    "solution": "初級底布提供植入絨簇時的初始尺寸穩定，背面塗層用來固定已植入的纖維簇。板樣與物性資料應核對實際結構、背膠型式及抗脫簇表現，不能只查同面草綠色，或把第二層背膠當成基底接縫帶。",
+    "explanation": "初級底布提供植入絨簇時的初始尺寸穩定，背面塗層用來固定已植入的纖維簇。板樣與物性資料應核對實際結構、背膠型式及抗脫簇表現，不能只查同面草綠色，或把第二層背膠當成基底接縫帶。",
+    "optionExplanations": [
+      "底塗並非方向識別標記",
+      "正確：有助防止整簇從背襯抽脫",
+      "排水坡及溝屬基地構造",
+      "工廠背膠與現場拼接零件用途不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Turf Council｜一般景觀人工草採購與品質技術指引",
+        "url": "https://www.syntheticturfcouncil.org/resource/resmgr/guidelines/STC_Considerations_When_Buyi.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2258",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2258,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪材料、基底與卷料審查",
+    "question": "課堂題設景觀人工草絨的單簇拉脫力不得低於 31 N，得三點 34、29、33 N，廠商報平均合格。正確紀錄是哪一項？",
+    "options": [
+      "平均超過門檻，因此三點都合格",
+      "不可做單點判定，須只看顏色",
+      "29 N 低 2 N，不可用平均折抵",
+      "最低值是 33 N，所以應全數通過"
+    ],
+    "answer": 2,
+    "solution": "拉脫力用來評估單簇由背襯中抽出的抗力，本題明定門檻適用於每一個量測點。二十九牛頓比三十一少二，就算另外兩點較高而讓平均達標，也不能補足最弱一點，應保留該點位置及測值。",
+    "explanation": "拉脫力用來評估單簇由背襯中抽出的抗力，本題明定門檻適用於每一個量測點。二十九牛頓比三十一少二，就算另外兩點較高而讓平均達標，也不能補足最弱一點，應保留該點位置及測值。",
+    "optionExplanations": [
+      "平均不證明每點合格",
+      "顏色與單簇拉脫性能無關",
+      "正確：按題設逐點門檻找出缺失",
+      "實際最低為二十九牛頓"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Turf Council｜一般景觀人工草採購與品質技術指引",
+        "url": "https://www.syntheticturfcouncil.org/resource/resmgr/guidelines/STC_Considerations_When_Buyi.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2259",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2259,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪材料、基底與卷料審查",
+    "question": "供貨文件稱草面纖維為單一指定聚合物，因此無需另外交老化試驗。哪項核可原則合理？",
+    "options": [
+      "聚合物名稱可直接證明耐候年數",
+      "所有組成都有同樣的日曬抗性",
+      "只核對成品是否像草就能判定",
+      "仍應查相應的耐候試驗及其受測型號，不由材料名代替"
+    ],
+    "answer": 3,
+    "solution": "同類纖維材料可有不同配方、成形及添加劑，表面顏色或聚合物名稱無法單獨證明日曬後褪色及強度。查驗應把送交材料與原本核可的試驗報告、受測條件和保固內容對上，不因通用名相同便免資料。",
+    "explanation": "同類纖維材料可有不同配方、成形及添加劑，表面顏色或聚合物名稱無法單獨證明日曬後褪色及強度。查驗應把送交材料與原本核可的試驗報告、受測條件和保固內容對上，不因通用名相同便免資料。",
+    "optionExplanations": [
+      "樹脂名稱不能推算確定耐候期",
+      "產品配方與製程可不同",
+      "外觀辨識不足以驗證性能",
+      "正確：需查何產品在何條件受測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Turf Council｜一般景觀人工草採購與品質技術指引",
+        "url": "https://www.syntheticturfcouncil.org/resource/resmgr/guidelines/STC_Considerations_When_Buyi.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2260",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2260,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪材料、基底與卷料審查",
+    "question": "一處商業院落有舊灑水系統未拆，人工草坪換設後不再使用。舊頭位置後來變成低窪。原施工交接應補記什麼？",
+    "options": [
+      "由合適工種確認廢置線封止、回填及點位，以免留下空洞或滲漏",
+      "只從土面露出處剪短即可",
+      "低窪將由草絨彈性補回",
+      "把填粒堆成小丘即可取代原管整理"
+    ],
+    "answer": 0,
+    "solution": "改作人工草坪時，未使用的灑水配管或噴頭不是鋪面下可以忽略的雜項。原施工指南要求處理不再使用的設施並適當回填及標示，交接時應核對基底是否連續、無局部空陷或可能滲水的廢管。",
+    "explanation": "改作人工草坪時，未使用的灑水配管或噴頭不是鋪面下可以忽略的雜項。原施工指南要求處理不再使用的設施並適當回填及標示，交接時應核對基底是否連續、無局部空陷或可能滲水的廢管。",
+    "optionExplanations": [
+      "正確：同時處理管端與地面回填風險",
+      "只截短可見端未確認管路及空穴",
+      "草絨不能承填下方空缺",
+      "面層填粒無法處理埋設廢管"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Grass Warehouse｜普通景觀人工草安裝與分邊指南",
+        "url": "https://syntheticgrasswarehouse.com/resources/installing-artificial-grass/step-by-step-guide-to-installing-artificial-grass/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2261",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2261,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪材料、基底與卷料審查",
+    "question": "題設淨鋪面 68 m²，普通基層完工厚 75 mm，有 12 m² 另因不平須增加同種材料 25 mm 以維持核定面。僅算壓實後幾何體積，需幾 m³？",
+    "options": [
+      "5.10",
+      "5.40",
+      "5.70",
+      "6.80"
+    ],
+    "answer": 1,
+    "solution": "六十八平方公尺全部先按零點零七五公尺計算，得五點一立方公尺。十二平方公尺還需零點零二五公尺的增厚，另為零點三，合計五點四立方公尺。題目計的是完成壓實的幾何體積，沒有把松方、壓縮與損耗混入。",
+    "explanation": "六十八平方公尺全部先按零點零七五公尺計算，得五點一立方公尺。十二平方公尺還需零點零二五公尺的增厚，另為零點三，合計五點四立方公尺。題目計的是完成壓實的幾何體積，沒有把松方、壓縮與損耗混入。",
+    "optionExplanations": [
+      "只算基本層沒加局部增厚",
+      "正確：正確把相同材料的局部附加量計入",
+      "比合計多零點三",
+      "不符合兩種題設厚度的分區換算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Grass Warehouse｜普通景觀人工草安裝與分邊指南",
+        "url": "https://syntheticgrasswarehouse.com/resources/installing-artificial-grass/step-by-step-guide-to-installing-artificial-grass/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2262",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2262,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪材料、基底與卷料審查",
+    "question": "透水背襯的人工草坪試片滴水可通過，鋪好後局部小雨仍積水。供應商答覆「透過草皮即可，不用再查。」最先應查什麼？",
+    "options": [
+      "草絨顏色是否符合校色",
+      "只看毛高是否蓋住水窪",
+      "沿背襯以下查基層高低、有效排水路徑與出口",
+      "把入水測試成功當成成品不存在積水"
+    ],
+    "answer": 2,
+    "solution": "試片透水只證明在特定條件下水可穿過草皮背面，並未證明基層也能通過、坡向無低點或出口暢通。應由成品的積水位置追跡下方排水層和出口，確認水離開表面後仍有正確去向。",
+    "explanation": "試片透水只證明在特定條件下水可穿過草皮背面，並未證明基層也能通過、坡向無低點或出口暢通。應由成品的積水位置追跡下方排水層和出口，確認水離開表面後仍有正確去向。",
+    "optionExplanations": [
+      "顏色與降到基層的水路不相干",
+      "長草絨可能遮住水，但不改善原因",
+      "正確：兼查水進入下層後的去向",
+      "把單材料測試不當擴張至現場全系統"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Grass Warehouse｜普通景觀人工草安裝與分邊指南",
+        "url": "https://syntheticgrasswarehouse.com/resources/installing-artificial-grass/step-by-step-guide-to-installing-artificial-grass/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2263",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2263,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪材料、基底與卷料審查",
+    "question": "核定人造草坪接相鄰種植床時另有可彎外緣隔板，班組讓草皮直接跨到培養土內。這片隔板首要目的是？",
+    "options": [
+      "讓纖維改質成真草",
+      "使植物完全不需土壤",
+      "把基層壓成不透水的界面",
+      "為兩區建立清楚分界與人工草皮收邊基準"
+    ],
+    "answer": 3,
+    "solution": "分界板能明確區隔種植床與人工草坪，讓收邊、剪裁和固定各按兩側材料的邊線施作。若基底直接跨入培養土，後續補土與整理植栽容易干擾界面；不能把纖維顏色相似當成構造不需分界。",
+    "explanation": "分界板能明確區隔種植床與人工草坪，讓收邊、剪裁和固定各按兩側材料的邊線施作。若基底直接跨入培養土，後續補土與整理植栽容易干擾界面；不能把纖維顏色相似當成構造不需分界。",
+    "optionExplanations": [
+      "隔板不能改變纖維的材料類型",
+      "種植床仍需適當土壤",
+      "不以改變全層排水為主要用途",
+      "正確：是配置、裁修與工種交界的控制界線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Grass Warehouse｜普通景觀人工草安裝與分邊指南",
+        "url": "https://syntheticgrasswarehouse.com/resources/installing-artificial-grass/step-by-step-guide-to-installing-artificial-grass/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2264",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2264,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪材料、基底與卷料審查",
+    "question": "入場時兩卷人造草面獨立擺放看似相同，試拼後接縫兩側呈不同亮暗，交貨標籤顯示確為同染批。較適當的初步檢查是什麼？",
+    "options": [
+      "不能只憑亮暗判定色批不合，先查兩片草絨倒伏方向",
+      "同染批可以任意方向接合且不影響外觀",
+      "顏色不同只能發生在基層伸縮",
+      "把其中一片倒翻，以背襯當草面即可校正"
+    ],
+    "answer": 0,
+    "solution": "人造草絲常有偏向一側的倒伏，觀看或受光方向改變會使兩側看起來異色，即使染批一致也可能出現。試排要從背面方向標記和正面草絨實際傾向核對，再查是否有其他色批或污染問題。",
+    "explanation": "人造草絲常有偏向一側的倒伏，觀看或受光方向改變會使兩側看起來異色，即使染批一致也可能出現。試排要從背面方向標記和正面草絨實際傾向核對，再查是否有其他色批或污染問題。",
+    "optionExplanations": [
+      "正確：先區分反射方向造成的外觀差異",
+      "同染批仍須保持指定草絨方向",
+      "基層並非唯一可能原因",
+      "以背面當使用面不符合產品配置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Grass Warehouse｜人工草纖維方向與排版",
+        "url": "https://syntheticgrasswarehouse.com/blog/get-in-the-grain/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2265",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2265,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪材料、基底與卷料審查",
+    "question": "同一院落兩條長幅毯的草絨方向已確認一致，但剩下的一卷標籤顯示不同染批。施工前哪一項更能保留日後辨識？",
+    "options": [
+      "先裁成短幅再遺棄全部標籤",
+      "分批標示與核查實物差異，按核定區域配用",
+      "用第一卷標籤覆貼在第 3 卷",
+      "拍一張天空照片當色批證明"
+    ],
+    "answer": 1,
+    "solution": "染批不同表示紗線生產的批次可能不同，即使料號相同也可能有相鄰接後才明顯的色差。收料與放樣要維持卷材批號及其預定位置，先以成品樣及可見連續面核對，才不會失去退換或對應缺失的證據。",
+    "explanation": "染批不同表示紗線生產的批次可能不同，即使料號相同也可能有相鄰接後才明顯的色差。收料與放樣要維持卷材批號及其預定位置，先以成品樣及可見連續面核對，才不會失去退換或對應缺失的證據。",
+    "optionExplanations": [
+      "裁後無標會使追溯困難",
+      "正確：實物比對及分區標識保留查核資料",
+      "錯貼會令人誤認真實來源",
+      "天空照片不能證明實績或卷材批號"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Grass Warehouse｜人造草染批與拼裝辨識",
+        "url": "https://syntheticgrasswarehouse.com/company/ask-an-expert/ask-jw/understanding-dye-lot-in-synthetic-turf/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2266",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2266,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪材料、基底與卷料審查",
+    "question": "題設草坪場地 6.0×7.5 m，指定草絨方向沿 7.5 m，原料卷標準寬 2.4 m；每幅須用沿 7.5 m 不接短的整段卷材、每卷可裁任意長，最後一幅可順裁。最少要買多少長度的原卷料？",
+    "options": [
+      "18.0 m",
+      "21.0 m",
+      "22.5 m",
+      "24.0 m"
+    ],
+    "answer": 2,
+    "solution": "幅寬配置在與草絨指定方向垂直的六公尺方向，兩個幅寬合計僅四點八，少一點二公尺，所以需要三條同長幅。每幅須保持七點五公尺長，合計採買二十二點五公尺；只按總面積除以卷幅會漏掉每幅須為連續長段的限制。",
+    "explanation": "幅寬配置在與草絨指定方向垂直的六公尺方向，兩個幅寬合計僅四點八，少一點二公尺，所以需要三條同長幅。每幅須保持七點五公尺長，合計採買二十二點五公尺；只按總面積除以卷幅會漏掉每幅須為連續長段的限制。",
+    "optionExplanations": [
+      "把短邊當成每條幅段長度",
+      "無法裁出三幅各七點五公尺",
+      "正確：正確把整幅數與指定方向長度相乘",
+      "非條件下最少可買卷料長度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Grass Warehouse｜人工草纖維方向與排版",
+        "url": "https://syntheticgrasswarehouse.com/blog/get-in-the-grain/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2267",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2267,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪材料、基底與卷料審查",
+    "question": "核定試拼的縫線很整齊，施工收尾卻從正面可見背面的黏著材料穿出，纖維還固結成撮。哪一缺失最相關？",
+    "options": [
+      "受踩彈性太大是唯一原因",
+      "捲材寬度印錯但不覺得影響",
+      "視線向左或右不影響任何查驗",
+      "接合材料污染使用面，且黏住纖維簇，需要依核定方法查修"
+    ],
+    "answer": 3,
+    "solution": "接縫用膠應在背襯和指定縫帶上發揮作用，不應滲到毛面把草絲黏成束。即使縫的位置筆直，纖維固結也可能造成光澤不均及表面硬點；驗收要查材料實際落在何處，而不只查平面接縫線。",
+    "explanation": "接縫用膠應在背襯和指定縫帶上發揮作用，不應滲到毛面把草絲黏成束。即使縫的位置筆直，纖維固結也可能造成光澤不均及表面硬點；驗收要查材料實際落在何處，而不只查平面接縫線。",
+    "optionExplanations": [
+      "有直接的黏著污染證據不宜改歸踩踏",
+      "未觸及膠到毛面的缺失",
+      "即使外觀隨視向而異，污染仍須確認",
+      "正確：描述應處理的失效位置及表現"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Grass Warehouse｜可見接縫及黏著外露的原因",
+        "url": "https://syntheticgrasswarehouse.com/blog/why-visible-seams-occur/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2268",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2268,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪材料、基底與卷料審查",
+    "question": "兩塊人工草背襯接合要在底下放布質縫帶，現場把膠帶貼在一側草毯之下，另一側完全未跨到。正確查驗為何？",
+    "options": [
+      "縫帶須跨兩片背襯並可與兩邊形成核定黏結",
+      "沒跨兩邊仍算接成一體",
+      "縫帶僅為標示中央線",
+      "縫帶裝在草尖上會更穩"
+    ],
+    "answer": 0,
+    "solution": "縫帶的用途是讓接縫兩側的背襯都有可靠的共同黏結底座，而不是單片下面的標記。只貼一側表示另一側沒有形成該系統的連接介面，即使表面線看起來吻合，也應在覆蓋前核對縫帶位置與接觸。",
+    "explanation": "縫帶的用途是讓接縫兩側的背襯都有可靠的共同黏結底座，而不是單片下面的標記。只貼一側表示另一側沒有形成該系統的連接介面，即使表面線看起來吻合，也應在覆蓋前核對縫帶位置與接觸。",
+    "optionExplanations": [
+      "正確：具體查驗縫帶能否把兩個界面一起接上",
+      "另一側沒有承接面不等於已連結",
+      "布帶不只畫施工線",
+      "毛面不是配套黏結的正常介面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Turf Council｜人工草系統構成技術指南",
+        "url": "https://www.syntheticturfcouncil.org/resource/resmgr/guidelines/advertising/2023_Guidelines_for_the_Esse.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2269",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2269,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪材料、基底與卷料審查",
+    "question": "草捲兩側有不帶紗簇的出廠保留邊。試拼後縫線出現細長一條缺草帶。勘驗先核對哪一項？",
+    "options": [
+      "把裸邊塗綠就當成地面毛絨",
+      "查有無把應裁去的無草邊當作正式接合邊",
+      "改用加厚土方以拉開表面線",
+      "將每片正反面掉換後再查"
+    ],
+    "answer": 1,
+    "solution": "裁料前有些工廠邊未簇絨，若用來直接拼接，兩幅使用面中間便出現一條稀或無纖維的區帶。外觀缺失應回查預剪邊是否已處理及相鄰草絲間距，不宜只補顏色來遮住實際缺草。",
+    "explanation": "裁料前有些工廠邊未簇絨，若用來直接拼接，兩幅使用面中間便出現一條稀或無纖維的區帶。外觀缺失應回查預剪邊是否已處理及相鄰草絲間距，不宜只補顏色來遮住實際缺草。",
+    "optionExplanations": [
+      "塗綠不能增加喪失的纖維封面",
+      "正確：針對造成裸帶的邊緣構造檢核",
+      "底層高度不會增加接合邊紗簇",
+      "使用面與背面不可任意互換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Turf Factory Direct｜人工草卷布鋪展及未簇絨邊驗查",
+        "url": "https://turffactorydirect.com/installation-guide-turf-factory-direct/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2270",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2270,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪接縫、填粒與點交維護",
+    "question": "某種有填料的簇絨草毯規定接縫相鄰纖維兩列間距最多等於正常簇距 9 mm。拆覆檢查看三處間距為 7、10、9 mm，哪項正確？",
+    "options": [
+      "7 mm 太寬，其他符合",
+      "三處平均不到 9 mm 便全通過",
+      "僅 10 mm 超過此最大值",
+      "9 mm 等於最大值也應一律退件"
+    ],
+    "answer": 2,
+    "solution": "該項上限是每個接縫點的相鄰紗簇距，不以三處平均判定。七及九毫米沒有超過九，十毫米則超出一毫米；此判定只針對最大開度，若縫邊拱起等其他缺失存在，仍須另外記錄。",
+    "explanation": "該項上限是每個接縫點的相鄰紗簇距，不以三處平均判定。七及九毫米沒有超過九，十毫米則超出一毫米；此判定只針對最大開度，若縫邊拱起等其他缺失存在，仍須另外記錄。",
+    "optionExplanations": [
+      "七毫米小於題設上限",
+      "平均不能抵銷單處開得過大",
+      "正確：唯一超限是十毫米處",
+      "題設為最多九，並非嚴格小於九"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Turf Council｜人工草系統構成技術指南",
+        "url": "https://www.syntheticturfcouncil.org/resource/resmgr/guidelines/advertising/2023_Guidelines_for_the_Esse.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2271",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2271,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪接縫、填粒與點交維護",
+    "question": "人工草接縫肉眼幾乎沒有縫線，卻兩邊互頂，中間出現一道稍拱的稜。何項判讀較合理？",
+    "options": [
+      "只要縫線越窄越好，不用檢稜",
+      "沿線拱起只能來自地下水",
+      "用多些纖維遮住便完成修理",
+      "縫邊過緊也可能使接縫隆起，查核接合鬆緊及底部貼合"
+    ],
+    "answer": 3,
+    "solution": "有些草毯接縫太緊會使兩邊背襯在同一平面相擠而向上翹成拱稜。驗收不能把看不見空隙當成唯一目標，仍應查接合平順及受載接觸，確認邊線是否依產品的間距和接合方法鋪設。",
+    "explanation": "有些草毯接縫太緊會使兩邊背襯在同一平面相擠而向上翹成拱稜。驗收不能把看不見空隙當成唯一目標，仍應查接合平順及受載接觸，確認邊線是否依產品的間距和接合方法鋪設。",
+    "optionExplanations": [
+      "過度合縫可能造成另種瑕疵",
+      "拱起也可能來自背襯相擠",
+      "遮住視覺不能處理接縫變形",
+      "正確：同時檢查縫的開度及平順性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Turf Council｜人工草系統構成技術指南",
+        "url": "https://www.syntheticturfcouncil.org/resource/resmgr/guidelines/advertising/2023_Guidelines_for_the_Esse.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2272",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2272,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪接縫、填粒與點交維護",
+    "question": "草坪邊零星出現像被小吸盤拉下的凹點，表面看得到緊固物附近有草絲被帶下。施作紀錄應追查哪項？",
+    "options": [
+      "緊固件是否下得太深或把草絲一併夾下",
+      "草坪圖案是不是被印反",
+      "每包填料的名稱是否用大寫",
+      "地面是否由不同顏料印染"
+    ],
+    "answer": 0,
+    "solution": "固定人工草坪時若將草絨壓入或使緊固件過深，有可能把底布連同草絲拉下，造成規律的小凹點。要回查固定處深度及紗簇有無被壓住，而非任以補色或一律重刷掩蓋局部拉陷。",
+    "explanation": "固定人工草坪時若將草絨壓入或使緊固件過深，有可能把底布連同草絲拉下，造成規律的小凹點。要回查固定處深度及紗簇有無被壓住，而非任以補色或一律重刷掩蓋局部拉陷。",
+    "optionExplanations": [
+      "正確：對應到固定點凹陷的形成原因",
+      "反向鋪設不呈單點被拉凹",
+      "印字格式不證明緊固施工",
+      "染料不會把草皮局部向下拉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Grass Warehouse｜普通景觀人工草安裝與分邊指南",
+        "url": "https://syntheticgrasswarehouse.com/resources/installing-artificial-grass/step-by-step-guide-to-installing-artificial-grass/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2273",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2273,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪接縫、填粒與點交維護",
+    "question": "鋪在人行石板之間的窄人工草帶，臨時改用通長緊固件，某石材底部有原防水保護層。施工界面應先問什麼？",
+    "options": [
+      "緊固件越長就一定比原詳圖更好",
+      "承接基材及允許固定深度，避免侵入不許穿孔的構造",
+      "只要外觀藏住釘頭就可直接施工",
+      "把固定點往表面鋪得更密就不用檢查下方"
+    ],
+    "answer": 1,
+    "solution": "緊固方式要依草邊介面、下方基材及須保護的構造選用。石板間窄縫不等於可任意向下穿透，收料與放行要先核對具體安裝深度及硬質界面，必要時依核定系統選擇不傷下方保護層的細部。",
+    "explanation": "緊固方式要依草邊介面、下方基材及須保護的構造選用。石板間窄縫不等於可任意向下穿透，收料與放行要先核對具體安裝深度及硬質界面，必要時依核定系統選擇不傷下方保護層的細部。",
+    "optionExplanations": [
+      "較長也可能穿到禁止傷及的部位",
+      "正確：先查基層及固定界面的限制",
+      "外觀看不到不表示下面沒有穿破",
+      "增加密度不代替下方界面查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Grass Warehouse｜石板間的人工草窄帶鋪設",
+        "url": "https://syntheticgrasswarehouse.com/company/ask-an-expert/ask-jw/installing-artificial-grass-between-pavers/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2274",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2274,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪接縫、填粒與點交維護",
+    "question": "填粒款人造草坪面層抽查，低處填粒成堆而其他區草絲容易倒下。班組稱「全區砂量夠」即可。何者正確？",
+    "options": [
+      "填料只按總重量計算就能證明鋪勻",
+      "堆高越多越能維持所有草絲同高",
+      "須查各區填充量及分布，不能用全區加總表示均勻",
+      "地面顏色一樣即證明填粒都一樣厚"
+    ],
+    "answer": 2,
+    "solution": "填粒用於支撐草絲並讓配重在面層上均勻分布。同樣一個總重量若集中堆在局部，其他位置就可能支撐不足；查驗應把批次耗用與現場分布兩項資料分開，必要時對實際容易偏移或堆積的位置複查。",
+    "explanation": "填粒用於支撐草絲並讓配重在面層上均勻分布。同樣一個總重量若集中堆在局部，其他位置就可能支撐不足；查驗應把批次耗用與現場分布兩項資料分開，必要時對實際容易偏移或堆積的位置複查。",
+    "optionExplanations": [
+      "加總未反映各處分布",
+      "堆在一處不能支援其他區",
+      "正確：同時保留材料用量與現場有效分布",
+      "顏色不是填充量或厚度的證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Grass Warehouse｜普通景觀人工草安裝與分邊指南",
+        "url": "https://syntheticgrasswarehouse.com/resources/installing-artificial-grass/step-by-step-guide-to-installing-artificial-grass/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2275",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2275,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪接縫、填粒與點交維護",
+    "question": "題設 64 m² 人造草需填粒 2.25 kg/m²；用料帳顯示投入 153 kg，末次清理收回 11 kg。只算留置淨量，何項正確？",
+    "options": [
+      "淨留 164 kg，比計畫多 20 kg",
+      "規劃用量等於 153 kg",
+      "淨留 142 kg，依平均即宣稱每處完全均勻",
+      "淨留 142 kg，比規劃少 2 kg，且查均勻性須另有證據"
+    ],
+    "answer": 3,
+    "solution": "題設計畫為六十四乘二點二五等於一百四十四公斤，實際投入扣回收後留一百四十二，少二公斤。淨量計算不能證明空間分布一定均勻；若須驗收表面效果，仍要依核定計畫查各區實際填充，不能從總量外推。",
+    "explanation": "題設計畫為六十四乘二點二五等於一百四十四公斤，實際投入扣回收後留一百四十二，少二公斤。淨量計算不能證明空間分布一定均勻；若須驗收表面效果，仍要依核定計畫查各區實際填充，不能從總量外推。",
+    "optionExplanations": [
+      "把取走的回收量反向加進使用量",
+      "核定量為一百四十四不是投入毛重",
+      "雖算對淨量，卻錯誤推定分布",
+      "正確：淨量與需求差額及證據範圍均正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Grass Warehouse｜普通景觀人工草安裝與分邊指南",
+        "url": "https://syntheticgrasswarehouse.com/resources/installing-artificial-grass/step-by-step-guide-to-installing-artificial-grass/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2276",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2276,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪接縫、填粒與點交維護",
+    "question": "某景觀草系統圖說原設填粒，現場提出以布中間插入更多大型鋼釘來省填粒。STC 指南核心意見為何？",
+    "options": [
+      "不應以面層中段釘固代替均勻填粒的配重及支撐功能",
+      "鋼釘越多越能提供相同草絲支撐",
+      "只知道有填充不需要查是否支撐草絨",
+      "任何不填粒系統都必須靠中間大型釘補足"
+    ],
+    "answer": 0,
+    "solution": "填粒是部分系統的分布式配重，也可維持纖維狀態；在草面中段多插緊固件並不是同一功能，還會出現局部硬點等考量。應按本案所選系統的規格查核，不能把完全不同的無填粒系統與臨時省料混在一起。",
+    "explanation": "填粒是部分系統的分布式配重，也可維持纖維狀態；在草面中段多插緊固件並不是同一功能，還會出現局部硬點等考量。應按本案所選系統的規格查核，不能把完全不同的無填粒系統與臨時省料混在一起。",
+    "optionExplanations": [
+      "正確：指出兩者功能不同，不能臨時替代",
+      "單點緊固不能均勻分配表面配重",
+      "填粒有依具體系統而定的支撐要求",
+      "確有專門設計的無填粒系統，不能一概而論"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Turf Council｜一般景觀人工草採購與品質技術指引",
+        "url": "https://www.syntheticturfcouncil.org/resource/resmgr/guidelines/STC_Considerations_When_Buyi.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2277",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2277,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪接縫、填粒與點交維護",
+    "question": "提高露台草皮耐候性的檢查中，下午大晴時有一條斜向的熔縮痕，跡線可能來自二樓某窗的反光。施工疵因記錄應優先做什麼？",
+    "options": [
+      "一定是整批材料的染色錯誤",
+      "記錄強反射的時間、位置與草纖維受影響區，並查材料與現場配置",
+      "把窗戶完全拆除才算開始調查",
+      "只在晚上量草絨長證明玻璃有錯"
+    ],
+    "answer": 1,
+    "solution": "STC 指南提醒特定反射條件可能在人工草區集中熱量，使某些纖維縮熔，即使來源可能在樓上，也要核對實際受照區域。蒐證應把出現時段、整體反射路徑及成品材料一併記錄，不能無證據立即指稱全批不良。",
+    "explanation": "STC 指南提醒特定反射條件可能在人工草區集中熱量，使某些纖維縮熔，即使來源可能在樓上，也要核對實際受照區域。蒐證應把出現時段、整體反射路徑及成品材料一併記錄，不能無證據立即指稱全批不良。",
+    "optionExplanations": [
+      "熔縮不應單憑外觀直接歸為染色",
+      "正確：提供可能的環境熱源與實際影響的證據",
+      "毋須先做不可逆的拆除才可查",
+      "夜間缺乏該反射發生的直接資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Turf Council｜一般景觀人工草採購與品質技術指引",
+        "url": "https://www.syntheticturfcouncil.org/resource/resmgr/guidelines/STC_Considerations_When_Buyi.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2278",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2278,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪接縫、填粒與點交維護",
+    "question": "同一院落的標案含常規人造景觀草、犬隻活動區與兒童遊戲區。供應商只拿普通景觀草指南稱全數適用。哪項較適當？",
+    "options": [
+      "用途標示都可叫草地，因此不用區分",
+      "專用區只要草色與院落一致就合格",
+      "確認普通景觀指南範圍不涵蓋所有專門用途，分區做適用性查核",
+      "所有專用區都套用普通用地售價作驗收"
+    ],
+    "answer": 2,
+    "solution": "STC 的普通景觀草指南有明列適用邊界，部分寵物、遊戲或屋頂使用區需依各自系統另行評估。即使同工程中表面複色想要一致，也不能把一份普通景觀產品資料當成所有專用用途的性能證明。",
+    "explanation": "STC 的普通景觀草指南有明列適用邊界，部分寵物、遊戲或屋頂使用區需依各自系統另行評估。即使同工程中表面複色想要一致，也不能把一份普通景觀產品資料當成所有專用用途的性能證明。",
+    "optionExplanations": [
+      "通用稱呼不會改變不同用途條件",
+      "專用功能不是由色值判定",
+      "正確：尊重指引範圍並分用途處理",
+      "售價不證明用途性能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Turf Council｜一般景觀人工草採購與品質技術指引",
+        "url": "https://www.syntheticturfcouncil.org/resource/resmgr/guidelines/STC_Considerations_When_Buyi.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2279",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2279,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪接縫、填粒與點交維護",
+    "question": "選用的人工草背襯樣品無可見圓孔，供應方說是部分塗佈設計，已可排水。監造如何判定？",
+    "options": [
+      "所有無打孔背襯必不能透水",
+      "有沒有水孔只需看草絲顏色",
+      "孔越多就保證現地任何水量都排開",
+      "查該設計可透水的實際證據，不把可見打孔當唯一方式"
+    ],
+    "answer": 3,
+    "solution": "部分背襯全面覆塗時通常需開孔提供排水，有些採部分塗佈或其他結構可在不另打圓孔下排水。應以所選產品的背襯結構和核定水力資料確認，並把單材試驗與全區排水功能拆開查驗。",
+    "explanation": "部分背襯全面覆塗時通常需開孔提供排水，有些採部分塗佈或其他結構可在不另打圓孔下排水。應以所選產品的背襯結構和核定水力資料確認，並把單材試驗與全區排水功能拆開查驗。",
+    "optionExplanations": [
+      "尚有不經顯見穿孔的設計可能",
+      "草絲顏色與背襯孔結構無關",
+      "現地排水仍取決於整個基底與出口",
+      "正確：核對機制與性能而非只憑目視孔數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Turf Council｜人工草系統構成技術指南",
+        "url": "https://www.syntheticturfcouncil.org/resource/resmgr/guidelines/advertising/2023_Guidelines_for_the_Esse.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2280",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2280,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪接縫、填粒與點交維護",
+    "question": "採購人工草毯和填料一起送審，承商把少量填料混裝在草樣袋，不標材料料號便送來。何項查驗要求較合理？",
+    "options": [
+      "分別保存草毯與填料的身分與樣品，使送到現場可各自比對",
+      "只需取到一個混合袋即可保證兩材料都對",
+      "以草坪顏色直接判定填料配方",
+      "撕掉包裝標識才容易查填料"
+    ],
+    "answer": 0,
+    "solution": "草毯與填料的功能及驗收證據不同，原廠或業界採購指南建議分別提交樣品。把兩者混裝且無單品標識會失去各自追溯能力，宜留存核定樣、對應產品資料及其識別，再到貨時逐材料查實。",
+    "explanation": "草毯與填料的功能及驗收證據不同，原廠或業界採購指南建議分別提交樣品。把兩者混裝且無單品標識會失去各自追溯能力，宜留存核定樣、對應產品資料及其識別，再到貨時逐材料查實。",
+    "optionExplanations": [
+      "正確：符合分件確認與可追溯性",
+      "混裝無標的樣不足以分開確認",
+      "草色不能區別填料組成",
+      "移除識別反而減損證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Turf Council｜一般景觀人工草採購與品質技術指引",
+        "url": "https://www.syntheticturfcouncil.org/resource/resmgr/guidelines/STC_Considerations_When_Buyi.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2281",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2281,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪接縫、填粒與點交維護",
+    "question": "長鋪段中一角看似剛施工完即可平整，師傅尚未等卷毯鬆弛就立刻精裁並鎖住全邊。為什麼要重看這個工序？",
+    "options": [
+      "卷材到場後必須永久維持運輸的彎曲",
+      "按產品指引先鋪展使卷曲放鬆並試排，再決定最終接邊",
+      "把草毯放鬆會取消草絲所有方向",
+      "只看卷芯顏色辦理精裁放行"
+    ],
+    "answer": 1,
+    "solution": "成捲運輸可能讓毯面帶有暫時的彎曲或折痕，原廠指引宜先鋪展放鬆並按位置試排，再處理正式接合。若過早鎖定邊界，後續伸展時可能顯露接合或收邊偏差，不能僅靠剛卸貨一刻的外觀看合。",
+    "explanation": "成捲運輸可能讓毯面帶有暫時的彎曲或折痕，原廠指引宜先鋪展放鬆並按位置試排，再處理正式接合。若過早鎖定邊界，後續伸展時可能顯露接合或收邊偏差，不能僅靠剛卸貨一刻的外觀看合。",
+    "optionExplanations": [
+      "運輸卷曲不是成品須保留的形貌",
+      "正確：符合試排以前先讓卷材放鬆的要點",
+      "鋪展不能改變早已織入的草絨倒伏方向",
+      "卷芯顏色不查草皮是否穩定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Turf Factory Direct｜人工草卷布鋪展及未簇絨邊驗查",
+        "url": "https://turffactorydirect.com/installation-guide-turf-factory-direct/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2282",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2282,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪接縫、填粒與點交維護",
+    "question": "人工草毯交付文件只寫「用刷具定期整理」，沒有交代填料款的輸入、分布及刷理目標。哪項內容最有價值？",
+    "options": [
+      "只能在刷具柄上寫業主名稱",
+      "草絲全壓平後可永久不管填料",
+      "按核定草坪系統記錄刷理目的、填料重分布及異常時檢查事項",
+      "只量每條草絲單獨由何人整理"
+    ],
+    "answer": 2,
+    "solution": "對特定填料款，日常整理可使外露纖維比較直立均勻，並有助於重分布填粒及去除樹葉碎屑。維護交付應註明適用的系統與程序，讓管理人員知道是改善分布與表面狀態，而不只是知道現場有一把刷子。",
+    "explanation": "對特定填料款，日常整理可使外露纖維比較直立均勻，並有助於重分布填粒及去除樹葉碎屑。維護交付應註明適用的系統與程序，讓管理人員知道是改善分布與表面狀態，而不只是知道現場有一把刷子。",
+    "optionExplanations": [
+      "工具姓氏不提供維護作法",
+      "辨識草絲及填粒狀態仍有意義",
+      "正確：符合填料款維護所要監測的功能",
+      "不需為每條草纖維留個人紀錄"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Turf Council｜草毯接縫、背襯及維護技術詞彙",
+        "url": "https://www.syntheticturfcouncil.org/page/Glossary"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2283",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2283,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "人工景觀草坪接縫、填粒與點交維護",
+    "question": "草皮表面一處必須接硬鋪面，樣板設計採草皮包入收邊縫的方式，施工量料卻在所有硬邊精裁完全齊平才要包入。何者適當？",
+    "options": [
+      "包入通常不會占用任何布邊",
+      "可從草絲拔除幾束補成背襯長度",
+      "拆掉硬鋪面才能製成所有包邊節點",
+      "複核所選收邊是否需預留多出的毯邊，以核定做法裁料"
+    ],
+    "answer": 3,
+    "solution": "草皮末端若要包進收邊與硬質鋪面之間，會消耗一定的背襯長度，不是出廠裁齊就能完全覆蓋隱蔽段。須依指定節點保留足夠料長並核驗試作，不能用草絲的視覺遮蓋假裝後側收邊已完整。",
+    "explanation": "草皮末端若要包進收邊與硬質鋪面之間，會消耗一定的背襯長度，不是出廠裁齊就能完全覆蓋隱蔽段。須依指定節點保留足夠料長並核驗試作，不能用草絲的視覺遮蓋假裝後側收邊已完整。",
+    "optionExplanations": [
+      "折入的部分必占用一段長度",
+      "拔纖維不會補回短少的背襯",
+      "一般不意味須拆除整片硬鋪面",
+      "正確：應在精裁前先核包邊預留尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Synthetic Grass Warehouse｜普通景觀人工草安裝與分邊指南",
+        "url": "https://syntheticgrasswarehouse.com/resources/installing-artificial-grass/step-by-step-guide-to-installing-artificial-grass/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1856",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1856,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "某辦公樓空調的外氣冷房啟用後，廠商說「有外氣就可以把外氣比例升到最大」。測試當時外氣條件符合控制上限，但送風溫度已低於設定值，區域也未要求冷房。正常序列應如何處理？",
+    "options": [
+      "維持該模式所需最低通風，不為冷房再增外氣",
+      "命令外氣風門全開",
+      "命令回風風門永遠全閉",
+      "一律把占用模式的室外風量降為零"
+    ],
+    "answer": 0,
+    "solution": "外氣條件合適只是允許外氣冷房的其中一個條件，不代表系統一定有冷房負荷。沒有冷房需求時，外氣應依通風序列供給而不是為免費冷房再增加。",
+    "explanation": "外氣條件合適只是允許外氣冷房的其中一個條件，不代表系統一定有冷房負荷。沒有冷房需求時，外氣應依通風序列供給而不是為免費冷房再增加。",
+    "optionExplanations": [
+      "正確：符合需求才用外氣冷房，基本通風仍服務室內空氣品質",
+      "全開可能造成過冷或後續再熱",
+      "回風門位置依混風需求調整，不該鎖定",
+      "運轉中的最低通風並不由冷房需求決定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL 外氣冷房運轉與維護",
+        "url": "https://www.pnnl.gov/projects/om-best-practices/air-side-economizers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1857",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1857,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "兩台設備的外氣冷房控制都採固定高限。一台標示「外氣乾球上限」，另一台標示「外氣焓上限」。為驗證風門啟用訊號，第二台比第一台多需要哪一項外氣狀態資料？",
+    "options": [
+      "室外風向",
+      "送風管靜壓",
+      "外氣含濕狀態，例如相對濕度",
+      "冷凍水進水流量"
+    ],
+    "answer": 2,
+    "solution": "焓的估算需同時反映空氣溫度與其中的水蒸氣含量；相對濕度與外氣溫度及適用氣壓可用以求含濕量。固定乾球高限只以外氣乾球與指定門檻比較。",
+    "explanation": "焓的估算需同時反映空氣溫度與其中的水蒸氣含量；相對濕度與外氣溫度及適用氣壓可用以求含濕量。固定乾球高限只以外氣乾球與指定門檻比較。",
+    "optionExplanations": [
+      "風向可影響取風口，但不構成焓的狀態量",
+      "風管靜壓不代表外氣水分",
+      "正確：濕度資料是估求外氣含濕量的關鍵",
+      "水流量屬水側資訊，不是外氣熱力狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE 通風評估與改善指引：外氣冷房，第 9–10 頁",
+        "url": "https://www.energy.gov/sites/default/files/2025-09/ventilation-assessment-and-action-guide_september-2025.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1858",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1858,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "某館的控制在有冷房需求時，比較外氣乾球讀數與自訂高限；外氣較回風暖，但仍低於自訂上限。工程師想實測這個控制是否偷偷採用了差值邏輯，哪一組測試隔離了關鍵變因？",
+    "options": [
+      "同時調高外氣乾球與濕度",
+      "只改冷凍水流量",
+      "把所有溫度與風門強制關閉",
+      "固定外氣與冷房需求，只調整回風乾球讓它跨過外氣乾球"
+    ],
+    "answer": 3,
+    "solution": "固定外氣乾球高限的判斷只比較外氣與設定值；差值式則比較外氣與回風。固定外氣、冷房需求以及其他限制後，可用改變回風溫度的方式找出實際使用的比較訊號。",
+    "explanation": "固定外氣乾球高限的判斷只比較外氣與設定值；差值式則比較外氣與回風。固定外氣、冷房需求以及其他限制後，可用改變回風溫度的方式找出實際使用的比較訊號。",
+    "optionExplanations": [
+      "同時改外氣兩項資訊不能將回風影響分離",
+      "水側流量不是邏輯比較基準",
+      "強制關閉會掩蓋自動控制輸出",
+      "正確：唯獨讓回風跨過外氣可觀察差值條件是否改變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL 外氣冷房運轉與維護",
+        "url": "https://www.pnnl.gov/projects/om-best-practices/air-side-economizers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1859",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1859,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "同一有冷房需求時段，外氣焓 43、回風焓 39 kJ/kg 乾空氣；固定焓高限設定 45 kJ/kg；差值式高限題設只比較外氣與回風。其他允許條件都滿足，兩種高限的判定為何？",
+    "options": [
+      "兩者都禁止",
+      "固定高限允許，差值高限禁止",
+      "固定高限禁止，差值高限允許",
+      "兩者都允許"
+    ],
+    "answer": 1,
+    "solution": "固定焓高限比較 43 與 45，外氣低於設定值因此通過。差值式比較 43 與 39，外氣反而含有較高比焓，因此不通過；這兩種序列並不是同一種設計。",
+    "explanation": "固定焓高限比較 43 與 45，外氣低於設定值因此通過。差值式比較 43 與 39，外氣反而含有較高比焓，因此不通過；這兩種序列並不是同一種設計。",
+    "optionExplanations": [
+      "固定高限不能誤用回風焓當基準",
+      "正確：固定基準與差值基準各自套用會得到不同結果",
+      "兩個不等式的方向均與這個選項相反",
+      "差值情形不因外氣低於另一個固定值而通過"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE 通風評估與改善指引：外氣冷房，第 9–10 頁",
+        "url": "https://www.energy.gov/sites/default/files/2025-09/ventilation-assessment-and-action-guide_september-2025.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1860",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1860,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "一台空調箱的最低室外乾空氣質量流率是 1.2 kg/s，外氣冷房時升為 3.8 kg/s，總送風質量流率與盤管離開焓不變。室外焓 40、回風焓 49 kJ/kg 乾空氣；忽略風機與其他熱交換，兩模式皆仍需盤管降焓。盤管負荷約減少多少？",
+    "options": [
+      "14.4 kW",
+      "34.2 kW",
+      "23.4 kW",
+      "44.1 kW"
+    ],
+    "answer": 2,
+    "solution": "外氣增加量為 2.6 kg/s，同時替代同量的回風；混合段的焓流因每公斤少 9 kJ 而降低。盤管離開狀態和風量沒變，所以盤管冷卻功率少 2.6×9＝23.4 kW。",
+    "explanation": "外氣增加量為 2.6 kg/s，同時替代同量的回風；混合段的焓流因每公斤少 9 kJ 而降低。盤管離開狀態和風量沒變，所以盤管冷卻功率少 2.6×9＝23.4 kW。",
+    "optionExplanations": [
+      "未反映題設真正的外氣增量",
+      "把原先已負擔的基本室外空氣也算成節省了",
+      "正確：只因新增外氣替代回風的量才帶來負荷差",
+      "不應用整體焓值或其他不相關流量相乘"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE 通風評估與改善指引：外氣冷房，第 9–10 頁",
+        "url": "https://www.energy.gov/sites/default/files/2025-09/ventilation-assessment-and-action-guide_september-2025.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1861",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1861,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "空調箱控制指定「整合式外氣冷房」，外氣仍合適，外氣風門已達序列允許的最大值，但冷房需求仍未滿足。題設風量與保護條件均允許，正確測試結果為何？",
+    "options": [
+      "取消基本通風",
+      "回到最小外氣且永久禁止再開",
+      "只能靠風門，不能啟動冷卻盤管",
+      "可在維持適當外氣冷房的同時讓機械冷卻補足"
+    ],
+    "answer": 3,
+    "solution": "整合式的重要特徵是外氣冷房與機械冷卻能依控制設計共同負擔冷房。達外氣能力仍不夠時，機械冷卻可補足，而不是僅因機械級啟動便取消所有外氣冷房。",
+    "explanation": "整合式的重要特徵是外氣冷房與機械冷卻能依控制設計共同負擔冷房。達外氣能力仍不夠時，機械冷卻可補足，而不是僅因機械級啟動便取消所有外氣冷房。",
+    "optionExplanations": [
+      "最低通風不因盤管是否啟動而取消",
+      "把風門先退回最低屬另一種控制序列",
+      "外氣冷量並非所有氣象或負荷下都足夠",
+      "正確：共同運轉可保留外氣帶來的冷卻貢獻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-25130：機械冷卻與外氣冷房整合級別",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-25130.pdf#page=176"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1862",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1862,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "大廳改成全外氣冷房試運轉後，門扇明顯難開。有大量機械送風進入，但設計的排釋風門在測試中沒有開。先驗證哪一條因果鏈？",
+    "options": [
+      "外氣增加卻無對應的洩壓能力，室內可能偏正壓",
+      "室外越乾燥，室內必定越負壓",
+      "回風增加與送風無關",
+      "室外風量增加一定使室內壓力歸零"
+    ],
+    "answer": 0,
+    "solution": "室內與室外的壓差會受進入與離開建築的風量差影響。高外氣模式若排釋能力不足，壓力可能上升；應核對洩壓風門、風機序列及實測壓差，不能只用開門感覺定案。",
+    "explanation": "室內與室外的壓差會受進入與離開建築的風量差影響。高外氣模式若排釋能力不足，壓力可能上升；應核對洩壓風門、風機序列及實測壓差，不能只用開門感覺定案。",
+    "optionExplanations": [
+      "正確：由風量收支失衡可以合理追查正壓",
+      "濕度並不決定壓差方向",
+      "各風量路徑需一起核對才能定位",
+      "較多外氣不能自行平衡供排風"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL 外氣冷房運轉與維護",
+        "url": "https://www.pnnl.gov/projects/om-best-practices/air-side-economizers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1863",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1863,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "消防聯動、停機及非占用模式另按批准序列辦理。僅就高溫占用工況做功能測試，控制器回報外氣需求僅為最低，外氣葉片卻停在接近全開。最能定位問題的核對是什麼？",
+    "options": [
+      "改變整棟照明迴路",
+      "以高限設定值決定葉片已正常",
+      "並查輸出訊號、致動器行程、連桿及葉片實際位置",
+      "把室內濕度改成閉迴路設定值"
+    ],
+    "answer": 2,
+    "solution": "軟體指令、致動器回訊和葉片的物理位置是不同實體。逐點查核可判斷是否是手動覆寫、訊號接線、致動器或連桿故障，不能用儀表板的風門需求推定風門已到位。",
+    "explanation": "軟體指令、致動器回訊和葉片的物理位置是不同實體。逐點查核可判斷是否是手動覆寫、訊號接線、致動器或連桿故障，不能用儀表板的風門需求推定風門已到位。",
+    "optionExplanations": [
+      "照明不對應風門的位置控制",
+      "程序允許或禁止不等同葉片已執行",
+      "正確：沿控制到風門機構檢查可隔離故障所在",
+      "更改溫濕控設定不能解釋指令與葉片不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL 外氣冷房運轉與維護",
+        "url": "https://www.pnnl.gov/projects/om-best-practices/air-side-economizers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1864",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1864,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "某變風量系統在高風量時，以最小風門開度量得足夠室外風；顧問要確認低送風量時仍通風足夠。不改設備前，哪一項證據最直接？",
+    "options": [
+      "證實控制畫面顯示一樣的風門開度",
+      "在低送風量工況量測實際室外風量",
+      "只量外牆溫度",
+      "查看高送風量時的盤管水溫"
+    ],
+    "answer": 1,
+    "solution": "風門開度僅描述開口狀態，通過的風量還取決於壓力、風機等運轉條件。要驗證低風量工況，應就該工況測得室外風量並與通風目標比對。",
+    "explanation": "風門開度僅描述開口狀態，通過的風量還取決於壓力、風機等運轉條件。要驗證低風量工況，應就該工況測得室外風量並與通風目標比對。",
+    "optionExplanations": [
+      "相同百分比可能對應不同壓差和流量",
+      "正確：直接檢驗低風量時的戶外空氣供應",
+      "外牆溫度與進風量無直接對應",
+      "另一工況的水溫不能確認本工況通風"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL 外氣冷房運轉與維護",
+        "url": "https://www.pnnl.gov/projects/om-best-practices/air-side-economizers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1865",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1865,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "外氣冷房裝置的外氣和混風乾球感測器都裝在空調箱內。當實際外氣 8°C、回風 23°C 時，混風面近側量 11°C，遠側量 21°C，中央單點 13°C。要把混風溫度用於控制，何者較可靠？",
+    "options": [
+      "認定 13°C 必就是混風的代表溫度",
+      "改以回風單點代表整個混風面",
+      "把近側讀值固定輸入控制器",
+      "檢查混合與感測器設置，用經驗證的代表量測減少分層偏差"
+    ],
+    "answer": 3,
+    "solution": "同一斷面各點溫差顯示可能有分層，單點不見得能代表整股氣流。檢查取樣斷面及混流後，可使用合適的平均測溫或多點代表值；必要時還要檢核面上風速分布。",
+    "explanation": "同一斷面各點溫差顯示可能有分層，單點不見得能代表整股氣流。檢查取樣斷面及混流後，可使用合適的平均測溫或多點代表值；必要時還要檢核面上風速分布。",
+    "optionExplanations": [
+      "中央幾何位置不是熱流的加權中心",
+      "回風是其中一個入口而不是混風結果",
+      "固定入口側讀值會把狀態偏差留在控制中",
+      "正確：查明分層並以代表性量測補正才能用於控制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL 外氣冷房運轉與維護",
+        "url": "https://www.pnnl.gov/projects/om-best-practices/air-side-economizers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1866",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1866,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "外氣冷房的差值乾球序列在外氣 18.0°C、回風 18.1°C 附近頻繁切換，兩支探頭的每支校驗不確定度各約 ±0.3°C。哪項調整最穩健？",
+    "options": [
+      "強制用 0.1°C 的單點門檻證明有收益",
+      "校驗測點並按設備序列設定適當回差與保持時間",
+      "高速反覆開關風門以消除量測誤差",
+      "調高最低通風並取消所有趨勢資料"
+    ],
+    "answer": 1,
+    "solution": "接近判斷邊界時，0.1°C 差值小於單支探頭的不確定尺度，連差值方向都未必可靠。校驗兩點能降低偏差，適當回差和保持時間則可避免噪聲使控制快速反轉。",
+    "explanation": "接近判斷邊界時，0.1°C 差值小於單支探頭的不確定尺度，連差值方向都未必可靠。校驗兩點能降低偏差，適當回差和保持時間則可避免噪聲使控制快速反轉。",
+    "optionExplanations": [
+      "不能把量測微差視為可靠的冷量差",
+      "正確：同時改善資料品質與狀態切換穩定性",
+      "反覆動作增加磨耗，並未讓感測更準",
+      "最低通風另有目標且趨勢仍是診斷依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL 外氣冷房運轉與維護",
+        "url": "https://www.pnnl.gov/projects/om-best-practices/air-side-economizers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1867",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1867,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "在題設單一氣流路徑中，各值均為同基準乾空氣質量流率。某空調箱送風 8.0 kg/s、再循環回風 5.1 kg/s，建築固定排風 1.4 kg/s；若希望建築總進出平衡，不計滲風，排釋路徑約應另排多少？",
+    "options": [
+      "1.5 kg/s",
+      "2.9 kg/s",
+      "4.3 kg/s",
+      "6.6 kg/s"
+    ],
+    "answer": 0,
+    "solution": "送風由再循環回風與室外空氣組成，所以外氣為 8.0−5.1＝2.9 kg/s。排釋與已知固定排風合計需匹配外氣，因此額外排釋量為 2.9−1.4＝1.5 kg/s。",
+    "explanation": "送風由再循環回風與室外空氣組成，所以外氣為 8.0−5.1＝2.9 kg/s。排釋與已知固定排風合計需匹配外氣，因此額外排釋量為 2.9−1.4＝1.5 kg/s。",
+    "optionExplanations": [
+      "正確：從已知外氣扣掉原排風後得到所需排釋",
+      "這是外氣量且未扣原排風",
+      "把固定排風加到另需排釋的算法使流出過多",
+      "這是送風減固定排風，沒扣內部再循環"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL 外氣冷房運轉與維護",
+        "url": "https://www.pnnl.gov/projects/om-best-practices/air-side-economizers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1868",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1868,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "暖濕天的非冷房工況，趨勢顯示外氣風門已到核准最小指令且致動器回訊一致，但實測外氣量仍明顯偏大。假定量測已複核，哪項機械檢查具針對性？",
+    "options": [
+      "儲冰槽保溫",
+      "回風口外觀顏色",
+      "冷卻水泵的軸承",
+      "外氣葉片密合、止擋與門縫漏風"
+    ],
+    "answer": 3,
+    "solution": "控制指令和軸的位置正常並不保證每片葉片密合，也沒排除框架旁通。檢查風門機械止擋、連動與密封可找出受壓差驅動的額外空氣路徑。",
+    "explanation": "控制指令和軸的位置正常並不保證每片葉片密合，也沒排除框架旁通。檢查風門機械止擋、連動與密封可找出受壓差驅動的額外空氣路徑。",
+    "optionExplanations": [
+      "保溫不直接封堵室外風門漏流",
+      "顏色不影響漏入量的判斷",
+      "水泵軸承不是空氣旁通路徑",
+      "正確：檢查葉片貼合與旁通正對症狀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL 外氣冷房運轉與維護",
+        "url": "https://www.pnnl.gov/projects/om-best-practices/air-side-economizers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1869",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1869,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "固定焓高限為 46 kJ/kg 乾空氣。控制器因外氣濕度探頭低估而算出 43；同條件獨立量測的實際外氣焓為 51。題設正有冷房需求且無其他高限。直接後果為何？",
+    "options": [
+      "正確維持外氣冷房禁止",
+      "外氣與回風焓必完全相同",
+      "可能把實應鎖出的外氣冷房誤允許",
+      "最低通風會被物理上加倍"
+    ],
+    "answer": 2,
+    "solution": "程式採用錯誤的 43 與 46 比較因而給予允許；實際 51 已超過同一高限。應分別核對溫濕測點與焓計算，誤允許還可能引入較大的濕熱負荷。",
+    "explanation": "程式採用錯誤的 43 與 46 比較因而給予允許；實際 51 已超過同一高限。應分別核對溫濕測點與焓計算，誤允許還可能引入較大的濕熱負荷。",
+    "optionExplanations": [
+      "錯誤焓值落在允許側，與此不符",
+      "回風焓並未由題設給出",
+      "正確：錯誤的低焓讀值跨過門檻，會反轉判斷",
+      "高限談的是超出通風量的冷房外氣，不是加倍法則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE 通風評估與改善指引：外氣冷房，第 9–10 頁",
+        "url": "https://www.energy.gov/sites/default/files/2025-09/ventilation-assessment-and-action-guide_september-2025.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1870",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1870,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "某棟採冷夜外氣預冷。為在第二天自動運轉前驗證節能，手上有同等負荷類型與氣象條件下的設備記錄。哪一比較最能避免只看到開風門就把它當作節能？",
+    "options": [
+      "只看前夜外氣風門全開分鐘數",
+      "把夜間新增風機耗電與隔日機械冷卻耗電減量一起比較",
+      "只比日出時室外露點",
+      "只看隔天給定的冷房設定溫度"
+    ],
+    "answer": 1,
+    "solution": "夜間引入冷外氣可能降低建物熱儲存與次日冷房耗能，也可能增加夜間風機能耗。應在相近負荷與外氣條件比對兩部分用電差，必要時再納入其他受影響設備。",
+    "explanation": "夜間引入冷外氣可能降低建物熱儲存與次日冷房耗能，也可能增加夜間風機能耗。應在相近負荷與外氣條件比對兩部分用電差，必要時再納入其他受影響設備。",
+    "optionExplanations": [
+      "風門時數不是耗電量",
+      "正確：同時扣抵新增耗電與節省用電才能判斷淨效果",
+      "露點只是外氣狀態的一部分",
+      "設定值不代表實際的冷量或耗電"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE 通風評估與改善指引：外氣冷房，第 9–10 頁",
+        "url": "https://www.energy.gov/sites/default/files/2025-09/ventilation-assessment-and-action-guide_september-2025.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1871",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1871,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "比較兩個相似運轉日，夜間預冷使風機比基準日多耗 2.2 kW×3 h，隔日壓縮機用電由 53 kWh 降為 42 kWh。假定其他系統無差異，淨節電量是多少？",
+    "options": [
+      "17.6 kWh",
+      "11.0 kWh",
+      "6.6 kWh",
+      "4.4 kWh"
+    ],
+    "answer": 3,
+    "solution": "隔日壓縮機少耗 11.0 kWh，但夜間風機多耗 6.6 kWh。新增耗能應從減量扣除，所以淨節省 4.4 kWh；不能把風機增量當成額外收益。",
+    "explanation": "隔日壓縮機少耗 11.0 kWh，但夜間風機多耗 6.6 kWh。新增耗能應從減量扣除，所以淨節省 4.4 kWh；不能把風機增量當成額外收益。",
+    "optionExplanations": [
+      "加了新增耗能而非扣除",
+      "只反映壓縮機，不是淨節電",
+      "只反映風機增量，且是新增負擔",
+      "正確：11.0 減 6.6 得兩日同邊界可比較的淨差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE 通風評估與改善指引：外氣冷房，第 9–10 頁",
+        "url": "https://www.energy.gov/sites/default/files/2025-09/ventilation-assessment-and-action-guide_september-2025.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1872",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1872,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "業主希望靠外氣冷房改善一間全年占用的房間，而量測顯示在夏季高焓鎖出期間，連最低新風也不足。第一個應修的層次是什麼？",
+    "options": [
+      "先恢復合適的最低外氣流量設定與實際供給，再測外氣冷房",
+      "只把冷房室溫設定再降低",
+      "宣告年中所有外氣冷房時段都可平均抵銷夏季不足",
+      "停掉送風而期待機械冷卻換入室外空氣"
+    ],
+    "answer": 0,
+    "solution": "外氣冷房在條件適合才可能另增室外風，不能取代各適用運轉時段的通風。修正並重測最低外氣供給，再測高限與外氣冷房，有助於區分通風與節能兩個目的。",
+    "explanation": "外氣冷房在條件適合才可能另增室外風，不能取代各適用運轉時段的通風。修正並重測最低外氣供給，再測高限與外氣冷房，有助於區分通風與節能兩個目的。",
+    "optionExplanations": [
+      "正確：最低通風不該依賴短暫的外氣冷房",
+      "降低室溫不會自動補足新風",
+      "間歇的額外外氣不能據以宣稱該不足時段合格",
+      "盤管冷卻不會自己把室外風導入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE 通風評估與改善指引：外氣冷房，第 9–10 頁",
+        "url": "https://www.energy.gov/sites/default/files/2025-09/ventilation-assessment-and-action-guide_september-2025.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1873",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1873,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "工程師以固定乾球式控制比較兩處相同設備。A、B 外氣均 19°C，A 的含濕量明顯比 B 高；回風、送風目標及大氣壓均相同，外氣增加量相同。哪項敘述在題設下成立？",
+    "options": [
+      "乾球判斷不同，因為 A 的風門已知會全開",
+      "相同乾球可以產生不同外氣焓與除濕負荷，乾球高限本身無法分辨",
+      "A 必定從盤管冷凝得到較少水",
+      "外氣乾球相同足以保證兩台壓縮機同電耗"
+    ],
+    "answer": 1,
+    "solution": "乾球式以溫度決定是否符合其高限，對同乾球但不同含濕量沒有分辨能力。當送風目標和進風增量固定，水分差可改變盤管需要處理的潛熱，不能從同溫推定同負荷。",
+    "explanation": "乾球式以溫度決定是否符合其高限，對同乾球但不同含濕量沒有分辨能力。當送風目標和進風增量固定，水分差可改變盤管需要處理的潛熱，不能從同溫推定同負荷。",
+    "optionExplanations": [
+      "兩處固定乾球的比較值相同，而且題意未給全開",
+      "正確：含濕量提高會改變外氣焓，可能提高除濕負荷",
+      "冷凝量需看送風目標與盤管工況，不可斷言反向",
+      "能耗還受濕負荷與效率等條件影響"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE 通風評估與改善指引：外氣冷房，第 9–10 頁",
+        "url": "https://www.energy.gov/sites/default/files/2025-09/ventilation-assessment-and-action-guide_september-2025.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1874",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1874,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "某設備採有回差的乾球高限，外氣高於 23.0°C 鎖出，低於 21.0°C 才復歸；在兩門檻中間維持先前狀態。房間持續有冷房需求，其他條件均允許。從外氣 24.0°C 降至 22.0°C，再降至 20.8°C，兩次判定為何？",
+    "options": [
+      "22.0°C 允許，20.8°C 鎖出",
+      "22.0°C 允許，20.8°C 也允許",
+      "22.0°C 仍鎖出，20.8°C 復歸允許",
+      "兩次都鎖出"
+    ],
+    "answer": 2,
+    "solution": "24.0°C 已高於 23.0°C，序列先進入鎖出。22.0°C 在回差帶內須維持鎖出；繼續降到 20.8°C，低於 21.0°C 復歸線，才會回到允許。",
+    "explanation": "24.0°C 已高於 23.0°C，序列先進入鎖出。22.0°C 在回差帶內須維持鎖出；繼續降到 20.8°C，低於 21.0°C 復歸線，才會回到允許。",
+    "optionExplanations": [
+      "應先維持鎖出，跨過低門檻則應復歸",
+      "首次處在回差帶內，不能用單一高限重新允許",
+      "正確：依運轉歷史與低門檻逐步更新狀態",
+      "第二次已跨過復歸門檻，不可再保持鎖出"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL 外氣冷房運轉與維護",
+        "url": "https://www.pnnl.gov/projects/om-best-practices/air-side-economizers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1875",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1875,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調外氣冷房試運轉",
+    "question": "試運轉人員曾把外氣感測輸入用服務介面設成「有利」來驗證致動器。試驗後系統始終顯示外氣冷房允許，服務介面仍保留該覆寫。最小完整結案步驟是什麼？",
+    "options": [
+      "留下覆寫，等下一季再決定",
+      "只拍下控制畫面存檔",
+      "把異常改寫成運轉模式名稱",
+      "解除測試覆寫，復原自動，確認有利與鎖出條件的實際反應並記錄"
+    ],
+    "answer": 3,
+    "solution": "手動覆寫是一種測試刺激而非正常輸入。結案應先解除覆寫、核實自動控制重接真實輸入，再觀察兩邊應有的外氣反應並保留紀錄，避免測試模式影響日常操作。",
+    "explanation": "手動覆寫是一種測試刺激而非正常輸入。結案應先解除覆寫、核實自動控制重接真實輸入，再觀察兩邊應有的外氣反應並保留紀錄，避免測試模式影響日常操作。",
+    "optionExplanations": [
+      "保留覆寫不再反映真實外氣條件",
+      "截圖紀錄不能復原系統",
+      "改名稱不會讓控制器重新讀取量測",
+      "正確：恢復與雙向複查才能把測試結果用於交付"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL 外氣冷房運轉與維護",
+        "url": "https://www.pnnl.gov/projects/om-best-practices/air-side-economizers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2174",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2174,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "一件建築物整體設計的原創實體模型，反映建築造型與空間設計。依智慧財產局的著作類型例示，哪一項直接列有這類模型？",
+    "options": [
+      "建築著作",
+      "攝影著作",
+      "錄音著作",
+      "電腦程式著作"
+    ],
+    "answer": 0,
+    "solution": "著作權法第5條各款著作內容例示將建築模型、建築設計圖及建築物列在建築著作。題設是具原創設計表達的建築實體模型，並非拍攝該模型的照片，亦不因其在數位流程中先建模而成為程式。",
+    "explanation": "著作權法第5條各款著作內容例示將建築模型、建築設計圖及建築物列在建築著作。題設是具原創設計表達的建築實體模型，並非拍攝該模型的照片，亦不因其在數位流程中先建模而成為程式。",
+    "optionExplanations": [
+      "正確：建築模型是明列例示",
+      "模型客體不同於其照片",
+      "沒有聲音錄製",
+      "製模軟體與完成的建築表達不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "智慧財產局：著作權法第五條第一項各款著作內容例示",
+        "url": "https://www.tipo.gov.tw/tw/copyright/729-21196.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2175",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2175,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "另一團隊也選擇中庭採光這個概念，但未複製他人圖面或具體表達，且獨立完成不同配置。單就第10條之1，原團隊可否僅憑概念相同主張受保護？",
+    "options": [
+      "只要界定同一建築用途，就不許後人有相同想法",
+      "不可，著作權保護表達，不獨占概念",
+      "可以，概念與表達一律同範圍",
+      "可以，先想到就有終身概念壟斷"
+    ],
+    "answer": 1,
+    "solution": "第10條之1區分具體著作表達及其中的思想、概念、方法等。本題只對中庭採光這個抽象構想比較，並明示未複製具體內容；不能由採光概念相同，直接認為對方利用了受保護表達。",
+    "explanation": "第10條之1區分具體著作表達及其中的思想、概念、方法等。本題只對中庭採光這個抽象構想比較，並明示未複製具體內容；不能由採光概念相同，直接認為對方利用了受保護表達。",
+    "optionExplanations": [
+      "建築用途相同不使概念受獨占",
+      "正確：抽象構想不是保護客體",
+      "法律正是把兩者區分",
+      "不是以先想到取得思想排他權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 10-1 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=10-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2176",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2176,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "甲、乙共同完成一件具創作性的建築展示模型，二人各自貢獻的創作內容無法分離利用。第8條如何分類？",
+    "options": [
+      "只按模型材料出資者定為單一著作",
+      "只要同時做模型，就必然構成編輯著作",
+      "共同著作",
+      "必定為兩件可分離的獨立著作"
+    ],
+    "answer": 2,
+    "solution": "第8條要求兩人以上共同完成，且各人的創作不能分離利用，才是共同著作。題設已指出甲乙共同創作與不可分離性；這個認定與實體材料由誰購買、或圖件能否分頁不同。",
+    "explanation": "第8條要求兩人以上共同完成，且各人的創作不能分離利用，才是共同著作。題設已指出甲乙共同創作與不可分離性；這個認定與實體材料由誰購買、或圖件能否分頁不同。",
+    "optionExplanations": [
+      "材料出資不是第8條判準",
+      "編輯著作著重選擇及編排資料的創作",
+      "正確：兩項構成要件都已交代",
+      "明示不能分離，不能反推兩份"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 8 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2177",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2177,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "受雇繪圖人員在建築事務所職務上完成具著作要件的圖。雙方沒另外約定著作人或財產權歸屬。依第11條何者正確？",
+    "options": [
+      "著作人與財產權一律都跟受雇人",
+      "雇用人必然為著作人，財產權歸受雇人",
+      "雇用人及受雇人各自一半著作財產權",
+      "受雇人為著作人，雇用人享有著作財產權"
+    ],
+    "answer": 3,
+    "solution": "第11條把職務上著作的著作人與著作財產權歸屬分開。沒有另約時，以實際受雇創作者為著作人，但著作財產權由雇用人享有；不能混用外部出資聘請他人創作的預設。",
+    "explanation": "第11條把職務上著作的著作人與著作財產權歸屬分開。沒有另約時，以實際受雇創作者為著作人，但著作財產權由雇用人享有；不能混用外部出資聘請他人創作的預設。",
+    "optionExplanations": [
+      "著作財產權預設不是受雇人",
+      "著作人預設不是雇用人",
+      "法律未採各半共有",
+      "正確：符合職務上著作兩層預設"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 11 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2178",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2178,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "屋主付費委託外部獨立設計師完成一份原創建築作品，並非僱傭，契約沒約定著作人或財產權歸屬。著作財產權預設屬誰？",
+    "options": [
+      "受聘設計師，出資人仍有法定利用地位",
+      "屋主，付款當然取得全部財產權",
+      "雙方當然各半",
+      "主管建築機關，因可能申請執照"
+    ],
+    "answer": 0,
+    "solution": "第12條的外部委託在未約定時，以受聘人為著作人，且財產權歸受聘人；出資人仍得依法利用。出資人的利用地位不等於財產權全部移轉，題目也不判斷具體個案利用範圍。",
+    "explanation": "第12條的外部委託在未約定時，以受聘人為著作人，且財產權歸受聘人；出資人仍得依法利用。出資人的利用地位不等於財產權全部移轉，題目也不判斷具體個案利用範圍。",
+    "optionExplanations": [
+      "正確：與外部委託的未約定預設相符",
+      "出資不自動移轉全部權利",
+      "法律沒有各半預設",
+      "申請執照不變更權利歸屬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 12 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2179",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2179,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "一件公開發表的建築模型，在展牌上以通常方式標明設計創作者的本名，事後其著作人身分發生爭議。第13條給此標示何種效果？",
+    "options": [
+      "視同獲得主管機關的著作權登記且不能反駁",
+      "推定為著作人，並非不可推翻",
+      "所有觀眾都因此成為共同著作人",
+      "展牌標示一律沒有證明作用"
+    ],
+    "answer": 1,
+    "solution": "第13條在原件、已發行重製物或公開發表時，以通常方法表示本名或眾所周知的別名者，推定為著作人。它是發生爭議時的法律推定，與行政機關登記確權或產生共同創作不同。",
+    "explanation": "第13條在原件、已發行重製物或公開發表時，以通常方法表示本名或眾所周知的別名者，推定為著作人。它是發生爭議時的法律推定，與行政機關登記確權或產生共同創作不同。",
+    "optionExplanations": [
+      "不是登記也不是絕對不可反證",
+      "正確：通常署名所生的是法定推定",
+      "觀展沒有創作貢獻",
+      "條文明訂推定作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 13 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2180",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2180,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "在具有創作性的新舊宅改造圖中，甲取得必要改作授權並完成有創作性的新成果。第6條下，對原著作權有何影響？",
+    "options": [
+      "原著作已受保護，衍生著作永遠不能另受保護",
+      "新圖必須無原有成分才構成衍生著作",
+      "新成果可受獨立保護，不改變原著作的著作權",
+      "具創作性的新圖一完成，原權利即消滅"
+    ],
+    "answer": 2,
+    "solution": "著作權法第6條把衍生著作視為可獨立保護的創作，但保護衍生著作不會抹去原著作權。題目明示已取得必要授權，避免將新創作的保護與是否有利用原作的合法權源混作同一問題。",
+    "explanation": "著作權法第6條把衍生著作視為可獨立保護的創作，但保護衍生著作不會抹去原著作權。題目明示已取得必要授權，避免將新創作的保護與是否有利用原作的合法權源混作同一問題。",
+    "optionExplanations": [
+      "條文允許獨立保護",
+      "衍生著作本來就源於原著作改作",
+      "正確：正確區分新舊兩層權利",
+      "衍生保護對原權不生影響"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 6 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2181",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2181,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "原創工程設計表達已完成，目前只供內部閱讀，尚未送建照也沒辦著作權登記。排除法律特別規定，何時享有著作權？",
+    "options": [
+      "首次收到設計費時",
+      "向建管單位登記後",
+      "建築實體竣工後",
+      "著作完成時"
+    ],
+    "answer": 3,
+    "solution": "第10條以著作完成為權利發生的原則時點。付費、建照申請、作品公開或定著實體，都可能與工程程序有關，但不是一般著作的取得條件；題目也沒有假定個案適用特殊法條。",
+    "explanation": "第10條以著作完成為權利發生的原則時點。付費、建照申請、作品公開或定著實體，都可能與工程程序有關，但不是一般著作的取得條件；題目也沒有假定個案適用特殊法條。",
+    "optionExplanations": [
+      "款項支付不是取得要件",
+      "建管申請性質不同",
+      "圖面著作不等到實體工程完工",
+      "正確：完成時即屬一般取得時點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 10 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2182",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2182,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "某建築設計著作的財產權已依契約有效讓與。新權利人主張連同著作人格權也因此移轉。何者最正確？",
+    "options": [
+      "著作人格權專屬著作人，不因財產權讓與而移轉",
+      "著作人格權必然隨同移轉",
+      "只有已賣出實體建築時人格權才會移轉",
+      "可只辦著作人格權繼承而移轉人格權"
+    ],
+    "answer": 0,
+    "solution": "第21條規定著作人格權專屬於著作人，不得讓與或繼承。財產權是否依法移轉是另一問題，因此新財產權人不能僅持買賣或讓與契約，就以受讓為由使自己取得原創作人的人格權。",
+    "explanation": "第21條規定著作人格權專屬於著作人，不得讓與或繼承。財產權是否依法移轉是另一問題，因此新財產權人不能僅持買賣或讓與契約，就以受讓為由使自己取得原創作人的人格權。",
+    "optionExplanations": [
+      "正確：正確區分權利屬性",
+      "人格權有明文禁止讓與",
+      "實體所有權變動不造成移轉",
+      "人格權亦不得繼承"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 21 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2183",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2183,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "刊物用他人原作圖像作封面。編輯想因版面較美省略姓名。依第16條的一般省略條件，何者較完整？",
+    "options": [
+      "非營利即不必考量慣例",
+      "按利用目的及方法，無損害著作人利益之虞，且不違反社會使用慣例",
+      "只要封面有更好排版即可省略",
+      "無直接支付費用即可不署名"
+    ],
+    "answer": 1,
+    "solution": "第16條原則保障著作人決定本名、別名或不具名，但依使用目的與方法，在著作人利益無受損之虞且不違反社會慣例時，利用人得省略。排版或非營利本身並未替代兩個法定條件。",
+    "explanation": "第16條原則保障著作人決定本名、別名或不具名，但依使用目的與方法，在著作人利益無受損之虞且不違反社會慣例時，利用人得省略。排版或非營利本身並未替代兩個法定條件。",
+    "optionExplanations": [
+      "非營利不當然符合不起損害及慣例",
+      "正確：符合法條累積要件",
+      "美觀不能取代利益與慣例",
+      "費用不是省略判準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 16 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2184",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2184,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "雜誌擅改建築作者的設計圖。單就第17條的禁止不當變更權利，還應審查哪種損害？",
+    "options": [
+      "只看建物市場價格是否降低",
+      "只看是否多印一份",
+      "是否因歪曲等修改而損害著作人名譽",
+      "只看圖面原紙是否磨損"
+    ],
+    "answer": 2,
+    "solution": "第17條保障著作人禁止他人以歪曲、割裂、竄改或類似方式改變著作內容、形式或名目，且致損害其名譽。紙本損壞、財產價值或重製份數另可能涉及其他問題，不是本條指定的損害。",
+    "explanation": "第17條保障著作人禁止他人以歪曲、割裂、竄改或類似方式改變著作內容、形式或名目，且致損害其名譽。紙本損壞、財產價值或重製份數另可能涉及其他問題，不是本條指定的損害。",
+    "optionExplanations": [
+      "建物市價不是著作人名譽",
+      "印製份數涉及不同權利問題",
+      "正確：是本條明文名譽要件",
+      "原件物理狀況非此要件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 17 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2185",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2185,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "兩位建築創作者的共同著作人格權尚未選定代表；甲欲單獨行使，乙未同意。依第19條何者正確？",
+    "options": [
+      "出資多的人可單獨決定",
+      "僅要代理律師同意",
+      "須由建築主管機關代為決定",
+      "須全體同意，且各作者無正當理由不得拒絕同意"
+    ],
+    "answer": 3,
+    "solution": "第19條對共同著作人格權的行使原則要求全體著作人同意，各人無正當理由不得拒絕，也容許作者選代表。題設沒有選任代表，故不能從出資比例、持有模型或委任律師推定行使權。",
+    "explanation": "第19條對共同著作人格權的行使原則要求全體著作人同意，各人無正當理由不得拒絕，也容許作者選代表。題設沒有選任代表，故不能從出資比例、持有模型或委任律師推定行使權。",
+    "optionExplanations": [
+      "出資比例不是本條行使依據",
+      "代理不補足共同作者同意",
+      "建管機關不是權利行使機關",
+      "正確：同時呈現全體同意與反任意拒絕規定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 19 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2186",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2186,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "建築攝影工作者能否僅因把未公開作品的紙本交給展方保管，就認為展方依第15條當然有公開發表權？題設沒有讓與、授權或其他同意。",
+    "options": [
+      "不可，保管不等同讓與，也不潛生公開發表同意",
+      "可以，保管行為不論內容即推定著作人同意公開",
+      "可以，展方已是作品作者",
+      "可以，保管滿一日即依法公開"
+    ],
+    "answer": 0,
+    "solution": "第15條以著作人享有公開發表權為原則。未公開的美術或攝影作品原件讓與受讓人後公開展示，屬有特定前提的推定情形；單純受託暫存並無所有權讓與或授權，不能套用該推定。",
+    "explanation": "第15條以著作人享有公開發表權為原則。未公開的美術或攝影作品原件讓與受讓人後公開展示，屬有特定前提的推定情形；單純受託暫存並無所有權讓與或授權，不能套用該推定。",
+    "optionExplanations": [
+      "正確：題設的保管缺少第15條的要件",
+      "保管不是條文列的推定情況",
+      "展方保管不是創作",
+      "無一日即公開的規則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 15 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2187",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2187,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "投標團隊欲把有著作權的建築設計圖掃成PDF保存。就這個固定並新增一份副本的動作，不考授權或合理使用，最直接涉及哪種權利？",
+    "options": [
+      "單純作品原件所有權",
+      "重製權",
+      "僅公開演出權",
+      "僅公開上映權"
+    ],
+    "answer": 1,
+    "solution": "第22條關於製作著作副本的專有權，與把副本向公眾傳送、演出或公開上映不同。掃描形成保留用的PDF是製成新副本，不是題設未發生的對外傳輸；合法性還可能另取決於授權。",
+    "explanation": "第22條關於製作著作副本的專有權，與把副本向公眾傳送、演出或公開上映不同。掃描形成保留用的PDF是製成新副本，不是題設未發生的對外傳輸；合法性還可能另取決於授權。",
+    "optionExplanations": [
+      "持有原件不等同複製權利",
+      "正確：生成可保存的數位副本屬重製",
+      "無表演傳達行為",
+      "未公開上映視聽著作"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 22 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2188",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2188,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "承辦人將有著作權的原創建築圖檔放在任何人可自行選時下載的網站。就使公眾可透過網路取得圖檔的動作，最相關權利是什麼？",
+    "options": [
+      "只屬公開演出",
+      "建物所有權",
+      "公開傳輸權",
+      "單純的租賃權"
+    ],
+    "answer": 2,
+    "solution": "第26條之1原則將公開傳輸列為著作人的專有權。題目聚焦把圖檔經公開網站提供不特定人取得，與另存副本的重製行為可能並存，但本題指出的是網路對公眾提供的階段。",
+    "explanation": "第26條之1原則將公開傳輸列為著作人的專有權。題目聚焦把圖檔經公開網站提供不特定人取得，與另存副本的重製行為可能並存，但本題指出的是網路對公眾提供的階段。",
+    "optionExplanations": [
+      "不涉及現場演出",
+      "網站提供圖檔非移轉建築所有權",
+      "正確：公眾可藉網路自行取得",
+      "並未僅出租實體圖件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 26-1 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=26-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2189",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2189,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "甲單獨為建築著作的自然人著作人，於西元2000年死亡，作品生前已首次公開。僅按一般期間及當年末日規則，財產權何時到期？",
+    "options": [
+      "2050年死亡時同月同日即到期",
+      "2049年12月31日",
+      "從施工完工日另算50年",
+      "2050年12月31日"
+    ],
+    "answer": 3,
+    "solution": "第30條一般存續至自然人著作人死亡後五十年，第35條以期間屆滿當年的末日為終止。2000＋50＝2050，題設排除死後始發表情況，故應以2050年12月31日計，不按死亡日的月日停止。",
+    "explanation": "第30條一般存續至自然人著作人死亡後五十年，第35條以期間屆滿當年的末日為終止。2000＋50＝2050，題設排除死後始發表情況，故應以2050年12月31日計，不按死亡日的月日停止。",
+    "optionExplanations": [
+      "忽略屆滿當年的末日",
+      "少計一年",
+      "建築竣工不是本題自然人保護期起點",
+      "正確：期間與年末計算均正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 35 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=35"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2190",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2190,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "兩位自然人共同創作、無法分離利用的建築作品已公開，甲於1995年死亡，乙於2004年死亡。適用通常共同著作保護期時，哪一年屆滿？",
+    "options": [
+      "2054年",
+      "2045年",
+      "2050年",
+      "從最早設計委託日另算"
+    ],
+    "answer": 0,
+    "solution": "第31條依共同著作最後死亡的著作人計算，而不是第一位死亡者。乙於2004年死亡，因此2004＋50＝2054年，實際終止日再由第35條依當年末日判斷；設計契約日期不參與此計算。",
+    "explanation": "第31條依共同著作最後死亡的著作人計算，而不是第一位死亡者。乙於2004年死亡，因此2004＋50＝2054年，實際終止日再由第35條依當年末日判斷；設計契約日期不參與此計算。",
+    "optionExplanations": [
+      "正確：採最後死亡者2004加50",
+      "誤採先死亡者",
+      "並非兩位死亡年平均",
+      "委託日不是共同著作期間基礎"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 31 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2191",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2191,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "建築事務所的合約說「移轉本案印刷重製權」，對公開傳輸等其他權利的讓與未明。依第36條應如何處理不明的讓與範圍？",
+    "options": [
+      "著作財產權根本不允許部分讓與",
+      "約定不明部分推定未讓與",
+      "凡交付電子圖檔就推定一切權利讓與",
+      "只要寫移轉便推定一律轉讓"
+    ],
+    "answer": 1,
+    "solution": "第36條允許著作財產權全部或部分讓與，受讓人只於受讓範圍內取得權利，讓與約定不明的部分推定未讓與。持有一套圖檔與取得全部財產權不同，不能用交付方式補足權利約定。",
+    "explanation": "第36條允許著作財產權全部或部分讓與，受讓人只於受讓範圍內取得權利，讓與約定不明的部分推定未讓與。持有一套圖檔與取得全部財產權不同，不能用交付方式補足權利約定。",
+    "optionExplanations": [
+      "法律明文容許部分讓與",
+      "正確：符合部分讓與與不明範圍推定",
+      "圖檔交付不當然等於全面移轉",
+      "語句仍須看約定的範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 36 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=36"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2192",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2192,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "設計師有效授權甲公司一年在指定工地使用模型，五個月後把其著作財產權讓與乙。何者正確？",
+    "options": [
+      "原授權期限自動展延為永久",
+      "甲公司因此成為新財產權所有人",
+      "原已成立的授權不因財產權嗣後讓與而受影響",
+      "讓與一生效即當然消滅所有既有授權"
+    ],
+    "answer": 2,
+    "solution": "第37條保護既有授權，不因財產權人其後讓與財產權或再授權而受影響。題設中的有效授權仍按原合約之利用範圍和剩餘期限運作；權利人更換不等於擴大甲公司的使用範圍。",
+    "explanation": "第37條保護既有授權，不因財產權人其後讓與財產權或再授權而受影響。題設中的有效授權仍按原合約之利用範圍和剩餘期限運作；權利人更換不等於擴大甲公司的使用範圍。",
+    "optionExplanations": [
+      "原約期限仍要遵守",
+      "被授權不等於受讓財產權",
+      "正確：是有效授權在權利變動後的明文效果",
+      "與條文既有授權規則相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 37 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2193",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2193,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "某展商的非專屬授權只准自身展示建築作品，打算再授權分包廠商獨立開展，無權利人同意。可否用此項法定身分自行再授權？",
+    "options": [
+      "可以，非專屬等同財產權讓與",
+      "可以，只要分包廠商非營利",
+      "可以，所有授權都當然包括再授權",
+      "不可以，非專屬被授權者須經財產權人同意"
+    ],
+    "answer": 3,
+    "solution": "第37條對非專屬授權特別規定，未得著作財產權人同意不得把自己獲授的權利再授權第三人。題目所稱第三人是獨立利用，並非只代辦展商自用工作；授權性質須與權利讓與分開。",
+    "explanation": "第37條對非專屬授權特別規定，未得著作財產權人同意不得把自己獲授的權利再授權第三人。題目所稱第三人是獨立利用，並非只代辦展商自用工作；授權性質須與權利讓與分開。",
+    "optionExplanations": [
+      "非專屬授權不移轉權利",
+      "非營利未列為本條同意例外",
+      "授權不一概包含再授權",
+      "正確：須權利人同意才可再授權第三人"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 37 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2194",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2194,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "一份建築著作財產權由甲乙共有，未選定代表。甲單獨把自己的應有部分讓與丙，乙沒有同意。第40條之1何者正確？",
+    "options": [
+      "甲須得其他共有人同意才能讓與應有部分",
+      "共有可完全比照可自由賣持分的一般物權印象",
+      "甲只須通知乙，不必同意",
+      "未選定代表時自動採單方處分"
+    ],
+    "answer": 0,
+    "solution": "第40條之1除限制共有著作財產權行使，還明定各權利人讓與應有部分或設質，須其他共有權利人同意；權利人也不得無正當理由拒絕。共有財產權不能不經檢查就類比一般土地持分。",
+    "explanation": "第40條之1除限制共有著作財產權行使，還明定各權利人讓與應有部分或設質，須其他共有權利人同意；權利人也不得無正當理由拒絕。共有財產權不能不經檢查就類比一般土地持分。",
+    "optionExplanations": [
+      "正確：應有部分讓與受明文同意限制",
+      "不能將物權慣例直接搬用",
+      "通知與取得同意不等同",
+      "沒有代表也不能單方處分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 40-1 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=40-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2195",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2195,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "一冊建築作品集的設計者以具創作性的選擇和編排收錄多個作者的圖面。作品集可構成編輯著作時，收編圖面之權利如何？",
+    "options": [
+      "各圖權利都一律讓與給排版設計師",
+      "編輯成果可獨立保護，各被收編圖面的著作權不受影響",
+      "編排具創作性後，各原圖全成無著作權",
+      "編輯著作從不能單獨受保護"
+    ],
+    "answer": 1,
+    "solution": "第7條把資料選擇及編排的創作定為可獨立保護的編輯著作，同時保留所收編單件著作的權利。對整冊版面安排有權，不表示已取得所有圖面重製的許可，須分別檢核。",
+    "explanation": "第7條把資料選擇及編排的創作定為可獨立保護的編輯著作，同時保留所收編單件著作的權利。對整冊版面安排有權，不表示已取得所有圖面重製的許可，須分別檢核。",
+    "optionExplanations": [
+      "排版沒有當然讓與效果",
+      "正確：符合整冊編輯層與各作品層的區分",
+      "收編不消滅其他著作",
+      "創作性編排有獨立保護"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 7 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2196",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2196,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "讀者向公眾可使用的檔案館請求複印其收藏且已公開的建築設計著作一小部分，供個人研究。若只依第48條第1項第1款，應用什麼形式提供？",
+    "options": [
+      "第1款要求一律提供可轉寄PDF",
+      "規則只允許創作者本人向館方申請",
+      "每人限一份，可提供非數位的重製物",
+      "不限份數，可公開傳送整本PDF"
+    ],
+    "answer": 2,
+    "solution": "第48條對供公眾使用的典藏機構提供個人研究重製有明確界線：已公開著作的一部分等適用，每人以一份為限，且不得以數位重製物提供。個人研究不等於館方得把整份公開發布。",
+    "explanation": "第48條對供公眾使用的典藏機構提供個人研究重製有明確界線：已公開著作的一部分等適用，每人以一份為限，且不得以數位重製物提供。個人研究不等於館方得把整份公開發布。",
+    "optionExplanations": [
+      "法規是限制而非要求提供PDF",
+      "閱覽人可就研究用途請求",
+      "正確：份數及非數位限制均正確",
+      "違反份數、範圍及形式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 48 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=48"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2197",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2197,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "市政府以機關名義公開發表一份建築政策成果報告，使用者想節錄其中適量內容。依第50條，在什麼範圍內得重製或公開傳輸？",
+    "options": [
+      "任何量都可以且免考慮權利",
+      "僅限原作者出席的實體會議",
+      "只能重製，法律一律禁止公開傳輸",
+      "在合理範圍內"
+    ],
+    "answer": 3,
+    "solution": "第50條針對以中央或地方機關或公法人名義公開發表的著作，容許合理範圍內重製、公開播送或公開傳輸。機關名義公開發表並不等於無條件放棄一切權利，利用量與合理性仍須檢視。",
+    "explanation": "第50條針對以中央或地方機關或公法人名義公開發表的著作，容許合理範圍內重製、公開播送或公開傳輸。機關名義公開發表並不等於無條件放棄一切權利，利用量與合理性仍須檢視。",
+    "optionExplanations": [
+      "機關發表不等於無上限",
+      "條文不以作者出席為要件",
+      "本條有列公開傳輸",
+      "正確：符合條文對利用範圍的限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 50 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=50"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2198",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2198,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "街道旁一棟具著作要件的建築物長期向公眾展示外觀。有人擬依原外觀以建築方式重製另一棟。單就第58條戶外長期展示例外，何者正確？",
+    "options": [
+      "以建築方式重製建築物是明文排除，不能援引該例外",
+      "街道可見即准許再建同一棟",
+      "再建物若也長期對公眾開放就當然可",
+      "戶外展示後著作人格權自動移轉給公眾"
+    ],
+    "answer": 0,
+    "solution": "第58條允許一定的戶外長期展示著作利用，但明列以建築方式重製建築物不在一般豁免內。可從街上觀看和可以另施工再現建築作品，是不同的利用行為；本題只問該條，不推論其他授權。",
+    "explanation": "第58條允許一定的戶外長期展示著作利用，但明列以建築方式重製建築物不在一般豁免內。可從街上觀看和可以另施工再現建築作品，是不同的利用行為；本題只問該條，不推論其他授權。",
+    "optionExplanations": [
+      "正確：是第58條第1款排除情形",
+      "可見性不使再建自動合法",
+      "長期對外不是再建例外許可",
+      "第58條不是人格權移轉規定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 58 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=58"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2199",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2199,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "城市導覽刊物刊登了一幅戶外長期公開建築照片，題設對照片和建築的利用皆已有適法依據，其中對建築著作依第58條利用。已知建築著作人姓名，仍應如何處理來源資訊？",
+    "options": [
+      "只註明自己持有照片即可代替出處",
+      "依第64條明示出處，並以合理方式表示已知的著作人姓名",
+      "既能依第58條利用，即可一律不記來源",
+      "一定要公開著作人的住址"
+    ],
+    "answer": 1,
+    "solution": "第64條把第58條列為仍須明示出處的利用情況，且著作人已知時姓名或名稱應以合理方式表示。是否有利用許可或法定例外，與如何標明出處是不同層次，不須因此公開私人地址。",
+    "explanation": "第64條把第58條列為仍須明示出處的利用情況，且著作人已知時姓名或名稱應以合理方式表示。是否有利用許可或法定例外，與如何標明出處是不同層次，不須因此公開私人地址。",
+    "optionExplanations": [
+      "持有照片與標註來源不同",
+      "正確：包含來源與合理作者標示",
+      "忽略明示出處義務",
+      "地址不是本條要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 64 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=64"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2200",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2200,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "學生把一整冊正在市場販售的建築圖冊上傳課程公開頁面，理由是無收費教學。問第65條如何判斷合理使用？",
+    "options": [
+      "只判斷檔案大小",
+      "版面加上校徽就當然合理",
+      "審酌利用目的、著作性質、使用比例及市場影響等一切情狀",
+      "教學不收錢，使用整冊一定合理"
+    ],
+    "answer": 2,
+    "solution": "第65條列四項考量因素，非營利教育只是目的與性質的一部分。整冊上傳、內容屬性及可能替代市場購買也需納入，應整體衡量；本題不憑單一因素預判實際裁判結果。",
+    "explanation": "第65條列四項考量因素，非營利教育只是目的與性質的一部分。整冊上傳、內容屬性及可能替代市場購買也需納入，應整體衡量；本題不憑單一因素預判實際裁判結果。",
+    "optionExplanations": [
+      "檔案大小非主要法定標準",
+      "校徽不能替代合理使用判斷",
+      "正確：正確呈現四因素和整體審酌",
+      "教育標籤不會自動合規"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 65 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=65"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2201",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2201,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設計著作與利用權利",
+    "question": "設計評析對建築著作的利用已符合著作財產權的合理使用。編者主張因此所有著作人格權條文都不再適用。依第66條何者正確？",
+    "options": [
+      "合理使用成立即等於人格權全部拋棄",
+      "評析一公布，人格權轉移給編者",
+      "只要註明非賣品就可免除人格權判斷",
+      "著作財產權的相關例外對著作人格權不生影響"
+    ],
+    "answer": 3,
+    "solution": "第66條將第44至63條及第65條與著作人格權的保護分開：即使財產權限制容許利用，對人格權不生影響。利用人仍應另按事實檢查姓名表示或不當變更等相關條文。",
+    "explanation": "第66條將第44至63條及第65條與著作人格權的保護分開：即使財產權限制容許利用，對人格權不生影響。利用人仍應另按事實檢查姓名表示或不當變更等相關條文。",
+    "optionExplanations": [
+      "財產權限制不造成拋棄",
+      "未發生人格權移轉",
+      "非賣品不消除人格權規則",
+      "正確：正確區分兩種權利及例外效果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《著作權法》全國法規資料庫民國111年6月15日修正版本，本批所涉條文不含另定施行日期的部分；依題設及附列主管機關資料。",
+    "explanationSources": [
+      {
+        "title": "著作權法第 66 條（全國法規資料庫民國 111/06/15 版，題引條文現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=66"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1859",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1859,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "既有鑄鐵柱的截面受力",
+    "question": "一根展示用中空圓形鑄鐵柱，某平直截面的外徑 160 mm、內徑 120 mm。若軸壓力為 176 kN 且通過形心，先不考慮局部缺陷及屈曲，只求名義平均壓應力約多少？",
+    "options": [
+      "140 MPa",
+      "20.0 MPa",
+      "8.75 MPa",
+      "15.6 MPa"
+    ],
+    "answer": 1,
+    "solution": "中空圓管淨面積為 π(160²−120²)/4≈8,796 mm²。用 176,000 N 除以這個淨面積，名義平均應力約 20.0 N/mm²。此值只是題定全截面均壓的結果，不證明原柱承載安全。",
+    "explanation": "中空圓管淨面積為 π(160²−120²)/4≈8,796 mm²。用 176,000 N 除以這個淨面積，名義平均應力約 20.0 N/mm²。此值只是題定全截面均壓的結果，不證明原柱承載安全。",
+    "optionExplanations": [
+      "不符合環形淨面積及 kN 到 N 的換算。",
+      "正確：以實有材料的環形截面面積計算。",
+      "把內部空腔當成材料並用外徑整圓。",
+      "用內徑所圍成的空腔面積而非環形面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1860",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1860,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "既有鑄鐵柱的截面受力",
+    "question": "既有鑄鐵柱模型截面 A=6,000 mm²，沿指定彎曲軸的 Z=180,000 mm³；軸壓力 180 kN。若另疊加彎矩 7.2 kN·m，只以線彈性正應力相加判讀，應力較低的一側是什麼狀態？",
+    "options": [
+      "10 MPa 拉應力",
+      "10 MPa 壓應力",
+      "40 MPa 壓應力",
+      "70 MPa 壓應力"
+    ],
+    "answer": 0,
+    "solution": "均勻軸壓應力 180,000/6,000=30 MPa，彎曲邊緣應力 7.2×10⁶/180,000=40 MPa。應力較低的一側會由彎曲拉應力抵消均壓且超過 10 MPa，因此出現拉應力；另一側則為 70 MPa 壓應力。",
+    "explanation": "均勻軸壓應力 180,000/6,000=30 MPa，彎曲邊緣應力 7.2×10⁶/180,000=40 MPa。應力較低的一側會由彎曲拉應力抵消均壓且超過 10 MPa，因此出現拉應力；另一側則為 70 MPa 壓應力。",
+    "optionExplanations": [
+      "正確：在減側做 30−40，負的壓應力即為拉。",
+      "大小相同，但把穿過零應力後的方向讀反。",
+      "只顧彎曲項，並且不是所問側的合成應力。",
+      "這是另一側的合成壓應力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1861",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1861,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "既有鑄鐵柱的截面受力",
+    "question": "教具的鑄柱墊座已知頂面有凸起的小金屬塊。原模型把寬大的整片底板視為全接觸；點雲資料顯示僅中央凸塊接觸且周圍有可見間隙。若荷載初期仍未壓合間隙，應如何解讀？",
+    "options": [
+      "外圍只要與同一零件相連即是完全接觸",
+      "接觸區大小只看底板寬度，不受表面高差影響",
+      "整個底板面積須取零，中央也沒有反力",
+      "不能把有間隙的外圍面積算入初始承壓區"
+    ],
+    "answer": 3,
+    "solution": "一個面的名義外形並不保證整面同時與支座相碰。未關閉的區域不能先提供接觸壓力；要區別構件本身的平面包絡與真正開始工作的接觸範圍，在後續壓合時才重新評估。",
+    "explanation": "一個面的名義外形並不保證整面同時與支座相碰。未關閉的區域不能先提供接觸壓力；要區別構件本身的平面包絡與真正開始工作的接觸範圍，在後續壓合時才重新評估。",
+    "optionExplanations": [
+      "同一零件納入一個幾何體，不代表全表面接觸。",
+      "凸起及高差正是此處初始接觸位置的依據。",
+      "中央凸塊已確認接觸，不能連它一併刪除。",
+      "正確：接觸有單向及幾何條件，初始僅計已接合區。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1862",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1862,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "既有鑄鐵柱的截面受力",
+    "question": "兩根舊圓鑄件作截面模型。甲為同心圓孔；乙外圓與甲相同，孔面積也相同，但內孔偏向一側。若同一垂直力仍通過兩者外圓的圓心，二者何項條件不再能直接當作相同？",
+    "options": [
+      "外圓直徑",
+      "相同規定載重的大小",
+      "力對實有截面形心的偏心距",
+      "兩個截面的名義淨面積"
+    ],
+    "answer": 2,
+    "solution": "同樣的孔面積被挖掉，總淨截面面積可以相同；但偏心孔移走首先影響面積的一階矩，實有材料的形心會偏離外圓圓心。作用線雖未移動，對截面形心的偏心和附加彎矩仍可能出現。",
+    "explanation": "同樣的孔面積被挖掉，總淨截面面積可以相同；但偏心孔移走首先影響面積的一階矩，實有材料的形心會偏離外圓圓心。作用線雖未移動，對截面形心的偏心和附加彎矩仍可能出現。",
+    "optionExplanations": [
+      "題目已明示兩件外圓一致。",
+      "兩者載重大小和外圓圓心作用線已固定。",
+      "正確：偏心是相對實有截面形心，不是對名義外圓。",
+      "同外圓與同孔面積使淨面積仍相等。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1863",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1863,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "既有鑄鐵柱的截面受力",
+    "question": "一個教學中空圓柱截面外圓面積 20,000 mm²、中心在 x=0；內孔面積 9,000 mm²、中心在 x=+4 mm。將孔當成負面積，淨截面形心約在哪裡？",
+    "options": [
+      "x=+4.00 mm",
+      "x=−3.27 mm",
+      "x=+3.27 mm",
+      "x=−1.80 mm"
+    ],
+    "answer": 1,
+    "solution": "取外圓圓心為基準，外圓靜矩為零；內孔應扣除，因此淨靜矩為 −9,000×4=−36,000 mm³。除以淨面積 11,000 mm² 得 x≈−3.27 mm，方向朝材料較多的一側。",
+    "explanation": "取外圓圓心為基準，外圓靜矩為零；內孔應扣除，因此淨靜矩為 −9,000×4=−36,000 mm³。除以淨面積 11,000 mm² 得 x≈−3.27 mm，方向朝材料較多的一側。",
+    "optionExplanations": [
+      "這是孔幾何的位置，而非淨材料形心。",
+      "正確：孔以負面積處理並用淨面積作分母。",
+      "忘記孔被移除，取得錯方向。",
+      "以未扣孔的外圓總面積當分母。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1864",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1864,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "既有鑄鐵柱的截面受力",
+    "question": "某平直鑄柱的模型從「兩端可轉」改成「有適當驗證的端部轉動拘束」。兩模型的材料和截面完全不變。對理想柱的彈性屈曲估式，哪個因素應直接反映支承改變？",
+    "options": [
+      "有效長度或端部邊界",
+      "鋼鐵材料的密度",
+      "截面的外徑",
+      "建築樓板的完成面色號"
+    ],
+    "answer": 0,
+    "solution": "柱的彈性屈曲和端部能否轉動有關，通常以邊界條件或有效長度來理想化。如果截面及材料未變，就不能用修改密度或外徑代替端部拘束。既有材料實際抗力仍須另行評估。",
+    "explanation": "柱的彈性屈曲和端部能否轉動有關，通常以邊界條件或有效長度來理想化。如果截面及材料未變，就不能用修改密度或外徑代替端部拘束。既有材料實際抗力仍須另行評估。",
+    "optionExplanations": [
+      "正確：端部拘束會改變屈曲形態及有效長度。",
+      "題設的材料性質沒有修改。",
+      "截面幾何是既定且未變。",
+      "裝飾色號不提供屈曲約束。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1865",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1865,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "既有鑄鐵柱的截面受力",
+    "question": "一根短鑄鐵柱上方的屋架改裝辨識出預料外的側向推力。若調查報告仍只拿軸壓平均值作結論，合理的質疑是什麼？",
+    "options": [
+      "側向推力會自動讓全截面壓應力一致增加",
+      "因柱短，任何外力施加位置都保證沒有彎矩",
+      "側向作用及其力臂可能令原先壓縮路徑出現附加彎曲與局部拉應力",
+      "鑄鐵柱只要名義上是柱，所有側向力都可忽略"
+    ],
+    "answer": 2,
+    "solution": "只算軸力除面積，無法反映作用線偏移、側向推力或端部力矩。歷史灰口鑄鐵的拉應力反應不可直接照搬現代鋼材，所以還要辨認可能改變受力型態的彎矩來源。",
+    "explanation": "只算軸力除面積，無法反映作用線偏移、側向推力或端部力矩。歷史灰口鑄鐵的拉應力反應不可直接照搬現代鋼材，所以還要辨認可能改變受力型態的彎矩來源。",
+    "optionExplanations": [
+      "側向力常與彎矩相伴，非一律均壓。",
+      "跨長短不會抹去既有的作用線偏差或端矩。",
+      "正確：指出側向作用可能改變截面應力的組成。",
+      "構件稱呼不取代受力與支承條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1866",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1866,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "既有鑄鐵柱的截面受力",
+    "question": "歷史鑄鐵截面示範模型的兩個量測位置，其最小壁厚分別 12 與 7 mm。有人把 19/2=9.5 mm 整柱平均後直接用來聲稱不存在局部薄壁。哪一項判讀恰當？",
+    "options": [
+      "平均大於 7 mm 即表示任一截面都至少 9.5 mm",
+      "局部測得較薄沒有意義，只看顏色",
+      "將 7 mm 改成 12 mm 可排除測點差異",
+      "平均數不能抹去已量到 7 mm 的局部區域，須保留位置與範圍"
+    ],
+    "answer": 3,
+    "solution": "薄壁數值在不同截面位置可能反映鑄造偏差、腐蝕或實際幾何變化。平均適合描述抽樣中心，不是局部下限；若作用可能受局部幾何控制，須保留最薄處及其分布位置。",
+    "explanation": "薄壁數值在不同截面位置可能反映鑄造偏差、腐蝕或實際幾何變化。平均適合描述抽樣中心，不是局部下限；若作用可能受局部幾何控制，須保留最薄處及其分布位置。",
+    "optionExplanations": [
+      "平均值通常大於最小值，不能反作保證。",
+      "顏色不能取代厚度量測。",
+      "覆寫低值破壞證據，不能辨別真實原因。",
+      "正確：個別測點資料不可被平均結論消除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1867",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1867,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "舊鐵構件的材料辨識與相容性",
+    "question": "一件舊建物拆下的構件筆直且表面上過黑漆，移出時被工班登入為「鋼」。尚未辨識可能是灰口鑄鐵、鍛鐵或後換鋼件。下列哪個判讀恰當？",
+    "options": [
+      "不由外觀或名稱決定，須結合歷史紀錄、形態及適切材料檢測",
+      "黑漆可以直接證明是現代結構鋼",
+      "只要磁鐵吸住就能在三材料中唯一分辨",
+      "只要年份很早就必然是鑄鐵"
+    ],
+    "answer": 0,
+    "solution": "不同鐵系材料可能有類似的表面，也常同時存在於一棟曾改造的建築。形態與歷史資料能引導取樣及檢測，但不能在證據不足時直接把材性和現代鋼材設計參數指定上去。",
+    "explanation": "不同鐵系材料可能有類似的表面，也常同時存在於一棟曾改造的建築。形態與歷史資料能引導取樣及檢測，但不能在證據不足時直接把材性和現代鋼材設計參數指定上去。",
+    "optionExplanations": [
+      "正確：辨識應保留多來源證據及未知狀態。",
+      "表層塗裝無法決定母材。",
+      "這些鐵系候選材料均可能可磁吸，不能因此相互區分。",
+      "早期建物中也可同時使用鍛鐵、鑄鐵和後換鋼。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1868",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1868,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "舊鐵構件的材料辨識與相容性",
+    "question": "舊鐵構件的一枚取樣只在鍛造方向受拉試驗。若有另一處連接把力傳至垂直於纖維狀組織的方向，能否直接拿測得的伸長率及強度當成同值？",
+    "options": [
+      "能，同一塊鍛鐵三方向的性能必然完全一樣",
+      "能，只要量測方向和外表油漆筆觸相反",
+      "不能，因鍛鐵無論哪個方向都不可能承拉",
+      "不能，鍛鐵內部條帶組織可能造成方向性，須釐清取樣與作用方向"
+    ],
+    "answer": 3,
+    "solution": "歷史鍛鐵可能含沿加工方向延伸的夾雜構造，材料表現具有方向性。沿特定方向取得的一件試樣，不能自動代表橫向或厚度方向的力學表現；應先確認實際荷載方向與檢測範圍。",
+    "explanation": "歷史鍛鐵可能含沿加工方向延伸的夾雜構造，材料表現具有方向性。沿特定方向取得的一件試樣，不能自動代表橫向或厚度方向的力學表現；應先確認實際荷載方向與檢測範圍。",
+    "optionExplanations": [
+      "不能假設具有相同伸長及強度的各向同性。",
+      "油漆筆觸不決定金屬內部條帶結構。",
+      "部分歷史鍛鐵確可作拉力構件，但仍需核對方向與狀況。",
+      "正確：辨識取樣方向和實際受力方向的適用性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1869",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1869,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "舊鐵構件的材料辨識與相容性",
+    "question": "同棟舊建築內，有疑似早期鑄柱、細長拉桿及近期換過的型鋼。若某件拉桿的材料試驗確認有效，能否只憑同棟同樓把結果套到所有鑄柱？",
+    "options": [
+      "不能，所有歷史構件都不應再試驗",
+      "不能，需按各構件材料族和改造階段建立代表性",
+      "能，同樓所有鐵系構件必同批同材",
+      "能，因其表面可以同色重漆"
+    ],
+    "answer": 1,
+    "solution": "不同工法及構件需求原本就可能對應不同鐵材，加上改建更換年代不一。某件拉桿的試驗支持其代表範圍，不能未經材料辨識就外推給鑄柱或其他改造階段的構件。",
+    "explanation": "不同工法及構件需求原本就可能對應不同鐵材，加上改建更換年代不一。某件拉桿的試驗支持其代表範圍，不能未經材料辨識就外推給鑄柱或其他改造階段的構件。",
+    "optionExplanations": [
+      "不確定不是停止取證的理由，可由專業程序補充資料。",
+      "正確：以材料族與構件來源限制試驗外推。",
+      "所在樓層不證明生產批次或金屬工法相同。",
+      "塗層顏色與母材辨識不等同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1870",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1870,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "舊鐵構件的材料辨識與相容性",
+    "question": "兩枚在合規取樣下得到的舊鍛鐵試件，窄段截面相同，拉伸報告記兩試件峰值力皆為 36 kN。然而 A 的破斷延伸率 9%，B 為 2%。何項結論可由報表支持？",
+    "options": [
+      "B 延伸率較低表示其峰值力一定高於 A",
+      "試件截面相同所以任何表現的量測都多餘",
+      "名義峰值強度可相同，但延性指標不同，不能把兩者當同一項",
+      "峰值力相同表示破斷前的伸長能力必相同"
+    ],
+    "answer": 2,
+    "solution": "同截面以相同峰值力換算的名義峰值應力可相同，但破斷延伸率是變形能力的另一個量，不由峰值應力唯一決定。試件脆性或延性比較仍應保留標距、受力方向與試法。",
+    "explanation": "同截面以相同峰值力換算的名義峰值應力可相同，但破斷延伸率是變形能力的另一個量，不由峰值應力唯一決定。試件脆性或延性比較仍應保留標距、受力方向與試法。",
+    "optionExplanations": [
+      "延伸率較低和峰值力較高沒有必然關係，且已給兩峰值相同。",
+      "截面只是一項控制變因，不能替代力與變形量測。",
+      "正確：分別解釋最大應力與破裂前變形能力。",
+      "相同最大承載力不能保證相同變形能力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1871",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1871,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "舊鐵構件的材料辨識與相容性",
+    "question": "兩枚舊拉桿取樣的拉伸應力–應變曲線在某區間取三點近似。兩者初始斜率及峰值應力一樣，但 A 曲線在較高應變還維持正應力，B 早已破裂。只憑共同初始斜率與峰值能否得到相同的單位體積吸收功？",
+    "options": [
+      "能，初始斜率等同整段曲線面積",
+      "能，峰值應力乘 1 即為吸收功",
+      "不能，因吸收功與任何應力和變形均無關",
+      "不能，吸收功涉及應力–應變整段曲線下的面積"
+    ],
+    "answer": 3,
+    "solution": "單位體積吸收功在此試驗理想化是到某變形或破裂點為止的應力對應變積分。共同的初始斜率加同峰值只描述兩個特徵，不能確定後段曲線與破裂應變，因此無法斷言吸收功相同。",
+    "explanation": "單位體積吸收功在此試驗理想化是到某變形或破裂點為止的應力對應變積分。共同的初始斜率加同峰值只描述兩個特徵，不能確定後段曲線與破裂應變，因此無法斷言吸收功相同。",
+    "optionExplanations": [
+      "初始斜率是剛度特徵，並非面積。",
+      "峰值不包含變形尺度及曲線形狀。",
+      "應力和變形正是材料吸收功的相關量。",
+      "正確：以曲線歷程而不只兩個特徵估吸收功。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1872",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1872,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "舊鐵構件的材料辨識與相容性",
+    "question": "舊展覽廊鑄鐵構件的檢查單未確認母材組成，卻要直接把現代可焊鋼材的焊接資料當成已驗證適用。何者是好的查核界線？",
+    "options": [
+      "把現代鋼材力學值輸入報表，即可消除舊鑄鐵的材料差異",
+      "先辨識母材與缺陷及適用程序，不由同屬鐵系或外表相似推定適用",
+      "任何鐵系金屬可以用同一份普通鋼資料直接證明可焊",
+      "若外表銹色近似便可直接採相同焊接依據"
+    ],
+    "answer": 1,
+    "solution": "歷史鑄鐵、鍛鐵與後換鋼的金屬組織及裂化反應可能不同，通用鋼材資料不能作為指定母材已適用的證據。應透過材料辨識與適當專業程序確認，而非僅由名稱分類。",
+    "explanation": "歷史鑄鐵、鍛鐵與後換鋼的金屬組織及裂化反應可能不同，通用鋼材資料不能作為指定母材已適用的證據。應透過材料辨識與適當專業程序確認，而非僅由名稱分類。",
+    "optionExplanations": [
+      "分析輸入不會改變或辨識實物材料。",
+      "正確：先證明適用範圍，再談後續連接措施。",
+      "同為鐵系只是大類，不能證明工序適用。",
+      "銹色不是母材金相或焊接相容性的量測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1873",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1873,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "舊鐵構件的材料辨識與相容性",
+    "question": "既有構件有早期鑄鐵本體，旁邊附現代鋼支架。某非破壞檢測只有在現代鋼支架上完成校驗，對鑄鐵本體的訊號較難辨讀。哪一項報告寫法適當？",
+    "options": [
+      "沒有看出訊號一定表示不存在缺陷",
+      "只要把兩材料的讀值取平均可保證辨識",
+      "標出在各母材上的量測限制，必要時另採適切驗證，而非把難辨訊號寫成無缺陷",
+      "因在鋼支架上有效，鑄鐵結果一定同精度"
+    ],
+    "answer": 2,
+    "solution": "鑄鐵、鍛鐵及結構鋼可能需要不同的檢測驗證和解釋，檢具在一種材料上校驗有效，不代表另一種材料同樣可信。未能辨識是證據限制，不可等同於確定不存在。",
+    "explanation": "鑄鐵、鍛鐵及結構鋼可能需要不同的檢測驗證和解釋，檢具在一種材料上校驗有效，不代表另一種材料同樣可信。未能辨識是證據限制，不可等同於確定不存在。",
+    "optionExplanations": [
+      "負讀值也可能來自解析能力不足。",
+      "平均不會修正材料對信號的不同反應。",
+      "正確：區分檢測可見性與缺陷存在與否。",
+      "方法適用性不能由現代鋼直接外推到不同母材。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1874",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1874,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "舊鐵構件的材料辨識與相容性",
+    "question": "研究者拿到一份舊拉桿的歷史尺寸清冊與新的取樣材性報告。若同批材料的代表性已建立，但部分拉桿靠近端部有剩餘面積不明的減薄，計算性能仍缺哪項資訊？",
+    "options": [
+      "實際受力控制截面的位置及剩餘可用面積",
+      "只需重查建築的原始用途名稱",
+      "只需提高已測得的材料強度值",
+      "只需知道舊清冊的印刷紙張尺寸"
+    ],
+    "answer": 0,
+    "solution": "材性試驗不會告知某現地構件因減薄還剩多少面積。對以拉力傳遞的構件，須另外知道淨截面和缺損位置，連接區也要獨立確認，不能把材料代表性當成幾何已查清。",
+    "explanation": "材性試驗不會告知某現地構件因減薄還剩多少面積。對以拉力傳遞的構件，須另外知道淨截面和缺損位置，連接區也要獨立確認，不能把材料代表性當成幾何已查清。",
+    "optionExplanations": [
+      "正確：必須合併材料性能和現況幾何證據。",
+      "用途名稱不是控制截面的實際幾何。",
+      "更改材性不能補上剩餘面積。",
+      "量測清冊紙張和構件減薄無關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1875",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1875,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "舊鑄件的支承與力流調查",
+    "question": "一根舊鑄柱上方有兩個向下的梁反力。課堂數值為左梁 50 kN、距柱中心左 0.18 m；右梁 70 kN、距柱中心右 0.12 m。以右側距離為正，垂直合力的作用位置在哪裡？",
+    "options": [
+      "恰在中心",
+      "柱中心左 5 mm",
+      "柱中心右 5 mm",
+      "柱中心左 50 mm"
+    ],
+    "answer": 1,
+    "solution": "合力 120 kN，力對柱中心的位置一階矩是 −50×0.18+70×0.12=−0.60 kN·m。除以合力得 −0.005 m，即左 5 mm。即使右梁力較大，其力臂較短也不能逕判合力偏右。",
+    "explanation": "合力 120 kN，力對柱中心的位置一階矩是 −50×0.18+70×0.12=−0.60 kN·m。除以合力得 −0.005 m，即左 5 mm。即使右梁力較大，其力臂較短也不能逕判合力偏右。",
+    "optionExplanations": [
+      "左右靜矩並不完全相等。",
+      "正確：兩力分別乘帶符號的力臂，再除以合力。",
+      "未保留靜矩負號所代表的左向偏心。",
+      "對公尺轉毫米時多了一個十倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1876",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1876,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "舊鑄件的支承與力流調查",
+    "question": "一個示範鑄鐵柱腳座只有兩塊接觸區同時承壓。試驗設定左側承 72 kN、實接觸面積 0.048 m²；右側承 36 kN、實接觸面積 0.012 m²。若只比較區內平均值，何處較高、比例為何？",
+    "options": [
+      "兩側相同",
+      "右側，為左側 4 倍",
+      "右側，為左側 2 倍",
+      "左側，為右側 2 倍"
+    ],
+    "answer": 2,
+    "solution": "左側平均 72/0.048=1,500 kPa，右側 36/0.012=3,000 kPa。右側反力雖只有一半，接觸面只剩四分之一，平均壓應力仍加倍。這不證明接觸區內逐點均壓。",
+    "explanation": "左側平均 72/0.048=1,500 kPa，右側 36/0.012=3,000 kPa。右側反力雖只有一半，接觸面只剩四分之一，平均壓應力仍加倍。這不證明接觸區內逐點均壓。",
+    "optionExplanations": [
+      "兩區的面積和反力比例都不同。",
+      "只用面積反比，漏掉右側反力亦較小。",
+      "正確：各算各的力除實接觸面，再作比例。",
+      "只比較反力大小，沒有計入面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1877",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1877,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "舊鑄件的支承與力流調查",
+    "question": "舊鐵拉桿經正式調查，題設早期原全截面為 480 mm²、某小段現在剩 360 mm²。若兩部位承受相同拉力且只算名義平均拉應力，減薄部位為原全截面值的多少倍？",
+    "options": [
+      "0.75",
+      "1.00",
+      "約 1.78",
+      "約 1.33"
+    ],
+    "answer": 3,
+    "solution": "拉力相同而且採名義平均，應力與承受拉力的淨面積成反比。比較減薄段與原段得 480/360=4/3。這是平均量，若有缺口，局部峰值不一定等於這個比值。",
+    "explanation": "拉力相同而且採名義平均，應力與承受拉力的淨面積成反比。比較減薄段與原段得 480/360=4/3。這是平均量，若有缺口，局部峰值不一定等於這個比值。",
+    "optionExplanations": [
+      "是面積比，不是平均應力的反比。",
+      "相同的拉力並不能使減薄處維持同應力。",
+      "無依據把截面面積反比再平方。",
+      "正確：用原截面除剩餘截面得到應力比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1878",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1878,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "舊鑄件的支承與力流調查",
+    "question": "一個展示架老鑄柱的柱頭有斜負力的計算紅記，但紀錄不清楚是採「柱對梁」還是「梁對柱」。比較兩份已知各自顯示其中一種自由體的報表，最先該核對什麼？",
+    "options": [
+      "統一自由體與正向後，再用作用和反作用核對",
+      "兩者正負號一樣才代表接頭平衡",
+      "將兩張表的每個數值都取正，便可保留各方向",
+      "只要檔案名寫「柱頭」就必是同一個自由體"
+    ],
+    "answer": 0,
+    "solution": "接頭互相施力的兩個構件受到等大反向的作用。若輸出是不同自由體，符號自然可不同；應先把作用對象、座標方向與力矩參考點統一，不能以表名推定物理方向。",
+    "explanation": "接頭互相施力的兩個構件受到等大反向的作用。若輸出是不同自由體，符號自然可不同；應先把作用對象、座標方向與力矩參考點統一，不能以表名推定物理方向。",
+    "optionExplanations": [
+      "正確：用同基準解讀兩個互為反作用的輸出。",
+      "在同方向定義下，這兩個自由體的相應力反號。",
+      "去掉符號會讓平衡與力流判讀失真。",
+      "檔名沒有說明輸出的是誰受誰的力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1879",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1879,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "舊鑄件的支承與力流調查",
+    "question": "舊鑄鐵柱採一組歷史照片與目前量測。照片證明原設上有一處伸出的托臂，但現在施工包覆遮住它；新牆有荷載是否仍落在該托臂未知。哪項資料最能縮小此處力流的不確定性？",
+    "options": [
+      "以原設年代確定新牆一定仍連到托臂",
+      "只比較包覆前後油漆品牌",
+      "取得托臂與相鄰構件的現況連接、接觸和受力位置紀錄",
+      "只把舊照片印得更大"
+    ],
+    "answer": 2,
+    "solution": "舊照片能證明某一時間的形式，但改造後可能接觸、中斷或改為其他支承。要查現在的荷載是否實際經托臂，仍要辨認當下連接、接觸範圍及新牆的力如何進入舊件。",
+    "explanation": "舊照片能證明某一時間的形式，但改造後可能接觸、中斷或改為其他支承。要查現在的荷載是否實際經托臂，仍要辨認當下連接、接觸範圍及新牆的力如何進入舊件。",
+    "optionExplanations": [
+      "年代不能推知後來是否改造力流。",
+      "油漆資料不證實受力連結。",
+      "正確：把歷史形貌和當時、現今的受力證據分開。",
+      "照片放大不會增加現況界面資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Historic England：建築鐵件保存與材料辨識教育",
+        "url": "https://historicengland.org.uk/education/training-skills/training/webinars/recordings/webinar-on-conservation-of-architectural-metalwork-part-2-iron-gates-and-railings/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1880",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1880,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "舊鑄件的支承與力流調查",
+    "question": "舊柱試驗報告對低應力階段給一點：軸力增量 45 kN 時，量測標距 1,000 mm 的縮短增量是 0.15 mm。若有效截面面積按題取 3,000 mm²，僅按均勻軸壓線彈性推算這段表觀 E，約多少？",
+    "options": [
+      "10 GPa",
+      "15 GPa",
+      "150 GPa",
+      "100 GPa"
+    ],
+    "answer": 3,
+    "solution": "增量正應力為 45,000/3,000=15 MPa，增量軸向應變大小為 0.15/1,000=0.00015。兩者之比為 100,000 MPa，即 100 GPa；若量測含支承滑動，不可把此表觀值直接當獨立材性。",
+    "explanation": "增量正應力為 45,000/3,000=15 MPa，增量軸向應變大小為 0.15/1,000=0.00015。兩者之比為 100,000 MPa，即 100 GPa；若量測含支承滑動，不可把此表觀值直接當獨立材性。",
+    "optionExplanations": [
+      "將長度、微應變或 GPa 換算少了一個十倍。",
+      "直接把應力數值視為模數。",
+      "將實測應變誤換為 0.00010。",
+      "正確：以同一荷載段的應力與應變增量求表觀模數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1881",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1881,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "舊鑄件的支承與力流調查",
+    "question": "教具舊鑄柱的中空直段與加厚柱頭區相接。測量者用短標距只跨直段，另用長標距跨直段與柱頭，均以同一單位記伸縮。為何不宜直接拿兩筆總縮短量比較材料好壞？",
+    "options": [
+      "標距與截面分布不同，長標距會合計不同區段變形",
+      "縮短只和外力有關，測長與截面均不起作用",
+      "長標距只量平均溫度，不會量到任何機械變形",
+      "因柱頭較厚，所以長標距在任何荷載的讀值必較小"
+    ],
+    "answer": 0,
+    "solution": "彈性軸向變形與沿程的力、截面、模數及量測長度均有關。兩筆讀值涵蓋不同長度及不同幾何，須先界定各區變形與量測條件，不能由較大總縮短便判哪一區的材料較差。",
+    "explanation": "彈性軸向變形與沿程的力、截面、模數及量測長度均有關。兩筆讀值涵蓋不同長度及不同幾何，須先界定各區變形與量測條件，不能由較大總縮短便判哪一區的材料較差。",
+    "optionExplanations": [
+      "正確：把量測定義與力學幾何的差異分別控制。",
+      "忽略了長度及截面對軸向變形的作用。",
+      "題設的伸縮量可包含機械變形，非只測溫度。",
+      "長標距增加了量測範圍，厚度變化不能保證總縮短排序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 342-22：既有鋼構中歷史鑄鐵與鍛鐵的評估說明",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a342-22w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1882",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1882,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "舊鑄件的支承與力流調查",
+    "question": "既有鑄柱的復測在對稱處各記一個幾何值；報告還有改建前經專業驗證的前次量測。要追溯同一部位是否隨時間變薄，哪組紀錄最適合比對？",
+    "options": [
+      "將兩次所有柱的最低值平均，便能得出指定部位趨勢",
+      "同一構件編號、同位置、可比方法與時間的厚度記錄",
+      "目視選兩個同色構件各挑一次最低值",
+      "今日厚度對比型錄的名義厚度，直接當作時間趨勢"
+    ],
+    "answer": 1,
+    "solution": "要指出同一部位的厚度改變，須把前後資料確實對到同一構件與位置，並查核測法與不確定度。型錄或不同構件的值至多是參考，不是該部位在特定期間的實測變化。",
+    "explanation": "要指出同一部位的厚度改變，須把前後資料確實對到同一構件與位置，並查核測法與不確定度。型錄或不同構件的值至多是參考，不是該部位在特定期間的實測變化。",
+    "optionExplanations": [
+      "全體統計不能重建指定位置的厚度歷程。",
+      "正確：按構件和測點追溯時間序列。",
+      "不同構件的兩讀值不是同一部位的時間資料。",
+      "型錄可能是名義尺寸，不能取代既有的實測初值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Historic England：建築鐵件保存與材料辨識教育",
+        "url": "https://historicengland.org.uk/education/training-skills/training/webinars/recordings/webinar-on-conservation-of-architectural-metalwork-part-2-iron-gates-and-railings/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
