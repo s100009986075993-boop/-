@@ -248424,5 +248424,3705 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1836",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1836,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築水性塗裝基面與成膜品質",
+    "question": "外牆水性塗料送審為專用高鹼水泥基面的底漆。有人把它的容許鹼度轉抄為所有同色水性面漆的條件。監造應怎麼處理？",
+    "options": [
+      "顏色相同便直接沿用",
+      "查底漆與後續面漆各自的適用基材和相容系統",
+      "不論水性或油性都不必看表面條件",
+      "底漆一律同時當面漆"
+    ],
+    "answer": 1,
+    "solution": "專為新砌體或混凝土設計的底漆可能容許較高的表面鹼性，作用也和直接外露面漆不同。須核對每道材料的用途、核准基面條件，以及指定配置整組如何使用，而不是從兩件產品採同色或同為水性來推論適用範圍。",
+    "explanation": "專為新砌體或混凝土設計的底漆可能容許較高的表面鹼性，作用也和直接外露面漆不同。須核對每道材料的用途、核准基面條件，以及指定配置整組如何使用，而不是從兩件產品採同色或同為水性來推論適用範圍。",
+    "optionExplanations": [
+      "色相不決定可接受鹼性",
+      "正確：分別核對材料用途和組構",
+      "基面條件與塗層成效相關",
+      "兩種施工層別不是固定通用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sherwin-Williams・LOXON Concrete & Masonry Primer/Sealer",
+        "url": "https://www.sherwin-williams.com/home-builders/products/loxon-concrete-masonry-primersealer"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1837",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1837,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築水性塗裝基面與成膜品質",
+    "question": "某指定外牆產品資料允許於至少 7 日齡的混凝土、表面 pH 6–13 使用。甲區 8 日、pH 13.3；乙區 6 日、pH 12.2。只核對這兩項，何處可放行？",
+    "options": [
+      "兩處都不符合兩條件同時達成",
+      "甲區可以，因已超過最低齡期",
+      "乙區可以，因 pH 位在區間",
+      "兩處都可以，因彼此各滿足一項"
+    ],
+    "answer": 0,
+    "solution": "題設兩個數字是同時要遵守的適用條件。甲區的齡期符合但測得酸鹼度高於上限，乙區酸鹼度符合但齡期仍短。兩區在各自的基面上都缺一項，不能把一區符合的數據拿去抵銷另一區，亦不能據此跳過其它原廠條件。",
+    "explanation": "題設兩個數字是同時要遵守的適用條件。甲區的齡期符合但測得酸鹼度高於上限，乙區酸鹼度符合但齡期仍短。兩區在各自的基面上都缺一項，不能把一區符合的數據拿去抵銷另一區，亦不能據此跳過其它原廠條件。",
+    "optionExplanations": [
+      "正確：各區都未同時成立",
+      "忽略甲區鹼度超限",
+      "忽略乙區還沒足齡",
+      "條件不能在區域之間互借"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sherwin-Williams・LOXON XP Masonry Coating，產品適用齡期、pH 及風驅雨性能",
+        "url": "https://www.sherwin-williams.com/property-facility-managers/products/loxon-xp-masonry-coating"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1838",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1838,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築水性塗裝基面與成膜品質",
+    "question": "塗料標示可抵抗風驅雨，在一處新設牆的採購表被登記成可直接任意用於長期浸水牆面。查核時何種觀念正確？",
+    "options": [
+      "風驅雨與長時間浸水完全等同",
+      "只要擦拭下來沒有起泡就任何情況都可用",
+      "應分別查核額定受水條件，不能將風驅雨驗證延伸到浸水",
+      "改成深色可提高長期耐水的文件級別"
+    ],
+    "answer": 2,
+    "solution": "風驅雨代表外牆受到雨水及風壓的一種暴露條件，持續浸水則有不同的濕潤時間與負荷。可抵抗題示的外部雨況不等於也被核准為浸水保護層。採購應按工程實際位置確認預定用途與相應受水條件的技術文件。",
+    "explanation": "風驅雨代表外牆受到雨水及風壓的一種暴露條件，持續浸水則有不同的濕潤時間與負荷。可抵抗題示的外部雨況不等於也被核准為浸水保護層。採購應按工程實際位置確認預定用途與相應受水條件的技術文件。",
+    "optionExplanations": [
+      "不同型態有不同持續濕潤條件",
+      "一次外觀檢查無法證明長期適用",
+      "正確：保留試驗條件及使用限制",
+      "顏色不能升級性能證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sherwin-Williams・LOXON XP Masonry Coating，產品適用齡期、pH 及風驅雨性能",
+        "url": "https://www.sherwin-williams.com/property-facility-managers/products/loxon-xp-masonry-coating"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1839",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1839,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築水性塗裝基面與成膜品質",
+    "question": "水泥抹面替換了局部剝落區，整面牆從陽台看去已很平。但在上漆前局部補丁還有鬆砂且新舊收銜略開口。何者合理？",
+    "options": [
+      "牆面遠觀平就已完成表面準備",
+      "先用雙層面漆作砂漿補丁材料",
+      "表面鬆砂會自動轉成底漆附著力",
+      "應先查補丁牢固、開口修整及基面就緒，再放行塗層"
+    ],
+    "answer": 3,
+    "solution": "大面觀感和平整不等於新舊基面都已能可靠受塗。鬆砂可能妨礙附著，未整好的銜接開口另需要查清是否是適合填補的缺點或會活動的接口。塗裝前把基面問題分開處理，不能以一層或兩層面漆當修補砂漿。",
+    "explanation": "大面觀感和平整不等於新舊基面都已能可靠受塗。鬆砂可能妨礙附著，未整好的銜接開口另需要查清是否是適合填補的缺點或會活動的接口。塗裝前把基面問題分開處理，不能以一層或兩層面漆當修補砂漿。",
+    "optionExplanations": [
+      "遠觀不識別界面鬆動",
+      "面塗不是本案指定補丁材料",
+      "鬆砂反而可能削弱接合",
+      "正確：先驗基面再開始面層工序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 90 00 Paints and Coatings，2.3、3.6、3.8",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2090%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1840",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1840,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築水性塗裝基面與成膜品質",
+    "question": "牆身水性塗層已遭雨後檢出一批不同高度的凸痕與垂流，雖未露底。按題採 UFGS 的成膜外觀要求，如何查？",
+    "options": [
+      "只要不露底便可認定外觀合格",
+      "厚薄不均的垂流應另列外觀與成膜缺失，不以遮蓋力代替",
+      "沿最低的凸處量到很厚就可抵銷其它位置",
+      "把垂流重新命名為石紋即可"
+    ],
+    "answer": 1,
+    "solution": "完整遮底只說顏色覆蓋到原來的牆面，並不說明乾膜均勻，也不表示沒有垂流、隆脊或其他外觀缺陷。宜依核准面層作法及樣板記錄缺陷位置，查成膜品質、施工狀態和影響區，再決定如何修正並複驗。",
+    "explanation": "完整遮底只說顏色覆蓋到原來的牆面，並不說明乾膜均勻，也不表示沒有垂流、隆脊或其他外觀缺陷。宜依核准面層作法及樣板記錄缺陷位置，查成膜品質、施工狀態和影響區，再決定如何修正並複驗。",
+    "optionExplanations": [
+      "遮蓋與表面缺陷應分項判斷",
+      "正確：直接對應題設的外觀與乾膜要求",
+      "局部異常厚度不能抵銷缺失",
+      "重新命名不能使施工符合規格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 90 00 Paints and Coatings，2.3、3.6、3.8",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2090%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1841",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1841,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築水性塗裝施工與驗收",
+    "question": "水泥外牆上漆範圍緊鄰已完成的門鎖、窗五金和外露燈具。施工方案擬等完成再刮除這些非塗裝部位的沾漆。依題設採 UFGS 09 90 00 的專案，施工前何者較合適？",
+    "options": [
+      "施工前拆下、遮蔽或保護不應著漆的零件",
+      "所有零件與水泥面一併上漆",
+      "只保護窗玻璃，不必查五金",
+      "待漆乾後再刮不會造成任何損害"
+    ],
+    "answer": 0,
+    "solution": "界面保護應在基面整理及塗裝前就安排。對需要保留原狀的五金、燈具和相鄰部件，可依構造拆卸、遮蔽或另作防護；事後剷除不僅可能無法復原塗料污染，也可能刮傷成品。",
+    "explanation": "界面保護應在基面整理及塗裝前就安排。對需要保留原狀的五金、燈具和相鄰部件，可依構造拆卸、遮蔽或另作防護；事後剷除不僅可能無法復原塗料污染，也可能刮傷成品。",
+    "optionExplanations": [
+      "正確：符合不塗裝界面的預防措施",
+      "會把應保護部位一併污染",
+      "五金、燈具也可能接觸施工區",
+      "拆除沾漆可能破壞表面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 09 90 00｜§3.1 非塗裝部位保護",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2090%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1842",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1842,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築水性塗裝基面與成膜品質",
+    "question": "施工廠以顏色蓋住底層、刷具不拖黏為理由，提案跳過規格列出的中塗層。驗收應怎麼說？",
+    "options": [
+      "最外層色差不大，便可直接免去其他功能層",
+      "工序只能根據付款方式決定",
+      "應依核准系統區分底、中、面各道作用並查施作，不按遮色效果自行減道",
+      "只看塗料名稱即可免查道數"
+    ],
+    "answer": 2,
+    "solution": "塗裝系統的每道可能擔任封閉底材、建立乾膜厚度或控制面層外觀等不同作用。顏色看起來一致，無法證明原先指定的塗膜結構和防護已得到。監造應用分道文件及相應檢點確認材料和工序，不能把表面遮蓋當成跳步理由。",
+    "explanation": "塗裝系統的每道可能擔任封閉底材、建立乾膜厚度或控制面層外觀等不同作用。顏色看起來一致，無法證明原先指定的塗膜結構和防護已得到。監造應用分道文件及相應檢點確認材料和工序，不能把表面遮蓋當成跳步理由。",
+    "optionExplanations": [
+      "面色不能證明隱蔽道次",
+      "計價不決定相容層次",
+      "正確：依核准施工作業分項驗收",
+      "商品名本身不證明施工道數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 90 00 Paints and Coatings，2.3、3.6、3.8",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2090%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1843",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1843,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築水性塗裝施工與驗收",
+    "question": "會議廳水泥牆的水性面漆剛施作完，另一班要在同空間清理會產塵的樓地面。兩包工序各獲核可，但未做交叉排程。較適當的調整是？",
+    "options": [
+      "等落塵附著再多上一道就可以省去檢查",
+      "讓清理班對濕漆開強風即可",
+      "趁濕立即清理，因灰塵可幫忙消光",
+      "錯開產塵與濕漆時段，或先有效隔開工作區"
+    ],
+    "answer": 3,
+    "solution": "各工序分別符合規格，不代表可以在同一時段並行。尚未乾燥的塗膜會讓懸浮粉塵附著，造成外觀和膜層缺陷。應錯開產塵工序，或採適當隔離並在復工前檢查表面。",
+    "explanation": "各工序分別符合規格，不代表可以在同一時段並行。尚未乾燥的塗膜會讓懸浮粉塵附著，造成外觀和膜層缺陷。應錯開產塵工序，或採適當隔離並在復工前檢查表面。",
+    "optionExplanations": [
+      "不應把缺陷封在下一道裡",
+      "強風可能把粉塵帶往塗面",
+      "消光外觀不能用污染取代",
+      "正確：調整工序界面避免新漆污染"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 09 90 00｜§3.4 基面清理及順序",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2090%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1844",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1844,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築水性塗裝施工與驗收",
+    "question": "題設專案採 UFGS 的塗料現場資格抽驗條款。新到水性牆漆桶罐已抽中，工班擬從沒拌過的罐頂舀少量液體，不標明批號，事後再叫監造看。適當處理是？",
+    "options": [
+      "只取上層清液才能代表原配方",
+      "按條款先拌勻、在指定代表見證下取樣並標識",
+      "不必標識，成膜後顏色相同就可追溯",
+      "取樣報告可以任意套給外觀相同的另批材料"
+    ],
+    "answer": 1,
+    "solution": "現場取樣應具代表性及可追溯性。按題設規範，應先把所取材料各組分適當混合，再於指定代表在場時取樣並依約標籤；只舀上層液體或不標記所得的結果未必能和原桶或批次正確對應。",
+    "explanation": "現場取樣應具代表性及可追溯性。按題設規範，應先把所取材料各組分適當混合，再於指定代表在場時取樣並依約標籤；只舀上層液體或不標記所得的結果未必能和原桶或批次正確對應。",
+    "optionExplanations": [
+      "上層可能未代表均勻配方",
+      "正確：同時照顧樣本代表性與追溯",
+      "顏色不能識別批次",
+      "其他批次沒有接受該次抽驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 09 90 00｜§1.7.5.1 塗裝材料取樣",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2090%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1845",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1845,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築水性塗裝基面與成膜品質",
+    "question": "題設同一牆面的完工塗裝計畫規定，每道用肉眼可區別的色調以輔助查遮蓋。工班提出全部未塗基部、底和面都用同一色票，並認為如此最易查。如何答覆？",
+    "options": [
+      "同色會削弱逐道辨認及查漏，應遵守本案用色調輔助查驗的規定",
+      "同色能證明一定每道都完整",
+      "最後一道改成對比色後表示底層曾經合格",
+      "只在桶面貼不同顏色標籤就等於道次可辨"
+    ],
+    "answer": 0,
+    "solution": "上道工作若能在下一道施作時以色差辨別，較容易找出漏塗位置；全用同色會減少這項施工辨識線索。即使達到色調差異，也只是輔助，仍須依工序記錄和相關成膜查驗。不可把最後顏色或桶標籤當作底層已覆到的證明。",
+    "explanation": "上道工作若能在下一道施作時以色差辨別，較容易找出漏塗位置；全用同色會減少這項施工辨識線索。即使達到色調差異，也只是輔助，仍須依工序記錄和相關成膜查驗。不可把最後顏色或桶標籤當作底層已覆到的證明。",
+    "optionExplanations": [
+      "正確：符合題設逐道遮蓋的輔助檢點",
+      "同色可能讓漏塗更難辨別",
+      "面色不能追證已遮蔽底層",
+      "桶標不能表示牆面實際施作"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 90 00 Paints and Coatings，2.3、3.6、3.8",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2090%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1846",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1846,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築水性塗裝基面與成膜品質",
+    "question": "水性塗裝調和現場稱「水是清洗用的，自然也能不限量加進漆桶」。查驗該項作法要注意什麼？",
+    "options": [
+      "原廠不控制任何加水",
+      "只看容器內流動快不快",
+      "依法無上限時即可加到透明",
+      "清工具與調整施工黏度是兩回事，調整須依產品及核准規定"
+    ],
+    "answer": 3,
+    "solution": "水能清潔部分水性塗料的工具，並不表示可任意稀釋濕料。加水可能影響施工的固形分、覆蓋和成膜，而產品使用規定通常關心何時可調整以及實際加多少。執行前要查產品資訊和契約限制，不能以洗具方法反推可不限量混入桶內。",
+    "explanation": "水能清潔部分水性塗料的工具，並不表示可任意稀釋濕料。加水可能影響施工的固形分、覆蓋和成膜，而產品使用規定通常關心何時可調整以及實際加多少。執行前要查產品資訊和契約限制，不能以洗具方法反推可不限量混入桶內。",
+    "optionExplanations": [
+      "原廠常有調稀條件且依工法變化",
+      "目視流動性不足以核對稀釋規則",
+      "變得透明不是合理的通用放行",
+      "正確：清洗用途和配方控制應分開"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 90 00 Paints and Coatings，2.3、3.6、3.8",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2090%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1847",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1847,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築水性塗裝基面與成膜品質",
+    "question": "在題設均勻覆蓋理想估算中，水性牆漆一公升可塗濕膜 160 μm 的面積是多少？忽略基材吸收及損耗。",
+    "options": [
+      "0.625 m²",
+      "16.0 m²",
+      "6.25 m²",
+      "160 m²"
+    ],
+    "answer": 2,
+    "solution": "將一公升換算為千分之一立方公尺，膜厚一百六十微米換為零點零零零一六公尺。體積除以厚度是面積，得到六點二五平方公尺。這是理想等厚、不吸收的估算，現場多孔基面、飛散和收邊會影響實際用量，不可直接當作必然成績。",
+    "explanation": "將一公升換算為千分之一立方公尺，膜厚一百六十微米換為零點零零零一六公尺。體積除以厚度是面積，得到六點二五平方公尺。這是理想等厚、不吸收的估算，現場多孔基面、飛散和收邊會影響實際用量，不可直接當作必然成績。",
+    "optionExplanations": [
+      "換算少了一個十倍",
+      "把膜厚數字誤代為面積公式",
+      "正確：立方量除以長度計得面積",
+      "未把膜厚轉為公尺"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 09 90 00 Paints and Coatings，2.3、3.6、3.8",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2090%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1848",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1848,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築水性塗裝基面與成膜品質",
+    "question": "牆面材料送樣選「水性」，工作計畫便刪掉互通空間的換氣和氣味管理，理由是水性產品無任何排放。該如何審查？",
+    "options": [
+      "即使選低排放水性產品也按工作計畫保留適當換氣與區域管理",
+      "水性產品只會釋放清水",
+      "換氣僅油性需考量，不需工地分區",
+      "將塗料放在室內迴風口旁可降低氣味分布"
+    ],
+    "answer": 0,
+    "solution": "水性產品常減少一些溶劑排放，但不是所有塗料所有工序都沒有可揮發物。工程仍應考量實際產品文件、施工區與相鄰占用空間，安排合宜換氣及區隔。不能以水作主要媒介就推定無味、低排放或不需管理。",
+    "explanation": "水性產品常減少一些溶劑排放，但不是所有塗料所有工序都沒有可揮發物。工程仍應考量實際產品文件、施工區與相鄰占用空間，安排合宜換氣及區隔。不能以水作主要媒介就推定無味、低排放或不需管理。",
+    "optionExplanations": [
+      "正確：材料選擇與工程控制兩者都保留",
+      "沒有證明只會釋放水蒸氣",
+      "忽略水性材料仍可能排放",
+      "迴風可能把污染物帶至其他空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA・Controlling Pollutants and Sources: Indoor Air Quality Design Tools for Schools",
+        "url": "https://www.epa.gov/iaq-schools/controlling-pollutants-and-sources-indoor-air-quality-design-tools-schools"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1849",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1849,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築水性塗裝基面與成膜品質",
+    "question": "教育館一區持續占用，塗裝隔壁房。兩間共用迴風路徑。以污染控制為題，下列哪項較妥當？",
+    "options": [
+      "只將施工房的風速提高而允許回送相鄰",
+      "與機電和場館確認工作區排風、迴風隔離及占用安排",
+      "讓相鄰使用者先適應味道再開窗",
+      "在占用側增設香氛當作空品證明"
+    ],
+    "answer": 1,
+    "solution": "施工隔牆能控制通行和部分污染，若空氣仍能走共同迴路，氣味及揮發物仍可能到相鄰占用房。需配合既有機電系統確認工作區換氣及轉送路徑，聯動最少干擾的使用安排，再按核准控制方式檢點，不能只關門或只聞氣味。",
+    "explanation": "施工隔牆能控制通行和部分污染，若空氣仍能走共同迴路，氣味及揮發物仍可能到相鄰占用房。需配合既有機電系統確認工作區換氣及轉送路徑，聯動最少干擾的使用安排，再按核准控制方式檢點，不能只關門或只聞氣味。",
+    "optionExplanations": [
+      "未限制共享迴風會有跨區風險",
+      "正確：同時處理來源、傳遞路徑及占用",
+      "嗅覺習慣不等於風險消除",
+      "香味不是污染控制驗證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA・Controlling Pollutants and Sources: Indoor Air Quality Design Tools for Schools",
+        "url": "https://www.epa.gov/iaq-schools/controlling-pollutants-and-sources-indoor-air-quality-design-tools-schools"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1850",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1850,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木作水性染色與透明面層查驗",
+    "question": "室內木飾板指定水性著色保留木紋，但木工把連續透明面層刪掉，理由是色樣已有核定色彩。依本題原廠系統，怎麼查？",
+    "options": [
+      "核對染色只是著色，指定透明保護道次仍須作為同一成套系統",
+      "採購有色漆便能證明已上清漆",
+      "透明層未著色，所以規格必然允許省略",
+      "僅以同色木紋作為磨耗性能資料"
+    ],
+    "answer": 0,
+    "solution": "水性木染料主要用於調整底材色澤和保留紋理，最終保護通常由核准的透明面層提供。色樣認可不代表另一產品工序也已完成。應按指定木材、染色材料與原廠要求的後續透明道次核對，不以色料有無顏料推論面層可刪。",
+    "explanation": "水性木染料主要用於調整底材色澤和保留紋理，最終保護通常由核准的透明面層提供。色樣認可不代表另一產品工序也已完成。應按指定木材、染色材料與原廠要求的後續透明道次核對，不以色料有無顏料推論面層可刪。",
+    "optionExplanations": [
+      "正確：區分著色及成套表面保護",
+      "色漆不是施作透明層的證明",
+      "透明層仍有保護作用",
+      "木紋外觀不表示磨耗性能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "General Finishes・Water Based Wood Stain Technical Data Sheet",
+        "url": "https://generalfinishes.com/sites/default/files/documents/files/2020-04/TDS-2020-03-Water-Based-Wood-Stain-General-Finishes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1851",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1851,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木作水性染色與透明面層查驗",
+    "question": "全組接待區木飾材有兩個樹種，但只簽了甲種木材的同配方染色樣。乙種已到貨還沒做。哪項作法較有證據力？",
+    "options": [
+      "直接把乙樣的照片調成甲色",
+      "用同配方和同一品牌就一定呈相同顏色",
+      "各樹種應用實際木料和相符加工條件試色、比對核准效果",
+      "先全做染色，再把深淺差用編號掩蓋"
+    ],
+    "answer": 2,
+    "solution": "染色後木材的顏色取決於原色、孔隙和表面處理等，兩種木料即便用同一染色液也未必吸收一致。宜先以實際兩種材料和匹配的準備程序打樣，記下可能需要的區別，不能用手機調色或同廠配方替代乙種的實物證據。",
+    "explanation": "染色後木材的顏色取決於原色、孔隙和表面處理等，兩種木料即便用同一染色液也未必吸收一致。宜先以實際兩種材料和匹配的準備程序打樣，記下可能需要的區別，不能用手機調色或同廠配方替代乙種的實物證據。",
+    "optionExplanations": [
+      "影像調色不改變實體吸收和表現",
+      "相同染色液仍有底材差異",
+      "正確：以各實際基材及工序測試",
+      "完成後才處理較難追溯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "General Finishes・Water Based Wood Stain Technical Data Sheet",
+        "url": "https://generalfinishes.com/sites/default/files/documents/files/2020-04/TDS-2020-03-Water-Based-Wood-Stain-General-Finishes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1852",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1852,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木作水性染色與透明面層查驗",
+    "question": "新木飾試作在使用水性染色後細小纖維立起，工班認為只有配方結塊才會有這種狀況。原廠資料支持哪一個預判？",
+    "options": [
+      "木纖維理論上遇水不會變動",
+      "水性色料一定都是原廠已混入粗粒",
+      "任何表面粗糙都表示木板不能使用",
+      "水媒可能令木紋起毛，可按核准基材準備及試作檢查"
+    ],
+    "answer": 3,
+    "solution": "木纖維接觸水可能因吸濕而在表面微微抬起，是某些水性著色系統可以預期的現象。若後續需要平整飾面，應先在樣板選擇相容的準備和控制方法，待充分乾燥後查實際狀況，而不是立即將所有粗感歸咎於顏料結塊。",
+    "explanation": "木纖維接觸水可能因吸濕而在表面微微抬起，是某些水性著色系統可以預期的現象。若後續需要平整飾面，應先在樣板選擇相容的準備和控制方法，待充分乾燥後查實際狀況，而不是立即將所有粗感歸咎於顏料結塊。",
+    "optionExplanations": [
+      "忽略木纖維吸濕特性",
+      "粗感未必來自塗料顆粒",
+      "有時可依核准作法處置",
+      "正確：符合水性著色可能抬高纖維的現象"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "General Finishes・Water Based Wood Stain Technical Data Sheet",
+        "url": "https://generalfinishes.com/sites/default/files/documents/files/2020-04/TDS-2020-03-Water-Based-Wood-Stain-General-Finishes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1853",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1853,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木作水性染色與透明面層查驗",
+    "question": "局部木飾板接縫前必須疊加另一道材料。室內濕度高於技術資料的標準條件，計畫表仍用理想環境列出的固定短時間放行。哪種查核較合理？",
+    "options": [
+      "只需滿足理想環境時數，不必管現場",
+      "按實際環境及指定乾燥判據核對，再決定可否覆塗",
+      "表面乾就已完成所有化學固化",
+      "只記錄早晨班組人數即可"
+    ],
+    "answer": 1,
+    "solution": "產品資料的測試時間通常有溫濕條件。當場內比理想條件濕，水性塗層或染色系統可能乾得較慢，所以應核對實況與原廠所列放行條件。用理想時鐘當保證可能把尚未適合的表面封住，造成後續不均或附著問題。",
+    "explanation": "產品資料的測試時間通常有溫濕條件。當場內比理想條件濕，水性塗層或染色系統可能乾得較慢，所以應核對實況與原廠所列放行條件。用理想時鐘當保證可能把尚未適合的表面封住，造成後續不均或附著問題。",
+    "optionExplanations": [
+      "忽略技術時間的適用環境",
+      "正確：以實況和指引判定，不以單一時間硬套",
+      "表乾與固化不必然等同",
+      "人數不是塗料乾燥狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "General Finishes・Water Based Wood Stain Technical Data Sheet",
+        "url": "https://generalfinishes.com/sites/default/files/documents/files/2020-04/TDS-2020-03-Water-Based-Wood-Stain-General-Finishes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1854",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1854,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木作水性染色與透明面層查驗",
+    "question": "原設計木板為裸木染色。現場第二批已由工廠做出封閉面層。即使用同款水性染色料，為什麼送審應列第二種底面？",
+    "options": [
+      "原面已封閉，吸收和界面作法可能不同，需依核准程序另試",
+      "任何舊塗層都和裸木吸收一樣",
+      "有封閉層必會讓木板變厚到不能上色",
+      "製造商名稱相同便必然可照原工序"
+    ],
+    "answer": 0,
+    "solution": "裸木可讓染色材料進入木材的開放表面，已做封閉層的木板則涉及原塗膜的相容、吸收和黏著條件。如果把兩者都當裸木處理，可能觀感和附著不同。送審應把前處理、試染及相容性對應到各區原本的底面，不因同批木種就併成一欄。",
+    "explanation": "裸木可讓染色材料進入木材的開放表面，已做封閉層的木板則涉及原塗膜的相容、吸收和黏著條件。如果把兩者都當裸木處理，可能觀感和附著不同。送審應把前處理、試染及相容性對應到各區原本的底面，不因同批木種就併成一欄。",
+    "optionExplanations": [
+      "正確：正確識別基面及其改變",
+      "封閉面會改變原始吸收狀態",
+      "能否使用取決於配套而非宣稱厚到不能做",
+      "廠名不能證明兩種基面相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "General Finishes・Water Based Wood Stain Technical Data Sheet",
+        "url": "https://generalfinishes.com/sites/default/files/documents/files/2020-04/TDS-2020-03-Water-Based-Wood-Stain-General-Finishes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1855",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1855,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木作水性染色與透明面層查驗",
+    "question": "原廠這款清漆在罐內呈乳白，班組以此認定出錯而想補加透明溶液。何者恰當？",
+    "options": [
+      "乳白代表透明度必定為零且不可變",
+      "用稀釋液顏色把濕料調到透明才是整批合格",
+      "按產品資料區分濕態乳白及乾燥後透明，以核准樣檢查",
+      "暫不管規格、僅核對加料後是否無色"
+    ],
+    "answer": 2,
+    "solution": "若該款水性透明面層的產品資訊說明濕料可呈乳白、成膜後變清透，開桶的濕色不能直接代替成品驗收。應按原配方做小樣，確認乾後外觀及使用條件，而不是為了讓桶內看起來透明自行加未核准的材料。",
+    "explanation": "若該款水性透明面層的產品資訊說明濕料可呈乳白、成膜後變清透，開桶的濕色不能直接代替成品驗收。應按原配方做小樣，確認乾後外觀及使用條件，而不是為了讓桶內看起來透明自行加未核准的材料。",
+    "optionExplanations": [
+      "混同濕料與乾膜外觀",
+      "擅自加料可能改變成膜",
+      "正確：用正確時點和樣板作查驗",
+      "只看濕料無法證明乾後效果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "General Finishes・Water Base Finishing Tips，水性面層濕態與乾後外觀",
+        "url": "https://generalfinishes.com/instructions/water-base-finishing-tips-hand-application"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1856",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1856,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木作水性染色與透明面層查驗",
+    "question": "水性清漆試作一開罐已充分拌勻，但長時間施工後，早晚塗板的霧度逐步不同。指定產品需在施工期間適時拌勻。核對哪個原因較直接？",
+    "options": [
+      "應把早晚木板故意換成不同厚度",
+      "只查顏色相近的批號",
+      "把所有清漆改成任一光亮油性產品",
+      "查容器內成分在作業中有無沉降和再次拌勻的紀錄"
+    ],
+    "answer": 3,
+    "solution": "在含調光成分的產品中，某些分散固形物會在靜置期間沉降。即使開罐時拌勻，施工經過延續仍可能使先用和後用料的比例不同。應依原廠維持均勻的操作說明核查同一桶的使用記錄，不能用單一樣板色取代這項查驗。",
+    "explanation": "在含調光成分的產品中，某些分散固形物會在靜置期間沉降。即使開罐時拌勻，施工經過延續仍可能使先用和後用料的比例不同。應依原廠維持均勻的操作說明核查同一桶的使用記錄，不能用單一樣板色取代這項查驗。",
+    "optionExplanations": [
+      "木板厚度不是最直接的處理變因",
+      "同批不排除桶內前後差異",
+      "換成其他工法不會查清原先原因",
+      "正確：有助於定位桶中均質變因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "General Finishes・How to Hand Apply Topcoat，作業中的均質控制",
+        "url": "https://university.generalfinishes.com/videos/how-hand-apply-topcoat"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1857",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1857,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木作水性染色與透明面層查驗",
+    "question": "木染色的首層透明漆乾後，師傅把砂磨做到穿透透明層、磨破染色。下一道工序之前最應列什麼？",
+    "options": [
+      "露出染色代表已達到光澤",
+      "標記局部磨穿範圍，按核准木作樣確認是否需復色及修整",
+      "照常上面漆，就一定回復原色",
+      "清除紀錄中的砂紙規格即可"
+    ],
+    "answer": 1,
+    "solution": "道間輕磨是為了平整透明膜，不是將染過的木面重新磨裸。磨穿可能造成原染色與周圍厚薄或色深不一致，再加透明漆也未必遮住。應先清楚定位損傷區，依核准程序試驗修復，確認再塗是否能與相鄰面相符。",
+    "explanation": "道間輕磨是為了平整透明膜，不是將染過的木面重新磨裸。磨穿可能造成原染色與周圍厚薄或色深不一致，再加透明漆也未必遮住。應先清楚定位損傷區，依核准程序試驗修復，確認再塗是否能與相鄰面相符。",
+    "optionExplanations": [
+      "磨露染色表示把原保護層磨失",
+      "正確：對染色局部損失及修整做查驗",
+      "透明層不能自動補入失去的染料",
+      "刪紀錄不會修復表面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "General Finishes・Water Based Wood Stain Technical Data Sheet",
+        "url": "https://generalfinishes.com/sites/default/files/documents/files/2020-04/TDS-2020-03-Water-Based-Wood-Stain-General-Finishes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1858",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1858,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建築水性塗裝施工與驗收",
+    "question": "木質接待檯指定使用原廠水性透明面漆。交工表把「已乾到可覆下一道」填成「已完全固化，可以立即長期承受日常重度擦洗」。應怎麼修改？",
+    "options": [
+      "等待長度一律只看塗層顏色",
+      "乾到可覆塗就是完成固化",
+      "將可覆塗時點與完全固化分開，依原廠條件定交付使用限制",
+      "只要為透明漆，就不需要安排養護"
+    ],
+    "answer": 2,
+    "solution": "可覆塗是下一道材料在適當條件下能施作的時點，並不代表塗膜的長期使用性能已發展到位。應依原廠各階段的時間和環境條件管理使用，將養護事項及限制列入交接。",
+    "explanation": "可覆塗是下一道材料在適當條件下能施作的時點，並不代表塗膜的長期使用性能已發展到位。應依原廠各階段的時間和環境條件管理使用，將養護事項及限制列入交接。",
+    "optionExplanations": [
+      "顏色不是固化的通用判準",
+      "混淆不同放行條件",
+      "正確：分開處理不同施工與使用時點",
+      "透明性不能取代養護"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "General Finishes・High Performance Water-Based Polyurethane Topcoat",
+        "url": "https://generalfinishes.com/wood-finishes-retail/water-based-topcoats-and-sanding-sealer/high-performance-polyurethane-water"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1859",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1859,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木作水性染色與透明面層查驗",
+    "question": "指定木工材料的技術資料與安全資料表分開發布。監造擬只保留施工時間頁、不取 SDS，理由是水性木染料本身已列塗刷方式。應怎麼回應？",
+    "options": [
+      "技術施工資料與安全資料查不同事項，依工地要求取得適當版本",
+      "兩份相同，擇任一份商品網頁即可",
+      "SDS 在工程交接後才必須查看",
+      "只需要染色色票，不需知道實際產品"
+    ],
+    "answer": 0,
+    "solution": "施工用技術資料可查適用基材、表面準備或乾燥等項目，產品安全資料則有用於危害與必要措施的資訊。二者不是把同一份時程重新排版，應按實際型號確認對應版本及工程所需。選水性材料也不表示已經完成文件審查。",
+    "explanation": "施工用技術資料可查適用基材、表面準備或乾燥等項目，產品安全資料則有用於危害與必要措施的資訊。二者不是把同一份時程重新排版，應按實際型號確認對應版本及工程所需。選水性材料也不表示已經完成文件審查。",
+    "optionExplanations": [
+      "正確：知道資料用途並識別型號",
+      "文件分工不同",
+      "施工前即可能需要安全資訊",
+      "色票無從識別完整條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "General Finishes・Water Based Wood Stain Technical Data Sheet",
+        "url": "https://generalfinishes.com/sites/default/files/documents/files/2020-04/TDS-2020-03-Water-Based-Wood-Stain-General-Finishes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1860",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1860,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木作水性染色與透明面層查驗",
+    "question": "倉庫同批水性木染料中，有一桶曾開封放在窗邊，另一桶一直密封且按要求避熱。兩桶製造日相同。對放行判斷較合理的是哪項？",
+    "options": [
+      "同一製造日就保證相同使用壽命",
+      "先開封那桶可自行重置日期",
+      "看最大容量就能核對材料儲存",
+      "開封及實際儲存狀態也是放行依據，不能只以日期證明適用"
+    ],
+    "answer": 3,
+    "solution": "原廠的儲存說明會把封閉、環境和時限等條件分開。某桶若已開封或長期靠近日曬，其狀態未必與同日製造且妥善保存者一致。宜保留材料履歷與逐桶狀態，依規定查明可否用於已核准面層。",
+    "explanation": "原廠的儲存說明會把封閉、環境和時限等條件分開。某桶若已開封或長期靠近日曬，其狀態未必與同日製造且妥善保存者一致。宜保留材料履歷與逐桶狀態，依規定查明可否用於已核准面層。",
+    "optionExplanations": [
+      "條件不同可能使實際狀態不同",
+      "重置日期無法逆轉儲放歷程",
+      "容量不是存放條件",
+      "正確：核對實際容器與儲存資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "General Finishes・Water Based Wood Stain Technical Data Sheet",
+        "url": "https://generalfinishes.com/sites/default/files/documents/files/2020-04/TDS-2020-03-Water-Based-Wood-Stain-General-Finishes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1861",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1861,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木作水性染色與透明面層查驗",
+    "question": "一個水性木飾面方案偏好低光澤，修改人員從同品牌找到另款霧面清漆，提議直接兩款混合，配方不另申報。何者正確？",
+    "options": [
+      "同樣霧面一定兼容",
+      "僅在原廠明列同系統可混配及符合本案程序時，才按核准作法確認",
+      "透明清漆全世界都可任意混合",
+      "混合後趁濕看光澤便能證明全部品質"
+    ],
+    "answer": 1,
+    "solution": "原廠可能允許同系列不同光澤的調整，但這不是任意兩款同品牌或同為水性的產品都能混合。應查所涉材料的相容與使用說明，測試乾燥後的完整效果，再按本案的配方紀錄取得核准，不因同色同名跳過驗證。",
+    "explanation": "原廠可能允許同系列不同光澤的調整，但這不是任意兩款同品牌或同為水性的產品都能混合。應查所涉材料的相容與使用說明，測試乾燥後的完整效果，再按本案的配方紀錄取得核准，不因同色同名跳過驗證。",
+    "optionExplanations": [
+      "同一光澤並不證明成分相容",
+      "正確：限定當廠商及工程同意的條件",
+      "透明不能保證化學性質一致",
+      "濕時外觀未反映乾膜穩定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "General Finishes・Water Based Topcoats technical FAQ",
+        "url": "https://generalfinishes.com/faqs/product-faqs/water-based-topcoats"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1862",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1862,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木作水性染色與透明面層查驗",
+    "question": "木作承商曾用室內指定透明平光漆完成櫃面，接下來要用在建築外側格柵，同木種同紋樣。技術資料中最該看什麼？",
+    "options": [
+      "只需比較底材是不是同一種木材",
+      "改做較厚就一定能戶外使用",
+      "查該透明面漆是室內限定或具本案戶外使用資料",
+      "只要不使用日曬照片即可報驗"
+    ],
+    "answer": 2,
+    "solution": "有些水性透明配方指定室內用途，也有另作耐外部暴露的配方，這不能由木種相同或清漆都呈霧面推定。核對應回到製品對使用面所列的適用範圍和核准系統，避免把室內收藏或櫃面用的完成層直接移作外露格柵使用。",
+    "explanation": "有些水性透明配方指定室內用途，也有另作耐外部暴露的配方，這不能由木種相同或清漆都呈霧面推定。核對應回到製品對使用面所列的適用範圍和核准系統，避免把室內收藏或櫃面用的完成層直接移作外露格柵使用。",
+    "optionExplanations": [
+      "木種不會改變原廠適用處",
+      "增加厚度非戶外適用證據",
+      "正確：指明用途和有依據的外部適用",
+      "照片是否有日照不決定核准範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "General Finishes・Water Based Topcoats technical FAQ",
+        "url": "https://generalfinishes.com/faqs/product-faqs/water-based-topcoats"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1863",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1863,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木作水性染色與透明面層查驗",
+    "question": "攪拌會議核對有色水性木染料，兩個顏色名列同系列，但技術資料標明各色體積固形分有差。顏色計算單卻將兩種都拿同一百分比估算。何者妥當？",
+    "options": [
+      "色名相似即可沿用相同固形分",
+      "體積固形分不取決於任何材料特性",
+      "沒有公布單色數字時可用最高值宣告為實測值",
+      "共用系列並不保證配方固形量一致，應按指定品號資料或以測試查證"
+    ],
+    "answer": 3,
+    "solution": "同系列水性染料可能有不同顏料量及配方細節，原廠以區間表示並註明依顏色改變。若估算或審核真的需要哪一個數值，就要用具對應色號的資料或確認的測試，不能把產品區間某個端點寫成所有色系的實測值。",
+    "explanation": "同系列水性染料可能有不同顏料量及配方細節，原廠以區間表示並註明依顏色改變。若估算或審核真的需要哪一個數值，就要用具對應色號的資料或確認的測試，不能把產品區間某個端點寫成所有色系的實測值。",
+    "optionExplanations": [
+      "色名不揭露配比數據",
+      "固形分正是成分影響的參數",
+      "最高值是範圍端點並非本色實測",
+      "正確：依指定品項改正假設與資料來源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "General Finishes・Water Based Wood Stain Technical Data Sheet",
+        "url": "https://generalfinishes.com/sites/default/files/documents/files/2020-04/TDS-2020-03-Water-Based-Wood-Stain-General-Finishes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1556",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1556,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "公園改造甲案挖出原被涵管封閉的溪流，讓同一路段恢復成地表流；乙案只在涵管正上方另做循環水景，原溪流仍在管內。哪案符合溪流明渠化復原的基本意義？",
+    "options": [
+      "兩案皆是，因地表有水",
+      "僅甲，因被埋溪流本身回到地表",
+      "僅乙，因新水景可控制循環",
+      "兩案皆不是，除非拿掉全流域管線"
+    ],
+    "answer": 1,
+    "solution": "判斷要確認原溪流水流有沒有從地下隱蔽構造回到地表。甲恢復的是原系統的地表流，乙只是增加水景而不變更原管流，所以不能只看公園是否出現可見水面。",
+    "explanation": "判斷要確認原溪流水流有沒有從地下隱蔽構造回到地表。甲恢復的是原系統的地表流，乙只是增加水景而不變更原管流，所以不能只看公園是否出現可見水面。",
+    "optionExplanations": [
+      "可見水面不代表原溪已恢復",
+      "正確：描述的是原溪流本身回到露天",
+      "循環水景不會使原涵管變成明渠",
+      "可以先針對部分河段復原"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA｜棕地場址恢復原埋管溪流指引",
+        "url": "https://www.epa.gov/sites/default/files/2021-03/documents/epa_oblr_daylighting_streams_factsheet_v25_web_release_508.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1557",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1557,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "廣場要在原倉庫位置讓地下溪流重回地表。舊圖有工業用槽與回填區，擬開挖線尚未做土壤或地下水調查。設計第一階段應採何作法？",
+    "options": [
+      "假定流水會稀釋所有污染",
+      "以歷史使用圖判定必然無污染",
+      "只查廣場雨量不調查土質",
+      "先查歷史使用與可能污染，將調查結果納入選線及挖土管理"
+    ],
+    "answer": 3,
+    "solution": "原工業地不能只依地表現況評估。開挖可能動到受污染的土壤或改變地下水、溪流接觸路徑，應先查場址使用及調查證據，釐清如何復原和管理挖土，不可預設水流會解決風險。",
+    "explanation": "原工業地不能只依地表現況評估。開挖可能動到受污染的土壤或改變地下水、溪流接觸路徑，應先查場址使用及調查證據，釐清如何復原和管理挖土，不可預設水流會解決風險。",
+    "optionExplanations": [
+      "稀釋不能代替污染調查和管理",
+      "用途史只是採樣及判斷的線索",
+      "雨量不回答污染是否存在",
+      "正確：把既有場址風險納入路線和工序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA｜棕地場址恢復原埋管溪流指引",
+        "url": "https://www.epa.gov/sites/default/files/2021-03/documents/epa_oblr_daylighting_streams_factsheet_v25_web_release_508.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1558",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1558,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "基地旁地下溪流有三個可能開放路段，局部恰與電信及污水設施交錯。業主偏好看起來最直的一條，下一步較適當的是？",
+    "options": [
+      "先比對地下管線、地役或維護空間與各路段高程，再比較方案可行性",
+      "因溪流原已在地下，必然避開所有管線",
+      "只看透視圖的植栽效果",
+      "直接把所有其他管線保留在新的明渠內"
+    ],
+    "answer": 0,
+    "solution": "現存管線與設施可能位於同一空間或限制開挖、跨越和日後維修。把各候選路段的平面與高程疊圖後，才可看出衝突、調整路徑與比較代價，不能以平面線條筆直先決定。",
+    "explanation": "現存管線與設施可能位於同一空間或限制開挖、跨越和日後維修。把各候選路段的平面與高程疊圖後，才可看出衝突、調整路徑與比較代價，不能以平面線條筆直先決定。",
+    "optionExplanations": [
+      "正確：先查清實際空間衝突與維護需求",
+      "不同年代的管線可能交錯",
+      "透視不顯示地下設施的高程",
+      "不能假設所有管線能留在新河槽"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA｜棕地場址恢復原埋管溪流指引",
+        "url": "https://www.epa.gov/sites/default/files/2021-03/documents/epa_oblr_daylighting_streams_factsheet_v25_web_release_508.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1559",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1559,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "部分溪段由涵管恢復明渠，末端仍接下游涵管。若兩個串聯段題設可通過的穩態流率各為 4.6 和 3.1 m³/s，不計暫存或旁通，整條串聯路徑在此簡化條件下可持續通過多少？",
+    "options": [
+      "7.7 m³/s",
+      "4.6 m³/s",
+      "3.1 m³/s",
+      "3.85 m³/s"
+    ],
+    "answer": 2,
+    "solution": "串聯而無暫存或旁通時，每一段都須承受同一流量，通過能力受較小段的容量控制。即使新明渠可容納 4.6 m³/s，保留的下游涵管仍把整條路徑限制在 3.1 m³/s。",
+    "explanation": "串聯而無暫存或旁通時，每一段都須承受同一流量，通過能力受較小段的容量控制。即使新明渠可容納 4.6 m³/s，保留的下游涵管仍把整條路徑限制在 3.1 m³/s。",
+    "optionExplanations": [
+      "把串聯容量錯當並聯加總",
+      "忽略下游限流段",
+      "正確：取串聯各段可通過流率的較小值",
+      "串聯瓶頸不能用平均數表示"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA｜棕地場址恢復原埋管溪流指引",
+        "url": "https://www.epa.gov/sites/default/files/2021-03/documents/epa_oblr_daylighting_streams_factsheet_v25_web_release_508.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1560",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1560,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "示範樣段開放後，河道床面從上端高程 48.74 m 降到下端 47.66 m，兩端水平距 90 m。只算整段平均床坡，不據此替代局部水力檢核，結果為何？",
+    "options": [
+      "1.20%",
+      "0.12%",
+      "0.83%",
+      "8.33%"
+    ],
+    "answer": 0,
+    "solution": "床面落差為 48.74－47.66＝1.08 m，平均床坡為落差除以水平距離，也就是 1.08/90＝0.012 或 1.20%。這是整段尺度的平均，不表示每個斷面都有同一坡度。",
+    "explanation": "床面落差為 48.74－47.66＝1.08 m，平均床坡為落差除以水平距離，也就是 1.08/90＝0.012 或 1.20%。這是整段尺度的平均，不表示每個斷面都有同一坡度。",
+    "optionExplanations": [
+      "正確：正確用平均落差與水平長度換算",
+      "小數與百分比換算錯一位",
+      "錯用其他比值，未按題定落差除以距離",
+      "不是題給長度與落差的比值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USGS｜都市河道地形對復原工程的變化",
+        "url": "https://pubs.usgs.gov/sir/2012/5012/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1561",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1561,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "社區打開一段涵管後，只在平時水很淺時踏勘；景觀圖卻把步道與固定座椅壓到河槽旁最低的平台。定案前最需要補哪項證據？",
+    "options": [
+      "新增座椅顏色決定防洪",
+      "量一次晴天流速後即可定案",
+      "只核對枯水水位圖層",
+      "評估不同流況的水位與淹水範圍，並檢查高水位時的使用及管理"
+    ],
+    "answer": 3,
+    "solution": "枯水期的實測水位只能回答當時的條件，不能代表暴雨時的流路或可淹範圍。若設施落在近河低平台，應核對高水位情境及使用管理，避免把偶爾可用的空間當作全天候通行。",
+    "explanation": "枯水期的實測水位只能回答當時的條件，不能代表暴雨時的流路或可淹範圍。若設施落在近河低平台，應核對高水位情境及使用管理，避免把偶爾可用的空間當作全天候通行。",
+    "optionExplanations": [
+      "顏色不控制淹水",
+      "一次低流量量測不能代替高流量檢核",
+      "只看枯水資料會漏掉較大事件",
+      "正確：同時考慮水力條件與使用安全"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA｜棕地場址恢復原埋管溪流指引",
+        "url": "https://www.epa.gov/sites/default/files/2021-03/documents/epa_oblr_daylighting_streams_factsheet_v25_web_release_508.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1562",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1562,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "都市溪段開放後刪掉大半既有濱岸樹冠，設計報告卻因「水能接觸空氣」就宣稱夏天水溫必下降。哪項最適當？",
+    "options": [
+      "空氣接觸必使溪水降至氣溫以下",
+      "不能先下結論，應量測河段遮陰和水溫並考慮流量及熱輸入",
+      "只看重建面積即可推算溫度",
+      "河岸樹冠與日間水體受熱沒有關係"
+    ],
+    "answer": 1,
+    "solution": "遮陰減少可使溪水接收更多太陽輻射；水溫同時受河段條件、流量與其他熱輸入影響。因此即使工程開放了河道，也不能由通風、可見水面或復原面積單獨判定水溫必然下降。",
+    "explanation": "遮陰減少可使溪水接收更多太陽輻射；水溫同時受河段條件、流量與其他熱輸入影響。因此即使工程開放了河道，也不能由通風、可見水面或復原面積單獨判定水溫必然下降。",
+    "optionExplanations": [
+      "水氣交換不會保證低於氣溫",
+      "正確：比較合理的監測條件與可能反方向的影響",
+      "面積不是完整熱平衡",
+      "濱水樹蔭會改變水面受日射"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USGS｜都市溪流復育的環境取捨與水溫",
+        "url": "https://pubs.usgs.gov/publication/70272750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1563",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1563,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "復育案驗收在施工範圍內設定一個採樣點，比一年前多觀察到幾種生物。業主要把這個結果宣稱為所有下游河段都同步復育成功。應如何修正結論？",
+    "options": [
+      "只要物種變多，一定全下游同步",
+      "依這單點把流域面積乘比例",
+      "只報該點的發現，補沿水流路徑的代表點評估效益傳遞範圍",
+      "整個下游不再需要監測"
+    ],
+    "answer": 2,
+    "solution": "單一採樣站提供觀察位置的證據，不能量出改善沿水流方向傳到多遠。應另外設置上下游或相關參考點，比較水流路徑中不同河段的響應，用相應尺度支持復育敘述。",
+    "explanation": "單一採樣站提供觀察位置的證據，不能量出改善沿水流方向傳到多遠。應另外設置上下游或相關參考點，比較水流路徑中不同河段的響應，用相應尺度支持復育敘述。",
+    "optionExplanations": [
+      "一點資料不足以外推下游",
+      "面積乘法不是生態效益推估",
+      "正確：結論範圍依量測尺度限定",
+      "下游正是待驗證的範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USGS｜復育效益與監測尺度",
+        "url": "https://pubs.usgs.gov/publication/70263094"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1564",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1564,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "試報要分辨明渠工程和季節天氣對溪水夏季峰溫的影響。同樣量測程序下，施工段改造前後的峰溫是 31°C、28°C；未施工的相似對照段為 30°C、29°C。以「施工段變化減對照段變化」做簡單估計，得多少？",
+    "options": [
+      "−2°C",
+      "−3°C",
+      "+2°C",
+      "−4°C"
+    ],
+    "answer": 0,
+    "solution": "施工段峰溫變化為 28－31＝−3°C；未施工段同期也改變 29－30＝−1°C。按題定變化差，−3－（−1）＝−2°C。這是簡單的對照估計，並未排除全部混雜因素。",
+    "explanation": "施工段峰溫變化為 28－31＝−3°C；未施工段同期也改變 29－30＝−1°C。按題定變化差，−3－（−1）＝−2°C。這是簡單的對照估計，並未排除全部混雜因素。",
+    "optionExplanations": [
+      "正確：兩個時段變化相減後為 −2",
+      "只列施工段前後差",
+      "計算方向顛倒",
+      "把對照段降溫再次加到施工段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USGS｜復育效益與監測尺度",
+        "url": "https://pubs.usgs.gov/publication/70263094"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1565",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1565,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "河段已改成具高低灘地的斷面。要檢查高灘在非極端洪水時是否實際與溪水重新連通，何項觀察最有意義？",
+    "options": [
+      "只看石材型錄和鋪面色調",
+      "只比航照上的水面顏色",
+      "只量枯水中槽水深",
+      "同時記錄不同流量或水位下的灘地淹沒範圍與持續時間"
+    ],
+    "answer": 3,
+    "solution": "橫向連通講的是河水是否在不同流況確實進入側向灘地，以及連通多久。不同時點的水位與淹沒範圍能直接反映這件事，只量中槽枯水深無法代表側灘是否被淹。",
+    "explanation": "橫向連通講的是河水是否在不同流況確實進入側向灘地，以及連通多久。不同時點的水位與淹沒範圍能直接反映這件事，只量中槽枯水深無法代表側灘是否被淹。",
+    "optionExplanations": [
+      "材質外觀不量水流連通",
+      "顏色比較不足以判斷淹沒持續",
+      "單一低水位不代表其他流況",
+      "正確：以淹沒範圍與時程量化側向連通"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USGS｜河漫灘與水生棲地復原監測架構",
+        "url": "https://pubs.usgs.gov/of/2022/1037/ofr20221037.pdf#page=61"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1566",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1566,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "開放河段雨後巡查發現上游新產生局部沖溝，另一處砂石淤積。若需分清河床哪裡高了、哪裡低了，兩次測量應怎麼做？",
+    "options": [
+      "分別選景觀最好看的位置測",
+      "用一致高程基準重測相同固定斷面並比對",
+      "只把沖砂量從水色換算",
+      "任選不同基準點後直接相減"
+    ],
+    "answer": 1,
+    "solution": "沖刷和沉積是床面高程的變化，需要在相同位置重複量測且使用共同高程系統。若基準或斷面位置變動，量到的差就可能不是河床改變，還要保留兩次測量的狀態與日期。",
+    "explanation": "沖刷和沉積是床面高程的變化，需要在相同位置重複量測且使用共同高程系統。若基準或斷面位置變動，量到的差就可能不是河床改變，還要保留兩次測量的狀態與日期。",
+    "optionExplanations": [
+      "取點不一致無法判變化",
+      "正確：可在同一基準比較真正升降",
+      "水色不能代替床面斷面",
+      "不同基準量值不能直接相減"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USGS｜都市河道地形對復原工程的變化",
+        "url": "https://pubs.usgs.gov/sir/2012/5012/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1567",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1567,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "河道整治案的目標是減少暴雨後「流量突然高升又迅速退去」。方案只把市街雨水更快集中進入新溪段。這更可能改變哪項條件？",
+    "options": [
+      "增加雨水通過地表植栽的時間",
+      "保證暴雨峰流下降",
+      "縮短逕流到溪的時間，可能讓流量反應更加急促",
+      "讓上游暴雨總雨量消失"
+    ],
+    "answer": 2,
+    "solution": "管線或硬鋪面若把逕流更快送入溪流，流量過程可能在雨後更快上升，並形成較尖的峰值。整治項目若想減少此現象，需查集水區的排流時序，而非只看新河段外觀。",
+    "explanation": "管線或硬鋪面若把逕流更快送入溪流，流量過程可能在雨後更快上升，並形成較尖的峰值。整治項目若想減少此現象，需查集水區的排流時序，而非只看新河段外觀。",
+    "optionExplanations": [
+      "題示做法加快而非延長送達時間",
+      "集中排流不會保證削峰",
+      "正確：指向逕流輸送加速及流況變尖",
+      "流路改變不改變降雨量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA｜都市化與溪流水文",
+        "url": "https://www.epa.gov/caddis/urbanization-hydrology"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1568",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1568,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "沿同一溪流比較兩個等長觀測點的暴雨流量歷線。甲每 30 分鐘流率依序簡化為 0.4、1.6、0.4 m³/s；乙三個同長區間皆為 0.8 m³/s。按區間平均值比較三段的總量與尖峰，何者正確？",
+    "options": [
+      "兩者總量相同，甲尖峰較大",
+      "甲的總量和尖峰都較大",
+      "乙的總量較大，甲尖峰較小",
+      "總量及尖峰都相同"
+    ],
+    "answer": 0,
+    "solution": "三個區間等長，總量可由區間平均流率加總再乘每段 1,800 秒。甲、乙的流率和均為 2.4，總量皆 4,320 m³；尖峰另由最大區間值比較，甲 1.6 大於乙 0.8。",
+    "explanation": "三個區間等長，總量可由區間平均流率加總再乘每段 1,800 秒。甲、乙的流率和均為 2.4，總量皆 4,320 m³；尖峰另由最大區間值比較，甲 1.6 大於乙 0.8。",
+    "optionExplanations": [
+      "正確：正確分辨相同曲線面積與不同峰值",
+      "總量其實相同",
+      "總量相同而且甲尖峰較大",
+      "歷線總量相同不保證尖峰相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA｜都市化與溪流水文",
+        "url": "https://www.epa.gov/caddis/urbanization-hydrology"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1569",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1569,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "景觀長廊為復育明渠設一條小跨橋。施工圖只把橋放進俯視圖，沒有標註橋底相對高水位，也未說明漂流物經過的條件。設計審查最先應要求什麼？",
+    "options": [
+      "把橋名加粗就可判斷",
+      "只有橋面材料須核對",
+      "橋底必須永遠位在河床以下",
+      "補橋下淨空、高水位與河道斷面關係，查核通洪及維護"
+    ],
+    "answer": 3,
+    "solution": "平面圖確認跨越位置，但不能說明橋下垂直空間或流況限制。跨河構造需要與適用的水位、河道斷面及可能沉積或漂流物的情境一併檢查，才能判定通洪與維護風險。",
+    "explanation": "平面圖確認跨越位置，但不能說明橋下垂直空間或流況限制。跨河構造需要與適用的水位、河道斷面及可能沉積或漂流物的情境一併檢查，才能判定通洪與維護風險。",
+    "optionExplanations": [
+      "文字符號不解決垂直空間",
+      "橋面材料不是題示缺項",
+      "在河床下不是應要求的原則",
+      "正確：補剖面、水位與維護條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA｜棕地場址恢復原埋管溪流指引",
+        "url": "https://www.epa.gov/sites/default/files/2021-03/documents/epa_oblr_daylighting_streams_factsheet_v25_web_release_508.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1570",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1570,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "濱水公園試驗把連續六小時的溪水平均溫度依序列為 26、29、30、27、29、26°C。題定一個熱事件須至少連續兩個小時的每小時平均都達 28°C。這六小時共出現幾個可確認的熱事件？",
+    "options": [
+      "零個",
+      "一個",
+      "兩個",
+      "三個"
+    ],
+    "answer": 1,
+    "solution": "第 2、3 小時的兩個平均值都達 28°C 以上，且連續相接，符合定義。第 5 小時雖然也偏熱，前一小時只有 27°C，後一小時 26°C，不能和前個事件合併或獨立列為另一個事件。",
+    "explanation": "第 2、3 小時的兩個平均值都達 28°C 以上，且連續相接，符合定義。第 5 小時雖然也偏熱，前一小時只有 27°C，後一小時 26°C，不能和前個事件合併或獨立列為另一個事件。",
+    "optionExplanations": [
+      "第 2 至第 3 小時已符合門檻",
+      "正確：按連續規則只有一次事件",
+      "不連續的單一高溫小時不另列",
+      "誤把每一個高溫小時都當事件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USGS｜都市溪流復育的環境取捨與水溫",
+        "url": "https://pubs.usgs.gov/publication/70272750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1571",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1571,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "某修復案在業主報告列了河床線型、樹冠和水質三者的變更。半年後懸浮固體減少，但晴天高溫頻率增加。哪個結論較適合送審？",
+    "options": [
+      "水質改善任一指標就可刪去升溫",
+      "高溫增加證明所有其他改善都是假的",
+      "分別報告泥砂與熱環境的變化，檢查是否有復原措施間的取捨",
+      "兩結果不能在同一河段同時出現"
+    ],
+    "answer": 2,
+    "solution": "整治措施可能使不同面向往不同方向變化。懸浮固體下降不能推導水溫也會下降；應分列各項指標、檢查遮蔭和流量等變化，若對生態重要，再提出補測或調整。",
+    "explanation": "整治措施可能使不同面向往不同方向變化。懸浮固體下降不能推導水溫也會下降；應分列各項指標、檢查遮蔭和流量等變化，若對生態重要，再提出補測或調整。",
+    "optionExplanations": [
+      "會漏報真正存在的熱環境改變",
+      "不同指標可以各自成立",
+      "正確：保留完整監測證據及可能取捨",
+      "不同機制作用可同時發生"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USGS｜都市溪流復育的環境取捨與水溫",
+        "url": "https://pubs.usgs.gov/publication/70272750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1572",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1572,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "開放溪段的上游支流平日幾乎沒流量，只在降雨及雨後短時通水。計畫圖用常年有水植栽景觀呈現。現地水文描述最接近哪項？",
+    "options": [
+      "降雨依存的暫時水流，不能據圖宣稱全年有水",
+      "只要河槽存在就是常流",
+      "一年中任一天有水便是常流",
+      "有乾底表示從沒形成河槽"
+    ],
+    "answer": 0,
+    "solution": "水道可以有清楚的河床和河岸，卻只在下雨及雨後短時流動。是否常年有水是流況紀錄的性質，不取決於有沒有河槽。景觀設計需按乾濕循環挑選耐受條件。",
+    "explanation": "水道可以有清楚的河床和河岸，卻只在下雨及雨後短時流動。是否常年有水是流況紀錄的性質，不取決於有沒有河槽。景觀設計需按乾濕循環挑選耐受條件。",
+    "optionExplanations": [
+      "正確：流況描述符合題示且不過度外推",
+      "河槽存在不代表全年流動",
+      "一次有水不能證明常年",
+      "乾期裸露與河槽存在不矛盾"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA｜都市化對濱岸及河道的改變",
+        "url": "https://19january2021snapshot.epa.gov/caddis-vol2/caddis-volume-2-sources-stressors-responses-urbanization-riparian-channel-alteration_.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1573",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1573,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "甲方案把一段埋管打開，乙方案額外把上游停車場逕流源頭分散並做雨水管理。若要減低每場小雨後快速湧入溪流的影響，不能只比較哪項？",
+    "options": [
+      "上游各不透水區的流路",
+      "僅比較兩案打開的明渠長度",
+      "各案集水區雨水設施位置",
+      "同等降雨下的流量時序"
+    ],
+    "answer": 1,
+    "solution": "明渠長度只表示有多少河段在地表呈現，不能反映整個集水區的逕流如何、何時到達。要減少小事件的快速排流，必須比較不透水面的排水路徑與對應設施的作用。",
+    "explanation": "明渠長度只表示有多少河段在地表呈現，不能反映整個集水區的逕流如何、何時到達。要減少小事件的快速排流，必須比較不透水面的排水路徑與對應設施的作用。",
+    "optionExplanations": [
+      "流路是有用比較資料",
+      "正確：開放長度不能獨立代表水文效益",
+      "設施位置會影響來水途徑",
+      "時序直接對應關心的流量變動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USGS｜保護溪流生態的都市雨水管理原則",
+        "url": "https://pubs.usgs.gov/publication/70190234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1574",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1574,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "樣段設計看到完工後一年沙洲位置有所移動，但未見鄰近設施危險。設計審查若要區分自然形態調整與可能的異常位移，最有用的下一步為何？",
+    "options": [
+      "要求每顆砂石永遠原位",
+      "一律視為正常，不需補測",
+      "結合連續斷面、事件流量與周邊設施容許範圍，追蹤趨勢",
+      "只比較本次植栽開花日期"
+    ],
+    "answer": 2,
+    "solution": "河床與沙洲會因流域輸入及水流變化而動，單一時點不足判它是否異常。要對照事件的流量、形態演變與設施受影響的程度，再看是否超出專案可容許的地形變化。",
+    "explanation": "河床與沙洲會因流域輸入及水流變化而動，單一時點不足判它是否異常。要對照事件的流量、形態演變與設施受影響的程度，再看是否超出專案可容許的地形變化。",
+    "optionExplanations": [
+      "不符合河道形態可演變的事實",
+      "沒有追蹤證據不能先假定無害",
+      "正確：把地形變化放入流況和設施風險檢查",
+      "物候不能替代地形與水力監測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 USGS｜都市河道地形對復原工程的變化",
+        "url": "https://pubs.usgs.gov/sir/2012/5012/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1575",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1575,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市溪流與基地環境",
+    "question": "公園設計希望溪流成為可日常親近的景觀，卻只規劃一條緊靠河床的低位步道且沒有替代路。若此低位步道在高流水位經常淹沒，哪個修正最能兼顧通行？",
+    "options": [
+      "把所有路面標誌改成防水墨",
+      "把低位視為全年無障礙路線",
+      "高水位時仍依原路通行",
+      "分出可在高水位保持通行的高位路徑，低位路另依條件使用"
+    ],
+    "answer": 3,
+    "solution": "在低位使用親水空間與維持全天候通行是不同需求。若低位路遇高水位會淹，應提供高位的替代連結並設定其使用與關閉條件，不能把洪水時有風險的路段當作唯一通路。",
+    "explanation": "在低位使用親水空間與維持全天候通行是不同需求。若低位路遇高水位會淹，應提供高位的替代連結並設定其使用與關閉條件，不能把洪水時有風險的路段當作唯一通路。",
+    "optionExplanations": [
+      "文字可辨不解決安全通行",
+      "忽略了淹沒中斷",
+      "可能使使用者進入不安全區域",
+      "正確：將近水體驗和可靠通行分開設計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA｜棕地場址恢復原埋管溪流指引",
+        "url": "https://www.epa.gov/sites/default/files/2021-03/documents/epa_oblr_daylighting_streams_factsheet_v25_web_release_508.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1754",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1754,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市某工程領有雜項執照，房屋所有權人申請協調後，尚未有法定人員或鑑定機構認定施工責任。依規則，現處何種分類？",
+    "options": [
+      "損鄰疑義事件",
+      "已成立的損鄰事件",
+      "鄰房現況鑑定",
+      "損害鑑定"
+    ],
+    "answer": 0,
+    "solution": "第3條用認定階段區別兩種事件。鄰屋所有權人雖已提出申請，但單方主張未完成責任歸屬判斷，故仍為損鄰疑義事件。現況鑑定和損害鑑定本身是不同目的的工作，不是這個案件階段的名稱。",
+    "explanation": "第3條用認定階段區別兩種事件。鄰屋所有權人雖已提出申請，但單方主張未完成責任歸屬判斷，故仍為損鄰疑義事件。現況鑑定和損害鑑定本身是不同目的的工作，不是這個案件階段的名稱。",
+    "optionExplanations": [
+      "正確：A 正確，尚未完成施工責任歸屬認定。",
+      "B 須有施工損害的認定，申請不等於認定。",
+      "C 是施工前記載鄰房狀態的一種工作。",
+      "D 是估算已認定損害之項目、修復方式及費用的工作。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 3 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1755",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1755,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市兩件均無免辦事由的工程，甲僅有建造執照，乙同時領有建造及拆除執照。現況鑑定何時應取得報告？",
+    "options": [
+      "甲、乙均於申報開工前",
+      "甲於申報放樣勘驗前；乙於申報開工前",
+      "甲、乙均於申報放樣勘驗前",
+      "甲於申報放樣勘驗前；乙於首次樓版勘驗前"
+    ],
+    "answer": 1,
+    "solution": "第4條依執照類型區分時點。只領建造執照的甲以申報放樣勘驗前為限；乙有拆除執照，即使與建造執照同案，仍適用拆除類的申報開工前。條文要求在期限前既已委託辦理，也已取得報告。",
+    "explanation": "第4條依執照類型區分時點。只領建造執照的甲以申報放樣勘驗前為限；乙有拆除執照，即使與建造執照同案，仍適用拆除類的申報開工前。條文要求在期限前既已委託辦理，也已取得報告。",
+    "optionExplanations": [
+      "A 將拆除的申報開工界線套給甲。",
+      "正確：B 正確，併同申請建造執照不改變乙的拆除時間界線。",
+      "C 將建造類的放樣界線套給乙。",
+      "D 乙的要求不延後至樓版勘驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 4 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1756",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1756,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市一件不涉及地下室開挖的改建工程依規則免辦鄰房現況鑑定。關於免辦後的行政文件，下列何者正確？",
+    "options": [
+      "免辦後無須提出任何替代文件",
+      "建方須以自行製作的鄰房照片報告替代",
+      "在原對應期限前送交監造方及承造人專任工程人員簽章的切結書",
+      "收到鄰房陳情後，再由住戶會簽免辦證明"
+    ],
+    "answer": 2,
+    "solution": "第4條將不涉及地下室開挖的改建列為免辦情形，但並未取消主管機關留存責任文件的要求。建方仍須在適用的原期限前，向都發局送交由監造方及承造人專任工程人員簽章負責的切結書。",
+    "explanation": "第4條將不涉及地下室開挖的改建列為免辦情形，但並未取消主管機關留存責任文件的要求。建方仍須在適用的原期限前，向都發局送交由監造方及承造人專任工程人員簽章負責的切結書。",
+    "optionExplanations": [
+      "A 免的是現況鑑定，不是行政文件。",
+      "B 照片報告不是本項規定的替代文件。",
+      "正確：C 正確，原期限和兩方指定人員的簽章均保留。",
+      "D 無須等待陳情，簽章者也非受影響住戶。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 4 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1757",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1757,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市受損疑義戶向都發局申請協調，只交申請書而缺建物所有權證明。依規則，都發局應如何處理？",
+    "options": [
+      "立即將工程列為已認定的損鄰案件",
+      "將申請書轉予法院、不做補正",
+      "通知三十日內補正，與提會審議同期限",
+      "通知十四日內補正，屆期仍不足則不受理"
+    ],
+    "answer": 3,
+    "solution": "第5條的初次協調程序要求提出申請書、建物所有權證明及都發局指定文件。缺少文件時應通知補正，給十四日；屆期未補或補正仍不全，不受理其申請。三十日是依第11條申請提委員會審議時的補正期間。",
+    "explanation": "第5條的初次協調程序要求提出申請書、建物所有權證明及都發局指定文件。缺少文件時應通知補正，給十四日；屆期未補或補正仍不全，不受理其申請。三十日是依第11條申請提委員會審議時的補正期間。",
+    "optionExplanations": [
+      "A 組成損鄰事件必須另有施工損害認定。",
+      "B 本規則明訂都發局的補正處理。",
+      "C 混淆初次協調與委員會審議。",
+      "正確：D 正確，文件欠缺不直接受理，也不立即跳到鑑定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 5 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1758",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1758,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市建方收到都發局通知辦理第6條所列的初步勘查。若問相對於接獲通知日的兩項完成期限，下列何者正確？",
+    "options": [
+      "初步公共安全三日；施工損害歸屬二十日",
+      "兩項皆十四日",
+      "初步公共安全二十日；施工損害歸屬三日",
+      "兩項皆三十日"
+    ],
+    "answer": 0,
+    "solution": "第6條以不同期限區分先處理的安全疑慮及後續損害歸屬。建方接獲通知後，三日內辦公共安全勘查及初步認定書，二十日內辦施工損害勘查及初步歸屬認定書，不能以較長的歸屬期限取代前者。",
+    "explanation": "第6條以不同期限區分先處理的安全疑慮及後續損害歸屬。建方接獲通知後，三日內辦公共安全勘查及初步認定書，二十日內辦施工損害勘查及初步歸屬認定書，不能以較長的歸屬期限取代前者。",
+    "optionExplanations": [
+      "正確：A 正確，兩者同以收到通知為起點，但期限不同。",
+      "B 十四日不是這兩份初步認定書的共通期限。",
+      "C 把兩種勘查的期限顛倒。",
+      "D 不可把鑑定報告的部分期限套到初步勘查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 6 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1759",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1759,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市建方已完成損害責任歸屬初步認定書，但草案僅由起造人簽名。依規則，正式送都發局備查前應如何補足？",
+    "options": [
+      "改由受損疑義戶簽章並直接送備查",
+      "監造方與承造人專任工程人員簽章，再由第三方專業公會複核",
+      "只需施工企業印章與建案銷售公司的用印",
+      "由第三方專業公會簽名即可，無須原專業人員簽章"
+    ],
+    "answer": 1,
+    "solution": "第6條把初步認定書的專業製作責任和再核對分開。書面先經監造方及承造人專任工程人員簽章，再交第三方專業公會複核後送都發局備查；起造人的簽名不能取代任一專業簽章或第三方複核。",
+    "explanation": "第6條把初步認定書的專業製作責任和再核對分開。書面先經監造方及承造人專任工程人員簽章，再交第三方專業公會複核後送都發局備查；起造人的簽名不能取代任一專業簽章或第三方複核。",
+    "optionExplanations": [
+      "A 受損疑義戶並非認定書的法定簽章人員。",
+      "正確：B 正確，原專業簽章和第三方複核缺一不可。",
+      "C 承造企業印章和銷售公司用印不符專業簽章要求。",
+      "D 第三方只負責另行複核，不能取代原負責人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 6 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1760",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1760,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "某臺北市工程的現況鑑定已納入疑義戶。初認非施工損害後，疑義戶依規定繳保證金申請責任歸屬鑑定，鑑定改認為施工造成。應如何處理？",
+    "options": [
+      "仍以初認為準，不列管",
+      "列管，但保證金充作全部鑑定費",
+      "列管，建方負擔鑑定費，鑑定機構無息退還保證金",
+      "列管，保證金退還建方且再加利息"
+    ],
+    "answer": 2,
+    "solution": "第8條第1項第1款區分初步不列管和後續責任歸屬鑑定的效果。本案後續改認為施工所致，都發局應列管，鑑定費由建方負擔，鑑定機構並須將保證金無息退還原繳的受損疑義戶。",
+    "explanation": "第8條第1項第1款區分初步不列管和後續責任歸屬鑑定的效果。本案後續改認為施工所致，都發局應列管，鑑定費由建方負擔，鑑定機構並須將保證金無息退還原繳的受損疑義戶。",
+    "optionExplanations": [
+      "A 把初認當作不受後續鑑定影響的最終決定。",
+      "B 抵充費用是鑑定仍非施工損害時的處理。",
+      "正確：C 正確，鑑定改認會改變列管和費用分配。",
+      "D 鑑定機構退款對象為疑義戶，且規定無息。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 8 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1761",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1761,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市建方的現況鑑定未納入受損疑義戶，沒有認定屬施工損害。都發局依第6條第1項通知後，依規則誰須辦理責任歸屬鑑定？",
+    "options": [
+      "受損疑義戶須在十四日內自行出資完成",
+      "都發局直接自行出具鑑定報告",
+      "監造方在原現況報告補列地址後即可免辦",
+      "建方在接獲通知起六十日內委鑑定機構辦理，費用由建方負擔"
+    ],
+    "answer": 3,
+    "solution": "第8條第1項第2款處理現況資料沒有涵蓋疑義戶，或未辦現況鑑定的情況。除非建方已認定施工損害而列管，建方仍須委託鑑定機構辦責任歸屬鑑定，六十日從接獲都發局通知起算，鑑定結果送都發局備查。",
+    "explanation": "第8條第1項第2款處理現況資料沒有涵蓋疑義戶，或未辦現況鑑定的情況。除非建方已認定施工損害而列管，建方仍須委託鑑定機構辦責任歸屬鑑定，六十日從接獲都發局通知起算，鑑定結果送都發局備查。",
+    "optionExplanations": [
+      "A 十四日涉及指定機構等程序，不是疑義戶出資完成。",
+      "B 都發局受理備查，不自行出具本案鑑定報告。",
+      "C 事後填列地址不等於完成責任歸屬鑑定。",
+      "正確：D 正確，建方負辦理和出資責任。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 8 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1762",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1762,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市某工程的鄰房已列管，雙方未能自行協議。若事件涉及兩件不同的建築工程，下一步委託損害鑑定應如何安排？",
+    "options": [
+      "應指定同一鑑定機構，費用由建方負擔",
+      "各工地各找一家，再由疑義戶支付兩份報告",
+      "不再鑑定，直接用先前工程的開工照片估價",
+      "只能由受損戶自行委託，建方不得在期限屆滿後選定"
+    ],
+    "answer": 0,
+    "solution": "第9條第1項第2款所問為已列管且初次自行協調未果的損害鑑定。建方通知受損戶十四日內指定，逾期由建方選；涉及二件以上工程時須指定同一家，使評估不因各案分委而缺乏共同基礎，費用由建方負擔。",
+    "explanation": "第9條第1項第2款所問為已列管且初次自行協調未果的損害鑑定。建方通知受損戶十四日內指定，逾期由建方選；涉及二件以上工程時須指定同一家，使評估不因各案分委而缺乏共同基礎，費用由建方負擔。",
+    "optionExplanations": [
+      "正確：A 正確，這個分支要求同一家並由建方出資。",
+      "B 分別委託且由戶方出資，兩處都與條文不符。",
+      "C 現況材料不取代本階段必要的損害鑑定。",
+      "D 受損戶沒有在限期內指定時，建方得逕選。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 9 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1763",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1763,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "兩戶受損的臺北市工程由都發局代協調兩次仍未達協議。兩戶各鑑估修復賠償12萬及18萬元，均未起訴且均有到會。建方擬依二戶以下提存規定陳報註銷，應如何提存？",
+    "options": [
+      "只把30萬元一次提存於建方名下",
+      "分別以兩戶名義無條件提存24萬、36萬元",
+      "分別提存12萬、18萬元即可",
+      "無條件提存總額60萬元，但只以賠償額較高的一戶名義提存"
+    ],
+    "answer": 1,
+    "solution": "第9條第1項第3款第1目就二戶以下案件設定提存額為各受損房屋鑑估修復賠償費用的兩倍，並以各受損戶名義無條件提存於法院。兩戶依序為12×2＝24與18×2＝36萬元；這是得陳報註銷，不等於自行核銷。",
+    "explanation": "第9條第1項第3款第1目就二戶以下案件設定提存額為各受損房屋鑑估修復賠償費用的兩倍，並以各受損戶名義無條件提存於法院。兩戶依序為12×2＝24與18×2＝36萬元；這是得陳報註銷，不等於自行核銷。",
+    "optionExplanations": [
+      "A 額度不足且對象不是各受損戶。",
+      "正確：B 正確，兩戶的金額及名義均分開對應。",
+      "C 一倍與此分支的兩倍不同。",
+      "D 雖總額符合，但只用一戶名義不合規。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 9 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1764",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1764,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市某件列管僅涉及已成立管委會公寓大廈的共用部分，未列管任何專有部分。若須按第9條計算戶數並辦提存，何者正確？",
+    "options": [
+      "每一區分所有權人算一戶，各自成為提存對象",
+      "一棟算一戶，但須向主委個人提存",
+      "共用部分視為一戶，並以公寓大廈管理委員會為提存對象",
+      "共用部分不計戶，因此無提存對象"
+    ],
+    "answer": 2,
+    "solution": "第9條通常以戶政門牌計算，但受損房屋只有公寓大廈共用部分列管時，法律將它視為一戶。提存對象為該大廈管理委員會；題目已明示已成立管委會，不適用得以全體區分所有權人為對象的例外。",
+    "explanation": "第9條通常以戶政門牌計算，但受損房屋只有公寓大廈共用部分列管時，法律將它視為一戶。提存對象為該大廈管理委員會；題目已明示已成立管委會，不適用得以全體區分所有權人為對象的例外。",
+    "optionExplanations": [
+      "A 將僅共用部分列管錯算成所有權人人數。",
+      "B 主委個人並非管理委員會本身。",
+      "正確：C 正確，戶數特例與提存對象分別符合規則。",
+      "D 條文明定視為一戶，並非計零。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 9 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1765",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1765,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市損鄰案件已經都發局代為協調兩次均不成立；九戶中已和解六戶，支付鑑定修復賠償額占總額四成。僅判斷第10條第一項申請提交委員會審議的門檻，下列何者正確？",
+    "options": [
+      "不得申請，因和解戶數剛好達三分之二",
+      "不得申請，因為至少要第三次代協調",
+      "不得申請，因為付款必須先達總額一半",
+      "仍可申請，因付款比率未達一半，且滿足協調次數及受損戶數"
+    ],
+    "answer": 3,
+    "solution": "第10條第1項累積要求兩次代協調未果、受損戶三戶以上，以及第三款兩種門檻至少一項未達。六除以九等於三分之二，戶數項已達，但支付四成小於一半，仍符合其一；題目不問第9條另一套註銷程序。",
+    "explanation": "第10條第1項累積要求兩次代協調未果、受損戶三戶以上，以及第三款兩種門檻至少一項未達。六除以九等於三分之二，戶數項已達，但支付四成小於一半，仍符合其一；題目不問第9條另一套註銷程序。",
+    "optionExplanations": [
+      "A 忽略第三款另一個未達的付款比率。",
+      "B 所需是兩次未果，不必再等一次。",
+      "C 付款未達半數反為第三款判斷途徑之一。",
+      "正確：D 正確，三項前提皆符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 10 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1766",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1766,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市受損戶正式申請把案件提送建築爭議評審委員會審議，資料欠缺都發局代為協調程序的委員初審意見。補正規則何者正確？",
+    "options": [
+      "都發局通知三十日內補正；屆期不全不受理",
+      "補正十四日，因一切損鄰文件均採十四日",
+      "先交評審委員會決議，再取得初審意見",
+      "初審意見不是必要資料，惟需自行附法院判決"
+    ],
+    "answer": 0,
+    "solution": "此題已在第11條申請提送委員會審議的階段，不是第5條初次協調申請。其應備資料包括代為協調程序委員初審意見，資料不全由都發局通知三十日內補正，期滿未補正或補正不全便不受理。",
+    "explanation": "此題已在第11條申請提送委員會審議的階段，不是第5條初次協調申請。其應備資料包括代為協調程序委員初審意見，資料不全由都發局通知三十日內補正，期滿未補正或補正不全便不受理。",
+    "optionExplanations": [
+      "正確：A 正確，程序階段及缺件效果均符合。",
+      "B 十四日是第5條初次協調補正期限，不能混用。",
+      "C 初審意見先列為申請資料，而非審議後才補。",
+      "D 法院判決不替代規定中的初審意見。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 11 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1767",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1767,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市建築爭議事件評審委員會共十三名委員，八人親自出席，其中五人投同意。若只判斷本規則所定的出席與同意數，結果為何？",
+    "options": [
+      "不能開會，親自出席須至少九人",
+      "可以開會，且五票達成決議門檻",
+      "可以開會，但決議須全體委員至少七票",
+      "不能開會，半數必須由到場以外委員書面同意"
+    ],
+    "answer": 1,
+    "solution": "第12條前段先以全體委員判斷親自出席數，過十三人半數至少七人；再以上會八人為同意門檻的分母，過半至少五票。故八人到場且五人同意，兩道門檻皆符合，不能把出席與議決的分母混用。",
+    "explanation": "第12條前段先以全體委員判斷親自出席數，過十三人半數至少七人；再以上會八人為同意門檻的分母，過半至少五票。故八人到場且五人同意，兩道門檻皆符合，不能把出席與議決的分母混用。",
+    "optionExplanations": [
+      "A 誤把開會門檻提高。",
+      "正確：B 正確，八人大於六點五且五票大於四。",
+      "C 決議門檻分母是出席委員，不是全體。",
+      "D 到場以外的書面同意不取代親自出席的人數要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 12 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1768",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1768,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "在臺北市損鄰案件評審開會前，都發局認為先前的鑑定資料不完整。依規則，何種補充程序可以採行？",
+    "options": [
+      "必須等審議作成最終決議，才可委託再看現場",
+      "由其中一方自己改寫鑑定；都發局只能將修改稿列為定稿",
+      "都發局得通知鑑定機構於開會前再赴現場複勘，補充報告併案提會",
+      "委員會在討論前必須先以全體三分之二同意，始得複勘"
+    ],
+    "answer": 2,
+    "solution": "第12條提供會前補充鑑定資料的職權。都發局在認為必要時得通知鑑定機構於開會前再赴現場複勘，將補充報告與原案一起提會，使評審是在看到補充資料之後進行，並非永遠只能用第一次報告。",
+    "explanation": "第12條提供會前補充鑑定資料的職權。都發局在認為必要時得通知鑑定機構於開會前再赴現場複勘，將補充報告與原案一起提會，使評審是在看到補充資料之後進行，並非永遠只能用第一次報告。",
+    "optionExplanations": [
+      "A 規則明定可以在開會前補充。",
+      "B 當事人自行改寫不是鑑定機構出具的補充報告。",
+      "正確：C 正確，權責機關、執行者、時點及用途均準確。",
+      "D 未設須先取得全體三分之二同意的前提。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 12 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1769",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1769,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市一件一般工法工程已逾申報屋頂版勘驗日，某疑義戶此時才第一次依規則申請協調。何者最符合第13條？",
+    "options": [
+      "逾期後全條規則不適用，連文件審查也無依據",
+      "仍完整適用初判、責任歸屬鑑定、列管後協調各程序",
+      "只能適用受損戶鑑定費提存規定",
+      "僅保留條文明列的申請、初步安全認定及其處置等規定，其餘循法律途徑"
+    ],
+    "answer": 3,
+    "solution": "第13條針對晚於屋頂版勘驗日才提出的申請，保留第5條、第6條第1項第1款與第2項及第7條，不包括第6條第1項第2款的歸屬初認分支；不是完全排除協助，也不能進入全套列管協調。逆打工法改以最後一次樓版勘驗日為準。",
+    "explanation": "第13條針對晚於屋頂版勘驗日才提出的申請，保留第5條、第6條第1項第1款與第2項及第7條，不包括第6條第1項第2款的歸屬初認分支；不是完全排除協助，也不能進入全套列管協調。逆打工法改以最後一次樓版勘驗日為準。",
+    "optionExplanations": [
+      "A 仍有第5條申請及文件審查。",
+      "B 保留範圍不含第6條的損害歸屬初認。",
+      "C 第9條提存並未列為保留條文。",
+      "正確：D 正確，明確區分保留程序和自行依法解決的其餘部分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 13 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1770",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1770,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "一個臺北市建築師公會具備鑑定業務章程，符合資格的鑑定人共三十九人，打算取得規則所定鑑定機構核可。何者正確？",
+    "options": [
+      "人數不足；符合資格後，仍須評審委員會審查通過及都發局核可，核可最長三年",
+      "章程合格即能辦理，不須將鑑定人數補至四十",
+      "只要住戶和建方都同意，即可不經都發局核可",
+      "須補到四十人，但每次核可最長五年"
+    ],
+    "answer": 0,
+    "solution": "第14條同時要求機構具指定組織資格、鑑定人達四十人以上，以及在都發局核可前經評審委員會審查通過。三十九人不符下限；滿足人數並不直接取得資格，依法核可後效期不得超過三年。",
+    "explanation": "第14條同時要求機構具指定組織資格、鑑定人達四十人以上，以及在都發局核可前經評審委員會審查通過。三十九人不符下限；滿足人數並不直接取得資格，依法核可後效期不得超過三年。",
+    "optionExplanations": [
+      "正確：A 正確，人數、兩階段核准及效期都符合。",
+      "B 章程有鑑定業務不免除四十人的門檻。",
+      "C 兩造同意不能代替行政核可。",
+      "D 核可效期最長三年，並非五年。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 14 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1771",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1771,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市經核可機構完成鄰房鑑定，承辦鑑定人另外提交補充文件。關於報告及補充文件的對外名義，何者正確？",
+    "options": [
+      "原報告用機構，補充文件用鑑定人個人",
+      "報告及鑑定人補充的相關文件均以鑑定機構名義出具",
+      "兩者均以建方名義出具",
+      "兩份文件須改由都發局出具，因已辦核可"
+    ],
+    "answer": 1,
+    "solution": "第14條區別個別鑑定人的專業資格與文件代表的組織。鑑定報告及該人補充的相關文件，兩者都須由鑑定機構具名出具；這不否定報告應按第16條載明專業人員並簽章，但不讓個人取代對外出具的機構身分。",
+    "explanation": "第14條區別個別鑑定人的專業資格與文件代表的組織。鑑定報告及該人補充的相關文件，兩者都須由鑑定機構具名出具；這不否定報告應按第16條載明專業人員並簽章，但不讓個人取代對外出具的機構身分。",
+    "optionExplanations": [
+      "A 補充文件同受機構名義要求。",
+      "正確：B 正確，主報告和補充均以機構名義。",
+      "C 建方不是受核可鑑定機構。",
+      "D 都發局管理核可，並非代出報告。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 14 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1772",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1772,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "在臺北市已列管案件中，鑑定機構辦的是「損害鑑定」。經法定通知及都發局代通知，受損戶仍不配合。何者正確？",
+    "options": [
+      "鑑定機構應假定沒有任何損害並填零元",
+      "都發局應逕行代替鑑定機構定出賠償額",
+      "鑑定機構應出具鑑定會勘過程報告書，建方得據以陳報註銷列管",
+      "立即視同雙方成立民事和解，不必做書面紀錄"
+    ],
+    "answer": 2,
+    "solution": "依第15條第3項，當程序已是損害鑑定且仍無法配合時，不能對看不到的損害逕定金額。鑑定機構應製作會勘過程報告書，建方得向都發局陳報註銷列管，爭議留由雙方循法律途徑，不是視為賠償已定。",
+    "explanation": "依第15條第3項，當程序已是損害鑑定且仍無法配合時，不能對看不到的損害逕定金額。鑑定機構應製作會勘過程報告書，建方得向都發局陳報註銷列管，爭議留由雙方循法律途徑，不是視為賠償已定。",
+    "optionExplanations": [
+      "A 不能從未勘查直接推出損害為零。",
+      "B 都發局代通知不等於代辦損害金額鑑定。",
+      "正確：C 正確，程序記錄供陳報，不替代實體結論。",
+      "D 終結行政列管途徑並非民事和解。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 15 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1773",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1773,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "某臺北市鑑定機構受理責任歸屬鑑定。案情複雜，確認三十日內無法完成報告。下列關於期限何者正確？",
+    "options": [
+      "須自建照核發日算三十日，逾期不能延長",
+      "先由建方在委託單寫延長，即可更動期限",
+      "得直接改採六十日，只需在報告註記",
+      "以受理鑑定之日為起點，機構可因案情複雜向都發局申請延長"
+    ],
+    "answer": 3,
+    "solution": "第16條以鑑定機構受理申請之日起三十日為責任歸屬鑑定及損害鑑定的報告完成期限；案情重大、複雜或戶數眾多，可向都發局申請延長。題目有法定理由，但不是機構自行通知就必然延長。",
+    "explanation": "第16條以鑑定機構受理申請之日起三十日為責任歸屬鑑定及損害鑑定的報告完成期限；案情重大、複雜或戶數眾多，可向都發局申請延長。題目有法定理由，但不是機構自行通知就必然延長。",
+    "optionExplanations": [
+      "A 起日不是建照核發，條文也有延長機制。",
+      "B 建方的委託單不是向都發局申請。",
+      "C 沒有自動加為六十日的規定。",
+      "正確：D 正確，起算點及申請延長對象均符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 16 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1774",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1774,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市鑑定機構完成的是「損害鑑定」，報告僅有損傷照片和一個合計金額。何者能補足本類報告特有的估價與結論內容？",
+    "options": [
+      "列損害項目及數量、修復鑑估項目數量單價費用，並提出修復建議",
+      "只加建築執照編號和收款期限",
+      "只附其他工程報價，以典型案總額替代本案項目明細",
+      "只增鑑定人證照，無須補修復內容"
+    ],
+    "answer": 0,
+    "solution": "依第16條，損害鑑定在一般鑑定項目之外，要列出損害項目及數量、其修復鑑估的項目數量單價及費用，結論並要有修復建議。題目問的是此種類型加列的部分，少了明細便難以檢查總費用如何得出。",
+    "explanation": "依第16條，損害鑑定在一般鑑定項目之外，要列出損害項目及數量、其修復鑑估的項目數量單價及費用，結論並要有修復建議。題目問的是此種類型加列的部分，少了明細便難以檢查總費用如何得出。",
+    "optionExplanations": [
+      "正確：A 正確，補列了損害項目、費用推導與修復建議。",
+      "B 許可編號及付款日均不補足損害與估價明細。",
+      "C 他案價格不能代替本案的明細項目及數量。",
+      "D 證照是一般項目，不能取代損害鑑定的加列內容。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 16 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1775",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1775,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市損害鑑定已有資料顯示，同一鄰屋損害可歸責於兩個施工中的建築工地。依規則，報告如何處理責任分配？",
+    "options": [
+      "只登載兩工地名稱，不可記錄比例",
+      "分析並建議各工地負擔比例，供協調參考",
+      "直接假設各負擔一半，不能依結果調整",
+      "只通知較早開工的一案，另一案完全免列"
+    ],
+    "answer": 1,
+    "solution": "第16條就可歸責於兩個以上施工中工地的案件，要求鑑定報告分析建議各工地負擔責任比例，作為協調的依據。它不是單純列名或按工地數平均分配，也不把鑑定報告當作終局司法判決。",
+    "explanation": "第16條就可歸責於兩個以上施工中工地的案件，要求鑑定報告分析建議各工地負擔責任比例，作為協調的依據。它不是單純列名或按工地數平均分配，也不把鑑定報告當作終局司法判決。",
+    "optionExplanations": [
+      "A 只列名不符合建議比例的要求。",
+      "正確：B 正確，按鑑定分析各案關係，再供協調使用。",
+      "C 條文不允許以固定均分取代分析。",
+      "D 開工先後不是刪除其他責任工地的法定依據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 16 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1776",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1776,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "某臺北市住戶收到責任歸屬鑑定報告，有書面異議想提出。下列哪一組時限和通知對象符合規則？",
+    "options": [
+      "七日內向法院口頭異議，鑑定機構無須回覆",
+      "三十日內只通知都發局，鑑定機構等都發局下令",
+      "十四日內以書面向鑑定機構提出並通知都發局；鑑定機構在書面送達後十日內回覆並通知都發局",
+      "十日內只向建方異議，由建方十四日內口頭解釋"
+    ],
+    "answer": 2,
+    "solution": "第17條設兩段不同時間。對報告有疑義者自收到報告或通知起十四日內，以書面向鑑定機構提出並通知都發局；機構自書面送達後十日內澄清回復異議人，也要通知都發局。不是由建方或法院代為回覆。",
+    "explanation": "第17條設兩段不同時間。對報告有疑義者自收到報告或通知起十四日內，以書面向鑑定機構提出並通知都發局；機構自書面送達後十日內澄清回復異議人，也要通知都發局。不是由建方或法院代為回覆。",
+    "optionExplanations": [
+      "A 異議採書面向機構，不是七日內向法院口頭提出。",
+      "B 都發局要被通知，但不能跳過鑑定機構。",
+      "正確：C 正確，異議期及機構澄清期各自起算。",
+      "D 期限與兩方的對象均顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 17 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1777",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1777,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市鑑定機構安排一名鑑定人出具報告，該人打算只看助理傳回的現勘資料，不到現場。何者正確？",
+    "options": [
+      "只要助理持一般建築工地證，就可完全代理",
+      "雙方書面同意即可由建方代理全部鑑定",
+      "鑑定人事後補簽即符合親赴現場要求",
+      "機構須要求鑑定人親赴現場鑑定，不得委託他人代執行"
+    ],
+    "answer": 3,
+    "solution": "第18條要求機構確保鑑定人自己到現場進行鑑定，不得託人代理這項工作。助理協助傳送資料或當事人同意，均不改變親自執行義務；只留署名而沒有親赴現場，不能用補簽充作履行。",
+    "explanation": "第18條要求機構確保鑑定人自己到現場進行鑑定，不得託人代理這項工作。助理協助傳送資料或當事人同意，均不改變親自執行義務；只留署名而沒有親赴現場，不能用補簽充作履行。",
+    "optionExplanations": [
+      "A 工地證不改變規則對鑑定人的親赴要求。",
+      "B 建方是當事人一方，不因雙方同意就可代理鑑定人。",
+      "C 簽名紀錄不等於親赴現場鑑定。",
+      "正確：D 正確，親自到場及不得代理皆為第18條要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 18 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1778",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1778,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市領有合法證明的受損房屋，經鑑定需拆除，並已依規則審議核准新建或改建。何者最能正確區分原建築規模和新申請時的安全法令？",
+    "options": [
+      "原建蔽率及容積等得按該條辦理，但防火避難、結構耐震及消防仍適用新申請時法令",
+      "既獲核准，全面適用原建年代的法令",
+      "原有規模和現行安全要求只能擇一，不可同時採用",
+      "全面適用現行規模限制，但可沿用原消防法令"
+    ],
+    "answer": 0,
+    "solution": "第19條就合法受損房屋在法定審議核准後的新建或改建，容許依原建蔽率、容積率或總樓地板面積及建築高度辦理；防火避難、結構計算、耐震設計及消防設備則須以申請時法令為準。不能把保留原規模推成全案沿用舊法。",
+    "explanation": "第19條就合法受損房屋在法定審議核准後的新建或改建，容許依原建蔽率、容積率或總樓地板面積及建築高度辦理；防火避難、結構計算、耐震設計及消防設備則須以申請時法令為準。不能把保留原規模推成全案沿用舊法。",
+    "optionExplanations": [
+      "正確：A 正確，按原規模的制度不排除新申請時法定安全要求。",
+      "B 安全項目明定依申請新建或改建時法令。",
+      "C 同時適用原規模與現行安全規範並不矛盾。",
+      "D 顛倒原規模待遇與消防法令適用時點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 19 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1779",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1779,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市受損戶已收到市政府依損鄰規則核准新建的處分。若從送達日起滿三個月仍未委託開業建築師提出申請，下列何者正確？",
+    "options": [
+      "處分持續有效，期限只影響鑑定費補助",
+      "該核准處分失效，且不得再依本條所列規定申請同類核准",
+      "必須先由都發局通知三十日補正，處分才有失效可能",
+      "只要已口頭委託，送達日起可另計三個月"
+    ],
+    "answer": 1,
+    "solution": "第19條第4項以市政府核准處分到達日為起算點，要求受損戶三個月內委託開業建築師提出申請，而非僅有委託意向。逾期不申請，核准處分失效，且不得再依該條前列規定申請核准；不能推出一切其他法定途徑均消滅。",
+    "explanation": "第19條第4項以市政府核准處分到達日為起算點，要求受損戶三個月內委託開業建築師提出申請，而非僅有委託意向。逾期不申請，核准處分失效，且不得再依該條前列規定申請核准；不能推出一切其他法定途徑均消滅。",
+    "optionExplanations": [
+      "A 是對核准處分效力的期限，不是補助申請期限。",
+      "正確：B 正確，效果限於本條程序，不擴張到所有途徑。",
+      "C 第19條沒有再以三十日補正作為失效前提。",
+      "D 口頭委託不等於期限內提出申請。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 19 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1780",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1780,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市將通知寄給已提出陳情的受損疑義戶。其建物登記地址與陳情書所載地址不同，依第20條，何者是此身分適用的送達處所？",
+    "options": [
+      "一概使用建物登記謄本地址",
+      "一概只寄案發工地地址",
+      "以陳情書所載地址或會勘時登錄地址為準",
+      "改寄建方委任的律師事務所即可"
+    ],
+    "answer": 2,
+    "solution": "第20條按被通知身分區分送達地址。一般鄰房所有權人的地址以建物登記登載資料為原則，未辦登記由都發局查得資料為準；已是受損疑義戶或受損戶時，依陳情書記載或會勘時登錄的地址，不能把一般原則一律套用。",
+    "explanation": "第20條按被通知身分區分送達地址。一般鄰房所有權人的地址以建物登記登載資料為原則，未辦登記由都發局查得資料為準；已是受損疑義戶或受損戶時，依陳情書記載或會勘時登錄的地址，不能把一般原則一律套用。",
+    "optionExplanations": [
+      "A 這是一般鄰房所有權人原則，非本題疑義戶的特別規定。",
+      "B 工地的位置不是特定戶的送達地址。",
+      "正確：C 正確，符合法定可採地址來源。",
+      "D 建方的代理地址非受損疑義戶送達處所。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 20 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1781",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1781,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築施工損鄰爭議處理",
+    "question": "臺北市某僅領拆除執照之工程，原建築物結構體深度為6公尺。相鄰房屋基地範圍境界線到該結構體邊界線的水平最短距離為22公尺。依規則第21條，就所給距離何者正確？",
+    "options": [
+      "適用，因應用兩棟房屋的中心點量測",
+      "適用，因只要兩基地相鄰就一定涵蓋",
+      "適用，因須超過結構體深度五倍才排除",
+      "不適用，因正確的兩條界線距離超過結構體深度三倍"
+    ],
+    "answer": 3,
+    "solution": "第21條對僅有拆除執照者，用鄰房基地範圍境界線至拆除工程建築物結構體邊界線的水平最短距離，與該結構體深度三倍比較。三倍為18公尺，22公尺明確更遠，因此不適用本規則；不等於對任何民事責任作出實體認定。",
+    "explanation": "第21條對僅有拆除執照者，用鄰房基地範圍境界線至拆除工程建築物結構體邊界線的水平最短距離，與該結構體深度三倍比較。三倍為18公尺，22公尺明確更遠，因此不適用本規則；不等於對任何民事責任作出實體認定。",
+    "optionExplanations": [
+      "A 測量線不是兩房屋中心點。",
+      "B 相鄰的事實不排除規則的距離檢查。",
+      "C 法定比較倍數為三倍而非五倍。",
+      "正確：D 正確，22公尺超過6×3公尺。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "臺北市建築施工損鄰事件爭議處理規則第 21 條（112/12/08 現行版本）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL030522"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1499",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1499,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵的榫口穿越尺寸",
+    "question": "試作一片格柵，平行承載條中心從基準列起依序在座標 0、30、60、90、120 mm，各寬 5 mm。新開口沿這個坐標的範圍為 35 到 95 mm，並沿另一方向貫穿條的中段。只問開口會碰到幾根主條？",
+    "options": [
+      "1 根",
+      "2 根",
+      "3 根",
+      "4 根"
+    ],
+    "answer": 1,
+    "solution": "條材的半寬為 2.5 mm，座標 30 mm 的條最外到 32.5 mm，未進到開口。中線為 60 與 90 mm 的兩條都在 35 到 95 mm 的切除範圍，120 那條則不在內。依實際交集判斷，不只用開口寬度除以節距。",
+    "explanation": "條材的半寬為 2.5 mm，座標 30 mm 的條最外到 32.5 mm，未進到開口。中線為 60 與 90 mm 的兩條都在 35 到 95 mm 的切除範圍，120 那條則不在內。依實際交集判斷，不只用開口寬度除以節距。",
+    "optionExplanations": [
+      "僅保留一條會漏算 90 mm 或 60 mm 處的交集。",
+      "正確：用中心位置與半寬核對，兩條都會被切到。",
+      "30 mm 處主條仍有 2.5 mm 間隙至開口起點。",
+      "可見範圍只含兩個主條位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NAAMM：格柵跨向、承載扁鋼與橫連條定義（2017 版技術背景）",
+        "url": "https://ikg.com/wp-content/uploads/2019/09/NAAMM-Metal-Bar-Grating-Manual-531.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1500",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1500,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵承載條的節距",
+    "question": "教室格柵的承載條中心距 32 mm，條厚 5 mm，橫連條間距 100 mm。只看兩根相鄰承載扁鋼平面間的理論淨距，為多少？",
+    "options": [
+      "27 mm",
+      "32 mm",
+      "37 mm",
+      "95 mm"
+    ],
+    "answer": 0,
+    "solution": "中心至中心距離須扣除相鄰兩條各一半的厚度；兩條厚度相同時總共扣 5 mm，理論淨距 32－5＝27 mm。橫連條間距沿另一方向，並不是此題的相鄰承載條淨距。",
+    "explanation": "中心至中心距離須扣除相鄰兩條各一半的厚度；兩條厚度相同時總共扣 5 mm，理論淨距 32－5＝27 mm。橫連條間距沿另一方向，並不是此題的相鄰承載條淨距。",
+    "optionExplanations": [
+      "正確：扣掉兩側共一根厚度。",
+      "只是中心節距。",
+      "將條厚加到中心距，方向算反。",
+      "用另一方向的橫連條節距。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Grating Pacific：鋼格柵的均布、集中荷載與跨距資料",
+        "url": "https://gratingpacific.com/product_spacing/steel-bar-grating/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1501",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1501,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵的跨距定義",
+    "question": "梯間檢修平台試裝格柵，量到面板外框沿承載條全長 1,240 mm。兩端有效落座長度各 40 mm。某教學用產品表明確以承座內緣之間的淨跨距分類。應讀哪個跨度？",
+    "options": [
+      "1,200 mm",
+      "1,240 mm",
+      "1,320 mm",
+      "1,160 mm"
+    ],
+    "answer": 3,
+    "solution": "依表的定義，應以支承內側邊緣之間的距離代入。面板總長包括左右各 40 mm 的落座長，扣掉 80 mm 後餘 1,160 mm。不可把有落座的面板外框尺寸直接當自由跨距。",
+    "explanation": "依表的定義，應以支承內側邊緣之間的距離代入。面板總長包括左右各 40 mm 的落座長，扣掉 80 mm 後餘 1,160 mm。不可把有落座的面板外框尺寸直接當自由跨距。",
+    "optionExplanations": [
+      "只扣一端落座。",
+      "仍是格柵的全長。",
+      "錯把落座長加到外框。",
+      "正確：左右落座都扣除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Grating Pacific：鋼格柵的均布、集中荷載與跨距資料",
+        "url": "https://gratingpacific.com/product_spacing/steel-bar-grating/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1502",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1502,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵點載的支承條數",
+    "question": "題定檢修格柵的橫向分載只由接觸面確實壓到的主承載條平均承擔。某力 2.4 kN 透過一個寬足印壓到三條承載條；相同力若換窄足印只壓兩條，每條增量多少？",
+    "options": [
+      "0.08 kN",
+      "0.20 kN",
+      "0.40 kN",
+      "0.80 kN"
+    ],
+    "answer": 2,
+    "solution": "依題定等分模型，第一種是 2.4/3＝0.8 kN 每條；第二種是 2.4/2＝1.2 kN 每條。窄足印每條平均多 0.40 kN。這個比較使用題定分載模型，不代表實際格柵承載條必然均分。",
+    "explanation": "依題定等分模型，第一種是 2.4/3＝0.8 kN 每條；第二種是 2.4/2＝1.2 kN 每條。窄足印每條平均多 0.40 kN。這個比較使用題定分載模型，不代表實際格柵承載條必然均分。",
+    "optionExplanations": [
+      "將位數和分配差量錯換。",
+      "所得差量又多除二。",
+      "正確：先求兩種配置的每條份額，再取差。",
+      "是寬足印架構的每條反力而非兩者差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NAAMM：金屬格柵設計與重型格柵技術手冊",
+        "url": "https://naamm.org/divisions/mbg/publications/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1503",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1503,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵面載的內外條",
+    "question": "理想平台格柵用均布壓力 4 kN/m²、承載條節距 30 mm。題定面板邊界剛好通過最外承載條中線，最外條只負責一側半個節距；內條負責左右兩側合計一個節距。只比較沿跨向線荷重，邊條和內條依序為何？",
+    "options": [
+      "0.06、0.24 kN/m",
+      "0.06、0.12 kN/m",
+      "0.12、0.06 kN/m",
+      "0.12、0.12 kN/m"
+    ],
+    "answer": 1,
+    "solution": "拋開橫向重分配時，均布壓力乘各自負責寬度可得線荷重。邊條拿到 0.015 m 的半節距，線荷重 4×0.015＝0.06 kN/m；內條一節距合計 0.030 m，得 0.12 kN/m。",
+    "explanation": "拋開橫向重分配時，均布壓力乘各自負責寬度可得線荷重。邊條拿到 0.015 m 的半節距，線荷重 4×0.015＝0.06 kN/m；內條一節距合計 0.030 m，得 0.12 kN/m。",
+    "optionExplanations": [
+      "內條的兩個半節距合起來不是兩個整節距。",
+      "正確：壓力依邊與內各自的分攤寬度換算。",
+      "邊條和內條的受載分攤寬度順序用反了。",
+      "把邊條當作也有完整兩側受載。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Grating Pacific：鋼格柵的均布、集中荷載與跨距資料",
+        "url": "https://gratingpacific.com/product_spacing/steel-bar-grating/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1504",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1504,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵的邊框傳承",
+    "question": "格柵某道封邊只以小段固定，用以束住未切斷的外緣主條；新改圖把數條主承載條切斷，想讓同一道封邊把力送到兩端完整的相鄰條。何項評估合理？",
+    "options": [
+      "需要把封邊、接合和相鄰可承載件當成新力路校核",
+      "所有封邊天然與承載條等強，無需核對",
+      "切斷後原承載條的荷載不再存在",
+      "原封邊能收口，所以必能替斷條分配任意荷載"
+    ],
+    "answer": 0,
+    "solution": "收口固定和承擔開孔後的重力轉移不是同一結構角色。當主條中斷時，應辨認是否有封邊、接頭及鄰條可承接並把力續傳到支承。既有封邊僅作外緣整理的資料，不能直接用來認列此項新增路徑。",
+    "explanation": "收口固定和承擔開孔後的重力轉移不是同一結構角色。當主條中斷時，應辨認是否有封邊、接頭及鄰條可承接並把力續傳到支承。既有封邊僅作外緣整理的資料，不能直接用來認列此項新增路徑。",
+    "optionExplanations": [
+      "正確：把新轉接路徑的各環節逐一確認。",
+      "封邊尺寸和接合方式可能不同。",
+      "原上方荷載仍會作用，需要另外的去處。",
+      "外緣整齊不證明它可承新增的結構荷載。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Grating Pacific：金屬格柵封邊與傳力型封邊技術",
+        "url": "https://gratingpacific.com/product/aluminum-bar-grating-grouped/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1505",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1505,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵的端點固定",
+    "question": "兩片格柵跨距和承載扁鋼相同。甲在兩端只壓在連續座梁上；乙另外用夾件防止預期工況上抬。若模型要算端部彎矩條件，哪項最合理？",
+    "options": [
+      "兩片格柵的端部必有同樣的三維反力和轉角",
+      "乙有防抬夾件即證明端點完全固定轉動",
+      "防抬證據不能取代轉動剛度；另查端部彎矩傳遞及實際約束",
+      "只要接觸便同時承拉、承壓及固定"
+    ],
+    "answer": 2,
+    "solution": "防抬夾件可能只限制某一方向的相對位移，並未證明可像固定端一樣限制轉動並傳遞彎矩。端部模型須對應夾件和支承的可動方向、轉角剛度與力路，而非按「有固定件」一概等同。",
+    "explanation": "防抬夾件可能只限制某一方向的相對位移，並未證明可像固定端一樣限制轉動並傳遞彎矩。端部模型須對應夾件和支承的可動方向、轉角剛度與力路，而非按「有固定件」一概等同。",
+    "optionExplanations": [
+      "乙確有另外的固定條件，不能推定所有分量相同。",
+      "垂直防抬與抗轉是不同的拘束能力。",
+      "正確：應按實際接合分辨防抬及彎矩傳遞。",
+      "接觸本身通常不能因此認列抗拉。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NAAMM MBG 531-24：金屬格柵承載條與施工技術",
+        "url": "https://naamm.org/publications/metal-bar-grating-manual/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1506",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1506,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵的型錄比較",
+    "question": "相同腳踏平台有兩份格柵表。甲值標為寬度每公尺下均布荷載，乙值標為跨中單點荷載，產品跨距相同。只比較兩個數字大小可否直接排序承載？",
+    "options": [
+      "可以，只要表列厚度相同",
+      "不可比較任何載重，即便表格條件後來統一",
+      "可以，都是荷載數字",
+      "不可，載入方式及單位基準不同，需換到同一工況和判準"
+    ],
+    "answer": 3,
+    "solution": "均布和集中荷載沿構件跨度的分布、彎矩及撓度影響不同，表中物理量也可能有不同基準。應先核對同載入工況、支承及評定方法再比較，而不是只讀同跨度欄中的兩個純數字。",
+    "explanation": "均布和集中荷載沿構件跨度的分布、彎矩及撓度影響不同，表中物理量也可能有不同基準。應先核對同載入工況、支承及評定方法再比較，而不是只讀同跨度欄中的兩個純數字。",
+    "optionExplanations": [
+      "厚度是截面參數之一，不能消除載入方式差。",
+      "若已有效統一條件和判準，就可比較。",
+      "同是荷載概念不等於施力方式與基準相同。",
+      "正確：條件及單位相符後才能作公平比較。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Grating Pacific：鋼格柵的均布、集中荷載與跨距資料",
+        "url": "https://gratingpacific.com/product_spacing/steel-bar-grating/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1507",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1507,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵的落座缺口",
+    "question": "某一承載條端部本來有 35 mm 有效落座，但孔邊加工後最外 12 mm 位於實體支承以外，且有 5 mm 因端部缺齒無法接觸；兩段不重疊。實際仍能承壓的線長是多少？",
+    "options": [
+      "18 mm",
+      "23 mm",
+      "30 mm",
+      "52 mm"
+    ],
+    "answer": 0,
+    "solution": "依題定的接觸線計，35 mm 內有兩段互不重疊的無效範圍，應同時扣除 12 與 5 mm，餘 18 mm。這是幾何接觸長度的核對，並不自行證成其局部承壓能力符合實際要求。",
+    "explanation": "依題定的接觸線計，35 mm 內有兩段互不重疊的無效範圍，應同時扣除 12 與 5 mm，餘 18 mm。這是幾何接觸長度的核對，並不自行證成其局部承壓能力符合實際要求。",
+    "optionExplanations": [
+      "正確：從名義落座扣兩種不同的無效段。",
+      "只扣掉落在支承外的 12 mm。",
+      "只扣端齒缺損，忽略部分未落在支承上。",
+      "無效段應扣而非增加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NAAMM MBG 531-24：金屬格柵承載條與施工技術",
+        "url": "https://naamm.org/publications/metal-bar-grating-manual/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1508",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1508,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵的荷重尖峰轉移",
+    "question": "一道拆邊孔讓三根主承載條終止。題定三根在斷點應轉出的竪向反力分別為 0.5、0.7、0.9 kN，由一片橫向封邊送到左右兩根剩餘條。右側量得已承 0.8 kN，忽略其他路徑。左側應承多少？",
+    "options": [
+      "2.1 kN",
+      "2.9 kN",
+      "0.8 kN",
+      "1.3 kN"
+    ],
+    "answer": 3,
+    "solution": "三根切斷扁鋼傳給橫封邊的合計為 2.1 kN。若唯一出路是左右兩根鄰條，扣已知右側 0.8 kN，左側需 1.3 kN。這是指定部件自由體平衡，不表示左接點或封邊已滿足承載要求。",
+    "explanation": "三根切斷扁鋼傳給橫封邊的合計為 2.1 kN。若唯一出路是左右兩根鄰條，扣已知右側 0.8 kN，左側需 1.3 kN。這是指定部件自由體平衡，不表示左接點或封邊已滿足承載要求。",
+    "optionExplanations": [
+      "此為左右合計，不是左側份額。",
+      "把右側力加在總轉入荷載上會重複計算。",
+      "這是右側已知資料。",
+      "正確：先合成三條轉入力，再扣右側出口。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Grating Pacific：金屬格柵封邊與傳力型封邊技術",
+        "url": "https://gratingpacific.com/product/aluminum-bar-grating-grouped/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1509",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1509,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵的相鄰面板分工",
+    "question": "兩片可移除格柵共用同一底梁、並排有一道接縫。面板上裝設設備腳後，計算欲假設跨縫兩片始終以連續板分攤點載。需先核對何項構造？",
+    "options": [
+      "同一底梁出現在圖上，等同上面兩片連續",
+      "跨接縫是否有與預期分載機制對應的實體連接，而非只共用支承",
+      "每片格柵顏色是否相同",
+      "兩片外寬相等即可確定彼此分力"
+    ],
+    "answer": 1,
+    "solution": "兩片面板共用底梁可以各自把荷載送入梁，不能反推梁頂兩片跨縫有相對拘束。若計算要把點載經面板接縫轉到鄰片，必須另辨認跨縫聯結與實際剛度，避免將可拆接縫當整塊連續板。",
+    "explanation": "兩片面板共用底梁可以各自把荷載送入梁，不能反推梁頂兩片跨縫有相對拘束。若計算要把點載經面板接縫轉到鄰片，必須另辨認跨縫聯結與實際剛度，避免將可拆接縫當整塊連續板。",
+    "optionExplanations": [
+      "共用承座不表示上方接縫有連續傳力。",
+      "正確：認列跨縫行為前，先核實配合實物。",
+      "色澤不給接縫的相對變形條件。",
+      "外寬與跨縫力流並不等價。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NAAMM MBG 531-24：金屬格柵承載條與施工技術",
+        "url": "https://naamm.org/publications/metal-bar-grating-manual/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1510",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1510,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵的加強條接合有效性",
+    "question": "改圖在原承載條下方增加一根同向加強條，與原承載條間距 10 mm，沿線沒有實體連接，只有兩端各自落在同座梁上。若計算擬採兩條構成一個共同截面，何項合理？",
+    "options": [
+      "兩條各自搭上底梁就能保證彼此沒有任何變形",
+      "因兩條同向即能作完全共同彎曲",
+      "不可直接套，還須有能把共同作用所需的力與變位從一條傳到另一條的機制",
+      "只要同材質即可使用平行軸項全額相加"
+    ],
+    "answer": 2,
+    "solution": "一個共同彎曲截面需要構件相對位移受到足夠約束。兩根只共用端部支承、沿長無連接且有空隙的條，並不能直接以一個整體截面認列；個別承載或後續接觸仍應依實際力路確認。",
+    "explanation": "一個共同彎曲截面需要構件相對位移受到足夠約束。兩根只共用端部支承、沿長無連接且有空隙的條，並不能直接以一個整體截面認列；個別承載或後續接觸仍應依實際力路確認。",
+    "optionExplanations": [
+      "座梁有反力也不代表全跨不變形。",
+      "方向相同是幾何描述，不提供沿線傳力。",
+      "正確：先確認共同作用的相容與接合機制，再採合成截面。",
+      "同材料不代表不同實體天然黏結。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NAAMM：金屬格柵設計與重型格柵技術手冊",
+        "url": "https://naamm.org/divisions/mbg/publications/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1511",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1511,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵試驗的邊緣定位",
+    "question": "格柵試件的位移控制在承載條跨中，跨向跨距相同。甲的加載足印以面板寬度中心為中心，乙移到寬度邊緣，只有一側還能向更多承載條傳遞。若甲乙整體測得剛度不同，哪項推論較可靠？",
+    "options": [
+      "由跨距相同可證明力位移一定相同",
+      "一次邊緣加載足以確認任意足印的位置都等效",
+      "中心與邊緣有相同的鄰條數目，所以不必記錄",
+      "邊界可影響橫向分配，應記載加載位置，不將差異直接全歸材料"
+    ],
+    "answer": 3,
+    "solution": "雖兩次沿跨向位置都在中點，但沿寬度的鄰條與邊緣接合條件不同。若可透過橫連條分載，中心與靠邊配置可能有不同反應，故應保留足印座標與邊界，不可單以差異宣布材料模數改變。",
+    "explanation": "雖兩次沿跨向位置都在中點，但沿寬度的鄰條與邊緣接合條件不同。若可透過橫連條分載，中心與靠邊配置可能有不同反應，故應保留足印座標與邊界，不可單以差異宣布材料模數改變。",
+    "optionExplanations": [
+      "只統一跨長不會統一橫向分載機制。",
+      "單點驗證不能代表其他加載位置。",
+      "邊側通常缺少一個方向的鄰條，不符合此假設。",
+      "正確：加載在面板寬度中的位置是需要控制的變因。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NAAMM：金屬格柵設計與重型格柵技術手冊",
+        "url": "https://naamm.org/divisions/mbg/publications/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1512",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1512,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵荷載表的單位換算",
+    "question": "一份課堂荷載表將測試結果寫為每公尺有效寬度可界定的線荷重 5 kN/m，題定這是沿格柵寬度的額定力分母、可按有效寬度線性換算。若一片面板有 0.75 m 有效寬、外框寬 0.80 m，對應的總力數值為何？",
+    "options": [
+      "6.67 kN",
+      "3.75 kN",
+      "4.00 kN",
+      "5.00 kN"
+    ],
+    "answer": 1,
+    "solution": "表值的分母是有效寬度中的一公尺，題設允許以有效寬度做比例換算。應乘 0.75 m，得到 3.75 kN。外框多出的寬度沒有被題定認列在分母內；此僅是表值單位換算。",
+    "explanation": "表值的分母是有效寬度中的一公尺，題設允許以有效寬度做比例換算。應乘 0.75 m，得到 3.75 kN。外框多出的寬度沒有被題定認列在分母內；此僅是表值單位換算。",
+    "optionExplanations": [
+      "將每米額度又除以實際寬，單位及比例不合。",
+      "正確：用表定有效寬度而不是外框尺寸。",
+      "使用 0.80 m 全框寬，多認列非有效部分。",
+      "這對應完整一公尺有效寬度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Grating Pacific：鋼格柵的均布、集中荷載與跨距資料",
+        "url": "https://gratingpacific.com/product_spacing/steel-bar-grating/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1513",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1513,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵的載入與橫連條",
+    "question": "面板同型號，但樣件乙的中段一根橫連條在裝配時未與三根主承載條固定。兩樣件均採相同窄足印載入。針對原模型的橫向分配，何項合理？",
+    "options": [
+      "橫連條只要有圖案就一定能傳力，即使根本未接上",
+      "可以把兩片各自所有主承載條數量直接平均後使用",
+      "要核對失去的連接位置與橫向分配機制，不可僅因主條尺寸相同便沿用",
+      "主條尺寸相同，所以兩片橫向分配必定一樣"
+    ],
+    "answer": 2,
+    "solution": "模型能否把局部荷載傳到相鄰主承載條，取決於局部連結及橫向相容。乙的部分交點未固定，應辨識缺失處是否涉及指定載入路徑；主條幾何相同不是橫向分力與剛度也相同的充分條件。",
+    "explanation": "模型能否把局部荷載傳到相鄰主承載條，取決於局部連結及橫向相容。乙的部分交點未固定，應辨識缺失處是否涉及指定載入路徑；主條幾何相同不是橫向分力與剛度也相同的充分條件。",
+    "optionExplanations": [
+      "未相連的交點不能按已固定的方式傳力。",
+      "簡單平均承載條數不會補回缺少的傳力證據。",
+      "正確：將原分配假定與真實各交點接合對照。",
+      "主承載條相同不代表橫向連結相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NAAMM：金屬格柵設計與重型格柵技術手冊",
+        "url": "https://naamm.org/divisions/mbg/publications/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1514",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1514,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵的缺齒與連接認列",
+    "question": "鋸齒型格柵上表面因止滑有間隔缺口。相關表只對實際產品有指定缺口形式的資料；現場將齒深另外加大且進到主承載條工作截面。哪項核對最有意義？",
+    "options": [
+      "核對加深後的剩餘截面和型錄條件是否仍一致",
+      "原毛高沒有改變，任何局部削弱皆可忽略",
+      "把缺口全部列為額外補強即可沿用表值",
+      "只要仍具止滑功能，新增缺口不影響承載"
+    ],
+    "answer": 0,
+    "solution": "型錄數據和測試代表的實際成品幾何相連。加深止滑缺口可能改變主條的有效高度及局部截面，應對照最薄處與原設計條件，不能從表面止滑效果推定它仍有原承載或剛度。",
+    "explanation": "型錄數據和測試代表的實際成品幾何相連。加深止滑缺口可能改變主條的有效高度及局部截面，應對照最薄處與原設計條件，不能從表面止滑效果推定它仍有原承載或剛度。",
+    "optionExplanations": [
+      "正確：依成品變更的實際缺口位置、深度重核證據。",
+      "平均外觀高度不一定反映局部有效截面。",
+      "被移走的材料不會成為補強。",
+      "止滑表現與受力截面是不同指標。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Grating Pacific：鋼格柵的均布、集中荷載與跨距資料",
+        "url": "https://gratingpacific.com/product_spacing/steel-bar-grating/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1515",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1515,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵的開孔與主跨",
+    "question": "兩種收邊都留同樣大小的孔洞。甲讓孔洞落在相鄰主承載條之間，只減少局部橫連條；乙則切到兩根主承載條。就會把竪向荷載沿主跨帶到端梁而言，「孔面積相同」何者合理？",
+    "options": [
+      "可因此認定兩方案的完整主承載路徑等效",
+      "應先區分孔位置有無切斷主條，面積相同不是等效的充分條件",
+      "只切橫連條會令全部主條消失",
+      "一旦有開孔就必須假定全板不能受任何力"
+    ],
+    "answer": 1,
+    "solution": "格柵具有明確主承載條方向，局部開孔的效應取決於切到何類零件與它們如何接續。孔洞同面積不代表剩下相同的完整主跨，也不代表橫連條切斷完全無影響；應按實際穿過的條與受力機制辨認。",
+    "explanation": "格柵具有明確主承載條方向，局部開孔的效應取決於切到何類零件與它們如何接續。孔洞同面積不代表剩下相同的完整主跨，也不代表橫連條切斷完全無影響；應按實際穿過的條與受力機制辨認。",
+    "optionExplanations": [
+      "面積沒有記錄孔如何和主承載條相交。",
+      "正確：先核對主力路是否被截斷，再確認其他機制。",
+      "橫連條改變不等於全部主條被切斷。",
+      "不同的開孔構造可仍有完整剩餘路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NAAMM：格柵跨向、承載扁鋼與橫連條定義（2017 版技術背景）",
+        "url": "https://ikg.com/wp-content/uploads/2019/09/NAAMM-Metal-Bar-Grating-Manual-531.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1516",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1516,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵拆換點的支承線",
+    "question": "兩塊教學格柵各跨 1.2 m，於共用底梁相接。左片均布總力為 6 kN、右片為 10 kN；各片是簡支且各自沿跨均布。只問中間底梁由此兩片增加的竪力。",
+    "options": [
+      "16 kN",
+      "6 kN",
+      "8 kN",
+      "10 kN"
+    ],
+    "answer": 2,
+    "solution": "每片因沿跨均布且兩端簡支，在共用梁這一側取其本身總量的一半。左片貢獻 3 kN，右片貢獻 5 kN，合為 8 kN。左右面板不需在接縫上互相傳彎矩就會同時將端反力交給底梁。",
+    "explanation": "每片因沿跨均布且兩端簡支，在共用梁這一側取其本身總量的一半。左片貢獻 3 kN，右片貢獻 5 kN，合為 8 kN。左右面板不需在接縫上互相傳彎矩就會同時將端反力交給底梁。",
+    "optionExplanations": [
+      "兩片均另有外側支承，不能將總力全給中梁。",
+      "只抄左片總力，未對兩片分開取反力。",
+      "正確：把兩塊獨立簡支格柵相接端的半跨反力加總。",
+      "只抄右片總重量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Grating Pacific：鋼格柵的均布、集中荷載與跨距資料",
+        "url": "https://gratingpacific.com/product_spacing/steel-bar-grating/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1517",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1517,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵的扣件角色紀錄",
+    "question": "試體在竪向拔升載入時，四個扣件在同向反力計讀值前三件均約 1 kN，第四件近零。第四件外觀完整，但拆檢前不知道它是可開鎖狀態或未碰到相應勾部。現階段報告何者合理？",
+    "options": [
+      "第四件完整，故必然應把所有扣件所測反力四等分",
+      "讀值近零證明第四件強度為零",
+      "其他三件有反力，第四件的連接永遠可視為不重要",
+      "第四扣件在本次測試中未有效分力，先追查接合及初始間隙再判斷原因"
+    ],
+    "answer": 3,
+    "solution": "反力試驗能記錄指定狀態下第四件無顯著分力，卻不能從單次讀值辨認是未接觸、未扣合或測點問題。外觀完整也不表示有效接合。保持原始讀值並補核對實物狀態，有助辨識正確的受力原因。",
+    "explanation": "反力試驗能記錄指定狀態下第四件無顯著分力，卻不能從單次讀值辨認是未接觸、未扣合或測點問題。外觀完整也不表示有效接合。保持原始讀值並補核對實物狀態，有助辨識正確的受力原因。",
+    "optionExplanations": [
+      "已測資料並不是等分，不能用外觀改寫。",
+      "沒有受力與沒有任何材料強度不同。",
+      "在其他工況它仍可能是必要的力路。",
+      "正確：把直接量測結果和仍待查的成因分開。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NAAMM MBG 531-24：金屬格柵承載條與施工技術",
+        "url": "https://naamm.org/publications/metal-bar-grating-manual/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1518",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1518,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵的厚度量測欄位",
+    "question": "現場以照片拍下承載條的上緣寬度讀值 6 mm，但拍攝角度完全看不到剖面的竪向深度。資料表請填「可決定彎曲慣性矩的實測截面」。何者最適當？",
+    "options": [
+      "直向深度仍缺測，不可用上緣寬度一項代入完整斷面",
+      "用 6 mm 同時當寬度和竪向深度",
+      "把橫連條間距寫入竪向深度也會得到同樣慣性矩",
+      "因有照片可把所有幾何欄以型錄值直接標為已實測"
+    ],
+    "answer": 0,
+    "solution": "主條彎曲慣性矩取決於截面寬度與竪向深度。俯視照片能支持可見上緣寬度，卻不能判定被遮住的深度，因此應補側視或實測剖面，而不是用型錄或外觀猜測值標成已量。",
+    "explanation": "主條彎曲慣性矩取決於截面寬度與竪向深度。俯視照片能支持可見上緣寬度，卻不能判定被遮住的深度，因此應補側視或實測剖面，而不是用型錄或外觀猜測值標成已量。",
+    "optionExplanations": [
+      "正確：缺少關鍵垂直尺寸，故不應宣告完整實測。",
+      "同一寬度不會證明扁鋼是正方形。",
+      "橫連條間距是平面尺寸，不是截面深度。",
+      "型錄值可作背景，但不應假裝現場驗證過。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NAAMM：格柵跨向、承載扁鋼與橫連條定義（2017 版技術背景）",
+        "url": "https://ikg.com/wp-content/uploads/2019/09/NAAMM-Metal-Bar-Grating-Manual-531.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1519",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1519,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵的支承端反力位置",
+    "question": "單根承載條理想簡支。兩座底梁中心相距 1.25 m，但題定平衡以真實兩個接觸區的反力合力線為準；它們相距 1.15 m。若 2 kN 點載距左實際合力線 0.345 m，右反力為何？",
+    "options": [
+      "2.00 kN",
+      "0.55 kN",
+      "0.60 kN",
+      "1.40 kN"
+    ],
+    "answer": 2,
+    "solution": "取左方實際反力線作矩心。右反力乘 1.15 m 等於 2×0.345 kN·m，因此右反力 0.60 kN。題定採用接觸反力位置而不是下方梁幾何中心，所以不能把 1.25 m 帶入力臂。",
+    "explanation": "取左方實際反力線作矩心。右反力乘 1.15 m 等於 2×0.345 kN·m，因此右反力 0.60 kN。題定採用接觸反力位置而不是下方梁幾何中心，所以不能把 1.25 m 帶入力臂。",
+    "optionExplanations": [
+      "點載並未恰在右支承。",
+      "若錯除以兩梁中心距 1.25 m，會低估約為 0.55 kN。",
+      "正確：使用截面實際反力的題定作用線。",
+      "這是左反力剩餘量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NAAMM：金屬格柵設計與重型格柵技術手冊",
+        "url": "https://naamm.org/divisions/mbg/publications/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1520",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1520,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵的支承橫向斜差",
+    "question": "一片教學格柵的承載扁鋼彼此平行，但右支承線略斜。量得最前一條兩端反力線距離 0.84 m，最後一條 0.96 m；兩條之間依寬度方向線性變化。距前緣四分之三寬度處的主條淨跨約多少？",
+    "options": [
+      "0.96 m",
+      "0.87 m",
+      "0.90 m",
+      "0.93 m"
+    ],
+    "answer": 3,
+    "solution": "沿寬度從前到後，主條淨跨由 0.84 m 增至 0.96 m，總增量是 0.12 m。在四分之三位置的增量為 0.09 m，故實際淨跨為 0.93 m；不能用全板平均跨距代替每根主條。",
+    "explanation": "沿寬度從前到後，主條淨跨由 0.84 m 增至 0.96 m，總增量是 0.12 m。在四分之三位置的增量為 0.09 m，故實際淨跨為 0.93 m；不能用全板平均跨距代替每根主條。",
+    "optionExplanations": [
+      "0.96 m 是最後一條的數值。",
+      "相當於用了四分之一位置。",
+      "這是兩個邊界跨度的平均值。",
+      "正確：依實際位置作直線內插。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Grating Pacific：鋼格柵的均布、集中荷載與跨距資料",
+        "url": "https://gratingpacific.com/product_spacing/steel-bar-grating/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1521",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1521,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵連續跨的中支承",
+    "question": "三道底梁支承持續不斷的承載條，中梁搬運後略低，無載時承載條底至中梁仍有 3 mm 間隙。依題定，只要相對撓度達 3 mm 接觸便開始承壓。第一階段中點只相對下移 2 mm 時，哪個模型相符？",
+    "options": [
+      "中梁未接觸時不認列竪向反力；更大載入後可能轉換為接觸模型",
+      "中梁從一開始一定與兩端同時承載",
+      "中梁會因間隙提供向下拉力",
+      "已發生 2 mm 的穿入，無須定位原間隙"
+    ],
+    "answer": 0,
+    "solution": "中梁起始存在 3 mm 間隙，承載條在該處下降 2 mm 後尚有 1 mm 淨空。當時不可認列中支承的壓力。進一步閉合後才可能形成新的支承條件，因此宜區分兩階段的模型。",
+    "explanation": "中梁起始存在 3 mm 間隙，承載條在該處下降 2 mm 後尚有 1 mm 淨空。當時不可認列中支承的壓力。進一步閉合後才可能形成新的支承條件，因此宜區分兩階段的模型。",
+    "optionExplanations": [
+      "正確：在正的剩餘間隙下尚沒有可承壓接觸。",
+      "圖上有底梁不代表當下接住條材。",
+      "無接合的承壓座不能由間隙提供拉力。",
+      "向下 2 mm 沒有超過 3 mm 的起始間隙。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NAAMM MBG 531-24：金屬格柵承載條與施工技術",
+        "url": "https://naamm.org/publications/metal-bar-grating-manual/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1522",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1522,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼格柵齒深的局部應力",
+    "question": "題定單一矩形承載條的高由未削弱的 30 mm 局部降至 27 mm，寬不變、同一局部彎矩。以矩形斷面係數 Z＝bh²/6 作理想近似，削弱處名義彎應力為原本幾倍？",
+    "options": [
+      "1.11",
+      "約 1.23",
+      "約 1.37",
+      "0.81"
+    ],
+    "answer": 1,
+    "solution": "斷面係數正比於高度平方，削弱區域以題定局部矩形近似。應力是同一 M 除以 Z，故新舊應力比為 (30/27)²≈1.235。本題不含缺口形狀造成的應力集中，只比較名義截面。",
+    "explanation": "斷面係數正比於高度平方，削弱區域以題定局部矩形近似。應力是同一 M 除以 Z，故新舊應力比為 (30/27)²≈1.235。本題不含缺口形狀造成的應力集中，只比較名義截面。",
+    "optionExplanations": [
+      "把斷面係數的高度關係誤用成一次。",
+      "正確：用正確的高度平方倒數估應力。",
+      "將慣性矩的高度三次方當斷面係數。",
+      "這是新舊斷面係數比，沒有倒數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NAAMM：金屬格柵設計與重型格柵技術手冊",
+        "url": "https://naamm.org/divisions/mbg/publications/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
