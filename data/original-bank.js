@@ -278025,5 +278025,3705 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2060",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2060,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外支座架高鋪面施工品管",
+    "question": "露臺架高鋪面完工面水平，下方防水基層卻比圖說平坦許多。哪項判斷最適當？",
+    "options": [
+      "完成面水平不證明下層能排水，須查基層坡向及出口",
+      "基層沒有坡度才是支座架高的原意",
+      "地磚水平可自動把水抽走",
+      "只要有地磚就沒有基層排水問題"
+    ],
+    "answer": 0,
+    "solution": "架高鋪面可用支座把行走面調到所需高程，但雨水多由開縫落到下方，再靠基層的坡向及出水點排走。完成面平順與下層有積水是兩個不同結果，查驗須分開確認，不能拿面層水平紀錄取代基層排水檢查。",
+    "explanation": "架高鋪面可用支座把行走面調到所需高程，但雨水多由開縫落到下方，再靠基層的坡向及出水點排走。完成面平順與下層有積水是兩個不同結果，查驗須分開確認，不能拿面層水平紀錄取代基層排水檢查。",
+    "optionExplanations": [
+      "正確：正確分開兩個平面功能",
+      "基層仍須有正向排水",
+      "地磚和支座沒有抽水作用",
+      "水可透過面層開縫到下方"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜可調支座架高瓷板與硬木格板安裝",
+        "url": "https://archatrak.com/resource/how-to-install-porcelain-pavers-or-ipe-tiles-with-a-pedestal-paver-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2061",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2061,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外支座架高鋪面施工品管",
+    "question": "架高磚採四角支承，後增設一個磚中央支座。工班拿四向凸隔片完整的支座頂托直接墊上去。哪項是此型的正確查驗？",
+    "options": [
+      "把地磚中心鑽孔套住所有隔片",
+      "依指定配置撤除中央頂托的隔片，使磚底直接承在托面",
+      "中央隔片愈多，磚底支承愈完整",
+      "把四角間隔片也全移除才能平整"
+    ],
+    "answer": 1,
+    "solution": "位於四塊磚交會處的凸片是設定開縫用，移到單片磚中央時上方沒有對應的磚縫。依所選產品示例應去除中央托上的突出片，讓磚底能穩定接觸支承面，不能使薄磚被隔片局部頂高或晃動。",
+    "explanation": "位於四塊磚交會處的凸片是設定開縫用，移到單片磚中央時上方沒有對應的磚縫。依所選產品示例應去除中央托上的突出片，讓磚底能穩定接觸支承面，不能使薄磚被隔片局部頂高或晃動。",
+    "optionExplanations": [
+      "鑽孔不是產品所示中央支承做法",
+      "正確：移除無對應縫的凸片以保持正確承托",
+      "中央凸片反而中斷平面接觸",
+      "四角交會仍需按圖留縫定位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜可調支座架高瓷板與硬木格板安裝",
+        "url": "https://archatrak.com/resource/how-to-install-porcelain-pavers-or-ipe-tiles-with-a-pedestal-paver-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2062",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2062,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外支座架高鋪面施工品管",
+    "question": "題設矩形鋪面有 5 欄、4 列方磚，所有相鄰角共用支座，邊角均需支座，其中 8 塊檢修區地磚各加一個獨立中央托。未計備料共須幾座？",
+    "options": [
+      "28 座",
+      "30 座",
+      "38 座",
+      "48 座"
+    ],
+    "answer": 2,
+    "solution": "角托要數兩方向的網格節點，五欄有六條直線，四列有五條橫線，所以共有三十個角點。八個中央托不與相鄰磚共用，因此另加八得到三十八。這只依題設排版點算，實案是否需要中托由核定產品及使用條件決定。",
+    "explanation": "角托要數兩方向的網格節點，五欄有六條直線，四列有五條橫線，所以共有三十個角點。八個中央托不與相鄰磚共用，因此另加八得到三十八。這只依題設排版點算，實案是否需要中托由核定產品及使用條件決定。",
+    "optionExplanations": [
+      "未正確列出全部角托及中央托",
+      "只算網格角托",
+      "正確：角托加指定的獨立中托",
+      "把不需要中心托的磚也納入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜可調支座架高瓷板與硬木格板安裝",
+        "url": "https://archatrak.com/resource/how-to-install-porcelain-pavers-or-ipe-tiles-with-a-pedestal-paver-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2063",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2063,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外支座架高鋪面施工品管",
+    "question": "同系列露臺改成兩段高程，即使外圈全都有女兒牆，兩段中間的踏階邊界須另查什麼？",
+    "options": [
+      "只查外圈，不查高程變換處",
+      "把每塊磚黏到下方防水膜",
+      "所有階緣用玻璃代替收邊",
+      "中間高程變換處也要有約束，防止各自向自由邊位移"
+    ],
+    "answer": 3,
+    "solution": "獨立架高的地磚靠周邊約束維持定位，踏階或高程變化處相當於形成新的自由邊。即使整座露臺外圈都有牆，也無法從外圈一併約束階緣的位移；應依核定詳圖查驗每個高程轉換處的收邊及側向約束。",
+    "explanation": "獨立架高的地磚靠周邊約束維持定位，踏階或高程變化處相當於形成新的自由邊。即使整座露臺外圈都有牆，也無法從外圈一併約束階緣的位移；應依核定詳圖查驗每個高程轉換處的收邊及側向約束。",
+    "optionExplanations": [
+      "忽略新形成的自由邊",
+      "黏貼防水膜不是題設受力細節",
+      "玻璃不是用來自動提供側向止移",
+      "正確：符合高程改變處也需圍束的要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bison｜獨立架高鋪面與周邊約束技術問答",
+        "url": "https://bisonip.com/products/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2064",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2064,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外支座架高鋪面施工品管",
+    "question": "靠牆使用彈簧型周邊定位件，採購品只標「排水片」。它在架高鋪面中還應能做什麼？",
+    "options": [
+      "抵抗外排地磚平面滑移並維持核定牆邊縫",
+      "完全密閉牆邊的所有空隙",
+      "取代角下支座承受全部人載",
+      "只用來提高地磚表面摩擦力"
+    ],
+    "answer": 0,
+    "solution": "周邊彈簧定位件利用與牆面及地磚邊緣的關係限制外排磚的側向移動，也讓縫寬保持在產品細部要求內。它不會替代支座下承和防水排濕，採購時應核對適用的頭部插槽、牆邊容許空間和定位方式。",
+    "explanation": "周邊彈簧定位件利用與牆面及地磚邊緣的關係限制外排磚的側向移動，也讓縫寬保持在產品細部要求內。它不會替代支座下承和防水排濕，採購時應核對適用的頭部插槽、牆邊容許空間和定位方式。",
+    "optionExplanations": [
+      "正確：兼顧邊部間隙及限制位移",
+      "把預留界面縫封掉並非設計目的",
+      "負責側向定位不是樓面支承",
+      "定位件不在行走面提供防滑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜架高鋪面周邊彈簧間隔與止移件",
+        "url": "https://archatrak.com/products/perimeter-space-clips-for-roof-decks/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2065",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2065,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外支座架高鋪面施工品管",
+    "question": "訂單由可裁塑料支座改為某型鋼底支座。班組照原方案把各靠牆基座鋸成半片。對 Archatrak Incendio 的驗收判斷為何？",
+    "options": [
+      "鋼比塑料硬所以可裁更多",
+      "原廠不能裁鋼底以靠牆，須另核適用周邊詳圖",
+      "只要兩種支座同色即可",
+      "現場有鋼底就不需要牆邊支承"
+    ],
+    "answer": 1,
+    "solution": "不同支座系列的底盤可修整能力不同，Incendio 鋼支座原廠明示不能靠裁切底盤取得近牆位置。替換底盤材質時必須重審周邊配置與可用構件，不能把另一塑料系列的裁切示例直接沿用。",
+    "explanation": "不同支座系列的底盤可修整能力不同，Incendio 鋼支座原廠明示不能靠裁切底盤取得近牆位置。替換底盤材質時必須重審周邊配置與可用構件，不能把另一塑料系列的裁切示例直接沿用。",
+    "optionExplanations": [
+      "硬度不是切割許可來源",
+      "正確：符合指定鋼底禁止裁切的限制",
+      "外觀不代表構造允許同一工法",
+      "邊部的承托不能任意取消"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜Incendio 鋼支座安裝差異",
+        "url": "https://archatrak.com/products/incendio-pedestals/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2066",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2066,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外支座架高鋪面施工品管",
+    "question": "一列露臺面層統一為 13.500 m，板厚 20 mm。基層甲、乙兩點實測 13.287、13.348 m。若其他構件不計，甲、乙各須多少支座淨高？",
+    "options": [
+      "213、152 mm",
+      "132、193 mm",
+      "193、132 mm",
+      "213、132 mm"
+    ],
+    "answer": 2,
+    "solution": "支座位於面板底面以下，所以先將完成標高十三點五公尺扣除二十毫米，得到共同的板底為十三點四八公尺。再分別減掉基層的現地標高，甲得一百九十三毫米、乙得一百三十二毫米；低處需要的支座較高。",
+    "explanation": "支座位於面板底面以下，所以先將完成標高十三點五公尺扣除二十毫米，得到共同的板底為十三點四八公尺。再分別減掉基層的現地標高，甲得一百九十三毫米、乙得一百三十二毫米；低處需要的支座較高。",
+    "optionExplanations": [
+      "未扣除面層厚度",
+      "兩點次序對調",
+      "正確：正確以板底與基層逐點相減",
+      "只有乙扣除了面板厚度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜可調支座架高瓷板與硬木格板安裝",
+        "url": "https://archatrak.com/resource/how-to-install-porcelain-pavers-or-ipe-tiles-with-a-pedestal-paver-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2067",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2067,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外支座架高鋪面施工品管",
+    "question": "題示 Archatrak 自調頂托型號可補償至 5% 支承面坡度，現場基層支點局部達 6%。需如何判斷？",
+    "options": [
+      "板面調水平即證明頭部未超範圍",
+      "以幾個測點平均低於五即接受該點",
+      "用縫寬較大的隔片可以消除坡度",
+      "該點已超指定補償範圍，須核對可用解法及接觸"
+    ],
+    "answer": 3,
+    "solution": "自調頂托有特定可容許傾角；地面完成後看似水平，並不保證托盤在每一支點都有按產品要求貼合。當實測局部坡度已超該型號範圍時，應檢討相容配件、其他可用系列或經核定的基面處置，不能用全區平均掩掉單點。",
+    "explanation": "自調頂托有特定可容許傾角；地面完成後看似水平，並不保證托盤在每一支點都有按產品要求貼合。當實測局部坡度已超該型號範圍時，應檢討相容配件、其他可用系列或經核定的基面處置，不能用全區平均掩掉單點。",
+    "optionExplanations": [
+      "頂面結果不能證明組件在容許範圍",
+      "受力是按實際支點接觸",
+      "隔片控制平面分縫不修正傾角",
+      "正確：將單點實測與型號參數正確比較"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜可調支座架高瓷板與硬木格板安裝",
+        "url": "https://archatrak.com/resource/how-to-install-porcelain-pavers-or-ipe-tiles-with-a-pedestal-paver-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2068",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2068,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外支座架高鋪面施工品管",
+    "question": "外側四角確實承托，但拼好的其中一片地磚輕踩一角就上下輕晃。依系統查驗，哪種記錄與處置最切題？",
+    "options": [
+      "找出未貼合的角並核對是否採系統相容的局部薄墊片修正",
+      "把四個角都再同樣抬高",
+      "改看地板下防水膜顏色是否一致",
+      "用硬質填縫料把每一道開縫填滿"
+    ],
+    "answer": 0,
+    "solution": "支座托盤上的不同象限可能因磚厚差或局部支承偏差而接觸不均，單片磚會在受踏時搖動。原廠示例可使用適配局部橡膠薄墊片調整接觸，仍須先定位實際空接點並核對支座整體高程，不能任意堵縫或整片抬高。",
+    "explanation": "支座托盤上的不同象限可能因磚厚差或局部支承偏差而接觸不均，單片磚會在受踏時搖動。原廠示例可使用適配局部橡膠薄墊片調整接觸，仍須先定位實際空接點並核對支座整體高程，不能任意堵縫或整片抬高。",
+    "optionExplanations": [
+      "正確：先釐清空接觸位置再用相容材料",
+      "整片等量抬高不消除角間差異",
+      "膜色與磚角接觸不相干",
+      "開縫另負責排水，不能為防搖全部填實"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜可調支座架高瓷板與硬木格板安裝",
+        "url": "https://archatrak.com/resource/how-to-install-porcelain-pavers-or-ipe-tiles-with-a-pedestal-paver-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2069",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2069,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外支座架高鋪面施工品管",
+    "question": "需加一片 Bison LD4 底部修坡片；題設以資料標示 6 mm 計，完工淨空需求 63 mm，原挑支座調整 58–69 mm、不含修坡片。哪項判定正確？",
+    "options": [
+      "保持 63 mm 支座設置即可",
+      "修坡片加後支座本體需 57 mm，低於下限 1 mm",
+      "修坡片放底部因此不計高度",
+      "支座本體應調到 69 mm 才進入範圍"
+    ],
+    "answer": 1,
+    "solution": "底部修坡片的厚度會加入整體堆疊高度，不能只將它視作傾斜補償。總淨空六十三毫米扣除六毫米配件後，本體只剩五十七毫米，低於題設最小五十八毫米一毫米，應另核適用組合而非硬縮超出調整範圍。",
+    "explanation": "底部修坡片的厚度會加入整體堆疊高度，不能只將它視作傾斜補償。總淨空六十三毫米扣除六毫米配件後，本體只剩五十七毫米，低於題設最小五十八毫米一毫米，應另核適用組合而非硬縮超出調整範圍。",
+    "optionExplanations": [
+      "會使總高比目標多一片厚度",
+      "正確：正確考慮配件堆疊及產品下限",
+      "加在底部同樣提升支承頂點",
+      "六十九加六會超高十二毫米"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bison｜LD4 支座底部修坡片資料",
+        "url": "https://bisonip.com/products/product/base-leveler-ld4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2070",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2070,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外支座架高鋪面施工品管",
+    "question": "圖說在架高露臺下方用薄膜覆蓋泡沫隔熱層，承攬方只提交單腳支座耐壓值；哪些資料還不能缺？",
+    "options": [
+      "面層磚色卡",
+      "露臺周圍窗框批號",
+      "支腳實際直接作用的隔熱層抗壓及對應構造資料",
+      "遮蔭面積統計"
+    ],
+    "answer": 2,
+    "solution": "即使支腳本身額定載重足夠，力仍經底盤傳到薄膜下的隔熱層；基層若過軟可能壓陷，導致行走面不穩或傷及防水。應按核定構造查對隔熱材受壓條件與底盤接觸面，不能只用上層產品一個額定值代表整體。",
+    "explanation": "即使支腳本身額定載重足夠，力仍經底盤傳到薄膜下的隔熱層；基層若過軟可能壓陷，導致行走面不穩或傷及防水。應按核定構造查對隔熱材受壓條件與底盤接觸面，不能只用上層產品一個額定值代表整體。",
+    "optionExplanations": [
+      "色卡不證明隔熱材承托性能",
+      "窗框資料不能回答支腳下的承壓問題",
+      "正確：也查力傳遞到的實際支承層",
+      "遮蔭不證明局部傳力界面合格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜可調支座架高瓷板與硬木格板安裝",
+        "url": "https://archatrak.com/resource/how-to-install-porcelain-pavers-or-ipe-tiles-with-a-pedestal-paver-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2071",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2071,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外支座架高鋪面施工品管",
+    "question": "雨後發現某段外露臺開縫被工班用環氧填縫料封得完整。圖說原定排水從開縫向下。哪項屬核心缺失？",
+    "options": [
+      "縫的顏色不再與施工圖名稱一致",
+      "地面有彈簧定位件不需其他查驗",
+      "把走道劃成兩色方磚",
+      "原設開縫的排水路徑被填料切斷"
+    ],
+    "answer": 3,
+    "solution": "採開縫架高鋪面時，雨水先通過板間縫隙降至下方排水面。填滿縫即改變了設計水路，可能使行走面積水或讓水另走邊部未預期位置；檢查要按核定構造保留應開放的縫，不可以看起來整齊為由封閉。",
+    "explanation": "採開縫架高鋪面時，雨水先通過板間縫隙降至下方排水面。填滿縫即改變了設計水路，可能使行走面積水或讓水另走邊部未預期位置；檢查要按核定構造保留應開放的縫，不可以看起來整齊為由封閉。",
+    "optionExplanations": [
+      "顏色不是這次變更的關鍵",
+      "是否有定位件不會恢復垂直水路",
+      "等同裝飾選擇，不能回答核心缺失",
+      "正確：題設的入水通道被封閉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜低淨空陽臺墊片架高與開縫排水",
+        "url": "https://archatrak.com/applications/pad-supported-pavers/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2072",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2072,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外支座架高鋪面施工品管",
+    "question": "從平面圖看，兩片一樣寬的瓷板均落在牆邊；其中一片為原規格，另一片是斜角切補。決定後者是否可接受，何者最重要？",
+    "options": [
+      "實際切補形狀、支承點及最窄截段能否符合核定排板",
+      "只看兩片最大外形寬度一樣",
+      "斜切後原有四腳永遠可直接沿用",
+      "按四周縫顏色是否均一判定"
+    ],
+    "answer": 0,
+    "solution": "靠牆斜切板可能因輪廓收窄而失去一個原本可落托的角，即使最寬處與整片原板同寬，也未必符合最低板寬或承托位置。按現況排板圖核對薄窄處和實際支點比只報一個外包尺寸更能發現安裝問題。",
+    "explanation": "靠牆斜切板可能因輪廓收窄而失去一個原本可落托的角，即使最寬處與整片原板同寬，也未必符合最低板寬或承托位置。按現況排板圖核對薄窄處和實際支點比只報一個外包尺寸更能發現安裝問題。",
+    "optionExplanations": [
+      "正確：核對實際輪廓與具有支承的部位",
+      "外包同寬掩蓋尖角及窄頸",
+      "裁切輪廓可能改變角點位置",
+      "外觀縫色不證明板角有托"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜可調支座架高瓷板與硬木格板安裝",
+        "url": "https://archatrak.com/resource/how-to-install-porcelain-pavers-or-ipe-tiles-with-a-pedestal-paver-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2073",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2073,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外支座架高鋪面施工品管",
+    "question": "某款支座可用螺紋調整高度，頭部凸片另有兩種縫寬。客戶要加大開縫但不改完成標高，正確審查方式是什麼？",
+    "options": [
+      "轉高所有支座直到縫看起來更寬",
+      "核對適當寬度的相容隔片，另驗原來的完成標高",
+      "拆掉下方所有底座",
+      "把磚加厚視為加大水平縫"
+    ],
+    "answer": 1,
+    "solution": "螺紋調整是改變支座的垂直高度，隔片尺寸才是控制相鄰板塊的水平距離。變更縫寬應核對規格及排板，並分開維持原設完成高程；二者不能只用一次旋轉支座處理，也不宜擅用無定位的空頭。",
+    "explanation": "螺紋調整是改變支座的垂直高度，隔片尺寸才是控制相鄰板塊的水平距離。變更縫寬應核對規格及排板，並分開維持原設完成高程；二者不能只用一次旋轉支座處理，也不宜擅用無定位的空頭。",
+    "optionExplanations": [
+      "升高不增加板間水平距離",
+      "正確：依零件功能分別處理",
+      "底盤支承不可任意移除",
+      "板厚是垂直尺寸非縫寬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bison｜Versadjust 低型支座之高度調整與間隔片",
+        "url": "https://bisonip.com/products/product/versadjust-adjustable-pedestal-v1-18-or-v1-316"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2074",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2074,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外架高鋪面軌道與板底承接品管",
+    "question": "長條瓷板改用支座承托的連續鋁軌，軌道頂面另畫一條橡膠帶。其主要作用為何？",
+    "options": [
+      "沿軌道集中雨水而取代雨水口",
+      "用來黏死所有長條板",
+      "降低板與鋁軌間的聲音傳遞",
+      "增加鋁軌可承載的設計跨距"
+    ],
+    "answer": 2,
+    "solution": "該鋁軌架高系統以橡膠條放在軌頂，減少硬質瓷板與鋁軌接觸時的噪音傳遞。它不是雨水槽、黏著材料，也不能自行提升鋁軌跨距；施工品管應把軌件支承、軌頂隔聲及開縫定位作為不同細節核對。",
+    "explanation": "該鋁軌架高系統以橡膠條放在軌頂，減少硬質瓷板與鋁軌接觸時的噪音傳遞。它不是雨水槽、黏著材料，也不能自行提升鋁軌跨距；施工品管應把軌件支承、軌頂隔聲及開縫定位作為不同細節核對。",
+    "optionExplanations": [
+      "軌頂膠條不代替下層排水",
+      "產品以承托及隔片定位而非膠條黏死",
+      "正確：符合膠條的介面隔聲功能",
+      "跨距應依系統負荷及支座配置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜窄幅瓷板支座鋁軌安裝",
+        "url": "https://archatrak.com/resource/how-to-install-porcelain-planks-on-a-pedestal-supported-rail-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2075",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2075,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外架高鋪面軌道與板底承接品管",
+    "question": "窄瓷板的樣板線形正確，現場卻用一般四叉頂托放在鋁軌下，鋁軌只浮放未扣入。哪項不應被省略？",
+    "options": [
+      "將軌道外側塗上走道色",
+      "量測軌道包裝外徑",
+      "用板重替代全部扣接檢查",
+      "核對使用專用頭並確認軌道扣接就位"
+    ],
+    "answer": 3,
+    "solution": "支座承托鋁軌的做法並非把軌任意擱在任何頂頭，產品配置有可扣合的專用頭。即使試放時板縫筆直，仍可能在水平受力或施工調整中移動，交工應查實際扣接與支承接觸，而非只靠完成面的線形。",
+    "explanation": "支座承托鋁軌的做法並非把軌任意擱在任何頂頭，產品配置有可扣合的專用頭。即使試放時板縫筆直，仍可能在水平受力或施工調整中移動，交工應查實際扣接與支承接觸，而非只靠完成面的線形。",
+    "optionExplanations": [
+      "塗色不能形成機械扣接",
+      "包裝尺不驗頂頭相容性",
+      "板重不等同於專用扣合",
+      "正確：需驗零件型式及是否確實扣合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜窄幅瓷板支座鋁軌安裝",
+        "url": "https://archatrak.com/resource/how-to-install-porcelain-planks-on-a-pedestal-supported-rail-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2076",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2076,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外架高鋪面軌道與板底承接品管",
+    "question": "某型鋁軌已先扣上兩端支座且調平，中間支座底盤卻距基面 3 mm。哪項結論正確？",
+    "options": [
+      "端部水平不等於中間支座已受力，須查中托完整承接",
+      "中托必須永遠懸空作施工預備",
+      "將完成面隔聲帶加厚就可閉合底部間隙",
+      "兩端高程相同就能證明每個底座都貼合"
+    ],
+    "answer": 0,
+    "solution": "先就位的兩端通常有助定位及找平，但下方預定在中間傳力的支座仍須有可靠接觸。底盤懸空時該點未按圖支承，軌段實際受力與規畫可能不同，應依系統調整並查各支點貼合，不可只看兩端水平。",
+    "explanation": "先就位的兩端通常有助定位及找平，但下方預定在中間傳力的支座仍須有可靠接觸。底盤懸空時該點未按圖支承，軌段實際受力與規畫可能不同，應依系統調整並查各支點貼合，不可只看兩端水平。",
+    "optionExplanations": [
+      "正確：直接反映中托尚未有效承接的問題",
+      "懸空不能作為有效承托",
+      "軌頂材料不起閉合支座底空隙的作用",
+      "兩端結果無法顯示中間接點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜窄幅瓷板支座鋁軌安裝",
+        "url": "https://archatrak.com/resource/how-to-install-porcelain-planks-on-a-pedestal-supported-rail-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2077",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2077,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外架高鋪面軌道與板底承接品管",
+    "question": "同一鋁軌後段要接續另一支，工班用軌道上的可滑動隔片跨在兩軌端當接頭。問題何在？",
+    "options": [
+      "滑動隔片太長所以無法做開縫",
+      "隔片定位面板縫，軌端接續應用指定連接零件",
+      "所有軌應預期留在兩端各自任意滑動",
+      "有橡膠隔音條即可充當軌端連接件"
+    ],
+    "answer": 1,
+    "solution": "軌道端部接續與板間分隔是兩個不同的零件功能。滑動隔片在軌道槽內調整瓷板分縫，原配系統則使用專用塑料連接件銜接軌端。驗收應點清二者是否用在正確位置，不能因兩種配件尺寸相近就混用。",
+    "explanation": "軌道端部接續與板間分隔是兩個不同的零件功能。滑動隔片在軌道槽內調整瓷板分縫，原配系統則使用專用塑料連接件銜接軌端。驗收應點清二者是否用在正確位置，不能因兩種配件尺寸相近就混用。",
+    "optionExplanations": [
+      "不在於隔片長度，而在功能錯誤",
+      "正確：正確區分兩種配件的使用位置",
+      "不能任意取消指定的接續方式",
+      "軌頂隔聲條不是接頭"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜窄幅瓷板支座鋁軌安裝",
+        "url": "https://archatrak.com/resource/how-to-install-porcelain-planks-on-a-pedestal-supported-rail-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2078",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2078,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外架高鋪面軌道與板底承接品管",
+    "question": "鋁軌某斷面按核定放樣各軌中心標高應相同，三列實測是 102.0、101.0、100.5 mm，標高以第二列為基準不變。其他兩列各如何校正？",
+    "options": [
+      "第一列抬 1.0，第三列抬 0.5 mm",
+      "兩列都降 0.5 mm",
+      "第一列降 1.0，第三列抬 0.5 mm",
+      "第一列降 1.5，第三列不動"
+    ],
+    "answer": 2,
+    "solution": "第一列比指定基準的一百零一毫米高一毫米，要下調一毫米；第三列比基準低零點五毫米，要上調同一數值。量測以共同標高及對應位置為準，檢查多列橫向同高不能只看每條鋁軌沿自身方向是否水平。",
+    "explanation": "第一列比指定基準的一百零一毫米高一毫米，要下調一毫米；第三列比基準低零點五毫米，要上調同一數值。量測以共同標高及對應位置為準，檢查多列橫向同高不能只看每條鋁軌沿自身方向是否水平。",
+    "optionExplanations": [
+      "第一列改高會使誤差增加",
+      "第三列原本偏低不能再降",
+      "正確：兩列偏差方向與校正量均正確",
+      "不以題設第二列為共同基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜窄幅瓷板支座鋁軌安裝",
+        "url": "https://archatrak.com/resource/how-to-install-porcelain-planks-on-a-pedestal-supported-rail-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2079",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2079,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外架高鋪面軌道與板底承接品管",
+    "question": "選用托盤式底部保護，四片瓷板交會處的保護托盤據圖各角放在頂托象限。現場僅瓷板角碰到支托，托盤一角浮在象限之外。哪項是核心缺失？",
+    "options": [
+      "托盤只要與地磚同色即合格",
+      "只要增加表層填縫就有托盤承座",
+      "瓷磚薄弱問題可由加寬牆邊縫解決",
+      "托盤未按系統配置在自身對應的托座象限"
+    ],
+    "answer": 3,
+    "solution": "這型保護托盤須與角托形成完整配合，每個托盤角按產品示例落在相應象限。即使面磚看似有托，浮出的托盤角仍可能無法按預定承接；要在面磚覆蓋前分層驗證托盤落位與磚角位置。",
+    "explanation": "這型保護托盤須與角托形成完整配合，每個托盤角按產品示例落在相應象限。即使面磚看似有托，浮出的托盤角仍可能無法按預定承接；要在面磚覆蓋前分層驗證托盤落位與磚角位置。",
+    "optionExplanations": [
+      "色彩不影響托盤是否真正落座",
+      "頭部支承問題不能從外表面填縫補救",
+      "牆邊開縫非此托盤角失座原因",
+      "正確：核對的是托盤本體的正確承接"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜鋪面托盤、承托格柵及保護背片",
+        "url": "https://archatrak.com/applications/plate-and-sheet-paver-backing/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2080",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2080,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外架高鋪面軌道與板底承接品管",
+    "question": "業主點交時問：「加板底保護盤是否代表瓷板再也不會碎？」何者是適當說明？",
+    "options": [
+      "保護盤重點是降低破片穿落的風險，不代表不會破裂",
+      "有托盤就不須符合面板強度規格",
+      "托盤主要用來取代防水基層",
+      "禁止任何物件接觸地板即可省略所有查驗"
+    ],
+    "answer": 0,
+    "solution": "板底保護系統是針對意外撞擊破裂後的第二道防護，作用是限制碎片穿落，有些類型同時提供面板承托，但不保證瓷磚本身不碎。面材性能、正常支座構造、膜排水及使用條件仍有各自的要求。",
+    "explanation": "板底保護系統是針對意外撞擊破裂後的第二道防護，作用是限制碎片穿落，有些類型同時提供面板承托，但不保證瓷磚本身不碎。面材性能、正常支座構造、膜排水及使用條件仍有各自的要求。",
+    "optionExplanations": [
+      "正確：正確表達底盤所降低的風險及限制",
+      "面材規格不能靠另加保護盤免除",
+      "托盤不是屋面防水層",
+      "不能以管理宣告取代工程查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜鋪面托盤、承托格柵及保護背片",
+        "url": "https://archatrak.com/applications/plate-and-sheet-paver-backing/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2081",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2081,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外架高鋪面軌道與板底承接品管",
+    "question": "選用原廠黏附式保護片的瓷磚到貨，板背有粉塵，承攬方想先貼片再擦乾板邊。何者是恰當品管？",
+    "options": [
+      "板背不用清，只須表面光滑",
+      "黏貼前確認板背清潔、乾燥、無粉塵並檢查貼合",
+      "只要保護片比磚小就無需全貼合",
+      "貼上後不論接觸情況都可直接覆蓋"
+    ],
+    "answer": 1,
+    "solution": "保護片直接黏在瓷磚背面，底面粉塵或濕氣可能阻礙接觸與黏著。按產品說明應先使板底乾燥乾淨，再確認貼片完整貼合、不在關鍵範圍留下氣泡，並在安裝鋪面前查核黏附情況。",
+    "explanation": "保護片直接黏在瓷磚背面，底面粉塵或濕氣可能阻礙接觸與黏著。按產品說明應先使板底乾燥乾淨，再確認貼片完整貼合、不在關鍵範圍留下氣泡，並在安裝鋪面前查核黏附情況。",
+    "optionExplanations": [
+      "核對位置應是待黏板背",
+      "正確：符合準備及貼合品管的要求",
+      "片尺寸不同不會消除貼合要求",
+      "未確認黏著就覆蓋較難追查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜鋪面托盤、承托格柵及保護背片",
+        "url": "https://archatrak.com/applications/plate-and-sheet-paver-backing/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2082",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2082,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外架高鋪面軌道與板底承接品管",
+    "question": "題設 FRP 格柵系統中，在總長 1940 mm 的一段上依核定圖安排頭尾兩端均落座、支點間距最多 500 mm。最少需幾個沿線支點？",
+    "options": [
+      "3 個",
+      "4 個",
+      "5 個",
+      "6 個"
+    ],
+    "answer": 2,
+    "solution": "沿線兩端都設支點，若四個點只有三個間隔，最多只能覆蓋一千五百毫米。須有四個間隔才能覆蓋一千九百四十毫米，例如等分各四百八十五毫米，故至少五個支點。此數是題設單線點算，不能取代格柵其他方向配置。",
+    "explanation": "沿線兩端都設支點，若四個點只有三個間隔，最多只能覆蓋一千五百毫米。須有四個間隔才能覆蓋一千九百四十毫米，例如等分各四百八十五毫米，故至少五個支點。此數是題設單線點算，不能取代格柵其他方向配置。",
+    "optionExplanations": [
+      "僅兩跨無法覆蓋全長",
+      "四點只有三個間隔",
+      "正確：五點有四個合格間隔",
+      "可多設但不是最少數量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜鋪面托盤、承托格柵及保護背片",
+        "url": "https://archatrak.com/applications/plate-and-sheet-paver-backing/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2083",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2083,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外架高鋪面軌道與板底承接品管",
+    "question": "本案以 FRP 格柵形成連續承托層，再以帶間隔片的橡膠墊承托瓷板角。樣板中工班把橡膠墊全部放到格柵下面，哪項說明正確？",
+    "options": [
+      "墊片放哪一層都一樣",
+      "格柵下墊會讓板與板的縫寬更準確",
+      "橡膠墊唯一用途是遮住防水膜",
+      "指定墊在瓷板與格柵之間，才可承托板角及控制板縫"
+    ],
+    "answer": 3,
+    "solution": "此系統的格柵由下方支座承托，帶間隔片的橡膠墊則放在格柵上、瓷板角下；其凸片要伸入面板交界才能定位板縫。移到格柵下雖仍看得到墊料，但失去所要求的局部板角接觸與面層定位。",
+    "explanation": "此系統的格柵由下方支座承托，帶間隔片的橡膠墊則放在格柵上、瓷板角下；其凸片要伸入面板交界才能定位板縫。移到格柵下雖仍看得到墊料，但失去所要求的局部板角接觸與面層定位。",
+    "optionExplanations": [
+      "介面次序改變會改變功能",
+      "格柵下沒有瓷板接縫可供定位",
+      "不是為了遮蔽防水膜",
+      "正確：符合兩個材料層的接觸及分隔方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜鋪面托盤、承托格柵及保護背片",
+        "url": "https://archatrak.com/applications/plate-and-sheet-paver-backing/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2084",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2084,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外架高鋪面軌道與板底承接品管",
+    "question": "架高硬木格板的邊部修切削到背向補強橫條，班組說剩餘木條在外觀上仍平行即可。依製造商說明，應查哪一項？",
+    "options": [
+      "依切後輪廓重新核對並在必要時移配置背面支撐橫條",
+      "只測木面漆光澤",
+      "靠架高支座墊住每一根獨立木條，不查背條",
+      "切去橫條正可增加面板束合"
+    ],
+    "answer": 0,
+    "solution": "硬木架空格板不同於一整片瓷板，表面木條由背面的橫條組成完整板件。若沿牆裁切傷及原本的背條，須依原廠細部檢視是否重置背條使切後板件仍妥善連結；木條彼此平行並不能說明板件仍完整。",
+    "explanation": "硬木架空格板不同於一整片瓷板，表面木條由背面的橫條組成完整板件。若沿牆裁切傷及原本的背條，須依原廠細部檢視是否重置背條使切後板件仍妥善連結；木條彼此平行並不能說明板件仍完整。",
+    "optionExplanations": [
+      "正確：查驗修切後板件的實際連結構造",
+      "面漆光澤與背面承托連接無關",
+      "忽略橫條會遺漏板件組合",
+      "切除連接不會自動提高整體性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜架高硬木格板支座安裝",
+        "url": "https://archatrak.com/resource/how-to-install-ipe-structural-wood-tiles-on-pedestals/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2085",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2085,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外架高鋪面軌道與板底承接品管",
+    "question": "現場收到硬木格板與瓷板，兩類板採同色支座；硬木板角有原廠特製槽。該槽的正確用途是什麼？",
+    "options": [
+      "儲存清洗水",
+      "配合專有螺絲與墊片組件定位或連結木板",
+      "作為瓷板的濕式填縫空間",
+      "放置露臺排水管"
+    ],
+    "answer": 1,
+    "solution": "這系列硬木格板預留角槽是為了與其專用螺絲和墊片組件配合，而不是目的不明的排水槽。到貨時可藉角件、背條及系統詳圖確認配套零件，不能僅因兩種面材可裝在同色支座上就互換固定方法。",
+    "explanation": "這系列硬木格板預留角槽是為了與其專用螺絲和墊片組件配合，而不是目的不明的排水槽。到貨時可藉角件、背條及系統詳圖確認配套零件，不能僅因兩種面材可裝在同色支座上就互換固定方法。",
+    "optionExplanations": [
+      "槽與專用角件配合，不是蓄水容器",
+      "正確：是製造商指定的角槽用途",
+      "木格板角槽不是瓷板濕式灰縫",
+      "不是管線安裝位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜架高硬木格板支座安裝",
+        "url": "https://archatrak.com/resource/how-to-install-ipe-structural-wood-tiles-on-pedestals/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2086",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2086,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外架高鋪面軌道與板底承接品管",
+    "question": "以薄墊片架在既有有坡陽臺上，回報單稱「墊片固定高度，所以有坡基層上的板面會自動完全水平」。何者正確？",
+    "options": [
+      "固定高度配件一定可自動修正任意坡度",
+      "只要留縫即可讓板面水平",
+      "固定厚度先提供固定分隔，不等同每點都能調高找平",
+      "將基層坡向倒過來即可保持正向排水"
+    ],
+    "answer": 2,
+    "solution": "定厚橡膠墊通常用於低淨空，不具連續旋調機制；若各點使用同厚墊，就不會憑空抵銷基面高差。須分別核對題設的基層坡度、完成面目標與產品可用堆疊方式，若需自由找平應採相符或另核定的系統。",
+    "explanation": "定厚橡膠墊通常用於低淨空，不具連續旋調機制；若各點使用同厚墊，就不會憑空抵銷基面高差。須分別核對題設的基層坡度、完成面目標與產品可用堆疊方式，若需自由找平應採相符或另核定的系統。",
+    "optionExplanations": [
+      "原件固定厚不能修正任意坡度",
+      "留縫與標高各有不同功能",
+      "正確：正確指出低高度配件與可調支座的差別",
+      "倒坡不會自動維持正向排水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜低淨空陽臺墊片架高與開縫排水",
+        "url": "https://archatrak.com/applications/pad-supported-pavers/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2087",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2087,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外架高鋪面軌道與板底承接品管",
+    "question": "初步平面未釐清軌向，導致鋁軌系統提送沿軌與跨軌兩方向皆使用同一支座間距。原廠說明中應核對什麼資料再決定？",
+    "options": [
+      "只要總支座數正確就可忽略排列",
+      "只量瓷板表面粗度",
+      "兩方向只需取每個軌段的平均長度",
+      "按板型寬度、軌向、預期使用荷載確認兩方向的實際配置"
+    ],
+    "answer": 3,
+    "solution": "軌道系統中的支座一方面沿軌承接軌段，另方面由各軌承托板面；兩方向對應的尺寸和受力條件不必相同。原廠要求依板寬及預期承載規畫間距，查核應以具方向的配置圖與產品適用資料為準，而非把相同間距當成通則。",
+    "explanation": "軌道系統中的支座一方面沿軌承接軌段，另方面由各軌承托板面；兩方向對應的尺寸和受力條件不必相同。原廠要求依板寬及預期承載規畫間距，查核應以具方向的配置圖與產品適用資料為準，而非把相同間距當成通則。",
+    "optionExplanations": [
+      "支座總數不代表各支點位置適當",
+      "表面粗度是另一項性能",
+      "平均軌長不能定義個別支承方向",
+      "正確：符合配置需依使用條件與板型的原則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Archatrak｜窄幅瓷板支座鋁軌安裝",
+        "url": "https://archatrak.com/resource/how-to-install-porcelain-planks-on-a-pedestal-supported-rail-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1716",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1716,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "某泵組連底座的重力是 16 kN，四個隔振器確實平均承載，裝妥並解除運輸固定後每個均壓縮 20 mm。只計單個支承的垂直靜態剛度，是多少？",
+    "options": [
+      "200 kN/m",
+      "800 kN/m",
+      "80 kN/m",
+      "20 kN/m"
+    ],
+    "answer": 0,
+    "solution": "每個支承承受四分之一的重力，即 4 kN。20 mm 應換算為 0.020 m，因此各支承剛度為 4÷0.020＝200 kN/m；不可用整台重量除以單個支承撓度。",
+    "explanation": "每個支承承受四分之一的重力，即 4 kN。20 mm 應換算為 0.020 m，因此各支承剛度為 4÷0.020＝200 kN/m；不可用整台重量除以單個支承撓度。",
+    "optionExplanations": [
+      "正確：使用單點實際荷載和公尺撓度",
+      "是四支承合計剛度",
+      "使用了不對應的荷載或撓度",
+      "直接拿撓度數字當成剛度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals Ch.8：Sound and Vibration",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/f17_ch08/f17_ch08_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1717",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1717,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "機組重力及彈簧改選後，甲案的承重比乙案大一倍，總垂直剛度也是乙案兩倍。兩案的單自由度模型均為線性。哪個量相同？",
+    "options": [
+      "兩案總重量",
+      "兩案垂直固有頻率",
+      "兩案所有工況樓板受力",
+      "兩案所需安裝面積"
+    ],
+    "answer": 1,
+    "solution": "單自由度固有頻率取決於剛度與所承質量之比。甲案的剛度和質量同比例增加，這個比值與乙案相同，因此垂直固有頻率不變；不能由此推定實際動力或設備其他性質相同。",
+    "explanation": "單自由度固有頻率取決於剛度與所承質量之比。甲案的剛度和質量同比例增加，這個比值與乙案相同，因此垂直固有頻率不變；不能由此推定實際動力或設備其他性質相同。",
+    "optionExplanations": [
+      "題設重力相差兩倍",
+      "正確：剛度除質量相同",
+      "激振荷載並未指定",
+      "安裝外形未知"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals Ch.8：Sound and Vibration",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/f17_ch08/f17_ch08_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1718",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1718,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "施工人員量得一個機腳載入前後的彈簧高度各為 123 mm、91 mm。設計表指定壓縮 25±3 mm，其他條件暫不論。查驗結果應如何記？",
+    "options": [
+      "壓縮25 mm合格",
+      "壓縮4 mm合格",
+      "壓縮32 mm，超過上限4 mm",
+      "壓縮91 mm，無法比較"
+    ],
+    "answer": 2,
+    "solution": "檢查的是載入前後長度差：123－91＝32 mm。上限是 25＋3＝28 mm，故超過 4 mm，應再核對實際分荷載及彈簧選型，而不是直接照抄設計值。",
+    "explanation": "檢查的是載入前後長度差：123－91＝32 mm。上限是 25＋3＝28 mm，故超過 4 mm，應再核對實際分荷載及彈簧選型，而不是直接照抄設計值。",
+    "optionExplanations": [
+      "25是設計中心值",
+      "4是超限幅度",
+      "正確：依量測差再比較上限",
+      "91是載入後剩餘高度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications Ch.39：Testing, Adjusting and Balancing",
+        "url": "https://handbook.ashrae.org/handbooks/A19/SI/a19_ch39/a19_ch39_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1719",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1719,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "風機啟停掠過某窄轉速範圍時明顯抖動，定速後振幅反而下降。哪項最有助於辨認是經過模態而不是只由最高轉速決定？",
+    "options": [
+      "以最高轉速的振動值代表整段啟停過程",
+      "只比對運轉前後的平均聲壓",
+      "測啟動總時間，但不記錄轉速和振動",
+      "同步記錄振動幅度與轉速，查看震幅峰值是否固定出現在一段轉速"
+    ],
+    "answer": 3,
+    "solution": "如果共振是重要因素，振動峰值常集中在激振頻率接近模態的區段。把瞬間轉速和振動量測對時比較，可定位這個區段；最高轉速的一筆資料不能描述啟停過程。",
+    "explanation": "如果共振是重要因素，振動峰值常集中在激振頻率接近模態的區段。把瞬間轉速和振動量測對時比較，可定位這個區段；最高轉速的一筆資料不能描述啟停過程。",
+    "optionExplanations": [
+      "單一速度看不到過渡峰值",
+      "聲壓平均會掩蓋短時結構振動",
+      "總時間不能對上實際的峰值轉速",
+      "正確：同步量測能追蹤共振區段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications Ch.39：Testing, Adjusting and Balancing",
+        "url": "https://handbook.ashrae.org/handbooks/A19/SI/a19_ch39/a19_ch39_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1720",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1720,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "測試人員在旋轉機組量到一個與每圈一次對應的 16 Hz 峰值。在沒有減速機、也不計其他階次下，軸轉速是多少？",
+    "options": [
+      "960 rpm",
+      "16 rpm",
+      "60 rpm",
+      "1920 rpm"
+    ],
+    "answer": 0,
+    "solution": "每圈一次代表波形峰值頻率等於每秒轉數。16 Hz 即每秒 16 圈，再乘每分鐘 60 秒，得到 960 rpm。若是葉片通過等多次激振，就不能套用這項一倍頻條件。",
+    "explanation": "每圈一次代表波形峰值頻率等於每秒轉數。16 Hz 即每秒 16 圈，再乘每分鐘 60 秒，得到 960 rpm。若是葉片通過等多次激振，就不能套用這項一倍頻條件。",
+    "optionExplanations": [
+      "正確：16乘60得到每分鐘圈數",
+      "混用每秒與每分鐘",
+      "單用換算係數未乘頻率",
+      "誤認每秒頻率應再乘二"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals Ch.8：Sound and Vibration",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/f17_ch08/f17_ch08_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1721",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1721,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "監測點的位移是理想單頻正弦振動。兩個工況位移峰值相同，乙頻率是甲的兩倍。若驗收項目是速度峰值，而非位移峰值，乙相對甲為何？",
+    "options": [
+      "一半",
+      "兩倍",
+      "四倍",
+      "相同"
+    ],
+    "answer": 1,
+    "solution": "正弦位移對時間微分得速度，速度峰值等於角頻率乘位移峰值。位移不變、頻率加倍，速度峰值即加倍；若改問加速度峰值，才會隨角頻率平方變化。",
+    "explanation": "正弦位移對時間微分得速度，速度峰值等於角頻率乘位移峰值。位移不變、頻率加倍，速度峰值即加倍；若改問加速度峰值，才會隨角頻率平方變化。",
+    "optionExplanations": [
+      "頻率上升不會讓相同振幅的速度變小",
+      "正確：速度幅值與頻率一次成正比",
+      "平方倍率適用於加速度而非速度",
+      "位移一致不代表速度一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals Ch.8：Sound and Vibration",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/f17_ch08/f17_ch08_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1722",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1722,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "相鄰閱讀室的機房門開啟時讀值上升，門關後聲音顯著下降；設備基座振動運轉前後相同，本題設定主要經過門洞傳入。優先改善哪一處？",
+    "options": [
+      "優先改用更硬的機腳彈簧",
+      "先增加室內吸音板，但保留原門洞所有漏縫",
+      "檢查機房門、框與底縫的空氣音隔絕",
+      "先把風管加裝消音箱，不查看門洞"
+    ],
+    "answer": 2,
+    "solution": "題目指定主要路徑是機房門洞傳出的空氣音，應檢查門葉與四周接縫和底部閉合，必要時選用合適的整體門組。只更改設備支承不能修補這條聲音路徑。",
+    "explanation": "題目指定主要路徑是機房門洞傳出的空氣音，應檢查門葉與四周接縫和底部閉合，必要時選用合適的整體門組。只更改設備支承不能修補這條聲音路徑。",
+    "optionExplanations": [
+      "支承修改不處理門縫",
+      "吸音與封阻已確認的門洞漏音不同",
+      "正確：對應已辨認的空氣音路徑",
+      "未針對已量測確認的門洞路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications Ch.49：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/IP/A19_Ch49/a19_ch49_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1723",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1723,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "安裝後核對設備下方的隔振運動間隙，發現一塊續作工序留下的臨時木楔仍同時頂住基座及樓板。合理做法是？",
+    "options": [
+      "保留木楔並調整隔振器預壓",
+      "把木楔降低一點，但仍使兩端接觸",
+      "將臨時墊塊直接改列永久防側移構件",
+      "依核定程序確認非永久支撐後移除，並複查自由間隙"
+    ],
+    "answer": 3,
+    "solution": "臨時楔塊若持續同時接觸上、下兩側，會提供額外的硬接觸路徑。確認其不是操作安全所需的永久支承或限位構件後，依程序解除並核對運轉間隙。",
+    "explanation": "臨時楔塊若持續同時接觸上、下兩側，會提供額外的硬接觸路徑。確認其不是操作安全所需的永久支承或限位構件後，依程序解除並核對運轉間隙。",
+    "optionExplanations": [
+      "未解除平行硬接觸",
+      "改厚度但維持兩端接觸仍有旁路",
+      "臨時楔塊不能替代核准限位構件",
+      "正確：復核用途再移除並量間隙"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications Ch.49：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/IP/A19_Ch49/a19_ch49_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1724",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1724,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "兩端設支座的 18 kN 機組沿 3 m 支承線安裝，重心距左端支座 1 m，忽略其他力。依靜力平衡左右分荷載為何？",
+    "options": [
+      "左12 kN、右6 kN",
+      "左9 kN、右9 kN",
+      "左6 kN、右12 kN",
+      "左右均18 kN"
+    ],
+    "answer": 0,
+    "solution": "以左支座取矩，右反力乘 3 m 等於 18 kN 乘 1 m，故右 6 kN；再由豎向力平衡得左 12 kN。偏心機組不宜只按相同機腳數量均分。",
+    "explanation": "以左支座取矩，右反力乘 3 m 等於 18 kN 乘 1 m，故右 6 kN；再由豎向力平衡得左 12 kN。偏心機組不宜只按相同機腳數量均分。",
+    "optionExplanations": [
+      "正確：矩與總力均平衡",
+      "重心明顯偏左",
+      "把較重側顛倒",
+      "總反力多算一倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals Ch.8：Sound and Vibration",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/f17_ch08/f17_ch08_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1725",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1725,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "設備上方空間有限，有人建議用原隔振器但現場增加極重的慣性座。未改彈簧前，何項須先核對？",
+    "options": [
+      "只核對新底座平面尺寸，不查靜重",
+      "檢查增加的支承分荷載、行程和原結構承載，再決定是否改選",
+      "只以設備運轉電流不變作為保留原隔振器依據",
+      "採用舊選型資料，假定增加重量不會改變工作撓度"
+    ],
+    "answer": 1,
+    "solution": "加重底座不是無條件的改善，原有彈簧在新增重量下會改變工作撓度，也可能失去運動餘量或超載。應依分荷載檢核各支座，並檢查樓板、吊架等最終承重系統。",
+    "explanation": "加重底座不是無條件的改善，原有彈簧在新增重量下會改變工作撓度，也可能失去運動餘量或超載。應依分荷載檢核各支座，並檢查樓板、吊架等最終承重系統。",
+    "optionExplanations": [
+      "尺寸合適不能證明承重",
+      "正確：同時核對隔振器及原結構",
+      "運轉電流不能代替承重查核",
+      "同剛度下增加荷載會改變工作撓度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications Ch.49：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/IP/A19_Ch49/a19_ch49_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1726",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1726,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "混凝土慣性座下的彈簧有額定靜撓度；監造發現泵和馬達裝到撓曲明顯的細長鋼承架上。哪項最能說明查驗重點？",
+    "options": [
+      "柔軟承架一定能增加泵的水頭",
+      "馬達底座歪斜只影響塗裝",
+      "應另查共用承架剛度及泵與馬達對心，彈簧合規不能代替",
+      "兩台重量相近就保證對心"
+    ],
+    "answer": 2,
+    "solution": "隔振彈簧的柔度用來減少傳遞力，不代表機組上部可以用柔軟承架。泵和馬達的連接需要有足夠剛度的共同支承及適當對心，避免機座自身變形變成另一問題。",
+    "explanation": "隔振彈簧的柔度用來減少傳遞力，不代表機組上部可以用柔軟承架。泵和馬達的連接需要有足夠剛度的共同支承及適當對心，避免機座自身變形變成另一問題。",
+    "optionExplanations": [
+      "無法由架體柔度推知水頭",
+      "對心會受架體及變形影響",
+      "正確：底座承架和隔振支承要分別核對",
+      "重量相近並不約束軸相對位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications Ch.49：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/IP/A19_Ch49/a19_ch49_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1727",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1727,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "裝好風管軟接頭後，發現織物沿風管方向拉得筆直繃緊。供應商說只要材質叫軟接頭就能隔振。何者較合理？",
+    "options": [
+      "另跨接金屬拉桿固定兩個接頭法蘭",
+      "證明接頭材料符合防火要求後就結案",
+      "增加軸向張力，讓接頭完全不能皺折",
+      "按安裝要求核查接頭對中、鬆量及壓差下狀態"
+    ],
+    "answer": 3,
+    "solution": "柔性接頭的隔離能力取決於安裝形態及正常運轉狀態。接頭若被拉緊，變位可能經張力傳過去；應核對對中與允許鬆量，並觀察帶壓運轉時是否仍保持所需柔度。",
+    "explanation": "柔性接頭的隔離能力取決於安裝形態及正常運轉狀態。接頭若被拉緊，變位可能經張力傳過去；應核對對中與允許鬆量，並觀察帶壓運轉時是否仍保持所需柔度。",
+    "optionExplanations": [
+      "新跨接可能傳遞振動",
+      "材料防火與撓性安裝是不同條件",
+      "拉緊可能增加力路",
+      "正確：同時檢查安裝與運轉狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications Ch.49：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/IP/A19_Ch49/a19_ch49_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1728",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1728,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "出風口在控制閥收小時發出明顯嘯音，將相同風機振動設定保持不變、只把該末端閥開大後聲音消失。本題主要是末端氣流發聲，哪個措施方向正確？",
+    "options": [
+      "檢查末端風量、速度與壓差分配，控制局部氣流噪音",
+      "立即把整組設備彈簧加倍數量",
+      "更換與末端無直接關係的地板磁磚",
+      "只核對機房樓板厚度"
+    ],
+    "answer": 0,
+    "solution": "噪音會隨該末端的節流狀態改變，題設並排除主要振動支承因素。應優先查末端閥壓降及速度分配，必要時由風量及靜壓控制找出異常的流動聲源。",
+    "explanation": "噪音會隨該末端的節流狀態改變，題設並排除主要振動支承因素。應優先查末端閥壓降及速度分配，必要時由風量及靜壓控制找出異常的流動聲源。",
+    "optionExplanations": [
+      "正確：直接處理已確認的末端聲源",
+      "不改變末端節流條件",
+      "地坪貼面不是主要聲源",
+      "樓板厚度不校核氣流速度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications Ch.49：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/IP/A19_Ch49/a19_ch49_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1729",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1729,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "新泵第一次驗收時在空管狀態調平，注水後彈簧高度與各機腳水平讀值改變。應以哪個狀態判斷永久運轉安裝？",
+    "options": [
+      "一律由首次空管讀值決定",
+      "記錄正常充水工作狀態的分荷載與撓度，並按安裝要求再次查驗",
+      "只記外箱重量",
+      "注水前後平均，無須查運轉配置"
+    ],
+    "answer": 1,
+    "solution": "泵、底座及與其共同支承的管件處於實際工作配置時，質量和各支點的荷載才與設計工況相符。應記錄滿足驗收條件下的狀態再量撓度、間隙與調平，不宜只用運輸或空管重量。",
+    "explanation": "泵、底座及與其共同支承的管件處於實際工作配置時，質量和各支點的荷載才與設計工況相符。應記錄滿足驗收條件下的狀態再量撓度、間隙與調平，不宜只用運輸或空管重量。",
+    "optionExplanations": [
+      "空管狀態的支承荷載可能不同",
+      "正確：以實際工作配置查隔振支承",
+      "外箱重量不代表工作重量",
+      "兩工況平均沒有依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications Ch.39：Testing, Adjusting and Balancing",
+        "url": "https://handbook.ashrae.org/handbooks/A19/SI/a19_ch39/a19_ch39_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1730",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1730,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "量測報告只有機房關機的背景振動，閱讀室則只有啟機後值。要查閱讀室的振動增量，還缺什麼？",
+    "options": [
+      "在同一時段於機房改量第二個關機點",
+      "在走道取關機基線，當成閱讀室同一背景",
+      "在閱讀室同測點、同方向及相當條件另取設備關機基線",
+      "用兩房讀值直接相加作為背景修正"
+    ],
+    "answer": 2,
+    "solution": "不同樓層及房間的背景振動不能互相代替。希望辨認設備影響時，應在同一接收位置保留相同測點及方向的啟停資料，並盡量維持其他干擾條件一致。",
+    "explanation": "不同樓層及房間的背景振動不能互相代替。希望辨認設備影響時，應在同一接收位置保留相同測點及方向的啟停資料，並盡量維持其他干擾條件一致。",
+    "optionExplanations": [
+      "多量機房仍缺接收點背景",
+      "相鄰位置不能取代受影響空間",
+      "正確：同位置關機資料才可比較",
+      "不同接收位置不可直接相加校正"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications Ch.39：Testing, Adjusting and Balancing",
+        "url": "https://handbook.ashrae.org/handbooks/A19/SI/a19_ch39/a19_ch39_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1731",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1731,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "現場只量機組頂板的水平振動，就用結果宣稱「隔振後樓板的垂直振動已符合目標」。應怎麼評讀？",
+    "options": [
+      "機組水平振幅本來就等於樓板垂直振幅",
+      "頂板讀值乘設備高度即可換算樓板反應",
+      "只要用同一支感測器，測點方向可任意改",
+      "另量指定樓板位置的垂直分量，並以對應的測試條件比較"
+    ],
+    "answer": 3,
+    "solution": "機組上部反應和隔振器下方樓板的傳遞反應不同，方向也不同，不能用一筆水平資料證明樓板垂直目標。應按照驗收所指的接收點、方向及運轉條件測試。",
+    "explanation": "機組上部反應和隔振器下方樓板的傳遞反應不同，方向也不同，不能用一筆水平資料證明樓板垂直目標。應按照驗收所指的接收點、方向及運轉條件測試。",
+    "optionExplanations": [
+      "忽略設備與結構傳遞差異",
+      "沒有通用高度換算",
+      "儀器一致不會讓方向等價",
+      "正確：量測量與驗收標準必須相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications Ch.39：Testing, Adjusting and Balancing",
+        "url": "https://handbook.ashrae.org/handbooks/A19/SI/a19_ch39/a19_ch39_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1732",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1732,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "為避免特殊工況時設備移位，圖說另設具正常運轉間隙的限位器。完工卻把限位器調成一啟機即貼住工作底座。優先處理方式？",
+    "options": [
+      "按核定設計恢復正常運轉間隙並驗證限位功能仍在",
+      "拆除全部限位器且不再查任何工況",
+      "把限位器當成一般持續承重彈簧",
+      "在不複核下任意加大所有間隙"
+    ],
+    "answer": 0,
+    "solution": "限位器是為特定偏移提供約束，題設要求在正常運轉階段保有設計間隙。若平時持續接觸可能限制隔振；應依核定尺寸調回並確認特殊工況仍能依設計作用。",
+    "explanation": "限位器是為特定偏移提供約束，題設要求在正常運轉階段保有設計間隙。若平時持續接觸可能限制隔振；應依核定尺寸調回並確認特殊工況仍能依設計作用。",
+    "optionExplanations": [
+      "正確：兼顧兩種工況與設計要求",
+      "無權取消所需安全功能",
+      "用途不同不應當一般承重點",
+      "任意改大可能喪失限位目的"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications Ch.49：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/IP/A19_Ch49/a19_ch49_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1733",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1733,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "題設左右兩個線性並聯隔振支點各為 120 kN/m，且工況假設底座只作平移不轉動。若新增總垂直力 2.4 kN，共同壓縮量多少？",
+    "options": [
+      "20 mm",
+      "10 mm",
+      "5 mm",
+      "100 mm"
+    ],
+    "answer": 1,
+    "solution": "題目限制兩支點位移相同，並聯剛度是 120＋120＝240 kN/m。以 2.4 kN 除以 240 kN/m 得 0.010 m，也就是 10 mm；不可使用只有一支彈簧的剛度。",
+    "explanation": "題目限制兩支點位移相同，並聯剛度是 120＋120＝240 kN/m。以 2.4 kN 除以 240 kN/m 得 0.010 m，也就是 10 mm；不可使用只有一支彈簧的剛度。",
+    "optionExplanations": [
+      "只用了單支剛度",
+      "正確：先合計剛度再以總力相除",
+      "相當於多算剛度或少算力",
+      "換算位移尺度錯誤"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals Ch.8：Sound and Vibration",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/f17_ch08/f17_ch08_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1734",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1734,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "分包商提議以墊材商品標示的最佳隔離值作為所有小馬達的完工證明，但實際各機腳壓力和激振頻率不同。何者正確？",
+    "options": [
+      "用型錄單一峰值直接套在所有機腳上",
+      "改按機組總重量選墊，但不核對各腳分荷載",
+      "先核對墊材在實際荷載與頻率下的選型及安裝條件",
+      "只按設備額定功率分級，不看激振頻率"
+    ],
+    "answer": 2,
+    "solution": "同一種彈性材料如果在不同壓力範圍使用，工作變形和其對振動的反應可能改變；隔振也隨激振頻率而異。型錄數據應核對試驗及使用條件，而非任意沿用單一最佳值。",
+    "explanation": "同一種彈性材料如果在不同壓力範圍使用，工作變形和其對振動的反應可能改變；隔振也隨激振頻率而異。型錄數據應核對試驗及使用條件，而非任意沿用單一最佳值。",
+    "optionExplanations": [
+      "忽略型錄試驗與操作條件差別",
+      "總重無法反映偏心及壓力分配",
+      "正確：實際荷載、頻率和安裝都影響適用性",
+      "名目功率不能代表激振頻率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals Ch.8：Sound and Vibration",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/f17_ch08/f17_ch08_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1735",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1735,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電設備隔振與現場驗證",
+    "question": "同一棟樓機房改在安靜空間正上方，設計要同時處理風管連接與設備支承。哪個契約查驗安排較完整？",
+    "options": [
+      "只在採購時看設備型號",
+      "把空間最終目標改寫成「有彈簧」即可",
+      "只要求顧問核定設備重量",
+      "分別指定設備支承與各接頭查驗，另在接收空間按指定工況複測"
+    ],
+    "answer": 3,
+    "solution": "支承、接頭和穿越構造可形成不同傳遞路徑；訂購合格元件不表示完工後整體即合格。除了查驗設備及連接細部，也應依專案指定工況在真正受影響的房間量測。",
+    "explanation": "支承、接頭和穿越構造可形成不同傳遞路徑；訂購合格元件不表示完工後整體即合格。除了查驗設備及連接細部，也應依專案指定工況在真正受影響的房間量測。",
+    "optionExplanations": [
+      "型號不能代表安裝結果",
+      "有隔振元件不等於達到接收端目標",
+      "重量只是選型一部分",
+      "正確：涵蓋元件、介面及結果的驗收"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Applications Ch.49：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/IP/A19_Ch49/a19_ch49_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1978",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1978,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "甲規劃新劃定24公頃休閒農業區，土地由都市及非都市土地組成，沒有特殊上限放寬或既有區例外。只問第3條一般面積範圍，何者正確？",
+    "options": [
+      "不足，混合區至少25公頃，尚差1公頃",
+      "足夠，只要全部或部分都是都市土地，最低10公頃",
+      "足夠，混合區最低20公頃",
+      "不足，混合區一律至少50公頃"
+    ],
+    "answer": 0,
+    "solution": "第3條第二項按土地性質區分面積範圍。都市與非都市混合區應在25公頃以上、300公頃以下；24公頃未達門檻，差1公頃。全部為都市土地的10公頃門檻與全部非都市的50公頃門檻，不得套到混合案。",
+    "explanation": "第3條第二項按土地性質區分面積範圍。都市與非都市混合區應在25公頃以上、300公頃以下；24公頃未達門檻，差1公頃。全部為都市土地的10公頃門檻與全部非都市的50公頃門檻，不得套到混合案。",
+    "optionExplanations": [
+      "正確：A 正確，適用混合區的下限二十五。",
+      "B 十公頃限整區均為都市土地。",
+      "C 條文的混合區下限為二十五而非二十。",
+      "D 五十公頃適用整區非都市土地。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 3 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1979",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1979,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "一個規劃中的休閒農業區橫跨甲、乙兩縣；範圍內甲縣占90公頃、乙縣占110公頃。按第4條，由何機關擬具規劃書申請劃定？",
+    "options": [
+      "由規劃最早提出的甲縣主管機關，不問面積",
+      "由乙縣主管機關擬具規劃書，向中央主管機關申請",
+      "由兩縣各自行劃定，各自公布，不必送中央",
+      "由全區農場業者直接擬定核准，不需縣市政府"
+    ],
+    "answer": 1,
+    "solution": "第4條跨越直轄市或縣市時，以劃定範圍內面積較大的地方主責擬規劃書。本案乙有110公頃，較甲多20，應由乙縣主管機關擬書向中央申請劃定。地方居民或業者的建議書另是一種參與方式。",
+    "explanation": "第4條跨越直轄市或縣市時，以劃定範圍內面積較大的地方主責擬規劃書。本案乙有110公頃，較甲多20，應由乙縣主管機關擬書向中央申請劃定。地方居民或業者的建議書另是一種參與方式。",
+    "optionExplanations": [
+      "A 提出時間不是法定主責判準。",
+      "正確：B 正確，乙占面積較大且劃定仍向中央申請。",
+      "C 地方不能分別改為自行最終劃定。",
+      "D 業者可建議，不是劃定核准機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 4 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1980",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1980,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "地方規劃兩個休閒農業區候選方案，一案全為都市土地、另一案全為非都市土地。兩案已附基本地籍資料。依第5條，使用分區統計表有什麼區別？",
+    "options": [
+      "兩類一律只須附用地編定統計，不問分區",
+      "非都市土地免附分區統計",
+      "都市土地附使用分區統計表；非都市土地另要處理分區及用地編定統計",
+      "都市土地附地價統計，非都市土地附成交價即可"
+    ],
+    "answer": 2,
+    "solution": "第5條要求都市土地附土地使用分區統計表；非都市土地應附土地使用分區及用地編定統計表。因此只附地號清冊不夠，非都市方案還要呈現用地編定種類，不能把兩類資料用同一張面積或地價統計代替。",
+    "explanation": "第5條要求都市土地附土地使用分區統計表；非都市土地應附土地使用分區及用地編定統計表。因此只附地號清冊不夠，非都市方案還要呈現用地編定種類，不能把兩類資料用同一張面積或地價統計代替。",
+    "optionExplanations": [
+      "A 都市地資料不能用非都市用地編定取代。",
+      "B 非都市案須同時處理分區及編定統計。",
+      "正確：C 正確，清楚區分兩套土地管制資訊。",
+      "D 成交或地價統計不是本款要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 5 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1981",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1981,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "休閒農業區內供公共使用的衛生設施已取得容許使用，但原地主的土地使用同意失效，推動組織也未取得續期文件。按第8條，主管機關應如何處理？",
+    "options": [
+      "只要還有遊客進出，就由管理組織自行延長同意",
+      "已取得一次容許使用，土地同意效期再不影響",
+      "以清潔費收入取代土地使用同意文件",
+      "應廢止容許使用並通知區域計畫或都市計畫主管機關處理"
+    ],
+    "answer": 3,
+    "solution": "第8條第三項把「未持續取得土地使用同意文件」列為應廢止容許使用的事由，並要求通知相關計畫主管機關依規定處理。是否供公共使用用於其他要件，不能證明地主同意在權源到期後仍有效。",
+    "explanation": "第8條第三項把「未持續取得土地使用同意文件」列為應廢止容許使用的事由，並要求通知相關計畫主管機關依規定處理。是否供公共使用用於其他要件，不能證明地主同意在權源到期後仍有效。",
+    "optionExplanations": [
+      "A 遊客使用不會續展地主同意。",
+      "B 容許使用還受持續土地權源條件約束。",
+      "C 經營收入不替代法定用地文件。",
+      "正確：D 正確，包含廢止及對相關主管機關的通知。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 8 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1982",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1982,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "一塊已確認符合第9條第一項第一款第二目的非都市林業用地，位於休閒農業區內，未申請興建農舍。下列哪一種計畫屬此種林業用地可申請的休閒農業設施？",
+    "options": [
+      "休閒步道",
+      "農特產品零售設施",
+      "景觀設施",
+      "農業體驗設施"
+    ],
+    "answer": 0,
+    "solution": "第9條將特定非都市林業用地限於申請第8條第一款至第九款的設施，休閒步道列第七款，故在可申請清單內。景觀、農業體驗及農特產品零售在第十款以後，不會因同屬休閒農業設施就都能申請。",
+    "explanation": "第9條將特定非都市林業用地限於申請第8條第一款至第九款的設施，休閒步道列第七款，故在可申請清單內。景觀、農業體驗及農特產品零售在第十款以後，不會因同屬休閒農業設施就都能申請。",
+    "optionExplanations": [
+      "正確：A 正確，休閒步道為第七款。",
+      "B 零售為第十三款，超出林業用地適用範圍。",
+      "C 景觀為第十款，已超出。",
+      "D 農業體驗為第十一款，不在此林業用地清單。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 9 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1983",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1983,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "休閒農業區擬設公共眺望設施，設計高度12公尺。僅問第10條所列眺望設施超過一般10.5公尺時的例外途徑。何者正確？",
+    "options": [
+      "眺望用途自動免高度限制，不須文件",
+      "須提安全無虞證明，報中央主管機關核准後才可能適用例外",
+      "由營造廠在圖說上註明即可不受規定拘束",
+      "任何設施報地方政府備查就能超高"
+    ],
+    "answer": 1,
+    "solution": "第10條一般高度上限是10.5公尺。眺望設施是列舉可就高度申請例外的種類，但仍須提出安全無虞的證明，送中央主管機關核准；本案12公尺明顯超過一般上限，不能只因用途屬眺望就直接通過。",
+    "explanation": "第10條一般高度上限是10.5公尺。眺望設施是列舉可就高度申請例外的種類，但仍須提出安全無虞的證明，送中央主管機關核准；本案12公尺明顯超過一般上限，不能只因用途屬眺望就直接通過。",
+    "optionExplanations": [
+      "A 將例外申請資格誤作自動豁免。",
+      "正確：B 正確，證明及中央核准缺一不可。",
+      "C 施工單位圖說註記不替代法定證明與核准。",
+      "D 不僅有種類限制，且非地方備查即准。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 10 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1984",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1984,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "休閒農業區規劃一處公共農業設施，占用部分私有地及部分公有地。按第11條，土地使用同意文件如何取得？",
+    "options": [
+      "公地與私地都只由推動組織自行簽名",
+      "私有地免公證，公有地找任一鄰地所有人同意",
+      "公有地向管理機關取得文件；私人土地使用同意應經法院或民間公證人公證",
+      "兩類只用地政登記謄本取代同意"
+    ],
+    "answer": 2,
+    "solution": "第11條先要求取得土地所有權人的使用同意，再把公、私地文件作法分開。公有地向管理機關取得，其他同意文件須經法院或民間公證人公證。地籍登記能證明權屬，但不能代替同意該用途的文件。",
+    "explanation": "第11條先要求取得土地所有權人的使用同意，再把公、私地文件作法分開。公有地向管理機關取得，其他同意文件須經法院或民間公證人公證。地籍登記能證明權屬，但不能代替同意該用途的文件。",
+    "optionExplanations": [
+      "A 推動組織協調，不取代使用權源。",
+      "B 對調公私地分工並略去公證。",
+      "正確：C 正確，符合該條兩類文件的規則。",
+      "D 知道土地所有人不等同已取得其使用同意。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 11 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1985",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1985,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "已劃定的休閒農業區辦理期程盤點，地方擬每七年檢討一次才報中央。依第13條何者正確？",
+    "options": [
+      "通盤檢討以十年為限，可等一整個十年",
+      "僅名稱變更時才須檢討，不用固定頻率",
+      "每年必須由中央主管機關直接改訂都市計畫",
+      "地方至少每五年通盤檢討一次，出具報告書報中央備查"
+    ],
+    "answer": 3,
+    "solution": "第13條要求地方主管機關按轄內發展情形至少每五年通盤檢討一次，依規劃書內容出具檢討報告並報中央主管機關備查。七年已比五年最長間隔久，不能以區名未變或工作尚未排定就改成七年。",
+    "explanation": "第13條要求地方主管機關按轄內發展情形至少每五年通盤檢討一次，依規劃書內容出具檢討報告並報中央主管機關備查。七年已比五年最長間隔久，不能以區名未變或工作尚未排定就改成七年。",
+    "optionExplanations": [
+      "A 條文非十年週期。",
+      "B 是否變更名稱不影響定期檢討。",
+      "C 此處是地方的休閒農業區檢討，不是中央每年改都市計畫。",
+      "正確：D 正確，頻率、報告及備查層級都符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 13 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1986",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1986,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "一處不適用0.5公頃例外的新設休閒農場，場域共1.20公頃，其中1.06公頃為農業用地。僅檢查第17條農業用地面積與比例，下列何者正確？",
+    "options": [
+      "絕對面積達1公頃，但比例不到90%，不合格",
+      "絕對面積達1公頃，因此可不檢查比例",
+      "比例超過90%，惟面積未達2公頃，不合格",
+      "面積及比例均符合"
+    ],
+    "answer": 0,
+    "solution": "第17條要求農業用地至少占全場90%，並另有一公頃最低面積（題設不適用例外）。1.06公頃已達一公頃，但1.06÷1.20約88.3%，或用1.20×90%＝1.08公頃比較仍差0.02，所以整體不符。",
+    "explanation": "第17條要求農業用地至少占全場90%，並另有一公頃最低面積（題設不適用例外）。1.06公頃已達一公頃，但1.06÷1.20約88.3%，或用1.20×90%＝1.08公頃比較仍差0.02，所以整體不符。",
+    "optionExplanations": [
+      "正確：A 正確，比例及絕對面積是兩個必要條件。",
+      "B 達到絕對面積不代表比例可免。",
+      "C 比例未達且一般最低面積不是2公頃。",
+      "D 並未達到1.08公頃的比例要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 17 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1987",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1987,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "某休閒農場申請土地均位於休閒農業區，規劃分散兩處，分別為0.55及0.10公頃。只就第17條第一項第四款第三目的分散二處例外，何者正確？",
+    "options": [
+      "合格，兩處加總超過0.5公頃即可",
+      "不符該例外，小者剛好0.10公頃，尚未「逾」0.1公頃",
+      "合格，每處達0.1公頃即足夠",
+      "不符，兩處面積須完全相同才可分散"
+    ],
+    "answer": 1,
+    "solution": "第17條就休閒農業區內可有分散二處的個別例外，要求每處面積逾0.1公頃。0.55合於此條件，但0.10恰與門檻相等，不是超過。兩處面積能否累加、全場占比與最低用地面積屬另一層檢查。",
+    "explanation": "第17條就休閒農業區內可有分散二處的個別例外，要求每處面積逾0.1公頃。0.55合於此條件，但0.10恰與門檻相等，不是超過。兩處面積能否累加、全場占比與最低用地面積屬另一層檢查。",
+    "optionExplanations": [
+      "A 加總不能取代每處門檻。",
+      "正確：B 正確，嚴格比較「逾」與「達」。",
+      "C 剛好達到仍不屬大於。",
+      "D 條文沒有兩區面積必須等量的規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 17 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1988",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1988,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "民間申請籌設休閒農場，面積恰10公頃。按第19條，何者為籌設同意文件的審查路徑？",
+    "options": [
+      "可按「未滿10公頃」委由地方核發",
+      "由申請者自行公告後直接籌設",
+      "地方主管機關初審並檢附意見轉中央審查，合規後核發",
+      "農場所在鄉公所逕核定，不必通過中央"
+    ],
+    "answer": 2,
+    "solution": "第19條把未滿10公頃列為中央得委辦地方的範圍；達10公頃以上即屬地方初審、轉送中央審查核發的分支。在等於10公頃的邊界，不能將「未滿」讀成包含10，因此仍應送中央。",
+    "explanation": "第19條把未滿10公頃列為中央得委辦地方的範圍；達10公頃以上即屬地方初審、轉送中央審查核發的分支。在等於10公頃的邊界，不能將「未滿」讀成包含10，因此仍應送中央。",
+    "optionExplanations": [
+      "A 十公頃已非未滿十。",
+      "B 公告不等於籌設同意核發。",
+      "正確：C 正確，初審及核發層級符合規定。",
+      "D 鄉公所不是此分支的核發機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 19 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1989",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1989,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "某休閒農場籌設經營計畫書已提供基地現況、未來設施配置及價格，卻沒有解釋設施設置目的和必要性。依第20條，何者正確？",
+    "options": [
+      "有配置圖便無須說明用途和必要性",
+      "設施計畫表只須報施工費即可",
+      "只有竣工後才須說明必要性",
+      "應在發展規劃內附設施計畫表並說明設施設置使用目的及必要性"
+    ],
+    "answer": 3,
+    "solution": "第20條把基地現況分析和發展規劃分列，要求發展規劃包括設施計畫表、設施設置使用目的及必要性。位置圖只呈現放在哪裡，造價表只談額度，都無法判斷設施是否為休閒農業經營所需。",
+    "explanation": "第20條把基地現況分析和發展規劃分列，要求發展規劃包括設施計畫表、設施設置使用目的及必要性。位置圖只呈現放在哪裡，造價表只談額度，都無法判斷設施是否為休閒農業經營所需。",
+    "optionExplanations": [
+      "A 圖面不能取代縱向目的與必要性。",
+      "B 施工費不是本目要求的全部內容。",
+      "C 這是籌設時的經營計畫書內容。",
+      "正確：D 正確，文件項目與應說明內容一致。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 20 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1990",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1990,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "某場址全位於休閒農業區外，均為非山坡地農業用地，擬設休閒農場的餐飲設施。農業用地為1.8公頃。只按第23條的設施設置面積要求，何者正確？",
+    "options": [
+      "不符，休閒農業區外非山坡地應達2公頃",
+      "符合，農場設定面積達1公頃後所有設施皆可設",
+      "不符，所有非山坡地餐飲設施最低10公頃",
+      "符合，因休閒農業區外最低1公頃"
+    ],
+    "answer": 0,
+    "solution": "第23條針對住宿、餐飲、加工廠與展示教育中心前四類設施另設面積分流。全場不在休閒農業區且屬非山坡地，農業用地至少二公頃；1.8差0.2。一般籌設規模符合，不代表能設其中任一類。",
+    "explanation": "第23條針對住宿、餐飲、加工廠與展示教育中心前四類設施另設面積分流。全場不在休閒農業區且屬非山坡地，農業用地至少二公頃；1.8差0.2。一般籌設規模符合，不代表能設其中任一類。",
+    "optionExplanations": [
+      "正確：A 正確，區外非山坡地採二公頃。",
+      "B 籌設最低面積不能取代前四款的面積門檻。",
+      "C 十公頃是另一種山坡地非都市用地條件。",
+      "D 一公頃可適用區內非山坡地，非本案。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 23 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1991",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1991,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "完整位於休閒農業區內的候選休閒農場，擬設前四款休閒農業設施。範圍含山坡地和非山坡地，且有都市土地和非都市土地；不含國家公園土地。採何種第23條面積基準？",
+    "options": [
+      "以場址較多面積落在哪一類為準",
+      "依山坡地及非都市土地基準檢查，區內此分支為10公頃",
+      "只取非山坡地及都市土地的較低基準",
+      "依每張地號各半加權後自行創一個新門檻"
+    ],
+    "answer": 1,
+    "solution": "第23條第二項在兩組混合條件均指定適用基準：混山坡與非山坡時依山坡地，混都市與非都市時依非都市土地。因此完整位於休閒農業區內，本題套入山坡地、非都市土地的農業用地面積十公頃要求。",
+    "explanation": "第23條第二項在兩組混合條件均指定適用基準：混山坡與非山坡時依山坡地，混都市與非都市時依非都市土地。因此完整位於休閒農業區內，本題套入山坡地、非都市土地的農業用地面積十公頃要求。",
+    "optionExplanations": [
+      "A 不是看較大部分，而是依法定分流。",
+      "正確：B 正確，兩種混合條件同時適用。",
+      "C 對調兩個法定選擇。",
+      "D 條文沒有以各筆地號自行加權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 23 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1992",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1992,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "休閒農場規劃住宿設施用地總面積2,400㎡，其中300㎡擬作員工單身宿舍，無其他特定人士住宿使用。僅按第24條第一項第一款第二目面積規定，與上限相比如何？",
+    "options": [
+      "合規，上限為480㎡",
+      "不合規，上限為240㎡，超60㎡",
+      "不合規，上限為120㎡，超180㎡",
+      "合規，員工單身宿舍沒有面積上限"
+    ],
+    "answer": 2,
+    "solution": "第24條對供特定人士住宿以該農場員工單身宿舍為限，並不能超過住宿設施用地總面積的百分之五。本案2,400×0.05＝120㎡，而300㎡超過上限180㎡；分母不是全農場面積。",
+    "explanation": "第24條對供特定人士住宿以該農場員工單身宿舍為限，並不能超過住宿設施用地總面積的百分之五。本案2,400×0.05＝120㎡，而300㎡超過上限180㎡；分母不是全農場面積。",
+    "optionExplanations": [
+      "A 480㎡是以百分之二十誤算。",
+      "B 240㎡是以百分之十誤算。",
+      "正確：C 正確，按住宿設施用地面積乘5%。",
+      "D 即使符合員工單身用途仍有面積上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 24 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1993",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1993,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "休閒農場總面積5公頃，非農業用地、農舍及各設施計畫面積合計2.22公頃，內含符合無障礙設施設計規範的休閒步道0.24公頃；無其他例外。依第24條，計入四成限制後何者正確？",
+    "options": [
+      "全部2.22公頃照計，超出四成上限",
+      "步道超過5%，不能排除",
+      "步道可排除，但上限是1.5公頃，仍不符",
+      "步道未逾0.25公頃得不列入，計1.98公頃未超過2公頃"
+    ],
+    "answer": 3,
+    "solution": "第24條允許符合設計規範且未逾農場總面積5%的休閒步道不列入。5×5%＝0.25公頃，0.24可扣除，2.22－0.24＝1.98公頃；總面積四成為2公頃，僅就此項符合。",
+    "explanation": "第24條允許符合設計規範且未逾農場總面積5%的休閒步道不列入。5×5%＝0.25公頃，0.24可扣除，2.22－0.24＝1.98公頃；總面積四成為2公頃，僅就此項符合。",
+    "optionExplanations": [
+      "A 忽略符合條件的休閒步道例外。",
+      "B 0.24小於5公頃的5%，不是超標。",
+      "C 以錯誤比率換算本案的一般上限。",
+      "正確：D 正確，例外及總量逐步計算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 24 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1994",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1994,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "休閒農場農業用地12公頃，農場總面積低於200公頃；前四類設施用地及依法須算入的隔離綠帶及相關配置共計1.9公頃。只按第25條第三項，限額及結果何者正確？",
+    "options": [
+      "上限須同時符合農業用地15%和2公頃，故為1.8公頃，1.9超標",
+      "尚符，因不超過固定2公頃就可以",
+      "須按總場的40%計算，與農業用地無關",
+      "不得計入隔離綠帶，所以1.9不可能超標"
+    ],
+    "answer": 0,
+    "solution": "第25條先合計依法須配置的相關設施及綠帶，再同時檢查農業用地面積15%和2公頃限額（本案無超過200公頃例外）。12×0.15＝1.8公頃，比2小，應採1.8，所以1.9超出0.1公頃。",
+    "explanation": "第25條先合計依法須配置的相關設施及綠帶，再同時檢查農業用地面積15%和2公頃限額（本案無超過200公頃例外）。12×0.15＝1.8公頃，比2小，應採1.8，所以1.9超出0.1公頃。",
+    "optionExplanations": [
+      "正確：A 正確，採兩個上限中較嚴者。",
+      "B 低於2公頃仍須符合15%。",
+      "C 四成是設施等總量的另一檢查，不是本項分母及比例。",
+      "D 依法須設的綠帶等是本項計算的一部分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 25 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=25"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1995",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1995,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "休閒農場擬在非都市土地上設第21條前四款之一的設施。興辦事業計畫內辦理變更編定面積恰2公頃。依第25條第一項第一款，除變更編定外何者正確？",
+    "options": [
+      "恰2尚不用辦分區變更，必須超過才需要",
+      "面積已達2公頃，應辦土地使用分區變更",
+      "任何非都市土地只須向都市計畫機關申請核准使用",
+      "可按第五款至第二十二款一般容許使用替代變更編定"
+    ],
+    "answer": 1,
+    "solution": "第25條對非都市土地設置前四類設施，要求擬興辦事業計畫並辦變更編定，且計畫內變更編定面積達2公頃以上便要辦土地使用分區變更。題目恰等於2，已到門檻；不應套用都市土地的核准使用或其他設施分類。",
+    "explanation": "第25條對非都市土地設置前四類設施，要求擬興辦事業計畫並辦變更編定，且計畫內變更編定面積達2公頃以上便要辦土地使用分區變更。題目恰等於2，已到門檻；不應套用都市土地的核准使用或其他設施分類。",
+    "optionExplanations": [
+      "A 「達二公頃以上」包含二公頃。",
+      "正確：B 正確，變更編定與分區變更均要注意。",
+      "C 都市土地核准使用是另一分支。",
+      "D 前四款不直接用後段設施的容許使用路徑替代。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 25 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=25"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1996",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1996,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "休閒農場尚在籌設，經營者已準備好休閒農業設施容許使用的申請；是否須等取得籌設同意才可送件？",
+    "options": [
+      "須等許可登記證核發後才可申請",
+      "只能在籌設計畫全部完工以後一併送",
+      "同意籌設後可提出，也可在申請籌設時併同提出",
+      "一律只能在籌設申請前送，之後無法補提出"
+    ],
+    "answer": 2,
+    "solution": "第26條第一項對設施容許使用或興辦事業計畫容許兩個送件時機：同意籌設後，或於申請休閒農場籌設時併案提出。允許併送並非免除相關審查，也不表示一送籌設申請即可開始設施設置。",
+    "explanation": "第26條第一項對設施容許使用或興辦事業計畫容許兩個送件時機：同意籌設後，或於申請休閒農場籌設時併案提出。允許併送並非免除相關審查，也不表示一送籌設申請即可開始設施設置。",
+    "optionExplanations": [
+      "A 取得許可登記證之前即可提出。",
+      "B 完工後才送與法定可提前提出的設計相反。",
+      "正確：C 正確，兩個時機均為明文。",
+      "D 並非只能於籌設之前提出。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 26 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1997",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1997,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "休閒農場場址均為私人土地，土地使用同意文件效期3年。未涉及興辦事業計畫展延或重大災害。僅問第27條首次核發籌設同意時可否取得完整四年。何者正確？",
+    "options": [
+      "可，四年是不可縮短的固定期間",
+      "可，任何土地權源需登記而不影響籌設",
+      "不可，私人土地案籌設一律最長兩年",
+      "不可，籌設不得超過使用同意文件效期，本案最多三年"
+    ],
+    "answer": 3,
+    "solution": "第27條規定籌設期限由同意文件核發至取得許可登記證，最長四年，且不得逾土地使用同意文件效期。題目權源只有三年，先受三年限制；全場公有土地的四年規定不是本案可套用的例外。",
+    "explanation": "第27條規定籌設期限由同意文件核發至取得許可登記證，最長四年，且不得逾土地使用同意文件效期。題目權源只有三年，先受三年限制；全場公有土地的四年規定不是本案可套用的例外。",
+    "optionExplanations": [
+      "A 四年是上限而非全部個案的保證期。",
+      "B 條文正將權源與籌設效期連結。",
+      "C 私有土地沒有一律兩年的籌設限制。",
+      "正確：D 正確，三年是本案先碰到的限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 27 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=27"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1998",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1998,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "休閒農場經同意籌設，營運設施想分二期興建，並非要把法定籌設期限任意延長。按第28條，經營計畫書應如何辦理？",
+    "options": [
+      "可在籌設期限內依需要分期興建，並敘明各期施工內容與時程",
+      "只須將期數口頭告知承包商",
+      "分期就改用各期自行延長的期限，不必記施工時程",
+      "全案不能分期興建，必須同一日完工"
+    ],
+    "answer": 0,
+    "solution": "第28條允許經營計畫書所列的休閒農業設施在籌設期限內依需要規劃分期，但應說明各期施工內容及時程，使申請中的開發順序可以查核。分期不是自動延長整體籌設效期，也不是只列一個期數。",
+    "explanation": "第28條允許經營計畫書所列的休閒農業設施在籌設期限內依需要規劃分期，但應說明各期施工內容及時程，使申請中的開發順序可以查核。分期不是自動延長整體籌設效期，也不是只列一個期數。",
+    "optionExplanations": [
+      "正確：A 正確，保留籌設期限且須交代施工內容及時程。",
+      "B 口頭告知不等於經營計畫書的法定說明。",
+      "C 分期不會使每一期都可以自行延長。",
+      "D 條文明允許分期興建。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 28 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1999",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1999,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "主管機關查明一休閒農場已不具持續合法用地權源，依法廢止其籌設同意文件。該案另已核發分期許可登記證。依第29條何者正確？",
+    "options": [
+      "只廢止籌設同意，分期許可登記證繼續永久有效",
+      "分期許可登記證應一併廢止，也應按規定處理容許使用與興辦事業計畫書",
+      "分期許可登記證自動轉成全場許可",
+      "只通知業者，不可處理另外核發的任何文件"
+    ],
+    "answer": 1,
+    "solution": "第29條除將不具持續合法使用權列為廢止籌設同意事由，也規定相關容許使用、興辦事業計畫書及已取得的分期許可登記證一併處理。分期證不是脫離籌設程序而持續有效的獨立永久證明。",
+    "explanation": "第29條除將不具持續合法使用權列為廢止籌設同意事由，也規定相關容許使用、興辦事業計畫書及已取得的分期許可登記證一併處理。分期證不是脫離籌設程序而持續有效的獨立永久證明。",
+    "optionExplanations": [
+      "A 忽略法條要求一併廢止分期證。",
+      "正確：B 正確，配套文件與原籌設的關聯明確。",
+      "C 分期證沒有因原籌設失效而升為全場。",
+      "D 條文要求主管機關辦理相關廢止和通知。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 29 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2000",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2000,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "休閒農場於申請核發許可登記證時，經營者想直接送中央主管機關，略過地方對設施的初審與勘驗。按第30條一般流程何者正確？",
+    "options": [
+      "可直送中央，地方不得現勘",
+      "由民間公證人勘驗後不必再找地方",
+      "先由直轄市、縣市主管機關初審及勘驗，轉送意見及結果供中央審查核發",
+      "只須自行保管設施合法使用證明，向公所登記即可"
+    ],
+    "answer": 2,
+    "solution": "第30條的一般許可登記證程序須向地方主管機關報送初審及勘驗，地方把意見與勘驗結果併送中央審查；條文另允許未滿十公頃等事項由中央在法定範圍內委辦。題幹只問一般流程，不把直接送中央當成當然選項。",
+    "explanation": "第30條的一般許可登記證程序須向地方主管機關報送初審及勘驗，地方把意見與勘驗結果併送中央審查；條文另允許未滿十公頃等事項由中央在法定範圍內委辦。題幹只問一般流程，不把直接送中央當成當然選項。",
+    "optionExplanations": [
+      "A 漏掉地方初審及勘驗。",
+      "B 公證人不代替主管機關現勘。",
+      "正確：C 正確，一般流程具地方查驗及中央審查。",
+      "D 設施合法使用證明是應備文件，非只自行保留。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 30 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=30"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2001",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2001,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "休閒農場第一期設施已完工獲分期許可登記證，第二期設施尚未完成。按第31條，第一期可使用範圍何者正確？",
+    "options": [
+      "只要第一期領證，可同時開放第二期全部設施",
+      "第一期證只列全場總面積，不得約束項目",
+      "任一已興建設施均可使用，不問有無許可",
+      "以分期證所載各期核准開放面積、已興建設施名稱及面積，且限許可項目使用"
+    ],
+    "answer": 3,
+    "solution": "第31條明定分期許可登記證應註明各期核准開放面積及已興建設施的名稱和面積，並限定只供許可項目使用。題設第二期未完成，不能用第一期的許可證將其他未獲許可的設施一併開放。",
+    "explanation": "第31條明定分期許可登記證應註明各期核准開放面積及已興建設施的名稱和面積，並限定只供許可項目使用。題設第二期未完成，不能用第一期的許可證將其他未獲許可的設施一併開放。",
+    "optionExplanations": [
+      "A 第一階段不是全場開放授權。",
+      "B 分期證有逐期內容與用途限制。",
+      "C 興建完成和已獲許可是不同事實。",
+      "正確：D 正確，依許可內容而非工地圍界決定開放。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 31 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2002",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2002,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "已取得休閒農場許可登記證，經營者認為場域只辦農業體驗，因而不必辦公共意外責任保險。依第32條何者正確？",
+    "options": [
+      "應就場域範圍按所在地直轄市、縣市主管機關規定投保",
+      "只要取得農場許可即可用許可當保單",
+      "僅住客養護區需要投保，其他場域一律不用",
+      "只能由訪客自行承擔，機構不能投保"
+    ],
+    "answer": 0,
+    "solution": "第32條在取得登記證後保留相關登記、營業、納稅及保險要求，其中公共意外責任保險需就農場的場域範圍，按所在地地方主管機關規定辦理。條文沒有因只辦農業體驗而排除投保。",
+    "explanation": "第32條在取得登記證後保留相關登記、營業、納稅及保險要求，其中公共意外責任保險需就農場的場域範圍，按所在地地方主管機關規定辦理。條文沒有因只辦農業體驗而排除投保。",
+    "optionExplanations": [
+      "正確：A 正確，保險及規定層級都符合。",
+      "B 許可證不是保險契約。",
+      "C 條文規範場域，不限某一住宿區。",
+      "D 機構依法負投保義務，非由訪客取代。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 32 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2003",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2003,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "已持休閒農場許可登記證的經營者想增加核准的設施項目和新面積，並調整場域範圍地號。按第34條何者正確？",
+    "options": [
+      "先興建及使用，日後用竣工照片補件即可",
+      "應於事前附變更前後對照表及佐證文件申請變更經營計畫書",
+      "不改經營者名稱就一概不用申請",
+      "只在網站改平面圖，不須跑主管機關流程"
+    ],
+    "answer": 1,
+    "solution": "第34條把場域地號、土地資料、設施項目及面積均列在資料異動清單。應於事前附對照表及佐證文件申請變更經營計畫書；已領證者還需按核准內容興建並取得合法文件，再依法申請換發登記證。",
+    "explanation": "第34條把場域地號、土地資料、設施項目及面積均列在資料異動清單。應於事前附對照表及佐證文件申請變更經營計畫書；已領證者還需按核准內容興建並取得合法文件，再依法申請換發登記證。",
+    "optionExplanations": [
+      "A 規定是事前申請，而非先營運再追認。",
+      "正確：B 正確，異動種類及要求文件均相符。",
+      "C 經營者名稱不是唯一應申報欄位。",
+      "D 線上圖示變更不會更新法定許可。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 34 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2004",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2004,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "地方審查休閒農場申請，查明計畫配置確妨礙現有農田排水功能，且未改變該配置。按照第35條，應作何種行政處理？",
+    "options": [
+      "先給予有條件登記，之後才可討論問題",
+      "現場排水屬民事問題，政府應直接准許",
+      "應以書面駁回並敘明理由，因場域確妨礙灌溉排水屬列舉事由",
+      "只口頭勸導申請人，不得書面駁回"
+    ],
+    "answer": 2,
+    "solution": "第35條將可補正的資料問題，和違反條件須書面駁回分開。場域確妨礙農田灌溉、排水或道路通行，已列於應敘明理由書面駁回事由。不能將此實體配置不合規一律當成只缺一張文件。",
+    "explanation": "第35條將可補正的資料問題，和違反條件須書面駁回分開。場域確妨礙農田灌溉、排水或道路通行，已列於應敘明理由書面駁回事由。不能將此實體配置不合規一律當成只缺一張文件。",
+    "optionExplanations": [
+      "A 不是所有不符排水的配置都可先發證。",
+      "B 排水功能是審查與准駁的明文項目。",
+      "正確：C 正確，採書面且敘明法定實體理由。",
+      "D 口頭勸導不代替規定的書面駁回。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 35 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=35"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2005",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2005,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "休閒農業區與休閒農場用地及許可",
+    "question": "一處休閒農場位於水質水量保護區，經營者認為已有籌設同意，便自動排除該區相關開發限制。依第41條何者正確？",
+    "options": [
+      "核准籌設就是所有土地使用法令的全面免除",
+      "只要申請休閒農場，就改由觀光法令單獨管理",
+      "其他土地管制可任選其中一項辦理，不必全部適用",
+      "應遵守所在保護區及其他有關土地、建築與開發法律，籌設同意不取代各該程序"
+    ],
+    "answer": 3,
+    "solution": "第41條對水質水量保護區等特定區域，要求其限制開發利用事項仍依各該法令辦理；開發若涉及建築、都市計畫、環評等，也須分別遵守適用法規。籌設同意是特定程序的核准，不是其他開發程序的免許可。",
+    "explanation": "第41條對水質水量保護區等特定區域，要求其限制開發利用事項仍依各該法令辦理；開發若涉及建築、都市計畫、環評等，也須分別遵守適用法規。籌設同意是特定程序的核准，不是其他開發程序的免許可。",
+    "optionExplanations": [
+      "A 各法令管制不因籌設同意自動消失。",
+      "B 不限於觀光法令，仍須核對其他適用法。",
+      "C 不能自行挑一部法規取代應遵守的全部規定。",
+      "正確：D 正確，仍應遵守各該法令及程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "《休閒農業輔導管理辦法》113 年 7 月 3 日修正版本；實務應依最新官方條文及主管機關審查。",
+    "explanationSources": [
+      {
+        "title": "休閒農業輔導管理辦法第 41 條（民國 113/07/03 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0090014&flno=41"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1691",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1691,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "寬扁梁與板的彈性模型",
+    "question": "同材實心矩形梁改成原寬的 1.5 倍、原深的 2/3，截面積不變。相對於原梁，繞水平形心軸的毛截面慣性矩為何？",
+    "options": [
+      "3/2",
+      "4/9",
+      "1",
+      "2/3"
+    ],
+    "answer": 1,
+    "solution": "矩形截面 I=bh³/12。把寬、深的改變同時代入，I 比值為 1.5×(2/3)³=4/9。等截面面積只表示相同梁長下材料量相同，不能推出抗彎剛度 EI 相同。",
+    "explanation": "矩形截面 I=bh³/12。把寬、深的改變同時代入，I 比值為 1.5×(2/3)³=4/9。等截面面積只表示相同梁長下材料量相同，不能推出抗彎剛度 EI 相同。",
+    "optionExplanations": [
+      "只反映梁寬比，沒有計入梁深。",
+      "正確：寬度一次方與深度三次方一起代入。",
+      "把材料量相同誤認成慣性矩相同。",
+      "只反映梁深比，沒有計入寬度與立方。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare Mechanics & Materials I：截面彎曲、曲率與疊加",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1692",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1692,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "寬扁梁與板的彈性模型",
+    "question": "某室內寬扁梁毛截面高 320 mm。底層主筋中心在梁頂下 260 mm，另有一排頂筋中心在梁頂下 55 mm。受正彎矩、頂緣受壓時，若題目問的是最下排受拉主筋的有效深度，為何？",
+    "options": [
+      "260 mm",
+      "320 mm",
+      "265 mm",
+      "60 mm"
+    ],
+    "answer": 0,
+    "solution": "有效深度是從最外受壓緣量到相關受拉鋼筋中心；本題正彎矩的受壓緣在梁頂，指定的下排鋼筋中心離梁頂 260 mm。毛截面深度與鋼筋保護層位置則是其他幾何量。",
+    "explanation": "有效深度是從最外受壓緣量到相關受拉鋼筋中心；本題正彎矩的受壓緣在梁頂，指定的下排鋼筋中心離梁頂 260 mm。毛截面深度與鋼筋保護層位置則是其他幾何量。",
+    "optionExplanations": [
+      "正確：由受壓頂緣量到指定下排受拉筋。",
+      "是截面總高，沒有量至鋼筋中心。",
+      "從梁底量到頂筋中心，對應不同受力幾何。",
+      "是梁底到下排鋼筋中心的距離，量測起點錯了。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 17-917-46v3：鋼筋混凝土構架分析與梁板翼緣理想化",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2017/NIST.GCR.17-917-46v3.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1693",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1693,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "寬扁梁與板的彈性模型",
+    "question": "課堂用 1.8 m×0.12 m 的上翼板加 0.50 m×0.28 m 的下梁腹，兩者相接且材料相同。形心距截面頂面多少（四捨五入到毫米）？",
+    "options": [
+      "200 mm",
+      "160 mm",
+      "260 mm",
+      "139 mm"
+    ],
+    "answer": 3,
+    "solution": "翼板面積是 0.216 m²，中心深度 0.06 m；梁腹面積是 0.140 m²，中心深度 0.26 m。以頂面取靜矩，深度為 (0.216×0.06+0.140×0.26)/0.356，約 139 mm。",
+    "explanation": "翼板面積是 0.216 m²，中心深度 0.06 m；梁腹面積是 0.140 m²，中心深度 0.26 m。以頂面取靜矩，深度為 (0.216×0.06+0.140×0.26)/0.356，約 139 mm。",
+    "optionExplanations": [
+      "使用全高一半，相當於把 T 形當成矩形。",
+      "直接平均兩區深度，漏掉面積權重。",
+      "只取梁腹中心，完全漏算翼板。",
+      "正確：按面積加權取兩區形心。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare Mechanics & Materials I：截面彎曲、曲率與疊加",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1694",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1694,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "寬扁梁與板的彈性模型",
+    "question": "某樓板的板殼模型已包含整片 150 mm 厚樓板自重；其下寬扁梁總深 360 mm、寬 900 mm。若另用線載重補入梁在板底以下的自重，混凝土單位重為 24 kN/m³，每米補多少？",
+    "options": [
+      "3.240 kN/m",
+      "8.640 kN/m",
+      "4.536 kN/m",
+      "7.776 kN/m"
+    ],
+    "answer": 2,
+    "solution": "梁板重疊的 150 mm 既已列入板殼自重，線載重只加下垂 210 mm 的部分，因此是 0.90×(0.36−0.15)×24。這項修正只關乎載重避免重複，不自動更正剛度模型。",
+    "explanation": "梁板重疊的 150 mm 既已列入板殼自重，線載重只加下垂 210 mm 的部分，因此是 0.90×(0.36−0.15)×24。這項修正只關乎載重避免重複，不自動更正剛度模型。",
+    "optionExplanations": [
+      "反而只加了已在板殼中的重疊體積。",
+      "以 0.36×24 漏乘梁寬並誤把面重當線重。",
+      "正確：只加入樓板下方的增量體積。",
+      "把梁總深都列成線載重，與樓板自重重複。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 17-917-46v3：鋼筋混凝土構架分析與梁板翼緣理想化",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2017/NIST.GCR.17-917-46v3.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1695",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1695,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "寬扁梁與板的彈性模型",
+    "question": "連續寬扁梁與同澆樓板的正彎矩區，若以開裂後常規受彎理想化求強度，板翼主要可能在哪個條件下增加混凝土受壓區？",
+    "options": [
+      "翼板與梁自由滑移但碰巧高程相同",
+      "翼板在受壓側且落在可共同作用的寬度內",
+      "翼板在受拉側且忽略受拉混凝土",
+      "只要樓板更寬，拉壓兩側都可全寬計作壓區"
+    ],
+    "answer": 1,
+    "solution": "正彎矩通常使梁上緣受壓，和梁腹具有有效力傳遞的上方翼板可成為壓區；實際採用的寬度仍受分析假設或規定限制。開裂後忽略的受拉混凝土不能改算為受壓面積。",
+    "explanation": "正彎矩通常使梁上緣受壓，和梁腹具有有效力傳遞的上方翼板可成為壓區；實際採用的寬度仍受分析假設或規定限制。開裂後忽略的受拉混凝土不能改算為受壓面積。",
+    "optionExplanations": [
+      "無法傳遞所需界面切力時不具完整共同作用。",
+      "正確：受力側與可傳力寬度都符合。",
+      "忽略的受拉混凝土不是受壓區。",
+      "同一截面不能把拉壓兩側一概視為受壓。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 17-917-46v3：鋼筋混凝土構架分析與梁板翼緣理想化",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2017/NIST.GCR.17-917-46v3.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1696",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1696,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "寬扁梁與板的彈性模型",
+    "question": "課堂模型限定每側有效翼板外伸為「實有外伸、600 mm、淨間距一半」三者最小值。梁腹寬 800 mm，左側實有 500、淨間距 1,500 mm；右側實有 900、淨間距 800 mm。總有效寬度是多少？",
+    "options": [
+      "1,700 mm",
+      "1,800 mm",
+      "2,000 mm",
+      "2,200 mm"
+    ],
+    "answer": 0,
+    "solution": "逐側選限值：左為 min(500,600,750)=500 mm；右為 min(900,600,400)=400 mm。總寬包括梁腹，故為 800+500+400=1,700 mm。題設是練習假定，不能當作完整法規條文。",
+    "explanation": "逐側選限值：左為 min(500,600,750)=500 mm；右為 min(900,600,400)=400 mm。總寬包括梁腹，故為 800+500+400=1,700 mm。題設是練習假定，不能當作完整法規條文。",
+    "optionExplanations": [
+      "正確：兩側分別取各自控制值再加梁腹。",
+      "近似把左右都當成 500 mm，漏掉右側間距控制。",
+      "兩側都採 600 mm，漏掉實有與間距限制。",
+      "用實有毛寬全部納入，沒有套用題設限值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 17-917-46v3：鋼筋混凝土構架分析與梁板翼緣理想化",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2017/NIST.GCR.17-917-46v3.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1697",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1697,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "寬扁梁與板的彈性模型",
+    "question": "一支寬扁梁的樓板面內以板殼建立，工程師再套一根含完整翼板的 T 形線元素。忽略設計規定，只問建模一致性，先應檢查什麼？",
+    "options": [
+      "兩種元素的圖面線色是否相同",
+      "所有節點是否被強制給定同一轉角",
+      "板殼與線元素是否重複提供同一翼板剛度與相應的偏心作用",
+      "線元素截面的總深是否等於模型跨度"
+    ],
+    "answer": 2,
+    "solution": "板殼若已參與該方向的面內拉壓與彎曲，再把同一實體翼板放入線元素，可能把材料角度與高度造成的剛度作用重算。應先畫清楚元素占用的實體區域及參考面，而非只對照外觀。",
+    "explanation": "板殼若已參與該方向的面內拉壓與彎曲，再把同一實體翼板放入線元素，可能把材料角度與高度造成的剛度作用重算。應先畫清楚元素占用的實體區域及參考面，而非只對照外觀。",
+    "optionExplanations": [
+      "顯示配色是表現方式，不決定能量與力傳遞。",
+      "一律鎖轉角會額外引入約束，甚至掩蓋模型問題。",
+      "正確：對照同一實體是否被兩套元素重複表示。",
+      "梁深與跨度沒有必須相等的關係。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 17-917-46v3：鋼筋混凝土構架分析與梁板翼緣理想化",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2017/NIST.GCR.17-917-46v3.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1698",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1698,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "寬扁梁與板的彈性模型",
+    "question": "同一均質 T 截面在兩個簡化模型的形心軸慣性矩分別為 0.009 m⁴（計翼板）與 0.006 m⁴（不計翼板）。同曲率、同 E、均未開裂時，前者需施加的彎矩是後者的多少？",
+    "options": [
+      "0.67 倍",
+      "1.00 倍",
+      "2.25 倍",
+      "1.50 倍"
+    ],
+    "answer": 3,
+    "solution": "彈性梁在所指定的截面軸有 M=EIκ。曲率而非彎矩被固定，模數相同，因此所需彎矩比為 0.009/0.006=1.50。若另外改成固定彎矩，比較的才是反比的曲率。",
+    "explanation": "彈性梁在所指定的截面軸有 M=EIκ。曲率而非彎矩被固定，模數相同，因此所需彎矩比為 0.009/0.006=1.50。若另外改成固定彎矩，比較的才是反比的曲率。",
+    "optionExplanations": [
+      "把固定彎矩情況下的曲率比拿來回答。",
+      "忽略兩個模型的截面剛度差。",
+      "把直接比值再平方，彎矩曲率式沒有這一項。",
+      "正確：固定曲率時，彎矩與 I 成正比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare Mechanics & Materials I：截面彎曲、曲率與疊加",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1699",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1699,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "交叉寬扁梁與樓板分擔",
+    "question": "一座可拆卸的縮尺交叉窄板教具，兩根寬扁梁在交點之間原留 2 mm 垂直間隙且無其他連接；上層梁單獨受載會向下 1.5 mm，下層梁未受載。忽略施工誤差，尚未接觸時下層梁因這筆載重分擔多少？",
+    "options": [
+      "零",
+      "等分一半",
+      "分擔四分之三",
+      "因側向接觸先受向上力"
+    ],
+    "answer": 0,
+    "solution": "比較間隙和相對垂直位移，1.5 mm 小於原有 2 mm，兩件仍相距 0.5 mm。假設沒有其他連接，尚未形成支承接觸，不可預先用交點位移相容來分配載重。",
+    "explanation": "比較間隙和相對垂直位移，1.5 mm 小於原有 2 mm，兩件仍相距 0.5 mm。假設沒有其他連接，尚未形成支承接觸，不可預先用交點位移相容來分配載重。",
+    "optionExplanations": [
+      "正確：未碰到且沒有其他連接，該路徑不傳力。",
+      "均分必須先形成可傳力的連接或接觸。",
+      "位移與初始間隙之比並不是荷載分擔比例。",
+      "題設沒有側向接觸，也未給向上作用的路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare Mechanics & Materials I：截面彎曲、曲率與疊加",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1700",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1700,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "交叉寬扁梁與樓板分擔",
+    "question": "兩根相同 EI 的簡支寬扁梁，跨度分別是 4 m 與 6 m；交點各位於自己的跨中，兩梁僅約束交點垂直位移相同。此處向下力由兩梁承受時，短跨約分擔總力的多少？",
+    "options": [
+      "60.0%",
+      "50.0%",
+      "22.9%",
+      "77.1%"
+    ],
+    "answer": 3,
+    "solution": "簡支梁跨中點載重剛度與 L⁻³ 成正比；短長剛度比為 6³/4³=27/8。短梁分擔為 27/(27+8)≈77.1%。即使截面與材料相同，較短跨也在此理想模型中較硬。",
+    "explanation": "簡支梁跨中點載重剛度與 L⁻³ 成正比；短長剛度比為 6³/4³=27/8。短梁分擔為 27/(27+8)≈77.1%。即使截面與材料相同，較短跨也在此理想模型中較硬。",
+    "optionExplanations": [
+      "用了跨長一次方，非跨中彈簧剛度。",
+      "沒有把不同跨長算入兩梁剛度。",
+      "這是長跨所分得的比例。",
+      "正確：按共位移條件及跨度三次方換算分擔。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare Mechanics & Materials I：截面彎曲、曲率與疊加",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1701",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1701,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "交叉寬扁梁與樓板分擔",
+    "question": "樓板跨在兩條平行寬扁梁間，練習假設只沿 6 m 短向傳力；左邊的梁另一側無樓板。面荷載為 4.5 kN/m²，無開口且忽略梁自重。每米長左邊梁分到多少板荷載？",
+    "options": [
+      "9.0 kN/m",
+      "13.5 kN/m",
+      "27.0 kN/m",
+      "4.5 kN/m"
+    ],
+    "answer": 1,
+    "solution": "用一米長板帶看短向跨，均布荷載總和為 4.5×6=27 kN。兩支承對稱，各得 13.5 kN；除以所取的一米梁長，即得 13.5 kN/m。未把面荷載直接當線荷載。",
+    "explanation": "用一米長板帶看短向跨，均布荷載總和為 4.5×6=27 kN。兩支承對稱，各得 13.5 kN；除以所取的一米梁長，即得 13.5 kN/m。未把面荷載直接當線荷載。",
+    "optionExplanations": [
+      "等於任設 2 m 分擔寬，非本題條件。",
+      "正確：邊梁承接單側跨的一半。",
+      "把整跨都分給左梁，右梁就沒有反力。",
+      "漏乘分擔寬度 3 m。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare Mechanics & Materials I：截面彎曲、曲率與疊加",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1702",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1702,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "交叉寬扁梁與樓板分擔",
+    "question": "簡化板帶分析的某柱節點，左右兩支帶梁端彎矩對節點的作用力矩分別為順時針 65、逆時針 40 kN·m。沒有其他外施節點力矩時，柱對節點的淨力矩應是多少？",
+    "options": [
+      "逆時針 105 kN·m",
+      "0 kN·m",
+      "逆時針 25 kN·m",
+      "順時針 25 kN·m"
+    ],
+    "answer": 2,
+    "solution": "以順時針為正，兩梁合計是 +65−40=+25 kN·m。為使節點滿足力矩平衡，柱合計需供 −25 kN·m。若柱上下皆延續，本題只給其合計，未決定上下柱如何分擔。",
+    "explanation": "以順時針為正，兩梁合計是 +65−40=+25 kN·m。為使節點滿足力矩平衡，柱合計需供 −25 kN·m。若柱上下皆延續，本題只給其合計，未決定上下柱如何分擔。",
+    "optionExplanations": [
+      "兩梁力矩方向相反，不應把絕對值相加。",
+      "只有兩梁大小相等且反向時才會在此抵消。",
+      "正確：用帶符號的梁端力矩求合，再取反向。",
+      "算對大小，但同方向會使節點不平衡。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 17-917-46v3：鋼筋混凝土構架分析與梁板翼緣理想化",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2017/NIST.GCR.17-917-46v3.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1703",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1703,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "交叉寬扁梁與樓板分擔",
+    "question": "現場量測一根寬扁梁跨中向下 6 mm，交叉第二根梁在同一實體連接點的量測為向下 6 mm。只憑這兩個數字，下何結論最恰當？",
+    "options": [
+      "兩根梁承擔的垂直力一定相等",
+      "兩個方向的截面曲率處處相等",
+      "交點一定沒有任何力傳遞",
+      "同點垂直位移一致，不能據此推論兩梁端彎矩相同"
+    ],
+    "answer": 3,
+    "solution": "位移相容是共同垂直方向的運動條件，力還取決於剛度、支承與其他載重。兩個讀值一致既不表示端彎矩、曲率或受力相同，也不代表接點沒有傳力。",
+    "explanation": "位移相容是共同垂直方向的運動條件，力還取決於剛度、支承與其他載重。兩個讀值一致既不表示端彎矩、曲率或受力相同，也不代表接點沒有傳力。",
+    "optionExplanations": [
+      "均力需要額外條件，例如對稱剛度及相應載重。",
+      "一點位移不足以決定任一梁的曲率分布。",
+      "連接可傳力以維持相容，同值不代表零力。",
+      "正確：量測只支持該連接點的垂直位移相容。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare Mechanics & Materials I：截面彎曲、曲率與疊加",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1704",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1704,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "交叉寬扁梁與樓板分擔",
+    "question": "地面教具中左帶梁受共同節點下沉作用；右帶梁自己的支座亦下沉 3 mm。共同節點相對於固定地面下沉 8 mm。右梁兩端一同下沉且轉角條件不變，以其相對支座的跨中彈簧剛度 12 kN/mm 理想化，右梁分擔力是多少？",
+    "options": [
+      "132 kN",
+      "60 kN",
+      "96 kN",
+      "36 kN"
+    ],
+    "answer": 1,
+    "solution": "題設剛度是由跨中相對支座基準的有效變形定義，右帶梁只比已下沉的支座再下沉 8−3=5 mm。故分擔為 12×5=60 kN；整根一起下沉的分量不造成此彈簧變形。",
+    "explanation": "題設剛度是由跨中相對支座基準的有效變形定義，右帶梁只比已下沉的支座再下沉 8−3=5 mm。故分擔為 12×5=60 kN；整根一起下沉的分量不造成此彈簧變形。",
+    "optionExplanations": [
+      "把兩個同方向的下沉量相加，變形基準錯誤。",
+      "正確：減去共同下沉後，用相對位移乘剛度。",
+      "把相對固定地面的 8 mm 當成梁彈性變形。",
+      "僅以支座下沉量當成跨中相對位移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare Mechanics & Materials I：截面彎曲、曲率與疊加",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1705",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1705,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "交叉寬扁梁與樓板分擔",
+    "question": "一條寬扁梁承受側邊樓板傳來的豎向線荷載 15 kN/m，其作用線離梁的縱向扭轉參考軸 0.30 m。只看受載輸入，等效每米分布扭矩是多少？",
+    "options": [
+      "15 kN·m/m",
+      "0.30 kN·m/m",
+      "4.5 kN·m/m",
+      "50 kN·m/m"
+    ],
+    "answer": 2,
+    "solution": "將偏心荷載移到參考軸時，仍須保留同一線荷載，並加上每米 15×0.30=4.5 kN·m 的力偶。所問是施加的扭矩密度，不是支承反力或任何截面的已求得內力。",
+    "explanation": "將偏心荷載移到參考軸時，仍須保留同一線荷載，並加上每米 15×0.30=4.5 kN·m 的力偶。所問是施加的扭矩密度，不是支承反力或任何截面的已求得內力。",
+    "optionExplanations": [
+      "數值只取線荷載，未納入偏心。",
+      "僅取偏心距離，沒有使用荷載大小。",
+      "正確：線荷載乘垂直力臂，單位為扭矩除以長度。",
+      "用除法處理力臂，力偶應相乘。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LaFave、Wight：鋼筋混凝土外部寬梁柱板接頭試驗",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?ID=694&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1706",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1706,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "交叉寬扁梁與樓板分擔",
+    "question": "同一寬扁邊梁兩側各有向下線荷載，內側 11 kN/m、力臂 0.4 m，外側 8 kN/m、力臂 0.55 m。兩作用線在扭轉參考軸的相反兩側。每米外加合力及分布扭矩為何？",
+    "options": [
+      "向下 19 kN/m、扭矩 0",
+      "合力 0、扭矩 8.8 kN·m/m",
+      "向下 3 kN/m、扭矩 0",
+      "向下 19 kN/m、扭矩 8.8 kN·m/m"
+    ],
+    "answer": 0,
+    "solution": "兩股豎向力方向相同，因此線荷載為 11+8=19 kN/m；其力臂指向相反兩側，分布扭矩分別是 4.4 與 −4.4 kN·m/m，所以扭矩抵消。受力不完全抵消，梁仍承受垂直作用。",
+    "explanation": "兩股豎向力方向相同，因此線荷載為 11+8=19 kN/m；其力臂指向相反兩側，分布扭矩分別是 4.4 與 −4.4 kN·m/m，所以扭矩抵消。受力不完全抵消，梁仍承受垂直作用。",
+    "optionExplanations": [
+      "正確：同向豎力相加，兩分布扭矩反向且相等。",
+      "把豎力誤作反向，又把兩扭矩同號相加。",
+      "相反的只有兩力臂符號，不是豎力方向。",
+      "合力正確，但將互相抵消的扭矩相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LaFave、Wight：鋼筋混凝土外部寬梁柱板接頭試驗",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?ID=694&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1707",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1707,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "寬扁梁與梁柱接頭",
+    "question": "一條寬扁梁跨到較窄的柱，梁外側縱筋不在柱核心投影內。只由建築平面看到鋼筋直線延伸至接頭一帶，還缺哪項關鍵資訊才能理解傳力？",
+    "options": [
+      "只需量鋼筋平面與柱中心的距離，越遠越可靠",
+      "外側筋的實際錨定以及與柱連通的橫梁傳力路徑",
+      "只需知道柱總高度，不必看接頭截面",
+      "只需知道樓板完成面厚度"
+    ],
+    "answer": 1,
+    "solution": "寬梁外側受力區不會因投影碰到接頭，就自動將力送進柱核心。應讀立面、剖面與鋼筋詳圖，辨認實際錨定以及橫向構件如何把作用傳給柱；這是辨識力流，不是對接頭核定容量。",
+    "explanation": "寬梁外側受力區不會因投影碰到接頭，就自動將力送進柱核心。應讀立面、剖面與鋼筋詳圖，辨認實際錨定以及橫向構件如何把作用傳給柱；這是辨識力流，不是對接頭核定容量。",
+    "optionExplanations": [
+      "距離不等於錨定品質，也可能增加局部偏心。",
+      "正確：辨認真正承接外側筋內力並連到柱的構造。",
+      "柱整體高度無法交代接頭外側局部力流。",
+      "完成面厚度不是鋼筋錨定與橫梁的資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LaFave、Wight：鋼筋混凝土外部寬梁柱板接頭試驗",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?ID=694&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1708",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1708,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "寬扁梁與梁柱接頭",
+    "question": "一個寬扁梁與橫向邊梁連接的教具中，外側途徑施予邊梁 18 kN·m 的純扭矩，邊梁的左右兩段均接固定端。若線彈性、共同扭轉角下兩段抗扭剛度為 2：1，較硬那段的反扭矩大小為何？",
+    "options": [
+      "9 kN·m",
+      "18 kN·m",
+      "12 kN·m",
+      "6 kN·m"
+    ],
+    "answer": 2,
+    "solution": "兩段邊梁從共同節點向兩固定端傳遞扭矩，在題設均線彈性且共同扭轉角時，所分扭矩比等於剛度比。較硬段提供總量 2/(2+1)，即 12 kN·m 的反扭矩。",
+    "explanation": "兩段邊梁從共同節點向兩固定端傳遞扭矩，在題設均線彈性且共同扭轉角時，所分扭矩比等於剛度比。較硬段提供總量 2/(2+1)，即 12 kN·m 的反扭矩。",
+    "optionExplanations": [
+      "二者剛度相等才符合此均分。",
+      "只有另一段不提供抗扭作用，才會由單段傳走全部。",
+      "正確：依同扭轉角的剛度比分得三分之二。",
+      "這是較軟段的大小。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LaFave、Wight：鋼筋混凝土外部寬梁柱板接頭試驗",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?ID=694&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1709",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1709,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "寬扁梁與梁柱接頭",
+    "question": "寬扁梁柱接頭的教學模型中，甲、乙的柱截面面積都是 0.32 m²；甲校準為各邊長約 0.57 m 的正方形，乙沿梁跨方向長 0.80 m、垂直梁跨方向僅寬 0.40 m。比對寬梁外側鋼筋是否在柱核心範圍內，為何不能以相等柱面積作判定？",
+    "options": [
+      "面積相同即代表兩個方向尺度相同",
+      "柱橫向投影及鋼筋實際位置才決定其是否落入核心範圍",
+      "只需比對柱沿梁跨向的 0.80 m",
+      "只要柱面積相同，核心區可用鋼筋數量必相同"
+    ],
+    "answer": 1,
+    "solution": "外側鋼筋是否落在柱核心內，與梁橫向上柱核心的實際邊界及各根筋的位置有關。柱截面面積沒有交代方向尺度或核心位置，也不能取代接頭錨定的檢核。",
+    "explanation": "外側鋼筋是否落在柱核心內，與梁橫向上柱核心的實際邊界及各根筋的位置有關。柱截面面積沒有交代方向尺度或核心位置，也不能取代接頭錨定的檢核。",
+    "optionExplanations": [
+      "面積相同可以有不同長寬比",
+      "正確：檢核的是橫向幾何位置",
+      "跨向長度不能代替橫向投影",
+      "配筋與核心細部不能由總面積推得"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LaFave、Wight：鋼筋混凝土外部寬梁柱板接頭試驗",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?ID=694&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1710",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1710,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "寬扁梁與梁柱接頭",
+    "question": "一組寬梁接頭教具，若只在柱頂設單一水平位移計，量到兩試件的柱頂位移相同。已知其中一個外側錨定途徑可能先於另一個滑動，要判斷何者，何種追加觀測最直接？",
+    "options": [
+      "接頭同高度下，外側鋼筋端或其保留量測點相對鄰近混凝土的滑移",
+      "兩試件的總高度差",
+      "兩試件柱頂位移的平均值",
+      "室內照明設備的名義功率"
+    ],
+    "answer": 0,
+    "solution": "整體位移可能由柱彎曲、接頭變形和局部錨定滑移等效應共同造成。若要辨識外側錨定失去相容，應建立兩材料間相對位移的局部量測，不能靠單一整體位移反推。",
+    "explanation": "整體位移可能由柱彎曲、接頭變形和局部錨定滑移等效應共同造成。若要辨識外側錨定失去相容，應建立兩材料間相對位移的局部量測，不能靠單一整體位移反推。",
+    "optionExplanations": [
+      "正確：直接量局部相對滑移，最接近想辨認的機制。",
+      "構件尺寸差不等於錨定在試驗歷程中有滑移。",
+      "再平均同類整體資料仍無法分離局部機制。",
+      "照明功率不能量測兩材料的相對運動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LaFave、Wight：鋼筋混凝土外部寬梁柱板接頭試驗",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?ID=694&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1711",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1711,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "寬扁梁與梁柱接頭",
+    "question": "課堂把一條寬梁的三條等剛度平行拉力路徑分置於柱軸左 0.40 m、中央、右 0.40 m。若三條各受 30 kN 同向拉力、右側因理想化滑移降至 10 kN，其他兩條力不變，剩餘拉力合力相對柱軸的位置？",
+    "options": [
+      "向右約 0.114 m",
+      "仍然在柱軸",
+      "向左約 0.114 m",
+      "向左約 0.089 m"
+    ],
+    "answer": 2,
+    "solution": "以右向位置為正，剩餘力合計 30+30+10=70 kN；對柱軸的一階矩為 −0.40×30+0.40×10=−8 kN·m。故合力位置是 −8/70 m，約在柱軸左 114 mm。",
+    "explanation": "以右向位置為正，剩餘力合計 30+30+10=70 kN；對柱軸的一階矩為 −0.40×30+0.40×10=−8 kN·m。故合力位置是 −8/70 m，約在柱軸左 114 mm。",
+    "optionExplanations": [
+      "數值大小同，但忽略一階矩的負號指向左。",
+      "兩側幾何位置對稱已不足以讓大小不同的力抵消力矩。",
+      "正確：一階矩除以滑移後仍存在的合力。",
+      "將更新後的一階矩除以初始合力 90 kN。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LaFave、Wight：鋼筋混凝土外部寬梁柱板接頭試驗",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?ID=694&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1712",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1712,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "寬扁梁與梁柱接頭",
+    "question": "梁中段寬、靠柱處逐漸縮窄。模型只把全跨取為一種矩形截面，想由此查局部縮窄段的曲率變化。何種作法能保留題目想觀察的機制？",
+    "options": [
+      "把全跨 I 一律調大到中段最大值",
+      "因 E 不變而在全跨直接指定同一曲率",
+      "只改構件截面顯示圖，不更改計算屬性",
+      "沿梁長分段表示截面 I，分別用所在位置的 M 與 EI 比較曲率"
+    ],
+    "answer": 3,
+    "solution": "在普通線彈性梁理想化中，局部曲率由所在位置的 M/EI 決定。中段與窄端即使材料相同，截面與受力皆可能隨位置改變；按段輸入截面可以保留這些差異。",
+    "explanation": "在普通線彈性梁理想化中，局部曲率由所在位置的 M/EI 決定。中段與窄端即使材料相同，截面與受力皆可能隨位置改變；按段輸入截面可以保留這些差異。",
+    "optionExplanations": [
+      "用最大 I 會抹掉縮窄段剛度降低的現象。",
+      "同 E 不能推出 M 與 I 的比值處處相同。",
+      "顯示外形更改不等於分析元素屬性更改。",
+      "正確：分段保存局部截面剛度，曲率才可按位置判讀。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 17-917-46v3：鋼筋混凝土構架分析與梁板翼緣理想化",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2017/NIST.GCR.17-917-46v3.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1713",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1713,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "寬扁梁與梁柱接頭",
+    "question": "在教學用的梁柱接頭，寬梁外側有一道可傳遞拉力但不傳遞壓力的理想彈簧。第一次梁端轉動使彈簧伸長；卸載至零後反向轉動，使它比原長短。其內力在反向階段如何？",
+    "options": [
+      "理想彈簧鬆弛，不復沿原路徑提供壓力",
+      "提供與先前拉力大小必相同的壓力",
+      "維持卸載前的拉力不變",
+      "因反向而將其他所有接頭路徑的力也變成零"
+    ],
+    "answer": 0,
+    "solution": "題設外側路徑只允許正的拉伸傳力。反向使彈簧短於原長時，此路徑鬆弛，不能利用雙向彈簧公式延伸成壓力；別的路徑是否承擔作用須另行判別。",
+    "explanation": "題設外側路徑只允許正的拉伸傳力。反向使彈簧短於原長時，此路徑鬆弛，不能利用雙向彈簧公式延伸成壓力；別的路徑是否承擔作用須另行判別。",
+    "optionExplanations": [
+      "正確：符合只能傳拉、不能傳壓的約束假設。",
+      "把單向路徑當成一般雙向線彈簧。",
+      "已卸載並反向，沒有題設機制來鎖住原先拉力。",
+      "外側這條路徑無力，不能否定其他路徑仍運作。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare Mechanics & Materials I：截面彎曲、曲率與疊加",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1714",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1714,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "寬扁梁與梁柱接頭",
+    "question": "一個實驗報告用相同作動器力比較兩個寬梁柱接頭；試件甲的力作用線到柱面的垂直力臂是 1.20 m，乙是 0.90 m。若報告直接稱柱面外施彎矩相同，哪項修正正確？",
+    "options": [
+      "比較彎矩只需要材料 E，不需要力臂",
+      "同力下，甲的外施彎矩是乙的 4/3 倍",
+      "同力下，乙的外施彎矩是甲的 4/3 倍",
+      "力相同即可比較彎矩，不用看試驗架幾何"
+    ],
+    "answer": 1,
+    "solution": "對所選柱面基準計算外施矩，兩次的作動器力相同，但垂直力臂不同，故 M甲/M乙=1.20/0.90=4/3。比較接頭反應前，須先把外施力換算到同樣的參考截面。",
+    "explanation": "對所選柱面基準計算外施矩，兩次的作動器力相同，但垂直力臂不同，故 M甲/M乙=1.20/0.90=4/3。比較接頭反應前，須先把外施力換算到同樣的參考截面。",
+    "optionExplanations": [
+      "E 影響變形，不能代替外力靜力換算的力臂。",
+      "正確：同力時按垂直力臂的一次比值換算。",
+      "力臂較短的乙在此不會有較大的外施矩。",
+      "力大小不含作用線的位置資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LaFave、Wight：鋼筋混凝土外部寬梁柱板接頭試驗",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?ID=694&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ];
