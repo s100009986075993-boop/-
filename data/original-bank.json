@@ -241020,5 +241020,3709 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1780",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1780,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚隔屏組構與現場驗收",
+    "question": "同尺寸玻璃磚有順直透明紋與單向條紋款，設計要使完成隔屏的條紋都豎向。放樣樣板最應把哪件事列入查驗？",
+    "options": [
+      "只計總塊數後即可施工",
+      "用剖面和正視樣板標明條紋方向及分區",
+      "只依包裝的中文顏色名",
+      "核對砂漿強度就能證明紋向"
+    ],
+    "answer": 1,
+    "solution": "玻璃磚有光學紋樣和方向，單靠外形尺寸或數量不能保證依指定方向放置。樣板可按實際視向將不同紋樣組裝，並註出條紋相對地坪與相鄰磚塊的方向。若產品和圖說的方向標示不清，應在鋪設前澄清避免不可逆的拆換。",
+    "explanation": "玻璃磚有光學紋樣和方向，單靠外形尺寸或數量不能保證依指定方向放置。樣板可按實際視向將不同紋樣組裝，並註出條紋相對地坪與相鄰磚塊的方向。若產品和圖說的方向標示不清，應在鋪設前澄清避免不可逆的拆換。",
+    "optionExplanations": [
+      "數量不會反映紋樣方向",
+      "正確：把可見方向放進實體樣板及定位",
+      "顏色不識別紋理",
+      "砂漿強度與板面紋向不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Seves Glassblock・Technical Guide（垂直玻璃磚產品與施工）",
+        "url": "https://www.sevesglassblock.com/wp-content/uploads/2025/12/Technical%20Guide%20-%202025_03%20EN.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1781",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1781,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚隔屏組構與現場驗收",
+    "question": "題設 190 mm 方形玻璃磚做一列八塊，內部七道是 10 mm 灰縫，另有兩個設計周邊縫各 12 mm。只按題目名義尺寸，完整開口寬為何？",
+    "options": [
+      "1,590 mm",
+      "1,600 mm",
+      "1,614 mm",
+      "1,624 mm"
+    ],
+    "answer": 2,
+    "solution": "八塊玻璃磚合計寬度為一千五百二十，內部磚與磚之間有七道，因此增加七十毫米。周邊不是內部縫，另外兩道加二十四。三項相加得一千六百一十四毫米；單用中心模數乘片數會把兩側邊界條件算錯。",
+    "explanation": "八塊玻璃磚合計寬度為一千五百二十，內部磚與磚之間有七道，因此增加七十毫米。周邊不是內部縫，另外兩道加二十四。三項相加得一千六百一十四毫米；單用中心模數乘片數會把兩側邊界條件算錯。",
+    "optionExplanations": [
+      "只算磚和內縫未計兩端",
+      "把各片都加一條十毫米縫且沒有正確周邊",
+      "正確：塊數、內部及周邊分開計量",
+      "內部縫多計一道"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Seves Glassblock・Technical Guide（垂直玻璃磚產品與施工）",
+        "url": "https://www.sevesglassblock.com/wp-content/uploads/2025/12/Technical%20Guide%20-%202025_03%20EN.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1782",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1782,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚隔屏組構與現場驗收",
+    "question": "試砌工人發現玻璃磚不像同尺寸陶磚可任意開切，提議在末端現場削掉半個中空單元再以砂漿堵住。應如何檢查做法？",
+    "options": [
+      "選核准的半件、收邊件或重排模數，不能以破壞單元的裁切自行收頭",
+      "看不見切口就可放行",
+      "只需把砂漿改成透明色",
+      "先按普通磁磚裁切流程再補送樣"
+    ],
+    "answer": 0,
+    "solution": "中空玻璃磚是完整製造的單元，外露板及邊部構造共同組成，任意裁切不等同於實心面材的收頭。遇開口尺寸不能整除時，應採原廠額定半件或收邊件並核對圖面，必要時調整分格，而不是自行用砂漿回填破壞後的截口。",
+    "explanation": "中空玻璃磚是完整製造的單元，外露板及邊部構造共同組成，任意裁切不等同於實心面材的收頭。遇開口尺寸不能整除時，應採原廠額定半件或收邊件並核對圖面，必要時調整分格，而不是自行用砂漿回填破壞後的截口。",
+    "optionExplanations": [
+      "正確：用經核准的完整單元處理尺寸餘量",
+      "遮住切口不會恢復單元構造",
+      "砂漿顏色不能重新形成完整磚體",
+      "材性不同不能套磁磚工法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Seves Glassblock・Technical Guide（垂直玻璃磚產品與施工）",
+        "url": "https://www.sevesglassblock.com/wp-content/uploads/2025/12/Technical%20Guide%20-%202025_03%20EN.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1783",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1783,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚隔屏組構與現場驗收",
+    "question": "玻璃磚隔屏樣板用了原廠十字間隔件。班組稱其只有控制正面灰縫寬，故背面指定補強件是否碰磚無需看。原廠又賦予間隔件何種作用？",
+    "options": [
+      "提供上方樓板的主要承重",
+      "一併取代四周邊框",
+      "固定磚面採光程度",
+      "協助維持磚與灰縫內補強件的間隔，降低直接接觸"
+    ],
+    "answer": 3,
+    "solution": "指定間隔件方便把玻璃磚的灰縫排得均勻，部分構造也能幫助讓縫內補強與磚側保持距離，減少直接頂碰。檢查仍要按照指定系統確認兩者在縫內的位置，不能只看外側縫白不白或寬不寬就推論內部正確。",
+    "explanation": "指定間隔件方便把玻璃磚的灰縫排得均勻，部分構造也能幫助讓縫內補強與磚側保持距離，減少直接頂碰。檢查仍要按照指定系統確認兩者在縫內的位置，不能只看外側縫白不白或寬不寬就推論內部正確。",
+    "optionExplanations": [
+      "間隔件不是結構承重件",
+      "它不會取代周邊細部",
+      "它的作用不是調節光穿透",
+      "正確：符合指定製品的雙重功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Seves Glassblock・Traditional Installation / Basic Line fixtures",
+        "url": "https://www.sevesglassblock.com/installation-methods/traditional-installation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1784",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1784,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚隔屏組構與現場驗收",
+    "question": "採傳統水泥砂漿法做玻璃磚試樣，採購在同規格表另拿出無砂漿乾式系統連接件。兩者主要在何處要避免混同？",
+    "options": [
+      "以任一系統的黏結外觀推定都可互換",
+      "水泥灰縫與乾式連接配件是不同完整組構，材料應對上核准工法",
+      "一律只按單一砂漿表控制",
+      "乾式系統必然沒有任何模數限制"
+    ],
+    "answer": 1,
+    "solution": "濕式玻璃磚以核准灰縫材料及與其配合的間隔與周邊件形成組構，乾式法使用相應連接件。不同產品體系可能同樣使用中空玻璃塊，卻不能將配件直接挪用。查驗需比對層次、定位、接口及供應商的完整做法。",
+    "explanation": "濕式玻璃磚以核准灰縫材料及與其配合的間隔與周邊件形成組構，乾式法使用相應連接件。不同產品體系可能同樣使用中空玻璃塊，卻不能將配件直接挪用。查驗需比對層次、定位、接口及供應商的完整做法。",
+    "optionExplanations": [
+      "剛完成外觀相似不能證明互換",
+      "正確：正確辨識工法組成與配件相容",
+      "乾式不以濕式砂漿表驗收",
+      "乾式也須匹配規定尺寸和配件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Seves Glassblock・VitraLOCK dry assembly system",
+        "url": "https://www.sevesglassblock.com/installation-methods/diy-vitralock/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1785",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1785,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚隔屏組構與現場驗收",
+    "question": "同一玻璃磚牆區，交貨有 80 mm 厚及 100 mm 厚兩款。箱上都寫用 10 mm 灰縫。間隔件如何核對？",
+    "options": [
+      "把磚縫寬當成唯一尺寸",
+      "比較色澤決定可用款",
+      "同時確認磚厚以及指定縫寬對應的間隔件型號",
+      "以剩下的磚數比例決定間隔件"
+    ],
+    "answer": 2,
+    "solution": "間隔件在玻璃磚組構內的接觸位置會依單元厚度和指定縫寬設計。灰縫數字相同不表示相應間隔件能跨不同厚度的磚。收料應依核准用料表把磚規格與間隔件尺寸及型號配對，尤其是兩種厚度同時進場時。",
+    "explanation": "間隔件在玻璃磚組構內的接觸位置會依單元厚度和指定縫寬設計。灰縫數字相同不表示相應間隔件能跨不同厚度的磚。收料應依核准用料表把磚規格與間隔件尺寸及型號配對，尤其是兩種厚度同時進場時。",
+    "optionExplanations": [
+      "單一縫寬未證明厚度相容",
+      "顏色不能反映配件形狀",
+      "正確：兩個關鍵尺寸與型號一併可追溯",
+      "數量不能證明配件適配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Seves Glassblock・Traditional Installation / Basic Line fixtures",
+        "url": "https://www.sevesglassblock.com/installation-methods/traditional-installation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1786",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1786,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚隔屏組構與現場驗收",
+    "question": "玻璃磚側槽伸入框內，槽內留位移填材；組長提議用硬砂漿把頂邊槽口填滿，讓表面封縫看起來較扎實。題示做法何處會受影響？",
+    "options": [
+      "頂部可調整變形的空間會被硬填材占去",
+      "玻璃磚原廠紋向一定改變",
+      "側框色澤會自動變淺",
+      "全牆排磚所需塊數增加"
+    ],
+    "answer": 0,
+    "solution": "側向約束的槽不代表可以用硬料把每一處都剛性填滿。壁板周邊應依核准細部留出指定可容納位移的材料及空間，若改用剛性填料抵住磚邊，就會改變原設計界面的變形條件；應在封口前查明框槽材料的相互位置。",
+    "explanation": "側向約束的槽不代表可以用硬料把每一處都剛性填滿。壁板周邊應依核准細部留出指定可容納位移的材料及空間，若改用剛性填料抵住磚邊，就會改變原設計界面的變形條件；應在封口前查明框槽材料的相互位置。",
+    "optionExplanations": [
+      "正確：直接辨明硬填影響原餘量",
+      "砂漿不會使已製作的紋理轉向",
+      "這不是色彩問題",
+      "填材不會增加幾何上的磚數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 04 23 00 Glass Unit Masonry §3",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2004%2023%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1787",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1787,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚隔屏組構與現場驗收",
+    "question": "特定玻璃磚立板圖把周邊側向固定畫為槽型約束，出貨清冊則按另一帶式固定法列件。哪一項是驗收重點？",
+    "options": [
+      "依兩者最低價選下一批",
+      "欄杆的製造圖可以替代",
+      "只看兩種金屬都沒鏽就算可用",
+      "把側邊約束當作核准的構造選項，與框槽及周縫共同核對"
+    ],
+    "answer": 3,
+    "solution": "題定規格中，槽型約束和條帶式固定是兩種可選的構造，不是可憑外觀金屬相同即代換的零件。核對要回到圖中指定做法、框槽空間及所需周圍填材。若到場清冊不一致，則需先查明變更是誤送或已由設計核定。",
+    "explanation": "題定規格中，槽型約束和條帶式固定是兩種可選的構造，不是可憑外觀金屬相同即代換的零件。核對要回到圖中指定做法、框槽空間及所需周圍填材。若到場清冊不一致，則需先查明變更是誤送或已由設計核定。",
+    "optionExplanations": [
+      "價格不判斷選用構造",
+      "欄杆圖不對應玻璃磚側縫",
+      "無鏽不等於構造相同",
+      "正確：按原設計系統核對接口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 04 23 00 Glass Unit Masonry §3",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2004%2023%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1788",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1788,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚隔屏組構與現場驗收",
+    "question": "玻璃磚試作初步沖洗後仍沾灰漿，班組提議以鋼絲刷硬磨磚面。題示 UFGS 的清潔重點是？",
+    "options": [
+      "鋼絲刷能成為所有玻璃清潔標準",
+      "用砂輪整面磨到無高低差",
+      "用核准非磨蝕方式清除，優先避免灰漿凝固後才處理",
+      "改用強酸提高效率"
+    ],
+    "answer": 2,
+    "solution": "玻璃磚外露表面遇研磨及不相容清潔方法，可能留下刮痕或使表面劣化。題示規格首先要求及早以濕布或海綿拿掉過多砂漿，再按所列非磨蝕方法清潔。已耽擱也不意味可任意用鋼刷或酸來取代適用工法。",
+    "explanation": "玻璃磚外露表面遇研磨及不相容清潔方法，可能留下刮痕或使表面劣化。題示規格首先要求及早以濕布或海綿拿掉過多砂漿，再按所列非磨蝕方法清潔。已耽擱也不意味可任意用鋼刷或酸來取代適用工法。",
+    "optionExplanations": [
+      "鋼刷非題定允許工具",
+      "拋磨可破壞表面質感",
+      "正確：及早非磨蝕處理符合規格",
+      "強酸不是核准補救方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 04 23 00 Glass Unit Masonry §3",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2004%2023%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1789",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1789,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚隔屏組構與現場驗收",
+    "question": "灰縫已做外形，但穿過壁板兩面觀察，局部縫靠背面沒有填到。施工方建議正面再覆一層色漿以通過試砌。應怎麼判斷？",
+    "options": [
+      "只看主要走廊一面即可",
+      "應核對兩面之間連續填實及指定修整，不能只做表面著色",
+      "背面空洞會自動因玻璃透光變小",
+      "日後清潔會使砂漿長回原位"
+    ],
+    "answer": 1,
+    "solution": "玻璃磚縫面完成後可見的灰線只反映外側薄層狀態，並不證明其內側已按工法填實。若兩面查見局部缺料，應按核准程序修補完整，再比對試作的縫形與顏色；只塗一層色漿可能遮住症狀，不能形成穩定相鄰接合。",
+    "explanation": "玻璃磚縫面完成後可見的灰線只反映外側薄層狀態，並不證明其內側已按工法填實。若兩面查見局部缺料，應按核准程序修補完整，再比對試作的縫形與顏色；只塗一層色漿可能遮住症狀，不能形成穩定相鄰接合。",
+    "optionExplanations": [
+      "仍需檢查構造連續",
+      "正確：要同時填實並做核准表面整理",
+      "透光不會改變砂漿缺料",
+      "清洗不能增加灰漿"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 04 23 00 Glass Unit Masonry §3",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2004%2023%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1790",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1790,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚隔屏組構與現場驗收",
+    "question": "核准牆段設計將灰縫加工到指壓有痕且料體不黏手的狀態，承包商統一寫作「砌完二十分整」而不查現場凝結狀況。哪項合理？",
+    "options": [
+      "依砂漿實際狀態確認作業時點，不用各區固定整點替代",
+      "即使完全流動也應固定整點刮縫",
+      "從玻璃磚生產日期決定刮整時機",
+      "以日照亮度作唯一時機依據"
+    ],
+    "answer": 0,
+    "solution": "砂漿開始變硬的速度會隨材料與現場狀況變化，同樣經過二十分鐘不一定有相同可加工性。若規範將合適狀態描述為指壓留下痕跡的硬度，便應檢查各區是否達到該條件後再修縫，並妥善保留施工間的查驗記錄。",
+    "explanation": "砂漿開始變硬的速度會隨材料與現場狀況變化，同樣經過二十分鐘不一定有相同可加工性。若規範將合適狀態描述為指壓留下痕跡的硬度，便應檢查各區是否達到該條件後再修縫，並妥善保留施工間的查驗記錄。",
+    "optionExplanations": [
+      "正確：按規定的現場材料狀態判斷",
+      "過早會影響縫形及密實",
+      "製品日期不證明砂漿凝結程度",
+      "光強不是觸壓檢查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 04 23 00 Glass Unit Masonry §3",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2004%2023%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1791",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1791,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚隔屏組構與現場驗收",
+    "question": "玻璃磚屏選了直紋常規件與指定外角轉收件。驗收圖只顯正面總寬，樣板卻在外角露出規格不同的切口樣貌。施工前較妥當的補項為何？",
+    "options": [
+      "把轉角尺寸寫成直段總塊數",
+      "更換所有平面色號",
+      "只在圖上增加牆高",
+      "補兩向收頭剖面與完整轉角樣，以兩面觀察成品"
+    ],
+    "answer": 3,
+    "solution": "外角涉及相交的兩個可見方向，單張正視圖可能隱藏磚端露出樣貌，或沒有表示如何對上轉角單元的紋理。增加兩向細圖與完整樣板，有助核對配件及圖稿達到指定完成面，避免做到另一面才發現不連續。",
+    "explanation": "外角涉及相交的兩個可見方向，單張正視圖可能隱藏磚端露出樣貌，或沒有表示如何對上轉角單元的紋理。增加兩向細圖與完整樣板，有助核對配件及圖稿達到指定完成面，避免做到另一面才發現不連續。",
+    "optionExplanations": [
+      "片數不決定兩向接口",
+      "改色不治截面錯型",
+      "牆高與外角收法不同",
+      "正確：從兩方向釐清轉角的幾何與外觀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Seves Glassblock・Technical Guide（垂直玻璃磚產品與施工）",
+        "url": "https://www.sevesglassblock.com/wp-content/uploads/2025/12/Technical%20Guide%20-%202025_03%20EN.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1792",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1792,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚隔屏組構與現場驗收",
+    "question": "玻璃磚新牆面有一塊已破裂，同列其餘完整，業主要求換成同花型。局部換磚的驗收紀錄先要分開什麼？",
+    "options": [
+      "只點人數而不註換磚位置",
+      "全部改以牆面同色表示無損",
+      "記錄破裂單元及相鄰單元狀態，查換後周圍縫是否按核准程序填實",
+      "等保護膜取下只記是否清潔"
+    ],
+    "answer": 2,
+    "solution": "局部更換不應讓鄰近原本完好的磚新增破裂或在周邊留下缺縫。查驗要標示目標磚位並保留作業前後相鄰單元的外觀，再看替換件規格、接縫填實及縫面是否完成，不能只以換上相似外觀就判定其餘項目也正確。",
+    "explanation": "局部更換不應讓鄰近原本完好的磚新增破裂或在周邊留下缺縫。查驗要標示目標磚位並保留作業前後相鄰單元的外觀，再看替換件規格、接縫填實及縫面是否完成，不能只以換上相似外觀就判定其餘項目也正確。",
+    "optionExplanations": [
+      "人數不能追查位置及影響",
+      "色系不能表明有沒有裂損",
+      "正確：有證據可辨更換及相鄰影響",
+      "清潔不代表修換合格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE／NAVFAC／AFCEC・UFGS 04 23 00 Glass Unit Masonry §3",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2004%2023%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1793",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1793,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚隔屏組構與現場驗收",
+    "question": "某玻璃磚到貨廠樣附「95% 近似紋路名」，卻未列中空單元的截面厚度、尺寸公差和配件系統。驗收應採何種次序？",
+    "options": [
+      "先在核准製品資料確認規格與配件，再比對實物紋樣",
+      "把紋路名直接當成相符產品",
+      "只先備同色砂漿，不核對單元",
+      "按箱子的裝飾樣式作尺寸確認"
+    ],
+    "answer": 0,
+    "solution": "花紋的視覺符合只是選樣條件之一，並不包含裝入工地開口必須的尺寸和配件相容。應以可追溯規格查對厚度、模數、產品樣與附件，成品紋樣另由實物校對。這可降低收到外觀接近卻無法配合核准組構的材料。",
+    "explanation": "花紋的視覺符合只是選樣條件之一，並不包含裝入工地開口必須的尺寸和配件相容。應以可追溯規格查對厚度、模數、產品樣與附件，成品紋樣另由實物校對。這可降低收到外觀接近卻無法配合核准組構的材料。",
+    "optionExplanations": [
+      "正確：用製品與實物分別核對構造及外觀",
+      "紋路名不能證明尺寸",
+      "砂漿顏色不決定構件幾何",
+      "箱面圖不能代替真實尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Seves Glassblock・Technical Guide（垂直玻璃磚產品與施工）",
+        "url": "https://www.sevesglassblock.com/wp-content/uploads/2025/12/Technical%20Guide%20-%202025_03%20EN.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1794",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1794,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "黏土釉磚製品與砌築查驗",
+    "question": "室外釉面磚發包表把單燒與雙燒當成光澤分級。依 BIA 技術說明，正確區別在哪？",
+    "options": [
+      "單燒一定有兩個上釉面",
+      "雙燒就是把同一磚清潔兩次",
+      "可直接從色名辨認，不看製程",
+      "上釉對象是未燒磚坯，或是已燒成磚再經第二次燒成"
+    ],
+    "answer": 3,
+    "solution": "單燒與雙燒描述釉料和磚坯如何進入燒成工序，並不是釉面最後的明暗或上釉面數。單燒於未燒坯施釉後一起燒成；雙燒則在曾燒成的磚體施釉再燒，品管應比對指定製品及工序資料而不從顏色推論。",
+    "explanation": "單燒與雙燒描述釉料和磚坯如何進入燒成工序，並不是釉面最後的明暗或上釉面數。單燒於未燒坯施釉後一起燒成；雙燒則在曾燒成的磚體施釉再燒，品管應比對指定製品及工序資料而不從顏色推論。",
+    "optionExplanations": [
+      "燒成次數不等於上釉面數",
+      "再次燒成不是表面清潔",
+      "同名顏色可由不同工法取得",
+      "正確：區分磚坯與施釉燒成先後"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Brick Industry Association・TN 13 Ceramic Glazed Brick Exterior Walls",
+        "url": "https://www.gobrick.com/media/file/13-ceramic-glazed-brick-exterior-walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1795",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1795,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "黏土釉磚製品與砌築查驗",
+    "question": "狹長造型牆用了題設 Type II 釉面磚，典型有相對兩側上釉。牆端轉角另露出第三個面。下單前最應怎麼處理？",
+    "options": [
+      "明訂第三外露面的上釉條件及特殊件，與廠商確認可製作",
+      "所有 Type II 一定自動三面上釉",
+      "讓未上釉的一面朝外後在現場任意上透明漆",
+      "用兩個相對面判定拐角其餘面無須檢查"
+    ],
+    "answer": 0,
+    "solution": "題定的兩面類型是相對兩面上釉，不能延伸推定相鄰端面或第三面也是釉面。當設計在牆端轉折讓其他磚面外露，應在購料與樣板中明確指定各面及所需特殊件，不能在已砌成後以裝飾補漆推定工廠成品等效。",
+    "explanation": "題定的兩面類型是相對兩面上釉，不能延伸推定相鄰端面或第三面也是釉面。當設計在牆端轉折讓其他磚面外露，應在購料與樣板中明確指定各面及所需特殊件，不能在已砌成後以裝飾補漆推定工廠成品等效。",
+    "optionExplanations": [
+      "正確：直接補足典型品項未涵蓋的外露面",
+      "兩面不等於至少三面",
+      "現場塗漆不是指明的工廠釉面",
+      "對向配置不能代表相鄰視面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Brick Industry Association・TN 13 Ceramic Glazed Brick Exterior Walls",
+        "url": "https://www.gobrick.com/media/file/13-ceramic-glazed-brick-exterior-walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1796",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1796,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "黏土釉磚製品與砌築查驗",
+    "question": "題設引用 BIA TN13 對某外用單燒釉磚一般路徑的 24 小時冷水吸水上限 7.0%，且未主張替代試驗。烘乾試樣 2.400 kg、冷水試後 2.580 kg。只比較此單項，如何判定？",
+    "options": [
+      "6.98%，合格",
+      "7.50%，比上限高 0.50 個百分點",
+      "7.00%，剛好",
+      "0.18%，合格"
+    ],
+    "answer": 1,
+    "solution": "吸水率應把試驗增加的質量除以原烘乾質量。二點五八減二點四為零點一八公斤，除以二點四得到零點零七五即百分之七點五，超過題設採用的百分之七點零。這只是一項試驗判定，並不代替其他外用級別的證明。",
+    "explanation": "吸水率應把試驗增加的質量除以原烘乾質量。二點五八減二點四為零點一八公斤，除以二點四得到零點零七五即百分之七點五，超過題設採用的百分之七點零。這只是一項試驗判定，並不代替其他外用級別的證明。",
+    "optionExplanations": [
+      "把增加的水重除以吸水後質量",
+      "正確：正確以乾重為分母並比較上限",
+      "將條文值直接當成試驗結果",
+      "零點一八是公斤差額並非百分率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Brick Industry Association・TN 13 Ceramic Glazed Brick Exterior Walls",
+        "url": "https://www.gobrick.com/media/file/13-ceramic-glazed-brick-exterior-walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1797",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1797,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "黏土釉磚製品與砌築查驗",
+    "question": "釉磚樣品合約需另列飽和係數，上限 0.78。其冷水吸水率 5.4%，煮沸吸水率 6.6%。依 BIA 所列定義，如何判定？",
+    "options": [
+      "係數為 1.22，因煮沸除以冷水",
+      "係數為 0.012，兩吸水率相減",
+      "係數約 0.82，超過題設上限",
+      "係數為 5.4，等於冷水吸水率讀值"
+    ],
+    "answer": 2,
+    "solution": "飽和係數是規定時程下冷水吸水量和煮沸吸水量的比值；以同一試體的兩個吸水百分率相比，分母中的乾重會抵消。五點四除以六點六約為零點八一八，高於零點七八；兩百分率差值則描述吸水率差而非係數。",
+    "explanation": "飽和係數是規定時程下冷水吸水量和煮沸吸水量的比值；以同一試體的兩個吸水百分率相比，分母中的乾重會抵消。五點四除以六點六約為零點八一八，高於零點七八；兩百分率差值則描述吸水率差而非係數。",
+    "optionExplanations": [
+      "顛倒比值分子與分母",
+      "差值不是定義中的比值",
+      "正確：按相應吸水率計算再比較",
+      "單一吸水率不能代替兩量比值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Brick Industry Association・TN 13 Ceramic Glazed Brick Exterior Walls",
+        "url": "https://www.gobrick.com/media/file/13-ceramic-glazed-brick-exterior-walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1798",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1798,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "黏土釉磚製品與砌築查驗",
+    "question": "釉磚送審文件把 Grade SS 的作用寫作保證兩個外露面都上釉。根據指定資料，應更正哪項？",
+    "options": [
+      "Grade SS 是燒成兩次的代稱",
+      "Grade SS 是特殊色卡號",
+      "Grade SS 表示完全不許用於立面",
+      "Grade 著重尺寸和方正精度，釉面數量應另查 Type"
+    ],
+    "answer": 3,
+    "solution": "資料將 Grade 與 Type 分列。前者涉及面尺寸變異、形變與方正程度，較高精度可用更嚴格的 SS；後者才和幾個面、哪些方向上釉相關。送審應分別驗證兩種要求，不能從配套精度證明某個角落一定有釉面。",
+    "explanation": "資料將 Grade 與 Type 分列。前者涉及面尺寸變異、形變與方正程度，較高精度可用更嚴格的 SS；後者才和幾個面、哪些方向上釉相關。送審應分別驗證兩種要求，不能從配套精度證明某個角落一定有釉面。",
+    "optionExplanations": [
+      "製程次數與幾何精度不同",
+      "這不是外觀色票",
+      "級別本身不否定立面用途",
+      "正確：清楚區分兩種分類"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Brick Industry Association・TN 13 Ceramic Glazed Brick Exterior Walls",
+        "url": "https://www.gobrick.com/media/file/13-ceramic-glazed-brick-exterior-walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1799",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1799,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "黏土釉磚製品與砌築查驗",
+    "question": "雙燒釉面磚送審只提供指定釉層性質的證明，卻沒有磚坯類別文件。題定工程依 BIA 指引分開查驗磚體與釉層。如何處理？",
+    "options": [
+      "只要磚有烤過兩次就自動符合各級",
+      "確認釉面光澤後就認定磚體合格",
+      "先查缺漏的磚體依類別證明，不用釉層試驗替代",
+      "用同色另一專案的磚體報告替代而不對型號"
+    ],
+    "answer": 2,
+    "solution": "雙燒製品可由不同磚體加工而成，同一種釉面表現也可能用在實心、空心或薄磚上。規定分別驗證就要依實際磚體對應的標準審查，同時保留釉層證明，避免把可見外觀項目誤當作磚體的性能文件。",
+    "explanation": "雙燒製品可由不同磚體加工而成，同一種釉面表現也可能用在實心、空心或薄磚上。規定分別驗證就要依實際磚體對應的標準審查，同時保留釉層證明，避免把可見外觀項目誤當作磚體的性能文件。",
+    "optionExplanations": [
+      "燒成次數不足以證明等級",
+      "光澤不表示磚體性質",
+      "正確：按完成製品兩部分各自核對",
+      "未對型號的證明不可追溯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Brick Industry Association・TN 13 Ceramic Glazed Brick Exterior Walls",
+        "url": "https://www.gobrick.com/media/file/13-ceramic-glazed-brick-exterior-walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1800",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1800,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "黏土釉磚製品與砌築查驗",
+    "question": "本案釉磚指定不透明釉。在認可試片上，底材辨識線仍清楚從釉下透現，但反光比指定樣本亮。如何判斷指定的遮蔽性？",
+    "options": [
+      "反光很好即代表遮蔽性合格",
+      "釉下線可見是遮蔽性應檢查的現象，不以光澤代替",
+      "把亮度單位換成厚度即可放行",
+      "整片背後無裂即可忽略辨識線"
+    ],
+    "answer": 1,
+    "solution": "不透明性關注是否仍能透過釉面辨認底部試記，不是關注光線在表面反射多強。若規範明訂不透明釉，應依題所認可的試驗方式評估釉下線是否可見，再與合約判定比對。高光澤讀值即使合格也不能彌補遮蔽不符。",
+    "explanation": "不透明性關注是否仍能透過釉面辨認底部試記，不是關注光線在表面反射多強。若規範明訂不透明釉，應依題所認可的試驗方式評估釉下線是否可見，再與合約判定比對。高光澤讀值即使合格也不能彌補遮蔽不符。",
+    "optionExplanations": [
+      "光澤與不透明是不同量",
+      "正確：依指定性質及其可見證據查核",
+      "沒有適用的單位換算關係",
+      "是否有裂不是遮蔽的全部判準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Brick Industry Association・TN 13 Ceramic Glazed Brick Exterior Walls",
+        "url": "https://www.gobrick.com/media/file/13-ceramic-glazed-brick-exterior-walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1801",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1801,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "黏土釉磚製品與砌築查驗",
+    "question": "特殊霧面釉磚的檢查報告寫，在指定試驗後凹陷處僅見輕微染色，但釉沒有剝落。採 BIA TN13 說明的評讀時，哪一點須先查？",
+    "options": [
+      "只要有任何色痕，就必定代表整塊釉剝落",
+      "先把光澤數據換算成面積",
+      "確認所用釉面類別及規格對微凹處輕微染色的例外，再依試驗規則判讀",
+      "只比較乾磚重量，即可判定染色程度"
+    ],
+    "answer": 2,
+    "solution": "指定測試可能對霧面、點紋等有微凹處的產品容許輕微凹處染色，但這並不等同所有部位都可留下顯著污斑。判讀必須先辨別釉面類別、痕跡位置和適用的試驗條件，沒有釉剝落也不能直接代替全部外觀要求。",
+    "explanation": "指定測試可能對霧面、點紋等有微凹處的產品容許輕微凹處染色，但這並不等同所有部位都可留下顯著污斑。判讀必須先辨別釉面類別、痕跡位置和適用的試驗條件，沒有釉剝落也不能直接代替全部外觀要求。",
+    "optionExplanations": [
+      "染色與剝落不是同一缺失",
+      "光澤與染色位置無換算關係",
+      "正確：按指定例外範圍判讀",
+      "乾重不是釉面染色指標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Brick Industry Association・TN 13 Ceramic Glazed Brick Exterior Walls",
+        "url": "https://www.gobrick.com/media/file/13-ceramic-glazed-brick-exterior-walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1802",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1802,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "黏土釉磚製品與砌築查驗",
+    "question": "釉磚外牆樣板設計以窄管狀出口排液，並另在較上方留開縫作空氣循環。班組要拿掉上方開口，理由是下面能排水。按題設採 BIA TN13 的有通風排水原則，哪個說法合理？",
+    "options": [
+      "所有排液管一定具充分通風",
+      "通風開口只用來估算磚重",
+      "改封排液管，再只留上方開口即可",
+      "核對排液與通風的各自功能；管狀排液不必然代替設計的開縫"
+    ],
+    "answer": 3,
+    "solution": "外部釉層使水氣穿過外露面較不容易，工法常由背面空間讓水排走並使殘留濕氣有路徑逸散。能把液態水排出不是任何開口都能同時提供通風的證明；若設計對通風另有安排，應按兩種功能及其各自位置分別查核。",
+    "explanation": "外部釉層使水氣穿過外露面較不容易，工法常由背面空間讓水排走並使殘留濕氣有路徑逸散。能把液態水排出不是任何開口都能同時提供通風的證明；若設計對通風另有安排，應按兩種功能及其各自位置分別查核。",
+    "optionExplanations": [
+      "過度推定所有出口通風能力",
+      "開口有構造功能而非估量用途",
+      "通風不直接取代低處排液",
+      "正確：分辨兩個機制和設計細部"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Brick Industry Association・TN 13 Ceramic Glazed Brick Exterior Walls",
+        "url": "https://www.gobrick.com/media/file/13-ceramic-glazed-brick-exterior-walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1803",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1803,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "黏土釉磚製品與砌築查驗",
+    "question": "一面一般黏土磚樣板，報告把到貨抽查實測去除灰縫的單塊長度 191 mm 註成「名義模數 191 mm」。題目所採規格使用 190 mm 指定尺寸和 10 mm 灰縫。應如何填兩個數？",
+    "options": [
+      "實測 200 mm，名義 191 mm",
+      "實測 191 mm，名義 200 mm",
+      "兩者都是 190 mm",
+      "兩者都是 201 mm"
+    ],
+    "answer": 1,
+    "solution": "實際尺寸是現場對單塊磚讀到的數值，題示為一百九十一毫米。名義模數則用指定磚尺寸一百九十加預定十毫米灰縫，得二百毫米，不是用任一到貨單塊反算模數。指定值與實測有差仍應再依契約允差查核。",
+    "explanation": "實際尺寸是現場對單塊磚讀到的數值，題示為一百九十一毫米。名義模數則用指定磚尺寸一百九十加預定十毫米灰縫，得二百毫米，不是用任一到貨單塊反算模數。指定值與實測有差仍應再依契約允差查核。",
+    "optionExplanations": [
+      "把實測和名義兩欄對調",
+      "正確：同時區分指定值在模數中的作用",
+      "一百九十是指定單體尺寸",
+      "二百零一是錯用實測值加縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Brick Industry Association・TN 10 Dimensioning and Estimating Brick Masonry",
+        "url": "https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1804",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1804,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "黏土釉磚製品與砌築查驗",
+    "question": "到貨抽查顯示黏土磚鋪砌當下的初期吸水率較核准記錄顯著偏高。這項偏差最可能影響哪個施工界面？",
+    "options": [
+      "砌置初期自砂漿吸走水分的程度，使黏結受影響",
+      "釉磚原廠的上釉面數自動增一",
+      "牆體完工後的孔位中心線向左移",
+      "砂漿罐的外徑減少而改變配料"
+    ],
+    "answer": 0,
+    "solution": "初期吸水率是與磚在接觸新鮮砂漿時急速吸水有關的量。若短時間抽走過多水分，砂漿與磚的界面難以維持應有狀態，可能影響黏結；應依磚當下條件與核准計畫查調整需求，而不是以長期總吸水率或表面色澤直接代替。",
+    "explanation": "初期吸水率是與磚在接觸新鮮砂漿時急速吸水有關的量。若短時間抽走過多水分，砂漿與磚的界面難以維持應有狀態，可能影響黏結；應依磚當下條件與核准計畫查調整需求，而不是以長期總吸水率或表面色澤直接代替。",
+    "optionExplanations": [
+      "正確：反映施工時砂漿和磚的相互作用",
+      "吸水值不改變工廠施釉面數",
+      "沒有此幾何作用",
+      "此指標不針對容器"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Brick Industry Association・TN 7B Water Penetration Resistance—Construction and Workmanship",
+        "url": "https://www.gobrick.com/media/file/7b-water-penetration-resistance-construction-and-workmanship.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1805",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1805,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "黏土釉磚製品與砌築查驗",
+    "question": "在兩段同磚立面使用有色砂漿，題設製造商已提供有色料的拌合及使用程序。工班想在第二段改用未核准捷徑，理由是乾燥後只看近似色。應怎樣安排？",
+    "options": [
+      "照指定有色砂漿程序分批並留適用記錄，再與核准試砌外觀核對",
+      "只要新鮮時顏色一樣可不記製程",
+      "加不明助劑以追回第一段色澤",
+      "改用任一品牌色名接近的材料免核准"
+    ],
+    "answer": 0,
+    "solution": "核定有色砂漿除了成牆後的顏色，也有對應的材料與施工程序。不同拌合控制可能造成顏色分布或工作性不一致，應按有色材料製造商的指定作法核對，並保存兩段的批次及試砌對照，而不是用新鮮料的顏色猜測乾後性能。",
+    "explanation": "核定有色砂漿除了成牆後的顏色，也有對應的材料與施工程序。不同拌合控制可能造成顏色分布或工作性不一致，應按有色材料製造商的指定作法核對，並保存兩段的批次及試砌對照，而不是用新鮮料的顏色猜測乾後性能。",
+    "optionExplanations": [
+      "正確：將製程及裝飾效果各自查驗",
+      "新拌色不代表乾燥色或工法相同",
+      "未核准助劑可能改變配合",
+      "近似色名不能證明產品等效"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Brick Industry Association・TN 7B Water Penetration Resistance—Construction and Workmanship",
+        "url": "https://www.gobrick.com/media/file/7b-water-penetration-resistance-construction-and-workmanship.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1806",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1806,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "黏土釉磚製品與砌築查驗",
+    "question": "本案擬讓嵌入磚欄位的窗台泛水直接收口；選用的柔性材料不能保持自由端形狀。按題示 TN13，會議要補核對哪項？",
+    "options": [
+      "柔性材料必定能自行保持銳利滴水邊",
+      "核對出口是否另有能定形的指定金屬滴水邊，及其與泛水的配合",
+      "把泛水染與磚相同可取代滴水邊",
+      "只查柔性材料的包裝紙厚"
+    ],
+    "answer": 1,
+    "solution": "某些柔性泛水材料能承接牆後水流，卻不容易在外端保持可形成有效滴水的邊緣。題引資料提出此類配置應另用金屬滴水邊，並要與泛水相配。確認的是出口幾何及材料組合，不是所有柔性層都可自行懸出後等同剛性滴水。",
+    "explanation": "某些柔性泛水材料能承接牆後水流，卻不容易在外端保持可形成有效滴水的邊緣。題引資料提出此類配置應另用金屬滴水邊，並要與泛水相配。確認的是出口幾何及材料組合，不是所有柔性層都可自行懸出後等同剛性滴水。",
+    "optionExplanations": [
+      "柔性片本身不能假定能成形保持",
+      "正確：補齊有效的末端滴水構件與界面",
+      "顏色改變不了出水幾何",
+      "包裝厚度不代表材料自由端穩定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Brick Industry Association・TN 13 Ceramic Glazed Brick Exterior Walls",
+        "url": "https://www.gobrick.com/media/file/13-ceramic-glazed-brick-exterior-walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1807",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1807,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "黏土釉磚製品與砌築查驗",
+    "question": "釉磚立面外觀表要求二色依序重複，一個格組由 3 件藍磚和 2 件白磚構成。共 17 組，並保留可完整替換 2 組的同配置備料，不查損耗。應備藍、白各多少？",
+    "options": [
+      "藍 51、白 34 件",
+      "藍 36、白 59 件",
+      "藍 55、白 40 件",
+      "藍 57、白 38 件"
+    ],
+    "answer": 3,
+    "solution": "先分清固定立面和可整組替換的庫存，十七組施工加兩組備用共十九組。每組藍三、白二，因此是五十七件藍磚和三十八件白磚。兩色加總九十五件雖可快速核數，備料仍要保留相同構成，不可只買任意缺少的零散色。",
+    "explanation": "先分清固定立面和可整組替換的庫存，十七組施工加兩組備用共十九組。每組藍三、白二，因此是五十七件藍磚和三十八件白磚。兩色加總九十五件雖可快速核數，備料仍要保留相同構成，不可只買任意缺少的零散色。",
+    "optionExplanations": [
+      "只計施工用沒有整組備料",
+      "顏色數量沒有依固定組成分配",
+      "總量正確但兩色搭配不符",
+      "正確：逐組依設計配色且含備用兩組"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Brick Industry Association・TN 13 Ceramic Glazed Brick Exterior Walls",
+        "url": "https://www.gobrick.com/media/file/13-ceramic-glazed-brick-exterior-walls.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1516",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1516,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動太陽採暖",
+    "question": "冬季閱覽室的陽光穿過外窗，照到室內石材地坪，由地坪儲熱；另一方案在玻璃後設不透明厚牆，日光不先進閱覽室。這兩種系統依序屬於？",
+    "options": [
+      "間接得熱、直接得熱",
+      "直接得熱、間接得熱",
+      "孤立得熱、直接得熱",
+      "都屬直接得熱"
+    ],
+    "answer": 1,
+    "solution": "依太陽能先在哪裡被吸收分類：第一案日光先進入使用空間再由地坪吸收，是直接得熱；第二案以玻璃背面的蓄熱壁收集並把熱傳入房間，是間接得熱。不能只因兩案都有外玻璃就認為機制相同。",
+    "explanation": "依太陽能先在哪裡被吸收分類：第一案日光先進入使用空間再由地坪吸收，是直接得熱；第二案以玻璃背面的蓄熱壁收集並把熱傳入房間，是間接得熱。不能只因兩案都有外玻璃就認為機制相同。",
+    "optionExplanations": [
+      "把受光位置順序顛倒了",
+      "正確：先進房間／先被牆攔收的判斷正確",
+      "曬到室內地坪不是獨立陽光間",
+      "後案的房間不直接受光"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜被動式太陽能住宅設計指南",
+        "url": "https://www.energy.gov/sites/prod/files/guide_to_passive_solar_home_design.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1517",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1517,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動太陽採暖",
+    "question": "一座獨立陽光間冬日下午升到 29°C，夜間會冷卻到 14°C；相鄰起居室約 21°C。若只利用隔間門調節，哪一種安排較符合「白天借熱、夜間不反向失熱」？",
+    "options": [
+      "全天打開",
+      "全天關閉再提高夜間換氣",
+      "下午關門、夜間開門",
+      "有採暖需求且陽光間較暖時開，差溫反轉前關閉"
+    ],
+    "answer": 3,
+    "solution": "陽光間屬可隔離的得熱區。下午熱源溫度高，可在室內有需求時開門傳遞熱量；日落後若陽光間先冷，繼續開門會使熱量從使用空間回流。門口控制應看差溫及房間需求，不能只照固定時刻開啟。",
+    "explanation": "陽光間屬可隔離的得熱區。下午熱源溫度高，可在室內有需求時開門傳遞熱量；日落後若陽光間先冷，繼續開門會使熱量從使用空間回流。門口控制應看差溫及房間需求，不能只照固定時刻開啟。",
+    "optionExplanations": [
+      "夜間仍開門會增加回流",
+      "沒有利用白天熱量",
+      "逆著預期供熱時段操作",
+      "正確：依有利差溫把空間聯通再隔離"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜被動式太陽能住宅設計指南",
+        "url": "https://www.energy.gov/sites/prod/files/guide_to_passive_solar_home_design.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1518",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1518,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動太陽採暖",
+    "question": "一處低溫修復展示室整理無通風口的 Trombe 蓄熱牆樣段，原狀是外玻璃、空氣層、深色蓄熱牆。下列何者是這個樣段預期的熱量路徑？",
+    "options": [
+      "太陽先穿過玻璃並被牆外側吸收，再經牆體延遲傳至室內",
+      "室外冷風由下孔穿透整道牆",
+      "外玻璃本身是唯一蓄熱體",
+      "陽光需先照亮室內展品才會有效"
+    ],
+    "answer": 0,
+    "solution": "無通風口時沒有靠牆體上下開口直接循環的捷徑。日光透過外玻璃到達蓄熱牆受光面，熱由厚牆導向內側，同時一部分熱量先儲在牆中；室內可在日照轉弱之後仍獲得放熱。",
+    "explanation": "無通風口時沒有靠牆體上下開口直接循環的捷徑。日光透過外玻璃到達蓄熱牆受光面，熱由厚牆導向內側，同時一部分熱量先儲在牆中；室內可在日照轉弱之後仍獲得放熱。",
+    "optionExplanations": [
+      "正確：符合無通風式蓄熱壁的光熱路徑",
+      "題目明示沒有開口",
+      "蓄熱的主體是有熱容量的厚牆",
+      "混淆為直接採光得熱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室｜被動式太陽能設計基礎",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/26015.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1519",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1519,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動太陽採暖",
+    "question": "有通風口的蓄熱牆在冷夜曾出現房間降溫更快。樣段量到空氣層比室內冷，且上下通風口仍敞開。最值得先做的調查為何？",
+    "options": [
+      "加大兩個開口以保證熱量固定往房內",
+      "只測室內照度是否不足",
+      "觀察空氣層是否形成反向循環，比較關閉風門後的差異",
+      "將夜間空氣流速假定為零"
+    ],
+    "answer": 2,
+    "solution": "冷的空氣層可能使空氣下沉，配合上下開口形成與晴天方向相反的循環，讓室內熱量傳向外牆。應比較風門開閉狀態、溫差與方向，先確認房間與空氣層之間的非預期回流，而非只測室內溫度。",
+    "explanation": "冷的空氣層可能使空氣下沉，配合上下開口形成與晴天方向相反的循環，讓室內熱量傳向外牆。應比較風門開閉狀態、溫差與方向，先確認房間與空氣層之間的非預期回流，而非只測室內溫度。",
+    "optionExplanations": [
+      "更大通口可能使夜間回流更明顯",
+      "照度不能判斷空氣回流",
+      "正確：以流向與開閉對照驗證所提機制",
+      "開口敞開且有差溫時不能逕假定無流"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室｜被動式太陽能設計基礎",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/26015.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1520",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1520,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動太陽採暖",
+    "question": "同一蓄熱牆的外玻璃加上一片可收放的保溫板，設計目的是降低冬夜向室外失熱。冬季晴天實際運轉最適當的作法是？",
+    "options": [
+      "需要集熱的白天收起，停止集熱且外側較冷時放下",
+      "全年固定覆蓋集熱面",
+      "讓冬天白天覆蓋、晚上收起",
+      "以保溫板取代厚牆，數值可完全不變"
+    ],
+    "answer": 0,
+    "solution": "不透光的可動保溫板若一直遮住受光處，會同時減少所要的日間集熱。宜在需要收集冬季日照時讓蓄熱壁持續受光，當停止集熱且外側較冷時覆蓋，使外失熱受抑制；屏障的管理動作有其時間條件。",
+    "explanation": "不透光的可動保溫板若一直遮住受光處，會同時減少所要的日間集熱。宜在需要收集冬季日照時讓蓄熱壁持續受光，當停止集熱且外側較冷時覆蓋，使外失熱受抑制；屏障的管理動作有其時間條件。",
+    "optionExplanations": [
+      "正確：同時照顧白天得熱和夜間保溫",
+      "固定覆蓋抵消一部分集熱",
+      "把兩個操作時段反過來",
+      "保溫熱阻和牆體熱容量是不同能力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜被動式太陽能住宅設計指南",
+        "url": "https://www.energy.gov/sites/prod/files/guide_to_passive_solar_home_design.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1521",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1521,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動太陽採暖",
+    "question": "兩種樣牆的受光面顏色相同，皆可吸收入射日照。甲是薄金屬面板，乙是金屬吸收面緊貼厚石材。報告要分辨吸收面與儲熱體，何者合理？",
+    "options": [
+      "顏色相同就保證總儲熱相同",
+      "吸收率和儲熱量代表同一物理量",
+      "只有到石材背面的太陽光才能納入儲熱",
+      "面層可負責吸收，背襯材料仍可能主導可用熱容量"
+    ],
+    "answer": 3,
+    "solution": "受光表面決定輻射有多少被吸收；材料厚度、體積熱容量及耦合程度則影響多少能量可被儲存並延後釋放。薄面板即使吸收率高，也不會自動有厚實背襯的儲熱能力，模型須保留兩種物理量。",
+    "explanation": "受光表面決定輻射有多少被吸收；材料厚度、體積熱容量及耦合程度則影響多少能量可被儲存並延後釋放。薄面板即使吸收率高，也不會自動有厚實背襯的儲熱能力，模型須保留兩種物理量。",
+    "optionExplanations": [
+      "同色不等於背襯質量相同",
+      "前者是比例，後者是能量",
+      "熱可經接觸傳給背襯，不必透光",
+      "正確：正確區分收集與儲存"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜被動式太陽能住宅設計指南",
+        "url": "https://www.energy.gov/sites/prod/files/guide_to_passive_solar_home_design.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1522",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1522,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動太陽採暖",
+    "question": "蓄熱壁一日吸收 27 kWh 太陽熱。已量得向室內放熱 13 kWh、向室外失熱 8 kWh，這個 24 小時內沒有其他來源或出口。此日牆的儲熱量變化應為？",
+    "options": [
+      "減少 6 kWh",
+      "增加 6 kWh",
+      "增加 19 kWh",
+      "必為零"
+    ],
+    "answer": 1,
+    "solution": "對牆做一天的能量平衡，期末減期初的儲熱量等於吸收熱量減所有外流，為 27−13−8＝6 kWh。一天等長並不保證牆在兩個端點處於同一狀態，不能預設儲能變化為零。",
+    "explanation": "對牆做一天的能量平衡，期末減期初的儲熱量等於吸收熱量減所有外流，為 27−13−8＝6 kWh。一天等長並不保證牆在兩個端點處於同一狀態，不能預設儲能變化為零。",
+    "optionExplanations": [
+      "正負號反了",
+      "正確：完整進出熱量相減後為正",
+      "只扣室外熱損，漏算供給室內",
+      "平衡式得到非零，即使期間恰是一天"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室｜被動式太陽能設計基礎",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/26015.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1523",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1523,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動太陽採暖",
+    "question": "兩組外牆測試均以室外表面振幅 10 K 當輸入。甲內表面振幅 3 K、到峰延後 8 h；乙是 2 K、到峰延後 4 h。若設計目標是更小的室內側振幅且更晚達峰，哪項陳述正確？",
+    "options": [
+      "甲兩項都好",
+      "乙兩項都好",
+      "乙衰減較強、甲延後較長，不能由一個指標判全優",
+      "兩者振幅比均為 0.5"
+    ],
+    "answer": 2,
+    "solution": "內外表面振幅比分別為甲 3/10＝0.30、乙 2/10＝0.20，乙對振幅抑制較強；達峰延後則甲 8 小時較佳。兩個指標分別描述週期性傳熱的變幅與時間，須和實際使用時間一起判斷。",
+    "explanation": "內外表面振幅比分別為甲 3/10＝0.30、乙 2/10＝0.20，乙對振幅抑制較強；達峰延後則甲 8 小時較佳。兩個指標分別描述週期性傳熱的變幅與時間，須和實際使用時間一起判斷。",
+    "optionExplanations": [
+      "甲延後較長，但其內側振幅較大",
+      "乙內側振幅較小，但其延後較短",
+      "正確：分別比較振幅比與時間差",
+      "正確比值為 0.30 與 0.20"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜被動式設計技術",
+        "url": "https://www.energy.gov/cmei/buildings/zeb-technologies-passive-design-techniques"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1524",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1524,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動太陽採暖",
+    "question": "一座僅在週末白天開放的冬季展亭考慮無通風口蓄熱牆；監測顯示放熱尖峰會在閉館後很久出現。拿這個結果作設計判斷，何者較合理？",
+    "options": [
+      "監測峰值一高就代表參觀時刻最舒服",
+      "把熱釋放時序和開館負荷重疊比較，不只看日總吸收",
+      "不論使用時程，延後愈久都愈好",
+      "只需提高牆厚，就必然改善白天舒適"
+    ],
+    "answer": 1,
+    "solution": "被動蓄熱牆的熱不是立即交付。日總得熱若主要落在閉館後，對有人時的採暖效益可能較小；應把內側放熱曲線與使用時程、需要暖房的時段一起比較，再決定是否需要更即時的供熱路徑。",
+    "explanation": "被動蓄熱牆的熱不是立即交付。日總得熱若主要落在閉館後，對有人時的採暖效益可能較小；應把內側放熱曲線與使用時程、需要暖房的時段一起比較，再決定是否需要更即時的供熱路徑。",
+    "optionExplanations": [
+      "高峰時刻與開館不重疊",
+      "正確：採暖效益取決於時序配合",
+      "延後可能使供給錯過需求",
+      "加厚會改變遞延，不能保證白天改善"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室｜被動式太陽能設計基礎",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/26015.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1525",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1525,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動太陽採暖",
+    "question": "採暖實驗室的蓄熱牆夏天不需要被太陽加熱。審圖時，哪個可逆策略能從源頭降低受光面得熱，又保留冬季採暖機會？",
+    "options": [
+      "把外遮陽固定拆掉",
+      "提高深色受光面的吸收率",
+      "讓暖空氣通往已過熱的房間",
+      "熱季從外面遮住集熱玻璃，冬季有需要時移開"
+    ],
+    "answer": 3,
+    "solution": "夏季不需被動供熱時，外遮陽在陽光到達玻璃和深色吸收面之前減少入射量。可切換的遮陽讓冬季仍能利用晴天日照；若只在室內移動暖空氣，無法抑制熱量先進入牆和空氣層。",
+    "explanation": "夏季不需被動供熱時，外遮陽在陽光到達玻璃和深色吸收面之前減少入射量。可切換的遮陽讓冬季仍能利用晴天日照；若只在室內移動暖空氣，無法抑制熱量先進入牆和空氣層。",
+    "optionExplanations": [
+      "取消遮蔽會增加夏季受光",
+      "吸收率升高通常增加而非削弱得熱",
+      "把熱轉入已過熱室內不是減少得熱",
+      "正確：從外側分季控制日光"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室｜被動式太陽能設計基礎",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/26015.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1526",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1526,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動太陽採暖",
+    "question": "擬比較直接得熱房間兩種同樣深色的地坪。甲的可參與蓄熱層有效熱容量 210 kJ/K，乙為 360 kJ/K。假定兩者都淨存入 180 kJ、無熱損且各自可視為同一溫度，何者正確？",
+    "options": [
+      "甲約升 0.86 K，乙約升 0.50 K",
+      "甲約升 0.50 K，乙約升 0.86 K",
+      "兩者都升到 180 K",
+      "甲乙的升溫相同，因淨存入能量相同"
+    ],
+    "answer": 0,
+    "solution": "用集總熱容量模式，升溫等於淨存入熱量除以有效熱容量。甲為 180/210 約 0.86 K，乙為 180/360＝0.50 K。儲存同量熱時，熱容量較大的蓄熱層溫升更小，不是材料吸收量變少。",
+    "explanation": "用集總熱容量模式，升溫等於淨存入熱量除以有效熱容量。甲為 180/210 約 0.86 K，乙為 180/360＝0.50 K。儲存同量熱時，熱容量較大的蓄熱層溫升更小，不是材料吸收量變少。",
+    "optionExplanations": [
+      "正確：分別用兩種熱容量作分母",
+      "把試體分母顛倒",
+      "把能量值直接讀為溫差",
+      "還須考慮兩個不同熱容量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜被動式太陽能住宅設計指南",
+        "url": "https://www.energy.gov/sites/prod/files/guide_to_passive_solar_home_design.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1527",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1527,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動太陽採暖",
+    "question": "原直接得熱房間的南窗冬季將陽光投在裸露厚地坪。擬用大面積淺色隔熱地墊覆蓋這塊日照區，但外窗與房間總熱容的圖說值不變。比較白天短時間儲熱能力時，最合理的判斷為？",
+    "options": [
+      "地坪只要仍存在，作用必全等",
+      "僅地毯厚度會改變採暖器額定功率",
+      "厚地坪與入射光、室內空氣的熱耦合改變，短時有效熱容量不能照舊",
+      "淺色地墊會讓厚地坪受更多直射"
+    ],
+    "answer": 2,
+    "solution": "總材料質量並不等於幾小時內能有效參與熱交換的質量。遮住日照照射面且加入低導熱的墊層，會改變太陽吸收位置和上下傳熱路徑；要用實際表面構造比較，不能直接沿用原有裸露地坪的有效蓄熱。",
+    "explanation": "總材料質量並不等於幾小時內能有效參與熱交換的質量。遮住日照照射面且加入低導熱的墊層，會改變太陽吸收位置和上下傳熱路徑；要用實際表面構造比較，不能直接沿用原有裸露地坪的有效蓄熱。",
+    "optionExplanations": [
+      "被覆地坪仍有熱容量但不一定同樣可用",
+      "問題是日射和熱交換路徑",
+      "正確：正確抓到實際熱耦合的改變",
+      "覆蓋材料使原地坪失去直接照射"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜被動式太陽能住宅設計指南",
+        "url": "https://www.energy.gov/sites/prod/files/guide_to_passive_solar_home_design.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1528",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1528,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動太陽採暖",
+    "question": "被動式太陽採暖方案想用水牆代替同幾何厚石牆。評估人只拿兩者「每公斤比熱」大小判斷蓄熱量。有什麼修正最必要？",
+    "options": [
+      "同體積構造要比較有效質量乘比熱，並確認實際可用溫度範圍和換熱",
+      "改比可見光透射率即足夠",
+      "同厚度時兩者質量必一樣",
+      "選比熱數字較大者，就不必看熱量送往哪裡"
+    ],
+    "answer": 0,
+    "solution": "可暫存熱量與有效熱容量和允許溫差相關。若兩面牆幾何相同，材料密度、實際水量及與室內交換熱的條件仍可能不同；只有比熱的表格無法回答將來有多少有用熱可交付。",
+    "explanation": "可暫存熱量與有效熱容量和允許溫差相關。若兩面牆幾何相同，材料密度、實際水量及與室內交換熱的條件仍可能不同；只有比熱的表格無法回答將來有多少有用熱可交付。",
+    "optionExplanations": [
+      "正確：同時檢查體積質量、比熱與可用溫差",
+      "透光性不是蓄熱量的充分描述",
+      "材料密度與填充率可能不同",
+      "比熱高不保證適時送熱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "洛斯阿拉莫斯國家實驗室｜永續設計指南",
+        "url": "https://www.nrel.gov/docs/gen/fy03/32763.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1529",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1529,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動建築節能",
+    "question": "夏季計畫用夜間排熱。量得戶外乾球 24°C、露點 23°C；室內可接觸的部分冷表面約 21°C。這一晚直接引入外氣，哪項考量不能省略？",
+    "options": [
+      "只要外乾球低於室內就無結露",
+      "提高衣服熱阻便可靠地降低外氣含水量",
+      "露點比表面低 2°C，因此更乾燥",
+      "外氣露點高於冷表面，有表面結露風險，不能只用乾球啟動"
+    ],
+    "answer": 3,
+    "solution": "夜間能降低顯熱的戶外空氣不一定乾爽。若露點約 23°C 的氣流接觸約 21°C 的表面，局部可降到露點以下並凝結。啟動夜間換氣時除乾球差，還需檢查外氣濕度、冷表面與風路。",
+    "explanation": "夜間能降低顯熱的戶外空氣不一定乾爽。若露點約 23°C 的氣流接觸約 21°C 的表面，局部可降到露點以下並凝結。啟動夜間換氣時除乾球差，還需檢查外氣濕度、冷表面與風路。",
+    "optionExplanations": [
+      "乾球差不能代替露點檢核",
+      "衣著無法改變外氣含水量",
+      "題目數值是露點高於表面 2°C",
+      "正確：指出濕熱夜晚的結露條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜自然通風與冷卻",
+        "url": "https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling"
+      },
+      {
+        "title": "美國能源部｜濕熱氣候建築物理與露點",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/40percent_hot_humid.pdf#page=73"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1530",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1530,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動建築節能",
+    "question": "兩所校舍都有夜間排熱預案。今晚室外偏涼，但煙霾預警且兩棟都只有開窗、沒有濾除粒狀污染物的送風路徑。應如何操作？",
+    "options": [
+      "為儲冷目的全部開窗",
+      "讓空氣品質條件覆寫單純溫度啟動，暫停自然排熱",
+      "窗往操場開就一定能濾除煙霾",
+      "夜間無人就不必管隔日室內顆粒"
+    ],
+    "answer": 1,
+    "solution": "自然排熱靠引入外界空氣。在沒有合適過濾路徑且環境煙霾時，不應只因溫度夠低就引進污染空氣；控制要兼顧後續室內空氣品質，等室外條件恢復再用自然換氣排熱。",
+    "explanation": "自然排熱靠引入外界空氣。在沒有合適過濾路徑且環境煙霾時，不應只因溫度夠低就引進污染空氣；控制要兼顧後續室內空氣品質，等室外條件恢復再用自然換氣排熱。",
+    "optionExplanations": [
+      "忽略直接引入污染物",
+      "正確：通過溫度不是唯一啟動條件",
+      "開窗方向並不是粒狀物過濾裝置",
+      "室內污染物可留存至隔日"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜自然通風與冷卻",
+        "url": "https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1531",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1531,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動太陽採暖",
+    "question": "冬季直接得熱設計的玻璃面積增加後，測到晴天下午更容易過熱，但夜間最低溫幾乎未改善。下一步較有用的設計檢查是哪一個？",
+    "options": [
+      "只靠玻璃面積倍增一定同時解決過熱和冷夜",
+      "把白天峰值溫度當成夜間採暖量",
+      "比較遮陽、有效蓄熱與夜間窗熱損三者，而非只改玻璃面積",
+      "刪除所有可能接收日射的地面"
+    ],
+    "answer": 2,
+    "solution": "增加玻璃可能提升晴天的太陽得熱，同時增加夜間熱交換；若有效熱容量未變，白天的熱不一定能保存到夜間。設計上應分開查日間遮蔽和儲熱條件，以及夜間外窗失熱，再比較每一改法。",
+    "explanation": "增加玻璃可能提升晴天的太陽得熱，同時增加夜間熱交換；若有效熱容量未變，白天的熱不一定能保存到夜間。設計上應分開查日間遮蔽和儲熱條件，以及夜間外窗失熱，再比較每一改法。",
+    "optionExplanations": [
+      "加大玻璃可能加重過熱與夜間散熱",
+      "尖峰不能解釋有效的夜間供熱",
+      "正確：同時檢查三個有不同作用時段的變量",
+      "移除蓄熱面不一定適合低溫夜間需求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜被動式太陽能住宅設計指南",
+        "url": "https://www.energy.gov/sites/prod/files/guide_to_passive_solar_home_design.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1532",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1532,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動太陽採暖",
+    "question": "兩面間接得熱牆在同一時段吸收相同日射；甲外側防止散熱較佳，但其內側另加一層高熱阻裝修。只根據這些資訊，該怎麼判斷房間在 18:00–21:00 可用的熱？",
+    "options": [
+      "不能只由吸收量或外側熱損決定，要檢查內側放熱時程與熱阻",
+      "甲吸收量相同所以房間每小時也得熱相同",
+      "外側熱阻較佳就等價於室內放熱無限快",
+      "內側熱阻對蓄熱牆的房間放熱沒有影響"
+    ],
+    "answer": 0,
+    "solution": "外側減少失熱有助牆把能量留下，但較高的內側熱阻可能降低或延後向房間的放熱。同量日射如在不同時段或不同方向流出，傍晚有用量就會不同；應查看內表面熱通量的時間變化。",
+    "explanation": "外側減少失熱有助牆把能量留下，但較高的內側熱阻可能降低或延後向房間的放熱。同量日射如在不同時段或不同方向流出，傍晚有用量就會不同；應查看內表面熱通量的時間變化。",
+    "optionExplanations": [
+      "正確：判斷的是指定時段、指定方向的實得熱",
+      "吸收是輸入，不是每時室內輸出",
+      "外側減損不會使內側熱阻消失",
+      "內側裝修改變向使用空間的傳熱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜被動式設計技術",
+        "url": "https://www.energy.gov/cmei/buildings/zeb-technologies-passive-design-techniques"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1533",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1533,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動太陽採暖",
+    "question": "辦公室的直接得熱地坪因冬天中午太熱，計畫在受日照面灑水，把白天吸收的熱以蒸發帶走。若問題只問這麼做對「夜間被動採暖儲備」的直接作用，何者合理？",
+    "options": [
+      "蒸發一定增加保留到夜間的顯熱",
+      "常態蒸發和關上夜間保溫簾作用相同",
+      "地坪一旦變潮，等量太陽熱全留在結構中",
+      "熱若白天被蒸發帶走，就不能同時留作地坪夜間顯熱釋放"
+    ],
+    "answer": 3,
+    "solution": "日射能量進入室內之後可分配到構造儲熱、向外流失或其他途徑。以水蒸發帶走一部分能量是在白天消耗顯熱，使其離開地坪；忽略其他變化時，這份熱不能再計入晚間由同一地坪釋放的顯熱。",
+    "explanation": "日射能量進入室內之後可分配到構造儲熱、向外流失或其他途徑。以水蒸發帶走一部分能量是在白天消耗顯熱，使其離開地坪；忽略其他變化時，這份熱不能再計入晚間由同一地坪釋放的顯熱。",
+    "optionExplanations": [
+      "蒸發會分流一部分可供儲存的熱",
+      "保溫簾降低向外失熱，目的不同",
+      "儲存不是吸收後唯一去向",
+      "正確：符合能量用途不可重複計列"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜被動式設計技術",
+        "url": "https://www.energy.gov/cmei/buildings/zeb-technologies-passive-design-techniques"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1534",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1534,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動太陽採暖",
+    "question": "一面深色被動蓄熱牆於晴天的外受光面很熱，驗收者要確認當天是否有把熱送入室內，而不是只累積在牆中或往外釋放。哪項量測最能直接回答？",
+    "options": [
+      "量外玻璃光透射率一次",
+      "記錄牆內表面朝室內的淨熱通量方向與時間積分",
+      "取得外表面正午最高溫即可",
+      "測牆面顏色的色差值"
+    ],
+    "answer": 1,
+    "solution": "被動牆把能量轉給使用空間的量，需計算內側邊界向室內的熱交換，並記錄其方向及隨時間的變化。外側受光面偏熱只表示吸收或蓄熱可能增加，不能說明同日已有多少熱流經內表面進入室內。",
+    "explanation": "被動牆把能量轉給使用空間的量，需計算內側邊界向室內的熱交換，並記錄其方向及隨時間的變化。外側受光面偏熱只表示吸收或蓄熱可能增加，不能說明同日已有多少熱流經內表面進入室內。",
+    "optionExplanations": [
+      "光學性質沒有給室內得熱的能量值",
+      "正確：按日積算正負熱流可直接反映交付",
+      "表面高溫不說明放熱方向與持續時間",
+      "色差不能代替室內側熱量量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室｜被動式太陽能設計基礎",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/26015.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1535",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1535,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動太陽採暖",
+    "question": "一間試驗房做兩個冬季方案，採光玻璃後的太陽能都量到 20 kWh。甲已有 11 kWh 在有採暖需求時送入房間；乙在有需求時送入 8 kWh，需求結束後又送 6 kWh。以有效替代暖房為目的，比較何者正確？",
+    "options": [
+      "乙抵銷較多，因為合計傳入 14 kWh",
+      "兩案等效，因為入射量相同",
+      "在給定資料與評估邊界下甲較好，應計入有暖房需求的交付熱",
+      "乙多出的 6 kWh 必能保留到明早"
+    ],
+    "answer": 2,
+    "solution": "題目要比較的是有需求時能替代的暖房熱量，而非玻璃後總得熱或房間全天加總的流入。甲的有用供熱為 11 kWh，乙僅 8 kWh；無需求時交付的 6 kWh 要另有可跨時段實證的儲熱才能補算。",
+    "explanation": "題目要比較的是有需求時能替代的暖房熱量，而非玻璃後總得熱或房間全天加總的流入。甲的有用供熱為 11 kWh，乙僅 8 kWh；無需求時交付的 6 kWh 要另有可跨時段實證的儲熱才能補算。",
+    "optionExplanations": [
+      "將沒有需求時的 6 kWh 也算作立即替代",
+      "入射等量不代表有用輸出等量",
+      "正確：依明定時段比較 11 和 8 kWh",
+      "題目無跨夜儲熱的證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜被動式太陽能住宅設計指南",
+        "url": "https://www.energy.gov/sites/prod/files/guide_to_passive_solar_home_design.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1698",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1698,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "社會住宅規劃會議上，團隊需辨認提供未來住戶日常導管天然氣服務的法定業者類別。依《天然氣事業法》第 3 條，直接以導管供應家庭、商業及服務業者是何類？",
+    "options": [
+      "公用天然氣事業",
+      "天然氣生產事業，因使用端一定兼有生產",
+      "天然氣進口事業，因供氣一定含進口",
+      "承裝業，因有工程即屬對外供應者"
+    ],
+    "answer": 0,
+    "solution": "本題看業務在法定分類下的性質。直接以導管向家庭、商業或服務業供應天然氣屬公用天然氣事業；生產、進口及承裝是不同的類型，不能從供應端名稱或工程活動推定其就是居家用氣的直接供應者。",
+    "explanation": "本題看業務在法定分類下的性質。直接以導管向家庭、商業或服務業供應天然氣屬公用天然氣事業；生產、進口及承裝是不同的類型，不能從供應端名稱或工程活動推定其就是居家用氣的直接供應者。",
+    "optionExplanations": [
+      "正確：符合供應方式與服務對象",
+      "生產是另一項法定定義",
+      "進口不等同直接對家庭導管供氣",
+      "施作或維護業務不等於供氣經營"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "天然氣事業法第 3 條（民國 115/1/5 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130045&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1699",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1699,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "投資人提出由有限公司來經營天然氣事業的組織規劃，不討論僅承接工程的承裝業。依《天然氣事業法》第 4 條，哪種組織原則合適？",
+    "options": [
+      "營利法人型態不限",
+      "依公司法設立的股份有限公司",
+      "不必登記，合夥契約即可",
+      "非營利財團法人為唯一型態"
+    ],
+    "answer": 1,
+    "solution": "第 4 條對天然氣事業有特定組織要求，以依公司法設立的股份有限公司為限。公司都可能是營利法人，但有限公司與股份有限公司並非同一型態；題目亦排除另有法規的承裝業，不能把那類行政程序混用。",
+    "explanation": "第 4 條對天然氣事業有特定組織要求，以依公司法設立的股份有限公司為限。公司都可能是營利法人，但有限公司與股份有限公司並非同一型態；題目亦排除另有法規的承裝業，不能把那類行政程序混用。",
+    "optionExplanations": [
+      "公司有數種型態，本條已有選定",
+      "正確：精確認定唯一法定公司型態",
+      "合夥不符合此組織條件",
+      "財團法人不是本條所定公司型態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "天然氣事業法第 4 條（民國 115/1/5 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130045&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1700",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1700,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "民間公司計畫申請設立公用天然氣事業，已備申請文件。依《天然氣事業法》第 6 條第一項，地方與中央的決定程序為何？",
+    "options": [
+      "地方直接發許可，中央無須參與",
+      "逕向中央申請，地方不能提供任何意見",
+      "報地方主管機關加註審查意見，轉請中央主管機關許可",
+      "報目的建物所有權人審查通過即可"
+    ],
+    "answer": 2,
+    "solution": "設立公用天然氣事業申請的法定路徑是由直轄市或縣市主管機關加註審查意見，轉送中央主管機關決定許可。地方審查不是最終許可，中央許可也不代表可以省略其前的地方審查角色。",
+    "explanation": "設立公用天然氣事業申請的法定路徑是由直轄市或縣市主管機關加註審查意見，轉送中央主管機關決定許可。地方審查不是最終許可，中央許可也不代表可以省略其前的地方審查角色。",
+    "optionExplanations": [
+      "許可權不在地方機關獨自作成",
+      "漏掉地方審查及轉送",
+      "正確：完整說明地方和中央的先後分工",
+      "建物業主不是處理事業設立的機關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "天然氣事業法第 6 條（民國 115/1/5 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130045&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1701",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1701,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "地方主管機關收到第一件公用天然氣事業設立案後，另一家公司也希望申請同一供氣區域。依《天然氣事業法》第 7 條，何者為競爭申請的法定安排？",
+    "options": [
+      "不得接受任何後來申請",
+      "公告六十日且不需繳交保證金",
+      "只要在中央審查完前表示有意願即可",
+      "公告三十日；後續申請人於公告期限內提出並繳保證金，期滿六十日內檢送法定文件"
+    ],
+    "answer": 3,
+    "solution": "主管機關收件後先辦三十日公告，讓欲在同一供氣區域設立的其他人也能依規提出申請。其申請及繳保證金要在公告期限內，相關文件則須在公告期滿六十日內檢送，兩個期限有不同功能。",
+    "explanation": "主管機關收件後先辦三十日公告，讓欲在同一供氣區域設立的其他人也能依規提出申請。其申請及繳保證金要在公告期限內，相關文件則須在公告期滿六十日內檢送，兩個期限有不同功能。",
+    "optionExplanations": [
+      "公告即為其他同區申請提供程序",
+      "混淆公告期與後續文件期限且漏保證金",
+      "並非口頭或隨時表達意願就完成申請",
+      "正確：完整對應公告與文件的期限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "天然氣事業法第 7 條（民國 115/1/5 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130045&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1702",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1702,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "公用天然氣事業僅在甲供氣區域獲准，乙區域的新建社區擬與其簽約。只依《天然氣事業法》第 8 條第二項，何者正確？",
+    "options": [
+      "未經中央主管機關許可，不得在供氣區域外供氣",
+      "總公司同意即可跨區",
+      "只要社區約定附加費即可跨區",
+      "把乙區住戶帳單併入甲區就不算跨區"
+    ],
+    "answer": 0,
+    "solution": "供氣區域是經營事業的許可界線，不只是契約報價或分帳的方式。即使有區外社區願意簽約或負擔費用，公用天然氣事業仍須先取得中央主管機關對區外供氣的許可，不能以私法文件自行擴張業務區域。",
+    "explanation": "供氣區域是經營事業的許可界線，不只是契約報價或分帳的方式。即使有區外社區願意簽約或負擔費用，公用天然氣事業仍須先取得中央主管機關對區外供氣的許可，不能以私法文件自行擴張業務區域。",
+    "optionExplanations": [
+      "正確：符合區外供氣的許可要件",
+      "內部同意不能代替中央許可",
+      "收費安排不是許可",
+      "帳務名義不改變實際供氣位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "天然氣事業法第 8 條（民國 115/1/5 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130045&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1703",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1703,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "公用天然氣事業得設立許可後，因可歸責於事業本身的因素未能在原時限內完成公司登記。單依《天然氣事業法》第 9 條，如依法取得一次最長展延，完成公司登記自取得許可起最多幾個月？",
+    "options": [
+      "4 個月",
+      "6 個月",
+      "10 個月",
+      "12 個月"
+    ],
+    "answer": 1,
+    "solution": "公司登記應自取得設立許可後四個月內辦妥；不能如期辦理而獲准展延時，這一事項的展延最長兩個月且以一次為限。題目無不計入的不可歸責遲延，故四加二等於六個月。",
+    "explanation": "公司登記應自取得設立許可後四個月內辦妥；不能如期辦理而獲准展延時，這一事項的展延最長兩個月且以一次為限。題目無不計入的不可歸責遲延，故四加二等於六個月。",
+    "optionExplanations": [
+      "忽略已獲最長展延的題設",
+      "正確：四個月加兩個月正確",
+      "混入其他里程碑的期限或展延額",
+      "不是公司登記的起算與上限組合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "天然氣事業法第 9 條（民國 115/1/5 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130045&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1704",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1704,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "有人開設承攬戶內天然氣管線工程的公用天然氣導管承裝事業，提議公司登記後可一邊接案、一邊補承裝業執照。依《天然氣事業法》第 20 條，何者正確？",
+    "options": [
+      "不領執照也可先營業至第一案完工",
+      "得由委託人同意豁免執照",
+      "須向直轄市或縣市主管機關申請核發執照後，才得營業",
+      "只要加入公會就等同地方核發執照"
+    ],
+    "answer": 2,
+    "solution": "公司登記不代表取得承裝業的專門營業許可。依第 20 條，應先向管轄的直轄市或縣市主管機關申請並領得承裝業執照，再開始營業；私下接案、客戶同意及公會會員身分不是替代程序。",
+    "explanation": "公司登記不代表取得承裝業的專門營業許可。依第 20 條，應先向管轄的直轄市或縣市主管機關申請並領得承裝業執照，再開始營業；私下接案、客戶同意及公會會員身分不是替代程序。",
+    "optionExplanations": [
+      "不得把執照變成完工後補件",
+      "客戶不能豁免行政許可",
+      "正確：主管機關與先領後營規則正確",
+      "入會不是發照"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "天然氣事業法第 20 條（民國 115/1/5 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130045&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1705",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1705,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "公用天然氣事業依法經過某建物土地。土地所有權人因正當理由要擴建而請求遷移，雙方不同意費用分擔。只問《天然氣事業法》第 24 條的權利及行政程序，何者正確？",
+    "options": [
+      "費用一律由土地所有權人付，不能調處",
+      "費用一律由事業負擔，無須協議",
+      "先由中央直接判定費用，沒有地方調處程序",
+      "可請求遷移，費用先協議；協議不成得請地方主管機關調處"
+    ],
+    "answer": 3,
+    "solution": "已依法通過的設施並不意味有正當擴建需要時一概不能請求遷移。此條規定費用由雙方先協議，不能合意時得請直轄市或縣市主管機關調處；調處不成再依法定程序處理。題目不涉及任何工程方法。",
+    "explanation": "已依法通過的設施並不意味有正當擴建需要時一概不能請求遷移。此條規定費用由雙方先協議，不能合意時得請直轄市或縣市主管機關調處；調處不成再依法定程序處理。題目不涉及任何工程方法。",
+    "optionExplanations": [
+      "沒有出租人或地主一律負擔的文字",
+      "事業也非一律負擔",
+      "法律提供地方調處而非直接中央裁決",
+      "正確：權利與費用處理流程均符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "天然氣事業法第 24 條（民國 115/1/5 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130045&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1706",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1706,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "公用天然氣事業擬修正營業章程的住戶服務事項。依《天然氣事業法》第 29 條，修正如何生效及對外公開？",
+    "options": [
+      "報地方核定，地方轉中央備查；實施十日前公告及刊登當地新聞紙，並置各營業處所供查閱",
+      "室內貼公告滿三天即可生效",
+      "全部由中央核定，毋須向地方送件",
+      "修正不適用首次章程的核定或公開規則"
+    ],
+    "answer": 0,
+    "solution": "營業章程制定與修正的規則相同：先由地方主管機關核定，再由地方附資料報中央備查。實施之前亦須提前十日公告及刊登當地新聞紙，並讓用戶於各營業處所查閱，不是單靠內部決議即可實施。",
+    "explanation": "營業章程制定與修正的規則相同：先由地方主管機關核定，再由地方附資料報中央備查。實施之前亦須提前十日公告及刊登當地新聞紙，並讓用戶於各營業處所查閱，不是單靠內部決議即可實施。",
+    "optionExplanations": [
+      "正確：核定、備查、期限及公開的配套均正確",
+      "三天與唯一營業處公告不符",
+      "中央備查與地方核定不能對調",
+      "條文明定修正時也依相同程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "天然氣事業法第 29 條（民國 115/1/5 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130045&flno=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1707",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1707,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "一處位於合法供氣區域的新建社區依法申請供氣，公用天然氣事業只說「管理上不想多接戶」，沒有正當理由。依《天然氣事業法》第 30 條，何者正確？",
+    "options": [
+      "無條件可拒絕，因為是私人公司",
+      "對供氣區域內的請求，非有正當理由不得拒絕",
+      "只要競爭公司可以跨區就可拒絕",
+      "被拒絕者一律必須自行經營天然氣事業"
+    ],
+    "answer": 1,
+    "solution": "供氣區域既是許可範圍，也是第 30 條所定接用服務義務的地理基礎。公用天然氣事業在該區域內接到供氣請求，若沒有正當理由，不得拒絕；題目並不是說有正當理由時也不得拒絕。",
+    "explanation": "供氣區域既是許可範圍，也是第 30 條所定接用服務義務的地理基礎。公用天然氣事業在該區域內接到供氣請求，若沒有正當理由，不得拒絕；題目並不是說有正當理由時也不得拒絕。",
+    "optionExplanations": [
+      "公司型態不取消供氣義務",
+      "正確：同時掌握區域及正當理由條件",
+      "另一業者是否能跨區與此義務不同",
+      "住戶並無自行成立事業的法定要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "天然氣事業法第 30 條（民國 115/1/5 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130045&flno=30"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1708",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1708,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "公用天然氣事業擬供應家庭、商業及服務業以外的用戶。只依《天然氣事業法》第 33 條第一項，其基本先決條件是什麼？",
+    "options": [
+      "只要其優先購買年限較長",
+      "只要能提高事業當月收入",
+      "不得影響原對家庭、商業及服務業用戶的穩定供氣",
+      "將家庭用戶改列公司客戶即可"
+    ],
+    "answer": 2,
+    "solution": "本法容許公用天然氣事業在有餘裕的條件下供應其他業者，但以不影響家庭、商業及服務業用戶的穩定供氣為前提。它不是以新客戶採購量、合約年限或對事業更有利作為放寬條件。",
+    "explanation": "本法容許公用天然氣事業在有餘裕的條件下供應其他業者，但以不影響家庭、商業及服務業用戶的穩定供氣為前提。它不是以新客戶採購量、合約年限或對事業更有利作為放寬條件。",
+    "optionExplanations": [
+      "合約長短非保護既有用戶的法定要件",
+      "獲利不代替穩定供氣",
+      "正確：正確說明允許其他供應的前提",
+      "帳別不改變保護對象"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "天然氣事業法第 33 條（民國 115/1/5 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130045&flno=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1709",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1709,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "住宅集合大樓業主想委託合格承裝業處理建物內的工作，並希望從官方公告確認資格。只依《天然氣事業法》第 35 條第二項，何者正確？",
+    "options": [
+      "一律限委託天然氣進口業，無地方公告",
+      "承裝業是否合格，只能看社群評價",
+      "所有住戶只能用公用天然氣事業，不得自行找合格業者",
+      "地方主管機關應公告合格天然氣導管承裝業，供用戶自行委託"
+    ],
+    "answer": 3,
+    "solution": "第 35 條第二項要求地方主管機關公告合格承裝業名單，供用戶在涉及建物內管線設備時自行委託。該項處理的是資格識別與委託選擇，並不表示用戶可自行施作，也不把業主的選擇限為進口業者。",
+    "explanation": "第 35 條第二項要求地方主管機關公告合格承裝業名單，供用戶在涉及建物內管線設備時自行委託。該項處理的是資格識別與委託選擇，並不表示用戶可自行施作，也不把業主的選擇限為進口業者。",
+    "optionExplanations": [
+      "進口不等於承裝業資格",
+      "評價不能代替官方資格公告",
+      "與官方公告供委託的制度矛盾",
+      "正確：符合法定公告主體及委託用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "天然氣事業法第 35 條（民國 115/1/5 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130045&flno=35"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1710",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1710,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "公用天然氣事業擬調整家庭、商業及服務業天然氣基本收費，尚未向機關提報。就《天然氣事業法》第 34 條，何種行政路徑正確？",
+    "options": [
+      "依計算準則核算並檢具文件，由地方主管機關轉請中央核定後實施",
+      "區分所有權人會議通過後即統一生效",
+      "地方主管機關自己備查後即實施，不必轉送",
+      "自行更新帳務後，若有客訴再補核定"
+    ],
+    "answer": 0,
+    "solution": "第 34 條的對象是公用天然氣事業供住宅等指定用戶的售價及基本收費。無論初訂或調整，都應依法定準則核算，檢具文件由地方轉請中央核定後實施；不能把社區內部決議或事後備查當成核定。",
+    "explanation": "第 34 條的對象是公用天然氣事業供住宅等指定用戶的售價及基本收費。無論初訂或調整，都應依法定準則核算，檢具文件由地方轉請中央核定後實施；不能把社區內部決議或事後備查當成核定。",
+    "optionExplanations": [
+      "正確：計算基礎、申報路徑及實施時點完整",
+      "住戶大會不是費率核定者",
+      "地方的職責是轉請中央核定",
+      "須核定後實施，不得先收後補"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "天然氣事業法第 34 條（民國 115/1/5 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130045&flno=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1711",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1711,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "兩家事業擬併購，其中含公用天然氣事業。就《天然氣事業法》第 39 條，併購前應由哪一方申請、送何機關？",
+    "options": [
+      "只由目標公司向一般營業窗口報備",
+      "由全體併購當事人備申請及營運計畫等，報經地方轉請中央核准",
+      "公用天然氣事業單方簽同意書即可",
+      "只要股東會通過即可取代主管機關核准"
+    ],
+    "answer": 1,
+    "solution": "法條將此行政程序配置給併購的全體當事人，而非其中一家，應備申請書、併購後事業基本資料及營運計畫，經地方主管機關轉請中央核准。公司內部的併購決議與公用事業的外部核准有不同目的。",
+    "explanation": "法條將此行政程序配置給併購的全體當事人，而非其中一家，應備申請書、併購後事業基本資料及營運計畫，經地方主管機關轉請中央核准。公司內部的併購決議與公用事業的外部核准有不同目的。",
+    "optionExplanations": [
+      "主體不是單一被併公司，且非一般備查",
+      "正確：符合申請人、文件及核准層級",
+      "單方文件不足以完成本條要求",
+      "股東會是內部治理，不會產生行政核准"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "天然氣事業法第 39 條（民國 115/1/5 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130045&flno=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1712",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1712,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "公用天然氣事業已依法核准兼營另一種事業，會計部門想把兩種事業的收入、成本及盈虧只報一個合計。依《天然氣事業法》第 40 條，何者符合？",
+    "options": [
+      "已核准兼營即免除會計分別計算",
+      "只分開名稱，資產收入等都可混算",
+      "應建立分別計算資產、收入、成本及盈虧的會計制度",
+      "只在停止供氣後才需分帳"
+    ],
+    "answer": 2,
+    "solution": "第 40 條對兼營分別設有核准及不影響供氣的經營要求，也要求建立按事業分別計算的會計制度。即使經營上已獲准跨入其他事業，仍須區分資產、收入、成本及盈虧，不能只做單一總數。",
+    "explanation": "第 40 條對兼營分別設有核准及不影響供氣的經營要求，也要求建立按事業分別計算的會計制度。即使經營上已獲准跨入其他事業，仍須區分資產、收入、成本及盈虧，不能只做單一總數。",
+    "optionExplanations": [
+      "營業核准不免除會計義務",
+      "名稱不同不等於已分開核算指定項目",
+      "正確：符合條文要求的四項分計",
+      "分帳是兼營時即應建立"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "天然氣事業法第 40 條（民國 115/1/5 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130045&flno=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1713",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1713,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "假設一公用天然氣事業現有設備的依法認列原始取得成本為 8,000 萬元，目前實收資本額 2,500 萬元。只依《天然氣事業法》第 41 條第一項，最低還應補足多少，並在何期限內辦理？",
+    "options": [
+      "500 萬元，六個月內",
+      "150 萬元，一年內",
+      "300 萬元，六個月內",
+      "300 萬元，事實發生後三個月內"
+    ],
+    "answer": 3,
+    "solution": "以現有輸儲設備原始取得成本的 35％為實收資本額下限，8,000 萬乘 35％為 2,800 萬，減去已有的 2,500 萬不足 300 萬。第 41 條第一項並要求於事實發生後三個月內辦理增加。",
+    "explanation": "以現有輸儲設備原始取得成本的 35％為實收資本額下限，8,000 萬乘 35％為 2,800 萬，減去已有的 2,500 萬不足 300 萬。第 41 條第一項並要求於事實發生後三個月內辦理增加。",
+    "optionExplanations": [
+      "金額及期間皆不符",
+      "未達正確資本差額，且期限錯誤",
+      "差額正確，但辦理期限不是六個月",
+      "正確：算式與法定處理期限均符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "天然氣事業法第 41 條（民國 115/1/5 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130045&flno=41"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1714",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1714,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "公用天然氣事業已依會計準則訂定會計作業程序手冊，現在修正手冊內容。依《天然氣事業法》第 43 條第一項，書件應如何處理？",
+    "options": [
+      "報經直轄市或縣市主管機關轉請中央備查，修正也適用",
+      "和所有用戶逐戶簽字即可",
+      "送中央核定，完全不需地方轉送",
+      "只通知公司會計師，不須報備"
+    ],
+    "answer": 0,
+    "solution": "第 43 條第一項對手冊制定與修正都採地方主管機關轉請中央備查。這是公用事業會計治理的監督安排，與費率核定或用戶契約變更不同；會計師或住戶不是備查的收文及轉送機關。",
+    "explanation": "第 43 條第一項對手冊制定與修正都採地方主管機關轉請中央備查。這是公用事業會計治理的監督安排，與費率核定或用戶契約變更不同；會計師或住戶不是備查的收文及轉送機關。",
+    "optionExplanations": [
+      "正確：同時符合修正、轉送及備查三要件",
+      "用戶同意不能代替會計手冊申報",
+      "並非中央核定，且不能省略地方",
+      "內部或會計師通知並非法定程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "天然氣事業法第 43 條（民國 115/1/5 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130045&flno=43"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1715",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1715,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "甲級天然氣導管承裝業申請人已具備地點、資本及其他要件，擬聘四位符合一般承裝專業資格的人員，但皆非甲級專業人員。依管理辦法第 5 條，人力配置是否足夠？",
+    "options": [
+      "足夠，四人不分資格等級",
+      "不足，總數至少四人且其中至少一位為甲級專業人員",
+      "不足，四人都必須甲級",
+      "不足，至少五位專業人員"
+    ],
+    "answer": 1,
+    "solution": "甲級承裝業不只看總人數。規則要求僱有四位以上專業人員，其中至少一位具甲級專業人員資格。題中四位達總額，卻無甲級人員，因此不符合配置要求；也不需要把所有僱用者都換成甲級。",
+    "explanation": "甲級承裝業不只看總人數。規則要求僱有四位以上專業人員，其中至少一位具甲級專業人員資格。題中四位達總額，卻無甲級人員，因此不符合配置要求；也不需要把所有僱用者都換成甲級。",
+    "optionExplanations": [
+      "漏看甲級最低一位",
+      "正確：正確指明總數和組成的雙門檻",
+      "規則不是要求四人全甲級",
+      "總人數下限是四而非五"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公用天然氣導管承裝業管理辦法第 5 條（民國 113/12/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130058&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1716",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1716,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "某公用天然氣導管承裝業已準備公司登記及人員相關證件，現在向縣政府第一次申請承裝業執照。依管理辦法第 6 條，哪一組場所資料仍屬應檢附？",
+    "options": [
+      "房仲廣告截圖及租金報價",
+      "未來會選址的承諾函即可",
+      "固定營業場所及工具設備證明文件",
+      "僅列預計公司股東人數"
+    ],
+    "answer": 2,
+    "solution": "承裝業第一次申請發照要交公司及人員資料，也要證明已有固定營業場所及工具設備。這兩類證明分別讓地方機關確認營業處所和資格條件，不能以未來找場所的承諾、價格廣告或單純股東人數代替。",
+    "explanation": "承裝業第一次申請發照要交公司及人員資料，也要證明已有固定營業場所及工具設備。這兩類證明分別讓地方機關確認營業處所和資格條件，不能以未來找場所的承諾、價格廣告或單純股東人數代替。",
+    "optionExplanations": [
+      "市場資訊不是申請要件的證明",
+      "可能的未來場地不等於固定場地",
+      "正確：是規則所列必要證明",
+      "股東數與該組文件不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公用天然氣導管承裝業管理辦法第 6 條（民國 113/12/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130058&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1717",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1717,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "公用天然氣導管承裝業的執照即將期滿，負責人計畫依規展延並換領執照。依管理辦法第 8 條，應在什麼時限前申請，並加附何文件？",
+    "options": [
+      "屆滿後三十日內，只附工作照片",
+      "四年內任何時點提交口頭申請",
+      "屆滿日才送，僅繳回原執照",
+      "屆滿三十日前，檢附第 6 條文件和最近一期完稅證明"
+    ],
+    "answer": 3,
+    "solution": "承裝業執照有效期間為五年，展延應在期限屆滿三十日前辦理。需檢附原發照所要求的第 6 條資料及最近一期完稅證明，再向地方主管機關申請換領；不能誤以為原證逾期後有三十日可自動續用。",
+    "explanation": "承裝業執照有效期間為五年，展延應在期限屆滿三十日前辦理。需檢附原發照所要求的第 6 條資料及最近一期完稅證明，再向地方主管機關申請換領；不能誤以為原證逾期後有三十日可自動續用。",
+    "optionExplanations": [
+      "期限在屆滿前，且照片不符文件要求",
+      "須依法定期限及書件，不是口頭",
+      "屆滿日才送已不符三十日前",
+      "正確：時點及應備資料完整"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公用天然氣導管承裝業管理辦法第 8 條（民國 113/12/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130058&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1718",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1718,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "公用天然氣導管承裝業原在甲縣登記，現在把營業場所遷至乙縣，其他證載事項不變。依管理辦法第 9 條，應走哪一種程序？",
+    "options": [
+      "準用第 6 條重新申請核發執照，不是同縣市地址變更的換照",
+      "只向甲縣申請換發同一張執照，就可遷到乙縣",
+      "只在網站上更新公司地址",
+      "無論搬到哪個轄區，原執照地址均不用改"
+    ],
+    "answer": 0,
+    "solution": "第 9 條區別原轄區內換地址與跨轄區更址。單純地址變更的換發限制在同一直轄市或縣市內；企業遷移到另一縣市時，應準用首次申請執照程序重新申請核發，不可循原地地址換發處理。",
+    "explanation": "第 9 條區別原轄區內換地址與跨轄區更址。單純地址變更的換發限制在同一直轄市或縣市內；企業遷移到另一縣市時，應準用首次申請執照程序重新申請核發，不可循原地地址換發處理。",
+    "optionExplanations": [
+      "正確：合乎跨轄區時應重新申請的規則",
+      "換發程序只適合同一地方轄區內的地址變更",
+      "網頁更新不會改變執照資料",
+      "跨縣市有更嚴格的法定程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公用天然氣導管承裝業管理辦法第 9 條（民國 113/12/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130058&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1719",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1719,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "有合法執照的承裝業不參與這次營業，另一公司請借用其執照向消費者表示具資格。依《公用天然氣導管承裝業管理辦法》第 10 條，何者正確？",
+    "options": [
+      "只要沒收酬勞，借用不限",
+      "承裝業執照不得轉借他人使用",
+      "由消費者簽同意書即可合法",
+      "借用未達七日即免查"
+    ],
+    "answer": 1,
+    "solution": "承裝執照是主管機關審查特定承裝事業後核發，用來表明該業者本身的資格。第 10 條禁止轉借他人使用，並未因轉借無償、消費者同意或出借很短就改變其法定效力。",
+    "explanation": "承裝執照是主管機關審查特定承裝事業後核發，用來表明該業者本身的資格。第 10 條禁止轉借他人使用，並未因轉借無償、消費者同意或出借很短就改變其法定效力。",
+    "optionExplanations": [
+      "費用不是是否可借用的判定條件",
+      "正確：符合明文禁止轉借的要求",
+      "消費者不能豁免發照制度",
+      "條文沒有短期例外"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公用天然氣導管承裝業管理辦法第 10 條（民國 113/12/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130058&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1720",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1720,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "承裝業受公用天然氣事業委託，正在辦理家庭用戶管線的定期檢查。該承裝業想當天以自己名義替該戶進行汰換。單依管理辦法第 11-1 條，何者正確？",
+    "options": [
+      "同一日只要另外開立收據就無限制",
+      "當天取得現金訂金就可免除限制",
+      "承裝業不得於定期檢查當日以自己名義為該戶汰換設備",
+      "任何時間、以任何身分均完全禁止汰換"
+    ],
+    "answer": 2,
+    "solution": "這是區隔受託定期檢查與承裝業以自身名義營業的行政規範。題中委託方、家庭用戶、檢查當日和承裝業自己名義皆符合條文條件，所以當日不得以自己名義辦理汰換，另開收據或改付款方式也不影響判斷。",
+    "explanation": "這是區隔受託定期檢查與承裝業以自身名義營業的行政規範。題中委託方、家庭用戶、檢查當日和承裝業自己名義皆符合條文條件，所以當日不得以自己名義辦理汰換，另開收據或改付款方式也不影響判斷。",
+    "optionExplanations": [
+      "收據無法變更禁止的情境",
+      "付款方式無法排除當日限制",
+      "正確：完整對應期限、名義及同一用戶",
+      "把限定情況誤擴張為一切汰換都禁止"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公用天然氣導管承裝業管理辦法第 11-1 條（民國 113/12/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130058&flno=11-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1721",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1721,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "公用天然氣導管承裝業有專業人員離職，導致低於規定最低人數。依管理辦法第 12 條，何者為必要的行政處理？",
+    "options": [
+      "只張貼徵才公告，不需報變更",
+      "可至下年度首次檢查時才補人",
+      "只在離職日起三十日內通報，無補足期限",
+      "自異動日起三十日內向地方申請變更登記，且於同一期限內補足不足人數"
+    ],
+    "answer": 3,
+    "solution": "規則分兩件事處理人員異動：在三十日內填申請書、附證明，向地方主管機關申請變更登記；若因此不符最低人數，還須在該事實發生後三十日內補足。送登記不替代補足，徵才也不是已補足。",
+    "explanation": "規則分兩件事處理人員異動：在三十日內填申請書、附證明，向地方主管機關申請變更登記；若因此不符最低人數，還須在該事實發生後三十日內補足。送登記不替代補足，徵才也不是已補足。",
+    "optionExplanations": [
+      "尚未提出變更，也不等於補足",
+      "延到下一年度不符時限",
+      "漏掉同一時限內補足人數的義務",
+      "正確：變更登記和法定人力要件皆處理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公用天然氣導管承裝業管理辦法第 12 條（民國 113/12/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130058&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1722",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1722,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "某承裝業因內部整修自行停業，並非主管機關命令停業。依管理辦法第 13 條，自行停業和日後復業各有何備查期限？",
+    "options": [
+      "各自自事實發生之日起三十日內，均向地方主管機關備查",
+      "停業須中央核准、復業不用通報",
+      "兩項均於復業滿一年後一起向公會申報",
+      "只須將停業貼在營業地址，復業不適用報備"
+    ],
+    "answer": 0,
+    "solution": "第 13 條適用事業自行停業與復業，並將兩種事實都納入地方備查。各自以事件發生之日為起點，須在三十日內申報。此處的自行停業備查，不能混同主管機關命令停業後的復業核准制度。",
+    "explanation": "第 13 條適用事業自行停業與復業，並將兩種事實都納入地方備查。各自以事件發生之日為起點，須在三十日內申報。此處的自行停業備查，不能混同主管機關命令停業後的復業核准制度。",
+    "optionExplanations": [
+      "正確：精確對應兩時點和相同的主管機關",
+      "非中央核准，復業也要備查",
+      "須分別按時申報，不是日後向公會合報",
+      "場所公告不能代替地方備查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公用天然氣導管承裝業管理辦法第 13 條（民國 113/12/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130058&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1723",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1723,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "承裝業曾經地方主管機關限期改善而未改善，被依管理辦法第 15 條命令停業，現已完成改善。依同條，何種恢復營業的程序正確？",
+    "options": [
+      "完成改善即自動可在隔天復業",
+      "復業前檢具完成改善證明，向地方主管機關申請，經核准才得復業",
+      "先開始營業再於三十日內自行備查即可",
+      "向業主出示內部改善單，無須政府核准"
+    ],
+    "answer": 1,
+    "solution": "命令停業案的復業不是依一般自行停業備查處理。當業者完成改善，須在復業前檢具證明文件，向原具有權限的地方主管機關申請，經核准後才可重新營業。實體改善與行政許可兩步皆需完成。",
+    "explanation": "命令停業案的復業不是依一般自行停業備查處理。當業者完成改善，須在復業前檢具證明文件，向原具有權限的地方主管機關申請，經核准後才可重新營業。實體改善與行政許可兩步皆需完成。",
+    "optionExplanations": [
+      "實際改善不表示已獲核准",
+      "正確：主體、文件、時點與效果均符合",
+      "事後備查不是命令停業的復業程序",
+      "業主知悉不是行政許可"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "公用天然氣導管承裝業管理辦法第 15 條（民國 113/12/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130058&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1724",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1724,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "天然氣事業編製某年上半年的營業收支盈虧狀況表。依《天然氣事業經營資料申報作業辦法》第 5 條，應於何時向何機關申報？",
+    "options": [
+      "同年三月底前向地方主管機關",
+      "次年三月底前向中央主管機關",
+      "同年九月三十日前向中央主管機關",
+      "在同年十二月底前向公會備查"
+    ],
+    "answer": 2,
+    "solution": "本辦法按上半年及下半年分開排定期限。當年度上半年的營業收支盈虧狀況表，須在同年度九月三十日前送中央主管機關；每年三月底的期限對應前一年度下半年，不能互相替代或都留到下一年。",
+    "explanation": "本辦法按上半年及下半年分開排定期限。當年度上半年的營業收支盈虧狀況表，須在同年度九月三十日前送中央主管機關；每年三月底的期限對應前一年度下半年，不能互相替代或都留到下一年。",
+    "optionExplanations": [
+      "三月底不是同一年度上半年資料的期限，對象也不符",
+      "次年三月底對應上年度下半年的資料",
+      "正確：正確套用上半年申報時點與對象",
+      "公會不是申報受理者"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "天然氣事業經營資料申報作業辦法第 5 條（民國 112/10/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130048&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1725",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1725,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築天然氣公用事業行政",
+    "question": "天然氣事業已按期限製備所需經營申報資料，承辦人想確認向中央主管機關送件的法定形式。依《天然氣事業經營資料申報作業辦法》第 6 條，何者正確？",
+    "options": [
+      "不接受文件，只能用電話陳述",
+      "必須現場拿紙本，電子文件一律不行",
+      "只允許電郵，所有書面一律不受理",
+      "前述申報資料得以書面或電子文件送交中央主管機關"
+    ],
+    "answer": 3,
+    "solution": "這一條處理申報文件的傳送形式，不改變其他條文的期限、內容或受理層級。規定接受書面或電子文件，不要求所有事業一律到場繳紙本，也沒把口頭聯繫視為完整申報。",
+    "explanation": "這一條處理申報文件的傳送形式，不改變其他條文的期限、內容或受理層級。規定接受書面或電子文件，不要求所有事業一律到場繳紙本，也沒把口頭聯繫視為完整申報。",
+    "optionExplanations": [
+      "電話不是所列文件形式",
+      "規則容許電子文件",
+      "規則也容許書面送件",
+      "正確：兩種法定形式與對象均正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "天然氣事業經營資料申報作業辦法第 6 條（民國 112/10/23 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0130048&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1451",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1451,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 混凝土補強筋的材料曲線",
+    "question": "用一條可把鋼筋屈服平台畫出的圖卡，和一條直線至拉斷的 GFRP 筋圖卡比較。若兩者皆為題定教學材料，哪種說法最恰當？",
+    "options": [
+      "GFRP 曲線須先有明顯屈服平台才可能拉斷",
+      "GFRP 可用直線彈性到破壞近似，不能像屈服鋼筋一樣直接認列平台",
+      "GFRP 沒屈服，因此完全沒有拉應變",
+      "兩者承載到峰值後必有同樣延性"
+    ],
+    "answer": 1,
+    "solution": "題定的玻纖複材補強筋沿縱向可用線彈性至拉斷近似，不具一般鋼筋模型的屈服平台。不能因兩種材料都作補強，就沿用相同屈服應變或等量塑性變形能力；構件層級表現還須看混凝土與配筋。",
+    "explanation": "題定的玻纖複材補強筋沿縱向可用線彈性至拉斷近似，不具一般鋼筋模型的屈服平台。不能因兩種材料都作補強，就沿用相同屈服應變或等量塑性變形能力；構件層級表現還須看混凝土與配筋。",
+    "optionExplanations": [
+      "屈服平台不是玻纖複材筋拉斷的必要前提。",
+      "正確：分清兩種材料模型，不憑用途移植屈服行為。",
+      "線彈性材料受拉仍有應變。",
+      "題定材料曲線及失效型式不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI CODE-440.11-22：玻纖複材筋混凝土的材料與設計要求（國外技術資料）",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/440.11-22_preview.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1452",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1452,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋的等軸剛度比較",
+    "question": "題定嵌入式拉筋做簡化線彈性比較。甲為 500 mm² 的鋼筋，彈性模數 200 GPa；乙為彈性模數 50 GPa 的 GFRP 筋。只求何種乙面積可在相同長度與拉力下有同樣伸長？",
+    "options": [
+      "2,000 mm²",
+      "125 mm²",
+      "500 mm²",
+      "1,000 mm²"
+    ],
+    "answer": 0,
+    "solution": "同長同力時，線彈性伸長和 EA 成反比。乙材料模數只有甲的四分之一，因此把面積增為 500×200/50＝2,000 mm²，才能讓 EA 一致。這只匹配軸剛度，不代表握裹、延性或構件耐力都等效。",
+    "explanation": "同長同力時，線彈性伸長和 EA 成反比。乙材料模數只有甲的四分之一，因此把面積增為 500×200/50＝2,000 mm²，才能讓 EA 一致。這只匹配軸剛度，不代表握裹、延性或構件耐力都等效。",
+    "optionExplanations": [
+      "正確：以 EA 作為這個教學比較的等量條件。",
+      "將模數比取成反方向。",
+      "忽略不同模數，同面積不能得到同伸長。",
+      "面積兩倍仍不足抵銷模數為四分之一的差距。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI CODE-440.11-22：玻纖複材筋混凝土的材料與設計要求（國外技術資料）",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/440.11-22_preview.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1453",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1453,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋的名義面積與單位長質量",
+    "question": "兩種已獨立量測有效面積的 GFRP 筋，結果同為 150 mm²。題定可用均質等效模型計重量，甲等效密度 1,900、乙為 2,100 kg/m³。只問乙每公尺比甲多多少質量？",
+    "options": [
+      "0.30 kg/m",
+      "3.0 kg/m",
+      "0.003 kg/m",
+      "0.030 kg/m"
+    ],
+    "answer": 3,
+    "solution": "在長度同為 1 m 時，質量差對應等效密度差乘同一有效面積。200 kg/m³×150×10⁻⁶ m²＝0.030 kg/m。這反映題定質量模型，不代表較重的筋在同截面下一定較剛或較強。",
+    "explanation": "在長度同為 1 m 時，質量差對應等效密度差乘同一有效面積。200 kg/m³×150×10⁻⁶ m²＝0.030 kg/m。這反映題定質量模型，不代表較重的筋在同截面下一定較剛或較強。",
+    "optionExplanations": [
+      "平方毫米換算錯誤會得到放大十倍的結果。",
+      "差值遠大於題定兩筋每米質量的級距。",
+      "將平方毫米轉成平方公尺時多縮小十倍。",
+      "正確：密度差乘每公尺的有效體積即可。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM D7957/D7957M：玻纖複材混凝土補強筋規格",
+        "url": "https://store.astm.org/d7957_d7957m-26.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1454",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1454,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋的保證拉力換算",
+    "question": "產品資料標明一根筋的保證極限拉力為 78 kN，並以有效面積 120 mm² 計算名義應力。另有量得的包覆外緣直徑 14 mm，但題定不拿它定義有效面積。此名義值為何？",
+    "options": [
+      "9,360 MPa",
+      "約 507 MPa",
+      "650 MPa",
+      "780 MPa"
+    ],
+    "answer": 2,
+    "solution": "依題目所指定的有效面積，將 78,000 N 除以 120 mm²，得到 650 N/mm²＝650 MPa。外表增進黏結的結構可能使你量到另一個外緣直徑，不宜擅自改作本題名義面積的基準。",
+    "explanation": "依題目所指定的有效面積，將 78,000 N 除以 120 mm²，得到 650 N/mm²＝650 MPa。外表增進黏結的結構可能使你量到另一個外緣直徑，不宜擅自改作本題名義面積的基準。",
+    "optionExplanations": [
+      "力除面積不是把兩者相乘再換單位。",
+      "此值是錯算為直徑 14 mm 的實圓面積所得。",
+      "正確：用題定有效截面，保持單位為 N/mm²。",
+      "相當於把面積換成 100 mm²。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM D7957/D7957M：玻纖複材混凝土補強筋規格",
+        "url": "https://store.astm.org/d7957_d7957m-26.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1455",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1455,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋的拉伸應變讀值",
+    "question": "一根 GFRP 試片的機台位移增量為 2.0 mm，兩座夾持件的相對滑移與外部變形已另量得合計 0.5 mm。題定其餘全對應有效標距 250 mm 的材料伸長。試片平均工程拉應變為何？",
+    "options": [
+      "0.20%",
+      "0.60%",
+      "0.80%",
+      "1.00%"
+    ],
+    "answer": 1,
+    "solution": "試片本體伸長是機台總位移減去非標距分量，為 2.0－0.5＝1.5 mm。以有效標距 250 mm 正規化，得到 1.5/250＝0.006，即 0.60%。直接以全機位移求應變會高估本體變形。",
+    "explanation": "試片本體伸長是機台總位移減去非標距分量，為 2.0－0.5＝1.5 mm。以有效標距 250 mm 正規化，得到 1.5/250＝0.006，即 0.60%。直接以全機位移求應變會高估本體變形。",
+    "optionExplanations": [
+      "把夾持件的外部變形當成試片伸長。",
+      "正確：先分開機台與試片位移，再除以材料標距。",
+      "以機台總位移除標距，沒扣其他變形。",
+      "把外部位移加到機台總讀值，分解方向錯誤。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM D7205/D7205M：纖維複材筋拉伸性質試驗",
+        "url": "https://store.astm.org/d7205_d7205m-26.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1456",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1456,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋的主方向反應",
+    "question": "一根 GFRP 補強筋已有完整縱向拉伸試驗。模型的另一處改用同材料測試橫向剪切響應。何者最合理？",
+    "options": [
+      "不宜直接替代，纖維方向特性與橫向剪切機制有別",
+      "橫向剪切一定比縱向拉伸強一倍",
+      "只要材質有玻璃纖維，就可忽略載入方向",
+      "縱向拉伸試驗即可直接替代橫向剪切試驗"
+    ],
+    "answer": 0,
+    "solution": "複合材料的主要纖維沿筋長配置，縱向拉伸與橫向剪切的受力路徑和主導材料機制不同。已有的縱向拉伸資料應保留，但不足以指定另一方向的剪切性質。須使用對應試驗或經驗證的材料模型。",
+    "explanation": "複合材料的主要纖維沿筋長配置，縱向拉伸與橫向剪切的受力路徑和主導材料機制不同。已有的縱向拉伸資料應保留，但不足以指定另一方向的剪切性質。須使用對應試驗或經驗證的材料模型。",
+    "optionExplanations": [
+      "正確：按方向與受力型態分配不同證據。",
+      "題目未有橫向數字，不能猜固定倍數。",
+      "材料名稱不能消除纖維方向性。",
+      "一般不可把一個方向的拉伸性能直接當橫向剪切。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI CODE-440.11-22：玻纖複材筋混凝土的材料與設計要求（國外技術資料）",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/440.11-22_preview.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1457",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1457,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋的斷點位置",
+    "question": "拉伸測試常在端部專用夾具中固定。一支試片在自由有效標距中段拉斷；另一支從夾具近端出現局部壓損後破壞。為判談母材自由段的拉伸性能，兩者記錄方式何者合適？",
+    "options": [
+      "夾具附近破壞必證明所有同批筋不合格",
+      "兩者直接取峰值平均而不紀錄破壞處",
+      "先分列破壞型式與位置，第二支可能受端部固定干擾",
+      "只保留較低峰值便可定為母材拉力"
+    ],
+    "answer": 2,
+    "solution": "拉伸試驗目的在取得目標標距的材料響應。夾持端壓損可能使試片未達到其自由段的代表性受力狀態，故應把破壞位置、端部固定細節和曲線分開保存，並依適用程序判讀試驗是否能納入。",
+    "explanation": "拉伸試驗目的在取得目標標距的材料響應。夾持端壓損可能使試片未達到其自由段的代表性受力狀態，故應把破壞位置、端部固定細節和曲線分開保存，並依適用程序判讀試驗是否能納入。",
+    "optionExplanations": [
+      "不能由單一夾具附近破壞推定整個批次。",
+      "兩筆失效條件不同，不應直接抹去其差異。",
+      "正確：辨認端部干擾對自由段性質的代表性。",
+      "峰值偏低也可能由不適當的夾持造成。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM D7205/D7205M：纖維複材筋拉伸性質試驗",
+        "url": "https://store.astm.org/d7205_d7205m-26.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1458",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1458,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋的讀值尺度對照",
+    "question": "教學資料以同一試片的軸力增量 10 kN 計算彈性性質。筋有效面積 100 mm²，標距 200 mm 的伸長增量 0.40 mm。依應力差除以應變差，等效彈性模數為何？",
+    "options": [
+      "200 GPa",
+      "5 GPa",
+      "25 GPa",
+      "50 GPa"
+    ],
+    "answer": 3,
+    "solution": "軸應力增量 10,000/100＝100 MPa，工程應變增量 0.40/200＝0.002。用應力增量除以應變增量，得到 50,000 MPa，即 50 GPa。應用標距伸長而非把位移本身直接當成應變。",
+    "explanation": "軸應力增量 10,000/100＝100 MPa，工程應變增量 0.40/200＝0.002。用應力增量除以應變增量，得到 50,000 MPa，即 50 GPa。應用標距伸長而非把位移本身直接當成應變。",
+    "optionExplanations": [
+      "不能以常見鋼材典型模數替代量測換算。",
+      "錯將力或位移的單位倍率再縮小十倍。",
+      "只用一半正確標距，會使分母應變加大一倍。",
+      "正確：100 MPa 除以 0.002 正好 50 GPa。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM D7205/D7205M：纖維複材筋拉伸性質試驗",
+        "url": "https://store.astm.org/d7205_d7205m-26.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1459",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1459,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋的拉拔黏結換算",
+    "question": "題設一支 GFRP 筋的平均黏結應力取拉拔荷重除以理想圓周接觸面積。用直徑 12 mm、黏結長 100 mm、荷重 18 kN。此名義平均值約多少？",
+    "options": [
+      "4.77 MPa",
+      "15.0 MPa",
+      "159 MPa",
+      "1.50 MPa"
+    ],
+    "answer": 0,
+    "solution": "受黏結的面積是圓周 πd 乘長度 L，等於 π×12×100≈3,770 mm²。18,000 N 除以該面積為約 4.77 MPa。這是長度及周界的平均，不表示黏結應力沿埋入區均勻。",
+    "explanation": "受黏結的面積是圓周 πd 乘長度 L，等於 π×12×100≈3,770 mm²。18,000 N 除以該面積為約 4.77 MPa。這是長度及周界的平均，不表示黏結應力沿埋入區均勻。",
+    "optionExplanations": [
+      "正確：以圓周接觸面積而非筋端面作分母。",
+      "漏乘 π，得到偏大的均值。",
+      "使用約 113 mm² 的筋截面，算的是本體軸應力。",
+      "把直徑乘長度除力後還誤用倍率，沒有圓周因素。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM D7913/D7913M：複材筋與混凝土拔出黏結試驗",
+        "url": "https://store.astm.org/d7913_d7913m-25.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1460",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1460,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋的黏結破壞對照",
+    "question": "同型筋用相同埋入長度。甲拉拔試體顯示筋在未破裂混凝土內滑脫，乙則先有保護層劈裂。報告欲比較兩組的黏結行為，哪項最適當？",
+    "options": [
+      "有劈裂的一組一定是筋軸向拉伸強度較小",
+      "滑脫的一組證明混凝土必已沿全長劈開",
+      "兩種都可簡寫成筋拉斷",
+      "分別記錄界面滑脫與混凝土劈裂，不只比較峰值"
+    ],
+    "answer": 3,
+    "solution": "峰值相近也可能對應兩種不同失效機理。界面滑脫關乎筋表面與混凝土之間的傳力，劈裂則反映圍束與保護層狀態。保留裂紋、滑移、試體幾何及受力過程，才可判讀比較是否有意義。",
+    "explanation": "峰值相近也可能對應兩種不同失效機理。界面滑脫關乎筋表面與混凝土之間的傳力，劈裂則反映圍束與保護層狀態。保留裂紋、滑移、試體幾何及受力過程，才可判讀比較是否有意義。",
+    "optionExplanations": [
+      "保護層開裂並不證明筋軸向拉伸強度較低。",
+      "甲已未見劈裂，不能改寫為全長劈開。",
+      "題目兩組都沒指明是筋材拉斷。",
+      "正確：依實際失效模式區分，再解讀測得峰值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM D7913/D7913M：複材筋與混凝土拔出黏結試驗",
+        "url": "https://store.astm.org/d7913_d7913m-25.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1461",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1461,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋的曲線比較佐證",
+    "question": "兩組拉拔試體使用同一基材與相同幾何。唯一設計變因是 GFRP 筋的表面紋理不同。要區分兩者在小滑移階段的黏結差異，哪項輸出最有用？",
+    "options": [
+      "使用兩組未同步的最大力與最小滑移交叉求比值",
+      "在同樣小相對滑移讀值比較各自拉拔力，而不是只看峰值",
+      "只比筋軸向拉斷強度，不追蹤界面滑移",
+      "只量澆置後試體外表的顏色"
+    ],
+    "answer": 1,
+    "solution": "同樣的峰值仍可能有不同的前段行為。若問題聚焦小滑移，應在同一相對滑移位置、可比較的量測基準下看力值，並採一致的試件與程序。這樣擷取的才是指定滑移區段的黏結力學資訊。",
+    "explanation": "同樣的峰值仍可能有不同的前段行為。若問題聚焦小滑移，應在同一相對滑移位置、可比較的量測基準下看力值，並採一致的試件與程序。這樣擷取的才是指定滑移區段的黏結力學資訊。",
+    "optionExplanations": [
+      "非同期極值無法形成對應曲線點。",
+      "正確：針對指定變位區間和已控制的比較變因取值。",
+      "筋的拉斷試驗不直接驗證界面的小滑移。",
+      "顏色不能換算黏結力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM D7913/D7913M：複材筋與混凝土拔出黏結試驗",
+        "url": "https://store.astm.org/d7913_d7913m-25.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1462",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1462,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋的彎折部位",
+    "question": "擬用作混凝土橫向補強的成品彎形筋，供應文件一份只有直線筋的拉伸測試，另一份包含相同加工型式的彎折段試驗。對彎折區的判讀，哪項最恰當？",
+    "options": [
+      "抗壓試塊值可以直接代替彎折筋的拉力試驗",
+      "只以直線筋極限拉力作彎折區證據",
+      "把彎折段的測試證據和原直線段性能分開使用",
+      "彎折所生的纖維構形完全與直筋無關，故不用查"
+    ],
+    "answer": 2,
+    "solution": "成品 GFRP 筋的彎折區具有轉向和局部應力分布，不能只憑直線段拉伸資料視為相同。應將相同彎形加工及對應部位的試驗和直線區資料分開對照，並保留工件型號與試驗可追溯性。",
+    "explanation": "成品 GFRP 筋的彎折區具有轉向和局部應力分布，不能只憑直線段拉伸資料視為相同。應將相同彎形加工及對應部位的試驗和直線區資料分開對照，並保留工件型號與試驗可追溯性。",
+    "optionExplanations": [
+      "混凝土抗壓與複材筋彎折拉力不是一個性能量。",
+      "直線試片未測到彎折部位的幾何和載入。",
+      "正確：用部位相符的資料，不直接跨過材料構形差別。",
+      "彎形區恰是需要確認的構造位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM D7957/D7957M：玻纖複材混凝土補強筋規格",
+        "url": "https://store.astm.org/d7957_d7957m-26.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1463",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1463,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋的作用區分",
+    "question": "混凝土梁的直線拉筋拉伸性能已核實，計算又欲認列裂縫兩側的橫向銷栓作用。哪項資料擴充最合理？",
+    "options": [
+      "銷栓作用可以不接觸周圍混凝土而傳力",
+      "用較高的鋼筋模數取代未知複材性能即可",
+      "直線拉筋的縱拉強度已完整定義裂縫銷栓剛度",
+      "應另核對筋與混凝土局部相互作用、橫向性能及裂縫狀態"
+    ],
+    "answer": 3,
+    "solution": "銷栓作用牽涉補強筋在裂縫兩側的局部受彎、橫向作用，以及周圍混凝土承壓與變形。縱向拉力測試只覆蓋另一種機制，不能直接代表組合部位的橫向力學反應。應依實際裂縫與埋置條件判讀。",
+    "explanation": "銷栓作用牽涉補強筋在裂縫兩側的局部受彎、橫向作用，以及周圍混凝土承壓與變形。縱向拉力測試只覆蓋另一種機制，不能直接代表組合部位的橫向力學反應。應依實際裂縫與埋置條件判讀。",
+    "optionExplanations": [
+      "通常要藉筋和混凝土的局部作用來傳力。",
+      "不能把未知複材資料任意改為鋼材數值。",
+      "拉伸試驗不包含裂縫邊材料接觸機制。",
+      "正確：把方向、埋置與混凝土一起納入觀察。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI CODE-440.11-22：玻纖複材筋混凝土的材料與設計要求（國外技術資料）",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/440.11-22_preview.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1464",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1464,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋的非均勻軸力",
+    "question": "一支嵌入 GFRP 筋在拉拔自由體內，題定入口軸力 20 kN，經前 100 mm 黏結長度後軸力降至 8 kN。忽略其他力路。這個前段透過界面共傳給混凝土多大的力？",
+    "options": [
+      "8 kN",
+      "12 kN",
+      "20 kN",
+      "28 kN"
+    ],
+    "answer": 1,
+    "solution": "前段兩截面的軸力大小差，必由該段筋外界面承擔。入口 20 kN 到第二截面只剩 8 kN，代表該段累積轉交 20－8＝12 kN；剩餘的 8 kN 仍需在下游的構造或介面被平衡。",
+    "explanation": "前段兩截面的軸力大小差，必由該段筋外界面承擔。入口 20 kN 到第二截面只剩 8 kN，代表該段累積轉交 20－8＝12 kN；剩餘的 8 kN 仍需在下游的構造或介面被平衡。",
+    "optionExplanations": [
+      "8 kN 是已走過該段之後的剩餘筋力。",
+      "正確：由同一筋段的縱向平衡作差。",
+      "只看入口，會誤認全部傳力就在前 100 mm 完成。",
+      "把兩截面負責平衡的相反分量以大小相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM D7913/D7913M：複材筋與混凝土拔出黏結試驗",
+        "url": "https://store.astm.org/d7913_d7913m-25.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1465",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1465,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋的溫度試驗變因",
+    "question": "兩批 GFRP 拉伸試樣，甲常溫且乾燥，乙同時經較高溫和不同含水前處理。若要追查拉伸曲線差異是不是溫度造成，哪種資料最有辨識力？",
+    "options": [
+      "只挑兩組最接近的曲線後宣布溫度無影響",
+      "把溫度與含水各自臆測成恰好一半的影響",
+      "在不同溫度下採相同含水前處理及同期控制試樣",
+      "重複甲與乙的原組別，但刪掉含水前處理的備註"
+    ],
+    "answer": 2,
+    "solution": "原試驗同時改變溫度和含水條件，曲線差異無法據以單獨歸因。可控制含水前處理後安排不同溫度及各組相應對照，配合一致的夾持和試件，才能比較溫度變因的影響。",
+    "explanation": "原試驗同時改變溫度和含水條件，曲線差異無法據以單獨歸因。可控制含水前處理後安排不同溫度及各組相應對照，配合一致的夾持和試件，才能比較溫度變因的影響。",
+    "optionExplanations": [
+      "挑選相近曲線無法證明真正影響大小。",
+      "缺少獨立對照不能任意各分一半。",
+      "正確：有目的控制含水條件，才能單獨比較溫度。",
+      "刪除另一變因只會降低資料可判讀性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM D7205/D7205M：纖維複材筋拉伸性質試驗",
+        "url": "https://store.astm.org/d7205_d7205m-26.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1466",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1466,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋的使用性觀察",
+    "question": "一個 GFRP 筋混凝土梁的感測器量到常用荷載下撓度，報告另附一支直筋極限拉力。有同學認為只要拉力報告合格，就可拿掉撓度紀錄。哪項更合理？",
+    "options": [
+      "兩者是不同尺度的證據，使用性仍需看指定條件的構件變形",
+      "兩者相同，因兩項都受拉筋影響",
+      "不能量撓度，因複材筋不屈服",
+      "若短期構件撓度較小，就能證明母材極限無限大"
+    ],
+    "answer": 0,
+    "solution": "直筋極限拉伸試驗提供材料性能，服務荷載下的撓度則受構件截面、開裂、配筋與載入條件等影響。兩項證據因觀察對象不同不能互代；應按使用性能要求保留可追溯的構件變形資料。",
+    "explanation": "直筋極限拉伸試驗提供材料性能，服務荷載下的撓度則受構件截面、開裂、配筋與載入條件等影響。兩項證據因觀察對象不同不能互代；應按使用性能要求保留可追溯的構件變形資料。",
+    "optionExplanations": [
+      "正確：區分材料極限與構件的使用反應。",
+      "共同受拉筋影響不等於兩個指標是同一數據。",
+      "不屈服仍可有位移與應變。",
+      "小荷載變形不能推知無上限的材料耐力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI：GFRP 筋混凝土彎曲與使用性技術課程",
+        "url": "https://aciuniversity.concrete.org/Listing/ACI-CODE-440-11-22-Serviceability-and-Flexural-Design-of-GFRP-Reinforced-Concrete-1480"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1467",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1467,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋混凝土的開裂荷載區間",
+    "question": "教學梁在短期單調加載時，8 kN 已穩定量得無可辨識裂縫，後來 10 kN 同一觀測面首見裂縫。另有未裂截面理論預測為 8.7 kN。哪項說法符合量測界限？",
+    "options": [
+      "只要預測值在區間內，就證明所有設計參數皆正確",
+      "實驗支持觀測面的首裂在 8 到 10 kN 的可辨識區間；8.7 kN 仍是模型估計",
+      "應把 8.7 kN 改標成儀器直接量到的初裂值",
+      "首見 10 kN 表示在此之前整個截面必無微裂"
+    ],
+    "answer": 1,
+    "solution": "兩筆觀測只能把這個面的可見裂縫限制在兩次載重之間。8.7 kN 落在範圍可說與這組觀察相容，不宜當作獨立儀器讀值。未觀測的內部或更小裂縫仍不在題目直接證明範圍。",
+    "explanation": "兩筆觀測只能把這個面的可見裂縫限制在兩次載重之間。8.7 kN 落在範圍可說與這組觀察相容，不宜當作獨立儀器讀值。未觀測的內部或更小裂縫仍不在題目直接證明範圍。",
+    "optionExplanations": [
+      "單一區間的符合不證明所有假設均正確。",
+      "正確：保留觀測的荷重區間及模型值的證據性質。",
+      "模型數字不能改成直接量測結果。",
+      "表面可見性不足以證明截面整體無裂。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI：GFRP 筋混凝土彎曲與使用性技術課程",
+        "url": "https://aciuniversity.concrete.org/Listing/ACI-CODE-440-11-22-Serviceability-and-Flexural-Design-of-GFRP-Reinforced-Concrete-1480"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1468",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1468,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋混凝土的應變相容",
+    "question": "矩形梁截面內，有效力臂並非本題未知數。題定平截面，頂壓邊混凝土壓應變 0.003，零應變深度 80 mm，補強筋中心距頂 320 mm。這時 GFRP 筋拉應變的理想值為何？",
+    "options": [
+      "0.003",
+      "0.006",
+      "0.009",
+      "0.012"
+    ],
+    "answer": 2,
+    "solution": "以零應變軸為基準，頂壓邊距離 80 mm，筋則在另一側距中性軸 320－80＝240 mm。線性應變分布下筋拉應變為 0.003×240/80＝0.009；不能用頂至筋總深度直接除以中性軸深度。",
+    "explanation": "以零應變軸為基準，頂壓邊距離 80 mm，筋則在另一側距中性軸 320－80＝240 mm。線性應變分布下筋拉應變為 0.003×240/80＝0.009；不能用頂至筋總深度直接除以中性軸深度。",
+    "optionExplanations": [
+      "把頂邊幅值直接當筋的幅值。",
+      "錯把筋距中性軸只取兩倍的頂邊距離。",
+      "正確：依各點到零應變軸的距離成比。",
+      "以完整截面深度作分子，未扣中性軸偏移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI：GFRP 筋混凝土彎曲與使用性技術課程",
+        "url": "https://aciuniversity.concrete.org/Listing/ACI-CODE-440-11-22-Serviceability-and-Flexural-Design-of-GFRP-Reinforced-Concrete-1480"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1469",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1469,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋混凝土的控制型式",
+    "question": "教學截面分析給出兩組達到題定混凝土壓應變上限時的 GFRP 筋拉應變：甲 0.011、乙 0.016。題定筋材拉斷應變為 0.013，載入單調且兩者拉應變隨載入增大。只問哪個假設路徑會先遇到筋拉斷上限？",
+    "options": [
+      "兩者同時",
+      "兩者均不會",
+      "甲",
+      "乙"
+    ],
+    "answer": 3,
+    "solution": "如果乙截面完整走到混凝土上限，計得筋應變 0.016 已超過允許拉斷值 0.013。依題定單調條件，乙在較早的途中已碰到筋拉斷上限；甲至該比較點僅 0.011。真正的極限力仍需依截面相容與平衡重求。",
+    "explanation": "如果乙截面完整走到混凝土上限，計得筋應變 0.016 已超過允許拉斷值 0.013。依題定單調條件，乙在較早的途中已碰到筋拉斷上限；甲至該比較點僅 0.011。真正的極限力仍需依截面相容與平衡重求。",
+    "optionExplanations": [
+      "兩組沒有同一個筋材應變歷程。",
+      "乙的終點假定明確越過筋限制。",
+      "甲的假設筋應變仍小於上限。",
+      "正確：乙在走到假設混凝土控制點前就必須先越過拉斷界線。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI：GFRP 筋混凝土彎曲與使用性技術課程",
+        "url": "https://aciuniversity.concrete.org/Listing/ACI-CODE-440-11-22-Serviceability-and-Flexural-Design-of-GFRP-Reinforced-Concrete-1480"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1470",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1470,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋混凝土的拉力雙層",
+    "question": "同一開裂截面的兩層 GFRP 筋各面積 250 mm²，模數相同且均為線彈性。下層拉應變 0.006、上層 0.003。若只看兩層的總拉力作用線，且層距 60 mm，離下層多遠？",
+    "options": [
+      "20 mm",
+      "30 mm",
+      "40 mm",
+      "60 mm"
+    ],
+    "answer": 0,
+    "solution": "兩層 EA 相同，所以拉力按應變為下、上 2：1。合力從下層量起的距離為 (2×0＋1×60)/(2＋1)＝20 mm，較靠近較強的下層。若只用幾何中心，會將兩層的拉力大小誤作相等。",
+    "explanation": "兩層 EA 相同，所以拉力按應變為下、上 2：1。合力從下層量起的距離為 (2×0＋1×60)/(2＋1)＝20 mm，較靠近較強的下層。若只用幾何中心，會將兩層的拉力大小誤作相等。",
+    "optionExplanations": [
+      "正確：以兩層的實際拉力比例加權位置。",
+      "這是兩層等力才成立的中點。",
+      "等同把較大的拉力放到上層。",
+      "僅上層承全部拉力才會落在此位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI：GFRP 筋混凝土彎曲與使用性技術課程",
+        "url": "https://aciuniversity.concrete.org/Listing/ACI-CODE-440-11-22-Serviceability-and-Flexural-Design-of-GFRP-Reinforced-Concrete-1480"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1471",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1471,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋混凝土的等量配筋變化",
+    "question": "兩個教學梁的總 GFRP 筋面積一樣。甲配成較多細筋，乙由較少粗筋形成；題定外緣距離及力學性質相同，但間距和實際介面周長不同。何者適切？",
+    "options": [
+      "裂縫行為不受筋與混凝土間的力轉移影響",
+      "總面積相同就必須有完全相同的裂縫分布",
+      "總面積不能代替間距、周界及實際黏結配置的比較",
+      "細筋數更多，所以只看面積就必然提高拉斷應力"
+    ],
+    "answer": 2,
+    "solution": "總面積可描述一項截面輸入，但開裂後應力如何移轉、裂縫間距和開口仍可能受筋間距、周長及表面配置影響。不能藉同一面積直接宣布兩項使用性反應等效，應保留配筋細節做相應比較。",
+    "explanation": "總面積可描述一項截面輸入，但開裂後應力如何移轉、裂縫間距和開口仍可能受筋間距、周長及表面配置影響。不能藉同一面積直接宣布兩項使用性反應等效，應保留配筋細節做相應比較。",
+    "optionExplanations": [
+      "周圍混凝土和筋間傳力是開裂行為的影響因素。",
+      "同總面積仍可有不同黏結接觸與分布。",
+      "正確：在面積之外分開核對可能改變的配置。",
+      "筋材拉斷應力不是由構件用幾根任意決定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI：GFRP 筋混凝土彎曲與使用性技術課程",
+        "url": "https://aciuniversity.concrete.org/Listing/ACI-CODE-440-11-22-Serviceability-and-Flexural-Design-of-GFRP-Reinforced-Concrete-1480"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1472",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1472,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋的拉拔基線量測",
+    "question": "同一次拉拔試驗，載重端筋頭相對試架移動 0.70 mm，同期筋未埋的自由段伸長 0.20 mm，混凝土塊也沿同方向移動 0.10 mm。題定無其他位移來源，只問載入交界的筋對混凝土相對滑移。何者正確？",
+    "options": [
+      "0.50 mm",
+      "0.60 mm",
+      "0.80 mm",
+      "0.40 mm"
+    ],
+    "answer": 3,
+    "solution": "載重端的全域位移包含自由段伸長、混凝土塊對試架的共同移動及交界滑移。由 0.70 mm 扣去 0.20 與 0.10 mm，即滑移 0.40 mm。兩筆扣項各有物理量測依據，不將它們混入界面變位。",
+    "explanation": "載重端的全域位移包含自由段伸長、混凝土塊對試架的共同移動及交界滑移。由 0.70 mm 扣去 0.20 與 0.10 mm，即滑移 0.40 mm。兩筆扣項各有物理量測依據，不將它們混入界面變位。",
+    "optionExplanations": [
+      "只扣自由段伸長，未扣同向的塊體移動。",
+      "只扣混凝土移動，未扣自由段伸長。",
+      "將同向移動加回，且漏扣其他變形。",
+      "正確：扣掉兩項非介面變形量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM D7913/D7913M：複材筋與混凝土拔出黏結試驗",
+        "url": "https://store.astm.org/d7913_d7913m-25.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1473",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1473,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋料號的現場替換",
+    "question": "同一標稱直徑 GFRP 筋，型號甲在工廠形成凸肋，型號乙用礦砂塗層。若兩者直線拉伸強度表同樣滿足課堂試件輸入，對既有混凝土細部的發展性能應怎麼處理？",
+    "options": [
+      "分別核對表面型式與其對應的黏結資料，再判能否代用",
+      "把兩個筋外表加工成相同顏色即可互換",
+      "只需由包裝顏色判斷兩者實際黏結相等",
+      "拉伸強度相同即證明握裹與最終裂縫形態相同"
+    ],
+    "answer": 0,
+    "solution": "直線拉伸試驗描述筋本體的受力，凸肋與砂層則參與筋和混凝土之間的機械傳遞。即使名義直徑和材料拉伸資料都相近，仍需核對替換產品的表面型式及適用的界面證據，才可談代用。",
+    "explanation": "直線拉伸試驗描述筋本體的受力，凸肋與砂層則參與筋和混凝土之間的機械傳遞。即使名義直徑和材料拉伸資料都相近，仍需核對替換產品的表面型式及適用的界面證據，才可談代用。",
+    "optionExplanations": [
+      "正確：按替換前後的實質變因取得證據。",
+      "更換顏色不能形成所需的表面握裹機制。",
+      "顏色不提供握裹或表面構造資料。",
+      "同強度不是同界面機制的充分證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM D7913/D7913M：複材筋與混凝土拔出黏結試驗",
+        "url": "https://store.astm.org/d7913_d7913m-25.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1474",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1474,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "GFRP 筋的兩界面辨識",
+    "question": "拉拔試驗後混凝土未沿埋長劈開。剖面觀察有表面砂粒大量掉在混凝土孔內，部分砂粒原保持在筋的外覆層，筋芯未斷。哪項紀錄最適切？",
+    "options": [
+      "將失效描述為筋芯拉斷",
+      "保留外覆層與筋芯附近剝離或磨損的證據，區分外覆層破壞與母材斷裂",
+      "既無劈裂就不可能發生外表界面破壞",
+      "外覆層磨損證明混凝土抗壓為零"
+    ],
+    "answer": 1,
+    "solution": "複材筋的外覆表層可用來增進與混凝土的握裹，若試後發現砂粒掉落而筋芯完整，應把它列為可能的外覆層局部破壞線索。僅憑一張剖面照片不一定揭示全部原因，但不能記成沒有觀察到的筋芯斷裂。",
+    "explanation": "複材筋的外覆表層可用來增進與混凝土的握裹，若試後發現砂粒掉落而筋芯完整，應把它列為可能的外覆層局部破壞線索。僅憑一張剖面照片不一定揭示全部原因，但不能記成沒有觀察到的筋芯斷裂。",
+    "optionExplanations": [
+      "筋芯未斷，不宜報告為拉斷。",
+      "正確：分清外覆層狀況和主體補強筋是否破裂。",
+      "界面破壞可在不出現外部劈裂時發生。",
+      "剝磨現象不直接換算成混凝土抗壓強度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM D7913/D7913M：複材筋與混凝土拔出黏結試驗",
+        "url": "https://store.astm.org/d7913_d7913m-25.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
