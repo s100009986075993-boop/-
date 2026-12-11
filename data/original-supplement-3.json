@@ -12022,5 +12022,4069 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2424",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2424,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆分段固定夾式壓頂施工查驗",
+    "question": "女兒牆金屬壓頂施工圖將屋面防水上翻標在牆頂底座下。按經核准的原廠壓頂詳圖，遮蔽前首先應核對何處？",
+    "options": [
+      "防水層確實上翻越過壓頂底座",
+      "保護膜文字朝內",
+      "蓋板可作為室內踢腳",
+      "牆頂只靠外露接縫封膠"
+    ],
+    "answer": 0,
+    "solution": "壓頂蓋板負責覆蓋屋緣，底下屋面防水仍須依核准圖跨過牆頂底座。這道上翻在金屬組件扣合後不易查證，故應先核對覆蓋和實際收邊位置並留存隱蔽檢查紀錄，不能改靠蓋板表面一條膠縫止水。",
+    "explanation": "壓頂蓋板負責覆蓋屋緣，底下屋面防水仍須依核准圖跨過牆頂底座。這道上翻在金屬組件扣合後不易查證，故應先核對覆蓋和實際收邊位置並留存隱蔽檢查紀錄，不能改靠蓋板表面一條膠縫止水。",
+    "optionExplanations": [
+      "正確：符合本系統防水上翻",
+      "印字朝向不是收邊",
+      "用途與屋緣不同",
+      "未查底座覆蓋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metal-Era Perma-Tite Coping 全型式女兒牆壓頂安裝圖 11111-39685",
+        "url": "https://www.metalera.com/getattachment/f4fc7869-14a4-412d-ade0-8414c553da97/ME_C_Perma-Tite-Coping_All-Versions_Install_11111-39685.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2425",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2425,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆分段固定夾式壓頂施工查驗",
+    "question": "Perma-Tite 直線壓頂的指定固定夾，牆寬至 12 in 用 4 ft 中心距，大於 12 in 至 24 in 的題設牆寬用 3 ft。實測牆寬 18 in、現場夾距 4 ft，判定如何？",
+    "options": [
+      "按 4 ft 放行",
+      "屬 3 ft 這一組，不可沿用窄牆排法",
+      "牆寬宜換算成 18 ft",
+      "只要蓋板已扣合便不檢查夾距"
+    ],
+    "answer": 1,
+    "solution": "必須以實際牆寬查所用原廠固定夾對照表。十八英吋落在本題所列的中間組，現場四英尺中心距超過該組的三英尺。蓋板可以就位不代表固定點布置符合原廠系統，應在封閉前查明並改正。",
+    "explanation": "必須以實際牆寬查所用原廠固定夾對照表。十八英吋落在本題所列的中間組，現場四英尺中心距超過該組的三英尺。蓋板可以就位不代表固定點布置符合原廠系統，應在封閉前查明並改正。",
+    "optionExplanations": [
+      "套用窄牆級距",
+      "正確：依實測牆寬重新選距",
+      "混淆英吋與英尺",
+      "扣合不證明固定密度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metal-Era Perma-Tite Coping 全型式女兒牆壓頂安裝圖 11111-39685",
+        "url": "https://www.metalera.com/getattachment/f4fc7869-14a4-412d-ade0-8414c553da97/ME_C_Perma-Tite-Coping_All-Versions_Install_11111-39685.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2426",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2426,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆分段固定夾式壓頂施工查驗",
+    "question": "同一棟 Perma-Tite 屋頂邊有平面圓弧牆與正立面拱形牆。現場送到的詳圖只有「Arched」而標註固定件由他方供應，怎麼分圖最正確？",
+    "options": [
+      "圓弧和拱頂同義可共用",
+      "立面拱形改用平面圓弧扣夾即可",
+      "分別核對平面半徑版及立面拱形版的剖面和五金",
+      "僅依相同的金屬板顏色分成兩種"
+    ],
+    "answer": 2,
+    "solution": "原廠把平面轉彎的半徑型與正立面抬升的拱形型分為不同安裝詳圖，兩者曲率所處平面不同，五金配置也不同。應用平面及立面定位各區，再對照零件與安裝頁，避免把拱形版頂面固定規定套到平面弧形。",
+    "explanation": "原廠把平面轉彎的半徑型與正立面抬升的拱形型分為不同安裝詳圖，兩者曲率所處平面不同，五金配置也不同。應用平面及立面定位各區，再對照零件與安裝頁，避免把拱形版頂面固定規定套到平面弧形。",
+    "optionExplanations": [
+      "曲率方向不同",
+      "不能任意交換系統固定件",
+      "正確：依實際幾何選對詳圖",
+      "色澤不辨幾何與五金"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metal-Era Perma-Tite Coping 全型式女兒牆壓頂安裝圖 11111-39685",
+        "url": "https://www.metalera.com/getattachment/f4fc7869-14a4-412d-ade0-8414c553da97/ME_C_Perma-Tite-Coping_All-Versions_Install_11111-39685.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2427",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2427,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆分段固定夾式壓頂施工查驗",
+    "question": "屋面女兒牆壓頂收料，外轉角工廠斜接件齊全但角部專用承托件未到。直線板料已到時，如何避免把問題遮蔽？",
+    "options": [
+      "用封膠代替專用承托",
+      "把剩下的直板視為角部受力件",
+      "直線一路封完後再找角件",
+      "按配件優先的工序先核對角件與其承托"
+    ],
+    "answer": 3,
+    "solution": "依這套女兒牆壓頂的安裝順序，斜接轉角及其他配件先定位，並有自己的角部支承和後續接合安排。若先封完直線而缺專用角部零件，會失去核對接點的機會，也不能用膠或未核准的裝飾板補足支承。",
+    "explanation": "依這套女兒牆壓頂的安裝順序，斜接轉角及其他配件先定位，並有自己的角部支承和後續接合安排。若先封完直線而缺專用角部零件，會失去核對接點的機會，也不能用膠或未核准的裝飾板補足支承。",
+    "optionExplanations": [
+      "封膠不是扣夾承托",
+      "直板不等於轉角支承",
+      "先封遮蔽配件位置",
+      "正確：先確認配件才能續裝"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metal-Era Perma-Tite Coping 全型式女兒牆壓頂安裝圖 11111-39685",
+        "url": "https://www.metalera.com/getattachment/f4fc7869-14a4-412d-ade0-8414c553da97/ME_C_Perma-Tite-Coping_All-Versions_Install_11111-39685.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2428",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2428,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆分段固定夾式壓頂施工查驗",
+    "question": "Perma-Tite 壓頂接至較高垂直牆，詳圖指明端牆泛水立邊另有固定件及封膠槽。現場只裝一般封頭，應如何判定？",
+    "options": [
+      "未完成抵牆的泛水界面，應核對端牆配件與立邊",
+      "封頭包住板端便足夠",
+      "只要直線扣好，端牆可留開縫",
+      "任選一片直線接板替代整個立邊"
+    ],
+    "answer": 0,
+    "solution": "封頭的作用在於處理一段壓頂的自由端，端牆泛水則要與上升的垂直牆面銜接。此差異直接反映在立邊固定及封膠槽上；驗收應辨認高牆界面上實際使用的配件，不能只看板材末端是否有蓋住。",
+    "explanation": "封頭的作用在於處理一段壓頂的自由端，端牆泛水則要與上升的垂直牆面銜接。此差異直接反映在立邊固定及封膠槽上；驗收應辨認高牆界面上實際使用的配件，不能只看板材末端是否有蓋住。",
+    "optionExplanations": [
+      "正確：查驗相交牆界面",
+      "兩種端部功能不等同",
+      "直線扣合未處理牆交接",
+      "接板沒有端牆立邊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metal-Era Perma-Tite Coping 全型式女兒牆壓頂安裝圖 11111-39685",
+        "url": "https://www.metalera.com/getattachment/f4fc7869-14a4-412d-ade0-8414c553da97/ME_C_Perma-Tite-Coping_All-Versions_Install_11111-39685.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2429",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2429,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆分段固定夾式壓頂施工查驗",
+    "question": "Perma-Tite 直線蓋壓頂側鉤在女兒牆外側看似整齊，但屋面側回腳尚未卡入。哪項判定最合理？",
+    "options": [
+      "外側外觀足以接受",
+      "扣合未完成，須核對屋面側卡入",
+      "靠接縫下托的重量即可固定",
+      "夾片上有防銹層便可接受"
+    ],
+    "answer": 1,
+    "solution": "卡扣式上蓋要把外側鉤定位後，令屋面側回腳確實與固定夾接合；只有外表平直，無法表示兩側都形成機械扣固。查驗應對照背側扣點是否就位，不能以重量、接板或金屬防蝕外觀來代替扣合事實。",
+    "explanation": "卡扣式上蓋要把外側鉤定位後，令屋面側回腳確實與固定夾接合；只有外表平直，無法表示兩側都形成機械扣固。查驗應對照背側扣點是否就位，不能以重量、接板或金屬防蝕外觀來代替扣合事實。",
+    "optionExplanations": [
+      "只看一側且只看外觀",
+      "正確：要查第二個扣合界面",
+      "接板的重量不鎖定上蓋",
+      "防腐與機械扣合不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metal-Era Perma-Tite Coping 全型式女兒牆壓頂安裝圖 11111-39685",
+        "url": "https://www.metalera.com/getattachment/f4fc7869-14a4-412d-ade0-8414c553da97/ME_C_Perma-Tite-Coping_All-Versions_Install_11111-39685.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2430",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2430,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆分段固定夾式壓頂施工查驗",
+    "question": "Perma-Tite 女兒牆壓頂樣板的接縫襯板已放好，但其預塗膠條的離型紙仍在。這會造成什麼直接問題？",
+    "options": [
+      "墊高後自動增加膠量",
+      "使金屬外側顏色永久變深",
+      "膠條與配對金屬面之間被阻隔",
+      "使壓頂底座的螺絲直徑變小"
+    ],
+    "answer": 2,
+    "solution": "離型紙在運送和定位前避免膠條提早黏附，並不是最終密封界面的一部分。若壓頂已扣合但紙仍隔在兩層金屬之間，工廠預塗膠便未按詳圖與對向面接觸；外觀整齊或有襯板都不足以判定接縫已完成。",
+    "explanation": "離型紙在運送和定位前避免膠條提早黏附，並不是最終密封界面的一部分。若壓頂已扣合但紙仍隔在兩層金屬之間，工廠預塗膠便未按詳圖與對向面接觸；外觀整齊或有襯板都不足以判定接縫已完成。",
+    "optionExplanations": [
+      "紙不補充封膠",
+      "重點是被遮蔽的接觸面",
+      "正確：未撕紙會隔開膠面",
+      "紙不改固定件尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metal-Era Perma-Tite Coping 全型式女兒牆壓頂安裝圖 11111-39685",
+        "url": "https://www.metalera.com/getattachment/f4fc7869-14a4-412d-ade0-8414c553da97/ME_C_Perma-Tite-Coping_All-Versions_Install_11111-39685.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2431",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2431,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆分段固定夾式壓頂施工查驗",
+    "question": "金屬壓頂陽角兩腿到直板的接縫之一有襯板，另一腿施工時漏裝。外陽角斜接縫本身完整，能否接受？",
+    "options": [
+      "可以，兩腿共用一側襯板",
+      "可以，角件外側斜縫才是唯一查驗處",
+      "只在陽角頂點補膠即可",
+      "不能，兩腿各自有獨立的接合界面"
+    ],
+    "answer": 3,
+    "solution": "預製陽角包覆轉折處，但它的兩條腿仍各自和直線蓋板相接。角件自身斜接完好，不能替代任一端的隱藏襯板與配套接合；應逐腿核對接頭，否則一邊缺件容易被另一邊正常的外觀掩蓋。",
+    "explanation": "預製陽角包覆轉折處，但它的兩條腿仍各自和直線蓋板相接。角件自身斜接完好，不能替代任一端的隱藏襯板與配套接合；應逐腿核對接頭，否則一邊缺件容易被另一邊正常的外觀掩蓋。",
+    "optionExplanations": [
+      "不能遠端共用襯板",
+      "忽略兩條腿的對接處",
+      "角頂封膠不補漏件",
+      "正確：每端均需其接合件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metal-Era Perma-Tite Coping 全型式女兒牆壓頂安裝圖 11111-39685",
+        "url": "https://www.metalera.com/getattachment/f4fc7869-14a4-412d-ade0-8414c553da97/ME_C_Perma-Tite-Coping_All-Versions_Install_11111-39685.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2432",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2432,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆分段固定夾式壓頂施工查驗",
+    "question": "女兒牆壓頂外皮更換時，原本製造圖核准固定在木基座，拆開後發現局部實際是砌體。對固定件的處理何者適當？",
+    "options": [
+      "按原廠基材對照更新相應固定件，核准後再安裝",
+      "全部照木基材用料，反正孔徑看起來一樣",
+      "改靠膠條把扣夾貼在砌體上",
+      "只調整蓋板寬度就能放行"
+    ],
+    "answer": 0,
+    "solution": "固定夾連入承托基材，原廠按木、砌體及金屬列不同上部固定件。現場基材有異，應先定位變更區及確認可用的核准固定方法，不可因孔徑或外觀相近就以木座零件套到砌體，亦不可改變既有固定路徑。",
+    "explanation": "固定夾連入承托基材，原廠按木、砌體及金屬列不同上部固定件。現場基材有異，應先定位變更區及確認可用的核准固定方法，不可因孔徑或外觀相近就以木座零件套到砌體，亦不可改變既有固定路徑。",
+    "optionExplanations": [
+      "正確：對照實際承托材料",
+      "孔徑不表示固定方式相同",
+      "封膠條不代替錨固",
+      "蓋板寬度未改固定界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metal-Era Perma-Tite Coping 全型式女兒牆壓頂安裝圖 11111-39685",
+        "url": "https://www.metalera.com/getattachment/f4fc7869-14a4-412d-ade0-8414c553da97/ME_C_Perma-Tite-Coping_All-Versions_Install_11111-39685.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2433",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2433,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆分段固定夾式壓頂施工查驗",
+    "question": "某腰線端部造型實為立面拱形 Perma-Tite 壓頂。供貨拆箱無頂面固定件，但板有預開長孔。應如何處理？",
+    "options": [
+      "將未供應解讀為不需固定",
+      "由承包範圍確認並取得規格適合的固定件，依該型長孔詳圖查驗",
+      "任選快扣式直板零件補裝",
+      "把長孔用普通膠封住即可"
+    ],
+    "answer": 1,
+    "solution": "立面拱形版原廠詳圖註明固定件由施工相關單位另供，且指出預開長孔的固定位置。未隨板配送不等於免裝，施工應先釐清採購分工，並確認固定件與核准承托座及拱形圖一致，不能用快扣件替代。",
+    "explanation": "立面拱形版原廠詳圖註明固定件由施工相關單位另供，且指出預開長孔的固定位置。未隨板配送不等於免裝，施工應先釐清採購分工，並確認固定件與核准承托座及拱形圖一致，不能用快扣件替代。",
+    "optionExplanations": [
+      "配送範圍不是構造要求",
+      "正確：依拱形成套詳圖補齊",
+      "直板體系不相同",
+      "封孔不形成固定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metal-Era Perma-Tite Coping 全型式女兒牆壓頂安裝圖 11111-39685",
+        "url": "https://www.metalera.com/getattachment/f4fc7869-14a4-412d-ade0-8414c553da97/ME_C_Perma-Tite-Coping_All-Versions_Install_11111-39685.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2434",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2434,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆分段固定夾式壓頂施工查驗",
+    "question": "平面半徑型女兒牆壓頂的直板與圓弧板分兩批進貨。依 Perma-Tite 半徑型指引，何種收料核對最有用？",
+    "options": [
+      "只檢查長邊塗裝",
+      "確認兩批都用相同形狀單片彈簧扣",
+      "確認弧型雙彈簧夾及依半徑、材料配套的夾與襯板尺寸",
+      "按直板長度猜測弧板半徑就是固定夾間距"
+    ],
+    "answer": 2,
+    "solution": "原廠對平面半徑型標示雙彈簧固定夾，相關寬度須依半徑和材料配置。收料要將圓弧區段所需的固定夾和襯板對上核准明細，不能只看外板到貨，更不能由直段五金外形類推弧段配件。",
+    "explanation": "原廠對平面半徑型標示雙彈簧固定夾，相關寬度須依半徑和材料配置。收料要將圓弧區段所需的固定夾和襯板對上核准明細，不能只看外板到貨，更不能由直段五金外形類推弧段配件。",
+    "optionExplanations": [
+      "色面不核查支件",
+      "弧段採另一配件要求",
+      "正確：對準弧型專屬配套",
+      "半徑與夾距不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metal-Era Perma-Tite Coping 全型式女兒牆壓頂安裝圖 11111-39685",
+        "url": "https://www.metalera.com/getattachment/f4fc7869-14a4-412d-ade0-8414c553da97/ME_C_Perma-Tite-Coping_All-Versions_Install_11111-39685.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2435",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2435,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆分段固定夾式壓頂施工查驗",
+    "question": "Perma-Tite 女兒牆壓頂勘查發現某牆頂在橫剖面已有明顯斜度。原廠固定夾圖將既有斜度型與斜坡蓋或平蓋型分列，這時最適當的送審圖應補什麼？",
+    "options": [
+      "只在立面註明牆長",
+      "提供長向拼縫色票",
+      "畫平基座並由工班現場折夾",
+      "標繪既有橫坡、內外方向及對應夾型的實測剖面"
+    ],
+    "answer": 3,
+    "solution": "既有牆頂的橫坡涉及固定夾與底座接觸的實際幾何，原廠分列不同固定夾剖面。送審應用現場實測剖面把承托面形狀、內外側及成套固定夾配合交代清楚，不能為了沿用既有製造圖而把斜面畫平。",
+    "explanation": "既有牆頂的橫坡涉及固定夾與底座接觸的實際幾何，原廠分列不同固定夾剖面。送審應用現場實測剖面把承托面形狀、內外側及成套固定夾配合交代清楚，不能為了沿用既有製造圖而把斜面畫平。",
+    "optionExplanations": [
+      "沿牆尺寸不能說明橫坡",
+      "色票不能說明幾何",
+      "未核准折改不等於配合",
+      "正確：直接揭露現場承托界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metal-Era Perma-Tite Coping 全型式女兒牆壓頂安裝圖 11111-39685",
+        "url": "https://www.metalera.com/getattachment/f4fc7869-14a4-412d-ade0-8414c553da97/ME_C_Perma-Tite-Coping_All-Versions_Install_11111-39685.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2436",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2436,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆分段固定夾式壓頂施工查驗",
+    "question": "核准直線壓頂配件表列特定的固定夾中心距。竣工查驗只收到紙箱標籤與總件數，哪種追加證據能確認沒有把某段少裝的扣夾用鄰段件數抵銷？",
+    "options": [
+      "封蓋前逐段定位固定夾中心距的量測與照片",
+      "全棟固定夾庫存合計",
+      "區外未安裝備料照片",
+      "金屬蓋寬採樣一次"
+    ],
+    "answer": 0,
+    "solution": "件數是總量控制，不能表達固定點是否均勻落在指定的女兒牆各段。逐段以位置號碼連結中心距尺寸與封蓋前照片，可在上蓋遮蔽後追溯局部缺夾或過大間距，不必把一段多出的材料誤算成另一段合格。",
+    "explanation": "件數是總量控制，不能表達固定點是否均勻落在指定的女兒牆各段。逐段以位置號碼連結中心距尺寸與封蓋前照片，可在上蓋遮蔽後追溯局部缺夾或過大間距，不必把一段多出的材料誤算成另一段合格。",
+    "optionExplanations": [
+      "正確：可定位並驗證距離",
+      "庫存未證明安裝位置",
+      "備料不是現場固定",
+      "蓋寬不反映夾距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metal-Era Perma-Tite Coping 全型式女兒牆壓頂安裝圖 11111-39685",
+        "url": "https://www.metalera.com/getattachment/f4fc7869-14a4-412d-ade0-8414c553da97/ME_C_Perma-Tite-Coping_All-Versions_Install_11111-39685.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2437",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2437,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆分段固定夾式壓頂施工查驗",
+    "question": "帶出廠暫時保護膜的 Perma-Tite 壓頂本日已扣合完成，工班想把膜當成多年耐候面層。應如何處理？",
+    "options": [
+      "保留當成永久防水",
+      "依原廠指引即時移除，完成面另按核准方式保護",
+      "把保護膜基材焊入牆頂",
+      "只在接縫加透明膠帶延長膜壽命"
+    ],
+    "answer": 1,
+    "solution": "工廠暫時保護膜是包裝及施工階段的表面保護，原廠明示就位後應立即拆去，並不是面層的耐候或止水設計。若後續工序可能污染或撞傷成品，應另外安排適合且可移除的保護，而不能把包裝材料永久留下。",
+    "explanation": "工廠暫時保護膜是包裝及施工階段的表面保護，原廠明示就位後應立即拆去，並不是面層的耐候或止水設計。若後續工序可能污染或撞傷成品，應另外安排適合且可移除的保護，而不能把包裝材料永久留下。",
+    "optionExplanations": [
+      "膜不是永久防水層",
+      "正確：用對拆膜時間與保護責任",
+      "永久焊入不符合用途",
+      "延長暫時膜用途不合要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metal-Era Perma-Tite Coping 全型式女兒牆壓頂安裝圖 11111-39685",
+        "url": "https://www.metalera.com/getattachment/f4fc7869-14a4-412d-ade0-8414c553da97/ME_C_Perma-Tite-Coping_All-Versions_Install_11111-39685.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2438",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2438,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆連續扣條壓頂施工查驗",
+    "question": "女兒牆斜坡型連續扣條壓頂版，工班打算用已合格的分段彈簧式壓頂扣合照片作證，不再提供屋面側回折壓扣紀錄。依 SecurEdge 斜坡型做法應如何查驗？",
+    "options": [
+      "兩種都是卡上即可",
+      "只核對直線蓋板寬度",
+      "另查內側滴水回折按圖實作的扣壓",
+      "只查外側鈑金顏色"
+    ],
+    "answer": 2,
+    "solution": "連續扣條式要確認蓋板沿扣條配合，其中屋面側滴水折邊還有指定的現場扣壓。分段彈簧式有不同的固定結構，扣合照片不能證明這一道工序。應辨識屋面側位置，並讓檢查紀錄可對照扣壓點和本系統圖。",
+    "explanation": "連續扣條式要確認蓋板沿扣條配合，其中屋面側滴水折邊還有指定的現場扣壓。分段彈簧式有不同的固定結構，扣合照片不能證明這一道工序。應辨識屋面側位置，並讓檢查紀錄可對照扣壓點和本系統圖。",
+    "optionExplanations": [
+      "忽略特定折邊工序",
+      "蓋寬不能證明扣壓",
+      "正確：直接查驗必要作業",
+      "外表色不是固定證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Carlisle SecurEdge 斜坡型連續扣條女兒牆壓頂安裝圖 15111-38953",
+        "url": "https://www.hickmanedgesystems.com/getattachment/56aaaddb-8fed-480e-8dc4-a683fc7911aa/15111-38953-SECUREDGE-CONTINUOUS-CLEAT-COPING-TAPERED-VERSION.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2439",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2439,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆連續扣條壓頂施工查驗",
+    "question": "SecurEdge 斜坡型壓頂樣板已裝妥，放樣圖指示兩固定點中心距上限 300 mm，但現場某段只有 0、280、610、900 mm 四個中心位置。哪一跨不合格？",
+    "options": [
+      "0–280 mm",
+      "610–900 mm",
+      "全部都合格",
+      "280–610 mm"
+    ],
+    "answer": 3,
+    "solution": "應逐跨核對固定件中心距而非採平均：首跨二百八十毫米，中跨三百三十毫米，末跨二百九十毫米。只有中跨超過題設上限，即使整段三跨的平均值恰為三百毫米，也不能讓超距這一跨抵銷。",
+    "explanation": "應逐跨核對固定件中心距而非採平均：首跨二百八十毫米，中跨三百三十毫米，末跨二百九十毫米。只有中跨超過題設上限，即使整段三跨的平均值恰為三百毫米，也不能讓超距這一跨抵銷。",
+    "optionExplanations": [
+      "首跨不超距",
+      "末跨未超距",
+      "平均掩蓋局部",
+      "正確：中跨三百三十毫米"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Carlisle SecurEdge 斜坡型連續扣條女兒牆壓頂安裝圖 15111-38953",
+        "url": "https://www.hickmanedgesystems.com/getattachment/56aaaddb-8fed-480e-8dc4-a683fc7911aa/15111-38953-SECUREDGE-CONTINUOUS-CLEAT-COPING-TAPERED-VERSION.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2440",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2440,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆連續扣條壓頂施工查驗",
+    "question": "SecurEdge 連續扣條壓頂在同一圖上標示約 3/8 in 的蓋板段間距，又另標同尺寸供牆寬變異預留。施工抽查應紀錄什麼？",
+    "options": [
+      "分別記錄沿牆蓋板接縫及剖面配合間隙",
+      "只沿牆測一次即可代表兩值",
+      "用扣條厚度代替兩個間隙",
+      "兩值相加後只記為蓋板接縫"
+    ],
+    "answer": 0,
+    "solution": "兩個標註數值相同，但一個在沿牆方向的蓋板拼縫，另一個在橫剖面配合位置，不能以單次量測代表不同軸向。紀錄應附圖指出各自測點，這樣才能辨認是蓋板段間出了問題還是壓頂與牆身配合不符。",
+    "explanation": "兩個標註數值相同，但一個在沿牆方向的蓋板拼縫，另一個在橫剖面配合位置，不能以單次量測代表不同軸向。紀錄應附圖指出各自測點，這樣才能辨認是蓋板段間出了問題還是壓頂與牆身配合不符。",
+    "optionExplanations": [
+      "正確：將軸向與用途分開檢查",
+      "一測點不代表另一個方向",
+      "扣條厚度不是間隙",
+      "兩處尺寸不可加總"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Carlisle SecurEdge 斜坡型連續扣條女兒牆壓頂安裝圖 15111-38953",
+        "url": "https://www.hickmanedgesystems.com/getattachment/56aaaddb-8fed-480e-8dc4-a683fc7911aa/15111-38953-SECUREDGE-CONTINUOUS-CLEAT-COPING-TAPERED-VERSION.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2441",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2441,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆連續扣條壓頂施工查驗",
+    "question": "女兒牆壓頂詳圖指定長向接縫預留 3/8 in，並使用下方隱藏接板。不考慮現場公差，數位施工圖要換成毫米，應標何值最接近？",
+    "options": [
+      "3.75 mm",
+      "9.53 mm",
+      "12.70 mm",
+      "25.40 mm"
+    ],
+    "answer": 1,
+    "solution": "八分之三英吋先寫成零點三七五英吋，再乘一英吋等於二十五點四毫米，結果為九點五二五毫米。圖面可按題示四捨五入到小數點後兩位，並保留原公差規定；換算切不可把分數寫成十進制的零點三八公分。",
+    "explanation": "八分之三英吋先寫成零點三七五英吋，再乘一英吋等於二十五點四毫米，結果為九點五二五毫米。圖面可按題示四捨五入到小數點後兩位，並保留原公差規定；換算切不可把分數寫成十進制的零點三八公分。",
+    "optionExplanations": [
+      "把英吋分數誤轉公分",
+      "正確：依英吋毫米換算",
+      "這是半英吋",
+      "這是整一英吋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Carlisle SecurEdge 斜坡型連續扣條女兒牆壓頂安裝圖 15111-38953",
+        "url": "https://www.hickmanedgesystems.com/getattachment/56aaaddb-8fed-480e-8dc4-a683fc7911aa/15111-38953-SECUREDGE-CONTINUOUS-CLEAT-COPING-TAPERED-VERSION.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2442",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2442,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆連續扣條壓頂施工查驗",
+    "question": "SecurEdge 連續扣條版放樣時，監造看到工班拿一塊接縫襯板跨在兩扣條間，尚未放蓋板。這個量規用法對應哪項原廠安排？",
+    "options": [
+      "讓襯板成為永久梁底吊件",
+      "拿襯板當鎚具整形",
+      "用實際襯板作間隔規，校對扣條間裝配位置",
+      "把襯板拿來當作屋面隔熱材料"
+    ],
+    "answer": 2,
+    "solution": "原廠施工步驟以同型襯板作定位間隔規來布置內外連續扣條。原因是扣條距離應能配合實際轉角與接頭組件，而非憑牆身名義寬度任意定位；實際接縫仍應按圖裝入正式襯板及膠條。",
+    "explanation": "原廠施工步驟以同型襯板作定位間隔規來布置內外連續扣條。原因是扣條距離應能配合實際轉角與接頭組件，而非憑牆身名義寬度任意定位；實際接縫仍應按圖裝入正式襯板及膠條。",
+    "optionExplanations": [
+      "工具用途不是吊掛",
+      "不是工廠建議作用",
+      "正確：以成套零件驗裝配距離",
+      "金屬接板不充作隔熱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Carlisle SecurEdge 斜坡型連續扣條女兒牆壓頂安裝圖 15111-38953",
+        "url": "https://www.hickmanedgesystems.com/getattachment/56aaaddb-8fed-480e-8dc4-a683fc7911aa/15111-38953-SECUREDGE-CONTINUOUS-CLEAT-COPING-TAPERED-VERSION.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2443",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2443,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆連續扣條壓頂施工查驗",
+    "question": "女兒牆內外連續扣條查驗書列內外都需固定，現場僅有外側固定件而屋面側回折外觀仍齊。哪一點最值得退回補驗？",
+    "options": [
+      "外側顏色和樣本不同",
+      "靠壓頂板自身重量可以結案",
+      "護膜還未貼品牌標籤",
+      "內側扣條是否依核准圖可靠固定"
+    ],
+    "answer": 3,
+    "solution": "屋面側蓋板回折即使看起來貼合，若連續扣條未按圖固定，仍缺少這一側的扣固傳力環節。固定件被上蓋遮住後外觀照不能判別；應回到隱蔽檢查證據，核對內外兩側扣條和指定底座的連接。",
+    "explanation": "屋面側蓋板回折即使看起來貼合，若連續扣條未按圖固定，仍缺少這一側的扣固傳力環節。固定件被上蓋遮住後外觀照不能判別；應回到隱蔽檢查證據，核對內外兩側扣條和指定底座的連接。",
+    "optionExplanations": [
+      "顏色不證明傳力路徑",
+      "自重不是扣條固定",
+      "護膜印字無關",
+      "正確：完整查驗兩側支座"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Carlisle SecurEdge 斜坡型連續扣條女兒牆壓頂安裝圖 15111-38953",
+        "url": "https://www.hickmanedgesystems.com/getattachment/56aaaddb-8fed-480e-8dc4-a683fc7911aa/15111-38953-SECUREDGE-CONTINUOUS-CLEAT-COPING-TAPERED-VERSION.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2444",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2444,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆連續扣條壓頂施工查驗",
+    "question": "斜坡型壓頂 Detail A 的工程圖採用底座邊至某固定件中心至少 25 mm。中心離近邊實量 19 mm、離遠邊 61 mm。按題設如何判定？",
+    "options": [
+      "近邊少 6 mm，不可用對側尺寸抵銷",
+      "平均 40 mm 所以可接受",
+      "遠邊多 36 mm 可以抵銷",
+      "需把兩邊相加後再除以蓋板寬度"
+    ],
+    "answer": 0,
+    "solution": "固定件的邊距應核對指定底座邊至固定中心的最短關鍵距離，本題近邊十九毫米比二十五毫米少六毫米。遠邊較寬不補正近邊位置；施工查驗必須分辨量測的是固定中心到承托底座邊，而非蓋板表面的任意邊。",
+    "explanation": "固定件的邊距應核對指定底座邊至固定中心的最短關鍵距離，本題近邊十九毫米比二十五毫米少六毫米。遠邊較寬不補正近邊位置；施工查驗必須分辨量測的是固定中心到承托底座邊，而非蓋板表面的任意邊。",
+    "optionExplanations": [
+      "正確：按近邊實距比較",
+      "平均不能消除近邊不足",
+      "遠側尺寸不抵銷",
+      "除以蓋板寬不是邊距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Carlisle SecurEdge 斜坡型連續扣條女兒牆壓頂安裝圖 15111-38953",
+        "url": "https://www.hickmanedgesystems.com/getattachment/56aaaddb-8fed-480e-8dc4-a683fc7911aa/15111-38953-SECUREDGE-CONTINUOUS-CLEAT-COPING-TAPERED-VERSION.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2445",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2445,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆連續扣條壓頂施工查驗",
+    "question": "SecurEdge 400 壓頂計畫裝於 ACQ 防腐處理木基座，原廠隔離備註要求查驗何者？",
+    "options": [
+      "將金屬直接壓緊木材",
+      "確認合適膜材隔開金屬與防腐木",
+      "改用相同顏色金屬不必隔離",
+      "只要外面不見戶外雨滴就好"
+    ],
+    "answer": 1,
+    "solution": "該做法特別要求將金屬隔離於指定防腐木及其他不相容介面。監造要在封住底座前看見膜材確實位在接觸界面，並與核准材料相符；即使外觀無雨痕或金屬顏色相配，也不能取消材料相容條件。",
+    "explanation": "該做法特別要求將金屬隔離於指定防腐木及其他不相容介面。監造要在封住底座前看見膜材確實位在接觸界面，並與核准材料相符；即使外觀無雨痕或金屬顏色相配，也不能取消材料相容條件。",
+    "optionExplanations": [
+      "與文件的隔離要求反向",
+      "正確：按原廠備註檢查界面",
+      "同色不是相容性",
+      "可見雨滴不決定材料相容"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Carlisle SecurEdge 400 壓頂原廠安裝圖及屋緣相容備註",
+        "url": "https://ccm-p-001.sitecorecontenthub.cloud/api/public/content/21b67820d0a947b397057a100fbe4848?v=6f334a01"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2446",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2446,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆連續扣條壓頂施工查驗",
+    "question": "屋面避雷配件廠商提議把支座直接穿過已完成的 SecurEdge 400 壓頂止水界面，且不出補充詳圖。屋面查驗該如何協調？",
+    "options": [
+      "視為不影響屋面因支座面積小",
+      "先鑽孔再請屋面廠補外觀",
+      "先協調獨立或隔離的核准附掛詳圖，不接受未審穿孔",
+      "把金屬支座顏色配合即可"
+    ],
+    "answer": 2,
+    "solution": "原廠提醒屋緣附掛可能穿過水封、導致材料不相容或妨礙已測試系統。應把附掛的支承位置及屋面界面交由相關專業協調，確認適用的獨立支承或原廠接受的隔離方式後再施工，不能以外觀補膠替代設計審查。",
+    "explanation": "原廠提醒屋緣附掛可能穿過水封、導致材料不相容或妨礙已測試系統。應把附掛的支承位置及屋面界面交由相關專業協調，確認適用的獨立支承或原廠接受的隔離方式後再施工，不能以外觀補膠替代設計審查。",
+    "optionExplanations": [
+      "面積小仍可能破壞界面",
+      "先開孔失去事前查核",
+      "正確：保護屋緣系統並核准協調",
+      "配色無關連接與防水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Carlisle SecurEdge 400 壓頂原廠安裝圖及屋緣相容備註",
+        "url": "https://ccm-p-001.sitecorecontenthub.cloud/api/public/content/21b67820d0a947b397057a100fbe4848?v=6f334a01"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2447",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2447,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆連續扣條壓頂施工查驗",
+    "question": "SecurEdge 400 原廠詳圖的連續扣條固定釘在轉角 3 ft 內採 6 in 中心距、一般段為 12 in。現場牆角 2 ft 處仍採 12 in，應判定如何？",
+    "options": [
+      "都可，連續扣條等於固定均勻",
+      "只需把間距記錄改成公分",
+      "按一般段接受，不必定位轉角",
+      "該位置應按轉角加密規定查驗"
+    ],
+    "answer": 3,
+    "solution": "本題只查連續扣條的指定固定釘，不是上蓋其他排的螺絲。距角二英尺明顯屬三英尺內的加密區，因此一般段間距不能延伸套用至此；紀錄最好標示起算轉角、距離及固定件的種類。",
+    "explanation": "本題只查連續扣條的指定固定釘，不是上蓋其他排的螺絲。距角二英尺明顯屬三英尺內的加密區，因此一般段間距不能延伸套用至此；紀錄最好標示起算轉角、距離及固定件的種類。",
+    "optionExplanations": [
+      "連續扣條仍有分區要求",
+      "換單位不改超距",
+      "忽略位置條件",
+      "正確：按角區釘距判定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Carlisle SecurEdge 400 壓頂原廠安裝圖及屋緣相容備註",
+        "url": "https://ccm-p-001.sitecorecontenthub.cloud/api/public/content/21b67820d0a947b397057a100fbe4848?v=6f334a01"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2448",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2448,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆連續扣條壓頂施工查驗",
+    "question": "SecurEdge 400 送審文件只提出該原廠圖標的最大試驗寬度 24 in。施工後實測牆頂壓頂寬 26 in。最合理的工程查核是？",
+    "options": [
+      "不以此試驗圖證明適用，要求對應寬度與固定條件證據",
+      "把兩者相差 2 in 視作文件公差",
+      "只要板厚不變便等同測試",
+      "改報牆立面高度即可掩蓋寬度"
+    ],
+    "answer": 0,
+    "solution": "已有的原廠試驗範圍只能用於其涵蓋的構造條件。壓頂實測寬度超出圖註，應先找與實際尺寸和固定系統相對應的工程依據或改用核准配套；以相近寬度或只核對板厚來放行，都不是有效的適用性查核。",
+    "explanation": "已有的原廠試驗範圍只能用於其涵蓋的構造條件。壓頂實測寬度超出圖註，應先找與實際尺寸和固定系統相對應的工程依據或改用核准配套；以相近寬度或只核對板厚來放行，都不是有效的適用性查核。",
+    "optionExplanations": [
+      "正確：把既有證據和實物比較",
+      "沒有題設公差",
+      "測試不只取決板厚",
+      "高度不能替代寬度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Carlisle SecurEdge 400 壓頂原廠安裝圖及屋緣相容備註",
+        "url": "https://ccm-p-001.sitecorecontenthub.cloud/api/public/content/21b67820d0a947b397057a100fbe4848?v=6f334a01"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2449",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2449,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆連續扣條壓頂施工查驗",
+    "question": "屋緣壓頂工人拿 SecurEdge 400 的搭接式詳圖，想用於原圖明定隱藏襯板與開縫的另一種壓頂。查驗時應怎樣？",
+    "options": [
+      "一律採兩張圖中較短的接縫",
+      "辨認實際系統並只使用該系統核准的接頭細部",
+      "只要上面看不到膠一律接受",
+      "把所有縫長平均後套用"
+    ],
+    "answer": 1,
+    "solution": "這兩種壓頂在接合原理上不同：一種詳圖使用搭接及指定封膠，另一種採用隱藏襯板並保留特定段間距。不能以名稱相近或外表看上去都像壓頂而互用，應在工項及送審資料上鎖定正確的接頭家族。",
+    "explanation": "這兩種壓頂在接合原理上不同：一種詳圖使用搭接及指定封膠，另一種採用隱藏襯板並保留特定段間距。不能以名稱相近或外表看上去都像壓頂而互用，應在工項及送審資料上鎖定正確的接頭家族。",
+    "optionExplanations": [
+      "尺寸不能跨系統任選",
+      "正確：依系統對應接頭",
+      "外觀無法辨認隱蔽零件",
+      "平均會產生無依據施工尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Carlisle SecurEdge 400 壓頂原廠安裝圖及屋緣相容備註",
+        "url": "https://ccm-p-001.sitecorecontenthub.cloud/api/public/content/21b67820d0a947b397057a100fbe4848?v=6f334a01"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2450",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2450,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆連續扣條壓頂施工查驗",
+    "question": "斜坡型連續扣條女兒牆壓頂在 Detail A 圖寫內側回折處需於接縫及 18 in 中心距扣壓。查驗只給扣條固定件 12 in 中心距的照片，還少哪項證明？",
+    "options": [
+      "只缺蓋板單價",
+      "只缺滴水折邊顏色",
+      "缺回折扣壓點位置與間距的獨立證明",
+      "只需把照片標成另一個檔名"
+    ],
+    "answer": 2,
+    "solution": "此處分成扣條固定到底座及壓頂回折在扣條上的扣壓，兩者零件與作用不同。前者間距量測合格不表示後者施作完成；應另留屋面側接縫附近與沿線扣壓位置的證據，不能以數字較小的固定件間距代替。",
+    "explanation": "此處分成扣條固定到底座及壓頂回折在扣條上的扣壓，兩者零件與作用不同。前者間距量測合格不表示後者施作完成；應另留屋面側接縫附近與沿線扣壓位置的證據，不能以數字較小的固定件間距代替。",
+    "optionExplanations": [
+      "成本不證明裝配",
+      "顏色不證明回折已扣",
+      "正確：核對另一組工序與點位",
+      "改名不能證明施工"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Carlisle SecurEdge 400 壓頂原廠安裝圖及屋緣相容備註",
+        "url": "https://ccm-p-001.sitecorecontenthub.cloud/api/public/content/21b67820d0a947b397057a100fbe4848?v=6f334a01"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2451",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2451,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "女兒牆連續扣條壓頂施工查驗",
+    "question": "SecurEdge 400 直線壓頂出現搭接件未作端部避讓缺口，試放後重疊金屬互頂。哪個修正方向較適切？",
+    "options": [
+      "將所有蓋板接成對接並取消搭接",
+      "直接加大力量壓平已干涉的邊",
+      "以外觀封膠代替板件重疊",
+      "按該型原廠端部缺口圖修正，重驗接觸及搭接位置"
+    ],
+    "answer": 3,
+    "solution": "這套壓頂用成形板件重疊，端部的避讓缺口是為板件接合時提供空間。兩片互頂時應先對照正確端部位置及缺口做法，確認按核准細部修整後能搭接且密封位置不受破壞；不能把應搭接的接頭臨時改成直對。",
+    "explanation": "這套壓頂用成形板件重疊，端部的避讓缺口是為板件接合時提供空間。兩片互頂時應先對照正確端部位置及缺口做法，確認按核准細部修整後能搭接且密封位置不受破壞；不能把應搭接的接頭臨時改成直對。",
+    "optionExplanations": [
+      "改掉核准接頭型式",
+      "強壓不消除構造干涉",
+      "膠不是板件搭接",
+      "正確：按配套缺口圖複驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Carlisle SecurEdge 400 壓頂原廠安裝圖及屋緣相容備註",
+        "url": "https://ccm-p-001.sitecorecontenthub.cloud/api/public/content/21b67820d0a947b397057a100fbe4848?v=6f334a01"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1976",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1976,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "機房沿走道向三台末端供水，A最先接到供水幹管，C最後。若希望做典型兩管逆回水配置，回機房的匯集順序該如何判讀？",
+    "options": [
+      "A也最先回到機房，C最後",
+      "C先接入朝機房流動的回水路，A有最長回水路徑",
+      "三台末端依次串聯再回機房",
+      "取消回水幹管，三台各由供水幹管向末端排放"
+    ],
+    "answer": 1,
+    "solution": "逆回水以第一個供水支路的回水路徑最長，最後一個供水支路的回水路徑最短為辨識重點。這樣讓供回水幹管的總路徑有機會接近，三台末端仍是平行，而非將前一台的出水送給下一台。",
+    "explanation": "逆回水以第一個供水支路的回水路徑最長，最後一個供水支路的回水路徑最短為辨識重點。這樣讓供回水幹管的總路徑有機會接近，三台末端仍是平行，而非將前一台的出水送給下一台。",
+    "optionExplanations": [
+      "這使最先得到供水的末端也有短回程，是直接回水的特徵。",
+      "正確：供水先到的末端回程最長，末端仍並聯。",
+      "串聯會令後段末端接到前段出水，不屬此配置。",
+      "閉式循環須有回路，不以末端排水回收流量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 技術章節：水系統分配接法",
+        "url": "https://www.caleffi.com/en-us/blog/9-hydronic-distribution-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1977",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1977,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "三個可獨立停用的盤管並聯於同一對集配水器。全部開啟時測得 0.18、0.24、0.31 L/s，無旁通及其他支路。此工況通過幫浦的體積流率為何？",
+    "options": [
+      "0.24 L/s",
+      "0.31 L/s",
+      "0.73 L/s",
+      "0.43 L/s"
+    ],
+    "answer": 2,
+    "solution": "穩態且無旁通或儲水量變化時，幫浦送出的水最後分入三台末端，回水處再匯合，故幹管總流為 0.18＋0.24＋0.31＝0.73 L/s。這是流量守恆，不取決於配管是不是直接回水。",
+    "explanation": "穩態且無旁通或儲水量變化時，幫浦送出的水最後分入三台末端，回水處再匯合，故幹管總流為 0.18＋0.24＋0.31＝0.73 L/s。這是流量守恆，不取決於配管是不是直接回水。",
+    "optionExplanations": [
+      "中間一支路的讀值不代表幹管流量。",
+      "最大一支路的流量不是三支路之和。",
+      "正確：將三個並聯支路流量相加。",
+      "相加必須包含全部三個支路。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 原始技術手冊 idronics 8，兩管逆回水與平衡",
+        "url": "https://www.caleffi.com/sites/default/files/media/external-file/Idronics_8_NA_Hydronic%20balancing.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1978",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1978,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "兩台並聯冰水盤管回水匯到同一幹管。甲回水 12°C、0.20 L/s，乙回水 16°C、0.60 L/s，題設密度及比熱相同且不與外界換熱。總回水溫度為何？",
+    "options": [
+      "14°C",
+      "15°C",
+      "16°C",
+      "13°C"
+    ],
+    "answer": 1,
+    "solution": "應以能量守恆計算混合水溫。密度及比熱相同時，可直接用各自流量加權，即（12×0.20＋16×0.60）÷0.80＝15°C；乙水量是甲三倍，混合值較靠近乙，而不能取兩溫算術平均。",
+    "explanation": "應以能量守恆計算混合水溫。密度及比熱相同時，可直接用各自流量加權，即（12×0.20＋16×0.60）÷0.80＝15°C；乙水量是甲三倍，混合值較靠近乙，而不能取兩溫算術平均。",
+    "optionExplanations": [
+      "兩支路流量不同，不應等權平均。",
+      "正確：溫度依質量流量加權，等密度下可用體積流量。",
+      "甲仍有非零流量，混合溫低於乙。",
+      "此值把加權方向弄反，誤使較少的甲比重較大。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 技術章節：水系統分配接法",
+        "url": "https://www.caleffi.com/en-us/blog/9-hydronic-distribution-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1979",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1979,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "在設計工況，三條從同一幫浦出發回到同一幫浦的完整閉式路徑分別需克服 33、42、39 kPa；均已包括共同管段損失。配合各路徑設計流量且未計選型裕度時，幫浦差壓至少支應多少？",
+    "options": [
+      "114 kPa",
+      "39 kPa",
+      "33 kPa",
+      "42 kPa"
+    ],
+    "answer": 3,
+    "solution": "較不利的完整路徑需要 42 kPa，決定此設計工況下的基礎選泵差壓；其他之所以不需要相加，是因水流不會沿三支路逐一流過。共同段已算在每條路徑裡，不應重複加一次。",
+    "explanation": "較不利的完整路徑需要 42 kPa，決定此設計工況下的基礎選泵差壓；其他之所以不需要相加，是因水流不會沿三支路逐一流過。共同段已算在每條路徑裡，不應重複加一次。",
+    "optionExplanations": [
+      "這把不同並聯回路誤當串聯，還重複計入共同段。",
+      "此值不足最不利路徑。",
+      "最低路徑不代表整體設計要求。",
+      "正確：取三個完整回路所需壓降的最大值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 技術章節：單循環泵分配系統與水力平衡",
+        "url": "https://www.caleffi.com/en-us/blog/3-single-circulator-distribution-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1980",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1980,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "遠端盤管所在雙管系統擬改逆回水，全線長度相近後仍測得流量偏低。該盤管前有細管、額外過濾器，且供水幹管各段輸送流量不同。合理診斷是？",
+    "options": [
+      "只要供回程總長一樣就是儀表故障",
+      "同長不等於同壓損，應按管徑、流量、局部配件及末端核對",
+      "提高盤管的設定風速即可恢復水力平衡",
+      "用圖面直線距離取代實際配管阻力"
+    ],
+    "answer": 1,
+    "solution": "管段壓降受直徑、流速、粗糙度與局部配件共同影響，並聯幹管又會因逐段分流而改變流量。逆回水讓路徑更接近，不能消除不同盤管與管件的阻力，應把問題支路逐項測量與計算。",
+    "explanation": "管段壓降受直徑、流速、粗糙度與局部配件共同影響，並聯幹管又會因逐段分流而改變流量。逆回水讓路徑更接近，不能消除不同盤管與管件的阻力，應把問題支路逐項測量與計算。",
+    "optionExplanations": [
+      "同長不足以證明儀表不準。",
+      "正確：應查完整路徑及末端實際阻力。",
+      "提高風量沒有直接消除水側阻力。",
+      "平面直線距離不能描述真實管路及配件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 原始技術手冊 idronics 8，兩管逆回水與平衡",
+        "url": "https://www.caleffi.com/sites/default/files/media/external-file/Idronics_8_NA_Hydronic%20balancing.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1981",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1981,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "試驗裝置兩支路接在同一對理想無損集配水器，模型為 Δp＝Kq²，K甲為乙的四倍。兩支路全開且總量 0.90 L/s，甲、乙流量各為多少？",
+    "options": [
+      "0.30、0.60 L/s",
+      "0.18、0.72 L/s",
+      "0.45、0.45 L/s",
+      "0.60、0.30 L/s"
+    ],
+    "answer": 0,
+    "solution": "兩支路共用等壓供回節點，所以 4Kq甲²＝Kq乙²，得到 q乙＝2q甲。總量是兩支路相加，因此 q甲＝0.90÷3＝0.30 L/s，q乙＝0.60 L/s；平方阻力不能照係數直接反比分流。",
+    "explanation": "兩支路共用等壓供回節點，所以 4Kq甲²＝Kq乙²，得到 q乙＝2q甲。總量是兩支路相加，因此 q甲＝0.90÷3＝0.30 L/s，q乙＝0.60 L/s；平方阻力不能照係數直接反比分流。",
+    "optionExplanations": [
+      "正確：同壓差且平方阻力使流量比為一比二。",
+      "把平方根關係錯當成直接反比。",
+      "流量若等分，甲壓損是乙的四倍，不滿足同壓差。",
+      "高阻力的甲不應分到更多流量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 原始技術手冊 idronics 8，兩管逆回水與平衡",
+        "url": "https://www.caleffi.com/sites/default/files/media/external-file/Idronics_8_NA_Hydronic%20balancing.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1982",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1982,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "兩台相同小型熱源以並聯接在很短、壓損可忽略的粗集配水器，等距支管同尺寸。是否一定要加第三根長回水管才能得近似均流？",
+    "options": [
+      "必須，因為近端設備永遠會吸走全部流量",
+      "必須，因為流量均等必須靠串聯完成",
+      "必須，因為短集配水器會將壓差擴大",
+      "不一定；共同節點近似等壓、支路阻力相近即可近似均流"
+    ],
+    "answer": 3,
+    "solution": "若集配水器的壓降遠小於支路自身壓降，兩台設備看到的壓差已相近；設備與支管又是對稱配置，流量可自然接近。第三根管是某些逆回水佈局的回程代價，在這組條件下沒有必然必要。",
+    "explanation": "若集配水器的壓降遠小於支路自身壓降，兩台設備看到的壓差已相近；設備與支管又是對稱配置，流量可自然接近。第三根管是某些逆回水佈局的回程代價，在這組條件下沒有必然必要。",
+    "optionExplanations": [
+      "低損失短幹管能顯著縮小近、遠端的差異。",
+      "串聯不是兩個各自有流量的並聯出入口。",
+      "粗且短的幹管恰是為降低幹管壓損。",
+      "正確：近似共同節點與對稱支路已具均流條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 原始技術手冊 idronics 8，兩管逆回水與平衡",
+        "url": "https://www.caleffi.com/sites/default/files/media/external-file/Idronics_8_NA_Hydronic%20balancing.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1983",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1983,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "設計幹管由近至遠依序供給 0.70、0.30、0.40 L/s 三個並聯區域。若全部達設計流量，最靠近機房的一區取水後、第二區取水前的供水段流量是多少？",
+    "options": [
+      "1.40 L/s",
+      "0.40 L/s",
+      "0.70 L/s",
+      "0.30 L/s"
+    ],
+    "answer": 2,
+    "solution": "該管段已不承載第一區的 0.70 L/s，但仍須送給第二及第三區，所以流量為 0.30＋0.40＝0.70 L/s。尺寸與壓損應按該段實際承擔的流量處理，而不能沿整條幹管都套進水的總量。",
+    "explanation": "該管段已不承載第一區的 0.70 L/s，但仍須送給第二及第三區，所以流量為 0.30＋0.40＝0.70 L/s。尺寸與壓損應按該段實際承擔的流量處理，而不能沿整條幹管都套進水的總量。",
+    "optionExplanations": [
+      "這是第一區取水之前進幹管的總流。",
+      "這是第二區也取水後才剩下的量。",
+      "正確：第二和第三區的設計流量總和。",
+      "只包括第二區，遺漏第三區。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 技術章節：單循環泵分配系統與水力平衡",
+        "url": "https://www.caleffi.com/en-us/blog/3-single-circulator-distribution-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1984",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1984,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "逆回水的長廊吊頂已排滿，設計者擬把回水總幹管所有管段都用末端支管直徑，理由是路程已經等長。圖說檢查應優先指出什麼？",
+    "options": [
+      "等長僅能保證採相同材料",
+      "所有回水段均應按最大盤管的單一流量核算",
+      "依各段接入支路後的累計流量核算管徑與壓損，不能用最末端支管一律代替",
+      "供水幹管管徑若足夠，回水管徑便不影響分配"
+    ],
+    "answer": 2,
+    "solution": "回水沿流向陸續匯入各區水量，近泵的匯流段可能需要承擔總流，不只是單一盤管。用小支管直徑全程套用容易造成高流速及壓降，也使同程預期的阻力分配無法成立。",
+    "explanation": "回水沿流向陸續匯入各區水量，近泵的匯流段可能需要承擔總流，不只是單一盤管。用小支管直徑全程套用容易造成高流速及壓降，也使同程預期的阻力分配無法成立。",
+    "optionExplanations": [
+      "等長不決定選材，也不是主要檢核點。",
+      "匯集段可能同時承擔多個末端流量。",
+      "正確：流量依段累加，回水管應分段選徑。",
+      "完整循環路徑同時受供、回兩側阻力影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 原始技術手冊 idronics 8，兩管逆回水與平衡",
+        "url": "https://www.caleffi.com/sites/default/files/media/external-file/Idronics_8_NA_Hydronic%20balancing.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1985",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1985,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "長廊各末端原採直回水。變更案要求逆回水，但回程方向的走廊末端被防火區劃截斷，管道不能直接繞回機房；兩案均需個別平衡。如何比較？",
+    "options": [
+      "同一平面距離就是相同造價，略過回程",
+      "一定選逆回水，無論是否有路徑",
+      "比對新增長回水幹線、空間及保溫代價，與直回水分支調校成本",
+      "讓遠端供水管兼作回水管以免增加穿越"
+    ],
+    "answer": 2,
+    "solution": "逆回水若不能利用建築環狀路徑，可能需要增設一根長回程管，增加吊架、空間、保溫與施工界面。若末端種類不同仍要做平衡，逆回水並不必然節省整體成本，應比較兩案完整路線。",
+    "explanation": "逆回水若不能利用建築環狀路徑，可能需要增設一根長回程管，增加吊架、空間、保溫與施工界面。若末端種類不同仍要做平衡，逆回水並不必然節省整體成本，應比較兩案完整路線。",
+    "optionExplanations": [
+      "實際管線長度與施工障礙不只取決於兩點距離。",
+      "路徑不可施工是有意義的設計條件。",
+      "正確：須把新增管線的工程代價與調校效益一起比較。",
+      "共用一根幹管不能直接維持正常同時供回流。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 原始技術手冊 idronics 8，兩管逆回水與平衡",
+        "url": "https://www.caleffi.com/sites/default/files/media/external-file/Idronics_8_NA_Hydronic%20balancing.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1986",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1986,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "閉式雙管系統設計最不利支路，題定盤管、支管、幹管各壓損 19、11、13 kPa，且調整元件規定另需 8 kPa。忽略裕度，這條完整回路所需差壓為何？",
+    "options": [
+      "43 kPa",
+      "51 kPa",
+      "32 kPa",
+      "24 kPa"
+    ],
+    "answer": 1,
+    "solution": "盤管、支管、幹管和調整元件是同一條路徑上依序流過的阻力，故直接相加得 19＋11＋13＋8＝51 kPa。這不同於把多條並聯末端的完整路徑相加，題中也明說 8 kPa 未含於其餘三項。",
+    "explanation": "盤管、支管、幹管和調整元件是同一條路徑上依序流過的阻力，故直接相加得 19＋11＋13＋8＝51 kPa。這不同於把多條並聯末端的完整路徑相加，題中也明說 8 kPa 未含於其餘三項。",
+    "optionExplanations": [
+      "只加前三項，少算元件所需差壓。",
+      "正確：完整回路串聯阻力合計 51 kPa。",
+      "把部分壓損不當省略。",
+      "不包含主要盤管與一路走過的各段。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 技術章節：單循環泵分配系統與水力平衡",
+        "url": "https://www.caleffi.com/en-us/blog/3-single-circulator-distribution-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1987",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1987,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "逆回水改造後，機房圖說把上一個設計的定流量量測紀錄直接納入交付；管段、配件及終端配置都有更改。如何編製新的測試紀錄？",
+    "options": [
+      "保留舊讀值，僅改圖名",
+      "僅拍照證明管路排列正確",
+      "待幫浦停機後量各支路當作全開測試",
+      "說明設計工況，重新量各支路並記錄閥位與量測條件"
+    ],
+    "answer": 3,
+    "solution": "實測結果只適用其量測時的管路阻力、末端組合、幫浦控制和閥位。改造已改變這些條件，應在可重現的指定工況取得全新流量資料；圖形呈現逆回水也不能替代調試驗收。",
+    "explanation": "實測結果只適用其量測時的管路阻力、末端組合、幫浦控制和閥位。改造已改變這些條件，應在可重現的指定工況取得全新流量資料；圖形呈現逆回水也不能替代調試驗收。",
+    "optionExplanations": [
+      "改名不會讓舊數據對應新的物理系統。",
+      "照片看不到各支路設計流量是否到位。",
+      "停泵的流量沒有全開調試的代表性。",
+      "正確：重新量測並可追溯工況。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 原始技術手冊 idronics 8，兩管逆回水與平衡",
+        "url": "https://www.caleffi.com/sites/default/files/media/external-file/Idronics_8_NA_Hydronic%20balancing.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1988",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1988,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "一條逆回水系統跑設計流量的幹管截面，題設從內徑 40 mm 改為 50 mm，該段體積流量不變。新舊平均速度比是多少？",
+    "options": [
+      "1.56",
+      "1.25",
+      "0.80",
+      "0.64"
+    ],
+    "answer": 3,
+    "solution": "穩定流量下，平均速度等於流量除以有效截面積，圓管面積和內徑平方成正比；兩直徑比 40÷50＝0.80，平方為 0.64。這是該題固定流量的速度比，不代表改管後整網流量必然不變。",
+    "explanation": "穩定流量下，平均速度等於流量除以有效截面積，圓管面積和內徑平方成正比；兩直徑比 40÷50＝0.80，平方為 0.64。這是該題固定流量的速度比，不代表改管後整網流量必然不變。",
+    "optionExplanations": [
+      "這是截面面積新比舊，不是速度新比舊。",
+      "直徑放大比不等於速度比。",
+      "只取直徑反比，漏掉面積的平方。",
+      "正確：固定流量下速度按截面積比的倒數變化。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 技術章節：單循環泵分配系統與水力平衡",
+        "url": "https://www.caleffi.com/en-us/blog/3-single-circulator-distribution-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1989",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1989,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "同一末端試運轉的差壓讀值從 26 升至 34 kPa，泵頻率與室內設定維持不變，但當下有多間房的二通閥已關閉。要和之前的全開平衡紀錄比較，何者較可靠？",
+    "options": [
+      "還原同一末端開閉狀態及控制條件再比，不把不同網路工況的數值歸咎於改管",
+      "只要泵頻率不變，管網組合不同也可直接相減判為阻塞",
+      "用各房間溫度的平均值取代水側工況",
+      "把 8 kPa 差值直接認定成末端熱量差"
+    ],
+    "answer": 0,
+    "solution": "數個並聯路徑關閉後，即使泵頻率固定，系統曲線與管段分流仍可能改變。本次局部差壓和先前全開值並非同工況；應記錄各分支閥位與控制條件，或先還原全開再作對照診斷。",
+    "explanation": "數個並聯路徑關閉後，即使泵頻率固定，系統曲線與管段分流仍可能改變。本次局部差壓和先前全開值並非同工況；應記錄各分支閥位與控制條件，或先還原全開再作對照診斷。",
+    "optionExplanations": [
+      "正確：控制泵頻率不足以使兩次量測可直接比較。",
+      "末端開閉不同會改變阻力與各段流量。",
+      "房溫不能替代分配系統狀態資訊。",
+      "壓差是水力物理量，不能直接換算盤管熱量差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 技術章節：單循環泵分配系統與水力平衡",
+        "url": "https://www.caleffi.com/en-us/blog/3-single-circulator-distribution-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1990",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1990,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "同回次序配管在機房安裝兩個候選水泵。設計工況需要 1.2 L/s、36 kPa；泵甲於 1.2 L/s 提供 31 kPa 但關閉揚程 60 kPa，泵乙於 1.2 L/s 提供 40 kPa。只評估這一設計點的基本能力，何者合理？",
+    "options": [
+      "甲，因關閉時 60 kPa 最高",
+      "兩者皆可，不必看指定流量差壓",
+      "乙，因指定流量處可提供所需差壓",
+      "兩者皆不可，因流量數值小於 36"
+    ],
+    "answer": 2,
+    "solution": "設備選型應查看需求流量所在的差壓，而不能以水流為零時的最大差壓取代。甲在 1.2 L/s 時只有 31 kPa，少於 36；乙在同一流量時為 40 kPa，能支應此點，仍須後續核對控制、效率和實際運轉。",
+    "explanation": "設備選型應查看需求流量所在的差壓，而不能以水流為零時的最大差壓取代。甲在 1.2 L/s 時只有 31 kPa，少於 36；乙在同一流量時為 40 kPa，能支應此點，仍須後續核對控制、效率和實際運轉。",
+    "optionExplanations": [
+      "關閉點差壓不代表能同時有流量。",
+      "甲在指定流量處差壓不夠。",
+      "正確：乙的曲線在設計流量時滿足基本差壓。",
+      "L/s 和 kPa 是不同維度，不能以數字大小相互比較。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 技術章節：單循環泵分配系統與水力平衡",
+        "url": "https://www.caleffi.com/en-us/blog/3-single-circulator-distribution-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1991",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1991,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "一個閉式回路的供水和回水都是水，置於樓高差 18 m 的建物，忽略溫差造成的密度差。量得流動損失 42 kPa。循環泵的差壓設計為何不直接加一次 18 m 的靜水頭？",
+    "options": [
+      "因為樓高不影響任何水路，因此設備耐壓也不用核對",
+      "因供水上升與同密度回水下降的重力位能變化在閉式循環抵銷；靜壓仍要另核對",
+      "因為流體在水平方向才會有摩擦",
+      "因為高差只在逆回水配置抵銷"
+    ],
+    "answer": 1,
+    "solution": "閉合路徑繞回相同高程，在題定等密度下重力位能的升降抵銷，所以循環泵的差壓需克服運動中的損失而非每圈單獨抬高全棟。系統充水靜壓與設備額定耐壓仍與樓層高度相關。",
+    "explanation": "閉合路徑繞回相同高程，在題定等密度下重力位能的升降抵銷，所以循環泵的差壓需克服運動中的損失而非每圈單獨抬高全棟。系統充水靜壓與設備額定耐壓仍與樓層高度相關。",
+    "optionExplanations": [
+      "將循環差壓與靜態壓力混為一談。",
+      "正確：閉式循環的淨高差為零，設備靜壓另檢核。",
+      "垂直管有流動也有壓損。",
+      "抵銷源於閉合路徑與密度假設，非配管回次。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 原始技術手冊 idronics 8，兩管逆回水與平衡",
+        "url": "https://www.caleffi.com/sites/default/files/media/external-file/Idronics_8_NA_Hydronic%20balancing.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1992",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1992,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "有一個受保護主回路，接出兩條並聯末端支線；業主要求任何一台末端可維修且不切斷另一台流路。由直回水改逆回水後，維護性最直接取決於哪個細節？",
+    "options": [
+      "兩末端的回水管必須共用同一個只能全關的閥",
+      "各末端能在供回兩端獨立隔離，並保留幹管對另一支路的通路",
+      "第一台末端移除時由旁邊第二台設備的盤管直接跨接",
+      "依室內溫控器斷電就視為水路已正確隔離"
+    ],
+    "answer": 1,
+    "solution": "直回或逆回主要決定幹管的通過順序，不等於維修隔離。某支線的供回兩端能各別關閉、洩壓並按設備程序維護，且用於隔離的閥不阻斷另一支路所需幹管，才能滿足局部不停機的要求。",
+    "explanation": "直回或逆回主要決定幹管的通過順序，不等於維修隔離。某支線的供回兩端能各別關閉、洩壓並按設備程序維護，且用於隔離的閥不阻斷另一支路所需幹管，才能滿足局部不停機的要求。",
+    "optionExplanations": [
+      "共用全關閥會讓兩端一起失去回水。",
+      "正確：須隔離受修支線而非阻斷另一支線的幹管。",
+      "拆除時不宜改變另一設備盤管的設計接管。",
+      "切斷電氣控制不能獨立阻止水側受壓。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 技術章節：水系統分配接法",
+        "url": "https://www.caleffi.com/en-us/blog/9-hydronic-distribution-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1993",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1993,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "兩台相同盤管各量有供回水溫差，甲 4 K、乙 6 K，技師想僅憑此判斷乙一定比甲搬運更多熱量。兩台是逆回水並聯，但尚未查實各自流量。以下何者適當？",
+    "options": [
+      "已足以比較，因逆回水保證所有實際流量一致",
+      "乙一定搬得更多，不必測水量",
+      "應同時查各支路質量流量，按流量與溫差乘積比較",
+      "直接以幹管長度比代替質量流量比"
+    ],
+    "answer": 2,
+    "solution": "水側換熱功率取決於質量流量、比熱與供回水溫差。兩條幹管形狀接近不會自動保證實際盤管水量一樣，因此只有溫差資訊不能確定搬運較多熱量的是哪支，須取得同工況的支路流量。",
+    "explanation": "水側換熱功率取決於質量流量、比熱與供回水溫差。兩條幹管形狀接近不會自動保證實際盤管水量一樣，因此只有溫差資訊不能確定搬運較多熱量的是哪支，須取得同工況的支路流量。",
+    "optionExplanations": [
+      "逆回水只是讓兩路條件可更接近，並非量測替代品。",
+      "較大的溫差配上更小的流量，換熱量仍可能較低。",
+      "正確：同介質下比較質量流量與溫差的乘積。",
+      "幹管長度不代表支路實際質量流量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 原始技術手冊 idronics 8，兩管逆回水與平衡",
+        "url": "https://www.caleffi.com/sites/default/files/media/external-file/Idronics_8_NA_Hydronic%20balancing.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1994",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1994,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "冷卻盤管支路已正確接到供回水幹管。某回路遠端變更新增多處彎頭，施工圖維持原管徑與實際直管長度。壓損表是否可維持不變？",
+    "options": [
+      "可以，因彎頭不產生局部損失",
+      "可以，因直管長不變等同總阻力不變",
+      "不宜，應在預定流量下把新增局部阻力納入，重查最不利回路",
+      "不宜，但只能把全系統所有彎頭壓損都放在最近支路"
+    ],
+    "answer": 2,
+    "solution": "局部方向改變造成額外紊流和耗散，可用相應損失係數或等效長度列入經過它的回路。即使直管長及管徑沒變，完整路徑仍可能提高壓損而成為新的控制路徑，需修正計算表。",
+    "explanation": "局部方向改變造成額外紊流和耗散，可用相應損失係數或等效長度列入經過它的回路。即使直管長及管徑沒變，完整路徑仍可能提高壓損而成為新的控制路徑，需修正計算表。",
+    "optionExplanations": [
+      "彎頭會形成局部能量損失。",
+      "直線長不變不代表總等效阻力未變。",
+      "正確：重算經過新增彎頭的完整路徑。",
+      "損失應算在實際經過配件的路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 技術章節：單循環泵分配系統與水力平衡",
+        "url": "https://www.caleffi.com/en-us/blog/3-single-circulator-distribution-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1995",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1995,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統供回水配置",
+    "question": "同一回路題定阻力模型 Δp＝Kq² 且 K 不變，盤管清洗前後調試正在比較流量影響；在未更動任何元件的簡化試驗，將流量自 0.30 L/s 調成 0.45 L/s，原差壓 16 kPa，何者符合模型？",
+    "options": [
+      "24 kPa",
+      "36 kPa",
+      "16 kPa",
+      "10.7 kPa"
+    ],
+    "answer": 1,
+    "solution": "同一阻力模型、同一元件狀態下，流量由原值變成 1.5 倍，差壓按平方增加至 2.25 倍。以 16×2.25 得 36 kPa。這只描述固定阻力的兩個試驗點，不代表清洗造成的實際差壓改變。",
+    "explanation": "同一阻力模型、同一元件狀態下，流量由原值變成 1.5 倍，差壓按平方增加至 2.25 倍。以 16×2.25 得 36 kPa。這只描述固定阻力的兩個試驗點，不代表清洗造成的實際差壓改變。",
+    "optionExplanations": [
+      "按流量的一次比直接倍乘不符合平方模型。",
+      "正確：用新舊流量比平方乘原差壓。",
+      "固定的是阻力係數而不是壓損。",
+      "流量增加時固定阻力的壓差應增加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 原始技術手冊 idronics 8，兩管逆回水與平衡",
+        "url": "https://www.caleffi.com/sites/default/files/media/external-file/Idronics_8_NA_Hydronic%20balancing.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2342",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2342,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "一筆非都市土地尚未依法編定用地類別，且不符依林業用地申請的特殊例外。申請普通農業設施前應先完成什麼？",
+    "options": [
+      "補註使用地類別",
+      "申請農用證明代替補註",
+      "取得農舍建造執照",
+      "只備農業經營計畫"
+    ],
+    "answer": 0,
+    "solution": "依第2條，尚未依法編定用地類別的土地雖可能在辦法涵蓋的農業用地範圍內，但通常須先補註使用地類別才可提出申請。土地在範圍內與個案具備申請條件是兩回事。",
+    "explanation": "依第2條，尚未依法編定用地類別的土地雖可能在辦法涵蓋的農業用地範圍內，但通常須先補註使用地類別才可提出申請。土地在範圍內與個案具備申請條件是兩回事。",
+    "optionExplanations": [
+      "正確：補註是題示土地的一般前置要求",
+      "農用證明與地籍用地類別各有目的",
+      "興建農舍不是普通農業設施申請前提",
+      "計畫不能補足用地類別"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 2 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2343",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2343,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "都市計畫農業區一案，申請人能申請網路電子謄本。檢附文件時，對地籍資料和都市計畫分區證明的處理何者正確？",
+    "options": [
+      "分區證明可改由農機照片取代",
+      "指定地籍謄本可免附，仍須附都市計畫土地使用分區證明",
+      "兩類文件都免附",
+      "只免分區證明，地籍謄本仍要附"
+    ],
+    "answer": 1,
+    "solution": "第4條第三款的網路電子謄本例外，放寬的是土地登記及地籍圖謄本的檢附要求。基地位於都市土地，另外檢附分區證明的義務仍然存在，以便審認都市土地使用分區。",
+    "explanation": "第4條第三款的網路電子謄本例外，放寬的是土地登記及地籍圖謄本的檢附要求。基地位於都市土地，另外檢附分區證明的義務仍然存在，以便審認都市土地使用分區。",
+    "optionExplanations": [
+      "農機照片不能證明基地分區",
+      "正確：例外和額外文件要求分別判斷",
+      "電子謄本例外未涵蓋分區證明",
+      "把例外的適用客體對調"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 4 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2344",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2344,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "某農作產銷設施不是畜牧設施。圖面其他資訊齊全，下列哪一比例尺符合申請配置圖的比例要求？",
+    "options": [
+      "1:1,000",
+      "1:1,200",
+      "1:400",
+      "1:600"
+    ],
+    "answer": 2,
+    "solution": "第4條第四款對一般設施配置圖要求至少達一比五百。比例數值是分數，同一實際尺寸在一比四百圖上會畫得更大，因此符合要求；畜牧設施另有一比一千二百標準。",
+    "explanation": "第4條第四款對一般設施配置圖要求至少達一比五百。比例數值是分數，同一實際尺寸在一比四百圖上會畫得更大，因此符合要求；畜牧設施另有一比一千二百標準。",
+    "optionExplanations": [
+      "1/1,000在本類設施不足",
+      "畜牧特例不得移用至農作產銷案",
+      "正確：分數1/400比1/500大",
+      "1/600比最低比例小"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 4 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2345",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2345,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "甲向乙租用一筆農地，計畫在乙所有土地上申請農機具設施，其他申請文件完備。土地使用同意書可否因甲是唯一申請人而免附？",
+    "options": [
+      "可，只要申請書列一個人",
+      "可，只要經營計畫經過簽章",
+      "不可，這類容許使用完全不接受非地主申請",
+      "不可，免附條件是土地由申請人單獨所有"
+    ],
+    "answer": 3,
+    "solution": "第4條第五款要求附土地使用同意書，免附看的是土地是否由申請人單獨所有，不是申請人數。甲雖獨自提出申請，但土地為乙所有，不能據此比照單獨所有的例外。",
+    "explanation": "第4條第五款要求附土地使用同意書，免附看的是土地是否由申請人單獨所有，不是申請人數。甲雖獨自提出申請，但土地為乙所有，不能據此比照單獨所有的例外。",
+    "optionExplanations": [
+      "申請人只有一人不等於土地單獨所有",
+      "計畫簽章不代替土地同意",
+      "規定容許以土地使用同意書處理非單獨所有情形",
+      "正確：正確辨別所有權與申請人數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 4 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2346",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2346,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "農機具設施新案沒有妨礙道路，但申請人經營的另一農業設施閒置未利用。就本案是否可因此拒絕，何者正確？",
+    "options": [
+      "另一農業設施確有閒置情形，也是第6條的不予同意事由",
+      "新案選址沒有問題就一定同意",
+      "須閒置正是新案坐落的地號才可能拒絕",
+      "須先證明影響全縣產量才可拒絕"
+    ],
+    "answer": 0,
+    "solution": "第6條第一項第四款把申請人經營的其他農業用地或設施閒置未利用納入審查，並不把範圍限定在申請設施的地號。新案未妨礙道路，不能排除一項獨立的不予同意事由。",
+    "explanation": "第6條第一項第四款把申請人經營的其他農業用地或設施閒置未利用納入審查，並不把範圍限定在申請設施的地號。新案未妨礙道路，不能排除一項獨立的不予同意事由。",
+    "optionExplanations": [
+      "正確：其他由同一人經營的設施也在明定範圍",
+      "道路是另外一項審查條件",
+      "第四款並未限定同地號",
+      "不必以全縣產量影響證立這項事由"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 6 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2347",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2347,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "同一申請基地的農業用地為2,000平方公尺，已有農舍100平方公尺及農業生產所需水土保持設施50平方公尺，擬新增符合一般40%規則的農業設施700平方公尺，無例外。僅問面積何者正確？",
+    "options": [
+      "合計850平方公尺，但未超過900平方公尺上限",
+      "合計850平方公尺，超出上限50平方公尺",
+      "只計農業設施700平方公尺，尚可增100平方公尺",
+      "合計800平方公尺，恰達上限"
+    ],
+    "answer": 1,
+    "solution": "第7條要求農業設施與該地上的農舍及農業生產所需水土保持設施一併計算。合計700＋100＋50＝850平方公尺，基地面積乘40%為800平方公尺，兩者相減超出50平方公尺。",
+    "explanation": "第7條要求農業設施與該地上的農舍及農業生產所需水土保持設施一併計算。合計700＋100＋50＝850平方公尺，基地面積乘40%為800平方公尺，兩者相減超出50平方公尺。",
+    "optionExplanations": [
+      "900不是2,000的40%",
+      "正確：三類面積都計入並正確比較",
+      "僅計新案會漏掉兩種既有設施",
+      "誤漏50平方公尺水保設施"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 7 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2348",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2348,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "普通農業設施未另訂專屬興建高度，且無專案核定例外。設計高度14.1公尺，依第8條如何判斷？",
+    "options": [
+      "因未訂專屬高度而不受限制",
+      "須超過15公尺才有違反",
+      "超過一般14公尺上限",
+      "可四捨五入成14公尺而通過"
+    ],
+    "answer": 2,
+    "solution": "第8條先按各類設施的既有規定管制，對沒有單獨訂出高度基準者另設14公尺的通用上限。實際設計14.1公尺已超出0.1公尺，不能把沒有特別規定等同於沒有限制。",
+    "explanation": "第8條先按各類設施的既有規定管制，對沒有單獨訂出高度基準者另設14公尺的通用上限。實際設計14.1公尺已超出0.1公尺，不能把沒有特別規定等同於沒有限制。",
+    "optionExplanations": [
+      "未訂專屬值時正適用通用值",
+      "15公尺不是本條上限",
+      "正確：通用上限即適用在題示情形",
+      "條文沒有容許以整數進位檢核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 8 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2349",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2349,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "題設同一項目的農業設施專屬面積上限為360平方公尺，原已有240平方公尺，同筆地新增130平方公尺；雖然其他農業設施合計仍低於整體用地上限，能否通過此同項目面積檢核？",
+    "options": [
+      "能，只看新增130平方公尺",
+      "能，整體用地總量優先取代同項上限",
+      "能，拆為兩張配置圖就能各自計算",
+      "不能，原有與新增合計370平方公尺"
+    ],
+    "answer": 3,
+    "solution": "第11條對同筆已申請興建農業設施的土地，要求相同項目把既有及新增面積加總，不能僅比較新增部分。240＋130＝370平方公尺，超過題設同項目上限10平方公尺。",
+    "explanation": "第11條對同筆已申請興建農業設施的土地，要求相同項目把既有及新增面積加總，不能僅比較新增部分。240＋130＝370平方公尺，超過題設同項目上限10平方公尺。",
+    "optionExplanations": [
+      "只看新增會漏掉已存在面積",
+      "兩個層次的面積限制須分別符合",
+      "分圖不改變同項目合計要求",
+      "正確：合計值才是本題檢核對象"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 11 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2350",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2350,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "農作產銷設施經營計畫只列出設施用途、地號、面積及生產預估，申請人稱工務圖上看得到管線，所以計畫不用交代用水。就第12條列舉事項何者正確？",
+    "options": [
+      "計畫仍須交代引用水來源和廢、污水處理",
+      "只需註明有屋頂排水",
+      "只有員工超過十人才須交代",
+      "畫出水管即可替代水來源說明"
+    ],
+    "answer": 0,
+    "solution": "第12條列明經營計畫應說明引用水來源及廢、污水如何處理，這是不同於圖上標註管線的內容。即使施工圖可以辨識管線走向，仍無從直接判斷用水從何取得及排水如何處置。",
+    "explanation": "第12條列明經營計畫應說明引用水來源及廢、污水如何處理，這是不同於圖上標註管線的內容。即使施工圖可以辨識管線走向，仍無從直接判斷用水從何取得及排水如何處置。",
+    "optionExplanations": [
+      "正確：完整提出條文要求的兩項內容",
+      "屋頂雨水不等同用水來源及廢污水方案",
+      "條文未設十人門檻",
+      "管線圖未證明水源或處理方法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 12 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2351",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2351,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "同一組規劃有一座農產包裝與預冷作業場，功能不是直接種植或放農機。依第13條分類，何者最適當？",
+    "options": [
+      "農田灌溉排水設施",
+      "農產運銷加工設施",
+      "農機具設施",
+      "農業生產設施"
+    ],
+    "answer": 1,
+    "solution": "第13條第一項第三款的分類以設備和空間實際功能判斷，包裝與冷藏相關作業屬於農產運銷加工範疇。不能因為作業場靠近田區或使用機械，就改列為直接生產或農機存放。",
+    "explanation": "第13條第一項第三款的分類以設備和空間實際功能判斷，包裝與冷藏相關作業屬於農產運銷加工範疇。不能因為作業場靠近田區或使用機械，就改列為直接生產或農機存放。",
+    "optionExplanations": [
+      "未以灌溉排水工作為主",
+      "正確：包裝與冷藏均落在該類功能",
+      "農機具設施以存放設備為主",
+      "不是直接提供農業生產的空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 13 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2352",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2352,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "農產集貨作業規劃的興建面積原列460平方公尺，其中100平方公尺純為依實際需求配置的車輛迴轉空間；其餘均應計入。僅依第13條第三項，興建面積應列多少？",
+    "options": [
+      "100平方公尺",
+      "230平方公尺",
+      "360平方公尺",
+      "460平方公尺"
+    ],
+    "answer": 2,
+    "solution": "農產集貨屬第一項第三款的農產運銷加工設施，列在第三項適用的設施類別中。純供車輛迴轉的100平方公尺可排除，460減100等於360；這不是所有戶外空間的通則。",
+    "explanation": "農產集貨屬第一項第三款的農產運銷加工設施，列在第三項適用的設施類別中。純供車輛迴轉的100平方公尺可排除，460減100等於360；這不是所有戶外空間的通則。",
+    "optionExplanations": [
+      "100是排除面積而非餘額",
+      "條文沒有以一半計入的做法",
+      "正確：將本條明定排除的部分扣除",
+      "漏掉車輛迴轉空間不列計規則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 13 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2353",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2353,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "某類農作產銷設施依法申請突破附表一一般條件，業者符合第14條第一項產銷實績、政策配合條件且已送市府初審。誰辦理複審？",
+    "options": [
+      "市府原初審單位自行核定",
+      "鄉鎮市區公所",
+      "地方地政事務所",
+      "中央主管機關"
+    ],
+    "answer": 3,
+    "solution": "第14條的專案審查把地方初審和中央複審分開。地方主管機關初審完成後應轉陳中央主管機關複審；不是只要符合政策或實績條件，地方就可以自行免除附表一的要求。",
+    "explanation": "第14條的專案審查把地方初審和中央複審分開。地方主管機關初審完成後應轉陳中央主管機關複審；不是只要符合政策或實績條件，地方就可以自行免除附表一的要求。",
+    "optionExplanations": [
+      "初審不等於中央專案核准",
+      "無法取代中央權限",
+      "地政案件權限與這項農業複審不同",
+      "正確：符合法定複審分工"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 14 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2354",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2354,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "依規定取得許可的林業設施，已停止作為森林經營管理使用。僅衡量第17條要求，哪個退場方案符合？",
+    "options": [
+      "恢復原來的造林植生使用",
+      "轉作一般露營接待用途",
+      "空置並持續保留原許可即可",
+      "改設私人住宅以維持土地利用"
+    ],
+    "answer": 0,
+    "solution": "第17條明定林業設施停止供森林經營管理時，應恢復作原來造林植生使用。判斷的關鍵是原核准的經營管理使用已終止，並非原有建物是否還有人管理或有沒有其他利用需求。",
+    "explanation": "第17條明定林業設施停止供森林經營管理時，應恢復作原來造林植生使用。判斷的關鍵是原核准的經營管理使用已終止，並非原有建物是否還有人管理或有沒有其他利用需求。",
+    "optionExplanations": [
+      "正確：符合停止經營後的法定土地使用方向",
+      "新用途不是恢復原來植生",
+      "單純保留空置設施不足",
+      "私人住宅不是原來造林植生使用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 17 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2355",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2355,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "一處自然保留區需要設置服務該區的解說與管理空間，沒有動物收容、救護用途。依第19條最接近哪一類？",
+    "options": [
+      "農產運銷加工設施",
+      "自然保護區域管理設施",
+      "野生動物保育設施",
+      "農事操作及管理設施"
+    ],
+    "answer": 1,
+    "solution": "第19條區分野生動物保育與保護區域管理。此空間以自然保留區的解說和區域管理為目的，應從後者判斷，而不是因基地有野生動物，就把所有設施分類為動物保育設施。",
+    "explanation": "第19條區分野生動物保育與保護區域管理。此空間以自然保留區的解說和區域管理為目的，應從後者判斷，而不是因基地有野生動物，就把所有設施分類為動物保育設施。",
+    "optionExplanations": [
+      "無農產包裝、加工或運銷活動",
+      "正確：解說及區域管理都落在第二款",
+      "本案沒有題示的動物保存救護主功能",
+      "農事操作服務農業經營，不服務保留區管理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 19 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2356",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2356,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "山坡地設置農業設施一案，依法須擬水土保持計畫，並確定將申請雜項執照。題目只問水保送審獲准的辦理時點，何者正確？",
+    "options": [
+      "等完工檢查時再補核可",
+      "容許使用同意書能代替水保核可",
+      "申請雜項執照前須送審核可，不可等實際開挖後",
+      "先申請雜項執照，開挖前再取得核可即可"
+    ],
+    "answer": 2,
+    "solution": "第31條以申請雜項執照或實際開挖作為前置管制時點。題設案件會申請雜項執照，所以不能把送審核可往後推，只在開挖前完成；農業容許與水保審查是兩個程序。",
+    "explanation": "第31條以申請雜項執照或實際開挖作為前置管制時點。題設案件會申請雜項執照，所以不能把送審核可往後推，只在開挖前完成；農業容許與水保審查是兩個程序。",
+    "optionExplanations": [
+      "完工時送審並非前置審查",
+      "農業主管機關同意不是水保核可的替代文件",
+      "正確：符合申請雜照前的順序且不得先開挖",
+      "把已存在的較早時點略去"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 31 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2357",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2357,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "甲取得普通農業設施容許使用同意，依法免申請建築執照，不是綠能設施。辦理完成後，何者符合第32條第一項？",
+    "options": [
+      "一年內只須完成結構，無須報檢",
+      "六個月內申請建築執照，取代完工報檢",
+      "免建照即無期限及完工檢查",
+      "一年內完成興建使用並報原核定機關辦完工檢查"
+    ],
+    "answer": 3,
+    "solution": "第32條另外要求一般免建照的農業設施在一年內完成興建使用，並向原核定機關申報完工檢查。免除的是另行取得建築執照的程序，不能推論同樣免除農業主管端的追蹤。",
+    "explanation": "第32條另外要求一般免建照的農業設施在一年內完成興建使用，並向原核定機關申報完工檢查。免除的是另行取得建築執照的程序，不能推論同樣免除農業主管端的追蹤。",
+    "optionExplanations": [
+      "漏掉使用及報檢要求",
+      "題設已確認免建照",
+      "把建築執照與農業完工檢查混為一談",
+      "正確：同時滿足完成興建使用期限與報檢"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 32 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2358",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2358,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "新取得許可的普通農業設施依法須申請建照，原機關已同意一次展延四個月。起造人仍未能如期送建照，問能否依第32條再取得第二次展延？",
+    "options": [
+      "不能，建照申請的展延以一次為限",
+      "可以，因首次只用四個月尚餘兩個月",
+      "可以，因申請人已向原機關提出第一次",
+      "可以，改向建築主管機關提出第二次即可"
+    ],
+    "answer": 0,
+    "solution": "第32條第四項規定原本應在六個月內提出建照申請，經敘明理由得向原申請機關申請展延。六個月是一次展延的長度上限，另有一次的次數限制，並不是可分批使用的額度。",
+    "explanation": "第32條第四項規定原本應在六個月內提出建照申請，經敘明理由得向原申請機關申請展延。六個月是一次展延的長度上限，另有一次的次數限制，並不是可分批使用的額度。",
+    "optionExplanations": [
+      "正確：即使首次未達期限上限也不能二次展延",
+      "把期間上限誤作分次分配額度",
+      "第一次成功不改變法定上限",
+      "更換申請對象不解除次數規定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 32 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2359",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2359,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "農產集貨建築依法需申請建照，承造人按圖完成後送使用執照審查。為比對原核定的農業經營計畫，建築主管機關應如何辦理？",
+    "options": [
+      "因已取得建照而不需再核對農業計畫",
+      "通知地方農業主管機關會審是否按原計畫興建",
+      "以消防設備檢查結果取代經營計畫會審",
+      "直接交中央農業主管機關單獨發照"
+    ],
+    "answer": 1,
+    "solution": "第32條第六項將核對時點放在發給使用執照的審查階段，由地方建築主管機關通知地方農業主管機關會審。這一關所核對的是建成情形是否符合原核定的經營計畫。",
+    "explanation": "第32條第六項將核對時點放在發給使用執照的審查階段，由地方建築主管機關通知地方農業主管機關會審。這一關所核對的是建成情形是否符合原核定的經營計畫。",
+    "optionExplanations": [
+      "建照核發不會取代後續會審",
+      "正確：機關分工、時點及會審標的都正確",
+      "消防檢查不能證明經營計畫實現",
+      "沒有改由中央單獨發使用執照"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 32 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2360",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2360,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "一座依法領有建築執照的農機具設施因情節重大且違反核定用途，原核定機關已依法依第33條廢止農業許可。除了土地使用主管機關，該機關還應通知哪一機關處理？",
+    "options": [
+      "改由地政事務所廢止建照",
+      "只通知鄰地所有人",
+      "建築主管機關",
+      "只通知設計人而不用通知建管"
+    ],
+    "answer": 2,
+    "solution": "第33條第四項對已依法領有建築執照的農業設施設有併通知建築主管機關的要求。不能因農業許可已由原機關廢止，就把建築執照後續處理視為同一張文件同步由該機關辦理。",
+    "explanation": "第33條第四項對已依法領有建築執照的農業設施設有併通知建築主管機關的要求。不能因農業許可已由原機關廢止，就把建築執照後續處理視為同一張文件同步由該機關辦理。",
+    "optionExplanations": [
+      "地政事務所不是第四項的建築主管機關",
+      "通知鄰地人不能完成機關間法定程序",
+      "正確：已領建築執照正是併通知的條件",
+      "設計人不是條文指定機關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 33 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2361",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2361,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "縣主管機關劃設農產專業區，規劃用地30公頃，其中24公頃現況作農業生產，界址明確、具核心產業且符合整體規劃條件，沒有認定例外。按第10條何者正確？",
+    "options": [
+      "用地不足25公頃",
+      "現況生產比率必須超過80%，等於不算",
+      "兩項數字符合即可由縣府直接實施",
+      "兩項數字均符合，縣主管機關仍須擬具規劃書報中央核定"
+    ],
+    "answer": 3,
+    "solution": "第10條的通常數字條件為面積達25公頃、農業生產使用比率達80%。題設30公頃且24除以30等於80%，兩項均達門檻；地方劃設仍須提出規劃書，經中央主管機關核定後才實施。",
+    "explanation": "第10條的通常數字條件為面積達25公頃、農業生產使用比率達80%。題設30公頃且24除以30等於80%，兩項均達門檻；地方劃設仍須提出規劃書，經中央主管機關核定後才實施。",
+    "optionExplanations": [
+      "30公頃高於25公頃",
+      "達80%包含等於80%",
+      "數字通過並不消滅報核程序",
+      "正確：正確區分數字條件和中央報核程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法第 10 條（民國 114/12/31 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020022&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2362",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2362,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "移轉一筆符合農業發展條例所定條件的農用地，申請人要辦理移轉不課徵土地增值稅。依認定及核發證明辦法，可申請何種文件？",
+    "options": [
+      "農業用地作農業使用證明書",
+      "農業設施容許使用同意書",
+      "農舍的建築執照",
+      "乙種工業區使用分區證明"
+    ],
+    "answer": 0,
+    "solution": "認定及核發證明辦法第3條，把符合農業發展條例相關規定、申請農用地移轉不課徵土地增值稅，列為得申請農業使用證明的用途。它的功能與設施設置同意或建造許可不同。",
+    "explanation": "認定及核發證明辦法第3條，把符合農業發展條例相關規定、申請農用地移轉不課徵土地增值稅，列為得申請農業使用證明的用途。它的功能與設施設置同意或建造許可不同。",
+    "optionExplanations": [
+      "正確：符合第3條第一款用途",
+      "容許使用是核准設置設施的文件",
+      "建築執照不等同農業使用證明",
+      "工業區分區證明不是本條指定文件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法第 3 條（民國 105/02/15 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020015&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2363",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2363,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "農業用地一角有10平方公尺土地公廟，其餘部分正常耕作，且已確認不影響農業使用。第6條第二款的面積判斷為何？",
+    "options": [
+      "不符合，因宗教設施絕無例外",
+      "剛好符合面積條件，得認定為作農業使用",
+      "不符合，因必須少於10平方公尺",
+      "符合，所以任何面積宗教設施都能認定"
+    ],
+    "answer": 1,
+    "solution": "第6條以部分面積的特殊使用且不影響整體供農業使用作為前提，第二款的面積用語為十平方公尺以下，包含剛好十平方公尺的情形。但符合該項條件不是無條件准許宗教建物。",
+    "explanation": "第6條以部分面積的特殊使用且不影響整體供農業使用作為前提，第二款的面積用語為十平方公尺以下，包含剛好十平方公尺的情形。但符合該項條件不是無條件准許宗教建物。",
+    "optionExplanations": [
+      "本條明列特定類型小型廟宇",
+      "正確：正確理解「以下」包含本數",
+      "錯把以下讀成未滿",
+      "例外有明定面積及前提"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法第 6 條（民國 105/02/15 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020015&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2364",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2364,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "共有農業用地1,000平方公尺，甲應有部分為30%。甲違規使用320平方公尺，其他人無違規。其他人雖有全體簽署之分管書圖，能否以第6條第六款取得其應有部分的農用認定？",
+    "options": [
+      "可以，將320與其他人合計700比較即可",
+      "可以，違規面積低於土地總面積的一半",
+      "不能，320已超過甲應有部分對應的300平方公尺",
+      "可以，書圖齊全就不看違規面積"
+    ],
+    "answer": 2,
+    "solution": "第6條第六款要求違規面積不得大於違規共有人應有部分所對應面積。甲對應1,000乘30%等於300平方公尺，違規占320；就算有第8條的文件，也不能彌補這項實體條件。",
+    "explanation": "第6條第六款要求違規面積不得大於違規共有人應有部分所對應面積。甲對應1,000乘30%等於300平方公尺，違規占320；就算有第8條的文件，也不能彌補這項實體條件。",
+    "optionExplanations": [
+      "比較基準應為違規人而非其他人持分",
+      "條文不是用總面積半數判斷",
+      "正確：超出條件20平方公尺不能援用本款",
+      "文件只是必要條件之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法第 6 條（民國 105/02/15 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020015&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2365",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2365,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "其他共有人符合免受違規持分影響的面積要求，但違規共有人已死亡且沒有全體簽署之分管書圖。第8條規定何種替代資料有可能採認？",
+    "options": [
+      "任一當事人自行口述分管情形",
+      "建築外牆現況照片",
+      "土地使用分區證明但完全不標分管區位",
+      "依民法第820條作成的多數決分管證明，或行政機關足以證明分管區位的書圖"
+    ],
+    "answer": 3,
+    "solution": "第8條考量共有人找不到、已死亡或不願切結時，明定可提出依法作成的多數決分管證明，或有權機關可證明分管區位的相關書圖。這一替代方式仍須經法定行政程序。",
+    "explanation": "第8條考量共有人找不到、已死亡或不願切結時，明定可提出依法作成的多數決分管證明，或有權機關可證明分管區位的相關書圖。這一替代方式仍須經法定行政程序。",
+    "optionExplanations": [
+      "口述不屬明定替代證據",
+      "照片通常無法證明法定分管區位",
+      "分區資料缺少證明分管所需資訊",
+      "正確：符合第三款文件種類"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法第 8 條（民國 105/02/15 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020015&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2366",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2366,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "農用證明審查小組須判斷現地一棟農舍或建物是否屬合法使用，依第9條由哪類機關分工認定？",
+    "options": [
+      "建設或工務機關",
+      "農業機關",
+      "地政機關",
+      "環境保護機關"
+    ],
+    "answer": 0,
+    "solution": "第9條依各機關專業分配審查事項。建設或工務確認農舍或建物使用是否合法；農業機關主要判斷現場農業使用，不能因證明名稱帶有農業，就把建物合法性也全部分派給農業機關。",
+    "explanation": "第9條依各機關專業分配審查事項。建設或工務確認農舍或建物使用是否合法；農業機關主要判斷現場農業使用，不能因證明名稱帶有農業，就把建物合法性也全部分派給農業機關。",
+    "optionExplanations": [
+      "正確：建物合法使用屬其法定分工",
+      "農業機關主要認定現場是否農用",
+      "地政會審用地編定及登記資料",
+      "環保審認污染不適農用事項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法第 9 條（民國 105/02/15 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020015&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2367",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2367,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "非土地所有權人依法提出農用證明申請，實地勘查時界址不能確定。第10條的程序何者符合？",
+    "options": [
+      "通知所有權人，但改向農業機關申請鑑界",
+      "通知所有權人到場，並告知申請人向地政機關申請鑑界",
+      "只找申請人，由審查員以目測判定界址",
+      "直接以鄰地圍籬當地籍界線"
+    ],
+    "answer": 1,
+    "solution": "第10條要求申請人不是所有人時，還須通知土地所有權人到勘查現場。遇到界址不能確定，應告知申請人向地政機關鑑界，不能以勘查人員目測或既有圍籬取代地政確認。",
+    "explanation": "第10條要求申請人不是所有人時，還須通知土地所有權人到勘查現場。遇到界址不能確定，應告知申請人向地政機關鑑界，不能以勘查人員目測或既有圍籬取代地政確認。",
+    "optionExplanations": [
+      "鑑界應向地政機關提出",
+      "正確：同時符合非所有人申請與界址不明各自的要求",
+      "漏通知所有權人並誤用目測",
+      "圍籬不當然等於法定界址"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法第 10 條（民國 105/02/15 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020015&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2368",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2368,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "同一申請案依法核發農用證明，申請人要求共領4份。只問第13條的加發證明書費，不含基本行政規費，是多少？",
+    "options": [
+      "新臺幣100元",
+      "無須另收",
+      "新臺幣300元",
+      "新臺幣400元"
+    ],
+    "answer": 2,
+    "solution": "第13條以核發一份為原則，多領的部分才另收每份100元的證明書費。總領四份，扣除原則核發的一份，得三份加發，也就是3乘100元等於300元，不含其他行政規費。",
+    "explanation": "第13條以核發一份為原則，多領的部分才另收每份100元的證明書費。總領四份，扣除原則核發的一份，得三份加發，也就是3乘100元等於300元，不含其他行政規費。",
+    "optionExplanations": [
+      "少算兩份加發文件",
+      "本條明定超過部分另收費",
+      "正確：只依加發三份計價",
+      "錯把原則核發的一份也算加發"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法第 13 條（民國 105/02/15 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020015&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2369",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2369,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業設施容許使用與農用認定",
+    "question": "農用證明發出後已過七個月，申請人打算用手上的原證明提出相關申請。就第14條的證明效力何者正確？",
+    "options": [
+      "持有正本就持續有效",
+      "有效期為一年，仍可使用",
+      "從第一次拿去申請時才開始起算",
+      "已超過六個月有效期限，原證明失效"
+    ],
+    "answer": 3,
+    "solution": "第14條直接限制農業用地作農業使用證明書的效力期間為六個月。題設已從發出經過七個月，逾期即失效；保有紙本或從未使用，都不會把效力起點延至日後。",
+    "explanation": "第14條直接限制農業用地作農業使用證明書的效力期間為六個月。題設已從發出經過七個月，逾期即失效；保有紙本或從未使用，都不會把效力起點延至日後。",
+    "optionExplanations": [
+      "文件正本不等於效力永久",
+      "把期限錯設為一年",
+      "條文不以第一次拿去使用為起點",
+      "正確：七個月已逾期"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": [
+      {
+        "title": "申請農業用地作農業設施容許使用審查辦法",
+        "version": "114/12/31",
+        "pcode": "M0020022",
+        "effect": "第37條：自發布日施行"
+      },
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法",
+        "version": "105/02/15",
+        "pcode": "M0020015",
+        "effect": "第16條：自發布日施行"
+      }
+    ],
+    "explanationSources": [
+      {
+        "title": "農業用地作農業使用認定及核發證明辦法第 14 條（民國 105/02/15 版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0020015&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2003",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2003,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼梁的幾何與局部力流",
+    "question": "教具鋼梁腹板的兩個圓孔直徑分別 360、420 mm，中心沿梁長相距 630 mm。只求兩孔之間沿中心線量測的最小淨腹柱寬度。",
+    "options": [
+      "150 mm",
+      "240 mm",
+      "630 mm",
+      "270 mm"
+    ],
+    "answer": 1,
+    "solution": "沿兩圓的連心線，圓孔各自占去一個半徑。淨腹柱是 630−360/2−420/2=240 mm。兩孔尺寸不等時，不能藉著把一個孔的全直徑直接從中心距扣除。",
+    "explanation": "沿兩圓的連心線，圓孔各自占去一個半徑。淨腹柱是 630−360/2−420/2=240 mm。兩孔尺寸不等時，不能藉著把一個孔的全直徑直接從中心距扣除。",
+    "optionExplanations": [
+      "未依題定兩個孔各扣對應半徑。",
+      "正確：各扣一個實際半徑，再得到淨寬。",
+      "這是孔中心距，尚未扣掉開孔。",
+      "相當於誤將兩孔都採較小直徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P355：開孔鋼梁及組合梁的局部承載與變形",
+        "url": "https://steelconstruction.info.iceblue-digital.co.uk/images/e/e7/SCI_P355.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2004",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2004,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼梁的幾何與局部力流",
+    "question": "單一圓孔直徑 420 mm，原定孔中心離鋼梁端部參考面 450 mm。現向梁端平移 90 mm，而孔徑不改。靠端一側的孔邊至梁端淨距變成哪個值？",
+    "options": [
+      "150 mm",
+      "240 mm",
+      "360 mm",
+      "60 mm"
+    ],
+    "answer": 0,
+    "solution": "孔中心向梁端靠近 90 mm 後，離端面剩 360 mm。靠端一側孔邊往梁端比中心更靠近一個半徑 210 mm，所以淨距剩 360−210=150 mm；此值是幾何，不是容許最小值。",
+    "explanation": "孔中心向梁端靠近 90 mm 後，離端面剩 360 mm。靠端一側孔邊往梁端比中心更靠近一個半徑 210 mm，所以淨距剩 360−210=150 mm；此值是幾何，不是容許最小值。",
+    "optionExplanations": [
+      "正確：先反映移孔，再扣一個孔半徑。",
+      "此為原始尚未移孔的淨距。",
+      "只求移動後中心座標，並非孔邊距。",
+      "在靠近方向又額外減了一次移動量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P355：開孔鋼梁及組合梁的局部承載與變形",
+        "url": "https://steelconstruction.info.iceblue-digital.co.uk/images/e/e7/SCI_P355.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2005",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2005,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼梁的幾何與局部力流",
+    "question": "一支教學鋼梁的腹板淨高 600 mm。直徑 350 mm 的圓孔中心放在距腹板上緣 240 mm 處。沿孔中心鉛直線量，孔下方保留的腹板高度是多少？",
+    "options": [
+      "65 mm",
+      "125 mm",
+      "360 mm",
+      "185 mm"
+    ],
+    "answer": 3,
+    "solution": "從上緣算到孔最下緣為 240+175=415 mm。由腹板的總淨高度 600 mm 扣除，得孔下方保留 185 mm。上、下 T 形截面因此不等深，需要保留不對稱資訊。",
+    "explanation": "從上緣算到孔最下緣為 240+175=415 mm。由腹板的總淨高度 600 mm 扣除，得孔下方保留 185 mm。上、下 T 形截面因此不等深，需要保留不對稱資訊。",
+    "optionExplanations": [
+      "此為孔上緣以上的腹板剩餘高度。",
+      "相當於套用孔置中的上下等分。",
+      "該值是從孔中心至腹板底，仍包含孔半徑。",
+      "正確：以上緣為統一基準，找出孔下緣後再算剩餘高度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P355：開孔鋼梁及組合梁的局部承載與變形",
+        "url": "https://steelconstruction.info.iceblue-digital.co.uk/images/e/e7/SCI_P355.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2006",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2006,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼梁的幾何與局部力流",
+    "question": "建築課堂的蜂巢梁排孔示意中，同徑圓孔中心落在同一水平線，起始孔中心距梁端 0.38 m。後續依中心距 0.62 m 排列，圓孔直徑 0.36 m。由同一端量，第四孔較遠孔邊的位置是多少？",
+    "options": [
+      "2.60 m",
+      "3.04 m",
+      "2.42 m",
+      "2.24 m"
+    ],
+    "answer": 2,
+    "solution": "第一到第四孔共有三個中心間距，第四孔中心在 0.38+3×0.62=2.24 m。較遠邊緣再加半徑 0.18 m，得 2.42 m；中心線位置不能直接作為機電孔口的最遠邊緣。",
+    "explanation": "第一到第四孔共有三個中心間距，第四孔中心在 0.38+3×0.62=2.24 m。較遠邊緣再加半徑 0.18 m，得 2.42 m；中心線位置不能直接作為機電孔口的最遠邊緣。",
+    "optionExplanations": [
+      "將直徑而非半徑加到孔心位置。",
+      "多算了一個中心間距。",
+      "正確：用三個間距建立中心，再加半徑。",
+      "只算孔心，漏加到遠邊的半徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Design Guide 31 作者技術摘要：蜂巢及圓孔鋼梁",
+        "url": "https://www.aisc.org/globalassets/modern-steel/archives/2017/07/holeysteel.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2007",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2007,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼梁的幾何與局部力流",
+    "question": "課堂將某孔段的整體正彎矩簡化為上、下餘段的軸向拉壓力偶，暫時忽略餘段的局部彎曲。整體彎矩固定，兩力線距離由 0.45 m 上升至 0.60 m，新力偶單股力約為原來的多少？",
+    "options": [
+      "0.5625 倍",
+      "0.75 倍",
+      "1.33 倍",
+      "1.00 倍"
+    ],
+    "answer": 1,
+    "solution": "依題定模型，整體彎矩是單股軸力乘兩股力的完整分隔距離。固定彎矩時，新舊軸力比為原距離除以新距離 0.45/0.60=0.75。這不表示所有局部力都會同幅減少。",
+    "explanation": "依題定模型，整體彎矩是單股軸力乘兩股力的完整分隔距離。固定彎矩時，新舊軸力比為原距離除以新距離 0.45/0.60=0.75。這不表示所有局部力都會同幅減少。",
+    "optionExplanations": [
+      "沒有二次方關係，不應再把比例平方。",
+      "正確：力臂加大，同一外矩所需單股內力反比下降。",
+      "此為力線距離的新舊比，而非力的新舊比。",
+      "全局內矩固定並不保證單股力固定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P355：開孔鋼梁及組合梁的局部承載與變形",
+        "url": "https://steelconstruction.info.iceblue-digital.co.uk/images/e/e7/SCI_P355.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2008",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2008,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼梁的幾何與局部力流",
+    "question": "某腹板孔為等高狹長圓角矩形。比較提案甲長 350 mm、乙長 550 mm，拉長沿梁的方向且其它條件先固定，上下餘段各分擔的豎向剪力也暫取不變。就孔上、下局部跨越效應，何項檢討較合理？",
+    "options": [
+      "孔長增加可能使餘段局部彎矩需求增加，不能只說孔高相同便等效",
+      "只有開孔高度存在時才會有局部彎曲，長度從不影響",
+      "乙因開孔更長，所以題設豎向剪力必消失",
+      "乙使腹板孔變多，故每個孔一定分得較少外載"
+    ],
+    "answer": 0,
+    "solution": "豎向作用要由餘段跨越開孔，加長沿梁方向的孔會改變局部跨越力臂。在本題比較中，剪力分配先固定不變，力臂增加正是須查局部 Vierendeel 彎曲的理由。",
+    "explanation": "豎向作用要由餘段跨越開孔，加長沿梁方向的孔會改變局部跨越力臂。在本題比較中，剪力分配先固定不變，力臂增加正是須查局部 Vierendeel 彎曲的理由。",
+    "optionExplanations": [
+      "正確：把相同局部剪力與不同跨越長度分開考慮。",
+      "局部力矩與沿梁方向的作用距離有關。",
+      "孔長不會令題設已有的局部剪力消失。",
+      "只調整某一孔的長度與開孔數量不是同一件事。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P355：開孔鋼梁及組合梁的局部承載與變形",
+        "url": "https://steelconstruction.info.iceblue-digital.co.uk/images/e/e7/SCI_P355.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2009",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2009,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼梁的幾何與局部力流",
+    "question": "把某一開孔上方短 T 段抽出作自由體。兩端截面的彎矩依題意取絕對量各 6 kN·m、對這短段都取順時針；兩端反向豎力線相距 0.50 m，且除此無外力。兩端豎力的各自大小是多少？",
+    "options": [
+      "6 kN",
+      "0 kN",
+      "24 kN",
+      "12 kN"
+    ],
+    "answer": 2,
+    "solution": "兩個截面力矩在這個自由體上的方向皆為順時針，合計 12 kN·m。反向的豎力對需形成 12 kN·m 的逆時針力偶，任一股豎力為 12/0.50=24 kN。不可用另一個截面號誌把已定方向改掉。",
+    "explanation": "兩個截面力矩在這個自由體上的方向皆為順時針，合計 12 kN·m。反向的豎力對需形成 12 kN·m 的逆時針力偶，任一股豎力為 12/0.50=24 kN。不可用另一個截面號誌把已定方向改掉。",
+    "optionExplanations": [
+      "直接引用單端力矩數字，沒有換算。",
+      "兩端矩同為順時針，不能互相抵消。",
+      "正確：相同旋向的兩端力矩先加，再以完整力臂換算。",
+      "只取一個端矩，或將結果不當除以二。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P355：開孔鋼梁及組合梁的局部承載與變形",
+        "url": "https://steelconstruction.info.iceblue-digital.co.uk/images/e/e7/SCI_P355.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2010",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2010,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼梁的幾何與局部力流",
+    "question": "蜂巢鋼梁的其中兩個鄰孔原由一片腹柱隔開。機電調整把兩孔之間的窄腹柱切去，改成一個較長合併孔；上、下翼緣看來沒被碰到。為何不宜沿用原有兩孔模型？",
+    "options": [
+      "翼緣沒切便完全不改任何彎曲或剪力",
+      "兩個孔變一孔一定讓所有部件更強",
+      "可以只把孔數改成一個，不需改模型或檢查",
+      "原孔間腹柱的傳力及穩定機制已消失，且剩餘 T 段的局部跨越長度改變"
+    ],
+    "answer": 3,
+    "solution": "腹柱是有孔梁的重要剪力傳遞構件；合孔同時刪掉該路徑並改變開口形狀和餘段的跨越長度。使用原來各孔互相隔開的驗證不能證明改後仍有相同表現。",
+    "explanation": "腹柱是有孔梁的重要剪力傳遞構件；合孔同時刪掉該路徑並改變開口形狀和餘段的跨越長度。使用原來各孔互相隔開的驗證不能證明改後仍有相同表現。",
+    "optionExplanations": [
+      "腹板力流可在翼緣未改時發生重大改變。",
+      "孔少一個不表示受力儲備一定增加。",
+      "只改數量不能反映局部幾何和傳力。",
+      "正確：指出刪除腹柱與移動局部跨度的雙重改變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Design Guide 31 作者技術摘要：蜂巢及圓孔鋼梁",
+        "url": "https://www.aisc.org/globalassets/modern-steel/archives/2017/07/holeysteel.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2011",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2011,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "孔間腹柱與上、下餘段",
+    "question": "某有孔鋼梁的上 T 段在腹柱前、後兩截面的同方向縱向力大小分別為 52 與 77 kN。兩截面間無另加的外部縱力，教學模型只由腹柱把差值送入上 T 段。這分項的大小是多少？",
+    "options": [
+      "25 kN",
+      "52 kN",
+      "77 kN",
+      "129 kN"
+    ],
+    "answer": 0,
+    "solution": "上 T 段隔離自由體的兩截面軸力方向相對，腹柱提供淨作用使後一截面比前一截面多 77−52=25 kN。這是由局部縱向平衡得到的力差，不是單一 T 段本身的全部端軸力。",
+    "explanation": "上 T 段隔離自由體的兩截面軸力方向相對，腹柱提供淨作用使後一截面比前一截面多 77−52=25 kN。這是由局部縱向平衡得到的力差，不是單一 T 段本身的全部端軸力。",
+    "optionExplanations": [
+      "正確：以同號的截面軸力差求腹柱傳入量。",
+      "這是腹柱前既有的截面軸力。",
+      "這是腹柱後的全部截面軸力。",
+      "錯將作用在自由體相反端的量直接加總。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P355：開孔鋼梁及組合梁的局部承載與變形",
+        "url": "https://steelconstruction.info.iceblue-digital.co.uk/images/e/e7/SCI_P355.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2012",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2012,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "孔間腹柱與上、下餘段",
+    "question": "題定某孔段兩個 T 殘段共承受 65 kN 豎向剪力，模型依已知變形相容算出上端餘段分擔 55%。若只求下方餘段的豎力需求，等於多少？",
+    "options": [
+      "35.75 kN",
+      "32.50 kN",
+      "65.00 kN",
+      "29.25 kN"
+    ],
+    "answer": 3,
+    "solution": "兩段承擔量合計為 65 kN，上段的已知分配率為 55%，所以其餘 45% 由下段負責。65×0.45=29.25 kN。此分配率由題給，不可直接沿用到不相同的實際孔形和構造。",
+    "explanation": "兩段承擔量合計為 65 kN，上段的已知分配率為 55%，所以其餘 45% 由下段負責。65×0.45=29.25 kN。此分配率由題給，不可直接沿用到不相同的實際孔形和構造。",
+    "optionExplanations": [
+      "是上 T 段而非下段的分擔。",
+      "假設對稱均分，與題給分配不同。",
+      "將上、下兩條路徑的力全列給下段。",
+      "正確：用總力和題設補數求下段分量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P355：開孔鋼梁及組合梁的局部承載與變形",
+        "url": "https://steelconstruction.info.iceblue-digital.co.uk/images/e/e7/SCI_P355.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2013",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2013,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "孔間腹柱與上、下餘段",
+    "question": "比較同材料、同厚度的兩片理想孔間腹柱。提案甲的兩孔之間淨寬 140 mm，乙為 220 mm。試驗只已驗證乙的穩定狀態。能否因此直接把乙的報告套在甲上？",
+    "options": [
+      "不能，因所有開孔鋼梁一定會先發生整體屈曲",
+      "不能，孔間淨寬及與鄰孔的幾何組合會改變局部腹柱狀態",
+      "能，材質及板厚一致便排除所有幾何影響",
+      "能，只要柱距變小，所有受力模式一定改善"
+    ],
+    "answer": 1,
+    "solution": "腹柱穩定不只受材料及厚度影響，也和淨寬、孔高、孔形、邊界及局部力流有關。乙測得可代表的是乙的配置；不能因母材相同就把不同幾何及受力條件視為已驗證。",
+    "explanation": "腹柱穩定不只受材料及厚度影響，也和淨寬、孔高、孔形、邊界及局部力流有關。乙測得可代表的是乙的配置；不能因母材相同就把不同幾何及受力條件視為已驗證。",
+    "optionExplanations": [
+      "整體屈曲、腹柱及孔邊等皆是應分辨的模式。",
+      "正確：試驗證據要符合有控制性的幾何與工況。",
+      "板厚相同不能消除孔間形狀差異。",
+      "減少淨寬不構成每種局部容量提高的保證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Design Guide 31 作者技術摘要：蜂巢及圓孔鋼梁",
+        "url": "https://www.aisc.org/globalassets/modern-steel/archives/2017/07/holeysteel.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2014",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2014,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "孔間腹柱與上、下餘段",
+    "question": "矩形機電孔原置於腹板中央，後來只把孔中心往上移，孔高與跨度不改。誰提出的判讀較有力？",
+    "options": [
+      "上、下局部反應必相同，因孔尺寸不變",
+      "移動孔只能改變梁總長，不能改變截面的局部高度",
+      "上餘段縮小、下餘段增大，原假設上下相同的局部模型須再確認",
+      "上、下餘段都會變窄同樣的量"
+    ],
+    "answer": 2,
+    "solution": "孔中心往上使孔上緣更接近梁上緣，也使孔下緣離梁下緣更遠。因此兩段剩餘腹板高度分別一減一增；截面不再保持上下對稱，原模型需要就局部的強度、剛度及剪分配再評估。",
+    "explanation": "孔中心往上使孔上緣更接近梁上緣，也使孔下緣離梁下緣更遠。因此兩段剩餘腹板高度分別一減一增；截面不再保持上下對稱，原模型需要就局部的強度、剛度及剪分配再評估。",
+    "optionExplanations": [
+      "孔尺寸相同不等於保留材料配置相同。",
+      "梁總長沒有調整，但腹板材料分布有變。",
+      "正確：把孔的位置變動換成兩側截面高度的不同影響。",
+      "移孔只讓上方變窄，下方反而加大。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P355：開孔鋼梁及組合梁的局部承載與變形",
+        "url": "https://steelconstruction.info.iceblue-digital.co.uk/images/e/e7/SCI_P355.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2015",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2015,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "孔間腹柱與上、下餘段",
+    "question": "有孔鋼梁最前方的孔靠近端部剪力連接。有人把其孔前剩下的端腹柱直接用中部兩對稱圓孔之間腹柱的測試證明安全，何項批評合宜？",
+    "options": [
+      "只要厚度一樣便可直接替換兩處試驗",
+      "靠近接頭處沒有剪力，故端腹柱可略",
+      "中間孔和端孔的外觀相近時反力一定相同",
+      "端腹柱一側受端接頭拘束及施力，不能假設邊界等於中間腹柱"
+    ],
+    "answer": 3,
+    "solution": "端腹柱有連接與端部邊界，中間腹柱則位在一對孔之間。兩者的剪力流、可用板寬及拘束不必相同；不能把對中間配置的證據無條件當成端部已通過驗證。",
+    "explanation": "端腹柱有連接與端部邊界，中間腹柱則位在一對孔之間。兩者的剪力流、可用板寬及拘束不必相同；不能把對中間配置的證據無條件當成端部已通過驗證。",
+    "optionExplanations": [
+      "相同厚度不代表受力路徑及條件相同。",
+      "靠近支承或剪力連接，通常正需關心傳入剪力。",
+      "視覺上的孔形相似無法決定該處反力。",
+      "正確：須按端接頭與中間位置的不同邊界分開。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P355：開孔鋼梁及組合梁的局部承載與變形",
+        "url": "https://steelconstruction.info.iceblue-digital.co.uk/images/e/e7/SCI_P355.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2016",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2016,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "孔間腹柱與上、下餘段",
+    "question": "同一試驗梁有兩個相同尺寸的孔。按本題的同模型讀值，甲處整體彎矩 24 kN·m、豎向剪力 47 kN；乙處分別 51 kN·m、21 kN。只為挑選「較高全局彎矩」與「較高局部跨孔剪力」優先複核位置，如何配對？",
+    "options": [
+      "兩項均看乙，因乙彎矩較大",
+      "全局彎矩看乙，跨孔剪力看甲",
+      "全局彎矩看甲，跨孔剪力看乙",
+      "兩項均看甲，因甲剪力較大"
+    ],
+    "answer": 1,
+    "solution": "全局彎矩及剪力是不同的內力需求，不能只選其中一指標代表全部。題給乙的彎矩 51 大於甲的 24，而甲剪力 47 大於乙的 21，因此兩類檢核先查不同位置。",
+    "explanation": "全局彎矩及剪力是不同的內力需求，不能只選其中一指標代表全部。題給乙的彎矩 51 大於甲的 24，而甲剪力 47 大於乙的 21，因此兩類檢核先查不同位置。",
+    "optionExplanations": [
+      "乙的彎矩較大不能推出其剪力較大。",
+      "正確：將兩個需求量各自在兩孔位置比較。",
+      "把兩種量相對較大的孔都對調。",
+      "甲的剪力較大不能推出其彎矩較大。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P355：開孔鋼梁及組合梁的局部承載與變形",
+        "url": "https://steelconstruction.info.iceblue-digital.co.uk/images/e/e7/SCI_P355.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2017",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2017,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "孔間腹柱與上、下餘段",
+    "question": "某鋼梁正截面模型的上餘段軸壓力 72 kN，沿其實有截面的平均面積為 1,800 mm²；下餘段受大小相同的軸拉力，但面積為 2,400 mm²。兩段平均正應力大小依序為何？",
+    "options": [
+      "40、40 MPa",
+      "72、72 MPa",
+      "40、30 MPa",
+      "30、40 MPa"
+    ],
+    "answer": 2,
+    "solution": "軸力大小相同並不表示應力相同，應分別由 72,000 N 除以實有面積。上段得 40 MPa 壓應力，下段得 30 MPa 拉應力；本題求平均值，不包含孔邊局部彎曲或峰值。",
+    "explanation": "軸力大小相同並不表示應力相同，應分別由 72,000 N 除以實有面積。上段得 40 MPa 壓應力，下段得 30 MPa 拉應力；本題求平均值，不包含孔邊局部彎曲或峰值。",
+    "optionExplanations": [
+      "錯讓兩段使用相同截面面積。",
+      "直接用以 kN 表示的軸力數字當應力。",
+      "正確：各自按面積計算且分辨拉壓。",
+      "將兩段面積互換後得到顛倒的排序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P355：開孔鋼梁及組合梁的局部承載與變形",
+        "url": "https://steelconstruction.info.iceblue-digital.co.uk/images/e/e7/SCI_P355.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2018",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2018,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "孔間腹柱與上、下餘段",
+    "question": "示範梁的原詳細圖在長孔兩側有加勁材，後來供應文件只標示有加勁材一詞，未見其長度、連接和位置。若要求核對孔邊加勁是否仍在力流路徑，哪項資料最重要？",
+    "options": [
+      "實際加勁材位置、延伸範圍及與餘段和腹板的連接構造",
+      "只要報價表寫有加勁即可",
+      "以加勁材顏色判定是否能傳力",
+      "只核對全梁鋼重合計，埋件位置不必查"
+    ],
+    "answer": 0,
+    "solution": "局部加勁的作用不只是多一塊鋼，而是要在指定位置把力可靠傳入相鄰構件，位置偏移或沒有足夠連接都可能影響功能。總重、名稱或顏色不能替代孔邊構造資料。",
+    "explanation": "局部加勁的作用不只是多一塊鋼，而是要在指定位置把力可靠傳入相鄰構件，位置偏移或沒有足夠連接都可能影響功能。總重、名稱或顏色不能替代孔邊構造資料。",
+    "optionExplanations": [
+      "正確：孔緣加勁必須藉由指定連接進入實體力流。",
+      "採購詞彙不代表安裝位置或連結方式。",
+      "外觀塗料與力學連接無直接對應。",
+      "相同材料量仍可能放在不具局部效益的位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P355：開孔鋼梁及組合梁的局部承載與變形",
+        "url": "https://steelconstruction.info.iceblue-digital.co.uk/images/e/e7/SCI_P355.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2019",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2019,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼梁的服務與驗證",
+    "question": "同一有孔梁教具的原模型估整體彎曲撓度 8.0 mm；較細模型另給孔附近局部彈性變形在同一方向多 2.5 mm。題設兩項在線性近似下可以疊加。總撓度是多少？",
+    "options": [
+      "2.5 mm",
+      "10.5 mm",
+      "8.0 mm",
+      "5.5 mm"
+    ],
+    "answer": 1,
+    "solution": "模型明示全梁彎曲量與局部開孔量同方向且可相加，因此為 8.0+2.5=10.5 mm。若只採未計局部變形的原模型，會漏掉在相同工況下多出的下撓。",
+    "explanation": "模型明示全梁彎曲量與局部開孔量同方向且可相加，因此為 8.0+2.5=10.5 mm。若只採未計局部變形的原模型，會漏掉在相同工況下多出的下撓。",
+    "optionExplanations": [
+      "只有局部增量而非總位移。",
+      "正確：保留同向的原本與額外局部兩個分項。",
+      "漏計新增的孔周局部變形。",
+      "把同向變形誤當成抵銷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P355：開孔鋼梁及組合梁的局部承載與變形",
+        "url": "https://steelconstruction.info.iceblue-digital.co.uk/images/e/e7/SCI_P355.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2020",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2020,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼梁的服務與驗證",
+    "question": "同一有孔示範梁，在小變形區加載 14 kN 時測總跨中位移 2.1 mm。在同截面的無孔參考模型中，同荷載下可由其餘相同分項解釋 1.6 mm。若只比較孔周增量占總測值的比例，約多少？",
+    "options": [
+      "76.2%",
+      "0.5%",
+      "23.8%",
+      "31.3%"
+    ],
+    "answer": 2,
+    "solution": "依題將總測量減去已知其餘相同分項，得到孔周增量 2.1−1.6=0.5 mm。所問是占總值的比例，使用 0.5/2.1≈23.8%。若改用其餘分項作基準，得到的是另一種比較。",
+    "explanation": "依題將總測量減去已知其餘相同分項，得到孔周增量 2.1−1.6=0.5 mm。所問是占總值的比例，使用 0.5/2.1≈23.8%。若改用其餘分項作基準，得到的是另一種比較。",
+    "optionExplanations": [
+      "這是未歸入孔周增量的占比。",
+      "0.5 是位移的毫米數字，不是百分比。",
+      "正確：以孔周增量除總變位，而非除基準。",
+      "這是相對於 1.6 mm 基準值的增加比例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P355：開孔鋼梁及組合梁的局部承載與變形",
+        "url": "https://steelconstruction.info.iceblue-digital.co.uk/images/e/e7/SCI_P355.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2021",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2021,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼梁的服務與驗證",
+    "question": "製作剖面看到有孔鋼構件沿腹板切開後重新合攏，翼緣間距增加。人員稱「增加整體深度後，就不需再看孔區的剪力與局部屈曲」。哪項較合理？",
+    "options": [
+      "梁愈深便可排除任一局部屈曲",
+      "孔大小只影響外觀不改變剪力路徑",
+      "切面重組後被切落的鋼一定能自動補充每個孔的承載",
+      "整體彎曲效率與開孔後局部承載是不同層次，須分開驗證"
+    ],
+    "answer": 3,
+    "solution": "提高全梁深度可影響整體彎曲剛度和效率，但腹板開孔局部會中斷原有鋼材及剪力路徑。因此需要另看上、下餘段和腹柱等相關受力與穩定，不能以深度一項宣告全部性能。",
+    "explanation": "提高全梁深度可影響整體彎曲剛度和效率，但腹板開孔局部會中斷原有鋼材及剪力路徑。因此需要另看上、下餘段和腹柱等相關受力與穩定，不能以深度一項宣告全部性能。",
+    "optionExplanations": [
+      "局部幾何和拘束也控制屈曲，不由全梁深度唯一決定。",
+      "孔區改變腹板的實體路徑。",
+      "切去或移開的材料不會繼續在原位置傳力。",
+      "正確：分開查全梁與孔邊兩種層級的行為。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Design Guide 31 作者技術摘要：蜂巢及圓孔鋼梁",
+        "url": "https://www.aisc.org/globalassets/modern-steel/archives/2017/07/holeysteel.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2022",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2022,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼梁的服務與驗證",
+    "question": "一個帶孔鋼梁測試模型上方另有混凝土板。組合接件尚未確認是否能提供縱向相容，但分析逕用無滑移組合剛度解讀有孔梁服務撓度。哪項核對最切中缺口？",
+    "options": [
+      "確認混凝土板經實際剪力連接與鋼梁共同作用，不能只看板就在梁上",
+      "混凝土只要覆蓋梁頂必定全組合",
+      "有孔鋼梁若有混凝土板就沒有任何水平滑移",
+      "只要量混凝土抗壓強度即可證明界面無滑移"
+    ],
+    "answer": 0,
+    "solution": "無滑移組合模型需要證明兩材料的相互傳力與變形相容，而不是只看板的位置。若沒有適用的剪力連接條件，模型可能高估全局剛度，即使孔區局部材料尺寸完全沒變也一樣。",
+    "explanation": "無滑移組合模型需要證明兩材料的相互傳力與變形相容，而不是只看板的位置。若沒有適用的剪力連接條件，模型可能高估全局剛度，即使孔區局部材料尺寸完全沒變也一樣。",
+    "optionExplanations": [
+      "正確：查界面的實體力路徑是否支持假定。",
+      "疊在上方和有適當組合連接是兩件事。",
+      "連接的存在與剛度需要個別查核。",
+      "混凝土母材強度不能替代界面傳力證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P355：開孔鋼梁及組合梁的局部承載與變形",
+        "url": "https://steelconstruction.info.iceblue-digital.co.uk/images/e/e7/SCI_P355.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2023",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2023,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼梁的服務與驗證",
+    "question": "實驗上既要分辨截面上下餘段附近的局部扭曲，又另外保留全梁跨中豎向撓度測量。下列何者能直接增補孔周局部資訊？",
+    "options": [
+      "量一張梁側照片的曝光值即可",
+      "只讀機械加載伺服器的最大輸入力，不需跟蹤各點形狀",
+      "在孔緣附近多點量測面外與面內位移，並和同時的全梁量測對照",
+      "把唯一跨中讀值乘以開孔個數"
+    ],
+    "answer": 2,
+    "solution": "全梁跨中量測把多個構造與局部效應疊在一起，不能定位孔緣的屈曲或扭轉。把量測點放在孔周不同位置，分辨不同方向的變形並同步對照，可建立較強的局部機制證據。",
+    "explanation": "全梁跨中量測把多個構造與局部效應疊在一起，不能定位孔緣的屈曲或扭轉。把量測點放在孔周不同位置，分辨不同方向的變形並同步對照，可建立較強的局部機制證據。",
+    "optionExplanations": [
+      "照片曝光與結構位移不構成定量關係。",
+      "全局輸入力不足以重建孔附近變形。",
+      "正確：空間分布和方向可以幫助區分局部扭曲。",
+      "乘孔數不會製造未測到的局部運動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Design Guide 31 作者技術摘要：蜂巢及圓孔鋼梁",
+        "url": "https://www.aisc.org/globalassets/modern-steel/archives/2017/07/holeysteel.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2024",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2024,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼梁的服務與驗證",
+    "question": "現場模型在某重設備支吊架下原為實腹梁段。設備改位後，集中力垂直作用在開孔正上方，未改其他分項。一位審核人說總設備重量沒變，因此只核對總梁重即可。何者合理？",
+    "options": [
+      "重量相同即代表任何截面的力與變形都相同",
+      "集中力在孔上方會先完全均布在所有孔邊",
+      "孔區局部效應只能由梁的自重決定",
+      "載重位置進入開孔區，須核對集中力如何經上餘段與鄰近腹柱擴散"
+    ],
+    "answer": 3,
+    "solution": "同一點力移動到孔上方會更改局部的傳力幾何，不能只看外力總和。孔區欠缺連續腹板，集中力如何經上餘段送到鄰近腹柱或其他確實存在的位置，需要另有對應模型與查驗。",
+    "explanation": "同一點力移動到孔上方會更改局部的傳力幾何，不能只看外力總和。孔區欠缺連續腹板，集中力如何經上餘段送到鄰近腹柱或其他確實存在的位置，需要另有對應模型與查驗。",
+    "optionExplanations": [
+      "分布改變可能改變內力和位移。",
+      "不存在題外證據支持所有孔邊均分。",
+      "局部效應也受設備位置、支承及孔形控制。",
+      "正確：須把重點放在改變後的載重位置和路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P355：開孔鋼梁及組合梁的局部承載與變形",
+        "url": "https://steelconstruction.info.iceblue-digital.co.uk/images/e/e7/SCI_P355.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2025",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2025,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼梁的服務與驗證",
+    "question": "示範鋼梁有兩層不同直徑的設備管同時穿過相鄰孔。若設計只將兩管外徑與孔徑比對，未核對標高且未查看孔間腹柱空間，哪項理由可解釋結果實際會不相容？",
+    "options": [
+      "管外形及安裝位置需與實際孔的坐標同時匹配，直徑小於孔徑不保證可穿",
+      "兩支管的重量相同就必能經各孔通過",
+      "孔徑較大就允許自行切除中間腹柱",
+      "只需用整支梁高度作穿管淨空，不受孔位置限制"
+    ],
+    "answer": 0,
+    "solution": "直徑比較只處理某個尺寸，沒有確認管線和孔是否在同一位置，也未納入安裝偏移和需要保留的腹柱。通過條件需要檢查實際輪廓與空間配合，不能任意把有結構功能的區段當可切空間。",
+    "explanation": "直徑比較只處理某個尺寸，沒有確認管線和孔是否在同一位置，也未納入安裝偏移和需要保留的腹柱。通過條件需要檢查實際輪廓與空間配合，不能任意把有結構功能的區段當可切空間。",
+    "optionExplanations": [
+      "正確：結合尺寸、位置和必須保留的受力材料。",
+      "重量不能確保幾何相容。",
+      "孔寬無法授權在中間削弱主要構件。",
+      "全梁深度不是已開出的實際通道。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P355：開孔鋼梁及組合梁的局部承載與變形",
+        "url": "https://steelconstruction.info.iceblue-digital.co.uk/images/e/e7/SCI_P355.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2026",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2026,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼梁的服務與驗證",
+    "question": "工程課堂規定某專案的設備孔位置以「採用已核准的結構穿孔圖」作為前提。新案把機電版孔矩形外包線畫在一個仍待協調的局部加勁區，哪項最能先排除資料誤判？",
+    "options": [
+      "看見穿管尚未架設就當成可任意移孔",
+      "比對同版次結構與機電孔的實際輪廓、中心、支承位置及加勁範圍",
+      "兩張圖紙張大小一樣就可比對完成",
+      "孔名稱相同就表示坐標完全一致"
+    ],
+    "answer": 1,
+    "solution": "不同專業圖上的相同名稱不保證同坐標及範圍。查核孔形、位置、支承附近以及加勁的實際範圍，可先辨別是否屬圖版或幾何不一致；這不等於力學驗算已完成。",
+    "explanation": "不同專業圖上的相同名稱不保證同坐標及範圍。查核孔形、位置、支承附近以及加勁的實際範圍，可先辨別是否屬圖版或幾何不一致；這不等於力學驗算已完成。",
+    "optionExplanations": [
+      "尚未施工不是可自由修改承力構件的依據。",
+      "正確：對同一致版本和有力學意義的幾何欄位。",
+      "紙張規格不會提供足夠的實體對照證據。",
+      "名稱不替代空間定位資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SCI P355：開孔鋼梁及組合梁的局部承載與變形",
+        "url": "https://steelconstruction.info.iceblue-digital.co.uk/images/e/e7/SCI_P355.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
