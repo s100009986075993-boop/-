@@ -11111,5 +11111,3741 @@ if (typeof originalBank !== "undefined" && originalBank.length === 10841) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3096",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3096,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通櫃檯服務窗的選型及洞口查驗",
+    "question": "校務處設一樘普通櫃檯傳遞窗，門窗表把「骨架預留洞」當作櫃檯員可遞出文件的寬度。應如何修訂？",
+    "options": [
+      "分列施工預留洞口及全開後有效服務開口",
+      "預留洞寬就是取物寬度",
+      "將窗總高度當作服務開口寬",
+      "只標固定玻璃片尺寸即可"
+    ],
+    "answer": 0,
+    "solution": "預留洞是安裝框體的建築接口，服務開口則是窗扇運作後可遞交物件的效用尺寸。邊框、留縫及固定片可能占空間，兩個數值須各自放入圖表，不能由預留洞直接認定文件可通過。",
+    "explanation": "預留洞是安裝框體的建築接口，服務開口則是窗扇運作後可遞交物件的效用尺寸。邊框、留縫及固定片可能占空間，兩個數值須各自放入圖表，不能由預留洞直接認定文件可通過。",
+    "optionExplanations": [
+      "正確：辨別毛胚施工與操作驗收兩個對象",
+      "框與開啟方式會縮減可用寬度",
+      "高度和寬度不可交換",
+      "固定片尺寸不能代表開窗後通口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜服務窗選型、預留及有效通口",
+        "url": "https://www.ready-access.com/faqs-transaction-windows/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3097",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3097,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通櫃檯服務窗的選型及洞口查驗",
+    "question": "外凸服務窗放樣已驗窗檻為水平、兩邊框也各自垂直，但安裝記錄沒有獨立檢查框體方正。依 602 型固定位指引，哪項正確？",
+    "options": [
+      "兩項合格後可略過任何方正指定",
+      "原廠把水平、垂直和方正列為查項，補用實際框角與對位紀錄驗證",
+      "只量室外牆飾面即可代替設備",
+      "窗扇可滑一次即取代三種查項"
+    ],
+    "answer": 1,
+    "solution": "原廠規格明列水平、垂直和方正三項安裝條件，工地記錄應能指出框體是否完整就位。部分面量測合格未必有足夠證據顯示所有角點正確，應按核定查法補足其餘量測，不僅看個別線條。",
+    "explanation": "原廠規格明列水平、垂直和方正三項安裝條件，工地記錄應能指出框體是否完整就位。部分面量測合格未必有足夠證據顯示所有角點正確，應按核定查法補足其餘量測，不僅看個別線條。",
+    "optionExplanations": [
+      "已驗項目不應掩蓋未留紀錄的項目",
+      "正確：依指示逐項取得實物查驗證據",
+      "牆面狀態與窗框實際安裝不同",
+      "一次作動不是可回溯的幾何查核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜602 外凸式服務窗規格（原廠 PDF）",
+        "url": "https://www.ready-access.com/wp-content/uploads/2026/03/Service-Window-Bump-Out-602-spec-sheet.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3098",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3098,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通櫃檯服務窗的選型及洞口查驗",
+    "question": "營運端要在櫃檯遞交 A4 硬殼資料夾，樣品只以鬆紙單張能通過核驗。哪個做法比較切合需求？",
+    "options": [
+      "把紙對折再測即可認定所有件合格",
+      "只比玻璃高度，不須查看物件",
+      "按核定服務開口，同時試驗代表性硬殼與操作取放空間",
+      "所有文件一律轉成電子檔，取消既有驗收"
+    ],
+    "answer": 2,
+    "solution": "選服務開口時要考量實際交付物件，而不只是外框大小。硬殼的外緣、厚度和拿取姿勢與單張紙不同，因此應以代表性實物和常用操作方向核對，才能區分能穿過與能正常取放。",
+    "explanation": "選服務開口時要考量實際交付物件，而不只是外框大小。硬殼的外緣、厚度和拿取姿勢與單張紙不同，因此應以代表性實物和常用操作方向核對，才能區分能穿過與能正常取放。",
+    "optionExplanations": [
+      "紙折起後不再代表指定物件",
+      "玻璃高度未反映實際通道",
+      "正確：用實物與行程查功能",
+      "改行政流程不是原合同的驗收"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜服務窗選型、預留及有效通口",
+        "url": "https://www.ready-access.com/faqs-transaction-windows/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3099",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3099,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通櫃檯服務窗的選型及洞口查驗",
+    "question": "櫃檯桌面已有固定記錄架，採購替代案由可貼著窗框側滑的單扇改為需向櫃檯旋展的窗扇。開口同樣大，審查先看哪個圖？",
+    "options": [
+      "顏色及玻璃貼膜圖",
+      "只比較單次開放的明亮度",
+      "只量窗沿離地高度",
+      "疊合替代窗扇的運動範圍、桌面物件和操作位置"
+    ],
+    "answer": 3,
+    "solution": "服務窗的側滑選項可以讓櫃檯保留備物空間，若改用異向開啟，同樣淨口仍可能占用另一側臺面。放樣應比較實際開啟路徑及日常放置的用品，避免完工後需搬開固定物才能用。",
+    "explanation": "服務窗的側滑選項可以讓櫃檯保留備物空間，若改用異向開啟，同樣淨口仍可能占用另一側臺面。放樣應比較實際開啟路徑及日常放置的用品，避免完工後需搬開固定物才能用。",
+    "optionExplanations": [
+      "色票及玻璃未顯示活動範圍",
+      "光線與運作撞碰不同",
+      "單一標高沒有投影或行程資訊",
+      "正確：由使用空間反查替代窗扇有無干涉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜側滑服務窗上部導引與作業臺面",
+        "url": "https://www.ready-access.com/sliding-service-windows/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3100",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3100,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通櫃檯服務窗的選型及洞口查驗",
+    "question": "題設某窗總預留寬為 1,160 毫米，框外寬為 1,130 毫米，水平兩側對稱，未扣其他構件。每側預留多少？",
+    "options": [
+      "15 毫米",
+      "30 毫米",
+      "45 毫米",
+      "565 毫米"
+    ],
+    "answer": 0,
+    "solution": "預留洞比框外寬多三十毫米，題目明示兩側對稱，左右各分十五毫米。這說明框與洞邊的安裝差值，不是窗扇運作後的取用開口，實裝仍須以核定介面與專案要求為準。",
+    "explanation": "預留洞比框外寬多三十毫米，題目明示兩側對稱，左右各分十五毫米。這說明框與洞邊的安裝差值，不是窗扇運作後的取用開口，實裝仍須以核定介面與專案要求為準。",
+    "optionExplanations": [
+      "正確：先算總差，再按兩側平分",
+      "這是左右合計量",
+      "增加而非平分總差",
+      "量到的是框寬一半，不是縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜服務窗選型、預留及有效通口",
+        "url": "https://www.ready-access.com/faqs-transaction-windows/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3101",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3101,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通櫃檯服務窗的選型及洞口查驗",
+    "question": "型錄同一狹窄窗型列有玻璃系統裝配和砌築開口的不同預留尺度。現場把玻璃版尺寸抄給砌築班。何者適當？",
+    "options": [
+      "同型號就只會有一組預留值",
+      "先辨識實際支承與裝配方式，再用對應表核定開口",
+      "選數值較大的欄就能取代查驗",
+      "將框色改為銀色即可沿用舊孔"
+    ],
+    "answer": 1,
+    "solution": "原廠某些齊平櫃檯窗列多種建築開口，分別供玻璃系統或砌築細部核對。型號只說明成品身份，仍需釐清在該牆如何接入；不能由它是同一窗推論兩種基材的預留值相同。",
+    "explanation": "原廠某些齊平櫃檯窗列多種建築開口，分別供玻璃系統或砌築細部核對。型號只說明成品身份，仍需釐清在該牆如何接入；不能由它是同一窗推論兩種基材的預留值相同。",
+    "optionExplanations": [
+      "單一窗可對應不同安裝界面",
+      "正確：施工開口應按選定方式核定",
+      "較大未必與周界固定相合",
+      "框色不改變洞口接口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜Flushmount 3／3T／3X 安裝原廠 PDF",
+        "url": "https://www.ready-access.com/wp-content/uploads/2018/10/Flushmount-3-3T-and-3X-Installation-Service-Operations-Manual.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3102",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3102,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通櫃檯服務窗的選型及洞口查驗",
+    "question": "指定靠外側齊平安裝的服務窗，下框與臺面板裝妥後卻被外側新包板覆蓋一段，施工班只從室內看窗框直線。要補什麼？",
+    "options": [
+      "用室內立面直線即可判斷外側",
+      "只問臺面面材有沒有到齊",
+      "在剖面查窗框、臺面及外飾完成面是否仍符合核定齊平位置",
+      "把包板貼到所有窗框位置遮掉落差"
+    ],
+    "answer": 2,
+    "solution": "齊平安裝描述窗單元和完成表面的相對位置，不是窗框單獨看來是否筆直。外板後加可能改變原來平齊的控制線，應用外側剖面及實物量測核對框與櫃檯相接的完整界面。",
+    "explanation": "齊平安裝描述窗單元和完成表面的相對位置，不是窗框單獨看來是否筆直。外板後加可能改變原來平齊的控制線，應用外側剖面及實物量測核對框與櫃檯相接的完整界面。",
+    "optionExplanations": [
+      "室內直線不說明外面是否齊平",
+      "材料到貨不代表剖面接合正確",
+      "正確：用共同完成面為基準檢查",
+      "遮蓋不是恢復核定相對位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜Flushmount 3／3T／3X 安裝原廠 PDF",
+        "url": "https://www.ready-access.com/wp-content/uploads/2018/10/Flushmount-3-3T-and-3X-Installation-Service-Operations-Manual.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3103",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3103,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通櫃檯服務窗的選型及洞口查驗",
+    "question": "接待窗型錄寫有免下軌的平臺面，交貨後工班要在臺面加一條普通滑槽替代原裝導引構件。如何確認？",
+    "options": [
+      "滑窗都需下軌，所以直接加",
+      "加了槽就一定合規",
+      "玻璃片能立住便不用問",
+      "按型號和原機構核對上方導動及指定臺面細部，不任意改裝"
+    ],
+    "answer": 3,
+    "solution": "有些原廠方案由上方滾輪等機構作用而保留滑窗下部平整，這和另用地檻滑槽的構造不同。應依實際機構查驗而非套用通用窗配件；擅加槽件也可能改變遞物平面及清理方式。",
+    "explanation": "有些原廠方案由上方滾輪等機構作用而保留滑窗下部平整，這和另用地檻滑槽的構造不同。應依實際機構查驗而非套用通用窗配件；擅加槽件也可能改變遞物平面及清理方式。",
+    "optionExplanations": [
+      "不同滑窗機構不必照抄相同軌道",
+      "增設未證明和原運動機構相容",
+      "能立住不是作動及臺面驗收",
+      "正確：辨別真正導引構件及核定介面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜側滑服務窗上部導引與作業臺面",
+        "url": "https://www.ready-access.com/sliding-service-windows/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3104",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3104,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通櫃檯服務窗的選型及洞口查驗",
+    "question": "原定服務窗工廠已預組並測試。承包商以原廠測試單為由，不願在固定後檢查啟閉。何者恰當？",
+    "options": [
+      "工廠測試確認出廠狀態，現場仍需查裝框後完整啟閉",
+      "出廠有測試便免查所有現場條件",
+      "現場只拍玻璃無破損即完成",
+      "不檢查窗扇可避免日後磨耗"
+    ],
+    "answer": 0,
+    "solution": "原廠在出貨前可驗窗體本身，但現場的固定、洞口或臺面條件可能影響窗扇運作。交付仍需按核定狀態試啟閉，確認裝入建築後沒有配合不良，不應將出廠證明當成對整個設置的驗收。",
+    "explanation": "原廠在出貨前可驗窗體本身，但現場的固定、洞口或臺面條件可能影響窗扇運作。交付仍需按核定狀態試啟閉，確認裝入建築後沒有配合不良，不應將出廠證明當成對整個設置的驗收。",
+    "optionExplanations": [
+      "正確：保留工廠與現場不同證據",
+      "出廠證書未包含實際洞口偏差",
+      "玻璃完好不能證明可順暢操作",
+      "空載試運轉是發現施工問題的方法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜Flushmount 3／3T／3X 安裝原廠 PDF",
+        "url": "https://www.ready-access.com/wp-content/uploads/2018/10/Flushmount-3-3T-and-3X-Installation-Service-Operations-Manual.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3105",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3105,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通櫃檯服務窗的選型及洞口查驗",
+    "question": "兩處普通服務窗外觀一致，甲配置手開手關，乙設手開自回。工班只看到兩個窗都能用手打開就判同型。應怎麼查？",
+    "options": [
+      "手拉可開足以驗證兩種所有功能",
+      "把開啟及放手後的關閉行為分別按核定方式驗收",
+      "都拉到同高度用力關即可不查",
+      "只看握把顏色區分兩種即可"
+    ],
+    "answer": 1,
+    "solution": "手動開啟是兩型都可有的前半動作，不表示關窗的方法一樣。採手開自回的產品要另確認釋放後的功能；因此樣區和交付應按副表所列的作動方式逐項測試，而不是以同一手開動作代表。",
+    "explanation": "手動開啟是兩型都可有的前半動作，不表示關窗的方法一樣。採手開自回的產品要另確認釋放後的功能；因此樣區和交付應按副表所列的作動方式逐項測試，而不是以同一手開動作代表。",
+    "optionExplanations": [
+      "沒有查放開後的原定功能",
+      "正確：分別驗兩個運作階段",
+      "直接用力關跳過自回試驗",
+      "握把色不能顯示作動特性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜服務窗選型、預留及有效通口",
+        "url": "https://www.ready-access.com/faqs-transaction-windows/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3106",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3106,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通櫃檯服務窗的選型及洞口查驗",
+    "question": "某服務窗圖說原定小件遞交使用平口，後改為較高的臺面龍頭組件旁配置服務窗。施工班說臺面高度一樣，窗可照舊。何者最有用？",
+    "options": [
+      "臺面總高度相同即沒有干涉",
+      "計算兩座櫃檯總面積即可",
+      "續查相鄰配件的高度、服務通口和使用位置的實際關係",
+      "將通口縮小便一定更容易操作"
+    ],
+    "answer": 2,
+    "solution": "原廠建議服務開口和配件在設計階段一起選定。新增物件即使未改檯面標高，仍可能讓人伸手或讓物件通過的空間縮短；驗收應以實做配件的外形和位置核對，而非只比較桌面基準。",
+    "explanation": "原廠建議服務開口和配件在設計階段一起選定。新增物件即使未改檯面標高，仍可能讓人伸手或讓物件通過的空間縮短；驗收應以實做配件的外形和位置核對，而非只比較桌面基準。",
+    "optionExplanations": [
+      "新增物件仍會占用放樣區",
+      "面積沒有說明相對方向及高度",
+      "正確：依實際操作面檢查交互影響",
+      "縮口未查附件是否占住原需求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜服務窗選型、預留及有效通口",
+        "url": "https://www.ready-access.com/faqs-transaction-windows/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3107",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3107,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通櫃檯服務窗的選型及洞口查驗",
+    "question": "同款滑動式服務窗因需縮減高度，上方增固定採光橫窗，但櫃檯遞件淨空未更新。哪個送審順序適當？",
+    "options": [
+      "只把立面開孔畫滿",
+      "橫窗收到就直接放行",
+      "任意去掉窗體上框使開口回到原尺寸",
+      "各自核對固定橫窗及可開服務段尺寸，並重新確認總洞高"
+    ],
+    "answer": 3,
+    "solution": "固定採光橫窗可以是整體外框的一部分，但它不會增加可通過的服務開口。若總外高不變，上方增件可能讓活動區不同，需讓料表與剖面同時標出各自高度及使用通道，不混用。",
+    "explanation": "固定採光橫窗可以是整體外框的一部分，但它不會增加可通過的服務開口。若總外高不變，上方增件可能讓活動區不同，需讓料表與剖面同時標出各自高度及使用通道，不混用。",
+    "optionExplanations": [
+      "外形填滿未辨別可開與固定板",
+      "到貨不能證明核定接口不變",
+      "刪除外框是未核定改裝",
+      "正確：依開口功能拆開各部分進行審核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜服務窗選型、預留及有效通口",
+        "url": "https://www.ready-access.com/faqs-transaction-windows/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3108",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3108,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通櫃檯服務窗的選型及洞口查驗",
+    "question": "某玻璃窗模組售後需要辨認安裝批次。驗收資料只寫「接待滑窗一扇」，沒有原廠序號或安裝日期。什麼補記最有用？",
+    "options": [
+      "記實際序號、安裝日期與所在櫃檯，對照所用型號",
+      "僅寫施工班的制服顏色",
+      "將同類所有窗用同一序號紀錄",
+      "只保留一張沒有標示區位的立面照片"
+    ],
+    "answer": 0,
+    "solution": "原廠手冊要求留下序號和安裝日期供後續查找。施工移交時把這些資料對應到具體窗位及操作配置，可以查出哪一件需復驗或使用哪份手冊，不應把全案同型窗視為同一實體。",
+    "explanation": "原廠手冊要求留下序號和安裝日期供後續查找。施工移交時把這些資料對應到具體窗位及操作配置，可以查出哪一件需復驗或使用哪份手冊，不應把全案同型窗視為同一實體。",
+    "optionExplanations": [
+      "正確：建立可回溯的成品與位置關係",
+      "制服色不是設備身分",
+      "同一序號失去對單件的追查",
+      "缺乏區位的照片不足以對應設備"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜Flushmount 3／3T／3X 安裝原廠 PDF",
+        "url": "https://www.ready-access.com/wp-content/uploads/2018/10/Flushmount-3-3T-and-3X-Installation-Service-Operations-Manual.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3109",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3109,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通櫃檯服務窗的選型及洞口查驗",
+    "question": "某辦公櫃檯的環境需由雙向滑開，採購只拿單側滑動款的面積小樣下單。收貨前最該核對哪一欄？",
+    "options": [
+      "只比玻璃片材的反光",
+      "確認窗扇打開方式及本案服務方向，不能只用相同框寬下單",
+      "比較各窗戶物流日期",
+      "選有更多封邊顏色的成品即可"
+    ],
+    "answer": 1,
+    "solution": "原廠分類有單扇側滑、雙向分開等不同服務窗機構。即使二者同寬，活動扇的行程、客人和員工的位置及收口不一定相同，正式料表應列核定的活動或固定配置及服務方向。",
+    "explanation": "原廠分類有單扇側滑、雙向分開等不同服務窗機構。即使二者同寬，活動扇的行程、客人和員工的位置及收口不一定相同，正式料表應列核定的活動或固定配置及服務方向。",
+    "optionExplanations": [
+      "反光不是開啟構造資料",
+      "正確：依實際分扇與操作需求複核",
+      "送到日期與開閉行程無關",
+      "顏色不會讓單扇變雙向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜服務窗選型、預留及有效通口",
+        "url": "https://www.ready-access.com/faqs-transaction-windows/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3110",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3110,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "服務窗遞物架與櫃檯安裝協調",
+    "question": "Ready Access 加裝不鏽鋼遞物架的放線只標牆飾面中央。窗檻較原預測內縮，廠商想讓架後緣隨意停在距窗檻處。何者較合適？",
+    "options": [
+      "只要架在窗下即可",
+      "以正面水平線代替平面查驗",
+      "按成品支架和窗檻核定剖面，試配架面後緣的實際銜接",
+      "不相接就直接加一條鬆動木片"
+    ],
+    "answer": 2,
+    "solution": "原廠的加掛架利用配套支架讓架片向內滑到相鄰窗檻。固定支架位置和可用調整量要配合已完成的窗檻；若先照牆中心固定，仍可能在取物面之間留下不合設計的落差。",
+    "explanation": "原廠的加掛架利用配套支架讓架片向內滑到相鄰窗檻。固定支架位置和可用調整量要配合已完成的窗檻；若先照牆中心固定，仍可能在取物面之間留下不合設計的落差。",
+    "optionExplanations": [
+      "上下位置並未說明後緣是否接到窗檻",
+      "水平線不足以顯示進深和接觸",
+      "正確：把已裝實物的相對位置納入試配",
+      "鬆墊不是核定臺面介面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜不鏽鋼遞物架與滑入式配套支架",
+        "url": "https://www.ready-access.com/stainless-steel-shelves/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3111",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3111,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "服務窗遞物架與櫃檯安裝協調",
+    "question": "接待側需一處獨立的寫字架，施工主任習慣把它畫成窗體內建托板，不在牆面另附任何支承詳圖。何者恰當？",
+    "options": [
+      "兩種架子一律由玻璃窗扇承托",
+      "寫字架看似平直便不用標固定",
+      "只增加臺面上方的文字圖便可",
+      "分清獨立牆掛架與內建暫放架，分別查核定支架和固定基材"
+    ],
+    "answer": 3,
+    "solution": "配套寫字架可由牆面自行承掛，有些服務窗則把托板整合到窗體內側。即使外露表面都是不鏽鋼，也須查支承如何和窗框或建築相接，不能省略獨立牆架的固定詳圖。",
+    "explanation": "配套寫字架可由牆面自行承掛，有些服務窗則把托板整合到窗體內側。即使外露表面都是不鏽鋼，也須查支承如何和窗框或建築相接，不能省略獨立牆架的固定詳圖。",
+    "optionExplanations": [
+      "玻璃扇不是題設的寫字架支承",
+      "線形不表示固定已設計",
+      "文字圖不說明承面和支架",
+      "正確：能依兩類配件實際支承不同分開驗收"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜不鏽鋼遞物架與滑入式配套支架",
+        "url": "https://www.ready-access.com/stainless-steel-shelves/"
+      },
+      {
+        "title": "Ready Access｜602 外凸式服務窗規格（原廠 PDF）",
+        "url": "https://www.ready-access.com/wp-content/uploads/2026/03/Service-Window-Bump-Out-602-spec-sheet.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3112",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3112,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "服務窗遞物架與櫃檯安裝協調",
+    "question": "Ready Access 的兩種遞物架寬為 47½、53½ 吋，備料已留一支寬同 47½ 吋的架。改用寬 53½ 吋的款式、並以原中心線置中時，每側比原來多伸多少？",
+    "options": [
+      "3 吋",
+      "6 吋",
+      "10 吋",
+      "1½ 吋"
+    ],
+    "answer": 0,
+    "solution": "兩套架寬相減為六吋，題目指定以同一中心安裝，所以額外長度平均分配到兩側，各三吋。結果可先用來協調窗旁設備的平面位置，仍要按定案樣件查所有實際周圍淨空。",
+    "explanation": "兩套架寬相減為六吋，題目指定以同一中心安裝，所以額外長度平均分配到兩側，各三吋。結果可先用來協調窗旁設備的平面位置，仍要按定案樣件查所有實際周圍淨空。",
+    "optionExplanations": [
+      "正確：以整片寬差按中心分配",
+      "只是兩側合計的寬差",
+      "這是產品的深度欄位",
+      "將六吋差值多除一次"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜不鏽鋼遞物架與滑入式配套支架",
+        "url": "https://www.ready-access.com/stainless-steel-shelves/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3113",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3113,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "服務窗遞物架與櫃檯安裝協調",
+    "question": "兩種 Quikserv 一體成型的不鏽鋼遞交盤都標有「有效傳遞區」。木作拿有效面寬作臺面開孔值，不設留邊。怎麼修正？",
+    "options": [
+      "有效寬就是外殼所有孔位",
+      "分開標註有效交物範圍、盤外輪廓及經確認的施工開孔",
+      "將臺面開孔按盤表面顏色估算",
+      "把下方所有背襯拆掉直到盤能進去"
+    ],
+    "answer": 1,
+    "solution": "原廠規格所寫的有效傳遞尺寸只說明可遞交的區域，不必等於盤外殼的尺寸，也不能代替臺面的開孔樣板。送審須把實件外緣、支承及施工留口配合畫清楚，才能確認裝妥和實用兩者。",
+    "explanation": "原廠規格所寫的有效傳遞尺寸只說明可遞交的區域，不必等於盤外殼的尺寸，也不能代替臺面的開孔樣板。送審須把實件外緣、支承及施工留口配合畫清楚，才能確認裝妥和實用兩者。",
+    "optionExplanations": [
+      "功能區寬不包含所有盤體邊緣",
+      "正確：各個尺寸先指定基準再核可用性",
+      "色澤無法供現場開口定位",
+      "拆背襯會改變既有櫃體構造"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Quikserv｜產品規範 2.11 遞交盤與書寫架（原廠 PDF）",
+        "url": "https://www.quikserv.com/wp-content/uploads/2019/04/QuikservSpecs_CompleteProductLine_Jan2015.pdf#page=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3114",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3114,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "服務窗遞物架與櫃檯安裝協調",
+    "question": "QSS-916 書寫架和 QSS-7S 配套罩件在規格表上外廓相同。發料員準備把單一罩件當作完整的書寫架交付。何者適當？",
+    "options": [
+      "長和寬相同即可交貨",
+      "兩件都不鏽鋼即可混用",
+      "按各料號功能分別查主架及配套罩件，不互代",
+      "只比箱重，越重便是完整架"
+    ],
+    "answer": 2,
+    "solution": "供應商以不同料號標出架體及與其搭配的罩件。兩者投影尺寸可以一致，卻可能分別承擔放物表面和包覆等用途；應依核定清單核對整套有無缺件，而非用相同長寬推定等效。",
+    "explanation": "供應商以不同料號標出架體及與其搭配的罩件。兩者投影尺寸可以一致，卻可能分別承擔放物表面和包覆等用途；應依核定清單核對整套有無缺件，而非用相同長寬推定等效。",
+    "optionExplanations": [
+      "幾何相同不說明有承放界面",
+      "材料相似不代表同一成品",
+      "正確：對應型號辨別配套及主件",
+      "重量也不能顯示少了哪個組件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Quikserv｜產品規範 2.11 遞交盤與書寫架（原廠 PDF）",
+        "url": "https://www.quikserv.com/wp-content/uploads/2019/04/QuikservSpecs_CompleteProductLine_Jan2015.pdf#page=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3115",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3115,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "服務窗遞物架與櫃檯安裝協調",
+    "question": "核定不鏽鋼書寫架帶有工廠預沖孔。貼磚版與原背板安排不同，孔落在不能當固定基材的位置。配件可上牆嗎？",
+    "options": [
+      "預沖孔必然在任何牆面都可直接使用",
+      "穿過瓷磚就必然找到原設背襯",
+      "只在外觀表塗漆來標記不合點",
+      "先核定適當支承位置與連接細部，保證掛件按成套圖可固定"
+    ],
+    "answer": 3,
+    "solution": "書寫架的預沖孔只確定配件本身的加工位置，無法保證所有施工基材都在孔後。更換牆面層次時應核對支架到背襯的實際路徑，不能由產品有出廠孔便視為牆面也已可安裝。",
+    "explanation": "書寫架的預沖孔只確定配件本身的加工位置，無法保證所有施工基材都在孔後。更換牆面層次時應核對支架到背襯的實際路徑，不能由產品有出廠孔便視為牆面也已可安裝。",
+    "optionExplanations": [
+      "加工孔不是建築支承條件的證明",
+      "穿過飾面可能仍未到核定支承",
+      "塗記不能形成有效固定點",
+      "正確：對照構件孔與實際基礎的相容性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Quikserv｜產品規範 2.11 遞交盤與書寫架（原廠 PDF）",
+        "url": "https://www.quikserv.com/wp-content/uploads/2019/04/QuikservSpecs_CompleteProductLine_Jan2015.pdf#page=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3116",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3116,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "服務窗遞物架與櫃檯安裝協調",
+    "question": "Bump Out 602 原廠規定從室外向窗定義滑向。室內單位寫「往左」卻未標觀察側，材料表已開始製作。最適合怎麼處理？",
+    "options": [
+      "用原廠定義從室外視角標滑向，再與室內使用圖交叉核對",
+      "室內外看到的左右必相同",
+      "以插架長度推導窗扇滑向",
+      "兩側方向名稱可任意選並不用改圖"
+    ],
+    "answer": 0,
+    "solution": "以窗的內外相對兩側觀看，對同一動作的左右描述會互反。原廠已就選型指定從室外看，料表應用同樣視角並在操作圖上交叉確認，就不會出現送到現場才知道是鏡向。",
+    "explanation": "以窗的內外相對兩側觀看，對同一動作的左右描述會互反。原廠已就選型指定從室外看，料表應用同樣視角並在操作圖上交叉確認，就不會出現送到現場才知道是鏡向。",
+    "optionExplanations": [
+      "正確：同一標註規則避免不同視角誤讀",
+      "視角顛倒時左右會反過來",
+      "遞物架尺寸不會給出滑向",
+      "未定位觀看側仍有兩種讀法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜602 外凸式服務窗規格（原廠 PDF）",
+        "url": "https://www.ready-access.com/wp-content/uploads/2026/03/Service-Window-Bump-Out-602-spec-sheet.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3117",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3117,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "服務窗遞物架與櫃檯安裝協調",
+    "question": "Ready Access 外凸服務窗的規格同時列框寬、高和凸出深度。廠商把尺寸縮為寬高兩欄，不願把深度畫在臺面及外牆剖面。哪項審查最能防漏？",
+    "options": [
+      "只要寬高正確就沒有外凸尺寸的影響",
+      "把深度落到剖面與相鄰臺面、通行界面一起查",
+      "門窗型錄照片看起來薄就不必畫",
+      "將檯面放大可取消所有深度控制"
+    ],
+    "answer": 1,
+    "solution": "此類窗的凸出深度是不同於洞口寬高的第三個外廓方向，會影響與櫃檯、牆身及周圍使用空間的關係。審查須將型號實際深度畫進剖面，不能從正立面沒擋到東西就推論可裝。",
+    "explanation": "此類窗的凸出深度是不同於洞口寬高的第三個外廓方向，會影響與櫃檯、牆身及周圍使用空間的關係。審查須將型號實際深度畫進剖面，不能從正立面沒擋到東西就推論可裝。",
+    "optionExplanations": [
+      "寬高只描述正面投影",
+      "正確：剖面能對到凸出方向和鄰接物",
+      "照片角度會掩蓋深度",
+      "加大臺面不一定處理外側占用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜602 外凸式服務窗規格（原廠 PDF）",
+        "url": "https://www.ready-access.com/wp-content/uploads/2026/03/Service-Window-Bump-Out-602-spec-sheet.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3118",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3118,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "服務窗遞物架與櫃檯安裝協調",
+    "question": "同一外凸服務窗有手開自回及另一種電動配置。既有粗配圖只在手開型部位標「無電源」，有人將該註複製到電動窗。怎麼在施工前處理？",
+    "options": [
+      "門窗框同型就一律無電",
+      "把機電設備畫在別案平面即可",
+      "依選定的作動型式逐樘核對是否需電源及其規定接口",
+      "等裝完完全不能運轉再試接"
+    ],
+    "answer": 2,
+    "solution": "原廠說明對手開自回和電動選項列不同機電需求。雖然可共享某些窗框選型，電動配置仍需要對應的供電介面；備料表與機電剖面要同期校驗，不能將無電的安裝註記套用。",
+    "explanation": "原廠說明對手開自回和電動選項列不同機電需求。雖然可共享某些窗框選型，電動配置仍需要對應的供電介面；備料表與機電剖面要同期校驗，不能將無電的安裝註記套用。",
+    "optionExplanations": [
+      "共框不表示驅動需求相同",
+      "別案圖未定位本設備",
+      "正確：依實際作動選項查接口",
+      "延後可能須拆去已完成飾面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜602 外凸式服務窗規格（原廠 PDF）",
+        "url": "https://www.ready-access.com/wp-content/uploads/2026/03/Service-Window-Bump-Out-602-spec-sheet.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3119",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3119,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "服務窗遞物架與櫃檯安裝協調",
+    "question": "一座靠外側的齊平型服務窗已試掛，臺面上方的一段框按手冊基準需能避免水往室內積流。工班為與室內櫃檯填縫齊線把框略朝室內斜。怎麼判定？",
+    "options": [
+      "向內斜可讓水往室外排",
+      "只問是否室內看得見斜度",
+      "窗框扇無碰撞即免檢查排水",
+      "按所選窗手冊查適當的框面坡向，不以室內飾線取代"
+    ],
+    "answer": 3,
+    "solution": "特定室外齊平窗的手冊提醒定位時須注意框與水的排向，避免雨水留向室內。外露飾面的齊線是另一項安裝檢查，不能因內側裝修容易收邊便忽略受水位置的核定坡向。",
+    "explanation": "特定室外齊平窗的手冊提醒定位時須注意框與水的排向，避免雨水留向室內。外露飾面的齊線是另一項安裝檢查，不能因內側裝修容易收邊便忽略受水位置的核定坡向。",
+    "optionExplanations": [
+      "斜向相反不能推出水向外排",
+      "肉眼是否看到不表示排向正確",
+      "開窗順暢並未驗證受水方面",
+      "正確：依型號的坡向要求及實際受水界面核對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜Flushmount 3／3T／3X 安裝原廠 PDF",
+        "url": "https://www.ready-access.com/wp-content/uploads/2018/10/Flushmount-3-3T-and-3X-Installation-Service-Operations-Manual.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3120",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3120,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "服務窗遞物架與櫃檯安裝協調",
+    "question": "原廠將某齊平服務窗列為「下窗檻無滑軌的作業面」。交付時承包商只拍了窗扇滑到全開，先前的檯面補條卻留在板與窗檻之間作永久明條。最該另外查什麼？",
+    "options": [
+      "按核定臺面及窗檻接續檢查卡縫、可清潔性和實際遞物",
+      "開得順就可省去所有其餘查項",
+      "只量下方補條總重量",
+      "在補條畫一條平面線即可宣告完成"
+    ],
+    "answer": 0,
+    "solution": "原廠用無下軌窗檻來保留工作面的用途，後加補條可能形成接縫、積污處或阻礙滑過小物。完整驗收既要試開閉也要查接物平面和清理狀態，不可只有一張全開照片。",
+    "explanation": "原廠用無下軌窗檻來保留工作面的用途，後加補條可能形成接縫、積污處或阻礙滑過小物。完整驗收既要試開閉也要查接物平面和清理狀態，不可只有一張全開照片。",
+    "optionExplanations": [
+      "正確：檢查未被作動照片涵蓋的工作面",
+      "順暢不表示工作面無缺點",
+      "零件重量不說明縫口是否適用",
+      "畫線沒有移除異常的接縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜Flushmount 3／3T／3X 安裝原廠 PDF",
+        "url": "https://www.ready-access.com/wp-content/uploads/2018/10/Flushmount-3-3T-and-3X-Installation-Service-Operations-Manual.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3121",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3121,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "服務窗遞物架與櫃檯安裝協調",
+    "question": "一處加掛架可依產品說明位於室內側或室外側。室內版本的支架與接收物都已確認，另一處改到室外後要不要直接沿用原註記？",
+    "options": [
+      "原廠可室外就無任何額外檢查",
+      "依實際安裝側別檢查支承、與窗檻銜接及本案完成接口",
+      "只須讓螺帽能藏在室內",
+      "以同塊鋼板厚度當通用條件"
+    ],
+    "answer": 1,
+    "solution": "成品架可以規劃在兩側，但具體設置不同，牆飾面、固定方式以及和窗檻相碰的位置須重新協調。原廠標示可供室外使用，並不會讓此前在室內驗收的接口，自動對室外有效。",
+    "explanation": "成品架可以規劃在兩側，但具體設置不同，牆飾面、固定方式以及和窗檻相碰的位置須重新協調。原廠標示可供室外使用，並不會讓此前在室內驗收的接口，自動對室外有效。",
+    "optionExplanations": [
+      "允許用途與對本案已檢不同",
+      "正確：用新的完成側確認連接和實用",
+      "螺帽是否可見不是唯一條件",
+      "板厚不能取代支承與安裝剖面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜不鏽鋼遞物架與滑入式配套支架",
+        "url": "https://www.ready-access.com/stainless-steel-shelves/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3122",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3122,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "服務窗遞物架與櫃檯安裝協調",
+    "question": "型錄給某雙滑窗的玻璃及不同櫃檯空間選項。工班已收到整套窗，但核定下方清理及備物需求已列入櫃檯配置，物業提議臨場直接把窗上的指定托架省掉。怎麼處理？",
+    "options": [
+      "任何托架都屬運輸用，可以取除",
+      "能開窗就代表托架功能可忽略",
+      "查核固定托架是否為原選型的實用附件，若要變更用正式程序核定",
+      "從竣工圖刪去托架即可免驗收"
+    ],
+    "answer": 2,
+    "solution": "服務窗型錄把玻璃、活動件與必要或可選的備物附件分開，實際運用須看本案如何訂與如何裝。某配件要拿掉，不能僅因開窗仍正常；事先查其附屬功能及窗體接口，再按核定程序決定。",
+    "explanation": "服務窗型錄把玻璃、活動件與必要或可選的備物附件分開，實際運用須看本案如何訂與如何裝。某配件要拿掉，不能僅因開窗仍正常；事先查其附屬功能及窗體接口，再按核定程序決定。",
+    "optionExplanations": [
+      "未識別料號及用途就誤判是包材",
+      "正常開窗不等於備物功能保持",
+      "正確：用功能與連接說明是否屬核定附件",
+      "刪圖不會使未經核准的變更成立"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ready Access｜服務窗選型、預留及有效通口",
+        "url": "https://www.ready-access.com/faqs-transaction-windows/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3123",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3123,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "服務窗遞物架與櫃檯安裝協調",
+    "question": "Quikserv 原廠的兩種一體遞交盤有效傳遞面分別為 8×9 吋、10×14 吋，題設只以矩形投影算可用面積。大盤比小盤多多少？",
+    "options": [
+      "14 平方吋",
+      "72 平方吋",
+      "140 平方吋",
+      "68 平方吋"
+    ],
+    "answer": 3,
+    "solution": "有效投影面積分別是八乘九等於七十二、十乘十四等於一百四十平方吋，兩者之差為六十八。這是比較物件取放可用面，不是臺面裁孔尺寸，也沒有把有效深度乘成空間容量。",
+    "explanation": "有效投影面積分別是八乘九等於七十二、十乘十四等於一百四十平方吋，兩者之差為六十八。這是比較物件取放可用面，不是臺面裁孔尺寸，也沒有把有效深度乘成空間容量。",
+    "optionExplanations": [
+      "這是其中一種的長向尺寸，不是面積差",
+      "這是小盤有效面積",
+      "這是大盤有效面積",
+      "正確：依題設分算兩矩形，再求差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Quikserv｜產品規範 2.11 遞交盤與書寫架（原廠 PDF）",
+        "url": "https://www.quikserv.com/wp-content/uploads/2019/04/QuikservSpecs_CompleteProductLine_Jan2015.pdf#page=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2456",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2456,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "鋸齒形屋頂模型整體長軸東西向；一組新採光高窗另在屋面轉向。若要查它會看見哪些天區，應從哪個方向判讀？",
+    "options": [
+      "採光玻璃的實際外向法線",
+      "建築入口門牌朝向",
+      "最長室內走廊方向",
+      "整個建築一律取長軸"
+    ],
+    "answer": 0,
+    "solution": "高位開口可在屋頂有別於建築立面或長軸的方向。應由玻璃所在平面確認其外向法線，再利用當地北向、坡度和周邊輪廓判讀所見天空與太陽路徑。建築軸向不足以推定每個開口的受光。",
+    "explanation": "高位開口可在屋頂有別於建築立面或長軸的方向。應由玻璃所在平面確認其外向法線，再利用當地北向、坡度和周邊輪廓判讀所見天空與太陽路徑。建築軸向不足以推定每個開口的受光。",
+    "optionExplanations": [
+      "正確：法線對應玻璃實際面向",
+      "入口未必平行玻璃",
+      "走廊不是室外天區邊界",
+      "整體軸向無法代替局部朝向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：建築圍護與屋頂採光策略",
+        "url": "https://www.energy.gov/cmei/buildings/zeb-technologies-building-envelope-architectural-considerations"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2457",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2457,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "模型用台灣基地實際經緯度，屋頂北向採光亭上午仍有直射進入。設計人員以高緯度教科書示意否認結果。怎麼查？",
+    "options": [
+      "先把軟體所有直射關掉",
+      "依當地太陽位置、開口法線與遮蔽輪廓驗證當時入射",
+      "任何北向窗一年都不會曬到",
+      "只核對外牆顏色"
+    ],
+    "answer": 1,
+    "solution": "北向通常有利於取得漫射天光，但這不是所有緯度、日期和時刻的幾何定律。應核對真北、試算時間及太陽方位與高度，再在剖面追蹤直射光是否穿越開口，不能拿不同地區的示意遮蓋在地條件。",
+    "explanation": "北向通常有利於取得漫射天光，但這不是所有緯度、日期和時刻的幾何定律。應核對真北、試算時間及太陽方位與高度，再在剖面追蹤直射光是否穿越開口，不能拿不同地區的示意遮蓋在地條件。",
+    "optionExplanations": [
+      "此舉使原現象無法判定",
+      "正確：按實際太陽向量查玻璃是否受直射",
+      "將一般傾向誤為無例外",
+      "顏色不決定陽光有沒有照入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室：採光與窗戶最佳實務，屋頂高窗",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=111"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2458",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2458,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "同樣三列鋸齒採光窗，甲乙的玻璃尺寸完全相同，但乙在外側新增設備平台。要判斷照度為何變低，第一份應補的是什麼？",
+    "options": [
+      "各燈具型號表",
+      "外牆隔熱厚度",
+      "把平台、窗和各方向天空遮擋畫在同剖面的圖",
+      "清潔用品採購簿"
+    ],
+    "answer": 2,
+    "solution": "平台即使不接觸玻璃，也可能遮掉開口原來看得見的天空，或改變對玻璃有貢獻的反射。先核對鄰近屋脊、設備以及窗的相對幾何，才有辦法把遮蔽與玻璃變更區分；外觀不變不代表光通量不變。",
+    "explanation": "平台即使不接觸玻璃，也可能遮掉開口原來看得見的天空，或改變對玻璃有貢獻的反射。先核對鄰近屋脊、設備以及窗的相對幾何，才有辦法把遮蔽與玻璃變更區分；外觀不變不代表光通量不變。",
+    "optionExplanations": [
+      "電燈表不能表示屋頂遮蔽",
+      "跟玻璃所見天區沒有直接關係",
+      "正確：可檢查實際遮擋而不用猜測玻璃狀況",
+      "不能說明外部遮蔽方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部高性能校舍手冊：鋸齒形高位採光及斷面遮光",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=72"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2459",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2459,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "鋸齒屋頂下方要加一道維修走道，光模擬只有平面開口位置，沒有走道底高。補圖時應優先納入什麼？",
+    "options": [
+      "排班表",
+      "牆面粉刷品牌",
+      "地坪圖案",
+      "工作面、採光窗與走道遮光的實際高度"
+    ],
+    "answer": 3,
+    "solution": "高窗來光須經過屋架和室內空間才能到工作面。只看平面不能分辨走道是在光路之上、之下或剛好截斷來光。應在同一剖面檢查發光方向、可反射表面與設計工作面的高度，才可比較配置。",
+    "explanation": "高窗來光須經過屋架和室內空間才能到工作面。只看平面不能分辨走道是在光路之上、之下或剛好截斷來光。應在同一剖面檢查發光方向、可反射表面與設計工作面的高度，才可比較配置。",
+    "optionExplanations": [
+      "沒有交代光線的立體路徑",
+      "材料品牌不是實際反射性，也未定位遮擋",
+      "圖案不能補出走道高度",
+      "正確：可核對工作面上方的有效光路"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部高性能校舍手冊：鋸齒形高位採光及斷面遮光",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=72"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2460",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2460,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "同一路線上由屋頂採光亭採光，等距四點的照度是 240、360、420、580 lx。題定均勻度為最小值除算術平均。是多少？",
+    "options": [
+      "0.60",
+      "0.41",
+      "0.69",
+      "0.24"
+    ],
+    "answer": 0,
+    "solution": "四個點的總和是一千六百勒克斯，平均四百勒克斯；最小值為二百四十。用最小值除平均得到零點六。這是本題約定的均勻度定義，不能拿最大值或不同網格的樣點隨意替代分子或分母。",
+    "explanation": "四個點的總和是一千六百勒克斯，平均四百勒克斯；最小值為二百四十。用最小值除平均得到零點六。這是本題約定的均勻度定義，不能拿最大值或不同網格的樣點隨意替代分子或分母。",
+    "optionExplanations": [
+      "正確：二百四十除四百即為比值",
+      "近似把最小值除最大值",
+      "採錯分子或分母",
+      "比值不是照度小數寫法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室：採光與窗戶最佳實務，屋頂高窗",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=111"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2461",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2461,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "工坊改採兩排屋頂高窗，平均工作面照度沒降低，但有數條走道變得更暗。哪一份結果最能查出變差的位置？",
+    "options": [
+      "只列全空間平均",
+      "保留同一工作面網格及各點數值，標出暗區",
+      "單看屋頂窗玻璃面積",
+      "把現場每列資料只留最亮點"
+    ],
+    "answer": 1,
+    "solution": "平均值會把靠窗亮帶和跨間暗帶混在一起，可能在局部退化時仍維持原值。比較配置時應保留同一坐標網格及使用高度，再對照各點和主要通道，才能找到哪道屋架或哪段間距需要調整。",
+    "explanation": "平均值會把靠窗亮帶和跨間暗帶混在一起，可能在局部退化時仍維持原值。比較配置時應保留同一坐標網格及使用高度，再對照各點和主要通道，才能找到哪道屋架或哪段間距需要調整。",
+    "optionExplanations": [
+      "不會指示位置",
+      "正確：同網格可逐點對照亮暗變化",
+      "開口面積不足以說明分布",
+      "故意漏掉照度不足位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室：採光與窗戶最佳實務，屋頂高窗",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=111"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2462",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2462,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "兩座採光採光亭分別有 10 m² 與 6 m² 的淨玻璃，透射率為 0.55、0.75。入射照度相同，題定以面積乘透射率估等效透光面積。合計？",
+    "options": [
+      "16.0 m²",
+      "10.4 m²",
+      "10.0 m²",
+      "4.5 m²"
+    ],
+    "answer": 2,
+    "solution": "先分別將兩個淨玻璃面積乘其透射率，得到五點五與四點五平方公尺，再相加為十。此數字是題設在相同入射條件下的比較指標，不是地面被照亮的面積，也不能代替實際均勻度分析。",
+    "explanation": "先分別將兩個淨玻璃面積乘其透射率，得到五點五與四點五平方公尺，再相加為十。此數字是題設在相同入射條件下的比較指標，不是地面被照亮的面積，也不能代替實際均勻度分析。",
+    "optionExplanations": [
+      "是未折減的玻璃總面積",
+      "錯把兩種透射率作不加權平均",
+      "正確：正確加總各窗的面積與透射乘積",
+      "只取較小的一座"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：建築圍護與屋頂採光策略",
+        "url": "https://www.energy.gov/cmei/buildings/zeb-technologies-building-envelope-architectural-considerations"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2463",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2463,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "同一採光亭選用兩款玻璃，兩款可見光透射率相近但日射熱取得係數不同。哪項判斷合理？",
+    "options": [
+      "熱得一定一樣",
+      "應以較小的 U 值充當採光透射率",
+      "照度與冷房必定同方向同幅變動",
+      "需分開檢查天光傳入與日射熱負荷"
+    ],
+    "answer": 3,
+    "solution": "透射可見光和引入含各波段成分的日射熱是不同性能。相近的可見光透射率不能證明兩款玻璃的室內得熱一樣，選型時要分別看採光分布、使用時段、眩光及熱荷，不能用同一欄數值代替。",
+    "explanation": "透射可見光和引入含各波段成分的日射熱是不同性能。相近的可見光透射率不能證明兩款玻璃的室內得熱一樣，選型時要分別看採光分布、使用時段、眩光及熱荷，不能用同一欄數值代替。",
+    "optionExplanations": [
+      "未看玻璃的日射熱特性",
+      "熱傳係數不能替代光學指標",
+      "兩項表現不保證同步",
+      "正確：對應不同的性能及驗證目標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：建築圍護與屋頂採光策略",
+        "url": "https://www.energy.gov/cmei/buildings/zeb-technologies-building-envelope-architectural-considerations"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2464",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2464,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "同一屋頂採光布置下，反射斜面由淺色改成暗色，幾何不變且從窗口直達作業面的通道仍在。哪項預測較有根據？",
+    "options": [
+      "經斜面反射到深處的成分可能變少",
+      "天空的日照時數必定縮短",
+      "從窗口直達的所有光線必然消失",
+      "有效玻璃淨面積自動變大"
+    ],
+    "answer": 0,
+    "solution": "斜面反射路徑與直接由開口到工作面的路徑並不相同。降低斜面的反射率會影響靠反射重新分配的光，尤其可能削弱深處的照度；但未更動直達路徑時，不應把所有入射光都視為被遮掉。",
+    "explanation": "斜面反射路徑與直接由開口到工作面的路徑並不相同。降低斜面的反射率會影響靠反射重新分配的光，尤其可能削弱深處的照度；但未更動直達路徑時，不應把所有入射光都視為被遮掉。",
+    "optionExplanations": [
+      "正確：直接反映反射層面的改變",
+      "內裝色澤不能更改天空時數",
+      "題定直達路徑仍存在",
+      "斜面材質不會改變淨窗面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部高性能校舍手冊：鋸齒形高位採光及斷面遮光",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=72"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2465",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2465,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "鋸齒高窗的設計同時加入遮光簾，教室實際使用一個月後，工作台較方案估算暗。測試人員先補哪項運轉證據？",
+    "options": [
+      "只看玻璃發票",
+      "依時段查遮光簾實際開度，並與量測照度的時間配對",
+      "只採午夜電燈照度",
+      "只拍屋頂外觀晴天照"
+    ],
+    "answer": 1,
+    "solution": "遮光簾是可變開口狀態，模擬若假設常開而教室在主要時段拉下，照度自然可能比預估低。應先取得量測時的簾位、外部天空及電燈條件，再與模型相同時間比較，不能把操作影響直接歸為玻璃故障。",
+    "explanation": "遮光簾是可變開口狀態，模擬若假設常開而教室在主要時段拉下，照度自然可能比預估低。應先取得量測時的簾位、外部天空及電燈條件，再與模型相同時間比較，不能把操作影響直接歸為玻璃故障。",
+    "optionExplanations": [
+      "發票不會顯示用戶開度",
+      "正確：能重建比較時實際遮光狀態",
+      "無法對照白天採光",
+      "無法確認室內簾位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室：採光與窗戶最佳實務，屋頂高窗",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=111"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2466",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2466,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "比較兩種採光採光亭節距時，甲採晴天中午模擬，乙採陰天下午。哪一項最能讓比較回答節距本身的影響？",
+    "options": [
+      "除去全部天空光",
+      "只比較兩案屋頂玻璃的片數",
+      "以同一氣象、時間、材料和工作面，單獨更改節距",
+      "把較高照度值全當乙案結果"
+    ],
+    "answer": 2,
+    "solution": "天空狀態與時刻都會改變玻璃所入的光量，若兩案同時換了天候和幾何，就不能把差異只歸因於節距。應先固定天空和時間、玻璃及工作面等基準，再比較單一主要變數的影響，必要時對多種匹配工況驗證。",
+    "explanation": "天空狀態與時刻都會改變玻璃所入的光量，若兩案同時換了天候和幾何，就不能把差異只歸因於節距。應先固定天空和時間、玻璃及工作面等基準，再比較單一主要變數的影響，必要時對多種匹配工況驗證。",
+    "optionExplanations": [
+      "無天空光無法評估採光",
+      "玻璃片數不能控制天空及時刻差異",
+      "正確：在比較中隔離幾何因素",
+      "不能倒置資料的案別"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：建築圍護與屋頂採光策略",
+        "url": "https://www.energy.gov/cmei/buildings/zeb-technologies-building-envelope-architectural-considerations"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2467",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2467,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "一間雙列屋頂高窗的工坊有兩條照明迴路，第一列下方天光較多，跨中央則不足。如何試驗分區控制是否合適？",
+    "options": [
+      "只量玻璃外透光",
+      "不論何處都用同一個最亮點當控制",
+      "整棟在日照強時全部關燈",
+      "逐區比對感測點與使用工作面，再測各迴路調光反應"
+    ],
+    "answer": 3,
+    "solution": "感測器讀到的亮度要能代表其所控制的工作區。若只用靠高窗的一點控制所有燈，深處暗區可能跟著被調暗。按各區實查照度分布、迴路對應及調光結果，才能確認系統節能同時維持適當照明。",
+    "explanation": "感測器讀到的亮度要能代表其所控制的工作區。若只用靠高窗的一點控制所有燈，深處暗區可能跟著被調暗。按各區實查照度分布、迴路對應及調光結果，才能確認系統節能同時維持適當照明。",
+    "optionExplanations": [
+      "不是實際受控工作面",
+      "亮點不能代表暗區",
+      "忽略不同位置的實際需求",
+      "正確：可檢查感測和受控迴路是否對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室：採光與窗戶最佳實務，屋頂高窗",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=111"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2468",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2468,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "一座採光亭窗的外側晴天入射照度已量得。想對照室內測點的純天然照度，哪一個現場條件最重要？",
+    "options": [
+      "同步關閉電燈並記錄執行狀態",
+      "把同一列量測改到夜間",
+      "只讀有日光的牆面，不管工作面",
+      "把電燈名義流明直接從照度讀值扣去"
+    ],
+    "answer": 0,
+    "solution": "工作面照度可能同時含天光和電燈貢獻。不隔離電光就不能把實際讀值歸因於採光亭。測試應關閉相關電燈、保持簾位和空間狀態，並同時取得室外參照及室內的照度，確保結果代表該時段的天然光。",
+    "explanation": "工作面照度可能同時含天光和電燈貢獻。不隔離電光就不能把實際讀值歸因於採光亭。測試應關閉相關電燈、保持簾位和空間狀態，並同時取得室外參照及室內的照度，確保結果代表該時段的天然光。",
+    "optionExplanations": [
+      "正確：切掉電光在室內測值的影響",
+      "夜間失去需要評估的天光",
+      "牆面數值與指定工作面不同",
+      "光通量不能直接從照度扣除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室：採光與窗戶最佳實務，屋頂高窗",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=111"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2469",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2469,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "商用屋頂高窗改加密網。檢查甲點原 520 lx、加網後 390 lx，室外參照條件相同。本測點照度降低百分比？",
+    "options": [
+      "75%",
+      "25%",
+      "33.3%",
+      "130%"
+    ],
+    "answer": 1,
+    "solution": "比較基準是未加網的五百二十勒克斯，差值一百三十，以差值除原照度得到四分之一。三百九十約為原值的四分之三，是保留比例而非降幅；單點的結果也不能直接代表全空間每處都減去同一比例。",
+    "explanation": "比較基準是未加網的五百二十勒克斯，差值一百三十，以差值除原照度得到四分之一。三百九十約為原值的四分之三，是保留比例而非降幅；單點的結果也不能直接代表全空間每處都減去同一比例。",
+    "optionExplanations": [
+      "這是保留下來的比例",
+      "正確：差額除原值正好四分之一",
+      "把更換後的亮度放在分母",
+      "把數值差當百分比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：建築圍護與屋頂採光策略",
+        "url": "https://www.energy.gov/cmei/buildings/zeb-technologies-building-envelope-architectural-considerations"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2470",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2470,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "某北向採光亭與作業桌的採光模擬中，高亮窗進入站立工人的正視方向，但桌面照度符合專案自訂目標。下一項應查？",
+    "options": [
+      "只再提高桌面照度",
+      "刪掉所有窗的反射計算",
+      "從實際視點查高亮開口的亮度、視線和眩光風險",
+      "一律判定不眩光"
+    ],
+    "answer": 2,
+    "solution": "工作面照度是落到一個面的照明量，並不代表觀察者視野內沒有很亮的開口或很大的亮暗對比。要由實際站位、工作朝向及視線查高位玻璃在視野中的位置與亮度，才能評估持續作業的不適。",
+    "explanation": "工作面照度是落到一個面的照明量，並不代表觀察者視野內沒有很亮的開口或很大的亮暗對比。要由實際站位、工作朝向及視線查高位玻璃在視野中的位置與亮度，才能評估持續作業的不適。",
+    "optionExplanations": [
+      "提高照度不會直接移除視野高亮",
+      "忽略反射可能誤判視野內容",
+      "正確：查的是人眼所見，不是只查桌面",
+      "達到照度不等於沒有眩光"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：建築圍護與屋頂採光策略",
+        "url": "https://www.energy.gov/cmei/buildings/zeb-technologies-building-envelope-architectural-considerations"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2471",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2471,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "一間需要保有採光的工場增設可動設備管線。採光亭光束可能被管線或屋架切成窄帶。哪項驗證適合調整方案？",
+    "options": [
+      "用平面總窗面積直接判定所有席位",
+      "固定只在靠玻璃的一點測量",
+      "遮擋在室內所以可以忽略",
+      "在剖面測試多個代表性光路並核對工作面照度圖"
+    ],
+    "answer": 3,
+    "solution": "屋頂洞口的實際光線可以在穿過室內構造時被阻擋，總玻璃面積無法反映在哪一段產生陰影。以剖面追蹤光路並對照工作面上的分布，可同時檢查管線位置、屋架深度與所服務作業區的關係。",
+    "explanation": "屋頂洞口的實際光線可以在穿過室內構造時被阻擋，總玻璃面積無法反映在哪一段產生陰影。以剖面追蹤光路並對照工作面上的分布，可同時檢查管線位置、屋架深度與所服務作業區的關係。",
+    "optionExplanations": [
+      "忽略空間中實際遮擋",
+      "單點不能辨識各窄帶的分布",
+      "室內構造同樣會切斷光路",
+      "正確：剖面找原因，工作面定位影響"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部高性能校舍手冊：鋸齒形高位採光及斷面遮光",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=72"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2472",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2472,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "屋頂採光亭的玻璃毛面積 24 m²，其中窗框及不透光部位合計 4 m²。可見光透射率 0.60，題定等效透光面積不是含框值，應取多少？",
+    "options": [
+      "12.0 m²",
+      "14.4 m²",
+      "20.0 m²",
+      "2.4 m²"
+    ],
+    "answer": 0,
+    "solution": "先自毛面積排除不透光窗框及其他遮擋，剩二十平方公尺淨玻璃，再乘透射率零點六得十二平方公尺。題目提供的是簡化的透光面積指標，實際進光仍受天空分布、入射方向及周邊遮蔽影響。",
+    "explanation": "先自毛面積排除不透光窗框及其他遮擋，剩二十平方公尺淨玻璃，再乘透射率零點六得十二平方公尺。題目提供的是簡化的透光面積指標，實際進光仍受天空分布、入射方向及周邊遮蔽影響。",
+    "optionExplanations": [
+      "正確：使用扣框後面積再乘玻璃透射率",
+      "以毛面積計，漏掉不透光部位",
+      "僅扣框，漏掉透射折減",
+      "原本不透光部分不應折算進光"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：建築圍護與屋頂採光策略",
+        "url": "https://www.energy.gov/cmei/buildings/zeb-technologies-building-envelope-architectural-considerations"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2473",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2473,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "維修單顯示鋸齒窗外側玻璃已清潔，室內高反射斜面卻遭積粉遮覆。光量仍低，最適合的後續查核？",
+    "options": [
+      "只用立面方向決定故障",
+      "比較斜面的清潔前後反射狀態和實測光分布",
+      "把當日亮度直接換全年電費",
+      "只把窗玻璃再擦一次就能排除所有原因"
+    ],
+    "answer": 1,
+    "solution": "採光亭採光會經由多個表面反射分配，窗的透光狀態只是其中一部分。若斜面積粉降低有效反射，較深處即使仍有天光入窗也可能偏暗；清潔前後應在可比天空、簾位及照明狀態下驗證改善。",
+    "explanation": "採光亭採光會經由多個表面反射分配，窗的透光狀態只是其中一部分。若斜面積粉降低有效反射，較深處即使仍有天光入窗也可能偏暗；清潔前後應在可比天空、簾位及照明狀態下驗證改善。",
+    "optionExplanations": [
+      "無法辨認反射表面髒污",
+      "正確：能檢查較深區的反射供光",
+      "單次光分布不能算年電費",
+      "玻璃不是唯一控制要素"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室：採光與窗戶最佳實務，屋頂高窗",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=111"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2474",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2474,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "抽測兩個採光亭下等面積作業區，甲平均 500 lx、乙 380 lx。題定合計平均要以區面積加權。兩區合計平均多少？",
+    "options": [
+      "120 lx",
+      "880 lx",
+      "440 lx",
+      "500 lx"
+    ],
+    "answer": 2,
+    "solution": "題定兩個區域面積相同，在此情況下加權平均等於兩個區平均的算術平均。五百與三百八十相加再除以二，等於四百四十勒克斯；若面積不相等就要用各自面積為權重，而不能仍取一半。",
+    "explanation": "題定兩個區域面積相同，在此情況下加權平均等於兩個區平均的算術平均。五百與三百八十相加再除以二，等於四百四十勒克斯；若面積不相等就要用各自面積為權重，而不能仍取一半。",
+    "optionExplanations": [
+      "這是兩區均值差",
+      "是兩數相加尚未除權重總和",
+      "正確：兩區的權重相同",
+      "只採了甲區"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：建築圍護與屋頂採光策略",
+        "url": "https://www.energy.gov/cmei/buildings/zeb-technologies-building-envelope-architectural-considerations"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2475",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2475,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境／高位採光及鋸齒屋頂",
+    "question": "屋頂採光亭案已核對平均照度，實際空間還有上午展示與下午簡報的兩種模式，後者要遮光。採收驗時應怎樣處理？",
+    "options": [
+      "只驗開簾一種狀態",
+      "只驗遮光簾顏色",
+      "為避免遮光問題把全部窗永久封死",
+      "分別記錄採光及遮光模式的操作、範圍和實測效果"
+    ],
+    "answer": 3,
+    "solution": "可動遮光設備的使用目標會因時段與活動改變。教學、展示時可能重視天光進深，簡報時則需要可控制的視覺環境。驗收應確認兩種模式的操作、遮蔽位置和實際光場，避免只驗到一種狀態。",
+    "explanation": "可動遮光設備的使用目標會因時段與活動改變。教學、展示時可能重視天光進深，簡報時則需要可控制的視覺環境。驗收應確認兩種模式的操作、遮蔽位置和實際光場，避免只驗到一種狀態。",
+    "optionExplanations": [
+      "只驗開簾無法確認遮光",
+      "色澤和實際遮光控制不同",
+      "失去原設計的採光功能",
+      "正確：兩種使用目標都有現場驗證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家再生能源實驗室：採光與窗戶最佳實務，屋頂高窗",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=111"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3014",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3014,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共停車場設置與登記",
+    "question": "民營路外公共停車場要定收費標準及方式。依全國《停車場法》第17條何種分工正確？",
+    "options": [
+      "經營業擬定後報地方主管機關備查",
+      "公私一律由立法院定個案費率",
+      "經營業完全無須讓地方知道",
+      "由鄰近建物起造人核准"
+    ],
+    "answer": 0,
+    "solution": "第17條把公有與民營路外公共場的費率程序分開。民營由停車場經營業者擬收費標準及收費方式，報直轄市或縣市主管機關備查，不直接套用公有場的費率訂定程序。",
+    "explanation": "第17條把公有與民營路外公共場的費率程序分開。民營由停車場經營業者擬收費標準及收費方式，報直轄市或縣市主管機關備查，不直接套用公有場的費率訂定程序。",
+    "optionExplanations": [
+      "正確：擬定主體及備查均正確",
+      "沒有個案送立法院定價",
+      "遺漏法定備查",
+      "鄰棟起造人無此權限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "全國《停車場法》（K0040033，114/11/19 總統華總一義字第11400117181號令修正公布；依第44條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "停車場法第17條（114/11/19）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3015",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3015,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共停車場設置與登記",
+    "question": "某交通密集地區的公眾使用大型建築已被依第20條公告列為應實施交通影響評估。改建前起造人應做什麼？",
+    "options": [
+      "只申請公有停車場月票",
+      "依建築法令先申請預為審查",
+      "完工後才第一次說明交通影響",
+      "用私人停車協議替代預審"
+    ],
+    "answer": 1,
+    "solution": "第20條第二項要求列為應作交通影響評估的建築物在新建或改建前，起造人先依法申請預為審查。主管建築機關再交地方主管機關先行評估動線及需求，不宜等完工才交資料。",
+    "explanation": "第20條第二項要求列為應作交通影響評估的建築物在新建或改建前，起造人先依法申請預為審查。主管建築機關再交地方主管機關先行評估動線及需求，不宜等完工才交資料。",
+    "optionExplanations": [
+      "月票是營業服務",
+      "正確：改建前的預為審查為明文要求",
+      "顛倒規劃與完工時點",
+      "私人協議不等同機關審查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "全國《停車場法》（K0040033，114/11/19 總統華總一義字第11400117181號令修正公布；依第44條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "停車場法第20條（114/11/19）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3016",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3016,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共停車場設置與登記",
+    "question": "甲是公有建築物的附設車位，乙是私有建築的附設車位。依第22條開放公眾收費原則為何？",
+    "options": [
+      "公有須優先開放到完全不留業務位",
+      "私有必須開放且不得收費",
+      "私有得開放，公有得於業務需求之外開放",
+      "兩者一律禁止收費開放"
+    ],
+    "answer": 2,
+    "solution": "第22條允許私有建築附設停車空間供公眾收費，也允許公有建築於業務需求以外開放。同時要留意這是法律容許何種使用，不代表開放營業所需的管理規範或登記已完成。",
+    "explanation": "第22條允許私有建築附設停車空間供公眾收費，也允許公有建築於業務需求以外開放。同時要留意這是法律容許何種使用，不代表開放營業所需的管理規範或登記已完成。",
+    "optionExplanations": [
+      "公有的業務需要要保留",
+      "私有並非強制且可收費",
+      "正確：兩種產權的規則分別正確",
+      "明文得開放收費"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "全國《停車場法》（K0040033，114/11/19 總統華總一義字第11400117181號令修正公布；依第44條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "停車場法第22條（114/11/19）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3017",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3017,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共停車場設置與登記",
+    "question": "開洗車業者規劃一塊基地卻未留業務必要停車，認為只有汽車買賣業有義務。依第23條怎麼看？",
+    "options": [
+      "洗車業不在列",
+      "一律由經營者的保險公司訂規",
+      "只有道路邊有畫格即可免",
+      "洗車業同樣應設業務必要停車場，規定由地方各該行業主管機關定"
+    ],
+    "answer": 3,
+    "solution": "第23條列舉汽車運輸、買賣、修理、洗車及其他相關服務業，均應設業務必要的停車場。具體設置規定由直轄市或縣市各該行業主管機關定，並不是所有車業都可用旁邊道路取代。",
+    "explanation": "第23條列舉汽車運輸、買賣、修理、洗車及其他相關服務業，均應設業務必要的停車場。具體設置規定由直轄市或縣市各該行業主管機關定，並不是所有車業都可用旁邊道路取代。",
+    "optionExplanations": [
+      "漏讀洗車業的明列",
+      "保險公司非法定主管",
+      "沒有外部路邊格自動抵充規則",
+      "正確：用途與地方主管權責均正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "全國《停車場法》（K0040033，114/11/19 總統華總一義字第11400117181號令修正公布；依第44條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "停車場法第23條（114/11/19）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3018",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3018,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共停車場設置與登記",
+    "question": "民間投資興建的新路外公共停車場可供正好50輛小型汽車。依第24條須如何銜接建照申請？",
+    "options": [
+      "先附出入口、車輛動線、安全設施等規劃向地方主管機關申請核准，再申請建照",
+      "五十輛未達門檻，不需先核准",
+      "應先領建照，再依本條申請停車規劃許可",
+      "只登記名稱即可"
+    ],
+    "answer": 0,
+    "solution": "第24條對投資興建可供五十輛以上小型汽車的路外公共停車場，要求敘明出入口、車輛動線與安全設施向地方主管機關申請核准，之後再向建築主管機關申請建照。正好五十亦達門檻。",
+    "explanation": "第24條對投資興建可供五十輛以上小型汽車的路外公共停車場，要求敘明出入口、車輛動線與安全設施向地方主管機關申請核准，之後再向建築主管機關申請建照。正好五十亦達門檻。",
+    "optionExplanations": [
+      "正確：門檻與兩機關先後均正確",
+      "以上包含五十",
+      "顛倒前後次序",
+      "名稱登記不代替規劃審查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "全國《停車場法》（K0040033，114/11/19 總統華總一義字第11400117181號令修正公布；依第44條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "停車場法第24條（114/11/19）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3019",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3019,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共停車場設置與登記",
+    "question": "第24條適用的路外公共停車場已完成建築程序，籌備開業。依第25條仍須何步驟才得依法營業？",
+    "options": [
+      "只需在入口印營業時間",
+      "負責人訂管理規範報地方核備，取得停車場登記證",
+      "有建築執照便自動可收費",
+      "先營業再看是否補證"
+    ],
+    "answer": 1,
+    "solution": "第25條把開放前營業行政與前一階段的建築行政分開。負責人要訂管理規範，向地方主管機關報請核備並領得停車場登記證，才可依法營業。營業時間公告不等同發證。",
+    "explanation": "第25條把開放前營業行政與前一階段的建築行政分開。負責人要訂管理規範，向地方主管機關報請核備並領得停車場登記證，才可依法營業。營業時間公告不等同發證。",
+    "optionExplanations": [
+      "現場公告只是另項要求",
+      "正確：核備與領證均必要",
+      "混用建築執照與營業登記",
+      "不是先營業後補登"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "全國《停車場法》（K0040033，114/11/19 總統華總一義字第11400117181號令修正公布；依第44條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "停車場法第25條（114/11/19）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=25"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3020",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3020,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共停車場設置與登記",
+    "question": "另一處路外公共停車場僅供49個小型車位，非都市計畫停車用地或多目標附建案，欲供公眾收費使用。依第26條，得如何辦？",
+    "options": [
+      "一定先走第24條五十位以上規劃核准途徑",
+      "逕開業，不必管理規範",
+      "逕訂管理規範、報地方主管機關核備，領登記證後營業",
+      "未達五十位而完全免登記"
+    ],
+    "answer": 2,
+    "solution": "第26條讓未達五十個小型車位的路外公共停車場，或建築附設停車空間開放公眾收費時，逕依管理規範核備和登記證程序。題設四十九未達界線，但逕辦不是免領營業登記證。",
+    "explanation": "第26條讓未達五十個小型車位的路外公共停車場，或建築附設停車空間開放公眾收費時，逕依管理規範核備和登記證程序。題設四十九未達界線，但逕辦不是免領營業登記證。",
+    "optionExplanations": [
+      "不應改套第24條指定門檻",
+      "管理規範與證件均不能省",
+      "正確：小於五十走簡化路徑但仍取證",
+      "未達門檻非一切免辦"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "全國《停車場法》（K0040033，114/11/19 總統華總一義字第11400117181號令修正公布；依第44條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "停車場法第26條（114/11/19）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3021",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3021,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共停車場設置與登記",
+    "question": "路外公共停車場已劃停車線與方向線，但經營業者只打算在內部辦公室記錄費率。依第27條何者正確？",
+    "options": [
+      "只需內部記錄",
+      "只用契約告知月租人即可",
+      "畫好線即不需標示管理事項",
+      "入口出口或其他適當處所應標示停車費率及管理事項"
+    ],
+    "answer": 3,
+    "solution": "第27條同時要求路外公共停車場的標誌號誌、停放線及指向線，並在出入口或其他適當地點標示費率與管理事項。地面導引和對使用者提供收費管理資訊是分開的義務。",
+    "explanation": "第27條同時要求路外公共停車場的標誌號誌、停放線及指向線，並在出入口或其他適當地點標示費率與管理事項。地面導引和對使用者提供收費管理資訊是分開的義務。",
+    "optionExplanations": [
+      "內部台帳不能替代對外標示",
+      "不只是向月租人告知",
+      "停放線與資訊標示皆應處理",
+      "正確：與條文指定位置及資訊相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "全國《停車場法》（K0040033，114/11/19 總統華總一義字第11400117181號令修正公布；依第44條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "停車場法第27條（114/11/19）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=27"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3022",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3022,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共停車場設置與登記",
+    "question": "已登記路外公共停車場將保留部分營業，另一部分預定停止營業。依第28條是否要報備？",
+    "options": [
+      "部分停止也要在一個月前向地方主管機關報備查",
+      "只有全部結束才備查",
+      "直接於最後一日告知即可",
+      "只向所在街區張貼通知便算報備"
+    ],
+    "answer": 0,
+    "solution": "第28條列舉已登記路外場變更組織、名稱、部分或全部停業、歇業及復業之行政處理，通常應於一個月前報地方主管機關備查。仍有部分營業不能使另一部分的停業免辦。",
+    "explanation": "第28條列舉已登記路外場變更組織、名稱、部分或全部停業、歇業及復業之行政處理，通常應於一個月前報地方主管機關備查。仍有部分營業不能使另一部分的停業免辦。",
+    "optionExplanations": [
+      "正確：部分停止及一個月門檻皆正確",
+      "明文不限全部",
+      "非最後一日告知",
+      "美觀或社區通知不等同機關備查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "全國《停車場法》（K0040033，114/11/19 總統華總一義字第11400117181號令修正公布；依第44條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "停車場法第28條（114/11/19）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3023",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3023,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共停車場設置與登記",
+    "question": "某縣想將公有路外停車場委託民間經營。依第29條，經營辦法應採哪個行政分工？",
+    "options": [
+      "僅由原設計建築師核備",
+      "縣政府訂定並報請上級主管機關備查",
+      "民間承包商自行制定即可",
+      "只有法律一律禁止委外"
+    ],
+    "answer": 1,
+    "solution": "第29條許可公有路外停車場委託民間經營，辦法由直轄市或縣市政府定，再報上級主管機關備查。可以委外不表示公權力管理規範由任一承包商自行設立，建築設計人也不是核備機關。",
+    "explanation": "第29條許可公有路外停車場委託民間經營，辦法由直轄市或縣市政府定，再報上級主管機關備查。可以委外不表示公權力管理規範由任一承包商自行設立，建築設計人也不是核備機關。",
+    "optionExplanations": [
+      "建築師非主管機關",
+      "正確：委外授權、地方訂定與上級備查俱全",
+      "承包商無法定制定權",
+      "明文容許委託"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "全國《停車場法》（K0040033，114/11/19 總統華總一義字第11400117181號令修正公布；依第44條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "停車場法第29條（114/11/19）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3024",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3024,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有停車場場地管理",
+    "question": "臺中市一所學校自設停車場並對一般民眾收費開放。僅依自治條例第3條，是否納入此管理規範？",
+    "options": [
+      "學校施設只要掛校名一律排除",
+      "僅供教職員使用才符合",
+      "納入，符合機關學校設置並供民眾付費",
+      "因不在道路上而排除"
+    ],
+    "answer": 2,
+    "solution": "第3條的範圍除交通局管理的公有路邊、路外場，還列機關學校設置且開放民眾付費使用的停車場。題設有兩個事實，不能因是校園或路面外就排除，亦非只供內部停放。",
+    "explanation": "第3條的範圍除交通局管理的公有路邊、路外場，還列機關學校設置且開放民眾付費使用的停車場。題設有兩個事實，不能因是校園或路面外就排除，亦非只供內部停放。",
+    "optionExplanations": [
+      "校名不改條文適用",
+      "須開放供民眾付費",
+      "正確：符合特殊擴列的使用型態",
+      "不是只管道路停車格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市公有停車場管理自治條例》（GL000915，114/02/03 府授法規字第1140012700號令公布；依第20條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有停車場管理自治條例第3條（114/02/03）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000915"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3025",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3025,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有停車場場地管理",
+    "question": "臺中市某公有路外停車場門邊空格欲堆放私人周轉箱，無其他法令例外。只看第4條可否作常態占用？",
+    "options": [
+      "沒車進場即可常態占用",
+      "因沒有收取租金所以可占用",
+      "只要箱子不足一格就能占用",
+      "不得，非車輛不得占用公有停車場"
+    ],
+    "answer": 3,
+    "solution": "第4條以公有停車場供車輛停放為原則，若無法令另定，非車輛不能占用。是否收費、放置物幾件或停車格現在有無車，不能單獨形成放置私人器材的例外。",
+    "explanation": "第4條以公有停車場供車輛停放為原則，若無法令另定，非車輛不能占用。是否收費、放置物幾件或停車格現在有無車，不能單獨形成放置私人器材的例外。",
+    "optionExplanations": [
+      "空格仍保有停車用途",
+      "免費不是法令例外",
+      "以格數衡量不是條文基準",
+      "正確：用途受到非車輛不得占用限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市公有停車場管理自治條例》（GL000915，114/02/03 府授法規字第1140012700號令公布；依第20條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有停車場管理自治條例第4條（114/02/03）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000915"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3026",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3026,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有停車場場地管理",
+    "question": "臺中市一輛車停在收費公有路外場16日，但已繳清停車費。只看第5條第1款的一般停放日數，何者正確？",
+    "options": [
+      "有收費路外場且費用繳清的例外",
+      "仍因任何路外逾十五日必違反",
+      "套用路邊七日界線",
+      "費用繳清可以免除自治條例所有其他禁止事項"
+    ],
+    "answer": 0,
+    "solution": "第5條第1款通常禁止路外停放逾十五日，但對收費路外停車場且已繳清停車費另有例外。題設同時給出收費性質與已繳清，不能再用該款普通天數裁判其他違規。",
+    "explanation": "第5條第1款通常禁止路外停放逾十五日，但對收費路外停車場且已繳清停車費另有例外。題設同時給出收費性質與已繳清，不能再用該款普通天數裁判其他違規。",
+    "optionExplanations": [
+      "正確：完整具備同款例外兩條件",
+      "忽略同款但書",
+      "混用路邊停車的七日條件",
+      "例外不會擴張及其他款"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市公有停車場管理自治條例》（GL000915，114/02/03 府授法規字第1140012700號令公布；依第20條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有停車場管理自治條例第5條（114/02/03）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000915"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3027",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3027,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有停車場場地管理",
+    "question": "臺中市開放民眾付費的機關學校場，兩個獨立算例分別為全屬平日停放2日及例假日停放恰3日。就第5條第8款何者正確？",
+    "options": [
+      "前案未超過，後案超過",
+      "前案違反，後案未逾臨界值",
+      "兩案均超過",
+      "兩案均未超過"
+    ],
+    "answer": 1,
+    "solution": "第5條第8款對開放付費的機關學校場限定平日逾一日、例假日逾三日為禁止。全屬平日二日超過一日；例假日恰三日不屬逾三日。題目只比此款，未問其他條件。",
+    "explanation": "第5條第8款對開放付費的機關學校場限定平日逾一日、例假日逾三日為禁止。全屬平日二日超過一日；例假日恰三日不屬逾三日。題目只比此款，未問其他條件。",
+    "optionExplanations": [
+      "兩條界線結果倒置",
+      "正確：二大於一且三不大於三",
+      "誤把等於三當作逾三",
+      "漏判平日二日"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市公有停車場管理自治條例》（GL000915，114/02/03 府授法規字第1140012700號令公布；依第20條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有停車場管理自治條例第5條（114/02/03）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000915"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3028",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3028,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有停車場場地管理",
+    "question": "臺中市某公有路外停車場想讓一輛車停在格內，並在車旁以車為據點做營業，無其他規定。只看第5條第三款，畫格正確是否能排除違反？",
+    "options": [
+      "可以，只要不另搭建物",
+      "只能禁止在道路邊營業，路外不受限",
+      "不能，營業禁止與依格停放是獨立要求",
+      "可以，只要輪胎在線內就能營業"
+    ],
+    "answer": 2,
+    "solution": "第5條第三款直接將在路外停車場營業列為禁止行為，另款才處理未依停車格停車。題設即使車輛放在正確位置，也不會因此使路外場地營業獲得同款例外。",
+    "explanation": "第5條第三款直接將在路外停車場營業列為禁止行為，另款才處理未依停車格停車。題設即使車輛放在正確位置，也不會因此使路外場地營業獲得同款例外。",
+    "optionExplanations": [
+      "是否另搭建物並非該款條件",
+      "條文正面規範路外場營業",
+      "正確：兩項義務須分別核對",
+      "位置正確不等於有營業權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市公有停車場管理自治條例》（GL000915，114/02/03 府授法規字第1140012700號令公布；依第20條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有停車場管理自治條例第5條（114/02/03）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000915"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3029",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3029,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有停車場場地管理",
+    "question": "臺中市交通局認定某車屬公有路邊同一格逾七日。依第6條，移置保管前對車輛應辦何事？",
+    "options": [
+      "一律發簡訊即可立即移置",
+      "直接沒收車輛所有權",
+      "只在保管場事後口頭補記",
+      "在車體明顯處貼二十四小時移出告示並拍照、製作紀錄"
+    ],
+    "answer": 3,
+    "solution": "第6條將第5條第一款的逾期停放，交由交通局在車體明顯處貼限二十四小時移出的告示，並拍照製作紀錄。未依限辦理才予移置保管，不是直接改變車輛所有權。",
+    "explanation": "第6條將第5條第一款的逾期停放，交由交通局在車體明顯處貼限二十四小時移出的告示，並拍照製作紀錄。未依限辦理才予移置保管，不是直接改變車輛所有權。",
+    "optionExplanations": [
+      "省略明定告示及期限",
+      "移置保管不是沒收",
+      "須移置前依法告知而非事後補記",
+      "正確：告示、期限和查證紀錄俱備"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市公有停車場管理自治條例》（GL000915，114/02/03 府授法規字第1140012700號令公布；依第20條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有停車場管理自治條例第6條（114/02/03）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000915"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3030",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3030,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有停車場場地管理",
+    "question": "臺中市某公有停車場車輛未按畫格停放，車主不在車內。依第7條，交通局得如何處置？",
+    "options": [
+      "拍照並製作紀錄表後得移置保管",
+      "一律只准開罰不可移置",
+      "無需紀錄即可直接出售",
+      "只能等車主在車內才准任一處置"
+    ],
+    "answer": 0,
+    "solution": "第7條對第5條第二款至第五款的情形得責令使用人或所有人移置；本人不予移置或不在車內時，可以在拍照並製作紀錄表後移置保管。題設不在車內恰是可處理條件。",
+    "explanation": "第7條對第5條第二款至第五款的情形得責令使用人或所有人移置；本人不予移置或不在車內時，可以在拍照並製作紀錄表後移置保管。題設不在車內恰是可處理條件。",
+    "optionExplanations": [
+      "正確：正確保留拍照與製表的程序",
+      "條文有移置保管權限",
+      "移置不等於可直接出售",
+      "本人不在場並不阻止處置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市公有停車場管理自治條例》（GL000915，114/02/03 府授法規字第1140012700號令公布；依第20條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有停車場管理自治條例第7條（114/02/03）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000915"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3031",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3031,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有停車場場地管理",
+    "question": "臺中市公有路外停車場有人以物品占用，足以妨礙使用，交通局勸導後仍未立即清除。第9條提供哪一路徑？",
+    "options": [
+      "一律適用第6條車輛告示程序",
+      "視同廢棄物依相關清理法令處理",
+      "公所應承諾永久保管所有用品",
+      "把該位置改成私人倉位"
+    ],
+    "answer": 1,
+    "solution": "第9條針對違反非車輛占用限制且有妨礙使用或公共安全之虞的物品。經交通局勸導不立即清除或人不在場，才依所定廢棄物方式處理。該物不是停放逾期的車輛。",
+    "explanation": "第9條針對違反非車輛占用限制且有妨礙使用或公共安全之虞的物品。經交通局勸導不立即清除或人不在場，才依所定廢棄物方式處理。該物不是停放逾期的車輛。",
+    "optionExplanations": [
+      "依物品與車輛分流",
+      "正確：占用妨礙且勸導後不清除即適用",
+      "條文沒有永久保管義務",
+      "不能藉占用取得倉儲權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市公有停車場管理自治條例》（GL000915，114/02/03 府授法規字第1140012700號令公布；依第20條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有停車場管理自治條例第9條（114/02/03）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000915"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3032",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3032,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有停車場場地管理",
+    "question": "臺中市路邊公有停車場有依第5條第六款認定的牌照違規。單看自治條例第8條第一項，該情形交由哪個機關依道路交通程序處理？",
+    "options": [
+      "里辦公處",
+      "主管建築機關",
+      "臺中市政府警察局",
+      "路外場受託的物業公司"
+    ],
+    "answer": 2,
+    "solution": "第8條對相同類型的牌照規定依停車場所區分處理。題目是路邊停車場，明文交由市政府警察局依道路交通管理處罰條例的程序，不能將路外停車場交通局處理方式直接套過來。",
+    "explanation": "第8條對相同類型的牌照規定依停車場所區分處理。題目是路邊停車場，明文交由市政府警察局依道路交通管理處罰條例的程序，不能將路外停車場交通局處理方式直接套過來。",
+    "optionExplanations": [
+      "里辦公處非本條主管",
+      "建管不執行所引道路程序",
+      "正確：路邊及第六款均符合明定分工",
+      "民間物業非本項處理機關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市公有停車場管理自治條例》（GL000915，114/02/03 府授法規字第1140012700號令公布；依第20條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有停車場管理自治條例第8條（114/02/03）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000915"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3033",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3033,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有停車場場地管理",
+    "question": "臺中市公有停車場依法移置車輛後，使用者回到原車位要知道下落。依第10條該機關須在原處附近如何提供資訊？",
+    "options": [
+      "完全不留任何資訊",
+      "僅刊一則沒有地點的廣告",
+      "只能事後憑申請人自行猜測",
+      "於原停車地面或周圍適當處標記拖至何保管場及聯絡電話"
+    ],
+    "answer": 3,
+    "solution": "第10條在依法執行移置時要求先封貼車門並拍照，還要求在原停車面或周圍適當位置標記被移往的保管場及聯絡電話。題目問的是返抵原處可以查到的資訊，而非行政違規原因判斷。",
+    "explanation": "第10條在依法執行移置時要求先封貼車門並拍照，還要求在原停車面或周圍適當位置標記被移往的保管場及聯絡電話。題目問的是返抵原處可以查到的資訊，而非行政違規原因判斷。",
+    "optionExplanations": [
+      "漏掉原址資訊義務",
+      "地點與聯絡方式不可省",
+      "不能要求車主自行猜測",
+      "正確：出示地點及聯絡資料均明定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市公有停車場管理自治條例》（GL000915，114/02/03 府授法規字第1140012700號令公布；依第20條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有停車場管理自治條例第10條（114/02/03）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000915"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3034",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3034,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有停車場場地管理",
+    "question": "臺中市交通局依自治條例第6條或第7條移置車輛後，填發的移置事由通知單應交誰作收費依據？",
+    "options": [
+      "保管場管理人員",
+      "停車場原設計建築師",
+      "里長個人保管",
+      "鄰近私人停車場的業者"
+    ],
+    "answer": 0,
+    "solution": "第11條規定依第六、七條移置時，交通局填發移置事由通知單交保管場管理人員，供收取移置費、保管費與欠繳停車費。通知單並非監造或里辦公處對場地驗收的文件。",
+    "explanation": "第11條規定依第六、七條移置時，交通局填發移置事由通知單交保管場管理人員，供收取移置費、保管費與欠繳停車費。通知單並非監造或里辦公處對場地驗收的文件。",
+    "optionExplanations": [
+      "正確：符合文件流向與收費功能",
+      "建築師不執行保管徵費",
+      "里長非指定接收端",
+      "只有保管場管理人員據以處理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市公有停車場管理自治條例》（GL000915，114/02/03 府授法規字第1140012700號令公布；依第20條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有停車場管理自治條例第11條（114/02/03）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000915"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3035",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3035,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有停車場場地管理",
+    "question": "依第11條，辦理依第6或7條移置車輛的拍賣，獲10,000元，移置、保管、欠繳停車費合計3,100元。只計該條所列扣除額，應提存多少？",
+    "options": [
+      "13,100元",
+      "6,900元",
+      "10,000元",
+      "3,100元"
+    ],
+    "answer": 1,
+    "solution": "第11條以拍賣所得先扣除移置費、保管費和欠繳停車費，剩餘款依法提存。題設拍賣所得一萬元減三千一百元為六千九百元，不能把扣掉的費用再列為提存款。",
+    "explanation": "第11條以拍賣所得先扣除移置費、保管費和欠繳停車費，剩餘款依法提存。題設拍賣所得一萬元減三千一百元為六千九百元，不能把扣掉的費用再列為提存款。",
+    "optionExplanations": [
+      "方向錯成加總",
+      "正確：依條文扣款後求餘額",
+      "漏扣三類費用",
+      "答成被扣除的費用總數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市公有停車場管理自治條例》（GL000915，114/02/03 府授法規字第1140012700號令公布；依第20條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有停車場管理自治條例第11條（114/02/03）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000915"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3036",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3036,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有停車場場地管理",
+    "question": "被移置車輛的領回案另有違反自治條例第5條第五款停車欠費。依第13條，能不能只付保管費就把車領走？",
+    "options": [
+      "可以，因欠費規則遇移置即失效",
+      "不能，而且依法永遠不得領回",
+      "不能，仍應繳清停車欠費，領回並核對權屬及相關收據",
+      "可以，只付保管費即可"
+    ],
+    "answer": 2,
+    "solution": "第13條要求領車核對所有權證明和相關費用收據；有第五條第五款的停車費欠繳者，還要繳清欠費才可領車。領回可按規定辦理，不過不能只付保管費略過原先的欠費。",
+    "explanation": "第13條要求領車核對所有權證明和相關費用收據；有第五條第五款的停車費欠繳者，還要繳清欠費才可領車。領回可按規定辦理，不過不能只付保管費略過原先的欠費。",
+    "optionExplanations": [
+      "移置不消滅欠費",
+      "補齊依法仍有發還途徑",
+      "正確：兼顧一般檢核與欠費前置",
+      "忽略停車欠費及其他文件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市公有停車場管理自治條例》（GL000915，114/02/03 府授法規字第1140012700號令公布；依第20條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有停車場管理自治條例第13條（114/02/03）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000915"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3037",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3037,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有停車場場地管理",
+    "question": "依第8條移置的車輛經限期通知未領，已依法公告三個月仍無人認領；題設不是廢棄車輛。依自治條例第14條何者正確？",
+    "options": [
+      "自公告一刊出即拍賣",
+      "由保管人無償登記為私人所有",
+      "一律報廢不須看廢棄車輛認定",
+      "由交通局拍賣，所得按規定扣費後依法提存"
+    ],
+    "answer": 3,
+    "solution": "第14條在限期通知未領回，或無法查明所有人時須公告三個月；屆期仍無人認領由交通局拍賣，所得依序扣除法定費用並提存。另有認定為廢棄車輛的路徑，本例並未符合。",
+    "explanation": "第14條在限期通知未領回，或無法查明所有人時須公告三個月；屆期仍無人認領由交通局拍賣，所得依序扣除法定費用並提存。另有認定為廢棄車輛的路徑，本例並未符合。",
+    "optionExplanations": [
+      "忽略公告完整期間",
+      "移置不使所有權歸保管人",
+      "報廢處理須符廢棄車認定",
+      "正確：公告屆期與拍賣扣費程序正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市公有停車場管理自治條例》（GL000915，114/02/03 府授法規字第1140012700號令公布；依第20條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有停車場管理自治條例第14條（114/02/03）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000915"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3038",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3038,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有停車場場地管理",
+    "question": "臺中市公有停車場依法移置一部車輛送保管。依第15條對保管場所揭露有何要求？",
+    "options": [
+      "應存於指定保管場所，且公告該場所地點",
+      "可任選私人倉庫且不公開地址",
+      "只要物品貼有估價單即可保管",
+      "地點不得向公眾公告"
+    ],
+    "answer": 0,
+    "solution": "第15條要求移置的車輛或廢棄物保管在指定場所，場所的地點又應公開公告。機關雖可依法租用民間拖吊車或保管場，並不因此變成任意選址或不必揭露保管位置。",
+    "explanation": "第15條要求移置的車輛或廢棄物保管在指定場所，場所的地點又應公開公告。機關雖可依法租用民間拖吊車或保管場，並不因此變成任意選址或不必揭露保管位置。",
+    "optionExplanations": [
+      "正確：指定及公告兩要求完整",
+      "一般私人地點不自動符合",
+      "估價不是指定及公告",
+      "公告是明文義務"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市公有停車場管理自治條例》（GL000915，114/02/03 府授法規字第1140012700號令公布；依第20條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有停車場管理自治條例第15條（114/02/03）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000915"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3039",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3039,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有停車場場地管理",
+    "question": "臺中市保管場準備清理已結案的保管紀錄。只看第16條，保管紀錄簿應留存多久？",
+    "options": [
+      "永久不可處理",
+      "三年",
+      "一年",
+      "每月清除"
+    ],
+    "answer": 1,
+    "solution": "第16條除要求保管人員逐項記載車輛或非車輛廢棄物的識別及移置保管資訊，也將紀錄簿保留定為三年。案件領回並不表示相關資料當日可以刪除，同樣也不是一律永久留存。",
+    "explanation": "第16條除要求保管人員逐項記載車輛或非車輛廢棄物的識別及移置保管資訊，也將紀錄簿保留定為三年。案件領回並不表示相關資料當日可以刪除，同樣也不是一律永久留存。",
+    "optionExplanations": [
+      "三年不是永久保存",
+      "正確：符合第二項三年明文",
+      "未達規定保存期",
+      "結案非立即清除授權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市公有停車場管理自治條例》（GL000915，114/02/03 府授法規字第1140012700號令公布；依第20條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有停車場管理自治條例第16條（114/02/03）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000915"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3040",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3040,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有停車場場地管理",
+    "question": "臺中市執行移置保管時，物品因保管人員過失損壞。依第17條可否依法請求賠償？",
+    "options": [
+      "保管人過失一律免責",
+      "物品損壞只能自行承擔，車輛才可能賠",
+      "可，因移置或保管人員故意或過失致損壞遺失得請求",
+      "只有故意才可請求"
+    ],
+    "answer": 2,
+    "solution": "第17條將移置、保管人員故意或過失造成的車輛或物品損壞遺失列為得請求賠償情形，辦理方式另依同市相關辦法。題設是物品且因過失損壞，並未超出條文範圍。",
+    "explanation": "第17條將移置、保管人員故意或過失造成的車輛或物品損壞遺失列為得請求賠償情形，辦理方式另依同市相關辦法。題設是物品且因過失損壞，並未超出條文範圍。",
+    "optionExplanations": [
+      "過失非一概免責",
+      "物品與車輛均明列",
+      "正確：致損過失與物品均在條文內",
+      "規定包括過失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市公有停車場管理自治條例》（GL000915，114/02/03 府授法規字第1140012700號令公布；依第20條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有停車場管理自治條例第17條（114/02/03）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000915"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3041",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3041,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有停車場場地管理",
+    "question": "臺中市某人使用公有路外停車場，在場內營業，違反自治條例第5條第三款。單就第18條，可能的罰鍰範圍？",
+    "options": [
+      "一萬元以上三萬元以下",
+      "免罰，只要有停車收據",
+      "一律要定額一千五百元",
+      "六百元以上一千二百元以下，得按次處罰"
+    ],
+    "answer": 3,
+    "solution": "第18條對使用路外場違反第五條第二至第四款或第八款者，法定罰鍰六百至一千二百元，並得按次處罰。本題所涉營業屬第三款，是否繳過停車費並不排除另項違反。",
+    "explanation": "第18條對使用路外場違反第五條第二至第四款或第八款者，法定罰鍰六百至一千二百元，並得按次處罰。本題所涉營業屬第三款，是否繳過停車費並不排除另項違反。",
+    "optionExplanations": [
+      "金額超出本條",
+      "收據不能免營業禁止",
+      "條文不是一千五百元定額",
+      "正確：款項正確且數額與得按次相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市公有停車場管理自治條例》（GL000915，114/02/03 府授法規字第1140012700號令公布；依第20條自公布日施行）。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有停車場管理自治條例第18條（114/02/03）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000915"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2579",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2579,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "兩個外形完全相同的弧形膠合木模型，甲一端可沿水平跨向移動，乙兩端都限制該方向位移。為何可能不能共用反力模型？",
+    "options": [
+      "橫向拘束可任意用垂直載重取代",
+      "乙可形成甲原先未提供的水平推力路",
+      "曲率相同，支反力必然全部一樣",
+      "兩端限制只能改變構件色澤"
+    ],
+    "answer": 1,
+    "solution": "弧形外觀本身不等於拱。在其中一端可作梁向移動的情況，不能從該端得到水平拘束反力；若兩端限制相對移動，則可能出現需由支承平衡的水平推力。兩種模型的力路是由支承條件決定。",
+    "explanation": "弧形外觀本身不等於拱。在其中一端可作梁向移動的情況，不能從該端得到水平拘束反力；若兩端限制相對移動，則可能出現需由支承平衡的水平推力。兩種模型的力路是由支承條件決定。",
+    "optionExplanations": [
+      "垂直力不會取代水平支承條件",
+      "正確：在同一構件外形下辨認不同邊界的力路",
+      "外形不足以固定支承反力",
+      "支承直接影響結構平衡"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swedish Wood 原出版者：Glulam Handbook Volume 2，第七章曲線與變高度梁",
+        "url": "https://www.swedishwood.com/siteassets/5-publikationer/pdfer/glulamhandbook2-240508.pdf#page=104"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2580",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2580,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "教學曲線膠合木中某一處順著弧線木紋，標記一個與局部弧線切向垂直的位移通道。若研究弧面不同層的張開，應怎樣解讀這個通道？",
+    "options": [
+      "它量的是當地徑向變形線索，不等同順紋軸伸長",
+      "所有方向都能改稱順紋變形",
+      "量到切向與徑向同值才是有效資料",
+      "因梁有曲率，局部切向無法定義"
+    ],
+    "answer": 0,
+    "solution": "曲線梁的木紋方向須在當地截面理解，沿弧線切向才與沿層板的長向較相符。垂直該方向的通道觀察的是徑向或橫紋分量，可協助識別層間開合，不能用它代替順紋拉伸變形。",
+    "explanation": "曲線梁的木紋方向須在當地截面理解，沿弧線切向才與沿層板的長向較相符。垂直該方向的通道觀察的是徑向或橫紋分量，可協助識別層間開合，不能用它代替順紋拉伸變形。",
+    "optionExplanations": [
+      "正確：按局部坐標與受力方向配對",
+      "名稱不能改變實際量測軸",
+      "兩方向性質與變形本可不同",
+      "可定義曲線任一平滑點的切向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swedish Wood 原出版者：Glulam Handbook Volume 2，第七章曲線與變高度梁",
+        "url": "https://www.swedishwood.com/siteassets/5-publikationer/pdfer/glulamhandbook2-240508.pdf#page=104"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2581",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2581,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "兩種弧形膠合木的示意模型，在相同截面相同彎矩作用下，徑向應力的簡化量值依題設與曲率成正比。甲中心線半徑 5 m，乙為 8 m，求甲對乙的徑向應力幅值比。",
+    "options": [
+      "0.625",
+      "2.56",
+      "1.00",
+      "1.60"
+    ],
+    "answer": 3,
+    "solution": "曲率是半徑的倒數，而且題給彎矩及截面條件相同。因此幅值之比應為五公尺的倒數除以八公尺的倒數，即八除五，等於一點六；曲率較大的梁在此簡化模型的徑向需求較大。",
+    "explanation": "曲率是半徑的倒數，而且題給彎矩及截面條件相同。因此幅值之比應為五公尺的倒數除以八公尺的倒數，即八除五，等於一點六；曲率較大的梁在此簡化模型的徑向需求較大。",
+    "optionExplanations": [
+      "誤將半徑比直接當曲率比",
+      "題設未要求對曲率比平方",
+      "兩半徑不同，不能視為同曲率",
+      "正確：正確使用半徑倒數比較曲率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swedish Wood 原出版者：Glulam Handbook Volume 2，第七章曲線與變高度梁",
+        "url": "https://www.swedishwood.com/siteassets/5-publikationer/pdfer/glulamhandbook2-240508.pdf#page=104"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2582",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2582,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "膠合木試件的同一徑向區域在兩個小載重工況分別被理想化成橫紋張開和橫紋擠壓。查資料時能否使用同一個橫紋抗力值直接涵蓋兩種狀態？",
+    "options": [
+      "只要木材彈性模數一定，極限張壓便同值",
+      "只需要改變設計圖中的力箭頭，不必查受力種類",
+      "不能，橫紋拉力與橫紋壓力的機制及所需證據不同",
+      "可以，橫紋方向一樣就全同"
+    ],
+    "answer": 2,
+    "solution": "橫紋張拉會試圖拉開纖維組織或層片，而橫紋承壓主要是局部擠壓與壓縮變形。兩者不僅方向正負不同，破壞模式亦可能不同；應針對作用狀態查找匹配的材料、接合和幾何證據。",
+    "explanation": "橫紋張拉會試圖拉開纖維組織或層片，而橫紋承壓主要是局部擠壓與壓縮變形。兩者不僅方向正負不同，破壞模式亦可能不同；應針對作用狀態查找匹配的材料、接合和幾何證據。",
+    "optionExplanations": [
+      "彈性剛度和極限抗力不是同一性質",
+      "箭頭只是載重方向的符號",
+      "正確：識別同一方向中不同的張壓破壞機理",
+      "共同木紋方向不代表張壓抗力同值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Radial Stresses in Curved Glulam Beams：曲線膠合木徑向張壓應力分析",
+        "url": "https://ascelibrary.com/doi/10.1061/JSDEAG.0005567"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2583",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2583,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "一根正向彎曲試驗用的弧梁在內圈附近有局部標示。報告只提供單一跨中順紋彎曲應力值，能否從它直接判讀徑向張應力的精確位置及大小？",
+    "options": [
+      "能，因曲梁的截面受力完全等於直梁",
+      "不能，還需曲率、截面與橫紋應力模型或量測",
+      "能，徑向就是同一點的順紋應力",
+      "只要木紋可見便能完全得到場分布"
+    ],
+    "answer": 1,
+    "solution": "彎曲順紋應力與徑向應力是不同分量。弧段幾何讓各層沿弧線的內力方向改變，可能在橫紋方向形成牽引。單一順紋名目應力不能描述弧度、邊界或徑向變化，需要額外模型或測試支持。",
+    "explanation": "彎曲順紋應力與徑向應力是不同分量。弧段幾何讓各層沿弧線的內力方向改變，可能在橫紋方向形成牽引。單一順紋名目應力不能描述弧度、邊界或徑向變化，需要額外模型或測試支持。",
+    "optionExplanations": [
+      "曲率會改變內力平衡及徑向需求",
+      "正確：保留不同分量及幾何條件",
+      "兩分量有不同方向與來源",
+      "外觀木紋不足以反推應力值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Radial Stresses in Curved Glulam Beams：曲線膠合木徑向張壓應力分析",
+        "url": "https://ascelibrary.com/doi/10.1061/JSDEAG.0005567"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2584",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2584,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "示意彎曲木層片視中線長度不變；同一彎曲角下，厚度 t 對應的極纖維幾何伸長量級依題設定義為 t/(2R)。若兩方案半徑均 3 m、層片厚度 20 與 30 mm，後者量級是前者幾倍？",
+    "options": [
+      "1.5 倍",
+      "2/3 倍",
+      "2.25 倍",
+      "同值"
+    ],
+    "answer": 0,
+    "solution": "先把厚度和半徑換成同一長度單位。兩方案的分母相同，故比較時只需取三十毫米對二十毫米的厚度比，即一點五。這是彎曲貼合時的理想幾何量級，不是承載容量或試驗殘餘應力的比例。",
+    "explanation": "先把厚度和半徑換成同一長度單位。兩方案的分母相同，故比較時只需取三十毫米對二十毫米的厚度比，即一點五。這是彎曲貼合時的理想幾何量級，不是承載容量或試驗殘餘應力的比例。",
+    "optionExplanations": [
+      "正確：固定半徑時極纖維距離按厚度變化",
+      "取了厚度比的倒數",
+      "公式給一次厚度比例不是平方",
+      "分母同值仍會因厚度差而改變結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國林務局 Forest Products Laboratory：Wood Handbook，結構膠合木梁",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr113/ch11.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2585",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2585,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "同類弧梁教具一根是由長層片沿弧線膠合成形，另根由厚直材鋸出弧形外觀。二者側立面完全相同，哪項仍需要比較？",
+    "options": [
+      "只差顏色，材料方向無需辨認",
+      "弧形外輪廓保證兩根都有同一層片構造",
+      "實際木紋相對輪廓的方向與是否有被切斷的纖維路徑",
+      "同外觀便保證有同一木紋走向"
+    ],
+    "answer": 2,
+    "solution": "薄層片隨弧形彎曲可使順紋方向大致沿曲線延續；若由直材切出弧形，外輪廓雖相同，實際木紋仍可能和輪廓斜交。受力判讀應查看材料方向與連續性，不能由立面形狀直接代換。",
+    "explanation": "薄層片隨弧形彎曲可使順紋方向大致沿曲線延續；若由直材切出弧形，外輪廓雖相同，實際木紋仍可能和輪廓斜交。受力判讀應查看材料方向與連續性，不能由立面形狀直接代換。",
+    "optionExplanations": [
+      "材料方向會影響受力而非僅外觀",
+      "實體的層片與木紋不能由邊線直接推定",
+      "正確：辨認同形不同材料方向的可能",
+      "立面不給出纖維取向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國林務局 Forest Products Laboratory：Wood Handbook，結構膠合木梁",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr113/ch11.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2586",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2586,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "雙斜頂膠合木教具的截面高度沿梁長改變，在某處梁深較大但彎矩也變大。若只判定彎曲名目應力最大的位置，哪種比對應保留？",
+    "options": [
+      "只取彎矩最大點，截面差異可忽略",
+      "最深截面一定應力最大",
+      "同木材即所有截面彎曲應力一樣",
+      "同位置的彎矩以及截面抵抗矩，不能只找最大彎矩"
+    ],
+    "answer": 3,
+    "solution": "在簡化梁模型中，指定位置的彎曲名目應力與其彎矩和該處截面抵抗矩的比有關。梁的高度若沿跨逐漸變化，最大彎矩處不一定同時是這個比值最大處，應在相同位置分別配對資料。",
+    "explanation": "在簡化梁模型中，指定位置的彎曲名目應力與其彎矩和該處截面抵抗矩的比有關。梁的高度若沿跨逐漸變化，最大彎矩處不一定同時是這個比值最大處，應在相同位置分別配對資料。",
+    "optionExplanations": [
+      "這只適用於截面抵抗矩不變等額外條件",
+      "深度增加通常亦可能提高抵抗矩",
+      "材料類型一致也可有不同截面和內力",
+      "正確：依局部內力與局部截面共同比較"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swedish Wood 原出版者：Glulam Handbook Volume 2，第七章曲線與變高度梁",
+        "url": "https://www.swedishwood.com/siteassets/5-publikationer/pdfer/glulamhandbook2-240508.pdf#page=104"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2587",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2587,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "假想同寬的雙斜頂膠合木於甲、乙兩截面的梁深比分別為二比三，局部彎矩幅值比為一比二。採矩形截面，乙的名目彎應力約為甲的多少？",
+    "options": [
+      "8/9 倍",
+      "1.5 倍",
+      "2 倍",
+      "9/8 倍"
+    ],
+    "answer": 0,
+    "solution": "矩形截面在同寬條件下，截面抵抗矩隨梁深平方變化，乙對甲為九比四。乙的彎矩是兩倍，應力比因此為二除九比四，也就是八比九。不能只由乙彎矩較大便推定其彎應力較大。",
+    "explanation": "矩形截面在同寬條件下，截面抵抗矩隨梁深平方變化，乙對甲為九比四。乙的彎矩是兩倍，應力比因此為二除九比四，也就是八比九。不能只由乙彎矩較大便推定其彎應力較大。",
+    "optionExplanations": [
+      "正確：彎矩比例仍要除以抵抗矩比例",
+      "把梁深比例直接誤作應力比例",
+      "只採彎矩比，未計截面差",
+      "恰好是所求比例的倒數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swedish Wood 原出版者：Glulam Handbook Volume 2，第七章曲線與變高度梁",
+        "url": "https://www.swedishwood.com/siteassets/5-publikationer/pdfer/glulamhandbook2-240508.pdf#page=104"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2588",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2588,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "一份曲梁試驗在出廠前已因成形留下應變。測報只存上載後感測器的總讀值，欲比較外加載重造成的增量，最缺哪筆資料？",
+    "options": [
+      "構件包裝的顏色",
+      "試驗結束後梁的總質量",
+      "只要記下試驗最大荷載就有梁全場基準",
+      "同一測點未加外載、已完成成形時的基準讀值"
+    ],
+    "answer": 3,
+    "solution": "彎曲層片組合完成後，原本成形的過程可能已使各層具有應變。若要區分後續外載增量，需要在幾何、溫度和感測參考一致下作基準比較；結束時的單一總讀值包含兩種來源，不能直接當全部都是加載造成。",
+    "explanation": "彎曲層片組合完成後，原本成形的過程可能已使各層具有應變。若要區分後續外載增量，需要在幾何、溫度和感測參考一致下作基準比較；結束時的單一總讀值包含兩種來源，不能直接當全部都是加載造成。",
+    "optionExplanations": [
+      "外觀不能重建初始應變",
+      "總質量並非量測零點",
+      "峰值外力不能求每支感測器原始讀值",
+      "正確：使用同座標與同位相的載前基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE：曲線膠合木成形及加載的光纖應變實測",
+        "url": "https://ascelibrary.org/doi/10.1061/JAEIED.AEENG-2362"
+      },
+      {
+        "title": "TU Delft：曲線膠合木之木材取向與局部應力研究",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ad91c3af7-650d-4b91-9061-d47acef2a678"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2589",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2589,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "同一假想膠合木試驗的橫紋局部變形分量在線性範圍可帶符號疊加。成型完成的基準讀值 +70 με，外載後讀 +45 με，增量是多少？",
+    "options": [
+      "+45 με",
+      "−25 με",
+      "+25 με",
+      "+115 με"
+    ],
+    "answer": 1,
+    "solution": "外載改變的量應用最後讀值減去原先存在的基準，四十五減七十得到負二十五微應變。負值表示相對原始狀態的讀值降低，不是說該點的最後總讀值已變成負，也不可把兩階段的值相加。",
+    "explanation": "外載改變的量應用最後讀值減去原先存在的基準，四十五減七十得到負二十五微應變。負值表示相對原始狀態的讀值降低，不是說該點的最後總讀值已變成負，也不可把兩階段的值相加。",
+    "optionExplanations": [
+      "是最後讀值而非增量",
+      "正確：用正確基準並保留題設符號",
+      "將比較順序顛倒",
+      "把總值和基準重複相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE：曲線膠合木成形及加載的光纖應變實測",
+        "url": "https://ascelibrary.org/doi/10.1061/JAEIED.AEENG-2362"
+      },
+      {
+        "title": "TU Delft：曲線膠合木之木材取向與局部應力研究",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ad91c3af7-650d-4b91-9061-d47acef2a678"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2590",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2590,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "弧梁在梁軸內側的同一比較試驗，甲有清楚局部橫紋張開而未見接著面分離，乙則在膠線附近觀察到分離。若沒有進一步破壞面的材料或影像分析，結論怎麼寫？",
+    "options": [
+      "膠面附近裂縫必全都在母材中央",
+      "同外部峰值便證明兩者相同失效面",
+      "兩種可先記現象和位置，不能僅靠開裂外觀斷言都由膠黏劑先破壞",
+      "凡張開都等於黏著劑化學失效"
+    ],
+    "answer": 2,
+    "solution": "曲梁的橫紋張拉可能與木材內部劈裂或接合區破壞有關，裂線靠近膠線不必然表示破壞正好發生在膠黏材料中。應分開記錄位置、方向及破壞面證據，不以同一名稱混寫兩個不同觀測。",
+    "explanation": "曲梁的橫紋張拉可能與木材內部劈裂或接合區破壞有關，裂線靠近膠線不必然表示破壞正好發生在膠黏材料中。應分開記錄位置、方向及破壞面證據，不以同一名稱混寫兩個不同觀測。",
+    "optionExplanations": [
+      "題目未提供能證實裂縫位於木材中央的資料",
+      "峰值不能唯一辨識破壞模式",
+      "正確：留下負責診斷的破壞面證據而不過早歸因",
+      "母材橫紋也可能破壞"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE：曲線膠合木成形及加載的光纖應變實測",
+        "url": "https://ascelibrary.org/doi/10.1061/JAEIED.AEENG-2362"
+      },
+      {
+        "title": "TU Delft：曲線膠合木之木材取向與局部應力研究",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ad91c3af7-650d-4b91-9061-d47acef2a678"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2591",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2591,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "同一弧形木梁在左右對稱載入時，對稱平面兩個局部測點讀到不同徑向變形。兩邊形狀看似相同但木材年輪方向資料不齊。報告應保留什麼推論？",
+    "options": [
+      "荷載對稱便證明任何材料內的讀值都必一樣",
+      "所有差值必完全來自木色不同",
+      "只保留變形較小的一側可確證理論對稱",
+      "可由材料方向或局部邊界不均造成，需其他證據才能分辨"
+    ],
+    "answer": 3,
+    "solution": "幾何與外荷載對稱並未保證材料方向、局部疵節及應力量測基準都對稱。木材含年輪配置和纖維走向差異，可能讓橫紋剛度不同，因此觀測差異應留下，再核對材料、量具及邊界。",
+    "explanation": "幾何與外荷載對稱並未保證材料方向、局部疵節及應力量測基準都對稱。木材含年輪配置和纖維走向差異，可能讓橫紋剛度不同，因此觀測差異應留下，再核對材料、量具及邊界。",
+    "optionExplanations": [
+      "此推論漏掉材料及邊界的對稱前提",
+      "木色不是可靠的應變歸因",
+      "刪掉一側資料不會驗證對稱",
+      "正確：對稱外力可配合非對稱材料產生不同反應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE：曲線膠合木成形及加載的光纖應變實測",
+        "url": "https://ascelibrary.org/doi/10.1061/JAEIED.AEENG-2362"
+      },
+      {
+        "title": "TU Delft：曲線膠合木之木材取向與局部應力研究",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ad91c3af7-650d-4b91-9061-d47acef2a678"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2592",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2592,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "兩種示意材試驗均量到層內非彈性裂線，但甲的主要延伸方向沿纖維，乙則橫越多根纖維。若沒有顯微證據，整理結果最適當的是何項？",
+    "options": [
+      "軌跡方向直接證明兩者的強度一定相同",
+      "分開描述裂線相對纖維的方向與發展次序，不能只由外觀判定後續裂縫如何發展",
+      "同樣有裂線，所以方向不重要",
+      "只用兩件同一木種便判定裂線機理完全一樣"
+    ],
+    "answer": 1,
+    "solution": "沿紋與橫過纖維的觀測涉及不同的局部連續性和可能的應力作用，值得用較具體的材料坐標記錄。裂線方向是判斷資料之一，但仍需與同時的荷載、局部應變及破壞面配對，不能單靠外觀唯一歸因。",
+    "explanation": "沿紋與橫過纖維的觀測涉及不同的局部連續性和可能的應力作用，值得用較具體的材料坐標記錄。裂線方向是判斷資料之一，但仍需與同時的荷載、局部應變及破壞面配對，不能單靠外觀唯一歸因。",
+    "optionExplanations": [
+      "形貌相似也不會自動得到同一強度",
+      "正確：保留對診斷有用的纖維參考方向與時序",
+      "裂線方向可反映局部材料組織",
+      "同木種不排除不同局部應力狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE：曲線膠合木成形及加載的光纖應變實測",
+        "url": "https://ascelibrary.org/doi/10.1061/JAEIED.AEENG-2362"
+      },
+      {
+        "title": "TU Delft：曲線膠合木之木材取向與局部應力研究",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ad91c3af7-650d-4b91-9061-d47acef2a678"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2593",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2593,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "兩份弧梁示意相同剖面，在壓克力小量具中分別記正向彎矩使弧線半徑變大、反向作用使半徑變小。解讀時最不可省的是什麼？",
+    "options": [
+      "既然絕對半徑皆正，兩種曲率變化一定同方向",
+      "對實際曲梁可一律替換成等長直桿",
+      "區分原曲率和曲率增量的正負，不由大小單獨判斷開合",
+      "只留下兩工況的半徑絕對值不用記方向"
+    ],
+    "answer": 2,
+    "solution": "原始弧形已有曲率，後續載重會使它向較平坦或較彎曲的方向變動。材料可能隨之有不同的徑向開合；報告應寫清楚坐標、原始半徑與曲率的增量方向，不能只列一個始終為正的尺寸。",
+    "explanation": "原始弧形已有曲率，後續載重會使它向較平坦或較彎曲的方向變動。材料可能隨之有不同的徑向開合；報告應寫清楚坐標、原始半徑與曲率的增量方向，不能只列一個始終為正的尺寸。",
+    "optionExplanations": [
+      "曲率改變仍有增加和減少之分",
+      "換成直桿可能遺漏原始曲率效應",
+      "正確：先建立力學符號才能辨別兩種幾何趨勢",
+      "正的長度本身看不出其變化方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Radial Stresses in Curved Glulam Beams：曲線膠合木徑向張壓應力分析",
+        "url": "https://ascelibrary.com/doi/10.1061/JSDEAG.0005567"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2594",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2594,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "變截面膠合木示意區域中，部份層片因斜邊裁切終止，其他層片則不中斷延續。若查主受拉纖維路徑，應優先確認哪項？",
+    "options": [
+      "受拉側的纖維和層片是否延續，及終止位置能否交代傳力",
+      "只要取最深截面便代表全梁各處",
+      "層片因裁切就沒有任何力能再傳給鄰層",
+      "兩側斜邊看起來相同便可推受力與材料相同"
+    ],
+    "answer": 0,
+    "solution": "層片的終止位置可能改變原先沿木紋方向的連續路徑，且受壓與受拉側的問題不完全相同。應依實際彎矩方向確認哪一側是受拉，再沿層片幾何證明力可如何到達支承。",
+    "explanation": "層片的終止位置可能改變原先沿木紋方向的連續路徑，且受壓與受拉側的問題不完全相同。應依實際彎矩方向確認哪一側是受拉，再沿層片幾何證明力可如何到達支承。",
+    "optionExplanations": [
+      "正確：按正確受拉方向和實體層片追蹤",
+      "單一最深截面不代表其他區域",
+      "力可能經已確認的相鄰連接改道",
+      "外形對稱不等於受力路徑必相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swedish Wood 原出版者：Glulam Handbook Volume 2，第七章曲線與變高度梁",
+        "url": "https://www.swedishwood.com/siteassets/5-publikationer/pdfer/glulamhandbook2-240508.pdf#page=104"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2595",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2595,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "兩個雙斜頂膠合木試件在距支承同位置量到相同名目應力，另外試件乙的頂部深度變化較急。可否認定兩件在頂部的實際應力場毫無差異？",
+    "options": [
+      "可以，因木材材種一致",
+      "不可，頂峰的幾何過渡、曲率或層片終止仍可能改變局部應力",
+      "可以，任何位置的單一值足以決定整條梁的應力場",
+      "急緩斜率只影響外觀，不會影響內力轉移"
+    ],
+    "answer": 1,
+    "solution": "量測位置的名目值只反映當下局部的簡化應力。梁頂附近的外形及層片方向改變，有可能形成不同的橫紋或剪力狀態，故仍需按該區幾何與加強構造或接觸條件重新比對，不宜由遠處一點外推。",
+    "explanation": "量測位置的名目值只反映當下局部的簡化應力。梁頂附近的外形及層片方向改變，有可能形成不同的橫紋或剪力狀態，故仍需按該區幾何與加強構造或接觸條件重新比對，不宜由遠處一點外推。",
+    "optionExplanations": [
+      "同材不保證邊界和截面變化相同",
+      "正確：保留應力場隨空間和幾何變動",
+      "單一測點無法決定完整的應力分布",
+      "過渡幾何可改變內力作用方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swedish Wood 原出版者：Glulam Handbook Volume 2，第七章曲線與變高度梁",
+        "url": "https://www.swedishwood.com/siteassets/5-publikationer/pdfer/glulamhandbook2-240508.pdf#page=104"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2596",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2596,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "在弧梁一區把薄片穿過受徑向張開的層間，且兩端經題設已證實可與木材相容。對示意圖中的作用，哪項解讀適當？",
+    "options": [
+      "它只可增加屋面重量，絕不能傳遞橫向內力",
+      "穿越任何平面一定可無依據地當成完全剛性",
+      "它可能橋接預定的開合方向，但必須核對兩端真正可傳力",
+      "只要薄片看得到就能消除所有順紋和橫紋應力"
+    ],
+    "answer": 2,
+    "solution": "附加零件如果跨過有相對張開的區域，可能提供另一條傳力途徑；但是否有效取決於所穿方向、兩端約束和與周圍材料的接合。可在示意模型中辨認這個橋接概念，不代表因此核定實體構造。",
+    "explanation": "附加零件如果跨過有相對張開的區域，可能提供另一條傳力途徑；但是否有效取決於所穿方向、兩端約束和與周圍材料的接合。可在示意模型中辨認這個橋接概念，不代表因此核定實體構造。",
+    "optionExplanations": [
+      "連續的跨接件有可能傳遞對應方向的內力",
+      "看見幾何跨越不足以證明剛性",
+      "正確：條件式辨認穿過裂縫面的牽引路徑",
+      "局部連件不能消除全梁內力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swedish Wood 原出版者：Glulam Handbook Volume 2，第七章曲線與變高度梁",
+        "url": "https://www.swedishwood.com/siteassets/5-publikationer/pdfer/glulamhandbook2-240508.pdf#page=104"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2597",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2597,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "教學梁的彎曲觀測以兩個弧段作比較。甲的局部曲率為 0.18 m⁻¹，乙為 0.30 m⁻¹，兩段在同一可比瞬間長度各 0.50 m，假定各段曲率恆定。乙段切線轉角比甲段多多少弧度？",
+    "options": [
+      "0.12 rad",
+      "0.24 rad",
+      "0.09 rad",
+      "0.06 rad"
+    ],
+    "answer": 3,
+    "solution": "切線旋轉總量可由曲率沿弧長積分得到。同為半公尺且曲率固定時，先取差零點一二每公尺，再乘相同弧長，得到零點零六弧度。此為兩段的幾何轉折差，不直接代表木材的應變極限。",
+    "explanation": "切線旋轉總量可由曲率沿弧長積分得到。同為半公尺且曲率固定時，先取差零點一二每公尺，再乘相同弧長，得到零點零六弧度。此為兩段的幾何轉折差，不直接代表木材的應變極限。",
+    "optionExplanations": [
+      "只有曲率差，未轉成轉角",
+      "錯以弧長作分母",
+      "為甲段全部轉角，不是差量",
+      "正確：正確將曲率差乘弧長並配量綱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Radial Stresses in Curved Glulam Beams：曲線膠合木徑向張壓應力分析",
+        "url": "https://ascelibrary.com/doi/10.1061/JSDEAG.0005567"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2598",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2598,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "將一份曲梁的彎曲試驗成果只列為「跨中下沉 8 mm」，沒有告知是直線梁跨中坐標，還是梁自原始曲面到受力後的位移。要改善可讀性，應補哪項？",
+    "options": [
+      "量測基準、測點位置與原始弧度如何扣除",
+      "只補木材照片，不必有坐標",
+      "把下沉量一律加上預拱高度",
+      "改寫成樓層高度便能消除所有歧義"
+    ],
+    "answer": 0,
+    "solution": "曲梁原本已有曲線與施工給定的高度，絕對位置和受力增量不能混成同一位移。應以明確測點、原始幾何和位置基準定義成果，才能和別的試件或設計預測在相同口徑下比較。",
+    "explanation": "曲梁原本已有曲線與施工給定的高度，絕對位置和受力增量不能混成同一位移。應以明確測點、原始幾何和位置基準定義成果，才能和別的試件或設計預測在相同口徑下比較。",
+    "optionExplanations": [
+      "正確：說清楚讀值的基準及幾何意義",
+      "影像未提供量測零點和方向",
+      "同一參考只應按所問物理量取差",
+      "樓層高度不指定梁的變形基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國林務局 Forest Products Laboratory：Wood Handbook，結構膠合木梁",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr113/ch11.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2599",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2599,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "虛構弧梁加載前的橫紋規距是 80 mm，加載後長度增加 0.016 mm；另一個長向規距不受同一條幾何量測限制。只求該橫紋通道的平均拉應變是多少？",
+    "options": [
+      "0.016 με",
+      "−200 με",
+      "200 με",
+      "20 με"
+    ],
+    "answer": 2,
+    "solution": "平均應變是同一規距的伸長量除以其原始長度，所以用零點零一六毫米除八十毫米，得到零點零零零二。乘上一百萬換算為微應變二百；由於讀值是伸長，不應在題目正向下記為負值。",
+    "explanation": "平均應變是同一規距的伸長量除以其原始長度，所以用零點零一六毫米除八十毫米，得到零點零零零二。乘上一百萬換算為微應變二百；由於讀值是伸長，不應在題目正向下記為負值。",
+    "optionExplanations": [
+      "把原位移數字誤當無因次應變",
+      "基準變長代表本題的拉伸正方向",
+      "正確：位置與尺寸同一且單位轉換正確",
+      "微應變量級少一個十倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE：曲線膠合木成形及加載的光纖應變實測",
+        "url": "https://ascelibrary.org/doi/10.1061/JAEIED.AEENG-2362"
+      },
+      {
+        "title": "TU Delft：曲線膠合木之木材取向與局部應力研究",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ad91c3af7-650d-4b91-9061-d47acef2a678"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2600",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2600,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "一張普通建築的曲線與變高度膠合木比較圖，只列各型號最深梁高和跨距。若目標是辨認兩種弧梁的徑向受力差別，還應記下哪項幾何？",
+    "options": [
+      "所有外觀油漆顏色",
+      "相同的跨距即代表兩者任何點曲率相等",
+      "只求整根梁的平均高度便可消除弧段差別",
+      "哪一區真正有彎曲層片及其局部半徑、與直段轉折的範圍"
+    ],
+    "answer": 3,
+    "solution": "弧梁的徑向受力與局部弧度、截面、受力路徑都有關，最大梁高和跨距並不能說出曲率在哪裡改變。應辨認彎曲層片及其和直段相接的部分，再指明使用何種局部模型與假設。",
+    "explanation": "弧梁的徑向受力與局部弧度、截面、受力路徑都有關，最大梁高和跨距並不能說出曲率在哪裡改變。應辨認彎曲層片及其和直段相接的部分，再指明使用何種局部模型與假設。",
+    "optionExplanations": [
+      "塗色不界定局部曲率",
+      "同跨距容許不同升拱、半徑及轉折",
+      "平均高度會掩蓋局部幾何",
+      "正確：保留反映局部徑向機理的提問資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swedish Wood 原出版者：Glulam Handbook Volume 2，第七章曲線與變高度梁",
+        "url": "https://www.swedishwood.com/siteassets/5-publikationer/pdfer/glulamhandbook2-240508.pdf#page=104"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2601",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2601,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "模型木梁沿主跨度有一致的彈性模數。考慮兩組與厚度方向的接觸感測，其中一組量得橫紋位移比較大。若要計算橫紋正應力，使用唯一的長向模數是否足夠？",
+    "options": [
+      "不足，須有橫紋性質、局部規距及足以支持應力推算的邊界",
+      "足夠，木材每個方向的剛度都是同一數字",
+      "足夠，位移比例直接就是應力單位",
+      "不足，因橫紋方向絕不會有力"
+    ],
+    "answer": 0,
+    "solution": "木材屬方向相依材料，同一彈性模數不會同時描述長向和所有橫紋方向。還需要把變位按規距換算成適當分量，並查是否有剪切或面外作用共同存在。不能直接用最方便取得的長向模數套入。",
+    "explanation": "木材屬方向相依材料，同一彈性模數不會同時描述長向和所有橫紋方向。還需要把變位按規距換算成適當分量，並查是否有剪切或面外作用共同存在。不能直接用最方便取得的長向模數套入。",
+    "optionExplanations": [
+      "正確：按方向相符的材料性質和測試證據解讀",
+      "木材通常具有方向性",
+      "原位移與應力的單位和意義皆不同",
+      "橫紋方向仍可傳壓或受張"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE：曲線膠合木成形及加載的光纖應變實測",
+        "url": "https://ascelibrary.org/doi/10.1061/JAEIED.AEENG-2362"
+      },
+      {
+        "title": "TU Delft：曲線膠合木之木材取向與局部應力研究",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ad91c3af7-650d-4b91-9061-d47acef2a678"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2602",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2602,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "曲線與變高度膠合木梁",
+    "question": "兩個變高度示意梁的頂部局部使用相同名目模型，此模型可重現大尺度整體撓度，卻沒有分辨各層片或接著線的位置。模型哪個輸出應保留為待驗證？",
+    "options": [
+      "所輸入的外部重量與方向",
+      "接著線附近逐點的橫紋應力峰值",
+      "已採正確邊界的支承總反力",
+      "整體下撓量的趨勢"
+    ],
+    "answer": 1,
+    "solution": "將層片和接合均質化可方便求全體剛度與大尺度變形，但會抹平層間尺寸與局部細節。若模型沒有該位置的幾何或接著特性，取得逐點峰值需要更細的建模或量測，不能只因整體下撓吻合即宣稱驗證。",
+    "explanation": "將層片和接合均質化可方便求全體剛度與大尺度變形，但會抹平層間尺寸與局部細節。若模型沒有該位置的幾何或接著特性，取得逐點峰值需要更細的建模或量測，不能只因整體下撓吻合即宣稱驗證。",
+    "optionExplanations": [
+      "輸入量不因模型簡化而無法記錄",
+      "正確：局部解析尺度超出模型能表示的細節",
+      "整體反力仍可依整體平衡求得",
+      "本模型確實用於描述這種量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE：曲線膠合木成形及加載的光纖應變實測",
+        "url": "https://ascelibrary.org/doi/10.1061/JAEIED.AEENG-2362"
+      },
+      {
+        "title": "TU Delft：曲線膠合木之木材取向與局部應力研究",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ad91c3af7-650d-4b91-9061-d47acef2a678"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
