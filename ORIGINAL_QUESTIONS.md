@@ -59,3 +59,5 @@ node scripts/check_original.cjs
 歷屆計分與練習紀錄維持不變。
 
 第 245 批起使用第十三補充卷 `data/original-supplement-13.json`，從 12,441 題接續。
+
+第 249 批起使用第十四補充卷 `data/original-supplement-14.json`，從 12,841 題接續。
