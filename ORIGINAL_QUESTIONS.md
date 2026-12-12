@@ -57,3 +57,5 @@ node scripts/check_original.cjs
 發布時更新現行補充卷與首頁版本，執行 `npm test` 和實際作答測試，
 核對新題的批次清單、載入順序與各卷缺載情境。既有題目 ID、順序、來源、
 歷屆計分與練習紀錄維持不變。
+
+第 245 批起使用第十三補充卷 `data/original-supplement-13.json`，從 12,441 題接續。
