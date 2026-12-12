@@ -78,10 +78,10 @@ test('each supplemental record appends to the archived bank without changing IDs
     assert.equal(q.optionExplanations.length,4);
     counts.set(q.slug,next);
   }
-  for (const batch of ['196','200','201','204','205','208','209','212','213','216','217','220','221','222','223','224','225','226','227','228','229','230','231','232','233','234','235','236','237','238','239','240','241','242','243','244','245','246','247','248','249']) {
+  for (const batch of ['196','200','201','204','205','208','209','212','213','216','217','220','221','222','223','224','225','226','227','228','229','230','231','232','233','234','235','236','237','238','239','240','241','242','243','244','245','246','247','248','249','250']) {
     const manifest=json('data/original-release-20261207-'+batch+'.json');
     for (const id of manifest.questionIds)
-      assert.ok((batch==='249' ? fourteenth : ['245','246','247','248'].includes(batch) ? thirteenth : ['241','242','243','244'].includes(batch) ? twelfth : ['237','238','239','240'].includes(batch) ? eleventh : ['233','234','235','236'].includes(batch) ? tenth : ['229','230','231','232'].includes(batch) ? ninth : ['225','226','227','228'].includes(batch) ? eighth : ['221','222','223','224'].includes(batch) ? seventh : ['217','220'].includes(batch) ? sixth : ['213','216'].includes(batch) ? fifth : ['209','212'].includes(batch) ? fourth : ['205','208'].includes(batch) ? third : ['201','204'].includes(batch) ? second : first).some(q=>q.id===id));
+      assert.ok((['249','250'].includes(batch) ? fourteenth : ['245','246','247','248'].includes(batch) ? thirteenth : ['241','242','243','244'].includes(batch) ? twelfth : ['237','238','239','240'].includes(batch) ? eleventh : ['233','234','235','236'].includes(batch) ? tenth : ['229','230','231','232'].includes(batch) ? ninth : ['225','226','227','228'].includes(batch) ? eighth : ['221','222','223','224'].includes(batch) ? seventh : ['217','220'].includes(batch) ? sixth : ['213','216'].includes(batch) ? fifth : ['209','212'].includes(batch) ? fourth : ['205','208'].includes(batch) ? third : ['201','204'].includes(batch) ? second : first).some(q=>q.id===id));
   }
   assert.equal(first.length,488);
   assert.equal(second.length,400);
@@ -96,7 +96,7 @@ test('each supplemental record appends to the archived bank without changing IDs
   assert.equal(eleventh.length,400);
   assert.equal(twelfth.length,400);
   assert.equal(thirteenth.length,400);
-  assert.equal(fourteenth.length,100);
+  assert.equal(fourteenth.length,200);
 });
 test('a later volume does not append when an earlier volume did not load',()=>{
   for (const files of [[],[base]]) {
