@@ -3698,5 +3698,3705 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3936",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3936,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房金屬背板放樣",
+    "question": "Broan RMP 的下半背板試裝時，工班讓板頂緣與距罩底位置 16 吋的水平線對齊。依原廠圖，這條線其實要對準什麼？",
+    "options": [
+      "上半板頂部角隅的側邊",
+      "下半板與檯面相交的底邊",
+      "下半板上部固定孔的放樣位置",
+      "下半板整片金屬的最高邊"
+    ],
+    "answer": 2,
+    "solution": "原廠以設備外殼底部位置作參考，向下量出供下片上方安裝孔定位的水平線，並強調不要用來定下片頂邊。圖上應分開表示固定孔基準與板材外緣，即使兩者相距不多也不可混稱。",
+    "explanation": "原廠以設備外殼底部位置作參考，向下量出供下片上方安裝孔定位的水平線，並強調不要用來定下片頂邊。圖上應分開表示固定孔基準與板材外緣，即使兩者相距不多也不可混稱。",
+    "optionExplanations": [
+      "不是上半板的側邊線",
+      "與下片底邊無對應",
+      "正確：符合水平線在安裝圖的用途",
+      "手冊明文不可用線定位板頂"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Broan RMP 安裝說明",
+        "url": "https://broan-nutone.com/getmedia/fbfdf22c-8ab8-4bcd-a28d-b7542ab0d526/Installation-Guide-RMP-Backsplash.pdf?ext=.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3937",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3937,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房金屬背板放樣",
+    "question": "Broan RMP 靜態樣板的罩底設計標高為 1800 mm，施工單明定用原圖 16 吋精確換算、不採括號近似值。固定孔基準線標高多少？",
+    "options": [
+      "1390.0 mm",
+      "2206.4 mm",
+      "1393.6 mm",
+      "1400.0 mm"
+    ],
+    "answer": 2,
+    "solution": "一吋為二十五點四毫米，因此十六吋等於四百零六點四毫米。原圖的基準是從罩底標高往下量，不是往上或從檯面起算。合計用千八減四百零六點四得一千三百九十三點六毫米。",
+    "explanation": "一吋為二十五點四毫米，因此十六吋等於四百零六點四毫米。原圖的基準是從罩底標高往下量，不是往上或從檯面起算。合計用千八減四百零六點四得一千三百九十三點六毫米。",
+    "optionExplanations": [
+      "套入原圖括號的四十一公分近似值",
+      "原圖量測方向應往下",
+      "正確：方向與精確換算都合題",
+      "把英制距離任意整成四百"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Broan RMP 安裝說明",
+        "url": "https://broan-nutone.com/getmedia/fbfdf22c-8ab8-4bcd-a28d-b7542ab0d526/Installation-Guide-RMP-Backsplash.pdf?ext=.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3938",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3938,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房金屬背板放樣",
+    "question": "未接電的廚房樣板試拼 Broan RMP 上下片，施工圖將兩者畫成無相互咬合的平接，靠背後墊層撐平。原廠做法如何表達？",
+    "options": [
+      "將上片和下片都放在接縫飾條前",
+      "明畫上片折緣與下片折緣確實咬合",
+      "將兩個折緣各自背向而不接觸",
+      "以平接加寬掩縫代替折緣搭接"
+    ],
+    "answer": 1,
+    "solution": "原廠安裝圖先定位下片，再讓上片折緣接入下片的對應折邊，並推至充分就位後定位。因此不能只把視線正面看起來平順作為上下片接合法的依據，折緣的實際搭接同樣要畫進剖面。",
+    "explanation": "原廠安裝圖先定位下片，再讓上片折緣接入下片的對應折邊，並推至充分就位後定位。因此不能只把視線正面看起來平順作為上下片接合法的依據，折緣的實際搭接同樣要畫進剖面。",
+    "optionExplanations": [
+      "不是兩片共同跨到飾條外",
+      "正確：兩片之間有原廠折緣接合",
+      "避開接觸便沒有折緣咬合",
+      "與手冊所列的接合法不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Broan RMP 安裝說明",
+        "url": "https://broan-nutone.com/getmedia/fbfdf22c-8ab8-4bcd-a28d-b7542ab0d526/Installation-Guide-RMP-Backsplash.pdf?ext=.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3939",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3939,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房金屬背板放樣",
+    "question": "採購人員要把 Broan RMP 標成可通用商用廚房的背板套件，依原廠用途資料應如何改寫？",
+    "options": [
+      "此系列只適用室外半開放場所",
+      "此系列適用所有環境而不必核對",
+      "此系列只供商用烹調用途",
+      "此系列列為家用烹調用途"
+    ],
+    "answer": 3,
+    "solution": "原廠規格表明列家用烹調用途，不能單憑不鏽鋼材質、外觀或配件數就擴大到商業專案。送審須把產品用途正確列在相應型號下，如尋找商用產品，應另以該工程條件與候選產品文件確認。",
+    "explanation": "原廠規格表明列家用烹調用途，不能單憑不鏽鋼材質、外觀或配件數就擴大到商業專案。送審須把產品用途正確列在相應型號下，如尋找商用產品，應另以該工程條件與候選產品文件確認。",
+    "optionExplanations": [
+      "此表非室外用途說明",
+      "原廠原本就有用途限制",
+      "與規格表的家用限制相反",
+      "正確：符合規格表用途適用界線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Broan RMP 規格",
+        "url": "https://broan-nutone.com/getmedia/fea27d12-0bc1-4c5f-ac93-d3ff75db2a12/Spec-Sheet-RMP-Backsplash.pdf?ext=.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3940",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3940,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "不鏽鋼壁板材料與構造",
+    "question": "Inpro 光滑板和菱形花紋板同場進料，施工者想把順滑板配套不鏽鋼飾條直接套在密集凸紋板。依原廠手冊如何審核？",
+    "options": [
+      "只適合凸紋板，不可用光滑板",
+      "兩類由同一材料製成即可互配",
+      "該飾條只配光滑板，不可照套凸紋板",
+      "同厚即可套，不必管板面形狀"
+    ],
+    "answer": 2,
+    "solution": "原廠安裝手冊清楚區分適用界面，指出這套不鏽鋼飾條用於平滑鋼片，不能配合凸紋菱形板。查驗不只核認鋼種或板厚，還必須檢查配件接收的邊部輪廓和實樣是否相合。",
+    "explanation": "原廠安裝手冊清楚區分適用界面，指出這套不鏽鋼飾條用於平滑鋼片，不能配合凸紋菱形板。查驗不只核認鋼種或板厚，還必須檢查配件接收的邊部輪廓和實樣是否相合。",
+    "optionExplanations": [
+      "把原廠適用對象倒過來",
+      "材質相同不是構造互用證明",
+      "正確：與原廠明定配對一致",
+      "等厚不能解決凸紋形狀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 不鏽鋼板及收邊施工手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/sas-stainless-steel-wall-panels-and-trim_installation-instructions.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3941",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3941,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "不鏽鋼壁板材料與構造",
+    "question": "核定 Inpro 預製不鏽鋼板採原廠「標準」鋼種、板規和表面，沒有指定另選。下列哪組應列在進料標準欄？",
+    "options": [
+      "430、18 gauge、#4 拉絲",
+      "304、20 gauge、#4 拉絲",
+      "304、18 gauge、#4 拉絲",
+      "304、18 gauge、鏡面拋光"
+    ],
+    "answer": 2,
+    "solution": "原廠預製壁板頁以三個欄位說明標準配置，分別是三零四不鏽鋼、十八號規格和四號拉絲面。可訂的其他板規不是這次無另選條件下的標準件，查驗須將厚薄、鋼種及外觀三項併同看。",
+    "explanation": "原廠預製壁板頁以三個欄位說明標準配置，分別是三零四不鏽鋼、十八號規格和四號拉絲面。可訂的其他板規不是這次無另選條件下的標準件，查驗須將厚薄、鋼種及外觀三項併同看。",
+    "optionExplanations": [
+      "四三零不是本系列標準鋼種",
+      "二十號是可另選而非標準",
+      "正確：三項均對應原廠標準",
+      "鏡面不等於四號拉絲面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 預製不鏽鋼壁板產品頁",
+        "url": "https://www.inprocorp.com/products/stainless-steel-wall-panels1-specialty-wall-cladding"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3942",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3942,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "不鏽鋼壁板安裝查驗",
+    "question": "Inpro 壁板與飾條已提前放在工區調適，現場把長料斜倚牆面至隔天。原廠手冊另要求怎樣保管這些待裝品？",
+    "options": [
+      "靠牆斜放即可省去承放檢查",
+      "在調適期間置於水平承放面",
+      "只校正板與牆的斜靠角度",
+      "調適期間使每片以單角承重"
+    ],
+    "answer": 1,
+    "solution": "原廠不只要求讓壁板與飾條在施工環境內進行調適，還要求調適時放置於平整水平面。樣板工區應查放置狀態，不能把材料放進室內就認定所有前置要求均滿足，斜靠與單角支撐也不是指定擺法。",
+    "explanation": "原廠不只要求讓壁板與飾條在施工環境內進行調適，還要求調適時放置於平整水平面。樣板工區應查放置狀態，不能把材料放進室內就認定所有前置要求均滿足，斜靠與單角支撐也不是指定擺法。",
+    "optionExplanations": [
+      "調適位置相同仍不代表放置合格",
+      "正確：符合調適時的承放方向",
+      "手冊要求水平承放而非設定斜角",
+      "未提供手冊要求的平放承面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 不鏽鋼板及收邊施工手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/sas-stainless-steel-wall-panels-and-trim_installation-instructions.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3943",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3943,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "不鏽鋼壁板材料與構造",
+    "question": "Inpro 同型不鏽鋼收邊每支 3048 mm，須分別切給兩段 1500 mm 和 1470 mm，題設總切耗 6 mm。從一支切出後的剩餘長度為何？",
+    "options": [
+      "72 mm",
+      "48 mm",
+      "78 mm",
+      "66 mm"
+    ],
+    "answer": 0,
+    "solution": "按指定零件原廠名目供料長度，先把兩段成品加成二千九百七十毫米，再依題給條件加六毫米切耗。三千零四十八扣除二千九百七十六，得到七十二毫米，屬於本題排料，不等於原廠容差。",
+    "explanation": "按指定零件原廠名目供料長度，先把兩段成品加成二千九百七十毫米，再依題給條件加六毫米切耗。三千零四十八扣除二千九百七十六，得到七十二毫米，屬於本題排料，不等於原廠容差。",
+    "optionExplanations": [
+      "正確：正確扣除成品與切耗",
+      "相當於多扣二十四毫米，題設無此差額",
+      "漏掉六毫米切耗",
+      "多扣一次切耗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 不鏽鋼收邊產品頁",
+        "url": "https://www.inprocorp.com/products/ipc-stainless-steel-trim"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3944",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3944,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "不鏽鋼壁板安裝查驗",
+    "question": "Inpro 施工記錄顯示星期二上午九時完成貼裝。依手冊，完工後溫濕度維持四十八小時，最早何時可結束該期間？",
+    "options": [
+      "星期三上午九時",
+      "星期四上午九時",
+      "星期四上午八時",
+      "星期五上午九時"
+    ],
+    "answer": 1,
+    "solution": "原廠要求在施工前、施工中與施工後分別維持環境條件。本題只算完工後的四十八小時，等於兩個完整日，從星期二上午九時推至星期四同時。不能把施工前已控制的時數抵扣這段等待。",
+    "explanation": "原廠要求在施工前、施工中與施工後分別維持環境條件。本題只算完工後的四十八小時，等於兩個完整日，從星期二上午九時推至星期四同時。不能把施工前已控制的時數抵扣這段等待。",
+    "optionExplanations": [
+      "這只經過二十四小時",
+      "正確：兩整日後為相同時刻",
+      "尚差一小時才滿四十八",
+      "這是多出一整日的時間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 不鏽鋼板及收邊施工手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/sas-stainless-steel-wall-panels-and-trim_installation-instructions.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3945",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3945,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "不鏽鋼壁板安裝查驗",
+    "question": "Inpro 壁板工區牆面乾燥但保留了一層原為日後好清理的處理膜。此面將黏鋼板，手冊如何要求？",
+    "options": [
+      "先去除可能影響黏著的易潔塗層",
+      "改用短些的板材就能保留塗層",
+      "在易潔層上畫基準線即可直接貼",
+      "以易潔處理層作為現成接著底塗"
+    ],
+    "answer": 0,
+    "solution": "牆面清潔時方便操作與能讓鋼板黏住是不同功能，原廠特別要求去除為便於清潔而設的塗層，因為可能改變接著。施工查驗應把這層理解成黏貼界面的既有狀態，不應只判牆乾或放樣準確。",
+    "explanation": "牆面清潔時方便操作與能讓鋼板黏住是不同功能，原廠特別要求去除為便於清潔而設的塗層，因為可能改變接著。施工查驗應把這層理解成黏貼界面的既有狀態，不應只判牆乾或放樣準確。",
+    "optionExplanations": [
+      "正確：原廠要求清除而非保留此層",
+      "板長不改變基面上已有塗層",
+      "定位與黏結界面是不同的查項",
+      "便利清理的材料不是指定底塗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 不鏽鋼板及收邊施工手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/sas-stainless-steel-wall-panels-and-trim_installation-instructions.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3946",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3946,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "不鏽鋼壁板安裝查驗",
+    "question": "固定用孔和器具洞需在工地補做，且採 Inpro 黏貼施工。查驗時程應將孔洞加工安排在何時？",
+    "options": [
+      "上膠前加工和核對",
+      "膠完全設定後再首次量孔",
+      "上膠及壓合後才加工",
+      "完成交付後再按器具補孔"
+    ],
+    "answer": 0,
+    "solution": "凹缺及孔位會影響鋼板試配，手冊要求所有裁切與鑽孔在施膠前完成。先核對牆上器具位置及板材孔洞，再把前置項目移交貼裝，可以免去已接著板材後才發現開口不對的工序衝突。",
+    "explanation": "凹缺及孔位會影響鋼板試配，手冊要求所有裁切與鑽孔在施膠前完成。先核對牆上器具位置及板材孔洞，再把前置項目移交貼裝，可以免去已接著板材後才發現開口不對的工序衝突。",
+    "optionExplanations": [
+      "正確：符合孔洞加工的施工前檢點",
+      "應在施膠前核對孔位",
+      "此選項順序與手冊相反",
+      "交付後才量不合施工順序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 不鏽鋼板及收邊施工手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/sas-stainless-steel-wall-panels-and-trim_installation-instructions.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3947",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3947,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "不鏽鋼壁板安裝查驗",
+    "question": "Inpro 板試配有另裝踢腳線，圖紙卻用踢腳把鋼板底緣硬壓住。原廠安裝說明應如何解讀？",
+    "options": [
+      "兩材間有可見踢腳即不必查伸縮",
+      "踢腳收邊不應限制板件正常伸縮",
+      "踢腳應把板底緣夾緊阻止伸縮",
+      "黏著板的所有四邊均須壓死"
+    ],
+    "answer": 1,
+    "solution": "原廠要求先籌畫踢腳與收邊的位置，板件不可因表加的踢腳而被限制正常伸縮。樣板審查應分辨踢腳遮住邊界的外觀需求和壓住板底的構造效果，兩者不能因最後看不見板底便視為同樣做法。",
+    "explanation": "原廠要求先籌畫踢腳與收邊的位置，板件不可因表加的踢腳而被限制正常伸縮。樣板審查應分辨踢腳遮住邊界的外觀需求和壓住板底的構造效果，兩者不能因最後看不見板底便視為同樣做法。",
+    "optionExplanations": [
+      "可見外觀無法證實內部可動",
+      "正確：保留手冊所要求的變形界面",
+      "硬夾底邊正好違反限制",
+      "不是此型隨意壓死四邊的細部"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 不鏽鋼板及收邊施工手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/sas-stainless-steel-wall-panels-and-trim_installation-instructions.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3948",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3948,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "不鏽鋼壁板安裝查驗",
+    "question": "Inpro 光滑板依 IPC.3263 Rev.5 黏貼，板還懸在離牆處；調整水平時哪個時機最關鍵？",
+    "options": [
+      "接觸後剝開重貼並當成未黏過",
+      "讓膠帶全接觸後再反覆滑移",
+      "先對齊相鄰板，再讓泡棉膠帶碰牆",
+      "等全部板貼完再往旁拉齊"
+    ],
+    "answer": 2,
+    "solution": "手冊指泡棉膠帶一接觸牆面後便不能乾淨地重新定位，須視為已固定。因此操作檢查應把相鄰板的對齊確認提前至接觸前，否則首板偏位可能一路傳到後續板列，且不能靠反覆推移完成。",
+    "explanation": "手冊指泡棉膠帶一接觸牆面後便不能乾淨地重新定位，須視為已固定。因此操作檢查應把相鄰板的對齊確認提前至接觸前，否則首板偏位可能一路傳到後續板列，且不能靠反覆推移完成。",
+    "optionExplanations": [
+      "剝離重貼不是原廠認可的等效狀態",
+      "全接觸後無法照此自由滑移",
+      "正確：避開原廠指出的不可乾淨重置情形",
+      "貼完再拉會遇到同一定位限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 不鏽鋼板及收邊施工手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/sas-stainless-steel-wall-panels-and-trim_installation-instructions.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3949",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3949,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "不鏽鋼壁板安裝查驗",
+    "question": "Inpro 平板已完成第一塊，牆線很長，每續貼一塊應抽查哪個相鄰尺寸以符合手冊的連續外觀要求？",
+    "options": [
+      "相鄰板重是否精確一致",
+      "相鄰上緣是否平齊連續",
+      "相鄰背面膠量是否完全一樣",
+      "相鄰可見板是否必用同一寬"
+    ],
+    "answer": 1,
+    "solution": "原廠在逐片續裝時特別要求每片上緣與鄰片平齊並連續，查驗上應沿整道板頂而非僅量個別中心點。這不是要求為配合工程尺寸而裁過的每片都等寬或等重，還需依圖保留適當收邊。",
+    "explanation": "原廠在逐片續裝時特別要求每片上緣與鄰片平齊並連續，查驗上應沿整道板頂而非僅量個別中心點。這不是要求為配合工程尺寸而裁過的每片都等寬或等重，還需依圖保留適當收邊。",
+    "optionExplanations": [
+      "等重不能保證板頂連續",
+      "正確：符合原廠明定的板頂關係",
+      "不是這段條文的外觀控制值",
+      "工程排版仍可能由不同板寬構成"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 不鏽鋼板及收邊施工手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/sas-stainless-steel-wall-panels-and-trim_installation-instructions.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3950",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3950,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "不鏽鋼壁板材料與構造",
+    "question": "Inpro 光滑板圖塊把展開在牆外凸角的飾條叫 SAS-SSOCT-120，料表卻寫同一編號用在內凹角。哪個組合正確？",
+    "options": [
+      "SAS-SSOCT 用於外凸角；SAS-SSICT 用於內凹角",
+      "SAS-SSOCT 用於內凹角；SAS-SSICT 用於外凸角",
+      "SAS-SSOCT 用於外凸角；SAS-SSICT 用於直線壓頂",
+      "SAS-SSOCT 用於牆中分縫；SAS-SSICT 用於內凹角"
+    ],
+    "answer": 0,
+    "solution": "同一套不鏽鋼收邊有外角、內角、直線分縫和頂口等零件，肉眼看長條料不一定辨認正確。因此要以原廠零件展開圖核對各自位置，保留外凸角與內凹角的品名和專用代號，避免完工才換料。",
+    "explanation": "同一套不鏽鋼收邊有外角、內角、直線分縫和頂口等零件，肉眼看長條料不一定辨認正確。因此要以原廠零件展開圖核對各自位置，保留外凸角與內凹角的品名和專用代號，避免完工才換料。",
+    "optionExplanations": [
+      "正確：內外角的編號均符合展開圖",
+      "兩個轉向顛倒",
+      "後者不是專用壓頂件",
+      "前者並非直線分縫件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 不鏽鋼板及收邊施工手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/sas-stainless-steel-wall-panels-and-trim_installation-instructions.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3951",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3951,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "不鏽鋼壁板材料與構造",
+    "question": "Inpro 切裁後要遮蓋平鋼板接縫及裸露邊，專用金屬收邊產品頁所列固定類型是？",
+    "options": [
+      "黏貼式安裝",
+      "自穿卡扣壓接式",
+      "磁性底條吸附式",
+      "全程焊接固定式"
+    ],
+    "answer": 0,
+    "solution": "這個廠牌的專用金屬飾條作為鋼板配件，原廠產品頁明列黏貼安裝。查驗重點在已裁邊與分縫是否覆蓋及固定方法是否對應配套，而不能因兩件都是金屬就假定施工方法一定是焊接或磁吸。",
+    "explanation": "這個廠牌的專用金屬飾條作為鋼板配件，原廠產品頁明列黏貼安裝。查驗重點在已裁邊與分縫是否覆蓋及固定方法是否對應配套，而不能因兩件都是金屬就假定施工方法一定是焊接或磁吸。",
+    "optionExplanations": [
+      "正確：符合零件本身的產品分類",
+      "不是產品頁指定固定方式",
+      "無此配置的磁吸固定說明",
+      "金屬材質不能推定焊接施工"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 不鏽鋼收邊產品頁",
+        "url": "https://www.inprocorp.com/products/ipc-stainless-steel-trim"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3952",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3952,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房金屬背板放樣",
+    "question": "Broan RMP 罩殼在樣板上已遮住背板頂部的位置；正式工序仍可調整。為何原廠要求先定位固定背板再裝外殼？",
+    "options": [
+      "外殼會代替上下片的折邊",
+      "外殼反光可用來改變孔距",
+      "外殼會遮住背板上部螺絲",
+      "裝外殼前背板受清潔水壓較小"
+    ],
+    "answer": 2,
+    "solution": "安裝圖附註把這個先後次序和可達性連在一起，因罩外殼裝妥後會遮住背板頂部安裝螺絲。即使只是常溫的空樣板，工務仍應保留先裝飾板再由外殼遮蔽的順序，不能僅檢查完成面外觀。",
+    "explanation": "安裝圖附註把這個先後次序和可達性連在一起，因罩外殼裝妥後會遮住背板頂部安裝螺絲。即使只是常溫的空樣板，工務仍應保留先裝飾板再由外殼遮蔽的順序，不能僅檢查完成面外觀。",
+    "optionExplanations": [
+      "上下片仍按本系折緣耦接",
+      "反光與螺孔可達性無關",
+      "正確：正是原廠排序的理由",
+      "順序並非依清洗水壓而定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Broan RMP 安裝說明",
+        "url": "https://broan-nutone.com/getmedia/fbfdf22c-8ab8-4bcd-a28d-b7542ab0d526/Installation-Guide-RMP-Backsplash.pdf?ext=.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3953",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3953,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房金屬背板放樣",
+    "question": "Broan RMP 規格書所列寬度為 30 至 60 吋、每 6 吋一級。按含首尾的系列規格盤點，共幾種標稱寬度？",
+    "options": [
+      "5 種",
+      "7 種",
+      "4 種",
+      "6 種"
+    ],
+    "answer": 3,
+    "solution": "端點差是三十吋，除六可得五個間距，但系列規格包含起點和終點，所以是六種寬度。可從三十、三十六、四十二、四十八、五十四及六十逐一枚舉確認，不能把間隔數看成產品尺寸數。",
+    "explanation": "端點差是三十吋，除六可得五個間距，但系列規格包含起點和終點，所以是六種寬度。可從三十、三十六、四十二、四十八、五十四及六十逐一枚舉確認，不能把間隔數看成產品尺寸數。",
+    "optionExplanations": [
+      "只數相鄰間隔而漏一端",
+      "比可枚舉的規格多一種",
+      "等同少計兩種有效寬度",
+      "正確：間隔數加一並含兩端"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Broan RMP 規格",
+        "url": "https://broan-nutone.com/getmedia/fea27d12-0bc1-4c5f-ac93-d3ff75db2a12/Spec-Sheet-RMP-Backsplash.pdf?ext=.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3954",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3954,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "不鏽鋼壁板安裝查驗",
+    "question": "核對 Inpro Rev.5 光滑板的機械固定樣板，眼前是工廠預製沉頭孔。手冊圖對螺絲頭與基面應如何描述？",
+    "options": [
+      "沉頭孔必搭高凸圓頭，不用核基面",
+      "工廠已有孔，所以一律選相同通用螺絲",
+      "牆面換基層時只改螺絲表面色",
+      "用相合的沉頭規格，固定件須適合基面"
+    ],
+    "answer": 3,
+    "solution": "原廠對螺固選項列出六號八十二度沉頭，並另要求採取與基材相配的固定件。因此應確認螺絲頭確實對應原廠孔形，同時依實際牆面基層查驗產品，不能把孔已預製解讀為任何一種牆都配同一螺絲。",
+    "explanation": "原廠對螺固選項列出六號八十二度沉頭，並另要求採取與基材相配的固定件。因此應確認螺絲頭確實對應原廠孔形，同時依實際牆面基層查驗產品，不能把孔已預製解讀為任何一種牆都配同一螺絲。",
+    "optionExplanations": [
+      "凸頭不對應沉頭樣板且不可略基面",
+      "預孔不是各基材適用證明",
+      "色澤不是選擇固定件的依據",
+      "正確：同時核對孔形與基材"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 不鏽鋼板及收邊施工手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/sas-stainless-steel-wall-panels-and-trim_installation-instructions.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3955",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3955,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "不鏽鋼壁板安裝查驗",
+    "question": "Inpro Rev.5 現場只有在板已完成固定後才能裝天花牆角條。牆角條須穿過金屬面板時，手冊從板的伸縮考量要求什麼？",
+    "options": [
+      "將面板孔徑做至與螺桿一樣緊",
+      "改為縮小對應引孔避免板材伸縮",
+      "把螺桿與板孔改成不可移動的剛接",
+      "在面板的對應引孔留較大孔徑"
+    ],
+    "answer": 3,
+    "solution": "原廠指出落入式吊頂牆角條若穿過面板，預孔須適度加大以容許膨脹與收縮。此處是在辨認牆上另一構件穿板時的位移界面，孔大小仍要照審定細部，不能假設孔壁越緊越好或自行與板鎖死。",
+    "explanation": "原廠指出落入式吊頂牆角條若穿過面板，預孔須適度加大以容許膨脹與收縮。此處是在辨認牆上另一構件穿板時的位移界面，孔大小仍要照審定細部，不能假設孔壁越緊越好或自行與板鎖死。",
+    "optionExplanations": [
+      "緊孔可能限制手冊所指的伸縮",
+      "縮孔不能提供允許的位移",
+      "做成剛接背離這項細部",
+      "正確：符合穿板界面的伸縮考量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 不鏽鋼板及收邊施工手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/sas-stainless-steel-wall-panels-and-trim_installation-instructions.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3956",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3956,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "不鏽鋼壁板安裝查驗",
+    "question": "Inpro 內牆樣板依手冊 Rev.5，未以金屬飾條遮覆的板端要封膠。只在前表面畫細線看起來連續，卻讓縫內完全空著，何者才是手冊對界面的要求？",
+    "options": [
+      "膠須進到板和牆之間的縫隙",
+      "讓兩邊都保留明顯開口不填",
+      "只在牆背另設掛座代替封邊",
+      "只在板面平行的細線上停留"
+    ],
+    "answer": 0,
+    "solution": "原廠步驟要求在所有外露邊施作配色封膠，並確實進入壁板與牆基面之間的縫。驗收不能只看板前的膠線色澤，因為在表面畫線與實際填入界面並非同一工作，影像紀錄應足以辨識邊縫狀態。",
+    "explanation": "原廠步驟要求在所有外露邊施作配色封膠，並確實進入壁板與牆基面之間的縫。驗收不能只看板前的膠線色澤，因為在表面畫線與實際填入界面並非同一工作，影像紀錄應足以辨識邊縫狀態。",
+    "optionExplanations": [
+      "正確：直接對應封膠需進入的空間",
+      "裸露開口不是手冊的封邊",
+      "掛座功能不等於封膠",
+      "表面線不能證明填入縫隙"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 不鏽鋼板及收邊施工手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/sas-stainless-steel-wall-panels-and-trim_installation-instructions.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3957",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3957,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "不鏽鋼壁板材料與構造",
+    "question": "Inpro Rev.5 的頂口飾條滑入後，其背側腳應接觸哪一條膠線？",
+    "options": [
+      "面板外露正中央的裝飾膠線",
+      "面板背面的最低一道橫向膠",
+      "牆另一側踢腳底部的膠線",
+      "面板背面的最高一道橫向膠"
+    ],
+    "answer": 3,
+    "solution": "手冊在頂口飾條小節說明板裝好後讓配件滑上頂邊，背腳應接觸面板背側最高的橫向膠線。這是頂邊配件的固定界面，不能拿板底或可見正面裝飾線替代，也不宜以截面圖省略其接觸位置。",
+    "explanation": "手冊在頂口飾條小節說明板裝好後讓配件滑上頂邊，背腳應接觸面板背側最高的橫向膠線。這是頂邊配件的固定界面，不能拿板底或可見正面裝飾線替代，也不宜以截面圖省略其接觸位置。",
+    "optionExplanations": [
+      "外露正面不是指定的背腳界面",
+      "最低一道不屬頂口接觸位置",
+      "踢腳底部與頂口相距甚遠",
+      "正確：符合頂條專段指出的膠線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 不鏽鋼板及收邊施工手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/sas-stainless-steel-wall-panels-and-trim_installation-instructions.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3958",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3958,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "不鏽鋼壁板材料與構造",
+    "question": "想把 Inpro 4 ft × 8 ft 的光滑 20 gauge 板誤用為 4 ft × 10 ft 清料。料單上哪一型才符合原廠 20 gauge 長版？",
+    "options": [
+      "SAS-SS-3310",
+      "SAS-SSDP-4410",
+      "SAS-SS-3308",
+      "SAS-SS-4410"
+    ],
+    "answer": 0,
+    "solution": "原廠元件總覽同時列出板規、長度和表面，長版光滑二十號與較短的二十號板不同，也不能與十八號長板或菱形長板混在一起。到貨應照完整料碼三項交叉查對，特別不可只按文字末尾同為十就核對。",
+    "explanation": "原廠元件總覽同時列出板規、長度和表面，長版光滑二十號與較短的二十號板不同，也不能與十八號長板或菱形長板混在一起。到貨應照完整料碼三項交叉查對，特別不可只按文字末尾同為十就核對。",
+    "optionExplanations": [
+      "正確：這一款三項皆相符",
+      "為菱形且板規不同",
+      "光滑二十號但為八呎短版",
+      "長度和外觀相符但板規不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 不鏽鋼板及收邊施工手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/sas-stainless-steel-wall-panels-and-trim_installation-instructions.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3959",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3959,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "不鏽鋼壁板安裝查驗",
+    "question": "樣板只剩庫存薄片考慮作 Inpro 預製板。原廠最大板材 4 ft × 10 ft；需一塊 3.5 ft × 10.5 ft 的整片，不准旋轉或拼接。判定為何？",
+    "options": [
+      "長度足夠，但寬向少 0.5 ft",
+      "寬度足夠，但長向少 0.5 ft",
+      "寬及長均各少 0.5 ft",
+      "可供整片，因總面積未達 40 ft²"
+    ],
+    "answer": 1,
+    "solution": "下料要分別檢查定向尺寸而不只算總面積。原廠所列最大幅的四呎寬足以覆蓋三點五呎，但十呎的長度不及十點五呎。即便面積只有三十六點七五平方呎，仍不符合要求無接縫且不可旋轉的排料。",
+    "explanation": "下料要分別檢查定向尺寸而不只算總面積。原廠所列最大幅的四呎寬足以覆蓋三點五呎，但十呎的長度不及十點五呎。即便面積只有三十六點七五平方呎，仍不符合要求無接縫且不可旋轉的排料。",
+    "optionExplanations": [
+      "寬長的符合程度顛倒",
+      "正確：逐向核對而非只算總面積",
+      "寬度其實還有半呎餘量",
+      "面積較小也可能長度不合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 預製不鏽鋼壁板產品頁",
+        "url": "https://www.inprocorp.com/products/stainless-steel-wall-panels1-specialty-wall-cladding"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3960",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3960,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房金屬背板完工保護",
+    "question": "Broan RMP 已裝好，隔壁石膏批土仍將研磨。工務安排何種完工面保護最符合原廠保養頁？",
+    "options": [
+      "全程裸露，待粉塵堆積後再擦",
+      "先讓石膏粉覆滿作為臨時保護層",
+      "對鋼面預先打粗以便隔離石膏粉",
+      "施工期間遮覆，避免粉塵黏上鋼面"
+    ],
+    "answer": 3,
+    "solution": "原廠要求不要讓石膏粉塵或其他施工殘留物碰到背板，整修作業期間要把板面遮覆。此處是在其他工種尚未結束時保留已完成的鋼面，不是把殘粉看作暫時保護，也不是等待完工後才開始控管。",
+    "explanation": "原廠要求不要讓石膏粉塵或其他施工殘留物碰到背板，整修作業期間要把板面遮覆。此處是在其他工種尚未結束時保留已完成的鋼面，不是把殘粉看作暫時保護，也不是等待完工後才開始控管。",
+    "optionExplanations": [
+      "堆積後才擦未滿足原廠保護要求",
+      "先覆粉塵與保護目的相反",
+      "刻意磨粗不是手冊的隔離方法",
+      "正確：以遮覆避免粉塵接觸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Broan RMP 安裝說明",
+        "url": "https://broan-nutone.com/getmedia/fbfdf22c-8ab8-4bcd-a28d-b7542ab0d526/Installation-Guide-RMP-Backsplash.pdf?ext=.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3961",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3961,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房金屬背板完工保護",
+    "question": "Broan RMP 的週清潔紀錄應保留原表面拋紋。原廠維護頁要求擦拭方向如何？",
+    "options": [
+      "每次不分紋向畫圓",
+      "依照板面長邊而不看實際拋紋",
+      "順原有拋紋方向",
+      "一律與原拋紋垂直"
+    ],
+    "answer": 2,
+    "solution": "保養手冊指示沿原拋光線方向擦拭，以正確維持成品表面。清潔人員不能因板呈長方形就用其長邊代表拋紋方向，也不要把交錯或畫圈當作標準；巡查時可先辨認實際紋向再交付擦拭說明。",
+    "explanation": "保養手冊指示沿原拋光線方向擦拭，以正確維持成品表面。清潔人員不能因板呈長方形就用其長邊代表拋紋方向，也不要把交錯或畫圈當作標準；巡查時可先辨認實際紋向再交付擦拭說明。",
+    "optionExplanations": [
+      "不分紋向無法遵循該條",
+      "長邊方向不必然等於拋紋",
+      "正確：順著金屬完成面的既有紋路",
+      "垂直與原廠指定相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Broan RMP 安裝說明",
+        "url": "https://broan-nutone.com/getmedia/fbfdf22c-8ab8-4bcd-a28d-b7542ab0d526/Installation-Guide-RMP-Backsplash.pdf?ext=.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3962",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3962,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房金屬背板放樣",
+    "question": "Broan RMP 服務零件表認定一套含九個相符壁塞。三套收到的同號壁塞共二十四個。不計額外備品，按原廠清單短缺多少？",
+    "options": [
+      "9 個",
+      "3 個",
+      "6 個",
+      "24 個"
+    ],
+    "answer": 1,
+    "solution": "零件表用單套為基準列九個，三套的總需求是二十七個，實到二十四個故短三個。清點是對照同一料件編號與套數，不能把表上另一類螺件算作壁塞補足，也不表示工地可自行改用不同零件。",
+    "explanation": "零件表用單套為基準列九個，三套的總需求是二十七個，實到二十四個故短三個。清點是對照同一料件編號與套數，不能把表上另一類螺件算作壁塞補足，也不表示工地可自行改用不同零件。",
+    "optionExplanations": [
+      "只抄單套表列量未作差",
+      "正確：二十七減二十四等於三",
+      "多算了一倍短缺量",
+      "實到量不是短缺量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Broan RMP 安裝說明",
+        "url": "https://broan-nutone.com/getmedia/fbfdf22c-8ab8-4bcd-a28d-b7542ab0d526/Installation-Guide-RMP-Backsplash.pdf?ext=.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3963",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3963,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房金屬背板完工保護",
+    "question": "Broan RMP 鋼面已依規格用溫和清潔方式處理，交付前保持清潔液在面上自然乾。手冊下一步怎麼規定？",
+    "options": [
+      "用乾硬刷把清潔液磨乾",
+      "留在正面自然乾成保護膜",
+      "重新塗清潔液維持板面潮濕",
+      "清水充分沖洗後擦乾"
+    ],
+    "answer": 3,
+    "solution": "原廠保養頁要求清潔完成以清水充分沖洗並完全擦乾，避免把尚附在表面的清潔劑當作保護層。這是一項後續表面交付要求，與最先用何種軟布擦拭是相連但不同的步驟，兩者均應登記。",
+    "explanation": "原廠保養頁要求清潔完成以清水充分沖洗並完全擦乾，避免把尚附在表面的清潔劑當作保護層。這是一項後續表面交付要求，與最先用何種軟布擦拭是相連但不同的步驟，兩者均應登記。",
+    "optionExplanations": [
+      "硬刷非指定做法且未清水沖洗",
+      "自然乾不等於已去除清潔液",
+      "長期保持潮濕不是交付條件",
+      "正確：符合清潔後的沖洗擦乾流程"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Broan RMP 安裝說明",
+        "url": "https://broan-nutone.com/getmedia/fbfdf22c-8ab8-4bcd-a28d-b7542ab0d526/Installation-Guide-RMP-Backsplash.pdf?ext=.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3056",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3056,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜含濕比基準",
+    "question": "空調箱進出口儀表分別顯示含濕比。評估冷卻盤管可析出多少水，兩個讀值應先確認是用哪個共同基準表示？",
+    "options": [
+      "每公斤乾空氣的水蒸氣質量",
+      "每公斤液態冷凝水的排熱量",
+      "每公斤濕空氣的顯熱變化",
+      "每立方公尺水槽的空氣質量"
+    ],
+    "answer": 0,
+    "solution": "含濕比是水蒸氣質量與乾空氣質量之比。沒有漏氣或抽取支路時，同一股氣流中的乾空氣質量流率可以作為兩端共同基準；入口與出口的含濕比相減再乘此流率，才是盤管從氣流移除的水蒸氣量。",
+    "explanation": "含濕比是水蒸氣質量與乾空氣質量之比。沒有漏氣或抽取支路時，同一股氣流中的乾空氣質量流率可以作為兩端共同基準；入口與出口的含濕比相減再乘此流率，才是盤管從氣流移除的水蒸氣量。",
+    "optionExplanations": [
+      "正確：分子是水蒸氣，分母是乾空氣，可作同一控制體的質量基準",
+      "排熱量不是含濕比，不能用它直接相減求水量",
+      "顯熱描述溫差造成的熱量變化，不是水蒸氣含量",
+      "水槽容量不決定空氣狀態的表示基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：替代水源規劃與空調冷凝水",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-14-alternative-water-sources"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3057",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3057,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜水量與輸送熱量",
+    "question": "空調冷凝水與另一候選補水都以 500 L/h 送至同一設備，供水溫度分別為 14°C、24°C。取密度 1 kg/L，比熱 4.2 kJ/(kg·K)，單比這兩股進水的顯熱輸入，較冷者少多少？",
+    "options": [
+      "兩者熱輸入必相同",
+      "約 1.17 kW",
+      "約 0.58 kW",
+      "約 5.83 kW"
+    ],
+    "answer": 3,
+    "solution": "同樣的水量並不表示進水對設備帶來相同的顯熱。兩者質量流率都是每小時五百公斤，溫度相差十度，所以顯熱輸入差為每小時二萬一千千焦，即約五點八三千瓦；這是進水顯熱差，不等於塔的總節能或可替代水量。",
+    "explanation": "同樣的水量並不表示進水對設備帶來相同的顯熱。兩者質量流率都是每小時五百公斤，溫度相差十度，所以顯熱輸入差為每小時二萬一千千焦，即約五點八三千瓦；這是進水顯熱差，不等於塔的總節能或可替代水量。",
+    "optionExplanations": [
+      "流量雖相同，進水溫度卻不同",
+      "此值相當於用了二度溫差",
+      "將十度溫差誤縮小成一度",
+      "正確：質量流率乘比熱與十度溫差，再將小時換秒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense：UT Austin 冷凝水回收與計量案例，頁 2",
+        "url": "https://19january2021snapshot.epa.gov/sites/static/files/2017-01/documents/ws-commercial-casestudy-ut-austin.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3058",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3058,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜小量回收與表計限制",
+    "question": "一部小型空調箱的回收支管表只能顯示整公升。查驗員在短短 20 秒看到讀值不跳，便報告這一路完全不產水。哪項更妥當？",
+    "options": [
+      "把表計顯示值直接當成逐秒瞬間流速",
+      "換算成每日零用水即可結案",
+      "承認可能低於單次可辨讀量，延長累計或核對可用儀表",
+      "以冷卻塔的補水總表證明該一支路無水"
+    ],
+    "answer": 2,
+    "solution": "讀值短時間不變，只表示累積量沒有跨過顯示的刻度，不能排除小流量。要確認特定支管，可延長計量視窗或採用經適當驗證的量測裝置，仍在同一支管比較。總補水表混有多股流入，不足以補足此路的分辨力。",
+    "explanation": "讀值短時間不變，只表示累積量沒有跨過顯示的刻度，不能排除小流量。要確認特定支管，可延長計量視窗或採用經適當驗證的量測裝置，仍在同一支管比較。總補水表混有多股流入，不足以補足此路的分辨力。",
+    "optionExplanations": [
+      "累積體積的顯示方式不是瞬時流量",
+      "未能看出短時變化，不能推成全日零水量",
+      "正確：同時保留量測解析度與實際來源邊界",
+      "共用表無法辨認特定支管的流況"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense：UT Austin 冷凝水回收與計量案例，頁 2",
+        "url": "https://19january2021snapshot.epa.gov/sites/static/files/2017-01/documents/ws-commercial-casestudy-ut-austin.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3059",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3059,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜雙機量測界線",
+    "question": "A 機與 B 機是兩部互不相通的空調箱。A 每小時形成 28 L 冷凝水且收集率 85%，B 的 19 L/h 已由各自的集水支管表量得。兩支管都流到同一槽且途中無損失，合計進水率？",
+    "options": [
+      "40.0 L/h",
+      "23.8 L/h",
+      "42.8 L/h",
+      "47.0 L/h"
+    ],
+    "answer": 2,
+    "solution": "A 的題目資料是在盤管形成量這個邊界，應乘收集率得 23.8 L/h；B 的資料已是集水支管實收，不必重複扣減。兩股水各自量過且無重複、無後續損失，故合計 42.8 L/h；不同量測位置正是本題不能直接相加原始讀值的原因。",
+    "explanation": "A 的題目資料是在盤管形成量這個邊界，應乘收集率得 23.8 L/h；B 的資料已是集水支管實收，不必重複扣減。兩股水各自量過且無重複、無後續損失，故合計 42.8 L/h；不同量測位置正是本題不能直接相加原始讀值的原因。",
+    "optionExplanations": [
+      "對已由支管量到的 B 再套上 A 的收集率",
+      "只納入 A 的實收量而漏列 B",
+      "正確：以相同的實收邊界加總兩股支管流量",
+      "未從 A 形成量扣除未收集部分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense：UT Austin 冷凝水回收與計量案例，頁 2",
+        "url": "https://19january2021snapshot.epa.gov/sites/static/files/2017-01/documents/ws-commercial-casestudy-ut-austin.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3060",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3060,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜同時供需上限",
+    "question": "試驗日分白天與夜間兩段，冷凝水到達使用端分別為 540、100 L；可替代用水需求分別為 360、220 L。不能貯存、跨段移轉或外送，當日計入的最大替代量為何？",
+    "options": [
+      "460 L",
+      "360 L",
+      "640 L",
+      "580 L"
+    ],
+    "answer": 0,
+    "solution": "白天最多替代需求 360 L，過剩的 180 L 無法留存；夜間供應只有 100 L，仍有 120 L 需求要由其他來源補足。兩段各自取供應量與可替代需求的較小值後加總為 460 L，只比較日總量會錯把不同時段的水當成可互相移用。",
+    "explanation": "白天最多替代需求 360 L，過剩的 180 L 無法留存；夜間供應只有 100 L，仍有 120 L 需求要由其他來源補足。兩段各自取供應量與可替代需求的較小值後加總為 460 L，只比較日總量會錯把不同時段的水當成可互相移用。",
+    "optionExplanations": [
+      "正確：白天取 360，夜間取 100，各按本段條件計入",
+      "僅算白天，遺漏夜間用掉的 100 L",
+      "是全天來源水量，不等於有適時用途的水量",
+      "是全天需求，不代表每一段都能被滿足"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：替代水源規劃與空調冷凝水",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-14-alternative-water-sources"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3061",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3061,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜桶槽跨時段結算",
+    "question": "回收槽初存 50 L、有效容積 300 L。上午無用水，進水 330 L；午後無進水，用水需求 260 L。溢流不能回用，也無其他損失。午後結束時槽內餘量及上午溢流量各為何？",
+    "options": [
+      "餘 120 L、溢 0 L",
+      "餘 70 L、溢 50 L",
+      "餘 40 L、溢 80 L",
+      "餘 0 L、溢 120 L"
+    ],
+    "answer": 2,
+    "solution": "上午進水先加期初存量得 380 L，超過有效容積的 80 L 立即溢出，所以下午開始只存 300 L。午後需求 260 L 由槽內供應，結束留 40 L。期初存量已占部分容量，不能視為上午原本有完整的 300 L 餘裕。",
+    "explanation": "上午進水先加期初存量得 380 L，超過有效容積的 80 L 立即溢出，所以下午開始只存 300 L。午後需求 260 L 由槽內供應，結束留 40 L。期初存量已占部分容量，不能視為上午原本有完整的 300 L 餘裕。",
+    "optionExplanations": [
+      "忽略了上午先達上限並有溢流",
+      "低估上午溢流，且高估可存到下午的水量",
+      "正確：先在上午套容積上限，再扣下午需求",
+      "下午需求少於槽可供水量，不會用空"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：替代水源規劃與空調冷凝水",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-14-alternative-water-sources"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3062",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3062,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜降雨與產水分源",
+    "question": "同一棟建築的回收槽可收屋頂雨水與空調冷凝水。梅雨停止後三天仍在運作空調，哪項觀察最能證明這段期間確實有空調冷凝水進槽？",
+    "options": [
+      "公共槽液位上升了幾公分",
+      "空調支管流量表記錄到持續正向進水",
+      "戶外雨量站顯示雨勢已經停止",
+      "屋頂集水管仍有少量存水"
+    ],
+    "answer": 1,
+    "solution": "共同槽中的水由不同來源混合，槽液位也受取水、補水和溢流影響。分別在空調支管量到朝槽內的流量，才有直接證據支持這股來源正在流入；氣象資訊可協助查找原因，但不能代替設備端的分源流量量測。",
+    "explanation": "共同槽中的水由不同來源混合，槽液位也受取水、補水和溢流影響。分別在空調支管量到朝槽內的流量，才有直接證據支持這股來源正在流入；氣象資訊可協助查找原因，但不能代替設備端的分源流量量測。",
+    "optionExplanations": [
+      "液位升高只能說總收支為正，未辨明來源",
+      "正確：量測獨立支管且方向朝槽內，可直接辨認來源",
+      "無降雨不能直接證明特定支管正在進水",
+      "屋頂支管的殘水不是空調支管的證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense：UT Austin 冷凝水回收與計量案例，頁 2",
+        "url": "https://19january2021snapshot.epa.gov/sites/static/files/2017-01/documents/ws-commercial-casestudy-ut-austin.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3063",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3063,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜實收比例診斷",
+    "question": "以同一小時為界線，空氣側乾燥量推得冷凝 60 kg，使用前集水表讀到 42 L。題設水密度 1 kg/L，且無槽水位變動，僅評估這段實收比例，何者正確？",
+    "options": [
+      "約 143%，顯示集水比析水多",
+      "約 70%，只憑兩讀值不能斷定差額成因",
+      "約 42%，已確認其餘全由蒸發失去",
+      "約 30%，差額就是實收量"
+    ],
+    "answer": 1,
+    "solution": "換為同一體積單位後，空氣側約為 60 L，集水表為 42 L，實收比例是 42 除以 60 即七成。不過差額可能包含旁通未收集、讀值誤差或盤管與集水端邊界不一致，不能只憑這兩個總量替損失下單一結論。",
+    "explanation": "換為同一體積單位後，空氣側約為 60 L，集水表為 42 L，實收比例是 42 除以 60 即七成。不過差額可能包含旁通未收集、讀值誤差或盤管與集水端邊界不一致，不能只憑這兩個總量替損失下單一結論。",
+    "optionExplanations": [
+      "將分子分母顛倒；數據未顯示實收超過析水",
+      "正確：將實收量除以理論量，並保留差額原因的判斷",
+      "把 42 L 的量值誤當百分比，亦無法定位差額",
+      "三成是未由表量到的差額比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：替代水源規劃與空調冷凝水",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-14-alternative-water-sources"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3064",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3064,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜不可重複計入",
+    "question": "同一期間空調回收支管表量 12 m³、雨水支管表量 8 m³，槽後至可替代用途的總表量 17 m³，且確認下游無常規補水混入。要求報告實際由替代水供給末端的量，應報多少？",
+    "options": [
+      "17 m³",
+      "37 m³",
+      "12 m³",
+      "20 m³"
+    ],
+    "answer": 0,
+    "solution": "要求的是已交付末端，而非所有入槽量。兩股入槽量合計二十立方公尺，但槽後總表已直接量到十七立方公尺，且題設排除常規補水混入；其餘入槽水可能仍在槽內或溢流，不能與末端表相加成同一筆效益。",
+    "explanation": "要求的是已交付末端，而非所有入槽量。兩股入槽量合計二十立方公尺，但槽後總表已直接量到十七立方公尺，且題設排除常規補水混入；其餘入槽水可能仍在槽內或溢流，不能與末端表相加成同一筆效益。",
+    "optionExplanations": [
+      "正確：槽後總表恰是本題指定的交付量測邊界",
+      "同一股水可能先經入槽表再經槽後表，會重複計入",
+      "只看一股來源支管，未量末端總交付",
+      "是兩股水的入槽量，不是題目要求的末端量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense：UT Austin 冷凝水回收與計量案例，頁 2",
+        "url": "https://19january2021snapshot.epa.gov/sites/static/files/2017-01/documents/ws-commercial-casestudy-ut-austin.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3065",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3065,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜案例證據辨讀",
+    "question": "閱讀 UT Austin 個案的補水報表時，找到兩個量測欄：「蒸汽凝結水」與「空調箱冷凝水」。要統計空調除濕所產的回收水，應如何歸類？",
+    "options": [
+      "以蒸汽凝結水估算另一欄的時段變動",
+      "先取數量較大者作為空調箱出水",
+      "兩欄相加，一律標成空調除濕水",
+      "依來源分開，僅將空調箱支路列入本項統計"
+    ],
+    "answer": 3,
+    "solution": "兩者都可能被寫成凝結水，但蒸汽回路中蒸汽凝回液態，和空調箱將氣流中的水蒸氣移除，屬於不同系統邊界。EPA 案例分開描述空調箱回收與蒸汽凝結水的表計；若報表指標限定空調除濕所得，就應保留分項，按明確來源辨認數據。",
+    "explanation": "兩者都可能被寫成凝結水，但蒸汽回路中蒸汽凝回液態，和空調箱將氣流中的水蒸氣移除，屬於不同系統邊界。EPA 案例分開描述空調箱回收與蒸汽凝結水的表計；若報表指標限定空調除濕所得，就應保留分項，按明確來源辨認數據。",
+    "optionExplanations": [
+      "蒸汽回路不能直接代替空調盤管量測",
+      "量大不代表其來源為空調箱",
+      "將不同來源合在窄口徑指標下會高估",
+      "正確：按兩道回路與來源分項，符合統計範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense：UT Austin 冷凝水回收與計量案例，頁 2",
+        "url": "https://19january2021snapshot.epa.gov/sites/static/files/2017-01/documents/ws-commercial-casestudy-ut-austin.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3066",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3066,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜幹支管時段比值",
+    "question": "本季報表要給兩段合併的冷凝水收集率。甲時段形成 80 L、收得 60 L，乙時段形成 20 L、收得 10 L。水量均用相同口徑，合併收集率為何？",
+    "options": [
+      "75%",
+      "85%",
+      "70%",
+      "62.5%"
+    ],
+    "answer": 2,
+    "solution": "涵蓋整段季節的收集率，應按形成水量加權，直接用實收合計七十公升除以形成合計一百公升。將甲的百分之七十五與乙的百分之五十做簡單平均，會把水量占比非常不同的兩段視為相同，並非題目指定的合併率。",
+    "explanation": "涵蓋整段季節的收集率，應按形成水量加權，直接用實收合計七十公升除以形成合計一百公升。將甲的百分之七十五與乙的百分之五十做簡單平均，會把水量占比非常不同的兩段視為相同，並非題目指定的合併率。",
+    "optionExplanations": [
+      "等於只用甲時段而遺漏乙",
+      "套用了與兩段量測均無關的比率",
+      "正確：合併分子與分母後相除得到七成",
+      "是不按水量加權的兩段比率平均"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：替代水源規劃與空調冷凝水",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-14-alternative-water-sources"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3067",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3067,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜兩用途分配優先序",
+    "question": "一段時段實收 180 L 空調冷凝水。可用末端甲需 140 L，乙需 90 L。調度明定先給乙全量，再給甲，不能借水且無其他損失。甲需用多少常規補充水？",
+    "options": [
+      "0 L",
+      "140 L",
+      "50 L",
+      "90 L"
+    ],
+    "answer": 2,
+    "solution": "乙具優先序，先分得九十公升，剩餘的九十公升可送給甲。甲需要一百四十公升，因此還缺五十公升；雖然全場總缺口也是五十公升，但何處由常規水補充，須由明定的用途優先序推得，不能只看回收總量。",
+    "explanation": "乙具優先序，先分得九十公升，剩餘的九十公升可送給甲。甲需要一百四十公升，因此還缺五十公升；雖然全場總缺口也是五十公升，但何處由常規水補充，須由明定的用途優先序推得，不能只看回收總量。",
+    "optionExplanations": [
+      "兩用途需求合計超過已有來源",
+      "甲仍有回收水可用，不須全由常規水供應",
+      "正確：乙先取九十，甲分到九十，甲尚差五十",
+      "九十是甲分到的回收量，不是它的補充量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：替代水源規劃與空調冷凝水",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-14-alternative-water-sources"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3068",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3068,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜補水來源反推",
+    "question": "已按同一結算期量到某冷卻塔補水共 260 m³，獨立表量到其中冷凝水為 72 m³、另一路替代水為 38 m³。題設三股互不重複、無其他來源，常規補水為何？",
+    "options": [
+      "110 m³",
+      "222 m³",
+      "188 m³",
+      "150 m³"
+    ],
+    "answer": 3,
+    "solution": "總補水表涵蓋三股水量，因此要還原常規來源，就從二百六十減去冷凝水七十二，再減去另一路替代水三十八，結果是一百五十立方公尺。這是在指定計量界線內的來源拆帳，不能用這個數量直接代表相對基準年度的總節水。",
+    "explanation": "總補水表涵蓋三股水量，因此要還原常規來源，就從二百六十減去冷凝水七十二，再減去另一路替代水三十八，結果是一百五十立方公尺。這是在指定計量界線內的來源拆帳，不能用這個數量直接代表相對基準年度的總節水。",
+    "optionExplanations": [
+      "這是兩股替代水合計而非剩餘常規量",
+      "只扣另一路替代水，卻漏扣冷凝水",
+      "只扣冷凝水，還把另一路替代水算在常規來源",
+      "正確：扣除兩股代用水後就是第三股常規補水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense：UT Austin 冷凝水回收與計量案例，頁 2",
+        "url": "https://19january2021snapshot.epa.gov/sites/static/files/2017-01/documents/ws-commercial-casestudy-ut-austin.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3069",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3069,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜完全混合按體積拆帳",
+    "question": "一個起初空的試驗槽先收到 120 L 盤管冷凝水、80 L 雨水。題設充分混合後才供應末端 70 L，期間無新增或溢流。若按充分混合的比例拆帳，該次末端水量中冷凝水占多少？",
+    "options": [
+      "42 L",
+      "70 L",
+      "28 L",
+      "50 L"
+    ],
+    "answer": 0,
+    "solution": "均勻混合時槽內冷凝水比例為一百二十除以二百，即六成。末端取樣七十公升中冷凝水成分按同一比例為四十二公升，雨水則占二十八公升。若沒有題目的均勻混合假設，僅由兩路入槽量通常無法斷定哪個來源先被用掉。",
+    "explanation": "均勻混合時槽內冷凝水比例為一百二十除以二百，即六成。末端取樣七十公升中冷凝水成分按同一比例為四十二公升，雨水則占二十八公升。若沒有題目的均勻混合假設，僅由兩路入槽量通常無法斷定哪個來源先被用掉。",
+    "optionExplanations": [
+      "正確：先算槽內六成比例，再乘末端交付量",
+      "把所有末端用水指定為同一來源",
+      "是七十公升中按四成算出的雨水部分",
+      "將冷凝水原先的總體積直接扣去取水量，不合比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：替代水源規劃與空調冷凝水",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-14-alternative-water-sources"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3070",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3070,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜除濕量與空調熱量分離",
+    "question": "工程師已用進出口含濕比算出盤管析水率。若還要核對同一盤管總冷量，下列何者正確？",
+    "options": [
+      "將公升每小時換算成立方公尺每小時即為總冷量",
+      "只用排水溫度便可還原總冷量",
+      "用下游用水需求補足冷量資料即可",
+      "仍需把氣流溫度等狀態納入，不能由析水率單獨確定"
+    ],
+    "answer": 3,
+    "solution": "析水率反映移出水蒸氣的質量流率，與潛熱成分有關，但總冷量包含空氣顯熱變化。即使兩台盤管的冷凝水量相同，進出口溫度或流量條件不同，總冷量仍可不同；要另作熱量平衡或以相關空氣狀態的焓差評估。",
+    "explanation": "析水率反映移出水蒸氣的質量流率，與潛熱成分有關，但總冷量包含空氣顯熱變化。即使兩台盤管的冷凝水量相同，進出口溫度或流量條件不同，總冷量仍可不同；要另作熱量平衡或以相關空氣狀態的焓差評估。",
+    "optionExplanations": [
+      "改變體積流率的單位不會變成熱功率",
+      "排水溫度單獨沒有流量及空氣狀態資訊",
+      "用水需求與待求的盤管總熱量沒有該對應",
+      "正確：析水與顯熱降溫是不同資訊，總量需另外核對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：替代水源規劃與空調冷凝水",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-14-alternative-water-sources"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3071",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3071,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜量測解析度選擇",
+    "question": "展覽館比較空調冷凝水與灌溉用水能否直接配合，兩組資料的全年總量都已取得。灌溉集中傍晚，盤管多在午間運作。下一個最有用的量測資料為何？",
+    "options": [
+      "總槽外殼的塗裝顏色及周長",
+      "同一時間基準的分時冷凝水量與灌溉量",
+      "各設備出廠時的重量紀錄",
+      "同一份全年總量改用另一種體積單位"
+    ],
+    "answer": 1,
+    "solution": "本案已知年度總體積，剩下的問題是來源供應與用途需求是否在時間上相遇。用同一時間刻度比對兩股流量，可判斷直接替代的時段、需要調節的間隔及合理的貯存需求；改報同一個年度總量無法補回這些時序資訊。",
+    "explanation": "本案已知年度總體積，剩下的問題是來源供應與用途需求是否在時間上相遇。用同一時間刻度比對兩股流量，可判斷直接替代的時段、需要調節的間隔及合理的貯存需求；改報同一個年度總量無法補回這些時序資訊。",
+    "optionExplanations": [
+      "槽外觀資訊無法確定兩條水量曲線是否重合",
+      "正確：用共同時間基準才能看到實際供需重合",
+      "設備重量無法代替逐時量測",
+      "換體積單位不增加時間解析度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：替代水源規劃與空調冷凝水",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-14-alternative-water-sources"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3072",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3072,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜雙流路控制體",
+    "question": "空調機內部一股氣流以 2.0 kg/s 乾空氣通過除濕盤管，另有 0.5 kg/s 乾空氣完全旁通。兩股入口含濕比相同。盤管流路出口含濕比降低 3 g/kg 乾空氣，求總混合後含濕比的減少量。",
+    "options": [
+      "3.0 g/kg",
+      "2.4 g/kg",
+      "1.2 g/kg",
+      "3.75 g/kg"
+    ],
+    "answer": 1,
+    "solution": "水蒸氣從盤管流路減少量為每秒六公克，完全旁通的一股並未減少含水量。混合後應對總乾空氣質量流率每秒二點五公斤求比例，因此整機混合後含濕比減少每公斤二點四公克；直接拿盤管流路的含濕降幅會高估整機結果。",
+    "explanation": "水蒸氣從盤管流路減少量為每秒六公克，完全旁通的一股並未減少含水量。混合後應對總乾空氣質量流率每秒二點五公斤求比例，因此整機混合後含濕比減少每公斤二點四公克；直接拿盤管流路的含濕降幅會高估整機結果。",
+    "optionExplanations": [
+      "這是通過盤管的局部降幅",
+      "正確：用總失去的 6 g/s 除以混合乾空氣 2.5 kg/s",
+      "按題設水蒸氣收支反推不會得到此值",
+      "分流旁通沒有除濕，不應把整機降幅推到高於盤管"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：替代水源規劃與空調冷凝水",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-14-alternative-water-sources"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3073",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3073,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜短期資料與年量",
+    "question": "某棟只有八月連續 7 天的冷凝水支管日量資料。管理者要估全年回收量又不想假裝已有一年實測，應優先怎麼做？",
+    "options": [
+      "標註短期樣本，按各季使用與濕度條件補測或分段估算",
+      "直接把八月日均乘 365 天，標示全年實績",
+      "僅量槽容積一次，再當作全年總入水量",
+      "當作一年最大日量，推定其餘季節皆相同"
+    ],
+    "answer": 0,
+    "solution": "盤管冷凝水會隨進入空氣的濕度與設備運轉時程而變，只有夏季七天無從直接支持全年同一日量。較透明的做法是保留樣本期間，再針對不同季節用分源用水資料補測，或清楚標明外推情境與尚未量證的部分。",
+    "explanation": "盤管冷凝水會隨進入空氣的濕度與設備運轉時程而變，只有夏季七天無從直接支持全年同一日量。較透明的做法是保留樣本期間，再針對不同季節用分源用水資料補測，或清楚標明外推情境與尚未量證的部分。",
+    "optionExplanations": [
+      "正確：區分短期觀測與季節推估並安排驗證",
+      "把短期外推當成全年實測，證據層級不符",
+      "容積是瞬間容量，並不是某期間的累積流量",
+      "未證明樣本涵蓋最大日，也不能假設各季同量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：替代水源規劃與空調冷凝水",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-14-alternative-water-sources"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3074",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3074,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜化學指標與用途",
+    "question": "專案初查發現空調冷凝水的導電度低。這個單一讀值對是否能列為某非飲用用途之供水，有什麼合理用法？",
+    "options": [
+      "電導度愈低表示可免檢任何其他特性",
+      "可作水質資訊之一，仍應按指定用途評估其他要求",
+      "直接視為跨用途的水質合格證明",
+      "可由此反推所有管線實際輸送水量"
+    ],
+    "answer": 1,
+    "solution": "導電度可反映與水中可導電離子相關的資訊，不能單獨代表所有水質要件，也不表示管路、貯存與最終用途都已符合個案要求。UT Austin 個案提到凝結水導電度較低的特性，這可進入評估資料，不能取代實案用途的完整檢核。",
+    "explanation": "導電度可反映與水中可導電離子相關的資訊，不能單獨代表所有水質要件，也不表示管路、貯存與最終用途都已符合個案要求。UT Austin 個案提到凝結水導電度較低的特性，這可進入評估資料，不能取代實案用途的完整檢核。",
+    "optionExplanations": [
+      "單一水質指標不能排除其他使用限制",
+      "正確：只將導電度視為一項資訊，不做超過量測範圍的承諾",
+      "水質是否合適需就指定用途判斷",
+      "導電度不量體積或流量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense：UT Austin 冷凝水回收與計量案例，頁 2",
+        "url": "https://19january2021snapshot.epa.gov/sites/static/files/2017-01/documents/ws-commercial-casestudy-ut-austin.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3075",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3075,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調盤管冷凝水回收｜節水基線可比性",
+    "question": "裝設回收系統後，常規補水表年量下降，但同年也縮短空調營運時間。若目標是報告回收本身實際交付的替代量，哪種做法較清楚？",
+    "options": [
+      "把年表下降全歸給冷凝水",
+      "拿設備名目運轉時數替代所有實測",
+      "把縮短營運時間視為零影響，直接比總表",
+      "以回收來源進末端的表計量；另行註明用水基線已受營運變化影響"
+    ],
+    "answer": 3,
+    "solution": "常規補水年表同時受總需求改變與替代供水影響，不能只看年前後差就分出各因素的貢獻。若以實際回收交付為目標，應建立對應的支路量測邊界，檢查其真正進了可替代用途，並把營運時數變化另列為基線比較限制。",
+    "explanation": "常規補水年表同時受總需求改變與替代供水影響，不能只看年前後差就分出各因素的貢獻。若以實際回收交付為目標，應建立對應的支路量測邊界，檢查其真正進了可替代用途，並把營運時數變化另列為基線比較限制。",
+    "optionExplanations": [
+      "無法排除營運時數改變造成的需求下降",
+      "名目時數不是來源水量，不能取代末端用量紀錄",
+      "題幹已說營運變動，不能假定對補水沒有作用",
+      "正確：用獨立交付量及基線限制分開說明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense：UT Austin 冷凝水回收與計量案例，頁 2",
+        "url": "https://19january2021snapshot.epa.gov/sites/static/files/2017-01/documents/ws-commercial-casestudy-ut-austin.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3854",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3854,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災後建物緊急評估啟動",
+    "question": "震災後，地方相關單位想確認本次是否已達危險建築物緊急評估辦法所定實施條件。第二條以何事實為基準？",
+    "options": [
+      "中央或地方災害應變中心已成立",
+      "建物已有結構技師提出鑑定",
+      "公寓大廈召集區權人會議",
+      "中央及地方災害應變中心均已成立"
+    ],
+    "answer": 0,
+    "solution": "依第二條，中央或地方災害應變中心成立時，實施該辦法。它不是以每棟案件個別先有鑑定或住戶的會議為啟動前提；文義使用「或」，也不要求中央與地方等兩級中心均已成立。",
+    "explanation": "依第二條，中央或地方災害應變中心成立時，實施該辦法。它不是以每棟案件個別先有鑑定或住戶的會議為啟動前提；文義使用「或」，也不要求中央與地方等兩級中心均已成立。",
+    "optionExplanations": [
+      "正確：成立任一級中心即符合本條實施前提。",
+      "個案鑑定不是第二條的啟動要件。",
+      "區權人會議沒有啟動本辦法的效果。",
+      "同時成立兩級要求過多。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "災害後危險建築物緊急評估辦法（98/02/10內政部台內營字第0980800309號令訂定發布；依第8條及中央法規標準法第13條，自98/02/12生效。）",
+    "explanationSources": [
+      {
+        "title": "災害後危險建築物緊急評估辦法第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070177&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3855",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3855,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災後建物緊急評估資格",
+    "question": "災後緊急評估人員備勤名冊有四筆新資料，哪筆符合第三條第一項的專業資格及登錄條件？",
+    "options": [
+      "大地工程技師，已向縣政府完成評估人員登錄",
+      "建築師，有開業登記但未辦評估人員登錄",
+      "土木工程技師，只有公會會員證明未辦地方登錄",
+      "園藝技師，雖有證照但未具條文所列資格"
+    ],
+    "answer": 0,
+    "solution": "第三條第一項同時要求具備其所列的專業資格及向直轄市、縣市政府登錄。大地工程技師列在第四款，且題示已完成縣政府登錄。單有建築師或土木工程技師證照、會員證明或執業資料，不代替本項的專門登錄。",
+    "explanation": "第三條第一項同時要求具備其所列的專業資格及向直轄市、縣市政府登錄。大地工程技師列在第四款，且題示已完成縣政府登錄。單有建築師或土木工程技師證照、會員證明或執業資料，不代替本項的專門登錄。",
+    "optionExplanations": [
+      "正確：資格及地方登錄都具備。",
+      "建築師符合資格，但仍欠本項登錄。",
+      "公會會員證明不取代地方登錄。",
+      "園藝技師不是本項所列專業別。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "災害後危險建築物緊急評估辦法（98/02/10內政部台內營字第0980800309號令訂定發布；依第8條及中央法規標準法第13條，自98/02/12生效。）",
+    "explanationSources": [
+      {
+        "title": "災害後危險建築物緊急評估辦法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070177&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3856",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3856,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災後建物緊急評估備勤",
+    "question": "縣政府要修訂災前備勤年度表。依第三條第二項，緊急評估資料與動員演練的最低頻率如何安排？",
+    "options": [
+      "名冊及資料至少半年檢討一次，動員至少每年演練一次",
+      "名冊及資料至少每年檢討一次，動員至少半年演練一次",
+      "名冊及資料至少每半年檢討一次，動員至少每兩年一次",
+      "名冊及資料至少每兩年檢討一次，動員至少每年一次"
+    ],
+    "answer": 0,
+    "solution": "第三條第二項將名冊及資料庫的內容更新和實際動員演練區分開來。地方政府應與相關專業公會共同建置名冊，每半年至少檢討更新一次；地方政府另應每年至少舉辦一次動員演練，兩種頻率不能互換。",
+    "explanation": "第三條第二項將名冊及資料庫的內容更新和實際動員演練區分開來。地方政府應與相關專業公會共同建置名冊，每半年至少檢討更新一次；地方政府另應每年至少舉辦一次動員演練，兩種頻率不能互換。",
+    "optionExplanations": [
+      "正確：同時符合兩項最低頻率。",
+      "名冊每年才檢討不合最低頻率。",
+      "兩年演練一次未達每年最低要求。",
+      "名冊兩年才檢討未達半年要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "災害後危險建築物緊急評估辦法（98/02/10內政部台內營字第0980800309號令訂定發布；依第8條及中央法規標準法第13條，自98/02/12生效。）",
+    "explanationSources": [
+      {
+        "title": "災害後危險建築物緊急評估辦法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070177&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3857",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3857,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災後建物緊急評估報到",
+    "question": "地方災害應變中心已成立，並徵調已登錄的緊急評估人員。收到徵調後，下列哪項符合第四條規定？",
+    "options": [
+      "先成立住戶勘查小組，再請政府指派任務",
+      "在任意時間至本人開業處所等候通知",
+      "自行挑選受損建物，完成評估才補報到",
+      "依徵調指定時間到指定地點報到"
+    ],
+    "answer": 3,
+    "solution": "第四條規範應變中心成立與評估人員受徵調後的集結程序，受徵調人員須在指定時間到指定地點報到。這項程序讓機關能統一派案，不能只自行抵達個別受損案例，也不能拿地方住戶自行組隊當成受徵調人員報到。",
+    "explanation": "第四條規範應變中心成立與評估人員受徵調後的集結程序，受徵調人員須在指定時間到指定地點報到。這項程序讓機關能統一派案，不能只自行抵達個別受損案例，也不能拿地方住戶自行組隊當成受徵調人員報到。",
+    "optionExplanations": [
+      "條文未要求住戶另組小組才報到。",
+      "開業處所不是當然的指定地點。",
+      "自行選案並延遲報到不符合程序。",
+      "正確：受徵調後的時間和地點均按指示。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "災害後危險建築物緊急評估辦法（98/02/10內政部台內營字第0980800309號令訂定發布；依第8條及中央法規標準法第13條，自98/02/12生效。）",
+    "explanationSources": [
+      {
+        "title": "災害後危險建築物緊急評估辦法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070177&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3858",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3858,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災後建物緊急評估表件",
+    "question": "受徵調評估人員到場時，已收到里長預填的緊急通報表。依第五條，其本人辦理評估時應如何記錄及繳交？",
+    "options": [
+      "只另填緊急通報表，與里長原表一起送公會存查",
+      "用私人制式報告取代兩樣評估表件，不必在指定期間繳交",
+      "可參考通報表，逐項填評估明細表及評估表，在指定期間繳回",
+      "以通報表內容直接當成最終結果，不再填寫任何評估表"
+    ],
+    "answer": 2,
+    "solution": "第五條把必要時的前置緊急通報和受徵調人員的現場評估分工區別。評估人員可以參考通報資訊，但應逐項調查並填寫緊急評估明細表和緊急評估表，在地方政府指定期間繳回，不是直接把里長通報當成評估。",
+    "explanation": "第五條把必要時的前置緊急通報和受徵調人員的現場評估分工區別。評估人員可以參考通報資訊，但應逐項調查並填寫緊急評估明細表和緊急評估表，在地方政府指定期間繳回，不是直接把里長通報當成評估。",
+    "optionExplanations": [
+      "里長通報不是評估人員唯一法定文件。",
+      "報告格式及期限均不能任意更換。",
+      "正確：法定表件和繳件期限都正確。",
+      "通報不取代評估人員應填資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "災害後危險建築物緊急評估辦法（98/02/10內政部台內營字第0980800309號令訂定發布；依第8條及中央法規標準法第13條，自98/02/12生效。）",
+    "explanationSources": [
+      {
+        "title": "災害後危險建築物緊急評估辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070177&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3859",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3859,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災後危險標誌與改善通知",
+    "question": "縣政府確認一棟建築經緊急評估有危險之虞。依第六條第一項，初步的標示和通知措施應如何搭配？",
+    "options": [
+      "只向住戶口頭說明，標誌等到後續拆除時再貼",
+      "於主要出入口及受損區域適當處貼標誌，並以書面通知限期處理",
+      "只公告在政府網站，不必在建物張貼標誌",
+      "只張貼在建物主要出入口，不須以書面通知"
+    ],
+    "answer": 1,
+    "solution": "依第六條第一項，有危險之虞時，地方政府應於主要出入口及損害區域適當位置張貼危險標誌，並書面通知指定對象限期修繕、補強或拆除。現地張貼和個案書面通知是並列義務，不能任選一種代替另一種。",
+    "explanation": "依第六條第一項，有危險之虞時，地方政府應於主要出入口及損害區域適當位置張貼危險標誌，並書面通知指定對象限期修繕、補強或拆除。現地張貼和個案書面通知是並列義務，不能任選一種代替另一種。",
+    "optionExplanations": [
+      "口頭說明及延後張貼不符合程序。",
+      "正確：現地警示及書面通知兩項具備。",
+      "網站公告不能取代建物現場張貼。",
+      "缺少受損區域適當標示和書面通知。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "災害後危險建築物緊急評估辦法（98/02/10內政部台內營字第0980800309號令訂定發布；依第8條及中央法規標準法第13條，自98/02/12生效。）",
+    "explanationSources": [
+      {
+        "title": "災害後危險建築物緊急評估辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070177&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3860",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3860,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災後建物補強證明",
+    "question": "一棟被貼危險標誌的建物已採補強方式完成改善。就第六條第三項，哪組是檢具的補強證明文件？",
+    "options": [
+      "縣政府的危險標誌照片、工程施工日誌及發包估價單",
+      "專業技師或建築師簽證的補強設計圖與監造證明，及營造業竣工證明",
+      "技師簽發的結構評估表、建商保固書及工程結算書",
+      "建築師的補強設計圖、管委會會議紀錄及住戶完工同意書"
+    ],
+    "answer": 1,
+    "solution": "條文明列補強的設計、監造以及施工完成三方面文件，前兩部分須具備專業技師或建築師簽證，竣工證明由營造業出具。假如補強規模涉及建築法所列特定範圍，仍須依法申請許可，證明文件不能代替許可。",
+    "explanation": "條文明列補強的設計、監造以及施工完成三方面文件，前兩部分須具備專業技師或建築師簽證，竣工證明由營造業出具。假如補強規模涉及建築法所列特定範圍，仍須依法申請許可，證明文件不能代替許可。",
+    "optionExplanations": [
+      "照片、日誌及估價單不是法定三項證明。",
+      "正確：三項文件及出具人符合明文。",
+      "初步評估、保固與結算不能取代三項證明。",
+      "缺乏依法簽證的監造證明和營造業竣工證明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "災害後危險建築物緊急評估辦法（98/02/10內政部台內營字第0980800309號令訂定發布；依第8條及中央法規標準法第13條，自98/02/12生效。）",
+    "explanationSources": [
+      {
+        "title": "災害後危險建築物緊急評估辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070177&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3861",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3861,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災後建物緊急複評",
+    "question": "管委會接到危險建築物緊急評估結果通知後有異議。就第七條的複評程序，哪一種申請方式正確？",
+    "options": [
+      "自修繕期限屆滿翌日起十日內，向直轄市或縣市政府申請",
+      "自張貼危險標誌翌日起十五日內，向原評估公會申請",
+      "自接獲通知當日起十日內，向中央主管機關申請",
+      "自接獲通知翌日起十日內，向直轄市或縣市政府申請"
+    ],
+    "answer": 3,
+    "solution": "第七條第一項給予法定對象提出複評的途徑，期間由接獲緊急評估結果通知的翌日起算，限十日，並向地方政府申請。貼標誌、改善期限屆滿或初評現勘日期，不是這項複評申請的法定起點。",
+    "explanation": "第七條第一項給予法定對象提出複評的途徑，期間由接獲緊急評估結果通知的翌日起算，限十日，並向地方政府申請。貼標誌、改善期限屆滿或初評現勘日期，不是這項複評申請的法定起點。",
+    "optionExplanations": [
+      "等到修繕期限屆滿不是本條設計。",
+      "貼標誌不是起點，且無此十五日公會程序。",
+      "算入收件當日且改向中央，都與條文不同。",
+      "正確：起算事實、十日和地方受理單位均正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "災害後危險建築物緊急評估辦法（98/02/10內政部台內營字第0980800309號令訂定發布；依第8條及中央法規標準法第13條，自98/02/12生效。）",
+    "explanationSources": [
+      {
+        "title": "災害後危險建築物緊急評估辦法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070177&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3862",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3862,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "震災安置公有房舍",
+    "question": "縣政府為安置震災受災戶擬暫借一處公有非公用建物，管理機關已同意借用。就第二條的特別簡化程序，何者正確？",
+    "options": [
+      "須先移轉所有權，再依借用規定回復",
+      "可不告知管理機關，只要事後補辦手續",
+      "可先使用，再補辦借用手續",
+      "取得管理機關同意後，免再辦任何借用手續"
+    ],
+    "answer": 2,
+    "solution": "第二條允許各級政府為安置受災戶經管理機關同意後先使用公有非公用房地，之後仍要辦理借用手續。它簡化的是合法使用與書面手續的先後順序，並不取消管理機關的同意，也不使原所有權發生移轉。",
+    "explanation": "第二條允許各級政府為安置受災戶經管理機關同意後先使用公有非公用房地，之後仍要辦理借用手續。它簡化的是合法使用與書面手續的先後順序，並不取消管理機關的同意，也不使原所有權發生移轉。",
+    "optionExplanations": [
+      "借用不以移轉所有權為必要。",
+      "先使用的前提仍須有管理機關同意。",
+      "正確：先同意、再使用、後辦借用手續符合文義。",
+      "事後仍須辦理借用手續。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法（111/10/27內政部台內營字第1110818273號令修正名稱及全文；依第16條及中央法規標準法第13條，自111/10/29生效。）",
+    "explanationSources": [
+      {
+        "title": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070175&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3863",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3863,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "震災臨時住宅土地註記",
+    "question": "機關為安置受災戶興建臨時住宅，適用辦法第三條第一項的非都市土地臨時使用簡化。辦理土地資料及使用屆滿時，何者正確？",
+    "options": [
+      "只向地政機關申請土地所有權變更，屆限由新占有人繼續使用",
+      "函請地方政府將用途及期限登錄土地參考資訊檔，屆限應拆除復原",
+      "只在臨時住宅配置圖記錄使用期限，屆限可直接轉成永久住宅",
+      "只在都市計畫分區圖改列住宅區，屆限由地方另訂容積"
+    ],
+    "answer": 1,
+    "solution": "第三條第一項不受特定非都市土地使用管制條文限制，但仍須函請直轄市或縣市政府登錄臨時用途及期限等資料，並由各級政府依期限拆除、恢復原狀。所設計的是臨時使用的可追蹤性，不是從此變更成永久住宅用地。",
+    "explanation": "第三條第一項不受特定非都市土地使用管制條文限制，但仍須函請直轄市或縣市政府登錄臨時用途及期限等資料，並由各級政府依期限拆除、恢復原狀。所設計的是臨時使用的可追蹤性，不是從此變更成永久住宅用地。",
+    "optionExplanations": [
+      "本項並未移轉所有權或使新占有人接續。",
+      "正確：土地資訊登錄及屆限拆除均符合規定。",
+      "配置圖不是土地參考資訊檔，且無永續使用授權。",
+      "非都市土地臨時使用不是都市計畫分區變更。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法（111/10/27內政部台內營字第1110818273號令修正名稱及全文；依第16條及中央法規標準法第13條，自111/10/29生效。）",
+    "explanationSources": [
+      {
+        "title": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070175&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3864",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3864,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "震災重建都市計畫程序",
+    "question": "為震災重建，機關採用辦法第四條合併辦理主要計畫與細部計畫變更。就計畫草案送審前的程序，何者正確？",
+    "options": [
+      "公開展覽七日並辦說明會，後送縣市政府直接核定",
+      "取得基地所有權人過半同意，即可直接公告新計畫",
+      "公開展覽十五日即可，免說明會且不須後續審議",
+      "公開展覽十五日並辦說明會，後送內政部審議"
+    ],
+    "answer": 3,
+    "solution": "第四條允許因災害重建而合併研擬或變更主要、細部計畫，仍須完成十五日公開展覽和說明會後送內政部審議。內政部召集相關都市計畫委員會聯席審議後核定，合併並未取消公開程序。",
+    "explanation": "第四條允許因災害重建而合併研擬或變更主要、細部計畫，仍須完成十五日公開展覽和說明會後送內政部審議。內政部召集相關都市計畫委員會聯席審議後核定，合併並未取消公開程序。",
+    "optionExplanations": [
+      "以七日混淆其他公開展覽特例。",
+      "地主同意不替代法定計畫程序。",
+      "公開展覽以外仍須說明會並送審。",
+      "正確：期間、說明會及審議機關都符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法（111/10/27內政部台內營字第1110818273號令修正名稱及全文；依第16條及中央法規標準法第13條，自111/10/29生效。）",
+    "explanationSources": [
+      {
+        "title": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070175&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3865",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3865,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "震災重建建造執照審查",
+    "question": "縣主管建築機關將符合第五條的災後重建案，交由建築師公會審查建造執照應審項目。審查合格後，誰得逕為核發建照？",
+    "options": [
+      "主導災情統計的鄉鎮市公所",
+      "原核准使用執照的設計建築師",
+      "受委託審查的建築師公會",
+      "直轄市或縣市主管建築機關"
+    ],
+    "answer": 3,
+    "solution": "第五條第二款容許地方主管建築機關委託建築師公會審查有關項目，但審查合格後逕行核發建造或雜項執照的是直轄市、縣市主管建築機關。受委託審查並不把核發執照的法定名義一併交給公會。",
+    "explanation": "第五條第二款容許地方主管建築機關委託建築師公會審查有關項目，但審查合格後逕行核發建造或雜項執照的是直轄市、縣市主管建築機關。受委託審查並不把核發執照的法定名義一併交給公會。",
+    "optionExplanations": [
+      "災情統計職責不等於本款的發照權。",
+      "設計人不是建照核發機關。",
+      "公會負責受委託的審查，不是執照核發者。",
+      "正確：合格後可核發的是法定地方主管建築機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法（111/10/27內政部台內營字第1110818273號令修正名稱及全文；依第16條及中央法規標準法第13條，自111/10/29生效。）",
+    "explanationSources": [
+      {
+        "title": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070175&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3866",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3866,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "震災重建施工變更簽證",
+    "question": "一棟四層合法建物因震災受損，重建符合第五條條件，施工中案須調整建築物設備位置。依第五條第四款欲採取簡化方式，下列何者正確？",
+    "options": [
+      "由承包商簽發變更單，交工地內部留存就能代替備查",
+      "由房屋管理員備查即可，設備改動不須再做簽證",
+      "由起造人自行簽切結書，竣工後不必提交竣工圖",
+      "由建築師或專業技師依法簽證，函請機關備查並於竣工備圖一次報驗"
+    ],
+    "answer": 3,
+    "solution": "就五層以下且符合災後重建簡化適用要件的建築，法令容許指定變更由建築師或相關專業技師簽證負責，並函請主管建築機關備查，竣工後備具相關圖面一次報驗。程序簡化不等於簽證、備查和報驗都免。",
+    "explanation": "就五層以下且符合災後重建簡化適用要件的建築，法令容許指定變更由建築師或相關專業技師簽證負責，並函請主管建築機關備查，竣工後備具相關圖面一次報驗。程序簡化不等於簽證、備查和報驗都免。",
+    "optionExplanations": [
+      "施工廠商內部變更單不是法定方式。",
+      "管理人備查不是主管建築機關的備查。",
+      "起造人切結不取代專業簽證，也不能免竣工圖。",
+      "正確：完整保留簡化程序中的專業及行政要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法（111/10/27內政部台內營字第1110818273號令修正名稱及全文；依第16條及中央法規標準法第13條，自111/10/29生效。）",
+    "explanationSources": [
+      {
+        "title": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070175&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3867",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3867,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "震災原地重建規模",
+    "question": "依法申請第六條原地重建簡化的合法建物，原使用執照准許四層。擬原地重建五層，即使各層用途不變且總樓地板面積不增加，仍能否按第一項主張免請領建造執照？",
+    "options": [
+      "不行，因第一項只容許修繕、不容許原地重建",
+      "可以，總樓地板面積沒有增加即可",
+      "不行，單是超過原核准樓層數即不符合",
+      "可以，只要規劃用途和舊執照一致"
+    ],
+    "answer": 2,
+    "solution": "第六條第一項的原地建造簡化，不只比總樓地板面積，也看原使用執照許可的層棟戶數、各層面積、各層用途與高度。題設多一樓層，已超出一項原許可條件，縱使其他計畫條件沒改，仍不能依本項主張免領相關執照。",
+    "explanation": "第六條第一項的原地建造簡化，不只比總樓地板面積，也看原使用執照許可的層棟戶數、各層面積、各層用途與高度。題設多一樓層，已超出一項原許可條件，縱使其他計畫條件沒改，仍不能依本項主張免領相關執照。",
+    "optionExplanations": [
+      "第一項明列包括應原地拆除重建者。",
+      "總面積未增加不會解除樓層限制。",
+      "正確：樓層數是應獨立比對的原許可條件。",
+      "用途相同也不足以補足樓層超出。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法（111/10/27內政部台內營字第1110818273號令修正名稱及全文；依第16條及中央法規標準法第13條，自111/10/29生效。）",
+    "explanationSources": [
+      {
+        "title": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070175&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3868",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3868,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "震災原地重建申報開工",
+    "question": "依第六條第一項核准的震災原地重建已取得地方建築主管機關核准。第二項要求何時、以何種方式辦理開工？",
+    "options": [
+      "自收到核准日起三年內申報，僅送營造廠自行簽認圖說",
+      "自核准日起一年內申報，檢送專業簽證圖樣及其他文件請機關備查",
+      "自災害發生日起一年內申報，申報時不須檢具工程圖樣",
+      "因免領建造執照，開工也可不向主管機關申報"
+    ],
+    "answer": 1,
+    "solution": "第六條第二項對已核准的原地建造另訂期限，從核准日起一年內申報開工，並應檢附經建築師與專業工業技師設計簽證的工程圖樣、說明書及相關文件申請備查。三年通常是第一項自災害發生日起提出原地建造申請的期間。",
+    "explanation": "第六條第二項對已核准的原地建造另訂期限，從核准日起一年內申報開工，並應檢附經建築師與專業工業技師設計簽證的工程圖樣、說明書及相關文件申請備查。三年通常是第一項自災害發生日起提出原地建造申請的期間。",
+    "optionExplanations": [
+      "把原地建造申請的三年混入申報開工。",
+      "正確：開工期限的起點與應備文件均符合。",
+      "誤以災害日充當起點，且缺圖樣。",
+      "免領建照不等於免報開工。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法（111/10/27內政部台內營字第1110818273號令修正名稱及全文；依第16條及中央法規標準法第13條，自111/10/29生效。）",
+    "explanationSources": [
+      {
+        "title": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070175&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3869",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3869,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "震災非都市重建施工計畫",
+    "question": "一棟非都市土地合法住宅，因震災須拆除重建，其餘資格均符合辦法第七條。新設計為地上二層、地下一層。僅依第一款，是否得免附施工計畫書？",
+    "options": [
+      "得，因住宅非農舍時不受地下層條件拘束",
+      "不得，因只有地上單層的建築始可能適用",
+      "不得，因有興建地下層",
+      "得，因地上樓層沒有超過二層"
+    ],
+    "answer": 2,
+    "solution": "第七條第一款的施工計畫書簡化同時要求二層以下及未興建地下層，因此不能只比較地上樓層。即使合法住宅及其他前提都已符合，地下層仍使本案不符合這一款；不能由此概推其他簡化均不可用。",
+    "explanation": "第七條第一款的施工計畫書簡化同時要求二層以下及未興建地下層，因此不能只比較地上樓層。即使合法住宅及其他前提都已符合，地下層仍使本案不符合這一款；不能由此概推其他簡化均不可用。",
+    "optionExplanations": [
+      "條文沒有把住宅排除於地下層要件之外。",
+      "其樓層限制包括二層，不限地上單層。",
+      "正確：有地下層即不符這一款。",
+      "僅符合樓層上限，未符合另一要件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法（111/10/27內政部台內營字第1110818273號令修正名稱及全文；依第16條及中央法規標準法第13條，自111/10/29生效。）",
+    "explanationSources": [
+      {
+        "title": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070175&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3870",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3870,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "震災界址偏移測量",
+    "question": "地震使地層移動，土地現場界址與地籍圖經界線偏移，且尚無證據顯示相鄰宗地界址的相對位置變形。依第八條第一項如何進行？",
+    "options": [
+      "地政機關參酌地籍圖、原登記面積和現況辦理測量並修正地籍圖",
+      "把舊地籍圖直接落地，不再比對地層位移後的現況",
+      "由當地建築主管機關依最近建照配置圖更正地籍圖",
+      "以現地占用狀態作唯一依據，免參考原登記面積"
+    ],
+    "answer": 0,
+    "solution": "第八條第一項是災後界址偏移的測量基礎，作業機關為直轄市或縣市地政機關，並應參酌原有地籍圖、原登記面積與實地現況，再辦理測量及修正。條文刻意不把任一張圖或現時占用視為單一權威。",
+    "explanation": "第八條第一項是災後界址偏移的測量基礎，作業機關為直轄市或縣市地政機關，並應參酌原有地籍圖、原登記面積與實地現況，再辦理測量及修正。條文刻意不把任一張圖或現時占用視為單一權威。",
+    "optionExplanations": [
+      "正確：法定機關、資料及作業正確。",
+      "只照舊圖漏掉實地確認。",
+      "建照圖不替代地政機關的測量。",
+      "現地占用只能是情況之一，非唯一資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法（111/10/27內政部台內營字第1110818273號令修正名稱及全文；依第16條及中央法規標準法第13條，自111/10/29生效。）",
+    "explanationSources": [
+      {
+        "title": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070175&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3871",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3871,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "震災界址相對變形協議",
+    "question": "震災後除整區界址偏移，地政機關亦確認特定相鄰土地的界址相對位置已變形。第八條第二項規定，在地政機關逕行調整前，應先讓所有權人做什麼？",
+    "options": [
+      "經通知後十五日內由任一方單獨指界並塗銷舊圖",
+      "等面積公示後六個月內，至都市計畫機關申請分割",
+      "經通知後三十日內相互協議、調整界址並埋設界標",
+      "經通知後七日內向建築承造人請求協商，以竣工圖定界"
+    ],
+    "answer": 2,
+    "solution": "對於界址相對位置因災變形，第八條第二項加上所有權人協議階段。地政機關先通知所有權人於三十日內相互協議、調整界址與埋設界標，期限未完成後，才由機關依第一項程序調整界址並據以測量。",
+    "explanation": "對於界址相對位置因災變形，第八條第二項加上所有權人協議階段。地政機關先通知所有權人於三十日內相互協議、調整界址與埋設界標，期限未完成後，才由機關依第一項程序調整界址並據以測量。",
+    "optionExplanations": [
+      "十五日且單方指界與本項有別。",
+      "分割不是此處理流程。",
+      "正確：通知、期間及先行協議程序皆正確。",
+      "承造人及竣工圖未受條文明定可定界。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法（111/10/27內政部台內營字第1110818273號令修正名稱及全文；依第16條及中央法規標準法第13條，自111/10/29生效。）",
+    "explanationSources": [
+      {
+        "title": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070175&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3872",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3872,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "震災界址調處機關協力",
+    "question": "縣政府處理災後重測不動產爭議之調處，有必要請同縣建築主管機關協助。依第九條第二項，後者如何回應？",
+    "options": [
+      "受請求機關無正當理由不得拒絕",
+      "只有地政機關可被請求，建築主管機關不得參與",
+      "主管機關接獲請求以後，必須自行取代縣政府作成調處",
+      "建築主管機關可拒絕，不用提出理由"
+    ],
+    "answer": 0,
+    "solution": "第九條第二項允許調處時請該管地政機關或主管建築機關協助，受請求的機關若無正當理由不能拒絕。這項設計是提供專業資料或權責協助，不等同於把調處決定移轉給提供協助的另一個機關。",
+    "explanation": "第九條第二項允許調處時請該管地政機關或主管建築機關協助，受請求的機關若無正當理由不能拒絕。這項設計是提供專業資料或權責協助，不等同於把調處決定移轉給提供協助的另一個機關。",
+    "optionExplanations": [
+      "正確：這是條文對受請求機關的限制。",
+      "主管建築機關也是可請求的協助單位。",
+      "協助不消滅原有調處機關的職責。",
+      "拒絕須有正當理由。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法（111/10/27內政部台內營字第1110818273號令修正名稱及全文；依第16條及中央法規標準法第13條，自111/10/29生效。）",
+    "explanationSources": [
+      {
+        "title": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070175&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3873",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3873,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "震災滅失建物登記",
+    "question": "受災區一棟建物已滅失，所有權人未在規定期間主動申請消滅登記。依第十一條，直轄市或縣市政府得如何補正地籍資料？",
+    "options": [
+      "將使用執照記載的地號一併刪除，使土地所有權消滅",
+      "列冊敘明原因，囑託登記機關做建物消滅登記",
+      "沿用既有地籍紀錄，直到所有權人主動提出才可處理",
+      "將原建物權利人改為地方政府，再辦理消滅登記"
+    ],
+    "answer": 1,
+    "solution": "第十一條對滅失或拆除後逾期未申請的建物，允許地方政府列冊、敘明原因並囑託登記機關辦建物消滅登記。這是把建物實際已不存在的狀態反映到登記，不是先移轉給政府，更不因此消滅下方土地權利。",
+    "explanation": "第十一條對滅失或拆除後逾期未申請的建物，允許地方政府列冊、敘明原因並囑託登記機關辦建物消滅登記。這是把建物實際已不存在的狀態反映到登記，不是先移轉給政府，更不因此消滅下方土地權利。",
+    "optionExplanations": [
+      "建物消滅不會一併消滅土地所有權。",
+      "正確：符合法定囑託更正建物登記程序。",
+      "條文允許政府主動列冊後囑託。",
+      "不須先移轉建物給政府。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法（111/10/27內政部台內營字第1110818273號令修正名稱及全文；依第16條及中央法規標準法第13條，自111/10/29生效。）",
+    "explanationSources": [
+      {
+        "title": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法第11條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070175&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3874",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3874,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災後建物初評結果送達",
+    "question": "緊急通報及評估人員的各項表件已回收，但房屋所有權人只有收到鄰居轉傳的群組截圖。依第五條第三項，下列哪項才是正式初評結果通知？",
+    "options": [
+      "由相關專業公會公告總件數，不通知個別權利關係人",
+      "由直轄市或縣市政府作成結果，再以書面通知法定對象",
+      "由受徵調評估人員口頭轉達，不另經政府作成結果",
+      "由里長將群組訊息標成公告，不另製作初評結果"
+    ],
+    "answer": 1,
+    "solution": "依第五條第三項，地方政府依相關通報與兩種評估表件作成緊急評估結果，再以書面通知建物所有權人、使用人或條文所定管理組織及負責人。通報或社群訊息可以傳遞資訊，但不能當作作成及書面通知正式結果的程序。",
+    "explanation": "依第五條第三項，地方政府依相關通報與兩種評估表件作成緊急評估結果，再以書面通知建物所有權人、使用人或條文所定管理組織及負責人。通報或社群訊息可以傳遞資訊，但不能當作作成及書面通知正式結果的程序。",
+    "optionExplanations": [
+      "公會統計並非個案書面通知。",
+      "正確：通知形式與正式作成機關都正確。",
+      "通知不是由評估人員口頭取代。",
+      "里長通報是前置作業，不是正式結果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "災害後危險建築物緊急評估辦法（98/02/10內政部台內營字第0980800309號令訂定發布；依第8條及中央法規標準法第13條，自98/02/12生效。）",
+    "explanationSources": [
+      {
+        "title": "災害後危險建築物緊急評估辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070177&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3875",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3875,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災後危險標誌解除",
+    "question": "受震建物在通知期限內已完成修繕；管委會想在翌日自行取下危險標誌。依第六條第二項，應採取何方式？",
+    "options": [
+      "由施工廠商確認完工，即得不經同意先行解除",
+      "由管委會先解除標誌，再公告收齊住戶同意",
+      "檢具修繕相關證明，報請地方政府同意後才解除",
+      "在通知期限最後一日一律自動解除標誌"
+    ],
+    "answer": 2,
+    "solution": "第六條第二項要求完成修繕、補強或拆除後提出相關證明，並報直轄市或縣市政府同意後，才解除危險標誌。完成改善是能進入解除程序的事實，而不是授權管委會自行先拿下標誌的充分條件。",
+    "explanation": "第六條第二項要求完成修繕、補強或拆除後提出相關證明，並報直轄市或縣市政府同意後，才解除危險標誌。完成改善是能進入解除程序的事實，而不是授權管委會自行先拿下標誌的充分條件。",
+    "optionExplanations": [
+      "施工廠商完工確認不構成解除同意。",
+      "住戶同意不能替代法定核可。",
+      "正確：完成改善後仍須證明及政府同意。",
+      "期限屆滿標誌不會無條件消滅。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "災害後危險建築物緊急評估辦法（98/02/10內政部台內營字第0980800309號令訂定發布；依第8條及中央法規標準法第13條，自98/02/12生效。）",
+    "explanationSources": [
+      {
+        "title": "災害後危險建築物緊急評估辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070177&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3876",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3876,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "震災修建必要性認定",
+    "question": "受災地區需訂定「受損至必須拆除重建、改建或修建」的認定文字。依第十條，得視實際需要訂定該認定的是何機關？",
+    "options": [
+      "建築物所有權人組成的臨時聯合會",
+      "直轄市或縣市主管建築機關",
+      "承保該建物的財產保險業",
+      "地方地政事務所"
+    ],
+    "answer": 1,
+    "solution": "第十條讓直轄市或縣市主管建築機關，得視實際需要規定災損建築物必須拆除重建、改建或修建的認定。此為建築行政上的判斷框架，不能拿產權登記、保險契約的理賠判斷或住戶自行評估代替。",
+    "explanation": "第十條讓直轄市或縣市主管建築機關，得視實際需要規定災損建築物必須拆除重建、改建或修建的認定。此為建築行政上的判斷框架，不能拿產權登記、保險契約的理賠判斷或住戶自行評估代替。",
+    "optionExplanations": [
+      "所有權人組合不是此條所定訂定機關。",
+      "正確：符合地方主管建築機關的法定角色。",
+      "保險業不能訂定地方建築認定規則。",
+      "地政事務所的登記職權不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法（111/10/27內政部台內營字第1110818273號令修正名稱及全文；依第16條及中央法規標準法第13條，自111/10/29生效。）",
+    "explanationSources": [
+      {
+        "title": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法第10條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070175&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3877",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3877,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "震災都市更新公告範圍",
+    "question": "各級政府主管機關規劃因災後需要變更都市更新計畫，但確認不涉及都市計畫的擬定或變更。依第十二條，何者正確？",
+    "options": [
+      "得由任何實施者代主管機關自行公告實施",
+      "不得公告實施，因災後所有更新計畫一律要變更都市計畫",
+      "得公告實施，免依都市更新條例第九條第一項辦理",
+      "應先擬定新都市計畫，才能適用本項免程序規定"
+    ],
+    "answer": 2,
+    "solution": "第十二條針對更新地區或都市更新計畫的特定事項，在沒有牽涉都市計畫擬定或變更時，允許各級政府主管機關公告實施並免適用特定程序。題目特別交代不涉及都市計畫，因此不是要求再做一份都市計畫作前提。",
+    "explanation": "第十二條針對更新地區或都市更新計畫的特定事項，在沒有牽涉都市計畫擬定或變更時，允許各級政府主管機關公告實施並免適用特定程序。題目特別交代不涉及都市計畫，因此不是要求再做一份都市計畫作前提。",
+    "optionExplanations": [
+      "公告人須是政府主管機關。",
+      "題設已排除一律變更都市計畫的假設。",
+      "正確：符合公告的主體、案件前提及免用條文。",
+      "擬定都市計畫不是本條要求，反而越出題設。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法（111/10/27內政部台內營字第1110818273號令修正名稱及全文；依第16條及中央法規標準法第13條，自111/10/29生效。）",
+    "explanationSources": [
+      {
+        "title": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法第12條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070175&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3878",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3878,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "震災都市更新權利變換展覽",
+    "question": "受災地區已依法辦理都市更新，現就權利變換計畫辦理公開展覽。依第十三條，展覽時間在適用簡化下如何處理？",
+    "options": [
+      "公開展覽期間一律至少十五日",
+      "只有主要計畫可縮短，權利變換計畫不得縮短",
+      "公開展覽程序得取消，不用設定日數",
+      "公開展覽期間得縮短為七日"
+    ],
+    "answer": 3,
+    "solution": "第十三條列都市更新事業計畫及權利變換計畫的公開展覽期間，可縮短為七日。縮短展覽期間不等於免除公開展覽，也不能與另一條合併辦理主要與細部都市計畫時的十五日公開展覽混為一談。",
+    "explanation": "第十三條列都市更新事業計畫及權利變換計畫的公開展覽期間，可縮短為七日。縮短展覽期間不等於免除公開展覽，也不能與另一條合併辦理主要與細部都市計畫時的十五日公開展覽混為一談。",
+    "optionExplanations": [
+      "十五日是另一程序，不是本題依據。",
+      "權利變換計畫本身正適用本條。",
+      "本條並未免除公開展覽。",
+      "正確：七日是本條明定得採用的縮短期間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法（111/10/27內政部台內營字第1110818273號令修正名稱及全文；依第16條及中央法規標準法第13條，自111/10/29生效。）",
+    "explanationSources": [
+      {
+        "title": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070175&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3879",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3879,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "震災權利證明書補給",
+    "question": "重大震災造成災區居民的他項權利證明書遺失，地政機關擬針對重建需要運用第十四條。何者屬可以簡化的措施？",
+    "options": [
+      "得把建物他項權利改為建物所有權，公告七日",
+      "得由承造人補發證明書，不透過登記機關",
+      "得免附任何權利資料並直接廢止原他項權利",
+      "得把權利證明書補給的公告期間縮短為七日"
+    ],
+    "answer": 3,
+    "solution": "第十四條授權地方地政機關因重大災害重建需要，縮短補給公告的期間至七日，適用標的包括土地或建物所有權狀及他項權利證明書。縮短公告不改變權利種類，不會把補發權交給營造廠，也不表示登記上權利消失。",
+    "explanation": "第十四條授權地方地政機關因重大災害重建需要，縮短補給公告的期間至七日，適用標的包括土地或建物所有權狀及他項權利證明書。縮短公告不改變權利種類，不會把補發權交給營造廠，也不表示登記上權利消失。",
+    "optionExplanations": [
+      "補發證書不是權利類型變更。",
+      "承造人不取代登記機關。",
+      "補給不涉及當然廢止權利。",
+      "正確：七日補給公告縮短是本條特例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法（111/10/27內政部台內營字第1110818273號令修正名稱及全文；依第16條及中央法規標準法第13條，自111/10/29生效。）",
+    "explanationSources": [
+      {
+        "title": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法第14條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070175&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3880",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3880,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "震災不動產繼承書件",
+    "question": "不動產權利登記名義人因重大震災死亡。繼承人辦理該不動產的繼承登記，依第十五條第一項可免附哪項資料？",
+    "options": [
+      "遺產稅繳納或免納證明書",
+      "土地權利人出具的任何登記文件",
+      "所有申請人的身分證明文件",
+      "地震後建築物結構安全報告"
+    ],
+    "answer": 0,
+    "solution": "第十五條第一項在登記名義人因重大災害死亡的情境，放寬繼承人辦理繼承登記時必備的遺產稅繳或免納證明書。這是特定書件的例外，不是遺產稅當然取消，也不是名義或申請身分不必審核。",
+    "explanation": "第十五條第一項在登記名義人因重大災害死亡的情境，放寬繼承人辦理繼承登記時必備的遺產稅繳或免納證明書。這是特定書件的例外，不是遺產稅當然取消，也不是名義或申請身分不必審核。",
+    "optionExplanations": [
+      "正確：此證明書為本項所免附文件。",
+      "沒有全面免附各種登記資料。",
+      "身分資料不因本項而概括免附。",
+      "非本項指定得免附書件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法（111/10/27內政部台內營字第1110818273號令修正名稱及全文；依第16條及中央法規標準法第13條，自111/10/29生效。）",
+    "explanationSources": [
+      {
+        "title": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法第15條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070175&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3881",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3881,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "震災繼承土地處分限制",
+    "question": "災後繼承人依第十五條第一項未附遺產稅證明先辦妥繼承登記，但遺產稅尚未繳清。僅就同條第二、三項，哪一項陳述正確？",
+    "options": [
+      "原則不得處分或設定負擔，政府災區優惠貸款的抵押例外，並須加註",
+      "只能出售不得設定任何抵押權，登記機關無須加註",
+      "得不受任何權利限制自由出售，登記機關不得加註",
+      "任何銀行提供的優惠貸款都可設定抵押，買賣也免限制"
+    ],
+    "answer": 0,
+    "solution": "第二項使先辦繼承登記的便捷措施與欠稅時處分保障並行。遺產稅未繳清前，不得處分或設定負擔，但因申請政府災區優惠貸款設定抵押權的例外仍可用；第三項並要求登記機關在土地登記簿其他登記事項欄加註。",
+    "explanation": "第二項使先辦繼承登記的便捷措施與欠稅時處分保障並行。遺產稅未繳清前，不得處分或設定負擔，但因申請政府災區優惠貸款設定抵押權的例外仍可用；第三項並要求登記機關在土地登記簿其他登記事項欄加註。",
+    "optionExplanations": [
+      "正確：正確交代一般限制、例外及登記加註。",
+      "一般不得處分，也存在特定抵押例外。",
+      "先完成繼承不表示可以自由出售。",
+      "一般銀行優惠方案不等於政府災區優惠貸款。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法（111/10/27內政部台內營字第1110818273號令修正名稱及全文；依第16條及中央法規標準法第13條，自111/10/29生效。）",
+    "explanationSources": [
+      {
+        "title": "風災震災火災爆炸火山災害受災地區民眾安置或重建簡化行政程序辦法第15條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070175&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3299",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3299,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜座標及同步取樣",
+    "question": "用多個慣性量測單元量辦公樓，各感測器的箭頭略有不同。欲比較建築全域東向的資料，首先要記錄什麼？",
+    "options": [
+      "整座建築物的室內面積",
+      "一律只採每台第一欄",
+      "各感測器標籤的顏色",
+      "各感測器本體軸與建築全域軸的關係"
+    ],
+    "answer": 3,
+    "solution": "加速度計直接輸出的是沿它自家感測軸的分量；每台方向若不一致，第一欄就不一定代表同一個建築方向。要比較整棟樓相同分量，須先記錄本體軸的姿態，再投影到共同坐標。設備編號也應和所在位置對起來。",
+    "explanation": "加速度計直接輸出的是沿它自家感測軸的分量；每台方向若不一致，第一欄就不一定代表同一個建築方向。要比較整棟樓相同分量，須先記錄本體軸的姿態，再投影到共同坐標。設備編號也應和所在位置對起來。",
+    "optionExplanations": [
+      "面積不足以確定方向。",
+      "各台朝向可能不同。",
+      "顏色不定義感測軸。",
+      "正確：應有方向和位置以換算至共同軸。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hester 等：Using inertial measurement units originally developed for biomechanics for modal testing of civil engineering structures，原始樓層與辦公樓實驗",
+        "url": "https://doi.org/10.1016/j.ymssp.2017.11.035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3300",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3300,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜座標及同步取樣",
+    "question": "紙上測試在同一直線上對東標為正。某慣性計的局部正向朝西，量到沿其局部軸 +0.05 m/s²。若只改用建築東向正軸，數值如何？",
+    "options": [
+      "0 m/s²",
+      "+0.05 m/s²",
+      "−0.10 m/s²",
+      "−0.05 m/s²"
+    ],
+    "answer": 3,
+    "solution": "這是同一個實際方向的加速度換基底，並未改變量值或加上新的作用。西向在局部定為正，改用東正後即是負值。軸彼此反向而不是互相垂直，因此不能把這個分量當成零；如有其他軸，也須依各軸方向分別換算。",
+    "explanation": "這是同一個實際方向的加速度換基底，並未改變量值或加上新的作用。西向在局部定為正，改用東正後即是負值。軸彼此反向而不是互相垂直，因此不能把這個分量當成零；如有其他軸，也須依各軸方向分別換算。",
+    "optionExplanations": [
+      "錯把反向當成正交。",
+      "沿用了原西向的正號。",
+      "不需要將大小加倍。",
+      "正確：同一直線的正向相反，故分量反號。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hester 等：Using inertial measurement units originally developed for biomechanics for modal testing of civil engineering structures，原始樓層與辦公樓實驗",
+        "url": "https://doi.org/10.1016/j.ymssp.2017.11.035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3301",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3301,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜座標及同步取樣",
+    "question": "兩個原應同步的感測器量同一個 2 Hz 簡諧訊號。一台的內部時刻晚標了 0.05 秒，若未修正，僅計時差可造成多少相位角量值？",
+    "options": [
+      "18°",
+      "9°",
+      "72°",
+      "36°"
+    ],
+    "answer": 3,
+    "solution": "二赫茲表示每半秒完成一個週期。將零點零五秒除半秒得十分之一週期，乘完整角度三百六十即三十六度。這是同步偏移可能造成的表觀差，不是兩測點真實反向運動的證據。",
+    "explanation": "二赫茲表示每半秒完成一個週期。將零點零五秒除半秒得十分之一週期，乘完整角度三百六十即三十六度。這是同步偏移可能造成的表觀差，不是兩測點真實反向運動的證據。",
+    "optionExplanations": [
+      "用了錯誤長度的週期。",
+      "未按二赫茲週期換算。",
+      "重複放大了時差效應。",
+      "正確：時差占週期十分之一。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hester 等：Using inertial measurement units originally developed for biomechanics for modal testing of civil engineering structures，原始樓層與辦公樓實驗",
+        "url": "https://doi.org/10.1016/j.ymssp.2017.11.035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3302",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3302,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜座標及同步取樣",
+    "question": "某假想樓板訊號以每秒 80 筆等時間取樣。若只問奈奎斯特頻率數值，在未談濾波或實際可辨能力前，答案為何？",
+    "options": [
+      "40 Hz",
+      "20 Hz",
+      "160 Hz",
+      "80 Hz"
+    ],
+    "answer": 0,
+    "solution": "對離散等距取樣，奈奎斯特頻率是取樣頻率的一半。因此每秒八十筆對應四十赫茲。這是數位取樣所定的界線，不代表真的能在所有條件準確估到那個頻率，也不可忽略抗混疊濾波及資料解析度。",
+    "explanation": "對離散等距取樣，奈奎斯特頻率是取樣頻率的一半。因此每秒八十筆對應四十赫茲。這是數位取樣所定的界線，不代表真的能在所有條件準確估到那個頻率，也不可忽略抗混疊濾波及資料解析度。",
+    "optionExplanations": [
+      "正確：八十赫茲除以二。",
+      "多除了一次二。",
+      "將公式乘除弄反。",
+      "是實際取樣頻率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Sampling and the Discrete Fourier Transform，取樣與離散頻譜原課程資料",
+        "url": "https://ocw.mit.edu/courses/2-161-signal-processing-continuous-and-discrete-fall-2008/80ec6fb9bd027f30adcdc16577e8ab16_samplingdft.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3303",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3303,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜座標及同步取樣",
+    "question": "理想課堂訊號每秒取樣 20 筆，且未先過濾。對 17 Hz 單一正弦訊號，若只問在零到奈奎斯特範圍內的混疊表觀頻率，是多少？",
+    "options": [
+      "7 Hz",
+      "3 Hz",
+      "37 Hz",
+      "17 Hz"
+    ],
+    "answer": 1,
+    "solution": "取樣後高於半取樣頻率的單一正弦可能折回較低的頻率。此處十七赫茲與二十赫茲取樣頻率相差三赫茲，這個值落在零至十赫茲區間。看到這個尖峰不代表真實結構只以三赫茲振動，須回查量測與濾波條件。",
+    "explanation": "取樣後高於半取樣頻率的單一正弦可能折回較低的頻率。此處十七赫茲與二十赫茲取樣頻率相差三赫茲，這個值落在零至十赫茲區間。看到這個尖峰不代表真實結構只以三赫茲振動，須回查量測與濾波條件。",
+    "optionExplanations": [
+      "任意除去十而未按取樣折回。",
+      "正確：取絕對差二十減十七。",
+      "落在所問區間外。",
+      "超出指定觀測頻率區。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Sampling and the Discrete Fourier Transform，取樣與離散頻譜原課程資料",
+        "url": "https://ocw.mit.edu/courses/2-161-signal-processing-continuous-and-discrete-fall-2008/80ec6fb9bd027f30adcdc16577e8ab16_samplingdft.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3304",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3304,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜座標及同步取樣",
+    "question": "一組試驗的單點頻譜有明顯尖峰，但沒有量其他位置。可否只憑尖峰說出整層每個點的振型相對方向？",
+    "options": [
+      "不能，因單點永遠不能看見任何振動",
+      "可以，只要採三軸機型",
+      "不能，空間振型需要跨測點的相對資料",
+      "可以，最高尖峰決定所有點的正負"
+    ],
+    "answer": 2,
+    "solution": "頻譜尖峰可提示某個頻率附近有反應，但一個位置的數值沒有其他位置的相位及相對幅度。要說明樓面變形形狀，需要多個測點且能對齊比較，或另有受驗證的模型。單點資料仍然可描述該位置，只不能推廣全部。",
+    "explanation": "頻譜尖峰可提示某個頻率附近有反應，但一個位置的數值沒有其他位置的相位及相對幅度。要說明樓面變形形狀，需要多個測點且能對齊比較，或另有受驗證的模型。單點資料仍然可描述該位置，只不能推廣全部。",
+    "optionExplanations": [
+      "可觀察該點本身的訊號。",
+      "三軸仍可能只在一個位置。",
+      "正確：觀測一點不能給完整的空間場。",
+      "峰高沒有每點方向資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hester 等：Using inertial measurement units originally developed for biomechanics for modal testing of civil engineering structures，原始樓層與辦公樓實驗",
+        "url": "https://doi.org/10.1016/j.ymssp.2017.11.035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3305",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3305,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜座標及同步取樣",
+    "question": "辦公樓試驗圖有一列說每件儀器可量三軸加速度。是否同時表示已知每筆加速度所對應的樓層與平面位置？",
+    "options": [
+      "不表示；三軸儀器不能定位在哪個試點",
+      "表示；任何三軸資料自含樓層",
+      "表示；第三軸數值天然是平面座標",
+      "不表示；三軸為分量數，位置應另在配置表標記"
+    ],
+    "answer": 3,
+    "solution": "三軸聲明的是所取運動分量，而不是它們來自哪一樓層的哪個編號。空間分析需要把感測器身份與配置位置相連，再描述本體軸的方向。兩類欄位資料互補，不應由加速度的一個欄位猜出試驗放置位置。",
+    "explanation": "三軸聲明的是所取運動分量，而不是它們來自哪一樓層的哪個編號。空間分析需要把感測器身份與配置位置相連，再描述本體軸的方向。兩類欄位資料互補，不應由加速度的一個欄位猜出試驗放置位置。",
+    "optionExplanations": [
+      "配置表可以記確切位置。",
+      "設備規格未包含實際擺位。",
+      "加速度不是座標。",
+      "正確：分量和測站位置是不同資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hester 等：Using inertial measurement units originally developed for biomechanics for modal testing of civil engineering structures，原始樓層與辦公樓實驗",
+        "url": "https://doi.org/10.1016/j.ymssp.2017.11.035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3306",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3306,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜座標及同步取樣",
+    "question": "假想分析把樓面量得的水平角向運動和樓面中點的直線加速度都寫成「振幅」。報告需保留什麼資訊？",
+    "options": [
+      "以其中一點位移代替兩道讀值",
+      "將兩數值取較大者",
+      "欄位各自的物理量、單位、位置與參考軸",
+      "只保留同一句摘要名稱"
+    ],
+    "answer": 2,
+    "solution": "同一試驗可以量平移及轉動，不同通道所使用的量綱及坐標應保留。即使都寫成振幅，有的可能描述角度或角加速度，有的描述平移加速度。若不先釐清類型及位置，就無法對照兩個數值對應到哪一項運動。",
+    "explanation": "同一試驗可以量平移及轉動，不同通道所使用的量綱及坐標應保留。即使都寫成振幅，有的可能描述角度或角加速度，有的描述平移加速度。若不先釐清類型及位置，就無法對照兩個數值對應到哪一項運動。",
+    "optionExplanations": [
+      "移動到另一量線不會補足內容。",
+      "不同量綱不能按純數大小互代。",
+      "正確：振幅須附可查證的物理定義。",
+      "名稱不明無法分辨。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hester 等：Using inertial measurement units originally developed for biomechanics for modal testing of civil engineering structures，原始樓層與辦公樓實驗",
+        "url": "https://doi.org/10.1016/j.ymssp.2017.11.035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3307",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3307,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜空間振型與頻譜",
+    "question": "某假想樓板訊號取了 1000 點，每秒取樣 100 點。依未補零且採 N／取樣頻率作紀錄長度的離散傅立葉表示，頻率格距是多少？",
+    "options": [
+      "0.10 Hz",
+      "0.01 Hz",
+      "100 Hz",
+      "10 Hz"
+    ],
+    "answer": 0,
+    "solution": "點數除以每秒點數得到十秒的紀錄長度。未補零的離散頻譜格距等於此長度的倒數，所以是零點一赫茲。格距是頻率座標的間隔，並不保證兩個相近的實體模態在噪聲或窗函數作用下必能完全拆開。",
+    "explanation": "點數除以每秒點數得到十秒的紀錄長度。未補零的離散頻譜格距等於此長度的倒數，所以是零點一赫茲。格距是頻率座標的間隔，並不保證兩個相近的實體模態在噪聲或窗函數作用下必能完全拆開。",
+    "optionExplanations": [
+      "正確：先求十秒再取倒數。",
+      "只對取樣頻率取倒數。",
+      "抄的是取樣頻率。",
+      "將資料總秒數當成頻率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Sampling and the Discrete Fourier Transform，取樣與離散頻譜原課程資料",
+        "url": "https://ocw.mit.edu/courses/2-161-signal-processing-continuous-and-discrete-fall-2008/80ec6fb9bd027f30adcdc16577e8ab16_samplingdft.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3308",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3308,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜空間振型與頻譜",
+    "question": "虛構樓層頻譜顯示 4 Hz 的尖峰，持續訊號正好以此固定頻率變化。若從一次峰到下一次相同方向峰，時間隔開多少？",
+    "options": [
+      "0.25 秒",
+      "4 秒",
+      "8 秒",
+      "0.50 秒"
+    ],
+    "answer": 0,
+    "solution": "頻率以每秒出現幾個完整週期表示，而同方向峰到下一個同方向峰是整整一圈。四赫茲代表每秒四圈，取倒數便得四分之一秒。若比較正峰與緊接的負峰，那才可能是半個週期，並非此題所述。",
+    "explanation": "頻率以每秒出現幾個完整週期表示，而同方向峰到下一個同方向峰是整整一圈。四赫茲代表每秒四圈，取倒數便得四分之一秒。若比較正峰與緊接的負峰，那才可能是半個週期，並非此題所述。",
+    "optionExplanations": [
+      "正確：單一週期等於頻率倒數。",
+      "把每秒圈數當秒數。",
+      "與題定四圈每秒不符。",
+      "此為兩個完整週期。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Sampling and the Discrete Fourier Transform，取樣與離散頻譜原課程資料",
+        "url": "https://ocw.mit.edu/courses/2-161-signal-processing-continuous-and-discrete-fall-2008/80ec6fb9bd027f30adcdc16577e8ab16_samplingdft.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3309",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3309,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜空間振型與頻譜",
+    "question": "某個辦公樓觀測的室內設備在長時間內以固定頻率運轉，單點頻譜在同頻也有突峰。單靠這一點能證明突峰必為建築自然模態嗎？",
+    "options": [
+      "不能，因真實模態不可能出現尖峰",
+      "能，任何明顯突峰都只會是自然模態",
+      "不能，固定激振本身也可能留下明顯頻率成分",
+      "能，只要尖峰很窄即可"
+    ],
+    "answer": 2,
+    "solution": "頻譜反映實際受激的輸出，觀察到的成分可能與施力源或系統反應共同相關。有運轉設備的固定成分時，單一尖峰不能自行判定來源。應尋找跨測點的相對資料、不同運轉情況或獨立模型等其他佐證。",
+    "explanation": "頻譜反映實際受激的輸出，觀察到的成分可能與施力源或系統反應共同相關。有運轉設備的固定成分時，單一尖峰不能自行判定來源。應尋找跨測點的相對資料、不同運轉情況或獨立模型等其他佐證。",
+    "optionExplanations": [
+      "模態也可能在頻譜出現峰。",
+      "外部週期作用可帶來明顯成分。",
+      "正確：頻譜峰不唯一指定物理來源。",
+      "只有峰寬仍無法確認來源。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hester 等：Using inertial measurement units originally developed for biomechanics for modal testing of civil engineering structures，原始樓層與辦公樓實驗",
+        "url": "https://doi.org/10.1016/j.ymssp.2017.11.035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3310",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3310,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜空間振型與頻譜",
+    "question": "一個教材振型的同三個位置讀成 [2, −1, 4]，要求以第三點正值正規化為 +1。新的三個相對成分是什麼？",
+    "options": [
+      "[0.25, −0.50, 1.00]",
+      "[0.50, +0.25, 1.00]",
+      "[2.00, −1.00, 1.00]",
+      "[0.50, −0.25, 1.00]"
+    ],
+    "answer": 3,
+    "solution": "正規化需對整個模式乘同一數字，才不會改變各點相對方向和幅值。依題意用第三點的正四為分母，三筆各除四。中間點維持負向，不能為了讀圖方便改絕對值，也不能只強制最後一點變成一。",
+    "explanation": "正規化需對整個模式乘同一數字，才不會改變各點相對方向和幅值。依題意用第三點的正四為分母，三筆各除四。中間點維持負向，不能為了讀圖方便改絕對值，也不能只強制最後一點變成一。",
+    "optionExplanations": [
+      "調換了第一與第二的幅值。",
+      "遺失相反方向。",
+      "只有第三點被縮放。",
+      "正確：三個數都用同一分母四。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hester 等：Using inertial measurement units originally developed for biomechanics for modal testing of civil engineering structures，原始樓層與辦公樓實驗",
+        "url": "https://doi.org/10.1016/j.ymssp.2017.11.035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3311",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3311,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜空間振型與頻譜",
+    "question": "同一模式的兩份圖都以無因次比表示；二圖的各點是第一圖全部乘 −1。若空間點位和坐標相同，能說形狀物理上一定是兩個不同模式嗎？",
+    "options": [
+      "可以，第二張顯示真實位移大一倍",
+      "不能，整體變號不改變各點相互相位與幅度比",
+      "可以，任何負號改動都表示不同模式",
+      "不能，因兩張圖沒有任何可比性"
+    ],
+    "answer": 1,
+    "solution": "在只比較單一振型形狀時，整個向量的尺度及正負可由規約選定。若所有分量同時變號，點與點之間相對正負和量值比不變，仍可為同一形狀。若只翻一點，才會改變和其他點的相對關係，兩種情況不要混用。",
+    "explanation": "在只比較單一振型形狀時，整個向量的尺度及正負可由規約選定。若所有分量同時變號，點與點之間相對正負和量值比不變，仍可為同一形狀。若只翻一點，才會改變和其他點的相對關係，兩種情況不要混用。",
+    "optionExplanations": [
+      "乘負一不會使量值加倍。",
+      "正確：全向量共同變號並未改變相對形狀。",
+      "須看相對關係是否改變。",
+      "可在同一座標系下比較。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hester 等：Using inertial measurement units originally developed for biomechanics for modal testing of civil engineering structures，原始樓層與辦公樓實驗",
+        "url": "https://doi.org/10.1016/j.ymssp.2017.11.035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3312",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3312,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜空間振型與頻譜",
+    "question": "教學樓層兩端沿同一全域軸同步量到 +0.04 與 +0.10 m/s²。若假設用兩端點線性內插中點，中央平移加速度是多少？",
+    "options": [
+      "+0.06 m/s²",
+      "+0.07 m/s²",
+      "+0.14 m/s²",
+      "+0.10 m/s²"
+    ],
+    "answer": 1,
+    "solution": "測點若等距放在題定中央位置的兩側，按線性內插可直接取兩筆有號值的平均。此值不等於兩端讀值的差，後者可用於另行判讀兩端不同的運動。在其他非線性變形或測點不對稱時，仍需另有可靠模型才能內插。",
+    "explanation": "測點若等距放在題定中央位置的兩側，按線性內插可直接取兩筆有號值的平均。此值不等於兩端讀值的差，後者可用於另行判讀兩端不同的運動。在其他非線性變形或測點不對稱時，仍需另有可靠模型才能內插。",
+    "optionExplanations": [
+      "兩端差值，非中央值。",
+      "正確：正零點零四加正零點一零後除以二。",
+      "沒有除以二。",
+      "直接用了右端值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hester 等：Using inertial measurement units originally developed for biomechanics for modal testing of civil engineering structures，原始樓層與辦公樓實驗",
+        "url": "https://doi.org/10.1016/j.ymssp.2017.11.035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3313",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3313,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜空間振型與頻譜",
+    "question": "若一條量線在試驗狀態下反應接近儀器雜訊底，即使軟體仍能吐出一個峰值，適當做法為何？",
+    "options": [
+      "保留辨識不確定性，查重複性或其他測點",
+      "直接將鄰近所有頻率改成零",
+      "將該值標成絕對精確不加註",
+      "誤差可用放大顯示文字消除"
+    ],
+    "answer": 0,
+    "solution": "訊號量級接近雜訊時，軟體輸出不能單憑存在就視為精確的有效頻率。較好的做法是將此點標註為低信賴或未確定，另看重複量測、適用頻帶以及其他通道是否支持。改圖或將資料任意填零反而掩蓋證據限制。",
+    "explanation": "訊號量級接近雜訊時，軟體輸出不能單憑存在就視為精確的有效頻率。較好的做法是將此點標註為低信賴或未確定，另看重複量測、適用頻帶以及其他通道是否支持。改圖或將資料任意填零反而掩蓋證據限制。",
+    "optionExplanations": [
+      "正確：用獨立資料檢驗低訊噪的訊號。",
+      "任意修改會去掉實際觀察。",
+      "單一估值不等於已消除雜訊。",
+      "排版不能增加量測品質。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hester 等：Using inertial measurement units originally developed for biomechanics for modal testing of civil engineering structures，原始樓層與辦公樓實驗",
+        "url": "https://doi.org/10.1016/j.ymssp.2017.11.035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3314",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3314,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜空間振型與頻譜",
+    "question": "以兩支假想感測器觀察一樓面。共同基準下，兩者時刻記錄最早分別晚 12、18 ms。若以第一支作參考，第二支還需要扣掉多少時間偏移才能對齊？",
+    "options": [
+      "12 ms",
+      "30 ms",
+      "18 ms",
+      "6 ms"
+    ],
+    "answer": 3,
+    "solution": "題目不求兩支各自對最初公共時間的全部偏移，而以第一支目前的時間標示為參考。第二支記時比第一支已多十二到十八的差六毫秒，因此須扣這個相對差。若要求兩者都回到最初共同基準，才分別扣十二與十八。",
+    "explanation": "題目不求兩支各自對最初公共時間的全部偏移，而以第一支目前的時間標示為參考。第二支記時比第一支已多十二到十八的差六毫秒，因此須扣這個相對差。若要求兩者都回到最初共同基準，才分別扣十二與十八。",
+    "optionExplanations": [
+      "是第一支對公共基準的偏移。",
+      "相對偏移採相減而非相加。",
+      "是第二支對最初基準的偏移。",
+      "正確：第二支相對第一支晚六毫秒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hester 等：Using inertial measurement units originally developed for biomechanics for modal testing of civil engineering structures，原始樓層與辦公樓實驗",
+        "url": "https://doi.org/10.1016/j.ymssp.2017.11.035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3315",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3315,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜多點運動及資料品質",
+    "question": "課堂上兩道同步同向加速度相距水平 4 m，在同一時刻分別為 +0.02、+0.10 m/s²。題設以兩點差除間距估極小轉動下的角加速度量值，不同通道的向心項忽略。結果多少？",
+    "options": [
+      "0.030 rad/s²",
+      "0.32 rad/s²",
+      "0.020 rad/s²",
+      "0.080 rad/s²"
+    ],
+    "answer": 2,
+    "solution": "題定剛性截面的角運動使兩測點出現不同切向加速度。取右端正零點一零減左端正零點零二，先消掉共同平移，再除四公尺的完整兩點間距，得到角加速度。只在已忽略向心和相對變形的模型內可作這項簡化。",
+    "explanation": "題定剛性截面的角運動使兩測點出現不同切向加速度。取右端正零點一零減左端正零點零二，先消掉共同平移，再除四公尺的完整兩點間距，得到角加速度。只在已忽略向心和相對變形的模型內可作這項簡化。",
+    "optionExplanations": [
+      "先把同向加速度誤加。",
+      "錯作差值乘間距。",
+      "正確：零點零八除以四。",
+      "只計差而未除距離。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hester 等：Using inertial measurement units originally developed for biomechanics for modal testing of civil engineering structures，原始樓層與辦公樓實驗",
+        "url": "https://doi.org/10.1016/j.ymssp.2017.11.035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3316",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3316,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜多點運動及資料品質",
+    "question": "一份振態圖用了三個高程標點，可是另一份將第二和第三測點的標號對調。兩份報告直接比較各列符號前，最低先做何事？",
+    "options": [
+      "按實際空間位置重新建立測點對應",
+      "依檔案原順序逐列互減",
+      "比較兩份圖曲線粗細",
+      "先把所有振型幅值轉成正值"
+    ],
+    "answer": 0,
+    "solution": "振態向量中的每一項不僅有數值，還跟實際位置和觀測方向相連。兩份表格如果同號列指的並非同一點，不可先按列直接比較。應把標點和座標修正一致，之後才能辨認負號、零點或相對幅值的差異是否具有物理意義。",
+    "explanation": "振態向量中的每一項不僅有數值，還跟實際位置和觀測方向相連。兩份表格如果同號列指的並非同一點，不可先按列直接比較。應把標點和座標修正一致，之後才能辨認負號、零點或相對幅值的差異是否具有物理意義。",
+    "optionExplanations": [
+      "正確：先對齊空間點和方向。",
+      "列號不保證實際位置相同。",
+      "視覺線寬不改變測點。",
+      "取絕對值會遺失相對方向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hester 等：Using inertial measurement units originally developed for biomechanics for modal testing of civil engineering structures，原始樓層與辦公樓實驗",
+        "url": "https://doi.org/10.1016/j.ymssp.2017.11.035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3317",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3317,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜多點運動及資料品質",
+    "question": "某振動記錄有 24 個完整週期，觀測共 6 秒。只問這個等週期示例中每個週期可分成幾筆理想資料：若每秒取樣 40 筆，答案多少？",
+    "options": [
+      "4 筆",
+      "10 筆",
+      "6 筆",
+      "40 筆"
+    ],
+    "answer": 1,
+    "solution": "先由六秒內二十四圈求振動頻率為四赫茲。每秒的樣本數為四十，因此每圈可分配到四十除四的十個取樣間隔。題目問週期內資料密度，而非每秒讀值或奈奎斯特頻率；實際邊界計數方式還需說明是否重複週期端點。",
+    "explanation": "先由六秒內二十四圈求振動頻率為四赫茲。每秒的樣本數為四十，因此每圈可分配到四十除四的十個取樣間隔。題目問週期內資料密度，而非每秒讀值或奈奎斯特頻率；實際邊界計數方式還需說明是否重複週期端點。",
+    "optionExplanations": [
+      "只是振動頻率。",
+      "正確：每秒取樣數除每秒週期數。",
+      "是全段時間數字。",
+      "抄成每秒取樣頻率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Sampling and the Discrete Fourier Transform，取樣與離散頻譜原課程資料",
+        "url": "https://ocw.mit.edu/courses/2-161-signal-processing-continuous-and-discrete-fall-2008/80ec6fb9bd027f30adcdc16577e8ab16_samplingdft.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3318",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3318,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜多點運動及資料品質",
+    "question": "兩個假想辦公樓測點本體軸已換成同一個方向。某一已獨立識別振型的兩處複數幅值，第一次以共同參考記 +0.3 及 −0.6；第二次所有通道相位只共同轉過 180°。第一點對第二點的有號比如何？",
+    "options": [
+      "仍為 −0.5",
+      "變為 0",
+      "變為 +0.5",
+      "變為 −2.0"
+    ],
+    "answer": 0,
+    "solution": "共同增加半週期等於將兩個實數表示同時翻號。兩處分量雖然各自改變符號，取比時分子與分母同時乘了負一，結果相消。因此原來兩點的反向關係與幅度比都保留，不能因一項符號變動就倒置所問的次序。",
+    "explanation": "共同增加半週期等於將兩個實數表示同時翻號。兩處分量雖然各自改變符號，取比時分子與分母同時乘了負一，結果相消。因此原來兩點的反向關係與幅度比都保留，不能因一項符號變動就倒置所問的次序。",
+    "optionExplanations": [
+      "正確：零點三除負零點六，或負零點三除正零點六。",
+      "參考轉動不會讓非零的比值消失。",
+      "共同翻號未改變相對方向。",
+      "把第一點與第二點的次序倒置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hester 等：Using inertial measurement units originally developed for biomechanics for modal testing of civil engineering structures，原始樓層與辦公樓實驗",
+        "url": "https://doi.org/10.1016/j.ymssp.2017.11.035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3319",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3319,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜多點運動及資料品質",
+    "question": "假想分析的三道平移加速度同時為 0.03、0.04、0.12 m/s²，三軸相互垂直。若只要合量值而不保留分量方向，結果多少？",
+    "options": [
+      "0.05 m/s²",
+      "0.13 m/s²",
+      "0.12 m/s²",
+      "0.19 m/s²"
+    ],
+    "answer": 1,
+    "solution": "正交三分量的合量要用平方和開根號。先合第一、二軸為零點零五，再與第三軸零點一二作直角合成，得到零點一三。數字相加會忽略各軸互相垂直；若用在振型上，還應同時保留每一分量及其正負。",
+    "explanation": "正交三分量的合量要用平方和開根號。先合第一、二軸為零點零五，再與第三軸零點一二作直角合成，得到零點一三。數字相加會忽略各軸互相垂直；若用在振型上，還應同時保留每一分量及其正負。",
+    "optionExplanations": [
+      "只合前兩軸。",
+      "正確：依三維向量長度求合量。",
+      "只取最大的單一軸。",
+      "將三個正交分量直接相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hester 等：Using inertial measurement units originally developed for biomechanics for modal testing of civil engineering structures，原始樓層與辦公樓實驗",
+        "url": "https://doi.org/10.1016/j.ymssp.2017.11.035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3320",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3320,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜多點運動及資料品質",
+    "question": "一組樓面感測器在紀錄中間有半秒未收到資料。報告想將缺失的分量全標為零，以免影響整理。何處不妥？",
+    "options": [
+      "可填零，因沒有收到一定代表未移動",
+      "應標為缺測，不能把未知運動寫成實測零值",
+      "可刪掉整份資料不必保留時間戳",
+      "須用另一臺儀器所有值直接複製，不需註記"
+    ],
+    "answer": 1,
+    "solution": "沒有資料只說明該時間沒有可用的記錄，並不等於構件恰好靜止。若填零，後續頻域或相位分析可誤認成實際訊號。正確做法先保留缺測時間，再視處理需求說明排除、重測或插補，而不要混同任何數值到底有無被採樣。",
+    "explanation": "沒有資料只說明該時間沒有可用的記錄，並不等於構件恰好靜止。若填零，後續頻域或相位分析可誤認成實際訊號。正確做法先保留缺測時間，再視處理需求說明排除、重測或插補，而不要混同任何數值到底有無被採樣。",
+    "optionExplanations": [
+      "失訊不是試件運動的觀察。",
+      "正確：區分非接收與測得零。",
+      "時間資訊有助判斷缺測範圍。",
+      "其他位置可能量到不同分量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hester 等：Using inertial measurement units originally developed for biomechanics for modal testing of civil engineering structures，原始樓層與辦公樓實驗",
+        "url": "https://doi.org/10.1016/j.ymssp.2017.11.035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3321",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3321,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜多點運動及資料品質",
+    "question": "紙上振態比對的測點一改用了不同加速度量程，原本頻點幅值對照值為 0.12；經檢查設定發現只有此測點放大 1.5 倍，其他點均正常。若只把該點換回共同校準尺度，應使用多少？",
+    "options": [
+      "0.180",
+      "0.060",
+      "0.080",
+      "0.120"
+    ],
+    "answer": 2,
+    "solution": "不應以振型正規化掩蓋只有一臺量具所引入的單一倍率誤差。此處原顯示值是實際對照值乘一點五，因此要先做逆向除法。校準之後才和其他各點共同轉成新的正規化尺度，不能先把每一項無條件縮成同一數字。",
+    "explanation": "不應以振型正規化掩蓋只有一臺量具所引入的單一倍率誤差。此處原顯示值是實際對照值乘一點五，因此要先做逆向除法。校準之後才和其他各點共同轉成新的正規化尺度，不能先把每一項無條件縮成同一數字。",
+    "optionExplanations": [
+      "再乘一次已知倍率，會讓偏差更大。",
+      "誤以為校準要除以二。",
+      "正確：將已放大的值除以一點五。",
+      "忽略了題設的倍率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hester 等：Using inertial measurement units originally developed for biomechanics for modal testing of civil engineering structures，原始樓層與辦公樓實驗",
+        "url": "https://doi.org/10.1016/j.ymssp.2017.11.035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3322",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3322,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層慣性量測｜多點運動及資料品質",
+    "question": "一組建築短時振態測試把單台三軸感測器先後放在多個位置，沒有保留同步參考。研究者稱「可以隨意把同一秒數的各位置數據拼成真正的同時畫面」。何處應修正？",
+    "options": [
+      "只要位置夠多，時間資訊一定自動補齊",
+      "試驗室用同一設備就保證同步",
+      "先後試次的鐘面秒數相同，不等於相同事件或相位",
+      "把秒數四捨五入便能恢復同步畫面"
+    ],
+    "answer": 2,
+    "solution": "要重建一個瞬時的多點振動形狀，需要各點在同一時刻或與同一同步參考比較。不同試次各自經過相同秒數，實際環境激振與起始相位仍可不同。若沒有對齊條件，不宜把各點原始讀值拼接成某次真的同時出現的位移形狀。",
+    "explanation": "要重建一個瞬時的多點振動形狀，需要各點在同一時刻或與同一同步參考比較。不同試次各自經過相同秒數，實際環境激振與起始相位仍可不同。若沒有對齊條件，不宜把各點原始讀值拼接成某次真的同時出現的位移形狀。",
+    "optionExplanations": [
+      "增加點數不能補上共同參照。",
+      "同型設備並未同時紀錄。",
+      "正確：真同步和各試次經過時間不同。",
+      "取整反而可能降低時序資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hester 等：Using inertial measurement units originally developed for biomechanics for modal testing of civil engineering structures，原始樓層與辦公樓實驗",
+        "url": "https://doi.org/10.1016/j.ymssp.2017.11.035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
