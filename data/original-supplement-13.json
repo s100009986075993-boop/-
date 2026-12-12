@@ -3702,5 +3702,3705 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3488",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3488,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕放樣與調整",
+    "question": "收到 DESIGN-NICHE 樣品時，材料表把龕體與外框都寫成不鏽鋼。何者符合美版原廠資料？",
+    "options": [
+      "龕體是粉體塗裝鋁，外框為陽極處理鋁",
+      "兩者均為不鏽鋼",
+      "龕體為陽極處理鋁，外框為粉體塗裝鋁",
+      "兩者均為粉體塗裝鋼"
+    ],
+    "answer": 0,
+    "solution": "同一件產品的龕體和外框並不是相同的表面處理。依原廠資料，龕體採粉體塗裝鋁，配套的可調整外框採陽極處理鋁。比對送樣時應分開記錄兩個零件的材質及處理方式，不宜只以色澤判斷。",
+    "explanation": "同一件產品的龕體和外框並不是相同的表面處理。依原廠資料，龕體採粉體塗裝鋁，配套的可調整外框採陽極處理鋁。比對送樣時應分開記錄兩個零件的材質及處理方式，不宜只以色澤判斷。",
+    "optionExplanations": [
+      "正確：正確區分龕體與外框",
+      "把鋁錯作不鏽鋼",
+      "兩種表面處理互換",
+      "兩件材料均不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版產品資料與原廠問答",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Accessories/Niches/Schluter-DESIGN-NICHE/p/DESIGN-NICHE"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3489",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3489,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕放樣與調整",
+    "question": "英版尺寸圖同時標示方形壁龕的外框 377 mm、內開口 298 mm。若此型號兩側對稱，從單側外框外緣到內開口側邊的平面投影差是多少？",
+    "options": [
+      "79 mm",
+      "39.5 mm",
+      "149 mm",
+      "337.5 mm"
+    ],
+    "answer": 1,
+    "solution": "圖面外框尺寸包含內開口與兩側差額，不能以內開口寬直接代表外框占用的空間。兩個寬度相減為七十九毫米，因題設左右對稱，再除以二得到單側三十九點五毫米。此處結果不是另定開孔尺寸。",
+    "explanation": "圖面外框尺寸包含內開口與兩側差額，不能以內開口寬直接代表外框占用的空間。兩個寬度相減為七十九毫米，因題設左右對稱，再除以二得到單側三十九點五毫米。此處結果不是另定開孔尺寸。",
+    "optionExplanations": [
+      "是兩側差額",
+      "正確：正確取外內差的一半",
+      "只取內開口的一半",
+      "取平均不是單側差額"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter｜DESIGN-NICHE 英版尺寸圖",
+        "url": "https://eu.schluter.com/statics/www_schlueter_gb_2x/downloads/cumulus/559060_schlueter_lepo_DESIGN_NICHE_GB.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3490",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3490,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕放樣與調整",
+    "question": "依美版標準嵌入法放樣，監工見工班拿龕體內部淨口當外框開孔定位基準。應要求改用何者？",
+    "options": [
+      "磁磚箱面圖片",
+      "裝好後可見的收納高度",
+      "實物外框外緣配合水平尺放樣",
+      "僅用牆面中心線而不定輪廓"
+    ],
+    "answer": 2,
+    "solution": "美版標準嵌入法是以外框外緣作為定位及描繪輪廓的參考，並查對方向。內部淨口是儲物尺寸，不代表外框及施工界面的外廓。若用錯尺寸，後續即使修正水平，也不能保證嵌裝位置或外形正確。",
+    "explanation": "美版標準嵌入法是以外框外緣作為定位及描繪輪廓的參考，並查對方向。內部淨口是儲物尺寸，不代表外框及施工界面的外廓。若用錯尺寸，後續即使修正水平，也不能保證嵌裝位置或外形正確。",
+    "optionExplanations": [
+      "圖片無法標定實物",
+      "可見高度不定外框",
+      "正確：符合標準嵌入法基準",
+      "中心線不能交代外形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版安裝說明",
+        "url": "https://www.schluter.com/schluter-us/en_US/design-niche-installation-instructions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3491",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3491,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕放樣與調整",
+    "question": "龕體在試組台上可以調整深度，但安裝後旋鈕與木背襯接觸。依原廠，套件泡棉墊片要保留的直接功能是什麼？",
+    "options": [
+      "增加龕體底部儲物深度",
+      "使薄貼砂漿更快凝結",
+      "取代四邊的木質背襯",
+      "在背襯與外框間提供滾花調節螺帽所需空間"
+    ],
+    "answer": 3,
+    "solution": "原廠將泡棉墊片配置在外框與背襯之間，使滾花調節螺帽有適當淨空。背襯須另做並與外框形成支承，不能把墊片當成背襯。若只試龕體滑動而未查組合後的螺帽淨空，會漏掉這個干涉問題。",
+    "explanation": "原廠將泡棉墊片配置在外框與背襯之間，使滾花調節螺帽有適當淨空。背襯須另做並與外框形成支承，不能把墊片當成背襯。若只試龕體滑動而未查組合後的螺帽淨空，會漏掉這個干涉問題。",
+    "optionExplanations": [
+      "不改龕體容積",
+      "功能與砂漿速率無關",
+      "墊片不替代背襯",
+      "正確：精確對應螺帽淨空"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版安裝說明",
+        "url": "https://www.schluter.com/schluter-us/en_US/design-niche-installation-instructions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3492",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3492,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕放樣與調整",
+    "question": "同一龕體採齊平式；原本由防水板表面至完成面為 13 mm，改磚後磁磚 12 mm，打樣後黏著層厚 4 mm。與原設定相比應如何調整龕口？",
+    "options": [
+      "向完成面方向移 3 mm",
+      "維持 13 mm",
+      "向內移 3 mm",
+      "向外移 12 mm"
+    ],
+    "answer": 0,
+    "solution": "齊平設定的參考線是磁磚完成面，須以磁磚加黏著層厚度決定，不能只量素板。新完成面距素板十六毫米，與舊十三毫米相比朝外移三毫米。應以這個差值重新設定龕口，並再用現場樣片驗證。",
+    "explanation": "齊平設定的參考線是磁磚完成面，須以磁磚加黏著層厚度決定，不能只量素板。新完成面距素板十六毫米，與舊十三毫米相比朝外移三毫米。應以這個差值重新設定龕口，並再用現場樣片驗證。",
+    "optionExplanations": [
+      "正確：完成面總厚及方向均正確",
+      "未反映換磚結果",
+      "調整方向顛倒",
+      "把單一磚厚當位移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版安裝說明",
+        "url": "https://www.schluter.com/schluter-us/en_US/design-niche-installation-instructions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3493",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3493,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕放樣與調整",
+    "question": "美版樣板要求凸邊，兩個候選值為凸出 2 mm 及 4 mm，皆從磚完成面量。僅檢核原廠 3–55 mm 區間，何者正確？",
+    "options": [
+      "兩值均合格",
+      "只有 4 mm 合格",
+      "只有 2 mm 合格",
+      "兩值均超出區間"
+    ],
+    "answer": 1,
+    "solution": "此處評的是原廠美版凸邊模式，不是齊平模式，數值須由磚完成面起算。二毫米低於原廠所列的三毫米下限，而四毫米在三到五十五毫米之間。選到區間內只代表該項尺寸合格，仍要做其餘查驗。",
+    "explanation": "此處評的是原廠美版凸邊模式，不是齊平模式，數值須由磚完成面起算。二毫米低於原廠所列的三毫米下限，而四毫米在三到五十五毫米之間。選到區間內只代表該項尺寸合格，仍要做其餘查驗。",
+    "optionExplanations": [
+      "二毫米不足",
+      "正確：符合下限與上限",
+      "把合格與不合格對調",
+      "四毫米仍在範圍內"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版安裝說明",
+        "url": "https://www.schluter.com/schluter-us/en_US/design-niche-installation-instructions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3494",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3494,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕放樣與調整",
+    "question": "採原廠滾花螺帽凸面定位，起點為已核對的刻位；新樣板需再往外提高 15 mm。每個刻位差 5 mm，須前進幾個刻位間距？",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": 2,
+    "solution": "凸面對準框上圓槽時，原廠所列的相鄰定位差為五毫米。題設要求自既有起點外移十五毫米，故須跨過三段相鄰定位間距。這是從已知起點算位移，不是從零任意推定實際凸出量。",
+    "explanation": "凸面對準框上圓槽時，原廠所列的相鄰定位差為五毫米。題設要求自既有起點外移十五毫米，故須跨過三段相鄰定位間距。這是從已知起點算位移，不是從零任意推定實際凸出量。",
+    "optionExplanations": [
+      "只對應五毫米",
+      "只對應十毫米",
+      "正確：三段合計十五毫米",
+      "五段合計二十五毫米"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版安裝說明",
+        "url": "https://www.schluter.com/schluter-us/en_US/design-niche-installation-instructions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3495",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3495,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕放樣與調整",
+    "question": "試裝時希望維持樣板確定的深度，但該位置不在凸面螺帽所配合的離散刻位。依美版手冊，哪一處理與其調節設計一致？",
+    "options": [
+      "切除全部圓槽",
+      "只接受最接近的刻位",
+      "拔掉螺帽後完全靠封膠定位",
+      "在允許範圍內改用螺帽平面側設定"
+    ],
+    "answer": 3,
+    "solution": "原廠滾花螺帽的兩面用途不同，凸面配合圓槽作分段定位，平面可用於不落在離散刻位的設定。在可用範圍內可依所需深度取位，再查完成面及深度固定；無須破壞圓槽，也不能省掉螺帽。",
+    "explanation": "原廠滾花螺帽的兩面用途不同，凸面配合圓槽作分段定位，平面可用於不落在離散刻位的設定。在可用範圍內可依所需深度取位，再查完成面及深度固定；無須破壞圓槽，也不能省掉螺帽。",
+    "optionExplanations": [
+      "不必破壞既有刻位",
+      "誤把刻位當唯一設法",
+      "漏掉保持深度的機件",
+      "正確：平面側供非離散取位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版安裝說明",
+        "url": "https://www.schluter.com/schluter-us/en_US/design-niche-installation-instructions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3496",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3496,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕承托與封接",
+    "question": "已核定凸邊完成效果，磁磚施工前龕體仍有外露成品面。原廠提醒可用哪一類表面保護？",
+    "options": [
+      "低黏性遮蔽帶，例如油漆用膠帶",
+      "用粗砂紙磨去外露塗層",
+      "以磁磚黏結料直接覆滿龕面",
+      "以永久雙面膠貼在可見面"
+    ],
+    "answer": 0,
+    "solution": "粉體塗裝的外露表面是最終視覺面，周邊施工時仍需保護。原廠針對突出部位建議使用黏性溫和的遮蔽膠帶，目的是暫時隔離工序污染而非改變塗層。驗收前仍應在拆除後確認完成面。",
+    "explanation": "粉體塗裝的外露表面是最終視覺面，周邊施工時仍需保護。原廠針對突出部位建議使用黏性溫和的遮蔽膠帶，目的是暫時隔離工序污染而非改變塗層。驗收前仍應在拆除後確認完成面。",
+    "optionExplanations": [
+      "正確：符合臨時遮蔽建議",
+      "會損傷外露塗層",
+      "黏結料不是成品護膜",
+      "永久膠不是溫和遮蔽"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版安裝說明",
+        "url": "https://www.schluter.com/schluter-us/en_US/design-niche-installation-instructions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3497",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3497,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕承托與封接",
+    "question": "安裝前發現外框凸緣承托面有三邊能接觸背襯，第四邊懸空。哪項驗收判斷符合美版手冊？",
+    "options": [
+      "角上補封膠即可視為第四邊有承托",
+      "第四邊需補足指定背襯，四邊皆要承托並黏合",
+      "只要左右邊有接觸即可",
+      "待磁磚貼完再用接縫遮住即可"
+    ],
+    "answer": 1,
+    "solution": "外框凸緣必須每一側都有實際承托及黏合，不是只要求龕體暫時留在開口內。第四邊懸空時，外部完成後更難確認支承。應在遮蔽前補足該邊支承並核查黏合界面，不可用填縫外觀充當證據。",
+    "explanation": "外框凸緣必須每一側都有實際承托及黏合，不是只要求龕體暫時留在開口內。第四邊懸空時，外部完成後更難確認支承。應在遮蔽前補足該邊支承並核查黏合界面，不可用填縫外觀充當證據。",
+    "optionExplanations": [
+      "有膠不等於有背襯",
+      "正確：同時符合承托及黏合",
+      "只符合部分邊",
+      "遮蔽缺失未解決承托"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版安裝說明",
+        "url": "https://www.schluter.com/schluter-us/en_US/design-niche-installation-instructions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3498",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3498,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕承托與封接",
+    "question": "收到套件中有泡棉墊片、封接膠與框件；樣板記錄卻寫成「泡棉墊片未黏合，只有外框向龕體封縫」。按美版工序應補驗哪一組黏著界面？",
+    "options": [
+      "磁磚至成品龕內壁",
+      "外框至包材",
+      "墊片至背襯，以及外框至墊片",
+      "封接膠瓶至施工牆"
+    ],
+    "answer": 2,
+    "solution": "在標準嵌入法中，原廠分別指明泡棉墊片須黏到背襯、外框須黏到墊片。框與龕體之間的封縫是另一個後續界面，不能證明此兩組黏著已完成。查驗應在各層仍可辨識時記錄材料和連接位置。",
+    "explanation": "在標準嵌入法中，原廠分別指明泡棉墊片須黏到背襯、外框須黏到墊片。框與龕體之間的封縫是另一個後續界面，不能證明此兩組黏著已完成。查驗應在各層仍可辨識時記錄材料和連接位置。",
+    "optionExplanations": [
+      "龕內壁已是完成面",
+      "包材不屬安裝系統",
+      "正確：正確辨明兩個黏著面",
+      "膠瓶不是組裝構件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版安裝說明",
+        "url": "https://www.schluter.com/schluter-us/en_US/design-niche-installation-instructions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3499",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3499,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕承托與封接",
+    "question": "外框已壓就而膠仍在固化中，水平檢查才顯示向左偏。美版手冊允許的處理方向是？",
+    "options": [
+      "等磁磚鋪完後再用填縫圖案掩飾",
+      "僅確認牆面上下鉛垂",
+      "等膠固化後只調整龕體深度",
+      "趁固化階段再檢查水平，必要時在外框凸緣邊與防水板間加調整墊片"
+    ],
+    "answer": 3,
+    "solution": "深度設定與框件水平是兩項不同的檢查。原廠要求在黏膠固化期間核對龕體水平，並指出可在凸緣邊與防水板間施作局部調整。若只處理後續磁磚外觀，原先的偏斜不會因此改正。",
+    "explanation": "深度設定與框件水平是兩項不同的檢查。原廠要求在黏膠固化期間核對龕體水平，並指出可在凸緣邊與防水板間施作局部調整。若只處理後續磁磚外觀，原先的偏斜不會因此改正。",
+    "optionExplanations": [
+      "磁磚不能改變框件水平",
+      "牆體鉛垂不是龕體水平",
+      "深度不是偏斜修正值",
+      "正確：把握手冊所示修正時機與位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版安裝說明",
+        "url": "https://www.schluter.com/schluter-us/en_US/design-niche-installation-instructions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3500",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3500,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕承托與封接",
+    "question": "驗收時外框與龕體的直線縫已封，但轉角的小退刀缺口仍看得見。依美版手冊應如何辦理？",
+    "options": [
+      "退回補驗，轉角的釋放切口也須填滿覆蓋",
+      "直段完整即視為連續",
+      "改以框同色影像存檔即可",
+      "把轉角缺口留作排水孔"
+    ],
+    "answer": 0,
+    "solution": "連續封接不僅是沿直邊看到一條膠線，轉角的釋放切口也屬框與龕體界面的一部分。原廠特別要求把這些切口填滿並覆蓋，因此直線段即使沒有破口，仍應把轉角列入遮蔽前檢查。",
+    "explanation": "連續封接不僅是沿直邊看到一條膠線，轉角的釋放切口也屬框與龕體界面的一部分。原廠特別要求把這些切口填滿並覆蓋，因此直線段即使沒有破口，仍應把轉角列入遮蔽前檢查。",
+    "optionExplanations": [
+      "正確：符合角部專項要求",
+      "漏檢角部",
+      "照片的色彩不證明封接",
+      "缺口不是排水孔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版安裝說明",
+        "url": "https://www.schluter.com/schluter-us/en_US/design-niche-installation-instructions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3501",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3501,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕承托與封接",
+    "question": "外框已就位，下一步為框與龕體封接；待黏金屬表面能看到安裝手套留下的油膜。最合理的查驗要求？",
+    "options": [
+      "把封接劑厚度增倍",
+      "先清除油脂及其他污染，再檢查封接表面",
+      "只清潔龕內背壁",
+      "待貼磚後用水沖縫"
+    ],
+    "answer": 1,
+    "solution": "原廠將乾淨且無油脂的待封接表面列作施工前提。增加封接材料不會移除隔在界面中的油膜；施工後也很難看到被覆蓋的表面。應先處理待封接的實際金屬界面，再依核定用材封妥。",
+    "explanation": "原廠將乾淨且無油脂的待封接表面列作施工前提。增加封接材料不會移除隔在界面中的油膜；施工後也很難看到被覆蓋的表面。應先處理待封接的實際金屬界面，再依核定用材封妥。",
+    "optionExplanations": [
+      "材料增量不等於清潔",
+      "正確：符合界面清潔條件",
+      "不是要封接的金屬部位",
+      "太晚且不能證明界面潔淨"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版安裝說明",
+        "url": "https://www.schluter.com/schluter-us/en_US/design-niche-installation-instructions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3502",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3502,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕安裝界面",
+    "question": "美版大尺寸磁磚樣板設計採「外框直接黏在防水板表面」的原廠替代法。開始前最應先確認哪個採用前提？",
+    "options": [
+      "只要甲方喜歡金屬色就能採",
+      "磁磚越小越可無條件採",
+      "外框凸緣新增的厚度不妨礙預定完成面",
+      "外框周邊完全不用黏合"
+    ],
+    "answer": 2,
+    "solution": "美版原廠允許在凸緣厚度增加不成問題時改用表面黏貼做法。能否採用取決於這一層是否干擾安裝面與預定完成面，而非磁磚色彩喜好。改法仍需遵守其餘安裝要求及每側承托與黏合。",
+    "explanation": "美版原廠允許在凸緣厚度增加不成問題時改用表面黏貼做法。能否採用取決於這一層是否干擾安裝面與預定完成面，而非磁磚色彩喜好。改法仍需遵守其餘安裝要求及每側承托與黏合。",
+    "optionExplanations": [
+      "顏色不判斷厚度干涉",
+      "小片並非原廠無條件適用項",
+      "正確：精確指出採用前提",
+      "四邊黏合仍需要"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜美版外框直接黏貼於牆面的替代法",
+        "url": "https://www.schluter.com/schluter-us/en_US/faq-install-design-niche-directly-wall-surface"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3503",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3503,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕安裝界面",
+    "question": "在美版原廠表面黏貼替代法已獲核准，如何調整開孔與外框相對關係？",
+    "options": [
+      "把開孔擴大，讓凸緣完全掉入孔中",
+      "沿用內開口尺寸且讓框不接觸板",
+      "先固定龕體而省略外框",
+      "保留較小開孔，使外框能黏在板面，所有側邊仍須有支承"
+    ],
+    "answer": 3,
+    "solution": "替代法與標準嵌入法的差別在於凸緣放在板面上，因此開孔可較小，讓框與板面有實際接合區。不得因施工位置改變而忽略框件每一側的支承及黏合，亦不能視作容許任意縮孔。",
+    "explanation": "替代法與標準嵌入法的差別在於凸緣放在板面上，因此開孔可較小，讓框與板面有實際接合區。不得因施工位置改變而忽略框件每一側的支承及黏合，亦不能視作容許任意縮孔。",
+    "optionExplanations": [
+      "會喪失板面搭接",
+      "框無接觸違反作法",
+      "外框仍是系統構件",
+      "正確：正確包含開孔與支承"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜美版外框直接黏貼於牆面的替代法",
+        "url": "https://www.schluter.com/schluter-us/en_US/faq-install-design-niche-directly-wall-surface"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3504",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3504,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕安裝界面",
+    "question": "核對英版樣板時，外框上口既有標高為 1,527 mm；尺寸圖外廓高 377 mm。若使用同一方形型號、無旋轉，外框下口標高應記多少？",
+    "options": [
+      "1,150 mm",
+      "1,229 mm",
+      "1,904 mm",
+      "1,338.5 mm"
+    ],
+    "answer": 0,
+    "solution": "查框件實際占用高度必須採外廓尺寸，不可拿內部收納淨口替代。由外框上口向下扣除三百七十七毫米，得到下口一千一百五十毫米。題目要求的是外框外緣，而不是內開口底面。",
+    "explanation": "查框件實際占用高度必須採外廓尺寸，不可拿內部收納淨口替代。由外框上口向下扣除三百七十七毫米，得到下口一千一百五十毫米。題目要求的是外框外緣，而不是內開口底面。",
+    "optionExplanations": [
+      "正確：採外廓高度且方向正確",
+      "誤用內開口高度",
+      "向上加，方向不符",
+      "誤扣半片尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter｜DESIGN-NICHE 英版尺寸圖",
+        "url": "https://eu.schluter.com/statics/www_schlueter_gb_2x/downloads/cumulus/559060_schlueter_lepo_DESIGN_NICHE_GB.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3505",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3505,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕安裝界面",
+    "question": "美版現場防水膜有孔，量得離壁龕開口邊 35 mm。依原廠修補提示，何者應列入覆核？",
+    "options": [
+      "孔離框二十毫米以外可忽略",
+      "修補要延伸到壁龕開口，並向其他方向覆蓋規定的 50 mm",
+      "僅在預定磁磚背面做記號",
+      "直接以外框可見色差作為修補標準"
+    ],
+    "answer": 1,
+    "solution": "這個孔位距開口三十五毫米，落在原廠所列的五十毫米近孔區內，因此須納入修補。原廠另指示補片延續至壁龕開口並在其他方向覆蓋規定距離，不能只看孔是否被金屬外框遮住。",
+    "explanation": "這個孔位距開口三十五毫米，落在原廠所列的五十毫米近孔區內，因此須納入修補。原廠另指示補片延續至壁龕開口並在其他方向覆蓋規定距離，不能只看孔是否被金屬外框遮住。",
+    "optionExplanations": [
+      "錯用了未規定的門檻",
+      "正確：符合近孔及補片範圍要求",
+      "標記不會恢復防水層",
+      "顏色不代表覆蓋範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版安裝說明",
+        "url": "https://www.schluter.com/schluter-us/en_US/design-niche-installation-instructions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3506",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3506,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕安裝界面",
+    "question": "美版壁龕防水套件中的預製 KERDI-BAND 框，樣板照片顯示只貼在上邊。何者最符合原廠貼磚前要求？",
+    "options": [
+      "上邊貼過即可",
+      "以成品框顏色判定覆蓋範圍",
+      "把預製防水框置入指定薄貼砂漿，確認壁龕周圍皆納入",
+      "完全不需薄貼砂漿"
+    ],
+    "answer": 2,
+    "solution": "這個預製防水框用於將龕口周圍納入指定牆面防水做法。原廠流程是於周邊施作指定薄貼砂漿後嵌入防水框，再鋪貼周圍磁磚。若相片只有上邊做了，不能用磁磚後來可能遮住來證明其餘邊已完成。",
+    "explanation": "這個預製防水框用於將龕口周圍納入指定牆面防水做法。原廠流程是於周邊施作指定薄貼砂漿後嵌入防水框，再鋪貼周圍磁磚。若相片只有上邊做了，不能用磁磚後來可能遮住來證明其餘邊已完成。",
+    "optionExplanations": [
+      "漏掉其餘各邊",
+      "框色不能證明防水",
+      "正確：符合周邊嵌入及先後順序",
+      "與指定工序不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版安裝說明",
+        "url": "https://www.schluter.com/schluter-us/en_US/design-niche-installation-instructions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3507",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3507,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕安裝界面",
+    "question": "龕體是粉體塗裝成品；承包商照一般磁磚龕作法另提龕內貼磚，會改變內淨尺寸。依原廠產品定位如何審？",
+    "options": [
+      "認定所有壁龕都必須貼內磚",
+      "只因嚴選色卡就准更動",
+      "把套裝外框移除以騰出空間",
+      "龕內原是免貼磚成品面，先依原核可外觀核對，不擅自加貼"
+    ],
+    "answer": 3,
+    "solution": "傳統待貼磚龕體和這款原廠成品不是同一種構造。原廠把龕體本身定位為粉體塗裝完成面，不需要在龕內另加磁磚。若提議額外貼面，可能改變使用淨空及原核定外觀，應先依採購規格及做法審查。",
+    "explanation": "傳統待貼磚龕體和這款原廠成品不是同一種構造。原廠把龕體本身定位為粉體塗裝完成面，不需要在龕內另加磁磚。若提議額外貼面，可能改變使用淨空及原核定外觀，應先依採購規格及做法審查。",
+    "optionExplanations": [
+      "把不同產品作法混用",
+      "色卡不能授權變更",
+      "外框是完整構造的一部分",
+      "正確：依該產品完成面定位查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版產品資料與原廠問答",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Accessories/Niches/Schluter-DESIGN-NICHE/p/DESIGN-NICHE"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3508",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3508,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕安裝界面",
+    "question": "套件開箱時共有一具龕體、一套外框、四個可調螺帽、四片泡棉墊片和一管封接膠，唯未見防水框。按美版原廠包裝清單如何判定？",
+    "options": [
+      "少預製 KERDI-BAND 防水框，安裝前補點收",
+      "全套已齊備",
+      "缺另一個龕體",
+      "缺第二管封接膠"
+    ],
+    "answer": 0,
+    "solution": "美版包裝已把固定和牆面防水銜接用品分別列入清單。其中預製防水框是另外的項目，不能由一管封膠或可調外框替代。點收時應開列缺件並補齊，以免施工到貼磚前才發現無法依指定體系連接。",
+    "explanation": "美版包裝已把固定和牆面防水銜接用品分別列入清單。其中預製防水框是另外的項目，不能由一管封膠或可調外框替代。點收時應開列缺件並補齊，以免施工到貼磚前才發現無法依指定體系連接。",
+    "optionExplanations": [
+      "正確：正確辨認漏掉件",
+      "清單未滿足",
+      "原廠不配第二具龕體",
+      "原廠列一管即可"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜美版套件內容",
+        "url": "https://www.schluter.com/schluter-us/en_US/faq-what-included-in-design-niche-kit"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3509",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3509,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕完工品管",
+    "question": "浴室樣板使用指定款成品龕，驗收後要把保養交給使用單位。哪一份清潔說明與原廠產品維護方向一致？",
+    "options": [
+      "定期用研磨粉重整塗層",
+      "避免用磨料清潔劑處理敏感完成面，並依原廠限制選用清潔品",
+      "用金屬刷清潔外框，每週一次",
+      "任何可清洗磁磚的藥劑均可一體使用"
+    ],
+    "answer": 1,
+    "solution": "龕體的粉體塗裝與外框並非旁側磁磚表面，不能直接把一般磁磚用品視為等效。原廠維護資料提醒避免在敏感表面使用具磨蝕性的清潔品，清潔成分亦有指定限制。移交資料應保留產品別與對應限制。",
+    "explanation": "龕體的粉體塗裝與外框並非旁側磁磚表面，不能直接把一般磁磚用品視為等效。原廠維護資料提醒避免在敏感表面使用具磨蝕性的清潔品，清潔成分亦有指定限制。移交資料應保留產品別與對應限制。",
+    "optionExplanations": [
+      "與避免磨蝕相違",
+      "正確：確實反映保養條件",
+      "金屬刷可能破壞完成面",
+      "兩種表材不能混同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版保養說明",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Accessories/Niches/Schluter-DESIGN-NICHE/p/DESIGN-NICHE"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3510",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3510,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕完工品管",
+    "question": "查核凸邊式樣板，壁龕口距防水板基面 24 mm，磁磚加黏著層到完成面為 14 mm。以完成面為零，壁龕口相對關係是什麼？",
+    "options": [
+      "突出 24 mm",
+      "凹入 10 mm",
+      "突出 10 mm",
+      "與完成面齊平"
+    ],
+    "answer": 2,
+    "solution": "突出深度不應直接讀龕口相對裸板的距離，而要由完成牆面起算。兩個量都使用同一個防水板基準，故用二十四扣十四，得外凸十毫米。結果既不同於二十四毫米，也不是向內凹陷。",
+    "explanation": "突出深度不應直接讀龕口相對裸板的距離，而要由完成牆面起算。兩個量都使用同一個防水板基準，故用二十四扣十四，得外凸十毫米。結果既不同於二十四毫米，也不是向內凹陷。",
+    "optionExplanations": [
+      "誤用未完成面作起點",
+      "差額對但方向錯",
+      "正確：相減與方向都正確",
+      "兩點基準高度不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版安裝說明",
+        "url": "https://www.schluter.com/schluter-us/en_US/design-niche-installation-instructions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3511",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3511,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕完工品管",
+    "question": "專案同一面牆有三種厚度的磁磚，其中一種才會直接貼到壁龕旁。安裝前以英版原廠示意組成深度樣板時，應採哪一組資料？",
+    "options": [
+      "平均三種厚度，不需實物",
+      "只取最薄裝修區的面材",
+      "用空的磁磚紙盒量深度",
+      "使用龕口相鄰的實際磁磚，連同模擬黏著層厚度試配"
+    ],
+    "answer": 3,
+    "solution": "英版示意以實際要使用的磁磚及代表黏著層的試片作為深度設定參考。別處磁磚厚度不代表龕口旁的完成面，即使三種厚度平均值看似接近，也無法核對實際齊平或預定凸出效果。",
+    "explanation": "英版示意以實際要使用的磁磚及代表黏著層的試片作為深度設定參考。別處磁磚厚度不代表龕口旁的完成面，即使三種厚度平均值看似接近，也無法核對實際齊平或預定凸出效果。",
+    "optionExplanations": [
+      "平均不是安裝局部實況",
+      "最薄板可能用在別處",
+      "外箱厚度不代表完成面",
+      "正確：使用鄰接實材和黏著層樣厚"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter｜DESIGN-NICHE 英版產品與安裝說明",
+        "url": "https://eu.schluter.com/en-GB/shelves-223/e/36176/design-niche"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3512",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3512,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕完工品管",
+    "question": "龕體深度已對到相鄰完成樣片，但運送到牆邊時框件能與龕體前後相滑。依美版步驟，哪一點應補查？",
+    "options": [
+      "確認手動鎖妥滾花調節螺帽，以維持所選深度",
+      "已對深度不必保留調節件",
+      "用防水框代替深度鎖定",
+      "靠外露可見面膠帶固定前後位置"
+    ],
+    "answer": 0,
+    "solution": "確認深度讀值與保住設定是兩個不同階段。原廠指示以手鎖緊框上的滾花螺帽，使龕體維持選定深度；若試配後仍前後滑動，就要補查鎖定位而不是用遮蔽材料或牆用防水層抵住。",
+    "explanation": "確認深度讀值與保住設定是兩個不同階段。原廠指示以手鎖緊框上的滾花螺帽，使龕體維持選定深度；若試配後仍前後滑動，就要補查鎖定位而不是用遮蔽材料或牆用防水層抵住。",
+    "optionExplanations": [
+      "正確：對應深度鎖定元件",
+      "會使既有設定難以保持",
+      "防水框功能不同",
+      "表面膠帶不是調節鎖定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版安裝說明",
+        "url": "https://www.schluter.com/schluter-us/en_US/design-niche-installation-instructions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3513",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3513,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕完工品管",
+    "question": "濕區壁龕的框與龕體之間已依原廠做完封接。後來才發現原施工基準有誤，工班打算直接鬆開調節件改深度。哪一判斷符合美版原廠問答？",
+    "options": [
+      "不直接調整已封接的龕體，先確認修正及重做密封方案",
+      "任何時刻皆能無影響地調整",
+      "覆上磁磚後再推到定位",
+      "只要封接膠顏色相合就可調"
+    ],
+    "answer": 0,
+    "solution": "深度調節功能是安裝設定的一部分，不能由此推論成品封接之後仍能任意移動。原廠提醒移動已用封接膠結合的框與龕體可能影響既有密封，因此應暫停並確認修正方案，而非移位後照常遮蔽。",
+    "explanation": "深度調節功能是安裝設定的一部分，不能由此推論成品封接之後仍能任意移動。原廠提醒移動已用封接膠結合的框與龕體可能影響既有密封，因此應暫停並確認修正方案，而非移位後照常遮蔽。",
+    "optionExplanations": [
+      "正確：保留界面完整性檢查",
+      "忽略膠縫已施作",
+      "遮蔽後更難處理密封",
+      "顏色不是完整性條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版產品資料與原廠問答",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Accessories/Niches/Schluter-DESIGN-NICHE/p/DESIGN-NICHE"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3514",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3514,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕完工品管",
+    "question": "長方形 DESIGN-NICHE 的送審樣板採直式，但現場經設計確認改成橫式收納。檢查人如何理解原廠產品可用性？",
+    "options": [
+      "該款一律只能直裝",
+      "產品允許直式或橫式，仍需按核定方向重新查開口和支承",
+      "只要框顏色未變就不必看尺寸",
+      "旋轉方向後可省略一邊的承托"
+    ],
+    "answer": 1,
+    "solution": "美版資料允許龕體直式或橫式安裝，方向本身不構成禁止。但改向會把不同邊長放到不同方向，應按核定方向重新檢查開口尺寸、背襯及完成面效果。原有各側支承與施工條件不因方向改變而免除。",
+    "explanation": "美版資料允許龕體直式或橫式安裝，方向本身不構成禁止。但改向會把不同邊長放到不同方向，應按核定方向重新檢查開口尺寸、背襯及完成面效果。原有各側支承與施工條件不因方向改變而免除。",
+    "optionExplanations": [
+      "原廠不限制只能直式",
+      "正確：辨明允許方向及改向後的檢查",
+      "框色不能確認改向幾何",
+      "改向仍須符合支承要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版產品資料與原廠問答",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Accessories/Niches/Schluter-DESIGN-NICHE/p/DESIGN-NICHE"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3515",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3515,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製鋁壁龕完工品管",
+    "question": "美版手冊提到木質背襯可在安裝防水板之前或之後增設。案場先裝板但尚未封閉開口，何者是合理的停檢點？",
+    "options": [
+      "只看作業日期判定不合格",
+      "先貼磚，不必查看背襯",
+      "同一面牆一律拆除防水板",
+      "趁能查驗時，確認所有邊的背襯與框件適配，再准進下一步"
+    ],
+    "answer": 3,
+    "solution": "原廠容許背襯在防水板前後設置，先後次序不是此案例唯一驗收依據。重要的是在仍可查看時確認框件每側確有指定背襯支承且可黏接，並保留檢核紀錄，不能用安裝日期替代實際構造查驗。",
+    "explanation": "原廠容許背襯在防水板前後設置，先後次序不是此案例唯一驗收依據。重要的是在仍可查看時確認框件每側確有指定背襯支承且可黏接，並保留檢核紀錄，不能用安裝日期替代實際構造查驗。",
+    "optionExplanations": [
+      "日期本身不證明偏差",
+      "貼完會遮蔽檢查面",
+      "先裝板不必一律拆除",
+      "正確：檢查真實四側構造與適配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DESIGN-NICHE 美版安裝說明",
+        "url": "https://www.schluter.com/schluter-us/en_US/design-niche-installation-instructions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2736",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2736,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "轉速換算",
+    "question": "送水泵原曲線上一點為 40 L/s、25 m、16 kW。保持葉輪直徑，取轉速比 0.8、相似點效率相同。換算後的對應點為何？",
+    "options": [
+      "32 L/s、20 m、12.8 kW",
+      "32 L/s、16 m、8.19 kW",
+      "25.6 L/s、16 m、10.24 kW",
+      "40 L/s、16 m、8.19 kW"
+    ],
+    "answer": 1,
+    "solution": "同一葉輪的對應點，流量是原值的零點八，揚程乘零點六四，泵軸功率乘零點五一二，因此換得三十二公升每秒、十六公尺及約八點一九千瓦。此為泵曲線移到另一速度的對應點，不是忽略系統即可確定的實際操作點。",
+    "explanation": "同一葉輪的對應點，流量是原值的零點八，揚程乘零點六四，泵軸功率乘零點五一二，因此換得三十二公升每秒、十六公尺及約八點一九千瓦。此為泵曲線移到另一速度的對應點，不是忽略系統即可確定的實際操作點。",
+    "optionExplanations": [
+      "把三個量都作線性縮放",
+      "正確：依一次、平方與立方依序換算",
+      "流量不取平方，功率不能取平方",
+      "對應點的流量也會改變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hydraulic Institute｜Pump Curves：速度相似規則與運轉區間",
+        "url": "https://datatool.pumps.org/pump-fundamentals/pump-curves"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2737",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2737,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "曲線查表",
+    "question": "想用原轉速曲線估讀「降速至 90% 時，在 27 L/s 會產生多少揚程」。採標準速度相似近似且葉輪不變。先查原曲線哪筆資料？",
+    "options": [
+      "查 24.3 L/s 的揚程再直接採用",
+      "查 27 L/s，再乘 0.9",
+      "查 33.3 L/s，再乘 0.9",
+      "查 30 L/s，再乘 0.81"
+    ],
+    "answer": 3,
+    "solution": "目標二十七是較低轉速曲線的橫座標，回找原曲線必須先除以零點九，找到原始流量三十。原始點的揚程再乘新舊速度比的平方零點八一；不能直接從同一橫座標讀取並縮放，除非實際曲線恰好有特殊形狀。",
+    "explanation": "目標二十七是較低轉速曲線的橫座標，回找原曲線必須先除以零點九，找到原始流量三十。原始點的揚程再乘新舊速度比的平方零點八一；不能直接從同一橫座標讀取並縮放，除非實際曲線恰好有特殊形狀。",
+    "optionExplanations": [
+      "把回查方向弄反",
+      "未換算對應流量且揚程非一次",
+      "除錯比例且揚程非一次",
+      "正確：流量回查與揚程縮放均正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hydraulic Institute｜Pump Curves：速度相似規則與運轉區間",
+        "url": "https://datatool.pumps.org/pump-fundamentals/pump-curves"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2738",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2738,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "無因次",
+    "question": "以相同泵、相同水、固定葉輪直徑比較兩個轉速的對應流量點。採相似規律，三組「量除以轉速的冪次」何者可在這兩點維持相同？",
+    "options": [
+      "流量除以轉速、揚程除以轉速平方、軸功率除以轉速立方",
+      "全部都只除以轉速",
+      "流量除以平方、揚程除以立方、軸功率除以一次方",
+      "流量不除、揚程除以一次、軸功率除以平方"
+    ],
+    "answer": 0,
+    "solution": "流量、揚程及軸功率分別按速度比例的一次、二次及三次變化。在題定效率近似相同的對應點下，同一物理量除以對應的轉速冪次得到的量不變。這是固定泵型與固定直徑的相似關係，不代表任意兩個實際流量點都相同。",
+    "explanation": "流量、揚程及軸功率分別按速度比例的一次、二次及三次變化。在題定效率近似相同的對應點下，同一物理量除以對應的轉速冪次得到的量不變。這是固定泵型與固定直徑的相似關係，不代表任意兩個實際流量點都相同。",
+    "optionExplanations": [
+      "正確：三項正確配對",
+      "忽略較高的冪次",
+      "三項冪次被錯置",
+      "揚程及功率各少一個冪次"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hydraulic Institute｜Pump Curves：速度相似規則與運轉區間",
+        "url": "https://datatool.pumps.org/pump-fundamentals/pump-curves"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2739",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2739,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "操作點",
+    "question": "試運轉留下藍線為泵在某一轉速可供的揚程，黑線為管網在各流量所需的揚程。兩條線各自都已校核；不考慮控制器額外限流，泵會在何處穩定運轉？",
+    "options": [
+      "任一筆泵曲線上揚程最大的點",
+      "管網曲線最右方",
+      "兩條線在可穩定區間的交點",
+      "泵的最高效率流量，不必看管網"
+    ],
+    "answer": 2,
+    "solution": "對同一通過泵與管網的流量，泵實際提供的揚程須能補償管網所需揚程，兩曲線相交才符合這項平衡。最高效率點是個別泵的性能指標；若與交點不重合，現場也不會只為效率而自行跑向那個流量。",
+    "explanation": "對同一通過泵與管網的流量，泵實際提供的揚程須能補償管網所需揚程，兩曲線相交才符合這項平衡。最高效率點是個別泵的性能指標；若與交點不重合，現場也不會只為效率而自行跑向那個流量。",
+    "optionExplanations": [
+      "只看泵無法確定流量",
+      "曲線的端點未必有足夠泵揚程",
+      "正確：同時符合泵供應及系統需求",
+      "效率峰值不自動決定操作點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hydraulic Institute｜Pump System Operating Point：系統曲線及操作點",
+        "url": "https://datatool.pumps.org/pump-fundamentals/combined"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2740",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2740,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "平方管網",
+    "question": "一個試驗回路在兩個速度下都維持 H系統＝KQ²，K 不變、無固定水頭。相似近似成立且只有一個穩定交點；速度比 0.85 時，原操作點要如何換算？",
+    "options": [
+      "新流量比 0.7225，揚程比 0.85",
+      "新流量比 0.85，揚程比 0.7225",
+      "兩個量都乘 0.85",
+      "流量不變，只有揚程降為 0.7225"
+    ],
+    "answer": 1,
+    "solution": "把舊交點同時依流量一次方與揚程平方縮放，新點除了落在新泵曲線，也滿足同一條純平方管網曲線。這個結論需要固定阻力係數與沒有固定水頭，不可當成任何變速泵都能直接依轉速比算出實際流量。",
+    "explanation": "把舊交點同時依流量一次方與揚程平方縮放，新點除了落在新泵曲線，也滿足同一條純平方管網曲線。這個結論需要固定阻力係數與沒有固定水頭，不可當成任何變速泵都能直接依轉速比算出實際流量。",
+    "optionExplanations": [
+      "交換了流量及揚程的冪次",
+      "正確：新點同時符合兩條曲線",
+      "管網揚程不能只乘一次",
+      "在題定平方管網流量也下降"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hydraulic Institute｜Pump System Operating Point：系統曲線及操作點",
+        "url": "https://datatool.pumps.org/pump-fundamentals/combined"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2741",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2741,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "系統阻力",
+    "question": "同一台冷水泵維持轉速，試驗在尚有穩定流量的區間把下游手動調節閥關小一點。以泵揚程曲線在該區隨流量下降而上升、系統其他不變為前提，哪項符合現象？",
+    "options": [
+      "系統阻力曲線變陡，交點朝較低流量移動",
+      "泵本體的轉速曲線整條移高",
+      "泵最高效率流量必因這只閥增加",
+      "原交點因轉速相同而不變"
+    ],
+    "answer": 0,
+    "solution": "調節閥在給定流量下具有較大的損失，所以系統所需揚程曲線升高，並不改變固定轉速的泵曲線。對題定向下斜的泵性能曲線而言，新交點在更小流量，不能把流量變小誤判為馬達轉速下降。",
+    "explanation": "調節閥在給定流量下具有較大的損失，所以系統所需揚程曲線升高，並不改變固定轉速的泵曲線。對題定向下斜的泵性能曲線而言，新交點在更小流量，不能把流量變小誤判為馬達轉速下降。",
+    "optionExplanations": [
+      "正確：閥改變系統損失而使流量下降",
+      "泵轉速及本體未變",
+      "泵的效率曲線不由外部閥門改寫",
+      "交點可以在同一泵曲線上移動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hydraulic Institute｜Pump System Operating Point：系統曲線及操作點",
+        "url": "https://datatool.pumps.org/pump-fundamentals/combined"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2742",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2742,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "有固定水頭",
+    "question": "兩個水箱間的試驗用泵，目標管網的固定水頭 10 m；降速後的資料顯示泵關閉揚程只有 9 m，泵曲線隨正向流量遞減，不考慮虹吸。哪項合理？",
+    "options": [
+      "正向流量一定剛好為原來九成",
+      "不論流量多少都還有正揚程裕度",
+      "只要縮小管阻即可送出正向流量",
+      "此轉速沒有能克服固定水頭的正向交點"
+    ],
+    "answer": 3,
+    "solution": "即使先把流量降至零，泵在題定曲線上可達的最大揚程也只有九公尺，仍比固定水頭少一公尺。任何正向流量還會增加管網損失，又使泵可提供揚程下降，故不能單靠減少管路摩擦恢復這個轉速的正向輸送。",
+    "explanation": "即使先把流量降至零，泵在題定曲線上可達的最大揚程也只有九公尺，仍比固定水頭少一公尺。任何正向流量還會增加管網損失，又使泵可提供揚程下降，故不能單靠減少管路摩擦恢復這個轉速的正向輸送。",
+    "optionExplanations": [
+      "不能用比例替代交點核對",
+      "關閉揚程已不足",
+      "最小系統揚程仍為十公尺",
+      "正確：零流量已無足夠水頭"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hydraulic Institute｜Pump System Operating Point：系統曲線及操作點",
+        "url": "https://datatool.pumps.org/pump-fundamentals/combined"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2743",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2743,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "功率邊界",
+    "question": "廠商以泵輸入軸功率曲線估算節能，預測降速後軸功率減少。業主要求以配電表核對整組設備，還應納入什麼？",
+    "options": [
+      "只補以每日用水總量換算",
+      "只包含馬達銘牌最大轉速",
+      "馬達與變頻器各操作點的效率以及運轉時間",
+      "只把功率乘管徑"
+    ],
+    "answer": 2,
+    "solution": "泵曲線的軸功率是在泵軸端所需的機械功率，配電端供應還要經馬達及變頻器轉換。實際耗電量須考慮這些設備隨負載可能不同的效率，並以各段時間累計，不能把軸端功率比直接等同用電量比。",
+    "explanation": "泵曲線的軸功率是在泵軸端所需的機械功率，配電端供應還要經馬達及變頻器轉換。實際耗電量須考慮這些設備隨負載可能不同的效率，並以各段時間累計，不能把軸端功率比直接等同用電量比。",
+    "optionExplanations": [
+      "水量不能單獨決定輸入電能",
+      "銘牌速度不是負載效率",
+      "正確：對齊機械端與電氣端邊界",
+      "乘管徑沒有這個物理意義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. Department of Energy｜Improving Pumping System Performance, second edition：控制方法及用能評估",
+        "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2744",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2744,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "逆算轉速",
+    "question": "相似點軸功率要降為原值的 0.512，且題定效率不變。同一葉輪的離心泵理想速度比應取多少？",
+    "options": [
+      "0.512",
+      "0.640",
+      "0.800",
+      "0.906"
+    ],
+    "answer": 2,
+    "solution": "題給的是軸功率比，不是速度比。把零點五一二取三次方根得到零點八，因為零點八連乘三次剛好是零點五一二。這個答案成立於相似操作點及效率相近，並未包含控制端或馬達額外損失。",
+    "explanation": "題給的是軸功率比，不是速度比。把零點五一二取三次方根得到零點八，因為零點八連乘三次剛好是零點五一二。這個答案成立於相似操作點及效率相近，並未包含控制端或馬達額外損失。",
+    "optionExplanations": [
+      "把功率比直接套為速度比",
+      "零點六四是零點八的平方",
+      "正確：三次方根為零點八",
+      "反求相似速度的冪次不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hydraulic Institute｜Pump Curves：速度相似規則與運轉區間",
+        "url": "https://datatool.pumps.org/pump-fundamentals/pump-curves"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2745",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2745,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "反推壓差",
+    "question": "同一固定直徑泵的兩個相似點流量比為新對舊 0.75。題設液體密度相同，進出口速度與高程修正已納入總壓升。新舊總壓升比是多少？",
+    "options": [
+      "約 0.422",
+      "0.5625",
+      "0.750",
+      "1.333"
+    ],
+    "answer": 1,
+    "solution": "同一葉輪的對應流量比等於轉速比，因此較低轉速為原值的四分之三。總揚程按速度比平方縮放，得到零點五六二五；密度相同時總壓升與總揚程相對應，兩者的新舊比值一致。",
+    "explanation": "同一葉輪的對應流量比等於轉速比，因此較低轉速為原值的四分之三。總揚程按速度比平方縮放，得到零點五六二五；密度相同時總壓升與總揚程相對應，兩者的新舊比值一致。",
+    "optionExplanations": [
+      "用了軸功率的三次方",
+      "正確：等於速度比的平方",
+      "誤把揚程套用線性比例",
+      "用了反向的一次比值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hydraulic Institute｜Pump Curves：速度相似規則與運轉區間",
+        "url": "https://datatool.pumps.org/pump-fundamentals/pump-curves"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2746",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2746,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "預測範圍",
+    "question": "維護報表從常用轉速的兩點推到很低轉速，估值顯示足夠水量。若要確認是否仍在允許運轉範圍，下一步是什麼？",
+    "options": [
+      "核對廠商相應轉速曲線、允許區及現場交點",
+      "只要流量估值大於零就辦理驗收",
+      "不核對曲線，直接依泵體外觀判斷",
+      "用高轉速銘牌流量作低轉速允許範圍"
+    ],
+    "answer": 0,
+    "solution": "相似規律提供初步換算，但低速時，泵的效率、冷卻條件及實際操作區未必與原點相似。應檢查製造商對這個速度的性能與允許運轉資料，再用管網交點做比對，不能由估得流量為正就斷定合適。",
+    "explanation": "相似規律提供初步換算，但低速時，泵的效率、冷卻條件及實際操作區未必與原點相似。應檢查製造商對這個速度的性能與允許運轉資料，再用管網交點做比對，不能由估得流量為正就斷定合適。",
+    "optionExplanations": [
+      "正確：把估值和設備實際允許範圍分開",
+      "正流量不保證安全穩定",
+      "外觀不能提供性能限制",
+      "銘牌條件與低速條件不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hydraulic Institute｜Pump Curves：速度相似規則與運轉區間",
+        "url": "https://datatool.pumps.org/pump-fundamentals/pump-curves"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2747",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2747,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "削峰與用電",
+    "question": "電表在原工況讀 10 kW、連續使用 6 小時。日間調度後同樣一日只用新工況 7.5 kW，卻需跑 8 小時。其餘設備和待機忽略，只比該泵一日用電，何者正確？",
+    "options": [
+      "少 25%",
+      "多 15 kWh",
+      "少 2.5 kWh",
+      "仍是 60 kWh"
+    ],
+    "answer": 3,
+    "solution": "設備的新瞬時電功率雖較低，時間從六小時增加到八小時。原用電量是十乘六，調整後是七點五乘八，兩者均為六十度。比較電費若另有需量費率則是另一問題，本題只比較日電能。",
+    "explanation": "設備的新瞬時電功率雖較低，時間從六小時增加到八小時。原用電量是十乘六，調整後是七點五乘八，兩者均為六十度。比較電費若另有需量費率則是另一問題，本題只比較日電能。",
+    "optionExplanations": [
+      "是瞬時功率的降幅，非日電量",
+      "兩個乘積相等",
+      "把千瓦差誤當成電能差",
+      "正確：各自乘上運轉時間可得同值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. Department of Energy｜Improving Pumping System Performance, second edition：控制方法及用能評估",
+        "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2748",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2748,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "兩種控制",
+    "question": "同一離心泵要比較調節閥節流與變速兩法，且兩次試驗都維持同一服務流量。怎樣安排比較才足夠判斷配電端哪次更省電？",
+    "options": [
+      "只量出口壓力，數字小即全案節能",
+      "量測兩工況同流量時的電輸入，並記有效運轉時間",
+      "只數管路彎頭",
+      "只查原泵最高效率而不量實際工況"
+    ],
+    "answer": 1,
+    "solution": "節流主要讓管網多出損失，變速改變泵能提供的性能曲線，但兩法電端輸入仍取決於操作點和轉換效率。維持同一服務流量，量兩組真實配電功率及使用時數，才可在相同服務基準上比較用電。",
+    "explanation": "節流主要讓管網多出損失，變速改變泵能提供的性能曲線，但兩法電端輸入仍取決於操作點和轉換效率。維持同一服務流量，量兩組真實配電功率及使用時數，才可在相同服務基準上比較用電。",
+    "optionExplanations": [
+      "泵差壓與整組電能不是同一件事",
+      "正確：兼顧服務條件和電能邊界",
+      "彎頭數不能推出兩種控制的實耗",
+      "峰值效率非兩次實際工況"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. Department of Energy｜Improving Pumping System Performance, second edition：控制方法及用能評估",
+        "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2749",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2749,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "工作點反算",
+    "question": "原定速曲線題設為 H＝36−Q²，速度比降為 2/3；系統仍為 H＝Q²。Q 以 L/s、H 以 m 計，採理想轉速相似曲線。新交點流量約為多少？",
+    "options": [
+      "2.00 L/s",
+      "2.31 L/s",
+      "2.83 L/s",
+      "4.24 L/s"
+    ],
+    "answer": 2,
+    "solution": "轉速比設為三分之二，先將待求新流量除以此比，回到原曲線取得揚程，再乘此比平方。結果新線是十六減去流量平方，與管網的流量平方相等，所以流量平方為八，取正根約二點八三。",
+    "explanation": "轉速比設為三分之二，先將待求新流量除以此比，回到原曲線取得揚程，再乘此比平方。結果新線是十六減去流量平方，與管網的流量平方相等，所以流量平方為八，取正根約二點八三。",
+    "optionExplanations": [
+      "由錯誤的揚程倍數求得",
+      "不滿足題設兩條曲線相等",
+      "正確：等於八的正平方根",
+      "這是原速的交點流量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hydraulic Institute｜Pump System Operating Point：系統曲線及操作點",
+        "url": "https://datatool.pumps.org/pump-fundamentals/combined"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2750",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2750,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "吸入條件",
+    "question": "擬降速後現場已有足夠的出水流量及揚程，但有人說可因此免驗吸入側。哪一項可直接指出這項判斷的漏洞？",
+    "options": [
+      "仍須比對現場可用淨正吸入水頭與該操作點的需求和適當餘裕",
+      "出口揚程達標就表示入口絕對壓力必然不變",
+      "現場溫度只影響出水流量，不改變蒸氣壓",
+      "只有泵不旋轉時才可核對吸入條件"
+    ],
+    "answer": 0,
+    "solution": "同一個交點的出口需求獲得滿足，不代表入口的液體不會局部汽化。吸入側的可用水頭受入口壓力、溫度及管損影響，泵所需吸入水頭也與實際操作點相關。應依資料獨立核查可用量與需求及餘裕。",
+    "explanation": "同一個交點的出口需求獲得滿足，不代表入口的液體不會局部汽化。吸入側的可用水頭受入口壓力、溫度及管損影響，泵所需吸入水頭也與實際操作點相關。應依資料獨立核查可用量與需求及餘裕。",
+    "optionExplanations": [
+      "正確：出口性能與吸入安全須各自驗證",
+      "出口資料不能決定入口絕對壓力",
+      "液溫影響液體的蒸氣壓",
+      "運轉條件才是核對對象"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hydraulic Institute｜Pump Curves：速度相似規則與運轉區間",
+        "url": "https://datatool.pumps.org/pump-fundamentals/pump-curves"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2751",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2751,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "實際效率",
+    "question": "同一台泵在兩個理想對應點，低速和高速的速度比 0.8。題設兩點的流量、揚程仍依理想相似比，實測泵效率卻分別為低速 0.60、高速 0.75。同水密度時，實際低速與高速的軸功率比是多少？",
+    "options": [
+      "0.4096",
+      "0.480",
+      "0.512",
+      "0.640"
+    ],
+    "answer": 3,
+    "solution": "水所獲得的功率比例是流量比例乘揚程比例，等於零點五一二。泵軸端所需功率還須以該工況的泵效率去除，因此再乘高速效率除以低速效率的一點二五，得到零點六四。效率下降使節省幅度小於等效率推估。",
+    "explanation": "水所獲得的功率比例是流量比例乘揚程比例，等於零點五一二。泵軸端所需功率還須以該工況的泵效率去除，因此再乘高速效率除以低速效率的一點二五，得到零點六四。效率下降使節省幅度小於等效率推估。",
+    "optionExplanations": [
+      "效率修正方向倒置",
+      "不是水功率比再除以相應效率",
+      "只算到水功率比例",
+      "正確：同時納入水功率變化與效率差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hydraulic Institute｜Pump Curves：速度相似規則與運轉區間",
+        "url": "https://datatool.pumps.org/pump-fundamentals/pump-curves"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2752",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2752,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "選泵",
+    "question": "供應商標出泵的最高效率點，次要工況檢核發現交點落在其左側。下列哪一說法最合理？",
+    "options": [
+      "所有泵左側的任何點皆禁止",
+      "查製造商推薦及容許區域，不能只用是否在峰值作合格判斷",
+      "只要未在峰值就把壓力資料刪除",
+      "調整圖面縮尺可使其回到峰值"
+    ],
+    "answer": 1,
+    "solution": "泵可在最高效率點附近的一段範圍工作，但不是所有偏離程度都一樣合宜。應依機型製造商所載推薦與容許區域，以及運轉時間、流體和吸入等條件核查；重繪曲線並不會改變真實交點。",
+    "explanation": "泵可在最高效率點附近的一段範圍工作，但不是所有偏離程度都一樣合宜。應依機型製造商所載推薦與容許區域，以及運轉時間、流體和吸入等條件核查；重繪曲線並不會改變真實交點。",
+    "optionExplanations": [
+      "左側有可用範圍，不能一概禁止",
+      "正確：依設備運轉範圍及實際工況判斷",
+      "壓力資料仍是核對交點的必要資訊",
+      "圖面改比例不改系統性能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hydraulic Institute｜Pump Curves：速度相似規則與運轉區間",
+        "url": "https://datatool.pumps.org/pump-fundamentals/pump-curves"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2753",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2753,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "葉輪與轉速",
+    "question": "同一泵外殼，維護提案甲以變頻改轉速；乙在原轉速下改葉輪直徑。哪一項最符合使用相似規則的注意事項？",
+    "options": [
+      "乙可把任意幅度修整都當成甲的等價替代",
+      "甲必須修改泵殼才會改變曲線",
+      "要分清調速與有限葉輪變更，乙還須以製造商允許直徑和曲線核查",
+      "兩種方案採原曲線不作任何修正"
+    ],
+    "answer": 2,
+    "solution": "速度改變是在同一葉輪的幾何下調整運轉速度；同一外殼改直徑也改變了部分幾何，不能假設任意削減皆和速度變更完全等效。即使用有限幅度的相似估算，仍應對照廠商提供的直徑與性能曲線。",
+    "explanation": "速度改變是在同一葉輪的幾何下調整運轉速度；同一外殼改直徑也改變了部分幾何，不能假設任意削減皆和速度變更完全等效。即使用有限幅度的相似估算，仍應對照廠商提供的直徑與性能曲線。",
+    "optionExplanations": [
+      "無限幅的幾何變更不符合近似前提",
+      "變速本身即可改變泵性能",
+      "正確：區分兩種變動並核對實際資料",
+      "原曲線只對原有設備設定有效"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hydraulic Institute｜Pump Curves：速度相似規則與運轉區間",
+        "url": "https://datatool.pumps.org/pump-fundamentals/pump-curves"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2754",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2754,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "多工況統計",
+    "question": "一天運轉中，相同循環泵在速度比 0.5 跑 4 小時，其他 4 小時為原速。假定可在對應點、軸功率依速度比立方，配電轉換效率兩段相同且不計待機。相對於八小時都以原速，日電能比為何？",
+    "options": [
+      "56.25%",
+      "62.50%",
+      "75.00%",
+      "87.50%"
+    ],
+    "answer": 0,
+    "solution": "半速時的軸功率為原先八分之一，且題設電端轉換效率不變，所以同段的電功率也是八分之一。兩個工況各佔四小時，新舊能量比是二分之一乘八分之一加二分之一，等於百分之五十六點二五。",
+    "explanation": "半速時的軸功率為原先八分之一，且題設電端轉換效率不變，所以同段的電功率也是八分之一。兩個工況各佔四小時，新舊能量比是二分之一乘八分之一加二分之一，等於百分之五十六點二五。",
+    "optionExplanations": [
+      "正確：分別求兩運轉段的能量再相加",
+      "半速段誤用速度平方",
+      "只按線性速度平均",
+      "把半速段功率比例誤當整天節省量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. Department of Energy｜Improving Pumping System Performance, second edition：控制方法及用能評估",
+        "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2755",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2755,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "需求回核",
+    "question": "變速控制讀到命令為 70%，但實際泵速、流量及差壓都尚未量測，區域控制閥也會變動。要驗證一份宣稱可交付的冷水流量，先採何種證據？",
+    "options": [
+      "把命令百分比當成流量計讀值",
+      "把所有區域閥開度直接加總當總流量",
+      "只用額定頻率推算節能比例",
+      "記錄實際轉速與正常閥位下的流量、差壓，核對對應曲線及需求"
+    ],
+    "answer": 3,
+    "solution": "控制命令不一定等於機械實速，閥位變動也會移動系統阻力曲線。因此不能以轉速設定的一次比例直接推得此管網的實流量。同步紀錄實際狀態並對照當時需求與相應性能曲線，可查明服務是否確實交付。",
+    "explanation": "控制命令不一定等於機械實速，閥位變動也會移動系統阻力曲線。因此不能以轉速設定的一次比例直接推得此管網的實流量。同步紀錄實際狀態並對照當時需求與相應性能曲線，可查明服務是否確實交付。",
+    "optionExplanations": [
+      "設定值不是現場的水量測定",
+      "各支路流量不等於閥開度的簡單總和",
+      "頻率不能獨立驗證流量",
+      "正確：同時查核輸入、系統狀態及實際服務"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hydraulic Institute｜Pump System Operating Point：系統曲線及操作點",
+        "url": "https://datatool.pumps.org/pump-fundamentals/combined"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3406",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3406,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "在臺中市，一個新建案的門牌承辦須向市府建築主管機關調取文件。依自治條例第二條，協助調件會不會改變主管機關？",
+    "options": [
+      "不會，原主管機關仍為民政局，並得委任區戶政事務所執行",
+      "會，凡有建照就改成建築主管機關主管",
+      "會，調取地籍文件後一律改由地政主管",
+      "不會，因本條主管機關一律是區公所"
+    ],
+    "answer": 0,
+    "solution": "第二條將道路命名及門牌編釘的主管機關定為市政府民政局，民政局得委任各區戶政事務所執行。建築主管機關、區公所或其他事業主管機關可協助相關事務，不因提供資料而接替民政局的法定主管角色。",
+    "explanation": "第二條將道路命名及門牌編釘的主管機關定為市政府民政局，民政局得委任各區戶政事務所執行。建築主管機關、區公所或其他事業主管機關可協助相關事務，不因提供資料而接替民政局的法定主管角色。",
+    "optionExplanations": [
+      "正確：正確區分主管、委任與協助。",
+      "建照與門牌是不同權責。",
+      "調資料不移轉主管機關。",
+      "區公所可協助，不是本條主管。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第2條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3407",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3407,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市一條新設一般通道寬十五公尺，沒有跨區大道等特殊情形。只按自治條例第三條第一項的寬度分類，應如何判斷？",
+    "options": [
+      "法定必稱大道，因十五公尺已達大道標準",
+      "得稱為路，十五公尺已達路的寬度界線",
+      "必須稱為街，直到超過十五公尺才可稱路",
+      "只能稱巷，因尚不足八公尺"
+    ],
+    "answer": 1,
+    "solution": "第三條以通道寬度十五公尺以上作為得稱路的一般條件；街是八公尺以上且未達十五公尺，並不包含正好十五公尺。題設無特殊命名條件，不需額外推論大道或例外；條文使用得稱並非必稱。",
+    "explanation": "第三條以通道寬度十五公尺以上作為得稱路的一般條件；街是八公尺以上且未達十五公尺，並不包含正好十五公尺。題設無特殊命名條件，不需額外推論大道或例外；條文使用得稱並非必稱。",
+    "optionExplanations": [
+      "大道的一般尺寸條件不是十五公尺。",
+      "正確：正確辨識門檻含等於。",
+      "街排除等於十五公尺。",
+      "題設不小於八公尺。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第3條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3408",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3408,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市有一條寬四十五公尺、長一千二百公尺的道路，經認定屬跨區重要道路且具有指標意義。依第三條第一項第一款，能否考慮命名為大道？",
+    "options": [
+      "可以，所有超過一千公尺的道路都自動叫大道",
+      "一定要稱為大道，不再經過其他命名程序",
+      "可考慮，具指標意義的跨區重要道路是另一途徑",
+      "不能，除非寬五十公尺及長一千公尺的尺寸都具備才可"
+    ],
+    "answer": 2,
+    "solution": "第一款把達寬度與長度門檻的通道，和具有指標意義的跨區重要道路，並列為得稱大道的途徑。題示雖未達寬五十公尺，但已符合另一類法定事實；得稱仍不是當然核定，命名程序也不能被尺寸條件取代。",
+    "explanation": "第一款把達寬度與長度門檻的通道，和具有指標意義的跨區重要道路，並列為得稱大道的途徑。題示雖未達寬五十公尺，但已符合另一類法定事實；得稱仍不是當然核定，命名程序也不能被尺寸條件取代。",
+    "optionExplanations": [
+      "長度不是單獨自動命名的理由。",
+      "可能命名不等於必然命名。",
+      "正確：正確適用跨區指標途徑。",
+      "忽略尺寸途徑之外的另一途徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第3條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3409",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3409,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市一宗普通單區道路更名案，不由市府逕行辦理，並非重劃區或跨區範圍。依第四條第一項，哪一流程正確？",
+    "options": [
+      "由單一路段住戶多數簽名即生效，不需核定",
+      "區公所以會議紀錄直接核定，不需戶政參與",
+      "由地政事務所徵詢建築師後自行公告生效",
+      "戶政事務所會同區公所，徵詢地方民代與里長後擬案，由民政局轉陳市府核定"
+    ],
+    "answer": 3,
+    "solution": "第四條第一項把一般道路命名或更名的提案作業交由戶政事務所會同區公所，並規定徵詢地方民意代表及里長後擬訂，循民政局轉陳市府核定。民意徵詢屬擬案的一步，不能單獨取代市府核定。",
+    "explanation": "第四條第一項把一般道路命名或更名的提案作業交由戶政事務所會同區公所，並規定徵詢地方民意代表及里長後擬訂，循民政局轉陳市府核定。民意徵詢屬擬案的一步，不能單獨取代市府核定。",
+    "optionExplanations": [
+      "住戶簽名不產生法定核定。",
+      "區公所非單獨核定者。",
+      "地政單位不是本條一般流程主體。",
+      "正確：機關合作、徵詢及核定順序均合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第4條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3410",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3410,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市新道路的候選名稱有地方歷史意義，但與本市既有另一道路名稱完全同音、只有字不同。依第五條，是否可用？",
+    "options": [
+      "不得使用，條文禁止與本市既有道路同音異字",
+      "可以，只要道路各在不同區就無需比對",
+      "可以，地方歷史意義可一律排除禁用條款",
+      "只禁止字形完全相同，同音不同字不受規範"
+    ],
+    "answer": 0,
+    "solution": "第五條第一項容許考慮地方地理文化史蹟及易辨認性，但第二項同時規定名稱不得與本市既有道路重複或同音異字。即使兩條路分屬不同區、候選名稱富地方意義，也不能因此略去全市同音辨認的限制。",
+    "explanation": "第五條第一項容許考慮地方地理文化史蹟及易辨認性，但第二項同時規定名稱不得與本市既有道路重複或同音異字。即使兩條路分屬不同區、候選名稱富地方意義，也不能因此略去全市同音辨認的限制。",
+    "optionExplanations": [
+      "正確：命名因素不能沖銷同音禁令。",
+      "比較範圍是本市，非單區。",
+      "地方意義不是第二項例外。",
+      "第二項明列同音異字。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第5條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3411",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3411,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市一條普通巷道連接兩條寬度相同的道路，位在巷的東端為甲路，西端為乙路，巷長未逾二百公尺。依第六條第一項第三款，從哪一端取得巷號編訂順序？",
+    "options": [
+      "任以任一端的地段地號為準",
+      "依東端甲路門牌次序",
+      "依西端乙路門牌次序",
+      "固定以居民戶數較多的一端"
+    ],
+    "answer": 1,
+    "solution": "第六條對同類道路間的巷，一般比較道路寬度；若二路寬度相等，改依巷之東端或南端道路門牌次序。題設為東西兩端，應採東端甲路次序，不以地段地號或戶數估計選邊；也沒有更長巷弄分段的事實。",
+    "explanation": "第六條對同類道路間的巷，一般比較道路寬度；若二路寬度相等，改依巷之東端或南端道路門牌次序。題設為東西兩端，應採東端甲路次序，不以地段地號或戶數估計選邊；也沒有更長巷弄分段的事實。",
+    "optionExplanations": [
+      "巷號依所連道路門牌次序。",
+      "正確：同類等寬時正用東端規則。",
+      "西端不是本題應選方向。",
+      "戶數非等寬時選擇標準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第6條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3412",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3412,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市有一條長二百三十公尺的巷道，兩端均有適當連接且中間有明顯地點可作界。依第六條第一項第四款，哪一編訂方式得採用？",
+    "options": [
+      "一定要以全長幾何正中點分段，不管是否可辨",
+      "兩端均可任意編號且不需以明顯界線區分",
+      "得以巷中明顯處為界，分別依兩端所接道路門牌次序編訂",
+      "長度已逾二百公尺，仍絕對只能從一端編"
+    ],
+    "answer": 2,
+    "solution": "第六條第一項第四款就逾二百公尺的巷或弄，容許擇其內明顯處為界，再分別以兩端所接道路或巷的門牌次序編訂。它不是每案強制切半，也未授權兩端任意選號，重點是空間辨識和號次的可追溯性。",
+    "explanation": "第六條第一項第四款就逾二百公尺的巷或弄，容許擇其內明顯處為界，再分別以兩端所接道路或巷的門牌次序編訂。它不是每案強制切半，也未授權兩端任意選號，重點是空間辨識和號次的可追溯性。",
+    "optionExplanations": [
+      "明顯處不等於固定幾何中點。",
+      "仍應有界線並依門牌次序。",
+      "正確：具備逾二百及明顯處，可採該方式。",
+      "已逾二百公尺，條文容許兩端分編。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第6條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3413",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3413,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市道路更名已核定完成，承辦人計畫只在區里貼紙公告。依第七條，民政局與相關戶政事務所各須執行何種對外公告？",
+    "options": [
+      "僅區里張貼即可，其他平台皆不需",
+      "民政局網站與區里張貼任擇其一即可",
+      "僅把更名紀錄移入市府內部資料庫",
+      "民政局刊登市府公報並公告於市府和民政局網站；戶政所張貼區里且在其網站公告"
+    ],
+    "answer": 3,
+    "solution": "第七條在命名或更名完成後分配多種對外公告工作。民政局負責市府公報及市府和民政局網站的公告，相關戶政事務所另須在區里張貼及於其網站公告。區里張貼不能取代其餘機關與公開平台。",
+    "explanation": "第七條在命名或更名完成後分配多種對外公告工作。民政局負責市府公報及市府和民政局網站的公告，相關戶政事務所另須在區里張貼及於其網站公告。區里張貼不能取代其餘機關與公開平台。",
+    "optionExplanations": [
+      "漏掉民政局及戶政網站義務。",
+      "條文要求並行，不是擇一。",
+      "內部存查不能取代公告週知。",
+      "正確：兩個機關各自的公告責任完整。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第7條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3414",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3414,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市有道路正式廢止，地方正盤點受影響門牌。依第八條，相關目的事業主管機關要通知哪些單位辦理後續命名或門牌事項？",
+    "options": [
+      "民政局及相關戶政事務所",
+      "只通知營造廠與土地所有權人",
+      "只通知原道路施工監造單位",
+      "只向地政事務所申請建物第一次登記即可"
+    ],
+    "answer": 0,
+    "solution": "自治條例第八條明定道路新闢、廢止或變更時，相關目的事業主管機關須通知民政局及相關戶政事務所，讓它們處理相應道路命名、門牌編釘整編或改編。這不是只由工務廠商或私人自行掌握的工程資訊。",
+    "explanation": "自治條例第八條明定道路新闢、廢止或變更時，相關目的事業主管機關須通知民政局及相關戶政事務所，讓它們處理相應道路命名、門牌編釘整編或改編。這不是只由工務廠商或私人自行掌握的工程資訊。",
+    "optionExplanations": [
+      "正確：兩個行政通知對象都正確。",
+      "施工廠商及私人通知不能取代。",
+      "監造單位不是本條事項的承辦對象。",
+      "地政登記不能替代門牌通報。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第8條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3415",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3415,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市一條環狀道路的南北向區段應獨立編釘，確可雙向通行，兩側都有門牌。依第九條第一項第二款，該型南北行道路的起數方向及兩側基本制何者正確？",
+    "options": [
+      "從北端起數，雙側都用連續自然號",
+      "以南端起數，左單右雙",
+      "以北端起數，左單右雙",
+      "從最近公共建築起數，左雙右單"
+    ],
+    "answer": 1,
+    "solution": "第九條第一項的方型或環狀大道、路、街，南北行者採南端起數。雙面編釘採奇偶數順序及左單右雙，和僅單面時採順序制不同。題設已排除只能一端通行，不能改採該種道路的入口特則。",
+    "explanation": "第九條第一項的方型或環狀大道、路、街，南北行者採南端起數。雙面編釘採奇偶數順序及左單右雙，和僅單面時採順序制不同。題設已排除只能一端通行，不能改採該種道路的入口特則。",
+    "optionExplanations": [
+      "兩側不能都採單面順序制。",
+      "正確：方向與雙面奇偶次序皆正確。",
+      "顛倒南北起數。",
+      "不按公共建物位置，且奇偶顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第9條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3416",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3416,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市戶政事務所須為沿道路未來新建房屋預留門牌。依第九條第三項，原則性的預留間隔及號碼不足時的處理為何？",
+    "options": [
+      "每隔四至六公尺留號，不足只能重命名道路",
+      "不預留，以現有建物地號直接當新門牌",
+      "每隔四至六公尺留一號，不足時可用鄰近房屋附號",
+      "每隔八至十二公尺留號，不足時一律取消新編"
+    ],
+    "answer": 2,
+    "solution": "第九條第三項要求就道路沿線整體安排，每隔四公尺至六公尺預留一號供新建房屋使用。若預留號碼不足，得採鄰近房屋的附號方式，例如以某之某號表示，不必單為號碼不足而更名道路。",
+    "explanation": "第九條第三項要求就道路沿線整體安排，每隔四公尺至六公尺預留一號供新建房屋使用。若預留號碼不足，得採鄰近房屋的附號方式，例如以某之某號表示，不必單為號碼不足而更名道路。",
+    "optionExplanations": [
+      "條文已有附號途徑。",
+      "地號不等同沿線預留門牌。",
+      "正確：間隔及附號替代均吻合。",
+      "法定間距數字不同，也不須取消。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第9條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3417",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3417,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市某角地建物正門斜向兩條同級的路相接處，甲路寬二十公尺、乙路寬十六公尺；乙雖更繁榮。依第九條第四項第二款，應編入哪條道路？",
+    "options": [
+      "編入較繁榮的乙路，不問兩路寬度",
+      "同一戶可同時核編甲路與乙路兩個門牌",
+      "固定看地籍編號小的一側",
+      "編入寬度較大的甲路"
+    ],
+    "answer": 3,
+    "solution": "第九條第四項第二款先比較兩條同類道路寬度，只有寬度相等才比較繁榮程度。題中甲路較寬，即使乙較熱鬧，仍以甲路編入；若將繁榮程度提前採用，就會跳過規則明列的優先判斷條件。",
+    "explanation": "第九條第四項第二款先比較兩條同類道路寬度，只有寬度相等才比較繁榮程度。題中甲路較寬，即使乙較熱鬧，仍以甲路編入；若將繁榮程度提前採用，就會跳過規則明列的優先判斷條件。",
+    "optionExplanations": [
+      "繁榮度只在等寬時才作比較。",
+      "同一戶非因此可同時編兩個。",
+      "地籍編號不是本款判準。",
+      "正確：寬度不相同時優先採較寬者。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第9條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3418",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3418,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市一座學校已在正門編釘門牌，日後於校地範圍內另新建領有建造執照的建物。依第九條第四項第三款，只問它是否一律不得另編，何者正確？",
+    "options": [
+      "不一律禁止，已編牌後新建且領有建照屬條文但書",
+      "校地範圍內無論何時建成，一概不得另編",
+      "只要有校名，即使沒有建照也一律可以另編",
+      "但書只適用校地範圍外的建物"
+    ],
+    "answer": 0,
+    "solution": "第九條第四項第三款原則上機關、學校等以正門編釘，範圍內附屬房屋不另編。不過已編釘門牌後新建並領有建造執照的建物，條文另有但書。題只辨識可不受一般禁止，並不表示一定核發新門牌。",
+    "explanation": "第九條第四項第三款原則上機關、學校等以正門編釘，範圍內附屬房屋不另編。不過已編釘門牌後新建並領有建造執照的建物，條文另有但書。題只辨識可不受一般禁止，並不表示一定核發新門牌。",
+    "optionExplanations": [
+      "正確：時間及領照的但書條件都合。",
+      "漏讀條文的新建例外。",
+      "沒有一律放寬無建照案件。",
+      "但書原即處理同一範圍內的新建。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第9條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3419",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3419,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市一處地下街有多個店面及出入口。依第九條末項，自治條例所列地下街門牌方式是什麼？",
+    "options": [
+      "地下街一律不得編釘門牌號碼",
+      "以主要出入口及明顯區域範圍編釘一個地下街門牌",
+      "每個通風井各編一個主要門牌",
+      "以最近地上建物每房門牌自動複製"
+    ],
+    "answer": 1,
+    "solution": "第九條末項對地下街採用具有代表性的主要出入口與明顯區域範圍，編釘一個門牌號碼，其格式是某號地下街或某之某號地下街。店面或次出入口的數量不直接決定這個地下街門牌的數量。",
+    "explanation": "第九條末項對地下街採用具有代表性的主要出入口與明顯區域範圍，編釘一個門牌號碼，其格式是某號地下街或某之某號地下街。店面或次出入口的數量不直接決定這個地下街門牌的數量。",
+    "optionExplanations": [
+      "條文有地下街專用格式。",
+      "正確：就地下街的區域及主要入口編一牌。",
+      "通風井不是本條判斷對象。",
+      "附近地上門牌不會自動複製。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第9條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3420",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3420,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市新建住屋的主要構造已完成，但施工鷹架仍未拆除，起造人持有建造執照。只依第十條第二項，是否已具備申請初編門牌的工程狀態？",
+    "options": [
+      "已可申請，主要構造與鷹架拆除任擇一項即可",
+      "絕對不行，任何初編都只能附使用執照，建造執照從未被允許",
+      "尚未，主要構造完成與鷹架拆除兩項都要具備",
+      "已可申請，只要有建造執照就不用看現場"
+    ],
+    "answer": 2,
+    "solution": "第十條第二項將新建房屋的初編申請安排在主要構造完成且鷹架拆除後，起造人或所有權人再提出建照、使照或其他足資證明之文件。題中已完成主要構造也有建照，但鷹架未拆仍不滿足狀態條件。",
+    "explanation": "第十條第二項將新建房屋的初編申請安排在主要構造完成且鷹架拆除後，起造人或所有權人再提出建照、使照或其他足資證明之文件。題中已完成主要構造也有建照，但鷹架未拆仍不滿足狀態條件。",
+    "optionExplanations": [
+      "主要構造完成並非唯一條件。",
+      "建造執照屬明列可用文件。",
+      "正確：兩個條件用且連接。",
+      "有建照不會免現場進度要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第10條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3421",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3421,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市戶政事務所辦理初編門牌時，現場勘查的使用分隔與建築主管機關文件核出的戶數不一致。依第十條第三項，如何處理？",
+    "options": [
+      "戶政所直接按現場推估戶數編釘，不必確認",
+      "由申請人請鄰居簽證，再由戶政所照簽證編釘",
+      "把文件與現場戶數求平均後編釘",
+      "由申請人先向建築主管機關查明確認，再由戶政所編釘"
+    ],
+    "answer": 3,
+    "solution": "第十條第三項以建築主管機關核發的文件核定戶數，再經現場勘查辦門牌；若現場不一致或有疑義，申請人應向建築主管機關查明確認後，戶政才能編釘。此流程讓戶籍地址作業不會自行改定建築合法戶數。",
+    "explanation": "第十條第三項以建築主管機關核發的文件核定戶數，再經現場勘查辦門牌；若現場不一致或有疑義，申請人應向建築主管機關查明確認後，戶政才能編釘。此流程讓戶籍地址作業不會自行改定建築合法戶數。",
+    "optionExplanations": [
+      "戶政所不能憑估算代替查明。",
+      "私人證明不替代建築主管機關確認。",
+      "戶數不是雙方資料的數學平均。",
+      "正確：文件與現場不一致有專門確認程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第10條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3422",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3422,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市合法住宅兩棟已各有連續號數，依法核准改成一戶並完成併編。依第十一條第三項，被併入而不再使用的原門牌號數如何處理？",
+    "options": [
+      "改為預留號",
+      "自動指定給原所有人名下另一筆土地",
+      "保留兩個有效門牌繼續並行",
+      "永遠刪除且不得預留"
+    ],
+    "answer": 0,
+    "solution": "第十一條第三項處理連續編釘號數的兩間或兩棟以上房屋，併編後改為單一戶使用的編碼效果。被併編的原號數應改作預留號，不再當作第二個有效門牌；也不會隨所有權人移到其他宗土地。",
+    "explanation": "第十一條第三項處理連續編釘號數的兩間或兩棟以上房屋，併編後改為單一戶使用的編碼效果。被併編的原號數應改作預留號，不再當作第二個有效門牌；也不會隨所有權人移到其他宗土地。",
+    "optionExplanations": [
+      "正確：被併編號數改為預留號。",
+      "門牌號不隨所有權人移轉。",
+      "併編後一戶不能把兩個原號都留作有效。",
+      "條文把原號改為預留，非永久刪除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第11條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3423",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3423,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市某建築在都市計畫發布前就已建造，且已辦竣建物第一次登記。所有權人想依法初編門牌，依第十二條第一項，應先向地政機關申辦哪一份資料？",
+    "options": [
+      "戶籍人口出生證明",
+      "建築物測量成果圖",
+      "道路更名公報",
+      "原施工廠商的估驗計價清單"
+    ],
+    "answer": 1,
+    "solution": "第十二條第一項對都市計畫發布前的特定既有建築，若已辦竣建物第一次登記或有舊有房舍證明，由所有權人向地政機關先申辦建築物測量成果圖，再向轄區戶政所申請相關編牌事宜，兩機關各處理不同文件。",
+    "explanation": "第十二條第一項對都市計畫發布前的特定既有建築，若已辦竣建物第一次登記或有舊有房舍證明，由所有權人向地政機關先申辦建築物測量成果圖，再向轄區戶政所申請相關編牌事宜，兩機關各處理不同文件。",
+    "optionExplanations": [
+      "戶籍人口文件不屬此條要求。",
+      "正確：地政文件種類與後續用途正確。",
+      "道路更名公報不是既有建物測量資料。",
+      "工程計價無法替代地政成果圖。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第12條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3424",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3424,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "某臺中市路段正式更名，整排原有門牌已不符實際道路名稱。依第十五條，誰應發起處理？",
+    "options": [
+      "建築主管機關重新核發全部建照即可替代整編",
+      "由道路附近居民私下換牌，不需戶政所",
+      "戶政事務所應主動整編",
+      "各戶必須各自先申請，機關在未申請之前不得辦"
+    ],
+    "answer": 2,
+    "solution": "第十五條把道路開闢、更名或特定區域名稱變更造成原門牌與現況不符，設定為戶政事務所應主動整編的事由。整排門牌須在同一編號規劃下處理，並非等待每戶先向機關申請個別改編。",
+    "explanation": "第十五條把道路開闢、更名或特定區域名稱變更造成原門牌與現況不符，設定為戶政事務所應主動整編的事由。整排門牌須在同一編號規劃下處理，並非等待每戶先向機關申請個別改編。",
+    "optionExplanations": [
+      "建築執照並非戶政整編。",
+      "私人改牌不能代替正式整編。",
+      "正確：屬第十五條應主動整編的事由。",
+      "主動整編不待各戶申請。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第15條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3425",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3425,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市一戶申請基於第十六條第一項以外原因改編原門牌，且此案將使相鄰數棟建築門牌也須隨同改編。只依第十六條第二項，申請前應先取得哪一條件？",
+    "options": [
+      "只徵得該排一半現住人同意",
+      "只徵得里長口頭同意便足夠",
+      "先讓戶政改編，再詢問有無房屋所有權人反對",
+      "先徵得全部相關房屋所有權人同意"
+    ],
+    "answer": 3,
+    "solution": "第十六條第二項針對不屬第一項的改編原因，而且必須連動其他建物門牌的個案，要求申請人預先徵得全部房屋所有權人同意。現住人未必是所有權人，部分同意也達不到這個例外途徑的明文要求。",
+    "explanation": "第十六條第二項針對不屬第一項的改編原因，而且必須連動其他建物門牌的個案，要求申請人預先徵得全部房屋所有權人同意。現住人未必是所有權人，部分同意也達不到這個例外途徑的明文要求。",
+    "optionExplanations": [
+      "一半不足，且現住人未必有所有權。",
+      "里長同意不取代各所有權人。",
+      "程序要求改編前先取得。",
+      "正確：適當識別事前、全部與所有權人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第16條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3426",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3426,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市某社區外牆既有門牌脫落。除了所有權人、現住人與管理人，社區管理委員會是否可基於維護市容向戶政所申請補發？",
+    "options": [
+      "可以，管理委員會基於公益性原因亦得申請",
+      "不行，只有起造人可申請，即使建物已移轉",
+      "不行，只能由建築師重辦門牌初編",
+      "可以，但必須先把門牌號碼改成新號"
+    ],
+    "answer": 0,
+    "solution": "第十七條第一項針對脫落遺失毀損的牌面設定補換發流程，第二項另准所在地里鄰長或管理委員會基於維護市容等公益原因申請。補發是補足牌面，不是重新核定整棟門牌或必須改變原門牌號碼。",
+    "explanation": "第十七條第一項針對脫落遺失毀損的牌面設定補換發流程，第二項另准所在地里鄰長或管理委員會基於維護市容等公益原因申請。補發是補足牌面，不是重新核定整棟門牌或必須改變原門牌號碼。",
+    "optionExplanations": [
+      "正確：管理委員會的公益申請是明文途徑。",
+      "本條不限定起造人。",
+      "補發不是重新初編。",
+      "不需把號碼改掉才可補發。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第17條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3427",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3427,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市一處房屋已依法拆除。依第十八條第一項，原門牌是否可作為未來新案的現行門牌繼續懸掛？",
+    "options": [
+      "只需換新牌面，不必廢止",
+      "不可，房屋拆除或滅失時門牌應予廢止",
+      "可，只要原住戶仍願保管",
+      "可，重新施工前可無條件留用"
+    ],
+    "answer": 1,
+    "solution": "第十八條把房屋拆除或滅失列為門牌應廢止的情形。原門牌與其原有房屋相連，因此不能由住戶保管的事實或日後重建希望來保持現行有效地位；新建後的地址安排是另外的編釘程序。",
+    "explanation": "第十八條把房屋拆除或滅失列為門牌應廢止的情形。原門牌與其原有房屋相連，因此不能由住戶保管的事實或日後重建希望來保持現行有效地位；新建後的地址安排是另外的編釘程序。",
+    "optionExplanations": [
+      "補換發不是拆除的法律效果。",
+      "正確：符合拆除發生後門牌應廢止。",
+      "保管事實不改變法定效果。",
+      "未來新建應依法另處理地址。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第18條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3428",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3428,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市戶政事務所新編一批門牌，金屬牌還在訂製。依第十九條第一項，這段過渡下可如何處理且正式張貼期限為何？",
+    "options": [
+      "由住戶任意選號寫紙牌，正式牌六個月內張貼",
+      "正式牌未好時，只能請建築主管機關重發使用執照",
+      "可先印紙質臨時門牌黏於住戶大門，正式牌三個月內派員或委託張貼",
+      "不得使用紙質臨時牌，正式牌可無期限延宕"
+    ],
+    "answer": 2,
+    "solution": "第十九條第一項要求新編增編改編整編門牌號後由戶政事務所訂製，三個月內派員或委託張貼；未張貼前可先印製紙質臨時門牌黏貼於大門。臨時牌是機關的過渡措施，非住戶自行選號。",
+    "explanation": "第十九條第一項要求新編增編改編整編門牌號後由戶政事務所訂製，三個月內派員或委託張貼；未張貼前可先印製紙質臨時門牌黏貼於大門。臨時牌是機關的過渡措施，非住戶自行選號。",
+    "optionExplanations": [
+      "住戶不能自行選號，期限不為六個月。",
+      "使用執照與門牌牌面張貼不是一套程序。",
+      "正確：同時掌握臨時方式與正式期限。",
+      "條文明文容許紙牌且有三個月限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第19條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3429",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3429,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市承辦人編製月份的新舊門牌對照表。既有一批舊門牌因整編改變，另有一批從未編釘的新門牌。依第十九條第二項，兩批各應加註什麼？",
+    "options": [
+      "變更者只加新號碼；新編者完全不用日期",
+      "變更與新編都只附建造執照日期",
+      "變更者附建物登記日期；新編者附住戶生日",
+      "變更者原道路名稱號碼及變更日期；新編者編釘日期"
+    ],
+    "answer": 3,
+    "solution": "第十九條第二項要求戶政事務所每月編造對照表，另區分既有門牌變更與初次新編的附註。變更須保留原道路名稱號碼及變更日期，新編則記編釘日期，不能把兩種事件混用其他建照、人口或權利登記日期。",
+    "explanation": "第十九條第二項要求戶政事務所每月編造對照表，另區分既有門牌變更與初次新編的附註。變更須保留原道路名稱號碼及變更日期，新編則記編釘日期，不能把兩種事件混用其他建照、人口或權利登記日期。",
+    "optionExplanations": [
+      "舊號資訊和新編日期不能省。",
+      "建照日期不是這兩種對照附註。",
+      "登記與生日均不是要求內容。",
+      "正確：兩類事件的附註內容均符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第19條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3430",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3430,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市一新門牌發到住戶，大門右上方因外牆形式無適當固定位置。依第二十條，只就一般牌面張貼何者正確？",
+    "options": [
+      "得採其他明顯適當位置，牌面高度應與左右鄰居相齊",
+      "若不能貼右上方則依規一律免張貼",
+      "只要門牌放在屋內櫃子，外部看不見也符合",
+      "只能貼在住戶慣用的後門裡側，不考慮可見性"
+    ],
+    "answer": 0,
+    "solution": "第二十條首項原則張貼於面向正門右上方，也容許其他明顯易見的適當位置，並要求牌面高度與左右鄰居相齊。門面空間限制不是免展示地址的理由；若整個大門無位可貼，第二項亦有其他規定。",
+    "explanation": "第二十條首項原則張貼於面向正門右上方，也容許其他明顯易見的適當位置，並要求牌面高度與左右鄰居相齊。門面空間限制不是免展示地址的理由；若整個大門無位可貼，第二項亦有其他規定。",
+    "optionExplanations": [
+      "正確：有可見替代位置，且高度仍受規範。",
+      "法條容許替代位置及其他方式。",
+      "屋內不屬明顯易見的張貼方式。",
+      "後門內側不是本題一般位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第20條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3431",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3431,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市某棟建築的地下層承租使用人欲申請門牌證明書，文件齊備。只就第二十三條第二項第五款，該人是否可能符合利害關係人？",
+    "options": [
+      "可能，但必須先將承租區域過戶為自己所有",
+      "可能，各層含地下層的使用人明列於該款",
+      "不可能，只有地面以上樓層的使用人",
+      "不可能，只有建築起造人可申請"
+    ],
+    "answer": 1,
+    "solution": "第二十三條允許多種適格申請者，其第二項第五款明列該建築物各層含地下層的所有權人、使用人及現住人。使用人不必先變為所有權人才落入這一類，題目只辨識可能身分，不代表欠缺其他資料也會核發。",
+    "explanation": "第二十三條允許多種適格申請者，其第二項第五款明列該建築物各層含地下層的所有權人、使用人及現住人。使用人不必先變為所有權人才落入這一類，題目只辨識可能身分，不代表欠缺其他資料也會核發。",
+    "optionExplanations": [
+      "用途關係足以落入列舉身分。",
+      "正確：地下層與使用身分都在條文範圍。",
+      "地下層明文包含。",
+      "起造人不是唯一申請類別。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第23條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3432",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3432,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市一戶因道路更名須將商業登記與土地權利書證的地址一起改註。只依第二十五條，相關機關可否收取本次改註費？",
+    "options": [
+      "可，因商業登記永遠不包括地址改註",
+      "若同時改兩份文件即須收費，單份才免費",
+      "不得收費，因道路更名所致的該類證照改註在免收範圍",
+      "可，因只有新門牌牌面的費用不得收"
+    ],
+    "answer": 2,
+    "solution": "第二十五條處理因道路更名、行政區域調整或門牌整編造成各類權利書證證照改註，規定機關不得收費。題示兩份文件均在明列類型，與單獨申請門牌證明書的規費是不同作業，不會因同時辦兩份而失去免收。",
+    "explanation": "第二十五條處理因道路更名、行政區域調整或門牌整編造成各類權利書證證照改註，規定機關不得收費。題示兩份文件均在明列類型，與單獨申請門牌證明書的規費是不同作業，不會因同時辦兩份而失去免收。",
+    "optionExplanations": [
+      "商業登記明列。",
+      "本條未按文件數量區別。",
+      "正確：原因與證照類型均受第二十五條規範。",
+      "將第二十四條牌面規費混入證照改註。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第25條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3433",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3433,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中道路命名與門牌",
+    "question": "臺中市同時有一戶申請依法改編門牌，以及一整片街廓需門牌整編。依第二十九條，兩項核定如何分工？",
+    "options": [
+      "兩者一律由戶政所終局核定",
+      "兩者均由房屋所有人自行核定",
+      "個別改編由民政局核定，整編由戶政所逕自核定",
+      "個別改編由戶政所核定；整編由戶政所擬計畫報民政局核定"
+    ],
+    "answer": 3,
+    "solution": "第二十九條將個別編釘改編和成區門牌整編分開，前兩種由戶政事務所核定；整編涉及整體規劃，戶政事務所應擬計畫報民政局核定。申請人知悉承辦窗口並不表示兩種作業都在同一機關終局核定。",
+    "explanation": "第二十九條將個別編釘改編和成區門牌整編分開，前兩種由戶政事務所核定；整編涉及整體規劃，戶政事務所應擬計畫報民政局核定。申請人知悉承辦窗口並不表示兩種作業都在同一機關終局核定。",
+    "optionExplanations": [
+      "整編終局核定在民政局。",
+      "屋主可以依法申請，不能自行核定。",
+      "將兩類核定權顛倒。",
+      "正確：完整區分個案與整編。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市道路命名及門牌編釘自治條例；GL001091；112/10/02 修正公布；112/10/04（第30條自公布日施行，依臺中市法規標準自治條例第19條至第三日起發生效力）；臺中市政府府授法規字第1120281810號令；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL001091；https://law.taichung.gov.tw/LawContent.aspx?id=GL000873",
+    "explanationSources": [
+      {
+        "title": "臺中市道路命名及門牌編釘自治條例第29條（112/10/02 修正公布）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2915",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2915,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "教學剖面中的「短節連接組合梁」並不是在實腹梁上鑽出孔洞。它以數段短鋼節連接上方樓板與連續下方鋼梁。哪個辨識符合此構造？",
+    "options": [
+      "整段下梁都是無間隔的深實腹板",
+      "樓板與下部連續鋼梁之間以離散短節相連",
+      "每個短節都是基礎下方的樁",
+      "短節只懸掛在板下，沒有和下梁相接"
+    ],
+    "answer": 1,
+    "solution": "先看能連通的構件，再看機電可以穿過的空間。題圖以連續的上部樓板和下部鋼梁作兩條主要路徑，中間只有若干短鋼節建立連接。這與先存在一整片連續腹板、再切除一部分的構造概念不同。",
+    "explanation": "先看能連通的構件，再看機電可以穿過的空間。題圖以連續的上部樓板和下部鋼梁作兩條主要路徑，中間只有若干短鋼節建立連接。這與先存在一整片連續腹板、再切除一部分的構造概念不同。",
+    "optionExplanations": [
+      "深實腹板不是題示的離散短節。",
+      "正確：指出上下連續構件由短節分段連接。",
+      "短節位置在樓板與下梁之間。",
+      "題設短節與下梁有連接。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal，A Stub-Girder System for High-Rise Buildings（原系統論文）",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/189/188"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2916",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2916,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "在只考慮某跨中正彎矩、且題設混凝土樓板為上弦的簡化短節組合梁模型中，通常採用哪對內力方向表示主要的內力偶？",
+    "options": [
+      "上部受壓、下部受拉",
+      "上部受拉、下部受壓",
+      "上、下部皆無軸向合力",
+      "上、下部皆受壓且等同力偶"
+    ],
+    "answer": 0,
+    "solution": "跨中正彎矩的簡化曲率使上緣縮短、下緣伸長。在以樓板和下鋼梁表達兩條弦力的模型中，兩條不同高度的反向軸力即可組成相應內力偶。這只說明題設彎矩方向下的力流，不宣稱整個跨度的上部永遠受壓。",
+    "explanation": "跨中正彎矩的簡化曲率使上緣縮短、下緣伸長。在以樓板和下鋼梁表達兩條弦力的模型中，兩條不同高度的反向軸力即可組成相應內力偶。這只說明題設彎矩方向下的力流，不宣稱整個跨度的上部永遠受壓。",
+    "optionExplanations": [
+      "正確：依正彎矩的上壓、下拉組成力偶。",
+      "倒置本題正彎矩所用力偶。",
+      "不能平衡題設的非零彎矩。",
+      "同向力不構成單純力偶。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Institution of Structural Engineers，The Testing of Three Full-Scale Stub-Girder Floor Beams（足尺試驗）",
+        "url": "https://www.istructe.org/journal/volumes/volume-74-%28published-in-1996%29/issue-17/the-testing-of-three-full-scale-stub-girder-floor/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2917",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2917,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "同一短節梁筆記把「上弦合力」和「每枚樓板連接件的局部力」視為同一個值。何處不當？",
+    "options": [
+      "兩者只差在長度單位寫法，可以互用",
+      "任何金屬釘都承擔整段上弦全力",
+      "只要樓板不動，所有構件合力就是同一數字",
+      "前者由某截面合算；後者是局部傳力，應看分配與連接範圍"
+    ],
+    "answer": 3,
+    "solution": "上弦合力描述同一剖面上材料區內的合成軸向作用，局部連接件則在特定位置把一部分作用交給相鄰構件。求得某截面總量不能直接分配給任一單件；仍需要接合自由體及能解釋分布的力學假設或試驗證據。",
+    "explanation": "上弦合力描述同一剖面上材料區內的合成軸向作用，局部連接件則在特定位置把一部分作用交給相鄰構件。求得某截面總量不能直接分配給任一單件；仍需要接合自由體及能解釋分布的力學假設或試驗證據。",
+    "optionExplanations": [
+      "兩者都可用力單位，差別不在單位換算。",
+      "把結構總力當成單點局部力。",
+      "無位移不代表所有平衡力都一樣。",
+      "正確：分辨截面總量與介面上的分配量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Institution of Structural Engineers，The Testing of Three Full-Scale Stub-Girder Floor Beams（足尺試驗）",
+        "url": "https://www.istructe.org/journal/volumes/volume-74-%28published-in-1996%29/issue-17/the-testing-of-three-full-scale-stub-girder-floor/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2918",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2918,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "縮尺短節梁的某短節左、右側兩剖面，上弦壓力大小分別是 22 與 31 kN，皆為同一壓向。若切出的上弦短段沒有其他橫向軸力來源，由短節傳入的軸向合力大小是多少？",
+    "options": [
+      "22 kN",
+      "31 kN",
+      "9 kN",
+      "53 kN"
+    ],
+    "answer": 2,
+    "solution": "把兩個剖面間的上弦短段抽出，兩端的壓力指向這段材料的內部，因此在同一縱向正軸下取相反符號。兩截面壓力不等的餘量則由題定唯一的短節傳力平衡，不能把相向的兩股力直接以純量相加。",
+    "explanation": "把兩個剖面間的上弦短段抽出，兩端的壓力指向這段材料的內部，因此在同一縱向正軸下取相反符號。兩截面壓力不等的餘量則由題定唯一的短節傳力平衡，不能把相向的兩股力直接以純量相加。",
+    "optionExplanations": [
+      "只使用了左截面的資料。",
+      "只使用了右截面的資料。",
+      "正確：兩端壓力差的大小為九千牛。",
+      "把方向相反的兩端作用誤作同向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Institution of Structural Engineers，The Testing of Three Full-Scale Stub-Girder Floor Beams（足尺試驗）",
+        "url": "https://www.istructe.org/journal/volumes/volume-74-%28published-in-1996%29/issue-17/the-testing-of-three-full-scale-stub-girder-floor/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2919",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2919,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "在單純課堂模型，短節梁上弦軸力大小要從 12 kN 增為 36 kN。題設此範圍有三個短節、沒有其他力輸入，且三者分擔增量完全相同。每個短節傳給上弦的增量大小多少？",
+    "options": [
+      "36 kN",
+      "8 kN",
+      "12 kN",
+      "24 kN"
+    ],
+    "answer": 1,
+    "solution": "整段上弦兩端的差額才是三個短節需共同移交的軸向力。題目已將各節等分寫成假設，先算二十四千牛的差，再除以三。現有兩端的累積力或其中一端數值都不是每個位置本身的負擔。",
+    "explanation": "整段上弦兩端的差額才是三個短節需共同移交的軸向力。題目已將各節等分寫成假設，先算二十四千牛的差，再除以三。現有兩端的累積力或其中一端數值都不是每個位置本身的負擔。",
+    "optionExplanations": [
+      "是上弦其中一端的合力。",
+      "正確：三十六減十二後再分三份。",
+      "把最大端力均分，未先扣初值。",
+      "是三節的總增量，不是單節。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Institution of Structural Engineers，The Testing of Three Full-Scale Stub-Girder Floor Beams（足尺試驗）",
+        "url": "https://www.istructe.org/journal/volumes/volume-74-%28published-in-1996%29/issue-17/the-testing-of-three-full-scale-stub-girder-floor/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2920",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2920,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "一段假想短節梁的樓板與短鋼節接面附近設有多個測點。若希望分開「上方連續樓板整體伸縮」與「該短節附近上下材料的相對滑移」，哪種量測配置較能分辨？",
+    "options": [
+      "分別設樓板內的長標距及短節旁跨兩材料的成對縱向測點",
+      "只在樓板中間留一個溫度標籤",
+      "只量整跨鉛直向撓度",
+      "把兩個感測端都裝在同一短節的同一位置"
+    ],
+    "answer": 0,
+    "solution": "要辨認不同位移來源，先確定兩個量是否需要同一對測點。樓板自身伸縮需在該材料上定義標距；界面滑移則須比較兩材料鄰近位置的運動；僅有單一全跨撓度或只用一種材料上的標點，無法各自量得這兩筆資料。",
+    "explanation": "要辨認不同位移來源，先確定兩個量是否需要同一對測點。樓板自身伸縮需在該材料上定義標距；界面滑移則須比較兩材料鄰近位置的運動；僅有單一全跨撓度或只用一種材料上的標點，無法各自量得這兩筆資料。",
+    "optionExplanations": [
+      "正確：兩類量分別有相應的測點對。",
+      "無法用溫度標籤直接分辨兩種位移。",
+      "全跨鉛直向變位不等同局部縱向運動。",
+      "同址同材不提供跨材料差量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Institution of Structural Engineers，The Testing of Three Full-Scale Stub-Girder Floor Beams（足尺試驗）",
+        "url": "https://www.istructe.org/journal/volumes/volume-74-%28published-in-1996%29/issue-17/the-testing-of-three-full-scale-stub-girder-floor/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2921",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2921,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "某教學圖由左至右畫出三個相同標示的鋼短節，但其中只有中間一節在該量測範圍內接觸樓板。若學生直接以短節總數三去平均該部分的接面傳力，首先忽略什麼？",
+    "options": [
+      "短節輪廓大小決定所有作用方向",
+      "鋼梁必將樓板分成三個一樣的外力",
+      "只有已確認能在該範圍傳力的接合才可納入分配",
+      "同圖上有三個符號就定義三節已傳力"
+    ],
+    "answer": 2,
+    "solution": "畫在同一個模型上的零件不代表它在題設階段或量測範圍中都形成有效連接。只有能與樓板建立題定接面路徑的短節，才有理由列入由板傳來的作用；是否平均分擔還是另一項需另行給定的假設。",
+    "explanation": "畫在同一個模型上的零件不代表它在題設階段或量測範圍中都形成有效連接。只有能與樓板建立題定接面路徑的短節，才有理由列入由板傳來的作用；是否平均分擔還是另一項需另行給定的假設。",
+    "optionExplanations": [
+      "外形不自動定義受力方向。",
+      "題設沒有三等份的分力條件。",
+      "正確：先辨識實際參與該截段的路徑。",
+      "數圖形不能證明接觸與連通。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal，A Stub-Girder System for High-Rise Buildings（原系統論文）",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/189/188"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2922",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2922,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "理想短節梁要比較以中面為基準的兩個局部作用。試驗記錄一個作用為 +8 kN、作用線在中面上方 0.12 m，另一個為 −8 kN、作用線在中面下方 0.18 m。兩者皆平行於下弦軸。合力及淨力矩量值是什麼？",
+    "options": [
+      "合力零、力矩 0.48 kN·m",
+      "合力 16 kN、力矩 2.40 kN·m",
+      "合力零、力矩零",
+      "合力零、力矩 2.40 kN·m"
+    ],
+    "answer": 3,
+    "solution": "在同一軸上兩股反向等量的力純量和為零，但它們的平行作用線相距零點三公尺。兩個反向的力分別位於中面兩側，對中面造成同方向轉動效果，須按完整的垂距求力偶，不能把兩個偏距相減。",
+    "explanation": "在同一軸上兩股反向等量的力純量和為零，但它們的平行作用線相距零點三公尺。兩個反向的力分別位於中面兩側，對中面造成同方向轉動效果，須按完整的垂距求力偶，不能把兩個偏距相減。",
+    "optionExplanations": [
+      "錯用兩側偏距的差。",
+      "把兩個相反的平移方向作同向相加。",
+      "只有作用線重合才不產生此力偶。",
+      "正確：兩條作用線距零點三公尺，乘八。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Institution of Structural Engineers，The Testing of Three Full-Scale Stub-Girder Floor Beams（足尺試驗）",
+        "url": "https://www.istructe.org/journal/volumes/volume-74-%28published-in-1996%29/issue-17/the-testing-of-three-full-scale-stub-girder-floor/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2923",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2923,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "紙上短節梁模型有一條連續樓板弦、一條下鋼弦與三個短節。若已知沿梁軸每跨過一個短節，上弦合力新增 5 kN，而在節間沒有縱向外力。何種草圖正確？",
+    "options": [
+      "上弦合力在短節處跳變，節間呈水平線",
+      "每一個位置都維持原來的合力",
+      "只要左端為零，整根上弦軸力都為零",
+      "合力在節間呈三次曲線，短節處不改變"
+    ],
+    "answer": 0,
+    "solution": "模型把短節的縱向傳力集中成少數作用點，每處相當於軸力圖的跳躍。兩個點之間若沒有沿弦輸入的外力，該段每個截面都須傳遞同一合力，因此呈水平線。這是離散模型，不等於實物的接觸壓力也會無限集中。",
+    "explanation": "模型把短節的縱向傳力集中成少數作用點，每處相當於軸力圖的跳躍。兩個點之間若沒有沿弦輸入的外力，該段每個截面都須傳遞同一合力，因此呈水平線。這是離散模型，不等於實物的接觸壓力也會無限集中。",
+    "optionExplanations": [
+      "正確：集中輸入造成跳值，空段沒有輸入。",
+      "忽略了三個非零傳力點。",
+      "起點值不會固定後面所有截面。",
+      "題設節間無分布作用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Institution of Structural Engineers，The Testing of Three Full-Scale Stub-Girder Floor Beams（足尺試驗）",
+        "url": "https://www.istructe.org/journal/volumes/volume-74-%28published-in-1996%29/issue-17/the-testing-of-three-full-scale-stub-girder-floor/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2924",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2924,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "課堂比較同一組地板短節梁的兩模型。第一個只用下鋼梁承擔題設的前期荷載；第二個在樓板參與組合以後才施加同量增載。何項說法合理？",
+    "options": [
+      "只要加相同力，就一定有相同撓度與內力",
+      "較晚才參與的樓板一定有原全部前期荷載",
+      "初期和後期模型永遠不需要分別寫荷載歷程",
+      "增載的力分配可能不同，因為施力時可參與的剛度及路徑不同"
+    ],
+    "answer": 3,
+    "solution": "組合構件是否有連接及可參與的樓板，會決定新加入的作用可走哪些路，並影響變形。比較兩個階段時要保留施力時點和當下的截面性質。後來才形成的組合不代表可直接把全部先前荷載依完工截面重新分配。",
+    "explanation": "組合構件是否有連接及可參與的樓板，會決定新加入的作用可走哪些路，並影響變形。比較兩個階段時要保留施力時點和當下的截面性質。後來才形成的組合不代表可直接把全部先前荷載依完工截面重新分配。",
+    "optionExplanations": [
+      "題目不是兩個相同剛度的模型。",
+      "新材料不會自動承接所有先前作用。",
+      "各階段荷載條件需要明列。",
+      "正確：作用時點對可用路徑有影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal，A Stub-Girder System for High-Rise Buildings（原系統論文）",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/189/188"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2925",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2925,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "紙上某短節沿梁長涵蓋 0.30 m。分布剪力流沿其一端至另一端線性由 10 增至 50 kN/m，方向不變。此段的總傳力是多少？",
+    "options": [
+      "12 kN",
+      "9 kN",
+      "3 kN",
+      "15 kN"
+    ],
+    "answer": 1,
+    "solution": "線性變化的分布作用可以用長方形和三角形相加，也可以將兩端讀值平均。平均作用為三十千牛每公尺，乘零點三公尺後得到整段的合力。直接用峰值乘全長相當於假設每處都等於峰值，和題目所給的分布不符。",
+    "explanation": "線性變化的分布作用可以用長方形和三角形相加，也可以將兩端讀值平均。平均作用為三十千牛每公尺，乘零點三公尺後得到整段的合力。直接用峰值乘全長相當於假設每處都等於峰值，和題目所給的分布不符。",
+    "optionExplanations": [
+      "把兩端差當成全段平均。",
+      "正確：用首尾平均乘作用長度。",
+      "誤用最低值代表全段。",
+      "誤用最高值代表全段。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Institution of Structural Engineers，The Testing of Three Full-Scale Stub-Girder Floor Beams（足尺試驗）",
+        "url": "https://www.istructe.org/journal/volumes/volume-74-%28published-in-1996%29/issue-17/the-testing-of-three-full-scale-stub-girder-floor/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2926",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2926,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "同一位置的短節與樓板界面，模型甲把兩者綁成共同縱向位移，模型乙用正有限剛度的長向滑移彈簧。只問對模型假設本身的理解，何者正確？",
+    "options": [
+      "甲必有無限大的界面位移",
+      "兩模型的自由度約束完全一致",
+      "乙容許非零相對滑移，且可仍然有力傳遞",
+      "乙允許滑移所以界面力必定為零"
+    ],
+    "answer": 2,
+    "solution": "有限剛度的界面能在兩側相對位移時產生力，而不是只有完全不動與完全不傳力兩種選項。綁定模型使指定方向兩點位移一致，彈簧模型則可讓它們出現差量；這會改變可用的內力和變形解，但不直接宣稱哪個實物模型一定準確。",
+    "explanation": "有限剛度的界面能在兩側相對位移時產生力，而不是只有完全不動與完全不傳力兩種選項。綁定模型使指定方向兩點位移一致，彈簧模型則可讓它們出現差量；這會改變可用的內力和變形解，但不直接宣稱哪個實物模型一定準確。",
+    "optionExplanations": [
+      "位移綁定消去的是相對量。",
+      "一個禁止滑移，另一個允許。",
+      "正確：有限剛度能在相對移動下傳力。",
+      "把有限剛度錯寫成零剛度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Institution of Structural Engineers，The Testing of Three Full-Scale Stub-Girder Floor Beams（足尺試驗）",
+        "url": "https://www.istructe.org/journal/volumes/volume-74-%28published-in-1996%29/issue-17/the-testing-of-three-full-scale-stub-girder-floor/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2927",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2927,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "紙上短節試驗把樓板與鋼節的有限滑移關係理想化。橫軸是滑移，縱軸是力；起始至 0.2 mm 時已施 4 kN；繼續到 0.6 mm 時為 10 kN。這兩筆之間平均柔度為多少？",
+    "options": [
+      "15.0 mm/kN",
+      "0.0600 mm/kN",
+      "0.4000 mm/kN",
+      "0.0667 mm/kN"
+    ],
+    "answer": 3,
+    "solution": "平均柔度是變位增量除以荷載增量，因此分別扣去起點讀值再相除。它是題設區間內的比值，不是把最後的力或位移各自用原點計算。若把斜率的兩軸位置倒置，會得到增量剛度及相反的單位。",
+    "explanation": "平均柔度是變位增量除以荷載增量，因此分別扣去起點讀值再相除。它是題設區間內的比值，不是把最後的力或位移各自用原點計算。若把斜率的兩軸位置倒置，會得到增量剛度及相反的單位。",
+    "optionExplanations": [
+      "十五是反過來的剛度數值。",
+      "把終點相對原點的比當指定兩點的比。",
+      "只有位移差，不是每千牛的位移。",
+      "正確：零點四毫米除以六千牛。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Behavior of stub girder floor system with partial shear connection（部分剪力接合原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1110016810000049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2928",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2928,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "短節梁的樓地板圖在每個短節間的空間畫上一條機電管線，但圖例沒有將管線與梁板列成承力連接。結構簡化圖該如何處理？",
+    "options": [
+      "管線投影重疊就等同有全剛性接合",
+      "管線可位於空間內，不自動成為跨節結構傳力構件",
+      "加入管線就自動恢復一片連續鋼腹板",
+      "任何管線都可代替樓板上弦"
+    ],
+    "answer": 1,
+    "solution": "設備能利用短鋼節之間保留的區域，但用途上的空間整合與構件當作傳力模型是兩件事。只有建立可驗證的結構連接和受力條件，才能把別的構件列作跨越空間的路徑，平面圖在同一位置不等於彼此已連通。",
+    "explanation": "設備能利用短鋼節之間保留的區域，但用途上的空間整合與構件當作傳力模型是兩件事。只有建立可驗證的結構連接和受力條件，才能把別的構件列作跨越空間的路徑，平面圖在同一位置不等於彼此已連通。",
+    "optionExplanations": [
+      "投影重疊不足以證明剛性。",
+      "正確：空間配置不等同被分派結構力。",
+      "管線不構成題定的實腹板。",
+      "管線沒有題設的上弦屬性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal，A Stub-Girder System for High-Rise Buildings（原系統論文）",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/189/188"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2929",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2929,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "同一理想短節的縱向接觸區有兩份薄膜讀值。甲的兩段合剪力各為 6 kN，乙兩段為 3 與 9 kN，方向全部相同；兩段的作用中心不同。哪項比較成立？",
+    "options": [
+      "各局部力都相同，因合力相同",
+      "要取作用力較大一段的位置才是精確作用線",
+      "兩組合力大小相同，但作用線不必相同",
+      "兩組合力大小不同，因局部讀值不同"
+    ],
+    "answer": 2,
+    "solution": "總力是各段同向作用的加總，兩組皆為十二千牛。作用線則要與各力對同一點所形成的總力矩一致，兩組分配不同就不能只用合力相同來證明力線重合。這個題目先分清楚相等的量和仍待取矩的量。",
+    "explanation": "總力是各段同向作用的加總，兩組皆為十二千牛。作用線則要與各力對同一點所形成的總力矩一致，兩組分配不同就不能只用合力相同來證明力線重合。這個題目先分清楚相等的量和仍待取矩的量。",
+    "optionExplanations": [
+      "題給兩組分布不同。",
+      "合力線由完整加權力矩決定。",
+      "正確：合力相等不代表力矩或作用線相同。",
+      "把分量之差誤認成總量之差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Behavior of stub girder floor system with partial shear connection（部分剪力接合原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1110016810000049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2930",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2930,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "假想短節梁實驗中，對同一短節支承重複量兩次靜態點；外部施力分別為 18、18 kN，但同一份記錄指出第二次更換了對側支承條件。兩次局部力可否直接當作同一機制的重複性檢驗？",
+    "options": [
+      "不能，需先確認支承改動沒有改變試驗自由體與反力路徑",
+      "能，外部施力相同便足夠",
+      "能，量測位置相同就消除邊界差",
+      "不能，重複性只能用不同的力來檢驗"
+    ],
+    "answer": 0,
+    "solution": "重複量測要比較相同物理條件下的觀察。即使施力為同一數值，換另一側支承仍可能讓其反力、變形相容或個別短節分力改變。因此兩次可以當作不同條件對照，但要用於同條件的重複性，必須先證明它們的受力模型相容。",
+    "explanation": "重複量測要比較相同物理條件下的觀察。即使施力為同一數值，換另一側支承仍可能讓其反力、變形相容或個別短節分力改變。因此兩次可以當作不同條件對照，但要用於同條件的重複性，必須先證明它們的受力模型相容。",
+    "optionExplanations": [
+      "正確：支承是影響分配的試驗條件。",
+      "相同作用大小並不代表邊界不變。",
+      "同位置讀值不能修正支承差異。",
+      "重複性反而通常需要可比的指定條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Behavior of stub girder floor system with partial shear connection（部分剪力接合原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1110016810000049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2931",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2931,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "假想短節梁的簡化樓板上弦在某剖面受壓合力 48 kN。本題另明定分析用的有效分布寬 320 mm，並假設寬向均布。若只求名義線力，答案為何？",
+    "options": [
+      "15360 kN/mm",
+      "0.15 kN/mm",
+      "15 kN/mm",
+      "150 kN/mm"
+    ],
+    "answer": 1,
+    "solution": "名義線力的分母是題設的分布寬度，因此結果具有力除長度的單位，而不是用截面積除出的應力。在已明定均勻的課堂模型中，可用總力分配至各單位寬度；不能把指定寬度當成實物樓板通用的有效寬度。",
+    "explanation": "名義線力的分母是題設的分布寬度，因此結果具有力除長度的單位，而不是用截面積除出的應力。在已明定均勻的課堂模型中，可用總力分配至各單位寬度；不能把指定寬度當成實物樓板通用的有效寬度。",
+    "optionExplanations": [
+      "力乘寬度不能得到線力。",
+      "正確：四十八除以三百二十毫米。",
+      "換算或小數位錯誤。",
+      "一百五十是以千牛每公尺表達的數字。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Institution of Structural Engineers，The Testing of Three Full-Scale Stub-Girder Floor Beams（足尺試驗）",
+        "url": "https://www.istructe.org/journal/volumes/volume-74-%28published-in-1996%29/issue-17/the-testing-of-three-full-scale-stub-girder-floor/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2932",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2932,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "某教學止於一片短節的截面圖，板上方作用線正好通過短節剪力參考點，試驗報告暫另畫 3 kN·m 力偶。若同學只把作用線貼圖向右移，仍保留原本力偶不變，首先要檢查哪項？",
+    "options": [
+      "不需確認任何資訊，力在平面上可任意平移",
+      "只有垂直力才要檢查作用線",
+      "新位置是否仍在原作用線，否則應按轉移距離更新等效力矩",
+      "把力偶的單位改為公尺"
+    ],
+    "answer": 2,
+    "solution": "對同一個剛體而言，沿原作用線調整標示點不改變其外力矩。若將一股力平移到另一條平行作用線，原本對參考點的力矩已改變，需要加入相應的修正力偶。是否存在這個差異，取決於移動是否跨越作用線而非圖面朝向。",
+    "explanation": "對同一個剛體而言，沿原作用線調整標示點不改變其外力矩。若將一股力平移到另一條平行作用線，原本對參考點的力矩已改變，需要加入相應的修正力偶。是否存在這個差異，取決於移動是否跨越作用線而非圖面朝向。",
+    "optionExplanations": [
+      "只有沿原作用線移動能不補力偶。",
+      "水平力亦可因偏置產生力矩。",
+      "正確：力的等效表示須維持相同合力及合矩。",
+      "單位更改不會處理作用線差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Institution of Structural Engineers，The Testing of Three Full-Scale Stub-Girder Floor Beams（足尺試驗）",
+        "url": "https://www.istructe.org/journal/volumes/volume-74-%28published-in-1996%29/issue-17/the-testing-of-three-full-scale-stub-girder-floor/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2933",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2933,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "看一張組合短節梁的現場教學剖圖，上方混凝土樓板同時跨過兩支相鄰主梁。圖說只寫「樓板跨向」，但研究需要追蹤某支主梁的上弦力流。還需要確定何種方向？",
+    "options": [
+      "上方樓板圖紙的頁碼",
+      "平面圖使用的主要色號",
+      "建築北箭頭的美術樣式",
+      "指定主梁的縱向及短節相對於它的傳力線"
+    ],
+    "answer": 3,
+    "solution": "上方樓板在一般重力模型中的跨向，和作為主梁組合上弦時所考慮的縱向，不一定是同一方向。應先定出要分析的主梁軸及連接短節位置，才能選定剖面和局部作用正向。樓板跨向這一個標記不能包含所有相對關係。",
+    "explanation": "上方樓板在一般重力模型中的跨向，和作為主梁組合上弦時所考慮的縱向，不一定是同一方向。應先定出要分析的主梁軸及連接短節位置，才能選定剖面和局部作用正向。樓板跨向這一個標記不能包含所有相對關係。",
+    "optionExplanations": [
+      "頁碼不是力的方向。",
+      "顏色不足以定位受力軸。",
+      "樣式不定義主梁方向。",
+      "正確：主梁上弦的軸向資料須與主梁定位對齊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal，A Stub-Girder System for High-Rise Buildings（原系統論文）",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/189/188"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2934",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2934,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "對一個短節小模型，觀察點沿長向從 x＝0.1 m 到 x＝0.4 m，但只知前端上弦合力為 14 kN。若未知該段短節移交的總力，哪項不能由單一先前讀值直接求得？",
+    "options": [
+      "後端上弦合力",
+      "前端合力的數值",
+      "兩讀點的長向間距",
+      "前端合力的單位"
+    ],
+    "answer": 0,
+    "solution": "短節可在兩點間將一部分荷載轉交給上弦。前端力只是力圖其中一點，後端若要由平衡反推，還需要段內傳入作用的積分或獨立量測。既知的坐標間隔與前端力本身可以直接報告，不能因段長明確就創造未量的後端力。",
+    "explanation": "短節可在兩點間將一部分荷載轉交給上弦。前端力只是力圖其中一點，後端若要由平衡反推，還需要段內傳入作用的積分或獨立量測。既知的坐標間隔與前端力本身可以直接報告，不能因段長明確就創造未量的後端力。",
+    "optionExplanations": [
+      "正確：後端力取決於段內額外的移交量。",
+      "前端力已直接給定。",
+      "後座標減前座標即可。",
+      "題目已使用千牛表示。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Institution of Structural Engineers，The Testing of Three Full-Scale Stub-Girder Floor Beams（足尺試驗）",
+        "url": "https://www.istructe.org/journal/volumes/volume-74-%28published-in-1996%29/issue-17/the-testing-of-three-full-scale-stub-girder-floor/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2935",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2935,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "比較兩次假想短節梁靜力試驗，整跨撓度同為 2 mm，但第二次的短節旁接面方向的位移計量測局部滑移較大。哪個推論有根據？",
+    "options": [
+      "較大量測一定是儀器壞了",
+      "局部量可以直接當作另一試驗的絕對樓板位移",
+      "相同全局撓度未限定所有界面相對變形相同",
+      "兩次所有短節滑移都相同"
+    ],
+    "answer": 2,
+    "solution": "跨中撓度是一項描述整個梁架的輸出。同一全局讀值可由不同的彎曲變形、連接變形或支承運動共同形成，不能拿它逐點替代局部位移。兩種資料都應保留量測位置和方向，再釐清哪部分在兩次試驗中有所不同。",
+    "explanation": "跨中撓度是一項描述整個梁架的輸出。同一全局讀值可由不同的彎曲變形、連接變形或支承運動共同形成，不能拿它逐點替代局部位移。兩種資料都應保留量測位置和方向，再釐清哪部分在兩次試驗中有所不同。",
+    "optionExplanations": [
+      "不能以未提出證據的儀器故障解釋差異。",
+      "參考點與方向不同，不可任意互代。",
+      "正確：只知道兩次某個整體讀值一致。",
+      "全局讀值沒有約束所有局部自由度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Behavior of stub girder floor system with partial shear connection（部分剪力接合原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1110016810000049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2936",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2936,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "課堂短節梁的簡化下弦在三個截面內，算得鋼梁軸力均為 20 kN。其一剖面另有來自支承及相鄰短節的局部彎矩。只看軸力相同這件事，何者正確？",
+    "options": [
+      "鋼梁全部位置的總正應力必相同",
+      "各剖面若軸力一樣便無剪力",
+      "可把局部彎矩欄一律抄成 20 kN",
+      "不能排除各剖面的鋼梁彎矩不同"
+    ],
+    "answer": 3,
+    "solution": "軸向合力是截面正應力的合成結果，彎矩則還要考量各點距中性軸的力臂以及應力分布。即使軸向合力相同，局部彎矩也可能改變截面的拉壓分布。兩種內力量綱不同，不應只因報表同在一列就相互替代。",
+    "explanation": "軸向合力是截面正應力的合成結果，彎矩則還要考量各點距中性軸的力臂以及應力分布。即使軸向合力相同，局部彎矩也可能改變截面的拉壓分布。兩種內力量綱不同，不應只因報表同在一列就相互替代。",
+    "optionExplanations": [
+      "若局部彎矩不同，正應力分布未必相同。",
+      "剪力還涉及其他方向的平衡。",
+      "用力的數值和單位直接填入力矩欄不合理。",
+      "正確：軸向合力相同不決定應力偶。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Institution of Structural Engineers，The Testing of Three Full-Scale Stub-Girder Floor Beams（足尺試驗）",
+        "url": "https://www.istructe.org/journal/volumes/volume-74-%28published-in-1996%29/issue-17/the-testing-of-three-full-scale-stub-girder-floor/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2937",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2937,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "假想一個短節梁參考案例的中部有四個測點，只在其中兩個位置量到樓板相對短節有 0.10 mm 縱向滑移。未假定分布形狀，研究員應如何整理結果？",
+    "options": [
+      "保留兩個已量的局部值，其他位置不得宣稱已證實同量",
+      "總共四個位置，每處都可直接填 0.10 mm",
+      "兩筆數值相同表示整個跨距為剛體",
+      "只要值相同就把兩支儀器當作相同位置"
+    ],
+    "answer": 0,
+    "solution": "個別量測提供的是各自位置與載入條件下的相對運動。在沒有均勻性證據或經核對的連續模型時，兩筆相同不能推出任意位置也一樣。若將未量位置填入相同數字，容易讓讀者把插補誤認為已經實測。",
+    "explanation": "個別量測提供的是各自位置與載入條件下的相對運動。在沒有均勻性證據或經核對的連續模型時，兩筆相同不能推出任意位置也一樣。若將未量位置填入相同數字，容易讓讀者把插補誤認為已經實測。",
+    "optionExplanations": [
+      "正確：說清楚資料涵蓋的範圍。",
+      "其餘兩處未量，不能寫成已觀察。",
+      "局部滑移值相同不代表全構件無變形。",
+      "兩個位置的讀值可相同，位置並未重合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Behavior of stub girder floor system with partial shear connection（部分剪力接合原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1110016810000049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2938",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2938,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "短節連接組合梁｜樓板上弦與離散接合",
+    "question": "組合短節梁的兩次小變位試驗都記錄「同一短節的局部位移」。第一份說作用是水平相對位移；第二份說是相對地面之垂直位移。要合併兩筆時如何做？",
+    "options": [
+      "只留中文標題相同的一欄即可",
+      "保留分軸與參考物，不能把兩值直接平均成同一個指標",
+      "單位相同就可平均成滑移",
+      "加總後一定是跨中撓度"
+    ],
+    "answer": 1,
+    "solution": "兩筆位移可是不同方向和不同量測基準的資料。即使單位皆為毫米，一筆為兩構件間的水平差，另一筆為相對固定基準的垂直量，也不會自動成為同一類指標。應先釐清是否需要兼顧不同方向的資料，再選擇對應的保留與表達方式。",
+    "explanation": "兩筆位移可是不同方向和不同量測基準的資料。即使單位皆為毫米，一筆為兩構件間的水平差，另一筆為相對固定基準的垂直量，也不會自動成為同一類指標。應先釐清是否需要兼顧不同方向的資料，再選擇對應的保留與表達方式。",
+    "optionExplanations": [
+      "摘要標籤不應遮蔽不同資料。",
+      "正確：變位方向及基準不同，不宜混合。",
+      "同單位不能補足物理定義差異。",
+      "沒有幾何換算及跨中資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Behavior of stub girder floor system with partial shear connection（部分剪力接合原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1110016810000049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
