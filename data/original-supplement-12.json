@@ -11154,5 +11154,3781 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3432",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3432,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態車廂壁板樣間組裝及查驗",
+    "question": "SnapCab 水平飾板的靜態樣間在試裝之前，邊飾黏貼區有舊漆碎片與油漬。首件施工如何安排？",
+    "options": [
+      "先依核准方法清潔邊條及踢腳預定區，並保護完成地板",
+      "只用飾條遮住污染再看外觀",
+      "先做整面終樣再處理背面",
+      "用多一層膠帶視為可跳過清潔"
+    ],
+    "answer": 0,
+    "solution": "手冊將地面保護與移除邊條下方的鬆散塗料、碎屑及油污列於準備工序。放樣或黏貼前即需確認接觸面狀態，否則完成面若出現局部鬆脫，將難以直接追查；外觀遮蔽不是基面合格的證據。",
+    "explanation": "手冊將地面保護與移除邊條下方的鬆散塗料、碎屑及油污列於準備工序。放樣或黏貼前即需確認接觸面狀態，否則完成面若出現局部鬆脫，將難以直接追查；外觀遮蔽不是基面合格的證據。",
+    "optionExplanations": [
+      "正確：同時滿足施工保護及實際基面查驗",
+      "掩蓋污染不會建立乾淨界面",
+      "完成後背面已不易查",
+      "多層帶並非原廠清潔替代措施"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SnapCab 水平內裝飾板原廠手冊 177",
+        "url": "https://elevator.snapcab.com/wp-content/plugins/resources-files/files/3_Installation/Wall%20Panel/Horizontal%20Wall%20Panel%20Installation.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3433",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3433,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態車廂壁板樣間組裝及查驗",
+    "question": "SnapCab 靜態樣間的折角飾條在拆下黏貼膜前，原本應成直角，但一放手就開口變大。哪項地面樣作最符合原廠程序？",
+    "options": [
+      "立即撕膜貼進去靠牆壓成形",
+      "平面摺成九十度，依手冊暫以施工紙帶維持角度，乾試配後再揭黏貼背紙",
+      "從條頭剪掉兩翼使角看似緊密",
+      "加倍保護膜厚度代替外觀修整"
+    ],
+    "answer": 1,
+    "solution": "原廠角飾先鋪在平整工作面折到直角，利用紙帶暫持形，再做不帶黏著的合位。確認角度、長度及兩側平順後才完成貼合；若直接撕背紙，首次定位失誤便可能拉扯外露表面或留夾縫。",
+    "explanation": "原廠角飾先鋪在平整工作面折到直角，利用紙帶暫持形，再做不帶黏著的合位。確認角度、長度及兩側平順後才完成貼合；若直接撕背紙，首次定位失誤便可能拉扯外露表面或留夾縫。",
+    "optionExplanations": [
+      "提前揭膜會減少定位修正空間",
+      "正確：按暫持、試配及揭膜的適用順序",
+      "兩翼仍要與相應牆面配合",
+      "保護膜不具幾何校正功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SnapCab 水平內裝飾板原廠手冊 177",
+        "url": "https://elevator.snapcab.com/wp-content/plugins/resources-files/files/3_Installation/Wall%20Panel/Horizontal%20Wall%20Panel%20Installation.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3434",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3434,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態車廂壁板樣間組裝及查驗",
+    "question": "SnapCab 水平飾板靜態樣間的下側平飾條，樣件已標示靠回折側牆的位置。工班要把「帶膠的邊」轉到遠側避免可見。查核應怎麼做？",
+    "options": [
+      "帶膠邊一律朝遠側",
+      "只管飾條下端與地面同高，不辨方向",
+      "照手冊把帶膠邊對近回折側牆的一側，先乾試貼合",
+      "帶膠邊應正面朝讀者，不接基底"
+    ],
+    "answer": 2,
+    "solution": "原廠把下側平飾條的帶膠邊定位在接近回折壁側，並將下端、對位及試合列為配套。兩側外觀近似但裝配方向已由圖說定義，驗收應逐件辨識背膠和相鄰面，不能只從可見段挑順眼的一側。",
+    "explanation": "原廠把下側平飾條的帶膠邊定位在接近回折壁側，並將下端、對位及試合列為配套。兩側外觀近似但裝配方向已由圖說定義，驗收應逐件辨識背膠和相鄰面，不能只從可見段挑順眼的一側。",
+    "optionExplanations": [
+      "把方向倒轉",
+      "只驗起點高度會漏掉帶膠側",
+      "正確：依相鄰牆定帶膠邊並保留試合",
+      "帶膠邊不得露於飾面正面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SnapCab 水平內裝飾板原廠手冊 177",
+        "url": "https://elevator.snapcab.com/wp-content/plugins/resources-files/files/3_Installation/Wall%20Panel/Horizontal%20Wall%20Panel%20Installation.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3435",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3435,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態車廂壁板樣間組裝及查驗",
+    "question": "SnapCab 靜態裝飾樣間的上段平飾縫條對到橫楣，但與下段相差一截。場內只查上段顏色相符。還需補哪個交接？",
+    "options": [
+      "只需統一亮度",
+      "讓上段離開既有下段，以後用補漆連起",
+      "依卷材原包裝方向安裝，不比現場",
+      "依原廠讓上段貼對下段與橫楣的樣件，查帶膠側與接合連續"
+    ],
+    "answer": 3,
+    "solution": "手冊把上段放入時的相鄰基準明示為既有下段及橫楣，亦要求該段帶膠側對近橫楣。顏色一致不能說明邊界已接對，要趁上段尚未完全貼合前先確認這兩個介面，再留實樣對照。",
+    "explanation": "手冊把上段放入時的相鄰基準明示為既有下段及橫楣，亦要求該段帶膠側對近橫楣。顏色一致不能說明邊界已接對，要趁上段尚未完全貼合前先確認這兩個介面，再留實樣對照。",
+    "optionExplanations": [
+      "光澤不會改變段件所在位置",
+      "補漆不是跨接件的定位",
+      "包裝方向不能定橫楣對位",
+      "正確：同時檢查上、下分段及近端位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SnapCab 水平內裝飾板原廠手冊 177",
+        "url": "https://elevator.snapcab.com/wp-content/plugins/resources-files/files/3_Installation/Wall%20Panel/Horizontal%20Wall%20Panel%20Installation.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3436",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3436,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態車廂壁板樣間組裝及查驗",
+    "question": "靜態樣間的 SnapCab 踢腳飾板要在兩轉角間試配，班組把它懸高並停在直向飾條之前，形成兩側明顯缺口。原廠預組細部怎麼查？",
+    "options": [
+      "查踢腳居中跨覆指定位的飾條，並以完成地面為貼合基準",
+      "把踢腳墊高形成另一條陰縫",
+      "只比踢腳飾面字樣有無倒置",
+      "將相鄰直飾條全移除使踢腳能獨立看"
+    ],
+    "answer": 0,
+    "solution": "原廠把平踢腳放兩轉角間，於下方以地面為貼合基準，並跨到指定的飾縫條處。從正面看高度漂亮不代表旁接細部吻合；乾式樣板宜同時查兩端位置、重疊情形和地面界面。",
+    "explanation": "原廠把平踢腳放兩轉角間，於下方以地面為貼合基準，並跨到指定的飾縫條處。從正面看高度漂亮不代表旁接細部吻合；乾式樣板宜同時查兩端位置、重疊情形和地面界面。",
+    "optionExplanations": [
+      "正確：按原廠的三項鄰接條件查",
+      "擅提高會改變地面界面",
+      "文字方向無法消除缺口",
+      "拆除其他核准部品不是原收口做法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SnapCab 水平內裝飾板原廠手冊 177",
+        "url": "https://elevator.snapcab.com/wp-content/plugins/resources-files/files/3_Installation/Wall%20Panel/Horizontal%20Wall%20Panel%20Installation.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3437",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3437,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態車廂壁板樣間組裝及查驗",
+    "question": "SnapCab 的下段承槽 Binder 用隨箱墊塊暫在地面樣板標高。手冊後續還有配合檢查。何者合理？",
+    "options": [
+      "把臨時墊塊認作永久可見外飾",
+      "以乾淨平整平台與暫墊設定承槽高度，完成對位及固定後依程序移除暫墊",
+      "設完高度立即把墊塊黏死",
+      "只要墊塊同色就不用驗承槽的位置"
+    ],
+    "answer": 1,
+    "solution": "手冊用臨時踢腳定位塊作高程基準，並不是把方塊永久留在飾板下。承槽仍要做位置、方正和高度查核，後續固定完成再撤臨時件及清潔；地面樣品應分清定位工具和交付部件。",
+    "explanation": "手冊用臨時踢腳定位塊作高程基準，並不是把方塊永久留在飾板下。承槽仍要做位置、方正和高度查核，後續固定完成再撤臨時件及清潔；地面樣品應分清定位工具和交付部件。",
+    "optionExplanations": [
+      "臨時件不是指定永久飾材",
+      "正確：依次查定位、固定及撤件",
+      "黏死工具會使原工序無法完成",
+      "顏色不是承槽標高或定位的依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SnapCab 水平內裝飾板原廠手冊 177",
+        "url": "https://elevator.snapcab.com/wp-content/plugins/resources-files/files/3_Installation/Wall%20Panel/Horizontal%20Wall%20Panel%20Installation.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3438",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3438,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態車廂壁板樣間組裝及查驗",
+    "question": "SnapCab 樣板兩支踢腳承槽在同一量測基準讀出左端 121.5、右端 124.0 mm；本案核准樣差不得逾 1.0 mm。哪項判定正確？",
+    "options": [
+      "兩值平均正好可視為同高",
+      "只有較高的端頭正確，可先完成全部飾板",
+      "相差 2.5 mm 超允差，先校承槽方正與標高再複驗",
+      "公差是把兩端相加後才核"
+    ],
+    "answer": 2,
+    "solution": "原廠要求角部承槽方正且同高；依本案自訂高差取兩標高相減，結果二點五毫米，高於一毫米允差。應在裝上多道飾板前調整承槽並用相同基準重測，而非用垂直完成面來掩飾交角高差。",
+    "explanation": "原廠要求角部承槽方正且同高；依本案自訂高差取兩標高相減，結果二點五毫米，高於一毫米允差。應在裝上多道飾板前調整承槽並用相同基準重測，而非用垂直完成面來掩飾交角高差。",
+    "optionExplanations": [
+      "平均值沒有反映兩端差值",
+      "缺乏共同設計標高不能獨斷高者正確",
+      "正確：差值與查驗措施均符合題設",
+      "相加不代表兩端高差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SnapCab 水平內裝飾板原廠手冊 177",
+        "url": "https://elevator.snapcab.com/wp-content/plugins/resources-files/files/3_Installation/Wall%20Panel/Horizontal%20Wall%20Panel%20Installation.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3439",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3439,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態車廂壁板樣間組裝及查驗",
+    "question": "SnapCab 3/8 吋薄飾板樣件的頂蓋需做收頭，工班拿 5/8 吋的插入位置比對，認為尺寸較短可硬塞同槽。何者正確？",
+    "options": [
+      "兩厚度都是頂蓋，一律入同樣板槽",
+      "只量頂蓋長度，厚度不用分",
+      "頂蓋不能接薄板，只能留裸邊",
+      "依 3/8 吋圖查鋼片位於頂板後方，不沿用較厚板的入槽做法"
+    ],
+    "answer": 3,
+    "solution": "SnapCab 手冊分別畫出兩厚度的頂蓋配合，厚板靠頂蓋下緣進槽，薄板有鋼片滑至上板後方。縱使可見收尾長度相同，介面剖面不通用；該台地面樣查驗應以實際板厚及部件圖為準。",
+    "explanation": "SnapCab 手冊分別畫出兩厚度的頂蓋配合，厚板靠頂蓋下緣進槽，薄板有鋼片滑至上板後方。縱使可見收尾長度相同，介面剖面不通用；該台地面樣查驗應以實際板厚及部件圖為準。",
+    "optionExplanations": [
+      "兩種板厚有明列的不同接法",
+      "料長正確不能證明載入方向",
+      "原廠另有薄板專用做法",
+      "正確：正確選擇薄板的配接位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SnapCab 水平內裝飾板原廠手冊 177",
+        "url": "https://elevator.snapcab.com/wp-content/plugins/resources-files/files/3_Installation/Wall%20Panel/Horizontal%20Wall%20Panel%20Installation.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3440",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3440,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態車廂壁板樣間組裝及查驗",
+    "question": "SnapCab 靜態樣間中正面飾板有彩色膠帶用於對齊，供應商準備開箱即全部撕除。哪項做法較妥？",
+    "options": [
+      "保留安裝時用的標示直至分牆與分層核對完成，再依交付程序清除",
+      "先撕掉再看紋理分出背牆和側牆",
+      "一律把彩帶永久保留作設計線",
+      "任意改換顏色再由下一工班猜其意義"
+    ],
+    "answer": 0,
+    "solution": "原廠在板面留有彩帶協助各面板對齊，最後清理才去掉餘留貼紙、紙帶及保護膜。彩帶不屬最後飾面，卻是在追料與排板時的暫時標記；應對圖記錄各段就位後才拆除，以免弄錯哪面板歸哪一側。",
+    "explanation": "原廠在板面留有彩帶協助各面板對齊，最後清理才去掉餘留貼紙、紙帶及保護膜。彩帶不屬最後飾面，卻是在追料與排板時的暫時標記；應對圖記錄各段就位後才拆除，以免弄錯哪面板歸哪一側。",
+    "optionExplanations": [
+      "正確：保住暫時識別功能並交成乾淨面",
+      "外觀紋理不一定可代替施工標識",
+      "原廠將殘留帶列為清理項目",
+      "顏色語義不能任意換後不告知"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SnapCab 水平內裝飾板原廠手冊 177",
+        "url": "https://elevator.snapcab.com/wp-content/plugins/resources-files/files/3_Installation/Wall%20Panel/Horizontal%20Wall%20Panel%20Installation.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3441",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3441,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態車廂壁板樣間組裝及查驗",
+    "question": "SnapCab 水平飾板樣車逐層試組，上一道靠槽處有少量包材碎屑。班組看外面同線，不想每層查。下一步？",
+    "options": [
+      "先加下一道板，讓上方重量壓掉碎屑",
+      "各道安入前清接縫並核對齊，再依層序續作",
+      "只擦正面可見區，背部不用查",
+      "把異物視為臨時調高墊並留在槽內"
+    ],
+    "answer": 1,
+    "solution": "手冊針對續裝層要求清除接縫碎屑並逐道確認對位。可見面直不表示槽已完整貼合，小物也會介入相鄰兩片的卡接。查驗宜在新板蓋住現有接口以前完成，保留各道正確接合而非終樣才補正。",
+    "explanation": "手冊針對續裝層要求清除接縫碎屑並逐道確認對位。可見面直不表示槽已完整貼合，小物也會介入相鄰兩片的卡接。查驗宜在新板蓋住現有接口以前完成，保留各道正確接合而非終樣才補正。",
+    "optionExplanations": [
+      "壓碎異物仍不能確保接合面符合要求",
+      "正確：符合逐層的清潔及對位要求",
+      "可見面清潔與槽內殘留是不同情形",
+      "包材屑並不是核准的定位墊片"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SnapCab 水平內裝飾板原廠手冊 177",
+        "url": "https://elevator.snapcab.com/wp-content/plugins/resources-files/files/3_Installation/Wall%20Panel/Horizontal%20Wall%20Panel%20Installation.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3442",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3442,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態車廂壁板樣間組裝及查驗",
+    "question": "SnapCab 靜態地面樣中，工班準備依一般中間飾板的圖，逐片上膠到最頂道。原廠手冊對頂板有註解。如何核文件？",
+    "options": [
+      "所有高度照一般層一律塗膠",
+      "頂道擦掉所有配套固定件即可",
+      "按頂道的原廠例外，不用一般板的建築黏著劑，另核專用收口配套",
+      "以較厚膠點補頂蓋下缺口即可"
+    ],
+    "answer": 2,
+    "solution": "原廠在逐層說明下，另提示頂板避免使用一般建築黏著劑。這不代表頂板無需固定，而是要使用上段指定介面及頂蓋查驗；若圖上只抄中間板做法，應在樣板和工序卡中將頂道例外獨立標註。",
+    "explanation": "原廠在逐層說明下，另提示頂板避免使用一般建築黏著劑。這不代表頂板無需固定，而是要使用上段指定介面及頂蓋查驗；若圖上只抄中間板做法，應在樣板和工序卡中將頂道例外獨立標註。",
+    "optionExplanations": [
+      "漏掉手冊明列的頂板例外",
+      "無黏著劑不等於無接合件",
+      "正確：同時辨認材料例外和仍需驗的部件",
+      "膠塊不是按原廠配對的頂蓋收口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SnapCab 水平內裝飾板原廠手冊 177",
+        "url": "https://elevator.snapcab.com/wp-content/plugins/resources-files/files/3_Installation/Wall%20Panel/Horizontal%20Wall%20Panel%20Installation.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3443",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3443,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態車廂壁板樣間組裝及查驗",
+    "question": "Inpro 的靜態內裝示樣將每片牆板間的不鏽鋼退縫條寫成沒有其他作用的「色飾」。何者較精確？",
+    "options": [
+      "它是車廂外部構件標號",
+      "它與內板機能無關，可永久不裝",
+      "它只能當牆面任意填材",
+      "同時維持面板間一致陰縫表情及遮蔽所選內裝夾件，按部件圖驗收"
+    ],
+    "answer": 3,
+    "solution": "原廠部件圖將這類不鏽鋼退縫定位在面板之間，既建立一致的間列效果，也讓面板配套夾件不顯露。設計應同時說明可見寬度、位置和後方隱蔽介面，不能因外觀上只是一條線就剔除。",
+    "explanation": "原廠部件圖將這類不鏽鋼退縫定位在面板之間，既建立一致的間列效果，也讓面板配套夾件不顯露。設計應同時說明可見寬度、位置和後方隱蔽介面，不能因外觀上只是一條線就剔除。",
+    "optionExplanations": [
+      "退縫是本案內裝面板間部件",
+      "刪件會改變外觀及相鄰界面",
+      "有專案位置而非任意填材",
+      "正確：保留兩方面用途並由零件圖覆核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 車廂內裝部件與飾面",
+        "url": "https://www.inprocorp.com/resources/blog/parts-of-an-elevator-interior/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3444",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3444,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態車廂壁板樣間組裝及查驗",
+    "question": "Inpro 靜態樣車的金屬上楣飾帶要與下方踢腳色樣相符。製作圖把上楣直接等同於頂板表面，不另查邊部。何者較妥？",
+    "options": [
+      "將上楣飾帶與面板、頂板分列，核飾帶遮蔽及和底踢腳的設計配色",
+      "只要頂板厚度對便能代表上楣",
+      "先用底漆遮住全樣，取消上楣圖",
+      "一律將上楣改為主牆板同款非金屬表面"
+    ],
+    "answer": 0,
+    "solution": "原廠將上端飾帶視為牆面頂緣獨立的收邊，用於遮住指定部件並呼應下踢腳的材質外觀。它和頂板同處上端不代表是同一個部品，核樣要分開確認接合範圍及兩個可見帶完成是否符合設計。",
+    "explanation": "原廠將上端飾帶視為牆面頂緣獨立的收邊，用於遮住指定部件並呼應下踢腳的材質外觀。它和頂板同處上端不代表是同一個部品，核樣要分開確認接合範圍及兩個可見帶完成是否符合設計。",
+    "optionExplanations": [
+      "正確：正確區隔各部件及設計對照",
+      "頂板尺寸不能證明上楣的相鄰面",
+      "塗底漆不能重現收邊件剖面",
+      "擅換表面不符合已核准設計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 車廂內裝部件與飾面",
+        "url": "https://www.inprocorp.com/resources/blog/parts-of-an-elevator-interior/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3445",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3445,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態車廂壁板樣間組裝及查驗",
+    "question": "Inpro 已封樣的包覆式斜邊壁板到貨照片只有正面。供應商說畫風與色相同，即使邊部改另貼封條也可過。應加驗什麼？",
+    "options": [
+      "只查大面影像就可以",
+      "看成品樣及邊部剖面是否為核准連續包覆和斜邊，不把貼條當成等同",
+      "碰角全部覆紙後看不見即可",
+      "依板背出廠日期判斷邊緣正確"
+    ],
+    "answer": 1,
+    "solution": "原廠將全包覆及斜邊列為同款壁板的重點，有別於在可見邊另外拼貼一條材料。封樣驗收不應只比正面的紋色，還需以邊部樣件判定塗層或覆材是否連續及轉角是否為已同意的樣式。",
+    "explanation": "原廠將全包覆及斜邊列為同款壁板的重點，有別於在可見邊另外拼貼一條材料。封樣驗收不應只比正面的紋色，還需以邊部樣件判定塗層或覆材是否連續及轉角是否為已同意的樣式。",
+    "optionExplanations": [
+      "照片難以判讀完整周邊剖面",
+      "正確：同時查兩個實物特性及其核准狀態",
+      "遮擋不能代表瑕疵消失",
+      "出廠日期與工法無直接關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro 車廂內裝部件與飾面",
+        "url": "https://www.inprocorp.com/resources/blog/parts-of-an-elevator-interior/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3446",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3446,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態內裝樣件飾縫及料單",
+    "question": "Inpro 靜態牆板樣的首排直向退縫條比板高。品管員以兩者必須兩端等長為由拒收。哪個判斷符合原廠堆疊細部？",
+    "options": [
+      "裁除兩端讓等長即可",
+      "把退縫線高出部分全露在底端",
+      "首排飾條下緣外觀齊板，向上留出藏入橫條的長度",
+      "退縫長度只按建築樓高比例決定"
+    ],
+    "answer": 2,
+    "solution": "手冊說明直向飾縫略長，是為了讓上端藏入橫向飾條，而首排下緣外觀看齊板底。尺量要辨識可見長度與藏接所需長度，不應一見物料較長便裁短，或把多出的段落轉到可見底部。",
+    "explanation": "手冊說明直向飾縫略長，是為了讓上端藏入橫向飾條，而首排下緣外觀看齊板底。尺量要辨識可見長度與藏接所需長度，不應一見物料較長便裁短，或把多出的段落轉到可見底部。",
+    "optionExplanations": [
+      "削短可能破壞原藏接長度",
+      "多出的長度不應改在底端外露",
+      "正確：符合首排齊底及上端藏合兩項",
+      "大樓樓高與指定飾縫尺寸不是同一基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro Ascend 飾板及飾縫原廠手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/ascend-elevator-protection-systems---panel-installation_installation-instruction.pdf#page=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3447",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3447,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態內裝樣件飾縫及料單",
+    "question": "Inpro 靜態樣間飾縫工序卡把單面泡棉帶寫成沿夾件凹槽貼，而把雙面帶列作跨夾間缺口。如何核？",
+    "options": [
+      "照單放行，兩種泡棉帶質地相同",
+      "兩種帶皆應貼在可見正面",
+      "把兩種帶合成一種永久填縫塊",
+      "按手冊令單面帶跨夾間缺口、雙面帶入配套凹槽，分別驗用途"
+    ],
+    "answer": 3,
+    "solution": "原廠把兩種泡棉帶分開描述，單面帶跨接缺口，雙面帶放入夾件凹位以接飾縫。特製細部若將兩者互換，外觀看似平順仍不表示後部做對。應在和飾條合起之前記錄材料與實際位置。",
+    "explanation": "原廠把兩種泡棉帶分開描述，單面帶跨接缺口，雙面帶放入夾件凹位以接飾縫。特製細部若將兩者互換，外觀看似平順仍不表示後部做對。應在和飾條合起之前記錄材料與實際位置。",
+    "optionExplanations": [
+      "相同本體外觀不表示兩面構造和用途相同",
+      "可見面不是所列夾件及凹槽",
+      "合併會使兩位置之一或兩者用途不明",
+      "正確：對應兩類形制及工序放置要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro Ascend 飾板及飾縫原廠手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/ascend-elevator-protection-systems---panel-installation_installation-instruction.pdf#page=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3448",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3448,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態內裝樣件飾縫及料單",
+    "question": "Inpro 的牆面樣品橫帶正在排第一道。兩端擋件已放，平邊卻超出第一次就位的板邊。應在哪一步修正？",
+    "options": [
+      "每道核平邊和板端齊平並完成該道交接，再續排",
+      "等全部列完再從頂把擋件扳回齊面",
+      "只要第一道橫縫顏色正確",
+      "把擋件轉成裝飾拋光凸緣就可交付"
+    ],
+    "answer": 0,
+    "solution": "原廠要求各排後確認飾條擋件的平邊與板列端部整齊且逐道維持，不能到最後只從同一角度看。第一道偏出台面時便應先調正，未修直接續排會把偏位保留到上層各條收口。",
+    "explanation": "原廠要求各排後確認飾條擋件的平邊與板列端部整齊且逐道維持，不能到最後只從同一角度看。第一道偏出台面時便應先調正，未修直接續排會把偏位保留到上層各條收口。",
+    "optionExplanations": [
+      "正確：按每排完成的工序查齊邊",
+      "先隱蔽再調易累積錯位",
+      "顏色與實際平邊位置分屬兩項",
+      "擅改部件角色不是核准處理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro Ascend 飾板及飾縫原廠手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/ascend-elevator-protection-systems---panel-installation_installation-instruction.pdf#page=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3449",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3449,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態內裝樣件飾縫及料單",
+    "question": "Inpro 地面樣組某一橫排三片及已核定的縫合計成品端到端 1220 mm，草圖只將中間單片 410 mm 填為原應橫跨該排的橫飾縫料長。尺寸差及處置？",
+    "options": [
+      "應保留 410 mm，三片分開才不用查全長",
+      "差 810 mm，按整排端到端核定料長",
+      "差 1220 mm，用兩個欄位直接相加",
+      "差 410 mm，改只用板寬平均"
+    ],
+    "answer": 1,
+    "solution": "手冊指出橫飾條自該排一側到另一側的長等於整排板端到端，不是單一片板的外廓。本題核定整排一千二百二十毫米，和誤錄四百一十相差八百一十毫米；修正需回到原列排版及尺寸基準。",
+    "explanation": "手冊指出橫飾條自該排一側到另一側的長等於整排板端到端，不是單一片板的外廓。本題核定整排一千二百二十毫米，和誤錄四百一十相差八百一十毫米；修正需回到原列排版及尺寸基準。",
+    "optionExplanations": [
+      "把零件實際所跨範圍縮為單板",
+      "正確：按兩個不同幾何欄位求差並修正",
+      "數值和算式均非整排減誤錄",
+      "板寬平均不代表整排總長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro Ascend 飾板及飾縫原廠手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/ascend-elevator-protection-systems---panel-installation_installation-instruction.pdf#page=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3450",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3450,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態內裝樣件飾縫及料單",
+    "question": "Inpro 地面樣間的現有牆型底部有已核准的成型凹座，圖樣按原廠「有突出底緣」方案。工班完成首道板後，底擋上的橫飾線被當成多餘。如何處置？",
+    "options": [
+      "有底擋就可取消任何橫飾條",
+      "可按標準平面牆直接結案",
+      "保留原廠特殊底擋遮縫配置，按現有底緣及首排細部核對",
+      "只看上端頂飾，不用回查底部"
+    ],
+    "answer": 2,
+    "solution": "手冊將帶成型凹緣或突出唇的情形作為特殊底部，要求於首排完成後補相應橫飾於底擋上。按平牆通常圖施工可能遺漏這件，應以具有成型底部的樣板剖面確認料件及是否確實覆到需收處。",
+    "explanation": "手冊將帶成型凹緣或突出唇的情形作為特殊底部，要求於首排完成後補相應橫飾於底擋上。按平牆通常圖施工可能遺漏這件，應以具有成型底部的樣板剖面確認料件及是否確實覆到需收處。",
+    "optionExplanations": [
+      "底擋配上飾條是本款分支所需",
+      "平牆圖不能代表有突出底緣",
+      "正確：依已核准的特殊底部交接查驗",
+      "上端檢點未確認底擋外觀與配件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro Ascend 飾板及飾縫原廠手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/ascend-elevator-protection-systems---panel-installation_installation-instruction.pdf#page=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3451",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3451,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態內裝樣件飾縫及料單",
+    "question": "Inpro 靜態樣件的最後一排預裝後，發現頂飾帶無法順利坐進兩端飾條擋件，拆圖看到擋件上端依標高直接平截。該查哪個原廠處理意圖？",
+    "options": [
+      "用更厚頂板遮住所有卡住處",
+      "平截與斜截都是任何裝配的通例",
+      "把上邊整段永遠不裝",
+      "依末排乾試標線和指定斜收確認頂飾帶有就位空間"
+    ],
+    "answer": 3,
+    "solution": "手冊在最後一排先乾試找頂邊，配合擋件的斜收以容許上端飾帶進位。查驗應辨識末排板的實際界面及位置，而不是把每道均畫成直截終點；發現干涉先回圖討論樣板，不扳折可見飾材。",
+    "explanation": "手冊在最後一排先乾試找頂邊，配合擋件的斜收以容許上端飾帶進位。查驗應辨識末排板的實際界面及位置，而不是把每道均畫成直截終點；發現干涉先回圖討論樣板，不扳折可見飾材。",
+    "optionExplanations": [
+      "覆蓋外觀不能讓飾帶入位",
+      "手冊此處有明確斜收意圖",
+      "取消上邊會改變原設計",
+      "正確：依試配及實際收頭剖面發現干涉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro Ascend 飾板及飾縫原廠手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/ascend-elevator-protection-systems---panel-installation_installation-instruction.pdf#page=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3452",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3452,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態內裝樣件飾縫及料單",
+    "question": "Inpro 靜態壁板頂端收口的核准型式不包含整條 Frieze，卻有外露夾件。收料員以未附整條金屬飾帶列缺件，應採何種查驗？",
+    "options": [
+      "查不附上楣飾帶分支所用的夾件蓋片，依核准的部件類別收料",
+      "所有型式皆須同樣整條 Frieze",
+      "不附整條帶必須將夾件一律裸露",
+      "借另一工項的玻璃條作通用蓋片"
+    ],
+    "answer": 0,
+    "solution": "手冊在沒有上楣飾帶或有特定突緣時，另列夾件蓋的分支。收料要知道哪一件是設計已排除、哪一件取代外觀收口，不按其他型式全套料單驗；樣板應比可見界面與該分支原廠剖面。",
+    "explanation": "手冊在沒有上楣飾帶或有特定突緣時，另列夾件蓋的分支。收料要知道哪一件是設計已排除、哪一件取代外觀收口，不按其他型式全套料單驗；樣板應比可見界面與該分支原廠剖面。",
+    "optionExplanations": [
+      "正確：把確切分支與其配套零件一併查",
+      "原廠不是只提供一種頂端處理",
+      "少全帶仍可按圖裝專用蓋件",
+      "其他工項蓋條未證明適用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inpro Ascend 飾板及飾縫原廠手冊",
+        "url": "https://www.inprocorp.com/globalassets/resource-documents/ascend-elevator-protection-systems---panel-installation_installation-instruction.pdf#page=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3453",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3453,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態內裝樣件飾縫及料單",
+    "question": "FabACab 樣本規格納入本案，外露面有三種不同飾材，每一種至少兩片、各至少 63×38 mm。樣板庫已有四片合尺寸，但分屬甲、乙各兩片，丙無。最低如何補？",
+    "options": [
+      "四片數量已過即可",
+      "需另補丙兩片達標樣，不能由甲乙取代",
+      "只補丙一片，總數達五",
+      "所有材質必須補兩片，共再補六片"
+    ],
+    "answer": 1,
+    "solution": "原廠樣本條款是按每項外露飾面配置兩份，不是任意四片或任由某一種多備。題設甲乙已各達兩片，只缺丙的兩片，而且每一片仍應達指定長寬尺寸及能顯示對應顏色和表面品質。",
+    "explanation": "原廠樣本條款是按每項外露飾面配置兩份，不是任意四片或任由某一種多備。題設甲乙已各達兩片，只缺丙的兩片，而且每一片仍應達指定長寬尺寸及能顯示對應顏色和表面品質。",
+    "optionExplanations": [
+      "按種類核查仍缺丙",
+      "正確：正確按指定材種補到最低份數及尺寸",
+      "丙只有一片不符合每種要求",
+      "甲乙已備妥不必無故重交"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FabACab 車廂內裝成套材料規格 14 27 00",
+        "url": "https://fabacab.com/wp-content/uploads/2025/11/Fabacab-Specification-11.11.2025.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3454",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3454,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態內裝樣件飾縫及料單",
+    "question": "依 FabACab 採用的基腳剖面，鋼製基腳總高 5 吋，可視高度 4 吋。就名目剖面核量，圖面應如何標示隱藏份量，而非誤寫為缺料？",
+    "options": [
+      "整片必須隱藏 5 吋",
+      "可視 4 吋等於被遮部分",
+      "總高扣可視高，名義藏接為 1 吋",
+      "再加可視與總高，藏接為 9 吋"
+    ],
+    "answer": 2,
+    "solution": "原廠規格寫基腳的料件高及露出高度為兩個不同檢點。依題設五減四等於一吋，這是被相鄰件遮住的名義量；不應只量可見四吋便說短了一吋，應對剖面證明安裝後外觀及內部都相符。",
+    "explanation": "原廠規格寫基腳的料件高及露出高度為兩個不同檢點。依題設五減四等於一吋，這是被相鄰件遮住的名義量；不應只量可見四吋便說短了一吋，應對剖面證明安裝後外觀及內部都相符。",
+    "optionExplanations": [
+      "全部隱藏與四吋外露相矛盾",
+      "把露出部分誤認隱藏",
+      "正確：正確以總量減可見量",
+      "相加不會得藏在兩者之差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FabACab 車廂內裝成套材料規格 14 27 00",
+        "url": "https://fabacab.com/wp-content/uploads/2025/11/Fabacab-Specification-11.11.2025.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3455",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3455,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態內裝樣件飾縫及料單",
+    "question": "FabACab 靜態樣間牆面陰影線按原廠採名義 3 mm 寬、凹入 1.5 mm。現場印成正面平的黑色線，線寬對了。允收嗎？",
+    "options": [
+      "黑線顏色對，凹深可忽略",
+      "不必量線，驗整板可拆即可",
+      "將線整段加高成凸帶也相當",
+      "不可，只驗線寬漏掉核定凹入剖面，應按圖查實體"
+    ],
+    "answer": 3,
+    "solution": "型錄將黑色陰影線的可見線寬與進入表面的凹深分開寫，兩項是立面和剖面不同尺寸。印刷能重現顏色和寬度卻不會形成實體深度。應實測凹面及合位，而不是僅以正面照片當件型驗收。",
+    "explanation": "型錄將黑色陰影線的可見線寬與進入表面的凹深分開寫，兩項是立面和剖面不同尺寸。印刷能重現顏色和寬度卻不會形成實體深度。應實測凹面及合位，而不是僅以正面照片當件型驗收。",
+    "optionExplanations": [
+      "色彩和剖面不能互相替代",
+      "可拆性沒有陰影線量測資料",
+      "凸起不是核准凹入做法",
+      "正確：同時辨認線寬及形體落差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FabACab 車廂內裝成套材料規格 14 27 00",
+        "url": "https://fabacab.com/wp-content/uploads/2025/11/Fabacab-Specification-11.11.2025.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3456",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3456,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態內裝樣件飾縫及料單",
+    "question": "FabACab AIR 不鏽鋼面板樣在供貨表同列四邊翻折及開角。驗料員以「所有開角都是漏加工」要求磨平四周。應如何查？",
+    "options": [
+      "原廠同時列了四側翻邊與標準開角，按核准樣件比對，勿只看開角便當缺陷",
+      "有開角必定沒有翻邊",
+      "把全厚三向磨平，便能恢復原廠開角",
+      "所有露邊均裝 CORE 用純 PVC 條即可簽收"
+    ],
+    "answer": 0,
+    "solution": "AIR 的標準出廠邊形可以同時有四側折回與角未閉合，兩項並不互相排斥。材料查驗需要對照該款細部和批准樣品，區分設計開口及實際受損的位置，不能以別款面板包邊方式自行重製。",
+    "explanation": "AIR 的標準出廠邊形可以同時有四側折回與角未閉合，兩項並不互相排斥。材料查驗需要對照該款細部和批准樣品，區分設計開口及實際受損的位置，不能以別款面板包邊方式自行重製。",
+    "optionExplanations": [
+      "正確：正確辨認原廠兩項標準邊部組成",
+      "開角與翻邊可以共存",
+      "擅磨會破壞原廠成品剖面與邊緣",
+      "CORE 封邊不是 AIR 配套的自動替代"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FabACab 車廂內裝成套材料規格 14 27 00",
+        "url": "https://fabacab.com/wp-content/uploads/2025/11/Fabacab-Specification-11.11.2025.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3457",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3457,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態內裝樣件飾縫及料單",
+    "question": "FabACab 的 Bridgetown 核准三條水平面材，中間是不鏽鋼飾板，頂、底用裝飾薄板。圖面把三條全標成同一色板，料單應怎麼修？",
+    "options": [
+      "三條位置相近故全部改為不鏽鋼",
+      "按型款頂底和中段的不同飾面重列，核各分層封樣",
+      "改依包裝上先取的色面材決定",
+      "只把中央板切得更長，不必改材料"
+    ],
+    "answer": 1,
+    "solution": "規格將 Bridgetown 頂、底標為裝飾薄板及其背層，中間選定不鏽鋼飾面。分層的料號及顏色若全混在一起，完全相同的板寬仍可能供錯材；應以標示高度、指定位置和封樣三者相互核對。",
+    "explanation": "規格將 Bridgetown 頂、底標為裝飾薄板及其背層，中間選定不鏽鋼飾面。分層的料號及顏色若全混在一起，完全相同的板寬仍可能供錯材；應以標示高度、指定位置和封樣三者相互核對。",
+    "optionExplanations": [
+      "把原設計上下材質一律換掉",
+      "正確：依各層指定面材列料和檢驗",
+      "包裝次序不是本案放樣基準",
+      "板長不能解決三層面材類型錯配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FabACab 車廂內裝成套材料規格 14 27 00",
+        "url": "https://fabacab.com/wp-content/uploads/2025/11/Fabacab-Specification-11.11.2025.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3458",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3458,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態內裝樣件飾縫及料單",
+    "question": "FabACab 材料替換審查，設計訂 La Vega 以左後角的紋理金屬飾塊作特色，現物強調色彩相同但移到右側。該查何項？",
+    "options": [
+      "同樣紋色就不用比位置",
+      "後角任一邊都同樣達標",
+      "按面板製作圖驗每片角部飾塊的位置與方向，勿用材質值覆蓋平面位置",
+      "同一面板可拿黑陰影線位置代替角飾選件"
+    ],
+    "answer": 2,
+    "solution": "La Vega 資料特別提多片內裝板左後角的個別紋理飾面，而非任意把顏色分散於各片。驗收時要回到共同視向，辨認哪塊板的哪個角及圖的觀看方向，避免一項材料對卻造成整組方向反排。",
+    "explanation": "La Vega 資料特別提多片內裝板左後角的個別紋理飾面，而非任意把顏色分散於各片。驗收時要回到共同視向，辨認哪塊板的哪個角及圖的觀看方向，避免一項材料對卻造成整組方向反排。",
+    "optionExplanations": [
+      "忽略設計指定的位置",
+      "左右不能單從用材相近視為等值",
+      "正確：查型號、角位及各片方向",
+      "陰影線及紋理金屬為不同飾件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FabACab 車廂內裝成套材料規格 14 27 00",
+        "url": "https://fabacab.com/wp-content/uploads/2025/11/Fabacab-Specification-11.11.2025.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3459",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3459,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "靜態內裝樣件飾縫及料單",
+    "question": "FabACab 靜態樣間合同將某款回折側牆板列為另加價才納入的選配，發包圖卻只核正後與側牆便認定整包都有。如何釐清？",
+    "options": [
+      "任意將正後板折到回折處作同一件",
+      "工廠包若相同高度就必然有回折側牆",
+      "只修改完成照標題即可",
+      "在核准剖面和供貨清單中獨立確認回折側牆選配，不由標準板推定包含"
+    ],
+    "answer": 3,
+    "solution": "規格把後牆、側牆及可選回折牆分列，顯示看似同一牆面工程仍有供貨界線。應在送審與收料時核所選配及方位，若契約未清楚就回圖與料單確認，而不是拆改其他段件填空。",
+    "explanation": "規格把後牆、側牆及可選回折牆分列，顯示看似同一牆面工程仍有供貨界線。應在送審與收料時核所選配及方位，若契約未清楚就回圖與料單確認，而不是拆改其他段件填空。",
+    "optionExplanations": [
+      "會混用不同牆段構件",
+      "共同標高不能證明另項有含在箱內",
+      "改照片標名未解決供貨範圍",
+      "正確：可溯及實物、圖面及已選的配套"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FabACab 車廂內裝成套材料規格 14 27 00",
+        "url": "https://fabacab.com/wp-content/uploads/2025/11/Fabacab-Specification-11.11.2025.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2696",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2696,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：熱浸透率",
+    "question": "樣品並排放在室內直至表面溫度相同。人觸碰較冷的兩種樣品，想建立能反映初期抽取手部熱量的材料指標。在理想短時間熱傳裡，哪一個最切題？",
+    "options": [
+      "熱浸透率，其同時涉及熱導率與體積熱容量",
+      "靜止時的內外風壓差",
+      "無接觸時的表面顏色",
+      "樣片在平面圖上的標號"
+    ],
+    "answer": 0,
+    "solution": "熱浸透率又稱熱感率，可以描述固體起初與接觸物交換熱的能力。即使量得相同的初始表溫，不同固體仍可能從較暖的觸頭吸走不同程度的熱。要用這個指標解釋觸感，仍應限定初始溫度、接觸方式和取樣時間。",
+    "explanation": "熱浸透率又稱熱感率，可以描述固體起初與接觸物交換熱的能力。即使量得相同的初始表溫，不同固體仍可能從較暖的觸頭吸走不同程度的熱。要用這個指標解釋觸感，仍應限定初始溫度、接觸方式和取樣時間。",
+    "optionExplanations": [
+      "正確：同時考慮導熱及每單位體積可容納熱量",
+      "風壓不反映題設固體接觸初期熱傳",
+      "顏色可能影響照射條件，但不是此接觸指標",
+      "標號不量化任何熱性質"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Obata 等：Engineering Evaluation of Tactile Warmth for Wood",
+        "url": "https://www.jstage.jst.go.jp/article/ijsmer1993/10/1/10_1_14/_article"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2697",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2697,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：熱浸透率",
+    "question": "樣品甲與乙的熱導率相同，甲的體積熱容量恰為乙的四倍。在材料均質且性質固定時，依熱浸透率 e＝√(kρc)，甲的 e 為乙的幾倍？",
+    "options": [
+      "四倍",
+      "兩倍",
+      "二分之一倍",
+      "十六倍"
+    ],
+    "answer": 1,
+    "solution": "體積熱容量是密度乘比熱。兩種材料的導熱係數相同時，在熱浸透率的比值中可以消掉，剩下體積熱容量比例的平方根；四倍在開根號後成為兩倍。若把性質排序套用到實際觸摸，還要固定溫度與接觸的邊界。",
+    "explanation": "體積熱容量是密度乘比熱。兩種材料的導熱係數相同時，在熱浸透率的比值中可以消掉，剩下體積熱容量比例的平方根；四倍在開根號後成為兩倍。若把性質排序套用到實際觸摸，還要固定溫度與接觸的邊界。",
+    "optionExplanations": [
+      "未對容量比開根號",
+      "正確：四的平方根是二",
+      "把第一個樣品除以第二個樣品的方向顛倒",
+      "將已知體積熱容量的比值又平方了一次"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Obata 等：Engineering Evaluation of Tactile Warmth for Wood",
+        "url": "https://www.jstage.jst.go.jp/article/ijsmer1993/10/1/10_1_14/_article"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2698",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2698,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：熱浸透率",
+    "question": "有三種材料的熱導率 k 以 W/(m·K) 給出，體積熱容量 C 以 J/(m³·K) 給出。甲 k＝0.20、C＝1,800,000；乙 k＝0.80、C＝450,000；丙 k＝0.50、C＝1,000,000。依 e＝√(kC)，排序何者正確？",
+    "options": [
+      "甲 > 乙 > 丙",
+      "丙 > 乙 > 甲",
+      "丙 > 甲＝乙",
+      "乙 > 丙 > 甲"
+    ],
+    "answer": 2,
+    "solution": "對熱浸透率作大小比較，可先算平方根內的乘積，因為正值的平方根不改排序。甲與乙各為三十六萬，儘管導熱率和容量差很多，這項熱浸透率卻一樣；丙算出五十萬所以較高。這不表示甲乙的熱擴散速度也一樣。",
+    "explanation": "對熱浸透率作大小比較，可先算平方根內的乘積，因為正值的平方根不改排序。甲與乙各為三十六萬，儘管導熱率和容量差很多，這項熱浸透率卻一樣；丙算出五十萬所以較高。這不表示甲乙的熱擴散速度也一樣。",
+    "optionExplanations": [
+      "不能只按容量或按照試樣排列",
+      "甲乙的根號內乘積相同，兩者不得分高低",
+      "正確：乘積五十萬高於相同的兩個三十六萬",
+      "乙導熱率較高，但容量較低，不能單憑導熱率判斷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Obata 等：Engineering Evaluation of Tactile Warmth for Wood",
+        "url": "https://www.jstage.jst.go.jp/article/ijsmer1993/10/1/10_1_14/_article"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2699",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2699,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：熱浸透率",
+    "question": "在接觸熱傳計算中輸入 k＝0.36 W/(m·K)，密度 900 kg/m³，比熱 1,600 J/(kg·K)。試件的 e＝√(kρc) 為何？",
+    "options": [
+      "1,440 J/(m²·K·s^0.5)",
+      "518,400 J/(m²·K·s^0.5)",
+      "0.00000025 J/(m²·K·s^0.5)",
+      "720 J/(m²·K·s^0.5)"
+    ],
+    "answer": 3,
+    "solution": "先把密度與質量比熱相乘得到體積熱容量，一百四十四萬焦耳每立方公尺每克耳文。將此值乘以零點三六再開根號，得到七百二十。題目要求的是初期接觸的熱性質，若以導熱率除容量則會得到另一物理量熱擴散率。",
+    "explanation": "先把密度與質量比熱相乘得到體積熱容量，一百四十四萬焦耳每立方公尺每克耳文。將此值乘以零點三六再開根號，得到七百二十。題目要求的是初期接觸的熱性質，若以導熱率除容量則會得到另一物理量熱擴散率。",
+    "optionExplanations": [
+      "並非根號內乘積的平方根",
+      "這只是根號內的數值",
+      "此數值是材料熱擴散率的量級，且單位不符",
+      "正確：將三項乘積開根號即得"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Obata 等：Engineering Evaluation of Tactile Warmth for Wood",
+        "url": "https://www.jstage.jst.go.jp/article/ijsmer1993/10/1/10_1_14/_article"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2700",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2700,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：理想介面",
+    "question": "同一個較暖的標準觸頭接觸兩片表溫相同的冷樣片。假定樣品足夠厚，兩側均質、沒有接觸熱阻，且僅作初期判讀。若甲樣片的熱浸透率較大，哪項成立？",
+    "options": [
+      "甲的接觸面溫度較靠近樣片初始溫度",
+      "甲一定比乙有更高的初始表面溫度",
+      "兩案接觸面都必恰為兩初始溫度的算術平均",
+      "甲的介面必比觸頭原始溫度更高"
+    ],
+    "answer": 0,
+    "solution": "理想介面溫度是接觸雙方初溫依熱浸透率加權的平均值。甲的熱浸透率較大，較冷樣片自身溫度取得較大權重，介面就更接近初始冷側。題設兩樣片初溫相等，比較的是接觸後的共同界面狀態，而非預先的表面溫差。",
+    "explanation": "理想介面溫度是接觸雙方初溫依熱浸透率加權的平均值。甲的熱浸透率較大，較冷樣片自身溫度取得較大權重，介面就更接近初始冷側。題設兩樣片初溫相等，比較的是接觸後的共同界面狀態，而非預先的表面溫差。",
+    "optionExplanations": [
+      "正確：較大熱浸透率的一側在加權中份量較大",
+      "兩樣片初溫相同是問題前提",
+      "只有兩側熱浸透率相等時才會取等權平均",
+      "理想未加熱的介面溫度不會超出兩初溫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Effting 等：Evaluation of the Thermal Comfort in Contact with Ceramic Tiles",
+        "url": "https://revistas.ufpr.br/reterm/article/view/61856"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2701",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2701,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：理想介面",
+    "question": "半無限試體的理想接觸模型採 Tᵢ＝(e₁T₁＋e₂T₂)/(e₁＋e₂)。較暖觸頭 34°C，e₁＝1,200；冷樣片 22°C，e₂＝600，同單位。求初期共同介面溫度。",
+    "options": [
+      "26°C",
+      "30°C",
+      "28°C",
+      "32°C"
+    ],
+    "answer": 1,
+    "solution": "將兩側溫度分別乘以各自熱浸透率後加總，再除以兩個權重的總和。本例較暖觸頭的權重是冷樣片的兩倍，因此共同介面在兩初溫之間而較靠近暖端。直接取兩溫度的算術平均會忽略材料的熱交換差異。",
+    "explanation": "將兩側溫度分別乘以各自熱浸透率後加總，再除以兩個權重的總和。本例較暖觸頭的權重是冷樣片的兩倍，因此共同介面在兩初溫之間而較靠近暖端。直接取兩溫度的算術平均會忽略材料的熱交換差異。",
+    "optionExplanations": [
+      "這是把冷、暖兩個權重對調的結果",
+      "正確：按暖端二比冷端一加權得到三十度",
+      "把兩種熱浸透率當成同值才會得到中點",
+      "數值過近暖端，不符本題權重比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Effting 等：Evaluation of the Thermal Comfort in Contact with Ceramic Tiles",
+        "url": "https://revistas.ufpr.br/reterm/article/view/61856"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2702",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2702,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：理想介面",
+    "question": "標準觸頭初溫 36°C、e 值 1,500，接觸初溫 21°C 的未知厚樣片。假設完美接觸、半無限，介面量得 27°C。以 e 值加權初溫反算，樣片 e 值是多少？",
+    "options": [
+      "750",
+      "1,000",
+      "2,250",
+      "3,750"
+    ],
+    "answer": 2,
+    "solution": "共同介面比暖側低九度，比冷側高六度。理想半無限模型下，當兩邊的熱通量一致，兩側熱浸透率乘各自的界面溫降量值應相等。未知樣片的熱浸透率因而等於暖觸頭的一千五百乘九再除六；這不代表有接觸熱阻時仍能如此反算。",
+    "explanation": "共同介面比暖側低九度，比冷側高六度。理想半無限模型下，當兩邊的熱通量一致，兩側熱浸透率乘各自的界面溫降量值應相等。未知樣片的熱浸透率因而等於暖觸頭的一千五百乘九再除六；這不代表有接觸熱阻時仍能如此反算。",
+    "optionExplanations": [
+      "此值相當於以錯誤的兩側溫差比例反推",
+      "把暖端與冷端距離的比例顛倒",
+      "正確：用熱通量相等條件計得兩千兩百五十",
+      "把加權後的未知樣片值與已知值相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Effting 等：Evaluation of the Thermal Comfort in Contact with Ceramic Tiles",
+        "url": "https://revistas.ufpr.br/reterm/article/view/61856"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2703",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2703,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：理想介面",
+    "question": "同樣的觸頭、室溫與接觸方式，乙試片原本比甲的熱浸透率大。兩試片改放在比觸頭更暖的環境並各自達到相同初溫，題設允許性質不變。接觸初期相對排序怎麼看？",
+    "options": [
+      "乙一定仍比甲更像冷物體",
+      "熱浸透率較大者必定是溫度低的一方",
+      "一旦試片較暖，熱浸透率便不再入式",
+      "乙的介面會更靠近較暖的試片初溫"
+    ],
+    "answer": 3,
+    "solution": "熱浸透率是關於熱交換的材料係數，不自帶表示冷或熱的符號。當試片比觸頭冷時，較大的材料權重可使介面偏冷；本題將試片初溫提高到觸頭以上，同一權重效果就使界面偏向暖側。先看溫差方向才能判斷結果。",
+    "explanation": "熱浸透率是關於熱交換的材料係數，不自帶表示冷或熱的符號。當試片比觸頭冷時，較大的材料權重可使介面偏冷；本題將試片初溫提高到觸頭以上，同一權重效果就使界面偏向暖側。先看溫差方向才能判斷結果。",
+    "optionExplanations": [
+      "忽略了題面將試片變成暖側",
+      "高熱浸透率與初始溫度是兩個不同條件",
+      "公式並未因熱流方向翻轉而失去權重",
+      "正確：試片權重大使接觸溫度更靠近其較高初溫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Effting 等：Evaluation of the Thermal Comfort in Contact with Ceramic Tiles",
+        "url": "https://revistas.ufpr.br/reterm/article/view/61856"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2704",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2704,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：理想介面",
+    "question": "同材質的兩塊厚試片經分別調溫，以同樣方式完全接觸。忽略接觸熱阻，初溫分別為 18°C 和 38°C，熱性質視為常數。理想初期取哪個介面溫度？",
+    "options": [
+      "28°C",
+      "18°C",
+      "38°C",
+      "20°C"
+    ],
+    "answer": 0,
+    "solution": "同材質並依題設忽略物性隨溫度變化，所以兩側熱浸透率相等。理想半無限模型的加權平均在此化成兩初始溫度的中點，即二十八攝氏度。二十度只是兩邊的溫差，不是介面溫度；兩端任一溫度也不能直接拿來代表介面。",
+    "explanation": "同材質並依題設忽略物性隨溫度變化，所以兩側熱浸透率相等。理想半無限模型的加權平均在此化成兩初始溫度的中點，即二十八攝氏度。二十度只是兩邊的溫差，不是介面溫度；兩端任一溫度也不能直接拿來代表介面。",
+    "optionExplanations": [
+      "正確：兩側等權，初溫相加除二",
+      "忽略了暖側也具有相同權重",
+      "忽略了冷側也參與換熱",
+      "把溫差誤填成絕對的溫度讀值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Effting 等：Evaluation of the Thermal Comfort in Contact with Ceramic Tiles",
+        "url": "https://revistas.ufpr.br/reterm/article/view/61856"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2705",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2705,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：理想介面",
+    "question": "兩塊性質完全不同的試片長時間放在同一環境，接觸前各點均已穩定到 24°C。以它們彼此直接對接，題設無內部熱源及外加熱。初期能僅因熱浸透率不同而出現一股跨界熱流嗎？",
+    "options": [
+      "可以，高 e 試片自動吸熱",
+      "不能，沒有驅動跨界熱傳的初始溫差",
+      "可以，而且一定由高 e 向低 e 傳",
+      "只要兩板熱導率不等，就會自行建立溫差"
+    ],
+    "answer": 1,
+    "solution": "材料的熱浸透率決定在有熱驅動力時的響應，但不會憑空建立溫度勢。本題兩塊試片均已在二十四度，而且沒有外加熱源，所以兩者即使有不同的導熱率與熱容量，也不存在讓熱流跨界的溫差。",
+    "explanation": "材料的熱浸透率決定在有熱驅動力時的響應，但不會憑空建立溫度勢。本題兩塊試片均已在二十四度，而且沒有外加熱源，所以兩者即使有不同的導熱率與熱容量，也不存在讓熱流跨界的溫差。",
+    "optionExplanations": [
+      "只是材料參數不同，不會提供能量差",
+      "正確：題設初始均溫且無外源，沒有驅動力",
+      "熱流不能由熱浸透率大小指定方向",
+      "熱導率差不會自行產生溫差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Effting 等：Evaluation of the Thermal Comfort in Contact with Ceramic Tiles",
+        "url": "https://revistas.ufpr.br/reterm/article/view/61856"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2706",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2706,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：時間與邊界",
+    "question": "簡化的初期熱傳分析把穿入材料的特徵長度定義為 √(αt)，其中 α 為熱擴散率。若相同材料的觀察時間由 2 秒加到 18 秒，特徵長度成為原來幾倍？",
+    "options": [
+      "九倍",
+      "十八倍",
+      "三倍",
+      "三分之一倍"
+    ],
+    "answer": 2,
+    "solution": "題設長度是擴散到多深的尺度估計，不是銳利的熱前緣。熱擴散率保持不變，兩次時間相除得到九；長度比要依平方根關係取得，所以是三倍。若實際面層很薄，較長的觀察已可能受到下面其他材料的影響。",
+    "explanation": "題設長度是擴散到多深的尺度估計，不是銳利的熱前緣。熱擴散率保持不變，兩次時間相除得到九；長度比要依平方根關係取得，所以是三倍。若實際面層很薄，較長的觀察已可能受到下面其他材料的影響。",
+    "optionExplanations": [
+      "只取時間比，未開平方根",
+      "既未使用原始時間，也沒有按公式歸一",
+      "正確：九倍時間對應三倍特徵長度",
+      "把先後比值的順序顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van der Tempel：熱浸透率短暫接觸量測與接觸熱阻",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0263224118311072"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2707",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2707,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：時間與邊界",
+    "question": "兩個同溫且厚度相同的飾材具有相同 e 值，但甲樣的熱擴散率是乙的四倍。以 √(αt) 作熱感受傳至背面的尺度，在同時間下甲樣達到的尺度為乙的幾倍？",
+    "options": [
+      "四倍",
+      "一樣，因 e 一樣",
+      "二分之一倍",
+      "兩倍"
+    ],
+    "answer": 3,
+    "solution": "熱擴散率控制內部溫度擾動延伸的速率，而熱浸透率描述在熱接觸時的交換響應。相同熱浸透率並不表示在同一時刻探測到相同深度。題目指定尺度和擴散率的平方根成比例，所以四倍擴散率在同時間下對應兩倍長度。",
+    "explanation": "熱擴散率控制內部溫度擾動延伸的速率，而熱浸透率描述在熱接觸時的交換響應。相同熱浸透率並不表示在同一時刻探測到相同深度。題目指定尺度和擴散率的平方根成比例，所以四倍擴散率在同時間下對應兩倍長度。",
+    "optionExplanations": [
+      "把尺度誤當與熱擴散率成正比",
+      "混淆了熱浸透率及熱擴散率",
+      "把甲乙的比值方向倒轉",
+      "正確：在相同時間下對擴散率倍率取平方根"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van der Tempel：熱浸透率短暫接觸量測與接觸熱阻",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0263224118311072"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2708",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2708,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：時間與邊界",
+    "question": "兩片檯面都有相同薄的木質面層，背襯分別是金屬與泡棉；初始均溫。觸頭短暫接觸時，熱擾動尚未顯著抵達背襯。下列哪個判斷最合理？",
+    "options": [
+      "兩片的初期量測有可能近似，接觸時間拉長後才受各自背襯影響",
+      "因背襯不同，面層接觸後立刻完全等同於各自背材",
+      "初期近似表示兩組檯面日後永遠有相同表現",
+      "只測背襯重量就能確定接觸曲線"
+    ],
+    "answer": 0,
+    "solution": "很短的觀察時間可以使接觸熱響應主要取決於接近表面的相同面層。當熱擾動穿入深度增加而抵達下面材料，不同的背襯會讓整個構件的溫度曲線開始分岔。把面層當成半無限只適合指定時段，不能直接保證長時間會一樣。",
+    "explanation": "很短的觀察時間可以使接觸熱響應主要取決於接近表面的相同面層。當熱擾動穿入深度增加而抵達下面材料，不同的背襯會讓整個構件的溫度曲線開始分岔。把面層當成半無限只適合指定時段，不能直接保證長時間會一樣。",
+    "optionExplanations": [
+      "正確：依熱穿入與面層厚度的相對關係判斷",
+      "在擾動尚未觸及背材的前提下不能直接代換",
+      "初期相近並不能排除後續背材影響",
+      "重量不是足夠的構造及熱性質資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van der Tempel：熱浸透率短暫接觸量測與接觸熱阻",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0263224118311072"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2709",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2709,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：時間與邊界",
+    "question": "同一類板材各用一顆接觸探頭，兩次所施壓力不同且表面粗糙度也不同，測得短時間溫度曲線有差。若要判斷「板材自身熱浸透率不同」，先怎麼處理？",
+    "options": [
+      "將接觸壓力差當成材料本身的熱浸透率差",
+      "先控制接觸壓力、表面處理與初始溫度，或另外量化介面熱阻",
+      "將兩曲線平均便消除所有偏差",
+      "只把表面編號換成同一格式"
+    ],
+    "answer": 1,
+    "solution": "兩固體接觸時，粗糙峰谷之間的真實接觸面積及空隙可能使介面呈現熱阻，壓力變化又可能改變該狀態。若不統一或獨立扣除這些因素，觀察到的溫度反應可能同時來自接觸與材料，不能合理只歸給板材物性差。",
+    "explanation": "兩固體接觸時，粗糙峰谷之間的真實接觸面積及空隙可能使介面呈現熱阻，壓力變化又可能改變該狀態。若不統一或獨立扣除這些因素，觀察到的溫度反應可能同時來自接觸與材料，不能合理只歸給板材物性差。",
+    "optionExplanations": [
+      "施加壓力與材料參數是不同變因",
+      "正確：控制或量化介面條件才有對等比較",
+      "平均無法分離偏差來源",
+      "改編號與熱接觸沒有關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van der Tempel：熱浸透率短暫接觸量測與接觸熱阻",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0263224118311072"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2710",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2710,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：時間與邊界",
+    "question": "厚試片與標準觸頭接觸後，兩種可靠感測器分別緊靠接觸面兩邊，且讀值已以同時刻外推至界面；仍顯示兩側溫度有明顯差值。對理想「單一共同介面溫度」的計算應怎樣使用？",
+    "options": [
+      "差值總是證明較冷試片的熱浸透率為零",
+      "先平均兩數後，就能確認是完美接觸",
+      "應檢查接觸熱阻與感測條件，不能直接視為已達完美熱接觸",
+      "有差值說明固體內必定沒有熱交換"
+    ],
+    "answer": 2,
+    "solution": "完美接觸的簡化模型要求兩側在接觸平面上不發生溫度跳躍。若可靠讀數仍呈差值，可能存在可造成溫降的接觸熱阻，也應重新檢查量測外推與感測布置的影響；不能用兩數平均掩蓋它並聲稱理想假設已被證實。",
+    "explanation": "完美接觸的簡化模型要求兩側在接觸平面上不發生溫度跳躍。若可靠讀數仍呈差值，可能存在可造成溫降的接觸熱阻，也應重新檢查量測外推與感測布置的影響；不能用兩數平均掩蓋它並聲稱理想假設已被證實。",
+    "optionExplanations": [
+      "有差不等於某一材料的熱浸透率為零",
+      "平均是在處理數字，不是檢證接觸條件",
+      "正確：先釐清介面與量測誤差，再選模型",
+      "有界面熱阻仍可有非零熱流"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van der Tempel：熱浸透率短暫接觸量測與接觸熱阻",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0263224118311072"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2711",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2711,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：應用與比較",
+    "question": "兩套座椅面板的供應商提供「短時感覺較暖」和「整組穩態 U 值較低」兩份互未核對的數據。審查人要以第一項代替第二項，哪句正確？",
+    "options": [
+      "兩者可以交換，都是透過同一個參數得到",
+      "只要人感覺暖，板組 U 值就必定較低",
+      "穩態 U 值只取決於面飾的觸感",
+      "兩者不應代換；短時介面反應與整組穩態傳熱邊界不同"
+    ],
+    "answer": 3,
+    "solution": "剛碰到樣品的溫度及熱流受到近表面熱性質與接觸方式影響，而整個板組在固定內外條件下的傳熱還會涉及各層厚度、各層熱阻與邊界換熱。即使兩個評估項目都與熱有關，也是在問不同的物理現象，必須分開比較。",
+    "explanation": "剛碰到樣品的溫度及熱流受到近表面熱性質與接觸方式影響，而整個板組在固定內外條件下的傳熱還會涉及各層厚度、各層熱阻與邊界換熱。即使兩個評估項目都與熱有關，也是在問不同的物理現象，必須分開比較。",
+    "optionExplanations": [
+      "共用某些物性不代表是同一個物理量",
+      "觸感無法保證組件整體穩態熱阻",
+      "穩態評估須納入實際多層構造",
+      "正確：兩份結果可各自留用，但不互相替代"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Obata 等：Engineering Evaluation of Tactile Warmth for Wood",
+        "url": "https://www.jstage.jst.go.jp/article/ijsmer1993/10/1/10_1_14/_article"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2712",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2712,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：應用與比較",
+    "question": "模擬兩個座墊表面的試驗，各都加設薄接觸熱阻片。假設熱流密度在某一瞬間皆為 60 W/m²，甲和乙熱阻分別 0.015 與 0.005 m²·K/W。只算熱阻片兩側的溫降量值，甲比乙多多少？",
+    "options": [
+      "0.60 K",
+      "1.20 K",
+      "0.30 K",
+      "4.00 K"
+    ],
+    "answer": 0,
+    "solution": "題設已固定比較瞬間兩片中的熱流密度，可直接以各自面積熱阻乘熱流密度得到介面溫降。甲溫降零點九度，乙是零點三度，故相差零點六度。這並不代表兩構造在相同邊界溫度下流經熱阻片的熱通量也必相等。",
+    "explanation": "題設已固定比較瞬間兩片中的熱流密度，可直接以各自面積熱阻乘熱流密度得到介面溫降。甲溫降零點九度，乙是零點三度，故相差零點六度。這並不代表兩構造在相同邊界溫度下流經熱阻片的熱通量也必相等。",
+    "optionExplanations": [
+      "正確：用六十乘兩接觸熱阻之差",
+      "將兩側的溫降作相加而非比較差",
+      "只是乙片自身的介面溫降",
+      "與題設熱流乘熱阻的結果不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van der Tempel：熱浸透率短暫接觸量測與接觸熱阻",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0263224118311072"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2713",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2713,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：應用與比較",
+    "question": "觸感研究將同一觸頭先後放到兩材質相同但表溫差很多的桌面，直接把較強的初期熱流標成較高的材料 e 值。哪種做法會讓比較更可靠？",
+    "options": [
+      "刻意讓兩桌的表面溫差更大且不記錄",
+      "控制初始表溫與觸頭初溫，並記錄同一接觸工況的溫度曲線",
+      "只要面材的商品名稱相同就不需測量",
+      "以試驗前的室內照度替換表溫欄"
+    ],
+    "answer": 1,
+    "solution": "初期促成熱交換的是兩者的溫差，光憑熱流大小不能排除初始條件的影響。若比較目標是材料的熱浸透率，至少要掌握兩桌的表溫與探頭初溫並使接觸條件相符，這樣觀察到的差異才不容易被無關的溫差底值誤導。",
+    "explanation": "初期促成熱交換的是兩者的溫差，光憑熱流大小不能排除初始條件的影響。若比較目標是材料的熱浸透率，至少要掌握兩桌的表溫與探頭初溫並使接觸條件相符，這樣觀察到的差異才不容易被無關的溫差底值誤導。",
+    "optionExplanations": [
+      "增加未控制的溫差反而讓比較更偏",
+      "正確：先控制初始溫差與接觸條件才有對照",
+      "商品名稱不控制實際溫度或塗層",
+      "照度不能當成熱邊界條件紀錄"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Podrekar Loredan 等：Thermal effusivity of different tabletop materials in relation to users’ perception",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34890830/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2714",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2714,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：應用與比較",
+    "question": "實驗紀錄一組表面，熱像儀顯示手掌離開後留下的暖印大小與另一片不同。若要用這張離開後的單張影像求得接觸中的界面溫度，應做何判斷？",
+    "options": [
+      "把影像中心點當成整個接觸期的平均界面溫度",
+      "暖印尺寸可直接讀成接觸時的攝氏溫度",
+      "不能僅由離手後影像確定；須有接觸中的量測或經驗證的暫態模型",
+      "熱像顏色越暖就能證明熱浸透率與厚度皆較高"
+    ],
+    "answer": 2,
+    "solution": "熱像儀在手離開後看到的是固體表面的後續狀態，熱量此時仍會從表面與內部重新分配，也開始直接與空氣交換。接觸中的界面無法用這一張圖直接代替。若要重建先前歷程，需要合適的同步測量或有證據支持的熱傳模型。",
+    "explanation": "熱像儀在手離開後看到的是固體表面的後續狀態，熱量此時仍會從表面與內部重新分配，也開始直接與空氣交換。接觸中的界面無法用這一張圖直接代替。若要重建先前歷程，需要合適的同步測量或有證據支持的熱傳模型。",
+    "optionExplanations": [
+      "一張後期影像不含全時段的介面歷程",
+      "面積是幾何資訊，不是攝氏讀值",
+      "正確：將離開後的表面量測與接觸期間明確分開",
+      "暖印受多因素影響，不可同時辨識兩項參數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Podrekar Loredan 等：Thermal effusivity of different tabletop materials in relation to users’ perception",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34890830/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2715",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2715,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料接觸傳熱：應用與比較",
+    "question": "材料設計比較同一種木片直接接觸與隔一層含有空隙的薄織物。只測得在裝有織物時觸頭降溫較慢。下列哪個結論能由這個對照直接支持？",
+    "options": [
+      "木片的熱導率一定變低",
+      "原木片的密度已因織物改變",
+      "所有時間的整組 U 值必為零",
+      "新增接觸層與介面可改變短時熱響應，不代表木片本身的物性改變"
+    ],
+    "answer": 3,
+    "solution": "兩個試件使用同一木片，主要改動是在觸頭與木材之間加了一層織物。接觸的熱流因新的層及其界面條件而改變是合理的，但要判斷木材自身的導熱性能或密度，仍須針對木材獨立量測。短時冷卻曲線不能取代本材性質的試驗。",
+    "explanation": "兩個試件使用同一木片，主要改動是在觸頭與木材之間加了一層織物。接觸的熱流因新的層及其界面條件而改變是合理的，但要判斷木材自身的導熱性能或密度，仍須針對木材獨立量測。短時冷卻曲線不能取代本材性質的試驗。",
+    "optionExplanations": [
+      "新層的影響不能當成木片本材係數變化",
+      "將系統中的新增層誤認成木材自身改性",
+      "短時降溫較慢不是絕熱的證據",
+      "正確：結論只限於改動過的接觸路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van der Tempel：熱浸透率短暫接觸量測與接觸熱阻",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0263224118311072"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3350",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3350,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "規劃團隊正在比對一處沿岸基地。哪一項陸域地帶是特定區位管理辦法第二條直接列舉的地帶？",
+    "options": [
+      "最接近海岸第一條濱海道路向海之陸域",
+      "所有濱海道路向內陸方向一律一公里",
+      "任何離車站五百公尺的商業區",
+      "與海岸無關的開發基地只因臨河即屬該類"
+    ],
+    "answer": 0,
+    "solution": "第二條第一項第六款採用最接近海岸的第一條濱海道路作界線，列舉該道路向海側的陸域地帶。題目只問法規列舉的類型，仍須查閱適用公告及基地圖層，不能自己在內陸畫固定距離或拿其他道路作基準。",
+    "explanation": "第二條第一項第六款採用最接近海岸的第一條濱海道路作界線，列舉該道路向海側的陸域地帶。題目只問法規列舉的類型，仍須查閱適用公告及基地圖層，不能自己在內陸畫固定距離或拿其他道路作基準。",
+    "optionExplanations": [
+      "正確：直接對應第六款的道路及方向。",
+      "條文未採向內陸一公里。",
+      "是否近車站不是該款的海岸界線。",
+      "一般臨河條件不能替代地帶認定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第2條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=2&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3351",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3351,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "港務規劃資料顯示一項原有設施在本辦法發布施行前已合法設置，位置在既有防波堤外廓內，但尚無中央主管機關認定排除。依第二條，能否據此判斷已排除？",
+    "options": [
+      "不能，條文完全沒有既有設施排除制度",
+      "不能，仍須經中央主管機關認定得予排除",
+      "可以，合法既有設施一律自動排除",
+      "可以，只要港埠管理單位同意即可取代中央認定"
+    ],
+    "answer": 1,
+    "solution": "第二條但書並非僅看歷史合法性與空間外廓，對符合相關事實的既有設施或港埠所在範圍，尚須由中央主管機關認定得予排除。題中的必要認定未有，不能以設施既存、港務單位意見或圖面比對就宣布已排除。",
+    "explanation": "第二條但書並非僅看歷史合法性與空間外廓，對符合相關事實的既有設施或港埠所在範圍，尚須由中央主管機關認定得予排除。題中的必要認定未有，不能以設施既存、港務單位意見或圖面比對就宣布已排除。",
+    "optionExplanations": [
+      "條文有排除制度，但須條件完備。",
+      "正確：題設缺少法定認定。",
+      "既有合法僅為條件，非自動排除。",
+      "港埠管理單位意見非中央認定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第2條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=2&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3352",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3352,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "一宗在管理辦法適用區內的一般利用申請同時跨濱海陸地零點六公頃及近岸海域零點四公頃，無光電特例或其他排除。依第三條第二項，只看面積的規模認定，何者正確？",
+    "options": [
+      "合併一公頃，但用近岸海域五公頃門檻",
+      "只取較大陸域面積零點六公頃，不加近岸部分",
+      "合併一公頃並用濱海陸地基準，已達門檻",
+      "分別檢核，兩部分都未達各自門檻所以不達"
+    ],
+    "answer": 2,
+    "solution": "第三條第二項對同一案件跨及濱海陸地、近岸海域，明定面積及長度須合併，並使用濱海陸地認定基準。題中零點六加零點四為一公頃，一般陸地案件的一公頃門檻包含相等，因此不能拆算或套海域門檻。",
+    "explanation": "第三條第二項對同一案件跨及濱海陸地、近岸海域，明定面積及長度須合併，並使用濱海陸地認定基準。題中零點六加零點四為一公頃，一般陸地案件的一公頃門檻包含相等，因此不能拆算或套海域門檻。",
+    "optionExplanations": [
+      "合計之後適用陸而非海域基準。",
+      "漏掉須併計的海域部分。",
+      "正確：合併方法、基準選擇與等於門檻均正確。",
+      "同一跨域案件不是逐部分檢核。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第3條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3353",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3353,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "兩個獨立申請案都位於重要海岸景觀區，甲設施高度正好十點五公尺、乙十點六公尺。只看第三條第一項第三款的高度門檻，何者正確？",
+    "options": [
+      "甲乙均觸及，因達十點五公尺即算",
+      "甲乙均未觸及，因須超過十一公尺",
+      "僅甲觸及，因該款管低於或等於十點五公尺",
+      "僅乙超過十點五公尺而觸及該款"
+    ],
+    "answer": 3,
+    "solution": "第三條對重要海岸景觀區採申請建築或設施設置高度超過十點五公尺的文字，超過不包含恰好相等。甲在界線上並未觸及這一款，乙十點六超出界線；面積及其他特殊使用情形應另行檢核，不能從本題認定整案免許可。",
+    "explanation": "第三條對重要海岸景觀區採申請建築或設施設置高度超過十點五公尺的文字，超過不包含恰好相等。甲在界線上並未觸及這一款，乙十點六超出界線；面積及其他特殊使用情形應另行檢核，不能從本題認定整案免許可。",
+    "optionExplanations": [
+      "把超過誤讀為達到。",
+      "本款標準並非十一公尺。",
+      "將比較方向顛倒。",
+      "正確：乙高於法定界線，甲恰相等。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第3條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3354",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3354,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "同一申請許可案件有兩階段的建築物總樓地板，分別一千二百及八百平方公尺。題設只有該樓地板面積項待判。依第三條第一項第四款及第三項，如何判斷？",
+    "options": [
+      "同案累積共二千平方公尺，已達規模",
+      "分兩階段就各自計，所以均不達標",
+      "應改取各階段建築投影面積，樓地板面積不合用",
+      "恰二千不算，必須高於二千才算"
+    ],
+    "answer": 0,
+    "solution": "第三條以同一申請許可案件作累積計算範圍，建築物總樓地板面積可分期累加，不能用屋頂投影面積替代。一千二百加八百為二千平方公尺，條文是達二千即符合所問規模，不要求多出一平方公尺。",
+    "explanation": "第三條以同一申請許可案件作累積計算範圍，建築物總樓地板面積可分期累加，不能用屋頂投影面積替代。一千二百加八百為二千平方公尺，條文是達二千即符合所問規模，不要求多出一平方公尺。",
+    "optionExplanations": [
+      "正確：範圍與門檻都正確。",
+      "行政分期不拆開同一申請案累積值。",
+      "投影與總樓地板面積非同一指標。",
+      "達二千包含相等。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第3條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3355",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3355,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "海岸特定區位案的規劃書寫「現階段先取得土地使用主管機關的土地使用分區變更許可」，尚未申請建造執照。依第五條，這一取得分區變更許可屬哪個階段？",
+    "options": [
+      "完工後的使用維護階段",
+      "規劃階段的開發利用",
+      "工程建設的施工階段",
+      "建築階段，因有可能日後興建"
+    ],
+    "answer": 1,
+    "solution": "第五條把土地使用主管機關的分區變更或使用地變更許可列入規劃階段的開發利用。未來可能需要建造執照，不會使前段分區許可變成建築階段；施工階段的雜項執照或水保施工許可亦屬不同分類。",
+    "explanation": "第五條把土地使用主管機關的分區變更或使用地變更許可列入規劃階段的開發利用。未來可能需要建造執照，不會使前段分區許可變成建築階段；施工階段的雜項執照或水保施工許可亦屬不同分類。",
+    "optionExplanations": [
+      "時序及事項均不符。",
+      "正確：分區變更是開發利用的明列項目。",
+      "施工許可不是題設分區許可。",
+      "建築階段另看要否取得建造執照。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第5條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3356",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3356,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "特定區位案符合利用許可適用門檻，開發利用階段已完成，接下來仍要辦工程建設許可與建造執照。依第七條，該依本辦法提出的時點為何？",
+    "options": [
+      "須等使用執照取得後辦理",
+      "既已完成開發利用便當然不用申請",
+      "工程建設階段",
+      "一律待建築階段再辦"
+    ],
+    "answer": 2,
+    "solution": "第七條依已完成和尚須辦理的程序組合分流。題中已完成開發利用，仍有工程建設及建築許可，直接落入第二款第一目的工程建設階段申請；不是只剩建造執照的類型，也不是完成規劃後即自動免申請。",
+    "explanation": "第七條依已完成和尚須辦理的程序組合分流。題中已完成開發利用，仍有工程建設及建築許可，直接落入第二款第一目的工程建設階段申請；不是只剩建造執照的類型，也不是完成規劃後即自動免申請。",
+    "optionExplanations": [
+      "使用執照已超過法定階段。",
+      "完成開發只是分流條件。",
+      "正確：對應完成開發、仍須工程與建築的組合。",
+      "建築階段分支不是本題組合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第7條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3357",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3357,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "沿岸的合法既有公共候車亭在本辦法發布施行前已建成，管理方現擬做一般修繕。依第八條第一項第五款及第二項，何者正確？",
+    "options": [
+      "所有既有合法設施的修繕一概自動免申請",
+      "只要工程估價低於一定金額便自動免申請",
+      "只需由所有權人自行聲明沒有衝擊，無須機關認定",
+      "不能僅以合法既有主張，還須具低環境衝擊、公益性、無外部衝擊並經中央會商認定"
+    ],
+    "answer": 3,
+    "solution": "第八條雖有既有合法建築與設施維護修繕的免許可類型，但第二項另限制須環境衝擊小、具公益性、不致外部衝擊並經中央會商認定。合法既有只是部分事實，工程費低或所有權人自評不能代替該行政認定。",
+    "explanation": "第八條雖有既有合法建築與設施維護修繕的免許可類型，但第二項另限制須環境衝擊小、具公益性、不致外部衝擊並經中央會商認定。合法既有只是部分事實，工程費低或所有權人自評不能代替該行政認定。",
+    "optionExplanations": [
+      "忽略第二項限制。",
+      "本項不是以工程金額明定免辦。",
+      "自我聲明不能替代中央會商認定。",
+      "正確：完整辨認附帶條件與中央認定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第8條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=8&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3358",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3358,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "案址在重要海岸景觀區且僅觸及高度門檻，地方土地使用主管機關已依中央都市設計準則修正相關規定。依第八條第一項第三款，何者正確？",
+    "options": [
+      "可適用此類免申請",
+      "觸及高度門檻即永不能免",
+      "只要地方有任何規定，不需要配合中央準則",
+      "免本辦法程序便免其他建築法規"
+    ],
+    "answer": 0,
+    "solution": "第八條第一項第三款同時要求案件僅涉及第三條的高度門檻，以及地方已配合中央都市設計準則訂定或修正相關管制。本題兩項均符合，但免的是依本辦法申請許可，不影響其他土地或建築法令。",
+    "explanation": "第八條第一項第三款同時要求案件僅涉及第三條的高度門檻，以及地方已配合中央都市設計準則訂定或修正相關管制。本題兩項均符合，但免的是依本辦法申請許可，不影響其他土地或建築法令。",
+    "optionExplanations": [
+      "正確：兩個條件均已具備。",
+      "條文明列高度類免辦。",
+      "地方規定須與中央準則有關。",
+      "免辦範圍不外溢。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第8條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=8&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3359",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3359,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "特定區位開發案跨甲市與乙縣，主要設施在甲市。依第九條第一項，海岸利用管理說明書如何提出？",
+    "options": [
+      "直接向中央提出，免地方受理",
+      "分別向甲市及乙縣主管機關提出",
+      "只向主要設施所在甲市提出",
+      "只向面積較大者提出"
+    ],
+    "answer": 1,
+    "solution": "第九條第一項對跨越兩個以上直轄市、縣市行政轄區或海域的案件，明文要求向各該地方主管機關分別提出。主要設施位置或兩區面積大小不會消除另一轄區受理，中央最終審查亦不是初始送件方式。",
+    "explanation": "第九條第一項對跨越兩個以上直轄市、縣市行政轄區或海域的案件，明文要求向各該地方主管機關分別提出。主要設施位置或兩區面積大小不會消除另一轄區受理，中央最終審查亦不是初始送件方式。",
+    "optionExplanations": [
+      "中央審查是後段程序。",
+      "正確：跨兩個地方即應分別提出。",
+      "主要設施位置不是免另一處送件理由。",
+      "條文不以面積決定唯一受理者。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第9條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=9&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3360",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3360,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "普通開發利用案之說明書已通過地方初審，公開展覽、公聽會也已辦完。依第九條第二項，地方還應如何移送？",
+    "options": [
+      "只送公聽會報名表即可",
+      "請申請人另向中央從頭立新案",
+      "填具查核表，併同書件送中央主管機關審查",
+      "自己核准即可，無須送中央"
+    ],
+    "answer": 2,
+    "solution": "第九條第二項把初審、公開展覽與公聽會和填具查核表列為地方受理後的程序。完成前段後應把查核表併同案卷送中央審查，並非地方終局核准，也不必讓申請人重新向中央作首次申請。",
+    "explanation": "第九條第二項把初審、公開展覽與公聽會和填具查核表列為地方受理後的程序。完成前段後應把查核表併同案卷送中央審查，並非地方終局核准，也不必讓申請人重新向中央作首次申請。",
+    "optionExplanations": [
+      "報名表不是查核表。",
+      "同案移送不是重新立案。",
+      "正確：應填查核表並報中央。",
+      "仍須由中央作後段審查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第9條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=9&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3361",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3361,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "普通工程建設階段許可案初審說明書符合，無任何免辦或保密例外。依第十條第一項，地方應安排什麼公開程序？",
+    "options": [
+      "三十日展覽與公聽會任選一項",
+      "公開展覽十五日，不用公聽會",
+      "只接受媒體訪談即可",
+      "公開展覽三十日並舉行公聽會"
+    ],
+    "answer": 3,
+    "solution": "第十條第一項要求開發利用或工程建設階段的普通案件，在說明書初審符合之後，依法公開展覽三十日並舉行公聽會，且將日期地點廣泛周知。這不是自由選擇的宣傳活動，不能以媒體訪問或縮短天數替代。",
+    "explanation": "第十條第一項要求開發利用或工程建設階段的普通案件，在說明書初審符合之後，依法公開展覽三十日並舉行公聽會，且將日期地點廣泛周知。這不是自由選擇的宣傳活動，不能以媒體訪問或縮短天數替代。",
+    "optionExplanations": [
+      "兩項不能擇一。",
+      "期間不足且漏程序。",
+      "不符法定公開方式與項目。",
+      "正確：期間及兩項程序正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第10條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=10&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3362",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3362,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "某許可案已依目的事業與土地使用主管法令完成公開展覽及公聽會。依第十條第二項，這次海岸審查還要交什麼？",
+    "options": [
+      "可不重辦，但應併同說明書送辦理經過及陳情處理情形",
+      "可以不重辦，前一程序資料一律不得呈送",
+      "必須重辦，不採已有紀錄",
+      "只送新海報即可取代前次全部紀錄"
+    ],
+    "answer": 0,
+    "solution": "第十條第二項使已依法完成的公開展覽或公聽會得不必重做，但申請人仍須將原辦理經過及陳情意見處理情況併入海岸利用管理說明書送審。免重複執行不代表先前意見不再進入審查。",
+    "explanation": "第十條第二項使已依法完成的公開展覽或公聽會得不必重做，但申請人仍須將原辦理經過及陳情意見處理情況併入海岸利用管理說明書送審。免重複執行不代表先前意見不再進入審查。",
+    "optionExplanations": [
+      "正確：同時掌握免重辦與文件要求。",
+      "未履行應併送的義務。",
+      "第二項本來設有免重辦。",
+      "海報不是辦理及陳情紀錄。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第10條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=10&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3363",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3363,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "中央審議特定區位許可案，行政人員打算只告知申請人最後准駁。依第十一條第二項，對外周知的範圍是什麼？",
+    "options": [
+      "只寄申請人即可取代公開周知",
+      "審議進度、結果及陳情意見參採情形等應廣泛周知",
+      "僅公開已核准的項目名稱",
+      "所有案件均不得說明審議進度"
+    ],
+    "answer": 1,
+    "solution": "第十一條第二項列明，審議進度、結果及陳情意見參採情形等相關資訊應以網際網路、政府公報或其他規定方式廣泛周知。只有最後通知申請人並不能使其他利害關係人知悉法定範圍。",
+    "explanation": "第十一條第二項列明，審議進度、結果及陳情意見參採情形等相關資訊應以網際網路、政府公報或其他規定方式廣泛周知。只有最後通知申請人並不能使其他利害關係人知悉法定範圍。",
+    "optionExplanations": [
+      "個別通知不同於廣泛周知。",
+      "正確：公開的對象與內容均不只一項。",
+      "忽略進度與陳情如何處理。",
+      "條文明定進度應周知。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第11條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=11&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3364",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3364,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "特定區位案地方已書面通知限期補正，但屆期仍不完整。依第十二條，下一步及補正期間計算何者正確？",
+    "options": [
+      "逾期不完整仍應自動核准",
+      "只要送過一份附件即視為補正完整",
+      "由中央主管機關駁回，補正期間不計入審查期間",
+      "由地方最終駁回，補正日數照計"
+    ],
+    "answer": 2,
+    "solution": "第十二條規定地方或中央應以書面通知申請人限期補正，但逾期未補正或補正不完全應由中央主管機關駁回；通知補正期間同時不計入審查期間。發出補正通知的機關不是必然的最終駁回機關。",
+    "explanation": "第十二條規定地方或中央應以書面通知申請人限期補正，但逾期未補正或補正不完全應由中央主管機關駁回；通知補正期間同時不計入審查期間。發出補正通知的機關不是必然的最終駁回機關。",
+    "optionExplanations": [
+      "屆期不完備應駁回。",
+      "附件形式不代表已補正全部缺漏。",
+      "正確：權責與期間均符合。",
+      "地方通知不代表地方最終駁回。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第12條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3365",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3365,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "地方收到普通海岸許可案後，依第十三條的地方報中央及中央完成審查期限如何安排？",
+    "options": [
+      "地方、中央均自第一次受理日起各六十日",
+      "地方六十日內自行作最終核准",
+      "中央在原收案九十日後可無限次展延",
+      "受理後六十日內報中央，地方轉送後中央九十日內完成，必要時依法展延一次"
+    ],
+    "answer": 3,
+    "solution": "第十三條將地方受理後報送期限和中央自轉送後的審查期限分開，分別為六十日和九十日。中央的必要展延限一次，其期間不得逾九十日，且應通知申請人原因；第十二條補正不計入期間。",
+    "explanation": "第十三條將地方受理後報送期限和中央自轉送後的審查期限分開，分別為六十日和九十日。中央的必要展延限一次，其期間不得逾九十日，且應通知申請人原因；第十二條補正不計入期間。",
+    "optionExplanations": [
+      "混用兩段起算及天數。",
+      "地方是報送而非自行許可。",
+      "展延有次數及期間限度。",
+      "正確：正確對應兩個不同起算點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第13條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=13&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3366",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3366,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "同一近岸海域已有第一件許可案受理，尚未完成公開展覽，另一件普通案件也要申請。依第十四條第一項第一款，主管機關如何處理第二件？",
+    "options": [
+      "得受理並與第一件併同審查",
+      "一定等第一件審查完竣，不論展覽進度",
+      "第二件當然取得優先許可",
+      "受理後須撤銷第一件才能審第二件"
+    ],
+    "answer": 0,
+    "solution": "第十四條第一項依第一件申請的程序進度分流。同一近岸海域中，已受理案件尚未完成公開展覽前，得再受理其他申請並併審。題目問受理可能性，不是預告哪一案會核准，也不需先排除第一件。",
+    "explanation": "第十四條第一項依第一件申請的程序進度分流。同一近岸海域中，已受理案件尚未完成公開展覽前，得再受理其他申請並併審。題目問受理可能性，不是預告哪一案會核准，也不需先排除第一件。",
+    "optionExplanations": [
+      "正確：尚未完成公開展覽屬可併審階段。",
+      "將之後階段的原則提前套用。",
+      "能併審不代表優先核准。",
+      "併審不必先撤銷原案。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第14條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=14&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3367",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3367,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "同一近岸海域首件許可案已完成公開展覽且正在審查，第二件是一般私人開發，非政府機關基於公益或必要性的案件。依第十四條，應於何時受理第二件？",
+    "options": [
+      "當日核准第二案並把第一案順序延後",
+      "待第一案審查完竣後才予受理",
+      "立即與第一案併審，私人案不受階段限制",
+      "只要在地居民表示支持即可取代等待程序"
+    ],
+    "answer": 1,
+    "solution": "第十四條第一項第二款規定首案進入審查期間，只有政府機關基於公益性或必要性的案子有可能併審；其他案件原則須待首案審查完竣再受理。題中第二案是普通私人案，展覽已經完成，不能援用展覽前的併審分支。",
+    "explanation": "第十四條第一項第二款規定首案進入審查期間，只有政府機關基於公益性或必要性的案子有可能併審；其他案件原則須待首案審查完竣再受理。題中第二案是普通私人案，展覽已經完成，不能援用展覽前的併審分支。",
+    "optionExplanations": [
+      "無立即核准或調換先後的依據。",
+      "正確：普通私人案須等原案審查完竣。",
+      "展覽後審查中的併審有特定例外。",
+      "居民支持不是此款政府公益例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第14條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=14&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3368",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3368,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "某海岸特定區位許可原定使用期間四年，申請人在屆滿前六個月內依規定提出展延。依第十五條，單看展延次數與上限，何者正確？",
+    "options": [
+      "只能展延六個月，因申請提出於屆滿前六個月",
+      "可申請一次八年，因前四年已實際使用",
+      "得申請展延一次，展延不得超過原許可的四年",
+      "可連續兩次，每次四年"
+    ],
+    "answer": 2,
+    "solution": "第十五條第一項由中央按個案定原許可期間，第二項限制展延僅一次，且展延期間不超過原許可使用期間。前六個月描述可提出展延的時點，不是延長只能六個月；題給原期間四年，就是延長的上限之一。",
+    "explanation": "第十五條第一項由中央按個案定原許可期間，第二項限制展延僅一次，且展延期間不超過原許可使用期間。前六個月描述可提出展延的時點，不是延長只能六個月；題給原期間四年，就是延長的上限之一。",
+    "optionExplanations": [
+      "混淆申請時窗與可展延期間。",
+      "八年逾越原許可使用時間。",
+      "正確：次數與四年上限正確。",
+      "逾一次的限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第15條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=15&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3369",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3369,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "海岸許可案件不擴大計畫或建築範圍，卻將許可書承諾的公共通行替代措施改為另一處。依第十六條第一項，這個調整應如何辦？",
+    "options": [
+      "不需申報，因計畫面積未增加",
+      "可直接以變更對照表備查，不必問變更種類",
+      "只有增加設施高度才需要變更許可",
+      "應依第九條提出許可變更"
+    ],
+    "answer": 3,
+    "solution": "第十六條第一項第四款將變更原許可的公共通行或替代措施列為正式許可變更的事由。未擴大基地與面積並不能消除這獨立事由，不應將該項變更誤列為不涉第一項事由而得走對照表備查的案件。",
+    "explanation": "第十六條第一項第四款將變更原許可的公共通行或替代措施列為正式許可變更的事由。未擴大基地與面積並不能消除這獨立事由，不應將該項變更誤列為不涉第一項事由而得走對照表備查的案件。",
+    "optionExplanations": [
+      "面積不變不能排除第四款。",
+      "備查分支不適用已列明的改動。",
+      "第十六條不只規範高度。",
+      "正確：符合公共通行替代措施變更的明文。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第16條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=16&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3370",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3370,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "某海岸申請案有調整事項，已確認不屬第十六條第一項六類，目的事業主管機關亦認定未改變原核准興辦事業計畫性質。依第二項，如何辦理？",
+    "options": [
+      "製作變更內容對照表送中央備查，並副知目的事業及地方主管機關",
+      "完全免留對照或副知紀錄",
+      "必須重作正式許可變更，任何調整都一樣",
+      "只將對照表送目的事業主管機關，中央及地方均不需資訊"
+    ],
+    "answer": 0,
+    "solution": "第十六條第二項適用未列於第一項且原核准事業計畫性質經認定未變的調整。申請人仍要製作對照表送中央主管機關備查，並副知目的事業與地方主管機關，既不是一律重審也不是內部自行留存。",
+    "explanation": "第十六條第二項適用未列於第一項且原核准事業計畫性質經認定未變的調整。申請人仍要製作對照表送中央主管機關備查，並副知目的事業與地方主管機關，既不是一律重審也不是內部自行留存。",
+    "optionExplanations": [
+      "正確：具備兩前提後的備查流程與副知正確。",
+      "仍有外部備查及副知義務。",
+      "忽略第二項簡化途徑。",
+      "主送及副知機關錯誤。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第16條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=16&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3371",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3371,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "海岸案原許可包含建築總樓地板面積，現設計改動將面積由一千八百增為一千九百平方公尺，且增加土地使用強度。尚未達二千平方公尺仍要辦什麼？",
+    "options": [
+      "面積增不到五分之一，原許可必然涵蓋",
+      "提出許可變更，因已增加原許可的土地使用強度",
+      "不必變更，因增後仍未達二千平方公尺",
+      "只在使照請領時告知即可"
+    ],
+    "answer": 1,
+    "solution": "第三條的二千平方公尺是初始規模認定的一種標準，但第十六條管理既有許可之後的改動，增加土地使用強度包括總樓地板面積等就是一個變更事由。題中已明示增加強度，不能用首次規模門檻來消除。",
+    "explanation": "第三條的二千平方公尺是初始規模認定的一種標準，但第十六條管理既有許可之後的改動，增加土地使用強度包括總樓地板面積等就是一個變更事由。題中已明示增加強度，不能用首次規模門檻來消除。",
+    "optionExplanations": [
+      "辦法沒有這一免變更比率。",
+      "正確：區別初始門檻和許可後變更。",
+      "錯把首次判定門檻移用到變更。",
+      "使照階段告知不能取代許可變更。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第16條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=16&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3372",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3372,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "海岸使用許可的工程仍在施工，未具第十七條但書情形。許可內容的定期檢查由誰及如何留存？",
+    "options": [
+      "僅有人陳情才須查，不必留紀錄",
+      "承造人自行留存即可，中央不收任何紀錄",
+      "申請人至少每年檢查一次，作成紀錄送中央主管機關備查",
+      "地方主管機關每五年自動幫申請人完成檢查"
+    ],
+    "answer": 2,
+    "solution": "第十七條原則上由申請人至少每年一次檢查許可內容並留成紀錄送中央備查，這與主管機關依第十八條抽查不同。題中工程尚未完成而且不具但書條件，無法因施工期間、沒人陳情或雇用承造人而取消定期義務。",
+    "explanation": "第十七條原則上由申請人至少每年一次檢查許可內容並留成紀錄送中央備查，這與主管機關依第十八條抽查不同。題中工程尚未完成而且不具但書條件，無法因施工期間、沒人陳情或雇用承造人而取消定期義務。",
+    "optionExplanations": [
+      "年度義務不待陳情才發生。",
+      "內部紀錄不替代送中央備查。",
+      "正確：年度、紀錄、主體及機關正確。",
+      "不是由地方代為履行。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第17條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=17&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3373",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3373,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "海岸案工程已完成且取得建築物使用執照，但中央主管機關尚未認定許可應辦和承諾事項完竣、也未認定無再檢查必要。依第十七條，年度檢查如何處理？",
+    "options": [
+      "取得使照即自動免除所有年度檢查",
+      "申請人自己認定事項完竣即可停止",
+      "只要補一份承包商完工收據即免除",
+      "尚不能因使照而自動免除，仍需符合中央認定的但書條件"
+    ],
+    "answer": 3,
+    "solution": "第十七條但書不是看到竣工文件或建築使用執照就結束檢查，還要求中央主管機關認定該案依許可的應辦與承諾事項已完竣、沒有再檢查必要。題中只完成取得使照的部分，不能擅自停止定期檢查。",
+    "explanation": "第十七條但書不是看到竣工文件或建築使用執照就結束檢查，還要求中央主管機關認定該案依許可的應辦與承諾事項已完竣、沒有再檢查必要。題中只完成取得使照的部分，不能擅自停止定期檢查。",
+    "optionExplanations": [
+      "漏掉中央認定的累積要件。",
+      "申請人自評不能代替主管機關認定。",
+      "收據也不構成法定但書。",
+      "正確：具備使照不意味認定也已完成。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第17條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=17&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3374",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3374,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "中央主管機關依規定由地方主管機關辦理海岸許可抽查。申請人主張既是地方人員便可以拒絕。依第十八條，哪一判斷正確？",
+    "options": [
+      "抽查可委辦地方，申請人不得拒絕、妨礙或規避",
+      "抽查必須中央親自執行，地方受委辦也不能辦",
+      "申請人可以拒絕，僅年度申報時須配合",
+      "須等抽查先經業主同意才開始"
+    ],
+    "answer": 0,
+    "solution": "第十八條明定中央可隨時抽查，並可委任所屬、委託其他機關機構或委辦地方主管機關執行。地方經合法委辦不影響抽查效力，申請人仍有配合義務，不得拒絕、妨礙或規避，不以個人先同意為前提。",
+    "explanation": "第十八條明定中央可隨時抽查，並可委任所屬、委託其他機關機構或委辦地方主管機關執行。地方經合法委辦不影響抽查效力，申請人仍有配合義務，不得拒絕、妨礙或規避，不以個人先同意為前提。",
+    "optionExplanations": [
+      "正確：符合委辦途徑及申請人配合義務。",
+      "條文並非僅中央親自執行。",
+      "年度定檢不同於抽查配合。",
+      "業主同意不是抽查法定要件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第18條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=18&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3375",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3375,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "已取得海岸許可的案子，被查到未依許可內容使用而適用第十九條。僅按該條，主管機關應先做什麼、逾期未改善可如何處理？",
+    "options": [
+      "只要業主稱已變更用途便無需改善",
+      "先命限期改善；屆期未改善得令停止使用一至三個月",
+      "不經改善命令直接一律永久停用",
+      "應先停業五年，再給一次口頭通知"
+    ],
+    "answer": 1,
+    "solution": "第十九條把未依許可內容使用列為先令改善的事由。主管機關應先限期讓當事人改善；逾期仍未改善可命停止使用一個月以上三個月以下。是否另符合第二十條較重的廢止事由不在本題，不能直接永久停用。",
+    "explanation": "第十九條把未依許可內容使用列為先令改善的事由。主管機關應先限期讓當事人改善；逾期仍未改善可命停止使用一個月以上三個月以下。是否另符合第二十條較重的廢止事由不在本題，不能直接永久停用。",
+    "optionExplanations": [
+      "自述變更不會消除違反原許可。",
+      "正確：先後順序及期間法定界線均正確。",
+      "不存在本條直接永久停用。",
+      "停用五年不是本條期間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第19條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=19&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3376",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3376,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "某特定區位案件許可已取得逾三年，且一直未為使用；沒有題設另行核准的例外。依第二十條第一項第六款，就原許可效果何者正確？",
+    "options": [
+      "逾三年只能重新收費，不能廢止",
+      "原許可由承造人自行決定是否廢止",
+      "主管機關得廢止許可，不是逾三年即必然自然失效",
+      "未使用越久，許可反而自動延長"
+    ],
+    "answer": 2,
+    "solution": "第二十條第一項第六款明列取得許可逾三年未使用時，中央主管機關有廢止許可的權限。題目重點是主管機關得作成廢止，而不是三年一屆滿就不待任何處理自動失效；申請人與承造人不能代替機關作決定。",
+    "explanation": "第二十條第一項第六款明列取得許可逾三年未使用時，中央主管機關有廢止許可的權限。題目重點是主管機關得作成廢止，而不是三年一屆滿就不待任何處理自動失效；申請人與承造人不能代替機關作決定。",
+    "optionExplanations": [
+      "條文直接提供廢止權限。",
+      "承造人無本條廢止權。",
+      "正確：事由具備但效果屬得廢止。",
+      "未使用不使許可自動延長。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第20條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=20&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3377",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3377,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "海岸特定區位利用許可",
+    "question": "中央已依法廢止一宗海岸特定區位許可。依第二十條第二項，就機關間的通知流程，何者正確？",
+    "options": [
+      "只口頭告知承造人，不必向其他機關通知",
+      "一律由市縣先通知中央再由中央另立新案",
+      "只讓工地張貼，目的事業主管機關無須知道",
+      "通知各目的事業主管機關並副知直轄市、縣市主管機關"
+    ],
+    "answer": 3,
+    "solution": "第二十條第二項要求中央在許可廢止後通知各目的事業主管機關，並副知直轄市或縣市主管機關。這使相關機關能依各自權責銜接處理，不是只通知工程現場，也不能把由中央發出的通知程序倒置成由地方另案報送。",
+    "explanation": "第二十條第二項要求中央在許可廢止後通知各目的事業主管機關，並副知直轄市或縣市主管機關。這使相關機關能依各自權責銜接處理，不是只通知工程現場，也不能把由中央發出的通知程序倒置成由地方另案報送。",
+    "optionExplanations": [
+      "承造人不替代法定通知對象。",
+      "程序方向被倒置。",
+      "張貼與機關間通知不是同一件事。",
+      "正確：完全對應通知及副知分工。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《一級海岸保護區以外特定區位利用管理辦法》（D0070234）；現行版本民國 109/12/04 修正發布，內政部台內營字第1090820783號令。版本與施行：一般效力依第21條與中央法規標準法第13條為109/12/06；第10條第4項過渡以所列109/12/04為基準",
+    "explanationSources": [
+      {
+        "title": "一級海岸保護區以外特定區位利用管理辦法第20條（109/12/04 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=20&pcode=D0070234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2867",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2867,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "一個同心圓形雙層鋼管混凝土柱的教學剖面，內管沒有灌填。從中心向外依序應看到什麼？",
+    "options": [
+      "中空、兩層貼合鋼管、最外側混凝土",
+      "中空、內鋼管、環形混凝土、外鋼管",
+      "混凝土、外鋼管、環形空隙、內鋼管",
+      "內鋼管、混凝土、外鋼管、全實心"
+    ],
+    "answer": 1,
+    "solution": "題設特指填料位在兩支鋼管之間，而不是灌入最內側。應順著半徑先遇見內側空間，再跨過內管管壁，穿過環形填料後才到達外管。能正確辨認材料區域，才不會在後續面積或位移分析裡把空腔也當成混凝土。",
+    "explanation": "題設特指填料位在兩支鋼管之間，而不是灌入最內側。應順著半徑先遇見內側空間，再跨過內管管壁，穿過環形填料後才到達外管。能正確辨認材料區域，才不會在後續面積或位移分析裡把空腔也當成混凝土。",
+    "optionExplanations": [
+      "兩管間應有環形填料而非彼此貼合。",
+      "正確：四個區域的徑向順序正確。",
+      "將中心空腔及兩管次序讀反。",
+      "題目已指內管中空。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation into mild steel circular concrete-filled double skin steel tube columns，JCSR 原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0143974X22003984"
+      },
+      {
+        "title": "İpek 等，雙層鋼管混凝土柱截面分類及研究模型",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6493037"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2868",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2868,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "一個環形填充試件，混凝土外側接觸半徑為 90 mm，內側接觸半徑為 50 mm。若只求混凝土幾何剖面積，答案為何？",
+    "options": [
+      "5600π mm²",
+      "1600π mm²",
+      "8100π mm²",
+      "10600π mm²"
+    ],
+    "answer": 0,
+    "solution": "沿柱軸切出的環面要由外接觸圓包住的面積扣掉內接觸圓所占區域。兩個面積必須分別平方半徑後相減，不能先扣半徑再平方。這兩個界面半徑已直接指定，故此計算不必查外管或內管鋼材厚度。",
+    "explanation": "沿柱軸切出的環面要由外接觸圓包住的面積扣掉內接觸圓所占區域。兩個面積必須分別平方半徑後相減，不能先扣半徑再平方。這兩個界面半徑已直接指定，故此計算不必查外管或內管鋼材厚度。",
+    "optionExplanations": [
+      "正確：九十平方減五十平方，乘圓周率。",
+      "把半徑差平方，非圓面積差。",
+      "忽略環面內側的空間。",
+      "兩個圓形面積應相減。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation into mild steel circular concrete-filled double skin steel tube columns，JCSR 原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0143974X22003984"
+      },
+      {
+        "title": "İpek 等，雙層鋼管混凝土柱截面分類及研究模型",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6493037"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2869",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2869,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "紙上柱剖面的環形混凝土由外半徑 100 mm 和內半徑 60 mm 圍成。若以同外半徑的完整實心圓為參考，環形混凝土占參考圓面積多少？",
+    "options": [
+      "40%",
+      "60%",
+      "36%",
+      "64%"
+    ],
+    "answer": 3,
+    "solution": "求占比時以參考實心圓的面積作分母，先扣掉內側被內管包圍的部分。因圓面積與半徑的平方成正比，排除區的面積比為零點六的平方，再以一扣除此比例。不要將徑向厚度占比直接拿來比較面積。",
+    "explanation": "求占比時以參考實心圓的面積作分母，先扣掉內側被內管包圍的部分。因圓面積與半徑的平方成正比，排除區的面積比為零點六的平方，再以一扣除此比例。不要將徑向厚度占比直接拿來比較面積。",
+    "optionExplanations": [
+      "只計半徑差占比。",
+      "取的是內外半徑比。",
+      "是被排除部分的面積比。",
+      "正確：一減零點六平方。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation into mild steel circular concrete-filled double skin steel tube columns，JCSR 原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0143974X22003984"
+      },
+      {
+        "title": "İpek 等，雙層鋼管混凝土柱截面分類及研究模型",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6493037"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2870",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2870,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "同心環形混凝土的彈性面積二次矩相對任一過中心的直徑來算。假設內外接觸半徑比剛好為 0.5，同外半徑實心圓的二次矩為 I。混凝土環的二次矩為何？",
+    "options": [
+      "0.5000 I",
+      "0.0625 I",
+      "0.9375 I",
+      "0.7500 I"
+    ],
+    "answer": 2,
+    "solution": "過中心的圓面積二次矩與半徑四次方成正比。兩個同心圓的直徑軸重合，可以從大圓的二次矩直接減去小圓。小圓貢獻為整圓的十六分之一，餘下為十六分之十五；這與按面積平方比例扣除不同。",
+    "explanation": "過中心的圓面積二次矩與半徑四次方成正比。兩個同心圓的直徑軸重合，可以從大圓的二次矩直接減去小圓。小圓貢獻為整圓的十六分之一，餘下為十六分之十五；這與按面積平方比例扣除不同。",
+    "optionExplanations": [
+      "直接用半徑比。",
+      "只留下本來應扣掉的小圓。",
+      "正確：用一減二分之一的四次方。",
+      "誤用面積的平方尺度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation into mild steel circular concrete-filled double skin steel tube columns，JCSR 原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0143974X22003984"
+      },
+      {
+        "title": "İpek 等，雙層鋼管混凝土柱截面分類及研究模型",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6493037"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2871",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2871,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "純軸心教學模型的兩鋼管與填料分別畫成三條獨立彈性路徑，端板剛且三者全端支承。同一短縮下，外管、環料、內管軸向剛度為 10、15、5 kN/mm。若總力 60 kN，內管分得多少？",
+    "options": [
+      "30 kN",
+      "10 kN",
+      "5 kN",
+      "20 kN"
+    ],
+    "answer": 1,
+    "solution": "題目指定剛端板讓三條路徑強制具有相同短縮。對並列彈性路徑，總剛度是三者直接相加，六十千牛則除以總剛度得到共同短縮二毫米。再用內管剛度乘二毫米，便得到這個理想數值。",
+    "explanation": "題目指定剛端板讓三條路徑強制具有相同短縮。對並列彈性路徑，總剛度是三者直接相加，六十千牛則除以總剛度得到共同短縮二毫米。再用內管剛度乘二毫米，便得到這個理想數值。",
+    "optionExplanations": [
+      "是環形填料按題設得到的分力。",
+      "正確：內管五千牛每毫米乘二毫米。",
+      "剛度數字不能直接當分力。",
+      "是外管按題設得到的分力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation into mild steel circular concrete-filled double skin steel tube columns，JCSR 原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0143974X22003984"
+      },
+      {
+        "title": "İpek 等，雙層鋼管混凝土柱截面分類及研究模型",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6493037"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2872",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2872,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "在一個教學試件上端施加已知壓力；端板只接觸外管，且題設在靠近端板的指定短段沒有界面剪力、填料與內管也沒有其他端力。此短段首先量得哪項軸向力路徑？",
+    "options": [
+      "由外管承受題設的上端施力",
+      "由填料直接從上端板接走全部力",
+      "三者不需接觸就同時均分",
+      "由內管承擔而外管沒有軸力"
+    ],
+    "answer": 0,
+    "solution": "受力路徑須從荷載實際接觸的部位出發。題目把短段內的接面傳力關閉，也沒有另外讓別的材料直接接觸端板；因此這一小段的外管必須負責端部施力。不能因構件名稱含有三種部位，就自動啟用未敘明的受力路徑。",
+    "explanation": "受力路徑須從荷載實際接觸的部位出發。題目把短段內的接面傳力關閉，也沒有另外讓別的材料直接接觸端板；因此這一小段的外管必須負責端部施力。不能因構件名稱含有三種部位，就自動啟用未敘明的受力路徑。",
+    "optionExplanations": [
+      "正確：載重進入外管，題設短段沒有轉移機制。",
+      "填料未直接接觸端板。",
+      "三條路徑未共同受力。",
+      "題設端部只在外管受力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation into mild steel circular concrete-filled double skin steel tube columns，JCSR 原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0143974X22003984"
+      },
+      {
+        "title": "İpek 等，雙層鋼管混凝土柱截面分類及研究模型",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6493037"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2873",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2873,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "設計圖畫為環形填料的內外接面在同一截面同心。若把二者半徑差的局部厚度測值寫成 40 mm，但另在同一截面相對方向得到 30 mm，同學仍稱「已透過這兩筆測值證實全截面均勻同心」。何處有誤？",
+    "options": [
+      "相對方向的厚度理論上必為負值",
+      "同一截面只要有兩筆量測，就能覆蓋每個方向",
+      "局部厚度兩值已不同，不能宣稱該量測證實均勻",
+      "厚度若同心必須只有零值"
+    ],
+    "answer": 2,
+    "solution": "理想同心的內外圓，其徑向間距會在每一方位相等。題目的兩筆厚度不同，可能來自非同心、局部形狀或量測偏差，但不足以單獨識別原因。合理紀錄是指出同心均勻尚未證實，再確認方位和儀器基準。",
+    "explanation": "理想同心的內外圓，其徑向間距會在每一方位相等。題目的兩筆厚度不同，可能來自非同心、局部形狀或量測偏差，但不足以單獨識別原因。合理紀錄是指出同心均勻尚未證實，再確認方位和儀器基準。",
+    "optionExplanations": [
+      "這裡的厚度是幾何長度而非向量分量。",
+      "兩處讀數不是完整一圈的量測。",
+      "正確：先指出數據與宣稱的均勻性不同。",
+      "同心不代表兩管半徑相等。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation into mild steel circular concrete-filled double skin steel tube columns，JCSR 原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0143974X22003984"
+      },
+      {
+        "title": "İpek 等，雙層鋼管混凝土柱截面分類及研究模型",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6493037"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2874",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2874,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "同一圓形雙層管試件的外管兩個相對點以同步軸向應變錶觀察，讀值分別為 −320 與 −240 με。在純軸向加上沿此對點線性彎曲應變的課堂模型，彎曲分量的單側量值是多少？",
+    "options": [
+      "80 με",
+      "280 με",
+      "560 με",
+      "40 με"
+    ],
+    "answer": 3,
+    "solution": "以壓縮為負，兩隻錶的一部分讀值來自共同軸向縮短，另一部分是等量反向的彎曲應變。兩讀值相減會消掉共同分量，留下彎曲分量的兩倍；因此先取差值量，再除以二，才得到題問的單側彎曲分量大小。",
+    "explanation": "以壓縮為負，兩隻錶的一部分讀值來自共同軸向縮短，另一部分是等量反向的彎曲應變。兩讀值相減會消掉共同分量，留下彎曲分量的兩倍；因此先取差值量，再除以二，才得到題問的單側彎曲分量大小。",
+    "optionExplanations": [
+      "是兩測點差，非單側值。",
+      "是共同軸向應變的大小。",
+      "是兩點讀值加總的大小。",
+      "正確：差的大小八十微應變取半。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation into mild steel circular concrete-filled double skin steel tube columns，JCSR 原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0143974X22003984"
+      },
+      {
+        "title": "İpek 等，雙層鋼管混凝土柱截面分類及研究模型",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6493037"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2875",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2875,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "一份雙層鋼管填料柱的試驗摘要，把外管與內管的局部軸向應變僅標成「鋼管應變」，未說裝於何處。為何應要求補標？",
+    "options": [
+      "兩管是不同測點，各自讀值不宜在未證明相容下互代",
+      "兩管皆為鋼，所以任一處測值必完全相同",
+      "只要柱外徑相同，量哪一管都相同",
+      "鋼材名稱可以取代量測位置"
+    ],
+    "answer": 0,
+    "solution": "雙層管的兩個鋼材區占據不同的幾何位置，各自又可能有不同的端部接觸和界面作用。材料名稱並未告知讀值來自哪一圈或哪個方位；若想用局部應變比較軸力分配，尤其需要區分量測位置及相容條件。",
+    "explanation": "雙層管的兩個鋼材區占據不同的幾何位置，各自又可能有不同的端部接觸和界面作用。材料名稱並未告知讀值來自哪一圈或哪個方位；若想用局部應變比較軸力分配，尤其需要區分量測位置及相容條件。",
+    "optionExplanations": [
+      "正確：外與內的位置是資料物理意義的一部分。",
+      "材料相同不能保證局部運動相同。",
+      "外徑資訊不確定每處量測應變。",
+      "材質名稱不能定位測點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation into mild steel circular concrete-filled double skin steel tube columns，JCSR 原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0143974X22003984"
+      },
+      {
+        "title": "İpek 等，雙層鋼管混凝土柱截面分類及研究模型",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6493037"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2876",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2876,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "同心雙管的教學剖面圖已把填料對外管的作用箭頭畫成沿著半徑向外。一位同學把同一箭頭改成沿著圓周切向，稱「這樣才能求環向作用」。問題出在哪裡？",
+    "options": [
+      "切向和徑向在圓截面中總平行",
+      "只要是圓環，任何外力都可以換成軸力",
+      "應把所有箭頭畫成同一方向才可平衡",
+      "接觸外力方向和為平衡所生的環向內力是兩種不同資料"
+    ],
+    "answer": 3,
+    "solution": "接面法向作用和切開圓環後顯示在截口的內力不能互換。要保留題定的徑向外力，另用半環的自由體求截口所需的環向內力。兩種箭頭即使出現在同張圖，也代表不同位置與不同物體隔離方式。",
+    "explanation": "接面法向作用和切開圓環後顯示在截口的內力不能互換。要保留題定的徑向外力，另用半環的自由體求截口所需的環向內力。兩種箭頭即使出現在同張圖，也代表不同位置與不同物體隔離方式。",
+    "optionExplanations": [
+      "半徑和切線是互相垂直的方向。",
+      "圓形幾何不會把徑向力變成柱軸力。",
+      "不同作用方向仍能各自分軸平衡。",
+      "正確：先保留外力，再由平衡得到截面內力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental behavior of concrete-filled double-skin tubular columns with outer galvanized corrugated steel tubes under axial compression，內外環向作用原始試驗與分析",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029623012713"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2877",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2877,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "同一教學柱的內管與外管徑向位移都向外。某方位外管接面移動 0.35 mm、內管接面移動 0.55 mm。以「外半徑減內半徑」定義局部環帶厚度，其變化為多少？",
+    "options": [
+      "減少 0.55 mm",
+      "減少 0.20 mm",
+      "增加 0.90 mm",
+      "增加 0.20 mm"
+    ],
+    "answer": 1,
+    "solution": "環帶厚度不是一個接面的絕對徑向位移，而是兩個半徑在同一方位的差。若外內都向外，外面的增加量會擴大厚度，裡面的增加量則縮小厚度；本題向外比較多的是內側，故環帶厚度在該處變薄。",
+    "explanation": "環帶厚度不是一個接面的絕對徑向位移，而是兩個半徑在同一方位的差。若外內都向外，外面的增加量會擴大厚度，裡面的增加量則縮小厚度；本題向外比較多的是內側，故環帶厚度在該處變薄。",
+    "optionExplanations": [
+      "遺漏了外接面的徑向變位。",
+      "正確：零點三五扣零點五五，結果為負。",
+      "同向位移量不能直接相加成厚度變量。",
+      "顛倒厚度的定義次序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental behavior of concrete-filled double-skin tubular columns with outer galvanized corrugated steel tubes under axial compression，內外環向作用原始試驗與分析",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029623012713"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2878",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2878,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "為了畫清雙層鋼管圓柱的材料截面，同學知道兩層管都厚 4 mm，其中外管外半徑 100 mm，內管外半徑 60 mm。兩層管的幾何鋼面積是否相同？",
+    "options": [
+      "相同，因是同種鋼材",
+      "不相同，但內管面積必較大",
+      "不相同，外管鋼環的中線周長較大",
+      "相同，因兩管厚度相同"
+    ],
+    "answer": 2,
+    "solution": "圓形鋼環的面積可由外圓扣內圓，也可利用管厚乘中線環長得到同一個數。當厚度一樣時，中線半徑較大的管會具有較大的鋼環面積。材料是否同種不會決定其幾何截面，應看題設的兩個管徑與厚度。",
+    "explanation": "圓形鋼環的面積可由外圓扣內圓，也可利用管厚乘中線環長得到同一個數。當厚度一樣時，中線半徑較大的管會具有較大的鋼環面積。材料是否同種不會決定其幾何截面，應看題設的兩個管徑與厚度。",
+    "optionExplanations": [
+      "材料種類不改變幾何區域大小。",
+      "內管的中線周長小於外管。",
+      "正確：外環中線周長較大且厚度相同。",
+      "同厚仍須比較環線長度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation into mild steel circular concrete-filled double skin steel tube columns，JCSR 原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0143974X22003984"
+      },
+      {
+        "title": "İpek 等，雙層鋼管混凝土柱截面分類及研究模型",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6493037"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2879",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2879,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "假想兩支由相同線彈性材料形成的環形填料試件，長度及材料模數均相同且只承受軸向作用，其外、內接觸半徑分別是甲 60、40 mm，乙 60、20 mm。在同一軸向力下，甲短縮是乙的幾倍？",
+    "options": [
+      "0.625 倍",
+      "2.00 倍",
+      "4.00 倍",
+      "1.60 倍"
+    ],
+    "answer": 3,
+    "solution": "同模數和長度的兩個短件，在同樣軸力作用下，彈性短縮會與環形截面積成反比。甲面積為兩千乘圓周率，乙為三千二百乘圓周率，短縮比例要取乙面積除以甲面積。這是純填料幾何試件，不含雙層鋼管其他路徑。",
+    "explanation": "同模數和長度的兩個短件，在同樣軸力作用下，彈性短縮會與環形截面積成反比。甲面積為兩千乘圓周率，乙為三千二百乘圓周率，短縮比例要取乙面積除以甲面積。這是純填料幾何試件，不含雙層鋼管其他路徑。",
+    "optionExplanations": [
+      "把短縮與面積誤作同比例。",
+      "只是某些內半徑之比，不是環面積比。",
+      "錯把內圓之比平方當成環面比。",
+      "正確：三千二百除以兩千。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation into mild steel circular concrete-filled double skin steel tube columns，JCSR 原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0143974X22003984"
+      },
+      {
+        "title": "İpek 等，雙層鋼管混凝土柱截面分類及研究模型",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6493037"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2880",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2880,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "一張同心雙層鋼管課堂模型只計線彈性彎曲，假設三個材料區黏結相容，外管、環形混凝土與內管對同一幾何中心軸的 E×I 分別為 10、9、1（共同單位）。環形混凝土對模型總彎曲剛度的占比為何？",
+    "options": [
+      "10%",
+      "45%",
+      "90%",
+      "50%"
+    ],
+    "answer": 1,
+    "solution": "同心條件讓三個材料的幾何中心重合，且題設讓同一曲率適用於各區。每區彎矩為其彎曲剛度乘共同曲率，所以總剛度用三個數值相加。環形混凝土一項取九，再除總數二十，不應只加或只比較鋼材部分。",
+    "explanation": "同心條件讓三個材料的幾何中心重合，且題設讓同一曲率適用於各區。每區彎矩為其彎曲剛度乘共同曲率，所以總剛度用三個數值相加。環形混凝土一項取九，再除總數二十，不應只加或只比較鋼材部分。",
+    "optionExplanations": [
+      "誤把外管與環料的差額當分配。",
+      "正確：九除二十即百分之四十五。",
+      "沒有用三個區域的總和當分母。",
+      "百分之五十是數值十那一區的占比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation into mild steel circular concrete-filled double skin steel tube columns，JCSR 原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0143974X22003984"
+      },
+      {
+        "title": "İpek 等，雙層鋼管混凝土柱截面分類及研究模型",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6493037"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2881",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2881,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "研究者想比較同外管、同填料材料兩支雙層鋼管試件的軸力反應，兩件也使用相同內管厚度，但內管外徑不同。何者可直接確認不再一樣？",
+    "options": [
+      "任何施力方向都必改變",
+      "外管外徑必改變",
+      "環形填料的幾何面積",
+      "鋼材彈性模數一定不一樣"
+    ],
+    "answer": 2,
+    "solution": "外管相同而內管外徑改變時，環形填料的外接觸圓維持相同，內接觸圓則會移動。即便所用混凝土材料完全不變，填料區的幾何面積也已改變；這個幾何差異不能用材料名稱相同而忽略。",
+    "explanation": "外管相同而內管外徑改變時，環形填料的外接觸圓維持相同，內接觸圓則會移動。即便所用混凝土材料完全不變，填料區的幾何面積也已改變；這個幾何差異不能用材料名稱相同而忽略。",
+    "optionExplanations": [
+      "載重方向是另外的試驗條件。",
+      "題設外管保持相同。",
+      "正確：環面內孔變大或變小必改變面積。",
+      "尺寸改變沒有邏輯必然地改變材料模數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation into mild steel circular concrete-filled double skin steel tube columns，JCSR 原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0143974X22003984"
+      },
+      {
+        "title": "İpek 等，雙層鋼管混凝土柱截面分類及研究模型",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6493037"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2882",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2882,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "在一個雙管試件的小變位平衡模型，中空內管一端沿軸向有 8 kN 拉力，量測到指定短段另一端為 5 kN，兩端拉力朝遠離短段中心的方向。現場只問模型中的接面作用，沒有其他軸力。在短段自由體中，接面合力大小多少？",
+    "options": [
+      "3 kN",
+      "13 kN",
+      "5 kN",
+      "8 kN"
+    ],
+    "answer": 0,
+    "solution": "把內管指定區段從混凝土環和其他材料中切離，沿軸線上的兩端力方向彼此相反。它們不相等的部分須由題設唯一其餘作用的接面力補平衡。這一筆值只對指定兩截面之間的合量成立，不指出局部應力或完整柱長的傳遞狀態。",
+    "explanation": "把內管指定區段從混凝土環和其他材料中切離，沿軸線上的兩端力方向彼此相反。它們不相等的部分須由題設唯一其餘作用的接面力補平衡。這一筆值只對指定兩截面之間的合量成立，不指出局部應力或完整柱長的傳遞狀態。",
+    "optionExplanations": [
+      "正確：相反方向的端力差為三千牛。",
+      "把兩端相反的拉力誤認同向。",
+      "只取其中一個端力沒有完成平衡。",
+      "漏掉另一端的五千牛。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation into mild steel circular concrete-filled double skin steel tube columns，JCSR 原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0143974X22003984"
+      },
+      {
+        "title": "İpek 等，雙層鋼管混凝土柱截面分類及研究模型",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6493037"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2883",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2883,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "同一假想雙管橫剖面內，填料同時給外管均勻向外作用、給內管均勻向內作用。若兩管皆抽象為獨立薄圓環，哪項對「斷開同一條直徑後的兩管環向內力」描述正確？",
+    "options": [
+      "兩管的環向內力等於兩管的柱軸向力",
+      "外管可受環向拉伸，內管可受環向壓縮",
+      "兩管都只受環向拉伸",
+      "兩管內力完全抵銷，無須各做平衡"
+    ],
+    "answer": 1,
+    "solution": "要分別對內、外管的半環畫自由體。按題設，外管受來自圈內的向外推力，因此需要截口拉住；內管受來自圈外的向內推力，因此需要截口推抵。合畫整個剖面可能看不出各管分工，但不能用來取消個別圓環的平衡。",
+    "explanation": "要分別對內、外管的半環畫自由體。按題設，外管受來自圈內的向外推力，因此需要截口拉住；內管受來自圈外的向內推力，因此需要截口推抵。合畫整個剖面可能看不出各管分工，但不能用來取消個別圓環的平衡。",
+    "optionExplanations": [
+      "周向與柱軸方向不同。",
+      "正確：兩管承受方向相反的接面推力，要分別求環向反力。",
+      "漏掉內管的朝心作用。",
+      "把兩個物體的平衡式混成一條。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental behavior of concrete-filled double-skin tubular columns with outer galvanized corrugated steel tubes under axial compression，內外環向作用原始試驗與分析",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029623012713"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2884",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2884,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "一組假想柱試驗的內、外管同步縮短，分別用 500 與 1000 mm 的不同標距量測。同時各縮短 0.50 mm。比較兩個標距的平均軸向壓應變，哪項正確？",
+    "options": [
+      "外管量線壓應變絕對值較大一倍",
+      "兩者的壓應變均為零",
+      "內管量線壓應變絕對值是外管的兩倍",
+      "兩者變位相同，壓應變也必相同"
+    ],
+    "answer": 2,
+    "solution": "壓應變的大小不只看毫米的縮短數，還要除以每一支量線本身的起始標距。在兩者同樣縮短時，較短的量線所得平均應變較大。題目沒有說一項材料區整體都均勻，這只比較明確指定的兩個量線。",
+    "explanation": "壓應變的大小不只看毫米的縮短數，還要除以每一支量線本身的起始標距。在兩者同樣縮短時，較短的量線所得平均應變較大。題目沒有說一項材料區整體都均勻，這只比較明確指定的兩個量線。",
+    "optionExplanations": [
+      "較長的外管量線反而所得值較小。",
+      "具有限縮短，不是零值。",
+      "正確：同樣縮短除以一半標距，平均壓應變變成兩倍。",
+      "同量變位在不同標距不應當成同應變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation into mild steel circular concrete-filled double skin steel tube columns，JCSR 原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0143974X22003984"
+      },
+      {
+        "title": "İpek 等，雙層鋼管混凝土柱截面分類及研究模型",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6493037"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2885",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2885,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "課堂圖以同軸內、外鋼管間的混凝土環作自由體。在外管和填料的一個接觸小面上，外管給混凝土 2 kN 的向心作用。若要畫同一小面對外管的作用反作用，應選何者？",
+    "options": [
+      "對外管為 2 kN 徑向向內",
+      "對外管為 4 kN 徑向向外",
+      "對外管為 2 kN 方向沿柱軸",
+      "對外管為 2 kN 徑向向外"
+    ],
+    "answer": 3,
+    "solution": "一個接面上兩構件互施作用，力的大小與方向成對，兩個箭頭必須分別畫到不同的自由體。外管推填料向中心時，填料回推外管向外。不要把一對作用反作用同時放在外管自由體上自行抵銷，或誤把徑向作用改成軸向。",
+    "explanation": "一個接面上兩構件互施作用，力的大小與方向成對，兩個箭頭必須分別畫到不同的自由體。外管推填料向中心時，填料回推外管向外。不要把一對作用反作用同時放在外管自由體上自行抵銷，或誤把徑向作用改成軸向。",
+    "optionExplanations": [
+      "把兩物體受到的這對力畫成同方向。",
+      "反作用不會把力放大一倍。",
+      "原作用明確為徑向。",
+      "正確：同一小面、另一物體、等量反向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental behavior of concrete-filled double-skin tubular columns with outer galvanized corrugated steel tubes under axial compression，內外環向作用原始試驗與分析",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029623012713"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2886",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2886,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "課堂報告採兩種模型：甲只輸入外管，乙另輸入內管及同心環料。兩者輸出的變形不同。要釐清差異是否僅由多輸入兩個區域造成，最應先查什麼？",
+    "options": [
+      "兩模型的邊界、初始幾何、作用及比較點是否一致",
+      "兩個檔案名稱是否相同",
+      "兩張封面的底色是否一致",
+      "所有材料名稱能否改成同一名稱"
+    ],
+    "answer": 0,
+    "solution": "模型含有哪些材料區是重要區別，但不是唯一影響輸出的條件。若支承、載重輸入或比較點也變了，就無法把結果差異歸到一個特定原因。合理的對照要一致地固定其他條件，並讓真正要比較的變因可單獨辨認。",
+    "explanation": "模型含有哪些材料區是重要區別，但不是唯一影響輸出的條件。若支承、載重輸入或比較點也變了，就無法把結果差異歸到一個特定原因。合理的對照要一致地固定其他條件，並讓真正要比較的變因可單獨辨認。",
+    "optionExplanations": [
+      "正確：先控制多種可能一起改動的條件。",
+      "名稱與力學邊界沒有必然關係。",
+      "底色無法證明模型可比。",
+      "合併名稱會掩去原來的材料區別。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation into mild steel circular concrete-filled double skin steel tube columns，JCSR 原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0143974X22003984"
+      },
+      {
+        "title": "İpek 等，雙層鋼管混凝土柱截面分類及研究模型",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6493037"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2887",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2887,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "某環形填料教學試體在同一載重階段，量到外管兩個互相垂直的直徑各增加 0.30 mm 與 0.10 mm。只憑這兩個結果，哪種說法合理？",
+    "options": [
+      "可確定整圈每一點都位移 0.20 mm",
+      "可用兩直徑平均證明整個內管沒變形",
+      "本次兩個量向的直徑變化不同，尚不能重建完整周向變形",
+      "可斷言整圈純等量徑向擴大"
+    ],
+    "answer": 2,
+    "solution": "兩條互相垂直的直徑是兩筆方向性量測。因為增加量不相同，不支持每個方向都等量放大的說法；而即使知道兩個方向，也沒有唯一的周向形狀可以反推出來。用平均作摘要可以，但不能把它當作每一點的實測位移。",
+    "explanation": "兩條互相垂直的直徑是兩筆方向性量測。因為增加量不相同，不支持每個方向都等量放大的說法；而即使知道兩個方向，也沒有唯一的周向形狀可以反推出來。用平均作摘要可以，但不能把它當作每一點的實測位移。",
+    "optionExplanations": [
+      "平均直徑變化並不等於各點徑向位移。",
+      "外管量測不等於內管量測。",
+      "正確：結論限於題設量到的兩個方向。",
+      "純均勻膨脹應使兩直徑變化相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental behavior of concrete-filled double-skin tubular columns with outer galvanized corrugated steel tubes under axial compression，內外環向作用原始試驗與分析",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029623012713"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2888",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2888,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "一個純彈性同心雙管梁的課堂彎曲模型，內管和外管被強制維持相同曲率；都使用同一個鋼材模數。選取距共同中性軸 30 mm 的內管測點與 75 mm 的外管測點，兩點在中性軸同側。外點和內點的軸應變大小比是多少？",
+    "options": [
+      "0.40",
+      "1.00",
+      "6.25",
+      "2.50"
+    ],
+    "answer": 3,
+    "solution": "當剖面依題設維持共曲率，軸應變沿深度呈線性。所選兩點距中性軸的距離不同，所以同一曲率乘出的局部應變不相同；這個問題問的是測點應變比，不是全截面的面積次方，也不需要再乘兩個相同的材料模數。",
+    "explanation": "當剖面依題設維持共曲率，軸應變沿深度呈線性。所選兩點距中性軸的距離不同，所以同一曲率乘出的局部應變不相同；這個問題問的是測點應變比，不是全截面的面積次方，也不需要再乘兩個相同的材料模數。",
+    "optionExplanations": [
+      "把內點與外點的指定比值倒置。",
+      "共曲率不表示各點應變相同。",
+      "把與距離成正比誤用了平方。",
+      "正確：兩點離中性軸的距離比為七十五除三十。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation into mild steel circular concrete-filled double skin steel tube columns，JCSR 原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0143974X22003984"
+      },
+      {
+        "title": "İpek 等，雙層鋼管混凝土柱截面分類及研究模型",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6493037"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2889",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2889,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "分類實驗樣品時，外觀相同的甲、乙都有外鋼管。截面照片顯示甲的外管內部全由混凝土芯填滿，乙在環形混凝土內側還有一層鋼管與中空區。為何應分組報告？",
+    "options": [
+      "填料區與內管邊界不同，兩者不是同一剖面型式",
+      "因外圓一樣可以完全混合統計",
+      "因只要中心中空，外鋼管就必定不存在",
+      "只看圓形外輪廓即可判定材料分布"
+    ],
+    "answer": 0,
+    "solution": "柱的外形相同不一定表示內部材料及幾何區域相同。實心填料柱只有外管與其包覆材料；題設乙的內側另有鋼管和空腔，使混凝土有一個不同的內界面。分析或整理試驗時應先按實際剖面區分，而非只按外輪廓。",
+    "explanation": "柱的外形相同不一定表示內部材料及幾何區域相同。實心填料柱只有外管與其包覆材料；題設乙的內側另有鋼管和空腔，使混凝土有一個不同的內界面。分析或整理試驗時應先按實際剖面區分，而非只按外輪廓。",
+    "optionExplanations": [
+      "正確：照截面識別出填料及鋼材分布不同。",
+      "外圓相同不足以證明可視為同一型式。",
+      "題目明確說兩個樣品都有外管。",
+      "外輪廓沒有提供內部鋼管及空腔資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation into mild steel circular concrete-filled double skin steel tube columns，JCSR 原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0143974X22003984"
+      },
+      {
+        "title": "İpek 等，雙層鋼管混凝土柱截面分類及研究模型",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6493037"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2890",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2890,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙層鋼管混凝土柱｜環帶截面與試驗",
+    "question": "某紙上同心雙管剖面圖將最內側空腔塗成灰色，換成另一版本時仍沿用同一顏色，但空腔填成另一種材料。若外部分區完全一致，最需要就新模型獨立更新哪項？",
+    "options": [
+      "外管與原環料的舊接觸半徑一定要全部刪除",
+      "空腔是否改列計算材料區，以及相應模數和相容假設",
+      "原本已不變的外管外半徑",
+      "外部試件的名稱拼音"
+    ],
+    "answer": 1,
+    "solution": "模型中空腔不參與原來的材料剛度；若改為另一種填料，新的區域就可能有質量與變形貢獻。需先確認是否納入受力，以及它和鄰接區的相容或端部條件，而幾何外輪廓若未改，不需要為了顏色替換就刪除原有界面。",
+    "explanation": "模型中空腔不參與原來的材料剛度；若改為另一種填料，新的區域就可能有質量與變形貢獻。需先確認是否納入受力，以及它和鄰接區的相容或端部條件，而幾何外輪廓若未改，不需要為了顏色替換就刪除原有界面。",
+    "optionExplanations": [
+      "外管與原填料的界面並未因內腔更新而消失。",
+      "正確：新增材料區須輸入獨立物性及作用關係。",
+      "已指外部幾何完全一致。",
+      "名稱拼音不會更新有限元或手算模型。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation into mild steel circular concrete-filled double skin steel tube columns，JCSR 原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0143974X22003984"
+      },
+      {
+        "title": "İpek 等，雙層鋼管混凝土柱截面分類及研究模型",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6493037"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
