@@ -11162,5 +11162,3705 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3320",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3320,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內鋁鏈裝飾排版與組裝",
+    "question": "室內固定鋁製鏈環飾面已完成圖案放樣，交貨時面板分段標籤和上方型材標籤不一致。什麼現場處置適切？",
+    "options": [
+      "保留雙方標籤，按核准組裝圖查各段順序與方向，確認後才拆標",
+      "只依紙箱放置左右利便決定",
+      "先全部撕標，靠成品遠看辨認",
+      "拆散整批鏈環改成到場自由排色"
+    ],
+    "answer": 0,
+    "solution": "原廠把鏈條先裝於型材並分段編識，標籤支援按圖及按序組裝。碰到同色型材不應自行當作同一段，因圖案跨接與段向可能不同。應把兩類標識保持到核對完成，若有不一致先追製作資料確認。",
+    "explanation": "原廠把鏈條先裝於型材並分段編識，標籤支援按圖及按序組裝。碰到同色型材不應自行當作同一段，因圖案跨接與段向可能不同。應把兩類標識保持到核對完成，若有不一致先追製作資料確認。",
+    "optionExplanations": [
+      "正確：保留工廠標識並重新對工程序列",
+      "倉放位置不是安裝定義",
+      "提前除標降低段件追蹤能力",
+      "會破壞預組分段及核准圖案"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kriskadecor 階段、製作及交付原廠說明",
+        "url": "https://kriskadecor.com/en/your-project/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3321",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3321,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內鋁鏈裝飾排版與組裝",
+    "question": "Kriskadecor 鋁鏈列已按廠商圖分段出貨，採購單寫「箱內必附本工程所有天花及牆面固定件」。審查責任怎麼更正？",
+    "options": [
+      "箱內一定有適合每種基材的件",
+      "明列廠方預組鏈與型材，型材至牆頂的固定件另依基材及專案核准圖安排",
+      "用箱內包材扣件代替專案固定件",
+      "以飾面色號作為固定件選型依據"
+    ],
+    "answer": 1,
+    "solution": "原廠明示鏈條會預裝在型材上出貨，但牆頂連接螺件及其他適合基材的固定物不隨附。採購應把供應邊界列清，設計文件則要把基材、介面及誰準備五金交代明白，避免到場誤認為預組等於全包。",
+    "explanation": "原廠明示鏈條會預裝在型材上出貨，但牆頂連接螺件及其他適合基材的固定物不隨附。採購應把供應邊界列清，設計文件則要把基材、介面及誰準備五金交代明白，避免到場誤認為預組等於全包。",
+    "optionExplanations": [
+      "不同工程基材不會由一箱預先涵蓋",
+      "正確：辨認已預組內容及應另提的固定配套",
+      "包材不是核准建築固定件",
+      "飾面色號沒有基材與受件資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kriskadecor 階段、製作及交付原廠說明",
+        "url": "https://kriskadecor.com/en/your-project/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3322",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3322,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內鋁鏈裝飾排版與組裝",
+    "question": "一面固定鏈簾於端頭分色組裝，兩段採同一牆內基準點，排版圖中 A 段右緣 x=930 mm、B 段左緣 x=946 mm，工程規定接口視縫 12±1 mm。依此數據如何查驗？",
+    "options": [
+      "兩段讀數相差不到一公尺所以合格",
+      "間隔實為 12 mm，因規範應覆寫量測",
+      "實為 16 mm，高於上限 13 mm，須回查分段型材位置",
+      "實為 8 mm，低於下限"
+    ],
+    "answer": 2,
+    "solution": "兩側讀數用同一個座標原點，應相減求接口。九百四十六減九百三十為十六毫米，本案允許十一至十三毫米，故不可用顏色連續或段號對上代替拼接尺寸驗收。重新定位時仍應保留段標及核准順序。",
+    "explanation": "兩側讀數用同一個座標原點，應相減求接口。九百四十六減九百三十為十六毫米，本案允許十一至十三毫米，故不可用顏色連續或段號對上代替拼接尺寸驗收。重新定位時仍應保留段標及核准順序。",
+    "optionExplanations": [
+      "單位尺度遠大於指定縫寬允差",
+      "設計值不能覆蓋實測值",
+      "正確：用同基準相減並和雙限值比較",
+      "按題設相減不會得八毫米"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kriskadecor 階段、製作及交付原廠說明",
+        "url": "https://kriskadecor.com/en/your-project/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3323",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3323,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內鋁鏈裝飾排版與組裝",
+    "question": "Kriskadecor 裝飾鏈簾須在訂製前提交給廠方；設計只貼一張氛圍照片，沒有寫掛在牆前還是頂下，面高面寬也沒標。怎麼補資料最有效？",
+    "options": [
+      "只補照片的檔名和攝影者",
+      "以同類作品照片代替動工尺寸",
+      "只給房間總樓地板面積與採光朝向",
+      "補清應用類型、實際面高面寬、鏈環及固定選項，照片只作視覺參考"
+    ],
+    "answer": 3,
+    "solution": "原廠詢問的資料不只有概念圖，也包含使用類別、寬高、鏈環、顏色及配接選擇。渲染可溝通外觀，不能證明工廠應做多少部品或現場與哪一面相接，需將設計意圖和本案實測尺寸配成一套。",
+    "explanation": "原廠詢問的資料不只有概念圖，也包含使用類別、寬高、鏈環、顏色及配接選擇。渲染可溝通外觀，不能證明工廠應做多少部品或現場與哪一面相接，需將設計意圖和本案實測尺寸配成一套。",
+    "optionExplanations": [
+      "檔名不能支援製作尺寸",
+      "別案只能當意圖對照",
+      "房間面積未給所掛鏈面的寬與高",
+      "正確：補齊尺寸及系統界面以利技術製圖"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kriskadecor 階段、製作及交付原廠說明",
+        "url": "https://kriskadecor.com/en/your-project/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3324",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3324,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內鋁鏈裝飾排版與組裝",
+    "question": "一批 Kriskadecor 立面裝飾鏈簾已由單色改為客製圖案且指定 Luxe Colour Edition。發包排程仍直接引用單色常規交期。如何處理？",
+    "options": [
+      "重新詢證成圖及特殊表面處理後的製作與交付時程",
+      "維持單色交期；鏈環數量未必改變",
+      "以現場塗紅代替全部新增工廠工序",
+      "假設客製鏈簾一定有成品現貨"
+    ],
+    "answer": 0,
+    "solution": "原廠表示屬分案製作，尺寸及複雜度會改變排程；客製圖案相較單色需要較長時間，特別表面處理也會影響交期。應更新採樣、審圖及製作排程，不可從部品數量相同便推定每個加工階段沒變。",
+    "explanation": "原廠表示屬分案製作，尺寸及複雜度會改變排程；客製圖案相較單色需要較長時間，特別表面處理也會影響交期。應更新採樣、審圖及製作排程，不可從部品數量相同便推定每個加工階段沒變。",
+    "optionExplanations": [
+      "正確：按實際變更的兩項製程重核工期",
+      "單色前提已不適用",
+      "現場替代處理未能重現核准成品",
+      "原廠說明不按一般現貨生產模式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kriskadecor 階段、製作及交付原廠說明",
+        "url": "https://kriskadecor.com/en/your-project/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3325",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3325,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內鋁鏈裝飾排版與組裝",
+    "question": "一段金屬鏈簾須在茶水區正視中顯示不對稱字樣。工地補件提案要在相同單色鏈環上噴印輪廓，與原工廠製法不同。如何審查客製原件的可替換性？",
+    "options": [
+      "任何印在面上的照片均能與原件拼接",
+      "按核准逐環色位圖核對鏈節，不能把工廠像素對應與噴印視為同製法",
+      "把每條鏈改同底色，只靠燈光顯示字",
+      "拆掉字樣後整區當作同款完成"
+    ],
+    "answer": 1,
+    "solution": "原廠客製圖像是把各個像素轉成有指定色位的鏈環，而非在成品表面統一印刷。補件要核對實際鏈環型式、排列、方向與色號，才能和相鄰原件連接；同一張圖案來源並不足以證明不同工法的顏色對位。",
+    "explanation": "原廠客製圖像是把各個像素轉成有指定色位的鏈環，而非在成品表面統一印刷。補件要核對實際鏈環型式、排列、方向與色號，才能和相鄰原件連接；同一張圖案來源並不足以證明不同工法的顏色對位。",
+    "optionExplanations": [
+      "印刷圖無法證明每個對應色環位置",
+      "正確：按所選系統的實際圖像機制做替換查驗",
+      "燈光不能改變字樣本體分布",
+      "刪除設計內容不能視為相同製成品"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kriskadecor 階段、製作及交付原廠說明",
+        "url": "https://kriskadecor.com/en/your-project/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3326",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3326,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內鋁鏈裝飾排版與組裝",
+    "question": "用一環一像素做客製鋁鏈圖。同一委託的樣板中，圖面只給正方格，實際鏈環在兩軸對應可見間距設為 12 mm 與 18 mm。為何不能讓 100×100 格像素不校正便放樣？",
+    "options": [
+      "因尺寸相等，成品一定仍方形",
+      "僅低處會變色，幾何保持方形",
+      "兩方向的名義圖幅為 1200×1800 mm，須按實際鏈格比例校正",
+      "兩方向都是 1800 mm，毋須預檢"
+    ],
+    "answer": 2,
+    "solution": "原廠會因鏈環細長比例不同於方形像素而先調圖。依題設每軸各一百格乘以各自名義模距，圖幅是一千二百乘一千八百毫米，長寬比不等。施工前要看依真實模距重整後的圖稿與樣板，而不是只問像素數。",
+    "explanation": "原廠會因鏈環細長比例不同於方形像素而先調圖。依題設每軸各一百格乘以各自名義模距，圖幅是一千二百乘一千八百毫米，長寬比不等。施工前要看依真實模距重整後的圖稿與樣板，而不是只問像素數。",
+    "optionExplanations": [
+      "格數相同，但各軸步距不同",
+      "差異首先反映圖形比例並非色偏",
+      "正確：正確算各軸高度與寬度並提出重審",
+      "十二毫米軸未乘出一千八百"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kriskadecor 階段、製作及交付原廠說明",
+        "url": "https://kriskadecor.com/en/your-project/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3327",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3327,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內鋁鏈裝飾排版與組裝",
+    "question": "室內鏈飾樣板出現兩個高相似度的鋁鏈環款，產品表列 Kriska 和 Snina。案方要保留更細緻圖案的 Snina，施工畫冊卻用舊大鏈環照片代替。應驗何項？",
+    "options": [
+      "只要金屬原色相同就當同款",
+      "只驗面板總寬，環形無須辨認",
+      "用照片放大倍率調成同剪影即可",
+      "按 Snina 實樣、型號及圖案格距核對，不能以不同環款照片替換"
+    ],
+    "answer": 3,
+    "solution": "原廠用不同的鏈環型式提供各自的視覺尺度，其中 Snina 為細緻呈現的一款。原相片縮放後可能看似同形，但不能核定實體環格或每段排列。應在送審時留下實樣及型號，使製作及到貨兩次查驗一致。",
+    "explanation": "原廠用不同的鏈環型式提供各自的視覺尺度，其中 Snina 為細緻呈現的一款。原相片縮放後可能看似同形，但不能核定實體環格或每段排列。應在送審時留下實樣及型號，使製作及到貨兩次查驗一致。",
+    "optionExplanations": [
+      "金屬原色不會指明環款",
+      "總寬未識別單環尺度",
+      "更動照片不是更動實體部件",
+      "正確：實物與型號提供可覆核的依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kriskadecor 鏈環、密度、型材及色號原廠資料",
+        "url": "https://kriskadecor.com/en/the-chain/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3328",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3328,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內鋁鏈裝飾排版與組裝",
+    "question": "空間需讓櫃檯背後保持較多遮蔽，但飾鏈樣板採 Kriskadecor Standard 均勻對稱排列。設計可先核哪種替代樣板，而非擅自在背面貼板？",
+    "options": [
+      "原廠標示為錯落配置、適合較高遮蔽需求的 Half-drop",
+      "相同 Standard 只換飾條色",
+      "相同 Standard 再刪去部分鏈條",
+      "在任何樣品後貼不透光紙就當 Half-drop"
+    ],
+    "answer": 0,
+    "solution": "產品頁把 Standard 與 Half-drop 當成不同排列密度選項：前者均勻對列，後者錯落，為需求較高遮蔽提供另一方案。是否符合視覺仍需在實際方向送樣檢查，不能以現場加一塊背板代替核准的金屬鏈格。",
+    "explanation": "產品頁把 Standard 與 Half-drop 當成不同排列密度選項：前者均勻對列，後者錯落，為需求較高遮蔽提供另一方案。是否符合視覺仍需在實際方向送樣檢查，不能以現場加一塊背板代替核准的金屬鏈格。",
+    "optionExplanations": [
+      "正確：符合原廠密度選項與設計需求",
+      "換飾條色未改鏈格排布",
+      "移除鏈條不是錯落重排",
+      "背紙改變整體構成而非原廠鏈型"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kriskadecor 鏈環、密度、型材及色號原廠資料",
+        "url": "https://kriskadecor.com/en/the-chain/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3329",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3329,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內鋁鏈裝飾排版與組裝",
+    "question": "鋁鏈飾面封樣採 Kriskadecor Black Satin。入料同樣印 Black，但色號 011。應怎麼記？",
+    "options": [
+      "黑色名稱一致即可入料",
+      "查明 011 是亮面、211 才是 Satin，隔離錯件並按封樣對回",
+      "兩個碼只代表同色桶的批次",
+      "先混入同列，之後把都當單批黑色"
+    ],
+    "answer": 1,
+    "solution": "型錄同時用顏色名稱及光澤區別黑色鏈環，亮面和緞面有分開的料號。本案關鍵不只是有沒有黑色，而是鏈環表面對光的反應是否與封樣一致；應在完成分段組裝前核對代碼及現物。",
+    "explanation": "型錄同時用顏色名稱及光澤區別黑色鏈環，亮面和緞面有分開的料號。本案關鍵不只是有沒有黑色，而是鏈環表面對光的反應是否與封樣一致；應在完成分段組裝前核對代碼及現物。",
+    "optionExplanations": [
+      "顏色名稱未包含指定光澤",
+      "正確：正確對照兩代碼及成品處置",
+      "兩碼在此不是純批號差",
+      "混入後難以識別不同光澤分段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kriskadecor 鏈環、密度、型材及色號原廠資料",
+        "url": "https://kriskadecor.com/en/the-chain/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3330",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3330,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內鋁鏈裝飾排版與組裝",
+    "question": "一組弧形固定金屬鏈簾屬立面標識外緣，原核准圖有連續弧形型材。工班提出以數段直材折成視覺近似，免辦變更。應怎麼查？",
+    "options": [
+      "只比總長即可核過，曲率非施工項目",
+      "將原弧線模型調成折線不需樣品",
+      "依原廠可彎曲型材的核准曲線及分段接口確認，折線替代另送審",
+      "鏈環本身會把直線折點拉成圓弧"
+    ],
+    "answer": 2,
+    "solution": "原廠型材可按設計做成曲線，簾列的上緣則跟隨實際型材軌跡。直段總長可能近似，接口角度及正投影位置卻不同，不能假設自由垂鏈會掩蓋上部折點。應按核准圖對放樣曲線及分段。",
+    "explanation": "原廠型材可按設計做成曲線，簾列的上緣則跟隨實際型材軌跡。直段總長可能近似，接口角度及正投影位置卻不同，不能假設自由垂鏈會掩蓋上部折點。應按核准圖對放樣曲線及分段。",
+    "optionExplanations": [
+      "總長沒有規定曲線所在位置",
+      "直接改模型省略變更與實樣審核",
+      "正確：以已核准的曲線接口查實際成品",
+      "鏈條不會改變剛性型材的折角"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kriskadecor 鋁鏈裝飾型材與配接原廠說明",
+        "url": "https://kriskadecor.com/en/fastening-systems-safety-and-aesthetics-go-hand-in-hand/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3331",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3331,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內鋁鏈裝飾排版與組裝",
+    "question": "設計圖提出鋁鏈裝飾軌直接接頂，現場該處有其他專業的下垂設備界面。廠方列有直貼、隔件及懸吊選項。此時最合宜的施工文件處置？",
+    "options": [
+      "工班可拿任何隔件使軌往側面扭",
+      "只改照明開關標示",
+      "按裝飾鏈顏色選吊接方式",
+      "把實測干涉畫入剖面，由相關方核准新配接型式及空間位置"
+    ],
+    "answer": 3,
+    "solution": "原廠提供不同界面形式以配合管線及其他構造，但選定位置及做法需由各案詳圖確定。現場遇上原未標示妨礙，要先在共同基準整合淨距、型材位置及核准連接，不能看到廠方有替代品就自行換法。",
+    "explanation": "原廠提供不同界面形式以配合管線及其他構造，但選定位置及做法需由各案詳圖確定。現場遇上原未標示妨礙，要先在共同基準整合淨距、型材位置及核准連接，不能看到廠方有替代品就自行換法。",
+    "optionExplanations": [
+      "任選隔件與未核對的側移都不是核准方案",
+      "開關標註不能處理實體碰撞",
+      "色號不代表安裝適配",
+      "正確：把衝突幾何及替代配接方案一併審核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kriskadecor 鋁鏈裝飾型材與配接原廠說明",
+        "url": "https://kriskadecor.com/en/fastening-systems-safety-and-aesthetics-go-hand-in-hand/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3332",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3332,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內鋁鏈裝飾排版與組裝",
+    "question": "工地鏈環顏色與規格相符，但外露固定鋁型材訂單標「自然陽極處理」而核准樣板為同鏈色烤漆型材。什麼判斷合理？",
+    "options": [
+      "型材和鏈環是兩道獨立送樣欄位，應比對指定型材處理與樣板",
+      "只要鏈環合格，不用查型材",
+      "自然陽極一定與同色烤漆視為同表面",
+      "把鏈環也磨成自然鋁色就可結案"
+    ],
+    "answer": 0,
+    "solution": "原廠指出固定鋁型材可做自然陽極處理，也可按需求上漆。鏈環一項驗收並未同時確認型材表面；外露型材的顏色與光澤若是設計效果之一，應按單獨樣板和原廠要求驗配，避免材料有形卻錯配飾面。",
+    "explanation": "原廠指出固定鋁型材可做自然陽極處理，也可按需求上漆。鏈環一項驗收並未同時確認型材表面；外露型材的顏色與光澤若是設計效果之一，應按單獨樣板和原廠要求驗配，避免材料有形卻錯配飾面。",
+    "optionExplanations": [
+      "正確：正確分出型材與鏈環的送驗界面",
+      "漏掉另一個有指定的外露表面",
+      "兩種處理的工序與視覺未必等同",
+      "擅改已合格鏈環不能修正錯件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kriskadecor 鋁鏈裝飾型材與配接原廠說明",
+        "url": "https://kriskadecor.com/en/fastening-systems-safety-and-aesthetics-go-hand-in-hand/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3333",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3333,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內鋁鏈裝飾排版與組裝",
+    "question": "弧形固定鏈簾要用建築平面的圓弧基準放樣。題設某一段為半徑 1800 mm、中心角 60°，只問放樣弧長近似值（不計接縫）。何者正確？",
+    "options": [
+      "1800 mm",
+      "1885 mm",
+      "3600 mm",
+      "11310 mm"
+    ],
+    "answer": 1,
+    "solution": "弧長應用半徑乘弧度，六十度為圓周的一個六分段，故用二乘圓周率乘一千八百再除六，約一千八百八十五毫米。固定曲線型材的長度須以曲線放樣查，有端部、接口或加工量再由製作圖另計。",
+    "explanation": "弧長應用半徑乘弧度，六十度為圓周的一個六分段，故用二乘圓周率乘一千八百再除六，約一千八百八十五毫米。固定曲線型材的長度須以曲線放樣查，有端部、接口或加工量再由製作圖另計。",
+    "optionExplanations": [
+      "這是六十度弦長，不是弧線",
+      "正確：用圓周分段得到正確長度",
+      "把直徑誤當弧長",
+      "此為全圓周而非六分之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kriskadecor 鋁鏈裝飾型材與配接原廠說明",
+        "url": "https://kriskadecor.com/en/fastening-systems-safety-and-aesthetics-go-hand-in-hand/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3334",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3334,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鍊環網與曲面裝飾查驗",
+    "question": "alphamesh 12.0 及 7.0 不鏽鋼環網都標 316L。到貨的環徑約 7 mm、線徑 0.70 mm，料箱卻寫設計要求的 12.0。首步如何辨認？",
+    "options": [
+      "都是 316L，兩型皆可視為同一批",
+      "只看料箱的 12.0 即可簽收",
+      "這組幾何與 7.0 資料相符，隔離後核件及追原廠標識",
+      "歸類為 12.0 的一般尺寸公差，不需回查"
+    ],
+    "answer": 2,
+    "solution": "原廠表將兩種環型分列，金屬等級相同但名義環徑和線徑都不同。現物的兩項尺寸一致指向較小款，不能只查不鏽鋼成分或箱標。留待原廠或供應商確認前，應把該區料件分批保存，避免安裝後才發現網格不同。",
+    "explanation": "原廠表將兩種環型分列，金屬等級相同但名義環徑和線徑都不同。現物的兩項尺寸一致指向較小款，不能只查不鏽鋼成分或箱標。留待原廠或供應商確認前，應把該區料件分批保存，避免安裝後才發現網格不同。",
+    "optionExplanations": [
+      "金屬牌號不能區分環型尺寸",
+      "包裝名與實測發生矛盾",
+      "正確：用兩項幾何辨識疑似混料後做追溯",
+      "此數值正好對應另一款，不能假設公差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "alphamesh 建築用環網樣式與成品資料",
+        "url": "https://www.alphamesh.de/wp-content/uploads/2020/08/alphamesh_catalogue_.pdf#page=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3335",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3335,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鍊環網與曲面裝飾查驗",
+    "question": "本案庫存初點以 alphamesh 12.0 不鏽鋼環網名義 3.06 kg/m² 計。已知淨網面為 1.5×2.0 m，另有包材 2.0 kg，吊軌不隨同包。預估一包約多少？",
+    "options": [
+      "6.12 kg",
+      "9.18 kg",
+      "10.18 kg",
+      "11.18 kg"
+    ],
+    "answer": 3,
+    "solution": "先將面板寬乘高得到三平方公尺，再乘名義單位面重得到九點一八公斤環網，加入題示的包材才是一包約十一點一八公斤。這是對物流點收的估量，非固定件或承載設計，實際箱重仍須另測。",
+    "explanation": "先將面板寬乘高得到三平方公尺，再乘名義單位面重得到九點一八公斤環網，加入題示的包材才是一包約十一點一八公斤。這是對物流點收的估量，非固定件或承載設計，實際箱重仍須另測。",
+    "optionExplanations": [
+      "少算一平方公尺且未計包材",
+      "僅有網面本體，少包材",
+      "只增加一公斤，與題設不同",
+      "正確：完整計入網面及兩公斤包材"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "alphamesh 建築用環網樣式與成品資料",
+        "url": "https://www.alphamesh.de/wp-content/uploads/2020/08/alphamesh_catalogue_.pdf#page=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3336",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3336,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鍊環網與曲面裝飾查驗",
+    "question": "只做同批片的材料採購核對，兩款 12 mm alphamesh 每平方米名義面重：不鏽鋼 3.06 kg、青銅 3.45 kg。詢價的 10 m² 青銅案比不鏽鋼案多多少名義網面重量？",
+    "options": [
+      "3.9 kg",
+      "0.39 kg",
+      "30.6 kg",
+      "34.5 kg"
+    ],
+    "answer": 0,
+    "solution": "兩種材料的環徑標稱相同也不表示單位面重相同。先取每平方米差值三點四五減三點零六，得零點三九公斤，再乘十平方公尺，所以青銅方案比不鏽鋼多三點九公斤；配件與包材不在這個詢價比較內。",
+    "explanation": "兩種材料的環徑標稱相同也不表示單位面重相同。先取每平方米差值三點四五減三點零六，得零點三九公斤，再乘十平方公尺，所以青銅方案比不鏽鋼多三點九公斤；配件與包材不在這個詢價比較內。",
+    "optionExplanations": [
+      "正確：將單位面重差乘上總面積",
+      "僅為一平方公尺差",
+      "是不鏽鋼網面自身的名義總重",
+      "是青銅網面自身的名義總重"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "alphamesh 建築用環網樣式與成品資料",
+        "url": "https://www.alphamesh.de/wp-content/uploads/2020/08/alphamesh_catalogue_.pdf#page=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3337",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3337,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鍊環網與曲面裝飾查驗",
+    "question": "設計只進行兩款平展環網材料面開口和樣板數據的比對，不問視線或風量。alphamesh 12.0 不鏽鋼型錄名義開口 63%，7.0 為 60%。同為 2.5 m² 平展樣，理論開口面積差多少？",
+    "options": [
+      "0.030 m²",
+      "0.075 m²",
+      "0.250 m²",
+      "1.575 m²"
+    ],
+    "answer": 1,
+    "solution": "兩者名義開口率差三個百分點，對二點五平方公尺的相同面積而言，乘零點零三得到零點零七五平方公尺。這是型錄面積比例的比較，不代替使用狀態下的光線、視線或空調性能查核。",
+    "explanation": "兩者名義開口率差三個百分點，對二點五平方公尺的相同面積而言，乘零點零三得到零點零七五平方公尺。這是型錄面積比例的比較，不代替使用狀態下的光線、視線或空調性能查核。",
+    "optionExplanations": [
+      "把百分點換為小數後未乘樣板面積",
+      "正確：同面積乘開口率差值得正確差值",
+      "與三個百分點及樣板面積不符",
+      "是其中一型開口總面積，不是差額"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "alphamesh 建築用環網樣式與成品資料",
+        "url": "https://www.alphamesh.de/wp-content/uploads/2020/08/alphamesh_catalogue_.pdf#page=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3338",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3338,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鍊環網與曲面裝飾查驗",
+    "question": "alphamesh 12.0 青銅及 12.0 不鏽鋼雙色型兩張材料單都填 12.0 且開口率同為約 63%。核准裝飾面要求雙色，入料時還應保留哪項識別？",
+    "options": [
+      "只量一個環徑即可",
+      "開口率驗過便刪除材種欄",
+      "檢查雙材型式、原核准實樣和料標，不把相同環徑視為同材",
+      "按任何金屬原色進場，裝完再算同批"
+    ],
+    "answer": 2,
+    "solution": "型錄有單一青銅與混用不鏽鋼和青銅的雙色網，雖可能有相同名義環徑及開口比，成品顏色組成並不相同。查驗應保留所選材料名稱和樣板版本，以免幾何數據相同就把本來兩種配方誤作同料。",
+    "explanation": "型錄有單一青銅與混用不鏽鋼和青銅的雙色網，雖可能有相同名義環徑及開口比，成品顏色組成並不相同。查驗應保留所選材料名稱和樣板版本，以免幾何數據相同就把本來兩種配方誤作同料。",
+    "optionExplanations": [
+      "環徑相同仍可能有不同材料",
+      "開口率沒有指出色環組合",
+      "正確：同時核材料組成及外觀封樣",
+      "安裝後才判批次會失去識別時點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "alphamesh 建築用環網樣式與成品資料",
+        "url": "https://www.alphamesh.de/wp-content/uploads/2020/08/alphamesh_catalogue_.pdf#page=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3339",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3339,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鍊環網與曲面裝飾查驗",
+    "question": "alphamesh 固定環網原核准使用頂部圓座板接件，供應商交來帶可調件的雙吊索配置，並以都從上方懸下視為相同。哪個審查正確？",
+    "options": [
+      "都在頂面便可互換",
+      "只看兩點之間距，不看固定剖面",
+      "使用同色螺帽即可視為同一接口",
+      "兩者圖示連接形式不同，應依核准型式查配接和呈現高度"
+    ],
+    "answer": 3,
+    "solution": "原廠配接圖分列圓座接頂和鋼索吊接，同樣讓網面垂掛，但頂部構件、調整位置及外露長度並不等同。工程應先辨認本案核准的型式，若改用另一種須提交對應剖面，不以相同的室內頂部位置推論通用。",
+    "explanation": "原廠配接圖分列圓座接頂和鋼索吊接，同樣讓網面垂掛，但頂部構件、調整位置及外露長度並不等同。工程應先辨認本案核准的型式，若改用另一種須提交對應剖面，不以相同的室內頂部位置推論通用。",
+    "optionExplanations": [
+      "安裝方向一樣但構件不相同",
+      "點距不足以說明整套接裝形制",
+      "顏色不能代替配接與高度",
+      "正確：對原圖核明不同界面及成品條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "alphamesh 固定式裝飾環網配接細部",
+        "url": "https://www.alphamesh.de/wp-content/uploads/pdf/Attachment-and-Installation-Ring-mesh-Scale-mesh_2.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3340",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3340,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鍊環網與曲面裝飾查驗",
+    "question": "alphamesh 室內固定環網擬用原廠 straight rod 詳圖，現場樣品卻只畫網面在上軌邊黏合，缺少穿過網上緣的線性構件。合宜處置為何？",
+    "options": [
+      "用原圖重新核對穿過網上緣的直桿及與上軌的介面",
+      "只比對上緣表面色",
+      "依任何可滑窗簾滑輪替代直桿",
+      "驗收簽字後把缺件改稱裝飾免設"
+    ],
+    "answer": 0,
+    "solution": "原廠直桿細部不只畫出外露網面，還把直桿穿過上緣及其與上方接件位置表示出來。若原設計採此固定式構造，不能由遠觀外形正常推論已具指定介面；施工樣應補實際零件及放大剖面查核。",
+    "explanation": "原廠直桿細部不只畫出外露網面，還把直桿穿過上緣及其與上方接件位置表示出來。若原設計採此固定式構造，不能由遠觀外形正常推論已具指定介面；施工樣應補實際零件及放大剖面查核。",
+    "optionExplanations": [
+      "正確：回到所選細部核對隱蔽接合",
+      "顏色不是直桿與上軌存在的證明",
+      "滑輪屬不同類型，本題為固定環網",
+      "變更品名不能讓核准零件消失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "alphamesh 固定式裝飾環網配接細部",
+        "url": "https://www.alphamesh.de/wp-content/uploads/pdf/Attachment-and-Installation-Ring-mesh-Scale-mesh_2.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3341",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3341,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鍊環網與曲面裝飾查驗",
+    "question": "alphamesh 室內固定波形裝飾環網指定 Meander 形式。安裝圖僅給牆到牆一直線投影長，驗料準備由它切出網面。主要不足為何？",
+    "options": [
+      "波形只需看地磚縫，可用投影長直接代料",
+      "須另核頂部曲折形路徑、分段及網面與上緣的就位關係，不能只憑直線投影",
+      "所有固定網面會自行成為相同波形",
+      "將透視攝影的陰影長度視為真實展開長"
+    ],
+    "answer": 1,
+    "solution": "原廠配接圖展示蛇形配置的環網隨上緣有交替的凹凸及轉折，端至端的直線長只反映外包投影。若要製作網面，應從核准的波形幾何及固定布置讀取路徑與各段長，才不會把直線測量當全展開。",
+    "explanation": "原廠配接圖展示蛇形配置的環網隨上緣有交替的凹凸及轉折，端至端的直線長只反映外包投影。若要製作網面，應從核准的波形幾何及固定布置讀取路徑與各段長，才不會把直線測量當全展開。",
+    "optionExplanations": [
+      "地面投影不能反映折向或弧度",
+      "正確：符合附圖所示波形上緣及分段",
+      "波形由專案佈置決定，不是網材固有",
+      "透視陰影無法用作製作長度基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "alphamesh 固定式裝飾環網配接細部",
+        "url": "https://www.alphamesh.de/wp-content/uploads/pdf/Attachment-and-Installation-Ring-mesh-Scale-mesh_2.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3342",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3342,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鍊環網與曲面裝飾查驗",
+    "question": "alphamesh 型錄有帶照明與不帶照明的吊板用法。專案原本只送了不帶燈的固定裝飾環網，但地面樣忽然把燈具也掛在同一裝飾板上。哪個查驗合理？",
+    "options": [
+      "既有燈版示意就證明所有板能直接掛燈",
+      "把加燈當做換一個塗層顏色",
+      "先對照專案選型及原核准界面，新增照明依專案另補協調圖與審核",
+      "不再核有燈或無燈兩種產品構造"
+    ],
+    "answer": 2,
+    "solution": "原廠將有照明和無照明並列為應用，不表示每種既有裝配可接受額外燈具。若範圍新增要分辨燈位、可見收邊和由誰處理配接，並用新送核文件說明，不應把製造商案例照當作未審變更的通行證。",
+    "explanation": "原廠將有照明和無照明並列為應用，不表示每種既有裝配可接受額外燈具。若範圍新增要分辨燈位、可見收邊和由誰處理配接，並用新送核文件說明，不應把製造商案例照當作未審變更的通行證。",
+    "optionExplanations": [
+      "有照明案例不等於全部組件無條件相容",
+      "光源是不同邊界，而非飾面色差",
+      "正確：為新機能保留獨立查驗與整合",
+      "兩者是有意識的選型項目"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "alphamesh 固定式裝飾環網配接細部",
+        "url": "https://www.alphamesh.de/wp-content/uploads/pdf/Attachment-and-Installation-Ring-mesh-Scale-mesh_2.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3343",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3343,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鍊環網與曲面裝飾查驗",
+    "question": "核准展示室用 alphamesh 型錄的 keder 環網端邊配接，工班送來一段上緣直桿接件，聲稱只要同為不鏽鋼就可以替代。哪個材料核驗最適切？",
+    "options": [
+      "兩材同色即可互換，端邊不用放樣",
+      "按零件單價較低者驗收",
+      "只要末端有圓桿，不需看網邊怎樣嵌入",
+      "辨認型材內固定網邊的圖示，與直桿穿上緣的配法分別核對"
+    ],
+    "answer": 3,
+    "solution": "原廠把 keder 型材配接及直桿固定分開畫示，前者讓特定網邊與成型型材配合，後者用桿件穿在上緣。兩批件表面材質相同不足以證明端部幾何可互換，核准剖面和到場實際配合應同時查。",
+    "explanation": "原廠把 keder 型材配接及直桿固定分開畫示，前者讓特定網邊與成型型材配合，後者用桿件穿在上緣。兩批件表面材質相同不足以證明端部幾何可互換，核准剖面和到場實際配合應同時查。",
+    "optionExplanations": [
+      "材色外觀不能對定配接位置",
+      "成本不是兩種接合的兼容條件",
+      "未辨網邊藏入或穿桿位置",
+      "正確：對照不同剖面及安裝側的接合條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "alphamesh 固定式裝飾環網配接細部",
+        "url": "https://www.alphamesh.de/wp-content/uploads/pdf/Attachment-and-Installation-Ring-mesh-Scale-mesh_2.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3344",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3344,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鍊環網與曲面裝飾查驗",
+    "question": "依 Westfield 原廠案例有 30 件曲面鋁鏈面板，總表面積報為 32,500 ft²。若收料抽查表要寫一欄「平均面積」供資料檢核，以下何者正確？",
+    "options": [
+      "約 1083.3 ft²，不能據此斷定每片同尺寸",
+      "每片都精確 1083.3 ft²，可用平均取代各件編號",
+      "約 975,000 ft²，因總量應再乘片數",
+      "約 32,470 ft²，因總量減掉片數"
+    ],
+    "answer": 0,
+    "solution": "先將面板總表面積除以三十片得約一千零八十三點三平方英尺。這是統計平均，不是每片的承認尺寸，也不是長度、數量和曲線半徑。應用於合計合理性檢查，分片尺寸和所在位置仍對製作圖及收料單。",
+    "explanation": "先將面板總表面積除以三十片得約一千零八十三點三平方英尺。這是統計平均，不是每片的承認尺寸，也不是長度、數量和曲線半徑。應用於合計合理性檢查，分片尺寸和所在位置仍對製作圖及收料單。",
+    "optionExplanations": [
+      "正確：運算正確且不把平均誤作分片尺寸",
+      "案例不表示每片相同，尾數也非精確值",
+      "乘片數與平均的運算相反",
+      "片數不是面積，不能直接扣減"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kriskadecor Westfield 弧形鋁鏈工程原廠案例",
+        "url": "https://kriskadecor.com/us/project/westfield-mall-of-the-netherlands/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3345",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3345,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鍊環網與曲面裝飾查驗",
+    "question": "Westfield 案例同時記錄鏈料長度和鋁軌線長。有工班在材料驗收表把案例的 772,000 ft 全寫成型材數量。哪項修正正確？",
+    "options": [
+      "兩種線長同單位所以可以合併在軌料列",
+      "前者是鏈條總長，軌長另列 4,350 ft，應各自按料類追蹤",
+      "型材線長必須比所有鏈長大",
+      "鏈長可用面積單位直接核型材"
+    ],
+    "answer": 1,
+    "solution": "原廠案例把垂下的許多鏈條累計長度與上方型材線長分列，兩者雖可同用英尺表示，材料類別及點收方式仍不同。應按分項核料，作品規模的總資料不能作為軌長的替代值或各段裁切清單。",
+    "explanation": "原廠案例把垂下的許多鏈條累計長度與上方型材線長分列，兩者雖可同用英尺表示，材料類別及點收方式仍不同。應按分項核料，作品規模的總資料不能作為軌長的替代值或各段裁切清單。",
+    "optionExplanations": [
+      "相同單位不代表同一料種",
+      "正確：按原廠表分開兩項材料總長",
+      "無此面料線長大小的固定關係",
+      "面積與型材長度不是同一量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kriskadecor Westfield 弧形鋁鏈工程原廠案例",
+        "url": "https://kriskadecor.com/us/project/westfield-mall-of-the-netherlands/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3346",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3346,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鍊環網與曲面裝飾查驗",
+    "question": "Westfield 案例預估表引用總作業 2400 小時，其中加工 800、組裝 1050。若要在表上另列未在這兩個子類具名的差額，何者正確？",
+    "options": [
+      "1850 小時，並都視為現場施工",
+      "園區一律另加 1050 小時作第三類",
+      "550 小時，其用途須別查，不能從差額指定工序",
+      "1600 小時且必然全是運輸"
+    ],
+    "answer": 2,
+    "solution": "兩個已具名項目合計一千八百五十小時，從總額二千四百減去即為五百五十小時。原廠摘要沒有將差額一概指明用途，排程審查可保留未細分工時欄，不能自行認定為搬運、等待或其他指定工種。",
+    "explanation": "兩個已具名項目合計一千八百五十小時，從總額二千四百減去即為五百五十小時。原廠摘要沒有將差額一概指明用途，排程審查可保留未細分工時欄，不能自行認定為搬運、等待或其他指定工種。",
+    "optionExplanations": [
+      "是兩類合計而不是未分額",
+      "重複增加組裝工時沒有依據",
+      "正確：分項差額正確且保留未知範圍",
+      "只扣了加工且用途無法推定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kriskadecor Westfield 弧形鋁鏈工程原廠案例",
+        "url": "https://kriskadecor.com/us/project/westfield-mall-of-the-netherlands/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3347",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3347,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鍊環網與曲面裝飾查驗",
+    "question": "金屬鏈簾的封樣是一個正視立面，設計卻是兩層不同高、彼此平行的弧形垂鏈。廠方案例以相似的平行曲線做出變化；施工要如何確認現物？",
+    "options": [
+      "只查單層照片的透光度便驗收兩層",
+      "用一片等色平板判定空間弧度",
+      "只用鏈環重量推算兩排實際高度",
+      "依本案分層剖面及立體樣板確認前後、上下面的關係，再比代表視角"
+    ],
+    "answer": 3,
+    "solution": "原廠案例展示多道平行弧形鏈把光和視覺層次組成一體，單一正面照片不能完整表達兩道的進退或上下關係。應用本案剖面及立體對照確認各層位置，照明或光澤另在代表觀察方向評估，不以相似案例代替。",
+    "explanation": "原廠案例展示多道平行弧形鏈把光和視覺層次組成一體，單一正面照片不能完整表達兩道的進退或上下關係。應用本案剖面及立體對照確認各層位置，照明或光澤另在代表觀察方向評估，不以相似案例代替。",
+    "optionExplanations": [
+      "忽略第二層的實際曲線及位置",
+      "平板不能表達多層懸垂幾何",
+      "重量不足以得出層間高度及次序",
+      "正確：兩種表示互補以查驗整體幾何"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kriskadecor Regnum The Crown 平行弧形鋁鏈原廠案例",
+        "url": "https://kriskadecor.com/en/project/regnum-the-crown/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2616",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2616,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱阻切換",
+    "question": "一塊不具發熱功能的可切換保溫試件，在穩態且兩側表面溫度不變時切到較高熱阻狀態。忽略接縫旁路，會發生什麼？",
+    "options": [
+      "穿過試件的熱通量絕對值下降",
+      "熱必改向由冷面流向熱面",
+      "兩側溫度必立刻一樣",
+      "試件在室內主動產熱"
+    ],
+    "answer": 0,
+    "solution": "同樣的溫差施加於較高熱阻，通過試件的熱流會比較小。切換改變的是傳熱路徑的阻力，並沒有提供能逆轉熱流的冷熱源。這個結論限定在題設的穩態與兩側指定表面溫度。",
+    "explanation": "同樣的溫差施加於較高熱阻，通過試件的熱流會比較小。切換改變的是傳熱路徑的阻力，並沒有提供能逆轉熱流的冷熱源。這個結論限定在題設的穩態與兩側指定表面溫度。",
+    "optionExplanations": [
+      "正確：溫差固定，熱阻提高會減小穩態熱流。",
+      "沒有外加熱泵作用，熱流不因此反向。",
+      "題設明定兩側維持原溫度。",
+      "熱阻可調不等同於發熱元件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：固態熱開關主動保溫系統開發及整牆試驗",
+        "url": "https://www.ornl.gov/publication/development-and-performance-evaluation-active-insulation-systems-using-solid-state-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2617",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2617,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱阻切換",
+    "question": "設計簡報說「熱開關開啟就一定是開啟保溫」。看到原型的說明時，最妥當的更正為何？",
+    "options": [
+      "任何開啟狀態都必為最高熱阻",
+      "逐一確認標籤所指的是建立導熱路徑還是發出控制命令",
+      "只看電源燈即可知道整牆熱阻",
+      "不用量測即可由名稱讀出熱通量"
+    ],
+    "answer": 1,
+    "solution": "開關的名稱可能以致動器狀態或熱路是否接通來命名，詞面不足以判定哪個狀態比較阻熱。比較時用實測的高熱阻、低熱阻描述，而且說清它是模組資料或整牆資料，才不會把控制狀態與熱效果對錯。",
+    "explanation": "開關的名稱可能以致動器狀態或熱路是否接通來命名，詞面不足以判定哪個狀態比較阻熱。比較時用實測的高熱阻、低熱阻描述，而且說清它是模組資料或整牆資料，才不會把控制狀態與熱效果對錯。",
+    "optionExplanations": [
+      "未建立開啟與熱阻狀態的對應。",
+      "正確：用定義和測值建立對應，不靠命名。",
+      "電源燈不能表示完整的熱路。",
+      "熱通量仍需依試件溫差及熱阻判定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：固態熱開關主動保溫系統開發及整牆試驗",
+        "url": "https://www.ornl.gov/publication/development-and-performance-evaluation-active-insulation-systems-using-solid-state-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2618",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2618,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "完整組件",
+    "question": "可切換層置於一維串聯外牆，固定各層共 R＝2.0 m²·K/W，動態層由 0.5 升至 2.0 m²·K/W。表面外側 30°C、內側 22°C。新狀態穩態熱通量大小為何？",
+    "options": [
+      "4 W/m²",
+      "3.2 W/m²",
+      "2 W/m²",
+      "0.5 W/m²"
+    ],
+    "answer": 2,
+    "solution": "先合成串聯熱阻，切換後是固定兩單位加動態層兩單位，共四平方公尺開爾文每瓦。兩側差八度，除以四得到每平方公尺二瓦。若直接把動態層單獨拿來計算會忽略仍在熱流路徑上的固定層。",
+    "explanation": "先合成串聯熱阻，切換後是固定兩單位加動態層兩單位，共四平方公尺開爾文每瓦。兩側差八度，除以四得到每平方公尺二瓦。若直接把動態層單獨拿來計算會忽略仍在熱流路徑上的固定層。",
+    "optionExplanations": [
+      "忽略固定層，僅以八除以二。",
+      "這是切換之前以總熱阻二點五算得的值。",
+      "正確：完整新熱阻四，熱通量為二。",
+      "顛倒或誤用量綱，與熱流不符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：固態熱開關主動保溫系統開發及整牆試驗",
+        "url": "https://www.ornl.gov/publication/development-and-performance-evaluation-active-insulation-systems-using-solid-state-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2619",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2619,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "完整組件",
+    "question": "某教具的可切換夾層熱阻在 0.20 與 1.20 m²·K/W 間切換，串聯的固定層共 1.80 m²·K/W。問整體熱阻高態除以低態，應是多少？",
+    "options": [
+      "6.0",
+      "0.67",
+      "2.0",
+      "1.5"
+    ],
+    "answer": 3,
+    "solution": "不能只用可切換夾層的兩個值相除。整體低態是一點八加零點二等於二，高態是一點八加一點二等於三，因此整體比值是三除以二，等於一點五。固定層讓整牆兩個狀態的相對差距小於單元比。",
+    "explanation": "不能只用可切換夾層的兩個值相除。整體低態是一點八加零點二等於二，高態是一點八加一點二等於三，因此整體比值是三除以二，等於一點五。固定層讓整牆兩個狀態的相對差距小於單元比。",
+    "optionExplanations": [
+      "六是活動夾層自身的高低比。",
+      "零點六七是把高低比倒過來。",
+      "二是整體低態熱阻本身。",
+      "正確：整體三對二的比值為一點五。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：固態熱開關主動保溫系統開發及整牆試驗",
+        "url": "https://www.ornl.gov/publication/development-and-performance-evaluation-active-insulation-systems-using-solid-state-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2620",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2620,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "完整組件",
+    "question": "教學試牆並聯兩路。九成面積屬可切換區，低態 U＝0.50、高態 U＝0.20 W/(m²·K)；一成固定熱橋 U＝2.0 W/(m²·K)。簡化為各路同溫差，高熱阻狀態的整體 U 為何？",
+    "options": [
+      "0.38 W/(m²·K)",
+      "0.20 W/(m²·K)",
+      "0.65 W/(m²·K)",
+      "2.20 W/(m²·K)"
+    ],
+    "answer": 0,
+    "solution": "題設各路並聯且跨越相同的溫差，整體傳熱係數可用分區面積加權。活動區貢獻零點一八，熱橋貢獻零點二，合為零點三八。不能忽略面積雖小但固定傳熱係數較大的通道。",
+    "explanation": "題設各路並聯且跨越相同的溫差，整體傳熱係數可用分區面積加權。活動區貢獻零點一八，熱橋貢獻零點二，合為零點三八。不能忽略面積雖小但固定傳熱係數較大的通道。",
+    "optionExplanations": [
+      "正確：按面積加權的總值為零點三八。",
+      "只取可切換區而漏了固定熱橋。",
+      "這是題設低熱阻狀態的整牆值。",
+      "未考量面積權重。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：固態熱開關主動保溫系統開發及整牆試驗",
+        "url": "https://www.ornl.gov/publication/development-and-performance-evaluation-active-insulation-systems-using-solid-state-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2621",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2621,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱阻與蓄熱",
+    "question": "設計比較把「切換後熱阻提高」等同「牆的熱容量一定增加」。何者最適合澄清？",
+    "options": [
+      "只要熱阻提高就能直接讀出熱容量",
+      "熱阻是穩態傳熱阻力，熱容量是升溫所需熱量",
+      "牆熱容量只由室外風速決定",
+      "只有玻璃能用熱容量概念"
+    ],
+    "answer": 1,
+    "solution": "熱阻描述熱如何穿過材料，熱容量則關注物體要升溫多少需吸收多少熱。切換熱路即使明顯改變等效熱阻，也未必改變材料或質量，因此若要評估溫度延遲與蓄熱，仍須追蹤熱容量與熱流歷程。",
+    "explanation": "熱阻描述熱如何穿過材料，熱容量則關注物體要升溫多少需吸收多少熱。切換熱路即使明顯改變等效熱阻，也未必改變材料或質量，因此若要評估溫度延遲與蓄熱，仍須追蹤熱容量與熱流歷程。",
+    "optionExplanations": [
+      "這是不同量，無法由熱阻直接推出。",
+      "正確：正確區分阻熱和儲熱。",
+      "風速可影響表面換熱，不決定牆體熱容量。",
+      "不透明材料也有熱容量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：可切換保溫與熱容量配置的智慧牆熱性能研究",
+        "url": "https://impact.ornl.gov/en/publications/energy-performance-analysis-of-smart-wall-system-with-switchable-/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2622",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2622,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱阻與蓄熱",
+    "question": "兩片可切換外牆在同一高熱阻穩態測到相同熱通量。甲把熱容量大的層放在室內側，乙放在外側。日夜變化時是否可直接假定兩片室內表面溫度歷程相同？",
+    "options": [
+      "可以，穩態同值就足夠",
+      "可以，重量總和相同就足夠",
+      "不能，熱容量的分布與切換時序也影響暫態",
+      "只有外側飾面顏色不一樣時才不能"
+    ],
+    "answer": 2,
+    "solution": "相同穩態熱通量表示在給定條件下總熱阻等效，並沒有描述熱被儲存的位置或何時對室內放出。日夜變化還牽涉層次順序及切換時間，須用相同邊界的暫態量測或模型比較。",
+    "explanation": "相同穩態熱通量表示在給定條件下總熱阻等效，並沒有描述熱被儲存的位置或何時對室內放出。日夜變化還牽涉層次順序及切換時間，須用相同邊界的暫態量測或模型比較。",
+    "optionExplanations": [
+      "穩態沒有時間歷程。",
+      "同重組件的層序仍可能不同。",
+      "正確：暫態還受儲熱位置和控制時序影響。",
+      "即使顏色相同仍可能有差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：可切換保溫與熱容量配置的智慧牆熱性能研究",
+        "url": "https://impact.ornl.gov/en/publications/energy-performance-analysis-of-smart-wall-system-with-switchable-/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2623",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2623,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "性能量測",
+    "question": "試驗實際切換一次後馬上用一筆表面熱流值換算高態穩態 R，此時牆內溫度仍快速改變。最合適的處理是什麼？",
+    "options": [
+      "只把熱流數字乘二",
+      "僅存溫差不讀熱流",
+      "以切換瞬間最大值一律作新態設計值",
+      "把切換暫態另列，待穩定或用相容暫態模型估計"
+    ],
+    "answer": 3,
+    "solution": "在切換的過渡過程，一側量到的熱流可能同時包含牆內儲熱變化。用單一瞬間的溫差除熱流不能直接得到穩態熱阻；應等待穩態判定條件達成，或明確改用可考量蓄放熱的評估方法。",
+    "explanation": "在切換的過渡過程，一側量到的熱流可能同時包含牆內儲熱變化。用單一瞬間的溫差除熱流不能直接得到穩態熱阻；應等待穩態判定條件達成，或明確改用可考量蓄放熱的評估方法。",
+    "optionExplanations": [
+      "任意倍乘不會移除暫態影響。",
+      "缺熱流無法用本題方法求熱阻。",
+      "瞬間極值不等同穩態性能。",
+      "正確：分開處理變化中的性能與穩定狀態。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：固態熱開關主動保溫系統開發及整牆試驗",
+        "url": "https://www.ornl.gov/publication/development-and-performance-evaluation-active-insulation-systems-using-solid-state-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2624",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2624,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "性能量測",
+    "question": "原型試驗規定「切換完成」是達到最終熱流變化量的 90%。若初態為 12 W，新態穩定為 4 W，哪個量測值首次達到便符合此定義？",
+    "options": [
+      "4.8 W",
+      "3.6 W",
+      "10.8 W",
+      "8.0 W"
+    ],
+    "answer": 0,
+    "solution": "總變化是十二到四，共下降八瓦。完成九成表示相對初態下降七點二瓦，故首次達到四點八瓦符合題目定義。九成不是把終值四瓦乘零點九，也不是把初值十二瓦乘比例。",
+    "explanation": "總變化是十二到四，共下降八瓦。完成九成表示相對初態下降七點二瓦，故首次達到四點八瓦符合題目定義。九成不是把終值四瓦乘零點九，也不是把初值十二瓦乘比例。",
+    "optionExplanations": [
+      "正確：初值減掉九成的變化量得到四點八。",
+      "錯以終值乘九成。",
+      "錯以初值乘九成。",
+      "八為總變化量而非目標讀值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：固態熱開關主動保溫系統開發及整牆試驗",
+        "url": "https://www.ornl.gov/publication/development-and-performance-evaluation-active-insulation-systems-using-solid-state-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2625",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2625,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "控制與耗能",
+    "question": "試驗報告證實外牆可在兩個熱阻間改變，但未量測切換費電或處在某狀態的持續用電。比較全年用電前缺什麼？",
+    "options": [
+      "牆體的商品外箱重量",
+      "致動及各模式維持用電、運轉時段和實際空調耗能",
+      "只要知道兩個熱阻就能確定淨省多少電",
+      "把溫度高低直接換成電量"
+    ],
+    "answer": 1,
+    "solution": "低或高態的熱阻只說明牆的傳熱性質，不能推導切換機構與控制本身的能源投入。要評估全年的淨用電改變，至少需知道實際運轉、空調響應以及各狀態是否有持續耗電。",
+    "explanation": "低或高態的熱阻只說明牆的傳熱性質，不能推導切換機構與控制本身的能源投入。要評估全年的淨用電改變，至少需知道實際運轉、空調響應以及各狀態是否有持續耗電。",
+    "optionExplanations": [
+      "包裝重量無法代表操作能耗。",
+      "正確：應把外牆控制與空調同時納入界線。",
+      "同熱阻設計可能有不同的致動耗能。",
+      "溫度與電量並非同一個量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：固態熱開關主動保溫系統開發及整牆試驗",
+        "url": "https://www.ornl.gov/publication/development-and-performance-evaluation-active-insulation-systems-using-solid-state-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2626",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2626,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "控制與耗能",
+    "question": "對照試驗在同等舒適條件下，動態牆讓空調每天少用 0.80 kWh；控制器每日共用 0.06 kWh，且致動每天 12 次、每次 5 Wh。這次試驗的淨省電量為何？",
+    "options": [
+      "0.80 kWh/日",
+      "0.74 kWh/日",
+      "0.68 kWh/日",
+      "0.12 kWh/日"
+    ],
+    "answer": 2,
+    "solution": "十二次各五瓦時合計六十瓦時，也就是零點零六度。加上控制器的零點零六度，系統共投入零點一二度。每日空調省電零點八扣除這額外用電，得到這次同等舒適對照下的淨省電。",
+    "explanation": "十二次各五瓦時合計六十瓦時，也就是零點零六度。加上控制器的零點零六度，系統共投入零點一二度。每日空調省電零點八扣除這額外用電，得到這次同等舒適對照下的淨省電。",
+    "optionExplanations": [
+      "未扣牆體控制及致動用電。",
+      "只扣了其中一項新增用電。",
+      "正確：零點八扣零點一二為零點六八。",
+      "零點一二是新增用電，並非淨省量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：固態熱開關主動保溫系統開發及整牆試驗",
+        "url": "https://www.ornl.gov/publication/development-and-performance-evaluation-active-insulation-systems-using-solid-state-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2627",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2627,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "控制與耗能",
+    "question": "一個簡化控制只看外氣溫度比室內溫度低就將外牆切為低熱阻。若冬夜室內正在供暖，該規則會漏掉什麼？",
+    "options": [
+      "這會讓室內從低溫外氣獲得熱量",
+      "外氣只有濕度沒有溫度",
+      "同一溫差在任何季節都一定有益",
+      "需分辨室內要放熱還是保熱，避免加大不需要的散熱"
+    ],
+    "answer": 3,
+    "solution": "外側比室內冷只提供了可能熱流方向；冬夜正在供暖時，若希望維持室溫，增加對冷外側的熱傳往往增加供暖負擔。控制應看空調需求和舒適目標，而非只用溫差符號決定狀態。",
+    "explanation": "外側比室內冷只提供了可能熱流方向；冬夜正在供暖時，若希望維持室溫，增加對冷外側的熱傳往往增加供暖負擔。控制應看空調需求和舒適目標，而非只用溫差符號決定狀態。",
+    "optionExplanations": [
+      "熱在題設下會由暖面往冷面。",
+      "外氣溫度是既給條件，不能省略。",
+      "作用依室內需要散熱或保存熱量而變。",
+      "正確：供暖工況應判斷散熱是否有利。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：住宅主動保溫節能及尖峰用電評估",
+        "url": "https://www.ornl.gov/publication/performance-assessment-active-insulation-systems-residential-buildings-energy-savings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2628",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2628,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱流邊界",
+    "question": "在晴熱下午比較兩塊外牆，兩組室外氣溫一樣，但甲牆表面被日曬而乙有遮陽。為解釋牆內熱通量差，應首先確認哪項？",
+    "options": [
+      "牆兩側實際表面溫度及日射條件，而非只看外氣",
+      "只有室外氣溫的紀錄就足夠",
+      "外牆熱阻都應因日射變零",
+      "從日照時數直接讀出室內傳熱量"
+    ],
+    "answer": 0,
+    "solution": "外氣溫度一樣不代表外牆表面接受的熱條件一樣，日曬可使表面升溫，改變施加在牆上的溫差。應記錄表面溫度及日射和遮蔽，再比較同一熱阻切換狀態下的熱通量。",
+    "explanation": "外氣溫度一樣不代表外牆表面接受的熱條件一樣，日曬可使表面升溫，改變施加在牆上的溫差。應記錄表面溫度及日射和遮蔽，再比較同一熱阻切換狀態下的熱通量。",
+    "optionExplanations": [
+      "正確：用與壁面傳熱較直接相關的條件查原因。",
+      "僅外氣不會反映兩牆受日照差。",
+      "日曬不會把材料熱阻歸零。",
+      "時數不能表示熱通量大小與方向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：可切換保溫與熱容量配置的智慧牆熱性能研究",
+        "url": "https://impact.ornl.gov/en/publications/energy-performance-analysis-of-smart-wall-system-with-switchable-/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2629",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2629,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "峰值與電量",
+    "question": "研究將兩次試驗整日總用電都量為 16 kWh，惟甲的最高 15 分鐘平均功率較低。若量測口徑一致，哪項可成立？",
+    "options": [
+      "甲一定節約更多電量",
+      "同日總電量未降，但相同時距定義的峰值功率可降低",
+      "甲整天每個時段都比乙低",
+      "峰值功率下降在物理上不可能"
+    ],
+    "answer": 1,
+    "solution": "日用電是全天功率的積分，峰值是指定長度的時間窗中最大的平均功率。切換策略可能把負荷分散到不同時段，使峰值降低而全日電量沒變，兩個指標應按各自量綱和量測時間窗報告。",
+    "explanation": "日用電是全天功率的積分，峰值是指定長度的時間窗中最大的平均功率。切換策略可能把負荷分散到不同時段，使峰值降低而全日電量沒變，兩個指標應按各自量綱和量測時間窗報告。",
+    "optionExplanations": [
+      "題設兩案一樣的日電量。",
+      "正確：峰值削減與總量下降可以分離。",
+      "若各時各刻都低，總量一般也會較低。",
+      "功率分布改變時可以降低峰值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：住宅主動保溫節能及尖峰用電評估",
+        "url": "https://www.ornl.gov/publication/performance-assessment-active-insulation-systems-residential-buildings-energy-savings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2630",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2630,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "性能量測",
+    "question": "測試兩種熱開關原型，甲達最終階躍的九成需 10 分鐘；乙只有「切換完成 3 分鐘」但未寫測點或完成門檻。報告可否用 10 ÷ 3 排出速度？",
+    "options": [
+      "可，分鐘單位相同",
+      "可，任何狀態的完成定義一定相同",
+      "不可，先對齊完成判據與量測邊界",
+      "不可，因時間不能有數值"
+    ],
+    "answer": 2,
+    "solution": "反應時間必須對應同一個完成定義，例如是達到某一熱流變化比例，還是只有致動器位置到位。若兩者測量的不是同一現象，即使用相同單位作比，也不能據此得到熱性能切換速度的合理排名。",
+    "explanation": "反應時間必須對應同一個完成定義，例如是達到某一熱流變化比例，還是只有致動器位置到位。若兩者測量的不是同一現象，即使用相同單位作比，也不能據此得到熱性能切換速度的合理排名。",
+    "optionExplanations": [
+      "單位相同並不代表同一物理事件。",
+      "不同原型可能採不同門檻。",
+      "正確：應對齊測點與指標再做比較。",
+      "問題出在定義，而非時間不可量化。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：固態熱開關主動保溫系統開發及整牆試驗",
+        "url": "https://www.ornl.gov/publication/development-and-performance-evaluation-active-insulation-systems-using-solid-state-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2631",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2631,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱流邊界",
+    "question": "同一試件 A 組量測給的是兩個「表面」的溫差；B 組給的是兩側試驗廂「空氣」溫差。使用相同熱流計，結果的等效 R 不同。哪個比較較妥？",
+    "options": [
+      "直接平均兩值當作材料熱阻",
+      "不管邊界使用較高值",
+      "所有熱阻計算只能使用空氣溫度",
+      "先界定是否包含表面換熱熱阻，再用同一邊界比較"
+    ],
+    "answer": 3,
+    "solution": "使用空氣對空氣的溫差通常將從空氣到表面的換熱算進去，表面對表面的溫差則只跨試件本身。即使是同一牆體，若分子所含邊界不同，換算的等效熱阻也不能混作同一定義。",
+    "explanation": "使用空氣對空氣的溫差通常將從空氣到表面的換熱算進去，表面對表面的溫差則只跨試件本身。即使是同一牆體，若分子所含邊界不同，換算的等效熱阻也不能混作同一定義。",
+    "optionExplanations": [
+      "混合兩種定義不等於材料值。",
+      "較高不等於定義較適用。",
+      "不同試驗可使用不同邊界，但必須交代。",
+      "正確：先清楚熱阻所包含的物理界線。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：固態熱開關主動保溫系統開發及整牆試驗",
+        "url": "https://www.ornl.gov/publication/development-and-performance-evaluation-active-insulation-systems-using-solid-state-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2632",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2632,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "耐久與測試",
+    "question": "可切換牆的實驗報告只有第一天的高低態比較，現場預期每天多次切換。要初步判斷性能是否衰退，何組資料最有用？",
+    "options": [
+      "多次循環前後的兩態熱阻、反應時間及耗電",
+      "只重測第一次代表值",
+      "外觀有無指示燈",
+      "把第一天兩個熱阻取平均後當多年結果"
+    ],
+    "answer": 0,
+    "solution": "單次試驗能說明原型有切換作用，但不代表使用一段時間後仍可維持相同差距。以一致條件量測循環前後的高低態、切換時間及耗能，可辨認狀態範圍縮小或動作愈來愈慢。",
+    "explanation": "單次試驗能說明原型有切換作用，但不代表使用一段時間後仍可維持相同差距。以一致條件量測循環前後的高低態、切換時間及耗能，可辨認狀態範圍縮小或動作愈來愈慢。",
+    "optionExplanations": [
+      "正確：以多次循環與一致量測看變化。",
+      "缺少使用歷程，無法比對衰退。",
+      "燈號不能替代實際熱性質。",
+      "平均初始數字不能推論耐久。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：固態熱開關主動保溫系統開發及整牆試驗",
+        "url": "https://www.ornl.gov/publication/development-and-performance-evaluation-active-insulation-systems-using-solid-state-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2633",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2633,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "牆體應用",
+    "question": "原型整牆的能耗模擬只用乾燥工況的熱阻。新設計要放在多雨且濕熱的環境。哪項不宜由模擬直接宣稱？",
+    "options": [
+      "原型已在指定方向計入傳熱",
+      "各氣候的牆內含水與結露風險都已確定沒有",
+      "還須查實際層序和熱濕邊界",
+      "保留熱阻試驗原有條件以便覆核"
+    ],
+    "answer": 1,
+    "solution": "乾燥條件的熱阻測試可以提供傳熱模型的輸入，但不能自動判定含水量、表面溫度與水氣移動後是否會出現結露。放到新氣候仍應依實際層序、室內外熱濕條件補充分析。",
+    "explanation": "乾燥條件的熱阻測試可以提供傳熱模型的輸入，但不能自動判定含水量、表面溫度與水氣移動後是否會出現結露。放到新氣候仍應依實際層序、室內外熱濕條件補充分析。",
+    "optionExplanations": [
+      "在模型有相應輸入時可以說明已計入傳熱。",
+      "正確：乾燥傳熱數據不足以支持這種保證。",
+      "新氣候的熱濕邊界需要另行確認。",
+      "保留試驗條件是合理的技術紀錄。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：可切換保溫與熱容量配置的智慧牆熱性能研究",
+        "url": "https://impact.ornl.gov/en/publications/energy-performance-analysis-of-smart-wall-system-with-switchable-/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2634",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2634,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "性能量測",
+    "question": "某 8 m² 試牆在同溫差、已穩定且假定均勻的比較中，高低熱阻態分別為 3 與 6 W/m² 熱通量。高態維持 2 小時，和同時段維持低態相比，少傳多少熱量？",
+    "options": [
+      "3 Wh",
+      "24 Wh",
+      "48 Wh",
+      "96 Wh"
+    ],
+    "answer": 2,
+    "solution": "題目先給兩態通量差每平方公尺三瓦，乘八平方公尺，得到二十四瓦的熱流率差。維持兩小時即四十八瓦時熱量；不能直接當作省了四十八瓦時電量，因空調效率未給。",
+    "explanation": "題目先給兩態通量差每平方公尺三瓦，乘八平方公尺，得到二十四瓦的熱流率差。維持兩小時即四十八瓦時熱量；不能直接當作省了四十八瓦時電量，因空調效率未給。",
+    "optionExplanations": [
+      "三是面熱通量差的數值。",
+      "二十四是瓦特，不是兩小時熱量。",
+      "正確：三乘八乘二，為四十八瓦時熱量。",
+      "採低態全部熱量而不是兩態差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：固態熱開關主動保溫系統開發及整牆試驗",
+        "url": "https://www.ornl.gov/publication/development-and-performance-evaluation-active-insulation-systems-using-solid-state-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2635",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2635,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "牆體應用",
+    "question": "實驗室發表某種可切換保溫整牆在指定試驗廂減少了傳熱。若建築師想作為採用依據，下列哪個文字最合理？",
+    "options": [
+      "有一個試驗就免維修及合規審查",
+      "可把實驗室節能率直接當所有基地保證",
+      "採用後不必評估操作策略",
+      "按試驗邊界視為技術證據，另驗本案氣候、細部、控制及合規"
+    ],
+    "answer": 3,
+    "solution": "整牆試驗比僅看單元數據更能呈現組件的實際熱性質，但仍是在特定環境和控制方式下的證據。新建築的接縫、氣候、操作及需求不同，應再核對適用性，不能把原型研究轉作全案性能或法規證明。",
+    "explanation": "整牆試驗比僅看單元數據更能呈現組件的實際熱性質，但仍是在特定環境和控制方式下的證據。新建築的接縫、氣候、操作及需求不同，應再核對適用性，不能把原型研究轉作全案性能或法規證明。",
+    "optionExplanations": [
+      "研究證據不能免除設計查驗。",
+      "不同基地不能直接套同一百分比。",
+      "動態產品的效益依控制策略而變。",
+      "正確：把試驗當證據，保留本案的核對程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：固態熱開關主動保溫系統開發及整牆試驗",
+        "url": "https://www.ornl.gov/publication/development-and-performance-evaluation-active-insulation-systems-using-solid-state-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3238",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3238,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "某圖書館同一開發計畫分兩期，面積各為零點五八與零點四二公頃，已排除免辦及其他例外。依出流管制辦法第二條，應如何判斷計畫書門檻？",
+    "options": [
+      "兩期合計一公頃，應提計畫書",
+      "兩期可各自低於一公頃，免提計畫書",
+      "僅計面積較大的一期，因此免提",
+      "只在人為提高樓地板面積後才合併"
+    ],
+    "answer": 0,
+    "solution": "圖書館在第二條列舉的開發樣態內，同一開發計畫分期分區須把面積一併納入。零點五八加零點四二等於一公頃，達到包括等於在內的門檻。題目既排除免辦條件，就不能將分期拆件當成減少計算面積。",
+    "explanation": "圖書館在第二條列舉的開發樣態內，同一開發計畫分期分區須把面積一併納入。零點五八加零點四二等於一公頃，達到包括等於在內的門檻。題目既排除免辦條件，就不能將分期拆件當成減少計算面積。",
+    "optionExplanations": [
+      "正確：面積應合計且一公頃已達門檻。",
+      "不是逐期各算後各免。",
+      "沒有只取最大一期的規則。",
+      "此處是開發利用面積，不是樓地板面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第2條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=2&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3239",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3239,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "某公園工程全部位於已核定出流管制計畫書的土地開發利用範圍，後續只進行原計畫所載第二分區實質開發，完全不涉及核定內容變更。依第二條第五項，何者正確？",
+    "options": [
+      "只要先有核定，後續變更原計畫內容也一律免送審",
+      "同一範圍的這次分區開發免重複送審",
+      "只要施工另標為第二分區就一定重新完整送審",
+      "只要先有核定，即使擴出原核定範圍亦當然免送審"
+    ],
+    "answer": 1,
+    "solution": "第二條第五項減少的是同一核定範圍內後續分區分階段開發的重複審查，前提是原計畫書已核定且沒有涉及內容變更。題中同一範圍和無修改條件均具備；擴大土地或調整核定內容不屬題示單純沿原計畫開發。",
+    "explanation": "第二條第五項減少的是同一核定範圍內後續分區分階段開發的重複審查，前提是原計畫書已核定且沒有涉及內容變更。題中同一範圍和無修改條件均具備；擴大土地或調整核定內容不屬題示單純沿原計畫開發。",
+    "optionExplanations": [
+      "條文特別排除涉及變更內容者。",
+      "正確：符合原核定範圍且不變更兩項要點。",
+      "分區標示本身不構成重送理由。",
+      "外擴不符合本項的同一範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第2條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=2&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3240",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3240,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "一座依建築法定義新建、全部位於都市計畫區的建築物，其開發面積零點四公頃。題設選用第二條之一第二項第二款的貯滯留措施，其餘免辦條件與相關文件都具備。按容量比例及備查時點，何者正確？",
+    "options": [
+      "容量須六百七十五立方公尺，不論題示面積",
+      "容量不少於二百七十立方公尺，但應先向地政事務所備查",
+      "容量不少於二百七十立方公尺，文件於建造執照核發前供地方主管機關備查",
+      "容量二百七十立方公尺即可，文件到使用執照核發後再備查"
+    ],
+    "answer": 2,
+    "solution": "第二條之一讓未達一公頃且符合條件的都市計畫區新建案採雨水措施免提計畫書。選貯滯留路徑時以每公頃至少六百七十五立方公尺計，零點四公頃應為二百七十；仍須在建造執照核發前將證明文件供地方主管機關備查。",
+    "explanation": "第二條之一讓未達一公頃且符合條件的都市計畫區新建案採雨水措施免提計畫書。選貯滯留路徑時以每公頃至少六百七十五立方公尺計，零點四公頃應為二百七十；仍須在建造執照核發前將證明文件供地方主管機關備查。",
+    "optionExplanations": [
+      "把每公頃標準誤當每案固定容量。",
+      "地政事務所不是本款指定備查機關。",
+      "正確：換算及備查的階段與機關均正確。",
+      "時點應在建造執照核發前。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第2-1條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=2-1&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3241",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3241,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "某依法應提出流管制計畫書的開發案面積一點二公頃，並涉及非都市土地使用分區變更。依第三條，先行出流管制規劃書的提出與核定應如何安排？",
+    "options": [
+      "區域計畫委員會先審議，再補規劃書核定函",
+      "都市計畫核定前取得即可，非都市土地同樣以此為準",
+      "基地開工申請後才向建築主管機關提出規劃書",
+      "申請開發計畫書件前向目的事業主管機關提出，區域計畫委員會審議前取得核定函"
+    ],
+    "answer": 3,
+    "solution": "第三條第一項第一款為非都市土地使用分區變更另定先後順序。義務人應在申請地方政府開發計畫書件之前先向目的事業主管機關提送規劃書，並在各級區域計畫委員會審議之前取得規劃書核定函，不能將此換成開工階段的計畫書程序。",
+    "explanation": "第三條第一項第一款為非都市土地使用分區變更另定先後順序。義務人應在申請地方政府開發計畫書件之前先向目的事業主管機關提送規劃書，並在各級區域計畫委員會審議之前取得規劃書核定函，不能將此換成開工階段的計畫書程序。",
+    "optionExplanations": [
+      "委員會審議不得先於規劃書取得核定。",
+      "錯套都市計畫類分支。",
+      "開工已非本款規劃書應提出時點。",
+      "正確：兩個前置時點都符合本款。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第3條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3242",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3242,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "某土地開發屬中央機關興辦，且已具水利法規定的免提出流管制書件情形。關於出流管制辦法第四條的免辦認定，何者正確？",
+    "options": [
+      "由中央主管機關認定，義務人仍應備具相應證明供查核",
+      "由任何一個施工所在地的地方建築承辦單獨認定且不必備證",
+      "由設計者自行簽署即可取代免辦認定機關",
+      "由出具證明的顧問自行認定，機關只收費不查核"
+    ],
+    "answer": 0,
+    "solution": "第四條通常把免辦認定交給開發利用所在地的地方主管機關，但中央機關興辦是特例，由中央主管機關認定。具備免送審事由仍須備妥相應證明供查核，因此不能用設計者自行認定或免附證明取代。",
+    "explanation": "第四條通常把免辦認定交給開發利用所在地的地方主管機關，但中央機關興辦是特例，由中央主管機關認定。具備免送審事由仍須備妥相應證明供查核，因此不能用設計者自行認定或免附證明取代。",
+    "optionExplanations": [
+      "正確：正確區分中央興辦例外和留備證明責任。",
+      "中央興辦的特例不是一般地方認定。",
+      "專業簽署和法定認定為不同層次。",
+      "查核仍是主管機關的角色。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第4條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=4&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3243",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3243,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "一宗非中央興辦的開發跨越甲市及乙縣，開發利用面積分別為零點八及零點四公頃。依第五條，出流管制計畫書審核的機關安排為何？",
+    "options": [
+      "跨轄區即全部改由中央審查核定",
+      "甲市主管機關邀乙縣主管機關會同審查後會銜核定",
+      "甲市面積較大，甲市可不邀乙縣而單獨核定",
+      "乙縣面積較小，改由乙縣單獨核定"
+    ],
+    "answer": 1,
+    "solution": "第五條對跨兩個以上地方轄區的案件，指定開發利用面積較大的地方主管機關邀其他地方會同審查後會銜核定。甲市占零點八公頃，大於乙縣的零點四，但面積較大只是決定邀集分工，不免除乙縣參與。",
+    "explanation": "第五條對跨兩個以上地方轄區的案件，指定開發利用面積較大的地方主管機關邀其他地方會同審查後會銜核定。甲市占零點八公頃，大於乙縣的零點四，但面積較大只是決定邀集分工，不免除乙縣參與。",
+    "optionExplanations": [
+      "跨地方轄區與中央興辦分支不可混同。",
+      "正確：主辦與會銜程序均符合。",
+      "主辦不代表有權排除其他轄區。",
+      "面積較小的一方不是主持邀集的一方。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第5條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3244",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3244,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "一件屬第三條第一項第二款的都市計畫變更案依法要提出流管制規劃書，但確無目的事業主管機關。依第六條，規劃書的受理程序如何處理？",
+    "options": [
+      "由任一地政事務所受理後自動核定",
+      "沒有目的事業主管機關即永久免送規劃書",
+      "由主管機關受理，並副知義務人",
+      "要求義務人找任意機關充當目的事業主管機關"
+    ],
+    "answer": 2,
+    "solution": "第六條一般由目的事業主管機關受理轉送，但對第三條第一項第二款且沒有目的事業主管機關的案件，直接改由主管機關受理，並副知義務人。此為避免無前端受理機關的程序特例，不是免提出規劃書的實體條件。",
+    "explanation": "第六條一般由目的事業主管機關受理轉送，但對第三條第一項第二款且沒有目的事業主管機關的案件，直接改由主管機關受理，並副知義務人。此為避免無前端受理機關的程序特例，不是免提出規劃書的實體條件。",
+    "optionExplanations": [
+      "地政事務所及自動核定不在本條。",
+      "受理途徑改變不意味免送。",
+      "正確：兩個題給條件符合直接受理的特例。",
+      "應適用法定替代途徑而非任找機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第6條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=6&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3245",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3245,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "開發案須進行第二階段環境影響評估；其出流管制計畫書已送審，第二階段通過文件尚未具備。依第七條第二項，主管機關可如何辦理？",
+    "options": [
+      "應在環評通過前先核定計畫書，事後再補文件",
+      "不得先行審查任何出流管制資料",
+      "環評文件不齊就必須按一般期限核定，不得等待",
+      "得先行審查，俟檢附環評通過文件再核定，這種情形不受第十三條第一項期限限制"
+    ],
+    "answer": 3,
+    "solution": "第七條第二項把先行審查與最終核定分開，得並行檢視計畫書，但要等義務人提出第二階段環評審核通過文件才核定。此情形的審查期限不受第十三條第一項限制，不可把允許提前審查誤當允許提前核定。",
+    "explanation": "第七條第二項把先行審查與最終核定分開，得並行檢視計畫書，但要等義務人提出第二階段環評審核通過文件才核定。此情形的審查期限不受第十三條第一項限制，不可把允許提前審查誤當允許提前核定。",
+    "optionExplanations": [
+      "環評通過證明是實際核定前條件。",
+      "條文用得先行審查，不是一律禁止。",
+      "本項已明定期限例外。",
+      "正確：符合審查與核定分離的順序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第7條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3246",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3246,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "某開發案的出流管制規劃書早已核定，後因基地配置調整而有變更。義務人現在要提出出流管制計畫書，依第七條第三項，與這段變更特別相關的附件為何？",
+    "options": [
+      "差異比較說明對照表，連同計畫書一併提出",
+      "只附原核定封面，不必解釋變更",
+      "先送計畫書，待完工後才編前後對照",
+      "只交變更後工期表作為差異對照"
+    ],
+    "answer": 0,
+    "solution": "第七條第三項要求曾經核定的出流管制規劃書若有變更，義務人應將差異整理成比較說明對照表，與後續出流管制計畫書同送。這有助承辦人核對兩個階段的內容，不宜用原案封面或只有工期的一張表替代。",
+    "explanation": "第七條第三項要求曾經核定的出流管制規劃書若有變更，義務人應將差異整理成比較說明對照表，與後續出流管制計畫書同送。這有助承辦人核對兩個階段的內容，不宜用原案封面或只有工期的一張表替代。",
+    "optionExplanations": [
+      "正確：格式及送件時點均符合規定。",
+      "核定文件不能取代差異說明。",
+      "條文要求與計畫書同時提出。",
+      "工期表不能呈現法定差異比較。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第7條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3247",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3247,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "團隊已備妥六份出流管制規劃書與法定附件，準備首次提出。依第八條第二項，仍須哪一項提出前的資訊作業？",
+    "options": [
+      "在工程開工申報時首次登錄規劃書即可",
+      "在中央主管機關指定系統完成案件登錄並取得案件編號",
+      "由設計公司內部文件系統自編圖號即可",
+      "先寄紙本，等核定後再申請案件編號"
+    ],
+    "answer": 1,
+    "solution": "第八條除規定規劃書與附件份數，另在提出之前要求依中央主管機關指定資訊系統完成登錄取得案件編號。事情的重點不是有任何一個號碼即可，而是依指定系統於法定階段建立案件。",
+    "explanation": "第八條除規定規劃書與附件份數，另在提出之前要求依中央主管機關指定資訊系統完成登錄取得案件編號。事情的重點不是有任何一個號碼即可，而是依指定系統於法定階段建立案件。",
+    "optionExplanations": [
+      "開工程序不是規劃書首次登錄起點。",
+      "正確：正確辨認指定系統及提出前的時點。",
+      "公司圖號不是法定案件編號。",
+      "不能延到核定後補辦首次登錄。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第8條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=8&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3248",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3248,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "一份出流管制計畫書變更案，主管機關已確認無第十條第一款至第五款的缺漏，接下來須通知審查費。依第九條第一項第一款，何者正確？",
+    "options": [
+      "直接通知目的事業主管機關代替義務人付款",
+      "待計畫書變更核定完成後一併收費",
+      "以書面通知義務人在十工作日內繳交審查費",
+      "以口頭通知義務人在十個日曆日內繳費即可"
+    ],
+    "answer": 2,
+    "solution": "第九條在形式要件確認後，要求主管機關以書面通知義務人於十工作日內繳交審查費，適用計畫書亦適用其變更。工作日與日曆日不可互換，收費通知也不能排到正式核定之後。",
+    "explanation": "第九條在形式要件確認後，要求主管機關以書面通知義務人於十工作日內繳交審查費，適用計畫書亦適用其變更。工作日與日曆日不可互換，收費通知也不能排到正式核定之後。",
+    "optionExplanations": [
+      "繳費義務在義務人，不以目的事業主管機關代繳。",
+      "費用在審查程序前段收取。",
+      "正確：通知方式、受通知人與期間單位都正確。",
+      "口頭通知及日曆日兩項均不合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第9條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=9&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3249",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3249,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "出流管制計畫書現已附技師證書、公會會員證明及執業執照影本，承辦人發現簽證人的技師科別不符。依第十條，這項欠缺應怎麼處理？",
+    "options": [
+      "既有三項證明齊全，科別不符亦不得命補正",
+      "科別不符必須當日無條件核准，以免耽誤審查",
+      "由設計團隊事後改列簽證人科別而無須再審",
+      "主管機關限期令義務人補正並副知目的事業主管機關，逾期未補正則駁回"
+    ],
+    "answer": 3,
+    "solution": "第十條將簽證技師科別不符與資格證件影本不齊列為不同的補正原因。附件形式完整不能彌補實質簽證科別錯誤，因此應限期補正並副知目的事業主管機關；若屆期仍不補正，依法駁回申請。",
+    "explanation": "第十條將簽證技師科別不符與資格證件影本不齊列為不同的補正原因。附件形式完整不能彌補實質簽證科別錯誤，因此應限期補正並副知目的事業主管機關；若屆期仍不補正，依法駁回申請。",
+    "optionExplanations": [
+      "持有證件並不代表符合本案所需科別。",
+      "法定補正原因不能直接核准。",
+      "不得用自行改名目替代合格簽證及機關審查。",
+      "正確：同時指出缺漏性質及先補正後駁回。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第10條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=10&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3250",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3250,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "主管機關通知出流管制審查時義務人及承辦技師到場說明，惟承辦技師因故無法出席。依第十一條第二項，承辦技師的代理安排何者正確？",
+    "options": [
+      "書面委任具水利法所定技師資格的代理人",
+      "口頭請任何一名專案助理代為出席即可",
+      "由義務人自行出席，當然視同技師已到場",
+      "只讓未具該資格的工地主任簽到，就符合技師代理要求"
+    ],
+    "answer": 0,
+    "solution": "第十一條把義務人和承辦技師被通知而無法到場的情形列為要書面委任代理人，且承辦技師的代理人有額外的法定技師資格要求。義務人到場不是代替技師到場；口頭委任或未具資格的代理都缺少條件。",
+    "explanation": "第十一條把義務人和承辦技師被通知而無法到場的情形列為要書面委任代理人，且承辦技師的代理人有額外的法定技師資格要求。義務人到場不是代替技師到場；口頭委任或未具資格的代理都缺少條件。",
+    "optionExplanations": [
+      "正確：書面與法定技師資格須同時具備。",
+      "口頭指派及未必具資格均不符合。",
+      "兩個角色的說明責任並非自動合併。",
+      "簽到不等於代理資格成立。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第11條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=11&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3251",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3251,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "開發案的出流管制計畫書尚待核定，環評審查正式認定該案不應開發。就此時待審的出流管制申請，依第十二條應如何處理？",
+    "options": [
+      "應僅退回修改圖說，不能將不應開發列為駁回事由",
+      "應駁回，通知義務人並副知目的事業主管機關",
+      "應暫核定，附註施工前改善即可",
+      "當然失去已存在的出流管制核定，不必處理待審申請"
+    ],
+    "answer": 1,
+    "solution": "第十二條第三款直接以環評審查認定不應開發作為待審出流管制文件的駁回事由。題設申請尚未核定，故須處理待審案並完成通知及副知，不能誤用核定後失效的階段，也不得以附條件核定跳過環評結果。",
+    "explanation": "第十二條第三款直接以環評審查認定不應開發作為待審出流管制文件的駁回事由。題設申請尚未核定，故須處理待審案並完成通知及副知，不能誤用核定後失效的階段，也不得以附條件核定跳過環評結果。",
+    "optionExplanations": [
+      "不應開發是條文明列駁回事由。",
+      "正確：適用待審申請的法定駁回事由。",
+      "不應開發不是可藉施工附款直接轉准。",
+      "題示尚無核定，不存在已核定處分失效。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第12條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3252",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3252,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "某一點六公頃土地的出流管制計畫書採一般單獨審查，並無環評等聯席審議或第七條期限例外。關於作成准駁決定的期限，何者正確？",
+    "options": [
+      "應自第一次申請開工之日開始起算三個月",
+      "六個月為不附任何條件的一般期限，義務人修正也照計",
+      "通常自繳審查費次日起三個月內，義務人修正期間不計入；必要時依法展延通知",
+      "必須自繳費當日數三十個日曆日，一律不得展延"
+    ],
+    "answer": 2,
+    "solution": "第十三條第一項第二款特別規範未達二公頃的計畫書，通常自繳費次日起三個月內作成准駁，並扣除義務人修正期間。必要時要在原處理期限屆滿前展延並通知，展延總期限不得超過三個月，不能把六個月當成無條件常態。",
+    "explanation": "第十三條第一項第二款特別規範未達二公頃的計畫書，通常自繳費次日起三個月內作成准駁，並扣除義務人修正期間。必要時要在原處理期限屆滿前展延並通知，展延總期限不得超過三個月，不能把六個月當成無條件常態。",
+    "optionExplanations": [
+      "開工不是本款准駁的起算事件。",
+      "延長有前提及上限，修正期間不計。",
+      "正確：正確採用未達二公頃案件的准駁條款。",
+      "把三十工作日審查原則錯作本款准駁期限，且誤用日曆日。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第13條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=13&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3253",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3253,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "某核定出流管制計畫書涵蓋十二公頃，擬新增一點零五公頃，題中無其他免辦事由。就第十四條第一項第一款，是否須提出計畫書變更？",
+    "options": [
+      "不須提出，增加比例不到百分之十即一律免辦",
+      "不須提出，除非增加比例與一公頃兩條件同時達到",
+      "須提出，但只須向地政機關辦面積變更登記即可",
+      "須提出，增加面積雖不到原面積百分之十，但已達一公頃"
+    ],
+    "answer": 3,
+    "solution": "第十四條有面積增量的兩種觸發方式，增加原面積百分之十或增加達一公頃任一即符合。十二公頃的百分之十是一點二公頃，雖高於題示增量，仍因新增超過一公頃須向目的事業主管機關提出計畫書變更再轉送審查。",
+    "explanation": "第十四條有面積增量的兩種觸發方式，增加原面積百分之十或增加達一公頃任一即符合。十二公頃的百分之十是一點二公頃，雖高於題示增量，仍因新增超過一公頃須向目的事業主管機關提出計畫書變更再轉送審查。",
+    "optionExplanations": [
+      "只看百分比漏掉另一個門檻。",
+      "法定連接詞是或，不是且。",
+      "土地登記不能替代計畫書審查。",
+      "正確：以獨立的一公頃條件判定正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第14條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=14&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3254",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3254,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "土地開發權利已依法移轉，新義務人已經目的事業主管機關核准，現只變更義務人而不改出流管制設施或核定內容。依第十五條，要由誰附什麼資料辦理？",
+    "options": [
+      "新義務人檢附目的事業主管機關核准變更文件，於實際完成變更之日起二十日內報備",
+      "舊義務人只附竣工照片，在使照取得後再報備",
+      "新義務人另提完整出流管制計畫重審，不能採備查",
+      "新義務人只附承辦技師的會員證，不必提出目的事業主管機關文件"
+    ],
+    "answer": 0,
+    "solution": "第十五條把義務人變更列為備查，應自實際完成變更起二十日內辦理。由變更後的義務人檢具目的事業主管機關核准變更文件，與變更簽證技師所須的證件不同；單純換義務人也不同於設施改動的變更審查。",
+    "explanation": "第十五條把義務人變更列為備查，應自實際完成變更起二十日內辦理。由變更後的義務人檢具目的事業主管機關核准變更文件，與變更簽證技師所須的證件不同；單純換義務人也不同於設施改動的變更審查。",
+    "optionExplanations": [
+      "正確：申報者、附件與期限皆符合。",
+      "變更後義務人應提出，照片不是該證明。",
+      "僅義務人變更適用本條備查。",
+      "技師證件不證明目的事業主管機關核准義務人變更。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第15條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=15&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3255",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3255,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "一宗出流管制計畫書由中央主管機關核定，地方查獲義務人依規定應停工而未停工，題示已符合第十六條第一項第四款。依法選擇作成廢止時，機關權責如何分工？",
+    "options": [
+      "一律只能由義務人申請廢止，主管機關不得辦理",
+      "地方主管機關應函請中央主管機關廢止",
+      "地方主管機關應直接廢止中央核定，不必函請",
+      "由承造人通知中央後即可自行廢止核定"
+    ],
+    "answer": 1,
+    "solution": "本題雖由地方發現未依命停工，但原計畫書是中央主管機關核定。第十六條第二項對此明定地方應函請中央主管機關廢止，查核與原核定處分的廢止權不能混為一談，義務人自請廢止也不是唯一事由。",
+    "explanation": "本題雖由地方發現未依命停工，但原計畫書是中央主管機關核定。第十六條第二項對此明定地方應函請中央主管機關廢止，查核與原核定處分的廢止權不能混為一談，義務人自請廢止也不是唯一事由。",
+    "optionExplanations": [
+      "第一項另有未依命停工等法定事由。",
+      "正確：符合中央核定案件的函請分工。",
+      "原核定屬中央，地方不能自行取代。",
+      "施工方不是主管機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第16條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=16&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3256",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3256,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "某開發案已核定出流管制規劃書及計畫書，之後原開發許可正式失其效力。只問兩份出流管制文件，依法自何時有何效果？",
+    "options": [
+      "只有出流管制規劃書失效，計畫書可持續使用",
+      "須待申請人自行撤回，兩份才失效",
+      "自原開發許可失效之日，兩份原核定書均失效",
+      "仍有效至主管機關的通知實際送達，始告失效"
+    ],
+    "answer": 2,
+    "solution": "第十七條第一項把開發許可失其效力列為原出流管制計畫書及規劃書自該事由發生日失效的情況。主管機關另負通知義務人及副知目的事業主管機關的程序義務，但通知送達日不是本條規定的失效起算點。",
+    "explanation": "第十七條第一項把開發許可失其效力列為原出流管制計畫書及規劃書自該事由發生日失效的情況。主管機關另負通知義務人及副知目的事業主管機關的程序義務，但通知送達日不是本條規定的失效起算點。",
+    "optionExplanations": [
+      "條文同時規定計畫書及規劃書失效。",
+      "法定失效不待申請人撤回。",
+      "正確：效力發生時間及受影響的兩份書件均正確。",
+      "把通知義務誤作效力發生條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第17條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=17&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3257",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3257,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "一般開發案委由技師監造，開工申報資料已有開工申報表、開發許可及出流管制計畫書核定本。依第十八條第一項第四款，仍須檢附哪組監造資料？",
+    "options": [
+      "竣工照片、核發使用執照及住戶名冊",
+      "承造公司的產品型錄、工期表及統一發票",
+      "只有簽證技師簽名，毋須證照及監造契約",
+      "承辦監造技師證書、執業執照及監造契約影本"
+    ],
+    "answer": 3,
+    "solution": "第十八條第一項第四款要求一般委由技師監造案件提出承辦監造技師證書、執業執照及監造契約的影本。這些是開工時釐清監造關係與資格的證明，不能以完工資料或申請階段的簽證簽名代替；機關監造是另一分支。",
+    "explanation": "第十八條第一項第四款要求一般委由技師監造案件提出承辦監造技師證書、執業執照及監造契約的影本。這些是開工時釐清監造關係與資格的證明，不能以完工資料或申請階段的簽證簽名代替；機關監造是另一分支。",
+    "optionExplanations": [
+      "完工及使用資料不是開工監造附件。",
+      "材料與採購文件不能證明監造資格身分。",
+      "簽證簽名及監造資格資料是不同要求。",
+      "正確：完整列出一般技師監造的三項資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第18條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=18&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3258",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3258,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "一件出流管制設施工程從規劃階段就確定需分期施工。依第二十條，在送出的出流管制計畫書內應如何處理分期資訊？",
+    "options": [
+      "在計畫書內敘明各期施工內容",
+      "只需列最後一期，前兩期不用記載",
+      "不必載在計畫書，只在工地口頭交代",
+      "分期施工只能在完工後另做紀錄，不能於計畫書列明"
+    ],
+    "answer": 0,
+    "solution": "第二十條規定出流管制設施需分期施工時，應在送審的出流管制計畫書敘明各期施工內容。這是用來呈現分期規劃基準，不是施工日誌或完工申報的替代品；不能只列最末一期而讓前期無從比對。",
+    "explanation": "第二十條規定出流管制設施需分期施工時，應在送審的出流管制計畫書敘明各期施工內容。這是用來呈現分期規劃基準，不是施工日誌或完工申報的替代品；不能只列最末一期而讓前期無從比對。",
+    "optionExplanations": [
+      "正確：時間點和計畫書應載事項均符合。",
+      "各期都要敘明，不限末期。",
+      "口頭交代不具備計畫書揭露功能。",
+      "分期資訊是在規劃時提出，不待完工。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第20條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=20&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3259",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3259,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "一宗出流管制計畫書經審核確認沒有出流管制設施，但開發行為仍有監造業務。依第二十一條第一項但書，義務人可採何種途徑？",
+    "options": [
+      "只要申請人自行購買保險即可代替監造安排",
+      "得自行委託具有該開發樣態監造專業的相關機關或機構辦理",
+      "一律不用監造，義務人單方面宣布免辦即可",
+      "須由任意工班自行監造，不必有相關專業"
+    ],
+    "answer": 1,
+    "solution": "第二十一條一般要求委託適格相關專業技師監造，但經審核無出流管制設施者另有但書，允許義務人委託具該開發樣態監造專長的相關機關或機構。此處調整的是可委託對象，並非取消所有監造責任或允許無專業者承辦。",
+    "explanation": "第二十一條一般要求委託適格相關專業技師監造，但經審核無出流管制設施者另有但書，允許義務人委託具該開發樣態監造專長的相關機關或機構。此處調整的是可委託對象，並非取消所有監造責任或允許無專業者承辦。",
+    "optionExplanations": [
+      "保險不是法定監造。",
+      "正確：正確描述經確認無設施案件的但書。",
+      "無設施不等於免辦監造。",
+      "委託對象要具相關監造專業。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第21條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=21&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3260",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3260,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "某案於施工中提出出流管制計畫書變更。題設未取得「停工對工程有重大影響」的不停工同意。只依第二十三條第一項，就這一變更所涉及工程應怎樣處理？",
+    "options": [
+      "等變更送件完成即可復工，不必等核定",
+      "自設計師簽章當日即視為變更已獲主管機關同意",
+      "即時停工並完備安全措施，等變更核定後才能繼續",
+      "繼續施工至機關來函表示不准後才停工"
+    ],
+    "answer": 2,
+    "solution": "第二十三條要求施工期間的變更所涉及工程即時停止並完備安全措施，待主管機關依第十四條核定計畫書變更後方可續作。題目排除不停工例外，不可將送件、專業簽章或尚未駁回當作已獲變更核定。",
+    "explanation": "第二十三條要求施工期間的變更所涉及工程即時停止並完備安全措施，待主管機關依第十四條核定計畫書變更後方可續作。題目排除不停工例外，不可將送件、專業簽章或尚未駁回當作已獲變更核定。",
+    "optionExplanations": [
+      "送件不等於完成主管機關核定。",
+      "專業簽章不是行政核定。",
+      "正確：保留了停工安全措施與核定後續作兩階段。",
+      "停工義務不是收到駁回後才發生。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第23條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=23&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3261",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3261,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "地方施工檢查發現監造紀錄不完整，題示未出現未委任適格技師或應停不停等第二十四條事由。當前僅以第二十五條判斷，地方主管機關有何權限？",
+    "options": [
+      "必須口頭勸告，不得以監造紀錄為停工依據",
+      "任何紀錄缺頁都必須直接廢止原核定",
+      "應由承造人自行裁處，地方主管機關不得查核",
+      "得令全部停工、限期改善並副知目的事業主管機關"
+    ],
+    "answer": 3,
+    "solution": "第二十五條把監造紀錄不實或不完整列為得命全部停工的情形，機關可要求限期改善並副知目的事業主管機關。題中排除第二十四條的應停工事由，不必把行政裁量一概寫成必然停工，更不能直接改作廢止核定。",
+    "explanation": "第二十五條把監造紀錄不實或不完整列為得命全部停工的情形，機關可要求限期改善並副知目的事業主管機關。題中排除第二十四條的應停工事由，不必把行政裁量一概寫成必然停工，更不能直接改作廢止核定。",
+    "optionExplanations": [
+      "條文明列紀錄不完整為可停工事由。",
+      "不能把裁量停工跳成無條件廢止。",
+      "停工與改善權責在地方主管機關。",
+      "正確：符合本條得停工的權限及伴隨程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第25條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=25&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3262",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3262,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "某出流管制設施核定為分期施工，第一期已完成，其餘工區尚未完工，由一般監造技師監造。依第二十七條，第一期完成時應如何申報？",
+    "options": [
+      "分期申報，填申報書並附竣工書圖、照片與監造技師簽證的竣工檢核表",
+      "要等最後一期完成再作第一次完工申報",
+      "只送監造月報表，毋須提出竣工書圖",
+      "交地方機關一份開工表即可視同第一期完工"
+    ],
+    "answer": 0,
+    "solution": "第二十七條規定分期施工應分期申報完工，並要求完工申報書及竣工書圖照片等附件。題目採一般技師監造，不是依法委託機關或機構監造的但書情形，因此仍須附一般監造技師簽證的竣工檢核表。",
+    "explanation": "第二十七條規定分期施工應分期申報完工，並要求完工申報書及竣工書圖照片等附件。題目採一般技師監造，不是依法委託機關或機構監造的但書情形，因此仍須附一般監造技師簽證的竣工檢核表。",
+    "optionExplanations": [
+      "正確：分期及一般監造的附件均符合條文。",
+      "分期施工不應等全部完成才首次申報。",
+      "月報表不是竣工書圖與檢核表的替代品。",
+      "開工文件無法代替完工申報。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第27條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=27&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3263",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3263,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "某計畫書經審核確定無出流管制設施，義務人已取得工程完工證明文件。依第二十八條第三項，可如何替代該條第一項的檢查？",
+    "options": [
+      "只需把完工證明留在公司，完全不用向機關備查",
+      "取得該證明之日起三十工作日內，送該文件影本給直轄市或縣市主管機關備查",
+      "取得證明後三十個日曆日內，送影本給地政事務所",
+      "三十工作日從開工日起算，須送原始建照正本"
+    ],
+    "answer": 1,
+    "solution": "第二十八條第三項只對經審核沒有出流管制設施的計畫，容許將完工證明影本送地方主管機關備查以替代現場檢查。期限按取得工程完工證明文件之日起三十工作日，不是一般完工申報後機關檢查的三十日。",
+    "explanation": "第二十八條第三項只對經審核沒有出流管制設施的計畫，容許將完工證明影本送地方主管機關備查以替代現場檢查。期限按取得工程完工證明文件之日起三十工作日，不是一般完工申報後機關檢查的三十日。",
+    "optionExplanations": [
+      "得以備查替代檢查，不等於省略備查。",
+      "正確：起算點、工作日、文件與機關均正確。",
+      "把工作日當日曆日且收件機關錯誤。",
+      "開工不是本款起算時點，建照也不是完工證明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第28條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=28&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3264",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3264,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "義務人判斷出流管制設施無法在核定施工期限內完工。依第二十九條，展延申請須在何時向誰辦理？",
+    "options": [
+      "只要完工申報時一起補送，先不用申請展延",
+      "核定完工期限只需向監造技師留言，不必向機關申請",
+      "核定期限屆滿二十日前向地方主管機關提出，副知目的事業主管機關",
+      "核定期限屆滿後二十日內向承造廠商登錄"
+    ],
+    "answer": 2,
+    "solution": "第二十九條把完工期限的展延安排在原期限屆滿以前，義務人應在屆滿二十日前向直轄市或縣市主管機關申請，並副知目的事業主管機關。與監造討論、在公司登錄或事後補送都不是這個展延程序。",
+    "explanation": "第二十九條把完工期限的展延安排在原期限屆滿以前，義務人應在屆滿二十日前向直轄市或縣市主管機關申請，並副知目的事業主管機關。與監造討論、在公司登錄或事後補送都不是這個展延程序。",
+    "optionExplanations": [
+      "展延應預先申請，並非完工後補辦。",
+      "技師非展延案件的主管機關。",
+      "正確：正確對應期限前、申請機關及副知對象。",
+      "把期限前改成期限後，且廠商不是機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第29條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=29&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3265",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3265,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "出流管制計畫書與規劃書審核監督及免辦認定",
+    "question": "某開發基地早已取得出流管制設施完工證明。物業交接時擬訂年度檢查計畫，依第三十條應如何安排？",
+    "options": [
+      "每五年檢查一次，不用送紀錄",
+      "每年只由中央主管機關檢查，義務人不用做紀錄",
+      "第一次完工檢查合格後所有年度檢查均消失",
+      "義務人每年四月底前定期檢查並作紀錄，送地方主管機關備查"
+    ],
+    "answer": 3,
+    "solution": "第三十條針對設施完工後的使用維護另規定持續義務，義務人應在每年四月底前定期檢查，作成檢查紀錄送地方主管機關備查。主管機關的監督查核不是義務人定期檢查的替代，首次完工證明也不會結束這項義務。",
+    "explanation": "第三十條針對設施完工後的使用維護另規定持續義務，義務人應在每年四月底前定期檢查，作成檢查紀錄送地方主管機關備查。主管機關的監督查核不是義務人定期檢查的替代，首次完工證明也不會結束這項義務。",
+    "optionExplanations": [
+      "週期及免送紀錄都不符。",
+      "主管機關可查核，但義務人仍須每年辦理。",
+      "完工檢查與完工後維護是不同階段。",
+      "正確：符合週期、義務主體、紀錄及收件機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "出流管制計畫書與規劃書審核監督及免辦認定辦法；J0110108；114/09/03 修正發布；依第33條修正條文自發布日施行；民國114年9月3日；經濟部經水字第11460202180號令",
+    "explanationSources": [
+      {
+        "title": "出流管制計畫書與規劃書審核監督及免辦認定辦法第30條（114/09/03 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=30&pcode=J0110108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2771",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2771,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "在無摩擦的課堂模型中，隔間頂槽允許沿牆長與鉛直方向滑移，只限制牆面法線方向。若僅有法向位移受到阻擋，理想頂槽的平移反力可以指向何方？",
+    "options": [
+      "必同時沿三軸",
+      "牆面法線",
+      "沿牆長",
+      "僅鉛直"
+    ],
+    "answer": 1,
+    "solution": "請先把隔間牆面的方向看成一張平面，再分辨平面內的水平、鉛直及平面外的法向。理想導向裝置只在禁止運動的方向提供反力，沿兩個允許自由滑移的方向不憑空產生反力；題設也沒有要求頂部固定轉角。",
+    "explanation": "請先把隔間牆面的方向看成一張平面，再分辨平面內的水平、鉛直及平面外的法向。理想導向裝置只在禁止運動的方向提供反力，沿兩個允許自由滑移的方向不憑空產生反力；題設也沒有要求頂部固定轉角。",
+    "optionExplanations": [
+      "不能把導向等同三軸固定。",
+      "正確：限制法向位移，故可有法向反力。",
+      "沿牆長已釋放，無該軸理想反力。",
+      "鉛直已釋放，無該軸理想反力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2772",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2772,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "假想頂槽只能沿牆面法線導向；未加入任何力，整段牆、底樓及上方樓板皆向同側平移 9 mm。此時隔間頂部由這次動作新增多少相對法向位移？",
+    "options": [
+      "0 mm",
+      "9 mm",
+      "18 mm",
+      "−9 mm"
+    ],
+    "answer": 0,
+    "solution": "對照頂槽與牆端的兩個座標，而不是只看上方樓板相對地面的移動。若比較的兩點同步向同一方向移動同樣距離，兩點座標差保持不變。共同平移可讓儀器讀到絕對位置改變，但不會因此改變兩端間距。",
+    "explanation": "對照頂槽與牆端的兩個座標，而不是只看上方樓板相對地面的移動。若比較的兩點同步向同一方向移動同樣距離，兩點座標差保持不變。共同平移可讓儀器讀到絕對位置改變，但不會因此改變兩端間距。",
+    "optionExplanations": [
+      "正確：同向等量位移相減為零。",
+      "把頂槽絕對運動當作相對運動。",
+      "錯誤相加了兩個同向讀值。",
+      "把牆端原來假定成靜止了。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2773",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2773,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "在教室的兩測點模型中，向右為正。某時刻上方頂槽讀值 +8 mm、隔間立柱頂點讀值 −5 mm。頂槽相對柱端在水平方向的位移是哪個數值？",
+    "options": [
+      "+3 mm",
+      "−13 mm",
+      "−3 mm",
+      "+13 mm"
+    ],
+    "answer": 3,
+    "solution": "先用箭頭確定題目從立柱頂點看頂槽的位置，寫成頂槽變化量減柱端變化量。兩者動作方向相反，兩點的相對距離因而增加；負號只屬柱端變化量，不可把它丟掉之後再做減法。",
+    "explanation": "先用箭頭確定題目從立柱頂點看頂槽的位置，寫成頂槽變化量減柱端變化量。兩者動作方向相反，兩點的相對距離因而增加；負號只屬柱端變化量，不可把它丟掉之後再做減法。",
+    "optionExplanations": [
+      "誤把兩個帶符號的座標直接相加。",
+      "把「頂槽相對柱端」次序倒置。",
+      "顛倒方向後也丟掉一端符號。",
+      "正確：用頂槽減柱端得到正十三。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2774",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2774,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "一組試驗的頂槽對柱端法向位移紀錄為 −3、+7、+2、−5 mm。實驗人員要用一個數表達整段時間最大與最小讀值之間的峰對峰範圍，應寫多少？",
+    "options": [
+      "5 mm",
+      "17 mm",
+      "12 mm",
+      "7 mm"
+    ],
+    "answer": 2,
+    "solution": "峰對峰用同一份帶符號的歷時資料取全程最大讀值，再扣掉全程最小讀值。這個統計量要表達感測器從一端到另一端經過的距離，不是從零點單向偏開的最大值，也不是分次位移的累加。",
+    "explanation": "峰對峰用同一份帶符號的歷時資料取全程最大讀值，再扣掉全程最小讀值。這個統計量要表達感測器從一端到另一端經過的距離，不是從零點單向偏開的最大值，也不是分次位移的累加。",
+    "optionExplanations": [
+      "這是零點到負側尖峰的距離。",
+      "不是各點絕對讀值加總。",
+      "正確：最大正七減最小負五，得十二。",
+      "這是零點到正側尖峰的距離。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2775",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2775,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "教室試體中的上下支承本來等高變動。若後來上、下支承標記的鉛直間距從 2,800 mm 降至 2,794 mm，垂直導向依舊自由、直柱長度保持原值。這六毫米應解讀為什麼？",
+    "options": [
+      "只要立柱原長不變，就表示量距不可能改變",
+      "支承相對靠近六毫米，不能直接等同柱長縮短",
+      "立柱一定壓縮六毫米",
+      "立柱一定拉長六毫米"
+    ],
+    "answer": 1,
+    "solution": "題目讀值跨在上、下支承之間，記錄的是兩端外部約束的相對位置。立柱上端能沿鉛直方向和上方支承自由相對移動，因此該距離改變並不要求立柱本身發生同量變形。若改成上下都不許相對移動，才需要另一套相容條件。",
+    "explanation": "題目讀值跨在上、下支承之間，記錄的是兩端外部約束的相對位置。立柱上端能沿鉛直方向和上方支承自由相對移動，因此該距離改變並不要求立柱本身發生同量變形。若改成上下都不許相對移動，才需要另一套相容條件。",
+    "optionExplanations": [
+      "支承量距與柱長不是同一量測目標。",
+      "正確：以支承間距變化和柱長變化作區別。",
+      "自由滑移時支承靠近不能直接推出柱縮短。",
+      "靠近不是伸長的證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ClarkDietrich MaxTrak：鉛直變位槽與二方向滑移區分",
+        "url": "https://www.clarkdietrich.com/products/maxtrak-slotted-deflection-track"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2776",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2776,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "課堂上拿兩份假想的隔間頂部試驗簡圖比較。甲標出允許鉛直滑動，乙在鉛直滑動之外，又用另一個獨立的機構允許沿牆長滑動。哪個解讀成立？",
+    "options": [
+      "乙比甲多釋放一個方向",
+      "甲已必然釋放全部水平自由度",
+      "乙必然取消全部法向承托",
+      "兩者的可移動方向完全一樣"
+    ],
+    "answer": 0,
+    "solution": "不要因為圖上都寫著滑移就認定兩者的邊界條件完全相同。鉛直、沿牆長和平面外是不同的三個方向；一個方向可動並不推出其他方向也可動。這項比較只看題設列出的平移自由度，並未設定任何產品能力。",
+    "explanation": "不要因為圖上都寫著滑移就認定兩者的邊界條件完全相同。鉛直、沿牆長和平面外是不同的三個方向；一個方向可動並不推出其他方向也可動。這項比較只看題設列出的平移自由度，並未設定任何產品能力。",
+    "optionExplanations": [
+      "正確：獨立的沿牆長機構多釋放一軸。",
+      "鉛直可滑不能推論水平也可滑。",
+      "釋放沿牆長不必然釋放法向。",
+      "兩者列出的可動軸數不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ClarkDietrich MaxTrak：鉛直變位槽與二方向滑移區分",
+        "url": "https://www.clarkdietrich.com/products/maxtrak-slotted-deflection-track"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2777",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2777,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "同一樓層正交的甲、乙隔間，甲牆長沿東西軸，乙牆長沿南北軸。某項小位移純向東。用牆自己的局部方向看，哪個說法成立？",
+    "options": [
+      "甲乙皆為牆面法向",
+      "甲為牆面法向，乙為沿牆長",
+      "甲為沿牆長，乙為牆面法向",
+      "甲乙皆沿牆長"
+    ],
+    "answer": 2,
+    "solution": "先把整棟樓的屋內東西方向和每一面牆自己的局部方向分開。對甲而言，向東的向量與甲牆長同線；對乙而言，該向量垂直乙的牆面。方向換算不會改變同一個運動，只改變描述它的分量。",
+    "explanation": "先把整棟樓的屋內東西方向和每一面牆自己的局部方向分開。對甲而言，向東的向量與甲牆長同線；對乙而言，該向量垂直乙的牆面。方向換算不會改變同一個運動，只改變描述它的分量。",
+    "optionExplanations": [
+      "甲的東向分量不是法向。",
+      "此選項把兩面牆的方向交換。",
+      "正確：同一向東位移在兩牆的局部軸不同。",
+      "乙牆長朝南北，不平行東向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2778",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2778,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "小角度模型中，上方橫向試驗桿長 2 m，平面內繞中點轉動 0.002 rad，無整體平移。依一階運動學，兩端量到的橫向位移讀值相差多少？",
+    "options": [
+      "2 mm",
+      "1 mm",
+      "0 mm",
+      "4 mm"
+    ],
+    "answer": 3,
+    "solution": "小角度下切向變位可以近似為離轉心的距離乘轉角。兩端離轉心雖然同樣遠，但所在側不同，切向位移在同一正向坐標中符號相反。當兩端讀值相減時，使用的是兩端全長而非一側半長。",
+    "explanation": "小角度下切向變位可以近似為離轉心的距離乘轉角。兩端離轉心雖然同樣遠，但所在側不同，切向位移在同一正向坐標中符號相反。當兩端讀值相減時，使用的是兩端全長而非一側半長。",
+    "optionExplanations": [
+      "這是單端相對中點位移量。",
+      "錯把半長又除以二。",
+      "等量反向讀值之差不為零。",
+      "正確：兩公尺乘角度為零點零零四公尺。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2779",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2779,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "在隔間直柱的理想自由體中，柱上下端都能提供牆面外支承，並可轉動。一股法向合力 6 kN 作用於距底端全高的三分之一處。頂端反力大小多少？",
+    "options": [
+      "2 kN",
+      "3 kN",
+      "4 kN",
+      "6 kN"
+    ],
+    "answer": 0,
+    "solution": "牆面以外的載重可以由上、下兩個支承分擔；支承自由轉動並不表示該位置不能傳力。對底端取力矩時載重力臂只有全高的三分之一，頂端反力的力臂是全高，因此靠近受力點的底端承受較多。",
+    "explanation": "牆面以外的載重可以由上、下兩個支承分擔；支承自由轉動並不表示該位置不能傳力。對底端取力矩時載重力臂只有全高的三分之一，頂端反力的力臂是全高，因此靠近受力點的底端承受較多。",
+    "optionExplanations": [
+      "正確：頂端反力乘全高等於載重乘三分之一高。",
+      "力落在中高才依本題假定均分。",
+      "四千牛是底端反力。",
+      "總載重有上下端共同分擔。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2780",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2780,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "課堂隔間直柱高 3 m，上、下端法向簡支。上半段均布法向線載重為 4 kN/m，下半段無分布力。若沒有其他集中力，略過端部支承，沿柱長何區段剪力圖為水平線？",
+    "options": [
+      "上半段",
+      "整支柱的所有區段",
+      "無任何區段",
+      "下半段"
+    ],
+    "answer": 3,
+    "solution": "剪力圖的坡度反映沿構件分布的線載重強度，與該截面剪力值是否等於零是兩回事。下半段沒有分布力也沒有中間集中力，各小段的剪力只需互相平衡，所以是水平線；上方均布載重則使剪力沿長度變化。",
+    "explanation": "剪力圖的坡度反映沿構件分布的線載重強度，與該截面剪力值是否等於零是兩回事。下半段沒有分布力也沒有中間集中力，各小段的剪力只需互相平衡，所以是水平線；上方均布載重則使剪力沿長度變化。",
+    "optionExplanations": [
+      "上半段有均布載重，剪力圖有斜率。",
+      "上半段的剪力不能保持常數。",
+      "下半段通常有非零且恆定的剪力。",
+      "正確：下半段無沿長度分布的外力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2781",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2781,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "課堂模型將有兩個同向受力點的隔間頂槽簡化為端部簡支水平桿，跨距 4 m。從左端算起 1 m 及 3 m 處分別受法向 2 kN 與 6 kN。右端反力大小為多少？",
+    "options": [
+      "8 kN",
+      "5 kN",
+      "3 kN",
+      "4 kN"
+    ],
+    "answer": 1,
+    "solution": "此題改看頂槽本身的自由體，不再只看單支立柱。各立柱傳給頂槽的作用應分別乘上它到左端的水平力臂，兩項力矩相加後再除以跨距。由於較大的力更靠近右端，所以右端反力會大於左端。",
+    "explanation": "此題改看頂槽本身的自由體，不再只看單支立柱。各立柱傳給頂槽的作用應分別乘上它到左端的水平力臂，兩項力矩相加後再除以跨距。由於較大的力更靠近右端，所以右端反力會大於左端。",
+    "optionExplanations": [
+      "八千牛為兩端反力合計。",
+      "正確：總力矩二十千牛公尺除以四公尺。",
+      "這是左端反力。",
+      "載重大小不同，不能只憑左右位置對稱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2782",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2782,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "把同一支隔間立柱的頂槽畫成「鉛直滑動、法向位移受限」，另用一個底部支承承受自重。哪個自由體畫法符合這項假設？",
+    "options": [
+      "題目既說非載重牆，便不畫自重",
+      "頂部有法向反力就必須同時畫鉛直反力",
+      "自重向下，底部有向上支承，頂部可有法向反力",
+      "自重從上方頂槽施加，底部無鉛直反力"
+    ],
+    "answer": 2,
+    "solution": "非載重隔間不是零重量，它只是不被分派作為上部主結構的重力承重路徑。此題已指明自重由底部支承平衡，而頂槽仍可控制牆的平面外位置。兩個方向的受力來源不同，不能因其中一軸有反力就替另一軸補上反力。",
+    "explanation": "非載重隔間不是零重量，它只是不被分派作為上部主結構的重力承重路徑。此題已指明自重由底部支承平衡，而頂槽仍可控制牆的平面外位置。兩個方向的受力來源不同，不能因其中一軸有反力就替另一軸補上反力。",
+    "optionExplanations": [
+      "非載重不代表構件本身沒有重量。",
+      "理想支承反力依各方向約束分開。",
+      "正確：同時保留自重、底部支承及法向約束。",
+      "把底部重力路徑改到已釋放的頂部。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ClarkDietrich MaxTrak：鉛直變位槽與二方向滑移區分",
+        "url": "https://www.clarkdietrich.com/products/maxtrak-slotted-deflection-track"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2783",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2783,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "實驗壁架的上部兩個平行導向件，在作用方向的相對變形同為 2 mm。線彈性剛度分別為 3 及 7 kN/mm。較剛者承受兩者合力的比例為何？",
+    "options": [
+      "30%",
+      "50%",
+      "140%",
+      "70%"
+    ],
+    "answer": 3,
+    "solution": "本題以兩個並聯的理想彈簧表示兩條同方向的路徑。因兩件共享同一位移，力與各自剛度成正比；個別力要和合力相比，不能拿位移大小或構件件數來當分配比例。結果只代表這個小位移的模型。",
+    "explanation": "本題以兩個並聯的理想彈簧表示兩條同方向的路徑。因兩件共享同一位移，力與各自剛度成正比；個別力要和合力相比，不能拿位移大小或構件件數來當分配比例。結果只代表這個小位移的模型。",
+    "optionExplanations": [
+      "這是較柔者的負擔比例。",
+      "並聯同位移並非各承受一半。",
+      "錯把個別力與一個任意十千牛相比。",
+      "正確：十四千牛除以兩件合力二十千牛。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2784",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2784,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "一個假想頂槽沿直線滑動，力與位移同方向。實驗由零滑到 5 mm，施力在整段歷程都維持 0.8 kN。忽略其他作用，此施力對滑動件做功多少？",
+    "options": [
+      "4000 J",
+      "4 J",
+      "2 J",
+      "0.004 J"
+    ],
+    "answer": 1,
+    "solution": "做功是作用力沿實際位移方向的分量，對該段位移積分。題目指定從頭到尾是常力，不是從零逐漸增加的線彈性力，因此曲線下面積是一塊長方形。統一用牛頓和公尺，可直接得到焦耳。",
+    "explanation": "做功是作用力沿實際位移方向的分量，對該段位移積分。題目指定從頭到尾是常力，不是從零逐漸增加的線彈性力，因此曲線下面積是一塊長方形。統一用牛頓和公尺，可直接得到焦耳。",
+    "optionExplanations": [
+      "位移換成公尺時少除一千倍。",
+      "正確：八百牛頓乘零點零零五公尺。",
+      "套用了題目並未指定的三角形力圖。",
+      "將千牛當成牛而少一千倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ClarkDietrich MaxTrak：鉛直變位槽與二方向滑移區分",
+        "url": "https://www.clarkdietrich.com/products/maxtrak-slotted-deflection-track"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2785",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2785,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "頂部法向位置由感測器量測。某次準靜態試驗，個別數值 A 與 B 的絕對誤差各不超過 0.2 mm。沒有任何共同誤差假設，A−B 的最壞絕對誤差上界是多少？",
+    "options": [
+      "0.0 mm",
+      "0.04 mm",
+      "0.4 mm",
+      "0.2 mm"
+    ],
+    "answer": 2,
+    "solution": "差分可能降低相同方向的共同偏差，但題目沒有保證兩感測器具有同樣偏差。若一端向正側取最大允許誤差，另一端向負側取同樣的誤差，做相減時兩者會同向疊加；最壞界應利用絕對值的三角不等式。",
+    "explanation": "差分可能降低相同方向的共同偏差，但題目沒有保證兩感測器具有同樣偏差。若一端向正側取最大允許誤差，另一端向負側取同樣的誤差，做相減時兩者會同向疊加；最壞界應利用絕對值的三角不等式。",
+    "optionExplanations": [
+      "只有完全共同偏差才必定消除。",
+      "乘積既少算上界也改了量綱。",
+      "正確：兩項各零點二，最壞相加。",
+      "不保證只有一具儀器有偏差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2786",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2786,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "在隔間頂部模型上量沿牆長的位移，某支感測計一端固定在同一塊上部樓板的另一個標點，另一端也固定在那塊樓板。此量測不能直接得到哪個值？",
+    "options": [
+      "頂槽相對隔間立柱的滑移",
+      "兩個樓板標點之間的相對位移",
+      "儀器軸向量測的長度改變",
+      "校準後的樓板兩標點相對讀值"
+    ],
+    "answer": 0,
+    "solution": "量測線的兩端放在哪裡，就決定了數字代表哪兩點之間的相對運動。兩端都跟著同一塊樓板的測點走，得到的不是樓板與隔間立柱的相對變位，除非另行取得壁體標點的資料並換算至同一基準。",
+    "explanation": "量測線的兩端放在哪裡，就決定了數字代表哪兩點之間的相對運動。兩端都跟著同一塊樓板的測點走，得到的不是樓板與隔間立柱的相對變位，除非另行取得壁體標點的資料並換算至同一基準。",
+    "optionExplanations": [
+      "正確：沒有量到壁體測點，不能直接算此滑移。",
+      "感測計可比較兩個樓板標點。",
+      "長度改變正是沿儀器軸量得的量。",
+      "相同兩個標點可以用校準曲線解讀。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2787",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2787,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "觀察隔間兩側的樓層運動。沿牆長量得正向 6 mm、牆面外量得正向 8 mm，兩軸正交。若只問這兩個水平分量合成的位移量值，為多少？",
+    "options": [
+      "48 mm",
+      "10 mm",
+      "14 mm",
+      "2 mm"
+    ],
+    "answer": 1,
+    "solution": "樓層相對變位可以用多個局部坐標分量表達。當兩分量互相垂直時，合成不是沿同一直線相加，而是找兩個直角邊構成的斜邊。合成值也不能用來代替各個方向不同的約束或位移需求。",
+    "explanation": "樓層相對變位可以用多個局部坐標分量表達。當兩分量互相垂直時，合成不是沿同一直線相加，而是找兩個直角邊構成的斜邊。合成值也不能用來代替各個方向不同的約束或位移需求。",
+    "optionExplanations": [
+      "將長度相乘得到的不是長度。",
+      "正確：六平方加八平方開平方。",
+      "把兩個垂直分量按同向相加。",
+      "把兩個垂直分量按反向相減。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2788",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2788,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "某紙上隔間測試，沿牆長正向位移與牆面法向正向位移均為 6 mm。感測器水平軸恰沿這兩個正向之間的角平分線。其一階投影讀值約多少？",
+    "options": [
+      "+6 mm",
+      "+12 mm",
+      "+8.49 mm",
+      "0 mm"
+    ],
+    "answer": 2,
+    "solution": "感測器沿指定軸的讀值等於位移向量在其單位向量上的投影。兩分量在正四十五度方向的投影同號，應各乘角度餘弦再加；此題剛好與合向量平行，但不能由此推論任意斜軸都讀到合位移量值。",
+    "explanation": "感測器沿指定軸的讀值等於位移向量在其單位向量上的投影。兩分量在正四十五度方向的投影同號，應各乘角度餘弦再加；此題剛好與合向量平行，但不能由此推論任意斜軸都讀到合位移量值。",
+    "optionExplanations": [
+      "直接用了其中一個局部軸的分量。",
+      "兩個分量應先投影，不是直接相加。",
+      "正確：兩個六毫米同乘四十五度餘弦並相加。",
+      "正向角平分線不是兩個投影互消的方向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2789",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2789,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "以簡化模型比較同一立柱有無共用的法向轉角約束。與簡支柱不同，另一模型上下端法向位移均為零、上下端轉角均為零。在同一側向載重下，何項判斷有依據？",
+    "options": [
+      "兩者都因位移為零而無法向反力",
+      "上下端固定轉角不會改變彎矩分布",
+      "兩者必定有相同的任意點撓度",
+      "後一模型的上下端可以出現彎矩反力"
+    ],
+    "answer": 3,
+    "solution": "位移與轉角對應不同的約束及反力。若端點可自由轉動，支承不能透過該轉角自由度提供端彎矩；限制轉角時則可透過支承端矩維持邊界條件。這個差別會影響內力與撓度，但實際大小仍需指定載重和剛度。",
+    "explanation": "位移與轉角對應不同的約束及反力。若端點可自由轉動，支承不能透過該轉角自由度提供端彎矩；限制轉角時則可透過支承端矩維持邊界條件。這個差別會影響內力與撓度，但實際大小仍需指定載重和剛度。",
+    "optionExplanations": [
+      "位移受限恰可能伴隨法向反力。",
+      "增加轉角約束可改變內力分布。",
+      "相同載重不表示不同支承的撓度相同。",
+      "正確：禁止端轉動即可由支承提供端矩。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2790",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2790,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "課堂模型用頂部鉛直滑動、側向限制示意非載重隔間，牆前後的壓差由原來的正向變成等量反向。若法向支承模型為線性且可雙向，法向反力如何變化？",
+    "options": [
+      "大小相同、方向相反",
+      "大小與方向均不變",
+      "大小必加倍",
+      "大小必歸零"
+    ],
+    "answer": 0,
+    "solution": "在線性且雙向的模型中，乘在載重上的負號會跟著傳到對應反力，大小不變而方向相反。鉛直滑動與這個側向反力不是同一自由度，不能用頂部可以鉛直滑動來推斷它無法抵抗反向的側向作用。",
+    "explanation": "在線性且雙向的模型中，乘在載重上的負號會跟著傳到對應反力，大小不變而方向相反。鉛直滑動與這個側向反力不是同一自由度，不能用頂部可以鉛直滑動來推斷它無法抵抗反向的側向作用。",
+    "optionExplanations": [
+      "正確：線性反應與作用成正比且允許反向。",
+      "載重反號時反力不會仍維持同向。",
+      "只反轉沒有增加載重絕對量。",
+      "受力歷程改變正負，不代表新作用為零。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2791",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2791,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "兩個隔間頂部感測器同步記錄，時刻甲的頂槽及柱端讀值為 +8、+1 mm，時刻乙為 +3、−6 mm。用同步數對求，較大的正向相對位移是多少？",
+    "options": [
+      "7 mm",
+      "8 mm",
+      "9 mm",
+      "14 mm"
+    ],
+    "answer": 2,
+    "solution": "題目在比較各個時刻真實同時出現的相對位移。先逐筆配對做差，時刻甲為七毫米，時刻乙為九毫米。各儀器的極值不見得發生於同一時間，跨時刻挑兩個最有利的端點相減並不是實測的最大相對位移。",
+    "explanation": "題目在比較各個時刻真實同時出現的相對位移。先逐筆配對做差，時刻甲為七毫米，時刻乙為九毫米。各儀器的極值不見得發生於同一時間，跨時刻挑兩個最有利的端點相減並不是實測的最大相對位移。",
+    "optionExplanations": [
+      "只看了時刻甲。",
+      "拿一個儀器的最高絕對讀數代替同步差值。",
+      "正確：兩個同步差值七和九，取九。",
+      "取甲的頂槽與乙的柱端，兩者不同步。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2792",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2792,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "同一假想隔間接受兩次準靜態法向測試，變位 2 mm 時反力為 3 kN、變位 6 mm 時反力為 5 kN；測試未建立全程呈線性。兩點之間的平均增量剛度為何？",
+    "options": [
+      "0.83 kN/mm",
+      "1.50 kN/mm",
+      "2.00 kN/mm",
+      "0.50 kN/mm"
+    ],
+    "answer": 3,
+    "solution": "平均增量剛度看的是力與位移兩個變化量之比，亦即把兩次量測點連成線的斜率。題目沒有假設曲線通過原點，也不問任一點的瞬時切線；使用單次讀值除位移會得到不同種類的量，不能直接取代指定的剛度。",
+    "explanation": "平均增量剛度看的是力與位移兩個變化量之比，亦即把兩次量測點連成線的斜率。題目沒有假設曲線通過原點，也不問任一點的瞬時切線；使用單次讀值除位移會得到不同種類的量，不能直接取代指定的剛度。",
+    "optionExplanations": [
+      "是第二點反力除變位的約數。",
+      "是第一點反力除變位的商。",
+      "把增量斜率的分子及分母互換。",
+      "正確：反力差二除以變位差四。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2793",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2793,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "一份試驗報告只說「施加水平位移 12 mm」，沒有畫隔間方向、哪個構件移動及固定端。為分辨量測是沿牆長滑移還是出平面運動，首要缺少什麼？",
+    "options": [
+      "隔間局部方向及位移兩端的參考定義",
+      "測試日期與房間編號",
+      "將所有讀值改用更大的單位",
+      "一張只標牆高、不標平面方向的立面"
+    ],
+    "answer": 0,
+    "solution": "同為水平位移，沿牆長和出平面是正交的兩種動作。要判斷讀值代表哪一類，至少要知道量測向量相對牆面的方向，以及位移是何物對何物。單位、牆高及紀錄標題都不會補出這組關鍵的空間關係。",
+    "explanation": "同為水平位移，沿牆長和出平面是正交的兩種動作。要判斷讀值代表哪一類，至少要知道量測向量相對牆面的方向，以及位移是何物對何物。單位、牆高及紀錄標題都不會補出這組關鍵的空間關係。",
+    "optionExplanations": [
+      "正確：能把位移對到局部軸與一對測點。",
+      "便於追查，但沒有定義位移方向。",
+      "改單位只改數值表示。",
+      "牆高並不能指出水平向量與牆面的關係。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2794",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2794,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非載重隔間｜頂槽導向與相對變位",
+    "question": "假想兩段隔間的切向運動由兩張不同圖標記：圖一向東是正，圖二由於示意視角反向，明定向西是正。若實驗均觀察到物體實際向東移 4 mm，圖二相對圖一應如何記數？",
+    "options": [
+      "求兩圖合位移，應記 8 mm",
+      "同一運動，圖一 +4、圖二 −4 mm",
+      "不同運動，因兩者記數符號相反",
+      "同一運動，兩圖都必記 +4 mm"
+    ],
+    "answer": 1,
+    "solution": "正負號不是動作本身，而是某張圖用來描述動作的坐標約定。觀察到的方向與距離沒有改變；視圖使用的正軸相反時，有號分量就恰好互為相反數。合併資料前要先把所有觀測換到共同坐標，不能直接相加。",
+    "explanation": "正負號不是動作本身，而是某張圖用來描述動作的坐標約定。觀察到的方向與距離沒有改變；視圖使用的正軸相反時，有號分量就恰好互為相反數。合併資料前要先把所有觀測換到共同坐標，不能直接相加。",
+    "optionExplanations": [
+      "兩圖是同一運動的描述，不是兩個獨立位移。",
+      "正確：按兩張圖各自明定的正向給符號。",
+      "相反符號可能只是坐標正向相反。",
+      "第二張圖實際運動與其正向相反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74 §6.3.2.2 輕質室內隔間（原編訂機構 ATC 官方資源）",
+        "url": "https://femae74.atcouncil.org/docman/abbreviated/section-6-3/22-15-femae-74-chapter6-3-2-2/file"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
