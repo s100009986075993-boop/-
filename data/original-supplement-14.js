@@ -7463,5 +7463,3709 @@ if (typeof originalBank !== "undefined" && originalBank.length === 12841) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3628",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3628,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 六角天花模組與接口",
+    "question": "SoundStar 模組送樣，外觀六角格正確，材料表卻把斜面與內部骨架都寫成同種毛氈。應改為何者？",
+    "options": [
+      "PET 斜面、鋼骨架",
+      "整件無骨架的 PET 成形",
+      "PET 斜面及全木骨架",
+      "金屬斜面及 PET 骨架"
+    ],
+    "answer": 0,
+    "solution": "原廠把成形斜面材與後方骨架分別說明。斜面是指定的聚酯纖維材料，內部另有金屬骨架；兩者不能因組成同一模組就寫成同質材料。逐項核對送審有助釐清外觀與組立構造。",
+    "explanation": "原廠把成形斜面材與後方骨架分別說明。斜面是指定的聚酯纖維材料，內部另有金屬骨架；兩者不能因組成同一模組就寫成同質材料。逐項核對送審有助釐清外觀與組立構造。",
+    "optionExplanations": [
+      "正確：正確區分兩層構造",
+      "忽略產品的骨架",
+      "骨架並非木製",
+      "兩者材質對調"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Arktura｜SoundStar Ceiling Clouds 模組與相容資料",
+        "url": "https://arktura.com/wp-content/uploads/2024/06/Arktura-SoundStar-Product-Brochure.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3629",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3629,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 六角天花模組與接口",
+    "question": "同一組 SoundStar 六角模組，核定立面要有兩種深度。原廠提供哪組標稱尺寸作選擇？",
+    "options": [
+      "12 與 18 吋",
+      "12 與 24 吋",
+      "24 與 30 吋",
+      "18 與 24 吋"
+    ],
+    "answer": 1,
+    "solution": "原廠手冊列出兩種標稱深度，可按核定設計混用以形成底面高低層次。兩種深度應在平面編碼及剖面上辨認，而不是把施工圖上的任意尺寸視為有標準品。位置與標高仍要對照詳圖。",
+    "explanation": "原廠手冊列出兩種標稱深度，可按核定設計混用以形成底面高低層次。兩種深度應在平面編碼及剖面上辨認，而不是把施工圖上的任意尺寸視為有標準品。位置與標高仍要對照詳圖。",
+    "optionExplanations": [
+      "十八吋未列",
+      "正確：都是原廠兩個標稱值",
+      "三十吋未列",
+      "漏列十二吋且加入十八吋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Arktura｜SoundStar Ceiling Clouds 模組與相容資料",
+        "url": "https://arktura.com/wp-content/uploads/2024/06/Arktura-SoundStar-Product-Brochure.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3630",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3630,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 六角天花模組與接口",
+    "question": "五個 SoundStar 標準模組分開吊掛且不共用吊點，每個模組平面列三處吊點。料表已有 13 個位置，應補標幾個？",
+    "options": [
+      "3 處",
+      "2 處",
+      "5 處",
+      "15 處"
+    ],
+    "answer": 1,
+    "solution": "按原廠的模組平面，每件標有三處吊點。題設五件均分開布置且沒有共用，因此合計十五處；表中只列十三處，還缺兩處。這只是圖面位置的數量核對，不是固定基材或承載能力的設計。",
+    "explanation": "按原廠的模組平面，每件標有三處吊點。題設五件均分開布置且沒有共用，因此合計十五處；表中只列十三處，還缺兩處。這只是圖面位置的數量核對，不是固定基材或承載能力的設計。",
+    "optionExplanations": [
+      "誤把單件點數當短缺",
+      "正確：十五減十三正確",
+      "誤把模組數當短缺",
+      "十五是總數不是缺數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Arktura｜SoundStar Ceiling Clouds 模組與相容資料",
+        "url": "https://arktura.com/wp-content/uploads/2024/06/Arktura-SoundStar-Product-Brochure.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3631",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3631,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 六角天花模組與接口",
+    "question": "SoundStar 一塊六角件要獨立安裝成天花島，審圖者說原廠要求六角件一定須拼成滿版矩形。怎樣回覆？",
+    "options": [
+      "只可組群且限矩形外框",
+      "可單件成島，也可組群",
+      "僅用直角件才能單件安裝",
+      "單件只能靠旁件取得位置"
+    ],
+    "answer": 1,
+    "solution": "原廠的六角模組可排成不規則組群，也可個別懸吊。因此房間不是矩形或設計只需一片，不是排除這種產品的理由。若採單件配置仍須按該件的定位及實際批准詳圖查驗，不能視作免檢。",
+    "explanation": "原廠的六角模組可排成不規則組群，也可個別懸吊。因此房間不是矩形或設計只需一片，不是排除這種產品的理由。若採單件配置仍須按該件的定位及實際批准詳圖查驗，不能視作免檢。",
+    "optionExplanations": [
+      "錯把矩形當必要形式",
+      "正確：符合兩種配置可能性",
+      "原廠允許單件六角",
+      "不需以旁件成立單件形式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Arktura｜SoundStar Ceiling Clouds 模組與相容資料",
+        "url": "https://arktura.com/wp-content/uploads/2024/06/Arktura-SoundStar-Product-Brochure.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3632",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3632,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 六角天花模組與接口",
+    "question": "SoundStar 的施工圖把「模組互接配件」和「調節底部索夾」標成同一項。如何核對其功能？",
+    "options": [
+      "互接件連模組；索夾作吊接",
+      "互接件作表面裝飾，索夾連相鄰模組",
+      "兩配件皆只用於模組疊放",
+      "兩配件皆為面材防護零件"
+    ],
+    "answer": 0,
+    "solution": "原廠附件圖將模組互接件畫於相鄰模組之間，底部調節索夾則屬垂直懸吊界面。兩者都在同一系統中，但不能相互替代。材料表應分項記錄位置、用途與型式，才可逐點查核。",
+    "explanation": "原廠附件圖將模組互接件畫於相鄰模組之間，底部調節索夾則屬垂直懸吊界面。兩者都在同一系統中，但不能相互替代。材料表應分項記錄位置、用途與型式，才可逐點查核。",
+    "optionExplanations": [
+      "正確：兩個作用各自正確",
+      "將配件位置功能錯置",
+      "忽略安裝時的不同界面",
+      "不是成品面防護件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Arktura｜SoundStar Ceiling Clouds 模組與相容資料",
+        "url": "https://arktura.com/wp-content/uploads/2024/06/Arktura-SoundStar-Product-Brochure.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3633",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3633,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 六角天花模組與接口",
+    "question": "SoundStar 與 SoftShapes Hex 36 並置，施工圖把每個交界都標成同一縫寬，未定產品邊界。原廠手冊提醒什麼？",
+    "options": [
+      "混用時一律無縫貼接",
+      "以色票種類推算接縫寬度",
+      "縫寬按各產品邊界核對",
+      "直接把吊索直徑當接縫寬度"
+    ],
+    "answer": 2,
+    "solution": "手冊列出兩系列可結合，但也提醒交界間距依各產品所示邊界而變。相容不代表所有外殼尺寸或間距都一樣。混搭時應按兩側實際邊界及批准的排版逐處確認，不宜沿用單品均縫假設。",
+    "explanation": "手冊列出兩系列可結合，但也提醒交界間距依各產品所示邊界而變。相容不代表所有外殼尺寸或間距都一樣。混搭時應按兩側實際邊界及批准的排版逐處確認，不宜沿用單品均縫假設。",
+    "optionExplanations": [
+      "原廠未保證全無縫",
+      "顏色不定幾何邊界",
+      "正確：符合相容但縫寬會變的說明",
+      "吊索直徑不是平面縫寬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Arktura｜SoundStar Ceiling Clouds 模組與相容資料",
+        "url": "https://arktura.com/wp-content/uploads/2024/06/Arktura-SoundStar-Product-Brochure.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3634",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3634,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 六角天花模組與接口",
+    "question": "配置表要接合 SoundStar 與 SoftGrid Flux。沿用 Orbit 組合的審查記錄，寫「不需要確認修整」。原廠組合說明如何處理？",
+    "options": [
+      "另驗 Flux 的現地修整",
+      "Flux 永久不能和 SoundStar 併用",
+      "只要同色就不需看接合處",
+      "Flux 必須一律整件改為 Orbit"
+    ],
+    "answer": 0,
+    "solution": "原廠相容表有列出 Flux，但在該款旁加了需於現場修整的註記。這不是宣告完全不相容，也不代表其他系列的作法可直接照搬。應在組合送審時查清楚修整範圍與對應交界，並核對原廠專用資料。",
+    "explanation": "原廠相容表有列出 Flux，但在該款旁加了需於現場修整的註記。這不是宣告完全不相容，也不代表其他系列的作法可直接照搬。應在組合送審時查清楚修整範圍與對應交界，並核對原廠專用資料。",
+    "optionExplanations": [
+      "正確：保留原廠相容表註記",
+      "把有條件誤作禁止",
+      "顏色與接合細部不同",
+      "兩款並非必須替換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Arktura｜SoundStar Ceiling Clouds 模組與相容資料",
+        "url": "https://arktura.com/wp-content/uploads/2024/06/Arktura-SoundStar-Product-Brochure.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3635",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3635,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 六角天花模組與接口",
+    "question": "SoundStar 淺色面材背後有既定間接光。無背光的手持色片看似遮光，現場想據此承諾板面完全不會透光。何者合理？",
+    "options": [
+      "以實際背光條件做樣板",
+      "只換面材色號便可承諾",
+      "以較厚的金屬骨架保證",
+      "色片遮光即等同現場不透"
+    ],
+    "answer": 0,
+    "solution": "原廠指出非織造面材不同厚度與顏色皆可能透光，淺色或薄材背後有光時更明顯。無背光色片不能代表完成環境，應在預定背光與觀察條件下做樣板，並避免作超出原廠說明的遮光保證。",
+    "explanation": "原廠指出非織造面材不同厚度與顏色皆可能透光，淺色或薄材背後有光時更明顯。無背光色片不能代表完成環境，應在預定背光與觀察條件下做樣板，並避免作超出原廠說明的遮光保證。",
+    "optionExplanations": [
+      "正確：以實際使用條件驗證",
+      "換色不是遮光保證",
+      "骨架厚不等於面材不透",
+      "無背光不代表有背光"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Arktura｜SoundStar Ceiling Clouds 模組與相容資料",
+        "url": "https://arktura.com/wp-content/uploads/2024/06/Arktura-SoundStar-Product-Brochure.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3636",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3636,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 六角天花模組與接口",
+    "question": "SoundStar 木紋飾面是既定選樣。驗收要求相鄰板的每條印刷木紋必須跨縫對齊；該批無另約客製對花。依原廠資料怎麼審？",
+    "options": [
+      "不論樣本，凡色差均可接受",
+      "用任意深色漆覆蓋圖紋差異",
+      "依樣本驗，不預設對紋",
+      "要求全部木紋跨縫連續"
+    ],
+    "answer": 2,
+    "solution": "原廠木紋說明指出，色與紋可能有差異，木紋也不保證跨板連續。沒有另約對花時，應用原核定材色與樣本查驗；不必把原廠已預告的紋路錯開視為缺陷，也不能推論任何色差都合格。",
+    "explanation": "原廠木紋說明指出，色與紋可能有差異，木紋也不保證跨板連續。沒有另約對花時，應用原核定材色與樣本查驗；不必把原廠已預告的紋路錯開視為缺陷，也不能推論任何色差都合格。",
+    "optionExplanations": [
+      "無條件接受也不對",
+      "擅改設計飾面",
+      "正確：以正確基準判定經常性變化",
+      "超出原廠對紋保證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Arktura｜SoundStar Ceiling Clouds 模組與相容資料",
+        "url": "https://arktura.com/wp-content/uploads/2024/06/Arktura-SoundStar-Product-Brochure.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3637",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3637,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 六角天花模組與接口",
+    "question": "既有金屬骨架與 PET 斜面分開送樣，現場要兩者接近同色。依 SoundStar 原廠說明，下一步？",
+    "options": [
+      "把不鏽鋼索當成斜面噴塗樣",
+      "分項送樣查配色",
+      "直接以配件原色取代核定配色",
+      "只拿 PET 色號當鋼架驗收證明"
+    ],
+    "answer": 1,
+    "solution": "原廠說明鋼骨架可和指定斜面材料配色。這不表示兩種基材天然相同，表面應分項確認並比對擺放關係。單一纖維色片只能證明一塊面料，不能同時當作金屬骨架完成色澤的紀錄。",
+    "explanation": "原廠說明鋼骨架可和指定斜面材料配色。這不表示兩種基材天然相同，表面應分項確認並比對擺放關係。單一纖維色片只能證明一塊面料，不能同時當作金屬骨架完成色澤的紀錄。",
+    "optionExplanations": [
+      "吊索不是斜面飾面",
+      "正確：分清可配色與分項驗收",
+      "擅以配件本色替代",
+      "一張色票無法涵蓋骨架實物"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Arktura｜SoundStar Ceiling Clouds 模組與相容資料",
+        "url": "https://arktura.com/wp-content/uploads/2024/06/Arktura-SoundStar-Product-Brochure.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3638",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3638,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 六角天花模組與接口",
+    "question": "同一條剖面基準上，間隔的兩塊 SoundStar 模組上界在同標高。只以 12 與 24 吋標稱深度估算，深款底面比淺款低多少？",
+    "options": [
+      "36 吋",
+      "24 吋",
+      "6 吋",
+      "12 吋"
+    ],
+    "answer": 3,
+    "solution": "在兩個上界相同的假設下，底面相對標高差等於兩種模組深度相減。二十四吋減十二吋為十二吋；不是把深款本身深度當差值。原廠圖標為標稱尺寸，成果仍應依座標及實物覆測。",
+    "explanation": "在兩個上界相同的假設下，底面相對標高差等於兩種模組深度相減。二十四吋減十二吋為十二吋；不是把深款本身深度當差值。原廠圖標為標稱尺寸，成果仍應依座標及實物覆測。",
+    "optionExplanations": [
+      "把兩件深度相加",
+      "把整件深度當差值",
+      "是差值的一半",
+      "正確：同上界的差值正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Arktura｜SoundStar Ceiling Clouds 模組與相容資料",
+        "url": "https://arktura.com/wp-content/uploads/2024/06/Arktura-SoundStar-Product-Brochure.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3639",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3639,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 六角天花模組與接口",
+    "question": "樣板圖已記立面深度，也有兩種 SoundStar 平面方向。審查交界時，哪一圖值應用來核對與其他天花元件的平面干涉？",
+    "options": [
+      "只用單根吊索長度",
+      "只用六角格紋的配色",
+      "只用模組標稱深度",
+      "該方向的實際模組邊界"
+    ],
+    "answer": 3,
+    "solution": "原廠平面和剖面圖分開表達模組邊界、吊點及深度。遇到平面干涉，應先查實際方向的平面外廓與對方實際占位，而不是把垂直深度換成平面長度。此作法也能避免用吊點位置代表整件。",
+    "explanation": "原廠平面和剖面圖分開表達模組邊界、吊點及深度。遇到平面干涉，應先查實際方向的平面外廓與對方實際占位，而不是把垂直深度換成平面長度。此作法也能避免用吊點位置代表整件。",
+    "optionExplanations": [
+      "吊索長不能表示側向占位",
+      "色澤不影響干涉判定",
+      "垂直值不能當平面外廓",
+      "正確：採正確的平面幾何資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Arktura｜SoundStar Ceiling Clouds 模組與相容資料",
+        "url": "https://arktura.com/wp-content/uploads/2024/06/Arktura-SoundStar-Product-Brochure.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3640",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3640,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 六角格構修整",
+    "question": "Arktura 要將 Deca、Orbit、Flux 配在同一 SoftGrid 六角天花圖。哪項原廠特徵支持先作混合配置提案？",
+    "options": [
+      "三款供料編碼完全相同",
+      "各款每條內肋形狀完全一致",
+      "三款面材都使用相同顏色",
+      "外廓與接點有共通性"
+    ],
+    "answer": 3,
+    "solution": "原廠指出這些六角模組按共通外廓和接點設計，可在布置時相互搭配；不同圖樣仍可各有不同內部輪廓。先用共通接合條件形成配置，並分別用正確型號核對，不能把它們當成一個料號或相同圖案。",
+    "explanation": "原廠指出這些六角模組按共通外廓和接點設計，可在布置時相互搭配；不同圖樣仍可各有不同內部輪廓。先用共通接合條件形成配置，並分別用正確型號核對，不能把它們當成一個料號或相同圖案。",
+    "optionExplanations": [
+      "共通接口不等於同料號",
+      "外廓共通不表示內肋相同",
+      "顏色不是配合條件",
+      "正確：抓到原廠共通接合基礎"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Arktura｜SoftGrid 六角模組外廓及接點",
+        "url": "https://arktura.com/introducing-hexagonal-modules-to-our-softgrid-acoustical-baffle-family/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3641",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3641,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 六角格構修整",
+    "question": "SoftGrid Orbit 的弧牆邊試排出現干涉，核定設計允許提出局部調整。哪項做法對應原廠所述可調式掛件特性？",
+    "options": [
+      "只縮印平面圖而維持原點位",
+      "把每件都改成同一修整輪廓",
+      "複核改後邊界與吊件",
+      "先截去受干涉區內的所有吊件"
+    ],
+    "answer": 2,
+    "solution": "原廠把可調掛件與局部現地適配列為 Orbit 的特徵。遇弧牆干涉時，應把改後外緣與相應吊件位置一起查證，再按產品專用圖確認；可調並不是授權任意移除吊件，也不是把各位置的干涉視為相同。",
+    "explanation": "原廠把可調掛件與局部現地適配列為 Orbit 的特徵。遇弧牆干涉時，應把改後外緣與相應吊件位置一起查證，再按產品專用圖確認；可調並不是授權任意移除吊件，也不是把各位置的干涉視為相同。",
+    "optionExplanations": [
+      "縮印不改實物干涉",
+      "各點邊界未必相同",
+      "正確：對應實際干涉與掛件位置",
+      "任意移除吊件不是可調特性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Arktura｜SoftGrid Orbit 技術產品頁",
+        "url": "https://arktura.com/product/softgrid-orbit/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3642",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3642,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 垂片進場與配置",
+    "question": "Autex Frontier 外箱都印相同顏色名稱，只有製造批號分成兩批。依安裝說明，排版前最值得處理什麼？",
+    "options": [
+      "先查批次，暫不混裝",
+      "只核對色名，直接交錯混裝",
+      "按外箱尺寸決定可視面",
+      "把所有批號從工單移除"
+    ],
+    "answer": 0,
+    "solution": "原廠提醒不同製造批之間可能出現顏色差異，建議一批供料並在施工前查核。即使外箱印同一色名，不能確保批次一致。若已到兩批，應先辨識並回報，確認批准的配置再組裝。",
+    "explanation": "原廠提醒不同製造批之間可能出現顏色差異，建議一批供料並在施工前查核。即使外箱印同一色名，不能確保批次一致。若已到兩批，應先辨識並回報，確認批准的配置再組裝。",
+    "optionExplanations": [
+      "正確：保留批次可追溯性",
+      "色名相同不代表同批",
+      "箱子大小不能區別批差",
+      "移除資訊不改善面色"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autex｜Frontier Installation Instructions R2.2 US",
+        "url": "https://cdn.mediavalet.com/aunsw/autex/KHFn6UVvk0iAOgn2nOeFuQ/hXavAUhVFUa7aHL47hVqfg/Original/USA%20AA%20x%20MM%20Frontier%20Installation%20Instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3643",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3643,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 垂片進場與配置",
+    "question": "Frontier 薄垂片臨時靠在牆邊立放，片緣承受整疊重量。依原廠，待裝材料應放在哪類表面？",
+    "options": [
+      "帶積水但已覆膜的平台",
+      "未清理且起伏的工地面",
+      "平整、乾燥清潔的平台",
+      "側放並倚靠既有牆面"
+    ],
+    "answer": 2,
+    "solution": "原廠要求運輸與存放時把垂片置於平整、乾燥且乾淨的面，不宜長時間以側邊受力槽疊。若側面或邊緣受壓，可能留下折痕或變形，不能等吊起後再以位置調整當作材料外觀修復。",
+    "explanation": "原廠要求運輸與存放時把垂片置於平整、乾燥且乾淨的面，不宜長時間以側邊受力槽疊。若側面或邊緣受壓，可能留下折痕或變形，不能等吊起後再以位置調整當作材料外觀修復。",
+    "optionExplanations": [
+      "仍未提供乾燥環境",
+      "表面不乾淨平整",
+      "正確：三項存放條件相符",
+      "可能使片緣受壓"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autex｜Frontier Installation Instructions R2.2 US",
+        "url": "https://cdn.mediavalet.com/aunsw/autex/KHFn6UVvk0iAOgn2nOeFuQ/hXavAUhVFUa7aHL47hVqfg/Original/USA%20AA%20x%20MM%20Frontier%20Installation%20Instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3644",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3644,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 垂片進場與配置",
+    "question": "Frontier 垂片到場，標籤與採購相符但一片已壓出明顯永久折痕。原廠安裝說明對進場處理怎麼說？",
+    "options": [
+      "折痕面轉向內即視為未受傷",
+      "型號正確即可裝在次要區",
+      "以開工後的遠照代替進場檢查",
+      "記錄受損，不安裝"
+    ],
+    "answer": 3,
+    "solution": "原廠要求施工前確認材料既符合訂單也沒有損傷，並對明顯受損件在貨運資料註記、先回報而不要繼續裝設。標籤對得上只說明商品識別，不能替代片材品質。外觀不良也不應靠調換位置藏住。",
+    "explanation": "原廠要求施工前確認材料既符合訂單也沒有損傷，並對明顯受損件在貨運資料註記、先回報而不要繼續裝設。標籤對得上只說明商品識別，不能替代片材品質。外觀不良也不應靠調換位置藏住。",
+    "optionExplanations": [
+      "翻面不能消除材料缺陷",
+      "低視察區不代表合格",
+      "開工後無法留到貨狀態",
+      "正確：區分點料與完好條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autex｜Frontier Installation Instructions R2.2 US",
+        "url": "https://cdn.mediavalet.com/aunsw/autex/KHFn6UVvk0iAOgn2nOeFuQ/hXavAUhVFUa7aHL47hVqfg/Original/USA%20AA%20x%20MM%20Frontier%20Installation%20Instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3645",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3645,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 垂片進場與配置",
+    "question": "工地牆面已刷完但上層外殼尚未防水，內部另一區濕作也未完成。Frontier 供料已齊，哪項開工判斷符合手冊？",
+    "options": [
+      "先組完垂片再核對場地",
+      "先查整體防水與乾燥",
+      "以尚未拆除的包裝作防水",
+      "只因該面牆批土乾就可裝"
+    ],
+    "answer": 1,
+    "solution": "原廠開工條件包括建築圍護完成、能防水、現場乾燥且濕工序均已完成，也要求作業區清潔。牆上一處已乾不能推論整體滿足，等候時應就場地和材料分別留紀錄，不以有貨即可開始。",
+    "explanation": "原廠開工條件包括建築圍護完成、能防水、現場乾燥且濕工序均已完成，也要求作業區清潔。牆上一處已乾不能推論整體滿足，等候時應就場地和材料分別留紀錄，不以有貨即可開始。",
+    "optionExplanations": [
+      "把原廠順序倒置",
+      "正確：核對缺少的場地條件",
+      "供料包裝不是建築防水",
+      "單點不能代表整體"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autex｜Frontier Installation Instructions R2.2 US",
+        "url": "https://cdn.mediavalet.com/aunsw/autex/KHFn6UVvk0iAOgn2nOeFuQ/hXavAUhVFUa7aHL47hVqfg/Original/USA%20AA%20x%20MM%20Frontier%20Installation%20Instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3646",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3646,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 垂片進場與配置",
+    "question": "設計指定 Autex Frontier Axis，承包商提送另一款平行排列的垂片；兩者都有相似顏色。只核對格狀設計特徵，應查什麼？",
+    "options": [
+      "是否搭配開放式金屬板",
+      "是否採 Axis 的交錯格構",
+      "是否具有任意角度折痕",
+      "是否每片同向平行排列"
+    ],
+    "answer": 1,
+    "solution": "原廠把 Axis 描述成垂片相交的格狀樣式，而非只有朝一個方向的平行片。設計外觀要核對的是走向與相交關係；相同面材色並不能取代形態要求。製造圖須把網格與周邊收法都標清楚。",
+    "explanation": "原廠把 Axis 描述成垂片相交的格狀樣式，而非只有朝一個方向的平行片。設計外觀要核對的是走向與相交關係；相同面材色並不能取代形態要求。製造圖須把網格與周邊收法都標清楚。",
+    "optionExplanations": [
+      "不能用不同材料系統代替",
+      "正確：對應原廠形態",
+      "隨機折痕不是原廠格形",
+      "平行不符合交錯核定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autex｜Frontier Axis 標稱規格",
+        "url": "https://www.autexacoustics.com/product/frontier-axis/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3647",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3647,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 垂片進場與配置",
+    "question": "Frontier Axis 標稱中心距 12 吋。乾樣板橫向有五條連續中心線，互相等距；由第一中心到第五中心的距離應是多少？",
+    "options": [
+      "48 吋",
+      "36 吋",
+      "60 吋",
+      "54 吋"
+    ],
+    "answer": 0,
+    "solution": "中心線的條數和相鄰區間數不是同一數。五條連續線形成四個中心距，在每距十二吋的假設下為四十八吋。題目只問兩端中心線，並未加入垂片厚度，也未添加格構外邊緣的收口或餘量。",
+    "explanation": "中心線的條數和相鄰區間數不是同一數。五條連續線形成四個中心距，在每距十二吋的假設下為四十八吋。題目只問兩端中心線，並未加入垂片厚度，也未添加格構外邊緣的收口或餘量。",
+    "optionExplanations": [
+      "正確：四個間距的結果",
+      "只算了三個間距",
+      "把五線當五區間",
+      "額外加半個間距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autex｜Frontier Axis 標稱規格",
+        "url": "https://www.autexacoustics.com/product/frontier-axis/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3648",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3648,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 垂片進場與配置",
+    "question": "Axis 下單表寫「108 吋」但未標是垂片長度還是排列中心距。依原廠產品頁，正確欄位為何？",
+    "options": [
+      "兩欄一律寫 12 吋",
+      "12 吋長，108 吋中心距",
+      "兩欄一律寫 108 吋",
+      "108 吋長，12 吋中心距"
+    ],
+    "answer": 3,
+    "solution": "原廠把單支標稱長度和排列的中心距分開列示。長度是沿垂片本身的端到端尺度，中心距描述相鄰成排件的間隔。只看同一英吋單位而把資料上下互換，會讓採購尺寸與製造圖走向均無法核對。",
+    "explanation": "原廠把單支標稱長度和排列的中心距分開列示。長度是沿垂片本身的端到端尺度，中心距描述相鄰成排件的間隔。只看同一英吋單位而把資料上下互換，會讓採購尺寸與製造圖走向均無法核對。",
+    "optionExplanations": [
+      "垂片長度填錯",
+      "長度與中心距對調",
+      "中心距填錯",
+      "正確：兩欄正確區別"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autex｜Frontier Axis 標稱規格",
+        "url": "https://www.autexacoustics.com/product/frontier-axis/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3649",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3649,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 垂片進場與配置",
+    "question": "同為 Frontier Axis，送審樣本由 ½ 吋厚改為 1 吋厚，承包商只更改板材欄、沿用原擠型不複核。怎麼審？",
+    "options": [
+      "將中心距當垂片厚度",
+      "兩厚度共用擠型不必查",
+      "以擠型色澤代替厚度核對",
+      "按所選厚度確認相應擠型"
+    ],
+    "answer": 3,
+    "solution": "原廠產品頁分列兩種垂片厚度，安裝指南又依厚度標示 Frontier 擠型。當板厚變動時，先按核定品項與指南確認接件相容，不宜認為兩種軌件必定一樣。相容尚需按所選安裝方式與零件表核對。",
+    "explanation": "原廠產品頁分列兩種垂片厚度，安裝指南又依厚度標示 Frontier 擠型。當板厚變動時，先按核定品項與指南確認接件相容，不宜認為兩種軌件必定一樣。相容尚需按所選安裝方式與零件表核對。",
+    "optionExplanations": [
+      "兩項尺寸意義不同",
+      "手冊標出不同的類別",
+      "色彩無法判斷槽配合",
+      "正確：對應厚度與介面選型"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autex｜Frontier Axis 標稱規格",
+        "url": "https://www.autexacoustics.com/product/frontier-axis/"
+      },
+      {
+        "title": "Autex｜Frontier Installation Instructions R2.2 US",
+        "url": "https://cdn.mediavalet.com/aunsw/autex/KHFn6UVvk0iAOgn2nOeFuQ/hXavAUhVFUa7aHL47hVqfg/Original/USA%20AA%20x%20MM%20Frontier%20Installation%20Instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3650",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3650,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 垂片順序與安裝",
+    "question": "Frontier Drape 供料逐片撒開後失去排列，圖上要求仍按原廠原序連接各片。安裝前哪一線索最直接？",
+    "options": [
+      "等槽型件蓋住缺口後再判",
+      "以每片的包裝顏色隨機排",
+      "按上緣缺口定序",
+      "用背面深淺取代順序對照"
+    ],
+    "answer": 2,
+    "solution": "手冊說明 Drape 的垂片在一包內各不相同，缺口指示正確序列與方向；裝入槽件後缺口會被覆蓋。故施工前應按上緣缺口及原廠圖對照排列，以免圖案已組立才發現片序不符合。",
+    "explanation": "手冊說明 Drape 的垂片在一包內各不相同，缺口指示正確序列與方向；裝入槽件後缺口會被覆蓋。故施工前應按上緣缺口及原廠圖對照排列，以免圖案已組立才發現片序不符合。",
+    "optionExplanations": [
+      "覆蓋後更難辨認",
+      "顏色不能當片序",
+      "正確：善用尚可看見的原廠標記",
+      "深淺不是原廠提示"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autex｜Frontier Installation Instructions R2.2 US",
+        "url": "https://cdn.mediavalet.com/aunsw/autex/KHFn6UVvk0iAOgn2nOeFuQ/hXavAUhVFUa7aHL47hVqfg/Original/USA%20AA%20x%20MM%20Frontier%20Installation%20Instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3651",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3651,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 垂片順序與安裝",
+    "question": "Frontier Glide 整包乾排，發現上下方位一致，卻把應有的階段按重複單元錯序。依手冊，哪種排列資訊最值得查？",
+    "options": [
+      "整包垂片都無重複且任意排",
+      "一包重複一次，缺口交錯",
+      "前半與後半都朝相同缺口點",
+      "全片缺口必須在中點反向"
+    ],
+    "answer": 1,
+    "solution": "原廠把 Glide 和相似系列的放樣規則分開，Glide 一包內圖樣重複一次，缺口依圖交錯，正確放置後仰視才見預定連續效果。只查整包都朝同一方位不夠，仍要按這一系列的重複與缺口序列核對。",
+    "explanation": "原廠把 Glide 和相似系列的放樣規則分開，Glide 一包內圖樣重複一次，缺口依圖交錯，正確放置後仰視才見預定連續效果。只查整包都朝同一方位不夠，仍要按這一系列的重複與缺口序列核對。",
+    "optionExplanations": [
+      "忽略程式化重複",
+      "正確：兩項均符合 Glide 指引",
+      "不等於依圖交錯",
+      "把 Ripple 的規則混入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autex｜Frontier Installation Instructions R2.2 US",
+        "url": "https://cdn.mediavalet.com/aunsw/autex/KHFn6UVvk0iAOgn2nOeFuQ/hXavAUhVFUa7aHL47hVqfg/Original/USA%20AA%20x%20MM%20Frontier%20Installation%20Instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3652",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3652,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 垂片順序與安裝",
+    "question": "Frontier Ripple 的試排圖標出前半方向，後半照抄而未翻轉任何缺口。依原廠樣式規則，應怎麼做？",
+    "options": [
+      "把所有缺口的方向保持固定",
+      "只在每兩包之間隨機反向",
+      "依對稱圖，在過半處反向",
+      "改用同色即可免查序列"
+    ],
+    "answer": 2,
+    "solution": "原廠把 Ripple 說明為對稱圖樣，缺口方向在半程反轉。後半直接把前半方向照抄不一定形成題設核定對稱。應辨識各半的方向和到達中段的位置，再核對其仰視連續效果，勿以其他產品的交錯規則替用。",
+    "explanation": "原廠把 Ripple 說明為對稱圖樣，缺口方向在半程反轉。後半直接把前半方向照抄不一定形成題設核定對稱。應辨識各半的方向和到達中段的位置，再核對其仰視連續效果，勿以其他產品的交錯規則替用。",
+    "optionExplanations": [
+      "沒有照圖反向",
+      "任意反向不形成半程對稱",
+      "正確：抓對此系列過半反向",
+      "材料色不表示片序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autex｜Frontier Installation Instructions R2.2 US",
+        "url": "https://cdn.mediavalet.com/aunsw/autex/KHFn6UVvk0iAOgn2nOeFuQ/hXavAUhVFUa7aHL47hVqfg/Original/USA%20AA%20x%20MM%20Frontier%20Installation%20Instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3653",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3653,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 垂片順序與安裝",
+    "question": "Autex 手冊某圖案允許為不規則效果將不同包的片序互相鏡射。案場擬把這個提示解讀成逐片不分端頭前後任意翻向。何者符合原廠？",
+    "options": [
+      "包間可鏡射，端向不變",
+      "只能統一同色才允許鏡射",
+      "每片均可不看端頭翻轉",
+      "鏡射後也可無視各包片序"
+    ],
+    "answer": 0,
+    "solution": "手冊在相關圖組提出可於不同包之間做片序鏡射以變化圖樣，但同時提醒垂片端對端的朝向仍要保持。包之間的排列與單件方向是兩個控制項，不能把前一項的可調性外推為後一項沒有要求。",
+    "explanation": "手冊在相關圖組提出可於不同包之間做片序鏡射以變化圖樣，但同時提醒垂片端對端的朝向仍要保持。包之間的排列與單件方向是兩個控制項，不能把前一項的可調性外推為後一項沒有要求。",
+    "optionExplanations": [
+      "正確：同時保留放樣彈性及朝向",
+      "色號不是此提示的前提",
+      "和端到端要求相反",
+      "任意打散並非鏡射"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autex｜Frontier Installation Instructions R2.2 US",
+        "url": "https://cdn.mediavalet.com/aunsw/autex/KHFn6UVvk0iAOgn2nOeFuQ/hXavAUhVFUa7aHL47hVqfg/Original/USA%20AA%20x%20MM%20Frontier%20Installation%20Instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3654",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3654,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 垂片順序與安裝",
+    "question": "Frontier 出圖把型錄的垂片深度和另列的擠型深度相加，以此當成同一垂片總深度。按安裝手冊進料表註記，哪個查法正確？",
+    "options": [
+      "把擠型深度改加到中心距",
+      "一律從標示深度扣除一半",
+      "一律將擠型深度再加一次",
+      "深度已含擠型"
+    ],
+    "answer": 3,
+    "solution": "手冊的垂片深度定義已包括擠型，因此不能在估算相同範圍再加擠型一次。審圖要先分清哪個尺寸已包含配套零件，以及是否另有未包括的懸吊界面，再與實際天花預留空間比較。",
+    "explanation": "手冊的垂片深度定義已包括擠型，因此不能在估算相同範圍再加擠型一次。審圖要先分清哪個尺寸已包含配套零件，以及是否另有未包括的懸吊界面，再與實際天花預留空間比較。",
+    "optionExplanations": [
+      "混入無關的水平間距",
+      "原廠沒這種半深算法",
+      "重複計算深度",
+      "正確：避免兩次計入同一零件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autex｜Frontier Installation Instructions R2.2 US",
+        "url": "https://cdn.mediavalet.com/aunsw/autex/KHFn6UVvk0iAOgn2nOeFuQ/hXavAUhVFUa7aHL47hVqfg/Original/USA%20AA%20x%20MM%20Frontier%20Installation%20Instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3655",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3655,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "PET 毛氈天花模組｜PET 垂片順序與安裝",
+    "question": "Frontier 通用系統有數種原廠安裝路徑，製造圖卻只點垂片和擠型，未確認採指定橫軌懸吊方式要用什麼額外零件。如何處理？",
+    "options": [
+      "預設各路徑均含一切固定件",
+      "以直固天花方式的清單照發",
+      "依懸吊路徑補點料",
+      "只按每組垂片外觀分箱"
+    ],
+    "answer": 2,
+    "solution": "原廠手冊把直接固定、橫軌及懸吊等方案分開，所需配件因此不同。已核定採橫軌懸吊時，要沿相應路徑核對橫軌、夾件與其他另備項目；不能見箱內有擠型就推論整套的接合件都已齊全。",
+    "explanation": "原廠手冊把直接固定、橫軌及懸吊等方案分開，所需配件因此不同。已核定採橫軌懸吊時，要沿相應路徑核對橫軌、夾件與其他另備項目；不能見箱內有擠型就推論整套的接合件都已齊全。",
+    "optionExplanations": [
+      "忽略手冊另列的配件",
+      "直固法材料未必相容",
+      "正確：先確定路徑再按組核對",
+      "外觀不能核出安裝配件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autex｜Frontier Installation Instructions R2.2 US",
+        "url": "https://cdn.mediavalet.com/aunsw/autex/KHFn6UVvk0iAOgn2nOeFuQ/hXavAUhVFUa7aHL47hVqfg/Original/USA%20AA%20x%20MM%20Frontier%20Installation%20Instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2836",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2836,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜三參數冷房的斜率單位",
+    "question": "日用電率模型以 kWh／日表示，室外日平均溫度用 °C。三參數冷房模型中，高溫支的斜率應以什麼單位呈現？",
+    "options": [
+      "每升溫一度增加的每日千瓦時",
+      "每個帳單週期總用電的千瓦時",
+      "每多用一日累積的攝氏度時",
+      "每度電平均輸出的冷房千瓦"
+    ],
+    "answer": 0,
+    "solution": "冷房支的斜率是預測每日用電率的變化量除以室外平均溫度變化量，單位為 kWh／（日·°C）。它描述整體量測口徑下的溫度敏感度；即使資料來源是逐期帳單，擬合輸出若已除以天數，也不能把斜率誤寫成每期總量。",
+    "explanation": "冷房支的斜率是預測每日用電率的變化量除以室外平均溫度變化量，單位為 kWh／（日·°C）。它描述整體量測口徑下的溫度敏感度；即使資料來源是逐期帳單，擬合輸出若已除以天數，也不能把斜率誤寫成每期總量。",
+    "optionExplanations": [
+      "正確：分子是日用電量而分母是溫度增量。",
+      "千瓦時單獨只有能量維度，少了時間與溫差。",
+      "度時不是能耗對溫度的回歸斜率。",
+      "這在描述設備輸出，不是全表能耗回歸係數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：能耗估算與建模（第19章表4、圖16）",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/F17_Ch19/f17_ch19_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2837",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2837,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜帳單天數正規化",
+    "question": "同一建築電表邊界與日常作息未改，前一期 28 日共 8,400 kWh，後一期 35 日共 10,500 kWh。還未加入氣象變數時，兩期日均用電量相差多少？",
+    "options": [
+      "15 kWh／日",
+      "0 kWh／日",
+      "75 kWh／日",
+      "60 kWh／日"
+    ],
+    "answer": 1,
+    "solution": "先各自將電表用電除以該帳單涵蓋天數。前期八千四百除以二十八，後期一萬零五百除以三十五，結果都是每天三百千瓦時；原始總量增加兩千一百千瓦時，在本題只是天數多七天，不代表日均用電增加。",
+    "explanation": "先各自將電表用電除以該帳單涵蓋天數。前期八千四百除以二十八，後期一萬零五百除以三十五，結果都是每天三百千瓦時；原始總量增加兩千一百千瓦時，在本題只是天數多七天，不代表日均用電增加。",
+    "optionExplanations": [
+      "十五無法由各期日均值分別計算後得出。",
+      "正確：兩個逐期日均值相同，差為零。",
+      "七十五把總量差除以較短期天數，並非兩個日均值相減。",
+      "相差六十不是以各期天數分別正規化所得。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL：實施節能措施的用能研究（附錄 A 迴歸流程）",
+        "url": "https://www.nrel.gov/docs/fy15osti/64091.pdf#page=56"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2838",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2838,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜冷房模型低溫支",
+    "question": "已知某辦公室帳單的三參數冷房模型為 E＝180＋9×max(T−22,0)，E 為 kWh／日，T 為攝氏日平均溫度。T＝18°C 時模型預測多少？",
+    "options": [
+      "198 kWh／日",
+      "162 kWh／日",
+      "144 kWh／日",
+      "180 kWh／日"
+    ],
+    "answer": 3,
+    "solution": "十八度在題設冷房轉折溫度之下，正部函數將負四截成零，因此附加冷房用電為零而非負三十六。基準一百八十仍照常存在，模型下限並不是大樓停用，所以預測仍為每天一百八十千瓦時。",
+    "explanation": "十八度在題設冷房轉折溫度之下，正部函數將負四截成零，因此附加冷房用電為零而非負三十六。基準一百八十仍照常存在，模型下限並不是大樓停用，所以預測仍為每天一百八十千瓦時。",
+    "optionExplanations": [
+      "將低於轉折點的溫差當成正冷卻需求。",
+      "錯把低溫支當成帶有負斜率的支線。",
+      "把負溫差直接乘斜率，憑空減掉基準用電。",
+      "正確：冷房加項為零，只留下基準值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：能耗估算與建模（第19章表4、圖16）",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/F17_Ch19/f17_ch19_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2839",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2839,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜暖房模型同側差值",
+    "question": "某氣候站兩天落於同一三參數暖房模型的低溫支。轉折溫度 16°C，斜率幅值 12 kWh／（日·°C），基準 90 kWh／日。第二天比第一天室外日均溫高 5°C，且兩天均低於轉折溫度。第二天模型預測值如何改變？",
+    "options": [
+      "增加 30 kWh／日",
+      "減少 60 kWh／日",
+      "減少 90 kWh／日",
+      "增加 60 kWh／日"
+    ],
+    "answer": 1,
+    "solution": "兩日都在暖房支，室外溫度升高五度會使距離轉折點的低溫缺口縮小五度。共用基準相減時抵消，因此日預測用電減少五乘十二等於六十千瓦時，不必知道兩天的絕對室外溫度才能計算。",
+    "explanation": "兩日都在暖房支，室外溫度升高五度會使距離轉折點的低溫缺口縮小五度。共用基準相減時抵消，因此日預測用電減少五乘十二等於六十千瓦時，不必知道兩天的絕對室外溫度才能計算。",
+    "optionExplanations": [
+      "三十不是題定斜率與五度變化的乘積。",
+      "正確：低溫缺口減五度，暖房量按幅值減六十。",
+      "九十是基準量，相減時全部抵消。",
+      "符號相反，外溫上升會縮短暖房缺口。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：能耗估算與建模（第19章表4、圖16）",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/F17_Ch19/f17_ch19_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2840",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2840,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜五參數模型的中性帶",
+    "question": "題設標準五參數暖冷能耗迴歸，暖房轉折 15°C、冷房轉折 23°C，冷暖斜率皆為正的幅值。下列哪一區間的預測只剩基準用能？",
+    "options": [
+      "低於 15°C 的整段",
+      "介於 23°C 與 30°C",
+      "介於 15°C 與 23°C",
+      "高於 23°C 的整段"
+    ],
+    "answer": 2,
+    "solution": "暖房額外用能只在室外均溫低於暖房轉折點才啟動，冷房額外項只在高於冷房轉折點才啟動。當均溫落在兩點之間包括端點，兩個正部函數同為零；只剩氣溫無關的基準用能。|",
+    "explanation": "暖房額外用能只在室外均溫低於暖房轉折點才啟動，冷房額外項只在高於冷房轉折點才啟動。當均溫落在兩點之間包括端點，兩個正部函數同為零；只剩氣溫無關的基準用能。|",
+    "optionExplanations": [
+      "低溫超出暖房界限，暖房加項會出現。",
+      "此區間大於二十三度的部分會有冷房增量。",
+      "正確：兩個正部函數都被截為零。",
+      "高於冷房界限時有冷房加項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：能耗估算與建模（第19章表4、圖16）",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/F17_Ch19/f17_ch19_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2841",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2841,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜五參數模型跨季讀值",
+    "question": "全電建築日用電模型基準 120 kWh／日，暖房轉折 15°C、冷房轉折 24°C，暖房斜率幅值 8、冷房 11 kWh／（日·°C）。室外均溫分別為 10°C、27°C 時，兩天依序預測多少？",
+    "options": [
+      "153、160 kWh／日",
+      "120、153 kWh／日",
+      "160、153 kWh／日",
+      "160、120 kWh／日"
+    ],
+    "answer": 2,
+    "solution": "十度低於暖房轉折五度，屬暖房支，日用電為基準一百二十加四十；二十七度高於冷房轉折三度，屬冷房支，基準加三十三。兩種溫度均未落於中間平段，不能把任何一天只當基準。",
+    "explanation": "十度低於暖房轉折五度，屬暖房支，日用電為基準一百二十加四十；二十七度高於冷房轉折三度，屬冷房支，基準加三十三。兩種溫度均未落於中間平段，不能把任何一天只當基準。",
+    "optionExplanations": [
+      "讀值對調了兩個氣象條件。",
+      "漏算十度日的暖房增量。",
+      "正確：一百二十各自加暖房四十及冷房三十三。",
+      "漏算二十七度日的冷房增量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：能耗估算與建模（第19章表4、圖16）",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/F17_Ch19/f17_ch19_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2842",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2842,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜基準電表邊界",
+    "question": "某全棟用電迴歸有中間平段，量測邊界同時包括走廊照明、插座與空調。這個平段的基準用電最正確的解讀為何？",
+    "options": [
+      "選定某個工作日的最小瞬時負載",
+      "平段室外均溫下的總表擬合值",
+      "空調關閉時實測的插座用電",
+      "供應契約中承諾的平日需量"
+    ],
+    "answer": 1,
+    "solution": "中性區的模型預測僅包含基準項，表示在題定資料與總表邊界下對氣溫不敏感的擬合用電率。它可能含照明、插座及空調相關常態負載，無法僅依總表平段分解成任何一種設備的實際用電。",
+    "explanation": "中性區的模型預測僅包含基準項，表示在題定資料與總表邊界下對氣溫不敏感的擬合用電率。它可能含照明、插座及空調相關常態負載，無法僅依總表平段分解成任何一種設備的實際用電。",
+    "optionExplanations": [
+      "瞬時最低值和按日擬合的能量不是同一量。",
+      "正確：基準是模型對總表於中性溫帶的擬合。",
+      "總表與平段都不足以證明空調全停，也不能切出插座。",
+      "契約需量是另一項管理與計費指標。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：能耗估算與建模（第19章表4、圖16）",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/F17_Ch19/f17_ch19_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2843",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2843,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜四與五參數的折點",
+    "question": "兩個候選能耗模型都包含低溫暖房斜率及高溫冷房斜率。題定其中一個允許兩折點不同，另一個強制共用折點。兩者可表達的差別為何？",
+    "options": [
+      "兩折點模型低溫只能是固定用電",
+      "共折點模型可使兩支在交點跳變",
+      "兩折點模型可表達有寬度的平段",
+      "共折點模型必須固定兩支斜率相同"
+    ],
+    "answer": 2,
+    "solution": "四參數的共折點形式可有兩個不同斜率，但左右段在同一溫度與同一基準值相接，沒有由兩個不同溫度夾出的平段。五參數暖冷形式可同時估計不同暖冷轉折點；若兩點有間距，這段氣溫的預測維持基準。",
+    "explanation": "四參數的共折點形式可有兩個不同斜率，但左右段在同一溫度與同一基準值相接，沒有由兩個不同溫度夾出的平段。五參數暖冷形式可同時估計不同暖冷轉折點；若兩點有間距，這段氣溫的預測維持基準。",
+    "optionExplanations": [
+      "低於暖房折點仍可隨低溫缺口增加。",
+      "題設模型在折點由同一基準相接，無突跳。",
+      "正確：分離折點可給出正寬度的中性平段。",
+      "共點限制與兩支斜率是否一樣無關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：能耗估算與建模（第19章表4、圖16）",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/F17_Ch19/f17_ch19_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2844",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2844,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜溫度配置與地點",
+    "question": "某建築電費讀值由每月 12 日到次月 11 日；氣象資料已取得每天的室外均溫。以帳期均溫建立日均用電迴歸時，最合理的配對是什麼？",
+    "options": [
+      "以帳期末日氣溫配整期日均用電",
+      "以各期室外最高日均溫配整期用電",
+      "以每月一日至月底的均溫配最近發票日期",
+      "用實際抄表起訖日配對"
+    ],
+    "answer": 3,
+    "solution": "反應變數為同一抄表期間內的日均用電，解釋變數也應針對該表的實際涵蓋日計算。因題設帳期跨越曆月，若用曆月平均或只有最後一天的觀測，會把不同時間範圍的天氣與能量混配。",
+    "explanation": "反應變數為同一抄表期間內的日均用電，解釋變數也應針對該表的實際涵蓋日計算。因題設帳期跨越曆月，若用曆月平均或只有最後一天的觀測，會把不同時間範圍的天氣與能量混配。",
+    "optionExplanations": [
+      "末日觀測不能代表帳期均溫。",
+      "最大值不能代替指定的期間均值。",
+      "日曆月邊界與抄表邊界題設明確不同。",
+      "正確：兩變數都用同一實際量測期間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL：實施節能措施的用能研究（附錄 A 迴歸流程）",
+        "url": "https://www.nrel.gov/docs/fy15osti/64091.pdf#page=56"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2845",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2845,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜日聚合與非線性",
+    "question": "同一電表各日滿足 E＝100＋10×max(T−20,0)。一個簡化兩日帳期均溫各為 16°C 和 24°C。先逐日預測再加總，與將兩日日均溫平均後推估兩日合計，兩者各是多少？",
+    "options": [
+      "200、200 kWh",
+      "200、240 kWh",
+      "240、200 kWh",
+      "240、240 kWh"
+    ],
+    "answer": 2,
+    "solution": "逐日取正部時，十六度只留下基準一百，二十四度另有四十，相加是二百四十。若先平均溫度得到二十度，再套同一日模型，正部變零，兩日估值為二百。差異來自非線性的截斷，而非帳期天數不同。",
+    "explanation": "逐日取正部時，十六度只留下基準一百，二十四度另有四十，相加是二百四十。若先平均溫度得到二十度，再套同一日模型，正部變零，兩日估值為二百。差異來自非線性的截斷，而非帳期天數不同。",
+    "optionExplanations": [
+      "逐日法中二十四度有四十千瓦時的冷房增量。",
+      "將逐日結果和先求氣溫平均的結果對調。",
+      "正確：逐日法保留熱日加項，先平均則抹平加項。",
+      "先平均後冷房加項為零，非二百四十。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE RP-1050：反向建築能耗模型原始研究",
+        "url": "https://oaktrust.library.tamu.edu/items/e7e6e00f-e65d-45f8-bbb5-e1a2be10bcd1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2846",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2846,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜候選模型與納入變數",
+    "question": "旅宿總表殘差在展覽週常偏高，其他週均溫相同時模型表現尚可；且有可核對的每日住房率資料。為了查證誤差來源，下一步哪項可行？",
+    "options": [
+      "讓室外溫度折點單獨代表展覽影響",
+      "從殘差直接估算額外客房空調耗能",
+      "排除展覽週後，只比普通週誤差",
+      "納入住房率變數並用留出週比較"
+    ],
+    "answer": 3,
+    "solution": "展覽週可能因人數、廚房或使用時程改變用電，單一溫度模型不會自動吸收這些因素。可保留原觀測並用可核對的住房率作額外解釋變數，以未參與擬合的時段比較預測誤差，但不能憑相關性宣稱原因已證實。",
+    "explanation": "展覽週可能因人數、廚房或使用時程改變用電，單一溫度模型不會自動吸收這些因素。可保留原觀測並用可核對的住房率作額外解釋變數，以未參與擬合的時段比較預測誤差，但不能憑相關性宣稱原因已證實。",
+    "optionExplanations": [
+      "外溫折點的用途不等同住房與活動的指標。",
+      "總表殘差不能獨立識別客房空調耗能。",
+      "只能得知普通週表現，無法驗證展覽週誤差。",
+      "正確：保留資料並比較有無住房變數的驗證表現。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE RP-1050：反向建築能耗模型原始研究",
+        "url": "https://oaktrust.library.tamu.edu/items/e7e6e00f-e65d-45f8-bbb5-e1a2be10bcd1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2847",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2847,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜不同冷房斜率的解讀",
+    "question": "兩建築同用 kWh／日且帳期配對規則相同，甲的冷房支斜率為 18、乙為 9 kWh／（日·°C），尚未取得面積或分表。何者是可以直接從係數判斷的差異？",
+    "options": [
+      "甲冷凍主機的效率恰為乙的一半",
+      "甲的室內冷房設定溫度較乙低一度",
+      "甲每平方公尺的冷房耗能必為乙兩倍",
+      "甲總表預測在冷房支的溫度敏感度為乙兩倍"
+    ],
+    "answer": 3,
+    "solution": "斜率比較是在一致單位下，讀取模型高溫段對室外氣溫每增一度的預測變化量。甲為十八而乙為九，故總表模型斜率幅值比例是二比一；若要解讀單位面積、空調效率或設定溫度，仍分別需要適當資料。",
+    "explanation": "斜率比較是在一致單位下，讀取模型高溫段對室外氣溫每增一度的預測變化量。甲為十八而乙為九，故總表模型斜率幅值比例是二比一；若要解讀單位面積、空調效率或設定溫度，仍分別需要適當資料。",
+    "optionExplanations": [
+      "整表斜率沒有識別設備效率。",
+      "斜率無法反推出室內設定值。",
+      "面積未知，不能直接比較單位面積值。",
+      "正確：兩個總表高溫支斜率相除恰為二。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：能耗估算與建模（第19章表4、圖16）",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/F17_Ch19/f17_ch19_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2848",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2848,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜觀測域外的五參數",
+    "question": "歷史可用資料室外日均溫都在 19～29°C。擬合五參數暖冷模型得到暖房折點 14°C，暖房斜率幅值 7。對 10°C 用電預估最合理的檢討為何？",
+    "options": [
+      "高溫支點數多，暖房係數自然同等可辨識",
+      "新溫度只差九度，可直接當驗證結果",
+      "標示暖房支外推，補取低溫資料",
+      "暖房折點低於樣本，自動視為實測呈現"
+    ],
+    "answer": 2,
+    "solution": "所有訓練氣溫均高於十四度，對每筆資料暖房項的自變量都等於零。這些觀測無法決定暖房敏感度，何況十度又超出觀測範圍。若無額外低溫樣本或清楚來源的先驗依據，不宜把輸出當成已驗證預報。",
+    "explanation": "所有訓練氣溫均高於十四度，對每筆資料暖房項的自變量都等於零。這些觀測無法決定暖房敏感度，何況十度又超出觀測範圍。若無額外低溫樣本或清楚來源的先驗依據，不宜把輸出當成已驗證預報。",
+    "optionExplanations": [
+      "高溫支再多也不會讓低溫暖房項在樣本中出現。",
+      "到最近觀測點的差距不能替代獨立驗證。",
+      "正確：暖房支缺少資料，低溫預報屬外推。",
+      "候選參數出現在輸出不代表有觀測支撐。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE RP-1050：反向建築能耗模型原始研究",
+        "url": "https://oaktrust.library.tamu.edu/items/e7e6e00f-e65d-45f8-bbb5-e1a2be10bcd1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2849",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2849,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜轉折溫度與控制設定",
+    "question": "某校舍三參數冷房模型的室外轉折點為 22°C，但教室溫控器設定常在 26°C。只依這兩項資料，哪種說明可成立？",
+    "options": [
+      "室外統計折點不必等同室內設定值",
+      "以室外折點直接推定設備的啟停設定",
+      "把室內設定值當成冷房支的固定截距",
+      "把差值四度當成固定感測器偏差"
+    ],
+    "answer": 0,
+    "solution": "轉折點描述樣本中整棟用電相對室外氣溫的統計關係開始改變的位置。教室的室內設定是設備控制條件，還受日射、內部發熱、作息等影響；兩個溫度定義與量測位置不同，不要求數字相同。",
+    "explanation": "轉折點描述樣本中整棟用電相對室外氣溫的統計關係開始改變的位置。教室的室內設定是設備控制條件，還受日射、內部發熱、作息等影響；兩個溫度定義與量測位置不同，不要求數字相同。",
+    "optionExplanations": [
+      "正確：一個是室外擬合係數，一個是室內設定。",
+      "實際控制須查設定與設備紀錄，不能以模型折點取代。",
+      "統計模型截距以能量計，不能由室內溫度取代。",
+      "題設未提供感測校驗，且兩值意義不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：能耗估算與建模（第19章表4、圖16）",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/F17_Ch19/f17_ch19_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2850",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2850,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜節能量的反事實基準",
+    "question": "更新照明前建立了全棟能耗模型。更新後某評估期，以該期實際氣象代入更新前模型得到 12,000 kWh，同期實表 10,900 kWh；已假設其餘運轉與量測邊界不變。這期調整後的節電估計是多少？",
+    "options": [
+      "2,000 kWh",
+      "−1,100 kWh",
+      "22,900 kWh",
+      "1,100 kWh"
+    ],
+    "answer": 3,
+    "solution": "以前期模型重估改造後天氣下假如未改造的能量，是相同氣象口徑的反事實基準。節電量按這個一萬二千度減去實際一萬零九百度，得一千一百度；不是兩期各自原始帳單的直接相減，仍有模型估計誤差。",
+    "explanation": "以前期模型重估改造後天氣下假如未改造的能量，是相同氣象口徑的反事實基準。節電量按這個一萬二千度減去實際一萬零九百度，得一千一百度；不是兩期各自原始帳單的直接相減，仍有模型估計誤差。",
+    "optionExplanations": [
+      "題設沒有得到兩千度的相減結果。",
+      "這是實際減基準的殘差，非題定節電量符號。",
+      "兩值相加沒有表示節能的意義。",
+      "正確：同氣象下基準減實際等於一千一百度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL：實施節能措施的用能研究（附錄 A 迴歸流程）",
+        "url": "https://www.nrel.gov/docs/fy15osti/64091.pdf#page=56"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2851",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2851,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜暖冷五參數回推冷房斜率",
+    "question": "基準平台 210 kWh／日、冷房折點 25°C。三個模型點為 22°C 對 210、27°C 對 232、31°C 對 276 kWh／日。冷房支斜率應為多少？",
+    "options": [
+      "11 kWh／（日·°C）",
+      "22 kWh／（日·°C）",
+      "14 kWh／（日·°C）",
+      "7 kWh／（日·°C）"
+    ],
+    "answer": 0,
+    "solution": "二十七度和三十一度同落在冷房斜支，其預測日用電增四十四而攝氏溫度增四，求得斜率十一。也可從折點到二十七度用二十二除以二得到十一；二十二度屬基準平段，不能跨段直接求冷房斜率。",
+    "explanation": "二十七度和三十一度同落在冷房斜支，其預測日用電增四十四而攝氏溫度增四，求得斜率十一。也可從折點到二十七度用二十二除以二得到十一；二十二度屬基準平段，不能跨段直接求冷房斜率。",
+    "optionExplanations": [
+      "正確：高溫兩點差四十四千瓦時／日、差四度。",
+      "二十二是折點到二十七度的日用電增量，尚要除溫差。",
+      "冷房支任一合法點對均不支持十四。",
+      "把平段與冷房支混算會降低求得的變化率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：能耗估算與建模（第19章表4、圖16）",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/F17_Ch19/f17_ch19_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2852",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2852,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜殘差符號與查因",
+    "question": "用全棟基準模型核對某日，電表 535 kWh，模型 500 kWh。題定殘差＝實測減預測。在資料尚未查明使用變更前，哪一結論妥當？",
+    "options": [
+      "殘差正 35 kWh，確認冷凍主機故障",
+      "殘差正 35 kWh，須查異常工況",
+      "殘差負 35 kWh，確認抄表錯誤",
+      "殘差負 35 kWh，直接記為節能"
+    ],
+    "answer": 1,
+    "solution": "電表減去模型值給正三十五，代表當天用電高於基準預測，差值可作進一步核對作息、設備、氣象配對及抄表的線索。殘差本身不告訴我們增加的來源為何，也不能直接認定特定設備故障。",
+    "explanation": "電表減去模型值給正三十五，代表當天用電高於基準預測，差值可作進一步核對作息、設備、氣象配對及抄表的線索。殘差本身不告訴我們增加的來源為何，也不能直接認定特定設備故障。",
+    "optionExplanations": [
+      "雖差值正確，但不能從總表殘差定位設備。",
+      "正確：差值符號與大小正確，僅作查因線索。",
+      "差值方向及抄表故障結論均非題設可得。",
+      "殘差符號反了，而且無法直接判定節能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL：商業建築的診斷、量測及驗證研究",
+        "url": "https://simulationresearch.lbl.gov/sites/all/files/phil_haves_-_development_of_diagnostic_and_measurement_and_verification_tools_for_commercial_buildings.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2853",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2853,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜帳單權重隨目標改變",
+    "question": "兩個帳期的日均用電殘差都是 +4 kWh／日，第一期 15 日，第二期 30 日。若績效評估關心各期「總能量」的帶符號偏差，不是同權重比較日均誤差，兩期偏差各為何？",
+    "options": [
+      "兩期皆 +4 kWh",
+      "先 +60 再 +120 kWh",
+      "兩期皆 +90 kWh",
+      "先 +120 再 +60 kWh"
+    ],
+    "answer": 1,
+    "solution": "日均殘差的單位每天四千瓦時，要轉回各期能量偏差須各乘其涵蓋天數。十五日一期得到六十千瓦時，三十日一期得到一百二十；這只是在改變報告口徑，不表示擬合時一定要使用哪種目標函數。",
+    "explanation": "日均殘差的單位每天四千瓦時，要轉回各期能量偏差須各乘其涵蓋天數。十五日一期得到六十千瓦時，三十日一期得到一百二十；這只是在改變報告口徑，不表示擬合時一定要使用哪種目標函數。",
+    "optionExplanations": [
+      "未乘實際期長，兩期總量不是每天偏差。",
+      "正確：四各乘十五及三十得六十與一百二十。",
+      "把兩期平均長度套往各期，扭曲實際時間。",
+      "將長短兩個帳期的乘積對調了。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL：實施節能措施的用能研究（附錄 A 迴歸流程）",
+        "url": "https://www.nrel.gov/docs/fy15osti/64091.pdf#page=56"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2854",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2854,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜留出季節與過度擬合",
+    "question": "兩個模型用同批室外溫度和表計資料擬合；複雜模型在訓練期殘差較小，但對未參與擬合、涵蓋低中高溫的留出期間，誤差反而較大。若目標是同口徑未來預測，最適合的行動是什麼？",
+    "options": [
+      "以跨期誤差和可解釋性共同選擇",
+      "只依訓練殘差，直接採較複雜模型",
+      "以變數較多為由，略過時間外驗證",
+      "把留出資料用來訓練，再原樣當獨立驗證"
+    ],
+    "answer": 0,
+    "solution": "增加參數可以降低訓練誤差，卻也可能擬合期間特有的噪聲。既然檢驗時段包含實際溫區，應至少把同口徑留出誤差與模型參數是否可辨識列入選擇，必要時再用跨期驗證，不能只因訓練擬合更好就採用。",
+    "explanation": "增加參數可以降低訓練誤差，卻也可能擬合期間特有的噪聲。既然檢驗時段包含實際溫區，應至少把同口徑留出誤差與模型參數是否可辨識列入選擇，必要時再用跨期驗證，不能只因訓練擬合更好就採用。",
+    "optionExplanations": [
+      "正確：用時間外證據與參數可解釋性共同評估。",
+      "未處理訓練表現與跨期預測可能不一致。",
+      "參數較多不能保證泛化，需時間外評估。",
+      "這會使驗證資料參與擬合，不再是獨立檢驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE RP-1050：反向建築能耗模型原始研究",
+        "url": "https://oaktrust.library.tamu.edu/items/e7e6e00f-e65d-45f8-bbb5-e1a2be10bcd1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2855",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2855,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能耗轉折點迴歸｜平段移動與分表查因",
+    "question": "同一棟館舍改變閉館時間後，兩段資料各自做五參數模型。兩模型都有共同中性氣溫區，且期間電表邊界一致；新模型在重疊平段比舊模型高 35 kWh／日。從模型可以下何結論？",
+    "options": [
+      "重疊平段的模型基準差 35 kWh／日",
+      "不論室外溫度，兩期實際固定差 35 kWh／日",
+      "空調每天多耗 35 kWh，已定位到主機",
+      "冷房轉折點一定下降 35°C"
+    ],
+    "answer": 0,
+    "solution": "在雙方中性區間重疊的溫度範圍，兩模型的溫度加項均為零，因此比較的就是兩個擬合基準，題設差三十五。這是模型結果，不會自行拆分各設備，也不能推論超出平段後的差值相同或確定是何項運轉造成。",
+    "explanation": "在雙方中性區間重疊的溫度範圍，兩模型的溫度加項均為零，因此比較的就是兩個擬合基準，題設差三十五。這是模型結果，不會自行拆分各設備，也不能推論超出平段後的差值相同或確定是何項運轉造成。",
+    "optionExplanations": [
+      "正確：重疊平段只含各自基準，故差三十五。",
+      "離開平段後冷暖斜率與轉折條件可以不同。",
+      "總表差額不表示已用分表識別主機。",
+      "用電之差不能直接轉成折點溫度之差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：能耗估算與建模（第19章表4、圖16）",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/F17_Ch19/f17_ch19_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3546",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3546,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共場所哺集乳空間｜哺集乳與育兒友善空間",
+    "question": "已設哺集乳室的車站，值班人員單以另有專室為由要求正在大廳哺餵的婦女離開。依條例第四條，其理由是否成立？",
+    "options": [
+      "不成立，但僅專室滿員時適用",
+      "不成立，設專室不限制其選擇",
+      "成立，已有指標即須改用專室",
+      "成立，但只限車站付費區外"
+    ],
+    "answer": 1,
+    "solution": "第四條的設計是把哺集乳室視為增加選擇，而不是使母乳哺育限縮到指定房間。即使公共場所已提供專室，仍不能以此作為禁止、驅離或妨礙的理由。題幹未述其他獨立事由，所以專室和指標本身不足。",
+    "explanation": "第四條的設計是把哺集乳室視為增加選擇，而不是使母乳哺育限縮到指定房間。即使公共場所已提供專室，仍不能以此作為禁止、驅離或妨礙的理由。題幹未述其他獨立事由，所以專室和指標本身不足。",
+    "optionExplanations": [
+      "並非等專室全滿才保留選擇權。",
+      "正確：條例直接保留選擇場所權利。",
+      "設指標不是可驅離前提。",
+      "未以票區內外區分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "公共場所母乳哺育條例（L0070036）；民國 108/04/24 公布／發布；民國 108/04/26 生效；華總一義字第10800039351號；第13條及中央法規標準法第13條",
+    "explanationSources": [
+      {
+        "title": "公共場所母乳哺育條例第4條（108/04/24版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=4&pcode=L0070036"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3547",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3547,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共場所哺集乳空間｜哺集乳與育兒友善空間",
+    "question": "某政府機關同幢有公開服務區四百八十平方公尺、內部辦公區二百四十平方公尺。未命中其他款或公告時，依第五條第一項第一款如何判斷？",
+    "options": [
+      "未達，以最大的服務櫃台面積計",
+      "未達，以民眾服務場所面積計",
+      "已達，以辦公區乘二加服務區計",
+      "已達，以全樓各區面積加總"
+    ],
+    "answer": 1,
+    "solution": "政府機關門檻使用的是提供民眾申辦業務或服務之場所總樓地板面積，不是整幢機關總樓地板。題設應比較四百八十與五百，前者未達。只以最大櫃台計算也不正確，因為規範的是所有供民眾服務空間合計。",
+    "explanation": "政府機關門檻使用的是提供民眾申辦業務或服務之場所總樓地板面積，不是整幢機關總樓地板。題設應比較四百八十與五百，前者未達。只以最大櫃台計算也不正確，因為規範的是所有供民眾服務空間合計。",
+    "optionExplanations": [
+      "不僅取最大櫃台。",
+      "正確：四百八十小於法定五百。",
+      "不存在辦公區乘二的折算。",
+      "全樓合計納入非服務區。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "公共場所母乳哺育條例（L0070036）；民國 108/04/24 公布／發布；民國 108/04/26 生效；華總一義字第10800039351號；第13條及中央法規標準法第13條",
+    "explanationSources": [
+      {
+        "title": "公共場所母乳哺育條例第5條（108/04/24版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5&pcode=L0070036"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3548",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3548,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共場所哺集乳空間｜哺集乳與育兒友善空間",
+    "question": "某一般觀光旅館營業空間恰為五千平方公尺，沒有中央核准不設。依第五條第一項，哪項正確？",
+    "options": [
+      "應設置並備明顯標示",
+      "一般觀光旅館僅須標示",
+      "只供住客即可免於設置",
+      "超過五千才應設置"
+    ],
+    "answer": 0,
+    "solution": "觀光旅館類別包括國際觀光旅館與一般觀光旅館。該款以營業場所總樓地板面積五千平方公尺以上判定，題幹數值恰達即在範圍內。設置與有明顯標示是並行責任，不以旅館是否只接待住宿旅客區分。",
+    "explanation": "觀光旅館類別包括國際觀光旅館與一般觀光旅館。該款以營業場所總樓地板面積五千平方公尺以上判定，題幹數值恰達即在範圍內。設置與有明顯標示是並行責任，不以旅館是否只接待住宿旅客區分。",
+    "optionExplanations": [
+      "正確：適用列舉類別且已達面積。",
+      "一般觀光旅館未被排除。",
+      "是否供住宿服務不是該款免設要件。",
+      "以上已含臨界值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "公共場所母乳哺育條例（L0070036）；民國 108/04/24 公布／發布；民國 108/04/26 生效；華總一義字第10800039351號；第13條及中央法規標準法第13條",
+    "explanationSources": [
+      {
+        "title": "公共場所母乳哺育條例第5條（108/04/24版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5&pcode=L0070036"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3549",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3549,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共場所哺集乳空間｜哺集乳與育兒友善空間",
+    "question": "應設哺集乳室的場所主張有正當理由不宜設置。依第五條第二項，哪項是構成不設的另一個必要條件？",
+    "options": [
+      "經設備委員會同意備查",
+      "經地方主管機關口頭同意",
+      "經場所負責人公告周知",
+      "經中央主管機關核准"
+    ],
+    "answer": 3,
+    "solution": "第五條第二項設有個案例外，但要同時有不適合設置的正當理由，並經中央主管機關核准。這不是現場管理可以單方決定的替代措施，地方查核權也不代表地方機關能以口頭同意取代條文所定中央核准。",
+    "explanation": "第五條第二項設有個案例外，但要同時有不適合設置的正當理由，並經中央主管機關核准。這不是現場管理可以單方決定的替代措施，地方查核權也不代表地方機關能以口頭同意取代條文所定中央核准。",
+    "optionExplanations": [
+      "內部設備委員會不具此核准權。",
+      "地方查核不能替代中央核准。",
+      "張貼聲明未經法定核准。",
+      "正確：為例外明定的機關及程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "公共場所母乳哺育條例（L0070036）；民國 108/04/24 公布／發布；民國 108/04/26 生效；華總一義字第10800039351號；第13條及中央法規標準法第13條",
+    "explanationSources": [
+      {
+        "title": "公共場所母乳哺育條例第5條（108/04/24版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5&pcode=L0070036"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3550",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3550,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共場所哺集乳空間｜哺集乳與育兒友善空間",
+    "question": "一場戶外活動已確定符合主管機關所定大型戶外活動標準。依第五條之一應規劃哪類設施？",
+    "options": [
+      "新建一座永久母嬰服務建築",
+      "僅公告附近零售店的專室地圖",
+      "活動使用的臨時哺集乳設施",
+      "以舞台休息區替代整場的設置"
+    ],
+    "answer": 2,
+    "solution": "第五條之一把臨時哺集乳設施義務放在符合標準的大型戶外活動。條文另授權主管機關訂定活動人數、條件、類別及標準，未要求每場都新建永久空間。題設已確認適用，單提供地圖不等於設置設施。",
+    "explanation": "第五條之一把臨時哺集乳設施義務放在符合標準的大型戶外活動。條文另授權主管機關訂定活動人數、條件、類別及標準，未要求每場都新建永久空間。題設已確認適用，單提供地圖不等於設置設施。",
+    "optionExplanations": [
+      "條文未要求永久新建。",
+      "地圖不等於設有臨時設施。",
+      "正確：對應大型戶外活動的臨時義務。",
+      "普通休息區未必是該項臨時哺集乳設施。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "公共場所母乳哺育條例（L0070036）；民國 108/04/24 公布／發布；民國 108/04/26 生效；華總一義字第10800039351號；第13條及中央法規標準法第13條",
+    "explanationSources": [
+      {
+        "title": "公共場所母乳哺育條例第5-1條（108/04/24版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5-1&pcode=L0070036"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3551",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3551,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共場所哺集乳空間｜哺集乳與育兒友善空間",
+    "question": "地方主管機關依法抽查某館哺集乳室，從業者未直接拒檢，但無正當理由拒絕提供抽查必要協助。就第六條而言如何？",
+    "options": [
+      "未拒絕進場即履行全部義務",
+      "僅中央能要求被抽查者合作",
+      "只有負責人才負必要協助責任",
+      "仍違反必要協助義務"
+    ],
+    "answer": 3,
+    "solution": "第六條第二項把不得規避、妨礙或拒絕與提供必要協助合併為受查責任，對象包括場所負責人和從業人員。抽查人進得了室內並不意味其他協助已到位；拒絕完成所需協助，仍可能違反獨立的積極義務。",
+    "explanation": "第六條第二項把不得規避、妨礙或拒絕與提供必要協助合併為受查責任，對象包括場所負責人和從業人員。抽查人進得了室內並不意味其他協助已到位；拒絕完成所需協助，仍可能違反獨立的積極義務。",
+    "optionExplanations": [
+      "忽略積極協助義務。",
+      "地方亦有檢查或抽查的權責。",
+      "從業人員也屬規範對象。",
+      "正確：消極放行不足以取代提供協助。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "公共場所母乳哺育條例（L0070036）；民國 108/04/24 公布／發布；民國 108/04/26 生效；華總一義字第10800039351號；第13條及中央法規標準法第13條",
+    "explanationSources": [
+      {
+        "title": "公共場所母乳哺育條例第6條（108/04/24版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=6&pcode=L0070036"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3552",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3552,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共場所哺集乳空間｜哺集乳與育兒友善空間",
+    "question": "一所依法應設的公共場所已有合規專室，卻沒有明顯標示。地方發現時，依第九條第一項應先如何處理？",
+    "options": [
+      "立即依法裁罰不得先行輔導",
+      "僅就未設專室的場所才發改善通知",
+      "加以勸導並命限期改善",
+      "移請中央撤銷場所營業登記"
+    ],
+    "answer": 2,
+    "solution": "第九條第一項把未設置及設置卻無明顯標示放在同一段程序。主管機關應先勸導並命限期改善，屆期未改善才進入該項裁罰。設備已合規不是免標示理由，也沒有因這一事實直接撤照的程序。",
+    "explanation": "第九條第一項把未設置及設置卻無明顯標示放在同一段程序。主管機關應先勸導並命限期改善，屆期未改善才進入該項裁罰。設備已合規不是免標示理由，也沒有因這一事實直接撤照的程序。",
+    "optionExplanations": [
+      "尚未屆改善期限不能跳步。",
+      "已有專室但無標示也適用。",
+      "正確：符合無明顯標示的前置程序。",
+      "條文不是營業登記撤銷規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "公共場所母乳哺育條例（L0070036）；民國 108/04/24 公布／發布；民國 108/04/26 生效；華總一義字第10800039351號；第13條及中央法規標準法第13條",
+    "explanationSources": [
+      {
+        "title": "公共場所母乳哺育條例第9條（108/04/24版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=9&pcode=L0070036"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3553",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3553,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共場所哺集乳空間｜哺集乳與育兒友善空間",
+    "question": "公共場所把哺集乳與客服會議設於同室並交替使用，主管機關尚未通知改正。針對未設成獨立空間，應依第十條如何處理？",
+    "options": [
+      "要求補登記會議用途就可",
+      "勸導並命限期改善",
+      "只考量是否收取使用費",
+      "逕依拒檢的罰鍰先裁罰"
+    ],
+    "answer": 1,
+    "solution": "第十條第一項的拒絕檢查及不協助，與第二項未設獨立空間，是不同的違規類型。題設檢討獨立空間，應依第二項先勸導和限期改善，屆期未改善再罰；與客服會議分時並不使空間變成專用。",
+    "explanation": "第十條第一項的拒絕檢查及不協助，與第二項未設獨立空間，是不同的違規類型。題設檢討獨立空間，應依第二項先勸導和限期改善，屆期未改善再罰；與客服會議分時並不使空間變成專用。",
+    "optionExplanations": [
+      "登記共同用途不能改善欠缺獨立。",
+      "正確：是本案獨立空間違規的法定程序。",
+      "有無付費不是獨立空間的替代標準。",
+      "題設不涉及拒檢。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "公共場所母乳哺育條例（L0070036）；民國 108/04/24 公布／發布；民國 108/04/26 生效；華總一義字第10800039351號；第13條及中央法規標準法第13條",
+    "explanationSources": [
+      {
+        "title": "公共場所母乳哺育條例第10條（108/04/24版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=10&pcode=L0070036"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3554",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3554,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共場所哺集乳空間｜哺集乳與育兒友善空間",
+    "question": "枚舉公共場所的哺集乳室基本設備時，哪項是管理標準第三條的明文要求？",
+    "options": [
+      "緊急求救鈴或其他求救設施",
+      "計時收費及門票設備",
+      "專供儲乳的冷藏設備",
+      "各座位旁的雙層茶几"
+    ],
+    "answer": 0,
+    "solution": "公共場所標準第三條明列求救設施，給使用者在封閉房間內需要緊急協助時的支援。不同制度下設備重點會不同，雇主職場辦法列了母乳專用冰箱，不能就此移植成公共場所標準第三條的明文。同理附加服務不等於基本設備。",
+    "explanation": "公共場所標準第三條明列求救設施，給使用者在封閉房間內需要緊急協助時的支援。不同制度下設備重點會不同，雇主職場辦法列了母乳專用冰箱，不能就此移植成公共場所標準第三條的明文。同理附加服務不等於基本設備。",
+    "optionExplanations": [
+      "正確：明文容許求救鈴或其他求救設施。",
+      "公共場所應供無償使用。",
+      "是易與職場標準混淆的要求。",
+      "條文不指定雙層茶几。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "公共場所哺（集）乳室設置及管理標準（L0070038）；民國 100/05/11 公布／發布；民國 100/05/13 生效；署授國字第1000400663號；第5條及中央法規標準法第13條",
+    "explanationSources": [
+      {
+        "title": "公共場所哺（集）乳室設置及管理標準第3條（100/05/11版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=L0070038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3555",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3555,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共場所哺集乳空間｜哺集乳與育兒友善空間",
+    "question": "某公共場所專室的門只由走廊工作人員從外面上鎖，使用者無法從室內鎖。該配置欠缺第三條哪項要求？",
+    "options": [
+      "由使用者所在室內一側上鎖",
+      "門由內外同時兩人操作",
+      "管理員留鑰匙即可符合",
+      "需由使用者先登記再外鎖"
+    ],
+    "answer": 0,
+    "solution": "第三條明列門須能由內部上鎖，亦即讓室內的使用者掌握使用時的私密性。外走廊管理員可以上鎖，不等於人在室內可自行上鎖。進館或使用預約制度也不能改寫門鎖操作方向的要求。",
+    "explanation": "第三條明列門須能由內部上鎖，亦即讓室內的使用者掌握使用時的私密性。外走廊管理員可以上鎖，不等於人在室內可自行上鎖。進館或使用預約制度也不能改寫門鎖操作方向的要求。",
+    "optionExplanations": [
+      "正確：內側上鎖是明定條件。",
+      "不存在須內外兩人同時操作的規定。",
+      "只從外面鎖不符合。",
+      "身分登記不彌補門無法內鎖。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "公共場所哺（集）乳室設置及管理標準（L0070038）；民國 100/05/11 公布／發布；民國 100/05/13 生效；署授國字第1000400663號；第5條及中央法規標準法第13條",
+    "explanationSources": [
+      {
+        "title": "公共場所哺（集）乳室設置及管理標準第3條（100/05/11版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=L0070038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3556",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3556,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共場所哺集乳空間｜哺集乳與育兒友善空間",
+    "question": "設有專室的公共場館開館期間，每天早晚都巡視，但隔天才清潔一次。依管理標準如何改善？",
+    "options": [
+      "每週固定清潔一次並拍照存證",
+      "保留隔天清潔，改為每天口頭報告",
+      "每日清潔一次，僅於設備故障才留紀錄",
+      "每日至少清潔一次並作成紀錄"
+    ],
+    "answer": 3,
+    "solution": "第四條把清潔維護與設備可用性檢查分列。前者是每天至少一次且要留下紀錄，巡視增加不代表達到清潔頻率。即使場館每週集中整理、發生故障另有通報，都不能替代日常清潔工作的頻率及紀錄。",
+    "explanation": "第四條把清潔維護與設備可用性檢查分列。前者是每天至少一次且要留下紀錄，巡視增加不代表達到清潔頻率。即使場館每週集中整理、發生故障另有通報，都不能替代日常清潔工作的頻率及紀錄。",
+    "optionExplanations": [
+      "週頻率過低。",
+      "僅口頭報告、仍隔天清潔均不符。",
+      "清潔紀錄不以設備故障為限。",
+      "正確：同時符合清潔頻率和紀錄。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "公共場所哺（集）乳室設置及管理標準（L0070038）；民國 100/05/11 公布／發布；民國 100/05/13 生效；署授國字第1000400663號；第5條及中央法規標準法第13條",
+    "explanationSources": [
+      {
+        "title": "公共場所哺（集）乳室設置及管理標準第4條（100/05/11版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=4&pcode=L0070038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3557",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3557,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共場所哺集乳空間｜哺集乳與育兒友善空間",
+    "question": "館方擬因專室須添購基本設備，而向使用者收一筆不能退還的設備使用費。依公共場所的管理標準，何者正確？",
+    "options": [
+      "應以無償方式提供使用",
+      "事先張貼價目就可依次收費",
+      "設備更新所需即可酌收",
+      "可將清潔費與空間費分開收取"
+    ],
+    "answer": 0,
+    "solution": "第四條將公共場所哺集乳室的無償使用列為管理要求。題目所述不可退還費用，實質是使用該室的代價，不因改稱為設備、空間或清潔費就成為免費。此題不判斷一般入場費，只判斷專室的附加收費。",
+    "explanation": "第四條將公共場所哺集乳室的無償使用列為管理要求。題目所述不可退還費用，實質是使用該室的代價，不因改稱為設備、空間或清潔費就成為免費。此題不判斷一般入場費，只判斷專室的附加收費。",
+    "optionExplanations": [
+      "正確：符合該空間的無償管理要求。",
+      "價目揭露不能轉變收費性質。",
+      "設備用途未創造例外。",
+      "分列名目仍是收費。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "公共場所哺（集）乳室設置及管理標準（L0070038）；民國 100/05/11 公布／發布；民國 100/05/13 生效；署授國字第1000400663號；第5條及中央法規標準法第13條",
+    "explanationSources": [
+      {
+        "title": "公共場所哺（集）乳室設置及管理標準第4條（100/05/11版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=4&pcode=L0070038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3558",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3558,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共場所哺集乳空間｜哺集乳與育兒友善空間",
+    "question": "多股人力輪流使用場館清潔系統，專室的管理與維護無任何指定負責人。第四條第二項要求如何？",
+    "options": [
+      "得以清掃廠商名義替代指定",
+      "必須另組專室管理委員會",
+      "指定專人負責管理維護",
+      "只須在門上註明設備品牌"
+    ],
+    "answer": 2,
+    "solution": "第四條第二項的任務是讓專室管理和維護有指定的負責人，使清潔、設備檢查與使用規範有明確對口。條文並未要求另成立委員會；即使許多工作者分班執行，分班安排也不會自動解決未指定負責責任的缺失。",
+    "explanation": "第四條第二項的任務是讓專室管理和維護有指定的負責人，使清潔、設備檢查與使用規範有明確對口。條文並未要求另成立委員會；即使許多工作者分班執行，分班安排也不會自動解決未指定負責責任的缺失。",
+    "optionExplanations": [
+      "廠商名稱不表示已指定專人。",
+      "委員會不是法定必設組織。",
+      "正確：符合明定應指定專人的要求。",
+      "設備品牌無法交代管理責任。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "公共場所哺（集）乳室設置及管理標準（L0070038）；民國 100/05/11 公布／發布；民國 100/05/13 生效；署授國字第1000400663號；第5條及中央法規標準法第13條",
+    "explanationSources": [
+      {
+        "title": "公共場所哺（集）乳室設置及管理標準第4條（100/05/11版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=4&pcode=L0070038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3559",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3559,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職場哺集乳與托兒｜哺集乳與育兒友善空間",
+    "question": "企業辦理托兒設施或措施，題目僅問本辦法所定受僱者子女的年齡範圍。何者符合？",
+    "options": [
+      "六歲至十五歲",
+      "未滿六歲",
+      "十二歲以下",
+      "未滿十二歲"
+    ],
+    "answer": 3,
+    "solution": "第二條對本辦法所稱托兒設施及措施，將適用子女設於未滿十二歲。這裡是設施措施的通則年齡，不是受託個別機構有哪些業務可經許可的年齡。恰滿十二歲與尚未滿是不同狀態，讀題時不能把文字改作以下。",
+    "explanation": "第二條對本辦法所稱托兒設施及措施，將適用子女設於未滿十二歲。這裡是設施措施的通則年齡，不是受託個別機構有哪些業務可經許可的年齡。恰滿十二歲與尚未滿是不同狀態，讀題時不能把文字改作以下。",
+    "optionExplanations": [
+      "上限及下限均不是此條規定。",
+      "不能以單一托嬰型態限縮。",
+      "以下會包括已滿十二歲。",
+      "正確：明文為未滿十二歲。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "哺集乳室與托兒設施措施設置標準及經費補助辦法（N0040007）；民國 115/04/02 公布／發布；民國 115/05/01 生效；勞動福1字第1150152903A號；第13條明定日期",
+    "explanationSources": [
+      {
+        "title": "哺集乳室與托兒設施措施設置標準及經費補助辦法第2條（115/04/02版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=2&pcode=N0040007"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3560",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3560,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職場哺集乳與托兒｜哺集乳與育兒友善空間",
+    "question": "企業與合法托兒機構簽約，員工子女到該機構接受服務，企業自己不設置機構。就此型態在第二條應分類何者？",
+    "options": [
+      "與托兒機構簽約的托兒措施",
+      "單獨辦理新設托兒服務機構",
+      "與其他雇主聯合自設托兒設施",
+      "單純設置供受僱者使用的哺集乳室"
+    ],
+    "answer": 0,
+    "solution": "第二條區分事業單位自設或聯合設立的托兒設施，以及雇主用契約、職場居家式托育或補貼等方式提供托兒措施。單純和合法托兒服務機構簽約，員工子女在該機構接受服務，沒有形成企業自行設置新機構。",
+    "explanation": "第二條區分事業單位自設或聯合設立的托兒設施，以及雇主用契約、職場居家式托育或補貼等方式提供托兒措施。單純和合法托兒服務機構簽約，員工子女在該機構接受服務，沒有形成企業自行設置新機構。",
+    "optionExplanations": [
+      "正確：為措施下的契約型安排。",
+      "自行新設與題設事實不符。",
+      "未與其他雇主共同成立機構。",
+      "用途為托兒而非哺集乳。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "哺集乳室與托兒設施措施設置標準及經費補助辦法（N0040007）；民國 115/04/02 公布／發布；民國 115/05/01 生效；勞動福1字第1150152903A號；第13條明定日期",
+    "explanationSources": [
+      {
+        "title": "哺集乳室與托兒設施措施設置標準及經費補助辦法第2條（115/04/02版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=2&pcode=N0040007"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3561",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3561,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職場哺集乳與托兒｜哺集乳與育兒友善空間",
+    "question": "企業在職場規劃專室並有明顯標示、採光通風合格，室內沒有洗手台但緊鄰可使用的洗手台。只問第三條第一款洗手條件。",
+    "options": [
+      "僅有室內洗手台才符合",
+      "鄰近洗手台須同時設室內洗手台",
+      "可採鄰近洗手台的安排",
+      "只要有清潔紀錄即不須洗手設施"
+    ],
+    "answer": 2,
+    "solution": "雇主設置標準對洗手便利性的文字允許鄰近洗手台或提供洗手設施。題幹問的是職場辦法且最近洗手台可用，不能把另一公共場所標準的設備文字搬到這個問題，也不能將條文的二選一讀成必須同時設室內外。",
+    "explanation": "雇主設置標準對洗手便利性的文字允許鄰近洗手台或提供洗手設施。題幹問的是職場辦法且最近洗手台可用，不能把另一公共場所標準的設備文字搬到這個問題，也不能將條文的二選一讀成必須同時設室內外。",
+    "optionExplanations": [
+      "忽略鄰近選項。",
+      "把或誤當成且。",
+      "正確：符合法規列出的鄰近選項。",
+      "清潔紀錄不能代替盥洗條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "哺集乳室與托兒設施措施設置標準及經費補助辦法（N0040007）；民國 115/04/02 公布／發布；民國 115/05/01 生效；勞動福1字第1150152903A號；第13條明定日期",
+    "explanationSources": [
+      {
+        "title": "哺集乳室與托兒設施措施設置標準及經費補助辦法第3條（115/04/02版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=N0040007"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3562",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3562,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職場哺集乳與托兒｜哺集乳與育兒友善空間",
+    "question": "雇主專室設備預算表只列靠背椅、桌、插座與有蓋桶。就第三條明列基本設備，還須補哪項？",
+    "options": [
+      "飲水過濾機及水質計",
+      "裝設於門邊的掃描器",
+      "母乳儲存專用冰箱",
+      "具聯絡功能的票價機"
+    ],
+    "answer": 2,
+    "solution": "第三條的職場設備列出靠背椅、桌、插座、有蓋桶，以及母乳儲存專用冰箱。題目已列其他四項，故核對清單時要補的是供母乳存放的專用設備，一般座位服務、驗證入口或飲水處理都不是本款補缺項。",
+    "explanation": "第三條的職場設備列出靠背椅、桌、插座、有蓋桶，以及母乳儲存專用冰箱。題目已列其他四項，故核對清單時要補的是供母乳存放的專用設備，一般座位服務、驗證入口或飲水處理都不是本款補缺項。",
+    "optionExplanations": [
+      "飲水設備不能取代專用冰箱。",
+      "門邊掃描器不屬清單。",
+      "正確：是五項基本設備中未列者。",
+      "票價設備不屬法定配置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "哺集乳室與托兒設施措施設置標準及經費補助辦法（N0040007）；民國 115/04/02 公布／發布；民國 115/05/01 生效；勞動福1字第1150152903A號；第13條明定日期",
+    "explanationSources": [
+      {
+        "title": "哺集乳室與托兒設施措施設置標準及經費補助辦法第3條（115/04/02版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=N0040007"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3563",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3563,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職場哺集乳與托兒｜哺集乳與育兒友善空間",
+    "question": "某職場專室使用動線和基本設備都符合，但沒有訂定任何使用規範。依第三條檢核結果為何？",
+    "options": [
+      "仍欠使用規範",
+      "冰箱有標籤就免訂規範",
+      "有自然通風便無須規範",
+      "有明顯標示即免規範"
+    ],
+    "answer": 0,
+    "solution": "第三條把空間位置、環境特徵、基本設備與訂定使用規範分款規定。標示讓人能找到專室，使用規範則處理室內如何使用，兩者功能不一；設備和環境即使合格，也不能免除單獨的管理文件要求。",
+    "explanation": "第三條把空間位置、環境特徵、基本設備與訂定使用規範分款規定。標示讓人能找到專室，使用規範則處理室內如何使用，兩者功能不一；設備和環境即使合格，也不能免除單獨的管理文件要求。",
+    "optionExplanations": [
+      "正確：第四款獨立要求訂定規範。",
+      "冰箱標籤未涵蓋專室的使用。",
+      "通風是另一設置條件。",
+      "標示是容易辨識，不是行為規範。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "哺集乳室與托兒設施措施設置標準及經費補助辦法（N0040007）；民國 115/04/02 公布／發布；民國 115/05/01 生效；勞動福1字第1150152903A號；第13條明定日期",
+    "explanationSources": [
+      {
+        "title": "哺集乳室與托兒設施措施設置標準及經費補助辦法第3條（115/04/02版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=N0040007"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3564",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3564,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職場哺集乳與托兒｜哺集乳與育兒友善空間",
+    "question": "依一百十五年五月一日施行的辦法，某托兒設施屬雇主新興建完成。只問第四條第一項的最高補助額，何者正確？",
+    "options": [
+      "二百萬元",
+      "五百萬元",
+      "四百萬元",
+      "每年一百萬元"
+    ],
+    "answer": 1,
+    "solution": "第四條第一項將新興建完成的托兒設施與已設置的托兒設施分目。依現版本，前者最高五百萬元；後者採每年最高一百萬元的另一種上限。最高是上限，不表示提出申請即核足，也不能用舊版本金額或其他類別混答。",
+    "explanation": "第四條第一項將新興建完成的托兒設施與已設置的托兒設施分目。依現版本，前者最高五百萬元；後者採每年最高一百萬元的另一種上限。最高是上限，不表示提出申請即核足，也不能用舊版本金額或其他類別混答。",
+    "optionExplanations": [
+      "不是本版所定上限。",
+      "正確：現行新興建完成上限為五百萬。",
+      "本版未採四百萬上限。",
+      "每年一百萬是已設置的另一類。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "哺集乳室與托兒設施措施設置標準及經費補助辦法（N0040007）；民國 115/04/02 公布／發布；民國 115/05/01 生效；勞動福1字第1150152903A號；第13條明定日期",
+    "explanationSources": [
+      {
+        "title": "哺集乳室與托兒設施措施設置標準及經費補助辦法第4條（115/04/02版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=4&pcode=N0040007"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3565",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3565,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職場哺集乳與托兒｜哺集乳與育兒友善空間",
+    "question": "托兒設施申報六名合格托育人員的十二個月人事費。只按第四條第二項第二款的單項上限且無其他限縮，最高多少？",
+    "options": [
+      "三十六萬元",
+      "二十五萬元",
+      "三十萬元",
+      "十二萬元"
+    ],
+    "answer": 2,
+    "solution": "托兒設施每人每月最多五千元、每人全年最多六萬元，最多採計五人。題設有六人且均十二個月，但不能把六人全額納入；依五人乘六萬元，算得三十萬元。這不是職場居家式服務的二人上限。",
+    "explanation": "托兒設施每人每月最多五千元、每人全年最多六萬元，最多採計五人。題設有六人且均十二個月，但不能把六人全額納入；依五人乘六萬元，算得三十萬元。這不是職場居家式服務的二人上限。",
+    "optionExplanations": [
+      "多列第六位人員。",
+      "未依每人十二月之上限計算。",
+      "正確：五人乘每人最高六萬元。",
+      "誤套居家式服務二人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "哺集乳室與托兒設施措施設置標準及經費補助辦法（N0040007）；民國 115/04/02 公布／發布；民國 115/05/01 生效；勞動福1字第1150152903A號；第13條明定日期",
+    "explanationSources": [
+      {
+        "title": "哺集乳室與托兒設施措施設置標準及經費補助辦法第4條（115/04/02版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=4&pcode=N0040007"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3566",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3566,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職場哺集乳與托兒｜哺集乳與育兒友善空間",
+    "question": "雇主對一名子女一個月實際減免收托費六百元。只按第四條第二項第四款，該月最高補助多少？",
+    "options": [
+      "五百元",
+      "八百元",
+      "六百元",
+      "四百八十元"
+    ],
+    "answer": 3,
+    "solution": "此單項要同時看每人每月八百元及不得逾實減費用八成，題設只有一月，不觸及每年九千六百的另限。六百乘八成為四百八十，低於每月上限，兩道上限取較嚴格者，不能補到實際減免全額。",
+    "explanation": "此單項要同時看每人每月八百元及不得逾實減費用八成，題設只有一月，不觸及每年九千六百的另限。六百乘八成為四百八十，低於每月上限，兩道上限取較嚴格者，不能補到實際減免全額。",
+    "optionExplanations": [
+      "五百是別的營運費上限。",
+      "只用每月上限而忽略實減比例。",
+      "等同實際減免全額，超過八成。",
+      "正確：六百的八成低於八百。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "哺集乳室與托兒設施措施設置標準及經費補助辦法（N0040007）；民國 115/04/02 公布／發布；民國 115/05/01 生效；勞動福1字第1150152903A號；第13條明定日期",
+    "explanationSources": [
+      {
+        "title": "哺集乳室與托兒設施措施設置標準及經費補助辦法第4條（115/04/02版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=4&pcode=N0040007"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3567",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3567,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職場哺集乳與托兒｜哺集乳與育兒友善空間",
+    "question": "公司向地方主管機關申請哺集乳室補助並受理，詢問主管機關能否到現場訪視。第五條怎麼規定？",
+    "options": [
+      "主管機關得視需要實地訪視",
+      "僅申請人邀請才可實地訪視",
+      "地方審查後不得看現場",
+      "每件必先實地訪視才能受理"
+    ],
+    "answer": 0,
+    "solution": "第五條規定由地方主管機關受理及審查補助申請，並允許主管機關視實際需要實地訪視。使用得表示依個案需要採用，不是每案受理之前要先查，也不是把訪視的發動完全交給申請人，以免失去核對實際情形的功能。",
+    "explanation": "第五條規定由地方主管機關受理及審查補助申請，並允許主管機關視實際需要實地訪視。使用得表示依個案需要採用，不是每案受理之前要先查，也不是把訪視的發動完全交給申請人，以免失去核對實際情形的功能。",
+    "optionExplanations": [
+      "正確：法規賦予視需要訪視的空間。",
+      "條文未以申請人邀請為前提。",
+      "地方初審不會排除訪視。",
+      "並非每件受理前的強制程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "哺集乳室與托兒設施措施設置標準及經費補助辦法（N0040007）；民國 115/04/02 公布／發布；民國 115/05/01 生效；勞動福1字第1150152903A號；第13條明定日期",
+    "explanationSources": [
+      {
+        "title": "哺集乳室與托兒設施措施設置標準及經費補助辦法第5條（115/04/02版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5&pcode=N0040007"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3568",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3568,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職場哺集乳與托兒｜哺集乳與育兒友善空間",
+    "question": "雇主的托兒機構符合基本設立條件，但收托時間與工時錯開。依第六條，補助審查者可否評估這件事？",
+    "options": [
+      "不可，只能看公司資本總額",
+      "可，但限一律使用全國統一班表",
+      "可，兩者配合度是審查項目",
+      "不可，只能看機構核准樓層"
+    ],
+    "answer": 2,
+    "solution": "第六條的補助審查不限設立資格，也看方案能否實際服務受僱者家庭。收托時間與受僱者上下班時間的配合程度，是獨立列舉的審查項目。規定不是強制所有雇主用同一時間表，而是看各案實際吻合程度。",
+    "explanation": "第六條的補助審查不限設立資格，也看方案能否實際服務受僱者家庭。收托時間與受僱者上下班時間的配合程度，是獨立列舉的審查項目。規定不是強制所有雇主用同一時間表，而是看各案實際吻合程度。",
+    "optionExplanations": [
+      "資本額不會排除配合度。",
+      "沒有全國統一班表前提。",
+      "正確：直接列入補助個案審查。",
+      "基本設立條件不代替補助審查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "哺集乳室與托兒設施措施設置標準及經費補助辦法（N0040007）；民國 115/04/02 公布／發布；民國 115/05/01 生效；勞動福1字第1150152903A號；第13條明定日期",
+    "explanationSources": [
+      {
+        "title": "哺集乳室與托兒設施措施設置標準及經費補助辦法第6條（115/04/02版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=6&pcode=N0040007"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3569",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3569,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職場哺集乳與托兒｜哺集乳與育兒友善空間",
+    "question": "雇主只申請哺集乳室補助，不申請托兒設施或措施。第七條第一項明列附件為哪兩件？",
+    "options": [
+      "實施計畫與設立許可影本",
+      "申請書與實施計畫",
+      "申請書與子女托兒名冊",
+      "設立許可影本與薪資清冊"
+    ],
+    "answer": 1,
+    "solution": "第七條按補助項目區分文件。單純哺集乳室申請所列的是申請書與實施計畫；子女托兒名冊、機構設立許可或托育人員薪資清冊是其他項目才需要的資料。不能把用以證明已成立托兒機構的文件，當成專室案通用附件。",
+    "explanation": "第七條按補助項目區分文件。單純哺集乳室申請所列的是申請書與實施計畫；子女托兒名冊、機構設立許可或托育人員薪資清冊是其他項目才需要的資料。不能把用以證明已成立托兒機構的文件，當成專室案通用附件。",
+    "optionExplanations": [
+      "缺申請書且混入他類設立文件。",
+      "正確：正好為第一項兩件。",
+      "誤帶入托兒補助的人員名冊。",
+      "兩件均非單純專室所列。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "哺集乳室與托兒設施措施設置標準及經費補助辦法（N0040007）；民國 115/04/02 公布／發布；民國 115/05/01 生效；勞動福1字第1150152903A號；第13條明定日期",
+    "explanationSources": [
+      {
+        "title": "哺集乳室與托兒設施措施設置標準及經費補助辦法第7條（115/04/02版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=N0040007"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3570",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3570,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職場哺集乳與托兒｜哺集乳與育兒友善空間",
+    "question": "雇主申請職場居家式托育服務的人事費補助，基本證明均齊全。第七條要求就此人事費另附什麼？",
+    "options": [
+      "受僱者年度出缺勤紀錄",
+      "購買遊具的設備型錄",
+      "營業地址產權證明",
+      "委託或聘僱契約"
+    ],
+    "answer": 3,
+    "solution": "第七條第三項對居家式托育服務的一般文件列有實施計畫及兩種登記證明等，而申請其中人事費時，還必須另具委託或聘僱契約。設備清冊可涉及另一補助內容，但不能證明專業托育人員的契約或聘任關係。",
+    "explanation": "第七條第三項對居家式托育服務的一般文件列有實施計畫及兩種登記證明等，而申請其中人事費時，還必須另具委託或聘僱契約。設備清冊可涉及另一補助內容，但不能證明專業托育人員的契約或聘任關係。",
+    "optionExplanations": [
+      "員工出勤不等同托育人員受聘。",
+      "設備型錄非人事費加附。",
+      "地址產權不是本項文件。",
+      "正確：能證明托育人員關係的加附文件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "哺集乳室與托兒設施措施設置標準及經費補助辦法（N0040007）；民國 115/04/02 公布／發布；民國 115/05/01 生效；勞動福1字第1150152903A號；第13條明定日期",
+    "explanationSources": [
+      {
+        "title": "哺集乳室與托兒設施措施設置標準及經費補助辦法第7條（115/04/02版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=N0040007"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3571",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3571,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職場哺集乳與托兒｜哺集乳與育兒友善空間",
+    "question": "某托兒設施由場所出租方式交專業團體經營，且經營團體自負盈虧。就第八條第一項的不得再申請限制，例外怎麼規定？",
+    "options": [
+      "須由承租房東負擔經營虧損才排除",
+      "得不受該項不得再申請限制",
+      "只要出租即完全免除其他審查",
+      "免除整部辦法全部補助資格條件"
+    ],
+    "answer": 1,
+    "solution": "第八條第二項針對托兒設施採公辦民營或出租場所委由專業團體經營、且該團體自負盈虧的情形，容許不受第一項限制。這只是特定排除條款，能否獲補助仍須按其他法定條件查核，不能把可不受一項限制當作核定。",
+    "explanation": "第八條第二項針對托兒設施採公辦民營或出租場所委由專業團體經營、且該團體自負盈虧的情形，容許不受第一項限制。這只是特定排除條款，能否獲補助仍須按其他法定條件查核，不能把可不受一項限制當作核定。",
+    "optionExplanations": [
+      "恰與團體自負盈虧的前提相反。",
+      "正確：同時符合出租、專業團體及自負盈虧。",
+      "漏掉專業經營、自負盈虧及其他審查。",
+      "將局部例外誤作全部免除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "哺集乳室與托兒設施措施設置標準及經費補助辦法（N0040007）；民國 115/04/02 公布／發布；民國 115/05/01 生效；勞動福1字第1150152903A號；第13條明定日期",
+    "explanationSources": [
+      {
+        "title": "哺集乳室與托兒設施措施設置標準及經費補助辦法第8條（115/04/02版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=8&pcode=N0040007"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3572",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3572,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職場哺集乳與托兒｜哺集乳與育兒友善空間",
+    "question": "企業已經領取哺集乳室補助，確定把款項挪作與指定用途不符的用途。依第九條的處置為何？",
+    "options": [
+      "主管機關僅得口頭勸導改正",
+      "主管機關應予追繳",
+      "主管機關須等報稅後才能抵扣",
+      "主管機關只能要求下年度重編計畫"
+    ],
+    "answer": 1,
+    "solution": "第九條將領取補助後確實按計畫和經費用途執行列為義務。若與指定用途不符，主管機關應追繳，並非只須改善未來作法；企業日後補列會計科目，不能改變已核定經費應按指定用途支出的規範。",
+    "explanation": "第九條將領取補助後確實按計畫和經費用途執行列為義務。若與指定用途不符，主管機關應追繳，並非只須改善未來作法；企業日後補列會計科目，不能改變已核定經費應按指定用途支出的規範。",
+    "optionExplanations": [
+      "僅勸導少了明定追繳。",
+      "正確：追繳是明文處置。",
+      "報稅與否不是本條前提。",
+      "將來重提不能代替對既有款項處理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "哺集乳室與托兒設施措施設置標準及經費補助辦法（N0040007）；民國 115/04/02 公布／發布；民國 115/05/01 生效；勞動福1字第1150152903A號；第13條明定日期",
+    "explanationSources": [
+      {
+        "title": "哺集乳室與托兒設施措施設置標準及經費補助辦法第9條（115/04/02版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=9&pcode=N0040007"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3573",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3573,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職場哺集乳與托兒｜哺集乳與育兒友善空間",
+    "question": "審核題庫引用一百十五年勞動部修正版，要標明修正版何時施行。哪一日期正確？",
+    "options": [
+      "一百十五年四月二日",
+      "一百十五年四月四日",
+      "一百十五年六月一日",
+      "一百十五年五月一日"
+    ],
+    "answer": 3,
+    "solution": "該辦法於一百十五年四月二日發布修正，末條明寫一百十五年五月一日施行。有明定具體日期即採該日期，不能把發布日當成生效日，也不以對僅寫自發布日施行的規範所用的一般算法取代指定日。",
+    "explanation": "該辦法於一百十五年四月二日發布修正，末條明寫一百十五年五月一日施行。有明定具體日期即採該日期，不能把發布日當成生效日，也不以對僅寫自發布日施行的規範所用的一般算法取代指定日。",
+    "optionExplanations": [
+      "四月二日是修正發布。",
+      "誤用自發布起算至第三日。",
+      "末條並未指定六月。",
+      "正確：直取末條明定的五月一日。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "哺集乳室與托兒設施措施設置標準及經費補助辦法（N0040007）；民國 115/04/02 公布／發布；民國 115/05/01 生效；勞動福1字第1150152903A號；第13條明定日期",
+    "explanationSources": [
+      {
+        "title": "哺集乳室與托兒設施措施設置標準及經費補助辦法第13條（115/04/02版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=13&pcode=N0040007"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3035",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3035,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "圖甲的教學薄殼內是兩族連續纖維束交織成網；圖乙另展示混凝土中的分散短纖維。同學想用圖甲標示的兩個網格軸直接解讀圖乙。哪裡不妥？",
+    "options": [
+      "短纖維一律沿圖的水平軸",
+      "連續網格必然沒有方向性",
+      "短纖維圖本身無連續束軸",
+      "只看基材顏色即可判定所有纖維方向"
+    ],
+    "answer": 2,
+    "solution": "連續纖維格網有可追蹤的線束路徑，圖上方向可以用束軸來標記。分散短纖維則沒有同一種連續網格幾何，是否存在偏向需由自己的分布證據說明。兩者都可含有纖維，但不能把其中一種的坐標系不經檢查地套到另一種。",
+    "explanation": "連續纖維格網有可追蹤的線束路徑，圖上方向可以用束軸來標記。分散短纖維則沒有同一種連續網格幾何，是否存在偏向需由自己的分布證據說明。兩者都可含有纖維，但不能把其中一種的坐標系不經檢查地套到另一種。",
+    "optionExplanations": [
+      "分布方向並未由題圖指定。",
+      "兩族束軸正代表具有方向資訊。",
+      "正確：先分辨材料內是連續束還是分散單纖維。",
+      "基材顏色不會告知纖維取向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scholzen、Chudoba、Hegger：Thin-walled shell structures made of textile-reinforced concrete，RWTH Aachen 原始建築案例",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/suco.201300071"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3036",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3036,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "某縮尺格網在經向有 10 股、每股名義面積 1.4 mm²；緯向有 8 股、每股名義面積 1.1 mm²。只求沿經向軸拉伸時與該方向平行的纖維束名義面積。",
+    "options": [
+      "22.8 mm²",
+      "8.8 mm²",
+      "15.4 mm²",
+      "14.0 mm²"
+    ],
+    "answer": 3,
+    "solution": "題目特別把面積限於軸線平行於拉向的經束，而不是問混凝土和全部格網組成的總截面。先依方向選取十股，再乘一股的名義面積。這項幾何計數還沒有納入其他方向轉換、材料界面或實際的傳力效率。",
+    "explanation": "題目特別把面積限於軸線平行於拉向的經束，而不是問混凝土和全部格網組成的總截面。先依方向選取十股，再乘一股的名義面積。這項幾何計數還沒有納入其他方向轉換、材料界面或實際的傳力效率。",
+    "optionExplanations": [
+      "把交叉方向束也直接加進。",
+      "這是緯向八股的面積。",
+      "錯用不符合題設的股數。",
+      "正確：只計平行經向十股。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scholzen、Chudoba、Hegger：Thin-walled shell structures made of textile-reinforced concrete，RWTH Aachen 原始建築案例",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/suco.201300071"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3037",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3037,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "教具上的格網剛好轉過直角；原本有 6 股每股 2 mm² 的方向沿東西，而另一方向為 4 股每股 1 mm²。若材料和網格形狀皆不變，旋轉後沿東西方向的束面積為何？",
+    "options": [
+      "12 mm²",
+      "16 mm²",
+      "8 mm²",
+      "4 mm²"
+    ],
+    "answer": 3,
+    "solution": "旋轉格網不改動任何纖維的截面積，卻會把原來南北的束轉到目前的東西方向。從新的全域方位看，要用原來另一族的股數和每股面積，不能沿用舊表中東西方向的總值，也不必將兩族全部加起來。",
+    "explanation": "旋轉格網不改動任何纖維的截面積，卻會把原來南北的束轉到目前的東西方向。從新的全域方位看，要用原來另一族的股數和每股面積，不能沿用舊表中東西方向的總值，也不必將兩族全部加起來。",
+    "optionExplanations": [
+      "仍是原來的東西族。",
+      "兩族面積總和不是新方位上的面積。",
+      "使用了另一族的每股面積。",
+      "正確：取經旋轉後平行東西的四股。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scholzen、Chudoba、Hegger：Thin-walled shell structures made of textile-reinforced concrete，RWTH Aachen 原始建築案例",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/suco.201300071"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3038",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3038,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "一個純教學薄殼拉條只有一族纖維與量測方向平行，並指定在該讀值下只由它承受 1.8 kN 軸力。題設纖維總面積 12 mm²。只問這族纖維的名義平均拉應力。",
+    "options": [
+      "150 MPa",
+      "15 MPa",
+      "21600 MPa",
+      "0.150 MPa"
+    ],
+    "answer": 0,
+    "solution": "平均應力應用指定的力除以承擔此力的截面積。力以千牛給出，要先成為一千八百牛，除十二平方毫米後得到牛每平方毫米，也就是百萬帕。本題假設已分離該族軸力，不是由整片薄殼的外力自行猜測材料的力分配。",
+    "explanation": "平均應力應用指定的力除以承擔此力的截面積。力以千牛給出，要先成為一千八百牛，除十二平方毫米後得到牛每平方毫米，也就是百萬帕。本題假設已分離該族軸力，不是由整片薄殼的外力自行猜測材料的力分配。",
+    "optionExplanations": [
+      "正確：一千八百除十二。",
+      "小數位短少十倍。",
+      "將力與面積相乘。",
+      "漏千牛轉牛。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RWTH Aachen 原始研究：碳纖維格網補強混凝土黏結與裂紋在反覆作用下的觀察",
+        "url": "https://publications.rwth-aachen.de/record/1005443/files/1005443.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3039",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3039,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "報告把纖維一族面積寫成「每公尺寬度 34 mm²」。教學試條寬 0.50 m，且題設格網均布不計邊界取整。此條在同一方向的名義纖維面積為何？",
+    "options": [
+      "17 mm²",
+      "68 mm²",
+      "0.017 mm²",
+      "34 mm²"
+    ],
+    "answer": 0,
+    "solution": "每公尺給的面積是用試條寬度正規化的數字。若題目要求半公尺寬的同一方向區域，先讓兩筆寬度都以公尺表示，再乘實際寬度。這不是用纖維截面除試條厚度算出的應力，也不涉及零星纖維股的取整。",
+    "explanation": "每公尺給的面積是用試條寬度正規化的數字。若題目要求半公尺寬的同一方向區域，先讓兩筆寬度都以公尺表示，再乘實際寬度。這不是用纖維截面除試條厚度算出的應力，也不涉及零星纖維股的取整。",
+    "optionExplanations": [
+      "正確：三十四乘零點五公尺。",
+      "將試條寬度錯放在分母。",
+      "把寬度的單位換算誤套到結果。",
+      "這是整公尺寬的名義值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scholzen、Chudoba、Hegger：Thin-walled shell structures made of textile-reinforced concrete，RWTH Aachen 原始建築案例",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/suco.201300071"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3040",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3040,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "在格網補強的細粒混凝土薄殼示意中，要觀察一族連續束的局部伸長。量線兩端若分別設在兩股平行但不同的束上，能否直接把所得變形當成單股束的伸長？",
+    "options": [
+      "不能；須確認同一束的標距",
+      "能；材料相同使各點變位相同",
+      "能；兩股方向平行就一定是同一組標點",
+      "只能把毫米改成牛頓就能求得股伸長"
+    ],
+    "answer": 0,
+    "solution": "單股伸長是同一股束上兩個位置之間的距離差。兩條平行束可能各有自己的變形和局部位置改變；如果測點跨束，就不能只從方向平行把它改稱成單一紗束的軸變形。量測分析前應先把每個端點對到實物。",
+    "explanation": "單股伸長是同一股束上兩個位置之間的距離差。兩條平行束可能各有自己的變形和局部位置改變；如果測點跨束，就不能只從方向平行把它改稱成單一紗束的軸變形。量測分析前應先把每個端點對到實物。",
+    "optionExplanations": [
+      "正確：正確分辨同一股上的量線與跨股觀測。",
+      "同材料不會保證局部變位相等。",
+      "平行不等於同一條材料路徑。",
+      "更改量綱不能修正兩端位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RWTH Aachen 原始研究：碳纖維格網補強混凝土黏結與裂紋在反覆作用下的觀察",
+        "url": "https://publications.rwth-aachen.de/record/1005443/files/1005443.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3041",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3041,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "兩張同一試件的圖，甲用實線畫纖維網格，乙另用短線標出裂紋。若想比較裂紋與纖維束的相交角，關鍵前提為何？",
+    "options": [
+      "先把裂紋寬度換成角度即可",
+      "兩圖對位後比較同處線向",
+      "取任意裂紋角，和任意纖維束角直接相加",
+      "只依照短線與長線的顏色判定角度"
+    ],
+    "answer": 1,
+    "solution": "相交角不是可從單一圖獨立取得的長度，必須在同一空間位置上找兩條線的方向。圖若使用不同參考基準或比例，應先完成對位再取角；不同層次的線也要依圖例辨認，避免把纖維格距或裂紋寬度當成角度資料。",
+    "explanation": "相交角不是可從單一圖獨立取得的長度，必須在同一空間位置上找兩條線的方向。圖若使用不同參考基準或比例，應先完成對位再取角；不同層次的線也要依圖例辨認，避免把纖維格距或裂紋寬度當成角度資料。",
+    "optionExplanations": [
+      "裂寬與相交角是不同物理量。",
+      "正確：對齊坐標並採用相同觀察位置。",
+      "兩個方向不一定來自同一交點。",
+      "顏色只能作圖層區別，並不直接給角。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RWTH Aachen 原始研究：碳纖維格網補強混凝土黏結與裂紋在反覆作用下的觀察",
+        "url": "https://publications.rwth-aachen.de/record/1005443/files/1005443.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3042",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3042,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "教具中一族纖維束在板面被標為與 x 軸夾角 30°，另一族同向平面內夾角 120°。若裂紋線沿 x 軸，只比較幾何上的較小夾角，兩族分別是多少？",
+    "options": [
+      "30°、60°",
+      "30°、120°",
+      "30°、90°",
+      "60°、30°"
+    ],
+    "answer": 0,
+    "solution": "裂紋線與纖維束軸在本題是沒有箭頭的直線，兩線角取相同方向或反方向表示時的較小值。第一族和正軸原本就在銳角；另一族與正軸成鈍角，應以一百八十度減去該鈍角，取其銳角補角。兩族之間雖然互相垂直，和裂紋的夾角仍要分別量。",
+    "explanation": "裂紋線與纖維束軸在本題是沒有箭頭的直線，兩線角取相同方向或反方向表示時的較小值。第一族和正軸原本就在銳角；另一族與正軸成鈍角，應以一百八十度減去該鈍角，取其銳角補角。兩族之間雖然互相垂直，和裂紋的夾角仍要分別量。",
+    "optionExplanations": [
+      "正確：三十與一百八十減一百二十。",
+      "未將第二個鈍角改為較小線夾角。",
+      "把兩族互為直角誤寫成各自和裂線成直角。",
+      "兩族指定次序被交換。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RWTH Aachen 原始研究：碳纖維格網補強混凝土黏結與裂紋在反覆作用下的觀察",
+        "url": "https://publications.rwth-aachen.de/record/1005443/files/1005443.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3043",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3043,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "假想格網混凝土拉伸片的兩個細裂紋分別開口 0.18、0.12 mm，未裂材料在同一標距內另伸長 0.10 mm。同向且不重疊，總伸長多少？",
+    "options": [
+      "0.20 mm",
+      "0.40 mm",
+      "0.04 mm",
+      "0.30 mm"
+    ],
+    "answer": 1,
+    "solution": "在題設的一維量線中，裂紋造成距離跳躍，完整材料則在兩道裂紋之外持續伸長。三項長度沿同一方向且沒有重疊，因此可以加總得到整條標距的變化。若只加裂縫寬度，便遺漏了尚未開裂部分的變形。",
+    "explanation": "在題設的一維量線中，裂紋造成距離跳躍，完整材料則在兩道裂紋之外持續伸長。三項長度沿同一方向且沒有重疊，因此可以加總得到整條標距的變化。若只加裂縫寬度，便遺漏了尚未開裂部分的變形。",
+    "optionExplanations": [
+      "未按題意把三項都列入。",
+      "正確：三項分量合計。",
+      "錯將未裂區伸長當成負向抵銷。",
+      "只是兩道裂縫的開口合計。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RWTH Aachen 原始研究：碳纖維格網補強混凝土黏結與裂紋在反覆作用下的觀察",
+        "url": "https://publications.rwth-aachen.de/record/1005443/files/1005443.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3044",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3044,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "紙上拉伸格網試片的相同標距內，甲只觀察到一條裂紋開口 0.36 mm；乙觀察到三條各 0.12 mm。只就已記錄的裂紋，何項正確？",
+    "options": [
+      "兩試件必具有相同總伸長及材料應力",
+      "乙的開口總和比甲大三倍",
+      "開口總和相同，最大單縫開口不同",
+      "甲乙的最大單縫開口相同"
+    ],
+    "answer": 2,
+    "solution": "單條最大開口和全標距內裂縫開口的總和是兩個指標。乙的三條小縫總和和甲的單一裂縫一樣，但最大一道較小。完整材料的伸長與其他未觀察變形並未給定，因此總伸長或應力都不能從這些數字推出。",
+    "explanation": "單條最大開口和全標距內裂縫開口的總和是兩個指標。乙的三條小縫總和和甲的單一裂縫一樣，但最大一道較小。完整材料的伸長與其他未觀察變形並未給定，因此總伸長或應力都不能從這些數字推出。",
+    "optionExplanations": [
+      "材料伸長和應力不只由已測裂寬決定。",
+      "三倍數量被各裂縫較小的開口抵銷。",
+      "正確：分別比較總和與逐條最大值。",
+      "最大單縫是零點三六對零點一二。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RWTH Aachen 原始研究：碳纖維格網補強混凝土黏結與裂紋在反覆作用下的觀察",
+        "url": "https://publications.rwth-aachen.de/record/1005443/files/1005443.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3045",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3045,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "同樣標距、同樣材料且相同方向的一個理想網束教具，以 3 股相同線彈性束並聯。假設每股勁度 0.8 kN/mm、彼此具有共同伸長 0.5 mm。只求這組束力合計。",
+    "options": [
+      "0.13 kN",
+      "2.40 kN",
+      "1.20 kN",
+      "0.40 kN"
+    ],
+    "answer": 2,
+    "solution": "共同伸長的各股以單股勁度乘自身的伸長得到力，然後按同一方向把三股作用相加。這是題目明定的並聯和共同位移結果，不能換成串聯公式，也不宣稱實體內的各束無需檢驗便同樣受力。",
+    "explanation": "共同伸長的各股以單股勁度乘自身的伸長得到力，然後按同一方向把三股作用相加。這是題目明定的並聯和共同位移結果，不能換成串聯公式，也不宣稱實體內的各束無需檢驗便同樣受力。",
+    "optionExplanations": [
+      "將本應相加的分力除以股數。",
+      "是合勁度的數字而非作用量。",
+      "正確：每股零點四千牛，共三股。",
+      "是單一股受力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scholzen、Chudoba、Hegger：Thin-walled shell structures made of textile-reinforced concrete，RWTH Aachen 原始建築案例",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/suco.201300071"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3046",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3046,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "薄殼試驗用局部圖像量測格網方向的裂縫。甲區沒有照片；乙區的儀器解析度為 0.02 mm，且沒有可辨識裂縫。哪個註記正確？",
+    "options": [
+      "甲沒有數字，所以可直接補成和乙相同",
+      "乙有一條確定寬度為 0.02 mm 的裂縫",
+      "甲乙已證實完全沒有裂縫",
+      "甲缺測；乙在解析度內未見裂縫"
+    ],
+    "answer": 3,
+    "solution": "沒拍到一處與拍到但沒有辨認出特徵，在證據上不能混寫。乙的結論受解析度、拍攝位置及條件限制，不保證更細微的縫不存在；甲則沒有可用照片，應保留缺測。這種區分讓後續比較不會把未收集的資料誤記為零。",
+    "explanation": "沒拍到一處與拍到但沒有辨認出特徵，在證據上不能混寫。乙的結論受解析度、拍攝位置及條件限制，不保證更細微的縫不存在；甲則沒有可用照片，應保留缺測。這種區分讓後續比較不會把未收集的資料誤記為零。",
+    "optionExplanations": [
+      "另一個區域的結果並不能移到甲。",
+      "解析度不是實測裂縫值。",
+      "兩種狀態皆不支持絕對沒有。",
+      "正確：保留缺測和受解析度限制的觀察。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RWTH Aachen 原始研究：碳纖維格網補強混凝土黏結與裂紋在反覆作用下的觀察",
+        "url": "https://publications.rwth-aachen.de/record/1005443/files/1005443.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3047",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3047,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "同一截面相隔 8 mm 的兩支長向錶，在同時刻分別量得 +300 與 −100 με。紙上模型採平截面，且兩錶沿相同局部軸。只求該剖面應變斜率的量值。",
+    "options": [
+      "50 m⁻¹",
+      "0.050 m⁻¹",
+      "0.50 m⁻¹",
+      "0.025 m⁻¹"
+    ],
+    "answer": 1,
+    "solution": "截面線性應變的斜率等於兩點應變差除以垂直間距。四百微應變先換成無因次，八毫米再換成公尺，才能得到每公尺的斜率。此值與溫度或基準造成的共同應變可區分，且沒有直接提供個別紗束應力。",
+    "explanation": "截面線性應變的斜率等於兩點應變差除以垂直間距。四百微應變先換成無因次，八毫米再換成公尺，才能得到每公尺的斜率。此值與溫度或基準造成的共同應變可區分，且沒有直接提供個別紗束應力。",
+    "optionExplanations": [
+      "未將微應變按百萬分之一換算完整。",
+      "正確：零點零零零四除零點零零八。",
+      "轉換差一個十倍。",
+      "錯將兩帶符號讀值相加而非相減。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scholzen、Chudoba、Hegger：Thin-walled shell structures made of textile-reinforced concrete，RWTH Aachen 原始建築案例",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/suco.201300071"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3048",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3048,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "一份格網薄殼報告說「兩片試條在相同應變下，未開裂時的量測軸向力不同」，但兩片寬度也不同。如何較慎重比較不同試片的整體反應？",
+    "options": [
+      "把寬度值加到力的讀值",
+      "只看力最大的就認定某一束較強",
+      "直接以相同應變表示兩片試條的外力完全相同",
+      "並列兩者原力及單位寬度軸力"
+    ],
+    "answer": 3,
+    "solution": "試條較寬時可能包含更多的基材截面及格網，不適合直接把總力差全歸於材料差異。若試驗目的是比較對應的單位寬度表現，可先使用明確寬度正規化，再核對各自纖維方向及材料條件；原始量測力也不應丟掉。",
+    "explanation": "試條較寬時可能包含更多的基材截面及格網，不適合直接把總力差全歸於材料差異。若試驗目的是比較對應的單位寬度表現，可先使用明確寬度正規化，再核對各自纖維方向及材料條件；原始量測力也不應丟掉。",
+    "optionExplanations": [
+      "不同量綱不能相加。",
+      "總力還受實際寬度影響。",
+      "共同應變不是總力相同的充分條件。",
+      "正確：利用一致寬度定義並保留上下文。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scholzen、Chudoba、Hegger：Thin-walled shell structures made of textile-reinforced concrete，RWTH Aachen 原始建築案例",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/suco.201300071"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3049",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3049,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "教學把同一族束視為純軸向線性彈簧，甲乙兩試片長度及材料相同；甲有 5 股，乙有 8 股，單股完全相同，合力等大。甲乙伸長比為何？",
+    "options": [
+      "8：5",
+      "5：8",
+      "64：25",
+      "1：1"
+    ],
+    "answer": 0,
+    "solution": "相同長度材料下，每股的軸向勁度一致，總勁度正比於同時受力的股數。在相同作用力下伸長和總勁度成反比，因此股數較少的甲較長。這個判斷使用題定並聯假設，不是對任意實體薄殼的伸長上限。",
+    "explanation": "相同長度材料下，每股的軸向勁度一致，總勁度正比於同時受力的股數。在相同作用力下伸長和總勁度成反比，因此股數較少的甲較長。這個判斷使用題定並聯假設，不是對任意實體薄殼的伸長上限。",
+    "optionExplanations": [
+      "正確：總力相同時分配到八股的試片較小。",
+      "把剛度比直接當伸長比。",
+      "未出現股數平方項。",
+      "股數不同而共同外力相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scholzen、Chudoba、Hegger：Thin-walled shell structures made of textile-reinforced concrete，RWTH Aachen 原始建築案例",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/suco.201300071"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3050",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3050,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "某模型的混凝土標面量到 +0.22 mm，裸露的一族格網端點量到 +0.15 mm。兩錶同軸同時用相同基準。若報告定義混凝土相對格網為正次序，兩者相對值是多少？",
+    "options": [
+      "+0.22 mm",
+      "+0.37 mm",
+      "−0.07 mm",
+      "+0.07 mm"
+    ],
+    "answer": 3,
+    "solution": "依題目先取混凝土讀值，扣除同一基準下的格網位置變化。兩者都沿同一正軸並均取正，但差量只保留混凝土較多移動的部分。這個數字是特定兩個測點的相對值，不能不加位置和量線說明就泛稱整體黏結變形。",
+    "explanation": "依題目先取混凝土讀值，扣除同一基準下的格網位置變化。兩者都沿同一正軸並均取正，但差量只保留混凝土較多移動的部分。這個數字是特定兩個測點的相對值，不能不加位置和量線說明就泛稱整體黏結變形。",
+    "optionExplanations": [
+      "漏扣格網本身的位置變化。",
+      "把兩筆同向值相加。",
+      "交換觀察物與參考物的次序。",
+      "正確：零點二二減零點一五。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RWTH Aachen 原始研究：碳纖維格網補強混凝土黏結與裂紋在反覆作用下的觀察",
+        "url": "https://publications.rwth-aachen.de/record/1005443/files/1005443.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3051",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3051,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "同一格網補強薄殼設了兩組小試片：一組沿經向拉伸，另一組用四點彎曲；報告把兩曲線的峰值都叫做「沿經向拉力」。何者是較正確的統計標籤？",
+    "options": [
+      "只要彎曲試片同寬，整筆荷載就等於網束拉力",
+      "兩條曲線名稱相同便可把峰值相加",
+      "區分直接拉力和彎曲施力",
+      "兩試驗必可按數值直接排名"
+    ],
+    "answer": 2,
+    "solution": "直接拉伸試片的外力沿標距作用；彎曲試驗施力配合支承會在截面引起彎矩和其他內力。除非另用適當截面分析或獨立量測，不能把施力機的讀值直接命名為某族束的內力。分開物理量可避免把不同試驗當同一種性能。",
+    "explanation": "直接拉伸試片的外力沿標距作用；彎曲試驗施力配合支承會在截面引起彎矩和其他內力。除非另用適當截面分析或獨立量測，不能把施力機的讀值直接命名為某族束的內力。分開物理量可避免把不同試驗當同一種性能。",
+    "optionExplanations": [
+      "同寬不能建立施力與單一補強力的等值。",
+      "加總不具有指定的物理意義。",
+      "正確：載入方向與輸出物理量並不相同。",
+      "兩種試驗不能只比較外力峰值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scholzen、Chudoba、Hegger：Thin-walled shell structures made of textile-reinforced concrete，RWTH Aachen 原始建築案例",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/suco.201300071"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3052",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3052,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "教具用二維向量表示同一點內兩族纖維合力。第一族 6 kN 沿正 x，第二族 8 kN 沿正 y，兩力對同一小板自由體均為外部作用。合力與正 x 軸夾角約多少？",
+    "options": [
+      "36.9°",
+      "45.0°",
+      "53.1°",
+      "14.0°"
+    ],
+    "answer": 2,
+    "solution": "先畫兩個互相垂直的分量，角度從正水平軸起量，故以正垂直分量八除以水平六，再取反正切。所得角度在第一象限且較靠近正垂直軸；結果是題設兩力合向量的方向，不是纖維束本身的交角。",
+    "explanation": "先畫兩個互相垂直的分量，角度從正水平軸起量，故以正垂直分量八除以水平六，再取反正切。所得角度在第一象限且較靠近正垂直軸；結果是題設兩力合向量的方向，不是纖維束本身的交角。",
+    "optionExplanations": [
+      "這是從正垂直軸起量的互補角。",
+      "只有兩方向分量相等才落主對角線。",
+      "正確：以八除六再取反正切。",
+      "誤把兩分量的合計當角度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scholzen、Chudoba、Hegger：Thin-walled shell structures made of textile-reinforced concrete，RWTH Aachen 原始建築案例",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/suco.201300071"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3053",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3053,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "報告將「纖維束方向逆轉」寫成「束軸方向旋轉 180°，但網格幾何不變」。若只問不分頭尾的兩道線交角，此重新標法是否改變它？",
+    "options": [
+      "不變，仍是同一條幾何軸",
+      "需要從纖維材料強度推算才知道",
+      "必增加 180°",
+      "必變成原本的一半"
+    ],
+    "answer": 0,
+    "solution": "題目問的是兩條無頭尾幾何線的較小夾角。把同一束線上使用的正向箭頭反過來，雖會改變有號分量的書寫，卻沒有改變該條幾何線占據的位置。原交角因此可維持，不必從材料數據回推線幾何。",
+    "explanation": "題目問的是兩條無頭尾幾何線的較小夾角。把同一束線上使用的正向箭頭反過來，雖會改變有號分量的書寫，卻沒有改變該條幾何線占據的位置。原交角因此可維持，不必從材料數據回推線幾何。",
+    "optionExplanations": [
+      "正確：重新標正向不等於轉動無向束線。",
+      "強度與幾何夾角的定義無關。",
+      "混淆有向方位及無向線夾角。",
+      "沒有讓方向線變更成半角的動作。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scholzen、Chudoba、Hegger：Thin-walled shell structures made of textile-reinforced concrete，RWTH Aachen 原始建築案例",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/suco.201300071"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3054",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3054,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "紙上混凝土格網試件兩次循環都量同一組光學標點。循環一的最大跨縫開口 0.20 mm，循環二最大 0.25 mm。僅靠這兩數，能否求出循環二卸載完畢後的殘餘開口？",
+    "options": [
+      "可以，兩峰值相減就是殘餘開口",
+      "不能，須有零力或題定卸載終點的讀值",
+      "可以，殘餘開口必等於較大的峰值",
+      "可以，兩峰值平均就是殘餘開口"
+    ],
+    "answer": 1,
+    "solution": "裂縫的最大開口發生在某一載入階段，殘餘開口則應從卸載結束狀態讀取。兩組峰值只比較各循環的最大反應，未描述卸載時縮回多少。要判定殘餘值，應用指定的回復基準及同一組量線，不能從峰值差倒推。",
+    "explanation": "裂縫的最大開口發生在某一載入階段，殘餘開口則應從卸載結束狀態讀取。兩組峰值只比較各循環的最大反應，未描述卸載時縮回多少。要判定殘餘值，應用指定的回復基準及同一組量線，不能從峰值差倒推。",
+    "optionExplanations": [
+      "峰值增量不是卸載後剩餘。",
+      "正確：要取得題問的不同載入狀態。",
+      "最大值不必然維持至終點。",
+      "平均峰值也不提供卸載路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RWTH Aachen 原始研究：碳纖維格網補強混凝土黏結與裂紋在反覆作用下的觀察",
+        "url": "https://publications.rwth-aachen.de/record/1005443/files/1005443.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3055",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3055,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "薄殼對照試驗，兩批用同一片名義纖維網，但測試結果不同；第二批格網相對試驗拉向轉動，且同時更換細粒混凝土。可否單憑這兩批數據斷定差異必全由網格方向造成？",
+    "options": [
+      "可以，因為試驗命名為方向對照",
+      "可以，纖維網名稱相同能排除其他變動",
+      "不可，因任何兩批資料永遠無法比較",
+      "不可，方向與基材有兩個共同變動的因素"
+    ],
+    "answer": 3,
+    "solution": "當兩個候選因素一起變動，現有對照不會告知究竟哪一個造成差異，也無法排除彼此互動。可以如實報告兩批反應不同，但要談單一方向效果，須有控制混凝土材料的對照、因子試驗，或其他能隔離各自影響的證據。",
+    "explanation": "當兩個候選因素一起變動，現有對照不會告知究竟哪一個造成差異，也無法排除彼此互動。可以如實報告兩批反應不同，但要談單一方向效果，須有控制混凝土材料的對照、因子試驗，或其他能隔離各自影響的證據。",
+    "optionExplanations": [
+      "名稱無法修正實際試驗配置。",
+      "基材題設已更換。",
+      "在適當控制後仍可比較。",
+      "正確：兩個變因混雜，不能作單一歸因。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RWTH Aachen 原始研究：碳纖維格網補強混凝土黏結與裂紋在反覆作用下的觀察",
+        "url": "https://publications.rwth-aachen.de/record/1005443/files/1005443.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3056",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3056,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "教室將一小張試驗光學裂紋圖縮放為原始圖比例的 1.5 倍。新圖片上的裂縫線段長 12 mm，而原圖的比例尺標記顯示原圖每 1 mm 對應試件 2 mm。試件中這條投影線段長多少？",
+    "options": [
+      "24 mm",
+      "16 mm",
+      "8 mm",
+      "36 mm"
+    ],
+    "answer": 1,
+    "solution": "先將新圖片度量還原至有明確比例尺的原始圖。十二毫米除以一點五，代表原圖線長八毫米。再用原圖每一毫米對應試件兩毫米來乘，得到十六毫米；不可直接把放大圖數量拿去乘仍屬原圖的比例因子。",
+    "explanation": "先將新圖片度量還原至有明確比例尺的原始圖。十二毫米除以一點五，代表原圖線長八毫米。再用原圖每一毫米對應試件兩毫米來乘，得到十六毫米；不可直接把放大圖數量拿去乘仍屬原圖的比例因子。",
+    "optionExplanations": [
+      "把新圖數字直接乘原標尺。",
+      "正確：先還原圖片放大，再按標尺轉實物。",
+      "僅還原圖面，沒轉成實物。",
+      "把兩次縮放都乘上，方向弄反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RWTH Aachen 原始研究：碳纖維格網補強混凝土黏結與裂紋在反覆作用下的觀察",
+        "url": "https://publications.rwth-aachen.de/record/1005443/files/1005443.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3057",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3057,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "格網薄殼教具把纖維張力畫成沿曲面的空間切線。立面上的讀值只保留這支張力在圖面上的正投影。讀圖時須保留哪項限制？",
+    "options": [
+      "纖維張力不能用向量表示",
+      "只要畫在同一紙上，影子就是完整向量",
+      "立面分量不能代替完整張力",
+      "以投影長直接換成應力即可"
+    ],
+    "answer": 2,
+    "solution": "曲面局部切線可能同時具有不同全域方向的分量，立面只保留投影所能看見的部分。若要從一幅立面回推原作用，須另知切線的空間方向和適當比例。投影圖可供讀方向及平面分量，並不自動補足被省略的成分。",
+    "explanation": "曲面局部切線可能同時具有不同全域方向的分量，立面只保留投影所能看見的部分。若要從一幅立面回推原作用，須另知切線的空間方向和適當比例。投影圖可供讀方向及平面分量，並不自動補足被省略的成分。",
+    "optionExplanations": [
+      "可用向量描述有大小及方向的拉力。",
+      "圖紙共用不等於所有分量可見。",
+      "正確：投影對完整向量的資訊有缺失。",
+      "應力還須明確指定作用面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scholzen、Chudoba、Hegger：Thin-walled shell structures made of textile-reinforced concrete，RWTH Aachen 原始建築案例",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/suco.201300071"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3058",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3058,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碳纖維格網薄殼｜紡織格網補強混凝土薄殼｜束軸與量測",
+    "question": "假想兩族網束各在自身局部軸量一筆纖維束應變。經向為 250 με、緯向為 450 με，而一份摘要只寫平均 350 με。哪個解讀有據？",
+    "options": [
+      "平均本身已可決定兩方向的受力比例",
+      "算術平均不代替分向應變",
+      "兩筆量具必定沒有方向性",
+      "兩方向各自必皆等於平均"
+    ],
+    "answer": 1,
+    "solution": "兩個方向的數字可以做算術摘要，但各族應變原本就是不同方向上的測量。平均值無法保留二者差異，也沒有與每族材料勁度、面積或應力建立對應，不能由它反推每個方向的力。報告如需方向判讀，仍應列出原本兩筆。",
+    "explanation": "兩個方向的數字可以做算術摘要，但各族應變原本就是不同方向上的測量。平均值無法保留二者差異，也沒有與每族材料勁度、面積或應力建立對應，不能由它反推每個方向的力。報告如需方向判讀，仍應列出原本兩筆。",
+    "optionExplanations": [
+      "方向力分配尚需材料及幾何等資料。",
+      "正確：摘要可用，不應抹掉不同方向的數字。",
+      "讀值本來就沿指定各族軸。",
+      "原資料明指兩值不相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RWTH Aachen 原始研究：碳纖維格網補強混凝土黏結與裂紋在反覆作用下的觀察",
+        "url": "https://publications.rwth-aachen.de/record/1005443/files/1005443.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
