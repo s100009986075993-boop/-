@@ -11107,5 +11107,3809 @@ if (typeof originalBank !== "undefined" && originalBank.length === 12441) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3544",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3544,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套選型與空間",
+    "question": "大廳包柱驗收，承包商以金屬外殼取代原設計柱斷面，理由是外型相同。應如何區分？",
+    "options": [
+      "按包板直徑當結構柱直徑",
+      "包覆完整即視為同等承載",
+      "飾面相同即可更換柱斷面",
+      "外殼是飾面，柱斷面另審"
+    ],
+    "answer": 3,
+    "solution": "包柱產品的用途包含遮蓋既有構件及形成外觀，產品外殼的形狀不等於其所圍住的柱斷面。外殼及支架應按裝修詳圖驗收；涉及原承載構件的尺寸變更，則須另外依核定結構資料查對。",
+    "explanation": "包柱產品的用途包含遮蓋既有構件及形成外觀，產品外殼的形狀不等於其所圍住的柱斷面。外殼及支架應按裝修詳圖驗收；涉及原承載構件的尺寸變更，則須另外依核定結構資料查對。",
+    "optionExplanations": [
+      "包板直徑不是柱核心尺寸",
+      "包覆不能證明柱性能",
+      "外觀相同不證明承載等效",
+      "正確：分清裝飾與承載構件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fry Reglet｜Column Cover Systems 與接縫分類",
+        "url": "https://fryreglet.com/column-covers/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3545",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3545,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套選型與空間",
+    "question": "Petersen PAC 柱套樣板要保留窄而不顯眼的縱向細縫，並不接受填膠槽或金屬槽芯。應核對哪一原廠接縫？",
+    "options": [
+      "Reveal Joint 金屬槽芯",
+      "Flush Joint 細縫對接",
+      "橫向背接板續接縫",
+      "Caulk Joint 填膠凹縫"
+    ],
+    "answer": 1,
+    "solution": "原廠的齊接型以緊密的縱向細縫形成不顯眼的外觀，並不等同於無縫材料。其餘兩種在板段交會處刻意留下凹縫，分別以封膠或槽芯完成。施工樣板要依批准的縱縫外觀核對產品類別。",
+    "explanation": "原廠的齊接型以緊密的縱向細縫形成不顯眼的外觀，並不等同於無縫材料。其餘兩種在板段交會處刻意留下凹縫，分別以封膠或槽芯完成。施工樣板要依批准的縱縫外觀核對產品類別。",
+    "optionExplanations": [
+      "開口內有金屬槽芯",
+      "正確：保留細縫但無槽芯或膠槽",
+      "不是題設的縱向縫型",
+      "利用開口另作封接"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Petersen／PAC-CLAD｜Metal Column Covers 接縫選擇",
+        "url": "https://www.pac-clad.com/products/column-covers/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3546",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3546,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套選型與空間",
+    "question": "PAC 的 Caulk Joint 送審圖，外觀縱溝已畫封膠，卻沒有封膠背襯。只論該原廠標準型，應要求什麼？",
+    "options": [
+      "補繪背襯棒及封膠",
+      "改成金屬槽芯填滿",
+      "只把膠面色號標完整",
+      "將縱溝改為板面對接"
+    ],
+    "answer": 0,
+    "solution": "這一型柱套的標準完成方式是在縱向凹縫中設背襯棒及封膠，兩者服務的是同一項接縫組合。若送審圖只有可見膠面，不能確定後方背襯有沒有被納入。應補足剖面再核對位置與相容材料。",
+    "explanation": "這一型柱套的標準完成方式是在縱向凹縫中設背襯棒及封膠，兩者服務的是同一項接縫組合。若送審圖只有可見膠面，不能確定後方背襯有沒有被納入。應補足剖面再核對位置與相容材料。",
+    "optionExplanations": [
+      "正確：與此產品接縫配套一致",
+      "變成另一種縫型",
+      "顏色不能代替背後材料",
+      "刪除指定凹縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Petersen／PAC-CLAD｜Metal Column Covers 接縫選擇",
+        "url": "https://www.pac-clad.com/products/column-covers/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3547",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3547,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套選型與空間",
+    "question": "PAC 的 Reveal Joint 核定樣板有獨立金屬槽芯；到場製品只有開口。哪一修正最符合原廠？",
+    "options": [
+      "保留露空並修整兩側塗層",
+      "金屬槽芯以膠就位",
+      "以背襯棒及可見膠面替代",
+      "兩片柱皮直接合成細縫"
+    ],
+    "answer": 1,
+    "solution": "原廠金屬凹縫型不是單留空隙，而是把另製的金屬槽芯置於凹縫內並用封膠就位。材料表及樣板應可識別這個部件，不能因兩側柱皮的縫寬合格就忽略槽芯。若改用裸縫或膠縫，外觀及細部都會變更。",
+    "explanation": "原廠金屬凹縫型不是單留空隙，而是把另製的金屬槽芯置於凹縫內並用封膠就位。材料表及樣板應可識別這個部件，不能因兩側柱皮的縫寬合格就忽略槽芯。若改用裸縫或膠縫，外觀及細部都會變更。",
+    "optionExplanations": [
+      "未補需要的槽芯",
+      "正確：復原核定接縫組件",
+      "是另一種縱縫細部",
+      "改變縱縫效果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Petersen／PAC-CLAD｜Metal Column Covers 接縫選擇",
+        "url": "https://www.pac-clad.com/products/column-covers/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3548",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3548,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套選型與空間",
+    "question": "Fry Reglet KS 與 KSR 都採相應的掛接方式；審查最主要的立面差別是？",
+    "options": [
+      "兩型均標為現場批土無縫",
+      "兩型差別只有外殼色澤",
+      "KS 有縱凹縫，KSR 只對接",
+      "KS 對接，KSR 有縱向凹縫"
+    ],
+    "answer": 3,
+    "solution": "原廠列的掛接基本型在柱皮交會處採縱向對接，凹縫變型則另外呈現可辨認的縱向凹縫。兩者不能只靠是否可取下外殼辨認，因為可拆掛接的概念相同。應以立面縫型核對採購及完成樣板。",
+    "explanation": "原廠列的掛接基本型在柱皮交會處採縱向對接，凹縫變型則另外呈現可辨認的縱向凹縫。兩者不能只靠是否可取下外殼辨認，因為可拆掛接的概念相同。應以立面縫型核對採購及完成樣板。",
+    "optionExplanations": [
+      "現場無縫屬不同型式",
+      "縫型差別不只是顏色",
+      "兩型特徵對調",
+      "正確：正確區分共通掛接與縫型"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fry Reglet｜Column Cover Systems 與接縫分類",
+        "url": "https://fryreglet.com/column-covers/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3549",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3549,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套選型與空間",
+    "question": "某室內包柱不需拆取，設計指定現場收平接縫後再塗漆，且不接受一道可見凹縫。Fry Reglet 應對照何系列？",
+    "options": [
+      "KS 縱對接掛接型",
+      "E 經濟永久裝設型",
+      "KSR 縱凹縫掛接型",
+      "FF 現場收整型"
+    ],
+    "answer": 3,
+    "solution": "現場收整型的核心是把各板接縫在工地作成平整連續的表面，再為現場面漆準備底層。永久裝設本身不足以確定這種效果，還要確認合同明列接縫收整及塗裝安排。可見對接或凹縫與題意不同。",
+    "explanation": "現場收整型的核心是把各板接縫在工地作成平整連續的表面，再為現場面漆準備底層。永久裝設本身不足以確定這種效果，還要確認合同明列接縫收整及塗裝安排。可見對接或凹縫與題意不同。",
+    "optionExplanations": [
+      "仍是對接型",
+      "永久不代表現場無縫收整",
+      "以凹縫為特徵",
+      "正確：原廠明列現場收整及底漆"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fry Reglet｜Column Cover Systems 與接縫分類",
+        "url": "https://fryreglet.com/column-covers/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3550",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3550,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套選型與空間",
+    "question": "按 Fry Reglet KSR 詳頁標準，直徑 34 吋已採兩柱系統；設計將直徑變為 36 吋。只就標準分類，新件應標什麼？",
+    "options": [
+      "分為左右各三柱系統",
+      "改列不含柱的自承外殼",
+      "改列四柱系統",
+      "維持兩柱直到超過 36 吋"
+    ],
+    "answer": 2,
+    "solution": "此詳頁把十二至三十五吋列為兩柱制，三十六吋以上含三十六吋列為四柱制。新件尺寸剛好落到另一區間起點，不能沿用舊點料。這是產品頁的柱皮支承分類，並不是建築結構柱的數量規定。",
+    "explanation": "此詳頁把十二至三十五吋列為兩柱制，三十六吋以上含三十六吋列為四柱制。新件尺寸剛好落到另一區間起點，不能沿用舊點料。這是產品頁的柱皮支承分類，並不是建築結構柱的數量規定。",
+    "optionExplanations": [
+      "沒有六柱等分的資料",
+      "仍需所選產品的支承配置",
+      "正確：跨到四柱制起點",
+      "把門檻錯作嚴格大於"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fry Reglet｜Key Slot Reveal 接縫、尺寸與拆裝空間",
+        "url": "https://fryreglet.com/key-slot-reveal/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3551",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3551,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套選型與空間",
+    "question": "KSR 柱皮須作上提拆裝；原廠要求頭部淨空至少 ¾ 吋。樣板從可活動板皮上緣到固定頂環只有 ⅝ 吋。應記哪一項？",
+    "options": [
+      "淨空短 ¼ 吋",
+      "淨空短 ⅛ 吋",
+      "無餘量但恰能滿足",
+      "淨空多 ⅛ 吋"
+    ],
+    "answer": 1,
+    "solution": "上提式柱皮需要實際可用的頂部行程，不能以外圍的裝飾縫觀感判定。要求四分之三等於八分之六吋，樣板只有八分之五吋，兩者差八分之一吋。頂環若固定不動，這個干涉須在批准前改正。",
+    "explanation": "上提式柱皮需要實際可用的頂部行程，不能以外圍的裝飾縫觀感判定。要求四分之三等於八分之六吋，樣板只有八分之五吋，兩者差八分之一吋。頂環若固定不動，這個干涉須在批准前改正。",
+    "optionExplanations": [
+      "多估一倍不足量",
+      "正確：換算及差額正確",
+      "少於要求不是恰合",
+      "方向相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fry Reglet｜Key Slot Reveal 接縫、尺寸與拆裝空間",
+        "url": "https://fryreglet.com/key-slot-reveal/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3552",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3552,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套選型與空間",
+    "question": "某直徑 14 吋的 KSR 標準圓柱套高度 117 吋。原廠詳頁對直徑 12–15 吋列高限 114 吋，對大於 15 吋列 144 吋。只按這張表，怎麼判？",
+    "options": [
+      "低於適用欄位 3 吋",
+      "低於適用欄位 27 吋",
+      "超出適用欄位 3 吋",
+      "符合較大尺寸欄無須再審"
+    ],
+    "answer": 2,
+    "solution": "高度上限隨直徑類別變更，不能取表中最大數字當一律通用。十四吋在十二至十五吋區間，因此用一百一十四吋和一百一十七吋比較。超出三吋應另確認製造商核定或改用合適分段。",
+    "explanation": "高度上限隨直徑類別變更，不能取表中最大數字當一律通用。十四吋在十二至十五吋區間，因此用一百一十四吋和一百一十七吋比較。超出三吋應另確認製造商核定或改用合適分段。",
+    "optionExplanations": [
+      "把超出寫成低於",
+      "誤用大直徑欄",
+      "正確：正確使用較小直徑欄",
+      "十四吋不得用另欄"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fry Reglet｜Key Slot Reveal 接縫、尺寸與拆裝空間",
+        "url": "https://fryreglet.com/key-slot-reveal/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3553",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3553,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套橫縫與收口",
+    "question": "列有 EX Splice 的鋁柱套橫縫圖，工廠把接縫零件畫成後置平板，不抓住上下邊。應對照原廠哪一要點？",
+    "options": [
+      "T 形擠鋁承接上下板",
+      "柱皮上下端留作自由邊",
+      "置背板於接縫後方相連",
+      "金屬槽芯放入縱凹縫"
+    ],
+    "answer": 0,
+    "solution": "原廠把這一橫向續接列為擠鋁的丁字型件，其作用是承接上、下板邊以協助對齊。後置平板屬另一種做法，不能因兩者都可出現在同一分段位置就混用。核對剖面要看實際板邊與接件關係。",
+    "explanation": "原廠把這一橫向續接列為擠鋁的丁字型件，其作用是承接上、下板邊以協助對齊。後置平板屬另一種做法，不能因兩者都可出現在同一分段位置就混用。核對剖面要看實際板邊與接件關係。",
+    "optionExplanations": [
+      "正確：對應擠件形狀和兩邊定位",
+      "忽略此型的定位功能",
+      "混入背板對接做法",
+      "縱凹槽芯不是橫續接"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fry Reglet｜Column Cover Systems 與接縫分類",
+        "url": "https://fryreglet.com/column-covers/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3554",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3554,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套橫縫與收口",
+    "question": "Fry Reglet EX Reveal 橫凹縫在前方可見細縫，但樣板只讓上段板緣進到擠件，下段不接觸。應補什麼？",
+    "options": [
+      "補驗擠件塗層與色號",
+      "在上段另加一道獨立縱縫",
+      "擠件承接上下板緣",
+      "把下段退開並加深凹縫"
+    ],
+    "answer": 2,
+    "solution": "這種擠鋁凹縫件不只形成外觀線條，原廠也以它接住上下兩段柱皮的邊緣來協助對齊。僅一段實際就位，不能從正面已有凹縫外形推定另一段也符合。應看剖面位置及實體的正確配合。",
+    "explanation": "這種擠鋁凹縫件不只形成外觀線條，原廠也以它接住上下兩段柱皮的邊緣來協助對齊。僅一段實際就位，不能從正面已有凹縫外形推定另一段也符合。應看剖面位置及實體的正確配合。",
+    "optionExplanations": [
+      "塗層無法證明板緣到位",
+      "縱縫不修正橫向接件",
+      "正確：補驗雙邊對位功能",
+      "退開反而不合定位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fry Reglet｜Column Cover Systems 與接縫分類",
+        "url": "https://fryreglet.com/column-covers/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3555",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3555,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套橫縫與收口",
+    "question": "需要柱皮上下段正面直接對接，且接件不應露在外。Fry Reglet 橫向對接型的關鍵零件是？",
+    "options": [
+      "縱縫內的金屬槽芯",
+      "縫後的續接板",
+      "頂端吊頂收口環",
+      "前置可見擠鋁凹縫件"
+    ],
+    "answer": 1,
+    "solution": "原廠橫向對接型把兩段柱皮彼此上下相接，並以位於接縫背後的續接板完成連接。從立面看不到這片續接板並不是省略它的理由。檢驗要看遮蔽前的背部接件，不能用裝飾外觀代替。",
+    "explanation": "原廠橫向對接型把兩段柱皮彼此上下相接，並以位於接縫背後的續接板完成連接。從立面看不到這片續接板並不是省略它的理由。檢驗要看遮蔽前的背部接件，不能用裝飾外觀代替。",
+    "optionExplanations": [
+      "縱縫槽芯不同用途",
+      "正確：符合接件在縫後的條件",
+      "收口環不連接兩段柱皮",
+      "用來做可見凹縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fry Reglet｜Column Cover Systems 與接縫分類",
+        "url": "https://fryreglet.com/column-covers/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3556",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3556,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套橫縫與收口",
+    "question": "使用明顯紋理的自然金屬柱皮，指定橫凹縫需與柱皮用同材形成。Fry Reglet 哪一產品說明最貼近？",
+    "options": [
+      "另用異材封住整道板縫",
+      "在工地批土後做整面塗裝",
+      "用清陽極 EX 丁字續接件",
+      "Neoprene 閉縫配同材凹部"
+    ],
+    "answer": 3,
+    "solution": "原廠把使用柱皮材料訂製的凹縫列在氯丁橡膠閉縫類，並指出在有紋理或自然金屬表面時尤其適用。關鍵不是把橡膠當外部柱皮，而是把同材的可見凹部與閉縫零件分開核對，避免材質外觀不一致。",
+    "explanation": "原廠把使用柱皮材料訂製的凹縫列在氯丁橡膠閉縫類，並指出在有紋理或自然金屬表面時尤其適用。關鍵不是把橡膠當外部柱皮，而是把同材的可見凹部與閉縫零件分開核對，避免材質外觀不一致。",
+    "optionExplanations": [
+      "違反指定同材形成",
+      "改為無縫塗裝不符",
+      "標準擠件不保證同紋理",
+      "正確：核對外觀同材及閉縫構件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fry Reglet｜Column Cover Systems 與接縫分類",
+        "url": "https://fryreglet.com/column-covers/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3557",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3557,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套橫縫與收口",
+    "question": "設計圖指定包柱與石膏板天花交界有定型收口，製造圖外徑改大，但金屬柱環仍引用早期半徑。先如何處理？",
+    "options": [
+      "按天花完成高度訂製",
+      "按新版外皮半徑訂製",
+      "維持舊半徑並加厚塗層",
+      "按原承載柱半徑訂製"
+    ],
+    "answer": 1,
+    "solution": "原廠提供依柱套外形半徑成形的天花收口環，因此包柱外徑變動時，收口件曲率也需要重新核對。若沿用結構柱半徑或舊版柱皮半徑，收口環可能不貼合。還要對照實際天花系統與完成線。",
+    "explanation": "原廠提供依柱套外形半徑成形的天花收口環，因此包柱外徑變動時，收口件曲率也需要重新核對。若沿用結構柱半徑或舊版柱皮半徑，收口環可能不貼合。還要對照實際天花系統與完成線。",
+    "optionExplanations": [
+      "高度不決定平面曲率",
+      "正確：以正確外皮輪廓為依據",
+      "塗層不能更改既定曲率",
+      "結構柱尺寸未必等同柱皮"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fry Reglet｜Column Cover Systems 與接縫分類",
+        "url": "https://fryreglet.com/column-covers/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3558",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3558,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套進場與製造查驗",
+    "question": "室內柱套拆封可見壓痕，班組說等全部安裝後再作外觀檢查。依 Gordon 凹縫型導引規範，優先何時檢查這一類成品缺陷？",
+    "options": [
+      "封閉施工區後免查外觀",
+      "刷完成面後再查底材",
+      "安裝前逐件查外觀",
+      "只在竣工保固期末查"
+    ],
+    "answer": 2,
+    "solution": "製造商導引規範把檢查凹痕、刮傷等缺陷放在安裝之前。若缺陷在搬入前已出現，先記錄零件與位置可避免安裝後才拆換，並能與後續交叉施工造成的損害分開追蹤，不能由包裝完好推定。",
+    "explanation": "製造商導引規範把檢查凹痕、刮傷等缺陷放在安裝之前。若缺陷在搬入前已出現，先記錄零件與位置可避免安裝後才拆換，並能與後續交叉施工造成的損害分開追蹤，不能由包裝完好推定。",
+    "optionExplanations": [
+      "封閉區域仍有成品查驗",
+      "已逸失安裝前狀態",
+      "正確：符合進場安裝前的停檢",
+      "太遲且難辨損傷來源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gordon｜Metal Column Covers with Reveal Joint，05 58 13 導引規範",
+        "url": "https://docs.gordon-inc.com/specifications/Column_Covers_Reveal_Joint.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3559",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3559,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套進場與製造查驗",
+    "question": "按 Gordon 凹縫型規範，原柱不平整可能妨礙包板定位。柱套尚未安裝，如何移交缺失資訊？",
+    "options": [
+      "安裝之後才口頭告知",
+      "書面通知並標記位置",
+      "利用柱套外框遮住不平處",
+      "補拍塗色板並附取樣記錄"
+    ],
+    "answer": 1,
+    "solution": "原柱的局部不平整是接收柱套前要查的實際條件。原廠導引規範要求對影響施工品質的不良情形作書面通知。把位置、面向及可能受影響的界面記錄清楚，可在遮蔽前協調，不應只在完工後告知。",
+    "explanation": "原柱的局部不平整是接收柱套前要查的實際條件。原廠導引規範要求對影響施工品質的不良情形作書面通知。把位置、面向及可能受影響的界面記錄清楚，可在遮蔽前協調，不應只在完工後告知。",
+    "optionExplanations": [
+      "時機與方式皆不符",
+      "正確：符合原廠書面通知要求",
+      "覆蓋不是修正或驗收",
+      "不能辨識原柱問題"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gordon｜Metal Column Covers with Reveal Joint，05 58 13 導引規範",
+        "url": "https://docs.gordon-inc.com/specifications/Column_Covers_Reveal_Joint.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3560",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3560,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套進場與製造查驗",
+    "question": "Gordon 室內柱套樣板候裝，室內已防風雨，但地坪濕作尚未大致乾燥，上方工種也未完成。何者合理？",
+    "options": [
+      "有圍護及防風雨即可安裝",
+      "地坪無積水即可安裝",
+      "等濕作乾、上方完工",
+      "確認保護膜完整後即安裝"
+    ],
+    "answer": 2,
+    "solution": "導引規範要求空間先完成圍護防候、濕作已大致乾燥、天花上方工程完成，並維持接近使用時的環境。題設只滿足其中一部分，不能以包膜或空間關閉視為達標。延期是為避免環境與其他工種損及成品。",
+    "explanation": "導引規範要求空間先完成圍護防候、濕作已大致乾燥、天花上方工程完成，並維持接近使用時的環境。題設只滿足其中一部分，不能以包膜或空間關閉視為達標。延期是為避免環境與其他工種損及成品。",
+    "optionExplanations": [
+      "只符合部分界面要求",
+      "沒積水不代表濕作已乾",
+      "正確：補足題設仍缺的條件",
+      "包膜不消除未完工影響"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gordon｜Metal Column Covers with Reveal Joint，05 58 13 導引規範",
+        "url": "https://docs.gordon-inc.com/specifications/Column_Covers_Reveal_Joint.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3561",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3561,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套進場與製造查驗",
+    "question": "柱套交貨後暫不能裝，庫管可選四處。依 Gordon 凹縫型導引規範，哪處較合適？",
+    "options": [
+      "通風乾燥的室內庫",
+      "露天靠牆的不透風空地",
+      "緊貼新砌體的室內角落",
+      "陰冷潮濕的地下堆放區"
+    ],
+    "answer": 0,
+    "solution": "導引規範要求金屬柱套放在通風良好的室內，遠離未養護完成的混凝土或砌體，並避免天候、潮濕及磨擦。這是安裝前面材保護的一部分，不只是有屋頂即可，且不宜等面材出現污痕才調整庫位。",
+    "explanation": "導引規範要求金屬柱套放在通風良好的室內，遠離未養護完成的混凝土或砌體，並避免天候、潮濕及磨擦。這是安裝前面材保護的一部分，不只是有屋頂即可，且不宜等面材出現污痕才調整庫位。",
+    "optionExplanations": [
+      "正確：同時顧及通風與隔離",
+      "無室內防候保障",
+      "仍在濕砌體旁",
+      "濕氣及接觸裸地皆不宜"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gordon｜Metal Column Covers with Reveal Joint，05 58 13 導引規範",
+        "url": "https://docs.gordon-inc.com/specifications/Column_Covers_Reveal_Joint.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3562",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3562,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套進場與製造查驗",
+    "question": "某案使用 Gordon 規範，驗收人為免別工種擦傷，提議讓柱套原廠保護覆膜一直留到開幕。哪個交付安排較符合導引規範？",
+    "options": [
+      "拆除後避免設任何防護",
+      "裝妥即拆膜並另作防護",
+      "以油漆封住覆膜周邊再交付",
+      "保留原廠覆膜至開幕再拆"
+    ],
+    "answer": 1,
+    "solution": "導引規範特別把原保護覆膜與完工後保護分開。原覆膜在安裝後即移除，理由是避免黏膠轉附；其他工種仍可能造成碰撞，因此後續改由適當的額外保護措施承接，不能以延長原膜時間代替。",
+    "explanation": "導引規範特別把原保護覆膜與完工後保護分開。原覆膜在安裝後即移除，理由是避免黏膠轉附；其他工種仍可能造成碰撞，因此後續改由適當的額外保護措施承接，不能以延長原膜時間代替。",
+    "optionExplanations": [
+      "忽略後續工種風險",
+      "正確：分開處理殘膠與防撞",
+      "新增污染且不符拆膜要求",
+      "有黏膠轉附疑慮"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gordon｜Metal Column Covers with Reveal Joint，05 58 13 導引規範",
+        "url": "https://docs.gordon-inc.com/specifications/Column_Covers_Reveal_Joint.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3563",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3563,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套進場與製造查驗",
+    "question": "Gordon 凹縫型包柱製造圖只列立面色號及外徑，未畫天花交會。就製造圖的跨工種內容，應補哪項？",
+    "options": [
+      "補包裝號與分批出貨件數",
+      "增加色卡與核定塗層樣片",
+      "增加搬運設備及車輛清單",
+      "補連接與相鄰介面"
+    ],
+    "answer": 3,
+    "solution": "原廠導引規範對製造圖除了尺寸、表面和厚度，也列接縫、固定及相鄰工項關係。柱套與天花相接時，不能由立面材料色號推知固定位置或收邊關係。應在各項仍可調整前把介面畫清楚。",
+    "explanation": "原廠導引規範對製造圖除了尺寸、表面和厚度，也列接縫、固定及相鄰工項關係。柱套與天花相接時，不能由立面材料色號推知固定位置或收邊關係。應在各項仍可調整前把介面畫清楚。",
+    "optionExplanations": [
+      "出貨件數無法顯示裝配",
+      "色卡不形成界面剖面",
+      "不是題目所缺的圖面",
+      "正確：這是製造圖應有內容"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gordon｜Metal Column Covers with Reveal Joint，05 58 13 導引規範",
+        "url": "https://docs.gordon-inc.com/specifications/Column_Covers_Reveal_Joint.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3564",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3564,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套進場與製造查驗",
+    "question": "採 Gordon 凹縫型導引規範，每種金屬與塗裝組合各需一片 5×7 吋樣品。此案有兩種金屬，每種皆有三種核定飾面，且每組合適用。共點收四片不同組合，還缺幾片？",
+    "options": [
+      "缺 3 片",
+      "缺 1 片",
+      "缺 2 片",
+      "缺 4 片"
+    ],
+    "answer": 2,
+    "solution": "樣品應呈現適用的每種金屬與飾面組合，而不是分開相加兩類清單。兩種金屬各有三種適用飾面，總共六個組合，其中四個已有樣品，所以還缺兩片。收到時仍須核對缺的是哪兩個指定組合。",
+    "explanation": "樣品應呈現適用的每種金屬與飾面組合，而不是分開相加兩類清單。兩種金屬各有三種適用飾面，總共六個組合，其中四個已有樣品，所以還缺兩片。收到時仍須核對缺的是哪兩個指定組合。",
+    "optionExplanations": [
+      "把飾面數當缺件數",
+      "漏算一個組合",
+      "正確：六減四正確",
+      "把已收數當不足數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gordon｜Metal Column Covers with Reveal Joint，05 58 13 導引規範",
+        "url": "https://docs.gordon-inc.com/specifications/Column_Covers_Reveal_Joint.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3565",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3565,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套進場與製造查驗",
+    "question": "依 Gordon 機械式凹縫型剖面，薄板側緣不是一條未折回的直邊。哪項應與縱縫固定圖一起查？",
+    "options": [
+      "單層裝飾邊與面漆覆蓋",
+      "只查填縫顏色及明暗",
+      "雙回折凸緣與螺絲接合",
+      "橫向背板及天花板厚度"
+    ],
+    "answer": 2,
+    "solution": "原廠導引規範的機械式縱縫列有雙回折凸緣，功能包括提供外殼局部構造及螺絲接合所需的幾何。這不是隨意以一條平直薄邊取代的飾面修飾。驗收剖面時需看到折邊與固定位置的對應。",
+    "explanation": "原廠導引規範的機械式縱縫列有雙回折凸緣，功能包括提供外殼局部構造及螺絲接合所需的幾何。這不是隨意以一條平直薄邊取代的飾面修飾。驗收剖面時需看到折邊與固定位置的對應。",
+    "optionExplanations": [
+      "缺少型式及固定功能",
+      "色澤不證明折回位置",
+      "正確：符合該機械縫的構造",
+      "沒有對應這道縱縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gordon｜Metal Column Covers with Reveal Joint，05 58 13 導引規範",
+        "url": "https://docs.gordon-inc.com/specifications/Column_Covers_Reveal_Joint.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3566",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3566,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套進場與製造查驗",
+    "question": "Gordon 柱套現場測量顯示本體鉛垂，但柱套縱線明顯偏離核定天花分縫。何者符合導引規範的查驗概念？",
+    "options": [
+      "改以保護膜覆蓋可見線位",
+      "以同一色漆修正對線觀感",
+      "鉛垂合格即可不查天花",
+      "仍應查與相鄰工項對線"
+    ],
+    "answer": 3,
+    "solution": "導引規範要求裝妥的柱套不只鉛垂，還要按線設置並與其他工種適當對齊。柱皮本身的方向合格，與天花接縫相對位置仍可能不合。驗收須把兩個量測結果分開記錄，不能用一項取代另一項。",
+    "explanation": "導引規範要求裝妥的柱套不只鉛垂，還要按線設置並與其他工種適當對齊。柱皮本身的方向合格，與天花接縫相對位置仍可能不合。驗收須把兩個量測結果分開記錄，不能用一項取代另一項。",
+    "optionExplanations": [
+      "覆膜不消除幾何偏差",
+      "色彩不能更改線位",
+      "漏掉相鄰工項關係",
+      "正確：對線屬獨立驗收項目"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gordon｜Metal Column Covers with Reveal Joint，05 58 13 導引規範",
+        "url": "https://docs.gordon-inc.com/specifications/Column_Covers_Reveal_Joint.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3567",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3567,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套分段與表面照護",
+    "question": "按 Gordon 同版凹縫型導引規範，由一段無水平接縫的鋁柱套包覆 12 呎 8 吋的露出高度，原廠一般未分段高度至 12 呎。哪一判斷正確？",
+    "options": [
+      "超出 8 吋，需確認分段",
+      "尚餘 8 吋，不用分段",
+      "超出 12 吋，單段仍合格",
+      "恰等於上限，不必覆核"
+    ],
+    "answer": 0,
+    "solution": "這一規範的十二呎是單段無水平接縫的長度界線，不是整座柱可包覆的極限。題設多出八吋，不能照原樣標為標準單段。應另由核定詳圖處理分段與交會，不可把新增水平縫留待現場猜測。",
+    "explanation": "這一規範的十二呎是單段無水平接縫的長度界線，不是整座柱可包覆的極限。題設多出八吋，不能照原樣標為標準單段。應另由核定詳圖處理分段與交會，不可把新增水平縫留待現場猜測。",
+    "optionExplanations": [
+      "正確：差額與分段處置正確",
+      "誤把超出當餘量",
+      "算錯差額且結論矛盾",
+      "題設大於上限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gordon｜Metal Column Covers with Reveal Joint，05 58 13 導引規範",
+        "url": "https://docs.gordon-inc.com/specifications/Column_Covers_Reveal_Joint.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3568",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3568,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套分段與表面照護",
+    "question": "Gordon 凹縫型列鋁圓柱套最小直徑 14 吋、不鏽鋼 18 吋。方案外徑 16 吋，僅核對原廠此尺寸下限。何者成立？",
+    "options": [
+      "兩材皆恰等於下限",
+      "不鏽鋼可，鋁不足",
+      "兩材都低於各自下限",
+      "鋁可，不鏽鋼不足"
+    ],
+    "answer": 3,
+    "solution": "同一個指定外徑須逐一對材質欄位。十六吋高於鋁製下限十四吋，但低於不鏽鋼的十八吋，不能由鋁件有相同外觀就承認不鏽鋼也符合。這項判斷僅處理製品的原廠直徑選用條件。",
+    "explanation": "同一個指定外徑須逐一對材質欄位。十六吋高於鋁製下限十四吋，但低於不鏽鋼的十八吋，不能由鋁件有相同外觀就承認不鏽鋼也符合。這項判斷僅處理製品的原廠直徑選用條件。",
+    "optionExplanations": [
+      "十六不等於任一門檻",
+      "把材質結果顛倒",
+      "鋁欄已超過最小值",
+      "正確：兩欄比較方向正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gordon｜Metal Column Covers with Reveal Joint，05 58 13 導引規範",
+        "url": "https://docs.gordon-inc.com/specifications/Column_Covers_Reveal_Joint.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3569",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3569,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套分段與表面照護",
+    "question": "依 Gordon 機械凹縫型的一種剖面，柱皮以縱向螺絲裝妥；原設計要求看不見螺絲。何種部件按原廠用途用於螺絲遮蔽？",
+    "options": [
+      "縱縫內嵌飾條",
+      "面板背側水平續接板",
+      "柱套頂端的吊頂環",
+      "運輸使用的保護袋"
+    ],
+    "answer": 0,
+    "solution": "原廠在這種機械固定細部將螺絲保留在縱縫處，再用另設的嵌飾件作可見收口以遮住螺絲。外觀完成不代表拆除原固定，驗收須同時對到螺絲位置和飾條位置，兩件的工作並不相同。",
+    "explanation": "原廠在這種機械固定細部將螺絲保留在縱縫處，再用另設的嵌飾件作可見收口以遮住螺絲。外觀完成不代表拆除原固定，驗收須同時對到螺絲位置和飾條位置，兩件的工作並不相同。",
+    "optionExplanations": [
+      "正確：是該剖面的遮蔽部件",
+      "用途在水平續接",
+      "用途在天花收口",
+      "包材不屬於構造"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gordon｜Metal Column Covers with Reveal Joint，05 58 13 導引規範",
+        "url": "https://docs.gordon-inc.com/specifications/Column_Covers_Reveal_Joint.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3570",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3570,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套分段與表面照護",
+    "question": "Gordon 室內未塗層的髮絲紋不鏽鋼柱套要做一般清潔。採原廠保養指南，如何選擦拭方式？",
+    "options": [
+      "以軟布順髮絲方向擦拭",
+      "用硬質磨片橫過紋理",
+      "逕以刷輪去除表面紋路",
+      "以乾硬刮板沿邊刮去污痕"
+    ],
+    "answer": 0,
+    "solution": "原廠對未塗層不鏽鋼建議一般清潔用軟布，並注意沿既有紋理方向，以維持面材外觀。擦拭方向與用具都應配合交付的表面，而非把原有紋路當成可磨掉的污痕。清潔後也應去掉多餘水分。",
+    "explanation": "原廠對未塗層不鏽鋼建議一般清潔用軟布，並注意沿既有紋理方向，以維持面材外觀。擦拭方向與用具都應配合交付的表面，而非把原有紋路當成可磨掉的污痕。清潔後也應去掉多餘水分。",
+    "optionExplanations": [
+      "正確：符合指定表面一般清潔",
+      "有橫向磨痕風險",
+      "會改變核定表面",
+      "硬刮不屬一般清潔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gordon｜Maintenance and Cleaning Instructions",
+        "url": "https://docs.gordon-inc.com/details/cleaning-instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3571",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3571,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬柱套分段與表面照護",
+    "question": "設計以 Gordon 高亮面陽極鋁製成室內柱套。保潔提案擬沿用普通陽極金屬的強力磨洗工序，原廠指南對這種高亮面有何特別限制？",
+    "options": [
+      "高亮面禁用研磨粉及磨布",
+      "飾面亮度不影響保養程序",
+      "有污痕即用硬工具剷除",
+      "所有陽極鋁均應先磨亮"
+    ],
+    "answer": 0,
+    "solution": "這份保養指南特別把高亮或拋光陽極表面列為容易留下永久刮痕的情況，因此不能把一般面材的磨洗方法無條件搬用。應按實際表面型式選擇清潔方式，保留照原廠先在不顯眼處試驗的要求。",
+    "explanation": "這份保養指南特別把高亮或拋光陽極表面列為容易留下永久刮痕的情況，因此不能把一般面材的磨洗方法無條件搬用。應按實際表面型式選擇清潔方式，保留照原廠先在不顯眼處試驗的要求。",
+    "optionExplanations": [
+      "正確：與原廠高亮面限制一致",
+      "忽略原廠分類限制",
+      "不符指定表面保養",
+      "可能永久損傷塗層"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gordon｜Maintenance and Cleaning Instructions",
+        "url": "https://docs.gordon-inc.com/details/cleaning-instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2776",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2776,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜公式",
+    "question": "一支很長的圓管，其包覆材料導熱係數為 0.040 W/(m·K)，外對流係數固定為 5 W/(m²·K)，忽略輻射。臨界外半徑是多少？",
+    "options": [
+      "20 mm",
+      "12 mm",
+      "5 mm",
+      "8 mm"
+    ],
+    "answer": 3,
+    "solution": "將徑向圓柱導熱與外表面對流兩段串聯，在定係數模型內，臨界外半徑是導熱係數除以外側對流係數。零點零四除以五為零點零零八公尺，即八毫米。這是由中心量測的外半徑，而非層厚。",
+    "explanation": "將徑向圓柱導熱與外表面對流兩段串聯，在定係數模型內，臨界外半徑是導熱係數除以外側對流係數。零點零四除以五為零點零零八公尺，即八毫米。這是由中心量測的外半徑，而非層厚。",
+    "optionExplanations": [
+      "二十毫米不符合模型轉折條件",
+      "十二毫米不等於這組係數的商",
+      "係數相除不會得到五毫米",
+      "正確：零點零零八公尺即八毫米"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT Unified Engineering｜圓柱導熱與對流串聯模型",
+        "url": "https://web.mit.edu/16.unified/www/SPRING/propulsion/notes/node123.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2777",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2777,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜厚度",
+    "question": "小圓管原外徑 10 mm，題定臨界外半徑 12 mm。包覆層厚度達多少時恰到模型的臨界位置？",
+    "options": [
+      "7 mm",
+      "2 mm",
+      "12 mm",
+      "5 mm"
+    ],
+    "answer": 0,
+    "solution": "管外徑十毫米須先對折為半徑五毫米。加包覆後以同一圓心量測，新的外半徑等於原半徑加包覆厚度，因此十二減五是七毫米。臨界外半徑所量測的起點並不是裸管外表面。",
+    "explanation": "管外徑十毫米須先對折為半徑五毫米。加包覆後以同一圓心量測，新的外半徑等於原半徑加包覆厚度，因此十二減五是七毫米。臨界外半徑所量測的起點並不是裸管外表面。",
+    "optionExplanations": [
+      "正確：臨界外半徑扣除原半徑",
+      "把原外徑當作半徑去扣",
+      "漏扣裸管已有的半徑",
+      "僅為裸管外半徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT Unified Engineering｜圓柱導熱與對流串聯模型",
+        "url": "https://web.mit.edu/16.unified/www/SPRING/propulsion/notes/node123.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2778",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2778,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜臨界以下",
+    "question": "同一試驗圓管的半徑由 3 mm 包覆到 5 mm，題定臨界外半徑 8 mm。固定管壁與室溫差、外對流係數，這段加厚會如何影響每米熱流量？",
+    "options": [
+      "先降後升",
+      "維持原值",
+      "降低",
+      "增加"
+    ],
+    "answer": 3,
+    "solution": "起點和終點均低於八毫米，擴大的外對流面積使其熱阻下降，影響大於新增圓柱導熱阻。總熱阻因而隨加厚而減小。固定壁溫差時，每米傳熱量反而增加，不應從有無包覆就直接下結論。",
+    "explanation": "起點和終點均低於八毫米，擴大的外對流面積使其熱阻下降，影響大於新增圓柱導熱阻。總熱阻因而隨加厚而減小。固定壁溫差時，每米傳熱量反而增加，不應從有無包覆就直接下結論。",
+    "optionExplanations": [
+      "這段沒有跨越轉折點",
+      "兩個串聯阻值的變動並不中和",
+      "這是超過臨界半徑以後的趨勢",
+      "正確：此範圍的總阻隨外半徑減小"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT Unified Engineering｜圓柱導熱與對流串聯模型",
+        "url": "https://web.mit.edu/16.unified/www/SPRING/propulsion/notes/node123.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2779",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2779,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜分項熱阻",
+    "question": "長圓管包覆由外半徑 9 mm 加厚至 13 mm，同樣材料，外對流係數固定。哪組對於兩項分開看的熱阻方向正確？",
+    "options": [
+      "導熱升、對流降",
+      "兩者皆上升",
+      "兩者皆下降",
+      "導熱降、對流升"
+    ],
+    "answer": 0,
+    "solution": "圓管內表面位置不變，增加外半徑就增加了圓柱殼的對數導熱阻。另一方面，外側面積隨圓柱半徑加大，與固定對流係數相乘後的倒數會下降。因此兩項熱阻的方向相反，總阻還需要由相對大小來判斷。",
+    "explanation": "圓管內表面位置不變，增加外半徑就增加了圓柱殼的對數導熱阻。另一方面，外側面積隨圓柱半徑加大，與固定對流係數相乘後的倒數會下降。因此兩項熱阻的方向相反，總阻還需要由相對大小來判斷。",
+    "optionExplanations": [
+      "正確：依序反映熱路加厚及表面擴大",
+      "對流阻會因面積增加而下降",
+      "導熱阻不會減少",
+      "將兩項的方向對調"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Waterloo MHTLab｜圓柱與球體導熱及臨界半徑",
+        "url": "https://www.mhtlab.uwaterloo.ca/courses/ece309_reza/lecture/chapter8.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2780",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2780,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜係數倍率",
+    "question": "固定包覆材料的導熱係數，把理想外表面對流係數從 4 加到 8 W/(m²·K)。圓管的臨界外半徑如何變？",
+    "options": [
+      "變為四倍",
+      "變為一半",
+      "變為二倍",
+      "維持原值"
+    ],
+    "answer": 1,
+    "solution": "圓柱臨界外半徑的分子是材料導熱係數，分母是外側對流係數。這裡分子不動而分母變成兩倍，所以轉折位置的半徑減為一半。新舊的任意實際厚度對應的熱流量不能從這個半徑比例直接推得。",
+    "explanation": "圓柱臨界外半徑的分子是材料導熱係數，分母是外側對流係數。這裡分子不動而分母變成兩倍，所以轉折位置的半徑減為一半。新舊的任意實際厚度對應的熱流量不能從這個半徑比例直接推得。",
+    "optionExplanations": [
+      "此處沒有外係數的平方",
+      "正確：分母加倍使比值減半",
+      "誤把外係數放入分子",
+      "變換對流係數會移動轉折位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT Unified Engineering｜圓柱導熱與對流串聯模型",
+        "url": "https://web.mit.edu/16.unified/www/SPRING/propulsion/notes/node123.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2781",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2781,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜無因次比",
+    "question": "一個定係數長圓柱組態，由外表面半徑算得 hr/k＝1.5。保持壁溫差與材料，再加一層很薄的包覆時，依局部趨勢如何？",
+    "options": [
+      "在臨界值以上，熱流量降低",
+      "在臨界值以上，熱流量提高",
+      "正好位於臨界點，熱流量為零",
+      "在臨界值以下，熱流量降低"
+    ],
+    "answer": 0,
+    "solution": "外半徑乘對流係數再除材料導熱係數，就是現有半徑對臨界半徑的比例。一點五大於一，組態已進入臨界點右側；這時再增厚，增加導熱阻的效果大於減少外對流阻，固定溫差下熱流量下降。",
+    "explanation": "外半徑乘對流係數再除材料導熱係數，就是現有半徑對臨界半徑的比例。一點五大於一，組態已進入臨界點右側；這時再增厚，增加導熱阻的效果大於減少外對流阻，固定溫差下熱流量下降。",
+    "optionExplanations": [
+      "正確：半徑大於臨界值且再加厚會降熱流",
+      "臨界點後再加厚的方向相反",
+      "臨界點比值是一，且熱流不為零",
+      "一點五不小於一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT Unified Engineering｜圓柱導熱與對流串聯模型",
+        "url": "https://web.mit.edu/16.unified/www/SPRING/propulsion/notes/node123.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2782",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2782,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜轉折意義",
+    "question": "已確認圓柱臨界半徑在可達的加厚範圍內。固定管壁與周圍溫度時，把包覆做在臨界位置代表什麼？",
+    "options": [
+      "總熱流量達到最大",
+      "導熱與對流阻相等",
+      "包覆的導熱阻最小",
+      "總熱流量恰歸零"
+    ],
+    "answer": 0,
+    "solution": "依照這個定係數穩態模型，兩種熱阻隨外半徑變動的邊際效果在臨界位置相抵。總熱阻在該點最小，給定相同的非零溫差，因而產生最大熱流量。但熱阻對半徑的變動率相抵，並不表示阻值相等。",
+    "explanation": "依照這個定係數穩態模型，兩種熱阻隨外半徑變動的邊際效果在臨界位置相抵。總熱阻在該點最小，給定相同的非零溫差，因而產生最大熱流量。但熱阻對半徑的變動率相抵，並不表示阻值相等。",
+    "optionExplanations": [
+      "正確：固定溫差時最小總阻對應最大熱流",
+      "只等量抵銷邊際變動，不必同阻值",
+      "導熱分項隨外半徑增厚而增加",
+      "兩端有溫差不會無熱流"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT Unified Engineering｜圓柱導熱與對流串聯模型",
+        "url": "https://web.mit.edu/16.unified/www/SPRING/propulsion/notes/node123.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2783",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2783,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜裸管比較",
+    "question": "裸管外半徑 4 mm，模型臨界半徑 8 mm，包覆後外半徑 9 mm。要判斷 9 mm 組態散熱是否低於裸管，應如何驗算？",
+    "options": [
+      "把八和九的差直接當熱損失差",
+      "假設過了臨界便低於裸管",
+      "比較管徑與材料厚度的百分比",
+      "分別求兩態的總熱阻"
+    ],
+    "answer": 3,
+    "solution": "超過臨界只說明再增加半徑時熱流量開始下降，並不表示數值已降到裸管以下。裸管和包覆管的外對流面積不同，後者還有材料導熱阻。應分別求總熱阻，再在相同壁溫差下判斷兩態熱流。",
+    "explanation": "超過臨界只說明再增加半徑時熱流量開始下降，並不表示數值已降到裸管以下。裸管和包覆管的外對流面積不同，後者還有材料導熱阻。應分別求總熱阻，再在相同壁溫差下判斷兩態熱流。",
+    "optionExplanations": [
+      "半徑並非熱流量，不能直接相減",
+      "過峰值不保證低於原來的狀態",
+      "尺寸百分比未計入兩種機制",
+      "正確：直接用兩個狀態的總阻判斷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Waterloo MHTLab｜圓柱與球體導熱及臨界半徑",
+        "url": "https://www.mhtlab.uwaterloo.ca/courses/ece309_reza/lecture/chapter8.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2784",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2784,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜已越臨界",
+    "question": "裸管外半徑已比題定的臨界值大。沿同一材料由零開始增加包覆，壁溫差和外對流係數固定。熱流量的趨勢為何？",
+    "options": [
+      "先降低，接著回到峰值",
+      "無論加厚多少都不變",
+      "繼續加厚一直降低",
+      "一加厚就持續提高"
+    ],
+    "answer": 2,
+    "solution": "圓柱外半徑從裸管尺寸開始，後續每個可實現的半徑都比臨界外半徑大。在這個區間，導熱阻的增加高於對流阻的減少，總阻上升。因此在給定的簡化模型中，熱流量隨厚度下降。",
+    "explanation": "圓柱外半徑從裸管尺寸開始，後續每個可實現的半徑都比臨界外半徑大。在這個區間，導熱阻的增加高於對流阻的減少，總阻上升。因此在給定的簡化模型中，熱流量隨厚度下降。",
+    "optionExplanations": [
+      "加厚不會再回到較小的臨界半徑",
+      "兩分項之和並非固定",
+      "正確：厚度變動都發生在峰值右側",
+      "與這個區間的實際方向相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT Unified Engineering｜圓柱導熱與對流串聯模型",
+        "url": "https://web.mit.edu/16.unified/www/SPRING/propulsion/notes/node123.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2785",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2785,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜形體",
+    "question": "同一導熱材料包覆在足夠長的圓柱和完整球體之外，皆取固定的表面對流係數。哪組臨界外半徑公式相符？",
+    "options": [
+      "兩者都是 k/h",
+      "圓柱 k/h，球 2k/h",
+      "兩者都是 2k/h",
+      "圓柱 2k/h，球 k/h"
+    ],
+    "answer": 1,
+    "solution": "圓柱側表面積隨半徑一次方改變，完整球面則隨半徑平方改變。分別以各自的徑向導熱與表面對流建立熱阻之後，圓柱的臨界外半徑為導熱係數除對流係數，球殼模型得到前者兩倍。",
+    "explanation": "圓柱側表面積隨半徑一次方改變，完整球面則隨半徑平方改變。分別以各自的徑向導熱與表面對流建立熱阻之後，圓柱的臨界外半徑為導熱係數除對流係數，球殼模型得到前者兩倍。",
+    "optionExplanations": [
+      "忽略球面積的不同尺度",
+      "正確：分別符合圓柱及球殼的關係",
+      "把球面模型套用到圓柱",
+      "兩種幾何的轉折式對調了"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Waterloo MHTLab｜圓柱與球體導熱及臨界半徑",
+        "url": "https://www.mhtlab.uwaterloo.ca/courses/ece309_reza/lecture/chapter8.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2786",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2786,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜溫差",
+    "question": "理想圓管壁到室內空氣的溫差由 10 K 變成 20 K。內外徑、導熱係數及外對流係數均不變，臨界外半徑和相同厚度的熱流量怎麼變？",
+    "options": [
+      "臨界半徑加倍，同厚熱流不變",
+      "臨界半徑不變，同厚熱流減半",
+      "臨界半徑不變，同厚熱流加倍",
+      "臨界半徑減半，同厚熱流加倍"
+    ],
+    "answer": 2,
+    "solution": "此模型以兩個固定係數的比值決定臨界外半徑，兩係數都不變，轉折位置不會移動。固定厚度下總阻也不變，熱流量等於壁溫至空氣的溫差除以總阻，溫差加成二倍時熱流也增為兩倍。",
+    "explanation": "此模型以兩個固定係數的比值決定臨界外半徑，兩係數都不變，轉折位置不會移動。固定厚度下總阻也不變，熱流量等於壁溫至空氣的溫差除以總阻，溫差加成二倍時熱流也增為兩倍。",
+    "optionExplanations": [
+      "把溫差錯設為半徑縮放因子",
+      "熱阻不變時熱流隨溫差加大",
+      "正確：半徑與相同厚度的熱流趨勢皆正確",
+      "半徑不會隨溫差減半"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT Unified Engineering｜圓柱導熱與對流串聯模型",
+        "url": "https://web.mit.edu/16.unified/www/SPRING/propulsion/notes/node123.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2787",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2787,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜變係數",
+    "question": "測試發現同一管路換外徑後，外表面的實際對流係數也改變。評估時是否能用單一固定係數算出必然正確的臨界值？",
+    "options": [
+      "不可，應先確認各組態的對流邊界",
+      "不可，所以只能考慮包覆材料自重",
+      "可，外係數會被導熱阻抵銷",
+      "可，用最大半徑的值代表所有組態"
+    ],
+    "answer": 0,
+    "solution": "固定外側係數是該臨界模型的前提。在外徑、風速或自然對流狀態影響係數時，對流阻隨半徑變動的條件已改變，應先核對各配置的邊界或量測趨勢，不宜用單一簡化值假定現場必在指定位置轉折。",
+    "explanation": "固定外側係數是該臨界模型的前提。在外徑、風速或自然對流狀態影響係數時，對流阻隨半徑變動的條件已改變，應先核對各配置的邊界或量測趨勢，不宜用單一簡化值假定現場必在指定位置轉折。",
+    "optionExplanations": [
+      "正確：先確認簡化模型前提再選擇方法",
+      "材料自重無法替代對流係數",
+      "兩分項互相競爭但不保證抵銷",
+      "這樣不會代表其餘外徑上的係數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT Unified Engineering｜Combined Conduction and Convection",
+        "url": "https://web.mit.edu/16.unified/www/SPRING/propulsion/notes/node123.html"
+      },
+      {
+        "title": "絕熱水平圓柱自然對流二維模型研究（模型限制）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/0017931085900985"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2788",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2788,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜平壁",
+    "question": "平板中央單向傳熱，忽略邊緣，外表面積不隨厚度變更，外對流係數固定。增加隔熱厚度所造成的結果為何？",
+    "options": [
+      "導熱阻固定，對流阻隨厚度下降",
+      "導熱阻固定，對流阻隨厚度增加",
+      "導熱阻下降，對流阻保持固定",
+      "導熱阻增加，對流阻保持固定"
+    ],
+    "answer": 3,
+    "solution": "題定平板的外表面積不隨加厚擴大，對流係數也沒有變動，對流分項熱阻因此保持固定。厚度增加則使單向導熱距離增長，導熱熱阻增加。這裡沒有類似小圓管外側面積擴大所造成的競爭。",
+    "explanation": "題定平板的外表面積不隨加厚擴大，對流係數也沒有變動，對流分項熱阻因此保持固定。厚度增加則使單向導熱距離增長，導熱熱阻增加。這裡沒有類似小圓管外側面積擴大所造成的競爭。",
+    "optionExplanations": [
+      "把圓管面積效應錯套到平板",
+      "外面積固定，對流阻不隨厚度升高",
+      "加厚不會讓平板導熱阻下降",
+      "正確：同時判對厚度和外面積變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Waterloo MHTLab｜圓柱與球體導熱及臨界半徑",
+        "url": "https://www.mhtlab.uwaterloo.ca/courses/ece309_reza/lecture/chapter8.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2789",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2789,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜比較材料",
+    "question": "兩個圓管保溫試件的內外半徑均相同，外對流係數也相同，甲材料導熱係數比乙低。哪組熱阻比較正確？",
+    "options": [
+      "甲導熱阻相同，對流阻較大",
+      "甲導熱阻較小，對流阻相同",
+      "甲導熱阻較大，對流阻相同",
+      "甲的導熱與對流阻均較大"
+    ],
+    "answer": 2,
+    "solution": "半徑相同時，圓柱殼的導熱阻與材料係數成反向關係，甲的係數較低，阻值較大。兩者的外表面積與對流係數沒有差異，故外對流阻相同。比較固定厚度的這兩個試件，不需要先找到曲線的峰值。",
+    "explanation": "半徑相同時，圓柱殼的導熱阻與材料係數成反向關係，甲的係數較低，阻值較大。兩者的外表面積與對流係數沒有差異，故外對流阻相同。比較固定厚度的這兩個試件，不需要先找到曲線的峰值。",
+    "optionExplanations": [
+      "幾何相同並不抵銷材料係數的不同",
+      "係數低會提高導熱阻",
+      "正確：甲只在導熱分項有較大阻值",
+      "外側對流條件一致，不會增加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Waterloo MHTLab｜圓柱與球體導熱及臨界半徑",
+        "url": "https://www.mhtlab.uwaterloo.ca/courses/ece309_reza/lecture/chapter8.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2790",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2790,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜冷管",
+    "question": "冷管壁溫低於周圍空氣，忽略凝水，且沿用圓柱徑向導熱串聯外側對流模型。哪個描述適當？",
+    "options": [
+      "方向由管流向空氣，對流阻為零",
+      "熱流從空氣至管，臨界關係不變",
+      "方向由管流向空氣，臨界式不變",
+      "空氣必須流入管內才有熱傳"
+    ],
+    "answer": 1,
+    "solution": "熱量從溫度高的一側傳到低的一側，因此冷管從周遭空氣得熱。兩端溫差正負改變只會反轉流向；假定同樣幾何、定係數且沒有凝結，熱阻隨外半徑的變化機制沒有改變，不能因此推論冷管不用結露檢核。",
+    "explanation": "熱量從溫度高的一側傳到低的一側，因此冷管從周遭空氣得熱。兩端溫差正負改變只會反轉流向；假定同樣幾何、定係數且沒有凝結，熱阻隨外半徑的變化機制沒有改變，不能因此推論冷管不用結露檢核。",
+    "optionExplanations": [
+      "有限對流係數不會令熱阻為零",
+      "正確：正確區分熱流方向和幾何熱阻",
+      "熱流方向寫反",
+      "熱傳不要求空氣流入管內"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT Unified Engineering｜圓柱導熱與對流串聯模型",
+        "url": "https://web.mit.edu/16.unified/www/SPRING/propulsion/notes/node123.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2791",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2791,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜合成",
+    "question": "某圓管包覆的導熱阻 0.34 K/W，外側對流阻 0.20 K/W。管壁到環境的溫差 27 K，無其他熱阻。總熱流是多少？",
+    "options": [
+      "135 W",
+      "54 W",
+      "50 W",
+      "45 W"
+    ],
+    "answer": 2,
+    "solution": "熱量先經過保溫層再與周遭空氣對流，題給兩項熱阻依序串聯。先把零點三四和零點二零相加得零點五四，再用溫差二十七除以總阻，結果五十瓦。不能只取其中一段的阻值來求整段傳熱。",
+    "explanation": "熱量先經過保溫層再與周遭空氣對流，題給兩項熱阻依序串聯。先把零點三四和零點二零相加得零點五四，再用溫差二十七除以總阻，結果五十瓦。不能只取其中一段的阻值來求整段傳熱。",
+    "optionExplanations": [
+      "只取外對流的阻值",
+      "不符合二十七除以零點五四",
+      "正確：兩段串聯總阻及運算都正確",
+      "不是以兩個串聯阻值之和算得"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Waterloo MHTLab｜圓柱與球體導熱及臨界半徑",
+        "url": "https://www.mhtlab.uwaterloo.ca/courses/ece309_reza/lecture/chapter8.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2792",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2792,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜反推",
+    "question": "若包覆材料 k＝0.048 W/(m·K)，要令簡化長圓柱臨界外半徑恰達 6 mm，題定的外對流係數應為多少？",
+    "options": [
+      "12 W/(m²·K)",
+      "48 W/(m²·K)",
+      "6 W/(m²·K)",
+      "8 W/(m²·K)"
+    ],
+    "answer": 3,
+    "solution": "先把目標六毫米換算為零點零零六公尺。按長圓柱的臨界式，外對流係數等於材料導熱係數除以目標半徑。代入零點零四八除以零點零零六得到八，單位化簡為瓦每平方公尺每度。",
+    "explanation": "先把目標六毫米換算為零點零零六公尺。按長圓柱的臨界式，外對流係數等於材料導熱係數除以目標半徑。代入零點零四八除以零點零零六得到八，單位化簡為瓦每平方公尺每度。",
+    "optionExplanations": [
+      "這個係數會把臨界半徑算成四毫米",
+      "毫米及公尺換算未正確處理",
+      "不能把半徑的數字當傳熱係數",
+      "正確：係數比與目標半徑相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT Unified Engineering｜圓柱導熱與對流串聯模型",
+        "url": "https://web.mit.edu/16.unified/www/SPRING/propulsion/notes/node123.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2793",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2793,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜長度",
+    "question": "兩支足夠長的圓管截面及包覆均相同，第二支長度為第一支兩倍。題設忽略端部且壁溫與外側條件相同。其熱流量相比為何？",
+    "options": [
+      "總量不變，每米減半",
+      "總量減半，每米不變",
+      "總量加倍，每米不變",
+      "總量加倍，每米也加倍"
+    ],
+    "answer": 2,
+    "solution": "忽略端部後，各截面的徑向傳熱條件相同，長度擴為兩倍可視為兩段相同管路的熱流相加。整段熱流加倍，但由於分母的長度也加倍，取每米之後回到原值。臨界外半徑本身不含長度項。",
+    "explanation": "忽略端部後，各截面的徑向傳熱條件相同，長度擴為兩倍可視為兩段相同管路的熱流相加。整段熱流加倍，但由於分母的長度也加倍，取每米之後回到原值。臨界外半徑本身不含長度項。",
+    "optionExplanations": [
+      "未計入延長區間的熱流",
+      "加入同一截面的管段不會降低總量",
+      "正確：總量與線尺度成比例而每米值不變",
+      "每米值不隨整段管長加倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Waterloo MHTLab｜圓柱與球體導熱及臨界半徑",
+        "url": "https://www.mhtlab.uwaterloo.ca/courses/ece309_reza/lecture/chapter8.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2794",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2794,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜所需資料",
+    "question": "型錄列了材料導熱係數及可供包覆厚度，沒有提供外側邊界。要找理想圓柱的臨界外半徑，還缺哪個輸入？",
+    "options": [
+      "月份最高室溫",
+      "外表面對流係數",
+      "管道布置長度",
+      "裸管每米自重"
+    ],
+    "answer": 1,
+    "solution": "型錄厚度是規格，並不定義曲線的極值。理想圓柱的臨界外半徑使用包覆材料的導熱係數和外側表面對流係數。取得後，才可把轉折位置與各方案的實際外半徑比較；也不能以單一溫度值替代對流係數。",
+    "explanation": "型錄厚度是規格，並不定義曲線的極值。理想圓柱的臨界外半徑使用包覆材料的導熱係數和外側表面對流係數。取得後，才可把轉折位置與各方案的實際外半徑比較；也不能以單一溫度值替代對流係數。",
+    "optionExplanations": [
+      "室溫值本身不等同傳熱係數",
+      "正確：導熱係數還需搭配外側係數",
+      "臨界函數中長度因子會消去",
+      "自重不是熱阻公式的輸入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT Unified Engineering｜圓柱導熱與對流串聯模型",
+        "url": "https://web.mit.edu/16.unified/www/SPRING/propulsion/notes/node123.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2795",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2795,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "圓管保溫臨界半徑｜用途",
+    "question": "地下室的冷管除了熱量控制還要求防凝結。有人想用理想模型的臨界半徑單獨作為驗收值。哪個判斷合理？",
+    "options": [
+      "以臨界外半徑代替露點條件",
+      "另驗表面溫度、露點與施工條件",
+      "僅驗厚度不驗水氣與冷橋",
+      "用裸管自重判定是否能結露"
+    ],
+    "answer": 1,
+    "solution": "臨界半徑來自穩態導熱和外對流模型，只描述在給定邊界下熱流如何轉折。冷表面凝水還與周遭水氣、表面溫度及界面施工條件有關，因此應分別查核專案熱量與結露要求，不把一個理論轉折值當成驗收結論。",
+    "explanation": "臨界半徑來自穩態導熱和外對流模型，只描述在給定邊界下熱流如何轉折。冷表面凝水還與周遭水氣、表面溫度及界面施工條件有關，因此應分別查核專案熱量與結露要求，不把一個理論轉折值當成驗收結論。",
+    "optionExplanations": [
+      "公式沒有周遭的水氣條件",
+      "正確：把理想熱流趨勢和實際結露分開",
+      "厚度單項不代表所有界面性能",
+      "自重無法說明表面溫度與露點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT Unified Engineering｜Combined Conduction and Convection",
+        "url": "https://web.mit.edu/16.unified/www/SPRING/propulsion/notes/node123.html"
+      },
+      {
+        "title": "絕熱水平圓柱自然對流二維模型研究（模型限制）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/0017931085900985"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3462",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3462,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "某直轄市委員會遴聘名冊由市長指派副市長擔任召集人。政風核對擬任者身分時，依第三條應採何判斷？",
+    "options": [
+      "只能由財政局長召集，因其負責財政預算",
+      "應由不動產估價師公會代表召集，市府人員只能列席",
+      "可以，直轄市可由市長或其指派的副市長兼召集人",
+      "只能由建築管理主管召集，因評定涉及構造分類"
+    ],
+    "answer": 2,
+    "solution": "第三條把直轄市和縣市的行政機關代表及召集安排分開。直轄市召集人由市長或其指派副市長兼任，題中副市長出任並不改變法定身分；建築管理主管或估價師代表雖可能是委員，並不因業務相關就取得召集權。",
+    "explanation": "第三條把直轄市和縣市的行政機關代表及召集安排分開。直轄市召集人由市長或其指派副市長兼任，題中副市長出任並不改變法定身分；建築管理主管或估價師代表雖可能是委員，並不因業務相關就取得召集權。",
+    "optionExplanations": [
+      "財政局長可兼副召集人，不是本項正召集人。",
+      "專業代表身分不等於召集者。",
+      "正確：市長可指派副市長兼任召集人。",
+      "建管專業與召集權是不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "不動產評價委員會組織及運作辦法；G0300010；113/05/06 修正發布；113/05/08（第11條及中央法規標準法第13條）；財政部台財稅字第11304565270號令；https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030083/ch04/type1/gov30/num6/Eg.pdf",
+    "explanationSources": [
+      {
+        "title": "不動產評價委員會組織及運作辦法第3條（113/05/06 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=G0300010"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3463",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3463,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "某市規劃十五名不動產評價委員，發表名冊前只核對行政機關以外專家學者及民間團體代表的人數。依第三條第二項，這一類至少幾名？",
+    "options": [
+      "十名",
+      "八名",
+      "五名",
+      "七名"
+    ],
+    "answer": 1,
+    "solution": "第三條第二項要求行政機關人員以外的專家學者及民間團體代表不得少於全體委員的二分之一。十五名的一半為七點五，人數不得有小數，因此至少要八名；任一性別不少於三分之一是不同的名冊檢核。",
+    "explanation": "第三條第二項要求行政機關人員以外的專家學者及民間團體代表不得少於全體委員的二分之一。十五名的一半為七點五，人數不得有小數，因此至少要八名；任一性別不少於三分之一是不同的名冊檢核。",
+    "optionExplanations": [
+      "八名已達，不須至少十名。",
+      "正確：十五乘二分之一後向上取整。",
+      "五名是三分之一的算數值，不是本項比例。",
+      "七名仍低於半數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "不動產評價委員會組織及運作辦法；G0300010；113/05/06 修正發布；113/05/08（第11條及中央法規標準法第13條）；財政部台財稅字第11304565270號令；https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030083/ch04/type1/gov30/num6/Eg.pdf",
+    "explanationSources": [
+      {
+        "title": "不動產評價委員會組織及運作辦法第3條（113/05/06 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=G0300010"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3464",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3464,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "某委員會有十四名委員，行政機關以外代表比例已符合規定。當中某一性別僅有四名，依第三條第三項，至少還需有幾名該性別委員才達目前十四人規模的下限？",
+    "options": [
+      "至少再一名，合計五名",
+      "至少再五名，合計九名",
+      "不用增加，四名已達十四人的三分之一",
+      "至少再三名，合計七名"
+    ],
+    "answer": 0,
+    "solution": "第三條第三項要求任一性別不少於全體委員總數三分之一，並非以開會日到場數當分母。十四除三約四點六七，最低整數是五，故原四名還差一名；題目固定總規模，是問此性別人數差額。",
+    "explanation": "第三條第三項要求任一性別不少於全體委員總數三分之一，並非以開會日到場數當分母。十四除三約四點六七，最低整數是五，故原四名還差一名；題目固定總規模，是問此性別人數差額。",
+    "optionExplanations": [
+      "正確：五名已不少於十四人的三分之一。",
+      "規則不要求九名。",
+      "四名低於三分之一。",
+      "把任一性別規則錯套成半數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "不動產評價委員會組織及運作辦法；G0300010；113/05/06 修正發布；113/05/08（第11條及中央法規標準法第13條）；財政部台財稅字第11304565270號令；https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030083/ch04/type1/gov30/num6/Eg.pdf",
+    "explanationSources": [
+      {
+        "title": "不動產評價委員會組織及運作辦法第3條（113/05/06 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=G0300010"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3465",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3465,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "一次常會評定結果有足以影響結果的漏列事項，五名委員聯署請開臨時會。依第四條，還欠缺哪一步才符合召集程序？",
+    "options": [
+      "等待第五個年度的常會自動重開",
+      "由召集人認可後召集",
+      "由五名委員自己代理召集人，就地完成決議",
+      "請地方稅稽徵機關自行裁定開會，不需召集人"
+    ],
+    "answer": 1,
+    "solution": "第四條把常會和臨時會分開，通常常會每三年一次。評定漏列且影響結果屬臨時會特定事由，仍須委員五人聯署並請召集人認可後召集；聯署、事由與召集人的程序不能互相替代。",
+    "explanation": "第四條把常會和臨時會分開，通常常會每三年一次。評定漏列且影響結果屬臨時會特定事由，仍須委員五人聯署並請召集人認可後召集；聯署、事由與召集人的程序不能互相替代。",
+    "optionExplanations": [
+      "常會每三年，不是第五年才可處理。",
+      "正確：題設已滿五人且有事由，尚須召集人認可。",
+      "聯署不等於召集及表決程序完成。",
+      "稽徵機關不能取代召集人認可。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "不動產評價委員會組織及運作辦法；G0300010；113/05/06 修正發布；113/05/08（第11條及中央法規標準法第13條）；財政部台財稅字第11304565270號令；https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030083/ch04/type1/gov30/num6/Eg.pdf",
+    "explanationSources": [
+      {
+        "title": "不動產評價委員會組織及運作辦法第4條（113/05/06 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=4&pcode=G0300010"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3466",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3466,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "全體十六名不動產評價委員，會議有九名有效出席，表決恰五名同意。依第五條第一項，這項表決是否達法定人數？",
+    "options": [
+      "可開議但未達決議門檻，須六名同意",
+      "未達開議門檻，須十名有效出席",
+      "可開議但未達決議門檻，同意票須九名",
+      "達到開議及決議門檻"
+    ],
+    "answer": 3,
+    "solution": "第五條第一項分別使用全體委員及出席委員兩種分母：十六名全體須超過八人出席，九人已足；九名出席須超過四點五人同意，五票也已足。表決門檻不是以全體人數再次計算，也不是要求同意數達六人。",
+    "explanation": "第五條第一項分別使用全體委員及出席委員兩種分母：十六名全體須超過八人出席，九人已足；九名出席須超過四點五人同意，五票也已足。表決門檻不是以全體人數再次計算，也不是要求同意數達六人。",
+    "optionExplanations": [
+      "出席九人時五票即可過半。",
+      "九名已達法定開議下限。",
+      "九票不是此出席人數的法定決議數。",
+      "正確：九大於八，五大於四點五，兩項皆過半。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "不動產評價委員會組織及運作辦法；G0300010；113/05/06 修正發布；113/05/08（第11條及中央法規標準法第13條）；財政部台財稅字第11304565270號令；https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030083/ch04/type1/gov30/num6/Eg.pdf",
+    "explanationSources": [
+      {
+        "title": "不動產評價委員會組織及運作辦法第5條（113/05/06 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5&pcode=G0300010"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3467",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3467,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "受聘的建築師公會專門技術委員無法出席不動產評價會議；另一名行政機關代表委員也不能到場。依第五條第二項，哪一種代理安排符合規定？",
+    "options": [
+      "兩人都可由申請人指定任何第三人代理",
+      "只准由原機關其他人員代理行政代表",
+      "公會委員可由公會同仁代理，行政機關委員反而不能",
+      "只有召集人可代理兩人，且計兩票"
+    ],
+    "answer": 1,
+    "solution": "第五條第二項先規定委員應親自出席，僅就行政機關代表兼任的委員不能出席時，允許指派該機關其他人員代理。公會專業委員屬行政機關人員以外的類型，不因同一公會有人可代班就擴張例外。",
+    "explanation": "第五條第二項先規定委員應親自出席，僅就行政機關代表兼任的委員不能出席時，允許指派該機關其他人員代理。公會專業委員屬行政機關人員以外的類型，不因同一公會有人可代班就擴張例外。",
+    "optionExplanations": [
+      "第三人不可任意代理。",
+      "正確：符合行政機關代表的有限例外。",
+      "公會委員不適用行政機關代理條款。",
+      "沒有同一召集人代理兩類的規則。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "不動產評價委員會組織及運作辦法；G0300010；113/05/06 修正發布；113/05/08（第11條及中央法規標準法第13條）；財政部台財稅字第11304565270號令；https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030083/ch04/type1/gov30/num6/Eg.pdf",
+    "explanationSources": [
+      {
+        "title": "不動產評價委員會組織及運作辦法第5條（113/05/06 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5&pcode=G0300010"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3468",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3468,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "稅捐稽徵機關擬送委員會研議普通房屋標準。下列哪一項確實是第六條所列議事範圍？",
+    "options": [
+      "住宅貸款成數及契約利率",
+      "土地所有權第一順序抵押權登記",
+      "各類房屋耐用年數及折舊標準的評定",
+      "個別建築物施工方法及建照核發"
+    ],
+    "answer": 2,
+    "solution": "第六條列有兩種議事範圍：房屋標準單價及位置段落等級，以及各類房屋的耐用年數與折舊標準。這是評定房屋標準而非替個別建築物核發建照，也不是辦理民間融資、契約利率或地政權利登記。",
+    "explanation": "第六條列有兩種議事範圍：房屋標準單價及位置段落等級，以及各類房屋的耐用年數與折舊標準。這是評定房屋標準而非替個別建築物核發建照，也不是辦理民間融資、契約利率或地政權利登記。",
+    "optionExplanations": [
+      "融資條件不屬本法議事範圍。",
+      "抵押權登記屬另一管理制度。",
+      "正確：耐用年數及折舊標準正是第二款。",
+      "施工方式和建照非此委員會議事。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "不動產評價委員會組織及運作辦法；G0300010；113/05/06 修正發布；113/05/08（第11條及中央法規標準法第13條）；財政部台財稅字第11304565270號令；https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030083/ch04/type1/gov30/num6/Eg.pdf",
+    "explanationSources": [
+      {
+        "title": "不動產評價委員會組織及運作辦法第6條（113/05/06 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=6&pcode=G0300010"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3469",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3469,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "委員會將評定房屋標準單價與位置段落等級。依第七條，從蒐集資料到評定公布應由哪些機關依序辦理？",
+    "options": [
+      "建築設計師公會作最終評定，委員會只負責公告",
+      "地方政府先公告、委員會再調查，稅捐機關不必作報告",
+      "個別土地所有權人作報告即可直接由中央逐筆公告",
+      "稅稽徵機關調查、委員會評定、地方政府公告"
+    ],
+    "answer": 3,
+    "solution": "第七條把調查、會議評定及公告寫成連續三階段。地方稅稽徵機關先派員調查成報告，委員會開會評定後，結果才送由直轄市或縣市政府公告，不可將公告置於評定前，或讓單一私人團體決定標準。",
+    "explanation": "第七條把調查、會議評定及公告寫成連續三階段。地方稅稽徵機關先派員調查成報告，委員會開會評定後，結果才送由直轄市或縣市政府公告，不可將公告置於評定前，或讓單一私人團體決定標準。",
+    "optionExplanations": [
+      "公會不是最終評定機關。",
+      "順序顛倒且漏調查報告。",
+      "私人自提報告不進入這種公告捷徑。",
+      "正確：三階段機關分工完整。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "不動產評價委員會組織及運作辦法；G0300010；113/05/06 修正發布；113/05/08（第11條及中央法規標準法第13條）；財政部台財稅字第11304565270號令；https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030083/ch04/type1/gov30/num6/Eg.pdf",
+    "explanationSources": [
+      {
+        "title": "不動產評價委員會組織及運作辦法第7條（113/05/06 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=G0300010"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3470",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3470,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "不動產評價委員會開會後，地方政府準備辦理公開。依第八條，應放上網際網路的兩類資料是什麼？",
+    "options": [
+      "委員組成名單及會議紀錄",
+      "只有召集人姓名及調查人名單",
+      "只需要最後房屋標準單價，不必會議紀錄",
+      "開會通知及出席費金額，免委員名單"
+    ],
+    "answer": 0,
+    "solution": "第八條要求地方政府於網際網路公開委員組成名單及會議紀錄，讓外界了解委員組成和評議過程。單發布最終價格不能代替這兩種資料，開會通知及經費內容也不是此條指名應公開的資料。",
+    "explanation": "第八條要求地方政府於網際網路公開委員組成名單及會議紀錄，讓外界了解委員組成和評議過程。單發布最終價格不能代替這兩種資料，開會通知及經費內容也不是此條指名應公開的資料。",
+    "optionExplanations": [
+      "正確：兩種資料及公開媒介均吻合。",
+      "召集人不足以呈現組成名單。",
+      "標準公告與會議紀錄各有要求。",
+      "出席費不是第八條所列文件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "不動產評價委員會組織及運作辦法；G0300010；113/05/06 修正發布；113/05/08（第11條及中央法規標準法第13條）；財政部台財稅字第11304565270號令；https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030083/ch04/type1/gov30/num6/Eg.pdf",
+    "explanationSources": [
+      {
+        "title": "不動產評價委員會組織及運作辦法第8條（113/05/06 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=8&pcode=G0300010"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3471",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3471,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "評價委員會有委員以「無給職」主張依規定也不得領出席費。依第九條，哪一判斷正確？",
+    "options": [
+      "可按月領固定薪給，但開會不得報支出席費",
+      "一律不得支領研究費、膳宿費或出席費",
+      "無給職仍得依規定支領出席費等必要費用",
+      "只要自行開發票，無給職即可不限額替代薪給"
+    ],
+    "answer": 2,
+    "solution": "第九條先定委員為無給職，另列得依規定支領出席費、研究費、必要膳宿及其他必要費用。因此不是以固定薪給發放職務報酬，也不表示會議出席等依法得支領的費用全被禁止，尤其不得推成不限額。",
+    "explanation": "第九條先定委員為無給職，另列得依規定支領出席費、研究費、必要膳宿及其他必要費用。因此不是以固定薪給發放職務報酬，也不表示會議出席等依法得支領的費用全被禁止，尤其不得推成不限額。",
+    "optionExplanations": [
+      "月薪並非無給職安排。",
+      "法條允許依法支領列舉費用。",
+      "正確：符合無給職與法定費用的區別。",
+      "申報仍須依規定而且不是薪給。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "不動產評價委員會組織及運作辦法；G0300010；113/05/06 修正發布；113/05/08（第11條及中央法規標準法第13條）；財政部台財稅字第11304565270號令；https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030083/ch04/type1/gov30/num6/Eg.pdf",
+    "explanationSources": [
+      {
+        "title": "不動產評價委員會組織及運作辦法第9條（113/05/06 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=9&pcode=G0300010"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3472",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3472,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "地方政府籌備不動產評價委員會年度預算。依第九條第二項，委員得領費用與辦公費用由哪個機關編列預算支應？",
+    "options": [
+      "地方建築管理機關的建照審查費專戶",
+      "直轄市或縣市的地方稅稽徵機關",
+      "中央財政部必負擔全部地方會議費",
+      "由建築師和估價師公會自行均攤"
+    ],
+    "answer": 1,
+    "solution": "第九條第二項將委員依規定可支領的費用和委員會辦公費用，交由直轄市或縣市地方稅稽徵機關編列預算。中央負責制度規範不等於為各地會務籌資，專業公會代表參與會議也不因此要私下分攤公務開支。",
+    "explanation": "第九條第二項將委員依規定可支領的費用和委員會辦公費用，交由直轄市或縣市地方稅稽徵機關編列預算。中央負責制度規範不等於為各地會務籌資，專業公會代表參與會議也不因此要私下分攤公務開支。",
+    "optionExplanations": [
+      "建照費專戶不在本項分工。",
+      "正確：編列預算主體符合第九條第二項。",
+      "非由中央承擔全部地方會務。",
+      "公會不是辦公費預算機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "不動產評價委員會組織及運作辦法；G0300010；113/05/06 修正發布；113/05/08（第11條及中央法規標準法第13條）；財政部台財稅字第11304565270號令；https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030083/ch04/type1/gov30/num6/Eg.pdf",
+    "explanationSources": [
+      {
+        "title": "不動產評價委員會組織及運作辦法第9條（113/05/06 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=9&pcode=G0300010"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3473",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3473,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "某縣要為不動產評價委員會安排文書與日常事務。依第十條，要由哪裡派員兼辦？",
+    "options": [
+      "由所在地的地方稅稽徵機關派員",
+      "由各公會輪值，不得由稽徵機關派員",
+      "由所有權人推舉代表自行辦理",
+      "由中央財政部每案指定建築師兼辦"
+    ],
+    "answer": 0,
+    "solution": "第十條將委員會應辦事務交由直轄市或縣市地方稅稽徵機關派員兼辦。這是行政支援安排，與評定事務仍須由委員會依規定決議不同，也沒有把日常運作交給建築師公會或房屋所有權人的要求。",
+    "explanation": "第十條將委員會應辦事務交由直轄市或縣市地方稅稽徵機關派員兼辦。這是行政支援安排，與評定事務仍須由委員會依規定決議不同，也沒有把日常運作交給建築師公會或房屋所有權人的要求。",
+    "optionExplanations": [
+      "正確：地方稅稽徵機關依法派員兼辦。",
+      "公會參與委員會不表示輪值會務。",
+      "私人代表不負法定派員權責。",
+      "非財政部逐案派建築師。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "不動產評價委員會組織及運作辦法；G0300010；113/05/06 修正發布；113/05/08（第11條及中央法規標準法第13條）；財政部台財稅字第11304565270號令；https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030083/ch04/type1/gov30/num6/Eg.pdf",
+    "explanationSources": [
+      {
+        "title": "不動產評價委員會組織及運作辦法第10條（113/05/06 修正發布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=10&pcode=G0300010"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3474",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3474,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "臺中市的房屋標準單價表須先做用途分類；新承辦人想用商業登記營業項目名稱直接當用途細類代號。依作業要點第三點，法定分類表是哪一個？",
+    "options": [
+      "臺中市房屋用途類別及用途細類別代號對照表",
+      "臺中市房屋地段等級調整率標準",
+      "臺中市各類房屋構造別代號暨折舊率對照表",
+      "建築工程施工查核評分表"
+    ],
+    "answer": 0,
+    "solution": "第三點指定房屋標準單價表的用途別，依該市房屋用途類別及用途細類別代號對照表歸類。構造折舊及地段調整雖各是評價資料，並不代替用途分類這個步驟；營業項目登記也不是題問的對照表。",
+    "explanation": "第三點指定房屋標準單價表的用途別，依該市房屋用途類別及用途細類別代號對照表歸類。構造折舊及地段調整雖各是評價資料，並不代替用途分類這個步驟；營業項目登記也不是題問的對照表。",
+    "optionExplanations": [
+      "正確：用途類與細類的法定對照表。",
+      "地段調整不是房屋用途分類。",
+      "構造折舊表不做用途細類歸類。",
+      "施工查核非房屋用途對照。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市簡化評定房屋標準價格及房屋現值作業要點；GL000486；115/06/29 修正；115/07/01（第十八點明定；另有日期者從其規定）；中市稅房字第1151500033號函；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL000486",
+    "explanationSources": [
+      {
+        "title": "臺中市簡化評定房屋標準價格及房屋現值作業要點第3點（115/06/29 修正）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000486"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3475",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3475,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "臺中市一棟新建物已有使用執照但未完成所有權第一次登記，故尚無一般地政建物測量成果圖。依第四點第一項第二款，核計房屋面積原則採何資料？",
+    "options": [
+      "以整宗土地面積視為房屋面積",
+      "沒有第一次登記資料即任意估填一半",
+      "以使用執照記載為準，必要時得勘查",
+      "以工程投標預算所載面積為準"
+    ],
+    "answer": 2,
+    "solution": "第四點第一項第二款一般以地政建物測量成果圖為準，但已領使用執照而尚未辦理第一次登記者，以使用執照所載資料為準，必要時可以派員現場勘查。土地面積或投標估算不能取代這個順序。",
+    "explanation": "第四點第一項第二款一般以地政建物測量成果圖為準，但已領使用執照而尚未辦理第一次登記者，以使用執照所載資料為準，必要時可以派員現場勘查。土地面積或投標估算不能取代這個順序。",
+    "optionExplanations": [
+      "整宗土地面積不是房屋面積。",
+      "沒有逕填半數的法定規則。",
+      "正確：適用已領照未登記的資料分支。",
+      "預算估算不是法定來源。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市簡化評定房屋標準價格及房屋現值作業要點；GL000486；115/06/29 修正；115/07/01（第十八點明定；另有日期者從其規定）；中市稅房字第1151500033號函；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL000486",
+    "explanationSources": [
+      {
+        "title": "臺中市簡化評定房屋標準價格及房屋現值作業要點第4點（115/06/29 修正）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000486"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3476",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3476,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "臺中市同一使用執照含甲乙兩棟房屋，使用機能完全獨立。甲地上六層地下二層，乙地上十二層地下三層。依第四點第二項，就房屋總層數資料應如何處理？",
+    "options": [
+      "將兩棟地上層合計十八層再套給兩棟",
+      "分棟評定，甲以六層、乙以十二層",
+      "同一使用執照，以較高乙棟十二層套用兩棟",
+      "分棟評定，將地下併入為八層與十五層"
+    ],
+    "answer": 1,
+    "solution": "第四點第二項規定，核計總層數原則不計地下室或地下層；同一使用執照內有數棟且機能完全獨立，應按各棟實際層數評定。題示應分別取地上六層與十二層，不能把兩棟視為一棟或另加地下層。",
+    "explanation": "第四點第二項規定，核計總層數原則不計地下室或地下層；同一使用執照內有數棟且機能完全獨立，應按各棟實際層數評定。題示應分別取地上六層與十二層，不能把兩棟視為一棟或另加地下層。",
+    "optionExplanations": [
+      "兩棟不能合加總層數套用。",
+      "正確：正確分棟並排除地下層。",
+      "同執照不免機能獨立時分棟。",
+      "把地下層納入一般總層數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市簡化評定房屋標準價格及房屋現值作業要點；GL000486；115/06/29 修正；115/07/01（第十八點明定；另有日期者從其規定）；中市稅房字第1151500033號函；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL000486",
+    "explanationSources": [
+      {
+        "title": "臺中市簡化評定房屋標準價格及房屋現值作業要點第4點（115/06/29 修正）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000486"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3477",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3477,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "依臺中市作業要點檢核，一棟地上兩層、地下兩層的房屋，恰好地上與地下層數相等。只問第四點末項適用何種單價基準？",
+    "options": [
+      "適用地下建築物單價，不另套第九點八成",
+      "地方未對層數相等作特別處理",
+      "因相等，仍必以地上標準單價加八成處理",
+      "按四層地上房屋單價評定全部"
+    ],
+    "answer": 0,
+    "solution": "第四點末項對地上樓層數等於或小於地下樓層數的房屋，要求按地下建築物單價評定，且其標準單價不再適用第九點。題中二等於二已觸發例外，不能把地下兩層加進地上四層或再乘地下室折算率。",
+    "explanation": "第四點末項對地上樓層數等於或小於地下樓層數的房屋，要求按地下建築物單價評定，且其標準單價不再適用第九點。題中二等於二已觸發例外，不能把地下兩層加進地上四層或再乘地下室折算率。",
+    "optionExplanations": [
+      "正確：等於也進入地下建築物單價例外。",
+      "末項已明確涵蓋相等。",
+      "漏掉相等的特別規定。",
+      "法條不把地下直接合加當地上。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市簡化評定房屋標準價格及房屋現值作業要點；GL000486；115/06/29 修正；115/07/01（第十八點明定；另有日期者從其規定）；中市稅房字第1151500033號函；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL000486",
+    "explanationSources": [
+      {
+        "title": "臺中市簡化評定房屋標準價格及房屋現值作業要點第4點（115/06/29 修正）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000486"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3478",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3478,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "臺中市一棟未領建造執照的舊房，現場資料顯示柱梁鋼筋混凝土僅作補強，垂直荷重仍由磚牆承載，床板為鋼筋混凝土。依第五點的構造定義，最相符的分類是什麼？",
+    "options": [
+      "加強磚造",
+      "一般木造",
+      "鋼骨混凝土造",
+      "預鑄混凝土造"
+    ],
+    "answer": 0,
+    "solution": "第五點對未領建照的房屋按構造事實分類。加強磚造的主體是磚構造，雖以鋼筋混凝土柱梁補強，但磚牆依然承擔垂直載重。故不應見床板使用混凝土便判為以鋼骨為主筋或預鑄廠製的類型。",
+    "explanation": "第五點對未領建照的房屋按構造事實分類。加強磚造的主體是磚構造，雖以鋼筋混凝土柱梁補強，但磚牆依然承擔垂直載重。故不應見床板使用混凝土便判為以鋼骨為主筋或預鑄廠製的類型。",
+    "optionExplanations": [
+      "正確：主體及負載路徑符合加強磚造定義。",
+      "磚及混凝土構造資料不支持木造。",
+      "題示柱梁沒有鋼骨主筋。",
+      "題目沒有預製構件廠製再組裝。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市簡化評定房屋標準價格及房屋現值作業要點；GL000486；115/06/29 修正；115/07/01（第十八點明定；另有日期者從其規定）；中市稅房字第1151500033號函；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL000486",
+    "explanationSources": [
+      {
+        "title": "臺中市簡化評定房屋標準價格及房屋現值作業要點第5點（115/06/29 修正）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000486"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3479",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3479,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "臺中市一棟未領建造執照房屋可取得原始建造資料，梁、柱、樓板及牆板均先在工廠依尺寸灌鑄養護，再運至工地組裝。依第五點規定，哪個構造分類最貼合？",
+    "options": [
+      "預鑄混凝土造",
+      "加強磚造",
+      "鋼鐵架造",
+      "石造"
+    ],
+    "answer": 0,
+    "solution": "第五點第五款辨認預鑄混凝土造的重點，是主要建築構件依設計尺寸在工廠先灌鑄及養護，再至工地併裝組立。題給有完整製作與組裝資料，並非只看到混凝土表面用材，而是足以支持這一構造分類。",
+    "explanation": "第五點第五款辨認預鑄混凝土造的重點，是主要建築構件依設計尺寸在工廠先灌鑄及養護，再至工地併裝組立。題給有完整製作與組裝資料，並非只看到混凝土表面用材，而是足以支持這一構造分類。",
+    "optionExplanations": [
+      "正確：符合先廠製、後組裝的完整特徵。",
+      "未見承重磚牆補強事實。",
+      "鋼鐵架造非題示的預鑄混凝土構件。",
+      "不是以石塊構成主要柱牆。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市簡化評定房屋標準價格及房屋現值作業要點；GL000486；115/06/29 修正；115/07/01（第十八點明定；另有日期者從其規定）；中市稅房字第1151500033號函；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL000486",
+    "explanationSources": [
+      {
+        "title": "臺中市簡化評定房屋標準價格及房屋現值作業要點第5點（115/06/29 修正）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000486"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3480",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3480,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "臺中市假設三十層房屋標準單價與二十九層差額每平方公尺一百二十元，某棟三十四層房屋只問第六點所定三十一層以上的分級，每三層一級距。相對三十層基準增加多少？",
+    "options": [
+      "每平方公尺九十元",
+      "每平方公尺一百二十元",
+      "每平方公尺四百八十元",
+      "每平方公尺二百四十元"
+    ],
+    "answer": 3,
+    "solution": "第六點的三十一層以上，以三層為一級距，並以三十層和二十九層的差逐級遞增。三十一至三十三為首級，三十四至三十六為第二級，故相對三十層取兩筆一百二十，共二百四十；第四十六層起的另項調整未觸發。",
+    "explanation": "第六點的三十一層以上，以三層為一級距，並以三十層和二十九層的差逐級遞增。三十一至三十三為首級，三十四至三十六為第二級，故相對三十層取兩筆一百二十，共二百四十；第四十六層起的另項調整未觸發。",
+    "optionExplanations": [
+      "未到第四十六層，不做單級差額調減。",
+      "只計第一級距。",
+      "誤以每增加一層都加一次。",
+      "正確：三十四層進第二級距。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市簡化評定房屋標準價格及房屋現值作業要點；GL000486；115/06/29 修正；115/07/01（第十八點明定；另有日期者從其規定）；中市稅房字第1151500033號函；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL000486",
+    "explanationSources": [
+      {
+        "title": "臺中市簡化評定房屋標準價格及房屋現值作業要點第6點（115/06/29 修正）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000486"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3481",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3481,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "一棟臺中市原為五層鋼筋混凝土房屋，後在屋頂合法增建同構造的一層。依第七點第二款，就原有五層及新增一層各適用的標準單價層級如何分？",
+    "options": [
+      "全棟改按六層單價，原有層必須重列",
+      "原有及新增各一律按五層單價",
+      "原有層按六層，增建層按單層",
+      "原有五層保留五層單價，增建層按六層單價"
+    ],
+    "answer": 3,
+    "solution": "第七點的同構造屋頂增建，新增層數須加原有層數合併計算，所求是新增部分適用的單價；條文例示原有層仍沿用原本五層樓房單價。不得把合計後六層的分類自動回套在原有全部樓層。",
+    "explanation": "第七點的同構造屋頂增建，新增層數須加原有層數合併計算，所求是新增部分適用的單價；條文例示原有層仍沿用原本五層樓房單價。不得把合計後六層的分類自動回套在原有全部樓層。",
+    "optionExplanations": [
+      "原有樓層仍適用原五層單價。",
+      "新增同構造一層須加列總層數。",
+      "剛好顛倒新舊部分的處理。",
+      "正確：新舊部分單價層級分別正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市簡化評定房屋標準價格及房屋現值作業要點；GL000486；115/06/29 修正；115/07/01（第十八點明定；另有日期者從其規定）；中市稅房字第1151500033號函；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL000486",
+    "explanationSources": [
+      {
+        "title": "臺中市簡化評定房屋標準價格及房屋現值作業要點第7點（115/06/29 修正）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000486"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3482",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3482,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "使用臺中市作業要點第八點的教學算例，房屋某樓層高度四點三七公尺，未涉及其他加減價或挑高例外。只計超高加成，比未調整標準單價增加多少百分比？",
+    "options": [
+      "百分之四點六二五",
+      "百分之五",
+      "百分之一點二五",
+      "百分之三點七五"
+    ],
+    "answer": 3,
+    "solution": "超出四公尺的部分為三十七公分，第八點以每滿十公分作一個單位，未滿十公分不計，因此算三個單位。每單位增加原標準單價百分之一點二五，三倍為百分之三點七五，而非把剩餘七公分以比例計入。",
+    "explanation": "超出四公尺的部分為三十七公分，第八點以每滿十公分作一個單位，未滿十公分不計，因此算三個單位。每單位增加原標準單價百分之一點二五，三倍為百分之三點七五，而非把剩餘七公分以比例計入。",
+    "optionExplanations": [
+      "把未滿十公分的七公分按比例算進去。",
+      "無條文依據將三十七進位四十。",
+      "漏掉其餘兩個完整單位。",
+      "正確：三個完整計算單位乘百分之一點二五。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市簡化評定房屋標準價格及房屋現值作業要點；GL000486；115/06/29 修正；115/07/01（第十八點明定；另有日期者從其規定）；中市稅房字第1151500033號函；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL000486",
+    "explanationSources": [
+      {
+        "title": "臺中市簡化評定房屋標準價格及房屋現值作業要點第8點（115/06/29 修正）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000486"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3483",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3483,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "臺中市一棟一般地上建築，其某層總樓地板面積二百四十平方公尺，該層夾層面積合計八十五平方公尺。題設不涉第四點的地下建築物例外，只問第九點的夾層單價分支。何者正確？",
+    "options": [
+      "兩條門檻均須超過才可採使用執照總層數",
+      "按使用執照總層數適用之單價",
+      "應直接改套地下建築物標準單價表",
+      "因夾層不足一百平方公尺，一律按基準八成"
+    ],
+    "answer": 1,
+    "solution": "第九點通常將夾層標準單價按八成，但只要面積合計超過一百平方公尺或超過該層樓地板三分之一，即改按使照總層數適用單價。題設二百四十的三分之一是八十，八十五已超過其中一個門檻，不須同時超過一百。",
+    "explanation": "第九點通常將夾層標準單價按八成，但只要面積合計超過一百平方公尺或超過該層樓地板三分之一，即改按使照總層數適用單價。題設二百四十的三分之一是八十，八十五已超過其中一個門檻，不須同時超過一百。",
+    "optionExplanations": [
+      "條文是或，不是且。",
+      "正確：比例門檻已獨立觸發。",
+      "夾層可改按使照總層數，不等同地下建築物。",
+      "漏掉又一個獨立比例條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市簡化評定房屋標準價格及房屋現值作業要點；GL000486；115/06/29 修正；115/07/01（第十八點明定；另有日期者從其規定）；中市稅房字第1151500033號函；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL000486",
+    "explanationSources": [
+      {
+        "title": "臺中市簡化評定房屋標準價格及房屋現值作業要點第9點（115/06/29 修正）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000486"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3484",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3484,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "某臺中市政府直接興建的七層國民住宅，適用同構造住宅類基準。依第十點例示，各層適用的折減方式為何？",
+    "options": [
+      "每層都直接用最大折減百分之三十",
+      "各層均百分之二，因只計第七層",
+      "只第六及第七層折減百分之四，第一到五層不減",
+      "各層均按同構造住宅基準折減百分之四"
+    ],
+    "answer": 3,
+    "solution": "第十點針對政府直接興建的六層樓以上國民住宅，由同構造住宅類標準單價逐層遞減百分之二且以三成為限。其例示明確指出六層房各層折減百分之二，七層房各層折減百分之四，而非僅最上層折減。",
+    "explanation": "第十點針對政府直接興建的六層樓以上國民住宅，由同構造住宅類標準單價逐層遞減百分之二且以三成為限。其例示明確指出六層房各層折減百分之二，七層房各層折減百分之四，而非僅最上層折減。",
+    "optionExplanations": [
+      "三成為上限而非固定比例。",
+      "百分之二是六層的例示。",
+      "例示是各層均折減。",
+      "正確：直接符合要點七層的明文例示。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市簡化評定房屋標準價格及房屋現值作業要點；GL000486；115/06/29 修正；115/07/01（第十八點明定；另有日期者從其規定）；中市稅房字第1151500033號函；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL000486",
+    "explanationSources": [
+      {
+        "title": "臺中市簡化評定房屋標準價格及房屋現值作業要點第10點（115/06/29 修正）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000486"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3485",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3485,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "按臺中市要點判斷簡陋房屋，假設一棟房屋已依法提出申請，並確認恰好符合第十一點列舉的四項情形。應從基準標準單價採何成數核計？",
+    "options": [
+      "按七成核計",
+      "按五成核計",
+      "按六成核計",
+      "按四成核計"
+    ],
+    "answer": 2,
+    "solution": "第十一點為具列舉簡陋情形且已提出申請的案件設定分級，三項按七成、四項按六成、五項按五成，以此類推。題目已確定四項符合，故計基準標準單價六成，而非從房屋現值再任意使用其他折減比例。",
+    "explanation": "第十一點為具列舉簡陋情形且已提出申請的案件設定分級，三項按七成、四項按六成、五項按五成，以此類推。題目已確定四項符合，故計基準標準單價六成，而非從房屋現值再任意使用其他折減比例。",
+    "optionExplanations": [
+      "七成對應達三項。",
+      "五成對應達五項。",
+      "正確：四項在條文對應六成。",
+      "四成對應達六項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市簡化評定房屋標準價格及房屋現值作業要點；GL000486；115/06/29 修正；115/07/01（第十八點明定；另有日期者從其規定）；中市稅房字第1151500033號函；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL000486",
+    "explanationSources": [
+      {
+        "title": "臺中市簡化評定房屋標準價格及房屋現值作業要點第11點（115/06/29 修正）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000486"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3486",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3486,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "臺中市一棟建築在規定日期後取得綠建築標章，有適格通報，且證書尚在效期。只問第十三點對地上樓層的標準單價處理，何者正確？",
+    "options": [
+      "地上層單價變成原本的百分之五",
+      "取得標章後不問證書效期永久折減百分之五",
+      "地上層所適用標準單價折減百分之五",
+      "地上層全部套用地下層的八成核計"
+    ],
+    "answer": 2,
+    "solution": "第十三點對有適格通報或申請且證書仍在效期的綠建築，在地下層另循第九點，地上各層依所適用標準單價折減百分之五。折減百分之五是從原單價減去百分之五，折減後的基準為原單價百分之九十五，不是只剩百分之五。",
+    "explanation": "第十三點對有適格通報或申請且證書仍在效期的綠建築，在地下層另循第九點，地上各層依所適用標準單價折減百分之五。折減百分之五是從原單價減去百分之五，折減後的基準為原單價百分之九十五，不是只剩百分之五。",
+    "optionExplanations": [
+      "折減百分之五不等於只剩百分之五。",
+      "該條把證書有效期限納入判斷。",
+      "正確：地上層折減幅度及適用範圍正確。",
+      "地下層處理不能套至地上。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市簡化評定房屋標準價格及房屋現值作業要點；GL000486；115/06/29 修正；115/07/01（第十八點明定；另有日期者從其規定）；中市稅房字第1151500033號函；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL000486",
+    "explanationSources": [
+      {
+        "title": "臺中市簡化評定房屋標準價格及房屋現值作業要點第13點（115/06/29 修正）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000486"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3487",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3487,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "臺中市一棟房屋的實際用途在標準單價表內沒有列入，而房屋用途相近歸類表能找到類似類目。依第十四點，承辦順序為何？",
+    "options": [
+      "一律按住宅用途評估，不看用途表",
+      "立即用實際工料評估，無須檢查相近類目",
+      "照土地地價類別暫代，不能參照相近類目",
+      "先準用相近歸類表，沒有類似項目才依實際工料評估"
+    ],
+    "answer": 3,
+    "solution": "第十四點為標準單價表缺少特定用途或構造項目時指定補充順序，優先以房屋用途相近歸類表的相似類目準用，沒有相近項目才依實際工料評估。不能不檢查可準用類目而直接使用估算，也不能自動全當住宅。",
+    "explanation": "第十四點為標準單價表缺少特定用途或構造項目時指定補充順序，優先以房屋用途相近歸類表的相似類目準用，沒有相近項目才依實際工料評估。不能不檢查可準用類目而直接使用估算，也不能自動全當住宅。",
+    "optionExplanations": [
+      "預設一律住宅無條文依據。",
+      "有可準用類目不能直接跳到工料。",
+      "土地地價類別非此點規定。",
+      "正確：正確使用相近類目優先的順序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市簡化評定房屋標準價格及房屋現值作業要點；GL000486；115/06/29 修正；115/07/01（第十八點明定；另有日期者從其規定）；中市稅房字第1151500033號函；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL000486",
+    "explanationSources": [
+      {
+        "title": "臺中市簡化評定房屋標準價格及房屋現值作業要點第14點（115/06/29 修正）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000486"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3488",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3488,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "臺中市作業要點的練習：某增建案沒有使用執照，卻有完工證明，且屋主申報日較晚。依第十五點，完成日期應以何者認定？",
+    "options": [
+      "建築物第一次登記的日期",
+      "稽徵機關首次查證的日期",
+      "完工證明所載日期",
+      "屋主較晚申報的日期"
+    ],
+    "answer": 2,
+    "solution": "第十五點就新建增建改建的完成日期安排資料先後：有使照用使照所載；無使照用完工證明；兩者皆無才往後看申報日，再無申報才用調查日。題中完工證明確有記載，不能因申報較晚改採後位日期。",
+    "explanation": "第十五點就新建增建改建的完成日期安排資料先後：有使照用使照所載；無使照用完工證明；兩者皆無才往後看申報日，再無申報才用調查日。題中完工證明確有記載，不能因申報較晚改採後位日期。",
+    "optionExplanations": [
+      "第一次登記日不是本點列出的日期來源。",
+      "調查日是更後順位。",
+      "正確：符合無使照但有完工證明的分支。",
+      "須前兩種資料都欠缺才採申報日。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市簡化評定房屋標準價格及房屋現值作業要點；GL000486；115/06/29 修正；115/07/01（第十八點明定；另有日期者從其規定）；中市稅房字第1151500033號函；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL000486",
+    "explanationSources": [
+      {
+        "title": "臺中市簡化評定房屋標準價格及房屋現值作業要點第15點（115/06/29 修正）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000486"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3489",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3489,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "房屋標準價格與構造分類",
+    "question": "就臺中市作業要點民國一一五年六月二十九日修正版的第十八點，何者正確說明範圍及一般開始實施日期？",
+    "options": [
+      "只要核發建照便自動回到民國一〇〇年二月一日版本",
+      "新建、增建與改建房屋，原則上自一一五年七月一日實施",
+      "只適用土地，不適用任何建築物",
+      "一律溯及所有既有未變動房屋，自六月二十九日修正當日實施"
+    ],
+    "answer": 1,
+    "solution": "第十八點直接指定評價作業範圍為新建、增建、改建房屋，並從民國一一五年七月一日起實施；若該要點或相關適用標準另訂施行日期則依其規定。公布修正日期不是當然等同條文已指定的實施日期。",
+    "explanation": "第十八點直接指定評價作業範圍為新建、增建、改建房屋，並從民國一一五年七月一日起實施；若該要點或相關適用標準另訂施行日期則依其規定。公布修正日期不是當然等同條文已指定的實施日期。",
+    "optionExplanations": [
+      "新建照沒有選用舊版本的通則。",
+      "正確：範圍與本次明定實施日期正確。",
+      "房屋才是該點規範對象。",
+      "錯把公布日當施行日，且擴及未變動舊屋。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "臺中市簡化評定房屋標準價格及房屋現值作業要點；GL000486；115/06/29 修正；115/07/01（第十八點明定；另有日期者從其規定）；中市稅房字第1151500033號函；https://law.taichung.gov.tw/LawContentSource.aspx?id=GL000486",
+    "explanationSources": [
+      {
+        "title": "臺中市簡化評定房屋標準價格及房屋現值作業要點第18點（115/06/29 修正）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000486"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2963",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2963,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "鋼板剪力牆的教學試體中，填板和周邊梁柱都有各自的應變錶。若報告只說「牆系統反力」，這個名稱通常不能直接指定為何者？",
+    "options": [
+      "整組試體對載入裝置的合反力",
+      "依試體外邊界求得的反力",
+      "單獨填板的反力",
+      "周邊框架與填板共同工作的整體結果"
+    ],
+    "answer": 2,
+    "solution": "系統反力通常是用包含框架及填板的整個試體來量得。若要抽出單一部位的受力，應另畫填板與周邊構件之間的界面，並有適當的量測或模型才可分解。即使總量無疑，也不能把總反力改名成只有填板提供的力量。",
+    "explanation": "系統反力通常是用包含框架及填板的整個試體來量得。若要抽出單一部位的受力，應另畫填板與周邊構件之間的界面，並有適當的量測或模型才可分解。即使總量無疑，也不能把總反力改名成只有填板提供的力量。",
+    "optionExplanations": [
+      "這符合整組試體的量測說法。",
+      "系統外邊界可用來觀察總反力。",
+      "正確：缺少分解填板反力的依據。",
+      "整體量可包含兩種部位共同作用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2964",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2964,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "一片僅用於辨識圖面的方形試板，面積 1 m²。兩個不重疊的圓形投影孔，其面積各為 0.03 m²。依總投影面積計，非孔洞區域占多少？",
+    "options": [
+      "6%",
+      "94%",
+      "97%",
+      "87%"
+    ],
+    "answer": 1,
+    "solution": "兩孔不重疊，排除區的面積可以直接加總。以一平方公尺代表完整外形，再扣去兩個孔的總面積，最後換成百分比。得出的數字只描述平面幾何，不會自動告知鋼板在整個框架內分到的反力比例。",
+    "explanation": "兩孔不重疊，排除區的面積可以直接加總。以一平方公尺代表完整外形，再扣去兩個孔的總面積，最後換成百分比。得出的數字只描述平面幾何，不會自動告知鋼板在整個框架內分到的反力比例。",
+    "optionExplanations": [
+      "為孔洞面積的占比。",
+      "正確：一扣零點零六得到百分之九十四。",
+      "只扣除其中一孔。",
+      "不符合題定的兩孔面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2965",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2965,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "教學用的兩張開孔板平面圖具有相同孔洞投影總面積，但孔的位置不同。只看這項幾何資訊，可以確認哪一項？",
+    "options": [
+      "兩張圖的孔面積相同，不足以保證應變分布相同",
+      "兩張圖的每個點應變值都相同",
+      "兩張圖只要應變方向不同，孔面積也必不同",
+      "兩張圖在任何邊界條件下的反力都相同"
+    ],
+    "answer": 0,
+    "solution": "總孔面積是一個純量，並未保留孔的座標、板的邊界或外力如何進入試件。相同的總面積只允許說這一個尺寸指標一致；若要比較其他力學反應，就應讀取實際區域的分布資訊和兩個試件共同的載重條件。",
+    "explanation": "總孔面積是一個純量，並未保留孔的座標、板的邊界或外力如何進入試件。相同的總面積只允許說這一個尺寸指標一致；若要比較其他力學反應，就應讀取實際區域的分布資訊和兩個試件共同的載重條件。",
+    "optionExplanations": [
+      "正確：保留幾何描述和力學推論的界線。",
+      "面積資訊未指定逐點變形。",
+      "不同應變反應不會在邏輯上改變已給面積。",
+      "不同邊界不能由同一個面積參數涵蓋。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2966",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2966,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "教學試體的左右柱軸線位置固定。某一筆樓層側移為 9 mm；樓層有效高度 3000 mm。若要以樓層側移比百分數表示，答案為何？",
+    "options": [
+      "0.27%",
+      "0.30%",
+      "3.00%",
+      "0.003%"
+    ],
+    "answer": 1,
+    "solution": "樓層側移比將該層頂與底的相對側移除以層高。兩項長度採毫米可直接相除，所得零點零零三為小數形式，轉為百分數需乘一百。此比例是試件的整體幾何變形指標，並不等於孔緣任何一枚應變錶的讀值。",
+    "explanation": "樓層側移比將該層頂與底的相對側移除以層高。兩項長度採毫米可直接相除，所得零點零零三為小數形式，轉為百分數需乘一百。此比例是試件的整體幾何變形指標，並不等於孔緣任何一枚應變錶的讀值。",
+    "optionExplanations": [
+      "與題定相對側移和層高不符。",
+      "正確：九除以三千再轉成百分數。",
+      "多移動一位小數點。",
+      "這是小數比值，不可直接加上百分號。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2967",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2967,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "一個假想已分離出框架與填板力流的教學模型，在相同時刻總水平反力為 25 kN，框架依獨立量測占 8 kN，兩者同向且無第三條路徑。填板分力是多少？",
+    "options": [
+      "17 kN",
+      "33 kN",
+      "8 kN",
+      "12.5 kN"
+    ],
+    "answer": 0,
+    "solution": "在題設的平行傳力模型裡，整個試體合反力是框架與填板分力的總和。因為框架分力來自獨立量測，不必再假設各占一半或套材料比值；從總量扣掉已知的框架份額便能得出填板分力。",
+    "explanation": "在題設的平行傳力模型裡，整個試體合反力是框架與填板分力的總和。因為框架分力來自獨立量測，不必再假設各占一半或套材料比值；從總量扣掉已知的框架份額便能得出填板分力。",
+    "optionExplanations": [
+      "正確：二十五扣八。",
+      "總量已包括框架，不可再加一次。",
+      "是已給的框架分力。",
+      "沒有等分假設。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2968",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2968,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "試體報告把同一張載重與位移圖中的水平位移分別記為「驅動器行程」及「樓層試體頂對底的相對位移」。何時可以用前者直接替代後者？",
+    "options": [
+      "只要兩筆數據同用毫米",
+      "只在確認兩量線定義一致，且沒有未扣除的裝置或支承運動時",
+      "兩條曲線的最高點看來等高即可",
+      "只要試體內有鋼填板"
+    ],
+    "answer": 1,
+    "solution": "驅動器行程可能包含夾具、支座及試件本身的變形。樓層相對位移則有固定的兩端參考點。要用一項測量替代另一項，首先須確認路徑、參考端及是否扣除了設備變形，不能只按照曲線單位和顏色決定。",
+    "explanation": "驅動器行程可能包含夾具、支座及試件本身的變形。樓層相對位移則有固定的兩端參考點。要用一項測量替代另一項，首先須確認路徑、參考端及是否扣除了設備變形，不能只按照曲線單位和顏色決定。",
+    "optionExplanations": [
+      "單位相同並不指定測點。",
+      "正確：替代需要幾何與測量條件相符。",
+      "某個極值相同不足以證明兩量等價。",
+      "鋼板材料不消除夾具變形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2969",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2969,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "一個圓孔鋼板教學示意中，數位影像追蹤同一條圓形投影的兩個互相垂直直徑。初始皆為 80.0 mm；某時刻分別量得 80.4 與 79.6 mm。哪項是兩筆讀值實際支持的描述？",
+    "options": [
+      "一定是均勻膨脹",
+      "已證明孔的面積完全不變",
+      "兩個指定直徑一增一減，但不能據此唯一確定整個孔緣形狀",
+      "兩個增量相消，故所有孔緣點均未移動"
+    ],
+    "answer": 2,
+    "solution": "兩條直徑提供不同方向的幾何資訊，但不足以在沒有形狀假設時重畫完整孔緣。一條直徑變長且另一條變短，不能用平均恰好維持原值來否認變形。即使想用這兩數估面積，仍必須另有足夠的孔緣形狀資料。",
+    "explanation": "兩條直徑提供不同方向的幾何資訊，但不足以在沒有形狀假設時重畫完整孔緣。一條直徑變長且另一條變短，不能用平均恰好維持原值來否認變形。即使想用這兩數估面積，仍必須另有足夠的孔緣形狀資料。",
+    "optionExplanations": [
+      "均勻膨脹應使所量兩直徑同向增加。",
+      "兩條長度不足以確定完整面積。",
+      "正確：描述已量兩向，並保留其他位置未知。",
+      "兩方向變形不同，平均值不是每點位移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2970",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2970,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "某張開孔剪力板試驗照片只在孔邊貼有幾個局部應變標線。若希望同時討論整體框架是否平移，何種證據可補足？",
+    "options": [
+      "獨立的框架基準點全局位移資料",
+      "把孔邊應變重複抄兩遍",
+      "把標線畫得更長但不記錄框架位置",
+      "把圖中每個孔依顏色分類"
+    ],
+    "answer": 0,
+    "solution": "孔邊標線量到的是局部位置之間的伸縮，無法單獨分解整座試件相對實驗室的平移。若想辨識幾何整體運動，須使用能連結框架與外部基準的觀測，再和局部資料按相同時刻對照，兩類數據不能互相替代。",
+    "explanation": "孔邊標線量到的是局部位置之間的伸縮，無法單獨分解整座試件相對實驗室的平移。若想辨識幾何整體運動，須使用能連結框架與外部基準的觀測，再和局部資料按相同時刻對照，兩類數據不能互相替代。",
+    "optionExplanations": [
+      "正確：提供局部標線未涵蓋的全局基準。",
+      "重複資料沒有新增測量。",
+      "仍缺少框架相對基準的資訊。",
+      "圖面外觀分類不告知位置歷程。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2971",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2971,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "在鋼板牆的假想同步資料中，位移均以毫米記。時刻一的頂端、底端分別 4、−3；時刻二分別 8、5。只考慮這兩時刻，最大的頂底相對位移量值是多少？",
+    "options": [
+      "11 mm",
+      "3 mm",
+      "7 mm",
+      "8 mm"
+    ],
+    "answer": 2,
+    "solution": "頂底相對位移需要同時讀值成對相減。第一時刻為七毫米，第二時刻為三毫米，因此最大值在第一時刻。挑選上下兩點不同時刻的個別極值相減，雖會製造更大的數字，卻不屬於任何一筆實測狀態。",
+    "explanation": "頂底相對位移需要同時讀值成對相減。第一時刻為七毫米，第二時刻為三毫米，因此最大值在第一時刻。挑選上下兩點不同時刻的個別極值相減，雖會製造更大的數字，卻不屬於任何一筆實測狀態。",
+    "optionExplanations": [
+      "將第二時刻頂點和第一時刻底點拼接。",
+      "小於另一時點。",
+      "正確：兩組同步差值取較大者。",
+      "這是第二時刻的頂點絕對值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2972",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2972,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "假想開孔鋼板試驗先由零位移加到 2 mm，外力線性升到 12 kN；再在力保持 12 kN 時至 3 mm。只求這兩段正向作功之總和。",
+    "options": [
+      "24 J",
+      "18 J",
+      "36 J",
+      "12 J"
+    ],
+    "answer": 0,
+    "solution": "作功等於沿位移方向的作用力積分。第一段圖形是底二高十二的三角形，面積十二焦耳；第二段為寬一高十二的矩形，也是十二焦耳。千牛乘毫米恰等於焦耳，兩段加起來才是完整歷程的外力作功。",
+    "explanation": "作功等於沿位移方向的作用力積分。第一段圖形是底二高十二的三角形，面積十二焦耳；第二段為寬一高十二的矩形，也是十二焦耳。千牛乘毫米恰等於焦耳，兩段加起來才是完整歷程的外力作功。",
+    "optionExplanations": [
+      "正確：兩段各十二焦耳。",
+      "把全段當同一條斜線。",
+      "把終點力當三毫米全程維持。",
+      "只保留其中一段。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2973",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2973,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "某教學開孔牆模型施加逐級側移，各階均記錄填板的局部應變及試體總反力。若局部標線讀成零，能否直接推論總反力為零？",
+    "options": [
+      "能，只要鋼板有開孔",
+      "能，因軸向伸縮與整體水平反力量綱相同",
+      "不能；局部量線無法代表各處內力與周邊框架反力",
+      "能，零應變等於全系統沒有作用"
+    ],
+    "answer": 2,
+    "solution": "局部應變只量測特定位置和方向的變形，可能剛好不拉不壓，也可能受測點方向影響。整個試體的總反力還可由其他板區與周邊梁柱提供，因此不能從一條零值資料推出整體外力平衡全部為零。",
+    "explanation": "局部應變只量測特定位置和方向的變形，可能剛好不拉不壓，也可能受測點方向影響。整個試體的總反力還可由其他板區與周邊梁柱提供，因此不能從一條零值資料推出整體外力平衡全部為零。",
+    "optionExplanations": [
+      "幾何孔洞不提供全局零反力條件。",
+      "應變無因次，反力是力。",
+      "正確：零讀值只在量線的定義內成立。",
+      "只量一段，沒有量到整體反力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2974",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2974,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "同一填板模型沿兩個互相垂直的方向貼線。其中正東方向的伸長是 0.04 mm，原標距 200 mm；正北向伸長 0.03 mm，標距 100 mm。哪個方向的平均拉應變較大？",
+    "options": [
+      "相同，皆為 400 με",
+      "無法比較，因不同方向不可以換算長度",
+      "北向，比東向大 100 με",
+      "東向，比北向大 100 με"
+    ],
+    "answer": 2,
+    "solution": "比較應變必須把各方向的伸長分別除以該方向的原標距。東向是兩百微應變，北向是三百微應變；雖然北向的伸長毫米數較小，但其標距只有一半。先用同一表示單位，才能合理比較方向性讀值。",
+    "explanation": "比較應變必須把各方向的伸長分別除以該方向的原標距。東向是兩百微應變，北向是三百微應變；雖然北向的伸長毫米數較小，但其標距只有一半。先用同一表示單位，才能合理比較方向性讀值。",
+    "optionExplanations": [
+      "兩種標距及伸長比不一樣。",
+      "方向不同仍可各自換算應變量值。",
+      "正確：分別算出三百與兩百，再取差。",
+      "只比較伸長量會得到錯誤排序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2975",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2975,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "一個假想剪力牆反力曲線，在原始坐標下對給定 2 mm 位移讀到 +10 kN。研究員把同一坐標的水平正方向整體反轉，仍使用同一試驗與同一物理狀態。如何記錄這一對值？",
+    "options": [
+      "−2 mm、−10 kN",
+      "−2 mm、+10 kN",
+      "+2 mm、−10 kN",
+      "+2 mm、+10 kN"
+    ],
+    "answer": 0,
+    "solution": "坐標的正向翻轉時，在這一軸上的每個有號向量分量都需翻號。位移和力仍代表同一組物理事件，本身沒有變大或變小；只有報告的數值符號因新基準而變。若只翻其中一項，反而會把同向物理關係誤畫成反向。",
+    "explanation": "坐標的正向翻轉時，在這一軸上的每個有號向量分量都需翻號。位移和力仍代表同一組物理事件，本身沒有變大或變小；只有報告的數值符號因新基準而變。若只翻其中一項，反而會把同向物理關係誤畫成反向。",
+    "optionExplanations": [
+      "正確：兩個有號分量都依新正軸翻轉。",
+      "漏改了力的符號。",
+      "漏改了位移的符號。",
+      "沿用原正軸資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2976",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2976,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "試驗組報告填板量值是「0.6 kN/mm」，但討論表打算抄進「整體勁度＝0.6 kN/m」。如果兩處確定描述同一種勁度，正確換成每公尺為何？",
+    "options": [
+      "60 kN/m",
+      "600 kN/m",
+      "0.0006 kN/m",
+      "0.6 kN/m"
+    ],
+    "answer": 1,
+    "solution": "每毫米表示位移增加一毫米所對應的力變化。換算成每公尺時，一公尺包含一千毫米，因此每公尺的力變化數值需放大一千倍，而不是因公尺符號較大就縮小。單位已統一仍不代表局部量可作為全局量，需另有定義一致的前提。",
+    "explanation": "每毫米表示位移增加一毫米所對應的力變化。換算成每公尺時，一公尺包含一千毫米，因此每公尺的力變化數值需放大一千倍，而不是因公尺符號較大就縮小。單位已統一仍不代表局部量可作為全局量，需另有定義一致的前提。",
+    "optionExplanations": [
+      "只乘一百，未達所需倍率。",
+      "正確：零點六乘一千。",
+      "分母單位轉換方向顛倒。",
+      "改標單位未換數字。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2977",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2977,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "在假想框架的靜力試驗中，頂水平施力 12 kN 距底基準高 2 m。假設僅有兩支柱的鉛直向反力增量平衡這個力矩，它們軸線相距 6 m，等量反向。單支柱增量大小多少？",
+    "options": [
+      "24 kN",
+      "8 kN",
+      "2 kN",
+      "4 kN"
+    ],
+    "answer": 3,
+    "solution": "先對底部算側向力形成的力矩，十二千牛乘兩公尺。兩支柱一拉一壓提供力偶，每支的大小乘兩柱間距等於該力矩，故應以二十四千牛公尺除六公尺。這是題定理想反力路徑，不用推定填板或孔洞承載。",
+    "explanation": "先對底部算側向力形成的力矩，十二千牛乘兩公尺。兩支柱一拉一壓提供力偶，每支的大小乘兩柱間距等於該力矩，故應以二十四千牛公尺除六公尺。這是題定理想反力路徑，不用推定填板或孔洞承載。",
+    "optionExplanations": [
+      "是作用矩數值，不是所問軸力。",
+      "使用一半力臂卻只計一支力。",
+      "多除以二。",
+      "正確：二十四除六。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2978",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2978,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "一份開孔板模型的原始報告同時畫板及梁柱；另一份省略梁柱，只在板邊輸入試驗量到的位移。二者輸出的反力可以直接互換嗎？",
+    "options": [
+      "可以，反力一定只由孔數決定",
+      "可以，邊界位置如何設定皆無影響",
+      "不行，需要先確認它們的自由體與力的輸出位置一致",
+      "可以，只要材料標成鋼"
+    ],
+    "answer": 2,
+    "solution": "只包含板的自由體會把周邊框架對板的作用當作外力，整體模型則可能把同一界面力歸入內力。即使輸入位移取自同一試驗，也應先核對輸出反力在哪個邊界、是否把兩種路徑都算進去。名稱相同不等於力的定義相同。",
+    "explanation": "只包含板的自由體會把周邊框架對板的作用當作外力，整體模型則可能把同一界面力歸入內力。即使輸入位移取自同一試驗，也應先核對輸出反力在哪個邊界、是否把兩種路徑都算進去。名稱相同不等於力的定義相同。",
+    "optionExplanations": [
+      "孔數不是唯一的力學資料。",
+      "改變邊界可能改變反力。",
+      "正確：需先對齊模型範圍及輸出邊界。",
+      "材質同不代表模型邊界同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2979",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2979,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "同一層高的兩個假想試體被動態掃描。甲的 3000 mm 層高內，兩個相對位移峰值依序為 +6、−3 mm；乙對應為 +4、−5 mm。若比較峰對峰的樓層側移比，何者正確？",
+    "options": [
+      "乙比甲大，因乙負側幅值較大",
+      "甲為 0.20%、乙為 0.167%",
+      "甲乙均為 0.10%",
+      "兩者同為 0.30%"
+    ],
+    "answer": 3,
+    "solution": "峰對峰範圍是最大值扣掉最小值，不是找絕對值最大的單點。甲的正六扣負三、乙的正四扣負五，都得到九毫米。兩者再用相同層高正規化，因此峰對峰側移比一致，即使各自正負側的最大幅值分配不相同。",
+    "explanation": "峰對峰範圍是最大值扣掉最小值，不是找絕對值最大的單點。甲的正六扣負三、乙的正四扣負五，都得到九毫米。兩者再用相同層高正規化，因此峰對峰側移比一致，即使各自正負側的最大幅值分配不相同。",
+    "optionExplanations": [
+      "乙負側較大，但甲正側也較大。",
+      "這是各組單向最大絕對值換算。",
+      "和題定峰對峰範圍不符。",
+      "正確：兩組峰對峰均九毫米。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2980",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2980,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "一張開孔鋼板牆的載入圖以四點構成完整閉合迴圈；面積以座標積分計得正向遍歷是 8 kN·mm。若只將同一串點的遍歷順序倒轉，有號面積與原先求出的面積量值如何？",
+    "options": [
+      "有號面積不變，面積量值加倍",
+      "有號面積反號，面積量值不變",
+      "兩者一律各乘二",
+      "有號面積反號，面積量值變成零"
+    ],
+    "answer": 1,
+    "solution": "同樣的封閉曲線若改從另一方向走，沿線積分中的變位增量方向翻轉，所以有號結果會是原本的相反數。但它覆蓋的幾何區域沒有改變，以絕對值報告面積仍是八焦耳。遍歷記號變了並非宣稱原試驗能量真的反向。",
+    "explanation": "同樣的封閉曲線若改從另一方向走，沿線積分中的變位增量方向翻轉，所以有號結果會是原本的相反數。但它覆蓋的幾何區域沒有改變，以絕對值報告面積仍是八焦耳。遍歷記號變了並非宣稱原試驗能量真的反向。",
+    "optionExplanations": [
+      "沒有任何條件使面積加倍。",
+      "正確：排序改變會改變積分符號，不改變幾何面積。",
+      "反向遍歷不是再走兩次。",
+      "同一閉線仍圍住原來的區域。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2981",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2981,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "兩種剪力牆試驗示意都畫圓形孔，甲的孔是圖面符號表示感測標記，乙才是真實鋼板取空。若要建立材料幾何，首先應根據什麼？",
+    "options": [
+      "光看色塊大小來決定是否是鋼材",
+      "不論實物，圓形表現都視為相同的構造",
+      "所有圓形都在模型內刪成孔",
+      "依圖例及實物定義，確認哪個圓形是材料不存在的區域"
+    ],
+    "answer": 3,
+    "solution": "同一種圖形在研究用圖可以表達量測位置，也可以表達沒有材料的實際開孔。分析若將量測符號當成物理幾何，不僅改了試體的截面，也改了模型的意義。應先區分資料標記及實際接觸範圍，再依正式定義畫材料區。",
+    "explanation": "同一種圖形在研究用圖可以表達量測位置，也可以表達沒有材料的實際開孔。分析若將量測符號當成物理幾何，不僅改了試體的截面，也改了模型的意義。應先區分資料標記及實際接觸範圍，再依正式定義畫材料區。",
+    "optionExplanations": [
+      "顏色需要有明確圖例，不能自行代替。",
+      "畫法類似不保證物理狀態一樣。",
+      "感測用符號不等於開孔。",
+      "正確：先確認實物邊界和符號的差別。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2982",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2982,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "假想開孔牆試驗中，以兩水平邊界的同步讀值做了模型，已知上邊界對板面向東作用 12 kN，盤點剩餘作用時還見左右邊界各向西 2 kN。若下邊界為唯一未列作用，其水平分量為何？",
+    "options": [
+      "向西 12 kN",
+      "向東 8 kN",
+      "向西 16 kN",
+      "向西 8 kN"
+    ],
+    "answer": 3,
+    "solution": "先確認所有箭頭都是同一塊板所受的外界作用，而不是混入板對周邊的反作用。以上邊界向東為正時，兩側已提供合計負四千牛，剩餘八千牛向東要由下面一項平衡，所以未列作用朝西。",
+    "explanation": "先確認所有箭頭都是同一塊板所受的外界作用，而不是混入板對周邊的反作用。以上邊界向東為正時，兩側已提供合計負四千牛，剩餘八千牛向東要由下面一項平衡，所以未列作用朝西。",
+    "optionExplanations": [
+      "漏掉左右邊界水平分量。",
+      "會使已存在的東向餘力再增加。",
+      "把已向西的左右項當成同向疊入。",
+      "正確：正十二減兩次二，再用反向作用平衡。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2983",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2983,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "一組開孔板的測點位移箭頭同時包含沿板面及出板面兩個分量。若只想求面內層間變形，圖上應如何處理？",
+    "options": [
+      "取對應於板面內層間方向的跨層分量",
+      "直接把合向量的量值等同於層間側移",
+      "只看垂直於板面的分量",
+      "一律用兩分量絕對值相加"
+    ],
+    "answer": 0,
+    "solution": "板平面的姿態先決定了哪些方向屬於面內，之後還須找樓層側移所定義的軸。量到的向量可能同時有另一些成分，不能把它們一律相加或以總量代替指定的投影。若需要比較兩個不同座標系，應先進行向量分解。",
+    "explanation": "板平面的姿態先決定了哪些方向屬於面內，之後還須找樓層側移所定義的軸。量到的向量可能同時有另一些成分，不能把它們一律相加或以總量代替指定的投影。若需要比較兩個不同座標系，應先進行向量分解。",
+    "optionExplanations": [
+      "正確：依板面方向及樓層軸取得特定分量。",
+      "合值可能包含面外，不等於指定分量。",
+      "只取法向剛好是另一種方向。",
+      "相加會混入不屬於指定方向的變位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2984",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2984,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "兩個實驗通道分別記作「外部水平作動力」與「牆框架支座水平合反力」。同一準靜態時刻兩者大小相等、方向相反。這對數字可否直接用來判定填板與框架內部分配相等？",
+    "options": [
+      "能，只要選同一時刻便可辨認每處局部力",
+      "能，反向代表其中一條路徑為零",
+      "能，相同力值表示每路恰一半",
+      "不能，外部合平衡沒有分出內部兩條路徑"
+    ],
+    "answer": 3,
+    "solution": "整體自由體在準靜態條件下可由外力與總反力彼此平衡。但內部界面力不會因為合計平衡就逐一被決定；要找填板和其他構件各出的力，須有分部自由體、局部反應或經支持的力學模型。同步資料只是比較的必要條件之一。",
+    "explanation": "整體自由體在準靜態條件下可由外力與總反力彼此平衡。但內部界面力不會因為合計平衡就逐一被決定；要找填板和其他構件各出的力，須有分部自由體、局部反應或經支持的力學模型。同步資料只是比較的必要條件之一。",
+    "optionExplanations": [
+      "同步不會提供未量到的力。",
+      "正反號未指出哪一路為零。",
+      "同值為平衡作用，不是內部分攤證據。",
+      "正確：兩個通道記整體外力，不能辨認內部份額。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2985",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2985,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "教室資料表內，兩組開孔板模型的面內作用都由 0 升至 8 kN。甲對應的位移增量 2 mm，乙為 4 mm，均以此端點定義割線剛度。若比較沿名義位移的柔度，乙與甲為何？",
+    "options": [
+      "1：1",
+      "4：1",
+      "1：2",
+      "2：1"
+    ],
+    "answer": 3,
+    "solution": "柔度表示每單位力所對應的位移量，其分母是試驗的力增量。兩組作用增量同為八千牛，甲為四分之一毫米每千牛，乙為二分之一毫米每千牛，因此乙是甲的兩倍。若改比較倒數形式的剛度，指定比值會相反。",
+    "explanation": "柔度表示每單位力所對應的位移量，其分母是試驗的力增量。兩組作用增量同為八千牛，甲為四分之一毫米每千牛，乙為二分之一毫米每千牛，因此乙是甲的兩倍。若改比較倒數形式的剛度，指定比值會相反。",
+    "optionExplanations": [
+      "同力而位移不同，柔度不相同。",
+      "題目關係為線性比而非位移平方。",
+      "這是乙和甲的剛度比。",
+      "正確：四除八對二除八。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2986",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2986,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "開孔鋼板剪力牆｜試驗資料與力流辨識",
+    "question": "報告將「光學量測未記錄到北側局部應變」改成「北側局部應變量到是零」。這兩句最重要的差別是什麼？",
+    "options": [
+      "沒有數據等同所有載重狀態的平均為零",
+      "未記錄是缺測，不等於具有可核對的零讀值",
+      "若另一側有資料就能自動令北側為零",
+      "只要寫應變，兩句永遠等價"
+    ],
+    "answer": 1,
+    "solution": "缺測可能來自觀察範圍、設備或資料收集不完整，不能用零來代替。零是具有數值且須帶量測位置和解析度的觀察，缺測則應保留缺失狀態。若為後續分析估計缺值，估計值也應與實際量測清楚分欄。",
+    "explanation": "缺測可能來自觀察範圍、設備或資料收集不完整，不能用零來代替。零是具有數值且須帶量測位置和解析度的觀察，缺測則應保留缺失狀態。若為後續分析估計缺值，估計值也應與實際量測清楚分欄。",
+    "optionExplanations": [
+      "空資料不能直接計算平均零。",
+      "正確：量到零與未量到都須正確標註。",
+      "其他位置另有資料不代表北側必為零。",
+      "兩句證據狀態不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vian 等，鋼板剪力牆開孔試體與載入反應（布法羅大學作者版）",
+        "url": "https://www.eng.buffalo.edu/~bruneau/KKCNN%202003%20Vian%20et%20al.pdf"
+      },
+      {
+        "title": "SUNY 研究資料庫：開孔鋼板剪力牆原始實驗論文",
+        "url": "https://researchconnect.suny.edu/en/publications/special-perforated-steel-plate-shear-walls-with-reduced-beam-sect/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
