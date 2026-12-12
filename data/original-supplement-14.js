@@ -3735,5 +3735,3733 @@ if (typeof originalBank !== "undefined" && originalBank.length === 12841) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3600",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3600,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面接收與適應",
+    "question": "Boos 實木檯面到貨，卸貨時看見邊角撞傷；包裝完工單還未簽。依原廠接收說明，哪項紀錄最先補？",
+    "options": [
+      "只在開箱工單勾材料已入庫",
+      "在本次運送單上註明到貨可見損傷",
+      "只把壓傷寫在樣品核定紀錄",
+      "在日後木工收尾表才註記"
+    ],
+    "answer": 1,
+    "solution": "原廠把運送時可見的損傷和事後才看見的隱損分開處理。既然交貨時已發現，應將其註記在當次運送單上，而不能只等內部木工待辦。這樣才能保留貨件到場時的狀況，供後續分類及處置。",
+    "explanation": "原廠把運送時可見的損傷和事後才看見的隱損分開處理。既然交貨時已發現，應將其註記在當次運送單上，而不能只等內部木工待辦。這樣才能保留貨件到場時的狀況，供後續分類及處置。",
+    "optionExplanations": [
+      "勾入庫未描述具體缺失",
+      "正確：對應到貨可見受損的紀錄",
+      "樣品資料不是送貨證據",
+      "時機已不是到貨當下"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "John Boos｜Butcher Blocks Kitchen Countertops 安裝手冊",
+        "url": "https://cms.johnboos.com/assets/instructions-installation-kitchen-countertops.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3601",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3601,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面接收與適應",
+    "question": "同一 Boos 手冊規定最低 72 小時在安裝房間適應。某塊板先在倉庫一天，之後在受控的安裝房間足 64 小時，其他條件均滿足。尚需多久？",
+    "options": [
+      "已達最低時間",
+      "8 小時",
+      "已多 16 小時",
+      "32 小時"
+    ],
+    "answer": 1,
+    "solution": "題設倉庫並非實際安裝的房間，不能把先放的一天併入原廠要求的安裝房間適應時數。可採認的只有六十四小時，距最低七十二小時還差八小時；這項等待需繼續在同一受控使用環境完成。",
+    "explanation": "題設倉庫並非實際安裝的房間，不能把先放的一天併入原廠要求的安裝房間適應時數。可採認的只有六十四小時，距最低七十二小時還差八小時；這項等待需繼續在同一受控使用環境完成。",
+    "optionExplanations": [
+      "六十四小時仍短於門檻",
+      "正確：以合格場地時數扣減",
+      "把不同環境的時間混加",
+      "重複加計倉庫停留"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "John Boos｜Butcher Blocks Kitchen Countertops 安裝手冊",
+        "url": "https://cms.johnboos.com/assets/instructions-installation-kitchen-countertops.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3602",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3602,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面接收與適應",
+    "question": "Boos 木檯面已拆封並在安裝房間內計時；板直接平貼地面，上面無覆蓋。哪個放置方式符合該手冊？",
+    "options": [
+      "墊高並使上下兩面可通氣",
+      "維持落地，只增加上面換氣",
+      "把板壓在另一大片板下方",
+      "在檯面上方再覆密封塑膠"
+    ],
+    "answer": 0,
+    "solution": "原廠適應要求同時關注兩個大面，不是只讓其中一面暴露。板下直接貼地時空氣難以流通，可能形成不均勻的水分條件；應依示意將木檯面墊高，使上下保有空間，再在裝設房間內完成適應。",
+    "explanation": "原廠適應要求同時關注兩個大面，不是只讓其中一面暴露。板下直接貼地時空氣難以流通，可能形成不均勻的水分條件；應依示意將木檯面墊高，使上下保有空間，再在裝設房間內完成適應。",
+    "optionExplanations": [
+      "正確：上下都能接觸室內空氣",
+      "未改善下部通氣",
+      "疊壓不是雙面通氣",
+      "又封住上方表面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "John Boos｜Butcher Blocks Kitchen Countertops 安裝手冊",
+        "url": "https://cms.johnboos.com/assets/instructions-installation-kitchen-countertops.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3603",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3603,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面接收與適應",
+    "question": "Boos 要改裝到原有完整 MDF 底板上；工程決定保留 MDF，不以實木面直接貼覆。依該手冊，底板還應怎麼驗？",
+    "options": [
+      "只於周邊增加裝飾條",
+      "查底板的通氣大孔",
+      "只將 MDF 表面磨得更密",
+      "增加看不到的螺絲沉頭孔"
+    ],
+    "answer": 1,
+    "solution": "原廠不建議在完整實心下墊層上直接裝設，若保留這類密集板底層，應留有足以幫助通風的大孔。沉頭孔用於固定五金，不能視為已提供均勻通氣。如何開孔仍須依相應櫃體條件及核定詳圖。",
+    "explanation": "原廠不建議在完整實心下墊層上直接裝設，若保留這類密集板底層，應留有足以幫助通風的大孔。沉頭孔用於固定五金，不能視為已提供均勻通氣。如何開孔仍須依相應櫃體條件及核定詳圖。",
+    "optionExplanations": [
+      "飾條不解決下方通氣",
+      "正確：對應原廠通氣處理",
+      "磨密不提供空氣通路",
+      "固定孔不是通風孔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "John Boos｜Butcher Blocks Kitchen Countertops 安裝手冊",
+        "url": "https://cms.johnboos.com/assets/instructions-installation-kitchen-countertops.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3604",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3604,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面接收與適應",
+    "question": "Boos 這款木面兩端夾在固定牆。已完成牆間淨長為 83 吋，兩端均需留 ⅛ 吋，且無其他扣留。板長核對值？",
+    "options": [
+      "82¾ 吋",
+      "83 吋",
+      "83¼ 吋",
+      "82⅞ 吋"
+    ],
+    "answer": 0,
+    "solution": "牆淨距包含檯面本體與兩側各自的伸縮空隙，所以兩端八分之一吋都須算進去。總保留量四分之一吋，自八十三吋扣除後是八十二又四分之三吋。不能只扣一邊或把空隙當作可多出的板長。",
+    "explanation": "牆淨距包含檯面本體與兩側各自的伸縮空隙，所以兩端八分之一吋都須算進去。總保留量四分之一吋，自八十三吋扣除後是八十二又四分之三吋。不能只扣一邊或把空隙當作可多出的板長。",
+    "optionExplanations": [
+      "正確：扣除雙側保留量",
+      "未留兩端縫",
+      "方向錯將空間加長",
+      "只扣一側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "John Boos｜Butcher Blocks Kitchen Countertops 安裝手冊",
+        "url": "https://cms.johnboos.com/assets/instructions-installation-kitchen-countertops.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3605",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3605,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面變形與連接",
+    "question": "Boos 木檯面因要隱藏固定，承包商提議以連續施工膠將整塊木面黏死於櫃頂。應如何審？",
+    "options": [
+      "退回，固定須可滑移",
+      "改施工膠顏色後即接受",
+      "加寬每道膠線即可放行",
+      "改用連續矽膠黏死便等效"
+    ],
+    "answer": 0,
+    "solution": "自然硬木在使用期間仍會隨環境變化而動，連續黏死可能把這種變形轉成面板的內應力。原廠不允許用施工膠或矽膠把檯面黏在櫃上。驗收須分清固定穩定與容許活動，兩者不是互相排斥。",
+    "explanation": "自然硬木在使用期間仍會隨環境變化而動，連續黏死可能把這種變形轉成面板的內應力。原廠不允許用施工膠或矽膠把檯面黏在櫃上。驗收須分清固定穩定與容許活動，兩者不是互相排斥。",
+    "optionExplanations": [
+      "正確：符合木面固定限制",
+      "膠色不解除限制",
+      "更寬不會保留變形",
+      "原廠也排除此黏死方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "John Boos｜Butcher Blocks Kitchen Countertops 安裝手冊",
+        "url": "https://cms.johnboos.com/assets/instructions-installation-kitchen-countertops.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3606",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3606,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面變形與連接",
+    "question": "依 Boos 固定原則，原設計已有核准的固定點；班組想無故加密，在每一木條下增多枚螺絲。要優先考慮什麼？",
+    "options": [
+      "不任意加密固定點",
+      "每加一枚都可減少走形",
+      "固定點多少只看板面色澤",
+      "木條數等於最少螺絲數"
+    ],
+    "answer": 0,
+    "solution": "原廠要求只使用足以穩定檯面的固定件，因木材自重已參與就位，過密固定反而可能妨礙滑移。施工不得用螺絲數量多代表品質高。若需變更批准的固定配置，應另核固定和活動餘度。",
+    "explanation": "原廠要求只使用足以穩定檯面的固定件，因木材自重已參與就位，過密固定反而可能妨礙滑移。施工不得用螺絲數量多代表品質高。若需變更批准的固定配置，應另核固定和活動餘度。",
+    "optionExplanations": [
+      "正確：對應最少必要固定的理念",
+      "加密未必降低木板損傷",
+      "顏色不能評估固定數",
+      "原廠未用每木條點料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "John Boos｜Butcher Blocks Kitchen Countertops 安裝手冊",
+        "url": "https://cms.johnboos.com/assets/instructions-installation-kitchen-countertops.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3607",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3607,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面變形與連接",
+    "question": "Boos 施工圖將 ⅜ 吋活動孔誤標在木檯面本體，卻把 5/32 吋導孔標在櫃內托木。依該手冊哪個對應才對？",
+    "options": [
+      "木面大孔、托木小孔",
+      "木面小導孔、托木大活動孔",
+      "兩層均使用同徑小導孔",
+      "木面與托木皆用大活動孔"
+    ],
+    "answer": 1,
+    "solution": "兩個孔的工作不同，螺絲要咬入檯面底部的小導孔，而櫃體托木或下墊部位的大孔提供木面活動餘度。不能把兩者對調，也不能兩層全做同一種。圖面應按實際上下層及固定件路徑核對。",
+    "explanation": "兩個孔的工作不同，螺絲要咬入檯面底部的小導孔，而櫃體托木或下墊部位的大孔提供木面活動餘度。不能把兩者對調，也不能兩層全做同一種。圖面應按實際上下層及固定件路徑核對。",
+    "optionExplanations": [
+      "將兩孔用途倒置",
+      "正確：分清咬入與活動界面",
+      "下層活動條件被取消",
+      "檯面失去所列的小導孔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "John Boos｜Butcher Blocks Kitchen Countertops 安裝手冊",
+        "url": "https://cms.johnboos.com/assets/instructions-installation-kitchen-countertops.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3608",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3608,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面變形與連接",
+    "question": "Boos 標準活動孔是 ⅜ 吋。某組平墊片外徑只有 5/16 吋，且未更換任何其他件。單以蓋住孔口為準，何者正確？",
+    "options": [
+      "外徑多 1/16 吋，可覆孔",
+      "外徑短 ⅛ 吋，仍可全覆",
+      "恰等於孔徑，不須查驗",
+      "短 1/16 吋，覆不全"
+    ],
+    "answer": 3,
+    "solution": "原廠要求墊片外徑足夠蓋住大孔。三分之八吋換算成十六分之六吋，而墊片只有十六分之五吋，外徑比孔少十六分之一。即使螺絲能穿過墊片中心，這也不能證明墊片能覆蓋下層孔口。",
+    "explanation": "原廠要求墊片外徑足夠蓋住大孔。三分之八吋換算成十六分之六吋，而墊片只有十六分之五吋，外徑比孔少十六分之一。即使螺絲能穿過墊片中心，這也不能證明墊片能覆蓋下層孔口。",
+    "optionExplanations": [
+      "大小關係倒反",
+      "差額與覆蓋結論都不對",
+      "兩者直徑不相等",
+      "正確：孔徑換算及比較正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "John Boos｜Butcher Blocks Kitchen Countertops 安裝手冊",
+        "url": "https://cms.johnboos.com/assets/instructions-installation-kitchen-countertops.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3609",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3609,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面變形與連接",
+    "question": "Boos 固定圖採 2 吋厚檯面，螺頭底至板底間下墊構造厚 ¾ 吋，依原廠一般入木約板厚一半，忽略額外墊片。估算所需螺絲頭底至尖端長度？",
+    "options": [
+      "1 吋",
+      "2¾ 吋",
+      "1¾ 吋",
+      "1¼ 吋"
+    ],
+    "answer": 2,
+    "solution": "原廠一般情形以進入檯面的長度約半個板厚估算，兩吋板的一半是一吋。固定件還要穿過四分之三吋的下墊構造，因此兩段合計一又四分之三吋。實際選件仍需按核定不穿透且可固定。",
+    "explanation": "原廠一般情形以進入檯面的長度約半個板厚估算，兩吋板的一半是一吋。固定件還要穿過四分之三吋的下墊構造，因此兩段合計一又四分之三吋。實際選件仍需按核定不穿透且可固定。",
+    "optionExplanations": [
+      "只含入木部分",
+      "把全板厚加進去",
+      "正確：兩段累加無漏算",
+      "誤用較短入木值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "John Boos｜Butcher Blocks Kitchen Countertops 安裝手冊",
+        "url": "https://cms.johnboos.com/assets/instructions-installation-kitchen-countertops.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3610",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3610,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面變形與連接",
+    "question": "Boos 7 吋厚木檯面樣板，標示入木 3½ 吋並引用一般半厚推算法。為何需要回查？",
+    "options": [
+      "厚板稽核只看外露螺帽直徑",
+      "只檢查下墊層會否受潮",
+      "7 吋仍一律用半厚 3½ 吋",
+      "依厚板例外入木 1–1½ 吋"
+    ],
+    "answer": 3,
+    "solution": "原廠一般半厚的建議並非每種面板厚度通用。這份手冊明列四吋與七吋厚板有不同的特例，建議入木約一至一點五吋。題設應使用這個例外欄，而不能只按一般式放大，更不能忽略固定配置的確認。",
+    "explanation": "原廠一般半厚的建議並非每種面板厚度通用。這份手冊明列四吋與七吋厚板有不同的特例，建議入木約一至一點五吋。題設應使用這個例外欄，而不能只按一般式放大，更不能忽略固定配置的確認。",
+    "optionExplanations": [
+      "螺帽大小不解決長度",
+      "濕度檢查不代替入木核對",
+      "漏看原廠厚板單列",
+      "正確：指出本題適用的特例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "John Boos｜Butcher Blocks Kitchen Countertops 安裝手冊",
+        "url": "https://cms.johnboos.com/assets/instructions-installation-kitchen-countertops.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3611",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3611,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面變形與連接",
+    "question": "Forever Joint Tops 依導引檢查已裝的寬緣墊片。螺絲鎖後墊片完全不能動；大活動孔仍在。哪項判斷符合原廠？",
+    "options": [
+      "換更小墊片以利隱藏",
+      "加膠將墊片固定不動",
+      "大孔存在就可放行",
+      "固定過緊，須核對活動餘度"
+    ],
+    "answer": 3,
+    "solution": "即使下層設好活動孔，過大的夾緊力仍可限制自然變形。這家原廠用墊片應貼實但在一定用力下仍可移動作為判讀指標，完全不能動不符合這項建議。應依核定修正緊度，而不是刪去移動構造。",
+    "explanation": "即使下層設好活動孔，過大的夾緊力仍可限制自然變形。這家原廠用墊片應貼實但在一定用力下仍可移動作為判讀指標，完全不能動不符合這項建議。應依核定修正緊度，而不是刪去移動構造。",
+    "optionExplanations": [
+      "不能以縮小墊片解決",
+      "黏固定違背活動需求",
+      "漏掉另一個限制來源",
+      "正確：符合原廠對夾緊力的檢查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forever Joint Tops｜Butcher Block 安裝與保養",
+        "url": "https://www.foreverjointtops.com/blog/butcher-block-installation-guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3612",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3612,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面變形與連接",
+    "question": "Boos 長檯面分兩塊相接，專案確認採手冊內標準配件。工班想以黏膠取代列入的拉緊螺栓。何者正確？",
+    "options": [
+      "照常膠合並刪除拉緊件",
+      "維持核定拉緊件",
+      "以檯面飾油替代全部接合",
+      "以外露邊條限制整段變形"
+    ],
+    "answer": 1,
+    "solution": "這家原廠把檯面板塊之間的接縫另外列出，不以任意膠合取代所供的拉緊零件。應依已核定的板塊接合圖查點料與就位。這與檯面到櫃體的固定界面不同，不能把某一界面准許的材料外推到另一處。",
+    "explanation": "這家原廠把檯面板塊之間的接縫另外列出，不以任意膠合取代所供的拉緊零件。應依已核定的板塊接合圖查點料與就位。這與檯面到櫃體的固定界面不同，不能把某一界面准許的材料外推到另一處。",
+    "optionExplanations": [
+      "不符接縫不得膠合",
+      "正確：保留原廠接合方式",
+      "飾油不是固定件",
+      "單靠邊條不是核定接合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "John Boos｜Butcher Blocks Kitchen Countertops 安裝手冊",
+        "url": "https://cms.johnboos.com/assets/instructions-installation-kitchen-countertops.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3613",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3613,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面變形與連接",
+    "question": "Boos 的木檯面會蓋在散熱電器上方。定裝前用非運轉模型檢查時，哪組條件與原廠熱界面要求吻合？",
+    "options": [
+      "僅驗電器正面面板顏色",
+      "以追加面漆取代隔熱安排",
+      "隔熱完成後一律堵住散熱",
+      "核對熱源隔離及通風淨空"
+    ],
+    "answer": 3,
+    "solution": "原廠針對熱源作用於檯面的情況同時提醒降低熱傳及保有適當通風。兩項屬不同功能，不能以一片隔熱板就推論排熱路徑已妥，也不能把塗裝當成隔熱。應在不運轉的樣板上先核對該處剖面。",
+    "explanation": "原廠針對熱源作用於檯面的情況同時提醒降低熱傳及保有適當通風。兩項屬不同功能，不能以一片隔熱板就推論排熱路徑已妥，也不能把塗裝當成隔熱。應在不運轉的樣板上先核對該處剖面。",
+    "optionExplanations": [
+      "面板顏色不表現熱界面",
+      "面漆不能代替隔熱安排",
+      "堵住通風與手冊相反",
+      "正確：同時查閱兩個關鍵界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "John Boos｜Butcher Blocks Kitchen Countertops 安裝手冊",
+        "url": "https://cms.johnboos.com/assets/instructions-installation-kitchen-countertops.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3614",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3614,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面變形與連接",
+    "question": "Forever Joint Tops 採用開頂櫃，櫃頂沒有可由下鎖入的板材。依該廠安裝指南，應預先安排什麼？",
+    "options": [
+      "把表面護膜當底部承托",
+      "在原圖改註封閉頂板而不施作",
+      "以開口四周飾邊取代固定點",
+      "增設固定襯木"
+    ],
+    "answer": 3,
+    "solution": "開頂櫃沒有連續櫃頂，不代表木檯面可以毫無固定。原廠在這種情況以內部襯木提供安裝點。設計應把襯木位置和檯面活動固定構造同時畫清楚，避免現場臨時找不到可用基面而改用膠黏。",
+    "explanation": "開頂櫃沒有連續櫃頂，不代表木檯面可以毫無固定。原廠在這種情況以內部襯木提供安裝點。設計應把襯木位置和檯面活動固定構造同時畫清楚，避免現場臨時找不到可用基面而改用膠黏。",
+    "optionExplanations": [
+      "覆膜不是櫃內構材",
+      "變更註記不會變更實物",
+      "飾邊不一定是核定的固定點",
+      "正確：提供原廠所述固定基面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forever Joint Tops｜Butcher Block 安裝與保養",
+        "url": "https://www.foreverjointtops.com/blog/butcher-block-installation-guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3615",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3615,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面變形與連接",
+    "question": "依 Forever Joint Tops 的封閉櫃頂範例，通氣墊條比櫃深短 2 吋。若案場櫃深 26¼ 吋且沿同一方向丈量，墊條長度？",
+    "options": [
+      "28¼ 吋",
+      "26¼ 吋",
+      "24¼ 吋",
+      "25¼ 吋"
+    ],
+    "answer": 2,
+    "solution": "指南所示墊條不等於整個封閉櫃頂深度，短出的部分供該案細部留空。題設明訂採用該範例，故以二十六又四分之一吋減二吋，得到二十四又四分之一吋。此數值是該櫃深算出，不是每案定值。",
+    "explanation": "指南所示墊條不等於整個封閉櫃頂深度，短出的部分供該案細部留空。題設明訂採用該範例，故以二十六又四分之一吋減二吋，得到二十四又四分之一吋。此數值是該櫃深算出，不是每案定值。",
+    "optionExplanations": [
+      "把須短於改為加長",
+      "未保留指南指定短量",
+      "正確：依同一方向扣除二吋",
+      "只扣一吋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forever Joint Tops｜Butcher Block 安裝與保養",
+        "url": "https://www.foreverjointtops.com/blog/butcher-block-installation-guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3616",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3616,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面變形與連接",
+    "question": "同案一區用 Boos 原廠固定方式、另一區用 Forever Joint Tops，分別要求櫃內活動孔。採購擬將兩者孔徑統一為 ½ 吋。哪項符合兩份原始資料？",
+    "options": [
+      "Boos ½ 吋、Forever ⅜ 吋，對調即可",
+      "兩者皆 ⅜ 吋，按前者統一",
+      "Boos ⅜ 吋；Forever ½ 吋",
+      "兩者皆 ½ 吋，按後者統一"
+    ],
+    "answer": 2,
+    "solution": "兩份原廠說明都保留木材變形需要，但所列櫃內孔徑不同。這是對應所選產品固定細部的資料，不是任選一個較大或較小孔徑就能通過。核定圖應標清實際產品與作法，避免把兩套細部混成一套。",
+    "explanation": "兩份原廠說明都保留木材變形需要，但所列櫃內孔徑不同。這是對應所選產品固定細部的資料，不是任選一個較大或較小孔徑就能通過。核定圖應標清實際產品與作法，避免把兩套細部混成一套。",
+    "optionExplanations": [
+      "兩套孔徑標錯位置",
+      "Forever 並非題述值",
+      "正確：忠實區分兩個原廠值",
+      "Boos 並非題述值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "John Boos｜檯面固定詳圖",
+        "url": "https://cms.johnboos.com/assets/instructions-installation-kitchen-countertops.pdf"
+      },
+      {
+        "title": "Forever Joint Tops｜檯面固定說明",
+        "url": "https://www.foreverjointtops.com/blog/butcher-block-installation-guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3617",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3617,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面變形與連接",
+    "question": "Forever Joint Tops 的圖紙已核准相應固定，預鑽檯面底部導孔時卻未設任何深度記號。依原廠應加哪項品質控管？",
+    "options": [
+      "將孔位標為從面層穿透",
+      "把鑽頭記號改在墊片上",
+      "改在檯面上貼色號標籤",
+      "標導孔深度"
+    ],
+    "answer": 3,
+    "solution": "原廠提醒在下方定位後，於使用的小鑽頭上標出深度，目的是減少穿到可見檯面的風險。位置正確和深度正確是不同控制項；放樣能找到中心點，仍應把鑽入行程與檯面剩餘厚度分別查核。",
+    "explanation": "原廠提醒在下方定位後，於使用的小鑽頭上標出深度，目的是減少穿到可見檯面的風險。位置正確和深度正確是不同控制項；放樣能找到中心點，仍應把鑽入行程與檯面剩餘厚度分別查核。",
+    "optionExplanations": [
+      "原廠要避免穿透而非指定穿透",
+      "墊片不反映鑽入行程",
+      "色號不控制孔深",
+      "正確：直接控制穿透風險"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forever Joint Tops｜Butcher Block 安裝與保養",
+        "url": "https://www.foreverjointtops.com/blog/butcher-block-installation-guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3618",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3618,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面紋理與飾面",
+    "question": "Hardwood Reflections 文件分列歐洲白蠟木及樺木成品。在安排拆封與全表面上飾面時，有人把樺木「48 小時」直接套給歐洲白蠟木。該版文件怎麼核對？",
+    "options": [
+      "兩者皆按 48 小時，無須辨種",
+      "兩種檯面拆封之後都不必做表面處理",
+      "白蠟木按 2–4 小時，樺木按 48 小時",
+      "白蠟木按 48 小時，樺木按 2–4 小時"
+    ],
+    "answer": 2,
+    "solution": "這份原廠手冊不是在所有木種下列同一個時限。歐洲白蠟木頁給拆封後二至四小時內完成全表面處理，樺木頁則列四十八小時。應以已點收木種及實際產品說明吻合的欄位安排工序。",
+    "explanation": "這份原廠手冊不是在所有木種下列同一個時限。歐洲白蠟木頁給拆封後二至四小時內完成全表面處理，樺木頁則列四十八小時。應以已點收木種及實際產品說明吻合的欄位安排工序。",
+    "optionExplanations": [
+      "把樺木條件泛化",
+      "兩欄都要求處理表面",
+      "正確：精確辨認兩個木種頁面",
+      "將文件的兩欄顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hardwood Reflections｜分木種使用與照護手冊",
+        "url": "https://hardwoodreflections.com/wp-content/uploads/2019/03/HRBB-use-care-instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3619",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3619,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面紋理與飾面",
+    "question": "同一家庭吧檯選用該版 Hardwood Reflections 未完成面木板；完工表只要求正面及可見前緣先作表面處理。怎麼審？",
+    "options": [
+      "正面、側面及底面均須驗飾面",
+      "把檯背保留素木永不處理",
+      "只補兩段正面邊角的飾面",
+      "僅讓可見區塗第二道即完成"
+    ],
+    "answer": 0,
+    "solution": "原廠資料列的是所有表面，不是只處理使用者看得到的正面和前緣。檯底與其餘側面也應納入既定表面方案，不能以正面多上一遍替代。安排翻面與查驗時機可避免安裝後才發現下表面漏作。",
+    "explanation": "原廠資料列的是所有表面，不是只處理使用者看得到的正面和前緣。檯底與其餘側面也應納入既定表面方案，不能以正面多上一遍替代。安排翻面與查驗時機可避免安裝後才發現下表面漏作。",
+    "optionExplanations": [
+      "正確：符合該產品所有表面的條件",
+      "漏掉背面",
+      "仍只涵蓋局部",
+      "追加正面不等於補底面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hardwood Reflections｜分木種使用與照護手冊",
+        "url": "https://hardwoodreflections.com/wp-content/uploads/2019/03/HRBB-use-care-instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3620",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3620,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面紋理與飾面",
+    "question": "Hardwood Reflections 樣板指定著色及後續保護。分項提送核定後，作業票卻先列保護飾面再列著色。依該版照護指引，應如何安排？",
+    "options": [
+      "把保護油和著色合為無程序",
+      "著色先於其他飾面處理",
+      "保護飾面先於任何著色",
+      "先裝進櫃再取消著色工序"
+    ],
+    "answer": 1,
+    "solution": "製造商在需著色時特別區分著色與其他表面處理的先後，著色要在其他飾面產品之前。不能因為兩項都在塗裝項目下，就任意倒置或自行混合。應將核定產品及順序寫清楚，再用樣板對照顏色及完成面。",
+    "explanation": "製造商在需著色時特別區分著色與其他表面處理的先後，著色要在其他飾面產品之前。不能因為兩項都在塗裝項目下，就任意倒置或自行混合。應將核定產品及順序寫清楚，再用樣板對照顏色及完成面。",
+    "optionExplanations": [
+      "未有相容與混用的依據",
+      "正確：直接反映原廠先後",
+      "把明訂順序對掉",
+      "未依核定交付"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hardwood Reflections｜分木種使用與照護手冊",
+        "url": "https://hardwoodreflections.com/wp-content/uploads/2019/03/HRBB-use-care-instructions.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3621",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3621,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面紋理與飾面",
+    "question": "供應商取樣的實木組合檯面，各窄木條的長側排成工作面，能看見長向條紋。按原廠術語應如何標示？",
+    "options": [
+      "face grain，原板寬面外露",
+      "以塗裝光澤而非紋向標示",
+      "edge grain，長側朝上",
+      "end grain，木條端部外露"
+    ],
+    "answer": 2,
+    "solution": "木料有寬面、長側與切斷端三種表面，拼板的分類要看哪一種構成工作表面。題目已說長側形成連續長向條紋，對照製造商說明屬長側紋拼法，不可只憑切面顏色或木種把它當成端木紋。",
+    "explanation": "木料有寬面、長側與切斷端三種表面，拼板的分類要看哪一種構成工作表面。題目已說長側形成連續長向條紋，對照製造商說明屬長側紋拼法，不可只憑切面顏色或木種把它當成端木紋。",
+    "optionExplanations": [
+      "原木料寬面與長側不相同",
+      "分類與光澤無關",
+      "正確：對應上表面為長側",
+      "端部與題意長側不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forever Joint Tops｜Edge Grain 與 End Grain 構造定義",
+        "url": "https://www.foreverjointtops.com/blog/edge-grain-vs-end-grain-butcher-block-countertops/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3622",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3622,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面紋理與飾面",
+    "question": "規格要求 end grain 木檯面。下列四件樣品說明只有一件符合原廠構造定義，應取哪件查核？",
+    "options": [
+      "寬板平放，以原板寬面朝上",
+      "細長木條並排，以側緣朝上",
+      "整段木紋印刷後貼於基材上",
+      "木塊端面朝上"
+    ],
+    "answer": 3,
+    "solution": "端木紋檯面靠多個直向木塊的切斷端構成工作面，表面往往呈出多塊排列的樣子。真正的判據仍是木塊方向和端面，不是外觀像格子就一定相同。查樣品時要確認截面或構造說明，而非僅看印刷。",
+    "explanation": "端木紋檯面靠多個直向木塊的切斷端構成工作面，表面往往呈出多塊排列的樣子。真正的判據仍是木塊方向和端面，不是外觀像格子就一定相同。查樣品時要確認截面或構造說明，而非僅看印刷。",
+    "optionExplanations": [
+      "不是端部朝上的組合",
+      "屬長側紋的構造",
+      "印刷不能證明實木方向",
+      "正確：與端部成面的定義一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forever Joint Tops｜Edge Grain 與 End Grain 構造定義",
+        "url": "https://www.foreverjointtops.com/blog/edge-grain-vs-end-grain-butcher-block-countertops/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3623",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3623,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面紋理與飾面",
+    "question": "同一批 Boos 胡桃木長側紋檯面，有些木條色深且條幅不同，但目前未見破損，核定樣本包含自然差異。首要判斷？",
+    "options": [
+      "木色不完全相同即整批報廢",
+      "用塗漆遮掉所有木紋再驗",
+      "對照樣本判自然差異",
+      "從成品色深直接推論有腐朽"
+    ],
+    "answer": 2,
+    "solution": "原廠就此型號說明木料顏色、紋理與木條尺寸可自然不同。題設樣本也接受其範圍，因此差異本身不等於受損或腐朽。驗收仍需對照批准樣本並另外查撞傷、鬆裂等具體缺點，不應將兩種證據混用。",
+    "explanation": "原廠就此型號說明木料顏色、紋理與木條尺寸可自然不同。題設樣本也接受其範圍，因此差異本身不等於受損或腐朽。驗收仍需對照批准樣本並另外查撞傷、鬆裂等具體缺點，不應將兩種證據混用。",
+    "optionExplanations": [
+      "誤把正常差異一律當缺陷",
+      "任改核定飾面",
+      "正確：符合材性及原廠說明",
+      "色深本身不證明腐朽"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "John Boos｜Walnut Full Length Edge Grain Countertop",
+        "url": "https://www.johnboos.com/products/walnut-boos-block-ultra-premium-edge-grain-wood-top?Size=18%22+x+25%22+x+1-1%2F2%22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3624",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3624,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面紋理與飾面",
+    "question": "Boos 兩個交付樣板之一預定直接在同款面材上切配，另一個只做一般檯面。依原廠產品選用資料，應如何分配？",
+    "options": [
+      "切配選油飾；另案可選 Varnique",
+      "未註明飾面者一律都當作切配表面",
+      "兩款均可按同一切配條件交付",
+      "切配用 Varnique，油飾只做展示"
+    ],
+    "answer": 0,
+    "solution": "原廠的選用資料把表面用途和飾面類型連在一起。若計畫直接在檯面作切配，指向適用的油飾選項；若不作為直接切配表面，才考慮原廠所述的半亮飾面。現場應讓送審、樣本和使用說明對上。",
+    "explanation": "原廠的選用資料把表面用途和飾面類型連在一起。若計畫直接在檯面作切配，指向適用的油飾選項；若不作為直接切配表面，才考慮原廠所述的半亮飾面。現場應讓送審、樣本和使用說明對上。",
+    "optionExplanations": [
+      "正確：符合原廠按用途選法",
+      "缺項不能自行判適用",
+      "忽略飾面用途差異",
+      "把用途分配對調"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "John Boos｜木檯面用途與飾面選用",
+        "url": "https://www.johnboos.com/blog/refresh-your-kitchen-ahead-of-the-holidays-with-butcher-block-kitchen-countertops"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3625",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3625,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面紋理與飾面",
+    "question": "Forever Joint Tops 交付已採 Everlast Varnish 的檯面；安裝清單仍從未處理木板範例抄來首道礦物油程序。依這家原廠，如何整理？",
+    "options": [
+      "依 Everlast Varnish 省略未飾木的首道上油",
+      "仍要照抄未飾面礦物油工序",
+      "油飾和原廠漆飾當相同工序",
+      "先刮掉飾面再改礦物油"
+    ],
+    "answer": 0,
+    "solution": "原廠在上油保養步驟特別排除已具有兩種指定完成飾面的檯面，其中包括題設品項。因此使用手冊不是查到礦物油一節就通用於所有交貨件，必須先核對表面已做何種處理，再移交對應說明。",
+    "explanation": "原廠在上油保養步驟特別排除已具有兩種指定完成飾面的檯面，其中包括題設品項。因此使用手冊不是查到礦物油一節就通用於所有交貨件，必須先核對表面已做何種處理，再移交對應說明。",
+    "optionExplanations": [
+      "正確：屬原廠明列的免加油情況",
+      "未依已完成飾面分流",
+      "材料和使用安排不同",
+      "破壞已核定的成品飾面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forever Joint Tops｜Butcher Block 安裝與保養",
+        "url": "https://www.foreverjointtops.com/blog/butcher-block-installation-guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3626",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3626,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面紋理與飾面",
+    "question": "Forever Joint Tops 未作永久封面的油養護方案已核准，但櫃頂採封閉型，完工後不能從櫃內觸及木檯面底部。移交前最應查什麼？",
+    "options": [
+      "只核對上表面剩餘光澤",
+      "無論飾面皆宣告底面免維護",
+      "底面可達及保養方案",
+      "用櫃門厚度判定油保養週期"
+    ],
+    "answer": 2,
+    "solution": "原廠的油養護說明把底面也列入定期處理，並指出封閉櫃頂可能不易接近。若一開始採這種表面方案，不能因為看不見底面就略去保養。移交前應釐清經核定的接近方式或審查可保養的替代方案。",
+    "explanation": "原廠的油養護說明把底面也列入定期處理，並指出封閉櫃頂可能不易接近。若一開始採這種表面方案，不能因為看不見底面就略去保養。移交前應釐清經核定的接近方式或審查可保養的替代方案。",
+    "optionExplanations": [
+      "上表面不能代表底面",
+      "與題設油養護條件不符",
+      "正確：同時對應底面要求與櫃體限制",
+      "門厚不決定可達性與週期"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forever Joint Tops｜Butcher Block 安裝與保養",
+        "url": "https://www.foreverjointtops.com/blog/butcher-block-installation-guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3627",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3627,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "實木檯面紋理與飾面",
+    "question": "Boos 油飾木檯面在正常使用後顯乾，但仍看得到表面殘渣。依該廠養護順序，先查哪項？",
+    "options": [
+      "以外露板厚代替清潔查驗",
+      "先清理再上油",
+      "先增加磨料再上同一層油",
+      "直接把油覆在未清表面"
+    ],
+    "answer": 1,
+    "solution": "原廠把乾燥外觀視為可能需要補油的訊號，但也要求在補油前木面沒有食物碎屑、污垢或油脂。這兩個判斷並不衝突：應先完成表面檢查清理，再按該油飾的照護說明補油，不把新油當清潔步驟。",
+    "explanation": "原廠把乾燥外觀視為可能需要補油的訊號，但也要求在補油前木面沒有食物碎屑、污垢或油脂。這兩個判斷並不衝突：應先完成表面檢查清理，再按該油飾的照護說明補油，不把新油當清潔步驟。",
+    "optionExplanations": [
+      "厚度與殘渣清潔無關",
+      "正確：符合先準備表面再補油",
+      "手冊未要求以磨料取代清潔",
+      "將污染留在新油下"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "John Boos｜檯面及工作臺保養",
+        "url": "https://www.johnboos.com/care-and-maintenance/kitchen-countertops"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2816",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2816,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜組件辨識",
+    "question": "某側向採光系統有室外曲面集光端、天花內光道及室內出光端。室外端要接收天空來光，不以形成景像為目的。圖說上應如何理解這個室外端？",
+    "options": [
+      "接收特定角域的天光",
+      "用透視校正呈現窗景",
+      "先形成清楚的天空倒像",
+      "遮斷所有漫射天光"
+    ],
+    "answer": 0,
+    "solution": "非成像集光器的工作是把可接收方向上的光通量導入後道，不要求將天空某一物點重現為清晰的像。採光判讀因此應看接收角和導入方向，再與光道、末端出光元件的功能一起檢查。",
+    "explanation": "非成像集光器的工作是把可接收方向上的光通量導入後道，不要求將天空某一物點重現為清晰的像。採光判讀因此應看接收角和導入方向，再與光道、末端出光元件的功能一起檢查。",
+    "optionExplanations": [
+      "正確：以有效收光和導入為目的",
+      "不以重建外部可視景物為主",
+      "不是用作攝影成像",
+      "陰天漫射光也可為來源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPFL LESO-PB｜Anidolic Systems，非成像光學與建築採光",
+        "url": "https://www.epfl.ch/labs/leso/research/domains/daylight_perception/anidolics/page-43412-en-html/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2817",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2817,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜出口作用",
+    "question": "一個非成像側窗光道的出光元件被省略，其餘入口與光道維持。哪項是最需要補驗的室內指標？",
+    "options": [
+      "室外風速與集光器外表面壓力",
+      "外牆熱傳係數",
+      "室外集光入口的可見框寬",
+      "出口配光角度"
+    ],
+    "answer": 3,
+    "solution": "外側集光量及光道傳輸沒有改設，但出光端是把抵達的光重新分配到房間內各方向的部件。刪除後不能只看入口接受面積，應在目標工作面及可能刺眼的視線上確認出光分布。",
+    "explanation": "外側集光量及光道傳輸沒有改設，但出光端是把抵達的光重新分配到房間內各方向的部件。刪除後不能只看入口接受面積，應在目標工作面及可能刺眼的視線上確認出光分布。",
+    "optionExplanations": [
+      "風速不是被更動的光學路徑",
+      "外牆熱流不是此部件的光度作用",
+      "入口框寬未涉及室內送光角度",
+      "正確：能直接看到省略出光元件的後果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Courret 等｜Design and assessment of an anidolic light-duct，全尺寸原型",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378778897000662"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2818",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2818,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜通道配合",
+    "question": "施作天花內採光導光道前，燈具與風管已完成調整。不知道採光設計的設計光束是否會撞到新增設備，應優先補哪張對圖？",
+    "options": [
+      "燈具外殼的色票及照片",
+      "兩款風管的長寬與採購比較表",
+      "完整光路及設備套圖",
+      "只畫室內出口飾框的立面"
+    ],
+    "answer": 2,
+    "solution": "光由側向集光器進入，再通過天花夾層中的光道，最後才由室內端重新分布。要查中途設備是否侵入通光範圍，應把這整條光路與實際構件放進同一剖面逐段核對，不能只看末端飾框。",
+    "explanation": "光由側向集光器進入，再通過天花夾層中的光道，最後才由室內端重新分布。要查中途設備是否侵入通光範圍，應把這整條光路與實際構件放進同一剖面逐段核對，不能只看末端飾框。",
+    "optionExplanations": [
+      "選色不會驗證中途遮擋",
+      "規格表不呈現設備與光路的空間關係",
+      "正確：沿完整的光傳送路徑檢查",
+      "末端外觀不能反映光道內部"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Courret 等｜Design and assessment of an anidolic light-duct，全尺寸原型",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378778897000662"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2819",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2819,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜串接損失",
+    "question": "以假想系統驗算，集光端收進 1,200 lm，導光道有效傳輸比例 0.75，末端有效送入室內比例 0.80。兩比例定義皆接續上一段，最後約多少？",
+    "options": [
+      "960 lm",
+      "900 lm",
+      "1,020 lm",
+      "720 lm"
+    ],
+    "answer": 3,
+    "solution": "先從進入光道的流明乘光道傳輸比例，剩下九百流明。出光端依收到的九百再乘零點八，得到七百二十流明。兩個效率的分母分別位於串接路徑中，因此採連乘而非平均或各自直接乘原值。",
+    "explanation": "先從進入光道的流明乘光道傳輸比例，剩下九百流明。出光端依收到的九百再乘零點八，得到七百二十流明。兩個效率的分母分別位於串接路徑中，因此採連乘而非平均或各自直接乘原值。",
+    "optionExplanations": [
+      "只乘末端比例而漏計光道",
+      "尚未計末端損失",
+      "此值不符合題定兩段串接效率",
+      "正確：依次乘兩段傳輸比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPFL LESO-PB｜Anidolic Systems，非成像光學與建築採光",
+        "url": "https://www.epfl.ch/labs/leso/research/domains/daylight_perception/anidolics/page-43412-en-html/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2820",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2820,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜同日對照",
+    "question": "比較兩間相同進深的試驗室，一間裝非成像天花集光光道，一間用一般側窗。如何安排一次較能比較同一陰天條件下的照度差異？",
+    "options": [
+      "各選不同日的午後最高值",
+      "測各室同一面的玻璃顏色就結束",
+      "只把兩室的入口採光口面積相加",
+      "同時量室外及兩室對應點照度"
+    ],
+    "answer": 3,
+    "solution": "陰天的外部亮度也會隨時間改變，不同日的最高值不能直接用於裝置比較。應在相同時刻記錄外部條件及兩間房間的對應測點，並對齊室內布置與測量高度，才能較清楚辨別裝置帶來的差異。",
+    "explanation": "陰天的外部亮度也會隨時間改變，不同日的最高值不能直接用於裝置比較。應在相同時刻記錄外部條件及兩間房間的對應測點，並對齊室內布置與測量高度，才能較清楚辨別裝置帶來的差異。",
+    "optionExplanations": [
+      "天空獨立變動會混入結果",
+      "顏色無法提供當時的光度數據",
+      "口面積不等同室內測點照度",
+      "正確：保留相同室外照度及對應測點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Courret 等｜Design and assessment of an anidolic light-duct，全尺寸原型",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378778897000662"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2821",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2821,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜窗前與後區",
+    "question": "同一陰天測試，改造後靠窗桌面照度降低，最深桌面照度升高。只用這兩個觀察值，能否認定設備配置把更多光送入每一處？",
+    "options": [
+      "能，因為後區亮度已經提高",
+      "不能，只有後區提高而前區下降",
+      "能，因為兩點必代表整個辦公室",
+      "不能，因為室內照度不能作對照"
+    ],
+    "answer": 1,
+    "solution": "設備可改變空間分布，不要求所有測點同方向變動。題目已知兩點一升一降，因此不能說每一位置都變亮，也無法用這兩點代表全室總光量。若要驗收整體分布需採完整的工作面測點。",
+    "explanation": "設備可改變空間分布，不要求所有測點同方向變動。題目已知兩點一升一降，因此不能說每一位置都變亮，也無法用這兩點代表全室總光量。若要驗收整體分布需採完整的工作面測點。",
+    "optionExplanations": [
+      "後區改善不是每一處改善",
+      "正確：保留已觀察到的兩種方向",
+      "兩點不能代替完整空間取樣",
+      "照度仍是有用的檢驗量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scartezzini 與 Courret｜Anidolic daylighting systems，原型量測與陰晴天對照",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0038092X02000403"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2822",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2822,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜接收角",
+    "question": "理想入口只接收以光軸為正負的 −25° 至 +25°；各入射方向光束量相同，其他條件相同。哪一對入射角都落在接收窗內？",
+    "options": [
+      "−10° 與 +35°",
+      "−40° 與 +30°",
+      "−30° 與 +20°",
+      "−20° 與 +15°"
+    ],
+    "answer": 3,
+    "solution": "要核查兩束光是否都能由入口接受，應分別把每個有號角與兩個界線比較。負二十與正十五度均在負二十五至正二十五之間，其餘組中至少有一道光越過正向或負向的界線。",
+    "explanation": "要核查兩束光是否都能由入口接受，應分別把每個有號角與兩個界線比較。負二十與正十五度均在負二十五至正二十五之間，其餘組中至少有一道光越過正向或負向的界線。",
+    "optionExplanations": [
+      "第二束越過正向界線",
+      "兩個角各自超出界線",
+      "第一束越過負向界線",
+      "正確：兩束都在所設定接受角內"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPFL LESO-PB｜Anidolic Systems，非成像光學與建築採光",
+        "url": "https://www.epfl.ch/labs/leso/research/domains/daylight_perception/anidolics/page-43412-en-html/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2823",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2823,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜對準偏差",
+    "question": "室外同一方向來光相對固定角基準為 +22°。裝置光軸由 0° 轉到 −10°，接收範圍為相對光軸 ±25°。只按角度判斷，改裝後是否仍可接收？",
+    "options": [
+      "仍可，入射相對角不變",
+      "仍可，入射相對角變 +12°",
+      "不可，入射相對角變 +32°",
+      "不可，入射相對角變 −32°"
+    ],
+    "answer": 2,
+    "solution": "改裝後光軸向負方向移動十度，來光仍在共同基準的正二十二度。相對入射角是在同一基準下以光束方向減光軸方向，得到正三十二度，超過允許的正二十五度，故不在所設接收範圍內。",
+    "explanation": "改裝後光軸向負方向移動十度，來光仍在共同基準的正二十二度。相對入射角是在同一基準下以光束方向減光軸方向，得到正三十二度，超過允許的正二十五度，故不在所設接收範圍內。",
+    "optionExplanations": [
+      "光軸變動後相對角會改變",
+      "將帶負號的轉軸量加錯方向",
+      "正確：正二十二減負十得到正三十二",
+      "角度大小雖越界，正負號仍錯誤"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPFL LESO-PB｜Anidolic Systems，非成像光學與建築採光",
+        "url": "https://www.epfl.ch/labs/leso/research/domains/daylight_perception/anidolics/page-43412-en-html/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2824",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2824,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜光道反射",
+    "question": "把教學光道簡化成每次反射保留 90% 光通量，某束光在道內恰經三次反射，其他損失忽略。這一束的保留率為何？",
+    "options": [
+      "72.9%",
+      "81.0%",
+      "70.0%",
+      "90.0%"
+    ],
+    "answer": 0,
+    "solution": "每一次的百分之九十都是對當時剩下的光作比例，不是都以原始光量為分母。所以光線經三次就連乘三個零點九，得到零點七二九，也就是百分之七十二點九。這是題給單束模型而非實際裝置效率。",
+    "explanation": "每一次的百分之九十都是對當時剩下的光作比例，不是都以原始光量為分母。所以光線經三次就連乘三個零點九，得到零點七二九，也就是百分之七十二點九。這是題給單束模型而非實際裝置效率。",
+    "optionExplanations": [
+      "正確：三次保留比例相乘",
+      "只計了兩次反射",
+      "把每次損失固定扣原始百分之十",
+      "只算一次反射"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Courret 等｜Design and assessment of an anidolic light-duct，全尺寸原型",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378778897000662"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2825",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2825,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜末端方向",
+    "question": "房間深區要增加工作面照度，試驗人員只量出光口本身的總流明。哪項測量能明確補足流明值欠缺的資訊？",
+    "options": [
+      "後區桌面照度分布",
+      "末端面板的厚度允差",
+      "集光器外框的水平方向",
+      "出口護罩的供貨批碼"
+    ],
+    "answer": 0,
+    "solution": "整個出光口的流明只反映穿過口面的總光量，不指出照到房間哪裡。室內深區的工作面照度圖可以看到目標區是否確實分到這些光，也能識別某一處光束過度集中而旁邊仍偏暗的狀況。",
+    "explanation": "整個出光口的流明只反映穿過口面的總光量，不指出照到房間哪裡。室內深區的工作面照度圖可以看到目標區是否確實分到這些光，也能識別某一處光束過度集中而旁邊仍偏暗的狀況。",
+    "optionExplanations": [
+      "正確：面上測點直接反映出光到達的位置",
+      "厚度不代表光送到哪些桌面",
+      "只查外框方向不能代替測點分布",
+      "批碼沒有提供室內光度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Courret 等｜Design and assessment of an anidolic light-duct，全尺寸原型",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378778897000662"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2826",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2826,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜遮擋分向",
+    "question": "沿街新增的招牌只遮住集光口可看見的一部分天空。要評估採光損失，哪種資訊最直接？",
+    "options": [
+      "廊道地坪的入射照度，不另看集光口",
+      "被遮的接收角域與亮度",
+      "招牌背面和鄰牆的色差",
+      "招牌的立面寬度，忽略與光道的角度"
+    ],
+    "answer": 1,
+    "solution": "非成像集光器對不同入射方向的接受程度不必相同，天空在各方向的亮度也可能不同。招牌面積之外，應查它遮到哪些實際接收方向及該區原有多少天光；這比只數某個遮蔽物面積更能解釋影響。",
+    "explanation": "非成像集光器對不同入射方向的接受程度不必相同，天空在各方向的亮度也可能不同。招牌面積之外，應查它遮到哪些實際接收方向及該區原有多少天光；這比只數某個遮蔽物面積更能解釋影響。",
+    "optionExplanations": [
+      "地坪入射照度不代表集光入口受到遮蔽的程度",
+      "正確：以有效方向和入射可用性判斷",
+      "色差不足以知道受遮擋的方向",
+      "招牌立面寬度不能單獨代表受遮角域"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPFL LESO-PB｜Anidolic Systems，非成像光學與建築採光",
+        "url": "https://www.epfl.ch/labs/leso/research/domains/daylight_perception/anidolics/page-43412-en-html/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2827",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2827,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜變動光況",
+    "question": "試驗型裝置在指定陰天下量得比普通側窗改善後區。單憑這一次能否說每個晴天都更好且無眩光？",
+    "options": [
+      "不能，另驗直射光及視線",
+      "不能，陰天光度完全無用",
+      "能，只需確認光道反射率",
+      "能，陰天表現已代表都會條件"
+    ],
+    "answer": 0,
+    "solution": "陰天比較提供裝置在該種漫射入射條件下的證據，晴天可能增加集中且隨方位變動的直射光。如果要判定晴天的改善與眩光，應另看入射角、出光方向、視線位置及實際室內分布。",
+    "explanation": "陰天比較提供裝置在該種漫射入射條件下的證據，晴天可能增加集中且隨方位變動的直射光。如果要判定晴天的改善與眩光，應另看入射角、出光方向、視線位置及實際室內分布。",
+    "optionExplanations": [
+      "正確：不把有限的測試結論外推",
+      "陰天量測對陰天適用性仍有價值",
+      "只知反射率無法評估視覺情境",
+      "天空型態及光束方向會改變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scartezzini 與 Courret｜Anidolic daylighting systems，原型量測與陰晴天對照",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0038092X02000403"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2828",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2828,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜導光路徑",
+    "question": "一處要用側牆送光，不打穿樓板，末端開口位於室內天花深處。依非成像天花方案，哪一條路徑相符？",
+    "options": [
+      "天花往屋頂穿出，光經直井直落",
+      "把牆面當作光道但沒有連到出口",
+      "室內電燈向外照後再透過普通窗",
+      "側牆集光、天花傳送、室內配光"
+    ],
+    "answer": 3,
+    "solution": "非成像天花的基本路徑是從外側集光，沿天花內的導光通道，把通量送到距外牆較遠的室內位置，再由末端元件分布在使用區。此構造不必假定在樓板上另設垂直採光井。",
+    "explanation": "非成像天花的基本路徑是從外側集光，沿天花內的導光通道，把通量送到距外牆較遠的室內位置，再由末端元件分布在使用區。此構造不必假定在樓板上另設垂直採光井。",
+    "optionExplanations": [
+      "這是另一種垂直採光路徑",
+      "不連到出口就不構成所述光路",
+      "光源及傳輸順序均不符",
+      "正確：三段的方向和用途都符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Courret 等｜Design and assessment of an anidolic light-duct，全尺寸原型",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378778897000662"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2829",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2829,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜安裝檢查",
+    "question": "主導光道的中間一節在完工前覆著不透光的保護片，移除前後用相近外界條件檢查。要追查它造成的遮蔽，最有資訊的比較為何？",
+    "options": [
+      "看室內場地的噪聲變化",
+      "同邊界下比對出口照度",
+      "比較入口角度圖，但不讀出光量",
+      "僅測保護片表面的溫度"
+    ],
+    "answer": 1,
+    "solution": "保護片如果遮住有效光路，會使同等外界條件之下到達出口的光有變動。應保留兩次的環境及位置資料，對應測看出口或後區工作面，這樣才便於把遮擋影響和自然天光變化分開。",
+    "explanation": "保護片如果遮住有效光路，會使同等外界條件之下到達出口的光有變動。應保留兩次的環境及位置資料，對應測看出口或後區工作面，這樣才便於把遮擋影響和自然天光變化分開。",
+    "optionExplanations": [
+      "聲環境和這個光學疑問不相干",
+      "正確：量到遮蔽是否影響供至室內的光",
+      "比較入口圖不會得到遮片對末端的影響",
+      "表面溫度不足以證明通光差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Courret 等｜Design and assessment of an anidolic light-duct，全尺寸原型",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378778897000662"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2830",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2830,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜定義換算",
+    "question": "題定同一均勻陰天且室外水平照度 10,000 lx，室內深區測點的日光因子由 1% 變到 2%。依題定的日光因子定義，測點增量為何？",
+    "options": [
+      "50 lx",
+      "100 lx",
+      "10 lx",
+      "200 lx"
+    ],
+    "answer": 1,
+    "solution": "本題以室內測點照度除以同時的室外照度再乘百分比表示日光因子。原本一百分比等於一百勒克斯，新的兩百分比等於兩百勒克斯，相減得到一百勒克斯。兩次相同外部值才可直接這樣比較。",
+    "explanation": "本題以室內測點照度除以同時的室外照度再乘百分比表示日光因子。原本一百分比等於一百勒克斯，新的兩百分比等於兩百勒克斯，相減得到一百勒克斯。兩次相同外部值才可直接這樣比較。",
+    "optionExplanations": [
+      "不是兩種室內照度之差",
+      "正確：兩百減一百得到一百",
+      "百分比與室外值相乘換算錯誤",
+      "這是改造後的總值，不是增加量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scartezzini 與 Courret｜Anidolic daylighting systems，原型量測與陰晴天對照",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0038092X02000403"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2831",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2831,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜品質界線",
+    "question": "設計簡報用「非成像」當成材質名稱，聲稱只要光罩材質透明就符合。哪個修正最準確？",
+    "options": [
+      "驗證接收角與定向配光",
+      "把透明板作為日光器具的必要名稱",
+      "改成窗透射率高就等於非成像光學",
+      "把產生最清楚倒像列作驗收條件"
+    ],
+    "answer": 0,
+    "solution": "非成像指指定的光學功能與設計原理，並不是材料商品名。透明材可讓光穿過，但能否依預定角域收光並向指定方向分配，取決於系統的幾何和光度特性。不能只由透明外觀推論達成功能。",
+    "explanation": "非成像指指定的光學功能與設計原理，並不是材料商品名。透明材可讓光穿過，但能否依預定角域收光並向指定方向分配，取決於系統的幾何和光度特性。不能只由透明外觀推論達成功能。",
+    "optionExplanations": [
+      "正確：應驗證光束功能而非材質外觀",
+      "材質名稱不會界定光束分配",
+      "透射率只是一個光性量",
+      "本法不以形成影像為目標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPFL LESO-PB｜Anidolic Systems，非成像光學與建築採光",
+        "url": "https://www.epfl.ch/labs/leso/research/domains/daylight_perception/anidolics/page-43412-en-html/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2832",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2832,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜有限試驗",
+    "question": "原型報告選一間約六公尺多進深的測試房比較一般立面。最能保持研究證據範圍的寫法為何？",
+    "options": [
+      "把測得照度寫成所有建築的法定值",
+      "認定安裝在各方向皆有同樣變化",
+      "保留原型及實測邊界",
+      "直接照原型尺寸定稿任何空間"
+    ],
+    "answer": 2,
+    "solution": "全尺寸原型比較可提供實際光度分布的證據，但測試的天空條件、房間幾何及安裝方式仍是結果的一部分。新建案如果改變朝向、深度或室內表面，應再用相符的模型或量測驗證，不以示範數據代替。",
+    "explanation": "全尺寸原型比較可提供實際光度分布的證據，但測試的天空條件、房間幾何及安裝方式仍是結果的一部分。新建案如果改變朝向、深度或室內表面，應再用相符的模型或量測驗證，不以示範數據代替。",
+    "optionExplanations": [
+      "研究測值並非法規閾值",
+      "建築方向和天空來光可改變",
+      "正確：保留研究測試的邊界條件",
+      "不同空間不能免做條件比對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Courret 等｜Design and assessment of an anidolic light-duct，全尺寸原型",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378778897000662"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2833",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2833,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜內面差異",
+    "question": "兩個同形光道的入口照度相同，甲保留核可的內面材，乙的部分內面被霧面護板覆住。要核對出光差異是否出自光道，還應比對什麼？",
+    "options": [
+      "末端位置的木作色卡",
+      "光道內面狀態、出口光量",
+      "室內使用者的人數和工牌",
+      "只以外框的出貨與安裝日期對照"
+    ],
+    "answer": 1,
+    "solution": "光道內面的反射特性及清潔狀態影響光沿路可傳到末端的比例。入口相同能控制一個變因，還須確認兩道內部差別及末端收到的光量，才能知道護板是否造成傳輸損失或方向改變。",
+    "explanation": "光道內面的反射特性及清潔狀態影響光沿路可傳到末端的比例。入口相同能控制一個變因，還須確認兩道內部差別及末端收到的光量，才能知道護板是否造成傳輸損失或方向改變。",
+    "optionExplanations": [
+      "外裝色卡不是光道內部狀態",
+      "正確：一併核對原因位置及量測結果",
+      "使用者資訊不是這項改裝的直接證據",
+      "出貨日期不能證明實際反射性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scartezzini 與 Courret｜Anidolic daylighting systems，原型量測與陰晴天對照",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0038092X02000403"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2834",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2834,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜面照明度",
+    "question": "想對比非成像出光最終落在目標桌面上的效果。教學假設 600 lm 均勻且全數照到 4 m² 桌面，忽略其他光源。平均照度為何？",
+    "options": [
+      "240 lx",
+      "600 lx",
+      "150 lx",
+      "100 lx"
+    ],
+    "answer": 2,
+    "solution": "照度是落到工作面單位面積上的光通量。總光量六百流明在題設均勻分到四平方公尺，所以一平方公尺等效為一百五十流明，即一百五十勒克斯。若分布不均，這個值僅是面上的平均。",
+    "explanation": "照度是落到工作面單位面積上的光通量。總光量六百流明在題設均勻分到四平方公尺，所以一平方公尺等效為一百五十流明，即一百五十勒克斯。若分布不均，這個值僅是面上的平均。",
+    "optionExplanations": [
+      "不能將流明與面積相乘得照度",
+      "這是總光通量的數字，沒有除面積",
+      "正確：六百除以四得到一百五十",
+      "和指定的流明面積比不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPFL LESO-PB｜Anidolic Systems，非成像光學與建築採光",
+        "url": "https://www.epfl.ch/labs/leso/research/domains/daylight_perception/anidolics/page-43412-en-html/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2835",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2835,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "非成像天花導光採光｜能耗解讀",
+    "question": "裝置可使後區天光更亮，但對照房間的電燈仍全日固定全開。有人以此宣布已實測節省電費。什麼證據還要補？",
+    "options": [
+      "原玻璃及新集光器的型號和材料表",
+      "平均光道長度及管徑",
+      "同等照明服務的電量紀錄",
+      "中午的出光照片"
+    ],
+    "answer": 2,
+    "solution": "提高可用天光可以讓使用者或控制系統減少燈的輸出，但題設並未獲得減燈或調光造成的電量資料。要確認節能，需在同等照明服務下量電功率及運轉時間，不能把可使用天光提升直接等同已省電。",
+    "explanation": "提高可用天光可以讓使用者或控制系統減少燈的輸出，但題設並未獲得減燈或調光造成的電量資料。要確認節能，需在同等照明服務下量電功率及運轉時間，不能把可使用天光提升直接等同已省電。",
+    "optionExplanations": [
+      "型號不是照明實測用電",
+      "幾何資料不說明控制是否減負載",
+      "正確：直接核對光服務與用電變化",
+      "照片不能給出燈具的日用電量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scartezzini 與 Courret｜Anidolic daylighting systems，原型量測與陰晴天對照",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0038092X02000403"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3518",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3518,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "園區的土地開發單位與一間進駐後實際消耗用水的公司為不同法人。該公司在本辦法所定身分為何？",
+    "options": [
+      "目的事業主管機關",
+      "用水人",
+      "供水單位",
+      "受理機關"
+    ],
+    "answer": 1,
+    "solution": "第二條依在基地的功能定義用水人，而不是按土地名義或出資比例決定。進駐公司實際在開發基地使用水，因而是用水人；開發單位仍可能負責園區管理，供水單位則因依法供應所列水源而具另一身分。",
+    "explanation": "第二條依在基地的功能定義用水人，而不是按土地名義或出資比例決定。進駐公司實際在開發基地使用水，因而是用水人；開發單位仍可能負責園區管理，供水單位則因依法供應所列水源而具另一身分。",
+    "optionExplanations": [
+      "它不是行政主管機關。",
+      "正確：它是基地實際用水的單位。",
+      "用水不表示負責供給水源。",
+      "承租人不具受理審查的機關權限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第2條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=2&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3519",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3519,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "某用水計畫列三個使用年度的平均日計畫用水量為一千一百、一千六百、一千四百立方公尺。終期計畫用水量應取何值？",
+    "options": [
+      "一千三百六十七",
+      "四千一百",
+      "一千四百",
+      "一千六百"
+    ],
+    "answer": 3,
+    "solution": "第二條第六款把終期量定義為使用階段各年度計畫用水量的最大值。依序比較三個年度，第二年最高，故取一千六百。不能把名詞中的終期直接當作最後一年，也不能重新作跨年度平均或把三個日均值相加。",
+    "explanation": "第二條第六款把終期量定義為使用階段各年度計畫用水量的最大值。依序比較三個年度，第二年最高，故取一千六百。不能把名詞中的終期直接當作最後一年，也不能重新作跨年度平均或把三個日均值相加。",
+    "optionExplanations": [
+      "混用三年平均而非最大值。",
+      "將各年度同單位數值加總並不合定義。",
+      "末年數字不是最大值。",
+      "正確：是三個年度中最大值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第2條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=2&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3520",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3520,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "有一年總用水七萬二千立方公尺，因歲修停用五天且主管機關採認資料，其餘三百六十天均用水。實際日均用水是多少立方公尺？",
+    "options": [
+      "二百",
+      "約二百零三",
+      "一萬四千四百",
+      "約一百九十七"
+    ],
+    "answer": 0,
+    "solution": "第二條第七款以年度總用水量除以年度用水日數。有佐證的歲修停用日已被採認排除，因此應除以三百六十個用水日。七萬二千除該天數等於二百，不用除以全年的日曆日數，也不再重扣一次歲修日。",
+    "explanation": "第二條第七款以年度總用水量除以年度用水日數。有佐證的歲修停用日已被採認排除，因此應除以三百六十個用水日。七萬二千除該天數等於二百，不用除以全年的日曆日數，也不再重扣一次歲修日。",
+    "optionExplanations": [
+      "正確：總量除以三百六十等於二百。",
+      "相當於重扣五日使用天數。",
+      "誤以五日停用日作分母。",
+      "誤以三百六十五日為分母。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第2條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=2&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3521",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3521,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "同一開發單位分期興辦毗鄰的兩區，規劃各為每日一百七十及一百三十立方公尺。僅就規模門檻判斷何者正確？",
+    "options": [
+      "合併達門檻",
+      "分開均未達門檻",
+      "先各扣門檻再合併",
+      "僅計較大的分期"
+    ],
+    "answer": 0,
+    "solution": "第三條第二項要求同一開發單位毗鄰分期或分區案累積或合併計算。合計恰為每日三百立方公尺，因第一項對規模用達三百以上表述，恰等於也在門檻內。各期單獨未達的事實，不能排除毗鄰同案合併判斷。",
+    "explanation": "第三條第二項要求同一開發單位毗鄰分期或分區案累積或合併計算。合計恰為每日三百立方公尺，因第一項對規模用達三百以上表述，恰等於也在門檻內。各期單獨未達的事實，不能排除毗鄰同案合併判斷。",
+    "optionExplanations": [
+      "正確：合計三百即達，不需超過。",
+      "忽略同一開發單位與毗鄰條件。",
+      "門檻是判斷值，不是各案用量扣除額。",
+      "無擇大單計的指定方式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第3條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3522",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3522,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "由目的事業主管機關受理興辦案，開發單位確認新增用水且已達規模。何者是本辦法第四條的送件分工？",
+    "options": [
+      "目的事業主管機關自行代作並自行核定",
+      "供水單位提計畫，由地方建管機關轉送",
+      "開發單位將計畫交由供水事業直接核定",
+      "開發單位提計畫，由目的事業機關轉送"
+    ],
+    "answer": 3,
+    "solution": "第四條設計的是目的事業主管環節到中央水利審核的接力。開發單位掌握需求資料，應提出或按情況修正計畫；受理興辦或變更的目的事業主管機關或獲委任者，依規轉送中央主管機關審核而非自行作成用水核定。",
+    "explanation": "第四條設計的是目的事業主管環節到中央水利審核的接力。開發單位掌握需求資料，應提出或按情況修正計畫；受理興辦或變更的目的事業主管機關或獲委任者，依規轉送中央主管機關審核而非自行作成用水核定。",
+    "optionExplanations": [
+      "受理開發不使該機關兼代開發單位及中央。",
+      "供水單位及地方建管不是本條指定角色。",
+      "供水方同意不等於中央審核。",
+      "正確：提出與轉送的角色配置正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第4條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=4&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3523",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3523,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "一個位於臺中市的開發案終期量為每日二千八百立方公尺。目的事業主管機關轉送後，依第五條由誰受理？",
+    "options": [
+      "水利署南區水資源分署",
+      "經濟部水利署本署",
+      "臺中市政府建設局",
+      "水利署中區水資源分署"
+    ],
+    "answer": 3,
+    "solution": "第五條先看終期量是否達每日三千立方公尺，未達才依所在地分派。題設二千八百低於門檻且位於臺中，因此由經濟部水利署中區水資源分署受理，不因臺中本身是直轄市改為把用水計畫交給其建設局。",
+    "explanation": "第五條先看終期量是否達每日三千立方公尺，未達才依所在地分派。題設二千八百低於門檻且位於臺中，因此由經濟部水利署中區水資源分署受理，不因臺中本身是直轄市改為把用水計畫交給其建設局。",
+    "optionExplanations": [
+      "臺中並非南區列舉地區。",
+      "本署直接受理須達三千以上。",
+      "直轄市的地方局處不在本條受理列表。",
+      "正確：未達中央受理門檻，臺中屬中區。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第5條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3524",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3524,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "某產業園區已核定用水計畫，開發單位存續且按各年度總量管理個別用水人。新進廠商興辦事業階段是否另提計畫？",
+    "options": [
+      "是否另提一律由供水單位自行決定",
+      "取得園區證明後仍須另提個人計畫",
+      "須與開發單位各自重提全區計畫",
+      "區內個別用水人無須另提"
+    ],
+    "answer": 3,
+    "solution": "第六條第一項的前提是這類開發行為已核定用水計畫，由開發單位在年度計畫總量內調度與管理，故不要求區內個別用水人在興辦或變更事業階段另提。不要把開發單位已不存續或欠缺權責的例外，套到本題的正常營運情境。",
+    "explanation": "第六條第一項的前提是這類開發行為已核定用水計畫，由開發單位在年度計畫總量內調度與管理，故不要求區內個別用水人在興辦或變更事業階段另提。不要把開發單位已不存續或欠缺權責的例外，套到本題的正常營運情境。",
+    "optionExplanations": [
+      "供水方不是該規則的決定者。",
+      "一般前提下不另提出是法定分工。",
+      "不需雙方重提同一計畫。",
+      "正確：案件符合核定計畫及總量管理兩條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第6條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=6&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3525",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3525,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "園區開發單位想委託外部組織承擔區內用水分配管理。依第六條，哪項安排符合提報要求？",
+    "options": [
+      "可口頭委託並完全省略計畫記載",
+      "得委託並納入用水計畫提報核定",
+      "可書面委託，僅在園區內留存契約",
+      "不得委託但可由各用水人投票輪值"
+    ],
+    "answer": 1,
+    "solution": "第六條第二項允許開發單位成立、委託或授權其他管理單位或組織來做，但委託安排也應納入用水計畫提報核定。可採外部組織並不代表公法計畫內容可以不交代責任分工，園區內部留存契約也不是核定程序。",
+    "explanation": "第六條第二項允許開發單位成立、委託或授權其他管理單位或組織來做，但委託安排也應納入用水計畫提報核定。可採外部組織並不代表公法計畫內容可以不交代責任分工，園區內部留存契約也不是核定程序。",
+    "optionExplanations": [
+      "口頭處理沒有完成納入計畫之義務。",
+      "正確：可委託，但須在計畫呈現並提報。",
+      "留存契約不能替代計畫提報。",
+      "條文並未禁止採委託。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第6條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=6&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3526",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3526,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "依法因既有實際用水規模提出計畫的園區，開發單位仍在但無區內用水分配權。達規模的個別用水人應採何程序？",
+    "options": [
+      "將分配權移交用水最多的廠商單獨提出",
+      "各自匿名提供數據，由供水單位名義提出",
+      "共同委託開發單位，並與其並列提出",
+      "僅由仍存續的原開發單位以單方名義提出"
+    ],
+    "answer": 2,
+    "solution": "第六條之一處理不同於一般已核定園區總量管理的案例。若申報義務因既有使用而生，且原開發單位並無調度及管理權，達第三條規模的區內用水人應共同委託並與開發單位一同列名；仍有開發單位並未使其可單方代表。",
+    "explanation": "第六條之一處理不同於一般已核定園區總量管理的案例。若申報義務因既有使用而生，且原開發單位並無調度及管理權，達第三條規模的區內用水人應共同委託並與開發單位一同列名；仍有開發單位並未使其可單方代表。",
+    "optionExplanations": [
+      "水量最大者未被指定取代並列。",
+      "供水單位不因此承接開發申報名義。",
+      "正確：共同委託及並列因原開發單位無分配管理權。",
+      "存續但欠缺權責不能免除並列。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第6-1條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=6-1&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3527",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3527,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "適用第六條之一並已核定的園區，前一年度人員及名冊有異動，但各水源別計畫量均未增加。開發單位何時提送彙整修正計畫備查？",
+    "options": [
+      "每年二月底前",
+      "每次異動後七日內",
+      "下一次展期送件時",
+      "每年四月底前"
+    ],
+    "answer": 0,
+    "solution": "第六條之一第二項將各水源計畫量增加與未增加區別。有增加須提修正計畫；未增加則將前一年度區內異動彙整，在每年二月底前提修正計畫備查。四月底前一般用水申報，是另一條文的日期和程序。",
+    "explanation": "第六條之一第二項將各水源計畫量增加與未增加區別。有增加須提修正計畫；未增加則將前一年度區內異動彙整，在每年二月底前提修正計畫備查。四月底前一般用水申報，是另一條文的日期和程序。",
+    "optionExplanations": [
+      "正確：符合未增各水源用量的彙整期限。",
+      "沒有每案七日的規定。",
+      "與展期申請並非同一程序。",
+      "四月底是核定後一般年度申報時點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第6-1條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=6-1&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3528",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3528,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "用水計畫已列來源、需求時程、水量及節水措施。對於水源文件，第七條還要求哪種證明？",
+    "options": [
+      "所在地的建築用途准用證明",
+      "供水同意文件或其他水源證明",
+      "開發單位自行出具未來用量預算",
+      "施工廠商提供的一般承攬契約"
+    ],
+    "answer": 1,
+    "solution": "第七條要求以開發內容及所在地供需情勢編列各項用水資訊，並另外拿到供水單位同意或其他水源證明。計畫內寫出水源或需求，是開發單位的規劃陳述；只有土地、工程或預算資料，不能查證水源供應的依據。",
+    "explanation": "第七條要求以開發內容及所在地供需情勢編列各項用水資訊，並另外拿到供水單位同意或其他水源證明。計畫內寫出水源或需求，是開發單位的規劃陳述；只有土地、工程或預算資料，不能查證水源供應的依據。",
+    "optionExplanations": [
+      "用途許可未證明水源。",
+      "正確：法規所列替代形式至少具其一。",
+      "單方預算不能證明來源。",
+      "一般工程契約不能替代支持水源的資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第7條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3529",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3529,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "中央書面通知限期修正用水計畫後，申請人於期限內送件但仍有指定部分沒補正。依第八條後續如何處理？",
+    "options": [
+      "駁回用水計畫並通知目的事業主管機關",
+      "暫停計畫，改由供水單位審定缺件",
+      "僅記錄申請人缺失，不通知原轉送機關",
+      "先准計畫，再通知申請人自行擇期補件"
+    ],
+    "answer": 0,
+    "solution": "第八條第二項不只處理完全不補正的案件，亦處理期限屆滿後補正不完全的案件。曾在期限內回文不代表必然已經補齊；屆期仍不完整，中央主管機關應駁回用水計畫並通知目的事業主管機關。",
+    "explanation": "第八條第二項不只處理完全不補正的案件，亦處理期限屆滿後補正不完全的案件。曾在期限內回文不代表必然已經補齊；屆期仍不完整，中央主管機關應駁回用水計畫並通知目的事業主管機關。",
+    "optionExplanations": [
+      "正確：部分未補也符合駁回通知條件。",
+      "不轉交供水方決定准駁。",
+      "欠缺應通知目的事業主管機關的後續。",
+      "未依指定補齊不適用先准。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第8條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=8&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3530",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3530,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "評審稱只要開發單位提出供水同意，審查就不得再評估節水措施。依第九條哪項評語正確？",
+    "options": [
+      "只要建造取得許可即排除政策上的水量管制",
+      "只比較個別水源價格，不評再生水規定",
+      "仍應注意節水規劃及計畫措施可行性",
+      "有供水同意就須忽略需水合理性"
+    ],
+    "answer": 2,
+    "solution": "第九條要求在水資源現況與未來可供應總量的條件下審查，包括需求合理性、回收再利用相關規定中的再生水法規、節水規劃及計畫措施可行性。各項是不同的審查因素，不能拿一份供水同意當成對所提措施的可行性審查。",
+    "explanation": "第九條要求在水資源現況與未來可供應總量的條件下審查，包括需求合理性、回收再利用相關規定中的再生水法規、節水規劃及計畫措施可行性。各項是不同的審查因素，不能拿一份供水同意當成對所提措施的可行性審查。",
+    "optionExplanations": [
+      "建照不能排除用水總量原則。",
+      "再生水規定應納入，不能只看水價。",
+      "正確：節水規劃和措施可行性皆在審查內容。",
+      "需求合理性是獨立考量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第9條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=9&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3531",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3531,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "審查人員想徵詢外部專業意見，對用水計畫審查得否邀請專家學者及相關機關？",
+    "options": [
+      "僅得邀替申請人撰寫計畫者",
+      "不得邀請，僅得收書面意見",
+      "須邀請，未邀即不得審查",
+      "得邀請，非每件強制"
+    ],
+    "answer": 3,
+    "solution": "第九條第二項在審查上允許邀請專家、學者及相關機關參與，使用得而非應。目的在讓主管機關視需要補充專業及行政意見，不是規定每個用水計畫都要設一個必須組成的小組，也未把可邀人員限定為申請方顧問。",
+    "explanation": "第九條第二項在審查上允許邀請專家、學者及相關機關參與，使用得而非應。目的在讓主管機關視需要補充專業及行政意見，不是規定每個用水計畫都要設一個必須組成的小組，也未把可邀人員限定為申請方顧問。",
+    "optionExplanations": [
+      "不以申請方撰稿人為唯一範圍。",
+      "條文未禁止邀請到場。",
+      "誤讀為每件必邀。",
+      "正確：符合得視需要邀請的文義。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第9條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=9&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3532",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3532,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "一個已核定計畫正在執行，開發單位編排明年的例行申報行事曆。一般用水情形應何時、以何方式申報？",
+    "options": [
+      "二月底前將結果只寄給供水單位",
+      "四月底前僅將紙本交所在地縣市",
+      "年底前直接由施工單位代為申報",
+      "四月底前依指定方式網路申報"
+    ],
+    "answer": 3,
+    "solution": "第十條第一項要求開發單位在每年四月底前，依中央主管機關指定的網路方式申報前一年度及現況用水情形。讀題時須把同一辦法其他程序的期限和收件角色分開；用水行事曆不是年終才首次整理與填報。",
+    "explanation": "第十條第一項要求開發單位在每年四月底前，依中央主管機關指定的網路方式申報前一年度及現況用水情形。讀題時須把同一辦法其他程序的期限和收件角色分開；用水行事曆不是年終才首次整理與填報。",
+    "optionExplanations": [
+      "混入另一彙整程序的期限，且交錯對象。",
+      "紙本地方送件不符指定網路申報。",
+      "年底時點和施工代報均不合題設。",
+      "正確：期限及辦理方式均吻合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第10條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=10&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3533",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3533,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "開發行為進行中，原開發單位更換為乙方，雙方已完成移交接管。只問更換主體依第十條如何報知？",
+    "options": [
+      "書面通知中央主管機關備查",
+      "在下一年度把新名稱填入圖說即可",
+      "向地方機關提案重作興辦資格",
+      "書面申請供水單位撤銷原計畫"
+    ],
+    "answer": 0,
+    "solution": "第十條第二項把開發單位變更與用量增加分成不同程序。對移交接管已完成的案件，依法以書面通知中央主管機關備查是這個主體變更應辦的步驟；不能僅靠內部交接證明或等下一年圖說更新代替。",
+    "explanation": "第十條第二項把開發單位變更與用量增加分成不同程序。對移交接管已完成的案件，依法以書面通知中央主管機關備查是這個主體變更應辦的步驟；不能僅靠內部交接證明或等下一年圖說更新代替。",
+    "optionExplanations": [
+      "正確：主體變更完成接管後應書面通知。",
+      "僅填入圖說沒有向中央書面備查。",
+      "地方重做興辦不屬這一款要求。",
+      "沒有因換主體就讓供水方撤銷計畫。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第10條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=10&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3534",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3534,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "已核定用水計畫的開發單位估計未來需求超過計畫量，舊水源同意仍附在舊案。對新申請的水源證明應如何處理？",
+    "options": [
+      "重新取得同意或其他水源證明",
+      "稍後只補交能源設備性能表",
+      "以原同意概括所有未來增加量",
+      "向場內最大用水人索取承諾書即可"
+    ],
+    "answer": 0,
+    "solution": "第十條第三項要求按所在地最新供需情勢重新規劃需求，並重新取得供水同意或其他水源證明以提出修正。先前證明不當然涵蓋後來增量；這不同於開發單位更名或移交這類只問登記主體的程序。",
+    "explanation": "第十條第三項要求按所在地最新供需情勢重新規劃需求，並重新取得供水同意或其他水源證明以提出修正。先前證明不當然涵蓋後來增量；這不同於開發單位更名或移交這類只問登記主體的程序。",
+    "optionExplanations": [
+      "正確：水源證明要對應最新修正計畫。",
+      "設備性能不說明增量來源。",
+      "原案證明不能直接概括超量。",
+      "場內用水承諾不能直接證明水源。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第10條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=10&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3535",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3535,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "主管機關查驗實際用水時，某部分確定完全由自來水事業供應。就該供水部分，哪類文書得作替代證明？",
+    "options": [
+      "自來水事業收費單據",
+      "廠商領料簽收清單",
+      "開發單位內部請款單",
+      "用地地租繳納收據"
+    ],
+    "answer": 0,
+    "solution": "第十一條第二項就已有自來水事業供應的部分，容許使用該事業的收費單據替代證明文件。題目特別限於此種供應，不表示凡是工業用水、其他水源或計畫節水成效，都可以用任何付款資料概括證明。",
+    "explanation": "第十一條第二項就已有自來水事業供應的部分，容許使用該事業的收費單據替代證明文件。題目特別限於此種供應，不表示凡是工業用水、其他水源或計畫節水成效，都可以用任何付款資料概括證明。",
+    "optionExplanations": [
+      "正確：是自來水部分的法定替代文書。",
+      "領料單不證明供水量。",
+      "內部請款不是自來水事業出具。",
+      "地租不涉及實際用水。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第11條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=11&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3536",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3536,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "某核定產業園區整理查核所要求的個別用水證明。就第十一條第三項，區內單位與開發單位如何分工？",
+    "options": [
+      "供水單位提供給各用水人，各戶自行向中央彙整",
+      "目的事業主管機關統計，開發單位不需申報",
+      "個別用水人提供，開發單位彙整申報",
+      "由開發單位估列，各戶不需提供證明文件"
+    ],
+    "answer": 2,
+    "solution": "第十一條第三項針對第二條第一款第二目及第三目類型的計畫規定，區內個別用水人先提供相關證明，再由開發單位彙整申報。這樣兼顧分散用水的來源資料與整體計畫管理責任，不因此把所有個別用水人改成獨立申報人。",
+    "explanation": "第十一條第三項針對第二條第一款第二目及第三目類型的計畫規定，區內個別用水人先提供相關證明，再由開發單位彙整申報。這樣兼顧分散用水的來源資料與整體計畫管理責任，不因此把所有個別用水人改成獨立申報人。",
+    "optionExplanations": [
+      "各戶不負本項最終彙整申報。",
+      "目的事業機關不是本項彙整者。",
+      "正確：資料出處和最後彙整對象均符合。",
+      "估列不能代替要求提出的證明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第11條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=11&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3537",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3537,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "中央主管機關認為用水申報有查核必要。哪一份通知同時符合第十二條書面通知的完整內容？",
+    "options": [
+      "理由、總經費、方式與建造執照",
+      "時間、場址、計畫年期與聯絡人",
+      "理由、時間、供水合約與核定字號",
+      "理由、時間、方式與應備資料"
+    ],
+    "answer": 3,
+    "solution": "第十二條第一項將書面通知的事由與準備資訊一起列明，即查核理由、時間、採用方式及應備資料。合約、執照或核定字號可能是某一案的參考資料，但只列個別文件並不能取代告知查核方式和待準備資料的完整義務。",
+    "explanation": "第十二條第一項將書面通知的事由與準備資訊一起列明，即查核理由、時間、採用方式及應備資料。合約、執照或核定字號可能是某一案的參考資料，但只列個別文件並不能取代告知查核方式和待準備資料的完整義務。",
+    "optionExplanations": [
+      "沒有查核時間及完整應備資料。",
+      "缺理由、方式與應備資料。",
+      "沒寫查核方式，把文件限為特定合約及字號。",
+      "正確：四項均為法定書面通知內容。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第12條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3538",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3538,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫｜提前達使用規模",
+    "question": "某開發案的終期計畫用水年度尚未到，但中央主管機關已查核，認定案場提前達使用階段的最大計畫用水量。依第十三條第二項，接下來用哪一套差異門檻？",
+    "options": [
+      "僅以查核一次的百分比判斷",
+      "適用第一項第二款的終期門檻",
+      "等到原定終期後才開始判斷",
+      "第一項第一款的逐年門檻"
+    ],
+    "answer": 1,
+    "solution": "原計畫的終期年度雖未到，但主管機關已經完成查核並認定實際開發提前達使用階段的最大計畫用水量。這是本條明訂的適用條件，應改依第一項第二款判斷差異比率或規模，不用等到原規劃年度。",
+    "explanation": "原計畫的終期年度雖未到，但主管機關已經完成查核並認定實際開發提前達使用階段的最大計畫用水量。這是本條明訂的適用條件，應改依第一項第二款判斷差異比率或規模，不用等到原規劃年度。",
+    "optionExplanations": [
+      "改用第二款不等於捨棄其連續年度判斷",
+      "正確：符合查核及提前達規模時的指定門檻",
+      "條文明定可在原定年度以前適用",
+      "此例符合第二項指定改用第二款的條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第13條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=13&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3539",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3539,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "已到終期年度的案，終期計畫每日二十五萬立方公尺，連三年每日實量各二十一萬。只問終期差異門檻是否觸及？",
+    "options": [
+      "未觸及，因仍達計畫量八成",
+      "未觸及，因差額僅等於四萬",
+      "觸及，三年差額達每日四萬",
+      "觸及，因實量未達終期量七成"
+    ],
+    "answer": 2,
+    "solution": "終期門檻的比例與絕對差額採擇一。二十一萬除二十五萬是百分之八十四，並未低於八成；但各年二十五萬減二十一萬都等於四萬，已達差額門檻。達包括等於，故三年持續符合差額條件即成立。",
+    "explanation": "終期門檻的比例與絕對差額採擇一。二十一萬除二十五萬是百分之八十四，並未低於八成；但各年二十五萬減二十一萬都等於四萬，已達差額門檻。達包括等於，故三年持續符合差額條件即成立。",
+    "optionExplanations": [
+      "不必同時符合比例差額。",
+      "以達為要件，等於可計。",
+      "正確：三年度各有四萬差額，符合其中一途。",
+      "百分之八十四且七成是另一款門檻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第13條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=13&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3540",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3540,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "中央審核差異分析報告後，擬就原計畫的水源作調整。第十四條對調整來源的界限為何？",
+    "options": [
+      "只能把新增來源交業主自行決定",
+      "可以在用水差異範圍內調整",
+      "可以在原核定水量外任意擴大",
+      "只能變更表格而完全不得動來源"
+    ],
+    "answer": 1,
+    "solution": "第十四條將年度用水量調整與供應來源調整列為不同處理方式。就來源而言，中央主管機關可依相關因素在用水差異範圍內調整，並非開發者自行主張任選來源；後續仍要依審核結果限期修正計畫送備查。",
+    "explanation": "第十四條將年度用水量調整與供應來源調整列為不同處理方式。就來源而言，中央主管機關可依相關因素在用水差異範圍內調整，並非開發者自行主張任選來源；後續仍要依審核結果限期修正計畫送備查。",
+    "optionExplanations": [
+      "主管機關審核，不是業主單方決定。",
+      "正確：符合調整來源的法定範圍。",
+      "條文並未授權任意擴大。",
+      "條文明文允許在指定範圍調整。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第14條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=14&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3541",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3541,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "同一開發行為先核定用水計畫，再有核定差異分析報告及修正計畫。未實施三年期間應從何時判斷？",
+    "options": [
+      "最近修正用水計畫核定之日",
+      "初次用水計畫由中央核定之日",
+      "用地契約最後修正之日",
+      "差異分析報告核定之日"
+    ],
+    "answer": 1,
+    "solution": "第十五條選擇同一開發行為的初次用水計畫經中央核定日為計時起點，並明定之後核定報告或修正計畫不影響。起算基準是對同一開發案的初次行政核定，不是工程民事契約的簽訂或更迭。",
+    "explanation": "第十五條選擇同一開發行為的初次用水計畫經中央核定日為計時起點，並明定之後核定報告或修正計畫不影響。起算基準是對同一開發案的初次行政核定，不是工程民事契約的簽訂或更迭。",
+    "optionExplanations": [
+      "即使修正獲核定也不改起點。",
+      "正確：是明定且不隨修正重設的起點。",
+      "契約與法定用水核定日無涉。",
+      "報告不會重開三年期間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第15條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=15&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3542",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3542,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "開發單位符合提出展期申請的前提，正在編列書件。哪種內容符合本辦法第十六條？",
+    "options": [
+      "依年度申報格式只檢送前年水費費用明細",
+      "依設計變更表提送土地範圍及建蔽率比較",
+      "依差異分析報告格式提出用水時程調整資料",
+      "依開工申報表格式提出施工機具進場清冊"
+    ],
+    "answer": 2,
+    "solution": "第十六條問的是既有用水計畫的展期書件，不是補發原核定或作建造設計變更。開發單位應按差異分析報告格式提供計畫用水時程如何調整，依受理分工送審，使主管機關可檢視開發延後和水量時程的關係。",
+    "explanation": "第十六條問的是既有用水計畫的展期書件，不是補發原核定或作建造設計變更。開發單位應按差異分析報告格式提供計畫用水時程如何調整，依受理分工送審，使主管機關可檢視開發延後和水量時程的關係。",
+    "optionExplanations": [
+      "歷史水費不足以說明展期規劃。",
+      "土地及設計比較不符合所定展期書件。",
+      "正確：文件格式及應說明的內容吻合。",
+      "施工機具不能替代計畫用水時程。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第16條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=16&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3543",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3543,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "用水計畫曾被廢止，現就同一開發行為要重送。哪種做法符合第十七條的資料基礎？",
+    "options": [
+      "只用初次提交版本，沿用原供水同意",
+      "依最新區域供需重擬並另取水源證明",
+      "只申請舊案恢復，把新計畫留給竣工",
+      "改用施工日報作為水源與用水計畫"
+    ],
+    "answer": 1,
+    "solution": "第十七條將廢止後重提視為重新送審要求，須依所在地最新水資源供需情勢重擬計畫，並重新取得供水同意或其他水源證明。舊資料或廢止前相關意見可供理解案件，但不代替更新後的送件內容與證明。",
+    "explanation": "第十七條將廢止後重提視為重新送審要求，須依所在地最新水資源供需情勢重擬計畫，並重新取得供水同意或其他水源證明。舊資料或廢止前相關意見可供理解案件，但不代替更新後的送件內容與證明。",
+    "optionExplanations": [
+      "沿用舊案不能滿足最新評估。",
+      "正確：重擬基礎與證明更新均符合。",
+      "法規要求重提而非任意恢復。",
+      "施工紀錄不等於開發用水計畫或水源證明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第17條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=17&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3544",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3544,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "供水單位受理工廠新增用水，既有每日二百八十五立方公尺，申請新增十五。此申請人不是第六條第一項的區內個別用水人。應要求何文件？",
+    "options": [
+      "既有的水費收據，不須其他審查證明",
+      "任一承攬廠商可供水的服務意向書",
+      "該開發行為用水計畫審核通過證明",
+      "原建築物竣工證明，取代計畫審查"
+    ],
+    "answer": 2,
+    "solution": "第十九條看新增量加既有量是否達第三條第一項規模。這裡合計恰為每日三百，達標；因題設排除可用園區開發單位證明替代的區內用戶情形，供水單位應查驗該開發行為的用水計畫審核通過文件。",
+    "explanation": "第十九條看新增量加既有量是否達第三條第一項規模。這裡合計恰為每日三百，達標；因題設排除可用園區開發單位證明替代的區內用戶情形，供水單位應查驗該開發行為的用水計畫審核通過文件。",
+    "optionExplanations": [
+      "水費收據不能證明計畫審核通過。",
+      "承攬者意向無政府審查效果。",
+      "正確：符合非園區個別用水人的證明要求。",
+      "竣工與用水計畫是不同審查軌道。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第19條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=19&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3545",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3545,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "開發用水計畫",
+    "question": "為判斷既有開發是否達水利法第五十四條之三第六項所指規模，管理單位提出四筆指標。依第二十二條須看哪筆？",
+    "options": [
+      "核定計畫列出的終期日用水量",
+      "基地次一年度預估用水需求",
+      "基地前一年度實際日用水量",
+      "最新單月基地最高日用水量"
+    ],
+    "answer": 2,
+    "solution": "第二十二條在既有用水情況採前一年度的基地實際用水量，每日達三千立方公尺以上。這不是第五條判斷送本署或分署的終期計畫量，雖然數字相同，查核的期間、統計對象性質以及觸發程序都不一樣。",
+    "explanation": "第二十二條在既有用水情況採前一年度的基地實際用水量，每日達三千立方公尺以上。這不是第五條判斷送本署或分署的終期計畫量，雖然數字相同，查核的期間、統計對象性質以及觸發程序都不一樣。",
+    "optionExplanations": [
+      "終期計畫不是本項分母概念。",
+      "未來預測不是已發生取用量。",
+      "正確：採已發生的前一年度實量。",
+      "單月或尖峰日不能取代全年度指標。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "用水計畫審核管理辦法；J0110105；113/01/03；113/01/05；經濟部經水字第11260345420號；依第23條＋中央法規標準法第13條；本次只修第5條與第2條附件一；https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0110105；https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg030002%2Fch04%2Ftype1%2Fgov31%2Fnum7%2FEg.htm&metaid=146380",
+    "explanationSources": [
+      {
+        "title": "用水計畫審核管理辦法第22條（113/01/03修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=22&pcode=J0110105"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3011",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3011,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "組合樓板的教具把鋼梁、混凝土板與可拆式栓接剪力連接件分色。若追蹤梁板之間的縱向傳力，圖上優先檢查哪條路徑？",
+    "options": [
+      "鋼梁經板外飾條至室內地坪",
+      "混凝土板經空隙至同一板面",
+      "鋼梁經連接件至混凝土板",
+      "鋼梁經天花板至外裝牆"
+    ],
+    "answer": 2,
+    "solution": "縱向剪力要從一種材料移交到另一種材料，必須找跨越兩者界面的有效構件。可拆式教具上能做到這件事的是栓接剪力連接件；其他面層即使在幾何上很近，若沒有題設的接合及受力路徑，也不能代替這組跨界面構件。",
+    "explanation": "縱向剪力要從一種材料移交到另一種材料，必須找跨越兩者界面的有效構件。可拆式教具上能做到這件事的是栓接剪力連接件；其他面層即使在幾何上很近，若沒有題設的接合及受力路徑，也不能代替這組跨界面構件。",
+    "optionExplanations": [
+      "地坪飾條沒有建立材料界面力流。",
+      "空隙不提供題設的受力構造。",
+      "正確：連接件直接聯繫梁與板。",
+      "題圖沒有天花板結構路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Push-out tests on demountable shear connectors of steel-concrete composite structures（原始實驗）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ada7b18ac-e700-4740-a8f3-38c47bc9649b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3012",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3012,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "教學拆裝圖把「嵌留在板中的內部金屬件」和「由外側拆裝的栓件」分別標示。何者是解讀「可拆式接合」較好的方法？",
+    "options": [
+      "假定任何鋼零件全都能單獨從混凝土離開",
+      "只看外側螺栓表面，就斷定混凝土可無損回用",
+      "把預鑄樓板和鋼梁一律視為永久不可分",
+      "分辨可分離的界面與留在原板的零件"
+    ],
+    "answer": 3,
+    "solution": "可拆是指構成接合的某些表面或零件可解除連接，並不一定表示所有嵌入部位都可抽離。辨識哪些零件隨板保留、哪些與梁分離，才能準確畫出拆解後的材料單元。能否再次使用則需要另有狀態及性能查核。",
+    "explanation": "可拆是指構成接合的某些表面或零件可解除連接，並不一定表示所有嵌入部位都可抽離。辨識哪些零件隨板保留、哪些與梁分離，才能準確畫出拆解後的材料單元。能否再次使用則需要另有狀態及性能查核。",
+    "optionExplanations": [
+      "留置內件不必能分離。",
+      "外觀未證明板件性能或損傷情況。",
+      "題設本身正區分可分離部位。",
+      "正確：可拆範圍必須逐個界面辨認。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Proof of concept of a demountable steel-concrete flooring system（原始系統研究）",
+        "url": "https://repository.tudelft.nl/record/uuid%3A78e380f0-4f3a-406a-a2e4-ece781b73e08"
+      },
+      {
+        "title": "TU Delft：Towards a demountable composite slab floor system（嵌入端與外端接合）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Abafaf3cd-e1d1-4784-8bd7-84bad794c4e2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3013",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3013,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "對稱推出試驗的教學自由體，機台推入鋼件 40 kN，左右試板負擔相同且沒有其他縱向反力。單側試板有 4 個連接件，題設各件均分。單個件的名義力是多少？",
+    "options": [
+      "8 kN",
+      "10 kN",
+      "20 kN",
+      "5 kN"
+    ],
+    "answer": 3,
+    "solution": "先隔離兩側試板和鋼件，題設對稱使一半總力交到單側。再用該側四個以相同條件分擔的連接件去均分，求出題目所需的名義平均。若實物沒有均分證據，不可由這個數值推論每一個點的實際作用相同。",
+    "explanation": "先隔離兩側試板和鋼件，題設對稱使一半總力交到單側。再用該側四個以相同條件分擔的連接件去均分，求出題目所需的名義平均。若實物沒有均分證據，不可由這個數值推論每一個點的實際作用相同。",
+    "optionExplanations": [
+      "把件數和力的量值混用。",
+      "只分了一側的件數，未先分兩側。",
+      "是單側總力，還不是單個件。",
+      "正確：四十除以兩側再除四件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Push-out tests on demountable shear connectors of steel-concrete composite structures（原始實驗）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ada7b18ac-e700-4740-a8f3-38c47bc9649b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3014",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3014,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "另一假想推出試驗的兩側力獨立量得 19 kN 及 25 kN，沒有其他軸向路徑。若用總力除二估低側，與低側實測相差多少？",
+    "options": [
+      "高估 3 kN",
+      "沒有差異",
+      "高估 6 kN",
+      "低估 3 kN"
+    ],
+    "answer": 0,
+    "solution": "總量為四十四千牛，均分雖可取得兩側平均二十二千牛，但題設已知較低的一側只有十九。將平均值代替該側會高估三千牛。這道問題比較平均法的誤差，不是利用不等形變反算另一側的受力。",
+    "explanation": "總量為四十四千牛，均分雖可取得兩側平均二十二千牛，但題設已知較低的一側只有十九。將平均值代替該側會高估三千牛。這道問題比較平均法的誤差，不是利用不等形變反算另一側的受力。",
+    "optionExplanations": [
+      "正確：二十二減十九，估值高於實測。",
+      "只有兩側力相等才能精確等分。",
+      "六千牛是兩側實測之差。",
+      "估值較高而非較低。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Push-out tests on demountable shear connectors of steel-concrete composite structures（原始實驗）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ada7b18ac-e700-4740-a8f3-38c47bc9649b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3015",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3015,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "推出試體底端有錶量梁與板沿梁軸的差；另一錶量同一位置兩表面垂直界面的開合。如何記錄？",
+    "options": [
+      "取兩錶平均作縱向滑移",
+      "把兩錶皆標成梁整體撓度",
+      "把較大的讀值抄成法向分離",
+      "分列縱向滑移與法向分離"
+    ],
+    "answer": 3,
+    "solution": "量測沿著梁的方向或垂直接面，對應不同的相對運動。前者描述鋼件和混凝土沿面滑動，後者描述兩表面遠離或接近。兩錶可以同為毫米，但不能改用其中一個數值替代另一個方向，或用平均失去物理意義。",
+    "explanation": "量測沿著梁的方向或垂直接面，對應不同的相對運動。前者描述鋼件和混凝土沿面滑動，後者描述兩表面遠離或接近。兩錶可以同為毫米，但不能改用其中一個數值替代另一個方向，或用平均失去物理意義。",
+    "optionExplanations": [
+      "平均會混入另一方向。",
+      "它們都不是無條件的全跨變位。",
+      "不可由數值大小判斷物理方向。",
+      "正確：兩方向的運動與觀測定義不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Push-out tests on demountable shear connectors of steel-concrete composite structures（原始實驗）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ada7b18ac-e700-4740-a8f3-38c47bc9649b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3016",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3016,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "全尺寸組合樓板梁試驗不能單靠小尺度推出試驗的曲線代替。兩者最關鍵的分析範圍差別為何？",
+    "options": [
+      "小試體可以獨自辨識實梁所有支承運動",
+      "推出試驗辨識局部接合；全梁試驗同時涉及彎曲、荷載布置及沿跨分配",
+      "兩者量測範圍相同，只需把名稱統一",
+      "全梁試驗完全不包含任何局部接合效應"
+    ],
+    "answer": 1,
+    "solution": "局部試體有助於比較某組連接在題定方向的力與滑移，但整跨受力還與彎矩分布、連接位置及支承相容有關。把一條局部試驗曲線作為模型輸入可以有用，卻不能在沒有尺度與邊界證據時替換全梁量得的所有反應。",
+    "explanation": "局部試體有助於比較某組連接在題定方向的力與滑移，但整跨受力還與彎矩分布、連接位置及支承相容有關。把一條局部試驗曲線作為模型輸入可以有用，卻不能在沒有尺度與邊界證據時替換全梁量得的所有反應。",
+    "optionExplanations": [
+      "小試體未給出整跨支承資料。",
+      "正確：清楚區別局部證據與系統證據。",
+      "兩種試驗的參考邊界不同。",
+      "整梁反應可受局部接合影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Proof of concept of a demountable steel-concrete flooring system（原始系統研究）",
+        "url": "https://repository.tudelft.nl/record/uuid%3A78e380f0-4f3a-406a-a2e4-ece781b73e08"
+      },
+      {
+        "title": "TU Delft：Towards a demountable composite slab floor system（嵌入端與外端接合）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Abafaf3cd-e1d1-4784-8bd7-84bad794c4e2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3017",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3017,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "紙上試體同時量到梁對地 +3.6 mm、板對地 +1.4 mm。兩錶沿同一縱軸同步。若第二個時段換成 +5.0 和 +2.0 mm，第二時段相對第一時段的滑移增量為何？",
+    "options": [
+      "+2.2 mm",
+      "+3.0 mm",
+      "+1.4 mm",
+      "+0.8 mm"
+    ],
+    "answer": 3,
+    "solution": "先在每個時段求梁位移減板位移。第一段相對值為二點二毫米，第二段為三毫米。題目問的是新增滑移，要再用第二段扣第一段，不能只比梁對地的讀值，因為板本身也前移。四筆資料必須先按實際時段配對。",
+    "explanation": "先在每個時段求梁位移減板位移。第一段相對值為二點二毫米，第二段為三毫米。題目問的是新增滑移，要再用第二段扣第一段，不能只比梁對地的讀值，因為板本身也前移。四筆資料必須先按實際時段配對。",
+    "optionExplanations": [
+      "是第一階段的相對值。",
+      "是第二階段的絕對相對值。",
+      "只比較梁的絕對讀值。",
+      "正確：三毫米減二點二毫米。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Push-out tests on demountable shear connectors of steel-concrete composite structures（原始實驗）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ada7b18ac-e700-4740-a8f3-38c47bc9649b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3018",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3018,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "假想推出曲線前兩毫米以幾乎固定的小力滑動，後段才有較大的力增量。同學宣稱僅憑這段曲線已能唯一確認實物內部是哪一個零件在動。何種判讀較嚴謹？",
+    "options": [
+      "能以力曲線直接寫出接點裡每個零件的移動方向",
+      "任一有緩段的曲線都可證明試體拆壞",
+      "曲線顯示不同區段反應，零件運動須另以局部量測確認",
+      "前段的所有位移必定只在螺栓本身"
+    ],
+    "answer": 2,
+    "solution": "全試體的力滑移曲線能說明整體反應的變化，卻可能由界面間隙、設備柔度或接觸條件多種原因形成。若要確定來源，應量到特定零件的相對位移或核對內部證據，再用可驗證的模型對照，而不是從曲線形狀直接指認。",
+    "explanation": "全試體的力滑移曲線能說明整體反應的變化，卻可能由界面間隙、設備柔度或接觸條件多種原因形成。若要確定來源，應量到特定零件的相對位移或核對內部證據，再用可驗證的模型對照，而不是從曲線形狀直接指認。",
+    "optionExplanations": [
+      "全局輸出未涵蓋各零件自由度。",
+      "斜率分段不等同題設的物理破損。",
+      "正確：現象可記錄，來源不能由單圖唯一確定。",
+      "題設沒有螺栓本身的獨立量測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Push-out tests on demountable shear connectors of steel-concrete composite structures（原始實驗）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ada7b18ac-e700-4740-a8f3-38c47bc9649b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3019",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3019,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "可拆式連接件的推出曲線在卸載至 0 kN 時停在滑移 +0.35 mm。報告的紀錄應寫何者？",
+    "options": [
+      "零外部作用點仍量到正向殘餘滑移",
+      "零外力點已必然回到初始坐標",
+      "終點介面必定重新密合且無任何局部變形",
+      "整條曲線所有位置都呈零滑移"
+    ],
+    "answer": 0,
+    "solution": "零力是載重軸的讀值，滑移讀在另一軸。卸載到零力仍可能留下一筆非零位移，應如實記錄，並且保留量線原點與試驗範圍。這不直接證明內部何處有塑性或間隙，也不能把零力錯作零位移。",
+    "explanation": "零力是載重軸的讀值，滑移讀在另一軸。卸載到零力仍可能留下一筆非零位移，應如實記錄，並且保留量線原點與試驗範圍。這不直接證明內部何處有塑性或間隙，也不能把零力錯作零位移。",
+    "optionExplanations": [
+      "正確：依兩軸資料保留該時刻的殘餘相對量。",
+      "位移非零，原點不能由零力單獨決定。",
+      "缺少局部觀察以判定密合與否。",
+      "只確定卸載端點力為零。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Push-out tests on demountable shear connectors of steel-concrete composite structures（原始實驗）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ada7b18ac-e700-4740-a8f3-38c47bc9649b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3020",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3020,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "量到可拆式接頭在第一及第二個滯回循環的幾何封閉面積為 3 及 5 kN·mm。若只做這兩筆每循環外功量級的總計，可報多少？",
+    "options": [
+      "2 J",
+      "4 J",
+      "8000 J",
+      "8 J"
+    ],
+    "answer": 3,
+    "solution": "以封閉載重位移曲線的面積量級代表各循環輸入未回復的功，題目只加總兩個已知循環。千牛乘毫米可直接換成焦耳，因為千與千分之一互相抵銷。不應把總計換成平均，或把不在這兩個循環的工作段一併計入。",
+    "explanation": "以封閉載重位移曲線的面積量級代表各循環輸入未回復的功，題目只加總兩個已知循環。千牛乘毫米可直接換成焦耳，因為千與千分之一互相抵銷。不應把總計換成平均，或把不在這兩個循環的工作段一併計入。",
+    "optionExplanations": [
+      "這是兩循環面積差值。",
+      "這是兩循環面積的平均。",
+      "額外乘千會重複換算。",
+      "正確：兩循環面積量級相加，單位正好等於焦耳。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Push-out tests on demountable shear connectors of steel-concrete composite structures（原始實驗）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ada7b18ac-e700-4740-a8f3-38c47bc9649b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3021",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3021,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "紙上組合樓板的兩支連接件共用相同的縱向滑移。其彈性勁度分別是 3 與 6 kN/mm；作用總力 27 kN。若忽略其他路徑，較柔一件的力是多少？",
+    "options": [
+      "9 kN",
+      "13.5 kN",
+      "18 kN",
+      "3 kN"
+    ],
+    "answer": 0,
+    "solution": "同一對節點上的並聯路徑之間有一個共同滑移，總力除以兩個勁度總和求得三毫米。較柔一件的力只用其自身勁度乘這個共同滑移，不直接按零件數平分。題設是簡化的自由度模型，沒有為真實零件提供性能。",
+    "explanation": "同一對節點上的並聯路徑之間有一個共同滑移，總力除以兩個勁度總和求得三毫米。較柔一件的力只用其自身勁度乘這個共同滑移，不直接按零件數平分。題設是簡化的自由度模型，沒有為真實零件提供性能。",
+    "optionExplanations": [
+      "正確：三千牛每毫米乘三毫米。",
+      "勁度不同，不能均分。",
+      "為較剛者分力。",
+      "勁度的數字恰同某位移，不是力值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Proof of concept of a demountable steel-concrete flooring system（原始系統研究）",
+        "url": "https://repository.tudelft.nl/record/uuid%3A78e380f0-4f3a-406a-a2e4-ece781b73e08"
+      },
+      {
+        "title": "TU Delft：Towards a demountable composite slab floor system（嵌入端與外端接合）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Abafaf3cd-e1d1-4784-8bd7-84bad794c4e2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3022",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3022,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "同一份試驗圖把負向滑移也包含在曲線。作者只記零與正端的最大讀值，卻稱已完整表達接頭雙向反應。缺少什麼？",
+    "options": [
+      "負向歷程及其相對量測定義尚未報告",
+      "把正端值改成絕對值即可還原負端",
+      "只缺一個把正端再抄一次的欄位",
+      "正端最大值不需任何單位"
+    ],
+    "answer": 0,
+    "solution": "雙向反應含兩個方向各自的載入區間及可能不同的曲線形狀。只記正端最大值，沒有告知負端施力時的相對滑移或反力。把符號消掉也只是換個表達，不能補回未呈現的歷程，除非另有證據支持完全對稱的模型。",
+    "explanation": "雙向反應含兩個方向各自的載入區間及可能不同的曲線形狀。只記正端最大值，沒有告知負端施力時的相對滑移或反力。把符號消掉也只是換個表達，不能補回未呈現的歷程，除非另有證據支持完全對稱的模型。",
+    "optionExplanations": [
+      "正確：需保留未報告方向的物理資料。",
+      "缺乏驗證對稱的假設。",
+      "重抄正向不增加負向測量。",
+      "正端值仍應有清楚單位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Push-out tests on demountable shear connectors of steel-concrete composite structures（原始實驗）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ada7b18ac-e700-4740-a8f3-38c47bc9649b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3023",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3023,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "在可拆式組合樓板的教學比較，甲有一顆帶間隙的接合與題目的柔性介面；乙被數值模型綁成梁板全程無相對滑移。以下何者較嚴謹？",
+    "options": [
+      "只要算出同一跨度，局部滑移曲線亦必一致",
+      "給同一螺栓名稱即可視為同一組合度",
+      "比較輸出應同時報接觸與相容假設，不能因同為栓接就假定相同",
+      "兩模型主要只差在顏色標籤"
+    ],
+    "answer": 2,
+    "solution": "連接模型的相容條件會決定梁板間是否允許相對位移，以及位移如何與界面作用連結。即使實體名稱相同，把接合設為全程鎖定和容許有限滑移仍代表不同理想化。比較結果必須說明這項假設，而不能把它留給模型名稱暗示。",
+    "explanation": "連接模型的相容條件會決定梁板間是否允許相對位移，以及位移如何與界面作用連結。即使實體名稱相同，把接合設為全程鎖定和容許有限滑移仍代表不同理想化。比較結果必須說明這項假設，而不能把它留給模型名稱暗示。",
+    "optionExplanations": [
+      "同跨度不能消除界面機械差異。",
+      "名稱不確定是否有相對運動。",
+      "正確：相容假設是使用輸出前須辨識的條件。",
+      "條件差別在自由度模型，不在顏色。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Proof of concept of a demountable steel-concrete flooring system（原始系統研究）",
+        "url": "https://repository.tudelft.nl/record/uuid%3A78e380f0-4f3a-406a-a2e4-ece781b73e08"
+      },
+      {
+        "title": "TU Delft：Towards a demountable composite slab floor system（嵌入端與外端接合）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Abafaf3cd-e1d1-4784-8bd7-84bad794c4e2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3024",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3024,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "有兩種接合片的試驗總力均為 24 kN；甲沿座標 x＝0 和 x＝4 mm 的兩個名義位置分別量得 12、12 kN；乙在相同位置量得 6、18 kN，方向完全相同。哪項為乙的等效作用點？",
+    "options": [
+      "x＝1 mm",
+      "x＝3 mm",
+      "x＝4 mm",
+      "x＝2 mm"
+    ],
+    "answer": 1,
+    "solution": "將兩筆同向作用合成時，合力作用點要讓它對共同原點的力矩和原分布相同。乙在原點的力無力臂，另一筆力乘四毫米得到相對力矩，再除二十四千牛，可求到靠近較大那筆作用的三毫米位置。",
+    "explanation": "將兩筆同向作用合成時，合力作用點要讓它對共同原點的力矩和原分布相同。乙在原點的力無力臂，另一筆力乘四毫米得到相對力矩，再除二十四千牛，可求到靠近較大那筆作用的三毫米位置。",
+    "optionExplanations": [
+      "用較小力乘了右側力臂。",
+      "正確：十八乘四再除二十四。",
+      "不應把合力全部放在單一最大力的位置。",
+      "對應兩個位置的均分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Push-out tests on demountable shear connectors of steel-concrete composite structures（原始實驗）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ada7b18ac-e700-4740-a8f3-38c47bc9649b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3025",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3025,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "一組可拆式接合試片經過一次拆裝後，再做一次低荷載試驗。若資料顯示第二次可以重新組合，但未提供試片或接合件的其他測值，能否宣稱兩次力學性能完全一致？",
+    "options": [
+      "能；兩次都能拼上就已完成全部性能對照",
+      "不能；可重新組合一定會讓性能全部消失",
+      "能；沒有量得差別等於差別為零",
+      "不能；可重新組合不是兩次性能相同的充分證據"
+    ],
+    "answer": 3,
+    "solution": "可重新組合的觀察說明構件在那次條件下能再形成接合，但不等於各個性能指標都已被兩次量測。若要說反應一樣，須有同條件下可比的力、位移及變異資料。這裡既不能宣稱完全一致，也不能把未量測解讀成必然變差。",
+    "explanation": "可重新組合的觀察說明構件在那次條件下能再形成接合，但不等於各個性能指標都已被兩次量測。若要說反應一樣，須有同條件下可比的力、位移及變異資料。這裡既不能宣稱完全一致，也不能把未量測解讀成必然變差。",
+    "optionExplanations": [
+      "幾何組裝不等於所有性能相同。",
+      "題設不支持必然全失的推論。",
+      "沒有資料不能填成零差別。",
+      "正確：將重裝事實和力學比較分開。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Proof of concept of a demountable steel-concrete flooring system（原始系統研究）",
+        "url": "https://repository.tudelft.nl/record/uuid%3A78e380f0-4f3a-406a-a2e4-ece781b73e08"
+      },
+      {
+        "title": "TU Delft：Towards a demountable composite slab floor system（嵌入端與外端接合）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Abafaf3cd-e1d1-4784-8bd7-84bad794c4e2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3026",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3026,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "一個教具的每枚可拆式連接件，圖上標成軸向反力 8 kN 及垂直接面的相對位移 0.15 mm。同學把兩數相乘後稱作「縱向滑移作功」。最大問題為何？",
+    "options": [
+      "不同單位的物理量永遠不能相乘",
+      "所配對的位移方向與力的方向不相同",
+      "千牛乘毫米不能換為焦耳",
+      "計算時一律應將力換為零"
+    ],
+    "answer": 1,
+    "solution": "作功累積的是沿力方向的對應位移變化，向量情形要用內積。此處軸向力與法向位移來自不同自由度，不能只因力乘長度有焦耳量綱就稱為軸向滑移作功。應先找與該力同方向的位移分量及其歷程。",
+    "explanation": "作功累積的是沿力方向的對應位移變化，向量情形要用內積。此處軸向力與法向位移來自不同自由度，不能只因力乘長度有焦耳量綱就稱為軸向滑移作功。應先找與該力同方向的位移分量及其歷程。",
+    "optionExplanations": [
+      "能相乘，但結果未必是想求的作用。",
+      "正確：有正確量綱仍須有正確的方向配對。",
+      "千牛毫米確可等於焦耳。",
+      "題設反力並不為零。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Push-out tests on demountable shear connectors of steel-concrete composite structures（原始實驗）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ada7b18ac-e700-4740-a8f3-38c47bc9649b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3027",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3027,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "兩段接觸的組合板試體用不同儀器標距。接合甲在正向讀為 +0.25 mm 時，伴隨的法向變位為 0.00 mm；接合乙在同一縱向讀值時法向開口 +0.10 mm。哪個可由記錄確認？",
+    "options": [
+      "法向讀值越大，縱向讀值必依比例變小",
+      "只有縱向滑移讀值相同，法向反應可不同",
+      "相同的縱向滑移代表法向也應為零",
+      "兩個試體位移向量一定完全相同"
+    ],
+    "answer": 1,
+    "solution": "同一個接頭的運動可按局部座標分成不同分量，兩個案例中的縱向數值一致並不使另一軸也一致。題目已提出兩組不同的法向紀錄，因此只可在縱向指標下說兩組相等。若想比完整變位，要保留法向和縱向的資料對。",
+    "explanation": "同一個接頭的運動可按局部座標分成不同分量，兩個案例中的縱向數值一致並不使另一軸也一致。題目已提出兩組不同的法向紀錄，因此只可在縱向指標下說兩組相等。若想比完整變位，要保留法向和縱向的資料對。",
+    "optionExplanations": [
+      "沒有題設的反比例條件。",
+      "正確：一軸相同不必然代表所有軸相同。",
+      "不能用一軸的值限制不同自由度。",
+      "法向分量已明定有差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Push-out tests on demountable shear connectors of steel-concrete composite structures（原始實驗）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ada7b18ac-e700-4740-a8f3-38c47bc9649b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3028",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3028,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "某個連接件的紙上試驗載入圖從 2 kN 變為 14 kN，同時沿同一方向滑移從 0.10 mm 變為 0.50 mm。只求兩點之間的平均剛度。",
+    "options": [
+      "30 kN/mm",
+      "20 kN/mm",
+      "28 kN/mm",
+      "56 kN/mm"
+    ],
+    "answer": 0,
+    "solution": "曲線兩點之間的平均斜率是力變化除位移變化。先扣掉兩項初始值，再做除法，才能得到指定區間的剛度。若拿最後數字各自對零點求斜率，計算位置就變成不同區間，所回答的不是題目問的這一段。",
+    "explanation": "曲線兩點之間的平均斜率是力變化除位移變化。先扣掉兩項初始值，再做除法，才能得到指定區間的剛度。若拿最後數字各自對零點求斜率，計算位置就變成不同區間，所回答的不是題目問的這一段。",
+    "optionExplanations": [
+      "正確：十二除以零點四。",
+      "用起點的兩個讀值相除。",
+      "用終點的兩個讀值相除。",
+      "把終點位移換成另一個非題定分母。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Push-out tests on demountable shear connectors of steel-concrete composite structures（原始實驗）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ada7b18ac-e700-4740-a8f3-38c47bc9649b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3029",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3029,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "試片甲的接合資料以梁相對板的位移為正，試片乙的資料改用板相對梁為正。若將兩圖的物理狀態對照，起首要做哪項整理？",
+    "options": [
+      "直接將兩圖取最大值後加總",
+      "把任何負值全改成測不到",
+      "將相對位移以一致的參照順序與正向表示",
+      "只把兩張圖的單位文字換成同一種字型"
+    ],
+    "answer": 2,
+    "solution": "相對位移會因交換觀察物與參考物而變號。縱軸或橫軸如果另有自己的正向定義，也須按定義逐一比對，不能不加檢查地疊圖。先換為同一參考方向，才能區分視覺上的正負差異是否來自物理變形。",
+    "explanation": "相對位移會因交換觀察物與參考物而變號。縱軸或橫軸如果另有自己的正向定義，也須按定義逐一比對，不能不加檢查地疊圖。先換為同一參考方向，才能區分視覺上的正負差異是否來自物理變形。",
+    "optionExplanations": [
+      "最大值也依賴原有符號。",
+      "負值是有物理意義的方向資料。",
+      "正確：明確統一相對運動的定義。",
+      "字型不會修正正方向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Push-out tests on demountable shear connectors of steel-concrete composite structures（原始實驗）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ada7b18ac-e700-4740-a8f3-38c47bc9649b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3030",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3030,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "可拆式鋼混凝土樓板證明性試驗中，一組螺栓模型的上、下兩端都貼應變錶，另有一組量梁和板。若兩支螺栓錶相同，能推論梁與板一定沒有相對滑移嗎？",
+    "options": [
+      "能；同應變等同全界面零滑移",
+      "不能；因為量測永遠無法判讀滑移",
+      "不能；這些應變錶跟跨界面位移計的量測對象不同",
+      "能；只要兩錶距離夠近"
+    ],
+    "answer": 2,
+    "solution": "螺栓上的應變資料反映它自身的局部伸長比例，不是梁和板之間的相對運動。兩個螺栓讀值無論是否相同，都需要另一個跨界面的量測或另具支持的變形模型，才能回答兩種材料是否同方向同量移動。",
+    "explanation": "螺栓上的應變資料反映它自身的局部伸長比例，不是梁和板之間的相對運動。兩個螺栓讀值無論是否相同，都需要另一個跨界面的量測或另具支持的變形模型，才能回答兩種材料是否同方向同量移動。",
+    "optionExplanations": [
+      "不同物理量被混成一個。",
+      "適當配置的跨界面位移計可量，並非永遠未知。",
+      "正確：局部材料應變不能直接替代跨界面位移。",
+      "量測距離近也未定義梁與板的相對坐標。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Proof of concept of a demountable steel-concrete flooring system（原始系統研究）",
+        "url": "https://repository.tudelft.nl/record/uuid%3A78e380f0-4f3a-406a-a2e4-ece781b73e08"
+      },
+      {
+        "title": "TU Delft：Towards a demountable composite slab floor system（嵌入端與外端接合）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Abafaf3cd-e1d1-4784-8bd7-84bad794c4e2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3031",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3031,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "紙上接頭試驗把「連接件滑移變化」與「機台行程變化」以同一時間窗口同步記錄。前者由 0.10 變 0.40 mm，後者由 0.20 變 0.80 mm。若只問滑移變化對行程變化之比，答案為何？",
+    "options": [
+      "0.50",
+      "0.25",
+      "0.75",
+      "2.00"
+    ],
+    "answer": 0,
+    "solution": "先確定兩個通道都要求改變量，而不是選某個時刻取絕對值。滑移的區間增量為零點三毫米，機台行程的區間增量為零點六毫米，以前者為分子得到零點五。此比例只描述量測區間，不必然等同接合件的材料常數。",
+    "explanation": "先確定兩個通道都要求改變量，而不是選某個時刻取絕對值。滑移的區間增量為零點三毫米，機台行程的區間增量為零點六毫米，以前者為分子得到零點五。此比例只描述量測區間，不必然等同接合件的材料常數。",
+    "optionExplanations": [
+      "正確：兩個讀值各求前後差，取零點三除零點六。",
+      "不是題設兩項增量的比例。",
+      "不能用其中一個時刻取代兩筆增量。",
+      "顛倒了滑移與總行程的分子順序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Push-out tests on demountable shear connectors of steel-concrete composite structures（原始實驗）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ada7b18ac-e700-4740-a8f3-38c47bc9649b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3032",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3032,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "推出試驗報告用平均值概括三次重複測量。若還想知道三次個別反應的一致程度，應另保留哪類資訊？",
+    "options": [
+      "把平均值複製三行",
+      "同一量測條件下各次讀值及其離散程度",
+      "只從圖面更換螺栓代號",
+      "把三次數值再相加一次"
+    ],
+    "answer": 1,
+    "solution": "平均值描述一組觀測的中心，不會告知各次資料彼此相差多少。三次量測即使平均相同，也可能是高度集中或相差很大兩種情況。要判斷再現性或辨認個別異常，仍須保存原讀值、比較條件及離散摘要。",
+    "explanation": "平均值描述一組觀測的中心，不會告知各次資料彼此相差多少。三次量測即使平均相同，也可能是高度集中或相差很大兩種情況。要判斷再現性或辨認個別異常，仍須保存原讀值、比較條件及離散摘要。",
+    "optionExplanations": [
+      "複製並未恢復重複試驗的數據。",
+      "正確：變異需要個別讀值或其離散量。",
+      "更改代號不能反映量測差異。",
+      "總和和平均包含相同的加總資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Push-out tests on demountable shear connectors of steel-concrete composite structures（原始實驗）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ada7b18ac-e700-4740-a8f3-38c47bc9649b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3033",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3033,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "一個課堂簡化推出試體，左右介面抵抗沿軸方向的外力，並已分別量到 14 及 16 kN，方向一致。機台輸入 35 kN，三通道均以同時刻取得。若聲稱沒有任何其他軸向路徑，從力平衡應如何記錄這組資料？",
+    "options": [
+      "尚需 30 kN 才平衡",
+      "尚有 5 kN 未平衡，需檢查測值、基準或其他路徑",
+      "無差異，因有量到兩側",
+      "兩側各乘二即可完成原資料的核對"
+    ],
+    "answer": 1,
+    "solution": "將兩個介面反力相加只得到三十千牛，與三十五千牛輸入之間有五千牛差距。不要直接改造其中一筆數值掩蓋差距，應先尋找未計入的外力、座標或測量誤差。題設沒有提供足夠資料用來指定差額的來源。",
+    "explanation": "將兩個介面反力相加只得到三十千牛，與三十五千牛輸入之間有五千牛差距。不要直接改造其中一筆數值掩蓋差距，應先尋找未計入的外力、座標或測量誤差。題設沒有提供足夠資料用來指定差額的來源。",
+    "optionExplanations": [
+      "三十是已量合力而不是差值。",
+      "正確：總力與已量反力相差五千牛。",
+      "兩側資料不等於外力已自動平衡。",
+      "任意加倍會改變試驗實測值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Push-out tests on demountable shear connectors of steel-concrete composite structures（原始實驗）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ada7b18ac-e700-4740-a8f3-38c47bc9649b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3034",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3034,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "可拆式組合樓板｜剪力連接件推出試驗",
+    "question": "組合樓板接頭的報告，第一批把滑移錶夾在梁與混凝土板，第二批卻以兩側板件對機台固定架各自讀位移。若只比較兩批圖上的峰值，哪一項是必要的前提？",
+    "options": [
+      "直接比較每張圖誰畫得較高",
+      "將兩批任何一錶的最大都視為跨接縫滑移",
+      "先用共同參照建立同一物理相對位移，再比較同類峰值",
+      "有相同試驗機名稱即可略過量線定義"
+    ],
+    "answer": 2,
+    "solution": "兩批量測的端點不完全一樣，縱使都用毫米，原始曲線也可能含有不同構件的剛體位移或設備變形。比較峰值前，應先建立能對照的梁板相對運動，確認換算得出的資料描述同一自由度。若缺少參照資訊，不能硬作相同解讀。",
+    "explanation": "兩批量測的端點不完全一樣，縱使都用毫米，原始曲線也可能含有不同構件的剛體位移或設備變形。比較峰值前，應先建立能對照的梁板相對運動，確認換算得出的資料描述同一自由度。若缺少參照資訊，不能硬作相同解讀。",
+    "optionExplanations": [
+      "圖的比例可能不同。",
+      "儀器不跨接縫時，最大讀值可能不是滑移。",
+      "正確：峰值比較須先有共同物理定義。",
+      "設備名稱不指定兩錶端點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft：Push-out tests on demountable shear connectors of steel-concrete composite structures（原始實驗）",
+        "url": "https://repository.tudelft.nl/record/uuid%3Ada7b18ac-e700-4740-a8f3-38c47bc9649b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
