@@ -11215,5 +11215,3809 @@ if (typeof originalBank !== "undefined" && originalBank.length === 10441) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2984",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2984,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防蟲網面、壓條與固定框查驗",
+    "question": "維修標準玻纖防蟲網，舊壓條已遺失。依 Phifer 壓條指引，應從哪項資料開始選配？",
+    "options": [
+      "核對框料壓條槽寬度及新網材種類",
+      "只量窗扇玻璃面的尺寸",
+      "從紗網顏色推估舊壓條直徑",
+      "照其他房間不同框型的壓條領料"
+    ],
+    "answer": 0,
+    "solution": "壓條把網材固定在紗框槽內，尺寸須與槽寬和網材配合才會就位。原廠對標準紗網及指定例外材種分別提出選法，因此即使舊壓條遺失仍應實測原框並辨識新料，而非從玻璃或其他窗框推估。",
+    "explanation": "壓條把網材固定在紗框槽內，尺寸須與槽寬和網材配合才會就位。原廠對標準紗網及指定例外材種分別提出選法，因此即使舊壓條遺失仍應實測原框並辨識新料，而非從玻璃或其他窗框推估。",
+    "optionExplanations": [
+      "正確：實際槽口及網材才是壓條的配套條件",
+      "玻璃面尺寸不反映壓條槽",
+      "顏色不能用來判斷原直徑",
+      "不同框型不宜共用舊配件數據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Phifer｜壓網條與壓輪、特殊網材選條規格",
+        "url": "https://www.phifer.com/product/screen-rollers-and-spline/"
+      },
+      {
+        "title": "Phifer｜壓條範例表（原廠 PDF）",
+        "url": "https://www.phifer.com/wp-content/uploads/2018/01/SplineSelectionChart.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2985",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2985,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防蟲網面、壓條與固定框查驗",
+    "question": "若原核定的普通玻纖網改為 Phifer PetScreen，舊標準壓條配合 .175 吋槽。原廠列 .125、.140、.160、.175、.190 吋規格；依該原廠指南選下一級較小壓條是多少？",
+    "options": [
+      ".175 吋",
+      ".160 吋",
+      ".125 吋",
+      ".190 吋"
+    ],
+    "answer": 1,
+    "solution": "此例按原廠說明，較厚的 PetScreen 網布占據槽內部分空間，應比同槽的普通紗網選小一級。將題給的尺寸級距排序後，由零點一七五往小一級是零點一六零，並不是任取最細或最粗。",
+    "explanation": "此例按原廠說明，較厚的 PetScreen 網布占據槽內部分空間，應比同槽的普通紗網選小一級。將題給的尺寸級距排序後，由零點一七五往小一級是零點一六零，並不是任取最細或最粗。",
+    "optionExplanations": [
+      "沿用普通網級距而未查例外",
+      "正確：對應規格序列中緊鄰的小一級",
+      "跳過多級，不是題設指定選法",
+      "數值向上而非向下選一級"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Phifer｜壓網條與壓輪、特殊網材選條規格",
+        "url": "https://www.phifer.com/product/screen-rollers-and-spline/"
+      },
+      {
+        "title": "Phifer｜壓條範例表（原廠 PDF）",
+        "url": "https://www.phifer.com/wp-content/uploads/2018/01/SplineSelectionChart.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2986",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2986,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防蟲網面、壓條與固定框查驗",
+    "question": "固定紗網更新已將框放在平整工作面，用膠帶暫時固定。工人把膠帶越過全段壓條槽。下一步應怎樣調整？",
+    "options": [
+      "把壓條改黏在膠帶上",
+      "鑽洞讓膠帶透氣就能照鋪",
+      "將臨時固定移到框外緣，保持準備壓入的槽沒有膠帶覆蓋",
+      "只在膠帶上用較大壓輪增加力量"
+    ],
+    "answer": 2,
+    "solution": "暫時固定框件便於在平整工作面鋪網，但膠帶不應覆蓋準備壓入紗網與壓條的溝槽。將暫固定安排在框的外緣可同時保持框的位置及槽的操作空間，不讓異物被壓在網和槽之間。",
+    "explanation": "暫時固定框件便於在平整工作面鋪網，但膠帶不應覆蓋準備壓入紗網與壓條的溝槽。將暫固定安排在框的外緣可同時保持框的位置及槽的操作空間，不讓異物被壓在網和槽之間。",
+    "optionExplanations": [
+      "壓條應固定到框槽而不是膠帶",
+      "打洞未移開妨礙壓條的臨時材料",
+      "正確：兼顧框件穩固與槽口可正常作業",
+      "增加壓力不能消除槽內膠帶"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Phifer｜窗、門與陽台防蟲網更換指引",
+        "url": "https://www.phifer.com/de/insektenschutz/diy/montage/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2987",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2987,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防蟲網面、壓條與固定框查驗",
+    "question": "現場已有完工灰色紗網，圖說核定每吋水平 20、垂直 30。採購想只用一條水平一吋尺數網，不測垂直向。何者適當？",
+    "options": [
+      "水平是 20 就代表縱向必為 30",
+      "所有編網都是正方形，單向即可",
+      "兩向平均有 25 就一定是 20×30",
+      "依原廠模板分別沿兩個方向讀值，核定須能辨別不同經緯組合"
+    ],
+    "answer": 3,
+    "solution": "編網的標示反映兩個方向每吋的線條數，每一向可以不同。原廠建議使用一平方吋模板、邊緣與網線對齊再量；若只數單向或取平均，不能辨別是否為核定的二十乘三十網型。",
+    "explanation": "編網的標示反映兩個方向每吋的線條數，每一向可以不同。原廠建議使用一平方吋模板、邊緣與網線對齊再量；若只數單向或取平均，不能辨別是否為核定的二十乘三十網型。",
+    "optionExplanations": [
+      "同一水平值可能搭配多種垂直密度",
+      "編網不必同時有相等的兩向數值",
+      "平均值無法唯一識別兩向數量",
+      "正確：應按方向核對完整網目組合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Phifer｜網目、紗線直徑與透視術語",
+        "url": "https://www.phifer.com/blog/understanding-window-screen-terms/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2988",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2988,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防蟲網面、壓條與固定框查驗",
+    "question": "展場窗網希望提高可視度，又要核對網本身不會由高密網目自動等同耐寵物抓咬。材料審核應優先查看什麼？",
+    "options": [
+      "分別看網目、紗線直徑及產品組成或性能用途",
+      "只以每吋網目數越多越堅韌",
+      "只看紗網顏色，較深就一定較耐磨",
+      "用外框的鋁厚度推算網本身抗損壞能力"
+    ],
+    "answer": 0,
+    "solution": "紗網目數描述織法的方向密度，粗細和材料等則會影響可視、通風及耐碰損等條件。原廠對高可視、細小昆蟲與耐寵物用途提供不同網種，不能把同一個網目標示當成已取得全部性能。",
+    "explanation": "紗網目數描述織法的方向密度，粗細和材料等則會影響可視、通風及耐碰損等條件。原廠對高可視、細小昆蟲與耐寵物用途提供不同網種，不能把同一個網目標示當成已取得全部性能。",
+    "optionExplanations": [
+      "正確：用不同技術欄位對應不同設計目標",
+      "網越密不必然使用強韌的紗線",
+      "深淺並非耐磨測試數據",
+      "框材不是網線性能的代表"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Phifer｜網目、紗線直徑與透視術語",
+        "url": "https://www.phifer.com/blog/understanding-window-screen-terms/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2989",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2989,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防蟲網面、壓條與固定框查驗",
+    "question": "原框標示要用 20×20 防細小昆蟲網。現場實測水平 20、垂直 20，另一送貨批用相同顏色且標作 18×14。只檢查網目型號，應如何處理替代批？",
+    "options": [
+      "只看兩者都是灰色即可用",
+      "不能以同色替代，18×14 在兩方向都不符合題設網目",
+      "兩方向各加兩條壓條就能變成 20×20",
+      "以原核定網的樣片貼在收貨單上即可代替查驗"
+    ],
+    "answer": 1,
+    "solution": "網目是各向每吋可辨識的網線組合。十八乘十四與二十乘二十在兩向均不同，外觀接近也不能視為原核定網型；應逐批核對標籤和量測，若改用其他配置須循工程的材料變更程序。",
+    "explanation": "網目是各向每吋可辨識的網線組合。十八乘十四與二十乘二十在兩向均不同，外觀接近也不能視為原核定網型；應逐批核對標籤和量測，若改用其他配置須循工程的材料變更程序。",
+    "optionExplanations": [
+      "顏色不能取代網目驗收",
+      "正確：直接對照了兩個方向的指定值",
+      "壓條固定外周，不會增加網線密度",
+      "樣片不證明同批到貨料型相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Phifer｜防蟲網原廠問答",
+        "url": "https://www.phifer.com/screening/faq/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2990",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2990,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防蟲網面、壓條與固定框查驗",
+    "question": "回收既有紗框的壓條仍成一整卷，準備讓標準網更換成厚網。何者是合理的舊件再用判斷？",
+    "options": [
+      "沒斷就可不看網材而再用",
+      "換網越厚則越適合沿用較粗的舊條",
+      "核對舊條狀況和新網配套尺寸，不以仍能拉出當成通過",
+      "把舊條直接伸長來改其標稱直徑"
+    ],
+    "answer": 2,
+    "solution": "原廠說明狀況良好且容易取出的舊壓條在某些案例可重用，但安裝新網時仍須核對尺寸。改厚網至少重新判斷槽內可用空間，而不能只用舊條完整判定適用，也不能任意拉細舊件作選料。",
+    "explanation": "原廠說明狀況良好且容易取出的舊壓條在某些案例可重用，但安裝新網時仍須核對尺寸。改厚網至少重新判斷槽內可用空間，而不能只用舊條完整判定適用，也不能任意拉細舊件作選料。",
+    "optionExplanations": [
+      "外觀完整未驗證與新網的配合",
+      "厚網占用槽空間，通常不支持擴大壓條",
+      "正確：同時查可用狀況與實際選料條件",
+      "拉伸不能建立核定截面的配套"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Phifer｜不同紗網壓條直徑及重用條件",
+        "url": "https://www.phifer.com/blog/what-size-and-type-of-spline/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2991",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2991,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防蟲網面、壓條與固定框查驗",
+    "question": "某工地紗框重裝，預剪尺寸正好齊於槽線，還未開始壓條。若依 Phifer 的一般操作示例，哪個調整可避免沒有工作邊？",
+    "options": [
+      "先將壓條壓滿空槽，再以膠補上等尺寸網",
+      "把網轉九十度免計預留",
+      "僅增加窗玻璃尺寸以補差",
+      "先保留覆過槽口的操作餘量，待網及壓條就位後再修整"
+    ],
+    "answer": 3,
+    "solution": "裝網須讓網材覆過框槽，壓入時網布會跟著下沉並留出固定及剪修空間。若開始前沿槽線割平，可能使工作料不足而無法形成連續扣持；應先依產品步驟留餘邊，完裝再修整。",
+    "explanation": "裝網須讓網材覆過框槽，壓入時網布會跟著下沉並留出固定及剪修空間。若開始前沿槽線割平，可能使工作料不足而無法形成連續扣持；應先依產品步驟留餘邊，完裝再修整。",
+    "optionExplanations": [
+      "先鎖空槽無法把網和條同時固定",
+      "旋轉不會增加原本不足的餘邊",
+      "玻璃不決定紗網壓入時的材料長度",
+      "正確：按先就位、後修除餘網的順序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Phifer｜窗、門與陽台防蟲網更換指引",
+        "url": "https://www.phifer.com/de/insektenschutz/diy/montage/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2992",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2992,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防蟲網面、壓條與固定框查驗",
+    "question": "方框有效網口 720×510 毫米。題設四邊裁料各留 25 毫米操作餘量、不計其他裁切。鋪網前整片需至少裁多大？",
+    "options": [
+      "770×560 毫米",
+      "745×535 毫米",
+      "695×485 毫米",
+      "820×610 毫米"
+    ],
+    "answer": 0,
+    "solution": "每邊各留二十五毫米，寬度有左及右兩邊要各加一次，高度則有上及下兩邊要各加一次，所以兩個方向都加五十毫米。得七百七十乘五百六十。裁料結果不等於安裝後的可見網口尺寸。",
+    "explanation": "每邊各留二十五毫米，寬度有左及右兩邊要各加一次，高度則有上及下兩邊要各加一次，所以兩個方向都加五十毫米。得七百七十乘五百六十。裁料結果不等於安裝後的可見網口尺寸。",
+    "optionExplanations": [
+      "正確：每方向均加兩側各二十五毫米",
+      "各方向只加一次，忘了另一側",
+      "把外留工作邊當成內扣",
+      "每方向加了一百，重複計算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Phifer｜窗、門與陽台防蟲網更換指引",
+        "url": "https://www.phifer.com/de/insektenschutz/diy/montage/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2993",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2993,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防蟲網面、壓條與固定框查驗",
+    "question": "一卷不明紗材標「寬 36 吋、20×30」，收料員為求省時，在清單只寫「20×30 吋」。要改哪裡才可以分辨裁料與密度？",
+    "options": [
+      "將所有欄都改用英吋而不另外說明",
+      "保留卷寬的長度單位及兩向每吋網目為兩種欄位",
+      "只登記卷一支就能證明網目",
+      "把 20 與 30 相加後當成卷寬"
+    ],
+    "answer": 1,
+    "solution": "卷材寬度是能裁出多少紗布的尺度，網目則是各方向每吋的織線數。兩者都可能出現英制表達，但含義不同，記錄須把長度與目數分列，才不會拿開口規格當材料的工廠密度。",
+    "explanation": "卷材寬度是能裁出多少紗布的尺度，網目則是各方向每吋的織線數。兩者都可能出現英制表達，但含義不同，記錄須把長度與目數分列，才不會拿開口規格當材料的工廠密度。",
+    "optionExplanations": [
+      "只寫英吋會繼續混淆兩類數字",
+      "正確：分別保留材料幅寬與網目密度",
+      "卷數只統計數量不辨型號",
+      "數字不可相加得到具有意義的長度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Phifer｜網目、紗線直徑與透視術語",
+        "url": "https://www.phifer.com/blog/understanding-window-screen-terms/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2994",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2994,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防蟲網面、壓條與固定框查驗",
+    "question": "兩種同網目數的紗網，簡化假設每向紗線中心距都為 1.25 毫米。甲網紗線直徑 0.30 毫米，乙網 0.45 毫米。固定中心距與直線簡化下，乙網的單一方向孔淨寬比甲少多少？",
+    "options": [
+      "0.80 毫米",
+      "0.95 毫米",
+      "0.15 毫米",
+      "0.75 毫米"
+    ],
+    "answer": 2,
+    "solution": "在題設規則直線紗網模型中，淨孔寬是相鄰紗線中心距扣除一條紗的直徑，甲為零點九五而乙為零點八零毫米，差零點一五。網目相同並不代表穿透空隙相同；施工選料仍須按核定的網布資料。",
+    "explanation": "在題設規則直線紗網模型中，淨孔寬是相鄰紗線中心距扣除一條紗的直徑，甲為零點九五而乙為零點八零毫米，差零點一五。網目相同並不代表穿透空隙相同；施工選料仍須按核定的網布資料。",
+    "optionExplanations": [
+      "這是乙網的淨孔寬，不是兩網的差",
+      "這是甲網的淨孔寬，不是扣減量",
+      "正確：單向中心距相同，淨孔寬相差兩紗直徑之差",
+      "將兩網直徑加總而未比較各孔淨寬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Phifer｜網目、紗線直徑與透視術語",
+        "url": "https://www.phifer.com/blog/understanding-window-screen-terms/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2995",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2995,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防蟲網面、壓條與固定框查驗",
+    "question": "紗網更新完畢但框角後方的槽口有一小段舊壓條，新的壓條跨在上面。表面以一把尺看不出皺摺。工序查驗應怎麼做？",
+    "options": [
+      "尺量平順就視為全周固定",
+      "增加新條壓到看不見舊條即可",
+      "用窗玻璃按住新網便不必查槽",
+      "先確認舊壓條清除及新條在槽內連續就位"
+    ],
+    "answer": 3,
+    "solution": "一般更換程序先移除舊網與舊壓條，再沿同一槽施作新配套件。殘留舊條會減少可用槽空間，可能使新條局部只跨在表面，故即使網面看似平整仍須檢查凹槽內的實際固定情況。",
+    "explanation": "一般更換程序先移除舊網與舊壓條，再沿同一槽施作新配套件。殘留舊條會減少可用槽空間，可能使新條局部只跨在表面，故即使網面看似平整仍須檢查凹槽內的實際固定情況。",
+    "optionExplanations": [
+      "表面平順不代表每段都扣入槽內",
+      "加壓不能保證殘留段形成正確嵌入",
+      "窗玻璃不負責固定紗網周界",
+      "正確：查到實際槽內構造才可判定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Phifer｜窗、門與陽台防蟲網更換指引",
+        "url": "https://www.phifer.com/de/insektenschutz/diy/montage/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2996",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2996,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防蟲網面、壓條與固定框查驗",
+    "question": "紗窗採有原廠耐寵物用途的網，業主又問可不可當作阻止小孩墜落的防護設施。怎麼說明兩種要求？",
+    "options": [
+      "分別判定；防蟲、耐寵物網不取代獨立合格的防墜設施",
+      "厚一些的網面可直接視同欄杆",
+      "框條保持直線即可承載人體",
+      "只要窗戶平常關著就不用對防墜構造作設計"
+    ],
+    "answer": 0,
+    "solution": "紗網產品可改善耐刮或抗寵物碰觸，這是防蟲網相關使用特性，不表示整個網框和固定受過防墜驗證。原廠也把防蟲用途和人員留置分開，若案場有防墜要求，仍須有符合指定條件的獨立措施。",
+    "explanation": "紗網產品可改善耐刮或抗寵物碰觸，這是防蟲網相關使用特性，不表示整個網框和固定受過防墜驗證。原廠也把防蟲用途和人員留置分開，若案場有防墜要求，仍須有符合指定條件的獨立措施。",
+    "optionExplanations": [
+      "正確：清楚區別網面用途和人員防護性能",
+      "加厚未證明扣持和框件能承擔規定作用",
+      "外框外觀不代表人員安全性能",
+      "日常開關狀態不能替代規定防護"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Phantom Screens｜網體產品使用限制與保養（原廠 PDF）",
+        "url": "https://www.phantomscreens.com/wp-content/uploads/2024/12/81162-PS-Service-Card-EN_April-2024-digital.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2997",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2997,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防蟲網面、壓條與固定框查驗",
+    "question": "外廊紗門原指定可回收網面，另一承包商報成具有輪組的整片滑動紗扇，兩方案遮住相同開口。核對什麼才能避免把兩種安裝資料混用？",
+    "options": [
+      "以灰色及開口大小相同視為等效",
+      "確認究竟是網面捲回盒體，還是框扇整件由導軌與滑輪承托",
+      "只對手把的外觀照片",
+      "兩者都在水平方向動，因此安裝件可通用"
+    ],
+    "answer": 1,
+    "solution": "滑動紗扇的整個框體沿導軌移動；回收式網體則能收回側部盒體，留置構件及軌道配件不一樣。雖然兩者都能遮住門洞，還是應按核定的機構分類，以免拿錯門檻或下單不同產品。",
+    "explanation": "滑動紗扇的整個框體沿導軌移動；回收式網體則能收回側部盒體，留置構件及軌道配件不一樣。雖然兩者都能遮住門洞，還是應按核定的機構分類，以免拿錯門檻或下單不同產品。",
+    "optionExplanations": [
+      "顏色和尺寸相同不保證機構相同",
+      "正確：從運作方式判別配件及安裝介面",
+      "手把外觀不足以識別整組系統",
+      "同一運動方向仍可依不同支承運作"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Andersen｜E-Series 滑動門紗扇及收合式網型分類",
+        "url": "https://helpcenter.andersenwindows.com/aw/s/article/Replace-Insect-Screens-on-Andersen-E-Series-Gliding-Patio-Doors"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2998",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2998,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "捲收與滑動紗門的導軌及機構查驗",
+    "question": "LuminAire 雙扇紗門安裝前，工班拆箱先把橘色安裝夾當包材全部拆除並拉出紗網，還沒裝外框。依手冊應如何吩咐？",
+    "options": [
+      "任意先拉出即可查驗網色",
+      "改用束帶緊綁網面代替原夾",
+      "留著運輸兼安裝保護夾，等手冊指定步驟再拆與伸出網面",
+      "把安裝夾永久保留直到交付後也不取下"
+    ],
+    "answer": 2,
+    "solution": "雙扇回收紗門的橘夾在運送和施工過程提供保護，屬暫時性零件但有指定拆除時點。提前移除並伸網可能讓未安裝盒體的網受損，也不能因此永久不拆；應依手冊的調整順序辦理。",
+    "explanation": "雙扇回收紗門的橘夾在運送和施工過程提供保護，屬暫時性零件但有指定拆除時點。提前移除並伸網可能讓未安裝盒體的網受損，也不能因此永久不拆；應依手冊的調整順序辦理。",
+    "optionExplanations": [
+      "提前伸網不符合產品防護安排",
+      "束帶沒證明可取代指定保護零件",
+      "正確：原廠明列的保護工序應保留到指定時點",
+      "最終需依指示移除暫時夾具"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Andersen LuminAire｜雙扇回收紗門安裝手冊 900900（原廠 PDF）",
+        "url": "https://www.andersenwindows.com/-/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/technical-docs/installation-guide/900900-instruct-lum-dd-eng.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2999",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2999,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "捲收與滑動紗門的導軌及機構查驗",
+    "question": "安裝雙扇 LuminAire 開口的既有門檻明顯突出外飾平面，但突出段下方沒有支承。工人說只要「看得到突出」便不用檢查。何者適當？",
+    "options": [
+      "只看突出長度，不用查下方",
+      "同色填縫膠可以代替支承",
+      "加一塊薄飾蓋即可把門檻延伸",
+      "核對飾面以外的突出段是否受支承，無支承依核定做法補足"
+    ],
+    "answer": 3,
+    "solution": "手冊判定既有門檻是否需加支承時，除了查出面位置還明確區別其下有無承托。突出但懸空仍不算合格承面；在固定軌道之前，應用現場剖面確認並採產品與工程核定的補強細部。",
+    "explanation": "手冊判定既有門檻是否需加支承時，除了查出面位置還明確區別其下有無承托。突出但懸空仍不算合格承面；在固定軌道之前，應用現場剖面確認並採產品與工程核定的補強細部。",
+    "optionExplanations": [
+      "突出是形狀而非承托證明",
+      "填縫膠不能當成核定承重部件",
+      "飾蓋未完成門檻下部的支承",
+      "正確：以兩個條件完整對照可用承面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Andersen LuminAire｜雙扇回收紗門安裝手冊 900900（原廠 PDF）",
+        "url": "https://www.andersenwindows.com/-/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/technical-docs/installation-guide/900900-instruct-lum-dd-eng.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3000",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3000,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "捲收與滑動紗門的導軌及機構查驗",
+    "question": "題設按 LuminAire 雙扇的窄洞口附錄計算：扣料基準 69½ 吋，上中下洞寬 66¾、66¼、66½ 吋。若軌道扣全長，門檻轉接件依指示扣此長度一半，兩者各扣多少？",
+    "options": [
+      "軌道 3¼ 吋；轉接件 1⅝ 吋",
+      "軌道 3 吋；轉接件 1½ 吋",
+      "軌道 2¾ 吋；轉接件 1⅜ 吋",
+      "軌道 1⅝ 吋；轉接件 3¼ 吋"
+    ],
+    "answer": 0,
+    "solution": "三個洞寬中取最窄的六十六又四分之一，從題給基準六十九又二分之一扣去，得三又四分之一吋。附錄再讓門檻轉接件以該值折半，得到一又八分之五吋。不能只用最寬或中間值來定整套零件。",
+    "explanation": "三個洞寬中取最窄的六十六又四分之一，從題給基準六十九又二分之一扣去，得三又四分之一吋。附錄再讓門檻轉接件以該值折半，得到一又八分之五吋。不能只用最寬或中間值來定整套零件。",
+    "optionExplanations": [
+      "正確：採最窄量值並對轉接件折半",
+      "用成六十六又二分之一的讀值",
+      "誤以最寬讀值定扣料",
+      "兩種構件的扣除量顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Andersen LuminAire｜雙扇回收紗門安裝手冊 900900（原廠 PDF）",
+        "url": "https://www.andersenwindows.com/-/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/technical-docs/installation-guide/900900-instruct-lum-dd-eng.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3001",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3001,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "捲收與滑動紗門的導軌及機構查驗",
+    "question": "LuminAire 兩種寬度配置均附有軌道延伸件，工班說「盒內有兩件，任何洞寬都全部裝上」。如何查驗？",
+    "options": [
+      "兩件在包裝內即是所有配置必用",
+      "按實際洞寬選核定配置和延伸件，過窄時亂裝會干涉紗門",
+      "既有門框同樣是鋁製便都可裝",
+      "只要試關一次，不用對照洞寬"
+    ],
+    "answer": 1,
+    "solution": "安裝指引把延伸件用在各配置較寬的一段作加強，並指出窄配置亂用會干涉。配件同包到場不表示全數都用；應依實測開口所在範圍核對是否應裝，或調整前後仍需維持的活動空間。",
+    "explanation": "安裝指引把延伸件用在各配置較寬的一段作加強，並指出窄配置亂用會干涉。配件同包到場不表示全數都用；應依實測開口所在範圍核對是否應裝，或調整前後仍需維持的活動空間。",
+    "optionExplanations": [
+      "通用包裝可能供不同配置使用",
+      "正確：按開口範圍核對指定的條件零件",
+      "材質不決定是否會發生干涉",
+      "一次試關不取代規定配置及檢查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Andersen LuminAire｜雙扇回收紗門安裝手冊 900900（原廠 PDF）",
+        "url": "https://www.andersenwindows.com/-/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/technical-docs/installation-guide/900900-instruct-lum-dd-eng.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3002",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3002,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "捲收與滑動紗門的導軌及機構查驗",
+    "question": "準備把雙扇紗門端帽接上軌道時，導入片沒有進入軌道內，工班提議從外側硬推即可聽到卡扣聲。何者較妥？",
+    "options": [
+      "聽見聲音即代表導入位置正確",
+      "把該導入片折彎後當一般固定片",
+      "重新對準軌道和導入片位置，確認端帽插合方式與手冊圖一致",
+      "改在外側用面膠覆蓋外露片"
+    ],
+    "answer": 2,
+    "solution": "LuminAire 手冊以對照圖提示端帽導入片須位於軌道內。若從外側強推，即使聽到卡扣或外觀看來很緊，仍可能損壞零件並留下錯誤配合，應在鎖牢前核實兩者的實際咬合位置。",
+    "explanation": "LuminAire 手冊以對照圖提示端帽導入片須位於軌道內。若從外側強推，即使聽到卡扣或外觀看來很緊，仍可能損壞零件並留下錯誤配合，應在鎖牢前核實兩者的實際咬合位置。",
+    "optionExplanations": [
+      "聲響無法證明指定導入片位置",
+      "折彎會改變原廠接合形狀",
+      "正確：實際確認片件在槽內及軌道入槽",
+      "面膠遮蓋並未改為正確扣接"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Andersen LuminAire｜雙扇回收紗門安裝手冊 900900（原廠 PDF）",
+        "url": "https://www.andersenwindows.com/-/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/technical-docs/installation-guide/900900-instruct-lum-dd-eng.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3003",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3003,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "捲收與滑動紗門的導軌及機構查驗",
+    "question": "同一雙扇門的室內主要活動扇在左。工班為了讓下方固定螺絲對稱，打算從室內把回收紗門的主動盒設在另一側。依手冊審查怎麼做？",
+    "options": [
+      "左右都相同，不需指定主動盒",
+      "只以工班慣用手選定一側",
+      "用門框標色取代門扇作動方向判定",
+      "以一致觀察方向核對主動盒與原來主要活動門扇在同側"
+    ],
+    "answer": 3,
+    "solution": "雙扇紗門安裝說明以主動盒對應主要活動門扇一側。若以室內外不同方向讀左右，容易造成鏡向誤認；應依指引的相對位置核對，而非由固定螺絲的對稱或安裝人的慣用手決定。",
+    "explanation": "雙扇紗門安裝說明以主動盒對應主要活動門扇一側。若以室內外不同方向讀左右，容易造成鏡向誤認；應依指引的相對位置核對，而非由固定螺絲的對稱或安裝人的慣用手決定。",
+    "optionExplanations": [
+      "雙扇配套有主動和被動分工",
+      "使用者習慣不代替核定的機構配置",
+      "色條不能辨識哪扇是主要活動門",
+      "正確：在同一使用方向把兩種主動件側別對起來"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Andersen LuminAire｜雙扇回收紗門安裝手冊 900900（原廠 PDF）",
+        "url": "https://www.andersenwindows.com/-/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/technical-docs/installation-guide/900900-instruct-lum-dd-eng.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3004",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3004,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "捲收與滑動紗門的導軌及機構查驗",
+    "question": "雙扇紗門主動盒有軌道快扣，被動盒沒有這種扣件。工班以「缺了一組」申請給被動盒也裝快扣。何者適當？",
+    "options": [
+      "被動側按手冊留可滑以適配開口，不能只因外觀看似不對稱增設",
+      "兩側一定要扣死，否則兩個軌道會不平",
+      "缺快扣一律按產品瑕疵退貨",
+      "只以戶外目視查兩盒是否等寬"
+    ],
+    "answer": 0,
+    "solution": "雙扇手冊指出被動盒端帽不設快扣，讓軌道可依門口寬度滑動調整，並非缺料。工班若追求對稱而把兩端都任意鎖定，可能限制安裝需要的調整，仍應依實際機構分工組裝。",
+    "explanation": "雙扇手冊指出被動盒端帽不設快扣，讓軌道可依門口寬度滑動調整，並非缺料。工班若追求對稱而把兩端都任意鎖定，可能限制安裝需要的調整，仍應依實際機構分工組裝。",
+    "optionExplanations": [
+      "正確：保留被動側特意安排的可調能力",
+      "同一平面定位不表示兩端都應鎖死",
+      "手冊明示其為系統正常配置",
+      "盒寬資訊未決定端上的扣件配置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Andersen LuminAire｜雙扇回收紗門安裝手冊 900900（原廠 PDF）",
+        "url": "https://www.andersenwindows.com/-/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/technical-docs/installation-guide/900900-instruct-lum-dd-eng.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3005",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3005,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "捲收與滑動紗門的導軌及機構查驗",
+    "question": "雙扇紗門剛勉強扣到一起，工頭打算立即蓋上所有調整槽的封蓋，等交付時再檢查上下的定位銷。哪個工序較理想？",
+    "options": [
+      "先卡緊槽蓋，從外觀便知道銷釘合格",
+      "依手冊先調整定位銷與軌道止擋，試確認後才裝封蓋",
+      "不須保留封蓋，拆掉全部可調件即可",
+      "只執行下面的調整，頂部不需要確認"
+    ],
+    "answer": 1,
+    "solution": "手冊將定位銷與軌道止擋先調整定位，再裝入調整槽封蓋。封蓋的作用是遮護完成的調整位，而不是鎖止位置本身的調整依據。先量查再封好，才不會在驗收時遮住沒調妥的組件。",
+    "explanation": "手冊將定位銷與軌道止擋先調整定位，再裝入調整槽封蓋。封蓋的作用是遮護完成的調整位，而不是鎖止位置本身的調整依據。先量查再封好，才不會在驗收時遮住沒調妥的組件。",
+    "optionExplanations": [
+      "蓋住槽口不能反映定位銷狀態",
+      "正確：在封蓋之前保有直接檢查機會",
+      "封蓋和調整件各有功能",
+      "上部亦有對應的定位與收口項目"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Andersen LuminAire｜雙扇回收紗門安裝手冊 900900（原廠 PDF）",
+        "url": "https://www.andersenwindows.com/-/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/technical-docs/installation-guide/900900-instruct-lum-dd-eng.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3006",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3006,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "捲收與滑動紗門的導軌及機構查驗",
+    "question": "雙扇回收紗門的下檻轉接件一面有止滑紋。上料時作業員把紋路朝下，螺孔方向也朝室外。怎麼依原圖查驗？",
+    "options": [
+      "表面紋理可以朝任意方向，孔位跟著開就好",
+      "只要中央量到水平就不用更正轉向",
+      "按手冊核對紋面朝上、鎖孔朝室內並按規定扣入下軌的轉接槽",
+      "把接槽割開讓兩種方向皆可用"
+    ],
+    "answer": 2,
+    "solution": "手冊明列轉接件的紋面與螺孔朝向，也要求邊緣實際扣進下部軌道的轉接槽。三者都是零件定向的一部分；不能以它暫時放得平就證明配對正確，應在固定前由剖面與實件核對。",
+    "explanation": "手冊明列轉接件的紋面與螺孔朝向，也要求邊緣實際扣進下部軌道的轉接槽。三者都是零件定向的一部分；不能以它暫時放得平就證明配對正確，應在固定前由剖面與實件核對。",
+    "optionExplanations": [
+      "紋理面和孔位都是原廠指定定向",
+      "位於水平不表示接槽面已正確",
+      "正確：同時查見光面、鎖點和扣接方向",
+      "擅改接槽將破壞核定界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Andersen LuminAire｜雙扇回收紗門安裝手冊 900900（原廠 PDF）",
+        "url": "https://www.andersenwindows.com/-/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/technical-docs/installation-guide/900900-instruct-lum-dd-eng.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3007",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3007,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "捲收與滑動紗門的導軌及機構查驗",
+    "question": "某款紗門更換主動滑件後，關到最後一小段卡住。師傅只查下面滑輪，卻未看上方紗邊拉鍊與軌道入口。原廠更換圖要求怎麼判定？",
+    "options": [
+      "只換更硬的紗網即可",
+      "滑件往下放便可永遠不查上軌",
+      "把拉鍊完全移除以免它碰到入口",
+      "同時核對上下軌的引導口、滑件及紗邊拉鍊有無對位"
+    ],
+    "answer": 3,
+    "solution": "原廠對雙扇回收紗網的滑件更換，要求上下軌的導口與滑件、滑輪、網邊拉鍊同時對位。若只看下部，不能排除上軌把網邊牽偏而拖累動作，應循核定組裝檢查兩端。",
+    "explanation": "原廠對雙扇回收紗網的滑件更換，要求上下軌的導口與滑件、滑輪、網邊拉鍊同時對位。若只看下部，不能排除上軌把網邊牽偏而拖累動作，應循核定組裝檢查兩端。",
+    "optionExplanations": [
+      "更硬紗網不會把網邊對準導口",
+      "單獨改下側無法驗證上端位置",
+      "拉鍊是該導引配套，不能省掉",
+      "正確：確認上下兩個同時約束紗網的界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Andersen｜雙扇回收紗門滑件維護手冊 9210450（原廠 PDF）",
+        "url": "https://www.andersenwindows.com/-/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/technical-docs/service-guide/serviceguide-9210450.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3008",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3008,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "捲收與滑動紗門的導軌及機構查驗",
+    "question": "換修捲收紗門後，網子遭輕碰逸出軌槽但沒有明顯破洞。指定的 LuminAire 入口型產品對網突脫有既定說明。哪一個反應最合適？",
+    "options": [
+      "先查該型號原有受推可脫的安排及導回後能否復測，而非直接判定損壞",
+      "使用強膠把紗網永久黏在軌上",
+      "完全不查異常，因所有型號都能任意脫軌",
+      "只調門閂，無需檢查最上和最下紗邊"
+    ],
+    "answer": 0,
+    "solution": "這款入口紗門的網邊在受到側推時可與軌道分離，是產品設計的一部分。依原廠說明導回並確認能順暢往復，再查有無撕裂或持續脫槽；不能藉黏死去取消該型號既定機能。",
+    "explanation": "這款入口紗門的網邊在受到側推時可與軌道分離，是產品設計的一部分。依原廠說明導回並確認能順暢往復，再查有無撕裂或持續脫槽；不能藉黏死去取消該型號既定機能。",
+    "optionExplanations": [
+      "正確：先分辨正常脫開設計與實際損傷",
+      "永久黏住會妨礙展收",
+      "不同產品未必採同一防護機構",
+      "鎖閂檢查不能取代網邊和軌槽的配合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Andersen LuminAire｜入口回收紗網受推脫槽與檢查",
+        "url": "https://helpcenter.andersenwindows.com/stormdoor/s/article/Screen-Mesh-Out-of-Track-on-a-LuminAire-Retractable-Screen-for-Entry-Doors"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3009",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3009,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "捲收與滑動紗門的導軌及機構查驗",
+    "question": "Phantom 回收紗門導軌內有灰砂，維護部門想直接噴通用油性潤滑劑遮蓋乾澀，未先除塵。原廠維護工作是什麼？",
+    "options": [
+      "直接用通用油性的潤滑劑即可代替清軌",
+      "先以抹布或吸塵方式清理，再用原廠指定無油脂的滑劑",
+      "以粉末填滿軌道來防沾塵",
+      "只清潔網面，導軌灰砂不需處理"
+    ],
+    "answer": 1,
+    "solution": "原廠保養建議把軌道污物清掉，才能維持運轉，再使用與產品相容的無油脂滑劑。直接噴入未核准油品並沒有清除灰砂，且可能損害系統；日常維護不可只讓手感暫時變滑就結案。",
+    "explanation": "原廠保養建議把軌道污物清掉，才能維持運轉，再使用與產品相容的無油脂滑劑。直接噴入未核准油品並沒有清除灰砂，且可能損害系統；日常維護不可只讓手感暫時變滑就結案。",
+    "optionExplanations": [
+      "噴油不會把既有雜物清走且可能不相容",
+      "正確：分開處理污物和適用的潤滑",
+      "粉末反而改變軌道內的狀態",
+      "網面潔淨不能排除軌槽堵住"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Phantom Screens｜紗網、導軌及原廠維護指引",
+        "url": "https://www.phantomscreens.com/support/maintenance/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3010",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3010,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "捲收與滑動紗門的導軌及機構查驗",
+    "question": "有一款掛式滑動紗扇與另一款底部滾輪式紗扇，需分別修復上下跳動。承包商想以同一組「通用底輪」替換。何者最重要？",
+    "options": [
+      "只按紗框厚度選底輪",
+      "兩款都向側邊滑動，就必用同一套",
+      "先確認哪組由上導勾懸掛、哪組由滾輪支承，再依型號查備件",
+      "忽略原框配件，改用通常最厚的輪組"
+    ],
+    "answer": 2,
+    "solution": "Andersen 維修資料將某些紗扇的上掛式滑勾和採用滾輪的滑動組分開。裝通用底輪可能與掛式本來的負重路徑不符，故必須先識別型號與原機構，確認固定點、活動方向和輪件配套後再更換。",
+    "explanation": "Andersen 維修資料將某些紗扇的上掛式滑勾和採用滾輪的滑動組分開。裝通用底輪可能與掛式本來的負重路徑不符，故必須先識別型號與原機構，確認固定點、活動方向和輪件配套後再更換。",
+    "optionExplanations": [
+      "外框厚度不能決定哪端承重",
+      "滑動方向相同仍可用不同支承方式",
+      "正確：按真正支承及運動配件決定備件",
+      "輪件更厚並非相容或較安全的證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Andersen｜滑動紗扇滑輪及上掛構造查修",
+        "url": "https://helpcenter.andersenwindows.com/aw/articles/Knowledge/Adjust-or-Replace-Rollers-on-Andersen-Gliding-Patio-Door-Insect-Screens"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3011",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3011,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "捲收與滑動紗門的導軌及機構查驗",
+    "question": "某滑動紗窗握把安裝後高度對不上既有扣件。同系列紗扇的頂邊與底邊外觀相像，但底框明顯較厚。要先查哪個簡單原因，而不是重鑽扣位？",
+    "options": [
+      "加大握把就能解決配合位置",
+      "先挖長門框扣座的所有孔位",
+      "厚底框外觀較好就該放上面",
+      "依裝配資料核對頂底方向，有可能紗框裝反"
+    ],
+    "answer": 3,
+    "solution": "原廠對握把和扣座錯位的查修，包含識別紗扇是否上下倒裝。若正確底邊被裝到上面，扣位及支承就可能跟原設不同；在改鎖孔或搬移扣座前，先依型號核對框件的實際朝向。",
+    "explanation": "原廠對握把和扣座錯位的查修，包含識別紗扇是否上下倒裝。若正確底邊被裝到上面，扣位及支承就可能跟原設不同；在改鎖孔或搬移扣座前，先依型號核對框件的實際朝向。",
+    "optionExplanations": [
+      "手把大小不改變已裝倒的整框",
+      "先改孔容易把簡單復位變成永久改動",
+      "厚薄是識別材料，不是外觀選擇",
+      "正確：恢復原廠構造方向可排除誤裝"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Andersen｜滑動紗扇握把錯位、框件頂底識別",
+        "url": "https://helpcenter.andersenwindows.com/aw/articles/Knowledge/Misaligned-Gliding-Insect-Screen-Handle-on-Andersen-Patio-Door"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2376",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2376,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "錄音教室後牆既有大面硬板，使同方向測得強反射。若希望保留一定反射聲能但分散其方向，最適合檢討何種策略？",
+    "options": [
+      "以有不同反射路徑的聲擴散表面取代大面平板",
+      "只增加平板厚度，維持一樣的反射幾何",
+      "視為吸收最多的材料就一定最會分散反射",
+      "只提高喇叭功率"
+    ],
+    "answer": 0,
+    "solution": "擴散的目標是重分配仍被反射的聲能，使反射不集中在原本的鏡向。不同深度的反射井可藉由路徑差改變波的相位關係；此外還需查其目標頻帶、安裝朝向和使用距離。",
+    "explanation": "擴散的目標是重分配仍被反射的聲能，使反射不集中在原本的鏡向。不同深度的反射井可藉由路徑差改變波的相位關係；此外還需查其目標頻帶、安裝朝向和使用距離。",
+    "optionExplanations": [
+      "正確：利用相位與幾何重分配反射聲",
+      "只增板厚不一定改變分散方向",
+      "吸收和把反射聲分配至各角是不同性能",
+      "會改變聲源訊號而未處理後牆反射"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cox 與 Lam｜實用二次餘數擴散板性能試驗，Applied Acoustics",
+        "url": "https://www.sciencedirect.com/science/article/pii/0003682X94900744"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2377",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2377,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "理想聲井以垂直入射近似。一深井比相鄰井深 42.5 mm，聲速 340 m/s、頻率 1,000 Hz。只計去回路徑，多出的相位量值為何？",
+    "options": [
+      "45°",
+      "90°",
+      "180°",
+      "360°"
+    ],
+    "answer": 1,
+    "solution": "相位差根據的是總去回聲程，不是只算單程。深度差四點二五公分，往返多八點五公分；該頻率的波長是三十四公分，因此路徑多四分之一波長，相位量值九十度。",
+    "explanation": "相位差根據的是總去回聲程，不是只算單程。深度差四點二五公分，往返多八點五公分；該頻率的波長是三十四公分，因此路徑多四分之一波長，相位量值九十度。",
+    "optionExplanations": [
+      "只考慮單程會得到四十五度",
+      "正確：聲程八點五公分即四分之一波長",
+      "須多半波長才有此值",
+      "須多整整一波長才有此值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wu、Cox、Lam｜一維二次餘數井與反射相位模型（Salford 大學典藏）",
+        "url": "https://usir.salford.ac.uk/id/eprint/14652/1/From_a_profiled_diffuser_to_an_optimized_absorber.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2378",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2378,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "講義用 n² 除以 7 的餘數描述一個七井週期，從 n＝0 開始排列。第三口井（n＝2）的餘數階級為何？",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "7"
+    ],
+    "answer": 2,
+    "solution": "第三口從零起算是索引二，平方為四，未滿七，所以除以七商為零而餘四。題目問的是用以指定深度階級的餘數，不是索引、總井數，也不是已換算成長度的數字。",
+    "explanation": "第三口從零起算是索引二，平方為四，未滿七，所以除以七商為零而餘四。題目問的是用以指定深度階級的餘數，不是索引、總井數，也不是已換算成長度的數字。",
+    "optionExplanations": [
+      "一是某些其他索引的平方餘數",
+      "這是索引值，不是平方餘數",
+      "正確：四除以七後留下四",
+      "餘數必小於七，七不可能是此模數的餘數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wu、Cox、Lam｜一維二次餘數井與反射相位模型（Salford 大學典藏）",
+        "url": "https://usir.salford.ac.uk/id/eprint/14652/1/From_a_profiled_diffuser_to_an_optimized_absorber.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2379",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2379,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "某教具把第 n 井深度設定為 (n² mod 7) × 20 mm；比較索引 n＝3 和 n＝6。忽略端部修正，兩者井深差為何？",
+    "options": [
+      "0 mm",
+      "10 mm",
+      "15 mm",
+      "20 mm"
+    ],
+    "answer": 3,
+    "solution": "三平方為九，除七餘二，其井深四十毫米；六平方為三十六，除七餘一，其井深二十毫米。兩者差二十毫米。這一步只計算兩個井深，聲波反射的傳播路徑差還要按去回長度乘二。",
+    "explanation": "三平方為九，除七餘二，其井深四十毫米；六平方為三十六，除七餘一，其井深二十毫米。兩者差二十毫米。這一步只計算兩個井深，聲波反射的傳播路徑差還要按去回長度乘二。",
+    "optionExplanations": [
+      "兩井的餘數不是相同值",
+      "題設每一階深度間隔已是二十毫米",
+      "不能由索引間距直接解得井深",
+      "正確：兩井相差一個二十毫米的深度階級"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wu、Cox、Lam｜一維二次餘數井與反射相位模型（Salford 大學典藏）",
+        "url": "https://usir.salford.ac.uk/id/eprint/14652/1/From_a_profiled_diffuser_to_an_optimized_absorber.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2380",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2380,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "測試中，裝上二次餘數擴散板後，鏡向的單一麥克風聲級下降。工程師說「這代表一定吸收很多能量」。何者合理？",
+    "options": [
+      "再量其他反射角及總反射能量，不能由單角下降判定吸收",
+      "只要單角降低就能算出全部吸聲量",
+      "同處把麥克風移得更近便等於量到各反射方向",
+      "只要板件是硬質就保證完全沒有損失"
+    ],
+    "answer": 0,
+    "solution": "原鏡向下降可能是反射聲分布到其他方向，也可能伴隨部分能量損失。除比較方向分布，若要主張吸聲須另外追查相應頻帶的能量或吸聲資料。材質名稱或單一座位紀錄都不能單獨決定兩者。",
+    "explanation": "原鏡向下降可能是反射聲分布到其他方向，也可能伴隨部分能量損失。除比較方向分布，若要主張吸聲須另外追查相應頻帶的能量或吸聲資料。材質名稱或單一座位紀錄都不能單獨決定兩者。",
+    "optionExplanations": [
+      "正確：把反射方向和能量總額分開驗證",
+      "不知其他角度，就無從區分散射與吸收",
+      "位置變近不是完整的角度掃描",
+      "表面和井口也可造成實際損失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wu、Cox、Lam｜聲井的阻性覆面與吸收實驗（Salford 大學典藏）",
+        "url": "https://usir.salford.ac.uk/id/eprint/14652/1/From_a_profiled_diffuser_to_an_optimized_absorber.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2381",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2381,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "原試驗板的井槽沿垂直，井深沿水平方向依週期改變。為把主要幾何變化改到竪向，施工樣板最直接作何比較？",
+    "options": [
+      "只把垂直井槽塗成不同亮度",
+      "將板面在本身平面內轉 90°，重新比對水平及垂直分布",
+      "改用同尺寸平板當作同等擴散",
+      "只改麥克風前後距離，不動板件"
+    ],
+    "answer": 1,
+    "solution": "典型一維井板沿槽長近似相同、跨槽方向才有顯著的深度起伏。將板轉九十度，等於轉動深度變化軸；是否得到目標的角分布仍需在相同聲源、頻率及量測幾何下驗證。",
+    "explanation": "典型一維井板沿槽長近似相同、跨槽方向才有顯著的深度起伏。將板轉九十度，等於轉動深度變化軸；是否得到目標的角分布仍需在相同聲源、頻率及量測幾何下驗證。",
+    "optionExplanations": [
+      "塗色不轉變井深變化軸",
+      "正確：轉向後可量測兩個平面的變化",
+      "移除井槽將失去原幾何機制",
+      "不能代替板件方向的控制實驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wu、Cox、Lam｜一維二次餘數井與反射相位模型（Salford 大學典藏）",
+        "url": "https://usir.salford.ac.uk/id/eprint/14652/1/From_a_profiled_diffuser_to_an_optimized_absorber.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2382",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2382,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "兩次二次餘數擴散板的極座標反射試驗，甲用 500 Hz 正入射，乙用 1,000 Hz 斜入射。若要比較板件本身的方案差異，應怎麼補測？",
+    "options": [
+      "把兩張圖以最大值縮放後便不需任何控制",
+      "把兩個頻率加總為 1,500 Hz 作對照",
+      "在相同頻帶和入射角，固定量測配置重新比較",
+      "只選兩圖中鏡向最小的一次"
+    ],
+    "answer": 2,
+    "solution": "聲井的相對傳播相位隨波長而變，入射方向也會影響反射極座標圖。兩張圖若同時改了頻率和角度，結果無法單獨歸因板件。應固定這些條件，需求若包含多工況再逐一配對。",
+    "explanation": "聲井的相對傳播相位隨波長而變，入射方向也會影響反射極座標圖。兩張圖若同時改了頻率和角度，結果無法單獨歸因板件。應固定這些條件，需求若包含多工況再逐一配對。",
+    "optionExplanations": [
+      "無因次正規化不能消除頻率及入射差",
+      "把頻率相加不是維持同一工況",
+      "正確：隔離已知的入射條件變因",
+      "只挑特定結果會偏離實際設計目標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "D’Antonio 與 Cox｜聲擴散的預測、量測和描述，AES",
+        "url": "https://aes.org/publications/elibrary/elibrary-page/?id=12121"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2383",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2383,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "假想教學模型維持幾何相似，將聲井深度、寬度及板寬均放大 2 倍。若聲速相同，希望與原模型有相同的無因次幾何／波長比例，原對照頻率 1,600 Hz 應比較哪個頻率？",
+    "options": [
+      "400 Hz",
+      "1,600 Hz",
+      "3,200 Hz",
+      "800 Hz"
+    ],
+    "answer": 3,
+    "solution": "相似關係要求幾何尺度和波長的比值不變，幾何放大兩倍就要配兩倍波長。因聲速固定，頻率與波長成反比，故是八百赫茲；材料損耗和邊界效應並未因此必然相似。",
+    "explanation": "相似關係要求幾何尺度和波長的比值不變，幾何放大兩倍就要配兩倍波長。因聲速固定，頻率與波長成反比，故是八百赫茲；材料損耗和邊界效應並未因此必然相似。",
+    "optionExplanations": [
+      "波長將變四倍，幾何沒有變四倍",
+      "波長不變使比例不同",
+      "頻率翻倍會讓波長減半，方向相反",
+      "正確：頻率減半可維持題設的比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wu、Cox、Lam｜一維二次餘數井與反射相位模型（Salford 大學典藏）",
+        "url": "https://usir.salford.ac.uk/id/eprint/14652/1/From_a_profiled_diffuser_to_an_optimized_absorber.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2384",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2384,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "隔壁教室申訴可聽見說話聲，設計者建議只在本室貼上一面二次餘數擴散板。哪項初步判斷較合理？",
+    "options": [
+      "擴散板的室內反射效果不直接代表隔間的聲傳輸改善",
+      "把板槽朝聲源就保證達到牆面隔音等級",
+      "井數為素數即可阻斷側向傳聲",
+      "反射越均勻，門縫傳聲量必為零"
+    ],
+    "answer": 0,
+    "solution": "擴散板主要改變室內回傳到各方向的反射分布。隔壁能否聽見還與隔間、開口、門縫及繞過隔間的路徑有關。應用對應的聲隔音量測或現場診斷，不用擴散資料替代。",
+    "explanation": "擴散板主要改變室內回傳到各方向的反射分布。隔壁能否聽見還與隔間、開口、門縫及繞過隔間的路徑有關。應用對應的聲隔音量測或現場診斷，不用擴散資料替代。",
+    "optionExplanations": [
+      "正確：室內反射與跨空間傳聲是不同問題",
+      "方向不能保證隔間隔音",
+      "數列規則不會封閉實際漏音路徑",
+      "門縫仍可能傳音"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "D’Antonio 與 Cox｜聲擴散的預測、量測和描述，AES",
+        "url": "https://aes.org/publications/elibrary/elibrary-page/?id=12121"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2385",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2385,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "同一聲井樣板放在小會議室：坐於擴散件正前方很近的使用者仍感到某些頻帶不平均，遠端量測的角分布卻較平順。較正確的查驗方式？",
+    "options": [
+      "以遠端報告直接保證所有近座聽感",
+      "增加預期近座距離上的實測並和遠場資料分列",
+      "推定被反射的能量都是背景噪音",
+      "把近座從圖面移除後不再查"
+    ],
+    "answer": 1,
+    "solution": "量測距離改變各個井口的到達時間與相對幅度，遠場角域結果未必重現近距離聽者所受的局部組合。若實際座位靠牆，應在近座區保留與使用情境相符的測點，而不是只引用遠場標示。",
+    "explanation": "量測距離改變各個井口的到達時間與相對幅度，遠場角域結果未必重現近距離聽者所受的局部組合。若實際座位靠牆，應在近座區保留與使用情境相符的測點，而不是只引用遠場標示。",
+    "optionExplanations": [
+      "量測條件不涵蓋全部範圍",
+      "正確：將兩種可比的幾何條件分別記錄",
+      "反射由受測聲源產生，不可統當背景",
+      "改圖未說明實際使用座位或聲場"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "D’Antonio 與 Cox｜聲擴散的預測、量測和描述，AES",
+        "url": "https://aes.org/publications/elibrary/elibrary-page/?id=12121"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2386",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2386,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "研讀原始資料時發現，有外觀類似的井板加了一層經設計的阻性覆面，量到吸聲提高。另案未裝覆面。能把吸聲數據直接移用嗎？",
+    "options": [
+      "可以，表面只要有相同溝槽個數便可",
+      "可以，任何薄覆層都不會改變聲學",
+      "不宜，阻性覆面會改變井口聲學條件，試驗配置不同",
+      "不宜，因任何聲井裝覆面後一定沒有反射"
+    ],
+    "answer": 2,
+    "solution": "井口阻性材料可改變聲波通過及耗散的條件；原始研究正是針對這類變化做設計和量測。來源數值僅對所測構造成立，未覆面的另一塊板不可只憑外形相似就沿用。",
+    "explanation": "井口阻性材料可改變聲波通過及耗散的條件；原始研究正是針對這類變化做設計和量測。來源數值僅對所測構造成立，未覆面的另一塊板不可只憑外形相似就沿用。",
+    "optionExplanations": [
+      "溝槽個數不是吸音機制的全部",
+      "薄層也能帶來有效阻抗和耗散變化",
+      "正確：試驗邊界及材料必須對得上",
+      "仍可能有反射，不能絕對化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wu、Cox、Lam｜聲井的阻性覆面與吸收實驗（Salford 大學典藏）",
+        "url": "https://usir.salford.ac.uk/id/eprint/14652/1/From_a_profiled_diffuser_to_an_optimized_absorber.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2387",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2387,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "比較一塊週期性井板的一組樣件：甲由同一深度週期無錯位地重複，乙由相同數量的板件依另一排列整合，但兩者總面積一樣。哪種方式最能查是否產生不希望的強方向？",
+    "options": [
+      "以相同角度和頻帶量測整體板陣列的極圖，不只看單塊資料",
+      "稱板陣列總重相同即可",
+      "用單塊材料吸聲值換算兩者方向性",
+      "只量板陣列邊緣的顏色差"
+    ],
+    "answer": 0,
+    "solution": "板件陣列間相位關係會受排列與週期影響，可能在某些方向形成集中反射。重複鋪設不等於把單一板的數據平均延伸，需要在一致的入射條件下比對整面組成及角度分布。",
+    "explanation": "板件陣列間相位關係會受排列與週期影響，可能在某些方向形成集中反射。重複鋪設不等於把單一板的數據平均延伸，需要在一致的入射條件下比對整面組成及角度分布。",
+    "optionExplanations": [
+      "正確：整體組合才會呈現陣列間干涉",
+      "重量不能說明方向性",
+      "吸聲量不能推知陣列各角聲能",
+      "顏色與相位排列無關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wu、Cox、Lam｜一維二次餘數井與反射相位模型（Salford 大學典藏）",
+        "url": "https://usir.salford.ac.uk/id/eprint/14652/1/From_a_profiled_diffuser_to_an_optimized_absorber.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2388",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2388,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "理想去回模型中，一聲井相對基準深 0.17 m，聲速 340 m/s。在哪個頻率時，這段額外聲程恰等於一個完整波長？",
+    "options": [
+      "250 Hz",
+      "500 Hz",
+      "2,000 Hz",
+      "1,000 Hz"
+    ],
+    "answer": 3,
+    "solution": "井底反射之後原路回到開口平面，增加的聲程是兩倍深度零點三四公尺。要它恰為波長，就以三百四十除以零點三四，得一千赫茲。此時相位差一周，在理想單頻模型視為同相。",
+    "explanation": "井底反射之後原路回到開口平面，增加的聲程是兩倍深度零點三四公尺。要它恰為波長，就以三百四十除以零點三四，得一千赫茲。此時相位差一周，在理想單頻模型視為同相。",
+    "optionExplanations": [
+      "波長一點三六公尺，過長",
+      "波長零點六八公尺，是額外聲程的兩倍",
+      "波長零點一七公尺，額外聲程其實有兩周",
+      "正確：滿足往返路徑正好等於一波長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wu、Cox、Lam｜一維二次餘數井與反射相位模型（Salford 大學典藏）",
+        "url": "https://usir.salford.ac.uk/id/eprint/14652/1/From_a_profiled_diffuser_to_an_optimized_absorber.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2389",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2389,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "某教具的多個反射井原按不同深度設定。工場交來的井深都相同且其餘公差不變。若只看依井深造成的相位差，結果如何？",
+    "options": [
+      "反射相對相位差仍會因不同編號而自動成立",
+      "原本依井深差得到的去回相位差消失",
+      "等深意味所有入射聲能完全吸收",
+      "井深相同保證沒有鏡向成分"
+    ],
+    "answer": 1,
+    "solution": "幾何不同深度會造成相對不同的傳播時間。各井深完全一樣時，這一項相對路徑差在簡化模型中不再存在；邊緣、井寬和安裝條件造成的其他聲學現象仍不能憑此排除。",
+    "explanation": "幾何不同深度會造成相對不同的傳播時間。各井深完全一樣時，這一項相對路徑差在簡化模型中不再存在；邊緣、井寬和安裝條件造成的其他聲學現象仍不能憑此排除。",
+    "optionExplanations": [
+      "編號不是實際聲程",
+      "正確：在此模型等深等於這一項去回路徑差為零",
+      "不等於耗散全部入射能量",
+      "失去原設的深度變化，仍可能有鏡向反射"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wu、Cox、Lam｜一維二次餘數井與反射相位模型（Salford 大學典藏）",
+        "url": "https://usir.salford.ac.uk/id/eprint/14652/1/From_a_profiled_diffuser_to_an_optimized_absorber.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2390",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2390,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "同一塊擴散板的比較報告同時列鏡向峰值與偏離鏡向的量測狀況。若想找出改善均勻度而非只降低某峰，哪項呈現最適合？",
+    "options": [
+      "只放一張成品立面照片",
+      "僅列最低的一個聲壓值",
+      "同頻帶、同入射條件下，並列各接收角的相對聲級或能量分布",
+      "以樣品標示厚度直接替代全部反射資料"
+    ],
+    "answer": 2,
+    "solution": "方向均勻度取決於反射量如何散到不同接收角，不是只看某一個高峰或低點。維持一致參考及量測程序後，把多角分布展示出來才可判斷改善是廣泛發生還是只在一個方向。",
+    "explanation": "方向均勻度取決於反射量如何散到不同接收角，不是只看某一個高峰或低點。維持一致參考及量測程序後，把多角分布展示出來才可判斷改善是廣泛發生還是只在一個方向。",
+    "optionExplanations": [
+      "照片不能顯示波的方向分布",
+      "單一最低點無法判斷方向差值",
+      "正確：保留多角度資料且比較條件一致",
+      "厚度不能取代實測極圖"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "D’Antonio 與 Cox｜聲擴散的預測、量測和描述，AES",
+        "url": "https://aes.org/publications/elibrary/elibrary-page/?id=12121"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2391",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2391,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "擴散板木樣做完後，設計師想把原本有淨空的開口面以連續厚護板封住；護板沒有孔洞、不讓聲波進井。若仍稱原井板效果不變，問題何在？",
+    "options": [
+      "封住井口會改變聲波是否能沿原井路徑往返，不能沿用原樣量測",
+      "護板只要和原樣同色就代表聲程不變",
+      "井板的作用取決於總數，不在乎開口",
+      "連續護板會自動將各井的深度加倍"
+    ],
+    "answer": 0,
+    "solution": "聲井的相位控制假設聲波可進入井口並於不同深度處反射。連續不透聲的前護板改成另一個前表面，原本的井內路徑可能沒有被激發，應根據新的構造查驗而非僅看安裝前報告。",
+    "explanation": "聲井的相位控制假設聲波可進入井口並於不同深度處反射。連續不透聲的前護板改成另一個前表面，原本的井內路徑可能沒有被激發，應根據新的構造查驗而非僅看安裝前報告。",
+    "optionExplanations": [
+      "正確：點出被改動的井口與反射路徑",
+      "顏色不代表聲波通透",
+      "井口連通是實現原聲程差的條件",
+      "護板不會機械式倍增各井深度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wu、Cox、Lam｜一維二次餘數井與反射相位模型（Salford 大學典藏）",
+        "url": "https://usir.salford.ac.uk/id/eprint/14652/1/From_a_profiled_diffuser_to_an_optimized_absorber.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2392",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2392,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "設計辦公區的臨時試驗，某兩位置量到 4 ms 與 7 ms 的反射峰到達時間，題設同一聲源且扣除共同直達時間，聲速 340 m/s。兩峰所對應聲路的長度差為何？",
+    "options": [
+      "0.51 m",
+      "0.75 m",
+      "2.38 m",
+      "1.02 m"
+    ],
+    "answer": 3,
+    "solution": "到達時間相差三毫秒，乘聲速得到一點零二公尺。這是兩個已量測的整條聲路徑差，不是聲井的單程深度差；若要推回某個構件尺寸，還需要知道反射幾何及同一峰的來源。",
+    "explanation": "到達時間相差三毫秒，乘聲速得到一點零二公尺。這是兩個已量測的整條聲路徑差，不是聲井的單程深度差；若要推回某個構件尺寸，還需要知道反射幾何及同一峰的來源。",
+    "optionExplanations": [
+      "將長度再除二並不符合只問聲路長差",
+      "不能由題設時間差乘聲速得出",
+      "只用較晚時間，未相減",
+      "正確：先求延遲差，再以聲速轉換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "D’Antonio 與 Cox｜聲擴散的預測、量測和描述，AES",
+        "url": "https://aes.org/publications/elibrary/elibrary-page/?id=12121"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2393",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2393,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "報告以一個設計頻帶比對時，曲面反射板在正入射的分布與二次餘數板相近；換成斜入射時兩者表現差開。對案場規格最合理的用法？",
+    "options": [
+      "只依正入射認定兩種板在全案完全可互換",
+      "用案場主要來源方向及頻帶檢核，不把單一工況等效外推",
+      "只依斜入射就能免評估全部座位與頻帶",
+      "把差異一律歸因為設備故障"
+    ],
+    "answer": 1,
+    "solution": "平板、曲面與聲井設計對同一入射角的反射分布可能接近，但改變入射方向或頻率就可能不再相同。應把實際聲源到板面的條件納入規格，並依有代表性的多工況測試做材料比較。",
+    "explanation": "平板、曲面與聲井設計對同一入射角的反射分布可能接近，但改變入射方向或頻率就可能不再相同。應把實際聲源到板面的條件納入規格，並依有代表性的多工況測試做材料比較。",
+    "optionExplanations": [
+      "正入射只有一個受測條件",
+      "正確：規格匹配使用時的方向和頻帶才有意義",
+      "一個斜角也不足代表全案",
+      "是可能的幾何與頻率效應，不必先推測故障"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cox 與 Lam｜實用二次餘數擴散板性能試驗，Applied Acoustics",
+        "url": "https://www.sciencedirect.com/science/article/pii/0003682X94900744"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2394",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2394,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "教具聲井的多個深度都比當前波長小很多，並且井寬也小。對原本以井深改變相位的設計，低頻端最可能出現什麼現象？",
+    "options": [
+      "相鄰井的相位差隨波長變長而變大",
+      "每一井必須產生同角度的強共振",
+      "井深造成的相對相位變化降低，不能直接保證同樣擴散",
+      "因為波長大所以吸收率一定接近一"
+    ],
+    "answer": 2,
+    "solution": "同樣的聲程差相對於更長的波長占比更小，對應的相對相位變化也縮小。實際低頻反射還受整板大小和安裝狀態影響，因此不能只靠面板在較高頻帶的量測宣稱低頻同樣有效。",
+    "explanation": "同樣的聲程差相對於更長的波長占比更小，對應的相對相位變化也縮小。實際低頻反射還受整板大小和安裝狀態影響，因此不能只靠面板在較高頻帶的量測宣稱低頻同樣有效。",
+    "optionExplanations": [
+      "在同一聲程差時關係正好相反",
+      "不能從兩個尺度很小推定必有強共振",
+      "正確：相位差是路徑差對波長的比例",
+      "長波長不代表幾何構造必能吸收"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wu、Cox、Lam｜一維二次餘數井與反射相位模型（Salford 大學典藏）",
+        "url": "https://usir.salford.ac.uk/id/eprint/14652/1/From_a_profiled_diffuser_to_an_optimized_absorber.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2395",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2395,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲井擴散與反射方向",
+    "question": "驗證新擴散板時，對照組以面積、厚度接近的平板放入同一安裝位置。加入對照最直接的用途是什麼？",
+    "options": [
+      "用與既有單一來源、邊界相同的平面反射基準，比對新增幾何造成的變化",
+      "把兩次測到的反射值一律相加當成試件吸聲率",
+      "讓兩套量測使用不同聲源以便對照",
+      "用平板的資料直接宣稱聲井尺寸已合格"
+    ],
+    "answer": 0,
+    "solution": "在相同的聲源、測距、邊界及裝配位置使用平板，有助辨別原來的鏡向與有限板面邊緣反應。之後才可比較井板帶來的方向變化；若改變聲源及方法，就失去控制對照的意義。",
+    "explanation": "在相同的聲源、測距、邊界及裝配位置使用平板，有助辨別原來的鏡向與有限板面邊緣反應。之後才可比較井板帶來的方向變化；若改變聲源及方法，就失去控制對照的意義。",
+    "optionExplanations": [
+      "正確：用平面基準隔離新增井板的效果",
+      "反射讀數不經分析不能相加當吸聲率",
+      "更換聲源會引入另一個變因",
+      "平板不能驗收井板的具體施工尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "D’Antonio 與 Cox｜聲擴散的預測、量測和描述，AES",
+        "url": "https://aes.org/publications/elibrary/elibrary-page/?id=12121"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2902",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2902,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "臺中市公有市場樓上有附建空間，經撥用作為里活動中心。就第2點，是否因與公有市場共棟而不適用？",
+    "options": [
+      "適用，公有市場附建撥用者明列",
+      "不適用，只限獨棟里活動中心",
+      "不適用，只有私人捐贈場所適用",
+      "適用，但只能供市場攤商使用"
+    ],
+    "answer": 0,
+    "solution": "第2點列舉各里活動中心的來源，其一是公有市場附建撥用的活動中心。是否獨幢並非此款要件；當公共市場內有已撥用的里活動空間時，不能只因共棟就把這套管理要點排除。",
+    "explanation": "第2點列舉各里活動中心的來源，其一是公有市場附建撥用的活動中心。是否獨幢並非此款要件；當公共市場內有已撥用的里活動空間時，不能只因共棟就把這套管理要點排除。",
+    "optionExplanations": [
+      "正確：設置來源完全符合列舉項目",
+      "條文未設獨棟限制",
+      "私人捐贈不是唯一方式",
+      "本條專處理中心來源，非限定攤商"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第2點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2903",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2903,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "某活動空間由私人基金會設置並自行管理，未撥用且沒有市府核定交由市府或區公所管理。單看第2點，名稱有「里活動中心」是否足以納入本要點？",
+    "options": [
+      "不足，因全部中心均須由公有市場附建",
+      "不足，應查是否有列舉設置來源或核定及管理關係",
+      "足夠，名稱包含四字即適用",
+      "足夠，所有私人建物一律適用"
+    ],
+    "answer": 1,
+    "solution": "第2點不是看機構的招牌文字，而是列舉公有市場附建撥用、市府或區公所預算興建，以及其他經市府核定並由市府或區公所管理等情況。題設未具相應設置或管理來源，不能只憑自稱適用。",
+    "explanation": "第2點不是看機構的招牌文字，而是列舉公有市場附建撥用、市府或區公所預算興建，以及其他經市府核定並由市府或區公所管理等情況。題設未具相應設置或管理來源，不能只憑自稱適用。",
+    "optionExplanations": [
+      "公有市場只是三種來源之一",
+      "正確：應核對列舉事實而非名稱",
+      "名稱不能補正管理關係",
+      "並非所有私人建物皆適用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第2點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2904",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2904,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "臺中市某里活動中心需編明年度水電及維護費。依第3點，通常由誰依實際需要編列？",
+    "options": [
+      "所有借用人臨時聯合編列",
+      "場地設備的原廠",
+      "轄區區公所",
+      "里內每戶自行固定平均分攤"
+    ],
+    "answer": 2,
+    "solution": "第3點以轄區區公所作為管理機關，管理維護費含水電費，由該區公所依實際需要納入年度預算支應。後續可能依規收租或委託代管，但不會把法定編列預算責任推給住戶或設備廠商。",
+    "explanation": "第3點以轄區區公所作為管理機關，管理維護費含水電費，由該區公所依實際需要納入年度預算支應。後續可能依規收租或委託代管，但不會把法定編列預算責任推給住戶或設備廠商。",
+    "optionExplanations": [
+      "借用人不是公部門預算編列者",
+      "設備廠商不掌管理預算",
+      "正確：正確辨認年度預算編列者",
+      "無按戶平均出資的本點規則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第3點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2905",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2905,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "臺中市區公所擬視實際需要，將自己轄管的里活動中心交當地里辦公處日常代管。第3點可否採用？",
+    "options": [
+      "不可由任何里辦公處代管",
+      "一律必須委託私人公司",
+      "里辦公處受託後即成建物所有權人",
+      "得委託當地里辦公處代為管理"
+    ],
+    "answer": 3,
+    "solution": "第3點的通常管理人是轄區區公所，但可以視實際需要委託當地里辦公處代管。代管是行政上的分工，不會因而發生所有權移轉，也不是每個中心均須變更為委託外部公司。",
+    "explanation": "第3點的通常管理人是轄區區公所，但可以視實際需要委託當地里辦公處代管。代管是行政上的分工，不會因而發生所有權移轉，也不是每個中心均須變更為委託外部公司。",
+    "optionExplanations": [
+      "條文明文允許代管",
+      "未設必委託私人的規則",
+      "代管不能作為權屬移轉原因",
+      "正確：符合有需要時的委託對象"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第3點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2906",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2906,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "臺中市區公所整理里活動中心的圖書、投影設備、活動桌椅。依第3點何者屬應辦財物管理？",
+    "options": [
+      "由區公所登記並列冊管理",
+      "由最後借用人把設備列為私人資產",
+      "只記設備總額不用登記任何標的",
+      "既可代管，區公所不得列冊"
+    ],
+    "answer": 0,
+    "solution": "第3點第2款將各項財物、圖書及器材設備交區公所登記並列冊管理。這個要求不取決是否定期對外借用，也不能將借用者視為財物所有人，單以總額紀錄不能代替應做的列冊。",
+    "explanation": "第3點第2款將各項財物、圖書及器材設備交區公所登記並列冊管理。這個要求不取決是否定期對外借用，也不能將借用者視為財物所有人，單以總額紀錄不能代替應做的列冊。",
+    "optionExplanations": [
+      "正確：對應財物類型與列冊義務",
+      "借用不是取得財產",
+      "總額不能代替財物逐項管理",
+      "委託代管不消滅條文明列義務"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第3點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2907",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2907,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "里活動中心入口施工完成，臺中市區公所想把使用須知只放在機關網站。依第3點還需如何處置？",
+    "options": [
+      "只張貼在區公所辦公室，中心不用掛",
+      "由區公所訂定且懸掛在中心內明顯處",
+      "僅有網站即可",
+      "叫申請人當場背誦，中心不需展示"
+    ],
+    "answer": 1,
+    "solution": "第3點第3款要求區公所訂定里活動中心的使用須知，並懸掛在里活動中心內明顯處。現場可看見規則和線上查閱是不同做法，僅在網站或另一棟辦公處展示不能代替規定位置。",
+    "explanation": "第3點第3款要求區公所訂定里活動中心的使用須知，並懸掛在里活動中心內明顯處。現場可看見規則和線上查閱是不同做法，僅在網站或另一棟辦公處展示不能代替規定位置。",
+    "optionExplanations": [
+      "展示場所以中心內為準",
+      "正確：制定及現場展示均符合",
+      "只有網站缺少現場懸掛",
+      "條文並非口頭轉述即可"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第3點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2908",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2908,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "臺中市某團體獲准在里活動中心週末辦居民講座，後擬另長租一間作成員固定住宿。依第4點何者正確？",
+    "options": [
+      "如由團體辦理，住宿不在禁止範圍",
+      "繳保證金就能申請長期居住",
+      "講座申請和居住用途應分開，中心不得供作居住",
+      "只要原講座已核准，住宿也自動核准"
+    ],
+    "answer": 2,
+    "solution": "第4點允許機關團體或個人依程序申請使用，也列有臨時避難收容及里辦公處活動功能，但直接禁止供作居住或營業。題設固定生活住宿不是臨時避難功能，也不能依原講座許可擴張。",
+    "explanation": "第4點允許機關團體或個人依程序申請使用，也列有臨時避難收容及里辦公處活動功能，但直接禁止供作居住或營業。題設固定生活住宿不是臨時避難功能，也不能依原講座許可擴張。",
+    "optionExplanations": [
+      "禁止並不按團體身分豁免",
+      "繳費不是放寬居住禁用的方式",
+      "正確：固定居住是本點禁止事項",
+      "活動許可不會變更用途界線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第4點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2909",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2909,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "臺中市某私人團體要在里活動中心辦合規活動，正準備一般借用書件，未申請任何減免。依第5點第一款，與個人申請的證明形式有何差別？",
+    "options": [
+      "團體與個人都只能用建物權狀申請",
+      "團體免公函也免繳任何費用",
+      "個人需公函而團體只出示申請人身分證",
+      "團體應備公函，個人申請持身分證，通常均須繳費及保證金"
+    ],
+    "answer": 3,
+    "solution": "第5點普通使用流程須向區公所提交申請書；第一款區分機關團體備公函與個人持身分證，並要求繳租用費和保證金。公益活動等減免另有要件，不能提前用在本題一般情況。",
+    "explanation": "第5點普通使用流程須向區公所提交申請書；第一款區分機關團體備公函與個人持身分證，並要求繳租用費和保證金。公益活動等減免另有要件，不能提前用在本題一般情況。",
+    "optionExplanations": [
+      "建物權狀不是本流程兩類文件",
+      "團體並不當然免附件或繳費",
+      "把團體與個人文件對調",
+      "正確：主體文件與一般費用義務都對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第5點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2910",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2910,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "臺中市立案民間社團擬辦不營利的藝文公益活動，區公所已同意其減免申請。依第5點，哪一款項仍應繳付？",
+    "options": [
+      "仍繳保證金，可免租用費",
+      "租用費仍必繳，免保證金",
+      "兩項都自動免除",
+      "免繳保證金，另應固定繳雙倍租用費"
+    ],
+    "answer": 0,
+    "solution": "第5點第1項第2款對民間社團辦理公益慈善、社會教育或藝文且不營利的活動，經區公所同意可免的是租用費，保證金仍保留。判斷費用時兩項分開，不是租金已免就無須保障場地復原。",
+    "explanation": "第5點第1項第2款對民間社團辦理公益慈善、社會教育或藝文且不營利的活動，經區公所同意可免的是租用費，保證金仍保留。判斷費用時兩項分開，不是租金已免就無須保障場地復原。",
+    "optionExplanations": [
+      "正確：租用費與保證金分別處理",
+      "顛倒可免與仍應繳項目",
+      "沒有一併免除保證金",
+      "未設雙倍租費"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第5點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2911",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2911,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "臺中市一般民間社團依公益藝文免租流程已附計畫及立案證書，經區公所初審同意。仍要交哪一文件及款項才能進入使用？",
+    "options": [
+      "只追加一份活動海報且不繳款",
+      "場地復原切結書及保證金",
+      "場地所有權狀及地價稅",
+      "竣工照片及工程尾款"
+    ],
+    "answer": 1,
+    "solution": "第5點第二項對民間社團走第二款免租流程，先核活動計畫及立案證書；初審同意後，申請人須另附場地復原切結書並繳保證金。展演海報可說明內容，但不符合這兩個維護場地的要件。",
+    "explanation": "第5點第二項對民間社團走第二款免租流程，先核活動計畫及立案證書；初審同意後，申請人須另附場地復原切結書並繳保證金。展演海報可說明內容，但不符合這兩個維護場地的要件。",
+    "optionExplanations": [
+      "宣傳資料不能取代切結與保證金",
+      "正確：符合初審同意後兩項要求",
+      "不是土地交易或稅務程序",
+      "並非工程結算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第5點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2912",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2912,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "社區發展協會申請里活動中心作短期、非營利社區住民活動，另有本府所屬機關申請同處辦公務集會。只看第5點，兩者費用規則有何差異？",
+    "options": [
+      "協會連租金都不得申請免；公務集會只免租",
+      "協會免保證金但仍繳租；公務集會兩項均須繳",
+      "協會得申請免租但仍繳保證金；本府所屬機關因公務集會兩項皆免",
+      "兩者兩項皆免"
+    ],
+    "answer": 2,
+    "solution": "第5點第三款對社區發展協會辦社區民眾活動，不屬長駐性或營利情形時可申請免租，保證金仍繳；第四款對本府及所屬機關的公務活動則直接免租用費及保證金。兩種身分不能互套。",
+    "explanation": "第5點第三款對社區發展協會辦社區民眾活動，不屬長駐性或營利情形時可申請免租，保證金仍繳；第四款對本府及所屬機關的公務活動則直接免租用費及保證金。兩種身分不能互套。",
+    "optionExplanations": [
+      "兩方的免項均說反或漏列",
+      "將協會和公務案免項對調",
+      "正確：正確分開兩個款次的組合",
+      "漏了協會仍繳保證金"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第5點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2913",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2913,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "臺中市一個長駐性的公益慈善團體辦非營利事業並借用里活動中心，依第5點第五款租用費能否酌減？",
+    "options": [
+      "一律全免所有款項",
+      "一律不可酌減",
+      "應由團體自行決定繳零元",
+      "區公所得依實際狀況酌減"
+    ],
+    "answer": 3,
+    "solution": "第5點第五款給長駐性公益慈善團體辦理非營利事業時的租用費酌減途徑，依實況由區公所判斷。它不是當然免除所有費用，與一般里民日常非營利活動的可申請雙免規則不同。",
+    "explanation": "第5點第五款給長駐性公益慈善團體辦理非營利事業時的租用費酌減途徑，依實況由區公所判斷。它不是當然免除所有費用，與一般里民日常非營利活動的可申請雙免規則不同。",
+    "optionExplanations": [
+      "酌減不等於全免",
+      "忽略此類長駐公益活動明文",
+      "減免不是申請人自行核定",
+      "正確：符合有裁量及實際需要的要件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第5點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2914",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2914,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "臺中市里民借里活動中心舉辦一次非營利的日常體育團康。依第5點第六款，何種減免可以提出？",
+    "options": [
+      "得申請免租用費及保證金",
+      "得免租金，但保證金必繳",
+      "僅得免保證金，租金必繳",
+      "只有市府正式公務能夠免兩項"
+    ],
+    "answer": 0,
+    "solution": "第5點第六款明定里民日常團康、體育或閱覽且沒有營利行為，可申請免繳租費與保證金。此與民間社團公益活動的通常僅免租不同，要由題設主體及日常活動性質辨別。",
+    "explanation": "第5點第六款明定里民日常團康、體育或閱覽且沒有營利行為，可申請免繳租費與保證金。此與民間社團公益活動的通常僅免租不同，要由題設主體及日常活動性質辨別。",
+    "optionExplanations": [
+      "正確：兩項均可申請免除",
+      "把其他類公益活動規則混用",
+      "未准僅減保證金作唯一選項",
+      "條文另准里民日常活動提出"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第5點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2915",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2915,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "某團體經區公所同意長期使用里活動中心。後來其他臨時租借已經區公所審核並通知，團體主張長租不能被暫停。何者正確？",
+    "options": [
+      "每次由臨借者自行與長租者爭取，無須區公所審核",
+      "長期同意後須簽使用契約，遇經審核通知的臨時租借應無條件暫停該次使用",
+      "長期許可使團體能拒絕所有臨時租借",
+      "不需簽使用契約，只要事前約定日期"
+    ],
+    "answer": 1,
+    "solution": "第5點末項要求長期使用同意後與區公所簽定契約，並為兼顧使用公平，特殊情形或其他臨時租借經區公所審核通知後須無條件同意暫停。長期使用並不是對公共場地的完全排他權。",
+    "explanation": "第5點末項要求長期使用同意後與區公所簽定契約，並為兼顧使用公平，特殊情形或其他臨時租借經區公所審核通知後須無條件同意暫停。長期使用並不是對公共場地的完全排他權。",
+    "optionExplanations": [
+      "區公所審核通知是程序要件",
+      "正確：同時包括契約及經審核暫停",
+      "把優先性誤解成絕對排他",
+      "忽略法定契約步驟"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第5點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2916",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2916,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "已同意使用的里活動中心活動影響鄰居安寧，區公所勸導後仍無改善。依第6點，應有何管理結果？",
+    "options": [
+      "只能等下次申請，不得停止本次",
+      "若未破壞場地，毋須處理",
+      "已同意者應停止使用",
+      "只能重新公告租費"
+    ],
+    "answer": 2,
+    "solution": "第6點將妨害周邊安寧且經勸導仍不改善列為單獨事由。尚未同意的案不予租用；題目是已同意，因此應停止使用。這項行為不以另有場地破壞或收取高低費用為要件。",
+    "explanation": "第6點將妨害周邊安寧且經勸導仍不改善列為單獨事由。尚未同意的案不予租用；題目是已同意，因此應停止使用。這項行為不以另有場地破壞或收取高低費用為要件。",
+    "optionExplanations": [
+      "條文直接涵蓋已同意本次",
+      "破壞場地另是一項事由",
+      "正確：是已同意後的不改善情形",
+      "調整租費不代替處理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第6點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2917",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2917,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "臺中市甲團體已獲准借里活動中心辦講座，活動仍與原登記相同，但甲把場地使用權轉讓乙自行辦理。依第6點何者正確？",
+    "options": [
+      "只要講題不變即可轉讓",
+      "只要乙免營利，一律可轉讓",
+      "只有違規造成場地破壞才可能停止",
+      "轉讓他人使用本身即為已同意案件應停止使用的事由"
+    ],
+    "answer": 3,
+    "solution": "第6點第5款把活動項目與申請內容不符及將場地轉讓他人使用列為並列事由。即使講座內容沒改，甲將場所交乙自行使用仍符合所列情形，不能以本身不營利或設備完好阻卻。",
+    "explanation": "第6點第5款把活動項目與申請內容不符及將場地轉讓他人使用列為並列事由。即使講座內容沒改，甲將場所交乙自行使用仍符合所列情形，不能以本身不營利或設備完好阻卻。",
+    "optionExplanations": [
+      "內容不變不消除轉讓問題",
+      "不營利非本款轉讓例外",
+      "場地破壞是另一款而非必要條件",
+      "正確：條款分別規範內容不符與轉讓使用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第6點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2918",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2918,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "臺中市一名個人借用里活動中心，六個月前曾借用且違反管理規定，已登記有案。此次書件齊全、活動本身也沒其他問題。依第6點如何審？",
+    "options": [
+      "原違規登記未滿一年，仍不予租用",
+      "活動內容正常就必須准用",
+      "只有當天發生的違規才影響租借",
+      "區公所可收雙倍保證金直接取代不予租用"
+    ],
+    "answer": 0,
+    "solution": "第6點第7款著眼於過去借用違反管理規定並登記有案且未滿一年的情況，不以新案件活動本身也違規為必要。六個月仍未滿一年，按題設不得以提高保證金代替不予租用的結果。",
+    "explanation": "第6點第7款著眼於過去借用違反管理規定並登記有案且未滿一年的情況，不以新案件活動本身也違規為必要。六個月仍未滿一年，按題設不得以提高保證金代替不予租用的結果。",
+    "optionExplanations": [
+      "正確：本案符合過去違規登記和未滿一年",
+      "本次合法不抹去短期不予租用事由",
+      "不是限當日才算",
+      "保證金加倍不能替代規定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第6點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2919",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2919,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "借用里活動中心舉行攝影分享，為調整背景擬暫時拆下固定展示架並移出。雖可在活動後復原，依第7點事前仍須何者？",
+    "options": [
+      "固定設備不是規範對象，只管桌椅",
+      "取得管理單位同意方可拆移",
+      "有能力復原即可自行拆移",
+      "只告知同場觀眾即可"
+    ],
+    "answer": 1,
+    "solution": "第7點禁止擅自拆卸、搬動或攜出活動中心的固定設備，除非管理單位同意。活動結束後恢復原狀是另有的使用完畢義務；預計事後復原不能反推事前可未經同意拆移。",
+    "explanation": "第7點禁止擅自拆卸、搬動或攜出活動中心的固定設備，除非管理單位同意。活動結束後恢復原狀是另有的使用完畢義務；預計事後復原不能反推事前可未經同意拆移。",
+    "optionExplanations": [
+      "條文專門列固定設備",
+      "正確：固定裝置拆移必須先同意",
+      "承諾復原不替代同意",
+      "觀眾沒有管理單位的權限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第7點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2920",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2920,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "某里活動中心的使用活動已核准，活動主辦人認為核准即表示使用時段的秩序、安全與意外事件全部由區公所承擔。依第8點何者正確？",
+    "options": [
+      "僅參加者負責，申請人不負責",
+      "只要事件不涉及設施毀損便不用處理",
+      "申請使用的單位或個人須自行負責妥善處理該時段事項",
+      "核准使主辦人免除全部責任"
+    ],
+    "answer": 2,
+    "solution": "第8點把使用期間的公共秩序、安全維護與意外事件交由申請使用的單位或個人自行妥善處理。場地管理和活動現場管理不能混同；區公所同意讓活動舉行，不表示申請人不再有義務。",
+    "explanation": "第8點把使用期間的公共秩序、安全維護與意外事件交由申請使用的單位或個人自行妥善處理。場地管理和活動現場管理不能混同；區公所同意讓活動舉行，不表示申請人不再有義務。",
+    "optionExplanations": [
+      "明文責任主體是申請方",
+      "範圍不限財產毀損",
+      "正確：涵蓋申請人負責的三類事項",
+      "核准不是免責"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第8點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2921",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2921,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "臺中市不同里活動中心的面積、區位及附屬設備有差異。依第9點，短期租用的通常在地管理規定如何制定？",
+    "options": [
+      "每個申請人自行出價就是租用基準",
+      "區公所自訂後永不用報市府",
+      "所有場地不論規模設備都同一價且不得考量差異",
+      "區公所參照市定基準及個別情形自訂並報市府備查"
+    ],
+    "answer": 3,
+    "solution": "第9點排除長期性使用後，場地大小、地理位置及附屬設備會影響租用管理。各區公所應依全市租費基準並參酌實際訂各區使用管理規定，再報市府備查，不採申請人自行決定。",
+    "explanation": "第9點排除長期性使用後，場地大小、地理位置及附屬設備會影響租用管理。各區公所應依全市租費基準並參酌實際訂各區使用管理規定，再報市府備查，不採申請人自行決定。",
+    "optionExplanations": [
+      "私人出價不是法定基準",
+      "漏了報府備查",
+      "規定正允許考量三類場地差異",
+      "正確：同時符合市定基準、區公所訂規與備查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第9點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2922",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2922,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "臺中市某里活動中心因個案特殊條件，區公所要研議專案處理租用費。依第9點，先後應做什麼？",
+    "options": [
+      "先整體考量轄區活動中心收支平衡，再專案簽報管理機關首長同意",
+      "先由當班管理員減價，日後不須報備",
+      "只查活動中心當日水電費，不顧轄內收支",
+      "交由申請人表決是否調降"
+    ],
+    "answer": 0,
+    "solution": "第9點對個案特殊條件不是直接跳過收費規則；應先整體考量轄內各里活動中心的收支平衡，再專案研議簽報管理機關首長同意後辦理。先衡量全區，再走內部專案同意，次序與作法都重要。",
+    "explanation": "第9點對個案特殊條件不是直接跳過收費規則；應先整體考量轄內各里活動中心的收支平衡，再專案研議簽報管理機關首長同意後辦理。先衡量全區，再走內部專案同意，次序與作法都重要。",
+    "optionExplanations": [
+      "正確：完整指出區整體考量及核可",
+      "員工無自行決定例外的權限",
+      "只看當日單一項支出不夠",
+      "申請人不決定機關收費"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第9點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2923",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2923,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "核准舉辦活動後發生不可抗力災變，里活動中心因而無法依原訂日期使用。依第10點，借用者可選哪種措施？",
+    "options": [
+      "只能接受場地管理人自行決定另一個日期",
+      "申請延期使用或無息退還已繳費用",
+      "不得改期也不得退任何費用",
+      "只能要求退加倍費用"
+    ],
+    "answer": 1,
+    "solution": "第10點第一款對同意使用後遇不可抗力災變、致不能使用，提供申請延期或無息退費兩個處理方向。這不同於申請人自行因故取消的逾期情況，不能把普通取消的租費不退效果套到災變。",
+    "explanation": "第10點第一款對同意使用後遇不可抗力災變、致不能使用，提供申請延期或無息退費兩個處理方向。這不同於申請人自行因故取消的逾期情況，不能把普通取消的租費不退效果套到災變。",
+    "optionExplanations": [
+      "條文保有申請人的選擇",
+      "正確：符合因災不能使用的雙選項",
+      "忽略明文延期或退費",
+      "僅有無息退還而非倍付"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第10點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2924",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2924,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "申請人因私人行程衝突不能使用，既不是不可抗力，也沒有在原訂使用日期前辦註銷或改期。依第10點租用費與保證金如何處理？",
+    "options": [
+      "租用費退還，保證金沒收",
+      "二者一律沒收",
+      "租用費不退，保證金仍無息退還",
+      "二者均無息退還"
+    ],
+    "answer": 2,
+    "solution": "依第10點第二款，個人因故不使用或需要改期，須於原使用日期前到管理單位辦註銷或改期，逾期不受理。其租用費不退，但保證金仍無息發還，兩項帳目不能一同當作沒收。",
+    "explanation": "依第10點第二款，個人因故不使用或需要改期，須於原使用日期前到管理單位辦註銷或改期，逾期不受理。其租用費不退，但保證金仍無息發還，兩項帳目不能一同當作沒收。",
+    "optionExplanations": [
+      "正好反轉兩者",
+      "保證金應無息退還",
+      "正確：分開兩種費用的明文效果",
+      "錯退逾期的租用費"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第10點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2925",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2925,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "區公所本期依法收到里活動中心租用費12,500元。依第11點，作管理維護及設備費與應入市庫的金額依序為何？",
+    "options": [
+      "2,500元與10,000元",
+      "12,500元與0元",
+      "6,250元與6,250元",
+      "10,000元與2,500元"
+    ],
+    "answer": 3,
+    "solution": "第11點以所收租用費八成作管理維護費與設備費，兩成繳入市庫。本題一萬二千五百元乘零點八得一萬元，乘零點二得二千五百元。這個分配只針對租費，不將申請人保證金算進收入。",
+    "explanation": "第11點以所收租用費八成作管理維護費與設備費，兩成繳入市庫。本題一萬二千五百元乘零點八得一萬元，乘零點二得二千五百元。這個分配只針對租費，不將申請人保證金算進收入。",
+    "optionExplanations": [
+      "把兩類帳目比例顛倒",
+      "忽略繳市庫的二成",
+      "條文不採五五分配",
+      "正確：先按八成後按二成"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第11點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2926",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2926,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "里活動中心借用已正式獲准，申請人說初次申請書已送過，使用後不必再留登記。依第12點何者正確？",
+    "options": [
+      "准予使用後仍均應填具使用登記簿，區公所派員加強管理",
+      "申請成功就可不必登簿",
+      "只有收費案件才需登簿",
+      "由活動參加者自製簽名表即替代正式登記"
+    ],
+    "answer": 0,
+    "solution": "第12點要求經依規申請並准予使用之案件均填寫使用登記簿，另由區公所派員加強管理。這一記錄是在核准之後的使用管理措施，不是只有尚未獲准或實際繳租金的申請人才適用。",
+    "explanation": "第12點要求經依規申請並准予使用之案件均填寫使用登記簿，另由區公所派員加強管理。這一記錄是在核准之後的使用管理措施，不是只有尚未獲准或實際繳租金的申請人才適用。",
+    "optionExplanations": [
+      "正確：有使用登簿與區公所管理兩項",
+      "准用不是登簿豁免",
+      "均應填寫未區分是否收費",
+      "自製簽名資料不取代指定登記簿"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第12點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2927",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2927,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "在無營利行為的公益藝文案，民間社團已獲免租且繳保證金，也簽了復原切結；後續確認活動違反切結。依第5點已繳保證金後果是什麼？",
+    "options": [
+      "條文只處理租費，不能處理保證金",
+      "不予發還",
+      "仍一律無息發還",
+      "只要曾免租就必須全額退還"
+    ],
+    "answer": 1,
+    "solution": "第5點第二項讓已核准的公益民間社團繳保證金並簽場地復原切結；活動進行時如違反切結內容，該保證金不予發還。題目是違反切結，不是第10點私人因素取消的保證金退還情況。",
+    "explanation": "第5點第二項讓已核准的公益民間社團繳保證金並簽場地復原切結；活動進行時如違反切結內容，該保證金不予發還。題目是違反切結，不是第10點私人因素取消的保證金退還情況。",
+    "optionExplanations": [
+      "本款明文處理保證金",
+      "正確：符合此類使用切結違反的後果",
+      "誤套其他情況的退還規則",
+      "原免租不改變切結效果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第5點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2928",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2928,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "臺中市一場里活動中心公開講座散場後，主辦人發現其使用造成器材損壞。按第7點，使用完畢應配合哪一組義務？",
+    "options": [
+      "只要事前取得同意，無需恢復原狀也不必賠",
+      "賠償只能由參加人、不能由借用人負責",
+      "恢復原狀，並對損壞負賠償責任",
+      "只移走活動海報，有損壞一律由里辦公處負擔"
+    ],
+    "answer": 2,
+    "solution": "第7點除限制未經同意拆搬固定設備外，也明定使用終了須恢復原狀，造成損壞應負損害賠償。事前獲准使用和這兩項事後義務並不衝突，不能以曾獲許可免除修復及損害責任。",
+    "explanation": "第7點除限制未經同意拆搬固定設備外，也明定使用終了須恢復原狀，造成損壞應負損害賠償。事前獲准使用和這兩項事後義務並不衝突，不能以曾獲許可免除修復及損害責任。",
+    "optionExplanations": [
+      "許可不等於免責",
+      "使用方仍須依法承擔自身責任",
+      "正確：符合使用後原狀及損害處理",
+      "海報清理不等於恢復所有原狀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第7點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2929",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2929,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市里活動中心使用管理",
+    "question": "臺中市某里活動中心本期租費收入依第11點分為管理設備及市庫兩部分。辦帳時應如何在預算上處理這些收支？",
+    "options": [
+      "只列最終結餘，所有收支都不入預算",
+      "以私人帳戶自行管理，無須預算記錄",
+      "只列市庫入帳，不列相關支出",
+      "以收支對列方式透列預算"
+    ],
+    "answer": 3,
+    "solution": "第11點不只規定租用收入的分配比例，也要求相關收入、支出以收支對列方式透列預算。即使部分租費留作管理或設備，不能只列市庫繳入的部分、以淨額遮掉收支，或做成私人帳。",
+    "explanation": "第11點不只規定租用收入的分配比例，也要求相關收入、支出以收支對列方式透列預算。即使部分租費留作管理或設備，不能只列市庫繳入的部分、以淨額遮掉收支，或做成私人帳。",
+    "optionExplanations": [
+      "淨額作法與收支對列不同",
+      "公共場地收支不得以私人帳代替",
+      "不能只表示收入而漏支出",
+      "正確：正確辨認所要求的預算列帳方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《臺中市各區里活動中心使用管理要點》（GL000382），民國113年2月1日府授民地字第1130030455號函修正版。",
+    "explanationSources": [
+      {
+        "title": "臺中市各區里活動中心使用管理要點第11點（113/02/01）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000382"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2483",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2483,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "教學牆面剛達到理想化三角牆重區的高度。上方又疊加了一段輕質填補牆，但其和下方主砌體由獨立小梁分隔，重量另由旁側支承。計算洞口楣梁的增量時應怎麼列這個荷載？",
+    "options": [
+      "新填補牆重量與原楣梁自重一律各減半",
+      "先查新填補牆獨立構造的力路，不將它自動併入原楣梁三角重量",
+      "只要新牆在開口正上方，就一定由楣梁承擔全部",
+      "因高度增加，原三角區的楣梁荷載可直接刪除"
+    ],
+    "answer": 1,
+    "solution": "楣梁負擔的重量取決於哪些材料與它有實際受力路徑，不是把洞口正上方立面的所有材料一律向下投影。若新填補牆已明確另有小梁及旁側支承，應先沿該路徑追蹤，不可自動疊入原有示意三角區。",
+    "explanation": "楣梁負擔的重量取決於哪些材料與它有實際受力路徑，不是把洞口正上方立面的所有材料一律向下投影。若新填補牆已明確另有小梁及旁側支承，應先沿該路徑追蹤，不可自動疊入原有示意三角區。",
+    "optionExplanations": [
+      "題中沒有任何對半折減的平衡依據",
+      "正確：辨認額外重量是否確實進入原有楣梁",
+      "位置在開口上方不表示必經該梁",
+      "新增牆不會使原有作用消失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA TEK 17-01D：混凝土砌體洞口楣梁載重與拱效應示意",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=TEK+17-01D&post_id=521312#page=2"
+      },
+      {
+        "title": "CMHA TR 91-B：砌體楣梁分析與等腰三角牆載模型",
+        "url": "https://www.masonryandhardscapes.org/wp-content/uploads/2023/12/TR91B-Lintel-2004-2012-UPDATED.pdf#page=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2484",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2484,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "題設某教學楣梁為單跨簡支，拱效應成立且牆重只取底寬等於跨長 2.4 m、高 1.2 m 的等腰三角區。牆厚 0.15 m、材重 20 kN/m³。該三角牆體重量為何？",
+    "options": [
+      "4.32 kN",
+      "8.64 kN",
+      "2.16 kN",
+      "28.8 kN"
+    ],
+    "answer": 0,
+    "solution": "先求牆立面上的三角面積，為二點四乘一點二的一半；再乘厚度換得體積，最後乘每立方公尺材重。計算得到四點三二千牛頓，尚未包含教具楣梁自身或其他另有力路的上部荷載。",
+    "explanation": "先求牆立面上的三角面積，為二點四乘一點二的一半；再乘厚度換得體積，最後乘每立方公尺材重。計算得到四點三二千牛頓，尚未包含教具楣梁自身或其他另有力路的上部荷載。",
+    "optionExplanations": [
+      "正確：三角面積、牆厚與容重皆有計入",
+      "把等腰三角區當成矩形",
+      "多除以二一次",
+      "漏乘牆厚而未得到實體體積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA TEK 17-01D：混凝土砌體洞口楣梁載重與拱效應示意",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=TEK+17-01D&post_id=521312#page=2"
+      },
+      {
+        "title": "CMHA TR 91-B：砌體楣梁分析與等腰三角牆載模型",
+        "url": "https://www.masonryandhardscapes.org/wp-content/uploads/2023/12/TR91B-Lintel-2004-2012-UPDATED.pdf#page=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2485",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2485,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "簡支楣梁比較兩種只供教學的牆荷載：甲是峰值居跨中的對稱三角形線載，乙為全跨均布。兩者全跨總重同是 12 kN、跨度同為 3 m。由於甲的荷載更集中在中間，跨中彎矩差應為何？",
+    "options": [
+      "乙多 1.5 kN·m",
+      "兩者相同",
+      "甲多 4.5 kN·m",
+      "甲多 1.5 kN·m"
+    ],
+    "answer": 3,
+    "solution": "取左半跨作自由體時，兩者左反力皆六千牛頓。三角線載半跨形心距左端一公尺，均布為零點七五公尺；相對跨中，甲半跨荷載的反向力矩少六乘零點二五，所以甲跨中彎矩較大一點五千牛頓公尺。",
+    "explanation": "取左半跨作自由體時，兩者左反力皆六千牛頓。三角線載半跨形心距左端一公尺，均布為零點七五公尺；相對跨中，甲半跨荷載的反向力矩少六乘零點二五，所以甲跨中彎矩較大一點五千牛頓公尺。",
+    "optionExplanations": [
+      "較集中在跨中的甲產生較大跨中彎矩",
+      "對稱保證反力相同，不保證內力圖相同",
+      "此為乙的跨中彎矩，不是兩者差量",
+      "正確：全重相同但按半跨荷載作用位置取矩"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA TEK 17-01D：混凝土砌體洞口楣梁載重與拱效應示意",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=TEK+17-01D&post_id=521312#page=2"
+      },
+      {
+        "title": "CMHA TR 91-B：砌體楣梁分析與等腰三角牆載模型",
+        "url": "https://www.masonryandhardscapes.org/wp-content/uploads/2023/12/TR91B-Lintel-2004-2012-UPDATED.pdf#page=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2486",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2486,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "教學拆模時砌體尚不能發展連續的上部壓力路，隔日才假定完成期具備經確認的拱作用。哪句分階段的說法合理？",
+    "options": [
+      "完成期有拱作用便能回溯到昨天已成立",
+      "只有材料重量變小才能改變楣梁反力",
+      "未形成壓力路時，不能把完成期的三角牆重減載直接套到施工期",
+      "兩個時段用同一根楣梁，因此荷載路徑一定相同"
+    ],
+    "answer": 2,
+    "solution": "施工時砂漿、牆墩或臨時支托的狀態可能不同，砌體要等適用條件成立才有可靠的壓力路。即使材料總重量相同，支承運作先後仍會改變誰先承重，因此施工和完成期要分別建模。",
+    "explanation": "施工時砂漿、牆墩或臨時支托的狀態可能不同，砌體要等適用條件成立才有可靠的壓力路。即使材料總重量相同，支承運作先後仍會改變誰先承重，因此施工和完成期要分別建模。",
+    "optionExplanations": [
+      "後形成的力路不會改寫過去的實際狀態",
+      "哪條路承擔重量可以在重量相同下改變",
+      "正確：不將尚未形成的完成期力路提前使用",
+      "同一構件仍能經歷不同支承和載重階段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA TEK 17-01D：混凝土砌體洞口楣梁載重與拱效應示意",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=TEK+17-01D&post_id=521312#page=2"
+      },
+      {
+        "title": "CMHA TR 91-B：砌體楣梁分析與等腰三角牆載模型",
+        "url": "https://www.masonryandhardscapes.org/wp-content/uploads/2023/12/TR91B-Lintel-2004-2012-UPDATED.pdf#page=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2487",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2487,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "某砌體楣梁的承壓端在模型中視為一個均勻接觸面，反力 24 kN；承壓有效長 120 mm、有效牆厚 160 mm。只求名目平均承壓應力，不算局部峰值，約多少？",
+    "options": [
+      "125 MPa",
+      "1.25 MPa",
+      "2.50 MPa",
+      "0.20 MPa"
+    ],
+    "answer": 1,
+    "solution": "均勻承壓的示意應力是反力除以真正參與接觸的面積，面積為一百二十乘一百六十平方毫米。將二十四千牛頓換成二萬四千牛頓除以一萬九千二百，得到一點二五兆帕。",
+    "explanation": "均勻承壓的示意應力是反力除以真正參與接觸的面積，面積為一百二十乘一百六十平方毫米。將二十四千牛頓換成二萬四千牛頓除以一萬九千二百，得到一點二五兆帕。",
+    "optionExplanations": [
+      "千牛頓和平方毫米換算弄錯兩位",
+      "正確：按題定端部有效長與厚度取面積",
+      "多把承壓面積減半一次",
+      "只除承壓長度，量綱不是面應力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA TEK 17-01D：混凝土砌體洞口楣梁載重與拱效應示意",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=TEK+17-01D&post_id=521312#page=2"
+      },
+      {
+        "title": "CMHA TR 91-B：砌體楣梁分析與等腰三角牆載模型",
+        "url": "https://www.masonryandhardscapes.org/wp-content/uploads/2023/12/TR91B-Lintel-2004-2012-UPDATED.pdf#page=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2488",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2488,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "理想剛性楣梁端托配合支承反力偏向承重區，以避開牆面外側的薄飾層。題中有效砌體厚仍大於飾層，但薄飾層沒有設計垂直承重功能。最適當的示意承壓區畫法是什麼？",
+    "options": [
+      "僅採反力實際落入的承重砌體接觸面，不把飾層厚度當成可用承壓寬",
+      "把所有看得到的牆厚都當成有效接觸",
+      "忽略與承重砌體接觸，全部轉至飾層",
+      "只填楣梁的構件頂面總寬，不查端底承壓"
+    ],
+    "answer": 0,
+    "solution": "平均承壓要立足於反力真正進入下方承重構材的面積。如果某一側只是薄飾層，沒有證據可以承受所需豎力，就不能把它與承重砌體一樣列入分母，現有反力的偏心位置也須保留。",
+    "explanation": "平均承壓要立足於反力真正進入下方承重構材的面積。如果某一側只是薄飾層，沒有證據可以承受所需豎力，就不能把它與承重砌體一樣列入分母，現有反力的偏心位置也須保留。",
+    "optionExplanations": [
+      "正確：將名目面積與有效材料邊界對應",
+      "外形厚度沒有確認承壓功能",
+      "題設明示飾層沒有預定豎向承重功能",
+      "梁的頂面不等於梁端底的實際壓接觸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA TEK 17-01D：混凝土砌體洞口楣梁載重與拱效應示意",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=TEK+17-01D&post_id=521312#page=2"
+      },
+      {
+        "title": "CMHA TR 91-B：砌體楣梁分析與等腰三角牆載模型",
+        "url": "https://www.masonryandhardscapes.org/wp-content/uploads/2023/12/TR91B-Lintel-2004-2012-UPDATED.pdf#page=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2489",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2489,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "某立面教具利用砌體拱效應讓跨中卸力，量到楣梁總垂直反力變小、側墩承重變大。若整個試件外加重量未變，怎麼理解？",
+    "options": [
+      "側墩反力變大只表示儀器應力單位變了",
+      "總重相同便不可能有局部反力變化",
+      "重量在楣梁與側墩的力路之間重新分配，而非消失",
+      "整體總重量因楣梁反力減少而相同量減少"
+    ],
+    "answer": 2,
+    "solution": "壓力可從開口上方斜向轉入兩旁牆墩，減少楣梁所直接承受的部分。以整座試件檢查仍要滿足外加重量與總支承反力的平衡；變化發生在內部承載比例，不在外加重量。",
+    "explanation": "壓力可從開口上方斜向轉入兩旁牆墩，減少楣梁所直接承受的部分。以整座試件檢查仍要滿足外加重量與總支承反力的平衡；變化發生在內部承載比例，不在外加重量。",
+    "optionExplanations": [
+      "讀值改變已有力路上的合理原因",
+      "不變的合力容許各分支反力改變",
+      "正確：分清系統總荷載及不同局部路徑",
+      "外加重量並未改動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Design of steel lintels supporting masonry walls：楣梁與砌體接觸及拱傳力分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029699000048"
+      },
+      {
+        "title": "AAC 砌體洞口不同楣梁方案的試驗研究",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/cepa.2159"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2490",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2490,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "示意牆在洞口正上方預測會形成壓力拱，楣梁跨中又被量到與上方砌體小幅分離。假設無拉結件且界面只能接觸傳壓，報告該如何描述跨中界面？",
+    "options": [
+      "分離處仍按均勻壓力傳到楣梁跨中",
+      "跨中一分離便證明楣梁所有端承失效",
+      "有裂縫即可把上方荷載全當作消失",
+      "分離處不靠接觸直接傳壓，但靠近兩邊的接觸區仍可傳力"
+    ],
+    "answer": 3,
+    "solution": "不能傳拉的接觸界面在離開時不提供壓力，跨中無接觸不等同整個構件沒有受力。上部壓力可向支承附近重新建立承壓區，所以應檢視實際接觸位置而非強制全長均勻受壓。",
+    "explanation": "不能傳拉的接觸界面在離開時不提供壓力，跨中無接觸不等同整個構件沒有受力。上部壓力可向支承附近重新建立承壓區，所以應檢視實際接觸位置而非強制全長均勻受壓。",
+    "optionExplanations": [
+      "分離時不能憑模型假設維持壓力",
+      "兩端是否接觸須另有資料",
+      "荷載可換走其他路徑，仍須平衡",
+      "正確：保留不同區域的單向接觸條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Design of steel lintels supporting masonry walls：楣梁與砌體接觸及拱傳力分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029699000048"
+      },
+      {
+        "title": "AAC 砌體洞口不同楣梁方案的試驗研究",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/cepa.2159"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2491",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2491,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "示意牆在相同低載下有兩種可比較條件。楣梁甲柔度較高而和上牆於跨中有較大相對變位；另一個試體乙更剛，其他砌體相同。在哪項分析上應特別避免直接拿甲套給乙？",
+    "options": [
+      "跨中何時失去接觸以及荷載向端部重新分配的程度",
+      "兩個試體每一塊砌塊的材重輸入",
+      "鋼材模數的單位",
+      "砌體承受重力的方向"
+    ],
+    "answer": 0,
+    "solution": "兩個試件材料可相同，但楣梁剛度不同會改變與砌體相對變位，從而影響接觸區的位置和力的分配。若只套同一固定接觸區與均布載重，便不能描述由剛度及單向接觸共同產生的差異。",
+    "explanation": "兩個試件材料可相同，但楣梁剛度不同會改變與砌體相對變位，從而影響接觸區的位置和力的分配。若只套同一固定接觸區與均布載重，便不能描述由剛度及單向接觸共同產生的差異。",
+    "optionExplanations": [
+      "正確：梁牆相容會改變接觸範圍及力路",
+      "題設砌體材重可以保持一致",
+      "模數單位與試件柔剛差異無關",
+      "重力方向不因楣梁柔度改變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Design of steel lintels supporting masonry walls：楣梁與砌體接觸及拱傳力分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029699000048"
+      },
+      {
+        "title": "AAC 砌體洞口不同楣梁方案的試驗研究",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/cepa.2159"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2492",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2492,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "某教學現象是，洞口上方的短水平楣梁一側有可承受水平反力的砌體側墩，另一側卻只有能傳豎向反力的理想滾支。對「純壓力拱」模型，何者較合理？",
+    "options": [
+      "只要豎向反力合計等於重力就證明任何拱都可工作",
+      "水平分力一律由空氣吸收",
+      "拱作用形成與側墩反力方向沒有關係",
+      "須另外找出可閉合水平分力的力路，不能只有兩豎向支承就宣稱拱已成立"
+    ],
+    "answer": 3,
+    "solution": "斜向壓力在側邊會有水平反力分量。若其中一側僅具豎向支承，便需可靠的拉結或其他周圍構造來閉合水平力流；不足以單靠豎力平衡就確認所畫的壓力拱能被接受。",
+    "explanation": "斜向壓力在側邊會有水平反力分量。若其中一側僅具豎向支承，便需可靠的拉結或其他周圍構造來閉合水平力流；不足以單靠豎力平衡就確認所畫的壓力拱能被接受。",
+    "optionExplanations": [
+      "豎向平衡不能涵蓋所有反力方向",
+      "空氣不提供題定的結構支承",
+      "壓力以斜向傳遞時側向支承條件很重要",
+      "正確：補查水平分力能否沿實際路徑平衡"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA TEK 17-01D：混凝土砌體洞口楣梁載重與拱效應示意",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=TEK+17-01D&post_id=521312#page=2"
+      },
+      {
+        "title": "CMHA TR 91-B：砌體楣梁分析與等腰三角牆載模型",
+        "url": "https://www.masonryandhardscapes.org/wp-content/uploads/2023/12/TR91B-Lintel-2004-2012-UPDATED.pdf#page=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2493",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2493,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "假想砌體的左右兩側力流分別在洞口側墩中形成向外的水平分力，各大小 9 kN。兩個側墩間新增一條可獨立承拉的理想水平拉件，沒有其他側向支路。使兩側水平力平衡的拉件軸力為何？",
+    "options": [
+      "0 kN",
+      "9 kN 拉力",
+      "18 kN 拉力",
+      "9 kN 壓力"
+    ],
+    "answer": 1,
+    "solution": "對任一側墩單獨取自由體，其向外九千牛頓須由同側拉件向內拉回，拉件同一截面只受九千牛頓。將另一端等大反向作用也加成十八，是把兩端平衡作用的量值重複計算。",
+    "explanation": "對任一側墩單獨取自由體，其向外九千牛頓須由同側拉件向內拉回，拉件同一截面只受九千牛頓。將另一端等大反向作用也加成十八，是把兩端平衡作用的量值重複計算。",
+    "optionExplanations": [
+      "整體水平合力為零不代表連接桿不受力",
+      "正確：同一串聯拉件用一側自由體平衡",
+      "把力件兩頭的相反作用錯加",
+      "兩側需向內拉而非向外推"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Design of steel lintels supporting masonry walls：楣梁與砌體接觸及拱傳力分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029699000048"
+      },
+      {
+        "title": "AAC 砌體洞口不同楣梁方案的試驗研究",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/cepa.2159"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2494",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2494,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "某教學門洞楣梁檢查中，左側墩有初期沉陷，右側墩沒有。若設計資料僅有「對稱立面、自重對稱」，哪項關於接觸反力的描述應避免？",
+    "options": [
+      "楣梁與砌體資料宜以相同基準紀錄",
+      "自重分布相同不排除相容行為有差異",
+      "不論支承實際沉陷，仍逕稱楣梁與牆的接觸分布一定對稱",
+      "需檢查左右實際接觸並量相對位移"
+    ],
+    "answer": 2,
+    "solution": "對稱荷載及初始外形不足以保證對稱變形，兩側支承相對沉陷後，楣梁與砌體的壓接觸可能開離或換到不同位置。應依實際支承位移與材料柔度查核，而不是讓原始對稱圖取代現況。",
+    "explanation": "對稱荷載及初始外形不足以保證對稱變形，兩側支承相對沉陷後，楣梁與砌體的壓接觸可能開離或換到不同位置。應依實際支承位移與材料柔度查核，而不是讓原始對稱圖取代現況。",
+    "optionExplanations": [
+      "共同基準有助分辨真正差異",
+      "平衡還要與不同邊界的變形相容",
+      "正確：實際邊界破壞了原有對稱前提",
+      "這是辨認接觸狀態的合理方法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Design of steel lintels supporting masonry walls：楣梁與砌體接觸及拱傳力分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029699000048"
+      },
+      {
+        "title": "AAC 砌體洞口不同楣梁方案的試驗研究",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/cepa.2159"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2495",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2495,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "一份實驗紀錄在同一小區域量到牆下緣下降 3 mm、楣梁上緣下降 7 mm，量測都從原本正貼合的位置起算。若兩者相互無黏結，理想化預測是什麼？",
+    "options": [
+      "相對閉合 4 mm",
+      "相對開離 10 mm",
+      "仍完全貼合",
+      "相對開離 4 mm"
+    ],
+    "answer": 3,
+    "solution": "楣梁上緣原本在砌體下方，當梁下降較多，兩者的距離就增加。用同一固定基準下梁的下降量減掉牆下緣的下降量，七減三得到四毫米開離；兩個都下降不代表接觸關係保持不變。",
+    "explanation": "楣梁上緣原本在砌體下方，當梁下降較多，兩者的距離就增加。用同一固定基準下梁的下降量減掉牆下緣的下降量，七減三得到四毫米開離；兩個都下降不代表接觸關係保持不變。",
+    "optionExplanations": [
+      "若上方砌體下降較多才趨於閉合",
+      "將同方向的下降不當加總",
+      "兩個位移不同必須再就相對量判讀",
+      "正確：扣除共同移動量，判對開離方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Design of steel lintels supporting masonry walls：楣梁與砌體接觸及拱傳力分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029699000048"
+      },
+      {
+        "title": "AAC 砌體洞口不同楣梁方案的試驗研究",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/cepa.2159"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2496",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2496,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "設計比較若只看洞口立面，兩根楣梁同一跨度和同一重量。但甲在完整均勻砌體下，乙是偏心放置在單片牆面外緣，同一重量的砌體與梁的作用線不對上。除了立面彎曲，乙另值得看什麼？",
+    "options": [
+      "截面只要重量相同就不可能扭轉",
+      "偏心載重造成的扭轉和承壓分布",
+      "重力方向會因偏心變成向上",
+      "與砌體的面外偏移無關，只比較立面跨度"
+    ],
+    "answer": 1,
+    "solution": "載重作用線面外移出楣梁的參考軸後，仍然是向下重力，但多出由力乘偏心距造成的扭矩。現場支承能否反抗轉動、有效接觸如何分布都成為獨立問題，不能靠相同跨度與重量判定兩梁等效。",
+    "explanation": "載重作用線面外移出楣梁的參考軸後，仍然是向下重力，但多出由力乘偏心距造成的扭矩。現場支承能否反抗轉動、有效接觸如何分布都成為獨立問題，不能靠相同跨度與重量判定兩梁等效。",
+    "optionExplanations": [
+      "同重量仍可因不同施力線而扭轉",
+      "正確：辨識面外偏心使平衡另需扭矩",
+      "偏心不會翻轉重力",
+      "立面位置不包含牆厚方向的力臂"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA TEK 17-01D：混凝土砌體洞口楣梁載重與拱效應示意",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=TEK+17-01D&post_id=521312#page=2"
+      },
+      {
+        "title": "CMHA TR 91-B：砌體楣梁分析與等腰三角牆載模型",
+        "url": "https://www.masonryandhardscapes.org/wp-content/uploads/2023/12/TR91B-Lintel-2004-2012-UPDATED.pdf#page=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2497",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2497,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "假想雙層外牆的外葉砌體由外側鋼楣梁托重，內葉由內側承重構造支持，兩葉之間只有經確認不負責重力的側向連接件。下列哪個假設應排除？",
+    "options": [
+      "查側向連接件是否僅限制面外位移",
+      "依不同支承位置確認兩葉的反力",
+      "內外葉的重量一定會平分到同一根外楣梁",
+      "分別畫出兩葉各自的重力支路"
+    ],
+    "answer": 2,
+    "solution": "側向拉接可以控制兩葉的相對面外運動，但若其未提供預定重力連接，就不能要求兩個牆葉在豎向共同分重。應先確認兩葉實際倚靠的構件，再分列各自反力，不以牆厚總量任意合併。",
+    "explanation": "側向拉接可以控制兩葉的相對面外運動，但若其未提供預定重力連接，就不能要求兩個牆葉在豎向共同分重。應先確認兩葉實際倚靠的構件，再分列各自反力，不以牆厚總量任意合併。",
+    "optionExplanations": [
+      "側向連接的方向本就值得確認",
+      "不同支承位置會決定荷載抵達哪個構件",
+      "正確：把只有側向功能的接頭錯當豎向分載",
+      "兩葉的重力路徑確需分列"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA TEK 17-01D：混凝土砌體洞口楣梁載重與拱效應示意",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=TEK+17-01D&post_id=521312#page=2"
+      },
+      {
+        "title": "CMHA TR 91-B：砌體楣梁分析與等腰三角牆載模型",
+        "url": "https://www.masonryandhardscapes.org/wp-content/uploads/2023/12/TR91B-Lintel-2004-2012-UPDATED.pdf#page=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2498",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2498,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "教學模型以一條等腰壓力帶代表砌體拱作用，將荷載轉入楣梁兩端附近。若只比較同總量從「跨中集中作用」改成「靠兩支點對稱作用」，對簡支楣梁哪項有根據？",
+    "options": [
+      "兩支點反力總和不變，跨中彎矩可降低",
+      "重量守恆表示任何截面的彎矩都不會改變",
+      "反力減少到零，因荷載不居跨中",
+      "局部彎矩降低必表示兩側牆墩的總受力也消失"
+    ],
+    "answer": 0,
+    "solution": "當豎向總荷載不變且保持左右對稱，兩個支反力各承一半的結果不變；但是荷載作用靠近支點，跨中彎矩所對應的影響區域較小。應區分反力總和、局部彎矩及牆墩承重三者，而非只看其中一項。",
+    "explanation": "當豎向總荷載不變且保持左右對稱，兩個支反力各承一半的結果不變；但是荷載作用靠近支點，跨中彎矩所對應的影響區域較小。應區分反力總和、局部彎矩及牆墩承重三者，而非只看其中一項。",
+    "optionExplanations": [
+      "正確：總力不變仍可藉作用位置改變內力",
+      "自由體取矩還需要力臂位置",
+      "靠近支點仍要提供豎向平衡",
+      "降低的是梁中的彎曲需求，力仍被送入支承"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Design of steel lintels supporting masonry walls：楣梁與砌體接觸及拱傳力分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029699000048"
+      },
+      {
+        "title": "AAC 砌體洞口不同楣梁方案的試驗研究",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/cepa.2159"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2499",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2499,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "某教學洞口原先在楣梁上方形成穩定的拱傳力。稍後把一筆理想集中力施在樓上預定壓力路的外側。要判斷此力是否應列入楣梁，而不是只看其距楣梁標高，首先應查什麼？",
+    "options": [
+      "只需把集中力與楣梁自重平均成任意同一數字",
+      "荷載在牆內的擴散區、是否穿入楣梁影響區以及側墩有無承接",
+      "只以樓層編號排序，距離越遠就一定少到零",
+      "只要荷載標高比洞口高便全部由楣梁承擔"
+    ],
+    "answer": 1,
+    "solution": "上部荷載可能經牆體擴散到側墩，也可能進入楣梁直接負擔的區域。標高只有說明距離的一部分，還要疊合荷載作用線、擴散區、牆開口與側墩支承的實際布置，才可判斷是否影響楣梁。",
+    "explanation": "上部荷載可能經牆體擴散到側墩，也可能進入楣梁直接負擔的區域。標高只有說明距離的一部分，還要疊合荷載作用線、擴散區、牆開口與側墩支承的實際布置，才可判斷是否影響楣梁。",
+    "optionExplanations": [
+      "無法以任意平均取代實際位置與力流",
+      "正確：要兼顧作用位置和傳力是否進入楣梁",
+      "不同荷載形態及截面位置不可只看標高",
+      "壓力可能繞開洞口進側墩"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA TEK 17-01D：混凝土砌體洞口楣梁載重與拱效應示意",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=TEK+17-01D&post_id=521312#page=2"
+      },
+      {
+        "title": "CMHA TR 91-B：砌體楣梁分析與等腰三角牆載模型",
+        "url": "https://www.masonryandhardscapes.org/wp-content/uploads/2023/12/TR91B-Lintel-2004-2012-UPDATED.pdf#page=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2500",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2500,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "假想楣梁上先以兩塊近端壓區承載，沒有與中央接觸。後來牆下緣局部下移直至中央重新碰到梁面。線性全長均布模型何時較不能描述趨勢？",
+    "options": [
+      "初始中間無接觸時也能任意指定均布壓力",
+      "接觸次數一變，只需刪除原來自重資料",
+      "開離到接觸的轉折期，新中央反力開始出現，力路相容條件變了",
+      "兩者開始接觸一定不會改變受力"
+    ],
+    "answer": 2,
+    "solution": "接觸允許建立新的受力區域，但開離時在該位置沒有接觸壓力。由離開到重新貼合後，局部力路和剛度條件發生改變，固定的全長均布假設不能用一套不變邊界描述兩種狀態。",
+    "explanation": "接觸允許建立新的受力區域，但開離時在該位置沒有接觸壓力。由離開到重新貼合後，局部力路和剛度條件發生改變，固定的全長均布假設不能用一套不變邊界描述兩種狀態。",
+    "optionExplanations": [
+      "未接觸界面不能維持假定的壓力",
+      "自重仍存在，不因接觸狀態改變而刪除",
+      "正確：接觸啟動使邊界作分段變化",
+      "中央重新貼合後可能開始承壓"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Design of steel lintels supporting masonry walls：楣梁與砌體接觸及拱傳力分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029699000048"
+      },
+      {
+        "title": "AAC 砌體洞口不同楣梁方案的試驗研究",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/cepa.2159"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2501",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2501,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "示意洞口有兩個相鄰楣梁，中間共用一根短砌體牆墩。各自檢核楣梁彎矩都驗算完成，卻還缺哪一項系統作用？",
+    "options": [
+      "每棟只有一個洞口有重量，其他都可刪除",
+      "共用牆墩與楣梁反力毫無關聯",
+      "砌塊顏色一致就可免看支承受力資料",
+      "共用牆墩可能承兩個洞口的荷載及壓力流，必要時合併其局部受力"
+    ],
+    "answer": 3,
+    "solution": "每根楣梁有自己的內力圖，但其在共用側墩的一端反力最後可能落入同一塊砌體，兩個洞口上方的壓力路也可能在此交會。整體應合看共用支承的局部壓力、偏心和可傳往下部的力路。",
+    "explanation": "每根楣梁有自己的內力圖，但其在共用側墩的一端反力最後可能落入同一塊砌體，兩個洞口上方的壓力路也可能在此交會。整體應合看共用支承的局部壓力、偏心和可傳往下部的力路。",
+    "optionExplanations": [
+      "兩洞口都有各自受力及反力",
+      "牆墩正是兩端支承的可能途徑",
+      "外觀相同不能證明承壓能力相同",
+      "正確：檢視共同支承而非只看分開的梁"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA TEK 17-01D：混凝土砌體洞口楣梁載重與拱效應示意",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=TEK+17-01D&post_id=521312#page=2"
+      },
+      {
+        "title": "CMHA TR 91-B：砌體楣梁分析與等腰三角牆載模型",
+        "url": "https://www.masonryandhardscapes.org/wp-content/uploads/2023/12/TR91B-Lintel-2004-2012-UPDATED.pdf#page=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2502",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2502,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "對一個曾修補的牆洞口，在同一低載下量到跨中舊細縫沒有再張開，但側墩附近出現新的短壓區跡象。能否只依跨中正常而宣布整圈楣梁及側墩都沒有力路問題？",
+    "options": [
+      "不能，跨中只是局部量測，端部承壓和側墩還須分開核對",
+      "可以，洞口所有位置與跨中總會一起變形",
+      "側墩跡象必定是表面顏色，無須確認",
+      "跨中未張開就等於全牆無自重"
+    ],
+    "answer": 0,
+    "solution": "楣梁與上部砌體可在不同位置傳力，跨中甚至可能不是主要接觸區。只看中央的單一舊細縫不足以判定端部的變形或承壓狀態；應依不同位置的荷載路徑保留量測與現況觀察。",
+    "explanation": "楣梁與上部砌體可在不同位置傳力，跨中甚至可能不是主要接觸區。只看中央的單一舊細縫不足以判定端部的變形或承壓狀態；應依不同位置的荷載路徑保留量測與現況觀察。",
+    "optionExplanations": [
+      "正確：主動區分跨中讀值與支承附近問題",
+      "各區段在荷載下可能有不同變形",
+      "跡象的成因需靠證據辨認",
+      "細縫變動不是全牆重量的量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Design of steel lintels supporting masonry walls：楣梁與砌體接觸及拱傳力分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029699000048"
+      },
+      {
+        "title": "AAC 砌體洞口不同楣梁方案的試驗研究",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/cepa.2159"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2503",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2503,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "假想探討鋼楣梁一側豎向上托作用，兩模型的外加屋面荷載相同。第二個模型減少側墩所能提供的轉動拘束，但側墩仍有豎反力。從此改變可最穩妥推出何者？",
+    "options": [
+      "只看材料強度足以直接給出新接觸斑塊位置",
+      "整個外荷載等於零，因拘束變軟",
+      "局部接觸分布和楣梁彎矩可能改變，需一併查支承相容",
+      "豎反力存在就證明端轉動條件完全沒有變"
+    ],
+    "answer": 2,
+    "solution": "豎向頂住和限制楣梁端部轉動是兩個不同支承效果。當轉動拘束改變時，端部傾角以及和砌體接觸的位置都可能變化，即使豎向總負載相同也不宜假定原來的接觸或彎矩圖完全不變。",
+    "explanation": "豎向頂住和限制楣梁端部轉動是兩個不同支承效果。當轉動拘束改變時，端部傾角以及和砌體接觸的位置都可能變化，即使豎向總負載相同也不宜假定原來的接觸或彎矩圖完全不變。",
+    "optionExplanations": [
+      "接觸同時取決於幾何與邊界",
+      "減少拘束不會讓外部重量消失",
+      "正確：保留支承的方向性及接觸相容",
+      "可承豎載並不保證能限制轉角"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Design of steel lintels supporting masonry walls：楣梁與砌體接觸及拱傳力分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029699000048"
+      },
+      {
+        "title": "AAC 砌體洞口不同楣梁方案的試驗研究",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/cepa.2159"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2504",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2504,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "一個無黏著界面的示意教具，螺旋載重器卸載後，跨中楣梁往上回復並再碰到上方砌體。關於再碰到的瞬間，何者是最精確描述？",
+    "options": [
+      "接觸一閉合就必回復峰值反力",
+      "卸載後閉合代表中央界面永久取得抗拉能力",
+      "只要接觸再次出現，原施工階段全部可回溯成有同一接觸",
+      "只可說幾何上恢復接觸，不能單憑此斷言仍有等於峰值的壓力或任何黏著拉力"
+    ],
+    "answer": 3,
+    "solution": "重新貼合是幾何間隙回零，但當下接觸反力取決於相容的作用力和後續位移。無黏著介面仍不能靠拉力作用維持相連，卸載時回復接觸也不能反向證明先前施工或高載狀態有同一力路。",
+    "explanation": "重新貼合是幾何間隙回零，但當下接觸反力取決於相容的作用力和後續位移。無黏著介面仍不能靠拉力作用維持相連，卸載時回復接觸也不能反向證明先前施工或高載狀態有同一力路。",
+    "optionExplanations": [
+      "重新接觸不代表瞬間即有峰值壓力",
+      "題設介面不能自動生成黏著",
+      "後來的接觸不代表早期載重路徑",
+      "正確：分辨幾何閉合和實際受力大小"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Design of steel lintels supporting masonry walls：楣梁與砌體接觸及拱傳力分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029699000048"
+      },
+      {
+        "title": "AAC 砌體洞口不同楣梁方案的試驗研究",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/cepa.2159"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2505",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2505,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "書面提出兩張示意圖：一張標出洞口的建築淨寬，另一張標出楣梁兩端的反力作用線位置。若採簡支概念模型來算載重力矩，哪個尺寸應作為跨度基準？",
+    "options": [
+      "兩條明確支反力作用線的間距，除非題目另給有效跨度定義",
+      "建築淨寬總和與樓層高度相加",
+      "只取楣梁最外端到最外端，不問承壓位置",
+      "量牆厚而不量梁向距離"
+    ],
+    "answer": 0,
+    "solution": "在簡支概念模型裡，支點應代表反力實際作用的位置。幾何上洞口淨寬與楣梁全長可用於說明構造及端承，卻未必等於反力中心間距；若兩者不同，取矩時應使用題定的支承作用線。",
+    "explanation": "在簡支概念模型裡，支點應代表反力實際作用的位置。幾何上洞口淨寬與楣梁全長可用於說明構造及端承，卻未必等於反力中心間距；若兩者不同，取矩時應使用題定的支承作用線。",
+    "optionExplanations": [
+      "正確：力矩臂須由模型支反力位置量得",
+      "將與梁向無關的層高加進跨度",
+      "梁端伸入支承，反力線未必在最外端",
+      "牆厚主要沿面外方向，不是梁的跨度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CMHA TEK 17-01D：混凝土砌體洞口楣梁載重與拱效應示意",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=TEK+17-01D&post_id=521312#page=2"
+      },
+      {
+        "title": "CMHA TR 91-B：砌體楣梁分析與等腰三角牆載模型",
+        "url": "https://www.masonryandhardscapes.org/wp-content/uploads/2023/12/TR91B-Lintel-2004-2012-UPDATED.pdf#page=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2506",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2506,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體洞口楣梁與牆面拱效應",
+    "question": "教學楣梁先承擔 8 kN，另有 6 kN 的小塊試驗砌體透過兩條已量得的側墩反力路徑進到基座。後來已確認其中的 2 kN 改由楣梁承擔。若沒有其他負荷變化，楣梁與側墩承擔的這兩部分總和各為何？",
+    "options": [
+      "楣梁 6 kN、側墩 8 kN",
+      "楣梁 10 kN、側墩 4 kN",
+      "楣梁 10 kN、側墩 6 kN",
+      "楣梁 8 kN、側墩 4 kN"
+    ],
+    "answer": 1,
+    "solution": "原本兩條合成支路各是八及六千牛頓，荷載從側墩移到楣梁時，須在楣梁加二而在側墩扣同樣二。得到十與四千牛頓，兩者相加仍是十四，符合外部荷載量不變而內部力流改道。",
+    "explanation": "原本兩條合成支路各是八及六千牛頓，荷載從側墩移到楣梁時，須在楣梁加二而在側墩扣同樣二。得到十與四千牛頓，兩者相加仍是十四，符合外部荷載量不變而內部力流改道。",
+    "optionExplanations": [
+      "把實際的荷載轉移方向弄反",
+      "正確：兩支路一增一減且總量守恆",
+      "只在楣梁增加會重複計入已轉移的荷載",
+      "從側墩扣除後漏列楣梁新增作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Design of steel lintels supporting masonry walls：楣梁與砌體接觸及拱傳力分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029699000048"
+      },
+      {
+        "title": "AAC 砌體洞口不同楣梁方案的試驗研究",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/cepa.2159"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
