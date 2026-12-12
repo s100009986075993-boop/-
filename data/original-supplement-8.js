@@ -7491,5 +7491,3729 @@ if (typeof originalBank !== "undefined" && originalBank.length === 10441) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2956",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2956,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板槽框、底檻與密封查驗",
+    "question": "採 HydroDefense 可拆式擋水插板，現場想把核定底檻省略，因為門口看起來大致水平。但沿預定密封線已有伸縮縫及裂隙。哪項判定合理？",
+    "options": [
+      "先確認核定連續密封面，不能以大致水平接受省檻",
+      "只要平均標高符合就可以省檻",
+      "只要側框是同一廠牌就不必看地面",
+      "增加擋板層數就可填平底部裂隙"
+    ],
+    "answer": 0,
+    "solution": "原廠對可省底檻列有非常平整光滑且無變化、接縫或裂紋等條件。地坪看似水平不代表插板底部整線能貼合；如有題設裂隙或變位縫，須按核定詳圖確認如何提供合適的底部接觸面。",
+    "explanation": "原廠對可省底檻列有非常平整光滑且無變化、接縫或裂紋等條件。地坪看似水平不代表插板底部整線能貼合；如有題設裂隙或變位縫，須按核定詳圖確認如何提供合適的底部接觸面。",
+    "optionExplanations": [
+      "正確：檢查全線能否形成連續的密封承面",
+      "平均值不能顯示局部開口",
+      "側框品牌無法修正底面裂隙",
+      "加板不會填掉地面的不連續"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PS Flood Barriers｜HydroDefense 可卸插板與底檻條件",
+        "url": "https://www.psfloodbarriers.com/product/hydrodefense-flood-plank/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2957",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2957,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板槽框、底檻與密封查驗",
+    "question": "某門口配置可卸式側框，送達的材料卻是只能按永久側框工法使用的接縫密封料。如何查驗？",
+    "options": [
+      "任何密封材可交換，因都會凝固",
+      "按可拆與永久界面的不同核定材料查核，不能照搬永久做法",
+      "將接合處保留不封，因門檻已封",
+      "只在拆卸後將膠加熱重用即可"
+    ],
+    "answer": 1,
+    "solution": "FP535 指南把永久側框及可卸側框的指定填封方式分開，因一種長設於開口，另一種要能依工程運用拆復。即使都在同一邊框，也不能用固化狀態相近當作同等；須按核定的接合用途選料。",
+    "explanation": "FP535 指南把永久側框及可卸側框的指定填封方式分開，因一種長設於開口，另一種要能依工程運用拆復。即使都在同一邊框，也不能用固化狀態相近當作同等；須按核定的接合用途選料。",
+    "optionExplanations": [
+      "凝固本身不能判斷可拆與適用性",
+      "正確：以原設的使用狀態決定相容界面材料",
+      "側框靠牆仍有必須防護的連接處",
+      "重用不符合指定材料的安裝證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PS Flood Barriers｜FP535 Flood Plank Wall System 原廠操作安裝手冊（PDF）",
+        "url": "https://www.psindustries.com/wp-content/uploads/sites/4/2018/11/FP535-FLOOD-PLANK-WALL-SYSTEM-OM-050119.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2958",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2958,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板槽框、底檻與密封查驗",
+    "question": "PS 端部側框安裝完成後，底部多出的填縫料結成凸點，正位於第一片插板底墊壓合帶。什麼處置適當？",
+    "options": [
+      "凸點越多越容易形成連續封閉",
+      "只把第一片插板換成較短尺寸",
+      "依原廠清除會妨礙底墊貼合的多餘材料，再查連續接觸",
+      "用面漆把凸點塗成底檻顏色"
+    ],
+    "answer": 2,
+    "solution": "側框周界的填封有其用途，但溢出的材料若留在底墊壓合線上，會讓插板局部抬起而在鄰近處留下縫。產品指南要求清理會妨礙底墊密封的餘材，完工應再查沿底檻的接觸是否連續。",
+    "explanation": "側框周界的填封有其用途，但溢出的材料若留在底墊壓合線上，會讓插板局部抬起而在鄰近處留下縫。產品指南要求清理會妨礙底墊密封的餘材，完工應再查沿底檻的接觸是否連續。",
+    "optionExplanations": [
+      "凸點可能形成局部高點而破壞平整接觸",
+      "縮短插板會改變兩端咬合，不處理底墊凸點",
+      "正確：修正實際干涉並驗證底部貼合",
+      "漆色不會讓凸點消失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PS Flood Barriers｜FP535 Flood Plank Wall System 原廠操作安裝手冊（PDF）",
+        "url": "https://www.psindustries.com/wp-content/uploads/sites/4/2018/11/FP535-FLOOD-PLANK-WALL-SYSTEM-OM-050119.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2959",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2959,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板槽框、底檻與密封查驗",
+    "question": "可拆卸側框的牆上螺紋埋件平常不裝框，原廠有尼龍塞。物業想讓螺孔常開以節省動作。何者符合查驗？",
+    "options": [
+      "露出孔才能證明埋件已安裝，不得封護",
+      "只要插板在倉庫，螺紋可不維護",
+      "在平常時以永久砂漿填死埋件較牢",
+      "保留原配保護塞，並把卸下與復裝列入核定流程"
+    ],
+    "answer": 3,
+    "solution": "產品對可卸側框的固定點提供不用時的保護塞。保留可拆護件是為維護螺紋及後續復裝順利，不是永久封死。交付確認螺孔覆護、配件存放及相對位置，有助在之後乾式試裝時確定連接功能。",
+    "explanation": "產品對可卸側框的固定點提供不用時的保護塞。保留可拆護件是為維護螺紋及後續復裝順利，不是永久封死。交付確認螺孔覆護、配件存放及相對位置，有助在之後乾式試裝時確定連接功能。",
+    "optionExplanations": [
+      "埋件可藉紀錄查驗，裸孔不是必要",
+      "固定介面仍是能否復裝的一部分",
+      "永久砂漿會妨礙將來使用",
+      "正確：按製品用途兼顧日常保護及拆裝"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PS Flood Barriers｜FP535 Flood Plank Wall System 原廠操作安裝手冊（PDF）",
+        "url": "https://www.psindustries.com/wp-content/uploads/sites/4/2018/11/FP535-FLOOD-PLANK-WALL-SYSTEM-OM-050119.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2960",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2960,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板槽框、底檻與密封查驗",
+    "question": "一組多跨插板中柱底座還沒修平，預埋座表面較兩側底檻突出；其標高測量只在單一座中心完成。下一步應查什麼？",
+    "options": [
+      "核對底座與相鄰密封面是否齊平及連續，不只量中心點",
+      "把兩側地面磨成向門口傾斜即可",
+      "只查中柱是否垂直，不看底部",
+      "用較多板片將偏差壓下去"
+    ],
+    "answer": 0,
+    "solution": "中柱座位於兩跨插板之間，原廠要求與毗鄰的密封面齊平。單一點高程正常，仍不能保證兩者交接無凸起；應按核定圖量查相鄰平面與接續狀態，避免底部密封跨過不合適的高低差。",
+    "explanation": "中柱座位於兩跨插板之間，原廠要求與毗鄰的密封面齊平。單一點高程正常，仍不能保證兩者交接無凸起；應按核定圖量查相鄰平面與接續狀態，避免底部密封跨過不合適的高低差。",
+    "optionExplanations": [
+      "正確：核對分跨介面的平整及連續",
+      "改地面坡向不保證座緣相齊",
+      "柱垂直度不能代替相鄰地坪剖面",
+      "增加板層不會消除底座凸出"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PS Flood Barriers｜FP535 Flood Plank Wall System 原廠操作安裝手冊（PDF）",
+        "url": "https://www.psindustries.com/wp-content/uploads/sites/4/2018/11/FP535-FLOOD-PLANK-WALL-SYSTEM-OM-050119.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2961",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2961,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板槽框、底檻與密封查驗",
+    "question": "施工圖列明一道外牆在中柱處有斜撐及銷件。新到的斜撐有連接銷，遺漏指定的銷端防脫件。幾何試裝看似對得上，能否放行？",
+    "options": [
+      "銷件能插入就代表可防脫",
+      "依核定複查完整的鎖止件，不能以試裝外觀認定可用",
+      "在斜撐上貼一張保護貼就是防脫",
+      "更換擋板外觀色碼可減少脫落"
+    ],
+    "answer": 1,
+    "solution": "原廠的中柱斜撐有配套銷與防脫部件，裝得進孔不能證明銷在已核定的位置上有防退出功能。試裝應實際清點連接件成套，缺少該件須按核定資料補整，不應先驗收已完成支撐。",
+    "explanation": "原廠的中柱斜撐有配套銷與防脫部件，裝得進孔不能證明銷在已核定的位置上有防退出功能。試裝應實際清點連接件成套，缺少該件須按核定資料補整，不應先驗收已完成支撐。",
+    "optionExplanations": [
+      "幾何對孔與保持銷的位置不同",
+      "正確：查到防脫構造才證明支撐組件齊備",
+      "貼紙不是能保持銷件的配套構造",
+      "外觀無法讓連接件保留在孔中"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PS Flood Barriers｜FP535 Flood Plank Wall System 原廠操作安裝手冊（PDF）",
+        "url": "https://www.psindustries.com/wp-content/uploads/sites/4/2018/11/FP535-FLOOD-PLANK-WALL-SYSTEM-OM-050119.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2962",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2962,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板槽框、底檻與密封查驗",
+    "question": "FPS 擋板擬裝在通往外部通道的單向密封門洞，製作圖把側軌的水壓方向誤標相反。要在送出施工圖前優先查什麼？",
+    "options": [
+      "不管方向，板件只要能上下滑就好",
+      "只比較擋板兩面的漆色",
+      "查核預期受水面與原廠側軌壓向密封件的配置相符",
+      "由現場把兩側密封條全部剪掉"
+    ],
+    "answer": 2,
+    "solution": "題設側軌構造利用預期來水將插板推向設計的密封接觸面，因此一定要先找到實際受水側。即使插板仍能落入軌道，反向配置仍可能偏離原設計功能；審查要看剖面的受水及密封關係。",
+    "explanation": "題設側軌構造利用預期來水將插板推向設計的密封接觸面，因此一定要先找到實際受水側。即使插板仍能落入軌道，反向配置仍可能偏離原設計功能；審查要看剖面的受水及密封關係。",
+    "optionExplanations": [
+      "滑入只證明幾何可能就位",
+      "銅色或鋁色不指出受水面",
+      "正確：依原廠注意事項確認受水方向和對應密封",
+      "移除密封件破壞核定構造"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flood Protection Solutions｜側軌朝向、壓合與底座安裝指南",
+        "url": "https://www.floodprotectionsolutions.co.uk/knowledge-base/guides/flood-barrier-installation-guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2963",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2963,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板槽框、底檻與密封查驗",
+    "question": "以核定詳圖的門洞永久側框為例，監造檢查記錄側框上下端之間高差正常，但兩支側框間隔在上、中、下不同。何者最適合釐清插板相容？",
+    "options": [
+      "只看單根框體的垂直標高",
+      "用工人能斜放板件證明所有尺寸都符合",
+      "把中部間距沿用成所有高度的數值",
+      "依首支框的基準重測第二支框的實際距離及平行吻合情況"
+    ],
+    "answer": 3,
+    "solution": "產品手冊指示第二支側框位置依已安裝的第一支和核定尺寸定出。單支量測不代表整道槽對向位置正確；若多個高度的間距不一致，應按相對基準查板端能否依規定正確插入並均勻閉合。",
+    "explanation": "產品手冊指示第二支側框位置依已安裝的第一支和核定尺寸定出。單支量測不代表整道槽對向位置正確；若多個高度的間距不一致，應按相對基準查板端能否依規定正確插入並均勻閉合。",
+    "optionExplanations": [
+      "單框資訊不能反映對向槽之間的變化",
+      "斜放能進去不等於完成後配合",
+      "只量中高可能漏掉兩端變化",
+      "正確：確認成對側框相對位置及指定間距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PS Flood Barriers｜FP535 Flood Plank Wall System 原廠操作安裝手冊（PDF）",
+        "url": "https://www.psindustries.com/wp-content/uploads/sites/4/2018/11/FP535-FLOOD-PLANK-WALL-SYSTEM-OM-050119.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2964",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2964,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板槽框、底檻與密封查驗",
+    "question": "上鎖前依 FP535 試裝作業確認左右端地面量至上板：左端 612 毫米、右端 624 毫米。若題設僅按該手冊兩端差須在 1/4 吋內、1 吋為 25.4 毫米判斷，何者正確？",
+    "options": [
+      "端差 12 毫米，大於約 6.35 毫米，需查均勻壓縮",
+      "端差 6 毫米，在容許範圍內",
+      "端差 24 毫米，大於 25.4 毫米",
+      "兩端平均 618 毫米，故一定合格"
+    ],
+    "answer": 0,
+    "solution": "量到的兩端值相減為十二毫米，而四分之一吋換算六點三五毫米。由於此數用於兩端壓縮均勻性，須比較量值差，不可拿平均高程作允收。正式檢查仍應依核定工具、順序和荷重條件。",
+    "explanation": "量到的兩端值相減為十二毫米，而四分之一吋換算六點三五毫米。由於此數用於兩端壓縮均勻性，須比較量值差，不可拿平均高程作允收。正式檢查仍應依核定工具、順序和荷重條件。",
+    "optionExplanations": [
+      "正確：端差及允差換算皆符合題設推論",
+      "把端點差誤再除二",
+      "端點差不是二十四，而且二十四小於二十五點四",
+      "平均值看不出兩端實際相差多少"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PS Flood Barriers｜FP535 Flood Plank Wall System 原廠操作安裝手冊（PDF）",
+        "url": "https://www.psindustries.com/wp-content/uploads/sites/4/2018/11/FP535-FLOOD-PLANK-WALL-SYSTEM-OM-050119.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2965",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2965,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板槽框、底檻與密封查驗",
+    "question": "試裝時，插板已經一共放上三片；第二片下的墊條短段離開下片。工頭打算先把剩餘插板全放好，再靠最上面夾緊。按 FP535 指引應怎麼做？",
+    "options": [
+      "先放完能節省進度，有縫再等夾力修正",
+      "對不連續的第二片先取下重新就位，確認接觸後才續放",
+      "用頂片重量取代各片之間的檢查",
+      "只要最上方平整便放行下面各層"
+    ],
+    "answer": 1,
+    "solution": "系統要求每一片與下片形成連續均勻的墊條接觸，若本層尚未妥善就位，須先修正再往上組疊。後續夾具是壓縮整套構造，不是可以蓋住已知局部缺陷的理由，也不應依總高度推定各道都完好。",
+    "explanation": "系統要求每一片與下片形成連續均勻的墊條接觸，若本層尚未妥善就位，須先修正再往上組疊。後續夾具是壓縮整套構造，不是可以蓋住已知局部缺陷的理由，也不應依總高度推定各道都完好。",
+    "optionExplanations": [
+      "疊高後更難確定局部缺陷是否仍存在",
+      "正確：在可及時修正並再次確認界面",
+      "重量不能代替墊條位置與接觸檢查",
+      "上板水平不代表中途各縫皆連續"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PS Flood Barriers｜FP535 Flood Plank Wall System 原廠操作安裝手冊（PDF）",
+        "url": "https://www.psindustries.com/wp-content/uploads/sites/4/2018/11/FP535-FLOOD-PLANK-WALL-SYSTEM-OM-050119.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2966",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2966,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板槽框、底檻與密封查驗",
+    "question": "維護人員把第一片及中間片看成外觀相同而混放。PS 清冊卻將兩類分別列出。何種存放與發料安排較妥？",
+    "options": [
+      "按銘板最亮的一面挑第一片就足夠",
+      "同長的一律編相同編號",
+      "按核定的底層型號與配套密封端識別，不只比長度",
+      "將所有片的墊條拔掉，發料自然不會混"
+    ],
+    "answer": 2,
+    "solution": "底層板承接底檻而中間板主要與下方另一片相接；原廠按不同位置列出各片及其墊材。收納若只以板長相同合併，可能讓正確下口無法配到底檻，須保留位置標示並照核定清單領用。",
+    "explanation": "底層板承接底檻而中間板主要與下方另一片相接；原廠按不同位置列出各片及其墊材。收納若只以板長相同合併，可能讓正確下口無法配到底檻，須保留位置標示並照核定清單領用。",
+    "optionExplanations": [
+      "表面亮暗不能辨識墊條方向與用途",
+      "同一長度仍有層次及密封位置差別",
+      "正確：保持每片水密介面的正確分工",
+      "移除原配密封條會破壞構造"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PS Flood Barriers｜FP535 Flood Plank Wall System 原廠操作安裝手冊（PDF）",
+        "url": "https://www.psindustries.com/wp-content/uploads/sites/4/2018/11/FP535-FLOOD-PLANK-WALL-SYSTEM-OM-050119.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2967",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2967,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板槽框、底檻與密封查驗",
+    "question": "某可卸擋水板工程的側框背後按核定要與牆形成全高密封，工人只在螺絲部位周圍抹膠。何者合理？",
+    "options": [
+      "點狀膠夠厚便會等效為整條側封",
+      "只要下端打膠就能阻隔牆上的側滲",
+      "尚未通水所以看不出漏，毋需判定",
+      "依核定圖查側框背緣的連續密封，螺孔旁點膠不能代替"
+    ],
+    "answer": 3,
+    "solution": "產品側框與既有牆體之間的水路可能經由兩固定螺絲中間的開口繞過擋板。設計要求的是由上到下的周界連接，而非僅填滿螺絲接點；要在可見時核對封膠線能否延續。",
+    "explanation": "產品側框與既有牆體之間的水路可能經由兩固定螺絲中間的開口繞過擋板。設計要求的是由上到下的周界連接，而非僅填滿螺絲接點；要在可見時核對封膠線能否延續。",
+    "optionExplanations": [
+      "點狀施作仍可能留出點與點之間縫隙",
+      "底部不能取代側框和牆的高程範圍",
+      "尚未淋濕不表示構造已符合要求",
+      "正確：完整核對封密線與實體接合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PS Flood Barriers｜FP535 Flood Plank Wall System 原廠操作安裝手冊（PDF）",
+        "url": "https://www.psindustries.com/wp-content/uploads/sites/4/2018/11/FP535-FLOOD-PLANK-WALL-SYSTEM-OM-050119.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2968",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2968,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板槽框、底檻與密封查驗",
+    "question": "間隔可拆中柱的方案要在新澆的混凝土底部先放預埋底座。包商只請監造完工後以插板能不能入槽驗收，忽略澆置中位置控制。哪種前後檢查較好？",
+    "options": [
+      "澆置前與拆模後都核對基準線、中心位置及標高，確保實測符合核定",
+      "只在混凝土尚未施工前照相一次",
+      "試裝時如果卡住再把板裁短即可",
+      "只要預埋件外觀沒有生鏽就不須複測"
+    ],
+    "answer": 0,
+    "solution": "預埋座是往後中柱復裝的定位介面，位置偏移會連帶影響兩跨的板長及對位。應在澆置前核對放樣和固定，再於完成後複量實際位置和標高，確認和核定圖吻合，不能把裁短插板當作修復預埋偏差。",
+    "explanation": "預埋座是往後中柱復裝的定位介面，位置偏移會連帶影響兩跨的板長及對位。應在澆置前核對放樣和固定，再於完成後複量實際位置和標高，確認和核定圖吻合，不能把裁短插板當作修復預埋偏差。",
+    "optionExplanations": [
+      "正確：有施工前及固定後兩個有用的查驗時點",
+      "照片未提供完工坐標或標高",
+      "裁短可能造成另一側無法正常咬接",
+      "無鏽不能證明已放在正確位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PS Flood Barriers｜FP535 Flood Plank Wall System 原廠操作安裝手冊（PDF）",
+        "url": "https://www.psindustries.com/wp-content/uploads/sites/4/2018/11/FP535-FLOOD-PLANK-WALL-SYSTEM-OM-050119.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2969",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2969,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板槽框、底檻與密封查驗",
+    "question": "相鄰兩道門使用可卸擋水板，拿來的兩組板外觀一樣，但核定圖說兩側軌間距不同。適合的交付安排為何？",
+    "options": [
+      "只以板片數量相同作為領用方式",
+      "關聯板組和開口編號，依各自尺寸配對並做乾式試裝",
+      "兩組板先混合堆放，必要時任意試",
+      "所有板都改用較寬的尺寸，讓現場再修"
+    ],
+    "answer": 1,
+    "solution": "可卸件是在平時離開開口的備用構件，存放與回裝必須能從標識追到對應側軌和尺寸。外觀相同不能代表能共同使用；交付以各組開口清冊和乾式試裝複核後，才可避免備錯或拿錯板組。",
+    "explanation": "可卸件是在平時離開開口的備用構件，存放與回裝必須能從標識追到對應側軌和尺寸。外觀相同不能代表能共同使用；交付以各組開口清冊和乾式試裝複核後，才可避免備錯或拿錯板組。",
+    "optionExplanations": [
+      "片數無法決定端部對槽的長度",
+      "正確：保留實際配對並以原口試裝",
+      "混放增加誤部署風險",
+      "多留尺寸再切未符合核定板件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-936｜非住宅建築乾式防洪板及維護，技術手冊（PDF）",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/fema_p-936_floodproofing_non-residential_buiildings_110618pdf.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2970",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2970,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板交付、乾式演練與保養",
+    "question": "PS 插板試裝拆下後，為將整組塞進窄架，工人把各片密封墊互相抵壓綁緊長期保存。原廠存放原則是哪一項？",
+    "options": [
+      "綁到完全收扁才不會發霉",
+      "短期試裝是否接觸決定長期是否可疊壓",
+      "收納時讓密封墊不受持續壓迫，避免定型變形",
+      "把密封墊割平以節省架內空間"
+    ],
+    "answer": 2,
+    "solution": "產品操作手冊將擋板在使用時的壓合，與卸下後的倉儲要求分開。密封墊若長時間受包材或另一片板壓住，可能變形而難以恢復正確接觸。應讓密封墊不受擠壓並按設計配置存放。",
+    "explanation": "產品操作手冊將擋板在使用時的壓合，與卸下後的倉儲要求分開。密封墊若長時間受包材或另一片板壓住，可能變形而難以恢復正確接觸。應讓密封墊不受擠壓並按設計配置存放。",
+    "optionExplanations": [
+      "壓扁不會增加產品保存效果",
+      "短暫試裝接觸與長期儲放不同",
+      "正確：依原廠保護墊料可供下一次可靠就位",
+      "削改改變原配墊條形狀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PS Flood Barriers｜FP535 Flood Plank Wall System 原廠操作安裝手冊（PDF）",
+        "url": "https://www.psindustries.com/wp-content/uploads/sites/4/2018/11/FP535-FLOOD-PLANK-WALL-SYSTEM-OM-050119.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2971",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2971,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板交付、乾式演練與保養",
+    "question": "定期檢查發現 PS 側框和插板都外觀整齊；其中兩段墊條雖沒有明顯破裂，卻從附著面起翹。下列何者最適合？",
+    "options": [
+      "沒有裂痕就是合格，不必管黏附",
+      "用尺量側框直度就等於驗了墊條",
+      "把起翹的墊條翻面再用而不處理",
+      "將黏附連續性另列為缺失，不和表面完整混為一談"
+    ],
+    "answer": 3,
+    "solution": "原廠檢查項目除看墊條損傷，還要求查黏著是否連續、位置及壓縮是否正常。表面沒有裂口不表示底部仍固定在正確位置；起翹應按製品手冊或工程規定處理，而不是由外觀判定可放行。",
+    "explanation": "原廠檢查項目除看墊條損傷，還要求查黏著是否連續、位置及壓縮是否正常。表面沒有裂口不表示底部仍固定在正確位置；起翹應按製品手冊或工程規定處理，而不是由外觀判定可放行。",
+    "optionExplanations": [
+      "裂紋只是一種缺失而非唯一條件",
+      "側框直度無法證明墊條黏牢",
+      "翻面沒有恢復核定位置與貼合",
+      "正確：依規定分別查墊料完整與附著"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PS Flood Barriers｜FP535 Flood Plank Wall System 原廠操作安裝手冊（PDF）",
+        "url": "https://www.psindustries.com/wp-content/uploads/sites/4/2018/11/FP535-FLOOD-PLANK-WALL-SYSTEM-OM-050119.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2972",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2972,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板交付、乾式演練與保養",
+    "question": "PS 擋水板拆下後在密封墊發現泥砂，保養人員打算用金屬刷和強溶劑刷洗到發亮。依手冊何者應先做？",
+    "options": [
+      "使用手冊指定的柔軟清潔方式去除污物，不讓清洗傷到墊材",
+      "硬刷才確保真正去掉所有磨粒",
+      "不理會泥砂，留待下一次壓緊把它擠出去",
+      "用更粗的粒料摩擦以保持外表平滑"
+    ],
+    "answer": 0,
+    "solution": "手冊對墊條清潔採用柔軟布料及溫水等適用處理，須將影響密封的泥砂移除。金屬刷與未經確認的強溶劑可能磨損或侵蝕材料；保養要恢復墊材能接觸的狀態，不以表面發亮為驗收標準。",
+    "explanation": "手冊對墊條清潔採用柔軟布料及溫水等適用處理，須將影響密封的泥砂移除。金屬刷與未經確認的強溶劑可能磨損或侵蝕材料；保養要恢復墊材能接觸的狀態，不以表面發亮為驗收標準。",
+    "optionExplanations": [
+      "正確：符合指定清潔方法並避免新損傷",
+      "硬刷有刮傷或撕裂墊料的風險",
+      "夾入泥砂可能形成漏路或磨耗",
+      "磨料不會保留原密封面品質"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PS Flood Barriers｜FP535 Flood Plank Wall System 原廠操作安裝手冊（PDF）",
+        "url": "https://www.psindustries.com/wp-content/uploads/sites/4/2018/11/FP535-FLOOD-PLANK-WALL-SYSTEM-OM-050119.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2973",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2973,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板交付、乾式演練與保養",
+    "question": "外側門邊擋水板已經乾式試裝順暢，交付資料卻只有主管手機上的配件位置照片，沒有安裝通訊資料或例行試裝安排。哪項補件最符合 FEMA 指南邏輯？",
+    "options": [
+      "保留照片但移除所有查核計畫",
+      "交付能被相關人員找到的安裝與保養計畫，標明存放處和例行試裝",
+      "只記擋板最高度即可代理維護計畫",
+      "在緊急狀況發生才第一次向各人說明安裝"
+    ],
+    "answer": 1,
+    "solution": "FEMA 提醒可拆式防洪件的效益取決於能否在核定時機實際部署，並建議訂出存放、裝設、保存、檢查及定期演練計畫。單有完工照片不足以讓後續人員發現配件位置或知道如何進行定期試裝。",
+    "explanation": "FEMA 提醒可拆式防洪件的效益取決於能否在核定時機實際部署，並建議訂出存放、裝設、保存、檢查及定期演練計畫。單有完工照片不足以讓後續人員發現配件位置或知道如何進行定期試裝。",
+    "optionExplanations": [
+      "照片對持續維護不是全套交付",
+      "正確：把物料、方法與人員操作條件整理齊備",
+      "板高只描述設備一項尺寸",
+      "等到需要時才首次說明不利及早修正缺失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-936｜非住宅建築乾式防洪板及維護，技術手冊（PDF）",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/fema_p-936_floodproofing_non-residential_buiildings_110618pdf.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2974",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2974,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板交付、乾式演練與保養",
+    "question": "某狹長入口停止營運後暫時變更外裝，門洞擋水板移到裝飾薄牆上的固定片。板片尺寸、側墊條都未變。進行驗收前優先釐清什麼？",
+    "options": [
+      "擋板同尺寸便不影響任何支承",
+      "只需重新做表面擦拭",
+      "重新核對開口周邊和連接的實際荷重傳遞到何處，不能視裝飾牆為原承重體",
+      "採較深顏色會降低側框負擔"
+    ],
+    "answer": 2,
+    "solution": "防洪插板所受水的作用要經端部支承轉給既有建築，以及相應的基礎或其他承重構件。連接改到裝飾薄牆會改變傳力途徑，即使板片和墊料都適用，也必須由核定程序確認新頭尾支承。",
+    "explanation": "防洪插板所受水的作用要經端部支承轉給既有建築，以及相應的基礎或其他承重構件。連接改到裝飾薄牆會改變傳力途徑，即使板片和墊料都適用，也必須由核定程序確認新頭尾支承。",
+    "optionExplanations": [
+      "尺寸相同不能保證更換的邊部有足夠承載",
+      "清潔不會驗證荷重怎樣傳遞",
+      "正確：以改動後的支承和既有結構重新評定",
+      "色澤沒有改變承壓或支承需求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-936｜非住宅建築乾式防洪板及維護，技術手冊（PDF）",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/fema_p-936_floodproofing_non-residential_buiildings_110618pdf.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2975",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2975,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板交付、乾式演練與保養",
+    "question": "驗收情境是假設門口插板全部封合，但開口旁固定通風孔仍在同一保護線以下且未納入任何防護。如何理解這次成果？",
+    "options": [
+      "擋板過關即可宣告整棟持續乾燥",
+      "若通風孔較小，水壓便永遠傳不進來",
+      "通風孔未關聯到擋板清單就不必查",
+      "擋板是局部構件，仍要逐一核對通風孔等旁路是否跨過核定防護界線"
+    ],
+    "answer": 3,
+    "solution": "可卸擋水板只阻擋設定位置的進水路徑，沒有自動封護同一保護線內外的其他孔口。乾式防護的驗收須以完整界線調查窗門、通風孔及其他接口，不應以單一門洞組件合格推論整體功能。",
+    "explanation": "可卸擋水板只阻擋設定位置的進水路徑，沒有自動封護同一保護線內外的其他孔口。乾式防護的驗收須以完整界線調查窗門、通風孔及其他接口，不應以單一門洞組件合格推論整體功能。",
+    "optionExplanations": [
+      "局部產品過關不能代表其他路徑",
+      "孔小仍可能有水流入",
+      "不在板件清單內仍是重要旁通界面",
+      "正確：按完整防護線核對各有可能漏水的位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-936｜非住宅建築乾式防洪板及維護，技術手冊（PDF）",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/fema_p-936_floodproofing_non-residential_buiildings_110618pdf.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2976",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2976,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板交付、乾式演練與保養",
+    "question": "核定多跨擋水插板的總內側控制線寬 3,240 毫米，中央座構造按題設占據 120 毫米，兩跨等寬。只計每跨淨開口，不計插入側槽的板料餘長，應得幾毫米？",
+    "options": [
+      "1,560 毫米",
+      "1,620 毫米",
+      "3,120 毫米",
+      "1,500 毫米"
+    ],
+    "answer": 0,
+    "solution": "兩跨淨開口應先從總控制線距扣掉中央構造寬度，剩三千一百二十毫米；平均分為兩跨即一千五百六十毫米。這是題設的通口寬度，不是訂購板全長，因未計搭進端槽所需的部分。",
+    "explanation": "兩跨淨開口應先從總控制線距扣掉中央構造寬度，剩三千一百二十毫米；平均分為兩跨即一千五百六十毫米。這是題設的通口寬度，不是訂購板全長，因未計搭進端槽所需的部分。",
+    "optionExplanations": [
+      "正確：先扣一次共用中柱，再按兩跨平分",
+      "把中柱位置當成零占寬",
+      "答的是兩跨清除中柱後的總和",
+      "將中央構造寬重複扣除一次"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PS Flood Barriers｜FP535 Flood Plank Wall System 原廠操作安裝手冊（PDF）",
+        "url": "https://www.psindustries.com/wp-content/uploads/sites/4/2018/11/FP535-FLOOD-PLANK-WALL-SYSTEM-OM-050119.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2977",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2977,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板交付、乾式演練與保養",
+    "question": "假設某乾式試裝需拆裝 3 組插板，每組 7 分鐘；開庫與搬運共需 9 分鐘，完裝交接檢查再需 6 分鐘。單一人員依序進行、不得並作，訓練計畫至少要列多少分鐘？",
+    "options": [
+      "30 分鐘",
+      "36 分鐘",
+      "27 分鐘",
+      "21 分鐘"
+    ],
+    "answer": 1,
+    "solution": "把三組裝設時間各七分鐘相加得到二十一，再計入開庫搬運九分鐘與完裝交接六分鐘，總計三十六。只看板片進槽時間會低估整個乾式演練的所需時間；這並非要求人在有實際水情時操作。",
+    "explanation": "把三組裝設時間各七分鐘相加得到二十一，再計入開庫搬運九分鐘與完裝交接六分鐘，總計三十六。只看板片進槽時間會低估整個乾式演練的所需時間；這並非要求人在有實際水情時操作。",
+    "optionExplanations": [
+      "只加了開庫搬運，漏掉交接檢查",
+      "正確：納入所有指定的依序工作",
+      "只加了完裝交接，漏掉搬運",
+      "只計三次裝設而漏整套附帶程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-936｜非住宅建築乾式防洪板及維護，技術手冊（PDF）",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/fema_p-936_floodproofing_non-residential_buiildings_110618pdf.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2978",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2978,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板交付、乾式演練與保養",
+    "question": "另一開口的可卸擋水板使用充氣式密封，供應商提出「看不到外露墊條，所以不需檢查維持密封狀態的設備」。何者合理？",
+    "options": [
+      "充氣件裝入板內即自然永遠保持壓力",
+      "配件不用檢查，因水壓會固定所有密封型式",
+      "依核定方案查氣壓維持及可監測性，不能只見插板已就位",
+      "用較重的插板代替原設維持氣壓裝置"
+    ],
+    "answer": 2,
+    "solution": "FEMA 指引特別區分充氣密封與自密壓縮密封，前者仰賴維持氣壓以阻隔水進入。完成查驗應包含核定的氣密、供氣或監測安排；若只看插板就位而漏查維持氣壓，仍未確認密封能運作。",
+    "explanation": "FEMA 指引特別區分充氣密封與自密壓縮密封，前者仰賴維持氣壓以阻隔水進入。完成查驗應包含核定的氣密、供氣或監測安排；若只看插板就位而漏查維持氣壓，仍未確認密封能運作。",
+    "optionExplanations": [
+      "藏於板內並不會消除失壓可能",
+      "不同密封型式另有維持作用的條件",
+      "正確：查對原系統的必要依賴及維護條件",
+      "自重不代表充氣密封可運行"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-936｜非住宅建築乾式防洪板及維護，技術手冊（PDF）",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/fema_p-936_floodproofing_non-residential_buiildings_110618pdf.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2979",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2979,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板交付、乾式演練與保養",
+    "question": "物業想把可拆擋水板與墊料移到更靠近門洞的戶外雨棚架，雖然每次翻取更快。怎樣權衡才能不漏安全存放條件？",
+    "options": [
+      "越靠近門洞就必定更好，不需看日照雨淋",
+      "存放位置只記座標，不記環境條件",
+      "只購買不鏽鋼螺絲就能避免墊材老化",
+      "核對乾式取用路徑及環境防護，避免戶外存放加速墊材劣化"
+    ],
+    "answer": 3,
+    "solution": "可卸組件應能及時領出，但 FEMA 也提醒戶外環境會加速墊料和防水材料劣化。擬改庫位時要把取用距離、保護條件及定期複查一起考量，不能單以搬運較近就否定防護需求。",
+    "explanation": "可卸組件應能及時領出，但 FEMA 也提醒戶外環境會加速墊料和防水材料劣化。擬改庫位時要把取用距離、保護條件及定期複查一起考量，不能單以搬運較近就否定防護需求。",
+    "optionExplanations": [
+      "接近門洞不是環境適用證明",
+      "庫位狀況直接影響構件可用性",
+      "不鏽鋼硬件不能保護彈性墊料",
+      "正確：同時考察取用與保存品質"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-936｜非住宅建築乾式防洪板及維護，技術手冊（PDF）",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/fema_p-936_floodproofing_non-residential_buiildings_110618pdf.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2980",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2980,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板交付、乾式演練與保養",
+    "question": "門洞插板施工完畢尚未經第一次乾式組裝，工班打算先把活動零件全部進倉，交付後才由物業自己組。按 FP535 手冊何者較妥？",
+    "options": [
+      "先按核定程序完成安裝檢查、測試及操作演練，再整理收存",
+      "只要活動件數量夠，就可先完全入庫",
+      "設計圖上畫過就不能再試裝",
+      "進倉後把材料標籤拆除即可避免誤會"
+    ],
+    "answer": 0,
+    "solution": "原廠建議完成安裝、測試與部署演練後再把活動板件存放。這時可以在沒有實際水情時發現缺件、裝配和密封配合問題，未做第一次試裝便進倉，則延後了發現缺點的時機。",
+    "explanation": "原廠建議完成安裝、測試與部署演練後再把活動板件存放。這時可以在沒有實際水情時發現缺件、裝配和密封配合問題，未做第一次試裝便進倉，則延後了發現缺點的時機。",
+    "optionExplanations": [
+      "正確：保留交付前的完整核驗與演練時點",
+      "件數不測到配件是否能復裝",
+      "圖面本身不能驗證施工後狀態",
+      "去掉標籤反而難以配回對應零件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PS Flood Barriers｜FP535 Flood Plank Wall System 原廠操作安裝手冊（PDF）",
+        "url": "https://www.psindustries.com/wp-content/uploads/sites/4/2018/11/FP535-FLOOD-PLANK-WALL-SYSTEM-OM-050119.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2981",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2981,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板交付、乾式演練與保養",
+    "question": "有兩套可拆式樑板，甲按頂舌、底槽及連續密封相扣，乙送來的替代板把舌槽上下對調。哪項查核最能說明不可只由外觀接近直接放行？",
+    "options": [
+      "插板兩面顏色相同就當同樣做法",
+      "核對上下舌槽、墊條及相鄰板能否依核定方向互合",
+      "把每片翻到任意方向就一定能封密",
+      "加大兩端側框高程即可改正所有板間關係"
+    ],
+    "answer": 1,
+    "solution": "止水插板的連續封密可能藉上舌嵌合相鄰片下部的帶墊凹槽形成。若替代板的上下作用改了位置，不一定仍能和已有板組或底檻配合；應實查相鄰接頭幾何及配套裝配方向。",
+    "explanation": "止水插板的連續封密可能藉上舌嵌合相鄰片下部的帶墊凹槽形成。若替代板的上下作用改了位置，不一定仍能和已有板組或底檻配合；應實查相鄰接頭幾何及配套裝配方向。",
+    "optionExplanations": [
+      "顏色與舌槽幾何無關",
+      "正確：把兩片組合的機械與密封接面一併查驗",
+      "任意翻面可能又顛倒密封墊的位置",
+      "側框高度不能更正上下件不匹配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flood Barrier Inc.｜StopLog 插板舌槽與墊條對接原理",
+        "url": "https://floodbarrier.com/flood-product/stoplog/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2982",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2982,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板交付、乾式演練與保養",
+    "question": "新開口擬試配單片可卸壓合式擋板，檢具運送時誤把整體外寬當洞口淨尺寸。哪個資料包最能預先防止同樣錯誤？",
+    "options": [
+      "只交一張面材色票",
+      "只提供底檻平均高程",
+      "分列洞口量測基準、側軌界面及實際產品外緣，按測量指南驗證",
+      "寫上「依現況」而不保留實測值"
+    ],
+    "answer": 2,
+    "solution": "量測指南須知道實際開口、周邊牆體及擋板所密合的表面。板或框的總外緣不能替代門口淨距；把每個數字的起訖基準對到圖上的裝配方向，才能在製作和驗收時避免將名目尺寸混用。",
+    "explanation": "量測指南須知道實際開口、周邊牆體及擋板所密合的表面。板或框的總外緣不能替代門口淨距；把每個數字的起訖基準對到圖上的裝配方向，才能在製作和驗收時避免將名目尺寸混用。",
+    "optionExplanations": [
+      "色票不能確定界面實際幾何",
+      "只量地面仍漏掉開口側邊基準",
+      "正確：保留量測定義與產品裝配的對應關係",
+      "無實測資料便難以稽核訂製尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flood Protection Solutions｜擋水板量測、側牆及地面條件",
+        "url": "https://www.floodprotectionsolutions.co.uk/flood-barriers/how-to-measure-and-install/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2983",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2983,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "可拆式擋水插板交付、乾式演練與保養",
+    "question": "固定框可卸式系統與全卸式系統外露時都可取走板片。營運組以「兩種都可拆板」為理由，認為正門施工後平常都不會留下任何側軌。怎麼審查？",
+    "options": [
+      "可取走板就表示所有側軌都能取走",
+      "只看板片拆完照片，框件不必核對",
+      "側軌顏色淡一點便視為全拆",
+      "依核定型式列清板、框、底檻與嵌件各自的平時留置狀態"
+    ],
+    "answer": 3,
+    "solution": "有些系統只取走封水面板，門邊框與底部構件仍永久附在開口；另有更完整可拆的選項。施工交付應清楚說明日常通行時各部件是否留下，不能從板片能拆推論整套沒有任何常設構件。",
+    "explanation": "有些系統只取走封水面板，門邊框與底部構件仍永久附在開口；另有更完整可拆的選項。施工交付應清楚說明日常通行時各部件是否留下，不能從板片能拆推論整套沒有任何常設構件。",
+    "optionExplanations": [
+      "板可移與框可移是不同構造屬性",
+      "只拍一面看不到所有常設零件",
+      "顏色不表示框是否留置",
+      "正確：列清每種構件的留置狀態才能交接"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Walz & Krenzer｜固定框、可卸板型擋水系統",
+        "url": "https://stopfloods.com/flood-barriers/removable-flood-barriers/"
+      },
+      {
+        "title": "PS Flood Barriers｜HydroDefense 全卸式選項",
+        "url": "https://www.psfloodbarriers.com/product/hydrodefense-flood-plank/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2356",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2356,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "共享辦公室想用加熱座椅處理冬季個別冷感。何者最能界定座椅能處理的問題？",
+    "options": [
+      "使同一樓層的空氣溫度全部相等",
+      "局部改變坐者接觸面熱交換，不等於提高全室供暖溫度",
+      "取代全室的主要換氣裝置",
+      "直接提高各個位置的平均輻射溫度"
+    ],
+    "answer": 1,
+    "solution": "加熱座面和靠背主要作用在接觸的身體區域，可能改善坐者的熱感，而空間的空氣和外窗輻射仍由其他系統及圍護條件決定。座椅不能當作送新風或讓全室均溫的裝置。",
+    "explanation": "加熱座面和靠背主要作用在接觸的身體區域，可能改善坐者的熱感，而空間的空氣和外窗輻射仍由其他系統及圍護條件決定。座椅不能當作送新風或讓全室均溫的裝置。",
+    "optionExplanations": [
+      "不靠座椅控制全室空氣分布",
+      "正確：局部熱接觸正是此類座椅的主要作用",
+      "設備不必搬運任何室外風",
+      "局部表面加熱不代表全室輻射場普遍上升"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CBE Berkeley｜Advanced Personal Comfort Systems Development and Testing",
+        "url": "https://cbe.berkeley.edu/research/personal-comfort-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2357",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2357,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "個人送風扇只從辦公室內部吸氣，使用者覺得比較涼。主管擬把每台扇出口的 25 m³/h 全部計為新風量，應如何審查？",
+    "options": [
+      "可算滿量，因出口在使用者臉旁",
+      "只要扇葉速度固定就能算進新風",
+      "不得把循環原有室內空氣當成室外進風，仍應驗證獨立新風供應",
+      "以二氧化碳儀器插電時間認定等量新風已送到"
+    ],
+    "answer": 2,
+    "solution": "題設風扇的入口和出口都在室內，提供局部風速而不提供室外空氣。新風須看實際室外來源及分配路徑，不能以有風感或循環扇的出風量抵銷機械通風原應負擔的換氣。",
+    "explanation": "題設風扇的入口和出口都在室內，提供局部風速而不提供室外空氣。新風須看實際室外來源及分配路徑，不能以有風感或循環扇的出風量抵銷機械通風原應負擔的換氣。",
+    "optionExplanations": [
+      "送到臉附近也未改變來源",
+      "轉速只和循環風有關",
+      "正確：熱舒適風感及通風是兩項不同服務",
+      "儀表運作本身不會輸送室外空氣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bauman 等｜工位桌面局部空調辦公室實地研究，OSTI 649445",
+        "url": "https://www.osti.gov/biblio/649445"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2358",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2358,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "三十個工位各有一台 15 W 個人熱舒適設備。在所比較的一小時內恰有 18 台全程啟用，其餘完全關閉；中央空調較未使用設備的對照少耗 0.46 kWh。只計兩者，這小時的淨節電是多少？",
+    "options": [
+      "0.19 kWh",
+      "0.27 kWh",
+      "0.46 kWh",
+      "0.73 kWh"
+    ],
+    "answer": 0,
+    "solution": "一小時的局部設備電量是十八乘十五瓦得到二百七十瓦時，等於零點二七度。題目給的是中央空調單獨節省量，須扣除局部新增用電才是淨效益，結果是零點一九度。",
+    "explanation": "一小時的局部設備電量是十八乘十五瓦得到二百七十瓦時，等於零點二七度。題目給的是中央空調單獨節省量，須扣除局部新增用電才是淨效益，結果是零點一九度。",
+    "optionExplanations": [
+      "正確：中央少用減去局部多用",
+      "這是新增的局部設備電量",
+      "未扣除工位設備",
+      "把局部新增當成另一項節電相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kim 等｜37 名辦公者個人舒適設備實地量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0360132318307078"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2359",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2359,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "工位設備滾動式使用。設施端想估算單一月份，不宜把銘牌上所有設備額定功率乘以全部上班時數；應額外記錄什麼？",
+    "options": [
+      "座椅椅腳顏色及數量",
+      "只有最高的一天用電",
+      "只量中央冷凍機出口水溫",
+      "使用檔位、實際啟用時間、占用及待機電量"
+    ],
+    "answer": 3,
+    "solution": "個人設備隨使用者到席、熱偏好和控制位置而變動。分檔功率配合時間紀錄可估出使用電量；閒置設備也可能持續待機。完整比對才不會把額定滿載當成日常操作，或省略所有休眠負載。",
+    "explanation": "個人設備隨使用者到席、熱偏好和控制位置而變動。分檔功率配合時間紀錄可估出使用電量；閒置設備也可能持續待機。完整比對才不會把額定滿載當成日常操作，或省略所有休眠負載。",
+    "optionExplanations": [
+      "和用電狀態不相干",
+      "最高值不足以代表常態",
+      "中央信息不能反算每張椅子的使用與待機",
+      "正確：必要資訊是每個功率狀態的時間與占用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kim 等｜37 名辦公者個人舒適設備實地量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0360132318307078"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2360",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2360,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "工位加熱椅的低檔 18 W 開兩小時、高檔 30 W 開半小時，另待機五小時為 1 W，其餘時間斷電。這張椅子當天耗多少電？",
+    "options": [
+      "36 Wh",
+      "51 Wh",
+      "56 Wh",
+      "63 Wh"
+    ],
+    "answer": 2,
+    "solution": "分開按功率乘以持續時間。低檔三十六瓦時，高檔十五瓦時，待機五瓦時，全部加總五十六瓦時。只有斷電其餘時段無需求能；不能把低檔和高檔直接當同時供電。",
+    "explanation": "分開按功率乘以持續時間。低檔三十六瓦時，高檔十五瓦時，待機五瓦時，全部加總五十六瓦時。只有斷電其餘時段無需求能；不能把低檔和高檔直接當同時供電。",
+    "optionExplanations": [
+      "僅計低檔",
+      "漏掉待機",
+      "正確：三種狀態各自積分再相加",
+      "這不是任何符合題設時段的加總"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kim 等｜37 名辦公者個人舒適設備實地量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0360132318307078"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2361",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2361,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "鄰座兩人同在一個空調分區，一人選擇座面加熱，另一人選桌上風扇。以設計調查角度，哪個解讀較合理？",
+    "options": [
+      "中央分區設定相同不代表每個工位條件或每個人的熱偏好相同",
+      "必定有一台設備接錯電",
+      "任何相反的選擇都證明室溫感測器壞掉",
+      "只要量到單一分區溫度就能預測兩人的選擇"
+    ],
+    "answer": 0,
+    "solution": "同一分區的局部風速、外窗輻射等條件可能不一致，使用者衣著、活動和主觀偏好也不同。兩種控制操作是調查線索，應和工位量測及個人回報合看，不能從相反操作就判定設備失效。",
+    "explanation": "同一分區的局部風速、外窗輻射等條件可能不一致，使用者衣著、活動和主觀偏好也不同。兩種控制操作是調查線索，應和工位量測及個人回報合看，不能從相反操作就判定設備失效。",
+    "optionExplanations": [
+      "正確：把局部熱環境與偏好差異都列入",
+      "沒有證據支持電路異常",
+      "不同偏好可出現在同一室溫",
+      "分區溫度不是個體完整熱感資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kim 等｜37 名辦公者個人舒適設備實地量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0360132318307078"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2362",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2362,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "工作椅的風扇把室內空氣送過靠背網布，不含冷媒或冷源。試用時人覺得涼。最直接的物理機制為何？",
+    "options": [
+      "風扇能把空氣絕對溫度降到室溫下五度",
+      "提高局部對流，條件適合時也可增進汗液蒸發散熱",
+      "椅子使全室空氣比熱提高",
+      "風一吹，屋頂日照熱就消失"
+    ],
+    "answer": 1,
+    "solution": "空氣流動使貼近人體的邊界層更易被帶走，在皮膚較暖且有利的濕度條件下可提高局部散熱。吸入的仍是室內空氣，所以這不等同把送風實際冷卻，也不能依主觀涼感推算室內顯熱負載。",
+    "explanation": "空氣流動使貼近人體的邊界層更易被帶走，在皮膚較暖且有利的濕度條件下可提高局部散熱。吸入的仍是室內空氣，所以這不等同把送風實際冷卻，也不能依主觀涼感推算室內顯熱負載。",
+    "optionExplanations": [
+      "沒有冷源，不可把風感當出風溫降",
+      "正確：是提高人體局部散熱的常見路徑",
+      "風扇不改變空氣的基本比熱",
+      "與屋頂外部熱傳不是同一機制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CBE Berkeley｜Advanced Personal Comfort Systems Development and Testing",
+        "url": "https://cbe.berkeley.edu/research/personal-comfort-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2363",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2363,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "每工位的桌面送風口設有方向調整，試用者表示手臂舒適但乾眼不適。若要定位原因，應優先做什麼？",
+    "options": [
+      "關閉其他工位的照明",
+      "比較全年全樓地板平均溫度",
+      "只記桌面送風裝置的總數",
+      "在實際坐姿比較不同出風方向的眼部風速並記錄不適回報"
+    ],
+    "answer": 3,
+    "solution": "局部舒適設備對身體不同部位可有不同效果。眼部附近流場可能因出風方向而改變，即使中央空調設定或手臂熱感沒有變動。以實際眼位和座姿測量，再配對使用者回報較能檢驗關聯。",
+    "explanation": "局部舒適設備對身體不同部位可有不同效果。眼部附近流場可能因出風方向而改變，即使中央空調設定或手臂熱感沒有變動。以實際眼位和座姿測量，再配對使用者回報較能檢驗關聯。",
+    "optionExplanations": [
+      "沒有針對氣流方向與眼位",
+      "宏觀平均會掩蓋局部氣流",
+      "設備數量反映不了單一位置的吹風",
+      "正確：把可改的出風因素與實際不適位置配對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bauman 等｜工位桌面局部空調辦公室實地研究，OSTI 649445",
+        "url": "https://www.osti.gov/biblio/649445"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2364",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2364,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "開放辦公室安裝個人舒適設備後欲擴大中央空調溫度設定範圍。原設全年冷暖空調用電 60,000 kWh，調整後 54,000 kWh；個人設備包含待機為 2,100 kWh。題意其他用電相同，淨節電率相對原空調用電為何？",
+    "options": [
+      "3.5%",
+      "10.0%",
+      "6.5%",
+      "13.5%"
+    ],
+    "answer": 2,
+    "solution": "中央端節省六千度，但原系統沒有的個人設備要再用二千一百度。總淨省三千九百度，相對題目指定的六萬度基準為百分之六點五。數值不能直接外推至沒有相同占用與設定的其他建築。",
+    "explanation": "中央端節省六千度，但原系統沒有的個人設備要再用二千一百度。總淨省三千九百度，相對題目指定的六萬度基準為百分之六點五。數值不能直接外推至沒有相同占用與設定的其他建築。",
+    "optionExplanations": [
+      "是個人裝置用電占基準的比例",
+      "只算中央端節省",
+      "正確：先扣局部設備的新增用電再除以基準",
+      "把新增負載誤當節電加總"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kim 等｜37 名辦公者個人舒適設備實地量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0360132318307078"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2365",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2365,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "公共討論區改用多位使用者輪流入座的加熱椅。若設計要求離席即停止加熱，最有用的場測是什麼？",
+    "options": [
+      "模擬進座、短離席、再次入座，比對占用訊號與設備功率紀錄",
+      "把椅子全天設定最高檔並只量平均室溫",
+      "量廠商海報上的待機標示面積",
+      "將一天中任一時段的中央冷凍機 COP 當成椅子關閉證據"
+    ],
+    "answer": 0,
+    "solution": "占用邏輯是實際動作順序，不是固定出的靜態功率。要在多種座位事件觀察是否正確關閉、何時復歸及偶發誤判，再和插座或裝置功率紀錄核對，才能確認不靠主觀燈號猜測。",
+    "explanation": "占用邏輯是實際動作順序，不是固定出的靜態功率。要在多種座位事件觀察是否正確關閉、何時復歸及偶發誤判，再和插座或裝置功率紀錄核對，才能確認不靠主觀燈號猜測。",
+    "optionExplanations": [
+      "正確：能查驗感測至設備實際輸出的一整段邏輯",
+      "沒有測到離席轉換",
+      "紙本尺寸與裝置控制沒有關係",
+      "中央主機指標不能辨識座椅狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kim 等｜37 名辦公者個人舒適設備實地量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0360132318307078"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2366",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2366,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "兩間相同辦公區測試局部送風。甲讓使用者選檔，乙一律固定風速；辦公室要看個人可控性是否有影響。哪項試驗設計最合理？",
+    "options": [
+      "甲同時更換成新窗及新主機，乙完全不改",
+      "保持其他熱環境條件接近，收集同一種問卷並記錄實際選檔和當下熱條件",
+      "把甲的送風口尺寸當主觀滿意度",
+      "只取各區一位同事下班後的看法"
+    ],
+    "answer": 1,
+    "solution": "要檢驗可控性的影響，應使工位條件、占用、量測方式和問卷時間接近，並記錄實際操作。若兩區其他條件變動很大，結果便可能來自原來的熱環境差異；非只比較設備有無。",
+    "explanation": "要檢驗可控性的影響，應使工位條件、占用、量測方式和問卷時間接近，並記錄實際操作。若兩區其他條件變動很大，結果便可能來自原來的熱環境差異；非只比較設備有無。",
+    "optionExplanations": [
+      "引入外窗和主機變動，不能隔離控制因素",
+      "正確：讓比較盡量只反映控制差異與實際操作",
+      "幾何尺寸不能當使用者評價",
+      "少量不對時的回報難以代表整體"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bauman 等｜工位桌面局部空調辦公室實地研究，OSTI 649445",
+        "url": "https://www.osti.gov/biblio/649445"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2367",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2367,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "研究表指出多位使用者在一個特定溫度區間對加熱或通風座椅滿意。建築業主想直接採其結果把每一類辦公空間的中央溫度範圍調得一樣寬。應如何判斷？",
+    "options": [
+      "只要椅子同色就能複製研究結果",
+      "沒有冷卻主機的空間可忽略全部熱舒適問題",
+      "以滿意度表直接推定同節能比",
+      "先核對設備型式、衣著、環境及占用等條件，試作驗證再決定"
+    ],
+    "answer": 3,
+    "solution": "研究結果對指定設備、試驗環境、使用者及操作方式有適用邊界。上班者的穿著和熱偏好不一，窗面與通風也會改變暴露，因此仍要按實際空間局部條件和主要系統回饋測試。",
+    "explanation": "研究結果對指定設備、試驗環境、使用者及操作方式有適用邊界。上班者的穿著和熱偏好不一，窗面與通風也會改變暴露，因此仍要按實際空間局部條件和主要系統回饋測試。",
+    "optionExplanations": [
+      "外觀不能保證熱力性能或控制相同",
+      "沒有主機仍有實際熱環境限制",
+      "滿意度不是直接等於能源效益",
+      "正確：透過試作檢查轉用條件與範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CBE Berkeley｜Advanced Personal Comfort Systems Development and Testing",
+        "url": "https://cbe.berkeley.edu/research/personal-comfort-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2368",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2368,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "共用座位的加熱設備資料中，佔用日常主觀滿意程度不高，但設備通電時間非常長。哪個下一步最能分辨「使用者需要」與「預設開啟」？",
+    "options": [
+      "把每天總電量換算成滿意度",
+      "只一次抄插座電壓",
+      "依時間把占用、手動／自動控制事件及同步問卷配對",
+      "將所有通電時數視為手動操作"
+    ],
+    "answer": 2,
+    "solution": "設備運轉可能由預設、遺留指令或自動控制造成，不能一律解讀為使用者偏好。將實際在座情形、誰觸發的檔位事件及當時回報對準時間，較能區分操作便利性和真實舒適需求。",
+    "explanation": "設備運轉可能由預設、遺留指令或自動控制造成，不能一律解讀為使用者偏好。將實際在座情形、誰觸發的檔位事件及當時回報對準時間，較能區分操作便利性和真實舒適需求。",
+    "optionExplanations": [
+      "耗電不代表有正向主觀感受",
+      "電壓不知道控制狀態",
+      "正確：時間配對可分辨持續預設與刻意使用",
+      "把自動控制錯解為使用者需求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kim 等｜37 名辦公者個人舒適設備實地量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0360132318307078"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2369",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2369,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "實驗員在穩態教具上令座面與接觸模型相差 5 K，接觸面積 0.10 m²，題設等效熱傳係數為 14 W/(m²·K)，忽略其他路徑。經接觸面傳熱功率為何？",
+    "options": [
+      "0.7 W",
+      "7 W",
+      "14 W",
+      "70 W"
+    ],
+    "answer": 1,
+    "solution": "接觸路徑的理想化熱量等於係數乘有效面積與溫差。代入十四乘零點一與五，得七瓦；這不是加熱椅的整機輸入功率，也不能從一處接觸的熱量直接求全身熱平衡。",
+    "explanation": "接觸路徑的理想化熱量等於係數乘有效面積與溫差。代入十四乘零點一與五，得七瓦；這不是加熱椅的整機輸入功率，也不能從一處接觸的熱量直接求全身熱平衡。",
+    "optionExplanations": [
+      "把溫差或面積再多除一個倍率",
+      "正確：以題設的面積與溫差乘係數",
+      "只抄係數，未轉成瓦特",
+      "漏掉零點一平方公尺"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CBE Berkeley｜Advanced Personal Comfort Systems Development and Testing",
+        "url": "https://cbe.berkeley.edu/research/personal-comfort-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2370",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2370,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "設計者用一只設於樓層回風口的感測器回報個人桌面送風效果。若目標是比較風流是否真正作用於使用者，應另配置什麼？",
+    "options": [
+      "在代表座位的軀幹或頭部附近按姿勢量測風速及局部空氣狀態",
+      "放更大口徑的回風溫度計",
+      "將室外風速當成每張桌的出風接收值",
+      "只量末端入口靜壓，不觀察近身區"
+    ],
+    "answer": 0,
+    "solution": "回風口資料由許多位置混合，不能代替辦公者真正承受的局部風速。桌邊氣流還會被人體、桌板與隔屏改變，應量近身座位區並說明風口方向及動作，以支持舒適評估。",
+    "explanation": "回風口資料由許多位置混合，不能代替辦公者真正承受的局部風速。桌邊氣流還會被人體、桌板與隔屏改變，應量近身座位區並說明風口方向及動作，以支持舒適評估。",
+    "optionExplanations": [
+      "正確：以使用者位置直接估算局部暴露",
+      "風道溫度資料無法定位近身流速",
+      "室外風速和分區桌邊風速不等同",
+      "入口靜壓不能判定人體附近哪裡受到風"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bauman 等｜工位桌面局部空調辦公室實地研究，OSTI 649445",
+        "url": "https://www.osti.gov/biblio/649445"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2371",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2371,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "局部熱舒適試驗報告把兩區「累計按鍵次數」相同寫成「加熱功耗與熱偏好都相同」。何者能指出缺漏？",
+    "options": [
+      "按鍵次數等於瓦時，沒有缺漏",
+      "只要兩區人數相同，頻率必等同強度",
+      "零按鍵便肯定沒有用電",
+      "按鍵事件不指明各檔位持續時間、設備功率，也不等同熱感"
+    ],
+    "answer": 3,
+    "solution": "按一次可能維持不同檔位任意長的時間，觸發之後的輸出也可能由自動控制調整。要推估能耗須按功率和時間積分，了解偏好則需結合時點與主觀回報，不能用按鍵總數替代。",
+    "explanation": "按一次可能維持不同檔位任意長的時間，觸發之後的輸出也可能由自動控制調整。要推估能耗須按功率和時間積分，了解偏好則需結合時點與主觀回報，不能用按鍵總數替代。",
+    "optionExplanations": [
+      "計數與能量單位不同",
+      "人數相同不保證檔位和時間相同",
+      "待機或自動模式可不按鍵就運轉",
+      "正確：用電與偏好皆需額外證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kim 等｜37 名辦公者個人舒適設備實地量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0360132318307078"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2372",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2372,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "兩組辦公桌設備均為低功率個人舒適用品，旁座卻回報一個選型的風聲持續干擾說話。對採購決策較適當的建議？",
+    "options": [
+      "只用功耗最小一項評比",
+      "除了本席熱感，也按實際檔位評估並列工位的聲環境",
+      "認為聲音與人體散熱都是同一指標",
+      "以散熱效率取代所有使用者回報"
+    ],
+    "answer": 1,
+    "solution": "樓面中央空調與工位設備共同影響辦公條件。運轉聲可能影響附近未選擇啟用裝置的人，不能只看低功耗或本席涼感。可於常用檔位在鄰座做量測和使用調查，並檢核安靜使用情境。",
+    "explanation": "樓面中央空調與工位設備共同影響辦公條件。運轉聲可能影響附近未選擇啟用裝置的人，不能只看低功耗或本席涼感。可於常用檔位在鄰座做量測和使用調查，並檢核安靜使用情境。",
+    "optionExplanations": [
+      "漏掉聲音對鄰近工位的影響",
+      "正確：將外溢聲影響納入實際使用條件",
+      "聲學和人體熱交換需分開評估",
+      "使用者回報提供量測不能完整描述的干擾"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bauman 等｜工位桌面局部空調辦公室實地研究，OSTI 649445",
+        "url": "https://www.osti.gov/biblio/649445"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2373",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2373,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "某工位風扇額定 10 W，當月共 160 小時可使用，其中 25% 為使用者實際運轉；另外期間待機 0.5 W，月內其他時間切斷。當月合計用電為何？",
+    "options": [
+      "0.40 kWh",
+      "0.46 kWh",
+      "0.60 kWh",
+      "1.60 kWh"
+    ],
+    "answer": 1,
+    "solution": "運轉四十小時耗四百瓦時，剩餘一百二十小時待機加六十瓦時，合計四百六十瓦時，也就是零點四六度。額定功率不能套進全部可使用時段，關閉但仍待機也不等於零。",
+    "explanation": "運轉四十小時耗四百瓦時，剩餘一百二十小時待機加六十瓦時，合計四百六十瓦時，也就是零點四六度。額定功率不能套進全部可使用時段，關閉但仍待機也不等於零。",
+    "optionExplanations": [
+      "只計運轉，不含待機",
+      "正確：運轉和待機用電皆納入",
+      "與任何規定時數乘積不合",
+      "把所有時段誤算成以額定功率運轉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kim 等｜37 名辦公者個人舒適設備實地量測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0360132318307078"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2374",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2374,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "辦公區試辦個人舒適座椅後有人建議減少戶外風。案主的判斷依據只有「最近大家感覺空氣變新鮮」。怎麼處理？",
+    "options": [
+      "只要多人同意就能按比例減風",
+      "把送風風速增大即等同提高每人室外風量",
+      "分開評估知覺回報與客觀通風／空氣品質，不憑回報取消基本新風",
+      "只使用最低的溫度回報做人員換氣量"
+    ],
+    "answer": 2,
+    "solution": "空氣移動與熱感會影響感覺，覺得清爽不表示污染物已稀釋或新風符合要求。通風須有獨立證據，例如依設計與驗收方法查核室外風供給，再按需要評估空氣品質與使用者知覺。",
+    "explanation": "空氣移動與熱感會影響感覺，覺得清爽不表示污染物已稀釋或新風符合要求。通風須有獨立證據，例如依設計與驗收方法查核室外風供給，再按需要評估空氣品質與使用者知覺。",
+    "optionExplanations": [
+      "主觀認可不能代替換氣證據",
+      "局部風增大仍可只是再循環",
+      "正確：分清知覺與空氣品質的實際暴露",
+      "溫度回報和人均新風不是同一測量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bauman 等｜工位桌面局部空調辦公室實地研究，OSTI 649445",
+        "url": "https://www.osti.gov/biblio/649445"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2375",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2375,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "個人舒適設備與工位空調",
+    "question": "前測在冬天早晨工位靠窗人員穿外套，後測在同一工位但下午有西曬且穿短袖。調查報告想把舒適回報變動全歸給新裝座椅。最妥善應怎麼說？",
+    "options": [
+      "目前不能單獨歸因，應在相當的時段或控制條件下核對衣著與輻射變動",
+      "已足以證明所有季節都可放鬆中央設定",
+      "只需把前後座椅的顏色一致即可排除干擾",
+      "能以窗邊員工一票推得全棟節能率"
+    ],
+    "answer": 0,
+    "solution": "同一位置仍可能因時段而受不同日照與外窗輻射；衣著改變也造成散熱條件差異。要掌握個人設備帶來的效果，需控制或記錄相關外在因子並選擇時間條件可比較的配對觀察。",
+    "explanation": "同一位置仍可能因時段而受不同日照與外窗輻射；衣著改變也造成散熱條件差異。要掌握個人設備帶來的效果，需控制或記錄相關外在因子並選擇時間條件可比較的配對觀察。",
+    "optionExplanations": [
+      "正確：避免混淆設備與環境、衣著的作用",
+      "一組混有多條件差異的測試不足以外推",
+      "外觀一致無法控制影響熱感的因素",
+      "舒適回報不等同全棟能耗資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CBE Berkeley｜Advanced Personal Comfort Systems Development and Testing",
+        "url": "https://cbe.berkeley.edu/research/personal-comfort-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2874",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2874,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "同一教育園區內，甲由私立國小附設，乙由鄉公所設立；兩者皆為以國小兒童課外生活照顧、作業輔導為主。依第3條如何分類？",
+    "options": [
+      "甲私立課後照顧班、乙公立課後照顧中心",
+      "甲私立課後照顧中心、乙公立課後照顧班",
+      "甲乙都是公立課後照顧班",
+      "甲乙都算幼兒園"
+    ],
+    "answer": 0,
+    "solution": "第3條以設立者區分班與中心，公私立國小所設是班，鄉鎮市區公所、私人或團體所設是中心；公立國小或公所所設才屬公立。本題甲是私校附設，乙是鄉公所設立。",
+    "explanation": "第3條以設立者區分班與中心，公私立國小所設是班，鄉鎮市區公所、私人或團體所設是中心；公立國小或公所所設才屬公立。本題甲是私校附設，乙是鄉公所設立。",
+    "optionExplanations": [
+      "正確：同時辨識設立者、型態及公私立",
+      "把私校與公所的型態對調",
+      "私校所設不會變成公立，公所所設屬中心",
+      "服務對象為國小兒童且制度另立"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第3條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2875",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2875,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "公立國小委託團體辦理課後照顧，團體擬使用校外借來的教室。依第4條，完成場地安全及服務需求評估後仍須何程序？",
+    "options": [
+      "合約有寫校外二字便免再辦",
+      "先經學校同意，再報地方主管機關核准",
+      "只取得租借所有權人同意即可",
+      "先請地方主管機關核准，再由學校任意決定是否備查"
+    ],
+    "answer": 1,
+    "solution": "第4條原則由委託的公立國小提供校內設施及設備。若受託人確須使用校外場地或設備，除優先考量師生安全和活動需要外，還要先有學校同意，再報直轄市或縣市主管機關核准。",
+    "explanation": "第4條原則由委託的公立國小提供校內設施及設備。若受託人確須使用校外場地或設備，除優先考量師生安全和活動需要外，還要先有學校同意，再報直轄市或縣市主管機關核准。",
+    "optionExplanations": [
+      "契約文字不能省掉實際核准",
+      "正確：同意與核准均採正確順序",
+      "私權同意不代替程序",
+      "顛倒學校與地方主管機關順序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第4條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2876",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2876,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "甲為普通私人提供收費課後照顧，招正好5名；乙為依法立案的公益團體提供完全免費的同類服務，也招5名。依第5條第一項何者正確？",
+    "options": [
+      "甲乙一律都適用",
+      "只有乙適用",
+      "甲應依本辦法辦理，乙屬條文明列例外",
+      "甲乙均因未超過5人而不適用"
+    ],
+    "answer": 2,
+    "solution": "第5條以招收五人以上為一般適用界線，等於五人已算達標。另有依法登記或立案的社福、公益、慈善或宗教團體提供免費服務的例外。題設甲不符合例外，乙同時符合主體與免費要件。",
+    "explanation": "第5條以招收五人以上為一般適用界線，等於五人已算達標。另有依法登記或立案的社福、公益、慈善或宗教團體提供免費服務的例外。題設甲不符合例外，乙同時符合主體與免費要件。",
+    "optionExplanations": [
+      "忽略依法立案免費公益的例外",
+      "把一般案件與例外案件顛倒",
+      "正確：一般門檻和社福免費例外同時用對",
+      "五人以上包含五人的臨界值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第5條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2877",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2877,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "某中心規劃普通班，沒有公立收身心障礙兒童酌減等特殊情況。招收51人時若只以每班法定最高人數判斷，兩班是否足夠？",
+    "options": [
+      "足夠，每班上限26人",
+      "不足，法定最多15人因此至少四班",
+      "足夠，只要兩班平均未到30人",
+      "不足，至多兩班50人，至少三班"
+    ],
+    "answer": 3,
+    "solution": "第5條規定每班十五人是原則，絕對上限為二十五。兩班最多容納五十人，五十一人至少要三班；十五人的通常編班原則不能被誤寫為法定最高限額，還要另核核准及空間條件。",
+    "explanation": "第5條規定每班十五人是原則，絕對上限為二十五。兩班最多容納五十人，五十一人至少要三班；十五人的通常編班原則不能被誤寫為法定最高限額，還要另核核准及空間條件。",
+    "optionExplanations": [
+      "沒有二十六人上限",
+      "把原則人數當最高限額",
+      "沒有三十人標準",
+      "正確：二十五乘二為五十，小於五十一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第5條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2878",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2878,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "偏鄉申設課後照顧中心因在地條件難以完全依一般設立規定。依第6條，有何專案程序？",
+    "options": [
+      "可報直轄市或縣市主管機關許可後依許可內容辦理",
+      "一律由業者自行宣布免辦",
+      "報教育部備查即可無條件設立",
+      "完全沒有專案途徑"
+    ],
+    "answer": 0,
+    "solution": "第6條允許離島、偏鄉、原住民族或特殊地區依一般辦法設立確有困難時，專案報地方主管機關許可，之後按許可範圍辦理。偏鄉事實不是自動豁免，例外須經事前專案審查。",
+    "explanation": "第6條允許離島、偏鄉、原住民族或特殊地區依一般辦法設立確有困難時，專案報地方主管機關許可，之後按許可範圍辦理。偏鄉事實不是自動豁免，例外須經事前專案審查。",
+    "optionExplanations": [
+      "正確：符合指定受理層級與先後",
+      "沒有自行宣布即可的例外",
+      "不是教育部單純備查",
+      "條文明文有專案路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第6條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2879",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2879,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "私立國小自行申請設立附設課後照顧班。已備業務計畫、預算、組織與收退費等文件。第9條還明訂哪份內部同意資料？",
+    "options": [
+      "受託清潔公司同意開班證明",
+      "學校財團法人董事會同意附設的會議紀錄",
+      "社區住戶臨時口頭同意",
+      "學生會成立登記證"
+    ],
+    "answer": 1,
+    "solution": "第9條對私校自己申請辦理課後照顧班設有文件清單，明列學校財團法人董事會同意附設的會議紀錄，之外仍須經地方主管機關核定。董事會紀錄不是取代公法核定，而是其中一項文件。",
+    "explanation": "第9條對私校自己申請辦理課後照顧班設有文件清單，明列學校財團法人董事會同意附設的會議紀錄，之外仍須經地方主管機關核定。董事會紀錄不是取代公法核定，而是其中一項文件。",
+    "optionExplanations": [
+      "外包廠商沒有辦班同意權",
+      "正確：該紀錄就是第9條明列附件",
+      "社區同意不是學校財團法人同意",
+      "學生會文件非設班內部決議"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第9條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2880",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2880,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "中心申設圖已畫牆、門與樓梯，但各空間只有代碼與色塊。依第10條第1項第3款，位置圖及平面圖上至少補何資訊？",
+    "options": [
+      "只補一張渲染透視圖",
+      "用平方英尺寫總面積，不必分隔間",
+      "樓層、各隔間用途與平方公尺面積、總面積",
+      "只在外框補一條總長"
+    ],
+    "answer": 2,
+    "solution": "第10條要求建築物位置及平面圖，並寫明樓層、各隔間面積和用途說明及總面積，以平方公尺表示。單靠不同顏色無法判讀每一間實際用途與面積，透視圖也不替代這些申請欄位。",
+    "explanation": "第10條要求建築物位置及平面圖，並寫明樓層、各隔間面積和用途說明及總面積，以平方公尺表示。單靠不同顏色無法判讀每一間實際用途與面積，透視圖也不替代這些申請欄位。",
+    "optionExplanations": [
+      "透視圖不是所列平面資料",
+      "法定使用平方公尺且應區分隔間",
+      "正確：涵蓋圖說應列空間資訊",
+      "外框尺寸不能代替用途與隔間數據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第10條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2881",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2881,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "私人申請課後照顧中心所用土地及建物皆非自有，就第10條確認須另附租賃契約或使用同意書的情況。哪種期限條件符合？",
+    "options": [
+      "從簽約日起三年，但送件時只剩一年",
+      "租用六個月，承諾期滿續約即可",
+      "有口頭允許即可，不必文件公證",
+      "經公證，自申請日起有效期限至少三年"
+    ],
+    "answer": 3,
+    "solution": "第10條第1項第4款要求該情形分別檢附租賃契約或使用同意書，經公證，且自申請日起仍有三年以上效期。所以不能只看契約原始起訖相差幾年，還要按實際送件日檢核效期。",
+    "explanation": "第10條第1項第4款要求該情形分別檢附租賃契約或使用同意書，經公證，且自申請日起仍有三年以上效期。所以不能只看契約原始起訖相差幾年，還要按實際送件日檢核效期。",
+    "optionExplanations": [
+      "送件時不足三年",
+      "續約意向不能補足現存效期",
+      "口頭不符合文件與公證要求",
+      "正確：起算日、三年及公證均符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第10條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2882",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2882,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "同一私人擬在同一縣設立兩家私立課後照顧中心，品牌希望一致。依第11條，何種命名策略可採？",
+    "options": [
+      "同一設立人可用相同名稱但須加註可辨別文字，並遵守私立中心命名要求",
+      "不論是否同一人都可用完全相同名稱",
+      "同一私人可完全省略辨別文字",
+      "只要附地址，名稱不必冠地名及私立二字"
+    ],
+    "answer": 0,
+    "solution": "第11條對同一地方的私立中心原則不許同名；由同一私人或團體設立可用相同名稱，但要加註足以分辨的文字。這個例外不排除私立中心名稱應冠所在地及私立二字。",
+    "explanation": "第11條對同一地方的私立中心原則不許同名；由同一私人或團體設立可用相同名稱，但要加註足以分辨的文字。這個例外不排除私立中心名稱應冠所在地及私立二字。",
+    "optionExplanations": [
+      "正確：符合相同設立人和辨識文字要件",
+      "非同一設立人不符例外",
+      "同一設立人也不能省略辨識",
+      "地址欄不是名稱的必備冠名"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第11條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2883",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2883,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "中心設立申請的平面、使用證明等資料已完成機關初步書面檢核。依第12條，發給設立許可證前還要如何審查？",
+    "options": [
+      "由申請人拍照後自行印許可證書",
+      "由地方主管機關會同相關機關實地勘查並確認符合",
+      "只要收件即視為設立完成",
+      "由房東書面保證能取代聯合勘查"
+    ],
+    "answer": 1,
+    "solution": "第12條將機關會同實地勘查及符合本辦法，設為受理後作成許可、發給證書的前提。書面資料可供初步核對，但不能替代實地勘查；有權發證者仍是直轄市或縣市主管機關。",
+    "explanation": "第12條將機關會同實地勘查及符合本辦法，設為受理後作成許可、發給證書的前提。書面資料可供初步核對，但不能替代實地勘查；有權發證者仍是直轄市或縣市主管機關。",
+    "optionExplanations": [
+      "許可證不得由業者自行發給",
+      "正確：地方會同查勘合格才可發證",
+      "收件不等於許可",
+      "房東保證並非機關實勘"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第12條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2884",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2884,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "現場張示的中心設立許可證擬改版。就第13條明列的證書內容，哪一組不可僅留在內部申請資料而省略？",
+    "options": [
+      "每週教案頁數及出版日期",
+      "機構每年水電帳單摘要",
+      "機構面積與最大招收人數",
+      "室內牆面塗料商品名與色號"
+    ],
+    "answer": 2,
+    "solution": "第13條對設立許可證書列有中心名稱、地址、負責人、機構面積、最大招收人數、許可日期及文號等最低資訊。地方可以制定證書格式，但不會因此把面積及人數上限改成得省略的欄位。",
+    "explanation": "第13條對設立許可證書列有中心名稱、地址、負責人、機構面積、最大招收人數、許可日期及文號等最低資訊。地方可以制定證書格式，但不會因此把面積及人數上限改成得省略的欄位。",
+    "optionExplanations": [
+      "教案資料不在最低欄位",
+      "營運帳單非設立證書內容",
+      "正確：兩者皆屬最低載明事項",
+      "材料色號不在此證書清單"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第13條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2885",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2885,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "既有中心只是變更負責人，地址與場地保持原狀。按第14條，應如何處理證書所載事項變更？",
+    "options": [
+      "只向房東備查",
+      "從下學期開課日起三十日算",
+      "因場地沒改，許可證上可一直沿用前負責人",
+      "自事實發生次日起三十日內向地方主管機關申請變更登記及換發證書"
+    ],
+    "answer": 3,
+    "solution": "第13條將負責人姓名列為許可證所載事項，該事項發生變更時，第14條要求自事實發生次日起三十日內辦理變更登記及換發。題設不是遷址或場地改造，不能誤用重新設立或工程變更程序。",
+    "explanation": "第13條將負責人姓名列為許可證所載事項，該事項發生變更時，第14條要求自事實發生次日起三十日內辦理變更登記及換發。題設不是遷址或場地改造，不能誤用重新設立或工程變更程序。",
+    "optionExplanations": [
+      "房東不受理許可證換發",
+      "下一學期不是法定起點",
+      "場地不變不免更正負責人",
+      "正確：證書事項變動適用變更登記與換發"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第14條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2886",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2886,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "一家課後照顧中心從甲縣遷到乙市，營運主體不改變。依第15條，兩地主管機關的申請事項為何？",
+    "options": [
+      "向乙市重新申請設立，並向甲縣申請歇業",
+      "只向甲縣報備地址異動",
+      "只向乙市申請換證，不必向甲縣辦歇業",
+      "只向中央教育部申請跨區移轉"
+    ],
+    "answer": 0,
+    "solution": "第15條對中心遷移以新所在地重新申請設立為基本做法；遷出原行政區域外時，還要向原主管機關申請歇業。法人或個人沒有變更，不能因此省掉新舊兩地各自的行政程序。",
+    "explanation": "第15條對中心遷移以新所在地重新申請設立為基本做法；遷出原行政區域外時，還要向原主管機關申請歇業。法人或個人沒有變更，不能因此省掉新舊兩地各自的行政程序。",
+    "optionExplanations": [
+      "正確：新址重新設立且原址歇業",
+      "舊址報備不能代替新址許可",
+      "漏原機關歇業且不是單純換證",
+      "中央並非本條兩地受理者"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第15條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2887",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2887,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "中心擬先暫停營運八個月。除時間、理由和地方主管機關核准外，依第16條的停業申請還要寫何事項？",
+    "options": [
+      "新設中心的立面材料色票",
+      "兒童的安置方式",
+      "所有耗材單價彙整",
+      "股東最終分紅方案"
+    ],
+    "answer": 1,
+    "solution": "第16條規定停業或歇業須於三十日前敘理由與日期申請核准，其中停業或歇業時還要說明兒童的安置方式。這是對服務中斷的行政要求，與停業期內設備採購或未來建築材料選型不同。",
+    "explanation": "第16條規定停業或歇業須於三十日前敘理由與日期申請核准，其中停業或歇業時還要說明兒童的安置方式。這是對服務中斷的行政要求，與停業期內設備採購或未來建築材料選型不同。",
+    "optionExplanations": [
+      "設計色票不能替代安置說明",
+      "正確：說明暫停期間服務對象如何安置",
+      "採購清單非本條附加要求",
+      "分紅不是停業安置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第16條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2888",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2888,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "中心原址擴充一個隔間並增加招收人數，地方已核准相關變更。工程按核准內容完成後，按第17條下一步是什麼？",
+    "options": [
+      "先增加招生，下一年度送業務報告即可",
+      "另向中央辦歇業再重新設立",
+      "報地方主管機關查核，通過才換發設立許可證書",
+      "持原事前核准函直接換證而不用查核"
+    ],
+    "answer": 2,
+    "solution": "第17條是事前提出原址變更請求與事後成果查核的兩階段。原核准內容完成後應報地方主管機關查核，通過則換發許可證書，不是拿事前變更函就可以省略完成情形的查驗。",
+    "explanation": "第17條是事前提出原址變更請求與事後成果查核的兩階段。原核准內容完成後應報地方主管機關查核，通過則換發許可證書，不是拿事前變更函就可以省略完成情形的查驗。",
+    "optionExplanations": [
+      "營運報告不能代替原址改建查核",
+      "地點未遷，非題目所涉的歇業重設",
+      "正確：符合完工、查核、換證順序",
+      "事前核准不是事後查核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第17條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2889",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2889,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "中心每年兩次報招收概況表；另有每年一次的公共意外責任險保單影本備查。依第18條，保單影本的例行年度期限是哪一天前？",
+    "options": [
+      "每年六月三十日前",
+      "每兩年辦理一次且無固定月份",
+      "每月最後一天前",
+      "每年十二月三十一日前"
+    ],
+    "answer": 3,
+    "solution": "第18條有多組報備週期。招收概況表分六月三十日及十二月三十一日前報，公共意外責任險保單影本則是每年十二月三十一日前，不能把概況表的年中日期套給保單。",
+    "explanation": "第18條有多組報備週期。招收概況表分六月三十日及十二月三十一日前報，公共意外責任險保單影本則是每年十二月三十一日前，不能把概況表的年中日期套給保單。",
+    "optionExplanations": [
+      "把招收概況表年中期誤套",
+      "每兩年是另一種資料報備",
+      "條文並非按月繳送",
+      "正確：符合保單影本的唯一年度日期"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第18條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2890",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2890,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "私立課後照顧中心依核准收費項目安排消防檢修以外的一般硬體設施保養成本。單問第18條之2的費用用途中，哪一項支應硬體設施維護？",
+    "options": [
+      "註冊費",
+      "月費",
+      "代辦費",
+      "臨時服務費"
+    ],
+    "answer": 0,
+    "solution": "第18條之2將註冊費定位為支應硬體設施維護成本，月費支應人事，代辦費則處理交通教材等所列支出；臨時服務費處理臨時服務時間的相關費用。用途分類不代表中心可不經核准自行定價。",
+    "explanation": "第18條之2將註冊費定位為支應硬體設施維護成本，月費支應人事，代辦費則處理交通教材等所列支出；臨時服務費處理臨時服務時間的相關費用。用途分類不代表中心可不經核准自行定價。",
+    "optionExplanations": [
+      "正確：是條文明列的硬體維護用途",
+      "月費配置在人事成本",
+      "代辦費用途另有列例",
+      "臨時服務費是服務時間相關費用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第18-2條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2891",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2891,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "課後照顧中心打算從下學期起調整核准的收費基準。依第18條之3怎麼辦？",
+    "options": [
+      "只改中心網站，所有費用可自行調整",
+      "學期開始三十日前申請，敘理由及擬變更日期，經地方核准才可變更",
+      "先漲後於學期末一次報備",
+      "取得過半家長同意就可立即生效"
+    ],
+    "answer": 1,
+    "solution": "第18條之3將初次收費與日後變更均置於地方主管機關核准程序。需要變更時，須於每學期開始三十日前提出，說明理由與擬變更收費日期，經核准後才可執行，不以內部公告取代。",
+    "explanation": "第18條之3將初次收費與日後變更均置於地方主管機關核准程序。需要變更時，須於每學期開始三十日前提出，說明理由與擬變更收費日期，經核准後才可執行，不以內部公告取代。",
+    "optionExplanations": [
+      "網站更動不構成法定許可",
+      "正確：期限、理由、日期及核准次序均相符",
+      "核准不是事後補報",
+      "家長同意不等同機關核准"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第18-3條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2892",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2892,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "課後照顧中心預計招收27人，依第22條只計課後照顧服務人員最低配置，不將專任主任欄位合併計算，應配置幾人？",
+    "options": [
+      "三人",
+      "零人，由主任全數取代",
+      "二人",
+      "一人"
+    ],
+    "answer": 2,
+    "solution": "第22條對中心服務人員以每招收二十五名兒童配一名，未滿一組仍按一組計。二十七人由二十五人一組及餘二人一組構成，故最低二人。題目只問服務人員配置欄，不把主任獨立設置要求加進答案。",
+    "explanation": "第22條對中心服務人員以每招收二十五名兒童配一名，未滿一組仍按一組計。二十七人由二十五人一組及餘二人一組構成，故最低二人。題目只問服務人員配置欄，不把主任獨立設置要求加進答案。",
+    "optionExplanations": [
+      "最低需兩人，不要求第三人",
+      "主任的支援不把服務人員人數變成零",
+      "正確：二十七除二十五取向上整數二",
+      "漏計未滿一組的二人"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第22條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2893",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2893,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "中心室內及室外合計82平方公尺；其中辦公室8、儲藏室5、衛生設備6平方公尺，其他全是兒童活動空間。只就第25條兒童活動總面積門檻判斷。",
+    "options": [
+      "應計82平方公尺，已達70",
+      "應計74平方公尺，已達70",
+      "應計69平方公尺，未達70",
+      "應計63平方公尺，未達70"
+    ],
+    "answer": 3,
+    "solution": "第25條要求先扣除非兒童主要活動空間；題設辦公、儲藏和盥洗面積均不計。八十二減八再減五及六為六十三平方公尺，低於兒童活動總面積七十的下限；個別室內外人均門檻仍須另查。",
+    "explanation": "第25條要求先扣除非兒童主要活動空間；題設辦公、儲藏和盥洗面積均不計。八十二減八再減五及六為六十三平方公尺，低於兒童活動總面積七十的下限；個別室內外人均門檻仍須另查。",
+    "optionExplanations": [
+      "完全未扣除非活動區",
+      "只扣辦公室",
+      "少扣題設的一部分面積",
+      "正確：正確扣除三項非活動空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第25條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2894",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2894,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "一般地區的中心有30名兒童；主活動室淨面積63平方公尺、戶外可計42平方公尺。其餘條件均符，並允許以額外室內相同面積替代不足的戶外面積。按第25條可否滿足面積？",
+    "options": [
+      "可以，室內先滿足45，戶外缺18由室內剩18補足",
+      "不可，戶外不足不得替代",
+      "可以，僅需把室內全部63算作戶外，不需留室內最低值",
+      "不可，應額外增30平方公尺戶外"
+    ],
+    "answer": 0,
+    "solution": "第25條一般地區每人室內至少一點五、室外至少二平方公尺。三十人須室內四十五與戶外六十，戶外缺十八，可用多出的相同室內面積替代，不能拿同一片面積同時滿足兩邊。活動總面積達七十。",
+    "explanation": "第25條一般地區每人室內至少一點五、室外至少二平方公尺。三十人須室內四十五與戶外六十，戶外缺十八，可用多出的相同室內面積替代，不能拿同一片面積同時滿足兩邊。活動總面積達七十。",
+    "optionExplanations": [
+      "正確：六十三減四十五等於十八，正可補六十減四十二",
+      "忽略明文室內面積替代規則",
+      "室內本身要求仍需保留",
+      "本例缺額不是三十且可室內替代"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第25條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2895",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2895,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "中心位於依法確認可用密度調整的直轄市行政區。假設需檢算戶外面積、沒有替代空間，招收24名兒童。依第25條最低戶外人均要求計得多少？",
+    "options": [
+      "24平方公尺",
+      "31.2平方公尺",
+      "36平方公尺",
+      "48平方公尺"
+    ],
+    "answer": 1,
+    "solution": "第25條針對符合特定密度條件的直轄市行政區，室外活動面積人均不得低於一點三平方公尺。題設密度已確定適用，二十四乘一點三為三十一點二平方公尺；仍然要另外檢算室內及總活動面積。",
+    "explanation": "第25條針對符合特定密度條件的直轄市行政區，室外活動面積人均不得低於一點三平方公尺。題設密度已確定適用，二十四乘一點三為三十一點二平方公尺；仍然要另外檢算室內及總活動面積。",
+    "optionExplanations": [
+      "擅自把人均改成一平方公尺",
+      "正確：二十四乘一點三得所問數量",
+      "把室內一點五套為戶外",
+      "把一般地區二平方公尺直接套入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第25條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2896",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2896,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "中心目前只使用同一棟建物二樓，擬擴充至四樓，不使用中間三樓；題設只檢第26條同棟擴充條件。何者正確？",
+    "options": [
+      "可以，四樓有門牌就可",
+      "不能，因所有擴充只能在既有同層",
+      "不能這樣申請，四樓與既有二樓不是直上或直下相連樓層",
+      "可以，只要同棟且樓層未超過四樓"
+    ],
+    "answer": 2,
+    "solution": "第26條的一般可使用一至四樓，不等於可在同棟任意跳樓層擴充。同棟擴充以同層或相連的直上、直下樓層為限。本題二樓與四樓隔三樓，不符題設所問的連續樓層要求。",
+    "explanation": "第26條的一般可使用一至四樓，不等於可在同棟任意跳樓層擴充。同棟擴充以同層或相連的直上、直下樓層為限。本題二樓與四樓隔三樓，不符題設所問的連續樓層要求。",
+    "optionExplanations": [
+      "獨立門牌不影響樓層相連判斷",
+      "相連直上或直下也可以，不限定同層",
+      "正確：準確區分使用樓層與擴充的相連限制",
+      "漏掉擴充的額外條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第26條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2897",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2897,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "已有中心擬擴大到另一棟，該棟在原許可土地範圍內，兩棟均使用地面樓層。只就第26條他棟擴充條件判斷。",
+    "options": [
+      "不符合，規定完全不允許他棟擴充",
+      "只要兩棟相鄰，即可擴到許可土地之外",
+      "兩棟可各選任意樓層，只要有連通通道",
+      "符合他棟擴充的場址與樓層條件，但仍須另辦核准"
+    ],
+    "answer": 3,
+    "solution": "第26條對其他棟幢的擴充限在原中心許可土地範圍內的建築物，並且二者均使用地面樓層。本題所給條件恰好通過這一項檢核，但這不是免除第17條等需另行辦理的程序。",
+    "explanation": "第26條對其他棟幢的擴充限在原中心許可土地範圍內的建築物，並且二者均使用地面樓層。本題所給條件恰好通過這一項檢核，但這不是免除第17條等需另行辦理的程序。",
+    "optionExplanations": [
+      "條文明定他棟也可能擴充",
+      "相鄰不能取代原許可土地範圍",
+      "他棟明有限制使用地面樓層",
+      "正確：同時符合許可土地和地面樓層兩要件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第26條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2898",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2898,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "一般平坦基地的課後照顧中心，想把地下一樓作儲藏室，不安排兒童活動。就第26條，何者是合法途徑的描述？",
+    "options": [
+      "地方主管機關核准後，可作附帶的非兒童活動用途",
+      "地下一樓任何用途一律禁止",
+      "不經申請可直接當兒童教室",
+      "地下儲藏室只要有自然光即可自動許可"
+    ],
+    "answer": 0,
+    "solution": "第26條原則為地面一樓至四樓，但經地方主管機關核准後，地下一樓得附帶用做行政、儲藏等非兒童活動用途。本題只列儲藏，仍應事前獲核准，不宜把特定行政空間的例外改成兒童教室。",
+    "explanation": "第26條原則為地面一樓至四樓，但經地方主管機關核准後，地下一樓得附帶用做行政、儲藏等非兒童活動用途。本題只列儲藏，仍應事前獲核准，不宜把特定行政空間的例外改成兒童教室。",
+    "optionExplanations": [
+      "正確：符合經核准及非兒童活動兩條件",
+      "忽略地下室特定用途例外",
+      "用途不相同，且欠缺核准",
+      "自然採光不是自動許可條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第26條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2899",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2899,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "中心規劃男生31人、女生16人。依第27條且只算女生大便器、男生小便器和所有兒童用水龍頭三項，下限依序是多少？",
+    "options": [
+      "2、2、4",
+      "2、2、5",
+      "1、2、4",
+      "2、1、5"
+    ],
+    "answer": 1,
+    "solution": "第27條規定女生大便器每十五人一個，男生小便器每三十人一個，水龍頭每十人一個，三項不足一組都進位。十六除十五、三十一除三十各進為二，合計四十七人除十進為五。",
+    "explanation": "第27條規定女生大便器每十五人一個，男生小便器每三十人一個，水龍頭每十人一個，三項不足一組都進位。十六除十五、三十一除三十各進為二，合計四十七人除十進為五。",
+    "optionExplanations": [
+      "四十七人水龍頭不足五個",
+      "正確：三類換算與進位均正確",
+      "女廁大便器及龍頭少算一處",
+      "男生三十一人已超過一組"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第27條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2900",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2900,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "空間整合時中心想將辦公區與保健用途調整併用，並問可否憑第27條同款彈性而直接省掉盥洗衛生設備。何者正確？",
+    "options": [
+      "所有項目都可以任意省掉",
+      "盥洗衛生設備不在必須具備清單",
+      "前六款可依需要調整併用，盥洗衛生設備不在該彈性範圍",
+      "管理用途一律不得調整併用"
+    ],
+    "answer": 2,
+    "solution": "第27條准前六款在實際需要下調整併用，包括保健及辦公類項目；盥洗衛生設備屬第八款，不是這段彈性的適用對象，另有數量與兒童使用規格要求。併用也不等於抹除所需用途。",
+    "explanation": "第27條准前六款在實際需要下調整併用，包括保健及辦公類項目；盥洗衛生設備屬第八款，不是這段彈性的適用對象，另有數量與兒童使用規格要求。併用也不等於抹除所需用途。",
+    "optionExplanations": [
+      "未允許任意省略設施",
+      "第八款明文應具備",
+      "正確：分清指定範圍及盥洗設備獨立要求",
+      "前六款可依需要調整，不是一律禁止"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第27條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2901",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2901,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒童課後照顧服務設立與空間",
+    "question": "課後照顧中心今年做過例行業務視導，但過程沒有對安全措施相關業務辦理稽查。依第30條，單靠該次視導是否滿足安全稽查頻率？",
+    "options": [
+      "滿足，只要名為任何視導即算",
+      "不滿足，但規定每五年才至少一次",
+      "不需稽查，可由中心自己寫聲明",
+      "不滿足，安全措施相關業務每年至少稽查一次"
+    ],
+    "answer": 3,
+    "solution": "第30條允許地方主管機關定期或不定期視導稽查，安全措施相關業務則有每年至少一次的底線。一般視導若未包含題設的安全稽查，不會因此計入這一項最低次數。機構亦不得規避、妨礙或拒絕。",
+    "explanation": "第30條允許地方主管機關定期或不定期視導稽查，安全措施相關業務則有每年至少一次的底線。一般視導若未包含題設的安全稽查，不會因此計入這一項最低次數。機構亦不得規避、妨礙或拒絕。",
+    "optionExplanations": [
+      "視導內容沒有達到指明事項",
+      "週期不是五年",
+      "私人聲明不代替政府稽查",
+      "正確：頻率底線針對安全措施相關業務"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《兒童課後照顧服務班與中心設立及管理辦法》（GL000660）民國108年12月5日版，臺教社（一）字第1080170848B號令；依第33條，自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "兒童課後照顧服務班與中心設立及管理辦法第30條（108/12/05）",
+        "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2459",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2459,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "教學模型的鋼斜撐受壓後出現平面外彎曲，末端透過接合板連到主框架。此時只以平面內軸力證明接合板所有變形需求都已檢核，最可能漏掉什麼？",
+    "options": [
+      "只需補記梁柱外表塗裝種類",
+      "斜撐端部面外轉動及接合板能否容許該轉動",
+      "漏掉把拉壓軸力都改寫成構件重量",
+      "漏掉將所有接合板視為理想球鉸的前提"
+    ],
+    "answer": 1,
+    "solution": "斜撐的軸力是主要傳遞量之一，但面外屈曲可能使撐桿端部產生轉角，並帶動接合板面外彎曲。僅滿足板面內承拉或承壓不能代表具足夠轉動能力；還要看板件受拘束的邊線及轉動帶。",
+    "explanation": "斜撐的軸力是主要傳遞量之一，但面外屈曲可能使撐桿端部產生轉角，並帶動接合板面外彎曲。僅滿足板面內承拉或承壓不能代表具足夠轉動能力；還要看板件受拘束的邊線及轉動帶。",
+    "optionExplanations": [
+      "塗裝不能替代接頭的力學與幾何查核",
+      "正確：保留屈曲後的轉動相容條件",
+      "軸力和重力不是同一作用",
+      "球鉸是假設而不是漏查的構造需求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 341-22 評註：斜撐接合板面外轉動及自由區幾何（題內示意不作本地規範限值）",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a341-22w.pdf#page=371"
+      },
+      {
+        "title": "NIST GCR 13-917-24：特殊同心斜撐框架與接合板機理",
+        "url": "https://nehrp.nist.gov/pdf/nistgcr13-917-24.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2460",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2460,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "教學試體在面外小轉角試驗中，於接合板靠撐端與靠框架端各裝一個同方向角度計。某瞬間撐端讀 +0.013 rad、框架端讀 +0.004 rad。若想排除整個框架的共同轉動，這段板的相對轉角為何？",
+    "options": [
+      "+0.009 rad",
+      "+0.017 rad",
+      "+0.013 rad",
+      "−0.009 rad"
+    ],
+    "answer": 0,
+    "solution": "局部板帶的相對旋轉不是任一角度計對地面的絕對讀數；需把撐端讀值減去框架端，消去一同轉動的部分。以同一正向基準代入零點零一三減零點零零四，得到正零點零零九弧度。",
+    "explanation": "局部板帶的相對旋轉不是任一角度計對地面的絕對讀數；需把撐端讀值減去框架端，消去一同轉動的部分。以同一正向基準代入零點零一三減零點零零四，得到正零點零零九弧度。",
+    "optionExplanations": [
+      "正確：兩讀值配對取相對旋轉，並依撐端相對框架保留正向",
+      "把框架共同轉動再加一次",
+      "保留的是撐端絕對角度，尚未扣共同量",
+      "將兩端相減方向倒置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lehman 等：鋼斜撐接合板的循環試驗、旋轉需求與變形機制",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282008%29134%3A6%28890%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2461",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2461,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "同一張假想接合板施工立面，觀察得到斜撐端點與拘束折線上任一點之間的歐式距離。若題設定義淨距為端點至這條直折線的正交距離，正確作法是什麼？",
+    "options": [
+      "任取折線上一點，距離都會相同",
+      "取端點離折線最遠的點以表現淨距",
+      "只讀端點的絕對高度，不必辨識折線的位置",
+      "取兩者沿折線法線方向的投影間隔"
+    ],
+    "answer": 3,
+    "solution": "點到一條直線的有效正交距離，要用端點到線上任一參考點位移的法線分量求得。若直接取斜向連線長，連線在折線方向的分量也會被算進來，便混入與題定淨距無關的切向偏移。",
+    "explanation": "點到一條直線的有效正交距離，要用端點到線上任一參考點位移的法線分量求得。若直接取斜向連線長，連線在折線方向的分量也會被算進來，便混入與題定淨距無關的切向偏移。",
+    "optionExplanations": [
+      "歐式距離會隨線上所選參考點而改變",
+      "遠點距離包含額外切向位移",
+      "沒有折線位置便無法形成點到線的距離",
+      "正確：正交淨距只取法線方向分量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 341-22 評註：斜撐接合板面外轉動及自由區幾何（題內示意不作本地規範限值）",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a341-22w.pdf#page=371"
+      },
+      {
+        "title": "NIST GCR 13-917-24：特殊同心斜撐框架與接合板機理",
+        "url": "https://nehrp.nist.gov/pdf/nistgcr13-917-24.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2462",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2462,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "假想構造模型原有接合板自由轉動帶，後來在撐端附近增了一片很剛的加勁板並焊到主框架。若軸力容量未作確認，應先更新哪項？",
+    "options": [
+      "將原轉動淨距直接沿用因板厚未變",
+      "把加勁板材重增加量當成轉角能力增加量",
+      "新加勁對轉動帶邊界與面外力路的影響",
+      "先宣稱加勁必然改善所有延展反應"
+    ],
+    "answer": 2,
+    "solution": "接合板轉角取決於可以彎曲的自由區域，不只由板厚決定。新增加勁件可能把原先可變形區域的一部分變成受拘束，應重新辨認折線、面外力路和可轉動帶，而不能先宣稱延展性提高。",
+    "explanation": "接合板轉角取決於可以彎曲的自由區域，不只由板厚決定。新增加勁件可能把原先可變形區域的一部分變成受拘束，應重新辨認折線、面外力路和可轉動帶，而不能先宣稱延展性提高。",
+    "optionExplanations": [
+      "原淨距的拘束端已可能移動",
+      "自重變化不對應轉角能力",
+      "正確：拘束條件可因局部加勁而改變",
+      "加勁也可能限制期望轉動，不必然改善"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 341-22 評註：斜撐接合板面外轉動及自由區幾何（題內示意不作本地規範限值）",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a341-22w.pdf#page=371"
+      },
+      {
+        "title": "NIST GCR 13-917-24：特殊同心斜撐框架與接合板機理",
+        "url": "https://nehrp.nist.gov/pdf/nistgcr13-917-24.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2463",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2463,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "研究的兩個同型試體，甲斜撐在框架平面內彎曲，乙斜撐主要向框架平面外彎曲。設定接合板端部轉動自由度時，應優先比較哪項？",
+    "options": [
+      "將面內與面外位移相加後一律視作軸伸長",
+      "兩種彎曲方向對應的旋轉軸及接合拘束各自是否相容",
+      "兩種狀況都用同一個固定端，不必辨別方向",
+      "只要端部板厚相同，兩種轉角需求必相同"
+    ],
+    "answer": 1,
+    "solution": "面內與面外彎曲的旋轉軸不同，接合板在這兩個方向的彎曲剛度及相鄰構造的拘束也可能不同。因此模型需先辨識斜撐的屈曲平面，再配對轉動自由度，而不是用單一端點設定代表所有方向。",
+    "explanation": "面內與面外彎曲的旋轉軸不同，接合板在這兩個方向的彎曲剛度及相鄰構造的拘束也可能不同。因此模型需先辨識斜撐的屈曲平面，再配對轉動自由度，而不是用單一端點設定代表所有方向。",
+    "optionExplanations": [
+      "兩個不同方向的位移不等於軸向伸長",
+      "正確：區別方向性拘束與屈曲相容",
+      "單一完全固定設定可能壓抑真實需求",
+      "厚度同一不證明屈曲方向與轉角相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lehman 等：鋼斜撐接合板的循環試驗、旋轉需求與變形機制",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282008%29134%3A6%28890%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2464",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2464,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "一張斜撐接合板的理想有效截面圖所畫的擴散扇面，明確只對應沿斜撐軸線的力。另一次分析的斜撐端還有垂直於原板面的作用。對既有有效截面結果的用法，哪句較準確？",
+    "options": [
+      "可保留它作為原軸力方向的名目截面，但面外作用另需對應的板彎及接頭模型",
+      "原有效寬同時是一切方向和載重方式的完整抗力",
+      "垂直板面作用可直接當成相同方向的軸向正應力",
+      "原截面只要畫出來，就可忽略新增方向的傳力路"
+    ],
+    "answer": 0,
+    "solution": "有效擴散區域是按特定受力方向與板內力路定義，不能將它不加區分地使用到垂直於板面的作用。面外力可能引發接合板的彎曲、接線轉動及其他反力，需與原軸向名目驗算分別辨認。",
+    "explanation": "有效擴散區域是按特定受力方向與板內力路定義，不能將它不加區分地使用到垂直於板面的作用。面外力可能引發接合板的彎曲、接線轉動及其他反力，需與原軸向名目驗算分別辨認。",
+    "optionExplanations": [
+      "正確：保留有效截面在原荷載方向上的適用性",
+      "幾何模型不等於多向抗力皆已建立",
+      "面外受力不能改名為同一軸力而忽略方向",
+      "增加一種力分量就可能新增實際的受力路"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 連接工程問答：Whitmore 有效截面及其設計模型",
+        "url": "https://www.aisc.org/aisc/solutions-center/engineering-faqs/5-connections/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2465",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2465,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "某理想接合板用兩條擴散線描出名目受力寬，左側線卻越出板邊，板邊外沒有可傳相同方向力的已知相鄰材料。若只描述此示意有效區域，該怎麼畫？",
+    "options": [
+      "將板外部分以不變方式搬到另一側",
+      "把整個板腹全寬都列入，不管擴散區位置",
+      "只將在能傳力材料中的部分計入，不將超出板邊的區域視為有效面積",
+      "擴散直線一畫出後即可計入板外所有區域"
+    ],
+    "answer": 2,
+    "solution": "擴散線只是材料內力流的理想化表示，板緣外在題設沒有接續材料便沒有可承力面積。應先把擴散區與實際參與截面的位置相交，再按承力材料計數；不能以抽象延伸線虛構有效斷面。",
+    "explanation": "擴散線只是材料內力流的理想化表示，板緣外在題設沒有接續材料便沒有可承力面積。應先把擴散區與實際參與截面的位置相交，再按承力材料計數；不能以抽象延伸線虛構有效斷面。",
+    "optionExplanations": [
+      "不能一側缺料就挪用另一側而不查力路",
+      "板內不一定全部落在理想有效截面",
+      "正確：剔除題設沒有連續材料的區域",
+      "畫出的線不會創造板外承力材料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 連接工程問答：Whitmore 有效截面及其設計模型",
+        "url": "https://www.aisc.org/aisc/solutions-center/engineering-faqs/5-connections/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2466",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2466,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "假想的接合板有效截面已由題定力流算為 150 mm 寬、10 mm 厚，軸向拉力 180 kN。只求有效區的名目平均拉應力，不扣孔洞、不求局部峰值，值為何？",
+    "options": [
+      "12 MPa",
+      "180 MPa",
+      "1.2 MPa",
+      "120 MPa"
+    ],
+    "answer": 3,
+    "solution": "有效截面面積是一百五十毫米乘十毫米，得到一千五百平方毫米。把一百八十千牛頓換成十八萬牛頓再除面積，即為一百二十兆帕；這個平均量不能描述孔洞或連接尖角附近的應力集中。",
+    "explanation": "有效截面面積是一百五十毫米乘十毫米，得到一千五百平方毫米。把一百八十千牛頓換成十八萬牛頓再除面積，即為一百二十兆帕；這個平均量不能描述孔洞或連接尖角附近的應力集中。",
+    "optionExplanations": [
+      "荷載換算或面積小數錯一位",
+      "將千牛頓數字當成兆帕",
+      "力、面積的量級換算多錯兩位",
+      "正確：使用題定面積與一致牛頓單位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 連接工程問答：Whitmore 有效截面及其設計模型",
+        "url": "https://www.aisc.org/aisc/solutions-center/engineering-faqs/5-connections/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2467",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2467,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "兩個教具的有效寬取法都相同。甲板寬 120 mm、厚 12 mm，乙板寬 180 mm、厚度待定。若想讓二者的有效截面積相同，不討論轉動或屈曲，乙厚度需多少？",
+    "options": [
+      "8 mm",
+      "18 mm",
+      "12 mm",
+      "4 mm"
+    ],
+    "answer": 0,
+    "solution": "在題定平均截面模型內，有效面積是有效寬乘板厚。甲面積為一千四百四十平方毫米，將此面積除以乙的一百八十毫米即得八毫米。面積相同只改善比較口徑，並不證明兩板的屈曲或彎曲剛度相同。",
+    "explanation": "在題定平均截面模型內，有效面積是有效寬乘板厚。甲面積為一千四百四十平方毫米，將此面積除以乙的一百八十毫米即得八毫米。面積相同只改善比較口徑，並不證明兩板的屈曲或彎曲剛度相同。",
+    "optionExplanations": [
+      "正確：由相同面積反解板厚",
+      "將板寬比例反向放大厚度",
+      "板寬不同時，同厚仍會有不同面積",
+      "多作了一次無依據的折減"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 連接工程問答：Whitmore 有效截面及其設計模型",
+        "url": "https://www.aisc.org/aisc/solutions-center/engineering-faqs/5-connections/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2468",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2468,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "某理想化板帶在可轉動區內，兩個候選方案的材料、帶寬與有效寬都固定，但板厚從 8 mm 增為 12 mm。採矩形截面、彈性面外彎曲，若只比較截面二次矩，增加為幾倍？",
+    "options": [
+      "1.5 倍",
+      "2.25 倍",
+      "同值",
+      "3.375 倍"
+    ],
+    "answer": 3,
+    "solution": "對矩形板帶繞面內軸的面外彎曲，截面二次矩和板厚的三次方成正比。在帶寬不變時，厚度比十二除八為一點五，三次方是三點三七五；這個局部彈性結果不能直接推成地震延展容量同比。",
+    "explanation": "對矩形板帶繞面內軸的面外彎曲，截面二次矩和板厚的三次方成正比。在帶寬不變時，厚度比十二除八為一點五，三次方是三點三七五；這個局部彈性結果不能直接推成地震延展容量同比。",
+    "optionExplanations": [
+      "只使用一階面積比例",
+      "只平方厚度比而未取三次方",
+      "幾何截面已變，二次矩並不相同",
+      "正確：厚度對此方向的二次矩取三次方"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lehman 等：鋼斜撐接合板的循環試驗、旋轉需求與變形機制",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282008%29134%3A6%28890%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2469",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2469,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "教學斜撐端部看似「兩螺栓即鉸接」，組裝後轉動試驗卻發現相當面外反力。對分析模型最合適的註解是什麼？",
+    "options": [
+      "可用螺栓顏色判斷端部完全自由或固定",
+      "這個接頭仍可能有有限轉動剛度，不宜因外觀名稱直接設成完美鉸",
+      "螺栓數是二就能證明任何方向都完全自由",
+      "一有受力就表示兩個轉動方向完全固定"
+    ],
+    "answer": 1,
+    "solution": "接合板、相鄰梁柱與螺栓群在轉動時可能一起變形和傳力。即使通常把接頭理想化成鉸接，也不能僅看螺栓數量便推斷所有方向完全自由；觀測到有限反力時，模型應保留端部具有有限剛度的可能。",
+    "explanation": "接合板、相鄰梁柱與螺栓群在轉動時可能一起變形和傳力。即使通常把接頭理想化成鉸接，也不能僅看螺栓數量便推斷所有方向完全自由；觀測到有限反力時，模型應保留端部具有有限剛度的可能。",
+    "optionExplanations": [
+      "表面顏色與端部轉動能力沒有定義關係",
+      "正確：理想鉸和實際有限轉動剛度不同",
+      "螺栓數不是三維轉動剛度的唯一條件",
+      "觀測到有限反力仍不表示所有旋轉都鎖定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lehman 等：鋼斜撐接合板的循環試驗、旋轉需求與變形機制",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282008%29134%3A6%28890%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2470",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2470,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "同一接合板的曲線上，局部轉角從 0.010 增至 0.025 rad 時，彎矩從 2.0 增至 6.5 kN·m。若只問兩測點間的弦線轉動剛度，值為何？",
+    "options": [
+      "650 kN·m/rad",
+      "0.00333 kN·m/rad",
+      "300 kN·m/rad",
+      "260 kN·m/rad"
+    ],
+    "answer": 2,
+    "solution": "弦線轉動剛度是兩點彎矩差除對應轉角差，不是某一測點到原點的比值。彎矩差四點五千牛頓公尺，轉角差零點零一五弧度，除後等於每弧度三百千牛頓公尺。",
+    "explanation": "弦線轉動剛度是兩點彎矩差除對應轉角差，不是某一測點到原點的比值。彎矩差四點五千牛頓公尺，轉角差零點零一五弧度，除後等於每弧度三百千牛頓公尺。",
+    "optionExplanations": [
+      "用末端彎矩與起點轉角的非配對比值",
+      "這是近似倒數數值，且量綱亦錯",
+      "正確：使用題定兩測點的差值",
+      "這是末點彎矩除末點轉角"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lehman 等：鋼斜撐接合板的循環試驗、旋轉需求與變形機制",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282008%29134%3A6%28890%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2471",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2471,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "某框架簡化為斜撐與接合板轉動彈簧串聯，在小變形同彎矩假設下，兩者的轉動剛度分別 400 與 600 kN·m/rad。希望估算整段相對轉角的等效剛度，如何算？",
+    "options": [
+      "1000 kN·m/rad",
+      "500 kN·m/rad",
+      "200 kN·m/rad",
+      "240 kN·m/rad"
+    ],
+    "answer": 3,
+    "solution": "在串聯模型中兩構件傳遞同一彎矩，而兩個轉角相加，因此應將各自的轉動柔度相加，再取倒數。四百及六百的倒數之和為二百四十分之一，故整段等效剛度為二百四十。",
+    "explanation": "在串聯模型中兩構件傳遞同一彎矩，而兩個轉角相加，因此應將各自的轉動柔度相加，再取倒數。四百及六百的倒數之和為二百四十分之一，故整段等效剛度為二百四十。",
+    "optionExplanations": [
+      "把串聯錯算成並聯剛度相加",
+      "算術平均不是此串聯模式",
+      "把兩剛度相減不能表示轉角相加",
+      "正確：以轉角相容與同一力矩建立串聯柔度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lehman 等：鋼斜撐接合板的循環試驗、旋轉需求與變形機制",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282008%29134%3A6%28890%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2472",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2472,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "接合板其中一側在兩個極端載入點，量得全段端轉角需求各 0.022 與 0.030 rad；同一折線局部量得的轉角分別 0.014 與 0.019 rad。若只談這一折線的實測轉角範圍差，值為何？",
+    "options": [
+      "0.030 rad",
+      "0.005 rad",
+      "0.008 rad",
+      "0.011 rad"
+    ],
+    "answer": 1,
+    "solution": "全段端轉角包含相鄰構件及其他板區的變形，因此不能代替同一條折線的局部旋轉。比較這條折線於兩極端的變化，只應以零點零一九減去零點零一四，得零點零零五弧度。",
+    "explanation": "全段端轉角包含相鄰構件及其他板區的變形，因此不能代替同一條折線的局部旋轉。比較這條折線於兩極端的變化，只應以零點零一九減去零點零一四，得零點零零五弧度。",
+    "optionExplanations": [
+      "只是整段末端的最大給定值",
+      "正確：使用同一局部量測窗的前後讀數",
+      "這是整段端轉角差而非折線差",
+      "這是同一極端下局部與整段的差值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lehman 等：鋼斜撐接合板的循環試驗、旋轉需求與變形機制",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282008%29134%3A6%28890%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2473",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2473,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "實驗照片記到斜撐反向載入後，接合板某條細區先出現測得的塑性轉動，而另一梁柱接合面尚無異常。下列哪個解讀合理？",
+    "options": [
+      "未見梁柱變形即可證明接合板實際沒有轉動",
+      "出現一條轉動帶，所有相鄰焊縫都必已拉斷",
+      "可能為局部機構之一，但仍不應由此宣布整個框架所有構件均已達極限",
+      "任何一處塑性就等於全框架剛完全變成零"
+    ],
+    "answer": 2,
+    "solution": "接合板局部塑性變形可由受壓撐桿彎出面外帶動，也可能是提供所需轉角的主要變形區之一。不過局部先發生不等於全框架失去承載；是否達到其他極限仍要比對相鄰板件、焊縫與整體反力。",
+    "explanation": "接合板局部塑性變形可由受壓撐桿彎出面外帶動，也可能是提供所需轉角的主要變形區之一。不過局部先發生不等於全框架失去承載；是否達到其他極限仍要比對相鄰板件、焊縫與整體反力。",
+    "optionExplanations": [
+      "題中已量得局部轉動",
+      "先有塑性轉動不會自動使所有焊縫斷裂",
+      "正確：局部與整體極限有不同判據",
+      "局部塑化可以在其餘力路仍有效時發展"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lehman 等：鋼斜撐接合板的循環試驗、旋轉需求與變形機制",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282008%29134%3A6%28890%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2474",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2474,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "教具假定斜撐與接合板同一截面軸力為 100 kN，但板中心到力線有面外偏心 15 mm。只算該力對板中心的局部彎矩量值，應為何？",
+    "options": [
+      "1.50 kN·m",
+      "1500 kN·m",
+      "0.15 kN·m",
+      "零，因力稱為軸力"
+    ],
+    "answer": 0,
+    "solution": "此軸力沿斜撐作用線傳遞，但對接合板自己的參考面若存在偏心，就對該中心產生力矩。把十五毫米換成零點零一五公尺，乘一百千牛頓得一點五千牛頓公尺，不能被「軸力」一詞掩蓋。",
+    "explanation": "此軸力沿斜撐作用線傳遞，但對接合板自己的參考面若存在偏心，就對該中心產生力矩。把十五毫米換成零點零一五公尺，乘一百千牛頓得一點五千牛頓公尺，不能被「軸力」一詞掩蓋。",
+    "optionExplanations": [
+      "正確：使用垂直於力線的偏心距及正確單位",
+      "一千五百的量綱是千牛頓毫米而非公尺",
+      "毫米換算公尺少了一位",
+      "對板中心的力線偏離，不能取零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 341-22 評註：斜撐接合板面外轉動及自由區幾何（題內示意不作本地規範限值）",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a341-22w.pdf#page=371"
+      },
+      {
+        "title": "NIST GCR 13-917-24：特殊同心斜撐框架與接合板機理",
+        "url": "https://nehrp.nist.gov/pdf/nistgcr13-917-24.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2475",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2475,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "教學模型以矩形板帶近似接合板的可彎曲區。保持帶寬、厚度和模數不變，並以等彎矩梁帶公式 θ＝ML/EI 比較；可彎帶長度從 35 mm 改成 70 mm。施加同一彎矩時，局部轉角有何變化？",
+    "options": [
+      "因板厚沒變而保持不變",
+      "理想值加倍",
+      "理想值減半",
+      "理想值變為四倍"
+    ],
+    "answer": 1,
+    "solution": "這個教具的假設使角度等於彎矩、帶長的乘積除以彎曲剛度。若剛度與施加彎矩一樣，只讓可變形帶長變成兩倍，轉角也成兩倍；實際折線含相鄰板的邊界，不能只依這項公式做現場適用判斷。",
+    "explanation": "這個教具的假設使角度等於彎矩、帶長的乘積除以彎曲剛度。若剛度與施加彎矩一樣，只讓可變形帶長變成兩倍，轉角也成兩倍；實際折線含相鄰板的邊界，不能只依這項公式做現場適用判斷。",
+    "optionExplanations": [
+      "截面固定不等於有效可彎長度固定",
+      "正確：同截面同力矩時轉角與有效長成正比",
+      "誤把局部轉角與長度視為反比",
+      "此題沒有長度平方關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lehman 等：鋼斜撐接合板的循環試驗、旋轉需求與變形機制",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282008%29134%3A6%28890%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2476",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2476,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "假想相同撐桿受拉與受壓時，沿同一接合板描出的理想有效寬都相同。可否直接推得拉、壓兩方向的控制破壞模式完全相同？",
+    "options": [
+      "可以，材料辨識完成後便可假設張壓失效同型",
+      "不能，因受拉時接合板必不傳力",
+      "不能，受壓還可能因板件面外屈曲先控制",
+      "可以，同一有效寬已包含所有穩定變數"
+    ],
+    "answer": 2,
+    "solution": "有效寬把截面力正規化到有限的受力區，但不是用來取消受壓構件的穩定性要求。受壓時可能在降伏前屈曲，受拉則可能由截面降伏、斷裂或介面限制控制，兩者即使共用同一截面定義也要分開辨識。",
+    "explanation": "有效寬把截面力正規化到有限的受力區，但不是用來取消受壓構件的穩定性要求。受壓時可能在降伏前屈曲，受拉則可能由截面降伏、斷裂或介面限制控制，兩者即使共用同一截面定義也要分開辨識。",
+    "optionExplanations": [
+      "材料相同但受力方向可導致不同模式",
+      "拉力仍可由有效鋼材及連接傳遞",
+      "正確：區分截面力化約和受壓穩定行為",
+      "有效寬未提供面外支承與初始缺陷資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 連接工程問答：Whitmore 有效截面及其設計模型",
+        "url": "https://www.aisc.org/aisc/solutions-center/engineering-faqs/5-connections/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2477",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2477,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "一個合成接頭上，接合板折線所量的斜撐端部相對旋轉歷程換算為 0.017 rad。另一組用梁柱框架側移除層高，得 0.010 rad。哪份報告較好？",
+    "options": [
+      "理論上必一樣，請只保留較大值",
+      "較小值必表示接合板內轉動全部均勻",
+      "層間角可直接替代所有端部的面外轉動",
+      "兩個值分列，前者為局部相對轉角，後者是整體層間角"
+    ],
+    "answer": 3,
+    "solution": "以側移除層高得到的是一層主框架的整體變形尺度，而局部折線量的是兩邊構件之間的相對旋轉。兩種讀值可受撐桿方向、接頭柔度及邊界影響而不同，報告應保留各自量測定義與位置。",
+    "explanation": "以側移除層高得到的是一層主框架的整體變形尺度，而局部折線量的是兩邊構件之間的相對旋轉。兩種讀值可受撐桿方向、接頭柔度及邊界影響而不同，報告應保留各自量測定義與位置。",
+    "optionExplanations": [
+      "沒有幾何或相容條件保證相等",
+      "單一較小讀值無法推得整片板的變形分布",
+      "層間位移不能單獨決定各接頭的面外旋轉",
+      "正確：兩種尺度與參考值不同，勿互代"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lehman 等：鋼斜撐接合板的循環試驗、旋轉需求與變形機制",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282008%29134%3A6%28890%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2478",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2478,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "一份試驗只描繪撐桿端力和板內面內應變，沒有面外位移或附帶側向影像。若要證明預期折線附近真的形成特定面外轉動帶，還缺什麼？",
+    "options": [
+      "在折線兩側可比較的面外位移或旋轉量測",
+      "只增加一份母材拉伸報告即可",
+      "增加試體的整體重量資訊即可",
+      "只量梁端顏色變化，不必記任何位移"
+    ],
+    "answer": 0,
+    "solution": "面內應變能提供軸力擴散線索，但不等於已知道板件在厚度方向附近的轉動形狀。要辨識折線轉動，需要比較折線兩側的面外位移、角度或可校準影像，再把量測與受力時段對應。",
+    "explanation": "面內應變能提供軸力擴散線索，但不等於已知道板件在厚度方向附近的轉動形狀。要辨識折線轉動，需要比較折線兩側的面外位移、角度或可校準影像，再把量測與受力時段對應。",
+    "optionExplanations": [
+      "正確：所需的運動分量必須被直接或代理量測",
+      "母材試驗不能定位接合板折線",
+      "整體重量不表示局部轉動範圍",
+      "表面顏色無法提供轉角的幾何資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lehman 等：鋼斜撐接合板的循環試驗、旋轉需求與變形機制",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282008%29134%3A6%28890%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2479",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2479,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "接合板的累積彎矩－旋轉紀錄，某一穩定循環由數值積分算出閉合圈面積 0.030 kN·m，角度已用弧度。若只談該局部旋轉自由度的一圈機械耗能，換算為多少焦耳？",
+    "options": [
+      "300 J",
+      "3 J",
+      "30 J",
+      "0.030 J"
+    ],
+    "answer": 2,
+    "solution": "旋轉方向的機械功等於彎矩對角位移積分，一個閉合循環的圈面積就是這項局部轉動機械功。弧度在量綱換算時視為無因次，零點零三千牛頓公尺等於三十牛頓公尺，亦即三十焦耳。",
+    "explanation": "旋轉方向的機械功等於彎矩對角位移積分，一個閉合循環的圈面積就是這項局部轉動機械功。弧度在量綱換算時視為無因次，零點零三千牛頓公尺等於三十牛頓公尺，亦即三十焦耳。",
+    "optionExplanations": [
+      "單位換算多了一個十倍",
+      "千和一之間的換算少一位量級",
+      "正確：依彎矩乘轉角的能量定義換算",
+      "把千牛頓公尺直接當牛頓公尺"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lehman 等：鋼斜撐接合板的循環試驗、旋轉需求與變形機制",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282008%29134%3A6%28890%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2480",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2480,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "兩個教學試體的斜撐屈曲後都能繼續受力。甲在預想的接合板彎曲帶出現主要旋轉；乙先在靠框架的接線附近出現不可忽略的應變集中。怎麼比較兩者設計機理較妥當？",
+    "options": [
+      "兩個軸力峰相近就能確定兩個局部機制相同",
+      "乙的應變集中表示另一處必完全沒有任何變形",
+      "甲的理想旋轉可以直接當成乙已驗證的完全模式",
+      "比較載入順序、應變分布與力路，不以同樣的整體峰值判斷兩個局部機制相同"
+    ],
+    "answer": 3,
+    "solution": "局部彈塑性可在不同區域先展開，造成不同的力轉移與全框架變形安排。單一整體反力峰不會指出哪一條局部路徑在先，應配對各自的應變場、相對位移與實際發展時序。",
+    "explanation": "局部彈塑性可在不同區域先展開，造成不同的力轉移與全框架變形安排。單一整體反力峰不會指出哪一條局部路徑在先，應配對各自的應變場、相對位移與實際發展時序。",
+    "optionExplanations": [
+      "整體峰不辨識最先發生的局部模式",
+      "應變集中和其他位置有變形並不互斥",
+      "另一試樣仍需自己局部受力證據",
+      "正確：以局部與整體量測一起分辨實際路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lehman 等：鋼斜撐接合板的循環試驗、旋轉需求與變形機制",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282008%29134%3A6%28890%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2481",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2481,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "模型以同一力流擴散扇面得到一條名目截面，但截面部分位於接合板，另部分跨入框架柱翼板。若兩種材料及連接的傳力能力都還沒有資料，最不能直接做的是哪一項？",
+    "options": [
+      "把跨入柱翼板的面積一律當作接合板同材、同厚且無介面限制的有效面積",
+      "標示哪個部分超出接合板",
+      "列出後續需查的材料和連接條件",
+      "以接合板內可確認的面積先做可追溯的示意"
+    ],
+    "answer": 0,
+    "solution": "力流線穿過一個幾何位置，只代表它可能涉及該構件，不會證明板件和柱翼一定具足夠連續性。若跨構件參與，需要核對材料、厚度、作用方向及介面如何傳力；資料未確認前不可用同板面積代換。",
+    "explanation": "力流線穿過一個幾何位置，只代表它可能涉及該構件，不會證明板件和柱翼一定具足夠連續性。若跨構件參與，需要核對材料、厚度、作用方向及介面如何傳力；資料未確認前不可用同板面積代換。",
+    "optionExplanations": [
+      "正確：防止將跨介面的幾何範圍直接等同同材有效斷面",
+      "標示跨界能保留可追溯性",
+      "需查條件本身是恰當動作",
+      "僅使用已確認部分可做受限的概念示意"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 連接工程問答：Whitmore 有效截面及其設計模型",
+        "url": "https://www.aisc.org/aisc/solutions-center/engineering-faqs/5-connections/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2482",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2482,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼斜撐接合板轉動與有效寬",
+    "question": "教學案例有一片斜撐接合板，提議為避免面外焊縫彎曲，將局部模型只加了一個支架並宣稱因此沒有任何額外力路。審查時最基本的反問是什麼？",
+    "options": [
+      "只問板厚，因接頭反力不受受拘束方向影響",
+      "支架把哪個方向的拘束反力送到哪個構件，原轉動帶如何改變",
+      "問支架落漆顏色能否替代焊縫反力資料",
+      "既然新支架要限制運動，便不可能有反力"
+    ],
+    "answer": 1,
+    "solution": "新增支架若限制原先可轉動的區域，就可能提供一項新的支承反力和力矩，這些反力還必須流到別的構件。即便局部某處的位移降低，也不表示所有作用已消失，仍須重畫各方向的力流。",
+    "explanation": "新增支架若限制原先可轉動的區域，就可能提供一項新的支承反力和力矩，這些反力還必須流到別的構件。即便局部某處的位移降低，也不表示所有作用已消失，仍須重畫各方向的力流。",
+    "optionExplanations": [
+      "板厚不能單獨描述三維邊界",
+      "正確：把新增拘束與可能多出的力路同時查清",
+      "塗裝不能用來推導支架反力",
+      "有拘束正可能產生反力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 341-22 評註：斜撐接合板面外轉動及自由區幾何（題內示意不作本地規範限值）",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a341-22w.pdf#page=371"
+      },
+      {
+        "title": "NIST GCR 13-917-24：特殊同心斜撐框架與接合板機理",
+        "url": "https://nehrp.nist.gov/pdf/nistgcr13-917-24.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
