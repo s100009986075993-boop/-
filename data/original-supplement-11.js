@@ -7399,5 +7399,3769 @@ if (typeof originalBank !== "undefined" && originalBank.length === 11641) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3292",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3292,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇施工與查驗",
+    "question": "固定裝飾窗扇甲長 54 吋，乙長 55 吋，各安裝一對。採 Ply Gem 指南，固定件實用總數為何？",
+    "options": [
+      "20 支",
+      "16 支",
+      "22 支",
+      "24 支"
+    ],
+    "answer": 0,
+    "solution": "本款指南把不到五十五吋和達五十五吋分列為每扇四支及六支，並不是以每對為單位。兩扇甲合計八支、兩扇乙合計十二支，總數二十支。現場仍需核對較長型新增的中段固定位置，不只確認數量。",
+    "explanation": "本款指南把不到五十五吋和達五十五吋分列為每扇四支及六支，並不是以每對為單位。兩扇甲合計八支、兩扇乙合計十二支，總數二十支。現場仍需核對較長型新增的中段固定位置，不只確認數量。",
+    "optionExplanations": [
+      "正確：按每扇及分級計算為二十支",
+      "把兩款一律算作每扇四支",
+      "不符合兩類每扇數量乘以各自片數",
+      "錯把較短型也按每扇六支"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ply Gem 固定裝飾窗扇原廠安裝指南",
+        "url": "https://www.plygem.com/wp-content/uploads/shared/Widen%20Assets/Ply%20Gem%20Shutters%20&%20Accessories%20Website/Installation%20Guides/Ply-Gem-Shutters--Accents-Installation-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3293",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3293,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇施工與查驗",
+    "question": "Ply Gem 固定窗扇樣板外的乙烯基壁板依手冊須留比桿徑大 ¼ 吋的孔。若用 5.0 mm 桿、且 ¼ 吋按 6.35 mm 計，僅問壁板層名義孔徑為何？",
+    "options": [
+      "6.35 mm",
+      "11.35 mm",
+      "17.70 mm",
+      "5.00 mm"
+    ],
+    "answer": 1,
+    "solution": "手冊說的是壁板孔直徑比固定桿直徑大四分之一吋，並不是每邊各加四分之一吋，也不是每一層材料都採這個孔徑。題設的直徑加量六點三五毫米加原五毫米，得十一點三五毫米；基底另依配套細部。",
+    "explanation": "手冊說的是壁板孔直徑比固定桿直徑大四分之一吋，並不是每邊各加四分之一吋，也不是每一層材料都採這個孔徑。題設的直徑加量六點三五毫米加原五毫米，得十一點三五毫米；基底另依配套細部。",
+    "optionExplanations": [
+      "只取直徑加量，未加原直徑",
+      "正確：直徑與加量各計一次",
+      "把直徑加量當半徑增量加了兩次",
+      "完全未留出壁板所需的變形空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ply Gem 固定裝飾窗扇原廠安裝指南",
+        "url": "https://www.plygem.com/wp-content/uploads/shared/Widen%20Assets/Ply%20Gem%20Shutters%20&%20Accessories%20Website/Installation%20Guides/Ply-Gem-Shutters--Accents-Installation-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3294",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3294,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇施工與查驗",
+    "question": "某 Ply Gem 固定窗扇旁兩相向硬止擋淨距為 390 mm，本案採手冊每側至少 ¼ 吋、等於 6.35 mm 的動作留縫。這一方向扇寬最多多少？",
+    "options": [
+      "390.00 mm",
+      "383.65 mm",
+      "377.30 mm",
+      "363.65 mm"
+    ],
+    "answer": 2,
+    "solution": "窗扇在相對兩側各要留不小於六點三五毫米的空間，總共需十二點七毫米。因此最大扇寬為三百九十減十二點七，得三百七十七點三。即使可塞入止擋間，也應兩側各別確認實際留下的間距。",
+    "explanation": "窗扇在相對兩側各要留不小於六點三五毫米的空間，總共需十二點七毫米。因此最大扇寬為三百九十減十二點七，得三百七十七點三。即使可塞入止擋間，也應兩側各別確認實際留下的間距。",
+    "optionExplanations": [
+      "忽略兩個側縫",
+      "只扣掉一側縫",
+      "正確：扣除兩側最小留縫後得到正確上限",
+      "扣量大於題目規定的兩側總量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ply Gem 固定裝飾窗扇原廠安裝指南",
+        "url": "https://www.plygem.com/wp-content/uploads/shared/Widen%20Assets/Ply%20Gem%20Shutters%20&%20Accessories%20Website/Installation%20Guides/Ply-Gem-Shutters--Accents-Installation-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3295",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3295,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇施工與查驗",
+    "question": "固定裝飾板已進場，外牆構造調整為乙烯基飾板加泡棉，其後尚未確認可釘固面。採 Ply Gem 手冊時應如何放行？",
+    "options": [
+      "泡棉厚度足夠便是指定基底",
+      "換色頭螺絲即可鎖泡棉",
+      "以窗框裝飾翻邊當作唯一底面",
+      "停在底面查驗點，依核准剖面確認螺件或插銷穿達可固定基底"
+    ],
+    "answer": 3,
+    "solution": "原廠指出所述金屬螺絲與聚合物插銷不能只靠泡棉護板，須有可固定面的構造。可見壁板不必然就是受件基底，現場應核對完整剖面及實際底材，避免以螺頭貼得緊或泡棉厚度代替界面查驗。",
+    "explanation": "原廠指出所述金屬螺絲與聚合物插銷不能只靠泡棉護板，須有可固定面的構造。可見壁板不必然就是受件基底，現場應核對完整剖面及實際底材，避免以螺頭貼得緊或泡棉厚度代替界面查驗。",
+    "optionExplanations": [
+      "泡棉較厚也未成為原要求的受件面",
+      "螺頭顏色無法改變泡棉固定條件",
+      "窗框翻邊未核准不能代入",
+      "正確：按已變更構造停查，確認真正固定面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ply Gem 固定裝飾窗扇原廠安裝指南",
+        "url": "https://www.plygem.com/wp-content/uploads/shared/Widen%20Assets/Ply%20Gem%20Shutters%20&%20Accessories%20Website/Installation%20Guides/Ply-Gem-Shutters--Accents-Installation-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3296",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3296,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇施工與查驗",
+    "question": "Ply Gem 固定裝飾扇與同色牆板做樣，維護計畫要求以本處核准螺件方案拆裝，不毀傷飾扇。採購仍要指定用永久型聚合物插銷，以避免頭色不同。何者妥當？",
+    "options": [
+      "維持核准螺件並確認同色頭，不以永久型插銷替代可拆方案",
+      "兩種都隨附，所以直接以永久型插銷替代",
+      "以插銷顏色證明其可拆，跳過使用方式審查",
+      "混用兩款直到成品外觀一致，再將整片列為可拆"
+    ],
+    "answer": 0,
+    "solution": "原廠把聚合物插銷建議給永久不拆的配置，並將配色金屬螺件列為另一種配套。本案有明確的維護功能，應在既定基底與核准固定方式下維持可拆及色彩要求，而不是因兩款皆隨附就任意互換。",
+    "explanation": "原廠把聚合物插銷建議給永久不拆的配置，並將配色金屬螺件列為另一種配套。本案有明確的維護功能，應在既定基底與核准固定方式下維持可拆及色彩要求，而不是因兩款皆隨附就任意互換。",
+    "optionExplanations": [
+      "正確：依可拆需求和核准細部兼顧漆色",
+      "隨附不表示可在所有用途互換",
+      "頭色不能證明安裝是可拆卸配置",
+      "永久件不會因混用其他件而變為可拆"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ply Gem 固定裝飾窗扇原廠安裝指南",
+        "url": "https://www.plygem.com/wp-content/uploads/shared/Widen%20Assets/Ply%20Gem%20Shutters%20&%20Accessories%20Website/Installation%20Guides/Ply-Gem-Shutters--Accents-Installation-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3297",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3297,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇施工與查驗",
+    "question": "Ply Gem 裝飾扇在磚牆採原廠金屬螺件方案。箱內找得到配色螺釘，沒有砌體用插入件，驗料人建議以螺釘已有為由簽收全部配套。怎麼做？",
+    "options": [
+      "簽收全部，完工再考慮插入件",
+      "依原廠砌體章把未隨箱供應的相容嵌件另列，並核其適用砂漿縫和基底",
+      "以裝飾扇用的塑膠包裝套筒當嵌件",
+      "整段把牆色改深即可不查基底"
+    ],
+    "answer": 1,
+    "solution": "原廠砌體的金屬螺件章把嵌件列為要另備的配件，並要求按嵌件製造商說明核對砂漿縫。配色螺件只是一環，無法由外箱確認隱蔽功能；應補列材料及圖面核對，不把未隨箱當作可免。",
+    "explanation": "原廠砌體的金屬螺件章把嵌件列為要另備的配件，並要求按嵌件製造商說明核對砂漿縫。配色螺件只是一環，無法由外箱確認隱蔽功能；應補列材料及圖面核對，不把未隨箱當作可免。",
+    "optionExplanations": [
+      "已有螺釘不等於砌體配套齊全",
+      "正確：正確辨認另購嵌件與砌體相容條件",
+      "包裝件無核准嵌件作用",
+      "顏色不影響固定所需基底"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ply Gem 固定裝飾窗扇原廠安裝指南",
+        "url": "https://www.plygem.com/wp-content/uploads/shared/Widen%20Assets/Ply%20Gem%20Shutters%20&%20Accessories%20Website/Installation%20Guides/Ply-Gem-Shutters--Accents-Installation-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3298",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3298,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇施工與查驗",
+    "question": "Ply Gem 三板式裝飾扇核准做隱蔽固定。地面樣組裝時，班組在不拆橫條的情況把四支螺頭露在正面。何者可恢復原核准作法？",
+    "options": [
+      "外露螺件塗成同色即可稱隱蔽",
+      "用工地矽膠永久把螺頭覆平",
+      "先依程序取端蓋並滑出橫條，就位固定後復裝橫條及原配端蓋",
+      "改把全片黏在牆面不使用配套固定件"
+    ],
+    "answer": 2,
+    "solution": "這款隱蔽作法利用可滑的橫條蓋住固定處，手冊規定先拆端蓋、移開橫條，在固定後再置回。螺頭上色或封膠只能使外露較少，不能代替核准的可拆式飾條和原配安裝程序。",
+    "explanation": "這款隱蔽作法利用可滑的橫條蓋住固定處，手冊規定先拆端蓋、移開橫條，在固定後再置回。螺頭上色或封膠只能使外露較少，不能代替核准的可拆式飾條和原配安裝程序。",
+    "optionExplanations": [
+      "同色仍可見且不符合方法標註",
+      "永久遮膠不是原配擋飾部件",
+      "正確：恢復原設計的隱蔽與復裝順序",
+      "無依據省略原配固定界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ply Gem 固定裝飾窗扇原廠安裝指南",
+        "url": "https://www.plygem.com/wp-content/uploads/shared/Widen%20Assets/Ply%20Gem%20Shutters%20&%20Accessories%20Website/Installation%20Guides/Ply-Gem-Shutters--Accents-Installation-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3299",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3299,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇施工與查驗",
+    "question": "Ply Gem 四板固定裝飾扇使用隱蔽橫條，工務提議用黏膠將橫條端蓋永久封住以解決有人手碰鬆動。最合適的收尾為何？",
+    "options": [
+      "依現場習慣黏死所有端蓋",
+      "拆下端蓋後不再更換",
+      "改以穿孔固定端蓋，不用送審",
+      "核對端蓋的壓配合狀態，不永久黏死，以保留日後依手冊拆裝"
+    ],
+    "answer": 3,
+    "solution": "原廠明示端蓋採壓配，需要保留日後取用固定件時的拆卸，不應黏死。若壓配不妥應查型號、零件變形或安裝到位狀態，按指定方式復原；不能僅讓外觀結案而讓維護路徑永久消失。",
+    "explanation": "原廠明示端蓋採壓配，需要保留日後取用固定件時的拆卸，不應黏死。若壓配不妥應查型號、零件變形或安裝到位狀態，按指定方式復原；不能僅讓外觀結案而讓維護路徑永久消失。",
+    "optionExplanations": [
+      "黏死會移除原配可拆特性",
+      "少件不是完成狀態",
+      "擅改部件未經配套確認",
+      "正確：處理壓配缺陷又維持原保養方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ply Gem 固定裝飾窗扇原廠安裝指南",
+        "url": "https://www.plygem.com/wp-content/uploads/shared/Widen%20Assets/Ply%20Gem%20Shutters%20&%20Accessories%20Website/Installation%20Guides/Ply-Gem-Shutters--Accents-Installation-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3300",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3300,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇施工與查驗",
+    "question": "選定 Ply Gem 外露固定的板條型裝飾扇。樣板標出有的固定點在豎板、有的在橫條，承包商主張只能在橫條否則一律退件。何者正確？",
+    "options": [
+      "依該外露法手冊，兩類位置皆可候選，仍應查實底面和核准點位",
+      "兩類位置皆禁止，應改靠窗框",
+      "一律只可在最外側葉片",
+      "由配件顏色判定應在哪一面"
+    ],
+    "answer": 0,
+    "solution": "手冊把外露板條型固定件位置列為可落在板或橫條，不能把另一件系統的圖套到此案要求全部同位。但兩者可用不表示可隨意排孔，仍要照核准數量、底層構造與整體布置核對。",
+    "explanation": "手冊把外露板條型固定件位置列為可落在板或橫條，不能把另一件系統的圖套到此案要求全部同位。但兩者可用不表示可隨意排孔，仍要照核准數量、底層構造與整體布置核對。",
+    "optionExplanations": [
+      "正確：符合該款外露固定位置說明",
+      "原廠未同時排除這兩類位置",
+      "手冊沒有這個最外葉統一要求",
+      "顏色和許可位置是兩項不同審查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ply Gem 固定裝飾窗扇原廠安裝指南",
+        "url": "https://www.plygem.com/wp-content/uploads/shared/Widen%20Assets/Ply%20Gem%20Shutters%20&%20Accessories%20Website/Installation%20Guides/Ply-Gem-Shutters--Accents-Installation-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3301",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3301,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇施工與查驗",
+    "question": "Ekena Lifetime 裝飾扇固定在橫向波形壁板旁。地面剖面樣品把一排固定位置放在離板扇接觸最遠的凹處。手冊的幾何查核怎麼說？",
+    "options": [
+      "應固定在壁板波形最低接近牆底處",
+      "檢查固定點對到壁板高點一帶，按圖接近壁板與扇接觸處",
+      "固定點只看距垂直窗框多少，不考慮壁板輪廓",
+      "用更厚色頭讓凹位影響消失"
+    ],
+    "answer": 1,
+    "solution": "Lifetime 手冊針對橫向壁板要求靠近高點、亦即壁板和裝飾扇接觸一帶，而非沿凹處隨意定位。因此放樣要由剖面先認出相貼位置，不能只把通用的面距從平面上移過去後便視為配合。",
+    "explanation": "Lifetime 手冊針對橫向壁板要求靠近高點、亦即壁板和裝飾扇接觸一帶，而非沿凹處隨意定位。因此放樣要由剖面先認出相貼位置，不能只把通用的面距從平面上移過去後便視為配合。",
+    "optionExplanations": [
+      "凹位不是這一廠型使用的基準",
+      "正確：依壁板截面把孔位對到相貼區",
+      "窗框距離不能辨別波形基準",
+      "螺頭高度不會把孔位移到接觸處"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena Millwork Lifetime 固定裝飾窗扇安裝手冊（原廠署名）",
+        "url": "https://cdn.architecturaldepot.com/pdf/installation/lifetime-shutter-install.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3302",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3302,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇施工與查驗",
+    "question": "供應商依 Ekena Lifetime 資料送來非可塗裝、顏色成型的固定裝飾扇；使用者打算照同色型錄全部現場改色。送審應如何標註？",
+    "options": [
+      "所有成型預色板均可任意改色",
+      "只要將外層顏色磨掉便成原廠可塗型",
+      "要照本款指南購買標為可塗裝的版本，並採其相容塗裝",
+      "將同業其他品牌可塗說明視為本廠承認"
+    ],
+    "answer": 2,
+    "solution": "這份 Lifetime 文件將成型時配色的普通型和專為上漆的版本分開，不能把所有產品都當現場可漆。改色需求宜在購買前確定型號和相容面層，保留核准資料，避免依同是乙烯基的名稱跳過品牌與版本差異。",
+    "explanation": "這份 Lifetime 文件將成型時配色的普通型和專為上漆的版本分開，不能把所有產品都當現場可漆。改色需求宜在購買前確定型號和相容面層，保留核准資料，避免依同是乙烯基的名稱跳過品牌與版本差異。",
+    "optionExplanations": [
+      "普通型與可漆型不是同一出廠條件",
+      "手冊未將去除表面當成轉型作法",
+      "正確：下單時就核對原廠指定可塗版本",
+      "異廠資料不會改變本款表面限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena Millwork Lifetime 固定裝飾窗扇安裝手冊（原廠署名）",
+        "url": "https://cdn.architecturaldepot.com/pdf/installation/lifetime-shutter-install.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3303",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3303,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇施工與查驗",
+    "question": "置入 Mid-America L3 偏位中橫檔裝飾扇的製作單，設計註明橫檔的位置須由廠方指定欄位填入。哪個基準和填單精度符合這款型錄？",
+    "options": [
+      "以扇底量到橫檔中心，任意小數",
+      "以窗框頂量到橫檔下緣，用半吋級距",
+      "只填扇總高，橫檔位置按正中央自定",
+      "以飾扇外廓頂量至橫檔上緣，按整吋級距"
+    ],
+    "answer": 3,
+    "solution": "該特製 L3 的中橫檔不固定在中央，原廠要求從裝飾扇頂到橫檔頂取量，且位置以整吋級距訂製。應先從立面意圖轉成此料單基準；不同行基準混入同一張表，即使數值接近也會製成不對位的橫檔。",
+    "explanation": "該特製 L3 的中橫檔不固定在中央，原廠要求從裝飾扇頂到橫檔頂取量，且位置以整吋級距訂製。應先從立面意圖轉成此料單基準；不同行基準混入同一張表，即使數值接近也會製成不對位的橫檔。",
+    "optionExplanations": [
+      "量測端和面均不是型錄指定",
+      "窗框不是這個訂製座標原點",
+      "只給總高不足以描述偏位條件",
+      "正確：依原廠共同基準取量並用整吋級距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mid-America 固定裝飾窗扇與配件原廠型錄",
+        "url": "https://midamericacomponents.com/wp-content/uploads/2019/02/mid-america_brochure-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3304",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3304,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇施工與查驗",
+    "question": "固定窗扇的正面在若干按入端頭周圍出現規律小凹坑，但未固定的對照片只有成型紋理。依 Ply Gem 指南首要查哪一點？",
+    "options": [
+      "查有沒有把固定件頭推到局部壓陷，並按核准方式處理變形件",
+      "先把每處凹坑填滿再視為裝好",
+      "把所有未凹件比照打成相同凹深",
+      "將變形完全歸咎於同批色差"
+    ],
+    "answer": 0,
+    "solution": "原廠明確提醒插銷或螺件不要過度推緊，以免飾扇表面凹陷或變形。只在端頭周圍有新凹痕時，要先檢查安裝是否已超出原配貼合狀態，正確處理後才能簽認，不能用填飾邊緣當缺陷成因評估。",
+    "explanation": "原廠明確提醒插銷或螺件不要過度推緊，以免飾扇表面凹陷或變形。只在端頭周圍有新凹痕時，要先檢查安裝是否已超出原配貼合狀態，正確處理後才能簽認，不能用填飾邊緣當缺陷成因評估。",
+    "optionExplanations": [
+      "正確：直接對應手冊列出的變形機制",
+      "補孔未去除局部夾制或變形",
+      "刻意重做缺陷不等於一致性",
+      "色差不能解釋端頭凹坑的分布"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ply Gem 固定裝飾窗扇原廠安裝指南",
+        "url": "https://www.plygem.com/wp-content/uploads/shared/Widen%20Assets/Ply%20Gem%20Shutters%20&%20Accessories%20Website/Installation%20Guides/Ply-Gem-Shutters--Accents-Installation-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3305",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3305,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇施工與查驗",
+    "question": "Ply Gem 窗扇型錄中的仿鉸鏈和仿掛鉤到貨後，施工圖將其畫成可承扇重並供每日開合。哪項產品審查正確？",
+    "options": [
+      "既叫鉸鏈就一定是可活動承重件",
+      "把仿五金還原為外觀配件，固定扇本體依核准固定件和剖面",
+      "讓仿掛鉤取代所有隱蔽固定件",
+      "維持兩張圖，只把字體顏色改淡"
+    ],
+    "answer": 1,
+    "solution": "型錄將鉸鏈及掛鉤列為提供傳統可動扇的外觀，不應推定這些裝飾件能承重或操作。採購單與施工圖要區分靜態窗飾和另設的可動系統，核對本體固定線及仿件，不以外觀名稱改變設計使用方式。",
+    "explanation": "型錄將鉸鏈及掛鉤列為提供傳統可動扇的外觀，不應推定這些裝飾件能承重或操作。採購單與施工圖要區分靜態窗飾和另設的可動系統，核對本體固定線及仿件，不以外觀名稱改變設計使用方式。",
+    "optionExplanations": [
+      "字面名稱不能證明承載或開合功能",
+      "正確：保留這款固定飾扇的功能界線",
+      "仿件不能當成套固定系統",
+      "更改圖面字色不會解決錯誤功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ply Gem 裝飾窗扇原廠產品指南",
+        "url": "https://www.plygem.com/wp-content/uploads/shared/Widen%20Assets/Ply%20Gem%20Shutters%20&%20Accessories%20Website/Literature%20Library/Ply-Gem-Shutters-and-Accessories-Product-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3306",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3306,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇配件與料單",
+    "question": "Mid-America 壁面為波形而裝飾扇須維持平行。預組時隔套都被切成相同長度，試擺發現某些固定處盤背離牆更遠。何者正確？",
+    "options": [
+      "以固定螺件把扇面拉彎貼牆",
+      "各處使用最長隔套不再比對",
+      "按各固定位置的扇背至牆間隙分別配長，並查成品平行及套孔對位",
+      "將短隔套當普通裝飾件移至扇面"
+    ],
+    "answer": 2,
+    "solution": "原廠的隔套工作於扇背與壁面之間，配合固定點和各處的實際淨距，長度可以不同。若同長造成扇偏或懸空，要先比對做樣板牆和成品基準，逐點確認配合，不能靠鎖件把扇拉曲以消除不吻合。",
+    "explanation": "原廠的隔套工作於扇背與壁面之間，配合固定點和各處的實際淨距，長度可以不同。若同長造成扇偏或懸空，要先比對做樣板牆和成品基準，逐點確認配合，不能靠鎖件把扇拉曲以消除不吻合。",
+    "optionExplanations": [
+      "拉扇變形不能解決背部淨距",
+      "最長在其他位置可能頂高扇面",
+      "正確：恢復隔套按實測位置工作的用法",
+      "安在正面會失去應補的背部距離"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mid-America 固定裝飾窗扇原廠安裝指南（含頂件、隔套及扣件）",
+        "url": "https://midamericacomponents.com/wp-content/uploads/2019/02/mid-america_install.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3307",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3307,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇配件與料單",
+    "question": "Mid-America 多扇裝飾窗扇全部選用可用的背扣件。第一扇乾式比對時，工班先將扣件全部用力扣死在背肋再從牆側找孔。正確的放樣認定為何？",
+    "options": [
+      "讓扣件始終留在背肋，牆面改靠猜測定點",
+      "扣件初裝後立即以黏著劑封位",
+      "由面板外觀造型猜每支扣件的標記",
+      "初步只就位供轉印孔心，標線後仍須取下扣件，接續按圖裝牆"
+    ],
+    "answer": 3,
+    "solution": "原廠順序先把扣件試放到扇背肋而不完全固定，是為了用裝飾扇把扣件中心轉印在牆上，之後仍需取下扣件並依線定位。初始試放和最後卡合是不同工序，不應因首次放上就認為扣件已固定完畢。",
+    "explanation": "原廠順序先把扣件試放到扇背肋而不完全固定，是為了用裝飾扇把扣件中心轉印在牆上，之後仍需取下扣件並依線定位。初始試放和最後卡合是不同工序，不應因首次放上就認為扣件已固定完畢。",
+    "optionExplanations": [
+      "不取下就未能照後段程序定位牆面扣件",
+      "永久黏膠阻礙手冊下一個步驟",
+      "外觀圖不是背部扣件孔心定位圖",
+      "正確：準確區分放樣試放及最終裝配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mid-America 固定裝飾窗扇原廠安裝指南（含頂件、隔套及扣件）",
+        "url": "https://midamericacomponents.com/wp-content/uploads/2019/02/mid-america_install.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3308",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3308,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇配件與料單",
+    "question": "使用 Mid-America 兼容的背扣件，左扇和右扇分別安裝在同一樘窗兩側。圖例的「靠窗側」及「遠窗側」要怎樣寫在班組表，不致把兩扇作成同手性？",
+    "options": [
+      "每扇按與窗的實際相對位置標靠窗及遠窗，保留原廠兩側各自固定做法",
+      "兩扇都把左手邊叫靠窗，右手邊叫遠窗",
+      "兩扇任選相同做法，照顏色表決定",
+      "改成窗臺上下兩種而不辨內外側"
+    ],
+    "answer": 0,
+    "solution": "原廠依靠窗與遠窗區別扣件安排，窗兩側成對時，兩扇的靠窗邊恰位於相反側。表單應以實物相對窗的位置鎖定手性，配合圖例查驗背件，使左右翻轉時仍保留同一功能配置而不是複製同手。",
+    "explanation": "原廠依靠窗與遠窗區別扣件安排，窗兩側成對時，兩扇的靠窗邊恰位於相反側。表單應以實物相對窗的位置鎖定手性，配合圖例查驗背件，使左右翻轉時仍保留同一功能配置而不是複製同手。",
+    "optionExplanations": [
+      "正確：把圖例轉為可查的相對方向",
+      "兩扇會有一扇的靠窗側列反",
+      "顏色不會修正鏡像固定區",
+      "上下區分不是這份圖的內外基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mid-America 固定裝飾窗扇原廠安裝指南（含頂件、隔套及扣件）",
+        "url": "https://midamericacomponents.com/wp-content/uploads/2019/02/mid-america_install.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3309",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3309,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇配件與料單",
+    "question": "工地要選 Mid-America 系列 12 吋標準凸板固定扇搭配 Transom Top，已有另一個 14¾ 吋相同造型同色庫存。查配件編號何者正確？",
+    "options": [
+      "同色即可移用 14¾ 吋版編號 1411",
+      "依型錄選 12×12 吋版 1211，並核主扇為指定標準凸板型",
+      "直接採 14½ 吋百葉型頂件 0002",
+      "使用 14¾ 吋橢圓頂件 0601 只因高度較短"
+    ],
+    "answer": 1,
+    "solution": "型錄為十二吋與十四又四分之三吋的標準凸板扇各列一款過梁式頂件，編號不同。主扇寬度、板型和頂件造型應同時吻合，而不只是顏色；本題十二吋凸板應比到十二乘十二吋的型錄列。",
+    "explanation": "型錄為十二吋與十四又四分之三吋的標準凸板扇各列一款過梁式頂件，編號不同。主扇寬度、板型和頂件造型應同時吻合，而不只是顏色；本題十二吋凸板應比到十二乘十二吋的型錄列。",
+    "optionExplanations": [
+      "同色無法讓頂件寬度相符",
+      "正確：選到對應的寬度、型式和配件編號",
+      "百葉型頂件配套對象不同",
+      "換造型且寬度不合，不能藉高度選件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mid-America 固定裝飾窗扇與配件原廠型錄",
+        "url": "https://midamericacomponents.com/wp-content/uploads/2019/02/mid-america_brochure-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3310",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3310,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇配件與料單",
+    "question": "Mid-America 兩組同系列裝飾扇頂件，一組為 Louver Top、一組為 Raised Panel Top。樣板員擬以同一份零件表規定兩種都要加一支跨縫夾。如何訂正？",
+    "options": [
+      "兩種只要一支共用跨縫夾，不必核配套",
+      "兩種只用膠帶相連，不必原配夾",
+      "百葉頂不需要跨縫夾，凸板頂依手冊在一般兩個夾件之外另配跨縫夾",
+      "跨縫夾應用在百葉頂，凸板頂只靠單邊"
+    ],
+    "answer": 2,
+    "solution": "手冊先給各頂件一般的兩個連接夾，再依造型分流。百葉與橢圓頂不需另加跨縫夾，凸板、實板與 Transom 則需依細節補這個部件。檢驗需同時辨主扇頂件型式與配套，而非 沿用 同一清單。",
+    "explanation": "手冊先給各頂件一般的兩個連接夾，再依造型分流。百葉與橢圓頂不需另加跨縫夾，凸板、實板與 Transom 則需依細節補這個部件。檢驗需同時辨主扇頂件型式與配套，而非 沿用 同一清單。",
+    "optionExplanations": [
+      "少算一般夾件並誤將兩種一致",
+      "膠帶不是標示的原廠夾件",
+      "正確：兼顧一般夾與形制專用跨縫夾",
+      "將指定用法整個反置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mid-America 固定裝飾窗扇原廠安裝指南（含頂件、隔套及扣件）",
+        "url": "https://midamericacomponents.com/wp-content/uploads/2019/02/mid-america_install.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3311",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3311,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇配件與料單",
+    "question": "固定裝飾扇的 Mid-America 頂件在地面接樣之後，目視一側有階差，檢查員發現兩片是靠在牆邊懸著試卡。應優先核何者？",
+    "options": [
+      "借用軟包材將一端永久墊起補面",
+      "將跨縫處塗成一致即可驗過",
+      "用同牆色遮掉另一側夾件是否全入",
+      "在平整基準上先對齊扇及頂件，再查每枚配套夾是否完全就位"
+    ],
+    "answer": 3,
+    "solution": "手冊要求把兩件放在平面上先對位，再把各一般夾件推至定位。不平的暫時擺位可能使板面錯階，也可能讓兩邊夾的就位程度不同。應在兩件共有的基面重做地面確認，再比較縫線及每個夾件。",
+    "explanation": "手冊要求把兩件放在平面上先對位，再把各一般夾件推至定位。不平的暫時擺位可能使板面錯階，也可能讓兩邊夾的就位程度不同。應在兩件共有的基面重做地面確認，再比較縫線及每個夾件。",
+    "optionExplanations": [
+      "墊起一端不是平面基準確認",
+      "塗色不能使兩片不再錯階",
+      "隱藏夾件未入會失去缺失證據",
+      "正確：以平整基準還原同一配置並查卡合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mid-America 固定裝飾窗扇原廠安裝指南（含頂件、隔套及扣件）",
+        "url": "https://midamericacomponents.com/wp-content/uploads/2019/02/mid-america_install.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3312",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3312,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇配件與料單",
+    "question": "Mid-America 板條裝飾扇的 J4、S4 型錄都寫四塊豎板。建築圖畫四板貼合無間隔；到貨為 S4、寬 16¼ 吋。應怎麼判讀？",
+    "options": [
+      "按型錄辨識 S4 是四板有間型、J4 是四板合併型且寬度不同",
+      "兩款都四板便可視為同一外觀和寬度",
+      "將 S4 的間隔填實不必回原型號查驗",
+      "把型號僅當裝箱代號，無須核對板間距"
+    ],
+    "answer": 0,
+    "solution": "型錄中的 J 和 S 分別代表合併及留間的板條排列，四板指片數，不能決定板之間是否有縫或產品整體寬度。原圖若指定合併型，要查核相對應的成品型號及名義寬度，而不是把另一款改造後硬套上牆。",
+    "explanation": "型錄中的 J 和 S 分別代表合併及留間的板條排列，四板指片數，不能決定板之間是否有縫或產品整體寬度。原圖若指定合併型，要查核相對應的成品型號及名義寬度，而不是把另一款改造後硬套上牆。",
+    "optionExplanations": [
+      "正確：同時辨別排列及型錄名義寬度",
+      "相同片數不是相同排版",
+      "現場填實不會自動變為指定成品",
+      "此處型號和幾何直接對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mid-America 固定裝飾窗扇與配件原廠型錄",
+        "url": "https://midamericacomponents.com/wp-content/uploads/2019/02/mid-america_brochure-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3313",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3313,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇配件與料單",
+    "question": "Mid-America J4-A 型錄名義高度上限 94 吋，並註明是含拱頂長度。圖面若需矩形下段 85 吋再加連續拱形 10 吋，按標準上限差多少？",
+    "options": [
+      "低於上限 9 吋",
+      "要求總高 95 吋，超出 1 吋",
+      "剛好 94 吋，沒有差",
+      "上限只能套矩形下段所以無從比較"
+    ],
+    "answer": 1,
+    "solution": "J4-A 高度標示包含拱頂，不可只拿矩形部分和九十四吋比較。題設矩形與拱頂相加為九十五吋，整體高一吋於標準系列最大名義高度。應先檢討核准外形或其他產品，不能把另件或圖線默默排除。",
+    "explanation": "J4-A 高度標示包含拱頂，不可只拿矩形部分和九十四吋比較。題設矩形與拱頂相加為九十五吋，整體高一吋於標準系列最大名義高度。應先檢討核准外形或其他產品，不能把另件或圖線默默排除。",
+    "optionExplanations": [
+      "只比較矩形部分會低估總高",
+      "正確：以型錄相同基準計算總高度超差",
+      "相加本身不是九十四",
+      "型錄明確提供含頂的比較基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mid-America 固定裝飾窗扇與配件原廠型錄",
+        "url": "https://midamericacomponents.com/wp-content/uploads/2019/02/mid-america_brochure-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3314",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3314,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇配件與料單",
+    "question": "主扇採 Mid-America Specialty Louver，樣板提案沿用標準扇型錄的背扣件，理由是兩者都是百葉外觀。什麼採購註記正確？",
+    "options": [
+      "兩款須共用扣件以統一板色",
+      "用尺寸相鄰的扣件直接試壓即可簽核",
+      "型錄註明背扣件不適用 Specialty Louver 等款，應回到相容固定方式審查",
+      "把批號換成 Standard 再照用即可"
+    ],
+    "answer": 2,
+    "solution": "Mid-America 型錄在扣件備註明示 Specialty Louver 及 Specialty Panel 不適用該種背扣。百葉外觀只是一種表面型式，不代表內部扣合部位一樣；送審表應先分辨系列，再核對有文件支持的配套。",
+    "explanation": "Mid-America 型錄在扣件備註明示 Specialty Louver 及 Specialty Panel 不適用該種背扣。百葉外觀只是一種表面型式，不代表內部扣合部位一樣；送審表應先分辨系列，再核對有文件支持的配套。",
+    "optionExplanations": [
+      "固定件相容性不能靠同色或同風格",
+      "一次試壓不能撤銷產品限制註記",
+      "正確：指出型錄的排除項並正確覆核",
+      "更名不會改變實際部件系列"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mid-America 固定裝飾窗扇與配件原廠型錄",
+        "url": "https://midamericacomponents.com/wp-content/uploads/2019/02/mid-america_brochure-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3315",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3315,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇配件與料單",
+    "question": "按 Mid-America 型錄定製標準凸板扇為非常備色，最低 100 對／色／尺寸。同色 A 尺寸需 60 對、B 尺寸需 50 對；沒有常備色或改尺寸方案。怎樣列最低下單量？",
+    "options": [
+      "兩尺寸可拼單到 110 對",
+      "再補 40 對，總計 150 對即可",
+      "只需總數 100 對，兩尺寸可各取 50",
+      "各尺寸分別達 100 對，總計 200 對"
+    ],
+    "answer": 3,
+    "solution": "原廠特殊顏色的最低批量以顏色和尺寸組合計，不能把不同尺寸湊成一組，雖是同色也無例外。若兩個尺寸均保留且必須訂製，兩組各一百對就是二百對，排料與成本應反映這個最低量。",
+    "explanation": "原廠特殊顏色的最低批量以顏色和尺寸組合計，不能把不同尺寸湊成一組，雖是同色也無例外。若兩個尺寸均保留且必須訂製，兩組各一百對就是二百對，排料與成本應反映這個最低量。",
+    "optionExplanations": [
+      "計算前提忽略尺寸不得合併",
+      "只補一組仍使另一組低於限量",
+      "最低不是以所有尺寸總和算",
+      "正確：兩個尺寸分別達最低批量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mid-America 固定裝飾窗扇與配件原廠型錄",
+        "url": "https://midamericacomponents.com/wp-content/uploads/2019/02/mid-america_brochure-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3316",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3316,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇配件與料單",
+    "question": "Ply Gem 型錄可配弧頂延伸與橫檔上段。有一套要求配出弧頂造型，送來 15 吋標準百葉主扇；同時附另一品牌的標準凸板用頂件，兩者皆為白色。如何處理？",
+    "options": [
+      "驗證 Ply Gem 主扇屬型錄可配的標準系列，且仍要另確認相同系統的對應弧頂，不用異牌白色件替代",
+      "色相相同即可以跨牌組合",
+      "只確認直向主扇有白色，不用查頂件",
+      "改做預鑄砂漿填補頂件接合區"
+    ],
+    "answer": 0,
+    "solution": "Ply Gem 型錄列其十五吋標準百葉或凸板扇可配弧頂，但未證明其他製造商的頂件與其定位和連接細節相容。審查應依系列選擇對應的同系配件與核准規格，不能只憑外觀或名稱相似推定可合。",
+    "explanation": "Ply Gem 型錄列其十五吋標準百葉或凸板扇可配弧頂，但未證明其他製造商的頂件與其定位和連接細節相容。審查應依系列選擇對應的同系配件與核准規格，不能只憑外觀或名稱相似推定可合。",
+    "optionExplanations": [
+      "正確：分別具備主扇適用與頂件相容的證據",
+      "顏色只反映外觀不反映接合界面",
+      "忽略整個頂件配套審查",
+      "砂漿不能變成指定型式的轉接夾"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ply Gem 裝飾窗扇原廠產品指南",
+        "url": "https://www.plygem.com/wp-content/uploads/shared/Widen%20Assets/Ply%20Gem%20Shutters%20&%20Accessories%20Website/Literature%20Library/Ply-Gem-Shutters-and-Accessories-Product-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3317",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3317,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇配件與料單",
+    "question": "固定窗扇配件單把「兩片板條間有實體隔離，因此產品可當可動通風窗」列為變更理由。Ply Gem 產品型錄將板條樣式列 Open Style 與 Closed Style，應怎麼解讀？",
+    "options": [
+      "兩個樣式證明有兩個可切換運行狀態",
+      "此處是板條裝飾樣式，不能當成能開閉的通風設備",
+      "凡叫 Open 就可省窗戶通風性能核驗",
+      "Closed 每遇風壓都會自動變形開啟"
+    ],
+    "answer": 1,
+    "solution": "產品指南用開放型與合併型描述板條造型，並列三板或四板的裝飾系列。名稱是靜態構成，不表示部品含活動機構或可用來替代通風窗。圖目如果分管通風與立面造型，兩者應分列並依各自設定查驗。",
+    "explanation": "產品指南用開放型與合併型描述板條造型，並列三板或四板的裝飾系列。名稱是靜態構成，不表示部品含活動機構或可用來替代通風窗。圖目如果分管通風與立面造型，兩者應分列並依各自設定查驗。",
+    "optionExplanations": [
+      "樣式不是操作狀態",
+      "正確：正確分辨立面裝飾與通風構件",
+      "風量等性能需另有經核驗構造",
+      "型錄無此自動開啟功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ply Gem 裝飾窗扇原廠產品指南",
+        "url": "https://www.plygem.com/wp-content/uploads/shared/Widen%20Assets/Ply%20Gem%20Shutters%20&%20Accessories%20Website/Literature%20Library/Ply-Gem-Shutters-and-Accessories-Product-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3318",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3318,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇配件與料單",
+    "question": "Mid-America 標準凸板飾扇的表格在標稱 67 吋高度有一般式及 Cottage Style。到貨兩批均標 67 吋，施工員想各取一扇成對。下一步？",
+    "options": [
+      "厚度看起來一致便可配對",
+      "核高度就夠，不需在收料表加版型",
+      "按本案指定的版型及型號分開點收，再核成雙的造型與名義寬度",
+      "任意混用後把成品中段差異補漆"
+    ],
+    "answer": 2,
+    "solution": "型錄在六十七吋同一高度另列鄉村式型號，一般式又有不同的項目編碼。相同標稱高度不足以證明窗飾式樣或寬度一致；成對送審須留有原廠標籤及造型資料，以核對哪兩品確實符合圖面的成對立面。",
+    "explanation": "型錄在六十七吋同一高度另列鄉村式型號，一般式又有不同的項目編碼。相同標稱高度不足以證明窗飾式樣或寬度一致；成對送審須留有原廠標籤及造型資料，以核對哪兩品確實符合圖面的成對立面。",
+    "optionExplanations": [
+      "厚度不會識別窗飾分段型式",
+      "只驗一維尺寸會接受異型",
+      "正確：以型號及成對外形證明符合原圖",
+      "塗裝不能讓兩種模型截面相等"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mid-America 固定裝飾窗扇與配件原廠型錄",
+        "url": "https://midamericacomponents.com/wp-content/uploads/2019/02/mid-america_brochure-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3319",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3319,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定裝飾窗扇配件與料單",
+    "question": "Mid-America 特製凸板窗扇的單一凸板段不含上、下及中橫條時頂限為 50 吋。本案兩塊凸板淨段是 49 與 51 吋，橫條另計。怎麼判定？",
+    "options": [
+      "兩塊平均 50 吋，所以兩段可過",
+      "兩塊相加 100 吋，兩段一律都不過",
+      "低於頂限的板可以把配額讓給另一板",
+      "49 吋段在限內，51 吋段須改分段或另核產品"
+    ],
+    "answer": 3,
+    "solution": "型錄註記的五十吋是單一凸板段的淨長上限，不含構成邊界的框條，不可拿整扇高度或兩段的平均值來核對。題目兩淨段分別低一吋與高一吋，因此超限的是五十一吋段，應先協調分割或替案。",
+    "explanation": "型錄註記的五十吋是單一凸板段的淨長上限，不含構成邊界的框條，不可拿整扇高度或兩段的平均值來核對。題目兩淨段分別低一吋與高一吋，因此超限的是五十一吋段，應先協調分割或替案。",
+    "optionExplanations": [
+      "平均掩蓋其中一段已超限",
+      "總長不是單一板段限制",
+      "不能把單段限額分配到另一段",
+      "正確：以各段淨尺寸逐一比對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mid-America 固定裝飾窗扇與配件原廠型錄",
+        "url": "https://midamericacomponents.com/wp-content/uploads/2019/02/mid-america_brochure-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2596",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2596,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "送風型式",
+    "question": "天花旋流散流器的導葉使氣流帶有切向分量。下列哪個現象最能與只沿半徑方向展開的水平射流區分？",
+    "options": [
+      "風場量到切向速度，流線有轉向",
+      "只有回風口能測到速度",
+      "所有送風都在垂直方向",
+      "總送風量等於零"
+    ],
+    "answer": 0,
+    "solution": "旋流描述出風後兼有周向速度分量，不是把風量變成另一個量。和僅由中心向四周展開的徑向射流相比，測點若顯示沿圓周方向的速度，就可區分這兩種理想流動型態。",
+    "explanation": "旋流描述出風後兼有周向速度分量，不是把風量變成另一個量。和僅由中心向四周展開的徑向射流相比，測點若顯示沿圓周方向的速度，就可區分這兩種理想流動型態。",
+    "optionExplanations": [
+      "正確：切向速度可表明旋轉運動。",
+      "出風口本身亦可量測速度。",
+      "旋流不表示只能向下。",
+      "有旋轉的氣流仍可有送風量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Aalborg University／ASHRAE Transactions：天花旋流等不同送風試驗",
+        "url": "https://vbn.aau.dk/en/publications/air-distribution-in-a-room-with-ceiling-mounted-diffusers-compari/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2597",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2597,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "誘引混合",
+    "question": "某旋流口的水平冷射流離開風口後沿天花延伸，逐步混入室內空氣。沒有附加冷源且室內較暖時，射流核心溫度通常如何變化？",
+    "options": [
+      "必持續遠低於出風溫度",
+      "逐漸接近室溫",
+      "保持為出風溫度直到撞牆",
+      "只由風管截面顏色決定"
+    ],
+    "answer": 1,
+    "solution": "出風後的射流可捲入較暖的室內空氣，使混合氣的溫度趨近環境。這個變化反映射流與室內空氣的混合，不是風管供氣設定值改變，也不代表任何一個下方人員位置都已有相同溫度。",
+    "explanation": "出風後的射流可捲入較暖的室內空氣，使混合氣的溫度趨近環境。這個變化反映射流與室內空氣的混合，不是風管供氣設定值改變，也不代表任何一個下方人員位置都已有相同溫度。",
+    "optionExplanations": [
+      "較暖室內空氣混入時不是更冷。",
+      "正確：符合題設的誘引混合方向。",
+      "射流在撞牆前就可能混合。",
+      "風管顏色不決定這個混合結果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TROX FD 天花旋流散流器原廠技術資料",
+        "url": "https://cdn.trox.de/28483ce42dfd588d/84450e56bcbe/Swirl-Diffusers-Type-FD-M2_6_EN_7.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2598",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2598,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "誘引混合",
+    "question": "以旋流口附近的短區段做簡化混合，送入 0.20 kg/s 空氣，另捲入 0.30 kg/s 室內空氣，無漏流。混合流束和對外供風應分別記成什麼？",
+    "options": [
+      "0.20、0.50 kg/s",
+      "0.30、0.50 kg/s",
+      "0.50、0.20 kg/s",
+      "0.10、0.30 kg/s"
+    ],
+    "answer": 2,
+    "solution": "質量守恆使流束截面一共通過零點五公斤每秒，但被捲入的零點三是已在房內的空氣。若只計此流束實際由風管送入房間，就仍為零點二，不能把局部流束擴張重複算成額外的送風。",
+    "explanation": "質量守恆使流束截面一共通過零點五公斤每秒，但被捲入的零點三是已在房內的空氣。若只計此流束實際由風管送入房間，就仍為零點二，不能把局部流束擴張重複算成額外的送風。",
+    "optionExplanations": [
+      "顛倒流束合計和供風。",
+      "單列捲入量不是流束合計。",
+      "正確：分清房內捲入與風管送入。",
+      "兩股氣流同向混合不應相減。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TROX FD 天花旋流散流器原廠技術資料",
+        "url": "https://cdn.trox.de/28483ce42dfd588d/84450e56bcbe/Swirl-Diffusers-Type-FD-M2_6_EN_7.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2599",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2599,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "誘引混合",
+    "question": "兩股氣流在理想區段穩態絕熱混合，比熱相同，忽略濕度差。旋流口送出 0.25 kg/s、16°C，捲入室內 0.50 kg/s、25°C；混合乾球為何？",
+    "options": [
+      "19.0°C",
+      "20.5°C",
+      "25.0°C",
+      "22.0°C"
+    ],
+    "answer": 3,
+    "solution": "本題只需用質量流率作溫度權重，由四加十二點五，再除以零點七五，得到二十二度。室內空氣流率較高，所以混合溫度較接近室溫。兩股流率不相同，不能用兩個溫度的算術平均。",
+    "explanation": "本題只需用質量流率作溫度權重，由四加十二點五，再除以零點七五，得到二十二度。室內空氣流率較高，所以混合溫度較接近室溫。兩股流率不相同，不能用兩個溫度的算術平均。",
+    "optionExplanations": [
+      "若把冷送風當成較大流率會算成此值。",
+      "這是等質量的算術平均。",
+      "只取室溫，忽略冷送風。",
+      "正確：符合題設的顯熱質量加權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TROX FD 天花旋流散流器原廠技術資料",
+        "url": "https://cdn.trox.de/28483ce42dfd588d/84450e56bcbe/Swirl-Diffusers-Type-FD-M2_6_EN_7.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2600",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2600,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "出風射程",
+    "question": "型錄對同一個末端列出兩組等溫射程，分別採 0.50 與 0.25 m/s 終端速度。把型號間的射程放在同一張比較表前，最重要的欄位是什麼？",
+    "options": [
+      "終端速度、風量與測試安裝條件",
+      "散流器包裝箱尺寸",
+      "型錄的封面顏色",
+      "送風孔數量是否正好相同"
+    ],
+    "answer": 0,
+    "solution": "射程以氣流衰減到指定終端速度的距離表示，不能脫離該速度數值；風量和鄰近表面也會影響距離。需使用相同終端速度及相近的測試裝配條件對比，避免把測法差當成型號優劣。",
+    "explanation": "射程以氣流衰減到指定終端速度的距離表示，不能脫離該速度數值；風量和鄰近表面也會影響距離。需使用相同終端速度及相近的測試裝配條件對比，避免把測法差當成型號優劣。",
+    "optionExplanations": [
+      "正確：先對齊定義及試驗前提。",
+      "外箱尺寸不是風場條件。",
+      "封面不影響物理讀值。",
+      "孔數相同仍可能有不同的流動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Price Industries：Air Distribution Engineering Guide，射程與末端選型",
+        "url": "https://priceindustries.com/wp-content/uploads/Assets/literature/engineering-design-guides/air-distribution-engineering-guide.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2601",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2601,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "出風射程",
+    "question": "在同一出風方向的實測中，中心線速度自風口向外單調下降，在 1.8 m 處首次達 0.50 m/s，3.0 m 處首次達 0.25 m/s。依本題定義的 T0.25 為何？",
+    "options": [
+      "1.2 m",
+      "3.0 m",
+      "1.8 m",
+      "0.25 m"
+    ],
+    "answer": 1,
+    "solution": "射程是自風口起到指定終端速度位置的距離，而不是兩個不同終端位置之間的差。題目指定零點二五公尺每秒，所以取三公尺的位置；若管控改用零點五的指標，就要另列一點八。",
+    "explanation": "射程是自風口起到指定終端速度位置的距離，而不是兩個不同終端位置之間的差。題目指定零點二五公尺每秒，所以取三公尺的位置；若管控改用零點五的指標，就要另列一點八。",
+    "optionExplanations": [
+      "這是兩個位置之差。",
+      "正確：距離從風口起算至零點二五。",
+      "這是另一終端速度的射程。",
+      "速度數值不等於距離。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Price Industries：Air Distribution Engineering Guide，射程與末端選型",
+        "url": "https://priceindustries.com/wp-content/uploads/Assets/literature/engineering-design-guides/air-distribution-engineering-guide.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2602",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2602,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "出風射程",
+    "question": "某旋流口的型錄測法為貼平連續天花；室內改成挑空且風口鄰近下垂梁。初估氣流時，何者較合理？",
+    "options": [
+      "直接把平天花射程當不變保證",
+      "自由懸掛必比貼平射得更遠",
+      "查相應安裝型式的資料並核實梁對氣流的干擾",
+      "只要送風量相同就不用留意天花"
+    ],
+    "answer": 2,
+    "solution": "鄰近天花可影響射流貼附和捲入；梁也可能擾動原本沿面的流線。改了風口與表面相對位置，就不能把原試驗的等溫射程當現場實測結果，應用對應資料或在相近裝配下確認。",
+    "explanation": "鄰近天花可影響射流貼附和捲入；梁也可能擾動原本沿面的流線。改了風口與表面相對位置，就不能把原試驗的等溫射程當現場實測結果，應用對應資料或在相近裝配下確認。",
+    "optionExplanations": [
+      "環境幾何不同不能保證原值。",
+      "射程方向與改變幅度不是一律增加。",
+      "正確：將型錄回到對應的邊界條件。",
+      "同一風量不會讓邊界效應消失。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Price Industries：Air Distribution Engineering Guide，射程與末端選型",
+        "url": "https://priceindustries.com/wp-content/uploads/Assets/literature/engineering-design-guides/air-distribution-engineering-guide.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2603",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2603,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "送風型式",
+    "question": "測試廂記錄甲、乙兩種風口在同一冷房負荷與風量下，甲的氣流型態比較依賴送風動量，乙也明顯受熱源浮力影響。應如何寫此結果？",
+    "options": [
+      "用此結論替所有建物的兩種風口排名",
+      "把負荷刪掉便可稱等溫結果",
+      "說明浮力大小只由葉片造型決定",
+      "限定在該測試的風量、溫差和熱源條件"
+    ],
+    "answer": 3,
+    "solution": "動量與熱浮力對室內風場的相對影響依測試環境與風口而變。可比較這次量到的主導機制，但必須保存熱源分布、送風溫差和風量；若忽略前提，就會把特定房間的實測結果誤寫成通用排名。",
+    "explanation": "動量與熱浮力對室內風場的相對影響依測試環境與風口而變。可比較這次量到的主導機制，但必須保存熱源分布、送風溫差和風量；若忽略前提，就會把特定房間的實測結果誤寫成通用排名。",
+    "optionExplanations": [
+      "單一測試不能代表所有應用。",
+      "有熱源和溫差不能假作等溫。",
+      "熱浮力與密度差及熱源配置有關。",
+      "正確：說明原有邊界便於比較與復現。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Aalborg University／ASHRAE Transactions：天花旋流等不同送風試驗",
+        "url": "https://vbn.aau.dk/en/publications/air-distribution-in-a-room-with-ceiling-mounted-diffusers-compari/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2604",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2604,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "選型條件",
+    "question": "同一款旋流散流器型錄的最小風量列以室內與送風相差 6 K 為前提，最大風量則以聲功率上限為前提。兩列數字能否當作無條件的允許範圍？",
+    "options": [
+      "不能，須分別核對兩端的測試前提和本案工況",
+      "可以，兩列使用相同的風量單位即可",
+      "可以，末端只要容納相同尺寸便不受溫差影響",
+      "不能，因為最高風量一列實際在表示最低室溫"
+    ],
+    "answer": 0,
+    "solution": "最小值的條件對應溫差下的送風表現，最大值條件用於呈現達到某聲音上限的風量，兩者不是同一物理限制。選型需把本案的送冷狀態與容許聲學目標分開核對，不能把範例直接變成全年保證。",
+    "explanation": "最小值的條件對應溫差下的送風表現，最大值條件用於呈現達到某聲音上限的風量，兩者不是同一物理限制。選型需把本案的送冷狀態與容許聲學目標分開核對，不能把範例直接變成全年保證。",
+    "optionExplanations": [
+      "正確：以各端數據原有條件對照本案才可判斷。",
+      "單位相同不代表性能邊界相同。",
+      "安裝孔徑不會消除溫差與聲學要求。",
+      "型錄該列以聲功率條件給風量，並非室溫。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TROX FD 天花旋流散流器原廠技術資料",
+        "url": "https://cdn.trox.de/28483ce42dfd588d/84450e56bcbe/Swirl-Diffusers-Type-FD-M2_6_EN_7.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2605",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2605,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風量與速度",
+    "question": "同型風口測得旋流速度場，兩個點的切向速度同值但法向速度不同。若需用這些資料估通過指定截面的風量，應使用哪項？",
+    "options": [
+      "周向速度大小直接加總",
+      "按面積積分相對該截面的法向速度",
+      "風速向量的長度一律乘總面積",
+      "離風口最遠點的速度代替整個截面"
+    ],
+    "answer": 1,
+    "solution": "只有穿過所選截面的那一個向量分量會造成體積通量。先找截面法線，再按各區的面積權重加總速度；若用含切向的總速率，有限的往旁邊流動也會被誤算為通過該截面。",
+    "explanation": "只有穿過所選截面的那一個向量分量會造成體積通量。先找截面法線，再按各區的面積權重加總速度；若用含切向的總速率，有限的往旁邊流動也會被誤算為通過該截面。",
+    "optionExplanations": [
+      "沿面流動不代表穿越。",
+      "正確：使用法向帶正負的截面量符合流率定義。",
+      "總速度含切向，在此會多算。",
+      "單點不代表整個截面的分布。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Aalborg University／ASHRAE Transactions：天花旋流等不同送風試驗",
+        "url": "https://vbn.aau.dk/en/publications/air-distribution-in-a-room-with-ceiling-mounted-diffusers-compari/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2606",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2606,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風量與速度",
+    "question": "一座設計例有三個相同旋流送風口，共供 540 m³/h，均勻分配。若各口試驗資料改以 L/s 表示，每口為何？",
+    "options": [
+      "180 L/s",
+      "150 L/s",
+      "50 L/s",
+      "18 L/s"
+    ],
+    "answer": 2,
+    "solution": "先把總風量等分成每口一百八十立方公尺每小時，再以一立方公尺等於一千公升、一小時三千六百秒換算。每口是一百八十除以三點六，等於五十公升每秒；總量與每口量不要混在同一欄。",
+    "explanation": "先把總風量等分成每口一百八十立方公尺每小時，再以一立方公尺等於一千公升、一小時三千六百秒換算。每口是一百八十除以三點六，等於五十公升每秒；總量與每口量不要混在同一欄。",
+    "optionExplanations": [
+      "一百八十是每口以立方公尺每小時計的數值。",
+      "這是三口總和換算到公升每秒。",
+      "正確：逐口分配及換算皆正確。",
+      "沒有按小時與秒的比率正確換算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Price Industries：Air Distribution Engineering Guide，射程與末端選型",
+        "url": "https://priceindustries.com/wp-content/uploads/Assets/literature/engineering-design-guides/air-distribution-engineering-guide.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2607",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2607,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "現場量測",
+    "question": "辦公室換裝旋流面板後，吊頂附近量到額定風量，但有座位反映吹風感。下列哪項查驗最切題？",
+    "options": [
+      "只讀風口外箱標籤",
+      "只確認風管材質",
+      "到風口上方量測一次相對濕度",
+      "在使用區實量氣流和溫度，對照座位及運轉工況"
+    ],
+    "answer": 3,
+    "solution": "額定風量只說明有多少送風，卻不說明射流到座位時還有多少速度和溫差。吹風感宜在實際使用位置並依運轉狀態檢查；與鄰近口對流、梁位或局部冷負荷相關的現象不一定會在吊頂處顯現。",
+    "explanation": "額定風量只說明有多少送風，卻不說明射流到座位時還有多少速度和溫差。吹風感宜在實際使用位置並依運轉狀態檢查；與鄰近口對流、梁位或局部冷負荷相關的現象不一定會在吊頂處顯現。",
+    "optionExplanations": [
+      "標籤不能回答使用區的吹風感。",
+      "管材不是對人體局部氣流的讀值。",
+      "吊頂濕度無法代表座位速度。",
+      "正確：直接觀察座位的熱環境及氣流條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Aalborg University／ASHRAE Transactions：天花旋流等不同送風試驗",
+        "url": "https://vbn.aau.dk/en/publications/air-distribution-in-a-room-with-ceiling-mounted-diffusers-compari/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2608",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2608,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "現場量測",
+    "question": "風口甲和乙各有室內量測資料，甲的測點全在天花下，乙的測點在桌位高度。能否據兩組最高風速直接判定哪個方案桌位風速更高？",
+    "options": [
+      "不能，須在可比的使用區點位和工況取樣",
+      "可以，因兩筆都是公尺每秒",
+      "可以，只要兩個風口品牌相同",
+      "不能，原因是風速沒有物理單位"
+    ],
+    "answer": 0,
+    "solution": "風速有單位，但所屬的空間位置不同時不能代表同一評估量。吊頂附近量到的是出風射流區，桌位附近量到的是使用區環境；比較桌位吹風風險，應在兩案使用區採一致的高度、位置及工況。",
+    "explanation": "風速有單位，但所屬的空間位置不同時不能代表同一評估量。吊頂附近量到的是出風射流區，桌位附近量到的是使用區環境；比較桌位吹風風險，應在兩案使用區採一致的高度、位置及工況。",
+    "optionExplanations": [
+      "正確：量測位置與運轉條件需對齊。",
+      "同單位不能補足取樣區的差異。",
+      "品牌相同亦不保證氣流位置相同。",
+      "不能比較不是因為速度缺少單位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Aalborg University／ASHRAE Transactions：天花旋流等不同送風試驗",
+        "url": "https://vbn.aau.dk/en/publications/air-distribution-in-a-room-with-ceiling-mounted-diffusers-compari/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2609",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2609,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "運轉條件",
+    "question": "某選型只驗了旋流送風口在最高供風時的射程。實際為變風量系統，要補哪項資料？",
+    "options": [
+      "只加核品牌保固",
+      "同一組裝在最低與其他代表風量的風型及射程",
+      "只加入機房樓高",
+      "最大風量測得合格後可直接推定所有狀態"
+    ],
+    "answer": 1,
+    "solution": "變風量使風口氣流速度和射流動量改變，較低負荷下的貼附、射程或擴散可能不同。至少比較設計最小和最大，並依需要增加代表工況，才能判定設備在一天實際運轉範圍的表現。",
+    "explanation": "變風量使風口氣流速度和射流動量改變，較低負荷下的貼附、射程或擴散可能不同。至少比較設計最小和最大，並依需要增加代表工況，才能判定設備在一天實際運轉範圍的表現。",
+    "optionExplanations": [
+      "保固條件不提供不同風量表現。",
+      "正確：補齊變風量低端及代表點。",
+      "機房樓高不說明末端風型。",
+      "單一較大風量點不能取代範圍驗證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Price Industries：Air Distribution Engineering Guide，射程與末端選型",
+        "url": "https://priceindustries.com/wp-content/uploads/Assets/literature/engineering-design-guides/air-distribution-engineering-guide.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2610",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2610,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "運轉條件",
+    "question": "一台旋流口在某模擬測試的空氣體積流率為 0.18 m³/s、末端總壓損 24 Pa。只問氣流跨過末端的功率損失，按 Q×Δp 計算約多少？",
+    "options": [
+      "24 W",
+      "133.3 W",
+      "4.32 W",
+      "0.18 W"
+    ],
+    "answer": 2,
+    "solution": "題定的尺度是每秒通過體積乘單位體積的壓力能差，以帕斯卡乘立方公尺每秒可轉為瓦特。零點一八乘二十四為四點三二瓦；這是該阻件的空氣端功率，不是整套風機的電力。",
+    "explanation": "題定的尺度是每秒通過體積乘單位體積的壓力能差，以帕斯卡乘立方公尺每秒可轉為瓦特。零點一八乘二十四為四點三二瓦；這是該阻件的空氣端功率，不是整套風機的電力。",
+    "optionExplanations": [
+      "壓差讀值不是功率。",
+      "把除法誤用成所求的乘積。",
+      "正確：乘得四點三二瓦且量綱正確。",
+      "把體積流率直接當成瓦特。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TROX FD 天花旋流散流器原廠技術資料",
+        "url": "https://cdn.trox.de/28483ce42dfd588d/84450e56bcbe/Swirl-Diffusers-Type-FD-M2_6_EN_7.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2611",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2611,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "運轉條件",
+    "question": "旋流口產品比較表的甲列為「出風再生噪音 Lw」，乙列為「房間某點 Lp」。兩者表列數字一致時，是否可斷言兩產品室內同樣安靜？",
+    "options": [
+      "可以，因尾端皆是 dB",
+      "可以，只要比較同一風量",
+      "可以，Lw 與 Lp 是完全同一名詞",
+      "不可，聲功率與指定位置聲壓不同，須用同一量與條件比較"
+    ],
+    "answer": 3,
+    "solution": "聲功率用來描述聲源所發出的聲能率，聲壓則是在某位置受到距離、房間反射和其他聲源影響的量。即使兩欄都寫分貝，也不是同一參考量，不能單比表上的數字來判斷房內音量。",
+    "explanation": "聲功率用來描述聲源所發出的聲能率，聲壓則是在某位置受到距離、房間反射和其他聲源影響的量。即使兩欄都寫分貝，也不是同一參考量，不能單比表上的數字來判斷房內音量。",
+    "optionExplanations": [
+      "同用分貝不表示實體量相同。",
+      "相同風量無法讓量測量相等。",
+      "聲功率及聲壓名稱與物理意義不同。",
+      "正確：須查方法並對齊同種聲學量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TROX FD 天花旋流散流器原廠技術資料",
+        "url": "https://cdn.trox.de/28483ce42dfd588d/84450e56bcbe/Swirl-Diffusers-Type-FD-M2_6_EN_7.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2612",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2612,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "運轉條件",
+    "question": "某旋流面板的可調葉片在冷房試驗設定為水平擴散，暖房空間的熱氣卻留在吊頂附近。若這個型號另有原廠暖房送風設定，下列先做什麼？",
+    "options": [
+      "查暖房工況適用設定，再實測使用區溫度分布",
+      "照搬冷房貼頂射程，認為室內不同高度必相同",
+      "把所有房間平均室溫當成垂直分布",
+      "只以室外濕度變化解釋暖空氣堆在上方"
+    ],
+    "answer": 0,
+    "solution": "暖送風較周圍空氣輕時可能浮升，冷房的旋流分布不能直接代替暖房場測。先按指定可調型號確認其暖房狀態，再比較實際使用區與上方的溫度，才能判斷設定是否讓熱量到達人員所在區域。",
+    "explanation": "暖送風較周圍空氣輕時可能浮升，冷房的旋流分布不能直接代替暖房場測。先按指定可調型號確認其暖房狀態，再比較實際使用區與上方的溫度，才能判斷設定是否讓熱量到達人員所在區域。",
+    "optionExplanations": [
+      "正確：應對應可調面板的暖房工況及垂直實測。",
+      "溫差方向改變後原射程不能保證房間等溫。",
+      "平均值看不出分層。",
+      "室外濕度不能單獨說明室內熱浮力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TROX VDL 可調葉片旋流散流器：冷暖送風方向",
+        "url": "https://cdn.trox.de/e71a52c0bc7fa1bd/1b83a043c0a8/Swirl-Diffusers-Type-VDL-M2_9_en_4.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2613",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2613,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "使用區評價",
+    "question": "報告依題設規則在 20 個等權座位點量測，16 點的速度與溫度皆落在團隊先定的接受區間。僅從題給資料，最準確的結論？",
+    "options": [
+      "整個建築所有座位一定合格",
+      "此工況受測座位的達標率為 80%",
+      "四個未達點可以直接從總樣本刪除",
+      "風口的空氣端效率是 80%"
+    ],
+    "answer": 1,
+    "solution": "按題定的位置與條件，達標分數為十六除以二十，等於百分之八十。它表達這次選取點位在當下條件的表現，沒有代表未量測位置、全年狀態或風口能源效率，也不是自動符合其他標準。",
+    "explanation": "按題定的位置與條件，達標分數為十六除以二十，等於百分之八十。它表達這次選取點位在當下條件的表現，沒有代表未量測位置、全年狀態或風口能源效率，也不是自動符合其他標準。",
+    "optionExplanations": [
+      "樣本和工況有限，不能推及所有座位。",
+      "正確：依照題定等權口徑得百分之八十。",
+      "刪除未達點會改變分母並偏置結果。",
+      "此為判定點的比例，不是能源效率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Price Industries：Air Distribution Engineering Guide，射程與末端選型",
+        "url": "https://priceindustries.com/wp-content/uploads/Assets/literature/engineering-design-guides/air-distribution-engineering-guide.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2614",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2614,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "量測設計",
+    "question": "兩間佈局相同的試驗室更換不同旋流散流器。甲運轉送風量偏高且送風溫度較低；乙相反。哪種方式較能辨認面板造成的差異？",
+    "options": [
+      "各挑最低室溫時刻比較",
+      "只替換型號名稱保留資料",
+      "在相同風量、溫差、熱負荷及量測格點重試",
+      "加總兩室的用電後不分案例"
+    ],
+    "answer": 2,
+    "solution": "要比較面板本身，應盡量把送風流率、送風與室內的溫差、室內發熱及測點條件固定。不同風量與溫差可同時改變動量和浮力，若沒有控制，觀測到的差異就不能單獨歸於面板。",
+    "explanation": "要比較面板本身，應盡量把送風流率、送風與室內的溫差、室內發熱及測點條件固定。不同風量與溫差可同時改變動量和浮力，若沒有控制，觀測到的差異就不能單獨歸於面板。",
+    "optionExplanations": [
+      "最低溫時刻未必是匹配工況。",
+      "改名不會消除物理條件差。",
+      "正確：保持其他主要變因可比較設計。",
+      "總用電不是面板獨立造成的差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Aalborg University／ASHRAE Transactions：天花旋流等不同送風試驗",
+        "url": "https://vbn.aau.dk/en/publications/air-distribution-in-a-room-with-ceiling-mounted-diffusers-compari/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2615",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2615,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "使用區評價",
+    "question": "設計者說旋流口「高誘引」就等於「外氣比例高」。在普通空調的說法中，哪個修正合理？",
+    "options": [
+      "誘引高表示回風口全關",
+      "誘引高表示送風流率必由屋外來",
+      "可直接由葉片角求出外氣分率",
+      "誘引指出風帶動周圍室內空氣，外氣分率應從系統配風另核"
+    ],
+    "answer": 3,
+    "solution": "高誘引描述送風射流拉入已在室內的空氣，使局部流量變大與溫差衰減。外氣分率則是外氣進入空調供風系統的比例，應從進排與混風條件求得，不能由末端面板的混合特性直接代換。",
+    "explanation": "高誘引描述送風射流拉入已在室內的空氣，使局部流量變大與溫差衰減。外氣分率則是外氣進入空調供風系統的比例，應從進排與混風條件求得，不能由末端面板的混合特性直接代換。",
+    "optionExplanations": [
+      "誘引與回風口開關不是等價關係。",
+      "被捲入的可為原有室內空氣。",
+      "葉片角不含系統新風資料。",
+      "正確：流場混入與供風外氣來源是兩個量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TROX FD 天花旋流散流器原廠技術資料",
+        "url": "https://cdn.trox.de/28483ce42dfd588d/84450e56bcbe/Swirl-Diffusers-Type-FD-M2_6_EN_7.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3210",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3210,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "某園區調整公共設施用地，方案同時改動原核准園區設置的可行性規劃報告所載土地使用管制事項。依產業園區用地變更規劃辦法第二條，審查應怎麼分流？",
+    "options": [
+      "用地變更規劃與原設置報告所涉管制事項分別依其規定處理",
+      "附新版園區用地圖即可取代原報告變更程序",
+      "只要仍為公共設施用地就不用處理原報告管制事項",
+      "先申請使用執照即視為報告管制事項已變更"
+    ],
+    "answer": 0,
+    "solution": "第二條界定本辦法處理園區各類用地變更規劃的範圍；若同案又涉及原設置可行性規劃報告所定土地使用管制事項，仍要依產業創新條例第三十三條相關規定辦理。用地圖的調整與上位核准文件的管制變動不能相互取代。",
+    "explanation": "第二條界定本辦法處理園區各類用地變更規劃的範圍；若同案又涉及原設置可行性規劃報告所定土地使用管制事項，仍要依產業創新條例第三十三條相關規定辦理。用地圖的調整與上位核准文件的管制變動不能相互取代。",
+    "optionExplanations": [
+      "正確：兩種不同層次的變更須分別辨識。",
+      "圖面更新不能代替具法定要件的變更。",
+      "公共設施用地本身不是程序免除事由。",
+      "使用執照不是原設置報告的變更核准文件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第2條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=2&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3211",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3211,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "主管機關基於產業發展辦理園區用地變更規劃，團隊只整理園區內供水和用電，想刪掉聯外道路資料。就第三條規定的評估面向，何者正確？",
+    "options": [
+      "只計算私人停車位數就可替代聯外道路評估",
+      "仍應考量園區聯外道路及其服務水準",
+      "聯外交通只在建物取得使照後才納入評估",
+      "只有道路是園區所有才能在變更規劃評估"
+    ],
+    "answer": 1,
+    "solution": "第三條把園區內公共設施和供水供電等條件與園區聯外道路及服務水準分列為考量因素。較完整的園區用地評估既要看基地內供應，也要考量新增使用對園外連接道路的影響，兩者不是擇一提出的資料。",
+    "explanation": "第三條把園區內公共設施和供水供電等條件與園區聯外道路及服務水準分列為考量因素。較完整的園區用地評估既要看基地內供應，也要考量新增使用對園外連接道路的影響，兩者不是擇一提出的資料。",
+    "optionExplanations": [
+      "私人停車供給量不能反映聯外道路服務水準。",
+      "正確：聯外道路的服務水準是明列考量。",
+      "錯把使用執照當成評估起點。",
+      "條文未以聯外道路所有權限制考量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第3條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3212",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3212,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "某園區用地變更無交通、周邊環境或相鄰使用疑義。依第四條第二款，哪一種邊坡處理屬明文例外，不應單憑這一款認定禁止？",
+    "options": [
+      "將邊坡作建築位置，但把建物改稱附屬倉庫",
+      "以未變更路段的剩餘容量抵銷邊坡用來建築",
+      "邊坡土地僅併入建築基地的空地面積計算",
+      "把邊坡全部作為物流建物的建築位置"
+    ],
+    "answer": 2,
+    "solution": "第四條原則不許利用邊坡土地供作建築基地，但同款明定把邊坡土地併入建築基地的空地面積計算不在此限。解題只辨認這項邊坡例外，並不表示符合其他建築、環境或安全規定，更不是允許把邊坡改為建物占地。",
+    "explanation": "第四條原則不許利用邊坡土地供作建築基地，但同款明定把邊坡土地併入建築基地的空地面積計算不在此限。解題只辨認這項邊坡例外，並不表示符合其他建築、環境或安全規定，更不是允許把邊坡改為建物占地。",
+    "optionExplanations": [
+      "建物用途名稱不改變利用邊坡建築的事實。",
+      "道路餘裕不能沖抵邊坡使用限制。",
+      "正確：正是本款明文承認的空地計算例外。",
+      "以邊坡直接作建物位置，不是空地計算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第4條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=4&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3213",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3213,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "某縣依產業創新條例設置的園區，有兩宗原由縣府規劃的土地，甲尚未出售，乙已出售給公司。依第五條一般情形，縣主管機關可以對何者採依職權變更規劃的途徑？",
+    "options": [
+      "乙；只有私有化後才屬本條範圍",
+      "甲乙都可以；只要初始規劃是縣府作的",
+      "甲乙都不行；依職權變更僅限中央",
+      "甲；乙不能僅以本條作依職權變更依據"
+    ],
+    "answer": 3,
+    "solution": "第五條的依職權途徑，須先核對是不是主管機關所設置的園區，以及變更對象有沒有出售。題甲仍為未出售土地，所以符合本條對象條件；題乙雖原由縣府規劃，後來已出售，不宜將原規劃者與目前適用程序混為一談。",
+    "explanation": "第五條的依職權途徑，須先核對是不是主管機關所設置的園區，以及變更對象有沒有出售。題甲仍為未出售土地，所以符合本條對象條件；題乙雖原由縣府規劃，後來已出售，不宜將原規劃者與目前適用程序混為一談。",
+    "optionExplanations": [
+      "出售正好排除本條一般途徑。",
+      "初始規劃不取代未出售的明文要件。",
+      "地方主管機關並非一概沒有依職權程序。",
+      "正確：以初始園區設置者及尚未出售兩項判斷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第5條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3214",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3214,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "在主管機關依職權的產業園區用地變更案中，設計師畫了一面長二百、寬一百四十五公分的說明牌，預定置於基地顯眼處十二日。假設內容正確，只就第六條的牌面和期間判斷應如何修改？",
+    "options": [
+      "把寬度增加至至少一百五十公分，十二日可保留",
+      "總面積已夠，長寬毋須調整",
+      "只把展示期間延到二十日即可",
+      "把牌面長寬都改為一百四十五公分並展示三十日即可"
+    ],
+    "answer": 0,
+    "solution": "第六條依職權程序的說明牌尺寸是長、寬各自不得少於一百五十公分，不是取牌面面積或兩邊的平均；顯眼處豎立期間也須單獨達到至少十日。此案長度與十二日均足，僅有寬度短五公分。",
+    "explanation": "第六條依職權程序的說明牌尺寸是長、寬各自不得少於一百五十公分，不是取牌面面積或兩邊的平均；顯眼處豎立期間也須單獨達到至少十日。此案長度與十二日均足，僅有寬度短五公分。",
+    "optionExplanations": [
+      "正確：只修正未達下限的寬度即可。",
+      "條文逐邊審查而非以總面積審查。",
+      "延長期間不能補償尺寸不足。",
+      "兩邊同時變短仍不符規格。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第6條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=6&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3215",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3215,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "產業園區用地依職權變更規劃完竣，承辦人擬只公告開會紀錄。依第八條，公告應包含哪一組成果？",
+    "options": [
+      "園區原始地籍圖及歷次會議紀錄",
+      "變更後的規劃圖及用地用途",
+      "會議紀錄及受理期間",
+      "施工承包商名冊及完工照片"
+    ],
+    "answer": 1,
+    "solution": "第八條處理依職權規劃完竣後的成果公告，要求讓外界知道變更後的空間規劃圖與各用地用途。說明會紀錄是程序進行中的參考，不能單獨當成變更成果；工程完工照片或僅有原地籍圖也不能呈現新規劃。",
+    "explanation": "第八條處理依職權規劃完竣後的成果公告，要求讓外界知道變更後的空間規劃圖與各用地用途。說明會紀錄是程序進行中的參考，不能單獨當成變更成果；工程完工照片或僅有原地籍圖也不能呈現新規劃。",
+    "optionExplanations": [
+      "原圖及紀錄不能顯示新規劃。",
+      "正確：兩項都是完竣時應公告的空間成果。",
+      "會議資料無法代替公告新用地成果。",
+      "工程廠商與照片非本條指定項目。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第8條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=8&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3216",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3216,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "由中央管理且設於產業創新條例施行前的一個舊園區尚未移交接管。土地所有權人欲依產業園區用地變更規劃辦法走公告受理的申請途徑，依第九條此階段由何機關辦理？",
+    "options": [
+      "由園區民間廠商協會承接法定公告",
+      "等待移交完成前任何機關均不得辦理",
+      "仍由中央主管機關辦理",
+      "從地方政府宣布接管意向起改由地方辦理"
+    ],
+    "answer": 2,
+    "solution": "第九條對適用的舊園區設過渡規則，既在條例施行前設置且由中央主管機關管理，尚未移交接管以前仍由中央辦理。不能只見土地位於某縣就改走地方程序，也不是移交前責任真空。",
+    "explanation": "第九條對適用的舊園區設過渡規則，既在條例施行前設置且由中央主管機關管理，尚未移交接管以前仍由中央辦理。不能只見土地位於某縣就改走地方程序，也不是移交前責任真空。",
+    "optionExplanations": [
+      "廠商社團不是本條法定辦理機關。",
+      "條文明文保留中央辦理，並非凍結。",
+      "正確：設置時間、現管機關及未移交均符合。",
+      "宣布意向不同於完成移交接管。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第9條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=9&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3217",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3217,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "申請人把新增公共設施規劃納入園區用地變更的事業計畫，但預期自行興闢後無維護能力。依第十一條，完成興闢後應如何處理該公共設施用地？",
+    "options": [
+      "於完工後任選私人公司移轉其所有權即可",
+      "只在計畫書寫不養護即可保留用地不辦後續",
+      "應維持申請人所有至園區停止運作再移交",
+      "於完成後即捐贈予該產業園區主管機關"
+    ],
+    "answer": 3,
+    "solution": "第十一條容許申請人配合園區自行留設或興闢公共設施，但預期完成後無法自行維護管理時，法律對該用地另定去向：完成後即捐贈予園區主管機關。事業計畫記載管理困難不是完成移交，亦不容改捐任意對象。",
+    "explanation": "第十一條容許申請人配合園區自行留設或興闢公共設施，但預期完成後無法自行維護管理時，法律對該用地另定去向：完成後即捐贈予園區主管機關。事業計畫記載管理困難不是完成移交，亦不容改捐任意對象。",
+    "optionExplanations": [
+      "私人公司不是本條規定受贈機關。",
+      "事業計畫記錄不等於履行捐贈。",
+      "條文要求完成後即辦，非等園區停止。",
+      "正確：捐贈標的、受贈對象與時點皆合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第11條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=11&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3218",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3218,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "某產業用地變更為社區用地，基地位於園區邊緣，正有兩面與工廠相鄰。題設其他條件均具備。建築師只檢核相鄰部位的綠帶及空地計算，哪個方案符合第十二條第三款？",
+    "options": [
+      "兩個毗鄰部位均留五公尺寬隔離綠帶，且不計入基地空地",
+      "兩個毗鄰部位均留五公尺寬，並全數計入基地空地",
+      "一側留六公尺、一側留四公尺，兩側平均達五公尺即可",
+      "只有第一側留五公尺，另一側靠園區邊緣即可免設"
+    ],
+    "answer": 0,
+    "solution": "第十二條第三款允許位於園區邊緣的基地與工廠相毗鄰不超過兩面，但每個毗鄰工廠的部位均須依要求留五公尺以上隔離綠帶，且這些面積不得計入基地空地。不能平均寬度來掩蓋單側不足，也不能重複列作法定空地。",
+    "explanation": "第十二條第三款允許位於園區邊緣的基地與工廠相毗鄰不超過兩面，但每個毗鄰工廠的部位均須依要求留五公尺以上隔離綠帶，且這些面積不得計入基地空地。不能平均寬度來掩蓋單側不足，也不能重複列作法定空地。",
+    "optionExplanations": [
+      "正確：兩處均達標且正確排除空地計算。",
+      "寬度符合，但把隔離綠帶誤計為基地空地。",
+      "四公尺的一側不符合，不能以另一側增寬抵銷。",
+      "不只對第一個相鄰部位有留設要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第12條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3219",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3219,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "甲園區面積八十公頃，既有社區用地八公頃且確已不敷使用，其他條件假設均符合。甲欲把產業用地變為社區用地，就變更前既有社區用地比率而言，第十二條第二款是否已通過？",
+    "options": [
+      "未通過，因應改以既有工業用地面積作分母",
+      "未通過，正好百分之十並非未達百分之十",
+      "已通過，八公頃不超過總面積百分之十",
+      "已通過，只要社區用地確已不敷就不必計算比率"
+    ],
+    "answer": 1,
+    "solution": "第十二條第二款同時要求社區用地確已不足，且園區全部社區用地面積未達園區總面積百分之十。本題八除以八十等於百分之十，剛好到門檻不符合未達；短缺也不能代替面積條件，更不可擅換分母。",
+    "explanation": "第十二條第二款同時要求社區用地確已不足，且園區全部社區用地面積未達園區總面積百分之十。本題八除以八十等於百分之十，剛好到門檻不符合未達；短缺也不能代替面積條件，更不可擅換分母。",
+    "optionExplanations": [
+      "分母是園區總面積，不是工業用地。",
+      "正確：本款採嚴格低於，不包含相等。",
+      "誤讀成不超過，法定文字非如此。",
+      "短缺和面積限制均應符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第12條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3220",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3220,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "某園區欲將部分社區用地改為其他用地，已於申請前和基地相鄰住戶簽妥書面協議。題設該社區用地有八十戶，其中二十戶的使用仍會受影響。依第十三條，哪一個判斷正確？",
+    "options": [
+      "可辦，相鄰住戶的書面協議可沖銷影響戶數",
+      "應改用園區全部廠商家數作分母後再判斷",
+      "不得辦理變更，影響戶數已達四分之一",
+      "可辦，因二十戶恰為四分之一，只有超過才禁止"
+    ],
+    "answer": 2,
+    "solution": "第十三條規定申請前要和相鄰住戶書面協議，另外設有不得變更的受影響戶數界線。題設二十除以八十恰為四分之一，已達四分之一以上，即使書面協議程序具備仍不得辦理，兩者不可互相沖銷。",
+    "explanation": "第十三條規定申請前要和相鄰住戶書面協議，另外設有不得變更的受影響戶數界線。題設二十除以八十恰為四分之一，已達四分之一以上，即使書面協議程序具備仍不得辦理，兩者不可互相沖銷。",
+    "optionExplanations": [
+      "協議是另一項要件，不取消影響界線。",
+      "本條使用該社區用地住戶，不是全園區廠商。",
+      "正確：正確使用分母且納入等於門檻。",
+      "四分之一以上包括剛好四分之一。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第13條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=13&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3221",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3221,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "土地所有權人申請產業園區用地變更前，已有供水與供電同意證明，尚無園區下水道主管機關的污水處理同意。依第十四條，何者正確？",
+    "options": [
+      "可將供電同意同時視為污水處理同意",
+      "可先送件，污水同意只在申請使用執照時才要求",
+      "可由水電設計人自行蓋章代替下水道主管機關同意",
+      "應先補齊污水處理同意證明，才符合這一項提出申請的條件"
+    ],
+    "answer": 3,
+    "solution": "第十四條以申請前取得供水、供電及污水排放處理等同意證明為要件。題設兩種公用供應同意已有，但仍缺園區下水道主管機關的證明，不能把供電、水電設計簽章或日後使用執照程序當成相同的同意。",
+    "explanation": "第十四條以申請前取得供水、供電及污水排放處理等同意證明為要件。題設兩種公用供應同意已有，但仍缺園區下水道主管機關的證明，不能把供電、水電設計簽章或日後使用執照程序當成相同的同意。",
+    "optionExplanations": [
+      "供電單位的證明不涵蓋園區污水處理。",
+      "誤把前置證明拖至建築的後段程序。",
+      "設計者與有權主管機關角色不同。",
+      "正確：缺的同意證明正是提出申請的要件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第14條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=14&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3222",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3222,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "園區用地變更後，預估區內居住人口與服務人口合計使用汽車二百四十輛、機車四百輛。依第十五條四分之一的規劃基準，對應的公共停車空間規劃數各多少？",
+    "options": [
+      "汽車六十、機車一百",
+      "汽車六十、機車四百",
+      "汽車與機車合併計六十，無須分列",
+      "汽車一百二十、機車二百"
+    ],
+    "answer": 0,
+    "solution": "第十五條以變更後區內居住人口及服務人口使用的車輛預估數取四分之一，據以規劃汽機車公共停車場或公共停車空間。按題給可分別計算，汽車二百四十除四為六十，機車四百除四為一百，並非將機車預估量全數計入。",
+    "explanation": "第十五條以變更後區內居住人口及服務人口使用的車輛預估數取四分之一，據以規劃汽機車公共停車場或公共停車空間。按題給可分別計算，汽車二百四十除四為六十，機車四百除四為一百，並非將機車預估量全數計入。",
+    "optionExplanations": [
+      "正確：兩種車輛各取預估量四分之一。",
+      "機車漏乘四分之一。",
+      "只算汽車所需數量，未處理機車需求。",
+      "兩種車都誤採二分之一。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第15條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=15&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3223",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3223,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "用地變更規劃基地五千平方公尺，其中建築物、附屬設施、道路及必要作業或營運人工設施合計二千九百平方公尺，題設均屬第十六條的排除部分。依該條，對其餘空地的綠覆面積初算至少多少？",
+    "options": [
+      "二千一百平方公尺",
+      "一千六百八十平方公尺",
+      "四千平方公尺",
+      "二千三百二十平方公尺"
+    ],
+    "answer": 1,
+    "solution": "題設已把依規定可排除的設施面積合計列出；先自總面積五千扣除二千九百，剩餘空地為二千一百平方公尺。第十六條對其餘空地要求百分之八十綠覆，乘得一千六百八十，不能直接把整個基地乘百分之八十。",
+    "explanation": "題設已把依規定可排除的設施面積合計列出；先自總面積五千扣除二千九百，剩餘空地為二千一百平方公尺。第十六條對其餘空地要求百分之八十綠覆，乘得一千六百八十，不能直接把整個基地乘百分之八十。",
+    "optionExplanations": [
+      "只算出空地，未乘綠覆比例。",
+      "正確：先求其餘空地再乘正確比例。",
+      "誤用全基地作綠覆率計算基礎。",
+      "把排除的面積乘百分之八十。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第16條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=16&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3224",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3224,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "園區用地變更申請所附附近重要設施概略位置圖，已標齊必要設施，範圍亦以基地四周五百公尺內為主。若原圖比例尺為一比三千，第十八條的圖面比例檢核何者正確？",
+    "options": [
+      "改成一比五千會比原圖更符合要求",
+      "範圍正確時不必核對比例尺",
+      "改成一比二千五百或較大比例尺；現圖比例尺過小",
+      "現圖符合，比例尺分母三千大於二千五百"
+    ],
+    "answer": 2,
+    "solution": "第十八條對重要設施概略位置圖同時規範主要範圍與最低圖面比例尺。一比三千比一比二千五百的比例尺小，同一距離縮繪後較短；雖然已涵蓋所要求的周邊範圍，仍須把比例尺調整到合格尺度。",
+    "explanation": "第十八條對重要設施概略位置圖同時規範主要範圍與最低圖面比例尺。一比三千比一比二千五百的比例尺小，同一距離縮繪後較短；雖然已涵蓋所要求的周邊範圍，仍須把比例尺調整到合格尺度。",
+    "optionExplanations": [
+      "一比五千比例尺更小。",
+      "圖幅範圍不能替代比例尺要求。",
+      "正確：一比二千五百是下限，較大比例尺也可。",
+      "分母大代表比例尺小，不可反讀。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第18條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=18&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3225",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3225,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "辦理園區用地變更的事業計畫中，細部計畫已列土地使用配置、建築物內部佈置、交通與停車，附件只有變更後基地平面配置圖。就第十九條第六款，應補什麼？",
+    "options": [
+      "原始土地登記簿副本即可取代變更前配置圖",
+      "建物透視圖可取代變更前配置圖",
+      "只補交通顧問履歷，不必再補配置圖",
+      "變更前的基地平面配置圖，供前後同時核對"
+    ],
+    "answer": 3,
+    "solution": "第十九條第六款要求細部計畫附上用地變更規劃前後兩個基地平面配置狀況，以辨識實際變更範圍，而非只看設計完成的新版。土地權籍、視覺透視或顧問履歷都不等於基準狀態的平面配置。",
+    "explanation": "第十九條第六款要求細部計畫附上用地變更規劃前後兩個基地平面配置狀況，以辨識實際變更範圍，而非只看設計完成的新版。土地權籍、視覺透視或顧問履歷都不等於基準狀態的平面配置。",
+    "optionExplanations": [
+      "土地登記提供權籍，不顯示變更前實際配置。",
+      "透視圖不等同平面前後比對。",
+      "履歷無法補足應附圖件。",
+      "正確：已具變更後圖，缺的是變更前圖。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第19條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=19&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3226",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3226,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "公司要提出園區用地變更規劃申請。財務同仁把審查費放在核准後才支付，另列與回饋金合併。依第二十條，這筆審查費的正確流程為何？",
+    "options": [
+      "提出申請案時按件向公告所定受理機關繳納",
+      "專等核准後與回饋金一併繳納",
+      "開工後依施工面積繳交給承造人",
+      "完工後由園區所有權人按各單元分攤並代繳"
+    ],
+    "answer": 0,
+    "solution": "第二十條的審查費按申請案件計，五萬元並於提出申請時繳給公告所定的受理機關，再由受理機關依規定解繳。核准段落的回饋金用途與時間不同，不能把前置審查費記成核准後才繳的款項。",
+    "explanation": "第二十條的審查費按申請案件計，五萬元並於提出申請時繳給公告所定的受理機關，再由受理機關依規定解繳。核准段落的回饋金用途與時間不同，不能把前置審查費記成核准後才繳的款項。",
+    "optionExplanations": [
+      "正確：符合按件、提出時及受理機關三個要點。",
+      "將審查費和後段的回饋金混為一談。",
+      "審查費非按施工面積，承造人也非收費機關。",
+      "無完工後分攤的替代程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第20條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=20&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3227",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3227,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "園區用地變更的書面文件缺漏，機關已依第二十一條命三十日補正，且因特殊情形依法准許延長一次三十日。申請人到延長期限仍未補正，法律效果何者正確？",
+    "options": [
+      "應逕核准變更，再於營運前補附件",
+      "主管機關得駁回；不能再援引本條要求第二次延長",
+      "主管機關必須再延長一次三十日",
+      "應視為書面審查無誤，直接辦理現勘"
+    ],
+    "answer": 1,
+    "solution": "第二十一條讓主管機關對缺漏或未繳費命補正，特殊情形延長限一次且以三十日為限。題中已用完本條的延長機會，期限過後仍未補正，主管機關得駁回申請；既非自動通過，也不是當然還有下一次延長。",
+    "explanation": "第二十一條讓主管機關對缺漏或未繳費命補正，特殊情形延長限一次且以三十日為限。題中已用完本條的延長機會，期限過後仍未補正，主管機關得駁回申請；既非自動通過，也不是當然還有下一次延長。",
+    "optionExplanations": [
+      "核准程序不能用來跳過補正。",
+      "正確：正確區分一次展延及屆期得駁回。",
+      "條文不允許依同一機制作二次延長。",
+      "未補正不等同書面審查無誤。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第21條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=21&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3228",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3228,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "產業園區用地變更案已由主管機關收件且書面審查無誤。承辦人建議不勘查，直接把資料送審查小組。依第二十二條，有無漏掉中間程序？",
+    "options": [
+      "有，但只要由申請人自行勘查，不必通知其他人",
+      "沒有，只要先繳回饋金，現勘自然免除",
+      "有，應辦理實地勘查，邀同有關機關與園區管理機構並通知申請人",
+      "沒有，只有文件不完整才須現勘"
+    ],
+    "answer": 2,
+    "solution": "第二十二條將實地勘查放在書面審查無誤後，應由主管機關辦理，勘查須邀同有關機關及園區管理機構並通知申請人到場。之後提出初審意見供審議參考，並非由申請人自行勘查或使用費用程序取代。",
+    "explanation": "第二十二條將實地勘查放在書面審查無誤後，應由主管機關辦理，勘查須邀同有關機關及園區管理機構並通知申請人到場。之後提出初審意見供審議參考，並非由申請人自行勘查或使用費用程序取代。",
+    "optionExplanations": [
+      "自勘不能代替機關依法辦理。",
+      "回饋金不是免除勘查的條件。",
+      "正確：勘查的階段、辦理者及參與者均吻合。",
+      "本案書面審查無誤正觸發現勘。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第22條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=22&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3229",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3229,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "園區土地所有權人的變更案在機關實地勘查後接獲通知。基地說明牌已列申請人、受理機關、事由、範圍與意見期間，用途只寫變更後。依第二十三條，要補哪一項？",
+    "options": [
+      "只補建築物完工日即可",
+      "只補公告受理的申請期限",
+      "改成只寫變更前用途，刪掉變更後用途",
+      "變更前的用地用途，與變更後用途並列"
+    ],
+    "answer": 3,
+    "solution": "第二十三條要求所有權人申請程序的說明牌明列變更前及變更後用途，讓利害關係人可比較原規劃和提案。題示牌面只有後者，雖然其他列項已具備，仍須補上原用途。此處不是主管機關依職權的第六條牌面規格題。",
+    "explanation": "第二十三條要求所有權人申請程序的說明牌明列變更前及變更後用途，讓利害關係人可比較原規劃和提案。題示牌面只有後者，雖然其他列項已具備，仍須補上原用途。此處不是主管機關依職權的第六條牌面規格題。",
+    "optionExplanations": [
+      "完工日不能代替用途資訊。",
+      "申請受理期限屬另一程序，不是欠缺的用途資訊。",
+      "只顯示前況也不符前後均需呈現的要求。",
+      "正確：補入欠缺的變更前用途，供民眾比較。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第23條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=23&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3230",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3230,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "主管機關實地勘查後已送達第二十三條第一項通知。申請人的公文登錄表要同時列公開說明會與會議紀錄期限。依第二十四條，哪組時點對應正確？",
+    "options": [
+      "自收到通知翌日起六十日內舉行；說明會後十五日內送紀錄給受理機關",
+      "自現勘日起十五日內舉行；收到通知後六十日內送紀錄",
+      "自掛牌之日起六十日內舉行；核准後十五日內送紀錄",
+      "自申請送件起六十日內舉行；會議後三十日內送給廠商協會"
+    ],
+    "answer": 0,
+    "solution": "第二十四條有兩個不同的起算事件。公開說明會期限以收到第二十三條第一項通知的翌日為起點，為六十日；會議紀錄另從說明會後計十五日內，向受理機關提送。現勘、掛牌、原始送件或案件核准均不能替代這兩個法定事件。",
+    "explanation": "第二十四條有兩個不同的起算事件。公開說明會期限以收到第二十三條第一項通知的翌日為起點，為六十日；會議紀錄另從說明會後計十五日內，向受理機關提送。現勘、掛牌、原始送件或案件核准均不能替代這兩個法定事件。",
+    "optionExplanations": [
+      "正確：正確對應兩個起算點、期限及收件方。",
+      "用現勘日取代送達，並把紀錄時點錯繫通知。",
+      "掛牌或核准均不是本條兩個法定起算點。",
+      "送件時間與廠商協會均不合規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第24條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=24&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3231",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3231,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "用地變更審查小組委員共十人，其中合法到場六人，含專家學者均親自出席。表決三人同意、三人不同意。依第二十六條，結果如何？",
+    "options": [
+      "三人同意後召集人自然得以口頭裁定通過",
+      "達出席門檻，但同意未過半，不能通過",
+      "出席不足，因至少要七人到場",
+      "達出席門檻且有半數同意，所以通過"
+    ],
+    "answer": 1,
+    "solution": "第二十六條分列開會與決議的不同門檻，出席要達全體二分之一，贊成要超過出席委員半數。六人到場已超過十人之半，但三票剛好是六人一半，不是過半，最少需要四票同意，條文也未以口頭裁定取代票數。",
+    "explanation": "第二十六條分列開會與決議的不同門檻，出席要達全體二分之一，贊成要超過出席委員半數。六人到場已超過十人之半，但三票剛好是六人一半，不是過半，最少需要四票同意，條文也未以口頭裁定取代票數。",
+    "optionExplanations": [
+      "本條沒有此種以裁定補足票數的規則。",
+      "正確：出席合格和表決不足可同時存在。",
+      "十人的二分之一為五人，非七人。",
+      "決議須過半而不是半數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第26條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=26&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3232",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3232,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "某園區用地變更案實質設計符合公告及空間條件，但申請人無正當例外，未在第二十四條法定期限舉行公開說明會。依第二十八條，這項程序瑕疵能否獨立影響結果？",
+    "options": [
+      "不可以，只要先繳回饋金即可補正任何說明會瑕疵",
+      "只能請園區管理機構補一份內部會議紀錄，機關不得駁回",
+      "可以，未依第二十四條規定及期限辦理可成為駁回事由",
+      "不可以，駁回事由只看基地面積與土地用途"
+    ],
+    "answer": 2,
+    "solution": "第二十八條把未遵守第二十三條與第二十四條的規定及期限獨立列為可駁回事由。實體條件符合不會消除程序缺漏，內部紀錄與回饋金也無法代替向利害關係人進行的法定公開說明程序。",
+    "explanation": "第二十八條把未遵守第二十三條與第二十四條的規定及期限獨立列為可駁回事由。實體條件符合不會消除程序缺漏，內部紀錄與回饋金也無法代替向利害關係人進行的法定公開說明程序。",
+    "optionExplanations": [
+      "回饋金與公開參與程序不具替代關係。",
+      "內部會議不同於公開說明會。",
+      "正確：法條獨立列明，因此可以影響准駁。",
+      "未將依法應辦的公開程序納入判斷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第28條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=28&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3233",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3233,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "主管機關核准土地所有權人的園區用地變更案，依實際狀況要求基地留設隔離綠帶、停車空間及建築退縮空地。依第二十九條第四項，這些附帶負擔設施原則上由誰管理維護？",
+    "options": [
+      "凡留作隔離或停車，一律交中央機關管理",
+      "由最近的工廠與住戶按設施面積自動分攤",
+      "一律依第十一條完工即捐贈，不論項目來源",
+      "由申請人自行管理維護"
+    ],
+    "answer": 3,
+    "solution": "本題指依第二十九條第二項第一款作為核准附帶負擔所設的綠帶、停車空間及退縮空地，第四項指定申請人自行管理維護。第十一條另對自留設或興闢且預期無法維護的公共設施規定捐贈，兩者的前提不能混用。",
+    "explanation": "本題指依第二十九條第二項第一款作為核准附帶負擔所設的綠帶、停車空間及退縮空地，第四項指定申請人自行管理維護。第十一條另對自留設或興闢且預期無法維護的公共設施規定捐贈，兩者的前提不能混用。",
+    "optionExplanations": [
+      "法規未因設施用途自動改為中央維管。",
+      "相鄰者不是本款所指定的維護人。",
+      "把另一條的特定公共設施處理套入本案。",
+      "正確：符合附帶負擔設施的明文管理人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第29條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=29&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3234",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3234,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "某園區的變更規劃申請由中央主管機關審查核准，申請人亦已繳應繳回饋金。依第三十條，中央核准時後續管理的函知對象是哪一個？",
+    "options": [
+      "當地直轄市、縣市主管機關",
+      "園區內每一工廠的財務部門",
+      "當地地政事務所作為唯一後續主管",
+      "原申請建築案的承造人作為唯一管理者"
+    ],
+    "answer": 0,
+    "solution": "第三十條在處理核准與園區公告後，對中央核准案件另規定中央要函知當地直轄市或縣市主管機關，辦理後續管理事宜。這不同於副知園區管理機構以為公告，也不是將法定管理交由承造人、工廠財務或地政事務所。",
+    "explanation": "第三十條在處理核准與園區公告後，對中央核准案件另規定中央要函知當地直轄市或縣市主管機關，辦理後續管理事宜。這不同於副知園區管理機構以為公告，也不是將法定管理交由承造人、工廠財務或地政事務所。",
+    "optionExplanations": [
+      "正確：正確指出第三項的函知對象。",
+      "工廠財務部門不是後續機關。",
+      "地政事務所不是第三項所指的地方主管機關。",
+      "承造人不代行核准後的行政管理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第30條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=30&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3235",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3235,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "一個真實文件獲准的園區用地變更案，營運後無正當理由未依核定事業計畫使用。機關已命限期改善，申請人仍逾期未改善。依第三十二條，哪一項處理符合本案？",
+    "options": [
+      "應直接核准事後的用途，並退還回饋金",
+      "得廢止變更規劃核准並回復原規劃使用，已繳回饋金不退",
+      "應按第三十一條撤銷，理由一律視為初始文件偽造",
+      "僅許提醒，不得改變已核准的規劃"
+    ],
+    "answer": 1,
+    "solution": "第三十二條處理核准後未依核定事業計畫使用或未履行負擔等情形，主管機關先命限期改善；屆期未改善得廢止，並回復原規劃使用，已繳回饋金不退。本案無初始文件瑕疵，不能套用第三十一條的撤銷機制。",
+    "explanation": "第三十二條處理核准後未依核定事業計畫使用或未履行負擔等情形，主管機關先命限期改善；屆期未改善得廢止，並回復原規劃使用，已繳回饋金不退。本案無初始文件瑕疵，不能套用第三十一條的撤銷機制。",
+    "optionExplanations": [
+      "逾期未改善不構成當然另行核准或退款。",
+      "正確：先限期改善後的廢止及回復效果均正確。",
+      "題設非偽造變造，不適用第三十一條。",
+      "第三十二條明定主管機關有廢止權限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第32條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=32&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3236",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3236,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "某民營事業設置的產業園區，有一宗地仍未出售，園區整體評估後擬改其規劃。依第三十三條，何種申請方向正確？",
+    "options": [
+      "可視為主管機關設置園區，由地方機關直接依職權用本辦法變更",
+      "由管理機構修改招租簡章即完成用地變更",
+      "由公民營事業或土地所有權人向原核准設置主管機關申請變更可行性規劃報告，不適用本辦法程序",
+      "依已出售土地模式，由新買受人直接向地方主管機關申請"
+    ],
+    "answer": 2,
+    "solution": "第三十三條依公民營事業設置園區內用地出售與否分流。未出售部分須整體考量園區發展，由公民營事業或土地所有權人直接向原核准設置機關申請變更可行性規劃報告；已出售土地的地方申請模式不能類推取代。",
+    "explanation": "第三十三條依公民營事業設置園區內用地出售與否分流。未出售部分須整體考量園區發展，由公民營事業或土地所有權人直接向原核准設置機關申請變更可行性規劃報告；已出售土地的地方申請模式不能類推取代。",
+    "optionExplanations": [
+      "混淆園區設置者及未出售用地的規定。",
+      "招租條件改動不等同核准報告變更。",
+      "正確：符合未出售地的專門程序。",
+      "題中沒有新買受人，已出售規則也不合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第33條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=33&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3237",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3237,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "產業園區用地變更規劃",
+    "question": "某園區案已取得用地變更核准，數月後才領得完成使用之相關證照。申請人想查何時能再依同一辦法申請變更。依第三十九條，等待期間從哪項事件起算？",
+    "options": [
+      "自第一次核准的當日開始起算，不看完成使用證照",
+      "自第一次繳回饋金的次日起算，一年後即可",
+      "自事前說明會後十五日起算，不必等任何證照",
+      "領得完成使用相關證照的次日起算，一年後方得再申請"
+    ],
+    "answer": 3,
+    "solution": "第三十九條並非從首次變更核准、繳費或公開說明會計時，而是把第一次變更落實到領得完成使用的相關證照作為依據，自領得該證照次日起一年後才可以再申請。分辨核准日與完成使用證照日是本題關鍵。",
+    "explanation": "第三十九條並非從首次變更核准、繳費或公開說明會計時，而是把第一次變更落實到領得完成使用的相關證照作為依據，自領得該證照次日起一年後才可以再申請。分辨核准日與完成使用證照日是本題關鍵。",
+    "optionExplanations": [
+      "核准不等於領得完成使用的證照。",
+      "繳回饋金不是本條起算點。",
+      "將公開參與時程混入再次申請等待期間。",
+      "正確：起算事件、次日及一年後均相符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "產業園區用地變更規劃辦法；J0030114；112/11/06 修正發布第29條附表後現行版；依第41條自發布日施行；末次附表修正發布日民國112年11月6日；經濟部經園字第11255600380號令",
+    "explanationSources": [
+      {
+        "title": "產業園區用地變更規劃辦法第39條（112/11/06 修正發布第29條附表後現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=39&pcode=J0030114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2747",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2747,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "教學梁的外置無黏結預力索在兩個轉向點之間為直線，並未與沿途各混凝土截面逐點黏合。若梁彎曲，哪句最準確？",
+    "options": [
+      "沒有逐點黏結就不可能對梁傳力",
+      "索與中間截面的局部應變不必處處相同，應看錨端及轉向幾何",
+      "索靠近梁就必與每一截面完全相容",
+      "只要材料皆彈性，兩線的幾何必相同"
+    ],
+    "answer": 1,
+    "solution": "外置索未與中間截面連續黏合，索的伸長及力路取決於可用的錨點、轉向與整體幾何。梁的局部應變不能逐點套給未黏結的索，但索仍可透過有實際連接的部位把力傳入梁。",
+    "explanation": "外置索未與中間截面連續黏合，索的伸長及力路取決於可用的錨點、轉向與整體幾何。梁的局部應變不能逐點套給未黏結的索，但索仍可透過有實際連接的部位把力傳入梁。",
+    "optionExplanations": [
+      "錨點或轉向部位仍可能傳力",
+      "正確：將非黏結幾何與局部截面相容區分",
+      "靠近並不等於有剪力連接或黏結",
+      "彈性材料也可能具有不同的變形線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flexural behaviour of externally prestressed beams：外索的整體變形與偏心變化（原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029605003391"
+      },
+      {
+        "title": "Calculation of loading-induced tendon slip in beams prestressed with external tendons：原始量測研究",
+        "url": "https://vjst.vast.vn/vjmech/article/view/5576"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2748",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2748,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "同一梁外覆一段直的預力索，題設軸力與方向在兩個端點之間不變，沿途也不接觸梁體。畫自由體時哪句正確？",
+    "options": [
+      "端點可傳索力，中間不應憑空畫出橫向線載重",
+      "預力索有力，所以每處都必給梁向上均布作用",
+      "索在梁外便完全沒有作用力",
+      "中間必與上下梁緣逐點等位移"
+    ],
+    "answer": 0,
+    "solution": "若這個索段沒有改變方向、沒有中間接觸，也沒有連續黏結，便不能由它的存在在沿途憑空引入側向分布力。兩端仍可與錨點或轉向點作用，完整力路要分別畫出端點和中間段。",
+    "explanation": "若這個索段沒有改變方向、沒有中間接觸，也沒有連續黏結，便不能由它的存在在沿途憑空引入側向分布力。兩端仍可與錨點或轉向點作用，完整力路要分別畫出端點和中間段。",
+    "optionExplanations": [
+      "正確：按題設接觸和幾何建立邊界",
+      "直而不接觸不會讓梁沿途自動受均布力",
+      "索端仍可經連結傳力",
+      "無黏結時不具題述逐點相容"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flexural behaviour of externally prestressed beams：外索的整體變形與偏心變化（原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029605003391"
+      },
+      {
+        "title": "Calculation of loading-induced tendon slip in beams prestressed with external tendons：原始量測研究",
+        "url": "https://vjst.vast.vn/vjmech/article/view/5576"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2749",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2749,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "一個外索轉向點教具的兩段索在平面內相互垂直，對該點的拉力分別沿正水平 12 kN、沿正豎向 5 kN。若報告只填「合力作用方向沿水平」，還應如何改寫？",
+    "options": [
+      "合力為 17 kN，完全水平",
+      "合力為 7 kN，完全向下",
+      "只需保留豎向 5 kN",
+      "合力為 13 kN 且有上向分量，不能用純水平力表示"
+    ],
+    "answer": 3,
+    "solution": "兩個實際作用向量互相垂直，所以合量可用十二與五的平方和開根得到十三千牛頓。它仍同時具有正水平和正豎向的分量，並不是純水平；不應將兩個分量的幅值直接相加或相減。",
+    "explanation": "兩個實際作用向量互相垂直，所以合量可用十二與五的平方和開根得到十三千牛頓。它仍同時具有正水平和正豎向的分量，並不是純水平；不應將兩個分量的幅值直接相加或相減。",
+    "optionExplanations": [
+      "重算了算術和而且漏了豎向",
+      "作用方向已明定向上，不能以差取值",
+      "遺漏了實際存在的水平作用",
+      "正確：分別保持正交大小及非零豎向分量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：外置後拉預力索的錨點、轉向幾何及摩擦概念",
+        "url": "https://www.fhwa.dot.gov/bridge/construction/pubs/hif13026.pdf#page=86"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2750",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2750,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "某示意外索在梁側轉向點設有一個量測橫向反力的通道。圖上已知該點在平面投影發生轉向，該通道卻沿豎向，且沒有任何水平通道。何種報告結論最精確？",
+    "options": [
+      "未量水平就表示水平必為零",
+      "把豎向值改標水平即可補足",
+      "可報豎向量測，不能用該通道無明顯讀值就排除水平力",
+      "既然看到轉向，豎向通道必能測所有方向的合反力"
+    ],
+    "answer": 2,
+    "solution": "轉向構造受到的作用由索線三維方向和各段張力決定，任一單軸感測器只量得該方向投影。若沒有水平通道，豎向小量並不能排除水平作用，應保留各分量的量測範圍與證據限制。",
+    "explanation": "轉向構造受到的作用由索線三維方向和各段張力決定，任一單軸感測器只量得該方向投影。若沒有水平通道，豎向小量並不能排除水平作用，應保留各分量的量測範圍與證據限制。",
+    "optionExplanations": [
+      "缺乏資料不是零作用的證據",
+      "變更標記不會改變實際感測方向",
+      "正確：分清三維合力和單方向觀測的限制",
+      "單軸只能取得該軸分量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：外置後拉預力索的錨點、轉向幾何及摩擦概念",
+        "url": "https://www.fhwa.dot.gov/bridge/construction/pubs/hif13026.pdf#page=86"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2751",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2751,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "一份梁座配置圖，圖上預力索線與截面形心在水平投影重合，立面卻顯示兩者有豎向距離。對同一索拉力，哪資訊不能因此刪除？",
+    "options": [
+      "只要索受拉，對形心絕不生彎矩",
+      "豎向偏心仍可形成平面內力矩",
+      "平面投影重合表示所有三維偏心為零",
+      "索線一低於梁心，張力就轉成橫向分布力"
+    ],
+    "answer": 1,
+    "solution": "是否有偏心要看力作用線和所選截面參考點的空間分離。兩條線在一個投影中重疊，並不排除在另一投影有力臂；軸向索力若不穿過形心，仍可能對它產生彎矩，需要保留適當方向。",
+    "explanation": "是否有偏心要看力作用線和所選截面參考點的空間分離。兩條線在一個投影中重疊，並不排除在另一投影有力臂；軸向索力若不穿過形心，仍可能對它產生彎矩，需要保留適當方向。",
+    "optionExplanations": [
+      "拉力及其作用線是力矩計算的重要項目",
+      "正確：注意不同視圖中的實際力線與形心距離",
+      "平面資訊不能定出全部位置",
+      "偏心不會自動旋轉索力方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：外置後拉預力索的錨點、轉向幾何及摩擦概念",
+        "url": "https://www.fhwa.dot.gov/bridge/construction/pubs/hif13026.pdf#page=86"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2752",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2752,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "教材把普通梁的外置預力索由兩端及若干轉向點約束。做自由體準備同時畫索、梁與所有座體，哪些力應怎樣整理？",
+    "options": [
+      "索與座互作用是整個總成的內力，分開取單件時才在切界變成外力",
+      "索與座相互作用各自都算到整體外力兩次",
+      "內力存在表示整個系統無法維持平衡",
+      "只看哪一個箭頭較長便可決定是否是外力"
+    ],
+    "answer": 0,
+    "solution": "內力或外力的判別取決於選取的自由體範圍。若把索與座放在同一外框內，彼此作用反作用位在系統內；單獨取梁或索時，跨過切界的力才列到該個自由體。這不能依箭頭長短決定。",
+    "explanation": "內力或外力的判別取決於選取的自由體範圍。若把索與座放在同一外框內，彼此作用反作用位在系統內；單獨取梁或索時，跨過切界的力才列到該個自由體。這不能依箭頭長短決定。",
+    "optionExplanations": [
+      "正確：自由體範圍才決定相互作用的分類",
+      "同一對內力不該再列為外部作用",
+      "內力可在整體中彼此平衡",
+      "箭頭長短表示量值，不表示是否跨界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：外置後拉預力索的錨點、轉向幾何及摩擦概念",
+        "url": "https://www.fhwa.dot.gov/bridge/construction/pubs/hif13026.pdf#page=86"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2753",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2753,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "索線的平面內偏心在同一截面從 0.30 m 改為 0.25 m，題設同向軸力固定 60 kN。在此簡化模型，只問索力對該截面的力矩量值改變多少？",
+    "options": [
+      "減少 15 kN·m",
+      "保持相同",
+      "減少 3 kN·m",
+      "增加 3 kN·m"
+    ],
+    "answer": 2,
+    "solution": "同一股索力在同一方向作用時，對截面的名目力矩隨垂直力臂一次改變。偏心距少了零點零五公尺，所以力矩幅值少六十乘零點零五等於三千牛頓公尺。索力不變並不表示索線和力矩也沒變。",
+    "explanation": "同一股索力在同一方向作用時，對截面的名目力矩隨垂直力臂一次改變。偏心距少了零點零五公尺，所以力矩幅值少六十乘零點零五等於三千牛頓公尺。索力不變並不表示索線和力矩也沒變。",
+    "optionExplanations": [
+      "是新狀態的全部力矩，並非差值",
+      "同一軸力可因力臂不同而有不同矩",
+      "正確：從固定力乘實際偏心的變更得方向",
+      "偏心變小會減少而不是增加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flexural behaviour of externally prestressed beams：外索的整體變形與偏心變化（原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029605003391"
+      },
+      {
+        "title": "Calculation of loading-induced tendon slip in beams prestressed with external tendons：原始量測研究",
+        "url": "https://vjst.vast.vn/vjmech/article/view/5576"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2754",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2754,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "某外索模型在原始位置相對梁有固定偏心；梁向下變形後，一段外索在兩約束點間仍保持近直。若只依未變形的偏心線讀取第二階段內力，會漏什麼？",
+    "options": [
+      "索的運動不是結構問題，永不需要更新",
+      "原偏心只要有長度單位便對所有狀態等效",
+      "外索等同沿梁上下緣逐點彎成相同曲線",
+      "梁截面相對索線的實際偏心可能隨變形而變"
+    ],
+    "answer": 3,
+    "solution": "索在兩點間可保持近似直線，梁中間則可向另一形狀變形，因兩者不是逐截面黏結。計算某階段的偏心要用當時的索線及梁截面相對位置，不能讓原圖自動代表已變形的狀態。",
+    "explanation": "索在兩點間可保持近似直線，梁中間則可向另一形狀變形，因兩者不是逐截面黏結。計算某階段的偏心要用當時的索線及梁截面相對位置，不能讓原圖自動代表已變形的狀態。",
+    "optionExplanations": [
+      "相對幾何是組件平衡的重要條件",
+      "長度量測有依據的時間及工況",
+      "未黏結索不必逐點貼合梁體",
+      "正確：識別梁形變和索線可不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flexural behaviour of externally prestressed beams：外索的整體變形與偏心變化（原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029605003391"
+      },
+      {
+        "title": "Calculation of loading-induced tendon slip in beams prestressed with external tendons：原始量測研究",
+        "url": "https://vjst.vast.vn/vjmech/article/view/5576"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2755",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2755,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "外置索的小型教具分兩個可明確測量的索段，原始長度 2 m 和 3 m。分別伸長 1.0 mm 和 3.0 mm，且無其他移動。本題只求全長平均名目應變，為多少？",
+    "options": [
+      "800 με",
+      "750 με",
+      "500 με",
+      "4000 με"
+    ],
+    "answer": 0,
+    "solution": "全長伸長是兩段的四毫米總和，規距應取原有兩段合長五公尺。四毫米除五千毫米得零點零零零八，換算八百微應變。不能把每段先算出的兩個局部應變未按原長就簡單平均。",
+    "explanation": "全長伸長是兩段的四毫米總和，規距應取原有兩段合長五公尺。四毫米除五千毫米得零點零零零八，換算八百微應變。不能把每段先算出的兩個局部應變未按原長就簡單平均。",
+    "optionExplanations": [
+      "正確：總長度變化除以整段初始長",
+      "為兩段應變直接取算術平均的錯誤口徑",
+      "只有較短段的局部應變",
+      "漏了用全長長度作分母"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flexural behaviour of externally prestressed beams：外索的整體變形與偏心變化（原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029605003391"
+      },
+      {
+        "title": "Calculation of loading-induced tendon slip in beams prestressed with external tendons：原始量測研究",
+        "url": "https://vjst.vast.vn/vjmech/article/view/5576"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2756",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2756,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "兩份外索試驗一份記錄跨中梁身應變，另一份量兩個錨點間索的全長伸長。兩者都使用微應變標示，如何解讀？",
+    "options": [
+      "微應變應從任一點代替全長",
+      "兩份若數字不同可判定一台儀器故障",
+      "跨中混凝土應變必等於整段未黏結索應變",
+      "它們的量測對象與範圍不同，不能只因單位同就視為同一量"
+    ],
+    "answer": 3,
+    "solution": "跨中梁身的感測器會記一個局部截面的變形，錨點間的伸長是沿索段的累積量。外索與梁不逐點黏結，這兩種應變不必相同，應在報告保留材質、位置與規距定義。",
+    "explanation": "跨中梁身的感測器會記一個局部截面的變形，錨點間的伸長是沿索段的累積量。外索與梁不逐點黏結，這兩種應變不必相同，應在報告保留材質、位置與規距定義。",
+    "optionExplanations": [
+      "單點一般不能取代全長",
+      "物理量不同不必表示設備不良",
+      "索梁之間不具有題述逐點相容",
+      "正確：區分局部梁身應變和外索全長平均"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flexural behaviour of externally prestressed beams：外索的整體變形與偏心變化（原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029605003391"
+      },
+      {
+        "title": "Calculation of loading-induced tendon slip in beams prestressed with external tendons：原始量測研究",
+        "url": "https://vjst.vast.vn/vjmech/article/view/5576"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2757",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2757,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "虛構的無摩擦直段索原長 4 m，兩個錨端相對接近 1 mm；索在整段明定始終張緊且只用線性軸向近似。原有效力為 40 kN，等效伸長剛度 8 kN/mm。終態索力為何？",
+    "options": [
+      "保持 40 kN",
+      "32 kN",
+      "48 kN",
+      "8 kN"
+    ],
+    "answer": 1,
+    "solution": "兩錨點相對靠近使已張緊索的受拘束伸長減少，減量依給定的軸剛度為八乘一毫米。由原先四十千牛頓扣掉八，得到三十二千牛頓；八僅是力的變化量，不是原與新狀態的全值。",
+    "explanation": "兩錨點相對靠近使已張緊索的受拘束伸長減少，減量依給定的軸剛度為八乘一毫米。由原先四十千牛頓扣掉八，得到三十二千牛頓；八僅是力的變化量，不是原與新狀態的全值。",
+    "optionExplanations": [
+      "有明確端點相對變位，不會維持原值",
+      "正確：端距變短使既有拉力減少",
+      "把伸長減少錯成加載",
+      "僅是拉力增量幅值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flexural behaviour of externally prestressed beams：外索的整體變形與偏心變化（原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029605003391"
+      },
+      {
+        "title": "Calculation of loading-induced tendon slip in beams prestressed with external tendons：原始量測研究",
+        "url": "https://vjst.vast.vn/vjmech/article/view/5576"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2758",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2758,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "模型中一根外索兩端固定方向，另有一張資料確認轉向區軸力不一樣。報告能否將「同一根連續索」直接等同「所有量測段張力必相同」？",
+    "options": [
+      "能，因力可以變但名稱固定",
+      "不能，因所有連續索本身必不承力",
+      "不能，須核對轉向處可能的相互作用及量測基準",
+      "能，只要物件沒斷便嚴格處處同值"
+    ],
+    "answer": 2,
+    "solution": "只有在明確沒有沿途的切向傳力或其他作用的理想條件下，才可用連續索近似為同張力。在轉向或接觸處如果分段讀值不一，需先核對量測方式與實際作用，不能只靠連續外觀否定資料。",
+    "explanation": "只有在明確沒有沿途的切向傳力或其他作用的理想條件下，才可用連續索近似為同張力。在轉向或接觸處如果分段讀值不一，需先核對量測方式與實際作用，不能只靠連續外觀否定資料。",
+    "optionExplanations": [
+      "物件名稱不替代自由體平衡",
+      "連續索本可傳遞軸向拉力",
+      "正確：保留張力差可能對應的局部界面作用",
+      "材料連續不會消除與外界的相互作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：外置後拉預力索的錨點、轉向幾何及摩擦概念",
+        "url": "https://www.fhwa.dot.gov/bridge/construction/pubs/hif13026.pdf#page=86"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2759",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2759,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "同一假想外索對某截面的名目力矩原為 18 kN·m，原張力 60 kN。下一工況實測張力 75 kN，力矩仍為 18 kN·m，方向相同。只按同一簡化力臂式，新的偏心是多少？",
+    "options": [
+      "0.30 m",
+      "0.375 m",
+      "0.12 m",
+      "0.24 m"
+    ],
+    "answer": 3,
+    "solution": "以名目彎矩等於張力乘偏心的假設計算。原偏心是十八除六十，為零點三；新的張力較大而彎矩不變，要用十八除七十五得到零點二四公尺。題意只給此力對一個截面的局部解讀。",
+    "explanation": "以名目彎矩等於張力乘偏心的假設計算。原偏心是十八除六十，為零點三；新的張力較大而彎矩不變，要用十八除七十五得到零點二四公尺。題意只給此力對一個截面的局部解讀。",
+    "optionExplanations": [
+      "是原工況偏心距",
+      "對固定彎矩把張力大小的作用方向弄反",
+      "與題給數值配合沒有力矩平衡",
+      "正確：以既定彎矩和新張力反算力臂"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flexural behaviour of externally prestressed beams：外索的整體變形與偏心變化（原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029605003391"
+      },
+      {
+        "title": "Calculation of loading-induced tendon slip in beams prestressed with external tendons：原始量測研究",
+        "url": "https://vjst.vast.vn/vjmech/article/view/5576"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2760",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2760,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "考慮梁的外索預力及外部豎向使用荷載。如果在同一張圖上本來把索的作用列為等效作用，又把同一批已換算的錨端和轉向力不加區分地另加一次，問題是什麼？",
+    "options": [
+      "只要梁的重量沒改，外力表多一項也無妨",
+      "可能重複計入同一索對梁的作用，須按自由體和表示方式核對",
+      "力名稱不同便絕不可能重複",
+      "同一向量可以在同一總力表無限制重覆計入"
+    ],
+    "answer": 1,
+    "solution": "等效表示的目的，是用一組力或力偶再現同一個實際作用。若錨端及轉向力已包含在某個等效自由體中，再追加原本等效所代表的同一索力，便混合了兩種力表且可能使總力矩錯算。",
+    "explanation": "等效表示的目的，是用一組力或力偶再現同一個實際作用。若錨端及轉向力已包含在某個等效自由體中，再追加原本等效所代表的同一索力，便混合了兩種力表且可能使總力矩錯算。",
+    "optionExplanations": [
+      "錯誤增列力會改變分析結果",
+      "正確：同一力路不能用原式和等效式重複加總",
+      "不同名稱有時正表示同一外部效應",
+      "重複計入會破壞荷載定義與平衡"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：外置後拉預力索的錨點、轉向幾何及摩擦概念",
+        "url": "https://www.fhwa.dot.gov/bridge/construction/pubs/hif13026.pdf#page=86"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2761",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2761,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "實驗小梁在一次外載變更後，測到中間的梁體位移改變，但兩錨端距和某索段長度在解析度內未變。單靠梁體讀值可否宣稱那段索的軸應變精確等於梁體應變？",
+    "options": [
+      "可，兩個量皆測成長度單位",
+      "不可，因梁體改變證明截面沒有任何軸力",
+      "不可，還要檢查索段的相對位移或其他可能影響其受力的條件",
+      "可，變形同時出現就可判為等應變"
+    ],
+    "answer": 2,
+    "solution": "局部梁體移動可以是彎曲造成，其幾何和外置索段並不是同一條逐點黏合的線。若索段的長度沒有在量具解析度內辨識到變化，應描述該量測限制，不應把混凝土梁的局部讀值原數套到索。",
+    "explanation": "局部梁體移動可以是彎曲造成，其幾何和外置索段並不是同一條逐點黏合的線。若索段的長度沒有在量具解析度內辨識到變化，應描述該量測限制，不應把混凝土梁的局部讀值原數套到索。",
+    "optionExplanations": [
+      "單位相同不能說明量測位置和物理意義",
+      "梁體有位移不代表軸力必然為零",
+      "正確：保留量測不確定度及索梁相容邊界",
+      "同時量到現象不等於大小訊號相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flexural behaviour of externally prestressed beams：外索的整體變形與偏心變化（原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029605003391"
+      },
+      {
+        "title": "Calculation of loading-induced tendon slip in beams prestressed with external tendons：原始量測研究",
+        "url": "https://vjst.vast.vn/vjmech/article/view/5576"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2762",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2762,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "普通外索梁示意把固定端、導向點及兩點間無接觸段畫成相同符號。若想讓受力圖可用於閱圖，最應補什麼？",
+    "options": [
+      "說明各點是否承受哪些反力，並標出完全無接觸的區間",
+      "只加外觀陰影即可推定約束",
+      "連在一條索路上，必每點約束相同",
+      "將所有符號改成固定端即可避免漏力"
+    ],
+    "answer": 0,
+    "solution": "端部、轉向點和自由段在概念模型中的功能不同：有的可傳軸向反力，有的會改變索線並傳方向分量，有的途中不與梁體接觸。圖例需明確表示約束和力路，不能僅用一樣的符號混同。",
+    "explanation": "端部、轉向點和自由段在概念模型中的功能不同：有的可傳軸向反力，有的會改變索線並傳方向分量，有的途中不與梁體接觸。圖例需明確表示約束和力路，不能僅用一樣的符號混同。",
+    "optionExplanations": [
+      "正確：以物理邊界對應每段的機械功能",
+      "陰影不能定義可傳反力或相對位移",
+      "一條連續索可有不同支承或自由區",
+      "過度約束會無端新增力路"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：外置後拉預力索的錨點、轉向幾何及摩擦概念",
+        "url": "https://www.fhwa.dot.gov/bridge/construction/pubs/hif13026.pdf#page=86"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2763",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2763,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "一個教學外索張力盤的試驗在同一位置讀取兩次力值，前後由 45 增到 51 kN；另量該全長標距增加 0.75 mm，量測窗口包含全部索段但不含機架。只算此小段的軸向弦線剛度。",
+    "options": [
+      "0.125 kN/mm",
+      "8.0 kN/mm",
+      "68 kN/mm",
+      "60 kN/mm"
+    ],
+    "answer": 1,
+    "solution": "弦線剛度使用同一時段的力增量除對應伸長增量，因此用五十一減四十五，得到六千牛頓。再除零點七五毫米得八千牛頓每毫米；不能將起始或終止的全張力直接除以這一階段的新增位移。",
+    "explanation": "弦線剛度使用同一時段的力增量除對應伸長增量，因此用五十一減四十五，得到六千牛頓。再除零點七五毫米得八千牛頓每毫米；不能將起始或終止的全張力直接除以這一階段的新增位移。",
+    "optionExplanations": [
+      "是柔度量值且單位應反過來",
+      "正確：用前後值的差而非全張力",
+      "把終端五十一當成力增量",
+      "把起始四十五當成力增量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flexural behaviour of externally prestressed beams：外索的整體變形與偏心變化（原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029605003391"
+      },
+      {
+        "title": "Calculation of loading-induced tendon slip in beams prestressed with external tendons：原始量測研究",
+        "url": "https://vjst.vast.vn/vjmech/article/view/5576"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2764",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2764,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "兩個外索小試件的索線形狀看來相同，一組轉向點相對梁的位置已由量具確認，另一組只有要求位置的草圖。報告計算受載工況偏心時哪一種可用？",
+    "options": [
+      "要求位置有尺寸等於所有狀態都固定",
+      "兩組外觀近似，兩端座位置不必再比",
+      "依當時測得的索線與梁參考軸，不逕以要求草圖替代實測",
+      "只看原建築正立面即可完全知道索線變化"
+    ],
+    "answer": 2,
+    "solution": "外索偏心是索線相對梁截面參考點的距離，這兩者都可能隨支座及梁變形而有改變。有在相同工況實測的位置才能用於具體比較，指定的裝配草圖可以作比對基準，卻不會自動變成載後的真實幾何。",
+    "explanation": "外索偏心是索線相對梁截面參考點的距離，這兩者都可能隨支座及梁變形而有改變。有在相同工況實測的位置才能用於具體比較，指定的裝配草圖可以作比對基準，卻不會自動變成載後的真實幾何。",
+    "optionExplanations": [
+      "要求位置可受不同工況改變",
+      "外觀近似不足以支援相對幾何相同",
+      "正確：正確切分指定資料與載後實測",
+      "單一視圖不能給各狀態下的三維坐標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flexural behaviour of externally prestressed beams：外索的整體變形與偏心變化（原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029605003391"
+      },
+      {
+        "title": "Calculation of loading-induced tendon slip in beams prestressed with external tendons：原始量測研究",
+        "url": "https://vjst.vast.vn/vjmech/article/view/5576"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2765",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2765,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "資料的索端相對梁的一個小運動由兩軸量到：沿索線 +0.40 mm、與索線正交 +0.30 mm。若本題僅做直索的小位移一階軸伸長近似，取何值？",
+    "options": [
+      "+0.50 mm",
+      "+0.70 mm",
+      "+0.30 mm",
+      "+0.40 mm"
+    ],
+    "answer": 3,
+    "solution": "一階軸向長度改變等於端點相對位移在原軸線上的投影。原軸方向是正零點四毫米，另一分量與它正交，不能在一階模型當成同方向的伸長；正交位移可能另反映方向或較高階幾何變化。",
+    "explanation": "一階軸向長度改變等於端點相對位移在原軸線上的投影。原軸方向是正零點四毫米，另一分量與它正交，不能在一階模型當成同方向的伸長；正交位移可能另反映方向或較高階幾何變化。",
+    "optionExplanations": [
+      "為全向量長度不是軸向分量",
+      "將兩個正交分量錯誤算術相加",
+      "這是垂直於索線的分量",
+      "正確：符合小變形模型的原軸線投影"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flexural behaviour of externally prestressed beams：外索的整體變形與偏心變化（原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029605003391"
+      },
+      {
+        "title": "Calculation of loading-induced tendon slip in beams prestressed with external tendons：原始量測研究",
+        "url": "https://vjst.vast.vn/vjmech/article/view/5576"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2766",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2766,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "同一教學梁兩次資料均說「有效力」，一筆是把索自梁取出的局部索力，另一筆是支座對整個梁索系統的總反力。為何不能把兩份只因名字相同就混成一欄？",
+    "options": [
+      "需要分清作用對象、自由體範圍、方向與參考工況",
+      "名稱一樣便已確定兩數是同一向量",
+      "只要換成公斤便可以比較",
+      "把不同數值各刪到最接近就可以合併"
+    ],
+    "answer": 0,
+    "solution": "索力屬索自由體的一項傳力，整體支座反力則要和包括梁、索及其他外載的系統共同平衡。名稱相近不會固定作用範圍，報表首要說明力用在哪個自由體、標記方向及同時的工況。",
+    "explanation": "索力屬索自由體的一項傳力，整體支座反力則要和包括梁、索及其他外載的系統共同平衡。名稱相近不會固定作用範圍，報表首要說明力用在哪個自由體、標記方向及同時的工況。",
+    "optionExplanations": [
+      "正確：把量測對象與數據名稱分開查核",
+      "同名不表示物理意義相同",
+      "換單位不能改自由體範圍",
+      "任意刪除數字會失去原有證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：外置後拉預力索的錨點、轉向幾何及摩擦概念",
+        "url": "https://www.fhwa.dot.gov/bridge/construction/pubs/hif13026.pdf#page=86"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2767",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2767,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "將兩個外索段與其附著位置都取入同一圖，發現各段有不同索線延長量。若使用名目平均值報告一個轉向區前後的伸長，哪個處理較能保留原始量測資訊？",
+    "options": [
+      "若各段變化相當，就可省掉原長",
+      "只用最長一段代表所有其他段的資料",
+      "分列各段原長、伸長及共同時間，再依需要求有條件的整段平均",
+      "把兩段的位移不管正負改為同號後平均"
+    ],
+    "answer": 2,
+    "solution": "各段的平均應變與各自原長、位移方向有關，而轉向點也會讓不同區間的變位以不同方式累積。報告可另給整段摘要，但須先保存每段的原始量、基準與方向，才有可追溯的定量比較。",
+    "explanation": "各段的平均應變與各自原長、位移方向有關，而轉向點也會讓不同區間的變位以不同方式累積。報告可另給整段摘要，但須先保存每段的原始量、基準與方向，才有可追溯的定量比較。",
+    "optionExplanations": [
+      "原長是平均應變必需的分母",
+      "較長段不必有與其他段相同的伸長率",
+      "正確：保留主動加總前需要的長度和方向",
+      "任意改符號會抹掉實際縮長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flexural behaviour of externally prestressed beams：外索的整體變形與偏心變化（原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029605003391"
+      },
+      {
+        "title": "Calculation of loading-induced tendon slip in beams prestressed with external tendons：原始量測研究",
+        "url": "https://vjst.vast.vn/vjmech/article/view/5576"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2768",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2768,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "一份小型梁索試驗在更換量具前後取得兩個轉向點鄰近的讀值。甲通道是錨座對地位移，乙通道是索相對座的局部位移。讀表最需要確認哪兩項？",
+    "options": [
+      "只比色彩標籤，不問基準",
+      "只因都讀毫米就標成相同型式",
+      "以一個任一時點的峰值替代另一通道",
+      "應分清絕對與相對基準，且記錄通道方向與測點位置"
+    ],
+    "answer": 3,
+    "solution": "對地位移可能同時包含構件和支座共同移動，而索對座位移描述兩個構件之間的相對量。若資料不寫參考基準及方向，容易將不同物理量彼此混用，應保留各通道所量的位置和用途。",
+    "explanation": "對地位移可能同時包含構件和支座共同移動，而索對座位移描述兩個構件之間的相對量。若資料不寫參考基準及方向，容易將不同物理量彼此混用，應保留各通道所量的位置和用途。",
+    "optionExplanations": [
+      "標籤色不能定義位移參考",
+      "相同單位仍可描述不同基準",
+      "兩通道需留同時段及各自位置的原資料",
+      "正確：以參考物體和方向辨認各通道代表量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flexural behaviour of externally prestressed beams：外索的整體變形與偏心變化（原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029605003391"
+      },
+      {
+        "title": "Calculation of loading-induced tendon slip in beams prestressed with external tendons：原始量測研究",
+        "url": "https://vjst.vast.vn/vjmech/article/view/5576"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2769",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2769,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "外置索示意採相同金屬材質，卻比較兩段不同有效長度的伸長。若材料、截面和張力均等，其他相容條件相同，哪句合理？",
+    "options": [
+      "較長段的整段伸長可較大，但平均軸應變可能相同",
+      "較長段必較短段伸長小",
+      "平均應變等同全段伸長，不需原長",
+      "同張力時兩段任何伸長必相同"
+    ],
+    "answer": 0,
+    "solution": "均勻線彈性下，同一力、同截面與同彈性模數可以得到相同平均軸應變。伸長是應變乘段長，因此較長的一段仍可有較大的量測伸長；報告要分清應變與位移兩種物理量，不能只看數字。",
+    "explanation": "均勻線彈性下，同一力、同截面與同彈性模數可以得到相同平均軸應變。伸長是應變乘段長，因此較長的一段仍可有較大的量測伸長；報告要分清應變與位移兩種物理量，不能只看數字。",
+    "optionExplanations": [
+      "正確：將相同無因次應變轉成不同段長的位移",
+      "長度增加反而可增加總伸長",
+      "應變一定涉及原始規距",
+      "同軸力不會消除有效長差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flexural behaviour of externally prestressed beams：外索的整體變形與偏心變化（原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029605003391"
+      },
+      {
+        "title": "Calculation of loading-induced tendon slip in beams prestressed with external tendons：原始量測研究",
+        "url": "https://vjst.vast.vn/vjmech/article/view/5576"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2770",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2770,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "外置預力索與轉向座",
+    "question": "教學外索在兩個相鄰轉點之間分別量一根實體索的直段與一根梁體邊線。若只需核對名目偏心變化，下面哪組資料足夠，但不能直接核定實際安全？",
+    "options": [
+      "僅知外索是否在空中可見",
+      "同一截面的索線與梁基準點在兩時刻的配對坐標",
+      "只比較跨中的荷載最大值",
+      "只看兩根路徑是否用同色標註"
+    ],
+    "answer": 1,
+    "solution": "偏心是同一截面的索作用線到梁參考點的幾何分離。既然只求變化，兩時刻需採相同截面、方向與坐標定義，由配對位置取差；這項幾何資料只能回答偏心的一部分問題，並未驗證材料、接頭和荷載抗力。",
+    "explanation": "偏心是同一截面的索作用線到梁參考點的幾何分離。既然只求變化，兩時刻需採相同截面、方向與坐標定義，由配對位置取差；這項幾何資料只能回答偏心的一部分問題，並未驗證材料、接頭和荷載抗力。",
+    "optionExplanations": [
+      "可見性不能換成實測偏心",
+      "正確：明確配對兩時點與同一截面",
+      "荷載數字不能唯一給出索線坐標",
+      "圖線色不表示力線相對距離"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flexural behaviour of externally prestressed beams：外索的整體變形與偏心變化（原始研究）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029605003391"
+      },
+      {
+        "title": "Calculation of loading-induced tendon slip in beams prestressed with external tendons：原始量測研究",
+        "url": "https://vjst.vast.vn/vjmech/article/view/5576"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
