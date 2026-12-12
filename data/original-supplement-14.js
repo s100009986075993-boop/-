@@ -11167,5 +11167,3757 @@ if (typeof originalBank !== "undefined" && originalBank.length === 12841) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3656",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3656,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜型材材料辨識",
+    "question": "設計要求採用 Gyproc Cornice 135 石膏頂角線，材料提交文字寫成「白紙面包覆泡沫芯」。依指定型號資料應修正哪一欄？",
+    "options": [
+      "改為白紙面包覆石膏芯",
+      "改為裸露的石膏纖維板",
+      "改為木皮包覆石膏芯",
+      "改為白紙面包覆鋁芯"
+    ],
+    "answer": 0,
+    "solution": "標示顏色相同不代表基材一致。此型號由石膏芯與白色紙面構成，檢核材料時應分開確認芯體與表面兩項，不可由外觀看來白色就把發泡類或金屬類飾條視為同型產品。",
+    "explanation": "標示顏色相同不代表基材一致。此型號由石膏芯與白色紙面構成，檢核材料時應分開確認芯體與表面兩項，不可由外觀看來白色就把發泡類或金屬類飾條視為同型產品。",
+    "optionExplanations": [
+      "正確：正確對應芯體和外覆面材。",
+      "漏掉原品的紙面。",
+      "表面不是木皮。",
+      "芯體不是鋁材。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜Gyproc Cornice 135 產品資料（2026-09-15）",
+        "url": "https://dam.pim-cps.saint-gobain.com/MAM/assets/1/D7B50A5DB75945F49C9BDFC6EF3A53B7/doc/F9E8BAF6877E4EA88173B36D71DF7FE3/British-Gypsum-PDS-Gyproc-Cornice-135.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3657",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3657,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜雙向放樣值對調",
+    "question": "指定 Cornice 135。現場試作從牆頂往下畫 92 mm、從牆邊沿天花畫 84 mm。依此產品資料的標準放樣值如何改？",
+    "options": [
+      "兩邊改成同為 88 mm",
+      "牆下 84、頂內 92 mm",
+      "兩邊改成同為 135 mm",
+      "保留原值，因兩方向可互換"
+    ],
+    "answer": 1,
+    "solution": "此型號是非兩向等尺寸的牆頂交界飾條。原廠在牆面朝下設定八十四毫米導線，在天花從交角往內設定九十二毫米。兩值有指定平面，不能以平均值、型號字樣或對調的方式代替，否則樣板兩安裝邊緣無法依原廠控制線對位。",
+    "explanation": "此型號是非兩向等尺寸的牆頂交界飾條。原廠在牆面朝下設定八十四毫米導線，在天花從交角往內設定九十二毫米。兩值有指定平面，不能以平均值、型號字樣或對調的方式代替，否則樣板兩安裝邊緣無法依原廠控制線對位。",
+    "optionExplanations": [
+      "算出平均值不等於正確放樣。",
+      "正確：牆與天花兩方向分別使用正確距離。",
+      "產品名稱不是兩個放樣尺寸。",
+      "方向不同，數值不能互換。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜Gyproc Cornice 135 產品資料（2026-09-15）",
+        "url": "https://dam.pim-cps.saint-gobain.com/MAM/assets/1/D7B50A5DB75945F49C9BDFC6EF3A53B7/doc/F9E8BAF6877E4EA88173B36D71DF7FE3/British-Gypsum-PDS-Gyproc-Cornice-135.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3658",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3658,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜批量包裝核對",
+    "question": "Cornice 135 每盒六支，原廠每支 3 m。現場收貨有五個封裝完整的盒子。尚未切割，按標稱材料共多少線公尺？",
+    "options": [
+      "72 m",
+      "30 m",
+      "90 m",
+      "18 m"
+    ],
+    "answer": 2,
+    "solution": "每個整盒的六支長度均按三公尺，加起來是十八公尺；五盒共九十公尺。這個總量僅為收貨時未裁切的標稱長度，不代表牆線淨覆蓋長度，施工時仍需扣除切角耗損及無法再使用的短料。",
+    "explanation": "每個整盒的六支長度均按三公尺，加起來是十八公尺；五盒共九十公尺。這個總量僅為收貨時未裁切的標稱長度，不代表牆線淨覆蓋長度，施工時仍需扣除切角耗損及無法再使用的短料。",
+    "optionExplanations": [
+      "七十二公尺相當於四盒。",
+      "這是五盒合計三十支，不是公尺。",
+      "正確：五乘六乘三等於九十公尺。",
+      "只有一盒的標稱總長。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜Gyproc Cornice 135 產品資料（2026-09-15）",
+        "url": "https://dam.pim-cps.saint-gobain.com/MAM/assets/1/D7B50A5DB75945F49C9BDFC6EF3A53B7/doc/F9E8BAF6877E4EA88173B36D71DF7FE3/British-Gypsum-PDS-Gyproc-Cornice-135.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3659",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3659,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜手鋸斜切定位",
+    "question": "石膏頂角條的牆側與天花側著貼邊不同；斜角試切時，成品接合的裝飾曲面上下顛倒。檢討下一片裁切，最直接應先核對什麼？",
+    "options": [
+      "膠料凝結時間有沒有延長",
+      "底漆與面漆的品牌是否相同",
+      "成品核定的白色明度",
+      "兩條基準邊在斜切座的方向"
+    ],
+    "answer": 3,
+    "solution": "裁切的相對方向是由型條的上側和牆側在斜切座內的擺法決定。應先辨認兩個貼邊並依實際安裝方位定位，再檢查剖切方向。若一開始擺反，後續黏貼、底漆或改變飾面顏色都不能讓倒置的曲面重新對合。",
+    "explanation": "裁切的相對方向是由型條的上側和牆側在斜切座內的擺法決定。應先辨認兩個貼邊並依實際安裝方位定位，再檢查剖切方向。若一開始擺反，後續黏貼、底漆或改變飾面顏色都不能讓倒置的曲面重新對合。",
+    "optionExplanations": [
+      "凝結時間不會改變裁切幾何。",
+      "塗裝系統與角頭方向無關。",
+      "顏色不決定曲面能否對接。",
+      "正確：確定兩貼邊方向可排除倒置切割。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜Gyproc Cornice 135 產品資料（2026-09-15）",
+        "url": "https://dam.pim-cps.saint-gobain.com/MAM/assets/1/D7B50A5DB75945F49C9BDFC6EF3A53B7/doc/F9E8BAF6877E4EA88173B36D71DF7FE3/British-Gypsum-PDS-Gyproc-Cornice-135.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3660",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3660,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜非等長牆段切割",
+    "question": "估算 3 m 標稱石膏頂角條。圖上有 1.65、1.62、1.38、1.31 m 四段，每段要求完整無接頭；每段另外預留合計 0.03 m 的斜切用量，不可跨支拼接。至少須幾支？",
+    "options": [
+      "3 支",
+      "5 支",
+      "4 支",
+      "2 支"
+    ],
+    "answer": 0,
+    "solution": "各段預留後為一點六八、一點六五、一點四一、一點三四。最長的一點六八即使和最短一點三四合切也需三點零二，所以不能和任何段共用一支。其餘可把兩個短段共用一支，另一長段獨用，共三支。不能直接以總長判斷切排。",
+    "explanation": "各段預留後為一點六八、一點六五、一點四一、一點三四。最長的一點六八即使和最短一點三四合切也需三點零二，所以不能和任何段共用一支。其餘可把兩個短段共用一支，另一長段獨用，共三支。不能直接以總長判斷切排。",
+    "optionExplanations": [
+      "正確：最長獨用、兩短件合用、餘下一件另用，共三支。",
+      "四段各用一支已足夠，不需要第五支。",
+      "可讓合計二點七五的兩個短件同支。",
+      "兩支無法分配四件，因最長件必須獨用一支。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜Gyproc Cornice 135 產品資料（2026-09-15）",
+        "url": "https://dam.pim-cps.saint-gobain.com/MAM/assets/1/D7B50A5DB75945F49C9BDFC6EF3A53B7/doc/F9E8BAF6877E4EA88173B36D71DF7FE3/British-Gypsum-PDS-Gyproc-Cornice-135.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3661",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3661,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜壁紙底層處理",
+    "question": "指定以黏貼固定室內的紙面石膏頂角條。場地牆布已拆掉，但天花的舊壁紙仍覆蓋於膠合帶。依該型材原廠指引，適當查驗做法是什麼？",
+    "options": [
+      "壁紙上加底漆就可留置",
+      "用較深顏色遮掉壁紙",
+      "拆除黏合帶上壁紙",
+      "僅增厚石膏膠以補平"
+    ],
+    "answer": 2,
+    "solution": "材料要求固定於完整、乾淨且適合黏結的牆與頂面背景。即使表面看上去平整，壁紙及舊黏著層可能成為與基底不同的弱界面；應先拆除固定區內的壁紙並檢查背景，再進到畫線及黏貼工序。",
+    "explanation": "材料要求固定於完整、乾淨且適合黏結的牆與頂面背景。即使表面看上去平整，壁紙及舊黏著層可能成為與基底不同的弱界面；應先拆除固定區內的壁紙並檢查背景，再進到畫線及黏貼工序。",
+    "optionExplanations": [
+      "底漆不能替代原廠要求移除壁紙。",
+      "顏色只影響外觀，不會改善界面。",
+      "正確：移除遮在黏合區的壁紙後再查基底。",
+      "加膠不能修正仍存在的分離介面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜Gyproc Cornice 135 產品資料（2026-09-15）",
+        "url": "https://dam.pim-cps.saint-gobain.com/MAM/assets/1/D7B50A5DB75945F49C9BDFC6EF3A53B7/doc/F9E8BAF6877E4EA88173B36D71DF7FE3/British-Gypsum-PDS-Gyproc-Cornice-135.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3662",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3662,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜高吸水背景辨認",
+    "question": "石膏頂角條要固定在非常乾且高吸水的粉刷帶。原廠現行資料把這種底面單列。施工前應做哪個核對，不把底層過度潤濕？",
+    "options": [
+      "把牆面浸水至下方持續滴水",
+      "先把膠縫用不透水塗料封閉",
+      "黏貼前按指引適度表面濕潤",
+      "在所有型材貼面預先上油"
+    ],
+    "answer": 2,
+    "solution": "特殊的高吸水底面可能在黏膠仍需要水分時過快抽水。原廠指引針對這種背景，在黏貼前以乾淨材料和清水適當潤濕，目的只在控制過快失水；不是要求做成積水界面，也不能任意把油性或隔離性材料留在黏貼面。",
+    "explanation": "特殊的高吸水底面可能在黏膠仍需要水分時過快抽水。原廠指引針對這種背景，在黏貼前以乾淨材料和清水適當潤濕，目的只在控制過快失水；不是要求做成積水界面，也不能任意把油性或隔離性材料留在黏貼面。",
+    "optionExplanations": [
+      "要求適度而非飽水滴水。",
+      "規範未以防水漆替代高吸水處理。",
+      "正確：按產品指引僅處理已確認的高吸水背景。",
+      "油性物質可能妨礙指定黏著。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜Gyproc Cornice 135 產品資料（2026-09-15）",
+        "url": "https://dam.pim-cps.saint-gobain.com/MAM/assets/1/D7B50A5DB75945F49C9BDFC6EF3A53B7/doc/F9E8BAF6877E4EA88173B36D71DF7FE3/British-Gypsum-PDS-Gyproc-Cornice-135.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3663",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3663,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜臨時支撐拆除",
+    "question": "Cornice 135 樣板於牆側使用原廠允許的臨時釘，現已完全凝結。驗收時發現有人要把釘在面上留置當作永久配件。應如何回覆？",
+    "options": [
+      "依原案留下，當作指定永久件",
+      "釘位留置後改作塗層定位線",
+      "先確認膠固化，再依指引移除",
+      "所有釘都應在膠未凝結前移除"
+    ],
+    "answer": 2,
+    "solution": "這個施工指引中，釘子只在黏膠未凝結而飾條需要依控制線保持位置時提供臨時支撐。固定完成後，應按照該型號指引移除這些釘，而不是任意把臨時部件算進永久受力，也不能在黏膠尚無支撐能力時提前移除。",
+    "explanation": "這個施工指引中，釘子只在黏膠未凝結而飾條需要依控制線保持位置時提供臨時支撐。固定完成後，應按照該型號指引移除這些釘，而不是任意把臨時部件算進永久受力，也不能在黏膠尚無支撐能力時提前移除。",
+    "optionExplanations": [
+      "不是產品所指定的永久配件。",
+      "塗裝線不是臨時支撐物的設計用途。",
+      "正確：正確區分臨時支撐與永久黏著。",
+      "提前移除會失去臨時定位作用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜Gyproc Cornice 135 產品資料（2026-09-15）",
+        "url": "https://dam.pim-cps.saint-gobain.com/MAM/assets/1/D7B50A5DB75945F49C9BDFC6EF3A53B7/doc/F9E8BAF6877E4EA88173B36D71DF7FE3/British-Gypsum-PDS-Gyproc-Cornice-135.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3664",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3664,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜高差先釐清基準",
+    "question": "室內頂角條由平天花轉入高差區，兩端圖紙分別把定位高程從不同天花底標高下量。若立面設計要求兩段牆側收口水平對齊，施工圖下一步為何？",
+    "options": [
+      "先把兩段膠層加厚再對齊",
+      "用同一絕對標高核對兩段牆邊",
+      "兩段各照自己的局部基準量同值",
+      "取兩段天花高度平均做全區定位"
+    ],
+    "answer": 1,
+    "solution": "從兩個不同底標高各下量相同距離，只會重現天花之間的高差，無法保證兩牆側收口齊平。應把兩段牆邊控制線轉換到同一絕對標高，再核對角條在天花側是否仍有可黏合的實際位置；不應以膠厚去掩蓋基準衝突。",
+    "explanation": "從兩個不同底標高各下量相同距離，只會重現天花之間的高差，無法保證兩牆側收口齊平。應把兩段牆邊控制線轉換到同一絕對標高，再核對角條在天花側是否仍有可黏合的實際位置；不應以膠厚去掩蓋基準衝突。",
+    "optionExplanations": [
+      "膠厚不可靠地修正定位錯誤。",
+      "正確：同一高程口徑才能檢查連續收口。",
+      "相同相對尺寸仍會留下兩處高差。",
+      "平均值不代表設計核定的統一高程。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜Gyproc Cornice 135 產品資料（2026-09-15）",
+        "url": "https://dam.pim-cps.saint-gobain.com/MAM/assets/1/D7B50A5DB75945F49C9BDFC6EF3A53B7/doc/F9E8BAF6877E4EA88173B36D71DF7FE3/British-Gypsum-PDS-Gyproc-Cornice-135.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3665",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3665,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜對向剖面回填",
+    "question": "一段紙面石膏頂角線有靠牆與靠頂兩面。交角封樣試裝後，剖面圖只有牆側反折線清楚，天花側未標出膠合面。哪項最能補足核驗？",
+    "options": [
+      "把牆側的貼合帶長度乘二",
+      "改用正視圖而刪除兩側剖面",
+      "在材料表多列一種白色漆面",
+      "補繪頂面貼合帶"
+    ],
+    "answer": 3,
+    "solution": "裝飾條兩個接觸界面分別依牆和頂背景固定，並非只用牆面的一段可以代表整個交界。圖面應補出天花上的實際貼帶及定位基準，才能核對是否有堅實連續的底面。單純換成正視圖會失去辨認界面的能力。",
+    "explanation": "裝飾條兩個接觸界面分別依牆和頂背景固定，並非只用牆面的一段可以代表整個交界。圖面應補出天花上的實際貼帶及定位基準，才能核對是否有堅實連續的底面。單純換成正視圖會失去辨認界面的能力。",
+    "optionExplanations": [
+      "假設兩貼面相同，無法核對實際剖面。",
+      "正視外形無法代替隱蔽固定細部。",
+      "面漆不提供隱藏黏合資訊。",
+      "正確：補足另一個接觸平面及確認位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜White Book：飾面安裝（角條）",
+        "url": "https://www.british-gypsum.com/sites/mac3.british-gypsum.com/files/assets/MAM/assets/1/30AEF1EEFF9D40829BB2D74F0D69A282/doc/E1010312B73943BCA73D3E51EC48ACA9/British-Gypsum-WB-Finishes.pdf#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3666",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3666,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜段落收口與欲保留接縫",
+    "question": "題設裝修已核定牆與天花邊有一條需保留動作的伸縮縫。新的連續紙面石膏角條剛好跨越該縫。對這份送審詳圖，哪項應優先提出？",
+    "options": [
+      "重畫不跨鎖伸縮縫的收口",
+      "用較深斜切跨越整條縫",
+      "轉任施工方用硬膠填滿縫隙",
+      "同一片角條黏牢兩側避免位移"
+    ],
+    "answer": 0,
+    "solution": "既定界面被要求能在使用時保留相對位移。若新角條或硬填補料把縫兩側跨接，原來的活動可被限制，還可能把位移傳到脆性裝飾條上。設計審查應先要求確認可保留縫機能的端部做法，不自行假定五金或公差值。",
+    "explanation": "既定界面被要求能在使用時保留相對位移。若新角條或硬填補料把縫兩側跨接，原來的活動可被限制，還可能把位移傳到脆性裝飾條上。設計審查應先要求確認可保留縫機能的端部做法，不自行假定五金或公差值。",
+    "optionExplanations": [
+      "正確：端部應保留既定活動界面的作用。",
+      "斜切外形不能保留跨縫所需行程。",
+      "硬填膠不能代替需變形的界面。",
+      "兩側剛性黏合正是形成跨接。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜White Book：飾面安裝（角條）",
+        "url": "https://www.british-gypsum.com/sites/mac3.british-gypsum.com/files/assets/MAM/assets/1/30AEF1EEFF9D40829BB2D74F0D69A282/doc/E1010312B73943BCA73D3E51EC48ACA9/British-Gypsum-WB-Finishes.pdf#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3667",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3667,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜角度名義與現場實測",
+    "question": "四角室內的天花輪廓圖顯示直角，封樣處實際牆平面轉角量出 93°。套固定 45° 左右角已試切但接縫不密合。何者是較恰當的下一步？",
+    "options": [
+      "加大長度但不更動切線",
+      "將右件整支翻轉取代重新配角",
+      "依實測轉角與剖面試切",
+      "保留固定切角並以面漆填厚"
+    ],
+    "answer": 2,
+    "solution": "已知平面轉角不同於典型直角，固定兩個四十五度切角的幾何前提不再成立。應以實測角和產品靠牆、靠頂兩面的擺位作樣板試切，組合確認後再下料，而非直接用塗料填一個必然大於預期的幾何縫。",
+    "explanation": "已知平面轉角不同於典型直角，固定兩個四十五度切角的幾何前提不再成立。應以實測角和產品靠牆、靠頂兩面的擺位作樣板試切，組合確認後再下料，而非直接用塗料填一個必然大於預期的幾何縫。",
+    "optionExplanations": [
+      "延長材料不能消除角度不匹配。",
+      "翻轉可能使剖面及貼面同時顛倒。",
+      "正確：先反映實測平面與型條裝置姿態。",
+      "面漆不能修正兩刀方向的不合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜Gyproc Cornice 135 產品資料（2026-09-15）",
+        "url": "https://dam.pim-cps.saint-gobain.com/MAM/assets/1/D7B50A5DB75945F49C9BDFC6EF3A53B7/doc/F9E8BAF6877E4EA88173B36D71DF7FE3/British-Gypsum-PDS-Gyproc-Cornice-135.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3668",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3668,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜到貨長度與廢料記錄",
+    "question": "施工預定使用六支各 3 m 的石膏頂角條。已驗收完成 13.2 m，另有可再用料 2.7 m；全數六支投入該工作且無其他位置混用。只求不可再用的線長。",
+    "options": [
+      "4.8 m",
+      "5.4 m",
+      "2.1 m",
+      "2.7 m"
+    ],
+    "answer": 2,
+    "solution": "材料總投入為十八公尺。從原投入扣掉已合格完成的十三點二公尺和仍可回用的二點七公尺，差額二點一公尺是不可再用量。只扣完成量會把現場留存的可再用料也算成廢料，與題目定義不同。",
+    "explanation": "材料總投入為十八公尺。從原投入扣掉已合格完成的十三點二公尺和仍可回用的二點七公尺，差額二點一公尺是不可再用量。只扣完成量會把現場留存的可再用料也算成廢料，與題目定義不同。",
+    "optionExplanations": [
+      "把可回用與不可回用的料混為一談。",
+      "不屬於題設三類的出入料平衡。",
+      "正確：投入扣除完工量及可回用量。",
+      "這是仍可再次使用的盤點量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜Gyproc Cornice 135 產品資料（2026-09-15）",
+        "url": "https://dam.pim-cps.saint-gobain.com/MAM/assets/1/D7B50A5DB75945F49C9BDFC6EF3A53B7/doc/F9E8BAF6877E4EA88173B36D71DF7FE3/British-Gypsum-PDS-Gyproc-Cornice-135.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3669",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3669,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜裁切後試合次序",
+    "question": "石膏頂角條的轉角兩件已切好，施工方打算直接上膠，不核對左右內外角。題設用停留短的黏貼產品，哪個流程合理？",
+    "options": [
+      "先乾合，再上膠定位",
+      "先合膠，移動後再畫定位線",
+      "先把型材表面上漆再量角度",
+      "不經試合，依材料色澤調整"
+    ],
+    "answer": 0,
+    "solution": "先把兩個角件無膠對合，可在黏料有效時間開始前確認切角、長度與輪廓方向。如果發現是內外角或左右件互換，也能先退回重切，避免膠已上牆才損失位置控制。試合通過後才按核定導線安排黏貼。",
+    "explanation": "先把兩個角件無膠對合，可在黏料有效時間開始前確認切角、長度與輪廓方向。如果發現是內外角或左右件互換，也能先退回重切，避免膠已上牆才損失位置控制。試合通過後才按核定導線安排黏貼。",
+    "optionExplanations": [
+      "正確：可將幾何檢驗先於黏貼工作時間。",
+      "先上膠後才畫線不便核對幾何。",
+      "塗裝不代替內外角方向和長度查驗。",
+      "色澤無法判斷角縫對不對。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜Gyproc Cornice 135 產品資料（2026-09-15）",
+        "url": "https://dam.pim-cps.saint-gobain.com/MAM/assets/1/D7B50A5DB75945F49C9BDFC6EF3A53B7/doc/F9E8BAF6877E4EA88173B36D71DF7FE3/British-Gypsum-PDS-Gyproc-Cornice-135.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3670",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3670,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜結實與乾燥區別",
+    "question": "牆面塗層摸起來乾，但輕刷即有明顯粉化脫離。天花角條現場廠商說符合「乾燥」就能施工。依基層檢驗應如何辨別？",
+    "options": [
+      "用同色面漆即可視為合格",
+      "粉化可作為優良摩擦面",
+      "乾燥足以替代堅實度查驗",
+      "另查基底結實與潔淨"
+    ],
+    "answer": 3,
+    "solution": "乾燥描述水分，不表示承黏基層結實。基層若有粉層或鬆落物，膠接可能只黏著容易剝落的表層，並未把飾條穩定固定到背景。應將結實、清潔與乾燥分別確認，不能看到乾的外觀就跳過其他條件。",
+    "explanation": "乾燥描述水分，不表示承黏基層結實。基層若有粉層或鬆落物，膠接可能只黏著容易剝落的表層，並未把飾條穩定固定到背景。應將結實、清潔與乾燥分別確認，不能看到乾的外觀就跳過其他條件。",
+    "optionExplanations": [
+      "表面顏色不能證明固定品質。",
+      "粉化不是牢固的有效黏合介面。",
+      "含水狀態和表面穩定性是兩件事。",
+      "正確：兩項彼此獨立並須查驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜Gyproc Cornice 135 產品資料（2026-09-15）",
+        "url": "https://dam.pim-cps.saint-gobain.com/MAM/assets/1/D7B50A5DB75945F49C9BDFC6EF3A53B7/doc/F9E8BAF6877E4EA88173B36D71DF7FE3/British-Gypsum-PDS-Gyproc-Cornice-135.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3671",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3671,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜角條不同型號尺寸",
+    "question": "圖面備註「依廠牌頂角條標準線」，但同一品牌樣本同時有深剖面 135 與另規格的曲條，尺寸未核定。要避免放樣錯用，最重要優先補哪一項？",
+    "options": [
+      "確認一致白色就可替代型號",
+      "把兩份廠牌型錄的牆線取平均",
+      "以包裝上最大字號當作兩向距離",
+      "補型號和剖面定位尺寸"
+    ],
+    "answer": 3,
+    "solution": "廠牌能指定供應商，但不同產品截面形狀、靠牆與靠頂尺寸各不相同。圖面應連結到選定型號和兩個控制平面的數值，再依核定樣板放樣。這可以避免施工現場看到另一款同廠曲條，就把另一套導線不加分辨套到本案。",
+    "explanation": "廠牌能指定供應商，但不同產品截面形狀、靠牆與靠頂尺寸各不相同。圖面應連結到選定型號和兩個控制平面的數值，再依核定樣板放樣。這可以避免施工現場看到另一款同廠曲條，就把另一套導線不加分辨套到本案。",
+    "optionExplanations": [
+      "白色不能辨認輪廓與貼邊。",
+      "取平均會成為兩款都不適配的數值。",
+      "包裝編號不是施工雙向座標。",
+      "正確：型號與實際剖面共同限定放樣。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜Gyproc Cornice 135 產品資料（2026-09-15）",
+        "url": "https://dam.pim-cps.saint-gobain.com/MAM/assets/1/D7B50A5DB75945F49C9BDFC6EF3A53B7/doc/F9E8BAF6877E4EA88173B36D71DF7FE3/British-Gypsum-PDS-Gyproc-Cornice-135.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3672",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3672,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜局部缺角與塗裝責任",
+    "question": "一支石膏頂角條運到工區時端部受撞裂開。承包商想裝在可見的轉角後直接以面漆遮掩。進場檢驗哪項較妥？",
+    "options": [
+      "直接在破面上增加同色塗層",
+      "隔離並確認裁除或換料",
+      "把受損端當作已完成的切角",
+      "只要沒有髒色即可照裝"
+    ],
+    "answer": 1,
+    "solution": "進場檢驗須把材料本身完整性與塗裝外觀分開判斷。破裂端部可能影響貼合面或端角對縫，顏色一致不能恢復幾何。應先識別受損件，確認是否可以依核定方式更換或裁掉損段後再使用，避免帶入不可見的缺陷。",
+    "explanation": "進場檢驗須把材料本身完整性與塗裝外觀分開判斷。破裂端部可能影響貼合面或端角對縫，顏色一致不能恢復幾何。應先識別受損件，確認是否可以依核定方式更換或裁掉損段後再使用，避免帶入不可見的缺陷。",
+    "optionExplanations": [
+      "塗層只蓋外觀不能恢復輪廓。",
+      "正確：拆出問題材料並確認可接受處置。",
+      "撞裂沒有切角的控制面。",
+      "色澤未核對裂縫和接合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜Gyproc Cornice 135 產品資料（2026-09-15）",
+        "url": "https://dam.pim-cps.saint-gobain.com/MAM/assets/1/D7B50A5DB75945F49C9BDFC6EF3A53B7/doc/F9E8BAF6877E4EA88173B36D71DF7FE3/British-Gypsum-PDS-Gyproc-Cornice-135.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3673",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3673,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜兩階段外觀核驗",
+    "question": "牆頂角條已牢固定位但尚未上色，立面有一條可見的角縫錯階。驗收者在上底漆前應優先查哪件事？",
+    "options": [
+      "先修角縫輪廓錯階",
+      "只核對地面到天花的層高",
+      "先把牆面的色卡加深一級",
+      "待厚面漆蓋掉後就不用查"
+    ],
+    "answer": 0,
+    "solution": "底漆是後續表面處理，不會讓錯位的兩段輪廓重新同線。應先在塗封前檢查與修整斜接位置的線條和拼縫，才能避免完工遮不住的影線，也讓問題區分為幾何定位還是面漆品質。",
+    "explanation": "底漆是後續表面處理，不會讓錯位的兩段輪廓重新同線。應先在塗封前檢查與修整斜接位置的線條和拼縫，才能避免完工遮不住的影線，也讓問題區分為幾何定位還是面漆品質。",
+    "optionExplanations": [
+      "正確：把幾何問題留在可修的工序先檢查。",
+      "空間標高不能反映兩件型條的相對位移。",
+      "調色不能填平兩件的錯階。",
+      "厚面漆不會把物件對正。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜White Book：飾面安裝（角條）",
+        "url": "https://www.british-gypsum.com/sites/mac3.british-gypsum.com/files/assets/MAM/assets/1/30AEF1EEFF9D40829BB2D74F0D69A282/doc/E1010312B73943BCA73D3E51EC48ACA9/British-Gypsum-WB-Finishes.pdf#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3674",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3674,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜紙面廢料回收分類",
+    "question": "紙面石膏頂角條切料後有潔淨的石膏碎段，也有混在一起的油性廢物。就原廠回收說明，哪件事應先處理？",
+    "options": [
+      "分離石膏廢料後依規處理",
+      "將所有石膏碎段都視為金屬廢料",
+      "在工區用水溶解後排入地排",
+      "先將兩種廢物合袋供任一回收商"
+    ],
+    "answer": 0,
+    "solution": "原廠資料指出產品可以回收，並建議可能時將這類石膏材料和非石膏廢物分開，再按主管地方要求處理。此步驟能保留材料流的可辨識性，不表示每處收受條件一樣，也不應把其他混雜廢物送進同一分類。",
+    "explanation": "原廠資料指出產品可以回收，並建議可能時將這類石膏材料和非石膏廢物分開，再按主管地方要求處理。此步驟能保留材料流的可辨識性，不表示每處收受條件一樣，也不應把其他混雜廢物送進同一分類。",
+    "optionExplanations": [
+      "正確：先分流，再核對接受及處理規定。",
+      "石膏紙面材料不屬金屬。",
+      "排入水系統不符合產品回收分類。",
+      "混合油性廢棄物妨礙乾淨材料分類。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜Gyproc Cornice 135 產品資料（2026-09-15）",
+        "url": "https://dam.pim-cps.saint-gobain.com/MAM/assets/1/D7B50A5DB75945F49C9BDFC6EF3A53B7/doc/F9E8BAF6877E4EA88173B36D71DF7FE3/British-Gypsum-PDS-Gyproc-Cornice-135.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3675",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3675,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜表面塗料次序",
+    "question": "某白色石膏角條已完成固定，指定系統採 Gyproc Drywall Primer。工序表將「面漆完成」排在「底漆」之前。依系統文件，何者正確？",
+    "options": [
+      "不用查流程，白色型條即是面漆",
+      "只在資材包裝外先試刷漆",
+      "先上裝飾面漆，再塗指定底漆",
+      "先處理底漆，再施作裝飾面漆"
+    ],
+    "answer": 3,
+    "solution": "原廠牆頂角條的安裝說明區分固定工序與塗裝工序；安裝完成的表面使用指定底漆作前道處理，然後才是裝飾面漆。產品出廠白色只描述外觀，不等同完成整套已核定的塗裝規格。",
+    "explanation": "原廠牆頂角條的安裝說明區分固定工序與塗裝工序；安裝完成的表面使用指定底漆作前道處理，然後才是裝飾面漆。產品出廠白色只描述外觀，不等同完成整套已核定的塗裝規格。",
+    "optionExplanations": [
+      "出廠顏色不能替代工地指定面漆系統。",
+      "包裝上試刷無法完成型條本體塗層。",
+      "工序顛倒，失去底層處理目的。",
+      "正確：按指定系統底漆在面漆前。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜White Book：飾面安裝（角條）",
+        "url": "https://www.british-gypsum.com/sites/mac3.british-gypsum.com/files/assets/MAM/assets/1/30AEF1EEFF9D40829BB2D74F0D69A282/doc/E1010312B73943BCA73D3E51EC48ACA9/British-Gypsum-WB-Finishes.pdf#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3676",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3676,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜凝結與自然乾燥",
+    "question": "指定使用乾粉 Gyprock Cornice Cement 固定室內的石膏頂角條。工序表把它與單純靠水分散失變硬的膏材填成同類。依原廠資料應如何區分？",
+    "options": [
+      "此由塗裝後溫度完成固化",
+      "此由背面空隙承擔固定",
+      "此為靠表層蒸發的乾燥材",
+      "此為靠化學凝結的材料"
+    ],
+    "answer": 3,
+    "solution": "角條用膠分有不同成型機制，不能以表面看來是白色膏狀就視為相同。指定的乾粉角條膠調拌後經凝結反應成型，不是單靠水分從表面排走；施工期間仍需掌握可操作時間以及原廠後續處理時機。",
+    "explanation": "角條用膠分有不同成型機制，不能以表面看來是白色膏狀就視為相同。指定的乾粉角條膠調拌後經凝結反應成型，不是單靠水分從表面排走；施工期間仍需掌握可操作時間以及原廠後續處理時機。",
+    "optionExplanations": [
+      "塗裝不是原產品的凝結起始條件。",
+      "背面空隙屬構造狀態，不是凝結機理。",
+      "混淆凝結型和依蒸發成膜的類別。",
+      "正確：原廠定位為凝結型而非乾燥型。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CSR Gyprock｜Cornice Cement 產品用途與標稱工作時間",
+        "url": "https://www.gyprock.com.au/products/adhesives-and-sealants/adhesives/cornice-cement"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3677",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3677,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜工作時間不等於全面驗收",
+    "question": "某材料表列 Gyprock Cornice Cement 60，承包商把原廠的「工作時間 60 分鐘」直接標為「室內所有位置均可進行塗裝驗收的時間」。何者正確？",
+    "options": [
+      "只要材料在室內就可採同一數值",
+      "兩時數定義不同，應另外查後續條件",
+      "只按牆線長度換算後即可塗裝",
+      "兩者應同時取產品作用的上限"
+    ],
+    "answer": 1,
+    "solution": "工作時間描述拌料後尚可進行配置與整理的期間，並不是各種底材和環境下的飾面交付承諾。尤其膠貼和可塗裝分屬不同工序，應依系統施工及乾燥、查驗要求分開設定，不能把文件中一個數字延伸為所有環節的共用期限。",
+    "explanation": "工作時間描述拌料後尚可進行配置與整理的期間，並不是各種底材和環境下的飾面交付承諾。尤其膠貼和可塗裝分屬不同工序，應依系統施工及乾燥、查驗要求分開設定，不能把文件中一個數字延伸為所有環節的共用期限。",
+    "optionExplanations": [
+      "室內仍存在不同基底與環境。",
+      "正確：應分辨可施工時間和塗裝驗收。",
+      "牆線長度無法換算材料可塗裝與否。",
+      "兩項判定的時間依據和工序不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CSR Gyprock｜Cornice Cement 產品用途與標稱工作時間",
+        "url": "https://www.gyprock.com.au/products/adhesives-and-sealants/adhesives/cornice-cement"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3678",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3678,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜膠料選型與施工窗口",
+    "question": "題目只按原廠標稱工作時間選用 Gyprock Cornice Cement 45、60、90 三款。多片裝飾頂角條已安排單批作業，至少需 70 分鐘標稱可操作時間。哪一款符合？",
+    "options": [
+      "任選 45 或 60 分鐘型",
+      "90 分鐘型",
+      "60 分鐘型",
+      "45 分鐘型"
+    ],
+    "answer": 1,
+    "solution": "在已限定只能從三款擇一、按各款標稱工作時間比對的情況，最少七十分鐘排除了四十五和六十兩款，唯有九十符合設定的窗口。這是方案篩選，實際安排仍要留施工餘裕並注意原廠的條件與步驟。|",
+    "explanation": "在已限定只能從三款擇一、按各款標稱工作時間比對的情況，最少七十分鐘排除了四十五和六十兩款，唯有九十符合設定的窗口。這是方案篩選，實際安排仍要留施工餘裕並注意原廠的條件與步驟。|",
+    "optionExplanations": [
+      "兩者都達不到單批的最小窗口。",
+      "正確：九十是唯一不低於七十的選項。",
+      "六十同樣低於需求。",
+      "四十五低於七十。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CSR Gyprock｜Cornice Cement 產品用途與標稱工作時間",
+        "url": "https://www.gyprock.com.au/products/adhesives-and-sealants/adhesives/cornice-cement"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3679",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3679,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜用途與底材選擇",
+    "question": "某室內角條樣板的天花是纖維水泥板、牆面是石膏板。材料表稱 Gyprock Cornice Cement 僅可用於同為石膏板的兩面。單問這兩種基底是否在原廠用途說明內。",
+    "options": [
+      "只有纖維水泥板列於用途中",
+      "兩類均不在說明所列範圍",
+      "只有石膏板列於用途中",
+      "兩類都列在原廠用途說明"
+    ],
+    "answer": 3,
+    "solution": "原廠列出牆壁與天花交界固定角條時可適用的兩種類型，包含石膏板和纖維水泥板。題目限制只看是否列入材料用途，並未判定任何特定基底的狀態一定合格；個案還是要核對實際表面、安裝條件和完整系統指引。",
+    "explanation": "原廠列出牆壁與天花交界固定角條時可適用的兩種類型，包含石膏板和纖維水泥板。題目限制只看是否列入材料用途，並未判定任何特定基底的狀態一定合格；個案還是要核對實際表面、安裝條件和完整系統指引。",
+    "optionExplanations": [
+      "誤把原廠用途縮成只含水泥板。",
+      "與原廠的兩項列舉相反。",
+      "漏掉同樣列出的纖維水泥板。",
+      "正確：兩種類別都在該產品的用途內。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CSR Gyprock｜Cornice Cement 產品用途與標稱工作時間",
+        "url": "https://www.gyprock.com.au/products/adhesives-and-sealants/adhesives/cornice-cement"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3680",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3680,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜直旁接縫的填補材料",
+    "question": "工序文件已用 Gyprock Cornice Cement 固定角線，但另註記它不能用於角線段間接縫或斜接的修整。依原廠產品用途應如何改？",
+    "options": [
+      "保留註記，材料一律僅作背膠",
+      "可列為接縫與斜接的修整材料",
+      "應改列為外牆接縫防水封材",
+      "應改列為承重角件的結構灌漿料"
+    ],
+    "answer": 1,
+    "solution": "產品用途除了將角條固定在列示基底的牆頂交界，也包含角條接縫和斜接附近的表面修整。兩種工序雖使用同產品仍有不同操作並須按指引，不能因此將適用性擴大到防水系統或結構構件的設計。",
+    "explanation": "產品用途除了將角條固定在列示基底的牆頂交界，也包含角條接縫和斜接附近的表面修整。兩種工序雖使用同產品仍有不同操作並須按指引，不能因此將適用性擴大到防水系統或結構構件的設計。",
+    "optionExplanations": [
+      "只寫固定漏掉另一項用途。",
+      "正確：正確補回原廠列明的角接修整。",
+      "角線用膠不是外牆防水規格。",
+      "產品用途未包含承重灌漿。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CSR Gyprock｜Cornice Cement 產品用途與標稱工作時間",
+        "url": "https://www.gyprock.com.au/products/adhesives-and-sealants/adhesives/cornice-cement"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3681",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3681,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜供料包裝與庫存區分",
+    "question": "材料商列單可供 10 kg 與 20 kg 的 Gyprock Cornice Cement 90。採購單必須依原廠產品頁列示規格先作核對；且該頁不代表即時庫存。哪項應寫？",
+    "options": [
+      "九十型各規格都列 5 kg，另查在庫",
+      "九十型原列 20 kg，另查在庫",
+      "九十型原列 10 kg，另查在庫",
+      "確認在庫前不得填原廠包裝"
+    ],
+    "answer": 1,
+    "solution": "原廠資料將不同工作時間型號分開列出包裝，九十分鐘型列二十公斤，並未和四十五或六十分鐘型完全共用兩種包裝。規格列示與供應商實地存量是不同紀錄，可先更正清單再向供應端核實是否有現貨。",
+    "explanation": "原廠資料將不同工作時間型號分開列出包裝，九十分鐘型列二十公斤，並未和四十五或六十分鐘型完全共用兩種包裝。規格列示與供應商實地存量是不同紀錄，可先更正清單再向供應端核實是否有現貨。",
+    "optionExplanations": [
+      "頁面並未為九十型列五公斤。",
+      "正確：包裝與即時庫存要分開核對。",
+      "把其他型號的包裝混入九十型。",
+      "可先照原廠列示，不須先知道現貨。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CSR Gyprock｜Cornice Cement 產品用途與標稱工作時間",
+        "url": "https://www.gyprock.com.au/products/adhesives-and-sealants/adhesives/cornice-cement"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3682",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3682,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜入庫乾燥與日照",
+    "question": "室內待裝的 Cornice 135 尚備有原包裝，暫存區有屋頂不漏水，但下午陽光可直接照到角條。依該型號原廠文件，選哪一個區位？",
+    "options": [
+      "先拆箱再移到室外通風位置",
+      "改放常有潮氣但不見日照的室內",
+      "碼放在無直射日光的乾燥區",
+      "用日照確保乾燥而長時間曝曬"
+    ],
+    "answer": 2,
+    "solution": "原廠同時要求乾燥保存和避免日照，這兩項是並列條件，不是兩者擇一。即使屋頂不漏，仍要避免直接日照；反之避光處若常有濕氣亦不符合。實際進場指定位置應一併確認，再按現場需求安排搬運與安裝。",
+    "explanation": "原廠同時要求乾燥保存和避免日照，這兩項是並列條件，不是兩者擇一。即使屋頂不漏，仍要避免直接日照；反之避光處若常有濕氣亦不符合。實際進場指定位置應一併確認，再按現場需求安排搬運與安裝。",
+    "optionExplanations": [
+      "通風不能證明避光及乾燥都合格。",
+      "只避免光線而仍是潮濕區。",
+      "正確：乾燥且避日照，兩項同時符合。",
+      "乾燥不抵銷避免日照的要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜Gyproc Cornice 135 產品資料（2026-09-15）",
+        "url": "https://dam.pim-cps.saint-gobain.com/MAM/assets/1/D7B50A5DB75945F49C9BDFC6EF3A53B7/doc/F9E8BAF6877E4EA88173B36D71DF7FE3/British-Gypsum-PDS-Gyproc-Cornice-135.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3683",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3683,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏頂角線｜窗洞回折用途核對",
+    "question": "室內一個窗洞回折處形成表面方向的轉換。設計師想評估用 Gyproc Cornice 135 做裝飾，但有人稱產品資料只描述牆頂交角。依原廠文件怎麼解讀？",
+    "options": [
+      "可作回折處裝飾，仍須核對基底",
+      "窗洞一律禁止使用此型條",
+      "只可在同一平面任意補縫",
+      "需改成外窗框承載墊片"
+    ],
+    "answer": 0,
+    "solution": "產品說明除了常見的牆頂角，也提到內凹空間、洞口回折等表面方向改變的位置可作裝飾搭配。這只是選型用途，不等同完成任何個案固定或承載核對；仍應檢視回折處的實際剖面、接著背景與核定樣板。",
+    "explanation": "產品說明除了常見的牆頂角，也提到內凹空間、洞口回折等表面方向改變的位置可作裝飾搭配。這只是選型用途，不等同完成任何個案固定或承載核對；仍應檢視回折處的實際剖面、接著背景與核定樣板。",
+    "optionExplanations": [
+      "正確：用途符合，但不跳過個案基底檢核。",
+      "原廠將回折列為可考慮的裝飾場景。",
+      "原說明並未將它當通用補縫材料。",
+      "裝飾角條不能因此作承載墊片。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "British Gypsum｜Gyproc Cornice 135 產品資料（2026-09-15）",
+        "url": "https://dam.pim-cps.saint-gobain.com/MAM/assets/1/D7B50A5DB75945F49C9BDFC6EF3A53B7/doc/F9E8BAF6877E4EA88173B36D71DF7FE3/British-Gypsum-PDS-Gyproc-Cornice-135.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2856",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2856,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜乾流分支位置",
+    "question": "示意圖為同源再生式間接蒸發冷卻器。外氣先進乾通道，再在預冷後分出一股導入濕通道，濕通道的出風排到室外。哪一股是交付室內的產品氣流？",
+    "options": [
+      "作為補水預冷的冷卻水流",
+      "濕通道完成蒸發後的出口風",
+      "由乾側轉入濕側的工作氣流",
+      "分流後仍從乾側送入室內者"
+    ],
+    "answer": 3,
+    "solution": "題設在乾通道末端進行分配，其中被轉入濕通道的部分成為蒸發所需的工作氣流，之後對外排放。真正交付空調區的是繼續留在乾側的那部分，計算送風量時不能把兩支出口的空氣合併。",
+    "explanation": "題設在乾通道末端進行分配，其中被轉入濕通道的部分成為蒸發所需的工作氣流，之後對外排放。真正交付空調區的是繼續留在乾側的那部分，計算送風量時不能把兩支出口的空氣合併。",
+    "optionExplanations": [
+      "冷卻水不是可交付的送風。",
+      "濕側在題中指定向室外排放。",
+      "轉入濕側後是濕側工作風，不是產品風。",
+      "正確：這部分沿送風出口進入受控空間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Comino 等：再生式間接蒸發冷卻器試驗與模型",
+        "url": "https://www.mdpi.com/2673-4931/9/1/21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2857",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2857,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜同源分流交付量",
+    "question": "同源再生樣機的總入口乾空氣量為 2.4 kg/s。分流占入口量 25%，全作濕側工作風排出；無其他進風與漏風。能交付房間的乾空氣流率為何？",
+    "options": [
+      "3.0 kg/s",
+      "2.4 kg/s",
+      "1.8 kg/s",
+      "0.6 kg/s"
+    ],
+    "answer": 2,
+    "solution": "系統只有一個入口且明定以該入口量作為比例分母。入口的四分之一等於零點六公斤每秒，是不交付房間的工作風；總入口減去它得到一點八公斤每秒。計算守恆用乾空氣質量，不因濕側蒸發補水而增減。",
+    "explanation": "系統只有一個入口且明定以該入口量作為比例分母。入口的四分之一等於零點六公斤每秒，是不交付房間的工作風；總入口減去它得到一點八公斤每秒。計算守恆用乾空氣質量，不因濕側蒸發補水而增減。",
+    "optionExplanations": [
+      "把分出去的工作風再加回總入口。",
+      "未扣掉轉入濕道的工作風。",
+      "正確：入口乘以未分流的四分之三。",
+      "這是工作風流率，而非房間供風。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Comino 等：再生式間接蒸發冷卻器試驗與模型",
+        "url": "https://www.mdpi.com/2673-4931/9/1/21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2858",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2858,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜產品風比率換分母",
+    "question": "乾側的入口流率需要反算。已知工作風與產品風之比為 0.50，產品風為 1.6 kg 乾空氣/s，只有這兩個出口且乾空氣無洩漏。總入口為多少？",
+    "options": [
+      "2.4 kg/s",
+      "4.8 kg/s",
+      "2.0 kg/s",
+      "3.2 kg/s"
+    ],
+    "answer": 0,
+    "solution": "本題比例的分母是產品氣流而不是入口總流率，所以工作氣流是零點五乘一點六，得到零點八。乾空氣守恆要求入口為產品一點六加工作零點八，因此入口是二點四公斤每秒；不能把一半誤套在尚未知的總量上。",
+    "explanation": "本題比例的分母是產品氣流而不是入口總流率，所以工作氣流是零點五乘一點六，得到零點八。乾空氣守恆要求入口為產品一點六加工作零點八，因此入口是二點四公斤每秒；不能把一半誤套在尚未知的總量上。",
+    "optionExplanations": [
+      "正確：工作零點八加產品一點六等於二點四。",
+      "以三倍產品風推算而未使用定義的分流比。",
+      "不符合工作氣流為產品量一半的條件。",
+      "誤認一半的分母是入口，因而把產品量加倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Comino 等：再生式間接蒸發冷卻器試驗與模型",
+        "url": "https://www.mdpi.com/2673-4931/9/1/21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2859",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2859,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜產品風低於入口濕球",
+    "question": "一具再生式露點間接蒸發樣機在題設無凝結試驗中，外氣乾球 36°C、濕球 24°C、露點 17°C，產品風乾球為 22°C。測值最準確的描述為何？",
+    "options": [
+      "產品溫度介於進氣露點與濕球",
+      "產品溫度仍高於進氣濕球",
+      "產品溫度已低於進氣露點",
+      "產品溫度處於乾濕球上側"
+    ],
+    "answer": 0,
+    "solution": "產品風二十二度小於來風的二十四度濕球，但仍大於十七度露點。典型再生配置可讓部分預冷風成為濕側工作風，因而使外部入口濕球不是所有此類設備的產品風下限；題中未主張已達露點或有凝結。",
+    "explanation": "產品風二十二度小於來風的二十四度濕球，但仍大於十七度露點。典型再生配置可讓部分預冷風成為濕側工作風，因而使外部入口濕球不是所有此類設備的產品風下限；題中未主張已達露點或有凝結。",
+    "optionExplanations": [
+      "正確：數值次序為十七、二十二、二十四。",
+      "二十二低於入口濕球二十四。",
+      "二十二高於露點十七。",
+      "二十二低於入口乾球與濕球。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "International Journal of Low-Carbon Technologies：逆流露點間接蒸發冷卻器實驗",
+        "url": "https://academic.oup.com/ijlct/article/doi/10.1093/ijlct/ctaf122/8324835"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2860",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2860,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜兩種冷卻有效度",
+    "question": "題定有效度是實際乾球降幅除以入口乾球與指定基準之差。入口乾球 37°C、濕球 25°C、露點 17°C，產品乾球 22°C。以濕球、露點為基準所得有效度依序是多少？",
+    "options": [
+      "125%、75%",
+      "75%、125%",
+      "125%、60%",
+      "60%、75%"
+    ],
+    "answer": 0,
+    "solution": "實際乾球降幅為十五度。對濕球的可比基準差是十二度，得到百分之一百二十五；對露點基準差是二十度，得到百分之七十五。兩個值的分子相同、分母不同，不能互換或用來代指能效比。",
+    "explanation": "實際乾球降幅為十五度。對濕球的可比基準差是十二度，得到百分之一百二十五；對露點基準差是二十度，得到百分之七十五。兩個值的分子相同、分母不同，不能互換或用來代指能效比。",
+    "optionExplanations": [
+      "正確：十五除以十二及二十，恰是這兩個比值。",
+      "把濕球與露點的比值對調。",
+      "露點基準是二十度，十五除以二十不等於六成。",
+      "這兩個數字未依濕球基準的十二度計算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "International Journal of Low-Carbon Technologies：逆流露點間接蒸發冷卻器實驗",
+        "url": "https://academic.oup.com/ijlct/article/doi/10.1093/ijlct/ctaf122/8324835"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2861",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2861,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜露點接近差",
+    "question": "某再生式露點冷卻樣機在同一次實驗，入口乾球 34°C、濕球 23°C、露點 16°C，產品乾球 20°C。試驗定義接近差＝產品乾球減入口露點，求接近差。",
+    "options": [
+      "14°C",
+      "4°C",
+      "7°C",
+      "3°C"
+    ],
+    "answer": 1,
+    "solution": "接近差是出口實際溫度離參照露點還有多少，而不是入口到出口的降溫幅度。依題明定的兩個量相減，二十減十六等於四度。入口濕球用於另一種比較，不應拿來代替這項露點接近差的定義。",
+    "explanation": "接近差是出口實際溫度離參照露點還有多少，而不是入口到出口的降溫幅度。依題明定的兩個量相減，二十減十六等於四度。入口濕球用於另一種比較，不應拿來代替這項露點接近差的定義。",
+    "optionExplanations": [
+      "十四度是乾球實際降溫幅度。",
+      "正確：產品乾球二十比入口露點高四度。",
+      "七度是入口濕球與露點之差。",
+      "三度是濕球與產品乾球之差的幅值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Comino 等：再生式間接蒸發冷卻器試驗與模型",
+        "url": "https://www.mdpi.com/2673-4931/9/1/21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2862",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2862,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜溫降指標非能效比",
+    "question": "再生式冷卻樣機的濕球有效度（實際乾球降幅除以入口乾濕球差）達 1.12。未提供風機、水泵的電力或交付的冷卻量。下列何者可以判斷？",
+    "options": [
+      "產品乾球降幅超過入口乾濕球差",
+      "各月平均能效比等於一點一二",
+      "產品側日均除濕量可由此算出",
+      "風機電力比冷卻量大一成二"
+    ],
+    "answer": 0,
+    "solution": "濕球有效度的定義以溫差除以另一個溫差，無因次；值比一大表示出口跨過這項入口濕球參考。能效比則需把指定範圍的冷卻輸出除以設備耗能，光有一個溫差比不能推出用電、含濕量或全年表現。",
+    "explanation": "濕球有效度的定義以溫差除以另一個溫差，無因次；值比一大表示出口跨過這項入口濕球參考。能效比則需把指定範圍的冷卻輸出除以設備耗能，光有一個溫差比不能推出用電、含濕量或全年表現。",
+    "optionExplanations": [
+      "正確：大於一表示比入口乾濕球差降得更多。",
+      "有效度與能效比不是同一物理量。",
+      "無法用乾球溫差比求含濕量變化。",
+      "沒有量測電力，且兩指標不是同類。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "International Journal of Low-Carbon Technologies：逆流露點間接蒸發冷卻器實驗",
+        "url": "https://academic.oup.com/ijlct/article/doi/10.1093/ijlct/ctaf122/8324835"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2863",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2863,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜比較同入口的降溫與交付",
+    "question": "兩台同源樣機入口同為 36°C、總入口乾空氣各 2.0 kg/s。甲將 20% 分給工作風、產品乾球 25°C；乙分給 40%、產品乾球 23°C。取比熱 1.0 kJ/(kg·K)，以入口為基準，只比交付顯冷量。何者較高？",
+    "options": [
+      "甲 4.4 kW、乙 10.4 kW",
+      "甲 13.2 kW、乙 20.8 kW",
+      "甲 17.6 kW、乙 15.6 kW",
+      "甲 22.0 kW、乙 26.0 kW"
+    ],
+    "answer": 2,
+    "solution": "甲產品風流率一點六乘降溫十一，得到十七點六千瓦；乙產品風流率一點二乘降溫十三，得到十五點六千瓦。乙的出口雖比較冷，交付流量也比較少。此題比較交付顯冷總量，不能只看出口溫度或只用入口總流率。",
+    "explanation": "甲產品風流率一點六乘降溫十一，得到十七點六千瓦；乙產品風流率一點二乘降溫十三，得到十五點六千瓦。乙的出口雖比較冷，交付流量也比較少。此題比較交付顯冷總量，不能只看出口溫度或只用入口總流率。",
+    "optionExplanations": [
+      "這兩個值按排風分量計算，非產品風。",
+      "把兩台產品風量對調後，才會得到這組數。",
+      "正確：兩台都使用分流之後的交付風量乘實際降幅。",
+      "把不交付的濕側工作風也計入出力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Comino 等：再生式間接蒸發冷卻器試驗與模型",
+        "url": "https://www.mdpi.com/2673-4931/9/1/21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2864",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2864,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜低露點端點解讀",
+    "question": "再生式間接蒸發樣機在相同入口乾球 36°C 下做兩天測試；第一天入口露點 16°C，第二天 23°C。若兩天的題定露點有效度均為 0.80，入口露點較低之日，產品乾球約多少？",
+    "options": [
+      "16°C",
+      "20°C",
+      "26°C",
+      "23°C"
+    ],
+    "answer": 1,
+    "solution": "依題定模型，露點有效度等於實際降幅除以入口乾球與入口露點之差。較低露點的那天，乾球比露點高二十度，實際下降八成等於十六度；以三十六度減去十六，得二十度。冷卻不會因有效度小於一而直接抵達露點。",
+    "explanation": "依題定模型，露點有效度等於實際降幅除以入口乾球與入口露點之差。較低露點的那天，乾球比露點高二十度，實際下降八成等於十六度；以三十六度減去十六，得二十度。冷卻不會因有效度小於一而直接抵達露點。",
+    "optionExplanations": [
+      "直接把基準露點當成出風溫度，等同有效度一。",
+      "正確：三十六度按題定差值降十六度。",
+      "約二十六度接近用另一較高露點算出的溫度。",
+      "二十三度是另一水氣狀態的入口露點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "International Journal of Low-Carbon Technologies：逆流露點間接蒸發冷卻器實驗",
+        "url": "https://academic.oup.com/ijlct/article/doi/10.1093/ijlct/ctaf122/8324835"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2865",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2865,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜產品與工作風乾基守恆",
+    "question": "一具同源再生樣機入口 1.50 kg 乾空氣/s、含濕量 10 g/kg 乾空氣。產品 1.05 kg 乾空氣/s 且含濕量不變；濕側排出風含濕量 18 g/kg 乾空氣。假設穩態無漏風、無夾帶與液水貯存，水蒸發量多少？",
+    "options": [
+      "8.4 g/s",
+      "12.0 g/s",
+      "4.5 g/s",
+      "3.6 g/s"
+    ],
+    "answer": 3,
+    "solution": "乾側產品量扣掉後，濕側乾空氣流率為零點四五。這部分進濕側前含濕量仍同入口，濕側每公斤乾空氣增加八公克水蒸氣，因此淨蒸發是三點六公克每秒。不能用產品側或總入口風量去乘只有濕側發生的增量。",
+    "explanation": "乾側產品量扣掉後，濕側乾空氣流率為零點四五。這部分進濕側前含濕量仍同入口，濕側每公斤乾空氣增加八公克水蒸氣，因此淨蒸發是三點六公克每秒。不能用產品側或總入口風量去乘只有濕側發生的增量。",
+    "optionExplanations": [
+      "這組結果錯用產品風流率。",
+      "用總入口乘濕側增量會高估。",
+      "這是濕側本來攜帶的水蒸氣，非蒸發新增。",
+      "正確：濕側零點四五乘含濕量增加八。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Comino 等：再生式間接蒸發冷卻器試驗與模型",
+        "url": "https://www.mdpi.com/2673-4931/9/1/21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2866",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2866,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜產品相對濕度判讀",
+    "question": "同源再生樣機的產品側乾球由 34°C 降到 23°C，含濕量、總壓皆維持，且無凝結。產品側相對濕度會如何變化？",
+    "options": [
+      "上升，因飽和蒸氣壓下降",
+      "降為零，因工況無凝結",
+      "不變，因為含濕量不變",
+      "降低，因為風被冷卻"
+    ],
+    "answer": 0,
+    "solution": "總壓和含濕量都不變時，水蒸氣分壓維持不變。在純顯冷過程中，溫度降低會使該溫度的飽和蒸氣壓下降，相對濕度因而升高。用相對濕度上升單獨證明設備把水漏入產品流，將混淆水量與相對飽和程度。",
+    "explanation": "總壓和含濕量都不變時，水蒸氣分壓維持不變。在純顯冷過程中，溫度降低會使該溫度的飽和蒸氣壓下降，相對濕度因而升高。用相對濕度上升單獨證明設備把水漏入產品流，將混淆水量與相對飽和程度。",
+    "optionExplanations": [
+      "正確：分壓不變而分母減小。",
+      "沒有凝結仍可含有水蒸氣。",
+      "含濕量固定不等同飽和比固定。",
+      "降溫使飽和蒸氣壓降低，在此條件下相對濕度反升。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "International Journal of Low-Carbon Technologies：逆流露點間接蒸發冷卻器實驗",
+        "url": "https://academic.oup.com/ijlct/article/doi/10.1093/ijlct/ctaf122/8324835"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2867",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2867,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜分流試驗的一致口徑",
+    "question": "甲樣機的型錄定義分流率為「工作／總入口」，乙則寫「工作／產品」。兩者都列 40%。兩型皆為單入口無漏風。哪一個比較可成立？",
+    "options": [
+      "同為四成，工作風相對總入口相同",
+      "甲的入口占比四成，乙約兩成九",
+      "乙產品占比四成，甲產品占比六成",
+      "如甲輸入四成，乙的入口占比更高"
+    ],
+    "answer": 1,
+    "solution": "甲的分母確實是總入口，可直接讀作百分之四十。乙若產品為一，工作是零點四，總入口是一點四，工作占入口約等於零點四除一點四，為百分之二十八點六。報告必須換到同一分母，再比較分到濕側的份額。",
+    "explanation": "甲的分母確實是總入口，可直接讀作百分之四十。乙若產品為一，工作是零點四，總入口是一點四，工作占入口約等於零點四除一點四，為百分之二十八點六。報告必須換到同一分母，再比較分到濕側的份額。",
+    "optionExplanations": [
+      "列相同百分率，但分母不同。",
+      "正確：兩個直接或換算占比分別約四成與兩成九。",
+      "乙產品占比約七成一。",
+      "換到相同分母後，乙的工作占比反而小。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Comino 等：再生式間接蒸發冷卻器試驗與模型",
+        "url": "https://www.mdpi.com/2673-4931/9/1/21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2868",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2868,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜進氣接近飽和時的除法",
+    "question": "校核一份依入口乾球與露點差定義有效度的報告。某取樣時刻的入口乾球和露點同為 26°C，產品乾球也讀 26°C。在這個取樣點如何處理露點有效度？",
+    "options": [
+      "記為大於 100%，因是再生式",
+      "記為 100%，因溫度相同",
+      "記為 0%，因為沒有溫降",
+      "分母為零，此點不計有效度"
+    ],
+    "answer": 3,
+    "solution": "以入口乾球到入口露點的差為分母，在兩者相等時已沒有可比較的正基準差；題中溫降也恰等於零，因此是零除零、比值無定義。原始溫度仍應記錄，不能填任意比值；若近飽和時分母很小，也應檢視量測不確定度。",
+    "explanation": "以入口乾球到入口露點的差為分母，在兩者相等時已沒有可比較的正基準差；題中溫降也恰等於零，因此是零除零、比值無定義。原始溫度仍應記錄，不能填任意比值；若近飽和時分母很小，也應檢視量測不確定度。",
+    "optionExplanations": [
+      "再生設計不能解除數學上分母為零。",
+      "三個讀值相等並不使比值有定義。",
+      "沒有溫降不代表零分母可以除。",
+      "正確：此時保留原始狀態，比例本身不能算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "International Journal of Low-Carbon Technologies：逆流露點間接蒸發冷卻器實驗",
+        "url": "https://academic.oup.com/ijlct/article/doi/10.1093/ijlct/ctaf122/8324835"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2869",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2869,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜實驗對照與穩態",
+    "question": "某研究想單獨看同源再生冷卻器的分流效果，今天換了新比率，也同時換入口濕度與總風量。下一輪最合適的試驗是什麼？",
+    "options": [
+      "同時增加水量與總風量，再對照舊出風溫",
+      "把不同工況的瞬間最低出風拼成一張曲線",
+      "把入口濕度變量刪除，不必回到原設定",
+      "只改分流並待新工況穩定"
+    ],
+    "answer": 3,
+    "solution": "如果研究問題只想辨認分流條件，應控制其他主要變數，例如入口溫濕度及總量，調整分流後再等待穩定，並用一致的取樣程序。否則出口改變可能來自濕度差、流量差或尚未穩定，資料不足以分離其效果。",
+    "explanation": "如果研究問題只想辨認分流條件，應控制其他主要變數，例如入口溫濕度及總量，調整分流後再等待穩定，並用一致的取樣程序。否則出口改變可能來自濕度差、流量差或尚未穩定，資料不足以分離其效果。",
+    "optionExplanations": [
+      "再加兩個變量會讓影響彼此混淆。",
+      "瞬間最低值不是題設穩定性能口徑。",
+      "從表格刪掉數字不會消除實際工況差異。",
+      "正確：只改研究變量並以相同的穩態程序讀值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Comino 等：再生式間接蒸發冷卻器試驗與模型",
+        "url": "https://www.mdpi.com/2673-4931/9/1/21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2870",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2870,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜濕側水損非排水",
+    "question": "一項再生冷卻器穩態試驗的補水為 0.40 L/min，另量得排回下水道 0.10 L/min；題設無洩漏、水滴夾帶或存量變化。僅問蒸發水量速率。",
+    "options": [
+      "0.40 L/min",
+      "0.10 L/min",
+      "0.30 L/min",
+      "0.50 L/min"
+    ],
+    "answer": 2,
+    "solution": "在題設液水穩態下，補水的去向只有排水或進入空氣成為水蒸氣。把測得的排水量從補水扣掉，得到每分鐘零點三零公升液水當量的蒸發量。若報告評估實際水資源消耗，仍要列出補水及排水，不可用蒸發值取代整筆供水。",
+    "explanation": "在題設液水穩態下，補水的去向只有排水或進入空氣成為水蒸氣。把測得的排水量從補水扣掉，得到每分鐘零點三零公升液水當量的蒸發量。若報告評估實際水資源消耗，仍要列出補水及排水，不可用蒸發值取代整筆供水。",
+    "optionExplanations": [
+      "這是設備整筆補水，不全蒸發。",
+      "這筆是已量得的排出液水。",
+      "正確：補水零點四零扣零點一零。",
+      "補與排為相反方向，不應相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Comino 等：再生式間接蒸發冷卻器試驗與模型",
+        "url": "https://www.mdpi.com/2673-4931/9/1/21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2871",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2871,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜較乾氣候的參照跨度",
+    "question": "兩個候選入風狀態的乾球皆 35°C，甲露點 14°C，乙露點 24°C。在同一入口露點有效度定義下，哪個狀態的理論參照降溫跨度較大？",
+    "options": [
+      "一樣，乾球溫度相同即固定",
+      "甲，乾球與露點的差較大",
+      "乙，入口露點較接近乾球",
+      "無法比較，須先知道產品風量"
+    ],
+    "answer": 1,
+    "solution": "題目只問理論參考跨度，也就是入口乾球減該入口露點。甲的差為二十一度，乙的差為十一度，因此甲的露點基準跨度較大。這不是已知實際出風差或總冷量，後者還需對應設備在這兩種工況的實際運轉。",
+    "explanation": "題目只問理論參考跨度，也就是入口乾球減該入口露點。甲的差為二十一度，乙的差為十一度，因此甲的露點基準跨度較大。這不是已知實際出風差或總冷量，後者還需對應設備在這兩種工況的實際運轉。",
+    "optionExplanations": [
+      "乾球相同而露點不同，差值不相同。",
+      "正確：二十一度比十一度大。",
+      "露點越靠近同一乾球，跨度反而越小。",
+      "定義只使用兩個溫度，無需產品風量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "International Journal of Low-Carbon Technologies：逆流露點間接蒸發冷卻器實驗",
+        "url": "https://academic.oup.com/ijlct/article/doi/10.1093/ijlct/ctaf122/8324835"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2872",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2872,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜最小產品風量約束",
+    "question": "規劃某同源樣機時，入口乾空氣上限為 2.5 kg/s，房間實際最低產品風量為 1.8 kg/s，裝置無漏風。只考乾空氣分配，不需討論冷量，工作風占入口最大可設多少？",
+    "options": [
+      "72%",
+      "39%",
+      "18%",
+      "28%"
+    ],
+    "answer": 3,
+    "solution": "先滿足交付下限，在總入口上限二點五中保留至少一點八公斤每秒，最多可把零點七分流給工作出口。此數除以題定分母二點五為百分之二十八；若入口降低，可分流比例不能照用，還需重新依實際流量核對。",
+    "explanation": "先滿足交付下限，在總入口上限二點五中保留至少一點八公斤每秒，最多可把零點七分流給工作出口。此數除以題定分母二點五為百分之二十八；若入口降低，可分流比例不能照用，還需重新依實際流量核對。",
+    "optionExplanations": [
+      "這相當於產品風量下限占入口上限。",
+      "將工作風除以產品風，誤用分母。",
+      "對題設餘量與基準並未正確計算。",
+      "正確：零點七除以二點五，得到二成八。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Comino 等：再生式間接蒸發冷卻器試驗與模型",
+        "url": "https://www.mdpi.com/2673-4931/9/1/21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2873",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2873,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜乾側風機讀值界面",
+    "question": "同源再生樣機內，換熱器乾側出口 21.5°C，產品風經下游風機後升 0.6°C，入口乾球 35.0°C。若績效以風機後實際交付為基準，交付降溫是多少？",
+    "options": [
+      "22.1°C",
+      "14.1°C",
+      "12.9°C",
+      "13.5°C"
+    ],
+    "answer": 2,
+    "solution": "產品氣流在換熱器出口後增加了風機傳入的顯熱，送到交付點的乾球是二十二點一度。入口三十五度扣掉實際交付溫度，降幅十二點九度。應先確認讀值在風機前還是風機後，同一個系統的有效溫降才不會比較錯誤。",
+    "explanation": "產品氣流在換熱器出口後增加了風機傳入的顯熱，送到交付點的乾球是二十二點一度。入口三十五度扣掉實際交付溫度，降幅十二點九度。應先確認讀值在風機前還是風機後，同一個系統的有效溫降才不會比較錯誤。",
+    "optionExplanations": [
+      "這是風機後的溫度，非溫降。",
+      "風機加熱反而令降幅變小，不能加在降幅上。",
+      "正確：交付點為二十二點一度，與入口相差十二點九。",
+      "用的是換熱器出口，漏掉下游加熱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Comino 等：再生式間接蒸發冷卻器試驗與模型",
+        "url": "https://www.mdpi.com/2673-4931/9/1/21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2874",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2874,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜多條基準要揭露",
+    "question": "兩台不同再生式樣機的資料包都寫「有效度 90%」，但甲比入口濕球，乙比入口露點，且測試天候不完全相同。應如何比較？",
+    "options": [
+      "保留百分率即可，不用記各點空氣狀態",
+      "露點口徑數字必能換成相同濕球值",
+      "先統一參照及進出風狀態",
+      "兩者都九成，出風溫度必然相同"
+    ],
+    "answer": 2,
+    "solution": "比率的意義取決於所選溫差分母，並受到入口狀態影響。沒有入口乾球、濕球、露點及出口乾球，就不能判斷兩份數字是否可以轉成同一尺度。應先釐清參照與測試邊界，再按相同定義重算，而不是拿百分率直接排序。",
+    "explanation": "比率的意義取決於所選溫差分母，並受到入口狀態影響。沒有入口乾球、濕球、露點及出口乾球，就不能判斷兩份數字是否可以轉成同一尺度。應先釐清參照與測試邊界，再按相同定義重算，而不是拿百分率直接排序。",
+    "optionExplanations": [
+      "空氣狀態是理解比率不可缺少的背景。",
+      "缺少狀態點就不能做有根據的換算。",
+      "正確：把分母定義和量測進出風狀態先統一。",
+      "相同百分比不代表溫度差或出口相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "International Journal of Low-Carbon Technologies：逆流露點間接蒸發冷卻器實驗",
+        "url": "https://academic.oup.com/ijlct/article/doi/10.1093/ijlct/ctaf122/8324835"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2875",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2875,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生式露點間接蒸發｜性能曲線不能跨氣候直套",
+    "question": "實驗室曾以低濕外氣量到某再生式設備可低於原入口濕球，設計提案欲宣稱同型機在非常潮濕的另一城市每個月都能達到相同供冷。哪個審查結論較妥當？",
+    "options": [
+      "同一型號在不同濕度仍有相同出力",
+      "依當地溫濕度與性能重估",
+      "只用外氣最高乾球即可代表所有月份",
+      "只要實驗冷卻過濕球，全年便無條件適用"
+    ],
+    "answer": 1,
+    "solution": "試驗結果只對報告記錄的入口狀態、流量分配與試驗機邊界有直接證據。移到潮濕地點，入口露點和乾濕球間距可能改變，可用的蒸發冷卻空間及送風狀態不能照抄。須用當地氣象和對應的實機工況評估，再檢查冷量和濕度需求。",
+    "explanation": "試驗結果只對報告記錄的入口狀態、流量分配與試驗機邊界有直接證據。移到潮濕地點，入口露點和乾濕球間距可能改變，可用的蒸發冷卻空間及送風狀態不能照抄。須用當地氣象和對應的實機工況評估，再檢查冷量和濕度需求。",
+    "optionExplanations": [
+      "同型機不等於處於相同空氣條件。",
+      "正確：改用實際氣象和對應性能，才能核算。",
+      "最高乾球無法交代含濕狀態和季節分布。",
+      "一次超濕球冷卻不證明全年性能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "International Journal of Low-Carbon Technologies：逆流露點間接蒸發冷卻器實驗",
+        "url": "https://academic.oup.com/ijlct/article/doi/10.1093/ijlct/ctaf122/8324835"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3574",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3574,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "同一八百平方公尺地號內，稽徵機關認定三百二十平方公尺實際使用符合減免。只問第五條可採的使用面積比率。",
+    "options": [
+      "百分之五十",
+      "百分之四十",
+      "百分之六十",
+      "百分之百"
+    ],
+    "answer": 1,
+    "solution": "同一地號可依實際使用面積分開檢核；第五條容許只對合於標準的面積比率計算減免。題設以三百二十除八百得百分之四十。這個比例只分出合格部分，並未直接斷定該部分最後應適用多少減徵幅度。",
+    "explanation": "同一地號可依實際使用面積分開檢核；第五條容許只對合於標準的面積比率計算減免。題設以三百二十除八百得百分之四十。這個比例只分出合格部分，並未直接斷定該部分最後應適用多少減徵幅度。",
+    "optionExplanations": [
+      "法條無同地號一律折半。",
+      "正確：合格面積除全地號面積。",
+      "這是未符合面積的比例。",
+      "不能因部分符合使全地號同享。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第5條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3575",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3575,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "某筆基地用途符合規則的標準，但不屬第二十二條但書所列免自行申請，尚未申請。依第六條何者正確？",
+    "options": [
+      "僅登錄地號即告核定",
+      "與建照同時當然核定",
+      "用途符合即告完成程序",
+      "仍須依程序申請核定"
+    ],
+    "answer": 3,
+    "solution": "第六條原則把土地實際用途合格和程序核定並列；只有第二十二條但書規定的情形才免自行提出。題幹已排除例外，故符合用途不是當然取得核定，不會因政府已掌握地號或先前核有建照就視為已辦理。",
+    "explanation": "第六條原則把土地實際用途合格和程序核定並列；只有第二十二條但書規定的情形才免自行提出。題幹已排除例外，故符合用途不是當然取得核定，不會因政府已掌握地號或先前核有建照就視為已辦理。",
+    "optionExplanations": [
+      "地號登錄不是稽徵機關核定。",
+      "建照和土地稅減免是不同程序。",
+      "忽略仍應申請核定。",
+      "正確：同時要求用途和程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第6條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=6&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3576",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3576,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "公有土地上一部分為航空站直接用地，另一部分由附屬營業單位獨立使用。依第七條第一項第八款，後者可否與直接用地同算？",
+    "options": [
+      "依本款固定減徵百分之五十",
+      "只要屬同一地號即一併全免",
+      "依航空站用地身分一併全免",
+      "不納入該款免徵範圍"
+    ],
+    "answer": 3,
+    "solution": "第七條第八款列舉公有交通等設施直接用地及員工宿舍用地，同時排除附屬營業單位獨立使用的土地。考點是用地的實際直接用途，不是是否同一航空站名義；也不宜把排除解釋成同一款給予固定的部分減徵。",
+    "explanation": "第七條第八款列舉公有交通等設施直接用地及員工宿舍用地，同時排除附屬營業單位獨立使用的土地。考點是用地的實際直接用途，不是是否同一航空站名義；也不宜把排除解釋成同一款給予固定的部分減徵。",
+    "optionExplanations": [
+      "本款無對該部分五成減徵。",
+      "同地號也須依用途辨別。",
+      "忽略獨立使用的排除。",
+      "正確：屬條文明示排除的用地。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第7條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3577",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3577,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "政府承購土地，尚未完成產權登記；使用機關提出證明且用途合於第七條。只問準用免稅規定的承購基準日。",
+    "options": [
+      "訂約日",
+      "辦妥產權登記日",
+      "建築物完工日",
+      "價金繳清日"
+    ],
+    "answer": 0,
+    "solution": "第七條第二項按公有土地取得方式有不同基準：徵收依徵收確定，收購依訂約，撥用依撥用。題設屬收購、已有證明且符合用途，故無須等登記或付款才尋找條文的起點，建物施工進度也不改變承購基準。",
+    "explanation": "第七條第二項按公有土地取得方式有不同基準：徵收依徵收確定，收購依訂約，撥用依撥用。題設屬收購、已有證明且符合用途，故無須等登記或付款才尋找條文的起點，建物施工進度也不改變承購基準。",
+    "optionExplanations": [
+      "正確：收購型以訂約為基準。",
+      "本項專處理還未登記。",
+      "完工不是土地取得的基準。",
+      "付款不是本項列明日期。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第7條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3578",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3578,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "原供公立學校使用並已符合免徵的公有土地，變更登記為非公有後仍原校使用。第七條第三項如何規定？",
+    "options": [
+      "只可用作體育設施",
+      "得準用第一項",
+      "須原校改為新校始適用",
+      "非公有即一律停止"
+    ],
+    "answer": 1,
+    "solution": "第三項專處理原本符合第一項第五款的學校用地，變更登記成非公有但仍供原校使用時，以準用延續第一項標準。判斷要核對前一使用與後一使用是否為原校，不能只看所有權形式變更，就作一般新設私校土地的結論。",
+    "explanation": "第三項專處理原本符合第一項第五款的學校用地，變更登記成非公有但仍供原校使用時，以準用延續第一項標準。判斷要核對前一使用與後一使用是否為原校，不能只看所有權形式變更，就作一般新設私校土地的結論。",
+    "optionExplanations": [
+      "不限於原校體育用途。",
+      "正確：符合原校持續使用的準用條件。",
+      "原校不是新校，互換會改變要件。",
+      "與仍供原校的明文相反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第7條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3579",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3579,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "民間與主辦機關簽投資契約興建公立學校學生宿舍，營運期租予該校學生住宿，期滿移轉政府。依第七條此基地地價稅屬何程序？",
+    "options": [
+      "只在移轉政府之後才得討論免徵",
+      "雇主當然逕免於一切查核程序",
+      "只能比照私立學校所有權條件辦理",
+      "得由稽徵機關專案報請地方核准免徵"
+    ],
+    "answer": 3,
+    "solution": "第七條第四項對公立學校的民間投資宿舍設專案途徑，約定移轉政府且供該校學生使用時，興建及營運期間得由當地稽徵機關報請直轄市或縣市主管機關核准免徵。專案核准不是只要簽了投資契約就自動成立。",
+    "explanation": "第七條第四項對公立學校的民間投資宿舍設專案途徑，約定移轉政府且供該校學生使用時，興建及營運期間得由當地稽徵機關報請直轄市或縣市主管機關核准免徵。專案核准不是只要簽了投資契約就自動成立。",
+    "optionExplanations": [
+      "條文涵蓋移轉前的興建及營運。",
+      "須報請核准而非自動免。",
+      "題型有專項途徑，不以私校規範替代。",
+      "正確：主體與專案核准程序正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第7條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3580",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3580,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "經核准、對外絕對公開且非營利的私立體育場，土地為該設立事業所有，事業為財團法人。僅問該用地減徵幅度。",
+    "options": [
+      "百分之百",
+      "百分之三十",
+      "百分之五十",
+      "百分之七十"
+    ],
+    "answer": 3,
+    "solution": "第八條第一項第三款規定符合條件的私立公園及體育館場，一般減徵百分之五十，財團法人組織則減徵百分之七十。題目已設定合法公開非營利、地權等要件，因此要找組織特別幅度而非推定任何公益用地都全免。",
+    "explanation": "第八條第一項第三款規定符合條件的私立公園及體育館場，一般減徵百分之五十，財團法人組織則減徵百分之七十。題目已設定合法公開非營利、地權等要件，因此要找組織特別幅度而非推定任何公益用地都全免。",
+    "optionExplanations": [
+      "本款不當然全免。",
+      "那不是此款法定減徵率。",
+      "一般幅度不能覆蓋其法人優惠。",
+      "正確：財團法人適用特別減徵幅度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第8條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=8&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3581",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3581,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "農田水利事業經核准，其自有土地包括蓄水建造物及一般工作站房。第八條如何分辨此兩種用地？",
+    "options": [
+      "兩種皆為工作所需，全部全免",
+      "蓄水用地全免，站房用地減半",
+      "站房全免，蓄水用地減半",
+      "兩種皆為設施用地，一律減半"
+    ],
+    "answer": 1,
+    "solution": "第八條第一項第八款把實際引水、蓄水、洩水建造物用地與行政工作處所分開處理。蓄水設施用地全免，工作站房用地減徵五成；即使兩者都服務同一事業，不能依機構名稱給整體同一幅度。",
+    "explanation": "第八條第一項第八款把實際引水、蓄水、洩水建造物用地與行政工作處所分開處理。蓄水設施用地全免，工作站房用地減徵五成；即使兩者都服務同一事業，不能依機構名稱給整體同一幅度。",
+    "optionExplanations": [
+      "站房的幅度不是全免。",
+      "正確：合於兩種用途各自法定幅度。",
+      "顛倒兩種分類。",
+      "蓄水設施適用全免。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第8條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=8&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3582",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3582,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "某立案私立學校依規範提出其有收益土地的地價稅專案，且把土地收益全數直接用於該校事業。依第八條第二項何者正確？",
+    "options": [
+      "只要過半數收益供學校即可",
+      "收益全用於事業即當然免徵",
+      "任何有收益土地永遠不得減免",
+      "得專案報請減免"
+    ],
+    "answer": 3,
+    "solution": "第八條第二項允許指定種類的事業就有收益土地走專案，須全部收益直接用於所屬事業。題設是條文列及的私立學校且已符合收益流向要件，因此得報請減免；此規定並沒有直接給予法定確定幅度或自動核准。",
+    "explanation": "第八條第二項允許指定種類的事業就有收益土地走專案，須全部收益直接用於所屬事業。題設是條文列及的私立學校且已符合收益流向要件，因此得報請減免；此規定並沒有直接給予法定確定幅度或自動核准。",
+    "optionExplanations": [
+      "須全部，不是過半即可。",
+      "條文仍須專案報請。",
+      "有收益不一律排除條文。",
+      "正確：有專案程序而非自動成立。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第8條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=8&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3583",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3583,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "兩條私有通道均經查明無償供公眾通行，其中甲區是建照應留的法定空地、乙區不是。就第九條全免效果何者正確？",
+    "options": [
+      "甲乙兩區都須依本條減徵一半",
+      "甲乙都依本條全免",
+      "乙可依本條全免，甲被排除",
+      "甲全免，乙因非法定空地而不免"
+    ],
+    "answer": 2,
+    "solution": "第九條以是否無償開放、確有公共通行與使用期間作為道路用地全免前提，並排除建造房屋應保留的法定空地。題設兩區皆已查明開放，差異只在是否為法定空地；因此乙可適用，甲不因同樣開放而取消例外。",
+    "explanation": "第九條以是否無償開放、確有公共通行與使用期間作為道路用地全免前提，並排除建造房屋應保留的法定空地。題設兩區皆已查明開放，差異只在是否為法定空地；因此乙可適用，甲不因同樣開放而取消例外。",
+    "optionExplanations": [
+      "不是道路用地統一半免。",
+      "忽視甲區例外。",
+      "正確：符合法定空地例外的解讀。",
+      "將例外方向顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第9條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=9&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3584",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3584,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "某符合公共通行條件的騎樓用地，地上建築改良物三層，未減徵前歸屬該用地的地價稅為二萬四千元。依第十條減徵後保留多少？",
+    "options": [
+      "一萬八千元",
+      "一萬六千元",
+      "一萬二千元",
+      "六千元"
+    ],
+    "answer": 0,
+    "solution": "第十條在建築改良物三層時減徵四分之一，不是只繳四分之一。原額二萬四千元減掉四分之一即六千元，餘一萬八千元。這裡已把計算限在題設騎樓用地，不把樓上單元或全筆基地的稅基另行加入。",
+    "explanation": "第十條在建築改良物三層時減徵四分之一，不是只繳四分之一。原額二萬四千元減掉四分之一即六千元，餘一萬八千元。這裡已把計算限在題設騎樓用地，不把樓上單元或全筆基地的稅基另行加入。",
+    "optionExplanations": [
+      "正確：原額乘四分之三。",
+      "誤用三分之一減徵。",
+      "誤用二分之一減徵。",
+      "是減掉的金額，不是餘額。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第10條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=10&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3585",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3585,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "在判斷供公眾通行的騎樓走廊地時，有人主張只有房屋才叫建築改良物。按第十條第二項如何界定？",
+    "options": [
+      "附著於土地的建築物或工事",
+      "僅領使用執照的住宅單元",
+      "僅已登記門牌的獨立房屋",
+      "任何臨時搬入的家具物件"
+    ],
+    "answer": 0,
+    "solution": "第十條第二項給的是本規則內用語，重點在建築物或工事是否附著於土地，而非門牌、住宅用途或動產家具。是否地上有建築改良物會影響免徵或減徵分類，因此不能把名詞縮成只有一般人口語稱為房屋的個案。",
+    "explanation": "第十條第二項給的是本規則內用語，重點在建築物或工事是否附著於土地，而非門牌、住宅用途或動產家具。是否地上有建築改良物會影響免徵或減徵分類，因此不能把名詞縮成只有一般人口語稱為房屋的個案。",
+    "optionExplanations": [
+      "正確：與本條的法定定義相符。",
+      "條文不限住宅單元。",
+      "門牌登記並非唯一條件。",
+      "可搬動家具不當然附著於土地。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第10條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=10&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3586",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3586,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "公共設施保留地仍在保留期間。甲全無使用且與使用中土地隔離；乙雖無使用但並未隔離。依第十一條全免判斷何者正確？",
+    "options": [
+      "兩筆均因未使用而全免",
+      "僅乙因未隔離而全免",
+      "僅甲具備兩項條件",
+      "兩筆須先完成徵收才全免"
+    ],
+    "answer": 2,
+    "solution": "第十一條要求保留期間未作任何使用，並與使用中土地隔離。未使用和隔離是同時需要的兩個事實，甲具備而乙只具備一項。題目問的是保留期間的地價稅或田賦，並非被徵收後另一稅目的移轉處理。",
+    "explanation": "第十一條要求保留期間未作任何使用，並與使用中土地隔離。未使用和隔離是同時需要的兩個事實，甲具備而乙只具備一項。題目問的是保留期間的地價稅或田賦，並非被徵收後另一稅目的移轉處理。",
+    "optionExplanations": [
+      "忽略隔離為必要條件。",
+      "乙不符合隔離條件。",
+      "正確：甲有未使用及隔離兩事實。",
+      "條文正在規範未徵收的保留期間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第11條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=11&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3587",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3587,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "同一依法劃定的水源特定區內，有住宅區與商業區各一筆。依第十一條之二，兩者各適用何種減徵幅度？",
+    "options": [
+      "住宅五成、商業二成",
+      "住宅三成、商業五成",
+      "住宅二成、商業三成",
+      "住宅三成、商業二成"
+    ],
+    "answer": 3,
+    "solution": "本規則對依都市計畫程序劃成的水源特定區，依其內部的分區決定幅度。農業區和保護區五成，住宅區三成，商業區二成。辨別時要核對土地使用分區，不能只見同在同一水源特定區就不分住商一律適用。",
+    "explanation": "本規則對依都市計畫程序劃成的水源特定區，依其內部的分區決定幅度。農業區和保護區五成，住宅區三成，商業區二成。辨別時要核對土地使用分區，不能只見同在同一水源特定區就不分住商一律適用。",
+    "optionExplanations": [
+      "五成是農業區或保護區。",
+      "商業區不是農保區幅度。",
+      "顛倒住商兩類。",
+      "正確：兩筆各對應第二與第三款。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第11-2條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=11-2&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3588",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3588,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "古蹟保存區內土地仍可使用及建造，但都受到法令限制，並非完全禁建。僅依第十一條之三第一款幅度為何？",
+    "options": [
+      "減徵五成",
+      "減徵三成",
+      "一律全免",
+      "減徵二成"
+    ],
+    "answer": 1,
+    "solution": "第十一條之三把使用及建造受限制與禁建區分。題設不是禁建，故單看第一款的減徵三成，不問禁建例外中不能建築使用且無收益的組合。劃為古蹟保存區也不等同每筆土地均被依法指定為古蹟本體用地。",
+    "explanation": "第十一條之三把使用及建造受限制與禁建區分。題設不是禁建，故單看第一款的減徵三成，不問禁建例外中不能建築使用且無收益的組合。劃為古蹟保存區也不等同每筆土地均被依法指定為古蹟本體用地。",
+    "optionExplanations": [
+      "五成適用另項禁建基準。",
+      "正確：屬受限制、非禁建的幅度。",
+      "全免不是所有受限制地的待遇。",
+      "二成不是這個分項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第11-3條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=11-3&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3589",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3589,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "依法辦理重劃已完成。只問第十七條在完成後的地價稅或田賦待遇，哪項正確？",
+    "options": [
+      "僅在施工未完成前才減半",
+      "自公告重劃日起減半二年",
+      "自完成日起全免二年",
+      "自完成日起減半二年"
+    ],
+    "answer": 3,
+    "solution": "第十七條分重劃或區段徵收辦理期間與完成後。辦理期間若不能耕作或不能為原來使用且無收益，地價稅或田賦全免；完成後的規則則是從完成日起減半徵收二年。不能把前一階段全免效力無條件續用。",
+    "explanation": "第十七條分重劃或區段徵收辦理期間與完成後。辦理期間若不能耕作或不能為原來使用且無收益，地價稅或田賦全免；完成後的規則則是從完成日起減半徵收二年。不能把前一階段全免效力無條件續用。",
+    "optionExplanations": [
+      "減半是完成後的待遇。",
+      "公告起點不是完成階段起點。",
+      "完成後不是全免。",
+      "正確：完成日和二年減半都正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第17條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=17&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3590",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3590,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "兩人把分別共有土地分割，面積分配不相等，但主管機關確認各自取得的土地價值與其分割前應有部分的價值一樣。依第二十條第九款何者為是？",
+    "options": [
+      "分割是徵收故得減徵四成",
+      "須兩人成為等面積後始全免",
+      "判斷著重價值相等，可全免",
+      "面積未相等即不得全免"
+    ],
+    "answer": 2,
+    "solution": "第二十條第九款課題著重各共有人分割前應有部分價值與分割後取得價值是否相等。地段與使用條件可能使各區單位價值不同，因此面積不相等本身不是排除理由；題幹各人均價值相等，符合該款全免基準。",
+    "explanation": "第二十條第九款課題著重各共有人分割前應有部分價值與分割後取得價值是否相等。地段與使用條件可能使各區單位價值不同，因此面積不相等本身不是排除理由；題幹各人均價值相等，符合該款全免基準。",
+    "optionExplanations": [
+      "不是徵收或抵價地移轉。",
+      "法定並無等面積的要求。",
+      "正確：按分割前後各人價值判斷。",
+      "把價值條件錯當面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第20條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=20&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3591",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3591,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "某地方受理減免前，要先公告相關規定及申請程序。第二十一條規定一般在開徵多久前公告？",
+    "options": [
+      "三十日前",
+      "六十日前",
+      "十日前",
+      "四十日前"
+    ],
+    "answer": 1,
+    "solution": "第二十一條讓直轄市或縣市主管稽徵機關應在地價稅或田賦開徵六十日前公告相關規定與申請手續，讓可能申請者預先知悉。公告時點不同於納稅義務人申請的四十日前，也不從機關查核核定的日期逆算。",
+    "explanation": "第二十一條讓直轄市或縣市主管稽徵機關應在地價稅或田賦開徵六十日前公告相關規定與申請手續，讓可能申請者預先知悉。公告時點不同於納稅義務人申請的四十日前，也不從機關查核核定的日期逆算。",
+    "optionExplanations": [
+      "不是第三方使用異動申報期間。",
+      "正確：六十日是公告所用期間。",
+      "十日不是開徵公告時點。",
+      "四十日是另項申請時點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第21條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=21&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3592",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3592,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "一件私有土地減免案不屬免由權利人申請者。依第二十二條，一般申請人資格如何選擇？",
+    "options": [
+      "土地所有權人或典權人",
+      "建築物的所有承租人",
+      "工程設計人或監造人",
+      "所在地社區管理委員會"
+    ],
+    "answer": 0,
+    "solution": "第二十二條程序區分地權類型，公有地由管理機關，私有地一般由所有權人或典權人造冊並附證明向所在地主管稽徵機關申請。承租、設計與社區管理之事實，不會自行轉成私有地所列的申請權利人。",
+    "explanation": "第二十二條程序區分地權類型，公有地由管理機關，私有地一般由所有權人或典權人造冊並附證明向所在地主管稽徵機關申請。承租、設計與社區管理之事實，不會自行轉成私有地所列的申請權利人。",
+    "optionExplanations": [
+      "正確：私有地一般申請人如條文。",
+      "租用基地不等於持所有權或典權。",
+      "技術服務人員不是當然申請人。",
+      "管委會並非本條普遍指定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第22條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=22&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3593",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3593,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "某私有土地已由地政機關完成變更登記為「道」。對第二十二條程序的資料來源，哪項說法正確？",
+    "options": [
+      "一定由所有權人親送免稅申請",
+      "由承租人提供租約取代地籍登記",
+      "稽徵機關得依該地籍資料辦理",
+      "應由建築師轉交竣工平面圖"
+    ],
+    "answer": 2,
+    "solution": "第二十二條但書及第二款把經地目變更為道的土地列為免由所有權人或典權人自行提出的類型，依主管地政機關的登記資料辦理。這一條是說明資訊和申請如何銜接，不表示所有不符實質標準的案件也自動取得減免。",
+    "explanation": "第二十二條但書及第二款把經地目變更為道的土地列為免由所有權人或典權人自行提出的類型，依主管地政機關的登記資料辦理。這一條是說明資訊和申請如何銜接，不表示所有不符實質標準的案件也自動取得減免。",
+    "optionExplanations": [
+      "該類可不由權利人親自申請。",
+      "租約不能替代主管地政資料。",
+      "正確：地籍資料是規則要求的資料基礎。",
+      "竣工平面圖不是所述登記資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第22條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=22&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3594",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3594,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "某私有基地部分無償提供作公共巷道，適用第二十二條第五款通報案件。應由哪類單位列冊送稽徵機關？",
+    "options": [
+      "供水單位及所在地社區物管",
+      "建築執業公會或營造公會",
+      "工務建設主管機關或公所建設單位",
+      "土地登記代理人及使用者代表"
+    ],
+    "answer": 2,
+    "solution": "第二十二條第五款為私有土地無償供公共巷道使用設特定列冊程序。應由工務或建設主管機關，或鄉鎮市區公所的建設單位，把資料送主管稽徵機關。私人代表、專業團體或用戶沒有承接條文明確指派的列冊責任。",
+    "explanation": "第二十二條第五款為私有土地無償供公共巷道使用設特定列冊程序。應由工務或建設主管機關，或鄉鎮市區公所的建設單位，把資料送主管稽徵機關。私人代表、專業團體或用戶沒有承接條文明確指派的列冊責任。",
+    "optionExplanations": [
+      "供水或物管不能充當法定通報。",
+      "公會非本項負責列冊之單位。",
+      "正確：為該款列明的通報角色。",
+      "代理與使用人非列冊權責。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第22條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=22&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3595",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3595,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "合於減免的私有地，所有權人文件已足以證明地上建物之土地標示，且無其他免勘事由。第二十三條第一項第四款如何安排？",
+    "options": [
+      "稽徵機關得自行派員實地勘查",
+      "必須一律免辦實地勘查",
+      "應改由所有權人自己出勘查報告",
+      "應由所在地建管機關獨自作成核定"
+    ],
+    "answer": 0,
+    "solution": "第二十三條通常要求稽徵機關會同會辦機關現場查證。合於第四款且文件可資對應建物與土地標示時，得自行派員實勘，條文並沒有因此免除所有現場查證。要注意免辦實勘與自行派員實勘是兩種不同效果。",
+    "explanation": "第二十三條通常要求稽徵機關會同會辦機關現場查證。合於第四款且文件可資對應建物與土地標示時，得自行派員實勘，條文並沒有因此免除所有現場查證。要注意免辦實勘與自行派員實勘是兩種不同效果。",
+    "optionExplanations": [
+      "正確：正確區分自行派員與免勘。",
+      "該款未規定當然免勘。",
+      "當事人自行報告不能替代此程序。",
+      "承辦仍是稽徵機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第23條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=23&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3596",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3596,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "地價稅減免現場會勘中，地籍圖冊已核對無誤。依第二十三條，會勘人員還有哪項實質查核工作？",
+    "options": [
+      "代為完成地目變更登記",
+      "僅將申請人意見存檔",
+      "逐筆履勘土地使用情形",
+      "估算建築結構耐震等級"
+    ],
+    "answer": 2,
+    "solution": "第二十三條的會勘不只比對地籍，也要逐筆到場確認土地使用是否屬實，並查對申請與規定是否相合。帳冊記載完全正確，只代表權屬與坐落等書面資訊可對上，並不等於符合減免所需的現況用途。",
+    "explanation": "第二十三條的會勘不只比對地籍，也要逐筆到場確認土地使用是否屬實，並查對申請與規定是否相合。帳冊記載完全正確，只代表權屬與坐落等書面資訊可對上，並不等於符合減免所需的現況用途。",
+    "optionExplanations": [
+      "會勘不授權代辦地目變更。",
+      "存檔意見不能完成必要查核。",
+      "正確：明列逐筆核對實際使用。",
+      "耐震檢核不是本款內容。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第23條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=23&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3597",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3597,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "符合條件的地價稅減免申請在當年法定申請期限後才提出。只問第二十四條一般開始減免的期別。",
+    "options": [
+      "申請的當年或當期",
+      "申請的次年或次期",
+      "從逾期提出前一期起",
+      "固定自核定次月起"
+    ],
+    "answer": 1,
+    "solution": "第二十四條把按期與逾期的效果分開。符合第七至第十七條標準者，原則於每年或每期開徵四十日前提出；逾期提出，就算實體使用符合，也從申請的次年或次期開始，不能藉補件把本期變成按時申請。",
+    "explanation": "第二十四條把按期與逾期的效果分開。符合第七至第十七條標準者，原則於每年或每期開徵四十日前提出；逾期提出，就算實體使用符合，也從申請的次年或次期開始，不能藉補件把本期變成按時申請。",
+    "optionExplanations": [
+      "忽略題設已逾期。",
+      "正確：為逾期專設的期別。",
+      "沒有依本條回溯至前期。",
+      "條文依課徵年期而非固定次月。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第24條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=24&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3598",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3598,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "稽徵機關辦完查核會勘並核定，內部人員想先維持口頭告知。依第二十五條正確的通知方式及期限是何者？",
+    "options": [
+      "會勘前十日以書面先行通知",
+      "核定後十日內以書面通知",
+      "申請送達後十日內口頭通知",
+      "開徵前四十日一律口頭通知"
+    ],
+    "answer": 1,
+    "solution": "第二十五條把書面通知放在查核會勘核定完成後的十日內。程序起點不是收件、開徵或第一次派員到場，口頭告知亦非該條要求的方式。可以用核定日作為檔案流程中的觸發節點，再辦理書面通知。",
+    "explanation": "第二十五條把書面通知放在查核會勘核定完成後的十日內。程序起點不是收件、開徵或第一次派員到場，口頭告知亦非該條要求的方式。可以用核定日作為檔案流程中的觸發節點，再辦理書面通知。",
+    "optionExplanations": [
+      "會勘前尚未完成核定。",
+      "正確：期間與方式都符合。",
+      "起算點錯且僅口頭。",
+      "四十日是另項申請時間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第25條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=25&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3599",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3599,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "核准減免的案件原用途確已終止，土地管理人一般應在多久內、向何機關申報恢復徵稅？",
+    "options": [
+      "三十日內向主管稽徵機關申報",
+      "四十日內向目的事業主管機關申報",
+      "六十日內向地政事務所申報",
+      "十日內向地方政府建管機關申報"
+    ],
+    "answer": 0,
+    "solution": "第二十九條將原減免原因事實的變更或消滅，與土地權利人或管理人的通報責任連結。題幹是原因事實已經終止，應在三十日內向直轄市或縣市主管稽徵機關申報恢復徵稅，不等下一次年度巡查才告知。",
+    "explanation": "第二十九條將原減免原因事實的變更或消滅，與土地權利人或管理人的通報責任連結。題幹是原因事實已經終止，應在三十日內向直轄市或縣市主管稽徵機關申報恢復徵稅，不等下一次年度巡查才告知。",
+    "optionExplanations": [
+      "正確：期限與法定受理機關正確。",
+      "四十日並非恢復申報期限。",
+      "地政機關和土地稅申報機關不同。",
+      "本案不是建築使用執照申報。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第29條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=29&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3600",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3600,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "某減免案件仍在有效期間，聯合抽查認定土地實際用途已不符合原申請原因。依第三十一條，稽徵機關應如何處理？",
+    "options": [
+      "即辦撤銷或廢止減免",
+      "待原核准期限屆滿再處理",
+      "先改地籍名義而不碰減免",
+      "只作紀錄，無須辦減免處理"
+    ],
+    "answer": 0,
+    "solution": "第三十一條將已核准案件的普查或抽查結果連結到後續監督。土地未按原申請減免原因使用時，已屬明列事由，主管稽徵機關應即辦理撤銷或廢止減免；原先取得形式核准不會讓事後用途改變免於處理。",
+    "explanation": "第三十一條將已核准案件的普查或抽查結果連結到後續監督。土地未按原申請減免原因使用時，已屬明列事由，主管稽徵機關應即辦理撤銷或廢止減免；原先取得形式核准不會讓事後用途改變免於處理。",
+    "optionExplanations": [
+      "正確：未依原原因使用屬立即辦理事由。",
+      "不需等原核准期限到期。",
+      "地籍名義更改不是本款處理。",
+      "紀錄不取代撤銷或廢止。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第31條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=31&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3601",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3601,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地稅減免｜建築基地使用與土地稅程序",
+    "question": "年度普查已做完，財政部收到某已減免土地疑有用途異動的訊息。只問第三十五條的抽查權，哪項為是？",
+    "options": [
+      "財政部只能等次年度普查",
+      "只有地政機關才能再派員",
+      "財政部仍得隨時派員抽查",
+      "應待原申請人申請複查才可"
+    ],
+    "answer": 2,
+    "solution": "第三十五條另授權直轄市或縣市政府及財政部隨時派員抽查減免土地，與年度普查或抽查並行。既有年度查核已完成，並不是這項獨立抽查權的阻卻理由；也不以當事人先提複查申請作為法定前提。",
+    "explanation": "第三十五條另授權直轄市或縣市政府及財政部隨時派員抽查減免土地，與年度普查或抽查並行。既有年度查核已完成，並不是這項獨立抽查權的阻卻理由；也不以當事人先提複查申請作為法定前提。",
+    "optionExplanations": [
+      "以為只可依年度排程。",
+      "財政部也在列舉機關。",
+      "正確：為獨立的隨時抽查權。",
+      "沒有等待當事人申請的規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "土地稅減免規則（G0340098）；民國 99/05/07 修正發布；民國 99/05/09 生效；行政院院臺財字第0990019583號；第36條及中央法規標準法第13條，99年該次僅修§7、9、22",
+    "explanationSources": [
+      {
+        "title": "土地稅減免規則第35條（99/05/07現行版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=35&pcode=G0340098"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3059",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3059,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "兩個木構教具的梁柱交會都用燕尾榫畫出。甲圖稱完全鉸接；乙圖給出有限的彎矩與相對轉角關係。若試驗確實量到小轉角下接頭傳遞彎矩，哪張圖更接近這筆證據？",
+    "options": [
+      "乙圖的半剛性模型",
+      "兩者必定相等，不必查邊界",
+      "甲圖的理想鉸模型",
+      "應先將梁與柱畫成同一個無轉動物體"
+    ],
+    "answer": 0,
+    "solution": "理想鉸允許相對轉動而不傳彎矩；完全固定則不允許相對轉角。題中已看見相對轉動與彎矩同時存在，因此採用允許有限轉角並可傳力矩的接頭模型，比不傳矩的理想鉸更接近。這不表示所有榫卯都具有同一剛度。",
+    "explanation": "理想鉸允許相對轉動而不傳彎矩；完全固定則不允許相對轉角。題中已看見相對轉動與彎矩同時存在，因此採用允許有限轉角並可傳力矩的接頭模型，比不傳矩的理想鉸更接近。這不表示所有榫卯都具有同一剛度。",
+    "optionExplanations": [
+      "正確：有限旋轉剛度與這筆觀測相符。",
+      "兩個模型的轉矩假設不同。",
+      "理想鉸不提供題意所量得的彎矩。",
+      "完全固定相對角度與題設不符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Li 等（2024）：傳統木構燕尾榫梁柱接頭旋轉行為原始分析",
+        "url": "https://link.springer.com/article/10.1186/s10086-024-02162-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3060",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3060,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "木構梁柱紙上模型中，梁端截面向同一正向轉 +0.012 rad，而柱上相鄰量線轉 +0.004 rad。若榫頭相對柱的轉角定義為梁角減柱角，值是多少？",
+    "options": [
+      "−0.008 rad",
+      "+0.016 rad",
+      "+0.012 rad",
+      "+0.008 rad"
+    ],
+    "answer": 3,
+    "solution": "兩個轉角都以同一初始位置和同一正方向記錄。要取得接頭內部相對轉動，應扣除柱本身的共同轉動，而不是直接抄梁相對固定基準的量。將梁端正零點零一二減柱端正零點零零四，結果保留正號。",
+    "explanation": "兩個轉角都以同一初始位置和同一正方向記錄。要取得接頭內部相對轉動，應扣除柱本身的共同轉動，而不是直接抄梁相對固定基準的量。將梁端正零點零一二減柱端正零點零零四，結果保留正號。",
+    "optionExplanations": [
+      "反寫成柱相對梁。",
+      "將同向轉動相加。",
+      "沒有扣掉柱端運動。",
+      "正確：梁角扣柱角。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心：傳統木構造榫卯接頭足尺試驗",
+        "url": "https://www.ncree.niar.org.tw/assets/file/94E4.pdf"
+      },
+      {
+        "title": "Moment-rotation relationship of mortise-through-tenon connections in historic timber structures，原始研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061819327370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3061",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3061,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "課堂把某燕尾榫的接觸力理想為相隔 80 mm、大小同為 1.5 kN 的平行反向力。只求這兩個接觸力的力偶。",
+    "options": [
+      "0.240 kN·m",
+      "120 kN·m",
+      "0.060 kN·m",
+      "0.120 kN·m"
+    ],
+    "answer": 3,
+    "solution": "兩個相反且同量的力合成平移作用為零，但由於作用線分開，對接頭仍有轉動效果。用一個力乘兩線的完整間距即可求這個力偶；以公尺表示時，八十毫米等於零點零八公尺，不再把兩股力加倍。",
+    "explanation": "兩個相反且同量的力合成平移作用為零，但由於作用線分開，對接頭仍有轉動效果。用一個力乘兩線的完整間距即可求這個力偶；以公尺表示時，八十毫米等於零點零八公尺，不再把兩股力加倍。",
+    "optionExplanations": [
+      "將力量重複乘二。",
+      "未把毫米轉成公尺。",
+      "只取兩線間距的一半。",
+      "正確：一點五千牛乘零點零八公尺。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Li 等（2024）：傳統木構燕尾榫梁柱接頭旋轉行為原始分析",
+        "url": "https://link.springer.com/article/10.1186/s10086-024-02162-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3062",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3062,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "在相同的虛構木構試驗，梁端總轉角包含梁在兩錶之間的彎曲，也包含榫頭相對柱的轉角。若儀器只量到總轉角，欲辨認接頭本身的轉動，應補哪類資料？",
+    "options": [
+      "只量柱底相對地面的高度",
+      "只改試驗的力矩單位",
+      "只抄梁端總轉角的最大值",
+      "補接頭兩側的局部轉角"
+    ],
+    "answer": 3,
+    "solution": "距接頭較遠的標距可能同時包含構件彎曲和榫卯相對運動。若只量一項總量，就不能知道兩種來源各占多少，應改用接頭兩側的相鄰觀測線，或取得可核對的構件變形資料並做扣除。換單位不能提供缺少的局部資訊。",
+    "explanation": "距接頭較遠的標距可能同時包含構件彎曲和榫卯相對運動。若只量一項總量，就不能知道兩種來源各占多少，應改用接頭兩側的相鄰觀測線，或取得可核對的構件變形資料並做扣除。換單位不能提供缺少的局部資訊。",
+    "optionExplanations": [
+      "柱底高度不是兩側局部轉動。",
+      "轉換單位不會分離來源。",
+      "極值仍然混合兩種轉角。",
+      "正確：直接取得或分離出接頭兩側相對量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心：傳統木構造榫卯接頭足尺試驗",
+        "url": "https://www.ncree.niar.org.tw/assets/file/94E4.pdf"
+      },
+      {
+        "title": "Moment-rotation relationship of mortise-through-tenon connections in historic timber structures，原始研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061819327370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3063",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3063,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "兩個榫卯模型的力矩與轉角曲線，從同一個零點起算。到 0.010 rad 時，甲讀 0.40 kN·m、乙讀 0.25 kN·m。只比較這一位置對原點的割線轉動剛度之差。",
+    "options": [
+      "0.15 kN·m/rad",
+      "15 kN·m/rad",
+      "25 kN·m/rad",
+      "40 kN·m/rad"
+    ],
+    "answer": 1,
+    "solution": "兩個割線剛度都由各自的力矩除以共同轉角，分別為四十與二十五千牛公尺每弧度。題目問兩者的差，而不是力矩本身差多少。此比較僅對指定割線有效，並沒有在曲線各點都指定固定剛度。",
+    "explanation": "兩個割線剛度都由各自的力矩除以共同轉角，分別為四十與二十五千牛公尺每弧度。題目問兩者的差，而不是力矩本身差多少。此比較僅對指定割線有效，並沒有在曲線各點都指定固定剛度。",
+    "optionExplanations": [
+      "零點一五只是力矩差。",
+      "正確：兩個割線剛度相減。",
+      "這是乙本身的割線剛度。",
+      "這是甲本身的割線剛度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Li 等（2024）：傳統木構燕尾榫梁柱接頭旋轉行為原始分析",
+        "url": "https://link.springer.com/article/10.1186/s10086-024-02162-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3064",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3064,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "教具的燕尾榫兩個接觸面都有各自的影像標記。已知一處量得法向壓縮，另一處只量到沿木紋的相對滑動。能否把兩者寫成同一個「壓入深度」？",
+    "options": [
+      "不能，因為任何接觸點都不存在相對運動",
+      "不可，兩個方向與接面不同",
+      "能，只要壓入值比滑移大",
+      "能，只要長度全以毫米表示"
+    ],
+    "answer": 1,
+    "solution": "壓入和滑動是兩種不同的接面運動。前者沿所定義接面的法向，後者是沿面運動在指定軸的分量。即使數字具相同單位，也不能將不同接面和方向直接合成壓入深度。應保留各自觀測位置與坐標，使資料能正確解讀。",
+    "explanation": "壓入和滑動是兩種不同的接面運動。前者沿所定義接面的法向，後者是沿面運動在指定軸的分量。即使數字具相同單位，也不能將不同接面和方向直接合成壓入深度。應保留各自觀測位置與坐標，使資料能正確解讀。",
+    "optionExplanations": [
+      "接面可能存在題示的不同運動。",
+      "正確：分開接面、方向及物理量。",
+      "數值大小不能定義量測方向。",
+      "單位一致不代表運動種類一致。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Li 等（2024）：傳統木構燕尾榫梁柱接頭旋轉行為原始分析",
+        "url": "https://link.springer.com/article/10.1186/s10086-024-02162-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3065",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3065,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "看到榫卯試驗的彎矩與轉角圖，報告沒有說向哪一側轉為正。若要比兩份圖上同一接頭的有號讀數，首先需要什麼？",
+    "options": [
+      "只驗證兩張圖的標題都是木構",
+      "將所有負數改成正數",
+      "對齊兩份資料的部位與正轉向",
+      "比較紙上色線粗細"
+    ],
+    "answer": 2,
+    "solution": "有號轉角一定依所選擇的觀察方向和正轉向。從梁一側看或從柱另一面看，對同一物理運動可能得相反的數字。比較實驗前先確認接頭、觀測軸及正向，才能判斷符號不同是否有物理差別，而不是把所有負數刪掉。",
+    "explanation": "有號轉角一定依所選擇的觀察方向和正轉向。從梁一側看或從柱另一面看，對同一物理運動可能得相反的數字。比較實驗前先確認接頭、觀測軸及正向，才能判斷符號不同是否有物理差別，而不是把所有負數刪掉。",
+    "optionExplanations": [
+      "材料種類不定義相機或轉動方向。",
+      "會喪失反向資料。",
+      "正確：有號量需要共同的座標及物理對象。",
+      "圖形樣式不定義物理正向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心：傳統木構造榫卯接頭足尺試驗",
+        "url": "https://www.ncree.niar.org.tw/assets/file/94E4.pdf"
+      },
+      {
+        "title": "Moment-rotation relationship of mortise-through-tenon connections in historic timber structures，原始研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061819327370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3066",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3066,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "木構榫卯課堂轉動試片有兩道量線，兩線在接頭兩側。載入前讀角之差為 +0.002 rad，載入後讀角之差 +0.011 rad。要求這段歷程中相對角的新增量。",
+    "options": [
+      "+0.013 rad",
+      "−0.009 rad",
+      "+0.009 rad",
+      "+0.011 rad"
+    ],
+    "answer": 2,
+    "solution": "前、後得到的角度差都已是同一接頭的相對狀態，尚須彼此比較才得到這段歷程的新增量。題目起始就有正零點零零二，不能當成零直接沿用後值。方向和次序均符合後值扣前值，留下正零點零零九弧度。",
+    "explanation": "前、後得到的角度差都已是同一接頭的相對狀態，尚須彼此比較才得到這段歷程的新增量。題目起始就有正零點零零二，不能當成零直接沿用後值。方向和次序均符合後值扣前值，留下正零點零零九弧度。",
+    "optionExplanations": [
+      "把基線偏差加到了後值。",
+      "先後關係倒置。",
+      "正確：後狀態相對前狀態的差值。",
+      "沒有扣除初始讀值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心：傳統木構造榫卯接頭足尺試驗",
+        "url": "https://www.ncree.niar.org.tw/assets/file/94E4.pdf"
+      },
+      {
+        "title": "Moment-rotation relationship of mortise-through-tenon connections in historic timber structures，原始研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061819327370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3067",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3067,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "假想榫卯的彎矩自零隨相對轉角線性升到 0.60 kN·m，末端角為 0.020 rad。只求該段外加轉動作功。",
+    "options": [
+      "30 J",
+      "12 J",
+      "0.006 J",
+      "6 J"
+    ],
+    "answer": 3,
+    "solution": "旋轉作功等於彎矩對相對轉角積分。此題曲線從原點線性上升，圖下面積是三角形，故為末端矩乘角度再除二。零點零零六千焦耳等於六焦耳，不能把這個能量數字和力矩斜率相互替換。",
+    "explanation": "旋轉作功等於彎矩對相對轉角積分。此題曲線從原點線性上升，圖下面積是三角形，故為末端矩乘角度再除二。零點零零六千焦耳等於六焦耳，不能把這個能量數字和力矩斜率相互替換。",
+    "optionExplanations": [
+      "是剛度數值而非作功。",
+      "忽略力矩從零上升而按長方形積分。",
+      "仍是千焦耳的數值，未完成換算。",
+      "正確：零點六乘零點零二除二，再換成焦耳。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Li 等（2024）：傳統木構燕尾榫梁柱接頭旋轉行為原始分析",
+        "url": "https://link.springer.com/article/10.1186/s10086-024-02162-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3068",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3068,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜反向載入的符號",
+    "question": "榫卯教具的梁端角向下定義為負。取自原點到反向單調載入點的割線；該點尚在題設的同號傳矩段，彎矩 −0.18 kN·m、相對角 −0.015 rad。此割線勁度是多少？",
+    "options": [
+      "−12 kN·m/rad",
+      "0.195 kN·m/rad",
+      "12 kN·m/rad",
+      "0.083 kN·m/rad"
+    ],
+    "answer": 2,
+    "solution": "本題從原點計算反向載入分支的角勁度，斜率以彎矩改變除相對角改變。力矩和角度同為負，商為正；數值零點一八除以零點零一五得到十二。這個割線值只代表題定範圍，不等於峰值或整段卸載斜率。",
+    "explanation": "本題從原點計算反向載入分支的角勁度，斜率以彎矩改變除相對角改變。力矩和角度同為負，商為正；數值零點一八除以零點零一五得到十二。這個割線值只代表題定範圍，不等於峰值或整段卸載斜率。",
+    "optionExplanations": [
+      "把反向符號只算在其中一項。",
+      "把不同物理量的幅值直接相加。",
+      "正確：負彎矩除負轉角，斜率為正十二。",
+      "近似為倒數的幅值，並非勁度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心：傳統木構造榫卯接頭足尺試驗",
+        "url": "https://www.ncree.niar.org.tw/assets/file/94E4.pdf"
+      },
+      {
+        "title": "Moment-rotation relationship of mortise-through-tenon connections in historic timber structures，原始研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061819327370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3069",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3069,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "某理想梁的端部榫卯與梁本體沿同一彎矩路徑，一同使遠端標線轉動。同一時刻榫本身轉 +0.006 rad，梁彎曲另貢獻 +0.004 rad。哪一個量是榫卯占兩項合計的轉角比例？",
+    "options": [
+      "40%",
+      "60%",
+      "150%",
+      "100%"
+    ],
+    "answer": 1,
+    "solution": "題目已將兩項貢獻定在同一方向，遠端總轉角可把它們相加。要算榫端比例，分子為榫卯轉角，分母取兩者合計零點零一弧度。這個比值只對指定的兩項與同一時刻成立，不可拿其他參考點的轉角相除。",
+    "explanation": "題目已將兩項貢獻定在同一方向，遠端總轉角可把它們相加。要算榫端比例，分子為榫卯轉角，分母取兩者合計零點零一弧度。這個比值只對指定的兩項與同一時刻成立，不可拿其他參考點的轉角相除。",
+    "optionExplanations": [
+      "是梁本體的占比。",
+      "正確：零點零零六除以零點零一。",
+      "誤將梁的轉角單獨當分母。",
+      "總轉角不是全部來自榫卯。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心：傳統木構造榫卯接頭足尺試驗",
+        "url": "https://www.ncree.niar.org.tw/assets/file/94E4.pdf"
+      },
+      {
+        "title": "Moment-rotation relationship of mortise-through-tenon connections in historic timber structures，原始研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061819327370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3070",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3070,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "在可獨立控制的木榫教學模型，榫端彎矩 0.30 kN·m 時相對轉角 0.010 rad；彎矩增加到 0.50 kN·m 時相對轉角 0.030 rad。哪項為該區間的平均角柔度？",
+    "options": [
+      "0.02 rad/(kN·m)",
+      "0.06 rad/(kN·m)",
+      "10.0 rad/(kN·m)",
+      "0.10 rad/(kN·m)"
+    ],
+    "answer": 3,
+    "solution": "平均角柔度是轉角的增加量除以力矩的增加量。先從後值扣掉各自起點值，取得零點零二弧度及零點二零千牛公尺，再作除法。若求的是力矩對轉角的平均斜率，則是倒數剛度，量綱也應同時更換。",
+    "explanation": "平均角柔度是轉角的增加量除以力矩的增加量。先從後值扣掉各自起點值，取得零點零二弧度及零點二零千牛公尺，再作除法。若求的是力矩對轉角的平均斜率，則是倒數剛度，量綱也應同時更換。",
+    "optionExplanations": [
+      "只取轉角增加量而未除力矩。",
+      "使用後點相對原點，不是給定區間。",
+      "十是這組區間的倒數剛度。",
+      "正確：以零點零二除零點二。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Li 等（2024）：傳統木構燕尾榫梁柱接頭旋轉行為原始分析",
+        "url": "https://link.springer.com/article/10.1186/s10086-024-02162-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3071",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3071,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "梁柱燕尾榫示意中，試片甲在中段榫部附近的木紋和標定接觸法線平行；試片乙的木紋與同一法線垂直。報告該如何註記受力方向？",
+    "options": [
+      "甲沿紋承壓；乙橫紋承壓",
+      "兩者只要都是承壓便同為順紋",
+      "甲乙的壓力方向均垂直各自木紋",
+      "方向由圖紙是否橫式決定"
+    ],
+    "answer": 0,
+    "solution": "順紋或橫紋取決於局部作用方向相對所選木件的紋理。即使兩個試片使用同一全域接觸法線，紋理不同會改變這項分類。按題意，甲的法線和木紋平行，乙則呈直角，不能只用承壓這個字推斷方向。",
+    "explanation": "順紋或橫紋取決於局部作用方向相對所選木件的紋理。即使兩個試片使用同一全域接觸法線，紋理不同會改變這項分類。按題意，甲的法線和木紋平行，乙則呈直角，不能只用承壓這個字推斷方向。",
+    "optionExplanations": [
+      "正確：各別對照接觸法向與紋理。",
+      "作用類型與紋向是兩個概念。",
+      "甲的紋理並非垂直題設法線。",
+      "紙張方位不能改局部軸彼此關係。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Li 等（2024）：傳統木構燕尾榫梁柱接頭旋轉行為原始分析",
+        "url": "https://link.springer.com/article/10.1186/s10086-024-02162-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3072",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3072,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "兩支榫卯教具的梁都可局部轉動。報告將梁在接頭附近局部受面的壓痕直接寫成「已量出全柱軸向短縮」。問題在哪裡？",
+    "options": [
+      "全柱縮短量等於所有接觸面數",
+      "局部資料都不能用於接合研究",
+      "壓痕不能代替柱端縮短的量測",
+      "看見局部接面便能省略量測軸"
+    ],
+    "answer": 2,
+    "solution": "局部壓痕描述接觸區域的材料運動；整根柱的軸向短縮則需沿柱軸量兩端相對位置，可能同時受多處變形影響。兩種資料可互相提示，但不能在沒有支承、量線及力學模型下把局部表面觀察直接改為柱的整體應變。",
+    "explanation": "局部壓痕描述接觸區域的材料運動；整根柱的軸向短縮則需沿柱軸量兩端相對位置，可能同時受多處變形影響。兩種資料可互相提示，但不能在沒有支承、量線及力學模型下把局部表面觀察直接改為柱的整體應變。",
+    "optionExplanations": [
+      "接觸面數不是具有長度單位的變形。",
+      "局部資料仍可支持接頭分析。",
+      "正確：觀察尺度、參考點及方向都不同。",
+      "接頭與柱的兩種量線都需要定義。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心：傳統木構造榫卯接頭足尺試驗",
+        "url": "https://www.ncree.niar.org.tw/assets/file/94E4.pdf"
+      },
+      {
+        "title": "Moment-rotation relationship of mortise-through-tenon connections in historic timber structures，原始研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061819327370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3073",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3073,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "把一個木榫及相鄰短梁分別畫成沿同一傳矩路徑串聯的兩個轉動彈簧，剛度為 12、24 kN·m/rad。在同一力矩下，若定義整體角度為兩轉角之和，等效剛度是多少？",
+    "options": [
+      "8 kN·m/rad",
+      "36 kN·m/rad",
+      "12 kN·m/rad",
+      "18 kN·m/rad"
+    ],
+    "answer": 0,
+    "solution": "串聯的兩處都傳遞相同的力矩，但各自的轉角按各自柔度決定。將兩個轉角相加再除共同力矩，得到整體柔度為兩個剛度倒數的和。最後反轉此柔度取得等效剛度。串聯的結果比各個單處都柔，不能直接將剛度相加。",
+    "explanation": "串聯的兩處都傳遞相同的力矩，但各自的轉角按各自柔度決定。將兩個轉角相加再除共同力矩，得到整體柔度為兩個剛度倒數的和。最後反轉此柔度取得等效剛度。串聯的結果比各個單處都柔，不能直接將剛度相加。",
+    "optionExplanations": [
+      "正確：兩個倒數和再取倒數，得八。",
+      "是並聯共同轉角的剛度和。",
+      "只採用較柔的元件，漏算第二處轉角。",
+      "不應平均兩處的剛度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心：傳統木構造榫卯接頭足尺試驗",
+        "url": "https://www.ncree.niar.org.tw/assets/file/94E4.pdf"
+      },
+      {
+        "title": "Moment-rotation relationship of mortise-through-tenon connections in historic timber structures，原始研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061819327370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3074",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3074,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "一份木榫教學試驗在一面沿木紋取複數標點，另一面只量柱的整體偏移。想用這兩份資料求榫頭繞鉛直軸的旋轉，首先應檢查什麼？",
+    "options": [
+      "資料欄是否正好都有三個數",
+      "確認量測能否分辨指定軸的轉角",
+      "所有數字能否改成正值",
+      "木樣顏色是否一致"
+    ],
+    "answer": 1,
+    "solution": "關於特定軸的轉角需要知道局部標線如何改變方向。整體柱偏移和木紋上的單一變數未必能重建該軸轉動；在換算前應先核對是否有一組足夠的局部坐標及幾何關係，不能依資料的字數或欄位形式猜出未知角度。",
+    "explanation": "關於特定軸的轉角需要知道局部標線如何改變方向。整體柱偏移和木紋上的單一變數未必能重建該軸轉動；在換算前應先核對是否有一組足夠的局部坐標及幾何關係，不能依資料的字數或欄位形式猜出未知角度。",
+    "optionExplanations": [
+      "數字個數不代表方向及參考點齊備。",
+      "正確：先判辨量測是否跨過需要的局部自由度。",
+      "改符號不會補足幾何資訊。",
+      "顏色與可辨識自由度無直接關係。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心：傳統木構造榫卯接頭足尺試驗",
+        "url": "https://www.ncree.niar.org.tw/assets/file/94E4.pdf"
+      },
+      {
+        "title": "Moment-rotation relationship of mortise-through-tenon connections in historic timber structures，原始研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061819327370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3075",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3075,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "紙上榫接頭的兩次載入均用相同的彎矩。第一次量相對轉角 0.013 rad；第二次量 0.008 rad。只以指定點的原點割線作比較，哪次較剛，倍數是多少？",
+    "options": [
+      "第二次，約 1.63 倍",
+      "兩次相同，因輸入力矩相同",
+      "第一次，約 1.63 倍",
+      "第二次，約 0.62 倍"
+    ],
+    "answer": 0,
+    "solution": "同一非零彎矩下，割線剛度定義為力矩除以角度。較小角度對應較大的割線值，把第二次剛度除以第一次，兩者力矩相消，只留下第一次轉角除第二次轉角。這不是對整條曲線切線或峰值容量的判斷。",
+    "explanation": "同一非零彎矩下，割線剛度定義為力矩除以角度。較小角度對應較大的割線值，把第二次剛度除以第一次，兩者力矩相消，只留下第一次轉角除第二次轉角。這不是對整條曲線切線或峰值容量的判斷。",
+    "optionExplanations": [
+      "正確：零點零一三除零點零零八。",
+      "同矩下角度不同，兩個割線斜率不同。",
+      "把轉角與剛度的關係寫反。",
+      "倒置所指定的剛度比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Li 等（2024）：傳統木構燕尾榫梁柱接頭旋轉行為原始分析",
+        "url": "https://link.springer.com/article/10.1186/s10086-024-02162-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3076",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3076,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "在梁柱木榫的紙上局部模型，梁端承受一個純彎矩，測試裝置另有一股過接頭旋轉點的水平力。若只問對該點的力矩，哪個處理正確？",
+    "options": [
+      "把水平力加在純彎矩的數字上",
+      "純彎矩與過點水平力一定互相抵銷",
+      "用水平力數值除以轉角改寫總力矩",
+      "純彎矩保留，過點力矩為零"
+    ],
+    "answer": 3,
+    "solution": "力對某點的力矩取垂直距離。水平力的作用線明確通過取矩點，因此這項矩為零；獨立施加的純力偶與取矩位置無關，仍完整計入。兩項是不同力學量，不能用其中一個的數字去替換另一個。",
+    "explanation": "力對某點的力矩取垂直距離。水平力的作用線明確通過取矩點，因此這項矩為零；獨立施加的純力偶與取矩位置無關，仍完整計入。兩項是不同力學量，不能用其中一個的數字去替換另一個。",
+    "optionExplanations": [
+      "力和力矩量綱不可直接相加。",
+      "作用線過點並沒有形成一個反向抵銷矩。",
+      "轉角不是運算力臂。",
+      "正確：過點力的力臂為零，但純力偶仍存在。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Li 等（2024）：傳統木構燕尾榫梁柱接頭旋轉行為原始分析",
+        "url": "https://link.springer.com/article/10.1186/s10086-024-02162-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3077",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3077,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "兩支非等距的標線量到木榫側的切向位移。紙上模型規定一支量線距轉動中心 200 mm，測得因轉動造成的切向位移 1.0 mm。若忽略平移而用小角度估算，角度是多少？",
+    "options": [
+      "0.005 rad",
+      "0.010 rad",
+      "5.0 rad",
+      "0.200 rad"
+    ],
+    "answer": 0,
+    "solution": "小角度下，固定測點的切向位移約為從轉心的距離乘轉角。由題目直接指定的單一旋轉半徑換算，將位移與半徑使用相同長度單位再相除。題設已把平移排除，因此不需扣除此項，也不能再因另有一支錶而將半徑加倍或減半。",
+    "explanation": "小角度下，固定測點的切向位移約為從轉心的距離乘轉角。由題目直接指定的單一旋轉半徑換算，將位移與半徑使用相同長度單位再相除。題設已把平移排除，因此不需扣除此項，也不能再因另有一支錶而將半徑加倍或減半。",
+    "optionExplanations": [
+      "正確：一毫米除以兩百毫米。",
+      "錯把力臂減半。",
+      "將尺長和位移使用不同長度單位。",
+      "直接沿用距離換算的數字。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心：傳統木構造榫卯接頭足尺試驗",
+        "url": "https://www.ncree.niar.org.tw/assets/file/94E4.pdf"
+      },
+      {
+        "title": "Moment-rotation relationship of mortise-through-tenon connections in historic timber structures，原始研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061819327370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3078",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3078,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜雙接觸面之力臂",
+    "question": "燕尾榫紙上模型中，接頭兩處有同向且平行的承壓反力，各為 1.0 kN；兩作用線都在垂直轉軸的同一平面，分居軸的兩側，各有 30 mm 垂直力臂。只就這兩力對該軸的力矩，何者正確？",
+    "options": [
+      "合力矩 0，合力也為 0",
+      "合力矩 0，仍有合力",
+      "一側力矩留下 0.03 kN·m",
+      "兩力矩相加得 0.06 kN·m"
+    ],
+    "answer": 1,
+    "solution": "兩條力作用線位於轉軸兩邊，力方向相同，因此相對同一軸產生方向相反且幅值相同的力矩，兩力矩相消。兩股反力向量本身仍同向相加。這不同於兩力反向相等、合力為零但力矩不消失的純力偶。",
+    "explanation": "兩條力作用線位於轉軸兩邊，力方向相同，因此相對同一軸產生方向相反且幅值相同的力矩，兩力矩相消。兩股反力向量本身仍同向相加。這不同於兩力反向相等、合力為零但力矩不消失的純力偶。",
+    "optionExplanations": [
+      "兩作用方向相同，不會抵銷合力。",
+      "正確：等距同向的兩力之力矩反向，合力仍為兩股力之和。",
+      "題設兩側的力距相同，兩個力矩都須計入。",
+      "將反向的等值力矩誤作同號相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Li 等（2024）：傳統木構燕尾榫梁柱接頭旋轉行為原始分析",
+        "url": "https://link.springer.com/article/10.1186/s10086-024-02162-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3079",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3079,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "若課堂將榫卯旋轉力矩與相對角理想成線彈性且通過原點，彎矩由 0.20 增至 0.30 kN·m。沒有改變勁度，原先角度為 0.010 rad，新的角度是多少？",
+    "options": [
+      "0.020 rad",
+      "0.030 rad",
+      "0.015 rad",
+      "0.005 rad"
+    ],
+    "answer": 2,
+    "solution": "線彈性旋轉的角度與彎矩成正比，因本題維持同一勁度且關係過原點，可用新的力矩與原來力矩的比去放大原角度。新的力矩是原來的一點五倍，故角度也同倍放大。若模型有初始間隙或殘餘角，此比例不一定直接適用。",
+    "explanation": "線彈性旋轉的角度與彎矩成正比，因本題維持同一勁度且關係過原點，可用新的力矩與原來力矩的比去放大原角度。新的力矩是原來的一點五倍，故角度也同倍放大。若模型有初始間隙或殘餘角，此比例不一定直接適用。",
+    "optionExplanations": [
+      "誤把彎矩增加視為翻倍。",
+      "把新的力矩數字直接移至角度欄。",
+      "正確：一點五乘零點零一。",
+      "是增加量，而非新角度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Li 等（2024）：傳統木構燕尾榫梁柱接頭旋轉行為原始分析",
+        "url": "https://link.springer.com/article/10.1186/s10086-024-02162-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3080",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3080,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "假設教具的一個燕尾榫連接兩支木桿。甲測的是榫部木材受壓方向，乙測的是接頭整體梁端轉角。哪項處理較合理？",
+    "options": [
+      "只見甲有順紋作用就把乙的轉角填零",
+      "兩類數字都有角度就直接平均",
+      "兩種量測分開報告",
+      "整體轉角大便必能定出所有局部力的方向"
+    ],
+    "answer": 2,
+    "solution": "受壓方向描述力對木紋或局部接面的取向，整體轉角則來自兩道構件標線的相對方向變化。兩者都可能用角度表示，但參考向量不同，應保留各自物理定義。換算前需要可驗證的力學模型，不可用其中一種資料空填另一種。",
+    "explanation": "受壓方向描述力對木紋或局部接面的取向，整體轉角則來自兩道構件標線的相對方向變化。兩者都可能用角度表示，但參考向量不同，應保留各自物理定義。換算前需要可驗證的力學模型，不可用其中一種資料空填另一種。",
+    "optionExplanations": [
+      "順紋條件未指明梁柱是否相對轉動。",
+      "相同角度單位不能替代物理定義。",
+      "正確：保留兩類方向的共同參考與各自意義。",
+      "總角度不能唯一決定所有局部應力方向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心：傳統木構造榫卯接頭足尺試驗",
+        "url": "https://www.ncree.niar.org.tw/assets/file/94E4.pdf"
+      },
+      {
+        "title": "Moment-rotation relationship of mortise-through-tenon connections in historic timber structures，原始研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061819327370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3081",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3081,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "在約定梁由水平向上轉為正的榫接穩態記錄裡，一次先達 +0.020 rad，卸載至零力後停在 +0.004 rad。若用殘餘轉角除該次最大正角的絕對值，結果為何？",
+    "options": [
+      "20%",
+      "80%",
+      "25%",
+      "5%"
+    ],
+    "answer": 0,
+    "solution": "題目要比較卸載後仍保留的角度和此次最大角度，不是詢問已恢復多少。兩個角的單位同為弧度，可直接相除取得無因次比例，再寫成百分數。若以最大角扣殘餘角再除，問到的會是不同的回復比例。",
+    "explanation": "題目要比較卸載後仍保留的角度和此次最大角度，不是詢問已恢復多少。兩個角的單位同為弧度，可直接相除取得無因次比例，再寫成百分數。若以最大角扣殘餘角再除，問到的會是不同的回復比例。",
+    "optionExplanations": [
+      "正確：零點零零四除零點零二。",
+      "是最大角中已恢復的份額。",
+      "分母必須使用整個最大量。",
+      "與題定分子及分母的比例不符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心：傳統木構造榫卯接頭足尺試驗",
+        "url": "https://www.ncree.niar.org.tw/assets/file/94E4.pdf"
+      },
+      {
+        "title": "Moment-rotation relationship of mortise-through-tenon connections in historic timber structures，原始研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061819327370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3082",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3082,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "傳統木構燕尾榫卯｜承壓與轉角",
+    "question": "傳統木榫研究同時有「單榫元件試片」和「含多榫的整架試驗」。若兩份研究都寫「轉動剛度」，閱讀時最先核對哪一項？",
+    "options": [
+      "兩份文件用的項目標題是否同色",
+      "先分辨局部量測與整架量測",
+      "兩份數字是否都取整數",
+      "哪個圖的線條比較粗"
+    ],
+    "answer": 1,
+    "solution": "元件試片的矩與角關係常以一個局部接頭為對象；整架的輸出可能含桿件變形及多處接頭的共同反應。即使使用同一名稱與單位，也要先確認量測位置、邊界及定義，避免把一個接頭的參數直接當成全架表現。",
+    "explanation": "元件試片的矩與角關係常以一個局部接頭為對象；整架的輸出可能含桿件變形及多處接頭的共同反應。即使使用同一名稱與單位，也要先確認量測位置、邊界及定義，避免把一個接頭的參數直接當成全架表現。",
+    "optionExplanations": [
+      "標題顏色不指出量測邊界。",
+      "正確：先確認力矩及角度屬於哪個物理尺度。",
+      "取整方式不會使兩種模型等價。",
+      "線寬不是荷載路徑資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心：傳統木構造榫卯接頭足尺試驗",
+        "url": "https://www.ncree.niar.org.tw/assets/file/94E4.pdf"
+      },
+      {
+        "title": "Moment-rotation relationship of mortise-through-tenon connections in historic timber structures，原始研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061819327370"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
