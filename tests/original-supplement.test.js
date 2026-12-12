@@ -11,7 +11,8 @@ const thirdVolume='data/original-supplement-3';
 const fourthVolume='data/original-supplement-4';
 const fifthVolume='data/original-supplement-5';
 const sixthVolume='data/original-supplement-6';
-const nextVolume='data/original-supplement-7';
+const seventhVolume='data/original-supplement-7';
+const nextVolume='data/original-supplement-8';
 test('original archive and supplement load before the app in dependency order',()=>{
   const tags=[...read('index.html').matchAll(/<script\b[^>]+src="([^"]+)"[^>]*>/g)];
   const i=tags.findIndex(x=>x[1].startsWith(base+'.js?'));
@@ -24,14 +25,15 @@ test('original archive and supplement load before the app in dependency order',(
   assert.equal(tags[i+4][1],fourthVolume+'.js?v=study-20261207-212');
   assert.equal(tags[i+5][1],fifthVolume+'.js?v=study-20261207-216');
   assert.equal(tags[i+6][1],sixthVolume+'.js?v=study-20261207-220');
-  assert.equal(tags[i+7][1],nextVolume+'.js?v='+version);
+  assert.equal(tags[i+7][1],seventhVolume+'.js?v=study-20261207-224');
+  assert.equal(tags[i+8][1],nextVolume+'.js?v='+version);
   const app=tags.findIndex(x=>x[1].startsWith('app.js?'));
-  assert.ok(app>i+7);
-  for (const tag of tags.slice(i,i+8)) assert.doesNotMatch(tag[0],/\b(?:async|type="module")\b/);
+  assert.ok(app>i+8);
+  for (const tag of tags.slice(i,i+9)) assert.doesNotMatch(tag[0],/\b(?:async|type="module")\b/);
 });
 test('each supplemental record appends to the archived bank without changing IDs, order or source',()=>{
-  const archive=json(base+'.json'), first=json(supplement+'.json'), second=json(secondVolume+'.json'), third=json(thirdVolume+'.json'), fourth=json(fourthVolume+'.json'), fifth=json(fifthVolume+'.json'), sixth=json(sixthVolume+'.json'), seventh=json(nextVolume+'.json');
-  const extra=[...first,...second,...third,...fourth,...fifth,...sixth,...seventh];
+  const archive=json(base+'.json'), first=json(supplement+'.json'), second=json(secondVolume+'.json'), third=json(thirdVolume+'.json'), fourth=json(fourthVolume+'.json'), fifth=json(fifthVolume+'.json'), sixth=json(sixthVolume+'.json'), seventh=json(seventhVolume+'.json'), eighth=json(nextVolume+'.json');
+  const extra=[...first,...second,...third,...fourth,...fifth,...sixth,...seventh,...eighth];
   const expected=[...archive,...extra];
   const context=vm.createContext({});
   vm.runInContext(read(base+'.js'),context);
@@ -41,6 +43,7 @@ test('each supplemental record appends to the archived bank without changing IDs
   vm.runInContext(read(fourthVolume+'.js'),context);
   vm.runInContext(read(fifthVolume+'.js'),context);
   vm.runInContext(read(sixthVolume+'.js'),context);
+  vm.runInContext(read(seventhVolume+'.js'),context);
   vm.runInContext(read(nextVolume+'.js'),context);
   assert.deepEqual(JSON.parse(vm.runInContext('JSON.stringify(originalBank)',context)),expected);
   assert.equal(new Set(expected.map(q=>q.id)).size,expected.length);
@@ -57,10 +60,10 @@ test('each supplemental record appends to the archived bank without changing IDs
     assert.equal(q.optionExplanations.length,4);
     counts.set(q.slug,next);
   }
-  for (const batch of ['196','200','201','204','205','208','209','212','213','216','217','220','221']) {
+  for (const batch of ['196','200','201','204','205','208','209','212','213','216','217','220','221','222','223','224','225']) {
     const manifest=json('data/original-release-20261207-'+batch+'.json');
     for (const id of manifest.questionIds)
-      assert.ok((batch==='221' ? seventh : ['217','220'].includes(batch) ? sixth : ['213','216'].includes(batch) ? fifth : ['209','212'].includes(batch) ? fourth : ['205','208'].includes(batch) ? third : ['201','204'].includes(batch) ? second : first).some(q=>q.id===id));
+      assert.ok((batch==='225' ? eighth : ['221','222','223','224'].includes(batch) ? seventh : ['217','220'].includes(batch) ? sixth : ['213','216'].includes(batch) ? fifth : ['209','212'].includes(batch) ? fourth : ['205','208'].includes(batch) ? third : ['201','204'].includes(batch) ? second : first).some(q=>q.id===id));
   }
   assert.equal(first.length,488);
   assert.equal(second.length,400);
@@ -68,7 +71,8 @@ test('each supplemental record appends to the archived bank without changing IDs
   assert.equal(fourth.length,400);
   assert.equal(fifth.length,400);
   assert.equal(sixth.length,400);
-  assert.ok(seventh.length>=100);
+  assert.equal(seventh.length,400);
+  assert.ok(eighth.length>=100);
 });
 test('a later volume does not append when an earlier volume did not load',()=>{
   for (const files of [[],[base]]) {
@@ -106,13 +110,18 @@ test('a later volume does not append when an earlier volume did not load',()=>{
   assert.equal(vm.runInContext('originalBank.length',archived),9241);
   vm.runInContext(read(fifthVolume+'.js'),archived);
   assert.equal(vm.runInContext('originalBank.length',archived),9641);
+  vm.runInContext(read(seventhVolume+'.js'),archived);
   vm.runInContext(read(nextVolume+'.js'),archived);
   assert.equal(vm.runInContext('originalBank.length',archived),9641);
   vm.runInContext(read(sixthVolume+'.js'),archived);
   assert.equal(vm.runInContext('originalBank.length',archived),10041);
   vm.runInContext(read(nextVolume+'.js'),archived);
-  const activeCount=json(nextVolume+'.json').length;
-  assert.equal(vm.runInContext('originalBank.length',archived),10041+activeCount);
+  assert.equal(vm.runInContext('originalBank.length',archived),10041);
+  vm.runInContext(read(seventhVolume+'.js'),archived);
+  assert.equal(vm.runInContext('originalBank.length',archived),10441);
   vm.runInContext(read(nextVolume+'.js'),archived);
-  assert.equal(vm.runInContext('originalBank.length',archived),10041+activeCount);
+  const activeCount=json(nextVolume+'.json').length;
+  assert.equal(vm.runInContext('originalBank.length',archived),10441+activeCount);
+  vm.runInContext(read(nextVolume+'.js'),archived);
+  assert.equal(vm.runInContext('originalBank.length',archived),10441+activeCount);
 });
