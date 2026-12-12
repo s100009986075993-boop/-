@@ -7399,5 +7399,3761 @@ if (typeof originalBank !== "undefined" && originalBank.length === 12041) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3404",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3404,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花排板及收口",
+    "question": "Armstrong 開放格孔天花外包圖只有 24 吋方形面板的分格線，但經批准要排 4 吋單格。繪製牆邊圖時應用何種主基準？",
+    "options": [
+      "以實際 4 吋格孔定位決定邊格，再分配到面板模組",
+      "照 24 吋方盒計邊界，不必畫格孔",
+      "以室內地磚寬度代用，不看天花格孔",
+      "把邊框加寬到能遮掉任何同系格孔"
+    ],
+    "answer": 0,
+    "solution": "原廠明示牆邊排板不可只用二十四吋方模組計算，而應由選定的單一格孔尺寸安排邊格。面板是預製分件，室內完成面讀到的則是小格節奏；應同時留下格孔相位及實際面板接縫，避免邊格位置不明。",
+    "explanation": "原廠明示牆邊排板不可只用二十四吋方模組計算，而應由選定的單一格孔尺寸安排邊格。面板是預製分件，室內完成面讀到的則是小格節奏；應同時留下格孔相位及實際面板接縫，避免邊格位置不明。",
+    "optionExplanations": [
+      "正確：分辨設計可見單格及分件模組兩尺度",
+      "只算面板會跳過格孔實際收口",
+      "地磚屬另一工項的尺寸系統",
+      "變更邊框不能代替精確配置審查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong METALWORKS 開放格孔吊頂安裝手冊",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/216839.pdf/download/installation-guide-metalworks-open-cell.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3405",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3405,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花排板及收口",
+    "question": "Armstrong 24×24 吋預組面板本案選 6 吋單格。核對單一完整面板名義孔格數，不計承框厚度微差，應為多少？",
+    "options": [
+      "4 格",
+      "16 格",
+      "24 格",
+      "36 格"
+    ],
+    "answer": 1,
+    "solution": "在每個方向都要用面板邊長二十四除以單格尺寸六，所以一邊有四格。整片是兩方向相乘共十六格，而不是只使用一列格數。這項核對用於分辨同外廓的不同板型，實際安裝尚需另核承框及端邊。",
+    "explanation": "在每個方向都要用面板邊長二十四除以單格尺寸六，所以一邊有四格。整片是兩方向相乘共十六格，而不是只使用一列格數。這項核對用於分辨同外廓的不同板型，實際安裝尚需另核承框及端邊。",
+    "optionExplanations": [
+      "只算一個方向的格數",
+      "正確：每邊四格相乘為十六",
+      "把面板英吋數誤當孔格數",
+      "此非六吋格的兩方向乘積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong METALWORKS 開放格孔吊頂安裝手冊",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/216839.pdf/download/installation-guide-metalworks-open-cell.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3406",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3406,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花排板及收口",
+    "question": "同一工程另一區改 MetalWorks Lay-In，承包商以格孔外觀一樣為由沿用 Lock-In 專用安裝軌送審。怎樣釐清？",
+    "options": [
+      "兩款均須用相同扣嵌槽",
+      "若方格一樣就不用看格架",
+      "依 Lay-In 的 9/16 吋 T 格架核圖，不照抄 Lock-In 專用軌和扣合件",
+      "加厚面板即可在兩組格架間互插"
+    ],
+    "answer": 2,
+    "solution": "產品手冊分別說明置入式與扣嵌式。置入式面板以標準窄 T 形格架為界面，扣嵌式則有相配的安裝軌、橫軌及扣件；面板外觀相近不能證明底部安裝相容。須核對採用那一套圖及別區料件。",
+    "explanation": "產品手冊分別說明置入式與扣嵌式。置入式面板以標準窄 T 形格架為界面，扣嵌式則有相配的安裝軌、橫軌及扣件；面板外觀相近不能證明底部安裝相容。須核對採用那一套圖及別區料件。",
+    "optionExplanations": [
+      "兩款安裝介面不同",
+      "格孔造型無法識別施工格架",
+      "正確：依採用款核對原廠對應剖面",
+      "加厚不能建立正確的配件相容性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong METALWORKS 開放格孔吊頂安裝手冊",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/216839.pdf/download/installation-guide-metalworks-open-cell.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3407",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3407,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花排板及收口",
+    "question": "施工材料進場時，Armstrong 扣嵌式開放格孔的面板已預組，但安裝軌及橫軌分箱。收料員因此列「面板組裝五金缺料」。怎樣覆核？",
+    "options": [
+      "把分箱的五金退回認定包裝錯",
+      "只點面板張數即可驗整套",
+      "拆開預組面板裝入散裝安裝軌",
+      "依原廠分列已組的面板與散供的軌、夾及收邊，對料表點收"
+    ],
+    "answer": 3,
+    "solution": "手冊說明方形面板已預組，安裝軌、橫軌、吊夾及邊型皆分件供應。散件有自己在安裝圖上的身份，不能以未在面板內為缺裝。一併驗兩組清單可釐清哪部分屬工地裝配和是否實際少件。",
+    "explanation": "手冊說明方形面板已預組，安裝軌、橫軌、吊夾及邊型皆分件供應。散件有自己在安裝圖上的身份，不能以未在面板內為缺裝。一併驗兩組清單可釐清哪部分屬工地裝配和是否實際少件。",
+    "optionExplanations": [
+      "分箱屬說明中的供貨方式",
+      "只點面板漏掉骨架及邊件",
+      "會把正確預組件拆成不當交付狀態",
+      "正確：分開核對供貨狀態所需的清單"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong METALWORKS 開放格孔吊頂安裝手冊",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/216839.pdf/download/installation-guide-metalworks-open-cell.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3408",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3408,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花排板及收口",
+    "question": "某扣嵌式格孔天花的 U 形安裝軌外側有搭片，但兩側槽孔沒被內接頭扣住。依 Armstrong 原廠端接剖面應如何查驗？",
+    "options": [
+      "核內接件是否確實在 U 形軌內扣入兩側槽，保留對接證據",
+      "搭片只要遮住外縫便合格",
+      "改數面板格子，不查安裝軌接頭",
+      "用同色膠紙蓋住端頭便可刪掉扣件"
+    ],
+    "answer": 0,
+    "solution": "原廠接軌件位在安裝軌 U 形截面內，並卡入兩側槽，使相鄰軌件按圖連成一致的端部界面。外部看不見裂縫不代表內接件已扣合，應在覆入面板前查實際配接位置和端向對位。",
+    "explanation": "原廠接軌件位在安裝軌 U 形截面內，並卡入兩側槽，使相鄰軌件按圖連成一致的端部界面。外部看不見裂縫不代表內接件已扣合，應在覆入面板前查實際配接位置和端向對位。",
+    "optionExplanations": [
+      "正確：直接核對扣嵌式內接件位置及功能",
+      "外縫被遮無法證明槽孔已扣",
+      "面板數量與軌的端部配接不同",
+      "膠紙不是指定的內接件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong METALWORKS 開放格孔吊頂安裝手冊，第 2 頁",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/216839.pdf/download/installation-guide-metalworks-open-cell.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3409",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3409,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花排板及收口",
+    "question": "Armstrong 扣嵌式樣板的第一排安裝軌已按基準線擺正，但邊界短橫軌被留待全部面板裝妥才重新補。原廠用邊界短橫軌來做什麼？",
+    "options": [
+      "只讓黑色格孔更深，不影響前序",
+      "裝在邊型與首排軌間以確立位置，工序中先核查",
+      "屬於應丟棄的包裝墊塊",
+      "短橫軌用於在最後把所有格孔尺寸改大"
+    ],
+    "answer": 1,
+    "solution": "原廠在首排安裝軌建立之後，會用牆邊短橫軌配合邊型及控制線定位首排。這是施工初期的定位界面，不是整區裝好才辦理的裝飾附件；應在續排之前確定邊距、首排基準及落件剖面吻合。",
+    "explanation": "原廠在首排安裝軌建立之後，會用牆邊短橫軌配合邊型及控制線定位首排。這是施工初期的定位界面，不是整區裝好才辦理的裝飾附件；應在續排之前確定邊距、首排基準及落件剖面吻合。",
+    "optionExplanations": [
+      "原廠使用它定位，不是服務顏色",
+      "正確：同時指出正確位置及初期查驗時點",
+      "該件留在系統內且有圖示功能",
+      "短軌不負責任意改變所有格孔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong METALWORKS 開放格孔吊頂安裝手冊，第 2 頁",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/216839.pdf/download/installation-guide-metalworks-open-cell.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3410",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3410,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花排板及收口",
+    "question": "在 Armstrong 扣嵌式樣板，已量首排安裝軌與第一支橫軌之夾角 88°。核准圖要求正交，再以這支橫軌定位第二排。何者正確？",
+    "options": [
+      "2° 由側板飾條抵銷，後續可照擺",
+      "以牆角大致平整判 88° 可當 90°",
+      "先調整至核准正交基準，再據以定位第二排和後續缺口",
+      "把剩餘橫軌均調成 88° 即可完成樣板"
+    ],
+    "answer": 2,
+    "solution": "原廠先以方尺把橫軌與安裝軌對成直角，再用它作為定位後續排及裁切基準。題設差二度，若先框定第二排會把偏斜傳入其他格，角部外觀收邊不能逆轉軌的實際幾何關係。",
+    "explanation": "原廠先以方尺把橫軌與安裝軌對成直角，再用它作為定位後續排及裁切基準。題設差二度，若先框定第二排會把偏斜傳入其他格，角部外觀收邊不能逆轉軌的實際幾何關係。",
+    "optionExplanations": [
+      "邊飾無法校正內部兩軸偏角",
+      "牆角外觀不能代替放樣正交",
+      "正確：先修正基準再續作，避免串接累積錯誤",
+      "複製誤差不會產生正交格架"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong METALWORKS 開放格孔吊頂安裝手冊，第 2 頁",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/216839.pdf/download/installation-guide-metalworks-open-cell.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3411",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3411,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花排板及收口",
+    "question": "扣嵌式鋁格天花第一面板試嵌見上方夾遮住一側插入空間。Armstrong 手冊針對這個干涉提醒怎麼核對？",
+    "options": [
+      "先把樣品單側扣舌磨去",
+      "只查面板是否正方形",
+      "把所有軌上的槽孔封住",
+      "核吊夾是否依原廠建議配置在橫軌使用的同一槽位，避免干涉嵌板"
+    ],
+    "answer": 3,
+    "solution": "原廠建議吊夾位置選在與橫軌同一槽位的配置，目的之一是不要干擾面板裝入。試嵌撞件應先比對吊夾、軌槽及插入路徑的核准圖，不應用剪短面板扣舌等改件方式使樣品硬塞。",
+    "explanation": "原廠建議吊夾位置選在與橫軌同一槽位的配置，目的之一是不要干擾面板裝入。試嵌撞件應先比對吊夾、軌槽及插入路徑的核准圖，不應用剪短面板扣舌等改件方式使樣品硬塞。",
+    "optionExplanations": [
+      "擅磨扣舌會改變原廠配接",
+      "面板方正不表示插入路徑無阻",
+      "封槽會使原廠配件無法安入",
+      "正確：直接核對吊夾位置及裝板干涉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong METALWORKS 開放格孔吊頂安裝手冊，第 2 頁",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/216839.pdf/download/installation-guide-metalworks-open-cell.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3412",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3412,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花排板及收口",
+    "question": "Armstrong Lock-In 預組格孔板做首件模擬時，兩邊的單側舌被同時用力往槽壓。板面局部翹曲。如何回到原廠裝板方式？",
+    "options": [
+      "先入一側的配套舌槽，輕順各側依序就位",
+      "讓兩側一直暴力同時壓入，板彎可回彈",
+      "把板扣舌改成柔軟膠條",
+      "用貼在格孔上的吸盤拉直，不查舌槽"
+    ],
+    "answer": 0,
+    "solution": "手冊說明單側凸舌要進入對應的軌槽，並按各側順序把板輕輕就位，不是同時擠壓全部端。樣板已有翹曲時應先核板和槽有無損傷，再按正確的裝配順序重做，避免把彎形留在可見格列。",
+    "explanation": "手冊說明單側凸舌要進入對應的軌槽，並按各側順序把板輕輕就位，不是同時擠壓全部端。樣板已有翹曲時應先核板和槽有無損傷，再按正確的裝配順序重做，避免把彎形留在可見格列。",
+    "optionExplanations": [
+      "正確：正確依序建立兩側配接",
+      "強壓會繼續產生板形或扣件損傷",
+      "不是手冊核准的扣舌材料",
+      "吸盤不能修正槽位或安裝順序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong METALWORKS 開放格孔吊頂安裝手冊，第 3 頁",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/216839.pdf/download/installation-guide-metalworks-open-cell.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3413",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3413,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花排板及收口",
+    "question": "MetalWorks 側邊尺寸不同於全板，一名班組認為只能切整片，拆成單片條後無法使用。原廠給哪些可核准承作的邊板剪配方向？",
+    "options": [
+      "先拆全部就不得復裝",
+      "可組裝狀態逐條剪，也可拆成單條剪配再組，兩者皆須依核准邊格",
+      "只能改圍牆位置而不切邊板",
+      "僅 Lay-In 可剪配，Lock-In 都不得加工"
+    ],
+    "answer": 1,
+    "solution": "手冊列明邊板可保持面板已組狀態逐根裁配，也可拆開個別構件按尺寸裁後再組；兩款均引用此邊板處理。方法選擇應以成品幾何及外觀為準，並查回復組裝後的格孔及扣件是否完整。",
+    "explanation": "手冊列明邊板可保持面板已組狀態逐根裁配，也可拆開個別構件按尺寸裁後再組；兩款均引用此邊板處理。方法選擇應以成品幾何及外觀為準，並查回復組裝後的格孔及扣件是否完整。",
+    "optionExplanations": [
+      "手冊有拆後再組的流程",
+      "正確：兩類都屬手冊允許的邊板配法",
+      "不是先改建築工程來容納板材",
+      "兩型都可按此章的邊板要求查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong METALWORKS 開放格孔吊頂安裝手冊，第 3 頁",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/216839.pdf/download/installation-guide-metalworks-open-cell.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3414",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3414,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花排板及收口",
+    "question": "Armstrong 開放格孔完工後，在整片一致的單格中每到面板接口就出現明顯雙線及相位偏移。承包商說每片模組皆為正方形即可。怎樣按原廠完工外觀查？",
+    "options": [
+      "以雙線為唯一交付標準",
+      "整片方板正確故可容許跨板錯位",
+      "從相鄰面板核格孔節奏及對齊，不讓面板分片突顯",
+      "只驗孤立的一片並忽略接縫"
+    ],
+    "answer": 2,
+    "solution": "原廠對完成面期待各方板不會明顯分辨，從牆到牆應看成均勻格孔。分片邊的雙線或相位錯誤應以完整區域比對，而不只是計算單板外廓。應追查排板、收邊和相鄰方向。",
+    "explanation": "原廠對完成面期待各方板不會明顯分辨，從牆到牆應看成均勻格孔。分片邊的雙線或相位錯誤應以完整區域比對，而不只是計算單板外廓。應追查排板、收邊和相鄰方向。",
+    "optionExplanations": [
+      "雙線並非手冊設定的完成效果",
+      "單板尺寸不能證明相鄰小格同相",
+      "正確：回到使用者能看到的跨板尺度查驗",
+      "孤片無從查多片連續節奏"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong METALWORKS 開放格孔吊頂安裝手冊，第 3 頁",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/216839.pdf/download/installation-guide-metalworks-open-cell.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3415",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3415,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花排板及收口",
+    "question": "同樣標為 Armstrong 開放格孔浮島，設計已定用 Lay-In 且選 7835 邊型。案方卻照 Lock-In 的 C 槽邊型直接收在面板葉片。哪個更正合理？",
+    "options": [
+      "兩種浮島都可直接接每片葉片",
+      "以任意黑色角條擋起來即可",
+      "只調整葉片色樣",
+      "改依 Lay-In 剖面核邊型與格架配接及指定撐條，不直接沿用扣嵌式細部"
+    ],
+    "answer": 3,
+    "solution": "手冊將兩種浮島邊界細部分列：置入式所選型材相接的是格架成員，另用圖示專用撐條校對槽形邊，不能以扣嵌式沿面板葉片的做法直接替代。應按核准型式逐段查構件和介面。",
+    "explanation": "手冊將兩種浮島邊界細部分列：置入式所選型材相接的是格架成員，另用圖示專用撐條校對槽形邊，不能以扣嵌式沿面板葉片的做法直接替代。應按核准型式逐段查構件和介面。",
+    "optionExplanations": [
+      "不同型式有不同指定連接界面",
+      "顏色不能取代配套格架及收口",
+      "塗料不會變換邊型連接部位",
+      "正確：用設計已定的型式及原廠相配部件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong METALWORKS 開放格孔吊頂安裝手冊，第 3 頁",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/216839.pdf/download/installation-guide-metalworks-open-cell.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3416",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3416,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花排板及收口",
+    "question": "Armstrong 已預組格孔板運抵仍可能受雨水侵入的工區暫放，工班提早拆全部外箱以省後續人力。按手冊較宜如何安排？",
+    "options": [
+      "在乾燥室內保管，到安裝前仍留箱保護",
+      "把薄板疊在可受雨位置，只把臉朝下",
+      "在廢棄板材上疊放並任意開箱",
+      "用完工後可清潔替代暫存保護"
+    ],
+    "answer": 0,
+    "solution": "原廠要求天花材料在乾燥室內存放，施工前保持箱內以減少損傷與污染。預組格件的飾面和格邊難在安裝後逐處清查，應把搬運和開箱時間納入工序管理，避免濕氣、刮傷或污物在待裝期累積。",
+    "explanation": "原廠要求天花材料在乾燥室內存放，施工前保持箱內以減少損傷與污染。預組格件的飾面和格邊難在安裝後逐處清查，應把搬運和開箱時間納入工序管理，避免濕氣、刮傷或污物在待裝期累積。",
+    "optionExplanations": [
+      "正確：同步維持乾燥與包裝保護",
+      "朝向不能讓存放地點成為乾燥室內",
+      "開箱和不當堆放增加污染及變形",
+      "事後清潔未必能恢復已損飾面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Armstrong METALWORKS 開放格孔吊頂安裝手冊",
+        "url": "https://www.armstrongceilings.com/pdbupimages-clg/216839.pdf/download/installation-guide-metalworks-open-cell.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3417",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3417,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花排板及收口",
+    "question": "Luxalon 開放格孔原廠說裝板時用白棉手套，工班只把手套列做完工清潔用。首件可看到黑色格條上的指印。何者對應正確查驗？",
+    "options": [
+      "提升配色深度，讓指印較不明顯",
+      "從搬拿面板開始依原廠潔淨手套方式，並查有無已留下損傷",
+      "只在驗收人員來時用手套",
+      "等全部完成後用不明清潔劑沖洗"
+    ],
+    "answer": 1,
+    "solution": "Luxalon 安裝圖的保護重點在搬持面板時避免指印和損傷，不單是結案收尾。首件應核工序中碰觸材料的方式，對已出現指印目視檢查並依原廠允許方法處理，不要在全部組裝後才假設可一次除淨。",
+    "explanation": "Luxalon 安裝圖的保護重點在搬持面板時避免指印和損傷，不單是結案收尾。首件應核工序中碰觸材料的方式，對已出現指印目視檢查並依原廠允許方法處理，不要在全部組裝後才假設可一次除淨。",
+    "optionExplanations": [
+      "變換色調未修正觸摸及保護流程",
+      "正確：將要求放回實際材料被手搬拿的時點",
+      "事後戴手套不能避免前序污染",
+      "未知清潔劑會新增飾面風險"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hunter Douglas Luxalon Cell T15 原廠安裝圖",
+        "url": "https://assets.hunterdouglasarchitectural.eu/documents/ceiling/Installation%20Manuals/_default/Open-cell-montagehandleiding-rv3.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3418",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3418,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花選型與配接查驗",
+    "question": "Luxalon CT15 專案已核准避開面板端口的燈具開口，但工作說明把所有開口都留到吊頂整面就位後才逐區加工。何者是原廠順序？",
+    "options": [
+      "一律待格孔均裝妥後才核位置",
+      "設置週邊飾條後便可不查開口尺寸",
+      "依核准圖在面板裝入前完成所需開口，先查實際接口",
+      "改訂更大面板以不畫任何燈位"
+    ],
+    "answer": 2,
+    "solution": "原廠安裝手冊明確將燈具等設備開口的加工排在板件安裝之前。本案應先和整合圖對到所在板、方向及開口，確認再安入；全部就位後才開孔不僅使先前核對失效，也難留下板料加工查驗。",
+    "explanation": "原廠安裝手冊明確將燈具等設備開口的加工排在板件安裝之前。本案應先和整合圖對到所在板、方向及開口，確認再安入；全部就位後才開孔不僅使先前核對失效，也難留下板料加工查驗。",
+    "optionExplanations": [
+      "把加工查驗推到原廠順序之後",
+      "飾條不能證明格孔設備開口吻合",
+      "正確：查定位及按指定順序加工再裝板",
+      "面板增大並未定義實際開口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hunter Douglas Luxalon Cell T15 原廠安裝圖",
+        "url": "https://assets.hunterdouglasarchitectural.eu/documents/ceiling/Installation%20Manuals/_default/Open-cell-montagehandleiding-rv3.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3419",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3419,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花選型與配接查驗",
+    "question": "Luxalon CT15 的長方鋁格已由工廠組裝。吊頂圖將每片格式畫成直接吊掛的空格，圖上也沒有 T 型格架或遮蓋件。按該型產品要核什麼？",
+    "options": [
+      "產品名稱有 Cell 就是無格架",
+      "外觀開孔可用任何懸吊方式",
+      "只補板長的尺寸，不查其他截面",
+      "依成套 15 mm T 格架及遮掩 T 型材本體的蓋條查剖面"
+    ],
+    "answer": 3,
+    "solution": "原廠 CT15 的方形或矩形鋁格板置在十五毫米 T 型格架，並以蓋條遮掩部分可見型材，讓完工視覺整合。即使面板已工廠製好，也應核各構件在格架上的實際關係，不能把預組板認作免用格架。",
+    "explanation": "原廠 CT15 的方形或矩形鋁格板置在十五毫米 T 型格架，並以蓋條遮掩部分可見型材，讓完工視覺整合。即使面板已工廠製好，也應核各構件在格架上的實際關係，不能把預組板認作免用格架。",
+    "optionExplanations": [
+      "開放格孔是外觀而不是懸吊配置",
+      "隨意代用會改變核准部件",
+      "只有尺寸無法補足實際配接",
+      "正確：針對所選型號核格架與外觀配套"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hunter Douglas Luxalon Cell CT15 原廠產品資料",
+        "url": "https://www.hunterdouglasarchitectural.eu/en-eu/ceilings/interior-metal-ceilings/open-cell/luxalon-cell-ct15/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3420",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3420,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花選型與配接查驗",
+    "question": "Luxalon CT15 的「室內型」核准樣在同一案擬延伸到直接暴露於戶外雨水的挑簷下。單據解釋方格透空就能適用。應做何查驗？",
+    "options": [
+      "保留室內型適用界線，戶外另行送有適用資料的產品",
+      "格孔讓水通過所以可當耐候認證",
+      "給面板加大就可改為戶外",
+      "沿用室內裝配保證即可，不看使用環境"
+    ],
+    "answer": 0,
+    "solution": "產品頁的性能欄將 CT15 指定為室內用途。表面有通透格孔不表示塗面、配件和接合適合戶外雨水；若設計跨到暴露區，應分區查實際條件與擬用系統的文件，不懸空推定用途相通。",
+    "explanation": "產品頁的性能欄將 CT15 指定為室內用途。表面有通透格孔不表示塗面、配件和接合適合戶外雨水；若設計跨到暴露區，應分區查實際條件與擬用系統的文件，不懸空推定用途相通。",
+    "optionExplanations": [
+      "正確：依具體環境分區核對產品文件",
+      "能讓水通過不是耐候證據",
+      "模組變大不會取得戶外適用",
+      "室內安裝資訊不能跨環境外推"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hunter Douglas Luxalon Cell CT15 原廠產品資料",
+        "url": "https://www.hunterdouglasarchitectural.eu/en-eu/ceilings/interior-metal-ceilings/open-cell/luxalon-cell-ct15/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3421",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3421,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花選型與配接查驗",
+    "question": "Magna T-Cell 已有 24×48 吋兩格底架。後續兩格都要改成 24×24 吋，僅問在每格相鄰兩支長橫 T 之間的分隔，每格需新增何種線長及共幾支？",
+    "options": [
+      "48 吋兩支",
+      "24 吋兩支",
+      "24 吋四支",
+      "48 吋一支"
+    ],
+    "answer": 1,
+    "solution": "原廠做二十四吋方格時，在原四十八吋的長橫 T 中點加入二十四吋短橫 T。題設有兩格各要一道分隔，共兩支二十四吋。此處僅核改版模組的料表補項，端部和異型區仍依各區核准圖。",
+    "explanation": "原廠做二十四吋方格時，在原四十八吋的長橫 T 中點加入二十四吋短橫 T。題設有兩格各要一道分隔，共兩支二十四吋。此處僅核改版模組的料表補項，端部和異型區仍依各區核准圖。",
+    "optionExplanations": [
+      "四十八吋不是要跨的短距離",
+      "正確：每格加一道正確短橫構件",
+      "把每格分隔件多算一倍",
+      "長度及件數均不對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rockfon Magna T-Cell 開放格孔原廠安裝手冊",
+        "url": "https://www.rockfon.com/siteassets/rockfon-na/installation/install-guide/rockfon-magna-t-cell-open-plenum-ceiling-system-installation-guide.pdf?f=20180604211413#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3422",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3422,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花選型與配接查驗",
+    "question": "Rockfon Magna T-Cell 有吊位處的腹板罩採有孔型；預裝一段可見罩，孔位和主格架原配孔不相對。如何處理？",
+    "options": [
+      "用另一個路過孔目測就好",
+      "只從下看飾罩可見色即可",
+      "按原圖重新核對有孔罩及主架孔對位，再進配置驗收",
+      "任意把原孔封住，將問題藏在飾條上方"
+    ],
+    "answer": 2,
+    "solution": "原廠把有孔罩和主格構件的孔對準作為配合工序，罩不是一段任意角度的彩色外皮。若罩的孔偏離主格架配套位置，應先查型式、取向及相對位置，再依核准圖復原，而非目視隱起。",
+    "explanation": "原廠把有孔罩和主格構件的孔對準作為配合工序，罩不是一段任意角度的彩色外皮。若罩的孔偏離主格架配套位置，應先查型式、取向及相對位置，再依核准圖復原，而非目視隱起。",
+    "optionExplanations": [
+      "外觀相近的孔未必是核准配合",
+      "下看顏色不能證明孔位",
+      "正確：對回指定帶孔組件的兩個界面",
+      "封孔並不恢復幾何對位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rockfon Magna T-Cell 開放格孔原廠安裝手冊",
+        "url": "https://www.rockfon.com/siteassets/rockfon-na/installation/install-guide/rockfon-magna-t-cell-open-plenum-ceiling-system-installation-guide.pdf?f=20180604211413#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3423",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3423,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花選型與配接查驗",
+    "question": "Rockfon Magna T-Cell 個別格孔的上、下葉片均由工地互插成片，試件在凹凸墊料上組，部分反向槽無法對入。何者適當？",
+    "options": [
+      "以手硬壓葉片讓槽變形",
+      "只挑同一種葉片插滿全片",
+      "先吊到格架下方晃動校正",
+      "回平坦乾淨台面，辨相對葉片的槽口，再互插查成片"
+    ],
+    "answer": 3,
+    "solution": "手冊對散供構件明示上、下葉片須利用相對槽口交錯卡入，並應在潔淨平面操作。試件互插困難應先排除基面不平與部件方向錯置，不能以擠變形、只用單一葉片或吊起時碰合代替查驗。",
+    "explanation": "手冊對散供構件明示上、下葉片須利用相對槽口交錯卡入，並應在潔淨平面操作。試件互插困難應先排除基面不平與部件方向錯置，不能以擠變形、只用單一葉片或吊起時碰合代替查驗。",
+    "optionExplanations": [
+      "強壓不會產生核准榫合",
+      "上下葉片有互配形制",
+      "把未成片的工序移到空中也不好查",
+      "正確：恢復核准裝配環境與兩類槽口配合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rockfon Magna T-Cell 開放格孔原廠安裝手冊",
+        "url": "https://www.rockfon.com/siteassets/rockfon-na/installation/install-guide/rockfon-magna-t-cell-open-plenum-ceiling-system-installation-guide.pdf?f=20180604211413#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3424",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3424,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花選型與配接查驗",
+    "question": "Rockfon 散供格葉上仍有可撕塑膠膜。工班打算先全部組成立體格，最後用鉗子拉出每個交叉點的膜。原廠指出較妥的工序是？",
+    "options": [
+      "可撕膜於組裝前去除，再檢查葉片及交叉槽",
+      "等葉片全部卡合才拆膜",
+      "面板不得拆任何塑膠膜",
+      "以相容膠水把可撕膜固定成最終表面"
+    ],
+    "answer": 0,
+    "solution": "角色為暫時表面保護膜時，原廠指示在彼此交錯組成格前剝除。格孔交叉配合之後，膜可能被卡在槽底，既不易完整移出也可能影響外觀。查組片品質時宜確認交叉處無殘留，勿把包膜當成飾面。",
+    "explanation": "角色為暫時表面保護膜時，原廠指示在彼此交錯組成格前剝除。格孔交叉配合之後，膜可能被卡在槽底，既不易完整移出也可能影響外觀。查組片品質時宜確認交叉處無殘留，勿把包膜當成飾面。",
+    "optionExplanations": [
+      "正確：符合明列的去膜時點",
+      "膜會被相交處夾進去",
+      "可撕膜與永久塗裝不是同一材料",
+      "原廠未將包膜當永久膠接層"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rockfon Magna T-Cell 開放格孔原廠安裝手冊",
+        "url": "https://www.rockfon.com/siteassets/rockfon-na/installation/install-guide/rockfon-magna-t-cell-open-plenum-ceiling-system-installation-guide.pdf?f=20180604211413#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3425",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3425,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花選型與配接查驗",
+    "question": "Rockfon 設計變更把浮島外圈從 Edge Cap 改為 Infinity。外圈廠圖只把標題改名，仍畫同一個卡在腹板罩頂的截面。何者恰當？",
+    "options": [
+      "兩者用途為收邊就能共用全部細部",
+      "應重核 Infinity 的專案核准配件和與格架的斷面介面",
+      "可以只換型材顏色做區別",
+      "用外圈總長相同判定替代已核准"
+    ],
+    "answer": 1,
+    "solution": "原廠資料把 Edge Cap 和 Infinity 分列為兩種浮島周邊做法，配件與方格天花相接的位置不同。替代申請要以更改後剖面和核准零件為基礎，不能只更改標題或從周長相同推定原本的接法仍可施工。",
+    "explanation": "原廠資料把 Edge Cap 和 Infinity 分列為兩種浮島周邊做法，配件與方格天花相接的位置不同。替代申請要以更改後剖面和核准零件為基礎，不能只更改標題或從周長相同推定原本的接法仍可施工。",
+    "optionExplanations": [
+      "同一用途不代表截面相容",
+      "正確：把邊型更動反映到實際配件和施工圖",
+      "顏色不會改善不同形制的界面",
+      "長度相同仍可能有完全不同的構件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rockfon Magna T-Cell 開放格孔原廠安裝手冊",
+        "url": "https://www.rockfon.com/siteassets/rockfon-na/installation/install-guide/rockfon-magna-t-cell-open-plenum-ceiling-system-installation-guide.pdf?f=20180604211413#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3426",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3426,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花選型與配接查驗",
+    "question": "Rockfon Magna T-Cell 區域照明須用單格填板搭配，採購員只寫填板總數但沒寫核准燈具開口直徑。哪項合宜？",
+    "options": [
+      "只到現場再由一般清潔工估開口",
+      "用全幅 24×48 吋板代入所有單格",
+      "依格位表確認填板裝在指定單格，訂製文件明列設備開口",
+      "與燈有關便完全不用查格孔模數"
+    ],
+    "answer": 2,
+    "solution": "資料把格內填板列為裝入指定單格、用來整合設備開口的零件，並要求訂料時註明孔尺寸。只點張數無法證明每片對應的格位及開孔，同一案多種燈款還須逐件對到核准的整合圖。",
+    "explanation": "資料把格內填板列為裝入指定單格、用來整合設備開口的零件，並要求訂料時註明孔尺寸。只點張數無法證明每片對應的格位及開孔，同一案多種燈款還須逐件對到核准的整合圖。",
+    "optionExplanations": [
+      "估孔沒有核准設備資訊",
+      "全板外廓與單格填板範圍不相同",
+      "正確：對格位及開孔兩項分別送審",
+      "燈具界面仍要與實際格孔吻合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rockfon Magna T-Cell 開放格孔技術資料",
+        "url": "https://www.rockfon.com/siteassets/rockfon-na/datasheet/rockfon-magna-t-cell-open-plenum-ceiling-system-datasheet.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3427",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3427,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花選型與配接查驗",
+    "question": "Rockfon 反射陽極格翼沾到不明污跡，班組拿常用磨粉要先在主要視線區刷拭。應如何改作？",
+    "options": [
+      "磨粉會讓全片光澤統一所以直接用",
+      "先大量浸濕完成面再選藥劑",
+      "只查窗戶可見照度即可",
+      "依原廠採溫和非研磨劑，小區隱蔽處試驗再少量以柔材處理"
+    ],
+    "answer": 3,
+    "solution": "原廠要求清潔劑要溫和且不磨蝕，並在安裝後看不到的位置試驗是否相容，合適時才使用必要量及柔軟乾淨材料。主要視角直接研磨可能造成刮痕、褪變及失光，後續很難用局部補色使其一致。",
+    "explanation": "原廠要求清潔劑要溫和且不磨蝕，並在安裝後看不到的位置試驗是否相容，合適時才使用必要量及柔軟乾淨材料。主要視角直接研磨可能造成刮痕、褪變及失光，後續很難用局部補色使其一致。",
+    "optionExplanations": [
+      "磨粉會傷及原飾面",
+      "原廠明示不要整件泡濕",
+      "照度不能證明清潔材料相容",
+      "正確：涵蓋試驗位置、藥劑及柔軟工具"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rockfon Magna T-Cell 開放格孔原廠安裝手冊",
+        "url": "https://www.rockfon.com/siteassets/rockfon-na/installation/install-guide/rockfon-magna-t-cell-open-plenum-ceiling-system-installation-guide.pdf?f=20180604211413#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3428",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3428,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花選型與配接查驗",
+    "question": "Rockfon 型錄的鋼製 4×4 吋格名義開口 76%，6×6 吋格名義開口 86%。各以相同名義總面 2.40 m² 比較，不含外圍改動，後者理論開口面積多多少？",
+    "options": [
+      "0.24 m²",
+      "0.10 m²",
+      "1.824 m²",
+      "2.064 m²"
+    ],
+    "answer": 0,
+    "solution": "兩款的名義開口率差十個百分點，乘相同參照面積二點四平方公尺，就是零點二四平方公尺。這是型錄標稱幾何指標之差，不可當成現場的有效送風量、設備覆蓋安全數據或載重值。",
+    "explanation": "兩款的名義開口率差十個百分點，乘相同參照面積二點四平方公尺，就是零點二四平方公尺。這是型錄標稱幾何指標之差，不可當成現場的有效送風量、設備覆蓋安全數據或載重值。",
+    "optionExplanations": [
+      "正確：用開口率差乘相同總面積",
+      "只取百分比換小數未乘面積",
+      "是百分之七十六那款的開口絕對量",
+      "是百分之八十六那款的開口絕對量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rockfon Magna T-Cell 開放格孔技術資料",
+        "url": "https://www.rockfon.com/siteassets/rockfon-na/datasheet/rockfon-magna-t-cell-open-plenum-ceiling-system-datasheet.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3429",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3429,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花選型與配接查驗",
+    "question": "Rockfon 設備區型錄所列鋼製面板型號含 24×48 與 6×6 兩組數字。收料員據此把吊頂格架也排成每格 6 吋。哪項材料檢點正確？",
+    "options": [
+      "兩組數字同為面板總長寬",
+      "24×48 是整片規格，6×6 是片內單格，須按核准圖分別對回",
+      "24×48 是開口率的分子及分母",
+      "6×6 表示箱裝件數，無幾何用途"
+    ],
+    "answer": 1,
+    "solution": "原廠型號欄同時用面板尺寸和單格尺寸表示料件，例如一張二乘四英尺的板面內有六吋格孔。一個設定用來對承架模組，另一個影響外觀節奏及格孔；收料表不可混寫為同一種方格尺寸。",
+    "explanation": "原廠型號欄同時用面板尺寸和單格尺寸表示料件，例如一張二乘四英尺的板面內有六吋格孔。一個設定用來對承架模組，另一個影響外觀節奏及格孔；收料表不可混寫為同一種方格尺寸。",
+    "optionExplanations": [
+      "第一組是成片，第二組是內格",
+      "正確：正確辨識兩次幾何查驗的基準",
+      "兩組是長度而不是面積比例",
+      "片內格孔仍會影響外觀及配套"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rockfon Magna T-Cell 開放格孔技術資料",
+        "url": "https://www.rockfon.com/siteassets/rockfon-na/datasheet/rockfon-magna-t-cell-open-plenum-ceiling-system-datasheet.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3430",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3430,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花選型與配接查驗",
+    "question": "Rockfon 浮島周邊從上方休息區也可見。報價單把原核准全周塗裝的牆角型材替成同長僅外側完成漆的型材。外露面查驗如何寫？",
+    "options": [
+      "只驗十二英尺長，就當加工等同",
+      "視為同款，反面由燈影遮住即可",
+      "核對兩種斷面及塗裝面差異，從已定可見方向查必要表面",
+      "在另一種型材上補相近色即可不重新送審"
+    ],
+    "answer": 2,
+    "solution": "資料表把全周塗裝的牆角型材與僅外側做完成面的版本分項列出，截面也不同。兩種相同長度不能使飾面覆蓋與就位輪廓等同；高低雙方向都可見時，更應用核准斷面與封樣比對。",
+    "explanation": "資料表把全周塗裝的牆角型材與僅外側做完成面的版本分項列出，截面也不同。兩種相同長度不能使飾面覆蓋與就位輪廓等同；高低雙方向都可見時，更應用核准斷面與封樣比對。",
+    "optionExplanations": [
+      "相同料長不代表配接及塗層面數相同",
+      "燈影不是完成材料的品質保證",
+      "正確：涵蓋斷面與實際可見的表面條件",
+      "現場補漆不是已核准型式的直接替代"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rockfon Magna T-Cell 開放格孔技術資料",
+        "url": "https://www.rockfon.com/siteassets/rockfon-na/datasheet/rockfon-magna-t-cell-open-plenum-ceiling-system-datasheet.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3431",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3431,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開放格孔天花選型與配接查驗",
+    "question": "Rockfon 開放格孔天花的深度標稱 2 吋、葉片可見面 9/16 吋；採購單將這兩值對調，並稱用開口率可事後推回。應怎麼覆核？",
+    "options": [
+      "營造料表只留開口百分比就可",
+      "兩尺寸互相乘積一樣即可接受",
+      "把 2 吋當作每片板的總模距",
+      "依原廠圖分列垂向格深和葉片的可見面寬，查截面而非用開口率反推"
+    ],
+    "answer": 3,
+    "solution": "原廠技術表分別列格翼垂直深度和葉片正面寬度。兩者共同影響斜看輪廓但不是交換尺寸，同一開口率也未必唯一決定遮蔽深度。材料單應保留兩個不同的尺寸欄位，並以指定截面與封樣檢驗。",
+    "explanation": "原廠技術表分別列格翼垂直深度和葉片正面寬度。兩者共同影響斜看輪廓但不是交換尺寸，同一開口率也未必唯一決定遮蔽深度。材料單應保留兩個不同的尺寸欄位，並以指定截面與封樣檢驗。",
+    "optionExplanations": [
+      "開口率沒有兩向截面的完整資料",
+      "乘積相同不表示翼深與面寬正確",
+      "格深不是面板外廓或格孔的中心距",
+      "正確：依各自測量方向核對實體形狀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rockfon Magna T-Cell 開放格孔技術資料",
+        "url": "https://www.rockfon.com/siteassets/rockfon-na/datasheet/rockfon-magna-t-cell-open-plenum-ceiling-system-datasheet.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2676",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2676,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：熱量平衡",
+    "question": "某牆體熱箱試驗已達穩態。計量室總供熱 190 W，熱箱壁向外逸熱 13 W，試件周邊另有 17 W 走試件以外的路徑。忽略其他熱流，穿過試件的熱率是多少？",
+    "options": [
+      "190 W",
+      "160 W",
+      "203 W",
+      "220 W"
+    ],
+    "answer": 1,
+    "solution": "瓦特表示每一秒的熱能轉移量。計量室的固定供熱用於補償所有離開該室的熱率，所以不能全部歸到試驗牆體。先把題示兩條方向向外、且未通過試件的熱率扣掉，剩下的才是該牆在這個工況的淨傳熱量。",
+    "explanation": "瓦特表示每一秒的熱能轉移量。計量室的固定供熱用於補償所有離開該室的熱率，所以不能全部歸到試驗牆體。先把題示兩條方向向外、且未通過試件的熱率扣掉，剩下的才是該牆在這個工況的淨傳熱量。",
+    "optionExplanations": [
+      "把總輸入誤當成試件的淨熱率",
+      "正確：扣除沿箱壁及試件周邊的兩項損失",
+      "箱壁損失的符號用反且未計周邊",
+      "將兩項向外的損失加至輸入，方向錯誤"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1363-24：熱箱法量測建築材料及外殼組件",
+        "url": "https://store.astm.org/c1363-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2677",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2677,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：熱量平衡",
+    "question": "熱箱暖側的電加熱器讀 165 W；另有馬達及風扇耗電 15 W，題設此功率全在計量室內成為熱且未算入加熱器讀數。箱壁與旁路合計向外帶走 22 W。穩態的試件熱率為何？",
+    "options": [
+      "143 W",
+      "150 W",
+      "158 W",
+      "202 W"
+    ],
+    "answer": 2,
+    "solution": "先確定能量平衡的範圍。馬達和風扇的電力依題意在量測室內變成熱，且儀器給的是獨立於風扇的加熱器讀值，因此需把兩種能量輸入相加。離開量測室但未通過試件的合計損失再扣除，得到試件的熱率。",
+    "explanation": "先確定能量平衡的範圍。馬達和風扇的電力依題意在量測室內變成熱，且儀器給的是獨立於風扇的加熱器讀值，因此需把兩種能量輸入相加。離開量測室但未通過試件的合計損失再扣除，得到試件的熱率。",
+    "optionExplanations": [
+      "只用加熱器供熱，漏了室內風扇產熱",
+      "兩個電功率相減，而且沒有扣寄生散熱",
+      "正確：加熱器加風扇再減掉總寄生損失",
+      "把應扣的向外損失當成額外輸入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oak Ridge National Laboratory：大型環境模擬熱箱與計量平衡，圖 4",
+        "url": "https://info.ornl.gov/sites/publications/Files/Pub125791.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2678",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2678,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：熱量平衡",
+    "question": "對某穩態實驗箱取正號為「熱離開計量室」。加熱輸入 102 W，校正後的箱壁熱流是 −8 W，支架旁路是 +10 W。除這三項及試件以外無他項。求由計量室通過試件的熱率。",
+    "options": [
+      "100 W",
+      "84 W",
+      "104 W",
+      "120 W"
+    ],
+    "answer": 0,
+    "solution": "負號已規定是熱進入計量室，不能當成另一筆向外損失。以該室為控制體，試件熱率與兩個有號的非試件熱率相加後，等於輸入功率。將非試件兩項移至式子另一邊，才能得到包含反向箱壁補熱後的正確結果。",
+    "explanation": "負號已規定是熱進入計量室，不能當成另一筆向外損失。以該室為控制體，試件熱率與兩個有號的非試件熱率相加後，等於輸入功率。將非試件兩項移至式子另一邊，才能得到包含反向箱壁補熱後的正確結果。",
+    "optionExplanations": [
+      "正確：扣掉正十瓦並把負八瓦移項為補熱",
+      "把兩個非試件熱流都當成向外",
+      "對淨向外的兩瓦取錯符號",
+      "將兩項非試件熱流的量值都當補熱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1363-24：熱箱法量測建築材料及外殼組件",
+        "url": "https://store.astm.org/c1363-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2679",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2679,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：熱量平衡",
+    "question": "測一個小型構件時，周圍填板也直接連通熱箱冷熱兩側。穩態總供熱為 208 W，已知箱壁散熱 12 W、填板熱率 66 W，其他邊緣旁通另扣 10 W。若構件有效受測面積 4 m²、環境溫差 20 K，求構件 U 值。",
+    "options": [
+      "2.60 W/(m²·K)",
+      "2.33 W/(m²·K)",
+      "0.75 W/(m²·K)",
+      "1.50 W/(m²·K)"
+    ],
+    "answer": 3,
+    "solution": "題設的小構件不佔整個箱口，填板、箱壁及夾具的熱流都不是受測構件的熱率。把各項不重疊的旁路量從總供熱中扣掉，淨值是一百二十瓦，再以構件的有效測試面積和環境溫差標準化，所得量才可作為題設的構件熱傳透率。",
+    "explanation": "題設的小構件不佔整個箱口，填板、箱壁及夾具的熱流都不是受測構件的熱率。把各項不重疊的旁路量從總供熱中扣掉，淨值是一百二十瓦，再以構件的有效測試面積和環境溫差標準化，所得量才可作為題設的構件熱傳透率。",
+    "optionExplanations": [
+      "用總供熱除以構件面積和溫差",
+      "漏扣填板熱率，誤計為構件表現",
+      "對淨熱率再多除一倍",
+      "正確：淨熱率一百二十瓦除以四乘二十"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1363-24：熱箱法量測建築材料及外殼組件",
+        "url": "https://store.astm.org/c1363-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2680",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2680,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：熱量平衡",
+    "question": "同一試驗已換上具已知熱性能的基準板，在數組溫差下測得的淨傳熱仍一致偏高。設備操作者應優先做什麼？",
+    "options": [
+      "挑選量值最高的一組當成真值",
+      "檢查計量室壁與夾框旁路的修正模型，並用基準板複驗",
+      "沿用側路修正只重命名試驗報告",
+      "把偏差全歸因於之後才裝入的實際試件"
+    ],
+    "answer": 1,
+    "solution": "熱箱基準試驗有可供獨立比較的板材表現，可區分儀器及非試件熱流的問題，並非用來替實品加分。若偏高在數種工況重現，應檢查是否漏掉箱體散熱、邊旁熱流或輸入量計量；修改後仍要用基準資料確認。",
+    "explanation": "熱箱基準試驗有可供獨立比較的板材表現，可區分儀器及非試件熱流的問題，並非用來替實品加分。若偏高在數種工況重現，應檢查是否漏掉箱體散熱、邊旁熱流或輸入量計量；修改後仍要用基準資料確認。",
+    "optionExplanations": [
+      "較高結果沒有比交叉比對更可靠",
+      "正確：先查會混入淨熱流的設備路徑，再驗證",
+      "名稱不能消除重現的系統偏差",
+      "實際試件尚未裝入，不能造成此偏差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1363-24：熱箱法量測建築材料及外殼組件",
+        "url": "https://store.astm.org/c1363-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2681",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2681,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：熱量平衡",
+    "question": "兩次熱箱測試使用同一標準板，箱壁散熱率由 7 W 升為 19 W。兩次都以同一風速與冷熱設定進行，試件淨熱率不變，其他散熱相同。第二次維持穩態所需的總供熱比第一次如何？",
+    "options": [
+      "降低 12 W",
+      "提高 26 W",
+      "提高 12 W",
+      "完全不變"
+    ],
+    "answer": 2,
+    "solution": "在壁板傳熱保持固定時，穩定計量室溫度所需的供熱仍會受設備箱壁自身散熱影響。第二次的箱壁向外多流失十二瓦，同量的牆體淨熱又沒有下降，故必須多補這筆流失，不能把增加的總供熱當成牆體性能變差。",
+    "explanation": "在壁板傳熱保持固定時，穩定計量室溫度所需的供熱仍會受設備箱壁自身散熱影響。第二次的箱壁向外多流失十二瓦，同量的牆體淨熱又沒有下降，故必須多補這筆流失，不能把增加的總供熱當成牆體性能變差。",
+    "optionExplanations": [
+      "將必須補償的額外熱損失減掉",
+      "將兩次的箱壁熱率加總，而非找差額",
+      "正確：差在箱壁，故用兩次箱壁熱損失相減",
+      "忽略了題定箱壁散熱變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oak Ridge National Laboratory：大型環境模擬熱箱與計量平衡，圖 4",
+        "url": "https://info.ornl.gov/sites/publications/Files/Pub125791.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2682",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2682,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：測試邊界",
+    "question": "有一座受控的熱箱，把周圍護室調到接近計量室溫度。此調整主要要控制哪一項熱交換？",
+    "options": [
+      "增加試件指定冷熱溫差",
+      "讓試件本身完全絕熱",
+      "縮短既有試件的熱傳路徑",
+      "降低計量室箱壁兩側的溫差與相應寄生熱流"
+    ],
+    "answer": 3,
+    "solution": "護室包在計量室外側，目的是減少用於測量的箱體邊界所漏失或獲得的熱。它與真正施加於牆體兩面的冷熱環境不同；使箱壁兩側溫度靠近，可讓計量室的能量收支更能反映試件傳熱，但實際上仍可能需要小量校正。",
+    "explanation": "護室包在計量室外側，目的是減少用於測量的箱體邊界所漏失或獲得的熱。它與真正施加於牆體兩面的冷熱環境不同；使箱壁兩側溫度靠近，可讓計量室的能量收支更能反映試件傳熱，但實際上仍可能需要小量校正。",
+    "optionExplanations": [
+      "護室接近暖側不代表要拉大試件的指定溫差",
+      "試件仍應允許其既有構造傳熱",
+      "並未縮短材料厚度或替換路徑",
+      "正確：把控制集中在計量室非測試邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oak Ridge National Laboratory：大型環境模擬熱箱與計量平衡，圖 4",
+        "url": "https://info.ornl.gov/sites/publications/Files/Pub125791.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2683",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2683,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：測試邊界",
+    "question": "同一台可轉動熱箱原先只完成垂直牆體工況的設備驗證。實驗室打算旋轉設備，量測水平屋頂構件。依 ASTM C1363-24 的對比原則，最先還要做什麼？",
+    "options": [
+      "以已知熱阻試件，在新方向驗證該熱箱表現",
+      "保留牆體驗證，不必確認屋頂方向",
+      "先假設熱向上與向下的空氣層表現必相同",
+      "只確認儀表顯示單位，不需查熱量平衡"
+    ],
+    "answer": 0,
+    "solution": "在新的姿態下，箱內的空氣作用與設備寄生熱傳可能不同。這個方法要求使用欲測的安裝方向驗證設備，並以已知熱阻的參考試件做比較。已有的牆體資料可供參考，但不能未加檢查就當成旋轉後已經完成的驗證。",
+    "explanation": "在新的姿態下，箱內的空氣作用與設備寄生熱傳可能不同。這個方法要求使用欲測的安裝方向驗證設備，並以已知熱阻的參考試件做比較。已有的牆體資料可供參考，但不能未加檢查就當成旋轉後已經完成的驗證。",
+    "optionExplanations": [
+      "正確：應在預定方向先完成設備核對",
+      "兩種方向不能只用一次驗證替代",
+      "空氣層受重力與傳熱方向影響，不宜保證相同",
+      "單位檢查不足以證實設備的熱流測量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1363-24：熱箱法量測建築材料及外殼組件",
+        "url": "https://store.astm.org/c1363-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2684",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2684,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：測試邊界",
+    "question": "熱箱放入一個室內側抹面較厚的構件。兩室空氣讀數已到目標溫度，但過去四小時試件表面讀值與加熱功率一直漂移。若要按題意得到穩態 U 值，如何處理？",
+    "options": [
+      "以此刻箱內空氣溫差直接發布",
+      "繼續達成所要求的穩定條件，再以合適區段求熱率",
+      "將四小時最高輸入視為所有時間的恆定熱率",
+      "把抹面面層的熱容量直接從 U 值扣掉"
+    ],
+    "answer": 1,
+    "solution": "空氣溫度到達設定值，只能說明兩側環境開始接近預定工況。試件表面與輸入仍在有方向地變化，表示熱的儲存或其他非穩態因素可能仍存在。應按試驗的穩定性要求查實，再據足夠穩定的量測區段分析熱傳。",
+    "explanation": "空氣溫度到達設定值，只能說明兩側環境開始接近預定工況。試件表面與輸入仍在有方向地變化，表示熱的儲存或其他非穩態因素可能仍存在。應按試驗的穩定性要求查實，再據足夠穩定的量測區段分析熱傳。",
+    "optionExplanations": [
+      "環境讀值單獨不能證明整套試驗達穩態",
+      "正確：以表面及輸入的穩定趨勢共同檢查",
+      "尖峰不是穩態能量平衡的依據",
+      "熱容量和熱傳透率的物理量不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1363-24：熱箱法量測建築材料及外殼組件",
+        "url": "https://store.astm.org/c1363-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2685",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2685,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：測試邊界",
+    "question": "設計師收到穩態熱箱報告，要求廠商同時證明該外牆能抵抗風壓造成的外氣穿流。只依 ASTM C1363-24 的這份報告，哪種判斷合理？",
+    "options": [
+      "穩態熱箱試驗已直接給出所有壓力下的漏氣率",
+      "只要試件很厚便可視為完全氣密",
+      "不應當成氣密測試；常規程序不含刻意讓空氣穿越試件",
+      "用 U 值倒數即可求不同風壓下的漏氣量"
+    ],
+    "answer": 2,
+    "solution": "穩態熱箱是以受控的條件量測構件的傳熱，該文件的範圍不容許測試時刻意導入穿過試件的空氣或水分輸送。若設計需求是找出壓差與漏氣率的關係，應另外查驗對應的氣密試驗與其試壓條件，不能拿熱阻替代。",
+    "explanation": "穩態熱箱是以受控的條件量測構件的傳熱，該文件的範圍不容許測試時刻意導入穿過試件的空氣或水分輸送。若設計需求是找出壓差與漏氣率的關係，應另外查驗對應的氣密試驗與其試壓條件，不能拿熱阻替代。",
+    "optionExplanations": [
+      "試驗的實際輸出不是風壓下漏氣量",
+      "厚度不能用來判定是否存在接縫漏氣",
+      "正確：測試範圍和要證明的機制不同",
+      "總熱阻與風壓流量不是倒數關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1363-24：熱箱法量測建築材料及外殼組件",
+        "url": "https://store.astm.org/c1363-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2686",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2686,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：測試邊界",
+    "question": "一份牆組件 U 值是按穩態熱箱試驗得到的；有人用它直接報告這座牆在日夜室外溫度起伏下的尖峰延遲小時數。哪一種方式較適切？",
+    "options": [
+      "可用固定 U 值表示指定工況的熱傳，但尖峰延遲要用動態證據或適宜模型",
+      "將 U 值轉成公制後就是延遲時間",
+      "熱阻越小，所有構造的遲滯時間必定越長",
+      "直接以試件表面達到設定值的第一分鐘作日夜延遲"
+    ],
+    "answer": 0,
+    "solution": "固定環境下的熱率提供的是穩定後傳熱能力，不涵蓋構件如何在整天的變動環境裡吸熱、放熱及平移尖峰時刻。若要定量相位延遲，需具備動態量測或可描述熱容量等參數的模型，並以專案相符的週期、構造與外界條件評估。",
+    "explanation": "固定環境下的熱率提供的是穩定後傳熱能力，不涵蓋構件如何在整天的變動環境裡吸熱、放熱及平移尖峰時刻。若要定量相位延遲，需具備動態量測或可描述熱容量等參數的模型，並以專案相符的週期、構造與外界條件評估。",
+    "optionExplanations": [
+      "正確：把穩態傳熱與動態延遲分開",
+      "兩者單位和意義不同，不能改單位得到",
+      "單靠熱阻沒有足夠的熱容量及位置資訊",
+      "器材起始操作的時間不等於日夜相位差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1363-24：熱箱法量測建築材料及外殼組件",
+        "url": "https://store.astm.org/c1363-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2687",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2687,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：結果判讀",
+    "question": "同一組件在同一穩態有淨熱通量 12 W/m²。兩側環境溫差為 30 K，兩側試件表面平均溫差為 24 K。題設以各自溫差定義係數，哪一組正確？",
+    "options": [
+      "空氣到空氣 0.50，表面到表面 0.40 W/(m²·K)",
+      "兩者同為 0.40 W/(m²·K)",
+      "兩者同為 0.50 W/(m²·K)",
+      "空氣到空氣 0.40，表面到表面 0.50 W/(m²·K)"
+    ],
+    "answer": 3,
+    "solution": "兩個係數使用同一單位面積的傳熱量，但歸一化時的溫差定義不同。空氣到空氣把表面與環境間的換熱包括在整體影響內，分母取環境溫差；表面到表面只取構件兩面讀值。故本例前者的分母較大，算出的係數較小。",
+    "explanation": "兩個係數使用同一單位面積的傳熱量，但歸一化時的溫差定義不同。空氣到空氣把表面與環境間的換熱包括在整體影響內，分母取環境溫差；表面到表面只取構件兩面讀值。故本例前者的分母較大，算出的係數較小。",
+    "optionExplanations": [
+      "兩種溫差對應的係數對調",
+      "只有空氣到空氣使用三十度溫差",
+      "只有表面到表面使用二十四度溫差",
+      "正確：十二各除以三十及二十四依序得到"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST/建築研究報告：窗組件熱傳透率與表面熱傳定義",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir87-3569.pdf#page=111"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2688",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2688,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：結果判讀",
+    "question": "監測組的熱箱計量範圍是 2.0 m × 3.2 m，試件外框總尺寸 2.4 m × 3.6 m。熱率 96 W 已扣旁路，且僅對應計量區，兩側環境溫差 25 K。按這個量測範圍求 U 值。",
+    "options": [
+      "0.44 W/(m²·K)",
+      "0.60 W/(m²·K)",
+      "3.84 W/(m²·K)",
+      "15.00 W/(m²·K)"
+    ],
+    "answer": 1,
+    "solution": "已扣損失的熱率只代表量測口所涵蓋的面積，並未包含整塊試件外框。把總熱率除以相符的計量面積，得到每平方公尺的熱通量，再除以環境溫差便得到熱傳透率。不可把較大的試件外框面積放進分母來稀釋結果。",
+    "explanation": "已扣損失的熱率只代表量測口所涵蓋的面積，並未包含整塊試件外框。把總熱率除以相符的計量面積，得到每平方公尺的熱通量，再除以環境溫差便得到熱傳透率。不可把較大的試件外框面積放進分母來稀釋結果。",
+    "optionExplanations": [
+      "用了外框總面積，量測範圍不相符",
+      "正確：熱率除以六點四及二十五",
+      "只除溫差，未除量測面積",
+      "只除量測面積，未除環境溫差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oak Ridge National Laboratory：大型環境模擬熱箱與計量平衡，圖 4",
+        "url": "https://info.ornl.gov/sites/publications/Files/Pub125791.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2689",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2689,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：結果判讀",
+    "question": "兩片幕牆板測試範圍均為 6 m²。甲在溫差 24 K 量到 60 W 淨熱率；乙在溫差 30 K 量到 63 W。題設許可用各自工況的熱傳透率比較，哪項成立？",
+    "options": [
+      "甲較小，因為六十瓦低於六十三瓦",
+      "兩者相同，因試件受測面積等大",
+      "乙較小，約 0.35 W/(m²·K)",
+      "乙較小，約 2.10 W/(m²·K)"
+    ],
+    "answer": 2,
+    "solution": "比較不同工況的傳熱表現應先將熱率除以所測面積及溫差。甲約為零點四二，乙約為零點三五。乙雖然收支表上的熱率略高，但試驗溫差更大，不能將瓦數當成係數。此判斷只比較題設工況，不外推到所有溫度。",
+    "explanation": "比較不同工況的傳熱表現應先將熱率除以所測面積及溫差。甲約為零點四二，乙約為零點三五。乙雖然收支表上的熱率略高，但試驗溫差更大，不能將瓦數當成係數。此判斷只比較題設工況，不外推到所有溫度。",
+    "optionExplanations": [
+      "只比較總熱率，未考量不同溫差",
+      "同面積不保證等熱率與等溫差的比例",
+      "正確：用六十三瓦除以六平方公尺及三十度溫差",
+      "只除三十度溫差，漏除面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST/建築研究報告：窗組件熱傳透率與表面熱傳定義",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir87-3569.pdf#page=111"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2690",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2690,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：結果判讀",
+    "question": "幕牆分成三塊等面積區域，在同一穩態的淨熱通量分別 7、8、21 W/m²。假設各區數據完全代表全區且無其他漏熱，整片平均熱通量為多少？",
+    "options": [
+      "8 W/m²",
+      "36 W/m²",
+      "9 W/m²",
+      "12 W/m²"
+    ],
+    "answer": 3,
+    "solution": "先辨別熱通量是一個面積強度值。全牆的熱率應由各區熱通量乘上各自面積後相加，再除以總面積。三區的面積相同，恰好可使用算術平均；第三區的較高熱通量仍是全牆不可略去的一部分。",
+    "explanation": "先辨別熱通量是一個面積強度值。全牆的熱率應由各區熱通量乘上各自面積後相加，再除以總面積。三區的面積相同，恰好可使用算術平均；第三區的較高熱通量仍是全牆不可略去的一部分。",
+    "optionExplanations": [
+      "只取其中一區的數值",
+      "把各區通量相加，未依總面積平均",
+      "誤用了與三區面積無關的分母",
+      "正確：三個等面積區的熱通量取算術平均"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oak Ridge National Laboratory：牆組件熱橋的試驗與解析方法比較",
+        "url": "https://impact.ornl.gov/en/publications/comparison-of-experimental-and-analytical-methods-to-evaluate-the/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2691",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2691,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：結果判讀",
+    "question": "實驗室對整牆的熱箱測試曾配置試件邊界的旁路熱流修正，也測到實際穿過牆內鋼骨的一部分熱。整理報告時，是不是應一併把鋼骨傳熱從整牆結果扣掉？",
+    "options": [
+      "不應把試件本身的鋼骨傳熱扣除；應區分構件內熱橋與設備旁路",
+      "應扣掉，因鋼骨不屬於外牆構件",
+      "應扣掉，因理想均質材料不含鋼骨",
+      "應把所有熱橋數值加到設備的箱壁熱損失"
+    ],
+    "answer": 0,
+    "solution": "報告如果標明測的是整個牆組件，牆內鋼骨就是裝入設備的實際構造之一，其熱傳是組件表現的一部分。修正項針對穿過試件以外路徑的熱流，例如夾持周邊。若需要另外描述均質隔熱材本身的性能，應另列試驗與測量邊界。",
+    "explanation": "報告如果標明測的是整個牆組件，牆內鋼骨就是裝入設備的實際構造之一，其熱傳是組件表現的一部分。修正項針對穿過試件以外路徑的熱流，例如夾持周邊。若需要另外描述均質隔熱材本身的性能，應另列試驗與測量邊界。",
+    "optionExplanations": [
+      "正確：以是否通過受測構造區分不同熱傳路徑",
+      "牆內鋼骨依題意是此試件的一部分",
+      "非均質組件仍可作為受測對象",
+      "構件內熱橋與箱壁損失應分開"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1363-24：熱箱法量測建築材料及外殼組件",
+        "url": "https://store.astm.org/c1363-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2692",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2692,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：結果判讀",
+    "question": "公共建築發包前收兩份熱箱報告：一份是在無板縫的小裁片，另一份整塊組件帶接縫、固定件與鋁框。兩者都把結果標成 U 值，哪個比較方式最妥當？",
+    "options": [
+      "比較數值即可；同一單位已保證邊界完全一樣",
+      "先確認是否都代表相同的組件範圍與試驗工況，再作性能比較",
+      "把無板縫試片的數值直接當成有接縫整牆的性能",
+      "只比較測試報告的頁數"
+    ],
+    "answer": 1,
+    "solution": "同一單位不代表量的是同樣範圍；有框接縫的組件可能包含小裁片沒有的額外傳熱路徑。應先確認框、縫、固定件以及受測面積是否納入，並核對兩側工況；若範圍不同，就不宜將數值當成同類型組件的直接排名。",
+    "explanation": "同一單位不代表量的是同樣範圍；有框接縫的組件可能包含小裁片沒有的額外傳熱路徑。應先確認框、縫、固定件以及受測面積是否納入，並核對兩側工況；若範圍不同，就不宜將數值當成同類型組件的直接排名。",
+    "optionExplanations": [
+      "單位一致不保證受測對象一致",
+      "正確：先對齊構造與量測條件再比數值",
+      "小試片無法單獨代表實際含接縫的構造",
+      "篇幅不能證明試件或工況一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oak Ridge National Laboratory：牆組件熱橋的試驗與解析方法比較",
+        "url": "https://impact.ornl.gov/en/publications/comparison-of-experimental-and-analytical-methods-to-evaluate-the/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2693",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2693,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：結果判讀",
+    "question": "某試件同日連測四次，依序得到 0.53、0.52、0.54、0.53 W/(m²·K)。設備之後以可追溯的參考板發現有一致正向偏差。下列敘述何者恰當？",
+    "options": [
+      "四組量值夠集中，證明量測無偏差",
+      "只把最高的 0.54 刪除，偏差必消失",
+      "集中顯示短期重複性較好，但不能代替基準板對系統偏差的檢查",
+      "用最小值 0.52 報告就能推翻偏差檢查"
+    ],
+    "answer": 2,
+    "solution": "同工況的重複讀值很接近，代表這幾次測量的離散程度不大。但整台儀器若以相同幅度高估，每次讀值仍可以很集中；測量偏差是否存在要與有效基準及熱路徑相互核對，而非挑一個較低結果便視為完成校正。",
+    "explanation": "同工況的重複讀值很接近，代表這幾次測量的離散程度不大。但整台儀器若以相同幅度高估，每次讀值仍可以很集中；測量偏差是否存在要與有效基準及熱路徑相互核對，而非挑一個較低結果便視為完成校正。",
+    "optionExplanations": [
+      "重複性良好和無偏差是不同判斷",
+      "刪除單筆無法處理一致的系統差",
+      "正確：基準的獨立比較才能檢出這種偏差",
+      "選最小數字不等於建立可追溯的修正"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1363-24：熱箱法量測建築材料及外殼組件",
+        "url": "https://store.astm.org/c1363-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2694",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2694,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：結果判讀",
+    "question": "同一批次的熱箱報告將 2.8 kWh 的「累積加熱能量」直接填在應填 W 的穩態平衡欄。若該能量是穩定 4 h 的獨立加熱器消耗，換算平均加熱功率為多少？",
+    "options": [
+      "0.7 W",
+      "11.2 kW",
+      "2,800 W",
+      "700 W"
+    ],
+    "answer": 3,
+    "solution": "千瓦小時是累積能量，瓦特是單位時間的能量率。把二點八千瓦小時除以四小時，得到零點七千瓦，再乘一千得到七百瓦。此資料只表示穩定時段的平均供熱功率，若還有風扇或寄生熱流，仍須在平衡中另依題目處理。",
+    "explanation": "千瓦小時是累積能量，瓦特是單位時間的能量率。把二點八千瓦小時除以四小時，得到零點七千瓦，再乘一千得到七百瓦。此資料只表示穩定時段的平均供熱功率，若還有風扇或寄生熱流，仍須在平衡中另依題目處理。",
+    "optionExplanations": [
+      "漏掉千瓦到瓦的一千倍換算",
+      "將能量乘以時間，不是功率",
+      "直接把累積能量數目當功率",
+      "正確：平均時間換算後是七百瓦"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oak Ridge National Laboratory：大型環境模擬熱箱與計量平衡，圖 4",
+        "url": "https://info.ornl.gov/sites/publications/Files/Pub125791.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2695",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2695,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱箱量測：測試邊界",
+    "question": "外牆兩方案都要在熱箱驗證，但一案含有凸出的外掛構件；實驗室現有的裝置只允許近似平面的試件。應如何認定可測的範圍？",
+    "options": [
+      "應確認可容納該代表性構造的裝置與安裝方式，或把尺寸受限結果明確限縮",
+      "把所有凸件切掉，也能不加註記認證該完整組件",
+      "試件只要通過箱口，測試結果便涵蓋所有尺寸系列",
+      "兩片近似平面的結果都可取代任何凸出構造"
+    ],
+    "answer": 0,
+    "solution": "熱箱能容納的凸出、凹入及整體尺寸與設備配置有關。切掉可能影響傳熱的部分，會改變實際受測的幾何與路徑。如果無法以既有工具量測完整代表構造，報告須說明試樣做了哪些簡化，避免把有限範圍的結果擴用。",
+    "explanation": "熱箱能容納的凸出、凹入及整體尺寸與設備配置有關。切掉可能影響傳熱的部分，會改變實際受測的幾何與路徑。如果無法以既有工具量測完整代表構造，報告須說明試樣做了哪些簡化，避免把有限範圍的結果擴用。",
+    "optionExplanations": [
+      "正確：以實際裝置能力及試件代表性界定試驗",
+      "未揭露的裁切會讓測試對象與報告聲稱不同",
+      "放得進去仍不能外推到所有尺寸變體",
+      "平面與凸出構造的邊界不能一概互換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1363-24：熱箱法量測建築材料及外殼組件",
+        "url": "https://store.astm.org/c1363-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3322",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3322,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "設計團隊認為一般觀光旅館已符合觀光旅館建築及設備標準，建築物便不必再檢討一般建築或衛生規定。依第三條，哪一解讀正確？",
+    "options": [
+      "專屬標準與有關建築、衛生及消防法令都應檢討",
+      "符合專屬標準後只需看旅館的名稱與等級",
+      "依專屬標準設計，與其不同的所有建築法規自動排除",
+      "僅國際觀光旅館須檢討衛生，一般觀光旅館不必"
+    ],
+    "answer": 0,
+    "solution": "第三條明定觀光旅館的建築設計、構造和設備，除了遵守本標準，亦應符合相關建築、衛生及消防法令。觀光旅館標準是加在特定使用上的要求，不能單憑符合該標準，便跳過其他適用的建築或設備審查。",
+    "explanation": "第三條明定觀光旅館的建築設計、構造和設備，除了遵守本標準，亦應符合相關建築、衛生及消防法令。觀光旅館標準是加在特定使用上的要求，不能單憑符合該標準，便跳過其他適用的建築或設備審查。",
+    "optionExplanations": [
+      "正確：專業標準與其他適用法規並行。",
+      "旅館名稱等級不會取代其他審查。",
+      "本條沒有廣泛排除其他建築規定。",
+      "本條未讓一般觀光旅館免除衛生規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館建築及設備標準》（K0110021）；現行版本民國 99/10/08，交通部交路字第0990008297號令、內政部台內營字第0990819907號令。版本與施行：99/10/10（第20條與中央法規標準法第13條）",
+    "explanationSources": [
+      {
+        "title": "觀光旅館建築及設備標準第3條（99/10/08）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=K0110021"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3323",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3323,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "新設觀光旅館基地位於住宅區，整幢供觀光旅館使用。容積率計算的總樓地板面積為一萬二千平方公尺，另有三千平方公尺不計容積，客房共七千平方公尺。僅依第五條比例，哪一判斷正確？",
+    "options": [
+      "達標，整幢旅館使用即可，不須再檢查比例",
+      "未達標，門檻為七千二百平方公尺",
+      "達標，客房七千已超過六千平方公尺",
+      "未達標，應把不計容積資料加入使門檻為九千"
+    ],
+    "answer": 1,
+    "solution": "第五條住宅區設有兩個並列要求：整幢供旅館使用，以及客房樓地板面積至少占計算容積率總樓地板面積六成。基數為一萬二千，乘六成是七千二百平方公尺，七千不足；不能把另列的不計容積面積加入此題基數。",
+    "explanation": "第五條住宅區設有兩個並列要求：整幢供旅館使用，以及客房樓地板面積至少占計算容積率總樓地板面積六成。基數為一萬二千，乘六成是七千二百平方公尺，七千不足；不能把另列的不計容積面積加入此題基數。",
+    "optionExplanations": [
+      "整幢使用不免除另列比例。",
+      "正確：正確選擇基數並計算六成。",
+      "用六千不是依題給基數的六成。",
+      "不計容積面積不能併入這一法定基數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館建築及設備標準》（K0110021）；現行版本民國 99/10/08，交通部交路字第0990008297號令、內政部台內營字第0990819907號令。版本與施行：99/10/10（第20條與中央法規標準法第13條）",
+    "explanationSources": [
+      {
+        "title": "觀光旅館建築及設備標準第5條（99/10/08）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5&pcode=K0110021"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3324",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3324,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "一間一般觀光旅館的旅客主要出入口在二樓，地面一樓僅作服務及其他出入口。依第六條，門廳及會客場所必須設在哪個樓層？",
+    "options": [
+      "可設在最高客房層，與旅客入口無關",
+      "會客場所只能放地下層，門廳位置不受規定",
+      "二樓，依旅客主要出入口所在樓層認定",
+      "一樓，因門廳永遠固定設在地面層"
+    ],
+    "answer": 2,
+    "solution": "第六條判斷位置不是固定採地面樓層名稱，而以旅客主要出入口位於何層為準，該樓層應同時設有門廳及會客場所。題目已把二樓確認為旅客主要入口，不能以服務入口在一樓便改變這一項的設計基準。",
+    "explanation": "第六條判斷位置不是固定採地面樓層名稱，而以旅客主要出入口位於何層為準，該樓層應同時設有門廳及會客場所。題目已把二樓確認為旅客主要入口，不能以服務入口在一樓便改變這一項的設計基準。",
+    "optionExplanations": [
+      "客房高低不決定門廳位置。",
+      "兩處都應設在旅客主要入口樓層。",
+      "正確：二樓是條文要求的對應樓層。",
+      "第六條並無一樓一律優先。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館建築及設備標準》（K0110021）；現行版本民國 99/10/08，交通部交路字第0990008297號令、內政部台內營字第0990819907號令。版本與施行：99/10/10（第20條與中央法規標準法第13條）",
+    "explanationSources": [
+      {
+        "title": "觀光旅館建築及設備標準第6條（99/10/08）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=6&pcode=K0110021"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3325",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3325,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "觀光旅館的後勤計畫同時處理乾式與濕式垃圾。只問建築及設備標準第七條的設施搭配，何者正確？",
+    "options": [
+      "乾式與濕式均只設一般開放桶即可",
+      "乾式需冷藏密閉；濕式使用開放桶",
+      "濕式有一般密閉箱就符本條，不需冷藏",
+      "乾式使用密閉式垃圾箱；濕式使用冷藏密閉式垃圾儲藏設備"
+    ],
+    "answer": 3,
+    "solution": "第七條依垃圾性質分別要求設備，乾式垃圾以密閉式垃圾箱處理，濕式垃圾以具有冷藏且密閉的儲藏設備處理。本題是設備分類，不能僅以樓地板面積或兩種垃圾平均產生量來代替這些設備條件。",
+    "explanation": "第七條依垃圾性質分別要求設備，乾式垃圾以密閉式垃圾箱處理，濕式垃圾以具有冷藏且密閉的儲藏設備處理。本題是設備分類，不能僅以樓地板面積或兩種垃圾平均產生量來代替這些設備條件。",
+    "optionExplanations": [
+      "兩類都有密閉要求。",
+      "冷藏密閉針對濕式，不能用開放桶。",
+      "濕式儲藏另須有冷藏功能。",
+      "正確：乾濕分類與設施功能都相符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館建築及設備標準》（K0110021）；現行版本民國 99/10/08，交通部交路字第0990008297號令、內政部台內營字第0990819907號令。版本與施行：99/10/10（第20條與中央法規標準法第13條）",
+    "explanationSources": [
+      {
+        "title": "觀光旅館建築及設備標準第7條（99/10/08）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=K0110021"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3326",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3326,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "一般觀光旅館設備檢討表只替公共用室設空調，認為客房可一律省略。依第八條，就標準列的空調範圍何者正確？",
+    "options": [
+      "客房及公共用室均應設中央系統或具類似功能的空調",
+      "只要求公共用室，客房不在第八條",
+      "客房只能用中央系統，公共用室則全無要求",
+      "只要求門外等候區使用機械空調"
+    ],
+    "answer": 0,
+    "solution": "第八條以客房及公共用室為規範對象，二者均應有中央系統或具類似功能的空氣調節設備。可選具相近功能的設備，不表示可把其中一類室內空間排除；旅館形式或各空間的獨立性也不是單獨免除依據。",
+    "explanation": "第八條以客房及公共用室為規範對象，二者均應有中央系統或具類似功能的空氣調節設備。可選具相近功能的設備，不表示可把其中一類室內空間排除；旅館形式或各空間的獨立性也不是單獨免除依據。",
+    "optionExplanations": [
+      "正確：正確保留兩個空間對象與系統選項。",
+      "客房亦是條文規範對象。",
+      "兩類皆受要求，且不只容許中央系統。",
+      "門外等候區不是條文指定的唯一對象。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館建築及設備標準》（K0110021）；現行版本民國 99/10/08，交通部交路字第0990008297號令、內政部台內營字第0990819907號令。版本與施行：99/10/10（第20條與中央法規標準法第13條）",
+    "explanationSources": [
+      {
+        "title": "觀光旅館建築及設備標準第8條（99/10/08）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=8&pcode=K0110021"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3327",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3327,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "新設觀光旅館三個客房樓層客房數分別為十九、二十及二十二間。依第十條，這三層至少要在哪些樓層各設一處備品室？",
+    "options": [
+      "任一層集中設一間即可",
+      "二十及二十二間的樓層",
+      "只有二十二間的樓層",
+      "三層全部，因全棟超過二十間"
+    ],
+    "answer": 1,
+    "solution": "第十條逐一檢查各客房層，而不是累計全棟房數；每層客房在二十間以上者，該層應設一處備品室。二十間本身已達門檻，二十二間也達到，十九間則未達本條所問門檻，不能只在另一層服務兩層。",
+    "explanation": "第十條逐一檢查各客房層，而不是累計全棟房數；每層客房在二十間以上者，該層應設一處備品室。二十間本身已達門檻，二十二間也達到，十九間則未達本條所問門檻，不能只在另一層服務兩層。",
+    "optionExplanations": [
+      "條文逐層要求一處，不得單以他層抵銷。",
+      "正確：逐層篩出兩個達門檻者。",
+      "漏算恰為二十間的樓層。",
+      "十九間樓層不因全棟合計而達標。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館建築及設備標準》（K0110021）；現行版本民國 99/10/08，交通部交路字第0990008297號令、內政部台內營字第0990819907號令。版本與施行：99/10/10（第20條與中央法規標準法第13條）",
+    "explanationSources": [
+      {
+        "title": "觀光旅館建築及設備標準第10條（99/10/08）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=10&pcode=K0110021"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3328",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3328,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "規劃者擬在觀光旅館地下室室內停車位旁設客房，並從停車空間直接開門進客房。依第十一條之一，該動線須怎麼修正？",
+    "options": [
+      "只需把入房門改為自動門，直接連通不受限制",
+      "同層才可直接相通，不同層才需區隔",
+      "客房與室內停車空間之間設公共空間區隔，不得直接相通",
+      "只需加門禁，客房仍可直接通向停車空間"
+    ],
+    "answer": 2,
+    "solution": "第十一條之一要求觀光旅館的客房與室內停車空間由公共空間區隔，禁止兩者直接連通。這是空間相鄰與動線的規則，不是門禁、門扇功能或樓層配置的選項；改變門種而仍直接相通，未解決法規所問的關係。",
+    "explanation": "第十一條之一要求觀光旅館的客房與室內停車空間由公共空間區隔，禁止兩者直接連通。這是空間相鄰與動線的規則，不是門禁、門扇功能或樓層配置的選項；改變門種而仍直接相通，未解決法規所問的關係。",
+    "optionExplanations": [
+      "自動門不能改變直接連通。",
+      "條文未設同一樓層的例外。",
+      "正確：公共空間與禁止直接連通皆被落實。",
+      "門禁不等於公共空間區隔。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館建築及設備標準》（K0110021）；現行版本民國 99/10/08，交通部交路字第0990008297號令、內政部台內營字第0990819907號令。版本與施行：99/10/10（第20條與中央法規標準法第13條）",
+    "explanationSources": [
+      {
+        "title": "觀光旅館建築及設備標準第11-1條（99/10/08）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=11-1&pcode=K0110021"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3329",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3329,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "新的國際觀光旅館不涉及既設旅館過渡規定。提案取消健身房改設游泳池，只依第十二條第一項判斷，何者正確？",
+    "options": [
+      "游泳池固定必設，健身房一向得酌設",
+      "兩者都是選設，設一項即可",
+      "兩者都是必設，取消健身房只會因泳池面積不足才不合",
+      "健身房是應附設項目，游泳池是得酌設項目，不得直接替代"
+    ],
+    "answer": 3,
+    "solution": "第十二條第一項把健身房列在國際觀光旅館應附設的設施清單，游泳池則列在得酌設的附屬設備。兩者同屬運動設施並不使其可互相替換；題目已排除歷史既設相關例外，也沒有要求一定要設游泳池。",
+    "explanation": "第十二條第一項把健身房列在國際觀光旅館應附設的設施清單，游泳池則列在得酌設的附屬設備。兩者同屬運動設施並不使其可互相替換；題目已排除歷史既設相關例外，也沒有要求一定要設游泳池。",
+    "optionExplanations": [
+      "將兩者法定地位顛倒。",
+      "誤將健身房當成可選。",
+      "游泳池不是本條固定必設項目。",
+      "正確：正確分類必設與酌設。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館建築及設備標準》（K0110021）；現行版本民國 99/10/08，交通部交路字第0990008297號令、內政部台內營字第0990819907號令。版本與施行：99/10/10（第20條與中央法規標準法第13條）",
+    "explanationSources": [
+      {
+        "title": "觀光旅館建築及設備標準第12條（99/10/08）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=K0110021"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3330",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3330,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "新設國際觀光旅館共一百一十八間客房，其供餐飲場所的淨面積目前是一百七十平方公尺。依第十二條第二項，最少還須增加多少淨面積？",
+    "options": [
+      "七平方公尺",
+      "零平方公尺",
+      "十平方公尺",
+      "七十七平方公尺"
+    ],
+    "answer": 0,
+    "solution": "第十二條第二項以客房數乘一點五平方公尺計供餐飲場所最低淨面積。一百一十八乘一點五為一百七十七，與目前一百七十相比還需增加七平方公尺；題目所問的是最低淨面積差額，不是容積樓地板面積差額。",
+    "explanation": "第十二條第二項以客房數乘一點五平方公尺計供餐飲場所最低淨面積。一百一十八乘一點五為一百七十七，與目前一百七十相比還需增加七平方公尺；題目所問的是最低淨面積差額，不是容積樓地板面積差額。",
+    "optionExplanations": [
+      "正確：先算最低一百七十七，再減現在的一百七十。",
+      "目前一百七十尚未達標。",
+      "無須整十進位，差額不是十。",
+      "誤算最低需求或將現有面積扣錯。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館建築及設備標準》（K0110021）；現行版本民國 99/10/08，交通部交路字第0990008297號令、內政部台內營字第0990819907號令。版本與施行：99/10/10（第20條與中央法規標準法第13條）",
+    "explanationSources": [
+      {
+        "title": "觀光旅館建築及設備標準第12條（99/10/08）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=K0110021"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3331",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3331,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "某國際觀光旅館有二十間單人房，其中十二間不含浴廁的淨面積正好十三平方公尺，其餘八間為十二點五。其雙人房、套房及其他條件另行檢視。僅就第十三條第二款的單人房部分，判斷為何？",
+    "options": [
+      "符合，只要用整棟所有客房作為分母即可",
+      "符合，十二間達十三平方公尺且正好占六成",
+      "不符合，等於十三平方公尺不能計入",
+      "不符合，所有單人房都必須十三平方公尺以上"
+    ],
+    "answer": 1,
+    "solution": "第十三條第二款以各式客房中至少六成的淨面積不小於對應標準為要求，浴廁不計。十二除以二十正好六成，十三平方公尺等於單人房的下限，故本項可列符合；不能改以全棟不同型式客房合計為單人房判斷分母。",
+    "explanation": "第十三條第二款以各式客房中至少六成的淨面積不小於對應標準為要求，浴廁不計。十二除以二十正好六成，十三平方公尺等於單人房的下限，故本項可列符合；不能改以全棟不同型式客房合計為單人房判斷分母。",
+    "optionExplanations": [
+      "不可跨房型替換計算分母。",
+      "正確：門檻均包含相等，且按房型計。",
+      "不小於含等於標準。",
+      "該款不是要求全部達此面積標準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館建築及設備標準》（K0110021）；現行版本民國 99/10/08，交通部交路字第0990008297號令、內政部台內營字第0990819907號令。版本與施行：99/10/10（第20條與中央法規標準法第13條）",
+    "explanationSources": [
+      {
+        "title": "觀光旅館建築及設備標準第13條（99/10/08）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=13&pcode=K0110021"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3332",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3332,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "一間國際觀光旅館依第十三條第三款被認定符合高層建築的窗戶例外，房間設有向戶外採光窗。業主遂建議每間房都不再各設專用浴廁。只看同款，何者適當？",
+    "options": [
+      "只需設專用浴廁但完全不看其淨面積",
+      "符合高層條件就改用一般觀光旅館的浴廁規格",
+      "窗戶例外不排除每房專用浴廁，也不取消其三點五平方公尺淨面積底線",
+      "窗戶例外自動讓專用浴廁可改為共用"
+    ],
+    "answer": 2,
+    "solution": "第十三條第三款的但書只放寬每間客房須有向戶外開設窗戶的要求，題中已可酌採向戶外採光的窗戶。它沒有放寬同款所規定的每間專用浴廁及三點五平方公尺淨面積，亦不改變旅館分類。",
+    "explanation": "第十三條第三款的但書只放寬每間客房須有向戶外開設窗戶的要求，題中已可酌採向戶外採光的窗戶。它沒有放寬同款所規定的每間專用浴廁及三點五平方公尺淨面積，亦不改變旅館分類。",
+    "optionExplanations": [
+      "仍有明定的浴廁淨面積下限。",
+      "高層例外不會改變旅館類型。",
+      "正確：正確沿用但書未放寬之條件。",
+      "只對窗戶放寬，不對浴廁放寬。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館建築及設備標準》（K0110021）；現行版本民國 99/10/08，交通部交路字第0990008297號令、內政部台內營字第0990819907號令。版本與施行：99/10/10（第20條與中央法規標準法第13條）",
+    "explanationSources": [
+      {
+        "title": "觀光旅館建築及設備標準第13條（99/10/08）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=13&pcode=K0110021"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3333",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3333,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "某國際觀光旅館供餐飲場所淨面積一千七百五十五平方公尺，廚房連備餐室統一計算。依第十四條表列區間及不足一平方公尺的處理，最小淨面積多少？",
+    "options": [
+      "五百六十六點四平方公尺",
+      "五百七十九點一五平方公尺",
+      "五百一十四平方公尺",
+      "五百六十七平方公尺"
+    ],
+    "answer": 3,
+    "solution": "一千七百五十五落於一千五百零一至兩千平方公尺級距，按第十四條以餐飲面積的百分之二十八加七十五計，得五百六十六點四。畸零不足一平方公尺以一平方公尺計，故整數設計檢核下限為五百六十七平方公尺。",
+    "explanation": "一千七百五十五落於一千五百零一至兩千平方公尺級距，按第十四條以餐飲面積的百分之二十八加七十五計，得五百六十六點四。畸零不足一平方公尺以一平方公尺計，故整數設計檢核下限為五百六十七平方公尺。",
+    "optionExplanations": [
+      "保留畸零未依條文進整平方公尺。",
+      "誤套較小區間的百分之三十三。",
+      "誤用一般觀光旅館的百分之二十五級距。",
+      "正確：級距、公式與畸零處理正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館建築及設備標準》（K0110021）；現行版本民國 99/10/08，交通部交路字第0990008297號令、內政部台內營字第0990819907號令。版本與施行：99/10/10（第20條與中央法規標準法第13條）",
+    "explanationSources": [
+      {
+        "title": "觀光旅館建築及設備標準第14條（99/10/08）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=14&pcode=K0110021"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3334",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3334,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "國際觀光旅館的兩組餐廳分設在二樓和四樓，規劃書希望合併計算其廚房淨面積。依第十四條第三項，哪一條件不能省？",
+    "options": [
+      "須設有可連通這些不同樓層的送菜專用升降機",
+      "只要兩層總面積符合就不必有專用升降機",
+      "用一般旅客升降機取代即可，條文不限用途",
+      "以樓梯運送為原則，因此再挪出備品室即可"
+    ],
+    "answer": 0,
+    "solution": "第十四條在餐廳位屬不同樓層而廚房淨面積採合併計算時，另要求設有能連通樓層的送菜專用升降機。即使合併面積已符合最低淨面積，也只是完成一個條件；不能以旅客升降機或一般樓梯充作專用設備。",
+    "explanation": "第十四條在餐廳位屬不同樓層而廚房淨面積採合併計算時，另要求設有能連通樓層的送菜專用升降機。即使合併面積已符合最低淨面積，也只是完成一個條件；不能以旅客升降機或一般樓梯充作專用設備。",
+    "optionExplanations": [
+      "正確：設施須專用並可連通不同樓層。",
+      "面積合格不排除附帶設備要求。",
+      "旅客升降機不能當成送菜專用設備。",
+      "備品室與送菜垂直連通無關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館建築及設備標準》（K0110021）；現行版本民國 99/10/08，交通部交路字第0990008297號令、內政部台內營字第0990819907號令。版本與施行：99/10/10（第20條與中央法規標準法第13條）",
+    "explanationSources": [
+      {
+        "title": "觀光旅館建築及設備標準第14條（99/10/08）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=14&pcode=K0110021"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3335",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3335,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "國際觀光旅館從營業最下層算起共六層，客房九百零一間。依第十五條客用升降機表，最少需幾座及每座何種容量？",
+    "options": [
+      "八座，每座八人",
+      "九座，每座十二人",
+      "八座，每座十二人",
+      "九座，每座十人"
+    ],
+    "answer": 1,
+    "solution": "第十五條的國際觀光旅館客梯規則適用自營業最下層算起達四層的案子。九百間時為八座；九百零一間起每增二百間加一座，不足二百也作二百計，因此是九座且每座十二人，不能沿用八座或其他旅館級距容量。",
+    "explanation": "第十五條的國際觀光旅館客梯規則適用自營業最下層算起達四層的案子。九百間時為八座；九百零一間起每增二百間加一座，不足二百也作二百計，因此是九座且每座十二人，不能沿用八座或其他旅館級距容量。",
+    "optionExplanations": [
+      "座數及每座容量皆不符。",
+      "正確：正確計入新增區間及國際客梯容量。",
+      "漏算越過九百間的第一座。",
+      "座數正確，容量是另一類規則。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館建築及設備標準》（K0110021）；現行版本民國 99/10/08，交通部交路字第0990008297號令、內政部台內營字第0990819907號令。版本與施行：99/10/10（第20條與中央法規標準法第13條）",
+    "explanationSources": [
+      {
+        "title": "觀光旅館建築及設備標準第15條（99/10/08）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=15&pcode=K0110021"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3336",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3336,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "某國際觀光旅館規劃四百零一間客房，且工作專用升降機都採每座四百五十公斤，不做容量比例換算。依第十五條，工作專用升降機至少幾座？",
+    "options": [
+      "一座",
+      "五座",
+      "三座",
+      "兩座"
+    ],
+    "answer": 2,
+    "solution": "國際觀光旅館的工作專用升降機以二百間以下一座為起點，超過後每增二百間再加一座，不足二百以二百計。四百間為兩座，四百零一已進下一級距，所以要三座。題給每座採基本容量，無須按其他容量調整。",
+    "explanation": "國際觀光旅館的工作專用升降機以二百間以下一座為起點，超過後每增二百間再加一座，不足二百以二百計。四百間為兩座，四百零一已進下一級距，所以要三座。題給每座採基本容量，無須按其他容量調整。",
+    "optionExplanations": [
+      "僅計入前二百間。",
+      "混淆客梯與工作專用升降機。",
+      "正確：逐段計足四百零一的第三個級距。",
+      "四百整間才是兩座。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館建築及設備標準》（K0110021）；現行版本民國 99/10/08，交通部交路字第0990008297號令、內政部台內營字第0990819907號令。版本與施行：99/10/10（第20條與中央法規標準法第13條）",
+    "explanationSources": [
+      {
+        "title": "觀光旅館建築及設備標準第15條（99/10/08）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=15&pcode=K0110021"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3337",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3337,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "新設一般觀光旅館欲取消商店與健身房，但維持會議場所。只看標準第十六條對這些項目的分類，何者正確？",
+    "options": [
+      "三者皆為一般觀光旅館應附設項目",
+      "會議場所可酌設，商店是必設",
+      "一般觀光旅館不得設商店或健身房",
+      "會議場所應附設，商店及健身房得按規劃酌設"
+    ],
+    "answer": 3,
+    "solution": "第十六條依一般觀光旅館另列應附設的設備，會議場所在必設清單，商店和健身房在得酌設清單。即使其他旅館類型有不同要求，也不能用其必設項目取代一般觀光旅館的這一條標準；得酌設本身也不是禁止。",
+    "explanation": "第十六條依一般觀光旅館另列應附設的設備，會議場所在必設清單，商店和健身房在得酌設清單。即使其他旅館類型有不同要求，也不能用其必設項目取代一般觀光旅館的這一條標準；得酌設本身也不是禁止。",
+    "optionExplanations": [
+      "套用其他分類造成過度要求。",
+      "會議場所不是任選，商店屬酌設。",
+      "得酌設並非不得設。",
+      "正確：一般觀光旅館的必設及酌設分類正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館建築及設備標準》（K0110021）；現行版本民國 99/10/08，交通部交路字第0990008297號令、內政部台內營字第0990819907號令。版本與施行：99/10/10（第20條與中央法規標準法第13條）",
+    "explanationSources": [
+      {
+        "title": "觀光旅館建築及設備標準第16條（99/10/08）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=16&pcode=K0110021"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3338",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3338,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "某一般觀光旅館有二十間雙人房，其中十一間不含浴廁的淨面積達十五平方公尺，其他九間不足十五。依第十七條第二款，至少須再改善幾間達標才能滿足此房型比例？",
+    "options": [
+      "一間",
+      "零間",
+      "兩間",
+      "九間"
+    ],
+    "answer": 0,
+    "solution": "一般觀光旅館的雙人房標準為不含浴廁淨面積十五平方公尺，至少要有該房型百分之六十符合。二十間的六成是十二間，題中已有十一間達標，因此只就此比例尚須再改善一間，不是全部不足的九間都必須達到同一門檻。",
+    "explanation": "一般觀光旅館的雙人房標準為不含浴廁淨面積十五平方公尺，至少要有該房型百分之六十符合。二十間的六成是十二間，題中已有十一間達標，因此只就此比例尚須再改善一間，不是全部不足的九間都必須達到同一門檻。",
+    "optionExplanations": [
+      "正確：目標十二間減已達標十一間。",
+      "十一間只有百分之五十五。",
+      "兩間會超過最低差額。",
+      "法定是六成以上，非全部。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館建築及設備標準》（K0110021）；現行版本民國 99/10/08，交通部交路字第0990008297號令、內政部台內營字第0990819907號令。版本與施行：99/10/10（第20條與中央法規標準法第13條）",
+    "explanationSources": [
+      {
+        "title": "觀光旅館建築及設備標準第17條（99/10/08）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=17&pcode=K0110021"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3339",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3339,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "一般觀光旅館供餐飲場所淨面積為二千一百平方公尺，依第十八條，不需另就畸零進位時，廚房含備餐室最少多少淨面積？",
+    "options": [
+      "六百三十平方公尺",
+      "五百九十五平方公尺",
+      "四百二十平方公尺",
+      "六百五十八平方公尺"
+    ],
+    "answer": 1,
+    "solution": "第十八條對一般類型以二千零一平方公尺以上為所問區間，廚房含備餐室至少為供餐飲面積百分之二十加一百七十五。二千一百乘百分之二十為四百二十，再加一百七十五為五百九十五；不應混用國際觀光旅館的公式。",
+    "explanation": "第十八條對一般類型以二千零一平方公尺以上為所問區間，廚房含備餐室至少為供餐飲面積百分之二十加一百七十五。二千一百乘百分之二十為四百二十，再加一百七十五為五百九十五；不應混用國際觀光旅館的公式。",
+    "optionExplanations": [
+      "誤用一般觀光旅館低級距的百分之三十。",
+      "正確：公式及一般觀光旅館類型正確。",
+      "只有變動部分，漏固定加值。",
+      "誤用國際觀光旅館的另一級距。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館建築及設備標準》（K0110021）；現行版本民國 99/10/08，交通部交路字第0990008297號令、內政部台內營字第0990819907號令。版本與施行：99/10/10（第20條與中央法規標準法第13條）",
+    "explanationSources": [
+      {
+        "title": "觀光旅館建築及設備標準第18條（99/10/08）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=18&pcode=K0110021"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3340",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3340,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "一般觀光旅館共八十間客房。依第十九條最後一項，只檢查工作專用升降機是否達到條文門檻，哪一判斷正確？",
+    "options": [
+      "可以只用客梯之容量總和替代工作專用升降機",
+      "依國際觀光旅館二百間門檻，八十間不需要",
+      "八十間已達門檻，應設工作專用升降機且載重至少四百五十公斤",
+      "超過八十而非等於八十才需要"
+    ],
+    "answer": 2,
+    "solution": "第十九條最後一項規定一般觀光旅館客房八十間以上應設工作專用升降機，且載重量不得少於四百五十公斤。八十間已包括在以上，不能用客用升降機的座數容量替代，也不可把國際旅館的工作梯級距套進一般類型。",
+    "explanation": "第十九條最後一項規定一般觀光旅館客房八十間以上應設工作專用升降機，且載重量不得少於四百五十公斤。八十間已包括在以上，不能用客用升降機的座數容量替代，也不可把國際旅館的工作梯級距套進一般類型。",
+    "optionExplanations": [
+      "工作專用與旅客用途分開規範。",
+      "誤用國際觀光旅館規則。",
+      "正確：等於門檻已須設且容量數值正確。",
+      "誤將以上理解為超過。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館建築及設備標準》（K0110021）；現行版本民國 99/10/08，交通部交路字第0990008297號令、內政部台內營字第0990819907號令。版本與施行：99/10/10（第20條與中央法規標準法第13條）",
+    "explanationSources": [
+      {
+        "title": "觀光旅館建築及設備標準第19條（99/10/08）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=19&pcode=K0110021"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3341",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3341,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "某直轄市的一般觀光旅館業案件適用交通部已依法公告的地方委辦。承辦人認為既然地方可辦籌設審查，營業執照和專用標識的發給必然也屬同一委辦。依管理規則第三條，何者正確？",
+    "options": [
+      "可以視為同一委辦，只憑地方辦過籌設即可發給執照",
+      "所有一般觀光旅館業案件均當然由地方發給執照",
+      "應由觀光旅館商業公會核發兩種文件",
+      "需區分，執照與專用標識的發給另由交通部委任交通部觀光署執行"
+    ],
+    "answer": 3,
+    "solution": "第三條第一項對直轄市的一般觀光旅館部分籌設及管理事項容許委辦地方，第二項另就營業執照及專用標識的發給指定由交通部委任觀光署執行。不能由前段籌設的受理作業，直接推定後段發給也移由同一機關。",
+    "explanation": "第三條第一項對直轄市的一般觀光旅館部分籌設及管理事項容許委辦地方，第二項另就營業執照及專用標識的發給指定由交通部委任觀光署執行。不能由前段籌設的受理作業，直接推定後段發給也移由同一機關。",
+    "optionExplanations": [
+      "前段有委辦不表示發給權已一併委辦。",
+      "地方一般案件並非全面當然有發給權。",
+      "公會不是本條發給機關。",
+      "正確：正確區分前段委辦與發給的委任。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館業管理規則》（K0110006）；現行版本民國 114/01/03，交通部交授觀宿字第11306013291號令。版本與施行：本次修正第5條、第9條並增訂第9條之1；第5條、第9條之1明載114/01/03修正生效。通則第48條自發布日施行；一般依中央法規標準法第13條以發布日起算第三日。此次未改本批所引各條。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則第3條（114/01/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=K0110006"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3342",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3342,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "某住宿業者已取得一般旅館業資格，但沒有依觀光旅館業管理規則核准。依該規則第四條，業者能否在建物招牌使用「一般觀光旅館」名稱？",
+    "options": [
+      "不能，未依本規則取得核准即不得使用該名稱",
+      "可以，只要不用專用標識就能用名稱",
+      "可以，一般旅館資格等同一般觀光旅館核准",
+      "可以，但須將名稱縮成較小字體"
+    ],
+    "answer": 0,
+    "solution": "第四條將國際觀光旅館及一般觀光旅館的名稱與專用標識保留給依本規則核准的旅館。題中已有一般旅館業資格不等於已走觀光旅館核准程序；不用專用標識或縮小文字，也不會使該觀光旅館名稱變成可用。",
+    "explanation": "第四條將國際觀光旅館及一般觀光旅館的名稱與專用標識保留給依本規則核准的旅館。題中已有一般旅館業資格不等於已走觀光旅館核准程序；不用專用標識或縮小文字，也不會使該觀光旅館名稱變成可用。",
+    "optionExplanations": [
+      "正確：現有資格不等同本規則核准。",
+      "條文分別保護名稱和標識。",
+      "一般旅館與一般觀光旅館為不同制度。",
+      "文字尺寸不改變名稱使用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館業管理規則》（K0110006）；現行版本民國 114/01/03，交通部交授觀宿字第11306013291號令。版本與施行：本次修正第5條、第9條並增訂第9條之1；第5條、第9條之1明載114/01/03修正生效。通則第48條自發布日施行；一般依中央法規標準法第13條以發布日起算第三日。此次未改本批所引各條。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則第4條（114/01/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=4&pcode=K0110006"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3343",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3343,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "一座觀光旅館籌設完成，建築物已有使用執照，業者準備自明日起開門收客。依管理規則第十二條，哪一程序仍須完成？",
+    "options": [
+      "向地政機關換取權狀後即視為取得營業許可",
+      "檢附使用執照影本、竣工圖等，報請相關機關會同查驗合格並取得觀光旅館業營業執照與專用標識",
+      "有建築物使照即可直接營業，營業執照可開業後補",
+      "由設計者簽署施工圖即足，不用跨機關查驗"
+    ],
+    "answer": 1,
+    "solution": "第十二條在籌設完竣後另有營業查驗及發照程序。使用執照影本及竣工圖等是申請資料，不是開業資格的全貌；仍須報請會同警察、建管、消防及衛生等有關機關查驗合格後取得營業執照與專用標識。",
+    "explanation": "第十二條在籌設完竣後另有營業查驗及發照程序。使用執照影本及竣工圖等是申請資料，不是開業資格的全貌；仍須報請會同警察、建管、消防及衛生等有關機關查驗合格後取得營業執照與專用標識。",
+    "optionExplanations": [
+      "權狀是權利證明而非開業許可。",
+      "正確：完整辨識使照附件與營業許可程序。",
+      "把建築物使用執照當成營業執照。",
+      "設計簽章未替代法定查驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館業管理規則》（K0110006）；現行版本民國 114/01/03，交通部交授觀宿字第11306013291號令。版本與施行：本次修正第5條、第9條並增訂第9條之1；第5條、第9條之1明載114/01/03修正生效。通則第48條自發布日施行；一般依中央法規標準法第13條以發布日起算第三日。此次未改本批所引各條。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則第12條（114/01/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=K0110006"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3344",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3344,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "已營業的觀光旅館計畫把現有會議場所改作商店，不是把樓內原屬其他事業的空間納入旅館。只依管理規則第十六條，何時應申請觀光業主管程序？",
+    "options": [
+      "原本同屬旅館營業場所，所以用途變更不需申請",
+      "只要不增加客房，任何營業場所變更都免許可",
+      "應在營業場所用途變更前報交通部核准",
+      "可先改裝營業，下一年度再報備"
+    ],
+    "answer": 2,
+    "solution": "第十六條以旅館既有營業場所的用途改變為管制對象，會議場所和商店都在例示範圍，應在變更前報交通部核准。題中不是混合建築中將原旅館範圍外空間納入，不能套用其他途徑或只用客房增減作判準。",
+    "explanation": "第十六條以旅館既有營業場所的用途改變為管制對象，會議場所和商店都在例示範圍，應在變更前報交通部核准。題中不是混合建築中將原旅館範圍外空間納入，不能套用其他途徑或只用客房增減作判準。",
+    "optionExplanations": [
+      "同屬旅館營業場所正可能觸發本條。",
+      "客房數不變仍可能是營業場所用途變更。",
+      "正確：用途變更前辦理是第十六條的明文。",
+      "事後備查替代不了事前核准。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館業管理規則》（K0110006）；現行版本民國 114/01/03，交通部交授觀宿字第11306013291號令。版本與施行：本次修正第5條、第9條並增訂第9條之1；第5條、第9條之1明載114/01/03修正生效。通則第48條自發布日施行；一般依中央法規標準法第13條以發布日起算第三日。此次未改本批所引各條。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則第16條（114/01/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=16&pcode=K0110006"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3345",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3345,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "一座已受評鑑的觀光旅館打算把等級區分標識掛在員工專用辦公室，理由是門廳另外有營業專用標識。依第十八條第四項，應如何安排？",
+    "options": [
+      "有營業專用標識就可隱藏等級區分標識",
+      "等級區分標識只能放在總公司，不必放受評鑑旅館",
+      "把等級標識公告於訂房網站即完全可取代門廳展示",
+      "等級區分標識仍應置於受評鑑旅館門廳明顯易見處"
+    ],
+    "answer": 3,
+    "solution": "第十八條第四項直接規定，依等級評鑑取得的等級區分標識要置於受評鑑觀光旅館門廳的明顯易見處。其功能是提供旅客辨識等級，與另一種營業專用標識或網站資訊不同，不能互相取代，也不能只放在員工辦公室。",
+    "explanation": "第十八條第四項直接規定，依等級評鑑取得的等級區分標識要置於受評鑑觀光旅館門廳的明顯易見處。其功能是提供旅客辨識等級，與另一種營業專用標識或網站資訊不同，不能互相取代，也不能只放在員工辦公室。",
+    "optionExplanations": [
+      "兩類標識用途獨立。",
+      "應以受評旅館門廳為展示地點。",
+      "網站不能代替規定的現場展示。",
+      "正確：展示標識種類、位置與可見性皆正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館業管理規則》（K0110006）；現行版本民國 114/01/03，交通部交授觀宿字第11306013291號令。版本與施行：本次修正第5條、第9條並增訂第9條之1；第5條、第9條之1明載114/01/03修正生效。通則第48條自發布日施行；一般依中央法規標準法第13條以發布日起算第三日。此次未改本批所引各條。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則第18條（114/01/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=18&pcode=K0110006"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3346",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3346,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "依規則核准的一棟觀光旅館正在營業，經營者想把半數客房樓層切割轉讓他人，其餘樓層保持原業者所有。只就第三十一條第一項，何者正確？",
+    "options": [
+      "除全部轉讓外，觀光旅館建築物不得分割轉讓",
+      "只要各樓層有獨立門牌即可分割轉讓",
+      "只要受讓者承諾繼續營業，便沒有分割限制",
+      "保留房數一半即可分割，不需要看法定整體轉讓要求"
+    ],
+    "answer": 0,
+    "solution": "第三十一條第一項以依本規則核准的觀光旅館建築物整體性為基礎，除全部轉讓外不得分割轉讓。房間樓層有無門牌、商業價值或受讓者有無續營意願，不會把只轉讓一部分變成法條所指的全部轉讓。",
+    "explanation": "第三十一條第一項以依本規則核准的觀光旅館建築物整體性為基礎，除全部轉讓外不得分割轉讓。房間樓層有無門牌、商業價值或受讓者有無續營意願，不會把只轉讓一部分變成法條所指的全部轉讓。",
+    "optionExplanations": [
+      "正確：適用已核准建築物不得分割轉讓的界線。",
+      "門牌不是分割轉讓的法定例外。",
+      "續營承諾不使轉讓範圍變為全部。",
+      "保留一半仍是分割轉讓。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館業管理規則》（K0110006）；現行版本民國 114/01/03，交通部交授觀宿字第11306013291號令。版本與施行：本次修正第5條、第9條並增訂第9條之1；第5條、第9條之1明載114/01/03修正生效。通則第48條自發布日施行；一般依中央法規標準法第13條以發布日起算第三日。此次未改本批所引各條。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則第31條（114/01/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=31&pcode=K0110006"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3347",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3347,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "已營業觀光旅館因公司合併，全部建築物與設備由存續公司依法概括承受。依第三十二條第一項，關於行政申請的主體與方式，何者正確？",
+    "options": [
+      "由承包整修的營造業向地政事務所代決營業資格",
+      "由存續公司備妥相關文件向交通部申請核准",
+      "公司合併登記完成後，觀光旅館營業執照當然一併換發",
+      "改由原公司股東各自提出一份地方備查即可"
+    ],
+    "answer": 1,
+    "solution": "第三十二條對已營業旅館因公司合併而使全部建築物設備由存續或新設公司概括承受，規定應由存續或新設公司備具資料申請交通部核准。一般公司登記與觀光旅館業的核准及後續換照並非同一件事。",
+    "explanation": "第三十二條對已營業旅館因公司合併而使全部建築物設備由存續或新設公司概括承受，規定應由存續或新設公司備具資料申請交通部核准。一般公司登記與觀光旅館業的核准及後續換照並非同一件事。",
+    "optionExplanations": [
+      "營造業與地政機關不是這一核准的申請主體和受理機關。",
+      "正確：依概括承受主體及核准機關正確分工。",
+      "合併登記不同於營業執照當然換發。",
+      "個別股東或地方備查非本程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館業管理規則》（K0110006）；現行版本民國 114/01/03，交通部交授觀宿字第11306013291號令。版本與施行：本次修正第5條、第9條並增訂第9條之1；第5條、第9條之1明載114/01/03修正生效。通則第48條自發布日施行；一般依中央法規標準法第13條以發布日起算第三日。此次未改本批所引各條。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則第32條（114/01/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=32&pcode=K0110006"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3348",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3348,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "觀光旅館籌備團隊希望使用現有公有土地。依管理規則第四十四條，交通部在輔導興建時可依法如何協助？",
+    "options": [
+      "應一律核准並免所有公產處分規定",
+      "任何公有土地均不得租售給此用途，不可協調",
+      "得依實際需要協調土地管理機關依法租售",
+      "可直接代土地權管機關無償移轉給籌設人"
+    ],
+    "answer": 2,
+    "solution": "第四十四條提供交通部在輔導興建旅館時，視實際需要協調土地管理機關依法租售公有土地的途徑。協調不是可繞開土地管理權限或公產程序的直接處分權，也不是每個籌設案必然取得公有土地。",
+    "explanation": "第四十四條提供交通部在輔導興建旅館時，視實際需要協調土地管理機關依法租售公有土地的途徑。協調不是可繞開土地管理權限或公產程序的直接處分權，也不是每個籌設案必然取得公有土地。",
+    "optionExplanations": [
+      "沒有一律核准或免除公產程序。",
+      "條文明文容許協調；個案仍依法判斷。",
+      "正確：符合得協調、權管機關及依法租售界線。",
+      "協調不等同無償移轉權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館業管理規則》（K0110006）；現行版本民國 114/01/03，交通部交授觀宿字第11306013291號令。版本與施行：本次修正第5條、第9條並增訂第9條之1；第5條、第9條之1明載114/01/03修正生效。通則第48條自發布日施行；一般依中央法規標準法第13條以發布日起算第三日。此次未改本批所引各條。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則第44條（114/01/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=44&pcode=K0110006"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3349",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3349,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "觀光旅館設計及籌設",
+    "question": "新籌設觀光旅館案共二百零一間客房，不計其他規費，只算管理規則第四十七條第四款第二目之首次籌設審查費。金額多少？",
+    "options": [
+      "四萬二千元",
+      "三萬六千元",
+      "一萬二千元",
+      "四萬八千元"
+    ],
+    "answer": 3,
+    "solution": "首次籌設的前一百間為三萬六千元；超過部分每增加一百間加六千元，不足一百間按一百間。二百零一間超出一百間的部分為一百零一間，須計兩個增額級距，因此三萬六加一萬二等於四萬八千元，不能使用變更案費率。",
+    "explanation": "首次籌設的前一百間為三萬六千元；超過部分每增加一百間加六千元，不足一百間按一百間。二百零一間超出一百間的部分為一百零一間，須計兩個增額級距，因此三萬六加一萬二等於四萬八千元，不能使用變更案費率。",
+    "optionExplanations": [
+      "只加一次，漏掉最後一間觸發的級距。",
+      "完全不計超出百間部分。",
+      "只列增額沒有加基本費。",
+      "正確：正確計兩段增額後加基本費。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《觀光旅館業管理規則》（K0110006）；現行版本民國 114/01/03，交通部交授觀宿字第11306013291號令。版本與施行：本次修正第5條、第9條並增訂第9條之1；第5條、第9條之1明載114/01/03修正生效。通則第48條自發布日施行；一般依中央法規標準法第13條以發布日起算第三日。此次未改本批所引各條。",
+    "explanationSources": [
+      {
+        "title": "觀光旅館業管理規則第47條（114/01/03）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=47&pcode=K0110006"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2843",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2843,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "辨識一片工廠木桁架用沖齒金屬板：薄金屬面上有自板材沖成並折出的許多小齒。若薄板跨過兩支木桿的接線，何者是合理的傳力示意？",
+    "options": [
+      "金屬板只用來標示兩桿的角度，不能有面內力",
+      "一側的木材經齒群將力交給板面，再經另一側齒群傳回木材",
+      "兩木桿只透過沖齒孔內空氣傳力",
+      "每一木桿只接觸本側、金屬板永不跨線"
+    ],
+    "answer": 1,
+    "solution": "薄板的齒群分別嵌在接線兩側木材中，板面則跨越接線。畫自由體應把木材、齒群和板面的力流依序畫出，不能只畫木桿而漏掉能跨越拼接線的金屬板。這只說明傳力概念，並不是完整節點耐力判定。",
+    "explanation": "薄板的齒群分別嵌在接線兩側木材中，板面則跨越接線。畫自由體應把木材、齒群和板面的力流依序畫出，不能只畫木桿而漏掉能跨越拼接線的金屬板。這只說明傳力概念，並不是完整節點耐力判定。",
+    "optionExplanations": [
+      "薄板可有面內作用，並非單純尺規。",
+      "正確：齒群和跨線板面一起形成路徑。",
+      "空氣不是題示構造的傳力機制。",
+      "違背薄板跨過接線的題意。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory 木材手冊第八章：木構機械緊固與沖齒金屬連接板",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr282/chapter_08_fpl_gtr282.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2844",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2844,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "一張沖齒板產品圖標示兩支互相垂直的板面製造軸；組裝後木紋與板的第一軸相差 25°。若只旋轉荷載方向，不重新組件，哪個角度確定保持不變？",
+    "options": [
+      "木紋與板第一軸的夾角",
+      "荷載與木紋的任何夾角",
+      "荷載與板第一軸的任何夾角",
+      "荷載與板第二軸的任何夾角"
+    ],
+    "answer": 0,
+    "solution": "木紋與沖齒板製造軸都屬於試件原有布置，並不因輸入荷載改向而旋轉。只要角度的其中一條邊是荷載方向，就應重新按實際外力和所選材料坐標量角。把不同材料與荷載坐標分開，才能比較有意義的試驗條件。",
+    "explanation": "木紋與沖齒板製造軸都屬於試件原有布置，並不因輸入荷載改向而旋轉。只要角度的其中一條邊是荷載方向，就應重新按實際外力和所選材料坐標量角。把不同材料與荷載坐標分開，才能比較有意義的試驗條件。",
+    "optionExplanations": [
+      "正確：兩個參考方向都固定於試件。",
+      "外作用方向可能相對木紋變化。",
+      "第一軸固定而外力會改向。",
+      "第二軸固定也不保證與外力夾角固定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory 木材手冊第八章：木構機械緊固與沖齒金屬連接板",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr282/chapter_08_fpl_gtr282.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2845",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2845,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "木桁架節點的假想平面圖，某齒板上伸出接線的一段沒有木材背襯，其餘板面有木材接觸。若題目要表達能經齒群與木材傳力的區域，該如何著色？",
+    "options": [
+      "把整片金屬外框全塗上，包括伸出區",
+      "只塗沒有木材的伸出區",
+      "任意塗半張圖即可",
+      "只標記實際重疊並具有嚙合的區域"
+    ],
+    "answer": 3,
+    "solution": "金屬外框是板材幾何範圍，齒群能與木材互動的範圍則須同時具備木材和板材，還要有題設的嚙合。空白的伸出區即使在金屬外形內，也不能計入木材接觸範圍。這只是界面辨識，不代表有色區內的各齒受力相等。",
+    "explanation": "金屬外框是板材幾何範圍，齒群能與木材互動的範圍則須同時具備木材和板材，還要有題設的嚙合。空白的伸出區即使在金屬外形內，也不能計入木材接觸範圍。這只是界面辨識，不代表有色區內的各齒受力相等。",
+    "optionExplanations": [
+      "無木區不具有上述接觸。",
+      "只畫了沒有齒木作用的部分。",
+      "缺乏實際重疊及嚙合資料的任意取法。",
+      "正確：須分清楚金屬外框和與木材接觸的範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "林業試驗所《台灣林業科學》25(2) 國產造林木與齒板木屋架試驗",
+        "url": "https://ws.tfri.gov.tw/001/Upload/OldFile/files/25-2_01%E5%9C%8B%E7%94%A2%E9%80%A0%E6%9E%97.pdf"
+      },
+      {
+        "title": "USDA Forest Products Laboratory 研究報告 FPL-RP-535：齒板木桁架接頭強度與剛度試驗",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplrp/fplrp535.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2846",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2846,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "一張純教學觀測圖上，沖齒板金屬外形為 120×80 mm 矩形，其在兩桿拼接線左側 55 mm、右側 65 mm；短邊均為 80 mm。左側有一塊完全在左側的 10×20 mm 無背襯區。只計左木件與板的幾何重疊面積，結果為何？",
+    "options": [
+      "5200 mm²",
+      "9400 mm²",
+      "4200 mm²",
+      "4400 mm²"
+    ],
+    "answer": 2,
+    "solution": "先以拼接線切分板的覆蓋範圍。左側原有五十五毫米乘八十毫米，扣掉全部落在左側的無背襯矩形。右側面積不是左木件的幾何重疊。此面積只是讀圖練習，不等於實際有效齒數或接合能力。",
+    "explanation": "先以拼接線切分板的覆蓋範圍。左側原有五十五毫米乘八十毫米，扣掉全部落在左側的無背襯矩形。右側面積不是左木件的幾何重疊。此面積只是讀圖練習，不等於實際有效齒數或接合能力。",
+    "optionExplanations": [
+      "只算右木件的矩形投影。",
+      "把左右都列入，只扣無背襯區。",
+      "正確：四千四百減兩百。",
+      "未扣除無背襯區。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "林業試驗所《台灣林業科學》25(2) 國產造林木與齒板木屋架試驗",
+        "url": "https://ws.tfri.gov.tw/001/Upload/OldFile/files/25-2_01%E5%9C%8B%E7%94%A2%E9%80%A0%E6%9E%97.pdf"
+      },
+      {
+        "title": "USDA Forest Products Laboratory 研究報告 FPL-RP-535：齒板木桁架接頭強度與剛度試驗",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplrp/fplrp535.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2847",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2847,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "課堂看木桁架兩面各一片齒板的示意。老師要求區分「正面板內有拉力」和「背面板也承受等量拉力」這兩句。哪個判讀合理？",
+    "options": [
+      "只要木桁架兩端在同高，兩片的受力就一定相同",
+      "前句單獨不證明後句，尚需對稱條件或背面量測",
+      "只要畫兩片就必平均分力",
+      "背面板一定沒有力，因圖片看不到"
+    ],
+    "answer": 1,
+    "solution": "是否平均分力取決於兩面構件和邊界的對稱、所施作用與相容變形。正面的一筆量測說明正面在該時刻的狀態，但不是背面已被量測的證據。圖面應把觀察到的現象和依特定對稱條件才可提出的推論分開。",
+    "explanation": "是否平均分力取決於兩面構件和邊界的對稱、所施作用與相容變形。正面的一筆量測說明正面在該時刻的狀態，但不是背面已被量測的證據。圖面應把觀察到的現象和依特定對稱條件才可提出的推論分開。",
+    "optionExplanations": [
+      "支座的同高資訊不能證明接頭厚度方向對稱。",
+      "正確：有兩片不等於證實力均分。",
+      "形狀片數並不足以確認受力對稱。",
+      "可視性與有無力無關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "林業試驗所《台灣林業科學》25(2) 國產造林木與齒板木屋架試驗",
+        "url": "https://ws.tfri.gov.tw/001/Upload/OldFile/files/25-2_01%E5%9C%8B%E7%94%A2%E9%80%A0%E6%9E%97.pdf"
+      },
+      {
+        "title": "USDA Forest Products Laboratory 研究報告 FPL-RP-535：齒板木桁架接頭強度與剛度試驗",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplrp/fplrp535.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2848",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2848,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "微型雙面齒板模型的兩面板作用線，距木桿中面分別為 +20、−20 mm。它們各施與同方向的 9、6 kN 力。只問該力系對木桿中面產生的淨彎矩量值，是多少？",
+    "options": [
+      "0.06 kN·m",
+      "0.30 kN·m",
+      "0.18 kN·m",
+      "0 kN·m"
+    ],
+    "answer": 0,
+    "solution": "兩力方向相同，但位於中心平面的兩側，各自會對中面造成反向的力矩。先把二十毫米轉成公尺，再以兩股力分別乘帶符號的力臂作和。兩力不等，彼此無法抵銷到零。題目用的是理想作用線而非實物截面設計。",
+    "explanation": "兩力方向相同，但位於中心平面的兩側，各自會對中面造成反向的力矩。先把二十毫米轉成公尺，再以兩股力分別乘帶符號的力臂作和。兩力不等，彼此無法抵銷到零。題目用的是理想作用線而非實物截面設計。",
+    "optionExplanations": [
+      "正確：三千牛差值乘零點零二公尺。",
+      "把反向力矩誤作同向相加。",
+      "忽略另一側六千牛的反向力矩。",
+      "只有相等力及等距的此類配置才互消。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "林業試驗所《台灣林業科學》25(2) 國產造林木與齒板木屋架試驗",
+        "url": "https://ws.tfri.gov.tw/001/Upload/OldFile/files/25-2_01%E5%9C%8B%E7%94%A2%E9%80%A0%E6%9E%97.pdf"
+      },
+      {
+        "title": "USDA Forest Products Laboratory 研究報告 FPL-RP-535：齒板木桁架接頭強度與剛度試驗",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplrp/fplrp535.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2849",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2849,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "在一組無其他中間力的齒板跨線試件，左接觸區合計把 11 kN 交給金屬板，右接觸區將該力轉回木材。只就緊鄰拼接線的金屬板剖面作平衡，該截面的面內軸向合力大小為何？",
+    "options": [
+      "5.5 kN",
+      "0 kN",
+      "11 kN",
+      "22 kN"
+    ],
+    "answer": 2,
+    "solution": "將金屬板從兩木件分離，並在拼接線切一側作自由體。這一側接觸區的合力須和切口平衡，因此板面的跨線內力相同。整片板兩側作用可能平衡為零，但某個截面的內力並不因整片的外力合計為零而消失。",
+    "explanation": "將金屬板從兩木件分離，並在拼接線切一側作自由體。這一側接觸區的合力須和切口平衡，因此板面的跨線內力相同。整片板兩側作用可能平衡為零，但某個截面的內力並不因整片的外力合計為零而消失。",
+    "optionExplanations": [
+      "題目未提供第二片平行板件來均分。",
+      "把整片外力合計代替局部截面內力。",
+      "正確：用拼接線一側自由體立即得到十一千牛。",
+      "把兩側的交替平衡力都加到同一截面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory 木材手冊第八章：木構機械緊固與沖齒金屬連接板",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr282/chapter_08_fpl_gtr282.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2850",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2850,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "木桁架試驗把一個屋架整體撓度和某接頭局部的相對滑移用兩條曲線畫出。若整體撓度曲線到達 4 mm、局部曲線只到 0.3 mm，何者恰當？",
+    "options": [
+      "局部滑移固定等於全部撓度的百分之七點五",
+      "全部撓度只有該節點產生",
+      "局部量值較小，所以儀器必定有錯",
+      "兩曲線量線不同，不能把比值直接當作節點占整體撓度的比例"
+    ],
+    "answer": 3,
+    "solution": "整體撓度通常是特定節點相對基準的位置變化；接頭滑移是兩個鄰近點沿另一條量測線的相對運動。兩者在結構模型中可能相關，但要把局部平移轉成全局貢獻，仍須知道幾何、力流和變形相容關係。",
+    "explanation": "整體撓度通常是特定節點相對基準的位置變化；接頭滑移是兩個鄰近點沿另一條量測線的相對運動。兩者在結構模型中可能相關，但要把局部平移轉成全局貢獻，仍須知道幾何、力流和變形相容關係。",
+    "optionExplanations": [
+      "直接除同單位的數字仍未解決量測方向與基準。",
+      "還有木桿及其他節點可以影響全局變位。",
+      "局部與全局的位移量級原本可以不同。",
+      "正確：必須有對應的運動學才能作貢獻分解。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "林業試驗所《台灣林業科學》25(2) 國產造林木與齒板木屋架試驗",
+        "url": "https://ws.tfri.gov.tw/001/Upload/OldFile/files/25-2_01%E5%9C%8B%E7%94%A2%E9%80%A0%E6%9E%97.pdf"
+      },
+      {
+        "title": "USDA Forest Products Laboratory 研究報告 FPL-RP-535：齒板木桁架接頭強度與剛度試驗",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplrp/fplrp535.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2851",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2851,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "假想齒板試件的鋼板片在所畫截面沿力方向承受 7.2 kN。在這個紙上模型中，截面上扣除沖齒空缺後的名義金屬面積恰為 48 mm²。若只求金屬截面的平均軸應力，是多少？",
+    "options": [
+      "150 MPa",
+      "0.15 MPa",
+      "15 MPa",
+      "345.6 MPa"
+    ],
+    "answer": 0,
+    "solution": "把力換成牛頓，再用題目給定的淨金屬截面積取比，即得到牛每平方毫米，亦即百萬帕。這是跨線金屬截面的平均軸應力，分母不是與木材接觸的平面投影，也不應把它拿來代替每個齒所承受的局部應力。",
+    "explanation": "把力換成牛頓，再用題目給定的淨金屬截面積取比，即得到牛每平方毫米，亦即百萬帕。這是跨線金屬截面的平均軸應力，分母不是與木材接觸的平面投影，也不應把它拿來代替每個齒所承受的局部應力。",
+    "optionExplanations": [
+      "正確：七千二百牛除四十八平方毫米。",
+      "在以牛頓計算時少轉換一千倍。",
+      "仍低估一個十倍倍率。",
+      "把力和截面積算成乘積而非平均值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory 木材手冊第八章：木構機械緊固與沖齒金屬連接板",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr282/chapter_08_fpl_gtr282.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2852",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2852,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "教具木桁架的一片齒板有 36 個齒落入甲桿、24 個落入乙桿。老師宣布暫用「兩側各自全部有效齒等量分配該側的合力」的簡化，而每側須傳 12 kN。甲側每齒的名義平均力約多少？",
+    "options": [
+      "0.500 kN",
+      "0.200 kN",
+      "2.000 kN",
+      "0.333 kN"
+    ],
+    "answer": 3,
+    "solution": "本題的等量分配只在各側分別成立，題目並未假設每個齒跨過接線共同平均。畫甲側的自由體並選用同一側的齒數，應用十二千牛除三十六。本結果只是指定簡化的平均，不能證明實際齒群內部均勻分擔。",
+    "explanation": "本題的等量分配只在各側分別成立，題目並未假設每個齒跨過接線共同平均。畫甲側的自由體並選用同一側的齒數，應用十二千牛除三十六。本結果只是指定簡化的平均，不能證明實際齒群內部均勻分擔。",
+    "optionExplanations": [
+      "這是乙側的名義平均。",
+      "錯用兩側總齒數。",
+      "不符合題定合力和齒數。",
+      "正確：甲側合力除以甲側三十六齒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "林業試驗所《台灣林業科學》25(2) 國產造林木與齒板木屋架試驗",
+        "url": "https://ws.tfri.gov.tw/001/Upload/OldFile/files/25-2_01%E5%9C%8B%E7%94%A2%E9%80%A0%E6%9E%97.pdf"
+      },
+      {
+        "title": "USDA Forest Products Laboratory 研究報告 FPL-RP-535：齒板木桁架接頭強度與剛度試驗",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplrp/fplrp535.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2853",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2853,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "木桁架的課堂剖開示意中，齒板有兩段與木材嚙合的區域。有人認為「只要兩區幾何面積相等，便能斷定其金屬層應力分布完全一樣」。為何不能如此斷定？",
+    "options": [
+      "不同區域都無法向木材傳任何力",
+      "受力方向、齒和木材接觸條件未必相同，面積不提供應力場",
+      "面積相等代表板內應力一定相反，不必看荷載",
+      "應力分布只由板片的著色決定"
+    ],
+    "answer": 1,
+    "solution": "面積只是一個用來描述區域大小的數字，不包含各齒所處的位置、材料方向或荷載如何從木材進入金屬。兩片區域可有同樣的總面積，但在不同邊界或受力方向下出現不同的壓應力與剪應力分布。設計圖不宜以相等面積直接替代量測。",
+    "explanation": "面積只是一個用來描述區域大小的數字，不包含各齒所處的位置、材料方向或荷載如何從木材進入金屬。兩片區域可有同樣的總面積，但在不同邊界或受力方向下出現不同的壓應力與剪應力分布。設計圖不宜以相等面積直接替代量測。",
+    "optionExplanations": [
+      "齒板嚙合區可以傳力。",
+      "正確：相同面積不能證明力的分布條件一致。",
+      "應力方向仍須由力流和平衡釐清。",
+      "圖面顏色沒有提供材料應力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory 木材手冊第八章：木構機械緊固與沖齒金屬連接板",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr282/chapter_08_fpl_gtr282.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2854",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2854,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "純教學資料中，某接頭在方向甲的第一個齒群中，只有一半齒的位移被測得；同學提出「用已量的一半乘二即可算整組總力」。哪個條件最關鍵、眼下尚未具備？",
+    "options": [
+      "兩區齒群的圖都用同一種顏色",
+      "齒板標籤字體一致",
+      "未量測區須有可證明的對稱反力及對應的量力或力位移模型",
+      "兩區各占一半的頁面寬度"
+    ],
+    "answer": 2,
+    "solution": "位移不是力，從一筆位移紀錄換算齒群分力，必須先知道相應的力位移關係或有獨立力值。再要把一半乘二，還必須有足夠的對稱性或量測證據支持未量區具有同樣合力。兩個前提都不能從齒的數量分半直接推出。",
+    "explanation": "位移不是力，從一筆位移紀錄換算齒群分力，必須先知道相應的力位移關係或有獨立力值。再要把一半乘二，還必須有足夠的對稱性或量測證據支持未量區具有同樣合力。兩個前提都不能從齒的數量分半直接推出。",
+    "optionExplanations": [
+      "顏色不是受到載重的證據。",
+      "名稱外觀和受力相等無關。",
+      "正確：須同時證明可以換算力，且能推到未量區。",
+      "相同圖幅不等同相同力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory 木材手冊第八章：木構機械緊固與沖齒金屬連接板",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr282/chapter_08_fpl_gtr282.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2855",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2855,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "量一小段試驗金屬板上兩個標點，原距離 50.00 mm，載入後 50.02 mm。若明定標線不跨過木材拼接線且所取為金屬面上的量線，能得到哪個量？",
+    "options": [
+      "木材兩端跨接縫開口 0.02 mm",
+      "整座屋架的中點撓度 0.02 mm",
+      "任一板齒的平均嵌入長度 0.02 mm",
+      "該段板面的平均線應變 400 με"
+    ],
+    "answer": 3,
+    "solution": "標線兩端都在金屬板上，讀到的是該標距的長度變化，不是木材兩端間距。以伸長零點零二毫米除五十毫米，再以百萬分之一換算。即使量線靠近接頭，也不可把面內量線的平均應變當成跨縫或整架位移。",
+    "explanation": "標線兩端都在金屬板上，讀到的是該標距的長度變化，不是木材兩端間距。以伸長零點零二毫米除五十毫米，再以百萬分之一換算。即使量線靠近接頭，也不可把面內量線的平均應變當成跨縫或整架位移。",
+    "optionExplanations": [
+      "兩點不跨木材接縫。",
+      "局部面內量線不能量到屋架撓度。",
+      "題設只有兩點距離，未量齒根深度。",
+      "正確：零點零二除以五十再換算微應變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "林業試驗所《台灣林業科學》25(2) 國產造林木與齒板木屋架試驗",
+        "url": "https://ws.tfri.gov.tw/001/Upload/OldFile/files/25-2_01%E5%9C%8B%E7%94%A2%E9%80%A0%E6%9E%97.pdf"
+      },
+      {
+        "title": "USDA Forest Products Laboratory 研究報告 FPL-RP-535：齒板木桁架接頭強度與剛度試驗",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplrp/fplrp535.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2856",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2856,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "一張假想齒板金屬剖面同時畫出軸向拉力及順接縫的面內剪力。研究只取兩個彼此正交的單向感測通道，其中一個軸向通道的讀值剛好為零。哪個結論必定過度推論？",
+    "options": [
+      "把讀值換成實際傳力還需知道儀器代表的物理量",
+      "面內剪力也必為零，因此接頭全無面內作用",
+      "目前只知道指定軸向通道記錄為零",
+      "另一方向需用相對應的通道判讀"
+    ],
+    "answer": 1,
+    "solution": "一個方向的讀值不包含另一個正交方向的資料。如果軸向通道回零，可能只和該處的伸長或量測設定有關，不能排除同一片板上另有剪切。先釐清感測器實際量到什麼，再把兩個方向的資料分別和構件受力相連。",
+    "explanation": "一個方向的讀值不包含另一個正交方向的資料。如果軸向通道回零，可能只和該處的伸長或量測設定有關，不能排除同一片板上另有剪切。先釐清感測器實際量到什麼，再把兩個方向的資料分別和構件受力相連。",
+    "optionExplanations": [
+      "量到應變和量到力不應混稱。",
+      "正確：由單一通道無法排除另一方向的剪力。",
+      "這是描述已提供讀值的最低限度結論。",
+      "正交方向需不同方向的資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory 木材手冊第八章：木構機械緊固與沖齒金屬連接板",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr282/chapter_08_fpl_gtr282.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2857",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2857,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "一片齒板的假想拉向試驗，只看給定試片的三個沿軸量測位置。坐標由左而右為 x＝0、20、40 mm；各站板面內拉力為 4、10、12 kN。哪一段木材傳入板面的平均線力絕對值較大，並大多少？",
+    "options": [
+      "前段，大 4 kN/mm",
+      "兩段相同",
+      "前段，大 0.20 kN/mm",
+      "後段，大 0.20 kN/mm"
+    ],
+    "answer": 2,
+    "solution": "每一段對金屬板的傳力合量由段末軸力減段初軸力得到。兩段分別是六及二千牛，而各段均為二十毫米長，所以平均線力為零點三和零點一千牛每毫米。這個名義平均不能顯示任何單齒或位置的實際值。",
+    "explanation": "每一段對金屬板的傳力合量由段末軸力減段初軸力得到。兩段分別是六及二千牛，而各段均為二十毫米長，所以平均線力為零點三和零點一千牛每毫米。這個名義平均不能顯示任何單齒或位置的實際值。",
+    "optionExplanations": [
+      "四千牛是總增量的差，須再除段長。",
+      "兩段長度相同，但作用增量不同。",
+      "正確：兩段的平均線力相差零點二，前段較大。",
+      "前段增加量較大，而非後段。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory 木材手冊第八章：木構機械緊固與沖齒金屬連接板",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr282/chapter_08_fpl_gtr282.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2858",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2858,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "一份教學摘要只說「此扁平金屬片表面有沖齒」，打算直接套用傳統開口環接頭的簡化圖。哪個差異使這個套用不成立？",
+    "options": [
+      "齒板是平面齒群嵌入且由板面跨線；開口環是嵌在兩木件之間的環件",
+      "兩者的金屬都可能畫成灰色",
+      "兩者都能畫在課堂講義上",
+      "兩者名稱都含有接合的意思"
+    ],
+    "answer": 0,
+    "solution": "齒板和開口環同屬木構件的機械接合方式，卻具有不同的金屬件幾何與接觸位置。前者以板面及其齒群分布傳遞作用，後者以埋入的環件和周圍木材承壓表示。分類相同並不足以讓兩者共享同一局部荷載傳遞圖。",
+    "explanation": "齒板和開口環同屬木構件的機械接合方式，卻具有不同的金屬件幾何與接觸位置。前者以板面及其齒群分布傳遞作用，後者以埋入的環件和周圍木材承壓表示。分類相同並不足以讓兩者共享同一局部荷載傳遞圖。",
+    "optionExplanations": [
+      "正確：必須使用對應的構成與界面。",
+      "顏色不改變力如何跨線。",
+      "是否上課使用與構造機制不同無關。",
+      "共同大類名稱不能決定內部細節。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory 木材手冊第八章：木構機械緊固與沖齒金屬連接板",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr282/chapter_08_fpl_gtr282.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2859",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2859,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "齒板木桁架課堂試驗以三種標記區分：板片上的鋼材標線、接縫木材上的點及齒板原始邊線。若卸載後金屬板整體相對木材標點平移，而板片同一對內部標線距離回到初值，哪項紀錄最嚴謹？",
+    "options": [
+      "所有讀值都已回到原位置",
+      "有板對木的相對平移訊號，未證明該段金屬有永久伸長",
+      "金屬板一定有與平移等大的永久伸長",
+      "只有板片內部伸長，與木材無相對運動"
+    ],
+    "answer": 1,
+    "solution": "量測整片相對木材移動，要用一個木材基準和一個板材基準。量板材自身伸長則比較兩個都在板上的點。這是兩類不同的相對位置資料，即使材料標距回到初值，並不要求整片金屬相對木材的讀值也回到零。",
+    "explanation": "量測整片相對木材移動，要用一個木材基準和一個板材基準。量板材自身伸長則比較兩個都在板上的點。這是兩類不同的相對位置資料，即使材料標距回到初值，並不要求整片金屬相對木材的讀值也回到零。",
+    "optionExplanations": [
+      "只有板內標距回復，並非相對座標也回復。",
+      "正確：依兩種不同標點對分別記錄。",
+      "平移與物體自身延伸不能互換。",
+      "題設明確量得相對木材的位移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "林業試驗所《台灣林業科學》25(2) 國產造林木與齒板木屋架試驗",
+        "url": "https://ws.tfri.gov.tw/001/Upload/OldFile/files/25-2_01%E5%9C%8B%E7%94%A2%E9%80%A0%E6%9E%97.pdf"
+      },
+      {
+        "title": "USDA Forest Products Laboratory 研究報告 FPL-RP-535：齒板木桁架接頭強度與剛度試驗",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplrp/fplrp535.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2860",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2860,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "某輕型木桁架節點圖只標「兩面各壓一片同型齒板」。為什麼不能直接把該結點當作理想無滑動、無相對轉角的剛接？",
+    "options": [
+      "木材不是鋼，所以所有方向的剛度必為零",
+      "接合在立面上畫了一條線就是固定端",
+      "相同齒板片數不等於接合有無限平移與轉動剛度",
+      "兩面有板所以轉角一律無限大"
+    ],
+    "answer": 2,
+    "solution": "兩面有相同零件，最多先說明圖上顯示的配置，無法單憑這句話得到有限位移與轉角對應的力或力矩。剛接、鉸接及半剛接各有不同的理想化條件；模型該選哪一種，要看分析目的與可依據的接合變形資料。",
+    "explanation": "兩面有相同零件，最多先說明圖上顯示的配置，無法單憑這句話得到有限位移與轉角對應的力或力矩。剛接、鉸接及半剛接各有不同的理想化條件；模型該選哪一種，要看分析目的與可依據的接合變形資料。",
+    "optionExplanations": [
+      "木材仍可提供有限剛度。",
+      "圖線只是表示位置，不自動定義邊界。",
+      "正確：片數不能決定所有自由度的剛度。",
+      "有板不推出不存在任何約束。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "林業試驗所《台灣林業科學》25(2) 國產造林木與齒板木屋架試驗",
+        "url": "https://ws.tfri.gov.tw/001/Upload/OldFile/files/25-2_01%E5%9C%8B%E7%94%A2%E9%80%A0%E6%9E%97.pdf"
+      },
+      {
+        "title": "USDA Forest Products Laboratory 研究報告 FPL-RP-535：齒板木桁架接頭強度與剛度試驗",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplrp/fplrp535.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2861",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2861,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "某理想齒板試件將跨線面內作用分成沿接線的剪力 5 kN、垂直接線的拉力 12 kN。若只問合力相對垂直接線方向的偏角，約為多少？",
+    "options": [
+      "67.4°",
+      "45.0°",
+      "12.0°",
+      "22.6°"
+    ],
+    "answer": 3,
+    "solution": "先畫兩個正交分量形成的直角三角形。題目從垂直接線的方向量角，所以十二千牛是鄰邊、五千牛是對邊，取兩者比的反正切即可。若從沿接線方向開始量角，就會得到互補的角，和此題的起算方向不同。",
+    "explanation": "先畫兩個正交分量形成的直角三角形。題目從垂直接線的方向量角，所以十二千牛是鄰邊、五千牛是對邊，取兩者比的反正切即可。若從沿接線方向開始量角，就會得到互補的角，和此題的起算方向不同。",
+    "optionExplanations": [
+      "以接線方向而非其法線起算。",
+      "只有兩分量等大時才是四十五度。",
+      "把一個力的數字當角度。",
+      "正確：以五除十二取反正切。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory 木材手冊第八章：木構機械緊固與沖齒金屬連接板",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr282/chapter_08_fpl_gtr282.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2862",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2862,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "在一份木桁架研究摘要，只有一組齒板的組件加載和量測記錄。下列哪一種結論最合乎證據的範圍？",
+    "options": [
+      "這組資料可拿來比較該試件的量測反應，不能不加條件外推其他材種或板型",
+      "把這組結果直接改寫成所有木種的一般標準",
+      "鋼牌號名稱相同就能免看齒形與木材",
+      "一筆合力曲線就證明每齒的受力完全相等"
+    ],
+    "answer": 0,
+    "solution": "接合試驗有試片材種、板形、載重方向與邊界等條件。這些條件對齒和木材之間的受力與變形皆可能有影響，所以引用曲線時應一併交代。若要推及別的組成，需要更多資料或經支持的模型，而不能把單組曲線當成所有組件的共同反應。",
+    "explanation": "接合試驗有試片材種、板形、載重方向與邊界等條件。這些條件對齒和木材之間的受力與變形皆可能有影響，所以引用曲線時應一併交代。若要推及別的組成，需要更多資料或經支持的模型，而不能把單組曲線當成所有組件的共同反應。",
+    "optionExplanations": [
+      "正確：結論大小應與實驗條件相稱。",
+      "單一材料組合不能涵蓋所有材料。",
+      "牌號只標鋼材，未定義全部接觸條件。",
+      "總合力未量到單齒分布。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "林業試驗所《台灣林業科學》25(2) 國產造林木與齒板木屋架試驗",
+        "url": "https://ws.tfri.gov.tw/001/Upload/OldFile/files/25-2_01%E5%9C%8B%E7%94%A2%E9%80%A0%E6%9E%97.pdf"
+      },
+      {
+        "title": "USDA Forest Products Laboratory 研究報告 FPL-RP-535：齒板木桁架接頭強度與剛度試驗",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplrp/fplrp535.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2863",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2863,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "兩張假想齒板試驗圖均記錄下同一面金屬板上的矩形坐標，但第二張圖的單位用公分。從與左木接觸區過渡到右木接觸區的時間戳亦不同。哪項處理才能合理比較兩張圖中對應位置的差異？",
+    "options": [
+      "只要數值曲線畫成同一色就可疊合",
+      "忽略時間，把每張圖從像素中心任意置零",
+      "統一單位與局部基準，並先對齊可比較的載入時刻",
+      "只統一檔案名稱，直接相減"
+    ],
+    "answer": 2,
+    "solution": "位移或位置圖可出現來自單位與原點的表觀差，同一區域也可能因載重時刻不同而經歷不同狀態。能否比較資料，先取決於長度換算、共同坐標及對應的試驗階段，而不是圖形在畫面上能否被疊起來。",
+    "explanation": "位移或位置圖可出現來自單位與原點的表觀差，同一區域也可能因載重時刻不同而經歷不同狀態。能否比較資料，先取決於長度換算、共同坐標及對應的試驗階段，而不是圖形在畫面上能否被疊起來。",
+    "optionExplanations": [
+      "相同顏色不足以對齊物理量。",
+      "任意像素中心不是經定義的試件基準。",
+      "正確：把量綱、位置及比較時刻都校對。",
+      "改檔名不會消除坐標與時間差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "林業試驗所《台灣林業科學》25(2) 國產造林木與齒板木屋架試驗",
+        "url": "https://ws.tfri.gov.tw/001/Upload/OldFile/files/25-2_01%E5%9C%8B%E7%94%A2%E9%80%A0%E6%9E%97.pdf"
+      },
+      {
+        "title": "USDA Forest Products Laboratory 研究報告 FPL-RP-535：齒板木桁架接頭強度與剛度試驗",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplrp/fplrp535.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2864",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2864,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "同一木桁架研究把單一齒群的小試片與含桿件的整架試件分兩批測。若要比較節點對整架撓度的影響，而非量單一齒群本身，哪一種比較方式最直接？",
+    "options": [
+      "只看兩次小試片的金屬板顏色",
+      "把小試片量到的滑移直接寫成整架全部撓度",
+      "以整架桿件長度除以齒數，不再看邊界",
+      "同一整架模型只改接頭變形參數，其他條件相同後比較整體撓度"
+    ],
+    "answer": 3,
+    "solution": "要分離一項因素的影響，應比較其他條件受控且只變動該因素的兩個整體模型或試件。齒群試片提供局部行為資訊，但整架撓度還與幾何、桿件及支承有關。這些影響須藉由模型或試驗連接，而不宜以兩個名稱相似的位移直接互換。",
+    "explanation": "要分離一項因素的影響，應比較其他條件受控且只變動該因素的兩個整體模型或試件。齒群試片提供局部行為資訊，但整架撓度還與幾何、桿件及支承有關。這些影響須藉由模型或試驗連接，而不宜以兩個名稱相似的位移直接互換。",
+    "optionExplanations": [
+      "顏色不能辨識結構變位。",
+      "小試片變形不等於整架位移。",
+      "幾何長度與齒數的比值沒有描述整架邊界。",
+      "正確：固定其他參數後比較整體輸出。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "林業試驗所《台灣林業科學》25(2) 國產造林木與齒板木屋架試驗",
+        "url": "https://ws.tfri.gov.tw/001/Upload/OldFile/files/25-2_01%E5%9C%8B%E7%94%A2%E9%80%A0%E6%9E%97.pdf"
+      },
+      {
+        "title": "USDA Forest Products Laboratory 研究報告 FPL-RP-535：齒板木桁架接頭強度與剛度試驗",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplrp/fplrp535.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2865",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2865,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "某實驗記錄指出，齒板同一邊的兩片木材在指定時間各有不同軸向位移。報告中需要清楚表示「木材標點相對板片標點」這個運動，哪項資料形式最好？",
+    "options": [
+      "列明所用木材點、板片點和共同正向，再逐筆配對",
+      "只報一支木材的絕對位移上限",
+      "只報兩支木材標點的平均",
+      "只報齒板的材料厚度"
+    ],
+    "answer": 0,
+    "solution": "相對於另一個構件的運動是一個帶有參照物的量。木材與板片各自的絕對運動可能同向或反向，只有把正方向、成對標點和觀測時刻一起定義，所得差量才是該題要追蹤的木對板運動。木件本身的單點統計不能補出板面基準。",
+    "explanation": "相對於另一個構件的運動是一個帶有參照物的量。木材與板片各自的絕對運動可能同向或反向，只有把正方向、成對標點和觀測時刻一起定義，所得差量才是該題要追蹤的木對板運動。木件本身的單點統計不能補出板面基準。",
+    "optionExplanations": [
+      "正確：明確標點與共同正向，並用同時讀值。",
+      "沒有板片點作為相對運動的另一端。",
+      "兩支木材仍不包含板片坐標。",
+      "板材厚度無法取代位移資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "林業試驗所《台灣林業科學》25(2) 國產造林木與齒板木屋架試驗",
+        "url": "https://ws.tfri.gov.tw/001/Upload/OldFile/files/25-2_01%E5%9C%8B%E7%94%A2%E9%80%A0%E6%9E%97.pdf"
+      },
+      {
+        "title": "USDA Forest Products Laboratory 研究報告 FPL-RP-535：齒板木桁架接頭強度與剛度試驗",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplrp/fplrp535.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2866",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2866,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木桁架沖齒金屬板｜接頭力流與試驗",
+    "question": "接頭教學圖把左木桿的壓縮力畫成水平 10 kN，且設有可以直接面接觸的木材止擋，另有一片齒板與它在同方向並列傳力。題設止擋實測承擔 4 kN，無其他路徑。板片所對應的分力大小是多少？",
+    "options": [
+      "14 kN",
+      "6 kN",
+      "4 kN",
+      "10 kN"
+    ],
+    "answer": 1,
+    "solution": "先畫木桿自由體，題設壓縮作用進入對接面後，有面接觸和齒板兩條並列路徑。力平衡要求兩條分力相加還原十千牛；止擋已實測為四千牛，所以剩餘量由齒板路徑承擔。這是在已知一條路徑實測力下的課堂平衡，不是由板型推定分攤。",
+    "explanation": "先畫木桿自由體，題設壓縮作用進入對接面後，有面接觸和齒板兩條並列路徑。力平衡要求兩條分力相加還原十千牛；止擋已實測為四千牛，所以剩餘量由齒板路徑承擔。這是在已知一條路徑實測力下的課堂平衡，不是由板型推定分攤。",
+    "optionExplanations": [
+      "將已包含於總量的分力又加上。",
+      "正確：總量扣掉止擋實測分力。",
+      "把止擋分力直接寫成板片分力。",
+      "遺漏直接接觸所提供的平衡。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "林業試驗所《台灣林業科學》25(2) 國產造林木與齒板木屋架試驗",
+        "url": "https://ws.tfri.gov.tw/001/Upload/OldFile/files/25-2_01%E5%9C%8B%E7%94%A2%E9%80%A0%E6%9E%97.pdf"
+      },
+      {
+        "title": "USDA Forest Products Laboratory 研究報告 FPL-RP-535：齒板木桁架接頭強度與剛度試驗",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplrp/fplrp535.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
