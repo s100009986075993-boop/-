@@ -7398,5 +7398,3705 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3964",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3964,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門壁槽適配",
+    "question": "DreamLine FLEX 兩側壁槽已套在門組外，進料樣板應從哪一側辨認凸緣朝向？",
+    "options": [
+      "固定片側朝外，開門側朝內",
+      "固定片側朝內，開門側朝外",
+      "兩側壁槽的凸緣均朝淋浴區內",
+      "兩側壁槽的凸緣均朝淋浴區外"
+    ],
+    "answer": 2,
+    "solution": "原廠把兩件壁槽套在門組左右，且凸緣要朝向淋浴區內。樣板查驗應以淋浴區內外為基準，而不是由工人站在左側或右側決定方向。即使門向在另一案相反，凸緣也不能按畫面左右任意倒轉。",
+    "explanation": "原廠把兩件壁槽套在門組左右，且凸緣要朝向淋浴區內。樣板查驗應以淋浴區內外為基準，而不是由工人站在左側或右側決定方向。即使門向在另一案相反，凸緣也不能按畫面左右任意倒轉。",
+    "optionExplanations": [
+      "固定片側不應朝外",
+      "開門側的凸緣也應朝內",
+      "正確：符合兩側同朝區內的手冊要求",
+      "把兩件的方向同時倒轉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DreamLine FLEX Rev.8 壁槽方向",
+        "url": "https://rona.dreamline.com/media/manuals/Flex_QWALL_5_1_and_Single_Threshold_Base_Manual_Ver_1_082022.pdf#page=47"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3965",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3965,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門壁槽適配",
+    "question": "DreamLine FLEX 按 Rev.8 試配時，只右側牆須由壁槽單獨修正 0.60 吋；題設不容移動左側。按單側壁槽額度判定？",
+    "options": [
+      "不符合右側額度，超出 0.10 吋",
+      "不符合，超出 0.60 吋",
+      "符合因主伸縮軌可調 3.00 吋",
+      "符合因兩側合計可調 1.00 吋"
+    ],
+    "answer": 0,
+    "solution": "原廠分別列主伸縮軌三吋和左右壁槽每側半吋，不能拿總寬調整能力替代指定單側的可調量。右邊所需值為零點六吋與半吋相比差一十分之一吋，左側未用到的額度不轉移到右側。",
+    "explanation": "原廠分別列主伸縮軌三吋和左右壁槽每側半吋，不能拿總寬調整能力替代指定單側的可調量。右邊所需值為零點六吋與半吋相比差一十分之一吋，左側未用到的額度不轉移到右側。",
+    "optionExplanations": [
+      "正確：單側需求減單側額度",
+      "忽略右槽原有半吋調整量",
+      "主軌額度不是右壁槽額度",
+      "兩側合計不解除單側限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DreamLine FLEX Rev.8 伸縮軌適配",
+        "url": "https://rona.dreamline.com/media/manuals/Flex_QWALL_5_1_and_Single_Threshold_Base_Manual_Ver_1_082022.pdf#page=48"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3966",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3966,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門壁槽適配",
+    "question": "FLEX 開口達所選型號的最小完工寬度。若照 Rev.8 的附註安排壁槽工序，哪項正確？",
+    "options": [
+      "先釘上下軌，再把兩條壁槽懸在門組外",
+      "先固定一側，放入門組後才固定另一側",
+      "先固定門把，再以把手拉入兩條壁槽",
+      "先把兩側壁槽永久固定後才置入門組"
+    ],
+    "answer": 1,
+    "solution": "手冊對最小完工開口別列一個工序，先裝一支壁槽，再使門組進到已裝的那一支，最後固定剩下一支。這是窄位樣板的裝入順序，不能沿用先占住兩側開口的通用步驟，也不需要改造玻璃。",
+    "explanation": "手冊對最小完工開口別列一個工序，先裝一支壁槽，再使門組進到已裝的那一支，最後固定剩下一支。這是窄位樣板的裝入順序，不能沿用先占住兩側開口的通用步驟，也不需要改造玻璃。",
+    "optionExplanations": [
+      "上下軌先釘未解決置入空間",
+      "正確：保持開口夠門組按附註進入",
+      "把手不是移入或支承構件",
+      "與最小開口附註的次序不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DreamLine FLEX Rev.8 最小開口",
+        "url": "https://rona.dreamline.com/media/manuals/Flex_QWALL_5_1_and_Single_Threshold_Base_Manual_Ver_1_082022.pdf#page=50"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3967",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3967,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門壁槽適配",
+    "question": "FLEX 門組能進兩壁槽，但量得上、下伸縮軌不等長，磁條亦尚未調。第一個應改正的門框幾何是？",
+    "options": [
+      "以較長上軌為定值，保持下軌短",
+      "以玻璃把手位置代替軌長檢查",
+      "用較長磁條掩飾兩伸縮軌差",
+      "按尺把上、下伸縮軌調為同長"
+    ],
+    "answer": 3,
+    "solution": "原廠要求伸縮框充分置入壁槽，且上下伸縮軌長度相同，使門洞維持方正。此處宜以可重複的尺量檢查長度，不能靠合門磁力或換更長密合條取代基本幾何，不然無法辨識框口自己已偏斜。",
+    "explanation": "原廠要求伸縮框充分置入壁槽，且上下伸縮軌長度相同，使門洞維持方正。此處宜以可重複的尺量檢查長度，不能靠合門磁力或換更長密合條取代基本幾何，不然無法辨識框口自己已偏斜。",
+    "optionExplanations": [
+      "維持不等長不符合原廠",
+      "把手位置不是上下軌長度",
+      "長磁條無法調方水平框",
+      "正確：對應門框找方的指定量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DreamLine FLEX Rev.8 門框找方",
+        "url": "https://rona.dreamline.com/media/manuals/Flex_QWALL_5_1_and_Single_Threshold_Base_Manual_Ver_1_082022.pdf#page=53"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3968",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3968,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門密合條細部",
+    "question": "FLEX 裝門底防濺條時，靠磁扣端須讓出磁條，原廠圖要求應特別保留何部件？",
+    "options": [
+      "拿較厚的磁條頂離裙邊使其不碰觸",
+      "讓磁條部位可就位，但保留下面的掃水裙邊",
+      "裁掉掃水裙邊，保留不開缺口的夾身",
+      "兩邊一起截短，將開口留在門底外側"
+    ],
+    "answer": 1,
+    "solution": "原廠的帶剖面註記要求底條靠磁條處須配出缺口，卻不能把下方柔性掃水裙邊一併破壞。查驗時須區分上部夾持構造的局部讓位與下裙的功能，不能為了避開磁條將整段下裙切除。",
+    "explanation": "原廠的帶剖面註記要求底條靠磁條處須配出缺口，卻不能把下方柔性掃水裙邊一併破壞。查驗時須區分上部夾持構造的局部讓位與下裙的功能，不能為了避開磁條將整段下裙切除。",
+    "optionExplanations": [
+      "更換磁條厚度不符合原廠圖",
+      "正確：讓位不犧牲原廠需保留的裙片",
+      "把應保留與應讓位的部位對調",
+      "留開口不是原廠要求的配合方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DreamLine FLEX Rev.8 防濺裙邊",
+        "url": "https://rona.dreamline.com/media/manuals/Flex_QWALL_5_1_and_Single_Threshold_Base_Manual_Ver_1_082022.pdf#page=55"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3969",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3969,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門密合條細部",
+    "question": "FLEX 試裝件有垂直帶凸緣防濺條及底部防濺條。帶凸緣的垂直件原廠要求裝在何處？",
+    "options": [
+      "固定玻璃片的直立邊",
+      "移動門片的下方橫邊",
+      "牆側磁扣槽的槽底",
+      "上下伸縮軌的外緣"
+    ],
+    "answer": 0,
+    "solution": "原廠將帶凸緣的垂直條與玻璃門底條作不同零件處理。前者配置在固定玻璃的垂直邊，門底用的是另列的配件；查驗時要對照零件圖及所在的玻璃件，不能看兩者都能防濺就互換。",
+    "explanation": "原廠將帶凸緣的垂直條與玻璃門底條作不同零件處理。前者配置在固定玻璃的垂直邊，門底用的是另列的配件；查驗時要對照零件圖及所在的玻璃件，不能看兩者都能防濺就互換。",
+    "optionExplanations": [
+      "正確：確是指定軟條所在的玻璃直邊",
+      "此處使用另列的底條",
+      "原廠不把垂直條埋進磁槽",
+      "不是裝於水平伸縮軌"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DreamLine FLEX Rev.8 防濺裙邊",
+        "url": "https://rona.dreamline.com/media/manuals/Flex_QWALL_5_1_and_Single_Threshold_Base_Manual_Ver_1_082022.pdf#page=55"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3970",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3970,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門磁性端槽",
+    "question": "依 Kohler 1351435-2-C 準備關門端接收槽，底角與既有浴區圓弧打架。原廠建議用何種方式取得所需形狀？",
+    "options": [
+      "改用玻璃厚度當圓角半徑",
+      "一律沿兩側四十五度斜切",
+      "以硬幣比對並轉描圓角",
+      "把接收槽底角一律保留直角"
+    ],
+    "answer": 2,
+    "solution": "該接收槽要求緊貼牆和浴底，原廠建議需要時用硬幣比對相合弧度再轉描到端槽下角。這是把既有圓角轉入槽件樣板，不是對玻璃作加工，也不表示任一半徑或通用直角都能貼緊。",
+    "explanation": "該接收槽要求緊貼牆和浴底，原廠建議需要時用硬幣比對相合弧度再轉描到端槽下角。這是把既有圓角轉入槽件樣板，不是對玻璃作加工，也不表示任一半徑或通用直角都能貼緊。",
+    "optionExplanations": [
+      "玻璃厚度未決定牆腳弧度",
+      "固定斜角無法代表已有圓弧",
+      "正確：符合該文件提供的半徑復形手法",
+      "直角不能自動與弧角貼緊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler 1351435-2-C 端槽準備",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1351435-2.pdf#page=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3971",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3971,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門磁性端槽",
+    "question": "Kohler 1351435-2-C 第 25 步已讓磁條接合、滑門閉合，接收槽已靠近牆。描線之前還欠哪項幾何查核？",
+    "options": [
+      "先把接收槽調至水平",
+      "先將接收槽調至鉛直",
+      "只確認標示筆與牆顏色差",
+      "先將磁條移到上軌中心"
+    ],
+    "answer": 1,
+    "solution": "依該門組的端槽定位流程，靠牆只表示找到暫時位置，尚不等於槽體鉛直。原廠要求先將接收槽找垂直，再把位置標到牆面。若先描線才找直，可能把略微傾斜的位置沿用到正式固定。",
+    "explanation": "依該門組的端槽定位流程，靠牆只表示找到暫時位置，尚不等於槽體鉛直。原廠要求先將接收槽找垂直，再把位置標到牆面。若先描線才找直，可能把略微傾斜的位置沿用到正式固定。",
+    "optionExplanations": [
+      "此為豎向接收槽不是水平軌",
+      "正確：這一步在原廠流程介於關門與描線之間",
+      "筆色只影響可見度，不影響槽體垂直",
+      "更改磁條位置無法檢查槽體垂直"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler 1351435-2-C 端槽放樣",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1351435-2.pdf#page=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3972",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3972,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門磁性端槽",
+    "question": "Kohler 1351435-2-C 磁條 A 與 B 已拆包。先裝的磁條 A 應對哪個定位？",
+    "options": [
+      "靠滑片預孔的一邊，磁條頂與片頂平齊",
+      "遠離預孔的一邊，底與片底平齊",
+      "先塞在牆側接收槽的槽背中央",
+      "靠滑片預孔的一邊，端部超出頂端"
+    ],
+    "answer": 0,
+    "solution": "原廠把磁條配置按所在構件分開，磁條 A 是壓在滑片靠預孔的一側邊，頂端須與玻璃板頂部平齊。驗收要同時核認玻璃邊位與端頭基準，不能只看磁條能固定便接受錯邊或突出。",
+    "explanation": "原廠把磁條配置按所在構件分開，磁條 A 是壓在滑片靠預孔的一側邊，頂端須與玻璃板頂部平齊。驗收要同時核認玻璃邊位與端頭基準，不能只看磁條能固定便接受錯邊或突出。",
+    "optionExplanations": [
+      "正確：兩個定位均符合滑片裝配小節",
+      "在錯邊且改用底部基準",
+      "把牆側配件的位置給了磁條 A",
+      "貼邊正確但突出不符合要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler 1351435-2-C 原廠手冊第 22 頁",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1351435-2.pdf#page=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3973",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3973,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門密合條細部",
+    "question": "Kohler 1351435-2-C 的長、短擦封條已貼上相同標籤。僅看門片對應，重新標籤應如何處理？",
+    "options": [
+      "長短兩條供同一固定片疊裝",
+      "長條給固定片、短條給滑片",
+      "長條給滑片、短條給固定片",
+      "長短兩條供同一滑片疊裝"
+    ],
+    "answer": 2,
+    "solution": "原廠手冊特別指出兩條非常接近但長度不同，長件屬移動門片，短件屬固定片。若分料時只用材質或顏色辨識，容易把兩件送到同一位置；驗收時可依各片角色和原手冊重新標示。",
+    "explanation": "原廠手冊特別指出兩條非常接近但長度不同，長件屬移動門片，短件屬固定片。若分料時只用材質或顏色辨識，容易把兩件送到同一位置；驗收時可依各片角色和原手冊重新標示。",
+    "optionExplanations": [
+      "不能在固定片用完兩條",
+      "恰好把兩件用途對調",
+      "正確：依原廠角色分發配件",
+      "手冊並不是滑片疊裝"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler 1351435-2-C 原廠手冊第 27 頁",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1351435-2.pdf#page=27"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3974",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3974,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門密合條細部",
+    "question": "Kohler 1351435-2-C 短擦封條開料後，哪個構件是原廠指定壓入固定片邊時的起點？",
+    "options": [
+      "牆側門框的頂端",
+      "下方中央導塊",
+      "上方輪軌的固定座",
+      "固定片中段的把手線"
+    ],
+    "answer": 1,
+    "solution": "短擦封條要配在固定片，原廠還交代以中央導塊所在位置為起點再壓入其邊緣。先辨認配件的開始位置，有助於工班把上端預留構造留在正確一側，而不是把長短分對了卻仍從不相干的上軌位置起裝。",
+    "explanation": "短擦封條要配在固定片，原廠還交代以中央導塊所在位置為起點再壓入其邊緣。先辨認配件的開始位置，有助於工班把上端預留構造留在正確一側，而不是把長短分對了卻仍從不相干的上軌位置起裝。",
+    "optionExplanations": [
+      "牆側頂端不是短條的起點",
+      "正確：明確對應紙本指定的起點",
+      "上軌座不等於底部導塊",
+      "該段沒有用把手線定位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler 1351435-2-C 原廠手冊第 27 頁",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1351435-2.pdf#page=27"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3975",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3975,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門密合條細部",
+    "question": "Kohler 1351435-2-C 固定片與壁框之間的楔形條在樣板上未完全入槽。原廠明文禁止用何種東西來推入？",
+    "options": [
+      "由下向上操作的原廠滾輪",
+      "原廠提及的輔助清水",
+      "尖銳物件",
+      "隨附的滾輪工具"
+    ],
+    "answer": 2,
+    "solution": "安裝指示要求使用隨附滾輪把楔條順序就位，也另列產品損傷風險，禁止以尖銳物推入。這是現場工具查驗，而非只核認最後表面是否平整；有壓痕也可能來自使用了文件排除的工具。",
+    "explanation": "安裝指示要求使用隨附滾輪把楔條順序就位，也另列產品損傷風險，禁止以尖銳物推入。這是現場工具查驗，而非只核認最後表面是否平整；有壓痕也可能來自使用了文件排除的工具。",
+    "optionExplanations": [
+      "其工具與起始方向均符合手冊",
+      "手冊允許以水輔助",
+      "正確：原廠明確列為不得使用",
+      "原廠就是指定採這個工具"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler 1351435-2-C 原廠手冊第 17 頁",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1351435-2.pdf#page=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3976",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3976,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門磁性端槽",
+    "question": "三樘皆依 Kohler 1351435-2-C 第 27 步備關門端接收槽固定件；每樘表列五支，本批該規格僅十二支，缺幾支？",
+    "options": [
+      "2 支",
+      "3 支",
+      "5 支",
+      "7 支"
+    ],
+    "answer": 1,
+    "solution": "原廠在端槽固定步驟指定每樘使用五支同規格螺絲，不包括把手或中央導塊等不同用途件。三樘需要十五支，扣掉手邊十二支，缺三支。這是依型號和工序做的到貨盤點，不以其他規格替補。",
+    "explanation": "原廠在端槽固定步驟指定每樘使用五支同規格螺絲，不包括把手或中央導塊等不同用途件。三樘需要十五支，扣掉手邊十二支，缺三支。這是依型號和工序做的到貨盤點，不以其他規格替補。",
+    "optionExplanations": [
+      "無法由三樘需求和現存量得二",
+      "正確：十五減十二等於三",
+      "只讀單樘數而未算短缺",
+      "未按題示三樘總量扣存量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler 1351435-2-C 原廠手冊第 31 頁",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1351435-2.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3977",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3977,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門安裝界面",
+    "question": "Kohler 1351435-2-C 的上軌支座墊片透明，封閉前樣板只在一側可辨認。手冊要求如何查？",
+    "options": [
+      "以有無螺帽代替墊片清點",
+      "只在內側確認透明墊片",
+      "只在外側確認透明墊片",
+      "支座兩側均須確認有透明墊片"
+    ],
+    "answer": 3,
+    "solution": "原廠提醒透明墊片可能不易看見，仍須確認支座兩側均有其構件。這類材料外觀近於玻璃，驗收需分清零件與支架面的位置，不能以外側看見一片，或螺帽已上緊，推定另一側也完整。",
+    "explanation": "原廠提醒透明墊片可能不易看見，仍須確認支座兩側均有其構件。這類材料外觀近於玻璃，驗收需分清零件與支架面的位置，不能以外側看見一片，或螺帽已上緊，推定另一側也完整。",
+    "optionExplanations": [
+      "螺帽不能證明墊片存在",
+      "內側之外仍有另一面",
+      "只看一面不足以覆核",
+      "正確：符合手冊明文的兩面查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler 1351435-2-C 原廠手冊第 13 頁",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1351435-2.pdf#page=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3978",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3978,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門安裝界面",
+    "question": "Kohler 1351435-2-C 的門片防脫限位件已調好，試行時持續擦上軌。原廠的調整標準是？",
+    "options": [
+      "以安裝後的外觀遮蔽為唯一準則",
+      "調到略擦上軌以保持接觸",
+      "拉大到頂擋處沒有實際作用",
+      "靠近上軌但不接觸、不摩擦"
+    ],
+    "answer": 3,
+    "solution": "原廠對限位件的要求是盡可能靠近上軌，同時不得有碰觸或擦刮。機械配合查驗要區分靠近和連續接觸兩種狀態：不能故意用摩擦確保定位，也不能任意留大空隙只求看不見。",
+    "explanation": "原廠對限位件的要求是盡可能靠近上軌，同時不得有碰觸或擦刮。機械配合查驗要區分靠近和連續接觸兩種狀態：不能故意用摩擦確保定位，也不能任意留大空隙只求看不見。",
+    "optionExplanations": [
+      "可見外觀不能代替滑行查驗",
+      "持續擦碰正是不應發生的狀態",
+      "過大間距不合盡量靠近的要求",
+      "正確：同時滿足接近與無擦碰條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler 1351435-2-C 原廠手冊第 25 頁",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1351435-2.pdf#page=25"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3979",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3979,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門安裝界面",
+    "question": "Kohler 1351435-2-C 的門在全開樣板上設定停止位置，依第 29 步的標註，38 mm 是哪兩者間的近似距離？",
+    "options": [
+      "滑門把手與固定玻璃片",
+      "接收槽頂端與上軌底緣",
+      "中央導塊與接收槽外牆",
+      "兩片密合條的未合攏間隔"
+    ],
+    "answer": 0,
+    "solution": "原廠第廿九步以門打開時的把手與固定片為止擋放樣的依據，再就此位置讓止擋接觸滑輪而固定。圖上的尺寸不是膠條縫或至牆距，審核時應在同一停止狀態選用原廠標示的兩個量測物。",
+    "explanation": "原廠第廿九步以門打開時的把手與固定片為止擋放樣的依據，再就此位置讓止擋接觸滑輪而固定。圖上的尺寸不是膠條縫或至牆距，審核時應在同一停止狀態選用原廠標示的兩個量測物。",
+    "optionExplanations": [
+      "正確：符合指定步驟的尺寸兩端",
+      "不是其所標的上方間距",
+      "此距離不是導塊至牆",
+      "原廠此圖在做全開時止擋位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler 1351435-2-C 原廠手冊第 33 頁",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1351435-2.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3980",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3980,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門磁性端槽",
+    "question": "Kohler 1351435-2-C 的磁條 B 在第 26 步臨時退出後，端槽已按第 27 步固定。交接下一個動作該記什麼？",
+    "options": [
+      "將磁條 B 放回關門端接收槽",
+      "用磁條 A 替代端槽吸合件",
+      "將磁條 B 永久移到滑門底邊",
+      "把磁條 B 改夾在中央導塊內"
+    ],
+    "answer": 0,
+    "solution": "在這個門組中，磁條 B 屬關門端接收槽，放樣時會暫時拆下以露出作業面。原廠在接收槽固定後要求放回它，這一動作不可以因固定件已經驗收就省略，也不可自行移換到門底或滑片。",
+    "explanation": "在這個門組中，磁條 B 屬關門端接收槽，放樣時會暫時拆下以露出作業面。原廠在接收槽固定後要求放回它，這一動作不可以因固定件已經驗收就省略，也不可自行移換到門底或滑片。",
+    "optionExplanations": [
+      "正確：原廠要求固定後恢復端槽磁條",
+      "不同構件的磁條不可任意互代",
+      "門底不是此磁條的位置",
+      "導塊不是磁條 B 的固定部件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler 1351435-2-C 原廠手冊第 31 頁",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1351435-2.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3981",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3981,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門安裝界面",
+    "question": "Kohler 1351435-2-C 的上軌連接套筒裝妥後，小止付螺絲從室內正視仍明顯可見。手冊就完成位置如何說？",
+    "options": [
+      "保持止付螺絲朝外作為完成裝飾",
+      "把套筒推離牆邊露出所有緊固件",
+      "轉正套筒使止付螺絲不可見再鎖好",
+      "取下螺絲只留套筒外觀平整"
+    ],
+    "answer": 2,
+    "solution": "手冊要求把套筒旋到止付螺絲不露出的位置，再完成緊固並覆檢上軌水平。這是用原配件處理外露五金的方向，並非省略緊固件或把套筒移離其指定支架，應在完工樣板上分別確認。",
+    "explanation": "手冊要求把套筒旋到止付螺絲不露出的位置，再完成緊固並覆檢上軌水平。這是用原配件處理外露五金的方向，並非省略緊固件或把套筒移離其指定支架，應在完工樣板上分別確認。",
+    "optionExplanations": [
+      "與完成面不見止付螺絲相反",
+      "會離開接合界面且更外露",
+      "正確：符合原廠的隱蔽方向與固定要求",
+      "原廠仍要緊固並非取掉螺絲"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler 1351435-2-C 上軌套筒",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1351435-2.pdf#page=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3982",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3982,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門壁槽適配",
+    "question": "FLEX 原廠文件示意為右手操作，樣板需做對側安裝。依相關圖注，應翻轉哪個範圍而不是零散把個別條件鏡射？",
+    "options": [
+      "只翻轉其中一支伸縮軌",
+      "只翻固定片的直立軟條",
+      "翻轉整個門框組件",
+      "只把磁條從直邊搬到門底"
+    ],
+    "answer": 2,
+    "solution": "原廠在左右安裝互換的圖下注明，對側安裝以整體門組翻轉來表示。這個查項旨在保留組件之間的相對接合方式，而不是看到方向變更就任意對調單支壁槽、磁條或底部軟條的功能。",
+    "explanation": "原廠在左右安裝互換的圖下注明，對側安裝以整體門組翻轉來表示。這個查項旨在保留組件之間的相對接合方式，而不是看到方向變更就任意對調單支壁槽、磁條或底部軟條的功能。",
+    "optionExplanations": [
+      "單一軌翻轉不等於整組轉向",
+      "此作法沒有變更門組安裝方向",
+      "正確：原圖注指定對整組作變向",
+      "磁條位置變更不是原廠門向調整"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DreamLine FLEX Rev.8 壁槽方向",
+        "url": "https://rona.dreamline.com/media/manuals/Flex_QWALL_5_1_and_Single_Threshold_Base_Manual_Ver_1_082022.pdf#page=47"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3983",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3983,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門壁槽適配",
+    "question": "FLEX 門框樣板發現完工牆的上、下開口量測不一致；依 Rev.8，應用哪個構造補償，而不是把門框做成梯形？",
+    "options": [
+      "只讓上、下伸縮軌故意保持不等長",
+      "以加厚磁條代替壁槽的偏差處理",
+      "把固定片改切至和牆斜度相同",
+      "在允許量內調壁槽相對門組的位置"
+    ],
+    "answer": 3,
+    "solution": "手冊把整組伸縮和牆面垂直偏差的適配分開。上下開口尺寸不同時，可依允許量略移出壁槽調整；玻璃開啟空間本身仍須依原廠找方，不可將不等開口誤認為應將玻璃片或門框任意加工。",
+    "explanation": "手冊把整組伸縮和牆面垂直偏差的適配分開。上下開口尺寸不同時，可依允許量略移出壁槽調整；玻璃開啟空間本身仍須依原廠找方，不可將不等開口誤認為應將玻璃片或門框任意加工。",
+    "optionExplanations": [
+      "把牆體誤差轉給應找方的門框",
+      "磁條不是牆面調整件",
+      "玻璃不是本段所指定加工元件",
+      "正確：符合原廠牆偏差補償構造與限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DreamLine FLEX Rev.8 伸縮軌適配",
+        "url": "https://rona.dreamline.com/media/manuals/Flex_QWALL_5_1_and_Single_Threshold_Base_Manual_Ver_1_082022.pdf#page=48"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3984",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3984,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門壁槽適配",
+    "question": "FLEX 已調到正確位置，助手扶住門框，牆面要標既有的螺孔。第 5 步的描孔基準為何？",
+    "options": [
+      "以玻璃片邊的任意兩端作孔位",
+      "以磁條最突出的折緣等分定位",
+      "從門把手預孔平行投影到牆",
+      "依壁槽凸緣上的原有孔位描記"
+    ],
+    "answer": 3,
+    "solution": "手冊插圖要求門組保持已確定的位置，再透過壁槽凸緣預製孔把孔位轉到牆面。這是套實物放樣的檢核點，不應改用磁條或提把當定位基準，否則零件即使外形相似，也不保證固定孔會對正。",
+    "explanation": "手冊插圖要求門組保持已確定的位置，再透過壁槽凸緣預製孔把孔位轉到牆面。這是套實物放樣的檢核點，不應改用磁條或提把當定位基準，否則零件即使外形相似，也不保證固定孔會對正。",
+    "optionExplanations": [
+      "任意邊端無法對應原預孔",
+      "磁條不是安裝孔的基準",
+      "玻璃把手孔不控制壁槽固定孔",
+      "正確：位置及參考零件符合原廠步驟"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DreamLine FLEX Rev.8 伸縮軌適配",
+        "url": "https://rona.dreamline.com/media/manuals/Flex_QWALL_5_1_and_Single_Threshold_Base_Manual_Ver_1_082022.pdf#page=49"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3985",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3985,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門密合條細部",
+    "question": "FLEX 靜態樣板已備磁條但還未把壁槽與門組連接永久固定，原廠安排哪個檢查在固定前？",
+    "options": [
+      "只看兩條磁條背色是否一致",
+      "拆下磁條只量門把與牆面間隔",
+      "操作玻璃門確認磁條閉合密合",
+      "把門固定不動再檢查能否平貼"
+    ],
+    "answer": 2,
+    "solution": "手冊把最後可調整壁槽與門體的階段，安排在檢查門片操作及磁條密合前後，再做最終固定。這個檢查需要看實際關門時兩面是否相合，而不能用材料配色或只量把手位置取代動作查驗。",
+    "explanation": "手冊把最後可調整壁槽與門體的階段，安排在檢查門片操作及磁條密合前後，再做最終固定。這個檢查需要看實際關門時兩面是否相合，而不能用材料配色或只量把手位置取代動作查驗。",
+    "optionExplanations": [
+      "外觀顏色不反映閉合",
+      "拆掉關鍵部件後不能核對磁性接面",
+      "正確：驗證原廠要求的操作及閉合",
+      "讓門不動不能檢查其關門配合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DreamLine FLEX Rev.8 磁條和最終固定",
+        "url": "https://rona.dreamline.com/media/manuals/Flex_QWALL_5_1_and_Single_Threshold_Base_Manual_Ver_1_082022.pdf#page=54"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3986",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3986,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門安裝界面",
+    "question": "Kohler 1351435-2-C 的滑片在滾輪校調時出現「看似靠牆密合、但底緣擦浴底」。應如何判讀？",
+    "options": [
+      "只要滑片靠牆，底緣便可持續接觸",
+      "讓接觸點承擔滑片的大部分重量",
+      "以底緣磨到門檻的位置為設定基準",
+      "需重新調整，不可讓滑片接觸浴底"
+    ],
+    "answer": 3,
+    "solution": "原廠在調整滑片時要求門關閉能在上下均靠合，同時也明確不可讓滑片接觸浴底。兩項應一起查，不能用改善側邊密合掩護下緣碰撞，也不可把浴底接觸視作調整滾輪後的支撐。",
+    "explanation": "原廠在調整滑片時要求門關閉能在上下均靠合，同時也明確不可讓滑片接觸浴底。兩項應一起查，不能用改善側邊密合掩護下緣碰撞，也不可把浴底接觸視作調整滾輪後的支撐。",
+    "optionExplanations": [
+      "把禁止接觸錯讀成可容許",
+      "不應靠浴底代替機械吊掛",
+      "接觸不是手冊的調校基準",
+      "正確：兩種幾何條件須同時滿足"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler 1351435-2-C 原廠手冊第 24 頁",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1351435-2.pdf#page=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3987",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3987,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門安裝界面",
+    "question": "Kohler 1351435-2-C 樣板的外把手刻有原廠文字。依完成面的產品指示，文字應位在哪端？",
+    "options": [
+      "外把手下端",
+      "內把手下端",
+      "外把手上端",
+      "內把手上端"
+    ],
+    "answer": 0,
+    "solution": "手冊安裝把手時明列有文字的一件在外側，而且文字位置要朝下。這是可以在最後巡查直接確認的朝向及部位，不宜把有字零件可見作為唯一標準，也不應因開門方向改變就把文字移到內側。",
+    "explanation": "手冊安裝把手時明列有文字的一件在外側，而且文字位置要朝下。這是可以在最後巡查直接確認的朝向及部位，不宜把有字零件可見作為唯一標準，也不應因開門方向改變就把文字移到內側。",
+    "optionExplanations": [
+      "正確：符合原廠明示的外側下端",
+      "把原廠標字的部位放錯側",
+      "外側正確但上下顛倒",
+      "內外與上下均不合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler 1351435-2-C 原廠手冊第 32 頁",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1351435-2.pdf#page=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3988",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3988,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門安裝界面",
+    "question": "Kohler 1351435-2-C 門檻下料從中央導塊中心至接收槽側牆量得 Y=783 mm。本題按原圖公制加量 6 mm，標示鋸線在哪個由同一端起算的位置？",
+    "options": [
+      "777 mm",
+      "789 mm",
+      "783 mm",
+      "795 mm"
+    ],
+    "answer": 1,
+    "solution": "原廠要先從中央導塊中心量到關門端的牆，再把這個值記在門檻料上。實際裁線不是原記號，而是在圖示方向再增加六毫米，因此七百八十三加六得七百八十九，不能省略或再加一次。",
+    "explanation": "原廠要先從中央導塊中心量到關門端的牆，再把這個值記在門檻料上。實際裁線不是原記號，而是在圖示方向再增加六毫米，因此七百八十三加六得七百八十九，不能省略或再加一次。",
+    "optionExplanations": [
+      "把正加量誤用成扣減",
+      "正確：用圖示公制值向外增一次",
+      "只複製初記號而漏裁切量",
+      "把六毫米重複加兩次"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler 1351435-2-C 原廠手冊第 34 頁",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1351435-2.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3989",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3989,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門安裝界面",
+    "question": "Kohler 1351435-2-C 門檻與下方中央導塊就位，工務看見兩種小蓋：門檻端帽以及導塊裝飾蓋。原廠區分何者先套入與何者最後卡下？",
+    "options": [
+      "先套導塊蓋到門檻端，後卡端帽到導塊",
+      "先卡導塊蓋，最後把端帽套外側",
+      "兩件都先卡在導塊上，門檻最後另黏",
+      "先套門檻端帽，入導塊後再卡導塊蓋"
+    ],
+    "answer": 3,
+    "solution": "原廠依所屬構件把配件分開：先把門檻端帽滑套至門檻末端，再將該末端滑入中央導塊，最後將對應導塊蓋卡下。這是裝配次序與配件識別，不能只看兩者都是遮飾件而對調。",
+    "explanation": "原廠依所屬構件把配件分開：先把門檻端帽滑套至門檻末端，再將該末端滑入中央導塊，最後將對應導塊蓋卡下。這是裝配次序與配件識別，不能只看兩者都是遮飾件而對調。",
+    "optionExplanations": [
+      "將兩個配件的所屬構件對調",
+      "兩蓋次序顛倒",
+      "門檻端帽不先卡在導塊",
+      "正確：配件與步驟按原廠順序就位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler 1351435-2-C 原廠手冊第 35 頁",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1351435-2.pdf#page=35"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3990",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3990,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門密合條細部",
+    "question": "FLEX 門底防濺條被畫成一整條越過原廠轉軸位置。依 Rev.8 的圖，底條分段的配置為何？",
+    "options": [
+      "主件從轉軸至磁扣邊；另段配轉軸另一側",
+      "兩段都從同一側覆過磁扣邊",
+      "主件放入上軌，另段嵌在中央玻璃",
+      "主件只固定牆，另段才夾門底"
+    ],
+    "answer": 0,
+    "solution": "手冊要求底部防濺條先在玻璃門底從轉軸位置延至磁扣接收邊，另取裁下的短段配轉軸的另一側。這是因軸件打斷了底部構造而分段配置，不宜把兩段都集中同一側或誤送上軌。",
+    "explanation": "手冊要求底部防濺條先在玻璃門底從轉軸位置延至磁扣接收邊，另取裁下的短段配轉軸的另一側。這是因軸件打斷了底部構造而分段配置，不宜把兩段都集中同一側或誤送上軌。",
+    "optionExplanations": [
+      "正確：符合轉軸兩側的分段方式",
+      "疊在同一側不能補另一側",
+      "將門底配件分配到無關位置",
+      "兩段都用於門片底緣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DreamLine FLEX Rev.8 防濺裙邊",
+        "url": "https://rona.dreamline.com/media/manuals/Flex_QWALL_5_1_and_Single_Threshold_Base_Manual_Ver_1_082022.pdf#page=55"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3991",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3991,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "淋浴隔門安裝界面",
+    "question": "Kohler 1351435-2-C 的上軌已找平，固定片底仍未平坐於浴區支承面。施工表要通過找平節點嗎？",
+    "options": [
+      "可；上軌水平即足夠",
+      "不可；另需確認固定片底平坐",
+      "不可；應優先看磁條長度",
+      "可；只要滑片貼近固定片"
+    ],
+    "answer": 1,
+    "solution": "手冊在上軌找平步驟同時明列確認固定片平坐在浴區承面。因此水平讀值雖達要求仍不能替代固定玻璃板的底部就位檢查，否則兩件看似相連而其中一件仍未按相依條件完成。",
+    "explanation": "手冊在上軌找平步驟同時明列確認固定片平坐在浴區承面。因此水平讀值雖達要求仍不能替代固定玻璃板的底部就位檢查，否則兩件看似相連而其中一件仍未按相依條件完成。",
+    "optionExplanations": [
+      "漏掉手冊另外加註的固定片條件",
+      "正確：同時考慮上方與固定片底部",
+      "退回理由是平坐而非磁條長度",
+      "滑片側距不證明固定片平坐"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler 1351435-2-C 上軌找平",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1351435-2.pdf#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3076",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3076,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜氣密層路徑",
+    "question": "頂層天花板上方是不空調的閣樓。畫天花氣密層時，嵌燈位置與一般天花區域最重要的差異為何？",
+    "options": [
+      "做了吊頂一定形成兩道氣密層",
+      "提高照度可消除頂層壓差",
+      "有燈孔，須確認周界及燈具本體的漏風路徑",
+      "孔洞只影響配光，不影響空氣邊界"
+    ],
+    "answer": 2,
+    "solution": "氣密層要把空調區與非空調區分開，但嵌燈穿過天花板時，燈殼、接縫及與板材搭接的周界可能讓氣流繞過原本的平面。檢查要能連續追出空氣邊界，不能只因外觀有飾圈或吊頂就認作封閉。",
+    "explanation": "氣密層要把空調區與非空調區分開，但嵌燈穿過天花板時，燈殼、接縫及與板材搭接的周界可能讓氣流繞過原本的平面。檢查要能連續追出空氣邊界，不能只因外觀有飾圈或吊頂就認作封閉。",
+    "optionExplanations": [
+      "吊頂存在不表示氣密邊界連續",
+      "照明輸出不能消除壓差",
+      "正確：將穿透件的本體及周界都列入查核",
+      "孔洞也可能提供氣流路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE／PNNL Building America：非空調空間下方嵌燈氣密與量測查驗",
+        "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3077",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3077,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜標籤分辨",
+    "question": "既有燈具資料只寫 IC，設計審查卻同時要求控制漏風。單看這個標籤，何者正確？",
+    "options": [
+      "IC 代表現場燈具周界已完整封閉",
+      "IC 是絕熱接觸分類，漏風性能另核",
+      "IC 顯示整面天花的漏風量為零",
+      "IC 等同漏風量的第三方報告"
+    ],
+    "answer": 1,
+    "solution": "絕熱接觸與空氣滲漏講的是不同性質，前者是燈具適用條件或分類，後者要看特定的氣密標示和測試條件。即便文件另有氣密數據，實際天花的組件接口仍有現場裝配差異，不能把單項產品標籤當成整體證明。",
+    "explanation": "絕熱接觸與空氣滲漏講的是不同性質，前者是燈具適用條件或分類，後者要看特定的氣密標示和測試條件。即便文件另有氣密數據，實際天花的組件接口仍有現場裝配差異，不能把單項產品標籤當成整體證明。",
+    "optionExplanations": [
+      "現場施工的接口須另驗",
+      "正確：以各自的證據查有關性能",
+      "產品標籤不足以證明整面天花",
+      "絕熱接觸標記不是漏風試驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE／PNNL Building America：非空調空間下方嵌燈氣密與量測查驗",
+        "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3078",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3078,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜不等壓試驗比較",
+    "question": "甲嵌燈在 25 Pa 測得漏風 1.3 L/s，乙在 50 Pa 測得 1.7 L/s。沒有其他壓差資料或流量曲線。如何比較？",
+    "options": [
+      "把兩讀值相除就是兩燈的漏口面積比",
+      "乙必然是實際天花漏量的主要來源",
+      "應用相同壓差條件重測再比較",
+      "依兩讀值即可指出甲在任意壓差下較氣密"
+    ],
+    "answer": 2,
+    "solution": "壓差不同時，空氣經孔縫的流量本來就可能不同。只有一組各自不同壓差的讀值，無法穩妥地換算到共同基準，也不能拿來排名現場整座天花漏量。可比量測應控制壓差，並說明試體範圍是否包含周界接縫。",
+    "explanation": "壓差不同時，空氣經孔縫的流量本來就可能不同。只有一組各自不同壓差的讀值，無法穩妥地換算到共同基準，也不能拿來排名現場整座天花漏量。可比量測應控制壓差，並說明試體範圍是否包含周界接縫。",
+    "optionExplanations": [
+      "沒有可支持此面積換算的條件",
+      "缺少相同壓差與其他構件的數據",
+      "正確：在共同壓差及相同邊界下才能直接比較",
+      "甲低讀值可能是因試驗壓差較低"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE／PNNL Building America：非空調空間下方嵌燈氣密與量測查驗",
+        "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3079",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3079,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜並行漏流合計",
+    "question": "教學試體在固定壓差下有三盞互不重複計量的嵌燈，分別漏 0.7、0.4、1.1 L/s。單看三條並行路徑，合計多少？",
+    "options": [
+      "1.5 L/s",
+      "3.3 L/s",
+      "1.1 L/s",
+      "2.2 L/s"
+    ],
+    "answer": 3,
+    "solution": "三個流量在同樣壓差下分別量得，物理路徑互不重複，合計可用測得的三個數量相加，得到每秒二點二公升。這個總數只屬於題目所列三盞燈；在不同的壓差，或另外有天花接縫貫通時，不可當作全層漏風。",
+    "explanation": "三個流量在同樣壓差下分別量得，物理路徑互不重複，合計可用測得的三個數量相加，得到每秒二點二公升。這個總數只屬於題目所列三盞燈；在不同的壓差，或另外有天花接縫貫通時，不可當作全層漏風。",
+    "optionExplanations": [
+      "漏加第一盞",
+      "把最大一盞套到三盞",
+      "只有最大一盞",
+      "正確：三個獨立支路依題設相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE／PNNL Building America：非空調空間下方嵌燈氣密與量測查驗",
+        "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3080",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3080,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜隔離差值",
+    "question": "在固定壓差的不通電實驗中，某完整試體測 1.9 L/s；只隔離嵌燈與板間接縫後測 1.2 L/s，其餘不變。依題設差值歸因，接口漏量是多少？",
+    "options": [
+      "0.7 L/s",
+      "1.9 L/s",
+      "3.1 L/s",
+      "1.2 L/s"
+    ],
+    "answer": 0,
+    "solution": "題目保證前後維持相同壓差及總測量邊界，且只隔離一條周邊漏風路徑，因此差值可看作該接口在這個壓差下的貢獻，為一點九減一點二等於零點七升每秒。這個教學結果不代表其他屋況也有同一個減量。",
+    "explanation": "題目保證前後維持相同壓差及總測量邊界，且只隔離一條周邊漏風路徑，因此差值可看作該接口在這個壓差下的貢獻，為一點九減一點二等於零點七升每秒。這個教學結果不代表其他屋況也有同一個減量。",
+    "optionExplanations": [
+      "正確：以完整狀態扣隔離後流量",
+      "是原完整試體漏風",
+      "會重複包含未隔離路徑",
+      "是隔離後保留的漏風"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE／PNNL Building America：非空調空間下方嵌燈氣密與量測查驗",
+        "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3081",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3081,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜產品及接口",
+    "question": "有氣密試驗的嵌燈完工後，抽查發現吊頂板開孔過大，飾圈遮住後看不到縫。審查仍應確認什麼？",
+    "options": [
+      "以額定瓦數證明接口合格",
+      "只重新量測燈下照度便足夠",
+      "只要外觀遮住就不必查接口",
+      "板與燈交界的實際氣密連續性"
+    ],
+    "answer": 3,
+    "solution": "氣密試驗記載的是產品或指定組裝條件下的性能，不會自動修正施工現場的開孔過大與搭接不連續。飾圈可能遮住視線但沒有阻止空氣流動，仍須核對現場板殼交界能否形成核定的連續空氣控制邊界。",
+    "explanation": "氣密試驗記載的是產品或指定組裝條件下的性能，不會自動修正施工現場的開孔過大與搭接不連續。飾圈可能遮住視線但沒有阻止空氣流動，仍須核對現場板殼交界能否形成核定的連續空氣控制邊界。",
+    "optionExplanations": [
+      "發光耗電不能證明空氣控制",
+      "照度不是漏風證據",
+      "沒有可見縫並不等同氣密",
+      "正確：查現場安裝面而非只看產品數據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE／PNNL Building America：非空調空間下方嵌燈氣密與量測查驗",
+        "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3082",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3082,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜局部壓差方向",
+    "question": "冬季某頂層在天花高度量到室內比閣樓高 2 Pa；嵌燈處有貫通縫。只判讀這一刻該高度，初始漏流方向是？",
+    "options": [
+      "兩側總是同向，與實測壓差無關",
+      "閣樓流向室內，因上方空間較高",
+      "壓差只改變傳導，縫內不會有氣流",
+      "由室內朝閣樓，依此刻的局部壓差"
+    ],
+    "answer": 3,
+    "solution": "相通縫隙的空氣初始運動方向取決於兩端當時的壓力關係。題設給的是天花這個高度上的實測壓差，室內較高，空氣便傾向往較低壓的閣樓。這不等於用高度直接代替壓力，也不能推到另一時段與不同高程。",
+    "explanation": "相通縫隙的空氣初始運動方向取決於兩端當時的壓力關係。題設給的是天花這個高度上的實測壓差，室內較高，空氣便傾向往較低壓的閣樓。這不等於用高度直接代替壓力，也不能推到另一時段與不同高程。",
+    "optionExplanations": [
+      "風況或機械運轉會改變壓差",
+      "幾何高度不能否定局部實測壓差",
+      "兩通空間有壓差時就可能有漏流",
+      "正確：按該漏風路徑的兩端壓差判斷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE／PNNL Building America：非空調空間下方嵌燈氣密與量測查驗",
+        "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3083",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3083,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜開口面積與氣流阻力",
+    "question": "頂層教具中，嵌燈座與另一個裸孔的天花開孔面積相同。檢查員僅以面積假定兩處的實際漏風完全相同。哪項最能說明限制？",
+    "options": [
+      "相同開孔面積足以決定任意狀態的漏流",
+      "燈殼和周界所形成的實際流路與局部驅動條件也會改變流量",
+      "只比較兩點的光束角，就能推得漏流比",
+      "裸孔沒有外殼，所以它永遠不會漏風"
+    ],
+    "answer": 1,
+    "solution": "天花板開孔的面積並非空氣實際通過的有效截面。嵌燈可能有經過殼體接縫的局部狹縫，也可能受試件兩側壓差或局部熱浮力影響；同等面積只說明外觀開孔，不能代替對有效流路與條件的測量。",
+    "explanation": "天花板開孔的面積並非空氣實際通過的有效截面。嵌燈可能有經過殼體接縫的局部狹縫，也可能受試件兩側壓差或局部熱浮力影響；同等面積只說明外觀開孔，不能代替對有效流路與條件的測量。",
+    "optionExplanations": [
+      "面積不包含流路及壓差資訊",
+      "正確：需把幾何開口、有效流路與驅動條件分開",
+      "光束角不描述氣流通過的狹縫",
+      "貫通裸孔在有壓差時仍可漏風"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL McCullough、Gordon：High Hats, Swiss Cheese, and Fluorescent Lighting? 原始測試與現象分析",
+        "url": "https://www.aceee.org/wp-content/uploads/proceedings-1980-2020/2002/SS02_Panel1_Paper14.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3084",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3084,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜測試點降幅",
+    "question": "在相同壓差下，實驗室嵌燈試體的漏流從 2.5 L/s 降到 1.0 L/s。以原值為基準的流量降幅是多少？",
+    "options": [
+      "60%",
+      "100%",
+      "150%",
+      "40%"
+    ],
+    "answer": 0,
+    "solution": "降幅是改善前後的差，以原始流量當分母。題設差值一點五升每秒，除以原值二點五，得到百分之六十。剩餘流量則占原值四成，兩者在相同測試點互補，但不能把改善後的一點零當成計算相對基準的分母。",
+    "explanation": "降幅是改善前後的差，以原始流量當分母。題設差值一點五升每秒，除以原值二點五，得到百分之六十。剩餘流量則占原值四成，兩者在相同測試點互補，但不能把改善後的一點零當成計算相對基準的分母。",
+    "optionExplanations": [
+      "正確：差一點五除原值二點五",
+      "改善後尚有漏流",
+      "誤用改善後流量為分母",
+      "是改善後剩餘比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE／PNNL Building America：非空調空間下方嵌燈氣密與量測查驗",
+        "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3085",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3085,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜紅外影像判讀",
+    "question": "未開燈的室內紅外影像顯示嵌燈周邊有較冷色帶，但沒有壓差與流量資料。可先怎麼判讀？",
+    "options": [
+      "把低溫當線索，另驗漏風和保溫差異",
+      "燈沒開便不用再看這個位置",
+      "低溫必然是上方水管滲漏",
+      "已量得漏風，可以直接換算年節能"
+    ],
+    "answer": 0,
+    "solution": "紅外影像反映的是表面溫度分布，不是量到穿過縫隙的風量。嵌燈周界冷帶可能和漏風有關，也可能受保溫不連續或不同材料影響。可先保留可疑位置，再配合受控壓差與局部量測辨認，不能直接由影像按色差換算。",
+    "explanation": "紅外影像反映的是表面溫度分布，不是量到穿過縫隙的風量。嵌燈周界冷帶可能和漏風有關，也可能受保溫不連續或不同材料影響。可先保留可疑位置，再配合受控壓差與局部量測辨認，不能直接由影像按色差換算。",
+    "optionExplanations": [
+      "正確：低溫位置可用來規劃後續可比量測",
+      "未開燈少一種熱干擾，但不排除外殼問題",
+      "沒有證據可鎖定漏水",
+      "影像不提供可加總的漏風數值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE／PNNL Building America：非空調空間下方嵌燈氣密與量測查驗",
+        "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3086",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3086,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜每燈規定合格",
+    "question": "專案的教學驗收假設限值為每一盞嵌燈在 75 Pa 下 ≤1.0 L/s，不是台灣法規。三盞各量到 0.7、1.1、0.9 L/s，哪項符合這個判定口徑？",
+    "options": [
+      "只有 0.7 L/s 那盞能合格",
+      "以最大值分配給各盞，故三盞均不合格",
+      "平均低於 1.0，三盞全合格",
+      "第二盞不合格，第一及第三盞合格"
+    ],
+    "answer": 3,
+    "solution": "題目將上限限定在每一盞、同一壓差，故應逐筆對一點零的上限；第一盞零點七、第三盞零點九未超過，只有第二盞一點一超過。雖然三盞平均零點九低於上限，這個平均無法取代逐盞驗收，也不得把題設限值當地方法規。",
+    "explanation": "題目將上限限定在每一盞、同一壓差，故應逐筆對一點零的上限；第一盞零點七、第三盞零點九未超過，只有第二盞一點一超過。雖然三盞平均零點九低於上限，這個平均無法取代逐盞驗收，也不得把題設限值當地方法規。",
+    "optionExplanations": [
+      "第三盞零點九同樣未超過上限",
+      "別的燈不能取代各盞實測",
+      "混淆逐盞上限與全組平均上限",
+      "正確：逐燈比對共同上限即可"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE／PNNL Building America：非空調空間下方嵌燈氣密與量測查驗",
+        "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3087",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3087,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜壓差冪律估算",
+    "question": "示教模型將一個嵌燈路徑的漏流設定為和壓差的平方根成正比。若在 50 Pa 時流量為 2.4 L/s，其他因素不變，在 12.5 Pa 時預估多少？",
+    "options": [
+      "2.4 L/s",
+      "1.2 L/s",
+      "0.6 L/s",
+      "4.8 L/s"
+    ],
+    "answer": 1,
+    "solution": "題目給定的是平方根模型而非線性。壓差由五十降至十二點五，剩四分之一；四分之一的平方根是二分之一，故新流量為二點四的一半，即每秒一點二公升。這只是指定模型的估值，不宜未量測就移用到任何燈具。",
+    "explanation": "題目給定的是平方根模型而非線性。壓差由五十降至十二點五，剩四分之一；四分之一的平方根是二分之一，故新流量為二點四的一半，即每秒一點二公升。這只是指定模型的估值，不宜未量測就移用到任何燈具。",
+    "optionExplanations": [
+      "沒有反映題設壓差降低",
+      "正確：用已知流量乘壓差比的平方根",
+      "把流量誤設為和壓差線性成正比",
+      "反用了壓差比的方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE／PNNL Building America：非空調空間下方嵌燈氣密與量測查驗",
+        "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3088",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3088,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜整體診斷歸因",
+    "question": "同棟頂層做兩次 50 Pa 氣密試驗，總漏流少了 80 L/s；期間嵌燈接口和閣樓檢修口都調整過，沒有分路量測。可歸給嵌燈多少？",
+    "options": [
+      "確認為 0 L/s，因還動了檢修口",
+      "固定是 80 L/s",
+      "固定是 40 L/s",
+      "只能確認整體差值，不能單獨定量嵌燈"
+    ],
+    "answer": 3,
+    "solution": "同一壓差下的整體試驗可用來描述兩次測試間的總差額，但期間有多個部位改動，而沒有固定另一處、逐路量測或做可比的分項對照。因此既不能把全部八十公升每秒歸給嵌燈，也不能假定兩種改善剛好各占一半。",
+    "explanation": "同一壓差下的整體試驗可用來描述兩次測試間的總差額，但期間有多個部位改動，而沒有固定另一處、逐路量測或做可比的分項對照。因此既不能把全部八十公升每秒歸給嵌燈，也不能假定兩種改善剛好各占一半。",
+    "optionExplanations": [
+      "有多項改動不等於嵌燈完全無影響",
+      "忽略同期檢修口的影響",
+      "沒有可支持對半分配的分項測試",
+      "正確：試驗能確認的是兩個整體狀態差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE／PNNL Building America：非空調空間下方嵌燈氣密與量測查驗",
+        "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3089",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3089,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜漏流時段與顯熱量",
+    "question": "課堂假想頂層的嵌燈漏流，兩個不重疊工況的顯熱損失率分別為 20 W 持續 3 小時，以及 50 W 持續 2 小時。給定此二段資料，合計顯熱量多少？",
+    "options": [
+      "70 Wh",
+      "250 Wh",
+      "160 Wh",
+      "350 Wh"
+    ],
+    "answer": 2,
+    "solution": "熱損失率的單位是瓦，每一段先乘上各自持續的時數，才是該段的瓦時。第一段為六十瓦時，第二段為一百瓦時，沒有時間重疊，可相加成一百六十瓦時；把兩個瞬時功率直接相加無法代表經過五小時的熱量。",
+    "explanation": "熱損失率的單位是瓦，每一段先乘上各自持續的時數，才是該段的瓦時。第一段為六十瓦時，第二段為一百瓦時，沒有時間重疊，可相加成一百六十瓦時；把兩個瞬時功率直接相加無法代表經過五小時的熱量。",
+    "optionExplanations": [
+      "直接相加兩個功率而未納入時間",
+      "將較高的五十瓦套用整個時段",
+      "正確：分別按工況時間算熱量再合計",
+      "將兩種功率都套到完整五小時"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE／PNNL Building America：非空調空間下方嵌燈氣密與量測查驗",
+        "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3090",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3090,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜濕空氣與冷表面",
+    "question": "空調屋頂下方曾發現暖濕室內氣從嵌燈開口進入不空調閣樓。想解釋雨天以外一處屋面下表面的結露風險，最直接還要比較哪兩項？",
+    "options": [
+      "燈具額定功率與閣樓高度",
+      "該處附近空氣的露點與屋面下表面溫度",
+      "全樓照明電費與樓板厚度",
+      "屋面顏色與燈具配光角"
+    ],
+    "answer": 1,
+    "solution": "水蒸氣是否會在屋面下表面凝結，須把靠近該表面的空氣露點與表面溫度相比。暖濕空氣穿過嵌燈是可能的水分來源，但來源存在不等於該表面一定會濕；若表面低於當地氣流的露點，才支持這個凝結機制。",
+    "explanation": "水蒸氣是否會在屋面下表面凝結，須把靠近該表面的空氣露點與表面溫度相比。暖濕空氣穿過嵌燈是可能的水分來源，但來源存在不等於該表面一定會濕；若表面低於當地氣流的露點，才支持這個凝結機制。",
+    "optionExplanations": [
+      "高度與額定功率不足以判定凝結",
+      "正確：按局部狀態比較飽和條件",
+      "電費及樓板厚度無法確立凝結條件",
+      "配光和顏色不是實際露點與溫度證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE／PNNL Building America：非空調空間下方嵌燈氣密與量測查驗",
+        "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3091",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3091,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜抽樣分層",
+    "question": "同樓一半嵌燈採舊燈殼配石膏板，一半為另一產品配不同施工接口。監造抽查欲了解哪一類搭接有問題，樣本怎麼分較好？",
+    "options": [
+      "按燈殼與周界組合分組取樣，各自列結果",
+      "只採量測結果最低的燈作驗收代表",
+      "按成品直徑排序，完全不記接口",
+      "全選最易拆看的一類再推給另一類"
+    ],
+    "answer": 0,
+    "solution": "漏風可能受本體與接口共同影響，若現場存在不同構件組合，一類的樣件不一定能代表另一類。應先依會影響路徑的型式與搭接分層，在各組中留下量測條件與樣點來源，這樣才能判別觀察結果適用範圍。",
+    "explanation": "漏風可能受本體與接口共同影響，若現場存在不同構件組合，一類的樣件不一定能代表另一類。應先依會影響路徑的型式與搭接分層，在各組中留下量測條件與樣點來源，這樣才能判別觀察結果適用範圍。",
+    "optionExplanations": [
+      "正確：使兩組有各自的樣本及證據",
+      "最低漏流可能低估整體問題",
+      "若不記接口，較難解釋兩組差異",
+      "便利取樣容易遺漏另一種組合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE／PNNL Building America：非空調空間下方嵌燈氣密與量測查驗",
+        "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3092",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3092,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜兩道構造是否獨立",
+    "question": "剖面上嵌燈位於室內裝飾吊頂，燈後方另有一道界定空調空間的連續氣密板。題設確認氣密板沒有同位置的孔洞且其周界已無其他連通。可怎麼判讀？",
+    "options": [
+      "裝飾吊頂有孔就證明閣樓漏流，與氣密板無關",
+      "兩層板中間只要有空腔就等同對外開放",
+      "只看到飾面孔，不足以證明穿越真正氣密層",
+      "本燈有照明耗電，必形成一條穿越氣密板的路徑"
+    ],
+    "answer": 2,
+    "solution": "有沒有漏到閣樓要沿控制邊界查連續的通路，而不只看室內可見的板。如果獨立氣密板仍連續，且題設排除其他連通，飾面開口只進入氣密層室內側的空腔，不能直接判定它形成了穿透建築空氣邊界的漏流。",
+    "explanation": "有沒有漏到閣樓要沿控制邊界查連續的通路，而不只看室內可見的板。如果獨立氣密板仍連續，且題設排除其他連通，飾面開口只進入氣密層室內側的空腔，不能直接判定它形成了穿透建築空氣邊界的漏流。",
+    "optionExplanations": [
+      "要先查指定的控制邊界",
+      "空腔可能仍在氣密層室內側",
+      "正確：必須穿越真正控制層才能算該邊界的漏流",
+      "用電不代表有連通氣流路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE／PNNL Building America：非空調空間下方嵌燈氣密與量測查驗",
+        "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3093",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3093,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜熱源對照條件",
+    "question": "研究員想比較同型嵌燈因接口不同造成的自然漏流，兩組有不同點燈狀態且兩側空氣溫差不同。應增加哪一種對照？",
+    "options": [
+      "讓兩個天花試件的顏色相同即可",
+      "在相同熱源狀態與空間溫況下比較，並記錄壓差",
+      "把兩組漏流單純換成立方公尺每小時",
+      "以燈泡相同色溫取代氣流量測"
+    ],
+    "answer": 1,
+    "solution": "燈具熱源與室內外溫況都可能改變局部浮力及空氣壓差，實驗若把這些差異與接口型式一起改動，就不能只把流量差歸到接縫。控制熱源狀態和空間溫況並同步記壓差，才讓兩試件之間的比較更能回答指定問題。",
+    "explanation": "燈具熱源與室內外溫況都可能改變局部浮力及空氣壓差，實驗若把這些差異與接口型式一起改動，就不能只把流量差歸到接縫。控制熱源狀態和空間溫況並同步記壓差，才讓兩試件之間的比較更能回答指定問題。",
+    "optionExplanations": [
+      "顏色相同不足以使熱源與壓差相同",
+      "正確：減少其他變因並保留驅動條件",
+      "換單位不會抵銷環境條件差異",
+      "發光色溫不是空氣流率或熱環境量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL McCullough、Gordon：High Hats, Swiss Cheese, and Fluorescent Lighting? 原始測試與現象分析",
+        "url": "https://www.aceee.org/wp-content/uploads/proceedings-1980-2020/2002/SS02_Panel1_Paper14.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3094",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3094,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜極值測試的用途",
+    "question": "嵌燈試驗抽查在固定 50 Pa 測得漏流 1.3 L/s，簡報稿將其寫成「住宅全年每一秒自然漏 1.3 L」。主要錯在哪？",
+    "options": [
+      "把特定高差壓試點當成年間自然工況",
+      "把流量單位使用了秒",
+      "用測試值不行，應改以規格頁光束角估算",
+      "漏量只跟照度有關，壓差完全無意義"
+    ],
+    "answer": 0,
+    "solution": "固定壓差量測可作可比的氣密檢查，但自然運作時的壓差會隨兩側溫度、風力、設備操作等改變，方向也可能不同。不能把一次刻意建立的壓差下流量，就指定成全年不變的自然漏量；要外推，還需要實際運轉條件。",
+    "explanation": "固定壓差量測可作可比的氣密檢查，但自然運作時的壓差會隨兩側溫度、風力、設備操作等改變，方向也可能不同。不能把一次刻意建立的壓差下流量，就指定成全年不變的自然漏量；要外推，還需要實際運轉條件。",
+    "optionExplanations": [
+      "正確：測試點與全年自然條件不是同一基準",
+      "秒本身是流量單位的正常時間尺度",
+      "光束角無法用來估算漏流",
+      "壓差正是漏流的重要條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE／PNNL Building America：非空調空間下方嵌燈氣密與量測查驗",
+        "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3095",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3095,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "頂層嵌燈與天花氣密｜可疑周邊的進一步查核",
+    "question": "查核員在含嵌燈樣板上看到壓差能達標，但校驗發現部分漏流量已從測試罩與天花之間繞過量測口。若想報告嵌燈與周界漏量，應如何處理？",
+    "options": [
+      "把工件額定照明功率填入流量報告",
+      "把儀器已讀值一律二倍當作補償",
+      "先處理測量邊界的旁漏，重測並記錄範圍",
+      "直接採已讀數字，不用寫量測界線"
+    ],
+    "answer": 2,
+    "solution": "達到控制壓差只確認試驗條件之一，並未保證全部漏流都通過儀表。如果罩與板之間有旁路且其量未知，讀值就不能代表指定的試體邊界。應先確認測量範圍及儀器罩的封邊，再以相同條件取得可重複的結果。",
+    "explanation": "達到控制壓差只確認試驗條件之一，並未保證全部漏流都通過儀表。如果罩與板之間有旁路且其量未知，讀值就不能代表指定的試體邊界。應先確認測量範圍及儀器罩的封邊，再以相同條件取得可重複的結果。",
+    "optionExplanations": [
+      "功率不是漏流的替代證據",
+      "未知旁流不能固定乘二",
+      "正確：確保儀表涵蓋指定邊界後重做",
+      "讀值未涵蓋部分漏流"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE／PNNL Building America：非空調空間下方嵌燈氣密與量測查驗",
+        "url": "https://basc.pnnl.gov/resource-guides/air-sealing-recessed-light-fixtures-below-unconditioned-space"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3882",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3882,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築受信箱設置範圍",
+    "question": "單棟教室建築需編列門牌，並預定接受郵局投遞郵件。設計備註寫明「受信箱僅在住宅才必須配置」。依建築設備編第一百三十三條應如何修正？",
+    "options": [
+      "教育用途均得用校名標牌代替受信箱",
+      "教育用途須有商業登記才納入受信箱規範",
+      "接受投遞的教育用途也屬應設受信箱的範圍",
+      "教育用途只有和住宅混合使用才須設置"
+    ],
+    "answer": 2,
+    "solution": "第一百三十三條開頭列舉住宅、辦公、營業與教育等用途，並涵蓋其他依法規範、因用途需編列門牌以接受投遞的建築物。因此題設教育用途不能用不是住宅為由排除，校名或營業資訊都不是判斷這項設備義務的替代條件。",
+    "explanation": "第一百三十三條開頭列舉住宅、辦公、營業與教育等用途，並涵蓋其他依法規範、因用途需編列門牌以接受投遞的建築物。因此題設教育用途不能用不是住宅為由排除，校名或營業資訊都不是判斷這項設備義務的替代條件。",
+    "optionExplanations": [
+      "校名標牌不具受信箱法定功能。",
+      "不以學校辦理商業登記為前提。",
+      "正確：教育用途在明列範圍，本案也接受郵件。",
+      "條文未把教育與混合住宅使用綁定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "建築技術規則建築設備編（第133、134條為100/06/30內政部台內營字第1000805100號令修正，明定100/10/01施行；全編最近111/12/29增訂第29-1條，自112/01/01施行，未再改本題條文。）",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第133條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=133"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3883",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3883,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築受信箱樓層位置",
+    "question": "同一棟公寓中有地下一層辦公戶及樓上住戶，均須接受郵件投遞。設計人員提議每戶的箱體就近設在各戶門口。僅就第一百三十三條第一款第二目，哪個配置符合？",
+    "options": [
+      "各戶受信箱集中設在地面層最內側的設備室",
+      "所有受信箱集中設在地下層車道轉彎處",
+      "地下戶受信箱設在地下層樓梯口，住戶設在各戶門邊",
+      "各戶受信箱設在地面層主要出入口的牆壁或大門上"
+    ],
+    "answer": 3,
+    "solution": "二樓以上及地下層的建築適用每戶在地面層主要出入口的牆壁或大門裝設受信箱，不是每戶所在樓層各自裝設。檢核設計時，除了看到同棟提供受信箱，還要確認投遞側位置是否符合所指定的地面層主要出入口。",
+    "explanation": "二樓以上及地下層的建築適用每戶在地面層主要出入口的牆壁或大門裝設受信箱，不是每戶所在樓層各自裝設。檢核設計時，除了看到同棟提供受信箱，還要確認投遞側位置是否符合所指定的地面層主要出入口。",
+    "optionExplanations": [
+      "同在地面層仍不等於位於主要出入口牆壁或大門。",
+      "地下車道不是地面層主要出入口的指定位置。",
+      "將各戶箱放回收件樓層，錯用裝設位置。",
+      "正確：同時符合地面層、主要出入口及裝設面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "建築技術規則建築設備編（第133、134條為100/06/30內政部台內營字第1000805100號令修正，明定100/10/01施行；全編最近111/12/29增訂第29-1條，自112/01/01施行，未再改本題條文。）",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第133條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=133"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3884",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3884,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築受信箱投入口高程",
+    "question": "圖面以完成地坪為零。兩個箱體分別高一百八十五公分及一百七十公分，依規定量得兩者的投信口離地高度分別為一百七十六公分及七十五公分。僅比對投信口高度要求，哪一項正確？",
+    "options": [
+      "第一個符合，第二個不符合",
+      "第一個不符合，第二個符合",
+      "兩者都不符合，因箱體不在同一高程",
+      "兩者皆符合，因箱體高度不同"
+    ],
+    "answer": 0,
+    "solution": "第一百三十三條第二款用投信口離地八十至一百八十公分作標準，不能以整個箱體高度取代。第一個所報投信口高度一百七十六公分在區間內，第二個的七十五公分低於下限；題意只比對高度，不代表前者其他條件都合格。",
+    "explanation": "第一百三十三條第二款用投信口離地八十至一百八十公分作標準，不能以整個箱體高度取代。第一個所報投信口高度一百七十六公分在區間內，第二個的七十五公分低於下限；題意只比對高度，不代表前者其他條件都合格。",
+    "optionExplanations": [
+      "正確：代入投信口而非箱體尺寸後，只有第一個合格。",
+      "若用箱體高度會誤判，題目要比對投信口。",
+      "條文不要求多個箱體設在同一高程。",
+      "第二個七十五公分未達八十公分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "建築技術規則建築設備編（第133、134條為100/06/30內政部台內營字第1000805100號令修正，明定100/10/01施行；全編最近111/12/29增訂第29-1條，自112/01/01施行，未再改本題條文。）",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第133條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=133"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3885",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3885,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築受信箱入口介面",
+    "question": "樓上各戶的受信箱擬嵌在地面層主要出入口一側的牆上。下列哪一項是關於牆面裝設及投入口方向的要求？",
+    "options": [
+      "僅得採懸掛方式，投信口應朝內",
+      "可採嵌入方式，投信口方向由業主任選",
+      "牆面裝設只能向內投，與大門裝設方向相反",
+      "可採懸掛或嵌入，投信口皆應向外"
+    ],
+    "answer": 3,
+    "solution": "第一百三十三條第三款允許在牆壁懸掛或嵌入，並規定這兩種牆面裝設的投信口都向外。題目不是問設備選型或取信側所在位置，而是問投遞側開口方向；嵌入牆體的作法沒有使投信口方向成為任選。",
+    "explanation": "第一百三十三條第三款允許在牆壁懸掛或嵌入，並規定這兩種牆面裝設的投信口都向外。題目不是問設備選型或取信側所在位置，而是問投遞側開口方向；嵌入牆體的作法沒有使投信口方向成為任選。",
+    "optionExplanations": [
+      "嵌入並未遭禁止，朝內也不符。",
+      "採嵌入仍受開口方向限制。",
+      "門和牆的投信口均向外。",
+      "正確：兩種牆面方式皆可，投信開口一律朝外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "建築技術規則建築設備編（第133、134條為100/06/30內政部台內營字第1000805100號令修正，明定100/10/01施行；全編最近111/12/29增訂第29-1條，自112/01/01施行，未再改本題條文。）",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第133條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=133"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3886",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3886,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築受信箱標註辨識",
+    "question": "辦公大樓有兩間公司，共用入口的受信箱群需清楚辨識所屬門牌地址及各公司名稱。依第一百三十四條，標註應設在何處？",
+    "options": [
+      "僅另設於大樓樓層索引",
+      "投信口上方",
+      "投信口下方",
+      "開箱門內背面"
+    ],
+    "answer": 2,
+    "solution": "第一百三十四條要求受信箱能辨識所屬門牌地址，同一建築物有二戶以上時，並依規定標明公司、行號等名稱。規定的標註位置是投信口下方，讓設備面上的資訊和各投信口能逐一對應，而不由另外的樓層索引代替。",
+    "explanation": "第一百三十四條要求受信箱能辨識所屬門牌地址，同一建築物有二戶以上時，並依規定標明公司、行號等名稱。規定的標註位置是投信口下方，讓設備面上的資訊和各投信口能逐一對應，而不由另外的樓層索引代替。",
+    "optionExplanations": [
+      "大樓索引不是每戶受信箱的規定標註。",
+      "設備近旁並不代表上下位置可互換。",
+      "正確：投信口下方正是法定標註位置。",
+      "門內背面不是條文明定的位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "建築技術規則建築設備編（第133、134條為100/06/30內政部台內營字第1000805100號令修正，明定100/10/01施行；全編最近111/12/29增訂第29-1條，自112/01/01施行，未再改本題條文。）",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第134條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=134"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3887",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3887,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "郵政設備配置同意",
+    "question": "中華郵政擬在私人商場門廳設置收受郵件專用器具。依郵政法第二十一條，除了地點屬可設置場所外，還要確認何事？",
+    "options": [
+      "只須依街道門牌完成登記，無須管理權人同意",
+      "只要有商場營業登記，即可免問使用同意",
+      "取得所有權人、管理人或管理委員會的同意",
+      "須由各櫃位曾使用郵件的顧客半數同意"
+    ],
+    "answer": 2,
+    "solution": "郵政法第二十一條把商場列為可以設收受郵件專用器具之場所，也明定仍須取得場所所有權人、管理人或管理委員會所為同意。商場有對外營業或開放公眾出入，不能使設置者跳過這項場所同意。",
+    "explanation": "郵政法第二十一條把商場列為可以設收受郵件專用器具之場所，也明定仍須取得場所所有權人、管理人或管理委員會所為同意。商場有對外營業或開放公眾出入，不能使設置者跳過這項場所同意。",
+    "optionExplanations": [
+      "門牌便利辨認，不等於設置權源。",
+      "營業登記沒有代替同意的作用。",
+      "正確：符合條文明列的同意人範圍。",
+      "顧客不是法定同意人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "郵政法（最近112/06/28華總一義字第11200054121號令修正第4條、增訂第35-1、35-2條；112/07/21行政院院臺交字第1121030312號令定自112/08/01施行。）",
+    "explanationSources": [
+      {
+        "title": "郵政法第21條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050001&flno=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3888",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3888,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "集合住宅郵件收發空間",
+    "question": "集合住宅地面層已有郵件收發處值班，收件地址在八樓。僅依郵政法第二十四條第一項第一款，下列哪個安排符合？",
+    "options": [
+      "所有郵件都必須由投遞人員送到八樓",
+      "各類郵件得交地面層收發處收領",
+      "收發處只能接電話，不在法定收領途徑",
+      "收發處只能收平常郵件，掛號一律不得代收"
+    ],
+    "answer": 1,
+    "solution": "第二十四條是收件地址不在地面層時的投遞規則。若地面層設有管理服務人員或郵件收發處，第一款允許各類郵件交其收領。這不是規定投遞人員必須逐件上樓，也不能把下一款僅有受信設備時的做法套回題設。",
+    "explanation": "第二十四條是收件地址不在地面層時的投遞規則。若地面層設有管理服務人員或郵件收發處，第一款允許各類郵件交其收領。這不是規定投遞人員必須逐件上樓，也不能把下一款僅有受信設備時的做法套回題設。",
+    "optionExplanations": [
+      "條文提供不必逐戶上樓的投遞方式。",
+      "正確：地面層有收發處時可按第一款收領。",
+      "收發處是明列的收領途徑。",
+      "第一款不是只准收平常郵件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "郵政法（最近112/06/28華總一義字第11200054121號令修正第4條、增訂第35-1、35-2條；112/07/21行政院院臺交字第1121030312號令定自112/08/01施行。）",
+    "explanationSources": [
+      {
+        "title": "郵政法第24條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050001&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3889",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3889,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "集合住宅無收發處投遞",
+    "question": "收件地址在三樓；該棟地面層只有私設受信設備及對講機，沒有管理服務人員或郵件收發處。依郵政法第二十四條，平常郵件與掛號郵件通常如何分別投遞？",
+    "options": [
+      "掛號投入普通受信設備，平常請收件人到地面層領取",
+      "平常投入受信設備，掛號請收件人到地面層領取",
+      "兩種郵件一律投入普通受信設備",
+      "兩種郵件都要請收件人到郵局領取"
+    ],
+    "answer": 1,
+    "solution": "對於地面層只設受信設備、對講機或電鈴而無管理服務人員或收發處的案件，第二十四條第一項第二款讓平常郵件投入受信設備，掛號則請收件人至地面層領取。該條另處理按上述方式也無法投遞的後續，不需先假設此次不能投遞。",
+    "explanation": "對於地面層只設受信設備、對講機或電鈴而無管理服務人員或收發處的案件，第二十四條第一項第二款讓平常郵件投入受信設備，掛號則請收件人至地面層領取。該條另處理按上述方式也無法投遞的後續，不需先假設此次不能投遞。",
+    "optionExplanations": [
+      "兩種郵件的處理方向顛倒。",
+      "正確：按郵件類別分別對應正確流程。",
+      "掛號不能依此款投入一般受信設備。",
+      "題設並無投遞失敗，郵局領取不是初始步驟。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "郵政法（最近112/06/28華總一義字第11200054121號令修正第4條、增訂第35-1、35-2條；112/07/21行政院院臺交字第1121030312號令定自112/08/01施行。）",
+    "explanationSources": [
+      {
+        "title": "郵政法第24條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050001&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3890",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3890,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築受信箱投遞通路",
+    "question": "公寓已將各戶受信箱排到地面層主要出入口的牆面；該處照度不足，且未鄰接投遞人員或車輛進出的通路。依第一百三十三條應檢討什麼？",
+    "options": [
+      "投信口離地合格即可，光線與通路不是本條要求",
+      "只要標示門牌地址，裝置處所即可不與投遞通路相連",
+      "只需將牆上開口朝外，下方進出通路無須檢討",
+      "除地面層出入口位置外，受信箱位置還須光線充足且鄰接投遞通路"
+    ],
+    "answer": 3,
+    "solution": "第一百三十三條第一款第三目在多層及地下層建築的定位要求上，明訂裝置處所光線充足且鄰接投遞人員或車輛進出通路。投信口高度、方向和地址標示是另外的查核項目，不能替代現場通路及光線。",
+    "explanation": "第一百三十三條第一款第三目在多層及地下層建築的定位要求上，明訂裝置處所光線充足且鄰接投遞人員或車輛進出通路。投信口高度、方向和地址標示是另外的查核項目，不能替代現場通路及光線。",
+    "optionExplanations": [
+      "合格的投信口高度不能免除位置條件。",
+      "門牌標示不代替投遞通路。",
+      "投信口朝向和通路的要求應分別滿足。",
+      "正確：同時正確指出光線及與通路的關係。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "建築技術規則建築設備編（第133、134條為100/06/30內政部台內營字第1000805100號令修正，明定100/10/01施行；全編最近111/12/29增訂第29-1條，自112/01/01施行，未再改本題條文。）",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第133條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=133"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3891",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3891,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "郵局營業處所與附屬空間",
+    "question": "郵政服務設施規劃圖將辦理各項業務、向民眾開放的營業處所和純粹的郵件機具儲藏間都標為「郵局」。依郵政法第四條的用詞定義，何者最妥？",
+    "options": [
+      "只要存有郵政機具，即使是純儲藏間也一律為郵局",
+      "凡中華郵政持有的任何建物及土地都一律屬於郵局",
+      "中華郵政為辦理業務設於各地的營業處所才是條文所稱郵局",
+      "任何設有住戶受信箱的建築物都視為郵局"
+    ],
+    "answer": 2,
+    "solution": "郵政法第四條第十二款以設置人、業務目的及營業處所的性質定義郵局。郵政資產或郵政公用物另有定義，不能只憑資產持有、儲藏郵政設備，或受信箱受到郵務使用，就將整個建物直接視為營業據點。",
+    "explanation": "郵政法第四條第十二款以設置人、業務目的及營業處所的性質定義郵局。郵政資產或郵政公用物另有定義，不能只憑資產持有、儲藏郵政設備，或受信箱受到郵務使用，就將整個建物直接視為營業據點。",
+    "optionExplanations": [
+      "設備儲藏用途不是營業處所的同義詞。",
+      "郵政資產不當然都是郵局。",
+      "正確：依使用性質和設置主體判斷營業處所。",
+      "私人受信設備不因此成為營業場所。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "郵政法（最近112/06/28華總一義字第11200054121號令修正第4條、增訂第35-1、35-2條；112/07/21行政院院臺交字第1121030312號令定自112/08/01施行。）",
+    "explanationSources": [
+      {
+        "title": "郵政法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050001&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3892",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3892,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共據點普及服務物件範圍",
+    "question": "社區服務處在規劃告示，欲列出國內普及遞送的包裹基本範圍。未有主管機關指定例外；下列包裹何者同時符合郵政法第五條之一所列重量與尺寸？",
+    "options": [
+      "二十公斤，長寬高合計一百五十公分",
+      "十九公斤，長寬高合計一百五十一公分",
+      "二十一公斤，長寬高合計一百四十五公分",
+      "二十一公斤，長寬高合計一百五十一公分"
+    ],
+    "answer": 0,
+    "solution": "第五條之一第二項第二款對包裹有兩個並行上限，重量單件不逾二十公斤、長寬高合計不逾一百五十公分。兩項恰等於上限均合格；只有其中一項合格，不能補抵另一項超過。問題只判斷條文範圍，不涉及其他寄件規格。",
+    "explanation": "第五條之一第二項第二款對包裹有兩個並行上限，重量單件不逾二十公斤、長寬高合計不逾一百五十公分。兩項恰等於上限均合格；只有其中一項合格，不能補抵另一項超過。問題只判斷條文範圍，不涉及其他寄件規格。",
+    "optionExplanations": [
+      "正確：兩數均等於上限而沒有超過。",
+      "尺寸合計超出一公分。",
+      "重量超出一公斤。",
+      "重量和尺寸都超過上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "郵政法（最近112/06/28華總一義字第11200054121號令修正第4條、增訂第35-1、35-2條；112/07/21行政院院臺交字第1121030312號令定自112/08/01施行。）",
+    "explanationSources": [
+      {
+        "title": "郵政法第5-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050001&flno=5-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3893",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3893,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建物對外郵件多收件人",
+    "question": "同地址的兩位設計師共同列為一封郵件的收件人，兩人間沒有爭議或訴訟。依郵政法第二十三條第一項，何者正確？",
+    "options": [
+      "必須兩位同時到場才能投遞",
+      "若是同址姓名不同，郵件應一律退回寄件人",
+      "得向兩位中的任一位投遞",
+      "應優先交給建築物所有權人"
+    ],
+    "answer": 2,
+    "solution": "第二十三條第一項允許有兩名以上收件人時向其中任一人投遞；另有收件爭議並依法聲明起訴才適用第二項。此情境沒有該例外，地址同一和收件人複數不是退回理由，也沒有須兩位設計師同時在場的規定。",
+    "explanation": "第二十三條第一項允許有兩名以上收件人時向其中任一人投遞；另有收件爭議並依法聲明起訴才適用第二項。此情境沒有該例外，地址同一和收件人複數不是退回理由，也沒有須兩位設計師同時在場的規定。",
+    "optionExplanations": [
+      "共同列名未使同時到場成為條件。",
+      "姓名為複數不等於無法投遞。",
+      "正確：在題設沒有爭議下，可投遞任一收件人。",
+      "條文按收件人，不看建物所有權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "郵政法（最近112/06/28華總一義字第11200054121號令修正第4條、增訂第35-1、35-2條；112/07/21行政院院臺交字第1121030312號令定自112/08/01施行。）",
+    "explanationSources": [
+      {
+        "title": "郵政法第23條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050001&flno=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3894",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3894,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "郵局租用信箱送達時間",
+    "question": "建築事務所租用郵局專用信箱。該事務所某封限時郵件八時三十分投入該信箱，職員十一時才領取。僅依郵件處理規則第二十四條，哪一時點為送達時間？",
+    "options": [
+      "八時三十分的投入時間",
+      "郵局發出任何簡訊通知的時間",
+      "寄件人支付限時費的時間",
+      "十一時的領取時間"
+    ],
+    "answer": 0,
+    "solution": "第二十四條規範的是限時郵件投入收件人向郵局租用專用信箱或信袋的情況，法定送達時間點是投入當時，題內即八時三十分。領取時間與投入時間可不同，不能把行政訴訟送達或其他契約期限的概念混作本題根據。",
+    "explanation": "第二十四條規範的是限時郵件投入收件人向郵局租用專用信箱或信袋的情況，法定送達時間點是投入當時，題內即八時三十分。領取時間與投入時間可不同，不能把行政訴訟送達或其他契約期限的概念混作本題根據。",
+    "optionExplanations": [
+      "正確：法規以該封限時郵件投入專用信箱之時為準。",
+      "本條未以簡訊發送作為送達時點。",
+      "付費為寄出作業，不是投入時間。",
+      "晚些領取不改變本條的投遞時點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "郵件處理規則（最近111/05/27交通部交郵字第1110015129號令修正第48、52條並增訂第48-1條，依第71條第二項及中央法規標準法第13條自111/05/29生效。）",
+    "explanationSources": [
+      {
+        "title": "郵件處理規則第24條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050021&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3895",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3895,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "工程往來存證文件",
+    "question": "設計事務所把會議異動通知以存證信函寄出，留郵局的內容相同副本依規則第三十四條應自何時起保存多久？",
+    "options": [
+      "自寄件人請求日起三年，期滿即交回寄件人",
+      "自簽收日起三年，期滿後銷燬",
+      "自交寄日起六個月，期滿即交回收件人",
+      "自交寄日起三年，期滿後銷燬"
+    ],
+    "answer": 3,
+    "solution": "第三十四條第二項明定，存證信函留存郵局的副本自交寄日起保存三年，期滿後銷燬。這個時點跟收件人何時打開信件無關，也不是比較一般掛號郵件的查詢期間；題設只問郵局留存的那份副本。",
+    "explanation": "第三十四條第二項明定，存證信函留存郵局的副本自交寄日起保存三年，期滿後銷燬。這個時點跟收件人何時打開信件無關，也不是比較一般掛號郵件的查詢期間；題設只問郵局留存的那份副本。",
+    "optionExplanations": [
+      "不以寄件人另行請求才起算。",
+      "起點不是收件端簽收日。",
+      "把其他郵務期限誤作存證副本保存。",
+      "正確：交寄日期和三年保存都符合第二項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "郵件處理規則（最近111/05/27交通部交郵字第1110015129號令修正第48、52條並增訂第48-1條，依第71條第二項及中央法規標準法第13條自111/05/29生效。）",
+    "explanationSources": [
+      {
+        "title": "郵件處理規則第34條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050021&flno=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3896",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3896,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "共址機構郵件收發",
+    "question": "某辦公建築內，甲團體的分支與總機構設在同一處所。給分支的普通郵件依郵件處理規則第四十七條第二項，能否交給總機構？",
+    "options": [
+      "只能移到另一郵局通知分支領取",
+      "得交與同處所的總機構",
+      "只能交分支負責人，不得交總機構",
+      "分支未有獨立大門就只得退回寄件人"
+    ],
+    "answer": 1,
+    "solution": "第四十七條第二項將同一處所的本機關或總機構視為可以交付分支郵件的對象。題目問的是共址條件下交付總機構的可行性，不以分支擁有獨立門廳為必要，也不要求總部與分支收發系統必然完全隔離。",
+    "explanation": "第四十七條第二項將同一處所的本機關或總機構視為可以交付分支郵件的對象。題目問的是共址條件下交付總機構的可行性，不以分支擁有獨立門廳為必要，也不要求總部與分支收發系統必然完全隔離。",
+    "optionExplanations": [
+      "並無因共址就改通知取件的規定。",
+      "正確：共址分支郵件依法可以交至總機構。",
+      "分支負責人不是題設唯一途徑。",
+      "未設獨立大門不會排除共址交付。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "郵件處理規則（最近111/05/27交通部交郵字第1110015129號令修正第48、52條並增訂第48-1條，依第71條第二項及中央法規標準法第13條自111/05/29生效。）",
+    "explanationSources": [
+      {
+        "title": "郵件處理規則第47條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050021&flno=47"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3897",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3897,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "住宅掛號郵件代收身分",
+    "question": "一封掛號郵件寄到集合住宅，收件人指定其同住家人留在家中收件。單就郵件處理規則第四十八條第一項，哪個說法正確？",
+    "options": [
+      "須為房屋所有權人才能代收",
+      "同居家屬屬法定可收領的對象之一",
+      "僅戶籍所在地的管理委員會可代收",
+      "每封掛號均只可由收件人本人領取"
+    ],
+    "answer": 1,
+    "solution": "第四十八條第一項列出掛號郵件的收領對象，包括收件人、代收人、代理人、同居家屬，也包括收件地址的接收郵件人員等。題設只問一般掛號規則，不能把房屋所有權或某個郵件另經限定本人親收的例外當成通則。",
+    "explanation": "第四十八條第一項列出掛號郵件的收領對象，包括收件人、代收人、代理人、同居家屬，也包括收件地址的接收郵件人員等。題設只問一般掛號規則，不能把房屋所有權或某個郵件另經限定本人親收的例外當成通則。",
+    "optionExplanations": [
+      "代收身分不以持有不動產權利為準。",
+      "正確：同居家屬在第一項列舉範圍。",
+      "未限定管理委員會為唯一代收者。",
+      "忽略條文明列的其他收領人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "郵件處理規則（最近111/05/27交通部交郵字第1110015129號令修正第48、52條並增訂第48-1條，依第71條第二項及中央法規標準法第13條自111/05/29生效。）",
+    "explanationSources": [
+      {
+        "title": "郵件處理規則第48條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050021&flno=48"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3898",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3898,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "智慧郵箱與回執條件",
+    "question": "事務所交寄一封附回執的普通掛號郵件，收件建物旁有中華郵政設置的智慧郵箱。依郵件處理規則第四十八條之一，這封郵件如何判斷能否投入？",
+    "options": [
+      "只要尺寸能裝入，就一定要投入智慧郵箱",
+      "是否可投入只依管理員能否代簽回執",
+      "附回執，屬不投入智慧郵箱的情形",
+      "商業辦公用郵件一概可以投智慧郵箱"
+    ],
+    "answer": 2,
+    "solution": "第四十八條之一第一項第六款將附回執的掛號郵件列入不予投入智慧郵箱的情形。題設未要求判斷另行遞送的具體處置，而是確認就算箱體可容納並設在附近，帶有回執的郵件仍不採此器具交付。",
+    "explanation": "第四十八條之一第一項第六款將附回執的掛號郵件列入不予投入智慧郵箱的情形。題設未要求判斷另行遞送的具體處置，而是確認就算箱體可容納並設在附近，帶有回執的郵件仍不採此器具交付。",
+    "optionExplanations": [
+      "尺寸足夠不消除其他不投箱條件。",
+      "管理員能否簽收不是本項投箱判斷。",
+      "正確：附回執即落在明列不投箱情形。",
+      "商業用途沒有優先覆蓋回執條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "郵件處理規則（最近111/05/27交通部交郵字第1110015129號令修正第48、52條並增訂第48-1條，依第71條第二項及中央法規標準法第13條自111/05/29生效。）",
+    "explanationSources": [
+      {
+        "title": "郵件處理規則第48-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050021&flno=48-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3899",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3899,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "掛號郵件指定據點招領",
+    "question": "一封寄往集合住宅的掛號郵件按址投遞後無法投交，郵局依規則發出招領通知。依第五十條，招領期間以何時起算、為幾日？",
+    "options": [
+      "自通知招領次日起十五日",
+      "自通知招領當日起三十日",
+      "自寄件人交寄次日起十五日",
+      "自初次按址投遞當日起十五日"
+    ],
+    "answer": 0,
+    "solution": "郵件處理規則第五十條第一項將無法投交或依規定通知領取的掛號郵件送指定郵局招領，自通知招領的次日起算十五日，屆期未領則退回寄件人。題目不問實際取件日期，不用代入寄出日或初次投遞日。",
+    "explanation": "郵件處理規則第五十條第一項將無法投交或依規定通知領取的掛號郵件送指定郵局招領，自通知招領的次日起算十五日，屆期未領則退回寄件人。題目不問實際取件日期，不用代入寄出日或初次投遞日。",
+    "optionExplanations": [
+      "正確：通知次日及十五日皆正確。",
+      "起算日和長度均錯。",
+      "寄出日期不是招領通知日期。",
+      "初次投遞不是指定起點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "郵件處理規則（最近111/05/27交通部交郵字第1110015129號令修正第48、52條並增訂第48-1條，依第71條第二項及中央法規標準法第13條自111/05/29生效。）",
+    "explanationSources": [
+      {
+        "title": "郵件處理規則第50條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050021&flno=50"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3900",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3900,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "郵政代辦所場所可達性",
+    "question": "社區規劃在數個空間選一處供郵政代辦所使用；題設經理人資格均相同且符合規定。就郵件處理規則第五十二條第二項，哪個位置最符合場所條件？",
+    "options": [
+      "需獲承租人個別邀請才可出入的地下機房",
+      "社區商業大樓首層向公眾開放的營業空間",
+      "公司內部僅允許特定員工進出的庫房",
+      "只供入住業者進出的辦公宿舍交誼室"
+    ],
+    "answer": 1,
+    "solution": "第五十二條第二項第二款對郵政代辦所不只要求管理者條件，也要求設於機關、學校、公司、行號、團體或其他公眾得自由出入的場所內。題目比較同資格方案，選擇對公眾開放的空間符合服務處所要求，不能只憑有多名園區住戶可出入作判斷。",
+    "explanation": "第五十二條第二項第二款對郵政代辦所不只要求管理者條件，也要求設於機關、學校、公司、行號、團體或其他公眾得自由出入的場所內。題目比較同資格方案，選擇對公眾開放的空間符合服務處所要求，不能只憑有多名園區住戶可出入作判斷。",
+    "optionExplanations": [
+      "個別邀請的機房不具一般公眾可達性。",
+      "正確：公眾可出入的首層營業空間符合場所方向。",
+      "公司名義並不使限制進出的庫房符合題意。",
+      "僅供入住業者不等於對公眾開放。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "郵件處理規則（最近111/05/27交通部交郵字第1110015129號令修正第48、52條並增訂第48-1條，依第71條第二項及中央法規標準法第13條自111/05/29生效。）",
+    "explanationSources": [
+      {
+        "title": "郵件處理規則第52條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050021&flno=52"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3901",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3901,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "事務所搬遷改投與改寄",
+    "question": "某建築師事務所搬到同一郵件投遞區域內另一棟建物，郵件須改向新址投交，不必轉由其他郵局投遞。依第五十三條叫做何者？",
+    "options": [
+      "改寄",
+      "退回",
+      "招領",
+      "改投"
+    ],
+    "answer": 3,
+    "solution": "第五十三條以新地址是否在原有郵件投遞區域內區分改投及改寄。仍在原區域向新地址投交叫改投；不在原區域且須轉由其他郵局投遞才叫改寄。題目已提供同一投遞區域，不必從行政門牌或建物用途推測郵局轄區。",
+    "explanation": "第五十三條以新地址是否在原有郵件投遞區域內區分改投及改寄。仍在原區域向新地址投交叫改投；不在原區域且須轉由其他郵局投遞才叫改寄。題目已提供同一投遞區域，不必從行政門牌或建物用途推測郵局轄區。",
+    "optionExplanations": [
+      "要超出原區域且轉寄其他郵局才是改寄。",
+      "郵件仍向新址投交，非退原寄件方。",
+      "招領的特徵是通知至指定局所領件。",
+      "正確：同一原投遞區域改向新址即為改投。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "郵件處理規則（最近111/05/27交通部交郵字第1110015129號令修正第48、52條並增訂第48-1條，依第71條第二項及中央法規標準法第13條自111/05/29生效。）",
+    "explanationSources": [
+      {
+        "title": "郵件處理規則第53條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050021&flno=53"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3902",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3902,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "無著郵件與原寄處所",
+    "question": "有一封無法投遞的國內函件不能退還寄件人，且寄件人沒有預先聲明拋棄或免退。依第五十八條第一項，何時成為無著郵件？",
+    "options": [
+      "寄達地大樓管理員接獲通知當日立即成立",
+      "寄達地郵局招領十五日，無論後續能否退還均成立",
+      "寄出後三年未完成投遞時才首次成立",
+      "原寄郵局招領揭示一個月，屆期無人領取時"
+    ],
+    "answer": 3,
+    "solution": "第五十八條第一項針對無法投遞且不能退還給寄件人的情況，先由原寄郵局招領揭示一個月，沒有人在期間內領取才成為無著郵件。十五日的收件人招領期限、日後無著品處理期間與本題所問的成立時點不同。",
+    "explanation": "第五十八條第一項針對無法投遞且不能退還給寄件人的情況，先由原寄郵局招領揭示一個月，沒有人在期間內領取才成為無著郵件。十五日的收件人招領期限、日後無著品處理期間與本題所問的成立時點不同。",
+    "optionExplanations": [
+      "大樓管理員通知不取代原寄郵局的期間。",
+      "十五日是別的招領程序，也漏掉不能退還的前提。",
+      "三年不是形成無著郵件的基本期間。",
+      "正確：原寄郵局揭示一個月，無人領取後才成立。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "郵件處理規則（最近111/05/27交通部交郵字第1110015129號令修正第48、52條並增訂第48-1條，依第71條第二項及中央法規標準法第13條自111/05/29生效。）",
+    "explanationSources": [
+      {
+        "title": "郵件處理規則第58條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050021&flno=58"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3903",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3903,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "郵政公共據點服務級別",
+    "question": "規劃社區郵務說明牌，有人要把限時、快捷及報值郵件全列在法定基本遞送服務。依遞送普及服務標準第三條，何者正確？",
+    "options": [
+      "基本範圍是普通郵件的平常或掛號服務，不含列舉的特別處理",
+      "基本範圍是限時與快捷，不包括普通郵件",
+      "報值與保價均屬基本服務，但普通掛號不屬之",
+      "基本範圍只有普通郵件的平常服務，不包括任何掛號"
+    ],
+    "answer": 0,
+    "solution": "遞送普及服務標準第三條定義基本遞送服務，包含普通郵件的平常及掛號，排除限時、快捷、報值和保價等須特別處理的服務。公共營業據點可能另外提供這些服務，但能提供的業務與法定基本服務範圍不必相同。",
+    "explanation": "遞送普及服務標準第三條定義基本遞送服務，包含普通郵件的平常及掛號，排除限時、快捷、報值和保價等須特別處理的服務。公共營業據點可能另外提供這些服務，但能提供的業務與法定基本服務範圍不必相同。",
+    "optionExplanations": [
+      "正確：正確分清基本服務與特別處理。",
+      "限時、快捷都是明列排除的服務。",
+      "報值、保價都不是本條定義的基本服務。",
+      "普通掛號並未排除在基本服務外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "遞送普及服務標準（108/10/30交通部交郵字第1085014218號令發布，108/11/01行政院公報補登；依第11條及中央法規標準法第13條，由發布日計至第三日為108/11/01。）",
+    "explanationSources": [
+      {
+        "title": "遞送普及服務標準第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050022&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3904",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3904,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "郵政營業據點委託條件",
+    "question": "某鄉設籍人口恰為兩萬人，規劃新營業據點時正在比較自營和委託方案。僅依遞送普及服務標準第四條，有何例外可用？",
+    "options": [
+      "人口低於三萬即可免設任何營業據點",
+      "達兩萬人口即必須設置兩處以上自營據點",
+      "人口恰兩萬不符例外，只能設自營營業據點",
+      "人口未逾兩萬，該營業據點可以採委託方式設置"
+    ],
+    "answer": 3,
+    "solution": "第四條原則要求行政區域有自營營業據點，另允許設籍人口不逾二萬的行政區域，以委託方式設置。等於二萬仍屬沒有超過，不是必須嚴格少於二萬；這個例外改的是設置方式，而不是取消據點本身。",
+    "explanation": "第四條原則要求行政區域有自營營業據點，另允許設籍人口不逾二萬的行政區域，以委託方式設置。等於二萬仍屬沒有超過，不是必須嚴格少於二萬；這個例外改的是設置方式，而不是取消據點本身。",
+    "optionExplanations": [
+      "委託不等於不用設置。",
+      "條文沒有等於兩萬必須增加據點的要求。",
+      "不逾包含等於，不能用嚴格小於代換。",
+      "正確：把等於上限納入，並正確理解委託。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "遞送普及服務標準（108/10/30交通部交郵字第1085014218號令發布，108/11/01行政院公報補登；依第11條及中央法規標準法第13條，由發布日計至第三日為108/11/01。）",
+    "explanationSources": [
+      {
+        "title": "遞送普及服務標準第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050022&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3905",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3905,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "郵政公眾交寄器具統計",
+    "question": "全國盤點郵政公眾交寄設施，依遞送普及服務標準第五條，普通集合住宅每戶自行裝的收信箱，能否和中華郵政設置的信筒都列入全國收受物件專用器具數？",
+    "options": [
+      "可以；但每棟住宅的受信箱只能算一具",
+      "不能；條文統計的器具僅限有營業員服務的窗口",
+      "不能；計數對象是由中華郵政所設的專用器具",
+      "可以；凡有投信口，均納入兩種設施統計"
+    ],
+    "answer": 2,
+    "solution": "第五條要求全國收受物件專用器具不少於八千個，其第二項指的是中華郵政公司設置信箱、信筒或其他收受文件物品專用器具。住戶受信箱是建築端設備，設置主體和用途不同，不是看到投信開口就能合併計算。",
+    "explanation": "第五條要求全國收受物件專用器具不少於八千個，其第二項指的是中華郵政公司設置信箱、信筒或其他收受文件物品專用器具。住戶受信箱是建築端設備，設置主體和用途不同，不是看到投信開口就能合併計算。",
+    "optionExplanations": [
+      "該標準並未以住宅建物作為計數單位。",
+      "不是只統計有人服務的窗口。",
+      "正確：按條文所定設置主體和類型分類。",
+      "投信開口只是外觀，不決定這項統計。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "遞送普及服務標準（108/10/30交通部交郵字第1085014218號令發布，108/11/01行政院公報補登；依第11條及中央法規標準法第13條，由發布日計至第三日為108/11/01。）",
+    "explanationSources": [
+      {
+        "title": "遞送普及服務標準第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050022&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3906",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3906,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "郵政服務據點營業告示",
+    "question": "某新設的遞送普及服務營業據點要完成櫃台及告示管理。依遞送普及服務標準第六條第二項，營業時間須在哪裡公告？",
+    "options": [
+      "據點明顯處",
+      "僅由總公司向主管機關書面報備",
+      "僅營業員工作區的內部手冊",
+      "僅張貼於最近另一家郵政據點"
+    ],
+    "answer": 0,
+    "solution": "第六條第二項單獨要求把營業時間公告於營業據點明顯處。即使總公司有官網或內部排班系統，可以便利服務的一部分，也不能取代據點現場的明顯公告。題目問場所陳列，不涉及據點的營業日例外是否已同意。",
+    "explanation": "第六條第二項單獨要求把營業時間公告於營業據點明顯處。即使總公司有官網或內部排班系統，可以便利服務的一部分，也不能取代據點現場的明顯公告。題目問場所陳列，不涉及據點的營業日例外是否已同意。",
+    "optionExplanations": [
+      "正確：這是法定明顯處公告的位置。",
+      "對主管機關報備不等於此項公開。",
+      "內部手冊對公眾不是現場公告。",
+      "其他據點公告不取代該營業點自身公告。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "遞送普及服務標準（108/10/30交通部交郵字第1085014218號令發布，108/11/01行政院公報補登；依第11條及中央法規標準法第13條，由發布日計至第三日為108/11/01。）",
+    "explanationSources": [
+      {
+        "title": "遞送普及服務標準第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050022&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3907",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3907,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "郵政器具開取告示",
+    "question": "在郵政收受文件或物品專用器具的規範檢核中，哪項資訊必須標在器具上，且必須依標示執行？",
+    "options": [
+      "附近營業據點營業天數及人事班表",
+      "開取次數及時間，並按時開取",
+      "建築物使用執照編號及管理委員名單",
+      "器具製造商營業地址及安裝施工日期"
+    ],
+    "answer": 1,
+    "solution": "遞送普及服務標準第七條第二項特別規定在器具上標示開取次數及時間，並按時開取。其目的讓交寄人知道郵件物品何時轉入遞送，不是把郵局營業時間、公寓住戶資料或器具驗收檔案當成同一種必要告示。",
+    "explanation": "遞送普及服務標準第七條第二項特別規定在器具上標示開取次數及時間，並按時開取。其目的讓交寄人知道郵件物品何時轉入遞送，不是把郵局營業時間、公寓住戶資料或器具驗收檔案當成同一種必要告示。",
+    "optionExplanations": [
+      "據點營業資訊不是器具開取時間。",
+      "正確：同時符合應標示資訊及依時開取要求。",
+      "建物與管委會資料非本項器具告示。",
+      "施工驗收資料不替代開取資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "遞送普及服務標準（108/10/30交通部交郵字第1085014218號令發布，108/11/01行政院公報補登；依第11條及中央法規標準法第13條，由發布日計至第三日為108/11/01。）",
+    "explanationSources": [
+      {
+        "title": "遞送普及服務標準第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050022&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3908",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3908,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共郵遞服務時效統計",
+    "question": "用於公共服務檢討的普及遞送月報，當月有四百件納入時效統計，沒有天候或運輸等例外，三百八十四件在法定時效內送達。僅就第八條的每月平均送達比率，是否達標？",
+    "options": [
+      "不達標，須嚴格超過百分之九十六",
+      "達標，恰為百分之九十六",
+      "達標，比率是百分之九十八",
+      "不達標，比率只有百分之九十四"
+    ],
+    "answer": 1,
+    "solution": "第八條要求法定時效送達比率每月平均不低於百分之九十六。題內以按期完成件數除以納入統計件數，三百八十四除以四百等於零點九六，正好達最低門檻。「不低於」包括等於，不能視為必須再多送達一件。",
+    "explanation": "第八條要求法定時效送達比率每月平均不低於百分之九十六。題內以按期完成件數除以納入統計件數，三百八十四除以四百等於零點九六，正好達最低門檻。「不低於」包括等於，不能視為必須再多送達一件。",
+    "optionExplanations": [
+      "把不低於錯看為嚴格大於。",
+      "正確：計算結果和包含等於的判斷都正確。",
+      "雖判斷達標，計算比率不符。",
+      "正確計算為九十六，非九十四。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "遞送普及服務標準（108/10/30交通部交郵字第1085014218號令發布，108/11/01行政院公報補登；依第11條及中央法規標準法第13條，由發布日計至第三日為108/11/01。）",
+    "explanationSources": [
+      {
+        "title": "遞送普及服務標準第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050022&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3909",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3909,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "郵政普及服務退件公告",
+    "question": "社區交寄點現場收到民眾詢問無法投遞文件的退件處所。遞送普及服務標準第九條要求哪一方如何處理？",
+    "options": [
+      "中華郵政訂定處理程序及退件處所等方式，並公告",
+      "由各收件人選擇退件處所，不必經業者公告",
+      "由地址所屬管委會自行訂定退件處所並通知居民",
+      "由建築主管機關指定退件處所且不對外公告"
+    ],
+    "answer": 0,
+    "solution": "第九條要求中華郵政公司訂定無法投遞文件或物品的處理程序、退件處所等相關方式並公告。標準也把無法投交與收件人拒收納入這個概念，案件是否位於有管委會的住宅不是認定處理或公告主體的要件。",
+    "explanation": "第九條要求中華郵政公司訂定無法投遞文件或物品的處理程序、退件處所等相關方式並公告。標準也把無法投交與收件人拒收納入這個概念，案件是否位於有管委會的住宅不是認定處理或公告主體的要件。",
+    "optionExplanations": [
+      "正確：程序、處所及公告義務均由中華郵政負責。",
+      "不是由收件人隨意選擇處所。",
+      "社區管理委員會不負此項制定及公開義務。",
+      "主管建築機關與郵務公示沒有此項分工。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "遞送普及服務標準（108/10/30交通部交郵字第1085014218號令發布，108/11/01行政院公報補登；依第11條及中央法規標準法第13條，由發布日計至第三日為108/11/01。）",
+    "explanationSources": [
+      {
+        "title": "遞送普及服務標準第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050022&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3323",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3323,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜方向相容與換算截面",
+    "question": "一份混合樓板的試驗剖面畫了上方直交集成板與下方鋼梁。若題目要判斷兩者是否有組合彎曲，哪項最關鍵？",
+    "options": [
+      "確認上板與下梁的外觀色差",
+      "僅知道兩物在剖面上下排列即可",
+      "只查上板的木材名稱",
+      "確認是否有可傳界面作用的接合及相容條件"
+    ],
+    "answer": 3,
+    "solution": "上下排列只說明截面幾何，未交代兩個材料如何共同受彎。接頭若能傳遞相關的縱向或分離方向作用，才應依其程度建模；若兩者只各自有位置而不傳層間作用，就不能把共用曲率與完全組合直接設成既定事實。",
+    "explanation": "上下排列只說明截面幾何，未交代兩個材料如何共同受彎。接頭若能傳遞相關的縱向或分離方向作用，才應依其程度建模；若兩者只各自有位置而不傳層間作用，就不能把共用曲率與完全組合直接設成既定事實。",
+    "optionExplanations": [
+      "顏色未描述是否相接。",
+      "同處一截面不等同能交換作用。",
+      "材料名稱本身不能證明組合。",
+      "正確：受力連接和位移相容決定如何共同工作。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental and numerical study of steel-timber composite (STC) beams，原始組合梁研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X16300852"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3324",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3324,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜方向相容與換算截面",
+    "question": "當同一線彈性鋼木截面兩處均量到 100 με，一個在鋼材、一個在有效木材方向。可否因此直接說兩處軸向正應力相等？",
+    "options": [
+      "能，相同應變在任何材料對應相同應力",
+      "能，只要用微應變表示",
+      "不能，材料方向彈性模數仍可能不同",
+      "不能，因木材不可以具有正應力"
+    ],
+    "answer": 2,
+    "solution": "對各材料使用它們各自的線彈性模數乘該點應變。即使相容使兩讀值等同，模數不同就可能使正應力不同，木材還要看所採主軸方向。此處不能把同一個運動條件直接解讀為兩種材料具有相同的受力。",
+    "explanation": "對各材料使用它們各自的線彈性模數乘該點應變。即使相容使兩讀值等同，模數不同就可能使正應力不同，木材還要看所採主軸方向。此處不能把同一個運動條件直接解讀為兩種材料具有相同的受力。",
+    "optionExplanations": [
+      "錯把模數隱含成相同。",
+      "使用同一應變單位不會統一模數。",
+      "正確：等應變下仍需各自的方向模數。",
+      "木構件可承拉壓正應力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental and numerical study of steel-timber composite (STC) beams，原始組合梁研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X16300852"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3325",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3325,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜方向相容與換算截面",
+    "question": "鋼木混合截面的教學換算，以木材沿梁向模數 10 GPa 為基準，鋼材模數設 200 GPa。某鋼區面積 300 mm²，換成等效木材面積多少？",
+    "options": [
+      "6000 mm²",
+      "300 mm²",
+      "3000 mm²",
+      "15 mm²"
+    ],
+    "answer": 0,
+    "solution": "換算截面須保留各區在相同應變下的軸力貢獻。用鋼模數除參考木模數得到二十，再乘鋼區原面積，才會使等效木區的模數乘面積和原鋼區相同。若使用鋼為基準，換算的分子分母及對象就不同。",
+    "explanation": "換算截面須保留各區在相同應變下的軸力貢獻。用鋼模數除參考木模數得到二十，再乘鋼區原面積，才會使等效木區的模數乘面積和原鋼區相同。若使用鋼為基準，換算的分子分母及對象就不同。",
+    "optionExplanations": [
+      "正確：兩百除十後乘三百。",
+      "未進行模數換算。",
+      "倍率少算一半。",
+      "將模數比顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental and numerical study of steel-timber composite (STC) beams，原始組合梁研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X16300852"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3326",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3326,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜方向相容與換算截面",
+    "question": "虛構完全相容截面有兩個已按同一彈性模數換算的區。下鋼等效面積 1200、形心高 0 mm；上木 600、形心高 180 mm。換算形心距下鋼形心多少？",
+    "options": [
+      "60 mm",
+      "120 mm",
+      "90 mm",
+      "180 mm"
+    ],
+    "answer": 0,
+    "solution": "用兩個同一材料基準的換算面積當權重。上區面積乘高程是十萬八千平方毫米乘毫米，下區高程為零。分子再除總換算面積一千八百，得到六十毫米，比不加權的幾何中點更靠近較大轉換面積所在的下區。",
+    "explanation": "用兩個同一材料基準的換算面積當權重。上區面積乘高程是十萬八千平方毫米乘毫米，下區高程為零。分子再除總換算面積一千八百，得到六十毫米，比不加權的幾何中點更靠近較大轉換面積所在的下區。",
+    "optionExplanations": [
+      "正確：六百乘一百八十，再除一千八百。",
+      "誤把下區的面積乘上區高程。",
+      "只取座標平均而未加權。",
+      "只取上區形心位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental and numerical study of steel-timber composite (STC) beams，原始組合梁研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X16300852"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3327",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3327,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜方向相容與換算截面",
+    "question": "分析混合樓板時，甲模型可讓鋼與木沿界面滑移，乙模型直截面完全黏結。若其他設定同樣，哪項是兩模型最直接的差別？",
+    "options": [
+      "載重的重力方向必被顛倒",
+      "鋼木在界面長向的位移相容條件",
+      "木板一定由雙向改成單向",
+      "鋼材的密度被必然改變"
+    ],
+    "answer": 1,
+    "solution": "完全黏結的理想化使同一接合處的長向位移對應；允許滑移的模型則保留兩者的差量並依界面力學求解。這項設定可以影響整體剛度或內力分配，但其基本差別是自由度的約束，不會自動改變材料重量或載重方向。",
+    "explanation": "完全黏結的理想化使同一接合處的長向位移對應；允許滑移的模型則保留兩者的差量並依界面力學求解。這項設定可以影響整體剛度或內力分配，但其基本差別是自由度的約束，不會自動改變材料重量或載重方向。",
+    "optionExplanations": [
+      "兩圖的外部荷載並未變向。",
+      "正確：題意正是比較允許或約束滑移。",
+      "木板方向是另一個獨立設定。",
+      "相容變化不更改基材密度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental and numerical study of steel-timber composite (STC) beams，原始組合梁研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X16300852"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3328",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3328,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜方向相容與換算截面",
+    "question": "紙上鋼木組合截面的木區形心距參考軸 40 mm，換算面積 400 mm²。若只求把木區由自身形心軸移到參考軸的平行軸附加項，是多少？",
+    "options": [
+      "640000 mm⁴",
+      "320000 mm⁴",
+      "1600 mm⁴",
+      "16000 mm⁴"
+    ],
+    "answer": 0,
+    "solution": "平行軸移轉的附加項用面積乘兩平行軸的垂距平方。題目已給出按同一模數得到的面積值，因此直接乘四十的平方。這一項不等同木區自己對形心軸的二次矩，求全部截面時還須另計原本面積的分布。",
+    "explanation": "平行軸移轉的附加項用面積乘兩平行軸的垂距平方。題目已給出按同一模數得到的面積值，因此直接乘四十的平方。這一項不等同木區自己對形心軸的二次矩，求全部截面時還須另計原本面積的分布。",
+    "optionExplanations": [
+      "正確：四百乘四十的平方。",
+      "誤以為須折半。",
+      "沒有乘等效面積。",
+      "只乘一次長度，量綱未達四次方。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental and numerical study of steel-timber composite (STC) beams，原始組合梁研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X16300852"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3329",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3329,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜方向相容與換算截面",
+    "question": "試驗甲的上部直交集成板主強方向沿鋼梁，乙的板主強方向垂直鋼梁。即使板名與外形一樣，最需重新確認哪項輸入？",
+    "options": [
+      "鋼梁密度應同步改變",
+      "只要厚度一樣就保留所有原值",
+      "木板沿實際鋼梁跨度所採的有效剛度",
+      "載重單位應從力改成時間"
+    ],
+    "answer": 2,
+    "solution": "直交集成板有其層向和有效方向性。旋轉板而沒有旋轉鋼梁，沿梁跨度運作的木材方向就改變，模型參數須和實際板軸對照。外形和材料名稱共同並不能保證沿梁的組合剛度相同，也不意味鋼梁自己有變動。",
+    "explanation": "直交集成板有其層向和有效方向性。旋轉板而沒有旋轉鋼梁，沿梁跨度運作的木材方向就改變，模型參數須和實際板軸對照。外形和材料名稱共同並不能保證沿梁的組合剛度相同，也不意味鋼梁自己有變動。",
+    "optionExplanations": [
+      "改木板方向不自行改鋼密度。",
+      "等厚不代表兩向等效。",
+      "正確：需用正確材料軸對應梁跨度。",
+      "物理單位並未改變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation of steel–CLT hybrid beams under serviceability demands，原始梁級實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061826033192"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3330",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3330,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜方向相容與換算截面",
+    "question": "研究資料一項來自混合梁足跨四點彎曲；另一項為小型木鋼接面剪切試片。欲直接比較梁跨中撓度，較相關的是哪種量測？",
+    "options": [
+      "只記兩試驗的施力量最大值",
+      "兩份文件若同作者即可互換",
+      "足跨試件明列跨中位置及支承時的變位",
+      "小接頭的相對滑移可原樣視為跨中撓度"
+    ],
+    "answer": 2,
+    "solution": "完整梁的撓度會綜合鋼梁、木板、接合及支承的反應。小型接面試驗可辨識某個局部輸入參數，卻不代替足跨試件在跨中的整體位移。研究要對照兩種資料時，應明列尺度、物理量和具體的支承與施力條件。",
+    "explanation": "完整梁的撓度會綜合鋼梁、木板、接合及支承的反應。小型接面試驗可辨識某個局部輸入參數，卻不代替足跨試件在跨中的整體位移。研究要對照兩種資料時，應明列尺度、物理量和具體的支承與施力條件。",
+    "optionExplanations": [
+      "沒有撓度便不能直接比較撓度。",
+      "作者不決定試體尺度。",
+      "正確：量測對象與所問輸出一致。",
+      "小試片的局部相對運動不是全跨量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation of steel–CLT hybrid beams under serviceability demands，原始梁級實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061826033192"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3331",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3331,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜靜力撓度與動力測試",
+    "question": "兩個假想鋼木樓面的一階振動用單自由度簡化。甲乙等效質量相同，而乙等效剛度為甲的 2.25 倍。乙與甲自然頻率之比是多少？",
+    "options": [
+      "0.667",
+      "2.25",
+      "1.50",
+      "5.06"
+    ],
+    "answer": 2,
+    "solution": "自然頻率與剛度除質量之比的平方根成正比。兩模型質量固定，求比時相同的常數及質量會相消，所以只留下二點二五的平方根。此值屬於兩套已簡化的模型，不表示某種真實組合樓板的頻率通則。",
+    "explanation": "自然頻率與剛度除質量之比的平方根成正比。兩模型質量固定，求比時相同的常數及質量會相消，所以只留下二點二五的平方根。此值屬於兩套已簡化的模型，不表示某種真實組合樓板的頻率通則。",
+    "optionExplanations": [
+      "把甲和乙的指定順序倒置。",
+      "漏掉平方根。",
+      "正確：開根號而不是直接使用剛度比。",
+      "將剛度比平方，方向反了。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation of steel–CLT hybrid beams under serviceability demands，原始梁級實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061826033192"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3332",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3332,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜靜力撓度與動力測試",
+    "question": "某鋼木梁的課堂錘擊資料中，按固定週期反覆振動，極大正加速度由第一峰 0.80 m/s² 衰減到第四峰 0.40 m/s²。若只作相隔三個完整週期的平均對數衰減，結果最接近何值？",
+    "options": [
+      "0.173",
+      "0.500",
+      "0.693",
+      "0.231"
+    ],
+    "answer": 3,
+    "solution": "用同方向第一與第四峰的幅值比取自然對數，再除其間跨過的完整週期數。第四峰和第一峰之間有三個間隔而非四個，所以用二的自然對數除三。此為指定資料的平均每週期衰減量，不直接等同阻尼百分比。",
+    "explanation": "用同方向第一與第四峰的幅值比取自然對數，再除其間跨過的完整週期數。第四峰和第一峰之間有三個間隔而非四個，所以用二的自然對數除三。此為指定資料的平均每週期衰減量，不直接等同阻尼百分比。",
+    "optionExplanations": [
+      "錯把峰數四當成間隔數。",
+      "把小大幅值的純比直接列成對數量。",
+      "還沒除以週期數。",
+      "正確：自然對數二除以三。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation of steel–CLT hybrid beams under serviceability demands，原始梁級實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061826033192"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3333",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3333,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜靜力撓度與動力測試",
+    "question": "報告上兩次鋼木梁試驗的第一頻率相同。若未提供等效質量或其他反應，能否由此證明彎曲剛度完全一樣？",
+    "options": [
+      "能，只要板的主方向相同",
+      "不能；同頻可能對應相同剛質比而非同剛度",
+      "不能，因頻率與質量和剛度皆無關",
+      "能，同頻就是同材料模數"
+    ],
+    "answer": 1,
+    "solution": "在最簡化的動力模型中，頻率會受到剛度和參與質量共同影響。兩次同樣頻率可來自兩個量都相同，也可能是剛度和質量以某種比例一起改變。還應對照試件幾何、實際質量和獨立靜力讀數，不能只憑一個動力指標定出全部參數。",
+    "explanation": "在最簡化的動力模型中，頻率會受到剛度和參與質量共同影響。兩次同樣頻率可來自兩個量都相同，也可能是剛度和質量以某種比例一起改變。還應對照試件幾何、實際質量和獨立靜力讀數，不能只憑一個動力指標定出全部參數。",
+    "optionExplanations": [
+      "相同方向不會保證相同質量。",
+      "正確：同一比值不決定分子及分母。",
+      "頻率確受兩項影響。",
+      "材性尚非頻率唯一來源。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation of steel–CLT hybrid beams under serviceability demands，原始梁級實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061826033192"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3334",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3334,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜靜力撓度與動力測試",
+    "question": "在紙上混合梁試驗，甲的力增量 3 kN 對應同一測點位移增量 0.6 mm，乙也加 3 kN 但位移增量 0.4 mm。以該段割線剛度比，乙對甲為何？",
+    "options": [
+      "2.50",
+      "0.667",
+      "1.00",
+      "1.50"
+    ],
+    "answer": 3,
+    "solution": "此區間的平均斜率以力差除位移差。甲的斜率為五，乙為七點五千牛每毫米；以乙除甲所得比值是一點五。共同力增量可先相消，較小的變位增量表示該指定區間的平均剛度較大。這不是一路評價到別的載重區。",
+    "explanation": "此區間的平均斜率以力差除位移差。甲的斜率為五，乙為七點五千牛每毫米；以乙除甲所得比值是一點五。共同力增量可先相消，較小的變位增量表示該指定區間的平均剛度較大。這不是一路評價到別的載重區。",
+    "optionExplanations": [
+      "不是兩組斜率的差。",
+      "把位移比例直接用於剛度。",
+      "不應只比較相同力差。",
+      "正確：七點五除五。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation of steel–CLT hybrid beams under serviceability demands，原始梁級實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061826033192"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3335",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3335,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜靜力撓度與動力測試",
+    "question": "某教學試件有一個靜力跨中位移和一個動力幅值。是否可僅因兩數都為毫米而將它們合併成一個「最大撓度」？",
+    "options": [
+      "不能，動力運動無法用毫米表示",
+      "可以，靜力和動力一定同時發生",
+      "可以，長度單位一樣就表示同一負載",
+      "不能，須區分作用方式、頻率和參考狀態"
+    ],
+    "answer": 3,
+    "solution": "靜力位移連結到指定的載重和支承位置，動力幅值還須知道時間或頻率及其基準。即使單位相同，也不一定對應同一次狀態。報告可並列它們，但應分別標示定義與讀值條件，而不能未經證實地把它們合併。",
+    "explanation": "靜力位移連結到指定的載重和支承位置，動力幅值還須知道時間或頻率及其基準。即使單位相同，也不一定對應同一次狀態。報告可並列它們，但應分別標示定義與讀值條件，而不能未經證實地把它們合併。",
+    "optionExplanations": [
+      "振動位移仍可使用長度單位。",
+      "測試情境可能不同。",
+      "同量綱不保證同物理條件。",
+      "正確：不同反應量要保留量測條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation of steel–CLT hybrid beams under serviceability demands，原始梁級實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061826033192"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3336",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3336,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜靜力撓度與動力測試",
+    "question": "兩個紙上鋼木樓板模型的一階有效質量分別為甲 300 kg、乙 600 kg。若第一頻率相同，依單自由度理想模型，乙的等效剛度需為甲幾倍？",
+    "options": [
+      "兩倍",
+      "一半",
+      "相同",
+      "四倍"
+    ],
+    "answer": 0,
+    "solution": "同一自然頻率在這個模型中對應相同的剛度與質量比。乙質量按題設加倍，故分子剛度也須加倍才能使比值維持。這不等於樓板總重和有效振動質量必然成固定比例；兩者即使總重相同，模態參與也可不同。",
+    "explanation": "同一自然頻率在這個模型中對應相同的剛度與質量比。乙質量按題設加倍，故分子剛度也須加倍才能使比值維持。這不等於樓板總重和有效振動質量必然成固定比例；兩者即使總重相同，模態參與也可不同。",
+    "optionExplanations": [
+      "正確：固定剛質比時兩項同倍改變。",
+      "使用了相反的比例。",
+      "有效質量明定不同。",
+      "相同頻率不要求剛度平方放大。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation of steel–CLT hybrid beams under serviceability demands，原始梁級實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061826033192"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3337",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3337,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜靜力撓度與動力測試",
+    "question": "假想測試的兩支加速度錶分別裝在混合梁中段和鄰近支座。報告說「支座數字較小，因此刪除中段可不影響振型比較」。何項判斷有據？",
+    "options": [
+      "任取一點就能代表完整的跨向形狀",
+      "刪去較大點即可使振幅更準確",
+      "不應依幅值大小任意刪測點，位置資訊會改變空間比較",
+      "只要材料同一，測點在哪無差"
+    ],
+    "answer": 2,
+    "solution": "跨向形狀需要把多個位置的相對運動合在一起看。若只保留支座或中段，會改變哪些區域可被辨認；較小數值不代表另一點多餘。良好比較應依測點分布、資料品質及目標決定，不是用振幅名次替代位置。",
+    "explanation": "跨向形狀需要把多個位置的相對運動合在一起看。若只保留支座或中段，會改變哪些區域可被辨認；較小數值不代表另一點多餘。良好比較應依測點分布、資料品質及目標決定，不是用振幅名次替代位置。",
+    "optionExplanations": [
+      "單點不包含空間形狀。",
+      "刪資料不會讓另一筆更精準。",
+      "正確：空間位置提供不可直接替代的資料。",
+      "構件各處可具有不等運動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation of steel–CLT hybrid beams under serviceability demands，原始梁級實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061826033192"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3338",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3338,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜靜力撓度與動力測試",
+    "question": "一份混合樓層的實驗圖把輕木板、鋼梁及另加的試驗質量都以灰色呈現。要判讀研究的質量變因，應查什麼？",
+    "options": [
+      "只知道整樓層名稱",
+      "哪項質量是後加、放在哪裡及計入哪個試驗狀態",
+      "把試件重量一律改成等效剛度",
+      "將圖中的灰色加濃一次"
+    ],
+    "answer": 1,
+    "solution": "試驗樓面的材料重量和額外載入是不同背景資料，還要看它何時加入及在什麼位置。若比較振動，除總重外還可能需要相對該模態的參與量。圖面的顏色可用來提示區域，但不能取代載重、配置和試驗時序的明確紀錄。",
+    "explanation": "試驗樓面的材料重量和額外載入是不同背景資料，還要看它何時加入及在什麼位置。若比較振動，除總重外還可能需要相對該模態的參與量。圖面的顏色可用來提示區域，但不能取代載重、配置和試驗時序的明確紀錄。",
+    "optionExplanations": [
+      "名稱沒有說明額外負載。",
+      "正確：補足質量與配置的定義。",
+      "重量與剛度物理量不同。",
+      "同色不表示同一作用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation of steel–CLT hybrid beams under serviceability demands，原始梁級實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061826033192"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3339",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3339,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜應變及試驗邊界",
+    "question": "課堂鋼木組合梁做對稱四點彎曲。兩端簡支跨距 6 m，兩股相同集中力各 10 kN，分別距其較近支座 2 m。兩股力中間的彎矩是多少？",
+    "options": [
+      "10 kN·m",
+      "20 kN·m",
+      "60 kN·m",
+      "40 kN·m"
+    ],
+    "answer": 1,
+    "solution": "整體力與位置對稱，兩端各有十千牛反力。取截面例如就在左施力點內側，反力臂兩公尺而施力到切面可取零距，得到二十千牛公尺。兩施力點間的合剪力為零，所以這一段的彎矩保持相同，不必再重複加一個等量。",
+    "explanation": "整體力與位置對稱，兩端各有十千牛反力。取截面例如就在左施力點內側，反力臂兩公尺而施力到切面可取零距，得到二十千牛公尺。兩施力點間的合剪力為零，所以這一段的彎矩保持相同，不必再重複加一個等量。",
+    "optionExplanations": [
+      "把反力數值當力矩。",
+      "正確：十千牛乘兩公尺。",
+      "將全部跨度當成力臂。",
+      "重複使用兩側的作用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation of steel–CLT hybrid beams under serviceability demands，原始梁級實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061826033192"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3340",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3340,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜應變及試驗邊界",
+    "question": "一份紙上梁試驗的鋼面應變分量 200 με，模型所用鋼模數 200 GPa。忽略其他影響，求名義軸向正應力。",
+    "options": [
+      "20 MPa",
+      "0.040 MPa",
+      "400 MPa",
+      "40 MPa"
+    ],
+    "answer": 3,
+    "solution": "將微應變換為無因次的零點零零零二；鋼模數則換成二十萬百萬帕。兩者相乘為四十百萬帕。這只數值換算線彈性正應力，是特定點的題設結果，不是整個鋼梁的總軸力或沿界面剪應力。",
+    "explanation": "將微應變換為無因次的零點零零零二；鋼模數則換成二十萬百萬帕。兩者相乘為四十百萬帕。這只數值換算線彈性正應力，是特定點的題設結果，不是整個鋼梁的總軸力或沿界面剪應力。",
+    "optionExplanations": [
+      "沒有依兩筆輸入完整取乘積。",
+      "漏了十億帕與百萬帕的倍率。",
+      "多乘一個十倍。",
+      "正確：二十萬乘零點零零零二。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental and numerical study of steel-timber composite (STC) beams，原始組合梁研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X16300852"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3341",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3341,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜應變及試驗邊界",
+    "question": "混合梁的課堂剖面在某截面同時記錄上木板平均正應力和鋼翼板一點正應力。若兩數恰好相同，哪項仍無法直接由這兩值確認？",
+    "options": [
+      "上木板和鋼翼板是不同觀測區",
+      "兩材料的總軸力相同",
+      "在已述讀值中兩筆應力同量",
+      "兩份應力可用相同單位"
+    ],
+    "answer": 1,
+    "solution": "應力是指定位置或範圍內的受力密度，而總軸力要在整個指定面積上積分。上板的平均數和鋼層一處的數即使一樣，也不能保證它們作用的截面大小或整層應力分布相同。若問題改成比總力，就要有額外截面及分布資料。",
+    "explanation": "應力是指定位置或範圍內的受力密度，而總軸力要在整個指定面積上積分。上板的平均數和鋼層一處的數即使一樣，也不能保證它們作用的截面大小或整層應力分布相同。若問題改成比總力，就要有額外截面及分布資料。",
+    "optionExplanations": [
+      "題目已說明各自的位置。",
+      "正確：總軸力還取決於積分區及分布。",
+      "題目直接給出數值相等。",
+      "同為壓力量綱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental and numerical study of steel-timber composite (STC) beams，原始組合梁研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X16300852"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3342",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3342,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜應變及試驗邊界",
+    "question": "紙上鋼木樓板的兩支試片僅比較同一方向等效 EI。甲兩材料貢獻為 9、3 單位；乙同軸貢獻 8、7 單位。題設每組都可直接相加，新舊總值（乙對甲）比為何？",
+    "options": [
+      "1.25",
+      "1.50",
+      "0.80",
+      "1.625"
+    ],
+    "answer": 0,
+    "solution": "先辨認每個試片內兩部分可以依題意直接加到共同中性軸。甲合計十二、乙合計十五。要求的是乙相對甲，所以取十五除十二。這只比較題目給定的兩組等效彎曲數字，不以模數大小直接指定任何實際材料最佳配置。",
+    "explanation": "先辨認每個試片內兩部分可以依題意直接加到共同中性軸。甲合計十二、乙合計十五。要求的是乙相對甲，所以取十五除十二。這只比較題目給定的兩組等效彎曲數字，不以模數大小直接指定任何實際材料最佳配置。",
+    "optionExplanations": [
+      "正確：先加兩組其自身貢獻，再取十五除十二。",
+      "不是兩合計的正確比例。",
+      "反寫成甲對乙。",
+      "總值須用完整兩材料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental and numerical study of steel-timber composite (STC) beams，原始組合梁研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X16300852"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3343",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3343,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜應變及試驗邊界",
+    "question": "同一混合樓板的動力資料只保存頻率值和尺寸示意，沒有將接面附近的相對位移做紀錄。欲驗證「界面長向無滑移」，最適合增加何類資料？",
+    "options": [
+      "多印一份頻率曲線",
+      "只重新計算梁中央的絕對位移",
+      "鋼木兩邊配對的同向長向局部相對位移",
+      "在頻率表格中新增木材顏色"
+    ],
+    "answer": 2,
+    "solution": "系統振動頻率能描述整體反應的一部分，但它不是界面兩個點的運動差。若設計問題是長向相容，應在接面兩種材料的相鄰位置取得同一軸的比較數值。加上同曲線或同一中段單點讀值，都不足以替代跨界面的觀測。",
+    "explanation": "系統振動頻率能描述整體反應的一部分，但它不是界面兩個點的運動差。若設計問題是長向相容，應在接面兩種材料的相鄰位置取得同一軸的比較數值。加上同曲線或同一中段單點讀值，都不足以替代跨界面的觀測。",
+    "optionExplanations": [
+      "只是重複同一觀測。",
+      "缺少另一材料的同步位置。",
+      "正確：需直接量相對運動。",
+      "顏色不是量測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation of steel–CLT hybrid beams under serviceability demands，原始梁級實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061826033192"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3344",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3344,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜應變及試驗邊界",
+    "question": "在課堂混合梁一處用小轉角線彈性模型，上部與下部分別量得 −400 和 +200 με，兩錶離模型中心軸的距離相同且間距 150 mm，沿梁同向。只問應變梯度的量值。",
+    "options": [
+      "4 m⁻¹",
+      "0.004 m⁻¹",
+      "0.000004 m⁻¹",
+      "0.002 m⁻¹"
+    ],
+    "answer": 1,
+    "solution": "線性應變圖的梯度由有號差除對應的垂直間距。上、下分量一負一正，因此兩者差的量值是六百微應變。換成無因次後除以零點一五公尺可得所問值，平均應變或其中單一錶的絕對值都不能直接代替梯度。",
+    "explanation": "線性應變圖的梯度由有號差除對應的垂直間距。上、下分量一負一正，因此兩者差的量值是六百微應變。換成無因次後除以零點一五公尺可得所問值，平均應變或其中單一錶的絕對值都不能直接代替梯度。",
+    "optionExplanations": [
+      "微應變的倍率換錯。",
+      "正確：零點零零零六除以零點一五。",
+      "未將間距換為公尺。",
+      "把兩讀值差誤作其他比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental and numerical study of steel-timber composite (STC) beams，原始組合梁研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X16300852"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3345",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3345,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜應變及試驗邊界",
+    "question": "某鋼木樓面試驗比較把同一筆外力加在跨中及靠近一端的位置。若同一測點位移不同，能否不查施力位置就全部歸因於木材模數？",
+    "options": [
+      "不能，兩個施力位置改變了梁的受力與變形分布",
+      "能，量到同測點就已足夠",
+      "能，只要外力大小相同",
+      "不能，因材料模數無法影響任何變形"
+    ],
+    "answer": 0,
+    "solution": "梁在不同位置受載時，力矩圖、支承反力及耦合變形可能改變。即使荷載值和讀取位置未改，施力點的差異仍足以令結果不同。應先控制所有可比條件再談材料，不能直接將同測點的變形差套到單一模數。",
+    "explanation": "梁在不同位置受載時，力矩圖、支承反力及耦合變形可能改變。即使荷載值和讀取位置未改，施力點的差異仍足以令結果不同。應先控制所有可比條件再談材料，不能直接將同測點的變形差套到單一模數。",
+    "optionExplanations": [
+      "正確：作用位置本身是影響輸出的變因。",
+      "測點不會自動消去位置差異。",
+      "同量不代表同空間分布。",
+      "材料模數也是一項相關條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation of steel–CLT hybrid beams under serviceability demands，原始梁級實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061826033192"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3346",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3346,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁木板混合樓面｜應變及試驗邊界",
+    "question": "閱讀基於鋼木混合梁的研究時，報告圖注明「依試件校正的等效剛度」。哪項說明較正確？",
+    "options": [
+      "只把圖中數字的單位刪去",
+      "將校正值直接當成木材普遍的模數",
+      "不需要留下量測與模型的任何關係",
+      "記錄校正是哪個試件、荷載範圍及所用反應"
+    ],
+    "answer": 3,
+    "solution": "等效剛度反映模型如何近似特定構件在指定條件下的反應，可能綜合多個材料和連接參數。它不是直接量得某一材料單獨的彈性模數。要讓他人判斷適用性，應交代參考試件、荷載和對應量測，不能去掉定義只重抄數字。",
+    "explanation": "等效剛度反映模型如何近似特定構件在指定條件下的反應，可能綜合多個材料和連接參數。它不是直接量得某一材料單獨的彈性模數。要讓他人判斷適用性，應交代參考試件、荷載和對應量測，不能去掉定義只重抄數字。",
+    "optionExplanations": [
+      "單位是量定義的一部分。",
+      "等效組件量不等於材料量。",
+      "模型校正需有量測依據。",
+      "正確：保留校正範圍並分辨材料參數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Experimental investigation of steel–CLT hybrid beams under serviceability demands，原始梁級實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061826033192"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
