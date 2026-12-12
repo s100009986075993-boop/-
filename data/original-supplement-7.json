@@ -7482,5 +7482,3717 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2844",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2844,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏纖維乾式地坪板施工查驗",
+    "question": "乾式石膏纖維墊層工班把階梯搭接邊壓合後，即認為不需按核定圖使用接縫膠。查驗何者正確？",
+    "options": [
+      "查階梯邊的黏接和機械固定，張口與處理須據系統核定",
+      "只看搭接邊看起來是否平齊",
+      "完工貼面材膠即可代替接頭膠",
+      "改將每片固定到底板，保留未黏縫"
+    ],
+    "answer": 0,
+    "solution": "Brio 的搭接不是只有幾何定位，產品以搭接邊黏接與螺釘固定形成連續浮置墊層。表面平順不能證明板邊已黏成一體；如果少做一道工序，須按核定資料確認補正方式而不是看外表驗收。",
+    "explanation": "Brio 的搭接不是只有幾何定位，產品以搭接邊黏接與螺釘固定形成連續浮置墊層。表面平順不能證明板邊已黏成一體；如果少做一道工序，須按核定資料確認補正方式而不是看外表驗收。",
+    "optionExplanations": [
+      "正確：同時查連接所需的兩類施工",
+      "齊平不代表搭接內已形成接著",
+      "上方貼面不是原搭接內的黏接位置",
+      "固定到底板改變浮置構造且未補回接縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Knauf｜Brio 施工指南（原廠文件備援）",
+        "url": "https://inspiration.senso.com/hubfs/Documents%20for%20download/Installation/Knauf%2BBrio%2BInstallation%2BGuide%2BEnglish.pdf#page=3"
+      },
+      {
+        "title": "Knauf Brio｜官方技術表，板厚、接合與工序等待",
+        "url": "https://knauf.com/api/download-center/v1/assets/45e81451-5189-4b36-a7f4-928bb17d8933?country=gb&download=true#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2845",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2845,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏纖維乾式地坪板施工查驗",
+    "question": "隔牆邊首排 Brio 板帶一條空懸的薄搭接唇，未靠下一片來承接。按原廠一般牆邊處理應查哪件事？",
+    "options": [
+      "以薄唇抵住牆免放邊條",
+      "依牆邊詳圖首排切去相應階梯口，不把該扣邊留作自由餘邊",
+      "整面首排用重物壓平即可",
+      "牆下板縫一律改成現場填縫劑抹滿"
+    ],
+    "answer": 1,
+    "solution": "Brio 安裝資料在靠牆第一排有特別切除階梯口的安排，因該側不是接續下一塊場內標準搭接。查驗須區分房間周邊切邊和兩板互扣的板內接頭，並仍按核定細部保留要求的周界隔離。",
+    "explanation": "Brio 安裝資料在靠牆第一排有特別切除階梯口的安排，因該側不是接續下一塊場內標準搭接。查驗須區分房間周邊切邊和兩板互扣的板內接頭，並仍按核定細部保留要求的周界隔離。",
+    "optionExplanations": [
+      "薄唇不能取代核定周邊措施",
+      "正確：按原廠首排與一般接縫分別處理",
+      "壓重不會改變不合用的切口形狀",
+      "填縫不等同按圖完成板端與周界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Knauf F12.de｜預製地坪施工：門口、牆邊、接縫及排板（Knauf 文件備援）",
+        "url": "https://de.cdn-website.com/1a30e630dff640c29678e7d61ecf9c6b/files/uploaded/fertigteilestrich_f12_de_0917_0_ger_screen.pdf#page=30"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2846",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2846,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏纖維乾式地坪板施工查驗",
+    "question": "某門口不能把 Brio 板連續通鋪，核定採原廠門扇下平接、下加板條方案。包商只在正上方用一根面材壓條遮線。監造要查什麼？",
+    "options": [
+      "門扇關閉後看不到縫便合格",
+      "核對表面壓條顏色是否與門同色",
+      "查接頭下連續承接板條及規定的黏、釘，不把飾面壓條視為支承",
+      "改把平接移到門扇上緣就不需支承"
+    ],
+    "answer": 2,
+    "solution": "這項門口細部讓平接的兩側藉底部板條與指定連接共同作用。看不到接線不代表腳踏附近接頭已有支承；查驗應在面材覆蓋前確認下承位置及黏釘，不能把跨過板面的裝飾壓條當作下方接合件。",
+    "explanation": "這項門口細部讓平接的兩側藉底部板條與指定連接共同作用。看不到接線不代表腳踏附近接頭已有支承；查驗應在面材覆蓋前確認下承位置及黏釘，不能把跨過板面的裝飾壓條當作下方接合件。",
+    "optionExplanations": [
+      "關門隱藏線條不驗證剛度與支承",
+      "顏色只處理外觀",
+      "正確：對應平接所需的下承及固定細部",
+      "門扇上緣不是地坪板接合的施工位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Knauf F12.de｜預製地坪施工：門口、牆邊、接縫及排板（Knauf 文件備援）",
+        "url": "https://de.cdn-website.com/1a30e630dff640c29678e7d61ecf9c6b/files/uploaded/fertigteilestrich_f12_de_0917_0_ger_screen.pdf#page=30"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2847",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2847,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏纖維乾式地坪板施工查驗",
+    "question": "既有樓板有一條結構變位縫，面上的 Brio 又是一塊平坦乾式墊層。工班準備讓所有板跨縫連成一體。如何判定？",
+    "options": [
+      "板材乾式施工就無變位需求",
+      "只在上方地磚表面畫線即可",
+      "把變位縫填硬便可取消縫",
+      "依核定詳圖把結構縫的變位需求延續到墊層"
+    ],
+    "answer": 3,
+    "solution": "乾式墊層可連續鋪某些一般區段，不等於能取消下方結構變位縫。原廠資料指出建築結構縫須在墊層中實施，應檢查位置與可變位介面，避免以連續板材或黏結材料把兩側原應分開的構造短接。",
+    "explanation": "乾式墊層可連續鋪某些一般區段，不等於能取消下方結構變位縫。原廠資料指出建築結構縫須在墊層中實施，應檢查位置與可變位介面，避免以連續板材或黏結材料把兩側原應分開的構造短接。",
+    "optionExplanations": [
+      "施工含水量和結構變位無關",
+      "畫線不是具功能的接縫",
+      "硬填會限制預定變位",
+      "正確：對應下方原已設計的變位功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Knauf F12.de｜預製地坪施工：門口、牆邊、接縫及排板（Knauf 文件備援）",
+        "url": "https://de.cdn-website.com/1a30e630dff640c29678e7d61ecf9c6b/files/uploaded/fertigteilestrich_f12_de_0917_0_ger_screen.pdf#page=30"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2848",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2848,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏纖維乾式地坪板施工查驗",
+    "question": "設計用 Brio 上下兩層加強，承包商將上、下層板縫畫成完全重合，說只要上一層表面厚度達標即可。何者最佳？",
+    "options": [
+      "按核定雙層排板錯縫並查面間黏接，不以總厚度代替",
+      "只換成同厚度板條，不換版面",
+      "用較深色的第二層可隱藏通縫",
+      "上層沿下層原縫重新切割便符合錯縫"
+    ],
+    "answer": 0,
+    "solution": "雙層鋪設除累加厚度，也依錯縫與層間連接讓上層跨過下層接縫。原廠要求兩層縫線相互偏移，應比較上下兩張排板圖及接合安排，不能只驗收完成面的總厚或能否遮住下層板縫。",
+    "explanation": "雙層鋪設除累加厚度，也依錯縫與層間連接讓上層跨過下層接縫。原廠要求兩層縫線相互偏移，應比較上下兩張排板圖及接合安排，不能只驗收完成面的總厚或能否遮住下層板縫。",
+    "optionExplanations": [
+      "正確：核對的是兩層合成構造，不只是厚度",
+      "同厚材料不會改變縫的位置",
+      "換色不能消除通縫",
+      "沿原縫切反而保留上下對齊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Knauf F12.de｜雙層乾式地坪錯縫與黏結（Knauf 文件備援）",
+        "url": "https://de.cdn-website.com/1a30e630dff640c29678e7d61ecf9c6b/files/uploaded/fertigteilestrich_f12_de_0917_0_ger_screen.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2849",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2849,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏纖維乾式地坪板施工查驗",
+    "question": "乾式墊層企口已施工數小時，產品資料分列可步行與可面層覆蓋時間。包商用可步行時間批准貼面材，如何回應？",
+    "options": [
+      "可步行即完成所有材料硬化",
+      "分別檢查步行和面層覆蓋的准入條件，以後者安排鋪面",
+      "一律用材料出貨日算，不用查現場用料",
+      "只要板面顏色一致即代表已可貼面"
+    ],
+    "answer": 1,
+    "solution": "原廠資料將步行與面材覆蓋列為不同工序條件，並提醒找平材料也會影響施工時間。前一時點許可人員通行，並不代表上方覆蓋的所有條件已成立；應比照核定材料及現場實際安排按後一工序放行。",
+    "explanation": "原廠資料將步行與面材覆蓋列為不同工序條件，並提醒找平材料也會影響施工時間。前一時點許可人員通行，並不代表上方覆蓋的所有條件已成立；應比照核定材料及現場實際安排按後一工序放行。",
+    "optionExplanations": [
+      "步行容許與鋪面放行不是同一件事",
+      "正確：按後續工序適用的條件作判定",
+      "出貨日不等於現場完成或乾燥時刻",
+      "顏色不是系統准入時間的查驗方法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Knauf｜Brio 施工指南（原廠文件備援）",
+        "url": "https://inspiration.senso.com/hubfs/Documents%20for%20download/Installation/Knauf%2BBrio%2BInstallation%2BGuide%2BEnglish.pdf#page=3"
+      },
+      {
+        "title": "Knauf Brio｜官方技術表，板厚、接合與工序等待",
+        "url": "https://knauf.com/api/download-center/v1/assets/45e81451-5189-4b36-a7f4-928bb17d8933?country=gb&download=true#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2850",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2850,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏纖維乾式地坪板施工查驗",
+    "question": "同一房間的 fermacell 地坪板用左至右鋪裝。工人為省力把新板的階梯口從前一片底下硬滑進去。應如何檢查？",
+    "options": [
+      "維持作法，因工廠印字在哪一面都一樣",
+      "先磨去所有板邊階梯再鋪",
+      "維持規定搭扣方向，把後放板在既有搭接邊上就位",
+      "改成每片從下插入後再補填表面細縫"
+    ],
+    "answer": 2,
+    "solution": "原廠指引在分辨布置方向時特別說明一板搭到另一板上，而非由下方滑入；即使兩面材性接近，鋪裝順序與階梯位置仍不能忽略。查驗須把板面識別和真正扣合的幾何分開確認。",
+    "explanation": "原廠指引在分辨布置方向時特別說明一板搭到另一板上，而非由下方滑入；即使兩面材性接近，鋪裝順序與階梯位置仍不能忽略。查驗須把板面識別和真正扣合的幾何分開確認。",
+    "optionExplanations": [
+      "面材性質相近不等於扣法無差別",
+      "磨平會刪掉設計用搭接邊",
+      "正確：符合後放板覆在原搭接部位的作法",
+      "從下硬滑仍偏離規定搭法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fermacell｜官方施工問答：階梯邊、蜂巢格與填料",
+        "url": "https://www.fermacell.com/gb-en/service/questions-answers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2851",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2851,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏纖維乾式地坪板施工查驗",
+    "question": "規定利用前排切剩件開新排，Brio 文件要求此類起頭剩件至少 200 毫米。上一排的裁餘為 185 毫米，另外有一件 235 毫米、其板緣方向吻合。只按此條件，如何選？",
+    "options": [
+      "兩件平均有 210 毫米，兩件都可用",
+      "把 185 毫米當最大值才不浪費",
+      "用 185 毫米，因只差 15 毫米必可無條件接受",
+      "用 235 毫米作排首，185 毫米不可按此條件直接用"
+    ],
+    "answer": 3,
+    "solution": "該排板指引對可利用的切剩件以至少二百毫米作為單件門檻；二百三十五毫米合於題設，長一百八十五毫米的那件仍短十五毫米。不能用另一件的超出量抵銷這一塊的不足，也仍須確認接縫方向。",
+    "explanation": "該排板指引對可利用的切剩件以至少二百毫米作為單件門檻；二百三十五毫米合於題設，長一百八十五毫米的那件仍短十五毫米。不能用另一件的超出量抵銷這一塊的不足，也仍須確認接縫方向。",
+    "optionExplanations": [
+      "限制適用於每一件，不是平均",
+      "原條件是最小值不是最大值",
+      "不應自行放寬短件限制",
+      "正確：逐件符合長度並保留正確板緣方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Knauf F12.de｜預製地坪施工：門口、牆邊、接縫及排板（Knauf 文件備援）",
+        "url": "https://de.cdn-website.com/1a30e630dff640c29678e7d61ecf9c6b/files/uploaded/fertigteilestrich_f12_de_0917_0_ger_screen.pdf#page=30"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2852",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2852,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏纖維乾式地坪板施工查驗",
+    "question": "地坪最後四塊石膏纖維板的角全在同一點相會。按 fermacell 指引，排板需怎麼改？",
+    "options": [
+      "移動相鄰排的接縫，使四角不形成十字會縫",
+      "把上下表面全部塗成同色後保留排板",
+      "只把一角磨圓，讓視線看不出會縫",
+      "增加同點的面材接縫來對齊"
+    ],
+    "answer": 0,
+    "solution": "原廠指出應避免四角十字會縫。最直接的修改是移動相鄰一排接頭，讓板縫彼此錯開，而不是只改表面或把角打磨到不顯眼。真正要查的是板縫的布置位置，不是地面覆蓋之後能否看見。",
+    "explanation": "原廠指出應避免四角十字會縫。最直接的修改是移動相鄰一排接頭，讓板縫彼此錯開，而不是只改表面或把角打磨到不顯眼。真正要查的是板縫的布置位置，不是地面覆蓋之後能否看見。",
+    "optionExplanations": [
+      "正確：消除四個板角匯集在同一點",
+      "塗色未改接縫圖案",
+      "磨角仍有四片板在同處相遇",
+      "面材追加一條縫不能改變基層會縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fermacell｜官方施工問答：階梯邊、蜂巢格與填料",
+        "url": "https://www.fermacell.com/gb-en/service/questions-answers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2853",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2853,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏纖維乾式地坪板施工查驗",
+    "question": "同一混凝土板上原設 18 毫米 Brio，其他層厚都不變；改用 23 毫米後門底原設 13 毫米淨高。門扇不改、下方支承標高不變，題設淨高會成為多少？",
+    "options": [
+      "18 毫米",
+      "8 毫米",
+      "5 毫米",
+      "13 毫米"
+    ],
+    "answer": 1,
+    "solution": "產品有十八與二十三毫米板厚。保留同樣底面基準時，加厚五毫米會讓完成面抬高五毫米，固定門扇下方的淨高由十三減到八。這只是剖面算量，不等於已符合該門所需的實際運轉或通風條件。",
+    "explanation": "產品有十八與二十三毫米板厚。保留同樣底面基準時，加厚五毫米會讓完成面抬高五毫米，固定門扇下方的淨高由十三減到八。這只是剖面算量，不等於已符合該門所需的實際運轉或通風條件。",
+    "optionExplanations": [
+      "錯把地面變高後淨空算成增加",
+      "正確：由原淨高扣除地坪增加厚度",
+      "僅算板厚差，未算剩餘淨高",
+      "忽略同一垂直空間內的地面抬高"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Knauf｜Brio 施工指南（原廠文件備援）",
+        "url": "https://inspiration.senso.com/hubfs/Documents%20for%20download/Installation/Knauf%2BBrio%2BInstallation%2BGuide%2BEnglish.pdf#page=3"
+      },
+      {
+        "title": "Knauf Brio｜官方技術表，板厚、接合與工序等待",
+        "url": "https://knauf.com/api/download-center/v1/assets/45e81451-5189-4b36-a7f4-928bb17d8933?country=gb&download=true#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2854",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2854,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏纖維乾式地坪板施工查驗",
+    "question": "同一隔音乾式墊層原定工廠背貼木纖維的板。現場收貨的板有相同表面印刷但背面是光板。怎麼判定？",
+    "options": [
+      "白色板面相同就交付",
+      "改放更多的發泡袋可補回背材",
+      "核對標籤、整片截面和背材，不能用同面材單板替代核定組合",
+      "把光板背面朝上即可得到同樣性能"
+    ],
+    "answer": 2,
+    "solution": "乾式地坪元件可能在工廠已黏連木纖維等背材。若胚板相同而背面沒有核定背層，構造及負載分配或隔音條件不能沿用原組合數據。收貨要看型號、截面和實物黏合的背層，不只查頂面印字。",
+    "explanation": "乾式地坪元件可能在工廠已黏連木纖維等背材。若胚板相同而背面沒有核定背層，構造及負載分配或隔音條件不能沿用原組合數據。收貨要看型號、截面和實物黏合的背層，不只查頂面印字。",
+    "optionExplanations": [
+      "印色無法查出背襯材料",
+      "包材不是核定組合的支承層",
+      "正確：按整件交付構成核對",
+      "翻面不會新增所需背層"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fermacell｜木纖維背襯乾式面層型式",
+        "url": "https://www.fermacell.com/gb-en/products/floor/floor-elements/screed-elements-soft-wood-fibre"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2855",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2855,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏纖維乾式地坪板施工查驗",
+    "question": "乾式墊層一側接同樓層的濕式流動砂漿地坪，兩班各自按自己的板面標高鋪完，卻沒有交界的止隔安排。Brio 指引優先查什麼？",
+    "options": [
+      "同高就不需要隔離",
+      "一律把乾式板伸到濕砂漿中",
+      "只用面材分色作邊界",
+      "查界線用的分隔條或接縫型材及膜料上翻，按核定細部交接"
+    ],
+    "answer": 3,
+    "solution": "原廠在乾式系統接其他地面時，另外要求配置界線或分隔型材，並處理箔膜上翻。完成面同高只解決步行高差，不能證明兩種墊層的材料和密封邊界已形成；應在澆置或鋪面之前檢查。",
+    "explanation": "原廠在乾式系統接其他地面時，另外要求配置界線或分隔型材，並處理箔膜上翻。完成面同高只解決步行高差，不能證明兩種墊層的材料和密封邊界已形成；應在澆置或鋪面之前檢查。",
+    "optionExplanations": [
+      "同標高不能代替乾濕界線構造",
+      "任意伸入流動材料不符合題設要求",
+      "顏色不是止隔措施",
+      "正確：查實際相鄰系統接口如何分開"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Knauf F12.de｜預製地坪施工：門口、牆邊、接縫及排板（Knauf 文件備援）",
+        "url": "https://de.cdn-website.com/1a30e630dff640c29678e7d61ecf9c6b/files/uploaded/fertigteilestrich_f12_de_0917_0_ger_screen.pdf#page=30"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2856",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2856,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏纖維乾式地坪板施工查驗",
+    "question": "原廠乾式地坪點載重資料明列試驗載壓面的直徑與離邊條件。某組固定家具的窄腳很靠近板邊，重量低於表列點載值。怎麼審查？",
+    "options": [
+      "先核對窄腳接觸面積與靠邊位置是否落在適用條件，否則不能單用表值放行",
+      "家具總重只要低於單一表值即可",
+      "已知腳墊顏色與地面相同即可",
+      "把板平均厚度抄進圖上即可推翻試驗的位置條件"
+    ],
+    "answer": 0,
+    "solution": "原廠點載重資料建立於特定載壓面及距板緣條件；同樣重量放在較狹小或更靠邊的腳上，不等於照同一試驗方式受載。應把本案接觸條件交給設計方複核，不以單一重量數字視為適用。",
+    "explanation": "原廠點載重資料建立於特定載壓面及距板緣條件；同樣重量放在較狹小或更靠邊的腳上，不等於照同一試驗方式受載。應把本案接觸條件交給設計方複核，不以單一重量數字視為適用。",
+    "optionExplanations": [
+      "正確：組合比對荷重大小和荷重作用的幾何",
+      "只看重量會漏掉接觸面積與位置",
+      "顏色不改變荷重對板的作用方式",
+      "板厚也不能消除試驗對受力位置的假設"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Knauf F12.de｜點載重承載值的試驗條件（Knauf 文件備援）",
+        "url": "https://de.cdn-website.com/1a30e630dff640c29678e7d61ecf9c6b/files/uploaded/fertigteilestrich_f12_de_0917_0_ger_screen.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2857",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2857,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏纖維乾式地坪板施工查驗",
+    "question": "高含水暴露的區域需更換乾式墊層，承包商認為只要都是階梯搭接板，便可用相同石膏纖維板替代核定的 Powerpanel TE。哪一點應先釐清？",
+    "options": [
+      "是否均有完全相同的品牌標籤",
+      "核對耐濕區用途與整套核定構造，不能只憑接邊外形代用",
+      "兩塊板尺寸相同，黏結料就不用查",
+      "用平日地坪清潔的時間判斷材料相等"
+    ],
+    "answer": 1,
+    "solution": "Powerpanel TE 為濕區設計的水泥基乾式地坪元件，階梯搭接只是板件銜接方式。即使兩板接合輪廓很像，基材及濕區對接條件也可能不同；應先確認環境類型、系統組合及是否允許替代。",
+    "explanation": "Powerpanel TE 為濕區設計的水泥基乾式地坪元件，階梯搭接只是板件銜接方式。即使兩板接合輪廓很像，基材及濕區對接條件也可能不同；應先確認環境類型、系統組合及是否允許替代。",
+    "optionExplanations": [
+      "同品牌也有不同材料或適用環境",
+      "正確：按耐濕用途及配套構造核對",
+      "尺寸不決定基材或接縫材料能否相容",
+      "清潔時間不能證明板材適用濕區"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fermacell Powerpanel TE｜水泥基乾式地坪系統及坡度",
+        "url": "https://www.fermacell.com/eu-en/products/floor-solutions/powerpanel-te"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2858",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2858,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式地坪的找平材料與濕區介面",
+    "question": "某舊木板樓地板有細縫，乾式顆粒墊層需要不從板縫漏落，且題設須顧及木構造透氣。哪個方案符合 fermacell 對木地板找平的指引？",
+    "options": [
+      "直接填顆粒並等待細縫堵住",
+      "用普通不透氣薄膠片將所有木材密封",
+      "先鋪適合的透氣防漏粒下墊，再填系統找平料",
+      "先在木板表面刷透明面漆，視為攔粒層"
+    ],
+    "answer": 2,
+    "solution": "舊木板會隨狀態變化產生縫隙，甚至有節孔，下填料可能從這些部位流失。原廠建議在找平顆粒之下加透氣的防漏料毯層，審核要看它能否完整托住顆粒及仍符合木樓地板的濕度管理。",
+    "explanation": "舊木板會隨狀態變化產生縫隙，甚至有節孔，下填料可能從這些部位流失。原廠建議在找平顆粒之下加透氣的防漏料毯層，審核要看它能否完整托住顆粒及仍符合木樓地板的濕度管理。",
+    "optionExplanations": [
+      "任顆粒入縫會減少支承料",
+      "這不能滿足題設的透氣要求",
+      "正確：同時處理攔粒和基底透氣",
+      "表面塗層不能跨過板縫可靠托住填料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fermacell｜官方施工問答：階梯邊、蜂巢格與填料",
+        "url": "https://www.fermacell.com/gb-en/service/questions-answers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2859",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2859,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式地坪的找平材料與濕區介面",
+    "question": "承包商同時有非承重保溫散粒和 fermacell 找平散粒可用，兩者顏色及粒徑範圍相像。何者可判斷地坪板下面的材料是否准用？",
+    "options": [
+      "只看料袋是否一樣重",
+      "依手握時較鬆軟者優先",
+      "自己把兩包平均混合後視為同一品",
+      "確認送審材料是系統核准承受墊層的找平料，而非僅有保溫用途的散粒"
+    ],
+    "answer": 3,
+    "solution": "原廠將非承重保溫散料與適用板下的找平材料分開，兩者的功能和實證配套不同。是否可用在乾式板下要看核定品項及用途，不能只從外觀、單包重量或保溫性能推定它能穩定支承地坪。",
+    "explanation": "原廠將非承重保溫散料與適用板下的找平材料分開，兩者的功能和實證配套不同。是否可用在乾式板下要看核定品項及用途，不能只從外觀、單包重量或保溫性能推定它能穩定支承地坪。",
+    "optionExplanations": [
+      "包重不能證明承重用途",
+      "鬆軟觸感不構成板下夯實證明",
+      "混料已改變核准材料且無對應驗證",
+      "正確：按適用位置與系統認可材料選擇"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fermacell｜找平材料與蜂巢格填層系統",
+        "url": "https://www.fermacell.com/eu-en/products/floor-solutions/height-compensation"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2860",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2860,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式地坪的找平材料與濕區介面",
+    "question": "某小面積區域以 fermacell 按原廠要求需至少 10 毫米厚的散粒找平。最高點到設計完成找平面局部只有 6 毫米。何者較合適？",
+    "options": [
+      "在核定方案中另處理這段薄層，不把 6 毫米散粒視為符合原方案",
+      "加一點自來水讓 6 毫米散粒硬化",
+      "放鬆上方板件固定便可使用",
+      "只測中間正常厚度即可"
+    ],
+    "answer": 0,
+    "solution": "此散粒須靠不同大小的粗糙顆粒彼此咬合，原廠給的最小厚度是達到這種穩定性的條件。最高點剩餘空間不夠時，要協調底面或另選核定薄層方案，而非平均別處厚度後照用。",
+    "explanation": "此散粒須靠不同大小的粗糙顆粒彼此咬合，原廠給的最小厚度是達到這種穩定性的條件。最高點剩餘空間不夠時，要協調底面或另選核定薄層方案，而非平均別處厚度後照用。",
+    "optionExplanations": [
+      "正確：核定的最薄處條件須逐處滿足",
+      "任意加水改變原料施工及性能基礎",
+      "板縫固定不能修正找平粒層厚度",
+      "抽查中間厚處會看不到此一不合格點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fermacell｜官方施工問答：階梯邊、蜂巢格與填料",
+        "url": "https://www.fermacell.com/gb-en/service/questions-answers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2861",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2861,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式地坪的找平材料與濕區介面",
+    "question": "假設核定採 Knauf Brio Schüttung dB，空地最薄處需 15 毫米，固定管線上方須保有 10 毫米。平整樓板上有管頂離板 22 毫米，設乾填上表面單一水平面；至少要離板多少？",
+    "options": [
+      "25 毫米",
+      "32 毫米",
+      "37 毫米",
+      "22 毫米"
+    ],
+    "answer": 1,
+    "solution": "空地須至少十五毫米，管頂則要求填面高過管頂十毫米，因此管處控制值是二十二加十，等於三十二毫米。全區採單一標高時須同時滿足兩限制，取兩個控制值較大者，空地厚度無須再重複相加。",
+    "explanation": "空地須至少十五毫米，管頂則要求填面高過管頂十毫米，因此管處控制值是二十二加十，等於三十二毫米。全區採單一標高時須同時滿足兩限制，取兩個控制值較大者，空地厚度無須再重複相加。",
+    "optionExplanations": [
+      "把不用累加的兩個最小厚度加在一起，並漏計管高",
+      "正確：可同時滿足空地及管頂覆蓋兩個條件",
+      "把空地最小值直接加管頂但非原上覆條件",
+      "填面與管頂同高，管頂沒有覆蓋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Knauf F475B.de｜Brio Schüttung dB 找平填料技術表",
+        "url": "https://s7g10.scene7.com/is/content/knauf/22717pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2862",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2862,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式地坪的找平材料與濕區介面",
+    "question": "Brio Schüttung dB 方案在散粒上需加核定礦棉隔音板，施工圖截面把兩層之間的分力板省略。如何查驗？",
+    "options": [
+      "礦棉越厚越可不查分力板",
+      "散粒有整平就不需查中間層",
+      "查散粒上承接礦棉前的指定分力板，不能把它當裝飾零件",
+      "改貼一層顏色相同的塑膠膜就等效"
+    ],
+    "answer": 2,
+    "solution": "原廠對散粒床上覆礦棉的配置，特別要求在兩者之間有分布負載的覆板。這塊板讓傳入的作用按核定方式移交給顆粒層，礦棉變厚或另加一道薄膜不能視為具有相同的分力功能。",
+    "explanation": "原廠對散粒床上覆礦棉的配置，特別要求在兩者之間有分布負載的覆板。這塊板讓傳入的作用按核定方式移交給顆粒層，礦棉變厚或另加一道薄膜不能視為具有相同的分力功能。",
+    "optionExplanations": [
+      "礦棉厚度不會自動形成剛性分力面",
+      "找平與分布負載是不同事項",
+      "正確：核對方向、位置與是否有指定覆板",
+      "薄膜不能提供原板的荷重分布作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Knauf F475B.de｜Brio Schüttung dB 找平填料技術表",
+        "url": "https://s7g10.scene7.com/is/content/knauf/22717pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2863",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2863,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式地坪的找平材料與濕區介面",
+    "question": "一室用乾散料找平後，有人踩進尚未鋪板的找平區搬材料，留下清楚的凹痕。監造下一步選哪項？",
+    "options": [
+      "板放上去會自行壓平，所以照鋪",
+      "只在凹點找一小片未知硬片墊平",
+      "記錄但不需重新檢查基標高",
+      "在覆板前查足跡區的支承面並依系統要求重新整平"
+    ],
+    "answer": 3,
+    "solution": "顆粒找平層要先形成可接續承托的面，踩陷可能形成局部沒有接觸或高度改變。此時還未覆蓋，應以核定標高和整平工具重新確認及處置；後續板件外觀看似平直，不能替代對下部的支承確認。",
+    "explanation": "顆粒找平層要先形成可接續承托的面，踩陷可能形成局部沒有接觸或高度改變。此時還未覆蓋，應以核定標高和整平工具重新確認及處置；後續板件外觀看似平直，不能替代對下部的支承確認。",
+    "optionExplanations": [
+      "不能假定板件能把凹陷找回原標高",
+      "硬片會建立不同支承而未恢復顆粒床",
+      "有明顯擾動就是重查基面的理由",
+      "正確：在問題仍可看到時恢復連續支承面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Knauf F475B.de｜Brio Schüttung dB 找平填料技術表",
+        "url": "https://s7g10.scene7.com/is/content/knauf/22717pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2864",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2864,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式地坪的找平材料與濕區介面",
+    "question": "舊木樓板擬用 fermacell 蜂巢格填料增重，但工班打算先鋪一層厚找平散料，再放蜂巢格。按原廠特定系統應如何處理需找平超過 3 毫米的地方？",
+    "options": [
+      "依指南先讓蜂巢格貼在基底，填入蜂巢後再於其上作核定找平",
+      "保持散粒在系統最底部即可",
+      "把蜂巢格放在已鋪好的面材上",
+      "只提高部分蜂巢的單格填料邊線，不需確認平面"
+    ],
+    "answer": 0,
+    "solution": "該原廠蜂巢系統把格板直接鋪在基底後填實，若另需找平超過文件所列厚度，在填成的蜂巢面上使用其配套找平材料。將找平料放到格板底下會交換原本秩序，不能用材料總量相同作替代依據。",
+    "explanation": "該原廠蜂巢系統把格板直接鋪在基底後填實，若另需找平超過文件所列厚度，在填成的蜂巢面上使用其配套找平材料。將找平料放到格板底下會交換原本秩序，不能用材料總量相同作替代依據。",
+    "optionExplanations": [
+      "正確：該順序符合蜂巢基底及附加找平位置",
+      "把散料放在格板底下不符題設配置",
+      "面材上不會形成核定的整套地坪",
+      "僅調一格並未依核定方式做連續找平"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fermacell｜官方施工問答：階梯邊、蜂巢格與填料",
+        "url": "https://www.fermacell.com/gb-en/service/questions-answers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2865",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2865,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式地坪的找平材料與濕區介面",
+    "question": "一間既有木樓地板採蜂巢格填料提升隔聲，業主問可否忽略填料重量，因它和乾式板一樣都避開濕施工。哪個回覆正確？",
+    "options": [
+      "不加水就沒有額外恒載",
+      "將填料、板面及背襯的實際面荷重列入既有結構評估",
+      "地坪完成後水分蒸發即可除去填料重量",
+      "通用產品示例就足以確認任何舊梁可承受"
+    ],
+    "answer": 1,
+    "solution": "乾式是施工方法，不是沒有永久重量。蜂巢填料本身即有增加面質量的作用，仍須與其他地面材料一併核算；原廠對老舊建物也提醒應由結構專業人員核實，不可拿一般產品示例當成對本案承載的保證。",
+    "explanation": "乾式是施工方法，不是沒有永久重量。蜂巢填料本身即有增加面質量的作用，仍須與其他地面材料一併核算；原廠對老舊建物也提醒應由結構專業人員核實，不可拿一般產品示例當成對本案承載的保證。",
+    "optionExplanations": [
+      "未加水並不使材料失去自重",
+      "正確：用實際組合的面荷重檢視既有構造",
+      "乾顆粒蒸發不了其固體重量",
+      "個案的原梁狀況仍要查明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fermacell｜官方施工問答：階梯邊、蜂巢格與填料",
+        "url": "https://www.fermacell.com/gb-en/service/questions-answers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2866",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2866,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式地坪的找平材料與濕區介面",
+    "question": "一案用長卷隔離膜保護 Brio 填層下方。僅就原指定在混凝土樓板防殘餘水氣的 PE 膜細部，現場只讓膜邊對接不重疊。哪一判定最合適？",
+    "options": [
+      "對接縫只要不露在飾面就無妨",
+      "遇混凝土便可省膜，無需看核定書",
+      "查核該案搭接及周邊上翻要求，對接不等同有規定疊幅",
+      "把膜抽除改用廢木板托粉料"
+    ],
+    "answer": 2,
+    "solution": "此原廠資料在混凝土殘餘水氣的防護做法上，同時交代膜厚、膜間搭接及牆邊往上的處理。只把兩片邊靠在一起，不會形成相應的覆疊長度；應依核定細部把欠缺的搭接處補正。",
+    "explanation": "此原廠資料在混凝土殘餘水氣的防護做法上，同時交代膜厚、膜間搭接及牆邊往上的處理。只把兩片邊靠在一起，不會形成相應的覆疊長度；應依核定細部把欠缺的搭接處補正。",
+    "optionExplanations": [
+      "飾面遮蔽不會補出搭接寬度",
+      "不能無視專案要求有膜的工況",
+      "正確：比較指定的連續防護細部與實做",
+      "廢木板攔料不能取代題設防潮膜"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Knauf F475B.de｜Brio Schüttung dB 找平填料技術表",
+        "url": "https://s7g10.scene7.com/is/content/knauf/22717pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2867",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2867,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式地坪的找平材料與濕區介面",
+    "question": "翻修中企圖把樓板上必須保持順暢的配管完全用乾式找平散粒固定。原廠此種在板上配置管線的構造先要求什麼？",
+    "options": [
+      "讓管線完全浮在顆粒床上",
+      "只查最高點不必核對管路本身",
+      "先安裝地坪再把管路拖進填料",
+      "把管線按核定做法固定於基底並核實位置，散料僅按規定覆蓋"
+    ],
+    "answer": 3,
+    "solution": "產品安裝資料同時交代管線先固定在基本樓板、以及上覆乾料所需厚度。覆蓋不是機電固定方式，否則填料整平或後續作業可能帶動管路位置。合適順序是先驗機電定位固定，再驗填料覆蓋。",
+    "explanation": "產品安裝資料同時交代管線先固定在基本樓板、以及上覆乾料所需厚度。覆蓋不是機電固定方式，否則填料整平或後續作業可能帶動管路位置。合適順序是先驗機電定位固定，再驗填料覆蓋。",
+    "optionExplanations": [
+      "顆粒床並非設計中的管線固定件",
+      "高度與被遮蔽的定位須分別查",
+      "覆板後再拉管會破壞已完成層次",
+      "正確：依安裝次序確認基底固定及上覆"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Knauf F475B.de｜Brio Schüttung dB 找平填料技術表",
+        "url": "https://s7g10.scene7.com/is/content/knauf/22717pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2868",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2868,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式地坪的找平材料與濕區介面",
+    "question": "裝修圖要求濕區朝地漏設計坡度，施工圖使用 Powerpanel TE，卻把板底畫成水平再要求板材自行呈坡。怎麼處理？",
+    "options": [
+      "要求在核定墊層內畫出可形成坡度的基底或配套坡楔",
+      "平板在地漏處打孔後便有流向",
+      "只換較薄的水泥板，不處理下方坡度",
+      "讓排水口向上提高以迎合水平板"
+    ],
+    "answer": 0,
+    "solution": "水泥基乾式板適用某些濕區，並不等於一般平板自帶排水坡。原廠資料將滿足坡度的基底或配套坡楔列入此類安裝情境；需核對核定剖面的坡度如何形成、如何接至排水點。",
+    "explanation": "水泥基乾式板適用某些濕區，並不等於一般平板自帶排水坡。原廠資料將滿足坡度的基底或配套坡楔列入此類安裝情境；需核對核定剖面的坡度如何形成、如何接至排水點。",
+    "optionExplanations": [
+      "正確：把功能落在有實際幾何的配套構造",
+      "開孔的位置與整面排水坡不同",
+      "減薄整片不會自動形成高低差",
+      "提高出水口可能反而滯水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fermacell Powerpanel TE｜水泥基乾式地坪系統及坡度",
+        "url": "https://www.fermacell.com/eu-en/products/floor-solutions/powerpanel-te"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2869",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2869,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式地坪的找平材料與濕區介面",
+    "question": "核准構造以木樑上蜂巢填料新增面質量 45 公斤／平方公尺，另有乾式板 24 公斤／平方公尺。某區 12 平方公尺，忽略其他材料，兩項總增加質量是多少？",
+    "options": [
+      "540 公斤",
+      "828 公斤",
+      "288 公斤",
+      "69 公斤"
+    ],
+    "answer": 1,
+    "solution": "這兩層都覆滿相同十二平方公尺，先求每平方米質量四十五加二十四等於六十九，再乘十二得到八百二十八公斤。結果是題設新增材料的質量，不是直接拿來判斷舊構件合格的樓地板活載。",
+    "explanation": "這兩層都覆滿相同十二平方公尺，先求每平方米質量四十五加二十四等於六十九，再乘十二得到八百二十八公斤。結果是題設新增材料的質量，不是直接拿來判斷舊構件合格的樓地板活載。",
+    "optionExplanations": [
+      "只計蜂巢填料而漏板材",
+      "正確：兩種材料都按完整覆蓋面積計入",
+      "只計乾式板而漏蜂巢填料",
+      "為每平方米質量而不是整區質量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fermacell｜官方施工問答：階梯邊、蜂巢格與填料",
+        "url": "https://www.fermacell.com/gb-en/service/questions-answers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2870",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2870,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式地坪的找平材料與濕區介面",
+    "question": "施工圖對小型 Therm25 系統使用兩種可選面板，其中一種原核定為 10 毫米石膏纖維覆板，另一種為 12.5 毫米 Powerpanel H₂O。配件表想用完全一致的緊固件表。應如何查驗？",
+    "options": [
+      "只看兩件包裝上是否都有數字",
+      "長度相近即任意互換，不查產品說明",
+      "依所選覆板各自查原廠配套規格，別把兩種板的配件視同",
+      "只要螺絲顏色相同即可"
+    ],
+    "answer": 2,
+    "solution": "Therm25 資料對不同覆板另列配套固定規格，差異不因都蓋在同類底板上而消失。應核對實際配好的覆板及對應的緊固件，避免圖面的板種後來更換，但備料表仍沿用之前那一欄。",
+    "explanation": "Therm25 資料對不同覆板另列配套固定規格，差異不因都蓋在同類底板上而消失。應核對實際配好的覆板及對應的緊固件，避免圖面的板種後來更換，但備料表仍沿用之前那一欄。",
+    "optionExplanations": [
+      "看見相同類型的數字不證明規格相容",
+      "類似長度不等同原廠配套件",
+      "正確：藉選定覆板反查適用配件",
+      "外觀顏色與緊固規格無關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fermacell Therm25｜覆板與配套施工資料",
+        "url": "https://www.fermacell.com/eu-en/products/underfloor-heating/therm25-underfloor-heating"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2871",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2871,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式地坪的找平材料與濕區介面",
+    "question": "Powerpanel TE 送審會上，有人因名稱與 Powerpanel H₂O 類似，就把核定的濕區地板件換成料表上原本的牆面件。如何正確識別？",
+    "options": [
+      "同樣耐濕就一律改用牆板",
+      "只看地板磚完成外觀，不審基板",
+      "視所有水泥基面板有完全相同搭接及支承",
+      "按各產品確定用途：TE 用於指定地坪系統，H₂O 另按其牆頂或核定配套角色使用"
+    ],
+    "answer": 3,
+    "solution": "同系列產品名相近不代表安裝角色相同。原廠說明把 Powerpanel TE 列為指定濕區地坪元件，並將 H₂O 說明為牆與天花用板，另有在特定系統作覆板的用法；不可因有耐濕特性就整套跨用途替換。",
+    "explanation": "同系列產品名相近不代表安裝角色相同。原廠說明把 Powerpanel TE 列為指定濕區地坪元件，並將 H₂O 說明為牆與天花用板，另有在特定系統作覆板的用法；不可因有耐濕特性就整套跨用途替換。",
+    "optionExplanations": [
+      "適用潮濕不等於可作另一種板件",
+      "完成面會掩蓋應查的墊層功能",
+      "基材相近不會使搭接及支承相同",
+      "正確：核對確切型號與原廠提供的安裝角色"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fermacell 官方 FAQ｜Powerpanel TE 與 H₂O 的使用部位",
+        "url": "https://www.fermacell.com/eu-en/service/faq"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2276",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2276,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "外氣由室外進入埋管，從另一端引入教室的新風機。這段埋管的主要熱交換介質是哪一組？",
+    "options": [
+      "流動空氣與周圍土壤",
+      "壓縮機冷媒與室內盤管",
+      "兩股互不混合的室內外空氣",
+      "抽出的地下水與冷媒"
+    ],
+    "answer": 0,
+    "solution": "流動空氣穿越埋管，熱量可經管壁與周圍土壤交換，空氣仍是送入建築的新風。這個描述不包含冷媒循環、抽取地下水或用空調排風當另一側熱源。",
+    "explanation": "流動空氣穿越埋管，熱量可經管壁與周圍土壤交換，空氣仍是送入建築的新風。這個描述不包含冷媒循環、抽取地下水或用空調排風當另一側熱源。",
+    "optionExplanations": [
+      "正確：熱透過管壁在空氣與土壤之間轉移",
+      "沒有題設所稱冷媒循環",
+      "不是空氣對空氣排風熱回收",
+      "不需要抽取地下水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 44：地對空氣熱交換器、熱傳與運轉",
+        "url": "https://www.iea-ebc.org/Data/publications/EBC_Annex_44_SotAr_RBE_Vol_2A.pdf#page=128"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2277",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2277,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "比較白天外氣 34°C、埋管附近土溫 25°C，以及凌晨外氣 23°C、同處土溫 25°C。只看初始傳熱方向，何者正確？",
+    "options": [
+      "只要埋管夠深，空氣與土壤間便無熱交換",
+      "白天空氣傾向放熱，凌晨空氣傾向受熱",
+      "兩時段空氣都吸熱",
+      "兩時段土壤都吸熱"
+    ],
+    "answer": 1,
+    "solution": "在相同位置先以溫差判讀，熱量傾向由較高溫流向較低溫。白天外氣比土溫高，對土壤放熱；凌晨進風較冷時則可能被土壤加熱。不應把固定土溫理解為全年固定效果。",
+    "explanation": "在相同位置先以溫差判讀，熱量傾向由較高溫流向較低溫。白天外氣比土溫高，對土壤放熱；凌晨進風較冷時則可能被土壤加熱。不應把固定土溫理解為全年固定效果。",
+    "optionExplanations": [
+      "深度不能消除已有的溫差",
+      "正確：按兩個時段的溫差分別判斷",
+      "白天外氣較暖，方向相反",
+      "凌晨土壤較暖，方向相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 44：地對空氣熱交換器、熱傳與運轉",
+        "url": "https://www.iea-ebc.org/Data/publications/EBC_Annex_44_SotAr_RBE_Vol_2A.pdf#page=128"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2278",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2278,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "地面日夜溫度變化很大，但長期地下記錄的日循環幅度小且峰值晚。採用該土溫作新風埋管邊界時哪個判讀合理？",
+    "options": [
+      "日波動較小表示也完全沒有季節變化",
+      "峰值延遲表示土壤不會儲熱",
+      "深層溫度波動會衰減且延遲，仍須使用與深度及時段相符的數據",
+      "地面最高溫可直接當全天管周土溫"
+    ],
+    "answer": 2,
+    "solution": "熱量在土壤中傳導會使溫度變化隨深度出現振幅衰減與時間延遲，但日波動小不代表季節完全不變。埋管比較應配對實際深度及負荷時程，不能用地表單點取代。",
+    "explanation": "熱量在土壤中傳導會使溫度變化隨深度出現振幅衰減與時間延遲，但日波動小不代表季節完全不變。埋管比較應配對實際深度及負荷時程，不能用地表單點取代。",
+    "optionExplanations": [
+      "日尺度與年尺度不等同",
+      "延遲反映熱傳遞與儲熱作用",
+      "正確：同時保留幅度、相位及時空邊界",
+      "地表與埋管條件可能不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 44：地對空氣熱交換器、熱傳與運轉",
+        "url": "https://www.iea-ebc.org/Data/publications/EBC_Annex_44_SotAr_RBE_Vol_2A.pdf#page=128"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2279",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2279,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "新風設備在午間用埋管降溫。冷涼傍晚若埋管出口反比室外直接進氣溫度高，現場仍有冷房需求，較好的控制方案是哪項？",
+    "options": [
+      "夜間仍固定走埋管，因為土溫不會改變",
+      "關閉所有新風直到隔天正午",
+      "以最冷的單一溫度計讀值控制全年",
+      "在符合通風與空氣品質的前提下比較旁通與埋管的實際負荷及耗電"
+    ],
+    "answer": 3,
+    "solution": "冷房時，走埋管不一定總比直接進氣有利，特別是外氣已比埋管出口涼時。控制應比較候選流路的供氣條件、必要的新風量以及相關風機耗電，不能只根據白天降溫結果決定。",
+    "explanation": "冷房時，走埋管不一定總比直接進氣有利，特別是外氣已比埋管出口涼時。控制應比較候選流路的供氣條件、必要的新風量以及相關風機耗電，不能只根據白天降溫結果決定。",
+    "optionExplanations": [
+      "埋管可能把涼夜外氣加熱",
+      "冷房控制不能逕自取消所需新風",
+      "不能以單點極值代表運轉狀態",
+      "正確：比較可用流路且保留通風限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 80：地源冷卻與地對空氣熱交換技術",
+        "url": "https://www.aivc.org/sites/default/files/International%20Energy%20Agency%20EBC%20Annex%2080%20-%20Resilient%20Cooling%20of%20Buildings%20%E2%80%93%20Technology%20Profiles%20Report.pdf#page=71"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2280",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2280,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "送入圖書館的最低新風量是固定的。試驗測得新風埋管溫降變大，但風量少了很多。哪個量才能比較當下的空氣側顯冷量？",
+    "options": [
+      "乾空氣質量流量乘比熱與進出口溫差",
+      "溫降本身，不必知道流量",
+      "入口乾球溫度乘管長",
+      "一律以風機銘牌功率當冷量"
+    ],
+    "answer": 0,
+    "solution": "溫降是每公斤空氣的顯熱交換線索，總顯冷功率還要乘每秒流過的空氣質量；溫差變大並不保證總功率變大。若系統有通風下限，也應另確認實際送風仍達目標。",
+    "explanation": "溫降是每公斤空氣的顯熱交換線索，總顯冷功率還要乘每秒流過的空氣質量；溫差變大並不保證總功率變大。若系統有通風下限，也應另確認實際送風仍達目標。",
+    "optionExplanations": [
+      "正確：對應單位時間通過空氣的顯熱變化",
+      "可能遇到溫降大但風量偏小",
+      "不是能量平衡算式",
+      "輸入電力不等於移除的熱量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hsu 等（2020）：臺灣南投餐廳地對空氣熱交換器長期實驗",
+        "url": "https://scholars.lib.ntu.edu.tw/entities/publication/9ac8c7ab-de92-4cb6-96f5-9bce6ec430e8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2281",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2281,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "埋管方案甲的風量為 0.4 kg/s、顯熱溫降 8 K；乙為 0.75 kg/s、溫降 5 K。取空氣比熱 1 kJ/(kg·K)，忽略潛熱。哪一項較大？",
+    "options": [
+      "僅知溫降與質量流量仍無法比較顯熱",
+      "乙為 3.75 kW，大於甲的 3.2 kW",
+      "甲為 8 kW，大於乙的 5 kW",
+      "兩者約為 3.2 kW"
+    ],
+    "answer": 1,
+    "solution": "將每案質量流量分別乘比熱與溫降，甲為零點四乘八，乙是零點七五乘五。乙出口比自身入口少降了三度，但較多空氣通過，故總顯冷功率反而較高。",
+    "explanation": "將每案質量流量分別乘比熱與溫降，甲為零點四乘八，乙是零點七五乘五。乙出口比自身入口少降了三度，但較多空氣通過，故總顯冷功率反而較高。",
+    "optionExplanations": [
+      "給定比熱已足夠作題設顯熱比較",
+      "正確：兩案均已乘質量流量",
+      "將溫差錯當功率",
+      "乙的流量與溫差乘積不是三點二"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hsu 等（2020）：臺灣南投餐廳地對空氣熱交換器長期實驗",
+        "url": "https://scholars.lib.ntu.edu.tw/entities/publication/9ac8c7ab-de92-4cb6-96f5-9bce6ec430e8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2282",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2282,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "現勘發現埋管內壁表溫 23°C，而入口新風露點 26°C。不要推算凝結量，只問初段靠壁氣流。何者合理？",
+    "options": [
+      "如果入口相對濕度未達 100% 就不會結露",
+      "只有整段出口氣流達 23°C 才可能出現液水",
+      "已有可能結露，不能拿出口平均乾球高於 23°C 排除",
+      "壁溫高於 0°C 就不可能結露"
+    ],
+    "answer": 2,
+    "solution": "入口空氣接觸較冷管壁時，局部可冷卻至露點以下並凝結；空氣截面平均乾球不直接代表近壁溫度。要估算實際水量另需考慮沿程溫濕變化與流量。",
+    "explanation": "入口空氣接觸較冷管壁時，局部可冷卻至露點以下並凝結；空氣截面平均乾球不直接代表近壁溫度。要估算實際水量另需考慮沿程溫濕變化與流量。",
+    "optionExplanations": [
+      "未飽和的進風碰冷表面後仍可飽和",
+      "局部凝結不以出口平均降到壁溫為條件",
+      "正確：比較局部管壁與相鄰空氣露點",
+      "凝結並不是結冰"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 44：地對空氣熱交換器、熱傳與運轉",
+        "url": "https://www.iea-ebc.org/Data/publications/EBC_Annex_44_SotAr_RBE_Vol_2A.pdf#page=128"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2283",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2283,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "教學穩態測試中乾空氣流量 0.5 kg/s，含濕比由 16 降至 14 g/kg。假定無其他水來源及漏風，僅問自空氣移除的水量，每小時約多少？",
+    "options": [
+      "1.0 kg/h",
+      "1.8 kg/h",
+      "36 kg/h",
+      "3.6 kg/h"
+    ],
+    "answer": 3,
+    "solution": "含濕比差為每公斤乾空氣兩公克水，乘每秒零點五公斤乾空氣，得每秒一公克水。再按每小時三千六百秒換算為三點六公斤，不把含濕比數字誤當每小時流量。",
+    "explanation": "含濕比差為每公斤乾空氣兩公克水，乘每秒零點五公斤乾空氣，得每秒一公克水。再按每小時三千六百秒換算為三點六公斤，不把含濕比數字誤當每小時流量。",
+    "optionExplanations": [
+      "數值一是每秒公克而非每小時公斤",
+      "等於把含濕比差錯用一半",
+      "小時換算多了一位",
+      "正確：流量與含濕比差相乘並換小時"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hsu 等（2020）：臺灣南投餐廳地對空氣熱交換器長期實驗",
+        "url": "https://scholars.lib.ntu.edu.tw/entities/publication/9ac8c7ab-de92-4cb6-96f5-9bce6ec430e8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2284",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2284,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "兩個埋管試驗段出現相同乾球降溫，一段有除濕，另一段含濕比近似不變。要比較空氣總熱變化，哪項最適當？",
+    "options": [
+      "以進出口溫濕資料求濕空氣焓差，再配乾空氣質量流量",
+      "用乾球差相等直接判兩段總熱相等",
+      "只量管外土溫即可求空氣總熱",
+      "以相對濕度百分比直接代入功率"
+    ],
+    "answer": 0,
+    "solution": "乾球變化可用於顯熱估計，含濕比變化顯示另有水分及潛熱交換。以一致基準求進出口濕空氣焓，再乘乾空氣流率，才能比較被送入建築的空氣總能量變化。",
+    "explanation": "乾球變化可用於顯熱估計，含濕比變化顯示另有水分及潛熱交換。以一致基準求進出口濕空氣焓，再乘乾空氣流率，才能比較被送入建築的空氣總能量變化。",
+    "optionExplanations": [
+      "正確：焓差包含顯熱及與水分相關的效果",
+      "漏算潛熱也未比較質量流量",
+      "土溫不能給空氣含濕狀態",
+      "相對濕度本身不是焓或功率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hsu 等（2020）：臺灣南投餐廳地對空氣熱交換器長期實驗",
+        "url": "https://scholars.lib.ntu.edu.tw/entities/publication/9ac8c7ab-de92-4cb6-96f5-9bce6ec430e8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2285",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2285,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "兩支並聯地下風管接在相同集風箱。總送風量足夠，但量測顯示短支管承擔多數流量。下列何者最適合用來改善平衡？",
+    "options": [
+      "把兩管出口溫度相加代替風量",
+      "查兩路壓損和實測支流量，依核定設計調整支路阻力",
+      "把總風量除以二就寫成各路實測值",
+      "只增加短路的截面，不再量測"
+    ],
+    "answer": 1,
+    "solution": "同一集風箱的兩支路受到共同的總壓差，但各自沿程及局部阻力可不同，因此流量不必均分。查個別風量與壓損，再評估調整，才能讓每條埋管按預期分配。",
+    "explanation": "同一集風箱的兩支路受到共同的總壓差，但各自沿程及局部阻力可不同，因此流量不必均分。查個別風量與壓損，再評估調整，才能讓每條埋管按預期分配。",
+    "optionExplanations": [
+      "溫度不能代替體積或質量流量",
+      "正確：用可驗證的支路阻力和流量協調",
+      "平均是假設不是實測",
+      "不能用單一尺寸變更代替平衡驗證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 44：地對空氣熱交換器、熱傳與運轉",
+        "url": "https://www.iea-ebc.org/Data/publications/EBC_Annex_44_SotAr_RBE_Vol_2A.pdf#page=128"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2286",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2286,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "兩條埋管在集風箱混合。甲 0.3 kg/s、24°C；乙 0.7 kg/s、28°C。比熱相同、無凝結且箱體無熱交換，混合溫度約多少？",
+    "options": [
+      "25.2°C",
+      "27.6°C",
+      "26.8°C",
+      "26.0°C"
+    ],
+    "answer": 2,
+    "solution": "絕熱且比熱相同時，可用質量流量加權。零點三份乘二十四度加零點七份乘二十八度，再除以總流量一，得到二十六點八度；較大流量的支路對混合溫度影響較大。",
+    "explanation": "絕熱且比熱相同時，可用質量流量加權。零點三份乘二十四度加零點七份乘二十八度，再除以總流量一，得到二十六點八度；較大流量的支路對混合溫度影響較大。",
+    "optionExplanations": [
+      "將兩支路的權重顛倒",
+      "不是題定權重所得結果",
+      "正確：以質量流率加權平均",
+      "只取兩溫度算術平均"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hsu 等（2020）：臺灣南投餐廳地對空氣熱交換器長期實驗",
+        "url": "https://scholars.lib.ntu.edu.tw/entities/publication/9ac8c7ab-de92-4cb6-96f5-9bce6ec430e8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2287",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2287,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "既有埋管經熱浪連續白天運轉，室外時段氣候和送風量相近，後續幾天的送風降溫變弱。驗證時應額外查看什麼？",
+    "options": [
+      "僅看當天開機第一分鐘",
+      "只查室內平均照度",
+      "假設歷時越長土壤熱沉就必然無限增強",
+      "沿管附近土溫與停機期間的恢復，並與未受管路擾動的測點區分"
+    ],
+    "answer": 3,
+    "solution": "土壤雖有熱容量，但管周可以在連續排熱期間累積升溫，使空氣與土壤的有效溫差降低。同步追蹤局部土溫及停機恢復，並設對照點，才能區分局部影響與背景土溫。",
+    "explanation": "土壤雖有熱容量，但管周可以在連續排熱期間累積升溫，使空氣與土壤的有效溫差降低。同步追蹤局部土溫及停機恢復，並設對照點，才能區分局部影響與背景土溫。",
+    "optionExplanations": [
+      "短暫開機不能代表多天變化",
+      "照度不能直接解釋地耦合熱沉",
+      "熱容量有限，熱量也要向遠處擴散",
+      "正確：可檢查熱累積假設及恢復時程"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 44：地對空氣熱交換器、熱傳與運轉",
+        "url": "https://www.iea-ebc.org/Data/publications/EBC_Annex_44_SotAr_RBE_Vol_2A.pdf#page=128"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2288",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2288,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "方案審查中有人建議將多根地埋送風管密集貼近，並以單根試驗冷量乘支數。最需修正的假設是哪一個？",
+    "options": [
+      "相近管路的溫度場可能重疊，不一定各自得到同樣冷量",
+      "多管加總任何時候都一定完全正比於支數",
+      "相近管路的材質必然不同",
+      "只要長度一樣就永不受土壤影響"
+    ],
+    "answer": 0,
+    "solution": "相鄰管線的放熱或取熱可能作用於同一片土壤，尤其持續運轉時，各管附近溫度並不一定等於彼此不干擾的單管試驗。估算時應考量管距、土壤性質及運轉時程。",
+    "explanation": "相鄰管線的放熱或取熱可能作用於同一片土壤，尤其持續運轉時，各管附近溫度並不一定等於彼此不干擾的單管試驗。估算時應考量管距、土壤性質及運轉時程。",
+    "optionExplanations": [
+      "正確：避免把重疊熱場當成各管獨立",
+      "忽略邊界條件被其他管線改變",
+      "間距沒有必然改變材質",
+      "土壤是熱交換邊界，長度不能排除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 44：地對空氣熱交換器、熱傳與運轉",
+        "url": "https://www.iea-ebc.org/Data/publications/EBC_Annex_44_SotAr_RBE_Vol_2A.pdf#page=128"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2289",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2289,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "地埋段使同一新風量下多出 120 Pa 壓損。體積流量 0.50 m³/s，題設新增段的電力到空氣總效率為 0.60，額外風機電力約多少？",
+    "options": [
+      "200 W",
+      "100 W",
+      "60 W",
+      "72 W"
+    ],
+    "answer": 1,
+    "solution": "新增氣流功率等於體積流率乘壓差，得到六十瓦。以電力到空氣的總效率為六成，所需電功率是六十除以零點六，得到一百瓦；這不是整台風機總耗電。",
+    "explanation": "新增氣流功率等於體積流率乘壓差，得到六十瓦。以電力到空氣的總效率為六成，所需電功率是六十除以零點六，得到一百瓦；這不是整台風機總耗電。",
+    "optionExplanations": [
+      "以錯誤流量或氣流功率計算",
+      "正確：氣流功率除總效率得電力",
+      "只算氣流所獲功率",
+      "沒有正確依效率換算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 80：地源冷卻與地對空氣熱交換技術",
+        "url": "https://www.aivc.org/sites/default/files/International%20Energy%20Agency%20EBC%20Annex%2080%20-%20Resilient%20Cooling%20of%20Buildings%20%E2%80%93%20Technology%20Profiles%20Report.pdf#page=71"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2290",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2290,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "同一基準新風量下，方案以埋管穩定提供 3 kW 顯冷，空調每移除 3 kWh 顯熱消耗 1 kWh 電，埋管額外風機功率 0.25 kW。只問兩項的近似淨節電功率。",
+    "options": [
+      "1.25 kW",
+      "3.25 kW",
+      "0.75 kW",
+      "2.75 kW"
+    ],
+    "answer": 2,
+    "solution": "應先把節省的熱處理量折算為以題設條件的空調電力。三千瓦顯冷以三比一換成一千瓦的節省，再扣額外風機零點二五千瓦，淨節電功率為零點七五千瓦。",
+    "explanation": "應先把節省的熱處理量折算為以題設條件的空調電力。三千瓦顯冷以三比一換成一千瓦的節省，再扣額外風機零點二五千瓦，淨節電功率為零點七五千瓦。",
+    "optionExplanations": [
+      "把新增用電誤加為節省",
+      "先未折電且把新增風機誤加進效益",
+      "正確：以相同電功率基準比較後扣除新增用電",
+      "把熱功率直接減電功率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 80：地源冷卻與地對空氣熱交換技術",
+        "url": "https://www.aivc.org/sites/default/files/International%20Energy%20Agency%20EBC%20Annex%2080%20-%20Resilient%20Cooling%20of%20Buildings%20%E2%80%93%20Technology%20Profiles%20Report.pdf#page=71"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2291",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2291,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "設備有一條建築內回風道和一條室外埋地新風道。為什麼驗收不能把回風風量加到預處理外氣量？",
+    "options": [
+      "看供氣總量就等於外氣量",
+      "回風經過風道一律都叫外氣",
+      "凡是冷卻過的風都可列作新風",
+      "兩路空氣來源不同，須在匯流前各量流量並保持名目區分"
+    ],
+    "answer": 3,
+    "solution": "外氣量描述從室外引進的空氣，不由處理方式或總送風量決定。回風可能與外氣在設備內匯流，但若不先辨認來源和分別量測，容易高估地埋段預處理的新風量。",
+    "explanation": "外氣量描述從室外引進的空氣，不由處理方式或總送風量決定。回風可能與外氣在設備內匯流，但若不先辨認來源和分別量測，容易高估地埋段預處理的新風量。",
+    "optionExplanations": [
+      "混合後總量可能含回風",
+      "走過風道並不改變來源",
+      "冷卻是熱狀態改變，不等於外氣引入",
+      "正確：總供風與真正室外補給是兩個量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 44：地對空氣熱交換器、熱傳與運轉",
+        "url": "https://www.iea-ebc.org/Data/publications/EBC_Annex_44_SotAr_RBE_Vol_2A.pdf#page=128"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2292",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2292,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "以地埋新風為方案甲、直接新風為基準乙。若甲在雨天量測而乙在晴熱天量測，如何提高節能比較可信度？",
+    "options": [
+      "匹配外氣溫濕、送風量及使用條件，或量測後用可追溯模型校正",
+      "直接拿兩天最熱的入口和出口值相比",
+      "只比兩天的地面日照時間",
+      "甲只記出口而乙只記室內，避免太多資料"
+    ],
+    "answer": 0,
+    "solution": "前後試驗受天氣與使用條件改變影響，單看兩天能耗不能確認差異來自埋管。應控制或校正外氣狀態、送風量與建築負荷，耗電比較則須在同等服務條件下進行。",
+    "explanation": "前後試驗受天氣與使用條件改變影響，單看兩天能耗不能確認差異來自埋管。應控制或校正外氣狀態、送風量與建築負荷，耗電比較則須在同等服務條件下進行。",
+    "optionExplanations": [
+      "正確：為設計效應建立可比基準",
+      "極值比較不能排除天氣變化",
+      "日照時間無法代表完整邊界",
+      "量測基準不同且資料不足"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hsu 等（2020）：臺灣南投餐廳地對空氣熱交換器長期實驗",
+        "url": "https://scholars.lib.ntu.edu.tw/entities/publication/9ac8c7ab-de92-4cb6-96f5-9bce6ec430e8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2293",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2293,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "地埋熱交換的報告說年平均出入口溫差較大，所以一定節電。以下哪個指標較能反映全年表現？",
+    "options": [
+      "把進出口攝氏溫度直接做比值",
+      "依各時段實際負荷與流量換算空調電力差，再扣同基準的新增風機用電",
+      "用全年最大溫差代表所有時段",
+      "只看夜間低流量時的大溫差"
+    ],
+    "answer": 1,
+    "solution": "能耗取決於各時段真的需要多少預冷或預熱、送風服務量及新增壓損。應把空氣側熱收益與空調設備耗電轉換關係、管路新增風機能耗按時積算，不以單一溫差排名。",
+    "explanation": "能耗取決於各時段真的需要多少預冷或預熱、送風服務量及新增壓損。應把空氣側熱收益與空調設備耗電轉換關係、管路新增風機能耗按時積算，不以單一溫差排名。",
+    "optionExplanations": [
+      "攝氏比值不是全年能源量",
+      "正確：按需要、功率及運轉時間計入整體利益",
+      "最大值不能代表累積發生",
+      "低流量大溫差不保證較大熱量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hsu 等（2020）：臺灣南投餐廳地對空氣熱交換器長期實驗",
+        "url": "https://scholars.lib.ntu.edu.tw/entities/publication/9ac8c7ab-de92-4cb6-96f5-9bce6ec430e8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2294",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2294,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "某校的新風有地埋預冷段，運轉測得出風由 35 降至 29°C；室內仍需達 25°C。下列對設備角色的描述何者合理？",
+    "options": [
+      "出口低於入口就代表送風已達室內設定",
+      "地埋段處理新風可直接消除室內照明或日射負荷",
+      "已卸除一部分新風熱負荷，但不能據此取消其餘冷房或除濕能力",
+      "只要下降六度便保證室內全年不用冷氣"
+    ],
+    "answer": 2,
+    "solution": "埋管可先降低引入空氣的溫度，但題設出口仍高於室內目標，且未說明露點或其他熱負荷。故它是可分攤新風負荷的前處理，不是整棟冷暖及濕度控制的完整證明。",
+    "explanation": "埋管可先降低引入空氣的溫度，但題設出口仍高於室內目標，且未說明露點或其他熱負荷。故它是可分攤新風負荷的前處理，不是整棟冷暖及濕度控制的完整證明。",
+    "optionExplanations": [
+      "二十九度仍高於題訂二十五度",
+      "其他室內外熱源依然存在",
+      "正確：出口條件與建築總負荷仍要檢討",
+      "特定時段不能外推全年及所有負荷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 80：地源冷卻與地對空氣熱交換技術",
+        "url": "https://www.aivc.org/sites/default/files/International%20Energy%20Agency%20EBC%20Annex%2080%20-%20Resilient%20Cooling%20of%20Buildings%20%E2%80%93%20Technology%20Profiles%20Report.pdf#page=71"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2295",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2295,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地埋新風熱交換",
+    "question": "地下新風管完工圖和維護計畫初審，依題設已可預見冷凝水，最應補哪組可驗證的資訊？",
+    "options": [
+      "只附外氣進口外觀照片",
+      "只標埋深，不標排水界面及末端",
+      "只列風機型號以代表風管品質",
+      "管路排水低點、冷凝水去向、可抵達的檢查點及實際通風驗收"
+    ],
+    "answer": 3,
+    "solution": "地埋、新風與可能產生的液水是同一系統的界面。若只留下地面外觀，不易在驗收及維護時確認排水去向和量測條件；應能追查流路、排水與可接近檢查點。",
+    "explanation": "地埋、新風與可能產生的液水是同一系統的界面。若只留下地面外觀，不易在驗收及維護時確認排水去向和量測條件；應能追查流路、排水與可接近檢查點。",
+    "optionExplanations": [
+      "看不到埋管運行及排水路徑",
+      "深度不能說明排水和檢查的位置",
+      "設備型號不能取代整段系統驗收",
+      "正確：同時保留通風、液水及維護可驗證性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA EBC Annex 80：地源冷卻與地對空氣熱交換技術",
+        "url": "https://www.aivc.org/sites/default/files/International%20Energy%20Agency%20EBC%20Annex%2080%20-%20Resilient%20Cooling%20of%20Buildings%20%E2%80%93%20Technology%20Profiles%20Report.pdf#page=71"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2762",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2762,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "咖啡店把印有促銷字樣的透明膜直接黏在建築外牆玻璃上，依臺北市自治條例分類，最適切的是？",
+    "options": [
+      "透視膜廣告",
+      "樹立廣告",
+      "氣球廣告",
+      "建築物名稱標示例外"
+    ],
+    "answer": 0,
+    "solution": "第2條對廣告物依材質和附著方式分類。以透明膜印製文字並黏著於建築外牆，就是專列的透視膜廣告。題設功能是促銷而不是僅顯示建築名稱，位置也並非地面或屋頂獨立架立。",
+    "explanation": "第2條對廣告物依材質和附著方式分類。以透明膜印製文字並黏著於建築外牆，就是專列的透視膜廣告。題設功能是促銷而不是僅顯示建築名稱，位置也並非地面或屋頂獨立架立。",
+    "optionExplanations": [
+      "正確：透明膜加外牆黏貼符合特別定義",
+      "並非地面或屋頂架立",
+      "不是繫留的充氣廣告",
+      "促銷膜不符合釘掛立體名稱標示"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第2條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2763",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2763,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "一棟公共建築只在外牆以釘掛方式固定立體字樣，內容僅為機關名稱。僅就臺北市自治條例第2條，何者正確？",
+    "options": [
+      "因用於公家建築而一律算公共藝術",
+      "這類名稱標示非本自治條例所稱廣告物",
+      "一律算側懸式招牌",
+      "因固定在外牆而一律算張貼廣告"
+    ],
+    "answer": 1,
+    "solution": "第2條第二項明列外牆上以釘掛固定立體字型、作為機關或建築名稱或題字的標示不屬本自治條例的廣告物。應核對題設的做法及標示內容，不能只憑安裝在外牆就把它認成招牌。",
+    "explanation": "第2條第二項明列外牆上以釘掛固定立體字型、作為機關或建築名稱或題字的標示不屬本自治條例的廣告物。應核對題設的做法及標示內容，不能只憑安裝在外牆就把它認成招牌。",
+    "optionExplanations": [
+      "公有性質不是公共藝術認定",
+      "正確：符合施作方式及名稱用途的排除",
+      "側懸招牌是不同分類",
+      "未加框架廣告及名稱例外不可混同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第2條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2764",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2764,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "兩件未加框架的外牆張貼廣告，上緣距地面分別為2.99公尺及正好3公尺。依臺北市自治條例第3條哪組主管機關正確？",
+    "options": [
+      "兩件均建管處",
+      "甲建管處、乙環保局",
+      "甲環保局、乙建管處",
+      "兩件均環保局"
+    ],
+    "answer": 2,
+    "solution": "第3條對張貼廣告以廣告物上緣距地高度劃分主管機關。未達三公尺由環保局管理，三公尺以上由建管處。甲小於三，乙是三本身；注意分界採上緣，不是廣告投影高度。",
+    "explanation": "第3條對張貼廣告以廣告物上緣距地高度劃分主管機關。未達三公尺由環保局管理，三公尺以上由建管處。甲小於三，乙是三本身；注意分界採上緣，不是廣告投影高度。",
+    "optionExplanations": [
+      "甲未達建管處的界線",
+      "倒置兩邊分工",
+      "正確：低於3與等於3適用不同機關",
+      "把等於3誤認成未達"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第3條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2765",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2765,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "店家選用臺北市主管機關訂定的廣告物標準圖樣及說明書。第4條對設置程序有何效果？",
+    "options": [
+      "直接免除所有設置程序",
+      "由店家自行核章就視為已許可",
+      "仍禁止採用標準圖樣",
+      "程序得簡化，不等於所有案件逕免許可"
+    ],
+    "answer": 3,
+    "solution": "第4條的基本規則是廣告物先經主管機關審查許可再設置，採主管機關所定標準圖樣及說明書時，程序可依該機關規定簡化。簡化不等於把許可權移交業者，也不是自動全面免許可。",
+    "explanation": "第4條的基本規則是廣告物先經主管機關審查許可再設置，採主管機關所定標準圖樣及說明書時，程序可依該機關規定簡化。簡化不等於把許可權移交業者，也不是自動全面免許可。",
+    "optionExplanations": [
+      "把簡化誤當全面豁免",
+      "業者簽章非機關核准",
+      "條文正是容許依標準圖樣設置",
+      "正確：符合一般原則和程序例外"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第4條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2766",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2766,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市某廣告內容依法須目的事業主管機關核准，案主已拿到建築廣告物設置許可，卻未取得內容所需核准。何者正確？",
+    "options": [
+      "仍不得設置，內容核准不能由設置許可取代",
+      "設置許可涵蓋所有內容核准",
+      "廣告業者同意即可",
+      "改變外框顏色就不須內容核准"
+    ],
+    "answer": 0,
+    "solution": "第5條另管廣告內容本身的核准，前提是依其他法律確須由目的事業主管機關核准。廣告物設置許可與內容核准審理的標的不同；即使物件和位置已經審查，仍不能省去題設的內容批准。",
+    "explanation": "第5條另管廣告內容本身的核准，前提是依其他法律確須由目的事業主管機關核准。廣告物設置許可與內容核准審理的標的不同；即使物件和位置已經審查，仍不能省去題設的內容批准。",
+    "optionExplanations": [
+      "正確：獨立核准要求尚未完成",
+      "混淆空間設置和內容主管權",
+      "雙方同意不是目的事業核准",
+      "顏色未消除內容法定要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第5條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2767",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2767,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "受臺北市主管機關委託的專業團體，已完成某招牌案件的協助審查。誰應發給廣告物許可證？",
+    "options": [
+      "現場工務承辦人發給",
+      "專業團體送結果給主管機關，由主管機關發給",
+      "受託團體逕自發給",
+      "設計建築師發給"
+    ],
+    "answer": 1,
+    "solution": "依第6條，主管機關可以委託專業團體協助審查，但受託團體完成後應把審查結果送主管機關，仍由主管機關核發證件。技術審查工作與機關作成對外許可並非同一件事。",
+    "explanation": "依第6條，主管機關可以委託專業團體協助審查，但受託團體完成後應把審查結果送主管機關，仍由主管機關核發證件。技術審查工作與機關作成對外許可並非同一件事。",
+    "optionExplanations": [
+      "工地承辦並非許可機關",
+      "正確：符合協助審查與發證分工",
+      "無法從受託審查推得發證權",
+      "設計簽證不同於發證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第6條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2768",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2768,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市一處住宅區建築基地臨道路寬正好50公尺、樓高正好18公尺，業主規劃屋頂樹立廣告。只就第8條閃光燈限制，何者正確？",
+    "options": [
+      "樓高必須超過18才符合",
+      "只要兩數達標，外牆招牌亦適用同一例外",
+      "符合該項禁止的例外，但不代表其他設置條件已滿足",
+      "道路寬必須超過50才符合"
+    ],
+    "answer": 2,
+    "solution": "第8條在住宅區原則禁止廣告物使用特定閃光燈具，例外同時要求臨路寬50公尺以上、樓高18公尺以上及屋頂樹立廣告。以上包含等號，題目只問單項燈具禁用規定，不能推論整體合法。",
+    "explanation": "第8條在住宅區原則禁止廣告物使用特定閃光燈具，例外同時要求臨路寬50公尺以上、樓高18公尺以上及屋頂樹立廣告。以上包含等號，題目只問單項燈具禁用規定，不能推論整體合法。",
+    "optionExplanations": [
+      "錯把樓高下限改成嚴格不等式",
+      "例外不涵蓋牆上招牌",
+      "正確：兩個邊界均含等號且種類吻合",
+      "把以上讀成超過"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第8條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2769",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2769,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "圖面標明臺北市店面廣告的外部照明燈具突出建築牆面1.50公尺。不談其他限制，就第11條是否超過上限？",
+    "options": [
+      "超過，須嚴格小於1.5公尺",
+      "超過，上限是1公尺",
+      "未超過，上限是2公尺",
+      "未超過，法定不得超過1.5公尺"
+    ],
+    "answer": 3,
+    "solution": "第11條量的是廣告外部照明燈具突出建築牆面的距離，最大為1.5公尺。題目中的1.50與1.5相等，沒有超過此條。這不是判定招牌本體尺寸或其他許可要件的數字。",
+    "explanation": "第11條量的是廣告外部照明燈具突出建築牆面的距離，最大為1.5公尺。題目中的1.50與1.5相等，沒有超過此條。這不是判定招牌本體尺寸或其他許可要件的數字。",
+    "optionExplanations": [
+      "條文不是嚴格小於",
+      "將上限減成一公尺無依據",
+      "雖結論未超過，所稱法定上限錯誤",
+      "正確：恰等於上限仍屬未超過"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第11條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2770",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2770,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市店家領到廣告許可，打算把證件放在店內抽屜，招牌本身不放任何許可資訊。依第12條應怎麼做？",
+    "options": [
+      "在招牌左下、右下或其他明顯處標示核准日期、許可期限與文號",
+      "在抽屜留存就已符合",
+      "只須標示施工日期",
+      "只在社群頁面公布核准文號"
+    ],
+    "answer": 0,
+    "solution": "第12條要求已許可廣告物在本體的左下、右下或其他明顯位置標示核准日期、許可期限和文號。將許可證留檔與把相關識別資訊放在廣告物上是兩件事，現場辨識的義務不因此消失。",
+    "explanation": "第12條要求已許可廣告物在本體的左下、右下或其他明顯位置標示核准日期、許可期限和文號。將許可證留檔與把相關識別資訊放在廣告物上是兩件事，現場辨識的義務不因此消失。",
+    "optionExplanations": [
+      "正確：標示位置與資訊均正確",
+      "保存文件不取代現場標示",
+      "施工日期不是許可期限和文號",
+      "網路公告不足以取代物上標示"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第12條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2771",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2771,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市商家想把已許可的金屬招牌換成另一種材質，尺寸、造型和位置不變。依第12條何者正確？",
+    "options": [
+      "以施工後拍照備查代替許可",
+      "變更材料也須先經主管機關許可",
+      "未移位即可直接更換材質",
+      "尺寸不變即當作不涉及任何變更"
+    ],
+    "answer": 1,
+    "solution": "第12條第二項逐項列出規格、形式、材料和設置位置，任何涉及這些變動都不能因別的項目保持不變而省略許可。題目雖然原址原尺寸，但明白變更了材料，應適用條文的許可要求。",
+    "explanation": "第12條第二項逐項列出規格、形式、材料和設置位置，任何涉及這些變動都不能因別的項目保持不變而省略許可。題目雖然原址原尺寸，但明白變更了材料，應適用條文的許可要求。",
+    "optionExplanations": [
+      "事後照片非事前許可",
+      "正確：材料是與位置分列的管制事項",
+      "把位置條件看成唯一觸發原因",
+      "忽略了材料獨立適用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第12條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2772",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2772,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市承租人使用中的廣告有局部破損，申請人說牆面不屬於自己，所以處所所有權人才有維護責任。哪一說法符合第14條？",
+    "options": [
+      "只由設置處所所有權人負責",
+      "許可沒屆滿可以等到到期再處理",
+      "申請人、使用人及設置處所所有權人都有維護責任，損壞應立即修復或拆除",
+      "只有安裝業者有責任"
+    ],
+    "answer": 2,
+    "solution": "第14條將廣告維護責任同時列給申請人、使用人和設置處所的所有權人。廣告應完整整潔，破損時要立即修復或拆除，不是私下認為牆不歸自己管理，或許可仍在效期，就能擱置。",
+    "explanation": "第14條將廣告維護責任同時列給申請人、使用人和設置處所的所有權人。廣告應完整整潔，破損時要立即修復或拆除，不是私下認為牆不歸自己管理，或許可仍在效期，就能擱置。",
+    "optionExplanations": [
+      "不能把維護責任只限所有權人",
+      "有效期限與立即修復義務不同",
+      "正確：正確辨識責任人及損壞處理",
+      "安裝商角色不是此條唯一對象"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第14條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2773",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2773,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市商場的大型樹立廣告為電子展示。依第15條主管機關得要求什麼？",
+    "options": [
+      "一律沒收廣告設備供公用",
+      "要求所有固定小型牌面輪播",
+      "只得要求支付宣導費，不能要求時段",
+      "提供時段作為政令或公益活動宣導"
+    ],
+    "answer": 3,
+    "solution": "第15條涵蓋大型招牌廣告及大型樹立廣告中屬電子展示的個案，主管機關得要求提供時段供政令或公益活動宣導。不是把設備財產轉為公共所有，也沒有把這個授權擴到所有印刷小型招牌。",
+    "explanation": "第15條涵蓋大型招牌廣告及大型樹立廣告中屬電子展示的個案，主管機關得要求提供時段供政令或公益活動宣導。不是把設備財產轉為公共所有，也沒有把這個授權擴到所有印刷小型招牌。",
+    "optionExplanations": [
+      "條文授權是提供時段並非沒收",
+      "不屬大型電子展示的類別",
+      "法定措施正是要求宣導時段",
+      "正確：對應廣告規模、媒材和要求內容"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第15條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2774",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2774,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "重大風災後，臺北市有一件廣告物經查有妨害公共安全之虞，也來不及通知責任人先改善。單看第16條主管機關得怎麼做？",
+    "options": [
+      "得逕予拆除",
+      "一律須先等七天再拆",
+      "只能撤銷原許可，不能拆除",
+      "必須等使用人同意才可處理"
+    ],
+    "answer": 0,
+    "solution": "第16條就地震、風災等重大事故造成公共安全之虞，並且來不及通知申請人、使用人或處所所有權人改善的情況，賦予主管機關逕予拆除的權限。題目的急迫要件已明定，不是例行書件違規處理。",
+    "explanation": "第16條就地震、風災等重大事故造成公共安全之虞，並且來不及通知申請人、使用人或處所所有權人改善的情況，賦予主管機關逕予拆除的權限。題目的急迫要件已明定，不是例行書件違規處理。",
+    "optionExplanations": [
+      "正確：符合法定事故、風險及急迫條件",
+      "未要求固定七天等待",
+      "條文明定可拆除，不只許可處理",
+      "緊急權限不以使用人同意為要件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第16條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2775",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2775,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市騎樓簷下式招牌甲面積1.20平方公尺且縱長1.00公尺，乙面積1.15平方公尺且縱長1.02公尺。誰符合第18條小型規模？",
+    "options": [
+      "甲乙都不符合",
+      "只有甲",
+      "甲乙都符合",
+      "只有乙"
+    ],
+    "answer": 1,
+    "solution": "第18條的騎樓簷下式小型條件須同時滿足面積1.2平方公尺以下和縱長1公尺以下。甲兩數均在界線，乙雖面積較小，縱長卻超出。因此只有甲屬小型，不是總面積小就足夠。",
+    "explanation": "第18條的騎樓簷下式小型條件須同時滿足面積1.2平方公尺以下和縱長1公尺以下。甲兩數均在界線，乙雖面積較小，縱長卻超出。因此只有甲屬小型，不是總面積小就足夠。",
+    "optionExplanations": [
+      "以下含等號，甲符合",
+      "正確：甲等於雙上限，乙縱長超標",
+      "忽略乙不符縱長",
+      "反而排除兩項均達的甲"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第18條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2776",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2776,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市某屋頂樹立廣告確有救災需求，題設符合由高出屋頂面3公尺處起算的例外。其頂點距屋頂面5.8公尺。就第19條規模，何者正確？",
+    "options": [
+      "法定計算高度2.8公尺，仍屬大型",
+      "法定計算高度5.8公尺，不必分類",
+      "法定計算高度2.8公尺，屬小型",
+      "法定計算高度5.8公尺，屬大型"
+    ],
+    "answer": 2,
+    "solution": "第19條在具屋頂救災需求並適用例外的題設下，得由高出屋頂面3公尺的基準量至廣告頂點。5.8減3得2.8公尺，不超過屋頂小型樹立廣告的3公尺界線；規模分類不等於全面免審。",
+    "explanation": "第19條在具屋頂救災需求並適用例外的題設下，得由高出屋頂面3公尺的基準量至廣告頂點。5.8減3得2.8公尺，不超過屋頂小型樹立廣告的3公尺界線；規模分類不等於全面免審。",
+    "optionExplanations": [
+      "高度雖對但誤用規模界線",
+      "規模分類仍須依條文判定",
+      "正確：起算基準與規模判定都正確",
+      "沒有套用題設例外"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第19條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2777",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2777,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市大型招牌已取得雜項使用執照，尚未裝設完成。依第20條何者是取得廣告物許可證的接續程序？",
+    "options": [
+      "將雜項使用執照直接當成廣告物許可證",
+      "裝設後一年內自留照片即可",
+      "先自行發廣告物許可證再報機關勘驗",
+      "自領得執照次日起三個月內依圖裝設並報勘驗，合格後發證"
+    ],
+    "answer": 3,
+    "solution": "第20條將大型廣告的雜項程序與廣告物許可分開。領得雜項使用執照次日起三個月內須依圖裝設並報請勘驗，經勘驗合格才由主管機關發廣告物許可證，兩種證件不可互相取代。",
+    "explanation": "第20條將大型廣告的雜項程序與廣告物許可分開。領得雜項使用執照次日起三個月內須依圖裝設並報請勘驗，經勘驗合格才由主管機關發廣告物許可證，兩種證件不可互相取代。",
+    "optionExplanations": [
+      "雜項使用執照不是廣告許可證",
+      "逾期或不報機關都不符規定",
+      "發證在勘驗合格之後且非自行辦理",
+      "正確：起算點、期限及勘驗都符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第20條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2778",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2778,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市原有樹立廣告許可即將期滿，店家還要用下去。就第21條通常程序，何者正確？",
+    "options": [
+      "效期五年，須在期滿前六個月內重新申請",
+      "效期兩年，須在期滿前一個月內續辦",
+      "原證不必重申，保持外觀完整即可",
+      "期滿再修整外框即可自動展延"
+    ],
+    "answer": 0,
+    "solution": "第21條對招牌及樹立廣告以五年作為許可證效期；要繼續使用，應在期滿前六個月內重新申請。期滿未取得相應許可時原雜項使用執照與許可證失效，不能以外觀仍好取代行政程序。",
+    "explanation": "第21條對招牌及樹立廣告以五年作為許可證效期；要繼續使用，應在期滿前六個月內重新申請。期滿未取得相應許可時原雜項使用執照與許可證失效，不能以外觀仍好取代行政程序。",
+    "optionExplanations": [
+      "正確：五年及期前六個月的配對正確",
+      "混淆其他類廣告期限",
+      "維護正常不會免除重新申請",
+      "修整物件無展延效力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第21條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2779",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2779,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市小型招牌申領許可證，保單每人傷亡300萬元、每一事故傷亡600萬元、每一事故財損80萬元、年度總額1,400萬元。僅看第22條列項，哪筆需調高？",
+    "options": [
+      "年度總額必須升至3,400萬元",
+      "單一事故財損至少須提高到100萬元",
+      "每人傷亡須提高到600萬元",
+      "每一事故傷亡必須升至1,500萬元"
+    ],
+    "answer": 1,
+    "solution": "第22條小型招牌的最低額分別為每人傷亡300萬、每一事故傷亡600萬、每一事故財損100萬、每年總額1,400萬。題設只有財損80萬元低於100萬元，不能把大型招牌金額表套入。",
+    "explanation": "第22條小型招牌的最低額分別為每人傷亡300萬、每一事故傷亡600萬、每一事故財損100萬、每年總額1,400萬。題設只有財損80萬元低於100萬元，不能把大型招牌金額表套入。",
+    "optionExplanations": [
+      "誤套大型年度總保險額",
+      "正確：財損一項差20萬元",
+      "題設每人傷亡已達300萬",
+      "誤套大型事故傷亡最低額"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第22條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2780",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2780,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市業者在自己管理的場所一樓外牆直接黏貼無框廣告，長度沒有超過兩柱間距且不妨礙行人通行。就第23條是否須審查許可？",
+    "options": [
+      "只要張貼就一律須審查",
+      "只要自行管理場所，位置及通行都可不檢核",
+      "屬法定免審查許可的情形",
+      "仍一定須先辦大型廣告雜項執照"
+    ],
+    "answer": 2,
+    "solution": "第23條設有適用於自宅或自行管理場所的一樓以下牆面或騎樓的條件：廣告長度不超過兩柱間長度且不妨礙行人通行。題目已滿足；這不等於所有自管場所各種位置都不必檢核。",
+    "explanation": "第23條設有適用於自宅或自行管理場所的一樓以下牆面或騎樓的條件：廣告長度不超過兩柱間長度且不妨礙行人通行。題目已滿足；這不等於所有自管場所各種位置都不必檢核。",
+    "optionExplanations": [
+      "忽略此條明示例外",
+      "地點與通行條件不能略過",
+      "正確：規模、通行與位置條件齊備",
+      "無框張貼不因此變大型招牌"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第23條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2781",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2781,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市某無管理委員會的建築，申請需經審查許可的外牆張貼廣告。就第24條的設置使用權書件，應特別出具何者？",
+    "options": [
+      "廣告業者的營業登記即取代同意",
+      "設計人員的結構計算書即取代同意",
+      "無管理委員會就不必提出任何同意",
+      "使用權同意書"
+    ],
+    "answer": 3,
+    "solution": "第24條將張貼廣告的地點與住戶規約或區分所有權人會議決議連結；符合前項規定時有免附使用權同意書的情況，但條文對未成立管理委員會的設置地點明定應出具使用權同意書。",
+    "explanation": "第24條將張貼廣告的地點與住戶規約或區分所有權人會議決議連結；符合前項規定時有免附使用權同意書的情況，但條文對未成立管理委員會的設置地點明定應出具使用權同意書。",
+    "optionExplanations": [
+      "公司登記不能證明有權用該地點",
+      "技術文件不能表達使用權同意",
+      "條文對未成立者有正面要求",
+      "正確：符合無管委會的特定文件要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第24條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2782",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2782,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市同一申請人本次取得一件大型招牌許可（面板12平方公尺）、一件小型樹立廣告及一件透視膜廣告，依第25條合計許可證規費為何？",
+    "options": [
+      "3,600元",
+      "3,200元",
+      "2,600元",
+      "4,000元"
+    ],
+    "answer": 0,
+    "solution": "依第25條，大型招牌12乘每平方公尺50元雖得600元，仍應按最低1,000元；小型樹立600元，透視膜2,000元。三類費用個別算妥再加總，1,000加600加2,000為3,600元。",
+    "explanation": "依第25條，大型招牌12乘每平方公尺50元雖得600元，仍應按最低1,000元；小型樹立600元，透視膜2,000元。三類費用個別算妥再加總，1,000加600加2,000為3,600元。",
+    "optionExplanations": [
+      "正確：已對大型牌面套用千元下限",
+      "未套用大型最低規費",
+      "少計大型招牌規費",
+      "沒有按小型樹立600元計算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第25條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2783",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2783,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市私人商場想設一面供人免費插置無框廣告的廣告欄。題設非主管機關設置也非依其他相關法規設置。按第26條如何處理？",
+    "options": [
+      "只須計算欄板重力，不需許可",
+      "仍應申請審查許可",
+      "不收費就自動免許可",
+      "只要貼廣告的人自行登記即免許可"
+    ],
+    "answer": 1,
+    "solution": "第26條把免費或付費供人張貼、插置廣告的廣告板欄一併列入，除主管機關設置或依相關法規設置的情形外，應經主管機關審查許可。題設已排除兩項例外，能免費使用並非另一例外。",
+    "explanation": "第26條把免費或付費供人張貼、插置廣告的廣告板欄一併列入，除主管機關設置或依相關法規設置的情形外，應經主管機關審查許可。題設已排除兩項例外，能免費使用並非另一例外。",
+    "optionExplanations": [
+      "結構計算不是主管機關許可",
+      "正確：符合私設且無例外的要求",
+      "明文包括免費提供的情況",
+      "使用者登記不代替設置審查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第26條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2784",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2784,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "兩個團體在臺北市申請同一路段、同一期間設置同類合規的公益活動旗幟，申請均在有效窗口。第27條以什麼決定名額先後？",
+    "options": [
+      "選旗面較小的團體",
+      "抽籤，不看申請收件時間",
+      "以申請書收件時間的先後為準",
+      "以活動預算金額決定"
+    ],
+    "answer": 2,
+    "solution": "第27條把同路段同期間遇到二個以上申請者的競合，交由機關按申請書收件時間決定先後。這是在其他程序相符的題設中適用，並非比較主辦團體的規模、出資或廣告尺寸。",
+    "explanation": "第27條把同路段同期間遇到二個以上申請者的競合，交由機關按申請書收件時間決定先後。這是在其他程序相符的題設中適用，並非比較主辦團體的規模、出資或廣告尺寸。",
+    "optionExplanations": [
+      "大小與時段競合排序無關",
+      "規定不是抽籤制度",
+      "正確：吻合明定的競合排序",
+      "預算不是法定排序依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第27條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2785",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2785,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市某已許可廣告未經許可改了位置，機關已限期改善或補辦，業者逾期均未辦。第35條明定主管機關可以怎麼處理執照或許可證？",
+    "options": [
+      "只能修改原許可圖面，不得撤銷或廢止",
+      "擅自移位一律不屬許可處分事由",
+      "不管是否改善，一開始必須立即撤銷",
+      "得依規定撤銷或廢止相關執照或許可證"
+    ],
+    "answer": 3,
+    "solution": "第35條將未經許可擅改規格、形式、材料或位置，並在限期後仍未改善或補辦的案件，列為得撤銷或廢止相關執照或許可證的事由。本題明示已催正且逾期，並非一發現就強制撤銷。",
+    "explanation": "第35條將未經許可擅改規格、形式、材料或位置，並在限期後仍未改善或補辦的案件，列為得撤銷或廢止相關執照或許可證的事由。本題明示已催正且逾期，並非一發現就強制撤銷。",
+    "optionExplanations": [
+      "條文給予須視個案行使的權限",
+      "位置是獨立列舉項目",
+      "漏讀限期補正等要件及得的裁量",
+      "正確：符合此款所列事由及程序結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第35條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2786",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2786,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市希望整合某商街兩側老屋的招牌尺度及材質。依第38條，市政府可用哪種工具？",
+    "options": [
+      "劃定街區並訂更新計畫及時程，得編列預算獎助",
+      "只能審每戶，條文不容許劃街區",
+      "街區規範只能訂字高，無權規範位置及材料",
+      "只能由店家自行推動，市政府不得獎助"
+    ],
+    "answer": 0,
+    "solution": "第38條的目的在形塑街區整體風格，市政府得畫定範圍、安排更新時程，並規範廣告形式、材料、規格、位置與期限。這是街區層級政策，不同於個別許可，亦有編預算獎助的權限。",
+    "explanation": "第38條的目的在形塑街區整體風格，市政府得畫定範圍、安排更新時程，並規範廣告形式、材料、規格、位置與期限。這是街區層級政策，不同於個別許可，亦有編預算獎助的權限。",
+    "optionExplanations": [
+      "正確：兼具範圍、時程與預算工具",
+      "忽略明訂街區更新機制",
+      "條文含材料及設置位置",
+      "獎助並非市府禁止事項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第38條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2787",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2787,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市某公寓大廈管理組織想為環境景觀擬定周遭街區的附設招牌規則。依第39條何時可以據以施行？",
+    "options": [
+      "街區範圍必須中央主管機關核定，地方機關不能審查",
+      "擬好範圍與規則後，經主管機關審查通過",
+      "管理組織一公告立即生效",
+      "只要施工廠商簽名"
+    ],
+    "answer": 1,
+    "solution": "第39條讓地街區與公寓大廈管理組織主動擬定一定街區範圍及附設招牌或樹立廣告設置規則。其設計是先由地方管理組織提案，再經主管機關審查通過才據以施行，不等於管理組織自行公告即有公法效力。",
+    "explanation": "第39條讓地街區與公寓大廈管理組織主動擬定一定街區範圍及附設招牌或樹立廣告設置規則。其設計是先由地方管理組織提案，再經主管機關審查通過才據以施行，不等於管理組織自行公告即有公法效力。",
+    "optionExplanations": [
+      "條文未指定中央取代主管機關",
+      "正確：符合自治組織提案與主管機關審查",
+      "欠缺審查通過階段",
+      "施工廠商並無審查權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第39條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2788",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2788,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市新建案在申請建築執照時，已於建築圖說註明基地預定附設招牌位置。該份經許可的建照圖說依第40條有何用途？",
+    "options": [
+      "只能留作完工照片對照，不得作廣告審查依據",
+      "註記廣告位置會使建築執照當然無效",
+      "可作主管機關審查廣告物設置的依據",
+      "等同取得廣告物許可證，可直接裝設"
+    ],
+    "answer": 2,
+    "solution": "第40條允許申請建築執照時在工程圖樣、建築平立面等載明附設廣告位置，經許可的建照圖說可供主管機關後續審查廣告物設置參考。圖說作為審查依據並不是以建築執照直接代替廣告許可。",
+    "explanation": "第40條允許申請建築執照時在工程圖樣、建築平立面等載明附設廣告位置，經許可的建照圖說可供主管機關後續審查廣告物設置參考。圖說作為審查依據並不是以建築執照直接代替廣告許可。",
+    "optionExplanations": [
+      "與明定可作審查依據牴觸",
+      "條文正容許此位置註記",
+      "正確：區分審查依據與作成許可",
+      "把參考資料變成許可本身"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第40條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2789",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2789,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市建築廣告物管理",
+    "question": "臺北市辦理整段街道家具的系統設計，附設廣告的內容、位置、規格及材料完全依市府訂定的設置準則。第42條提供什麼程序？",
+    "options": [
+      "只要任何店家同時設兩面招牌即可援用",
+      "不需遵守準則，自稱系統設計就可免申請",
+      "仍要逐支家具申請，不得用系統方法辦理",
+      "可依準則設置，免逐案向主管機關申請許可"
+    ],
+    "answer": 3,
+    "solution": "第42條對街道家具系統設計設有不同於一般個案的程序。廣告內容、位置、規格及材料依市政府的設置準則處理時，得免逐案申請；題目事實涵蓋系統設計及準則，非一般店招自我認定。",
+    "explanation": "第42條對街道家具系統設計設有不同於一般個案的程序。廣告內容、位置、規格及材料依市政府的設置準則處理時，得免逐案申請；題目事實涵蓋系統設計及準則，非一般店招自我認定。",
+    "optionExplanations": [
+      "店招數目不是本條適用要件",
+      "準則是該程序的重要限制",
+      "忽視免個案申請的條文",
+      "正確：前提與效果均符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "臺北市廣告物管理自治條例（民國 105/07/22 公布，依第 46 條自公布日施行）；限題設臺北市及各題所列適用條件。",
+    "explanationSources": [
+      {
+        "title": "臺北市廣告物管理自治條例第42條（105/07/22）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL079873"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2363",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2363,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "展覽廳的活動隔牆每片由頂部滑車懸吊，地面只有定位銷，不承擔預定的重力。哪個傳力順序正確？",
+    "options": [
+      "牆片到兩側密封條、地毯、樓板",
+      "牆片到滑車、軌道、吊架、主結構",
+      "牆片到定位銷、地毯、樓板、天花軌道",
+      "牆片到輕鋼架飾面、燈具、樓板"
+    ],
+    "answer": 1,
+    "solution": "題定上懸式系統中，牆片自重先進到滑車，再由承重軌條和吊架傳給主梁或樓板。地面定位元件用於控制位置，不因與樓地板接觸就自動分攤重量，應從詳圖確認專責承重的接觸面。",
+    "explanation": "題定上懸式系統中，牆片自重先進到滑車，再由承重軌條和吊架傳給主梁或樓板。地面定位元件用於控制位置，不因與樓地板接觸就自動分攤重量，應從詳圖確認專責承重的接觸面。",
+    "optionExplanations": [
+      "密封件不是承重構件",
+      "正確：按有效的豎向負載路徑排列",
+      "底部元件不負責題定重量",
+      "裝飾天花未被定義為承重構造"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modernfold 原廠：活動隔牆系統及軌道型式",
+        "url": "https://www.modernfold.com/en-US/products/operable-partitions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2364",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2364,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "四片假想活動隔牆各重 1.5 kN。全部移入側向收納支軌後，收納支軌唯一承重吊梁同時承擔軌體自重 0.6 kN。若鉛直力全部經此吊梁，兩項合計多少？",
+    "options": [
+      "6.6 kN",
+      "6.0 kN",
+      "2.1 kN",
+      "3.0 kN"
+    ],
+    "answer": 0,
+    "solution": "收納後的每一片仍自由懸掛在同一支軌，其重量並沒有離開牆體系統，只是轉到收納側的承重路徑。四片合計六千牛頓，再加軌體本身零點六，得六點六千牛頓的向下重力。",
+    "explanation": "收納後的每一片仍自由懸掛在同一支軌，其重量並沒有離開牆體系統，只是轉到收納側的承重路徑。四片合計六千牛頓，再加軌體本身零點六，得六點六千牛頓的向下重力。",
+    "optionExplanations": [
+      "正確：計入全數牆片及軌體重量",
+      "未計軌體本身",
+      "只計單片和軌體",
+      "無理由只取部分牆片"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modernfold 原廠：活動隔牆系統及軌道型式",
+        "url": "https://www.modernfold.com/en-US/products/operable-partitions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2365",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2365,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "假想軌道的小段由兩個吊點簡支，相距 1.2 m。牆片通過時兩輪對該段各作用 0.90 kN，輪位距左吊點 0.30 及 0.80 m。忽略軌道自重，右吊點的鉛直反力為何？",
+    "options": [
+      "0.975 kN",
+      "0.900 kN",
+      "1.800 kN",
+      "0.825 kN"
+    ],
+    "answer": 3,
+    "solution": "以左吊點取矩，兩輪各以自身的力乘自己到左端的距離，總計零點九九千牛頓公尺。右吊點用總力矩除一點二公尺，得到零點八二五千牛頓。兩輪分擔同值不代表兩吊點均分。",
+    "explanation": "以左吊點取矩，兩輪各以自身的力乘自己到左端的距離，總計零點九九千牛頓公尺。右吊點用總力矩除一點二公尺，得到零點八二五千牛頓。兩輪分擔同值不代表兩吊點均分。",
+    "optionExplanations": [
+      "這是整體平衡算得的左反力",
+      "兩輪的力心不在跨度中點",
+      "兩輪合重還須由兩個吊點一起平衡",
+      "正確：先各取矩再用吊點跨度求反力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modernfold 原廠：活動隔牆系統及軌道型式",
+        "url": "https://www.modernfold.com/en-US/products/operable-partitions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2366",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2366,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "教具單車牆片由上方鉸接點懸吊，質量為 80 kg。小車沿軌平滑升速時的水平加速度為 0.25 m/s²。只比較牆片的平動慣性分量，忽略摩擦和擺動，沿軌需求多少？",
+    "options": [
+      "784 N",
+      "3.2 N",
+      "20 N",
+      "320 N"
+    ],
+    "answer": 2,
+    "solution": "沿軌的慣性需求是牆片質量乘水平加速度，八十千克乘零點二五公尺每平方秒得二十牛頓。鉛直重力仍由懸吊支路平衡，但不是這個方向的驅動力；真正的牆片擺動或輪軸阻力需另作考慮。",
+    "explanation": "沿軌的慣性需求是牆片質量乘水平加速度，八十千克乘零點二五公尺每平方秒得二十牛頓。鉛直重力仍由懸吊支路平衡，但不是這個方向的驅動力；真正的牆片擺動或輪軸阻力需另作考慮。",
+    "optionExplanations": [
+      "大約是同一質量的鉛直重力",
+      "把質量除以錯誤的換算倍數",
+      "正確：沿軌需求由該方向的質量與加速度求得",
+      "把質量除以加速度而破壞量綱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "dormakaba 原廠：水平滑動隔牆、滑車與收納支軌技術資料",
+        "url": "https://my.dormakaba.com/medias/TB-054440-HSW-low-GB-2101.pdf?context=bWFzdGVyfHJvb3R8Mjg3ODc4NDd8YXBwbGljYXRpb24vcGRmfGg1ZC9oOGIvODk2MjU4NjkzNTMyNi5wZGZ8ZTkxZjY4YjY5Y2IxZGUyZTdmZDE4ODQ0YzQ2MWE4MmFiYWRkZjdmMjE4ZjU1MTRkNTNjMzQyMjA0N2I0MTMwMg#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2367",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2367,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "教學活動隔牆在直線位置可由開口上方主梁承重；折入末端偏置區後，滑車改跑一條側支軌。做結構協調，哪個位置不能只用隔牆完全展開的平面圖代替？",
+    "options": [
+      "所有從未設軌的屋頂區域",
+      "分岔及收納側支軌上方的支承配置",
+      "已知與軌道完全無關的外牆漆面",
+      "其鄰房的家具布色"
+    ],
+    "answer": 1,
+    "solution": "牆片移入側區後，其重力進入不同的軌道與吊架。只出現於展開位置的線不會描述分岔與收納區的承重支點，因此應保留走行路徑、堆疊位置和各支線的主結構承接資料。",
+    "explanation": "牆片移入側區後，其重力進入不同的軌道與吊架。只出現於展開位置的線不會描述分岔與收納區的承重支點，因此應保留走行路徑、堆疊位置和各支線的主結構承接資料。",
+    "optionExplanations": [
+      "沒軌的獨立區域不直接承接個別滑車",
+      "正確：側支線也是牆片可能進入的力路",
+      "漆面不會支撐牆片",
+      "家具外觀與軌道位置無關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modernfold 原廠：活動隔牆系統及軌道型式",
+        "url": "https://www.modernfold.com/en-US/products/operable-partitions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2368",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2368,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "轉運交接時，全尺寸示意教具的一片牆由兩個受力接頭暫時同時承托。觀測舊支軌先由 1.2 kN 降到 0.4 kN，新支軌接到 0.8 kN；未觀察明顯加速度。這段量測最直接支持什麼？",
+    "options": [
+      "牆重在交接時重新分配，不應把兩支軌都永久列為承整片重",
+      "軌道交接瞬間牆體重量少了 0.8 kN",
+      "舊支軌雖卸載，新支軌沒有承載",
+      "兩支軌絕不可能同時各承部分重力"
+    ],
+    "answer": 0,
+    "solution": "兩條支軌的荷載讀數在新狀態相加仍為一點二千牛頓，符合牆片重量未變的準靜態平衡。舊線減少的量已由新線補上，這是接觸與支承位置改變，不是牆體本身失去重量。",
+    "explanation": "兩條支軌的荷載讀數在新狀態相加仍為一點二千牛頓，符合牆片重量未變的準靜態平衡。舊線減少的量已由新線補上，這是接觸與支承位置改變，不是牆體本身失去重量。",
+    "optionExplanations": [
+      "正確：各階段保持總力並容許支路間轉移",
+      "總承托力並沒減少",
+      "新支軌已測到零點八千牛頓",
+      "至少在題定交接狀態可以共同分擔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "dormakaba 原廠：水平滑動隔牆、滑車與收納支軌技術資料",
+        "url": "https://my.dormakaba.com/medias/TB-054440-HSW-low-GB-2101.pdf?context=bWFzdGVyfHJvb3R8Mjg3ODc4NDd8YXBwbGljYXRpb24vcGRmfGg1ZC9oOGIvODk2MjU4NjkzNTMyNi5wZGZ8ZTkxZjY4YjY5Y2IxZGUyZTdmZDE4ODQ0YzQ2MWE4MmFiYWRkZjdmMjE4ZjU1MTRkNTNjMzQyMjA0N2I0MTMwMg#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2369",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2369,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "軌道某支架的受力中心離上方次梁剪心的水平距離 0.12 m，支架此時向下作用 5 kN。忽略其他因素，這個偏心給次梁的扭矩分量是多少？",
+    "options": [
+      "41.7 kN·m",
+      "0 kN·m",
+      "0.60 kN·m",
+      "5.12 kN·m"
+    ],
+    "answer": 2,
+    "solution": "相對次梁扭轉軸，支架的向下力和水平偏心距形成力矩。把五千牛頓乘零點一二公尺即可得到零點六千牛頓公尺；即使重量方向鉛直，側向偏離剪心仍可產生扭轉需求。",
+    "explanation": "相對次梁扭轉軸，支架的向下力和水平偏心距形成力矩。把五千牛頓乘零點一二公尺即可得到零點六千牛頓公尺；即使重量方向鉛直，側向偏離剪心仍可產生扭轉需求。",
+    "optionExplanations": [
+      "誤以力除距離而非乘力臂",
+      "題中力線不通過剪心",
+      "正確：使用力的大小乘垂直於力線的偏心距",
+      "力與距離量綱不同，不能相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modernfold 原廠：活動隔牆系統及軌道型式",
+        "url": "https://www.modernfold.com/en-US/products/operable-partitions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2370",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2370,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "原假想隔牆採用上吊承重、下接觸只做密封。現場照片顯示關閉時密封條貼地。若無其他詳圖或量測，能否把軌道向下荷載因而減半？",
+    "options": [
+      "可以，金屬與地板接觸一定各分一半",
+      "可以，任何貼地元件自動代替一個滑車",
+      "不能，因所有下導零件必永遠完全不受任何方向的力",
+      "不能，貼地只證明密封接觸，尚無底部受重的力路證據"
+    ],
+    "answer": 3,
+    "solution": "密封的接觸可有為了貼合所需的作用力，但這並未證明設計上把牆片自重交由樓地板承托，更不能任意減半。需由承重與定位零件的功能、實際調整位置或受力資料確認。",
+    "explanation": "密封的接觸可有為了貼合所需的作用力，但這並未證明設計上把牆片自重交由樓地板承托，更不能任意減半。需由承重與定位零件的功能、實際調整位置或受力資料確認。",
+    "optionExplanations": [
+      "分攤要由設計和變形關係決定",
+      "密封件與承重輪的機能不同",
+      "定位或密封可有其他方向與用途的反力",
+      "正確：區分密封接觸與承重配置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E557：活動隔牆與相鄰建築構造的協調（用於構造背景，題內數值皆假設）",
+        "url": "https://store.astm.org/e0557-12r26.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2371",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2371,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "閉合活動隔牆的上軌兩端分別下沉 2 mm、6 mm，兩端間距 4 m。以兩端弦線近似，只比較位置偏差的共同量與差異量，哪個敘述正確？",
+    "options": [
+      "平均下降 4 mm，兩端高差為 4 mm",
+      "平均下降 8 mm，兩端高差為 0 mm",
+      "平均下降 2 mm，兩端高差為 8 mm",
+      "平均下降 6 mm，兩端高差為 2 mm"
+    ],
+    "answer": 0,
+    "solution": "兩端共同影響整體高度的平均值是二與六的平均，為四毫米；傾斜的幾何線索則是兩端差四毫米。平均下降可影響整體淨高，端部差值關係到軌道斜度，兩者不能以同一個變形名目混用。",
+    "explanation": "兩端共同影響整體高度的平均值是二與六的平均，為四毫米；傾斜的幾何線索則是兩端差四毫米。平均下降可影響整體淨高，端部差值關係到軌道斜度，兩者不能以同一個變形名目混用。",
+    "optionExplanations": [
+      "正確：平均反映共同位移，差反映兩端相對位移",
+      "加總不是平均，兩端也並非同高",
+      "最小值不是平均，把加總當成高差",
+      "最大值不是平均，最小值也不是高差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E557：活動隔牆與相鄰建築構造的協調（用於構造背景，題內數值皆假設）",
+        "url": "https://store.astm.org/e0557-12r26.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2372",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2372,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "教學模型在固定樑下加設一條直軌，軌上掛片有兩個相距 600 mm 的車輪。重載位置下兩輪接觸處比原先分別下降 1 mm、4 mm。對剛性小車而言，僅從兩點幾何求小角度旋轉幅約何值？",
+    "options": [
+      "0.003 rad",
+      "0.0083 rad",
+      "0.50 rad",
+      "0.005 rad"
+    ],
+    "answer": 3,
+    "solution": "配合兩點高度的小角度近似由相對高差除以輪距得到。最初相對差沒有改變的假定下，荷載造成三毫米的差變，除六百毫米便是零點零零五弧度；共同下沉本身不會改變兩輪連線的方向。",
+    "explanation": "配合兩點高度的小角度近似由相對高差除以輪距得到。最初相對差沒有改變的假定下，荷載造成三毫米的差變，除六百毫米便是零點零零五弧度；共同下沉本身不會改變兩輪連線的方向。",
+    "optionExplanations": [
+      "將毫米數直接當作換算比例",
+      "把共同位移相加誤當高差",
+      "小數換算多出一百倍",
+      "正確：由高差除同尺寸單位的輪距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E557：活動隔牆與相鄰建築構造的協調（用於構造背景，題內數值皆假設）",
+        "url": "https://store.astm.org/e0557-12r26.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2373",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2373,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "活動隔牆教具的滑車運行順暢，但燈具共用吊網。檢視圖面發現承重軌道也接在同一輕鋼架飾面上方，沒有畫獨立主梁連接。下列哪項說法最妥當？",
+    "options": [
+      "切斷吊桿也不會影響力路，因輪子還轉得動",
+      "需查實軌道自重和走行輪載是否有支路傳入主支承，不能用天花外觀或短時試滑替代",
+      "動過一次沒掉落，就可把燈具架當成永久承重構造",
+      "輕鋼架外觀剛正，故已證明所有走行荷載安全"
+    ],
+    "answer": 1,
+    "solution": "活動牆的輪載會依走行與收納位置變動。裝飾吊架即使短暫可承重，也不表示它已設計成可承受輪載、集中堆疊或反覆操作的主力路。因此須先核對吊架的真正支承終點與連接。",
+    "explanation": "活動牆的輪載會依走行與收納位置變動。裝飾吊架即使短暫可承重，也不表示它已設計成可承受輪載、集中堆疊或反覆操作的主力路。因此須先核對吊架的真正支承終點與連接。",
+    "optionExplanations": [
+      "滑車狀態不維繫吊桿的力路",
+      "正確：圖面欠缺關鍵的承重路徑，不可由短時間的操作反推設計可靠性",
+      "短時操作不等於永久、堆疊與反覆作用都已核可",
+      "外觀無法證明內部連接及主結構"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modernfold 原廠：活動隔牆系統及軌道型式",
+        "url": "https://www.modernfold.com/en-US/products/operable-partitions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2374",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2374,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "教學自立式上軌桁架以兩側立柱支撐，未連結上方樓板；裝設後有人將上軌整個重量登記成上方樓板吊載。圖面恰當的修正是什麼？",
+    "options": [
+      "所有負載都列到吊頂內燈具卡扣",
+      "有立柱即不需要計算下方樓板所承的反力",
+      "把桁架支點反力沿兩側立柱追到各柱腳的承重處",
+      "仍把它列為上方樓板吊載，因物件在地面上方"
+    ],
+    "answer": 2,
+    "solution": "上軌在半空並不總由上方樓板懸吊。此題已交代它由獨立桁架和立柱承托，軌道及牆片的重量先成為兩端反力，再沿柱腳進入承重樓板或下部構造；跨距內上方樓板不應憑空被分配吊重。",
+    "explanation": "上軌在半空並不總由上方樓板懸吊。此題已交代它由獨立桁架和立柱承托，軌道及牆片的重量先成為兩端反力，再沿柱腳進入承重樓板或下部構造；跨距內上方樓板不應憑空被分配吊重。",
+    "optionExplanations": [
+      "燈具卡扣非裝置的主要支路",
+      "獨立立柱仍須將荷載向下傳",
+      "正確：追到真正接受支點反力的位置",
+      "以高低位置誤判有無結構連接"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modernfold 原廠：自立上軌桁架與落地支承",
+        "url": "https://www.modernfold.com/en-US/products/options-and-accessories/truss-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2375",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2375,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "示意獨立桁架兩柱中心線相距 3 m，系統靜重在一個受載狀態給兩柱反力 5 與 7 kN。又有一股 3 kN 的水平力經軌傳入底盤，作用高 2 m。若只求水平力所引起的追加豎向反力偶，各柱反力追加量的幅度為何？",
+    "options": [
+      "6 kN，兩柱皆增",
+      "3 kN，兩柱皆減",
+      "1 kN，一增一減",
+      "2 kN，一增一減"
+    ],
+    "answer": 3,
+    "solution": "水平力在底部產生六千牛頓公尺的傾轉力矩。題中追加豎向反力是一增一減的力偶，間距三公尺，所以每柱增減幅度為六除以三。這一小段的水平力還需要水平反力平衡，不能用豎向偶矩替代。",
+    "explanation": "水平力在底部產生六千牛頓公尺的傾轉力矩。題中追加豎向反力是一增一減的力偶，間距三公尺，所以每柱增減幅度為六除以三。這一小段的水平力還需要水平反力平衡，不能用豎向偶矩替代。",
+    "optionExplanations": [
+      "六是力矩量值，且不能兩端同增",
+      "水平方向力不是兩柱間的同向豎載",
+      "錯把力臂取為兩支點間距的兩倍",
+      "正確：以水平力矩除兩柱力偶間距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modernfold 原廠：自立上軌桁架與落地支承",
+        "url": "https://www.modernfold.com/en-US/products/options-and-accessories/truss-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2376",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2376,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "分隔牆片進入收納袋形區，軌道切換頭本來兩側均由同類吊架托住。安裝檢測發現一側接頭能自由橫移，另一側固定，兩側皆能傳豎載。哪個推論適當？",
+    "options": [
+      "任何軌道吊架功能都只能是橫向限位",
+      "豎向承重和水平拘束需分開描述，不能直接兩側平分橫力",
+      "兩吊架皆能承重，所以兩側各分一半橫力",
+      "有側向自由度就代表這個吊架不承任何豎力"
+    ],
+    "answer": 1,
+    "solution": "一個接頭可能在豎直方向有足夠承載力，但在另一方向允許平移。這種方向性會改變軌道的反力分配：能承受豎向力不保證會承受同值的沿軌或橫軌作用，須分別核對各個自由度。",
+    "explanation": "一個接頭可能在豎直方向有足夠承載力，但在另一方向允許平移。這種方向性會改變軌道的反力分配：能承受豎向力不保證會承受同值的沿軌或橫軌作用，須分別核對各個自由度。",
+    "optionExplanations": [
+      "題設已有明確豎載路徑",
+      "正確：把兩方向的約束相容條件分開",
+      "豎向承力不能推出橫向分擔比例",
+      "允許側移未必解除豎向支承"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modernfold 原廠：活動隔牆系統及軌道型式",
+        "url": "https://www.modernfold.com/en-US/products/operable-partitions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2377",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2377,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "兩組教學隔牆的軌道材質與截面相同，但甲為較長的無中間吊架跨度，乙新增中間托點。比較同一小車貼近中點時的變形，要優先更新哪項？",
+    "options": [
+      "輪子一樣便可把變形固定為相同",
+      "新的支點僅改飾面，對支承邊界沒有意義",
+      "邊界支點配置與該輪載到支點的相對位置",
+      "加掛托點只會改變軌材彈性模數"
+    ],
+    "answer": 2,
+    "solution": "軌道的材料剛度雖相同，輪載周圍的有效跨度與反力路徑已重新改變，原先使用的簡支或其他邊界模型不能直接照搬。比較局部變形須先更新托點接觸及輪載位置，再採一致的材性資料。",
+    "explanation": "軌道的材料剛度雖相同，輪載周圍的有效跨度與反力路徑已重新改變，原先使用的簡支或其他邊界模型不能直接照搬。比較局部變形須先更新托點接觸及輪載位置，再採一致的材性資料。",
+    "optionExplanations": [
+      "相同小車不保證相同的邊界與柔度",
+      "確實承重的新支點屬結構邊界",
+      "正確：抓住支承配置相較材料性質的變更",
+      "同材質不因增加支點改變彈性模數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modernfold 原廠：活動隔牆系統及軌道型式",
+        "url": "https://www.modernfold.com/en-US/products/operable-partitions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2378",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2378,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "牆片停止時，橫移功能的阻擋件防止小車越過末端。若只檢核牆片完全靜止時的鉛直重量，下列哪種資料仍沒涵蓋？",
+    "options": [
+      "末端短暫接觸作用及沿軌的反力路徑",
+      "靜止時牆片仍有重力",
+      "軌道可能有自重",
+      "承重吊架在靜止時承擔部分重量"
+    ],
+    "answer": 0,
+    "solution": "末端停止時的作用沿走行方向並可能在短時間內改變，和牆片靜止時的鉛直重力不同。若要討論這類反應，除了靜重，還需要接觸條件、移動狀態和反力送入支承的方法。",
+    "explanation": "末端停止時的作用沿走行方向並可能在短時間內改變，和牆片靜止時的鉛直重力不同。若要討論這類反應，除了靜重，還需要接觸條件、移動狀態和反力送入支承的方法。",
+    "optionExplanations": [
+      "正確：指出方向與時間性不同而未涵蓋的作用",
+      "這正是重量檢核已考慮的內容",
+      "軌道自重仍屬基本鉛直負荷",
+      "屬於題設靜止支承力通道"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "dormakaba 原廠：水平滑動隔牆、滑車與收納支軌技術資料",
+        "url": "https://my.dormakaba.com/medias/TB-054440-HSW-low-GB-2101.pdf?context=bWFzdGVyfHJvb3R8Mjg3ODc4NDd8YXBwbGljYXRpb24vcGRmfGg1ZC9oOGIvODk2MjU4NjkzNTMyNi5wZGZ8ZTkxZjY4YjY5Y2IxZGUyZTdmZDE4ODQ0YzQ2MWE4MmFiYWRkZjdmMjE4ZjU1MTRkNTNjMzQyMjA0N2I0MTMwMg#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2379",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2379,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "實驗小車在分岔前後都以近似均速 0.5 m/s 移動，路徑半徑從 0.50 m 變成 0.25 m。若只就圓弧的平面向心加速度判讀，後者是前者幾倍？",
+    "options": [
+      "同值",
+      "2 倍",
+      "4 倍",
+      "1/2 倍"
+    ],
+    "answer": 1,
+    "solution": "平面曲線上的向心加速度是速度平方除以曲線半徑。兩處速度一樣，只有半徑減為一半，向心加速度便成為兩倍。這只計幾何運動需求，不等同於實際有摩擦、間隙或衝擊時的全部軌道側力。",
+    "explanation": "平面曲線上的向心加速度是速度平方除以曲線半徑。兩處速度一樣，只有半徑減為一半，向心加速度便成為兩倍。這只計幾何運動需求，不等同於實際有摩擦、間隙或衝擊時的全部軌道側力。",
+    "optionExplanations": [
+      "同速不代表轉向需求一樣",
+      "正確：同速下向心加速度與半徑成反比",
+      "半徑不在平方項中",
+      "把半徑比誤當同向變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "dormakaba 原廠：水平滑動隔牆、滑車與收納支軌技術資料",
+        "url": "https://my.dormakaba.com/medias/TB-054440-HSW-low-GB-2101.pdf?context=bWFzdGVyfHJvb3R8Mjg3ODc4NDd8YXBwbGljYXRpb24vcGRmfGg1ZC9oOGIvODk2MjU4NjkzNTMyNi5wZGZ8ZTkxZjY4YjY5Y2IxZGUyZTdmZDE4ODQ0YzQ2MWE4MmFiYWRkZjdmMjE4ZjU1MTRkNTNjMzQyMjA0N2I0MTMwMg#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2380",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2380,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "隔牆片經過平軌接縫時，兩個等間距的輪子依次在各自完全相同的接縫幾何位置引起尖峰。同步紀錄的兩個峰相隔 0.60 s，走行速度穩定為 0.30 m/s。這個峰序列若確由前後輪依次過同一位置造成，輪距約為何？",
+    "options": [
+      "2.0 m",
+      "0.90 m",
+      "0.18 m",
+      "0.50 m"
+    ],
+    "answer": 2,
+    "solution": "兩峰間隔代表前輪和後輪通過同一個固定點的時間差。在速度固定時，一個輪子在該時間內行經的距離就是輪距，零點三乘零點六得零點一八公尺；這是對峰源假設的交叉檢查，不能只憑峰值證明接縫強度。",
+    "explanation": "兩峰間隔代表前輪和後輪通過同一個固定點的時間差。在速度固定時，一個輪子在該時間內行經的距離就是輪距，零點三乘零點六得零點一八公尺；這是對峰源假設的交叉檢查，不能只憑峰值證明接縫強度。",
+    "optionExplanations": [
+      "把較長時間除以速度",
+      "錯誤合併不同量綱的兩個讀值",
+      "正確：同地點事件的時間差乘速度",
+      "把速度除以時間差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "dormakaba 原廠：水平滑動隔牆、滑車與收納支軌技術資料",
+        "url": "https://my.dormakaba.com/medias/TB-054440-HSW-low-GB-2101.pdf?context=bWFzdGVyfHJvb3R8Mjg3ODc4NDd8YXBwbGljYXRpb24vcGRmfGg1ZC9oOGIvODk2MjU4NjkzNTMyNi5wZGZ8ZTkxZjY4YjY5Y2IxZGUyZTdmZDE4ODQ0YzQ2MWE4MmFiYWRkZjdmMjE4ZjU1MTRkNTNjMzQyMjA0N2I0MTMwMg#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2381",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2381,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "一個理想上軌與兩片可移動牆。考慮同一軌段的兩個重量狀態：甲中一片僅在相鄰獨立軌段，另一片完整進入本段；乙中兩片的四個滑車全部位於本段。求本段吊件傳力時要保留哪個假設？",
+    "options": [
+      "兩片都在同一室內，兩狀態本段承重一定一樣",
+      "有一片跨隔空間就把牆重列成水平力",
+      "全部重量已有總重，位置可忽略且任一吊件都同一力",
+      "各狀態按實際已進入本段的滑車作用求，不把相鄰段的重量自動加進來"
+    ],
+    "answer": 3,
+    "solution": "本段軌道的自由體只應接受當時接觸在該段上的車輪力；相鄰獨立軌段另有自己的支承。牆片數沒有改變，但位置會改變該段總重和彎剪位置，因此在走行和停放狀態須分別列載重。",
+    "explanation": "本段軌道的自由體只應接受當時接觸在該段上的車輪力；相鄰獨立軌段另有自己的支承。牆片數沒有改變，但位置會改變該段總重和彎剪位置，因此在走行和停放狀態須分別列載重。",
+    "optionExplanations": [
+      "相同房間不表示同一承重軌段",
+      "牆重仍沿鉛直方向",
+      "位置會改變各吊點的力和力矩",
+      "正確：按實際接觸與軌段受力範圍列重量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modernfold 原廠：活動隔牆系統及軌道型式",
+        "url": "https://www.modernfold.com/en-US/products/operable-partitions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2382",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2382,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "模型隔牆上方主梁加設軌道後接受兩種可比量測：同一輪載通過前後，有一個上方梁的測點位移變化 6 mm，軌道同一平面位置測點的位移變化 9 mm，兩者以共同固定基準向下為正。此點軌道相對主梁下沉多少？",
+    "options": [
+      "3 mm",
+      "9 mm",
+      "6 mm",
+      "15 mm"
+    ],
+    "answer": 0,
+    "solution": "兩個讀數均以同一固定基準量得，其中軌道總下沉包含上方梁的下沉以及兩者的相對變位。因此用九毫米減六毫米，得到軌道相對主梁下沉三毫米，適用於題設那個相同座標的測點。",
+    "explanation": "兩個讀數均以同一固定基準量得，其中軌道總下沉包含上方梁的下沉以及兩者的相對變位。因此用九毫米減六毫米，得到軌道相對主梁下沉三毫米，適用於題設那個相同座標的測點。",
+    "optionExplanations": [
+      "正確：扣除共同基準下的主梁位移",
+      "未扣掉主梁共同變位",
+      "這是主梁本身的位置變化",
+      "把上下傳遞的共同變位重複加總"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E557：活動隔牆與相鄰建築構造的協調（用於構造背景，題內數值皆假設）",
+        "url": "https://store.astm.org/e0557-12r26.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2383",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2383,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "活動隔牆收納口較開口一側多出斜向一小段軌道，鋪設時由外觀板包住。只想驗證那段滑車之鉛直支承，哪個圖資能最直接證明其掛點？",
+    "options": [
+      "隔牆平面上只畫一道展開線且無收納軌道",
+      "展館各會議空間的聲學混響數字",
+      "帶軌道線、吊點及上方支承構件編號的剖面或支承詳圖",
+      "飾板色卡或表面亮度表"
+    ],
+    "answer": 2,
+    "solution": "實際掛點需要核對軌道和吊桿的相對位置，以及吊桿末端接到哪個承重構件。收納線包在外觀層之內時，靠一般平面和色樣不能辨認隱藏支承，宜用有構件定位資訊的剖面、詳圖或相應紀錄。",
+    "explanation": "實際掛點需要核對軌道和吊桿的相對位置，以及吊桿末端接到哪個承重構件。收納線包在外觀層之內時，靠一般平面和色樣不能辨認隱藏支承，宜用有構件定位資訊的剖面、詳圖或相應紀錄。",
+    "optionExplanations": [
+      "遺漏了本題的收納段及隱藏吊點",
+      "聲學數值不提供結構支承位置",
+      "正確：同時連結軌線與主承重構件",
+      "裝飾資料不在傳力圖上"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modernfold 原廠：活動隔牆系統及軌道型式",
+        "url": "https://www.modernfold.com/en-US/products/operable-partitions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2384",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2384,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "模型的兩個同型牆片先以每片自己的雙滑車掛在兩個分離軌道上，另有一根僅在牆片接近時閉合的水平定位連桿。若連桿閉合只限制水平相對位置、不承鉛直力，應如何調整鉛直輪載模型？",
+    "options": [
+      "只要連成一排，兩片重量就改全部由較硬軌承受",
+      "鉛直輪載都變成零，因牆片互相頂住",
+      "任何水平方向的相容都等於鉛直方向也完全相容",
+      "不用把兩片改成共同的鉛直重力體，各自鉛直輪載仍循各自力路"
+    ],
+    "answer": 3,
+    "solution": "模型應按照每個連接在各方向可提供的約束建力路。定位連桿只傳水平作用，不提供共同的鉛直變形相容，所以不能因兩片水平方向被連在一起，就把各自的重量重分配到另一套滑車上。",
+    "explanation": "模型應按照每個連接在各方向可提供的約束建力路。定位連桿只傳水平作用，不提供共同的鉛直變形相容，所以不能因兩片水平方向被連在一起，就把各自的重量重分配到另一套滑車上。",
+    "optionExplanations": [
+      "沒有提供這項鉛直重分配的連接",
+      "水平方向接觸不抵銷重力",
+      "兩個方向是不同運動自由度",
+      "正確：保留連桿只傳水平的條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "dormakaba 原廠：水平滑動隔牆、滑車與收納支軌技術資料",
+        "url": "https://my.dormakaba.com/medias/TB-054440-HSW-low-GB-2101.pdf?context=bWFzdGVyfHJvb3R8Mjg3ODc4NDd8YXBwbGljYXRpb24vcGRmfGg1ZC9oOGIvODk2MjU4NjkzNTMyNi5wZGZ8ZTkxZjY4YjY5Y2IxZGUyZTdmZDE4ODQ0YzQ2MWE4MmFiYWRkZjdmMjE4ZjU1MTRkNTNjMzQyMjA0N2I0MTMwMg#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2385",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2385,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "假想某軌道有一個確定為壓接才承重的備用承托，與軌道底面初始離開 1.5 mm。觀察牆片尚未進入收納時最下沉 1.0 mm；全部堆入後若先以無備托模型計算，下沉 2.0 mm。總結應如何寫？",
+    "options": [
+      "前一狀態備托並未接觸；後者應重算接觸後的相容和反力，不能沿用無備托位移",
+      "備托見於詳圖所以兩狀態皆永久參與",
+      "後者可直接增加 2.0 mm 的額外沉陷不必重算",
+      "前者既未貼合，後者永遠也不會貼合"
+    ],
+    "answer": 0,
+    "solution": "第一次位移尚未填滿一點五毫米，因此不啟動備托反力。後者無備托預測已超過接觸間隙，這代表原邊界假設不再自洽，需改成允許接觸並驗算新平衡，不可直接認為兩毫米就是實際沉降。",
+    "explanation": "第一次位移尚未填滿一點五毫米，因此不啟動備托反力。後者無備托預測已超過接觸間隙，這代表原邊界假設不再自洽，需改成允許接觸並驗算新平衡，不可直接認為兩毫米就是實際沉降。",
+    "optionExplanations": [
+      "正確：按載重階段辨別是否觸發接觸模型",
+      "支點存在與已接觸要分開",
+      "接觸會改變剛度及反力不能直接疊移",
+      "增加到足夠位移就可能由開啟變閉合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modernfold 原廠：活動隔牆系統及軌道型式",
+        "url": "https://www.modernfold.com/en-US/products/operable-partitions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2386",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2386,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "上懸活動隔牆傳力",
+    "question": "一個示意側支軌有兩種鉛直荷載：直接裝在固定梁上的軌體自重；會隨牆片移動、可由前後滑車傳到不同吊點的重量。試圖用同一條只隨隔牆移動的點載去同時代表兩者，有何問題？",
+    "options": [
+      "點載位置任意改動都不影響任何局部反力",
+      "會把本來固定的軌體自重錯當成跟著牆片換位置的作用",
+      "固定軌體沒有重量，因此可以省略",
+      "牆片移動表示每一個滑車都不再接觸軌道"
+    ],
+    "answer": 1,
+    "solution": "軌體自重固定在構造上，按其幾何與吊架位置進入支承；牆片重力會隨滑車位置轉移。兩種作用即使方向相同，建模時也應分開，否則移動荷載可能把固定構造的重力一同帶往錯誤的位置。",
+    "explanation": "軌體自重固定在構造上，按其幾何與吊架位置進入支承；牆片重力會隨滑車位置轉移。兩種作用即使方向相同，建模時也應分開，否則移動荷載可能把固定構造的重力一同帶往錯誤的位置。",
+    "optionExplanations": [
+      "改變施力位置會影響反力與內力",
+      "正確：區分固定荷載項與走行輪載的空間位置",
+      "固定不表示沒有自重",
+      "滾動正建立軌輪接觸力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modernfold 原廠：活動隔牆系統及軌道型式",
+        "url": "https://www.modernfold.com/en-US/products/operable-partitions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
