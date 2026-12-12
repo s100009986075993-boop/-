@@ -11195,5 +11195,3785 @@ if (typeof originalBank !== "undefined" && originalBank.length === 10041) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2872",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2872,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材背切錨件與加工查驗",
+    "question": "石板背面加工完成，從孔口看與普通圓盲孔相似。查閱背栓系統詳圖時，哪個條件是辨識背切式機械扣固的重點？",
+    "options": [
+      "孔內靠底段有與錨套配合的擴切幾何",
+      "孔口正面露出緊固件恢復裝飾",
+      "每個孔必須有膠液補足抓握",
+      "把直筒孔填滿砂漿即可得到同樣扣固"
+    ],
+    "answer": 0,
+    "solution": "此類背栓在面板背面加工盲孔，並以孔內擴切形狀和錨件形成機械咬合。正面保持隱藏，不靠填膠把任意直孔改成等效構造；查驗的核心是整個孔剖面與選定背栓是否配套。",
+    "explanation": "此類背栓在面板背面加工盲孔，並以孔內擴切形狀和錨件形成機械咬合。正面保持隱藏，不靠填膠把任意直孔改成等效構造；查驗的核心是整個孔剖面與選定背栓是否配套。",
+    "optionExplanations": [
+      "正確：擴切處與錨件形狀形成孔內咬合",
+      "系統採背面固定，不需正面露件",
+      "此種主要機理不是靠填膠抓握",
+      "填漿不能造出核定的機械倒扣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KEIL｜背切固定原理、盲孔與嵌固條件",
+        "url": "https://www.keil.pro/en/knowledge/how-undercut-anchors-work/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2873",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2873,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材背切錨件與加工查驗",
+    "question": "FZP II 加工廠使用 DPL 13 通過圓柱段檢驗，提出可把這一筆當作擴切部位也合格的證明。何者正確？",
+    "options": [
+      "圓柱段通過就確認所有孔內輪廓",
+      "DPL 13 針對圓柱段，擴切仍照規定另檢",
+      "擴切越大越可自動允收",
+      "應改只量石板正面高程"
+    ],
+    "answer": 1,
+    "solution": "DPL 13 是廠商用於檢查孔圓柱段直徑的量規。這筆結果只證明其所測尺寸，不能代表下方擴切幾何也達核定條件。進料及加工驗收應按核定測項逐欄區分，不把不同部位合成一個通過章。",
+    "explanation": "DPL 13 是廠商用於檢查孔圓柱段直徑的量規。這筆結果只證明其所測尺寸，不能代表下方擴切幾何也達核定條件。進料及加工驗收應按核定測項逐欄區分，不把不同部位合成一個通過章。",
+    "optionExplanations": [
+      "一種孔徑讀值不代表全部孔內輪廓",
+      "正確：各量規應用於它設計的檢測部位",
+      "擴切尺寸受配套範圍限制",
+      "面板高程不能辨別加工孔截面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fischer｜DPL 13 圓柱孔徑量規",
+        "url": "https://www.fischer-international.com/en/products/facade-systems/machine-technology-drilling/testing-and-measuring-equipment/802338-dpl-13-diameter-gauge"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2874",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2874,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材背切錨件與加工查驗",
+    "question": "天然石板背孔抽查發現量規的嵌固深度標示用於前一批較淺型號，新批次換了背栓。加工紀錄應怎麼辦？",
+    "options": [
+      "保留舊量規，並把報表深度改寫成新值",
+      "不用檢查，因工件厚度未變",
+      "換用與新背栓嵌固深度對應的量規，重查該批抽樣孔",
+      "只換新量規標籤，保留原舊量規本體"
+    ],
+    "answer": 2,
+    "solution": "廠商的專用深度控制規與背栓的嵌固規格相配，可在加工中檢查相關孔形。不同深度的規具不可只換記號或沿用舊料，已檢數據也應確認是否由對應的工具取得，必要時重做抽查。",
+    "explanation": "廠商的專用深度控制規與背栓的嵌固規格相配，可在加工中檢查相關孔形。不同深度的規具不可只換記號或沿用舊料，已檢數據也應確認是否由對應的工具取得，必要時重做抽查。",
+    "optionExplanations": [
+      "改表格不能把錯規具量值變為有效",
+      "料厚不等於背栓嵌固規格未變",
+      "正確：重新建立新型號與實際孔測值的對應",
+      "換標籤不會改變量規實體尺度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KEIL｜深度控制規與工場孔形查核",
+        "url": "https://www.keil.pro/en/products/product-list/assembly-aids/depth-control-guide/depth-control-guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2875",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2875,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材背切錨件與加工查驗",
+    "question": "固定夾持厚度型 KEIL AA 裝配前做樣件，螺件按原廠搭配裝妥後沒有與錨套尖端齊平。哪個處置最妥？",
+    "options": [
+      "只磨掉露出的螺尖以相齊",
+      "安裝後不必再看被遮住的末端",
+      "調整表面飾板厚度把差額藏起來",
+      "暫停量產，核對螺件、錨套與支架厚度是否為配套組合"
+    ],
+    "answer": 3,
+    "solution": "原廠將樣組螺件與錨套尖端的齊平狀態用於確認配套。若此檢查不符，應回到支架夾持厚度、錨套及對應螺件重查，而不是修整螺件掩蓋差異，這樣才保留原有的組裝定位條件。",
+    "explanation": "原廠將樣組螺件與錨套尖端的齊平狀態用於確認配套。若此檢查不符，應回到支架夾持厚度、錨套及對應螺件重查，而不是修整螺件掩蓋差異，這樣才保留原有的組裝定位條件。",
+    "optionExplanations": [
+      "削短改變核定螺件，不能補證配套",
+      "遮蔽之後更難檢查該端",
+      "飾面不是指定的螺件與錨套檢查基準",
+      "正確：應先找出配套幾何不合原因再施工"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KEIL 原廠型錄｜AA 與 BH/CA 組裝型式",
+        "url": "https://keilanchor.com/wp-content/uploads/keil-anchor-concealed-anchoring-system-catalog-2020-system-information.pdf#page=12"
+      },
+      {
+        "title": "KEIL 原廠型錄｜螺件配套與端部檢查",
+        "url": "https://keilanchor.com/wp-content/uploads/keil-anchor-concealed-anchoring-system-catalog-2020-system-information.pdf#page=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2876",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2876,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材背切錨件與加工查驗",
+    "question": "發料把 KEIL 固定夾厚型 AA 與可變夾厚型 BH/CA 登為完全同一安裝件。何者應要求修正？",
+    "options": [
+      "分開核對固定厚度的配套螺件及可變厚度型的螺柱與校核項",
+      "只保留一個通用名稱及廠牌",
+      "認定兩套都可以改成同一支普通螺絲",
+      "只由外牆石材紋理分類背栓"
+    ],
+    "answer": 0,
+    "solution": "兩種原廠變型均採背切扣固，但固定夾持厚度一類使用匹配螺件，可變夾持厚度則使用不同的螺柱與裝配檢查。把它們並成一種實物會丟失支架厚度與連接件配對必要資料。",
+    "explanation": "兩種原廠變型均採背切扣固，但固定夾持厚度一類使用匹配螺件，可變夾持厚度則使用不同的螺柱與裝配檢查。把它們並成一種實物會丟失支架厚度與連接件配對必要資料。",
+    "optionExplanations": [
+      "正確：保留兩變型有不同配件與檢查的事實",
+      "通用名稱不足以辨識該領用哪一套",
+      "普通螺絲未核定可置換原廠配套",
+      "面板紋理不能說明螺件和支架搭配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KEIL 原廠型錄｜AA 與 BH/CA 組裝型式",
+        "url": "https://keilanchor.com/wp-content/uploads/keil-anchor-concealed-anchoring-system-catalog-2020-system-information.pdf#page=12"
+      },
+      {
+        "title": "KEIL 原廠型錄｜螺件配套與端部檢查",
+        "url": "https://keilanchor.com/wp-content/uploads/keil-anchor-concealed-anchoring-system-catalog-2020-system-information.pdf#page=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2877",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2877,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材背切錨件與加工查驗",
+    "question": "天然石厚度有製程允差，設計採 fischer 可離開背面安裝的指定背栓變型來配合正面平整。工班改送齊平型。怎麼審查？",
+    "options": [
+      "兩者都屬隱藏式，因此可視同",
+      "按圖核對距背面安裝與調整鏈，不直接以齊平型代替",
+      "先用外牆塗料填入板差便不用查",
+      "將整個懸掛系統切靠近背面就好"
+    ],
+    "answer": 1,
+    "solution": "原廠將特定離背安裝配置用於調節天然石厚度差，不表示齊平變型也有同樣的調整能力。審查時要從石背、掛件到板外露面的實際相對位置確認核定功能，而不是只比從正面看得到或看不到緊件。",
+    "explanation": "原廠將特定離背安裝配置用於調節天然石厚度差，不表示齊平變型也有同樣的調整能力。審查時要從石背、掛件到板外露面的實際相對位置確認核定功能，而不是只比從正面看得到或看不到緊件。",
+    "optionExplanations": [
+      "隱藏特性相同不代表調節方法相同",
+      "正確：對照核定支架剖面與調整路徑",
+      "塗料不能成為石板局部掛點調整構造",
+      "縮短懸掛系統是未核准的改造"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fischer｜背切錨系統與石板厚度公差調整",
+        "url": "https://www.fischer-international.com/en/project-business/facade-systems/concealed-fixing---undercut"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2878",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2878,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材背切錨件與加工查驗",
+    "question": "原核定背孔鑽成盲孔。假設題設背切孔最深處離石背 19 毫米，該加工點實測板厚 29 毫米，正面方向保留完整材料的理論厚度為多少？",
+    "options": [
+      "48 毫米",
+      "19 毫米",
+      "10 毫米",
+      "29 毫米"
+    ],
+    "answer": 2,
+    "solution": "背孔不穿出板正面；沿板厚方向以實際板厚二十九減去最大鑽入深度十九，得到仍居兩者間的十毫米。這只是題目剖面的剩餘厚度，不能自行判定已符合原廠認可最小厚度、深度及石板適用性。",
+    "explanation": "背孔不穿出板正面；沿板厚方向以實際板厚二十九減去最大鑽入深度十九，得到仍居兩者間的十毫米。這只是題目剖面的剩餘厚度，不能自行判定已符合原廠認可最小厚度、深度及石板適用性。",
+    "optionExplanations": [
+      "把深度加入總厚會重複計量",
+      "這是由背面鑽入的那一段",
+      "正確：以實測板厚扣除最大孔深",
+      "此為孔未加工前的總板厚"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KEIL｜背切固定原理、盲孔與嵌固條件",
+        "url": "https://www.keil.pro/en/knowledge/how-undercut-anchors-work/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2879",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2879,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材背切錨件與加工查驗",
+    "question": "加工廠把某大型板縮裁用到立面轉角，同時保留背孔坐標，讓新裁邊位置靠近原孔。查驗優先補哪一項？",
+    "options": [
+      "原板組六面照片即可",
+      "按原核定板邊距離繼續生產，而不複測新邊",
+      "只比原背面網格刻線長度",
+      "重新核對新成品邊至每個背孔的距離與容許條件"
+    ],
+    "answer": 3,
+    "solution": "背孔在面板背面而與成品邊相互定位，重新裁片會改變孔到實際邊緣的距離，即使孔保持同一原料座標。查驗需用新板外形對照已核定的孔位及邊界條件，舊板照片或坐標不能代替現況。",
+    "explanation": "背孔在面板背面而與成品邊相互定位，重新裁片會改變孔到實際邊緣的距離，即使孔保持同一原料座標。查驗需用新板外形對照已核定的孔位及邊界條件，舊板照片或坐標不能代替現況。",
+    "optionExplanations": [
+      "原料影像無法證明新板實際邊距",
+      "板邊改了，邊距也可能改變",
+      "原畫線只能定位原參考系統",
+      "正確：用新板實際邊界重查背孔邊距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DIBt｜天然石材背切錨 ETA-11/0145（2024 年英文核定本 PDF）",
+        "url": "https://fiproductmedia.azureedge.net/media/Certification%20Documents/ETA%20European%20Technical%20Assessment/fischer/ZD_ETAB_11-0145_EN_V1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2880",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2880,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材背切錨件與加工查驗",
+    "question": "設計使用 ETA-11/0145 對應 FZP II 背栓與核定天然石品種。交易商改送另一產區石材，僅保證是同一色系。如何判定？",
+    "options": [
+      "核對新石材是否屬核准評估及工程確認的材種和條件",
+      "顏色一致即可沿用同一性能",
+      "背栓未變，石材條件不用核對",
+      "只增加背孔數量即可直接接受變更"
+    ],
+    "answer": 0,
+    "solution": "該評估與產品資料針對所列石材和後置機械連接條件，不能只由色系相同將性能移到未核定的石材。進行替代時要重新確認適用材質及批次性能證據，再依工程設計查其孔位和支承安排。",
+    "explanation": "該評估與產品資料針對所列石材和後置機械連接條件，不能只由色系相同將性能移到未核定的石材。進行替代時要重新確認適用材質及批次性能證據，再依工程設計查其孔位和支承安排。",
+    "optionExplanations": [
+      "正確：保留評估文件及本案核定的材料邊界",
+      "顏色不代表相同力學材料條件",
+      "石材是形成背切咬合的另一側",
+      "背孔數量不能消除材料適用問題"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DIBt｜天然石材背切錨 ETA-11/0145（2024 年英文核定本 PDF）",
+        "url": "https://fiproductmedia.azureedge.net/media/Certification%20Documents/ETA%20European%20Technical%20Assessment/fischer/ZD_ETAB_11-0145_EN_V1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2881",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2881,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材背切錨件與加工查驗",
+    "question": "為恢復石板對縫，工班要求切深或擴大原核定石背盲孔，表示掛件只要能卡入即可。怎麼做較恰當？",
+    "options": [
+      "依能否塞入判定，不必量孔",
+      "不更改背孔幾何，先查核定掛件調整路徑及變更許可",
+      "在孔內堵塞多餘空間視為修復",
+      "只改寫安裝紀錄中孔尺寸區間"
+    ],
+    "answer": 1,
+    "solution": "背孔剖面決定錨件機械扣合，不是立面修線的通用調整槽。對縫要從可調掛件、水平承軌或設計允差著手；若超出系統，應先由設計與原廠正式確認，不能現場任意改孔或用記錄掩蓋。",
+    "explanation": "背孔剖面決定錨件機械扣合，不是立面修線的通用調整槽。對縫要從可調掛件、水平承軌或設計允差著手；若超出系統，應先由設計與原廠正式確認，不能現場任意改孔或用記錄掩蓋。",
+    "optionExplanations": [
+      "能裝入不代表實際扣持與規格符合",
+      "正確：依獲准可以調整的介面校位",
+      "任意填補不是合格背孔幾何",
+      "文件不能補回已被切削的石材"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KEIL｜背切固定原理、盲孔與嵌固條件",
+        "url": "https://www.keil.pro/en/knowledge/how-undercut-anchors-work/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2882",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2882,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材背切錨件與加工查驗",
+    "question": "定型石材背栓工場打算用石板前面向上的整體外觀照，代替原廠要求的孔形抽驗記錄。何者最能支持正式查驗？",
+    "options": [
+      "只追蹤飾面拋光批次",
+      "把全部背孔數加總後比採購量",
+      "留存量規型號、查驗孔位與結果，能對應獨立面板或加工批",
+      "以正面無明顯孔痕認定背孔合格"
+    ],
+    "answer": 2,
+    "solution": "背切裝置在板後，完成外觀本來就會看不見固定孔。原廠要求按設置與檢驗資料核對並留下孔測紀錄，應把樣件的孔位置、用具和結果與可追查的石板對上，才能在有疑慮時定位。",
+    "explanation": "背切裝置在板後，完成外觀本來就會看不見固定孔。原廠要求按設置與檢驗資料核對並留下孔測紀錄，應把樣件的孔位置、用具和結果與可追查的石板對上，才能在有疑慮時定位。",
+    "optionExplanations": [
+      "拋光資料只反映表面加工",
+      "抽查結果需要比件數更細的測項",
+      "正確：保留了足以追查個別孔加工的證據",
+      "無正面孔痕不等於背孔品質好"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fischer｜背切孔測量與檢驗設備",
+        "url": "https://www.fischer-international.com/en/products/facade-systems/machine-technology-drilling/testing-and-measuring-equipment"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2883",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2883,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材背切錨件與加工查驗",
+    "question": "設計指定 FZP II R 某型號，原廠表列石板最小板厚 30 毫米、嵌固深度 15 毫米。加工站收進來的某片局部實測 28 毫米；孔尚未鑽，哪個做法符合查驗？",
+    "options": [
+      "只要還有未鑽穿的餘厚就准用",
+      "因實厚仍大於嵌固深度就准用",
+      "將兩個數值平均後與板厚比較",
+      "不能把嵌固深度當板厚下限；需先按指定型號的最小板厚核對處理"
+    ],
+    "answer": 3,
+    "solution": "產品表分列板厚與錨件嵌固深度，兩者不能互相代替。題設二十八毫米的實厚不符所列三十毫米門檻，不能因為鑽深十五毫米後仍有餘料就允收，應在加工前確認補料或獲准的替代型號。",
+    "explanation": "產品表分列板厚與錨件嵌固深度，兩者不能互相代替。題設二十八毫米的實厚不符所列三十毫米門檻，不能因為鑽深十五毫米後仍有餘料就允收，應在加工前確認補料或獲准的替代型號。",
+    "optionExplanations": [
+      "尚未鑽穿只代表有餘厚，不代表符合核定厚度",
+      "嵌固深度不是板厚允收線",
+      "平均沒有工程依據也改變不了兩個獨立要求",
+      "正確：按實際型號的最小板厚先做選材過濾"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fischer｜FZP II R 13x15 M8/28，最小板厚與設定資料",
+        "url": "https://www.fischer-international.com/en/products/facade-systems/undercut-anchors-fzp-ii/zykon-panel-anchors-fzp-ii-for-natural-stone-panels/zykon-panel-anchors-fzp-ii-r/512139-fzp-ii-13x15-m8-28-r"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2884",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2884,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材背切錨件與加工查驗",
+    "question": "KEIL 加工線在石材外觀恢復正常後擬繼續大量加工，但新班僅憑每片石背孔可照模板定位就免檢加工刀具。應如何做？",
+    "options": [
+      "只記錄操作班別，不用檢測",
+      "依深度控制規的查核安排監控孔形及鑽頭使用狀態",
+      "刀具磨耗會自然修正孔，所以不須抽查",
+      "只看成品反光是否一致就推知刀具正常"
+    ],
+    "answer": 1,
+    "solution": "孔位模板只能控制在石板哪裡加工，不能確認鑽頭磨耗後是否仍達核定孔形與深度。原廠控制規也用於加工期間監測孔尺寸及刀具使用狀況，應把定期檢測與換刀後核對納入查驗。",
+    "explanation": "孔位模板只能控制在石板哪裡加工，不能確認鑽頭磨耗後是否仍達核定孔形與深度。原廠控制規也用於加工期間監測孔尺寸及刀具使用狀況，應把定期檢測與換刀後核對納入查驗。",
+    "optionExplanations": [
+      "班別資料無法顯示實際孔尺寸",
+      "正確：檢查定位以外的孔內幾何與磨耗",
+      "磨耗可能使孔形偏離而非自行改善",
+      "反光未反映背孔幾何或鑽頭狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KEIL｜深度控制規與工場孔形查核",
+        "url": "https://www.keil.pro/en/products/product-list/assembly-aids/depth-control-guide/depth-control-guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2885",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2885,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材背切錨件與加工查驗",
+    "question": "指定使用 FZP II R 背栓；工班把圓筒與擴切孔檢查完，認為用一般扳手把掛架螺帽鎖住，就是製品要求的錨件設定。何者合理？",
+    "options": [
+      "螺帽擰緊不等於系統設置完成，應查核定專用設定方式及狀態",
+      "把扳手換長一寸可直接代用",
+      "加厚面板外的墊片即可代替設定",
+      "只需測螺絲伸出足不足，不必查背錨狀態"
+    ],
+    "answer": 0,
+    "solution": "原廠把設定背錨所需的專用工具作用和後續裝妥掛件分開描述。即使孔形已按規定驗過，也要確認錨件本體確已依核定方式形成扣合，不能把外部螺帽已鎖緊視為整套設定程序完成。",
+    "explanation": "原廠把設定背錨所需的專用工具作用和後續裝妥掛件分開描述。即使孔形已按規定驗過，也要確認錨件本體確已依核定方式形成扣合，不能把外部螺帽已鎖緊視為整套設定程序完成。",
+    "optionExplanations": [
+      "正確：分別驗證錨固段和外部掛件的施作",
+      "工具變長不會讓不同操作成為同一件事",
+      "外部墊片不能代替內部錨件設定",
+      "露出長度只反映檢查的一部分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fischer｜FZP II R 13x15 M8/28，最小板厚與設定資料",
+        "url": "https://www.fischer-international.com/en/products/facade-systems/undercut-anchors-fzp-ii/zykon-panel-anchors-fzp-ii-for-natural-stone-panels/zykon-panel-anchors-fzp-ii-r/512139-fzp-ii-13x15-m8-28-r"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2886",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2886,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材乾掛板與承軌托件",
+    "question": "原廠水平掛件落在承軌上，設計由上方外側兩個掛件的調整件校高。完工後發現右側石板角低，工班準備用下方掛件當作調高點。首先該查什麼？",
+    "options": [
+      "只查下方掛鉤表面磨損",
+      "把右側背孔擴切來抬高",
+      "核查圖上負責標高的上部兩調整點與承軌基準",
+      "在下方填不明墊片，收縫看不到即可"
+    ],
+    "answer": 2,
+    "solution": "水平懸掛系統將板標高與對縫的調整機能分配給上方外側掛件。發現右角偏低時，應先查實際掛位、承軌線形與題設的兩個調整點，不把其他只負責扣持的掛件視為任意增高支點。",
+    "explanation": "水平懸掛系統將板標高與對縫的調整機能分配給上方外側掛件。發現右角偏低時，應先查實際掛位、承軌線形與題設的兩個調整點，不把其他只負責扣持的掛件視為任意增高支點。",
+    "optionExplanations": [
+      "磨損檢查未找出標高調整的位置",
+      "改石板孔會改變既定扣固幾何",
+      "正確：從原設計能控制標高的位置排查",
+      "臨時墊片未必與扣持及受力構造相容"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fischer｜水平承軌掛件，標高調整、固定及滑動",
+        "url": "https://www.fischer-international.com/en/products/facade-systems/horizontal-clasps-for-suspension-systems/horizontal-clasps-for-suspension-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2887",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2887,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材乾掛板與承軌托件",
+    "question": "系統深化圖規定每片石板有固定點和可滑動點。安裝人員為求板不響，提議在所有可滑動點加固定夾。怎麼判定？",
+    "options": [
+      "加了夾子就表示品質一定提高",
+      "全部改為可滑動便無需任何檢查",
+      "只檢查夾子和外牆布色像不像",
+      "維持核定的固定與滑動配置，不能把應滑移的位置全部鎖住"
+    ],
+    "answer": 3,
+    "solution": "原廠將固定掛件與可滑移掛件分工，後者允許系統的熱變位。把每個滑點另加固定件會改變原來的位移條件。遇異音須判定實際原因並用獲准方案處理，而不是取消設計要求的滑移。",
+    "explanation": "原廠將固定掛件與可滑移掛件分工，後者允許系統的熱變位。把每個滑點另加固定件會改變原來的位移條件。遇異音須判定實際原因並用獲准方案處理，而不是取消設計要求的滑移。",
+    "optionExplanations": [
+      "多一道夾持可能限制核定變位",
+      "全滑也會失去規定的定位角色",
+      "顏色無法顯示是否保有變位",
+      "正確：維持構造有定位也有熱變位餘度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fischer｜水平承軌掛件，標高調整、固定及滑動",
+        "url": "https://www.fischer-international.com/en/products/facade-systems/horizontal-clasps-for-suspension-systems/horizontal-clasps-for-suspension-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2888",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2888,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材乾掛板與承軌托件",
+    "question": "某乾掛天然石板設計用邊緣銷拘束板件，另有獨立托件承重。領料人將兩類都寫成「石材支架」並拿銷件替掉托件。如何處理？",
+    "options": [
+      "分別核對板底支承與板邊拘束，舊核定的托件不能任意省掉",
+      "銷能插進板就可兼作所有承重件",
+      "只比較兩件鋼的材質牌號",
+      "因兩種都在石板背後所以可以互換"
+    ],
+    "answer": 0,
+    "solution": "石材外牆可用托件讓荷重在板底取得支承，再以另一組件限制板的側向動作。分料不只是統計金屬件總數，還需看各件放在哪個節點和承擔哪個作用；板邊銷不自動等同核定承重托。",
+    "explanation": "石材外牆可用托件讓荷重在板底取得支承，再以另一組件限制板的側向動作。分料不只是統計金屬件總數，還需看各件放在哪個節點和承擔哪個作用；板邊銷不自動等同核定承重托。",
+    "optionExplanations": [
+      "正確：查清題設兩類作用及各自放置位置",
+      "能插入孔不代表可接替承重托件",
+      "牌號不能決定向何處傳力",
+      "隱藏在同一立面之後不代表可換用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leviat Ancon｜石材拘束件銷式、折唇式與薄大理石用線件",
+        "url": "https://www.ancon.co.uk/products/wall-ties-restraint-fixings/restraints-for-stone-cladding"
+      },
+      {
+        "title": "Leviat Ancon｜天然石材承托與拘束（PDF）",
+        "url": "https://www.ancon.co.uk/downloads/2/Wall%20Ties%20and%20Restraint%20Fixings.pdf#page=43"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2889",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2889,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材乾掛板與承軌托件",
+    "question": "石材窗楣上數片排板的分縫按設計平移，但原施工圖一個承托設在兩塊石交界下。石板下料前應做什麼？",
+    "options": [
+      "保持承托不動，分縫移多少都能共用",
+      "協調分縫與承托落點，重查各石塊底面有效承托",
+      "只改窗框顏色來對齊新分縫",
+      "由工地將托件靠外裸露以掩飾落點"
+    ],
+    "answer": 1,
+    "solution": "石材承托示例有在兩塊石的共同縫下共享承托件的方式。分縫移動會影響托件能接住兩片的實際位置；下料前應把新分縫、板底支承區及獨立構件的安排重畫核對，不能只更新立面線條。",
+    "explanation": "石材承托示例有在兩塊石的共同縫下共享承托件的方式。分縫移動會影響托件能接住兩片的實際位置；下料前應把新分縫、板底支承區及獨立構件的安排重畫核對，不能只更新立面線條。",
+    "optionExplanations": [
+      "共用承托的相對位置已變",
+      "正確：核對哪塊仍能得到規定的有效承托",
+      "窗框色澤不影響板底受力",
+      "外露不會自行修正共用承托位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leviat Ancon｜天然石材承托，頁 37（PDF）",
+        "url": "https://www.ancon.co.uk/downloads/45/Masonry%20Support%20Systems%20and%20Lintels.pdf#page=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2890",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2890,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材乾掛板與承軌托件",
+    "question": "石材板下的托件名目伸出 42 毫米，依核定剖面其中 12 毫米落在板底斜削、沒有接觸；有效平整承托長度為多少？",
+    "options": [
+      "42 毫米",
+      "54 毫米",
+      "30 毫米",
+      "12 毫米"
+    ],
+    "answer": 2,
+    "solution": "金屬托件的伸出量中，板底無法接觸的斜削區不能計入有效承托。沿題所給同方向以四十二扣掉十二，只剩三十毫米能在平整板底承托；得出的長度還要另對本案核定的承托要求。",
+    "explanation": "金屬托件的伸出量中，板底無法接觸的斜削區不能計入有效承托。沿題所給同方向以四十二扣掉十二，只剩三十毫米能在平整板底承托；得出的長度還要另對本案核定的承托要求。",
+    "optionExplanations": [
+      "忽略了沒有接觸的斜削部分",
+      "把無效長度加到托件伸出量上",
+      "正確：按托面實際接觸計算剩餘長度",
+      "這是不能承托石板的斜削區尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leviat Ancon｜天然石材承托，頁 37（PDF）",
+        "url": "https://www.ancon.co.uk/downloads/45/Masonry%20Support%20Systems%20and%20Lintels.pdf#page=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2891",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2891,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材乾掛板與承軌托件",
+    "question": "某石材立面在同一高度出現凸出的裝飾腰帶石和平板。承托圖只套用一般平板的例圖。原廠提出應在哪裡加一道查驗？",
+    "options": [
+      "凸石與平石色號相同便可通用",
+      "把凸石移到角部就減少構造差異",
+      "只在門口以尺比腰帶石寬度",
+      "另核凸出石塊截面、承托位置及核定細部，不以板面模數取代"
+    ],
+    "answer": 3,
+    "solution": "天然石外裝會有不等厚、突出於一般外牆線的構件。廠商資料特別指出凸出或特大的石材需專門留意其支承；板模數相同並不證明可沿用平板承托，應按凸出部分的實際剖面查核。",
+    "explanation": "天然石外裝會有不等厚、突出於一般外牆線的構件。廠商資料特別指出凸出或特大的石材需專門留意其支承；板模數相同並不證明可沿用平板承托，應按凸出部分的實際剖面查核。",
+    "optionExplanations": [
+      "顏色不能表示凸出截面如何支承",
+      "改放角部不是構造核定",
+      "只量外觀寬度沒有查承托",
+      "正確：逐件處理截面與支承不同的石塊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leviat Ancon｜天然石材承托，頁 37（PDF）",
+        "url": "https://www.ancon.co.uk/downloads/45/Masonry%20Support%20Systems%20and%20Lintels.pdf#page=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2892",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2892,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材乾掛板與承軌托件",
+    "question": "Leviat 邊緣拘束件可以訂成伸入石材的銷或折唇。工場收到槽式折唇，石板卻加工成核定銷件的窄圓孔。何者正確？",
+    "options": [
+      "把件型與面板對應加工重新核對，不把折唇硬塞入圓孔",
+      "只要料號最後兩碼同就可以塞",
+      "用較厚面材填滿孔便可不裝拘束",
+      "圓孔蓋住後拘束件樣式可以不查"
+    ],
+    "answer": 0,
+    "solution": "原廠有不同接入石板的端部構形，銷件與折唇需要相符的面板加工界面。若收到的端件不對，應查料號、加工及設計允許的更正方案，不可因其最後隱藏就強行裝入或留空。",
+    "explanation": "原廠有不同接入石板的端部構形，銷件與折唇需要相符的面板加工界面。若收到的端件不對，應查料號、加工及設計允許的更正方案，不可因其最後隱藏就強行裝入或留空。",
+    "optionExplanations": [
+      "正確：端部與接受孔槽的剖面須相符",
+      "不能只解讀部分料號就代替查件",
+      "填料不是原核定拘束件",
+      "隱蔽位置更需要裝前核對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leviat Ancon｜石材拘束件銷式、折唇式與薄大理石用線件",
+        "url": "https://www.ancon.co.uk/products/wall-ties-restraint-fixings/restraints-for-stone-cladding"
+      },
+      {
+        "title": "Leviat Ancon｜天然石材承托與拘束（PDF）",
+        "url": "https://www.ancon.co.uk/downloads/2/Wall%20Ties%20and%20Restraint%20Fixings.pdf#page=43"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2893",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2893,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材乾掛板與承軌托件",
+    "question": "設計要求以不同組的 FHC 掛件接 M6 和 M8 背栓，現場備料只按掛件寬度裝箱。若想減少裝錯，什麼分類最有效？",
+    "options": [
+      "掛件只按顏色分類",
+      "按核定的系統、連接規格和掛件用途配套標箱",
+      "只按每箱件數相同分類",
+      "只取孔較大的掛件給兩種背栓使用"
+    ],
+    "answer": 1,
+    "solution": "水平承軌掛件原廠資料分列系統、孔徑、螺接規格與固定或滑動型等資訊。同寬只說明一個外形尺寸，不能保證與背栓和承軌相容；按實際配套標示才可在發料時重複查核。",
+    "explanation": "水平承軌掛件原廠資料分列系統、孔徑、螺接規格與固定或滑動型等資訊。同寬只說明一個外形尺寸，不能保證與背栓和承軌相容；按實際配套標示才可在發料時重複查核。",
+    "optionExplanations": [
+      "同色可存在不同孔徑及用途",
+      "正確：配套分類依實際連接界面而不只按尺寸一欄",
+      "件數無法把兩套零件配對",
+      "較大孔不一定得到核定的定位和連接"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fischer｜水平承軌掛件，標高調整、固定及滑動",
+        "url": "https://www.fischer-international.com/en/products/facade-systems/horizontal-clasps-for-suspension-systems/horizontal-clasps-for-suspension-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2894",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2894,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材乾掛板與承軌托件",
+    "question": "石板固定點在 fischer 系統需靠核定的夾件或 U 型附件固定。現場將標為固定點的掛座放在承軌上，但沒交付相應附件。正確判斷？",
+    "options": [
+      "位置對了便算固定到控制位置",
+      "只加大或縮小面板接縫，便可取代附件",
+      "查該掛座是否有核定附件形成所需定位，不以料名代替實裝",
+      "把缺少的固定點改標為滑動點即可"
+    ],
+    "answer": 2,
+    "solution": "固定點不只是掛座圖上的標記，原廠指明此類固定由例如夾件或型材等配套實現。若只掛座入軌而缺了定位附件，無法由名稱判斷已形成固定作用，因此應按核定構造查驗實件。",
+    "explanation": "固定點不只是掛座圖上的標記，原廠指明此類固定由例如夾件或型材等配套實現。若只掛座入軌而缺了定位附件，無法由名稱判斷已形成固定作用，因此應按核定構造查驗實件。",
+    "optionExplanations": [
+      "位置吻合不等於達成機械定位",
+      "改面板縫不會增加原規定附件",
+      "正確：實體連接須符合固定點的構造",
+      "改名稱不會證明達成核定的定位功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fischer｜水平承軌掛件，標高調整、固定及滑動",
+        "url": "https://www.fischer-international.com/en/products/facade-systems/horizontal-clasps-for-suspension-systems/horizontal-clasps-for-suspension-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2895",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2895,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材乾掛板與承軌托件",
+    "question": "題給某片石板上方左、右兩掛件須各自依原完成標高抬高，量測左低 2 毫米、右低 7 毫米。忽略兩點耦合，若左右都只調高 2 毫米，右側相對設計仍低多少？",
+    "options": [
+      "9 毫米",
+      "7 毫米",
+      "2 毫米",
+      "5 毫米"
+    ],
+    "answer": 3,
+    "solution": "題設簡化成兩端分別按自身座標調整。右側本來低七毫米，抬高兩毫米後仍低五毫米；共同抬升能改整片標高一部分，但不能消掉兩端原先有的五毫米差。現場仍須依核定調整方式控制。",
+    "explanation": "題設簡化成兩端分別按自身座標調整。右側本來低七毫米，抬高兩毫米後仍低五毫米；共同抬升能改整片標高一部分，但不能消掉兩端原先有的五毫米差。現場仍須依核定調整方式控制。",
+    "optionExplanations": [
+      "把調高當成向下加劇落差",
+      "沒有扣掉已抬升的數量",
+      "這是調整量而非右側剩餘量",
+      "正確：右端按題設減掉兩毫米後的偏低量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fischer｜水平承軌掛件，標高調整、固定及滑動",
+        "url": "https://www.fischer-international.com/en/products/facade-systems/horizontal-clasps-for-suspension-systems/horizontal-clasps-for-suspension-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2896",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2896,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材乾掛板與承軌托件",
+    "question": "定位石材外立面的承托時，圖上水平變位縫在各層樓板附近，並另畫某洞口上方的石材支承。機電改孔使洞口抬高，哪項協調最重要？",
+    "options": [
+      "重畫洞口上石塊及承托與原變位縫的相對位置",
+      "洞口移動只影響窗框不影響石材支承",
+      "由石板連續跨過水平縫取代原承托",
+      "加深外露填縫便可挪移托件而不用改圖"
+    ],
+    "answer": 0,
+    "solution": "原廠示例的石材支承常設於水平變位縫上方及洞口上。洞口位移不只是把窗框畫高，還可能使上方石片及原有托件落點偏離。應在製作前重查兩個控制界面都能按核定構造處理。",
+    "explanation": "原廠示例的石材支承常設於水平變位縫上方及洞口上。洞口位移不只是把窗框畫高，還可能使上方石片及原有托件落點偏離。應在製作前重查兩個控制界面都能按核定構造處理。",
+    "optionExplanations": [
+      "正確：同時確認洞口支承與原縫功能",
+      "石材洞口以上的荷重和支承仍存在",
+      "跨縫連續並不是原支承的等效替代",
+      "填縫深度不能證明托件位置正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leviat Ancon｜天然石材承托，頁 37（PDF）",
+        "url": "https://www.ancon.co.uk/downloads/45/Masonry%20Support%20Systems%20and%20Lintels.pdf#page=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2897",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2897,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材乾掛板與承軌托件",
+    "question": "某案圖例使用薄大理石有專用線式拘束件；工地打算統一換成另一種伸入石材的較厚折唇。何者為合理審查？",
+    "options": [
+      "只以彈性較小的不鏽鋼為優先",
+      "查薄板實際配合的專用件及加工介面，不因同為拘束件就可替代",
+      "所有大理石都必須使用同一種折唇",
+      "只要外牆板比原圖白，就可減掉拘束件"
+    ],
+    "answer": 1,
+    "solution": "原廠高階產品資料特別提到薄大理石可有不同的線式拘束件，不能一律按較厚石板的折唇和加工需求配用。核定替代前，應就板厚、接受孔槽及既定作用檢視合適配套。",
+    "explanation": "原廠高階產品資料特別提到薄大理石可有不同的線式拘束件，不能一律按較厚石板的折唇和加工需求配用。核定替代前，應就板厚、接受孔槽及既定作用檢視合適配套。",
+    "optionExplanations": [
+      "金屬彈性不是唯一且不回答工件形狀",
+      "正確：題設構造須保留薄石板所需的配套條件",
+      "材種名相同不表示板厚及加工完全相同",
+      "石板色澤與固定需求無關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leviat Ancon｜石材拘束件銷式、折唇式與薄大理石用線件",
+        "url": "https://www.ancon.co.uk/products/wall-ties-restraint-fixings/restraints-for-stone-cladding"
+      },
+      {
+        "title": "Leviat Ancon｜天然石材承托與拘束（PDF）",
+        "url": "https://www.ancon.co.uk/downloads/2/Wall%20Ties%20and%20Restraint%20Fixings.pdf#page=43"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2898",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2898,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材乾掛板與承軌托件",
+    "question": "同批板的掛件組有注明 EPDM 外覆與未外覆的型號混裝，現場想包裝拆完後只以鋁主體外形合併收料。何者能避免用錯？",
+    "options": [
+      "檢查袋子大小是否一樣",
+      "合併成相同料號，完工時再決定是否補材料",
+      "按核定掛件具體型號核對覆層確實存在，不只看鋁體相同",
+      "只比較安裝孔位置，覆層做法不記錄"
+    ],
+    "answer": 2,
+    "solution": "掛件產品型錄列有指定外覆的變體，主體外形即使相同，完整交付構件也不必然一致。若本案核定了帶覆層型，進料應檢查覆層與標籤是否對應；未經確認不能在現場用別料補成想像的等效品。",
+    "explanation": "掛件產品型錄列有指定外覆的變體，主體外形即使相同，完整交付構件也不必然一致。若本案核定了帶覆層型，進料應檢查覆層與標籤是否對應；未經確認不能在現場用別料補成想像的等效品。",
+    "optionExplanations": [
+      "包裝大小無法識別覆層是否存在",
+      "把型號混同會使追查失效",
+      "正確：以實際型號和覆層共同核驗",
+      "孔位只描述部分安裝界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fischer｜水平承軌掛件，標高調整、固定及滑動",
+        "url": "https://www.fischer-international.com/en/products/facade-systems/horizontal-clasps-for-suspension-systems/horizontal-clasps-for-suspension-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-2899",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2899,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然石材乾掛板與承軌托件",
+    "question": "某立面樣區想以螺絲能放入掛件為判定，省略實際掛件與承軌截面試配。fischer SystemOne 垂直方案的檢查重點是什麼？",
+    "options": [
+      "掛件能容納螺絲就已可保證匹配承軌",
+      "用任意承軌但保留同長螺絲即可",
+      "將承軌削至掛件能掛上即可授權安裝",
+      "核實掛件、配套背栓及預定承接型材的互合，並與核定模型相符"
+    ],
+    "answer": 3,
+    "solution": "此方案的穩妥裝配涉及掛件與承接型材的形狀相互配合，並有指定相容背栓。螺絲能穿過的試驗只檢查了一個接口，並未展示整個板背到龍骨的連接；應用核定部件作實際試配。",
+    "explanation": "此方案的穩妥裝配涉及掛件與承接型材的形狀相互配合，並有指定相容背栓。螺絲能穿過的試驗只檢查了一個接口，並未展示整個板背到龍骨的連接；應用核定部件作實際試配。",
+    "optionExplanations": [
+      "螺絲可穿入未檢驗另一端的承軌扣形",
+      "長度一致不能代表承軌相容",
+      "現場削改會改變核定的受力接合部",
+      "正確：以同一核定系統查完整的部件關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "fischer｜SystemOne Vertical Solution BR-VS 50-F 系統配套",
+        "url": "https://www.fischer-international.com/en/products/facade-systems/horizontal-clasps-for-suspension-systems/horizontal-clasps-for-suspension-systems/521662-fhc-vs-50-fp-al"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2296",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2296,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "會議室採微穿孔吸音內襯，硬背板和正面薄板間留空，不另放纖維。為何小孔仍能幫助耗散聲能？",
+    "options": [
+      "孔內振盪空氣受黏滯作用，並與背腔形成共振系統",
+      "硬背板必須靠纖維摩擦才可能吸音",
+      "小孔只是讓聲能直通室外",
+      "薄板增加重量後聲能全部變成隔音"
+    ],
+    "answer": 0,
+    "solution": "微孔中的空氣受聲壓驅動來回移動；孔壁附近的黏滯阻力可把部分聲能轉為熱，背腔則影響聲學共振。沒有纖維填料，並不等於這種吸聲機制不存在。",
+    "explanation": "微孔中的空氣受聲壓驅動來回移動；孔壁附近的黏滯阻力可把部分聲能轉為熱，背腔則影響聲學共振。沒有纖維填料，並不等於這種吸聲機制不存在。",
+    "optionExplanations": [
+      "正確：兼顧孔中耗散及腔體反應",
+      "把多孔填料錯當必要條件",
+      "題設背板密閉，沒有室外通路",
+      "吸收與隔絕透射是不同指標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sakagami 等：非均質微穿孔吸音面板、阻抗管與硬背腔研究",
+        "url": "https://da.lib.kobe-u.ac.jp/da/kernel/90008412/90008412.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2297",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2297,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "平板試件鑽出相同直徑的小孔，但施工剖面漏畫硬背板至薄板的間距。為何僅憑板材樣本不能給出整組吸音曲線？",
+    "options": [
+      "吸音曲線可以只從板面顏色查得",
+      "背腔深度和邊界也是系統的聲學組件",
+      "任意背腔都不改變孔內氣流及共振",
+      "只有房間面積能改變薄板孔的吸音曲線"
+    ],
+    "answer": 1,
+    "solution": "微穿孔內襯須視為包含開孔板與背腔的組合。背牆位置及腔體如何封閉會影響聲波看到的阻抗；相同開孔面板裝在不同腔體前，不保證具有相同的吸音頻譜。",
+    "explanation": "微穿孔內襯須視為包含開孔板與背腔的組合。背牆位置及腔體如何封閉會影響聲波看到的阻抗；相同開孔面板裝在不同腔體前，不保證具有相同的吸音頻譜。",
+    "optionExplanations": [
+      "顏色不提供孔及腔體的參數",
+      "正確：抓到組裝界面及完整樣品條件",
+      "忽略了腔體的聲反應",
+      "對材料試件而言腔體也是變因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sakagami 等：非均質微穿孔吸音面板、阻抗管與硬背腔研究",
+        "url": "https://da.lib.kobe-u.ac.jp/da/kernel/90008412/90008412.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2298",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2298,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "兩塊方形測試板面積相同，所有孔均為圓孔且互不重疊。在孔數不變的條件下，甲有直徑 0.2 mm 的開孔，乙有 0.4 mm 開孔。乙的總開孔面積是甲的幾倍？",
+    "options": [
+      "1 倍",
+      "8 倍",
+      "4 倍",
+      "2 倍"
+    ],
+    "answer": 2,
+    "solution": "圓孔面積為直徑平方乘上固定係數，孔數相同時總面積也隨直徑平方變化。直徑比二倍，總面積比四倍；這只說明開孔幾何，不代表吸聲係數也放大四倍。",
+    "explanation": "圓孔面積為直徑平方乘上固定係數，孔數相同時總面積也隨直徑平方變化。直徑比二倍，總面積比四倍；這只說明開孔幾何，不代表吸聲係數也放大四倍。",
+    "optionExplanations": [
+      "只看孔數而忘記孔徑",
+      "圓孔是面積而非體積",
+      "正確：直徑倍數須平方",
+      "只算孔徑比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Deepak 等（2024）：微穿孔面板的孔徑、開孔率與背腔試驗",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38601601/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2299",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2299,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "一個 20×20 mm 的可重複測試單元內均勻有 16 個圓形灌通孔，孔徑 0.5 mm。取圓周率 3.1416，忽略板緣，算得面積開孔率約多少？",
+    "options": [
+      "3.14%",
+      "7.85%",
+      "0.20%",
+      "0.79%"
+    ],
+    "answer": 3,
+    "solution": "單孔半徑零點二五毫米，面積約零點一九六平方毫米。乘十六得約三點一四平方毫米，除以四百平方毫米單元總面積後再換成百分比，得到約百分之零點七九。",
+    "explanation": "單孔半徑零點二五毫米，面積約零點一九六平方毫米。乘十六得約三點一四平方毫米，除以四百平方毫米單元總面積後再換成百分比，得到約百分之零點七九。",
+    "optionExplanations": [
+      "將面積數字當百分率或錯用全徑",
+      "把比值換算多一位",
+      "未按十六個孔的總面積及單元分母計算",
+      "正確：以孔面積總和除同一單元面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Deepak 等（2024）：微穿孔面板的孔徑、開孔率與背腔試驗",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38601601/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2300",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2300,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "兩面微穿孔試板僅表面孔徑及孔數不同；甲有 100 個直徑 0.4 mm 孔，乙有 25 個直徑 0.8 mm 孔，板面面積、板厚和背腔均相同。哪項最合理？",
+    "options": [
+      "開孔率相等，但孔中聲流阻抗和吸音曲線仍可能不同",
+      "開孔率相等就保證各頻帶吸音相同",
+      "乙孔較大，總開孔率必為甲的兩倍",
+      "甲孔較多，總開孔率必為乙的四倍"
+    ],
+    "answer": 0,
+    "solution": "乙孔徑是甲兩倍，單孔面積四倍，而孔數僅四分之一，因此總開孔面積相同。不過孔徑改變會改變孔內空氣速度分布與黏滯作用，整體開孔率相等不代表聲學阻抗完全相同。",
+    "explanation": "乙孔徑是甲兩倍，單孔面積四倍，而孔數僅四分之一，因此總開孔面積相同。不過孔徑改變會改變孔內空氣速度分布與黏滯作用，整體開孔率相等不代表聲學阻抗完全相同。",
+    "optionExplanations": [
+      "正確：同時考量開孔幾何與黏滯效應",
+      "錯把不同孔徑視為聲學等效",
+      "忽略乙的孔數更少",
+      "忽略甲每一孔的面積較小"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Deepak 等（2024）：微穿孔面板的孔徑、開孔率與背腔試驗",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38601601/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2301",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2301,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "兩塊同開孔的微穿孔內襯，一塊背後貼住剛性牆，另一塊留出題設密閉空腔。有人想把有背腔的檢測報告套用到貼牆板。何者合理？",
+    "options": [
+      "將兩組報告的係數都寫成 1 即可比較",
+      "邊界改變，不能直接沿用有腔體試件的結果",
+      "孔徑相同就不影響吸音",
+      "貼牆使背腔更深，因此必然同頻更強"
+    ],
+    "answer": 1,
+    "solution": "有腔體的狀態讓微孔內的振盪氣流與腔後空氣聲反應耦合；板背貼牆會改變甚至阻斷這條聲學路徑，因此同一面板不代表兩種安裝構造可以共用吸音係數。",
+    "explanation": "有腔體的狀態讓微孔內的振盪氣流與腔後空氣聲反應耦合；板背貼牆會改變甚至阻斷這條聲學路徑，因此同一面板不代表兩種安裝構造可以共用吸音係數。",
+    "optionExplanations": [
+      "係數必須來自相符試驗或分析",
+      "正確：吸音資料需對應實際安裝介面",
+      "只有孔徑相同不充分",
+      "貼牆不會增加空腔深度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sakagami 等：非均質微穿孔吸音面板、阻抗管與硬背腔研究",
+        "url": "https://da.lib.kobe-u.ac.jp/da/kernel/90008412/90008412.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2302",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2302,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "測試時把微穿孔板的孔數、孔徑、板厚都固定，只換不同深度的背腔。曲線的吸音高點位置移動了。哪個解釋最符合模型？",
+    "options": [
+      "表示圓孔實際數量必定增加",
+      "吸音高點只由房間背景音量決定",
+      "背腔改變系統的聲學反應，會影響共振高點",
+      "背腔只改外觀，不影響共振"
+    ],
+    "answer": 2,
+    "solution": "穿孔板與背腔共同控制反應，不必更改小孔本身也能改變整組共振頻帶。若在其他邊界相同時改變背腔，看到吸音高點轉移符合這種組合聲學行為。",
+    "explanation": "穿孔板與背腔共同控制反應，不必更改小孔本身也能改變整組共振頻帶。若在其他邊界相同時改變背腔，看到吸音高點轉移符合這種組合聲學行為。",
+    "optionExplanations": [
+      "題設固定孔數且無此推論",
+      "背景音量並不是有控樣品的結構頻率依據",
+      "正確：將腔深當獨立且有效的試驗變因",
+      "忽略背腔的聲學功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sakagami 等：非均質微穿孔吸音面板、阻抗管與硬背腔研究",
+        "url": "https://da.lib.kobe-u.ac.jp/da/kernel/90008412/90008412.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2303",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2303,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "假設一種教學模型的共振頻率只隨腔深 D 改變，近似 f∝D⁻¹ᐟ²。原 D=25 mm、f=800 Hz，其他參數完全不變。若改為 100 mm，估計 f 約為？",
+    "options": [
+      "200 Hz",
+      "800 Hz",
+      "1,600 Hz",
+      "400 Hz"
+    ],
+    "answer": 3,
+    "solution": "以題設近似，比值等於新舊腔深倍率的平方根倒數。腔深增加四倍，頻率變成原值一半，即四百赫茲；這是為練習比例而指定的簡化，不能代替真實系統寬頻量測。",
+    "explanation": "以題設近似，比值等於新舊腔深倍率的平方根倒數。腔深增加四倍，頻率變成原值一半，即四百赫茲；這是為練習比例而指定的簡化，不能代替真實系統寬頻量測。",
+    "optionExplanations": [
+      "錯當與深度直接反比",
+      "忽略深度是題設變因",
+      "用了相反的變化方向",
+      "正確：四倍腔深帶來二分之一頻率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sakagami 等：非均質微穿孔吸音面板、阻抗管與硬背腔研究",
+        "url": "https://da.lib.kobe-u.ac.jp/da/kernel/90008412/90008412.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2304",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2304,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "某牆把一半區域設為較深背腔、其餘設為較淺背腔，仍採同孔板。做概念預測時，為什麼不一定能以平均腔深的單一曲線替代？",
+    "options": [
+      "深淺腔體可以有不同高點，合併後的頻率分布不等於單一平均腔深",
+      "腔深取平均可在所有頻率保留全部共振",
+      "只有面板材質會影響頻率分布",
+      "深淺腔一定在同頻吸收且總和大於一"
+    ],
+    "answer": 0,
+    "solution": "不同深度可讓局部組件在不同頻帶有較強吸音；並排後整體響應可能變寬或有多個高點。代入平均腔深會抹去各部位的實際反應，尤其在要辨認峰值和頻帶形狀時。",
+    "explanation": "不同深度可讓局部組件在不同頻帶有較強吸音；並排後整體響應可能變寬或有多個高點。代入平均腔深會抹去各部位的實際反應，尤其在要辨認峰值和頻帶形狀時。",
+    "optionExplanations": [
+      "正確：保留兩種不同頻率反應",
+      "平均幾何不等於平均或合成響應",
+      "背腔也是獨立的聲學變因",
+      "沒有必然同頻或係數可以任意相加的理由"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sakagami 等：非均質微穿孔吸音面板、阻抗管與硬背腔研究",
+        "url": "https://da.lib.kobe-u.ac.jp/da/kernel/90008412/90008412.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2305",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2305,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "在教學估算中，某牆 2 m² 微穿孔面於 500 Hz 的吸音係數為 0.8，其餘 3 m² 同頻為 0.4。明定可直接把面積乘係數後相加，不算耦合。等效吸音面積是多少？",
+    "options": [
+      "6.0 m²",
+      "2.8 m²",
+      "3.0 m²",
+      "1.2 m²"
+    ],
+    "answer": 1,
+    "solution": "兩區對同一頻帶的等效吸音面積分別是二乘零點八和三乘零點四，為一點六與一點二平方公尺，合計為二點八。用於估算時需保留頻帶與忽略邊界耦合的假設。",
+    "explanation": "兩區對同一頻帶的等效吸音面積分別是二乘零點八和三乘零點四，為一點六與一點二平方公尺，合計為二點八。用於估算時需保留頻帶與忽略邊界耦合的假設。",
+    "optionExplanations": [
+      "把係數直接加總後乘總面積",
+      "正確：兩區各自面積加權再相加",
+      "誤以等權平均係數乘總面積",
+      "只算三平方公尺的區域"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Deepak 等：多深度背腔實驗",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38601601/"
+      },
+      {
+        "title": "Yang 等：有限微穿孔構件斜向入射的聲學研究",
+        "url": "https://ira.lib.polyu.edu.hk/handle/10397/111501?mode=simple"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2306",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2306,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "小尺寸阻抗管報告在 1000 Hz 測到垂直入射吸音係數高。顧問要用同一係數估算餐廳的實際混響，哪個檢核最必要？",
+    "options": [
+      "只需核對同一顏色和板寬",
+      "固定一個頻率後可省略整體頻譜",
+      "核對房間所用的安裝條件及是否有適用的多角度或混響室資料",
+      "垂直入射必等於所有入射方向"
+    ],
+    "answer": 2,
+    "solution": "阻抗管的聲場及試件通常有特定入射條件，餐廳則有多方向反射和較大安裝範圍。即使同頻測值有效，也應找與房間估算相符的組合與聲場資料，而非把兩種量測直接等同。",
+    "explanation": "阻抗管的聲場及試件通常有特定入射條件，餐廳則有多方向反射和較大安裝範圍。即使同頻測值有效，也應找與房間估算相符的組合與聲場資料，而非把兩種量測直接等同。",
+    "optionExplanations": [
+      "外觀不是可比聲學邊界",
+      "混響改善有頻帶差異",
+      "正確：先辨認量測條件與使用條件是否相符",
+      "不同角度不必有相同反應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sakagami 等：非均質微穿孔吸音面板、阻抗管與硬背腔研究",
+        "url": "https://da.lib.kobe-u.ac.jp/da/kernel/90008412/90008412.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2307",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2307,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "一個剛背小試件沒有透射，反射的聲壓振幅等於入射振幅的 0.5，兩波處於同介質、同一法向條件。入射能量約有幾成未被反射？",
+    "options": [
+      "5 成",
+      "2.5 成",
+      "9 成",
+      "7.5 成"
+    ],
+    "answer": 3,
+    "solution": "同介質與方向條件下，聲強按聲壓振幅平方換算。反射強度為入射的零點二五，未反射部分為零點七五；題設無透射，因此該部分可歸為試件的吸收。",
+    "explanation": "同介質與方向條件下，聲強按聲壓振幅平方換算。反射強度為入射的零點二五，未反射部分為零點七五；題設無透射，因此該部分可歸為試件的吸收。",
+    "optionExplanations": [
+      "把振幅比直接當能量比",
+      "把反射比例誤當吸收比例",
+      "與給定反射振幅平方無關",
+      "正確：一減去振幅比的平方"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港理工大學研究典藏：微穿孔板的聲學阻抗與量測",
+        "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/108499/1/1-s2.0-S0003682X23004528-main.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2308",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2308,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "某剛背內襯阻抗已歸一化至空氣阻抗。於一個頻點，虛部為零，甲的實部為 1，乙的實部為 4。以振幅反射係數 (Z−1)/(Z+1) 計，哪個正確？",
+    "options": [
+      "甲振幅反射為零，乙為 0.6",
+      "兩者因虛部為零而同樣沒有反射",
+      "甲振幅為 1，乙為 4",
+      "乙振幅為 0.36"
+    ],
+    "answer": 0,
+    "solution": "代入實數阻抗可得甲分子為零；乙是三除以五，得到零點六。消掉虛部只表示該頻率沒有反應性的阻抗失配，實部仍須合適；零點三六是乙的能量反射比例。",
+    "explanation": "代入實數阻抗可得甲分子為零；乙是三除以五，得到零點六。消掉虛部只表示該頻率沒有反應性的阻抗失配，實部仍須合適；零點三六是乙的能量反射比例。",
+    "optionExplanations": [
+      "正確：按給定公式分別代入實部",
+      "忽略實部阻抗不匹配",
+      "把阻抗直接當成反射係數",
+      "與能量反射比混淆"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港理工大學研究典藏：微穿孔板的聲學阻抗與量測",
+        "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/108499/1/1-s2.0-S0003682X23004528-main.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2309",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2309,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "已知微穿孔樣板的孔幾乎被覆漆填平，塗裝前與塗裝後目測顏色相同。同一吸音報告是否仍可直接採信？",
+    "options": [
+      "封住微孔可當作原孔徑不變的標準試件",
+      "不可，應確認塗後有效開孔及相同成品組合的性能",
+      "漆色相同可保證開孔率也相同",
+      "只有漆的附加重量會影響吸音"
+    ],
+    "answer": 1,
+    "solution": "塗料如果縮小或封住過聲的微孔，會改變有效孔徑和面積比，也可能改變孔內黏滯阻抗。原報告若為未塗或另一種工序，不能僅由顏色相同認定成品等效。",
+    "explanation": "塗料如果縮小或封住過聲的微孔，會改變有效孔徑和面積比，也可能改變孔內黏滯阻抗。原報告若為未塗或另一種工序，不能僅由顏色相同認定成品等效。",
+    "optionExplanations": [
+      "封孔本身已是不等同的邊界",
+      "正確：核對實際加工造成的孔參數與聲音響應",
+      "顏色不能說明孔是否堵塞",
+      "孔的幾何和阻抗也可能變動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sakagami 等：非均質微穿孔吸音面板、阻抗管與硬背腔研究",
+        "url": "https://da.lib.kobe-u.ac.jp/da/kernel/90008412/90008412.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2310",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2310,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "工作圖中微孔左右的背腔本來是封閉的，有人移除了分格背條。為了判斷影響，最直接的作法是哪項？",
+    "options": [
+      "只量面板厚度即可確認性能不變",
+      "從面板材料密度推算所有聲影響",
+      "核對各腔是否連通，並以修改後的完整安裝樣品和原樣比較",
+      "分格調整後仍使用同一平均深度就視同"
+    ],
+    "answer": 2,
+    "solution": "背條不只可能固定面板，也可能把空腔分成獨立小室。移除後聲壓場及腔體連通性可能不同，應在控制其他變因的條件下比較兩種完整構造，避免平均深度掩蓋差異。",
+    "explanation": "背條不只可能固定面板，也可能把空腔分成獨立小室。移除後聲壓場及腔體連通性可能不同，應在控制其他變因的條件下比較兩種完整構造，避免平均深度掩蓋差異。",
+    "optionExplanations": [
+      "固定板厚不代表腔體未改變",
+      "密度不能替代壓力邊界的變化",
+      "正確：抓到被修改的邊界並隔離比較",
+      "平均深度不保留連通性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sakagami 等：非均質微穿孔吸音面板、阻抗管與硬背腔研究",
+        "url": "https://da.lib.kobe-u.ac.jp/da/kernel/90008412/90008412.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2311",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2311,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "建築師比較兩張吸音曲線，甲的峰更高但很窄，乙在講話相關的一段頻帶內較平坦。若目標是控制整段頻帶的反射，選擇依據為何？",
+    "options": [
+      "峰值最高的材料對所有頻率一定勝出",
+      "只看吸音材料名詞，不看測試條件",
+      "以薄板厚度本身替代頻帶曲線",
+      "按目標頻帶、聲源與使用條件逐段比較，不能只決定於峰值"
+    ],
+    "answer": 3,
+    "solution": "窄而高的峰值只代表該處表現良好，頻帶其他部分未必同樣受益。應以需求頻帶、聲源分布和實際安裝條件衡量；若條件許可，再用對應的房間聲學指標評估。",
+    "explanation": "窄而高的峰值只代表該處表現良好，頻帶其他部分未必同樣受益。應以需求頻帶、聲源分布和實際安裝條件衡量；若條件許可，再用對應的房間聲學指標評估。",
+    "optionExplanations": [
+      "把局部優點外推至所有頻率",
+      "材料名詞不表示實際響應",
+      "板厚只是眾多變數之一",
+      "正確：直接對應整段頻帶的設計目的"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Deepak 等：多深度背腔實驗",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38601601/"
+      },
+      {
+        "title": "Yang 等：有限微穿孔構件斜向入射的聲學研究",
+        "url": "https://ira.lib.polyu.edu.hk/handle/10397/111501?mode=simple"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2312",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2312,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "琴房內襯換成微穿孔吸音板後房間混響縮短，隔壁仍聽到鋼琴聲。報告中應如何區分兩項功能？",
+    "options": [
+      "室內吸音改善不證明牆體的跨室隔聲改善，須各自量測或判定",
+      "混響一旦縮短，牆體隔聲必按同幅提升",
+      "吸聲愈好便能忽略牆體縫隙及其他路徑",
+      "隔壁仍聽得到就能證明室內吸音未改善"
+    ],
+    "answer": 0,
+    "solution": "房內回音衰減與聲能傳到隔壁是不同的問題。吸音主要處理房內反射；跨室隔聲還取決於隔牆、開口、施工接縫及旁傳等路徑，需要獨立適用的資料。",
+    "explanation": "房內回音衰減與聲能傳到隔壁是不同的問題。吸音主要處理房內反射；跨室隔聲還取決於隔牆、開口、施工接縫及旁傳等路徑，需要獨立適用的資料。",
+    "optionExplanations": [
+      "正確：明確拆開室內反射及跨室傳遞",
+      "把不同物理指標當成同一變化",
+      "漏看跨室並聯傳遞路徑",
+      "兩個觀察可以同時成立"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Deepak 等：多深度背腔實驗",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38601601/"
+      },
+      {
+        "title": "Yang 等：有限微穿孔構件斜向入射的聲學研究",
+        "url": "https://ira.lib.polyu.edu.hk/handle/10397/111501?mode=simple"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2313",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2313,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "若要分辨新薄板的吸音峰是孔／背腔作用還是板自身振動，哪種實驗對照較有鑑別力？",
+    "options": [
+      "量取現場室溫，不記錄原試件配置",
+      "控制孔參數，比較不同背腔及已知機械支承條件，並同步量板面振動",
+      "只比較顏色不同板樣的單點吸音",
+      "孔、腔和固定點全部同時更換且只看一個峰"
+    ],
+    "answer": 1,
+    "solution": "微孔氣流和板彎曲振動可能同時貢獻吸音。控制幾何、逐項調整背腔與支承，同步量到板振動能幫助定位峰源；全部變因同時更換無法清楚分辨機制。",
+    "explanation": "微孔氣流和板彎曲振動可能同時貢獻吸音。控制幾何、逐項調整背腔與支承，同步量到板振動能幫助定位峰源；全部變因同時更換無法清楚分辨機制。",
+    "optionExplanations": [
+      "室溫一項不足以判斷是何種響應",
+      "正確：有目的地隔離機制並取得獨立證據",
+      "顏色不是兩個物理機制的控制量",
+      "多個同變無法歸因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sakagami 等：非均質微穿孔吸音面板、阻抗管與硬背腔研究",
+        "url": "https://da.lib.kobe-u.ac.jp/da/kernel/90008412/90008412.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2314",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2314,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "研究說在阻抗管看到雙深度微孔試件比單深度試件的吸音頻帶寬。教室自然聲場能否直接保證同樣結果？",
+    "options": [
+      "可以，只要牆面面積大於試件",
+      "不能，所有阻抗管量測在建築上都沒有用",
+      "還要核對尺寸、安裝、入射條件和所需頻帶",
+      "可以，任何房間及角度必相同"
+    ],
+    "answer": 2,
+    "solution": "有控實驗可支持分腔造成不同共振的機制，但不同入射角、試件尺寸與建築構造可能改變現場曲線。應把實驗當作理解與選型線索，依實際安裝及使用目的另做確認。",
+    "explanation": "有控實驗可支持分腔造成不同共振的機制，但不同入射角、試件尺寸與建築構造可能改變現場曲線。應把實驗當作理解與選型線索，依實際安裝及使用目的另做確認。",
+    "optionExplanations": [
+      "面積增加不會自動消除邊界差異",
+      "阻抗管對同條件材料比較仍有用",
+      "正確：合理分開機制證據與工程外推",
+      "忽略角度、尺寸及邊界差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sakagami 等：非均質微穿孔吸音面板、阻抗管與硬背腔研究",
+        "url": "https://da.lib.kobe-u.ac.jp/da/kernel/90008412/90008412.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2315",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2315,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "微穿孔面板吸音",
+    "question": "監造想確認發包文件的微穿孔吸音構件可按原樣重現。除了廠牌，哪組資料對驗收最有用？",
+    "options": [
+      "只記板面顏色和價格",
+      "只附未安裝的面材照片",
+      "只列建築樓層和立面方位",
+      "孔型、平均孔徑、開孔率、板厚、背腔尺度及測試組裝條件"
+    ],
+    "answer": 3,
+    "solution": "微穿孔構件的吸音取決於孔的幾何、板的條件和背後空腔。把這些放在同一份組合資料，可用來對照施工剖面和樣板性能；只記外觀或廠牌不能驗證聲學組合是否一致。",
+    "explanation": "微穿孔構件的吸音取決於孔的幾何、板的條件和背後空腔。把這些放在同一份組合資料，可用來對照施工剖面和樣板性能；只記外觀或廠牌不能驗證聲學組合是否一致。",
+    "optionExplanations": [
+      "外觀與費用不等於聲學控制資料",
+      "未安裝照片無法說明背後條件",
+      "樓層方位不是該組件的聲學參數",
+      "正確：同時描述面板、背腔及可比的測試邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sakagami 等：非均質微穿孔吸音面板、阻抗管與硬背腔研究",
+        "url": "https://da.lib.kobe-u.ac.jp/da/kernel/90008412/90008412.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2790",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2790,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "辦理建物所有權第一次登記時發生土地登記規則第84條所定爭議。按本辦法第2條，是否屬其調處類型？",
+    "options": [
+      "是，屬明文列舉類型",
+      "否，只可調處土地不能處理建物",
+      "否，只有建物第二次交易登記才納入",
+      "是，但僅限國有建物"
+    ],
+    "answer": 0,
+    "solution": "第2條第25款列出土地登記規則第84條所規定的建物所有權第一次登記爭議。這是按事件的法源及登記型態判斷適用，不是所有登記糾紛都自動適用，也無題項所稱的國有建物限制。",
+    "explanation": "第2條第25款列出土地登記規則第84條所規定的建物所有權第一次登記爭議。這是按事件的法源及登記型態判斷適用，不是所有登記糾紛都自動適用，也無題項所稱的國有建物限制。",
+    "optionExplanations": [
+      "正確：把明列事件和登記階段相符",
+      "建物第一次登記已列入",
+      "並非限第二次交易登記",
+      "國有並非該款條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第2條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2791",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2791,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "地方不動產糾紛調處委員會在檢核委員名單。只看第3條，哪一組總人數及主任委員來源符合？",
+    "options": [
+      "十二人，由受理個案的申請人指定主任委員",
+      "十二人，主任委員由市長或其指派人員兼任",
+      "十人，主任委員由縣長兼任",
+      "十四人，主任委員由市長指派人員兼任"
+    ],
+    "answer": 1,
+    "solution": "第3條把地方本會的組織總數設為十一至十三人，其中一人是主任委員，由直轄市或縣市首長或首長指派之人員兼任。總數與主任委員產生方式應同時核對，不能由本案當事人指定。",
+    "explanation": "第3條把地方本會的組織總數設為十一至十三人，其中一人是主任委員，由直轄市或縣市首長或首長指派之人員兼任。總數與主任委員產生方式應同時核對，不能由本案當事人指定。",
+    "optionExplanations": [
+      "當事人沒有指定主任委員權限",
+      "正確：十二在區間且主任來源符合",
+      "十人不足十一人",
+      "十四人多於十三人"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第3條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2792",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2792,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "地方調處委員的原任期預定在116年8月31日屆滿，該席於115年末出缺，首長在116年初補聘。新任的補聘任期以何時為止？",
+    "options": [
+      "補聘起固定一年",
+      "依申請調處案件何時終結決定",
+      "116年8月31日",
+      "補聘起再完整二年"
+    ],
+    "answer": 2,
+    "solution": "第3條對委員一般任期定二年，但補聘並不是重新起算一個完整任期。補聘委員任至原委員任期屆滿之日，所以題設應到116年8月31日止，不能把一般任期直接加到補聘日。",
+    "explanation": "第3條對委員一般任期定二年，但補聘並不是重新起算一個完整任期。補聘委員任至原委員任期屆滿之日，所以題設應到116年8月31日止，不能把一般任期直接加到補聘日。",
+    "optionExplanations": [
+      "條文無固定一年的替代機制",
+      "案件終結不是補聘任期的終點",
+      "正確：採原席次任期的屆滿日",
+      "將一般任期套到補聘"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第3條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2793",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2793,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "調處會議當日主任委員不能出席，也無法指定某位委員代理。依第5條如何產生代理主席？",
+    "options": [
+      "由申請人抽籤指定",
+      "由執行秘書當然代理",
+      "改由最早到場的權利關係人代理",
+      "由出席委員互推一人"
+    ],
+    "answer": 3,
+    "solution": "第5條以主任委員主持為原則，不能出席時先由主任指定一委員代理；主任不克指定才由出席委員互推。這個備援機制要求代理主席來自出席委員，不是由承辦幕僚或當事人自行出任。",
+    "explanation": "第5條以主任委員主持為原則，不能出席時先由主任指定一委員代理；主任不克指定才由出席委員互推。這個備援機制要求代理主席來自出席委員，不是由承辦幕僚或當事人自行出任。",
+    "optionExplanations": [
+      "當事人沒有主席指派權",
+      "執行秘書未被定為當然代理人",
+      "權利關係人和委員身分不同",
+      "正確：主任無法指定時的備援程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第5條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2794",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2794,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "某地方本會共十二名委員，八名有效出席，無迴避或票數同數問題。一項提案要依第6條取得至少幾票同意可決議？",
+    "options": [
+      "五票",
+      "四票",
+      "七票",
+      "八票"
+    ],
+    "answer": 0,
+    "solution": "第6條開會須過半委員出席，十二名的過半至少七名，出席八名足以開會；決議看出席委員過半，八名的過半至少五名。要分開計算開會和表決，不能把全體委員的門檻套在後者。",
+    "explanation": "第6條開會須過半委員出席，十二名的過半至少七名，出席八名足以開會；決議看出席委員過半，八名的過半至少五名。要分開計算開會和表決，不能把全體委員的門檻套在後者。",
+    "optionExplanations": [
+      "正確：八人的過半數為五",
+      "只達出席人數的一半",
+      "拿全體開會門檻當決議門檻",
+      "並不要求全體出席者一致通過"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第6條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2795",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2795,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "由機關代表兼任的委員臨時不能親自出席，機關按規定指派代表並通知調處委員會。代表可否計入出席及參與表決？",
+    "options": [
+      "所有委員一律不能派代表",
+      "計入出席，也可發言及表決",
+      "可發言但不計出席也不能表決",
+      "計入出席但不能表決"
+    ],
+    "answer": 1,
+    "solution": "第6條原則要求委員親自到會，但機關代表兼任的委員不能親自出席時，可指派代表並通知本會。依法指派的代表計入出席，並參與發言及表決；這項例外不能擴張到所有類型委員。",
+    "explanation": "第6條原則要求委員親自到會，但機關代表兼任的委員不能親自出席時，可指派代表並通知本會。依法指派的代表計入出席，並參與發言及表決；這項例外不能擴張到所有類型委員。",
+    "optionExplanations": [
+      "忽略機關代表兼任的例外",
+      "正確：包含法定代表的三項會議效果",
+      "錯誤排除出席計算與投票",
+      "合法代表可以表決"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第6條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2796",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2796,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "調處委員發現本件爭議結果會直接影響自己持有的土地權利。依第7條應如何處理？",
+    "options": [
+      "只要沒人請求迴避就可繼續",
+      "由其私人委任代表代為表決",
+      "自行迴避，不參與該案調處",
+      "說明理由後繼續投票"
+    ],
+    "answer": 2,
+    "solution": "第7條對委員自身有利害關係的議案設主動迴避義務。題設是其本人權利將受調處結果直接影響，因此應自行退出該案的調處，不以他人已提出申請為必要，也不能以揭露代替退出。",
+    "explanation": "第7條對委員自身有利害關係的議案設主動迴避義務。題設是其本人權利將受調處結果直接影響，因此應自行退出該案的調處，不以他人已提出申請為必要，也不能以揭露代替退出。",
+    "optionExplanations": [
+      "毋須等待當事人提出",
+      "不能用私人代表保留表決權",
+      "正確：是委員的積極自行迴避責任",
+      "揭露不是投票的豁免"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第7條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2797",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2797,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "地方本會希望在開會時聽取當事人意見，另有地政業務需要請相關機關說明。按第9條，通知與邀請如何區分？",
+    "options": [
+      "兩者都必須每次到場",
+      "當事人只在主委同意時可受通知",
+      "只通知機關，不通知當事人",
+      "應通知當事人列席，可按需要邀機關代表"
+    ],
+    "answer": 3,
+    "solution": "第9條把通知當事人列席陳述意見定為本會召開會議時應辦事項，至於邀請有關機關代表，依會議需要辦理。機關到場提供資料並不能替代對當事人的通知，也不是每案都必邀機關。",
+    "explanation": "第9條把通知當事人列席陳述意見定為本會召開會議時應辦事項，至於邀請有關機關代表，依會議需要辦理。機關到場提供資料並不能替代對當事人的通知，也不是每案都必邀機關。",
+    "optionExplanations": [
+      "把視需要邀請誤作必須",
+      "當事人列席通知不是單由主席自由決定",
+      "忽略當事人陳述程序",
+      "正確：分清通知義務與邀請裁量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第9條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2798",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2798,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "地方不動產糾紛調處委員會要對外發送正式函文。依第10條應以何者名義行文？",
+    "options": [
+      "直轄市或縣市政府",
+      "個案所在建物的管理委員會",
+      "主任委員私人名義",
+      "受調處申請人名義"
+    ],
+    "answer": 0,
+    "solution": "依第10條本會對外行文以直轄市或縣市政府名義為之。承辦及會議主持可能由機關不同人員執行，但公文對外名義是同一地方政府，不應與社區管理組織或案件當事人混淆。",
+    "explanation": "依第10條本會對外行文以直轄市或縣市政府名義為之。承辦及會議主持可能由機關不同人員執行，但公文對外名義是同一地方政府，不應與社區管理組織或案件當事人混淆。",
+    "optionExplanations": [
+      "正確：是條文明定的對外名義",
+      "公寓大廈組織並非行政調處本會",
+      "主持會議不等於以個人名義發文",
+      "申請人不代表行政機關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第10條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2799",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2799,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "縣政府擬設區域性調處委員會。甲為土地登記規則第84條第一次建物登記爭議，乙為住宅租賃條例的住宅租賃爭議。兩案已確屬第2條列舉，只問第12條區域性分會範圍。",
+    "options": [
+      "甲乙均不得列入",
+      "甲得列入，乙不在該條列舉",
+      "甲乙皆得列入",
+      "僅乙得列入"
+    ],
+    "answer": 1,
+    "solution": "第2條允許本辦法調處的項目多於第12條可分設區域性分會辦理的項目。甲屬第2條第25款，在第12條第24至26款範圍內；乙是第8款，不在第12條清單。不能從本辦法整體適用推定分會有權。",
+    "explanation": "第2條允許本辦法調處的項目多於第12條可分設區域性分會辦理的項目。甲屬第2條第25款，在第12條第24至26款範圍內；乙是第8款，不在第12條清單。不能從本辦法整體適用推定分會有權。",
+    "optionExplanations": [
+      "第25款確實屬分會授權",
+      "正確：比對兩項在分會授權清單的位置",
+      "錯將全部調處類型視為分會範圍",
+      "忽略第25款且誤納第8款"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第12條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2800",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2800,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "一件共有建物分割爭議在縣甲，兩造都住市乙。一造按第13條提出調處，應向哪一政府申請？",
+    "options": [
+      "對造現職所在地政府",
+      "雙方可任選任一政府",
+      "土地所在地的縣甲政府",
+      "申請人住所的市乙政府"
+    ],
+    "answer": 2,
+    "solution": "第13條的一般申請管轄以土地所在地的直轄市、縣市政府為準，不以當事人的住址或工作地點作判準。題設不動產在縣甲，雖然兩人都居於市乙，仍應向縣甲政府提出申請。",
+    "explanation": "第13條的一般申請管轄以土地所在地的直轄市、縣市政府為準，不以當事人的住址或工作地點作判準。題設不動產在縣甲，雖然兩人都居於市乙，仍應向縣甲政府提出申請。",
+    "optionExplanations": [
+      "工作地不是條文連結因素",
+      "不能由當事人任意指定政府",
+      "正確：以物之所在地作管轄依據",
+      "住址不改變所在地管轄"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第13條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2801",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2801,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "某案當事人一造申請調處，有二位對造、三位不同的權利關係人。就第13條規定的繕本，不含正本應按幾人提出？",
+    "options": [
+      "二人份",
+      "三人份",
+      "六人份",
+      "五人份"
+    ],
+    "answer": 3,
+    "solution": "第13條要求按對造及權利關係人的人數提出繕本。題目說二位是對造，三位是另外不同的權利關係人，因此數量為二加三共五份，不把申請人自身或所提交的那份正本列入。",
+    "explanation": "第13條要求按對造及權利關係人的人數提出繕本。題目說二位是對造，三位是另外不同的權利關係人，因此數量為二加三共五份，不把申請人自身或所提交的那份正本列入。",
+    "optionExplanations": [
+      "只數對造漏權利關係人",
+      "只權利人數漏對造",
+      "把申請人或正本也列入繕本",
+      "正確：兩類文件受送人相加共五"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第13條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2802",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2802,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "案件還在調處審查階段，建物位置與文件有差異，尚未正式召開調處會議。依第14條可做何種前置工作？",
+    "options": [
+      "可請不動產所在地登記機關派員勘測或召開前置會議",
+      "須先作結果才能安排勘測",
+      "只可請申請人自行測量並直接取代調處會議",
+      "一律等法院囑託後才能查勘"
+    ],
+    "answer": 0,
+    "solution": "第14條將審查排在召開調處會議之前，並允許審查時請不動產所在地登記機關先派員實地勘測或召開前置會議。前置查明與最終作成調處結果是不同階段，並不以法院先作囑託為要件。",
+    "explanation": "第14條將審查排在召開調處會議之前，並允許審查時請不動產所在地登記機關先派員實地勘測或召開前置會議。前置查明與最終作成調處結果是不同階段，並不以法院先作囑託為要件。",
+    "optionExplanations": [
+      "正確：是審查中的法定前置措施",
+      "倒置審查及結果先後",
+      "當事人自測不取代法定會議",
+      "條文未將勘測繫於法院囑託"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第14條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2803",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2803,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "調處申請的建物資料與登記簿不符，仍可補齊。依第15條，補正起點和期間何者正確？",
+    "options": [
+      "有誤立即駁回且不限期補正",
+      "政府書面敘明理由，申請人接到通知書日起十五日內補正",
+      "從政府發文日算七日",
+      "從首次申請送件起算三十日"
+    ],
+    "answer": 1,
+    "solution": "第15條將申請資料與登記資料不符列為補正事由，地方政府應以書面說明理由，申請人應在接到通知書日起十五日內補正。期限應區分收件、發文及收到補正通知三種日期。",
+    "explanation": "第15條將申請資料與登記資料不符列為補正事由，地方政府應以書面說明理由，申請人應在接到通知書日起十五日內補正。期限應區分收件、發文及收到補正通知三種日期。",
+    "optionExplanations": [
+      "未經通知不能把此項當立即駁回",
+      "正確：書面、起算點與十五日均正確",
+      "錯用發文日期和七日",
+      "首次收件不是補正期間的起點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第15條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2804",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2804,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "同一件申請調處的建物權利標的，已由一造向法院提起訴訟，法院尚未判決。依第16條如何處理調處申請？",
+    "options": [
+      "先並行調處，於開庭當日決定是否撤銷",
+      "只加收費用，仍須受理調處",
+      "應書面敘明理由駁回",
+      "須等法院確定判決後才可駁回"
+    ],
+    "answer": 2,
+    "solution": "第16條第4款把已訴請法院審理與已受確定判決、調解或和解效力所及列成並列事由。題目說同一標的已訴請法院，不必等待結果確定；對調處申請須以書面說明原因並駁回。",
+    "explanation": "第16條第4款把已訴請法院審理與已受確定判決、調解或和解效力所及列成並列事由。題目說同一標的已訴請法院，不必等待結果確定；對調處申請須以書面說明原因並駁回。",
+    "optionExplanations": [
+      "沒有先並行調處的流程",
+      "費用不改變法定駁回事由",
+      "正確：明文包含尚在法院審理中的案件",
+      "誤認另一種要件是必要"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第16條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2805",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2805,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "當事人因故不能親自到調處會議，其申請書已載明委任關係，擬由所委任的代理人到場。按第17條是否須另出具一份委託書？",
+    "options": [
+      "一律必再出具一份委託書",
+      "不准代理，任何情況均須本人到場",
+      "可請無委任關係的鄰居自行到場",
+      "不用，申請書已載明委任關係是例外"
+    ],
+    "answer": 3,
+    "solution": "第17條以本人攜帶身分證明親自出席為原則，不克出席可委託代理。另出具委託書一般用來證明代理，但若申請書已載明委任關係，條文有免出具委託書的安排；不是因此不需要有委任。",
+    "explanation": "第17條以本人攜帶身分證明親自出席為原則，不克出席可委託代理。另出具委託書一般用來證明代理，但若申請書已載明委任關係，條文有免出具委託書的安排；不是因此不需要有委任。",
+    "optionExplanations": [
+      "忽略明文例外",
+      "規定允許代理到會",
+      "免另附委託書並非允許無委任",
+      "正確：符合已載明委任關係的書件例外"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第17條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2806",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2806,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "調處機關已接受申請；一次勘核追加文件使排定會議超過三十日確有必要。第17條允許如何辦理？",
+    "options": [
+      "原則自接受申請日起三十日內辦理，必要時得依實際需要延長",
+      "一律從首次到場日算三十日",
+      "任何情況完全不得超過三十日",
+      "由一造自行延長主辦機關的期限"
+    ],
+    "answer": 0,
+    "solution": "第17條第2項以接受申請之日為辦理期間的起點，一般應於三十日內辦理。但因實際需要確有必要時，可以延長。延長不是每遇文件補充就由當事人自行決定，也不會將起點改成第一次到場。",
+    "explanation": "第17條第2項以接受申請之日為辦理期間的起點，一般應於三十日內辦理。但因實際需要確有必要時，可以延長。延長不是每遇文件補充就由當事人自行決定，也不會將起點改成第一次到場。",
+    "optionExplanations": [
+      "正確：吻合起算點、期限與法定例外",
+      "初次會議不是起點",
+      "忽略必要時得延長",
+      "單方當事人不具此權限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第17條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2807",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2807,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "建物權利調處會議有多數當事人，準備在進入實質調處前試行協議。兩造各最多能推舉多少人參加這一段試行協議？",
+    "options": [
+      "每一造均不設人數上限",
+      "各三人",
+      "合計三人",
+      "各二人"
+    ],
+    "answer": 1,
+    "solution": "第18條先讓當事人試行協議；有多數當事人時，兩造各得推舉一至三人。條文採每一造各自的上限，而非兩造共用三人。題目只問試行協議的代表人數，不是實際擁有人數。",
+    "explanation": "第18條先讓當事人試行協議；有多數當事人時，兩造各得推舉一至三人。條文採每一造各自的上限，而非兩造共用三人。題目只問試行協議的代表人數，不是實際擁有人數。",
+    "optionExplanations": [
+      "多人也仍有明列上限",
+      "正確：符合每造一至三人的安排",
+      "錯將各自名額加上共同上限",
+      "法定各造上限不是二人"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第18條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2808",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2808,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "兩造在調處現場自行達成協議。依第18條，委員會應如何形成該調處結果？",
+    "options": [
+      "只要承辦人隔天電話轉述",
+      "只口頭宣布，不需書面或簽章",
+      "依協議做成書面紀錄，當場朗讀，由當事人及調處委員簽名或蓋章",
+      "改由主席另作與協議無關的裁處"
+    ],
+    "answer": 2,
+    "solution": "第18條所設的協議成立路徑，是以當事人的協議作為調處結果，做成書面紀錄，朗讀後由當事人與調處委員簽名或蓋章。事後還有書面通知程序，不能把電話轉告或口頭結論當作完整紀錄。",
+    "explanation": "第18條所設的協議成立路徑，是以當事人的協議作為調處結果，做成書面紀錄，朗讀後由當事人與調處委員簽名或蓋章。事後還有書面通知程序，不能把電話轉告或口頭結論當作完整紀錄。",
+    "optionExplanations": [
+      "電話不能代替書面紀錄",
+      "明文要求簽名或蓋章",
+      "正確：協議、成文、朗讀和簽章均正確",
+      "成立後以該協議為結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第18條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2809",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2809,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "某不動產調處案的一造經兩次通知均未到場。卷內有相關資料及他造陳述，依第19條委員會要如何處理？",
+    "options": [
+      "等第三次缺席才准有任何決定",
+      "把到場方的請求毫無審查地全數接受",
+      "視為協議成立，按一造說法紀錄",
+      "依資料及當事人陳述意見裁處，作成調處結果"
+    ],
+    "answer": 3,
+    "solution": "第19條將試行協議未成立或任一造經兩次通知仍不到場列為應進入裁處的情形，委員會應依資料及已陳述意見作成結果。未到場不表示對方主張全部成立，也不能以缺席替代雙方合意。",
+    "explanation": "第19條將試行協議未成立或任一造經兩次通知仍不到場列為應進入裁處的情形，委員會應依資料及已陳述意見作成結果。未到場不表示對方主張全部成立，也不能以缺席替代雙方合意。",
+    "optionExplanations": [
+      "條文不要求等第三次",
+      "仍應審酌資料及陳述",
+      "缺席不等同試行協議成立",
+      "正確：兩次通知不到即適用裁處程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第19條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2810",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2810,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "當事人對調處裁處結果不服且題設無法律另定期限。只問依第19條的一般提出法院審理時限及被告身分。",
+    "options": [
+      "接到通知後十五日內，以對造人為被告",
+      "接到通知後三日內，以委員會為被告",
+      "自會議當日起十五日內，以登記機關為被告",
+      "由法院依職權自動開啟，不須當事人起訴"
+    ],
+    "answer": 0,
+    "solution": "第19條要求書面通知，原則上不服者自接到通知後十五日內以對造為被告訴請法院審理；提告後三日內另有送訴狀繕本的程序。須辨識兩個時限所針對事件，不應拿三日替換起訴期限。",
+    "explanation": "第19條要求書面通知，原則上不服者自接到通知後十五日內以對造為被告訴請法院審理；提告後三日內另有送訴狀繕本的程序。須辨識兩個時限所針對事件，不應拿三日替換起訴期限。",
+    "optionExplanations": [
+      "正確：起訴對象和十五日均正確",
+      "三日屬起訴後送繕本，且被告錯誤",
+      "起算點和被告類型都錯",
+      "非依職權自動提起"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第19條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2811",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2811,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "一方持調處紀錄提出登記，登記機關函詢後確認另一方已在法定期間內訴請法院審理。依第20條應如何處理此筆登記？",
+    "options": [
+      "視付款金額決定要不要准予登記",
+      "應駁回此項登記申請",
+      "仍依調處結果准予登記，等法院判出再說",
+      "只請提起訴訟者補繳費用"
+    ],
+    "answer": 1,
+    "solution": "第20條要求登記機關先函詢該管地方政府是否有訴請法院審理。若有一方在法定期間內提告，登記機關應駁回依調處紀錄提出的登記案；不是先照結果登記再把爭議留待法院處理。",
+    "explanation": "第20條要求登記機關先函詢該管地方政府是否有訴請法院審理。若有一方在法定期間內提告，登記機關應駁回依調處紀錄提出的登記案；不是先照結果登記再把爭議留待法院處理。",
+    "optionExplanations": [
+      "有無及時起訴而非金額是判準",
+      "正確：是期限內起訴的登記後果",
+      "與明文駁回相反",
+      "繳費不能消除提告效果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第20條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2812",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2812,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "調處結果涉及補償，沒有一造提起法院審理，申請人持紀錄辦登記。就第20條還要提供何種付款證明？",
+    "options": [
+      "調處會議通知所列時間",
+      "估價師的市價建議作為已付款證明",
+      "已受領或已提存的證明，並按規定聲明金額責任及簽名",
+      "尚未付款的口頭承諾"
+    ],
+    "answer": 2,
+    "solution": "第20條對有對價或補償的調處結果，要求申請登記時附已受領或已提存證明，並在申請書適當欄聲明如金額有誤由申請人自負法律責任且簽名。這項證明和是否起訴的查詢各自獨立。",
+    "explanation": "第20條對有對價或補償的調處結果，要求申請登記時附已受領或已提存證明，並在申請書適當欄聲明如金額有誤由申請人自負法律責任且簽名。這項證明和是否起訴的查詢各自獨立。",
+    "optionExplanations": [
+      "會議時間不能證明款項處理",
+      "估價不等同實際受領或提存",
+      "正確：符合證明、聲明及簽名三部分",
+      "承諾不是受領或提存證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第20條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2813",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2813,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "甲案為土地法建築基地租用爭議，年租金正好36萬元；乙案已確認屬租賃住宅市場發展及管理條例第16條的住宅租賃爭議。不含勘測，兩案調處費合計多少？",
+    "options": [
+      "0元",
+      "11,000元",
+      "14,000元",
+      "7,000元"
+    ],
+    "answer": 3,
+    "solution": "依第21條，土地法建築基地租用爭議屬第2條第5款，年租金超過18萬至36萬以下課7,000元，等於36萬仍在該級。乙屬第8款免收調處費，故合計7,000元。",
+    "explanation": "依第21條，土地法建築基地租用爭議屬第2條第5款，年租金超過18萬至36萬以下課7,000元，等於36萬仍在該級。乙屬第8款免收調處費，故合計7,000元。",
+    "optionExplanations": [
+      "錯將甲亦視為免收",
+      "將甲放入超過36萬的級距",
+      "乙不應另收7,000元",
+      "正確：費率區間及乙免收均正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第21條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2814",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2814,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "計畫練習案為共有物分割調處，有實地勘測，勘測實際支出3,000元。第21條規定的調處及勘測費合計應如何判？",
+    "options": [
+      "調處費15,000元，另核實付3,000元，合計18,000元",
+      "調處費15,000元已包含所有勘測費",
+      "只繳勘測費3,000元",
+      "不問勘測實支一律繳20,000元"
+    ],
+    "answer": 0,
+    "solution": "第21條對共有物分割調處以每案15,000元計，另有勘測時，勘測費由當事人核實支付。假定全案實支3,000元，兩費合計18,000元。這裡只算總額，不判兩造私下如何分擔。",
+    "explanation": "第21條對共有物分割調處以每案15,000元計，另有勘測時，勘測費由當事人核實支付。假定全案實支3,000元，兩費合計18,000元。這裡只算總額，不判兩造私下如何分擔。",
+    "optionExplanations": [
+      "正確：兩種費用分算再相加",
+      "條文另計實際勘測費",
+      "共有物分割並非免調處費",
+      "不存在此項一律定額"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第21條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2815",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2815,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "調處申請因法定事由遭駁回，申請人提出退費請求。先前承辦人已完成實地勘測；就已繳該次勘測費，哪一說法正確？",
+    "options": [
+      "只有申請人缺席才不能退",
+      "已實地勘測，這筆勘測費不退",
+      "駁回後必須全額退還勘測費",
+      "與調處費合併，不分是否實測一律退半"
+    ],
+    "answer": 1,
+    "solution": "第21條雖就駁回或開會前撤回等情形定退費處理，但又就已經實地辦理勘測的個案明定，其所繳納的勘測費不退。題設只問已完成的實地勘測費，不能拿一般費用退還原則抵銷特別限制。",
+    "explanation": "第21條雖就駁回或開會前撤回等情形定退費處理，但又就已經實地辦理勘測的個案明定，其所繳納的勘測費不退。題設只問已完成的實地勘測費，不能拿一般費用退還原則抵銷特別限制。",
+    "optionExplanations": [
+      "不退的要件在於已實勘",
+      "正確：符合實地勘測不退的特別規定",
+      "駁回不消滅既有實勘費",
+      "沒有一律退還一半的費率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第21條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2816",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2816,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "建築師事務所協助查詢不動產調處申請書及調處紀錄的法定統一格式。依第22條由何者制定？",
+    "options": [
+      "個案登記地政事務所任意另定",
+      "地方不動產經紀業公會",
+      "中央地政機關",
+      "各申請人自行決定"
+    ],
+    "answer": 2,
+    "solution": "第22條把調處申請書及調處紀錄的格式制定權交給中央地政機關。個案是地方政府或區域性委員會辦理，不等於當地可以自行創設不同法定格式，更不能改由申請人或專業公會決定。",
+    "explanation": "第22條把調處申請書及調處紀錄的格式制定權交給中央地政機關。個案是地方政府或區域性委員會辦理，不等於當地可以自行創設不同法定格式，更不能改由申請人或專業公會決定。",
+    "optionExplanations": [
+      "把個案辦理權混同格式制定權",
+      "公會不是中央地政機關",
+      "正確：格式制定者有條文明定",
+      "申請人非格式制定機關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第22條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2817",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2817,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "不動產糾紛行政調處",
+    "question": "某件明屬第2條第25款的建物所有權第一次登記爭議，當事人問是否一定要其中一造自行提出調處申請才可能立案。依第13條何者正確？",
+    "options": [
+      "這類爭議一律禁止機關主動移送",
+      "可由工程承攬人以承攬商名義主動移送",
+      "須先取得原設計建築師的移送命令",
+      "該管登記機關或地方政府得主動移送調處"
+    ],
+    "answer": 3,
+    "solution": "第13條除一造提出申請的路徑外，對第2條第2、3及第9至26款允許該管登記機關或直轄市、縣市政府主動移送。第25款在列，這是機關的行政權限，與有無負責工程設計及施工的人無關。",
+    "explanation": "第13條除一造提出申請的路徑外，對第2條第2、3及第9至26款允許該管登記機關或直轄市、縣市政府主動移送。第25款在列，這是機關的行政權限，與有無負責工程設計及施工的人無關。",
+    "optionExplanations": [
+      "誤把一造申請當成唯一途徑",
+      "承攬商不是該項移送機關",
+      "原建築師不是調處移送的決定機關",
+      "正確：第25款在容許主動移送區間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法（民國 112/09/26 修正版，自發布日施行；第 23 條所列 107/04/02 修正另自 107/06/27 施行）。",
+    "explanationSources": [
+      {
+        "title": "直轄市縣（市）不動產糾紛調處委員會設置及調處辦法第13條（112/09/26）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000077&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2387",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2387,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "一個機械續接鋼筋教具由左鋼筋、套筒及右鋼筋組成，沒有並聯分支。軸向試驗機在兩端施加等大反向拉力。哪個說法可描述慢速穩態時的力？",
+    "options": [
+      "三個零件一定有完全相同的總伸長",
+      "各截面的軸力合量相同，各材料及接頭變形可以不同",
+      "套筒承受兩倍試驗力，因兩端同時拉",
+      "兩端的力向量相消因此桿內沒有拉力"
+    ],
+    "answer": 1,
+    "solution": "對串聯力路上任一截面取自由體，都要平衡同一端試驗機的拉力；因此各位置傳遞的合量相同，並不代表應力或變形相同。機械接合處的接觸剛度及不同的材料面積仍會改變局部變形。",
+    "explanation": "對串聯力路上任一截面取自由體，都要平衡同一端試驗機的拉力；因此各位置傳遞的合量相同，並不代表應力或變形相同。機械接合處的接觸剛度及不同的材料面積仍會改變局部變形。",
+    "optionExplanations": [
+      "不同長度及剛度可產生不同伸長",
+      "正確：平衡約束總軸力而非各元件變形",
+      "截面內力不是把兩端相反作用的大小相加",
+      "整組外力平衡不表示內部無拉力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM A1034/A1034M-24：鋼筋機械續接總成的試驗與性能範圍",
+        "url": "https://store.astm.org/a1034_a1034m-24.html"
+      },
+      {
+        "title": "ISO 15835-1：鋼筋機械續接器與組件適用範圍",
+        "url": "https://www.iso.org/standard/67967.html"
+      },
+      {
+        "title": "ISO 15835-2：鋼筋機械續接的試驗方法",
+        "url": "https://www.iso.org/standard/67968.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2388",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2388,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "兩條同直徑鋼筋採相同型號續接器，試驗比對記錄機頭位移。甲試件外露鋼筋較長、乙較短，兩件的受力區皆彈性。若只看甲的機頭位移較大，可否稱甲套筒殘餘滑移較大？",
+    "options": [
+      "不可以，量測混合外露桿伸長、設備柔度及接頭位移，且非卸載殘餘",
+      "可以，任一拉伸量都叫殘餘滑移",
+      "不可以，因較長的鋼筋一律較剛所以位移應為零",
+      "可以，套筒型號同一便能抹除長度影響"
+    ],
+    "answer": 0,
+    "solution": "機頭位移量到整段試驗系統，而外露鋼筋較長時，同軸力下也會多出一些彈性伸長。接頭的殘餘滑移需要在合適標距與經指定卸載或回到參考力後判讀，不能由受力中機頭讀數直接得到。",
+    "explanation": "機頭位移量到整段試驗系統，而外露鋼筋較長時，同軸力下也會多出一些彈性伸長。接頭的殘餘滑移需要在合適標距與經指定卸載或回到參考力後判讀，不能由受力中機頭讀數直接得到。",
+    "optionExplanations": [
+      "正確：正確分離量測範圍及卸載前後狀態",
+      "受載伸長不等同卸載殘餘位移",
+      "長桿在同截面同材質下軸向剛度較小",
+      "續接器相同不會抹除桿身幾何差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM A1034/A1034M-24：鋼筋機械續接總成的試驗與性能範圍",
+        "url": "https://store.astm.org/a1034_a1034m-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2389",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2389,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "教學拉伸試件的跨續接器量測標距，在力增量 120 kN 下共增加 0.48 mm。其中受力方向上的未續接鋼筋段合計長 180 mm，E＝200 GPa、A＝600 mm²。只依一維線彈性模型扣除裸桿貢獻，接頭區對該標距的額外伸長為何？",
+    "options": [
+      "0.18 mm",
+      "0.66 mm",
+      "0.48 mm",
+      "0.30 mm"
+    ],
+    "answer": 3,
+    "solution": "裸桿段的力乘有效長再除以彈性模數和截面面積，得零點一八毫米。跨續接器的既定量測標距已包含這份裸桿變形，所以要從零點四八毫米扣掉它，得到零點三零毫米的接頭區額外伸長。",
+    "explanation": "裸桿段的力乘有效長再除以彈性模數和截面面積，得零點一八毫米。跨續接器的既定量測標距已包含這份裸桿變形，所以要從零點四八毫米扣掉它，得到零點三零毫米的接頭區額外伸長。",
+    "optionExplanations": [
+      "這是待扣除的裸桿貢獻",
+      "對已包含的變形又多加一次",
+      "沒有從總伸長分離裸桿貢獻",
+      "正確：扣除標距內已包含的裸桿力變形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM A1034/A1034M-24：鋼筋機械續接總成的試驗與性能範圍",
+        "url": "https://store.astm.org/a1034_a1034m-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2390",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2390,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "接頭卸回參考拉力時的兩個對側位移通道，本應同時取樣。資料顯示左側取樣在卸載到達參考值時，右側卻早一秒，當時試件仍在放鬆；位移不同。哪個改正最必要？",
+    "options": [
+      "先保留讀值差，直接宣稱套筒形成偏心",
+      "只要量具裝在對側，時間無須一致",
+      "同步選取兩側都在同一參考荷載時的讀數再作比較",
+      "直接把數值相加以消除漏時差"
+    ],
+    "answer": 2,
+    "solution": "對側讀值的差可能反映彎曲或其他不均勻變形，但若取樣不在同一荷載或時刻，差值也包含卸載期間的真實位移改變。應先重設比較條件並同步對時，再判斷差量來自幾何還是資料時序。",
+    "explanation": "對側讀值的差可能反映彎曲或其他不均勻變形，但若取樣不在同一荷載或時刻，差值也包含卸載期間的真實位移改變。應先重設比較條件並同步對時，再判斷差量來自幾何還是資料時序。",
+    "optionExplanations": [
+      "時間錯置本身就能帶來讀值差",
+      "位置對稱不能抵消不同時刻的瞬態變化",
+      "正確：先排除兩通道的載入時刻不一致",
+      "加總不會自動消除時序誤差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caltrans：鋼筋續接試驗資料中的跨接頭總滑移與對向位移量測",
+        "url": "https://mets.dot.ca.gov/aml/CTAMLAuthorizationCriteria.php?amlid=77"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2391",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2391,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "一個續接教具單次慢慢拉到高荷載，量到的高荷載伸長很小。要回答「做若干次拉壓反轉後是否有累積滑移」，還缺什麼？",
+    "options": [
+      "只要知道單次試驗荷載的最大值即可",
+      "具代表性的循環順序及跨接頭的同基準變形歷程",
+      "更清楚的套筒包裝圖即可",
+      "把單次伸長除以套筒長度就能預知循環殘餘"
+    ],
+    "answer": 1,
+    "solution": "單調受力與拉壓往復會讓螺紋或接觸面經歷不同的接觸方向與就位條件。某次受力下伸長小，不等於反轉後一定沒有殘位；判斷累積滑移須有循環的來回變形和相同參考基準。",
+    "explanation": "單調受力與拉壓往復會讓螺紋或接觸面經歷不同的接觸方向與就位條件。某次受力下伸長小，不等於反轉後一定沒有殘位；判斷累積滑移須有循環的來回變形和相同參考基準。",
+    "optionExplanations": [
+      "峰值不代表整個循環路徑",
+      "正確：捕捉需要的載重路徑和接頭區位移",
+      "包裝資訊不能量到反覆行為",
+      "單點伸長率不含卸載或反轉資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM A1034/A1034M-24：鋼筋機械續接總成的試驗與性能範圍",
+        "url": "https://store.astm.org/a1034_a1034m-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2392",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2392,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "同一續接試件的初始基準在小拉力 10 kN 時讀 0.04 mm，受拉高點時讀 0.41 mm，卸回 10 kN 後讀 0.12 mm。若題設以「同一基準力下的位移差」定義殘餘位移，其值為何？",
+    "options": [
+      "0.08 mm",
+      "0.29 mm",
+      "0.37 mm",
+      "0.12 mm"
+    ],
+    "answer": 0,
+    "solution": "兩個位移讀數要在相同參考力比較，才能排除變換試驗力所帶來的可回復伸長。最後回到十千牛頓時減去原先在十千牛頓時的讀值，零點一二減零點零四，得到零點零八毫米。",
+    "explanation": "兩個位移讀數要在相同參考力比較，才能排除變換試驗力所帶來的可回復伸長。最後回到十千牛頓時減去原先在十千牛頓時的讀值，零點一二減零點零四，得到零點零八毫米。",
+    "optionExplanations": [
+      "正確：比較前後同一參考力的位移",
+      "是高載點卸回時的位移差",
+      "是基準開始升到最高載位移差",
+      "只是回到參考荷載時的絕對讀值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caltrans：鋼筋續接試驗資料中的跨接頭總滑移與對向位移量測",
+        "url": "https://mets.dot.ca.gov/aml/CTAMLAuthorizationCriteria.php?amlid=77"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2393",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2393,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "教學用直徑不同的兩支鋼筋透過同一型轉徑續接器，在一維中承同一軸力。兩支鋼筋材質與有效直段長相同，名目面積比為 2:3，而且鋼材仍線彈性。只比較裸筋各段的彈性伸長，較小截面是較大截面的幾倍？",
+    "options": [
+      "1 倍",
+      "2.25 倍",
+      "1.5 倍",
+      "2/3 倍"
+    ],
+    "answer": 2,
+    "solution": "兩支裸筋同力同長且材料模數相同，所以它們的伸長與各自的截面面積成反比。較小截面對較大截面的伸長比是三除二，即一點五倍。題目沒有加入續接區的局部變形，不能用筒身外形來替代鋼筋面積。",
+    "explanation": "兩支裸筋同力同長且材料模數相同，所以它們的伸長與各自的截面面積成反比。較小截面對較大截面的伸長比是三除二，即一點五倍。題目沒有加入續接區的局部變形，不能用筒身外形來替代鋼筋面積。",
+    "optionExplanations": [
+      "等力不會讓不同面積的段落等伸長",
+      "有效面積已提供，無須把它再平方",
+      "正確：同力同模數下依名目面積反比比較柔度",
+      "把伸長與面積的反比弄成正比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM A1034/A1034M-24：鋼筋機械續接總成的試驗與性能範圍",
+        "url": "https://store.astm.org/a1034_a1034m-24.html"
+      },
+      {
+        "title": "ISO 15835-1：鋼筋機械續接器與組件適用範圍",
+        "url": "https://www.iso.org/standard/67967.html"
+      },
+      {
+        "title": "ISO 15835-2：鋼筋機械續接的試驗方法",
+        "url": "https://www.iso.org/standard/67968.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2394",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2394,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "某示意圖把外觀較粗的續接器用一段材料完全一樣、而且截面和裸筋相同的一維桿取代。只有總拉力資料，沒有位移或試驗曲線。哪個結果不應聲稱已被準確推得？",
+    "options": [
+      "整個試件串聯力路中的軸力合量可由整體平衡找到",
+      "若載重固定可畫出整體受力路徑",
+      "接頭位移資料還需要量測或標定",
+      "接頭有就位、螺紋或接觸柔度時的局部相對位移"
+    ],
+    "answer": 3,
+    "solution": "簡化桿能依平衡傳同樣的軸力，但若它沒有表示螺紋、介面或組立的局部變柔，力相同也是可能有不同相對變位。要得到額外接頭位移，須有量測可比的標距資料或相容的接頭模型。",
+    "explanation": "簡化桿能依平衡傳同樣的軸力，但若它沒有表示螺紋、介面或組立的局部變柔，力相同也是可能有不同相對變位。要得到額外接頭位移，須有量測可比的標距資料或相容的接頭模型。",
+    "optionExplanations": [
+      "軸力合量仍可用自由體平衡求取",
+      "幾何和力路資訊不等於已測得局部位移",
+      "這是對缺少資料的適當補充",
+      "正確：此模型沒有局部接合變形的獨立依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM A1034/A1034M-24：鋼筋機械續接總成的試驗與性能範圍",
+        "url": "https://store.astm.org/a1034_a1034m-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2395",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2395,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "教具續接測試中，跨接頭位移計顯示初期加載後的卸載斜率近乎平行於第一次加載斜率，但回到同一低荷載時整條曲線水平偏移。最合理的陳述為何？",
+    "options": [
+      "可回復剛度未顯著變，但跨接頭留下位移偏移",
+      "同斜率就代表沒有任何接頭位移",
+      "水平偏移證明所有斷面已失去承載力",
+      "斜率相近表示本次荷載必是上一次的兩倍"
+    ],
+    "answer": 0,
+    "solution": "線段的斜率主要描述該路段每新增位移對應的力改變，水平偏移則描述在同一力水準下位置已不同。兩者是不同特徵，所以可有接近的卸載剛度但仍有殘位；不宜把斜率相同當作沒有滑移證據。",
+    "explanation": "線段的斜率主要描述該路段每新增位移對應的力改變，水平偏移則描述在同一力水準下位置已不同。兩者是不同特徵，所以可有接近的卸載剛度但仍有殘位；不宜把斜率相同當作沒有滑移證據。",
+    "optionExplanations": [
+      "正確：分開剛度及在基準力下的截距變化",
+      "相同斜率仍可以有不同的水平原點",
+      "水平偏移單一特徵不是全斷面失效的證據",
+      "斜率相近不定出荷載最大值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM A1034/A1034M-24：鋼筋機械續接總成的試驗與性能範圍",
+        "url": "https://store.astm.org/a1034_a1034m-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2396",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2396,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "試件甲在套筒之外的鋼筋桿身斷裂，乙則在套筒接合處發生相對拔出；各試件峰值力相同。哪句報告最適當？",
+    "options": [
+      "峰值相同足以把破壞位置合併成同一類",
+      "套筒外斷裂證明任何型號在任何工況都不會失效",
+      "接合處拔出與母材斷裂都是儀器讀值錯誤",
+      "峰值雖同，但控制破壞模式不同，應連同破壞位置和變形曲線說明"
+    ],
+    "answer": 3,
+    "solution": "峰值只描述試件最大曾承受的力，不指明力路在哪裡中斷，也不保證變形能力相同。一件在桿身破裂、另一件於接合處拔出，代表控制機制不同；應分別記錄，不能憑一項力幅就宣稱機械行為等價。",
+    "explanation": "峰值只描述試件最大曾承受的力，不指明力路在哪裡中斷，也不保證變形能力相同。一件在桿身破裂、另一件於接合處拔出，代表控制機制不同；應分別記錄，不能憑一項力幅就宣稱機械行為等價。",
+    "optionExplanations": [
+      "兩處可由不同的失效機理控制",
+      "外斷只代表該試件在該荷載路徑",
+      "題目所述可為實際的破壞觀測",
+      "正確：相同抗力數值不能代替破壞模式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM A1034/A1034M-24：鋼筋機械續接總成的試驗與性能範圍",
+        "url": "https://store.astm.org/a1034_a1034m-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2397",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2397,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "甲乙兩個機械續接教具具有同一高荷載值、同一位移極值。甲在一次穩定循環中形成較大的力－位移圈面積，乙較小。若同一位移定義、可比循環，較大面積代表哪個量較大？",
+    "options": [
+      "外露鋼筋的名目面積必較大",
+      "單次循環中測試標距所見的耗能",
+      "最高荷載必比另一件大",
+      "軸力仍為零，因升卸兩段向量相消"
+    ],
+    "answer": 1,
+    "solution": "閉合曲線裡力對位移的積分是一次循環中未還回的機械功。若循環口徑與位移量測範圍相同，較大圈面積表示該範圍的耗能較大；兩個試件可以有一樣的峰值卻走不同的載入和卸載路徑。",
+    "explanation": "閉合曲線裡力對位移的積分是一次循環中未還回的機械功。若循環口徑與位移量測範圍相同，較大圈面積表示該範圍的耗能較大；兩個試件可以有一樣的峰值卻走不同的載入和卸載路徑。",
+    "optionExplanations": [
+      "曲線面積不能唯一反推鋼筋面積",
+      "正確：圈面積代表同週期淨能量",
+      "題中已給相同最高荷載",
+      "往復力並非所有時刻為零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "內華達大學雷諾分校：機械式鋼筋續接與受彎構件的循環實驗研究",
+        "url": "https://scholarwolf.unr.edu/server/api/core/bitstreams/a44ecb47-e705-4f96-9ceb-46b5a7e90c94/content"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2398",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2398,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "試驗資料同時有「跨接頭位移」和「裸筋對照試件的相應變形」。循環中某階段位移差在往、返兩段改變方向。若要報告「續接區額外殘位」，哪項差量最適合？",
+    "options": [
+      "將裸筋對照從報告刪除，因為它不是套筒",
+      "只減掉兩試件的力值，直接作為位移",
+      "比較在共同參考荷載的前後狀態，並依標距口徑扣除對照的相應殘位",
+      "取正負峰值間總移動距離直接當殘位"
+    ],
+    "answer": 2,
+    "solution": "要把殘位歸給接頭，須先在同一參考荷載把試驗前後的跨接頭變位相減，再檢查對照裸筋在可比標距與路徑的相應殘位。這能避免把共同的母材或夾持變形一概列入套筒滑移。",
+    "explanation": "要把殘位歸給接頭，須先在同一參考荷載把試驗前後的跨接頭變位相減，再檢查對照裸筋在可比標距與路徑的相應殘位。這能避免把共同的母材或夾持變形一概列入套筒滑移。",
+    "optionExplanations": [
+      "對照可用來辨認裸筋或共同夾持因素",
+      "力值的量綱不是位移",
+      "正確：同一參考荷載與對照標距可辨認額外殘位",
+      "峰間距離混入了往返可回復變形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caltrans：鋼筋續接試驗資料中的跨接頭總滑移與對向位移量測",
+        "url": "https://mets.dot.ca.gov/aml/CTAMLAuthorizationCriteria.php?amlid=77"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2399",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2399,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "一件示意樓層預鑄接頭的研究同時有裸露續接總成和嵌入混凝土構件兩種測試。何者是較嚴謹的關係？",
+    "options": [
+      "只要裸露件通過一次拉伸，就必已對全部構件受力及規範取得認證",
+      "裸露件資料沒有任何工程用途",
+      "只需用整體試件最大力，即可反向求每個螺紋的真實接觸力",
+      "裸露試件提供接頭自身線索，但整體構件還有周圍配筋、混凝土與變形相容"
+    ],
+    "answer": 3,
+    "solution": "單一續接總成可揭示接頭軸力、滑移及變形等反應，但整體構件中的配筋層次、混凝土拘束與受力邊界會改變力流及局部變形。兩類資料可以互補，不應用其中一類直接取代另一類的所有結論。",
+    "explanation": "單一續接總成可揭示接頭軸力、滑移及變形等反應，但整體構件中的配筋層次、混凝土拘束與受力邊界會改變力流及局部變形。兩類資料可以互補，不應用其中一類直接取代另一類的所有結論。",
+    "optionExplanations": [
+      "試驗合格範圍不能如此擴張",
+      "裸露試件仍可提供許多接頭機理",
+      "整體反力不能唯一反解螺紋局部接觸分布",
+      "正確：精確區分接頭性能與構件行為"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "內華達大學雷諾分校：機械式鋼筋續接與受彎構件的循環實驗研究",
+        "url": "https://scholarwolf.unr.edu/server/api/core/bitstreams/a44ecb47-e705-4f96-9ceb-46b5a7e90c94/content"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2400",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2400,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "一根機械續接總成已受相同軸拉力，續接區比相鄰裸筋剛。若量測視窗整段長度相同，分別以續接區與裸筋為中心，哪個推論較穩妥？",
+    "options": [
+      "較硬位置只要力不變便一定較軟",
+      "平均應變可能不同，且需保留各視窗涵蓋比例和局部作用",
+      "鋼筋兩端力一樣，所以任意視窗平均應變一樣",
+      "因兩個標距一樣長，材料差異會自動抵銷"
+    ],
+    "answer": 1,
+    "solution": "同樣的軸力只保證局部力合量相同；若局部剛度異質，應變分布也會不同。平均標距跨過多長的接頭、多少裸筋，都能影響所得平均值，因此不能以標距長相同就完全忽略視窗的位置。",
+    "explanation": "同樣的軸力只保證局部力合量相同；若局部剛度異質，應變分布也會不同。平均標距跨過多長的接頭、多少裸筋，都能影響所得平均值，因此不能以標距長相同就完全忽略視窗的位置。",
+    "optionExplanations": [
+      "剛度較大不因此變為較小",
+      "正確：同長量測視窗仍具有不同的材性組成",
+      "軸力相同不等於變形相同",
+      "平均化不會把異質分布消除成同值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM A1034/A1034M-24：鋼筋機械續接總成的試驗與性能範圍",
+        "url": "https://store.astm.org/a1034_a1034m-24.html"
+      },
+      {
+        "title": "ISO 15835-1：鋼筋機械續接器與組件適用範圍",
+        "url": "https://www.iso.org/standard/67967.html"
+      },
+      {
+        "title": "ISO 15835-2：鋼筋機械續接的試驗方法",
+        "url": "https://www.iso.org/standard/67968.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2401",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2401,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "對未受彎的理想試件，試驗報告給機頭位移 0.90 mm、獨立確認機台和夾具的彈性變形共 0.15 mm、該同一載點跨接頭的局部位移計讀 0.55 mm。何者是正確數值與意義？",
+    "options": [
+      "試件端到端變形一定等於 0.55 mm",
+      "試件端到端變形約 0.15 mm",
+      "試件端到端變形約 0.75 mm，不是局部位移計讀值",
+      "試件端到端變形約 0.90 mm"
+    ],
+    "answer": 2,
+    "solution": "機頭移動同時包含機台與試件，先扣機台和夾具的零點一五毫米後，才有試件兩端之間的零點七五毫米。局部跨接頭讀值另外代表較短範圍，可能與端到端結果不同但不因此矛盾。",
+    "explanation": "機頭移動同時包含機台與試件，先扣機台和夾具的零點一五毫米後，才有試件兩端之間的零點七五毫米。局部跨接頭讀值另外代表較短範圍，可能與端到端結果不同但不因此矛盾。",
+    "optionExplanations": [
+      "局部量測沒有包含全部試件長度",
+      "設備變形不是整支試件變形",
+      "正確：扣除同一路徑的設備變形並保留標距區別",
+      "零點九零包含機台與夾具"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM A1034/A1034M-24：鋼筋機械續接總成的試驗與性能範圍",
+        "url": "https://store.astm.org/a1034_a1034m-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2402",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2402,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "某接合件產品文件只描述能用端面頂住傳壓，沒有提供張拉接合的證據。作概念構件模型，哪種處理最合適？",
+    "options": [
+      "不將它列為已證實的反向張拉力路，另核對接頭類別和試驗",
+      "任何能傳壓的端面都必能承受同等拉力",
+      "一有套筒字樣便具備雙向承載",
+      "只要混凝土存在，接頭型式可以不分"
+    ],
+    "answer": 0,
+    "solution": "端面直接接觸能向相鄰鋼筋傳遞壓力，但若無牽引連接，兩端分開時便不能依接觸抗拉。具有外形相似的套筒不代表張壓性能相同，應把適用接頭類別、受力方向與可核實的試驗範圍對上。",
+    "explanation": "端面直接接觸能向相鄰鋼筋傳遞壓力，但若無牽引連接，兩端分開時便不能依接觸抗拉。具有外形相似的套筒不代表張壓性能相同，應把適用接頭類別、受力方向與可核實的試驗範圍對上。",
+    "optionExplanations": [
+      "正確：正確將功能認定限於已知證據",
+      "單向接觸不能自動承受張力",
+      "名稱與外形不能證明雙向力路",
+      "混凝土不會自動把全部接頭功能變成一樣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM A1034/A1034M-24：鋼筋機械續接總成的試驗與性能範圍",
+        "url": "https://store.astm.org/a1034_a1034m-24.html"
+      },
+      {
+        "title": "ISO 15835-1：鋼筋機械續接器與組件適用範圍",
+        "url": "https://www.iso.org/standard/67967.html"
+      },
+      {
+        "title": "ISO 15835-2：鋼筋機械續接的試驗方法",
+        "url": "https://www.iso.org/standard/67968.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2403",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2403,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "一次假想接頭循環中，以共同參考力測得第 1、2、3 次卸載後的累積位移相對初值依序為 0.04、0.07、0.08 mm。若位移正向定義固定，下列何者與資料相符？",
+    "options": [
+      "三次累積應把 0.04、0.07、0.08 再相加",
+      "第 2、3 次各新增 0.03 及 0.01 mm，新增量下降",
+      "每次都增 0.08 mm",
+      "第 3 次比第 2 次少了 0.01 mm 的累積位移"
+    ],
+    "answer": 1,
+    "solution": "這些數值是每次相對原始基準的累積讀值，而非每個循環分開計的增量。第二次新增量為零點零七減零點零四，第三次為零點零八減零點零七；累積值仍增加，但每次新增加的量變小。",
+    "explanation": "這些數值是每次相對原始基準的累積讀值，而非每個循環分開計的增量。第二次新增量為零點零七減零點零四，第三次為零點零八減零點零七；累積值仍增加，但每次新增加的量變小。",
+    "optionExplanations": [
+      "將已經含前一循環的讀數重複相加",
+      "正確：先由累積相減求每一循環的增量",
+      "只使用了最後一筆累積量",
+      "第三筆大於第二筆，非累積減少"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caltrans：鋼筋續接試驗資料中的跨接頭總滑移與對向位移量測",
+        "url": "https://mets.dot.ca.gov/aml/CTAMLAuthorizationCriteria.php?amlid=77"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2404",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2404,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "一份研究工作紙要求兩個試件被比較的不是峰值，而是跨接頭標距在荷載保持在某特定拉力 60 秒時的相對位移。甲讀數在剛達拉力時保存，乙在保持 60 秒後才保存。哪個結論可信？",
+    "options": [
+      "保壓時間對接頭位移不可能有任何影響",
+      "可以忽略甲乙時間，直接由兩點建立卸載曲線",
+      "兩讀值時點不同，不可直接當成相同荷載時程下的黏結變形比較",
+      "兩件的荷載數字相同便可完整比較"
+    ],
+    "answer": 2,
+    "solution": "同荷載並不保證兩件已經歷同樣長的持續時間，可能還有接合就位、時變效應或設備回應。比較題定保壓結果須保留剛達與維持六十秒的時點差，否則變形之差無法清楚歸給不同的續接性能。",
+    "explanation": "同荷載並不保證兩件已經歷同樣長的持續時間，可能還有接合就位、時變效應或設備回應。比較題定保壓結果須保留剛達與維持六十秒的時點差，否則變形之差無法清楚歸給不同的續接性能。",
+    "optionExplanations": [
+      "量測需檢查可能的延時就位或蠕變",
+      "不同試件的兩單點不是一次卸載路徑",
+      "正確：對齊荷載與維持時間兩項條件",
+      "只有荷載相同不等於完整試驗狀態相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM A1034/A1034M-24：鋼筋機械續接總成的試驗與性能範圍",
+        "url": "https://store.astm.org/a1034_a1034m-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2405",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2405,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "一份連接性能調查用不同批次的基材與同型套筒試驗。加工端的螺紋幾何及裝配狀態不明。可否只記套筒的產品型號，就把每根結果全部當成一批同條件試驗？",
+    "options": [
+      "可以，試驗永遠只量金屬套筒本體",
+      "可以，任何鋼筋都因套筒一樣而有相同屈服力",
+      "只能保留產品重量，其餘記錄無關",
+      "不可；機械續接是成套性能，需保留鋼筋批次、加工和有效組裝資訊"
+    ],
+    "answer": 3,
+    "solution": "續接機構包括鋼筋、配合端部、套筒以及必要的中間材料，實際荷載須跨這些介面。就算套筒型號相同，只要配合鋼筋或加工狀態不同，就可能改變力位移及破壞模式，不能以產品名替代組裝條件。",
+    "explanation": "續接機構包括鋼筋、配合端部、套筒以及必要的中間材料，實際荷載須跨這些介面。就算套筒型號相同，只要配合鋼筋或加工狀態不同，就可能改變力位移及破壞模式，不能以產品名替代組裝條件。",
+    "optionExplanations": [
+      "不是只量拆下的套筒",
+      "不同鋼筋批次或面積會影響母材抗力",
+      "產品重量不能重建接頭試件狀態",
+      "正確：辨認性能對象是配合後的完整續接"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM A1034/A1034M-24：鋼筋機械續接總成的試驗與性能範圍",
+        "url": "https://store.astm.org/a1034_a1034m-24.html"
+      },
+      {
+        "title": "ISO 15835-1：鋼筋機械續接器與組件適用範圍",
+        "url": "https://www.iso.org/standard/67967.html"
+      },
+      {
+        "title": "ISO 15835-2：鋼筋機械續接的試驗方法",
+        "url": "https://www.iso.org/standard/67968.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2406",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2406,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "假想鋼筋續接的局部教學模型，第一側桿件已從 90 kN 軸力降到接合區下一站的 30 kN；這兩站之間沒有其他載入。若只以軸向平衡討論，「60 kN」表示什麼？",
+    "options": [
+      "在這兩站間已從桿件轉進套筒等其他局部介面路徑的合軸力",
+      "整個試件兩端的反力必從九十變成三十",
+      "套筒在任一截面都獨自承受完全相同六十",
+      "六十可直接當成每平方毫米的剪應力"
+    ],
+    "answer": 0,
+    "solution": "這兩站都畫在鋼筋這一個局部子構件上，其軸力減少值只能由兩截面之間的介面或其他局部接合路徑平衡。題未提供有效接觸面積及分布，所以只能用六十千牛頓描述轉移合量，不能直接成為局部應力。",
+    "explanation": "這兩站都畫在鋼筋這一個局部子構件上，其軸力減少值只能由兩截面之間的介面或其他局部接合路徑平衡。題未提供有效接觸面積及分布，所以只能用六十千牛頓描述轉移合量，不能直接成為局部應力。",
+    "optionExplanations": [
+      "正確：以子構件自由體定位力轉移",
+      "整個試件總軸力仍由兩端固定外力控制",
+      "套筒的分攤可沿長度變化",
+      "力量和應力是不同量綱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "內華達大學雷諾分校：機械式鋼筋續接與受彎構件的循環實驗研究",
+        "url": "https://scholarwolf.unr.edu/server/api/core/bitstreams/a44ecb47-e705-4f96-9ceb-46b5a7e90c94/content"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2407",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2407,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "若把含續接器的一支鋼筋做無額外支承的單次自由拉伸，接頭主要受軸力。若實際建築出現軸力和局部彎曲同時存在，哪個回答較嚴謹？",
+    "options": [
+      "套筒是圓形就使彎矩永遠為零",
+      "力方向越複雜，越不必在資料上註記邊界",
+      "軸拉伸資料不會自動描述軸拉與彎曲交互作用，需要別的支持證據",
+      "任何軸向拉伸試驗已包含所有彎曲、剪切與疲勞工況"
+    ],
+    "answer": 2,
+    "solution": "純軸拉伸測試建立的是該邊界條件下的行為；局部彎曲會讓接頭周圍應力和接觸分布變得不均。除非有相應試驗、分析或其他足以支持的資料，不可把單一軸拉試驗外推到所有載重組合。",
+    "explanation": "純軸拉伸測試建立的是該邊界條件下的行為；局部彎曲會讓接頭周圍應力和接觸分布變得不均。除非有相應試驗、分析或其他足以支持的資料，不可把單一軸拉試驗外推到所有載重組合。",
+    "optionExplanations": [
+      "圓形外觀不會消除外來偏心力矩",
+      "受力越複雜越需明確寫出適用邊界",
+      "正確：保留試驗受力工況的適用範圍",
+      "各種荷載情形並不是全部被同一軸拉試驗涵蓋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM A1034/A1034M-24：鋼筋機械續接總成的試驗與性能範圍",
+        "url": "https://store.astm.org/a1034_a1034m-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2408",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2408,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "兩根尺寸相同的鋼筋接頭試件，要求比較的是以線性段算得的柔度。甲在 20 kN 到 60 kN 間跨接頭位移增量 0.20 mm；乙在 30 kN 到 90 kN 間增量 0.24 mm。均已驗證各段線性，何者柔度大？",
+    "options": [
+      "乙為 0.006 mm/kN，較甲大",
+      "兩者相同因量得位移都不到一毫米",
+      "甲為 200 mm/kN，乙為 250 mm/kN",
+      "甲為 0.005 mm/kN，較乙 0.004 mm/kN 大"
+    ],
+    "answer": 3,
+    "solution": "柔度按變位增量除以力增量評估，甲用零點二零除四十，乙用零點二四除六十。雖然乙的位移量本身較多，但其力增量也比較大，不能直接用絕對位移大小判定相同載重增加下的柔度。",
+    "explanation": "柔度按變位增量除以力增量評估，甲用零點二零除四十，乙用零點二四除六十。雖然乙的位移量本身較多，但其力增量也比較大，不能直接用絕對位移大小判定相同載重增加下的柔度。",
+    "optionExplanations": [
+      "將乙的變位誤除以甲的荷載增量",
+      "不到一毫米不是比較柔度的必要資料",
+      "那些數字是剛度量值，且單位應為千牛頓每毫米",
+      "正確：使用相應的力差和量測變位差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM A1034/A1034M-24：鋼筋機械續接總成的試驗與性能範圍",
+        "url": "https://store.astm.org/a1034_a1034m-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2409",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2409,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "假想建築構件試驗在預期塑性變形區有一段比裸筋更硬的套筒。若這一段在相同全段變形需求下幾乎不伸長，哪個模型效果值得特別檢視？",
+    "options": [
+      "相鄰較軟段可能分到較多局部變形，需確認量測窗口和力路",
+      "同一全段變形下，每一截面應變必均勻",
+      "只有硬套筒本體能產生任何變形",
+      "套筒較硬必能保證外側鋼筋絕不有較大的應變"
+    ],
+    "answer": 0,
+    "solution": "當某段因幾何與材料組成較剛而只容納少量變形，同一標距的總變形需求可能集中在其他較柔軟的段落。要辨識局部集中，需要測量窗口能區分裸筋及續接區，而不能只看整段平均應變。",
+    "explanation": "當某段因幾何與材料組成較剛而只容納少量變形，同一標距的總變形需求可能集中在其他較柔軟的段落。要辨識局部集中，需要測量窗口能區分裸筋及續接區，而不能只看整段平均應變。",
+    "optionExplanations": [
+      "正確：符合串聯變形疊加，可能出現局部集中",
+      "不同有效剛度的段落不保證同一應變",
+      "裸筋也有有限剛度並可分擔變形",
+      "更硬的區段可能把變形需求帶到鄰近較軟段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "內華達大學雷諾分校：機械式鋼筋續接與受彎構件的循環實驗研究",
+        "url": "https://scholarwolf.unr.edu/server/api/core/bitstreams/a44ecb47-e705-4f96-9ceb-46b5a7e90c94/content"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2410",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2410,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋機械續接試驗力學",
+    "question": "某研究的三個機械續接試件只做單調拉伸，報告附了詳細破壞照片，也記錄總成如何加工。要聲稱已覆蓋反向循環的適用性，這份報告還缺什麼？",
+    "options": [
+      "將圖上荷載符號交互改正負就算做了反覆測試",
+      "針對所聲稱循環工況的試驗或其他明確有效證據",
+      "更高畫質的單調測試照片即可",
+      "單調圖的數位檔可以複製成循環試驗記錄"
+    ],
+    "answer": 1,
+    "solution": "紀錄完整的單調拉伸仍只確定那一類載重路徑。反向循環會重新打開或接觸其他受力面，可能帶來累積就位或不同破壞，因此不能以較詳盡的照片和加工紀錄取代針對循環本身的有效資料。",
+    "explanation": "紀錄完整的單調拉伸仍只確定那一類載重路徑。反向循環會重新打開或接觸其他受力面，可能帶來累積就位或不同破壞，因此不能以較詳盡的照片和加工紀錄取代針對循環本身的有效資料。",
+    "optionExplanations": [
+      "重新標示符號不能變成真實往復歷程",
+      "正確：證據的載重工況須對應宣稱",
+      "畫質不能變更試驗的載重歷程",
+      "數位複製不會創造新的試驗資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM A1034/A1034M-24：鋼筋機械續接總成的試驗與性能範圍",
+        "url": "https://store.astm.org/a1034_a1034m-24.html"
+      },
+      {
+        "title": "ISO 15835-1：鋼筋機械續接器與組件適用範圍",
+        "url": "https://www.iso.org/standard/67967.html"
+      },
+      {
+        "title": "ISO 15835-2：鋼筋機械續接的試驗方法",
+        "url": "https://www.iso.org/standard/67968.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
