@@ -7615,5 +7615,3753 @@ if (typeof originalBank !== "undefined" && originalBank.length === 14441) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4076",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4076,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板五金與背襯",
+    "question": "原廠 Fisherbrand 酚醛滴水板與不鏽鋼板在同一合同送驗。酚醛型圖紙寫「掛棒勾入金屬 T 槽」，應怎麼修正？",
+    "options": [
+      "酚醛型需將掛棒全部黏死",
+      "酚醛型入孔摩擦配合",
+      "酚醛型只可裝在槽端蓋",
+      "酚醛型一定勾入 T 槽"
+    ],
+    "answer": 1,
+    "solution": "原廠在兩類板的掛棒接合方式上明確分流，酚醛型在板孔內靠插入摩擦配合；不鏽鋼型才把掛棒掛到對應的中空槽。查料應依所選板材明列不同接口，不能沿用外觀相似的金屬構造。",
+    "explanation": "原廠在兩類板的掛棒接合方式上明確分流，酚醛型在板孔內靠插入摩擦配合；不鏽鋼型才把掛棒掛到對應的中空槽。查料應依所選板材明列不同接口，不能沿用外觀相似的金屬構造。",
+    "optionExplanations": [
+      "原廠未規定用永久黏著",
+      "正確：對應酚醛原廠圖的機械配合",
+      "掛棒是裝進孔，不在槽端蓋",
+      "混用了不鏽鋼型接點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fisherbrand 設備安裝手冊－酚醛板",
+        "url": "https://assets.fishersci.com/TFS-Assets/CCG/Laboratory-Builders-Inc./Product-Guides/Fisherbrand%20Install%20Manual%20BN20171822.pdf#page=57"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4077",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4077,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板五金與背襯",
+    "question": "Fisherbrand 酚醛型進料，工務須在箱外把滴水槽到板的固定件與板到牆的固定件分開。原廠對前一接點標何種螺絲？",
+    "options": [
+      "六號不鏽鋼圓頭螺栓",
+      "六號鍍鋅六角鋼螺栓",
+      "八號不鏽鋼盤頭鈑金螺絲",
+      "八號沉頭木螺絲"
+    ],
+    "answer": 2,
+    "solution": "原廠安裝細圖把滴水槽固定到板底的接頭另以引線標示，指定八號不鏽鋼盤頭鈑金螺絲。牆面側的固定則需對應實際牆構造，不能把圖上兩個固定界面當成同一批五金來驗收。",
+    "explanation": "原廠安裝細圖把滴水槽固定到板底的接頭另以引線標示，指定八號不鏽鋼盤頭鈑金螺絲。牆面側的固定則需對應實際牆構造，不能把圖上兩個固定界面當成同一批五金來驗收。",
+    "optionExplanations": [
+      "不符號數和螺件類別",
+      "材料種類及使用接口都不同",
+      "正確：材料、頭型及規格均相符",
+      "不是沉頭或木螺絲"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fisherbrand 設備安裝手冊－酚醛板",
+        "url": "https://assets.fishersci.com/TFS-Assets/CCG/Laboratory-Builders-Inc./Product-Guides/Fisherbrand%20Install%20Manual%20BN20171822.pdf#page=57"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4078",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4078,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板五金與背襯",
+    "question": "Fisherbrand 不鏽鋼掛板壁裝圖在下端出水嘴上套有小支件。這一件不是軟管，也不是掛棒，原廠定義是？",
+    "options": [
+      "下方穩定支架套過出水嘴再固定",
+      "只作顏色示意的裝飾護條",
+      "將掛棒接長的管狀轉接件",
+      "上方主掛軌固定在出水嘴下側"
+    ],
+    "answer": 0,
+    "solution": "原廠區分承接面板的上掛件和約束板底的穩定件，後者安放在出水嘴位置再固定到安裝面。出水嘴及軟管的功能並不取代板底約束，樣板應確認它和牆的位置而不是只確認下端有一條軟管。",
+    "explanation": "原廠區分承接面板的上掛件和約束板底的穩定件，後者安放在出水嘴位置再固定到安裝面。出水嘴及軟管的功能並不取代板底約束，樣板應確認它和牆的位置而不是只確認下端有一條軟管。",
+    "optionExplanations": [
+      "正確：位置與穩定件的功能都符合",
+      "原廠列實際定位界面，不只是裝飾",
+      "配件與掛棒無接長關係",
+      "這裡不是上方承掛位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fisherbrand 設備安裝手冊－不鏽鋼板",
+        "url": "https://assets.fishersci.com/TFS-Assets/CCG/Laboratory-Builders-Inc./Product-Guides/Fisherbrand%20Install%20Manual%20BN20171822.pdf#page=55"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4079",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4079,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板掛棒與槽孔",
+    "question": "Westlab WJH0362A 試裝棒已推入孔內，但工班未按手冊完成就位。尚需做何種簡單動作？",
+    "options": [
+      "將掛棒以膠固定在槽口",
+      "將掛棒抬起作最後鎖定",
+      "將整片板搬倒維持掛棒",
+      "將掛棒往下壓入定位"
+    ],
+    "answer": 3,
+    "solution": "原廠對可換位掛棒用了兩步，先推入槽孔，再下壓使其就位。孔口看見棒件不等於已完成設定。這個動作不需要額外永久黏著，更不宜混用其他構造的旋入或倒置安裝方法。",
+    "explanation": "原廠對可換位掛棒用了兩步，先推入槽孔，再下壓使其就位。孔口看見棒件不等於已完成設定。這個動作不需要額外永久黏著，更不宜混用其他構造的旋入或倒置安裝方法。",
+    "optionExplanations": [
+      "會使可拆掛棒不能按設計換位",
+      "上提是拆出時的先行方向",
+      "原廠不是翻轉板體來卡棒",
+      "正確：對應原廠第二步入座方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Westlab WJH0362A 安裝手冊",
+        "url": "https://www.westlab.co.nz/amfile/file/download/file/11583/product/62172/#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4080",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4080,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板掛棒與槽孔",
+    "question": "Westlab WJH0362A 壁裝型原廠列 52 個槽位、附 56 支棒。若桌上點到的數量完整且所有孔各裝一支，還剩多少支未用？",
+    "options": [
+      "2 支",
+      "0 支",
+      "4 支",
+      "8 支"
+    ],
+    "answer": 2,
+    "solution": "原廠分別寫板上的可用孔數和盒內供應量，兩者不是重複欄位。依每孔實裝一支的題設，五十六支減去五十二支會剩四支。這只表示該配置的數量差，不是要求所有現場都把每個孔填滿。",
+    "explanation": "原廠分別寫板上的可用孔數和盒內供應量，兩者不是重複欄位。依每孔實裝一支的題設，五十六支減去五十二支會剩四支。這只表示該配置的數量差，不是要求所有現場都把每個孔填滿。",
+    "optionExplanations": [
+      "不是只扣一排的查核",
+      "附件量比可用槽位多",
+      "正確：五十六扣掉實用五十二",
+      "超過附件與槽位的差額"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Westlab WJH0362A 安裝手冊",
+        "url": "https://www.westlab.co.nz/amfile/file/download/file/11583/product/62172/#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4081",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4081,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板掛棒與槽孔",
+    "question": "Westlab WJH0362A 兩種長度掛棒混在一起。按原廠裝配建議，120 mm 的棒優先配置哪裡？",
+    "options": [
+      "上方四排",
+      "所有排的最右孔",
+      "所有排的最左孔",
+      "下方四排"
+    ],
+    "answer": 3,
+    "solution": "手冊在掛棒裝拆小節把短款建議集中在靠下四排，用於指導配置而不是不可改動的永久標準。做樣板照相時應標清上下與尺寸，不能把「四排」讀為任意四列或固定在同一側。",
+    "explanation": "手冊在掛棒裝拆小節把短款建議集中在靠下四排，用於指導配置而不是不可改動的永久標準。做樣板照相時應標清上下與尺寸，不能把「四排」讀為任意四列或固定在同一側。",
+    "optionExplanations": [
+      "上部不符原廠建議位置",
+      "右側縱向孔列不是原廠位置",
+      "指定的是水平排，不是端列",
+      "正確：正確辨識建議配置範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Westlab WJH0362A 安裝手冊",
+        "url": "https://www.westlab.co.nz/amfile/file/download/file/11583/product/62172/#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4082",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4082,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板零件辨識與訂購",
+    "question": "Lab Design 要訂 30 吋長、4 吋深的獨立不鏽鋼滴水槽。按型錄尺寸與料號表哪個相符？",
+    "options": [
+      "HDT-30-4",
+      "HDT-30-2",
+      "HDT-24-4",
+      "HDT-36-4"
+    ],
+    "answer": 0,
+    "solution": "原廠將這個獨立滴水槽在表內按長度和深度分兩個方向辨識，題目兩方面都有指定，不能只找後綴相同。三十吋長與四吋深的交會就是對應料號；不能由桌面先前習慣的深度自行代換。",
+    "explanation": "原廠將這個獨立滴水槽在表內按長度和深度分兩個方向辨識，題目兩方面都有指定，不能只找後綴相同。三十吋長與四吋深的交會就是對應料號；不能由桌面先前習慣的深度自行代換。",
+    "optionExplanations": [
+      "正確：長度與深度同時符合",
+      "相同長度但只有二吋深",
+      "深度相符但長度較短",
+      "長度誤選為三十六吋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lab Design 滴水掛板原廠型錄",
+        "url": "https://labs-usa.com/wp-content/uploads/2020/05/Lab-Design-Full-Catalog.pdf#page=51"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4083",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4083,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板零件辨識與訂購",
+    "question": "Lab Design P2430 與 P3024 在型錄都列 39 支；現場需寬至多 25 吋，兩型其他條件不計。就資料哪個品型通過？",
+    "options": [
+      "P3024，寬 24 吋",
+      "兩型都符合，因棒數相同",
+      "P2430，寬 24 吋",
+      "兩型都超寬，因均為 30 吋寬"
+    ],
+    "answer": 2,
+    "solution": "要依型錄分清楚寬和高，不宜把兩件外觀看似尺寸互換的料號視為一樣。前者寬二十四、高三十，能納入二十五吋的界面；後者寬三十而高二十四，掛棒數相同也不能解決超寬。",
+    "explanation": "要依型錄分清楚寬和高，不宜把兩件外觀看似尺寸互換的料號視為一樣。前者寬二十四、高三十，能納入二十五吋的界面；後者寬三十而高二十四，掛棒數相同也不能解決超寬。",
+    "optionExplanations": [
+      "把後者高度當成寬度",
+      "棒數並非寬度量測",
+      "正確：正確讀到較窄一款的寬度",
+      "前者寬度其實為二十四"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lab Design 滴水掛板原廠型錄",
+        "url": "https://labs-usa.com/wp-content/uploads/2020/05/Lab-Design-Full-Catalog.pdf#page=51"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4084",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4084,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板五金與背襯",
+    "question": "若依 Fisherbrand 手冊，把不鏽鋼掛板選用「裝在已飾面背板」的方案，該怎麼表達板與背板的先後？",
+    "options": [
+      "先讓板固定到原牆，再把背板安插到正面",
+      "先把滴水管當掛板的主承接件，再裝背板",
+      "先固定成品背板到基面，再把掛板掛到背板",
+      "兩件一開始任意疊合，不確認背板先定位"
+    ],
+    "answer": 2,
+    "solution": "該方案與直接壁裝使用上掛軌的圖不同，指定先把已飾面背板以合適錨件固定在基面，再讓滴水掛板扣掛其上。樣板時把背板接點照片和正面就位畫開，就能避免將完工飾面當作隨後附加的裝飾片。",
+    "explanation": "該方案與直接壁裝使用上掛軌的圖不同，指定先把已飾面背板以合適錨件固定在基面，再讓滴水掛板扣掛其上。樣板時把背板接點照片和正面就位畫開，就能避免將完工飾面當作隨後附加的裝飾片。",
+    "optionExplanations": [
+      "背板在主掛板之後而非前側",
+      "排滴水的軟管沒有承掛用途",
+      "正確：符合原廠圖的支承面與前後工序",
+      "原廠要求背板先固定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fisherbrand 成品背板安裝",
+        "url": "https://assets.fishersci.com/TFS-Assets/CCG/Laboratory-Builders-Inc./Product-Guides/Fisherbrand%20Install%20Manual%20BN20171822.pdf#page=56"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4085",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4085,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板五金與背襯",
+    "question": "Fisherbrand 手冊酚醛型的「典型」佈局示意，滴水槽底比檯面高 18 吋。核定樣板照此典型配置，檯面 900 mm，1 吋按 25.4 mm，槽底名目標高？",
+    "options": [
+      "918.0 mm",
+      "1357.2 mm",
+      "1800.0 mm",
+      "442.8 mm"
+    ],
+    "answer": 1,
+    "solution": "題目是按一份廠商示意取得標高，並不是規定所有水槽上方均須比檯面高同樣尺寸。十八吋換為四百五十七點二毫米，從檯面九百往上加，位置應為一千三百五十七點二毫米。",
+    "explanation": "題目是按一份廠商示意取得標高，並不是規定所有水槽上方均須比檯面高同樣尺寸。十八吋換為四百五十七點二毫米，從檯面九百往上加，位置應為一千三百五十七點二毫米。",
+    "optionExplanations": [
+      "直接把十八吋當成十八毫米",
+      "正確：換算再依圖示向上累加",
+      "沒有按題設做單位換算",
+      "從檯面往下減，方向錯誤"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fisherbrand 設備安裝手冊－酚醛板",
+        "url": "https://assets.fishersci.com/TFS-Assets/CCG/Laboratory-Builders-Inc./Product-Guides/Fisherbrand%20Install%20Manual%20BN20171822.pdf#page=57"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4086",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4086,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板零件辨識與訂購",
+    "question": "Fisherbrand 06000452 在同一份到料表分開列三種可見部件。哪一組材料按原廠描述填才不會混寫？",
+    "options": [
+      "不鏽鋼板、聚丙烯棒、酚醛槽",
+      "聚丙烯板、酚醛棒、不鏽鋼槽",
+      "酚醛板、聚丙烯棒、不鏽鋼槽",
+      "酚醛板、不鏽鋼棒、聚丙烯槽"
+    ],
+    "answer": 2,
+    "solution": "原廠明列黑色酚醛板及黑色聚丙烯掛棒，並另供不鏽鋼滴水槽。板體、插件、接滴部件是三個接合及材質不同的零件，不能把板面或插棒的顏色相同，當成同種塑料，更不能把金屬用料套到全部部件。",
+    "explanation": "原廠明列黑色酚醛板及黑色聚丙烯掛棒，並另供不鏽鋼滴水槽。板體、插件、接滴部件是三個接合及材質不同的零件，不能把板面或插棒的顏色相同，當成同種塑料，更不能把金屬用料套到全部部件。",
+    "optionExplanations": [
+      "不鏽鋼屬槽而非此型板體",
+      "對調板體與插棒材質",
+      "正確：三種材料按原廠配置對應",
+      "將棒材與槽材對調"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fisherbrand 06000452 品項",
+        "url": "https://www.fishersci.ca/shop/products/phenolic-pegboard-2/06000452"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4087",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4087,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板掛棒與槽孔",
+    "question": "Westlab WJH0362A 某個孔決定不設掛棒，樣板也不應留下該孔全開。原廠指定附件是哪一種？",
+    "options": [
+      "專用槽孔蓋",
+      "用截短的滴水軟管留在孔內",
+      "把螺絲裝成永久封孔塞",
+      "任一直徑大一級的備用棒"
+    ],
+    "answer": 0,
+    "solution": "原廠裝配說明另備槽孔蓋來處理不裝棒的位置，這和換長棒或另做牆固定無關。選用這個可辨認的零件能保留之後的配置檢查，不能把其他用途的零片或管材塞進孔裡當成同一介面。",
+    "explanation": "原廠裝配說明另備槽孔蓋來處理不裝棒的位置，這和換長棒或另做牆固定無關。選用這個可辨認的零件能保留之後的配置檢查，不能把其他用途的零片或管材塞進孔裡當成同一介面。",
+    "optionExplanations": [
+      "正確：正是為空孔設計 的遮件",
+      "軟管屬板下排水元件",
+      "原廠沒有把孔改作螺絲塞",
+      "大一號棒不能當作蓋件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Westlab WJH0362A 安裝手冊",
+        "url": "https://www.westlab.co.nz/amfile/file/download/file/11583/product/62172/#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4088",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4088,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板五金與背襯",
+    "question": "Westlab 壁掛型起掛點的兩顆螺絲，在原廠初掛步驟並不是一開始拴到底。樣板記錄應量哪個名目距離？",
+    "options": [
+      "螺絲桿全長 3–4 mm",
+      "板底到檯面 3–4 mm",
+      "螺絲頭至牆面 3–4 mm",
+      "掛棒長度差 3–4 mm"
+    ],
+    "answer": 2,
+    "solution": "手冊在掛裝第一輪要求預留螺絲頭距牆面的間隔，使板件可以先掛上，再標後續孔位。驗收應寫清楚在這一預定位階段量的是頭端與牆，不應把這個小數字改成板底高程或誤記為五金總長。",
+    "explanation": "手冊在掛裝第一輪要求預留螺絲頭距牆面的間隔，使板件可以先掛上，再標後續孔位。驗收應寫清楚在這一預定位階段量的是頭端與牆，不應把這個小數字改成板底高程或誤記為五金總長。",
+    "optionExplanations": [
+      "螺件總長度並非起掛頭間距",
+      "板底檯面是另一個尺寸",
+      "正確：量值及起掛基準均與圖文相符",
+      "掛棒配置沒有用這個距離"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Westlab WJH0362A 安裝手冊",
+        "url": "https://www.westlab.co.nz/amfile/file/download/file/11583/product/62172/#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4089",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4089,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板五金與背襯",
+    "question": "Westlab 已用兩個起掛點暫掛定位，現場在支架另兩個固定孔處標記了牆。手冊下一步如何安排，才不把定位件當鑽孔時的已固定面？",
+    "options": [
+      "留在原位並省略兩個支架孔",
+      "先把下方軟管當牆上導孔模板",
+      "不取下，直接把板和牆一起加工",
+      "取下掛板，照牆標記加工後再掛回"
+    ],
+    "answer": 3,
+    "solution": "原廠把第一次掛住用於標出後續固定位置，標後要求暫取下掛板，待牆上已加工及備件就位後再掛回。這是以成品支架抓出位置與正式固定分離的工序，既不能漏掉孔位，也不能用無關管件作模板。",
+    "explanation": "原廠把第一次掛住用於標出後續固定位置，標後要求暫取下掛板，待牆上已加工及備件就位後再掛回。這是以成品支架抓出位置與正式固定分離的工序，既不能漏掉孔位，也不能用無關管件作模板。",
+    "optionExplanations": [
+      "尚有第二輪固定點需檢查",
+      "軟管不能用作支架孔基準",
+      "原廠明示要先卸板",
+      "正確：符合定位、卸下、再裝的次序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Westlab WJH0362A 安裝手冊",
+        "url": "https://www.westlab.co.nz/amfile/file/download/file/11583/product/62172/#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4090",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4090,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板零件辨識與訂購",
+    "question": "Westlab WJH0362A 的工務表把 wall 與 bench 兩種供貨齊件欄誤合併。只看 Y 型管件的配件數應怎麼分？",
+    "options": [
+      "兩邊各一件，因都需要接水",
+      "壁裝零件表為零，檯面配置為一",
+      "兩邊都不供應，為現場額外配件",
+      "壁裝列一件，檯面不列"
+    ],
+    "answer": 1,
+    "solution": "原廠把壁裝及檯面兩種附件分成獨立欄位，在檯面配置才列一件分岔接頭。工料清點要跟著安裝型式，不可只因兩案都有接滴軟管，便把其上游配件件數也當作相同。",
+    "explanation": "原廠把壁裝及檯面兩種附件分成獨立欄位，在檯面配置才列一件分岔接頭。工料清點要跟著安裝型式，不可只因兩案都有接滴軟管，便把其上游配件件數也當作相同。",
+    "optionExplanations": [
+      "忽略壁裝欄不配置該件",
+      "正確：符合原廠兩列數量",
+      "檯面配置原廠已有列一件",
+      "把兩個供料欄對調"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Westlab WJH0362A 安裝手冊",
+        "url": "https://www.westlab.co.nz/amfile/file/download/file/11583/product/62172/#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4091",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4091,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板零件辨識與訂購",
+    "question": "Westlab 壁裝型出貨有三箱，原廠每箱標毛重 6.94 kg；只算這三個各自封裝的箱子，不加棧板。查到的名目毛重是多少？",
+    "options": [
+      "13.88 kg",
+      "20.82 kg",
+      "8.04 kg",
+      "18.00 kg"
+    ],
+    "answer": 1,
+    "solution": "手冊把單台本體重量與有包裝的箱重分開。本題是三個原封箱的搬入盤點，應用單箱六點九四乘三為二十點八二公斤，不能用每台扣箱後重量或只計部分箱。這是物流查項而非牆面承載計算。",
+    "explanation": "手冊把單台本體重量與有包裝的箱重分開。本題是三個原封箱的搬入盤點，應用單箱六點九四乘三為二十點八二公斤，不能用每台扣箱後重量或只計部分箱。這是物流查項而非牆面承載計算。",
+    "optionExplanations": [
+      "這只計了兩箱",
+      "正確：依三箱及正確毛重欄相乘",
+      "用的是三台淨重而非毛重",
+      "不應將每箱任意下捨為六"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Westlab WJH0362A 安裝手冊",
+        "url": "https://www.westlab.co.nz/amfile/file/download/file/11583/product/62172/#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4092",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4092,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板零件辨識與訂購",
+    "question": "Dynalon Mega Peg 159114 配件箱裡有 5 吋棒。原廠是否還把 8 吋和 12 吋列為同箱標準供料？",
+    "options": [
+      "只隨板附 8 吋，另兩款是選配",
+      "5 吋隨板，8 和 12 吋是另選配件",
+      "原廠只提供 12 吋不能另選",
+      "三個長度全部是每箱標準配置"
+    ],
+    "answer": 1,
+    "solution": "原廠列這款附可拆的五吋掛棒，較長的八吋和十二吋是另外可訂。查驗時不能看到所有尺寸同頁，就把三種全列為到貨原箱的義務，也不能因案子需要長棒便漏寫單獨採辦的需求。",
+    "explanation": "原廠列這款附可拆的五吋掛棒，較長的八吋和十二吋是另外可訂。查驗時不能看到所有尺寸同頁，就把三種全列為到貨原箱的義務，也不能因案子需要長棒便漏寫單獨採辦的需求。",
+    "optionExplanations": [
+      "把常規長度與另選尺寸誤分",
+      "正確：確認原配與選配的區分",
+      "原廠至少列三種長度",
+      "另列可購不等於隨附"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dynalon Mega Peg 原廠規格",
+        "url": "https://www.dynalon.com/PublicStore/product/MEGA-PEG-Drying-Boards%2C163%2C197.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4093",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4093,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板五金與背襯",
+    "question": "Dynalon Mega Peg 159114 樣片表列 3 吋深度。倘若要與相鄰櫃門避讓，這個數值可否直接當作掛棒裝妥後總投影？",
+    "options": [
+      "不可，因三吋其實是板件高度",
+      "可以，所有附件皆包含在三吋",
+      "可以，三吋就是標準棒長",
+      "不可，原廠註記不包含掛棒"
+    ],
+    "answer": 3,
+    "solution": "原廠在表格的深度後用附註標示不包含掛棒，且產品另有不同長度可供配置。查樣應量裝妥後實際突出和櫃門掃掠範圍，而不是用未含插棒的輪廓斷定不會像一片平牆般外露。",
+    "explanation": "原廠在表格的深度後用附註標示不包含掛棒，且產品另有不同長度可供配置。查樣應量裝妥後實際突出和櫃門掃掠範圍，而不是用未含插棒的輪廓斷定不會像一片平牆般外露。",
+    "optionExplanations": [
+      "深度不等於產品高度",
+      "掛棒被明確排除",
+      "原廠標準棒長另有欄位",
+      "正確：保留深度欄的排除條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dynalon Mega Peg 原廠規格",
+        "url": "https://www.dynalon.com/PublicStore/product/MEGA-PEG-Drying-Boards%2C163%2C197.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4094",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4094,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板五金與背襯",
+    "question": "Dynalon Mega Peg 要在現場預核壁掛孔，但開箱發現無預製孔。依原廠頁，如何改寫發包查項？",
+    "options": [
+      "若要出廠開孔須事先提出",
+      "這種板不能按要求出廠加工",
+      "所有孔均已由滴水槽替代",
+      "原廠每件一律有同樣預製孔"
+    ],
+    "answer": 0,
+    "solution": "原廠將開設安裝孔列為依要求處理，不能當成每套掛板一律附帶的實物孔樣。若工程打算按固定孔先放樣，應在發包時先約定並核對回傳圖，不要等到現場才以外形代求孔位。",
+    "explanation": "原廠將開設安裝孔列為依要求處理，不能當成每套掛板一律附帶的實物孔樣。若工程打算按固定孔先放樣，應在發包時先約定並核對回傳圖，不要等到現場才以外形代求孔位。",
+    "optionExplanations": [
+      "正確：符合原廠加工服務的條件",
+      "廠商明列可依要求提供孔",
+      "滴水槽並不替代板面固定點",
+      "原廠沒有說全部自動開孔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dynalon Mega Peg 原廠規格",
+        "url": "https://www.dynalon.com/PublicStore/product/MEGA-PEG-Drying-Boards%2C163%2C197.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4095",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4095,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板零件辨識與訂購",
+    "question": "Lab Design 型錄同用 30 吋寬、30 吋高的 P3030 與 V3030。按各自原廠表，掛棒數哪一款多多少？",
+    "options": [
+      "V3030 多四支",
+      "兩款相同",
+      "P3030 多四支",
+      "V3030 多六支"
+    ],
+    "answer": 0,
+    "solution": "雖然兩張型錄列的外形寬高相同，但酚醛或環氧表內的對應型號為四十六支，不鏽鋼表內的同外形型號為五十支。差四支且數量較多的是不鏽鋼款；不能把外形相等當成掛點配置一樣。",
+    "explanation": "雖然兩張型錄列的外形寬高相同，但酚醛或環氧表內的對應型號為四十六支，不鏽鋼表內的同外形型號為五十支。差四支且數量較多的是不鏽鋼款；不能把外形相等當成掛點配置一樣。",
+    "optionExplanations": [
+      "正確：五十減四十六且方向相符",
+      "型錄列出的棒數不相等",
+      "數量差對但較多型號反了",
+      "差不是六支"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lab Design 滴水掛板原廠型錄",
+        "url": "https://labs-usa.com/wp-content/uploads/2020/05/Lab-Design-Full-Catalog.pdf#page=51"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4096",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4096,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板五金與背襯",
+    "question": "Lab Design V 系列不鏽鋼滴水板要在樣板圖改成原廠獨立式配置。型錄指定料號應加哪個後綴來分辨？",
+    "options": [
+      "FB",
+      "FSA",
+      "-2",
+      "-4"
+    ],
+    "answer": 1,
+    "solution": "原廠在不鏽鋼板小節把獨立組立方式與已完成背面、槽深等資訊列開。採購需要按獨立配置加入相符後綴，不能只因器材不靠牆就隨意加完成背面標示，也不能把槽深欄當成支承型式。",
+    "explanation": "原廠在不鏽鋼板小節把獨立組立方式與已完成背面、槽深等資訊列開。採購需要按獨立配置加入相符後綴，不能只因器材不靠牆就隨意加完成背面標示，也不能把槽深欄當成支承型式。",
+    "optionExplanations": [
+      "表中這組表示完成背面",
+      "正確：這是原廠指定的獨立配置後綴",
+      "這項是二吋槽深的後綴",
+      "這項是四吋槽深的後綴"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lab Design 滴水掛板原廠型錄",
+        "url": "https://labs-usa.com/wp-content/uploads/2020/05/Lab-Design-Full-Catalog.pdf#page=51"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4097",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4097,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板掛棒與槽孔",
+    "question": "Total Laboratory Solutions 酚醛滴水板提交一根正面看來相同的替代棒，底座變成光滑單柱且提議永久黏死。原廠規格如何審？",
+    "options": [
+      "保留雙叉腳機械掛置，不黏死",
+      "改為黏著單柱，外觀看起來相近即可",
+      "維持雙叉腳，但每孔黏牢不能拔",
+      "以內螺紋柱搭黏膠視為標準原件"
+    ],
+    "answer": 0,
+    "solution": "原廠製作規格要求兩爪式機械連結的可拆插棒，還明確要求不要將棒子黏在板上。備品審查要同時確認棒的底座形狀與正常可換位，不應只比正面投影或顏色後就核准功能不同的替代方案。",
+    "explanation": "原廠製作規格要求兩爪式機械連結的可拆插棒，還明確要求不要將棒子黏在板上。備品審查要同時確認棒的底座形狀與正常可換位，不應只比正面投影或顏色後就核准功能不同的替代方案。",
+    "optionExplanations": [
+      "正確：固定方式及雙腳特徵都符合",
+      "單柱及永久黏合不符合",
+      "雙腳仍不能靠永久膠固定",
+      "螺紋搭膠不是這項原廠要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Total Laboratory Solutions 酚醛滴水板預製規格",
+        "url": "https://www.phenolicresinlabs.com/phenolic-pegboards.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4098",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4098,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板掛棒與槽孔",
+    "question": "原廠 Total Laboratory Solutions 註普通乾燥掛棒相對板面標 45 度突出。現場只備直插平放樣，按規格可直接判相同嗎？",
+    "options": [
+      "不可，原廠一律指定與板面平行",
+      "可以，水平棒與 45 度是同一外觀",
+      "可以，原廠只指定掛棒顏色",
+      "不可，應留原圖 45 度突出的構造"
+    ],
+    "answer": 3,
+    "solution": "原廠規格將掛棒的方向列為獨立查驗要點，而非由顏色或幾個插孔決定。正式樣板要按圖確認突出角，不能以水平或任意並排方式假定符合。此題僅核對廠牌要求，不將角度套用到其他品牌。",
+    "explanation": "原廠規格將掛棒的方向列為獨立查驗要點，而非由顏色或幾個插孔決定。正式樣板要按圖確認突出角，不能以水平或任意並排方式假定符合。此題僅核對廠牌要求，不將角度套用到其他品牌。",
+    "optionExplanations": [
+      "平行不是此款所述的突出方向",
+      "兩個不同方向不可當成等效",
+      "原廠另有明列方向",
+      "正確：角度符合此案採用之原廠圖"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Total Laboratory Solutions 酚醛滴水板預製規格",
+        "url": "https://www.phenolicresinlabs.com/phenolic-pegboards.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4099",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4099,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板五金與背襯",
+    "question": "Deltalab 白色 19213 掛板的施工箱要與不需同做法的 19212 分開，應留哪組原廠用於定位的隨附件？",
+    "options": [
+      "兩個牆掛環與木踏板",
+      "上方掛軌與背板包覆膜",
+      "安裝組與固定模板",
+      "可移動腳輪及嵌合底框"
+    ],
+    "answer": 2,
+    "solution": "原廠型錄在白色單片掛板的專節明列配有安裝組和固定模板，供施工定位使用。另一款鋼線型具有不同的懸掛構造，不能以兩者都可掛牆為由合併箱內零件或省略來料模板的驗收。",
+    "explanation": "原廠型錄在白色單片掛板的專節明列配有安裝組和固定模板，供施工定位使用。另一款鋼線型具有不同的懸掛構造，不能以兩者都可掛牆為由合併箱內零件或省略來料模板的驗收。",
+    "optionExplanations": [
+      "掛環見於另一款且未列木踏板",
+      "此類背膜不是該段列的定位件",
+      "正確：兩件在該型原廠清單明列",
+      "原廠未把此款描述為腳輪機具"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Deltalab 滴水掛板產品型錄",
+        "url": "https://www.deltalab.es/wp-content/uploads/2021/05/EN-10-Higiene-y-seguridad-2019-240-273_compressed.pdf#page=25"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4100",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4100,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板掛棒與槽孔",
+    "question": "Deltalab 19213 工務圖將牆面後方畫出對應每個套槽的通孔。按原廠套槽端部描述怎麼查？",
+    "options": [
+      "套槽只靠事後把整面板黏死才封閉",
+      "套槽底端封閉，不宜畫成前後通孔",
+      "每一套槽背面都敞開供穿牆",
+      "套槽要讓掛棒貫穿至板後牆面"
+    ],
+    "answer": 1,
+    "solution": "原廠明列這組掛板的插孔套槽具有封閉端，因此樣板剖面不應把每個掛位當成連到板後的穿孔。這是滴水掛板本身的構造判讀，並不表示牆上為了固定件需要的孔位也可取消。",
+    "explanation": "原廠明列這組掛板的插孔套槽具有封閉端，因此樣板剖面不應把每個掛位當成連到板後的穿孔。這是滴水掛板本身的構造判讀，並不表示牆上為了固定件需要的孔位也可取消。",
+    "optionExplanations": [
+      "不須另靠永久黏牆形成封底",
+      "正確：對應封閉端的板體剖面",
+      "與實際套槽構造相反",
+      "掛棒插入配件孔便止住不貫穿"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Deltalab 滴水掛板產品型錄",
+        "url": "https://www.deltalab.es/wp-content/uploads/2021/05/EN-10-Higiene-y-seguridad-2019-240-273_compressed.pdf#page=25"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4101",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4101,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板五金與背襯",
+    "question": "Deltalab 19212 鋼線型掛架送樣，施工圖尚未註明原有壁掛件。依型錄原廠留了何種壁掛幾何？",
+    "options": [
+      "一列中央螺紋套筒",
+      "四條側面暗掛連接軌",
+      "一整條黏貼在板背的雙面膠",
+      "兩個用於壁掛的掛環"
+    ],
+    "answer": 3,
+    "solution": "這款鋼線架與單片聚苯乙烯掛板不同，原廠特別說做了兩個可掛至牆上的圓環。勘驗可先跟蹤掛環所在界面，再核對專案牆面的承接點；外觀上有下集水盤不代表靠槽口就可以掛住。",
+    "explanation": "這款鋼線架與單片聚苯乙烯掛板不同，原廠特別說做了兩個可掛至牆上的圓環。勘驗可先跟蹤掛環所在界面，再核對專案牆面的承接點；外觀上有下集水盤不代表靠槽口就可以掛住。",
+    "optionExplanations": [
+      "無此中央套筒的原廠描述",
+      "該型不是多條暗掛軌",
+      "產品頁沒有以背膠壁掛分類",
+      "正確：型錄把兩個環指定壁裝用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Deltalab 滴水掛板產品型錄",
+        "url": "https://www.deltalab.es/wp-content/uploads/2021/05/EN-10-Higiene-y-seguridad-2019-240-273_compressed.pdf#page=25"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4102",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4102,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板零件辨識與訂購",
+    "question": "某案用了 Total Laboratory Solutions Dura-Line FDT，進料欄讀到「2 或 4 吋」及「1 吋」。依該牌下方尺寸專段，如何定義不要與前段其他槽規混寫？",
+    "options": [
+      "2 或 4 吋為槽寬，1 吋為槽深",
+      "2 或 4 吋是滴水板厚，1 吋是軟管總長",
+      "2 或 4 吋為槽深，1 吋為槽寬",
+      "2 或 4 吋是槽總長，1 吋是掛棒長度"
+    ],
+    "answer": 0,
+    "solution": "在指定系列的末段，原廠把兩種尺寸作為槽寬選擇，另列一吋深。前段其他供貨描述即使也出現二與四這兩個數，並不能移植其欄名；送審須先確定是這個具名配件，再確認截面方向。",
+    "explanation": "在指定系列的末段，原廠把兩種尺寸作為槽寬選擇，另列一吋深。前段其他供貨描述即使也出現二與四這兩個數，並不能移植其欄名；送審須先確定是這個具名配件，再確認截面方向。",
+    "optionExplanations": [
+      "正確：明確依 FDT 尺寸專段判讀",
+      "此段不是講板厚或軟管長",
+      "把寬深的欄位對調",
+      "不是掛棒及槽總長的欄位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Total Laboratory Solutions 酚醛滴水板預製規格",
+        "url": "https://www.phenolicresinlabs.com/phenolic-pegboards.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4103",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4103,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "滴水掛板掛棒與槽孔",
+    "question": "Westlab WJH0362A 的空槽已用原配蓋完成，日後需恢復一孔。按手冊要從蓋哪裡開始卸下？",
+    "options": [
+      "由蓋面正中央穿孔取下",
+      "從掛板後側鑿去插頭",
+      "先把底部滴水槽整件拉掉",
+      "從蓋底的小凹孔接近拆處"
+    ],
+    "answer": 3,
+    "solution": "原廠在槽孔蓋專段說明拆除時要從蓋件底下的小凹孔放入相應工具。這是先定位可拆介面，而不是以鑽穿蓋面或拆出其他構件作前提；表面驗收應確認該開口沒有被漆或黏合材料填死。",
+    "explanation": "原廠在槽孔蓋專段說明拆除時要從蓋件底下的小凹孔放入相應工具。這是先定位可拆介面，而不是以鑽穿蓋面或拆出其他構件作前提；表面驗收應確認該開口沒有被漆或黏合材料填死。",
+    "optionExplanations": [
+      "原廠已有凹位，無需另穿蓋",
+      "破壞板背不屬這個可拆方法",
+      "滴水槽與單個孔蓋不是同一部件",
+      "正確：保留可拆介面及正確位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Westlab WJH0362A 安裝手冊",
+        "url": "https://www.westlab.co.nz/amfile/file/download/file/11583/product/62172/#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3156",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3156,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜未擾動土溫的邊界",
+    "question": "建築模擬手冊有「未擾動地溫」參數。若研究的是已長期運轉的地源熱泵埋管旁土壤，直接套此參數當作貼管實測值有何不妥？",
+    "options": [
+      "該資料若有年份就視為所有位置的實測",
+      "埋管可擾動局部熱狀態，未擾動只是參考邊界",
+      "未擾動地溫是設備出水溫度的同義詞",
+      "只要在同一深度就必然不受設備影響"
+    ],
+    "answer": 1,
+    "solution": "未擾動地溫描述不受該建築或埋管長期排熱抽熱影響的參考狀態。貼近運轉熱源的土壤可能偏離這個值，若需求是比較局部變化，應另記埋管距離及運行歷程，或取得對應測點資料，不能把兩種邊界當成同一實測。",
+    "explanation": "未擾動地溫描述不受該建築或埋管長期排熱抽熱影響的參考狀態。貼近運轉熱源的土壤可能偏離這個值，若需求是比較局部變化，應另記埋管距離及運行歷程，或取得對應測點資料，不能把兩種邊界當成同一實測。",
+    "optionExplanations": [
+      "單一量測年不能補足場址差別",
+      "正確：設備有局部熱源，需分辨自然邊界與受擾位置",
+      "地溫和系統運轉液溫是不同物理量",
+      "同深度仍可有離熱源遠近的差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 工程參考：Kusuda–Achenbach 未擾動地溫模型",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/3.16-undisturbed-ground-temperature-model-kusuda-achenbach.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3157",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3157,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜年振幅和峰谷差",
+    "question": "某土層在明定純正弦的教學模型中，全年最高 24°C、最低 16°C。題目所定振幅等於距年均中心的最大偏差，答案為何？",
+    "options": [
+      "20 K",
+      "8 K",
+      "2 K",
+      "4 K"
+    ],
+    "answer": 3,
+    "solution": "對稱正弦波的兩個極端相對年均溫大小一致，因此先取二十四和十六的中值二十度，再求最高值與中值之差，即四度。也可直接用峰谷差八度除二；二十度是平均水準，不能當成溫度波動量。",
+    "explanation": "對稱正弦波的兩個極端相對年均溫大小一致，因此先取二十四和十六的中值二十度，再求最高值與中值之差，即四度。也可直接用峰谷差八度除二；二十度是平均水準，不能當成溫度波動量。",
+    "optionExplanations": [
+      "這是年均中心溫度不是振幅",
+      "這是全部的峰對峰變化",
+      "相當於把峰谷差多除一次二",
+      "正確：振幅等於峰谷差一半"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NBS Kusuda、Achenbach 地溫及熱擴散率原始報告",
+        "url": "https://www.nist.gov/publications/earth-temperature-and-thermal-diffusivity-selected-stations-united-states"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3158",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3158,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜振幅隨深度的趨勢",
+    "question": "教學土壤採一維均質週期導熱，地表施加固定年週期，沒有深部其他熱源。從表層沿深度往下，年溫度波動的典型改變為何？",
+    "options": [
+      "氣溫最熱那天，所有深度立即達到相同最高值",
+      "振幅隨深度無限制增大",
+      "所有深度振幅和相位都與地表相同",
+      "振幅降低，溫度極值通常較晚出現"
+    ],
+    "answer": 3,
+    "solution": "週期性的表面熱變化往土層內部傳遞時，簡化均質導熱模型預測溫度波幅隨深度衰減。同時，熱擾動傳至較深處需要時間，因而有相位滯後。這個陳述只套用題設模型，不等同所有有地下水流或人為熱源場址。",
+    "explanation": "週期性的表面熱變化往土層內部傳遞時，簡化均質導熱模型預測溫度波幅隨深度衰減。同時，熱擾動傳至較深處需要時間，因而有相位滯後。這個陳述只套用題設模型，不等同所有有地下水流或人為熱源場址。",
+    "optionExplanations": [
+      "深層極值不會由當日表面溫度即時決定",
+      "與題設單向週期導熱的衰減相反",
+      "深度影響波幅與相位",
+      "正確：符合一維均質頻率固定的模型"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 工程參考：Kusuda–Achenbach 未擾動地溫模型",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/3.16-undisturbed-ground-temperature-model-kusuda-achenbach.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3159",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3159,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜衰減深度的量定義",
+    "question": "教案定義年週期振幅 A(z)=A₀exp(−z/d)，其中 d 是題設衰減深度。若測點在 z=d，振幅約為表面多少？",
+    "options": [
+      "14%",
+      "86%",
+      "50%",
+      "37%"
+    ],
+    "answer": 3,
+    "solution": "依給定模型把深度代成一個衰減深度，指數中的深度比便為一，振幅比是自然指數的負一次方，約零點三六八。這裡的百分比是仍保留的振幅，不是被削弱掉的份額，也不是指年均地溫隨深度降到同一比例。",
+    "explanation": "依給定模型把深度代成一個衰減深度，指數中的深度比便為一，振幅比是自然指數的負一次方，約零點三六八。這裡的百分比是仍保留的振幅，不是被削弱掉的份額，也不是指年均地溫隨深度降到同一比例。",
+    "optionExplanations": [
+      "近似兩個衰減深度，而非一個",
+      "不是指數的負一次方",
+      "將衰減深度誤作半值深度",
+      "正確：保留振幅約百分之三十七"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 工程參考：Kusuda–Achenbach 未擾動地溫模型",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/3.16-undisturbed-ground-temperature-model-kusuda-achenbach.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3160",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3160,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜相位換算成時間",
+    "question": "一個週期 360 日的假想年溫度波，在某深度的相位相對地表晚 45°。若用角度指定這種時間落後，約相差多少天？",
+    "options": [
+      "30 日",
+      "45 日",
+      "90 日",
+      "135 日"
+    ],
+    "answer": 1,
+    "solution": "同一週期旋轉三百六十度，因此角度四十五度表示整週期的八分之一。在明定週期為三百六十日的教具中，時間差就是四十五日。實際年度若模型以其他長度定義，應按該週期重新換算，不是固定套用角度的數值。",
+    "explanation": "同一週期旋轉三百六十度，因此角度四十五度表示整週期的八分之一。在明定週期為三百六十日的教具中，時間差就是四十五日。實際年度若模型以其他長度定義，應按該週期重新換算，不是固定套用角度的數值。",
+    "optionExplanations": [
+      "不是四十五度在這個週期的換算",
+      "正確：四十五度除一整圈再乘題設週期",
+      "相當於把相位差看成九十度",
+      "把部分週期誤作八分之三"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NBS Kusuda、Achenbach 地溫及熱擴散率原始報告",
+        "url": "https://www.nist.gov/publications/earth-temperature-and-thermal-diffusivity-selected-stations-united-states"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3161",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3161,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜深層振幅量測比",
+    "question": "同一場址同年的兩個深度，表層模型振幅是 10 K，深處擬合是 2.5 K。若報「深處保留表層振幅的比例」，答案是多少？",
+    "options": [
+      "25%",
+      "40%",
+      "4%",
+      "75%"
+    ],
+    "answer": 0,
+    "solution": "保留比例用深處振幅當分子、表層作分母，即二點五除以十而得到四分之一。百分之七十五是相反的概念，也就是相對表層減少的份額；如果報告要比較熱環境，不可將這兩個百分比以相同名稱混報。",
+    "explanation": "保留比例用深處振幅當分子、表層作分母，即二點五除以十而得到四分之一。百分之七十五是相反的概念，也就是相對表層減少的份額；如果報告要比較熱環境，不可將這兩個百分比以相同名稱混報。",
+    "optionExplanations": [
+      "正確：按深處除表層的題目定义",
+      "此數非兩個振幅的比值",
+      "將百分率換算錯誤",
+      "是被衰減的份額"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NBS Kusuda、Achenbach 地溫及熱擴散率原始報告",
+        "url": "https://www.nist.gov/publications/earth-temperature-and-thermal-diffusivity-selected-stations-united-states"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3162",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3162,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜日年波動的穿透比較",
+    "question": "當土壤的熱擴散率保持不變，題設週期傳熱的衰減深度正比於週期平方根。相同地表振幅的日波與年波相比，哪項正確？",
+    "options": [
+      "日波週期較短，通常比年波更能穿入深層",
+      "兩種波的週期不能影響深度上的振幅",
+      "年波週期較長，衰減深度較大",
+      "兩者只要振幅起點相同，深層振幅就一樣"
+    ],
+    "answer": 2,
+    "solution": "題設的比例關係說明較長的週期對應較大的衰減深度。同一個實際深度換算為各自的衰減深度倍數時，對日波而言倍數較大，因此日波通常更早明顯衰減。相同起始振幅並不會把週期或介質傳熱的差異消掉。",
+    "explanation": "題設的比例關係說明較長的週期對應較大的衰減深度。同一個實際深度換算為各自的衰減深度倍數時，對日波而言倍數較大，因此日波通常更早明顯衰減。相同起始振幅並不會把週期或介質傳熱的差異消掉。",
+    "optionExplanations": [
+      "把題設平方根比例看反",
+      "在給定模型中週期影響衰減深度",
+      "正確：長週期熱擾動可傳入更大的典型深度",
+      "不同週期會有不同衰減特性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 工程參考：Kusuda–Achenbach 未擾動地溫模型",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/3.16-undisturbed-ground-temperature-model-kusuda-achenbach.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3163",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3163,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜擴散率與深度倍數",
+    "question": "兩塊均質土壤受相同週期的地表波動。題設衰減深度與熱擴散率平方根成正比，乙的熱擴散率是甲的九倍。乙的衰減深度為甲幾倍？",
+    "options": [
+      "1 倍",
+      "1/3 倍",
+      "3 倍",
+      "9 倍"
+    ],
+    "answer": 2,
+    "solution": "當作用週期不變，題設方程裡隨材料改變的是熱擴散率的平方根。乙對甲的比值是九開平方而得到三，不是九倍。這是題設均質導熱中的尺度比較，未宣稱兩種場地在地下水流、含水狀態或全年溫度下表現相同。",
+    "explanation": "當作用週期不變，題設方程裡隨材料改變的是熱擴散率的平方根。乙對甲的比值是九開平方而得到三，不是九倍。這是題設均質導熱中的尺度比較，未宣稱兩種場地在地下水流、含水狀態或全年溫度下表現相同。",
+    "optionExplanations": [
+      "材料擴散率不同會改變尺度",
+      "比值方向寫反",
+      "正確：九的平方根是三",
+      "把平方根關係當成一次比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 工程參考：Kusuda–Achenbach 未擾動地溫模型",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/3.16-undisturbed-ground-temperature-model-kusuda-achenbach.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3164",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3164,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜量測相位不能只用峰幅",
+    "question": "場地交付的兩個深度報表只列年最高及最低溫資料，沒有這些極值發生的日期。若要估計深處相對表面的時間滯後，應補什麼？",
+    "options": [
+      "分別列出探頭包裝色彩",
+      "把最高最低溫值相加即可求相位",
+      "再給一個室外單日的濕度",
+      "兩深度的極值日期或同步時間序列"
+    ],
+    "answer": 3,
+    "solution": "最高最低溫可以用來判讀範圍，在一定假設下也能估計年振幅，但相位是時間位置。要判斷相對滯後，需比較同種特徵發生的日期或擬合兩個同步時序，而且應使用同一週期和同一時刻基準。",
+    "explanation": "最高最低溫可以用來判讀範圍，在一定假設下也能估計年振幅，但相位是時間位置。要判斷相對滯後，需比較同種特徵發生的日期或擬合兩個同步時序，而且應使用同一週期和同一時刻基準。",
+    "optionExplanations": [
+      "探頭外觀無法提供發生時間",
+      "溫度相加的量綱不是時間",
+      "單日氣象不能對應長週期相位",
+      "正確：用同步時序才有時間位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NBS Kusuda、Achenbach 地溫及熱擴散率原始報告",
+        "url": "https://www.nist.gov/publications/earth-temperature-and-thermal-diffusivity-selected-stations-united-states"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3165",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3165,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜場區之間不能套用同一地表平均",
+    "question": "兩場址土性、深度及模型振幅相同，甲地表年平均 18°C、乙為 22°C。題設簡化模型沒有其他深層熱源，振幅衰減不改均值。比較深層的長期平均何者正確？",
+    "options": [
+      "兩處長期平均的差仍為 4 K",
+      "兩處深層平均相等，因為相位滯後",
+      "深層平均必都等於零，因振幅會衰減",
+      "乙因年均較高，所以振幅必增加 4 K"
+    ],
+    "answer": 0,
+    "solution": "模型把平均溫度與按時間起伏的變動分量視為兩項。深度使週期分量衰減但不改變題定平均，所以乙和甲的平均仍相差四度；波幅雖趨小，各自趨近的是自己的平均，而非共同歸零或相同地下溫度。",
+    "explanation": "模型把平均溫度與按時間起伏的變動分量視為兩項。深度使週期分量衰減但不改變題定平均，所以乙和甲的平均仍相差四度；波幅雖趨小，各自趨近的是自己的平均，而非共同歸零或相同地下溫度。",
+    "optionExplanations": [
+      "正確：保持各場地中心值的差",
+      "相位差不影響年中心值",
+      "波動趨小與平均趨零是兩回事",
+      "平均改變不必然改變題定波幅"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 工程參考：Kusuda–Achenbach 未擾動地溫模型",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/3.16-undisturbed-ground-temperature-model-kusuda-achenbach.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3166",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3166,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜深度基準辨識",
+    "question": "地下感測表寫探頭在室內地坪下 1.2 m，程式的深度參數卻從室外地表量起。地坪高程不同。怎麼填較合理？",
+    "options": [
+      "先用共同標高核對探頭距模型地表的深度",
+      "取探頭深度一半避免偏差",
+      "直接填 1.2 m，兩種深度必相同",
+      "把室內地坪絕對高程填作探頭深度"
+    ],
+    "answer": 0,
+    "solution": "未擾動土溫模型中的深度是量測點離所定地表的垂直距離。若現場採另一基準面，例如室內地坪，需以同一標高系統找探頭和模型地表的位置再換算。深度影響振幅及相位，因此誤用基準會系統性改變輸入。",
+    "explanation": "未擾動土溫模型中的深度是量測點離所定地表的垂直距離。若現場採另一基準面，例如室內地坪，需以同一標高系統找探頭和模型地表的位置再換算。深度影響振幅及相位，因此誤用基準會系統性改變輸入。",
+    "optionExplanations": [
+      "正確：以共同標高推回模型定義的實際深度",
+      "任意取半不能修復基準錯誤",
+      "兩個起算面並未在相同高程",
+      "高程是相對參考水平面的位置不是深度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 工程參考：Kusuda–Achenbach 未擾動地溫模型",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/3.16-undisturbed-ground-temperature-model-kusuda-achenbach.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3167",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3167,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜溫度最大值不代表年度",
+    "question": "能源試算只有盛夏探頭讀值 26°C，就把「土壤平均地溫」填為 26°C。下列如何修正？",
+    "options": [
+      "刪除日期，把最大值當平均",
+      "不需時序，改寫成室內恆溫即可",
+      "用完整年度或可比週期資料估均值",
+      "認定盛夏一定是全年均值"
+    ],
+    "answer": 2,
+    "solution": "盛夏某一天的地溫是一個時間截點，不能代表全年所有時間的中心水準，尤其深處還有相位滯後。不足一年時可用可信的週期資料或合理擬合，但必須標示估算根據；要稱為年度實測平均則應確保時間覆蓋。",
+    "explanation": "盛夏某一天的地溫是一個時間截點，不能代表全年所有時間的中心水準，尤其深處還有相位滯後。不足一年時可用可信的週期資料或合理擬合，但必須標示估算根據；要稱為年度實測平均則應確保時間覆蓋。",
+    "optionExplanations": [
+      "刪日期只會讓證據更難判讀",
+      "室內恆溫不等於未擾動土壤溫度",
+      "正確：週期資料可分離中心值和波動",
+      "沒有證據支持這個假設"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NBS Kusuda、Achenbach 地溫及熱擴散率原始報告",
+        "url": "https://www.nist.gov/publications/earth-temperature-and-thermal-diffusivity-selected-stations-united-states"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3168",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3168,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜傳熱係數與容積熱容量",
+    "question": "教具甲與乙的土壤導熱係數相同，乙的體積熱容量是甲兩倍。若定義熱擴散率為導熱係數除以體積熱容量，何者正確？",
+    "options": [
+      "兩者有同樣導熱係數所以擴散率相同",
+      "乙的熱擴散率為甲一半",
+      "乙的熱擴散率是甲兩倍",
+      "熱擴散率不依任何材料性質"
+    ],
+    "answer": 1,
+    "solution": "熱擴散率描述熱擾動在材料中傳播的相對速度，依題設式同一分子之下，體積熱容量加倍，商值就減半。導熱係數相同不是充分條件，材料吸收相同溫升所需能量的差異仍影響其時間與深度上的變動。",
+    "explanation": "熱擴散率描述熱擾動在材料中傳播的相對速度，依題設式同一分子之下，體積熱容量加倍，商值就減半。導熱係數相同不是充分條件，材料吸收相同溫升所需能量的差異仍影響其時間與深度上的變動。",
+    "optionExplanations": [
+      "漏掉體積熱容量這個輸入",
+      "正確：分母加倍且分子不變，結果減半",
+      "把分母的變動當成分子",
+      "材料的兩項熱性質都在定義中"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NBS Kusuda、Achenbach 地溫及熱擴散率原始報告",
+        "url": "https://www.nist.gov/publications/earth-temperature-and-thermal-diffusivity-selected-stations-united-states"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3169",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3169,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜每日與季節頻率分量",
+    "question": "擬合地表資料時已分成兩個彼此不同的週期項。若線性教學模型允許疊加，搬移到某一深度後怎麼作較合理？",
+    "options": [
+      "各週期項依自己的衰減與滯後計算再相加",
+      "任意去掉衰減較大的一項並稱完全等同",
+      "把每日波動看成新的年均，忽略時間",
+      "將兩項振幅先相加，固定使用日週期"
+    ],
+    "answer": 0,
+    "solution": "在線性均質模型中，週期不同的地表波可作為不同輸入分量，各自沿深度受到對應頻率的衰減和相位移，再把結果相加。若先合成單一振幅並擅自指定一個週期，會失去不同頻率的傳熱尺度與不同時間變化。",
+    "explanation": "在線性均質模型中，週期不同的地表波可作為不同輸入分量，各自沿深度受到對應頻率的衰減和相位移，再把結果相加。若先合成單一振幅並擅自指定一個週期，會失去不同頻率的傳熱尺度與不同時間變化。",
+    "optionExplanations": [
+      "正確：按各分量運算再疊加是題設的前提",
+      "略去小項是近似，不是完全等同",
+      "一個隨日變化的分量不等於固定平均",
+      "不同頻率不能合成同一個日波"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 工程參考：Kusuda–Achenbach 未擾動地溫模型",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/3.16-undisturbed-ground-temperature-model-kusuda-achenbach.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3170",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3170,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜使用固定深度的資料檢核",
+    "question": "比較工地兩個年度的地溫，第一年前後都量在同深度，第二年換成更深探頭。報告發現第二年振幅較小，最合理的說法是？",
+    "options": [
+      "較深的讀值不包括任何氣候訊號",
+      "深度改了，不能把振幅差全算作氣候變化",
+      "確定當地就只有氣候變冷，深度無須考慮",
+      "振幅差能證明地表年均也相差同樣數字"
+    ],
+    "answer": 1,
+    "solution": "同一場地更換探頭深度，本身就可能改變所觀察到的波幅和相位。第二年振幅較小可是真實讀值，但不能單靠此差異歸因於氣候，還要控制探頭深度、地表覆蓋和其他邊界，或用兩深度同步對照後再比較。",
+    "explanation": "同一場地更換探頭深度，本身就可能改變所觀察到的波幅和相位。第二年振幅較小可是真實讀值，但不能單靠此差異歸因於氣候，還要控制探頭深度、地表覆蓋和其他邊界，或用兩深度同步對照後再比較。",
+    "optionExplanations": [
+      "深度大不一定完全看不到氣候信號",
+      "正確：先分開換深度與年度條件兩種變因",
+      "深度改變會影響觀測，不能排除",
+      "振幅和年均值描述不同性質"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NBS Kusuda、Achenbach 地溫及熱擴散率原始報告",
+        "url": "https://www.nist.gov/publications/earth-temperature-and-thermal-diffusivity-selected-stations-united-states"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3171",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3171,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜使用同一週期的半峰值深度",
+    "question": "假想地溫模型沿深度使振幅每增加 2 m 恰好減半，表面年振幅為 12 K。題設性質不變，6 m 深處振幅是多少？",
+    "options": [
+      "3 K",
+      "4 K",
+      "6 K",
+      "1.5 K"
+    ],
+    "answer": 3,
+    "solution": "六公尺等於三段兩公尺，每段使前一位置的振幅剩下一半。從十二度連續三次減半，依序為六、三及一點五度。這是以每段相同比例作乘法，並不是每段都減去相同的絕對溫差；模型不涉及年平均的改變。",
+    "explanation": "六公尺等於三段兩公尺，每段使前一位置的振幅剩下一半。從十二度連續三次減半，依序為六、三及一點五度。這是以每段相同比例作乘法，並不是每段都減去相同的絕對溫差；模型不涉及年平均的改變。",
+    "optionExplanations": [
+      "只做了兩次減半",
+      "把指數式衰減當成直接除三",
+      "只做了一次減半",
+      "正確：連續三段，十二乘八分之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 工程參考：Kusuda–Achenbach 未擾動地溫模型",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/3.16-undisturbed-ground-temperature-model-kusuda-achenbach.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3172",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3172,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜地表溫度與空氣溫度",
+    "question": "手冊要求模型的「地表溫度波」條件，現場只有固定高度的室外空氣溫度。可否把後者直接標成已觀測地表溫度？",
+    "options": [
+      "不能，因為地表溫度不會有任何週期",
+      "不能，兩者的量測位置和熱平衡不同",
+      "可以，任何時刻兩者都相等",
+      "可以，只要單位同為攝氏"
+    ],
+    "answer": 1,
+    "solution": "近地面空氣與地表本身並不一定同溫。地表還受到日射、覆蓋、放射和熱交換等影響；若用空氣資料估計地表條件，應分清假設與校驗。即使兩份資料的數字或單位相近，也不能將尚未量到的地表值稱為觀測。",
+    "explanation": "近地面空氣與地表本身並不一定同溫。地表還受到日射、覆蓋、放射和熱交換等影響；若用空氣資料估計地表條件，應分清假設與校驗。即使兩份資料的數字或單位相近，也不能將尚未量到的地表值稱為觀測。",
+    "optionExplanations": [
+      "地表仍可隨日季週期起伏",
+      "正確：保留不同量測位置和表面熱狀態",
+      "不存在所有時刻必然同溫的保證",
+      "量綱一致不代表物理量一樣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NBS Kusuda、Achenbach 地溫及熱擴散率原始報告",
+        "url": "https://www.nist.gov/publications/earth-temperature-and-thermal-diffusivity-selected-stations-united-states"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3173",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3173,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜建築邊界的區域代表性",
+    "question": "一座建築外有裸土測站，但地下室側壁鄰接長期遮蔽的土層並承受建築熱流。熱工計算要引用裸土站資料，怎麼做較對？",
+    "options": [
+      "當成參考條件，另校核側壁受建築影響的情形",
+      "既有裸土測站就不用記任何深度和距離",
+      "將室內設定溫度當作裸土模型的實測值",
+      "直接稱作側壁所有位置的實測溫度"
+    ],
+    "answer": 0,
+    "solution": "裸土測站可以說明未受同一建築直接影響的地表熱變化，但未必符合鄰牆土層的局部邊界。地下室側壁附近還可能受遮蔽、熱流與深度影響。可保留測站作遠側參考，再利用現場量測或適當的地面傳熱模型檢核牆面。",
+    "explanation": "裸土測站可以說明未受同一建築直接影響的地表熱變化，但未必符合鄰牆土層的局部邊界。地下室側壁附近還可能受遮蔽、熱流與深度影響。可保留測站作遠側參考，再利用現場量測或適當的地面傳熱模型檢核牆面。",
+    "optionExplanations": [
+      "正確：區別背景資料和需評估的局部環境",
+      "對照範圍與深度仍是必要記載",
+      "設定值是另一空間的管理條件",
+      "遠側測站不是每段側壁的量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 工程參考：Kusuda–Achenbach 未擾動地溫模型",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/3.16-undisturbed-ground-temperature-model-kusuda-achenbach.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3174",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3174,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜小振幅下的量測不確定性",
+    "question": "深層時序的擬合振幅為 0.12 K，而探頭校驗資料顯示同量級的漂移。欲報告相位，何者較可信？",
+    "options": [
+      "把相位記為零日，代表同步發生",
+      "振幅小便能比表層更準確辨識相位",
+      "標示相位未必可穩定估得，補重複或跨年資料",
+      "只把數值多列三位小數即可"
+    ],
+    "answer": 2,
+    "solution": "當週期波動接近儀器漂移或雜訊量級，擬合仍可能輸出相位數字，但多次量測的結果不一定一致。應交代量測與擬合的不確定性，考慮使用重複、校正或更長期的紀錄核對，而非將計算機的精確位數當作實際精度。",
+    "explanation": "當週期波動接近儀器漂移或雜訊量級，擬合仍可能輸出相位數字，但多次量測的結果不一定一致。應交代量測與擬合的不確定性，考慮使用重複、校正或更長期的紀錄核對，而非將計算機的精確位數當作實際精度。",
+    "optionExplanations": [
+      "未能辨識相位不是確定延遲為零",
+      "波形不突出時，時間位置反而可能更不穩定",
+      "正確：如實保留可辨識界線並驗證",
+      "增加顯示位數不會改善資料品質"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NBS Kusuda、Achenbach 地溫及熱擴散率原始報告",
+        "url": "https://www.nist.gov/publications/earth-temperature-and-thermal-diffusivity-selected-stations-united-states"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3175",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3175,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "週期地溫與建築熱邊界｜同一時刻振幅不等於溫差",
+    "question": "同一場址兩個深度擬合出的年振幅分別 6 K、3 K，深處還有相位滯後。有人問每一天兩處土溫是否固定相差 3 K。如何作答？",
+    "options": [
+      "一定相差 3 K，因為已直接得到振幅差",
+      "平均溫度應一律等於 3 K",
+      "不能用振幅相減，須按同一時刻各自相位求溫度",
+      "全年都無法有任何一天出現 3 K 差"
+    ],
+    "answer": 2,
+    "solution": "振幅是各自相對長期平均的最大偏移，並不是某一個日期實際發生的地溫。兩個深度的相位不同，代表同一日期各自波形位置不同；欲換算瞬時差，應先求該日兩條溫度曲線上的位置，再用同一溫度尺度相減。",
+    "explanation": "振幅是各自相對長期平均的最大偏移，並不是某一個日期實際發生的地溫。兩個深度的相位不同，代表同一日期各自波形位置不同；欲換算瞬時差，應先求該日兩條溫度曲線上的位置，再用同一溫度尺度相減。",
+    "optionExplanations": [
+      "振幅差不等於所有時刻的溫差",
+      "振幅和平均值並無此一關係",
+      "正確：在共同日期按各自均值、振幅、相位求值",
+      "可能個別日期碰巧等於該值，不能排除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 工程參考：Kusuda–Achenbach 未擾動地溫模型",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/3.16-undisturbed-ground-temperature-model-kusuda-achenbach.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3994",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3994,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "大眾運輸特殊服務認定",
+    "question": "一條偏遠地區公共客運服務沒有固定班次，但採中央主管機關核定的特殊服務方式，在第十條所列路線提供旅客運送。以發展大眾運輸條例現行第二條判斷，何者正確？",
+    "options": [
+      "仍得屬大眾運輸；題示符合條文另列特殊方式",
+      "須先把營運業者改為公營，才得適用特殊方式",
+      "沒有固定班次，所有情況都排除在大眾運輸之外",
+      "只要在偏遠地區營運，無須核定即一律適用"
+    ],
+    "answer": 0,
+    "solution": "現行第二條第一項有兩個定義途徑，第一款為具有固定路線班次場站費率的公共運輸，第二款為經中央核定特殊服務方式、提供特定類型路線的公共運輸。缺固定班次不必然排除第二款，但偏遠本身也不會免掉主管機關核定。",
+    "explanation": "現行第二條第一項有兩個定義途徑，第一款為具有固定路線班次場站費率的公共運輸，第二款為經中央核定特殊服務方式、提供特定類型路線的公共運輸。缺固定班次不必然排除第二款，但偏遠本身也不會免掉主管機關核定。",
+    "optionExplanations": [
+      "正確：所給核定方式及特定路線符合第二款。",
+      "法律未限定須是公營事業。",
+      "錯把第一款的固定條件套至所有類型。",
+      "特定地區仍須符合核定特殊方式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "發展大眾運輸條例（115/08/17總統華總一義字第11500076201號令修正公布第2條，依第12條及中央法規標準法第13條自115/08/19生效。）",
+    "explanationSources": [
+      {
+        "title": "發展大眾運輸條例第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020041&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3995",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3995,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "大眾運輸轉運站都市用地",
+    "question": "市政府規劃轉運站，要用的土地確須變更都市計畫。只問發展大眾運輸條例第四條第二項指明的協調管道，何者正確？",
+    "options": [
+      "向道路養護機關備查，無須走都市計畫變更程序",
+      "協調都市計畫主管機關依都市計畫法第二十七條辦變更",
+      "由轉運站設計單位直接向地政事務所變更地目",
+      "協調客運業者共同簽約，便視為完成都市計畫變更"
+    ],
+    "answer": 1,
+    "solution": "第四條第二項就大眾運輸場站或轉運站所需用地，區分都市計畫變更與非都市土地使用變更管道。題示屬都市計畫，主管機關應協調都市計畫主管機關按所指法律程序變更，而不能用各業者的合約或地政權利異動代替。",
+    "explanation": "第四條第二項就大眾運輸場站或轉運站所需用地，區分都市計畫變更與非都市土地使用變更管道。題示屬都市計畫，主管機關應協調都市計畫主管機關按所指法律程序變更，而不能用各業者的合約或地政權利異動代替。",
+    "optionExplanations": [
+      "道路機關備查非本項要求。",
+      "正確：都市計畫既須改動，按本項所指管道處理。",
+      "地政地籍作業不能代替計畫變更。",
+      "業者簽約不會產生都市計畫變更效果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "發展大眾運輸條例（115/08/17總統華總一義字第11500076201號令修正公布第2條，依第12條及中央法規標準法第13條自115/08/19生效。）",
+    "explanationSources": [
+      {
+        "title": "發展大眾運輸條例第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020041&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3996",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3996,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "大眾運輸場站用途強度協調",
+    "question": "一處轉運站既有房地擬調整使用項目及強度，交通主管機關的工作是否等於可以單方面逕改原核定？依發展大眾運輸條例第四條第三項，下列何者正確？",
+    "options": [
+      "只要原用於轉運，場站經營者可自行放寬使用強度",
+      "得協調相關主管機關調整，不是由管理者自行改用",
+      "只能協調調整使用項目，絕不能協調使用強度",
+      "只能調整土地，涉及建築物時不得協調相關機關"
+    ],
+    "answer": 1,
+    "solution": "第四條第三項針對場站或轉運站的土地及建築物，允許交通主管機關協調相關主管機關調整使用項目或強度。協調並非直接決定其他法令核定，也不因業者實際經營場站就取得自行放寬使用或變更用途的權限。",
+    "explanation": "第四條第三項針對場站或轉運站的土地及建築物，允許交通主管機關協調相關主管機關調整使用項目或強度。協調並非直接決定其他法令核定，也不因業者實際經營場站就取得自行放寬使用或變更用途的權限。",
+    "optionExplanations": [
+      "條例未授權業者單方放寬。",
+      "正確：同時維持協調法定權限與禁止任意自行改用。",
+      "使用強度同樣可由主管機關協調。",
+      "條文涵蓋土地與建築物。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "發展大眾運輸條例（115/08/17總統華總一義字第11500076201號令修正公布第2條，依第12條及中央法規標準法第13條自115/08/19生效。）",
+    "explanationSources": [
+      {
+        "title": "發展大眾運輸條例第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020041&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3997",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3997,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "固定場站無障礙維護檢討",
+    "question": "固定運輸場站已依需求裝設無障礙設備，設置後管理方認為主管機關不須再定期檢討。依發展大眾運輸條例第四條第四項，哪一處理正確？",
+    "options": [
+      "只有第一次設置要檢討，其後可不管維護",
+      "只有車輛設備需要定期檢討，固定場站不在本項範圍",
+      "只要設備有保固，主管機關定期檢討即為任意",
+      "主管機關仍應定期檢討設備及設施的設置與維護"
+    ],
+    "answer": 3,
+    "solution": "第四條第四項規定固定場站或轉運站按實際需求設置無障礙設備及設施，並要求主管機關定期檢討設置與維護。一次驗收或保固不是後續檢討的代用品；本題明確針對固定場所，不應誤套成只管移動運具。",
+    "explanation": "第四條第四項規定固定場站或轉運站按實際需求設置無障礙設備及設施，並要求主管機關定期檢討設置與維護。一次驗收或保固不是後續檢討的代用品；本題明確針對固定場所，不應誤套成只管移動運具。",
+    "optionExplanations": [
+      "條文明載維護方面也應定期檢討。",
+      "固定運輸場站正是本項對象。",
+      "設備保固並非免做定期檢討的條件。",
+      "正確：主管機關的定期檢討涵蓋設置及維護。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "發展大眾運輸條例（115/08/17總統華總一義字第11500076201號令修正公布第2條，依第12條及中央法規標準法第13條自115/08/19生效。）",
+    "explanationSources": [
+      {
+        "title": "發展大眾運輸條例第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020041&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3998",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3998,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "轉運資訊跨系統整合",
+    "question": "某客運與鐵路共用轉運區，各公司原本分別列示資訊。方案建議由主管機關輔導跨系統整合行旅資訊、轉運及票證，必要時提供獎助。依第六條，哪項判讀正確？",
+    "options": [
+      "都是條文所涵蓋的整合事項，必要時得獎助",
+      "只有票證在法定範圍，行旅資訊不屬於整合項目",
+      "主管機關可整合資訊，但必須一律獎助每一案",
+      "轉運與票證屬營業秘密，主管機關不得輔導"
+    ],
+    "answer": 0,
+    "solution": "第六條為提升服務品質，要求主管機關輔導大眾運輸系統間票證、轉運、行旅資訊與相關服務的整合，並在必要時得獎助。跨運具資訊並非單純販售票證的附帶項目，獎助也不是每個進行整合的案件都必得。",
+    "explanation": "第六條為提升服務品質，要求主管機關輔導大眾運輸系統間票證、轉運、行旅資訊與相關服務的整合，並在必要時得獎助。跨運具資訊並非單純販售票證的附帶項目，獎助也不是每個進行整合的案件都必得。",
+    "optionExplanations": [
+      "正確：整合事項齊全且獎助屬必要時得為。",
+      "行旅資訊是明列項目。",
+      "法條沒有強迫每案給予獎助。",
+      "主管機關依條文有輔導角色。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "發展大眾運輸條例（115/08/17總統華總一義字第11500076201號令修正公布第2條，依第12條及中央法規標準法第13條自115/08/19生效。）",
+    "explanationSources": [
+      {
+        "title": "發展大眾運輸條例第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020041&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3999",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3999,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "大眾運輸服務定期評鑑",
+    "question": "公部門把新客運場站啟用時的工程查驗，當成之後可以不再評鑑營運及服務的依據。僅看發展大眾運輸條例第七條，何者正確？",
+    "options": [
+      "評鑑完全由業者自行決定是否辦理及何時辦理",
+      "只在使用者書面投訴超過門檻後才需評鑑",
+      "主管機關仍應對大眾運輸營運及服務定期辦理評鑑",
+      "只需完工時查驗一次，日後免做服務評鑑"
+    ],
+    "answer": 2,
+    "solution": "第七條對大眾運輸營運和服務明定主管機關應定期辦理評鑑，且評鑑方法、項目等由中央主管機關定辦法。工程啟用查驗只能檢視相應的工程項目，不能取代之後定期評鑑的公法責任，是否已有投訴亦非一般前提。",
+    "explanation": "第七條對大眾運輸營運和服務明定主管機關應定期辦理評鑑，且評鑑方法、項目等由中央主管機關定辦法。工程啟用查驗只能檢視相應的工程項目，不能取代之後定期評鑑的公法責任，是否已有投訴亦非一般前提。",
+    "optionExplanations": [
+      "主管機關依法有辦理義務。",
+      "無須以收到投訴為法定啟動條件。",
+      "正確：定期評鑑是營運與服務另有的法定工作。",
+      "一次工程查驗不替代定期評鑑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "發展大眾運輸條例（115/08/17總統華總一義字第11500076201號令修正公布第2條，依第12條及中央法規標準法第13條自115/08/19生效。）",
+    "explanationSources": [
+      {
+        "title": "發展大眾運輸條例第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020041&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4000",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4000,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "大眾運輸場站與轉運定義",
+    "question": "一處客運場站只供一家業者營運，但將不同路線與班次、資訊整合，讓旅客可在同屬公交客運的路線間換乘。依發展大眾運輸條例施行細則第二條第二項，下列何者正確？",
+    "options": [
+      "只要有等候座椅即屬轉運站，是否整合不重要",
+      "可屬轉運站；得供一家業者營運且可為相同運具間轉運",
+      "不屬轉運站；依法至少須兩家大眾運輸事業進駐",
+      "不屬轉運站；依法必須跨兩類運具換乘"
+    ],
+    "answer": 1,
+    "solution": "第二條第二項允許一家或多家大眾運輸事業使用，且轉運可以是相同或不同運具，辨識時重點是路線、班次或時刻、資訊等方面有整合並使旅客換乘。題示只有一家不同路線及同運具，不會因此當然排除。",
+    "explanation": "第二條第二項允許一家或多家大眾運輸事業使用，且轉運可以是相同或不同運具，辨識時重點是路線、班次或時刻、資訊等方面有整合並使旅客換乘。題示只有一家不同路線及同運具，不會因此當然排除。",
+    "optionExplanations": [
+      "等候座椅無法證明有法定轉運整合。",
+      "正確：同一業者及同運具都符合可認定範圍。",
+      "業者可只有一家，不須最少兩家。",
+      "運具間換乘不限跨不同運具。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "發展大眾運輸條例施行細則（96/12/13交通部交路字第0960085063號令修正第6條，依第8條及中央法規標準法第13條自96/12/15生效。）",
+    "explanationSources": [
+      {
+        "title": "發展大眾運輸條例施行細則第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020045&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4001",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4001,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "大眾運輸共構空間時機",
+    "question": "依法建立道路優先及專用制度時，設計方計畫等所有交通工程完工並營運後，才開始尋找共構空間。依發展大眾運輸條例施行細則第三條第二項，應在哪一階段預留？",
+    "options": [
+      "場站首次補助款完成核銷後才可納入",
+      "工程竣工後，接手維護時再行預留",
+      "各項交通系統或工程的規劃施作階段",
+      "已有轉運需求的民眾正式陳情後始預留"
+    ],
+    "answer": 2,
+    "solution": "第三條第二項要求主管機關為建立道路優先及專用制度，在交通系統或工程規劃施作階段預留大眾運輸系統必要的共構空間。預留是事前或者同步的協調安排，不是營運後才被動處理現場不足，也不是核銷的附屬程序。",
+    "explanation": "第三條第二項要求主管機關為建立道路優先及專用制度，在交通系統或工程規劃施作階段預留大眾運輸系統必要的共構空間。預留是事前或者同步的協調安排，不是營運後才被動處理現場不足，也不是核銷的附屬程序。",
+    "optionExplanations": [
+      "計畫核銷不會決定是否需要預留。",
+      "竣工後已過預留的法定前階段。",
+      "正確：規劃施作時即應納入共構需求。",
+      "民眾陳情不是預留啟動要件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "發展大眾運輸條例施行細則（96/12/13交通部交路字第0960085063號令修正第6條，依第8條及中央法規標準法第13條自96/12/15生效。）",
+    "explanationSources": [
+      {
+        "title": "發展大眾運輸條例施行細則第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020045&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4002",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4002,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公車專用道交通需求門檻",
+    "question": "評估一般公車專用道且不具公車捷運系統的第三款事由。實測尖峰小時單向五十八車次，連續十二小時單向累計四百車次。依辦法第四條，僅就交通需求門檻，何者正確？",
+    "options": [
+      "十二小時累計達標，可符合列舉的其中一個條件",
+      "尖峰小時未達六十車次，所以兩項不可能合格",
+      "須將兩方向尖峰車次合併後，才可套用此款門檻",
+      "連續十二小時累計須超過四百，恰好四百仍不足"
+    ],
+    "answer": 0,
+    "solution": "第四條規定交通需求符合所列條件之一即可。尖峰小時單向五十八未達六十，但連續十二小時單向累計四百達到第二款下限；所以本項合格，並不意味後續道路幾何評估或其他建設條件都已符合。",
+    "explanation": "第四條規定交通需求符合所列條件之一即可。尖峰小時單向五十八未達六十，但連續十二小時單向累計四百達到第二款下限；所以本項合格，並不意味後續道路幾何評估或其他建設條件都已符合。",
+    "optionExplanations": [
+      "正確：第二款為四百以上，達到即可。",
+      "沒有規定兩個測量期間均須達標。",
+      "指標所用分母是單向，不能合併雙向。",
+      "「達」及「以上」含恰好四百。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "大眾運輸使用道路優先及專用辦法（105/05/16交通部交路字第10550060001號令修正第5、10條，依第23條及中央法規標準法第13條自105/05/18生效。）",
+    "explanationSources": [
+      {
+        "title": "大眾運輸使用道路優先及專用辦法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020053&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4003",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4003,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公車專用道道路幾何",
+    "question": "有道路同向只有二車道，主管機關已評估確認確有設專用道必要。本案規劃的公車專用道車道寬為二點九公尺。只看第五條，哪項正確？",
+    "options": [
+      "同向二車道無例外，且專用道寬最低為二點五公尺",
+      "主管機關既認有必要，寬度與數量即同時豁免",
+      "車道數可用必要性例外，但專用道寬仍不足三公尺",
+      "此案車道寬本已合格；只有同向二車道不合格"
+    ],
+    "answer": 2,
+    "solution": "第五條第一款同向至少三車道的原則附有必要性例外，但第二款把專用道內車道寬至少三公尺另列一項，並沒有相同但書。題示二點九低於三，不能因道路車道數可採例外就將寬度一併免除。",
+    "explanation": "第五條第一款同向至少三車道的原則附有必要性例外，但第二款把專用道內車道寬至少三公尺另列一項，並沒有相同但書。題示二點九低於三，不能因道路車道數可採例外就將寬度一併免除。",
+    "optionExplanations": [
+      "同向車道數有例外，寬度門檻也不是二點五。",
+      "必要性但書未涵蓋第二款。",
+      "正確：分辨數量例外與車道寬各自的條件。",
+      "寬度並未達三公尺。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "大眾運輸使用道路優先及專用辦法（105/05/16交通部交路字第10550060001號令修正第5、10條，依第23條及中央法規標準法第13條自105/05/18生效。）",
+    "explanationSources": [
+      {
+        "title": "大眾運輸使用道路優先及專用辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020053&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4004",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4004,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公車專用道路網評估範圍",
+    "question": "公車專用道方案已有本路段道路資料，另需依第六條第三款分析鄰近主次要道路。哪項內容符合該款？",
+    "options": [
+      "鄰近五百公尺內主次要道路的土地標售底價",
+      "只調查專用道範圍，不需分析鄰近道路",
+      "鄰近二百公尺內主次要道路的幾何條件及車流特性",
+      "鄰近二百公尺內只計建物門牌戶數，不作車流分析"
+    ],
+    "answer": 2,
+    "solution": "第六條第三款要求鄰近二百公尺內主次要道路的幾何條件及車流特性分析。單調查施工路段可能忽略道路系統影響，另量測房地價格或沿線地址也不能代替路網幾何與車流資料；題目只問第三款的評估內容。",
+    "explanation": "第六條第三款要求鄰近二百公尺內主次要道路的幾何條件及車流特性分析。單調查施工路段可能忽略道路系統影響，另量測房地價格或沿線地址也不能代替路網幾何與車流資料；題目只問第三款的評估內容。",
+    "optionExplanations": [
+      "土價非該款內容，範圍也不同。",
+      "欠缺明列的鄰近道路分析。",
+      "正確：範圍、對象及分析項目與第三款一致。",
+      "戶數不能代替車流和道路幾何分析。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "大眾運輸使用道路優先及專用辦法（105/05/16交通部交路字第10550060001號令修正第5、10條，依第23條及中央法規標準法第13條自105/05/18生效。）",
+    "explanationSources": [
+      {
+        "title": "大眾運輸使用道路優先及專用辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020053&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4005",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4005,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公車專用道規劃公眾參與",
+    "question": "公車專用道正處於規劃期間，主管機關希望採說明會並用網路參與機制徵詢居民。依第十條，何者正確？",
+    "options": [
+      "一旦採網路討論，居民留言即直接變更核定圖說",
+      "只能公告完工成果，不可在規劃時徵詢意見",
+      "可辦說明會或公聽會，亦得輔以網路參與納入規劃參考",
+      "須同時辦公聽會及說明會，條文禁止網路參與"
+    ],
+    "answer": 2,
+    "solution": "第十條允許主管機關於規劃期間召開公聽會或說明會，並得配合網路參與機制。目的在廣徵意見作規劃設計參考，並未要求公聽會和說明會兩者都辦，也不表示民眾提案本身可取代法定核定程序。",
+    "explanation": "第十條允許主管機關於規劃期間召開公聽會或說明會，並得配合網路參與機制。目的在廣徵意見作規劃設計參考，並未要求公聽會和說明會兩者都辦，也不表示民眾提案本身可取代法定核定程序。",
+    "optionExplanations": [
+      "參考意見與直接核定不同。",
+      "規劃期間即是可納入意見的階段。",
+      "正確：符合會議方式、補充參與及用途。",
+      "條文用「或」，也允許網路輔助。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "大眾運輸使用道路優先及專用辦法（105/05/16交通部交路字第10550060001號令修正第5、10條，依第23條及中央法規標準法第13條自105/05/18生效。）",
+    "explanationSources": [
+      {
+        "title": "大眾運輸使用道路優先及專用辦法第10條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020053&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4006",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4006,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公車候車站台選址條件",
+    "question": "兩個候車站台候選點的路口幾何及交通量都已評估，其中一處連接其他公車與鐵路轉乘的步行可及性較差。如果只問第十一條，哪項因素仍應納入設址判斷？",
+    "options": [
+      "各系統轉乘需求與乘客可及性及使用方便性",
+      "候車亭所有權的帳面價值即可，乘客需求不必管",
+      "售票收入高低即可，路口以外因素一律不考慮",
+      "只需預估站牌廣告租金，與使用便利性無關"
+    ],
+    "answer": 0,
+    "solution": "第十一條除路口交通量特性和幾何條件外，也要求評估運輸系統間轉乘需求、乘客需求可及性與使用方便性。題示已檢視路口資料，仍不能略過由站台到其他運具的轉乘條件，或用售票、廣告收益取代乘客觀點。",
+    "explanation": "第十一條除路口交通量特性和幾何條件外，也要求評估運輸系統間轉乘需求、乘客需求可及性與使用方便性。題示已檢視路口資料，仍不能略過由站台到其他運具的轉乘條件，或用售票、廣告收益取代乘客觀點。",
+    "optionExplanations": [
+      "正確：補足站址法定乘客與轉乘因素。",
+      "帳面價值不取代乘客視角。",
+      "收益不是本條的站址唯一基準。",
+      "廣告租金不代表乘客可及性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "大眾運輸使用道路優先及專用辦法（105/05/16交通部交路字第10550060001號令修正第5、10條，依第23條及中央法規標準法第13條自105/05/18生效。）",
+    "explanationSources": [
+      {
+        "title": "大眾運輸使用道路優先及專用辦法第11條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020053&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4007",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4007,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公車候車站台長寬評估",
+    "question": "顧問想把不同公車路段的候車站台長、寬全部用統一模板，不論預估車次與乘客數量。依第十二條，何者合理？",
+    "options": [
+      "所有站台依法採固定長寬，旅運需求不得納入",
+      "只有站台長度受人流限制，寬度完全由地主自定",
+      "只須讓長度滿足廣告需求，寬度不用因人流調整",
+      "長度和寬度皆應考量車次、乘客數量等因素"
+    ],
+    "answer": 3,
+    "solution": "第十二條對專用道候車站台的長度與寬度，都要求考量大眾運輸車次及乘客數量等因素。模板可以是起點，卻不能做成不檢視實際需求的固定答案。題目問評估因素，並不是要求從條文推導通用的數值尺寸。",
+    "explanation": "第十二條對專用道候車站台的長度與寬度，都要求考量大眾運輸車次及乘客數量等因素。模板可以是起點，卻不能做成不檢視實際需求的固定答案。題目問評估因素，並不是要求從條文推導通用的數值尺寸。",
+    "optionExplanations": [
+      "條文沒有規定所有站台尺寸一律相同。",
+      "寬度也是設計評估的對象。",
+      "廣告需求不能取代乘客量評估。",
+      "正確：明確同時納入長度、寬度和旅運條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "大眾運輸使用道路優先及專用辦法（105/05/16交通部交路字第10550060001號令修正第5、10條，依第23條及中央法規標準法第13條自105/05/18生效。）",
+    "explanationSources": [
+      {
+        "title": "大眾運輸使用道路優先及專用辦法第12條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020053&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4008",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4008,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公車候車站台防濺設施",
+    "question": "有一段專用道車輛通過積水時，站台候車區容易被噴濺。就第十三條所列可依實際需求設置的設施，哪項最直接對應此情況？",
+    "options": [
+      "場外車輛收費識別設施",
+      "公園使用許可公示設施",
+      "站台租約字樣展示設施",
+      "路面積水噴濺阻擋設施"
+    ],
+    "answer": 3,
+    "solution": "第十三條列候車亭、座椅、資訊、乘客保護、無障礙與其他實際所需設施，並明列路面積水噴濺阻擋設施。題示問題為車輛造成的站台濺水，可按需求評估該類設施，不能只把公文展示或費用設備視為相應措施。",
+    "explanation": "第十三條列候車亭、座椅、資訊、乘客保護、無障礙與其他實際所需設施，並明列路面積水噴濺阻擋設施。題示問題為車輛造成的站台濺水，可按需求評估該類設施，不能只把公文展示或費用設備視為相應措施。",
+    "optionExplanations": [
+      "收費識別不直接解決濺水。",
+      "公園許可與公車站台濺水無關。",
+      "租約公示不是本條相關乘客保護設施。",
+      "正確：直接對應路面積水噴濺的條文項目。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "大眾運輸使用道路優先及專用辦法（105/05/16交通部交路字第10550060001號令修正第5、10條，依第23條及中央法規標準法第13條自105/05/18生效。）",
+    "explanationSources": [
+      {
+        "title": "大眾運輸使用道路優先及專用辦法第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020053&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4009",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4009,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公車站台資訊設備預留",
+    "question": "第一階段站台尚不安裝動態到站資訊設備，第二階段才導入。依第十四條，設計第一階段站台時，哪組工作仍應納入？",
+    "options": [
+      "考量相關電力及電信需求，預留所需管道空間",
+      "可先完成所有站台面層，未來另案再決定是否留管",
+      "只預留電子看板的固定螺絲位置，不考慮管道",
+      "只畫資訊設備外觀，電力及電信需求只由廠商事後推定"
+    ],
+    "answer": 0,
+    "solution": "第十四條明定設置候車站台時考量相關設備的電力和電信需求，並預留管道空間，以利後續資訊服務設施建置。因此設備分期採購不表示第一期可以忽略空間介面；本題要求的是互相配合的基礎設施保留。",
+    "explanation": "第十四條明定設置候車站台時考量相關設備的電力和電信需求，並預留管道空間，以利後續資訊服務設施建置。因此設備分期採購不表示第一期可以忽略空間介面；本題要求的是互相配合的基礎設施保留。",
+    "optionExplanations": [
+      "正確：分期有預留需求，且條文列出兩種介面。",
+      "完成後才決定不符合應預留。",
+      "固定點不代表預留電力電信管道。",
+      "外觀圖不能取代機電空間打算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "大眾運輸使用道路優先及專用辦法（105/05/16交通部交路字第10550060001號令修正第5、10條，依第23條及中央法規標準法第13條自105/05/18生效。）",
+    "explanationSources": [
+      {
+        "title": "大眾運輸使用道路優先及專用辦法第14條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020053&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4010",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4010,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公車專用道街廓排水",
+    "question": "規劃公車專用道時，工程圖只處理專用道範圍內的排水，未檢視道路旁街廓的既有排水需求。依第十五條，應當如何調整？",
+    "options": [
+      "應排除鄰近街廓要求，只處理專用道道路用地",
+      "只以站台遮雨需求為排水設施配置依據",
+      "將鄰近街廓排水全部改成私人設施，不納入檢討",
+      "排水設施配置時，須同時考量鄰近街廓的排水需求"
+    ],
+    "answer": 3,
+    "solution": "第十五條要求大眾運輸專用道配置排水設施時，同時考量鄰近街廓排水需求。此規定的重點是連結專用道路與周邊排水，而不是將新設設施視作與所在街廓無關的系統，也沒有把周邊需求一概交給私人。",
+    "explanation": "第十五條要求大眾運輸專用道配置排水設施時，同時考量鄰近街廓排水需求。此規定的重點是連結專用道路與周邊排水，而不是將新設設施視作與所在街廓無關的系統，也沒有把周邊需求一概交給私人。",
+    "optionExplanations": [
+      "項目不只限道路用地界線以內。",
+      "遮雨只是不同環境需求，不能代替排水評估。",
+      "本條未以私有化作為配合手段。",
+      "正確：是專用道排水配置的法定配合因素。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "大眾運輸使用道路優先及專用辦法（105/05/16交通部交路字第10550060001號令修正第5、10條，依第23條及中央法規標準法第13條自105/05/18生效。）",
+    "explanationSources": [
+      {
+        "title": "大眾運輸使用道路優先及專用辦法第15條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020053&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4011",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4011,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公車專用道與候車照明",
+    "question": "一項照明設計僅照亮公車車道，無法讓乘客辨讀站台資訊。依第十六條，規劃文件應補入哪一部分？",
+    "options": [
+      "照明只考量裝置耗能，使用辨識不在本條範圍",
+      "站台只需加大牌面，不必列入照明範圍",
+      "同時設計車道與站台照明，考量候車安全及資訊辨讀",
+      "只須提升車道亮度，不必涵蓋候車乘客"
+    ],
+    "answer": 2,
+    "solution": "第十六條把公車專用道照明分為車道和候車站台兩部分，照度要兼顧乘客安全、辨識站台資訊與使駕駛識別道路及站台位置，並考量能源效益。僅改善車道亮度並不能讓站台照明需求從照明設計中消失。",
+    "explanation": "第十六條把公車專用道照明分為車道和候車站台兩部分，照度要兼顧乘客安全、辨識站台資訊與使駕駛識別道路及站台位置，並考量能源效益。僅改善車道亮度並不能讓站台照明需求從照明設計中消失。",
+    "optionExplanations": [
+      "能源效益須考量，但不能取代照度需求。",
+      "圖文放大並不免採站台照明設計。",
+      "正確：同時處理兩區域及乘客資訊辨識。",
+      "只做車道仍缺另一法定部分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "大眾運輸使用道路優先及專用辦法（105/05/16交通部交路字第10550060001號令修正第5、10條，依第23條及中央法規標準法第13條自105/05/18生效。）",
+    "explanationSources": [
+      {
+        "title": "大眾運輸使用道路優先及專用辦法第16條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020053&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4012",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4012,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公車專用道施工行人通行",
+    "question": "公車專用道施工期間的交通維持計畫已有車道安排與公車站牌調整，但漏掉行人。依第十七條第三款，應如何補正？",
+    "options": [
+      "應在交通維持措施中納入行人通行考量",
+      "只要有車輛繞道圖，行人部分自動視為完成",
+      "只需列道路現有車速，不能另寫行人路線",
+      "行人不屬交通維持措施，留給完工後評估"
+    ],
+    "answer": 0,
+    "solution": "第十七條第三款第五目把行人通行列為施工期間交通維持措施之一。公車停靠與其他車輛繞道圖不會自動交代行人如何在施工期間通過，也不能等到完工後才考量，因此仍應補此計畫項目。",
+    "explanation": "第十七條第三款第五目把行人通行列為施工期間交通維持措施之一。公車停靠與其他車輛繞道圖不會自動交代行人如何在施工期間通過，也不能等到完工後才考量，因此仍應補此計畫項目。",
+    "optionExplanations": [
+      "正確：行人通行是列舉的施工期措施。",
+      "車輛繞道與步行通行是不同對象。",
+      "車速或其他現況調查不代替措施。",
+      "條文要求現在就納入，不待完工。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "大眾運輸使用道路優先及專用辦法（105/05/16交通部交路字第10550060001號令修正第5、10條，依第23條及中央法規標準法第13條自105/05/18生效。）",
+    "explanationSources": [
+      {
+        "title": "大眾運輸使用道路優先及專用辦法第17條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020053&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4013",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4013,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公車候車亭廣告營運管理",
+    "question": "候車亭擬加入廣告面以支援維護，有人說只要私人付款，廣告營運即可完全脫離公共管理。就第十八條第三款，何者正確？",
+    "options": [
+      "候車亭廣告一律由出資廠商自行決定，不受管理",
+      "候車亭廣告營運是專用道主管機關統籌管理事項",
+      "只由臨近建物所有權人主管其廣告營運",
+      "章程未定時就不是主管機關管理範圍"
+    ],
+    "answer": 1,
+    "solution": "第十八條列主管機關統籌專用道營運管理，其中第三款包括候車亭廣告營運的管理。出資或實際安裝人是另一個契約角色，不能用其負擔費用的事實改變公部門的規定職掌，也不因此准許任何廣告逕行設置。",
+    "explanation": "第十八條列主管機關統籌專用道營運管理，其中第三款包括候車亭廣告營運的管理。出資或實際安裝人是另一個契約角色，不能用其負擔費用的事實改變公部門的規定職掌，也不因此准許任何廣告逕行設置。",
+    "optionExplanations": [
+      "出資不會使監督管理不存在。",
+      "正確：明列為主管機關專用道營運管理事項。",
+      "鄰地權利人不是列舉管理主體。",
+      "權責源自條文，不以章程存在為前提。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "大眾運輸使用道路優先及專用辦法（105/05/16交通部交路字第10550060001號令修正第5、10條，依第23條及中央法規標準法第13條自105/05/18生效。）",
+    "explanationSources": [
+      {
+        "title": "大眾運輸使用道路優先及專用辦法第18條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020053&flno=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4014",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4014,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公車候車站台維護委外",
+    "question": "地方政府為維護專用道候車站台設備，擬委由民間團體或個人辦理。僅依第十九條，何者正確？",
+    "options": [
+      "僅國營公司可承作站台維護，民間一概排除",
+      "得委由民間團體或個人辦理站台設施維護管理",
+      "可因本條委外而將主管機關全部執法權一併移轉",
+      "只能由主管機關人員自行維護，法規禁止委外"
+    ],
+    "answer": 1,
+    "solution": "第十九條允許大眾運輸專用道的候車站台設施維護管理，委由民間團體或個人辦理。這一授權指向設施維護，不能擴為任何專用道行政裁罰或全部營運權責一併移轉。題意只檢視能否以民間作為受託維護人。",
+    "explanation": "第十九條允許大眾運輸專用道的候車站台設施維護管理，委由民間團體或個人辦理。這一授權指向設施維護，不能擴為任何專用道行政裁罰或全部營運權責一併移轉。題意只檢視能否以民間作為受託維護人。",
+    "optionExplanations": [
+      "民間團體或個人可以承接。",
+      "正確：是第十九條明列的可委託事項及對象。",
+      "維護管理委託不等於移轉裁罰權力。",
+      "條文並未規定必須公務人員自行做。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "大眾運輸使用道路優先及專用辦法（105/05/16交通部交路字第10550060001號令修正第5、10條，依第23條及中央法規標準法第13條自105/05/18生效。）",
+    "explanationSources": [
+      {
+        "title": "大眾運輸使用道路優先及專用辦法第19條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020053&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4015",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4015,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "地方轉運整合的中央協力",
+    "question": "地方政府正輔導跨營運系統的轉運及行旅資訊整合，已遭遇跨區協調困難。依發展大眾運輸條例施行細則第四條，中央主管機關如何參與？",
+    "options": [
+      "只要跨區，即依法必須由中央接管所有業務",
+      "凡地方已啟動，就改由民間票證公司承辦全部公權力",
+      "中央不得協助，由地方各自辦理到底",
+      "必要時可以協助地方執行整合輔導"
+    ],
+    "answer": 3,
+    "solution": "施行細則第四條規定地方主管機關執行大眾運輸跨系統整合的輔導時，中央主管機關在必要時得予協助。條文安排地方執行和中央協助，不因跨區困難就當然變更主辦機關，亦未把票證公司作為行政權責承接人。",
+    "explanation": "施行細則第四條規定地方主管機關執行大眾運輸跨系統整合的輔導時，中央主管機關在必要時得予協助。條文安排地方執行和中央協助，不因跨區困難就當然變更主辦機關，亦未把票證公司作為行政權責承接人。",
+    "optionExplanations": [
+      "協助不是全面接管。",
+      "票證業者不是本條指派的行政主體。",
+      "條文正允許中央必要時協助。",
+      "正確：能在必要時提供中央協力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "發展大眾運輸條例施行細則（96/12/13交通部交路字第0960085063號令修正第6條，依第8條及中央法規標準法第13條自96/12/15生效。）",
+    "explanationSources": [
+      {
+        "title": "發展大眾運輸條例施行細則第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020045&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4016",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4016,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "大眾運輸票價短收概念",
+    "question": "事務所分析公共場站交通服務的法定優待影響，題設某次的業者公告全票五十元、優待票二十五元，同站另一票種的核定票價上限六十元。依施行細則第七條第一項，這一筆全優票差額所稱短收為何？",
+    "options": [
+      "五十元",
+      "六十元",
+      "二十五元",
+      "三十五元"
+    ],
+    "answer": 2,
+    "solution": "施行細則第七條第一項以業者公告實施的全票票價和優待票票價差額定義短收。題設五十減二十五等於二十五元；六十元是另外提供的上限，不是本題公告全票，不能把六十元帶入差額，也不是將票價總額算作短收。",
+    "explanation": "施行細則第七條第一項以業者公告實施的全票票價和優待票票價差額定義短收。題設五十減二十五等於二十五元；六十元是另外提供的上限，不是本題公告全票，不能把六十元帶入差額，也不是將票價總額算作短收。",
+    "optionExplanations": [
+      "五十元是公告全票總額，未扣優待票。",
+      "六十元是題設上限而非短收。",
+      "正確：以五十減二十五求得實際公告票差。",
+      "把六十元上限誤當成公告全票。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "發展大眾運輸條例施行細則（96/12/13交通部交路字第0960085063號令修正第6條，依第8條及中央法規標準法第13條自96/12/15生效。）",
+    "explanationSources": [
+      {
+        "title": "發展大眾運輸條例施行細則第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020045&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4017",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4017,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "大眾運輸轉運站資本項目",
+    "question": "有一業者經營符合條件的特殊服務路線，要改善其路線使用的轉運站設施。依大眾運輸事業補貼辦法第七條第一項，此類設施是否可列為資本設備投資補貼項目？",
+    "options": [
+      "只包含行駛車輛及票價優惠，場站均排除",
+      "具補貼資格的路線，相關場站與轉運站可列資本投資項目",
+      "它只能視同每月營業損失，不可能屬資本設備投資",
+      "場站可列，但只有車站調度辦公室，轉運站排除"
+    ],
+    "answer": 1,
+    "solution": "第七條第一項列可補貼路線的資本設備投資項目，包含運具、場站、轉運站、電子票證系統及相關維運設施。將設施列入範圍並不代表個案一定取得款項；此處只區分資本設備項目和每月營業虧損。",
+    "explanation": "第七條第一項列可補貼路線的資本設備投資項目，包含運具、場站、轉運站、電子票證系統及相關維運設施。將設施列入範圍並不代表個案一定取得款項；此處只區分資本設備項目和每月營業虧損。",
+    "optionExplanations": [
+      "把可補貼項目錯限行駛車輛。",
+      "正確：場站和轉運站都在明列項目內。",
+      "資本投資可另有資格，不必等同虧損。",
+      "轉運站直接列入，非當然排除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "大眾運輸事業補貼辦法（110/10/29交通部交路字第11050132361號令修正第16條附件三，依第21條及中央法規標準法第13條自110/10/31生效；本批所問其他條文未因該令修正。）",
+    "explanationSources": [
+      {
+        "title": "大眾運輸事業補貼辦法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020054&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4018",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4018,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "大眾運輸場站投資文件",
+    "question": "符合大眾運輸事業補貼辦法的業者申請前一年度場站資本設備投資資金，據稱已買入並在場館安裝。依第七條第二項，應提出哪一組影本？",
+    "options": [
+      "場站設計草圖、明年年度計畫及預算估價單",
+      "買賣契約書、交貨簽收單及統一發票",
+      "出席會議簽到單、營業執照及年度預算簡報",
+      "場站土地清冊、用車班表及現場施工照片"
+    ],
+    "answer": 1,
+    "solution": "第七條第二項就已發生的前一年度資本設備投資，要求申請時檢送買賣契約書、交貨簽收單和統一發票影本。這三項分別讓審查者核對交易、收貨和支付憑據，不能僅看未來年度的設計或預估成本來取代。",
+    "explanation": "第七條第二項就已發生的前一年度資本設備投資，要求申請時檢送買賣契約書、交貨簽收單和統一發票影本。這三項分別讓審查者核對交易、收貨和支付憑據，不能僅看未來年度的設計或預估成本來取代。",
+    "optionExplanations": [
+      "都不是本項證明交易完成的法定組合。",
+      "正確：契約、交貨及發票三項正確。",
+      "會議與營業證明無法證明設備買賣。",
+      "清冊、班表與照片不能取代明列影本。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "大眾運輸事業補貼辦法（110/10/29交通部交路字第11050132361號令修正第16條附件三，依第21條及中央法規標準法第13條自110/10/31生效；本批所問其他條文未因該令修正。）",
+    "explanationSources": [
+      {
+        "title": "大眾運輸事業補貼辦法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020054&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4019",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4019,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "大眾運輸重複補貼成本",
+    "question": "某路線的補貼案把同一套候車設備的購置成本，同時算進合理營運成本與資本設備投資成本。依第十條第二項，何者正確？",
+    "options": [
+      "只有資本設備投資不得含利潤，雙列在合理營運成本並無限制",
+      "只要兩個科目名稱不同，費用可以雙列但不加利潤",
+      "兩類都能計入同筆費用，合理營運成本可再加計預期利潤",
+      "兩類成本不得重複計算，合理營運成本也不得含利潤"
+    ],
+    "answer": 3,
+    "solution": "第十條第二項針對現有路線補貼公式明定合理營運成本不能包括利潤，同時不能與資本設備投資成本重複計算。這是防止把同一筆設備支出反覆納入政策補貼基礎，不能靠改會計科目名稱規避。",
+    "explanation": "第十條第二項針對現有路線補貼公式明定合理營運成本不能包括利潤，同時不能與資本設備投資成本重複計算。這是防止把同一筆設備支出反覆納入政策補貼基礎，不能靠改會計科目名稱規避。",
+    "optionExplanations": [
+      "明文對合理營運成本排除利潤且禁止重複。",
+      "不能因科目名不同就重複算。",
+      "雙列和另加利潤均與條文相反。",
+      "正確：符合不雙列與不含利潤兩項規則。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "大眾運輸事業補貼辦法（110/10/29交通部交路字第11050132361號令修正第16條附件三，依第21條及中央法規標準法第13條自110/10/31生效；本批所問其他條文未因該令修正。）",
+    "explanationSources": [
+      {
+        "title": "大眾運輸事業補貼辦法第10條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020054&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4020",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4020,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "大眾運輸直轄市補貼分擔",
+    "question": "某直轄市政府辦理市區汽車客運補貼，題設採第十九條第一款的原則，計畫可分擔經費共九百萬元。中央和直轄市各分擔多少？",
+    "options": [
+      "中央與直轄市各四百五十萬元",
+      "中央六百萬元，直轄市三百萬元",
+      "中央全額九百萬元，直轄市不分擔",
+      "中央三百萬元，直轄市六百萬元"
+    ],
+    "answer": 3,
+    "solution": "第十九條第一款對直轄市主管的市區汽車客運補貼，原則中央三分之一、直轄市三分之二。九百萬元除三為三百萬元，餘六百萬元由直轄市分擔。中央地方各半是縣市類型的原則，不能混用到直轄市案例。",
+    "explanation": "第十九條第一款對直轄市主管的市區汽車客運補貼，原則中央三分之一、直轄市三分之二。九百萬元除三為三百萬元，餘六百萬元由直轄市分擔。中央地方各半是縣市類型的原則，不能混用到直轄市案例。",
+    "optionExplanations": [
+      "各半是縣市類型，非直轄市。",
+      "把兩方比例顛倒。",
+      "直轄市亦有法定原則分擔比例。",
+      "正確：中央三分之一，直轄市三分之二。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "大眾運輸事業補貼辦法（110/10/29交通部交路字第11050132361號令修正第16條附件三，依第21條及中央法規標準法第13條自110/10/31生效；本批所問其他條文未因該令修正。）",
+    "explanationSources": [
+      {
+        "title": "大眾運輸事業補貼辦法第19條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020054&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4021",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4021,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "大眾運輸年度補貼預算",
+    "question": "一項年度公共運輸場站補貼計畫已完成內部需求盤點，承辦認為不必先編列年度經費，待實際出款才補帳。依第二十條，何者正確？",
+    "options": [
+      "所需經費應循預算程序編列",
+      "補貼需求由業者決定，政府可不編預算",
+      "只要場站有自行盈利，即可在預算以外直接出款",
+      "所有補貼必須由場站租金抵銷，不得編預算"
+    ],
+    "answer": 0,
+    "solution": "第二十條規定主管機關辦理年度補貼計畫所需經費，應循預算程序編列。需求估算和完成計畫尚不等於預算編列完成；業者請求、場站收入或日後對帳不能自行代換機關辦理經費所需的法定財務程序。",
+    "explanation": "第二十條規定主管機關辦理年度補貼計畫所需經費，應循預算程序編列。需求估算和完成計畫尚不等於預算編列完成；業者請求、場站收入或日後對帳不能自行代換機關辦理經費所需的法定財務程序。",
+    "optionExplanations": [
+      "正確：明列年度計畫經費的預算要求。",
+      "業者需求不是機關不編預算的依據。",
+      "營業收入不能改成任意預算外支出。",
+      "沒有一律以租金抵銷代替預算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "大眾運輸事業補貼辦法（110/10/29交通部交路字第11050132361號令修正第16條附件三，依第21條及中央法規標準法第13條自110/10/31生效；本批所問其他條文未因該令修正。）",
+    "explanationSources": [
+      {
+        "title": "大眾運輸事業補貼辦法第20條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0020054&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3419",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3419,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜雙端作用與坐標",
+    "question": "教室把同一雙端元件分別用彈簧、黏滯阻尼器及理想慣容器表示。慣容器兩端的反力大小依何種運動差決定？",
+    "options": [
+      "兩端加速度差",
+      "兩端速度差",
+      "兩端位移差",
+      "某一端的絕對位置"
+    ],
+    "answer": 0,
+    "solution": "理想雙端慣容器把端與端的相對加速度轉為等量反向的外部作用力。當第二端也運動時，要在同一軸上扣掉它的加速度，不能直接用任一單側絕對量；速度差和位移差分別屬其他常用線性元件模型。",
+    "explanation": "理想雙端慣容器把端與端的相對加速度轉為等量反向的外部作用力。當第二端也運動時，要在同一軸上扣掉它的加速度，不能直接用任一單側絕對量；速度差和位移差分別屬其他常用線性元件模型。",
+    "optionExplanations": [
+      "正確：理想慣容器使用相對加速度。",
+      "速度差對應線性黏滯阻尼器。",
+      "位移差對應線性彈簧。",
+      "絕對位置不是此雙端元件輸入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inerter-based Building Mass Damper: Optimization and experimental study，原始建築試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029623016929"
+      },
+      {
+        "title": "Malcolm C. Smith：雙端慣容元件原始研究",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3420",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3420,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜雙端作用與坐標",
+    "question": "紙上慣容器參數 b＝250 kg，兩端沿正軸加速度分別 +0.8、+0.2 m/s²。如果以 b 乘甲減乙再報其數字，結果為何？",
+    "options": [
+      "+150 N",
+      "+200 N",
+      "+250 N",
+      "−150 N"
+    ],
+    "answer": 0,
+    "solution": "題意已有指定次序，先在相同坐標內用甲加速度減乙得正零點六。將這個數乘兩百五十公斤，才能換成牛頓。這個符號屬題目定義的力值，至於畫在兩端的反向作用還要分開用適當的自由體標示。",
+    "explanation": "題意已有指定次序，先在相同坐標內用甲加速度減乙得正零點六。將這個數乘兩百五十公斤，才能換成牛頓。這個符號屬題目定義的力值，至於畫在兩端的反向作用還要分開用適當的自由體標示。",
+    "optionExplanations": [
+      "正確：兩百五十乘零點六。",
+      "只用了甲端的加速度。",
+      "沒有把同向加速度做差。",
+      "將兩端指定次序反過來。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inerter-based Building Mass Damper: Optimization and experimental study，原始建築試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029623016929"
+      },
+      {
+        "title": "Malcolm C. Smith：雙端慣容元件原始研究",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3421",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3421,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜雙端作用與坐標",
+    "question": "兩端同步沿一方向以 +0.7 m/s² 加速，且理想慣容器無其他元件。題設以 b 乘相對加速度，慣容力增量為何？",
+    "options": [
+      "b 乘零點七，因只要有絕對加速度便有力",
+      "零，因兩端同樣增加",
+      "兩端均受同向的反力",
+      "b 乘一點四，因兩端相加"
+    ],
+    "answer": 1,
+    "solution": "雙端元件只對兩端運動差做反應。若兩個加速度各自非零但相同，帶號差就完全抵銷，理想慣容分量此時為零。這和只追蹤單一質量對固定空間之加速度的做法不同，不能把地面慣性慣例直接套到兩端。",
+    "explanation": "雙端元件只對兩端運動差做反應。若兩個加速度各自非零但相同，帶號差就完全抵銷，理想慣容分量此時為零。這和只追蹤單一質量對固定空間之加速度的做法不同，不能把地面慣性慣例直接套到兩端。",
+    "optionExplanations": [
+      "忽略了第二端。",
+      "正確：以共同軸比較，運動差為零。",
+      "理想元件端力在各自自由體中反向。",
+      "同向共同分量應相減。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inerter-based Building Mass Damper: Optimization and experimental study，原始建築試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029623016929"
+      },
+      {
+        "title": "Malcolm C. Smith：雙端慣容元件原始研究",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3422",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3422,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜雙端作用與坐標",
+    "question": "某紙上慣容器的乙端固定於不動參考，甲端有一個加速度。相對加速度簡式為何？",
+    "options": [
+      "甲端讀值和甲端速度相加",
+      "甲端讀值除二",
+      "甲端讀值減零",
+      "固定一端後所有慣容力永遠為零"
+    ],
+    "answer": 2,
+    "solution": "理想慣容力本來由兩端加速度之差決定，乙固定只是把第二項設成零，並不把運動端也鎖住。在這一個特定邊界下，相對量才剛好和甲端對同基準的加速度一樣；兩端都動時便不能省略乙端項。",
+    "explanation": "理想慣容力本來由兩端加速度之差決定，乙固定只是把第二項設成零，並不把運動端也鎖住。在這一個特定邊界下，相對量才剛好和甲端對同基準的加速度一樣；兩端都動時便不能省略乙端項。",
+    "optionExplanations": [
+      "速度和加速度量綱不同。",
+      "不存在分配一半的條件。",
+      "正確：固定端對此基準不加速。",
+      "甲端仍可和乙端具有加速度差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inerter-based Building Mass Damper: Optimization and experimental study，原始建築試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029623016929"
+      },
+      {
+        "title": "Malcolm C. Smith：雙端慣容元件原始研究",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3423",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3423,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜雙端作用與坐標",
+    "question": "假想慣容器係數 150 kg。若甲沿正軸加速度 +0.5 m/s²，乙為 −0.3 m/s²，慣容力的絕對量值是多少？",
+    "options": [
+      "45 N",
+      "75 N",
+      "30 N",
+      "120 N"
+    ],
+    "answer": 3,
+    "solution": "兩端一個沿正向而一個沿負向，求相對加速度時，要扣去一個負值。以零點八公尺每秒平方乘一百五十公斤後，得到一百二十牛頓。此題取力的量值，因此不能以其中某一端的速度或只對其中一筆做乘法代替。",
+    "explanation": "兩端一個沿正向而一個沿負向，求相對加速度時，要扣去一個負值。以零點八公尺每秒平方乘一百五十公斤後，得到一百二十牛頓。此題取力的量值，因此不能以其中某一端的速度或只對其中一筆做乘法代替。",
+    "optionExplanations": [
+      "只乘了乙端的大小。",
+      "漏掉乙端加速度。",
+      "誤將兩個已帶符號的輸入加總。",
+      "正確：一百五十乘零點八。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inerter-based Building Mass Damper: Optimization and experimental study，原始建築試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029623016929"
+      },
+      {
+        "title": "Malcolm C. Smith：雙端慣容元件原始研究",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3424",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3424,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜雙端作用與坐標",
+    "question": "一篇縮尺樓面研究只列了慣容系統的相對位移，想驗證理想元件力等於 b 乘相對加速度。除 b 和力的量測外，還要查什麼？",
+    "options": [
+      "紀錄裝置的鋼材重量便足以替代運動差",
+      "觀察照片上的彈簧顏色",
+      "只將相對位移改單位成加速度",
+      "同時刻兩端同軸的加速度差"
+    ],
+    "answer": 3,
+    "solution": "相對位移是一個位置上的長度差，並不直接告知加速度。要檢驗元件關係，應取得同時兩端的對應加速度或依受控時間歷程求二階導數，且要使用相同軸及正向。不能直接把單一時點的位移資料在表格上改名。",
+    "explanation": "相對位移是一個位置上的長度差，並不直接告知加速度。要檢驗元件關係，應取得同時兩端的對應加速度或依受控時間歷程求二階導數，且要使用相同軸及正向。不能直接把單一時點的位移資料在表格上改名。",
+    "optionExplanations": [
+      "質量不能代替兩端運動。",
+      "色彩不是運動量測。",
+      "位移轉成加速度要時程資訊。",
+      "正確：驗證需配對理論式的物理輸入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inerter-based Building Mass Damper: Optimization and experimental study，原始建築試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029623016929"
+      },
+      {
+        "title": "Malcolm C. Smith：雙端慣容元件原始研究",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3425",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3425,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜雙端作用與坐標",
+    "question": "一個線性慣容器完整自由體沒有自己另受其他外力；題設量得甲端施給它 +80 N。依理想等量反向模型，問乙端施給慣容器的作用。",
+    "options": [
+      "+80 N",
+      "−40 N",
+      "−80 N",
+      "0 N"
+    ],
+    "answer": 2,
+    "solution": "要分清畫的是端點對理想元件，還是元件對端點。此題兩個作用都施在被抽出的同一元件上，理想雙端力大小相等、方向相反。因此取甲端所給的正八十的反號，而非把同一平移方向配到兩端或將力均分。",
+    "explanation": "要分清畫的是端點對理想元件，還是元件對端點。此題兩個作用都施在被抽出的同一元件上，理想雙端力大小相等、方向相反。因此取甲端所給的正八十的反號，而非把同一平移方向配到兩端或將力均分。",
+    "optionExplanations": [
+      "不符合等量反向設定。",
+      "構造兩端不表示每個讀值減半。",
+      "正確：乙端對元件的力和甲端反向。",
+      "會使一端缺少對應作用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inerter-based Building Mass Damper: Optimization and experimental study，原始建築試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029623016929"
+      },
+      {
+        "title": "Malcolm C. Smith：雙端慣容元件原始研究",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3426",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3426,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜雙端作用與坐標",
+    "question": "理想慣容器的係數 b 在方程 F＝bΔa 中可用公斤表示。這是否證明裝置實物秤重一定同為 b 公斤？",
+    "options": [
+      "證明，振動模態和實秤總重是同一個概念",
+      "不證明，b 是端力與相對加速度的比例",
+      "不證明，因 b 在力學上沒有有效單位",
+      "證明，凡公斤都等於實秤重量"
+    ],
+    "answer": 1,
+    "solution": "由力除加速度會得到與質量同樣的量綱，因而慣容係數可用公斤表示。但它描述的是雙端反應的比例，並不等同一塊物件放在秤上的質量。研究摘要應分開列等效參數與系統實物質量，不可因單位相同就把兩者互代。",
+    "explanation": "由力除加速度會得到與質量同樣的量綱，因而慣容係數可用公斤表示。但它描述的是雙端反應的比例，並不等同一塊物件放在秤上的質量。研究摘要應分開列等效參數與系統實物質量，不可因單位相同就把兩者互代。",
+    "optionExplanations": [
+      "模態或元件參數須有各自定義。",
+      "正確：同量綱不代表同測量對象。",
+      "係數具明確的質量量綱。",
+      "公斤可用於有效係數的量綱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inerter-based Building Mass Damper: Optimization and experimental study，原始建築試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029623016929"
+      },
+      {
+        "title": "Malcolm C. Smith：雙端慣容元件原始研究",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3427",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3427,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜機械網路及暫存能量",
+    "question": "某個虛構慣容器兩端連到同一對節點的另一個相同類型元件，兩者並聯。兩係數為 40、60 kg，相對加速度 0.5 m/s²。這組合力的量值是多少？",
+    "options": [
+      "20 N",
+      "50 N",
+      "30 N",
+      "12 N"
+    ],
+    "answer": 1,
+    "solution": "並聯元件各自有相同的端到端運動差，故分別按各自係數乘相對加速度。兩個方向依同一端口約定相同，因此合力為兩個係數之和乘零點五。不能將並聯路徑只取較小或較大元件，也不應使用串聯方式分配。",
+    "explanation": "並聯元件各自有相同的端到端運動差，故分別按各自係數乘相對加速度。兩個方向依同一端口約定相同，因此合力為兩個係數之和乘零點五。不能將並聯路徑只取較小或較大元件，也不應使用串聯方式分配。",
+    "optionExplanations": [
+      "只計第一件。",
+      "正確：一百公斤等效係數乘零點五。",
+      "只計第二件。",
+      "並聯係數應相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Malcolm C. Smith：Synthesis of Mechanical Networks: The Inerter，原始雙端慣容模型",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3428",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3428,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜機械網路及暫存能量",
+    "question": "兩個理想慣容元件串聯，中間接點無質量也無其他外作用。係數為 120 和 240 kg，兩端合等效值是多少？",
+    "options": [
+      "120 kg",
+      "80 kg",
+      "180 kg",
+      "360 kg"
+    ],
+    "answer": 1,
+    "solution": "中間點無質量而且沒有額外作用，表示串聯兩元件須傳相同力。各端相對加速度差由相同力除各自的係數得到，兩個差量沿路徑相加。總相對加速度和力的比例是兩個倒數的合，重新取倒數就是所求等效慣容。",
+    "explanation": "中間點無質量而且沒有額外作用，表示串聯兩元件須傳相同力。各端相對加速度差由相同力除各自的係數得到，兩個差量沿路徑相加。總相對加速度和力的比例是兩個倒數的合，重新取倒數就是所求等效慣容。",
+    "optionExplanations": [
+      "只算較小者，略去另一段運動。",
+      "正確：兩個係數倒數相加再取倒數。",
+      "把係數當算術平均。",
+      "是同端運動的並聯係數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Malcolm C. Smith：Synthesis of Mechanical Networks: The Inerter，原始雙端慣容模型",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3429",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3429,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜機械網路及暫存能量",
+    "question": "虛構試驗把雙端慣容器與線性彈簧都接在同一對節點。若一時刻相對位移非零、相對加速度恰零，哪項分力在理想模型中為零？",
+    "options": [
+      "兩者皆零因兩端沒有加速度差",
+      "彈簧分力因沒有相對加速度",
+      "慣容分力仍由位移決定",
+      "只有慣容分量因當下沒有相對加速度"
+    ],
+    "answer": 3,
+    "solution": "這兩種元件即使並列於相同端點，也具有不同的力學輸入。彈簧根據相對位移，慣容器根據相對加速度。因此在題定時點，慣容項為零，但非零位移仍可使彈簧項不為零。不能以兩端共享一組坐標就混用兩個元件的本構。",
+    "explanation": "這兩種元件即使並列於相同端點，也具有不同的力學輸入。彈簧根據相對位移，慣容器根據相對加速度。因此在題定時點，慣容項為零，但非零位移仍可使彈簧項不為零。不能以兩端共享一組坐標就混用兩個元件的本構。",
+    "optionExplanations": [
+      "沒有加速度差不代表沒有位移差。",
+      "彈簧仍可依位移有力。",
+      "慣容關係沒有位移項。",
+      "正確：零的是以加速度差決定的力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Malcolm C. Smith：Synthesis of Mechanical Networks: The Inerter，原始雙端慣容模型",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3430",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3430,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜機械網路及暫存能量",
+    "question": "紙上連到同一對樓層節點的理想彈簧 k＝1200 N/m 與慣容器 b＝50 kg，兩者並聯。定義報表合力為 kΔx＋bΔa。若 Δx＝+0.01 m、Δa＝−0.4 m/s²，報表數值為何？",
+    "options": [
+      "+12 N",
+      "+32 N",
+      "−8 N",
+      "+8 N"
+    ],
+    "answer": 2,
+    "solution": "依同一符號約定，彈簧項為正十二牛頓，慣容項為負二十。兩種物理反應可用共同力單位相加，得到負八而非用絕對值累計。這只是兩個理想項在某一時刻的合量，不能從此宣稱整個振動歷程一直反向。",
+    "explanation": "依同一符號約定，彈簧項為正十二牛頓，慣容項為負二十。兩種物理反應可用共同力單位相加，得到負八而非用絕對值累計。這只是兩個理想項在某一時刻的合量，不能從此宣稱整個振動歷程一直反向。",
+    "optionExplanations": [
+      "只保留彈簧項。",
+      "把反向兩項改成同向。",
+      "正確：正十二加負二十。",
+      "反寫總力方向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Malcolm C. Smith：Synthesis of Mechanical Networks: The Inerter，原始雙端慣容模型",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3431",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3431,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜機械網路及暫存能量",
+    "question": "紙上慣容器的理想能量採 E＝b(Δv)²／2。若 b＝100 kg，兩端速度差量值 0.4 m/s，暫存能量是多少？",
+    "options": [
+      "0 J",
+      "20 J",
+      "16 J",
+      "8 J"
+    ],
+    "answer": 3,
+    "solution": "先平方相對速度，得到零點一六平方公尺每平方秒。乘一百公斤再折半，結果為八焦耳。這是理想慣容元件依定義暫存的能量，不等於阻尼元件每個循環所耗散的熱量；也不是用相對加速度直接代入能量式。",
+    "explanation": "先平方相對速度，得到零點一六平方公尺每平方秒。乘一百公斤再折半，結果為八焦耳。這是理想慣容元件依定義暫存的能量，不等於阻尼元件每個循環所耗散的熱量；也不是用相對加速度直接代入能量式。",
+    "optionExplanations": [
+      "速度差不為零。",
+      "誤用速度一次方計算。",
+      "少了二分之一。",
+      "正確：一百乘零點一六再折半。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Malcolm C. Smith：Synthesis of Mechanical Networks: The Inerter，原始雙端慣容模型",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3432",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3432,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜機械網路及暫存能量",
+    "question": "一個同係數的理想慣容器兩個狀態相對速度大小是 0.2 和 0.6 m/s。若只問暫存能量後者對前者的比，為何？",
+    "options": [
+      "9：1",
+      "3：1",
+      "1：3",
+      "1：9"
+    ],
+    "answer": 0,
+    "solution": "慣容係數固定，題目比較兩狀態的暫存能量，不是端力。能量與相對速度的平方成正比，速度比為三，能量比便為九。有號速度若翻轉，平方也不會反號，但這一點不代表元件的作用力方向和能量使用同一定義。",
+    "explanation": "慣容係數固定，題目比較兩狀態的暫存能量，不是端力。能量與相對速度的平方成正比，速度比為三，能量比便為九。有號速度若翻轉，平方也不會反號，但這一點不代表元件的作用力方向和能量使用同一定義。",
+    "optionExplanations": [
+      "正確：速度比平方，得到九。",
+      "只用了速度的一次比例。",
+      "顛倒且未平方。",
+      "顛倒前後的能量比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Malcolm C. Smith：Synthesis of Mechanical Networks: The Inerter，原始雙端慣容模型",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3433",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3433,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜機械網路及暫存能量",
+    "question": "假想理想慣容器在一個週期後回到初始的相對速度。若忽略摩擦、阻尼及其他作用，這一週期元件所暫存能量的淨變化如何？",
+    "options": [
+      "為零，因端點狀態的暫存能量回復",
+      "僅由總經過時間決定",
+      "必為負，因任何振動都耗散於慣容器",
+      "必為正，因中間曾出現力"
+    ],
+    "answer": 0,
+    "solution": "理想暫存能量由相對速度平方定義，循環回到同一相對速度，就使起末暫存能量相同。中間仍可吸收與返還能量，不能只憑瞬時力存在就宣稱淨耗能。若真實裝置包含摩擦或其他阻尼，那是題目另外排除的成分。",
+    "explanation": "理想暫存能量由相對速度平方定義，循環回到同一相對速度，就使起末暫存能量相同。中間仍可吸收與返還能量，不能只憑瞬時力存在就宣稱淨耗能。若真實裝置包含摩擦或其他阻尼，那是題目另外排除的成分。",
+    "optionExplanations": [
+      "正確：起末的能量狀態相同。",
+      "需比較起末運動，而不只是時長。",
+      "題設不納入能量損耗。",
+      "途中做功可正可負。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Malcolm C. Smith：Synthesis of Mechanical Networks: The Inerter，原始雙端慣容模型",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3434",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3434,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜機械網路及暫存能量",
+    "question": "一個縮尺建築試驗樣本既有慣容器也有黏滯元件。報告只有整體迴圈面積，是否可直接寫成「慣容器本身的理想耗能」？",
+    "options": [
+      "不宜，整體迴圈無法表示任何能量資訊",
+      "不宜，需分開元件與對應力位移路徑",
+      "可以，每次耗能都一定來自慣容器",
+      "可以，因所有減振元件模型均相同"
+    ],
+    "answer": 1,
+    "solution": "整體力位移迴圈可以包含多種元件貢獻，以及試驗邊界和其他非理想作用。理想慣容元件本身以可回復的方式暫存能量，不宜把一個合體的循環量寫成單一元件的損耗。須另有分力觀測或可靠模型，才能討論各項的能量來源。",
+    "explanation": "整體力位移迴圈可以包含多種元件貢獻，以及試驗邊界和其他非理想作用。理想慣容元件本身以可回復的方式暫存能量，不宜把一個合體的循環量寫成單一元件的損耗。須另有分力觀測或可靠模型，才能討論各項的能量來源。",
+    "optionExplanations": [
+      "整體迴圈面積可有能量意義。",
+      "正確：整體能量須另外分辨各作用。",
+      "未確定損耗來源。",
+      "彈簧、阻尼與慣容機制不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inerter-based Building Mass Damper: Optimization and experimental study，原始建築試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029623016929"
+      },
+      {
+        "title": "Malcolm C. Smith：雙端慣容元件原始研究",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3435",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3435,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜簡諧輸入與試驗核對",
+    "question": "紙上元件相對位移 x＝A sin ωt，而相對加速度為 −ω²x。若 b 固定，且相對位移振幅不變，角頻率放大兩倍時慣容力的振幅放大幾倍？",
+    "options": [
+      "一半",
+      "兩倍",
+      "四倍",
+      "保持不變"
+    ],
+    "answer": 2,
+    "solution": "依題意保留相同的位移振幅，慣容力振幅就是係數、角頻率平方及位移振幅的乘積。將角頻率變成原本兩倍，平方項成四倍；負號是相位關係，不改變振幅的量值。這項結果只對指定的單頻運動成立。",
+    "explanation": "依題意保留相同的位移振幅，慣容力振幅就是係數、角頻率平方及位移振幅的乘積。將角頻率變成原本兩倍，平方項成四倍；負號是相位關係，不改變振幅的量值。這項結果只對指定的單頻運動成立。",
+    "optionExplanations": [
+      "顛倒變大或變小的方向。",
+      "忽略平方。",
+      "正確：保留振幅不變，角頻率倍率平方。",
+      "頻率已明定不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Malcolm C. Smith：Synthesis of Mechanical Networks: The Inerter，原始雙端慣容模型",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3436",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3436,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜簡諧輸入與試驗核對",
+    "question": "某理想元件報表用 F＝bΔa。若相對位移是純正弦波，則在正向位移最大時，依該正軸定義的 F 方向如何？",
+    "options": [
+      "恰為零，因速度恰為零",
+      "沿正軸，與位移正向同號",
+      "僅能從元件實際秤重來判斷",
+      "沿負軸，和該瞬間正位移反向"
+    ],
+    "answer": 3,
+    "solution": "正弦運動的加速度等於負角頻率平方乘位移，所以正向位移最大的一刻會有負向的相對加速度。速度可能在當下為零，卻不是慣容力的輸入。符號須以報表所定義的 b 乘相對加速度判讀；若改問元件對另一端的力才翻號。",
+    "explanation": "正弦運動的加速度等於負角頻率平方乘位移，所以正向位移最大的一刻會有負向的相對加速度。速度可能在當下為零，卻不是慣容力的輸入。符號須以報表所定義的 b 乘相對加速度判讀；若改問元件對另一端的力才翻號。",
+    "optionExplanations": [
+      "零速度並不等同零加速度。",
+      "誤照彈簧式或反寫報表符號。",
+      "題設理想關係已足夠。",
+      "正確：簡諧加速度與瞬時位移反相。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Malcolm C. Smith：Synthesis of Mechanical Networks: The Inerter，原始雙端慣容模型",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3437",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3437,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜簡諧輸入與試驗核對",
+    "question": "教學元件在兩個同步操作點量到相對加速度與相同方向的端力。第一點 0.25 m/s² 對 50 N；第二點 0.50 m/s² 對 100 N。依兩筆資料求各點名義 b，結果如何？",
+    "options": [
+      "兩點均為 0.005 kg",
+      "後一點為前一點兩倍",
+      "前一點為後一點兩倍",
+      "兩點均為 200 kg"
+    ],
+    "answer": 3,
+    "solution": "力除相對加速度給出各觀測點的名義係數。兩筆分別為五十除零點二五，和一百除零點五，數值恰相同。可以說在這兩個量測點的比例一致，但尚不能僅由此驗證完整的力位移歷程、非線性區間或其他方向。",
+    "explanation": "力除相對加速度給出各觀測點的名義係數。兩筆分別為五十除零點二五，和一百除零點五，數值恰相同。可以說在這兩個量測點的比例一致，但尚不能僅由此驗證完整的力位移歷程、非線性區間或其他方向。",
+    "optionExplanations": [
+      "將力與加速度的次序倒置。",
+      "只看力變兩倍，忽略加速度也變兩倍。",
+      "兩筆按同一定義取比後相等。",
+      "正確：分別求力除相對加速度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inerter-based Building Mass Damper: Optimization and experimental study，原始建築試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029623016929"
+      },
+      {
+        "title": "Malcolm C. Smith：雙端慣容元件原始研究",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3438",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3438,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜簡諧輸入與試驗核對",
+    "question": "在一段定速度的紙上相對運動，兩端速度差穩定為非零常數，未加速。對純慣容模型，哪一判讀成立？",
+    "options": [
+      "暫存能量一定為零，因運動不再變快",
+      "慣容力可為零，但暫存的理想能量可非零",
+      "慣容力非零且等於速度乘係數",
+      "只要相對速度非零就一定有耗能"
+    ],
+    "answer": 1,
+    "solution": "理想端力由相對加速度決定，速度差穩定的區段其導數為零，所以元件可無瞬時力。但儲能定義仍使用相對速度平方，只要係數及速度差非零，能量仍高於零。這說明能量狀態、力量與耗散不應以相同符號判讀。",
+    "explanation": "理想端力由相對加速度決定，速度差穩定的區段其導數為零，所以元件可無瞬時力。但儲能定義仍使用相對速度平方，只要係數及速度差非零，能量仍高於零。這說明能量狀態、力量與耗散不應以相同符號判讀。",
+    "optionExplanations": [
+      "非零速度差仍對應一定儲能。",
+      "正確：兩個物理量各由不同運動導數定義。",
+      "錯套速度差與作用成比的阻尼式。",
+      "理想慣容能量可回復，不等同損耗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Malcolm C. Smith：Synthesis of Mechanical Networks: The Inerter，原始雙端慣容模型",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3439",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3439,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜簡諧輸入與試驗核對",
+    "question": "假想試驗開始時慣容器儲存 5 J，終點的相對速度使它暫存 12 J。忽略非理想效應，只問這段過程元件的暫存能量增量為何？",
+    "options": [
+      "+17 J",
+      "−7 J",
+      "+7 J",
+      "+12 J"
+    ],
+    "answer": 2,
+    "solution": "計算變化量應在相同的能量定義下用終態扣初態。十二焦耳是終點本身的量，還要扣除原有五焦耳才是新增加的部分。這個數字未說明途中每筆力或哪個時刻提供工作，只保留題指定的儲能增量。",
+    "explanation": "計算變化量應在相同的能量定義下用終態扣初態。十二焦耳是終點本身的量，還要扣除原有五焦耳才是新增加的部分。這個數字未說明途中每筆力或哪個時刻提供工作，只保留題指定的儲能增量。",
+    "optionExplanations": [
+      "將初態與末態相加。",
+      "把時間順序反過來。",
+      "正確：十二減五。",
+      "只抄終態而沒有求增量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Malcolm C. Smith：Synthesis of Mechanical Networks: The Inerter，原始雙端慣容模型",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3440",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3440,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜簡諧輸入與試驗核對",
+    "question": "一張建築慣容試驗報告用上、下兩側的不同相機時間記加速度。若一筆差取上端峰值減下端另一時刻的峰值，可否稱為真實的瞬間相對加速度？",
+    "options": [
+      "可以，各端取最大值就代表同步",
+      "可以，兩筆都是加速度",
+      "不能，應配對同時刻並用共同坐標",
+      "不能，任何兩端加速度均不可相減"
+    ],
+    "answer": 2,
+    "solution": "相對加速度定義為同一物理時刻兩端運動的帶符號差。各端最大值可能在不同時刻，拼在一起不一定對應任何一次真實狀態。若只有各極值，可用在有限的包絡推論，但與瞬間量的定義不同，應保留測點及時間對齊方式。",
+    "explanation": "相對加速度定義為同一物理時刻兩端運動的帶符號差。各端最大值可能在不同時刻，拼在一起不一定對應任何一次真實狀態。若只有各極值，可用在有限的包絡推論，但與瞬間量的定義不同，應保留測點及時間對齊方式。",
+    "optionExplanations": [
+      "極值不會自動同步。",
+      "量綱一樣不表示同一物理時刻。",
+      "正確：先保證基準與時刻一致。",
+      "同步且同軸時可做差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inerter-based Building Mass Damper: Optimization and experimental study，原始建築試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029623016929"
+      },
+      {
+        "title": "Malcolm C. Smith：雙端慣容元件原始研究",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3441",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3441,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜簡諧輸入與試驗核對",
+    "question": "紙上折算模型已知理想慣容器 b＝100 kg。甲、乙加速度訊號都是同一頻率，且幅值都為 0.3 m/s²，但在每一時刻恰好等量反向。按理想元件式，合成後的慣容力振幅為何？",
+    "options": [
+      "60 N",
+      "0 N",
+      "30 N",
+      "90 N"
+    ],
+    "answer": 0,
+    "solution": "這裡比較的是兩端振動的相對加速度，而不是只看它們的幅值欄。同頻反相時，一端取正峰值的同一刻另一端達到等大負峰值，因此相減所得差量振幅是兩者幅值相加。再用一百公斤的係數乘零點六，即得六十牛頓。",
+    "explanation": "這裡比較的是兩端振動的相對加速度，而不是只看它們的幅值欄。同頻反相時，一端取正峰值的同一刻另一端達到等大負峰值，因此相減所得差量振幅是兩者幅值相加。再用一百公斤的係數乘零點六，即得六十牛頓。",
+    "optionExplanations": [
+      "正確：反相的兩端差量振幅是零點六。",
+      "同相同幅才使相對振幅抵銷。",
+      "只計其中一端。",
+      "重複計入第三份幅值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Malcolm C. Smith：Synthesis of Mechanical Networks: The Inerter，原始雙端慣容模型",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3442",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3442,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙端慣容器｜簡諧輸入與試驗核對",
+    "question": "建築慣容原型的實測結果有一個系統振動幅值。摘要想用它反推出每一支慣容器的實物質量，何處不當？",
+    "options": [
+      "整體幅值不足以唯一決定各元件質量及參數",
+      "只要知道報告頁碼即可反算",
+      "一支元件係數的單位可替代整體模型",
+      "任何振動幅值都已等於實物質量"
+    ],
+    "answer": 0,
+    "solution": "樓層整體幅值同時受勁度、參與質量、輸入歷程與連接條件影響。單一數字不能拆出每支元件的實秤質量，尤其慣容係數和實物質量有不同物理定義。報告應把原型質量、等效元件參數和結構反應分開列。",
+    "explanation": "樓層整體幅值同時受勁度、參與質量、輸入歷程與連接條件影響。單一數字不能拆出每支元件的實秤質量，尤其慣容係數和實物質量有不同物理定義。報告應把原型質量、等效元件參數和結構反應分開列。",
+    "optionExplanations": [
+      "正確：整體一個輸出不能唯一反推多個未知。",
+      "頁碼不是力學控變。",
+      "同單位不表示可逆推出整體。",
+      "幅值與質量量綱不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inerter-based Building Mass Damper: Optimization and experimental study，原始建築試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029623016929"
+      },
+      {
+        "title": "Malcolm C. Smith：雙端慣容元件原始研究",
+        "url": "https://www-control.eng.cam.ac.uk/foswiki/pub/Main/MalcolmSmith/cued_control_859.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
