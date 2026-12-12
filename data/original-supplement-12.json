@@ -3698,5 +3698,3705 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3376",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3376,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定觸讀導覽圖現地安裝",
+    "question": "館內水平安裝的觸讀導覽板在兩個相反朝向的前廳各有一面。廠稿都把實際北方一律置於圖面上緣，未查現場站位。如何查驗？",
+    "options": [
+      "以讀者面向與實際空間比對每面地圖的朝向，必要時旋轉圖稿",
+      "同一張印製方向便能同時配兩面",
+      "令兩座建物平面都改以東為北",
+      "只核對兩版圖下方字體相同"
+    ],
+    "answer": 0,
+    "solution": "定向牌需要使用者能把圖面前方連到所站之處的實際方向。兩面牌的讀者若面向相反，即便資料來自同一張平面，圖稿朝向也可能不同。驗收先確定閱讀站位，再以實體通道或地標逐面對照製版資料。",
+    "explanation": "定向牌需要使用者能把圖面前方連到所站之處的實際方向。兩面牌的讀者若面向相反，即便資料來自同一張平面，圖稿朝向也可能不同。驗收先確定閱讀站位，再以實體通道或地標逐面對照製版資料。",
+    "optionExplanations": [
+      "正確：按實際閱讀姿勢對照空間而非僅查北箭",
+      "同張版式會讓一側前後關係不合",
+      "方位不能由製板工人任意重新命名",
+      "字體無法證明空間朝向正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NYC DDC 通用設計手冊：定向設施",
+        "url": "https://www.nyc.gov/assets/ddc/downloads/publications/guides-manuals/universal-design-ny.pdf#page=72"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3377",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3377,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定觸讀導覽圖現地安裝",
+    "question": "同樓層兩塊觸讀導覽板的實際定位點不同。供應商規劃全用相同位置的同一顆「你在這裡」符號，只換板號。何者正確？",
+    "options": [
+      "只要符號色彩一致，位置不必改",
+      "各板標出自己的實際站點，但維持讀者可辨認的統一視觸符號",
+      "每張都改不同造型和材質即可",
+      "去掉站點以免兩張不一致"
+    ],
+    "answer": 1,
+    "solution": "永久觸圖宜有醒目且可視可觸的所在標誌，同一建物可保留識別語彙，但座標須對應每塊板的真實位置。統一圖例不是重複位置，應逐板用場地和圖稿核過標記，再和同層其他方向資訊交叉確認。",
+    "explanation": "永久觸圖宜有醒目且可視可觸的所在標誌，同一建物可保留識別語彙，但座標須對應每塊板的真實位置。統一圖例不是重複位置，應逐板用場地和圖稿核過標記，再和同層其他方向資訊交叉確認。",
+    "optionExplanations": [
+      "符號一致不能證明站點對應",
+      "正確：清楚區分同符號語彙及不同實際座標",
+      "無需為位置不同創造不同意義符號",
+      "刪掉會失去讀者定位起點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BANA 觸圖指南第 8 單元：定向與行動圖",
+        "url": "https://brailleauthority.org/tg/web-manual/tgmanual.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3378",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3378,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定觸讀導覽圖現地安裝",
+    "question": "觸讀導覽圖完工時把一區叫「展示廳甲」，通往該區的已核准方向牌卻寫「常設展區」。該區確定只有一個名稱。不改設計動線，應做何項交付核對？",
+    "options": [
+      "保留兩名，讓讀者自行猜同一地點",
+      "只統一板面的字級",
+      "核對目的地名稱表，讓導覽圖、方向牌及目的地本身的名稱互相對應",
+      "全部改用未定義的圖示替代名稱"
+    ],
+    "answer": 2,
+    "solution": "通用設計手冊強調導覽圖的文字應對應方向牌和目的地名稱。若同一空間用不同稱呼，讀者可能以為是兩處，與地圖本身的色、形無關。施工交接要用同一名稱表回查每套標板，記錄更正的版次。",
+    "explanation": "通用設計手冊強調導覽圖的文字應對應方向牌和目的地名稱。若同一空間用不同稱呼，讀者可能以為是兩處，與地圖本身的色、形無關。施工交接要用同一名稱表回查每套標板，記錄更正的版次。",
+    "optionExplanations": [
+      "增加無法由圖面解決的歧義",
+      "字體一致不會統一目的地稱呼",
+      "正確：讓讀者可以從地圖追到實體標識",
+      "無定義圖示未建立可辨識的對照"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NYC DDC 通用設計手冊：定向設施",
+        "url": "https://www.nyc.gov/assets/ddc/downloads/publications/guides-manuals/universal-design-ny.pdf#page=72"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3379",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3379,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定觸讀導覽圖現地安裝",
+    "question": "公共館舍觸讀導覽板設在一處不易發現的凹位。廠商說只要板內浮雕做完，無須核人在何處會需要它。較妥當的驗收為何？",
+    "options": [
+      "用更亮的外框代替所有現場檢查",
+      "只核地圖位置無需看閱讀站位",
+      "將板移到人最少的角落，減少接觸即可",
+      "從公共動線的決策節點驗位置、可接近性及實際對應空間"
+    ],
+    "answer": 3,
+    "solution": "定向導覽圖是協助人辨認自身位置及理解建物，不只是一張被動展示的牌。指南建議在公共動線關鍵點提供，應從使用者抵達路徑查是否容易在需要判斷時找到、接近並建立方向，別只核板面材質。",
+    "explanation": "定向導覽圖是協助人辨認自身位置及理解建物，不只是一張被動展示的牌。指南建議在公共動線關鍵點提供，應從使用者抵達路徑查是否容易在需要判斷時找到、接近並建立方向，別只核板面材質。",
+    "optionExplanations": [
+      "外框亮度不能替代位置及接近檢查",
+      "只量牌位不夠確保可用",
+      "低使用不等於符合定向用途",
+      "正確：從實際發生方向判斷的場景檢查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NYC DDC 通用設計手冊：定向設施",
+        "url": "https://www.nyc.gov/assets/ddc/downloads/publications/guides-manuals/universal-design-ny.pdf#page=72"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3380",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3380,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定觸讀導覽圖現地安裝",
+    "question": "新設一張僅服務一般訪客觸讀的館層總圖。印版有大量設備間代號、機具編碼及隱蔽柱號把參觀資訊淹沒。最適合做何種改稿？",
+    "options": [
+      "按訪客定向需求保留公開目的地、地標與路線，移除無關注記",
+      "保留全量施工資料才叫忠實",
+      "把每一項縮小使同版容納",
+      "只新增一個強烈底色覆過全部標註"
+    ],
+    "answer": 0,
+    "solution": "訪客導覽圖不是工程底圖縮印，原廠或發包資料還要依使用目的過濾。公共目的地、地標與重要路徑須清楚，無關的設施代號會增加觸覺及視覺雜訊；改稿後仍應回核保留下來的位置與名稱。",
+    "explanation": "訪客導覽圖不是工程底圖縮印，原廠或發包資料還要依使用目的過濾。公共目的地、地標與重要路徑須清楚，無關的設施代號會增加觸覺及視覺雜訊；改稿後仍應回核保留下來的位置與名稱。",
+    "optionExplanations": [
+      "正確：同時維持用途及必要的公共資訊",
+      "不必要施工資料降低辨讀與引導效率",
+      "縮字不會移除同版的觸覺資訊障礙",
+      "底色不會替資料建立優先層次"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 VA 導覽圖安裝與內容手冊第 4.2.1 節",
+        "url": "https://cfm.va.gov/cfm/til/dManual/dmSignage-2025-02-19.pdf#page=827"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3381",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3381,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定觸讀導覽圖現地安裝",
+    "question": "永久的觸讀平面裝到門廳後，業主預期本層分期調整公共區名稱。樣板提案是一體黏死的資訊面。什麼細部方向較符合導覽圖維護？",
+    "options": [
+      "資料變動時整座讀圖台拋棄",
+      "採核准可更新的面板或嵌片介面，並維持觸讀表面和新圖換裝定位",
+      "在原觸覺線上重疊任意小紙條",
+      "只承諾日後同型號牌座可買到"
+    ],
+    "answer": 1,
+    "solution": "導覽圖的配置和場所用途會隨實際營運變更，手冊建議保有以新嵌片或面板更新的可能。對觸讀版還應維持接縫及可摸表面，避免換圖導致定位點偏、原浮雕被遮或新增易混淆凸線。",
+    "explanation": "導覽圖的配置和場所用途會隨實際營運變更，手冊建議保有以新嵌片或面板更新的可能。對觸讀版還應維持接縫及可摸表面，避免換圖導致定位點偏、原浮雕被遮或新增易混淆凸線。",
+    "optionExplanations": [
+      "固定座及板面不一定必須同時淘汰",
+      "正確：可以換資訊面並保持原有使用界面",
+      "覆紙會阻礙原有辨讀",
+      "買到牌座不能證明資訊層可更新"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 VA 導覽圖安裝與內容手冊第 4.2.1 節",
+        "url": "https://cfm.va.gov/cfm/til/dManual/dmSignage-2025-02-19.pdf#page=827"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3382",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3382,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定觸讀導覽圖現地安裝",
+    "question": "安裝方有一款需用手觸讀的立體浮雕平面板。有人照視覺紙圖樣板，主張長期置於透明玻璃後面以便清潔。哪項判斷正確？",
+    "options": [
+      "可直接照搬，因透明板不遮顏色",
+      "玻璃背後放點字便等同可讀",
+      "視覺紙圖可有適合的保護層，但觸讀圖要維持凸紋可直接接觸的界面",
+      "只要增高凸起就能穿過不接觸的玻璃"
+    ],
+    "answer": 2,
+    "solution": "資料對內置紙面地圖可提供適合的保護，不等於觸圖可封於隔板後。立體觸讀圖需以手辨認紋理、起伏及符號，樣板應按其使用方式顯露表面，並另查所採材料耐用與清潔方式。",
+    "explanation": "資料對內置紙面地圖可提供適合的保護，不等於觸圖可封於隔板後。立體觸讀圖需以手辨認紋理、起伏及符號，樣板應按其使用方式顯露表面，並另查所採材料耐用與清潔方式。",
+    "optionExplanations": [
+      "光線能通過不表示指尖能感到浮雕",
+      "在封閉層後仍無法直接觸及",
+      "正確：正確分辨視覺展示及觸覺介面",
+      "較高凸起也不能被封層外的手指感知"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家公園署展品與可觸模型指南",
+        "url": "https://www.nps.gov/features/hfc/guidelines/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3383",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3383,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定觸讀導覽圖現地安裝",
+    "question": "可觸碰展品導覽板的完工說明只寫「請勿接觸任何展品」，觸摸區並無識別。依館方採國家公園署指南樣板，怎麼改善？",
+    "options": [
+      "保留全面禁止，讀者自然分辨例外",
+      "將地圖牌照普通展示放在欄後",
+      "只於後台維護表註記「可摸」",
+      "讓來客辨認這是有意供手觸讀的部品，並現地核可接近狀態"
+    ],
+    "answer": 3,
+    "solution": "館用展示指南提醒要清楚辨識可觸的部品，並告知來客可接觸。若現場其餘文物有禁止觸摸的規則，指示更要具體分清楚哪個物件從哪一側可用。只有內部表單有字仍不能讓訪客知道使用方式。",
+    "explanation": "館用展示指南提醒要清楚辨識可觸的部品，並告知來客可接觸。若現場其餘文物有禁止觸摸的規則，指示更要具體分清楚哪個物件從哪一側可用。只有內部表單有字仍不能讓訪客知道使用方式。",
+    "optionExplanations": [
+      "相反指示會阻礙設計的用途",
+      "欄後可能不再可及",
+      "後台表不向使用者傳達資訊",
+      "正確：可觸標示和實際可接近狀態都納入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家公園署展品與可觸模型指南",
+        "url": "https://www.nps.gov/features/hfc/guidelines/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3384",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3384,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定觸讀導覽圖現地安裝",
+    "question": "博物館設雙手觸讀浮雕圖，承包商驗收按照讀圖台台面標高，卻將展示架橫桿侵入腿部淨空。如何改驗？",
+    "options": [
+      "按雙手讀圖的實際接近，檢查台下膝部與接近空間，不只量台面",
+      "桌面正確即可接受橫桿",
+      "改量手柄高度，膝下留給家具專業",
+      "只按站立讀者樣板驗收"
+    ],
+    "answer": 0,
+    "solution": "國家公園署指南把大型雙手觸讀的桌面浮雕圖與小型單手觸摸展品分流，前者須核能接近和腿部可進入。台面高度和下方障礙是不同的剖面條件，應在面板及支架到位後同時量查並留存示意。",
+    "explanation": "國家公園署指南把大型雙手觸讀的桌面浮雕圖與小型單手觸摸展品分流，前者須核能接近和腿部可進入。台面高度和下方障礙是不同的剖面條件，應在面板及支架到位後同時量查並留存示意。",
+    "optionExplanations": [
+      "正確：查雙手觸讀需要的台下及接近條件",
+      "台上數字不能證明台下無障礙物",
+      "手柄非本題讀圖台使用限制",
+      "只看站立使用會漏看台下幾何"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家公園署展品與可觸模型指南",
+        "url": "https://www.nps.gov/features/hfc/guidelines/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3385",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3385,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定觸讀導覽圖現地安裝",
+    "question": "館方契約以 NPS 展品設計註解為原型，訂桌式觸覺圖最低膝部淨寬 36 吋、淨高 27 吋。現場以英吋等值 25.4 mm 換算；淨寬 915 mm，淨高 680 mm。何者正確？",
+    "options": [
+      "寬與高都合格",
+      "寬 ≥914.4 mm 過，高 <685.8 mm 未過",
+      "只有高過，寬不過",
+      "應拿寬與高的相加值比較後全部放行"
+    ],
+    "answer": 1,
+    "solution": "使用題設換算值，三十六吋為九百一十四點四毫米，二十七吋為六百八十五點八毫米。淨寬夠，淨高還少五點八毫米。兩者是不同方向的局部淨空，不可以一個方向多出的空間補另一方向短缺。",
+    "explanation": "使用題設換算值，三十六吋為九百一十四點四毫米，二十七吋為六百八十五點八毫米。淨寬夠，淨高還少五點八毫米。兩者是不同方向的局部淨空，不可以一個方向多出的空間補另一方向短缺。",
+    "optionExplanations": [
+      "淨高不足不能一併核過",
+      "正確：按兩條題設最低值分別核算",
+      "兩向的合格方向剛好顛倒",
+      "不同方向的空間不適合加總抵銷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家公園署展品與可觸模型指南",
+        "url": "https://www.nps.gov/features/hfc/guidelines/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3386",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3386,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定觸讀導覽圖現地安裝",
+    "question": "兩面立體圖用混合工法；實物上觸摸處有凸紋，製品報告只確認背面印刷墨水。館方依 NPS 指南樣板要求哪些送審資料？",
+    "options": [
+      "只驗製造商辦公室用紙",
+      "背面墨水通過就視為所有面通過",
+      "核用戶觸碰區的油墨或表面處理與批准材料資料，分出不觸及處",
+      "使用任何未核定溶劑去擦拭代替文件"
+    ],
+    "answer": 2,
+    "solution": "館用指南特別要求人會接觸的部位用無毒墨水，因此材料表應指出實際人體接觸面，而不是只檢不可觸及的背面印料。不同浮凸工法的罩面或顏色須依實際採用品及責任界面分開送驗。",
+    "explanation": "館用指南特別要求人會接觸的部位用無毒墨水，因此材料表應指出實際人體接觸面，而不是只檢不可觸及的背面印料。不同浮凸工法的罩面或顏色須依實際採用品及責任界面分開送驗。",
+    "optionExplanations": [
+      "一般用紙不是指定觸碰面",
+      "背面測試不能證明正面的材料",
+      "正確：對實際接觸面提交適用的資料",
+      "溶劑處理並非材料合格證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國國家公園署展品與可觸模型指南",
+        "url": "https://www.nps.gov/features/hfc/guidelines/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3387",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3387,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定觸讀導覽圖現地安裝",
+    "question": "館層平圖觸讀樣以 BANA 的公制值 3 mm 作為符號邊至相鄰標註的最小淨距。三處實測 2.8、3.0、3.4 mm。哪項合適？",
+    "options": [
+      "三處均退，正好 3.0 mm 也逾限",
+      "三處平均過 3 mm 都可收",
+      "只查最大間距作代表即可",
+      "只有 2.8 mm 不足，應修正及複核該處"
+    ],
+    "answer": 3,
+    "solution": "題目採用的最小淨距適用每一個相鄰標記，等於三毫米可接受。二點八毫米只有這一處低於要求，平均值即使超過也不能消除局部太近的辨讀問題。回改後應依原量測端點覆核而非改換量測定義。",
+    "explanation": "題目採用的最小淨距適用每一個相鄰標記，等於三毫米可接受。二點八毫米只有這一處低於要求，平均值即使超過也不能消除局部太近的辨讀問題。回改後應依原量測端點覆核而非改換量測定義。",
+    "optionExplanations": [
+      "將等於最低誤列不合格",
+      "平均值會掩蓋個別不足",
+      "最大值無法代表最擠處",
+      "正確：正確逐處以指定最低值核查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BANA 觸圖指南第 8 單元：定向與行動圖",
+        "url": "https://brailleauthority.org/tg/web-manual/tgmanual.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3388",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3388,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定觸讀導覽圖現地安裝",
+    "question": "同一觸讀樓層導覽圖用了三種材質紋理。同樣的展示區在兩端卻各用不同觸感；兩端只在視覺色相上相同。這代表哪項缺失？",
+    "options": [
+      "同一類別的觸覺區域編碼不一致，應回核圖例並以可辨觸感重製",
+      "色相相同便足以認定同一類",
+      "將所有不同用途區域做成同紋理會更容易辨",
+      "顏色較多即可取代圖例"
+    ],
+    "answer": 0,
+    "solution": "BANA 建議代表同一區域類型的紋理每次應一致，不同區型則要能用手和眼區分。顏色可輔助但不能解決用手摸出兩種代碼的歧義。查驗時需採同一圖例逐區比對觸感，並保留核對版。",
+    "explanation": "BANA 建議代表同一區域類型的紋理每次應一致，不同區型則要能用手和眼區分。顏色可輔助但不能解決用手摸出兩種代碼的歧義。查驗時需採同一圖例逐區比對觸感，並保留核對版。",
+    "optionExplanations": [
+      "正確：回到類型與紋理的正確映射",
+      "顏色不是指尖辨識的等效替代",
+      "全部同紋理會消除類別差異",
+      "多色未建立紋理與意義的對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BANA 觸圖指南第 8 單元：定向與行動圖",
+        "url": "https://brailleauthority.org/tg/web-manual/tgmanual.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3389",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3389,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "固定觸讀導覽圖現地安裝",
+    "question": "走廊和房間的紋理依核准版不同，施工時換成共用紋理但加強相鄰色差。把樣板交低視力者與用手讀圖者時，應如何判斷？",
+    "options": [
+      "色差加大後一定無須查觸覺",
+      "分驗視覺差異及觸讀差異；同紋理可能使觸讀者失掉原有編碼",
+      "用完成圖彩色影像確認後便兩者都過",
+      "只驗較粗紋理一種作為整面判斷"
+    ],
+    "answer": 1,
+    "solution": "指引要求視覺和觸覺符號或區域各自在背景中可辨。將兩區換成同觸感再以色彩區隔，只可能改善看見顏色者的判讀，並不恢復手摸所需訊息；應以實件分開驗證兩種通道和施工製程。",
+    "explanation": "指引要求視覺和觸覺符號或區域各自在背景中可辨。將兩區換成同觸感再以色彩區隔，只可能改善看見顏色者的判讀，並不恢復手摸所需訊息；應以實件分開驗證兩種通道和施工製程。",
+    "optionExplanations": [
+      "忽略由指尖辨認的獨立要求",
+      "正確：分別檢查兩個不同訊息通道",
+      "照片不能證明實物觸感",
+      "只取單一區無從比較兩個編碼"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BANA 觸圖指南第 8 單元：定向與行動圖",
+        "url": "https://brailleauthority.org/tg/web-manual/tgmanual.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3390",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3390,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "觸讀導覽圖製作與驗收",
+    "question": "多層版觸圖的圖例把兩種凸紋都印成同一個圖形框，檯前實樣沒有提供可摸的同款紋理。應如何補驗？",
+    "options": [
+      "以文字大小取代觸感樣本",
+      "用眼睛能看出色差就不必展示紋理",
+      "圖例需展示並解釋實圖採用的可觸符號與紋理，同時核使用順序",
+      "只改動主圖底色，不改圖例"
+    ],
+    "answer": 2,
+    "solution": "BANA 建議圖例先於主圖，並清楚展示和解釋實際使用的紋理與符號。驗收應用手比對圖例和主圖的同名樣式是否真能對應，再看版面順序；單有圖框或放大的字不能告訴觸讀者手下圖樣的意義。",
+    "explanation": "BANA 建議圖例先於主圖，並清楚展示和解釋實際使用的紋理與符號。驗收應用手比對圖例和主圖的同名樣式是否真能對應，再看版面順序；單有圖框或放大的字不能告訴觸讀者手下圖樣的意義。",
+    "optionExplanations": [
+      "大的字沒有複現紋理",
+      "視覺色差不能補觸覺示例",
+      "正確：補齊圖例真實材料及其編排關係",
+      "主圖背景改色不會建立圖例代碼"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BANA 觸圖指南第 8 單元：定向與行動圖",
+        "url": "https://brailleauthority.org/tg/web-manual/tgmanual.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3391",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3391,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "觸讀導覽圖製作與驗收",
+    "question": "觸讀樓圖兩個導覽路口在封樣後調整，工班打算沿用舊建築底圖的開口位置，因「當初印出來就漂亮」。怎麼處理？",
+    "options": [
+      "先印全部，只暫時遮住其中一路口",
+      "以舊設計為唯一依據，不看實際空間",
+      "補送彩色照片而不變更點位",
+      "依實際施工完成面查開口及主要地標，更新製版並再與現地比對"
+    ],
+    "answer": 3,
+    "solution": "觸圖定向指南提醒平面可能在繪製後已改，應查真實環境。封樣時的圖面清楚不表示更新後仍正確；在製板或交付前應由現地的公共路口與地標核對新版，防止觸圖把讀者引向不存在的通道。",
+    "explanation": "觸圖定向指南提醒平面可能在繪製後已改，應查真實環境。封樣時的圖面清楚不表示更新後仍正確；在製板或交付前應由現地的公共路口與地標核對新版，防止觸圖把讀者引向不存在的通道。",
+    "optionExplanations": [
+      "單處遮覆未更新整張圖的實際關係",
+      "舊圖不能取代完成面驗證",
+      "照片不會自動修正模型座標",
+      "正確：讓資料覆核及現場驗收都對應新版"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BANA 觸圖指南第 8 單元：定向與行動圖",
+        "url": "https://brailleauthority.org/tg/web-manual/tgmanual.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3392",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3392,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "觸讀導覽圖製作與驗收",
+    "question": "依 BANA 指南，本案觸圖把一個太長的點字標名換成兩格縮寫。主圖採縮寫，圖例仍只有同一縮寫，沒有完整字義。應補何者？",
+    "options": [
+      "在圖例明確展開縮寫及所指地點，再比點字樣板",
+      "再次縮短縮寫但不用解釋",
+      "以主圖可視完整文字作為唯一補充",
+      "將所有縮寫一律刪掉不留任何導引"
+    ],
+    "answer": 0,
+    "solution": "手冊考慮圖上空間允許以簡短點字代碼代替完整名稱，但圖例需保留對應完整文字。面板查驗應反查每個縮寫是否能從圖例復原資訊，不能因視覺旁註完整就忽略觸讀者的對照路徑。",
+    "explanation": "手冊考慮圖上空間允許以簡短點字代碼代替完整名稱，但圖例需保留對應完整文字。面板查驗應反查每個縮寫是否能從圖例復原資訊，不能因視覺旁註完整就忽略觸讀者的對照路徑。",
+    "optionExplanations": [
+      "正確：補上由代號理解完整內容的必要界面",
+      "縮短不能增加語義",
+      "視覺通道不能取代觸讀對照",
+      "移除所有標記會喪失定位資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BANA 觸圖指南第 8 單元：定向與行動圖",
+        "url": "https://brailleauthority.org/tg/web-manual/tgmanual.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3393",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3393,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "觸讀導覽圖製作與驗收",
+    "question": "門廳觸讀圖工程核定用觸覺北線輔助訓練。現物把北線淺印在美工邊，與觸覺橫線相比，用手無法認出。應如何核對？",
+    "options": [
+      "用更深一級的墨色但無凸紋即可",
+      "保留可觸、可視辨認的北邊線，按現地實向查位置",
+      "把線移至最靠近裝配螺帽的位置",
+      "所有邊都加上相同北線使四面都可辨"
+    ],
+    "answer": 1,
+    "solution": "BANA 對定向圖說明北線可作觸覺與視覺之方位提示，本案已核定北線做法就須在既定方位上辨得出。只將它印成深色不能完成觸覺訊息；驗收應瞭解該線所代表的北側並查外周有無被裝框遮掉。",
+    "explanation": "BANA 對定向圖說明北線可作觸覺與視覺之方位提示，本案已核定北線做法就須在既定方位上辨得出。只將它印成深色不能完成觸覺訊息；驗收應瞭解該線所代表的北側並查外周有無被裝框遮掉。",
+    "optionExplanations": [
+      "墨色深化不能補失去的觸感",
+      "正確：用圖面真北和實樣核對兩個通道",
+      "固定件位置不是地理北側基準",
+      "四邊相同會使定向提示失去意義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BANA 觸圖指南第 8 單元：定向與行動圖",
+        "url": "https://brailleauthority.org/tg/web-manual/tgmanual.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3394",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3394,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "觸讀導覽圖製作與驗收",
+    "question": "室內觸圖採 Round Table 提示的牆與通道分層，本案模樣選 1–3 mm 作高差的驗收範圍。用同平基準量兩區：通道面 2.0 mm、牆頂 4.4 mm。何者正確？",
+    "options": [
+      "判超差，牆頂 4.4 mm 大於 3 mm",
+      "判不足，通道才 2.0 mm",
+      "兩者高差 2.4 mm，落在核准範圍",
+      "兩者高差 6.4 mm，判超差"
+    ],
+    "answer": 2,
+    "solution": "本題要量的是牆頂比行走面高多少，兩者同基準時用四點四減二點零，得二點四毫米。不能用牆頂到面板背板的絕對高度去套核准高差；量測定位應記錄兩表面以利不同批次同尺度複驗。",
+    "explanation": "本題要量的是牆頂比行走面高多少，兩者同基準時用四點四減二點零，得二點四毫米。不能用牆頂到面板背板的絕對高度去套核准高差；量測定位應記錄兩表面以利不同批次同尺度複驗。",
+    "optionExplanations": [
+      "把牆頂絕對高度誤作兩表面差",
+      "通道絕對高和題設校核項不同",
+      "正確：用正確同基準相減並核區間",
+      "相加不會得到相對凸起高度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Round Table 觸讀者立體模型設計指南",
+        "url": "https://printdisability.org/about-us/accessible-graphics/3d-printing/design/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3395",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3395,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "觸讀導覽圖製作與驗收",
+    "question": "室內平面圖的樣件將兩個房門按照平面比例縮到手指不能辨認缺口。若仍想保留路徑的連通性，應如何辦？",
+    "options": [
+      "取消缺口以使尺寸更忠於比例",
+      "把門漆成高反光色，但保持缺口完全不可辨",
+      "只印一個文字標註，不看摸讀",
+      "按觸讀目標核准可辨開口，對連通關係不變的樣件作指尖試讀"
+    ],
+    "answer": 3,
+    "solution": "立體觸讀指南明示室內地圖的門洞宜讓手指能沿線通過，這與實體門洞尺寸的同比微縮是不同目的。改稿可以為觸辨調整比例，但不得誤改哪些空間互通；應從實樣及場地資料同時覆核。",
+    "explanation": "立體觸讀指南明示室內地圖的門洞宜讓手指能沿線通過，這與實體門洞尺寸的同比微縮是不同目的。改稿可以為觸辨調整比例，但不得誤改哪些空間互通；應從實樣及場地資料同時覆核。",
+    "optionExplanations": [
+      "消除洞口會喪失該處連通資料",
+      "反光不能建立觸覺方向通道",
+      "文字代碼不會修改指尖在圖上的觀察",
+      "正確：兼顧可觸開口和內容真確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Round Table 觸讀者立體模型設計指南",
+        "url": "https://printdisability.org/about-us/accessible-graphics/3d-printing/design/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3396",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3396,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "觸讀導覽圖製作與驗收",
+    "question": "一張館層導覽板把實際高牆按原比例做到遠高於其他凸紋，使用者尚未摸到底座便碰到相鄰的牆頂。下輪樣板怎麼調整？",
+    "options": [
+      "在保留高低關係下核可觸及底部的相對高度，立體比例可和水平不同",
+      "既是模型，垂直和水平絕不可使用不同比例",
+      "將所有通道堵住免誤入",
+      "用高亮印刷文字後就不需檢查手指能不能到底"
+    ],
+    "answer": 0,
+    "solution": "觸讀模型指南區分平面比例與垂直放大或縮小的選擇，提醒高度應允許手指摸到底部。對館層導覽而言，重點是牆和空間的相對資訊能被讀出，過高凸件不應因保留真實比例就不重新檢驗。",
+    "explanation": "觸讀模型指南區分平面比例與垂直放大或縮小的選擇，提醒高度應允許手指摸到底部。對館層導覽而言，重點是牆和空間的相對資訊能被讀出，過高凸件不應因保留真實比例就不重新檢驗。",
+    "optionExplanations": [
+      "正確：符合相對高度和手指可達要求",
+      "理想模型不等於必須各軸同尺度",
+      "堵通道會改變地圖空間資訊",
+      "文字未解決三維物件觸及問題"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Round Table 觸讀者立體模型設計指南",
+        "url": "https://printdisability.org/about-us/accessible-graphics/3d-printing/design/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3397",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3397,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "觸讀導覽圖製作與驗收",
+    "question": "永久觸圖為便於更新使用可取換的小嵌面。嵌面看起來齊平，但指尖沿符號走時板件會移位。哪個完工查驗最關鍵？",
+    "options": [
+      "只須檢核嵌片可拆便不用查晃動",
+      "依核准配合做實物觸讀試驗，確認嵌面使用時穩定、可維護時才取換",
+      "為防止移動，一律永久封死全部資訊面",
+      "加粗符號顏色代替嵌片固定檢查"
+    ],
+    "answer": 1,
+    "solution": "觸讀指南說明讀者以手指連續移動探索，應讓已就位的件在觸碰時仍穩定。資訊板可以為日後更新設可換設計，但可換不是使用中可漂移；應按方案驗證固定狀態與維護更換兩種情境。",
+    "explanation": "觸讀指南說明讀者以手指連續移動探索，應讓已就位的件在觸碰時仍穩定。資訊板可以為日後更新設可換設計，但可換不是使用中可漂移；應按方案驗證固定狀態與維護更換兩種情境。",
+    "optionExplanations": [
+      "漏驗實際手指施觸時的狀況",
+      "正確：保留定位穩定與可更換兩項要求",
+      "永久封死會犧牲核准的改版能力",
+      "色彩不會令嵌件不移位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Round Table 觸讀者立體模型設計指南",
+        "url": "https://printdisability.org/about-us/accessible-graphics/3d-printing/design/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3398",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3398,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "觸讀導覽圖製作與驗收",
+    "question": "室內立體觸圖首件有模具轉縫形成尖邊。送審照片用遠景看不出尖處，但使用者必須沿邊摸讀。何者正確？",
+    "options": [
+      "遠照平滑便簽合格",
+      "用顏色把尖邊畫成較深的提醒線",
+      "按核准修整方法處理尖角並親自核實表面，避免破壞已指定的凸紋",
+      "所有凸紋都磨平就不會觸摸到尖邊"
+    ],
+    "answer": 2,
+    "solution": "觸讀模型指南提醒材料製出後仍要檢查尖角尖點，照片上的造型不能取代手會接觸的表面檢驗。應有針對性地修整有害尖處，再核對鄰接可辨紋理和線條未受損，不把整片可讀的凸形消除。",
+    "explanation": "觸讀模型指南提醒材料製出後仍要檢查尖角尖點，照片上的造型不能取代手會接觸的表面檢驗。應有針對性地修整有害尖處，再核對鄰接可辨紋理和線條未受損，不把整片可讀的凸形消除。",
+    "optionExplanations": [
+      "照片解析度不能排除毛邊",
+      "改顏色不能移掉尖角",
+      "正確：實物修正與保持符號完整同時查",
+      "把資訊起伏也磨掉會使圖不可辨識"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Round Table 觸讀者立體模型設計指南",
+        "url": "https://printdisability.org/about-us/accessible-graphics/3d-printing/design/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3399",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3399,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "觸讀導覽圖製作與驗收",
+    "question": "某館訂製觸圖使用不同工藝的底板與點字嵌片，初次拼板後視覺縫看似不明顯，手指卻常停在接合縫誤認圖線。哪個措施適當？",
+    "options": [
+      "只以螢幕渲染評估感覺",
+      "接縫畫成黑線提示可讀",
+      "加高整個點字板，讓所有接縫更突兀",
+      "先小段實做觸讀，改善非語意拼縫，再重試嵌片及凸紋辨識"
+    ],
+    "answer": 3,
+    "solution": "觸讀製作指南強調用手試樣，因螢幕難以預測手感；另件點字能分製，但成品接面需查實際觸讀。若非語意縫與地圖資訊混淆，應改配合及凸線界面後再核實物，而非透過顏色掩蓋。",
+    "explanation": "觸讀製作指南強調用手試樣，因螢幕難以預測手感；另件點字能分製，但成品接面需查實際觸讀。若非語意縫與地圖資訊混淆，應改配合及凸線界面後再核實物，而非透過顏色掩蓋。",
+    "optionExplanations": [
+      "渲染無法驗指尖遇到的起伏",
+      "加黑仍不是觸覺區隔方法",
+      "加高接合界面可能增加錯讀",
+      "正確：先抓出假訊息再查修整後的可用性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Round Table 觸讀者立體模型設計指南",
+        "url": "https://printdisability.org/about-us/accessible-graphics/3d-printing/design/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3400",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3400,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "觸讀導覽圖製作與驗收",
+    "question": "觸圖一種階梯圖示已由設計畫成幾道凸折，報驗只提交廠商自行辨認的結果，沒有做使用者觸讀。何項抽驗最能確認符號是否如預期？",
+    "options": [
+      "用代表性的觸讀者試指認圖示與意義，記錄混淆再改樣",
+      "由製作者背過答案後口頭描述即可",
+      "把符號提到最大，後續不再檢",
+      "只請看得見者辨顏色就當觸讀結案"
+    ],
+    "answer": 0,
+    "solution": "博物館視觸圖示研究以實際參與者在館內觸讀並了解圖示理解結果，觸讀指南也建議在樣件階段試用。對本案應取不同經驗層的代表性讀者試作，先記錄容易混淆的符號，再用改後樣確認。",
+    "explanation": "博物館視觸圖示研究以實際參與者在館內觸讀並了解圖示理解結果，觸讀指南也建議在樣件階段試用。對本案應取不同經驗層的代表性讀者試作，先記錄容易混淆的符號，再用改後樣確認。",
+    "optionExplanations": [
+      "正確：以使用情境和使用者驗證預期意思",
+      "有答案的人不是不知意思的讀者檢驗",
+      "變大不保證能與其他圖形區別",
+      "只測色彩會漏掉觸覺閱讀問題"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Boisadan 等，博物館視觸圖示及實地測試",
+        "url": "https://www.jacces.org/index.php/jacces/article/download/219/239/1020#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3401",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3401,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "觸讀導覽圖製作與驗收",
+    "question": "某館製版測試清單將地圖比例標作 1:150，一段公開廊道實長 6 m。問未作觸覺局部變形的模型線段應長多少才可作基準校對？",
+    "options": [
+      "4 mm",
+      "40 mm",
+      "90 mm",
+      "900 mm"
+    ],
+    "answer": 1,
+    "solution": "實際六公尺換為六千毫米，再除以縮尺分母一百五十，圖段為四十毫米。用它檢查的是標稱比例中未加調整的線段；若另為觸讀放寬門口，需在核准樣中分別核兩種尺寸，不可混計。",
+    "explanation": "實際六公尺換為六千毫米，再除以縮尺分母一百五十，圖段為四十毫米。用它檢查的是標稱比例中未加調整的線段；若另為觸讀放寬門口，需在核准樣中分別核兩種尺寸，不可混計。",
+    "optionExplanations": [
+      "少了十倍的尺度",
+      "正確：六千除一百五十得到四十毫米",
+      "未按原比例分母換算",
+      "把尺度反推方向或單位用錯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BANA 觸圖指南第 8 單元：定向與行動圖",
+        "url": "https://brailleauthority.org/tg/web-manual/tgmanual.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3402",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3402,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "觸讀導覽圖製作與驗收",
+    "question": "庭園的觸讀地形圖模型把垂直尺度加大，用意是讓坡形容易摸到。工程說明草稿仍稱「各方向採同一比例」。如何修正？",
+    "options": [
+      "維持標註，不必讓觸讀者知道",
+      "以更密的等高線顏色代替說明",
+      "標明垂直做過誇張並提供可辨資訊，分開檢查水平與垂直基準",
+      "把誇張只留在竣工原始檔而不公告"
+    ],
+    "answer": 2,
+    "solution": "觸讀立體模型指南指出地形可以放大垂直尺度，讓細小高程起伏容易察覺，也應把這件事說明給讀者。圖示若仍聲稱等比，會讓使用者誤解真實坡陡。安裝驗收要同時查模型高度與輔助說明是否相符。",
+    "explanation": "觸讀立體模型指南指出地形可以放大垂直尺度，讓細小高程起伏容易察覺，也應把這件事說明給讀者。圖示若仍聲稱等比，會讓使用者誤解真實坡陡。安裝驗收要同時查模型高度與輔助說明是否相符。",
+    "optionExplanations": [
+      "掩蓋比例差異會影響解讀",
+      "顏色密度不能表達實際垂直倍率",
+      "正確：可理解的說明和實際比例一起查",
+      "竣工檔無法在讀圖當下告知讀者"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Round Table 觸讀者立體模型設計指南",
+        "url": "https://printdisability.org/about-us/accessible-graphics/3d-printing/design/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3403",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3403,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "觸讀導覽圖製作與驗收",
+    "question": "博物館的視觸導覽板以語音輔助，安裝後面板換成新版路線，語音仍說舊版路線且念了已刪除的圖例。哪一步不能略過？",
+    "options": [
+      "只查喇叭出聲，每段內容可不同",
+      "把新版圖例藏在查修箱內以免兩份不同",
+      "因此移除新圖的觸覺方向資訊",
+      "用實板逐項對照語音及文字圖例，再以實際操作流程複驗"
+    ],
+    "answer": 3,
+    "solution": "博物館研究案例把語音、圖例及可觸平面放在同一導覽經驗中，支持依手摸順序理解各區。當面板版次變更，應逐一核語音說明所提名稱、順序與實際浮凸符號，避免硬體有聲卻把讀者引向不存在的部分。",
+    "explanation": "博物館研究案例把語音、圖例及可觸平面放在同一導覽經驗中，支持依手摸順序理解各區。當面板版次變更，應逐一核語音說明所提名稱、順序與實際浮凸符號，避免硬體有聲卻把讀者引向不存在的部分。",
+    "optionExplanations": [
+      "出聲證明設備作用但不證明內容一致",
+      "圖例仍應向讀者提供而非藏起",
+      "移除觸圖造成另一種資訊缺失",
+      "正確：查內容與操作流程的整體一致性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Boisadan 等，博物館視觸圖示及實地測試",
+        "url": "https://www.jacces.org/index.php/jacces/article/download/219/239/1020#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2656",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2656,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：幾何與通光",
+    "question": "某天窗的矩形光井深 1.20 m，下口 2.40 m × 3.60 m。依 WCR＝2.5hP/A，P、A 取下口的周長與面積，求 WCR 至小數第二位。",
+    "options": [
+      "2.08",
+      "4.17",
+      "3.47",
+      "5.00"
+    ],
+    "answer": 1,
+    "solution": "下口周長為十二公尺、面積為八點六四平方公尺。先把井高乘以下口周長，再以面積正規化，最後乘以二點五，結果約四點一七。這是無因次幾何量，不是井效率，也不是出井光通量。",
+    "explanation": "下口周長為十二公尺、面積為八點六四平方公尺。先把井高乘以下口周長，再以面積正規化，最後乘以二點五，結果約四點一七。這是無因次幾何量，不是井效率，也不是出井光通量。",
+    "optionExplanations": [
+      "漏算下口矩形的另一對邊，周長減半",
+      "正確：二點五乘一點二乘十二再除以八點六四",
+      "使用一公尺井高才會得到此值",
+      "結果過大，與所給淨尺寸代入不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference：Window Light Well",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/7.6-daylighting-devices.html#window-light-well"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2657",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2657,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：幾何與通光",
+    "question": "甲下口 2 m × 8 m，乙下口 4 m × 4 m；兩座垂直光井的井深與井壁可見光反射率相同，玻璃後進井可見光通量相同。按 EnergyPlus 光井模型比較哪側出井光通量較大？",
+    "options": [
+      "甲較大，因其長邊較長",
+      "相同，因下口面積一樣",
+      "乙較大，因同面積下周長較短",
+      "無法比較，因一定要知道玻璃 U 值"
+    ],
+    "answer": 2,
+    "solution": "兩座下口面積均為十六平方公尺，甲周長二十公尺，乙周長十六公尺。當井深與反射率相同，周長較大的甲有較高井腔比，模型預估井效率較低。題面也固定進井光通量，因而可由井效率直接比較出井量。",
+    "explanation": "兩座下口面積均為十六平方公尺，甲周長二十公尺，乙周長十六公尺。當井深與反射率相同，周長較大的甲有較高井腔比，模型預估井效率較低。題面也固定進井光通量，因而可由井效率直接比較出井量。",
+    "optionExplanations": [
+      "長邊本身不代表較佳通光，甲的周長反而較大",
+      "下口面積相同仍可能有不同的周長",
+      "正確：方形下口在本例有較低的井腔比，故損失較小",
+      "玻璃傳熱係數不是這項可見光比較的輸入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference：Window Light Well",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/7.6-daylighting-devices.html#window-light-well"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2658",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2658,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：幾何與通光",
+    "question": "一座幾何相似的樣屋將天窗光井的井深、下口長與下口寬同時放大為原來的三倍；井壁反射率不改。僅按題設光井模式，哪個量不變？",
+    "options": [
+      "井壁的實際表面積",
+      "下口的實際周長",
+      "下口的實際面積",
+      "光井的無因次井腔比"
+    ],
+    "answer": 3,
+    "solution": "三個線性尺寸都乘三，使井深與周長的乘積乘九，而下口面積也乘九。分子與分母由相同的尺度因子放大，因此無因次井腔比不變。不過相似放大並不表示開口收集的光通量或實際照度必然相同。",
+    "explanation": "三個線性尺寸都乘三，使井深與周長的乘積乘九，而下口面積也乘九。分子與分母由相同的尺度因子放大，因此無因次井腔比不變。不過相似放大並不表示開口收集的光通量或實際照度必然相同。",
+    "optionExplanations": [
+      "相似放大後壁面積乘九",
+      "周長是線性量，放大三倍",
+      "面積應為原來九倍",
+      "正確：井深乘周長和下口面積同乘九"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference：Window Light Well",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/7.6-daylighting-devices.html#window-light-well"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2659",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2659,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：幾何與通光",
+    "question": "展場改造後井深從 0.90 m 增至 1.35 m。下口原為 2.00 m 正方形，若仍為正方形且要維持原井腔比，下口邊長應改為多少？",
+    "options": [
+      "3.00 m",
+      "2.45 m",
+      "2.70 m",
+      "4.50 m"
+    ],
+    "answer": 0,
+    "solution": "正方形下口的周長是四倍邊長，面積是邊長平方，所以井腔比等於井深除以邊長再乘十。井深增為一點五倍，要保持此比值就須將邊長也增為一點五倍，而不是只把開口面積增為相同倍數。",
+    "explanation": "正方形下口的周長是四倍邊長，面積是邊長平方，所以井腔比等於井深除以邊長再乘十。井深增為一點五倍，要保持此比值就須將邊長也增為一點五倍，而不是只把開口面積增為相同倍數。",
+    "optionExplanations": [
+      "正確：原邊長乘一點五，井深與邊長維持原比例",
+      "此數值近似只讓下口面積乘一點五",
+      "增加至此值仍不足以抵消井深增加",
+      "這會把井腔比降得比要求更低"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference：Window Light Well",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/7.6-daylighting-devices.html#window-light-well"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2660",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2660,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：幾何與通光",
+    "question": "屋面天窗玻璃淨開口是 1.0 m × 2.0 m，斜側壁光井的天花板下口是 1.8 m × 2.4 m。設定井腔比所需的 P、A，哪組符合 EnergyPlus 光井物件定義？",
+    "options": [
+      "6.0 m 與 2.0 m²",
+      "8.4 m 與 2.0 m²",
+      "8.4 m 與 4.32 m²",
+      "6.0 m 與 4.32 m²"
+    ],
+    "answer": 2,
+    "solution": "物件以同一個下口作為周長與面積的基準。圖面有玻璃開口及天花開口兩套尺寸，不能以玻璃採光面積配下口周長，也不能以天窗孔洞的四邊來取代完成天花板處的淨周長。",
+    "explanation": "物件以同一個下口作為周長與面積的基準。圖面有玻璃開口及天花開口兩套尺寸，不能以玻璃採光面積配下口周長，也不能以天窗孔洞的四邊來取代完成天花板處的淨周長。",
+    "optionExplanations": [
+      "兩項都取了上方玻璃開口",
+      "周長取對，但面積取自上口",
+      "正確：同取下口，兩邊相加乘二、兩邊相乘",
+      "面積正確，周長誤用了上方玻璃"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Input Output Reference：Group Daylighting／DaylightingDevice:LightWell",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/input-output-reference/1.15-group-daylighting.html#daylightingdevicelightwell"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2661",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2661,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：幾何與通光",
+    "question": "一組非平行的天窗與光井下口在剖面中有四種可能量測長度。僅為填 EnergyPlus 光井高度欄位，依其手冊應填哪一段？",
+    "options": [
+      "玻璃下底中心至井下口中心的距離",
+      "玻璃最短邊至下口最短邊的距離",
+      "四面斜側壁中最長的斜面邊",
+      "屋面結構標高至室內地坪標高差"
+    ],
+    "answer": 0,
+    "solution": "光井高度是用來表徵天窗下底到井下口的距離，而兩個開口不共面時，輸入說明指定以兩個開口的中心為量測位置。斜壁材料長度可用於估算面材，但不是這個欄位要輸入的光井高度。",
+    "explanation": "光井高度是用來表徵天窗下底到井下口的距離，而兩個開口不共面時，輸入說明指定以兩個開口的中心為量測位置。斜壁材料長度可用於估算面材，但不是這個欄位要輸入的光井高度。",
+    "optionExplanations": [
+      "正確：兩開口不共面時取對應中心距離",
+      "最短邊沒有被指定為高度基準",
+      "斜面長是另一項幾何量",
+      "量到了井下口之下的房間空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Input Output Reference：Group Daylighting／DaylightingDevice:LightWell",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/input-output-reference/1.15-group-daylighting.html#daylightingdevicelightwell"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2662",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2662,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：幾何與通光",
+    "question": "學校剖面在屋面天窗下增加天花設備層，完成面下移，使光井加深；上口、下口、井壁反射率及進井可見光都不變。模型的第一個可預期變化是？",
+    "options": [
+      "井腔比與井效率都提高",
+      "井腔比下降但出井量不變",
+      "玻璃透射係數因井加深而降低",
+      "井腔比提高，出井可見光通量下降"
+    ],
+    "answer": 3,
+    "solution": "在固定開口及反射率的條件下，下口周長與面積的比不變，井腔比因此隨加深而增大。模型的井效率具有隨井腔比增大而下降的關係，代表同量進井光中有較少比例離開井口，不代表玻璃本身的特性已改變。",
+    "explanation": "在固定開口及反射率的條件下，下口周長與面積的比不變，井腔比因此隨加深而增大。模型的井效率具有隨井腔比增大而下降的關係，代表同量進井光中有較少比例離開井口，不代表玻璃本身的特性已改變。",
+    "optionExplanations": [
+      "在同反射率下，井腔比提高會降低井效率",
+      "隨井深增加的是井腔比",
+      "玻璃材料係數未改，改變的是其後方的光井損失",
+      "正確：以相同進井量乘較低效率，出井量下降"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference：Window Light Well",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/7.6-daylighting-devices.html#window-light-well"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2663",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2663,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：模型與照度",
+    "question": "驗證天窗光井樣品時，已知量測平面分別位於玻璃下方及光井下口，量得兩平面的可見光通量。欲由此求井效率，應用哪個比值？",
+    "options": [
+      "玻璃上方入射照度除以下口照度",
+      "井下口離開通量除以玻璃後入井通量",
+      "玻璃標示的可見光透射率除以井深",
+      "出井通量除以屋頂上方入射太陽熱量"
+    ],
+    "answer": 1,
+    "solution": "井效率描述光穿過玻璃之後，在井體這一段有多少通過下口。分子分母應在井段的兩個邊界量同一物理量。若分母改成玻璃前的光，所得比值會合併玻璃損失，也不能拿局部照度來代替兩個平面的總光通量。",
+    "explanation": "井效率描述光穿過玻璃之後，在井體這一段有多少通過下口。分子分母應在井段的兩個邊界量同一物理量。若分母改成玻璃前的光，所得比值會合併玻璃損失，也不能拿局部照度來代替兩個平面的總光通量。",
+    "optionExplanations": [
+      "混入玻璃前的量，而且照度並非通量",
+      "正確：兩量分別跨越同一個光井的出入口",
+      "玻璃透射率與井深無法組成效率定義",
+      "太陽熱量與可見光通量是不同物理量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference：Window Light Well",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/7.6-daylighting-devices.html#window-light-well"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2664",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2664,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：模型與照度",
+    "question": "在相同入射條件下，設計甲的玻璃可見光透射率為 0.64、井效率為 0.75；乙為 0.55、0.90。不考慮其他光損及方向差異。以玻璃上方入射光為基準，哪個方案給出較多出井光？",
+    "options": [
+      "甲；整體通過率 0.64",
+      "乙；整體通過率 0.495",
+      "兩者都為 0.48",
+      "甲；整體通過率 0.75"
+    ],
+    "answer": 1,
+    "solution": "兩道光學損失是依序發生的。先乘玻璃透射率才得到通過玻璃的量，後乘光井效率得到通過光井的量。甲乘得零點四八，乙乘得零點四九五；不能只比較其中一道係數，因為路徑上的另一道仍會限制最終出光。",
+    "explanation": "兩道光學損失是依序發生的。先乘玻璃透射率才得到通過玻璃的量，後乘光井效率得到通過光井的量。甲乘得零點四八，乙乘得零點四九五；不能只比較其中一道係數，因為路徑上的另一道仍會限制最終出光。",
+    "optionExplanations": [
+      "只用了甲的玻璃透射率",
+      "正確：乘積比較後乙較大",
+      "零點四八只適用於甲",
+      "零點七五是甲的井效率，不是串聯結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference：Window Light Well",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/7.6-daylighting-devices.html#window-light-well"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2665",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2665,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：模型與照度",
+    "question": "某天窗在玻璃後進井的是直射 3,000 lm、漫射 2,000 lm。EnergyPlus 詳細採光的光井效率為 0.60。只按光井單因子模式，下口的兩分量為何？",
+    "options": [
+      "直射 3,000 lm，漫射 0 lm",
+      "直射 0 lm，漫射 3,000 lm",
+      "直射 1,800 lm，漫射 1,200 lm",
+      "直射 1,500 lm，漫射 1,500 lm"
+    ],
+    "answer": 2,
+    "solution": "在此簡化模式裡，井效率是同時施加於玻璃後的直射與漫射分量的衰減係數，不負責將兩類光重新分配。因此原有的三比二仍保留，分別乘以零點六後，合計雖然是三千流明，仍不是全直射、全漫射或各半。",
+    "explanation": "在此簡化模式裡，井效率是同時施加於玻璃後的直射與漫射分量的衰減係數，不負責將兩類光重新分配。因此原有的三比二仍保留，分別乘以零點六後，合計雖然是三千流明，仍不是全直射、全漫射或各半。",
+    "optionExplanations": [
+      "只對了總量，錯把漫射分量全去掉",
+      "把全部剩餘光都歸為漫射",
+      "正確：兩分量各乘同一效率",
+      "維持總量卻改變了原有分量比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference：Window Light Well",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/7.6-daylighting-devices.html#window-light-well"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2666",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2666,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：模型與照度",
+    "question": "同一採光模型中，若要為參考點算出目標照度與電燈調光需求，只有某天窗的出井總光通量報表，還需要哪組資料或結果？",
+    "options": [
+      "直接把總流明當成該點的勒克斯",
+      "只補一個屋頂結構 U 值",
+      "只量天窗的外部厚度就能求出調光量",
+      "取得該參考點的日光照度，並套用設定值與照明控制邏輯"
+    ],
+    "answer": 3,
+    "solution": "出井總光通量是整個下口射出的可見光總量，不能指出工作面某一位置實際接收到多少。調光計算要在指定參考點評估照度，再依控制的設定值和燈具控制方式決定輸出；連平均值也不能不經空間分配就當成任一點的照度。",
+    "explanation": "出井總光通量是整個下口射出的可見光總量，不能指出工作面某一位置實際接收到多少。調光計算要在指定參考點評估照度，再依控制的設定值和燈具控制方式決定輸出；連平均值也不能不經空間分配就當成任一點的照度。",
+    "optionExplanations": [
+      "流明表示總通量，勒克斯是面上的照度",
+      "傳熱係數無法給出室內日光分布",
+      "天窗厚度不足以說明參考點照度",
+      "正確：點位照度和控制規則是判斷恢復多少電照明的依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Input Output Reference：Group Daylighting／DaylightingDevice:LightWell",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/input-output-reference/1.15-group-daylighting.html#daylightingdevicelightwell"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2667",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2667,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：模型與照度",
+    "question": "以模型 η＝exp[−WCR×(0.16368−0.144678ρ)]。兩井 WCR 分別為甲 6、乙 3，井壁可見光反射率均 0.65。選出井效率較高者及其約值。",
+    "options": [
+      "甲，約 0.81",
+      "乙，約 0.81",
+      "乙，約 0.94",
+      "甲，約 0.66"
+    ],
+    "answer": 1,
+    "solution": "反射率以零點六五代入，括號內約為零點零六九六四。乙以三為乘數，負指數的絕對值較小，因此效率約零點八一；甲約零點六六。先核算括號再取指數，不能把輸入的反射率直接視為井效率。",
+    "explanation": "反射率以零點六五代入，括號內約為零點零六九六四。乙以三為乘數，負指數的絕對值較小，因此效率約零點八一；甲約零點六六。先核算括號再取指數，不能把輸入的反射率直接視為井效率。",
+    "optionExplanations": [
+      "約零點八一對應乙，不是甲",
+      "正確：較小的井腔比給出較大效率，約零點八一",
+      "此值高於乙依模型計算的結果",
+      "甲的數值約對，但不是比較後效率較高者"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference：Window Light Well",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/7.6-daylighting-devices.html#window-light-well"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2668",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2668,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：模型與照度",
+    "question": "在進井光量不變的改造計畫中，井腔比固定為 7，僅將井壁可見光反射率從 0.45 提到 0.80。按 η＝exp[−WCR×(0.16368−0.144678ρ)]，以改造前出井量為分母，改造後約增加多少？取整數百分比。",
+    "options": [
+      "23%",
+      "35%",
+      "43%",
+      "118%"
+    ],
+    "answer": 2,
+    "solution": "兩種情境使用相同的井腔比，效率相除等於兩個指數的指數差再取指數。比值約為一點四三，故以改造前的出井量為分母，增加約百分之四十三。若只將兩個效率相減，拿到的是透過率差的百分點，不是出井量的相對百分比。",
+    "explanation": "兩種情境使用相同的井腔比，效率相除等於兩個指數的指數差再取指數。比值約為一點四三，故以改造前的出井量為分母，增加約百分之四十三。若只將兩個效率相減，拿到的是透過率差的百分點，不是出井量的相對百分比。",
+    "optionExplanations": [
+      "此數值近似兩個效率分別求出後的百分點差",
+      "這是所給反射率的百分點差，並非通量變動",
+      "正確：用新效率除以舊效率再減一可得",
+      "依公式沒有增加到超過原量一倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference：Window Light Well",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/7.6-daylighting-devices.html#window-light-well"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2669",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2669,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：模型與照度",
+    "question": "工程師把「透過光井的可見光至少保留七成」列為光學目標。井腔比為 5，候選井壁面材的反射率為 0.50、0.60、0.70、0.80。以 η＝exp[−WCR×(0.16368−0.144678ρ)] 評估，哪個反射率是符合目標的最低選項？",
+    "options": [
+      "0.50",
+      "0.60",
+      "0.70",
+      "0.80"
+    ],
+    "answer": 2,
+    "solution": "把目標效率取自然對數，可反算牆面反射率臨界值約零點六四。效率隨反射率提高而增加，所以四種材料裡，低於臨界的兩款不符合；第三款和第四款都可達標，但題目問可選用的最低反射率，因此應取第三款。",
+    "explanation": "把目標效率取自然對數，可反算牆面反射率臨界值約零點六四。效率隨反射率提高而增加，所以四種材料裡，低於臨界的兩款不符合；第三款和第四款都可達標，但題目問可選用的最低反射率，因此應取第三款。",
+    "optionExplanations": [
+      "效率只有約零點六三，不足",
+      "效率約零點六八，仍不到門檻",
+      "正確：效率約零點七三，是達標者中最低反射率",
+      "也會達標，但不是所列的最低可用者"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference：Window Light Well",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/7.6-daylighting-devices.html#window-light-well"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2670",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2670,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：模型限制",
+    "question": "兩個展示空間的天窗有相同下口、井深及井壁可見光反射率，但一邊井壁是霧面，另一邊接近鏡面並刻意導光。用 EnergyPlus 的單一光井效率判斷兩處日光光束指向，哪個說法較妥？",
+    "options": [
+      "單因子能直接預報鏡面反射後的光束方位",
+      "參數相同就表示兩室任何觀測方向都一樣",
+      "單因子必將鏡面井的直射全部改成漫射",
+      "此單因子不能驗證重新導向，需另用處理方向性的光學模型或量測"
+    ],
+    "answer": 3,
+    "solution": "這個光井模式只用尺寸與可見光反射率決定通量衰減，不會根據霧面或鏡面改寫方向分布。所以兩案即使在模式中取得相同的係數，實際照度與眩光分布仍可能不同；要查出導光是否達成，須使用可分辨方向的分析。",
+    "explanation": "這個光井模式只用尺寸與可見光反射率決定通量衰減，不會根據霧面或鏡面改寫方向分布。所以兩案即使在模式中取得相同的係數，實際照度與眩光分布仍可能不同；要查出導光是否達成，須使用可分辨方向的分析。",
+    "optionExplanations": [
+      "缺少表面方向性散射輸入，不能得出方位",
+      "模型同值不能證明真實分布相同",
+      "單因子不會替換直射或漫射的比例",
+      "正確：須額外做有方向資訊的光學驗證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference：Window Light Well",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/7.6-daylighting-devices.html#window-light-well"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2671",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2671,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：模型限制",
+    "question": "某顧問將 EnergyPlus 光井效率報表的 0.58 直接乘到天窗的已算太陽得熱，作為光井後冷房負荷。依該物件說明，最恰當的判斷為何？",
+    "options": [
+      "不應這樣做；它是詳細採光的可見光衰減項，非太陽得熱修正係數",
+      "可以，因為所有波段必定同比例衰減",
+      "只要玻璃是雙層，光井效率便等於得熱倍率",
+      "應把已算太陽得熱除以 0.58 即可"
+    ],
+    "answer": 0,
+    "solution": "井效率在這個物件中的用途是縮放通過玻璃的可見光分量，並未進入所描述的天窗太陽得熱計算。若需要處理深井內吸收、熱分層或經井壁傳出的熱，應選擇合適熱模型，不能把可見光流明的比例直接代換成瓦特的比例。",
+    "explanation": "井效率在這個物件中的用途是縮放通過玻璃的可見光分量，並未進入所描述的天窗太陽得熱計算。若需要處理深井內吸收、熱分層或經井壁傳出的熱，應選擇合適熱模型，不能把可見光流明的比例直接代換成瓦特的比例。",
+    "optionExplanations": [
+      "正確：可見光與太陽熱影響須分開處理",
+      "材料和構造的不同波段及換熱路徑不必相同",
+      "玻璃層數不會改變這一輸入項的定義",
+      "用倒數也不能把光學效率變成熱分析係數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference：Window Light Well",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/7.6-daylighting-devices.html#window-light-well"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2672",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2672,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：模型限制",
+    "question": "夏天監測一座有深光井的天窗，靠近井頂比下方房間熱。若日射有一部分被井壁吸收，按實測研究，哪個說法最能避免把天窗日射等同空間得熱？",
+    "options": [
+      "井壁所吸收的熱必在同一時刻全部送到工作面下方",
+      "井內可能分層，部分熱可經井壁或回到天窗向外傳出",
+      "天窗透過的短波全留在室外，不可能升高井內溫度",
+      "只用零維均溫房間空氣模型就保證吻合深井量測"
+    ],
+    "answer": 1,
+    "solution": "深井實測發現，部分落在井壁上的太陽能在井內分層空氣及構造中轉換，熱可經井壁傳向其他空間，也可經上方天窗散出。下方房間收到多少熱須視實際構造與時序，不能僅把玻璃內側日射的瞬時數值視為房間即時負荷。",
+    "explanation": "深井實測發現，部分落在井壁上的太陽能在井內分層空氣及構造中轉換，熱可經井壁傳向其他空間，也可經上方天窗散出。下方房間收到多少熱須視實際構造與時序，不能僅把玻璃內側日射的瞬時數值視為房間即時負荷。",
+    "optionExplanations": [
+      "忽略井內儲熱、分層與其他熱傳路徑",
+      "正確：符合深光井量測所顯示的替代熱傳路徑",
+      "窗後短波可被井壁吸收並改變局部熱環境",
+      "單一均溫假設可能漏掉井深造成的分層"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lawrence Berkeley National Laboratory：Solar Heat Gain through a Skylight in a Light Well",
+        "url": "https://windows.lbl.gov/publications/solar-heat-gain-through-skylight"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2673",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2673,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：模型限制",
+    "question": "館舍有兩座完全分離的天窗光井，午後井甲進井 9,000 lm、效率 0.40，井乙進井 3,000 lm、效率 0.80。若要將兩井合併成此時刻的總通量效率，應填多少？",
+    "options": [
+      "0.40",
+      "0.50",
+      "0.60",
+      "0.80"
+    ],
+    "answer": 1,
+    "solution": "甲出井量三千六百流明，乙出井量二千四百流明，合計六千。兩井總進井量一萬二千流明，因此合併效率為零點五。這一效率是當下各自入光加權的結果；不同時刻入光比例變化時，不可直接沿用。",
+    "explanation": "甲出井量三千六百流明，乙出井量二千四百流明，合計六千。兩井總進井量一萬二千流明，因此合併效率為零點五。這一效率是當下各自入光加權的結果；不同時刻入光比例變化時，不可直接沿用。",
+    "optionExplanations": [
+      "僅列了甲的光井效率",
+      "正確：總出井量六千除以總入井量一萬二千",
+      "直接把兩個效率平均，沒用個別進井量加權",
+      "僅列了乙的光井效率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference：Window Light Well",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/7.6-daylighting-devices.html#window-light-well"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2674",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2674,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：模型限制",
+    "question": "甲井入光 4,000 lm、出光 3,000 lm；乙井入光 10,000 lm、出光 5,000 lm。哪項分別正確判斷「井效率較高」與「總出井光較多」的方案？",
+    "options": [
+      "兩項都是甲",
+      "乙較有效率，甲出井光較多",
+      "甲較有效率，乙出井光較多",
+      "兩項都是乙"
+    ],
+    "answer": 2,
+    "solution": "效率是出光除以進光，甲為四分之三，乙為二分之一，所以甲損失的比例較少。總通量則是實際從出井面收到的流明數，乙因進井光更多，即使效率較低，仍能輸出較多流明。兩種指標都應依用途分開讀。",
+    "explanation": "效率是出光除以進光，甲為四分之三，乙為二分之一，所以甲損失的比例較少。總通量則是實際從出井面收到的流明數，乙因進井光更多，即使效率較低，仍能輸出較多流明。兩種指標都應依用途分開讀。",
+    "optionExplanations": [
+      "效率比較對，但總出井光是乙較多",
+      "把效率與總光量兩種判斷都顛倒",
+      "正確：甲比例較大，乙絕對出量較大",
+      "光量比較對，但效率應為甲較高"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference：Window Light Well",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/7.6-daylighting-devices.html#window-light-well"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2675",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2675,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "天窗光井：模型限制",
+    "question": "顧問把 EnergyPlus 光井物件的可見光反射率欄位填成 65，原報告以百分比標示為 65%。應修正成何者，且該數值代表甚麼？",
+    "options": [
+      "0.65，代表井側壁的可見光反射率",
+      "6.5，代表整組天窗的太陽得熱係數",
+      "0.35，代表必須改填井壁吸收率",
+      "65，軟體指定以百分數直接輸入"
+    ],
+    "answer": 0,
+    "solution": "欄位要求的是井側壁的可見光反射率，輸入制式是小數比例。報告上的百分之六十五除以一百便是零點六五；該參數既非玻璃的透射率，也不應以反射率的補數或太陽得熱的係數來代用。",
+    "explanation": "欄位要求的是井側壁的可見光反射率，輸入制式是小數比例。報告上的百分之六十五除以一百便是零點六五；該參數既非玻璃的透射率，也不應以反射率的補數或太陽得熱的係數來代用。",
+    "optionExplanations": [
+      "正確：小數比例和物理量都符合欄位定義",
+      "比例換算不符，也錯認為太陽得熱參數",
+      "零點三五是反射率的補數，不是要填的量",
+      "應把百分比轉為零到一的比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Input Output Reference：Group Daylighting／DaylightingDevice:LightWell",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/input-output-reference/1.15-group-daylighting.html#daylightingdevicelightwell"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3294",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3294,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "非都市土地原編定為養殖用地，擬依法變更編定作非農業用途，地點不在山坡地。就農業用地變更回饋金辦法第二條的範圍，哪個判斷正確？",
+    "options": [
+      "養殖用地變更編定為其他使用地類別落在第一款",
+      "只有原農牧用地才在第一款，不包括養殖用地",
+      "非都市土地一律不適用回饋金辦法",
+      "養殖用地只有在使用執照核發後才視為適用本條"
+    ],
+    "answer": 0,
+    "solution": "第二條第一項第一款所列非都市土地原編定類別，除了農牧用地也含養殖用地；在題設改作非農業且變更編定的情況即落入規定範圍。費額、繳納時點與個別案件是否另有免繳條件仍須分開判斷。",
+    "explanation": "第二條第一項第一款所列非都市土地原編定類別，除了農牧用地也含養殖用地；在題設改作非農業且變更編定的情況即落入規定範圍。費額、繳納時點與個別案件是否另有免繳條件仍須分開判斷。",
+    "optionExplanations": [
+      "正確：符合原編定、變更編定及用途條件。",
+      "養殖用地明列於第一款。",
+      "第一款正處理非都市土地。",
+      "適用範圍不以使用執照核發為前提。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第2條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=2&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3295",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3295,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "一宗農業用地依法核准非農業性質的臨時使用，不涉及改變土地使用地類別，且無個案免繳事由。依第二條第一項，法規如何區分？",
+    "options": [
+      "應把臨時使用當作新訂都市計畫案件才得處理",
+      "非農業性質的臨時使用本身也是列舉情形",
+      "沒有變更編定就一定排除，臨時使用不算",
+      "只要稱為臨時，便一律視為農業使用"
+    ],
+    "answer": 1,
+    "solution": "第二條第一項第五款直接列出農業用地作非農業性質的容許使用或臨時使用。行政上即使沒有做地類變更，仍須依這一條辨認是否屬受規範類型，不能把所有臨時使用等同合法農業用途或新訂都市計畫。",
+    "explanation": "第二條第一項第五款直接列出農業用地作非農業性質的容許使用或臨時使用。行政上即使沒有做地類變更，仍須依這一條辨認是否屬受規範類型，不能把所有臨時使用等同合法農業用途或新訂都市計畫。",
+    "optionExplanations": [
+      "新訂都市計畫另有獨立的類型。",
+      "正確：第五款不以先完成變更編定為要件。",
+      "漏掉第五款獨立規定。",
+      "臨時是使用期間，並不改變用途的農業性質。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第2條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=2&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3296",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3296,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "原編定為農牧用地及國土保安用地的整體開發，其中部分原已編為國土保安用地、依規定維持該分類。首案已將該部分列入面積且依規定收取回饋金；多年後同一部分再依法變更作非農業使用。依第二條第二項，這一部分原則如何處理？",
+    "options": [
+      "兩次均必須就同一部分完整重收",
+      "只要維持為國土保安用地過，就永遠排除於任何計算之外",
+      "首案仍列入計收；後來的合法非農業使用變更免重複計收",
+      "首案不應列入，後案才首次計收"
+    ],
+    "answer": 2,
+    "solution": "第二條第二項針對第一款各類用地因變更使用維持或改編部分水利用地、國土保安用地，要求在首案仍算進變更使用面積；其後該部分再依法作非農業使用時，免重複計收。條文不代表後續的用地變更本身免許可。",
+    "explanation": "第二條第二項針對第一款各類用地因變更使用維持或改編部分水利用地、國土保安用地，要求在首案仍算進變更使用面積；其後該部分再依法作非農業使用時，免重複計收。條文不代表後續的用地變更本身免許可。",
+    "optionExplanations": [
+      "違反嗣後免重複計收的明文。",
+      "不能將避免重複誤解為永遠不進入計算。",
+      "正確：正確區分首案計收與後來免重複計收。",
+      "維持指定類別不表示首案不計。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第2條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=2&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3297",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3297,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "一宗不同於住宅用地一般變更的農業用地案件，基地已確認位於法定山坡地範圍，題示符合第二條第一項所列類型。僅依第二條第三項，應選哪個回饋金制度？",
+    "options": [
+      "農業用地與山坡地回饋金一律完整併收",
+      "只需繳農業用地變更回饋金，山坡地制度不適用",
+      "可由義務人任選兩制度中總額最低者",
+      "依山坡地開發利用回饋金繳交辦法處理，免依本辦法繳交"
+    ],
+    "answer": 3,
+    "solution": "第二條第三項將第一項內的山坡地案件另分流至山坡地開發利用回饋金制度，並免依本辦法重行繳交農業用地變更回饋金。兩種名稱不同而用地重疊時，應依明文分流，不是任選或只憑農地名稱作結論。",
+    "explanation": "第二條第三項將第一項內的山坡地案件另分流至山坡地開發利用回饋金制度，並免依本辦法重行繳交農業用地變更回饋金。兩種名稱不同而用地重疊時，應依明文分流，不是任選或只憑農地名稱作結論。",
+    "optionExplanations": [
+      "本項排除依本辦法重繳。",
+      "顛倒先適用山坡地制度的關係。",
+      "條文無較低額自由選擇權。",
+      "正確：山坡地是本項明文分流而非併收。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第2條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=2&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3298",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3298,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "某非都市農業用地申請變更編定供汽車運輸業停車場使用，目標地類為交通用地，且無加成例外。變更面積二千平方公尺，獲准變更當期公告土地現值每平方公尺三千元，依第三條第二款，計算基準為多少？",
+    "options": [
+      "二百四十萬元",
+      "一百二十萬元",
+      "三百萬元",
+      "六百萬元"
+    ],
+    "answer": 0,
+    "solution": "第三條第二款針對汽車運輸業停車場等申請變更為交通用地的案件，以變更面積乘獲准變更當期公告土地現值再取百分之四十。二千乘三千是六百萬元，乘百分之四十得到二百四十萬元；不是所有道路交通用地都套相同費率。",
+    "explanation": "第三條第二款針對汽車運輸業停車場等申請變更為交通用地的案件，以變更面積乘獲准變更當期公告土地現值再取百分之四十。二千乘三千是六百萬元，乘百分之四十得到二百四十萬元；不是所有道路交通用地都套相同費率。",
+    "optionExplanations": [
+      "正確：二千乘三千再取百分之四十正確。",
+      "錯用百分之二十。",
+      "錯用百分之五十。",
+      "漏乘比例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第3條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3299",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3299,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "私人道路案申請變更為交通用地，業主主張既成道路應按百分之三計收，但未取得有權機關出具既成道路並具公用地役關係的證明。僅依第三條第三款，哪一判斷正確？",
+    "options": [
+      "百分之三由承造人簽註後即可取代機關證明",
+      "不能只靠自述適用百分之三，應先確認法定證明條件",
+      "只要目前有人通行就當然按百分之三",
+      "任何由私人開闢道路都一律按百分之三"
+    ],
+    "answer": 1,
+    "solution": "第三條第三款一般私人開發道路採百分之二十的計算基準，有法定機關出具既成道路且具公用地役關係證明，才可適用百分之三。現場有人走過與已取得法定證明是不同事實，業主或承造人自述均不替代之。",
+    "explanation": "第三條第三款一般私人開發道路採百分之二十的計算基準，有法定機關出具既成道路且具公用地役關係證明，才可適用百分之三。現場有人走過與已取得法定證明是不同事實，業主或承造人自述均不替代之。",
+    "optionExplanations": [
+      "承造人不是法定證明的出具機關。",
+      "正確：低比率須先符合證明要件。",
+      "通行事實不直接取代證明。",
+      "私人開發道路原則不是百分之三。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第3條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3300",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3300,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "非都市農業用地依法核准部分三百平方公尺作非農業性質臨時使用，其所在宗地為一千二百平方公尺。題設沒有其他應列範圍，依第三條第二項，計算回饋金的變更使用面積為何？",
+    "options": [
+      "九百平方公尺",
+      "只用臨時物的屋頂投影，不看核准面積",
+      "三百平方公尺",
+      "一千二百平方公尺"
+    ],
+    "answer": 2,
+    "solution": "第三條第二項把變更使用面積界定為依法申請變更編定、核准容許使用或臨時使用的面積。題目只核准三百平方公尺作臨時使用，其餘土地未涉及本案變更，不應將整筆地籍面積、未核准部分或屋頂面積當作計算基礎。",
+    "explanation": "第三條第二項把變更使用面積界定為依法申請變更編定、核准容許使用或臨時使用的面積。題目只核准三百平方公尺作臨時使用，其餘土地未涉及本案變更，不應將整筆地籍面積、未核准部分或屋頂面積當作計算基礎。",
+    "optionExplanations": [
+      "九百是未涉本案的面積。",
+      "法條不以建物投影取代核准使用範圍。",
+      "正確：採用核准作臨時使用的面積。",
+      "宗地總面積不等於核准變更範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第3條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3301",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3301,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "兩宗非都市農業用地均依法變更為特定目的事業用地且無加成，甲供符合第四條第一款的農業產製儲銷設施，乙供該款以外的事業設施。兩案面積及獲准當期公告土地現值均相同。哪組費率正確？",
+    "options": [
+      "甲及乙一律百分之三",
+      "甲及乙一律百分之五十",
+      "甲百分之五十，乙百分之三",
+      "甲百分之三，乙百分之五十"
+    ],
+    "answer": 3,
+    "solution": "第四條按變更為特定目的事業用地後的設施使用目的分流。題中甲屬農業產製儲銷等相關設施，採百分之三；乙在此範圍外採百分之五十。變更後地類名稱一致或計算面積現值一致，不會消除事業性質的差異。",
+    "explanation": "第四條按變更為特定目的事業用地後的設施使用目的分流。題中甲屬農業產製儲銷等相關設施，採百分之三；乙在此範圍外採百分之五十。變更後地類名稱一致或計算面積現值一致，不會消除事業性質的差異。",
+    "optionExplanations": [
+      "第二款事業設施不能使用第一款比率。",
+      "第一款有較低比率。",
+      "甲乙適用比率相反。",
+      "正確：兩個用途套入各自的款次。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第4條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=4&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3302",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3302,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "兩筆都市計畫範圍內的農業用地各八百平方公尺，獲准變更當期公告土地現值均每平方公尺五千元。甲一般變更為非農業使用，乙劃定為保存區作古蹟使用，均無其他例外。依第五條，兩案計算基準各多少？",
+    "options": [
+      "甲四十萬元、乙四萬元",
+      "甲乙皆四十萬元",
+      "甲兩百萬元、乙四萬元",
+      "甲四萬元、乙四十萬元"
+    ],
+    "answer": 0,
+    "solution": "兩案先以八百平方公尺乘五千元，基礎總額同為四百萬元。第五條都市計畫的一般變更採百分之十，古蹟保存區例外採百分之一，因此分別為四十萬元與四萬元，不能套用非都市土地一般百分之五十。",
+    "explanation": "兩案先以八百平方公尺乘五千元，基礎總額同為四百萬元。第五條都市計畫的一般變更採百分之十，古蹟保存區例外採百分之一，因此分別為四十萬元與四萬元，不能套用非都市土地一般百分之五十。",
+    "optionExplanations": [
+      "正確：面積現值相同，按用途分別取正確比例。",
+      "漏掉保存區古蹟的例外。",
+      "甲誤套另一制度的百分之五十。",
+      "把一般及古蹟例外比例顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第5條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3303",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3303,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "非都市農業用地案件的第三條基礎繳交比率為百分之四十，地方依法行使第六條規定調增該比率百分之二十的權限。調增後的比率為何？",
+    "options": [
+      "百分之五十",
+      "百分之四十八",
+      "百分之六十",
+      "百分之四十點二"
+    ],
+    "answer": 1,
+    "solution": "第六條的百分之二十是對原第三條或第四條所定比率做相對調增。原比率百分之四十乘一點二得到百分之四十八，也就是增加八個百分點；條文也用得字，不可理解成所有符合所在地條件的案件必然自動加收。",
+    "explanation": "第六條的百分之二十是對原第三條或第四條所定比率做相對調增。原比率百分之四十乘一點二得到百分之四十八，也就是增加八個百分點；條文也用得字，不可理解成所有符合所在地條件的案件必然自動加收。",
+    "optionExplanations": [
+      "百分之五十不是按原比率調增所得。",
+      "正確：依原比率做百分之二十相對調增。",
+      "誤將相對增率加成二十個百分點。",
+      "誤把百分之二十換成零點二個百分點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第6條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=6&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3304",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3304,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "縣府想就已辦竣農地重劃地區另定哪些案件應調增回饋金比率的共同審查基準。依第六條第二項，應怎麼讓基準對外公開？",
+    "options": [
+      "一律由地政事務所各承辦人口頭約定",
+      "在地籍圖上著色即可，無須公告規定內容",
+      "地方得另定審查基準或處理規定並刊登政府公報",
+      "只發給一家代辦公司內部使用即可"
+    ],
+    "answer": 2,
+    "solution": "第六條第二項容許地方依實際執行需要，針對應調增繳交比率的地區案件另定審查基準或處理規定，而且須刊登政府公報。內部指示或地籍圖著色都不會讓土地權利關係人取得同一可查閱的規則內容。",
+    "explanation": "第六條第二項容許地方依實際執行需要，針對應調增繳交比率的地區案件另定審查基準或處理規定，而且須刊登政府公報。內部指示或地籍圖著色都不會讓土地權利關係人取得同一可查閱的規則內容。",
+    "optionExplanations": [
+      "口頭約定不是依法公布的共同規則。",
+      "圖面著色不能取代刊登完整規定。",
+      "正確：機關、文件類型與公開方式均合。",
+      "私人代辦不能替代政府公報。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第6條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=6&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3305",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3305,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "已確認應繳回饋金的非都市農業用地，採申請變更編定途徑。依第七條第一項第一款第一目，法定一次繳納的時點為何？",
+    "options": [
+      "異動登記完成後一年內",
+      "領得建築物使用執照當日",
+      "地政事務所完成所有權移轉三年後",
+      "辦理土地變更編定異動登記前"
+    ],
+    "answer": 3,
+    "solution": "第七條按土地類型和行政途徑指定繳納時點。非都市土地申請變更編定，此款以辦理土地變更編定異動登記之前為繳納時點。拿到使用執照或所有權移轉並非這一種回饋金的法定起算事件。",
+    "explanation": "第七條按土地類型和行政途徑指定繳納時點。非都市土地申請變更編定，此款以辦理土地變更編定異動登記之前為繳納時點。拿到使用執照或所有權移轉並非這一種回饋金的法定起算事件。",
+    "optionExplanations": [
+      "顛倒異動登記及繳費順序。",
+      "使用執照是不同管理程序。",
+      "所有權移轉不是本目所指異動。",
+      "正確：符合土地變更編定流程的對應時點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第7條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3306",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3306,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "非都市農業用地逕以新訂都市計畫變更使用，經通知應繳回饋金。依第七條第一項第一款第二目，提送機關何時完成繳納？",
+    "options": [
+      "都市計畫核定發布實施後、完成土地使用分區劃定作業前",
+      "都市計畫開始公開展覽前",
+      "辦理土地使用分區劃定完成後，再於建照核發時繳納",
+      "一律等建築物完工後再計算繳交"
+    ],
+    "answer": 0,
+    "solution": "第七條對新訂或擴大都市計畫的案型另設特定區間：計畫須已核定發布實施，繳納不得拖到土地使用分區劃定作業完成後。這一途徑與單筆土地變更編定的異動登記前時點不同，不宜套用建造執照或竣工。",
+    "explanation": "第七條對新訂或擴大都市計畫的案型另設特定區間：計畫須已核定發布實施，繳納不得拖到土地使用分區劃定作業完成後。這一途徑與單筆土地變更編定的異動登記前時點不同，不宜套用建造執照或竣工。",
+    "optionExplanations": [
+      "正確：同時符合前一里程碑已成及後一里程碑未完成。",
+      "公開展覽在核定發布實施前。",
+      "分區劃定完成後已逾題問時點。",
+      "完工不屬本目列定階段。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第7條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3307",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3307,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "兩宗非都市農業用地均需繳變更回饋金，甲申請非農業性質容許使用，乙申請非農業性質臨時使用。依第七條，正確的繳交時點搭配為何？",
+    "options": [
+      "甲乙均等地籍異動登記前再繳，不用看核准種類",
+      "甲於地方政府同意容許使用時，乙於中央目的事業主管機關核准計畫時",
+      "甲與乙均於取得建造執照後",
+      "甲於中央核准臨時計畫時，乙於地方同意容許使用時"
+    ],
+    "answer": 1,
+    "solution": "第七條將非都市土地的非農業容許使用與臨時使用分別規定。前者在直轄市或縣市政府同意容許使用時繳納，後者在中央目的事業主管機關核准計畫時繳納；兩類行政核准雖近似，不能互換。",
+    "explanation": "第七條將非都市土地的非農業容許使用與臨時使用分別規定。前者在直轄市或縣市政府同意容許使用時繳納，後者在中央目的事業主管機關核准計畫時繳納；兩類行政核准雖近似，不能互換。",
+    "optionExplanations": [
+      "異動登記適用另一種申請變更編定途徑。",
+      "正確：兩個時點分別對應本款第三目及第四目。",
+      "建造執照不在兩目的繳納時點。",
+      "將容許與臨時兩種程序對調。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第7條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3308",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3308,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "某農業用地位於國家公園內，依法核准改為非農業使用，應繳回饋金。依第七條第一項第二款，就國家公園管理處同意案件的繳納時點何者正確？",
+    "options": [
+      "等環評通過後，不論管理處是否同意立即一律繳納",
+      "等市場實際營運之日才需繳納",
+      "於國家公園管理處同意變更時繳納",
+      "只在向地政事務所辦理變更編定異動登記前繳納"
+    ],
+    "answer": 2,
+    "solution": "第七條第一項第二款將都市計畫土地及國家公園土地另列，以相應的地方政府或國家公園管理處同意變更時繳納。題目是管理處同意案件，不能把非都市土地變更編定的登記時點套用，也不以環評審查或營運為依據。",
+    "explanation": "第七條第一項第二款將都市計畫土地及國家公園土地另列，以相應的地方政府或國家公園管理處同意變更時繳納。題目是管理處同意案件，不能把非都市土地變更編定的登記時點套用，也不以環評審查或營運為依據。",
+    "optionExplanations": [
+      "環評通過不是本款的替代判準。",
+      "營運已是後續活動，非法定繳交時點。",
+      "正確：管理處同意變更為題問的行政事件。",
+      "誤用第一款第一目的時點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第7條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3309",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3309,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "地方政府代收一季農業用地變更回饋金共四百萬元，不涉及其他除外因素。依第八條第一項，兩級農業發展基金間如何流轉？",
+    "options": [
+      "地方直接扣留兩百萬元作公所一般經費，只上繳差額",
+      "中央基金保留四百萬元，條文未安排地方基金分配",
+      "代收款由市場經營團體直接平均分配",
+      "地方按季撥交四百萬元至中央基金，再由該基金撥交兩百萬元給地方農業發展基金"
+    ],
+    "answer": 3,
+    "solution": "第八條把收繳與分配寫成兩階段。地方政府按季把代收回饋金撥入中央農業發展基金，由中央基金同時撥交所收回饋金的一半給地方基金。四百萬元的一半為兩百萬元，不是由地方截留成一般預算，也不是中央全留。",
+    "explanation": "第八條把收繳與分配寫成兩階段。地方政府按季把代收回饋金撥入中央農業發展基金，由中央基金同時撥交所收回饋金的一半給地方基金。四百萬元的一半為兩百萬元，不是由地方截留成一般預算，也不是中央全留。",
+    "optionExplanations": [
+      "地方應先按季撥交，非自行截留作通用款。",
+      "漏掉中央基金向地方基金的法定分配。",
+      "市場經營團體不屬兩個基金的法定流程。",
+      "正確：撥交方向及二分之一算得正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第8條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=8&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3310",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3310,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "某非都市農業用地開發住宅社區已核准，申請時與獲准當期公告土地現值不同。只看第三條第一款第二目的計價時間，設計估算轉正式計算應採哪個時點的公告土地現值？",
+    "options": [
+      "獲准變更當期的公告土地現值",
+      "最早付買地價款當年度的成交價",
+      "提出申請當期的公告地價，不看核准時間",
+      "工程完工當期的公告土地現值"
+    ],
+    "answer": 0,
+    "solution": "第三條第一款第二目採變更使用面積與獲准變更當期公告土地現值的乘積再取一定比率。這裡同時要辨認獲准當期和公告土地現值兩個要件，單憑買地實價、公告地價或竣工當期均非此項估算基礎。",
+    "explanation": "第三條第一款第二目採變更使用面積與獲准變更當期公告土地現值的乘積再取一定比率。這裡同時要辨認獲准當期和公告土地現值兩個要件，單憑買地實價、公告地價或竣工當期均非此項估算基礎。",
+    "optionExplanations": [
+      "正確：估算時點與官方價格種類均正確。",
+      "私人交易價格不是公告土地現值。",
+      "申請時點錯誤，公告地價也不是公告土地現值。",
+      "完工時間不取代獲准變更時點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第3條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3311",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3311,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "一筆國家公園範圍內農業用地擬改非農業使用，另一筆非都市農業用地則依法申請變更為古蹟保存用地。兩案按第三條且無其他特例，哪組計算比率相符？",
+    "options": [
+      "兩案均百分之五十",
+      "國家公園案百分之五十；古蹟保存用地案百分之一",
+      "國家公園案百分之十；古蹟保存用地案百分之三",
+      "國家公園案百分之一；古蹟保存用地案百分之五十"
+    ],
+    "answer": 1,
+    "solution": "第三條第一款第一目規定國家公園範圍內農業用地改非農業使用按百分之五十；第四款的變更為古蹟保存用地則採百分之一，後者用獲准變更編定當期公告土地現值。題目問第三條，並非都市計畫保存區的第五條場景。",
+    "explanation": "第三條第一款第一目規定國家公園範圍內農業用地改非農業使用按百分之五十；第四款的變更為古蹟保存用地則採百分之一，後者用獲准變更編定當期公告土地現值。題目問第三條，並非都市計畫保存區的第五條場景。",
+    "optionExplanations": [
+      "古蹟保存用地有獨立較低比率。",
+      "正確：正確辨認國家公園一般案與古蹟保存用地專款。",
+      "百分之十與百分之三在本題兩案均不適用。",
+      "對調兩個款次的比率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第3條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3312",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3312,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "一筆依法應繳的農業用地變更回饋金，承辦系統要決定採什麼幣別與計算單位記載。依第七條第二項，哪一欄位設定符合法定文字？",
+    "options": [
+      "以美元為幣別、到美分為單位",
+      "與原交易契約使用同一幣別且記到角",
+      "以新臺幣計算到元為單位",
+      "以新臺幣計算到萬元為單位"
+    ],
+    "answer": 2,
+    "solution": "第七條第二項統一回饋金繳納金額的幣別及計算單位，應使用新臺幣且計算至元。設計圖表即便常用萬元表達估算，正式依本條記載仍不能任意改單位，也不視交易契約的幣別而變化。本題不另考小數的進位方式。",
+    "explanation": "第七條第二項統一回饋金繳納金額的幣別及計算單位，應使用新臺幣且計算至元。設計圖表即便常用萬元表達估算，正式依本條記載仍不能任意改單位，也不視交易契約的幣別而變化。本題不另考小數的進位方式。",
+    "optionExplanations": [
+      "不是按外國貨幣及其小數單位記載。",
+      "契約幣別與法定繳納單位無關。",
+      "正確：條文明定新臺幣與元。",
+      "用萬元列示不是法定計算單位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第7條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3313",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3313,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "地方農業發展基金正在比較兩個同屬農業發展用途的案子。甲位於辦竣農地重劃的農業區，乙位於非條文明列優先區域的一般農業地帶。僅依第八條第二項的投入原則，何者正確？",
+    "options": [
+      "乙必須優先，因甲曾辦農地重劃就不得再投入",
+      "兩案應平均分配，不准依區域區分優先",
+      "兩案都只能改列地方一般行政支出，不能供農地管理",
+      "甲符合條文明列的優先投入區域；乙不因此成為非農業用途"
+    ],
+    "answer": 3,
+    "solution": "第八條第二項要求回饋金用於農地管理、農村建設等農業發展，並優先投入特定農業區、辦竣農地重劃或政府輔導的農業生產型專區。符合一般用途並不等於排序相同，明列優先的甲案也非當然取得全部經費。",
+    "explanation": "第八條第二項要求回饋金用於農地管理、農村建設等農業發展，並優先投入特定農業區、辦竣農地重劃或政府輔導的農業生產型專區。符合一般用途並不等於排序相同，明列優先的甲案也非當然取得全部經費。",
+    "optionExplanations": [
+      "辦竣農地重劃是優先而非排除條件。",
+      "條文明文允許且要求優先投入。",
+      "一般行政支出不能替代農業發展用途。",
+      "正確：正確分辨優先區域與一般用途審查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第8條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=8&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3314",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3314,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "中央農業發展基金收到來源為農業用地改作太陽光電設施的回饋金共五百萬元，再依第八條第一項撥交地方應得份額。只算依第三項須提列供所在地公所的金額，何者正確？",
+    "options": [
+      "一百五十萬元",
+      "三百萬元",
+      "兩百五十萬元",
+      "五百萬元"
+    ],
+    "answer": 0,
+    "solution": "第八條第三項六成的分母，是已撥交地方農業發展基金且具太陽光電來源的份額，而不是全額。五百萬元先按第一項取二分之一得兩百五十萬元，再取六成得一百五十萬元，供設施所在地公所用於規定的農業發展事項。",
+    "explanation": "第八條第三項六成的分母，是已撥交地方農業發展基金且具太陽光電來源的份額，而不是全額。五百萬元先按第一項取二分之一得兩百五十萬元，再取六成得一百五十萬元，供設施所在地公所用於規定的農業發展事項。",
+    "optionExplanations": [
+      "正確：計算依序套用地方分配及來源專款比例。",
+      "把六成直接乘全額，忽略地方基金所收份額。",
+      "只算地方基金所收，還沒另提撥。",
+      "未處理兩個比例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第8條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=8&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3315",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3315,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "農業用地依法核准變更為非農業使用，目的事業法令本身已收相當於回饋性的代金，且不涉及舊案例外。依本辦法第九條，代金回到農業發展的撥繳如何起算？",
+    "options": [
+      "地方取已收代金三分之一，直接分給個別農民",
+      "地方依規定將已收代金二分之一，按第八條辦理",
+      "代金全額就地留給目的事業機關，不適用第八條",
+      "再向申請人重收一筆與原代金相等的款項才可辦理"
+    ],
+    "answer": 1,
+    "solution": "第九條不是再創設同額收費，而是處理已依其他目的事業法令收取的相當代金。題設排除舊案例外，地方應將收繳金錢或代金的一半納入第八條的撥繳流程，不能把已收來源全留在原機關或個別發給私人。",
+    "explanation": "第九條不是再創設同額收費，而是處理已依其他目的事業法令收取的相當代金。題設排除舊案例外，地方應將收繳金錢或代金的一半納入第八條的撥繳流程，不能把已收來源全留在原機關或個別發給私人。",
+    "optionExplanations": [
+      "比率與去向均非本條規定。",
+      "正確：正確用已收代金的一半進入第八條程序。",
+      "漏掉跨制度代金的法定撥出義務。",
+      "規定的是收繳後轉撥，而非對義務人重收。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第9條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=9&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3316",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3316,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "某縣於民國一〇五年五月才設置地方農業發展基金。依第十條的後設基金規則，中央就回饋金的撥交從哪個階段起算？",
+    "options": [
+      "追溯到該縣歷來所有回饋金的第一次收取",
+      "從基金設置次月開始，設置當月一律不算",
+      "從設置所在的五月開始，撥交自該月起收取的回饋金",
+      "只從設置後的次年元月開始"
+    ],
+    "answer": 2,
+    "solution": "第十條區分九十四年十二月底以前與九十五年元月以後設置地方農業發展基金的情況。題中的一〇五年五月屬後者，中央應撥交自設置當月起收取的回饋金；不是全面追溯以前收取的款項，也不等待下一個月或下一年度。",
+    "explanation": "第十條區分九十四年十二月底以前與九十五年元月以後設置地方農業發展基金的情況。題中的一〇五年五月屬後者，中央應撥交自設置當月起收取的回饋金；不是全面追溯以前收取的款項，也不等待下一個月或下一年度。",
+    "optionExplanations": [
+      "後設基金條文不追回歷往全部款項。",
+      "本條寫設置當月，不是次月。",
+      "正確：符合後設基金按設置當月起的規定。",
+      "沒有等到下一年度的條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業用地變更回饋金撥繳及分配利用辦法》（M0020018）；現行版本民國 112/12/04，農業部農農保字第1121860316號令；該次修正生效 112/12/06（第11條自發布日施行，依中央法規標準法第13條以112/12/04為第一日起算至第三日）。",
+    "explanationSources": [
+      {
+        "title": "農業用地變更回饋金撥繳及分配利用辦法第10條（112/12/04）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=10&pcode=M0020018"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3317",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3317,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "某地已完成農地利用綜合規劃計畫。主管機關擬訂下次檢討排程，依農業發展條例第八條，最低檢討頻率何者正確？",
+    "options": [
+      "每十年才須檢討一次",
+      "僅有土地所有權人提出申請才檢討",
+      "計畫完成後不得通盤檢討",
+      "至少每五年通盤檢討一次，並視當地發展作必要修正"
+    ],
+    "answer": 3,
+    "solution": "第八條第二項規定完成農地利用綜合規劃計畫的地區，至少每五年通盤檢討一次，依當地發展情況作必要修正。這是計畫完成後的定期治理，並非以土地所有權人提出陳情為起點，也不以單筆變更許可取代整體檢討。",
+    "explanation": "第八條第二項規定完成農地利用綜合規劃計畫的地區，至少每五年通盤檢討一次，依當地發展情況作必要修正。這是計畫完成後的定期治理，並非以土地所有權人提出陳情為起點，也不以單筆變更許可取代整體檢討。",
+    "optionExplanations": [
+      "十年頻率低於法定要求。",
+      "定期檢討不以私人申請啟動。",
+      "條文明示完成後仍要檢討。",
+      "正確：週期與修正原則均為條文所定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業發展條例》（M0020001）；現行版本民國 115/11/20，總統華總一經字第11500115401號令；該次修正生效 115/11/22（第77條原則與中央法規標準法第13條；此次並未修改本批所引第8、9、10、12、13條）。",
+    "explanationSources": [
+      {
+        "title": "農業發展條例第8條（115/11/20）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=8&pcode=M0020001"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3318",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3318,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "主管機關進行跨縣市農業土地配置工作，要擬全國農業用地需求總量及可變更農地數量。依農業發展條例第九條，哪種分工與規劃框架正確？",
+    "options": [
+      "由中央主管機關配合國土計畫總體發展原則擬定，並定期檢討",
+      "由各鄉鎮公所獨立決定全國總量，無須配合國土計畫",
+      "以個案地方都市設計審議結果直接合計，不必擬全國計畫",
+      "僅用單筆農地成交價格換算，事後不必檢討"
+    ],
+    "answer": 0,
+    "solution": "第九條著眼全國農業發展下的用地需求，要求中央主管機關依國土計畫總體原則擬定需求總量和可變更數量並定期檢討。這屬總體土地政策，不是由個別公所、都市設計案或土地價格直接代行。",
+    "explanation": "第九條著眼全國農業發展下的用地需求，要求中央主管機關依國土計畫總體原則擬定需求總量和可變更數量並定期檢討。這屬總體土地政策，不是由個別公所、都市設計案或土地價格直接代行。",
+    "optionExplanations": [
+      "正確：中央角色、依循框架與後續檢討都正確。",
+      "地方公所不是全國總量擬定者。",
+      "個案審議結果不取代法定全國規劃。",
+      "單筆市場價格不是本條規劃方法。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業發展條例》（M0020001）；現行版本民國 115/11/20，總統華總一經字第11500115401號令；該次修正生效 115/11/22（第77條原則與中央法規標準法第13條；此次並未修改本批所引第8、9、10、12、13條）。",
+    "explanationSources": [
+      {
+        "title": "農業發展條例第9條（115/11/20）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=9&pcode=M0020001"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3319",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3319,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "某土地所有人擬將農業用地改作非農業使用，主張只要願意繳回饋金就能變更。依農業發展條例第十條第一項，何者正確？",
+    "options": [
+      "只要地主全數同意，便不需要主管機關同意",
+      "仍須不影響農業生產環境的完整，並先徵得主管機關同意",
+      "繳金等於主管機關完成同意",
+      "先改作非農業使用，五年後再補辦同意即可"
+    ],
+    "answer": 1,
+    "solution": "第十條第一項把不影響農業生產環境的完整和事前取得主管機關同意列為變更原則。回饋金是不同的負擔議題，並非此條同意文件；私人權利人的一致意願也不能取代主管機關依法對農業環境所作的審查。",
+    "explanation": "第十條第一項把不影響農業生產環境的完整和事前取得主管機關同意列為變更原則。回饋金是不同的負擔議題，並非此條同意文件；私人權利人的一致意願也不能取代主管機關依法對農業環境所作的審查。",
+    "optionExplanations": [
+      "私人同意不代替主管機關同意。",
+      "正確：兩項是本條明定的變更原則。",
+      "金錢負擔不等於審查同意。",
+      "條文要求事前徵得同意。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業發展條例》（M0020001）；現行版本民國 115/11/20，總統華總一經字第11500115401號令；該次修正生效 115/11/22（第77條原則與中央法規標準法第13條；此次並未修改本批所引第8、9、10、12、13條）。",
+    "explanationSources": [
+      {
+        "title": "農業發展條例第10條（115/11/20）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=10&pcode=M0020001"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3320",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3320,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "一宗政府興辦的公益性設施依法辦理農業用地變更。依農業發展條例第十二條第四項，關於回饋金與變更程序，何者正確？",
+    "options": [
+      "必須先自行變更完成，才有可能成為得免繳對象",
+      "政府興辦公益性設施與一般私人案件一樣，法條沒有可免類別",
+      "得免繳交回饋金，但不因此等於免辦土地變更程序",
+      "回饋金及一切土地變更許可均當然免辦"
+    ],
+    "answer": 2,
+    "solution": "第十二條第四項把政府興辦公共建設或公益性設施列為得免繳回饋金的例外。免繳只針對該金錢負擔，不是替代農業用地變更的實體要件和期程，也不讓先斬後奏成為法定前提。題目不推論個案必然核准。",
+    "explanation": "第十二條第四項把政府興辦公共建設或公益性設施列為得免繳回饋金的例外。免繳只針對該金錢負擔，不是替代農業用地變更的實體要件和期程，也不讓先斬後奏成為法定前提。題目不推論個案必然核准。",
+    "optionExplanations": [
+      "條文未將先行變更作為適格前提。",
+      "政府興辦公益設施是條文明列類別。",
+      "正確：正確辨識得免繳的範圍。",
+      "誤把金錢免繳擴為許可免辦。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業發展條例》（M0020001）；現行版本民國 115/11/20，總統華總一經字第11500115401號令；該次修正生效 115/11/22（第77條原則與中央法規標準法第13條；此次並未修改本批所引第8、9、10、12、13條）。",
+    "explanationSources": [
+      {
+        "title": "農業發展條例第12條（115/11/20）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=M0020001"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3321",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3321,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "農業用地變更回饋金",
+    "question": "地方地政主管機關擬推行農地重劃，為避免道路、農業使用及水路各自規劃，依農業發展條例第十三條，應採哪種組織作業？",
+    "options": [
+      "地政主管機關單獨辦完後再通知其他機關即可",
+      "全部交由事務所，不由任何主管機關策劃",
+      "僅由商業主管機關統一審查，不需農業與水利參與",
+      "會同農業及水利等有關機關，統籌策劃並配合實施"
+    ],
+    "answer": 3,
+    "solution": "第十三條要求地政主管機關推行農地重劃時，會同農業及水利等有關機關統籌策劃並配合實施。這是跨事權協作要求，不只是重劃完工的結果通知，也不是把主管機關的行政規劃義務移轉給受託事務所。",
+    "explanation": "第十三條要求地政主管機關推行農地重劃時，會同農業及水利等有關機關統籌策劃並配合實施。這是跨事權協作要求，不只是重劃完工的結果通知，也不是把主管機關的行政規劃義務移轉給受託事務所。",
+    "optionExplanations": [
+      "單獨辦完再告知不等同統籌策劃。",
+      "委託技術工作不能免除機關法定分工。",
+      "商業主管機關不是本題規定分工。",
+      "正確：地政主責與農業、水利的共同策劃均保留。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "《農業發展條例》（M0020001）；現行版本民國 115/11/20，總統華總一經字第11500115401號令；該次修正生效 115/11/22（第77條原則與中央法規標準法第13條；此次並未修改本批所引第8、9、10、12、13條）。",
+    "explanationSources": [
+      {
+        "title": "農業發展條例第13條（115/11/20）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=13&pcode=M0020001"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2819",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2819,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "兩塊預鑄樓板之間保留一條現場澆置 UHPC 的窄接合帶。圖說書寫「現澆接合帶」，哪一項最符合這個構造名詞？",
+    "options": [
+      "兩塊預鑄板只是放近而完全不傳力",
+      "兩塊已成形板件由其間的後澆材料與兩側接面接合",
+      "整片樓板及板間一次用同一批混凝土澆成",
+      "只在預鑄板上頭磨平並拋光"
+    ],
+    "answer": 1,
+    "solution": "接合帶是施工順序以及構件相對關係的描述。兩側板件原先分開製成，而後澆帶位在其間，必須辨認與原板形成的界面。即使整體結構分析最後採連續板假設，也不能把實物的分次成形誤記成所有材料同時澆成。",
+    "explanation": "接合帶是施工順序以及構件相對關係的描述。兩側板件原先分開製成，而後澆帶位在其間，必須辨認與原板形成的界面。即使整體結構分析最後採連續板假設，也不能把實物的分次成形誤記成所有材料同時澆成。",
+    "optionExplanations": [
+      "名稱本身不能推成完全沒有傳力。",
+      "正確：顯示原板與後澆帶分次成形。",
+      "這是另一種整體澆置的描述。",
+      "拋光是表面工序，並未指出板間接頭。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-19-011，現澆 UHPC 接合：預鑄構件界面與非接觸搭接研究",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-19-011_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2820",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2820,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "縮尺試件的既有左右板彼此不接觸，兩側伸出的短鋼筋在接合帶內有搭接區，但鋼筋彼此未貼合。哪一張概念圖適合表示接頭中可能建立的傳力？",
+    "options": [
+      "左筋經黏結進入後澆材料，再以黏結傳力至右筋",
+      "左筋只靠直接壓住右筋來傳力",
+      "兩塊板的面材直接互相頂住，接合帶不參與",
+      "鋼筋未接觸，所以必然不存在任何力流"
+    ],
+    "answer": 0,
+    "solution": "非接觸搭接並非指接合帶沒有傳力。它表示在搭接重疊區內，兩支鋼筋不用直接貼在一起，仍可各自經過和周圍材料的黏結傳遞力。是否足以代表具體實物的接頭性能，須依各自材料、幾何及試驗條件評估。",
+    "explanation": "非接觸搭接並非指接合帶沒有傳力。它表示在搭接重疊區內，兩支鋼筋不用直接貼在一起，仍可各自經過和周圍材料的黏結傳遞力。是否足以代表具體實物的接頭性能，須依各自材料、幾何及試驗條件評估。",
+    "optionExplanations": [
+      "正確：兩筋借助共用的接合帶傳力。",
+      "題目已指兩筋不直接接觸。",
+      "既有兩板不直接相接。",
+      "是否接觸鋼筋不是判斷有無黏結路徑的唯一條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-19-011，現澆 UHPC 接合：預鑄構件界面與非接觸搭接研究",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-19-011_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2821",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2821,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "研究員在預鑄板與後澆帶上分別貼標，發現裂紋完全位於後澆帶內部且不沿原接面。紀錄表的裂紋位置應先怎麼寫？",
+    "options": [
+      "必為板與帶的界面脫黏",
+      "必為預鑄板材料內部裂紋",
+      "必為鋼筋已從接合帶中滑出",
+      "後澆帶材料內裂紋，不據此判定接面脫黏"
+    ],
+    "answer": 3,
+    "solution": "先依實物的裂紋軌跡描述觀察位置。接合帶內部、預鑄板內部及兩者相接的界面是不同區域，分布資訊可幫助後續推理，但不能用材料內裂紋代替界面變形量測，更不能只由照片證明鋼筋的黏結狀況。",
+    "explanation": "先依實物的裂紋軌跡描述觀察位置。接合帶內部、預鑄板內部及兩者相接的界面是不同區域，分布資訊可幫助後續推理，但不能用材料內裂紋代替界面變形量測，更不能只由照片證明鋼筋的黏結狀況。",
+    "optionExplanations": [
+      "可見裂紋沒有沿界面。",
+      "題設軌跡在後澆帶中。",
+      "缺乏鋼筋相對滑動證據。",
+      "正確：把觀察位置與原因推論分開。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-11-022，預鑄板件接合帶靜力與循環試驗（含建築預鑄板先例）",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/11022/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2822",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2822,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "課堂把一小段接合帶的簡化內力畫成 18 kN 的拉力及等量壓力。兩作用線分離 110 mm。只求由此內力偶代表的彎矩量值。",
+    "options": [
+      "3.96 kN·m",
+      "1980 kN·m",
+      "1.98 kN·m",
+      "0.99 kN·m"
+    ],
+    "answer": 2,
+    "solution": "等值反向的兩個力合力為零，卻因作用線沒有重合而形成力偶。力偶大小取單支力乘兩條平行作用線的垂直間距；若從中間取矩，兩邊各用一半力臂但同方向累加。此題不是材料抗彎強度計算。",
+    "explanation": "等值反向的兩個力合力為零，卻因作用線沒有重合而形成力偶。力偶大小取單支力乘兩條平行作用線的垂直間距；若從中間取矩，兩邊各用一半力臂但同方向累加。此題不是材料抗彎強度計算。",
+    "optionExplanations": [
+      "把兩力的大小先加倍，重複計算。",
+      "毫米未換為公尺。",
+      "正確：十八千牛乘零點一一公尺。",
+      "只算中點其中一側的矩。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-11-022，預鑄板件接合帶靜力與循環試驗（含建築預鑄板先例）",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/11022/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2823",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2823,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "假想兩支伸入微型接合帶的筋各有獨立應變錶。以線彈性估計每支筋軸力為軸向應變乘該筋軸剛度 EA。若同一截面分別讀到 400 與 250 με，兩筋的 EA 相同，第一支軸力為第二支幾倍？",
+    "options": [
+      "2.60 倍",
+      "1.60 倍",
+      "0.625 倍",
+      "1.00 倍"
+    ],
+    "answer": 1,
+    "solution": "本題目只轉換相同材料和截面條件下的兩筆應變。兩支筋的軸剛度數值和微應變的倍率在比值中相消，所以軸力之比就是兩應變之比。因為接合帶還可能有其他共同傳力路徑，這個比值不表示兩筋合計必等於全部接頭內力。",
+    "explanation": "本題目只轉換相同材料和截面條件下的兩筆應變。兩支筋的軸剛度數值和微應變的倍率在比值中相消，所以軸力之比就是兩應變之比。因為接合帶還可能有其他共同傳力路徑，這個比值不表示兩筋合計必等於全部接頭內力。",
+    "optionExplanations": [
+      "將應變合計後才除以第二支。",
+      "正確：四百除以二百五十。",
+      "把第一與第二支的比值倒置。",
+      "相同軸剛度並不表示量到的應變相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-19-011，現澆 UHPC 接合：預鑄構件界面與非接觸搭接研究",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-19-011_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2824",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2824,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "假想預鑄接合試片左界面、帶體、右界面三區，沿同一量測線兩端依序讀到 0.06、0.14、0.10 mm 的同向變位差。若三區無重疊，整體標距的變位差為何？",
+    "options": [
+      "0.30 mm",
+      "0.14 mm",
+      "0.24 mm",
+      "0.04 mm"
+    ],
+    "answer": 0,
+    "solution": "整體量線跨過三個相鄰區段時，可按坐標順序把每區端點差加總。中間重複出現的座標在相減中會消掉，留下最左端和最右端差值。題目已指定局部變位方向一致，故不需要再從總值抵銷任何一段。",
+    "explanation": "整體量線跨過三個相鄰區段時，可按坐標順序把每區端點差加總。中間重複出現的座標在相減中會消掉，留下最左端和最右端差值。題目已指定局部變位方向一致，故不需要再從總值抵銷任何一段。",
+    "optionExplanations": [
+      "正確：三區變位差作帶符號加總。",
+      "只計了帶體本身。",
+      "漏掉左界面位移。",
+      "擅自以反向方式去扣除右界面位移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-11-022，預鑄板件接合帶靜力與循環試驗（含建築預鑄板先例）",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/11022/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2825",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2825,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "一個接合帶教學模型中，同一界面的平行方向 0.12 mm 滑移及法向 0.05 mm 張開皆由分軸儀器量得。若只問相對位移向量長度是多少？",
+    "options": [
+      "0.07 mm",
+      "0.12 mm",
+      "0.13 mm",
+      "0.17 mm"
+    ],
+    "answer": 2,
+    "solution": "滑移和張開不是同一直線上的兩個作用，它們分別平行和垂直接合面。先寫出方向互相正交的位移分量，再用直角三角形的關係求合向量長度。若要描述接面如何運動，仍應另外保留張開量及滑移量，合量無法告知兩者分配。",
+    "explanation": "滑移和張開不是同一直線上的兩個作用，它們分別平行和垂直接合面。先寫出方向互相正交的位移分量，再用直角三角形的關係求合向量長度。若要描述接面如何運動，仍應另外保留張開量及滑移量，合量無法告知兩者分配。",
+    "optionExplanations": [
+      "用一般相減將方向誤當平行。",
+      "僅取了平行於接面的分量。",
+      "正確：零點一二與零點零五平方相加再開根。",
+      "把兩個正交分量沿同向相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-11-022，預鑄板件接合帶靜力與循環試驗（含建築預鑄板先例）",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/11022/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2826",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2826,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "兩支用於接合帶的材料小棒，同尺寸且同邊界。甲在一次壓縮試驗峰值較高；乙在另一次直接拉伸試驗有穩定的裂後反力。只看這兩筆資料，可如何比較它們作為接合帶跨裂拉力的材料證據？",
+    "options": [
+      "甲壓縮峰值較高，所以已證明跨裂拉力較高",
+      "乙有裂後拉力，所以已證明兩側界面都永不脫離",
+      "任一材料小棒試驗都等同兩塊板接合的整體試驗",
+      "直接拉伸裂後資料與該問題更直接，仍不可單憑此判定整個接頭"
+    ],
+    "answer": 3,
+    "solution": "抗壓試片記錄的是受壓行為，不能拿高壓縮峰值取代裂後拉力測量。直接拉伸讀值切合材料跨裂拉力，但兩側板與澆帶之間還有界面與筋材的互動，所以局部材料證據與整體接頭證據仍是不同層次。",
+    "explanation": "抗壓試片記錄的是受壓行為，不能拿高壓縮峰值取代裂後拉力測量。直接拉伸讀值切合材料跨裂拉力，但兩側板與澆帶之間還有界面與筋材的互動，所以局部材料證據與整體接頭證據仍是不同層次。",
+    "optionExplanations": [
+      "不同應力方向的性能不能互換。",
+      "材料內的拉力證據並不直接量界面。",
+      "材料試件與接頭組件所包含的機制不同。",
+      "正確：拉伸方向吻合問題且保留尺度限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-11-022，預鑄板件接合帶靜力與循環試驗（含建築預鑄板先例）",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/11022/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2827",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2827,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "課堂假設一條接合帶長 800 mm，兩個觀測點刻在同一側邊緣，其中點明確沒有跨界面。兩點間距由 800.000 變為 800.120 mm。名義線應變是多少？",
+    "options": [
+      "150 με",
+      "0.15 με",
+      "960 με",
+      "1500 με"
+    ],
+    "answer": 0,
+    "solution": "名義線應變取標距的長度變化除以初始標距。兩個長度取同一單位，得到無因次數，再乘一百萬換成微應變。量線沒有跨界面，故讀值只描述帶內材料沿該量測線的平均變形，不能代替界面或鋼筋滑移。",
+    "explanation": "名義線應變取標距的長度變化除以初始標距。兩個長度取同一單位，得到無因次數，再乘一百萬換成微應變。量線沒有跨界面，故讀值只描述帶內材料沿該量測線的平均變形，不能代替界面或鋼筋滑移。",
+    "optionExplanations": [
+      "正確：零點一二除八百後乘一百萬。",
+      "以千分之一而非百萬分之一表示。",
+      "誤將標距用乘法引入，未取比。",
+      "多乘了一個十倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-11-022，預鑄板件接合帶靜力與循環試驗（含建築預鑄板先例）",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/11022/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2828",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2828,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "在忽略彎曲、兩區段串聯且軸力相同的教學試條，預鑄部與後澆帶軸向長度分別為 300、60 mm，截面相同；後澆帶彈性模數是預鑄部兩倍。只問後澆帶伸長與預鑄部伸長比值。",
+    "options": [
+      "0.20",
+      "0.40",
+      "2.50",
+      "0.10"
+    ],
+    "answer": 3,
+    "solution": "每段在共同軸力下的伸長和長度成正比，並和彈性模數及截面積成反比。把後澆帶的伸長除以預鑄部的伸長時，共同軸力和截面相消。後澆帶較短且模數較高，兩個條件都使它的伸長比預鑄部小。",
+    "explanation": "每段在共同軸力下的伸長和長度成正比，並和彈性模數及截面積成反比。把後澆帶的伸長除以預鑄部的伸長時，共同軸力和截面相消。後澆帶較短且模數較高，兩個條件都使它的伸長比預鑄部小。",
+    "optionExplanations": [
+      "只比較段長，漏掉模數。",
+      "模數比誤作正比乘入。",
+      "比值不應因較短且較剛之段成為大於一。",
+      "正確：長度比零點二再除模數比二。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-19-011，現澆 UHPC 接合：預鑄構件界面與非接觸搭接研究",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-19-011_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2829",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2829,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "紙上模型把接合帶內兩種獨立的拉力機制畫成共享同一對端點。任一時刻二者的力作用線相同，並且拉力皆向同側。當一項提供 7 kN、另一項 5 kN，總拉力為多少？",
+    "options": [
+      "35 kN",
+      "12 kN",
+      "2 kN",
+      "6 kN"
+    ],
+    "answer": 1,
+    "solution": "同一對端點的兩個力路徑在圖中並列，若兩項分力作用方向相同，端點受到的總力就是兩者相加。題目已直接提供各機制在同一時刻的力，不需要自選各機制的相對剛度，也不能把兩項差值當成它們的共同合力。",
+    "explanation": "同一對端點的兩個力路徑在圖中並列，若兩項分力作用方向相同，端點受到的總力就是兩者相加。題目已直接提供各機制在同一時刻的力，不需要自選各機制的相對剛度，也不能把兩項差值當成它們的共同合力。",
+    "optionExplanations": [
+      "力相乘並不是合力。",
+      "正確：兩條同向力路徑的分力相加。",
+      "用相減誤把同側力當反向。",
+      "把合力錯算成兩個輸入的平均。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-19-011，現澆 UHPC 接合：預鑄構件界面與非接觸搭接研究",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-19-011_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2830",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2830,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "在接合帶研究的教學版驗證表中，兩個接面先後施加相同總力，兩個接面名義面積分別為 240、480 mm²。只問第一個接面至第二個接面的名義平均應力比（第一除以第二），而非極限。",
+    "options": [
+      "1：1",
+      "4：1",
+      "2：1",
+      "1：2"
+    ],
+    "answer": 2,
+    "solution": "兩個接面採用相同的總力作分子，因此其名義平均應力比，只由分母名義面積的反比例決定。較小面積分配到相同作用時，其平均名義應力較大。這並非說實際接面每一點都受同等應力，亦不能拿它直接判定哪一面可承受較大總力。",
+    "explanation": "兩個接面採用相同的總力作分子，因此其名義平均應力比，只由分母名義面積的反比例決定。較小面積分配到相同作用時，其平均名義應力較大。這並非說實際接面每一點都受同等應力，亦不能拿它直接判定哪一面可承受較大總力。",
+    "optionExplanations": [
+      "同總力但面積不相同。",
+      "面積不需平方代入。",
+      "正確：面積較小的一方之名義平均值是兩倍。",
+      "把反比誤作正比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-19-011，現澆 UHPC 接合：預鑄構件界面與非接觸搭接研究",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-19-011_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2831",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2831,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "比較兩個假想接合帶報告，甲稱「兩側界面未見可辨識相對滑移」，乙稱「接合帶內嵌鋼筋未見可辨識相對滑移」。哪一項對兩份報告比較最合適？",
+    "options": [
+      "兩句皆指預鑄板整體撓度",
+      "兩者必然同一，只需保留較短一句",
+      "甲的結論必已包括乙的測量",
+      "各自觀察不同接觸組合，不能視為同一個測量值"
+    ],
+    "answer": 3,
+    "solution": "接合帶上的滑移可出現在不同材料交界，也可出現在鋼筋與它周圍材料之間。甲描述的是預鑄板與後澆帶的交界；乙描述的是筋和澆置材的接觸。即便二者本次均未見明顯變化，其觀察範圍與潛在傳力機制仍不相同。",
+    "explanation": "接合帶上的滑移可出現在不同材料交界，也可出現在鋼筋與它周圍材料之間。甲描述的是預鑄板與後澆帶的交界；乙描述的是筋和澆置材的接觸。即便二者本次均未見明顯變化，其觀察範圍與潛在傳力機制仍不相同。",
+    "optionExplanations": [
+      "滑移不等於板的整體撓度。",
+      "描述的是兩組不同材料接觸。",
+      "甲的界面觀測未必包含鋼筋。",
+      "正確：先辨認兩則敘述各自所指的接觸面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-19-011，現澆 UHPC 接合：預鑄構件界面與非接觸搭接研究",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-19-011_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2832",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2832,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "研究員拿兩個混凝土圖例說明：甲是連接預鑄板的後澆接合帶，乙是在同一塊既有樓板上表面覆澆薄層。下列哪一項用語分辨最有用？",
+    "options": [
+      "只要甲的材料相同，就不須畫接合面",
+      "甲的主問題之一是跨兩板接縫傳力；乙另有上下層界面共同工作問題",
+      "兩者總是一種構造，只是不同照片角度",
+      "只要兩者均含纖維，就可使用完全相同的接面模型"
+    ],
+    "answer": 1,
+    "solution": "判讀混凝土組件時不能只看材料名稱。預鑄板之間的窄帶連接兩件原先分開的板，覆層則位在原構件表面並沿其面形成另一類界面。先確認相對位置及主要力流，才能選擇合適的試驗與分析模型。",
+    "explanation": "判讀混凝土組件時不能只看材料名稱。預鑄板之間的窄帶連接兩件原先分開的板，覆層則位在原構件表面並沿其面形成另一類界面。先確認相對位置及主要力流，才能選擇合適的試驗與分析模型。",
+    "optionExplanations": [
+      "後澆與既有板之間仍有界面。",
+      "正確：按幾何及力流區分兩種類型。",
+      "題設幾何及接面配置不同。",
+      "纖維種類不能決定兩者具有相同傳力面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-19-011，現澆 UHPC 接合：預鑄構件界面與非接觸搭接研究",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-19-011_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2833",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2833,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "教學接合試片的一條量測線，從左側預鑄板跨到右側預鑄板。報告註明此量線位在試片上表面，下列哪一項是可靠結論？",
+    "options": [
+      "該值可直接當成全部板厚的平均剪應力",
+      "單一量線會即時指出全部裂紋的位置",
+      "它只測該側量線的跨縫相對運動，另一面仍須獨立判讀",
+      "一側開口多少就證明上下表面同量開口"
+    ],
+    "answer": 2,
+    "solution": "量測計的兩端固定在哪裡，就告訴我們位移資料代表哪兩點的距離變化。彎曲、局部轉動或其他機制都可能使相反表面的量測不同。若只有一條量線，應限定結論於其所在位置及方向，不應視為全厚的分布資料。",
+    "explanation": "量測計的兩端固定在哪裡，就告訴我們位移資料代表哪兩點的距離變化。彎曲、局部轉動或其他機制都可能使相反表面的量測不同。若只有一條量線，應限定結論於其所在位置及方向，不應視為全厚的分布資料。",
+    "optionExplanations": [
+      "位移與應力是不同的物理量。",
+      "單一距離差無法定位所有裂紋。",
+      "正確：把測點可觀察到的資料和厚度內推論分開。",
+      "缺乏上下表面的相容假設或量測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-11-022，預鑄板件接合帶靜力與循環試驗（含建築預鑄板先例）",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/11022/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2834",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2834,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "有兩個縮尺板接縫試片，甲、乙承受同樣次數的重複載重。甲的每循環上、下限是 16、10 kN；乙是 13、7 kN。哪項可直接由資料得到？",
+    "options": [
+      "兩者載重範圍同為 6 kN，平均載重不同",
+      "甲的載重範圍必較大",
+      "乙的載重範圍必較大",
+      "只要循環次數相同，平均載重必相同"
+    ],
+    "answer": 0,
+    "solution": "對每個重複載重歷程先分別求上限減下限，再用上限與下限的平均得到中間位置。兩組範圍雖一致，甲的平均值為十三千牛而乙為十千牛。比較試驗只寫循環次數或只寫範圍，都不足以說明兩組作用條件完全相同。",
+    "explanation": "對每個重複載重歷程先分別求上限減下限，再用上限與下限的平均得到中間位置。兩組範圍雖一致，甲的平均值為十三千牛而乙為十千牛。比較試驗只寫循環次數或只寫範圍，都不足以說明兩組作用條件完全相同。",
+    "optionExplanations": [
+      "正確：各範圍皆為六千牛，平均相差三千牛。",
+      "只看最高值，未扣下限。",
+      "只看最低值，未扣上限。",
+      "循環數不決定上下限的位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-11-022，預鑄板件接合帶靜力與循環試驗（含建築預鑄板先例）",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/11022/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2835",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2835,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "某接合帶試驗的兩條應變錶各在一塊預鑄板上。即使兩錶讀數都顯示相同方向的拉應變，只用這兩個數字不能直接求出什麼？",
+    "options": [
+      "兩支錶之間的應變讀值差",
+      "跨縫兩側標點的相對開口",
+      "兩支錶的數值平均",
+      "兩支錶各自是否顯示拉伸"
+    ],
+    "answer": 1,
+    "solution": "應變錶描述各自所在位置的局部伸長比例，不是把兩塊板的標點連起來直接量跨縫距離。即使兩個局部讀值一樣，接縫仍可能呈現不同程度的相對移動。若要由應變反推開口，尚須有足夠的變形分布或跨縫量測。",
+    "explanation": "應變錶描述各自所在位置的局部伸長比例，不是把兩塊板的標點連起來直接量跨縫距離。即使兩個局部讀值一樣，接縫仍可能呈現不同程度的相對移動。若要由應變反推開口，尚須有足夠的變形分布或跨縫量測。",
+    "optionExplanations": [
+      "以兩個讀值相減即可。",
+      "正確：需要跨縫兩點位移或經證明的變形模型。",
+      "知道兩個應變值即可取平均。",
+      "題目已說兩筆都是拉伸。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-11-022，預鑄板件接合帶靜力與循環試驗（含建築預鑄板先例）",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/11022/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2836",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2836,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "同一假想試片的一支鋼筋在線彈性範圍量測。內嵌段第一、第二截面換算成的軸向拉力為 24、16 kN。只求兩截面間由周圍材料作用於鋼筋的合力大小，且該區沒有其他軸向外力。",
+    "options": [
+      "20 kN",
+      "16 kN",
+      "8 kN",
+      "40 kN"
+    ],
+    "answer": 2,
+    "solution": "把鋼筋在兩個量測截面切出來作自由體，兩端拉力沿鋼筋軸線且方向互相背離。兩拉力之差必須由該段周圍材料對筋的總作用平衡；本題沒有提供局部應力分布，因此只能求這一小段黏結作用的合力而非單點應力。",
+    "explanation": "把鋼筋在兩個量測截面切出來作自由體，兩端拉力沿鋼筋軸線且方向互相背離。兩拉力之差必須由該段周圍材料對筋的總作用平衡；本題沒有提供局部應力分布，因此只能求這一小段黏結作用的合力而非單點應力。",
+    "optionExplanations": [
+      "取平均值不是差額的平衡力。",
+      "只取第二端並遺漏第一端。",
+      "正確：兩端軸力作代數差得到八千牛。",
+      "將相背的力錯畫成同向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-19-011，現澆 UHPC 接合：預鑄構件界面與非接觸搭接研究",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-19-011_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2837",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2837,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "課堂用兩條單向站坐標記錄從左右板伸入後澆帶的鋼筋投影。沿同一 x 軸，左筋有效段為 0 至 95 mm，右筋為 35 至 120 mm。只問兩段投影的交集長，不問合格或能力。",
+    "options": [
+      "85 mm",
+      "95 mm",
+      "120 mm",
+      "60 mm"
+    ],
+    "answer": 3,
+    "solution": "投影重疊要同時位在兩個線段裡，而不是選擇較長的一支或把兩支長度相加。先找較大的左端坐標，再找較小的右端坐標，兩者相減就是共同覆蓋的長度。這只表示簡圖的幾何重疊，沒有提供任何承載判定。",
+    "explanation": "投影重疊要同時位在兩個線段裡，而不是選擇較長的一支或把兩支長度相加。先找較大的左端坐標，再找較小的右端坐標，兩者相減就是共同覆蓋的長度。這只表示簡圖的幾何重疊，沒有提供任何承載判定。",
+    "optionExplanations": [
+      "是右筋全段長度。",
+      "是左筋全段長度。",
+      "是兩支合起來覆蓋的全長。",
+      "正確：重疊從三十五至九十五毫米。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-19-011，現澆 UHPC 接合：預鑄構件界面與非接觸搭接研究",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-19-011_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2838",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2838,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "假想微型試驗的接合帶具有左、右兩個冷接面。某一組內力使左界面的法向合力為向左 10 kN，右界面為向右 10 kN，兩條作用線重合。只隔離帶體觀察，這兩股力造成什麼狀態？",
+    "options": [
+      "合力和力矩皆零，但帶體可承受內部拉力",
+      "帶體一定沒有任何內力",
+      "兩力同向而使合力為 20 kN",
+      "合力為零但必形成非零力偶"
+    ],
+    "answer": 0,
+    "solution": "把接合帶從左右板隔開，兩個箭頭的作用方向互相背離，所以外力合力為零，且因共線不形成力偶。然而在兩力作用位置之間切一個截面，就需要內力使任一半平衡；外力總和為零並不等同帶體未受力。",
+    "explanation": "把接合帶從左右板隔開，兩個箭頭的作用方向互相背離，所以外力合力為零，且因共線不形成力偶。然而在兩力作用位置之間切一個截面，就需要內力使任一半平衡；外力總和為零並不等同帶體未受力。",
+    "optionExplanations": [
+      "正確：零合力條件與有內部拉力可以並存。",
+      "忽略帶體一側自由體的力平衡。",
+      "左右作用反向，不是同向。",
+      "題目已指兩線重合，沒有力偶臂。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-19-011，現澆 UHPC 接合：預鑄構件界面與非接觸搭接研究",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-19-011_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2839",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2839,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "假想報告說「本次重複載重期間，未量得接合帶界面附近的位移變化」，但下一句說「因此帶體輕微內部裂紋一定也不存在」。這項推論主要缺少什麼？",
+    "options": [
+      "把試片類型名稱改成英文",
+      "再抄一次同一個界面量測讀值",
+      "能分辨帶體內部裂紋而不只看界面位移的觀察證據",
+      "把位移從毫米改成公分"
+    ],
+    "answer": 2,
+    "solution": "不同機制需要對應不同量測量。界面附近的相對位移可幫助觀察接面的運動，卻不一定具有識別後澆材料內部細裂紋的能力。若要排除或確認後者，須搭配合適的觀察範圍與解析度，不能從沒有量得某一讀數就推成全部機制都沒出現。",
+    "explanation": "不同機制需要對應不同量測量。界面附近的相對位移可幫助觀察接面的運動，卻不一定具有識別後澆材料內部細裂紋的能力。若要排除或確認後者，須搭配合適的觀察範圍與解析度，不能從沒有量得某一讀數就推成全部機制都沒出現。",
+    "optionExplanations": [
+      "更名不改變量測範圍。",
+      "同一讀值不能當作不同機制的第二個證據。",
+      "正確：影響推論的是量測所涵蓋的機制與解析度。",
+      "換單位不增加新的可觀測資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-11-022，預鑄板件接合帶靜力與循環試驗（含建築預鑄板先例）",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/11022/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2840",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2840,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "研究圖用粗線圈出板跨中，把濕接縫線畫在靠旁側。若跨中量到整體撓度，哪項補充最能直接看出接合帶在撓度中的局部參與？",
+    "options": [
+      "只保留另一塊板的外觀照片",
+      "把跨中讀值改取更多小數位",
+      "只在跨中另外安裝兩支量相同方向的錶",
+      "在接帶附近規劃與跨中量測同步的兩側位移和轉動觀測"
+    ],
+    "answer": 3,
+    "solution": "跨中位移反映一整片試體和支承共同工作，不能自己分離局部接帶的變形。要判讀接頭局部參與，宜在接合帶兩側安置獨立觀察範圍，並把資料與同步整體讀值的荷載時刻對齊。增加全局讀值的精度，仍不會新增局部觀察位置。",
+    "explanation": "跨中位移反映一整片試體和支承共同工作，不能自己分離局部接帶的變形。要判讀接頭局部參與，宜在接合帶兩側安置獨立觀察範圍，並把資料與同步整體讀值的荷載時刻對齊。增加全局讀值的精度，仍不會新增局部觀察位置。",
+    "optionExplanations": [
+      "外觀照片未提供跨縫運動。",
+      "格式精度不能補足空間資料。",
+      "仍然只觀測跨中而不跨接帶。",
+      "正確：同步量兩側局部運動，才可辨認相對變形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-11-022，預鑄板件接合帶靜力與循環試驗（含建築預鑄板先例）",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/11022/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2841",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2841,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "假想一組板接頭，在所示觀測截面上、下方兩支量線分別讀到跨縫開口 +0.24 與 +0.08 mm，兩錶垂直間距 160 mm。若題設開口隨高度線性變化，兩側板的小相對轉角量值約多少？",
+    "options": [
+      "0.001 rad",
+      "0.002 rad",
+      "0.0005 rad",
+      "0.16 rad"
+    ],
+    "answer": 0,
+    "solution": "先減去兩條量線讀值，消除共同的跨縫平移。兩線之間的開口差再除以其垂直間隔，得相對轉角的小角度近似。由於開口與標距同為毫米，兩者相除不必另外換成公尺；結果只表示題定量線及線性假設所對應的相對轉動。",
+    "explanation": "先減去兩條量線讀值，消除共同的跨縫平移。兩線之間的開口差再除以其垂直間隔，得相對轉角的小角度近似。由於開口與標距同為毫米，兩者相除不必另外換成公尺；結果只表示題定量線及線性假設所對應的相對轉動。",
+    "optionExplanations": [
+      "正確：零點一六毫米除以一百六十毫米。",
+      "把兩開口相加，未消除共同分量。",
+      "又額外除以二，量測間隔本身已跨兩支錶。",
+      "以毫米差值直接當成無因次角度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-11-022，預鑄板件接合帶靜力與循環試驗（含建築預鑄板先例）",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/11022/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2842",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2842,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄樓板與 UHPC 後澆接合帶",
+    "question": "某縮尺接合試體僅做過單方向的靜力逐級加載。報告卻打算寫「已驗證不同方向的多次反覆載重反應」。哪個寫法較嚴謹？",
+    "options": [
+      "把試驗名稱換成循環試驗即可對應",
+      "只說查得本組試驗的單一方向靜力反應，反覆及其他方向須另有證據",
+      "單次力等於同方向一萬次力的全部歷程",
+      "靜力峰值若高就能涵蓋所有方向"
+    ],
+    "answer": 1,
+    "solution": "試驗結論的範圍應與試驗施加過的載重路徑一致。單調靜力曲線沒有量測卸載、反轉或重複過程中的演變；單一作用方向也沒有涵蓋其他自由度。不能只靠換名或比較峰值來宣稱完成未執行的測試。",
+    "explanation": "試驗結論的範圍應與試驗施加過的載重路徑一致。單調靜力曲線沒有量測卸載、反轉或重複過程中的演變；單一作用方向也沒有涵蓋其他自由度。不能只靠換名或比較峰值來宣稱完成未執行的測試。",
+    "optionExplanations": [
+      "改名稱不會改變資料。",
+      "正確：避免超出載重歷程及作用方向。",
+      "一次試驗沒有週次累積紀錄。",
+      "最大值不涵蓋不同方向的傳力機制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA-HRT-11-022，預鑄板件接合帶靜力與循環試驗（含建築預鑄板先例）",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/11022/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
