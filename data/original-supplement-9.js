@@ -3699,5 +3699,3713 @@ if (typeof originalBank !== "undefined" && originalBank.length === 10841) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3040",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3040,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁掛不鏽鋼長型洗手槽裝配",
+    "question": "壁掛長型洗手槽掛上牆面掛片後，槽背上緣只是靠在掛片的外表，沒有鉤入。哪項判定正確？",
+    "options": [
+      "依原廠圖重查槽背緣的實際掛接，而不是只看槽體已靠牆",
+      "靠牆沒有晃動即可",
+      "用裝飾膠把差異遮住即可",
+      "先裝水龍頭就能把槽體拉入掛片"
+    ],
+    "answer": 0,
+    "solution": "壁掛不鏽鋼洗手槽的板件不只要放在正確高度，槽背緣還須與牆面掛片形成實際接合。看似靠牆未必表示已到規定位置，應在固定與配管前確認槽背和掛片的接合情況。",
+    "explanation": "壁掛不鏽鋼洗手槽的板件不只要放在正確高度，槽背緣還須與牆面掛片形成實際接合。看似靠牆未必表示已到規定位置，應在固定與配管前確認槽背和掛片的接合情況。",
+    "optionExplanations": [
+      "正確：是核定的掛接查驗介面",
+      "初看不晃仍無法證明鉤住掛片",
+      "裝飾膠不是槽體支承",
+      "水龍頭不負責使槽背入扣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Elkay｜Wall Hung Sink Installation 2000000714，安裝與保養（原廠 PDF）",
+        "url": "https://www.elkayfiles.com/care-cleaning-install-warranty-sheets/2000000714.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3041",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3041,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁掛不鏽鋼長型洗手槽裝配",
+    "question": "Elkay 壁掛長槽要在牆上完成背面上、下孔定位。工班提出以廠商照片估孔並先施工，不做實物試掛。原廠步驟怎麼安排？",
+    "options": [
+      "先按照片處理再看運氣",
+      "先在掛片上試掛實件標記背孔，再卸下處理牆孔",
+      "改從水龍頭孔位推算固定孔",
+      "掛片完全不裝便能直接按槽底決定所有孔"
+    ],
+    "answer": 1,
+    "solution": "原廠在固定牆掛片後先將槽體實物暫掛，才由槽背上及下的實際孔位標記牆面，之後取下再作固定點。這能將標記對到真實裝配位置，照片上的構件尺度或外觀不能替代這項定位。",
+    "explanation": "原廠在固定牆掛片後先將槽體實物暫掛，才由槽背上及下的實際孔位標記牆面，之後取下再作固定點。這能將標記對到真實裝配位置，照片上的構件尺度或外觀不能替代這項定位。",
+    "optionExplanations": [
+      "照片不能反映所裝掛片與槽的相對孔位",
+      "正確：按照原廠指定試掛與標記順序",
+      "龍頭孔與牆面固定位置是不同介面",
+      "未取得牆掛點基準，不能替代實際定位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Elkay｜Wall Hung Sink Installation 2000000714，安裝與保養（原廠 PDF）",
+        "url": "https://www.elkayfiles.com/care-cleaning-install-warranty-sheets/2000000714.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3042",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3042,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁掛不鏽鋼長型洗手槽裝配",
+    "question": "已在位置上試掛廠製長槽，後方施工圖卻只畫裝修板，沒有標出原廠要求穿入的立柱或背襯。下一步？",
+    "options": [
+      "裝修板厚就同時當核定背襯",
+      "只比槽體自重與掛片尺寸",
+      "在封牆前核對固定件落在合宜的骨架或背襯，必要時調整細部",
+      "只增加表面縫隙的密封膠"
+    ],
+    "answer": 2,
+    "solution": "Elkay 安裝說明將洗手槽重新掛上後的牆面固定，指向可用的立柱或背襯。裝修板是外露材料，不能自動被當成核定支承；如果封牆前不查固定位置，之後孔可能只落在面板或空腔。",
+    "explanation": "Elkay 安裝說明將洗手槽重新掛上後的牆面固定，指向可用的立柱或背襯。裝修板是外露材料，不能自動被當成核定支承；如果封牆前不查固定位置，之後孔可能只落在面板或空腔。",
+    "optionExplanations": [
+      "厚度不能代替核定支承及固定能力",
+      "只量外觀件沒有驗證固定點落在何處",
+      "正確：依牆骨和背襯實體完成固定的證明",
+      "表面膠未提供核定連接"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Elkay｜Wall Hung Sink Installation 2000000714，安裝與保養（原廠 PDF）",
+        "url": "https://www.elkayfiles.com/care-cleaning-install-warranty-sheets/2000000714.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3043",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3043,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁掛不鏽鋼長型洗手槽裝配",
+    "question": "業主提供的槽體包裝清單列有牆掛片及不鏽鋼支架，承包商說所有因不同牆體需要的固定五金一定都隨箱。怎麼備料？",
+    "options": [
+      "只核收單據，不查牆況",
+      "牆面所有位置一律使用同一五金",
+      "把臨時包裝件當成正式固定件",
+      "區分隨產品的掛件和要按實際牆況另行核配的五金"
+    ],
+    "answer": 3,
+    "solution": "產品單列出槽本身的掛片與支架，而原廠安裝文件另指出部分牆面固定五金不在包裝內。備料會議應把槽體配件與工程依材面、背襯選配的固定件分列，以免到了試掛時才發現缺件或用錯。",
+    "explanation": "產品單列出槽本身的掛片與支架，而原廠安裝文件另指出部分牆面固定五金不在包裝內。備料會議應把槽體配件與工程依材面、背襯選配的固定件分列，以免到了試掛時才發現缺件或用錯。",
+    "optionExplanations": [
+      "收據不會說明需要哪種牆面固定",
+      "不同牆體的支承和固定方式須查",
+      "包裝材料不是可核定固定組件",
+      "正確：保留清單分工可逐項確認"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Elkay｜Wall Hung Sink Installation 2000000714，安裝與保養（原廠 PDF）",
+        "url": "https://www.elkayfiles.com/care-cleaning-install-warranty-sheets/2000000714.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3044",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3044,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁掛不鏽鋼長型洗手槽裝配",
+    "question": "Elkay 原廠說開工前檢查壁掛槽到貨是否受損。工班到貨時發現槽背掛邊摺傷，欲先安裝再用密封膠遮住。如何處理？",
+    "options": [
+      "先暫停該件安裝、確認受損掛邊及依核定程序處置",
+      "表面塗色後不須查掛邊",
+      "只換水龍頭便可補回槽背摺傷",
+      "槽面為不鏽鋼所以已摺傷仍可無條件使用"
+    ],
+    "answer": 0,
+    "solution": "槽背掛邊與牆掛片要相互接合，摺傷不只改變外觀，也可能使實際掛合偏離原廠構造。進貨檢查應在吊掛前記下損傷及位置，由核定程序確認是否須換件，不應把膠或飾板當成修復。",
+    "explanation": "槽背掛邊與牆掛片要相互接合，摺傷不只改變外觀，也可能使實際掛合偏離原廠構造。進貨檢查應在吊掛前記下損傷及位置，由核定程序確認是否須換件，不應把膠或飾板當成修復。",
+    "optionExplanations": [
+      "正確：保留出貨受損查驗及鈑邊狀況",
+      "漆色不能恢復實際掛接形狀",
+      "龍頭不處理槽背相對位置",
+      "材料名稱不能保證受損截面可用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Elkay｜Wall Hung Sink Installation 2000000714，安裝與保養（原廠 PDF）",
+        "url": "https://www.elkayfiles.com/care-cleaning-install-warranty-sheets/2000000714.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3045",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3045,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁掛不鏽鋼長型洗手槽裝配",
+    "question": "Just 60 吋壁掛長槽的圖面外寬為 1,524 毫米、槽內寬 1,448 毫米。假設內外左右完全對稱，從外左側到槽內左側的水平距是多少？",
+    "options": [
+      "76 毫米",
+      "38 毫米",
+      "1,486 毫米",
+      "152 毫米"
+    ],
+    "answer": 1,
+    "solution": "圖示分開標示外寬和槽內可用寬。兩者先相減得到七十六毫米；在本題左右對稱的假設下，再除以二得到單側三十八毫米。這只說明橫向尺寸，不是實物鋼板厚度或核定安裝淨距。",
+    "explanation": "圖示分開標示外寬和槽內可用寬。兩者先相減得到七十六毫米；在本題左右對稱的假設下，再除以二得到單側三十八毫米。這只說明橫向尺寸，不是實物鋼板厚度或核定安裝淨距。",
+    "optionExplanations": [
+      "這是兩側合計寬度差",
+      "正確：符合題設對稱下的單側距離",
+      "平均兩寬不是單側扣除值",
+      "將該差值又乘了二"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Just Manufacturing｜JHADA6020-S-CP-J 壁掛長槽規格與施工圖下載入口",
+        "url": "https://www.justmfg.com/products/sinks/wall-mount-sinks/jhada6020-s-cp-j"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3046",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3046,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁掛不鏽鋼長型洗手槽裝配",
+    "question": "一款 Just 壁掛槽的進料單用「排水口 89 毫米」作為整段排水管的管徑。怎麼審查這份銜接資料？",
+    "options": [
+      "焊上 89 毫米長的管就代表相同管徑",
+      "只要水龍頭能啟停就不需查下方管路",
+      "把槽口、排水配件和工程下游管路各自尺寸分開核對",
+      "以槽外觀的背牆寬度當成管徑"
+    ],
+    "answer": 2,
+    "solution": "規格表的八十九毫米是槽底排水開口的產品尺寸，不是整支接管的普遍管徑。竣工要分清楚槽口接得上什麼排水件，而該件的出口和下游管線又各應按核定的施工圖與實物驗證。",
+    "explanation": "規格表的八十九毫米是槽底排水開口的產品尺寸，不是整支接管的普遍管徑。竣工要分清楚槽口接得上什麼排水件，而該件的出口和下游管線又各應按核定的施工圖與實物驗證。",
+    "optionExplanations": [
+      "長度不能代替直徑和接頭配置",
+      "水龍頭是供水端而非排水接口",
+      "正確：完整查到構件間的接合及尺寸轉換",
+      "背牆尺度不等於排水尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Just Manufacturing｜JHADA4820-2S1H-J 壁掛長槽規格與施工圖下載入口",
+        "url": "https://www.justmfg.com/products/sinks/wall-mount-sinks/jhada4820-2s1h-j"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3047",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3047,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁掛不鏽鋼長型洗手槽裝配",
+    "question": "原廠長槽俯視圖標示中央排水，但現場預留排水的高度與左右位置由不同班組放樣。哪張圖最應優先整合？",
+    "options": [
+      "以洗手槽外觀正視圖取代所有配管",
+      "保留地坪顏色圖供查",
+      "以配管班採購單的總數代表所有位置",
+      "合併槽底中心點、距後緣偏移、下方支架與預留給排水位置的圖"
+    ],
+    "answer": 3,
+    "solution": "「中央」通常可描述槽在長向的位置，仍要另外知道從後緣量到排水孔多深，及其下方會遇到的支架、牆口。用平面與剖面把設備和管路畫在同一基準，可以在試掛前查出碰撞與位置不合。",
+    "explanation": "「中央」通常可描述槽在長向的位置，仍要另外知道從後緣量到排水孔多深，及其下方會遇到的支架、牆口。用平面與剖面把設備和管路畫在同一基準，可以在試掛前查出碰撞與位置不合。",
+    "optionExplanations": [
+      "正視圖不提供牆面深度",
+      "顏色只影響外部飾材",
+      "件數不表示排水及支架坐標",
+      "正確：把給排水和整套設備幾何同圖檢查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Just Manufacturing｜JHADA4820-2S1H-J 壁掛長槽規格與施工圖下載入口",
+        "url": "https://www.justmfg.com/products/sinks/wall-mount-sinks/jhada4820-2s1h-j"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3048",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3048,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁掛不鏽鋼長型洗手槽裝配",
+    "question": "同一案訂兩套外形相同的長槽，甲是 60 吋六孔配置，乙是 60 吋三孔配置。工班看外寬相同就交換兩區的水龍頭。哪項重查最重要？",
+    "options": [
+      "把放線依龍頭孔數、孔距與指定配套重新分開核對",
+      "外寬相同即可共用所有配件",
+      "每座多餘孔都以任何填料永久封死",
+      "只看排水口大小，不核對背面孔群"
+    ],
+    "answer": 0,
+    "solution": "產品長寬相同仍可能提供不同的龍頭孔群配置，各組龍頭有其對應的固定與給水要求。材料管理應按完整型號和孔位圖查配件，不能只憑外寬相同交換，否則會讓實際安裝的孔距與數量不符。",
+    "explanation": "產品長寬相同仍可能提供不同的龍頭孔群配置，各組龍頭有其對應的固定與給水要求。材料管理應按完整型號和孔位圖查配件，不能只憑外寬相同交換，否則會讓實際安裝的孔距與數量不符。",
+    "optionExplanations": [
+      "正確：孔群配對是本題採購和定位要點",
+      "同寬無法證明龍頭孔位相同",
+      "任意封孔不是維持原核定配置",
+      "排水口與龍頭安裝孔是不同零件介面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Elkay｜EWMA60206 六孔壁掛多人槽",
+        "url": "https://www.elkay.com/products/sinks/installation-type/wall/ewma60206"
+      },
+      {
+        "title": "Elkay｜EWMA60203 三孔壁掛多人槽",
+        "url": "https://www.elkay.com/products/sinks/installation-type/wall/ewma60203"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3049",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3049,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁掛不鏽鋼長型洗手槽裝配",
+    "question": "60 吋壁掛槽送來的箱子寫有「6 孔」，標單卻稱「6 個洗手站」。施工前哪一項最有用？",
+    "options": [
+      "有六孔必然等於六人使用",
+      "用設備型號及龍頭組合圖核實每個站使用幾孔，不將孔數當站數",
+      "看包裝箱的把手數量決定站數",
+      "孔越多代表槽越長不用查圖"
+    ],
+    "answer": 1,
+    "solution": "一組龍頭可依產品型號占用一個或多個孔，孔數描述鈑件的加工，而使用站數是功能配置。用同一孔數就推成相同站數會讓出水件、給水配件及使用面錯配，應從核定組合反查。",
+    "explanation": "一組龍頭可依產品型號占用一個或多個孔，孔數描述鈑件的加工，而使用站數是功能配置。用同一孔數就推成相同站數會讓出水件、給水配件及使用面錯配，應從核定組合反查。",
+    "optionExplanations": [
+      "某些龍頭需多孔，不能固定一比一",
+      "正確：從實際組件配置確認分站數",
+      "包材不提供配件設計",
+      "同寬可以配置不同孔型"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Elkay｜EWMA60206 六孔壁掛多人槽",
+        "url": "https://www.elkay.com/products/sinks/installation-type/wall/ewma60206"
+      },
+      {
+        "title": "Elkay｜EWMA60203 三孔壁掛多人槽",
+        "url": "https://www.elkay.com/products/sinks/installation-type/wall/ewma60203"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3050",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3050,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁掛不鏽鋼長型洗手槽裝配",
+    "question": "長槽圖示長向出口在中央，施工以左端定位。若假設整槽保持原設方向，現場把槽沿長向右移 40 毫米，而排水預留管坐標不變，出口與原對準點差多少？",
+    "options": [
+      "左偏 40 毫米",
+      "不變，因出口是中央",
+      "右偏 40 毫米",
+      "相對牆上的預留一律右偏 20 毫米"
+    ],
+    "answer": 2,
+    "solution": "槽底排水中心與槽體為同一固定部件，整座右移四十毫米，出口相對牆體同向移同量。中央只說明相對於槽自身的位置，不能免除重新核對牆口；處理配管仍須按核定尺寸。",
+    "explanation": "槽底排水中心與槽體為同一固定部件，整座右移四十毫米，出口相對牆體同向移同量。中央只說明相對於槽自身的位置，不能免除重新核對牆口；處理配管仍須按核定尺寸。",
+    "optionExplanations": [
+      "偏移方向弄反",
+      "相對於槽中央不等於相對建築不移",
+      "正確：整槽平移等量帶動其出口",
+      "不能因出口居中把整體位移折半"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Just Manufacturing｜JHADA6020-S-CP-J 壁掛長槽規格與施工圖下載入口",
+        "url": "https://www.justmfg.com/products/sinks/wall-mount-sinks/jhada6020-s-cp-j"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3051",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3051,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁掛不鏽鋼長型洗手槽裝配",
+    "question": "進貨的長型洗手槽有整合高背擋板。窗口變更後工班只比對水槽底部寬度，未看背擋與窗台是否干涉。應優先補什麼？",
+    "options": [
+      "只比槽口徑深度與面材顏色",
+      "移除所有高背板便可視為無更動",
+      "直接以短背板的型錄尺寸驗長背型",
+      "用核定外形剖面比對背擋最高點、龍頭孔及窗台位置"
+    ],
+    "answer": 3,
+    "solution": "有些槽體標注的有效槽深和整個產品高度分開，高背擋還可能含龍頭的安裝面。預留窗口改動後要用外形高程和安裝平面共同檢查，不可從槽底尺寸推知背擋仍與窗台相容。",
+    "explanation": "有些槽體標注的有效槽深和整個產品高度分開，高背擋還可能含龍頭的安裝面。預留窗口改動後要用外形高程和安裝平面共同檢查，不可從槽底尺寸推知背擋仍與窗台相容。",
+    "optionExplanations": [
+      "深度不會控制上端高程",
+      "刪除整合背擋會改變產品",
+      "不同型號不能共用高度尺度",
+      "正確：將最高構件與相鄰窗口在同一基準核對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Just Manufacturing｜JHADA6020-S-CP-J 壁掛長槽規格與施工圖下載入口",
+        "url": "https://www.justmfg.com/products/sinks/wall-mount-sinks/jhada6020-s-cp-j"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3052",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3052,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁掛不鏽鋼長型洗手槽裝配",
+    "question": "某槽體的圖面同時列牆面掛條和下方專用支架。為讓檯面下看起來乾淨，業主要求不設下方支架。什麼審核最恰當？",
+    "options": [
+      "先確認核定的掛條和支架分工，需要更改時交正式確認，不直接拿掛條取代支架",
+      "掛條能裝上即自動足夠",
+      "改用任意加長牆面掛條即可",
+      "只比外部顏色，支架不影響使用"
+    ],
+    "answer": 0,
+    "solution": "長槽材料表提供的牆掛條及下支架屬整套設備安裝介面。若核定設計同時用兩者，就不宜因外觀而刪除，或由工班任意延長掛條代替；應核對究竟哪些位置負責定位和支承。",
+    "explanation": "長槽材料表提供的牆掛條及下支架屬整套設備安裝介面。若核定設計同時用兩者，就不宜因外觀而刪除，或由工班任意延長掛條代替；應核對究竟哪些位置負責定位和支承。",
+    "optionExplanations": [
+      "正確：保留已核定的設備支承配置及變更要求",
+      "僅已安上不能證明能替代其他連接",
+      "加長未經核定不等於同一構造",
+      "支架關乎安裝而非顏色"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Just Manufacturing｜JHADA4820-2S1H-J 壁掛長槽規格與施工圖下載入口",
+        "url": "https://www.justmfg.com/products/sinks/wall-mount-sinks/jhada4820-2s1h-j"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3053",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3053,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁掛不鏽鋼長型洗手槽裝配",
+    "question": "商用長型洗手槽改設人員使用的淨空要求，廠商型錄列某型號可按適用要求安裝，但工程在槽下加了後追加的護罩。怎麼查？",
+    "options": [
+      "型錄有文字就證明任意工地安裝合格",
+      "把實裝的支架、護罩和管線與專案核定的淨空逐項核對",
+      "只需看槽上緣高度，不查下方任何物件",
+      "護罩同色即代表符合專案"
+    ],
+    "answer": 1,
+    "solution": "產品適用聲明一般仍依照正確安裝時的條件。若現場加護罩可能改變槽下空間，正式驗收應按本案圖說和所適用要求量查實裝件，不能把另一司法管轄產品資料的表述直接當成工程合格證明。",
+    "explanation": "產品適用聲明一般仍依照正確安裝時的條件。若現場加護罩可能改變槽下空間，正式驗收應按本案圖說和所適用要求量查實裝件，不能把另一司法管轄產品資料的表述直接當成工程合格證明。",
+    "optionExplanations": [
+      "產品資料不覆蓋所有竣工組合",
+      "正確：從所選構造及新增物件實際查可用空間",
+      "單一高度沒有描述整個空間剖面",
+      "色澤不是無障礙或淨空證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Just Manufacturing｜JHADA4820-2S1H-J 壁掛長槽規格與施工圖下載入口",
+        "url": "https://www.justmfg.com/products/sinks/wall-mount-sinks/jhada4820-2s1h-j"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3054",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3054,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多人洗手槽配管、維護與查驗",
+    "question": "Bradley 同系列公共洗手槽有圓形及半圓形，圖說指定壁掛，但料表只記同一碗徑。按其產品資料要如何核對？",
+    "options": [
+      "所有圓形和半圓形都能依同一掛架施工",
+      "只查哪一款碗深較大",
+      "確認是否為原廠列可壁掛的型式，並核對牆面粗配和支承",
+      "只看槽體中央噴頭一樣就當同型"
+    ],
+    "answer": 2,
+    "solution": "原廠的 Classic 多人洗手槽同系列有不同盆形及安裝選項；壁掛並非任一碗徑款都自然相容。應依實際型號辨識牆面支承與給排水預留，不能以圓徑相同或噴頭類型接近取代施工核對。",
+    "explanation": "原廠的 Classic 多人洗手槽同系列有不同盆形及安裝選項；壁掛並非任一碗徑款都自然相容。應依實際型號辨識牆面支承與給排水預留，不能以圓徑相同或噴頭類型接近取代施工核對。",
+    "optionExplanations": [
+      "碗形和固定型式要分開確認",
+      "碗深未能辨識是否可壁掛",
+      "正確：按選定型號查整套實際介面",
+      "噴頭相似不能推論牆掛能力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bradley｜多人洗手槽產品應用與壁掛變型",
+        "url": "https://www.bradleycorp.com/applicationguides/washfountains"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3055",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3055,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多人洗手槽配管、維護與查驗",
+    "question": "原廠半圓形多人槽的排水件圖示有上方濾籃、穿越槽底的排水接頭及槽底下的墊圈和鎖帽。安裝班未裝下方墊圈，聲稱上方濾籃已到位即可。何者適當？",
+    "options": [
+      "有濾籃就代表槽底下所有零件可刪",
+      "把濾籃放到槽底下便可取代墊圈",
+      "加入任意金屬片就可以填補缺件",
+      "依原廠剖面核對完整上下裝配，不能以濾籃代替底部墊圈"
+    ],
+    "answer": 3,
+    "solution": "該排水接頭的濾籃、穿槽本體、墊圈與鎖帽在不同位置有各自作用。上端看見濾籃不足以證明槽底的接合妥當，應按選定型號的裝配圖確認襯件及接合狀態，再檢查排水接口。",
+    "explanation": "該排水接頭的濾籃、穿槽本體、墊圈與鎖帽在不同位置有各自作用。上端看見濾籃不足以證明槽底的接合妥當，應按選定型號的裝配圖確認襯件及接合狀態，再檢查排水接口。",
+    "optionExplanations": [
+      "可見濾籃無法證明下方接合已完成",
+      "任意調換位置不成立",
+      "不明金屬片未證明可取代規定組件",
+      "正確：符合原廠圖示的分部件檢查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bradley｜Classic 半圓多人洗手槽排水接頭安裝（原廠 PDF）",
+        "url": "https://media.bradleycorp.com/view/9378/Classic_Semi-Circular_Washfountain_w-Air_Valve_Control.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3056",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3056,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多人洗手槽配管、維護與查驗",
+    "question": "多人共用洗手槽的承包商給了兩張粗配圖：其中一張排水經牆，另一張經地坪。工地主張兩條管徑近似就不用確認出口方向。怎樣查核較妥？",
+    "options": [
+      "先按實際下單型號比對穿牆、穿地、止水和底下空間的介面",
+      "同管徑不必區分出口方向",
+      "把穿牆圖旋轉九十度即可套給穿地",
+      "統一在正面板畫出水口即可"
+    ],
+    "answer": 0,
+    "solution": "同系列設備可有不同的粗配環境，排水出口通過的構造及管路取向要配合圖示型式。相同管徑只描述通流尺度，不能決定管口的位置及所需空間。應按指定型號重對牆、地及設備接點。",
+    "explanation": "同系列設備可有不同的粗配環境，排水出口通過的構造及管路取向要配合圖示型式。相同管徑只描述通流尺度，不能決定管口的位置及所需空間。應按指定型號重對牆、地及設備接點。",
+    "optionExplanations": [
+      "正確：從實際排水出口到既有構造查對",
+      "管徑與出口方向是獨立資料",
+      "旋轉整張圖不能處理支承及其它粗配",
+      "正面面板圖未定位設備排水接口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bradley｜Classic 不鏽鋼多人槽配管預留圖（原廠 PDF）",
+        "url": "https://media.bradleycorp.com/view/10349/WF2703%2C_WF2704%2C_WF2705%2C_WF2708_Stainless_Steel_Classic_Washfountains.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3057",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3057,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多人洗手槽配管、維護與查驗",
+    "question": "Bradley 依手冊要求在把多人洗手設備接到供水前先沖洗管線。工班說要靠正式安裝好的出水配件放水帶走雜屑。何者較適當？",
+    "options": [
+      "一定要把特殊出水配件先裝好來攔雜物",
+      "按原廠工序在接設備前完成管線清洗，再確認供水與配合",
+      "只擦洗槽面就等於沖洗管線",
+      "等到有某站不出水才啟動清洗"
+    ],
+    "answer": 1,
+    "solution": "原廠要求連接設備前沖洗供水管，目的是先處理管內可能帶來的砂粒或施工雜物，而不是讓新配件負責過濾所有殘屑。將清洗安排在接入前，可以避免把可控制的施工污染留到竣工後查修。",
+    "explanation": "原廠要求連接設備前沖洗供水管，目的是先處理管內可能帶來的砂粒或施工雜物，而不是讓新配件負責過濾所有殘屑。將清洗安排在接入前，可以避免把可控制的施工污染留到竣工後查修。",
+    "optionExplanations": [
+      "裝配件當攔渣器可能把雜物導進設備",
+      "正確：在接設備前完成清洗符合產品流程",
+      "擦槽只能清潔槽體表面",
+      "延後會把可預防問題留給使用端"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bradley｜Classic 多人洗手槽安裝前檢查（原廠 PDF）",
+        "url": "https://site.bradleycorp.com/download/1259/wf1521.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3058",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3058,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多人洗手槽配管、維護與查驗",
+    "question": "不鏽鋼多人洗手槽完工後暫放普通鋼絲絨擦拭，隔天發現零散紅點；有人直接認定所有槽體材料已換成普通鋼。依原廠說明應先查什麼？",
+    "options": [
+      "立即刪掉本案實際不鏽鋼材質證明",
+      "只按紅點數量判定槽體為碳鋼",
+      "查清潔工具是否留下會生鏽的異金屬殘粒，再依核定方式確認材質與表面",
+      "用更多鋼絲絨把紅點磨入槽體"
+    ],
+    "answer": 2,
+    "solution": "Elkay 提醒普通鋼絲絨會掉下微小鐵粒並留在表面，這些附著物生鏽時看起來像槽材本體腐蝕。不能只看紅點便改判材料，應先查施工清潔史和材質證明，再按合適方式處理。",
+    "explanation": "Elkay 提醒普通鋼絲絨會掉下微小鐵粒並留在表面，這些附著物生鏽時看起來像槽材本體腐蝕。不能只看紅點便改判材料，應先查施工清潔史和材質證明，再按合適方式處理。",
+    "optionExplanations": [
+      "原材合規證據仍須核對，不可刪除",
+      "紅點不直接辨識槽體整體合金",
+      "正確：考慮外來顆粒造成假象並查實物",
+      "繼續用同一工具會增加污染與刮痕"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Elkay｜Wall Hung Sink Installation 2000000714，安裝與保養（原廠 PDF）",
+        "url": "https://www.elkayfiles.com/care-cleaning-install-warranty-sheets/2000000714.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3059",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3059,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多人洗手槽配管、維護與查驗",
+    "question": "驗收後清潔計畫將長槽的液體洗劑集中擠在面上，留到隔天才用水沖。依 Elkay 的保養指南哪一點應修正？",
+    "options": [
+      "讓清潔劑越久越有效，不怕影響表面",
+      "隔夜時把遠端擦乾即可",
+      "把清潔劑覆蓋住，讓它留在表面更久",
+      "用核定溫和方式清潔、充分沖掉，避免濃縮洗劑乾留"
+    ],
+    "answer": 3,
+    "solution": "不鏽鋼表面不宜長期留下清潔劑濃縮或乾掉的殘留，原廠也指出含氯鹽成分可能使表面劣化。例行交付應安排清潔後充分沖洗及擦乾，不可用停留時間長便認定清潔更有效。",
+    "explanation": "不鏽鋼表面不宜長期留下清潔劑濃縮或乾掉的殘留，原廠也指出含氯鹽成分可能使表面劣化。例行交付應安排清潔後充分沖洗及擦乾，不可用停留時間長便認定清潔更有效。",
+    "optionExplanations": [
+      "留下清潔殘留有表面受損風險",
+      "擦到其他位置未把殘留移除",
+      "覆蓋仍使清潔劑接觸表面",
+      "正確：符合保養所需的沖除及乾燥"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Elkay｜Wall Hung Sink Installation 2000000714，安裝與保養（原廠 PDF）",
+        "url": "https://www.elkayfiles.com/care-cleaning-install-warranty-sheets/2000000714.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3060",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3060,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多人洗手槽配管、維護與查驗",
+    "question": "壁掛洗手槽鋼面每天乾後都有白膜，但配管處未見漏水；清潔人員懷疑所有白膜是保護膜殘膠。按產品資料如何初步判斷？",
+    "options": [
+      "同時查水質礦物殘留與清潔紀錄，不把顏色當原因證明",
+      "不必查水來源，白膜一律是板材原漆",
+      "只要洗不掉就以強鹼長時間浸泡",
+      "只修改槽體外觀等級，不能再檢查使用水"
+    ],
+    "answer": 0,
+    "solution": "原廠維護資料指出實際水質也會影響不鏽鋼槽的外觀，水中礦物在水分蒸發後可留下白色沉積。應由出現位置、使用與清潔條件追查，再按建議清理或擦乾，不以單一色澤斷言原因。",
+    "explanation": "原廠維護資料指出實際水質也會影響不鏽鋼槽的外觀，水中礦物在水分蒸發後可留下白色沉積。應由出現位置、使用與清潔條件追查，再按建議清理或擦乾，不以單一色澤斷言原因。",
+    "optionExplanations": [
+      "正確：同一外觀可有多種來源，需要對照",
+      "未識別保護膜或礦物即不能斷定",
+      "強藥浸泡不等於適當保養",
+      "外觀等級不能釐清真實成因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Elkay｜Wall Hung Sink Installation 2000000714，安裝與保養（原廠 PDF）",
+        "url": "https://www.elkayfiles.com/care-cleaning-install-warranty-sheets/2000000714.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3061",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3061,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多人洗手槽配管、維護與查驗",
+    "question": "某 Just 48 吋長槽圖面有背面牆掛條的長槽孔。工班認為只要螺栓能穿過長孔，就可任意改變所有固定點。哪項較合理？",
+    "options": [
+      "槽孔長，固定件放在哪裡都保證可用",
+      "核對原廠所示掛條、可用調整範圍與實際背襯，不把長孔當自由錨固",
+      "將槽孔擴成任意形狀才方便",
+      "只比槽孔和表面鈑件是否同色"
+    ],
+    "answer": 1,
+    "solution": "掛條的長槽孔有助有限的定位，但它仍需配合工程核定的固定位置和背襯。不能因緊固件能穿過長孔就忽略接合條件；驗收時應按原廠掛條詳圖和實測支承查清可用位置。",
+    "explanation": "掛條的長槽孔有助有限的定位，但它仍需配合工程核定的固定位置和背襯。不能因緊固件能穿過長孔就忽略接合條件；驗收時應按原廠掛條詳圖和實測支承查清可用位置。",
+    "optionExplanations": [
+      "長孔未放寬承面及固定要求",
+      "正確：將調整界面與背後支承一起查",
+      "擴孔擅自變更實體零件",
+      "顏色不是機械接點允收資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Just Manufacturing｜JHADA4820-2S1H-J 壁掛長槽規格與施工圖下載入口",
+        "url": "https://www.justmfg.com/products/sinks/wall-mount-sinks/jhada4820-2s1h-j"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3062",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3062,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多人洗手槽配管、維護與查驗",
+    "question": "某多人長槽外觀和料表一致，卻漏了原核定的出水件套裝。承包商說出水件不在同一鋼體上出廠，就不必合併檢查。如何處理？",
+    "options": [
+      "槽面本體合格即表示配件都在",
+      "只核發票而不做實物交接",
+      "按完整套組型號逐一確認槽體、已指定的龍頭與排水件，不只簽槽本身",
+      "將任何配件名稱寫上去就視為到貨"
+    ],
+    "answer": 2,
+    "solution": "有些產品是單槽體，另一種則是包含龍頭及排水件的安裝套裝。工作界面需看到採購的完整構成，才不會槽已上牆卻缺配管或配件。理貨時以核定套件與出貨件對照比只看鈑件外表可靠。",
+    "explanation": "有些產品是單槽體，另一種則是包含龍頭及排水件的安裝套裝。工作界面需看到採購的完整構成，才不會槽已上牆卻缺配管或配件。理貨時以核定套件與出貨件對照比只看鈑件外表可靠。",
+    "optionExplanations": [
+      "外觀只有槽體位於眼前",
+      "發票不能直接驗證來貨完整",
+      "正確：區分單體產品及成套交付",
+      "品名只是文字，並未證明已交貨"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Elkay｜EWMA4820C 壁掛洗手槽龍頭及排水件組合",
+        "url": "https://www.elkay.com/products/sinks/materials/stainless-steel/ewma4820c"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3063",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3063,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多人洗手槽配管、維護與查驗",
+    "question": "兩台同系列多人洗手槽，一台原定由牆內給水，一台改從上方明管供水。設計方欲共用同張粗配圖且不標分區。哪項處置適當？",
+    "options": [
+      "只要槽內出水，所有預留位置可用同一張標示",
+      "兩台槽的鋼面一致代表管路相同",
+      "改把上方管藏在假牆即可視為相同",
+      "按各給水預留軸向及型式分圖核對槽內接合空間"
+    ],
+    "answer": 3,
+    "solution": "原廠半圓形洗手槽的粗配示例同系列可採不同供水方向，外觀近似不表示接管位置相同。放線前應逐台提供正確的路由和接合位置，避免某一組現場被迫折管、拆飾面或和維護區互相干涉。",
+    "explanation": "原廠半圓形洗手槽的粗配示例同系列可採不同供水方向，外觀近似不表示接管位置相同。放線前應逐台提供正確的路由和接合位置，避免某一組現場被迫折管、拆飾面或和維護區互相干涉。",
+    "optionExplanations": [
+      "供水方向決定實際孔槽與空間需求",
+      "鋼面外觀與粗配路徑無等價",
+      "隱藏管線仍要對應正確接口",
+      "正確：保留型式差異並使各區施工可定位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bradley｜Classic 不鏽鋼多人槽配管預留圖（原廠 PDF）",
+        "url": "https://media.bradleycorp.com/view/10349/WF2703%2C_WF2704%2C_WF2705%2C_WF2708_Stainless_Steel_Classic_Washfountains.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3064",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3064,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多人洗手槽配管、維護與查驗",
+    "question": "訂製槽報表寫「14 gauge、304、不鏽鋼緞面」。驗收員把 14 gauge 和 304 都當成外觀等級，只拿緞面樣品比色。哪個修正最好？",
+    "options": [
+      "按各欄分別核對板料規格、材料牌號與表面處理",
+      "只比亮度就能同時辨識合金品種與板料規格",
+      "304 表示每座有三百零四個固定點",
+      "緞面一樣即可忽略批次文件與基材"
+    ],
+    "answer": 0,
+    "solution": "原廠槽體規格分列鈑料碼、三零四不鏽鋼及緞面處理；前兩項說明材料本體而不是飾面亮度。驗收應按核定的板料與牌號資料，另查表面樣，不能想像相同紋理等於相同材質。",
+    "explanation": "原廠槽體規格分列鈑料碼、三零四不鏽鋼及緞面處理；前兩項說明材料本體而不是飾面亮度。驗收應按核定的板料與牌號資料，另查表面樣，不能想像相同紋理等於相同材質。",
+    "optionExplanations": [
+      "正確：把三種獨立資訊各自與原規格比對",
+      "目視亮度不能推知金屬牌號或規格",
+      "牌號與螺栓數量沒有關聯",
+      "外表相似未證明交付材料按核定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Elkay 原廠商用產品手冊：多人洗手槽板料、材質和表面規格",
+        "url": "https://europe.elkay.com/content/dam/intleuropev2/resources/catalogs/f-4932_elkay_international_commercial_product_guide.pdf#page=145"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3065",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3065,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多人洗手槽配管、維護與查驗",
+    "question": "多台洗手槽接通給水後，工班只試最靠近進水支管的一個龍頭便寫「全槽可運轉」。查驗如何更有說服力？",
+    "options": [
+      "一次出水可代表同供水支管上的所有出水站",
+      "按站實測並確認共同槽底排水及相接處有無異常",
+      "只核整座槽體長度與背板位置",
+      "挑水量最大的一站當全部測試紀錄"
+    ],
+    "answer": 1,
+    "solution": "多人槽可由不同出水配件服務各站，某一站出水並不能證明其他器具及各自連接都正常。應逐站按核定試運轉，且分開看共同集水與排水介面，使交付記錄可查任一出水端。",
+    "explanation": "多人槽可由不同出水配件服務各站，某一站出水並不能證明其他器具及各自連接都正常。應逐站按核定試運轉，且分開看共同集水與排水介面，使交付記錄可查任一出水端。",
+    "optionExplanations": [
+      "過度推廣單站結果",
+      "正確：同時涵蓋各站及共用排水",
+      "裝配尺寸與實際供排水功能不同",
+      "只測最強一站會漏掉其餘缺失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Elkay｜EWMA4820C 壁掛洗手槽龍頭及排水件組合",
+        "url": "https://www.elkay.com/products/sinks/materials/stainless-steel/ewma4820c"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3066",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3066,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多人洗手槽配管、維護與查驗",
+    "question": "重整商用洗手區，舊型 48 吋長槽本身無瀝水翼板，新採購方將旁邊獨立乾燥台移除，說任何長槽本身一定都有翼板。如何查？",
+    "options": [
+      "每個長槽都有翼板可替代",
+      "只有使用水的流量才會影響能否瀝水",
+      "檢查實際型號是否含瀝水翼板，再依功能需求核對相鄰附件",
+      "以增加水槽染色深度建立瀝水區"
+    ],
+    "answer": 2,
+    "solution": "產品技術表可明列無瀝水翼板，長形盆體和側邊瀝水面不是同一件事。若原功能需要場所讓物品下瀝，就應核對所選設備真正包含哪些面域與附件，不能把待拆除的外部設施假定已整合。",
+    "explanation": "產品技術表可明列無瀝水翼板，長形盆體和側邊瀝水面不是同一件事。若原功能需要場所讓物品下瀝，就應核對所選設備真正包含哪些面域與附件，不能把待拆除的外部設施假定已整合。",
+    "optionExplanations": [
+      "長形不是翼板存在的證明",
+      "流量不能造出原先未配置的置放面",
+      "正確：先按產品形態確認是否有此功能",
+      "深色無法增加側邊空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Just Manufacturing｜JHADA4820-2S1H-J 壁掛長槽規格與施工圖下載入口",
+        "url": "https://www.justmfg.com/products/sinks/wall-mount-sinks/jhada4820-2s1h-j"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3067",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3067,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "多人洗手槽配管、維護與查驗",
+    "question": "新洗手槽進場前，牆面收尾照片有一排預留螺栓，但沒有標出對應的是哪個設備型號。交付時需要怎麼補？",
+    "options": [
+      "保留同一照片供所有長槽比對即可",
+      "只以現場人員口頭記憶判斷",
+      "把每種設備套用同一牆裝編號而不另核尺寸",
+      "用核定型號和圖號對應現場掛條、支架及牆面預留的照片與測點"
+    ],
+    "answer": 3,
+    "solution": "長槽的掛件和支架位置會因實際型號不同而變化。已留下的隱蔽照片應與型號和放樣圖連在一起，並能指出螺栓落點究竟是某一條掛條或支架所需。這能把現場證據變成可回溯的查驗資料。",
+    "explanation": "長槽的掛件和支架位置會因實際型號不同而變化。已留下的隱蔽照片應與型號和放樣圖連在一起，並能指出螺栓落點究竟是某一條掛條或支架所需。這能把現場證據變成可回溯的查驗資料。",
+    "optionExplanations": [
+      "照片未標區位，不能直接代表不同設備",
+      "口述不易還原具體的固定位置",
+      "同編號不能代替圖面及實物匹配",
+      "正確：保存設備對應與每一固定介面的查驗證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Just Manufacturing｜JHADA4820-2S1H-J 壁掛長槽規格與施工圖下載入口",
+        "url": "https://www.justmfg.com/products/sinks/wall-mount-sinks/jhada4820-2s1h-j"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2416",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2416,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "無玻璃穿孔式太陽能新風預熱板的正常集熱路徑為何？",
+    "options": [
+      "室內回風→穿孔板→室外",
+      "室外空氣→受熱孔板→背腔→新風風管",
+      "室外空氣→雨水立管→室內",
+      "室內回風→冷卻塔→背腔"
+    ],
+    "answer": 1,
+    "solution": "這類集熱器的吸熱板沒有玻璃蓋板，風機把室外空氣抽過受日照的孔板，熱量傳給空氣，背腔匯集之後再送往通風設備。它處理的是新風預熱，不以室內循環回風作為集熱介質。",
+    "explanation": "這類集熱器的吸熱板沒有玻璃蓋板，風機把室外空氣抽過受日照的孔板，熱量傳給空氣，背腔匯集之後再送往通風設備。它處理的是新風預熱，不以室內循環回風作為集熱介質。",
+    "optionExplanations": [
+      "來源與流向錯置。",
+      "正確：順序正確。",
+      "雨水立管不是通風路徑。",
+      "冷卻塔不是題定集熱裝置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：Transpired Collectors，新風太陽能預熱與旁通",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/FTA_trans_coll.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2417",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2417,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "在兩面同為深色金屬的外牆中，何種細部能辨別主動穿孔集熱板，而非普通通風式外牆？",
+    "options": [
+      "金屬外皮與保溫棉全貼合",
+      "外皮背面單有排水",
+      "只透過牆體導熱供暖",
+      "設備透過受熱孔板抽入新風，再由集氣腔導出"
+    ],
+    "answer": 3,
+    "solution": "普通金屬外牆有時也有開縫、背腔與自然通風，所以只有深色或可排水不能判定它是太陽能新風設備。辨識重點為可追蹤的新風抽吸路徑與熱交換位置，空氣必須穿過受熱孔板。",
+    "explanation": "普通金屬外牆有時也有開縫、背腔與自然通風，所以只有深色或可排水不能判定它是太陽能新風設備。辨識重點為可追蹤的新風抽吸路徑與熱交換位置，空氣必須穿過受熱孔板。",
+    "optionExplanations": [
+      "貼合未提供集氣路徑。",
+      "排水不足以證明有新風預熱。",
+      "本系統可直接將熱量交給新風。",
+      "正確：具備受熱孔板、抽吸和集氣路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：Transpired Collectors，新風太陽能預熱與旁通",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/FTA_trans_coll.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2418",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2418,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "測試穿孔預熱板：新風質量流率 1.8 kg/s，板前板後代表溫差 9 K，比熱 1.0 kJ/(kg·K)。新風所得顯熱率約多少？",
+    "options": [
+      "0.20 kW",
+      "16.2 kW",
+      "9.0 kW",
+      "58.3 kW"
+    ],
+    "answer": 1,
+    "solution": "以空氣流量乘上每公斤空氣的顯熱增量，即質量流率乘比熱乘溫差。每公斤增量是九千焦，乘每秒一點八公斤得到每秒十六點二千焦。這是新風取得的熱率，尚未扣除風機耗電。",
+    "explanation": "以空氣流量乘上每公斤空氣的顯熱增量，即質量流率乘比熱乘溫差。每公斤增量是九千焦，乘每秒一點八公斤得到每秒十六點二千焦。這是新風取得的熱率，尚未扣除風機耗電。",
+    "optionExplanations": [
+      "誤將溫差作分母。",
+      "正確：流率、比熱與溫差均已計入。",
+      "漏計質量流率。",
+      "不符顯熱平衡式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：Transpired Collectors，新風太陽能預熱與旁通",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/FTA_trans_coll.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2419",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2419,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "穿孔板甲為 1.2 kg/s、升溫 14 K；乙為 2.1 kg/s、升溫 9 K。比熱同為 1.0 kJ/(kg·K)，只比較瞬時顯熱，哪項正確？",
+    "options": [
+      "甲比乙多 5.0 kW",
+      "甲乙等量",
+      "乙比甲多 2.1 kW",
+      "缺少孔徑不能比較"
+    ],
+    "answer": 2,
+    "solution": "出風溫升是每公斤空氣的熱量指標，不能獨立代表設備的瞬時交付量。以題定流率乘比熱再乘溫升，甲為十六點八千瓦、乙為十八點九千瓦，乙每秒多交付二點一千焦。孔徑並不妨礙依量測值作比較。",
+    "explanation": "出風溫升是每公斤空氣的熱量指標，不能獨立代表設備的瞬時交付量。以題定流率乘比熱再乘溫升，甲為十六點八千瓦、乙為十八點九千瓦，乙每秒多交付二點一千焦。孔徑並不妨礙依量測值作比較。",
+    "optionExplanations": [
+      "五度是溫升差，非熱率差。",
+      "兩個乘積不同。",
+      "正確：依流量和溫升乘積可得。",
+      "測得流量、溫升及比熱已足夠。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：Transpired Collectors，新風太陽能預熱與旁通",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/FTA_trans_coll.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2420",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2420,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "板面 80 m²；板面日射 500 W/m²；新風同時取得 24 kW 有用熱。忽略牆背傳熱及蓄熱，以板面入射功率為分母，效率多少？",
+    "options": [
+      "30%",
+      "48%",
+      "60%",
+      "167%"
+    ],
+    "answer": 2,
+    "solution": "效率的分母是同一時間作用在指定集熱面積上的入射日射功率，不是忽略面積的日射強度。五百瓦乘八十平方公尺等於四十千瓦；用二十四千瓦除以四十千瓦得百分之六十。這是題定測試點，不是全年常數。",
+    "explanation": "效率的分母是同一時間作用在指定集熱面積上的入射日射功率，不是忽略面積的日射強度。五百瓦乘八十平方公尺等於四十千瓦；用二十四千瓦除以四十千瓦得百分之六十。這是題定測試點，不是全年常數。",
+    "optionExplanations": [
+      "依題定能量比不是三成。",
+      "直接以五百當分母漏計面積。",
+      "正確：入射四十千瓦，輸出二十四千瓦。",
+      "將分子與分母倒置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL：Unglazed Transpired Collector 熱平衡及工況分析",
+        "url": "https://www.nrel.gov/docs/legosti/old/4827.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2421",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2421,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "穿孔板比旁通多 75 Pa 壓降，室外風量維持 3.0 m³/s，風機總效率 0.50。僅估附加電力輸入，為多少？",
+    "options": [
+      "450 W",
+      "112.5 W",
+      "225 W",
+      "25 W"
+    ],
+    "answer": 0,
+    "solution": "額外壓降乘同一風量得到空氣需要的附加功率，七十五帕乘每秒三立方公尺等於二百二十五瓦。要推回電力輸入，應再除以效率零點五而非相乘。這只估增量，不是風機的總耗電。",
+    "explanation": "額外壓降乘同一風量得到空氣需要的附加功率，七十五帕乘每秒三立方公尺等於二百二十五瓦。要推回電力輸入，應再除以效率零點五而非相乘。這只估增量，不是風機的總耗電。",
+    "optionExplanations": [
+      "正確：空氣功率除效率得電力輸入。",
+      "誤乘效率。",
+      "僅為空氣功率。",
+      "壓力直接除風量的量綱不符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL：Solar Ready Buildings Planning Guide，太陽能新風預熱整合",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/46078.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2422",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2422,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "穿孔預熱板背腔維修門出現大量吸氣聲，該門不是設計進風口。檢查優先順序？",
+    "options": [
+      "先加深板面顏色",
+      "只提高室溫設定",
+      "改由門縫進風",
+      "查門封及漏氣，再確認總新風量與過板風量"
+    ],
+    "answer": 3,
+    "solution": "集氣腔受風機抽吸，非設計縫隙可能變成繞過吸熱面的短路進氣。總送風夠大仍可能有大量空氣不經板面，僅看設備總量會誤判集熱性能。因此先找漏點、回復密封，再量測進板比率與風量。",
+    "explanation": "集氣腔受風機抽吸，非設計縫隙可能變成繞過吸熱面的短路進氣。總送風夠大仍可能有大量空氣不經板面，僅看設備總量會誤判集熱性能。因此先找漏點、回復密封，再量測進板比率與風量。",
+    "optionExplanations": [
+      "顏色不能矯正旁漏。",
+      "設定值無法修正漏氣。",
+      "喪失主要集熱路徑。",
+      "正確：可驗證過板風量是否因洩漏減少。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL：Solar Ready Buildings Planning Guide，太陽能新風預熱整合",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/46078.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2423",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2423,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "夏季仍需外氣通風但不需預熱，系統有獨立室外進氣旁通，此時適當操作是？",
+    "options": [
+      "停止全部外氣",
+      "切入室外空氣旁通並維持所需新風量",
+      "鎖死旁通只走暖板",
+      "改用室內回風且不量新風"
+    ],
+    "answer": 1,
+    "solution": "預熱需求與衛生通風需求是兩個不同的控制條件。沒有加熱需求時，以旁通讓室外空氣繞過集熱面，減少不必要的熱增益；風量仍應按當時通風需求維持，不能把關閉集熱等同於關閉外氣。",
+    "explanation": "預熱需求與衛生通風需求是兩個不同的控制條件。沒有加熱需求時，以旁通讓室外空氣繞過集熱面，減少不必要的熱增益；風量仍應按當時通風需求維持，不能把關閉集熱等同於關閉外氣。",
+    "optionExplanations": [
+      "未滿足題定室外通風。",
+      "正確：可保有通風並避免加熱。",
+      "沒有避免不必要得熱。",
+      "回風不能當作外氣。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：Transpired Collectors，新風太陽能預熱與旁通",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/FTA_trans_coll.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2424",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2424,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "背腔同截面有兩股氣流，代表溫度 24、16°C，流率為 0.5、1.5 kg/s。絕熱混合且比熱相同，出口溫度多少？",
+    "options": [
+      "17°C",
+      "20°C",
+      "18°C",
+      "22°C"
+    ],
+    "answer": 2,
+    "solution": "兩個區域流量不一時要依顯熱守恆做質量加權，不能取測溫點的普通平均。分子為零點五乘二十四再加一點五乘十六，等於三十六，除總流率二得到十八度。大流量的低溫區會使結果偏低。",
+    "explanation": "兩個區域流量不一時要依顯熱守恆做質量加權，不能取測溫點的普通平均。分子為零點五乘二十四再加一點五乘十六，等於三十六，除總流率二得到十八度。大流量的低溫區會使結果偏低。",
+    "optionExplanations": [
+      "不符正確的流量加權。",
+      "為未加權的算術平均。",
+      "正確：依各支路的質量流率加權。",
+      "給高溫區過大的權重。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL：Unglazed Transpired Collector 熱平衡及工況分析",
+        "url": "https://www.nrel.gov/docs/legosti/old/4827.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2425",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2425,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "新風集熱牆已有出口溫度曲線。在同一輻照條件下比較實得顯熱，還應補測什麼？",
+    "options": [
+      "同時段外氣入口代表溫度與實際新風量",
+      "隔壁棟室內最高溫",
+      "塗裝交貨日期",
+      "機房風管油漆色號"
+    ],
+    "answer": 0,
+    "solution": "出口溫度可能因入口本來較暖而升高，也可能只是流量較低而有較大溫升。配對同時段的室外溫度及實際通過系統的新風量，才能用其差溫和質量流率估算新風的顯熱增量。",
+    "explanation": "出口溫度可能因入口本來較暖而升高，也可能只是流量較低而有較大溫升。配對同時段的室外溫度及實際通過系統的新風量，才能用其差溫和質量流率估算新風的顯熱增量。",
+    "optionExplanations": [
+      "正確：補齊設備溫差及流率。",
+      "鄰棟溫度不能代表設備入口。",
+      "材料交貨日不能定出熱率。",
+      "管道色號與量測無關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：Transpired Collectors，新風太陽能預熱與旁通",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/FTA_trans_coll.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2426",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2426,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "室外 4°C、新風目標 18°C、太陽能板出口 11°C；流率 2 kg/s，比熱 1.0 kJ/(kg·K)，忽略管路熱損。輔助段需提供多少？",
+    "options": [
+      "28 kW",
+      "14 kW",
+      "22 kW",
+      "36 kW"
+    ],
+    "answer": 1,
+    "solution": "集熱板已把新風由四度加熱到十一度，所以輔助器只負責十一到十八度的剩餘差值。流率乘比熱再乘七度溫差就是十四千瓦。二十八千瓦是沒有預熱時的新風總熱需求，不能再全部算給輔助段。",
+    "explanation": "集熱板已把新風由四度加熱到十一度，所以輔助器只負責十一到十八度的剩餘差值。流率乘比熱再乘七度溫差就是十四千瓦。二十八千瓦是沒有預熱時的新風總熱需求，不能再全部算給輔助段。",
+    "optionExplanations": [
+      "這是未預熱時總負荷。",
+      "正確：正確採剩餘七度溫差。",
+      "把出口溫度當成差值。",
+      "把目標溫度當成差值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：Transpired Collectors，新風太陽能預熱與旁通",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/FTA_trans_coll.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2427",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2427,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "改把穿孔預熱牆由原來日照充分處移到冬季長時間被遮的外牆，並增大面積。預熱成效怎麼評估？",
+    "options": [
+      "面積增加就保證熱量增加",
+      "所有牆面都可直接套同一水平面日射值",
+      "遮蔭只影響採光",
+      "以實際板面日射對照通風與加熱需求時段"
+    ],
+    "answer": 3,
+    "solution": "有用熱量來自受熱板面與新風的交換。板面朝向與局部遮蔭會改變實際入射量，而通風和加熱是否同時需要也會改變利用程度。選址時應對照冬季時序、板面日射與實際運轉，而非把增大面積等同熱量增加。",
+    "explanation": "有用熱量來自受熱板面與新風的交換。板面朝向與局部遮蔭會改變實際入射量，而通風和加熱是否同時需要也會改變利用程度。選址時應對照冬季時序、板面日射與實際運轉，而非把增大面積等同熱量增加。",
+    "optionExplanations": [
+      "遮蔭可能抵銷面積增益。",
+      "水平值不同於特定牆面的入射。",
+      "遮蔭會減少板面日射。",
+      "正確：需同時看日照和需求何時發生。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL：Solar Ready Buildings Planning Guide，太陽能新風預熱整合",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/46078.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2428",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2428,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "一小時內穿孔牆平均交付 20 kW 熱，完全取代燃料效率固定 80% 的輔助加熱；新增風機用電平均 0.6 kW。兩種輸入能源的變化？",
+    "options": [
+      "少燃料 16 kWh、少電 0.6 kWh",
+      "少燃料 19.4 kWh、電不變",
+      "少燃料 25 kWh、多電 0.6 kWh",
+      "多燃料 25 kWh、多電 0.6 kWh"
+    ],
+    "answer": 2,
+    "solution": "一小時交付二十度熱，若原燃料設備效率八成，原設備需二十五度燃料輸入才交付等量有用熱。旁通基準所沒有的風機增量另計零點六度電。費用、碳排或一次能源換算須另給兩能源因子。",
+    "explanation": "一小時交付二十度熱，若原燃料設備效率八成，原設備需二十五度燃料輸入才交付等量有用熱。旁通基準所沒有的風機增量另計零點六度電。費用、碳排或一次能源換算須另給兩能源因子。",
+    "optionExplanations": [
+      "原加熱輸入應除效率，且增量用電不是減少。",
+      "忽略加熱效率及電力增量。",
+      "正確：分別報告燃料與電能變動。",
+      "取代加熱減少燃料輸入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：Transpired Collectors，新風太陽能預熱與旁通",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/FTA_trans_coll.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2429",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2429,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "靠近經常有車輛怠速的裝卸點，擬裝一面穿孔式新風集熱牆。何種選址判斷合理？",
+    "options": [
+      "整面有孔吸氣外皮都是進氣面，需評估排放源及氣流",
+      "靠風機吸氣就不會吸入室外污染",
+      "只有機房風管末端才是進氣位置",
+      "深色塗裝可消除排放物"
+    ],
+    "answer": 0,
+    "solution": "外氣由各處板孔直接抽入收集空間，孔板外側才是實際接觸外氣與污染物的入口。裝卸點可能影響取風品質，應在選址時檢核污染源、進氣位置及氣流條件，不能把熱性能視為空氣品質的保證。",
+    "explanation": "外氣由各處板孔直接抽入收集空間，孔板外側才是實際接觸外氣與污染物的入口。裝卸點可能影響取風品質，應在選址時檢核污染源、進氣位置及氣流條件，不能把熱性能視為空氣品質的保證。",
+    "optionExplanations": [
+      "正確：依實際外氣來源和通風路徑評估。",
+      "風機負壓可將污染空氣吸入。",
+      "混淆設備連接點和室外吸氣位置。",
+      "深色塗層的集熱作用不是空氣處理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL：Solar Ready Buildings Planning Guide，太陽能新風預熱整合",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/46078.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2430",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2430,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "改裝時發現窗戶開啟會讓穿孔板後的集熱背腔與室內直接相通。開始修正前最該確認什麼？",
+    "options": [
+      "一律把窗當成外氣旁通",
+      "窗框能否作為主要熱源",
+      "塗裝是否夠深",
+      "預熱與旁通各模式下的外氣、背腔與室內隔離及流路"
+    ],
+    "answer": 3,
+    "solution": "集熱器不是單一外牆材料，而是具有特定進出氣流與邊界的設備。後腔若意外和室內連通，會改變新風計量及漏風交互作用。先釐清窗戶、集熱腔和空調系統的流路，才有辦法確認預熱及旁通是否依設計運行。",
+    "explanation": "集熱器不是單一外牆材料，而是具有特定進出氣流與邊界的設備。後腔若意外和室內連通，會改變新風計量及漏風交互作用。先釐清窗戶、集熱腔和空調系統的流路，才有辦法確認預熱及旁通是否依設計運行。",
+    "optionExplanations": [
+      "開窗不是經驗證的設備旁通。",
+      "窗框不能替代吸熱路徑。",
+      "外觀無法確認氣流邊界。",
+      "正確：確認流路才能找出空氣短路。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL：Solar Ready Buildings Planning Guide，太陽能新風預熱整合",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/46078.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2431",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2431,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "穿孔板兩個半小時各交付 18、8 kW，第三個半小時走旁通不供熱但板面仍升溫。三段實交付的熱能總計？",
+    "options": [
+      "26 kWh",
+      "13 kWh",
+      "17 kWh",
+      "9 kWh"
+    ],
+    "answer": 1,
+    "solution": "每段交付熱能等於該時段熱率乘上持續時數，十八千瓦半小時是九度，八千瓦半小時是四度。第三段沒有空氣由集熱支路交付，所以未用熱不能只憑板溫計入。兩個有效時段相加為十三度。",
+    "explanation": "每段交付熱能等於該時段熱率乘上持續時數，十八千瓦半小時是九度，八千瓦半小時是四度。第三段沒有空氣由集熱支路交付，所以未用熱不能只憑板溫計入。兩個有效時段相加為十三度。",
+    "optionExplanations": [
+      "把兩段都當成一小時。",
+      "正確：以實際有效時數乘熱功率並加總。",
+      "旁通並未交付額外熱能。",
+      "漏掉第二段。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：Transpired Collectors，新風太陽能預熱與旁通",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/FTA_trans_coll.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2432",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2432,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "以遮風實驗測得的固定效率代表不同天候的穿孔新風集熱牆。用何種檢驗挑戰這項假設？",
+    "options": [
+      "比較外風與抽吸流率改變時的板面日射和新風得熱",
+      "換出風格柵顏色",
+      "只看日落出口溫度是否超過室溫",
+      "只用同一年度平均日射值代替所有試驗"
+    ],
+    "answer": 0,
+    "solution": "穿孔板的熱平衡和罩外風況及穿孔吸氣條件相關。外風改變板面邊界層，風機抽吸亦影響有多少受熱空氣被引入。量測風況、抽吸、日射及空氣得熱的配對資料，才可比較效率是否隨條件改變。",
+    "explanation": "穿孔板的熱平衡和罩外風況及穿孔吸氣條件相關。外風改變板面邊界層，風機抽吸亦影響有多少受熱空氣被引入。量測風況、抽吸、日射及空氣得熱的配對資料，才可比較效率是否隨條件改變。",
+    "optionExplanations": [
+      "正確：比較效率時保有輸入與輸出、亦控制工況。",
+      "格柵顏色不能代表室外風影響。",
+      "單看出口溫度不是效率。",
+      "平均值抹去工況差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL：Unglazed Transpired Collector 熱平衡及工況分析",
+        "url": "https://www.nrel.gov/docs/legosti/old/4827.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2433",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2433,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "一塊實心招牌遮住部分預熱板，隔日同轉速時出口變冷。哪種資料有助於診斷？",
+    "options": [
+      "只列招牌面積",
+      "只看風機銘牌",
+      "配對比較有效孔位、實測外氣量、板面日射和外氣入口溫度",
+      "將出口溫降直接記作室內負荷等量增加"
+    ],
+    "answer": 2,
+    "solution": "招牌既可能遮蔽日射，也可能阻住空氣通過某些孔區；出口變冷亦可能是天氣或流率不同導致。比對有效開孔與實際流量並控制來流溫度、輻照等變量，才可分辨集熱面受擾與外界工況的影響。",
+    "explanation": "招牌既可能遮蔽日射，也可能阻住空氣通過某些孔區；出口變冷亦可能是天氣或流率不同導致。比對有效開孔與實際流量並控制來流溫度、輻照等變量，才可分辨集熱面受擾與外界工況的影響。",
+    "optionExplanations": [
+      "缺少氣流、日射和室外氣溫資料。",
+      "銘牌不是當時的實測風量。",
+      "正確：有助區分空氣受阻、遮蔭與外在條件。",
+      "溫差本身不是熱率，也不代表室內總負荷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL：Solar Ready Buildings Planning Guide，太陽能新風預熱整合",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/46078.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2434",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2434,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "單獨設置且無光電層的穿孔新風預熱牆，跟一般光電模組相比，主要交付量有何不同？",
+    "options": [
+      "前者是新風顯熱，後者是電力",
+      "前者是電，後者只能加熱外氣",
+      "兩者都是室內照度",
+      "同面積的兩者一定交付相同量"
+    ],
+    "answer": 0,
+    "solution": "題指的是無玻璃穿孔式集熱牆，風機把室外空氣抽過吸熱面，利用該空氣的顯熱上升。獨立光電模組則將入射日射的一部分轉成電力，兩種技術的交付介質不同，不能只以面積推定相同輸出。",
+    "explanation": "題指的是無玻璃穿孔式集熱牆，風機把室外空氣抽過吸熱面，利用該空氣的顯熱上升。獨立光電模組則將入射日射的一部分轉成電力，兩種技術的交付介質不同，不能只以面積推定相同輸出。",
+    "optionExplanations": [
+      "正確：區分新風得熱與光電發電。",
+      "兩項主要交付介質對調。",
+      "室內照度不是設備主輸出。",
+      "不同能量途徑仍須各自量測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：Transpired Collectors，新風太陽能預熱與旁通",
+        "url": "https://www1.eere.energy.gov/femp/pdfs/FTA_trans_coll.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2435",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2435,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空調／穿孔式太陽能新風預熱",
+    "question": "一小時內板面已吸收日射 36 kWh，對外淨散失 12 kWh；圍護不供熱、蓄熱不變且無其他散失。新風取得熱量？",
+    "options": [
+      "48 kWh",
+      "36 kWh",
+      "12 kWh",
+      "24 kWh"
+    ],
+    "answer": 3,
+    "solution": "以吸熱板為能量平衡邊界，已知吸收日射應等於對外淨失熱與送入新風熱量的合計。題目已排除牆體補熱、蓄熱變化及其他散熱，所以三十六度減十二度，剩餘二十四度交給新風。",
+    "explanation": "以吸熱板為能量平衡邊界，已知吸收日射應等於對外淨失熱與送入新風熱量的合計。題目已排除牆體補熱、蓄熱變化及其他散熱，所以三十六度減十二度，剩餘二十四度交給新風。",
+    "optionExplanations": [
+      "將散熱當額外輸入。",
+      "未扣除淨失熱。",
+      "這是淨散失，不是新風所得。",
+      "正確：依收支差得到有用熱量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL：Unglazed Transpired Collector 熱平衡及工況分析",
+        "url": "https://www.nrel.gov/docs/legosti/old/4827.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2958",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2958,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "採購查驗時，供應商稱其第二類環保標章產品不屬「環境保護產品」，應改當一般品審。依第2點怎麼判斷？",
+    "options": [
+      "該類仍是規範所稱環境保護產品",
+      "僅第一類才屬本規範管轄",
+      "第二類是綠建築標章，不在產品規範",
+      "只看使用在何樓層，不看標章類別"
+    ],
+    "answer": 0,
+    "solution": "第2點把環保標章產品列為第一類環境保護產品，把第二類環保標章產品列為第二類。兩者同屬本規範分類，切勿因名稱不同就把後者移出制度；至於專案能否採認，另須核對契約資格。",
+    "explanation": "第2點把環保標章產品列為第一類環境保護產品，把第二類環保標章產品列為第二類。兩者同屬本規範分類，切勿因名稱不同就把後者移出制度；至於專案能否採認，另須核對契約資格。",
+    "optionExplanations": [
+      "正確：兩種皆在第2點的定義",
+      "漏列第二類產品",
+      "綠建築標章不是本題規範的產品分類",
+      "樓層不影響規範的產品分類"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第2點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2959",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2959,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "廠商申請日前一年內，生產廠場因違反同一環保法規受單次型處分三次，無其他不利情節。只看第3點第二款，是否符合？",
+    "options": [
+      "不符，因即使一次處分也絕無可能申請",
+      "不符，已逾同一法規處分二次",
+      "符合，同一法規須到五次才不符",
+      "符合，只要沒有重大公害糾紛"
+    ],
+    "answer": 1,
+    "solution": "第3點第二款對同一環保法規處分採逾二次界線，並列的不同法規總次數和重大公害糾紛另看。題目三次已大於二，不因沒有重大公害糾紛而通過，也不能改讀成一次都不得處分。",
+    "explanation": "第3點第二款對同一環保法規處分採逾二次界線，並列的不同法規總次數和重大公害糾紛另看。題目三次已大於二，不因沒有重大公害糾紛而通過，也不能改讀成一次都不得處分。",
+    "optionExplanations": [
+      "逾二次不是零容忍的計數",
+      "正確：三次跨過同一法規的限度",
+      "套用錯誤次數",
+      "重大公害糾紛不是唯一要件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第3點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2960",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2960,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "某材料目前只有概念樣本，題設確認沒有任何生產實績，但已備產品規格與宣傳圖。依第3點能否用宣傳資料替代生產要件？",
+    "options": [
+      "能，只要宣傳圖署名",
+      "不能，而且本規範只許口頭證明生產",
+      "不能，申請產品應有生產實績",
+      "能，規格越詳細就自然等同實績"
+    ],
+    "answer": 2,
+    "solution": "第3點第三款要求申請的產品具有生產實績。概念樣本與規格可以解釋設計，但題設既無生產實績，就不能以宣傳簡報反推符合要件；本題只考是否具備規範所列的實績門檻。",
+    "explanation": "第3點第三款要求申請的產品具有生產實績。概念樣本與規格可以解釋設計，但題設既無生產實績，就不能以宣傳簡報反推符合要件；本題只考是否具備規範所列的實績門檻。",
+    "optionExplanations": [
+      "署名不能證明生產實績",
+      "條文沒有只限口頭證明的要求",
+      "正確：對應明定的生產實績",
+      "規格和已生產事實不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第3點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2961",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2961,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "一個環境保護產品申請案的產品項目已訂國家標準。依第3點，這項產品是否只須符合廠商的自訂規格？",
+    "options": [
+      "可以，廠商自訂規格必然優先",
+      "可以，只要已通過內部品管",
+      "完全不必核對標準，只有服務場所須留記錄",
+      "不行，仍須符合所訂國家標準"
+    ],
+    "answer": 3,
+    "solution": "第3點將已訂國家標準的產品項目另列，要求該申請產品符合國家標準。企業自訂品管可以並行，卻不等於免核對國家標準；第4點可能另定證明文件方式，也不是取消實體符合要求。",
+    "explanation": "第3點將已訂國家標準的產品項目另列，要求該申請產品符合國家標準。企業自訂品管可以並行，卻不等於免核對國家標準；第4點可能另定證明文件方式，也不是取消實體符合要求。",
+    "optionExplanations": [
+      "自訂規格不能排除法定條件",
+      "內部通過不等於符合國家標準",
+      "產品義務與服務場所紀錄是不同問題",
+      "正確：指出有國家標準時必須符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第3點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2962",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2962,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "廠商準備首次送驗證報告書申請，計畫把整包文件寄給日後使用該產品的建築師。依第4點何者正確？",
+    "options": [
+      "依規檢具文件，以網路傳輸向環境部指定驗證機構申請",
+      "向設計建築師交付紙本即可",
+      "向任一家檢測公司提出即可",
+      "須先把證書自行張貼於商品，才可免申請驗證"
+    ],
+    "answer": 0,
+    "solution": "第4點的程序是申請廠商先檢具規定文件，以網路方式向環境部指定的驗證機構申請驗證報告書。建築端查驗採用品和產品廠商申請驗證是不同流程；也不宜把任意實驗室等同指定驗證機構。",
+    "explanation": "第4點的程序是申請廠商先檢具規定文件，以網路方式向環境部指定的驗證機構申請驗證報告書。建築端查驗採用品和產品廠商申請驗證是不同流程；也不宜把任意實驗室等同指定驗證機構。",
+    "optionExplanations": [
+      "正確：申請方式與受理者正確",
+      "建築師不是規範受理者",
+      "須為環境部指定機構",
+      "自貼標章不能代替申請"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第4點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2963",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2963,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "國內生產廠場所在地的環保機關已公告違反環保法規的行政處罰資料。申請人想依第4點用公告查詢資料替代機關所出具的紀錄證明，查詢日須符合什麼？",
+    "options": [
+      "只能用申請當天查詢，不接受此前資料",
+      "須在申請日前三個月內",
+      "只要申請日前一年內",
+      "查詢日無任何期限"
+    ],
+    "answer": 1,
+    "solution": "第4點第五款容許國內場址所在地環保機關已公告行政處罰資料時，以該公告資料做替代；出具日及查詢日應在申請前三個月內。這三個月是資料新鮮度，不是第3點審查處分實績的期間。",
+    "explanation": "第4點第五款容許國內場址所在地環保機關已公告行政處罰資料時，以該公告資料做替代；出具日及查詢日應在申請前三個月內。這三個月是資料新鮮度，不是第3點審查處分實績的期間。",
+    "optionExplanations": [
+      "不要求必須同一天",
+      "正確：符合國內公告資料查詢日規則",
+      "一年是境外文件的另一門檻",
+      "查詢日明有時限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第4點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2964",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2964,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "依第4點第八款，以合格檢測報告作規格證明。甲是申請廠商自行送驗，完成於申請前十三個月；乙是配件商送驗，完成於申請前二十個月。皆非塑膠件等特例，誰符合期限？",
+    "options": [
+      "甲乙皆符合",
+      "甲乙皆不符合",
+      "只有乙",
+      "只有甲"
+    ],
+    "answer": 2,
+    "solution": "通常檢測證明須由該項目經認證的機構出具，完成日又按送驗身分分流。申請廠商的一年為十二個月，十三月已超；零附件配件材料商的兩年為二十四個月，二十月仍在範圍。",
+    "explanation": "通常檢測證明須由該項目經認證的機構出具，完成日又按送驗身分分流。申請廠商的一年為十二個月，十三月已超；零附件配件材料商的兩年為二十四個月，二十月仍在範圍。",
+    "optionExplanations": [
+      "忽略甲的一年期限",
+      "乙仍在兩年內",
+      "正確：正確區分兩種送驗身分與期限",
+      "甲已逾一年而乙沒超兩年"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第4點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2965",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2965,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "一個產品的某個被檢核零件已由環境部認定為合格環保標章產品，廠商欲用該認定替代相關項目證明。依第4點應備什麼？",
+    "options": [
+      "產品一般廣告海報",
+      "建築師口頭推薦加零件照片",
+      "只附採購證明，證書永遠不用",
+      "該零件標章證書影本及採購證明"
+    ],
+    "answer": 3,
+    "solution": "第4點第八款第三目允許經環境部認定有第一類或第二類環保標章的零附件配件或材料，用證書影本和採購證明替代相關項目證明。應核對代用品對應品項，這不是一張零件證書就可替代全產品驗證。",
+    "explanation": "第4點第八款第三目允許經環境部認定有第一類或第二類環保標章的零附件配件或材料，用證書影本和採購證明替代相關項目證明。應核對代用品對應品項，這不是一張零件證書就可替代全產品驗證。",
+    "optionExplanations": [
+      "廣告不能替代法定兩項文件",
+      "推薦不是證書及採購證明",
+      "採購單不能單獨證明標章認定",
+      "正確：兼具認定證據和確實採用證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第4點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2966",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2966,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "某廠商的環保標章使用權因品質不合格經規定廢止，現在以同一產品重申請。依第4點，應另提供何種證據？",
+    "options": [
+      "針對原不合格事項已完成改善且符合相應基準的證明",
+      "只把產品名稱改掉",
+      "只附當年舊證書",
+      "只附新版本的銷售目錄"
+    ],
+    "answer": 0,
+    "solution": "第4點第八款第六目針對原產品抽驗或現場查核不符而被廢止標章，要求同一產品重新申請時，補上原始不合格事項的改善完成及符合基準證明。換名稱或保留舊證不能證明原缺失已改。",
+    "explanation": "第4點第八款第六目針對原產品抽驗或現場查核不符而被廢止標章，要求同一產品重新申請時，補上原始不合格事項的改善完成及符合基準證明。換名稱或保留舊證不能證明原缺失已改。",
+    "optionExplanations": [
+      "正確：與特別重申請佐證直接對應",
+      "改名無法證明改善",
+      "舊證不能處理原查核缺失",
+      "銷售資訊非改善符合的證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第4點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2967",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2967,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "經銷商以代理外國產品的身分申請驗證報告書，已備有基本規格與登記。依第4點第十款專屬書件為何？",
+    "options": [
+      "海外產品運到國內即無附加文件",
+      "獨家代理文件",
+      "一張一般零售收據",
+      "本案建築施工日誌"
+    ],
+    "answer": 1,
+    "solution": "第4點第十款對代理境內或境外產品的申請廠商都要求獨家代理文件。規格和設立登記能各自證明產品型態及企業身分，卻不能顯示該廠商的獨家代理權，兩者不可混用。",
+    "explanation": "第4點第十款對代理境內或境外產品的申請廠商都要求獨家代理文件。規格和設立登記能各自證明產品型態及企業身分，卻不能顯示該廠商的獨家代理權，兩者不可混用。",
+    "optionExplanations": [
+      "境外代理同樣在明文範圍",
+      "正確：是代理身分新增的明列文件",
+      "一般收據不證明獨家代理",
+      "工地日誌與代理無關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第4點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2968",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2968,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "廠商準備驗證材料，其中一份外文文件只有德文原文。依第4點應如何辦？",
+    "options": [
+      "應同時翻成所有外文",
+      "只能翻成中文，英文一律不接受",
+      "翻譯為中文或英文",
+      "只需查驗機構看得懂即可不用翻譯"
+    ],
+    "answer": 2,
+    "solution": "第4點要求申請所附資料使用中文或英文，其餘外國文字要翻譯至兩種允許語言之一。德文本身不是本點允許的語言，但沒有要求重做成中英兩份譯本，不要與證書的雙語格式混淆。",
+    "explanation": "第4點要求申請所附資料使用中文或英文，其餘外國文字要翻譯至兩種允許語言之一。德文本身不是本點允許的語言，但沒有要求重做成中英兩份譯本，不要與證書的雙語格式混淆。",
+    "optionExplanations": [
+      "無多語翻譯要求",
+      "英文也是明定可用語言",
+      "正確：兩個容許語言擇一即可",
+      "審查者語言能力不取代規範"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第4點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2969",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2969,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "第二類環保標章產品於驗證報告書階段，有人以一般第一類流程表送審，沒有列檢查環境訴求的小組。依第5點應如何修正？",
+    "options": [
+      "把該小組工作改由申請廠商自己做",
+      "環境訴求僅是廣告說明，不需驗證",
+      "驗證小組只能在環境部發證後才依需要設置",
+      "驗證機構應組成技術驗證小組驗證環境訴求與文件，並共同現場查驗"
+    ],
+    "answer": 3,
+    "solution": "第5點第二類流程要求驗證機構組成技術驗證小組，就環境訴求與申請文件驗證，而且機構與該小組共同進行現場查驗。這是在出具驗證報告書之前，不是在發證之後才補做。",
+    "explanation": "第5點第二類流程要求驗證機構組成技術驗證小組，就環境訴求與申請文件驗證，而且機構與該小組共同進行現場查驗。這是在出具驗證報告書之前，不是在發證之後才補做。",
+    "optionExplanations": [
+      "不能廠商自行取代驗證機構及小組",
+      "環境訴求在第二類要經驗證",
+      "需在出具報告前而非發證後",
+      "正確：制度階段、對象與查驗人都正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第5點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2970",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2970,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "一件驗證申請文件透過網路送達。依第6點，驗證機構於送達日起七日內應進行哪項處理？",
+    "options": [
+      "進行申請文件完整性檢核",
+      "必須核發標章使用證書",
+      "必須完成所有現場查驗與實質驗證",
+      "七日內確定三年期滿日並完成展延"
+    ],
+    "answer": 0,
+    "solution": "第6點以網路文件送達日為起點，要求七日內進行申請文件完整性檢核。這與繳費之後的實質驗證、後來向環境部申請標章使用權發證，以及證書展延是各別階段，不宜交錯。",
+    "explanation": "第6點以網路文件送達日為起點，要求七日內進行申請文件完整性檢核。這與繳費之後的實質驗證、後來向環境部申請標章使用權發證，以及證書展延是各別階段，不宜交錯。",
+    "optionExplanations": [
+      "正確：符合初期完整性檢核時限",
+      "發證在後續另一流程",
+      "屬第7點實質驗證階段",
+      "三年期展延不是初次完整性檢查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第6點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2971",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2971,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "在第6點的完整性檢核補正階段，一案已累積補正二十四日，為完成最後文件另需八日。未能在法定補正期限內完成時，何者正確？",
+    "options": [
+      "只要完成其中一半文件即視為完整",
+      "補正總日數不得超過三十，逾期未完成逕行退件",
+      "每次可另起三十天所以必須接受",
+      "完整性補正可使用第7點九十天"
+    ],
+    "answer": 1,
+    "solution": "第6點初步完整性檢核補正以累計三十日為限，而非每次重算。二十四加八為三十二日，超過限制；如果未在合規期限內補正完成，逕行退件。九十日屬後續實質查核規則。",
+    "explanation": "第6點初步完整性檢核補正以累計三十日為限，而非每次重算。二十四加八為三十二日，超過限制；如果未在合規期限內補正完成，逕行退件。九十日屬後續實質查核規則。",
+    "optionExplanations": [
+      "完備要求不是完成部分文件",
+      "正確：合計三十二日，逾期不全即退件",
+      "累計不等於每段獨立",
+      "第7點九十與本題階段不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第6點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2972",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2972,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "甲第一類與乙第二類案件均已通過文件完整性檢核並繳費，無補正扣日。依第7點，現場查驗及實質驗證一般期限各為何？",
+    "options": [
+      "甲六十日乙三十日，均從繳費翌日起",
+      "甲乙都從證書核發日算九十日",
+      "甲自繳費翌日起三十日，乙自繳費翌日起六十日",
+      "甲乙均自送件日起七日"
+    ],
+    "answer": 2,
+    "solution": "第7點第一款把第一類實質驗證期限設為繳費翌日起三十日，第二類為繳費翌日起六十日；有補正時才有扣除相關日數問題。本題已排除扣日，按照兩類正常起點及期限判斷。",
+    "explanation": "第7點第一款把第一類實質驗證期限設為繳費翌日起三十日，第二類為繳費翌日起六十日；有補正時才有扣除相關日數問題。本題已排除扣日，按照兩類正常起點及期限判斷。",
+    "optionExplanations": [
+      "把三十與六十分配顛倒",
+      "證書核發不是該段期間起點",
+      "正確：兩類標章分別對應正確期限",
+      "七日是完整性檢核而非實質查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第7點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2973",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2973,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "實質驗證中發現資料缺失，申請廠商法定九十日累計補正期限已過，資料仍不完整。依第7點第二款如何處理？",
+    "options": [
+      "與第6點初審相同，直接退件就是本款明文",
+      "無條件再給九十日補正",
+      "先發證等自然補完",
+      "逕由驗證小組會議審議"
+    ],
+    "answer": 3,
+    "solution": "第7點第二款要求發現缺失通知補正，日數總計至多九十日；逾期未完成時明列交驗證小組會議審議。這與第6點針對完整性補正逾期的逕行退件，分屬不同階段及法律效果。",
+    "explanation": "第7點第二款要求發現缺失通知補正，日數總計至多九十日；逾期未完成時明列交驗證小組會議審議。這與第6點針對完整性補正逾期的逕行退件，分屬不同階段及法律效果。",
+    "optionExplanations": [
+      "錯套前階段的逕行退件",
+      "條文沒有無條件延長",
+      "未完成審議不能先發證",
+      "正確：是本款明定的後續審議方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第7點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2974",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2974,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "特定產品項目已經審議會作成決議，可免逐案現場查驗。驗證機構可依第7點採認何種既有查驗報告？",
+    "options": [
+      "申請日前三年內由驗證機構完成的現場查驗報告",
+      "只要由廠商自己拍照，年份不限",
+      "固定可採前五年任何民間報告",
+      "只能採同次申請後的歷史報告"
+    ],
+    "answer": 0,
+    "solution": "第7點第三款原則採現場查驗；只有產品項目經審議會決議可免逐案時，才得採認申請前的既有查驗報告。該報告需由驗證機構完成，且落在申請日前三年內，不是所有舊資料自動採認。",
+    "explanation": "第7點第三款原則採現場查驗；只有產品項目經審議會決議可免逐案時，才得採認申請前的既有查驗報告。該報告需由驗證機構完成，且落在申請日前三年內，不是所有舊資料自動採認。",
+    "optionExplanations": [
+      "正確：題設先符合例外，再核三年和完成者",
+      "私人照片不是機構查驗報告",
+      "期限非五年，且要由驗證機構完成",
+      "條文著眼申請日前的既有報告"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第7點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2975",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2975,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "驗證機構遇到無法赴現場的特殊情形。依第7點第四款，何時可採取遠端查驗？",
+    "options": [
+      "只要申請人同意就不需要指引",
+      "經環境部認定為特殊情形後，依遠端查驗指引出報告",
+      "只要出差成本較高即可自行選用",
+      "先跳過查驗並在證書貼附錄"
+    ],
+    "answer": 1,
+    "solution": "第7點第四款不是一般自由選擇，經環境部認定屬特殊而無法現場查驗的情形，才可採遠端，且要依遠端查驗指引製作報告。廠商同意或成本因素本身不是所規定的機關認定。",
+    "explanation": "第7點第四款不是一般自由選擇，經環境部認定屬特殊而無法現場查驗的情形，才可採遠端，且要依遠端查驗指引製作報告。廠商同意或成本因素本身不是所規定的機關認定。",
+    "optionExplanations": [
+      "實際執行仍要按遠端指引",
+      "正確：主管部會認定與後續報告皆正確",
+      "自行決定不符認定前提",
+      "遠端不等於不做查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第7點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2976",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2976,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "境外生產廠場採一般現場查驗程序，不適用遠端例外。依第8點，機構提供指引後，查驗委託及費用如何安排？",
+    "options": [
+      "永遠由環境部支付所有查驗成本",
+      "只能由採購方工地主任現勘",
+      "由申請廠商付費委託符合規定的驗證單位查驗並按指引出報告",
+      "由境外工廠自寫聲明就等於現場查驗"
+    ],
+    "answer": 2,
+    "solution": "第8點對境外現場查驗，要求驗證機構提供現場查驗指引及查驗項目資料，由申請廠商付費委託規範容許的驗證機構或合格第三方，依指引完成查驗報告。並非採購建築師自行出國看場。",
+    "explanation": "第8點對境外現場查驗，要求驗證機構提供現場查驗指引及查驗項目資料，由申請廠商付費委託規範容許的驗證機構或合格第三方，依指引完成查驗報告。並非採購建築師自行出國看場。",
+    "optionExplanations": [
+      "付款主體是申請廠商",
+      "工地主任不是條文指定查驗者",
+      "正確：主體、費用及報告安排符合規範",
+      "自我聲明不等同現場查驗報告"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第8點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2977",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2977,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "現場查驗發現有污染情形並已取得佐證，污染事實尚待相關機關確認。依第9點，驗證機構此時應做什麼？",
+    "options": [
+      "疑似即核發使用證書",
+      "無須通報，也不得暫停驗證",
+      "自動罰沒產品而不待相關機關查核",
+      "附佐證送環境部轉知稽查，暫停驗證且停計停止期間"
+    ],
+    "answer": 3,
+    "solution": "第9點將初見污染及確認事實分別處理。驗證機構初見時要檢附佐證送環境部轉知相關機關稽查，並暫停驗證，停期間不列計；尚不能把初步觀察直接變成後續確認的結果。",
+    "explanation": "第9點將初見污染及確認事實分別處理。驗證機構初見時要檢附佐證送環境部轉知相關機關稽查，並暫停驗證，停期間不列計；尚不能把初步觀察直接變成後續確認的結果。",
+    "optionExplanations": [
+      "疑似情形不允許照常發證",
+      "通報與暫停均有明定",
+      "驗證機構非直接作該類處分",
+      "正確：符初見異常的通報及停計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第9點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2978",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2978,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "現場異常通報後，相關機關已確認確有污染事實。依第9點，申請案及已繳的審查費如何處理？",
+    "options": [
+      "申請退件，已繳審查相關費不退",
+      "維持案件並費用全退",
+      "核發證書後再重啟查驗",
+      "只扣證書費，其他都必須退"
+    ],
+    "answer": 0,
+    "solution": "第9點在污染事實確認後，明定申請退件，原已繳審查相關費用不退。應分辨這是確認後的終局處理，與初步發現時的暫停驗證、移送稽查兩個不同階段。",
+    "explanation": "第9點在污染事實確認後，明定申請退件，原已繳審查相關費用不退。應分辨這是確認後的終局處理，與初步發現時的暫停驗證、移送稽查兩個不同階段。",
+    "optionExplanations": [
+      "正確：符合確認後案件及費用的明文結果",
+      "維持或全退均不符規範",
+      "有退件要件不先核證",
+      "不退不限於所稱證書費"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第9點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2979",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2979,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "供應商品管人員已拿到指定機構的驗證報告書，提案稱這等於拿到標章使用權。依第10點如何判斷？",
+    "options": [
+      "將報告重新命名便免申請",
+      "不同，仍須檢具申請書等與驗證報告向環境部提出使用權申請",
+      "相同，驗證報告可立即當使用證書",
+      "只要銷售商承諾便取得使用權"
+    ],
+    "answer": 1,
+    "solution": "第10點把符合申請項目的指定機構驗證報告書列為向環境部申請標章使用權的一項附件，另須依規定檢具相關文件並用網路提出。報告證明驗證階段，不等於已經授與標章。",
+    "explanation": "第10點把符合申請項目的指定機構驗證報告書列為向環境部申請標章使用權的一項附件，另須依規定檢具相關文件並用網路提出。報告證明驗證階段，不等於已經授與標章。",
+    "optionExplanations": [
+      "改名稱無法取代申請程序",
+      "正確：把驗證結果與行政使用權分開",
+      "報告只是其中一件附件",
+      "私人承諾不替代主管機關授與"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第10點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2980",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2980,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "申請已進入第11點環境部審查的標章使用權階段。該部考量有必要查核場址；在完整性檢核及文件審查後的程序何者正確？",
+    "options": [
+      "所有案件一律先由申請人自核使用權",
+      "案件送審議會備查後不得再核發",
+      "必要時得現場查核，核發後送審議會備查",
+      "須由驗證機構直接發使用證，環境部不得查核"
+    ],
+    "answer": 2,
+    "solution": "第11點處理環境部階段：機關受理並檢核、審查，得在必要時現場查核，再核發標章使用權及使用證書，案送審議會備查。這是行政審查，不是第5點驗證機構出具報告流程。",
+    "explanation": "第11點處理環境部階段：機關受理並檢核、審查，得在必要時現場查核，再核發標章使用權及使用證書，案送審議會備查。這是行政審查，不是第5點驗證機構出具報告流程。",
+    "optionExplanations": [
+      "申請人不具自核資格",
+      "順序相反，備查在核發後",
+      "正確：符合現場查核裁量及核後備查",
+      "發證屬環境部，不是驗證機構"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第11點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2981",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2981,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "工程現場要比對環保標章使用證書上的產品型號與生產場址。依第12點，它們應以何方式列在證書？",
+    "options": [
+      "只由投標商口頭提供，證書不應列",
+      "證書可只寫宣傳口號和單一地址",
+      "型號只能寫中文，所有正式證書不得英文",
+      "與其他法定欄位一併中英文對照載明"
+    ],
+    "answer": 3,
+    "solution": "第12點要求第一類與第二類標章使用證書採中英文對照，並列產品及型號、規格或環境訴求、生產廠場或服務場所資料等。第4點申請資料可用中文或英文，不可因此認為證書也只用單一語文。",
+    "explanation": "第12點要求第一類與第二類標章使用證書採中英文對照，並列產品及型號、規格或環境訴求、生產廠場或服務場所資料等。第4點申請資料可用中文或英文，不可因此認為證書也只用單一語文。",
+    "optionExplanations": [
+      "型號及廠場資料是明列事項",
+      "宣傳口號不替代所列欄位",
+      "證書採雙語對照並不禁止英文",
+      "正確：形式與產品場址欄位皆清楚"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第12點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2982",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2982,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "一個持有有效使用證書的產品，製造商沒有改型號及材料，只把經核准的生產廠場遷到新地址。第13點要求怎樣辦？",
+    "options": [
+      "檢具相關證明送指定機構變更驗證報告，再向環境部申請換發使用證書",
+      "因型號不變而不用申請",
+      "向採購方報告即可令證書自動更正",
+      "先自己改使用證書即可，再不必檢附資料"
+    ],
+    "answer": 0,
+    "solution": "第13點把生產廠場名稱及地址均列為變更事項。廠商應透過網路送相關證明，經指定驗證機構變更報告後向環境部申請證書換發；產品型號與製程沒改不能抹去地址變更。",
+    "explanation": "第13點把生產廠場名稱及地址均列為變更事項。廠商應透過網路送相關證明，經指定驗證機構變更報告後向環境部申請證書換發；產品型號與製程沒改不能抹去地址變更。",
+    "optionExplanations": [
+      "正確：正確辨認地址及兩階段換發",
+      "地址與型號是獨立列舉項",
+      "採購方報告無行政換證效果",
+      "證書不是廠商自行更正"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第13點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2983",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2983,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "同一物業管理案核對第一類與第二類環保標章使用權的通常效期。依第14點，何者正確？",
+    "options": [
+      "第一類五年、第二類三年",
+      "兩類均為三年",
+      "第一類三年、第二類一年",
+      "兩類均可永久使用"
+    ],
+    "answer": 1,
+    "solution": "第14點把第一類環保標章及第二類環保標章的使用期間同定三年。兩類使用權的驗證期限在前階段不同，但不能由之前驗證速度不同推論核發使用權後的效期有長短差異。",
+    "explanation": "第14點把第一類環保標章及第二類環保標章的使用期間同定三年。兩類使用權的驗證期限在前階段不同，但不能由之前驗證速度不同推論核發使用權後的效期有長短差異。",
+    "optionExplanations": [
+      "第一類同為三年，不是五年",
+      "正確：兩類法定使用期間相同",
+      "第二類非一年",
+      "均有法定期限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第14點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2984",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2984,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "標章使用權屆滿前僅剩兩個月，廠商才首次提出展延申請，無任何提前已送件的事實。依第14點何者正確？",
+    "options": [
+      "逾申請窗口仍可無條件延長三年",
+      "改寄紙本就能延展原申請期限",
+      "已錯過規定的前三個月至五個月窗口，視為新申請案",
+      "只要沒過證書期滿當日，一律當展延案"
+    ],
+    "answer": 2,
+    "solution": "第14點要求續用者在期滿前三至五個月內依流程先取驗證報告再申請展延，逾期提出視為新申請案。尚在舊證有效期不代表仍位在展延窗口，題目的期滿前二個月已晚。",
+    "explanation": "第14點要求續用者在期滿前三至五個月內依流程先取驗證報告再申請展延，逾期提出視為新申請案。尚在舊證有效期不代表仍位在展延窗口，題目的期滿前二個月已晚。",
+    "optionExplanations": [
+      "逾期不生無條件延長效果",
+      "換送件媒介不延長窗口",
+      "正確：申請期限與證書效期應區分",
+      "忽略較早的展延期限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第14點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-2985",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2985,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築採用環境保護產品之標章行政",
+    "question": "原證書展延案已如期提出，但因不可歸責廠商的事由，未於屆滿前完成審查換證。依第14點第二項，得如何延長舊使用期間？",
+    "options": [
+      "不經通知得由廠商自行延半年",
+      "每次最低延長一年",
+      "即使及時申請，非可歸責情形也不許延長",
+      "每次以三個月為限，由指定驗證機構及環境部分別通知"
+    ],
+    "answer": 3,
+    "solution": "第14點第二項對及時申請展延、非可歸責廠商卻未完成審查及換發者，有延長舊使用期間的機制。每次上限三個月，並由指定機構與環境部分別通知，不是廠商自行延展。",
+    "explanation": "第14點第二項對及時申請展延、非可歸責廠商卻未完成審查及換發者，有延長舊使用期間的機制。每次上限三個月，並由指定機構與環境部分別通知，不是廠商自行延展。",
+    "optionExplanations": [
+      "自行宣告超出上限且角色錯誤",
+      "三個月是上限非一年下限",
+      "忽略明定的特殊展延機制",
+      "正確：同時符合原因、期間與通知"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "環境部《環境保護產品申請審查作業規範》（GL007891），112/11/20 環部綜字第1121322109號函修正名稱及全文14點，並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "環境保護產品申請審查作業規範第14點（112/11/20）",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2531",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2531,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "普通木構樓板由多根窄板側立並排而成，所有主要木紋同向，板間以釘或木銷相連。題設沒有另設橫向結構面板。哪種跨向的初步模型最合理？",
+    "options": [
+      "兩個方向的跨度取決於外觀是否有同色木紋",
+      "以順著主木板長向的一向跨承為起點，橫向局部傳力仍須另查",
+      "將其直接當成各向剛度相同的雙向厚板",
+      "因沿主木板長向有木紋，所以不可能沿該向跨承"
+    ],
+    "answer": 1,
+    "solution": "側立木板成排布置後，主荷載通常沿板條的長向彎曲並進入支承。釘或木銷雖可使局部受力向旁板分散，但不代表在正交方向也有同一彎曲剛度與連續性；需另外辨認跨向及面內力路。",
+    "explanation": "側立木板成排布置後，主荷載通常沿板條的長向彎曲並進入支承。釘或木銷雖可使局部受力向旁板分散，但不代表在正交方向也有同一彎曲剛度與連續性；需另外辨認跨向及面內力路。",
+    "optionExplanations": [
+      "外觀不會建立跨向和支承模型",
+      "正確：清楚區分主跨承和局部橫向轉移",
+      "所有板條同向，不應無證據採等向雙向",
+      "長向木材本來可作為一向彎曲構件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE Technote 30：釘接層疊木板的主要跨向與面內構造",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/TECHNOTE/technote30.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2532",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2532,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "假想木條層疊的樓面拆除上方結構面板前後，木條及其主要支承梁都沒有變。若上方板本來承擔平面內剪力，拆除後只看上下承重仍正常，最容易漏掉什麼？",
+    "options": [
+      "樓面作水平隔板時的平面內連續傳力可能已改變",
+      "主跨承看似正常就證明所有地震風力路徑都不變",
+      "只有上方面板的塗裝會改變",
+      "拆面板後所有支承梁幾何一定被換掉"
+    ],
+    "answer": 0,
+    "solution": "長向木條支承人員及自重，是垂直承載機制；樓面作隔板將水平荷載送往立面抗力構件，則需面內剪力路徑。上方面板如果原先參與這條力路，其移除就不能只靠觀察垂直撓度來判斷。",
+    "explanation": "長向木條支承人員及自重，是垂直承載機制；樓面作隔板將水平荷載送往立面抗力構件，則需面內剪力路徑。上方面板如果原先參與這條力路，其移除就不能只靠觀察垂直撓度來判斷。",
+    "optionExplanations": [
+      "正確：正確區分垂直跨承與平面內隔板功能",
+      "兩種受力方向不同，不能互相證明",
+      "若面板是結構層，改變不只是表面",
+      "題述未改兩條主支承梁"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：重木構樓面隔板的結構板、板縫與面內力路",
+        "url": "https://www.woodworks.org/complex-events/q3-2023-design-of-mass-timber-diaphragms-clt-guide-breneman-mcdonnell-online/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2533",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2533,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "某教學弱向接縫上的結構條板需傳 9 kN 面內剪力；假定共有六支等剛度、同變形的緊固件共同傳力，其中兩支尚未接觸。只問四支有效件平均分攤的剪力，是多少？",
+    "options": [
+      "1.50 kN",
+      "4.50 kN",
+      "9.00 kN",
+      "2.25 kN"
+    ],
+    "answer": 3,
+    "solution": "只有真正接觸的緊固件被題目允許分攤這一方向的力。在四支有效件同變形且剛度相同的模型中，以九千牛頓除四，為每支二點二五千牛頓；這是名目均分例題，不是合格試驗的每支額定值。",
+    "explanation": "只有真正接觸的緊固件被題目允許分攤這一方向的力。在四支有效件同變形且剛度相同的模型中，以九千牛頓除四，為每支二點二五千牛頓；這是名目均分例題，不是合格試驗的每支額定值。",
+    "optionExplanations": [
+      "計入尚未接觸的兩支",
+      "誤以失去接觸的兩支分攤",
+      "把群組全部作用集中到單一支",
+      "正確：按實際已受力的緊固件數平均"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：釘接或木銷層疊板的板縫面內剪力細部",
+        "url": "https://www.woodworks.org/cad-revit/mass-timber/nlt-or-dlt-panels-connect-with-single-surface-spline/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2534",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2534,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "一個假想木銷層疊板小試件由兩條厚板並排，甲、乙是同一木紋方向且都由同樣端托支承。只在正跨中把同一小載重加在甲；如果量到兩條在該截面有完全一致的撓度，可否由這個數字直接判定每一根木銷的剪力相同？",
+    "options": [
+      "可以，因此可直接將一根銷受力乘所有銷數",
+      "不可能有同撓，因荷載沒有直接加在乙上",
+      "不可，單截面的變形相容不能決定每個沿長向連接的剪力分布",
+      "可以，兩條在一點同撓必使每支銷都等力"
+    ],
+    "answer": 2,
+    "solution": "單一截面的撓度相同，只描述那個位置的相容結果。各連接的力會隨相對變形、受力區和連接有效程度而變；同撓可由多種沿長度的力傳遞造成，不能用一個剖面的位移代替各銷試驗。",
+    "explanation": "單一截面的撓度相同，只描述那個位置的相容結果。各連接的力會隨相對變形、受力區和連接有效程度而變；同撓可由多種沿長度的力傳遞造成，不能用一個剖面的位移代替各銷試驗。",
+    "optionExplanations": [
+      "不知道各銷實際受力，不能逐支等量複計",
+      "有有效的側邊接合時，乙仍可能隨甲一起變形",
+      "正確：相容結果與局部內力分布是不同資料",
+      "同撓並不要求所有位置的相對變形和剛度都同值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE Technote 30：釘接層疊木板的主要跨向與面內構造",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/TECHNOTE/technote30.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2535",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2535,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "比較兩個同尺寸的側立板條模型，甲在局部板縫有可量到的相對滑移；乙適當連接後在同處幾乎無滑移。若用同一點載重比較橫向分布，下列何者最嚴謹？",
+    "options": [
+      "無滑移只可能因兩片板必不傳任何剪力",
+      "需分開考慮兩試件的板間剪切相容和分攤",
+      "同外形足以保證每根板條都分同一份力",
+      "相對滑移是隔板整體剛度已知相等的證據"
+    ],
+    "answer": 1,
+    "solution": "窄板間的連接限制相鄰板條相對運動，影響尖峰載重是否向鄰條分散。兩塊試件雖幾何相同，滑移差異顯示其相容機制及有效剛度可能不同，不能先指定完全一樣的分攤分布。",
+    "explanation": "窄板間的連接限制相鄰板條相對運動，影響尖峰載重是否向鄰條分散。兩塊試件雖幾何相同，滑移差異顯示其相容機制及有效剛度可能不同，不能先指定完全一樣的分攤分布。",
+    "optionExplanations": [
+      "小滑移仍可伴隨有效傳剪",
+      "正確：以連接的相容條件辨識載重分散",
+      "相同幾何未規定板間連接作用",
+      "局部滑移不等於已驗證全板隔板剛度一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE Technote 30：釘接層疊木板的主要跨向與面內構造",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/TECHNOTE/technote30.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2536",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2536,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "同樣外形的木板條組，甲使用金屬釘，乙用乾木銷插入較濕的木板條。資料稱乙在含水狀態逐步平衡後木銷變緊。較合理的材料機理是什麼？",
+    "options": [
+      "木銷的含水改變引起橫向尺寸變化，配合接合面的實際拘束",
+      "因為木銷名稱含木，它在任何含水狀態都不會變形",
+      "木銷一定隨濕度升高後無限拉長",
+      "只有化學水泥凝結可解釋接合變緊"
+    ],
+    "answer": 0,
+    "solution": "使用乾木銷的組裝概念，可使木銷在與周圍材料調濕時膨脹並增加干涉配合。但尺寸變化具方向性且受含水和周圍拘束影響，不能把它描述成永遠不動或任一方向無限制延伸。",
+    "explanation": "使用乾木銷的組裝概念，可使木銷在與周圍材料調濕時膨脹並增加干涉配合。但尺寸變化具方向性且受含水和周圍拘束影響，不能把它描述成永遠不動或任一方向無限制延伸。",
+    "optionExplanations": [
+      "正確：是含水變化與尺寸配合共同造成",
+      "木材橫紋方向可有顯著濕脹乾縮",
+      "木材各方向不同且變形並非無限",
+      "題設不是灌漿固化機制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AIBC與Engineers and Geoscientists BC聯合專業指引：側立木板、釘接及木銷層疊板",
+        "url": "https://tools.egbc.ca/registrants/practice-resources/guidelines-advisories/Document/01525AMWZW3625N5THY5AL72A3JSPGY7QK/Joint%20Professional%20Practice%20Guidelines%20-%20Encapsulated%20Mass%20Timber%20Construction%20up%20to%2012%20Storeys%20%5BP#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2537",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2537,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "一塊教學層疊板的寬向由 20 根窄木條排成，模型每根依同方向自由變化量為 −0.15 mm，未跨界約束且不計接縫空隙。整塊自由寬度變化為何？",
+    "options": [
+      "+3.0 mm",
+      "−0.0075 mm",
+      "−3.0 mm",
+      "−0.15 mm"
+    ],
+    "answer": 2,
+    "solution": "總寬在題設等於二十根板條橫向幾何尺寸的連續加總。每根沿寬向短少零點一五毫米時，等號兩側把各根帶符號的改變累加，所以整塊寬度縮短三毫米；實際連接若拘束，則不可直接沿用自由變形。",
+    "explanation": "總寬在題設等於二十根板條橫向幾何尺寸的連續加總。每根沿寬向短少零點一五毫米時，等號兩側把各根帶符號的改變累加，所以整塊寬度縮短三毫米；實際連接若拘束，則不可直接沿用自由變形。",
+    "optionExplanations": [
+      "把縮短符號判成增長",
+      "不需將單根變形除以總數再減小",
+      "正確：逐根累積同方向自由寬度變化",
+      "只算一根板條，未算整塊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AIBC與Engineers and Geoscientists BC聯合專業指引：側立木板、釘接及木銷層疊板",
+        "url": "https://tools.egbc.ca/registrants/practice-resources/guidelines-advisories/Document/01525AMWZW3625N5THY5AL72A3JSPGY7QK/Joint%20Professional%20Practice%20Guidelines%20-%20Encapsulated%20Mass%20Timber%20Construction%20up%20to%2012%20Storeys%20%5BP#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2538",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2538,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "在一個等高層疊木板的教具上，所有板條均沿自己的跨度簡支。有一條板在靠跨中鑽孔失去一段有效材料，圖面卻只標洞口面積。用於局部受力辨識，還應優先標出什麼？",
+    "options": [
+      "只能用總面積比例，任何孔的位置都無關",
+      "只要全板總重減少，受影響條帶必更強",
+      "孔越接近木紋越不需要說明跨向",
+      "穿過哪些受力板條、孔的實際位置與負載改道到支承的方式"
+    ],
+    "answer": 3,
+    "solution": "局部開孔可截掉本來沿長向彎曲的板條，發生位置和被切斷的條帶數量會影響原有荷載路徑。只看洞口面積無法辨認其他板條是否有足夠傳力能力，以及有無連接或邊框重新把力送到支承。",
+    "explanation": "局部開孔可截掉本來沿長向彎曲的板條，發生位置和被切斷的條帶數量會影響原有荷載路徑。只看洞口面積無法辨認其他板條是否有足夠傳力能力，以及有無連接或邊框重新把力送到支承。",
+    "optionExplanations": [
+      "同面積但位置方向不同可切到不同受力條帶",
+      "自重減少不能抵銷斷面和力流變動",
+      "靠近主跨承構件尤其需要標清方向",
+      "正確：辨認實際被切到的構件，而非只看面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE Technote 30：釘接層疊木板的主要跨向與面內構造",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/TECHNOTE/technote30.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2539",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2539,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "同一教具樓板的邊板與內板各受相同的局部試驗力。內板兩側都接有可傳力的鄰板，邊板僅一側有相同型式鄰板，不計額外邊框。能否直接把內板得到的橫向擴散範圍鏡射套用給邊板？",
+    "options": [
+      "不能，邊緣缺一條鄰板傳力路，載重分攤未必相同",
+      "可以，因測得的載重大小相同",
+      "可以，兩處板間接合一定有兩條完全一樣的路",
+      "不能，因邊板永遠無法承受任何豎向力"
+    ],
+    "answer": 0,
+    "solution": "內板可經兩側接縫向相鄰板條傳荷；邊板少了一側實體板和接合，在無額外邊框時不能假定仍有同樣幾何對稱。若用局部分載模型，需根據實際有效鄰條和連接重建分配。",
+    "explanation": "內板可經兩側接縫向相鄰板條傳荷；邊板少了一側實體板和接合，在無額外邊框時不能假定仍有同樣幾何對稱。若用局部分載模型，需根據實際有效鄰條和連接重建分配。",
+    "optionExplanations": [
+      "正確：實際可傳力的鄰板數與邊界不同",
+      "同荷載幅不保證相同受力區",
+      "邊條一側沒有鄰板是題設條件",
+      "邊板本身仍可沿長向支承"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE Technote 30：釘接層疊木板的主要跨向與面內構造",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/TECHNOTE/technote30.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2540",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2540,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "兩種木銷樓面模型皆加了上層接縫用板條，但只有甲的板條確實跨接並緊固到兩片樓板；乙只固定在一片上，另一側未連接。針對橫向面內剪力，何種差異最直接？",
+    "options": [
+      "片上使用相同材料，乙便必然和甲同樣能跨縫",
+      "縫看起來被蓋住就證明兩片力學相容",
+      "甲的接合只能阻止豎向變形，不能任何面內傳力",
+      "乙尚未建立跨越接縫的連續剪力路徑"
+    ],
+    "answer": 3,
+    "solution": "跨縫板條一側接受剪力後，還要經另一側緊固件把力傳到鄰板。只有覆蓋而沒有兩側有效接合，剪力路在接縫處仍中斷；被遮住的外觀不會自動形成跨板的連續力學關係。",
+    "explanation": "跨縫板條一側接受剪力後，還要經另一側緊固件把力傳到鄰板。只有覆蓋而沒有兩側有效接合，剪力路在接縫處仍中斷；被遮住的外觀不會自動形成跨板的連續力學關係。",
+    "optionExplanations": [
+      "同材不會補上不存在的一側緊固",
+      "外觀連續不等於受力連續",
+      "題設緊固板條可按其配置傳面內力",
+      "正確：兩側實際有接頭才能跨縫傳力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：釘接或木銷層疊板的板縫面內剪力細部",
+        "url": "https://www.woodworks.org/cad-revit/mass-timber/nlt-or-dlt-panels-connect-with-single-surface-spline/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2541",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2541,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "理想教具在板縫兩側分別有一排緊固件，力先從第一排轉入跨縫條板，再由第二排轉出。若有 5 kN 剪力穿越整條接縫，且忽略其他力路，各排傳力合量各是多少？",
+    "options": [
+      "兩排各 10 kN，因為要雙重計入",
+      "兩排各 5 kN，因為沿這條路串聯",
+      "兩排各 2.5 kN，因為有兩排",
+      "第一排 5 kN，第二排 0 kN"
+    ],
+    "answer": 1,
+    "solution": "板縫的力依序經第一排連接進入條板，並由第二排連接送給鄰板，兩排位於串聯路徑，並未在同一傳力截面平分。由條板的自由體平衡，兩排的合量應各為五千牛頓且作用方向相反。",
+    "explanation": "板縫的力依序經第一排連接進入條板，並由第二排連接送給鄰板，兩排位於串聯路徑，並未在同一傳力截面平分。由條板的自由體平衡，兩排的合量應各為五千牛頓且作用方向相反。",
+    "optionExplanations": [
+      "兩個配對反力不需要把每排荷載加倍",
+      "正確：兩側依序傳力，非兩排平行均分",
+      "把串聯力路誤當成並聯支路",
+      "若第二排零力，隔縫無法把剪力送給另一板"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：釘接或木銷層疊板的板縫面內剪力細部",
+        "url": "https://www.woodworks.org/cad-revit/mass-timber/nlt-or-dlt-panels-connect-with-single-surface-spline/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2542",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2542,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "平面內模型中，各木條主要沿 X 跨向支承，樓面上緊固的面板把剪力送向 Y 方向的指定集力線。若在面板之間留一條無連續剪力構造的長縫，結構示意最需要更新什麼？",
+    "options": [
+      "長縫只改顏色，不需寫進受力示意",
+      "因集力線有名稱，不需檢查其與面板間的連接",
+      "跨該縫的面內力流和集力構件是否仍相連",
+      "只要木條 X 向繼續承載，所有 Y 向剪力路必不變"
+    ],
+    "answer": 2,
+    "solution": "垂直力能沿木條進入支承，不代表上方面板形成的水平傳力仍完全連續。長縫若沒有能將剪力跨越的構造，可能改變其抵達集力線的路徑；應明確說明縫的功能及實際接頭分布。",
+    "explanation": "垂直力能沿木條進入支承，不代表上方面板形成的水平傳力仍完全連續。長縫若沒有能將剪力跨越的構造，可能改變其抵達集力線的路徑；應明確說明縫的功能及實際接頭分布。",
+    "optionExplanations": [
+      "縫可能中斷面內連續性",
+      "集力線須真正迎接由面板傳來的力",
+      "正確：跨縫條件會改變水平剪力所在的實際路徑",
+      "不同方向包含不同力與連接"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：重木構樓面隔板的結構板、板縫與面內力路",
+        "url": "https://www.woodworks.org/complex-events/q3-2023-design-of-mass-timber-diaphragms-clt-guide-breneman-mcdonnell-online/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2543",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2543,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "假想樓面有八根同材同長板條。四根的跨端完整支承，另四根靠接縫連到有支承的板而沒有自己的直接端托。用樓面總厚度推估所有板條主跨承力，會漏掉什麼？",
+    "options": [
+      "木條截面一樣即保證全部都有直接端反力",
+      "接縫只是裝飾分格，不可能改變端部力",
+      "只要木條夠厚，沒有端托便不需要其他力路",
+      "後四根的荷載要先經接縫轉入有直接支承的板，不能與前四根視為同一邊界"
+    ],
+    "answer": 3,
+    "solution": "板條是否有自己的直接支承是構件模型不可省的條件。缺少端托的條帶必須藉已能傳力的接縫或其他支路送出反力；若只算各自完整跨承，就會把不存在的端反力分給四根板。",
+    "explanation": "板條是否有自己的直接支承是構件模型不可省的條件。缺少端托的條帶必須藉已能傳力的接縫或其他支路送出反力；若只算各自完整跨承，就會把不存在的端反力分給四根板。",
+    "optionExplanations": [
+      "同截面不能創造不存在的支承",
+      "接縫可以成為必要的傳力部位",
+      "加厚板條不能代替完整支承路徑",
+      "正確：連續力路和截面大小是不同前提"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE Technote 30：釘接層疊木板的主要跨向與面內構造",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/TECHNOTE/technote30.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2544",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2544,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "在教具邊緣裝一列順向連續木條與另一列短木條，末端在同一斷面形成對接。若相連木條沒有可跨接的彎曲連接，為何仍須在圖上標出所有對接位置？",
+    "options": [
+      "對接只增加乾態總重量，沒有局部影響",
+      "對接可讓條帶本身不再連續，需判別載重能否轉往相鄰不中斷的木條",
+      "所有對接都等價於完整但看不見的連續梁",
+      "木條左右長度相等，就可忽略任一條的中斷"
+    ],
+    "answer": 1,
+    "solution": "力沿木條彎曲時，連續性不會從兩端看似相貼就自動延續。若多條在同段有對接且不能個別轉移彎矩或剪力，需要確認其他不中斷條帶和側面連接是否提供繞行路徑。",
+    "explanation": "力沿木條彎曲時，連續性不會從兩端看似相貼就自動延續。若多條在同段有對接且不能個別轉移彎矩或剪力，需要確認其他不中斷條帶和側面連接是否提供繞行路徑。",
+    "optionExplanations": [
+      "對接會直接影響局部力路，不只重量",
+      "正確：按木條接續情形建立實際結構路徑",
+      "未證實的對接並不是剛性連接",
+      "長度一樣仍有連續性和接點不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE Technote 30：釘接層疊木板的主要跨向與面內構造",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/TECHNOTE/technote30.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2545",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2545,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "模型中兩片層疊木板的長向與寬向濕變形都由不同方向的規距量測。報告要追蹤接縫何時開始受擠，優先對照哪個位移？",
+    "options": [
+      "把兩方向量測做平方和後視為所有接縫閉合",
+      "只量上層板孔洞的形狀，不需兩片相對位置",
+      "沿接縫法向的兩片相對位移，另保留各自的濕度時程",
+      "只對照兩片沿縫一同向前的共同移動"
+    ],
+    "answer": 2,
+    "solution": "接縫受擠需要兩側面在接縫法向相向靠近並貼合，沿縫方向一同移動不能直接關閉間隙。木材含水變動可能在不同方向產生不同變形，因此需找對幾何分量並記錄時序。",
+    "explanation": "接縫受擠需要兩側面在接縫法向相向靠近並貼合，沿縫方向一同移動不能直接關閉間隙。木材含水變動可能在不同方向產生不同變形，因此需找對幾何分量並記錄時序。",
+    "optionExplanations": [
+      "無方向的量值不能辨別相向或遠離",
+      "要確認縫寬變動仍需兩側位置資料",
+      "正確：法向位移分量才直接決定開口是否關閉",
+      "共同切向移動不會直接壓縮縫寬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AIBC與Engineers and Geoscientists BC聯合專業指引：側立木板、釘接及木銷層疊板",
+        "url": "https://tools.egbc.ca/registrants/practice-resources/guidelines-advisories/Document/01525AMWZW3625N5THY5AL72A3JSPGY7QK/Joint%20Professional%20Practice%20Guidelines%20-%20Encapsulated%20Mass%20Timber%20Construction%20up%20to%2012%20Storeys%20%5BP#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2546",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2546,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "同一個局部豎向點載實驗，三根相同板條在同一截面對照測得彎矩可分解成 2、4、6 kN·m，題目只求這三根合成彎矩中中央板條 4 kN·m 所占的比例，約為？",
+    "options": [
+      "33.3%",
+      "50.0%",
+      "66.7%",
+      "25.0%"
+    ],
+    "answer": 0,
+    "solution": "在同截面且各條彎矩定義方向相同的前提下，先把二、四、六相加得到總計十二千牛頓公尺。中央板條所占是四除十二，約三分之一；未提供的接縫和側向力不能從此比例唯一反推。",
+    "explanation": "在同截面且各條彎矩定義方向相同的前提下，先把二、四、六相加得到總計十二千牛頓公尺。中央板條所占是四除十二，約三分之一；未提供的接縫和側向力不能從此比例唯一反推。",
+    "optionExplanations": [
+      "正確：用三個板條在同一截面的彎矩總和作分母",
+      "誤刪除另一個有效板條的彎矩",
+      "這不是中央的四千牛頓公尺占比",
+      "把總量或分量的基準錯置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE Technote 30：釘接層疊木板的主要跨向與面內構造",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/TECHNOTE/technote30.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2547",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2547,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "木銷板模型的未完成階段只把面板靠自己的長向跨梁，之後才裝上各塊面板間的接合和連到水平抗力構件的零件。若試驗確認木塊已能承重，但還沒有完成接合，哪項仍不能宣稱？",
+    "options": [
+      "臨時階段和使用期可能是兩種模型",
+      "水平隔板的剪力和集力路徑已等同最終完成狀態",
+      "板條重力可以在題給直接端托上傳入支承",
+      "可按各階段紀錄有無跨板連接"
+    ],
+    "answer": 1,
+    "solution": "支承木條的梁讓未完成面板可能具有基本的豎向力路，但隔板要透過面內連接把水平力送到抗側構件。未裝的零件不能出現在當下自由體的力路中，因而不宜把完成圖拿來代替臨時階段。",
+    "explanation": "支承木條的梁讓未完成面板可能具有基本的豎向力路，但隔板要透過面內連接把水平力送到抗側構件。未裝的零件不能出現在當下自由體的力路中，因而不宜把完成圖拿來代替臨時階段。",
+    "optionExplanations": [
+      "兩階段具有可能不同的連接及邊界",
+      "正確：隔板機能須有當時已有效的實際連接",
+      "這是題中已交代的豎向受力",
+      "分階段保存證據是恰當作法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：重木構樓面隔板的結構板、板縫與面內力路",
+        "url": "https://www.woodworks.org/complex-events/q3-2023-design-of-mass-timber-diaphragms-clt-guide-breneman-mcdonnell-online/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2548",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2548,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "教學上部面板之跨縫試驗，用 8 kN 側向荷載量得接縫滑移 0.40 mm；側向助具本身與木條段變形另有記錄，並未包含於該滑移。僅按這個量測的割線剛度，值為何？",
+    "options": [
+      "0.05 kN/mm",
+      "8 kN/mm",
+      "20 kN/mm",
+      "3.2 kN/mm"
+    ],
+    "answer": 2,
+    "solution": "題設位移計只量接縫自身相對滑移，因此使用總剪力除零點四毫米即可求該接縫在此載點的割線剛度。結果二十千牛頓每毫米，這與整體木板的面內剛度不是同一項。",
+    "explanation": "題設位移計只量接縫自身相對滑移，因此使用總剪力除零點四毫米即可求該接縫在此載點的割線剛度。結果二十千牛頓每毫米，這與整體木板的面內剛度不是同一項。",
+    "optionExplanations": [
+      "倒算的是柔度且量綱應是每千牛頓位移",
+      "只讀剪力不算量測變形",
+      "正確：接縫力除以接縫滑移並保留試區範圍",
+      "相乘不符合端部剛度定義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：釘接或木銷層疊板的板縫面內剪力細部",
+        "url": "https://www.woodworks.org/cad-revit/mass-timber/nlt-or-dlt-panels-connect-with-single-surface-spline/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2549",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2549,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "某教具一個檔位的面內輸入經樓面上層板送到三段互相獨立的集力線。已知可由全部路徑送出的合力為 24 kN，前兩條的實測分別為 5、9 kN。若沒有其他外部路徑，同方向第三條是何量？",
+    "options": [
+      "14 kN",
+      "8 kN",
+      "24 kN",
+      "10 kN"
+    ],
+    "answer": 3,
+    "solution": "以整個隔板試體取自由體，各獨立支路同方向的力加總必須平衡已知輸入二十四千牛頓。扣除前兩條合計十四後，剩十千牛頓，不能把有三條路的個數逕當成三等分的理由。",
+    "explanation": "以整個隔板試體取自由體，各獨立支路同方向的力加總必須平衡已知輸入二十四千牛頓。扣除前兩條合計十四後，剩十千牛頓，不能把有三條路的個數逕當成三等分的理由。",
+    "optionExplanations": [
+      "這是前兩條加總，不是第三條",
+      "只有三支分擔等量才會等於八",
+      "未扣除前兩條已承擔的力",
+      "正確：由總額扣除已量到的有效支路"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：重木構樓面隔板的結構板、板縫與面內力路",
+        "url": "https://www.woodworks.org/complex-events/q3-2023-design-of-mass-timber-diaphragms-clt-guide-breneman-mcdonnell-online/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2550",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2550,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "木銷樓板的試驗報告引用相同乾燥後的最終尺寸，卻未記一塊經反覆吸濕、另一塊只單次乾燥。若要比較釘接或木銷接頭的滑移，文章應如何表述？",
+    "options": [
+      "相同終點尺寸不能排除歷程不同，尚需比對階段含水與接縫運動",
+      "終點一致便保證每個時間點的滑移相同",
+      "只有木材的顏色決定前後接合運動",
+      "量測試件總重可自動替代所有時間與變形資料"
+    ],
+    "answer": 0,
+    "solution": "組件含水變動可改變板條寬度、木銷配合及接觸狀況。相同最終尺寸不會記錄中途曾經的拘束、局部相對運動或可能殘位，應將含水歷程和位移歷程配對後才作接頭比較。",
+    "explanation": "組件含水變動可改變板條寬度、木銷配合及接觸狀況。相同最終尺寸不會記錄中途曾經的拘束、局部相對運動或可能殘位，應將含水歷程和位移歷程配對後才作接頭比較。",
+    "optionExplanations": [
+      "正確：保留與木材接觸狀態有關的時間資訊",
+      "不同路徑仍可回到相似尺寸",
+      "顏色不是可驗證的接頭滑移紀錄",
+      "總重不能描述各接縫的相對移動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AIBC與Engineers and Geoscientists BC聯合專業指引：側立木板、釘接及木銷層疊板",
+        "url": "https://tools.egbc.ca/registrants/practice-resources/guidelines-advisories/Document/01525AMWZW3625N5THY5AL72A3JSPGY7QK/Joint%20Professional%20Practice%20Guidelines%20-%20Encapsulated%20Mass%20Timber%20Construction%20up%20to%2012%20Storeys%20%5BP#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2551",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2551,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "同一釘接木條試片的跨中撓度與兩端扭角有人同時量測。甲、乙兩種試件在跨中撓度相同，但甲的外側板條轉得比乙多；兩組荷載、樓板跨向及支承名目位置一致。下列哪句可據此成立？",
+    "options": [
+      "外側板條轉角較多等於所有木板都不受彎",
+      "不應量角度，因位移已能唯一回推出各條扭矩",
+      "跨中主彎撓度相近，不能排除兩試件的局部扭轉或側向拘束特性不同",
+      "跨中撓度相同便足以宣布所有方向的剛度一致"
+    ],
+    "answer": 2,
+    "solution": "窄木條除了跨向彎曲，也可以因偏心作用或相鄰板條約束不同而有局部扭轉。中央位移只表示某一位置的豎向響應，另量到外條的轉角不同就是需要分開描述的運動資訊，尚不能只憑撓度宣布所有剛度一致。",
+    "explanation": "窄木條除了跨向彎曲，也可以因偏心作用或相鄰板條約束不同而有局部扭轉。中央位移只表示某一位置的豎向響應，另量到外條的轉角不同就是需要分開描述的運動資訊，尚不能只憑撓度宣布所有剛度一致。",
+    "optionExplanations": [
+      "局部扭轉不會自動取消跨向彎曲",
+      "同一點的位移無法唯一決定各條扭矩",
+      "正確：同一撓度和不同方向的轉動可同時發生",
+      "中點位移資訊不足以描述扭轉剛度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE Technote 30：釘接層疊木板的主要跨向與面內構造",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/TECHNOTE/technote30.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2552",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2552,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "單向側立條板教具設兩種荷載工況：甲由大面積均勻平台壓下，乙同總力卻集中在一條窄木板中線。若要確認局部變形分布，為什麼不宜直接把甲的平面位移圖套給乙？",
+    "options": [
+      "因同總力，所有板條的荷載一定均分",
+      "兩工況的位移十足無關於接頭剪力",
+      "乙總力雖相同，仍可直接增為甲的兩倍使用",
+      "同總力分布面積與作用位置不同，接縫和相鄰板分流的需求可改變"
+    ],
+    "answer": 3,
+    "solution": "均布載重本來讓多根板條同時接受作用，局部荷重則需從載入的一條起始，再藉板間連接向其他條分散。兩者可能得到不同局部位移、接縫滑移及高度差，不能以合力相等代替施力分布。",
+    "explanation": "均布載重本來讓多根板條同時接受作用，局部荷重則需從載入的一條起始，再藉板間連接向其他條分散。兩者可能得到不同局部位移、接縫滑移及高度差，不能以合力相等代替施力分布。",
+    "optionExplanations": [
+      "局部點載不保證一開始便均分",
+      "兩側變形差會與接頭剪力相容相關",
+      "題設總力沒有改變，不能任意翻倍",
+      "正確：要保留從載入區走向鄰條的局部力路"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE Technote 30：釘接層疊木板的主要跨向與面內構造",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/TECHNOTE/technote30.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2553",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2553,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "樓板面板把面內作用送到接縫，再從固定位置拉結到邊界集力線。某份示意改變了上面板接縫位置，木條厚度與跨梁都沒變。要確保原模型仍可用，應先比對哪項？",
+    "options": [
+      "新的縫線是否把原分配區分割，及有效連接能否將力再送至同一集力線",
+      "主木條同厚便足以證明新的面內連接一樣",
+      "上面板尺寸不會影響力從何處匯出",
+      "只需看覆面顏色，無須對照實際接縫圖"
+    ],
+    "answer": 0,
+    "solution": "相同木條可保持主豎向跨度，但面板接縫改變可能重排面內剪力沿接頭的分配。應先沿新縫定位各塊受力區和有效連接，再看是否仍接到同一條集力構件，不能只核對長向主板厚度。",
+    "explanation": "相同木條可保持主豎向跨度，但面板接縫改變可能重排面內剪力沿接頭的分配。應先沿新縫定位各塊受力區和有效連接，再看是否仍接到同一條集力構件，不能只核對長向主板厚度。",
+    "optionExplanations": [
+      "正確：依新接縫幾何重新追蹤水平力路",
+      "豎向木條厚度不固定面板接縫",
+      "面板分塊可改變可傳力連接位置",
+      "不是觀感差異，需要結構配置圖"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：重木構樓面隔板的結構板、板縫與面內力路",
+        "url": "https://www.woodworks.org/complex-events/q3-2023-design-of-mass-timber-diaphragms-clt-guide-breneman-mcdonnell-online/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-2554",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2554,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "釘接與木銷層疊樓板",
+    "question": "兩條可比較的釘接板示意試驗，一次把接縫展開並以平面相對移動加載，另一次直接對整片樓板向下做承載。若用第二種試驗結果判定第一種接縫剪力或滑移，最缺哪一項？",
+    "options": [
+      "只要總樓板厚度一致便不再需要面內位移數據",
+      "目標接縫的受力方向、跨縫變形和傳力對照關係",
+      "兩次都叫木構試驗，因此不缺任何資料",
+      "只缺木板表面塗料資料"
+    ],
+    "answer": 1,
+    "solution": "樓板整片豎向加載主要檢視跨承、彎曲或局部板條分攤，並不自動建立面內接縫的荷載與滑移曲線。若要判斷該接縫的面內傳力，需要相符的載入方向及同一接縫的相對位移證據。",
+    "explanation": "樓板整片豎向加載主要檢視跨承、彎曲或局部板條分攤，並不自動建立面內接縫的荷載與滑移曲線。若要判斷該接縫的面內傳力，需要相符的載入方向及同一接縫的相對位移證據。",
+    "optionExplanations": [
+      "厚度不足以提供接縫的方向性變形",
+      "正確：維持測項與要推論的力路一致",
+      "相似名稱不能令兩個不同測項互換",
+      "塗料不會補出跨縫滑移資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-12",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：釘接或木銷層疊板的板縫面內剪力細部",
+        "url": "https://www.woodworks.org/cad-revit/mass-timber/nlt-or-dlt-panels-connect-with-single-surface-spline/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
