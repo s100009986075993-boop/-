@@ -11098,5 +11098,3805 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3992",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3992,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層疊槽板接合查驗",
+    "question": "Proslat Classic 8×4 樣板固定板條時，裝設者要將螺絲打入展示掛具所占的掛鉤槽。按原廠圖如何改？",
+    "options": [
+      "保留穿掛鉤槽，改用較短的螺絲",
+      "只在掛鉤槽中保留螺絲頭，將槽線抹平",
+      "改走標示的上部固定槽，不穿掛鉤槽",
+      "在兩條槽各打一支作雙重固定"
+    ],
+    "answer": 2,
+    "solution": "原廠剖面將上部固定溝和掛鉤使用槽畫成不同的空間，而且特別禁止從掛鉤槽固定。樣板要對照剖面確認螺絲穿過的是指定溝位，不能以換短螺絲或要求成品把螺絲頭遮住來代替界面的正確性。",
+    "explanation": "原廠剖面將上部固定溝和掛鉤使用槽畫成不同的空間，而且特別禁止從掛鉤槽固定。樣板要對照剖面確認螺絲穿過的是指定溝位，不能以換短螺絲或要求成品把螺絲頭遮住來代替界面的正確性。",
+    "optionExplanations": [
+      "長度改短不會改變打錯位置",
+      "遮住錯誤固定點不能恢復槽功能",
+      "正確：正確分離固定用和掛具使用的槽",
+      "其中一支仍穿過禁止的部位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Proslat Classic 8×4 2024 使用安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/2567/6394/files/88102_8x4_Slatwall_EN_FR_oct24.pdf?v=1729002690"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3993",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3993,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層疊槽板接合查驗",
+    "question": "Proslat Classic 第一板下緣尚未完全坐進起始 J 條，表面量到板頂卻已水平。繼續固定前如何判定？",
+    "options": [
+      "先在板下放任意薄墊再略過入座",
+      "先讓板下緣完全入座，再複查水平",
+      "只憑板頂已水平便可固定",
+      "先把第二板壓在上方代替首板查驗"
+    ],
+    "answer": 1,
+    "solution": "原廠對首板同時要求坐實於底部起始條以及保持水平，兩個條件各自有需查的位置。板頂水平可能只表示角度符合，不能證明板下緣有進入接收面；因此應先將這條界面做正確，再複核位置。",
+    "explanation": "原廠對首板同時要求坐實於底部起始條以及保持水平，兩個條件各自有需查的位置。板頂水平可能只表示角度符合，不能證明板下緣有進入接收面；因此應先將這條界面做正確，再複核位置。",
+    "optionExplanations": [
+      "自加墊不等於已符合指定入座",
+      "正確：兩個原廠首板條件均確認",
+      "只確認角度而未確認坐入",
+      "續板不能取代起始構造的查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Proslat Classic 8×4 2024 使用安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/2567/6394/files/88102_8x4_Slatwall_EN_FR_oct24.pdf?v=1729002690"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3994",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3994,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "槽板收邊與品型",
+    "question": "Proslat Classic 8×4 兩側直立 J 條要與底部水平 J 條接合。第 5 步圖示接點是哪種方式？",
+    "options": [
+      "讓水平條跨到側邊以完全遮住直條",
+      "垂直條搭在水平條處，固定件穿過兩條",
+      "垂直條與水平條故意留定寬敞縫",
+      "兩條正面對接而接點不穿過兩條"
+    ],
+    "answer": 1,
+    "solution": "手冊在側邊收頭的剖面指示垂直條與水平起始條搭接，固定點穿過兩者。驗收不只看轉角外觀是否成直角，也須確認兩條實際疊合的位置，若改成兩端各自獨立便不能稱為此型的指定接點。",
+    "explanation": "手冊在側邊收頭的剖面指示垂直條與水平起始條搭接，固定點穿過兩者。驗收不只看轉角外觀是否成直角，也須確認兩條實際疊合的位置，若改成兩端各自獨立便不能稱為此型的指定接點。",
+    "optionExplanations": [
+      "遮蔽方式沒有反映兩件搭接固定",
+      "正確：搭接及同一固定點符合原廠圖",
+      "原廠要求搭接而非留空縫",
+      "這不是原廠指定的共穿方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Proslat Classic 8×4 2024 使用安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/2567/6394/files/88102_8x4_Slatwall_EN_FR_oct24.pdf?v=1729002690"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3995",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3995,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "槽板收邊與品型",
+    "question": "一段 Classic 的最上層板因做到整牆而裁去了原出廠頂形。依原廠特別註記，頂部 L 條要怎樣安裝？",
+    "options": [
+      "完全照未裁板的卡唇直接扣合",
+      "直接把側 J 條轉為上方飾件",
+      "採手冊指定的矽利康固定方式",
+      "保留無收邊狀態並取消頂條"
+    ],
+    "answer": 2,
+    "solution": "未裁末板的頂飾條可以扣在固定溝上方的卡唇，但手冊另就整牆且裁過頂板的情境列矽利康固定。審樣時須辨別原有卡口還是否存在，而不是一律複製未加工板的卡接圖，也不會因此取消收邊。",
+    "explanation": "未裁末板的頂飾條可以扣在固定溝上方的卡唇，但手冊另就整牆且裁過頂板的情境列矽利康固定。審樣時須辨別原有卡口還是否存在，而不是一律複製未加工板的卡接圖，也不會因此取消收邊。",
+    "optionExplanations": [
+      "卡唇可能已不在，不能照抄",
+      "側邊 J 條不是指定頂部 L 件",
+      "正確：符合頂板已裁切的特別情況",
+      "裁頂不表示可以放棄完成收邊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Proslat Classic 8×4 2024 使用安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/2567/6394/files/88102_8x4_Slatwall_EN_FR_oct24.pdf?v=1729002690"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3996",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3996,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "隱藏槽板配件與規格",
+    "question": "看 storeWALL 原廠分級表，只核對指定 InstallStrip 隱藏固定系統相容性。Basic Duty、Standard Duty、Heavy Duty 的哪組結論正確？",
+    "options": [
+      "Basic 與 Standard 支援，Heavy 不列支援",
+      "Standard 與 Heavy 支援，Basic 不列支援",
+      "只有 Basic 列隱藏式固定支援",
+      "三個等級都支援相同隱藏固定"
+    ],
+    "answer": 1,
+    "solution": "原廠表把正面螺固另列為一種安裝方式，隱藏安裝搭配條件則只在標準與重型等級標為可用。不能由幾個系列都容許正面固定，推論它們也共享同一項隱藏配件，更不宜混用等級。",
+    "explanation": "原廠表把正面螺固另列為一種安裝方式，隱藏安裝搭配條件則只在標準與重型等級標為可用。不能由幾個系列都容許正面固定，推論它們也共享同一項隱藏配件，更不宜混用等級。",
+    "optionExplanations": [
+      "基本沒有列為適配，重型有",
+      "正確：直接對應原廠隱藏安裝欄",
+      "表內結果剛好不是這個組合",
+      "混淆面板共通與專用規格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "storeWALL 面板分級表",
+        "url": "https://www.storewall.com/wp-content/uploads/2024/02/storeWALL-Slatwall-Chart-Performance-chart-2024-1.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3997",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3997,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "隱藏槽板配件與規格",
+    "question": "storeWALL 的中間分縫件 Division Trim 有對應同系列尺寸，卻在板端設有 InstallStrip 時無法包住板端。原廠建議替代哪件？",
+    "options": [
+      "改用為此類安裝設計的平式收邊",
+      "改把板端蓋條安排在背後不可見處",
+      "加長同型分縫條的夾邊便直接送驗",
+      "改用同型分縫條，不理會背後干涉"
+    ],
+    "answer": 0,
+    "solution": "原廠產品說明指出隱裝條若剛好設在端頭，會妨礙正常分縫件包住或扣上板端，並建議改用其對應的平式收邊。這是接合截面的干涉及拆配問題，不是單靠顏色或購置較長同款可消除。",
+    "explanation": "原廠產品說明指出隱裝條若剛好設在端頭，會妨礙正常分縫件包住或扣上板端，並建議改用其對應的平式收邊。這是接合截面的干涉及拆配問題，不是單靠顏色或購置較長同款可消除。",
+    "optionExplanations": [
+      "正確：採原廠指出的相容零件處理干涉",
+      "背置與板端完成面的需求不符",
+      "加長未建立原廠相容性",
+      "同型件的干涉仍存在"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "storeWALL Division Trim 原廠規格",
+        "url": "https://www.storewall.com/shop/garage-storage-products/installation/division-trim/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3998",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3998,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "槽板包裝與備料",
+    "question": "Proslat Classic 8×4 只覆核 2024 手冊每箱的兩支短 J 條。四箱到貨實點七支，短缺多少？",
+    "options": [
+      "沒有短缺",
+      "缺一支",
+      "缺兩支",
+      "缺三支"
+    ],
+    "answer": 1,
+    "solution": "原廠配件表列每箱有兩支短型直立收邊，與一支長型底條分開。四箱這一類料件需求為八支，實點七支便缺一支。這是按零件角色進行交貨盤點，不把外觀相似的長底條計入短條數。",
+    "explanation": "原廠配件表列每箱有兩支短型直立收邊，與一支長型底條分開。四箱這一類料件需求為八支，實點七支便缺一支。這是按零件角色進行交貨盤點，不把外觀相似的長底條計入短條數。",
+    "optionExplanations": [
+      "未達八支，不能判齊料",
+      "正確：八減七等於一",
+      "多算一支差量",
+      "短缺不是用四箱減七支計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Proslat Classic 8×4 2024 使用安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/2567/6394/files/88102_8x4_Slatwall_EN_FR_oct24.pdf?v=1729002690"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3999",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3999,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "隱藏槽板配件與規格",
+    "question": "storeWALL 的 45 吋 HD InstallStrip 依原廠設計分為三個等長單段。本題不計損耗，兩條共可取得幾段、每段多長？",
+    "options": [
+      "六段，每段十五吋",
+      "六段，每段十二吋",
+      "三段，每段三十吋",
+      "四段，每段十五吋"
+    ],
+    "answer": 0,
+    "solution": "原廠就兩個等級編列不同分節，這裡指定重型的總長四十五英吋可依內建分段取得三節，每節十五英吋。兩條的節數是三乘二等於六，且六乘十五可還原兩原料總長九十吋。",
+    "explanation": "原廠就兩個等級編列不同分節，這裡指定重型的總長四十五英吋可依內建分段取得三節，每節十五英吋。兩條的節數是三乘二等於六，且六乘十五可還原兩原料總長九十吋。",
+    "optionExplanations": [
+      "正確：分段節數與各段長度均符合",
+      "十二吋是另一等級的單段長",
+      "把可併用的分段長當成等分結果",
+      "兩條都取三節不會只剩四節"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "storeWALL InstallStrip 安裝指引",
+        "url": "https://www.storewall.com/wp-content/uploads/2020/04/Installstrips.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4000",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4000,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "槽板收邊與品型",
+    "question": "兩套 Proslat Classic 要上下串接成一面連續槽牆，原廠故障排除頁如何看上段下緣？",
+    "options": [
+      "上段必先以 H 條水平方向收邊",
+      "上下交界限定用兩支 J 條背靠背",
+      "上段下緣必用最頂的 L 條起板",
+      "上段起始處不必另裝 J 條"
+    ],
+    "answer": 3,
+    "solution": "原廠把多區段的縱向相接與左右相接分成兩件事，連續往上時第二區的起點不必再放一支底部起始條。這不是取消全牆底部的原有收邊，也不能把專供左右分隔的型材錯裝到上下板間。",
+    "explanation": "原廠把多區段的縱向相接與左右相接分成兩件事，連續往上時第二區的起點不必再放一支底部起始條。這不是取消全牆底部的原有收邊，也不能把專供左右分隔的型材錯裝到上下板間。",
+    "optionExplanations": [
+      "手冊未將該件指定用於上下交界",
+      "兩支背靠背是左右連區的方法",
+      "頂部收邊非上段基座",
+      "正確：正確套用上下連接案例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Proslat Classic 8×4 2024 使用安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/2567/6394/files/88102_8x4_Slatwall_EN_FR_oct24.pdf?v=1729002690"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4001",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4001,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "槽板收邊與品型",
+    "question": "三組 Proslat Classic 左右並排，不採另外選購的 H 分縫件。按原廠每道中間接界的作法，兩道中縫共需多少支直立 J 條？",
+    "options": [
+      "兩支",
+      "六支",
+      "三支",
+      "四支"
+    ],
+    "answer": 3,
+    "solution": "每兩區段左右相接，原廠的基本作法是一雙直 J 條背靠背，三區排在同一直線只有兩道中間分隔。每道兩件所以共四件。題目只算中縫，不包含最外端另外可能用到的端頭收邊。",
+    "explanation": "每兩區段左右相接，原廠的基本作法是一雙直 J 條背靠背，三區排在同一直線只有兩道中間分隔。每道兩件所以共四件。題目只算中縫，不包含最外端另外可能用到的端頭收邊。",
+    "optionExplanations": [
+      "只計了縫數而未乘件數",
+      "把三區誤算成三道中縫",
+      "誤用區段數作構件量",
+      "正確：兩中縫各兩件所以為四"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Proslat Classic 8×4 2024 使用安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/2567/6394/files/88102_8x4_Slatwall_EN_FR_oct24.pdf?v=1729002690"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4002",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4002,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "槽板收邊與品型",
+    "question": "未裁頂的 Classic 最終上緣要試扣收口條，材料表只帶了側 J 條及一支 L 條。哪個界面符合手冊？",
+    "options": [
+      "用 J 條朝牆後遮掉固定溝",
+      "用 L 條直接夾在最底起始條",
+      "用 J 條卡住掛鉤槽正中央",
+      "用 L 條卡住固定溝上方唇緣"
+    ],
+    "answer": 3,
+    "solution": "原廠將最上部的水平收邊指定為 L 型件，在頂板保持原形時將它扣在固定溝上方的唇緣。側 J 條和底部始條另有用途，不能按長度接近就對調；樣板尤其應確認扣住的是哪個唇口。",
+    "explanation": "原廠將最上部的水平收邊指定為 L 型件，在頂板保持原形時將它扣在固定溝上方的唇緣。側 J 條和底部始條另有用途，不能按長度接近就對調；樣板尤其應確認扣住的是哪個唇口。",
+    "optionExplanations": [
+      "側向收頭不是頂蓋方法",
+      "正確配件被放到底部",
+      "側條及所扣位置均不符",
+      "正確：同時符合配件及指定的扣持位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Proslat Classic 8×4 2024 使用安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/2567/6394/files/88102_8x4_Slatwall_EN_FR_oct24.pdf?v=1729002690"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4003",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4003,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層疊槽板接合查驗",
+    "question": "Classic 已逐列往上裝，上一板的安裝螺絲中心仍露在上、下板交界，未裝最頂收邊。依手冊哪個查項最直接？",
+    "options": [
+      "查相鄰兩板是否真正疊扣到位",
+      "把已露出的螺絲位置記作原廠造型",
+      "只換同色螺絲便視為正確疊扣",
+      "把頂部飾條改設在每個中間接線"
+    ],
+    "answer": 0,
+    "solution": "原廠指正確互扣的續板會把前一片的安裝件蓋住，所以不應把交界露頭視為正常造型。應先確認兩片的進入深度和接合狀態，再處理可視外觀；換色螺絲或增加飾條並不能證明舌口已接合。",
+    "explanation": "原廠指正確互扣的續板會把前一片的安裝件蓋住，所以不應把交界露頭視為正常造型。應先確認兩片的進入深度和接合狀態，再處理可視外觀；換色螺絲或增加飾條並不能證明舌口已接合。",
+    "optionExplanations": [
+      "正確：對應原廠提供的互扣判斷線索",
+      "原廠不是以露出螺絲做造型",
+      "顏色不能驗證相鄰板接合",
+      "頂帽不應作片片遮線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Proslat Classic 8×4 2024 使用安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/2567/6394/files/88102_8x4_Slatwall_EN_FR_oct24.pdf?v=1729002690"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4004",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4004,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層疊槽板接合查驗",
+    "question": "同一面兩段試作分別用 Proslat Classic PVC 與 ProCore，不混接。只比較這兩份手冊的第一板從哪裡進入兩側 J 條，哪組正確？",
+    "options": [
+      "兩者均從上沿兩道側槽下滑",
+      "兩者皆先彎板插側槽，不需預留上入口",
+      "Classic 從上沿兩側下滑，ProCore 先插一側再略彎",
+      "Classic 先插一側再略彎，ProCore 從上沿兩側下滑"
+    ],
+    "answer": 3,
+    "solution": "原廠分別描述兩種首板就位路徑，舊款八乘四手冊從一側起並讓另一側入槽；指定的新版模組從兩條立槽的上端一路往下滑。工務若將流程混抄，可能使樣板保留的操作空間與實際需要不符。",
+    "explanation": "原廠分別描述兩種首板就位路徑，舊款八乘四手冊從一側起並讓另一側入槽；指定的新版模組從兩條立槽的上端一路往下滑。工務若將流程混抄，可能使樣板保留的操作空間與實際需要不符。",
+    "optionExplanations": [
+      "這只符合指定的 ProCore",
+      "忽略新版明示的上端滑入",
+      "把兩個來源的動作對調",
+      "正確：兩份手冊的進入路徑都正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Proslat Classic 8×4 2024 使用安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/2567/6394/files/88102_8x4_Slatwall_EN_FR_oct24.pdf?v=1729002690"
+      },
+      {
+        "title": "Proslat ProCore 2026 安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/2567/6394/files/Proslat_PROCORE_PROCORE__EN_FR_MAR26.pdf?v=1775742710"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4005",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4005,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "槽板收邊與品型",
+    "question": "storeWALL 樣板到外凸的牆角，不是兩片中間的平接。依原廠收邊指引，哪一類配件明列給外凸角？",
+    "options": [
+      "Flat",
+      "Division Trim",
+      "隱藏式 InstallStrip",
+      "Large L"
+    ],
+    "answer": 3,
+    "solution": "原廠展開圖將收邊按照功能分成多種截面，外凸角明列大型 L 件。平面接縫處用的分隔型或安裝時藏在背後的承接條即使材色相同，也不等於專門處理凸角的可見收邊。",
+    "explanation": "原廠展開圖將收邊按照功能分成多種截面，外凸角明列大型 L 件。平面接縫處用的分隔型或安裝時藏在背後的承接條即使材色相同，也不等於專門處理凸角的可見收邊。",
+    "optionExplanations": [
+      "平收邊主要角色不是指定外凸角大型件",
+      "此為中間分縫，而非指定角件",
+      "背後承接條並非可見外角修飾",
+      "正確：指引直接列為外角用件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "storeWALL 收邊指引",
+        "url": "https://www.storewall.com/wp-content/uploads/2020/04/2016-Trim-and-installation-specs.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4006",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4006,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "槽板收邊與品型",
+    "question": "現場牆面局部凹凸，已確定需要在板端用 L 型收邊。storeWALL 的 Narrow L 和 Wide L 中，哪一項選用理由符合指引？",
+    "options": [
+      "兩者只有色差，遮覆效果一律相同",
+      "選 Narrow L，因寬度縮小最能遮住差量",
+      "選任一款，先把翹起板面定位當作牆直",
+      "選 Wide L，對牆板不平較有容納度"
+    ],
+    "answer": 3,
+    "solution": "原廠收邊指引對兩個 L 型零件的差別特別提到，板或牆略有不平時，較寬款較能容納這種差異。此處調整的是收口可視覆蓋條件，不是用寬款來證明基底已直，也不取代其他工程驗收。",
+    "explanation": "原廠收邊指引對兩個 L 型零件的差別特別提到，板或牆略有不平時，較寬款較能容納這種差異。此處調整的是收口可視覆蓋條件，不是用寬款來證明基底已直，也不取代其他工程驗收。",
+    "optionExplanations": [
+      "截面寬窄不是單純色差",
+      "原廠並未把窄款列為優先解法",
+      "板面就位不代表牆面已校直",
+      "正確：符合原廠對兩款容納度的區分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "storeWALL 收邊指引",
+        "url": "https://www.storewall.com/wp-content/uploads/2020/04/2016-Trim-and-installation-specs.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4007",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4007,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "槽板收邊與品型",
+    "question": "Proslat 把 Classic PVC 與 ProCore+ 分區排在同牆，工班打算用兩者原有板唇直接互鎖。應怎麼依原廠問答驗收？",
+    "options": [
+      "兩類各自獨立安裝，不當成可互鎖",
+      "允許端頭固定後以原唇跨類扣合",
+      "把搭接方向顛倒便等同同一系列",
+      "兩類厚度接近就可共用板唇"
+    ],
+    "answer": 0,
+    "solution": "原廠問答將經典、核心及鋁等系列分別視為安裝系統，不是互扣部件。相鄰使用不等於可共享板唇，施工圖應把不同產品分區，再按各自收邊處理接界，不能以表面相近作為原廠互鎖的證據。",
+    "explanation": "原廠問答將經典、核心及鋁等系列分別視為安裝系統，不是互扣部件。相鄰使用不等於可共享板唇，施工圖應把不同產品分區，再按各自收邊處理接界，不能以表面相近作為原廠互鎖的證據。",
+    "optionExplanations": [
+      "正確：符合跨系列不互扣的原廠條件",
+      "端頭固定不能轉換兩種截面",
+      "反向裝配不是手冊認可替代",
+      "厚度相近未能證明扣唇相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Proslat 原廠相容性問答",
+        "url": "https://ca.proslat.com/pages/faq"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4008",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4008,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "隱藏槽板配件與規格",
+    "question": "storeWALL 原廠表列 8 呎 Standard 每箱四片共 32 ft²，而 Heavy 同為四片共 40 ft²。若分別到貨兩箱，只比較公稱面積差是多少？",
+    "options": [
+      "Standard 多 16 ft²",
+      "Heavy 多 16 ft²",
+      "Standard 多 8 ft²",
+      "Heavy 多 8 ft²"
+    ],
+    "answer": 1,
+    "solution": "兩系列箱內片數雖同，單片高度卻不同，所以不能按箱數推定覆蓋相同。每箱面積差八平方呎，兩箱同時比較就是十六平方呎，且較大者是重型。現場仍要另扣開口、截邊等損耗。",
+    "explanation": "兩系列箱內片數雖同，單片高度卻不同，所以不能按箱數推定覆蓋相同。每箱面積差八平方呎，兩箱同時比較就是十六平方呎，且較大者是重型。現場仍要另扣開口、截邊等損耗。",
+    "optionExplanations": [
+      "數量對但較大組別顛倒",
+      "正確：每箱差乘兩箱且方向正確",
+      "差比較小且方向錯誤",
+      "只比較了單箱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "storeWALL 面板分級表",
+        "url": "https://www.storewall.com/wp-content/uploads/2024/02/storeWALL-Slatwall-Chart-Performance-chart-2024-1.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4009",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4009,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "隱藏槽板配件與規格",
+    "question": "storeWALL 掛條組件最外側需藏在板邊後。若使用原廠指引的端部小偏位，定位是從牆柱中心向何處？",
+    "options": [
+      "始終與柱中線完全重合",
+      "沿條件高度向上偏 0.25 吋",
+      "向板內側偏 0.25 吋",
+      "向板外側偏 0.25 吋"
+    ],
+    "answer": 2,
+    "solution": "指引中的小偏位有方向，外側掛條相對立柱中心朝面板內側略移，目的是讓背件較不外露。它不是垂直標高調整，亦不能當成其他縱向掛條普遍都須偏離柱心的通用規則。",
+    "explanation": "指引中的小偏位有方向，外側掛條相對立柱中心朝面板內側略移，目的是讓背件較不外露。它不是垂直標高調整，亦不能當成其他縱向掛條普遍都須偏離柱心的通用規則。",
+    "optionExplanations": [
+      "端部查項正是刻意不完全對心",
+      "原文是橫向內偏而非高度",
+      "正確：方向和量值都符合端部註記",
+      "量值相同但方向反了"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "storeWALL InstallStrip 安裝指引",
+        "url": "https://www.storewall.com/wp-content/uploads/2020/04/Installstrips.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4010",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4010,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "槽板收邊與品型",
+    "question": "改造留有一處不方正的內凹轉角，storeWALL 收邊指引首頁直接列出對應型材。應先提哪一種作試樣？",
+    "options": [
+      "Flat 平式條",
+      "HD InstallStrip 掛條",
+      "Division 中分縫條",
+      "Large L 外角條"
+    ],
+    "answer": 0,
+    "solution": "原廠把一般內角和不方正的內角分成不同的索引項，不方正內角明列平式收邊可用。它是取用原廠指定型材在實際界面試配，不是以剛性的外角件把不方正外觀強行改判，也不是掛條選型。",
+    "explanation": "原廠把一般內角和不方正的內角分成不同的索引項，不方正內角明列平式收邊可用。它是取用原廠指定型材在實際界面試配，不是以剛性的外角件把不方正外觀強行改判，也不是掛條選型。",
+    "optionExplanations": [
+      "正確：符合不方正內角的專項索引",
+      "背後安裝元件不能代替飾面收邊",
+      "中分縫項不等於特殊內角項",
+      "色澤即使相同亦屬指定外角件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "storeWALL 收邊指引",
+        "url": "https://www.storewall.com/wp-content/uploads/2020/04/2016-Trim-and-installation-specs.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4011",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4011,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層疊槽板接合查驗",
+    "question": "依 storeWALL InstallStrip 指引準備第一條隱藏掛條，已畫出指定展示區的頂部水平線。掛條上端怎麼對？",
+    "options": [
+      "掛條中點與頂部水平線同高",
+      "用最低板中心線取代頂部水平線",
+      "掛條上端對準頂部水平線",
+      "掛條下端對準頂部水平線"
+    ],
+    "answer": 2,
+    "solution": "原廠在隱藏安裝程序先畫展示範圍頂部的水平基準，再從同一條線開始掛條上端。應先釐清這條線是隱藏條的上端基準，不能用正面螺絲安裝所採的起始底線代替，或沿現況牆角估出另一點。",
+    "explanation": "原廠在隱藏安裝程序先畫展示範圍頂部的水平基準，再從同一條線開始掛條上端。應先釐清這條線是隱藏條的上端基準，不能用正面螺絲安裝所採的起始底線代替，或沿現況牆角估出另一點。",
+    "optionExplanations": [
+      "中點不是這條水平線的控制點",
+      "此題依隱藏掛條不是改用另一工序",
+      "正確：正確對應原廠起始線與端點",
+      "把兩個端點上下對調"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "storeWALL InstallStrip 安裝指引",
+        "url": "https://www.storewall.com/wp-content/uploads/2020/04/Installstrips.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4012",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4012,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層疊槽板接合查驗",
+    "question": "storeWALL 指引的隱藏掛條已定位。為了不把逐列施工方向及入座方式弄反，面板在樣板應如何掛置？",
+    "options": [
+      "自最下片開始，向下按板頂使其入座",
+      "自中段開始，從每塊側邊推入",
+      "自頂片開始，往上抬每塊使其掛置",
+      "自底片開始，靠飾條向上拖住板件"
+    ],
+    "answer": 0,
+    "solution": "原廠隱藏式安裝說明從底片開始置板，再在板頂向下施作使該片就位。這不是從上往下把整面擠進一組槽，也不把最終的收邊件當成面板承接位置，樣板應同時檢查次序和入座方向。",
+    "explanation": "原廠隱藏式安裝說明從底片開始置板，再在板頂向下施作使該片就位。這不是從上往下把整面擠進一組槽，也不把最終的收邊件當成面板承接位置，樣板應同時檢查次序和入座方向。",
+    "optionExplanations": [
+      "正確：符合首片位及入座方向",
+      "手冊未列側推與中段起裝",
+      "排板起點與施力方向皆相反",
+      "底片起點相符但入座方式不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "storeWALL InstallStrip 安裝指引",
+        "url": "https://www.storewall.com/wp-content/uploads/2020/04/Installstrips.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4013",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4013,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "槽板收邊與品型",
+    "question": "storeWALL 舊指引表中 Narrow L 面寬為 5/8 吋，Wide L 為 1-1/8 吋，兩款深度都是 3/4 吋。同基準比較換寬款增加的是什麼？",
+    "options": [
+      "面寬與深度均增 1/2 吋",
+      "面寬不變，深度增 1/2 吋",
+      "面寬增 1/2 吋，深度不變",
+      "面寬增 3/8 吋，深度不變"
+    ],
+    "answer": 2,
+    "solution": "原廠將對外遮覆的寬度與回折深度分開標示。寬款面寬等於八分之九吋，減窄款八分之五吋，增加半吋，但兩款回折深度同為四分之三吋。圖面不能把面寬增加量誤寫到側向深度。",
+    "explanation": "原廠將對外遮覆的寬度與回折深度分開標示。寬款面寬等於八分之九吋，減窄款八分之五吋，增加半吋，但兩款回折深度同為四分之三吋。圖面不能把面寬增加量誤寫到側向深度。",
+    "optionExplanations": [
+      "深度數值相同並沒有增加",
+      "把兩個尺寸的角色互換",
+      "正確：寬度及維持不變的深度均正確",
+      "面寬差不是八分之三"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "storeWALL 收邊指引",
+        "url": "https://www.storewall.com/wp-content/uploads/2020/04/2016-Trim-and-installation-specs.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4014",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4014,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "槽板收邊與品型",
+    "question": "依 2024 Classic 手冊，第八步用最上片抓左右垂直收邊的裁切點。哪個作法符合手冊？",
+    "options": [
+      "先鎖死末片與收邊，再按同寬代畫",
+      "未鎖定末片先試放描線，再移開以便裁條",
+      "未試放先把兩側削成同長",
+      "用底板長度直接當作每支側條的裁切高度"
+    ],
+    "answer": 1,
+    "solution": "原廠要求最後一片先放到位置但不要鎖住，以實際就位情況標記兩側收邊裁切線，再移開末片以利加工。這是用成品基準放樣，不同於任意假定兩側已等長，也避免在調整尚未完成時就鎖定。",
+    "explanation": "原廠要求最後一片先放到位置但不要鎖住，以實際就位情況標記兩側收邊裁切線，再移開末片以利加工。這是用成品基準放樣，不同於任意假定兩側已等長，也避免在調整尚未完成時就鎖定。",
+    "optionExplanations": [
+      "提前固定妨礙原廠指定的試配",
+      "正確：符合先試裝、描線、移開的次序",
+      "沒有先取得實際裁線",
+      "底部長度並非側邊裁切高度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Proslat Classic 8×4 2024 使用安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/2567/6394/files/88102_8x4_Slatwall_EN_FR_oct24.pdf?v=1729002690"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4015",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4015,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "槽板包裝與備料",
+    "question": "為已驗證的 ProCore 展示牆出口兩側另補 J 條。原廠現行 ProCore J-trim 49 in. 產品頁把這種料推薦在哪個位置？",
+    "options": [
+      "用於主牆兩片玻璃間的彈性嵌縫",
+      "用於所有板區最頂的水平鎖唇",
+      "用於門、窗或其他阻礙周圍收邊",
+      "用於板中掩蓋固定溝內全部五金"
+    ],
+    "answer": 2,
+    "solution": "原廠獨立配件頁說明這種收邊可環繞門窗或其他阻礙物，使板區不連續處有完成邊。它不同於整區最上方的特定頂條，也不應拿展示槽板的飾條代替玻璃接合或板內的螺絲遮蔽。",
+    "explanation": "原廠獨立配件頁說明這種收邊可環繞門窗或其他阻礙物，使板區不連續處有完成邊。它不同於整區最上方的特定頂條，也不應拿展示槽板的飾條代替玻璃接合或板內的螺絲遮蔽。",
+    "optionExplanations": [
+      "玻璃彈性接縫並非該配件用途",
+      "整區頂部另有配套頂條",
+      "正確：正確辨認這一料號的障礙物收邊範圍",
+      "並非以此遮住面板內的固定件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Proslat ProCore J-trim 49 in. 原廠頁",
+        "url": "https://proslat.com/products/procore-h-trim-49-in"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4016",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4016,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層疊槽板接合查驗",
+    "question": "Classic 最下水平 J 條在最初固定時，兩端還要與直 J 條搭接。七支牆柱的標準示意應怎麼安排第一輪定位？",
+    "options": [
+      "先固定中間五支，保留首尾位置",
+      "先把七支全部鎖住再做側角搭接",
+      "先固定首尾兩支，不碰中間五支",
+      "只固定中央一支，兩端與中間全留空"
+    ],
+    "answer": 0,
+    "solution": "原廠把起始條先水平固定在中間五支牆柱，初步務必避開第一與最後一支。之後側條搭接再完成端頭固定，因此工序查核要區隔中段暫固定和兩端接合，不宜看到七支柱就一開始全鎖。",
+    "explanation": "原廠把起始條先水平固定在中間五支牆柱，初步務必避開第一與最後一支。之後側條搭接再完成端頭固定，因此工序查核要區隔中段暫固定和兩端接合，不宜看到七支柱就一開始全鎖。",
+    "optionExplanations": [
+      "正確：對應第一次固定的範圍",
+      "初步不應先固定首尾位置",
+      "把原廠中央和兩端處理對調",
+      "原廠列五個中間位置而非只中央"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Proslat Classic 8×4 2024 使用安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/2567/6394/files/88102_8x4_Slatwall_EN_FR_oct24.pdf?v=1729002690"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4017",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4017,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層疊槽板接合查驗",
+    "question": "兩面樣板都確認基層相符。擬依 2024 Classic 對混凝土或砌塊牆的特別段落送審；面板到另設直立襯條的螺絲應採哪一組，以免誤拿箱中 2 吋原件？",
+    "options": [
+      "1½ 吋、#8 沉頭",
+      "2 吋、#8 盤頭",
+      "2 吋、#8 沉頭",
+      "1½ 吋、#8 盤頭"
+    ],
+    "answer": 3,
+    "solution": "手冊對混凝土和砌塊基面說明另設直立襯條後，面板至襯條須換用一又二分之一吋八號盤頭螺絲。查驗時要分辨面板的這個接點與襯條到原牆的接點，也不要把箱內原件當通用。",
+    "explanation": "手冊對混凝土和砌塊基面說明另設直立襯條後，面板至襯條須換用一又二分之一吋八號盤頭螺絲。查驗時要分辨面板的這個接點與襯條到原牆的接點，也不要把箱內原件當通用。",
+    "optionExplanations": [
+      "頭形與此特別段不符",
+      "長度與此特別段不同",
+      "長度與頭型都不是指定組合",
+      "正確：對應特別條件的長度及頭型"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Proslat Classic 8×4 2024 使用安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/2567/6394/files/88102_8x4_Slatwall_EN_FR_oct24.pdf?v=1729002690"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4018",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4018,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "槽板收邊與品型",
+    "question": "storeWALL 非承重展示樣板採原廠指引中的泡棉雙面帶飾面收邊法，固定後只從端頭各按一下。原廠的接觸查項是什麼？",
+    "options": [
+      "只壓中央，等兩端自然貼附",
+      "沿收邊全長按壓使膠帶貼合",
+      "挑中段一點讓全條懸空黏著",
+      "只按兩端不查中段接觸"
+    ],
+    "answer": 1,
+    "solution": "這個做法的收邊接觸要沿整條查看，原廠泡棉膠帶圖文要求飾件放好後在全長壓實，使黏貼點確實接觸。兩端外觀平順不足以證明中段已貼合，不能把巡查簡化為只看兩側收頭。",
+    "explanation": "這個做法的收邊接觸要沿整條查看，原廠泡棉膠帶圖文要求飾件放好後在全長壓實，使黏貼點確實接觸。兩端外觀平順不足以證明中段已貼合，不能把巡查簡化為只看兩側收頭。",
+    "optionExplanations": [
+      "單獨中點不足以照顧兩端",
+      "正確：符合泡棉帶做法的接觸確認",
+      "懸空與膠帶需確實貼合相反",
+      "兩端不能代表全條均接觸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "storeWALL 收邊指引",
+        "url": "https://www.storewall.com/wp-content/uploads/2020/04/2016-Trim-and-installation-specs.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4019",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4019,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "槽板完工維護",
+    "question": "Classic 交屋後需清除普通粉塵及手印。請依原廠清潔章擬一條不傷槽板飾面的作業說明。",
+    "options": [
+      "以尖工具逐槽磨亮，不另用軟布",
+      "用研磨粉擦槽口，再以清水抹除",
+      "用軟布配溫和清潔劑，避免研磨清潔",
+      "用硬片刮除手印後，以軟布擦淨"
+    ],
+    "answer": 2,
+    "solution": "原廠居家維護小節列軟布及溫和清潔劑，並排除尖銳物和研磨清潔品。完工移交應以能去除普通污漬又不破壞可視板面的方式處理，不宜用硬邊刮過槽口或把握得住的零件當磨具。",
+    "explanation": "原廠居家維護小節列軟布及溫和清潔劑，並排除尖銳物和研磨清潔品。完工移交應以能去除普通污漬又不破壞可視板面的方式處理，不宜用硬邊刮過槽口或把握得住的零件當磨具。",
+    "optionExplanations": [
+      "尖具與保護飾面目的相反",
+      "研磨粉屬文件排除的類別",
+      "正確：列明允許清潔用品與限制",
+      "硬片刮面不是原廠建議"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Proslat Classic 8×4 2024 使用安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/2567/6394/files/88102_8x4_Slatwall_EN_FR_oct24.pdf?v=1729002690"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3096",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3096,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜沖洗用水邊界",
+    "question": "比較公共廁所的沖洗式與不使用沖洗水的小便斗。報告欄位寫「器具每次用水」。無水型可以確定免去的是哪一項？",
+    "options": [
+      "這間廁所全部的地面清潔水",
+      "洗手區所有龍頭用水",
+      "大樓供給此樓層的全部水量",
+      "每次如廁後由器具自動或手動供應的沖洗水"
+    ],
+    "answer": 3,
+    "solution": "無水型的直接差異是不以單次沖水來完成每次使用，但廁所仍有洗手、地面清潔或設備維護等其他耗水。報告若只談器具沖洗這個邊界，可以記為零；若要談整間廁所水量，仍須保留各用途的耗水紀錄。",
+    "explanation": "無水型的直接差異是不以單次沖水來完成每次使用，但廁所仍有洗手、地面清潔或設備維護等其他耗水。報告若只談器具沖洗這個邊界，可以記為零；若要談整間廁所水量，仍須保留各用途的耗水紀錄。",
+    "optionExplanations": [
+      "地面清潔與器具沖洗是不同查表項",
+      "洗手龍頭並沒有因更換小便斗而消失",
+      "樓層還有其他公共和非公共用途",
+      "正確：器具在每次使用結束並無沖洗供水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：沖洗式與無水小便斗分類",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-6-toilets-and-urinals"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3097",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3097,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜結構組件與排水",
+    "question": "產品資料明確說採液封匣式的無水小便斗。核對剖面時，哪個說法符合這種產品的功能區分？",
+    "options": [
+      "用一般對照樣品即可斷定所有品牌匣體能裝合",
+      "沒有沖洗表示設備沒有下游排水銜接",
+      "確認液封匣存在即可保證同一樓層任一器具適用",
+      "可有液封匣與下游排水，並不靠每次供水沖洗"
+    ],
+    "answer": 3,
+    "solution": "題目限定使用帶液封的匣式產品。這個組件用於其指定的排出路徑與隔氣功能；設備不以沖洗水搬送每次使用的液體，不代表仍沒有需要銜接的排水系統。各型匣體和其他部件能否配對，也須以其型號資料確認。",
+    "explanation": "題目限定使用帶液封的匣式產品。這個組件用於其指定的排出路徑與隔氣功能；設備不以沖洗水搬送每次使用的液體，不代表仍沒有需要銜接的排水系統。各型匣體和其他部件能否配對，也須以其型號資料確認。",
+    "optionExplanations": [
+      "不能將單一類型理解為所有產品尺寸互換",
+      "器具不需要沖水不等於不排水",
+      "其他器具情況不由該單一組件保證",
+      "正確：區分無沖洗供水、器具匣體和下游銜接"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：沖洗式與無水小便斗分類",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-6-toilets-and-urinals"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3098",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3098,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜無水與低量產品分組",
+    "question": "水量表把額定每次 0.5 加侖的低沖水量器具和真正無沖洗機構的型號都勾成「換裝後零次用水」。應如何修正？",
+    "options": [
+      "只按外觀尺寸分，不必分用水方式",
+      "只要都有感應器就算同一類",
+      "低沖量仍列每次沖水量，無水型另列非沖洗使用",
+      "既然額定用水都很低，都可以填零"
+    ],
+    "answer": 2,
+    "solution": "低沖量小便斗仍依器具沖洗方式在每次沖洗使用一定體積的水；無水型則沒有正常每次使用的沖洗週期。盤點時應分開記這兩類，用可對照的體積、實際啟動次數與其餘用途，避免把低量供水誤報為完全沒有沖洗水。",
+    "explanation": "低沖量小便斗仍依器具沖洗方式在每次沖洗使用一定體積的水；無水型則沒有正常每次使用的沖洗週期。盤點時應分開記這兩類，用可對照的體積、實際啟動次數與其餘用途，避免把低量供水誤報為完全沒有沖洗水。",
+    "optionExplanations": [
+      "相同尺寸可能仍有不同正常用水方式",
+      "感應是控制方式，不會消除沖洗水量",
+      "正確：保留每次沖水及無沖洗的分類區別",
+      "低水量並不是零水量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense at Work 3.2 Urinals：用水估算與營運紀錄",
+        "url": "https://www.epa.gov/system/files/documents/2023-06/ws-commercial-watersense-at-work_Section_3.2_Urinals.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3099",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3099,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜固定使用次數下的基準",
+    "question": "一間辦公區本來每月有 920 次小便斗沖洗，每次 1.8 L。題設改為無水型後使用次數不變，且只算原有每次沖洗用水，少用多少？",
+    "options": [
+      "0.511 m³",
+      "1.656 m³",
+      "1.800 m³",
+      "0.920 m³"
+    ],
+    "answer": 1,
+    "solution": "依題設每月原有沖洗次數九百二十乘每次一點八公升，得一千六百五十六公升，換成立方公尺為一點六五六。這個估算只對比正常每次沖洗，在題目沒有量到其他用途時，不能將它直接宣稱為整棟水表的下降值。",
+    "explanation": "依題設每月原有沖洗次數九百二十乘每次一點八公升，得一千六百五十六公升，換成立方公尺為一點六五六。這個估算只對比正常每次沖洗，在題目沒有量到其他用途時，不能將它直接宣稱為整棟水表的下降值。",
+    "optionExplanations": [
+      "誤把次數除以單次體積",
+      "正確：完整使用次數乘額定沖水量再換算",
+      "把單次資料或次數粗估變成月量",
+      "把每次沖洗誤當成一公升"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：沖洗式與無水小便斗分類",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-6-toilets-and-urinals"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3100",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3100,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜清潔與沖洗分項",
+    "question": "比較兩個月的同一公共廁所，改裝前有器具沖洗水 2400 L、清潔水 170 L；改裝後無器具沖洗，清潔用水為 230 L。題設不考慮其他改變，合計少多少？",
+    "options": [
+      "2460 L",
+      "2170 L",
+      "2340 L",
+      "2400 L"
+    ],
+    "answer": 2,
+    "solution": "改前這兩項合計為二千五百七十公升，改後清潔用水二百三十公升而無器具沖洗，差為二千三百四十。也可由原本沖洗省下二千四百，再扣改裝後多了的六十公升清潔用水。不能把無沖洗誤稱為所有水量皆為零。",
+    "explanation": "改前這兩項合計為二千五百七十公升，改後清潔用水二百三十公升而無器具沖洗，差為二千三百四十。也可由原本沖洗省下二千四百，再扣改裝後多了的六十公升清潔用水。不能把無沖洗誤稱為所有水量皆為零。",
+    "optionExplanations": [
+      "誤把增加的清潔用水當成節省",
+      "漏計改裝前已有的清潔用水",
+      "正確：兩期以相同邊界總量相減",
+      "漏計清潔用水變動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense at Work 3.2 Urinals：用水估算與營運紀錄",
+        "url": "https://www.epa.gov/system/files/documents/2023-06/ws-commercial-watersense-at-work_Section_3.2_Urinals.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3101",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3101,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜兩個區域的更換覆蓋率",
+    "question": "A、B 廁所使用相同沖水量型號，正常每次 1.5 L。基準相同期間 A 有 660 次、B 有 440 次沖洗。只把 A 換成無水型，且需求不因改裝轉移。正常沖洗用水減少比例？",
+    "options": [
+      "60%",
+      "100%",
+      "40%",
+      "66%"
+    ],
+    "answer": 0,
+    "solution": "原本的正常沖洗量與兩處沖洗次數合計成比例，若只改 A，減少的是 A 原來的六百六十次所對應的水量。因兩處單次沖洗相同，可直接用六百六十除以一千一百，得到六成；未更換的 B 不可當成也停止用水。",
+    "explanation": "原本的正常沖洗量與兩處沖洗次數合計成比例，若只改 A，減少的是 A 原來的六百六十次所對應的水量。因兩處單次沖洗相同，可直接用六百六十除以一千一百，得到六成；未更換的 B 不可當成也停止用水。",
+    "optionExplanations": [
+      "正確：更換 A 原沖洗量相對兩處總量",
+      "另一處仍保留沖洗式",
+      "是未更換 B 在本範圍的比例",
+      "把六百六十與百分率混為一談"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense at Work 3.2 Urinals：用水估算與營運紀錄",
+        "url": "https://www.epa.gov/system/files/documents/2023-06/ws-commercial-watersense-at-work_Section_3.2_Urinals.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3102",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3102,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜同一數據的報告口徑",
+    "question": "節水承諾寫「更換區正常沖洗用水下降 100%」，驗收提議把這句直接抄到整棟水表的績效欄。如何處理？",
+    "options": [
+      "可直接抄，兩種指標比較口徑相同",
+      "只要都在同一地點，兩者永遠相同",
+      "若整棟用量下降不足一半，應把更換區也記為不省水",
+      "保留分項口徑，整棟節水另按整棟用水證據報告"
+    ],
+    "answer": 3,
+    "solution": "更換區的沖洗水只是整棟用水的一個子項，零沖洗可以支持該指定子項減少，卻不能代表清潔、洗手、其他樓層都沒有耗水。報告應在同一行明示百分比所對應的分母，總表績效則按總表比較並說清楚其他變化。",
+    "explanation": "更換區的沖洗水只是整棟用水的一個子項，零沖洗可以支持該指定子項減少，卻不能代表清潔、洗手、其他樓層都沒有耗水。報告應在同一行明示百分比所對應的分母，總表績效則按總表比較並說清楚其他變化。",
+    "optionExplanations": [
+      "分項沖量與整棟水量不是同一分母",
+      "地點相同不足以保證用途範圍相同",
+      "不能反向用整棟其他個別用途否定分項",
+      "正確：讓每一個百分比對應正確的量測邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：用水巡檢和器具用量盤點手冊，第 10 頁",
+        "url": "https://www.energy.gov/sites/prod/files/2018/11/f57/handbook-walk-through-water-survey.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3103",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3103,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜感應誤觸與使用事件",
+    "question": "基準月感應式沖洗設備記錄 1000 次感應觸發，另有經校驗的沖洗脈衝紀錄 1070 次。若要依每次水量算真實沖洗用水，且已排除漏水，優先用哪一組？",
+    "options": [
+      "用已校驗的 1070 次實際沖洗脈衝",
+      "按 1000 次感應觸發，每次均應一對一",
+      "按器具數量估出觸發次數即可",
+      "取兩個計數平均，省略儀表差異"
+    ],
+    "answer": 0,
+    "solution": "求的是沖洗耗水，乘上每次水量的事件應是實際供水沖洗的次數。感應觸發計的是另一種訊號，可能和真正的沖洗不一一對應。題設已有校驗過的脈衝，且無未計漏水，可依它估算；不需用感應訊號的平均補值。",
+    "explanation": "求的是沖洗耗水，乘上每次水量的事件應是實際供水沖洗的次數。感應觸發計的是另一種訊號，可能和真正的沖洗不一一對應。題設已有校驗過的脈衝，且無未計漏水，可依它估算；不需用感應訊號的平均補值。",
+    "optionExplanations": [
+      "正確：直接對應已核實的供水事件",
+      "感應觸發不能在這個題設充當實際供水量",
+      "器具數量不是該期間的活動量",
+      "平均沒有處理兩種紀錄量不同的問題"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：用水巡檢和器具用量盤點手冊，第 10 頁",
+        "url": "https://www.energy.gov/sites/prod/files/2018/11/f57/handbook-walk-through-water-survey.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3104",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3104,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜每次額定與異常漏流",
+    "question": "替換前某沖洗式小便斗已確認兩個不同用水：當期依每次量計正常沖洗 1400 L，另有測得的非沖洗時段漏水 120 L。題設改後兩項都歸零，分項應怎麼報？",
+    "options": [
+      "把漏水 120 L 列為沖洗，把 1400 L 列清潔",
+      "刪去基準的漏水，兩種影響永遠不能同報",
+      "正常沖洗少 1400 L，原異常漏水另少 120 L",
+      "統一列正常沖洗少 1520 L"
+    ],
+    "answer": 2,
+    "solution": "設備改裝前的正常沖洗與非沖洗時段的異常漏量都是原本消耗的一部分，但能分辨時應分開列明。正常沖洗量可用來說明設計上的用水差，漏水減少則反映原有異常也被消除；若合計一千五百二十公升，仍不能把類別寫反。",
+    "explanation": "設備改裝前的正常沖洗與非沖洗時段的異常漏量都是原本消耗的一部分，但能分辨時應分開列明。正常沖洗量可用來說明設計上的用水差，漏水減少則反映原有異常也被消除；若合計一千五百二十公升，仍不能把類別寫反。",
+    "optionExplanations": [
+      "將資料分類互相對調",
+      "可同報但須分項，不能先抹去事實",
+      "正確：同一範圍之下保留量的物理來源",
+      "把不在正常週期的漏水誤列為沖洗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：沖洗式與無水小便斗分類",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-6-toilets-and-urinals"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3105",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3105,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜竣工文件的證明界線",
+    "question": "公廁施工完工，供應商只交型錄寫著無水小便斗，但還沒有其他用水監測紀錄。可聲稱已確認哪一件事？",
+    "options": [
+      "型錄說明該型號不用正常沖洗，實績仍需查驗",
+      "整棟用水已比去年下降指定幅度",
+      "這所公廁的清潔水也已被證明歸零",
+      "有標籤就證明保養委外合約已履行"
+    ],
+    "answer": 0,
+    "solution": "型錄可辨認所標示的器具類型和正常工作原理，但不是竣工後真實耗水與清潔行為的量測。驗收先確認到場型號與適用條件，再使用一致的基準期、用量界線及資料驗證成效，不能把一張型錄當成所有結果的實績憑證。",
+    "explanation": "型錄可辨認所標示的器具類型和正常工作原理，但不是竣工後真實耗水與清潔行為的量測。驗收先確認到場型號與適用條件，再使用一致的基準期、用量界線及資料驗證成效，不能把一張型錄當成所有結果的實績憑證。",
+    "optionExplanations": [
+      "正確：正確區分產品性質及現場成效",
+      "還缺少可比的整棟用量資料",
+      "器具不沖洗不代表清潔不用水",
+      "文件不能證明不同契約的履約事實"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense at Work 3.2 Urinals：用水估算與營運紀錄",
+        "url": "https://www.epa.gov/system/files/documents/2023-06/ws-commercial-watersense-at-work_Section_3.2_Urinals.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3106",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3106,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜用量儀表所涵蓋的範圍",
+    "question": "一層樓的小便斗改成無水型，但現有支路水表同時量洗手台、清潔用出水點與隔間內其他沖洗器具。要驗證分項器具效果，最有用的附帶資料是什麼？",
+    "options": [
+      "分項的設備型式、使用紀錄與相同範圍的前後量測",
+      "以隔間數量取代所有流量觀測",
+      "只在改裝後抄表一次，直接當作基準耗水",
+      "支路總表每次讀值直接歸入小便斗"
+    ],
+    "answer": 0,
+    "solution": "共用支路水表量到的是多個耗水項加起來的總量，無法直接把變動歸給某一種器具。記錄前後各設備及分項使用，有相同界線的對照或獨立紀錄才能提高歸因能力；總表仍可以作檢查，但總量與分項的角色不同。",
+    "explanation": "共用支路水表量到的是多個耗水項加起來的總量，無法直接把變動歸給某一種器具。記錄前後各設備及分項使用，有相同界線的對照或獨立紀錄才能提高歸因能力；總表仍可以作檢查，但總量與分項的角色不同。",
+    "optionExplanations": [
+      "正確：保留分項來源並能同口徑比較",
+      "隔間數量不能看出實際用水變動",
+      "改裝後的讀值不是改前基準",
+      "總表含其他器具用量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：用水巡檢和器具用量盤點手冊，第 10 頁",
+        "url": "https://www.energy.gov/sites/prod/files/2018/11/f57/handbook-walk-through-water-survey.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3107",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3107,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜使用比例變動基準",
+    "question": "某區改善前每 100 位使用者平均有 70 次小便斗沖洗。改裝後收到 500 人次紀錄。題設新舊使用結構相同，原器具每次平均 2 L；試以新使用量建反事實基準，原沖洗量會是多少？",
+    "options": [
+      "500 L",
+      "700 L",
+      "1000 L",
+      "350 L"
+    ],
+    "answer": 1,
+    "solution": "同樣使用結構意味每一百人次對應七十次沖洗。將五百人次依這個比例換成三百五十次，再乘每次兩公升，得到七百公升。這是未改裝但有同等人次的假設用量，不應寫成改裝後實際量到的水量。",
+    "explanation": "同樣使用結構意味每一百人次對應七十次沖洗。將五百人次依這個比例換成三百五十次，再乘每次兩公升，得到七百公升。這是未改裝但有同等人次的假設用量，不應寫成改裝後實際量到的水量。",
+    "optionExplanations": [
+      "用人次直接當成公升",
+      "正確：先用比例估次數再乘水量",
+      "把每位使用者都當成會沖一次",
+      "只有反事實的沖洗次數，單位未乘每次水量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：用水巡檢和器具用量盤點手冊，第 10 頁",
+        "url": "https://www.energy.gov/sites/prod/files/2018/11/f57/handbook-walk-through-water-survey.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3108",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3108,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜同一器具的分期比較",
+    "question": "考題比較無水型每年的沖洗與例行清潔合計用水。運轉半年量得 90 L 清潔水，另半年只能確認資料缺漏。哪個結論最可靠？",
+    "options": [
+      "全年實績可直接記 90 L",
+      "缺漏期一定不須清潔",
+      "已量到的半年為 90 L，全年實測尚不齊",
+      "全年實測 180 L"
+    ],
+    "answer": 2,
+    "solution": "無水型的正常沖洗雖然沒有固定每次水量，但清潔用水可因客流、用法或管理而變。只知半年的九十公升，不能從剩餘半年的空白賦值；若用同均等假設估出一百八十公升，也要標為外推預估而非全年實測。",
+    "explanation": "無水型的正常沖洗雖然沒有固定每次水量，但清潔用水可因客流、用法或管理而變。只知半年的九十公升，不能從剩餘半年的空白賦值；若用同均等假設估出一百八十公升，也要標為外推預估而非全年實測。",
+    "optionExplanations": [
+      "只能說可核對的半年耗水九十公升",
+      "資料缺漏並不等於未發生清潔耗水",
+      "正確：分清實測範圍與資料缺口",
+      "用觀測值外推的數字不屬於實測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：用水巡檢和器具用量盤點手冊，第 10 頁",
+        "url": "https://www.energy.gov/sites/prod/files/2018/11/f57/handbook-walk-through-water-survey.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3109",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3109,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜間隔紀錄與用水報表",
+    "question": "保養費的比較要求先確認是否有實做保養。資料夾只有完工照片與每月水表，哪項記錄最能補足這個證據缺口？",
+    "options": [
+      "照片的手機畫素及鏡頭型號",
+      "有日期、器具識別碼與實際保養內容的紀錄",
+      "去除器具型號的平面圖縮圖",
+      "未標日期的單張產品廣告"
+    ],
+    "answer": 1,
+    "solution": "保養是否真正發生應靠追溯到設備及時點的活動紀錄，而不能用完工證明或每月總水量間接假設。具日期和器具辨認方式的記錄，會讓後續能區分何種器具受過何種保養，也能與水量異常發生的期間比對。",
+    "explanation": "保養是否真正發生應靠追溯到設備及時點的活動紀錄，而不能用完工證明或每月總水量間接假設。具日期和器具辨認方式的記錄，會讓後續能區分何種器具受過何種保養，也能與水量異常發生的期間比對。",
+    "optionExplanations": [
+      "相機參數與活動時間和內容無對應",
+      "正確：可直接對照器具和實際保養事件",
+      "平面圖只有位置概要",
+      "廣告只描述產品不能證明執行"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense at Work 3.2 Urinals：用水估算與營運紀錄",
+        "url": "https://www.epa.gov/system/files/documents/2023-06/ws-commercial-watersense-at-work_Section_3.2_Urinals.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3110",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3110,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜避免把清潔事件當使用量",
+    "question": "無水型廁所的表單同時有「例行清潔用水次數」與「使用人次」。分析單次如廁沖洗量時，怎麼處理兩欄？",
+    "options": [
+      "把清潔事件刪掉，並聲稱整間廁所不耗水",
+      "把每個人次都對應一次清潔用水",
+      "清潔和正常沖洗應固定視為同類，不可區分",
+      "兩者分開，清潔事件不是每次如廁的沖洗"
+    ],
+    "answer": 3,
+    "solution": "例行清潔由清潔時程及工作內容決定，沒有理由認為它和每次使用一對一相連。為了說明設備的運作原理，正常沖洗可以獨立成欄；為了說明整體營運用水，清潔等維護耗水仍要另記，不是從資料刪掉。",
+    "explanation": "例行清潔由清潔時程及工作內容決定，沒有理由認為它和每次使用一對一相連。為了說明設備的運作原理，正常沖洗可以獨立成欄；為了說明整體營運用水，清潔等維護耗水仍要另記，不是從資料刪掉。",
+    "optionExplanations": [
+      "保留清潔量才不會高估全廁節水",
+      "兩個活動並無題設的一對一關係",
+      "可依報告目的採不同子項而不混淆",
+      "正確：用水因果與紀錄頻率各自列清楚"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense at Work 3.2 Urinals：用水估算與營運紀錄",
+        "url": "https://www.epa.gov/system/files/documents/2023-06/ws-commercial-watersense-at-work_Section_3.2_Urinals.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3111",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3111,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜使用者移轉的影響",
+    "question": "原預估把 A 區改成無水型後，兩區的使用人數分配不變。改好後發現部分 A 區使用者因排隊改去仍採沖洗型的 B 區。若比較兩區的實際節水，如何修正？",
+    "options": [
+      "把轉入 B 區的沖洗納入改裝後兩區總量",
+      "直接拿 A 區所在樓層做全棟成效",
+      "仍假設 B 區正常沖洗水量完全不變",
+      "把移轉人數當成已節省的沖洗次數"
+    ],
+    "answer": 0,
+    "solution": "新使用者轉往保留沖洗設備的區域，其使用可能在 B 區新增沖洗水。若績效界線本來就包含兩區，計算應以兩區在實際分配下的耗水量比較，而不是沿用開工前用來估算的固定分配；移轉是使用行為，並非當然的淨節水。",
+    "explanation": "新使用者轉往保留沖洗設備的區域，其使用可能在 B 區新增沖洗水。若績效界線本來就包含兩區，計算應以兩區在實際分配下的耗水量比較，而不是沿用開工前用來估算的固定分配；移轉是使用行為，並非當然的淨節水。",
+    "optionExplanations": [
+      "正確：以相同兩區範圍納入新用量",
+      "樓層用量和全棟成效範圍不同",
+      "移轉正可能改變 B 區使用及沖洗量",
+      "到 B 區沖洗未必會省水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：用水巡檢和器具用量盤點手冊，第 10 頁",
+        "url": "https://www.energy.gov/sites/prod/files/2018/11/f57/handbook-walk-through-water-survey.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3112",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3112,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜是否納入固定費",
+    "question": "假設月減少計價水量 8 m³，水的單一變動單價 15 元/m³，固定月費不變，且不算保養費。估本月水費少多少？",
+    "options": [
+      "60 元",
+      "15 元",
+      "128 元",
+      "120 元"
+    ],
+    "answer": 3,
+    "solution": "題目要求的是因使用體積減少而少付的水費，故使用八立方公尺乘每立方公尺十五元，得到一百二十元。固定月費前後相同，從差額中抵消；若要比較總營運成本，還要在另外的界線考慮保養與耗材等費用。",
+    "explanation": "題目要求的是因使用體積減少而少付的水費，故使用八立方公尺乘每立方公尺十五元，得到一百二十元。固定月費前後相同，從差額中抵消；若要比較總營運成本，還要在另外的界線考慮保養與耗材等費用。",
+    "optionExplanations": [
+      "沒有符合題設單價及體積的算式",
+      "只有單價，未乘使用量差",
+      "固定月費或其他量不應混入相加",
+      "正確：以水量差乘變動單價"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense at Work 3.2 Urinals：用水估算與營運紀錄",
+        "url": "https://www.epa.gov/system/files/documents/2023-06/ws-commercial-watersense-at-work_Section_3.2_Urinals.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3113",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3113,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜計價水與運維對照",
+    "question": "兩案型錄都標無水型。業主想評估同一年的總運維差異，只拿「單次正常沖洗均為零」比較。哪項資訊最應加列？",
+    "options": [
+      "刪掉保養與處理成本以免互相干擾",
+      "依同一期間統計清潔、維護頻率與各項實際耗費",
+      "只記器具面盆外觀",
+      "只比安裝當日兩案的總水表"
+    ],
+    "answer": 1,
+    "solution": "相同的正常沖洗量只表示該特定子項沒有差別，不能證明營運總成本等同。可能仍有不同的清潔頻率、保養耗材使用及人工工時。用同一期間、同一筆成本類別的兩組資料比較，才能看出費用差到底發生在哪裡。",
+    "explanation": "相同的正常沖洗量只表示該特定子項沒有差別，不能證明營運總成本等同。可能仍有不同的清潔頻率、保養耗材使用及人工工時。用同一期間、同一筆成本類別的兩組資料比較，才能看出費用差到底發生在哪裡。",
+    "optionExplanations": [
+      "刪除保養會漏掉要比較的成本",
+      "正確：各案同口徑分列運維要素才能比較",
+      "外觀不是營運費用資料",
+      "安裝日的瞬時總量不能代表全年營運"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense at Work 3.2 Urinals：用水估算與營運紀錄",
+        "url": "https://www.epa.gov/system/files/documents/2023-06/ws-commercial-watersense-at-work_Section_3.2_Urinals.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3114",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3114,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜櫃台用水帳別",
+    "question": "樓層有無水小便斗及保留的少數沖洗型，清潔用水兩類合計另為 300 L。當月只記得保留型沖洗 510 L。若要呈現整個多器具區的這兩類用水，應報多少？",
+    "options": [
+      "210 L",
+      "810 L",
+      "510 L",
+      "300 L"
+    ],
+    "answer": 1,
+    "solution": "題設限定把器具正常沖洗和清潔用水加總，正常沖洗只有保留的沖洗型貢獻五百一十公升，另有兩類器具的清潔用水合計三百。兩筆是互不重疊的用水，應合稱八百一十公升，不包括題目未提供的洗手或其他用途。",
+    "explanation": "題設限定把器具正常沖洗和清潔用水加總，正常沖洗只有保留的沖洗型貢獻五百一十公升，另有兩類器具的清潔用水合計三百。兩筆是互不重疊的用水，應合稱八百一十公升，不包括題目未提供的洗手或其他用途。",
+    "optionExplanations": [
+      "相減不能得到耗水總量",
+      "正確：把不同用途且不重疊的兩筆相加",
+      "只列保留型沖洗，漏清潔",
+      "只有清潔，漏沖洗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：用水巡檢和器具用量盤點手冊，第 10 頁",
+        "url": "https://www.energy.gov/sites/prod/files/2018/11/f57/handbook-walk-through-water-survey.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3115",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3115,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "公共廁所無水小便斗與用水驗證｜型錄聲明的適用對象",
+    "question": "某無水小便斗送審說明引用美國 DOE 和 EPA 的產品分類。單靠引用這兩份資料，能否認定已符合台灣某工程的給排水與驗收要求？",
+    "options": [
+      "不必查本案，水費下降就代表規範均合格",
+      "可以，只要型錄的分類符合就自然全數合格",
+      "不能，仍須核對專案規格與適用規定",
+      "可以，因引用國外官方即代替本案驗收"
+    ],
+    "answer": 2,
+    "solution": "國外官方資料有助於了解產品類別與能源水量盤點方法，但不能替台灣工程判定區域法規、專案文件或現場驗收。型號證據、實際適用條件與所在工程要求應分開比對；即使實際水量下降，也不代表其他項目已完成審查。",
+    "explanation": "國外官方資料有助於了解產品類別與能源水量盤點方法，但不能替台灣工程判定區域法規、專案文件或現場驗收。型號證據、實際適用條件與所在工程要求應分開比對；即使實際水量下降，也不代表其他項目已完成審查。",
+    "optionExplanations": [
+      "用量是績效之一，不能代替法規驗收",
+      "產品分類不證明其他工程條件",
+      "正確：清楚限定資料用途並保留本案核對",
+      "國外指引與專案手續不能互相取代"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：沖洗式與無水小便斗分類",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-6-toilets-and-urinals"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3910",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3910,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "藝文公有空間標的適用",
+    "question": "藝術團隊有意向國營事業承租一棟空置建築改良物作展演空間，但確認依現行適用法令不得作該藝文用途。就優惠辦法第三條對不動產適用範圍，何者正確？",
+    "options": [
+      "所有權屬國營事業，即可直接納入而不問使用合法性",
+      "只有土地依法可供文化用途，地上建物均不在適用範圍",
+      "有空置事實即先取得資格，日後用途合規與本辦法無關",
+      "不能僅因是國營事業所有就納入，仍須依法可供該事務使用"
+    ],
+    "answer": 3,
+    "solution": "第三條規定標的必須同時符合權屬及可合法從事規定文化藝術事務的條件，並不限於土地，建築改良物也可納入。題示已明確不能依法作該用途，不能用國營事業所有或空置事實取代法令適用的檢核。",
+    "explanation": "第三條規定標的必須同時符合權屬及可合法從事規定文化藝術事務的條件，並不限於土地，建築改良物也可納入。題示已明確不能依法作該用途，不能用國營事業所有或空置事實取代法令適用的檢核。",
+    "optionExplanations": [
+      "忽略須依法可供該藝文用途。",
+      "條文明納入建築改良物。",
+      "空置不是適用辦法的充分條件。",
+      "正確：權屬符合並不足以取代合法用途。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法（110/11/19文化部文源字第11020498592號令訂定全文；依第10條及中央法規標準法第13條，自110/11/21生效。）",
+    "explanationSources": [
+      {
+        "title": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170532&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3911",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3911,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "藝文公有空間承租人範圍",
+    "question": "公有場地優惠出租審查表需列出申請人身分。依優惠辦法第四條，哪一種承租對象的描述正確？",
+    "options": [
+      "只有已取得公有土地所有權的文化藝術工作者",
+      "只有公立文化機關或國營事業才可以承租",
+      "任何不動產仲介公司均可依此身分承租",
+      "文化藝術獎助及促進條例所定文化藝術事業或工作者"
+    ],
+    "answer": 3,
+    "solution": "第四條直接援引文化藝術獎助及促進條例第三條第三項，以文化藝術事業或文化藝術工作者作為承租對象。不動產的公有或國營權屬是出租標的條件，並不是讓承租人自己先成為公產所有人，也不能因持有公司登記就當然符合。",
+    "explanation": "第四條直接援引文化藝術獎助及促進條例第三條第三項，以文化藝術事業或文化藝術工作者作為承租對象。不動產的公有或國營權屬是出租標的條件，並不是讓承租人自己先成為公產所有人，也不能因持有公司登記就當然符合。",
+    "optionExplanations": [
+      "不要求承租人已是該土地所有人。",
+      "將出借管理角色與承租角色混淆。",
+      "一般公司身分不當然等於文化藝術事業。",
+      "正確：正確適用母法對事業或工作者的定義。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法（110/11/19文化部文源字第11020498592號令訂定全文；依第10條及中央法規標準法第13條，自110/11/21生效。）",
+    "explanationSources": [
+      {
+        "title": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170532&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3912",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3912,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "藝文公有空間逕租認定",
+    "question": "公產管理機關擬將一棟建物供藝文使用。候選方案有一件配合正式地方文化發展計畫，尚未由有權機關認定；機關承辦表示符合文化需要即可逕租。依第五條第一項，哪一說法正確？",
+    "options": [
+      "只要場館供藝文使用，就排除公開標租而一律逕租",
+      "尚須主管機關或目的事業主管機關認定符合相應條件，才得逕予出租",
+      "由承租人自行出具配合說明，即等同法定認定可逕租",
+      "只有配合國家計畫可考慮逕租，地方文化發展計畫不得適用"
+    ],
+    "answer": 1,
+    "solution": "第五條第一項允許在符合文化藝術政策或需要時公開標租。逕予出租則須由主管機關或目的事業主管機關認定符合所列計畫或政策需要；地方文化發展計畫也在列，不因有相關計畫或租戶意向就跳過認定。",
+    "explanation": "第五條第一項允許在符合文化藝術政策或需要時公開標租。逕予出租則須由主管機關或目的事業主管機關認定符合所列計畫或政策需要；地方文化發展計畫也在列，不因有相關計畫或租戶意向就跳過認定。",
+    "optionExplanations": [
+      "公開標租仍是法定的出租途徑。",
+      "正確：指出逕租與公開方式的法定分界。",
+      "申請人說明不能代替有權機關認定。",
+      "地方文化發展計畫亦為列舉情形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法（110/11/19文化部文源字第11020498592號令訂定全文；依第10條及中央法規標準法第13條，自110/11/21生效。）",
+    "explanationSources": [
+      {
+        "title": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170532&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3913",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3913,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "藝文公有空間租期條件",
+    "question": "辦理藝文使用空間租賃，假設公產管理機關或國營事業均未另外訂有較優惠的租期條件。第五條第二項准許的租期範圍為何？",
+    "options": [
+      "三年以上、二十年以下",
+      "五年以上、三十年以下",
+      "五年以上、二十年以下",
+      "需全數約定二十年，不得短於二十年"
+    ],
+    "answer": 2,
+    "solution": "本辦法第五條第二項原則上允許給予五年以上二十年以下的租期，若公產管理機關或國營事業訂有較優惠的租期，得從其規定。題設排除較優惠條件，所以只比對原則期間，上限不是固定每件必須給足的租期。",
+    "explanation": "本辦法第五條第二項原則上允許給予五年以上二十年以下的租期，若公產管理機關或國營事業訂有較優惠的租期，得從其規定。題設排除較優惠條件，所以只比對原則期間，上限不是固定每件必須給足的租期。",
+    "optionExplanations": [
+      "三年短於原則下限。",
+      "三十年超過一般上限。",
+      "正確：同時符合一般的最短及最長期間。",
+      "二十年是上限，不是唯一期限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法（110/11/19文化部文源字第11020498592號令訂定全文；依第10條及中央法規標準法第13條，自110/11/21生效。）",
+    "explanationSources": [
+      {
+        "title": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170532&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3914",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3914,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "藝文空間公開標租底價",
+    "question": "公產管理機關以公開標租提供文化藝術使用房地，尚處於設定租金底價階段。依第五條第三項，底價通常應以何種基準辦理？",
+    "options": [
+      "直接以房地合計免繳稅額替代租金底價",
+      "先把公開標租年租金乘六成，視作第五條原始底價",
+      "由申請人以未來門票收益估算，並以該金額鎖定底價",
+      "依各公產管理法令逕予出租的年租金或國營事業規定辦理"
+    ],
+    "answer": 3,
+    "solution": "第五條第三項區分逕予出租的租金基準與公開標租的租金底價。公開標租底價依各公產管理法令逕予出租的年租金或國營事業規定辦理。第七條的優惠計收則是另一個層次，不能回頭改寫第五條底價的法定參照。",
+    "explanation": "第五條第三項區分逕予出租的租金基準與公開標租的租金底價。公開標租底價依各公產管理法令逕予出租的年租金或國營事業規定辦理。第七條的優惠計收則是另一個層次，不能回頭改寫第五條底價的法定參照。",
+    "optionExplanations": [
+      "稅捐金額並不直接代替本項規定的底價。",
+      "把後續優惠計收比率誤用成底價基準。",
+      "營運收入不是此項底價依據。",
+      "正確：標租底價來源與第三項相符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法（110/11/19文化部文源字第11020498592號令訂定全文；依第10條及中央法規標準法第13條，自110/11/21生效。）",
+    "explanationSources": [
+      {
+        "title": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170532&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3915",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3915,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "藝文公有空間圖籍資訊",
+    "question": "藝文團隊已備申請書和身分證明，擬申請公有建物部分樓層逕租。承租使用計畫書中描述空間標的時，依第六條第一項第三款，哪類資料應列入？",
+    "options": [
+      "只列地段名稱，不必說明租用部分",
+      "只附團隊郵寄地址，省略標的尺寸與樓層",
+      "只提供預估每年觀眾數，不用提交範圍",
+      "承租不動產的位置、面積和範圍"
+    ],
+    "answer": 3,
+    "solution": "第六條把申請人的身分證明和承租使用計畫書分開，並要求計畫書交代承租不動產位置、面積及範圍。承租的是既有建物的一部分，更必須能辨認究竟要使用哪一處，而不能只用團隊聯絡地址或預估營運資料取代。",
+    "explanation": "第六條把申請人的身分證明和承租使用計畫書分開，並要求計畫書交代承租不動產位置、面積及範圍。承租的是既有建物的一部分，更必須能辨認究竟要使用哪一處，而不能只用團隊聯絡地址或預估營運資料取代。",
+    "optionExplanations": [
+      "只寫地段不能交代租用的面積和範圍。",
+      "郵寄地址不是承租不動產的範圍。",
+      "觀眾數不是代替標的定位的空間資料。",
+      "正確：符合承租標的的三個空間資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法（110/11/19文化部文源字第11020498592號令訂定全文；依第10條及中央法規標準法第13條，自110/11/21生效。）",
+    "explanationSources": [
+      {
+        "title": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170532&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3916",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3916,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "藝文公有空間申請審查",
+    "question": "目的事業主管機關剛受理國營事業建物藝文逕租使用申請，依法要審查承租使用計畫。第六條第二項對會議與結果通知有何要求？",
+    "options": [
+      "應邀集該國營事業等開審查會議，六個月內通知結果",
+      "須先逕予出租，不召開會議，簽約後再核定計畫",
+      "各單位分別受件，不必邀集管理者且無固定通知期限",
+      "僅收取租金預約金，三個月內由國營事業口頭通知"
+    ],
+    "answer": 0,
+    "solution": "第六條第二項要求受理審查機關邀集擬承租標的的管理機關或國營事業等開會，並於六個月內將結果通知申請人。計畫審查及其通知與後續實地承租屬不同階段，不能以預約金或提前簽約取代。",
+    "explanation": "第六條第二項要求受理審查機關邀集擬承租標的的管理機關或國營事業等開會，並於六個月內將結果通知申請人。計畫審查及其通知與後續實地承租屬不同階段，不能以預約金或提前簽約取代。",
+    "optionExplanations": [
+      "正確：會議應納入標的管理方，且有通知期限。",
+      "先簽租約無法取代正式計畫審議。",
+      "管理標的的相關方要受邀，且有六個月期限。",
+      "不以預約金及三個月口頭通知代替。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法（110/11/19文化部文源字第11020498592號令訂定全文；依第10條及中央法規標準法第13條，自110/11/21生效。）",
+    "explanationSources": [
+      {
+        "title": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170532&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3917",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3917,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "藝文公有空間出租展延",
+    "question": "空間使用計畫核定後因故趕不上原申請公有場地逕租的期限，申請人擬在屆滿前辦展延。依第六條第二項，哪個安排正確？",
+    "options": [
+      "期滿前由原核定機關自動延長，不須申請或說明",
+      "向原核定單位敘明理由，展延一次為限、最長一年",
+      "等期限過後再向出租人提出，法律沒有延長上限",
+      "向原核定單位提出，每次一年但可以連續申請兩次"
+    ],
+    "answer": 1,
+    "solution": "原申請應在計畫核定後一年內向公產管理機關或國營事業提出；有需要展延時則須在屆滿前敘明理由，向原核定單位申請。展延以一次為限、最長一年，並非由出租人自動當成租約展期。",
+    "explanation": "原申請應在計畫核定後一年內向公產管理機關或國營事業提出；有需要展延時則須在屆滿前敘明理由，向原核定單位申請。展延以一次為限、最長一年，並非由出租人自動當成租約展期。",
+    "optionExplanations": [
+      "使用展延須申請並敘理由。",
+      "正確：向原核定機關提出且符合時間及次數。",
+      "屆期後才請求及錯置受理單位均不合。",
+      "不能連續要求兩次法定展延。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法（110/11/19文化部文源字第11020498592號令訂定全文；依第10條及中央法規標準法第13條，自110/11/21生效。）",
+    "explanationSources": [
+      {
+        "title": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170532&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3918",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3918,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "藝文公有空間計畫變更",
+    "question": "某團隊的承租使用計畫已核定，後來提議把核定的排練空間改為對外展覽空間。題設此改動確屬承租使用計畫變更。依第六條第三項，何者正確？",
+    "options": [
+      "向房地所有權人寄送備忘錄後就可逕自執行",
+      "應送原核定機關審查同意，不能僅以向出租方告知代替",
+      "待整段租期結束再報告實際使用，即符合規定",
+      "只須由團隊理事會決議，原核定機關不再審查"
+    ],
+    "answer": 1,
+    "solution": "承租使用計畫先經有權機關核定，日後變更仍須送原核定機關審查同意。使用方式同屬文化藝術活動，不表示兩種計畫內容可自行互換；原核定者與後續辦理租約的房地管理者可能不同，不能用一方的收件取代另一方的審查。",
+    "explanation": "承租使用計畫先經有權機關核定，日後變更仍須送原核定機關審查同意。使用方式同屬文化藝術活動，不表示兩種計畫內容可自行互換；原核定者與後續辦理租約的房地管理者可能不同，不能用一方的收件取代另一方的審查。",
+    "optionExplanations": [
+      "出租方的收件不等同原核定機關同意。",
+      "正確：由原核定機關審查同意才合程序。",
+      "事後報告不能代替變更前的審查同意。",
+      "內部決議不能變更行政核定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法（110/11/19文化部文源字第11020498592號令訂定全文；依第10條及中央法規標準法第13條，自110/11/21生效。）",
+    "explanationSources": [
+      {
+        "title": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170532&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3919",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3919,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "藝文公有空間租金下限",
+    "question": "按第五條程序訂出的標租年租金額為二十萬元。當期依法應繳的地價稅及房屋稅合計十三萬元。出租機關擬採第七條優惠租金計收，不考慮第八條另定減免，本案可採何金額？",
+    "options": [
+      "五萬元",
+      "八萬元",
+      "十三萬元",
+      "十二萬元"
+    ],
+    "answer": 2,
+    "solution": "二十萬元租金額乘以百分之六十得十二萬元，但第七條同時禁止低於當期依法應繳之地價稅及房屋稅合計。因本題兩稅加總為十三萬元，高於六成試算值，所以適用下限後為十三萬元，不能只算一次百分比。",
+    "explanation": "二十萬元租金額乘以百分之六十得十二萬元，但第七條同時禁止低於當期依法應繳之地價稅及房屋稅合計。因本題兩稅加總為十三萬元，高於六成試算值，所以適用下限後為十三萬元，不能只算一次百分比。",
+    "optionExplanations": [
+      "用稅捐從標租金額扣減不符本條。",
+      "誤將四成作為實際計收。",
+      "正確：高於六成試算值的兩稅合計構成下限。",
+      "只算六成而忽略稅額下限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法（110/11/19文化部文源字第11020498592號令訂定全文；依第10條及中央法規標準法第13條，自110/11/21生效。）",
+    "explanationSources": [
+      {
+        "title": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170532&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3920",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3920,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "藝文公有空間修繕減免契約",
+    "question": "一團隊打算出資修繕承租的公有樓層，以適用第八條租金減免。已取得管理機關同意出資，雙方要如何處理修繕事項和範圍？",
+    "options": [
+      "以書面約定並納入租賃契約",
+      "只記在團隊理事會紀錄，不用寫入租約",
+      "由團隊自行依施工圖執行，不必約定相關範圍",
+      "只在工程完工後以口頭向管理機關報告"
+    ],
+    "answer": 0,
+    "solution": "第八條第四項要求第一項整建、修繕或管理維護的事項、範圍以書面處理，並納為租賃契約。事先有出資同意不是範圍無須留痕的理由，施工圖或團隊內部紀錄也不能單獨替代雙方的契約約定。",
+    "explanation": "第八條第四項要求第一項整建、修繕或管理維護的事項、範圍以書面處理，並納為租賃契約。事先有出資同意不是範圍無須留痕的理由，施工圖或團隊內部紀錄也不能單獨替代雙方的契約約定。",
+    "optionExplanations": [
+      "正確：書面和納入租約是並列要求。",
+      "內部紀錄不能代替租約。",
+      "自行施工未留下法定契約內容。",
+      "口頭報告不符合書面及契約要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法（110/11/19文化部文源字第11020498592號令訂定全文；依第10條及中央法規標準法第13條，自110/11/21生效。）",
+    "explanationSources": [
+      {
+        "title": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170532&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3921",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3921,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "藝文公有空間逐年減免上限",
+    "question": "經出租人同意修繕後結算，可列入租金減免總額基礎的合格金額為二十四萬元。本題假設該年度原應繳年租金十八萬元，只問第八條第三項的單年減免上限。",
+    "options": [
+      "六萬元",
+      "十八萬元",
+      "三十六萬元",
+      "二十四萬元"
+    ],
+    "answer": 1,
+    "solution": "第八條第一項的實際工作結算金額用來計算減免租金總額，第三項則限制每年得減免額不能超過該年應繳租金。因此合格結算二十四萬元不表示可以把二十四萬元全放入一年度，當年上限為十八萬元。",
+    "explanation": "第八條第一項的實際工作結算金額用來計算減免租金總額，第三項則限制每年得減免額不能超過該年應繳租金。因此合格結算二十四萬元不表示可以把二十四萬元全放入一年度，當年上限為十八萬元。",
+    "optionExplanations": [
+      "六萬是兩數相差，非年度上限。",
+      "正確：年度減免上限依應繳年租金判斷。",
+      "沒有以年租金加倍訂上限的規則。",
+      "這是可計算總額的基礎，超出單年上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法（110/11/19文化部文源字第11020498592號令訂定全文；依第10條及中央法規標準法第13條，自110/11/21生效。）",
+    "explanationSources": [
+      {
+        "title": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170532&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3922",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3922,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "藝文公有空間減免期間",
+    "question": "團隊依同意方案進行修繕，工程完成並取得所需使用許可，租期屆滿後續租。只問第八條第二項，哪種理解正確？",
+    "options": [
+      "減免從租約簽約日自動開始，工程有無完成不影響",
+      "減免一律從施工開工日開始，續租期間不得納入",
+      "只要有施工期間就必須補發等額現金，不能扣減租金",
+      "減免起算可連結完工或取得相關使用許可，屆期續租則期間得併計"
+    ],
+    "answer": 3,
+    "solution": "第八條第二項把適用期間的起點連結整建、修繕工程完成或取得相關使用許可；終點是租約終止日或租期屆滿日，期滿續租時期間得併計。這不是所有案件開工日自動生效，也沒有改成必須現金給付的制度。",
+    "explanation": "第八條第二項把適用期間的起點連結整建、修繕工程完成或取得相關使用許可；終點是租約終止日或租期屆滿日，期滿續租時期間得併計。這不是所有案件開工日自動生效，也沒有改成必須現金給付的制度。",
+    "optionExplanations": [
+      "簽約不等於完工或取得許可。",
+      "開工日不是本項列舉起點。",
+      "規範標的是減免租金，不是要求現金補付。",
+      "正確：同時交代法定起點和續租的期間處理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法（110/11/19文化部文源字第11020498592號令訂定全文；依第10條及中央法規標準法第13條，自110/11/21生效。）",
+    "explanationSources": [
+      {
+        "title": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170532&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3923",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3923,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "藝文公有空間優惠不重複",
+    "question": "某團隊承租國營事業建物，已依法就同一租金享有另一法令的減免，又要同時套用藝文使用優惠辦法的租金減免。依第九條，何者正確？",
+    "options": [
+      "已依其他法令優惠或減免租金者，不再適用本辦法租金優惠或減免",
+      "兩套規定都准許減免時，須依本辦法再乘一次優惠比率",
+      "只要將兩個優惠分開申請，即可以合併享有",
+      "只有逕予出租禁止合併；公開標租一律可以合併"
+    ],
+    "answer": 0,
+    "solution": "第九條建立不重複優惠規則。事實上已依其他法令享受租金優惠或減免，不能再依本辦法就該租金取得優惠或減免。申請分成不同機關或使用公開標租，並不使這個排除依據消失。",
+    "explanation": "第九條建立不重複優惠規則。事實上已依其他法令享受租金優惠或減免，不能再依本辦法就該租金取得優惠或減免。申請分成不同機關或使用公開標租，並不使這個排除依據消失。",
+    "optionExplanations": [
+      "正確：符合禁止重複適用的規則。",
+      "條文沒有要求折扣逐次相乘。",
+      "分開送件不會消除已獲優惠的事實。",
+      "本條沒有公開標租可以合併的例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法（110/11/19文化部文源字第11020498592號令訂定全文；依第10條及中央法規標準法第13條，自110/11/21生效。）",
+    "explanationSources": [
+      {
+        "title": "公有或國營事業所有不動產提供文化藝術事務使用優惠辦法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170532&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3924",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3924,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民間藝文空間提供者身分",
+    "question": "某民間社團不擁有展演建物而僅有合法使用權，題設其契約和權源確實允許把空間無償提供給文化部主管的文化創意事業。就民間空間獎勵或補助辦法第二條第一項，是否因不是所有人而不能申請？",
+    "options": [
+      "不會；所有自稱管理人的人都可申請，權源無須核對",
+      "不會；依法有權提供的私有不動產使用權人也在對象內",
+      "會；申請對象限登記簿所載的不動產所有權人",
+      "會；只有受政府委託經營空間者才可申請"
+    ],
+    "answer": 1,
+    "solution": "第二條第一項將私有不動產所有人或使用權人都納入空間提供者。至於有無權利把空間再提供，仍須以契約等證明加以辨認；題設已說明合法使用權包含提供該空間，不能因不具所有權而直接排除。",
+    "explanation": "第二條第一項將私有不動產所有人或使用權人都納入空間提供者。至於有無權利把空間再提供，仍須以契約等證明加以辨認；題設已說明合法使用權包含提供該空間，不能因不具所有權而直接排除。",
+    "optionExplanations": [
+      "支配權源仍然需要核實。",
+      "正確：適用對象不以所有權人為限。",
+      "把法定使用權人排除在外。",
+      "政府委託經營反而是此辦法不涵蓋的空間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法（112/12/12文化部文創字第11220485382號令修正第8條，依第9條及中央法規標準法第13條，自112/12/14生效。）",
+    "explanationSources": [
+      {
+        "title": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170080&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3925",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3925,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民間藝文空間關係案件",
+    "question": "甲公司優惠提供私有展演空間給乙文創事業，兩者同一負責人，其他條件皆符民間空間獎勵或補助辦法。第二條第一項但書如何限制？",
+    "options": [
+      "因同一負責人，兩種項目法律上都不得申請",
+      "只能申請獎勵，不能依本辦法請求補助",
+      "只能申請補助，不能申請表揚獎勵",
+      "關係已揭露，獎勵與補助均可同時申請"
+    ],
+    "answer": 1,
+    "solution": "第二條第一項但書處理提供者與受提供者有特定關係的案件；同一負責人明列其中，法律效果是以申請獎勵為限。這不是只要公開關係就可以請領補助，也不是把不涉金錢的表揚機會完全排除。",
+    "explanation": "第二條第一項但書處理提供者與受提供者有特定關係的案件；同一負責人明列其中，法律效果是以申請獎勵為限。這不是只要公開關係就可以請領補助，也不是把不涉金錢的表揚機會完全排除。",
+    "optionExplanations": [
+      "尚可申請獎勵，非一概排除。",
+      "正確：同一負責人的例外保留獎勵而排除補助。",
+      "適用效果完全顛倒。",
+      "事前揭露沒有解除但書的限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法（112/12/12文化部文創字第11220485382號令修正第8條，依第9條及中央法規標準法第13條，自112/12/14生效。）",
+    "explanationSources": [
+      {
+        "title": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170080&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3926",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3926,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民間藝文空間委外排除",
+    "question": "一處私人公司所有的場館實際屬政府委託經營的空間，擬以民間提供空間名義申請獎勵。僅依第二條第二項，就場館性質應如何判斷？",
+    "options": [
+      "不適用，因只有國營事業提供的空間才受理",
+      "適用，只要所有權登記在私人名下",
+      "不適用，空間不得為政府委託經營",
+      "適用，委託合約沒有寫明排除即屬私有"
+    ],
+    "answer": 2,
+    "solution": "第二條第二項把適用空間限於非政府委託經營、也非國營事業提供者。題示受到政府委託經營，即使不動產所有人是私人公司，仍不能符合空間本身的限制；此處只判斷適用範圍，不涉及其他藝文支持制度。",
+    "explanation": "第二條第二項把適用空間限於非政府委託經營、也非國營事業提供者。題示受到政府委託經營，即使不動產所有人是私人公司，仍不能符合空間本身的限制；此處只判斷適用範圍，不涉及其他藝文支持制度。",
+    "optionExplanations": [
+      "國營事業提供同樣在排除範圍。",
+      "所有權私有不足以解除委託經營的限制。",
+      "正確：直接適用第二項的空間排除。",
+      "適用範圍出自法規，不待契約重複排除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法（112/12/12文化部文創字第11220485382號令修正第8條，依第9條及中央法規標準法第13條，自112/12/14生效。）",
+    "explanationSources": [
+      {
+        "title": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170080&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3927",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3927,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民間藝文空間提供方式",
+    "question": "一家民間所有權人願以設定地上權方式，讓文化部主管文創事業使用其私有空間作創作場館；空間無政府委託或國營情事。依第二條第三項，設定地上權是否屬列舉的提供方式？",
+    "options": [
+      "屬於，設定地上權已明列於條文",
+      "不屬於，只限優惠租賃，不能設定物權",
+      "不屬於，提供者必須先移轉該土地所有權",
+      "不屬於，只限以無償使用借貸提供"
+    ],
+    "answer": 0,
+    "solution": "第二條第三項的提供方式不只包含無償或優惠供使用，也明列設定地上權，另容許文化部認定其他方式。題目所問是法律是否把這一權利形式納入，而不是取得獎勵或補助的所有要件是否已完成。",
+    "explanation": "第二條第三項的提供方式不只包含無償或優惠供使用，也明列設定地上權，另容許文化部認定其他方式。題目所問是法律是否把這一權利形式納入，而不是取得獎勵或補助的所有要件是否已完成。",
+    "optionExplanations": [
+      "正確：設定地上權已明文列入。",
+      "優惠租賃不能排除法條另外列舉的地上權。",
+      "條文並不以移轉所有權為提供前提。",
+      "無償方式不是唯一選項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法（112/12/12文化部文創字第11220485382號令修正第8條，依第9條及中央法規標準法第13條，自112/12/14生效。）",
+    "explanationSources": [
+      {
+        "title": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170080&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3928",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3928,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民間藝文空間共同申請",
+    "question": "文創公司找到民間屋主提供合適的排練場，雙方共同申請本辦法的獎勵或補助。依第三條，獎勵或補助對象為何？",
+    "options": [
+      "仍以空間提供者為限",
+      "由雙方平分，不得全部給任一方",
+      "只發給取得空間使用的文創公司",
+      "共同申請時依法只能發給所轄地方政府"
+    ],
+    "answer": 0,
+    "solution": "第三條允許文創事業主動找場地、與提供者共同送件，從而能由使用端主動促成媒合。但共同申請沒有改變實際的獎勵或補助對象，受領者仍限於提供空間的一方，而不是讓聯名方都自動成為付款對象。",
+    "explanation": "第三條允許文創事業主動找場地、與提供者共同送件，從而能由使用端主動促成媒合。但共同申請沒有改變實際的獎勵或補助對象，受領者仍限於提供空間的一方，而不是讓聯名方都自動成為付款對象。",
+    "optionExplanations": [
+      "正確：共同申請不改法定受益人。",
+      "條文沒有聯名就平分的規定。",
+      "使用者可以共同提出，但不是法定補助對象。",
+      "地方政府不是本項的受領人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法（112/12/12文化部文創字第11220485382號令修正第8條，依第9條及中央法規標準法第13條，自112/12/14生效。）",
+    "explanationSources": [
+      {
+        "title": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170080&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3929",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3929,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民間藝文空間表揚方式",
+    "question": "民間提供空間的案件本次只審獎勵，不審補助。依第四條所列方式，哪項屬可採的法定獎勵？",
+    "options": [
+      "代為領取規費及更新建築使用執照",
+      "免除建物今後所有稅款作為固定獎勵",
+      "直接變更園區土地使用分區",
+      "核發獎座或獎牌作為表揚"
+    ],
+    "answer": 3,
+    "solution": "第四條列舉發給獎狀、獎座或獎牌、授予榮銜及其他獎勵方式。這個獎勵清單不能當成跳過建管或土地使用程序的授權，也不會使補助費用或稅捐立即消滅。題目限定只審獎勵，而非整體設置的全部優惠。",
+    "explanation": "第四條列舉發給獎狀、獎座或獎牌、授予榮銜及其他獎勵方式。這個獎勵清單不能當成跳過建管或土地使用程序的授權，也不會使補助費用或稅捐立即消滅。題目限定只審獎勵，而非整體設置的全部優惠。",
+    "optionExplanations": [
+      "使用執照及法定規費屬其他行政程序。",
+      "條文沒有讓空間永遠免納一切稅款。",
+      "土地使用分區變更非本條獎勵授權。",
+      "正確：發給獎座或獎牌明列在第二款。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法（112/12/12文化部文創字第11220485382號令修正第8條，依第9條及中央法規標準法第13條，自112/12/14生效。）",
+    "explanationSources": [
+      {
+        "title": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170080&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3930",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3930,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民間藝文修繕必要費用",
+    "question": "私有展演空間的提供者以優惠方案供合格文創事業使用，為此需借款修繕展演設施。第五條第一項第一款就必要費用及此項貸款利息為何規定？",
+    "options": [
+      "只有貸款本金可作補助，修繕必要費用不行",
+      "只有把場館出售後的資本利得可送審",
+      "相關必要費用或其貸款利息可作補助項目",
+      "只准補助全年租金損失，修繕利息不能計"
+    ],
+    "answer": 2,
+    "solution": "第五條第一項第一款列設置或修繕創作、育成、展演設施所需的相關必要費用或其貸款利息，可依案件獲全部或部分補助。補助項目的判斷和最後核准金額有別，且不能將修繕款項與買賣收益或貸款本金視為同一類。",
+    "explanation": "第五條第一項第一款列設置或修繕創作、育成、展演設施所需的相關必要費用或其貸款利息，可依案件獲全部或部分補助。補助項目的判斷和最後核准金額有別，且不能將修繕款項與買賣收益或貸款本金視為同一類。",
+    "optionExplanations": [
+      "條文列利息，並保留必要費用。",
+      "土地或房屋出賣利益非此款費用。",
+      "正確：法條明列必要費用或貸款利息。",
+      "租金收益減少不是唯一補助事由。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法（112/12/12文化部文創字第11220485382號令修正第8條，依第9條及中央法規標準法第13條，自112/12/14生效。）",
+    "explanationSources": [
+      {
+        "title": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170080&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3931",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3931,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民間藝文空間稅費支出",
+    "question": "民間適當空間提供者依第五條第一項第二款，擬把地價稅及房屋稅列為補助費用。兩張繳款通知書均已收到，但題設兩項稅款尚未實際繳納。僅依本款，如何判斷？",
+    "options": [
+      "房屋稅可就未繳金額申請，地價稅則須繳清",
+      "地價稅可就未繳金額申請，房屋稅則須繳清",
+      "兩項稅款尚未繳清，不符本款的費用條件",
+      "有繳款通知即可，只有金額空白才不能列"
+    ],
+    "answer": 2,
+    "solution": "第五條第一項第二款涵蓋的是已繳清的地價稅及房屋稅。得到應納稅額通知和已經實際繳納是兩件事，題示欠缺的正是繳清條件；本款沒有分別對不同稅目設計先列未繳金額的例外。",
+    "explanation": "第五條第一項第二款涵蓋的是已繳清的地價稅及房屋稅。得到應納稅額通知和已經實際繳納是兩件事，題示欠缺的正是繳清條件；本款沒有分別對不同稅目設計先列未繳金額的例外。",
+    "optionExplanations": [
+      "房屋稅同受本款繳清限制。",
+      "地價稅也不能在未繳時列入本款。",
+      "正確：已繳清是本款兩項稅目的條件。",
+      "納稅通知並不證明已繳清。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法（112/12/12文化部文創字第11220485382號令修正第8條，依第9條及中央法規標準法第13條，自112/12/14生效。）",
+    "explanationSources": [
+      {
+        "title": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170080&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3932",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3932,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民間藝文空間補助擇一",
+    "question": "民間空間提供者同時申請租金收益減少補助，以及維持創作空間的合格費用補助。依第五條第二項，主管機關如何處理同時申請的項目？",
+    "options": [
+      "得擇一給予補助",
+      "因同時申請即當然兩項都不受理",
+      "不得選擇，必須核准金額較低的一項",
+      "須兩項全部按原額核付"
+    ],
+    "answer": 0,
+    "solution": "第五條第一項分別承認租金收益減少和規定的費用，可在符合條件下作為補助範圍。第二項處理兩類同時申請時，讓主管機關得擇一給予補助，並未要求必定全給，也沒有規定須機械採最低金額或直接拒絕所有項目。",
+    "explanation": "第五條第一項分別承認租金收益減少和規定的費用，可在符合條件下作為補助範圍。第二項處理兩類同時申請時，讓主管機關得擇一給予補助，並未要求必定全給，也沒有規定須機械採最低金額或直接拒絕所有項目。",
+    "optionExplanations": [
+      "正確：得擇一是第二項明定的裁量。",
+      "同時申請本身不當然不受理。",
+      "本項不要求以較低額選擇。",
+      "同時提出不表示依法兩項都要核付。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法（112/12/12文化部文創字第11220485382號令修正第8條，依第9條及中央法規標準法第13條，自112/12/14生效。）",
+    "explanationSources": [
+      {
+        "title": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170080&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3933",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3933,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民間藝文空間優惠提供書件",
+    "question": "民間屋主提出空間利用計畫、房屋權狀與文創事業證明，聲稱將以優惠方案供排練使用，但沒有附可證明優惠安排的資料。依第六條第三款，應另外檢具何者？",
+    "options": [
+      "建物現況測量及修繕工程設計圖",
+      "文化創意事業過去營運成果的宣傳資料",
+      "不動產鄰近市場近期成交金額彙整",
+      "優惠方案提供該空間使用的證明文件"
+    ],
+    "answer": 3,
+    "solution": "第六條第三款要求無償或優惠方案提供空間使用的證明文件。所有權狀只能確認提供者的權源，文創事業證明也只能辨認使用者，兩份文件都未說明提供條件。此款要證明的是確有無償或優惠供用的安排。",
+    "explanation": "第六條第三款要求無償或優惠方案提供空間使用的證明文件。所有權狀只能確認提供者的權源，文創事業證明也只能辨認使用者，兩份文件都未說明提供條件。此款要證明的是確有無償或優惠供用的安排。",
+    "optionExplanations": [
+      "測量或工程圖不證明提供條件。",
+      "過去營運並非本空間的優惠使用證據。",
+      "成交資料不證明承諾向該事業優惠提供。",
+      "正確：證明優惠供用的安排正是第三款文件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法（112/12/12文化部文創字第11220485382號令修正第8條，依第9條及中央法規標準法第13條，自112/12/14生效。）",
+    "explanationSources": [
+      {
+        "title": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170080&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3934",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3934,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民間藝文補助支出書證",
+    "question": "民間空間提供者已備空間利用計畫、權源及接受空間者的事業文件，另請求補助符合規定且已支付的設施貸款利息、空間保險費和房屋稅。第六條還應備何組資料？",
+    "options": [
+      "附近物業的三個售價與估價分析",
+      "既有建物立面測量圖及鄰屋原始施工照片",
+      "利息、費用及稅金的支出證明",
+      "未來一年度的招商廣告和租金比較"
+    ],
+    "answer": 2,
+    "solution": "第六條第四款要求利息、費用與稅金等支出的相關證明，讓機關能確認請求補助的支出存在。設計圖、售價估算或未來招商資料可能是營運參考，但不能證明所列相關款項已實際支付，不足填補題設欠缺的書件。",
+    "explanation": "第六條第四款要求利息、費用與稅金等支出的相關證明，讓機關能確認請求補助的支出存在。設計圖、售價估算或未來招商資料可能是營運參考，但不能證明所列相關款項已實際支付，不足填補題設欠缺的書件。",
+    "optionExplanations": [
+      "市場售價不能證明這幾項支出。",
+      "工程測量資料不是稅費或利息支出證明。",
+      "正確：能證明題目所列申請費用的支付事實。",
+      "計畫性廣告不證明過去已支付。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法（112/12/12文化部文創字第11220485382號令修正第8條，依第9條及中央法規標準法第13條，自112/12/14生效。）",
+    "explanationSources": [
+      {
+        "title": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170080&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3935",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3935,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民間藝文空間個案審查",
+    "question": "文化部辦理民間空間補助審查，承辦擬不用召開專家會議，只按每案同額核發補助。依第七條第一項，何者符合規定？",
+    "options": [
+      "應邀集相關專家學者及業界人士開會審查，並得視個案訂期間比率金額",
+      "得不開會，只須主管批准統一金額並通知申請人",
+      "應由各地公所核定期間及金額，中央僅留存卷宗",
+      "應全部由申請人自行約定比率和金額，文化部只需備查"
+    ],
+    "answer": 0,
+    "solution": "第七條第一項要求文化部邀集相關專家學者及業界人士開會，審查獎勵、補助項目及費用。補助期間、比率和金額可視個案決定，因此不能把免開會、申請人自定或一律同額當成規範要求。",
+    "explanation": "第七條第一項要求文化部邀集相關專家學者及業界人士開會，審查獎勵、補助項目及費用。補助期間、比率和金額可視個案決定，因此不能把免開會、申請人自定或一律同額當成規範要求。",
+    "optionExplanations": [
+      "正確：正確兼顧應開審查會及個案裁量。",
+      "免會議不符合條文。",
+      "地方公所不是本項規劃的審查機關。",
+      "補助規格不是由申請人單方自定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法（112/12/12文化部文創字第11220485382號令修正第8條，依第9條及中央法規標準法第13條，自112/12/14生效。）",
+    "explanationSources": [
+      {
+        "title": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170080&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3936",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3936,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民間藝文空間聚落加額",
+    "question": "某民間空間推動多位核心創作與獨立工作者進駐，經審查有助於形成文化創意產業聚落。就第七條第二項，何者正確？",
+    "options": [
+      "只要任何店家進駐，即使不屬題示對象也必須提高",
+      "文化部得提高其補助額度，但不是當然應提高",
+      "此情形只能給獎牌，不可以調整補助額",
+      "文化部必須把補助增加至原額的兩倍"
+    ],
+    "answer": 1,
+    "solution": "第七條第二項對有助於推動核心創作及獨立工作者進駐、促進文創產業聚落形成的案件，授權文化部提高補助額度。條文並未提供固定加成或倍數，這項審查考量不等於設一個不必審核的必然權利。",
+    "explanation": "第七條第二項對有助於推動核心創作及獨立工作者進駐、促進文創產業聚落形成的案件，授權文化部提高補助額度。條文並未提供固定加成或倍數，這項審查考量不等於設一個不必審核的必然權利。",
+    "optionExplanations": [
+      "一般店家進駐不當然符合該要件。",
+      "正確：符合提高額度事由且保留機關裁量。",
+      "本項明確指向補助額度。",
+      "無固定兩倍的規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法（112/12/12文化部文創字第11220485382號令修正第8條，依第9條及中央法規標準法第13條，自112/12/14生效。）",
+    "explanationSources": [
+      {
+        "title": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170080&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3937",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3937,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "民間藝文空間補助資料不實",
+    "question": "文化部查明某空間已獲補助的申請案，所提供的相關費用證明確有不實。依第八條，可能採何種追處？",
+    "options": [
+      "只能要求登報更正，不得調整或取消補助",
+      "只能對尚未核准的案件拒絕，已獲補助不能追回",
+      "得撤銷或廢止原補助，按情節以書面處分追回全部或部分",
+      "無論情節一律口頭追回全額，無須書面處分"
+    ],
+    "answer": 2,
+    "solution": "第八條將提供虛偽不實文件資料列入處理事由；對已獎勵或補助者，文化部得撤銷或廢止，再按情節輕重以書面行政處分追回全部或部分。題設說的是已補助且不實的行政處理，不能因補助交付就推定機關不再有法定處置權。",
+    "explanation": "第八條將提供虛偽不實文件資料列入處理事由；對已獎勵或補助者，文化部得撤銷或廢止，再按情節輕重以書面行政處分追回全部或部分。題設說的是已補助且不實的行政處理，不能因補助交付就推定機關不再有法定處置權。",
+    "optionExplanations": [
+      "登報更正不能代替本條行政處理。",
+      "條文明定已獲補助後仍可能追回。",
+      "正確：保留撤銷廢止、情節及書面追回三要素。",
+      "可視情節追回部分，且須書面處分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法（112/12/12文化部文創字第11220485382號令修正第8條，依第9條及中央法規標準法第13條，自112/12/14生效。）",
+    "explanationSources": [
+      {
+        "title": "文化部促進民間提供適當空間供文化創意事業使用獎勵或補助辦法第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170080&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3347",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3347,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜接縫座標與觀測",
+    "question": "假想預鑄雙 T 板平面，兩片相鄰板的翼緣在長側邊相接。若觀察面內力由一片板橫過這道縫，應先查哪個部位？",
+    "options": [
+      "板上無連接的地坪飾線",
+      "跨中以下沒有接面的空間",
+      "兩片板的翼緣接頭與其相鄰板面",
+      "每片板遠端的單一重力支座"
+    ],
+    "answer": 2,
+    "solution": "翼緣接頭研究的焦點在兩片板的長側相鄰處，和板件端部將重力交給梁的路徑不同。追蹤力流先檢查跨過這道板縫的連接，以及兩側翼緣如何參與。遠端承托仍可有另一種作用，但不能由相片共現就改作跨縫連接。",
+    "explanation": "翼緣接頭研究的焦點在兩片板的長側相鄰處，和板件端部將重力交給梁的路徑不同。追蹤力流先檢查跨過這道板縫的連接，以及兩側翼緣如何參與。遠端承托仍可有另一種作用，但不能由相片共現就改作跨縫連接。",
+    "optionExplanations": [
+      "飾線不等於題設傳力。",
+      "未接觸空白無題設的連接功能。",
+      "正確：直接定位所述側邊界面。",
+      "遠端支承不是此題的翼緣界面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3348",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3348,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜接縫座標與觀測",
+    "question": "教學平面將翼緣接縫的方向定為 x，板面內垂直縫的方向定為 y，板面外為 z。沿 y 的兩板相對位移應記為什麼？",
+    "options": [
+      "板面內跨縫開合",
+      "沿接縫平行滑移",
+      "板面外高差",
+      "板件沿長向的絕對運動"
+    ],
+    "answer": 0,
+    "solution": "要通知哪兩片板越來越近或遠，應看板面內跨縫而不是沿縫的那一道軸。題目已定義 y 在板面內且垂直縫，故表示跨縫開合；z 才描述板面外相對高度，x 分量則是平行縫的相對滑移。",
+    "explanation": "要通知哪兩片板越來越近或遠，應看板面內跨縫而不是沿縫的那一道軸。題目已定義 y 在板面內且垂直縫，故表示跨縫開合；z 才描述板面外相對高度，x 分量則是平行縫的相對滑移。",
+    "optionExplanations": [
+      "正確：按題設局部軸取得跨縫分量。",
+      "這是 x 軸分量。",
+      "這是 z 軸分量。",
+      "題目量的是兩板相對位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3349",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3349,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜接縫座標與觀測",
+    "question": "紙上翼緣接頭同一時刻量得平行縫滑移 +0.3 mm、板面內跨縫開口 +0.4 mm。若只求這兩個正交面內分量的合向量量值，為何？",
+    "options": [
+      "0.50 mm",
+      "0.10 mm",
+      "0.70 mm",
+      "0.25 mm"
+    ],
+    "answer": 0,
+    "solution": "兩分量位於同一平面卻互相垂直，所以先將兩筆讀值平方再加總開根。這個合量不會記下滑移和開口的正負分配；若目的是研究接頭機制，還應保存兩筆原始通道。題目只問指定時刻的合面內變位。",
+    "explanation": "兩分量位於同一平面卻互相垂直，所以先將兩筆讀值平方再加總開根。這個合量不會記下滑移和開口的正負分配；若目的是研究接頭機制，還應保存兩筆原始通道。題目只問指定時刻的合面內變位。",
+    "optionExplanations": [
+      "正確：零點三平方加零點四平方後開根。",
+      "以單一軸差值取代正交合量。",
+      "把正交運動當同一方向。",
+      "把平方和誤直接當長度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3350",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3350,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜接縫座標與觀測",
+    "question": "虛構兩板翼緣沿縫觀測，在同一時刻左板標點 +1.6、右板標點 −0.4 mm。若左相對右，沿縫的位移差為何？",
+    "options": [
+      "+1.2 mm",
+      "+2.0 mm",
+      "−2.0 mm",
+      "+1.6 mm"
+    ],
+    "answer": 1,
+    "solution": "先定義左板是觀察物，右板是參照，再用同一縫軸的兩筆有號位移做差。右板朝負向移動，扣掉負數會讓兩板相對距離的量值增加。只剩單側對地讀值時，無法知道這一筆完整的跨板差量。",
+    "explanation": "先定義左板是觀察物，右板是參照，再用同一縫軸的兩筆有號位移做差。右板朝負向移動，扣掉負數會讓兩板相對距離的量值增加。只剩單側對地讀值時，無法知道這一筆完整的跨板差量。",
+    "optionExplanations": [
+      "誤把兩筆作有號加法。",
+      "正確：正一點六扣負零點四。",
+      "左相對右與反方向的值相反。",
+      "漏掉右板移動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3351",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3351,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜接縫座標與觀測",
+    "question": "某組翼緣試驗以水平剪力施加；另一次同時在接縫上施加指定跨縫拉力。只有前者的資料，能否宣稱已直接測到後者的完整反應？",
+    "options": [
+      "不能，因剪力和拉力不能同時施加",
+      "能，只要剪力施加方式相同",
+      "能，兩次試驗都用翼緣連接件",
+      "不能，兩試驗的跨縫拉力條件不同"
+    ],
+    "answer": 3,
+    "solution": "跨縫拉力是否施加是一項獨立的外作用和相容條件。只給水平剪力的試驗可說明該題定載入，但不能自動補上與拉力共同作用時的量測。若要比較，要保留各通道的力及相對變位，不宜用共同的試件名稱取代荷載條件。",
+    "explanation": "跨縫拉力是否施加是一項獨立的外作用和相容條件。只給水平剪力的試驗可說明該題定載入，但不能自動補上與拉力共同作用時的量測。若要比較，要保留各通道的力及相對變位，不宜用共同的試件名稱取代荷載條件。",
+    "optionExplanations": [
+      "題意允許兩作用同時存在。",
+      "共同剪力指標不足以描述合載。",
+      "裝置相同仍可有不同載重。",
+      "正確：缺少題問的第二種受控作用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3352",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3352,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜接縫座標與觀測",
+    "question": "研究筆記把「翼緣側邊接件」與「雙 T 板端部承托」畫成同一個圖例。哪項比較最能分清它們？",
+    "options": [
+      "只以鋼筋表面顏色判斷",
+      "兩者都是樓板的一部分，所以作用位置相同",
+      "只看其中較長的構件就能分辨",
+      "讀各自在板的側縫或端部，並查所追蹤的受力方向"
+    ],
+    "answer": 3,
+    "solution": "翼緣側縫位於板片長側相鄰處，端部承托則屬其向支座的另一段自由體。把兩者分開，需要知道接面位置與欲追蹤的作用；它們可以同時存在但不能拿一項的反力或相對變位直接代替另一項。",
+    "explanation": "翼緣側縫位於板片長側相鄰處，端部承托則屬其向支座的另一段自由體。把兩者分開，需要知道接面位置與欲追蹤的作用；它們可以同時存在但不能拿一項的反力或相對變位直接代替另一項。",
+    "optionExplanations": [
+      "顏色不說明實際接觸。",
+      "同一樓板仍有不同作用位置。",
+      "尺寸長短無法代替受力定位。",
+      "正確：保留側縫和端部兩個不同的界面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3353",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3353,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜接縫座標與觀測",
+    "question": "紙上資料以兩條相距 200 mm 的鉛直向量線量同一板片邊緣兩點，分別 +0.6 與 +0.2 mm。題設可用剛片相對轉動估計，兩點差除距離的角量值是多少？",
+    "options": [
+      "0.001 rad",
+      "0.004 rad",
+      "0.002 rad",
+      "2 rad"
+    ],
+    "answer": 2,
+    "solution": "兩測點使用同一方向與同一時刻，取差可以先消去與共同平移相關的部分。差值零點四毫米再除全標距兩百毫米，兩筆長度單位相消，得到小角度。不能將這道角度換算宣稱為整片樓板所有接件的真實轉角。",
+    "explanation": "兩測點使用同一方向與同一時刻，取差可以先消去與共同平移相關的部分。差值零點四毫米再除全標距兩百毫米，兩筆長度單位相消，得到小角度。不能將這道角度換算宣稱為整片樓板所有接件的真實轉角。",
+    "optionExplanations": [
+      "只取其中一支錶。",
+      "把兩個同向移動先加。",
+      "正確：零點四除兩百。",
+      "未採相同長度尺度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3354",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3354,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜接縫座標與觀測",
+    "question": "一份鄰板剪切研究只紀錄試件的全體外力，未取各翼緣件的受力。能否直接把總力除件數結果稱作各件實測值？",
+    "options": [
+      "不能，因任何總力都不可除以件數",
+      "不能，只能在說明假設後作名義平均",
+      "能，同一材料保證全體均分",
+      "能，各件都具同樣圖示符號"
+    ],
+    "answer": 1,
+    "solution": "全體合力包含不同位置能提供的作用，已知件數不能證明每一處力相等。按件數取平均可用來定義某個名義值，但要寫成個別實測，就還需要獨立力值或可驗證的分配假設。報告應明確分開名義均分和局部觀察。",
+    "explanation": "全體合力包含不同位置能提供的作用，已知件數不能證明每一處力相等。按件數取平均可用來定義某個名義值，但要寫成個別實測，就還需要獨立力值或可驗證的分配假設。報告應明確分開名義均分和局部觀察。",
+    "optionExplanations": [
+      "可算名義平均但要正確標註。",
+      "正確：平均數不是每個位置直接量得的量。",
+      "同材料不保證同位移與同邊界。",
+      "圖例與各處力值無關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3355",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3355,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜組合載入與局部變形",
+    "question": "課堂翼緣接頭沿縫作用 4 kN 時滑移 0.2 mm；增到 10 kN 時滑移 0.7 mm。只問兩讀點的平均割線剛度。",
+    "options": [
+      "20 kN/mm",
+      "12 kN/mm",
+      "0.0833 kN/mm",
+      "14.29 kN/mm"
+    ],
+    "answer": 1,
+    "solution": "先用後值減起值，取得作用差六千牛和滑移差零點五毫米。將力差除變位差便是題問區間的平均斜率。取終點或起點對原點的比值是在換量測區間，而反過來相除則屬柔度，不能使用同一剛度量綱。",
+    "explanation": "先用後值減起值，取得作用差六千牛和滑移差零點五毫米。將力差除變位差便是題問區間的平均斜率。取終點或起點對原點的比值是在換量測區間，而反過來相除則屬柔度，不能使用同一剛度量綱。",
+    "optionExplanations": [
+      "取了起點相對原點。",
+      "正確：六千牛除零點五毫米。",
+      "反過來計算的是以毫米每千牛表示的柔度。",
+      "取了終點相對原點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3356",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3356,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜組合載入與局部變形",
+    "question": "在兩板翼緣接件的紙上載入圖，循環後外力已回零，但沿縫位移為 −0.20 mm。哪個紀錄最符合已知？",
+    "options": [
+      "回到零力必然回到零位移",
+      "峰值滑移必等於該殘餘值",
+      "−0.20 必須改為正力值",
+      "該零力時點仍有負向殘餘滑移"
+    ],
+    "answer": 3,
+    "solution": "力軸回零只說明外作用的讀值，不代表另一個位移軸也回到參考零。題目已給出帶符號的局部滑移，應保留其數值和卸載完成條件；不能從這筆時點資料就推論全程最大值或內部材料的不可逆狀況。",
+    "explanation": "力軸回零只說明外作用的讀值，不代表另一個位移軸也回到參考零。題目已給出帶符號的局部滑移，應保留其數值和卸載完成條件；不能從這筆時點資料就推論全程最大值或內部材料的不可逆狀況。",
+    "optionExplanations": [
+      "兩軸的零不必同時出現。",
+      "卸載終點和歷程最大不是同一點。",
+      "位移單位及方向不應當成力。",
+      "正確：有方向的殘餘只是指定狀態的量測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3357",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3357,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜組合載入與局部變形",
+    "question": "紙上翼緣接合的面內剪切和跨縫拉伸分別得到 +6、+8 kN。此兩分量正交且同時，若只問合力和縫軸的夾角，約多少？",
+    "options": [
+      "14.0°",
+      "53.1°",
+      "36.9°",
+      "45.0°"
+    ],
+    "answer": 1,
+    "solution": "由縫軸為起算正向，六千牛是鄰邊，跨縫的八千牛是對邊。求角應用八除六再取反正切，得到第一象限較偏向跨縫的一個角。這一角並非剪力或拉力各自的分量，也不是兩力之間固定的直角。",
+    "explanation": "由縫軸為起算正向，六千牛是鄰邊，跨縫的八千牛是對邊。求角應用八除六再取反正切，得到第一象限較偏向跨縫的一個角。這一角並非剪力或拉力各自的分量，也不是兩力之間固定的直角。",
+    "optionExplanations": [
+      "把兩力數值合計誤當成角度。",
+      "正確：反正切八除六。",
+      "改從跨縫軸量會得到這個互補角。",
+      "兩力相等才會是四十五度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3358",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3358,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜組合載入與局部變形",
+    "question": "假想樓板接縫兩個已知同向作用大小 3、7 kN。若左段末端所量的名義分路總合被另保存為 9 kN，而兩項確定是唯一分量，最好的檢核方式為何？",
+    "options": [
+      "把總量和分路分量三者相加",
+      "兩筆加總有差時就可以視為完全相同",
+      "標記分路加總 10 kN，和總量差 1 kN，回查同步及基準",
+      "直接把分路某一筆改為 6 kN"
+    ],
+    "answer": 2,
+    "solution": "兩個分路經同向加總後得到十千牛，與另一路報稱的九千牛差一。應先保留原始記錄並列出差額，再查量測時刻、坐標及其他假設；不能為令數字配平而修改既有讀值，因題中未指出哪一項真的誤植。",
+    "explanation": "兩個分路經同向加總後得到十千牛，與另一路報稱的九千牛差一。應先保留原始記錄並列出差額，再查量測時刻、坐標及其他假設；不能為令數字配平而修改既有讀值，因題中未指出哪一項真的誤植。",
+    "optionExplanations": [
+      "總量包含分路，不可重加。",
+      "數據並不相同。",
+      "正確：先報不符的量級，不能臆改。",
+      "無證據指定錯在七千牛。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3359",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3359,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜組合載入與局部變形",
+    "question": "比較兩個翼緣接合試驗時，剪力峰值同為 12 kN。但第一次的跨縫張開未量，第二次有清楚的同時記錄。能否宣稱兩次峰時的開口必相同？",
+    "options": [
+      "不能，第一次缺少同物理量的同步資料",
+      "可以，兩次都有接縫",
+      "可以，剪力峰值一樣即可",
+      "不能，因試驗永遠量不到開口"
+    ],
+    "answer": 0,
+    "solution": "同一荷載量可能對應許多種變形及歷程，剪力值不能直接代替跨縫開口。欲對照峰時狀態，應取得各測試在該峰時刻的開口與量測基準。若其中一份沒有這個通道，就應以未知標記，不能用已有資料填補另一份。",
+    "explanation": "同一荷載量可能對應許多種變形及歷程，剪力值不能直接代替跨縫開口。欲對照峰時狀態，應取得各測試在該峰時刻的開口與量測基準。若其中一份沒有這個通道，就應以未知標記，不能用已有資料填補另一份。",
+    "optionExplanations": [
+      "正確：力峰相同不會使另一軸位移相同。",
+      "構造類別相同不足以知道量值。",
+      "缺少位移證據。",
+      "經適當量線可觀測開口。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3360",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3360,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜組合載入與局部變形",
+    "question": "假想翼緣接縫有兩筆瞬時鉛直位移：甲板 −0.9、乙板 −0.3 mm。同一對地正軸向上，欲記甲板相對乙板的高差改變。何值正確？",
+    "options": [
+      "+0.6 mm",
+      "−0.6 mm",
+      "−0.9 mm",
+      "−1.2 mm"
+    ],
+    "answer": 1,
+    "solution": "按題設由乙板作參照，甲所降的量比乙更多。此相對值應由帶符號的甲變位扣乙變位，故保留負號。不是將兩塊板各自的向下量加總，也不應直接把甲對外部參考的原讀值改寫成兩板高差。",
+    "explanation": "按題設由乙板作參照，甲所降的量比乙更多。此相對值應由帶符號的甲變位扣乙變位，故保留負號。不是將兩塊板各自的向下量加總，也不應直接把甲對外部參考的原讀值改寫成兩板高差。",
+    "optionExplanations": [
+      "交換了相對位置的次序。",
+      "正確：負零點九減負零點三。",
+      "只採甲的一個點。",
+      "誤將同向讀值相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3361",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3361,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜組合載入與局部變形",
+    "question": "翼緣試件的實驗表中，單次單向剪切和正負交替剪切都標成「受剪」。若要比較重複載入影響，應補什麼資料？",
+    "options": [
+      "把所有正負號改成正",
+      "只保留同一個最高讀值",
+      "每組的施力次序、幅值或滑移及對應循環次數",
+      "只補一個材料商品名稱"
+    ],
+    "answer": 2,
+    "solution": "單向與交替荷載可能達到相似峰值，但經過的路徑並不相同。若研究重複作用，讀者需要知道作用何時反向、各段到什麼幅值及經過幾次。只以受剪名稱或同一峰值描述，會丟失辨識載重歷程的必要資訊。",
+    "explanation": "單向與交替荷載可能達到相似峰值，但經過的路徑並不相同。若研究重複作用，讀者需要知道作用何時反向、各段到什麼幅值及經過幾次。只以受剪名稱或同一峰值描述，會丟失辨識載重歷程的必要資訊。",
+    "optionExplanations": [
+      "抹掉方向會失去反轉資訊。",
+      "峰值沒有循環數及路徑。",
+      "正確：完整描述所比較的載入歷程。",
+      "商品名稱不能替代時序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3362",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3362,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜組合載入與局部變形",
+    "question": "兩板接縫由同一對標點量測。報告的符號定義未說比較左板對右板還是反過來。若要重現有號滑移，哪個最需要？",
+    "options": [
+      "所指的觀察物、參照物及正方向",
+      "左右照片的像素數",
+      "試驗室內的人數",
+      "只要知道兩板的總重量"
+    ],
+    "answer": 0,
+    "solution": "有號相對位移須先確定先寫哪一個物體，並選定全域或局部軸的正向。交換兩個物體，或翻轉該軸，都可能使數值符號改變。即使量值可被猜到，若少了這些定義也無法直接查核報告的方向判讀。",
+    "explanation": "有號相對位移須先確定先寫哪一個物體，並選定全域或局部軸的正向。交換兩個物體，或翻轉該軸，都可能使數值符號改變。即使量值可被猜到，若少了這些定義也無法直接查核報告的方向判讀。",
+    "optionExplanations": [
+      "正確：保留兩物體的次序及軸向約定。",
+      "像素數無法給正向。",
+      "人數和量測定義無關。",
+      "重量不能辨認相對座標。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3363",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3363,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜合體平衡與能量",
+    "question": "課堂以一個翼緣接合自由體整理已知三力。沿縫同一正軸，甲板對接件 +5 kN，乙板對接件 −3 kN。若試驗框只提供另一筆沿軸作用來平衡，應為何？",
+    "options": [
+      "+2 kN",
+      "−8 kN",
+      "−2 kN",
+      "+8 kN"
+    ],
+    "answer": 2,
+    "solution": "先確認每個作用都畫在被隔離的同一個接件，而不是拿接件對某一片板的反作用混入。正五與負三相加留下正二千牛，因此試驗架的唯一外作用應取相反符號。接件的其他方向資料沒有被指定，這只算指定分量。",
+    "explanation": "先確認每個作用都畫在被隔離的同一個接件，而不是拿接件對某一片板的反作用混入。正五與負三相加留下正二千牛，因此試驗架的唯一外作用應取相反符號。接件的其他方向資料沒有被指定，這只算指定分量。",
+    "optionExplanations": [
+      "是已知外力和而非平衡項。",
+      "將負三誤當正再取反。",
+      "正確：平衡唯一未列力等於已知合力的負值。",
+      "同時錯誤處理合量及平衡方向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3364",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3364,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜合體平衡與能量",
+    "question": "紙上兩片翼緣的鉛直運動是一起向上平移 2 mm，無轉動；平行縫的滑移另有讀值。若只問這次共同鉛直向平移對兩片板的高差增量，何者正確？",
+    "options": [
+      "4 mm",
+      "2 mm",
+      "應直接用沿縫讀值代替",
+      "0 mm"
+    ],
+    "answer": 3,
+    "solution": "高差定義為一片板的標點高程扣掉另一片的同時高程。兩側均有等量共同鉛直移動時，差量中的相同項被消去。沿縫運動是另一方向，沒有題定的幾何關聯不得拿一條量線推另一條，因此不影響這道共同移動的算式。",
+    "explanation": "高差定義為一片板的標點高程扣掉另一片的同時高程。兩側均有等量共同鉛直移動時，差量中的相同項被消去。沿縫運動是另一方向，沒有題定的幾何關聯不得拿一條量線推另一條，因此不影響這道共同移動的算式。",
+    "optionExplanations": [
+      "誤加了兩板相同變位。",
+      "是單片對地運動。",
+      "沿縫方向不是鉛直高差。",
+      "正確：兩點各加二毫米，差量不變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3365",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3365,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜合體平衡與能量",
+    "question": "假想翼緣接件施力沿縫且在 0 至 1 mm 內線性由零升至 10 kN。又沿跨縫軸維持一個 3 kN 力，但該方向位移為零。只問兩力合計作功。",
+    "options": [
+      "13 J",
+      "10 J",
+      "5 J",
+      "8 J"
+    ],
+    "answer": 2,
+    "solution": "作功應將各力與自己的位移分量配對，沿縫的線性曲線下面積為十乘一的一半。跨縫力沒有對應的位移，因此那一分量不做功。即使兩道力都是實測外作用，也不能因同時存在就把兩個力相加後乘同一位移。",
+    "explanation": "作功應將各力與自己的位移分量配對，沿縫的線性曲線下面積為十乘一的一半。跨縫力沒有對應的位移，因此那一分量不做功。即使兩道力都是實測外作用，也不能因同時存在就把兩個力相加後乘同一位移。",
+    "optionExplanations": [
+      "將不同方向的兩力加在同一路徑。",
+      "把最後的沿縫力當成全程常力。",
+      "正確：沿縫三角面積五焦耳，跨縫項為零。",
+      "把跨縫力錯乘沿縫位移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3366",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3366,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜合體平衡與能量",
+    "question": "原始翼緣接件試驗報告先說「試件有跨縫拉力控制」，後附圖以機台總行程替代實際跨縫開口。何項仍需確認？",
+    "options": [
+      "機台名稱的英文拼寫",
+      "機台行程是否只含接面開口，或另包含夾具與板件變形",
+      "只要機台有顏色即可",
+      "座標名稱相同即表示已量接面的所有變形"
+    ],
+    "answer": 1,
+    "solution": "機台總行程可能涵蓋試件、夾具和支座的變形，而跨縫開口定義在兩片板相鄰的局部點。即使荷載以跨縫方式施加，也不能保證行程只發生在那道縫。要換算須有量線範圍或獨立的局部觀測。",
+    "explanation": "機台總行程可能涵蓋試件、夾具和支座的變形，而跨縫開口定義在兩片板相鄰的局部點。即使荷載以跨縫方式施加，也不能保證行程只發生在那道縫。要換算須有量線範圍或獨立的局部觀測。",
+    "optionExplanations": [
+      "拼寫和位移分解無關。",
+      "正確：核對兩種讀值是否有共同物理範圍。",
+      "外觀不能說明機械路徑。",
+      "欄名不是量測證明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3367",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3367,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜合體平衡與能量",
+    "question": "課堂以不同方式報告同一縫向作用：一份給每公尺 9 kN 的均勻名義力流，另一份只計 0.40 m 細段。對第二份的該段作用，是多少？",
+    "options": [
+      "3.6 kN",
+      "22.5 kN",
+      "0.36 kN",
+      "9.0 kN"
+    ],
+    "answer": 0,
+    "solution": "名義力流是每單位接縫長度的作用量，不是已經累加完成的力。題定均勻分布，可用九千牛每公尺乘零點四公尺讓長度互相消去，得到三點六千牛。使用此值並不意味某一實物連接每處都有相同負擔。",
+    "explanation": "名義力流是每單位接縫長度的作用量，不是已經累加完成的力。題定均勻分布，可用九千牛每公尺乘零點四公尺讓長度互相消去，得到三點六千牛。使用此值並不意味某一實物連接每處都有相同負擔。",
+    "optionExplanations": [
+      "正確：以該段長度乘均勻力流。",
+      "不應將力流再除以長度。",
+      "誤將長度再縮小一個十倍。",
+      "只是每公尺的數字。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3368",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3368,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜合體平衡與能量",
+    "question": "同題紙上試驗在相鄰板的長側只記到一筆相對運動，另一短側沒有量。若摘要直接把它記作「全板任何邊緣的相對位移」，應如何校正？",
+    "options": [
+      "限縮為長側指定測點，其他邊尚需資料",
+      "將該數字乘二就代表全板",
+      "放大照片可以代替未量部位",
+      "只要是同板，所有邊便等量"
+    ],
+    "answer": 0,
+    "solution": "相對變位是兩道具有明確物理位置的測線所定義，不必等於另一條邊或不同方向。即使共屬同一構件，支承及局部變形也可能不同。正確做法是保留已量測的邊緣與方向，再另說未量部分，不應以同一個數字填滿整片板。",
+    "explanation": "相對變位是兩道具有明確物理位置的測線所定義，不必等於另一條邊或不同方向。即使共屬同一構件，支承及局部變形也可能不同。正確做法是保留已量測的邊緣與方向，再另說未量部分，不應以同一個數字填滿整片板。",
+    "optionExplanations": [
+      "正確：先說清量測涵蓋區域。",
+      "放大數字不增加空間資訊。",
+      "照片放大無法補量測端點。",
+      "同構件的不同位置可有不同反應。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3369",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3369,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜合體平衡與能量",
+    "question": "教學雙 T 板的翼緣接合點依縫向分列於 x＝0 及 x＝0.5 m。兩點同步量得同一法向的開口變化 +0.10 和 +0.30 mm。若只用這兩點描述開口沿縫的平均變化率，答案為何？",
+    "options": [
+      "+0.80 mm/m",
+      "+0.20 mm/m",
+      "−0.40 mm/m",
+      "+0.40 mm/m"
+    ],
+    "answer": 3,
+    "solution": "題目要量的是法向開口隨沿縫位置的變化。從起點到後點的開口數值增加零點二毫米，再除實際兩測點相距半公尺。這和沿縫滑移是不同的量；開口屬跨縫分量，只是沿縫不同點的開口存在梯度。",
+    "explanation": "題目要量的是法向開口隨沿縫位置的變化。從起點到後點的開口數值增加零點二毫米，再除實際兩測點相距半公尺。這和沿縫滑移是不同的量；開口屬跨縫分量，只是沿縫不同點的開口存在梯度。",
+    "optionExplanations": [
+      "將兩處開口加總而非相減。",
+      "只計開口差，未除沿縫距離。",
+      "顛倒題示行進方向。",
+      "正確：零點三扣零點一，再除零點五。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3370",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3370,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙 T 板翼緣接頭｜合體平衡與能量",
+    "question": "在雙 T 板翼緣教具，兩片的自由體各有一道互施的接面作用。若研究同時包住兩片板，把它們畫成合體，何者正確？",
+    "options": [
+      "兩道作用都變成同向的外部重力",
+      "移去接面便表示個別板片從未受力",
+      "只留看起來較大的一側",
+      "該對界面作用成為合體內力，不再重複列作全體外力"
+    ],
+    "answer": 3,
+    "solution": "分析兩片各自時，來自另一片的作用在各自邊界。一旦兩片合成整體，這個介面落在外邊界內，兩個相反箭頭合計抵銷。這不表示接件不存在或局部自由體無作用，只是它不屬於同一整體外力清單。",
+    "explanation": "分析兩片各自時，來自另一片的作用在各自邊界。一旦兩片合成整體，這個介面落在外邊界內，兩個相反箭頭合計抵銷。這不表示接件不存在或局部自由體無作用，只是它不屬於同一整體外力清單。",
+    "optionExplanations": [
+      "接面力不會改成同向重力。",
+      "個體仍有界面作用。",
+      "作用反作用不能只保留一半。",
+      "正確：依合體外邊界重分內外力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Load Testing of a Precast Concrete Double-Tee Flange Connector，PCI Journal 原始多方向載重試驗",
+        "url": "https://www.pci.org/PCI/Publications/PCI_Journal/Issues/2004/May-June/Load_Testing_of_a_Precast_Concrete_Double-Tee_Flange_Connector.aspx"
+      },
+      {
+        "title": "Tests on Double Tee Flange Connectors Subjected to Monotonic and Cyclic Loading，PCI 原始載入研究",
+        "url": "https://www.pci.org/PCI/PCI/Publications/PCI_Journal/Issues/1998/May-June/Tests_on_Double_Tee_Flange_Connectors_Subjected_to_Monotonic_and_Cyclic_Loading.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
