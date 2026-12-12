@@ -11447,5 +11447,3821 @@ if (typeof originalBank !== "undefined" && originalBank.length === 13241) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3768",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3768,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "瓷磚圓弧角材選型與查驗",
+    "question": "Schlüter 英版 4.21：一側既有面層不拆，另一側重貼磁磚。若只選兩個鋁圓弧型材之一，何者對應這個界面？",
+    "options": [
+      "兩款均限定雙新貼",
+      "兩款均不接既有面",
+      "DILEX-AHK 雙新貼",
+      "DILEX-AHKA"
+    ],
+    "answer": 3,
+    "solution": "原廠依兩側面層的施工條件分流。當既有面要保留時，應核對用以銜接既有面層的剖面，而非沿用兩側新鋪的型號。選型重點是銜接方式及後側界面，不只是兩件外部都呈圓弧。",
+    "explanation": "原廠依兩側面層的施工條件分流。當既有面要保留時，應核對用以銜接既有面層的剖面，而非沿用兩側新鋪的型號。選型重點是銜接方式及後側界面，不只是兩件外部都呈圓弧。",
+    "optionExplanations": [
+      "忽略改裝型",
+      "原廠明列可接既有面",
+      "主要面向兩側新貼",
+      "正確：符合既有面銜接用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter｜DILEX-AHK／AHKA 英版技術單 4.21",
+        "url": "https://assets.schluter.com/asset/570120892212/document_kmuq97lrbh6o7f1r1540200p2h/schlueter_db_4_21_dilex_ahk_uk?content-disposition=inline#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3769",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3769,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "瓷磚圓弧角材選型與查驗",
+    "question": "AHK 暗藏的一體間隔突緣在剖面上被畫成「裝好後切除」。依英版原廠資料，哪一用途必須保留？",
+    "options": [
+      "把型材提升成地板支架",
+      "建立型材與磁磚的縫腔",
+      "刪除所有磁磚接合縫",
+      "代替整片牆板作背襯"
+    ],
+    "answer": 1,
+    "solution": "資料把型材一體間隔件的作用寫成在磁磚相接位置形成既定的縫腔。它不是拆包定位片，也不代替牆面或地面構造。檢查時應看一體間隔和面磚之間的實際關係，保留原廠剖面指定的間距功能。",
+    "explanation": "資料把型材一體間隔件的作用寫成在磁磚相接位置形成既定的縫腔。它不是拆包定位片，也不代替牆面或地面構造。檢查時應看一體間隔和面磚之間的實際關係，保留原廠剖面指定的間距功能。",
+    "optionExplanations": [
+      "不負地坪支架功能",
+      "正確：對應一體間隔件",
+      "作用恰為形成縫腔",
+      "不是牆板背襯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter｜DILEX-AHK／AHKA 英版技術單 4.21",
+        "url": "https://assets.schluter.com/asset/570120892212/document_kmuq97lrbh6o7f1r1540200p2h/schlueter_db_4_21_dilex_ahk_uk?content-disposition=inline#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3770",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3770,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "瓷磚圓弧角材選型與查驗",
+    "question": "AHK 剖面樣板的穿孔錨腳壓入了磁磚黏著層，但錨腳上方整面裸露，未準備承接相鄰面磚。應補查何項？",
+    "options": [
+      "只讓所有穿孔保持空著",
+      "全線以裸鋁隔開磁磚背",
+      "錨腳上方也要覆足黏著料",
+      "僅在型材表面擦掉灰塵"
+    ],
+    "answer": 2,
+    "solution": "英版工序除了使穿孔錨腳進入下方黏著層，還要求在錨腳上方再覆黏著料，以確保覆蓋並承接面磚。從一側已黏住不能推論錨腳上方已處理。應在放置面磚以前把兩個施作界面分開查驗。",
+    "explanation": "英版工序除了使穿孔錨腳進入下方黏著層，還要求在錨腳上方再覆黏著料，以確保覆蓋並承接面磚。從一側已黏住不能推論錨腳上方已處理。應在放置面磚以前把兩個施作界面分開查驗。",
+    "optionExplanations": [
+      "與填實覆蓋的目的相反",
+      "會漏掉錨腳上方黏著層",
+      "正確：符合上覆料的原廠步驟",
+      "不是錨腳接合檢查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter｜DILEX-AHK／AHKA 英版技術單 4.21",
+        "url": "https://assets.schluter.com/asset/570120892212/document_kmuq97lrbh6o7f1r1540200p2h/schlueter_db_4_21_dilex_ahk_uk?content-disposition=inline#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3771",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3771,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "瓷磚圓弧角材選型與查驗",
+    "question": "選定 AHK 圓弧與面磚相接，裝妥時面磚角落一小段沒有背托，工班稱表面高度已齊平。就英版手冊，應如何判？",
+    "options": [
+      "靠局部塗色恢復承托條件",
+      "齊平及面磚實填承托都要查",
+      "高度齊平便免查背托",
+      "只要下方留空以利清理"
+    ],
+    "answer": 1,
+    "solution": "原廠同時要求面磚和型材上緣齊平，並要求此區瓷磚確實坐實於黏著層。外觀標高和板後實填是不同項目，不能以一項合格取代另一項。施工樣板可預先確認兩種條件，以免只驗可見線形。",
+    "explanation": "原廠同時要求面磚和型材上緣齊平，並要求此區瓷磚確實坐實於黏著層。外觀標高和板後實填是不同項目，不能以一項合格取代另一項。施工樣板可預先確認兩種條件，以免只驗可見線形。",
+    "optionExplanations": [
+      "塗色沒有背托作用",
+      "正確：區分兩個原廠查驗條件",
+      "忽略界面空隙",
+      "不是產品要求的空區"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter｜DILEX-AHK／AHKA 英版技術單 4.21",
+        "url": "https://assets.schluter.com/asset/570120892212/document_kmuq97lrbh6o7f1r1540200p2h/schlueter_db_4_21_dilex_ahk_uk?content-disposition=inline#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3772",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3772,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "瓷磚圓弧角材選型與查驗",
+    "question": "AHK 已完工，鋁外露面留有水泥系填縫料。班組提議連殘料一起覆膠膜留到隔週。依英版技術單，怎麼處理？",
+    "options": [
+      "立即清掉殘料，勿覆新作膜",
+      "保留濕料並加貼密封膜",
+      "用研磨片把整面重新打亮",
+      "先蓋膜等凝固再查殘料"
+    ],
+    "answer": 0,
+    "solution": "原廠提醒潮濕水泥材料會呈鹼性，可能不利鋁面，故要求即時移除可見處的黏著料或接縫料，不要把新做的部位覆以保護薄膜。這不是取消後續必要保護，而是避免用封住濕殘料的形式代替清理。",
+    "explanation": "原廠提醒潮濕水泥材料會呈鹼性，可能不利鋁面，故要求即時移除可見處的黏著料或接縫料，不要把新做的部位覆以保護薄膜。這不是取消後續必要保護，而是避免用封住濕殘料的形式代替清理。",
+    "optionExplanations": [
+      "正確：符合原廠即時處置",
+      "未排除濕料及不當覆膜",
+      "可能傷害鋁飾面",
+      "延後清除不合指引"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter｜DILEX-AHK／AHKA 英版技術單 4.21",
+        "url": "https://assets.schluter.com/asset/570120892212/document_kmuq97lrbh6o7f1r1540200p2h/schlueter_db_4_21_dilex_ahk_uk?content-disposition=inline#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3773",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3773,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "瓷磚圓弧角材選型與查驗",
+    "question": "AHKA 兩段長料色號相同，原廠轉角配件略有色差，沒有另約零差值。依技術單如何審查？",
+    "options": [
+      "不看核定樣無條件接受",
+      "先對照樣板及製程差異",
+      "同色碼必須逐件毫無色差",
+      "有色差即換成不配套直料"
+    ],
+    "answer": 1,
+    "solution": "原廠說明型材和預製角件因製作方法不同，可能有輕微色差。這不是自動放行任何差別，也不是要求所有部件由同一製造工序做成。應對照核定樣品和程度，再判斷是正常差異或實際供應錯誤。",
+    "explanation": "原廠說明型材和預製角件因製作方法不同，可能有輕微色差。這不是自動放行任何差別，也不是要求所有部件由同一製造工序做成。應對照核定樣品和程度，再判斷是正常差異或實際供應錯誤。",
+    "optionExplanations": [
+      "原廠提示不是無條件豁免",
+      "正確：依指定樣本及產品限制",
+      "忽略製程有微差的說明",
+      "直料不等於轉角件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter｜DILEX-AHK／AHKA 英版技術單 4.21",
+        "url": "https://assets.schluter.com/asset/570120892212/document_kmuq97lrbh6o7f1r1540200p2h/schlueter_db_4_21_dilex_ahk_uk?content-disposition=inline#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3774",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3774,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "瓷磚圓弧角材選型與查驗",
+    "question": "英版 AHK 詳圖的圓弧名義半徑 10 mm。監工誤將直徑 18 mm 當成半徑量測；若此數確為同一圓的直徑且不計量測誤差，換算半徑與名義相差多少？",
+    "options": [
+      "半徑 9 mm，多 1 mm",
+      "半徑 9 mm，少 1 mm",
+      "半徑 18 mm，多 8 mm",
+      "半徑 10 mm，差值為零"
+    ],
+    "answer": 1,
+    "solution": "原廠截面圖標的是半徑，不可直接把量到的直徑拿來比較。十八毫米除二是九毫米，比標稱十毫米少一毫米。這只是換算及名義差值，圖示若未列驗收公差，不能由此直接斷定是否可接受。",
+    "explanation": "原廠截面圖標的是半徑，不可直接把量到的直徑拿來比較。十八毫米除二是九毫米，比標稱十毫米少一毫米。這只是換算及名義差值，圖示若未列驗收公差，不能由此直接斷定是否可接受。",
+    "optionExplanations": [
+      "差值方向相反",
+      "正確：半徑及差量均正確",
+      "把直徑直接當半徑",
+      "以名義值替代實測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter｜DILEX-AHK／AHKA 英版技術單 4.21",
+        "url": "https://assets.schluter.com/asset/570120892212/document_kmuq97lrbh6o7f1r1540200p2h/schlueter_db_4_21_dilex_ahk_uk?content-disposition=inline#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3775",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3775,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "瓷磚圓弧角材選型與查驗",
+    "question": "EMAC Novoescocia 4 Aluminum 之兩面瓷磚皆已完成，現場擬補做牆地圓弧轉角，同時保留原磁磚。在產品適用性上怎麼判？",
+    "options": [
+      "適用於既成瓷磚面的圓弧增設",
+      "完工後只能改用直角門框",
+      "此型只能成為磁磚下預埋腿",
+      "必須先拆兩側瓷磚才能裝"
+    ],
+    "answer": 0,
+    "solution": "原廠把這款鋁圓弧列為用在已完貼面之後的接角處置，這和必須同步埋入新貼磚之下的型材不同。若兩側面層狀況適當，可依相應的搭接和接著採用，不宜只因屬圓弧件便要求兩側全面拆除。",
+    "explanation": "原廠把這款鋁圓弧列為用在已完貼面之後的接角處置，這和必須同步埋入新貼磚之下的型材不同。若兩側面層狀況適當，可依相應的搭接和接著採用，不宜只因屬圓弧件便要求兩側全面拆除。",
+    "optionExplanations": [
+      "正確：直接符合已完成貼面用途",
+      "與此產品幾何和功能不符",
+      "把後裝型當預埋型",
+      "原廠不以雙側拆除為必要"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EMAC｜Novoescocia 4 Aluminum 技術單",
+        "url": "https://emac.es/public/Attachment/2021/3/1617201932archivo10125.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3776",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3776,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後加式圓弧角材的接著與收尾",
+    "question": "Novoescocia 4 圓弧鋁條本體及轉角件一起送樣，料表把轉角配件也寫成擠型鋁。原廠資料如何核對？",
+    "options": [
+      "本體為鋼，配件為鋁",
+      "本體與配件皆為同種擠型鋁",
+      "本體與配件皆為原木",
+      "鋁本體、鋅基合金配件"
+    ],
+    "answer": 3,
+    "solution": "原廠把鋁擠型本體與另外成形的配件分開列出，角件屬鋅基合金。即使外觀為相近的銀色，仍不能把兩件寫成相同材料或製程。驗收應確認實物的品項、配套及表面處理，而非僅依顏色判讀。",
+    "explanation": "原廠把鋁擠型本體與另外成形的配件分開列出，角件屬鋅基合金。即使外觀為相近的銀色，仍不能把兩件寫成相同材料或製程。驗收應確認實物的品項、配套及表面處理，而非僅依顏色判讀。",
+    "optionExplanations": [
+      "兩材均不符資料",
+      "配件材料並非擠型鋁",
+      "兩件並非木製",
+      "正確：正確區分組合材"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EMAC｜Novoescocia 4 Aluminum 技術單",
+        "url": "https://emac.es/public/Attachment/2021/3/1617201932archivo10125.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3777",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3777,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後加式圓弧角材的接著與收尾",
+    "question": "Novoescocia 4 原廠一箱 30 支，每支 2.5 m。採完整兩箱，扣除已核定總安裝量 119 m，忽略裁耗還剩多少？",
+    "options": [
+      "150 m",
+      "29 m",
+      "60 m",
+      "31 m"
+    ],
+    "answer": 3,
+    "solution": "兩箱各三十支，合計六十支，乘單支二點五公尺得到一百五十公尺供料。扣掉核定的一百一十九公尺，名義剩三十一公尺。這是材料數量計算，不包含斜切、接頭或個別長段餘料不能使用的狀況。",
+    "explanation": "兩箱各三十支，合計六十支，乘單支二點五公尺得到一百五十公尺供料。扣掉核定的一百一十九公尺，名義剩三十一公尺。這是材料數量計算，不包含斜切、接頭或個別長段餘料不能使用的狀況。",
+    "optionExplanations": [
+      "只計總供料未扣用量",
+      "與減法結果不同",
+      "把支數當長度",
+      "正確：供料總長減已知用量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EMAC｜Novoescocia 4 Aluminum 技術單",
+        "url": "https://emac.es/public/Attachment/2021/3/1617201932archivo10125.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3778",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3778,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後加式圓弧角材的接著與收尾",
+    "question": "Novoescocia 4 樣板背面已上指定黏著材，但後方凹腔整條留空。按原廠後裝圖，還應查什麼？",
+    "options": [
+      "只要正面無溢膠即可",
+      "補驗背凹腔的黏著材",
+      "只查兩端的封口角件",
+      "凹腔應保留作通風孔"
+    ],
+    "answer": 1,
+    "solution": "原廠把背面施作和後方空腔的填充一併列在安裝程序，以對應與既成面層的接合。只看到背緣部分已有材料，不能推定凹腔也準備妥當。可在整條壓合以前查核覆蓋範圍，而非完工後由正面猜測。",
+    "explanation": "原廠把背面施作和後方空腔的填充一併列在安裝程序，以對應與既成面層的接合。只看到背緣部分已有材料，不能推定凹腔也準備妥當。可在整條壓合以前查核覆蓋範圍，而非完工後由正面猜測。",
+    "optionExplanations": [
+      "表面乾淨不算覆蓋證據",
+      "正確：原廠另列填充背腔",
+      "角件與背腔接合不同",
+      "不是所列通風構造"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EMAC｜Novoescocia 4 Aluminum 技術單",
+        "url": "https://emac.es/public/Attachment/2021/3/1617201932archivo10125.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3779",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3779,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後加式圓弧角材的接著與收尾",
+    "question": "Novoescocia 4 裝在潮濕使用區，接頭已靠緊但沒有相互封接；按原廠推薦，交接查驗補什麼？",
+    "options": [
+      "以接頭可見顏色判定",
+      "只確認兩片背面黏著",
+      "另驗接頭矽膠",
+      "讓接頭一律從上方開放"
+    ],
+    "answer": 2,
+    "solution": "原廠在潮濕或直接接觸水的環境另外提醒段與段的接縫作矽膠密封。單片貼得牢並不表示相鄰交接線已封妥，兩項須分開查驗。這只在維護角材裝修界面，不代表能代替其後整套牆地防水。",
+    "explanation": "原廠在潮濕或直接接觸水的環境另外提醒段與段的接縫作矽膠密封。單片貼得牢並不表示相鄰交接線已封妥，兩項須分開查驗。這只在維護角材裝修界面，不代表能代替其後整套牆地防水。",
+    "optionExplanations": [
+      "顏色無法說明接頭是否連續",
+      "背面黏著不等於段間封縫",
+      "正確：對應潮濕條件的加查",
+      "與原廠濕區建議相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EMAC｜Novoescocia 4 Aluminum 技術單",
+        "url": "https://emac.es/public/Attachment/2021/3/1617201932archivo10125.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3780",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3780,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後加式圓弧角材的接著與收尾",
+    "question": "按 Novoescocia 4 技術單，想對仍有持續髒污的塗裝面按原廠所述進一步清潔，實測表面溫度 23°C。單就溫度欄判定？",
+    "options": [
+      "冷卻至不高於 20°C",
+      "任一溫度都可照表進行",
+      "須先升到 30°C 才能清潔",
+      "23°C 已低於原廠門檻"
+    ],
+    "answer": 0,
+    "solution": "這份技術單對所述塗裝面清潔方式列出表面須冷卻、最高二十度的前提。測到二十三度尚比門檻高三度，不應視作已具備。這個比較僅針對指定表面和清潔方式，不是對所有鋁材的通則。",
+    "explanation": "這份技術單對所述塗裝面清潔方式列出表面須冷卻、最高二十度的前提。測到二十三度尚比門檻高三度，不應視作已具備。這個比較僅針對指定表面和清潔方式，不是對所有鋁材的通則。",
+    "optionExplanations": [
+      "正確：符合最高值及等號",
+      "略去明載前提",
+      "加熱反而超出門檻",
+      "二十三高於二十"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EMAC｜Novoescocia 4 Aluminum 技術單",
+        "url": "https://emac.es/public/Attachment/2021/3/1617201932archivo10125.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3781",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3781,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "柔性弧面型材的組成與配置",
+    "question": "Schlüter DILEX-HK 列起來是剛性 PVC 錨腳和軟性 CPE 區，承包商將技術表寫成同種剛性塑料。如何更正？",
+    "options": [
+      "CPE 錨腳、PVC 可動弧面",
+      "兩個部位都寫剛性 PVC",
+      "PVC 錨腳、CPE 可動弧面",
+      "兩個部位都寫軟性 CPE"
+    ],
+    "answer": 2,
+    "solution": "原廠在同一剖面中以剛性材料供錨腳固定，以軟性材料形成可見圓弧及可動區，兩種材料服務的角色不同。審查時應各自記錄並確認審查樣品呈現這個構造，不能以看起來都像塑料便混寫。",
+    "explanation": "原廠在同一剖面中以剛性材料供錨腳固定，以軟性材料形成可見圓弧及可動區，兩種材料服務的角色不同。審查時應各自記錄並確認審查樣品呈現這個構造，不能以看起來都像塑料便混寫。",
+    "optionExplanations": [
+      "兩個部位角色對調",
+      "忽略軟性活動區",
+      "正確：材質與用途各相符",
+      "錨腳並非軟 CPE"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DILEX-HK 美版安裝及構造資料",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/Cove-shaped-Profiles/Schluter-DILEX-HK/p/DILEX_HK?facets=false"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3782",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3782,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "柔性弧面型材的組成與配置",
+    "question": "DILEX-HK 試裝把地磚現切邊全部露在外面，型材的收納口卻空著。依原廠剖面應查什麼？",
+    "options": [
+      "收納口應成外露滴水槽",
+      "收納口只能容納牆磚",
+      "地磚邊應進入收納口",
+      "直接封住收納口再靠磚"
+    ],
+    "answer": 2,
+    "solution": "原廠這款在側部設有收納地磚切邊的槽口，安裝手冊指明把地磚插入。若槽口空著而切邊露在外，可能是片材厚度或方向沒有對準。應對照產品圖和已核可地磚再查，不可把槽口當成另設排水口。",
+    "explanation": "原廠這款在側部設有收納地磚切邊的槽口，安裝手冊指明把地磚插入。若槽口空著而切邊露在外，可能是片材厚度或方向沒有對準。應對照產品圖和已核可地磚再查，不可把槽口當成另設排水口。",
+    "optionExplanations": [
+      "不是外露排水槽",
+      "手冊指定地磚",
+      "正確：對應收納切邊功能",
+      "封槽會取消原廠作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DILEX-HK 美版安裝及構造資料",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/Cove-shaped-Profiles/Schluter-DILEX-HK/p/DILEX_HK?facets=false"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3783",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3783,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "柔性弧面型材的組成與配置",
+    "question": "原廠 DILEX-HK 選型例中，地磚實厚 10.5 mm。一套標 U 12，另一套只有不明槽深的樣品。依原廠選例，何者能先作核對依據？",
+    "options": [
+      "把 10.5 當外觀圓弧半徑",
+      "以 U 12 試配",
+      "以護角件數量代替槽口尺寸",
+      "只看兩套可見圓弧顏色"
+    ],
+    "answer": 1,
+    "solution": "原廠以約十至十一毫米厚的磚對應 U 12 作示例，重點是成品磚能插入型材的收納口。十點五毫米落在示例範圍，可先用這個型號並做實物試配，不能只按圓弧顏色或角件數量便判斷相容。",
+    "explanation": "原廠以約十至十一毫米厚的磚對應 U 12 作示例，重點是成品磚能插入型材的收納口。十點五毫米落在示例範圍，可先用這個型號並做實物試配，不能只按圓弧顏色或角件數量便判斷相容。",
+    "optionExplanations": [
+      "厚度與圓弧半徑不同",
+      "正確：有文件依據且保留試配",
+      "件數不能反映容納尺度",
+      "顏色不證明能插入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DILEX-HK 美版安裝及構造資料",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/Cove-shaped-Profiles/Schluter-DILEX-HK/p/DILEX_HK?facets=false"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3784",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3784,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "柔性弧面型材的組成與配置",
+    "question": "DILEX-HK 訂料表指定牆磚厚度和地磚厚度同值，原因是此型絕不容許兩邊面磚異厚。依美版原廠應如何回覆？",
+    "options": [
+      "兩邊必須各用完全同厚磚",
+      "可異厚，仍須選型",
+      "只要足夠厚就一律相容",
+      "全部只依顏色決定配用型號"
+    ],
+    "answer": 1,
+    "solution": "原廠將可容納地面與牆面使用不同厚度的磚列為特徵，但仍要求依瓷磚厚度與形式選正確剖面。工程不能把可容異厚誤寫為無條件適用所有厚度，應用實際面磚厚度和收納界面試樣核對。",
+    "explanation": "原廠將可容納地面與牆面使用不同厚度的磚列為特徵，但仍要求依瓷磚厚度與形式選正確剖面。工程不能把可容異厚誤寫為無條件適用所有厚度，應用實際面磚厚度和收納界面試樣核對。",
+    "optionExplanations": [
+      "與原廠明載可異厚相反",
+      "正確：把異厚特徵與選型分清",
+      "略去實際可配範圍",
+      "顏色不能決定接口厚度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DILEX-HK 美版安裝及構造資料",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/Cove-shaped-Profiles/Schluter-DILEX-HK/p/DILEX_HK?facets=false"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3785",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3785,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "柔性弧面型材的組成與配置",
+    "question": "貼磚後發現 DILEX-HK 原設計外角和端帽仍在倉庫。原廠對附件安裝時機怎麼寫？",
+    "options": [
+      "貼磚後統一增設即可",
+      "等接縫完成才裝端帽",
+      "讓完工縫料代替原配件",
+      "附件在貼磚前裝"
+    ],
+    "answer": 3,
+    "solution": "美版資料要求預製內外角、連接件及端帽在鋪貼磁磚以前先裝妥，以便先確立轉角和端點的配合。若磁磚已全部固定，不能假定不破壞原細部便可補件。送審或樣板應把附件納入貼磚前的停檢。",
+    "explanation": "美版資料要求預製內外角、連接件及端帽在鋪貼磁磚以前先裝妥，以便先確立轉角和端點的配合。若磁磚已全部固定，不能假定不破壞原細部便可補件。送審或樣板應把附件納入貼磚前的停檢。",
+    "optionExplanations": [
+      "工序被推到太晚",
+      "同樣漏掉前置時機",
+      "填縫不是角件或端帽",
+      "正確：符合原廠先後要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DILEX-HK 美版安裝及構造資料",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/Cove-shaped-Profiles/Schluter-DILEX-HK/p/DILEX_HK?facets=false"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3786",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3786,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "柔性弧面型材的組成與配置",
+    "question": "同一房間用 DILEX-HK 做牆地接線，牆的兩面垂直交角也要求配套的弧形線。按原廠，優先查哪一搭配？",
+    "options": [
+      "將 HK 地磚袋斜置朝天",
+      "DILEX-HK 任一端帽拉長",
+      "採另一廠任意直角條",
+      "DILEX-HKW 垂直內角型"
+    ],
+    "answer": 3,
+    "solution": "原廠明寫 HK 可和 HKW 搭配，讓牆地連續接線和牆牆內角可使用對應弧構。垂直內角另有型材，不宜把地磚收納槽整段當成相同方位的構件。施工圖須把交角和與地線相接的部位區分。",
+    "explanation": "原廠明寫 HK 可和 HKW 搭配，讓牆地連續接線和牆牆內角可使用對應弧構。垂直內角另有型材，不宜把地磚收納槽整段當成相同方位的構件。施工圖須把交角和與地線相接的部位區分。",
+    "optionExplanations": [
+      "翻轉不代表另一型相容",
+      "端帽不形成整段牆角",
+      "沒有介面配合證據",
+      "正確：符合已明列系統搭配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DILEX-HK 美版安裝及構造資料",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/Cove-shaped-Profiles/Schluter-DILEX-HK/p/DILEX_HK?facets=false"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3787",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3787,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "柔性弧面型材的組成與配置",
+    "question": "DILEX-HK 外露軟帶在手冊同時以英吋及毫米列示。現場要量一條軟帶的可見寬，圖面卻拿地磚 U 尺寸作量測基準。應採什麼資料？",
+    "options": [
+      "查單道可見軟區標稱 18 mm",
+      "量該處磁磚的外邊距",
+      "以雙邊錨腳總寬代替",
+      "用地磚口標示 U 12 代替"
+    ],
+    "answer": 0,
+    "solution": "美版產品頁把可見軟性弧面列為十八毫米寬，而地磚收納口的選型另用字母尺寸表示。查整段可視線條要使用實際要量的那一項，不能把收納口或錨腳隱蔽尺度當作可見區寬。",
+    "explanation": "美版產品頁把可見軟性弧面列為十八毫米寬，而地磚收納口的選型另用字母尺寸表示。查整段可視線條要使用實際要量的那一項，不能把收納口或錨腳隱蔽尺度當作可見區寬。",
+    "optionExplanations": [
+      "正確：量測項與產品欄位一致",
+      "磁磚相隔不等於原廠軟區寬",
+      "隱蔽錨腳不是可見軟帶",
+      "用另一個選件尺寸替代"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DILEX-HK 美版安裝及構造資料",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/Cove-shaped-Profiles/Schluter-DILEX-HK/p/DILEX_HK?facets=false"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3788",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3788,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "柔性弧面型材的組成與配置",
+    "question": "DILEX-HK 的普通貼磚縫已填妥，班組另擬用硬砂漿覆蓋外露的 CPE 弧面。按原廠功能，何者合適？",
+    "options": [
+      "保持軟區外露",
+      "軟區也填硬料才算完成",
+      "切開軟區再用水泥補平",
+      "以結構膠固定兩側可動面"
+    ],
+    "answer": 0,
+    "solution": "型材中軟性弧面本身是露出的可動區，原廠所說填妥相鄰磁磚接縫不等於把它覆上硬料。兩者在剖面上的位置與功能不一樣。若用剛料將軟區封住，便不能依圖維持原本的可動表面。",
+    "explanation": "型材中軟性弧面本身是露出的可動區，原廠所說填妥相鄰磁磚接縫不等於把它覆上硬料。兩者在剖面上的位置與功能不一樣。若用剛料將軟區封住，便不能依圖維持原本的可動表面。",
+    "optionExplanations": [
+      "正確：辨識應保留的可視軟區",
+      "把應保留區誤作待填縫",
+      "破壞原設計的弧形介面",
+      "會把可動功能鎖住"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DILEX-HK 美版安裝及構造資料",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/Cove-shaped-Profiles/Schluter-DILEX-HK/p/DILEX_HK?facets=false"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3789",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3789,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圓弧接角件與過渡界面",
+    "question": "AHK 美版外角一處須與既有 RONDEC 的圓邊相接，另一處與 QUADEC 的方邊相配。點料如何分？",
+    "options": [
+      "RONDEC 配圓；QUADEC 配方",
+      "兩處均核對方外角",
+      "方外角接 RONDEC、圓外角接 QUADEC",
+      "兩處均核對圓外角"
+    ],
+    "answer": 0,
+    "solution": "美版原廠對九十度外角列圓形與方形兩種件，並說明各自搭配的其他型材。點料要按每個轉角的實物剖面安排，不宜因兩處都是外角便只訂一種。設計相接的是圓邊或方邊，應在細部上分清楚。",
+    "explanation": "美版原廠對九十度外角列圓形與方形兩種件，並說明各自搭配的其他型材。點料要按每個轉角的實物剖面安排，不宜因兩處都是外角便只訂一種。設計相接的是圓邊或方邊，應在細部上分清楚。",
+    "optionExplanations": [
+      "正確：按原廠兩項對應關係",
+      "少了圓邊配套",
+      "剛好把配套互換",
+      "少了方邊配套"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DILEX-AHK 美版安裝資料",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/Cove-shaped-Profiles/Schluter-DILEX-AHK/p/AHK1S125AT"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3790",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3790,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圓弧接角件與過渡界面",
+    "question": "美版 AHK 將相鄰磚縫列 1.5–3 mm。兩處量到 1.2 和 2.2 mm，只按指定範圍評估。哪項成立？",
+    "options": [
+      "兩處皆符合所列範圍",
+      "兩處都比下限少 0.3",
+      "1.2 低 0.3；2.2 合",
+      "2.2 超過上限 0.7"
+    ],
+    "answer": 2,
+    "solution": "題設兩個值屬同一個相鄰接縫的驗收項，原廠列下限一點五及上限三毫米。一點二比下限不足零點三，二點二則仍在兩條件之間。應逐處標註，不用二處平均抵銷局部不足。",
+    "explanation": "題設兩個值屬同一個相鄰接縫的驗收項，原廠列下限一點五及上限三毫米。一點二比下限不足零點三，二點二則仍在兩條件之間。應逐處標註，不用二處平均抵銷局部不足。",
+    "optionExplanations": [
+      "一點二低於下限",
+      "二點二沒有不足",
+      "正確：兩個值分開判定正確",
+      "二點二未超過三"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DILEX-AHK 美版安裝資料",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/Cove-shaped-Profiles/Schluter-DILEX-AHK/p/AHK1S125AT"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3791",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3791,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圓弧接角件與過渡界面",
+    "question": "AHKA 美版圖面與保留地板的連接標有燕尾槽，工班想把它用成藏面磚切邊的袋口。原廠此構件實際用途？",
+    "options": [
+      "接合既有地面",
+      "供整條弧面架高離地",
+      "供角件作機械隱扣",
+      "供地磚自由滑入櫃下"
+    ],
+    "answer": 0,
+    "solution": "原廠把 AHKA 的燕尾槽列在面向既有地板的界面，可按需要用批准方式黏接。而供新鋪界面的穿孔錨腳則是另一位置。不能由剖面裡同樣有凹形槽就當成收納切邊，或作不同系統的機械零件。",
+    "explanation": "原廠把 AHKA 的燕尾槽列在面向既有地板的界面，可按需要用批准方式黏接。而供新鋪界面的穿孔錨腳則是另一位置。不能由剖面裡同樣有凹形槽就當成收納切邊，或作不同系統的機械零件。",
+    "optionExplanations": [
+      "正確：對應保留地面的界面",
+      "不以墊高為用途",
+      "沒有此類隱扣功能",
+      "不是該角材的活動袋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DILEX-AHKA 美版安裝資料",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/Cove-shaped-Profiles/Schluter-DILEX-AHKA/p/AHKA125TSOB"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3792",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3792,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圓弧接角件與過渡界面",
+    "question": "AHKA 選料單把 135° 內角只列成 90° 外角，未改現場轉折幾何。按美版供料表何者應優先核對？",
+    "options": [
+      "只比兩件的鋁色一致",
+      "改成 90° 外角硬拼",
+      "直料端帽可不分方向",
+      "選 135° 內角相應件"
+    ],
+    "answer": 3,
+    "solution": "美版資料列有九十度及一百三十五度的內外角配件，也有端帽。角度及凹凸朝向是兩項不同的選型資料，不能僅因同系列便用反向角件或末端件替代。應按照正式角度、內外位置與實樣核對。",
+    "explanation": "美版資料列有九十度及一百三十五度的內外角配件，也有端帽。角度及凹凸朝向是兩項不同的選型資料，不能僅因同系列便用反向角件或末端件替代。應按照正式角度、內外位置與實樣核對。",
+    "optionExplanations": [
+      "顏色不代表接合幾何",
+      "兩條件均錯",
+      "端帽不是角件",
+      "正確：角度與朝向都對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DILEX-AHKA 美版安裝資料",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/Cove-shaped-Profiles/Schluter-DILEX-AHKA/p/AHKA125TSOB"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3793",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3793,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圓弧接角件與過渡界面",
+    "question": "依 Schlüter 技術頁，外露弧面有剛性鋁 AHK，以及具柔性區的 HK。圖例要求明顯的活動界面但材料表指定兩者同種鋁件。怎麼審？",
+    "options": [
+      "兩款可完全視作同種鋁",
+      "只按弧面外觀選任何一款",
+      "回查 HK 軟區與實際需求",
+      "用較亮表面代替軟性區"
+    ],
+    "answer": 2,
+    "solution": "兩種型材外觀可同為圓弧，但 AHK 原廠說明係針對預期移動有限處，而 HK 有專門的軟性區。審圖應把功能界面與外觀區分，依核定需要查接合做法，不能以只看圓弧相似或鋁色一致代替。",
+    "explanation": "兩種型材外觀可同為圓弧，但 AHK 原廠說明係針對預期移動有限處，而 HK 有專門的軟性區。審圖應把功能界面與外觀區分，依核定需要查接合做法，不能以只看圓弧相似或鋁色一致代替。",
+    "optionExplanations": [
+      "HK 原廠列 PVC 及 CPE",
+      "外觀相似不等於功能同種",
+      "正確：保留材料及功能差別",
+      "亮度不能提供活動作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter｜DILEX-AHK 美版安裝資料",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/Cove-shaped-Profiles/Schluter-DILEX-AHK/p/AHK1S125AT"
+      },
+      {
+        "title": "Schluter｜DILEX-HK 美版安裝及構造資料",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/Cove-shaped-Profiles/Schluter-DILEX-HK/p/DILEX_HK?facets=false"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3794",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3794,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圓弧接角件與過渡界面",
+    "question": "EMAC Novoescocia 4 補裝處是已完工磁磚牆面，圓弧同時和地面相接；試壓後一側可接觸、另一側懸空。何項驗收忠於原廠？",
+    "options": [
+      "只要任一側已貼牢就可",
+      "把單側懸空當附加排水口",
+      "核對兩面接觸",
+      "留給兩端飾帽調整中段"
+    ],
+    "answer": 2,
+    "solution": "原廠的後裝步驟要求使型材在轉角和兩個表面都有良好接觸。只查一側的黏接，不能證明另一側已依核定剖面就位；端帽則不同於整段的牆地界面。應記錄實際缺口位置與其是否能按核定調整。",
+    "explanation": "原廠的後裝步驟要求使型材在轉角和兩個表面都有良好接觸。只查一側的黏接，不能證明另一側已依核定剖面就位；端帽則不同於整段的牆地界面。應記錄實際缺口位置與其是否能按核定調整。",
+    "optionExplanations": [
+      "只驗一側不足",
+      "與雙面貼合目的相反",
+      "正確：核對原廠雙面接觸要求",
+      "端件不代替全段接合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EMAC｜Novoescocia 4 Aluminum 技術單",
+        "url": "https://emac.es/public/Attachment/2021/3/1617201932archivo10125.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-3795",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3795,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "圓弧接角件與過渡界面",
+    "question": "Schlüter 英版 4.21 計價表標明每線公尺型材，卻沒說內外角預製件是併價或另列。原廠投標範本提示最宜處理？",
+    "options": [
+      "端部只核量顏色不記項目",
+      "全部只按地坪面積計件",
+      "角件未註即一定免費",
+      "敘明角件併價或另計"
+    ],
+    "answer": 3,
+    "solution": "英版投標示例在型材線長之外，提示將預製角件列為併入單價或分別計價的選擇。前者和後者都需在招標資料中說明，不能由有線公尺數就猜測角件必定已含。這讓接角料量以及驗收對應都有明確依據。",
+    "explanation": "英版投標示例在型材線長之外，提示將預製角件列為併入單價或分別計價的選擇。前者和後者都需在招標資料中說明，不能由有線公尺數就猜測角件必定已含。這讓接角料量以及驗收對應都有明確依據。",
+    "optionExplanations": [
+      "外觀紀錄不處理價款及件數",
+      "單位沒有依照該項投標指示",
+      "未註不能必然推定免費",
+      "正確：反映範本列的兩種價目安排"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter｜DILEX-AHK／AHKA 英版技術單 4.21",
+        "url": "https://assets.schluter.com/asset/570120892212/document_kmuq97lrbh6o7f1r1540200p2h/schlueter_db_4_21_dilex_ahk_uk?content-disposition=inline#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2936",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2936,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：設備角色",
+    "question": "一戶住家用地源熱泵調節室溫，另以除過熱器利用冷媒高溫段替生活熱水預熱。這個附屬換熱器的直接用途是？",
+    "options": [
+      "讓熱泵同時取代全部新風",
+      "把生活廢水送回飲用端",
+      "把熱水用後的排水升壓",
+      "回收部分冷媒熱量給水側"
+    ],
+    "answer": 3,
+    "solution": "除過熱器在這種系統中提供的是附加換熱，將運轉時的一部分冷媒熱量交給水側。它和引入室外新風、直接回用廢水與排水加壓都不同，也不表示可自行滿足全年熱水量。",
+    "explanation": "除過熱器在這種系統中提供的是附加換熱，將運轉時的一部分冷媒熱量交給水側。它和引入室外新風、直接回用廢水與排水加壓都不同，也不表示可自行滿足全年熱水量。",
+    "optionExplanations": [
+      "未提供外氣通風",
+      "是不同水系統的功能",
+      "沒有這項排水作用",
+      "正確：說明了兩側能量的流向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modera 等，住宅空調及生活熱水共用熱泵的現地量測（UC Davis WCEC）",
+        "url": "https://wcec.ucdavis.edu/wp-content/uploads/2014/11/Multi_Function_Heat_Pumps_ZNE_Homes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2937",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2937,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：能源邊界",
+    "question": "報表將除過熱器的水側交熱和獨立的廢水熱回收都列入熱水預熱。要分開計量，哪個判讀正確？",
+    "options": [
+      "任一值可代替兩者之和",
+      "前者用冷媒回收，後者取自排水",
+      "兩者都是浴室排水作熱源",
+      "兩者都必須使用同一個水側熱量表"
+    ],
+    "answer": 1,
+    "solution": "兩項措施把熱交給用水，但輸入的熱源和計量邊界不同。先分列熱泵附屬換熱及廢水換熱的熱量，再追查是否重複計量，可避免把同一建築的不同預熱機制視為一件設備。",
+    "explanation": "兩項措施把熱交給用水，但輸入的熱源和計量邊界不同。先分列熱泵附屬換熱及廢水換熱的熱量，再追查是否重複計量，可避免把同一建築的不同預熱機制視為一件設備。",
+    "optionExplanations": [
+      "無法從一項量測得知另一項數值",
+      "正確：分辨了兩項措施的熱源",
+      "除過熱器不以使用後排水為直接熱源",
+      "不同換熱邊界應分別建立讀值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America，GreenMax 住宅地源熱泵實測報告，熱水交熱與反向觀測",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/ground_sourcehp_greenmax.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2938",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2938,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：間歇運轉",
+    "question": "案例住家在不需供暖或冷房的一段時間中，壓縮機一直停機，但每天仍用熱水。該設備的除過熱回收有何限制？",
+    "options": [
+      "空間無負荷代表熱水也無需求",
+      "送回收段電流會因用水量而自行增加",
+      "熱水流一開始就有額定回收",
+      "停機期間不能指望它持續提供回收熱"
+    ],
+    "answer": 3,
+    "solution": "此案例的回收熱來自熱泵壓縮機運轉時的冷媒。若這段期間空調熱泵始終未運轉，又沒有以其他模式驅動壓縮機，不能把日常用水量直接換算成有保證的回收供給。",
+    "explanation": "此案例的回收熱來自熱泵壓縮機運轉時的冷媒。若這段期間空調熱泵始終未運轉，又沒有以其他模式驅動壓縮機，不能把日常用水量直接換算成有保證的回收供給。",
+    "optionExplanations": [
+      "兩項服務的使用時序不同",
+      "沒有題設依據",
+      "有水流不等於同時有冷媒熱源",
+      "正確：無壓縮機運轉就沒有此運轉回收來源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modera 等，住宅空調及生活熱水共用熱泵的現地量測（UC Davis WCEC）",
+        "url": "https://wcec.ucdavis.edu/wp-content/uploads/2014/11/Multi_Function_Heat_Pumps_ZNE_Homes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2939",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2939,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：分開備援",
+    "question": "預熱槽和主熱水器分開的案例，某日上午回收設備供熱不足。由設計假設，下列何者可用來補足這時段的熱水負荷？",
+    "options": [
+      "空調循環扇",
+      "多記錄兩次預熱槽溫度",
+      "加大同一熱量表量程",
+      "獨立主熱水器的加熱量"
+    ],
+    "answer": 3,
+    "solution": "生活熱水服務的需求不一定和空間空調運轉重合，預熱回收只抵銷一部分主加熱所需熱量。原系統如設獨立主熱水器，可由其依控制及容量承擔這時段未由預熱提供的熱。",
+    "explanation": "生活熱水服務的需求不一定和空間空調運轉重合，預熱回收只抵銷一部分主加熱所需熱量。原系統如設獨立主熱水器，可由其依控制及容量承擔這時段未由預熱提供的熱。",
+    "optionExplanations": [
+      "可輸送空氣但不代表向水交熱",
+      "只是增加觀測頻率",
+      "改儀器不能補上能量",
+      "正確：補足未由預熱供應的熱量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modera 等，住宅空調及生活熱水共用熱泵的現地量測（UC Davis WCEC）",
+        "url": "https://wcec.ucdavis.edu/wp-content/uploads/2014/11/Multi_Function_Heat_Pumps_ZNE_Homes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2940",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2940,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：瞬時回收熱率",
+    "question": "自編讀表例：回收水流量 0.20 kg/s，比熱 4.2 kJ/(kg·K)，回收器水側升溫 3 K。忽略管段蓄熱，水側正向回收熱率？",
+    "options": [
+      "0.84 kW",
+      "6.30 kW",
+      "2.52 kW",
+      "1.26 kW"
+    ],
+    "answer": 2,
+    "solution": "求水側熱率時，以單位時間的水質量乘比熱，再乘回收器兩端水溫之差。依題設運算為零點二乘四點二乘三，等於每秒二點五二千焦；這是水側熱率，並非耗電值。",
+    "explanation": "求水側熱率時，以單位時間的水質量乘比熱，再乘回收器兩端水溫之差。依題設運算為零點二乘四點二乘三，等於每秒二點五二千焦；這是水側熱率，並非耗電值。",
+    "optionExplanations": [
+      "只算一度的熱率換算",
+      "不是給定質流率的乘積",
+      "正確：三項量按題意相乘",
+      "把水側溫差或流量減半"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modera 等，住宅空調及生活熱水共用熱泵的現地量測（UC Davis WCEC）",
+        "url": "https://wcec.ucdavis.edu/wp-content/uploads/2014/11/Multi_Function_Heat_Pumps_ZNE_Homes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2941",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2941,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：有號讀值",
+    "question": "短時量測時水從 36°C 進回收段、從 34°C 離開；流量為正且讀數已確認。定義水獲熱為正，這段結果宜怎麼列帳？",
+    "options": [
+      "只要泵開著，仍應列作正回收",
+      "因水側有流量，無法定義正負",
+      "此時水側為負交熱，另說明運轉條件",
+      "溫度下降代表水獲熱"
+    ],
+    "answer": 2,
+    "solution": "按給定的水側邊界與流向，出口低於入口代表流體淨放出熱量，帳上符號應按出口減入口為負。不能以設備名為回收器就倒轉符號；案例報告也顯示特定時段可能反向。",
+    "explanation": "按給定的水側邊界與流向，出口低於入口代表流體淨放出熱量，帳上符號應按出口減入口為負。不能以設備名為回收器就倒轉符號；案例報告也顯示特定時段可能反向。",
+    "optionExplanations": [
+      "泵只是提供流動，不決定熱流向",
+      "此時有方向及兩個溫度，能判定符號",
+      "正確：符號與題設熱率定義一致",
+      "把溫度下降的含義寫反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America，GreenMax 住宅地源熱泵實測報告，熱水交熱與反向觀測",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/ground_sourcehp_greenmax.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2942",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2942,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：每期有號積分",
+    "question": "水側正向回收 1.8 kW 維持兩小時，另有 −0.6 kW 維持半小時，其他時段為零。依相同量測邊界，該日淨回收量為何？",
+    "options": [
+      "3.9 kWh",
+      "2.4 kWh",
+      "3.3 kWh",
+      "3.6 kWh"
+    ],
+    "answer": 2,
+    "solution": "先將各時段熱率乘以時長，得到正三點六及負零點三千瓦小時，再加總為三點三。計算時把反向流熱保留原符號，才與題設問的淨量一致；絕對值總和是另一種量。",
+    "explanation": "先將各時段熱率乘以時長，得到正三點六及負零點三千瓦小時，再加總為三點三。計算時把反向流熱保留原符號，才與題設問的淨量一致；絕對值總和是另一種量。",
+    "optionExplanations": [
+      "把第二段負量當成正量",
+      "沒有依各段實際時間積分",
+      "正確：兩段有號能量相加",
+      "漏計明示的反向時段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America，GreenMax 住宅地源熱泵實測報告，熱水交熱與反向觀測",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/ground_sourcehp_greenmax.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2943",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2943,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：槽與用水",
+    "question": "某報告在預熱槽供能端量到 6 kWh，住戶端卻不是每期都能用到同樣 6 kWh。哪項最直接說明兩數不宜視為同一指標？",
+    "options": [
+      "儲槽蓄熱與管線熱損可能介於兩測點間",
+      "熱泵必須在室外",
+      "電表小數位數不同",
+      "水龍頭不量外氣量"
+    ],
+    "answer": 0,
+    "solution": "預熱槽入口熱量與最終用水取熱的控制體不同。時段內熱量可能暫存於槽中，或經管線和槽體向周圍流失，也可能帶入上一時段蓄熱。應先界定測點和起訖狀態再對帳。",
+    "explanation": "預熱槽入口熱量與最終用水取熱的控制體不同。時段內熱量可能暫存於槽中，或經管線和槽體向周圍流失，也可能帶入上一時段蓄熱。應先界定測點和起訖狀態再對帳。",
+    "optionExplanations": [
+      "正確：說明了兩個邊界之間可能的差額",
+      "機組位置不是這個帳差的充分條件",
+      "顯示精度不是兩測點物理差異",
+      "此處不比較通風"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America，GreenMax 住宅地源熱泵實測報告，熱水交熱與反向觀測",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/ground_sourcehp_greenmax.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2944",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2944,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：多來源熱量",
+    "question": "同一期間，按熱水槽同一輸入邊界分量測得回收 9 kWh、主熱水器 21 kWh，且無其他輸入。回收占這兩項入槽熱量幾成？",
+    "options": [
+      "三成",
+      "九成",
+      "四成多",
+      "七成"
+    ],
+    "answer": 0,
+    "solution": "題目問兩種來源合計當中的比例，分母為九加二十一等於三十千瓦小時，分子是回收九，商為零點三。此比率描述入槽熱量分攤，並非全屋總電量的節省比例。",
+    "explanation": "題目問兩種來源合計當中的比例，分母為九加二十一等於三十千瓦小時，分子是回收九，商為零點三。此比率描述入槽熱量分攤，並非全屋總電量的節省比例。",
+    "optionExplanations": [
+      "正確：用總輸入做分母得到百分之三十",
+      "把九的數字直接誤當九成",
+      "常見錯法是單除以主熱水器熱量",
+      "是主熱水器在總輸入中的比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America，GreenMax 住宅地源熱泵實測報告，熱水交熱與反向觀測",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/ground_sourcehp_greenmax.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2945",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2945,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：電容量界線",
+    "question": "住戶說每日熱量表顯示回收熱 4 kWh，便斷定每日電費一定少付 4 kWh 用電的金額。此說法少了什麼？",
+    "options": [
+      "水量表精確到毫升的設定",
+      "回收器尺寸圖",
+      "原本加熱效率及輔助耗電資料",
+      "住戶端面板顏色"
+    ],
+    "answer": 2,
+    "solution": "熱量表計的是移入水側的熱能，不能普遍當成等量的用電節省。要比較節電，仍須核對原加熱設備每度電可供多少熱、回收模式是否增加泵耗及影響空調運轉，並使用可比工況。",
+    "explanation": "熱量表計的是移入水側的熱能，不能普遍當成等量的用電節省。要比較節電，仍須核對原加熱設備每度電可供多少熱、回收模式是否增加泵耗及影響空調運轉，並使用可比工況。",
+    "optionExplanations": [
+      "精確水量不會補上設備及耗電資訊",
+      "外觀尺寸不能換算電能差額",
+      "正確：兩類資料是從回收熱轉算淨電量的要件",
+      "沒有相關的物理訊息"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modera 等，住宅空調及生活熱水共用熱泵的現地量測（UC Davis WCEC）",
+        "url": "https://wcec.ucdavis.edu/wp-content/uploads/2014/11/Multi_Function_Heat_Pumps_ZNE_Homes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2946",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2946,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：替代電量試算",
+    "question": "假設一段時間的 6 kWh 回收熱完全替代原熱水器供熱，原機每用 1 kWh 電可供 3 kWh 熱；新增循環泵用 0.4 kWh，其他用電不變。淨省電？",
+    "options": [
+      "1.6 kWh",
+      "2.0 kWh",
+      "5.6 kWh",
+      "2.4 kWh"
+    ],
+    "answer": 0,
+    "solution": "原本要輸出六千瓦小時的熱，按題給效率需要二千瓦小時的電。回收替代這部分以後，還要扣除新增泵電零點四，淨省為一點六。本題已假定空間空調等其他用電沒有變化。",
+    "explanation": "原本要輸出六千瓦小時的熱，按題給效率需要二千瓦小時的電。回收替代這部分以後，還要扣除新增泵電零點四，淨省為一點六。本題已假定空間空調等其他用電沒有變化。",
+    "optionExplanations": [
+      "正確：減掉新增泵耗後的差值",
+      "只算替代值，沒有扣新泵耗",
+      "將回收熱量當成原來的用電",
+      "把新增電耗變成加分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modera 等，住宅空調及生活熱水共用熱泵的現地量測（UC Davis WCEC）",
+        "url": "https://wcec.ucdavis.edu/wp-content/uploads/2014/11/Multi_Function_Heat_Pumps_ZNE_Homes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2947",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2947,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：使用時段",
+    "question": "某公寓只以夏季一週丈量冷房同時的水側回收。想推估整年而不直接乘 52，最有用的補充是？",
+    "options": [
+      "統一把非冷房日改成夏季同量",
+      "不同季的熱泵運轉及生活熱水負荷對時資料",
+      "只取得另一棟的年總用水金額",
+      "同一週改用室內空氣濕度作權重"
+    ],
+    "answer": 1,
+    "solution": "回收量仰賴空間空調有運轉，也受水側是否能吸熱及熱水用量時序限制。逐季取得運轉與用水的共同時間分佈，較能看見非供暖非冷房時段和不同負荷，不能用夏季一週直推年度。",
+    "explanation": "回收量仰賴空間空調有運轉，也受水側是否能吸熱及熱水用量時序限制。逐季取得運轉與用水的共同時間分佈，較能看見非供暖非冷房時段和不同負荷，不能用夏季一週直推年度。",
+    "optionExplanations": [
+      "假定不同季相同就是題中不當外推",
+      "正確：保留兩項用途的季節差及重疊",
+      "缺少本案運轉和供熱的配對資料",
+      "單一濕度不足以還原開停和用水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modera 等，住宅空調及生活熱水共用熱泵的現地量測（UC Davis WCEC）",
+        "url": "https://wcec.ucdavis.edu/wp-content/uploads/2014/11/Multi_Function_Heat_Pumps_ZNE_Homes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2948",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2948,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：時序重疊",
+    "question": "簡化案例只在同一小時有空調且有用水需求時才算有效回收，不保留熱跨時。甲日兩者各運轉 4 小時，其中同時 1 小時；乙日各 3 小時且全重疊。哪天的有效時長較長？",
+    "options": [
+      "甲，為四小時",
+      "乙，為三小時",
+      "等長，都是三小時",
+      "甲，為三小時"
+    ],
+    "answer": 1,
+    "solution": "依題設把兩段時間取交集，不能用空調或用水任一單獨累計代替。甲的重疊為一小時，乙為三小時，故乙較長；實際設有蓄熱時需要另計儲槽移時效益。",
+    "explanation": "依題設把兩段時間取交集，不能用空調或用水任一單獨累計代替。甲的重疊為一小時，乙為三小時，故乙較長；實際設有蓄熱時需要另計儲槽移時效益。",
+    "optionExplanations": [
+      "四小時是單一用途而非交集",
+      "正確：三小時都同時滿足題設兩條件",
+      "兩者重疊量不同",
+      "甲的交集明示只有一小時"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modera 等，住宅空調及生活熱水共用熱泵的現地量測（UC Davis WCEC）",
+        "url": "https://wcec.ucdavis.edu/wp-content/uploads/2014/11/Multi_Function_Heat_Pumps_ZNE_Homes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2949",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2949,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：同時工況",
+    "question": "一個測點在兩種工況分別為：壓縮機在運轉，且預熱水可取得正溫差；壓縮機停機但泵水。記錄員只以泵水小時估全部回收。最合宜的改進？",
+    "options": [
+      "只比較季節字樣，不看水側",
+      "各期以流量與有號溫差的積分核算",
+      "將有水流就當成有等量放熱",
+      "日間所有泵開啟時段乘銘牌熱率"
+    ],
+    "answer": 1,
+    "solution": "泵水時數可描述循環狀態，並不能判定水獲得多少熱。記錄同一邊界的水流量和進出溫差，以及相同時間基準，再由熱率積分核算，才能把弱溫差或反向情況納入。",
+    "explanation": "泵水時數可描述循環狀態，並不能判定水獲得多少熱。記錄同一邊界的水流量和進出溫差，以及相同時間基準，再由熱率積分核算，才能把弱溫差或反向情況納入。",
+    "optionExplanations": [
+      "季節標籤不能反映實際功率",
+      "正確：需實際水側熱量，不只是開停",
+      "流量並非回收功率的充分條件",
+      "會把停機或低溫差當成額定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America，GreenMax 住宅地源熱泵實測報告，熱水交熱與反向觀測",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/ground_sourcehp_greenmax.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2950",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2950,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：溫差與用途",
+    "question": "兩段回收器水側試驗的流量和比熱相同。甲由 17 升到 21°C，乙由 30 升到 32°C。只比瞬時回收率，不比交付水溫，何者正確？",
+    "options": [
+      "乙的回收率較高，因出口更熱",
+      "兩者相同，因流量不變",
+      "甲的回收率為乙兩倍",
+      "乙的回收率為甲兩倍"
+    ],
+    "answer": 2,
+    "solution": "在比熱和質量流率相同時，熱率與出口減入口的溫差成正比。甲升四度而乙升兩度，故甲的熱率是乙的兩倍。這未表示甲的出水能滿足更高水溫用途，因其出口確實較低。",
+    "explanation": "在比熱和質量流率相同時，熱率與出口減入口的溫差成正比。甲升四度而乙升兩度，故甲的熱率是乙的兩倍。這未表示甲的出水能滿足更高水溫用途，因其出口確實較低。",
+    "optionExplanations": [
+      "出口高不能替代進出焓差",
+      "相同流量仍有不同溫差",
+      "正確：以四度比兩度得二倍",
+      "把兩個熱率的比較方向顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modera 等，住宅空調及生活熱水共用熱泵的現地量測（UC Davis WCEC）",
+        "url": "https://wcec.ucdavis.edu/wp-content/uploads/2014/11/Multi_Function_Heat_Pumps_ZNE_Homes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2951",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2951,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：實績與通則",
+    "question": "某地源住家回收器全年占入槽熱量的比重偏高。另一案設備同款、但空間空調短時運轉。要沿用同一比重作保證，應如何判斷？",
+    "options": [
+      "可拿原案最高單日當全年比重",
+      "先用本案運轉與用水資料重新估算",
+      "兩戶面積差不多即可沿用",
+      "同款設備可以保證同年比"
+    ],
+    "answer": 1,
+    "solution": "品牌及型式只描述一個換熱能力條件，全年熱量占比也取決於水槽狀態、熱水服務用量及空調運轉多久和何時重合。比重宜用本案資料或有明確適用假設的模型估算，不宜由單一案例保證。",
+    "explanation": "品牌及型式只描述一個換熱能力條件，全年熱量占比也取決於水槽狀態、熱水服務用量及空調運轉多久和何時重合。比重宜用本案資料或有明確適用假設的模型估算，不宜由單一案例保證。",
+    "optionExplanations": [
+      "高點不能代表整年整體負荷",
+      "正確：依本案運轉時間與熱水需求確認適用性",
+      "建築大小不是唯一變數",
+      "機組相同不是使用條件相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modera 等，住宅空調及生活熱水共用熱泵的現地量測（UC Davis WCEC）",
+        "url": "https://wcec.ucdavis.edu/wp-content/uploads/2014/11/Multi_Function_Heat_Pumps_ZNE_Homes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2952",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2952,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：回收與專用模式",
+    "question": "多功能熱泵的紀錄將「冷房時回收生活熱水」和「專用熱水模式」分為兩項。哪項最能說明為何不能一概歸為廢熱回收？",
+    "options": [
+      "只有專用模式才可量水側熱量",
+      "只要有壓縮機紀錄，便沒有熱水輸出",
+      "兩項只要槽溫相同便使用同樣能源",
+      "專用模式可為水加熱而單獨驅動壓縮機"
+    ],
+    "answer": 3,
+    "solution": "冷房時的水側供熱可利用同一運轉下的一部分排熱；若機組為了生活熱水服務另外啟動壓縮機，這部分需要獨立供能。按服務目的和實際模式記帳，才不會把專用供熱全列為附帶回收。",
+    "explanation": "冷房時的水側供熱可利用同一運轉下的一部分排熱；若機組為了生活熱水服務另外啟動壓縮機，這部分需要獨立供能。按服務目的和實際模式記帳，才不會把專用供熱全列為附帶回收。",
+    "optionExplanations": [
+      "兩種模式均可建立水側量測",
+      "壓縮機運轉與水側供熱可同時發生",
+      "同槽溫只描述一個狀態",
+      "正確：解釋了壓縮機為何運轉及交熱目的"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modera 等，住宅空調及生活熱水共用熱泵的現地量測（UC Davis WCEC）",
+        "url": "https://wcec.ucdavis.edu/wp-content/uploads/2014/11/Multi_Function_Heat_Pumps_ZNE_Homes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2953",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2953,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：同時多服務",
+    "question": "測試將熱泵同一小時的空間冷房與水側輸出都量到。若要估算這一小時的用電，報表又各自列了「冷房模式整機電表值」和「用水回收時的同一整機電表值」。如何避免多算？",
+    "options": [
+      "確認是否同一時段同一電表，若是只計一次",
+      "兩項整機值直接相加",
+      "從讀值扣除水溫數字",
+      "僅加兩項熱輸出就得到用電"
+    ],
+    "answer": 0,
+    "solution": "模式名稱不同不一定是兩台設備或兩次運轉。只有在電表計量邊界不重疊時才可直接加總；這裡若兩欄是同一設備同一小時的同一讀值，應將電量記一次，兩種服務量則仍可分列。",
+    "explanation": "模式名稱不同不一定是兩台設備或兩次運轉。只有在電表計量邊界不重疊時才可直接加總；這裡若兩欄是同一設備同一小時的同一讀值，應將電量記一次，兩種服務量則仍可分列。",
+    "optionExplanations": [
+      "正確：按來源、界線和時段去除重複",
+      "可能把一時段的電量重複加算",
+      "水溫與電能不是同一量綱",
+      "交付的熱量不能直接看作用電量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modera 等，住宅空調及生活熱水共用熱泵的現地量測（UC Davis WCEC）",
+        "url": "https://wcec.ucdavis.edu/wp-content/uploads/2014/11/Multi_Function_Heat_Pumps_ZNE_Homes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2954",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2954,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：耗能效應",
+    "question": "現地觀察到某模式的回收熱變高，但這模式也使空間供暖用電增加。只為比較全屋電量怎麼選指標？",
+    "options": [
+      "在同服務條件下比較整機與輔機總用電",
+      "僅用回收器最高功率",
+      "只看原主熱水器電力、不看空調",
+      "用供水溫度越高直接代表越省"
+    ],
+    "answer": 0,
+    "solution": "全屋電量包含空間調節、熱水設備及額外循環功。只提水側多得到多少熱，可能忽略系統為了維持室內條件付出的功。要以接近的服務水準、時間與工況比較各項電量合計。",
+    "explanation": "全屋電量包含空間調節、熱水設備及額外循環功。只提水側多得到多少熱，可能忽略系統為了維持室內條件付出的功。要以接近的服務水準、時間與工況比較各項電量合計。",
+    "optionExplanations": [
+      "正確：能一起觀察各子系統的抵換",
+      "瞬時熱率不是比較全屋電量的邊界",
+      "省熱水器用電仍可能由空調端補回",
+      "較熱不等於花較少電"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Modera 等，住宅空調及生活熱水共用熱泵的現地量測（UC Davis WCEC）",
+        "url": "https://wcec.ucdavis.edu/wp-content/uploads/2014/11/Multi_Function_Heat_Pumps_ZNE_Homes.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-2955",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2955,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境設備與能源／熱泵過熱段回收：預熱槽儲量",
+    "question": "自編封閉試驗：充分混合的 50 kg 水，兩次量測間均勻升溫 4 K，比熱 4.2 kJ/(kg·K)，無水進出。只算水內的顯熱儲量增量？",
+    "options": [
+      "210 kJ",
+      "672 kJ",
+      "3,360 kJ",
+      "840 kJ"
+    ],
+    "answer": 3,
+    "solution": "把整槽水視為同一平均溫升，因此顯熱增量為質量五十乘比熱四點二，再乘四度，得到八百四十千焦。題幹只問水的增量，沒問熱源輸入，實際槽壁與環境也可能交換熱。",
+    "explanation": "把整槽水視為同一平均溫升，因此顯熱增量為質量五十乘比熱四點二，再乘四度，得到八百四十千焦。題幹只問水的增量，沒問熱源輸入，實際槽壁與環境也可能交換熱。",
+    "optionExplanations": [
+      "只算了每度所需熱量",
+      "不是題給質量比熱的乘積",
+      "等同把四度溫升再次乘進去",
+      "正確：符合質量、比熱與溫差的乘積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Building America，GreenMax 住宅地源熱泵實測報告，熱水交熱與反向觀測",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/ground_sourcehp_greenmax.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3686",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3686,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "一處臺中乙種工業區擬設幼兒園，要送交土地使用的總量管制申請。依作業要點第二點由誰受理此類案件？",
+    "options": [
+      "園區的私人管理委員會",
+      "臺中市政府都市發展局",
+      "臺中市政府地政局",
+      "土地登記所在地的地政事務所"
+    ],
+    "answer": 1,
+    "solution": "第二點明定由臺中市政府都市發展局主管總量管制並受理其申請。幼兒園可能還需要其他專業許可，但這與都市計畫容許使用總量是兩道不同工作。不能因地籍謄本來自地政單位，就把總量案件交給地政事務所審核。",
+    "explanation": "第二點明定由臺中市政府都市發展局主管總量管制並受理其申請。幼兒園可能還需要其他專業許可，但這與都市計畫容許使用總量是兩道不同工作。不能因地籍謄本來自地政單位，就把總量案件交給地政事務所審核。",
+    "optionExplanations": [
+      "園區內部單位不能核辦總量。",
+      "正確：依明文由都發局受理。",
+      "地政局不是本要點的管制機關。",
+      "提供謄本不等同總量受理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點（GL002052）第 2 點。最近修正 103/10/30，臺中市政府府授都計字第10302117201號令，該次修正 103/10/30 生效。市公報載修正第七點並自即日生效；末零函號與末一發布令區別。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點第2點（103/10/30版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002052"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://www.secretariat.taichung.gov.tw/media/292962/4111613555845.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3687",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3687,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "某案已處理總量，另須辦變更使用執照。依作業要點第三點，此執照案件列為哪一目的事業主管機關？",
+    "options": [
+      "臺中市政府都市發展局",
+      "核發地籍圖謄本的地政事務所",
+      "交通部所屬公路主管機關",
+      "原建築師事務所"
+    ],
+    "answer": 0,
+    "solution": "第三點從申請類型區分機關：建造執照及變更使用執照案件由都市發展局處理，其他類案件則循對應目的事業主管機關。即使變更後營運功能涉及特定產業主管，也不改變這道執照程序所指機關。",
+    "explanation": "第三點從申請類型區分機關：建造執照及變更使用執照案件由都市發展局處理，其他類案件則循對應目的事業主管機關。即使變更後營運功能涉及特定產業主管，也不改變這道執照程序所指機關。",
+    "optionExplanations": [
+      "正確：執照類型對應本局。",
+      "地政只供相關登記資料。",
+      "交通機關非此執照管轄。",
+      "建築師可受委託，但不是主管機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點（GL002052）第 3 點。最近修正 103/10/30，臺中市政府府授都計字第10302117201號令，該次修正 103/10/30 生效。市公報載修正第七點並自即日生效；末零函號與末一發布令區別。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點第3點（103/10/30版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002052"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://www.secretariat.taichung.gov.tw/media/292962/4111613555845.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3688",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3688,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "地主同意一名建築師代送總量管制書件。就申請主體與代理程序，依第五點如何辦理？",
+    "options": [
+      "由施工廠商以自己名義申請即可",
+      "改由設計人單獨申請，就免附委託書",
+      "應以地主為申請人，代理人檢附委託書",
+      "只需申請人本人出席第一次審查"
+    ],
+    "answer": 2,
+    "solution": "第五點要求各項設施申請由土地所有權人提出，容許代理人辦理但應檢附委託書。因此專業資格、設計契約或預備承包身分不會替代所有權人作為申請者的資格；代理人應以文件證明其代表權限。",
+    "explanation": "第五點要求各項設施申請由土地所有權人提出，容許代理人辦理但應檢附委託書。因此專業資格、設計契約或預備承包身分不會替代所有權人作為申請者的資格；代理人應以文件證明其代表權限。",
+    "optionExplanations": [
+      "施工廠商不是法定申請者。",
+      "建築師身分不取代地主。",
+      "正確：主體與代理證明符合。",
+      "出席一次不能替代代理文件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點（GL002052）第 5 點。最近修正 103/10/30，臺中市政府府授都計字第10302117201號令，該次修正 103/10/30 生效。市公報載修正第七點並自即日生效；末零函號與末一發布令區別。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點第5點（103/10/30版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002052"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://www.secretariat.taichung.gov.tw/media/292962/4111613555845.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3689",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3689,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "總量申請附件中的都市計畫土地使用分區證明正本已核發五個月。依第六點，哪項說法正確？",
+    "options": [
+      "期間合格，只要同地號就不問日期",
+      "期間合格，最近六個月即可",
+      "須以未來發給的建造執照替代",
+      "期間不合，須最近三個月內核發"
+    ],
+    "answer": 3,
+    "solution": "第六點第二款把都市計畫土地使用分區證明書定為最近三個月內核發之正本一份。核發時效是和地號一致各自獨立的要求；題設舊件已五個月，不能以仍屬同一地號、其他圖面新繪或預備申請建照當作替代。",
+    "explanation": "第六點第二款把都市計畫土地使用分區證明書定為最近三個月內核發之正本一份。核發時效是和地號一致各自獨立的要求；題設舊件已五個月，不能以仍屬同一地號、其他圖面新繪或預備申請建照當作替代。",
+    "optionExplanations": [
+      "地號一致不免時效。",
+      "法規未設六個月期限。",
+      "建照不是分區證明。",
+      "正確：五個月不在最近三個月內。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點（GL002052）第 6 點。最近修正 103/10/30，臺中市政府府授都計字第10302117201號令，該次修正 103/10/30 生效。市公報載修正第七點並自即日生效；末零函號與末一發布令區別。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點第6點（103/10/30版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002052"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://www.secretariat.taichung.gov.tw/media/292962/4111613555845.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3690",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3690,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "工業區某筆地只申請局部作服務設施，正在準備地籍圖謄本。依第六點第三款圖上需如何表現？",
+    "options": [
+      "著色設施平面配置並標出局部範圍及面積",
+      "僅標建物樓層，不標使用土地的位置",
+      "只畫整筆地界，局部範圍不必標",
+      "照片拍到基地可取代著色的地籍圖"
+    ],
+    "answer": 0,
+    "solution": "第六點第三款除了要求最近三個月核發的地籍圖謄本正本，還要著色標示擬用設施配置；部分使用時須標出使用土地範圍及面積。這些圖資是進入總量核算的空間基礎，不能用整筆地界或現場照片一筆帶過。",
+    "explanation": "第六點第三款除了要求最近三個月核發的地籍圖謄本正本，還要著色標示擬用設施配置；部分使用時須標出使用土地範圍及面積。這些圖資是進入總量核算的空間基礎，不能用整筆地界或現場照片一筆帶過。",
+    "optionExplanations": [
+      "正確：符合部分使用的特別圖示要求。",
+      "樓層無法辨識占用土地。",
+      "缺局部範圍和面積。",
+      "照片不能替代地籍圖與著色標示。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點（GL002052）第 6 點。最近修正 103/10/30，臺中市政府府授都計字第10302117201號令，該次修正 103/10/30 生效。市公報載修正第七點並自即日生效；末零函號與末一發布令區別。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點第6點（103/10/30版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002052"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://www.secretariat.taichung.gov.tw/media/292962/4111613555845.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3691",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3691,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "申請地內沒有完成建物登記的建築物。僅問依第六點第四款，得免附哪項謄本？",
+    "options": [
+      "土地使用分區證明書",
+      "土地登記謄本",
+      "建物登記謄本",
+      "地籍圖謄本"
+    ],
+    "answer": 2,
+    "solution": "第六點第四款原則要求最近三個月內土地與建物登記謄本各一份，但特別註明無建築物完成建築物登記者，免附建物謄本。這是文件不存在時的窄例外，並未連同土地權屬或使用分區的證明項目一併去除。",
+    "explanation": "第六點第四款原則要求最近三個月內土地與建物登記謄本各一份，但特別註明無建築物完成建築物登記者，免附建物謄本。這是文件不存在時的窄例外，並未連同土地權屬或使用分區的證明項目一併去除。",
+    "optionExplanations": [
+      "分區證明不屬該款例外。",
+      "土地登記資料仍須備妥。",
+      "正確：正是未完成建物登記的除外文件。",
+      "地籍圖由其他款規範。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點（GL002052）第 6 點。最近修正 103/10/30，臺中市政府府授都計字第10302117201號令，該次修正 103/10/30 生效。市公報載修正第七點並自即日生效；末零函號與末一發布令區別。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點第6點（103/10/30版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002052"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://www.secretariat.taichung.gov.tw/media/292962/4111613555845.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3692",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3692,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "基地周圍現況圖只測繪出距基地邊界十二公尺，所使用日期也是近兩月。依第六點第五款，哪項缺失尚未解決？",
+    "options": [
+      "圖面只有二十公尺內才不得檢附現況",
+      "範圍已達，缺五公尺最低限",
+      "範圍未達至少二十公尺",
+      "只因圖齡兩月必須重測"
+    ],
+    "answer": 2,
+    "solution": "第五款要求五份基地周圍現況圖，標出至少周邊二十公尺的地籍地形地物及最近三個月內測繪日期。題設日期合於規定，但十二公尺不足；範圍擴到二十公尺以上和使用近期資料是兩個各自成立的門檻。",
+    "explanation": "第五款要求五份基地周圍現況圖，標出至少周邊二十公尺的地籍地形地物及最近三個月內測繪日期。題設日期合於規定，但十二公尺不足；範圍擴到二十公尺以上和使用近期資料是兩個各自成立的門檻。",
+    "optionExplanations": [
+      "二十公尺內不是不可繪，還須及於至少二十。",
+      "不是五公尺最低。",
+      "正確：十二小於二十，須補足。",
+      "兩月未超過三個月。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點（GL002052）第 6 點。最近修正 103/10/30，臺中市政府府授都計字第10302117201號令，該次修正 103/10/30 生效。市公報載修正第七點並自即日生效；末零函號與末一發布令區別。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點第6點（103/10/30版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002052"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://www.secretariat.taichung.gov.tw/media/292962/4111613555845.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3693",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3693,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "都市計畫位置圖已有地籍資料套繪，代理繪製完成後只有代理人簽名蓋章。依第六點第六款，還缺何者？",
+    "options": [
+      "由目的事業機關先在圖上簽發執照",
+      "完全不用申請人對圖面簽章",
+      "申請人也須簽名及蓋章",
+      "僅測量技師簽證才能代替兩人"
+    ],
+    "answer": 2,
+    "solution": "第六款要求以基地及周邊地籍資料套繪核定都市計畫圖，並由申請人和受委託代理人簽名、蓋章。即使套繪內容正確，只有代理人簽章仍少申請人；街廓面積專業簽證是不同書圖要求。",
+    "explanation": "第六款要求以基地及周邊地籍資料套繪核定都市計畫圖，並由申請人和受委託代理人簽名、蓋章。即使套繪內容正確，只有代理人簽章仍少申請人；街廓面積專業簽證是不同書圖要求。",
+    "optionExplanations": [
+      "執照核發不是位置圖送件前附簽。",
+      "規定並未排除申請人。",
+      "正確：兩名角色都應完成簽章。",
+      "專業簽證不是這一項的雙方簽章。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點（GL002052）第 6 點。最近修正 103/10/30，臺中市政府府授都計字第10302117201號令，該次修正 103/10/30 生效。市公報載修正第七點並自即日生效；末零函號與末一發布令區別。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點第6點（103/10/30版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002052"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://www.secretariat.taichung.gov.tw/media/292962/4111613555845.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3694",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3694,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "辦理總量概算，需以公告樁位或地籍逕分資料計算工業區街廓及面積。第六點第七款允由何類專業負責簽證？",
+    "options": [
+      "營建材料供應商或設備維護商",
+      "建築師或測量技師",
+      "房屋仲介或土地代銷",
+      "土地所有權人或承租人即可"
+    ],
+    "answer": 1,
+    "solution": "第六點將基地本身登記面積和街廓面積計算分開。街廓採公告樁位或地籍逕分資料計算，應由建築師或測量技師簽證負責；當事人能提供權利文件，不意味其陳述已等同符規的專業簽證。",
+    "explanation": "第六點將基地本身登記面積和街廓面積計算分開。街廓採公告樁位或地籍逕分資料計算，應由建築師或測量技師簽證負責；當事人能提供權利文件，不意味其陳述已等同符規的專業簽證。",
+    "optionExplanations": [
+      "工程供應和面積簽證不同。",
+      "正確：兩種專業任一可依法簽證。",
+      "中介銷售非所列專業。",
+      "所有權或租權不取代專業資格。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點（GL002052）第 6 點。最近修正 103/10/30，臺中市政府府授都計字第10302117201號令，該次修正 103/10/30 生效。市公報載修正第七點並自即日生效；末零函號與末一發布令區別。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點第6點（103/10/30版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002052"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://www.secretariat.taichung.gov.tw/media/292962/4111613555845.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3695",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3695,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "某甲種工業區跨多個道路街廓，申請人想以所有街廓合併為一個總量單元。依第七點如何界定？",
+    "options": [
+      "以每一地主名下全部地號為範圍",
+      "以完整街廓為範圍，由都發局認定",
+      "以預計共用的車行動線自行畫定",
+      "以工業區外環道路內面積一律合計"
+    ],
+    "answer": 1,
+    "solution": "第七點的區域單元是完整街廓，並由本要點管制機關都市發展局認定；不是依權利人、整片工業區或營運連通性由申請人自行挑大。先確定法定空間單元，才有可依據的街廓面積與後續總量計算分母。",
+    "explanation": "第七點的區域單元是完整街廓，並由本要點管制機關都市發展局認定；不是依權利人、整片工業區或營運連通性由申請人自行挑大。先確定法定空間單元，才有可依據的街廓面積與後續總量計算分母。",
+    "optionExplanations": [
+      "持有地號不決定街廓。",
+      "正確：以街廓及認定權責為準。",
+      "交通營運範圍不是法定單元。",
+      "工業區可能有多街廓，不能任意合計。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點（GL002052）第 7 點。最近修正 103/10/30，臺中市政府府授都計字第10302117201號令，該次修正 103/10/30 生效。市公報載修正第七點並自即日生效；末零函號與末一發布令區別。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點第7點（103/10/30版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002052"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://www.secretariat.taichung.gov.tw/media/292962/4111613555845.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3696",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3696,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "一完整街廓一萬二千平方公尺，依法核准設施已用一千九百，今新增四百平方公尺。無細部計畫的較嚴條件時，僅就第八點總量是否超限？",
+    "options": [
+      "未超限，只需看四百，不計既核准",
+      "未超限，合計二千三百小於二千四百",
+      "超限，合計二千三百大於二千",
+      "超限，因新增用地必須少於街廓百分之一"
+    ],
+    "answer": 1,
+    "solution": "第八點按完整街廓面積百分之二十計總量上限。一萬二千乘零點二等於二千四百，已核准一千九百加新增四百等於二千三百，沒有超過。只表示本題的總量條件過關，不代表用途、位置或專業設立許可已通過。",
+    "explanation": "第八點按完整街廓面積百分之二十計總量上限。一萬二千乘零點二等於二千四百，已核准一千九百加新增四百等於二千三百，沒有超過。只表示本題的總量條件過關，不代表用途、位置或專業設立許可已通過。",
+    "optionExplanations": [
+      "既核准者是累計的一部分。",
+      "正確：總量基數及二千三百均計正確。",
+      "二千不是此街廓兩成上限。",
+      "沒有百分之一的一律新增上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點（GL002052）第 8 點。最近修正 103/10/30，臺中市政府府授都計字第10302117201號令，該次修正 103/10/30 生效。市公報載修正第七點並自即日生效；末零函號與末一發布令區別。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點第8點（103/10/30版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002052"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://www.secretariat.taichung.gov.tw/media/292962/4111613555845.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3697",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3697,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "總量表中有一筆只收到尚非目的事業核准的申請，另一筆已由目的事業機關核准使用。依第八點第二項，該既有核准面積認定依何資料？",
+    "options": [
+      "目的事業主管機關依法核准案的土地面積",
+      "按營運執照申請的預計客容量折算",
+      "以已建成樓地板面積取代用地面積",
+      "一律計未核准案件所填的預估使用面積"
+    ],
+    "answer": 0,
+    "solution": "第八點第二項將設施使用面積以各目的事業主管機關依法核准設置或使用的土地面積為界。未核准的規劃資料不能與核准土地面積等同；樓地板、營業面積與客容量也並非該項所採的總量統計單位。",
+    "explanation": "第八點第二項將設施使用面積以各目的事業主管機關依法核准設置或使用的土地面積為界。未核准的規劃資料不能與核准土地面積等同；樓地板、營業面積與客容量也並非該項所採的總量統計單位。",
+    "optionExplanations": [
+      "正確：採依法核准的土地面積。",
+      "人數不是本項分母或面積基礎。",
+      "地板面積不能等同土地。",
+      "只提出未等同核准。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點（GL002052）第 8 點。最近修正 103/10/30，臺中市政府府授都計字第10302117201號令，該次修正 103/10/30 生效。市公報載修正第七點並自即日生效；末零函號與末一發布令區別。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點第8點（103/10/30版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002052"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://www.secretariat.taichung.gov.tw/media/292962/4111613555845.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3698",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3698,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "某普通服務設施按市自治條例原則上可列入，但所在地細部計畫對允許的使用面積及條件訂得較窄。依第九點如何審查？",
+    "options": [
+      "取得總量函即可取代細部計畫全部限制",
+      "以使用者同意書代替細部計畫條件",
+      "只要列入市級類別，即略過細部計畫",
+      "仍須符合該細部計畫之類別、面積及條件"
+    ],
+    "answer": 3,
+    "solution": "第九點要求各類案件符合各細部計畫對項目類別、使用面積、使用條件、管理維護及其他限制的規定。市級清單與各地具體條件是不同層次，總量尚有餘額只能說明量未用盡，不能讓其他限制自動消失。",
+    "explanation": "第九點要求各類案件符合各細部計畫對項目類別、使用面積、使用條件、管理維護及其他限制的規定。市級清單與各地具體條件是不同層次，總量尚有餘額只能說明量未用盡，不能讓其他限制自動消失。",
+    "optionExplanations": [
+      "總量同意不排除其他限制。",
+      "同意書不能變更土地使用規定。",
+      "一般清單不是最後准許。",
+      "正確：仍須符合個別細部計畫。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點（GL002052）第 9 點。最近修正 103/10/30，臺中市政府府授都計字第10302117201號令，該次修正 103/10/30 生效。市公報載修正第七點並自即日生效；末零函號與末一發布令區別。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點第9點（103/10/30版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002052"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://www.secretariat.taichung.gov.tw/media/292962/4111613555845.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3699",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3699,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "都發局認可某工業區服務設施的總量使用，已函復申請人，但還沒有對應設置許可。依第十點，申請人應何時向相應主管機關續辦？",
+    "options": [
+      "在同意函六個月有效期間內",
+      "同意函一律有效一年後才開始辦",
+      "只要未改內部圖說，同意函無期限",
+      "取得新使用執照後再回頭送設置許可"
+    ],
+    "answer": 0,
+    "solution": "第十點將同意函有效期限定為六個月，申請人應在此期限內向目的事業主管機關提出設置許可或建築執照申請。初步總量同意不是正式設置許可，不可在函效力消失後仍主張已排入總量，也不以內部圖說有無修改延長。",
+    "explanation": "第十點將同意函有效期限定為六個月，申請人應在此期限內向目的事業主管機關提出設置許可或建築執照申請。初步總量同意不是正式設置許可，不可在函效力消失後仍主張已排入總量，也不以內部圖說有無修改延長。",
+    "optionExplanations": [
+      "正確：合於期限及續向目的機關申請。",
+      "非一年，更非一年後才申請。",
+      "同意函有明定期限。",
+      "順序與期限不符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點（GL002052）第 10 點。最近修正 103/10/30，臺中市政府府授都計字第10302117201號令，該次修正 103/10/30 生效。市公報載修正第七點並自即日生效；末零函號與末一發布令區別。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點第10點（103/10/30版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002052"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://www.secretariat.taichung.gov.tw/media/292962/4111613555845.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3700",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3700,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "都市發展局同意一處服務設施設置使用。依第十點，回函關於同意用地需載何項組合？",
+    "options": [
+      "土地標示、面積及範圍圖，並載都市計畫名稱及工業區類型",
+      "整個都市計畫總面積，不必標同意使用範圍",
+      "承造人保險單、工程進度與施工日誌",
+      "公司章程、董事名單及當年度帳務結算"
+    ],
+    "answer": 0,
+    "solution": "第十點規定回函載明同意的設施名稱，也需具體界定准予使用的土地標示、面積及範圍圖，以及相屬的都市計畫與甲乙工業區類型。這讓後續設置機關能核對同意範圍，不應只引用整個計畫總面積或附公司營運資料。",
+    "explanation": "第十點規定回函載明同意的設施名稱，也需具體界定准予使用的土地標示、面積及範圍圖，以及相屬的都市計畫與甲乙工業區類型。這讓後續設置機關能核對同意範圍，不應只引用整個計畫總面積或附公司營運資料。",
+    "optionExplanations": [
+      "正確：用地辨識和分區資訊完整。",
+      "不可省略核可的確切範圍。",
+      "施工文件無法定位同意範圍。",
+      "公司資訊非本款所列用地內容。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點（GL002052）第 10 點。最近修正 103/10/30，臺中市政府府授都計字第10302117201號令，該次修正 103/10/30 生效。市公報載修正第七點並自即日生效；末零函號與末一發布令區別。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點第10點（103/10/30版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002052"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://www.secretariat.taichung.gov.tw/media/292962/4111613555845.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3701",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3701,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "目的事業主管機關核准設施使用後，何時要把用途、土地地段、地號及面積報都發局列管？",
+    "options": [
+      "下一次都市計畫通盤檢討前再報",
+      "核准後三十日內貼在設施門口",
+      "核准後七日內函知",
+      "等每年年終只報總面積"
+    ],
+    "answer": 2,
+    "solution": "第十一點要求目的事業主管機關在核准設置或使用後七日內把具體用途及土地資料函知都市發展局，並予列管。不是現場公示用途就能讓總量管制帳更新；時間和每筆資料的內容都是條文明訂的一階程序。",
+    "explanation": "第十一點要求目的事業主管機關在核准設置或使用後七日內把具體用途及土地資料函知都市發展局，並予列管。不是現場公示用途就能讓總量管制帳更新；時間和每筆資料的內容都是條文明訂的一階程序。",
+    "optionExplanations": [
+      "毋須等到計畫通盤檢討。",
+      "起算時間及通知方式不合。",
+      "正確：七日及指定收件機關均正確。",
+      "年末總面積缺個別案資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點（GL002052）第 11 點。最近修正 103/10/30，臺中市政府府授都計字第10302117201號令，該次修正 103/10/30 生效。市公報載修正第七點並自即日生效；末零函號與末一發布令區別。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點第11點（103/10/30版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002052"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://www.secretariat.taichung.gov.tw/media/292962/4111613555845.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3702",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3702,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "目的事業主管機關依法廢止原設施核准。依第十一點，是否仍應函知都發局？",
+    "options": [
+      "應，撤銷或廢止核准處分亦同",
+      "應，但只通知土地移轉登記機關",
+      "否，總量紀錄只由業者自行更新",
+      "否，只有新核准才有通報要求"
+    ],
+    "answer": 0,
+    "solution": "第十一點除了初次核准函知並列管，也明定撤銷或廢止核准處分時同樣辦理。原核准取消會改變清冊中設施使用的法律狀態，不能只交由業者自行刪改，或把都市發展局的專責紀錄與地籍移轉程序混為一談。",
+    "explanation": "第十一點除了初次核准函知並列管，也明定撤銷或廢止核准處分時同樣辦理。原核准取消會改變清冊中設施使用的法律狀態，不能只交由業者自行刪改，或把都市發展局的專責紀錄與地籍移轉程序混為一談。",
+    "optionExplanations": [
+      "正確：法規明列撤銷廢止亦同。",
+      "都發局仍是法定函知對象。",
+      "非由業者改變主管機關紀錄。",
+      "只通報新增會漏列狀態異動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點（GL002052）第 11 點。最近修正 103/10/30，臺中市政府府授都計字第10302117201號令，該次修正 103/10/30 生效。市公報載修正第七點並自即日生效；末零函號與末一發布令區別。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點第11點（103/10/30版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002052"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://www.secretariat.taichung.gov.tw/media/292962/4111613555845.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3703",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3703,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "都發局已初步同意，目的事業機關尚未核准。其間部分基地經法定程序變更為與原申請不相容的公共設施用地。先前同意函如何？",
+    "options": [
+      "整個工業區其餘所有同意函都失效",
+      "只要還沒發建照，總量函永遠有效",
+      "全部照原函生效，不受新計畫影響",
+      "不符合新分區或用地規定的部分視同無效"
+    ],
+    "answer": 3,
+    "solution": "第十二點在目的事業機關核准前遇都市計畫依法變更時，僅就不合變更後分區或公共設施用地規定的部分，使原同意函視同無效。原函不是抵銷新計畫的既得許可；題目也不能從局部不合推成所有無關案件失效。",
+    "explanation": "第十二點在目的事業機關核准前遇都市計畫依法變更時，僅就不合變更後分區或公共設施用地規定的部分，使原同意函視同無效。原函不是抵銷新計畫的既得許可；題目也不能從局部不合推成所有無關案件失效。",
+    "optionExplanations": [
+      "效力只及本案不符合之部分。",
+      "第十點另有有效期限，非永遠有效。",
+      "忽略計畫變更的明文效果。",
+      "正確：掌握未核准及不合部分兩條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點（GL002052）第 12 點。最近修正 103/10/30，臺中市政府府授都計字第10302117201號令，該次修正 103/10/30 生效。市公報載修正第七點並自即日生效；末零函號與末一發布令區別。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點第12點（103/10/30版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002052"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://www.secretariat.taichung.gov.tw/media/292962/4111613555845.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3704",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3704,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "都發局與業者對某設施所屬行業、以及先前已核准使用的面積有認定分歧。第十三點以誰的認定為依據？",
+    "options": [
+      "申請人事後修編的面積資料",
+      "同街廓同業自行投票的結果",
+      "前次承辦抽用的市場平均面積",
+      "各該目的事業主管機關"
+    ],
+    "answer": 3,
+    "solution": "第十三點對行業性質和已核准使用設施之土地面積的認定疑義，指定以對應目的事業主管機關的認定結果為依據。區域總量受理與特定業務的原核准有不同權責，不能由同業投票、面積平均值或單方自報取代。",
+    "explanation": "第十三點對行業性質和已核准使用設施之土地面積的認定疑義，指定以對應目的事業主管機關的認定結果為依據。區域總量受理與特定業務的原核准有不同權責，不能由同業投票、面積平均值或單方自報取代。",
+    "optionExplanations": [
+      "申請人資料不是有權機關結論。",
+      "同業投票無法變成法定認定。",
+      "平均值不能證明原核准面積。",
+      "正確：權責機關掌握原設置或使用認定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點（GL002052）第 13 點。最近修正 103/10/30，臺中市政府府授都計字第10302117201號令，該次修正 103/10/30 生效。市公報載修正第七點並自即日生效；末零函號與末一發布令區別。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫甲種乙種工業區土地申請設置公共服務設施及公用事業設施總量管制作業要點第13點（103/10/30版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002052"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://www.secretariat.taichung.gov.tw/media/292962/4111613555845.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3705",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3705,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "某臺中乙種工業區內擬設醫療保健設施。題目設定該工業區土地三萬六千平方公尺，無其他限制。關於第25條第一項第十款對醫療保健設施總使用土地的上限，應是多少？",
+    "options": [
+      "三百六十平方公尺",
+      "一千八百平方公尺",
+      "五千四百平方公尺",
+      "七千二百平方公尺"
+    ],
+    "answer": 1,
+    "solution": "第二十五條第一項第十款對醫療保健設施另設土地上限，不得超過該工業區總面積百分之五。以題設三萬六千乘百分之五得到一千八百，與第四項針對各街廓全類設施所用兩成的總量規則，所涉項目與分母不同。",
+    "explanation": "第二十五條第一項第十款對醫療保健設施另設土地上限，不得超過該工業區總面積百分之五。以題設三萬六千乘百分之五得到一千八百，與第四項針對各街廓全類設施所用兩成的總量規則，所涉項目與分母不同。",
+    "optionExplanations": [
+      "不是百分之一。",
+      "正確：用三萬六千乘百分之五。",
+      "誤用其他分支的樓地板一成五。",
+      "誤套各街廓所有設施的兩成。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "都市計畫法臺中市施行自治條例（GL002020）第 25 條。最近修正 115/10/22，臺中市政府府授法規字第1150362055號令，該次修正 115/10/24 生效。第57條、地方制度法第32條第4項及臺中市法規標準自治條例第19條，該次僅修第18條。",
+    "explanationSources": [
+      {
+        "title": "都市計畫法臺中市施行自治條例第25條（115/10/22版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002020"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002020&media=print"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3706",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3706,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "某臺中乙種工業區單一建築基地的樓地板面積共三千二百平方公尺，擬設銀行分支機構；其餘使用條件另行滿足。就第十三款，分支機構最高使用總樓地板面積為何？",
+    "options": [
+      "五百平方公尺",
+      "六百四十平方公尺",
+      "四百八十平方公尺",
+      "一百六十平方公尺"
+    ],
+    "answer": 2,
+    "solution": "第二十五條第一項第十三款對銀行等分支機構以單一建築基地的樓地板面積作分母，使用總樓地板不得超過百分之十五。三千二百乘十五個百分點等於四百八十；其他公共服務設施土地上限或固定建築面積不是這一項的計算方式。",
+    "explanation": "第二十五條第一項第十三款對銀行等分支機構以單一建築基地的樓地板面積作分母，使用總樓地板不得超過百分之十五。三千二百乘十五個百分點等於四百八十；其他公共服務設施土地上限或固定建築面積不是這一項的計算方式。",
+    "optionExplanations": [
+      "宗教設施五百是另一類門檻。",
+      "誤用總量兩成。",
+      "正確：樓地板三千二百乘一成五。",
+      "誤用醫療用地的百分之五。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "都市計畫法臺中市施行自治條例（GL002020）第 25 條。最近修正 115/10/22，臺中市政府府授法規字第1150362055號令，該次修正 115/10/24 生效。第57條、地方制度法第32條第4項及臺中市法規標準自治條例第19條，該次僅修第18條。",
+    "explanationSources": [
+      {
+        "title": "都市計畫法臺中市施行自治條例第25條（115/10/22版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002020"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002020&media=print"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3707",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3707,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "在臺中乙種工業區規劃一處宗教設施，設計總樓地板面積正好五百平方公尺，其他條件另查。只看第十六款是否超過限制？",
+    "options": [
+      "超過，必須嚴格小於五百",
+      "沒有，因宗教用途沒有上限",
+      "超過，宗教設施一律不得列入本條",
+      "沒有，五百屬不得超過的臨界值"
+    ],
+    "answer": 3,
+    "solution": "第二十五條第一項第十六款說宗教設施建築物總樓地板面積不得超過五百平方公尺，恰等於沒有超過。門檻採總樓地板面積而非單層，且這只解決其中一項規定，仍須依法報准並檢核細部計畫與街廓總量。",
+    "explanation": "第二十五條第一項第十六款說宗教設施建築物總樓地板面積不得超過五百平方公尺，恰等於沒有超過。門檻採總樓地板面積而非單層，且這只解決其中一項規定，仍須依法報准並檢核細部計畫與街廓總量。",
+    "optionExplanations": [
+      "把不得超過錯讀為必須低於。",
+      "顯然有五百上限。",
+      "宗教設施已有列舉項次。",
+      "正確：上限用語容許恰等於。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "都市計畫法臺中市施行自治條例（GL002020）第 25 條。最近修正 115/10/22，臺中市政府府授法規字第1150362055號令，該次修正 115/10/24 生效。第57條、地方制度法第32條第4項及臺中市法規標準自治條例第19條，該次僅修第18條。",
+    "explanationSources": [
+      {
+        "title": "都市計畫法臺中市施行自治條例第25條（115/10/22版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002020"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002020&media=print"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3708",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3708,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "某乙種工業區申請倉儲批發用地，面積三公頃且計畫均備齊，但面臨的道路寬十一公尺。只看第十九款，哪項正確？",
+    "options": [
+      "不符合，使用土地一定須達六公頃",
+      "不符合，尚須面臨十二公尺以上道路",
+      "符合，達一公頃即可不問道路",
+      "符合，只要車輛可實際通行即足夠"
+    ],
+    "answer": 1,
+    "solution": "第二十五條第一項第十九款除了用地一公頃以上五公頃以下，還要求面臨十二公尺以上道路，以及相關計畫經市府審查通過。三公頃雖落在面積區間，十一公尺不達道路條件，書件備齊也不能代替實質限度。",
+    "explanation": "第二十五條第一項第十九款除了用地一公頃以上五公頃以下，還要求面臨十二公尺以上道路，以及相關計畫經市府審查通過。三公頃雖落在面積區間，十一公尺不達道路條件，書件備齊也不能代替實質限度。",
+    "optionExplanations": [
+      "六公頃已大於土地面積上限。",
+      "正確：面積過關仍需道路過關。",
+      "兩組條件均須查核。",
+      "可通車事實非十二公尺替代標準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "都市計畫法臺中市施行自治條例（GL002020）第 25 條。最近修正 115/10/22，臺中市政府府授法規字第1150362055號令，該次修正 115/10/24 生效。第57條、地方制度法第32條第4項及臺中市法規標準自治條例第19條，該次僅修第18條。",
+    "explanationSources": [
+      {
+        "title": "都市計畫法臺中市施行自治條例第25條（115/10/22版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002020"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002020&media=print"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3709",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3709,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "已核准的乙種工業區公共服務設施打算增建。業者認為原始建築已獲市府核准便不用再報。依第二十五條第二項何者正確？",
+    "options": [
+      "只要原用途不變便自動免核准",
+      "等全部竣工取得營利登記再報",
+      "只需承包商於開工後備查",
+      "增建仍須先經市府核准"
+    ],
+    "answer": 3,
+    "solution": "第二十五條第二項的核准義務涵蓋第一項列舉設施的首次建築，也明說增建和變更使用亦同。原核准針對之前的範圍，不能延伸為任何擴建一律准許；題設只問申請行政先後，不替個案判定其餘建管項目。",
+    "explanation": "第二十五條第二項的核准義務涵蓋第一項列舉設施的首次建築，也明說增建和變更使用亦同。原核准針對之前的範圍，不能延伸為任何擴建一律准許；題設只問申請行政先後，不替個案判定其餘建管項目。",
+    "optionExplanations": [
+      "未改用途仍可能是增建。",
+      "不可將前置核准推到竣工後。",
+      "非工程開工後以承包商名義處理。",
+      "正確：明文增建亦須經核准。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "都市計畫法臺中市施行自治條例（GL002020）第 25 條。最近修正 115/10/22，臺中市政府府授法規字第1150362055號令，該次修正 115/10/24 生效。第57條、地方制度法第32條第4項及臺中市法規標準自治條例第19條，該次僅修第18條。",
+    "explanationSources": [
+      {
+        "title": "都市計畫法臺中市施行自治條例第25條（115/10/22版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002020"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002020&media=print"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3710",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3710,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "臺中某甲種工業區擬設第二十五條列舉之一般幼兒園。只問第二十六條第二項，哪些使用規定因此適用？",
+    "options": [
+      "前條第二至第四項規定",
+      "不再適用任何細部計畫條件",
+      "改一律適用住宅區的核准程序",
+      "只適用前條的名稱清單"
+    ],
+    "answer": 0,
+    "solution": "第二十六條第二項把甲種工業區內設置第二十四條及前條第一項的列舉設施，接到第二十五條第二項至第四項。關鍵在適用核准、細部計畫與街廓總量管理，而非基地由甲種變成住宅或只核對列舉名稱。",
+    "explanation": "第二十六條第二項把甲種工業區內設置第二十四條及前條第一項的列舉設施，接到第二十五條第二項至第四項。關鍵在適用核准、細部計畫與街廓總量管理，而非基地由甲種變成住宅或只核對列舉名稱。",
+    "optionExplanations": [
+      "正確：對應條文轉介的整組限制。",
+      "細部計畫未被排除。",
+      "引入前條程序並不變換分區。",
+      "使用限制不限名稱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "都市計畫法臺中市施行自治條例（GL002020）第 26 條。最近修正 115/10/22，臺中市政府府授法規字第1150362055號令，該次修正 115/10/24 生效。第57條、地方制度法第32條第4項及臺中市法規標準自治條例第19條，該次僅修第18條。",
+    "explanationSources": [
+      {
+        "title": "都市計畫法臺中市施行自治條例第26條（115/10/22版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002020"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002020&media=print"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3711",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3711,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "合於臺中自治條例第48條之3第一項，平均每公頃新增投資為五億二千萬元（不含土地價款）。只算第一項，超出門檻的完整千萬元單位可得多少法定容積比例？",
+    "options": [
+      "百分之五十二",
+      "百分之五",
+      "百分之七",
+      "百分之十五"
+    ],
+    "answer": 2,
+    "solution": "第一項先扣除平均每公頃四億五千萬元門檻，剩七千萬元，每完整一千萬元對應法定容積百分之一，因此算七個百分點，低於百分之十五上限。不能將全部五億二千萬元當加量，也不能把設有上限當成一律拿滿。",
+    "explanation": "第一項先扣除平均每公頃四億五千萬元門檻，剩七千萬元，每完整一千萬元對應法定容積百分之一，因此算七個百分點，低於百分之十五上限。不能將全部五億二千萬元當加量，也不能把設有上限當成一律拿滿。",
+    "optionExplanations": [
+      "以全額為獎勵計算額。",
+      "完整增加單位是七個而非五個。",
+      "正確：七千萬元有七個完整單位。",
+      "法定最高值不代表固定給予。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "都市計畫法臺中市施行自治條例（GL002020）第 48之3 條。最近修正 115/10/22，臺中市政府府授法規字第1150362055號令，該次修正 115/10/24 生效。第57條、地方制度法第32條第4項及臺中市法規標準自治條例第19條，該次僅修第18條。",
+    "explanationSources": [
+      {
+        "title": "都市計畫法臺中市施行自治條例第48-3條（115/10/22版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002020"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002020&media=print"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3712",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3712,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "已取得第一項容積獎勵後，計畫另循第三項捐贈部分樓地板集中留設作產業空間。僅看第三項第一款，何項條件為是？",
+    "options": [
+      "可只面最窄道路且省略出入口",
+      "以共用後勤門取代獨立出入口即可",
+      "只須臨任何道路都不需考量其寬度",
+      "應面臨基地周邊最寬道路，並有獨立出入口"
+    ],
+    "answer": 3,
+    "solution": "第48條之3第三項第一款除要求集中留設、對應土地持分及主管機關核准與同意接管，還指定面臨基地周邊最寬道路並設獨立出入口。題目專問捐贈空間的對外進出條件，不是以任何有聯絡通路的方案都合格。",
+    "explanation": "第48條之3第三項第一款除要求集中留設、對應土地持分及主管機關核准與同意接管，還指定面臨基地周邊最寬道路並設獨立出入口。題目專問捐贈空間的對外進出條件，不是以任何有聯絡通路的方案都合格。",
+    "optionExplanations": [
+      "最窄道路及省略門都不合。",
+      "共用後勤門不符合題設明問的獨立。",
+      "條文對道路相對寬度有指明。",
+      "正確：兩項空間條件均屬該款明文。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "都市計畫法臺中市施行自治條例（GL002020）第 48之3 條。最近修正 115/10/22，臺中市政府府授法規字第1150362055號令，該次修正 115/10/24 生效。第57條、地方制度法第32條第4項及臺中市法規標準自治條例第19條，該次僅修第18條。",
+    "explanationSources": [
+      {
+        "title": "都市計畫法臺中市施行自治條例第48-3條（115/10/22版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002020"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002020&media=print"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-3713",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3713,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中工業區服務設施土地使用",
+    "question": "臺中某合規產業基地法定容積樓地板面積八千平方公尺。僅就第48條之3第四項的總合上限，前三項獎勵加計可移入容積後不得超過何數？",
+    "options": [
+      "一萬六千平方公尺",
+      "一萬二千平方公尺",
+      "一萬零四百平方公尺",
+      "八千平方公尺"
+    ],
+    "answer": 1,
+    "solution": "第48條之3第四項規範前三項獎勵容積再加計法定得移入的容積總和，不得超過法定容積的一點五倍。題設八千乘一點五是一萬二千；這是條文所指加計項目的上限，不直接斷定全部興建容積或其他規定均可滿足。",
+    "explanation": "第48條之3第四項規範前三項獎勵容積再加計法定得移入的容積總和，不得超過法定容積的一點五倍。題設八千乘一點五是一萬二千；這是條文所指加計項目的上限，不直接斷定全部興建容積或其他規定均可滿足。",
+    "optionExplanations": [
+      "誤用兩倍。",
+      "正確：按一點五倍算得一萬二。",
+      "把第三項三成改作第四項總合門檻。",
+      "誤用一倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "都市計畫法臺中市施行自治條例（GL002020）第 48之3 條。最近修正 115/10/22，臺中市政府府授法規字第1150362055號令，該次修正 115/10/24 生效。第57條、地方制度法第32條第4項及臺中市法規標準自治條例第19條，該次僅修第18條。",
+    "explanationSources": [
+      {
+        "title": "都市計畫法臺中市施行自治條例第48-3條（115/10/22版）",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002020"
+      },
+      {
+        "title": "官方沿革／發布依據",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002020&media=print"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3155",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3155,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "教具的混凝土井字肋樓板，剖面圖畫出上方平板及下側等高垂直肋；平面圖則畫兩族互相垂直的肋軸。主要幾何特徵為何？",
+    "options": [
+      "板內放置互不相交的球體",
+      "實心無肋的均厚板",
+      "兩層不相交的直線梁",
+      "兩族肋由交點連成網格"
+    ],
+    "answer": 3,
+    "solution": "這個剖面不是只在厚板裡挖去若干封閉空腔，而是在上板下方形成看得見的突出肋。兩族肋在規則位置於同一成形高度相交，構成網格。幾何特徵可供畫出構件間的關係，但是否能用簡化梁格取代還需另確認。",
+    "explanation": "這個剖面不是只在厚板裡挖去若干封閉空腔，而是在上板下方形成看得見的突出肋。兩族肋在規則位置於同一成形高度相交，構成網格。幾何特徵可供畫出構件間的關係，但是否能用簡化梁格取代還需另確認。",
+    "optionExplanations": [
+      "不是題定的兩族肋網。",
+      "忽略剖面突出肋。",
+      "漏掉交點連續關係。",
+      "正確：符合平面中的兩族交會。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rigidity and Strength of Orthotropic Reinforced Concrete Waffle Slabs，ASCE 原始模型試驗",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282000%29126%3A2%28219%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3156",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3156,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "一張教學樓板的 x 向肋每 0.6 m 有一條，y 向肋每 0.8 m 有一條。文書問「肋距及方向」，應怎麼記？",
+    "options": [
+      "保留兩族並各列垂直該族肋軸的間距",
+      "將較密的肋距抄到兩族",
+      "將兩筆距離直接當成肋的跨度",
+      "把兩值平均成唯一肋距"
+    ],
+    "answer": 0,
+    "solution": "肋距指相鄰平行肋的中心線距，應沿與該族肋垂直的方向量取。兩族雖在同一板下相交，仍可能有不同間距，不能用單一平均值取代方向分布。跨度另由支承間距決定，並不等於題設的肋間距。",
+    "explanation": "肋距指相鄰平行肋的中心線距，應沿與該族肋垂直的方向量取。兩族雖在同一板下相交，仍可能有不同間距，不能用單一平均值取代方向分布。跨度另由支承間距決定，並不等於題設的肋間距。",
+    "optionExplanations": [
+      "正確：每一族的密度是不同的量。",
+      "不能掩蓋另一族較疏的配置。",
+      "肋距與支承距離不同。",
+      "平均會丟失原本方向差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rigidity and Strength of Orthotropic Reinforced Concrete Waffle Slabs，ASCE 原始模型試驗",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282000%29126%3A2%28219%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3157",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3157,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "紙上樓板平面每個完整格長寬均為 0.8 m，今取中央完整的一格，面壓為 4 kPa 且均勻。整格所對應的向下總作用為多少？",
+    "options": [
+      "6.40 kN",
+      "0.16 kN",
+      "2.56 kN",
+      "3.20 kN"
+    ],
+    "answer": 2,
+    "solution": "先用兩個互相垂直的格長相乘求出平面面積，再乘給定的每平方公尺壓力。千帕等同千牛每平方公尺，乘正方形面積便可換成單一格子的總向下力。題目沒有給各肋受力分配，因此不可把總值自動指派給某一條肋。",
+    "explanation": "先用兩個互相垂直的格長相乘求出平面面積，再乘給定的每平方公尺壓力。千帕等同千牛每平方公尺，乘正方形面積便可換成單一格子的總向下力。題目沒有給各肋受力分配，因此不可把總值自動指派給某一條肋。",
+    "optionExplanations": [
+      "將格邊長加總後當面積。",
+      "不符合題定格面積。",
+      "正確：四乘零點八再乘零點八。",
+      "少乘一個方向的長度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rigidity and Strength of Orthotropic Reinforced Concrete Waffle Slabs，ASCE 原始模型試驗",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282000%29126%3A2%28219%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3158",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3158,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "兩族木製井字肋示範件以剛頂載入、觀察同一交點，理想化成在該處具有共同鉛直向位移的兩條彈性支路。兩支線剛度 6、10 kN/mm，合力 32 kN 時，較剛的一支分得多少？",
+    "options": [
+      "16 kN",
+      "32 kN",
+      "12 kN",
+      "20 kN"
+    ],
+    "answer": 3,
+    "solution": "題設定義共同位移，因此兩個支路的力應分別用自己的剛度乘這個位移。總剛度是十六千牛每毫米，以三十二千牛除後得共同位移為兩毫米。較剛的支路提供二十千牛，不能把兩條各占一半當作沒有額外假設的結果。",
+    "explanation": "題設定義共同位移，因此兩個支路的力應分別用自己的剛度乘這個位移。總剛度是十六千牛每毫米，以三十二千牛除後得共同位移為兩毫米。較剛的支路提供二十千牛，不能把兩條各占一半當作沒有額外假設的結果。",
+    "optionExplanations": [
+      "不符合題設剛度差。",
+      "總力由兩支共同提供。",
+      "是較柔的一支。",
+      "正確：共同兩毫米乘較剛支路的十。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rigidity and Strength of Orthotropic Reinforced Concrete Waffle Slabs，ASCE 原始模型試驗",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282000%29126%3A2%28219%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3159",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3159,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "一張樓板使用「等效均厚板」模擬，另一張保留實際兩向肋。兩張圖若調到一個方向撓度接近，能否因此宣稱所有肋交點附近的局部力分布一定相同？",
+    "options": [
+      "不能，只有逐點局部量才能用，整體量永遠無用",
+      "不能，一項全局比對不確定全部局部反應",
+      "可以，撓度接近代表所有剪力逐點相同",
+      "可以，兩模型都可稱為混凝土板"
+    ],
+    "answer": 1,
+    "solution": "等效模型可專門校正某些全局指標，例如在給定載重下的一個方向彎曲。局部肋與交點的內力仍須依幾何、邊界和局部相容另行驗證。接近一筆觀測有其價值，但不能把不足以識別的量也一併判定為相同。",
+    "explanation": "等效模型可專門校正某些全局指標，例如在給定載重下的一個方向彎曲。局部肋與交點的內力仍須依幾何、邊界和局部相容另行驗證。接近一筆觀測有其價值，但不能把不足以識別的量也一併判定為相同。",
+    "optionExplanations": [
+      "整體量仍可對應模型用途。",
+      "正確：全局校正及局部分配要區分。",
+      "同一撓度不唯一決定每處內力。",
+      "材料名稱不能解決模型差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rigidity and Strength of Orthotropic Reinforced Concrete Waffle Slabs，ASCE 原始模型試驗",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282000%29126%3A2%28219%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3160",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3160,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "沿一族肋的尺度教學模型中，某條肋被賦予相鄰肋中心距 0.75 m 所代表的受壓板帶。均布面壓為 2.4 kPa。只算這條板帶假設下的等效線力。",
+    "options": [
+      "2.40 kN/m",
+      "1.80 kN/m",
+      "0.75 kN/m",
+      "3.20 kN/m"
+    ],
+    "answer": 1,
+    "solution": "本題的板帶寬已指定，換算由每平方公尺的面壓乘每條肋所代表的板帶寬得到。這是一維荷載簡化，不代表雙向交織樓板必定全部以這一種規則分力。數值只對這條帶寬和題給的均布面壓成立。",
+    "explanation": "本題的板帶寬已指定，換算由每平方公尺的面壓乘每條肋所代表的板帶寬得到。這是一維荷載簡化，不代表雙向交織樓板必定全部以這一種規則分力。數值只對這條帶寬和題給的均布面壓成立。",
+    "optionExplanations": [
+      "抄了面壓數值但改錯單位。",
+      "正確：二點四乘零點七五。",
+      "帶寬是長度不是線力。",
+      "將帶寬錯放分母。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rigidity and Strength of Orthotropic Reinforced Concrete Waffle Slabs，ASCE 原始模型試驗",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282000%29126%3A2%28219%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3161",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3161,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "在同一井字肋樓板試件中，某條 x 向肋以跨中位移校對；y 向只量到了邊緣。欲論證兩方向的跨中反應相同，最低缺少哪項資料？",
+    "options": [
+      "y 向在可比支承、荷載和量測基準下的跨中值",
+      "同一把尺的品牌",
+      "將兩頁試驗圖的座標都改為同一顏色",
+      "只把 y 向邊緣讀值多抄一遍"
+    ],
+    "answer": 0,
+    "solution": "邊緣和跨中在構件上的位置不同，不必具有相同位移。兩向都稱為肋梁也不能自動確認載重和支承完全一致。若要比較跨中，應取得另一方向相當位置的資料，並核對量測基準和可比較條件。直接交換位置會改變所要比較的物理量。",
+    "explanation": "邊緣和跨中在構件上的位置不同，不必具有相同位移。兩向都稱為肋梁也不能自動確認載重和支承完全一致。若要比較跨中，應取得另一方向相當位置的資料，並核對量測基準和可比較條件。直接交換位置會改變所要比較的物理量。",
+    "optionExplanations": [
+      "正確：須補齊對稱或可比測點的數據。",
+      "設備品牌不能補資料。",
+      "圖面顏色不建立力學相容。",
+      "重抄不會新增跨中量測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Numerical and Experimental Analysis of a Waffle Slab Parking Floor，ASCE 原始量測與分析",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%29SC.1943-5576.0000164"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3162",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3162,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "教學樓板被視為兩條不交疊的側向板條。甲沿一米寬內包含兩條相同肋，乙同寬有三條相同肋，每肋的理想彎曲剛度均相同；只計各肋平行彎曲、不計上板。乙對甲的總剛度比多少？",
+    "options": [
+      "1.00",
+      "2.50",
+      "1.50",
+      "0.667"
+    ],
+    "answer": 2,
+    "solution": "題目已把上板排除，並讓同一方向的肋只按各自相同的剛度平行相加。乙帶有三條、甲有兩條，所以共同的每肋數值在相除時抵銷。若有額外板面作用或不同邊界，這個等份假設就不能直接視為真實的完整板剛度。",
+    "explanation": "題目已把上板排除，並讓同一方向的肋只按各自相同的剛度平行相加。乙帶有三條、甲有兩條，所以共同的每肋數值在相除時抵銷。若有額外板面作用或不同邊界，這個等份假設就不能直接視為真實的完整板剛度。",
+    "optionExplanations": [
+      "雖然每肋相同，條數仍不同。",
+      "這是把兩族數量合併得到的誤比。",
+      "正確：只求指定模型的三除以二。",
+      "把甲乙的比值次序顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rigidity and Strength of Orthotropic Reinforced Concrete Waffle Slabs，ASCE 原始模型試驗",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282000%29126%3A2%28219%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3163",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3163,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "小模型的同一組肋條採未裂矩形截面，兩試片肋高比二比一，肋寬和材料相同且上板不計。指定軸的面外線彈性彎曲剛度比為何？",
+    "options": [
+      "8：1",
+      "4：1",
+      "2：1",
+      "1：1"
+    ],
+    "answer": 0,
+    "solution": "未裂矩形截面在通過形心且平行底寬的軸上，面積二次矩和高度三次方成正比。題設寬、材料及參考軸類型都相同，故其剛度比只保留肋高比的三次方。這不是直接適用於全肋板的組合截面。",
+    "explanation": "未裂矩形截面在通過形心且平行底寬的軸上，面積二次矩和高度三次方成正比。題設寬、材料及參考軸類型都相同，故其剛度比只保留肋高比的三次方。這不是直接適用於全肋板的組合截面。",
+    "optionExplanations": [
+      "正確：二的三次方。",
+      "誤用高度平方。",
+      "只計一次方。",
+      "即使材料同模數也有幾何差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rigidity and Strength of Orthotropic Reinforced Concrete Waffle Slabs，ASCE 原始模型試驗",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282000%29126%3A2%28219%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3164",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3164,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "一份樓板教學圖展示甲乙支承位置不同，但兩向肋的寬、高、距相同。能否把兩圖的反力分布視為必然相同？",
+    "options": [
+      "不能，因相同幾何沒有任何比較價值",
+      "不能，支承位置仍決定外力如何取得平衡",
+      "能，因肋幾何決定所有支點",
+      "能，只要混凝土材料名稱相同"
+    ],
+    "answer": 1,
+    "solution": "支座位置會定義各個受限自由度和可能出現的反力。在肋幾何和材料都相同的情況下，不同支承仍可改變內力及反力的分配。比較之前應保留支點的座標與可約束方向，不能只讀兩個剖面圖中的尺寸。",
+    "explanation": "支座位置會定義各個受限自由度和可能出現的反力。在肋幾何和材料都相同的情況下，不同支承仍可改變內力及反力的分配。比較之前應保留支點的座標與可約束方向，不能只讀兩個剖面圖中的尺寸。",
+    "optionExplanations": [
+      "保留同幾何反而有助控制變因。",
+      "正確：支承條件不由肋尺寸推出。",
+      "支點是獨立的模型輸入。",
+      "同材性不能保證支點相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Numerical and Experimental Analysis of a Waffle Slab Parking Floor，ASCE 原始量測與分析",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%29SC.1943-5576.0000164"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3165",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3165,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "井字樓板假想四格的相同監測荷載是 2 kN／格。分析者只圈東側兩格和另兩格中一格，支承受力方向一致。無其他壓力時，圈選區的合力多少？",
+    "options": [
+      "4 kN",
+      "6 kN",
+      "8 kN",
+      "2 kN"
+    ],
+    "answer": 1,
+    "solution": "這個計算只涉及圈選範圍，不是整座樓板。東側有兩格，再加另一格，共三個完整格；其作用大小及方向都相同，因此逐格取相同的二千牛貢獻。另未圈的格雖屬同一樓板，並不納入此項區域合力。",
+    "explanation": "這個計算只涉及圈選範圍，不是整座樓板。東側有兩格，再加另一格，共三個完整格；其作用大小及方向都相同，因此逐格取相同的二千牛貢獻。另未圈的格雖屬同一樓板，並不納入此項區域合力。",
+    "optionExplanations": [
+      "只算東側兩格。",
+      "正確：三格各二千牛。",
+      "包含了未圈選的第四格。",
+      "是單格力而非合力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rigidity and Strength of Orthotropic Reinforced Concrete Waffle Slabs，ASCE 原始模型試驗",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282000%29126%3A2%28219%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3166",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3166,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "研究者用一次停車樓板試驗校核跨中位移。改版模型匹配同一讀數，但未給出其他位置。下列哪一結論最有依據？",
+    "options": [
+      "在該荷載與測點的位移比對較好，未證明其他輸出",
+      "下次改變荷載形狀仍一定逐點吻合",
+      "已驗證整層每點的反力",
+      "一點資料沒用，所以應全部刪除"
+    ],
+    "answer": 0,
+    "solution": "模型與試驗的對照應該明列用的是什麼量、哪個位置以及什麼載重條件。一個跨中讀數的匹配是有限範圍內的資訊，不能替代其他位置或反應的驗證。若想改變荷載形式，需要再說明適用性或取得更多獨立的觀察。",
+    "explanation": "模型與試驗的對照應該明列用的是什麼量、哪個位置以及什麼載重條件。一個跨中讀數的匹配是有限範圍內的資訊，不能替代其他位置或反應的驗證。若想改變荷載形式，需要再說明適用性或取得更多獨立的觀察。",
+    "optionExplanations": [
+      "正確：只主張完成的比對。",
+      "不同荷載分布需要另確認。",
+      "未有所有反力。",
+      "局部驗證仍可有價值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Numerical and Experimental Analysis of a Waffle Slab Parking Floor，ASCE 原始量測與分析",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%29SC.1943-5576.0000164"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3167",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3167,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "課堂在井字肋兩軸各取等效未裂剛度 12 和 8 共同單位。若假想把板網平面旋轉 90°，而報表的全域軸固定，旋轉後的全域 x 向剛度應取原來哪一筆？",
+    "options": [
+      "12，永遠使用原 x 向",
+      "10，取兩軸平均",
+      "8，共用原 y 向數值",
+      "20，兩軸合計"
+    ],
+    "answer": 2,
+    "solution": "板網的方向性隨實體轉動，報表坐標則由題設保持原方向。旋轉一個直角後，原來的另一族肋會和全域 x 向平行。沒有任何材料性質更換，也無須加入中間角度的組合公式，只要重新對照兩族與全域軸。",
+    "explanation": "板網的方向性隨實體轉動，報表坐標則由題設保持原方向。旋轉一個直角後，原來的另一族肋會和全域 x 向平行。沒有任何材料性質更換，也無須加入中間角度的組合公式，只要重新對照兩族與全域軸。",
+    "optionExplanations": [
+      "保留了轉動之前對應。",
+      "平均會抹去方向資訊。",
+      "正確：旋轉後 x 對到原 y。",
+      "題目未求雙向總值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rigidity and Strength of Orthotropic Reinforced Concrete Waffle Slabs，ASCE 原始模型試驗",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282000%29126%3A2%28219%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3168",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3168,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "紙上模型在一個肋交點前、後畫出水平剪力，對同一方向記為 12、19 kN。若假設這段唯一外加作用來自一條相交肋，該肋的合力大小多少？",
+    "options": [
+      "12 kN",
+      "19 kN",
+      "31 kN",
+      "7 kN"
+    ],
+    "answer": 3,
+    "solution": "將交點周圍割出作小自由體，兩端剪力應按左、右切面的方向以相反符號寫入。它們在整段中相差七千牛，所以唯一外加力需要補上這個差額。這是兩截面間的合力，並非求交會區內所有局部應力。",
+    "explanation": "將交點周圍割出作小自由體，兩端剪力應按左、右切面的方向以相反符號寫入。它們在整段中相差七千牛，所以唯一外加力需要補上這個差額。這是兩截面間的合力，並非求交會區內所有局部應力。",
+    "optionExplanations": [
+      "只使用前方截面。",
+      "只使用後方截面。",
+      "把兩切面作用看成同向。",
+      "正確：取十九和十二的差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rigidity and Strength of Orthotropic Reinforced Concrete Waffle Slabs，ASCE 原始模型試驗",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282000%29126%3A2%28219%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3169",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3169,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "井字肋樓板的教學觀測，某測點在兩族肋交會處。報表將該讀值稱為「兩方向的位移總和」。若實際只量交點的單一鉛直位移，應如何修正？",
+    "options": [
+      "把讀值除二分給兩族",
+      "改記成兩方向的肋內力",
+      "保留交點同一坐標的鉛直讀值，不當成兩個數值加總",
+      "同一點的讀值總要乘二"
+    ],
+    "answer": 2,
+    "solution": "交點在物理空間裡有一個鉛直座標，即使有兩族肋到達該點，也不表示一支量表會同時輸出兩筆鉛直向位移。若模型需要各族的相對轉動或力分配，應定義新的量測變量。單點讀值只按原定義使用。",
+    "explanation": "交點在物理空間裡有一個鉛直座標，即使有兩族肋到達該點，也不表示一支量表會同時輸出兩筆鉛直向位移。若模型需要各族的相對轉動或力分配，應定義新的量測變量。單點讀值只按原定義使用。",
+    "optionExplanations": [
+      "單點位移不是可均分的力。",
+      "位移不能直接改稱為肋內力。",
+      "正確：共同交點只量到一筆指定分量。",
+      "重複一次不增加資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Numerical and Experimental Analysis of a Waffle Slab Parking Floor，ASCE 原始量測與分析",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%29SC.1943-5576.0000164"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3170",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3170,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "樓板課堂示意一組 x 向肋各自跨度 4 m，另一組 y 向肋跨度 6 m。兩支等效簡支肋皆不計分布荷載，僅於跨中受到相同集中力；若 EI 相同且只比跨中彎矩，較長者的比值如何？",
+    "options": [
+      "1.00 倍",
+      "0.667 倍",
+      "1.50 倍",
+      "3.375 倍"
+    ],
+    "answer": 2,
+    "solution": "兩支理想簡支構件在跨中集中受力時，每個支承各承受一半總力。跨中彎矩等於其中一側反力乘半跨度，因此和跨度一次方成正比。跨中撓度常涉及跨度的三次方，但題目明確只問靜力彎矩，所以不能使用該倍率。",
+    "explanation": "兩支理想簡支構件在跨中集中受力時，每個支承各承受一半總力。跨中彎矩等於其中一側反力乘半跨度，因此和跨度一次方成正比。跨中撓度常涉及跨度的三次方，但題目明確只問靜力彎矩，所以不能使用該倍率。",
+    "optionExplanations": [
+      "相同集中力未使力臂相同。",
+      "顛倒較長者和較短者。",
+      "正確：六公尺除四公尺。",
+      "誤用跨度三次方。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rigidity and Strength of Orthotropic Reinforced Concrete Waffle Slabs，ASCE 原始模型試驗",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282000%29126%3A2%28219%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3171",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3171,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "理想井字肋樓板的一條量線穿過兩個相鄰肋交點。兩點距離 0.4 m，鉛直位移讀到 0.2 和 1.0 mm。在小位移下兩點間平均側傾量值是多少？",
+    "options": [
+      "0.0008 rad",
+      "2 rad",
+      "0.003 rad",
+      "0.002 rad"
+    ],
+    "answer": 3,
+    "solution": "以公尺表示兩高度的差是零點零零零八，再除兩點的水平距離零點四，即為連線的平均斜率。小角度時可將它近似成弧度。本題不是從一條量線判定整塊板某點的局部曲率，也不等同交點的鉸接轉角。",
+    "explanation": "以公尺表示兩高度的差是零點零零零八，再除兩點的水平距離零點四，即為連線的平均斜率。小角度時可將它近似成弧度。本題不是從一條量線判定整塊板某點的局部曲率，也不等同交點的鉸接轉角。",
+    "optionExplanations": [
+      "僅將位移差換成公尺。",
+      "長度換算差一千倍。",
+      "誤將讀數相加。",
+      "正確：把零點八毫米換公尺後除零點四。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Numerical and Experimental Analysis of a Waffle Slab Parking Floor，ASCE 原始量測與分析",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%29SC.1943-5576.0000164"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3172",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3172,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "從連續井字樓板的反力圖看，甲模型於交點放集中載重，乙在同一區域均布較小的壓力，兩者總力相同。能否因合力相同就把內力圖視為相同？",
+    "options": [
+      "不能，任何均布荷載皆不可換成合力",
+      "能，只要總力同為向下",
+      "能，兩模型各有兩族肋",
+      "不能，局部內力還取決於空間載重分布與切面"
+    ],
+    "answer": 3,
+    "solution": "整體平衡可用等效合力處理某些量，但局部截面只會看到其自由體範圍內的荷載。集中與分布荷載在不同肋區的累積方式未必一樣，因此不能把相同總量當成相同局部內力。必要時還得保留作用位置及方向。",
+    "explanation": "整體平衡可用等效合力處理某些量，但局部截面只會看到其自由體範圍內的荷載。集中與分布荷載在不同肋區的累積方式未必一樣，因此不能把相同總量當成相同局部內力。必要時還得保留作用位置及方向。",
+    "optionExplanations": [
+      "整體合力統計仍可使用。",
+      "同方向同合量尚不充分。",
+      "肋族數沒有指定荷載分布。",
+      "正確：局部截面對載重位置可能敏感。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Numerical and Experimental Analysis of a Waffle Slab Parking Floor，ASCE 原始量測與分析",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%29SC.1943-5576.0000164"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3173",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3173,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "紙上樓板模型將一平方米投影內的混凝土體積拆成上板 0.08 m³、甲肋 0.04 m³、乙肋 0.03 m³；兩組肋合計重複列入其交點 0.01 m³，上板沒有重複。實際混凝土總體積是多少？",
+    "options": [
+      "0.16 m³",
+      "0.14 m³",
+      "0.13 m³",
+      "0.15 m³"
+    ],
+    "answer": 1,
+    "solution": "上板和兩族肋的標示體積先合算，但在交點同一小塊材料同時被兩行列帳。為使這塊只計一次，應從合算量扣掉其中一份交點體積，得到零點一四立方公尺；若再扣第二次，就把實際存在的交點刪掉了。",
+    "explanation": "上板和兩族肋的標示體積先合算，但在交點同一小塊材料同時被兩行列帳。為使這塊只計一次，應從合算量扣掉其中一份交點體積，得到零點一四立方公尺；若再扣第二次，就把實際存在的交點刪掉了。",
+    "optionExplanations": [
+      "誤把該交點再加入一次。",
+      "正確：各項加總後補正一次重複。",
+      "扣除兩次。",
+      "保留兩次交點體積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rigidity and Strength of Orthotropic Reinforced Concrete Waffle Slabs，ASCE 原始模型試驗",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282000%29126%3A2%28219%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3174",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3174,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "同一份井字肋試驗攝影記錄兩條相鄰量線，第一條是肋底，第二條是上板面。在相同時刻讀到不同量，是否可以僅據不同讀值就認定儀器失準？",
+    "options": [
+      "可以，因兩個位置都屬一棟樓",
+      "不行，所有儀器永遠不需校準",
+      "可以，只要兩讀值有差異即應刪除其一",
+      "不行，兩條量線在不同部位，可能本來就讀不同變形"
+    ],
+    "answer": 3,
+    "solution": "不同高度或構件表面的讀值，要先核對兩者原本是否預期具有同樣的物理量。樓板彎曲時上下部位可能有不一樣的局部運動，這不排除誤差的可能，但不能用差異本身證明設備有錯，還可另與校準資料對照。",
+    "explanation": "不同高度或構件表面的讀值，要先核對兩者原本是否預期具有同樣的物理量。樓板彎曲時上下部位可能有不一樣的局部運動，這不排除誤差的可能，但不能用差異本身證明設備有錯，還可另與校準資料對照。",
+    "optionExplanations": [
+      "共用一構築物不能保證同讀值。",
+      "必要時仍須檢查校準。",
+      "沒有可證明應完全相同的假設。",
+      "正確：先分辨位置差異與設備誤差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Numerical and Experimental Analysis of a Waffle Slab Parking Floor，ASCE 原始量測與分析",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%29SC.1943-5576.0000164"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3175",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3175,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "課堂兩個井字肋模型的同一觀測點外力從零增至 12 kN。甲終點位移 2 mm，乙 3 mm。若兩者皆為線性曲線，單問兩組外力作功差量的絕對值。",
+    "options": [
+      "30 J",
+      "6 J",
+      "18 J",
+      "12 J"
+    ],
+    "answer": 1,
+    "solution": "在力為縱軸、位移為橫軸的圖上，兩組曲線下區域都是三角形。甲輸入功為十二千牛乘二毫米的一半，乙用三毫米，分別為十二與十八焦耳。題名問差量而非任一單值或合計，故只取六焦耳。",
+    "explanation": "在力為縱軸、位移為橫軸的圖上，兩組曲線下區域都是三角形。甲輸入功為十二千牛乘二毫米的一半，乙用三毫米，分別為十二與十八焦耳。題名問差量而非任一單值或合計，故只取六焦耳。",
+    "optionExplanations": [
+      "加總而不是取差。",
+      "正確：用共同終力乘位移差再折半。",
+      "是乙的全部作功。",
+      "是甲的全部作功。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Numerical and Experimental Analysis of a Waffle Slab Parking Floor，ASCE 原始量測與分析",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%29SC.1943-5576.0000164"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3176",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3176,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "會議圖稱「兩族肋梁交點很密，因此一定用等厚各向同性板表示」。最需核對何項證據？",
+    "options": [
+      "使用等厚板是否比較快畫",
+      "兩族名稱是否剛好同字數",
+      "兩方向是否充分具備相近等效性，以及模型要預測的量",
+      "兩族的線條顏色是否相同"
+    ],
+    "answer": 2,
+    "solution": "肋距密度是幾何特徵，無論是否很密，都要另外比較剛度方向和荷載反應。等效各向同性會預設不同方位的材料描述等效，應明列依何種試驗或目標作該近似。若用途是局部肋交點內力，還要特別檢查簡化是否遺失必要資料。",
+    "explanation": "肋距密度是幾何特徵，無論是否很密，都要另外比較剛度方向和荷載反應。等效各向同性會預設不同方位的材料描述等效，應明列依何種試驗或目標作該近似。若用途是局部肋交點內力，還要特別檢查簡化是否遺失必要資料。",
+    "optionExplanations": [
+      "繪圖方便不證明效力。",
+      "名稱長度不提供量測資訊。",
+      "正確：密度不等於方向性或模型能力。",
+      "圖面顏色沒有剛度資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rigidity and Strength of Orthotropic Reinforced Concrete Waffle Slabs，ASCE 原始模型試驗",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282000%29126%3A2%28219%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3177",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3177,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "教學井字樓板將兩條正交相交梁的各別反力命名為「甲族 15 kN、乙族 8 kN」，但兩個反力皆朝上。若只求兩路合反力大小，答案為何？",
+    "options": [
+      "23 kN",
+      "7 kN",
+      "15 kN",
+      "17 kN"
+    ],
+    "answer": 0,
+    "solution": "兩組肋的平面軸線雖互相垂直，但題目問的是它們共同提供的反力方向。兩股反力均沿同一鉛直正軸，故直接把八和十五加總。不能因支承線在平面成直角，就把實際向上的兩股合力當成互相垂直。",
+    "explanation": "兩組肋的平面軸線雖互相垂直，但題目問的是它們共同提供的反力方向。兩股反力均沿同一鉛直正軸，故直接把八和十五加總。不能因支承線在平面成直角，就把實際向上的兩股合力當成互相垂直。",
+    "optionExplanations": [
+      "正確：同一方向的反力直接加總。",
+      "把兩股同向力當成反向。",
+      "未納入第二路。",
+      "錯以為兩道反力方向互相垂直。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rigidity and Strength of Orthotropic Reinforced Concrete Waffle Slabs，ASCE 原始模型試驗",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282000%29126%3A2%28219%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3178",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3178,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "正交井字肋樓板｜梁格模型與方向量測",
+    "question": "圖上甲族肋的方向沿東西，乙族沿南北。教學模型把東西向的支承線稱作「承受東西方向的彎曲」。若只知道支承線畫法，如何判讀？",
+    "options": [
+      "仍須查方向所指是構件跨度軸、取矩軸，或支承線，三者不是同一定義",
+      "支承線不必看，彎矩一律沿鉛直",
+      "只要三個詞都叫東西向就視為相同",
+      "肋方向一定與所有力矩向量平行"
+    ],
+    "answer": 0,
+    "solution": "平面線圖的方向可能描述相鄰支座沿何方向排布，也可能說構件跨越哪個方向。彎矩則是繞某一軸的作用，未必沿梁的跨度線。讀取題目以前應先把三條方向各自標出，避免將圖紙上相同方位的用語混作同一物理方向。",
+    "explanation": "平面線圖的方向可能描述相鄰支座沿何方向排布，也可能說構件跨越哪個方向。彎矩則是繞某一軸的作用，未必沿梁的跨度線。讀取題目以前應先把三條方向各自標出，避免將圖紙上相同方位的用語混作同一物理方向。",
+    "optionExplanations": [
+      "正確：分開幾何線和彎矩軸的定義。",
+      "鉛直向荷載也可造成水平軸的矩。",
+      "相同用語可能修飾不同對象。",
+      "構件方向不能決定所有取矩軸。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rigidity and Strength of Orthotropic Reinforced Concrete Waffle Slabs，ASCE 原始模型試驗",
+        "url": "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9445%282000%29126%3A2%28219%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
