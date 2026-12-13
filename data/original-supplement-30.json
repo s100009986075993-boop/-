@@ -3706,5 +3706,3729 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5392",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5392,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：槽口與收邊",
+    "question": "櫃門樣件採 Rockler 示範的開槽式預編藤網，不是背面釘固。哪個剖面能執行圖說？",
+    "options": [
+      "藤網墊於門框背面，環槽留空",
+      "網片停在槽內緣，壓條只封空槽",
+      "壓條鋪在框面，網片停在淨口",
+      "藤網邊進入環槽，由壓條楔住"
+    ],
+    "answer": 3,
+    "solution": "開槽式的關鍵是網邊與壓條共用一道封閉周槽，並由壓條把網邊壓持在槽裡。若網片留在槽外，即使正面有一條外觀相近的飾線，也沒有完成該固定剖面。圖說與樣件至少要對讀開口、網邊和壓條位置。",
+    "explanation": "開槽式的關鍵是網邊與壓條共用一道封閉周槽，並由壓條把網邊壓持在槽裡。若網片留在槽外，即使正面有一條外觀相近的飾線，也沒有完成該固定剖面。圖說與樣件至少要對讀開口、網邊和壓條位置。",
+    "optionExplanations": [
+      "背貼可能是另一工法，不是本圖",
+      "空槽有壓條卻未抓住網邊",
+      "表面飾線不能代替槽內楔固",
+      "正確：網邊進槽才由壓條固定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rockler：藤網櫃門實作與槽內固定",
+        "url": "https://www.rockler.com/learn/Cane-Webbing-Cabinet-Plan"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5393",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5393,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：槽口與收邊",
+    "question": "工場依 HH Perkins 槽內固定說明驗收更換中的櫃門框。網尚未入槽，哪種情況應先停止組裝？",
+    "options": [
+      "槽邊已修光，輪廓連續",
+      "槽底有斷藤和凸起的舊膠",
+      "開口折角已按樣件修鈍",
+      "槽中仍可看見清潔的木材"
+    ],
+    "answer": 1,
+    "solution": "更換時，殘藤和硬化膠團可能佔去有效槽深與槽寬，使壓條局部抬高或固定不均。先整理到乾淨、平順並比對槽截面，再試網片和壓條。把異物壓平或用加膠遮掩無法恢復原來的配合空間。",
+    "explanation": "更換時，殘藤和硬化膠團可能佔去有效槽深與槽寬，使壓條局部抬高或固定不均。先整理到乾淨、平順並比對槽截面，再試網片和壓條。把異物壓平或用加膠遮掩無法恢復原來的配合空間。",
+    "optionExplanations": [
+      "連續修光輪廓是正常準備成果",
+      "正確：殘物改變可用槽形，應先清除",
+      "接觸邊修鈍可避免傷網",
+      "乾淨木材不是須停工的缺失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HH Perkins：藤編網與藤芯壓條製作說明",
+        "url": "https://hhperkins.com/blogs/news/how-to-install-cane-webbing-and-reed-spline-in-a-chair"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5394",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5394,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：標示判讀",
+    "question": "進料表把 HH Perkins 傳統八角編 Fine 1/2″ 註記為「每個空孔的淨寬正好 1/2″」。應怎麼修正？",
+    "options": [
+      "它是斜交藤條露出的總寬",
+      "它是指定圖樣相鄰孔中心距",
+      "它是成卷素材的名義厚度",
+      "它是安裝環槽的標準槽寬"
+    ],
+    "answer": 1,
+    "solution": "這個系列以相鄰編孔的中心點間距表示所稱的半英寸尺寸，不是淨孔寬。藤條自身佔有寬度，而且八角形孔也有不同量測方向。若圖說另要求視線或開孔效果，要在實際樣片上定義及檢查。",
+    "explanation": "這個系列以相鄰編孔的中心點間距表示所稱的半英寸尺寸，不是淨孔寬。藤條自身佔有寬度，而且八角形孔也有不同量測方向。若圖說另要求視線或開孔效果，要在實際樣片上定義及檢查。",
+    "optionExplanations": [
+      "藤條寬度不是該網規格的量測點",
+      "正確：與原廠傳統八角編量測方式相符",
+      "卷材厚度與編孔中心距不同",
+      "槽寬按壓條與槽組合另核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HH Perkins：藤編網與藤芯壓條製作說明",
+        "url": "https://hhperkins.com/blogs/news/how-to-install-cane-webbing-and-reed-spline-in-a-chair"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5395",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5395,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：槽口與收邊",
+    "question": "同樣做槽內藤網，一款供應商表指定 3/16″ 槽對應 #8，另一款包裝只印 #8。如何核可替代品？",
+    "options": [
+      "核對線長後削窄既有全部門槽",
+      "核對色澤後用較厚膠層補配",
+      "要求替代品槽寬對照並試裝實網",
+      "只對比兩家標籤的壓條型號"
+    ],
+    "answer": 2,
+    "solution": "壓條編號可能因廠牌不同而變，同號不能當成通用斷面。這個接口還包含網片厚度及入槽後的組合，所以先用替代供應商的槽寬對照，再拿實際門框樣段、藤網與壓條確認可齊平、可固定。",
+    "explanation": "壓條編號可能因廠牌不同而變，同號不能當成通用斷面。這個接口還包含網片厚度及入槽後的組合，所以先用替代供應商的槽寬對照，再拿實際門框樣段、藤網與壓條確認可齊平、可固定。",
+    "optionExplanations": [
+      "未試替代件就動全部門框會放大返工",
+      "顏色和膠層不是斷面配合證據",
+      "正確：跨廠不能只看號碼，組件試裝必要",
+      "無證據說明兩個同號斷面相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Amid Wicker：藤網及壓條選尺寸指南",
+        "url": "https://amidwicker.com/size-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5396",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5396,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：網片裁配",
+    "question": "指定 Amid Wicker 的背釘式做法，每一邊搭接至少 1″。背面開口最大實量 17×25″，方向已定。哪張料片正好達最小尺寸？",
+    "options": [
+      "19×27″",
+      "19×26″",
+      "17×25″",
+      "18×26″"
+    ],
+    "answer": 0,
+    "solution": "要求是上、下、左、右每個邊各一英寸，並非每個方向尺寸只加一英寸。實量開口的兩軸分別各加兩英寸，得到十九乘二十七英寸。這是料片下限，不等於完成面可見範圍，也未計其他施工耗料。",
+    "explanation": "要求是上、下、左、右每個邊各一英寸，並非每個方向尺寸只加一英寸。實量開口的兩軸分別各加兩英寸，得到十九乘二十七英寸。這是料片下限，不等於完成面可見範圍，也未計其他施工耗料。",
+    "optionExplanations": [
+      "正確：兩個方向各加足兩側搭接",
+      "長向少一英寸，無法兩端均足",
+      "等同淨口，未留下釘固搭接",
+      "兩軸中心置放時只剩每側半英寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Amid Wicker：框式、平板及玻璃框櫃門藤網施工",
+        "url": "https://amidwicker.com/guides/how-to-cane-a-cabinet-door"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5397",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5397,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：工序查核",
+    "question": "櫃門藤片依 Amid Wicker 的背釘示範作防斜覆核；濕料已固定完四邊中心，尚未封邊。正面看橫紋走偏，如何處理？",
+    "options": [
+      "切除露出的橫藤，再保留其餘網片",
+      "先封飾條，乾透後靠收縮校正",
+      "沿正面孔隙塗膠，把斜紋壓牢",
+      "從背面鬆開局部釘位後拉正再固定"
+    ],
+    "answer": 3,
+    "solution": "中心固定後要從正面檢查編紋是否方正，不能以背面覆蓋後看不到釘子作為完工標準。飾條未封以前可以調整局部釘位，順著框邊校正編紋再固定。收縮能拉緊，不保證把已經固定的斜紋改正。",
+    "explanation": "中心固定後要從正面檢查編紋是否方正，不能以背面覆蓋後看不到釘子作為完工標準。飾條未封以前可以調整局部釘位，順著框邊校正編紋再固定。收縮能拉緊，不保證把已經固定的斜紋改正。",
+    "optionExplanations": [
+      "裁掉編條會破壞既有編織",
+      "收縮不是已偏編紋的校正程序",
+      "表面膠會干擾外觀且不消除幾何偏差",
+      "正確：在遮住固定點前校正編紋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Amid Wicker：框式、平板及玻璃框櫃門藤網施工",
+        "url": "https://amidwicker.com/guides/how-to-cane-a-cabinet-door"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5398",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5398,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：表面驗收",
+    "question": "兩片背釘櫃門均採標示有光澤正面的天然藤片。門框現在正面朝下放在布上；放下藤片時哪個方向符合 Amid Wicker 示範？",
+    "options": [
+      "藤片有光澤面朝操作者",
+      "藤片有光澤面朝工作檯",
+      "藤片反面背向門框且朝檯",
+      "依藤片卷曲方向而不看正反"
+    ],
+    "answer": 1,
+    "solution": "開門日常看到的是框的正面。桌上門框正面朝下，放進框內的網片也要讓指定的外觀面朝下，裝立才會朝外。這是相對位置判讀，不能誤把操作人當成成品觀看位置；批量前可翻回正面核對。",
+    "explanation": "開門日常看到的是框的正面。桌上門框正面朝下，放進框內的網片也要讓指定的外觀面朝下，裝立才會朝外。這是相對位置判讀，不能誤把操作人當成成品觀看位置；批量前可翻回正面核對。",
+    "optionExplanations": [
+      "此時朝操作者的是成品背向",
+      "正確：網片指定正面與門框正面同向",
+      "題設指定光澤面朝外，不能翻反",
+      "卷材暫時捲曲無法識別面向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Amid Wicker：框式、平板及玻璃框櫃門藤網施工",
+        "url": "https://amidwicker.com/guides/how-to-cane-a-cabinet-door"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5399",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5399,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：材料選擇",
+    "question": "茶水間有自然藤材但櫃門被要求不能透看到架上雜物。使用 Maison Douineau 供應範圍，哪一選樣保留藤材又對應要求？",
+    "options": [
+      "採孔較大的方格自然藤網",
+      "無開孔的封閉式藤編樣",
+      "換更細規格的開放八角網",
+      "用半漂白開孔網當遮蔽層"
+    ],
+    "answer": 1,
+    "solution": "這個要求要區分孔型、孔大小與顏色。供應商的封閉式自然藤編沒有開孔，可在樣門驗證所需遮蔽；較小的孔、半漂白或同樣材質並不能將開放網變成閉面。核可時也不需虛稱它具有某種定量通風能力。",
+    "explanation": "這個要求要區分孔型、孔大小與顏色。供應商的封閉式自然藤編沒有開孔，可在樣門驗證所需遮蔽；較小的孔、半漂白或同樣材質並不能將開放網變成閉面。核可時也不需虛稱它具有某種定量通風能力。",
+    "optionExplanations": [
+      "大孔方格仍可透見",
+      "正確：封閉編法針對透見問題",
+      "細孔仍是開孔",
+      "漂白改色，不把孔遮住"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Maison Douineau：天然藤編網規格、使用及保養",
+        "url": "https://www.maison-douineau.com/en/49-rattan-weaving-webbing"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5400",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5400,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：網片裁配",
+    "question": "兩扇並列櫃門需要讓有方向性的方格藤網看起來一致。按 Amid Wicker 做同卷排樣，哪項紀錄最能直接確認？",
+    "options": [
+      "記錄裁切時間及兩扇門外尺寸",
+      "記錄兩片單重及背邊藏釘數",
+      "記錄相鄰料片取向及各自上緣",
+      "記錄每捲色名及施工人員姓名"
+    ],
+    "answer": 2,
+    "solution": "天然藤網可能有卷間色差，方向性編紋更可能隨料片旋轉而改變相對效果。同一卷相鄰部位取兩片，再在背面標各自上緣，可同時避免錯配和安裝時翻轉方向。僅寫同色名不能重建當時的排樣。",
+    "explanation": "天然藤網可能有卷間色差，方向性編紋更可能隨料片旋轉而改變相對效果。同一卷相鄰部位取兩片，再在背面標各自上緣，可同時避免錯配和安裝時翻轉方向。僅寫同色名不能重建當時的排樣。",
+    "optionExplanations": [
+      "裁切時刻與門尺寸不是方向證據",
+      "重量與釘數不代表取向",
+      "正確：同卷、相鄰與上緣可重建匹配",
+      "色名不能排除卷間差和轉向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Amid Wicker：框式、平板及玻璃框櫃門藤網施工",
+        "url": "https://amidwicker.com/guides/how-to-cane-a-cabinet-door"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5401",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5401,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：工序查核",
+    "question": "依 HH Perkins 的同一份槽內工法安排天然藤網與藤芯壓條前處理。哪個工序卡符合其品項區別？",
+    "options": [
+      "藤網約十五分鐘，壓條約三小時",
+      "兩者都依藤網處理約三小時",
+      "兩者都依壓條處理約十五分鐘",
+      "藤網約三小時，壓條約十五分鐘"
+    ],
+    "answer": 3,
+    "solution": "該指南把編好的藤片與芯材壓條分開處理，前者約三小時而後者約十五分鐘。兩種材料都可能需要柔化，但並非同一厚度與工件形態，不能直接互套；若換品牌或用聚乙烯仿藤，則重新確認適用說明。",
+    "explanation": "該指南把編好的藤片與芯材壓條分開處理，前者約三小時而後者約十五分鐘。兩種材料都可能需要柔化，但並非同一厚度與工件形態，不能直接互套；若換品牌或用聚乙烯仿藤，則重新確認適用說明。",
+    "optionExplanations": [
+      "兩個時數被對調",
+      "把網片的時數錯給壓條",
+      "將壓條短時數錯給藤網",
+      "正確：同一文件內明確區分兩種工件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HH Perkins：藤編網與藤芯壓條製作說明",
+        "url": "https://hhperkins.com/blogs/news/how-to-install-cane-webbing-and-reed-spline-in-a-chair"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5402",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5402,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：框材界面",
+    "question": "未封邊的平板 MDF 櫃門已形成圖說開口，準備貼合濕藤片。依 Amid Wicker 指南首先處理哪個界面？",
+    "options": [
+      "以背面飾條包住濕切邊，延長潮濕",
+      "讓裸切邊吸水，待藤片後方乾燥",
+      "先封妥裸露切邊，並吸去藤片滴水",
+      "只處理門板整面烤漆，不封切口"
+    ],
+    "answer": 2,
+    "solution": "中密度纖維板的裸切邊比原成品表面更容易因水分膨起。指引把封閉切邊與吸掉藤片多餘水分分成兩個控制點；即使藤片需要濕潤來整形，也不等於可以讓水堆積在未處理的板材接口。",
+    "explanation": "中密度纖維板的裸切邊比原成品表面更容易因水分膨起。指引把封閉切邊與吸掉藤片多餘水分分成兩個控制點；即使藤片需要濕潤來整形，也不等於可以讓水堆積在未處理的板材接口。",
+    "optionExplanations": [
+      "飾條遮蔽不能阻止被困水分",
+      "裸切邊吸水會增加膨脹風險",
+      "正確：先保護開口切邊並減少接觸水",
+      "原板面已有漆不代表新切口已封"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Amid Wicker：框式、平板及玻璃框櫃門藤網施工",
+        "url": "https://amidwicker.com/guides/how-to-cane-a-cabinet-door"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5403",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5403,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：框材界面",
+    "question": "平板櫃門先在工場圖上新增藤網開口，舊鉸杯及螺釘預計保留。哪一張疊圖應列入放行紀錄？",
+    "options": [
+      "開口輪廓與鉸杯、螺釘區的疊合圖",
+      "門上緣及相鄰檯面高度的疊合圖",
+      "網片經緯線和門板中心線的疊合圖",
+      "飾條外色與牆面色票的疊合圖"
+    ],
+    "answer": 0,
+    "solution": "改平板門時，開口不能吃到鉸杯或任何既有螺釘區。僅以正面等寬邊框設計，可能完全看不到背面的五金空間。把開口輪廓和背面的部件位置在同一座標下查核，才知道所選造型能否在這片門上實作。",
+    "explanation": "改平板門時，開口不能吃到鉸杯或任何既有螺釘區。僅以正面等寬邊框設計，可能完全看不到背面的五金空間。把開口輪廓和背面的部件位置在同一座標下查核，才知道所選造型能否在這片門上實作。",
+    "optionExplanations": [
+      "正確：直接看得到切口是否干涉五金",
+      "標高無法辨明同扇門背面干涉",
+      "網紋定向不能核出背面五金",
+      "色票只供外觀確認"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Amid Wicker：框式、平板及玻璃框櫃門藤網施工",
+        "url": "https://amidwicker.com/guides/how-to-cane-a-cabinet-door"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5404",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5404,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：槽口與收邊",
+    "question": "藤網背釘式樣經修邊後，背面仍見齊排釘頭和切尾；框正面正常。依 Amid Wicker 樣式哪個工序尚未完成？",
+    "options": [
+      "於釘頭之間另切夾條環槽",
+      "把同一根飾條移至門扇正面",
+      "在釘固邊上覆薄修邊條",
+      "在中央編孔貼閉孔補片"
+    ],
+    "answer": 2,
+    "solution": "背釘式的薄條位於背面的釘固線及裁切尾端上方，既把接合痕跡藏起，也可拘束末端避免鬆散。正面外觀正常不代表這道工序不需要。覆條不是前面用來改變紋路的飾線，也不需改成另一種環槽工法。",
+    "explanation": "背釘式的薄條位於背面的釘固線及裁切尾端上方，既把接合痕跡藏起，也可拘束末端避免鬆散。正面外觀正常不代表這道工序不需要。覆條不是前面用來改變紋路的飾線，也不需改成另一種環槽工法。",
+    "optionExplanations": [
+      "混用不同固定剖面不是原示範",
+      "遮不住背面釘固界面",
+      "正確：薄條位置與背釘和線頭重合",
+      "編孔中央與邊緣磨散無關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Amid Wicker：框式、平板及玻璃框櫃門藤網施工",
+        "url": "https://amidwicker.com/guides/how-to-cane-a-cabinet-door"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5405",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5405,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：工序查核",
+    "question": "在對照做法樣冊，看到 HH Perkins 槽內安裝與 Maison Douineau 槽內插壓條指引。哪個「多餘藤網裁除」記錄最符合各自流程？",
+    "options": [
+      "兩者都在壓條入槽前裁至齊槽",
+      "前者在壓條入槽後，後者在入槽前",
+      "前者在壓條入槽前，後者在入槽後",
+      "兩者都待完全乾燥後才下料"
+    ],
+    "answer": 2,
+    "solution": "兩份原廠指引不能拼成一份通則：前者說明先去除槽外多餘藤絲，再入膠及安裝壓條；後者列出入膠壓條後再平齊修尾。重要的是同一組件依同一套經確認的方法，並由樣件證明網邊未被裁得太短。",
+    "explanation": "兩份原廠指引不能拼成一份通則：前者說明先去除槽外多餘藤絲，再入膠及安裝壓條；後者列出入膠壓條後再平齊修尾。重要的是同一組件依同一套經確認的方法，並由樣件證明網邊未被裁得太短。",
+    "optionExplanations": [
+      "未反映後者是入槽後修尾",
+      "把兩份順序都倒置",
+      "正確：正確讀出兩份指南各自順序",
+      "原廠流程沒有共同要求全乾才裁"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HH Perkins：藤編網與藤芯壓條製作說明",
+        "url": "https://hhperkins.com/blogs/news/how-to-install-cane-webbing-and-reed-spline-in-a-chair"
+      },
+      {
+        "title": "Maison Douineau：天然藤編網規格、使用及保養",
+        "url": "https://www.maison-douineau.com/en/49-rattan-weaving-webbing"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5406",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5406,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：網片裁配",
+    "question": "淨開口相同的兩面藤網櫃門，各需沿卷長取 21″、沿卷寬取 16″。販售卷寬 28″，紋理禁止旋轉；另規定整單保留 3″ 供頭尾整修。理論最少取多長？",
+    "options": [
+      "24″",
+      "35″",
+      "45″",
+      "42″"
+    ],
+    "answer": 2,
+    "solution": "兩片並列會占三十二英寸卷寬，超出二十八英寸，因此只能沿長度前後裁，也不能轉向混排。每片需二十一英寸，兩片共四十二英寸，再加整單三英寸頭尾料，得到四十五英寸。這是已含題定餘量的淨下限。",
+    "explanation": "兩片並列會占三十二英寸卷寬，超出二十八英寸，因此只能沿長度前後裁，也不能轉向混排。每片需二十一英寸，兩片共四十二英寸，再加整單三英寸頭尾料，得到四十五英寸。這是已含題定餘量的淨下限。",
+    "optionExplanations": [
+      "只足一片及餘量，另一片無處裁",
+      "錯加寬向尺寸且沒有相符排法",
+      "正確：確認不能並排，串接兩片後加餘量",
+      "只有兩片本體，漏了頭尾餘量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Amid Wicker：藤網及壓條選尺寸指南",
+        "url": "https://amidwicker.com/size-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5407",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5407,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：材料選擇",
+    "question": "某櫃面需同時具有真正的孔隙與編織厚薄感。在 Amid Wicker 樣冊，哪種材料不能靠藤紋照片就當成開孔？",
+    "options": [
+      "印開藤紋的自黏平面接觸紙",
+      "薄片樣上可透見的方格藤網",
+      "有開孔的聚乙烯仿藤網",
+      "名為開放織紋的天然藤網"
+    ],
+    "answer": 0,
+    "solution": "藤紋印刷可以模仿表面圖形，但接觸紙仍是連續片材，既不具有網孔也沒有交織截面。較可靠的驗收是用實物反面、剖面或透視檢查孔是否貫通，再分辨是天然藤或合成網；不能以材質照片代替。",
+    "explanation": "藤紋印刷可以模仿表面圖形，但接觸紙仍是連續片材，既不具有網孔也沒有交織截面。較可靠的驗收是用實物反面、剖面或透視檢查孔是否貫通，再分辨是天然藤或合成網；不能以材質照片代替。",
+    "optionExplanations": [
+      "正確：印刷網點沒有實際孔洞",
+      "題設已說可透見，仍需檢孔但不是印紙",
+      "合成也可以具開孔，不能以假藤否定",
+      "天然開放編織有題設孔隙"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Amid Wicker：櫃門藤網與產品材質差異",
+        "url": "https://amidwicker.com/projects/add-cane-to-cabinet-doors"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5408",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5408,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：槽口與收邊",
+    "question": "甲框槽沿四邊同一位置量得 7/32″，只有俯視色樣已通過。這批壓條按 Amid Wicker 自家表應取哪個號數作試裝？",
+    "options": [
+      "#8.5",
+      "#8",
+      "#9",
+      "#9.5"
+    ],
+    "answer": 0,
+    "solution": "供應商以槽的實測寬度選號：三十二分之七英寸對應八點五號，三十二分之七並不是壓條成品外寬保證。先選對其表上的等級，再拿實際藤片與框槽試配；通過色樣也不能取代這一步。",
+    "explanation": "供應商以槽的實測寬度選號：三十二分之七英寸對應八點五號，三十二分之七並不是壓條成品外寬保證。先選對其表上的等級，再拿實際藤片與框槽試配；通過色樣也不能取代這一步。",
+    "optionExplanations": [
+      "正確：表中三十二分之七對應此號",
+      "表中該號為十六分之三英寸槽",
+      "表中該號為四分之一英寸槽",
+      "表中該號為三十二分之九英寸槽"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Amid Wicker：藤網及壓條選尺寸指南",
+        "url": "https://amidwicker.com/size-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5409",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5409,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：表面驗收",
+    "question": "壓條樣件裝好後，藤芯條比鄰接木面略凸，且下一階段會以手觸驗收。HH Perkins 槽內指南下最直接的簽核結論是什麼？",
+    "options": [
+      "讓表面清漆填出相同高程即可",
+      "未達齊平要求，先查槽深、條形與積料",
+      "條芯高處保留，作可見造型線",
+      "落差只要均勻便等於壓持充分"
+    ],
+    "answer": 1,
+    "solution": "壓條頂部應與鄰接木面齊平，不應冒出槽上。高起可能來自槽局部積料、網片折疊過厚或條形不匹配，應分辨成因再修正。這個品質點是固定完成的剖面及觸感，不是顏色或用膠量能判定。",
+    "explanation": "壓條頂部應與鄰接木面齊平，不應冒出槽上。高起可能來自槽局部積料、網片折疊過厚或條形不匹配，應分辨成因再修正。這個品質點是固定完成的剖面及觸感，不是顏色或用膠量能判定。",
+    "optionExplanations": [
+      "塗料無法解決條形配合問題",
+      "正確：原廠要求入槽後齊木面",
+      "題設沒有凸肋造型的替代核可",
+      "均勻凸出仍然不齊平"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HH Perkins：藤編網與藤芯壓條製作說明",
+        "url": "https://hhperkins.com/blogs/news/how-to-install-cane-webbing-and-reed-spline-in-a-chair"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5410",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5410,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：框材界面",
+    "question": "框式門背面平貼藤片的樣門，從正面看見原木芯板槽留下影線；實物尚未量產。依 Amid Wicker 指引，業主要求保留背面平貼做法但不要影線時，何者最直接？",
+    "options": [
+      "把原板槽改作更寬的外露陰角",
+      "增加背飾條寬度而維持空槽",
+      "令濕藤片在槽口處推成凹折",
+      "樣件以相容薄木條填舊槽再送審"
+    ],
+    "answer": 3,
+    "solution": "平貼背釘的網面在框背面，正面仍可能看到原本容納芯板的空槽。原廠這種做法可另外以薄木條填舊槽，並維持原有非結構的背面平貼接口；比較樣件即可確認陰影線是否消失，不必把固定方式偷換成楔條。",
+    "explanation": "平貼背釘的網面在框背面，正面仍可能看到原本容納芯板的空槽。原廠這種做法可另外以薄木條填舊槽，並維持原有非結構的背面平貼接口；比較樣件即可確認陰影線是否消失，不必把固定方式偷換成楔條。",
+    "optionExplanations": [
+      "放大空槽可能強調陰影",
+      "正面影線不因背飾條變寬而消失",
+      "把網折入舊槽會偏離指定背平貼",
+      "正確：處理造成陰影的原槽又保留背貼"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Amid Wicker：框式、平板及玻璃框櫃門藤網施工",
+        "url": "https://amidwicker.com/guides/how-to-cane-a-cabinet-door"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5411",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5411,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：材料選擇",
+    "question": "室內樣品列把天然藤片與產品頁標明「不必浸水」的聚乙烯仿藤網列為可互換，工場打算沿用天然藤暫濕程序。如何核發材料替換？",
+    "options": [
+      "兩種施工卡分開，仿藤依其免浸指引試裝",
+      "先用手感選料，再共用濕裝程序",
+      "兩種均套用天然藤的濕裝表",
+      "聚乙烯延長浸泡以補柔軟性"
+    ],
+    "answer": 0,
+    "solution": "外觀相似不等於相同材料行為。供應商對指定聚乙烯款明列不必浸泡，天然藤用水柔化並可能乾縮的做法不是這款仿藤的施工條件。換料時應更新組裝工序與樣件，不要單以圖樣相似就照抄製程。",
+    "explanation": "外觀相似不等於相同材料行為。供應商對指定聚乙烯款明列不必浸泡，天然藤用水柔化並可能乾縮的做法不是這款仿藤的施工條件。換料時應更新組裝工序與樣件，不要單以圖樣相似就照抄製程。",
+    "optionExplanations": [
+      "正確：保留各種材料的適用條件",
+      "主觀手感不能推翻產品指引",
+      "天然藤工序未證實可用於仿藤",
+      "型號明說免浸，延長沒有依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Amid Wicker：櫃門藤網與產品材質差異",
+        "url": "https://amidwicker.com/projects/add-cane-to-cabinet-doors"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5412",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5412,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：工序查核",
+    "question": "HH Perkins 槽內安裝的品質表誤寫「藤芯壓條從泡水容器取出，滴水狀態立即敲入」。依文件如何改？",
+    "options": [
+      "泡軟整直後讓其乾；需彎曲時再微潤",
+      "全程乾硬施打，不做捲條整理",
+      "保留滴水狀態，改用較多木膠",
+      "將待裝壓條在水下逐段貼入"
+    ],
+    "answer": 0,
+    "solution": "指引特別要求不能在壓條浸透狀態安裝。泡水的用途之一在於整理卷曲，之後可夾直乾燥，需順弧彎曲時再少量潤濕；吸飽水的藤芯會膨脹，且較易在入槽時受傷。這和藤網本體的濕裝指示不是一件事。",
+    "explanation": "指引特別要求不能在壓條浸透狀態安裝。泡水的用途之一在於整理卷曲，之後可夾直乾燥，需順弧彎曲時再少量潤濕；吸飽水的藤芯會膨脹，且較易在入槽時受傷。這和藤網本體的濕裝指示不是一件事。",
+    "optionExplanations": [
+      "正確：符合壓條整直、乾燥與局部濕潤的區分",
+      "忽略卷裝材料整理及彎曲需要",
+      "增加膠量不能消除吸水膨脹",
+      "水下貼入既非指引也難控制品質"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HH Perkins：藤編網與藤芯壓條製作說明",
+        "url": "https://hhperkins.com/blogs/news/how-to-install-cane-webbing-and-reed-spline-in-a-chair"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5413",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5413,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：表面驗收",
+    "question": "天然藤片連同門框完工後，交付文件把日常清潔寫為「沿編孔大量沖水」。按 Maison Douineau 一般保養指引改為哪個做法？",
+    "options": [
+      "以蒸氣穿孔，讓藤片與門框同乾",
+      "規律除塵，平時用乾布清潔",
+      "定期浸濕門面，利用收縮去塵",
+      "用濕布長時間蓋住整面編孔"
+    ],
+    "answer": 1,
+    "solution": "日常清潔的目的在去除表面灰塵，不是重新進行天然藤的安裝柔化。供應商建議除塵及使用乾布，並避開潮濕。把濕加工或局部調整張力的情況當成大面積定期沖洗，會讓成品多承受不必要的濕氣。",
+    "explanation": "日常清潔的目的在去除表面灰塵，不是重新進行天然藤的安裝柔化。供應商建議除塵及使用乾布，並避開潮濕。把濕加工或局部調整張力的情況當成大面積定期沖洗，會讓成品多承受不必要的濕氣。",
+    "optionExplanations": [
+      "蒸氣導入濕熱並非所列方式",
+      "正確：乾式清潔是其一般建議",
+      "浸水柔化不是完工保養",
+      "長時間濕布造成相反的環境"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Maison Douineau：天然藤編網規格、使用及保養",
+        "url": "https://www.maison-douineau.com/en/49-rattan-weaving-webbing"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5414",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5414,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：框材界面",
+    "question": "已選藤網但不允許切削現有完整櫃門；另有開放格可接受獨立框件。何者可在 Amid Wicker 產品線中請工場按尺寸出圖且不改原門？",
+    "options": [
+      "訂現成壓條後在舊門鑿周槽",
+      "另訂附木框的完成嵌片並確認圖面",
+      "訂無框片直接黏貼整幅舊門",
+      "以封閉編紋替換現有整片門芯"
+    ],
+    "answer": 1,
+    "solution": "成品框件可依指定的外部完成尺寸製作，供應商在動刀前給圖核可。題設另有空格可裝這個獨立件，故不需要加工原門。要提供的是成品框要求和所在格子的實測條件，不是拿一張無框藤片當成整框。",
+    "explanation": "成品框件可依指定的外部完成尺寸製作，供應商在動刀前給圖核可。題設另有空格可裝這個獨立件，故不需要加工原門。要提供的是成品框要求和所在格子的實測條件，不是拿一張無框藤片當成整框。",
+    "optionExplanations": [
+      "鑿槽已改動原門",
+      "正確：附框成品可另裝，保留原門完整",
+      "無框貼片不能形成題設獨立框件",
+      "更換原芯不符合不得改原門"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Amid Wicker：框式、平板及玻璃框櫃門藤網施工",
+        "url": "https://amidwicker.com/guides/how-to-cane-a-cabinet-door"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5415",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5415,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：網片裁配",
+    "question": "開放展示格指定獨立木框藤飾件，協議依 Amid Wicker 尺寸指南、成品外徑以 1/4″ 為級距。本案核准外寬介於 17.6″ 至 17.9″。哪一寬度可直接列規格核對？",
+    "options": [
+      "17.50″",
+      "17.85″",
+      "18.00″",
+      "17.75″"
+    ],
+    "answer": 3,
+    "solution": "在指定區間與四分之一英寸級距兩個限制的交集只有十七又四分之三英寸。十七點八五雖處在允許區間，卻不屬於這份線上訂製級距；仍要核對工場圖與實際開放格。題項不宣稱製造實物零公差。",
+    "explanation": "在指定區間與四分之一英寸級距兩個限制的交集只有十七又四分之三英寸。十七點八五雖處在允許區間，卻不屬於這份線上訂製級距；仍要核對工場圖與實際開放格。題項不宣稱製造實物零公差。",
+    "optionExplanations": [
+      "可下單級距但太窄",
+      "在區間但不是四分之一級距",
+      "可下單級距但太寬",
+      "正確：同時符合淨許可區間與產品級距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Amid Wicker：藤網及壓條選尺寸指南",
+        "url": "https://amidwicker.com/size-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5416",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5416,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：表面驗收",
+    "question": "天然網的半漂白樣已核可，染色施工員建議在編孔上積厚面漆，讓顏色看起來均勻。Maison Douineau 指引下應如何驗證？",
+    "options": [
+      "沿交叉孔角加厚，先以單點顏色判定",
+      "取消邊料試作，直接在實門反覆加塗",
+      "先做邊料試塗，檢查編孔未被厚漆填堵",
+      "將背面滿封，僅保留前方的印紋觀感"
+    ],
+    "answer": 2,
+    "solution": "供應商允許天然藤做著色或表面處理，但要求先在邊料測試，且提醒厚塗會塞住編孔角並讓材料變硬。要讓有孔藤網保持機理與外觀，不能用同色積膜當成均勻的唯一證據；應同時看孔形及試片整體。",
+    "explanation": "供應商允許天然藤做著色或表面處理，但要求先在邊料測試，且提醒厚塗會塞住編孔角並讓材料變硬。要讓有孔藤網保持機理與外觀，不能用同色積膜當成均勻的唯一證據；應同時看孔形及試片整體。",
+    "optionExplanations": [
+      "厚漆累積正是應控制的缺失",
+      "不經試塗可能擴大偏差",
+      "正確：以實際材料同時驗色及交織開孔",
+      "滿封背面背離原本開孔面訴求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Maison Douineau：天然藤編網規格、使用及保養",
+        "url": "https://www.maison-douineau.com/en/49-rattan-weaving-webbing"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5417",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5417,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：槽口與收邊",
+    "question": "某槽型裝飾樣改用藤芯壓條，工場想直接拿編網用的平藤絲代替。依 HH Perkins 料件說明，哪一點先判定兩者不可視為同料？",
+    "options": [
+      "壓條是成片開孔網，網料是實心條",
+      "壓條是支承底木，網料是封邊薄板",
+      "壓條取自藤外皮，網用條出自藤芯",
+      "壓條取自藤芯，網用條出自藤外皮"
+    ],
+    "answer": 3,
+    "solution": "供應商把壓條用的藤芯與編網用的天然藤外皮區分為不同工件。前者是具有截面的周邊配合件，後者組成連續編面。即使顏色或植物來源都接近，也不代表網條能形成同樣的嵌壓效果，替換須回到實際截面。",
+    "explanation": "供應商把壓條用的藤芯與編網用的天然藤外皮區分為不同工件。前者是具有截面的周邊配合件，後者組成連續編面。即使顏色或植物來源都接近，也不代表網條能形成同樣的嵌壓效果，替換須回到實際截面。",
+    "optionExplanations": [
+      "誤把壓條與網體工件互換",
+      "混入不屬這兩種藤件的木部件",
+      "藤芯與外皮對調了",
+      "正確：來源和加工形態均吻合原廠區別"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HH Perkins：藤編網與藤芯壓條製作說明",
+        "url": "https://hhperkins.com/blogs/news/how-to-install-cane-webbing-and-reed-spline-in-a-chair"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5418",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5418,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：框材界面",
+    "question": "依 Amid Wicker 以 MDF 平板做背釘藤網試樣，飾條要在背面以短釘固定。題定從飾條背外面到正面 13 mm，圖說要求釘尖至正面至少留 2 mm，本題假設釘帽未沉入且垂直施釘。合格選項中最長的是？",
+    "options": [
+      "13 mm",
+      "14 mm",
+      "12 mm",
+      "11 mm"
+    ],
+    "answer": 3,
+    "solution": "釘尖不能穿出正面，題目還指定必須保有最少兩毫米餘厚。從總厚十三毫米扣掉最小餘厚二毫米，可用最大釘長十一毫米。這是指定剖面與打入方式的幾何檢查，實作還要再確認釘頭是否下沉及實物厚度。",
+    "explanation": "釘尖不能穿出正面，題目還指定必須保有最少兩毫米餘厚。從總厚十三毫米扣掉最小餘厚二毫米，可用最大釘長十一毫米。這是指定剖面與打入方式的幾何檢查，實作還要再確認釘頭是否下沉及實物厚度。",
+    "optionExplanations": [
+      "直達正面，餘厚為零",
+      "超過總厚，按題設會穿出",
+      "只剩一毫米",
+      "正確：剛好保留兩毫米正面餘厚"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Amid Wicker：框式、平板及玻璃框櫃門藤網施工",
+        "url": "https://amidwicker.com/guides/how-to-cane-a-cabinet-door"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5419",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5419,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "藤編櫃門與嵌片：工序查核",
+    "question": "門框前一道工作尚需修正舊框表面與接合，供應商 HH Perkins 槽內做法已排到現場。工序安排要如何避免反向污染新藤？",
+    "options": [
+      "先完成框體整備及門框表面處理，再排網與壓條",
+      "先裝好藤網和壓條，再處理框槽周邊塗整",
+      "先在編網表面塗框漆，再以網遮住框體",
+      "先把槽內藤裝上，後切入門框接合修正"
+    ],
+    "answer": 0,
+    "solution": "槽內材料會固定在最靠近框體表面的工區，若先裝網，後續拆修、去漆或補塗容易在邊界污染或破壞新網。HH Perkins 的程序先讓框相關準備完成，再處理新網與壓條；成品保護不應取代這個改序。",
+    "explanation": "槽內材料會固定在最靠近框體表面的工區，若先裝網，後續拆修、去漆或補塗容易在邊界污染或破壞新網。HH Perkins 的程序先讓框相關準備完成，再處理新網與壓條；成品保護不應取代這個改序。",
+    "optionExplanations": [
+      "正確：把會干涉拆卸及污損的框工作做在前面",
+      "在新藤旁整修容易影響邊緣",
+      "把框飾面材料直接塗網不是界面保護",
+      "後切框接合會干擾已就位構件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HH Perkins：藤編網與藤芯壓條製作說明",
+        "url": "https://hhperkins.com/blogs/news/how-to-install-cane-webbing-and-reed-spline-in-a-chair"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4096",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4096,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜量測定義",
+    "question": "住宅委託檢測只提供低壓脈衝報告的 Q₄（m³/h）。業主問這個欄位表示什麼，應如何解讀？",
+    "options": [
+      "室內外在零風時的溫差變化速率",
+      "在 4 Pa 參考壓差下的漏氣體積流率",
+      "每小時新風所能帶走的含水質量",
+      "住戶全年平均使用的送風體積流率"
+    ],
+    "answer": 1,
+    "solution": "Q₄是用指定測試邊界與低壓脈衝量測結果，在四帕參考壓差下表示圍護結構漏氣體積流率；其中的四是壓差，不是換氣次數或時間。若要轉為體積歸一化指標，應另外用明確的室內基準體積除算。",
+    "explanation": "Q₄是用指定測試邊界與低壓脈衝量測結果，在四帕參考壓差下表示圍護結構漏氣體積流率；其中的四是壓差，不是換氣次數或時間。若要轉為體積歸一化指標，應另外用明確的室內基準體積除算。",
+    "optionExplanations": [
+      "溫差不是壓差的同義量，單位亦不同",
+      "正確：四帕為參考壓差，此欄為體積流率",
+      "除濕量需要另有空氣含濕資料",
+      "送風由設備與控制狀態決定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鄭等：低壓脈衝氣密現地試驗（作者存檔全文）",
+        "url": "https://zenodo.org/records/2640743"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4097",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4097,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜準穩態區間",
+    "question": "脈衝記錄中有起始瞬間快速變化、較平順的一段，以及回落後的尾端。採準穩態模型時，哪種資料處理最合理？",
+    "options": [
+      "只讀最高壓力並將其直接報成漏氣量",
+      "由方法規定的適用區間配對壓差和流量",
+      "只取尾端最接近零的一幀報成參考壓差",
+      "用整段包含回到背景的資料強制套同一斜率"
+    ],
+    "answer": 1,
+    "solution": "準穩態是對短暫但模型適用的時段作近似，不等於整次量測皆達穩態。利用方法指定的區段配對壓差及相應流量，才可建立參考漏氣率；起始峰值或回落片段若受瞬態效應影響，不可單獨拿來替代有效時段。",
+    "explanation": "準穩態是對短暫但模型適用的時段作近似，不等於整次量測皆達穩態。利用方法指定的區段配對壓差及相應流量，才可建立參考漏氣率；起始峰值或回落片段若受瞬態效應影響，不可單獨拿來替代有效時段。",
+    "optionExplanations": [
+      "峰值壓力與漏氣流率的物理量不同",
+      "正確：按方法選有效資料並保留流壓配對",
+      "接近背景的壓差不是指定的參考漏氣率",
+      "把不符合模型假設的時段混入會扭曲結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鄭等：低壓脈衝氣密現地試驗（作者存檔全文）",
+        "url": "https://zenodo.org/records/2640743"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4098",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4098,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜指標分母",
+    "question": "一份假設報表給 Q₄＝36 m³/h、受測圍護面積 90 m²、基準室內容積 150 m³。依序列出面積歸一化 q₄ 和體積歸一化 n₄，何者正確？",
+    "options": [
+      "0.24 m³/(h·m²)；0.40 h⁻¹",
+      "2.50 m³/(h·m²)；4.17 h⁻¹",
+      "0.40 m³/(h·m²)；0.24 h⁻¹",
+      "0.12 m³/(h·m²)；0.09 h⁻¹"
+    ],
+    "answer": 2,
+    "solution": "兩個指標來自同一筆四帕總流量但各有不同分母。以受測圍護面積九十除算得面積指標零點四；以室內容積一百五十除算得體積指標零點二四。總流量、面積指標和換氣率式指標不能只看數字而混作同一欄。",
+    "explanation": "兩個指標來自同一筆四帕總流量但各有不同分母。以受測圍護面積九十除算得面積指標零點四；以室內容積一百五十除算得體積指標零點二四。總流量、面積指標和換氣率式指標不能只看數字而混作同一欄。",
+    "optionExplanations": [
+      "把面積與容積分母用反了",
+      "倒置除法會得到不同物理意義和量綱",
+      "正確：各自用題定面積或容積除總流量",
+      "四帕只標明測試條件，不需再除四"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鄭等：低壓脈衝氣密現地試驗（作者存檔全文）",
+        "url": "https://zenodo.org/records/2640743"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4099",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4099,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜參考壓差比較",
+    "question": "某房屋兩份氣密報告各給 Q₄＝55 m³/h 與 Q₅₀＝290 m³/h。這兩個數不同，第一個合理判斷是什麼？",
+    "options": [
+      "先辨明參考壓差不同，不能直接把差額當誤差",
+      "兩種報告同單位，所以實測已互相矛盾",
+      "兩數之差就是日常自然滲風量",
+      "選較小的數就是較準確的實際換氣量"
+    ],
+    "answer": 0,
+    "solution": "兩份報告雖都使用每小時立方公尺，卻各自對應四帕與五十帕的參考壓差。裂縫漏流會隨壓差變化，故同一房屋的兩數可不同；若要比較方法的一致性，必須先對齊測試邊界與參考條件，並保留轉換的不確定性。",
+    "explanation": "兩份報告雖都使用每小時立方公尺，卻各自對應四帕與五十帕的參考壓差。裂縫漏流會隨壓差變化，故同一房屋的兩數可不同；若要比較方法的一致性，必須先對齊測試邊界與參考條件，並保留轉換的不確定性。",
+    "optionExplanations": [
+      "正確：可先查各結果所屬的參考條件",
+      "同量綱並不代表相同的試驗條件",
+      "自然滲風受現場風壓與浮力等變化影響",
+      "較小的標準壓差結果不等於現場自然換氣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鄭等：低壓脈衝氣密現地試驗（作者存檔全文）",
+        "url": "https://zenodo.org/records/2640743"
+      },
+      {
+        "title": "Vega Pasos 等：住宅漏氣與自然滲風的方法比較（AIVC 原論文）",
+        "url": "https://www.aivc.org/sites/default/files/D2_S8B-09.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4100",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4100,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜壓力基線",
+    "question": "某次練習的壓力計共用同一外部參考，記到加壓前室內相對室外 +0.7 Pa，適用區段總壓差 +4.6 Pa。假定這段背景維持不變，脈衝增量多少？",
+    "options": [
+      "+4.6 Pa",
+      "+5.3 Pa",
+      "−3.9 Pa",
+      "+3.9 Pa"
+    ],
+    "answer": 3,
+    "solution": "題設把儀表總讀值視為不變背景加上測試擾動。因背景已是正零點七帕，應由同方向的總壓差減去背景，得到正三點九帕。這僅是題設固定背景的扣除示例，遇陣風或背景漂移還須查測法品質要求。",
+    "explanation": "題設把儀表總讀值視為不變背景加上測試擾動。因背景已是正零點七帕，應由同方向的總壓差減去背景，得到正三點九帕。這僅是題設固定背景的扣除示例，遇陣風或背景漂移還須查測法品質要求。",
+    "optionExplanations": [
+      "這是表上總讀值而未拆除原背景",
+      "相加會再計一次既存背景",
+      "加壓段較背景高，不會得到負增量",
+      "正確：四點六減零點七，增量維持正值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cooper 與 Etheridge：非穩態脈衝加壓與準穩態量測原研究",
+        "url": "https://www.aivc.org/sites/default/files/AIVC_2004_CP25.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4101",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4101,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜自然滲風",
+    "question": "房屋量到一個低壓參考漏氣值。若設計團隊想推估住戶日常某時段自然滲風量，還缺哪類資料？",
+    "options": [
+      "有開窗尺寸就能忽略實際使用狀態",
+      "有代表性的風、溫差與建築曝露條件",
+      "只需把測得流率換為每分鐘表示",
+      "只需原報告首頁的印刷比例"
+    ],
+    "answer": 1,
+    "solution": "四帕漏氣值描述標準化受測條件下的外殼反應，不是住宅每一刻的自然滲風量。自然驅動壓差隨風、室內外溫差及暴露而改變，開口狀態亦影響流動；要把氣密量測應用至實際滲風，須另有相應邊界與模型或實測。",
+    "explanation": "四帕漏氣值描述標準化受測條件下的外殼反應，不是住宅每一刻的自然滲風量。自然驅動壓差隨風、室內外溫差及暴露而改變，開口狀態亦影響流動；要把氣密量測應用至實際滲風，須另有相應邊界與模型或實測。",
+    "optionExplanations": [
+      "開窗尺度不能代替開啟狀態與壓差",
+      "正確：外界與室內邊界是推估自然滲風所需",
+      "換算時間單位不會新增現場資訊",
+      "圖面比例不提供當時的通風驅動力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vega Pasos 等：住宅漏氣與自然滲風的方法比較（AIVC 原論文）",
+        "url": "https://www.aivc.org/sites/default/files/D2_S8B-09.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4102",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4102,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜內部連通",
+    "question": "一層住宅做單區低壓脈衝。隔間房門未開，遠端房間的同步緩變壓差明顯小於主要房間。最合理的後續判斷為何？",
+    "options": [
+      "用主房壓差作平均後就不必說明分區",
+      "遠端讀值小即證明外牆材料密度較大",
+      "應查內門狀態與壓力代表性，再判單區假設",
+      "遠端讀值小即證明該房所有外牆都更氣密"
+    ],
+    "answer": 2,
+    "solution": "關門可能增加房間之間空氣流動阻力，讓施加的低壓擾動無法在選定時段均勻傳到遠端。既然兩處量值明顯不同，單區假設需檢查；應記錄內門與測點配置，對照受測邊界以及方法要求，不可直接把差異解讀成單面牆的漏氣量。",
+    "explanation": "關門可能增加房間之間空氣流動阻力，讓施加的低壓擾動無法在選定時段均勻傳到遠端。既然兩處量值明顯不同，單區假設需檢查；應記錄內門與測點配置，對照受測邊界以及方法要求，不可直接把差異解讀成單面牆的漏氣量。",
+    "optionExplanations": [
+      "算術平均不修復實際的區間壓力不均",
+      "空氣壓差不直接測建材密度",
+      "正確：跨房間差異使單區代表性需要再查",
+      "遠區壓差也受內部通路影響"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hsu 等：脈衝與門扇風機試驗的室內壓力分布（AIVC 原論文）",
+        "url": "https://www.aivc.org/sites/default/files/D1_S1B-03_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4103",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4103,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜體積指標改善",
+    "question": "同樣邊界的住宅改善前 n₄＝0.52 h⁻¹，改善後 0.39 h⁻¹；已確認體積、參考壓差與開口狀態一致。相對改善前的下降比例多少？",
+    "options": [
+      "33.3%",
+      "25%",
+      "75%",
+      "13%"
+    ],
+    "answer": 1,
+    "solution": "改善判讀以原測試的指標零點五二為分母，先算差值零點一三，再除以原值得四分之一。零點三九除以零點五二得到的是改善後剩餘比例，而非降低比例；若邊界不同，這種前後百分比便沒有同等解讀基礎。",
+    "explanation": "改善判讀以原測試的指標零點五二為分母，先算差值零點一三，再除以原值得四分之一。零點三九除以零點五二得到的是改善後剩餘比例，而非降低比例；若邊界不同，這種前後百分比便沒有同等解讀基礎。",
+    "optionExplanations": [
+      "用改善後數作分母會混淆比較基準",
+      "正確：由原值扣新值後除原值",
+      "四分之三是剩餘比例",
+      "絕對差零點一三帶有每小時單位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鄭等：低壓脈衝氣密現地試驗（作者存檔全文）",
+        "url": "https://zenodo.org/records/2640743"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4104",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4104,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜資料對時",
+    "question": "氣密檢測的壓差記錄比輸入流量記錄慢一個取樣間隔，兩者在脈衝中都快速變化。直接用相同列號配對，哪項風險最主要？",
+    "options": [
+      "兩列時間錯置，可能擬合出偏移的流壓關係",
+      "只要流量總和不變就不影響擬合",
+      "同一列號一定表示物理上同一時刻",
+      "只會造成報表時間戳的格式問題"
+    ],
+    "answer": 0,
+    "solution": "流壓關係是同一時刻或經驗證有效對時後的成對物理資料。脈衝短且量值隨時間變動，錯開一個取樣間隔會把某個壓差誤配到另一個流量，即使總量未改變也會影響結果；應確認共同時基或依量測系統的校正紀錄處理。",
+    "explanation": "流壓關係是同一時刻或經驗證有效對時後的成對物理資料。脈衝短且量值隨時間變動，錯開一個取樣間隔會把某個壓差誤配到另一個流量，即使總量未改變也會影響結果；應確認共同時基或依量測系統的校正紀錄處理。",
+    "optionExplanations": [
+      "正確：兩通道的數字需要同時對應實際過程",
+      "合計相同無法保證逐點關係一致",
+      "檔案排列順序不能證明感測器對時",
+      "錯置會改變物理配對不只是格式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cooper 與 Etheridge：非穩態脈衝加壓與準穩態量測原研究",
+        "url": "https://www.aivc.org/sites/default/files/AIVC_2004_CP25.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4105",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4105,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜換算適用性",
+    "question": "題目假定漏流模型 Q＝C(ΔP)^n。同一受測邊界上 Q₄＝28 m³/h，且題設為便於計算令 n＝0.5。數學外推到 16 Pa 的模型值與其性質何者正確？",
+    "options": [
+      "112 m³/h；等同直接於十六帕量測",
+      "28 m³/h；因同一外殼流量與壓差無關",
+      "14 m³/h；是把自然換氣轉成設計工況",
+      "56 m³/h；是依指定指數計得的模型估計"
+    ],
+    "answer": 3,
+    "solution": "固定同一受測邊界與係數時，流量比等於壓差比的指定次方。十六比四為四，平方根為二，故模型估計為五十六。題目提供的指數只是計算假設，沒有在十六帕實測，因此不可把模型值冒充量測值或實際自然換氣值。",
+    "explanation": "固定同一受測邊界與係數時，流量比等於壓差比的指定次方。十六比四為四，平方根為二，故模型估計為五十六。題目提供的指數只是計算假設，沒有在十六帕實測，因此不可把模型值冒充量測值或實際自然換氣值。",
+    "optionExplanations": [
+      "把平方根關係當線性比例且誤稱實測",
+      "模型指定漏流會因壓差而改變",
+      "壓差增大在此模型中不會使漏流減半",
+      "正確：正確使用題設指數並區分估計與直接實測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鄭等：低壓脈衝氣密現地試驗（作者存檔全文）",
+        "url": "https://zenodo.org/records/2640743"
+      },
+      {
+        "title": "Vega Pasos 等：住宅漏氣與自然滲風的方法比較（AIVC 原論文）",
+        "url": "https://www.aivc.org/sites/default/files/D2_S8B-09.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4106",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4106,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜量測邊界",
+    "question": "比較修繕前後氣密時，前次將外牆可調百葉依方案關閉，後次安排同一外殼邊界卻留百葉開啟。後測漏流較高，報告應優先怎麼寫？",
+    "options": [
+      "把兩次面積指標換成體積指標後直接比較",
+      "揭露開口設定不一致，不直接歸因於施工",
+      "由較大的讀值自動回扣一半作為百葉影響",
+      "將兩值差額悉數認列為填縫施作品質下降"
+    ],
+    "answer": 1,
+    "solution": "同一幾何圍護面積不保證相同受測邊界狀態，刻意開口的配置可能改變漏流。前次關、後次開時，不能把差額單獨歸因於填縫；應先記錄開口與測試目的，若要量化改善效益，依同一方案復測再比。",
+    "explanation": "同一幾何圍護面積不保證相同受測邊界狀態，刻意開口的配置可能改變漏流。前次關、後次開時，不能把差額單獨歸因於填縫；應先記錄開口與測試目的，若要量化改善效益，依同一方案復測再比。",
+    "optionExplanations": [
+      "換分母不能修正開口狀態不同",
+      "正確：先揭露條件差異再決定是否可比較",
+      "沒有證據可指定百葉占一半",
+      "開口操作改變亦可能造成差額"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vega Pasos 等：住宅漏氣與自然滲風的方法比較（AIVC 原論文）",
+        "url": "https://www.aivc.org/sites/default/files/D2_S8B-09.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4107",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4107,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜量測重複性",
+    "question": "同一設定下三次合格脈衝結果為 29、31、30 m³/h。若只報平均與極差，不將結果冒稱完整的不確定度，應列什麼？",
+    "options": [
+      "平均 30；極差 1 m³/h",
+      "平均 29；極差 0 m³/h",
+      "平均 31；極差 2 m³/h",
+      "平均 30；極差 2 m³/h"
+    ],
+    "answer": 3,
+    "solution": "平均是三個測值的和九十除三，極差是最大三十一減最小二十九，依序為三十和二。三次短時重複只說明這一組條件下的離散程度，不能由極差直接推得儀表偏差、外部天氣或跨日系統不確定度。",
+    "explanation": "平均是三個測值的和九十除三，極差是最大三十一減最小二十九，依序為三十和二。三次短時重複只說明這一組條件下的離散程度，不能由極差直接推得儀表偏差、外部天氣或跨日系統不確定度。",
+    "optionExplanations": [
+      "拿單側相對平均的距離當成極差",
+      "三次不同值的極差不可能為零",
+      "把最大值誤當成平均",
+      "正確：和除以次數、最大減最小，數值均正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鄭等：低壓脈衝氣密現地試驗（作者存檔全文）",
+        "url": "https://zenodo.org/records/2640743"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4108",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4108,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜量測與定位",
+    "question": "整棟的低壓脈衝結果變差。若承包商要判斷是哪一扇窗或哪處牆接縫漏氣，下列何者較合理？",
+    "options": [
+      "以 Q₄ 數值的小數位依序對應各樓窗號",
+      "把參考壓差直接視為每道接縫漏流",
+      "由受測面積最大的房間自動判定漏點",
+      "另以適當的局部查漏方式確認漏點"
+    ],
+    "answer": 3,
+    "solution": "總漏流量是受測邊界上多處開口的綜合反應，氣密指標本身未含空間座標。兩棟同總漏流的住宅仍可能在全然不同位置漏氣；要判定施工修補點，須保留總量試驗，再搭配適合條件的定位檢測和現場查證。",
+    "explanation": "總漏流量是受測邊界上多處開口的綜合反應，氣密指標本身未含空間座標。兩棟同總漏流的住宅仍可能在全然不同位置漏氣；要判定施工修補點，須保留總量試驗，再搭配適合條件的定位檢測和現場查證。",
+    "optionExplanations": [
+      "讀值的小數位不包含位置編碼",
+      "壓差與接縫流量是不同物理量",
+      "面積與單點漏氣並無一對一關係",
+      "正確：總量評估與漏點定位是不同任務"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鄭等：低壓脈衝氣密現地試驗（作者存檔全文）",
+        "url": "https://zenodo.org/records/2640743"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4109",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4109,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜符號方向",
+    "question": "試驗資料採題設記號 ΔP＝P室內−P室外，某筆校正後資料 ΔP＝+3.8 Pa。只就圍護結構兩側的壓差驅動判讀，何者合理？",
+    "options": [
+      "數值代表每小時滲入三點八立方公尺",
+      "必為反向循環，不能區分高低壓",
+      "受此正壓差驅動的漏流由室內向室外",
+      "室內側較低壓，進入室內為順壓差"
+    ],
+    "answer": 2,
+    "solution": "依題設符號，正值代表室內壓高於室外。若只考慮該受測位置兩側壓差造成的被動漏流，方向由高壓往低壓；因此為由內向外。實場局部風壓可能使各外立面不同，不能把某點的量測一律套到所有位置。",
+    "explanation": "依題設符號，正值代表室內壓高於室外。若只考慮該受測位置兩側壓差造成的被動漏流，方向由高壓往低壓；因此為由內向外。實場局部風壓可能使各外立面不同，不能把某點的量測一律套到所有位置。",
+    "optionExplanations": [
+      "帕不等於體積流率的單位",
+      "符號已能指出所用參考的高低",
+      "正確：在明示的壓差與驅動假設下方向正確",
+      "這是顛倒題設差壓的正負定義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hsu 等：脈衝與門扇風機試驗的室內壓力分布（AIVC 原論文）",
+        "url": "https://www.aivc.org/sites/default/files/D1_S1B-03_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4110",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4110,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜壓力擾動",
+    "question": "在風向忽變時，測試前後的背景壓差擺幅與低壓脈衝的參考值同一量級。哪項品質處置最妥當？",
+    "options": [
+      "用室內平均溫度直接取代背景壓差",
+      "將重複結果差距最大的兩次只保留低值",
+      "核查背景紀錄與有效性，必要時改期重測",
+      "不理背景，因脈衝讀值有兩位小數"
+    ],
+    "answer": 2,
+    "solution": "低參考壓差的試驗更需分辨所加擾動與自然背景變動。當兩者接近時，讀值解析度提高也不能消除現場擾動；應查背景紀錄與方法的有效性條件，若不能合理辨認訊號，重新選合適時段量測並保留原紀錄。",
+    "explanation": "低參考壓差的試驗更需分辨所加擾動與自然背景變動。當兩者接近時，讀值解析度提高也不能消除現場擾動；應查背景紀錄與方法的有效性條件，若不能合理辨認訊號，重新選合適時段量測並保留原紀錄。",
+    "optionExplanations": [
+      "溫度不是背景差壓的直接替代量",
+      "選最低值不是有根據的品質排除方式",
+      "正確：同量級擾動可能淹沒有效量測訊號",
+      "顯示位數不能消除風致壓力變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cooper 與 Etheridge：非穩態脈衝加壓與準穩態量測原研究",
+        "url": "https://www.aivc.org/sites/default/files/AIVC_2004_CP25.pdf"
+      },
+      {
+        "title": "鄭等：低壓脈衝氣密現地試驗（作者存檔全文）",
+        "url": "https://zenodo.org/records/2640743"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4111",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4111,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜儀表零偏與漂移",
+    "question": "測前均壓時壓差計顯示 +0.2 Pa；測後恢復均壓卻成 +0.8 Pa。報告只用 +0.2 Pa 固定修正全段，還缺什麼關鍵證據？",
+    "options": [
+      "證明受測圍護面積是整數平方公尺",
+      "證明把帕改寫為千帕後數字接近零",
+      "證明零偏在有效時段的變化可忽略或能校正",
+      "證明測後較高讀值代表通風設備風量提高"
+    ],
+    "answer": 2,
+    "solution": "同在均壓狀態而零讀值不同，顯示固定修正可能不能代表整段；零偏變動在低壓試驗可能占相當比例。應確認校零條件、查看漂移紀錄與方法允差，判斷能否用有據的修正或須重測，而非以量綱改寫掩蓋差異。",
+    "explanation": "同在均壓狀態而零讀值不同，顯示固定修正可能不能代表整段；零偏變動在低壓試驗可能占相當比例。應確認校零條件、查看漂移紀錄與方法允差，判斷能否用有據的修正或須重測，而非以量綱改寫掩蓋差異。",
+    "optionExplanations": [
+      "圍護面積取整與感測器的零點無關",
+      "換單位不會改變測值偏差的物理量",
+      "正確：固定校正須有可忽略漂移或受控修正的證據",
+      "均壓讀值差異不能直接推論送風"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cooper 與 Etheridge：非穩態脈衝加壓與準穩態量測原研究",
+        "url": "https://www.aivc.org/sites/default/files/AIVC_2004_CP25.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4112",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4112,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜異常資料保留",
+    "question": "第 2 次脈衝期間測試人員看見外門意外打開。若報告要維持可查證性又反映目標為關門工況，應怎麼做？",
+    "options": [
+      "保留原紀錄，註明偏離條件並以復測補足",
+      "改寫第 2 次原始值為另兩次的平均",
+      "門開風量偏大，仍一律併入關門指標",
+      "刪除第 2 次所有記錄，不寫任何異常註記"
+    ],
+    "answer": 0,
+    "solution": "外門意外開啟改變的是受測工況，並非單純隨機讀值浮動。可靠作法是保留原始記錄、依事先定義或可查證的條件說明不納入關門結果的理由，並在設定恢復後補測；不應用人工改寫、靜默刪除或混合估算來處理。",
+    "explanation": "外門意外開啟改變的是受測工況，並非單純隨機讀值浮動。可靠作法是保留原始記錄、依事先定義或可查證的條件說明不納入關門結果的理由，並在設定恢復後補測；不應用人工改寫、靜默刪除或混合估算來處理。",
+    "optionExplanations": [
+      "正確：完整保留原始資料並明確分離工況",
+      "填入平均會偽裝成一次並未出現的量測",
+      "開門資料不是同一指定測試工況",
+      "刪除來源紀錄會失去查證路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vega Pasos 等：住宅漏氣與自然滲風的方法比較（AIVC 原論文）",
+        "url": "https://www.aivc.org/sites/default/files/D2_S8B-09.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4113",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4113,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜方法比對證據",
+    "question": "研究同時對數間住宅做脈衝與門扇風機檢測，某報告在成功轉到共同參考壓差後兩法接近。哪種引用不超出證據？",
+    "options": [
+      "已證明任一台儀器對任何窗縫都能定位",
+      "所有風況及各種建築均不再需要重新查證",
+      "可把不同參考壓差的原始結果任意互換",
+      "在其樣本及換算假設下，兩法結果接近"
+    ],
+    "answer": 3,
+    "solution": "同案交叉測試能提供特定樣本、儀表、程序和換算條件下的比較證據。若新案件的遮蔽、開口狀態或建物分區不同，仍須確認方法適用性與不確定性；研究結果不直接證明所有風況下的等價，也不能把整體量測當局部定位。",
+    "explanation": "同案交叉測試能提供特定樣本、儀表、程序和換算條件下的比較證據。若新案件的遮蔽、開口狀態或建物分區不同，仍須確認方法適用性與不確定性；研究結果不直接證明所有風況下的等價，也不能把整體量測當局部定位。",
+    "optionExplanations": [
+      "比較總漏流不提供個別縫隙位置",
+      "小樣本中的觀察不能保證普遍等價",
+      "共同壓差是比對條件，不是原始值任意互換",
+      "正確：正確交代條件與樣本界線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Vega Pasos 等：住宅漏氣與自然滲風的方法比較（AIVC 原論文）",
+        "url": "https://www.aivc.org/sites/default/files/D2_S8B-09.pdf"
+      },
+      {
+        "title": "鄭等：低壓脈衝氣密現地試驗（作者存檔全文）",
+        "url": "https://zenodo.org/records/2640743"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4114",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4114,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜時間單位",
+    "question": "檢測表的 Q₄＝72 m³/h，另一張圖需以 L/s 表示相同參考壓差的總漏流。應改寫為何值？",
+    "options": [
+      "20 L/s",
+      "259.2 L/s",
+      "72 L/s",
+      "0.020 L/s"
+    ],
+    "answer": 0,
+    "solution": "換算把立方公尺乘一千變成公升、把每小時除以三千六百秒。七十二乘一千除三千六百等於每秒二十公升。這只改變表達單位，參考壓差、受測邊界與總量性質保持不變，也未把結果變成面積歸一化值。",
+    "explanation": "換算把立方公尺乘一千變成公升、把每小時除以三千六百秒。七十二乘一千除三千六百等於每秒二十公升。這只改變表達單位，參考壓差、受測邊界與總量性質保持不變，也未把結果變成面積歸一化值。",
+    "optionExplanations": [
+      "正確：乘一千並除三千六百後的單位值",
+      "用錯倍率不能同時匹配體積和時間尺度",
+      "不換體積或時間單位會留下原數字",
+      "零點零二是以立方公尺每秒表示的數值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鄭等：低壓脈衝氣密現地試驗（作者存檔全文）",
+        "url": "https://zenodo.org/records/2640743"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4115",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4115,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低壓脈衝氣密｜遠近測點解讀",
+    "question": "同一次脈衝中，靠裝置的測點有很尖的短峰，另一端在方法選定區間的曲線卻與近端重合。只憑此資料，可主張何者？",
+    "options": [
+      "選定區間的兩測點趨近，不能用首個尖峰代表全區",
+      "重合證明整棟每條縫隙的漏量相同",
+      "只用尖峰作平均可免對齊感測器時基",
+      "尖峰表示遠端外牆沒有漏氣"
+    ],
+    "answer": 0,
+    "solution": "近端短時尖峰與選定量測區間的空間一致性是不同判斷。兩測點在有效區間重合，是該區間代表性的一項佐證，但不能反推每個開口的漏量或全棟每處均勻；應保存各測點曲線、區間選取依據及可適用的範圍。",
+    "explanation": "近端短時尖峰與選定量測區間的空間一致性是不同判斷。兩測點在有效區間重合，是該區間代表性的一項佐證，但不能反推每個開口的漏量或全棟每處均勻；應保存各測點曲線、區間選取依據及可適用的範圍。",
+    "optionExplanations": [
+      "正確：適用時間區段及空間測點範圍應分開表達",
+      "壓力一致不代表每處幾何開口相同",
+      "時基對齊仍是有效同步比較的前提",
+      "近處峰值與遠端牆的局部漏氣沒有直接對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hsu 等：脈衝與門扇風機試驗的室內壓力分布（AIVC 原論文）",
+        "url": "https://www.aivc.org/sites/default/files/D1_S1B-03_0.pdf"
+      },
+      {
+        "title": "Cooper 與 Etheridge：非穩態脈衝加壓與準穩態量測原研究",
+        "url": "https://www.aivc.org/sites/default/files/AIVC_2004_CP25.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5310",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5310,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有文資認養｜文化局與文資處",
+    "question": "臺中公有指定文資的認養公告應標明主管與執行機關。依第2條，何組正確？",
+    "options": [
+      "文化局為主管機關，文資處為執行機關",
+      "文資處為主管機關，文化局為執行機關",
+      "都市發展局為主管機關，文化局為執行機關",
+      "地政局為主管機關，文資處為執行機關"
+    ],
+    "answer": 0,
+    "solution": "第2條對本市文化資產認養維護設立文化局主管、文化資產處執行的分工。認養公告及契約文件應按此區別權責，不因標的是房地，就將文化資產維護的行政主管改為地政或都市計畫機關。",
+    "explanation": "第2條對本市文化資產認養維護設立文化局主管、文化資產處執行的分工。認養公告及契約文件應按此區別權責，不因標的是房地，就將文化資產維護的行政主管改為地政或都市計畫機關。",
+    "optionExplanations": [
+      "正確：兩個機關及角色都正確。",
+      "將主管和執行角色倒置。",
+      "此辦法未指定都發局主管。",
+      "地政局非此辦法主管。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市文化資產認養維護辦法；107年5月16日府授法規字第1070105933號令發布，依第16條與地方制度法第32條，107年5月18日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市文化資產認養維護辦法第2條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003452"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5311",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5311,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有文資認養｜有指定登錄才能走此認養",
+    "question": "臺中有一座公有舊屋，在地團體認為歷史重要，但市府尚未依文資保存法指定或登錄。僅問第3條定義，何者精確？",
+    "options": [
+      "公有即足，價值認定與公告程序一律不必",
+      "舊屋使用逾二十年即自動成為本辦法標的",
+      "未具本辦法所指依法指定或登錄的條件",
+      "承租人書面表示同意，便可取代指定登錄"
+    ],
+    "answer": 2,
+    "solution": "第3條以臺中市政府依文化資產保存法所列種類依法指定或登錄，作為本辦法標的的判斷。公有及在地歷史評價不能代替法定指定登錄。這不否定該建物可能適用別種保護或管理，只是題設欠缺這套認養辦法入口。",
+    "explanation": "第3條以臺中市政府依文化資產保存法所列種類依法指定或登錄，作為本辦法標的的判斷。公有及在地歷史評價不能代替法定指定登錄。這不否定該建物可能適用別種保護或管理，只是題設欠缺這套認養辦法入口。",
+    "optionExplanations": [
+      "公有不是充分條件。",
+      "第3條不是按屋齡自動適用。",
+      "正確：缺少權責機關的指定或登錄。",
+      "私下同意不會變成指定公告。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市文化資產認養維護辦法；107年5月16日府授法規字第1070105933號令發布，依第16條與地方制度法第32條，107年5月18日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市文化資產認養維護辦法第3條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003452"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5312",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5312,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有文資認養｜申請與契約先後",
+    "question": "臺中一家企業欲依規認養公有文化資產，已備申請書及認養計畫。依第5條第一項，何種程序正確？",
+    "options": [
+      "先簽契約再向文化局補認養計畫",
+      "把計畫交文資處留存便視同文化局核准",
+      "向文化局申請，審核通過再簽認養契約",
+      "向地政機關辦登記即可開始，毋須認養契約"
+    ],
+    "answer": 2,
+    "solution": "第5條第一項安排申請書及認養計畫向文化局提出，文化局審核通過後才有簽認養契約的階段。申請、核定和簽約是先後相連的步驟，認養人不能把提交計畫視為已經通過，更不能用地政登記替換文化局審核。",
+    "explanation": "第5條第一項安排申請書及認養計畫向文化局提出，文化局審核通過後才有簽認養契約的階段。申請、核定和簽約是先後相連的步驟，認養人不能把提交計畫視為已經通過，更不能用地政登記替換文化局審核。",
+    "optionExplanations": [
+      "依法須先經文化局審核。",
+      "交存不是審核通過。",
+      "正確：文件流向及先後次序均符合。",
+      "地政登記不是認養契約程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市文化資產認養維護辦法；107年5月16日府授法規字第1070105933號令發布，依第16條與地方制度法第32條，107年5月18日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市文化資產認養維護辦法第5條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003452"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5313",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5313,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有文資認養｜同一標的有兩份計畫",
+    "question": "臺中兩個團體申請同一公有文化資產認養，計畫各異。依第5條第二項，文化局可怎樣處理？",
+    "options": [
+      "必須由兩團體共同認養，不得擇一",
+      "必須由先送件者直接取得，不能召審查會",
+      "一律抽籤，不能比較認養計畫",
+      "可按認養計畫召開審查會甄選"
+    ],
+    "answer": 3,
+    "solution": "第5條第二項在同一標的有二人以上申請時，容許文化局依各自提出的認養計畫召開審查會甄選。這是以管理維護構想和配合能力等資料作判斷的正式安排，並無先送件即得、隨機抽籤或當然共同認養的規定。",
+    "explanation": "第5條第二項在同一標的有二人以上申請時，容許文化局依各自提出的認養計畫召開審查會甄選。這是以管理維護構想和配合能力等資料作判斷的正式安排，並無先送件即得、隨機抽籤或當然共同認養的規定。",
+    "optionExplanations": [
+      "多人申請不等於必須共同簽約。",
+      "條文有審查會途徑，非先到先得。",
+      "可比較不同認養計畫。",
+      "正確：計畫審查甄選符合該項授權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市文化資產認養維護辦法；107年5月16日府授法規字第1070105933號令發布，依第16條與地方制度法第32條，107年5月18日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市文化資產認養維護辦法第5條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003452"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5314",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5314,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有文資認養｜變動欄位用書面備查",
+    "question": "臺中認養人申請書件所載內容嗣後異動，問題只問第5條第三項所定異動通知，不涉及另須核准的工程。何者正確？",
+    "options": [
+      "保持原認養計畫不動，現場口頭轉知即可",
+      "等期滿續約時才首次書面揭露異動",
+      "以新的對外宣傳資料替代文化局備查",
+      "認養人以書面敘明並報文化局備查"
+    ],
+    "answer": 3,
+    "solution": "第5條第三項對申請書件中原來所載內容的異動，明訂認養人書面敘明並報文化局備查。它不同於實質整建修繕的事前核准，題目已排除工程情境；也不能拿對外網站、口頭知會或計畫放著不更新替代行政報備。",
+    "explanation": "第5條第三項對申請書件中原來所載內容的異動，明訂認養人書面敘明並報文化局備查。它不同於實質整建修繕的事前核准，題目已排除工程情境；也不能拿對外網站、口頭知會或計畫放著不更新替代行政報備。",
+    "optionExplanations": [
+      "口頭轉知欠缺所要求的書面報備。",
+      "年度週期或續約不取代異動時的處理。",
+      "市場宣傳不是對權責機關的備查。",
+      "正確：書面及文化局備查是指定做法。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市文化資產認養維護辦法；107年5月16日府授法規字第1070105933號令發布，依第16條與地方制度法第32條，107年5月18日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市文化資產認養維護辦法第5條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003452"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5315",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5315,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有文資認養｜期滿前三月續認養",
+    "question": "臺中公有文資認養契約即將於兩個月後屆滿。認養人成效良好。依第7條，哪個辦理方式正確？",
+    "options": [
+      "剩二個月低於三個月，已超過續養申請期",
+      "因成效良好契約逕自延長四年，不必再審",
+      "現在得申請續養，文化局認定績效優良後得優先續約",
+      "須等契約期滿當日才可第一次提出續養"
+    ],
+    "answer": 2,
+    "solution": "第7條規定契約每期一年至四年，屆滿前三個月內可申請續養。剩兩個月正落在可申請窗口內；認定績效優良才有優先認養再簽約的途徑，不以認養人自評好壞讓舊契約自動增加期間。",
+    "explanation": "第7條規定契約每期一年至四年，屆滿前三個月內可申請續養。剩兩個月正落在可申請窗口內；認定績效優良才有優先認養再簽約的途徑，不以認養人自評好壞讓舊契約自動增加期間。",
+    "optionExplanations": [
+      "兩個月就是位於前三個月內。",
+      "優先續訂不等於自動延長。",
+      "正確：在窗口內可申請，續約仍須認定。",
+      "可在期滿之前提出，不以期滿當日為限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市文化資產認養維護辦法；107年5月16日府授法規字第1070105933號令發布，依第16條與地方制度法第32條，107年5月18日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市文化資產認養維護辦法第7條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003452"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5316",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5316,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有文資認養｜文資認養日常費用",
+    "question": "臺中公有文資認養人只執行既有設施的日常管理，不辦任何更新改造。依第8條第二項，水電及管理維護費如何負擔？",
+    "options": [
+      "以是否有門票收入決定市府或認養人出錢",
+      "工商團體負擔、個人認養者自動免除",
+      "原則由認養人自行負擔",
+      "因屬公有，應全由文化局負擔"
+    ],
+    "answer": 2,
+    "solution": "第8條第二項在認養期間把標的水電及管理維護費用分配由認養人負擔，這和該文資權屬維持公有同時成立。此規定不因認養者是個人或法人而自動分流，也不以有無售票作為判斷基礎。",
+    "explanation": "第8條第二項在認養期間把標的水電及管理維護費用分配由認養人負擔，這和該文資權屬維持公有同時成立。此規定不因認養者是個人或法人而自動分流，也不以有無售票作為判斷基礎。",
+    "optionExplanations": [
+      "第8條未設門票收入的分攤標準。",
+      "未見個人與企業費用責任例外。",
+      "正確：認養人負擔日常指定費用。",
+      "公有資產不表示機關吸收全部日常費。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市文化資產認養維護辦法；107年5月16日府授法規字第1070105933號令發布，依第16條與地方制度法第32條，107年5月18日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市文化資產認養維護辦法第8條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003452"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5317",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5317,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有文資認養｜異常紀錄通報",
+    "question": "臺中認養的公有歷史建築日常保養時發現構件外觀突變，有影響文化資產價值之虞。依第9條第一項，初步要履行何種行政管理？",
+    "options": [
+      "向附近住戶口頭徵詢但不必通知機關",
+      "記錄所見並立即通報文化資產處",
+      "先等年度考評時再說，不需留立即紀錄",
+      "請修繕廠商先把異常痕跡處理再決定是否報告"
+    ],
+    "answer": 1,
+    "solution": "第9條第一項對可能損害文化資產價值的異常，要求認養者先記錄並立即通知文資處。指定專責機關有機會取得原始狀況，才便於依法判斷後續措施。這是行政證據和通知的要求，不必等到有完整工程設計才做。",
+    "explanation": "第9條第一項對可能損害文化資產價值的異常，要求認養者先記錄並立即通知文資處。指定專責機關有機會取得原始狀況，才便於依法判斷後續措施。這是行政證據和通知的要求，不必等到有完整工程設計才做。",
+    "optionExplanations": [
+      "附近住戶無法代替主管執行機關。",
+      "正確：紀錄與即時對權責處室通報都具備。",
+      "年度考評不是即時異常通知。",
+      "任意先作處理不是所列通報流程。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市文化資產認養維護辦法；107年5月16日府授法規字第1070105933號令發布，依第16條與地方制度法第32條，107年5月18日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市文化資產認養維護辦法第9條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003452"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5318",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5318,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有文資認養｜美化更新事前核准",
+    "question": "臺中某認養團體發現有影響文資價值的異常，擬在整體景觀美化時同步做更新工程。依第9條第三項，何者符合辦理時序？",
+    "options": [
+      "只要業者提出估價，無須辦文化局核准",
+      "申請書、設計圖、施工及維護計畫報文化局核准後辦理",
+      "由認養人董事會表決後直接施工，文化局僅可定期考評",
+      "先動工，完工後將照片留在文化局備查"
+    ],
+    "answer": 1,
+    "solution": "第9條第三項允許認養人提出改善或景觀美化，並沒有讓認養人自行決定開工。須備申請書、設計圖、施工計畫、維護計畫等向文化局報核，核准後始得辦理；內部委託或廠商報價均非主管機關的核准文件。",
+    "explanation": "第9條第三項允許認養人提出改善或景觀美化，並沒有讓認養人自行決定開工。須備申請書、設計圖、施工計畫、維護計畫等向文化局報核，核准後始得辦理；內部委託或廠商報價均非主管機關的核准文件。",
+    "optionExplanations": [
+      "工程估價無法代替四項申請內容。",
+      "正確：依法先送圖書，核准後才能實施。",
+      "董事會同意不會取代行政核准。",
+      "將事前核准倒置為事後備查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市文化資產認養維護辦法；107年5月16日府授法規字第1070105933號令發布，依第16條與地方制度法第32條，107年5月18日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市文化資產認養維護辦法第9條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003452"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5319",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5319,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有文資認養｜核准改善與點交例外",
+    "question": "臺中公有文資認養期滿，文化局先前已核准特定美化工程。依第10條，除返還財產物品外，就核准改善的現況如何點交？",
+    "options": [
+      "認養期滿後原所有物品均贈與認養者，不需交還",
+      "所有改善不分核准與否均須拆回原狀",
+      "只要有曾經核准的工程，連未核准的所有增作也都可現況返還",
+      "經核准部分得依現況點交，不必一律拆回原狀"
+    ],
+    "answer": 3,
+    "solution": "第10條原則在期滿、終止或解除時返還清冊所列財產物品並回復原狀，但另外容許經文化局核准的更新或美化工程現況點交。例外對準核准項目，不因同一標的有部分已核准便使其他未准改造也免回復。",
+    "explanation": "第10條原則在期滿、終止或解除時返還清冊所列財產物品並回復原狀，但另外容許經文化局核准的更新或美化工程現況點交。例外對準核准項目，不因同一標的有部分已核准便使其他未准改造也免回復。",
+    "optionExplanations": [
+      "認養契約不是財產贈與。",
+      "忽略核准工程的點交例外。",
+      "將核准部分的效果不當擴張。",
+      "正確：核准改作與一般原狀回復作正確區分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市文化資產認養維護辦法；107年5月16日府授法規字第1070105933號令發布，依第16條與地方制度法第32條，107年5月18日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市文化資產認養維護辦法第10條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003452"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5320",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5320,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有文資認養｜認養標誌期滿移除",
+    "question": "臺中認養標誌牌在契約期滿時仍掛在公有歷史建築。依第11條第三項，下列哪項為認養人的義務？",
+    "options": [
+      "契約期滿即由文化局一律自行拆除，不能追費",
+      "期滿之日起十日內自行移除並回復原狀",
+      "標誌原經核准便永久留置，期滿亦不用處理",
+      "期滿三十日內只須提出照片紀錄"
+    ],
+    "answer": 1,
+    "solution": "第11條的認養標誌於期滿、終止或解除之日起十日內，由認養人自行移除並回復原狀。逾期不處理可由文化局依法處置及追償，不能以標誌最初報核准過就視作永久附著於認養標的。",
+    "explanation": "第11條的認養標誌於期滿、終止或解除之日起十日內，由認養人自行移除並回復原狀。逾期不處理可由文化局依法處置及追償，不能以標誌最初報核准過就視作永久附著於認養標的。",
+    "optionExplanations": [
+      "文化局代處理屬逾期後，且得追費。",
+      "正確：期間、義務人及回復責任都符合。",
+      "設置核准不創設永久占用。",
+      "期限不是三十日，也不能只留照片。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市文化資產認養維護辦法；107年5月16日府授法規字第1070105933號令發布，依第16條與地方制度法第32條，107年5月18日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市文化資產認養維護辦法第11條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003452"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5321",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5321,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有文資認養｜不得封閉與適度開放",
+    "question": "臺中團體認養公有文化資產後擬全期封閉，只留團體會員進出。僅依第12條第1款，何者正確？",
+    "options": [
+      "不得封閉，應適度向大眾開放參觀",
+      "既有認養契約即可全期封閉，會員限定即屬公共",
+      "必須每日二十四小時全區開放，不能安排適度時段",
+      "是否開放完全由水電費負擔人決定"
+    ],
+    "answer": 0,
+    "solution": "第12條第一款在社會資源受託管理的同時保留公共參觀，要求認養標的不得封閉且應適度公開。這並非逐時逐區強制全開，但也不能由認養人僅向會員開放而視為已履行面的公共性義務。",
+    "explanation": "第12條第一款在社會資源受託管理的同時保留公共參觀，要求認養標的不得封閉且應適度公開。這並非逐時逐區強制全開，但也不能由認養人僅向會員開放而視為已履行面的公共性義務。",
+    "optionExplanations": [
+      "正確：適度開放兼顧管理與公共性。",
+      "會員限定不等於大眾參觀開放。",
+      "條文用適度而非全時刻。",
+      "承擔水電費未取得完全控制權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市文化資產認養維護辦法；107年5月16日府授法規字第1070105933號令發布，依第16條與地方制度法第32條，107年5月18日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市文化資產認養維護辦法第12條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003452"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5322",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5322,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有文資認養｜事前同意的公益用途",
+    "question": "臺中認養團體擬於認養場地辦不收費、無收益的非商業公益展覽，尚未得到文化局同意。依第12條第2款可怎樣做？",
+    "options": [
+      "先取得文化局同意，再辦符合條件的公益活動",
+      "任何類型的公益活動都一律被禁止",
+      "只要不售票，一律可自行辦免事前同意",
+      "經文化局同意即可改辦具有營利收益的商品展售"
+    ],
+    "answer": 0,
+    "solution": "第12條第二款原則禁止認養期間從事營利，並為無收益、非商業性的公益活動設經文化局事前同意的安排。題目活動符合公益方向，但仍須先辦同意，事前同意也只作用在明定性質的活動，不普遍開放商業營利。",
+    "explanation": "第12條第二款原則禁止認養期間從事營利，並為無收益、非商業性的公益活動設經文化局事前同意的安排。題目活動符合公益方向，但仍須先辦同意，事前同意也只作用在明定性質的活動，不普遍開放商業營利。",
+    "optionExplanations": [
+      "正確：同時符合活動性質及須事前同意。",
+      "條文存在有條件的公益途徑。",
+      "不收費不代替同意程序。",
+      "同意不解除公益案非商業、無收益限度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市文化資產認養維護辦法；107年5月16日府授法規字第1070105933號令發布，依第16條與地方制度法第32條，107年5月18日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市文化資產認養維護辦法第12條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003452"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5323",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5323,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有文資認養｜禁止部分讓與認養權義",
+    "question": "臺中認養人擬把契約原有維護義務的一部分連同對應使用權移轉給另一法人，自己仍保留其餘部分。依第12條第4款如何判斷？",
+    "options": [
+      "只有全部讓與才受禁止，部分轉讓自由",
+      "告知文化資產處即可轉讓全部權益",
+      "第三人同意額外承擔費用即可繼受部分契約",
+      "部分讓與也受禁止，保留另一部分不生例外"
+    ],
+    "answer": 3,
+    "solution": "第12條第四款禁止將認養契約權利義務的全部或一部分讓與他人。原認養者被選定承擔特定的日常維護和管理責任，保留多數權利並不能使其餘部分可作為一般財產自由處分，其他團體願意出資也非明列例外。",
+    "explanation": "第12條第四款禁止將認養契約權利義務的全部或一部分讓與他人。原認養者被選定承擔特定的日常維護和管理責任，保留多數權利並不能使其餘部分可作為一般財產自由處分，其他團體願意出資也非明列例外。",
+    "optionExplanations": [
+      "把禁止範圍錯縮到全部讓與。",
+      "通報不會解除禁止。",
+      "第三方出資不產生契約讓與許可。",
+      "正確：條文明確涵蓋部分讓與。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市文化資產認養維護辦法；107年5月16日府授法規字第1070105933號令發布，依第16條與地方制度法第32條，107年5月18日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市文化資產認養維護辦法第12條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003452"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5324",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5324,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有文資認養｜維護不善後的結果",
+    "question": "臺中文化局已就認養標的管理維護不善通知限期改善，期限屆滿仍未改善。依第13條第2款，哪項正確？",
+    "options": [
+      "改善期限屆滿後，認養契約自動無限期延展",
+      "文化局只能繼續勸導，無權處理契約",
+      "文化局終止契約須一律加給營運損失賠償",
+      "文化局得終止或解除契約，認養人不得請求補賠償"
+    ],
+    "answer": 3,
+    "solution": "第13條第二款對考評欠佳或認定維護不善，經通知期限屆滿仍未改善，設定文化局可終止或解除契約的後果，並規定認養人不得請求任何補賠償。本題已具通知及屆期事實，不是單憑初次考評結果就必然解除。",
+    "explanation": "第13條第二款對考評欠佳或認定維護不善，經通知期限屆滿仍未改善，設定文化局可終止或解除契約的後果，並規定認養人不得請求任何補賠償。本題已具通知及屆期事實，不是單憑初次考評結果就必然解除。",
+    "optionExplanations": [
+      "沒有延展或對違規作反向獎勵。",
+      "忽略文化局可處理契約的法源。",
+      "條文排除認養人以此請求補賠償。",
+      "正確：完整涵蓋契約處置及不得補賠償。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市文化資產認養維護辦法；107年5月16日府授法規字第1070105933號令發布，依第16條與地方制度法第32條，107年5月18日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市文化資產認養維護辦法第13條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003452"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5325",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5325,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中文資補助作業｜用途規劃資本門與經常門",
+    "question": "臺中一件文化資產申請補助只辦日常管理維護及資料庫建檔，不做施工、監造或工程規劃設計。依第3點較符合哪個項目？",
+    "options": [
+      "只有新增建物面積，才可提出非工程維護申請",
+      "修復與再利用工程的資本門",
+      "非工程勞務的管理維護及活化利用經常門",
+      "因有數位成果，一律排除所有類型補助"
+    ],
+    "answer": 2,
+    "solution": "第3點將修復及再利用工程、設計監造等列在資本門，非工程的資料庫建檔、日常管理維護和推廣等列作經常門。題中的產出為管理服務和數位建檔，不應因服務建物本體而把所有支出都當成工程資本費。",
+    "explanation": "第3點將修復及再利用工程、設計監造等列在資本門，非工程的資料庫建檔、日常管理維護和推廣等列作經常門。題中的產出為管理服務和數位建檔，不應因服務建物本體而把所有支出都當成工程資本費。",
+    "optionExplanations": [
+      "不必增加建物面積才能符合維護勞務。",
+      "本案無修復工程或工程規劃。",
+      "正確：項目均屬經常門例示。",
+      "資料庫正是例示的勞務內容。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點；115年4月13日府授文資綜字第1150117246號函發布，全國法規資料庫政府公告載明自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004769"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5326",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5326,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中文資補助作業｜掛號郵寄的日期證據",
+    "question": "臺中文資補助申請檔案採掛號寄送，郵戳在文化局年度通知期限內，送達是期限後一日。資料完整且無其他程序問題，依第4點何者正確？",
+    "options": [
+      "掛號寄送不屬准許方式，只能親自送達",
+      "掛號以郵戳時間為憑，題設未逾期限",
+      "一律以文化局實際收到日期為準，已逾期",
+      "只能以補助申請書的填寫日為憑"
+    ],
+    "answer": 1,
+    "solution": "第4點准用送達或掛號郵寄兩種方式，掛號途徑明定以郵戳時間為憑。題中採掛號且郵戳仍在期限之內，故不能只以收件時間判成逾期，也不以申請書自行填註的日期替代外部郵戳證據。",
+    "explanation": "第4點准用送達或掛號郵寄兩種方式，掛號途徑明定以郵戳時間為憑。題中採掛號且郵戳仍在期限之內，故不能只以收件時間判成逾期，也不以申請書自行填註的日期替代外部郵戳證據。",
+    "optionExplanations": [
+      "規定准許掛號郵寄。",
+      "正確：題設方式與時間證據均合。",
+      "掛號有郵戳特別計算依據。",
+      "自行填寫不是法定證據時間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點；115年4月13日府授文資綜字第1150117246號函發布，全國法規資料庫政府公告載明自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004769"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5327",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5327,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中文資補助作業｜可補正文件與未補正",
+    "question": "臺中文資補助申請缺一項可補正文件，文化局已通知期限，申請人期滿仍未補。依第4點何者正確？",
+    "options": [
+      "逾期未補正不予受理",
+      "不管期限，等待下一次公告必須續列原案",
+      "受理後一律減半補助即可",
+      "可以不補，逕在審查通過後繳交"
+    ],
+    "answer": 0,
+    "solution": "第4點對可補正的缺件先由文化局通知限期，不能補正、逾期未補正或補正後仍不合規時，不予受理。題設經通知未補符合其中一種，不能用降低補助金額代替程序完整性，也沒有保留到下一年度的自動續案。",
+    "explanation": "第4點對可補正的缺件先由文化局通知限期，不能補正、逾期未補正或補正後仍不合規時，不予受理。題設經通知未補符合其中一種，不能用降低補助金額代替程序完整性，也沒有保留到下一年度的自動續案。",
+    "optionExplanations": [
+      "正確：經通知後逾期仍未補即不受理。",
+      "無下次公告一律續留的條件。",
+      "所定效果不是自動減半。",
+      "不應延至審查通過才補齊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點；115年4月13日府授文資綜字第1150117246號函發布，全國法規資料庫政府公告載明自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004769"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5328",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5328,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中文資補助作業｜書面通知及公布",
+    "question": "臺中文資補助完成書面審查，機關想只寄一般通知、不在網站公布。依第5點第2款，何者合規？",
+    "options": [
+      "只有獲准者得查結果，規定禁止網站公布",
+      "文化局書面通知申請人，並公布於網站",
+      "口頭電話通知即可，不一定要公布於網站",
+      "僅在網站公告即可，無須另有書面通知"
+    ],
+    "answer": 1,
+    "solution": "第5點第二款把審查結果以書面通知申請人及網站公布列為兩項相配的資訊處理。這不是在沒有專家現場會議時就改成免公布，也不是由當事人被動上網才能知道結果，電話提醒可以輔助但不是取代條文列明程序。",
+    "explanation": "第5點第二款把審查結果以書面通知申請人及網站公布列為兩項相配的資訊處理。這不是在沒有專家現場會議時就改成免公布，也不是由當事人被動上網才能知道結果，電話提醒可以輔助但不是取代條文列明程序。",
+    "optionExplanations": [
+      "條文明列要公布而非禁止。",
+      "正確：具備書面通知與網站公布。",
+      "缺正式書面及網站公布。",
+      "缺書面通知。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點；115年4月13日府授文資綜字第1150117246號函發布，全國法規資料庫政府公告載明自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004769"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5329",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5329,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中文資補助作業｜私有案自籌最低額",
+    "question": "臺中認定為私有文資的補助計畫總額六十萬元。只問第6點第一款至少自籌百分之五，最低自籌多少？",
+    "options": [
+      "三萬元",
+      "六萬元",
+      "四十八萬元",
+      "十二萬元"
+    ],
+    "answer": 0,
+    "solution": "第6點第一款的私有文資至少自籌百分之五，並以自籌比率高者作優先補助考量。計畫六十萬元乘零點零五等於三萬元；這是最低數量，不是代替整體審查，更不能誤套公有對象在無來源規定時的八成配合款。",
+    "explanation": "第6點第一款的私有文資至少自籌百分之五，並以自籌比率高者作優先補助考量。計畫六十萬元乘零點零五等於三萬元；這是最低數量，不是代替整體審查，更不能誤套公有對象在無來源規定時的八成配合款。",
+    "optionExplanations": [
+      "正確：六十萬乘百分之五等於三萬。",
+      "等同一成而非最低五分。",
+      "此數為公有情境的八成，不適用此案。",
+      "二成不是該條門檻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點；115年4月13日府授文資綜字第1150117246號函發布，全國法規資料庫政府公告載明自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004769"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5330",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5330,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中文資補助作業｜公有案配合款順序",
+    "question": "臺中某公有文資執行機關申請補助，補助經費來源單位已明列配合款比率。依第6點第二款，如何判斷？",
+    "options": [
+      "不問來源，一律先採私有最低百分之五",
+      "先依來源單位規定；無規定才採八成以上",
+      "即使來源有規定，仍只可按八成以上",
+      "來源所列比例僅供參考，公有機關可自行不編配合款"
+    ],
+    "answer": 1,
+    "solution": "第6點第二款要求公有文化資產的申請人自行籌編預算作配合款，而且先照補助經費來源單位訂的比率。只有來源沒有規定，才使用計畫總金額百分之八十以上的通則，不能把私有自籌比率移用。",
+    "explanation": "第6點第二款要求公有文化資產的申請人自行籌編預算作配合款，而且先照補助經費來源單位訂的比率。只有來源沒有規定，才使用計畫總金額百分之八十以上的通則，不能把私有自籌比率移用。",
+    "optionExplanations": [
+      "百分之五屬私有案。",
+      "正確：有來源規定依規定，八成是後備基準。",
+      "未依本點區分有無來源規定。",
+      "編列配合款是條文的明文責任。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點；115年4月13日府授文資綜字第1150117246號函發布，全國法規資料庫政府公告載明自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004769"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5331",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5331,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中文資補助作業｜實支少於核定的補助重算",
+    "question": "臺中文資案核定補助比例四成、計畫經費一百萬元，實際合規支出只有八十萬元。依第7點第一款應如何重算補助？",
+    "options": [
+      "用未支用二十萬元乘四成，只計八萬元補助",
+      "改按實際支出八十萬元全額補助",
+      "原可領四十萬元，未達計畫仍不重算",
+      "按原比率重算為三十二萬元"
+    ],
+    "answer": 3,
+    "solution": "第7點第一款對實際支出未達計畫書所載經費時，應依實支金額用原補助比例重算。八十萬元乘百分之四十為三十二萬元。核定四十萬元原以一百萬為基礎，不因已列預算就維持全額，也不可只拿短支差額作為全部補助。",
+    "explanation": "第7點第一款對實際支出未達計畫書所載經費時，應依實支金額用原補助比例重算。八十萬元乘百分之四十為三十二萬元。核定四十萬元原以一百萬為基礎，不因已列預算就維持全額，也不可只拿短支差額作為全部補助。",
+    "optionExplanations": [
+      "八萬元是前後補助差，不是實支重算總額。",
+      "原比率不因短支變成百分百。",
+      "仍按原計畫總額，忽略執行差額。",
+      "正確：用原四成配實際核實支出。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點；115年4月13日府授文資綜字第1150117246號函發布，全國法規資料庫政府公告載明自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004769"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5332",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5332,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中文資補助作業｜多機關補助的支出結案",
+    "question": "臺中同一文資案有兩個機關同意資助，兩者申請項目已依規避開重複，現進行核銷。依第8點第一項第7款，支出明細應揭露什麼？",
+    "options": [
+      "列各機關實際補助金額及全案實支用途與總額",
+      "只報兩機關的補助預算上限，不必列實際支出",
+      "把同案所有補助合成單項，不分各機關明細",
+      "僅列本次文化局撥給的金額，其他機關不揭露"
+    ],
+    "answer": 0,
+    "solution": "第8點第一項第七款要求支出明細表說明全部實支經費用途及總額；同一案件若由二個以上機關補助，另應列各機關實際補助金額。題中即使已區隔資助範圍，也不可用預算上限或合計數字代替實際分機關揭露。",
+    "explanation": "第8點第一項第七款要求支出明細表說明全部實支經費用途及總額；同一案件若由二個以上機關補助，另應列各機關實際補助金額。題中即使已區隔資助範圍，也不可用預算上限或合計數字代替實際分機關揭露。",
+    "optionExplanations": [
+      "正確：各機關實際額及全案實支一併列清。",
+      "預算金額與核銷實支不同。",
+      "合併一欄無法核對各機關實際出資。",
+      "少了同案他機關的揭露。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點；115年4月13日府授文資綜字第1150117246號函發布，全國法規資料庫政府公告載明自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004769"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5333",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5333,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中文資補助作業｜結餘與衍生收入繳回",
+    "question": "臺中某文資補助結案有一般結餘十萬元，原補助比率四成；另有補助經費衍生利息二千元。只按第8點第三項，應如何處理兩筆？",
+    "options": [
+      "兩筆都可保留，下一個文資計畫再用",
+      "繳回結餘四萬元及利息八百元",
+      "繳回全部十萬元及全部二千元利息",
+      "繳回結餘四萬元及全部二千元利息"
+    ],
+    "answer": 3,
+    "solution": "第8點第三項規定結案結餘按原補助比率繳回，十萬元乘四成是四萬元。補助款所生利息或其他衍生收入另外應一併繳回，題中二千元全部返還，不能把只適用結餘的比例也套到利息。",
+    "explanation": "第8點第三項規定結案結餘按原補助比率繳回，十萬元乘四成是四萬元。補助款所生利息或其他衍生收入另外應一併繳回，題中二千元全部返還，不能把只適用結餘的比例也套到利息。",
+    "optionExplanations": [
+      "兩筆均不適合留給後續自行使用。",
+      "將四成誤用於利息。",
+      "忽略結餘按比例而非全數。",
+      "正確：結餘按四成，利息整筆繳回。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點；115年4月13日府授文資綜字第1150117246號函發布，全國法規資料庫政府公告載明自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004769"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5334",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5334,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中文資補助作業｜工程二期去除首期重算",
+    "question": "臺中文資修復工程核定補助一百萬元，比率四成，第一期已按額撥二十萬元。進度達百分之五十，檢附齊全且合規實支一百二十萬元。依第9點二期應撥多少？",
+    "options": [
+      "二十八萬元",
+      "三十萬元",
+      "四十八萬元",
+      "五十萬元"
+    ],
+    "answer": 0,
+    "solution": "第9點工程第二期到進度百分之五十是請款條件，金額依實支乘補助比率，再扣第一期已撥款。一百二十萬元乘四成得四十八萬元，扣二十萬元剩二十八萬元，不能據進度百分比直接把核定補助金額切成一半。",
+    "explanation": "第9點工程第二期到進度百分之五十是請款條件，金額依實支乘補助比率，再扣第一期已撥款。一百二十萬元乘四成得四十八萬元，扣二十萬元剩二十八萬元，不能據進度百分比直接把核定補助金額切成一半。",
+    "optionExplanations": [
+      "正確：四十八減二十得二十八萬元。",
+      "錯以核定額一半五十減二十，而非實支比例。",
+      "未扣除首期款，會重複撥付。",
+      "把進度當成第二期固定金額且未扣首期。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點；115年4月13日府授文資綜字第1150117246號函發布，全國法規資料庫政府公告載明自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點第9點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004769"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5335",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5335,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中文資補助作業｜工程節點十四日函報",
+    "question": "臺中受補助的文化資產工程因行政協調停工後正式復工。僅問第10點第三款，復工當日開始應注意何項作業？",
+    "options": [
+      "於復工日起十四日直接申請全部尾款即可",
+      "只需提交竣工請款時提過復工即可",
+      "於復工日後十四日內函報文化局知悉",
+      "於復工滿三十日後向區公所備查"
+    ],
+    "answer": 2,
+    "solution": "第10點第三款要求工程開工、停工、復工或竣工各個節點，在發生日後十四日內函報文化局知悉。因此復工已發生便有獨立的函報責任，與竣工結案、進度核銷或發給尾款不是同一步驟。",
+    "explanation": "第10點第三款要求工程開工、停工、復工或竣工各個節點，在發生日後十四日內函報文化局知悉。因此復工已發生便有獨立的函報責任，與竣工結案、進度核銷或發給尾款不是同一步驟。",
+    "optionExplanations": [
+      "函報不等同於尾款請求。",
+      "不能將獨立函報延到結案。",
+      "正確：正確指出復工節點、十四日及函報機關。",
+      "時限與對象均非規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點；115年4月13日府授文資綜字第1150117246號函發布，全國法規資料庫政府公告載明自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點第10點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004769"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5336",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5336,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中文資補助作業｜不當挪用的補助處置",
+    "question": "臺中文資計畫被查獲不當挪用補助款。依第11點第四款與本文，文化局在法定條件下可作何種處理？",
+    "options": [
+      "補助機關只有加給稅額的權限，無從變更補助",
+      "視情節撤銷、變更或廢止補助，追回款項全部或部分，並得停止補助",
+      "所有挪用一律只停下年度，不得處理當年度給付",
+      "一律只口頭提醒，不得調整或追收已經撥出的款項"
+    ],
+    "answer": 1,
+    "solution": "第11點本文就列舉違規保留文化局依情節輕重調整或去除補助同意的權限，也可依法追回全部或部分，以及停止補助。第四款明列用途不符或不當挪用，故不能把後果縮成口頭提醒或只影響下一年度。",
+    "explanation": "第11點本文就列舉違規保留文化局依情節輕重調整或去除補助同意的權限，也可依法追回全部或部分，以及停止補助。第四款明列用途不符或不當挪用，故不能把後果縮成口頭提醒或只影響下一年度。",
+    "optionExplanations": [
+      "不是單純稅務行為，補助本身可以處置。",
+      "正確：具有比重判斷及相關法定處置。",
+      "不能把權限限定僅下一年度。",
+      "已經撥付並不排除依法追繳。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點；115年4月13日府授文資綜字第1150117246號函發布，全國法規資料庫政府公告載明自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點第11點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004769"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5337",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5337,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中文資補助作業｜補助成果非營利授權",
+    "question": "臺中文資補助的成果資料將供本府教育展示。就第12點，何者正確？",
+    "options": [
+      "補助一核准即把全部著作財產權永久移轉市府",
+      "本府收到單據即可不限營利與非營利方式任意使用",
+      "受補助者應無償授權本府作不限方式時間等之非營利使用",
+      "本府只能使用一次且限臺中市境內"
+    ],
+    "answer": 2,
+    "solution": "第12點採無償授權本府非營利使用，範圍不限方式、時間、次數及地域，並可依同一範圍再授權。它是授權而非所有著作財產權當然移轉，也不是將限制放在地區或一次使用，仍要辨明用途限非營利。",
+    "explanation": "第12點採無償授權本府非營利使用，範圍不限方式、時間、次數及地域，並可依同一範圍再授權。它是授權而非所有著作財產權當然移轉，也不是將限制放在地區或一次使用，仍要辨明用途限非營利。",
+    "optionExplanations": [
+      "授權的權源不等於所有權移轉。",
+      "將非營利限定錯誤移除。",
+      "正確：屬無償非營利廣泛授權。",
+      "明文不限制次數或地域。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點；115年4月13日府授文資綜字第1150117246號函發布，全國法規資料庫政府公告載明自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市古蹟歷史建築紀念建築聚落建築群史蹟文化景觀補助作業要點第12點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004769"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4547",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4547,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜板支腳次地坪及接縫",
+    "question": "架高地板的短跨承載板跨過數個支腳，研究者在相同總力下，分別於板中央和自由板邊施力。兩次結果能否直接稱為同一荷載情境？",
+    "options": [
+      "不能，所以任一邊緣試驗都沒有使用價值",
+      "可以，只要使用同一塊硫酸鈣板便不分施力點",
+      "可以，外力合計相同已完全定義板內各點反應",
+      "不同，施力位置改變支點分配"
+    ],
+    "answer": 3,
+    "solution": "板上集中力的作用位置會改變板內受力及反力分配。中央與自由邊的支承關係不同，故同一力值仍屬兩種載況；兩者各自有比較價值，應標明位置和周圍支承。",
+    "explanation": "板上集中力的作用位置會改變板內受力及反力分配。中央與自由邊的支承關係不同，故同一力值仍屬兩種載況；兩者各自有比較價值，應標明位置和周圍支承。",
+    "optionExplanations": [
+      "位置不一樣不代表結果無用",
+      "同一板也能有不同載入條件",
+      "總合力不能確定分布",
+      "正確：集中力位置是必要的載況資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4548",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4548,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜板支腳次地坪及接縫",
+    "question": "一份架高地板試驗結果顯示板中央與最接近支腳的板角，在同一加載力下有不同位移。若想分辨是板面局部彎曲還是整個支腳下移，首要加測何者？",
+    "options": [
+      "支腳頂座與下方次地坪的同時位移",
+      "只量加載頭相對固定架的行程",
+      "只把板中央應變換算為試驗力",
+      "只比對兩次施力紀錄的最大值"
+    ],
+    "answer": 0,
+    "solution": "若支腳或下方支承本身沉移，板面對實驗室的全域位移會包含該分量。同步量得板下頂座和次地坪移動，可分辨支點平移及板相對其支承的變形；只看板面數字不足以拆解。",
+    "explanation": "若支腳或下方支承本身沉移，板面對實驗室的全域位移會包含該分量。同步量得板下頂座和次地坪移動，可分辨支點平移及板相對其支承的變形；只看板面數字不足以拆解。",
+    "optionExplanations": [
+      "正確：可取得評估支承變形的獨立資料",
+      "加載頭行程混入板片及支承反應，仍不能拆分",
+      "中央局部應變不含腳座及次地坪的位移資訊",
+      "同一加載力不能說明位移發生在哪一段傳力路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4549",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4549,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜板支腳次地坪及接縫",
+    "question": "架高板原型的四腳標記依序為甲乙丙丁。首次載入只有甲乙丙三腳都接觸，丁留小間隙，續加載才看到丁腳壓力。若想比較丁腳參與前後的分力，首要報告哪一項？",
+    "options": [
+      "只把最大外力除四，當作所有階段各腳讀值",
+      "分段列出丁腳啟用及各支點反力",
+      "把未接觸和已接觸的讀值各取平均便等於丁腳歷程",
+      "只要丁腳最後有訊號，就把初始階段也記為同力"
+    ],
+    "answer": 1,
+    "solution": "四腳的幾何位置固定，不代表每一個載入階段都在工作。丁腳起初有間隙，接觸後才進入分力系統；比較時須保存轉換事件與各腳讀值，不能把後期分配向前套入所有荷載級。",
+    "explanation": "四腳的幾何位置固定，不代表每一個載入階段都在工作。丁腳起初有間隙，接觸後才進入分力系統；比較時須保存轉換事件與各腳讀值，不能把後期分配向前套入所有荷載級。",
+    "optionExplanations": [
+      "固定均分假定與初期未接觸矛盾",
+      "正確：保留實際支承條件改變時序",
+      "平均值不保存加載歷程",
+      "有末端反力不證早期同樣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4550",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4550,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜板支腳次地坪及接縫",
+    "question": "架高地板量測在板邊中央加載，研究者想區分「外周無相鄰板」和「同一邊與相鄰板共同支承」兩種狀態。怎麼定義試驗較清楚？",
+    "options": [
+      "只標記兩次都叫邊中央試驗，其他皆可略去",
+      "用同樣的加載力便可保證共有相鄰板的效果一致",
+      "只需記錄板面材質及厚度，不用註明接縫",
+      "列明鄰板、接縫傳力和支腳邊界"
+    ],
+    "answer": 3,
+    "solution": "邊中央是一個載重位置名稱，其作用取決於板邊又接到什麼構件。自由外周與可經接縫或支座傳遞到相鄰單元的邊界不同；要比較兩種反應，應說明相鄰板及接頭如何存在。",
+    "explanation": "邊中央是一個載重位置名稱，其作用取決於板邊又接到什麼構件。自由外周與可經接縫或支座傳遞到相鄰單元的邊界不同；要比較兩種反應，應說明相鄰板及接頭如何存在。",
+    "optionExplanations": [
+      "把兩種邊界混寫",
+      "同力不能建立共同作用",
+      "材料欄不能說明接縫傳力",
+      "正確：位置名稱不取代邊界說明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4551",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4551,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜板支腳次地坪及接縫",
+    "question": "一套架高地板的結構下有本層鋼次梁，試件四個支腳並非全都落在同一根次梁上。若有人只從承載板平面圖推算次梁荷重，哪項資料重要？",
+    "options": [
+      "面板在原平面的裝配分格間距",
+      "支腳實際落點與下方次梁的對應位置",
+      "只用兩根次梁的斷面尺寸比",
+      "用完成面同一標高畫分荷載範圍"
+    ],
+    "answer": 1,
+    "solution": "板面荷載先到各支腳後，再依支腳下方的支承傳到一根或數根次梁。要算一根次梁收到多少力，須知道地板板片、支腳與次梁三者的空間對應，不可只由板平面推定所有反力到同一梁。",
+    "explanation": "板面荷載先到各支腳後，再依支腳下方的支承傳到一根或數根次梁。要算一根次梁收到多少力，須知道地板板片、支腳與次梁三者的空間對應，不可只由板平面推定所有反力到同一梁。",
+    "optionExplanations": [
+      "面板分格本身不能判斷腳座在哪一根次梁上",
+      "正確：需查反力向下到達的支承",
+      "構件性質無法代替外力實際作用所在",
+      "完成面高程不反映每個腳座下方的承載構件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4552",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4552,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜板支腳次地坪及接縫",
+    "question": "架高板接縫處加載時，左右兩片板面讀值不同，並以同一固定架為共同參照。若想確認接縫兩側形成的高低差，可以用哪種資料？",
+    "options": [
+      "取兩片板所有讀值的絕對值總和",
+      "同一時刻、同方向的近縫位移差",
+      "左右兩片板出廠時質量相減",
+      "左右兩片板中央的一日最大位移平均"
+    ],
+    "answer": 1,
+    "solution": "接縫高低差是相鄰位置在同一方向和同一時刻的相對位移。兩片板中央的峰值可能來自不同時段，亦不反映接縫兩側，故須匹配測點和時間才能交代是否形成局部高低差。",
+    "explanation": "接縫高低差是相鄰位置在同一方向和同一時刻的相對位移。兩片板中央的峰值可能來自不同時段，亦不反映接縫兩側，故須匹配測點和時間才能交代是否形成局部高低差。",
+    "optionExplanations": [
+      "取絕對值相加會丟失方向",
+      "正確：同時測量接縫位置才能比較",
+      "質量和位移不是同一物理量",
+      "時間及位置都可能不對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4553",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4553,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜板支腳次地坪及接縫",
+    "question": "在大小相同的兩塊架高地板相鄰邊下方，有一個支腳與兩板共用。量到此腳總反力為 6 kN，但沒有各板到該頂座的獨立力讀值。能由此判定各板分配了三千牛頓嗎？",
+    "options": [
+      "可以，只要兩板尺寸相同就能保證均分",
+      "可以，因為共用同一頂座必等於等力",
+      "支腳總力已知，個別分力未定",
+      "不能，因此兩板各自的力均必等於六千牛頓"
+    ],
+    "answer": 2,
+    "solution": "頂座感測所得的數字是兩板施力的合計，沒有保存各自傳入的比例。同一頂座可以提供共同位移條件，但共同位移不是共同反力；若載入位置或鄰近支承不同，兩板可各有不同的分力。",
+    "explanation": "頂座感測所得的數字是兩板施力的合計，沒有保存各自傳入的比例。同一頂座可以提供共同位移條件，但共同位移不是共同反力；若載入位置或鄰近支承不同，兩板可各有不同的分力。",
+    "optionExplanations": [
+      "相同尺寸不足以判定兩板同載",
+      "共同支點不表示左右作用力相同",
+      "正確：同一個總和容許多種分配",
+      "兩者若各六便不符合合力六"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4554",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4554,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜板支腳次地坪及接縫",
+    "question": "同事把高架板單片試驗標示為「只有板和四角支座」，但圖中實現場還有次地坪鋼梁。此試驗結果主要能代表什麼？",
+    "options": [
+      "完整地坪鋼梁所受全部反力的詳細分布",
+      "所有非同型支腳在實地的變形性能",
+      "每一種次地坪上的整組地板位移",
+      "在試驗所用支座邊界下的單片反應"
+    ],
+    "answer": 3,
+    "solution": "單片試驗能說明給定板片與支座配置的機械反應。實際系統若在次樓層還有較柔的樓板或鋼梁，位移與反力可能包含更多構件影響；因此不能從單板試驗直接推全系統反應。",
+    "explanation": "單片試驗能說明給定板片與支座配置的機械反應。實際系統若在次樓層還有較柔的樓板或鋼梁，位移與反力可能包含更多構件影響；因此不能從單板試驗直接推全系統反應。",
+    "optionExplanations": [
+      "沒有完整次梁系統",
+      "非同型支腳不在檢查範圍",
+      "其他支承邊界未經測試",
+      "正確：限制在受測尺度及支承"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4555",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4555,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜面層芯板與全系統反應",
+    "question": "硫酸鈣架高地板上部黏結石面層。用有石面層的整板荷重位移結果去代表裸板「材料彈性模數」，何者合理？",
+    "options": [
+      "石面只影響外觀，因此不會改變結構讀值",
+      "不能直接代表，整板還包含面層及相容作用",
+      "把板件總質量扣石面重量即可得到裸板模數",
+      "只要主芯材相同，所得就是裸板材料模數"
+    ],
+    "answer": 1,
+    "solution": "整件彎曲反應同時受芯板、面層、相對黏結狀態和支承影響。裸板的材料彈性模數需要能隔離材料及所受方向的測試；不能從包含其他層的系統曲線直接代換。",
+    "explanation": "整件彎曲反應同時受芯板、面層、相對黏結狀態和支承影響。裸板的材料彈性模數需要能隔離材料及所受方向的測試；不能從包含其他層的系統曲線直接代換。",
+    "optionExplanations": [
+      "石面仍可能參與彎曲",
+      "正確：複合構件反應不是單一材性",
+      "質量差不足以求彈性模數",
+      "外層影響截面與相容性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4556",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4556,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜面層芯板與全系統反應",
+    "question": "試驗要比較「有面層」和「無面層」的架高板反應。結果其中一組改用較硬的支腳，其餘設置相同。最嚴謹的處理？",
+    "options": [
+      "試驗組別名稱已說面層，就可全歸因面層",
+      "同樣的最大施力即可消除支腳柔度差",
+      "以組合差暫列結果，再用相同支腳重做對照",
+      "軟硬支腳不是板材部分，故足可不記錄"
+    ],
+    "answer": 2,
+    "solution": "較硬支腳可能減少整體沉移或改變板的支承變位，因此兩組差異可能來自面層或支腳。若需要隔離面層的效果，應保持支承條件一致，或用經獨立量測驗證的方式將兩項作用分開。",
+    "explanation": "較硬支腳可能減少整體沉移或改變板的支承變位，因此兩組差異可能來自面層或支腳。若需要隔離面層的效果，應保持支承條件一致，或用經獨立量測驗證的方式將兩項作用分開。",
+    "optionExplanations": [
+      "試驗命名不能證明唯一原因",
+      "同力不抵消不同的支承移動",
+      "正確：保留證據但不超出因果範圍",
+      "支腳仍為系統邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4557",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4557,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜面層芯板與全系統反應",
+    "question": "課堂的架高板裝配件受同一位移控制。一種配置總測力五千牛頓，另知實際次樓板已有部分位移；換另一配置總測力七千牛頓。兩配置板面位移相同但次樓板讀值不同。能否僅此推定新配置的板片本體較剛？",
+    "options": [
+      "可以，總力較大必表示單片材料模數較高",
+      "不能，需分離支承位移與板變形",
+      "不能，所以新配置必是板片較柔",
+      "可以，只要兩組地坪完成面相同"
+    ],
+    "answer": 1,
+    "solution": "板表面對固定架的位移可能包含下部樓板、腳座和板片自身的變形。總力對表面的比值可描述整組的等效反應，卻不能在底部也移動且邊界不同時，直接等同板片本體的剛度。",
+    "explanation": "板表面對固定架的位移可能包含下部樓板、腳座和板片自身的變形。總力對表面的比值可描述整組的等效反應，卻不能在底部也移動且邊界不同時，直接等同板片本體的剛度。",
+    "optionExplanations": [
+      "把系統斜率誤當材料參數",
+      "正確：須辨識板片相對於支承的變形",
+      "欠缺證據不表示相反結論",
+      "完成面外觀不分離位移來源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4558",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4558,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜面層芯板與全系統反應",
+    "question": "薄石面層貼在硫酸鈣板上。比較兩個試驗，一組量面層表面最大應變，另一組量芯板下表面應變。報告稱兩組數字可以直接排最大材料應變，何處可改進？",
+    "options": [
+      "兩種應變值接近即可認定黏結完好且整板等效",
+      "先對齊測點、材料及受力狀態",
+      "把芯板下表面應變改叫面層應變便可以",
+      "將兩數都寫成正值即可比較兩種材料所有位置"
+    ],
+    "answer": 1,
+    "solution": "應變所在材料和位置會影響其符號及數值，面層上表面與芯材下表面也可能處於不同拉壓狀態。應明列量測軸與受力階段，避免把不同層位的讀值解讀成同一材料的最大變形。",
+    "explanation": "應變所在材料和位置會影響其符號及數值，面層上表面與芯材下表面也可能處於不同拉壓狀態。應明列量測軸與受力階段，避免把不同層位的讀值解讀成同一材料的最大變形。",
+    "optionExplanations": [
+      "局部兩讀值無法驗證整個黏接",
+      "正確：保留應變方向及測點材料層",
+      "更改名稱不會改變量測位置",
+      "改成正值會丟失拉壓資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4559",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4559,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜面層芯板與全系統反應",
+    "question": "近接縫處整板受彎試驗的表面影像看到石面局部有外觀變化，但板下芯材未攝影。僅依影像能證明什麼？",
+    "options": [
+      "只確認可見表面的變化",
+      "兩材必在同一時點以完全相同的方式變形",
+      "芯材不可見即表示無任何反應",
+      "石面局部變化必與芯材全厚度反應一致"
+    ],
+    "answer": 0,
+    "solution": "石面影像直接反映可視表面的狀態，並未同時提供芯材深度範圍的資訊。若要判定局部外觀改變與分層構件是否同時發展，須加上可定位時間及深度的組裝或分材觀測。",
+    "explanation": "石面影像直接反映可視表面的狀態，並未同時提供芯材深度範圍的資訊。若要判定局部外觀改變與分層構件是否同時發展，須加上可定位時間及深度的組裝或分材觀測。",
+    "optionExplanations": [
+      "正確：不把表面觀測外推至未量芯材",
+      "未量芯板時點不能宣布同步",
+      "不可見不等於沒有反應",
+      "缺少截面資訊不能保證相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4560",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4560,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜面層芯板與全系統反應",
+    "question": "課堂比較架高板兩個不同鋼腳座配置，單支腳校正得到同力下其上下標距縮短相同；裝成地坪後甲較乙中央位移大二毫米。何者可由這兩組實驗直接推出？",
+    "options": [
+      "僅確認單腳對照反應相同",
+      "裝配時每個腳座的反力都一定完全相同",
+      "甲多出的二毫米必全由同一鋼腳座壓縮",
+      "只要單腳反應一樣，兩組地坪面變形必然等同"
+    ],
+    "answer": 0,
+    "solution": "孤立腳座同力下的校正只提供該腳在指定條件的反應。裝入全地坪後，每腳實際荷載和邊界可能改變，還有板面彎曲與接縫作用。兩個測試在不同尺度，不能代替全組差異的分解。",
+    "explanation": "孤立腳座同力下的校正只提供該腳在指定條件的反應。裝入全地坪後，每腳實際荷載和邊界可能改變，還有板面彎曲與接縫作用。兩個測試在不同尺度，不能代替全組差異的分解。",
+    "optionExplanations": [
+      "正確：組裝受力需另查",
+      "單腳試驗未讀各腳分力",
+      "未分離板與支承變形",
+      "同單件資料不足以確定系統反應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4561",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4561,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜面層芯板與全系統反應",
+    "question": "兩種地坪試驗的總外力相同，一種使用小接觸頭，一種使用分載墊跨過兩片面層。若小頭出現較大局部壓痕，合理結論何者？",
+    "options": [
+      "總外力固定則局部壓力不可能有差",
+      "小頭變形較大可證次樓板完全無反應",
+      "局部壓痕不能替代整體位移",
+      "局部壓痕可直接代替所有腳座的沉移值"
+    ],
+    "answer": 2,
+    "solution": "壓頭面積及位置可能改變局部壓力與材料表面的接觸條件。壓痕代表一處局部變形，不能拿來替代整組架高板彎曲或次樓板沉移；對照試驗亦應明列頭部接觸方式。",
+    "explanation": "壓頭面積及位置可能改變局部壓力與材料表面的接觸條件。壓痕代表一處局部變形，不能拿來替代整組架高板彎曲或次樓板沉移；對照試驗亦應明列頭部接觸方式。",
+    "optionExplanations": [
+      "同總力可以有不同分布",
+      "局部現象不能排除下部變形",
+      "正確：留意載入面積及輸出量測尺度",
+      "壓痕不是支承沉移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4562",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4562,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜面層芯板與全系統反應",
+    "question": "同一類硫酸鈣架高板用受控溼度環境後，另有未經相同環境處理的試板。若只想比較幾何支承差異，何項應先對齊？",
+    "options": [
+      "統一試驗室溫度但不管試板調濕時間",
+      "只對齊試驗的最高加載力與速度",
+      "比對出廠含水率但保留不同的環境處理",
+      "兩組試板溼度狀態與其他材料條件"
+    ],
+    "answer": 3,
+    "solution": "材料在不同環境狀態下的反應可能不同。若研究要觀察支承幾何的獨立效果，應使調濕與材料狀態盡量一致，或在報告中把差異納入比較；不能僅因板型一樣就忽略環境處理。",
+    "explanation": "材料在不同環境狀態下的反應可能不同。若研究要觀察支承幾何的獨立效果，應使調濕與材料狀態盡量一致，或在報告中把差異納入比較；不能僅因板型一樣就忽略環境處理。",
+    "optionExplanations": [
+      "同溫不能保證試板內含水已達可比較狀態",
+      "相同加載程序不能消除試體先前含水狀態差",
+      "出廠紀錄不能代表不同處理後的試板狀態",
+      "正確：降低材料狀態混入支承效果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4563",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4563,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜點載與通過接縫的輪載",
+    "question": "帶輪載試驗的輪子通過兩片架高板的接縫。若與單次把靜力施在板中央比較，哪個條件最明顯不同？",
+    "options": [
+      "兩種反應都只代表材料本體均勻壓縮",
+      "載重作用點始終相同而只有名字不同",
+      "載重作用點移動，可反覆越縫",
+      "兩種試驗的接觸區必定完全一致"
+    ],
+    "answer": 2,
+    "solution": "滾輪載重在不同時刻作用於不同位置，通過接縫時也可能使相鄰板及支腳的分力改變。單一中心靜壓沒有這項路徑過程；即使輪重等於靜載，兩種載況也應分別註明。",
+    "explanation": "滾輪載重在不同時刻作用於不同位置，通過接縫時也可能使相鄰板及支腳的分力改變。單一中心靜壓沒有這項路徑過程；即使輪重等於靜載，兩種載況也應分別註明。",
+    "optionExplanations": [
+      "還有組裝板及支承反應",
+      "輪子往前時作用點在變",
+      "正確：有移動路徑及重複特性",
+      "輪接觸與壓頭未必相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4564",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4564,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜點載與通過接縫的輪載",
+    "question": "一次輪載試驗最大板面位移在輪子剛越過接縫時出現。試驗機只保留輪子經過板中央那一刻的靜畫面。是否足夠核對最大位移發生位置？",
+    "options": [
+      "不夠，所以最大位移的數字不能保留",
+      "足夠，只要畫面內看得見輪子",
+      "足夠，因移動載重的最大位移總在板中央",
+      "需同步取得輪位與位移"
+    ],
+    "answer": 3,
+    "solution": "最大位移出現時的輪位需要與位移訊號在時間上配對。只拍中央位置沒有越縫期間的變化，故不足以定位峰值發生在哪裡；仍能保存儀器量到的峰值，但應明確表示位置尚待核對。",
+    "explanation": "最大位移出現時的輪位需要與位移訊號在時間上配對。只拍中央位置沒有越縫期間的變化，故不足以定位峰值發生在哪裡；仍能保存儀器量到的峰值，但應明確表示位置尚待核對。",
+    "optionExplanations": [
+      "峰值與位置是兩種資料完整度",
+      "一張照片無法涵蓋整個通過過程",
+      "峰值不保證位於中央",
+      "正確：時間與位置配對才可確認事件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4565",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4565,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜點載與通過接縫的輪載",
+    "question": "課堂一輪載荷的兩條通過路線：甲在面板重複六次，每次穿過接縫兩道；乙重複四次，每次穿過三道。若問哪條總越縫次數較多，何者正確？",
+    "options": [
+      "兩條都越過十二次",
+      "甲多二次，因單獨計循環數",
+      "乙多一次，因單次多越一道",
+      "甲十二次、乙十六次，乙較多"
+    ],
+    "answer": 0,
+    "solution": "總越縫次數是各路線每次跨過的接縫數乘以重複通過次數，兩條皆為十二。即使總次數相同，各自走向、輪的受力順序及每道接縫分到的次數未必相同，所以不宜宣稱載況完全等效。",
+    "explanation": "總越縫次數是各路線每次跨過的接縫數乘以重複通過次數，兩條皆為十二。即使總次數相同，各自走向、輪的受力順序及每道接縫分到的次數未必相同，所以不宜宣稱載況完全等效。",
+    "optionExplanations": [
+      "正確：六乘二等於四乘三",
+      "只看循環未乘每次越縫數",
+      "只看單次越縫未乘循環",
+      "乙四乘三不是十六"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4566",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4566,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜點載與通過接縫的輪載",
+    "question": "輪載試驗同一路徑上測到板內中央有位移峰，而接縫高低差的最大值出現在稍後。報告把兩個峰值並列，但未註明量測時刻。對其結論應補什麼？",
+    "options": [
+      "報告僅需將二者同名為地板位移",
+      "將兩峰相減即可直接得支腳反力",
+      "分列峰時與對應輪位",
+      "兩個峰值都出現過，就一定同時發生"
+    ],
+    "answer": 2,
+    "solution": "板片中央位移和接縫兩側高低差是不同的反應量。兩個讀值的峰值即使在同一次輪載通過，也可能發生於不同位置與時刻。分開標出事件可避免把異時發生的極值當成同一受力狀態。",
+    "explanation": "板片中央位移和接縫兩側高低差是不同的反應量。兩個讀值的峰值即使在同一次輪載通過，也可能發生於不同位置與時刻。分開標出事件可避免把異時發生的極值當成同一受力狀態。",
+    "optionExplanations": [
+      "合併名稱會混淆物理量",
+      "位移差不能直接給力",
+      "正確：保留兩個極值各自的條件",
+      "同一試驗不表示同時發生"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4567",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4567,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜點載與通過接縫的輪載",
+    "question": "原型地板輪載試驗在固定輪重下觀察到板及次梁有可量位移。一份板材單體規格只有中央靜力讀數。要論述移動載重反應，哪種證據最直接？",
+    "options": [
+      "對應試體與支承的輪載實測",
+      "有輪胎尺寸外觀就可取代滿載試驗",
+      "由板單體中央靜壓即可得到所有越縫反應",
+      "使用規格紙的總自重欄就可推所有動態位移"
+    ],
+    "answer": 0,
+    "solution": "輪載路徑及接縫位置會讓板與支承的分配隨時間改變，單一靜力點不能直接描述。應以載重條件和系統構造對應的實測輔助，並聲明其他不同路徑或支承配置仍需另外核對。",
+    "explanation": "輪載路徑及接縫位置會讓板與支承的分配隨時間改變，單一靜力點不能直接描述。應以載重條件和系統構造對應的實測輔助，並聲明其他不同路徑或支承配置仍需另外核對。",
+    "optionExplanations": [
+      "正確：與欲解讀的載重及系統尺度相容",
+      "外觀不提供完整力學反應",
+      "固定荷載位置不代表移動路徑",
+      "自重無法決定輪載位移歷程"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4568",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4568,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜點載與通過接縫的輪載",
+    "question": "兩套架高地板做輪載通過試驗，一套在一般板路徑，另一套經過一條有較寬裝配縫的邊線。若後者讀值較大，最妥當的報告描述是什麼？",
+    "options": [
+      "僅能比較兩種路徑工況",
+      "可斷定差異完全與輪子方向無關",
+      "將兩次讀值平均即可得到唯一的接縫允許值",
+      "可斷定差異完全由縫寬造成，與路徑無關"
+    ],
+    "answer": 0,
+    "solution": "不同路徑可能同時改變輪子到支腳及接縫的位置關係。如果要檢查縫寬效應，應使其他路徑和支承條件相近，再比較不同縫寬。不匹配的試驗仍能敘述各自觀測，但不能直接歸因單一變項。",
+    "explanation": "不同路徑可能同時改變輪子到支腳及接縫的位置關係。如果要檢查縫寬效應，應使其他路徑和支承條件相近，再比較不同縫寬。不匹配的試驗仍能敘述各自觀測，但不能直接歸因單一變項。",
+    "optionExplanations": [
+      "正確：保留組合結果且限制因果推論",
+      "未控制方向不能排除影響",
+      "平均非工程允許狀態或正式試驗判準",
+      "兩次不只改一個因素"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4569",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4569,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜輪載後殘留位移",
+    "question": "一次教學試驗分四組循環，每組卸載後待讀值穩定，板面相對初始基準的殘留位移依序為 0.10、0.15、0.24、0.29 mm。第三組對前一組新增多少，且此量與載重峰值有何關係？",
+    "options": [
+      "0.24 mm，等於第三組載重峰值",
+      "0.14 mm，是第三組與第一組的全部變形",
+      "0.05 mm，可代替第三組載重中的最大位移",
+      "0.09 mm，是兩次卸載後讀值的差"
+    ],
+    "answer": 3,
+    "solution": "題目的各數是卸載後對同一初始基準的讀值，第三組新增量應由第三組零點二四扣除第二組零點一五，得到零點零九毫米。此量描述相鄰循環組卸載後的殘留變化，不能充當加輪重時的最大位移或判定原因。",
+    "explanation": "題目的各數是卸載後對同一初始基準的讀值，第三組新增量應由第三組零點二四扣除第二組零點一五，得到零點零九毫米。此量描述相鄰循環組卸載後的殘留變化，不能充當加輪重時的最大位移或判定原因。",
+    "optionExplanations": [
+      "零點二四是對初始基準的殘留讀值",
+      "這組差值跳過了題目指定的比較基準",
+      "後一組與第三組的差不等於載重中峰值",
+      "正確：相鄰兩組的穩定卸載讀值相差零點零九"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4570",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4570,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "硫酸鈣架高地板載重試驗｜點載與通過接縫的輪載",
+    "question": "地板動態輪載與靜態點載後都未觀察到同一表面的永久印痕。是否可以用這項結果確認兩組腳座在全歷程中都沒有相對運動？",
+    "options": [
+      "不能，所以腳座必曾出現相同變位",
+      "可以，只要每組表面都沒有印痕必可推定腳座不動",
+      "不能，無印痕不是腳座位移量測",
+      "可以，因有任何腳座運動都一定會在面層留下永久凹痕"
+    ],
+    "answer": 2,
+    "solution": "永久表面印痕和支腳位移是不同的觀察量。支腳可能有可回復位移，也可能不在面層留下永久痕跡；要確認腳座反應，仍需要相應位置及時間的量測，不能由無印痕推定。",
+    "explanation": "永久表面印痕和支腳位移是不同的觀察量。支腳可能有可回復位移，也可能不在面層留下永久痕跡；要確認腳座反應，仍需要相應位置及時間的量測，不能由無印痕推定。",
+    "optionExplanations": [
+      "缺資料不能證明必有變位",
+      "無壓痕不足以確定支承穩定",
+      "正確：需有對應構件、方向與歷程資料",
+      "可回復運動未必留下永久記號"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BRE 原始足尺架高地板報告：硫酸鈣板、鋼腳座、變形與輪載",
+        "url": "https://www.technikfloor.co.uk/PDF/BRE_Report_226-135_2.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
