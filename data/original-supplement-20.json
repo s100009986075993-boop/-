@@ -3794,5 +3794,3817 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4272",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4272,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：毛開口與外廓分讀",
+    "question": "Robern RC2026D4 顯示名義門面寬 20 英吋，工務因此把嵌入粗開口寫成同寬。依原廠名義寬、高、深三欄，應修為何組？",
+    "options": [
+      "寬二十、高二十四、深四英吋",
+      "寬十八、高二十六、深四英吋",
+      "寬十八、高二十四、深五又十六分之一英吋",
+      "寬十八、高二十四、深四英吋"
+    ],
+    "answer": 3,
+    "solution": "這款嵌入安裝的粗開口寬、高、深分別為十八、二十四、四英吋，外廓寬只是完成後可見面材的尺度，不能直轉為牆內開口。同組文件另有壁掛外凸，該數值量的是牆面外，不是嵌入所需的牆內空間。開口施工圖應標明尺寸的名稱與基準。",
+    "explanation": "這款嵌入安裝的粗開口寬、高、深分別為十八、二十四、四英吋，外廓寬只是完成後可見面材的尺度，不能直轉為牆內開口。同組文件另有壁掛外凸，該數值量的是牆面外，不是嵌入所需的牆內空間。開口施工圖應標明尺寸的名稱與基準。",
+    "optionExplanations": [
+      "把外廓寬當牆內框寬",
+      "取了非開口的型錄等級高度",
+      "將壁掛外凸混入嵌入深度",
+      "正確：三方向均為該型號開口尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Robern RC2026D4 型式剖面",
+        "url": "https://resources.kohler.com/interiors/robern/pdf/R3Series_RC2026D4_Spec.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4273",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4273,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：兩安裝型的外凸差",
+    "question": "在同一牆面位置試排 Robern RC2026D4，依規格壁掛式外凸 5 又 1⁄16 英吋，嵌入式外凸 1 又 1⁄16 英吋。只比這兩個名義外凸數值，選嵌入會減少多少？",
+    "options": [
+      "三又八分之七英吋",
+      "六又八分之一英吋",
+      "四英吋",
+      "五又十六分之一英吋"
+    ],
+    "answer": 2,
+    "solution": "兩種外凸皆應以完成牆面為基準，不需把粗開口的牆後深度再加到其中一個值。五又十六分之一與一又十六分之一的分數部分相同，扣除後剩四英吋。這能說明兩種配置的外廓差，仍不能單以閉門厚度推定門打開不會撞到旁側物件。",
+    "explanation": "兩種外凸皆應以完成牆面為基準，不需把粗開口的牆後深度再加到其中一個值。五又十六分之一與一又十六分之一的分數部分相同，扣除後剩四英吋。這能說明兩種配置的外廓差，仍不能單以閉門厚度推定門打開不會撞到旁側物件。",
+    "optionExplanations": [
+      "差值中的分數本應恰好抵銷",
+      "把兩項外凸加在一起",
+      "正確：共同牆面基準的兩個外凸相減",
+      "只是壁掛外凸值而非差量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Robern RC2026D4 產品規格",
+        "url": "https://resources.kohler.com/interiors/robern/pdf/R3Series_RC2026D4_Spec.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4274",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4274,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：四邊樣板界面",
+    "question": "Robern RC2026D4 的非承重隔間展示樣板，設計側剖面在左右都有框材，開口上下卻未設框。依原廠嵌入剖面，品管應特別記錄何項？",
+    "options": [
+      "上下缺框，原圖粗開口四邊都應有框材",
+      "以玻璃層板支點代替開口四邊框材",
+      "只留上框即可，兩側與下方都不必查",
+      "只有左右需有框，上下空著就是原廠原樣"
+    ],
+    "answer": 0,
+    "solution": "指定型號的安裝剖面在嵌入位置明列四邊都有框料，圖上同時畫出左右邊與上下橫向材。這是開口界面送審，不是更動結構牆；若只發現左右兩側存在，尚不能通過四邊查驗。櫃內玻璃層架支點是承托收納隔板的部件，不承擔牆洞周界構成。",
+    "explanation": "指定型號的安裝剖面在嵌入位置明列四邊都有框料，圖上同時畫出左右邊與上下橫向材。這是開口界面送審，不是更動結構牆；若只發現左右兩側存在，尚不能通過四邊查驗。櫃內玻璃層架支點是承托收納隔板的部件，不承擔牆洞周界構成。",
+    "optionExplanations": [
+      "正確：原廠剖面對四周皆有要求",
+      "兩種部位的功能無法替代",
+      "只設上框沒有符合四邊",
+      "忽略了上下框料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Robern RC2026D4 型式剖面",
+        "url": "https://resources.kohler.com/interiors/robern/pdf/R3Series_RC2026D4_Spec.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4275",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4275,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：同廠鏡像表面分部",
+    "question": "Robern RC2026D4 型錄寫三個鏡面，驗收人員因此要求櫃體後板及兩片外側邊都配鏡。原廠的三鏡面應認在哪裡？",
+    "options": [
+      "門板正面與兩片玻璃隔板上表面",
+      "櫃內頂面、底面及櫃體後壁",
+      "櫃內後壁與門板的正反兩側",
+      "櫃內後壁與櫃體外部左右側"
+    ],
+    "answer": 2,
+    "solution": "此型號三鏡面設計由櫃體內後方及鏡門的前後兩面組成，合計三個，不是在數任何靠近它的玻璃面。壁掛時可另購側面收邊配件，但不納入三鏡面描述。點交時把開門後的門背鏡和櫃後鏡分列，才不會以外罩鏡片或層板代替欠缺的面。",
+    "explanation": "此型號三鏡面設計由櫃體內後方及鏡門的前後兩面組成，合計三個，不是在數任何靠近它的玻璃面。壁掛時可另購側面收邊配件，但不納入三鏡面描述。點交時把開門後的門背鏡和櫃後鏡分列，才不會以外罩鏡片或層板代替欠缺的面。",
+    "optionExplanations": [
+      "層板是收納面而非三鏡的一部分",
+      "沒有計入門兩面的主要鏡面",
+      "正確：正面與背面的門鏡都計入型錄說法",
+      "外側壁鏡是另一類配件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Robern RC2026D4 產品規格",
+        "url": "https://resources.kohler.com/interiors/robern/pdf/R3Series_RC2026D4_Spec.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4276",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4276,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：層板格點調整",
+    "question": "Robern RC2026D4 兩個層板支承點均應上調 2½ 英吋，且原廠調位以每格半英吋計，兩側一樣水平。每側需上移幾格？",
+    "options": [
+      "五格",
+      "四格",
+      "三格",
+      "十格"
+    ],
+    "answer": 0,
+    "solution": "兩側坡度需一致，因此問題是各一側應依同一定位逐格上移，不是把所有支點的動作相加。二又半英吋除以每格半英吋，得五格。只移三或四格不足，十格則是兩側合在一起的操作總格數，不是任一單側位置。安裝後還要確認層板兩側同高。",
+    "explanation": "兩側坡度需一致，因此問題是各一側應依同一定位逐格上移，不是把所有支點的動作相加。二又半英吋除以每格半英吋，得五格。只移三或四格不足，十格則是兩側合在一起的操作總格數，不是任一單側位置。安裝後還要確認層板兩側同高。",
+    "optionExplanations": [
+      "正確：目標高度按每格半英吋換算",
+      "每側只升二英吋",
+      "每側只升一又半英吋",
+      "是兩側格數之和而非單側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Robern RC2026D4 產品規格",
+        "url": "https://resources.kohler.com/interiors/robern/pdf/R3Series_RC2026D4_Spec.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4277",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4277,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：單雙門五金清冊",
+    "question": "Robern R³ 的 CB-RC2426D4FP1 單門隨箱兩個 mounting plates，另一批 CB-RC2426D4FP2 雙門為不同分組。按原廠手冊，四台 FP2 應收到多少片 mounting plates？",
+    "options": [
+      "八片",
+      "二十四片",
+      "十六片",
+      "十二片"
+    ],
+    "answer": 3,
+    "solution": "安裝手冊分型號列出不同套件，雖然單門與雙門共享相同名義尺寸和數個層板，門數不同在隨箱配件表仍是不同項。雙門型每台列三片安裝片，四台共十二片。不可把單門的兩片、層板支承點數或固定螺絲的數目移到安裝片欄。",
+    "explanation": "安裝手冊分型號列出不同套件，雖然單門與雙門共享相同名義尺寸和數個層板，門數不同在隨箱配件表仍是不同項。雙門型每台列三片安裝片，四台共十二片。不可把單門的兩片、層板支承點數或固定螺絲的數目移到安裝片欄。",
+    "optionExplanations": [
+      "沿用單門的每台兩片",
+      "可能錯取層板支承件數",
+      "可能把每台四支螺絲當安裝片",
+      "正確：四台雙門乘每台三片"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Robern R³ 安裝手冊（嵌入式與點料）",
+        "url": "https://resources.kohler.com/interiors/robern/pdf/R3Series_Installation.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4278",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4278,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：固定螺絲與鉸鏈飾蓋",
+    "question": "Robern R³ 嵌入式鏡櫃裝妥，外露固定螺絲與鉸鏈調整孔都待遮蓋。手冊分別指定什麼？",
+    "options": [
+      "固定螺絲用扣帽，鉸鏈調整孔用銘牌蓋",
+      "固定螺絲用銘牌蓋，鉸鏈調整孔用扣帽",
+      "兩種孔一律用側鏡的面材覆住",
+      "兩種孔一律用玻璃層板支架覆住"
+    ],
+    "answer": 0,
+    "solution": "原廠收尾順序把遮住固定螺絲的帽與遮住鉸鏈調整孔的銘牌分開。兩個配件不是因為外觀看起來都可遮物就可互換，完成後若要查調整位置也要先辨識正確蓋件。層板支撐及壁掛側鏡的功能在其他位置，不應提供這兩個明列的收尾動作。",
+    "explanation": "原廠收尾順序把遮住固定螺絲的帽與遮住鉸鏈調整孔的銘牌分開。兩個配件不是因為外觀看起來都可遮物就可互換，完成後若要查調整位置也要先辨識正確蓋件。層板支撐及壁掛側鏡的功能在其他位置，不應提供這兩個明列的收尾動作。",
+    "optionExplanations": [
+      "正確：兩個遮露部位各別使用正確零件",
+      "兩個蓋件的部位互換",
+      "側鏡面不是手冊要求的孔蓋",
+      "層架托點不能當做螺絲與調整孔蓋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Robern R³ 安裝手冊（嵌入式與點料）",
+        "url": "https://resources.kohler.com/interiors/robern/pdf/R3Series_Installation.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4279",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4279,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：兩款原廠側鏡供貨",
+    "question": "明裝改修的報價同列 Robern RC2026D4 與 KOHLER Embark K-R33287。兩者都有側面收邊需求，依各自標準產品表，如何分配套件預算？",
+    "options": [
+      "兩款均應另買一套原廠側鏡",
+      "前者標準貨已隨附，後者才另列套件",
+      "兩款均可由嵌入五金直接作側鏡套裝",
+      "前者另列壁掛鏡面套件，後者標準貨已列側鏡套件"
+    ],
+    "answer": 3,
+    "solution": "兩件產品都是可壁掛或嵌入的鏡櫃，不能因此推定配件的供應方式相同。Robern 規格要求壁掛套件並另列側鏡料號，Embark 產品表則在明裝情況明列包含側鏡套件。緊鄰的掛件或嵌入安裝螺絲不是可見側面的收邊，報價要對應每一款。",
+    "explanation": "兩件產品都是可壁掛或嵌入的鏡櫃，不能因此推定配件的供應方式相同。Robern 規格要求壁掛套件並另列側鏡料號，Embark 產品表則在明裝情況明列包含側鏡套件。緊鄰的掛件或嵌入安裝螺絲不是可見側面的收邊，報價要對應每一款。",
+    "optionExplanations": [
+      "誤把 Embark 含在基礎清單的配件重複加價",
+      "將兩廠供應方式對調",
+      "嵌入固定件不構成側面鏡邊件",
+      "正確：分別對應另購與隨貨的表列方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Robern RC2026D4 產品規格",
+        "url": "https://resources.kohler.com/interiors/robern/pdf/R3Series_RC2026D4_Spec.pdf#page=1"
+      },
+      {
+        "title": "KOHLER Embark K-R33287 型錄",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/K-R33287_spec_US-CA_Kohler_en.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4280",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4280,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：同寬櫃的開口互換",
+    "question": "既有 Robern RC2026D4 的開口寬 18、高 24、深 4 英吋。改採外觀同稱 20×26 的 KOHLER K-R33287，按名義凹口尺寸比較，總寬與總高須各增加多少？",
+    "options": [
+      "寬增加四分之三，高增加八分之三英吋",
+      "寬與高各增加四分之三英吋",
+      "兩個尺寸不必增加，正面名義相同",
+      "寬增加八分之三，高增加四分之三英吋"
+    ],
+    "answer": 3,
+    "solution": "兩件產品正面名義寬相同，但孔洞是另一組控制尺寸。Embark 的凹口寬十八又八分之三、高二十四又四分之三，減原有名義十八與二十四所得就是兩個不同方向的增加量。深度兩者皆四英吋。本題問總差，不是左右或上下對稱加大時的單側修正量。",
+    "explanation": "兩件產品正面名義寬相同，但孔洞是另一組控制尺寸。Embark 的凹口寬十八又八分之三、高二十四又四分之三，減原有名義十八與二十四所得就是兩個不同方向的增加量。深度兩者皆四英吋。本題問總差，不是左右或上下對稱加大時的單側修正量。",
+    "optionExplanations": [
+      "寬與高差量標反",
+      "誤用高差代替寬差",
+      "名義面板寬不能決定粗開口一致",
+      "正確：按兩款名義開口分方向相減"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Robern RC2026D4 型式剖面",
+        "url": "https://resources.kohler.com/interiors/robern/pdf/R3Series_RC2026D4_Spec.pdf#page=2"
+      },
+      {
+        "title": "KOHLER Embark 型號嵌入尺寸",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/K-R33287_spec_US-CA_Kohler_en.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4281",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4281,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：掛條標高反推",
+    "question": "KOHLER 安裝手冊指定櫃頂比掛條下緣高 1½ 英吋。若核定正面櫃頂標高為距地 71¼ 英吋，明裝掛條下緣放樣在哪裡？",
+    "options": [
+      "70¼ 英吋",
+      "69¾ 英吋",
+      "71¼ 英吋",
+      "72¾ 英吋"
+    ],
+    "answer": 1,
+    "solution": "題設把掛條下緣和櫃頂都以同一完成地坪作為垂直基準，且下緣必在櫃頂之下。七十一又四分之一減一又二分之一為六十九又四分之三英吋。若取了掛條上緣或將扣量改加，裝好之後櫃門的完成高程仍會偏離核定立面。",
+    "explanation": "題設把掛條下緣和櫃頂都以同一完成地坪作為垂直基準，且下緣必在櫃頂之下。七十一又四分之一減一又二分之一為六十九又四分之三英吋。若取了掛條上緣或將扣量改加，裝好之後櫃門的完成高程仍會偏離核定立面。",
+    "optionExplanations": [
+      "只減一英吋欠半英吋",
+      "正確：按原圖同基準扣除規定偏移",
+      "將兩個不同控制點放在同一高程",
+      "將下緣偏移反向加到櫃頂上方"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KOHLER 1530411-2-A 壁掛定位",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1530411-2.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4282",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4282,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：明裝夾件間距",
+    "question": "KOHLER 明裝樣板櫃身實寬 20 英吋。依手冊，在上段 T 槽的兩端各從櫃邊退 2 英吋定位一夾件，兩夾件同一基準的橫向定位距離是多少？",
+    "options": [
+      "十六英吋",
+      "二十四英吋",
+      "二十英吋",
+      "十八英吋"
+    ],
+    "answer": 0,
+    "solution": "左夾件在距左邊二英吋處，右夾件距右邊也是二英吋，等於距左十八英吋。兩定位點相距十六英吋，與整個櫃子的二十英吋外寬不是同一尺寸。定位圖應註清兩邊都有退縮，不能把一側的退距當成兩夾具的全部扣量。",
+    "explanation": "左夾件在距左邊二英吋處，右夾件距右邊也是二英吋，等於距左十八英吋。兩定位點相距十六英吋，與整個櫃子的二十英吋外寬不是同一尺寸。定位圖應註清兩邊都有退縮，不能把一側的退距當成兩夾具的全部扣量。",
+    "optionExplanations": [
+      "正確：二十英吋扣掉左右各二英吋",
+      "誤把雙側扣量朝外加長",
+      "沒扣任何邊距直接取櫃寬",
+      "只扣了一側的二英吋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KOHLER 1530411-2-A 夾件定位",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1530411-2.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4283",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4283,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：上下 T 槽五金數量",
+    "question": "KOHLER 1530411-2-A 壁掛圖的上、下槽應各在左右端配一夾件。三台同型樣板都用該標準，計實裝不計備品，需幾件？",
+    "options": [
+      "六件",
+      "十八件",
+      "十二件",
+      "九件"
+    ],
+    "answer": 2,
+    "solution": "每台鏡櫃有一條上槽與一條下槽，每條槽的左右端各有一個夾件，合計四個。裝三台要十二件，不能只數外觀看得到的上邊。此清單只計槽中的夾件，不包含牆上掛條、螺絲或另外的側板托架，混算這些部位會產生不相符的到貨數量。",
+    "explanation": "每台鏡櫃有一條上槽與一條下槽，每條槽的左右端各有一個夾件，合計四個。裝三台要十二件，不能只數外觀看得到的上邊。此清單只計槽中的夾件，不包含牆上掛條、螺絲或另外的側板托架，混算這些部位會產生不相符的到貨數量。",
+    "optionExplanations": [
+      "只計每台的一條槽",
+      "把題目排除的其他五金混入",
+      "正確：兩槽各兩件，每台四件乘三",
+      "每台錯計三個而非四個"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KOHLER 1530411-2-A 夾件定位",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1530411-2.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4284",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4284,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：限制型門向選單",
+    "question": "採購用 KOHLER 1530411-2-A 手冊初核門向。某壁掛位置只允許右開，投標型號 K-R33291。按原廠應如何登錄？",
+    "options": [
+      "用兩支替代掛條便能改成右開",
+      "此型僅左開，不能靠轉櫃改到右開",
+      "門向只由側鏡裝哪一面決定，可改右開",
+      "這型可任意旋轉成右開，不必確認料號"
+    ],
+    "answer": 1,
+    "solution": "原廠雖對大部分所列櫃款提示可旋轉櫃身選擇門向，但另將 K-R33291 及一款列為限左開。審查必須讀到型號例外，不能只沿用頁首的通用作法。若工程條件要求右開，就應提交相容產品，不可將側鏡或牆上固定配件當作門向轉換件。",
+    "explanation": "原廠雖對大部分所列櫃款提示可旋轉櫃身選擇門向，但另將 K-R33291 及一款列為限左開。審查必須讀到型號例外，不能只沿用頁首的通用作法。若工程條件要求右開，就應提交相容產品，不可將側鏡或牆上固定配件當作門向轉換件。",
+    "optionExplanations": [
+      "增加掛條不會變更鉸鏈側",
+      "正確：該型號為手冊明列的例外",
+      "外側收邊件並不控制門的方向",
+      "漏讀僅限左開的型號條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KOHLER 1530411-2-A 門向與櫃背就位",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1530411-2.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4285",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4285,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：掛後介面查證",
+    "question": "KOHLER 1530411-2-A 壁掛樣板托住櫃體後，從正面看其水平線與磁磚縫平行。原廠對「櫃已掛到掛條」還要求查什麼？",
+    "options": [
+      "確認關門時櫃門能把櫃體托住",
+      "確認側板之間留有相同色帶",
+      "確認凹槽內層板已撐住櫃背",
+      "確認櫃背確實接合掛條"
+    ],
+    "answer": 3,
+    "solution": "原廠分成掛條定位、櫃體上掛及其餘夾件等工作，裝上掛條當下特別要求確認櫃背實際咬合掛條。完成線與磁磚分格平行只是正面外觀證據，不表示背後已入位。櫃門關閉與側板遮邊是在不同部位，不可拿其中任何一項代替隱蔽接合查驗。",
+    "explanation": "原廠分成掛條定位、櫃體上掛及其餘夾件等工作，裝上掛條當下特別要求確認櫃背實際咬合掛條。完成線與磁磚分格平行只是正面外觀證據，不表示背後已入位。櫃門關閉與側板遮邊是在不同部位，不可拿其中任何一項代替隱蔽接合查驗。",
+    "optionExplanations": [
+      "櫃門不是背掛的支承",
+      "兩側色彩不證明掛條已入位",
+      "玻璃隔板不是櫃背與掛條接口",
+      "正確：直接核對原廠指定的背軌接合面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KOHLER 1530411-2-A 門向與櫃背就位",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1530411-2.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4286",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4286,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：側板貼合時間",
+    "question": "依 KOHLER 1530411-2-A，壁掛側板的設計黏貼在帶黏著條的側托架上。撕背紙就位後，施工查驗如何記錄當下的按壓時間？",
+    "options": [
+      "按壓只用於櫃門，不施於側板",
+      "依手冊在側板按壓兩分鐘",
+      "依手冊在側板按壓二十秒",
+      "不需按壓，背紙撕下即完成"
+    ],
+    "answer": 2,
+    "solution": "原廠程序在側托架上有黏著條，去除背紙並對位後，要向側板施壓二十秒。這一數值是該產品貼合當下的按壓程序，不代表其他膠的乾燥時間或接合承載時機。紀錄應標清它是側面收邊工序，不拿來替代固定鏡櫃本體的掛條或夾件。",
+    "explanation": "原廠程序在側托架上有黏著條，去除背紙並對位後，要向側板施壓二十秒。這一數值是該產品貼合當下的按壓程序，不代表其他膠的乾燥時間或接合承載時機。紀錄應標清它是側面收邊工序，不拿來替代固定鏡櫃本體的掛條或夾件。",
+    "optionExplanations": [
+      "原廠指的是側板而非關門",
+      "按壓時間不是兩分鐘",
+      "正確：對應手冊明列的側板按壓工序",
+      "漏掉去紙後仍須按壓的要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KOHLER 1530411-2-A 側板托件與貼合",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1530411-2.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4287",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4287,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：側架與表板組裝次序",
+    "question": "KOHLER 明裝側板已撕背紙，工班欲先貼在櫃側裸面，再把原廠小托架固定在側板外。依手冊對這兩件的位置及次序，哪一方案正確？",
+    "options": [
+      "側板先貼櫃體裸面，托架再鎖到板外",
+      "側托架先與櫃體孔位固定，側板再貼上其黏著條",
+      "先以層板夾裝側板，托架只用在玻璃層板",
+      "先把側板掛在底部 T 槽，再於托架背面貼牆"
+    ],
+    "answer": 1,
+    "solution": "手冊將固定側托架與貼側板安排成兩個步驟。托架要先對準櫃體安裝孔，使用原配螺絲固定，其黏著條才是側板預定的貼合面。若先黏在裸面，兩者的接合路徑和完整交付形態都變更。櫃體固定夾及層板夾也不屬於這個飾件的配合界面。",
+    "explanation": "手冊將固定側托架與貼側板安排成兩個步驟。托架要先對準櫃體安裝孔，使用原配螺絲固定，其黏著條才是側板預定的貼合面。若先黏在裸面，兩者的接合路徑和完整交付形態都變更。櫃體固定夾及層板夾也不屬於這個飾件的配合界面。",
+    "optionExplanations": [
+      "倒轉組裝步驟又改動黏貼面",
+      "正確：按原廠次序及配合面就位",
+      "玻璃層板夾不是側板托架",
+      "底部槽夾與側架功能不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KOHLER 1530411-2-A 側板托件與貼合",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1530411-2.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4288",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4288,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：層板夾與槽的配合",
+    "question": "KOHLER Embark 層板樣件左右高度一致，但原廠槽式層板夾只托在板底，玻璃未進入夾件指定槽位。按手冊應如何判定？",
+    "options": [
+      "層板托架槽應移到側護鏡外才能使用",
+      "仍未就位，玻璃應進到兩側層板架槽間",
+      "只要玻璃底面有托住就達原廠接法",
+      "可改由櫃門關上將玻璃抵住"
+    ],
+    "answer": 1,
+    "solution": "這份手冊先定各層位置，把托架插入櫃側槽孔，再讓層板在層板架的槽之間就位。左右同高只驗證平整度，若玻璃未放進設計用來夾持的槽位，仍不能判定裝配完成。原廠的兩種槽孔分別屬於櫃側定位和層板局部配合，不能混成一個查項。",
+    "explanation": "這份手冊先定各層位置，把托架插入櫃側槽孔，再讓層板在層板架的槽之間就位。左右同高只驗證平整度，若玻璃未放進設計用來夾持的槽位，仍不能判定裝配完成。原廠的兩種槽孔分別屬於櫃側定位和層板局部配合，不能混成一個查項。",
+    "optionExplanations": [
+      "外側鏡板與內部收納層板無此關係",
+      "正確：玻璃必須進入指定層板架槽",
+      "用簡單下托替代了套槽要求",
+      "關門不是原廠指定的層板固定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KOHLER 1530411-2-A 置物層板",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1530411-2.pdf#page=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4289",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4289,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：嵌入固定孔審點",
+    "question": "KOHLER 安裝手冊的非承重樣板櫃採嵌入式，安裝紀錄只記上方兩支固定件，沒有左右兩側孔位的照片。按原廠該步驟應補核什麼？",
+    "options": [
+      "僅上邊兩支已足，左右側孔無需確認",
+      "左右每側兩個孔，共四處固定至框架",
+      "底邊一處固定後可取代左右四孔",
+      "側板貼上後即可視為完成四孔固定"
+    ],
+    "answer": 1,
+    "solution": "型錄的嵌入安裝步驟要在櫃體已水平定位後，找到兩個側面上各兩個固定孔，並用四支隨附件固定至開口框架。點交資料不應只記錄櫃頂或側飾板已完工，因為它們不是這個步驟的接合點。應將左右各兩處作為一套可追溯的查驗。",
+    "explanation": "型錄的嵌入安裝步驟要在櫃體已水平定位後，找到兩個側面上各兩個固定孔，並用四支隨附件固定至開口框架。點交資料不應只記錄櫃頂或側飾板已完工，因為它們不是這個步驟的接合點。應將左右各兩處作為一套可追溯的查驗。",
+    "optionExplanations": [
+      "只記上側漏掉原廠的兩側固定",
+      "正確：對應每側二孔及固定至框架",
+      "單一底部固定不等於四處側孔",
+      "飾板貼好不能證明櫃身已固定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KOHLER 1530411-2-A 嵌入固定驗收",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1530411-2.pdf#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4290",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4290,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：牆掛側鏡收縫",
+    "question": "Robern R³ 壁掛原廠明裝套件中的外側鏡，在上夾件已就位之後仍應設置。它在原廠掛裝圖所標示的功能是什麼？",
+    "options": [
+      "遮住側邊可見間隙",
+      "替代上緣牆面夾件",
+      "充當玻璃層板定位座",
+      "把鏡門轉成向上推開"
+    ],
+    "answer": 0,
+    "solution": "明裝鏡櫃的側邊比嵌入式外露，原廠圖把側鏡註為封住可見側縫的收邊。它不是讓本體掛在牆上的夾件，也不是櫃內玻璃層板的支撐或改變門向的零件。驗收應分開查掛軌與上夾件是否到位，不能只因側邊已遮住就認定隱蔽固定完成。",
+    "explanation": "明裝鏡櫃的側邊比嵌入式外露，原廠圖把側鏡註為封住可見側縫的收邊。它不是讓本體掛在牆上的夾件，也不是櫃內玻璃層板的支撐或改變門向的零件。驗收應分開查掛軌與上夾件是否到位，不能只因側邊已遮住就認定隱蔽固定完成。",
+    "optionExplanations": [
+      "正確：符合原廠側鏡在壁掛圖的標註",
+      "側鏡不能代替上夾件",
+      "層板定位座在另一個櫃內界面",
+      "明裝側鏡不控制鏡門運動方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Robern R³ 安裝手冊（壁掛式）",
+        "url": "https://resources.kohler.com/interiors/robern/pdf/R3Series_Installation.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4291",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4291,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：側鏡短螺絲辨識",
+    "question": "Robern R³ 壁掛套件有長 1½ 英吋的框架相關螺絲，也有短 #8×⅜ 英吋螺絲。整理外側鏡面的裝配袋，應列哪個原廠規格及件數？",
+    "options": [
+      "八支長 1½ 英吋螺絲",
+      "四支長 1½ 英吋螺絲",
+      "兩支短 #8×⅜ 英吋螺絲",
+      "四支短 #8×⅜ 英吋螺絲"
+    ],
+    "answer": 3,
+    "solution": "明裝程序在側鏡安裝步驟另列四支短螺絲，其他地方固定掛條或櫃體的牆側螺絲不能直接撥入這袋。先按原廠步驟分工再核數量，可避免誤將長螺絲轉用於側面薄構件，也可防止把兩側合計的四支登錄成單側或兩支。",
+    "explanation": "明裝程序在側鏡安裝步驟另列四支短螺絲，其他地方固定掛條或櫃體的牆側螺絲不能直接撥入這袋。先按原廠步驟分工再核數量，可避免誤將長螺絲轉用於側面薄構件，也可防止把兩側合計的四支登錄成單側或兩支。",
+    "optionExplanations": [
+      "規格和總數都不是側鏡用料",
+      "把其他安裝步驟的長件取代短件",
+      "尺寸對而兩側合計件數少",
+      "正確：規格和兩側合計數皆正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Robern R³ 安裝手冊（壁掛式）",
+        "url": "https://resources.kohler.com/interiors/robern/pdf/R3Series_Installation.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4292",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4292,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：壁掛試托順序",
+    "question": "Robern R³ 兩人定位壁掛櫃，手冊先確認牆上掛條水平。下一階段在標註上夾件的位置前，應使用哪種定位方法？",
+    "options": [
+      "在掛條上托住櫃體取得實際位置",
+      "在地上量門面寬就直接固定上夾件",
+      "將側鏡貼牆，以鏡邊作為上夾件孔中心",
+      "先裝全數玻璃層板再以其推算櫃背位置"
+    ],
+    "answer": 0,
+    "solution": "原廠順序是先有水平掛條，再由人配合把櫃身托放在掛條上，依櫃身實際就位位置標出上方夾件。在尚未得到櫃身位置前，只利用門面尺、玻璃隔板或側鏡等成品飾件推算，可能把可見面誤認成背後鎖定的配合面，造成放樣偏差。",
+    "explanation": "原廠順序是先有水平掛條，再由人配合把櫃身托放在掛條上，依櫃身實際就位位置標出上方夾件。在尚未得到櫃身位置前，只利用門面尺、玻璃隔板或側鏡等成品飾件推算，可能把可見面誤認成背後鎖定的配合面，造成放樣偏差。",
+    "optionExplanations": [
+      "正確：以櫃身實際就位作上件定位",
+      "只丈量門板不等於取得櫃背位置",
+      "側鏡不是上夾件位置基準",
+      "層板不控制上件後對位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Robern R³ 安裝手冊（壁掛式）",
+        "url": "https://resources.kohler.com/interiors/robern/pdf/R3Series_Installation.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4293",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4293,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：層板混批揀料",
+    "question": "依 Robern R³ 隨箱表，兩台 CB-RC1620D4FP1 及三台 CB-RC2036D4FP1 各自配滿所有原廠層板。共有多少支層板支承件？",
+    "options": [
+      "十六支",
+      "二十四支",
+      "三十二支",
+      "四十支"
+    ],
+    "answer": 2,
+    "solution": "兩台較低型號各四個層板支承，三台高型各八個，分開計算即八加二十四等於三十二。層板本身的片數與它們的支承件數在清冊分欄，因此不能照每台幾片層板作為支承件數，也不能將某一款型號的備料直接套給所有鏡櫃。",
+    "explanation": "兩台較低型號各四個層板支承，三台高型各八個，分開計算即八加二十四等於三十二。層板本身的片數與它們的支承件數在清冊分欄，因此不能照每台幾片層板作為支承件數，也不能將某一款型號的備料直接套給所有鏡櫃。",
+    "optionExplanations": [
+      "把層板片數當作支承件數",
+      "只計三台較高櫃的配件",
+      "正確：各型支承件數乘台數後加總",
+      "所有台數誤以每台八支計算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Robern R³ 安裝手冊（嵌入式與點料）",
+        "url": "https://resources.kohler.com/interiors/robern/pdf/R3Series_Installation.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4294",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4294,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：門邊飾面變更",
+    "question": "送審把 KOHLER K-R33287 的原廠門鏡邊寫成斜邊，並附同廠 K-CB-CLC2026FS 的產品圖當依據。按兩張規格，如何核對這一項？",
+    "options": [
+      "Embark 為斜邊，另一款才列平邊",
+      "Embark 為平邊，另一款斜邊不能當替代規格",
+      "兩款均為平邊，沒有產品差異",
+      "兩款均為斜邊，其規格可直接共用"
+    ],
+    "answer": 1,
+    "solution": "兩者雖都叫全覆式鏡門，原廠對門邊處理分別用平邊與斜邊表述，這屬指定機型的外觀差異。不能以同品牌、名義外廓近似或可共同明裝等通用相似點，推定這一項外觀也一致。產品替代須準確記下變更，並用該型原廠資料對照。",
+    "explanation": "兩者雖都叫全覆式鏡門，原廠對門邊處理分別用平邊與斜邊表述，這屬指定機型的外觀差異。不能以同品牌、名義外廓近似或可共同明裝等通用相似點，推定這一項外觀也一致。產品替代須準確記下變更，並用該型原廠資料對照。",
+    "optionExplanations": [
+      "把兩款資料互換了",
+      "正確：辨清兩款門邊的規格差",
+      "忽略另一款已標示的斜邊",
+      "誤把另一款斜邊套用於 Embark"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KOHLER Embark K-R33287 型錄",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/K-R33287_spec_US-CA_Kohler_en.pdf#page=1"
+      },
+      {
+        "title": "KOHLER K-CB-CLC2026FS 型錄",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/K-CB-CLC2026FS_spec_US-CA_Kohler_en.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4295",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4295,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：層板有效深度",
+    "question": "KOHLER Embark K-R33287 的公告層板深度 4 英吋，展示盒平放需要 4⅛ 英吋全底面承托，不准懸出。只按名義幾何，是否滿足？",
+    "options": [
+      "名義深度差八分之一英吋，不能全承托",
+      "只要鏡櫃門能關就能認為全底面被承托",
+      "名義深度多八分之一英吋，可以全承托",
+      "將層板上移半英吋就可補足水平深度"
+    ],
+    "answer": 0,
+    "solution": "本題的四英吋是層板前後方向尺寸，不是櫃身外凸，也不是同一櫃內各層的上下間距。展示盒要全底面承托，四又八分之一比可用標稱四多八分之一英吋；能關上鏡門或將板抬高，不會提高層板同方向可容納的深度。",
+    "explanation": "本題的四英吋是層板前後方向尺寸，不是櫃身外凸，也不是同一櫃內各層的上下間距。展示盒要全底面承托，四又八分之一比可用標稱四多八分之一英吋；能關上鏡門或將板抬高，不會提高層板同方向可容納的深度。",
+    "optionExplanations": [
+      "正確：只比較層板深和完全承托的展示盒深",
+      "能關門與承托面寬深需分開查",
+      "將尺寸差的正負顛倒了",
+      "高度調整不改變板的前後尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KOHLER Embark K-R33287 型錄",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/K-R33287_spec_US-CA_Kohler_en.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4296",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4296,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：鉸鏈開度型錄查核",
+    "question": "靜態展示規格要求名義開門角至少 107 度，候選為 Embark K-R33287 與 K-CB-CLC2026FS。僅核原廠鉸鏈角度、不推論現場障礙，何者吻合？",
+    "options": [
+      "兩款名義角度都足夠",
+      "只後者達名義要求",
+      "兩款皆低於名義要求",
+      "只前者達名義要求"
+    ],
+    "answer": 1,
+    "solution": "這兩款原廠鉸鏈角度不同，Embark 標示一百零五度，另一款一百零八度，題目要至少一百零七度，只有後者通過。這是配件能力紙面查核，現地能否達到同樣角度還要另外觀察旁側牆與門的掃過區，不能由型錄直接保證。",
+    "explanation": "這兩款原廠鉸鏈角度不同，Embark 標示一百零五度，另一款一百零八度，題目要至少一百零七度，只有後者通過。這是配件能力紙面查核，現地能否達到同樣角度還要另外觀察旁側牆與門的掃過區，不能由型錄直接保證。",
+    "optionExplanations": [
+      "Embark 沒有通過一百零七門檻",
+      "正確：一百零八達門檻而一百零五不足",
+      "後者的一百零八已高於門檻",
+      "把兩個型號的標示關係對調"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KOHLER Embark K-R33287 型錄",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/K-R33287_spec_US-CA_Kohler_en.pdf#page=1"
+      },
+      {
+        "title": "KOHLER K-CB-CLC2026FS 型錄",
+        "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/K-CB-CLC2026FS_spec_US-CA_Kohler_en.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4297",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4297,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：門扇微調與櫃身找平",
+    "question": "Robern R³ 嵌入樣板量得開口框與櫃身均已水平，只有門角關閉後高低不齊。手冊另列可選擇的收尾調整，哪個查驗順序合理？",
+    "options": [
+      "靠外側鏡是否平行決定玻璃層板重新定位",
+      "拆除開口下框，使櫃身隨不平的門角傾斜",
+      "保持櫃身位置，先評估鉸鏈是否需作門扇微調",
+      "先變更整櫃橫向尺寸，避免在鉸鏈處檢查"
+    ],
+    "answer": 2,
+    "solution": "原廠將櫃體入框後找平固定和門扇鉸鏈調整分列不同步驟。題目已核對櫃身與開口框，門角局部不齊先應查看門扇調整界面，不該改動已查驗的基準去跟著門角偏斜。手冊的鉸鏈調整圖示可供辨識上下等方向，實際查驗則保留初始與調整後的位置。",
+    "explanation": "原廠將櫃體入框後找平固定和門扇鉸鏈調整分列不同步驟。題目已核對櫃身與開口框，門角局部不齊先應查看門扇調整界面，不該改動已查驗的基準去跟著門角偏斜。手冊的鉸鏈調整圖示可供辨識上下等方向，實際查驗則保留初始與調整後的位置。",
+    "optionExplanations": [
+      "玻璃層板與門角偏差無直接對應",
+      "拆框並使櫃身歪斜不對應手冊分工",
+      "正確：先保留已通過的櫃身基準，再查門扇可調處",
+      "問題是門角而無證據須修改整櫃尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Robern R³ 安裝手冊（嵌入式與點料）",
+        "url": "https://resources.kohler.com/interiors/robern/pdf/R3Series_Installation.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4298",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4298,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：防塵收口構件外觀",
+    "question": "Robern RC2026D4 櫃體的製造規格註明 Safeseal 墊條。只依產品表查出廠外觀，不作防水等級認定，哪點可作明列查項？",
+    "options": [
+      "只在門鏡外側貼四段開放角縫",
+      "把墊條歸入層板支承五金不列櫃體",
+      "櫃體墊條的轉角有封合",
+      "櫃體墊條角部留空以便從外部通風"
+    ],
+    "answer": 2,
+    "solution": "原廠明列該墊條在櫃體帶封合的轉角，適合在到貨或樣板外觀紀錄中查核是否連續完整。單憑這個特徵，不能作出隔間防水、整體密閉或相關性能保證；也不可把櫃內支架或外部鏡面膠條看成原廠在表中所述同一個構件。",
+    "explanation": "原廠明列該墊條在櫃體帶封合的轉角，適合在到貨或樣板外觀紀錄中查核是否連續完整。單憑這個特徵，不能作出隔間防水、整體密閉或相關性能保證；也不可把櫃內支架或外部鏡面膠條看成原廠在表中所述同一個構件。",
+    "optionExplanations": [
+      "把部位和角部狀態都改了",
+      "墊條不是置物層板的支承配件",
+      "正確：對應原廠櫃體墊條的角部構成",
+      "與產品表的封合轉角相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Robern RC2026D4 產品規格",
+        "url": "https://resources.kohler.com/interiors/robern/pdf/R3Series_RC2026D4_Spec.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4299",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4299,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴室鏡櫃：飾框單側覆蓋差",
+    "question": "Robern RC2026D4 的正面名義寬 20 英吋、粗開口寬 18 英吋。樣板兩者中心對正，只看投影寬差，左右各覆蓋粗洞邊多少？",
+    "options": [
+      "各四英吋",
+      "各兩英吋",
+      "各半英吋",
+      "各一英吋"
+    ],
+    "answer": 3,
+    "solution": "正面總寬比粗開口多兩英吋，中心對正時左右平均分攤而各一英吋。這是兩組名義尺寸在同一立面投影的幾何差，不代表允許俗稱兩吋誤差，也未把門扇打開後的退位算進來。如開口不居中，兩邊的實際覆蓋會不同，應逐側量實物。",
+    "explanation": "正面總寬比粗開口多兩英吋，中心對正時左右平均分攤而各一英吋。這是兩組名義尺寸在同一立面投影的幾何差，不代表允許俗稱兩吋誤差，也未把門扇打開後的退位算進來。如開口不居中，兩邊的實際覆蓋會不同，應逐側量實物。",
+    "optionExplanations": [
+      "混用了此型號開口深度數值",
+      "將雙側總寬差用作單側",
+      "把寬差又多除一次",
+      "正確：兩個方向同側的總寬差由左右均分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Robern RC2026D4 型式剖面",
+        "url": "https://resources.kohler.com/interiors/robern/pdf/R3Series_RC2026D4_Spec.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3296",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3296,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜粒狀與整塊的視野",
+    "question": "氣凝膠玻璃試樣甲為粒狀填充，乙為整塊透明試片。兩者進入室內的可見總光量相近，但甲看不清室外格線。何項解釋最合適？",
+    "options": [
+      "甲的室外格線消失是因窗框擋住所有光",
+      "兩者透光相近，所以影像清晰度必相同",
+      "甲散射較強，透光不等於能看清影像",
+      "看見格線就代表總光量必然更多"
+    ],
+    "answer": 2,
+    "solution": "看清室外景物須保留進光的方向和空間明暗變化。粒狀填充層可能將部分光從原傳播方向散射到其他角度，室內仍接到相近光量，但格線輪廓與對比被削弱。總透光量不能單獨代表看景品質。",
+    "explanation": "看清室外景物須保留進光的方向和空間明暗變化。粒狀填充層可能將部分光從原傳播方向散射到其他角度，室內仍接到相近光量，但格線輪廓與對比被削弱。總透光量不能單獨代表看景品質。",
+    "optionExplanations": [
+      "若完全遮光，仍有光量的觀察就無法成立",
+      "把方向特性誤當成總量",
+      "正確：粒狀的散射能在保有總光量時降低清晰度",
+      "輪廓清晰度不是總光量數值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "整塊氣凝膠玻璃光學與可視性實驗（Zinzi 等，2019）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X19302300"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3297",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3297,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜半球總透射與方向透射",
+    "question": "某粒狀氣凝膠窗試片在同入射條件下，用積分球收集透出半球，又用窄角探頭只收直進方向。半球讀值較高應如何解讀？",
+    "options": [
+      "積分球還收下偏離原方向的透射光",
+      "兩種儀器若不同就必有一個故障",
+      "窄角探頭也收了所有反射到室外的光",
+      "半球值較高表示能量在窗內產生"
+    ],
+    "answer": 0,
+    "solution": "半球量測不只收直進的光，也納入窗後往側向散射的光。窄角訊號因收光角度受限，無法代表粒狀窗的總透射。應先比對標定及收光定義，再將兩者分別用於採光量及方向分布問題。",
+    "explanation": "半球量測不只收直進的光，也納入窗後往側向散射的光。窄角訊號因收光角度受限，無法代表粒狀窗的總透射。應先比對標定及收光定義，再將兩者分別用於採光量及方向分布問題。",
+    "optionExplanations": [
+      "正確：兩者量測所收方向範圍不同",
+      "比較量本就不一樣，不足以判故障",
+      "探頭放在透射側，並不收室外反射半球",
+      "讀值差可由漏收的散射成分說明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "整塊氣凝膠玻璃光學與可視性實驗（Zinzi 等，2019）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X19302300"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3298",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3298,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜透射能量的束散分帳",
+    "question": "用相同權重與入射束測一片氣凝膠玻璃，入射等效光通量 800 lm，半球透射率 0.60，其中相對入射的直行透射率 0.18。題設散射部分為其餘透射，散射透出多少？",
+    "options": [
+      "480 lm",
+      "144 lm",
+      "336 lm",
+      "640 lm"
+    ],
+    "answer": 2,
+    "solution": "半球收的是透過窗後所有方向的光，共四百八十流明。其中一百四十四流明已列入直行光；將它從總透射中扣除，得到三百三十六流明。兩個比率都用同一入射基準，才能依此相減計算。",
+    "explanation": "半球收的是透過窗後所有方向的光，共四百八十流明。其中一百四十四流明已列入直行光；將它從總透射中扣除，得到三百三十六流明。兩個比率都用同一入射基準，才能依此相減計算。",
+    "optionExplanations": [
+      "這是總透射，未扣除直行",
+      "這僅是直行透出量",
+      "正確：將半球與直行的差乘相同入射量",
+      "換算用了題目沒給的透射比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "整塊氣凝膠玻璃光學與可視性實驗（Zinzi 等，2019）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X19302300"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3299",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3299,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜傾斜入射相對損失",
+    "question": "同一整塊氣凝膠窗試片可見透射率由正入射 0.70 變為斜入射 0.56。以正入射透射量為比較分母，斜入射相對降低多少？",
+    "options": [
+      "下降 20%",
+      "下降 25%",
+      "下降 80%",
+      "下降 14%"
+    ],
+    "answer": 0,
+    "solution": "透射率的絕對差是零點一四，意即少了十四個百分點。題目問相對於原來正入射的透射量，應再除以原來零點七，得百分之二十。斜入射的透射量仍是正入射的八成，不能把剩餘量當作下降量。",
+    "explanation": "透射率的絕對差是零點一四，意即少了十四個百分點。題目問相對於原來正入射的透射量，應再除以原來零點七，得百分之二十。斜入射的透射量仍是正入射的八成，不能把剩餘量當作下降量。",
+    "optionExplanations": [
+      "正確：先算差，再除以比較起點",
+      "誤用斜入射的值當分母",
+      "這是剩餘比，不是損失比",
+      "百分點差並非所問的相對比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "整塊氣凝膠玻璃光學與可視性實驗（Zinzi 等，2019）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X19302300"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3300",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3300,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜相同照度不同局部亮度",
+    "question": "某教室把透明窗換成粒狀氣凝膠採光板，兩個方案桌面平均照度都為 450 lx。要回答靠窗學生是否仍覺眩光，還須看什麼？",
+    "options": [
+      "窗面亮度、位置與背景對比",
+      "只記每扇窗的耐候保固年數",
+      "採光板的單一熱傳導係數",
+      "只把平均照度與窗框寬相乘"
+    ],
+    "answer": 0,
+    "solution": "桌上照度反映桌面接到多少光，不能描述視野中局部亮斑。散射面本身可成為大面積亮源，是否刺眼要看窗面亮度分布、觀看位置及背景對比，不能單靠相等的平均照度推論眩光相同。",
+    "explanation": "桌上照度反映桌面接到多少光，不能描述視野中局部亮斑。散射面本身可成為大面積亮源，是否刺眼要看窗面亮度分布、觀看位置及背景對比，不能單靠相等的平均照度推論眩光相同。",
+    "optionExplanations": [
+      "正確：同時考慮亮源、位置與背景",
+      "保固長短不是亮度或舒適證據",
+      "熱傳導不是視覺量",
+      "乘上窗框寬不會得到視野資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "整塊氣凝膠玻璃光學與可視性實驗（Zinzi 等，2019）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X19302300"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3301",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3301,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜拼接光學缺陷與全窗均值",
+    "question": "透明氣凝膠試窗用多塊薄片拼接，整面可見透射率平均合格，但接線在逆光下明顯。最有效補充哪項驗收證據？",
+    "options": [
+      "取窗框樣片比重作為拼縫可見度",
+      "比接線與中央亮度並記觀測條件",
+      "只把整窗平均透射多量兩次",
+      "只量一個接縫以外的透明點"
+    ],
+    "answer": 1,
+    "solution": "拼接線是局部外觀問題，整窗透射均值可能把窄而明顯的差異平均掉。應針對拼縫與鄰片中心量亮度，並記下觀測位置及照光角度，使另一組試驗能重現並比較格線和接縫的可見程度。",
+    "explanation": "拼接線是局部外觀問題，整窗透射均值可能把窄而明顯的差異平均掉。應針對拼縫與鄰片中心量亮度，並記下觀測位置及照光角度，使另一組試驗能重現並比較格線和接縫的可見程度。",
+    "optionExplanations": [
+      "樣片重量不是拼縫的外觀證據",
+      "正確：對局部瑕疵提供可重現的對照",
+      "多量同一平均仍會壓掉局部差異",
+      "刻意迴避了需確認的接線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "整塊氣凝膠玻璃光學與可視性實驗（Zinzi 等，2019）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X19302300"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3302",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3302,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜背景顏色與顯色資料",
+    "question": "整塊氣凝膠玻璃的透光試驗另報室內側顯色代理指標。若指標表現佳，哪一項仍不能由此推出？",
+    "options": [
+      "該指標提供了色彩呈現資訊",
+      "量測與使用時的光譜條件應記錄",
+      "可見光通量仍須另有數據",
+      "所有觀測角度下外景細節都保持銳利"
+    ],
+    "answer": 3,
+    "solution": "顯色處理光譜造成的顏色呈現，外景邊線銳利度則主要受散射以及成像方向特性影響。即使在某一入射狀態指標很高，也不能保證不同角度都能看清景物，應用景物對比等別的量測回答。",
+    "explanation": "顯色處理光譜造成的顏色呈現，外景邊線銳利度則主要受散射以及成像方向特性影響。即使在某一入射狀態指標很高，也不能保證不同角度都能看清景物，應用景物對比等別的量測回答。",
+    "optionExplanations": [
+      "描述的是顯色指標可用之處",
+      "光譜是顏色評估的背景資料",
+      "這區分了光量與色彩品質",
+      "正確：顯色資料無法單獨保證空間細節"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "整塊氣凝膠玻璃光學與可視性實驗（Zinzi 等，2019）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X19302300"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3303",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3303,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜試片比例與滿版玻璃",
+    "question": "研究在小型整塊氣凝膠玻璃試體測得良好透光。建案想把值直接填為有中梃及邊封的整面大窗績效。何項資料最該先核對？",
+    "options": [
+      "試驗室的牆色是否與建物門色一致",
+      "只靠樣品年份推定全窗表現",
+      "只有窗戶朝向，面積配置不用看",
+      "可見區、接縫及框占比"
+    ],
+    "answer": 3,
+    "solution": "小型試片結果描述特定光學範圍。全窗可能含不同框材遮蔽比例、拼接接縫及可見透光區，這些會改變平均或局部效果。引用時須先標明試體是片材還是帶框窗，並核對組構與面積基準。",
+    "explanation": "小型試片結果描述特定光學範圍。全窗可能含不同框材遮蔽比例、拼接接縫及可見透光區，這些會改變平均或局部效果。引用時須先標明試體是片材還是帶框窗，並核對組構與面積基準。",
+    "optionExplanations": [
+      "牆色和門色不是窗體尺寸",
+      "製作年度不補足樣品邊界",
+      "朝向有影響但無法代替幾何基準",
+      "正確：保留尺度與可見區差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "整塊氣凝膠玻璃光學與可視性實驗（Zinzi 等，2019）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X19302300"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3304",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3304,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜框遮蔽下的有效透光",
+    "question": "一面氣凝膠立面板含不透光框。總投影面積 4.0 m²，其中框占 1.0 m²，透明試片區的半球可見透射率為 0.64。假定照射均勻，按總投影面的有效透射率是多少？",
+    "options": [
+      "0.85",
+      "0.48",
+      "0.75",
+      "0.64"
+    ],
+    "answer": 1,
+    "solution": "透明區占全部投影面積的四分之三，受均勻同值的入射照度，只有該區的六成四透出。整面總入射仍包含不透光框所受部分，所以四分之三乘零點六四，得到零點四八。",
+    "explanation": "透明區占全部投影面積的四分之三，受均勻同值的入射照度，只有該區的六成四透出。整面總入射仍包含不透光框所受部分，所以四分之三乘零點六四，得到零點四八。",
+    "optionExplanations": [
+      "把框的影響取反，透射率反而增加",
+      "正確：透明區面積權重乘材料的透射率",
+      "只有面積比例，忽略透明區透光未滿",
+      "直接把透明區成績當全窗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "整塊氣凝膠玻璃光學與可視性實驗（Zinzi 等，2019）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X19302300"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3305",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3305,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜上下光擴散分布",
+    "question": "同一入射束照射兩片總透射近似的氣凝膠試窗，甲在透光側偏上角導入較多光，乙在偏下角導入較多。欲分析吊頂附近的入射光差異，應優先用哪類資料？",
+    "options": [
+      "出射光的角度分布",
+      "只比兩試窗的透射總通量",
+      "原窗框四邊總長",
+      "測室內平均空氣溫度"
+    ],
+    "answer": 0,
+    "solution": "同樣光量可以沿不同方向離開窗體。是否有更多光打到上方，會受出射角度與室內幾何控制，所以需有方向分布，必要時再將光線與測區位置對應。把總通量當方向分布會掩蓋此差異。",
+    "explanation": "同樣光量可以沿不同方向離開窗體。是否有更多光打到上方，會受出射角度與室內幾何控制，所以需有方向分布，必要時再將光線與測區位置對應。把總通量當方向分布會掩蓋此差異。",
+    "optionExplanations": [
+      "正確：方向分布能與頂部位置關聯",
+      "總通量相近不辨出射方向",
+      "框長不能指出光往何處",
+      "溫度不是所問的光學證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "整塊氣凝膠玻璃光學與可視性實驗（Zinzi 等，2019）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X19302300"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3306",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3306,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜粒徑實驗的因果隔離",
+    "question": "研究報告比較粗粒與細粒氣凝膠填充窗；粗粒樣的填充層也明顯較薄。要把光學差異歸因粒徑，如何改善對照？",
+    "options": [
+      "將一組換成透明單板當成唯一控制",
+      "記錄兩樣的重量即可",
+      "同層厚、面板與光照只換粒徑",
+      "只比較玻璃框的材質硬度"
+    ],
+    "answer": 2,
+    "solution": "厚度也會改變光行經填充層時的散射與衰減路徑。若要辨識粒徑造成的差異，應先讓層厚、兩側面板和光照條件相同，並記錄其餘可能改變的填充特性，不宜只從兩組不同厚度結果推論。",
+    "explanation": "厚度也會改變光行經填充層時的散射與衰減路徑。若要辨識粒徑造成的差異，應先讓層厚、兩側面板和光照條件相同，並記錄其餘可能改變的填充特性，不宜只從兩組不同厚度結果推論。",
+    "optionExplanations": [
+      "換成單板新增更多變項",
+      "重量不足以排除厚度與散射路長",
+      "正確：能優先排除關鍵共變量",
+      "窗框硬度與粒徑對照無直接對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "粒狀氣凝膠玻璃之實驗室與試驗建物量測（Moretti 等，2019）",
+        "url": "https://iris.enea.it/handle/20.500.12079/51241"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3307",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3307,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜粒狀介質依試樣實測",
+    "question": "資料表僅給單顆氣凝膠材料的導熱性質。要用於含許多顆粒、顆粒間空隙及壓實狀態的填充層，哪種算法最能避免高估證據？",
+    "options": [
+      "直接用可見透射率代替導熱率",
+      "固定把粒體導熱率當成整窗U值",
+      "採相近堆積層的實測值",
+      "只要氣凝膠化學名稱相同即可取常數"
+    ],
+    "answer": 2,
+    "solution": "顆粒堆積形成固體接觸和間隙，熱會走不同的通路；量在單顆材料上的數值不代表整片實際填充層。優先採代表性試樣的等效導熱率，再將玻璃面板、邊緣與框料的作用分開估算。",
+    "explanation": "顆粒堆積形成固體接觸和間隙，熱會走不同的通路；量在單顆材料上的數值不代表整片實際填充層。優先採代表性試樣的等效導熱率，再將玻璃面板、邊緣與框料的作用分開估算。",
+    "optionExplanations": [
+      "兩者是不同物理量",
+      "把材料參數誤作全窗熱通量係數",
+      "正確：匹配實際堆積與測試邊界",
+      "同名材料仍有堆積密實及含氣差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "粒狀氣凝膠玻璃之實驗室與試驗建物量測（Moretti 等，2019）",
+        "url": "https://iris.enea.it/handle/20.500.12079/51241"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3308",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3308,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜等效熱阻的材料項",
+    "question": "教學氣凝膠填充試片厚 18 mm，其在指定狀態量到等效導熱率 0.024 W/(m·K)。只算該填充層而不含表面或框，熱阻約多少？",
+    "options": [
+      "24 m²·K/W",
+      "0.432 m²·K/W",
+      "0.75 m²·K/W",
+      "1.33 m²·K/W"
+    ],
+    "answer": 2,
+    "solution": "單一均質等效層的面積熱阻為厚度除以等效導熱率。厚度十八毫米即零點零一八公尺，除以零點零二四得零點七五。這是指定狀態的填充層材料項，還不能替代框、邊與其他層的熱阻計算。",
+    "explanation": "單一均質等效層的面積熱阻為厚度除以等效導熱率。厚度十八毫米即零點零一八公尺，除以零點零二四得零點七五。這是指定狀態的填充層材料項，還不能替代框、邊與其他層的熱阻計算。",
+    "optionExplanations": [
+      "把題給導熱率的數字尺度移到熱阻",
+      "將厚度與導熱率誤作相乘並改錯單位",
+      "正確：正確換算毫米並取厚度除導熱率",
+      "取到了熱阻的倒數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "粒狀氣凝膠玻璃之實驗室與試驗建物量測（Moretti 等，2019）",
+        "url": "https://iris.enea.it/handle/20.500.12079/51241"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3309",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3309,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜等熱流下的不同厚度",
+    "question": "教學試窗甲填充層 16 mm、乙 25 mm。量得等效熱阻相等，且各視為均質層。乙的等效導熱率與甲相比如何？",
+    "options": [
+      "較小，是甲的 16/25",
+      "相同，因熱阻一樣",
+      "無法比較，兩者厚度未在相同單位",
+      "較大，是甲的 25/16"
+    ],
+    "answer": 3,
+    "solution": "相同面積熱阻代表厚度與導熱率之比相同，並不代表兩個材料導熱率一致。用題給的相同毫米單位作比例，較厚試樣只有在其等效導熱率也按同樣比例變大時，才會仍與薄片有相同熱阻。",
+    "explanation": "相同面積熱阻代表厚度與導熱率之比相同，並不代表兩個材料導熱率一致。用題給的相同毫米單位作比例，較厚試樣只有在其等效導熱率也按同樣比例變大時，才會仍與薄片有相同熱阻。",
+    "optionExplanations": [
+      "顛倒導熱率比",
+      "忽略層厚也不相同",
+      "厚度本就同為毫米且比值無單位",
+      "正確：以熱阻相同為前提，導熱率與厚度比一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "粒狀氣凝膠玻璃之實驗室與試驗建物量測（Moretti 等，2019）",
+        "url": "https://iris.enea.it/handle/20.500.12079/51241"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3310",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3310,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜窗框不與中心玻璃串聯",
+    "question": "氣凝膠窗改版只降低玻璃中央的U值，舊框料與邊封均保留。若要評估改版的整窗傳熱量，何種分解較合適？",
+    "options": [
+      "只看中央玻璃，相信改幅就是全窗改幅",
+      "框、玻璃分計，另加邊緣效應",
+      "框與玻璃是同一條串聯熱路，取熱阻相加",
+      "以窗透光率作為窗框的傳熱係數"
+    ],
+    "answer": 1,
+    "solution": "窗框與玻璃中央在同一室內外溫差下可同時通熱，是平行熱路，不是熱要先穿玻璃再依序通過窗框。先分開考量面積及傳熱性能，另處理玻璃邊的線性熱橋，才能評估局部改善反映到整窗的程度。",
+    "explanation": "窗框與玻璃中央在同一室內外溫差下可同時通熱，是平行熱路，不是熱要先穿玻璃再依序通過窗框。先分開考量面積及傳熱性能，另處理玻璃邊的線性熱橋，才能評估局部改善反映到整窗的程度。",
+    "optionExplanations": [
+      "未包含框和接邊仍傳熱",
+      "正確：區分平行面與邊緣，保留全窗邊界",
+      "將兩塊不同位置元件誤當串連",
+      "光學比率並非框的熱參數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "粒狀氣凝膠玻璃之實驗室與試驗建物量測（Moretti 等，2019）",
+        "url": "https://iris.enea.it/handle/20.500.12079/51241"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3311",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3311,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜日射下熱流與U值",
+    "question": "戶外試驗中，兩片氣凝膠玻璃的室內外空氣溫差相同；甲剛受午後直射，乙仍在陰影下。實測甲的向內熱流較大，可否僅據此判定甲的U值較高？",
+    "options": [
+      "不能，日射熱使接受邊界不同",
+      "可以，日照只改變照度，不影響熱流",
+      "不能，因所有氣凝膠窗的U值必相同",
+      "可以，等溫差就排除所有其他因素"
+    ],
+    "answer": 0,
+    "solution": "在日射不同時向內熱流除溫差傳熱外，還夾帶透過或被吸收後向內釋放的太陽熱。若要由量測判讀溫差熱傳特性，須採可比的日射邊界或作有效分離，不能把日曬造成的差都除進傳熱係數。",
+    "explanation": "在日射不同時向內熱流除溫差傳熱外，還夾帶透過或被吸收後向內釋放的太陽熱。若要由量測判讀溫差熱傳特性，須採可比的日射邊界或作有效分離，不能把日曬造成的差都除進傳熱係數。",
+    "optionExplanations": [
+      "正確：識別了量測熱流的額外來源",
+      "窗體所接收日射也會加熱",
+      "窗的構造不同，不可假設同一U值",
+      "相同空氣溫差沒有去除日射"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "粒狀氣凝膠玻璃之實驗室與試驗建物量測（Moretti 等，2019）",
+        "url": "https://iris.enea.it/handle/20.500.12079/51241"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3312",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3312,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜邊部損傷和平均值抽樣",
+    "question": "樣窗氣凝膠填充只有一角觀察到局部空缺，試件中心的熱流量測穩定。若要比對局部異常影響，哪步最有效？",
+    "options": [
+      "只將安裝方向轉一百八十度就宣稱修復",
+      "測缺料與完好區的局部熱流",
+      "以中心值核定四角都完好",
+      "只加長中心測試時間，不記位置"
+    ],
+    "answer": 1,
+    "solution": "中心讀值只能描述中心，無法排除角隅缺料造成的局部傳熱差。把異常位置拍照標記，並在可比邊界下與完好對照區比表面溫度或熱流，才能避免把框邊常見的效應全算成填充缺陷。",
+    "explanation": "中心讀值只能描述中心，無法排除角隅缺料造成的局部傳熱差。把異常位置拍照標記，並在可比邊界下與完好對照區比表面溫度或熱流，才能避免把框邊常見的效應全算成填充缺陷。",
+    "optionExplanations": [
+      "翻面無法證明缺料已改變",
+      "正確：有位置紀錄，可隔離局部差異",
+      "以局部中心擴張成全部狀態",
+      "同一中心重測不能看見邊角"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "粒狀氣凝膠玻璃之實驗室與試驗建物量測（Moretti 等，2019）",
+        "url": "https://iris.enea.it/handle/20.500.12079/51241"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3313",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3313,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜熱參數和聲學參數分開",
+    "question": "氣凝膠板樣品的等效導熱率較低。要判讀它裝成窗後是否比原本安靜，哪種證據最相關？",
+    "options": [
+      "只看兩扇窗的導熱率比",
+      "測窗框遭直射時的最高溫度",
+      "僅比較填充層的顆粒重量",
+      "依組窗接縫條件量頻帶聲傳遞"
+    ],
+    "answer": 3,
+    "solution": "熱導率描述溫差驅動的傳熱，隔音看的是聲由一側傳向另一側。框、面板、氣密接縫與頻率都會改變組窗的聲學表現，須用含這些條件的聲學量測，低熱導不能自動當成高聲隔絕。",
+    "explanation": "熱導率描述溫差驅動的傳熱，隔音看的是聲由一側傳向另一側。框、面板、氣密接縫與頻率都會改變組窗的聲學表現，須用含這些條件的聲學量測，低熱導不能自動當成高聲隔絕。",
+    "optionExplanations": [
+      "把熱的量化參數當聲學證據",
+      "表面溫度不等於傳入聲能",
+      "重量沒有描述聲響路徑與頻帶",
+      "正確：對同型組窗直接量聲傳遞"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "氣凝膠粒徑之熱與聲學實驗（Moretti 等，2017）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378778817306692"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3314",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3314,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜吸音與隔音的能量分帳",
+    "question": "教學用氣凝膠薄層，法向入射聲功率 10 mW，量到反射 2 mW、透過 3 mW，沒有其他洩漏。只有未反射也未透過的功率才計為試片吸收。吸收比及透射比各多少？",
+    "options": [
+      "0.30、0.50",
+      "0.80、0.50",
+      "0.20、0.30",
+      "0.50、0.30"
+    ],
+    "answer": 3,
+    "solution": "先分出反射與透過的兩種聲功率，兩者都沒有留在試片內。入射的十毫瓦扣掉這兩條路，吸收五毫瓦，所以吸收比為零點五。透過的三毫瓦相對同一入射基準是零點三，吸聲與隔聲不要混用。",
+    "explanation": "先分出反射與透過的兩種聲功率，兩者都沒有留在試片內。入射的十毫瓦扣掉這兩條路，吸收五毫瓦，所以吸收比為零點五。透過的三毫瓦相對同一入射基準是零點三，吸聲與隔聲不要混用。",
+    "optionExplanations": [
+      "把兩種功率比例互換",
+      "未反射包含透過，不全是吸收",
+      "第一個數是反射比",
+      "正確：吸收與透過分別用原入射量為分母"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "氣凝膠粒徑之熱與聲學實驗（Moretti 等，2017）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378778817306692"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3315",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3315,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣凝膠玻璃｜多目標比較不宣稱優勝",
+    "question": "試樣甲氣凝膠窗導熱表現較好，但可見透射與窗外視野均低於乙。兩扇方向與外框一致，仍未設定使用需求。哪種推薦寫法恰當？",
+    "options": [
+      "一律選甲，因低熱流可抵銷任何視覺需求",
+      "分列熱、光及視野再按用途選",
+      "一律選乙，因能看景就表示能耗也較低",
+      "平均所有數字相加，不需單位或權重"
+    ],
+    "answer": 1,
+    "solution": "熱、採光與看景不是同一個量，改善一項不保證其他項同步提升。可以分列隔熱、採光及視覺結果，待空間用途、氣候、窗向與最低要求確立後再做比較，不能只靠試樣單一指標判定全面優勝。",
+    "explanation": "熱、採光與看景不是同一個量，改善一項不保證其他項同步提升。可以分列隔熱、採光及視覺結果，待空間用途、氣候、窗向與最低要求確立後再做比較，不能只靠試樣單一指標判定全面優勝。",
+    "optionExplanations": [
+      "把熱性能取代了尚未定義的視覺要求",
+      "正確：保留各證據及未確定的設計目標",
+      "看景無法推出空調或照明耗電",
+      "把不同單位相加沒有比較基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "粒狀氣凝膠玻璃之實驗室與試驗建物量測（Moretti 等，2019）",
+        "url": "https://iris.enea.it/handle/20.500.12079/51241"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4190",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4190,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜學校型態的設施實驗",
+    "question": "一所學校擬以其教育理念調整教學空間與設施設備。依第3條定義，對設施設備角色的理解何者合適？",
+    "options": [
+      "完成空間設備調整即自動取得實驗學校許可",
+      "只要改造一個教室，便等同辦理學校型態實驗教育",
+      "教育實驗僅指課程，不能將空間設備納入",
+      "設施設備可納入以學校為範圍的整合性教育實驗"
+    ],
+    "answer": 3,
+    "solution": "第3條以學校為範圍，從教育理念出發，把制度、組織、教學、行政及設備設施等納入整合性實踐。空間確可成為教育計畫的一部分，但只有設備變更不是整合性實驗，也不會自動取代申請許可。",
+    "explanation": "第3條以學校為範圍，從教育理念出發，把制度、組織、教學、行政及設備設施等納入整合性實踐。空間確可成為教育計畫的一部分，但只有設備變更不是整合性實驗，也不會自動取代申請許可。",
+    "optionExplanations": [
+      "空間修改不能自動核發教育許可。",
+      "單一教室工程不能取代學校層級的整合計畫。",
+      "對第3條範圍的理解過窄。",
+      "正確：正確理解設備設施屬整合性教育實驗的一環。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "學校型態實驗教育實施條例（107年1月31日總統華總一義字第10700009831號令修正公布；依第28條及中央法規標準法第13條，107年2月2日發生效力）",
+    "explanationSources": [
+      {
+        "title": "學校型態實驗教育實施條例第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070060&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4191",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4191,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜室內學習使用面積",
+    "question": "私立高級中等以下實驗教育學校規劃40名學生，室內學習活動空間57平方公尺，室內走廊8、樓梯5平方公尺。僅核第14條室內面積下限，結果為何？",
+    "options": [
+      "不足8平方公尺",
+      "不足3平方公尺",
+      "正好達到法定下限",
+      "多於下限10平方公尺"
+    ],
+    "answer": 1,
+    "solution": "每人室內學習活動使用面積至少一點五平方公尺，走廊及樓梯不計。四十人應有六十平方公尺，可計的只有五十七，因此差三。圖面若把走廊及樓梯併進空間表，會高估學生可實際進行學習活動的室內場地。",
+    "explanation": "每人室內學習活動使用面積至少一點五平方公尺，走廊及樓梯不計。四十人應有六十平方公尺，可計的只有五十七，因此差三。圖面若把走廊及樓梯併進空間表，會高估學生可實際進行學習活動的室內場地。",
+    "optionExplanations": [
+      "八是題示走廊面積，不是差額。",
+      "正確：四十乘一點五，再扣實有五十七。",
+      "可計面積比六十少三。",
+      "把走廊和樓梯加入計算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "學校型態實驗教育實施條例（107年1月31日總統華總一義字第10700009831號令修正公布；依第28條及中央法規標準法第13條，107年2月2日發生效力）",
+    "explanationSources": [
+      {
+        "title": "學校型態實驗教育實施條例第14條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070060&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4192",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4192,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜室外面積之嚴格例外",
+    "question": "某私立高級中等以下實驗教育學校每人樓地板總面積恰4平方公尺。若室內學習面積合格，依第14條能否不受每人3平方公尺室外面積要求？",
+    "options": [
+      "不能，樓地板總面積須高於每人四平方公尺",
+      "能，只要室內學習使用面積合格便自動免除",
+      "不能，即使每人超過四平方公尺也沒有例外",
+      "能，因樓地板總面積已達每人四平方公尺"
+    ],
+    "answer": 0,
+    "solution": "室外面積一般至少每人三平方公尺；第14條但書使用樓地板總面積高於每人四平方公尺。恰為四不是高於，仍應核對室外面積；室內最低使用面積是獨立項目，即使該項已足也不能取代室外面積條件。",
+    "explanation": "室外面積一般至少每人三平方公尺；第14條但書使用樓地板總面積高於每人四平方公尺。恰為四不是高於，仍應核對室外面積；室內最低使用面積是獨立項目，即使該項已足也不能取代室外面積條件。",
+    "optionExplanations": [
+      "正確：正確判別嚴格不等號。",
+      "室內達標不當然取得室外例外。",
+      "條文確有例外，須判斷是否達成。",
+      "把高於解作大於或等於。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "學校型態實驗教育實施條例（107年1月31日總統華總一義字第10700009831號令修正公布；依第28條及中央法規標準法第13條，107年2月2日發生效力）",
+    "explanationSources": [
+      {
+        "title": "學校型態實驗教育實施條例第14條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070060&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4193",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4193,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜設校計畫的基地說明",
+    "question": "法人準備私立實驗教育學校設校計畫，除了學校名稱和法人資料，還須說明哪些基本空間資訊？",
+    "options": [
+      "各室課桌椅的設備供應商銀行帳戶",
+      "學校位置、面積及相關資料",
+      "附近不動產實價登錄的最高成交價",
+      "所有學生的個別通勤起訖點"
+    ],
+    "answer": 1,
+    "solution": "第15條第二項第四款將學校位置及面積與相關資料明列為設校或改制計畫應載事項，使審議可理解校址和空間規模。只有法人及組織資料不能讓主管機關辨認實體校園，市場行情也非本款所列空間資料。",
+    "explanation": "第15條第二項第四款將學校位置及面積與相關資料明列為設校或改制計畫應載事項，使審議可理解校址和空間規模。只有法人及組織資料不能讓主管機關辨認實體校園，市場行情也非本款所列空間資料。",
+    "optionExplanations": [
+      "供應商銀行帳戶不表明校址及面積。",
+      "正確：正確指出設校或改制計畫應載的基本空間資料。",
+      "成交價格非強制空間描述。",
+      "個人通勤資訊非條文指定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "學校型態實驗教育實施條例（107年1月31日總統華總一義字第10700009831號令修正公布；依第28條及中央法規標準法第13條，107年2月2日發生效力）",
+    "explanationSources": [
+      {
+        "title": "學校型態實驗教育實施條例第15條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070060&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4194",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4194,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜校地校舍合法使用證明",
+    "question": "私立實驗教育學校計畫借用一處他人所有校地及校舍。依第16條第二項，應提供哪一種文件？",
+    "options": [
+      "所有權人同意實施期間合法使用，並依法公證的證明",
+      "管理員簽到紀錄及設備清單",
+      "僅附地籍謄本，不必確認同意期間",
+      "一封校長個人保證可借用的電子郵件"
+    ],
+    "answer": 0,
+    "solution": "就校地、校舍而言，第16條第二項明定檢附所有權人同意學校於實驗教育實施期間合法使用的證明，而且要依法公證。借用至多能說明使用方式，不等同已證明整段計畫所需的權利、期間與證明形式。",
+    "explanation": "就校地、校舍而言，第16條第二項明定檢附所有權人同意學校於實驗教育實施期間合法使用的證明，而且要依法公證。借用至多能說明使用方式，不等同已證明整段計畫所需的權利、期間與證明形式。",
+    "optionExplanations": [
+      "正確：同意對象、使用期間及公證要求均完整。",
+      "管理與設備資料不能證明合法使用權。",
+      "謄本只表彰所有權，非期間同意。",
+      "校長保證不能代替所有權人同意及公證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "學校型態實驗教育實施條例（107年1月31日總統華總一義字第10700009831號令修正公布；依第28條及中央法規標準法第13條，107年2月2日發生效力）",
+    "explanationSources": [
+      {
+        "title": "學校型態實驗教育實施條例第16條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070060&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4195",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4195,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜校地租期與實驗計畫期程",
+    "question": "依第16條，某私立實驗教育學校租用土地供一項八年實驗計畫。有人認為必須一律租滿三十年才可以設校，哪個解讀正確？",
+    "options": [
+      "租期絕不可少於三十年，實驗計畫長度無關",
+      "依實驗計畫期程，免三十年下限",
+      "只有向私人承租才一定要借滿三十年",
+      "校址只准自有，不得租用土地"
+    ],
+    "answer": 1,
+    "solution": "第16條特別規定實驗教育學校租用土地的期間依其實驗計畫期程，不適用私立學校法所定至少承租三十年。八年個案的文件仍要證明得合法使用，但不能單因租期小於三十年就依本條判為無效。",
+    "explanation": "第16條特別規定實驗教育學校租用土地的期間依其實驗計畫期程，不適用私立學校法所定至少承租三十年。八年個案的文件仍要證明得合法使用，但不能單因租期小於三十年就依本條判為無效。",
+    "optionExplanations": [
+      "忽略法律明文排除三十年門檻。",
+      "正確：實驗計畫期程是條文指定依據。",
+      "本項沒有直接依土地出借人身分切換三十年。",
+      "條文承認租用土地。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "學校型態實驗教育實施條例（107年1月31日總統華總一義字第10700009831號令修正公布；依第28條及中央法規標準法第13條，107年2月2日發生效力）",
+    "explanationSources": [
+      {
+        "title": "學校型態實驗教育實施條例第16條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070060&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4196",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4196,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜公有校地及閒置校舍",
+    "question": "某地方主管機關擬讓私立實驗教育學校利用一處公有、閒置的校舍。依第16條第三項，何者正確？",
+    "options": [
+      "校舍閒置時民間即可以不經機關程序使用",
+      "一律須先將校舍所有權讓售",
+      "可依相關法令提供使用或租用",
+      "可直接將校舍無條件永久讓與"
+    ],
+    "answer": 2,
+    "solution": "本項允許主管機關依相關法令將公有都市計畫學校用地或閒置校地校舍，提供私立實驗教育學校使用或租用。條文提供有條件的法定途徑，不是資產所有權必然移轉，也不讓學校在有空間之時逕行占用。",
+    "explanation": "本項允許主管機關依相關法令將公有都市計畫學校用地或閒置校地校舍，提供私立實驗教育學校使用或租用。條文提供有條件的法定途徑，不是資產所有權必然移轉，也不讓學校在有空間之時逕行占用。",
+    "optionExplanations": [
+      "空置狀態不構成合法占有權源。",
+      "讓售不是條文必要前提。",
+      "正確：須循法令，形式可以是使用或租用。",
+      "不得由本條推導無條件贈與。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "學校型態實驗教育實施條例（107年1月31日總統華總一義字第10700009831號令修正公布；依第28條及中央法規標準法第13條，107年2月2日發生效力）",
+    "explanationSources": [
+      {
+        "title": "學校型態實驗教育實施條例第16條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070060&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4197",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4197,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜原非學校型態場址改設",
+    "question": "非營利私法人原辦非學校型態機構實驗教育，擬以原有場地建物改設為私立高中以下實驗教育學校，學生人數亦符合原規定。依第24條，何者正確？",
+    "options": [
+      "任何新址也一律可以沿用舊場址使用組別",
+      "經許可可續用原組別、建築法令",
+      "只要原址不變，便自動沿用所有原建物許可",
+      "改設後必然全部適用另一組別，法無例外"
+    ],
+    "answer": 1,
+    "solution": "第24條針對原本由非營利私法人所設機構實驗教育，以原有場地及建築、學生人數合於舊規定而申請改設的情形設例外。須報各該主管機關許可，之後才得持續適用原建物使用組別與其相關建築法規，非自動保留。",
+    "explanation": "第24條針對原本由非營利私法人所設機構實驗教育，以原有場地及建築、學生人數合於舊規定而申請改設的情形設例外。須報各該主管機關許可，之後才得持續適用原建物使用組別與其相關建築法規，非自動保留。",
+    "optionExplanations": [
+      "將原有場地例外擴大到新址。",
+      "正確：符合原址、原學生條件及主管許可。",
+      "漏掉主管機關許可。",
+      "條文明列條件式例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "學校型態實驗教育實施條例（107年1月31日總統華總一義字第10700009831號令修正公布；依第28條及中央法規標準法第13條，107年2月2日發生效力）",
+    "explanationSources": [
+      {
+        "title": "學校型態實驗教育實施條例第24條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070060&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4198",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4198,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜僅提供部分校地校舍",
+    "question": "地方擬把可明確區隔的原校一部分校地校舍交私人辦理實驗教育，其餘原校照常。依第3條第一款，哪項架構較符合？",
+    "options": [
+      "只要教學設備各自採購即可不必另設學校",
+      "須先將校地所有權無償移轉給受託人",
+      "須在該部分新設一所學校後再委託辦理",
+      "直接把其中幾間教室委託即等同條例所稱委託"
+    ],
+    "answer": 2,
+    "solution": "條文區分原校全部委託，與將分部、分班或可明確區隔的部分校地校舍委託的作法。採後一種路徑時，明定在新設一所學校後委託辦理，而不是因平面已隔離便使其中幾間教室直接成為獨立受託學校。",
+    "explanation": "條文區分原校全部委託，與將分部、分班或可明確區隔的部分校地校舍委託的作法。採後一種路徑時，明定在新設一所學校後委託辦理，而不是因平面已隔離便使其中幾間教室直接成為獨立受託學校。",
+    "optionExplanations": [
+      "設備分開不能取代設校。",
+      "無償移轉所有權不是指定作法。",
+      "正確：可區隔是前提，部分委託還須先新設學校。",
+      "隔間本身不構成新設一校。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公立高級中等以下學校委託私人辦理實驗教育條例（107年1月31日華總一義字第10700011081號令修正全文；110年12月22日華總一義字第11000114001號令修正第4、6條。依第34條及中央法規標準法第13條，分別於107年2月2日及110年12月24日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公立高級中等以下學校委託私人辦理實驗教育條例第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070062&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4199",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4199,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜行政契約與校園使用",
+    "question": "地方政府委託私人辦理一所公立學校的實驗教育，想將校舍、校地及設備使用交付而只訂一般商業租賃。依第3條，與受託者應用何種文件安排？",
+    "options": [
+      "作財產出售契約後，由私人自行定學區",
+      "僅用水電費分攤協議，不另定辦學權責",
+      "只以民事租約交付教室，便完成委託辦學",
+      "以行政契約交付並約定辦學"
+    ],
+    "answer": 3,
+    "solution": "第3條的委託不只是把場地出租。核准設立學校的主管機關應依性質就校地校舍、教學設備使用及學區、課程與經費等事項，與受託人簽行政契約。純租賃只是空間使用關係，不能代表已建立公共教育委託。",
+    "explanation": "第3條的委託不只是把場地出租。核准設立學校的主管機關應依性質就校地校舍、教學設備使用及學區、課程與經費等事項，與受託人簽行政契約。純租賃只是空間使用關係，不能代表已建立公共教育委託。",
+    "optionExplanations": [
+      "條例並非以校園所有權出售作操作前提。",
+      "分攤水電僅為財務細節。",
+      "租賃不能替代委託辦學的權責條款。",
+      "正確：以行政契約對應土地使用和辦學架構。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公立高級中等以下學校委託私人辦理實驗教育條例（107年1月31日華總一義字第10700011081號令修正全文；110年12月22日華總一義字第11000114001號令修正第4、6條。依第34條及中央法規標準法第13條，分別於107年2月2日及110年12月24日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公立高級中等以下學校委託私人辦理實驗教育條例第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070062&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4200",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4200,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜建築設備費提供基準",
+    "question": "受託實驗學校計算公部門成本，提出建築設備費一律比照全市最大校規模。依第4條較適當的法定比較原則為何？",
+    "options": [
+      "縣府一律採最大學校規模，不看受託學校大小",
+      "由受託人包辦所有設備費，主管機關只補教師薪資",
+      "由主管機關提供同級同規模學校的建築設備費等",
+      "只由提案教育團體的籌款額決定建築設備費"
+    ],
+    "answer": 2,
+    "solution": "第4條明定各該主管機關應提供同級同規模學校的人事費、建築設備費與業務費給受託學校，人事費並依敘薪調整。此處比較對象不是行政區最大校或私人籌款額，而是相同教育級別與規模。",
+    "explanation": "第4條明定各該主管機關應提供同級同規模學校的人事費、建築設備費與業務費給受託學校，人事費並依敘薪調整。此處比較對象不是行政區最大校或私人籌款額，而是相同教育級別與規模。",
+    "optionExplanations": [
+      "最大校不一定同規模。",
+      "建築設備費也在主管機關提供範圍。",
+      "正確：法定提供機關和同級同規模基準均符合。",
+      "民間籌款不是本條指定的比較基準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公立高級中等以下學校委託私人辦理實驗教育條例（107年1月31日華總一義字第10700011081號令修正全文；110年12月22日華總一義字第11000114001號令修正第4、6條。依第34條及中央法規標準法第13條，分別於107年2月2日及110年12月24日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公立高級中等以下學校委託私人辦理實驗教育條例第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070062&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4201",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4201,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜學校擬停辦前的轉型途徑",
+    "question": "地方原計畫停辦或合併一間小學，居民建議先評估能否改委託私人辦理。依第6條第三項，何種流程正確？",
+    "options": [
+      "停併前專案評估、公聽後得委託",
+      "應先停辦完後簽租約，不必開公聽會",
+      "停辦合併案件依法一律不能評估轉委託",
+      "僅通知原採購廠商後就等同完成法定程序"
+    ],
+    "answer": 0,
+    "solution": "第6條第三項容許在計畫停辦或合併前，依第一項進行專案評估並舉行公聽會後委託私人辦理。這是保留評估公共教育替代方案的規定，不以事先終止原校作前提，亦不能用廠商通知或一般租約替換。",
+    "explanation": "第6條第三項容許在計畫停辦或合併前，依第一項進行專案評估並舉行公聽會後委託私人辦理。這是保留評估公共教育替代方案的規定，不以事先終止原校作前提，亦不能用廠商通知或一般租約替換。",
+    "optionExplanations": [
+      "正確：符合計畫階段、專案評估及意見參與。",
+      "把會議程序刪掉並倒置先後。",
+      "條文明文允許先評估這一路徑。",
+      "原採購廠商通知不等於公聽會。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公立高級中等以下學校委託私人辦理實驗教育條例（107年1月31日華總一義字第10700011081號令修正全文；110年12月22日華總一義字第11000114001號令修正第4、6條。依第34條及中央法規標準法第13條，分別於107年2月2日及110年12月24日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公立高級中等以下學校委託私人辦理實驗教育條例第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070062&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4202",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4202,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜經營計畫的空間與設備",
+    "question": "團隊申請委託辦理公校，其經營計畫已有師資、教學及招生，未列任何校園空間及設備。依第8條第一項第九款，應補什麼？",
+    "options": [
+      "與教學無關的一般工商活動平面圖",
+      "只附教室借用所有權查詢結果",
+      "校園規劃、環境設計及教學設備計畫",
+      "只補校長的建築經驗證明"
+    ],
+    "answer": 2,
+    "solution": "經營計畫並不是只寫教學理念與人事。第8條第一項第九款直接要求納入校園規劃、環境設計和教學設備計畫，可看出教學安排有無對應空間及設備條件；人員履歷或土地查詢不能替代該節。",
+    "explanation": "經營計畫並不是只寫教學理念與人事。第8條第一項第九款直接要求納入校園規劃、環境設計和教學設備計畫，可看出教學安排有無對應空間及設備條件；人員履歷或土地查詢不能替代該節。",
+    "optionExplanations": [
+      "文件須能反映受託辦學空間，不是一般工商圖。",
+      "所有權查詢不表示校園環境如何規劃。",
+      "正確：三項均明列於經營計畫內容。",
+      "個人經驗不等同校園與設備規劃。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公立高級中等以下學校委託私人辦理實驗教育條例（107年1月31日華總一義字第10700011081號令修正全文；110年12月22日華總一義字第11000114001號令修正第4、6條。依第34條及中央法規標準法第13條，分別於107年2月2日及110年12月24日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公立高級中等以下學校委託私人辦理實驗教育條例第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070062&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4203",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4203,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜移轉管理標的載入契約",
+    "question": "一項公校委託辦理已核准，經營計畫也通過複審。草擬行政契約時想不列校園管理交接標的。依第9條第七款，何者正確？",
+    "options": [
+      "行政契約仍應明列移轉管理標的",
+      "契約只可載學校名稱，不得列管理標的",
+      "移轉管理標的須到契約期滿後才首次記載",
+      "複審經營計畫通過後不必列任何交接業務"
+    ],
+    "answer": 0,
+    "solution": "第9條要求自收到核准通知次日起一個月內簽行政契約，並在經營計畫之外另載列舉事項，包括移轉管理標的。先界定管理標的有助區分公有土地設備的管理與所有權，也不應因已通過計畫複審而省掉。",
+    "explanation": "第9條要求自收到核准通知次日起一個月內簽行政契約，並在經營計畫之外另載列舉事項，包括移轉管理標的。先界定管理標的有助區分公有土地設備的管理與所有權，也不應因已通過計畫複審而省掉。",
+    "optionExplanations": [
+      "正確：本款直接列為契約必載事項。",
+      "條文列舉事項遠多於名稱。",
+      "不能等到期滿才界定移轉管理標的。",
+      "對經營計畫的複審不取消額外契約項目。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公立高級中等以下學校委託私人辦理實驗教育條例（107年1月31日華總一義字第10700011081號令修正全文；110年12月22日華總一義字第11000114001號令修正第4、6條。依第34條及中央法規標準法第13條，分別於107年2月2日及110年12月24日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公立高級中等以下學校委託私人辦理實驗教育條例第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070062&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4204",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4204,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜教學設備一般基準及例外核准",
+    "question": "受託實驗學校希望保留特殊教學設備配置，不同於公立學校相關規定。依第22條，這類差異如何處理？",
+    "options": [
+      "受託後設備一律由業者自由決定，不須核准",
+      "只要符合班級人數，就能自動改設備標準",
+      "須直接由設備商發函同意才有效",
+      "依公立標準，主管機關得核准例外"
+    ],
+    "answer": 3,
+    "solution": "第22條規定受託學校教學設備依公立學校相關規定，另列經各該主管機關核准的例外。設備配置與班級人數是相鄰但不同的管制項目，班級人數符合不會自行產生異於公立設備標準的權限。",
+    "explanation": "第22條規定受託學校教學設備依公立學校相關規定，另列經各該主管機關核准的例外。設備配置與班級人數是相鄰但不同的管制項目，班級人數符合不會自行產生異於公立設備標準的權限。",
+    "optionExplanations": [
+      "受託不等於全面免除設備規範。",
+      "人數條件不會代替設備例外核准。",
+      "設備商不是核准差異的主管機關。",
+      "正確：依條文先適用公立規定，再核對例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公立高級中等以下學校委託私人辦理實驗教育條例（107年1月31日華總一義字第10700011081號令修正全文；110年12月22日華總一義字第11000114001號令修正第4、6條。依第34條及中央法規標準法第13條，分別於107年2月2日及110年12月24日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公立高級中等以下學校委託私人辦理實驗教育條例第22條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070062&flno=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4205",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4205,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜終止後校園財產交接",
+    "question": "受託人確定期滿不續約，契約無另定移交程序。依第26條第二項，關於財產及校務檔案應如何處理？",
+    "options": [
+      "只移交教室鑰匙，不移交經營權或檔案",
+      "受託人可因曾管理而永久保有各類財產",
+      "等下一經營者承租後再任意處分或移交",
+      "財產、檔案及經營權迅速移交主管機關"
+    ],
+    "answer": 3,
+    "solution": "第26條在續約不成、無意續約或依法終止等情形下由主管機關接手，契約無另規定時，受託人應迅速將各類財產、經營權、學生學籍資料及校務檔案等移交主管機關。題設不允許只交場地便將其他事項自行保留。",
+    "explanation": "第26條在續約不成、無意續約或依法終止等情形下由主管機關接手，契約無另規定時，受託人應迅速將各類財產、經營權、學生學籍資料及校務檔案等移交主管機關。題設不允許只交場地便將其他事項自行保留。",
+    "optionExplanations": [
+      "鑰匙以外尚有財產、經營權與紀錄。",
+      "管理並不等同永遠取得各類財產。",
+      "不需等待下次租給他人才有移交義務。",
+      "正確：移交速度、標的與接手機關均對應。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公立高級中等以下學校委託私人辦理實驗教育條例（107年1月31日華總一義字第10700011081號令修正全文；110年12月22日華總一義字第11000114001號令修正第4、6條。依第34條及中央法規標準法第13條，分別於107年2月2日及110年12月24日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公立高級中等以下學校委託私人辦理實驗教育條例第26條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070062&flno=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4206",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4206,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜機構與團體的場所性質",
+    "question": "甲為四位學生在共同時間及場所實施教育，乙為非學校財團法人之非營利法人以實驗課程為主，在固定場所設立機構。依第4條第一項，兩者如何分類？",
+    "options": [
+      "甲為團體實驗教育，乙為機構實驗教育",
+      "甲為個人實驗教育，乙為團體實驗教育",
+      "甲為機構實驗教育，乙為個人實驗教育",
+      "兩者均為機構，只要共用場所即可"
+    ],
+    "answer": 0,
+    "solution": "第4條以三人以上學生共同時間及場所為團體型態的基本定義，機構型態另要求非學校財團法人的非營利法人設機構，以實驗課程為主要目的並有固定場所。場所共用不會自動讓團體變成機構。",
+    "explanation": "第4條以三人以上學生共同時間及場所為團體型態的基本定義，機構型態另要求非學校財團法人的非營利法人設機構，以實驗課程為主要目的並有固定場所。場所共用不會自動讓團體變成機構。",
+    "optionExplanations": [
+      "正確：分別檢核人數及法人設立的性質。",
+      "四人共同不符合個人型態，乙有機構形式。",
+      "甲沒敘述設立機構，乙非個人。",
+      "共同場所不能取代法人和機構條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "高級中等以下教育階段非學校型態實驗教育實施條例（107年1月31日總統華總一義字第10700009821號令修正公布；依第31條及中央法規標準法第13條，107年2月2日發生效力）",
+    "explanationSources": [
+      {
+        "title": "高級中等以下教育階段非學校型態實驗教育實施條例第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070059&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4207",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4207,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜機構擬設地管轄",
+    "question": "法人代表常住甲市，法人登記在乙市，擬設固定教學場所在丙縣，學生多設籍丁市。依第5條第一項第三款，由哪個地方機關受理機構實驗教育申請？",
+    "options": [
+      "甲市主管機關",
+      "乙市主管機關",
+      "丁市主管機關",
+      "丙縣主管機關"
+    ],
+    "answer": 3,
+    "solution": "機構實驗教育由非營利法人代表人提出，管轄則看擬設實驗教育機構的所在地。住所、法人登記地或學生設籍較多地可用於其他事項，但不能在此取代擬設固定場址。故題中應向丙縣主管機關提出。",
+    "explanation": "機構實驗教育由非營利法人代表人提出，管轄則看擬設實驗教育機構的所在地。住所、法人登記地或學生設籍較多地可用於其他事項，但不能在此取代擬設固定場址。故題中應向丙縣主管機關提出。",
+    "optionExplanations": [
+      "代表人住所並不決定機構案件管轄。",
+      "法人登記地不是本款適用依據。",
+      "學生設籍多數用於團體型態的另一種規則。",
+      "正確：依機構預計所在地判斷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "高級中等以下教育階段非學校型態實驗教育實施條例（107年1月31日總統華總一義字第10700009821號令修正公布；依第31條及中央法規標準法第13條，107年2月2日發生效力）",
+    "explanationSources": [
+      {
+        "title": "高級中等以下教育階段非學校型態實驗教育實施條例第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070059&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4208",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4208,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜計畫預定使用的設施",
+    "question": "非學校型態教育計畫已有課程、教學和評量，預定使用學校設施，也有學生需要無障礙設施協助。依第6條第二項第二款，尚需寫進計畫哪些資訊？",
+    "options": [
+      "只補辦營業登記設備清單，不列預定使用學校項目",
+      "只寫設施借用日期，學生的相關需求不必載明",
+      "擬使用的學校設施設備項目及身心障礙學生使用設施需求",
+      "設施內容由主管機關事後自行推定，不應出現在教育計畫"
+    ],
+    "answer": 2,
+    "solution": "第6條將預定使用學校設施、設備項目納入教育計畫內容，並要求寫明身心障礙學生使用設施的需求。這些資訊是安排適合學習及使用環境的依據，不可以只提供課程時段或等主管機關從學籍資料推知。",
+    "explanation": "第6條將預定使用學校設施、設備項目納入教育計畫內容，並要求寫明身心障礙學生使用設施的需求。這些資訊是安排適合學習及使用環境的依據，不可以只提供課程時段或等主管機關從學籍資料推知。",
+    "optionExplanations": [
+      "營業設備清單非預定使用學校設施設備。",
+      "借用日期不代替必要的設施需求。",
+      "正確：設備項目及身心障礙使用需要兩項都符合。",
+      "所需資訊明定要由計畫載明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "高級中等以下教育階段非學校型態實驗教育實施條例（107年1月31日總統華總一義字第10700009821號令修正公布；依第31條及中央法規標準法第13條，107年2月2日發生效力）",
+    "explanationSources": [
+      {
+        "title": "高級中等以下教育階段非學校型態實驗教育實施條例第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070059&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4209",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4209,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜團體教學場地同意",
+    "question": "某團體實驗教育申請人已有教學資源表及師生名冊，借用社區空間授課。依第6條第三項第二款，書件欠缺何項？",
+    "options": [
+      "只需教師簽名聲明教材能運入場內",
+      "教學場地同意使用證明文件",
+      "只要有位置略圖，便無其他文件缺漏",
+      "須先取得地上權並作土地移轉登記"
+    ],
+    "answer": 1,
+    "solution": "第6條第三項將教學場地同意使用證明明列團體實驗教育的額外文件。師生名冊與教學資源辨識人員和教材，尚不能顯示依法可用場地；位置圖也只說明所在，不等同提供場地的權利人或管理人已同意。",
+    "explanation": "第6條第三項將教學場地同意使用證明明列團體實驗教育的額外文件。師生名冊與教學資源辨識人員和教材，尚不能顯示依法可用場地；位置圖也只說明所在，不等同提供場地的權利人或管理人已同意。",
+    "optionExplanations": [
+      "教師聲明無法證明管理方同意。",
+      "正確：對應借用場地須補的使用同意文件。",
+      "圖面不證明權源。",
+      "本項要求同意證明，並非必須取得地上權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "高級中等以下教育階段非學校型態實驗教育實施條例（107年1月31日總統華總一義字第10700009821號令修正公布；依第31條及中央法規標準法第13條，107年2月2日發生效力）",
+    "explanationSources": [
+      {
+        "title": "高級中等以下教育階段非學校型態實驗教育實施條例第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070059&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4210",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4210,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜機構的地址及位置略圖",
+    "question": "非營利法人申請機構實驗教育時，已檢附教學場地同意使用證明，但沒有地址或位置圖。依第6條第四項第三款，何項應再補上？",
+    "options": [
+      "機構地址及位置略圖",
+      "只補全國學生的戶籍分布圖",
+      "只補教師常用的交通路線表",
+      "只補法人所在城市名稱"
+    ],
+    "answer": 0,
+    "solution": "第6條第四項對機構實驗教育另列機構地址及位置略圖，又分列教學場地同意使用證明。前者讓主管機關找到現場，後者證明可使用該場地。已取得同意並不表示地理資料的法定項目得以省略。",
+    "explanation": "第6條第四項對機構實驗教育另列機構地址及位置略圖，又分列教學場地同意使用證明。前者讓主管機關找到現場，後者證明可使用該場地。已取得同意並不表示地理資料的法定項目得以省略。",
+    "optionExplanations": [
+      "正確：地址與略圖兩件資料皆是本款明列。",
+      "學生戶籍分布並不能定位機構。",
+      "教師交通資訊無法代替場址資料。",
+      "城市名稱太粗略，不能取代地址及略圖。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "高級中等以下教育階段非學校型態實驗教育實施條例（107年1月31日總統華總一義字第10700009821號令修正公布；依第31條及中央法規標準法第13條，107年2月2日發生效力）",
+    "explanationSources": [
+      {
+        "title": "高級中等以下教育階段非學校型態實驗教育實施條例第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070059&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4211",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4211,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜固定教學場址的樓層原則",
+    "question": "新機構擬以既有一般建築物六樓作固定教學場所。僅就第7條第一項第二款，如何表述樓層條件？",
+    "options": [
+      "一般原則為地面以上一至五層，六樓非原則範圍",
+      "只要有電梯，任何樓層都自動符合",
+      "樓層原則包括地下第一層至地上第五層",
+      "地面以上一至六層都是條文明列原則"
+    ],
+    "answer": 0,
+    "solution": "本條針對固定場所的團體及機構實驗教育，將教學場地以地面以上第一層到第五層為原則。六樓超出原則範圍，不可把單有電梯代換成條文例外，且本題只判樓層原則，不逕作個案的全面合法性結論。",
+    "explanation": "本條針對固定場所的團體及機構實驗教育，將教學場地以地面以上第一層到第五層為原則。六樓超出原則範圍，不可把單有電梯代換成條文例外，且本題只判樓層原則，不逕作個案的全面合法性結論。",
+    "optionExplanations": [
+      "正確：精確呈現條文所定原則，不擴張為全面否決。",
+      "電梯未被列作自動適用例外。",
+      "地下層不是地面以上的範圍。",
+      "誤把原則上界提高到第六層。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "高級中等以下教育階段非學校型態實驗教育實施條例（107年1月31日總統華總一義字第10700009821號令修正公布；依第31條及中央法規標準法第13條，107年2月2日發生效力）",
+    "explanationSources": [
+      {
+        "title": "高級中等以下教育階段非學校型態實驗教育實施條例第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070059&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4212",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4212,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜固定教學場地使用類組",
+    "question": "固定場所辦理機構實驗教育，場地不是依法借用學校閒置空間，因教學型態有實際需要擬用非D-5組。第7條第一項第三款如何處理？",
+    "options": [
+      "一律不問教學需求，任何D-5以外都違法",
+      "得由設計單位自行判定，不必報許可",
+      "向地方主管機關專案申請許可",
+      "消防檢修已申報，其他使用組別自動符合"
+    ],
+    "answer": 2,
+    "solution": "第7條第一項第三款以建築物符合Ｄ五使用組別及相關法令為原則，在確有困難或教學型態實際需要時設專案路徑，由直轄市、縣市主管機關許可後方得依內容辦理。消防申報不等於完成這項使用組別許可。",
+    "explanation": "第7條第一項第三款以建築物符合Ｄ五使用組別及相關法令為原則，在確有困難或教學型態實際需要時設專案路徑，由直轄市、縣市主管機關許可後方得依內容辦理。消防申報不等於完成這項使用組別許可。",
+    "optionExplanations": [
+      "漏掉條文的專案例外。",
+      "有需求不代表設計人可代主管機關核准。",
+      "正確：有實際需要仍須專案取得主管機關許可。",
+      "消防紀錄與建築使用分類是兩種程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "高級中等以下教育階段非學校型態實驗教育實施條例（107年1月31日總統華總一義字第10700009821號令修正公布；依第31條及中央法規標準法第13條，107年2月2日發生效力）",
+    "explanationSources": [
+      {
+        "title": "高級中等以下教育階段非學校型態實驗教育實施條例第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070059&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4213",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4213,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜總樓地板面積門檻",
+    "question": "非學校型態團體實驗教育固定場址，總樓地板面積恰200平方公尺。只查第7條第一項第四款，防火管理人如何處理？",
+    "options": [
+      "須指派，但只有採地下場址時才達此觸發條件",
+      "須指派，二百平方公尺以上包含等於",
+      "免指派，規定僅適用嚴格超過二百",
+      "免指派，應以教室使用面積取代總樓地板面積"
+    ],
+    "answer": 1,
+    "solution": "本款要求教學場地遵守消防安全規定，總樓地板面積二百平方公尺以上應指派防火管理人。題示面積已含等號，與個別教室或樓層所在無關，不能以只加一間主要教室的使用面積代替總樓地板面積。",
+    "explanation": "本款要求教學場地遵守消防安全規定，總樓地板面積二百平方公尺以上應指派防火管理人。題示面積已含等號，與個別教室或樓層所在無關，不能以只加一間主要教室的使用面積代替總樓地板面積。",
+    "optionExplanations": [
+      "條件不是地上或地下分類。",
+      "正確：按指定母數及含等號門檻判斷。",
+      "把以上誤作嚴格超過。",
+      "換成非條文所採面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "高級中等以下教育階段非學校型態實驗教育實施條例（107年1月31日總統華總一義字第10700009821號令修正公布；依第31條及中央法規標準法第13條，107年2月2日發生效力）",
+    "explanationSources": [
+      {
+        "title": "高級中等以下教育階段非學校型態實驗教育實施條例第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070059&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4214",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4214,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜學校閒置空間的使用組別例外",
+    "question": "某團體依規申請使用公立學校的閒置空間，另有團體自行租用一般商辦。僅依第7條第二項，哪個可主張該項針對使用組別的特別規定？",
+    "options": [
+      "租用一般商辦而未走專案許可者",
+      "依法申請使用公校閒置空間者",
+      "任一團體只要有合法租約即可",
+      "一般商辦買下後供教學者"
+    ],
+    "answer": 1,
+    "solution": "第7條第二項明定團體及機構實驗教育依法申請利用公校閒置空間，或由學校財團法人依法同意租借私校空餘空間時，不受第一項第三款使用組別限制。一般商辦的租約或購買不是這一項的適用事實。",
+    "explanation": "第7條第二項明定團體及機構實驗教育依法申請利用公校閒置空間，或由學校財團法人依法同意租借私校空餘空間時，不受第一項第三款使用組別限制。一般商辦的租約或購買不是這一項的適用事實。",
+    "optionExplanations": [
+      "一般商辦不屬學校閒置空間。",
+      "正確：依法利用公校閒置空間符合例外類型。",
+      "合法租約不能任意擴大特別規定。",
+      "房屋所有權轉移不會使商辦變成公校閒置校舍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "高級中等以下教育階段非學校型態實驗教育實施條例（107年1月31日總統華總一義字第10700009821號令修正公布；依第31條及中央法規標準法第13條，107年2月2日發生效力）",
+    "explanationSources": [
+      {
+        "title": "高級中等以下教育階段非學校型態實驗教育實施條例第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070059&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4215",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4215,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜已許可教育計畫之內容調整",
+    "question": "已許可的學校型態實驗教育計畫擬大幅調整校園設備安排，題設屬原計畫內容必要變更。依第13條，計畫主持人應如何辦理？",
+    "options": [
+      "先更換設備，等到下學年終了補報即可",
+      "計畫主持人與校長同意就可免報教育機關",
+      "於學年度開始六個月前報主管機關，經審議通過並獲同意",
+      "有採購預算就改設備，原計畫自動隨之變更"
+    ],
+    "answer": 2,
+    "solution": "第13條要求許可後若有變更必要，計畫主持人應在學年度開始六個月前報各該主管機關，由其送實驗教育審議會審議通過後再同意變更。能否採購與計畫能否修改是兩種決策，不應先施行後只作備查。",
+    "explanation": "第13條要求許可後若有變更必要，計畫主持人應在學年度開始六個月前報各該主管機關，由其送實驗教育審議會審議通過後再同意變更。能否採購與計畫能否修改是兩種決策，不應先施行後只作備查。",
+    "optionExplanations": [
+      "變更不是辦畢後的補報事項。",
+      "校內同意不取代外部審議。",
+      "正確：依序掌握六個月、審議和主管機關同意。",
+      "預算不是法定變更程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "學校型態實驗教育實施條例（107年1月31日總統華總一義字第10700009831號令修正公布；依第28條及中央法規標準法第13條，107年2月2日發生效力）",
+    "explanationSources": [
+      {
+        "title": "學校型態實驗教育實施條例第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070060&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4216",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4216,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜國立公校受託案的審查分工",
+    "question": "國立的高中委託私人辦理，申請經營計畫包含校園規劃及教學設備。依第8條第二項，這份經營計畫怎麼審？",
+    "options": [
+      "先由縣市教育審議委員會複審，之後學者初審",
+      "在校務會議通過後即可，不須法定複審",
+      "送學校附近的建管單位初審及獨立核准委託",
+      "專家初審，中央所組審議會複審"
+    ],
+    "answer": 3,
+    "solution": "經營計畫先由主管機關送相關學者專家初審，接著依學校層級分流複審。直轄市或縣市立學校走地方教育審議委員會；題目是國立高中，應由中央主管機關所組學校委託私人辦理審議會複審。",
+    "explanation": "經營計畫先由主管機關送相關學者專家初審，接著依學校層級分流複審。直轄市或縣市立學校走地方教育審議委員會；題目是國立高中，應由中央主管機關所組學校委託私人辦理審議會複審。",
+    "optionExplanations": [
+      "順序倒置且把地方機關用於國立。",
+      "校務會議不代替本條雙階段審查。",
+      "建管單位非條例的委託辦學複審機關。",
+      "正確：審查順序與國立案件的複審機關都對。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公立高級中等以下學校委託私人辦理實驗教育條例（107年1月31日華總一義字第10700011081號令修正全文；110年12月22日華總一義字第11000114001號令修正第4、6條。依第34條及中央法規標準法第13條，分別於107年2月2日及110年12月24日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公立高級中等以下學校委託私人辦理實驗教育條例第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070062&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4217",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4217,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "實驗教育場地｜設校及實驗教育計畫可併審",
+    "question": "法人已備妥申請實驗教育計畫與設校計畫，擬同時提出。學校型態實驗教育實施條例第15條第三項如何處理？",
+    "options": [
+      "只提出設校計畫，即可免提出實驗教育計畫",
+      "必須將兩件送不同主管機關並相隔一年",
+      "先自行開校，日後再送兩計畫併同備查",
+      "得併同提出，由審議會併同審議後主管機關許可"
+    ],
+    "answer": 3,
+    "solution": "第15條第三項明定設立或改制計畫得併同第七條實驗教育計畫向主管機關提出，經審議會併同審議通過後，由主管機關許可。併審是程序整合，而不是取消任一種法定計畫，也不是未獲許可先辦學。",
+    "explanation": "第15條第三項明定設立或改制計畫得併同第七條實驗教育計畫向主管機關提出，經審議會併同審議通過後，由主管機關許可。併審是程序整合，而不是取消任一種法定計畫，也不是未獲許可先辦學。",
+    "optionExplanations": [
+      "程序併同並未免除任何一件計畫。",
+      "條文明文允許併同提出。",
+      "審議及許可不能由事後備查替代。",
+      "正確：兩個計畫可以並行申請及審議。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "學校型態實驗教育實施條例（107年1月31日總統華總一義字第10700009831號令修正公布；依第28條及中央法規標準法第13條，107年2月2日發生效力）",
+    "explanationSources": [
+      {
+        "title": "學校型態實驗教育實施條例第15條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0070060&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3587",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3587,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜閉圈作功與能量尺度",
+    "question": "課堂整理一個 U 形鋼彎曲片往復試驗。施力與位移記錄繪成閉合曲線。單圈面積的力學意義為何？",
+    "options": [
+      "到達該圈端點的一次可恢復彈性能",
+      "沿該試片力與位移共軛方向一圈的耗散能量",
+      "該試片的正負峰值力差，與位移無關",
+      "該試片整圈的峰值力除以峰值位移"
+    ],
+    "answer": 1,
+    "solution": "曲線的橫軸是位移、縱軸是與它共軛的力，沿變形路徑積分代表外力作功。返回相同力學狀態的理想完整一圈，可恢復儲能的淨變化為零，閉合面積對應淨耗散。面積不能單從一點的力或斜率取得。",
+    "explanation": "曲線的橫軸是位移、縱軸是與它共軛的力，沿變形路徑積分代表外力作功。返回相同力學狀態的理想完整一圈，可恢復儲能的淨變化為零，閉合面積對應淨耗散。面積不能單從一點的力或斜率取得。",
+    "optionExplanations": [
+      "一次儲能不是回到初態的淨作功",
+      "正確：一圈的淨作功由整條路徑計算",
+      "只有力差不足以描述能量",
+      "力除位移的量綱是剛度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3588",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3588,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜閉圈作功與能量尺度",
+    "question": "假設 U 形彎曲片一圈的力位移路徑畫成矩形，兩水平邊的力為 +7、−5 kN，兩直邊的位移為 −3、+4 mm。求此理想圈面積。",
+    "options": [
+      "49 J",
+      "36 J",
+      "84 J",
+      "42 J"
+    ],
+    "answer": 2,
+    "solution": "矩形高度由正七到負五，總差十二千牛頓；水平寬度從負三到正四，共七毫米。兩者相乘為八十四千牛頓毫米，也就是八十四焦耳。應取兩座標的完整差，不只使用正向的峰值或距離。",
+    "explanation": "矩形高度由正七到負五，總差十二千牛頓；水平寬度從負三到正四，共七毫米。兩者相乘為八十四千牛頓毫米，也就是八十四焦耳。應取兩座標的完整差，不只使用正向的峰值或距離。",
+    "optionExplanations": [
+      "把正向力乘完整位移寬，漏掉負向部分",
+      "截掉部分正負軸範圍而未用完整矩形",
+      "正確：完整力差十二乘完整位移差七",
+      "錯把矩形視為一個對角三角形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3589",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3589,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形鋼片循環試驗｜不同方向的有向面積",
+    "question": "假想 U 形彎曲片循環紀錄因量測基準漂移而交叉成兩瓣。依同一套沿路徑積分的符號，先得到 +36 J，後得到 −12 J，兩瓣合為一段。單問紀錄的淨作功及沿用限制，何者合理？",
+    "options": [
+      "−48 J，負瓣決定整段方向",
+      "48 J，因把兩瓣面積都取正",
+      "24 J，仍應查負瓣及漂移再解讀",
+      "12 J，較小瓣最能代表整段"
+    ],
+    "answer": 2,
+    "solution": "力與位移路徑的淨作功須照各段原有方向加總，三十六焦耳減十二焦耳為二十四焦耳。不能逐瓣取絕對值後直接當成耗散。題目已明示基準漂移，尚須釐清座標零點與負瓣成因才適合推論試片消能。",
+    "explanation": "力與位移路徑的淨作功須照各段原有方向加總，三十六焦耳減十二焦耳為二十四焦耳。不能逐瓣取絕對值後直接當成耗散。題目已明示基準漂移，尚須釐清座標零點與負瓣成因才適合推論試片消能。",
+    "optionExplanations": [
+      "結果的數值與總符號皆不符",
+      "取絕對面積不同於路徑有向積分",
+      "正確：保留符號與量測不確定性",
+      "單瓣不能代表整段記錄"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3590",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3590,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜閉圈作功與能量尺度",
+    "question": "某 U 形試片連續三圈的無因次循環號對應面積 108、96、90 J；若只問第三圈相較首圈的能量保留比例，為何？",
+    "options": [
+      "約 94%",
+      "約 83%",
+      "約 17%",
+      "約 120%"
+    ],
+    "answer": 1,
+    "solution": "能量保留率是比較圈的面積除首圈面積，九十除一百零八約零點八三三，故約百分之八十三。若改求減少百分比，要用一減上述比值；把第三圈與第二圈比較則是另一個問題，不能和指定首圈的基準混用。",
+    "explanation": "能量保留率是比較圈的面積除首圈面積，九十除一百零八約零點八三三，故約百分之八十三。若改求減少百分比，要用一減上述比值；把第三圈與第二圈比較則是另一個問題，不能和指定首圈的基準混用。",
+    "optionExplanations": [
+      "使用第二圈作分母",
+      "正確：按題意以首圈作分母",
+      "此為百分比減少而不是保留",
+      "首圈除第三圈，把基準倒置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3591",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3591,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜閉圈作功與能量尺度",
+    "question": "兩組 U 形試片圖上閉圈面積都為 0.40，橫縱均已無因次化。第一組位移、力基準為 10 mm、20 kN，第二組為 20 mm、15 kN。原力位移單位的面積各為何？",
+    "options": [
+      "80 J 與 80 J",
+      "0.40 J 與 0.40 J",
+      "80 J 與 120 J",
+      "120 J 與 80 J"
+    ],
+    "answer": 2,
+    "solution": "無因次面積同時消去了力與位移的尺度，回到原尺度必須同時乘橫軸位移基準及縱軸力基準。第一組是一筆零點四乘兩百，第二組乘三百。因此即使圖形中的無因次面積一致，實際一圈作功仍可不同。",
+    "explanation": "無因次面積同時消去了力與位移的尺度，回到原尺度必須同時乘橫軸位移基準及縱軸力基準。第一組是一筆零點四乘兩百，第二組乘三百。因此即使圖形中的無因次面積一致，實際一圈作功仍可不同。",
+    "optionExplanations": [
+      "第二試片未使用它自己的基準",
+      "把無因次面積直接當作焦耳",
+      "正確：各自乘回兩軸尺度後再以相同能量單位表達",
+      "兩組基準對應次序相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3592",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3592,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜閉圈作功與能量尺度",
+    "question": "假想 U 形彎曲片依序完成兩個閉合圈，各面積 28、36 J。紀錄另列 12 J 的後續未閉合載入作功。若只報完成圈的總耗能，應填多少？",
+    "options": [
+      "64 J",
+      "36 J",
+      "76 J",
+      "8 J"
+    ],
+    "answer": 0,
+    "solution": "完成圈的能量是在各圈結束後由相應曲線積分取得，可在同一能量單位下相加。未閉合的一段輸入作功可能仍含儲存能量，不能依完整閉圈面積的定義直接併入此欄。題目限定兩個閉合圈，因此是二十八加三十六。",
+    "explanation": "完成圈的能量是在各圈結束後由相應曲線積分取得，可在同一能量單位下相加。未閉合的一段輸入作功可能仍含儲存能量，不能依完整閉圈面積的定義直接併入此欄。題目限定兩個閉合圈，因此是二十八加三十六。",
+    "optionExplanations": [
+      "正確：加總兩個已完成圈，不納入未結束段",
+      "只算末圈，漏了首圈",
+      "誤把尚未閉合的外力作功併為閉圈耗能",
+      "比較的是兩圈差異而非累計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3593",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3593,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜閉圈作功與能量尺度",
+    "question": "兩個 U 形試片力位移循環的最大正力、最大負力與位移端點都一樣，一個圈形較窄、一個較飽滿。只由這些資訊可如何比較？",
+    "options": [
+      "兩曲線外框相同即可當作同一循環反應",
+      "峰值相等不保證單圈能量相等",
+      "單圈作功只看位移端點，不需力量歷程",
+      "同一正負峰值已決定完整圈的面積"
+    ],
+    "answer": 1,
+    "solution": "能量取決於每一位移位置的載入與回程力量差，也就是整條力位移路徑包住的面積。兩試片雖同時碰到相同外框，回程仍可經不同位置，因而面積不必相同。單看峰值適合報告範圍，不能取代一圈積分。",
+    "explanation": "能量取決於每一位移位置的載入與回程力量差，也就是整條力位移路徑包住的面積。兩試片雖同時碰到相同外框，回程仍可經不同位置，因而面積不必相同。單看峰值適合報告範圍，不能取代一圈積分。",
+    "optionExplanations": [
+      "相同外框不能限制兩支曲線完全一致",
+      "正確：圈內路徑仍能改變積分結果",
+      "作功需要力與位移這兩個共軛變量",
+      "峰值沒有提供中間力值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3594",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3594,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜閉圈作功與能量尺度",
+    "question": "U 形試件報告將一圈耗能 40 J 和外力剛到最大位移時的可恢復能量 100 J 同時列出。研究者定義指標為兩者之商，何者正確？",
+    "options": [
+      "40 J，因指標等同只記耗能",
+      "2.50，耗能應放在分母",
+      "0.40，但只是題設所定的無因次比",
+      "140 J，因兩個能量數應相加"
+    ],
+    "answer": 2,
+    "solution": "這個課堂指標明確以一圈耗散能量除指定參考儲能，兩者均以焦耳計，單位在比值中消去。四十除以一百得到零點四。名稱即使類似一般阻尼量，也不能補上題目未約定的轉換常數並稱為其他標準指標。",
+    "explanation": "這個課堂指標明確以一圈耗散能量除指定參考儲能，兩者均以焦耳計，單位在比值中消去。四十除以一百得到零點四。名稱即使類似一般阻尼量，也不能補上題目未約定的轉換常數並稱為其他標準指標。",
+    "optionExplanations": [
+      "只是分子未與基準比較",
+      "分子與分母對調",
+      "正確：依照所指定的分子、分母並取消單位",
+      "作加總且仍留能量單位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3595",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3595,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜雙向分量與試驗座標",
+    "question": "實驗把 U 形鋼片的「面內」和「面外」方向分開比較，位移大小相同。何種判讀合理？",
+    "options": [
+      "直接平均兩條曲線以取代各自方向的反應",
+      "用兩組試驗的外框尺寸判定兩曲線是否重合",
+      "將曲線視為相同，因為同一鋼材的彈性模數相同",
+      "分別依方向讀力位移曲線，不以位移相等推定力相同"
+    ],
+    "answer": 3,
+    "solution": "元件的方向性是由幾何、拘束和材料一起形成，材料用鋼相同不會使兩個不同變形路徑等價。若題目沒有指定可以旋轉後重合的對稱邊界，就應保留施力方向，在相同位移條件比較各向力及其各自曲線。",
+    "explanation": "元件的方向性是由幾何、拘束和材料一起形成，材料用鋼相同不會使兩個不同變形路徑等價。若題目沒有指定可以旋轉後重合的對稱邊界，就應保留施力方向，在相同位移條件比較各向力及其各自曲線。",
+    "optionExplanations": [
+      "平均會遮掉本來欲比較的方向差異",
+      "外框尺寸無法提供整條力位移路徑",
+      "材料模數相同不是元件方向等價的證據",
+      "正確：保留曲線的方向和變形機制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3596",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3596,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜雙向分量與試驗座標",
+    "question": "U 形鋼片的教學座標在同一臺架下，全球位移向量為（6, 8）mm；局部面內單位向量與全球軸的方向分量為（0.8, 0.6）。面內位移分量為何？",
+    "options": [
+      "9.6 mm",
+      "1.2 mm",
+      "4.8 mm",
+      "10.0 mm"
+    ],
+    "answer": 0,
+    "solution": "位移向量沿局部面內的分量由兩向量內積求得。全球第一分量六乘零點八，第二分量八乘零點六，兩項皆為四點八毫米，故相加為九點六。十毫米是整個位移向量的長度，不能直接代替某一局部方向的有效行程。",
+    "explanation": "位移向量沿局部面內的分量由兩向量內積求得。全球第一分量六乘零點八，第二分量八乘零點六，兩項皆為四點八毫米，故相加為九點六。十毫米是整個位移向量的長度，不能直接代替某一局部方向的有效行程。",
+    "optionExplanations": [
+      "正確：全球分量分別乘局部方向餘弦後相加",
+      "把兩個同號投影錯作相減",
+      "只計入全球一個分量的貢獻",
+      "是原始向量長，不是指定軸投影"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3597",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3597,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜雙向分量與試驗座標",
+    "question": "假想同一 U 形元件兩局部正交方向為面內與面外，線性小行程的面內、面外斜率為 8 與 2 kN/mm。兩方向相對位移都是 1 mm 且無耦合。整體力、位移向量的方向是否重合？",
+    "options": [
+      "不重合；分向力分量比為四比一",
+      "重合；等位移使兩方向的作用力必相等",
+      "不重合；分向力分量比為一比四",
+      "重合；因分向位移分量比為一比一"
+    ],
+    "answer": 0,
+    "solution": "在兩個正交方向各自乘上其線性斜率，面內力為八千牛頓、面外是二千牛頓。雖然位移的兩個分量相同，力分量卻不是相同倍數的伸縮，因此一般不與位移平行。這個結果依題設，不是宣告所有試片具有該比例。",
+    "explanation": "在兩個正交方向各自乘上其線性斜率，面內力為八千牛頓、面外是二千牛頓。雖然位移的兩個分量相同，力分量卻不是相同倍數的伸縮，因此一般不與位移平行。這個結果依題設，不是宣告所有試片具有該比例。",
+    "optionExplanations": [
+      "正確：力量分量比與位移分量比不同",
+      "忽略題設兩個方向的斜率有差",
+      "將兩個方向剛度比取反",
+      "該位移比不足以決定力的方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3598",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3598,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜雙向分量與試驗座標",
+    "question": "教學臺架用一對鏡像放置的 U 形鋼片，指定單件讀值沿主向 9 kN、橫向 2 kN。另一件主向同號、橫向反號。兩件合力量最有根據的是什麼？",
+    "options": [
+      "主向 0 kN，橫向 4 kN",
+      "主向 9 kN，橫向 0 kN",
+      "主向 18 kN，橫向 4 kN",
+      "主向 18 kN，橫向 0 kN"
+    ],
+    "answer": 3,
+    "solution": "依題設方向將兩個元件各自分解為主向與橫向反力。主向的兩個九千牛頓同號，故加倍。橫向有二與負二，故相互抵銷。這只是兩件在指定對稱讀值下的合力，並不表示單件或局部支承沒有橫向反力。",
+    "explanation": "依題設方向將兩個元件各自分解為主向與橫向反力。主向的兩個九千牛頓同號，故加倍。橫向有二與負二，故相互抵銷。這只是兩件在指定對稱讀值下的合力，並不表示單件或局部支承沒有橫向反力。",
+    "optionExplanations": [
+      "兩個方向的符號關係處理顛倒",
+      "主向未計兩件共同作用",
+      "橫向是兩件各自絕對值而非合力",
+      "正確：主向同號相加而橫向反號相抵"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3599",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3599,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜雙向分量與試驗座標",
+    "question": "假想 U 形鋼片組件沿同一剛性連桿的兩個位置提供主向座力，兩位置相對量測中心分別在橫向 +0.20 與 −0.20 m。若兩個主向力分別為 +12、+8 kN，這一對力關於量測中心的偏心力矩大小為何？",
+    "options": [
+      "4.00 kN·m",
+      "0.80 kN·m",
+      "1.60 kN·m",
+      "0 kN·m"
+    ],
+    "answer": 1,
+    "solution": "雖然兩個力沿相同主向，但其作用線位於中心的相反兩側，關於該中心的矩貢獻互為相反符號。力矩大小是兩力差四千牛頓乘單側力臂零點二公尺，等於零點八。幾何位置對稱並不使不等力的作用矩自動抵銷。",
+    "explanation": "雖然兩個力沿相同主向，但其作用線位於中心的相反兩側，關於該中心的矩貢獻互為相反符號。力矩大小是兩力差四千牛頓乘單側力臂零點二公尺，等於零點八。幾何位置對稱並不使不等力的作用矩自動抵銷。",
+    "optionExplanations": [
+      "將兩個方向相反的矩同號相加",
+      "正確：力臂對稱時須以平行力之差乘單側力臂",
+      "將兩荷載差乘全間距而非單側距",
+      "只考慮作用點對稱而忽略力量不等"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3600",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3600,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜雙向分量與試驗座標",
+    "question": "理想 U 片在教學臺架同一步中力固定為（+8, −3）kN，位移增量為（+2, +1）mm。以這兩個全局軸為正交，該步外力淨作功為何？",
+    "options": [
+      "−3 J",
+      "16 J",
+      "19 J",
+      "13 J"
+    ],
+    "answer": 3,
+    "solution": "位移與力為向量，作功要沿同軸對應相乘後相加。第一方向是正十六焦耳，第二方向由負三千牛頓配正一毫米得到負三焦耳，因此淨值是十三。只取主向或把反向貢獻的絕對值拿來相加都會改變能量平衡。",
+    "explanation": "位移與力為向量，作功要沿同軸對應相乘後相加。第一方向是正十六焦耳，第二方向由負三千牛頓配正一毫米得到負三焦耳，因此淨值是十三。只取主向或把反向貢獻的絕對值拿來相加都會改變能量平衡。",
+    "optionExplanations": [
+      "只留下第二軸的作功",
+      "只留下第一軸的作功",
+      "將負功當成正功疊加",
+      "正確：點積保留同向與反向功的符號"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3601",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3601,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜雙向分量與試驗座標",
+    "question": "試驗裝置記錄 U 形片的主向、橫向力及機架轉角。若要用主向力位移圈報主向淨作功，何者合乎量測邊界？",
+    "options": [
+      "將機架轉角直接配主向力，數字可相乘即為功",
+      "橫向力可在每一瞬間直接加到主向力使用",
+      "主要分力的閉合圈總是等於所有方向的作功總和",
+      "用主向相對位移配主向力，另報其他分量的作功"
+    ],
+    "answer": 3,
+    "solution": "作功的變量配對必須是同一自由度的共軛關係，例如直線力乘同方向位移、轉矩乘同軸轉角。純主向曲線的積分只回答主向這一部分的問題，橫向或轉動若有貢獻，需要它們相應的資料另行整合。",
+    "explanation": "作功的變量配對必須是同一自由度的共軛關係，例如直線力乘同方向位移、轉矩乘同軸轉角。純主向曲線的積分只回答主向這一部分的問題，橫向或轉動若有貢獻，需要它們相應的資料另行整合。",
+    "optionExplanations": [
+      "直線力不是與轉角共軛的力學量",
+      "橫向與主向力不能當作同一軸標量",
+      "其他方向的工作可能不是零",
+      "正確：共軛變量和量測方向都有正確對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3602",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3602,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜雙向分量與試驗座標",
+    "question": "U 形試片豎裝的主局部軸相對量測感測器轉了 90°。報告發現改用同一座標後，所報的主向和橫向分量交換，但物理試片及載入未更動。最合理的檢查是什麼？",
+    "options": [
+      "將力量和位移一起轉到同座標再比較其作功",
+      "將兩方向的增量直接相加取為總位移",
+      "只轉力量座標，維持位移用原座標相乘",
+      "取向量較大的分量當作新主向力而不記方向"
+    ],
+    "answer": 0,
+    "solution": "座標旋轉只是重新標示同一物理運動，不能憑分量標籤交換宣告有新材料反應。若把力量和位移一致轉到同一個正交座標，兩者內積維持不變。這個檢查可分辨純粹報表定義差異與實際試驗條件差異。",
+    "explanation": "座標旋轉只是重新標示同一物理運動，不能憑分量標籤交換宣告有新材料反應。若把力量和位移一致轉到同一個正交座標，兩者內積維持不變。這個檢查可分辨純粹報表定義差異與實際試驗條件差異。",
+    "optionExplanations": [
+      "正確：採取一致座標的點積應有相同物理意義",
+      "正交方向增量不能直接當同向相加",
+      "混用兩套坐標的分量不是正確點積",
+      "大小排序不能代替方向對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3603",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3603,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜載入歷程與實驗證據",
+    "question": "教學用 U 形試片的完整圈在每秒 0.25 圈、單圈 60 J；另一個試驗每秒 0.4 圈、單圈 45 J。假設固定週期且均達穩定，哪個平均耗能速率較大？",
+    "options": [
+      "第二試驗 18 W 大於第一的 15 W",
+      "第一試驗 240 W 大於第二的 112.5 W",
+      "兩試驗各約 15 W，因循環面積變小",
+      "第一試驗 60 W 大於第二的 45 W"
+    ],
+    "answer": 0,
+    "solution": "平均每秒耗散能量等於單圈能量乘每秒完成圈數，即每秒的焦耳數。第一個試驗六十乘零點二五為十五瓦，另一個四十五乘零點四為十八瓦。雖然第二次看見較小單圈面積，但圈數增加讓每秒平均作功較大。",
+    "explanation": "平均每秒耗散能量等於單圈能量乘每秒完成圈數，即每秒的焦耳數。第一個試驗六十乘零點二五為十五瓦，另一個四十五乘零點四為十八瓦。雖然第二次看見較小單圈面積，但圈數增加讓每秒平均作功較大。",
+    "optionExplanations": [
+      "正確：以頻率乘各自的單圈能量再相比",
+      "除頻率不合乎每秒能量的量綱",
+      "只考慮單圈能量，忽略實際循環頻率",
+      "把每圈焦耳誤稱每秒的瓦特"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3604",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3604,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜載入歷程與實驗證據",
+    "question": "同兩件 U 形試片一組附加位移感測器直接量鋼片兩端，另一組僅記試驗機橫梁位移。哪個說法保留正確的試驗邊界？",
+    "options": [
+      "只要力值一致，兩種位移量就可任意互換",
+      "橫梁位移可能含其他變形，應分清兩個參考點",
+      "同一臺試驗機即表示橫梁位移等於鋼片端差",
+      "直接把局部位移數值當成交變耗能量"
+    ],
+    "answer": 1,
+    "solution": "橫梁記錄從機架的一組參考點量到運動，而鋼片端點差採用另一組邊界。中間連接與夾具可能有自己的變形，因而不能僅用力相同推出兩者相等。報告應揭露感測器所跨的區段，再決定可否比較曲線。",
+    "explanation": "橫梁記錄從機架的一組參考點量到運動，而鋼片端點差採用另一組邊界。中間連接與夾具可能有自己的變形，因而不能僅用力相同推出兩者相等。報告應揭露感測器所跨的區段，再決定可否比較曲線。",
+    "optionExplanations": [
+      "力相同可與不同的柔度和位移並存",
+      "正確：先區分各自參考點所包含的變形",
+      "同一試驗機不代表跨越的區段相同",
+      "位移和能量是不同物理量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3605",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3605,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜載入歷程與實驗證據",
+    "question": "假想鋼片臺架兩種週期性載入，一種在 4 mm 幅值做六圈，每圈 30 J；另一種在 8 mm 幅值做三圈，每圈 60 J。總耗散相同，可作何解讀？",
+    "options": [
+      "第一種總耗散 30 J，第二種總耗散 60 J",
+      "這兩段總耗散同為 180 J，但幅值歷程不同",
+      "相同總耗散足以推定兩次的力時間訊號相同",
+      "兩段包含相同圈數與相同峰值位移"
+    ],
+    "answer": 1,
+    "solution": "每段累計能量可用每圈值乘已完成圈數，六乘三十和三乘六十都等於一百八十焦耳。可是每圈計入的能量、位移幅值與圈數都不同，所以單一累計值無法還原整段力或位移時間訊號，也不應把兩種歷程稱為相同。",
+    "explanation": "每段累計能量可用每圈值乘已完成圈數，六乘三十和三乘六十都等於一百八十焦耳。可是每圈計入的能量、位移幅值與圈數都不同，所以單一累計值無法還原整段力或位移時間訊號，也不應把兩種歷程稱為相同。",
+    "optionExplanations": [
+      "將單圈值誤報為整段總能",
+      "正確：耗能可加總但未保存圈數、幅值資訊",
+      "總量不能反推出唯一的時間序列",
+      "兩試驗在題內已有不同的圈數及位移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3606",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3606,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜載入歷程與實驗證據",
+    "question": "假設 U 形片每一循環可找出從零位移到正端點的割線斜率；第一圈正端點 10 mm、30 kN，第二圈正端點 15 mm、36 kN，且兩圈各自零位移的力讀值為零。比較這個斜率何者正確？",
+    "options": [
+      "由 2.4 變 3.0 kN/mm，因第一圈幅值較小",
+      "由 3.0 變 6.0 kN/mm，因峰值力差是 6 kN",
+      "由 3.0 變 3.6 kN/mm，因兩圈都用 10 mm",
+      "由 3.0 變 2.4 kN/mm，峰值力增但割線變小"
+    ],
+    "answer": 3,
+    "solution": "依題定割線，各圈要用該圈正端點自己的力及位移，不可以拿一圈的位移去除另一圈的力。第一圈三十除十為三，第二圈三十六除十五為二點四。即使第二圈力的最高讀值上升，指定指標也會因分母成長更快而下降。",
+    "explanation": "依題定割線，各圈要用該圈正端點自己的力及位移，不可以拿一圈的位移去除另一圈的力。第一圈三十除十為三，第二圈三十六除十五為二點四。即使第二圈力的最高讀值上升，指定指標也會因分母成長更快而下降。",
+    "optionExplanations": [
+      "兩次試驗的數值配對顛倒",
+      "峰值力差的單位不是剛度",
+      "混用第一圈位移作第二圈分母",
+      "正確：各圈以自己的端值獨立換算再對照"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3607",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3607,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜載入歷程與實驗證據",
+    "question": "多方向 U 形鋼片的報告用一個量表列「每片量測」及「整個對稱組件量測」。若某組四片，實測組件主向力為 28 kN，而各片未裝分力計，能否確認每片恰為 7 kN？",
+    "options": [
+      "不能，而且四片平均一定不等七千牛頓",
+      "可以，只要四片編號相連便可證明均分",
+      "只能說算術均分是 7 kN，個別實測值未知",
+      "可以，平均值必與每一片實測值相同"
+    ],
+    "answer": 2,
+    "solution": "總力量除以片數得到算術平均，但沒有個別力量記錄時，平均並不表示每一片確實分得同值。局部位移、組裝和各片剛度若不完全相同，可能出現不均。報告若採對稱理想化，應註明是模型估計而非分力計的原始讀值。",
+    "explanation": "總力量除以片數得到算術平均，但沒有個別力量記錄時，平均並不表示每一片確實分得同值。局部位移、組裝和各片剛度若不完全相同，可能出現不均。報告若採對稱理想化，應註明是模型估計而非分力計的原始讀值。",
+    "optionExplanations": [
+      "題設單向總量除片數仍等於七",
+      "編號不構成力學或量測證據",
+      "正確：區分平均、假定均分與個別量測",
+      "將平均當成每一成員的保證數字"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3608",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3608,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜載入歷程與實驗證據",
+    "question": "某 U 形試片研究的圖畫有兩條不同模擬參數曲線，均近似同一條整體實驗曲線。最適合的結論為何？",
+    "options": [
+      "兩條模擬線都近似實驗，表示參數一定一樣",
+      "只要擬合峰值，內部變形分布就已由實驗驗證",
+      "整體實驗有曲線，因此可以省略模擬邊界",
+      "整體吻合不能單獨證明局部參數唯一"
+    ],
+    "answer": 3,
+    "solution": "同一觀測量可能由多種內部參數組合產生。從圖中得到的是整體力位移反應的相近程度，未直接量到每一處的局部曲率或應變。若希望縮小參數的不確定性，需要更多相互獨立的量測或形變資訊，而不能只看吻合峰值。",
+    "explanation": "同一觀測量可能由多種內部參數組合產生。從圖中得到的是整體力位移反應的相近程度，未直接量到每一處的局部曲率或應變。若希望縮小參數的不確定性，需要更多相互獨立的量測或形變資訊，而不能只看吻合峰值。",
+    "optionExplanations": [
+      "相近的輸出不等於相同的參數",
+      "只比峰值對局部分布沒有唯一性的保證",
+      "模擬邊界仍需披露以便再現",
+      "正確：區分整體模型驗證和參數辨識"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3609",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3609,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜載入歷程與實驗證據",
+    "question": "在一個只做單次、且總位移 3 mm 時的 U 形試片讀值中，反力是 9 kN。另一張圖用兩次獨立值估出接近原點的初始切線斜率 4 kN/mm。何者最恰當？",
+    "options": [
+      "端點割線為 3，與初始切線 4 不矛盾",
+      "端點割線和初始切線必相等，資料已錯",
+      "反力 9 直接表示初始切線是 9 kN/mm",
+      "單點必能證明初始切線數字應為 3"
+    ],
+    "answer": 0,
+    "solution": "從零點連到指定端點的割線斜率為九除三，得到三千牛頓每毫米。初始切線取靠近起始點的局部斜率，兩個定義不同，非線性曲線上常不一致。單獨知道端點和原點，不能回推靠近原點處的唯一形狀。",
+    "explanation": "從零點連到指定端點的割線斜率為九除三，得到三千牛頓每毫米。初始切線取靠近起始點的局部斜率，兩個定義不同，非線性曲線上常不一致。單獨知道端點和原點，不能回推靠近原點處的唯一形狀。",
+    "optionExplanations": [
+      "正確：不同區間的斜率可來自同一非線性路徑",
+      "只有特定線性條件下才會重合",
+      "以反力數字冒充力位移斜率",
+      "端點兩值不能推導局部初始切線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3610",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3610,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "U形彎曲鋼片｜載入歷程與實驗證據",
+    "question": "不同實驗各做一個 U 形片圈形比較，甲的圖以元件端部位移作橫軸，乙的圖以角度作橫軸、仍以直線力作縱軸。要能直接比較各圈所示耗能，乙最先需補哪一項？",
+    "options": [
+      "不用補，只要角度與位移數字處於同一範圍",
+      "把乙的角度數字乘一百以符合圖的標籤",
+      "角位移配相應轉矩，或改用沿同一力作用方向的位移",
+      "只報兩個圈的縱軸峰值即可比較能量"
+    ],
+    "answer": 2,
+    "solution": "能量積分要求相對應的力和變位。例如旋轉自由度要配合關於相同軸的轉矩，直線的力則配同方向直線移動。若沒有恰當的幾何換算，將直線力乘上角度不會得到可和焦耳比較的資料，也不宜直接用圖形面積判定優劣。",
+    "explanation": "能量積分要求相對應的力和變位。例如旋轉自由度要配合關於相同軸的轉矩，直線的力則配同方向直線移動。若沒有恰當的幾何換算，將直線力乘上角度不會得到可和焦耳比較的資料，也不宜直接用圖形面積判定優劣。",
+    "optionExplanations": [
+      "讀數範圍相似不會改變變量的量綱",
+      "純比例調整不能代替有根據的幾何轉換",
+      "正確：轉成共軛量後圈面積才有同一物理意義",
+      "縱軸峰值不提供位移路徑與積分資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cyclic Behavior of U-Shaped Flexural Plates for Their Implementation in Multidirectional Energy Dissipation Devices（作者原始循環實驗）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029125/"
+      },
+      {
+        "title": "Experimental evaluation of a U-shaped steel plate as a seismic fuse（作者原始試驗）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X24000750"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
