@@ -7607,5 +7607,3709 @@ if (typeof originalBank !== "undefined" && originalBank.length === 15241) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4300",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4300,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：同槽不同表面",
+    "question": "原廠 Schluter KERDI-LINE 的樣品比較中，設計指定上的蓋件不鏽鋼表面為方形鏤孔，而非薄框內嵌地磚。標準框應配哪個名稱？",
+    "options": [
+      "TILE（D）無框貼磚承托",
+      "SOLID（A）實面蓋",
+      "SQUARE（B）方孔格蓋",
+      "TILE Thin Frame（H）貼磚薄框"
+    ],
+    "answer": 2,
+    "solution": "原廠標準外框所配的實蓋與方孔格蓋各有一個名稱。題目要求看得到不鏽鋼與規則的方孔，不是把主面藏在地磚上，所以應選方孔款。貼磚式有不同承托與框件關係，若樣品把所有線型蓋都列同一個外觀選項，容易發生圖面樣式與到場物件不符。",
+    "explanation": "原廠標準外框所配的實蓋與方孔格蓋各有一個名稱。題目要求看得到不鏽鋼與規則的方孔，不是把主面藏在地磚上，所以應選方孔款。貼磚式有不同承托與框件關係，若樣品把所有線型蓋都列同一個外觀選項，容易發生圖面樣式與到場物件不符。",
+    "optionExplanations": [
+      "無框承托的可見中面需貼磚",
+      "實面不是方形鏤孔",
+      "正確：對應標準框配方孔面款",
+      "薄框亦屬地磚嵌片系列"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter KERDI-LINE 格柵選配與保養",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Drains/Shower-Drains/Schluter-KERDI-LINE/p/KL1AR19TSI90"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4301",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4301,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：厚板與標準外框",
+    "question": "設計指定只比 Schluter 北美 KERDI-LINE 標準不鏽鋼格蓋系列與 STYLE 格蓋系列，保留所選 ⅞ 英吋厚地材。依兩者公開適用範圍，哪個系列尚在範圍內？",
+    "options": [
+      "標準系列在內，STYLE 不在",
+      "兩個系列都收此同一地材厚度",
+      "STYLE 在內，標準系列不在",
+      "兩個系列均不收此同一地材厚度"
+    ],
+    "answer": 0,
+    "solution": "原廠整體標準系列配合厚度由八分之一到一英吋，STYLE 系列則由四分之一到三十二分之二十三。地材八分之七即三十二分之二十八，所以大於後者上限但不超過標準上限。這是系列初選，通過後還要查同系列具體框高與核定磚面，不表示所有標準框高度均合。",
+    "explanation": "原廠整體標準系列配合厚度由八分之一到一英吋，STYLE 系列則由四分之一到三十二分之二十三。地材八分之七即三十二分之二十八，所以大於後者上限但不超過標準上限。這是系列初選，通過後還要查同系列具體框高與核定磚面，不表示所有標準框高度均合。",
+    "optionExplanations": [
+      "正確：八分之七僅落標準系列全範圍",
+      "STYLE 上限在八分之七以下",
+      "兩系列適用性顛倒",
+      "標準系列的上界是一英吋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter KERDI-LINE 格柵選配與保養",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Drains/Shower-Drains/Schluter-KERDI-LINE/p/KL1AR19TSI90"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4302",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4302,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：不同框格互換禁假設",
+    "question": "維修樣板原安裝 Schluter KERDI-LINE 的標準框，採購只交了新式 STYLE 格蓋。即使標稱長度相同，原廠對這種保留標準框的交換怎麼說？",
+    "options": [
+      "不能把 STYLE 格蓋直接放進原標準框",
+      "蓋的花紋相似即可不核框件型號",
+      "只要標準框與兩端地磚齊平就一定相容",
+      "標稱長度相同的 STYLE 格蓋都能直接放入"
+    ],
+    "answer": 0,
+    "solution": "原廠問答對 STYLE 格蓋是否能放入原本的標準框明示不能，因此長度相同只完成一個外形維度，並不是承托介面相同的證據。完成面水平、表面花色接近，也不能用來判斷框內扣合。替換前應把原框、重配套件及實際產品型號分開對照。",
+    "explanation": "原廠問答對 STYLE 格蓋是否能放入原本的標準框明示不能，因此長度相同只完成一個外形維度，並不是承托介面相同的證據。完成面水平、表面花色接近，也不能用來判斷框內扣合。替換前應把原框、重配套件及實際產品型號分開對照。",
+    "optionExplanations": [
+      "正確：原廠明列不可直接互配",
+      "花紋不控制實體配合尺寸",
+      "外框平整與格蓋接口是兩事",
+      "長度不足以證明框內配合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter KERDI-LINE 格柵選配與保養",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Drains/Shower-Drains/Schluter-KERDI-LINE/p/KL1AR19TSI90"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4303",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4303,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：護磚薄框用途",
+    "question": "樣板的格蓋周圍四邊連接地磚，不靠牆，希望在保留同款地磚嵌片外觀下有薄鋼框保護開口邊。Schluter 哪一產品類別對應這個要求？",
+    "options": [
+      "KERDI-LINE STYLE FLORAL 格蓋",
+      "KERDI-LINE-D 無框貼磚承托",
+      "KERDI-LINE A 標準實面蓋",
+      "KERDI-LINE-TF 薄框貼磚蓋"
+    ],
+    "answer": 3,
+    "solution": "原廠把薄框貼磚蓋的特點寫為兼具可置入地磚的外觀與薄不鏽鋼框的護邊，尤其適合四周是地磚的開口。無框承托同樣能貼磚，卻沒有題目指定的薄護框；實面活蓋或有花紋的金屬格蓋則不能實現將地磚嵌入蓋面的外觀要求。",
+    "explanation": "原廠把薄框貼磚蓋的特點寫為兼具可置入地磚的外觀與薄不鏽鋼框的護邊，尤其適合四周是地磚的開口。無框承托同樣能貼磚，卻沒有題目指定的薄護框；實面活蓋或有花紋的金屬格蓋則不能實現將地磚嵌入蓋面的外觀要求。",
+    "optionExplanations": [
+      "花紋格蓋不是題設貼磚蓋",
+      "可貼磚但沒有題設的薄框構造",
+      "實面板沒有地磚嵌片",
+      "正確：同時符合有地磚嵌片及薄護框"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter KERDI-LINE 格柵選配與保養",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Drains/Shower-Drains/Schluter-KERDI-LINE/p/KL1AR19TSI90"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4304",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4304,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：薄框厚度落空",
+    "question": "北美 KERDI-LINE-TF 的三個地材相容範圍按原廠為 5–7、7–12、16–20 毫米。樣片實測 14 毫米，僅憑這個選型表如何紀錄？",
+    "options": [
+      "列入二十二點五毫米框的相容範圍",
+      "落在中與高框區間的空白，不能直接選一框",
+      "以最薄框調高即可保證原廠相容",
+      "列入十二點五毫米框的相容範圍"
+    ],
+    "answer": 1,
+    "solution": "原廠每種框的名義高度不等於它可容許的地材厚度。十四毫米大於中型框上限十二，又小於高型框下限十六，在所列範圍之間有空白。應沿用原廠相應詳圖核對或另提方案，而不能以最接近的框名義高度硬選，即使實地看來只差少許。",
+    "explanation": "原廠每種框的名義高度不等於它可容許的地材厚度。十四毫米大於中型框上限十二，又小於高型框下限十六，在所列範圍之間有空白。應沿用原廠相應詳圖核對或另提方案，而不能以最接近的框名義高度硬選，即使實地看來只差少許。",
+    "optionExplanations": [
+      "高型對應地材厚度從十六起",
+      "正確：十四毫米在兩個已列區間之外",
+      "厚度不在最薄款原廠範圍",
+      "中型地材上限為十二毫米"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter KERDI-LINE 格柵選配與保養",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Drains/Shower-Drains/Schluter-KERDI-LINE/p/KL1AR19TSI90"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4305",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4305,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：可拆維護與收邊",
+    "question": "乾燥樣板的 KERDI-LINE 格蓋已與地材齊平，工班要把整片蓋與固定外框永久黏成一件以防晃。依原廠保養說明，應如何看待？",
+    "options": [
+      "保留原設拆卸功能，不永久黏死",
+      "原廠希望蓋框永遠合體，不安排拆洗",
+      "維護時只須從表面擦拭，內部不涉及拆蓋",
+      "只要完工面水平可永久滿黏格蓋"
+    ],
+    "answer": 0,
+    "solution": "原廠保養資訊指出格蓋可移開，藉此接觸排水槽及相應部位以便清理。把蓋和框做成不可拆閉合構造，會把原本的服務路徑取消，不能因目視上齊平就判合格。如果蓋有晃動，應先查核型號與承托就位是否正確，而不以黏死解決。",
+    "explanation": "原廠保養資訊指出格蓋可移開，藉此接觸排水槽及相應部位以便清理。把蓋和框做成不可拆閉合構造，會把原本的服務路徑取消，不能因目視上齊平就判合格。如果蓋有晃動，應先查核型號與承托就位是否正確，而不以黏死解決。",
+    "optionExplanations": [
+      "正確：維護仍要保留原設掀蓋的路徑",
+      "與原廠可移開的使用說明相反",
+      "表面清潔不能替代指定的可達內部",
+      "外表齊平不代表可取消可拆性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter KERDI-LINE 格柵選配與保養",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Drains/Shower-Drains/Schluter-KERDI-LINE/p/KL1AR19TSI90"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4306",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4306,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：可見框邊圖面",
+    "question": "Schluter 北美 KERDI-LINE 標準格蓋裝好後，依產品說明典型外框可見邊寬為 ⅜ 英吋。圖面將其標示為槽件唯一入水縫寬，應如何修正？",
+    "options": [
+      "改註為磁磚固定厚度，不需檢查框帶",
+      "改註成槽體可通過的總水深",
+      "保留入水縫標註，可見框帶用途就是孔洞",
+      "註記為完成面可見框帶"
+    ],
+    "answer": 3,
+    "solution": "原廠標示這個數字的是標準框在完成面形成的可見金屬帶，不能僅依圖面看到線性就解讀成排水開口。飾面設計要知道有多少外框被看見，產品檢驗還要另比格蓋形狀與其真正的開口部位。把寬度基準寫正確，才能防止日後做錯異材收口。",
+    "explanation": "原廠標示這個數字的是標準框在完成面形成的可見金屬帶，不能僅依圖面看到線性就解讀成排水開口。飾面設計要知道有多少外框被看見，產品檢驗還要另比格蓋形狀與其真正的開口部位。把寬度基準寫正確，才能防止日後做錯異材收口。",
+    "optionExplanations": [
+      "框帶寬不是磚板厚",
+      "完成面水平寬不是水深",
+      "把金屬框面等同於空隙",
+      "正確：與原廠的外框可見帶術語一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter KERDI-LINE 格柵選配與保養",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Drains/Shower-Drains/Schluter-KERDI-LINE/p/KL1AR19TSI90"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4307",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4307,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：清潔劑到場審核",
+    "question": "出場前試件是不鏽鋼 KERDI-LINE 格蓋。現場備有一般溫和家用清潔劑與含氯或酸性清潔品。原廠維護要求哪份審查意見？",
+    "options": [
+      "選含鹽酸清潔品，只要縮短接觸時間即可",
+      "選強鹼磨蝕粉，用來確保表面光亮",
+      "使用相容溫和品，不用磨蝕劑",
+      "選含氟酸或氯化物產品，配合鋼刷去漬"
+    ],
+    "answer": 2,
+    "solution": "原廠建議溫和的家用清潔方式，另外明列不得使用含鹽酸、氫氟酸或氯化物的清潔劑，也不使用磨蝕性或鹼性清潔品。廠方對外觀保養慎重限定材料，不能取一個縮短作業的辦法就把不相容產品帶入驗收。本題不推任何化學去漬程序。",
+    "explanation": "原廠建議溫和的家用清潔方式，另外明列不得使用含鹽酸、氫氟酸或氯化物的清潔劑，也不使用磨蝕性或鹼性清潔品。廠方對外觀保養慎重限定材料，不能取一個縮短作業的辦法就把不相容產品帶入驗收。本題不推任何化學去漬程序。",
+    "optionExplanations": [
+      "鹽酸不因時間短而變成可用",
+      "強鹼及磨蝕均非原廠建議",
+      "正確：符合原廠列出的清潔品禁限",
+      "包含兩項不符內容及磨蝕工具"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter KERDI-LINE 格柵選配與保養",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Drains/Shower-Drains/Schluter-KERDI-LINE/p/KL1AR19TSI90"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4308",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4308,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：調高墊件與齊平",
+    "question": "Schluter 標準格蓋樣板待鋪最後幾片磚，固定框頂低於設定的完成地材面。依原廠支承步驟，應先核對哪個調高部件與基準？",
+    "options": [
+      "用框內螺栓墊件對齊完成磚面",
+      "查格蓋花紋背部的端帽，框頂對毛底面",
+      "查外框臨時膠帶增加厚度，框頂對石材背面",
+      "查泡棉間隔塊的長度，框頂對槽底最低處"
+    ],
+    "answer": 0,
+    "solution": "原廠將帶螺栓的塑膠調高件套在框內耳片，用來設定框的最終高程，使框與鋪面表面齊平。泡棉間隔塊則作施工加固，不是垂直高程的控制。查驗如果以磚背或粗面為基準，完工的框與磚頂相對高差就不會和圖面一致。",
+    "explanation": "原廠將帶螺栓的塑膠調高件套在框內耳片，用來設定框的最終高程，使框與鋪面表面齊平。泡棉間隔塊則作施工加固，不是垂直高程的控制。查驗如果以磚背或粗面為基準，完工的框與磚頂相對高差就不會和圖面一致。",
+    "optionExplanations": [
+      "正確：部件及完成面基準皆正確",
+      "端帽不屬固定框調高部件",
+      "膠帶不為增加標高使用",
+      "泡棉用途及使用基準皆不正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter KERDI-LINE 格柵選配與保養",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Drains/Shower-Drains/Schluter-KERDI-LINE/p/KL1AR19TSI90"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4309",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4309,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：框內施工膠帶",
+    "question": "Schluter 標準格蓋框交貨時有原廠貼帶。工班認為所有貼帶都會影響調高，想在鋪磚前全部撕掉。該廠對框上此貼帶怎麼說？",
+    "options": [
+      "貼帶應改貼在隔壁地磚上當作固定框增高片",
+      "必須先撕，原廠用它永久黏住格蓋不得拆除",
+      "必須先撕，原廠用它標示下方已有變形",
+      "不必先撕，原廠用它阻擋鋪貼材料掉入槽體"
+    ],
+    "answer": 3,
+    "solution": "原廠註記這道框上貼帶無須先拆除，目的是降低鋪貼材料意外進入槽體的機會。不能只以現場看似包裝一律撕去，也不宜用它當作框的高度墊片或防止格蓋拆卸的膠。查驗時仍須依同一產品步驟保護相鄰的可見面及工作孔。",
+    "explanation": "原廠註記這道框上貼帶無須先拆除，目的是降低鋪貼材料意外進入槽體的機會。不能只以現場看似包裝一律撕去，也不宜用它當作框的高度墊片或防止格蓋拆卸的膠。查驗時仍須依同一產品步驟保護相鄰的可見面及工作孔。",
+    "optionExplanations": [
+      "貼帶不作高程墊調",
+      "貼帶並非永久封住格蓋的手段",
+      "未表示是出廠變形指示",
+      "正確：與手冊給的預留目的相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter KERDI-LINE 格柵選配與保養",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Drains/Shower-Drains/Schluter-KERDI-LINE/p/KL1AR19TSI90"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4310",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4310,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：臨時支撐退場順序",
+    "question": "Schluter 標準格蓋框正在貼設周邊地材，泡棉間隔塊和調高墊件均已在位。依其原廠工序，何時以正式格蓋取代施工用定位件？",
+    "options": [
+      "交工時保留所有墊件，把蓋固定其上",
+      "周邊地材填縫後換回正式格蓋",
+      "裝好框就先換格蓋，再做周邊貼磚",
+      "正式格蓋先壓在臨時墊上，最後填縫"
+    ],
+    "answer": 1,
+    "solution": "原廠先在框內使用臨時間隔與調高件，保持貼磚施工中的外框，接著在地材完成及填縫後移除這些工序用部件，再放正式格蓋。提早把表面格蓋當施工支撐，或交屋把臨時件留為承架，都偏離了配件分工及就位次序。",
+    "explanation": "原廠先在框內使用臨時間隔與調高件，保持貼磚施工中的外框，接著在地材完成及填縫後移除這些工序用部件，再放正式格蓋。提早把表面格蓋當施工支撐，或交屋把臨時件留為承架，都偏離了配件分工及就位次序。",
+    "optionExplanations": [
+      "以臨時墊留作永久構件不符工序",
+      "正確：正好保留定位支撐至鋪面及填縫後",
+      "提早移除支撐件且暴露正式蓋",
+      "臨時部件不是格蓋承座"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter KERDI-LINE 格柵選配與保養",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Drains/Shower-Drains/Schluter-KERDI-LINE/p/KL1AR19TSI90"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4311",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4311,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：永久框底承托",
+    "question": "Schluter 標準格蓋框下部的試驗剖面，發現只在兩端點狀接觸敷貼材料，中央框架懸空，但框頂高度已校正。依手冊怎麼評估？",
+    "options": [
+      "只須把臨時塑膠調高件永久留下頂空",
+      "在可見框帶多加填縫劑即可證明框底承托",
+      "已驗框高，相對底部懸空仍屬原廠做法",
+      "不能只驗框頂，框底敷貼應形成全面承托"
+    ],
+    "answer": 3,
+    "solution": "原廠把框上完成標高及其底部敷貼的完整承托都列為必要檢查。框頂暫時平順不能說明下面沒有空處，點在兩端的材料也不能支持整道框底。應查施工樣板所見的支撐範圍，不能由可見框帶填縫品質推定隱蔽承托已完整。",
+    "explanation": "原廠把框上完成標高及其底部敷貼的完整承托都列為必要檢查。框頂暫時平順不能說明下面沒有空處，點在兩端的材料也不能支持整道框底。應查施工樣板所見的支撐範圍，不能由可見框帶填縫品質推定隱蔽承托已完整。",
+    "optionExplanations": [
+      "臨時調高件後續須移除",
+      "外側填縫不表示中央底面已受托",
+      "框高合格不是承托合格的替代證據",
+      "正確：原廠要求框底敷貼充分承托與覆蓋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter KERDI-LINE 格柵選配與保養",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Drains/Shower-Drains/Schluter-KERDI-LINE/p/KL1AR19TSI90"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4312",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4312,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：可見面污染回報",
+    "question": "Schluter 標準不鏽鋼格蓋在施工中一角沾到填縫料。原廠的施工保護註記在這一刻支持哪個處置紀錄？",
+    "options": [
+      "只遮不鏽鋼框，格蓋表面污染不列報",
+      "等填縫料完全硬化，集中最後清除",
+      "即時移除沾染並持續防護可見面",
+      "用同批填縫料貼滿表面以後再處理"
+    ],
+    "answer": 2,
+    "solution": "施工頁明確要求框和格蓋的可見面都要避免敷貼或填縫料接觸，萬一沾染須即時移除。此處考的是事件發生到處置的時間和適用表面，不要求以化學品清潔或主張已硬化材料可以隨意刮除。現場最好記錄位置，不宜等整塊硬化才看得出問題。",
+    "explanation": "施工頁明確要求框和格蓋的可見面都要避免敷貼或填縫料接觸，萬一沾染須即時移除。此處考的是事件發生到處置的時間和適用表面，不要求以化學品清潔或主張已硬化材料可以隨意刮除。現場最好記錄位置，不宜等整塊硬化才看得出問題。",
+    "optionExplanations": [
+      "格蓋本身也屬被保護表面",
+      "與原廠即時移除相反",
+      "正確：對應兩個表面的即時保護要求",
+      "擴大不必要接觸範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter KERDI-LINE 格柵選配與保養",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Drains/Shower-Drains/Schluter-KERDI-LINE/p/KL1AR19TSI90"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4313",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4313,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：對接飾片配套",
+    "question": "兩個 Schluter KERDI-LINE 展示格蓋端對端排成一直線，希望用 FC 對接飾片連續收口。按產品頁的格蓋分類，哪個樣板可以列入 FC 的原廠指定選項？",
+    "options": [
+      "兩片採 STYLE FLORAL 的窄框格蓋形式",
+      "兩片採 D 無框貼磚承托的格蓋形式",
+      "SOLID 或 SQUARE 標準格蓋",
+      "兩片採 VARIO SLANT 的斜孔格蓋形式"
+    ],
+    "answer": 2,
+    "solution": "FC 的產品資料把它限定為對接標準實面或方孔格蓋的裝飾片，不能僅根據同廠、同長度或都是不鏽鋼就移作任一其他窄框或無框款。送審應對照這件接縫飾片在實物中的兩端接口及可見外觀，不用類似花紋代替型式查核。",
+    "explanation": "FC 的產品資料把它限定為對接標準實面或方孔格蓋的裝飾片，不能僅根據同廠、同長度或都是不鏽鋼就移作任一其他窄框或無框款。送審應對照這件接縫飾片在實物中的兩端接口及可見外觀，不用類似花紋代替型式查核。",
+    "optionExplanations": [
+      "STYLE 是另一套外框介面",
+      "無框承托不在指定對接兩類中",
+      "正確：兩個選項是 FC 明列的標準格蓋範圍",
+      "VARIO 系列不在 FC 表列組合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter KERDI-LINE-FC 對接裝飾片",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Accessories/Profiles/Schluter-KERDI-LINE-FC/p/V-KLMGS35"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4314",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4314,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：FC 配合地材門檻",
+    "question": "指定使用 Schluter KERDI-LINE-FC 的標準對接飾片，設計地材厚度名義為 3⁄16 英吋。原廠對 FC 提及可配至少 ¼ 英吋的磁磚。差量及本案判斷何者正確？",
+    "options": [
+      "高一英吋的十六分之一，可依這條選配",
+      "低一英吋的十六分之一，不能依這條直接選配",
+      "低一英吋的四分之一，已大於原廠最低",
+      "恰與最小厚度相同，無差量"
+    ],
+    "answer": 1,
+    "solution": "將四分之一換算成十六分之四，與現用十六分之三相比短一個十六分之一英吋。FC 是另外的接縫飾片，不能沿用其他標準格蓋的一整個厚度範圍判斷配件。即使地坪樣本能暫放在一起，也要以指定件表列最低條件先審，或者提出相符方案。",
+    "explanation": "將四分之一換算成十六分之四，與現用十六分之三相比短一個十六分之一英吋。FC 是另外的接縫飾片，不能沿用其他標準格蓋的一整個厚度範圍判斷配件。即使地坪樣本能暫放在一起，也要以指定件表列最低條件先審，或者提出相符方案。",
+    "optionExplanations": [
+      "把上下關係判反",
+      "正確：名義厚度低於指定最低十六分之一",
+      "所列差量不符且不足不能算大於最低",
+      "只有十六分之四才恰等最低"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter KERDI-LINE-FC 對接裝飾片",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Accessories/Profiles/Schluter-KERDI-LINE-FC/p/V-KLMGS35"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4315",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4315,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：QuickDrain 蓋框功能",
+    "question": "QuickDrain 清單把 Linear Cover Channel 誤寫成「以同款地磚填入中間的活動蓋」。原廠產品頁實際怎麼說？",
+    "options": [
+      "保護磚邊的裝飾蓋包邊",
+      "它是先依磚樣配色的水管固定座",
+      "它是用於長槽內部的髮絲收集杯",
+      "它是貼磚後整片取出的中間主蓋件"
+    ],
+    "answer": 0,
+    "solution": "原廠對 Linear Cover Channels 的用途指出包圍裝飾蓋並保護地材切邊，因而是外周界面，活動中心蓋則另有自己的產品名與材料清單。稱呼都帶有蓋並不等於功能相同。到貨查驗應分清誰包邊、誰能被提起，以免把外框當可更換蓋件。",
+    "explanation": "原廠對 Linear Cover Channels 的用途指出包圍裝飾蓋並保護地材切邊，因而是外周界面，活動中心蓋則另有自己的產品名與材料清單。稱呼都帶有蓋並不等於功能相同。到貨查驗應分清誰包邊、誰能被提起，以免把外框當可更換蓋件。",
+    "optionExplanations": [
+      "正確：符合指定件包邊護磚的用途",
+      "與外觀遮邊件功能不同",
+      "產品頁沒有把包邊列為收集杯",
+      "混成可拆的中間主蓋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oatey QuickDrain 薄金屬包邊",
+        "url": "https://www.oatey.com/products/P_038753019161/quickdrain-linear-cover-channels"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4316",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4316,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：QuickDrain 飾面規格核對",
+    "question": "QuickDrain Tile-In 活動蓋採購書寫成拉絲鋁合金，廠商報出相同名義尺寸。原廠標準件產品頁的正確材料與飾面組合為何？",
+    "options": [
+      "十八號鋁合金，拉絲不鏽鋼飾面",
+      "十八號三一六不鏽鋼，黑色粉體飾面",
+      "十八號三零四不鏽鋼，拉絲不鏽鋼飾面",
+      "十八號三零四不鏽鋼，鏡面不鏽鋼飾面"
+    ],
+    "answer": 2,
+    "solution": "原廠對 Tile-In 蓋明列十八號三零四不鏽鋼且為拉絲表面，板號、基材與表面是三項不同的資料。名義長短吻合不能補足材質不合，鏡面與拉絲也不是可互換描述。若設計確需另一種材料，必須以不同產品送審而非改標籤。",
+    "explanation": "原廠對 Tile-In 蓋明列十八號三零四不鏽鋼且為拉絲表面，板號、基材與表面是三項不同的資料。名義長短吻合不能補足材質不合，鏡面與拉絲也不是可互換描述。若設計確需另一種材料，必須以不同產品送審而非改標籤。",
+    "optionExplanations": [
+      "鋁合金不是指定基材",
+      "基材與飾面均不同",
+      "正確：三項標示都和原廠產品頁相符",
+      "基材正確但表面不是鏡面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oatey QuickDrain Tile-In 裝飾蓋",
+        "url": "https://www.oatey.com/products/P_038753013152/quickdrain-tilein-linear-drain-covers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4317",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4317,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：QuickDrain 罩框系列約束",
+    "question": "QuickDrain 施工樣板使用另一系列的蓋體，只有露出的槽寬和 ShowerLine 相近。依 Linear Cover Channels 產品頁，能否不核查貨號就將 ShowerLine 的包邊附給所有蓋體？",
+    "options": [
+      "只要格蓋是可拆就可在任何系列使用",
+      "可以，名義槽寬相同就保證相容",
+      "只要外框同為不鏽鋼就可通配",
+      "不能，僅列 ShowerLine 配套"
+    ],
+    "answer": 3,
+    "solution": "產品頁明確把這個包邊對應 ShowerLine 溝體及蓋面。相近寬度或者同種不鏽鋼未能證明搭接、磚邊位置和開口外形都一樣。擅自套到另一系列會使選配資料缺乏依據。查驗應由產品型號與配套說明落實，不能從是否可拆或外觀相似推出通配。",
+    "explanation": "產品頁明確把這個包邊對應 ShowerLine 溝體及蓋面。相近寬度或者同種不鏽鋼未能證明搭接、磚邊位置和開口外形都一樣。擅自套到另一系列會使選配資料缺乏依據。查驗應由產品型號與配套說明落實，不能從是否可拆或外觀相似推出通配。",
+    "optionExplanations": [
+      "可拆性與跨型相容是兩個問題",
+      "單一寬度並不保證其餘構造配合",
+      "材料同類不是通用幾何證明",
+      "正確：維持原廠標明的系列介面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oatey QuickDrain 薄金屬包邊",
+        "url": "https://www.oatey.com/products/P_038753019161/quickdrain-linear-cover-channels"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4318",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4318,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：裝飾端帽備料",
+    "question": "四組 Schluter KERDI-LINE-VARIO Grate/Channel Kit 均依核定樣板各做兩端飾收。若用每箱原配的端帽，不計另購備品，應查收到幾個？",
+    "options": [
+      "八個",
+      "十六個",
+      "四個",
+      "六個"
+    ],
+    "answer": 0,
+    "solution": "原廠把格蓋與渠道的這一類套件各列兩個端帽，以配合裁修之後的裝飾端部。四個套件所以是八個，應逐箱檢查兩端零件而非只核格蓋數和合計包裝重量。這個端帽屬成品外露部位收邊，不是施工保護蓋或用來頂起格蓋的工具。",
+    "explanation": "原廠把格蓋與渠道的這一類套件各列兩個端帽，以配合裁修之後的裝飾端部。四個套件所以是八個，應逐箱檢查兩端零件而非只核格蓋數和合計包裝重量。這個端帽屬成品外露部位收邊，不是施工保護蓋或用來頂起格蓋的工具。",
+    "optionExplanations": [
+      "正確：每套兩端帽，乘四套",
+      "把每套兩端再重複計兩次",
+      "每套只算一端",
+      "部分套件漏計一端"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter VARIO 原廠套件清冊",
+        "url": "https://www.schluter.com/schluter-us/en_US/faq/each-kerdi-line-vario-kit-contains"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4319",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4319,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：期末工具分包",
+    "question": "Schluter VARIO 只進了原廠 Grate/Channel Kit，交屋庫存單把格蓋提取工具與該箱端帽都列為同一套件應有物。依原廠分組如何核對？",
+    "options": [
+      "格蓋箱有端帽，工具另箱",
+      "提取工具就是成品端帽之一，無須分列",
+      "格蓋材料沒有端帽，只驗收提取工具",
+      "格蓋箱兼有端帽和工具，底座箱不含工具"
+    ],
+    "answer": 0,
+    "solution": "原廠把成品格蓋與兩端飾件列在一箱的組別，而用來取蓋的工具列入另一底座套件。交屋時是否已有工具要查全部配套的到貨，而非拿成品端帽代用或判格蓋箱少件。分開登錄箱別可以保留維護說明，也能讓廠商追查漏交的是哪個套件。",
+    "explanation": "原廠把成品格蓋與兩端飾件列在一箱的組別，而用來取蓋的工具列入另一底座套件。交屋時是否已有工具要查全部配套的到貨，而非拿成品端帽代用或判格蓋箱少件。分開登錄箱別可以保留維護說明，也能讓廠商追查漏交的是哪個套件。",
+    "optionExplanations": [
+      "正確：按原廠兩種套件的不同清冊分列",
+      "兩件產品不是同一零件",
+      "原廠確實在格蓋箱列出端帽",
+      "提取工具不在這組格蓋箱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter VARIO 原廠套件清冊",
+        "url": "https://www.schluter.com/schluter-us/en_US/faq/each-kerdi-line-vario-kit-contains"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4320",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4320,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：VARIO 對稱末端保留",
+    "question": "Schluter VARIO 的單片裝飾格蓋樣板名義原長 48 英吋，核定需要 43½ 英吋。若按原廠外觀建議保留兩端同等形狀，且不計端帽外加長度，應在兩端各扣多少？",
+    "options": [
+      "各一又八分之一英吋",
+      "各二又四分之一英吋",
+      "各四又二分之一英吋",
+      "各三英吋"
+    ],
+    "answer": 1,
+    "solution": "廠方指出格蓋兩端都有完整金屬部位，可均分裁修量，讓兩端視覺效果一致。這個樣板總減量為四十八減四十三又二分之一，即四又二分之一英吋；兩端相同時各為二又四分之一。這只算可見格蓋的外廓，不涉及下部槽或排水位置。",
+    "explanation": "廠方指出格蓋兩端都有完整金屬部位，可均分裁修量，讓兩端視覺效果一致。這個樣板總減量為四十八減四十三又二分之一，即四又二分之一英吋；兩端相同時各為二又四分之一。這只算可見格蓋的外廓，不涉及下部槽或排水位置。",
+    "optionExplanations": [
+      "把總減量多除一次",
+      "正確：總減量由兩端各分一半",
+      "拿總減量當每端值",
+      "以其他範例值代替此實算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter VARIO 格蓋成品修邊須知",
+        "url": "https://www.schluter.com/schluter-us/en_US/faq/cutting-tips-kerdi-line-vario-channel-grate"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4321",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4321,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：VARIO 樣式混表",
+    "question": "原廠產品表列 Schluter VARIO 格蓋四樣式。訂單指定人字紋，工班把它改填成同廠普通 KERDI-LINE-STYLE 的 PURE，何者是對應 VARIO 的正確名稱？",
+    "options": [
+      "FLORAL 花紋",
+      "SQUARE 方孔紋",
+      "SLANT 斜排列紋",
+      "HERRINGBONE 人字紋"
+    ],
+    "answer": 3,
+    "solution": "VARIO 格蓋有四種屬於此系列的外觀品名，其中人字拼樣式為 HERRINGBONE。其他幾種即使同在 VARIO 圖表上，仍是不同孔圖。跨系列的 PURE 也不能憑尺寸相近作同義名稱，採購圖和樣品表應確認品牌、系列及其實際的格蓋表面。",
+    "explanation": "VARIO 格蓋有四種屬於此系列的外觀品名，其中人字拼樣式為 HERRINGBONE。其他幾種即使同在 VARIO 圖表上，仍是不同孔圖。跨系列的 PURE 也不能憑尺寸相近作同義名稱，採購圖和樣品表應確認品牌、系列及其實際的格蓋表面。",
+    "optionExplanations": [
+      "為花紋不是人字紋",
+      "是不同的方孔款式",
+      "斜排和人字交錯不同",
+      "正確：產品表上此名稱指人字紋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter VARIO 格蓋產品組件",
+        "url": "https://assets.schluter.com/asset/570120892212/document_hi5n3668tp43n078sgaos5cl1f/KerdiLineVario-Products.pdf?content-disposition=inline#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4322",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4322,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：VARIO 修後外露邊檢驗",
+    "question": "待驗的 Schluter VARIO 格蓋已依尺寸加工，切邊還有不平毛邊，端帽也尚未裝。依原廠規範的外露完成品質，何者合理？",
+    "options": [
+      "留毛邊增加末端穩定，不必再覆端部",
+      "用端帽蓋住毛邊就可省略修整",
+      "先去毛邊、收端帽，再驗外觀",
+      "只看切長符合，端帽不得裝在完成面"
+    ],
+    "answer": 2,
+    "solution": "原廠的格蓋裁修指引要求修完後去毛邊，完成外觀資料也說供有端帽以修飾裁切端。兩點是相互配合的查驗，不是有端帽就能遮掉加工未完成或任意留下尖邊。本題只檢查格蓋部件的結果，沒有要求採用任何特定工具或處理溝體。",
+    "explanation": "原廠的格蓋裁修指引要求修完後去毛邊，完成外觀資料也說供有端帽以修飾裁切端。兩點是相互配合的查驗，不是有端帽就能遮掉加工未完成或任意留下尖邊。本題只檢查格蓋部件的結果，沒有要求採用任何特定工具或處理溝體。",
+    "optionExplanations": [
+      "原廠並不把毛邊當功能",
+      "端帽遮掩不能取代切邊修整",
+      "正確：切邊與成品端部各按原廠查核",
+      "有尺寸控制不會刪除端帽用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter VARIO 格蓋成品修邊須知",
+        "url": "https://www.schluter.com/schluter-us/en_US/faq/cutting-tips-kerdi-line-vario-channel-grate"
+      },
+      {
+        "title": "Schluter VARIO 完成外觀及端帽",
+        "url": "https://www.schluter.com/schluter-us/en_US/press-release-kerdi-line-vario-cut-size"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4323",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4323,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：QuickDrain 找平另件",
+    "question": "QuickDrain STONES 活動蓋的完成樣板蓋面仍低於相鄰石材。原廠資料列哪個部件用於調整蓋的相對標高，而非更改拉絲表面？",
+    "options": [
+      "改用花色不同但尺寸相同的蓋",
+      "在活動蓋正面再磨低",
+      "選用適配的高度墊件",
+      "把可拆蓋滿填縫固定"
+    ],
+    "answer": 2,
+    "solution": "STONES 產品文件分別寫格蓋與表面標高的調整及表面處理。完成蓋面高低應由指定墊件配合，而不是以磨削花紋或把可拆蓋變成固定件來處理。原廠表列的色澤及加工樣式用於外觀比對，換色本身不能當作改變承托位置的手段。",
+    "explanation": "STONES 產品文件分別寫格蓋與表面標高的調整及表面處理。完成蓋面高低應由指定墊件配合，而不是以磨削花紋或把可拆蓋變成固定件來處理。原廠表列的色澤及加工樣式用於外觀比對，換色本身不能當作改變承托位置的手段。",
+    "optionExplanations": [
+      "改顏色未提供高度變動",
+      "磨蓋既不抬高也不符合表面設計",
+      "正確：原廠明列墊件作高度調整",
+      "永久填縫破壞原有部件分工"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "QuickDrain STONES 蓋件送審資料",
+        "url": "https://quickdrain.com/wp-content/uploads/2021/03/Quickdrain_StonesCoverLinearDrain_Submittal_LCS1326.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4324",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4324,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：STONES 黑色表層識別",
+    "question": "QuickDrain STONES 報價同列 Polished Black 與 Matte Black。施工樣品文件寫兩款都是粉體塗裝。依原廠表，哪句才能取代？",
+    "options": [
+      "亮黑為粉體塗裝，霧黑列為 PVD",
+      "兩款都屬亮黑 PVD，不分色澤",
+      "兩款皆無表層處理，只差鋼材厚薄",
+      "霧黑為粉體塗裝，亮黑列為 PVD"
+    ],
+    "answer": 3,
+    "solution": "原廠明列亮黑與其他若干金屬飾色用物理氣相沉積表層，而霧黑用粉體塗裝。表面呈黑色只描述視覺，不能作為加工程序一致的證明。送審應同時保存明確的色澤和表面處理類型，避免換成位於同色家族但質感不相同的產品。",
+    "explanation": "原廠明列亮黑與其他若干金屬飾色用物理氣相沉積表層，而霧黑用粉體塗裝。表面呈黑色只描述視覺，不能作為加工程序一致的證明。送審應同時保存明確的色澤和表面處理類型，避免換成位於同色家族但質感不相同的產品。",
+    "optionExplanations": [
+      "兩種表面處理的對應顛倒",
+      "亮霧的原廠作法不同",
+      "原廠兩款皆有指定飾面處理",
+      "正確：把霧黑和亮黑兩種不同處理分開"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "QuickDrain STONES 蓋件送審資料",
+        "url": "https://quickdrain.com/wp-content/uploads/2021/03/Quickdrain_StonesCoverLinearDrain_Submittal_LCS1326.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4325",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4325,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：QuickDrain 代號對照",
+    "question": "採購審查指定 QuickDrain STONES 48 英吋拉絲不鏽鋼蓋。請按原廠送審表，找出長度、表面與代號全部相符者。",
+    "options": [
+      "STONES40 拉絲不鏽鋼",
+      "STONES48 拉絲不鏽鋼",
+      "STONES48-BG 拉絲金色",
+      "STONES48-P 拋光不鏽鋼"
+    ],
+    "answer": 1,
+    "solution": "產品表中不加特定飾色後綴的 STONES48 是四十八英吋拉絲不鏽鋼。加上 P 是同長的亮面款，而 BG 是同長拉絲金色；STONES40 雖表面接近但長度不同。不能僅核對一項尺寸或「拉絲」兩字，應由指定型號、長度與顏色完成樣品查驗。",
+    "explanation": "產品表中不加特定飾色後綴的 STONES48 是四十八英吋拉絲不鏽鋼。加上 P 是同長的亮面款，而 BG 是同長拉絲金色；STONES40 雖表面接近但長度不同。不能僅核對一項尺寸或「拉絲」兩字，應由指定型號、長度與顏色完成樣品查驗。",
+    "optionExplanations": [
+      "表面正確但名義長為四十",
+      "正確：長度與指定飾面均匹配",
+      "拉絲金色不是拉絲不鏽鋼原色",
+      "長度正確但屬拋光面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "QuickDrain STONES 蓋件送審資料",
+        "url": "https://quickdrain.com/wp-content/uploads/2021/03/Quickdrain_StonesCoverLinearDrain_Submittal_LCS1326.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4326",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4326,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：薄框交付長度紙面選型",
+    "question": "Schlüter 歐洲 KERDI-LINE-TF 產品說明，長度由 500 至 1200 毫米、長度選項八種。需求為單支 1300 毫米且不訂客製。可以如何完成原廠標準件審查？",
+    "options": [
+      "需求低於該表最長一百毫米，可選標準單件",
+      "超過表列上限 100 毫米，非標準單件",
+      "可以把最長欄的單位改成公分來達到需求",
+      "只要有八種長度，就包含所需一千三百"
+    ],
+    "answer": 1,
+    "solution": "該歐洲產品頁列最長一千二百毫米，單支一千三百超過一百毫米。八種尺寸是產品數量描述，不代表末端繼續等距長一級；也不能變換單位來改變大小。此題不涉及延長接縫或跨區採購，只判原廠表中已列的標準單支上限。",
+    "explanation": "該歐洲產品頁列最長一千二百毫米，單支一千三百超過一百毫米。八種尺寸是產品數量描述，不代表末端繼續等距長一級；也不能變換單位來改變大小。此題不涉及延長接縫或跨區採購，只判原廠表中已列的標準單支上限。",
+    "optionExplanations": [
+      "把一三零零和一二零零關係判反",
+      "正確：比較單支需求與表列最大",
+      "換單位後換成同一基準大小仍不變",
+      "尺寸種類數量不代表超出表端"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter KERDI-LINE-TF 原廠規格",
+        "url": "https://eu.schluter.com/en-GB/news-22/c/schluter-systems-introduces-kerdi-line-tf--protecting-tiles-without-compromising-design-1666"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4327",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4327,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "線型排水格蓋：完成薄框區選型",
+    "question": "北美 KERDI-LINE-TF 樣板地材約 10 毫米，全區採同款材料，依原廠列的三種框高，應挑哪個名義框高的產品先試合？",
+    "options": [
+      "二十二點五毫米框高",
+      "十二點五毫米框高",
+      "六毫米框高",
+      "十毫米框高"
+    ],
+    "answer": 1,
+    "solution": "原廠把中型名義框高十二點五毫米與可配地材七至十二毫米一同列示。地材本身十毫米在此範圍，而不是說型錄另有框高十毫米的產品；六毫米框高的配合範圍較薄，高框對應更厚材料。選型時清冊應保留這兩個不同數值區的名稱。",
+    "explanation": "原廠把中型名義框高十二點五毫米與可配地材七至十二毫米一同列示。地材本身十毫米在此範圍，而不是說型錄另有框高十毫米的產品；六毫米框高的配合範圍較薄，高框對應更厚材料。選型時清冊應保留這兩個不同數值區的名稱。",
+    "optionExplanations": [
+      "較高框的相容區間起點更高",
+      "正確：十毫米落中型框所列適用範圍",
+      "較薄框的適用上限不足",
+      "把實測地材厚度當成框高貨號"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter KERDI-LINE 格柵選配與保養",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Drains/Shower-Drains/Schluter-KERDI-LINE/p/KL1AR19TSI90"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3316",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3316,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜封閉井群無須井間水交換",
+    "question": "一組封閉式地中換熱井確定各井回路不互通。監測仍顯示某井旁的地盤受鄰井多年放熱而升溫。哪項解釋不與題意衝突？",
+    "options": [
+      "封閉井不可能透過地盤互相影響",
+      "沒共用流體就不會有井間熱傳",
+      "只要鄰井放熱，這口井一定也有破管",
+      "地層內的傳熱可把鄰井溫度擾動傳過來"
+    ],
+    "answer": 3,
+    "solution": "封閉式表示循環介質在管內運動，不代表熱也侷限在該管。每口井都可與附近地盤交換熱量，地層的熱擴散會使不同井的擾動範圍在長時間後互相重疊，不必存在井間的水路連通。",
+    "explanation": "封閉式表示循環介質在管內運動，不代表熱也侷限在該管。每口井都可與附近地盤交換熱量，地層的熱擴散會使不同井的擾動範圍在長時間後互相重疊，不必存在井間的水路連通。",
+    "optionExplanations": [
+      "忽略了共用地盤的傳熱",
+      "把流體通道誤當唯一傳熱路",
+      "熱干擾不是破管證據",
+      "正確：區分流體連通和地層導熱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "換熱井群配置與長期地層熱干擾的數值與實驗比對（2016）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0306261916309898"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3317",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3317,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜內井的鄰井分量",
+    "question": "教學井場排成三乘三，每井等量把熱排入均質地盤，忽略場址外擾動。簡化模型僅比較最近等距鄰井且其影響均為升溫。中心與角落，哪處的井間升溫分量較大？",
+    "options": [
+      "角落，因離地表比較近",
+      "兩處相同，因各井本身排熱量相同",
+      "只靠井口的管徑判斷",
+      "中心，因同距近鄰較多"
+    ],
+    "answer": 3,
+    "solution": "本題比較的是鄰井對該井的影響，並非各井自身的放熱量。中心在上下左右各有一個最近等距鄰井，角井只有兩個。每個同距鄰井的貢獻相同且同向，中心的這部分溫升便較大。",
+    "explanation": "本題比較的是鄰井對該井的影響，並非各井自身的放熱量。中心在上下左右各有一個最近等距鄰井，角井只有兩個。每個同距鄰井的貢獻相同且同向，中心的這部分溫升便較大。",
+    "optionExplanations": [
+      "題設未給角井與地表距離不同",
+      "各井等負荷不等於鄰井數相同",
+      "井口管徑不是這個模型的判斷依據",
+      "正確：均勻網格的等距數量支持此結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "換熱井群配置與長期地層熱干擾的數值與實驗比對（2016）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0306261916309898"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3318",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3318,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜井間響應權重",
+    "question": "均質導熱的封閉井群，某設計圖使用同一短時間內的單位放熱試算。表中兩座鄰井對目標井的溫升各為 0.9 K 與 0.4 K，目標井自己的放熱造成 1.1 K。只問鄰井共同造成的升溫，是多少？",
+    "options": [
+      "0.5 K",
+      "2.4 K",
+      "1.3 K",
+      "2.0 K"
+    ],
+    "answer": 2,
+    "solution": "在題設線性近似下，升溫可依熱源分開並相加。要求的是其他井的作用，所以只計零點九與零點四，合為一點三開爾文。若詢問含本井的總響應，才加入本井的一點一。",
+    "explanation": "在題設線性近似下，升溫可依熱源分開並相加。要求的是其他井的作用，所以只計零點九與零點四，合為一點三開爾文。若詢問含本井的總響應，才加入本井的一點一。",
+    "optionExplanations": [
+      "把同方向兩項相減",
+      "這是本井也列入的總量",
+      "正確：兩個鄰井項相加即可",
+      "把一個鄰井錯換成本井"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串並聯換熱井群 g 函數與時間空間疊加（Cimmino，2019）",
+        "url": "https://doi.org/10.1080/23744731.2019.1622937"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3319",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3319,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜井距與開始感受熱的時間",
+    "question": "僅為比較長度尺度，設均質地層熱擴散率固定，特徵傳熱時間與井距平方成正比。把監測點從離一口井 5 m 改為 10 m，特徵時間為原來幾倍？",
+    "options": [
+      "1/4 倍",
+      "2 倍",
+      "1/2 倍",
+      "4 倍"
+    ],
+    "answer": 3,
+    "solution": "井距尺度變為原來的兩倍。在題目採用的擴散近似中，特徵時間與距離的平方成正比，所以新時間為舊的四倍。它是比較熱擾動抵達的尺度，並不保證實際在某一秒才開始有響應。",
+    "explanation": "井距尺度變為原來的兩倍。在題目採用的擴散近似中，特徵時間與距離的平方成正比，所以新時間為舊的四倍。它是比較熱擾動抵達的尺度，並不保證實際在某一秒才開始有響應。",
+    "optionExplanations": [
+      "把遠距井誤判成更快",
+      "只套一次距離比",
+      "方向反且未平方",
+      "正確：符合時間的尺度平方律"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串並聯換熱井群 g 函數與時間空間疊加（Cimmino，2019）",
+        "url": "https://doi.org/10.1080/23744731.2019.1622937"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3320",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3320,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜井群熱歷史的起點",
+    "question": "一個地中換熱井場在第七年同時改變泵控排程。分析師要預估第八年的地盤溫度，將前六年各井的排放與吸熱都設零。主要缺陷是什麼？",
+    "options": [
+      "用錯同一層地盤的溫度單位",
+      "把長期傳熱變成只記目前數次脈衝",
+      "採用了太多地表顏色資訊",
+      "只需保留冬季取熱，不必保留夏季排熱"
+    ],
+    "answer": 1,
+    "solution": "地盤具熱容量，早年井群注入或取出的熱會隨時間逐步傳散，對後續的基準溫度仍可能有貢獻。若將歷史當作完全沒有熱交換，模型便失去初始場與過往負荷的資訊，不能只憑設備排程變更重置。",
+    "explanation": "地盤具熱容量，早年井群注入或取出的熱會隨時間逐步傳散，對後續的基準溫度仍可能有貢獻。若將歷史當作完全沒有熱交換，模型便失去初始場與過往負荷的資訊，不能只憑設備排程變更重置。",
+    "optionExplanations": [
+      "不是攝氏或開爾文換算問題",
+      "正確：時間響應應保留有關的負荷史",
+      "顏色不是題目刪除的資料",
+      "取放熱兩方向都可能有長期作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串並聯換熱井群 g 函數與時間空間疊加（Cimmino，2019）",
+        "url": "https://doi.org/10.1080/23744731.2019.1622937"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3321",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3321,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜年度淨入地熱量",
+    "question": "以排進地盤為正。閉式井群本年度注入 178 MWh，另從地盤取熱 143 MWh，忽略其餘交換路徑。光就循環系統跨地盤邊界的全年淨交換，為何？",
+    "options": [
+      "淨入熱 35 MWh",
+      "淨取熱 35 MWh",
+      "淨入熱 321 MWh",
+      "沒有熱交換，取熱會清除全部注入"
+    ],
+    "answer": 0,
+    "solution": "注入地盤取正，從地盤取出的量要以負值計入。年度淨交換為一百七十八減一百四十三，結果為正三十五兆瓦小時。這是系統與地盤的年度能源交換，不是電度，也不直接等於局部升溫。",
+    "explanation": "注入地盤取正，從地盤取出的量要以負值計入。年度淨交換為一百七十八減一百四十三，結果為正三十五兆瓦小時。這是系統與地盤的年度能源交換，不是電度，也不直接等於局部升溫。",
+    "optionExplanations": [
+      "正確：保持邊界及正負號",
+      "有向總量正值，不是淨取熱",
+      "把不同方向熱量相加成總絕對值",
+      "兩種能量大小不相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "換熱井群配置與長期地層熱干擾的數值與實驗比對（2016）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0306261916309898"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3322",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3322,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜年度平衡仍有短期偏移",
+    "question": "閉式井群全年送進地盤與取出的熱量大致相等；夏季仍量到內井局部溫升，冬季轉為下降。哪一說法可以同時解釋兩種紀錄？",
+    "options": [
+      "冬季下降說明熱永遠不會向鄰井擴散",
+      "只要有夏季溫升，就能否定兩個全年總量",
+      "年度帳可平，但季節負荷仍造成短時溫度擾動",
+      "年度淨量為零表示每一天淨量也為零"
+    ],
+    "answer": 2,
+    "solution": "把一年累加為零，只說正負能量大致抵銷，沒有要求它們在同一天或同一井發生。地盤對每段熱交換有空間及時間上的響應，因此夏季與冬季可出現相反溫度走勢而年度平衡仍近零。",
+    "explanation": "把一年累加為零，只說正負能量大致抵銷，沒有要求它們在同一天或同一井發生。地盤對每段熱交換有空間及時間上的響應，因此夏季與冬季可出現相反溫度走勢而年度平衡仍近零。",
+    "optionExplanations": [
+      "溫降不能排除熱擴散",
+      "局部短時高溫不能反推兩個全年總量",
+      "正確：保留季節波動與年度帳的不同尺度",
+      "把積分條件錯當每個瞬時值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "換熱井群配置與長期地層熱干擾的數值與實驗比對（2016）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0306261916309898"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3323",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3323,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜序列到達與權重",
+    "question": "線性井群模型已算出兩次等大排熱脈衝在同一觀測時刻對目標井的有效權重，較早一筆 0.20 K、較近一筆 0.55 K。題設兩筆都注入熱，問其疊加的溫度變化？",
+    "options": [
+      "增加 0.75 K",
+      "增加 0.35 K",
+      "增加 0.55 K",
+      "下降 0.75 K"
+    ],
+    "answer": 0,
+    "solution": "有效權重已含脈衝後經過的時間，所以同一觀測時刻的兩個升溫量可以直接相加，不必再乘經過的天數。兩筆都是排入地盤，零點二零加零點五五，淨升溫為零點七五開爾文。",
+    "explanation": "有效權重已含脈衝後經過的時間，所以同一觀測時刻的兩個升溫量可以直接相加，不必再乘經過的天數。兩筆都是排入地盤，零點二零加零點五五，淨升溫為零點七五開爾文。",
+    "optionExplanations": [
+      "正確：時間已納入，直接加兩項",
+      "兩筆放熱同號，不能只取差",
+      "漏掉較早脈衝的殘存影響",
+      "兩筆熱注入的方向給成負值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串並聯換熱井群 g 函數與時間空間疊加（Cimmino，2019）",
+        "url": "https://doi.org/10.1080/23744731.2019.1622937"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3324",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3324,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜查孤井假設的不確定",
+    "question": "場址做了一次與其他井相距很遠的短期地層熱響應試驗，已用於估土壤有效導熱率。下一步需判斷密集井場長期內外井差異，還缺什麼？",
+    "options": [
+      "改用初始地表氣溫即可取代地層性質",
+      "井位與各期負荷資料，以及含交互作用的模型",
+      "只增寫短試驗的日期不記井位",
+      "把單井熱功率乘總井數後宣稱各井同溫"
+    ],
+    "answer": 1,
+    "solution": "單井試驗可提供當地導熱條件的線索，但不能告訴我們井場配置及多年每井的負荷。評估內外井的差異還須知道井距、排列及使用歷史，並用能描述多井影響的分析比較實際情境。",
+    "explanation": "單井試驗可提供當地導熱條件的線索，但不能告訴我們井場配置及多年每井的負荷。評估內外井的差異還須知道井距、排列及使用歷史，並用能描述多井影響的分析比較實際情境。",
+    "optionExplanations": [
+      "用氣溫不能代替地盤與幾何",
+      "正確：所述補足井群空間與時間條件",
+      "短試日期不提供鄰井交互資料",
+      "總功率不解決各點的不同暴露"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "換熱井群配置與長期地層熱干擾的數值與實驗比對（2016）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0306261916309898"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3325",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3325,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜不同井群不沿用同一曲線",
+    "question": "一般 g 函數模型表徵封閉井場在指定邊界下的時間響應。若從四井方形改為井數相同的長列，哪做法較可靠？",
+    "options": [
+      "只要設備負荷不變便不記任何井位",
+      "井數相同即可用原圖不驗證",
+      "更新井位幾何後使用對應曲線",
+      "把原井場曲線的時間全部乘四"
+    ],
+    "answer": 2,
+    "solution": "井數只決定有幾個來源，空間疊加還取決於任兩井相距多少及邊緣和中心配置。方陣與長列可能有不同的距離組合，不能只因井數相等就把原圖套用；應採對應井場與邊界的響應。",
+    "explanation": "井數只決定有幾個來源，空間疊加還取決於任兩井相距多少及邊緣和中心配置。方陣與長列可能有不同的距離組合，不能只因井數相等就把原圖套用；應採對應井場與邊界的響應。",
+    "optionExplanations": [
+      "設備負荷相同不等於地層溫度響應相同",
+      "忽略距離及佈置",
+      "正確：曲線須對應實際配置",
+      "題目沒有此時間縮放關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串並聯換熱井群 g 函數與時間空間疊加（Cimmino，2019）",
+        "url": "https://doi.org/10.1080/23744731.2019.1622937"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3326",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3326,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜短期核對與長期外推",
+    "question": "模型以第一年量測符合附近井壁溫度，報告聲稱在沒有核對後續排熱量、遠場地層及邊界的情況下，已證明二十五年後溫度。如何評估？",
+    "options": [
+      "第一年好就可視為二十五年量測",
+      "長期外推仍應檢查負荷情境與邊界不確定性",
+      "長期變化完全由首日單點溫度決定",
+      "只要同一個月重跑數值就已證明"
+    ],
+    "answer": 1,
+    "solution": "一年量測可支持已觀察期間的模型表現，並不直接驗證其後多年。長期溫度還取決於負荷平衡、井群距離及遠邊界等條件。應報清模型外推的假定，並評估可行場景下的不確定範圍。",
+    "explanation": "一年量測可支持已觀察期間的模型表現，並不直接驗證其後多年。長期溫度還取決於負荷平衡、井群距離及遠邊界等條件。應報清模型外推的假定，並評估可行場景下的不確定範圍。",
+    "optionExplanations": [
+      "把預測誤列為已量測",
+      "正確：尊重證據期間及外推條件",
+      "首日溫度不包含之後的負荷歷程",
+      "重算同月沒有新增長期依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "換熱井群配置與長期地層熱干擾的數值與實驗比對（2016）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0306261916309898"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3327",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3327,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜地盤溫度與流體量測範圍",
+    "question": "控制室只有井群共同供回水溫，報表卻把其中一個讀值標成「每一口井的井壁溫度」。何項修正必要？",
+    "options": [
+      "留著標題，只加測試班別",
+      "把供回水溫各除以井數",
+      "用室外氣溫作成所有井壁溫度",
+      "保留總管流體的量測名稱，另求各井壁溫度"
+    ],
+    "answer": 3,
+    "solution": "總管溫度描述混合流體的狀態，和反映地盤及井周熱傳的井壁溫度是不同位置的物理量。不同井可能有不同流量和熱通量。若要得各井壁狀態，須有對應模型、量測或清楚標注當前缺少資料。",
+    "explanation": "總管溫度描述混合流體的狀態，和反映地盤及井周熱傳的井壁溫度是不同位置的物理量。不同井可能有不同流量和熱通量。若要得各井壁狀態，須有對應模型、量測或清楚標注當前缺少資料。",
+    "optionExplanations": [
+      "沒有修正量測邊界",
+      "溫度不能直接平均分給每口井",
+      "室外氣溫不是地下各井壁溫度",
+      "正確：區分總管流體與井壁"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串並聯換熱井群 g 函數與時間空間疊加（Cimmino，2019）",
+        "url": "https://doi.org/10.1080/23744731.2019.1622937"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3328",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3328,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜支路混水的代表值",
+    "question": "某封閉井場兩路平行回水以 1 kg/s、3 kg/s 流入共用總管，回水各 18°C、22°C。若比熱相同且混合段無熱損，總管溫度為何？",
+    "options": [
+      "24°C",
+      "20°C",
+      "21°C",
+      "22°C"
+    ],
+    "answer": 2,
+    "solution": "總管混合溫度應保持流入及混合後的熱能流率。用質量流率加權，一乘十八加三乘二十二，再除以總流率四，得二十一度。兩路流量不一樣，簡單平均兩個溫度並不適合。",
+    "explanation": "總管混合溫度應保持流入及混合後的熱能流率。用質量流率加權，一乘十八加三乘二十二，再除以總流率四，得二十一度。兩路流量不一樣，簡單平均兩個溫度並不適合。",
+    "optionExplanations": [
+      "未另加熱時，混合值不高於較暖來源",
+      "僅算兩路溫度的算術平均",
+      "正確：符合流率加權的能量平衡",
+      "只採較大流量支路的讀值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串並聯換熱井群 g 函數與時間空間疊加（Cimmino，2019）",
+        "url": "https://doi.org/10.1080/23744731.2019.1622937"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3329",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3329,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜井軸長度與單位功率",
+    "question": "兩個教學封閉井場此刻都排熱 48 kW。甲有效換熱總長 1,200 m，乙 800 m；只按總長分攤的名義每米熱率，兩場各是多少？",
+    "options": [
+      "48、48 W/m",
+      "60、40 W/m",
+      "4、6 W/m",
+      "40、60 W/m"
+    ],
+    "answer": 3,
+    "solution": "相同的總排熱要先換成四萬八千瓦，再除以各井場的總有效長度。甲得到每米四十瓦，乙六十瓦。此為名義分攤用的平均數，沒有指出每口井或每段深度的真實流率。",
+    "explanation": "相同的總排熱要先換成四萬八千瓦，再除以各井場的總有效長度。甲得到每米四十瓦，乙六十瓦。此為名義分攤用的平均數，沒有指出每口井或每段深度的真實流率。",
+    "optionExplanations": [
+      "把千瓦數字當每米瓦數",
+      "倒置了較長場的結果",
+      "將換算後的瓦數少了一位",
+      "正確：各場用正確長度及功率單位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串並聯換熱井群 g 函數與時間空間疊加（Cimmino，2019）",
+        "url": "https://doi.org/10.1080/23744731.2019.1622937"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3330",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3330,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜邊界熱通量反向",
+    "question": "某井自身循環當下為停用；觀測過去附近井造成的升溫有 +1.2 K，另一處長期取熱造成 −0.7 K。線性模型同時疊加兩個已估項，局部相對未擾動值如何？",
+    "options": [
+      "未改變，因該井此刻沒開",
+      "升溫 1.9 K",
+      "升溫 0.5 K",
+      "下降 1.9 K"
+    ],
+    "answer": 2,
+    "solution": "題目只列兩個對觀測點的貢獻，有正的升溫和負的降溫。保留符號相加，結果比未擾動地盤暖零點五開爾文。就算觀測井本身現在停用，遠處熱源及以往負荷的響應仍可能存在。",
+    "explanation": "題目只列兩個對觀測點的貢獻，有正的升溫和負的降溫。保留符號相加，結果比未擾動地盤暖零點五開爾文。就算觀測井本身現在停用，遠處熱源及以往負荷的響應仍可能存在。",
+    "optionExplanations": [
+      "自身停機不能消去鄰井歷史影響",
+      "誤將取熱的負項改正值",
+      "正確：保留有向總和與各自的邊界",
+      "兩項並不是同向下降"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串並聯換熱井群 g 函數與時間空間疊加（Cimmino，2019）",
+        "url": "https://doi.org/10.1080/23744731.2019.1622937"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3331",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3331,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜等入口不保證等負荷",
+    "question": "兩口井並聯接到同一入口總管，其溫度計顯示入口水溫相同。乙的支路流量與出口溫均異於甲。能否僅依入口同溫判定兩口井對地盤的交換功率相等？",
+    "options": [
+      "可，支路流量不同等於功率抵消",
+      "不可，應分別比較流量與進出口焓差",
+      "可，所有並聯井熱功率永遠相同",
+      "可，入口相同便能把出口忽略"
+    ],
+    "answer": 1,
+    "solution": "同一入口總管可能使各支路收到近似同溫的流體，但交換率取決於穿過各支路的質量及其增加或減少的熱。兩路的出口溫度也須納入，應分別使用流量與比焓差，而不是從一個共同讀值推成相同負荷。",
+    "explanation": "同一入口總管可能使各支路收到近似同溫的流體，但交換率取決於穿過各支路的質量及其增加或減少的熱。兩路的出口溫度也須納入，應分別使用流量與比焓差，而不是從一個共同讀值推成相同負荷。",
+    "optionExplanations": [
+      "兩組流量和溫差並未證明乘積相同",
+      "正確：對每口井應用自己的水側能量平衡",
+      "並聯不是熱負荷必然均分",
+      "漏掉離開支路的熱狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串並聯換熱井群 g 函數與時間空間疊加（Cimmino，2019）",
+        "url": "https://doi.org/10.1080/23744731.2019.1622937"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3332",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3332,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜串聯第二井的入口條件",
+    "question": "兩口換熱井按串聯研究模型，第一井的出口直接接第二井入口。水離開第一井時由 16°C 升為 19°C，兩井間連接管無熱交換。第二井入口溫度如何設定？",
+    "options": [
+      "19°C，沿用相接上游出口",
+      "仍是 16°C，兩井均沿用首井入口",
+      "依第二井深度固定為 22°C",
+      "17.5°C，取第一井內外兩端均值"
+    ],
+    "answer": 0,
+    "solution": "串聯時同一流體先經第一井，離開時的狀態由連接管帶入第二井。題設兩者之間不交換熱且沒有混合，入口就是上一口井的十九度出口。不能把並聯支路共享入口的假設放到串聯上。",
+    "explanation": "串聯時同一流體先經第一井，離開時的狀態由連接管帶入第二井。題設兩者之間不交換熱且沒有混合，入口就是上一口井的十九度出口。不能把並聯支路共享入口的假設放到串聯上。",
+    "optionExplanations": [
+      "正確：按流體實際連接順序取邊界值",
+      "把串聯當成兩個平行入口",
+      "題目未給深度決定入口溫度",
+      "第一井平均並非其離開狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串並聯換熱井群 g 函數與時間空間疊加（Cimmino，2019）",
+        "url": "https://doi.org/10.1080/23744731.2019.1622937"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3333",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3333,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜擾動前參考與異常",
+    "question": "監測發現井場中心的地盤本來就比外圍暖 0.8 K，運轉兩年後溫差變成 1.6 K。若只比較「兩處溫差相對基線的增加」，數值是多少？",
+    "options": [
+      "−0.8 K",
+      "0.8 K",
+      "1.6 K",
+      "2.4 K"
+    ],
+    "answer": 1,
+    "solution": "應先把未運轉前的中心外圍溫差列作基線，後續再看差值改變多少。一點六減零點八等於零點八開爾文；它仍只是差異增加的觀察，不會單獨證明所有變化都是井群運轉造成。",
+    "explanation": "應先把未運轉前的中心外圍溫差列作基線，後續再看差值改變多少。一點六減零點八等於零點八開爾文；它仍只是差異增加的觀察，不會單獨證明所有變化都是井群運轉造成。",
+    "optionExplanations": [
+      "顛倒新舊相減",
+      "正確：正確扣掉原本的場地差",
+      "把最後溫差誤認成其增量",
+      "把原差和新差相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "換熱井群配置與長期地層熱干擾的數值與實驗比對（2016）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0306261916309898"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3334",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3334,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜代理感測點的可比",
+    "question": "為了查核同一井場所謂中心較熱，甲探頭設在中心井附近淺處，乙設在場邊較深地層。若兩讀值不同，下一次比較先做什麼？",
+    "options": [
+      "比較可對應的深度及時間，記錄未擾動基線",
+      "以兩點溫差直接當成全井場平均",
+      "同時換探頭與讀表日期，不必核位",
+      "只看中心值最高的一分鐘"
+    ],
+    "answer": 0,
+    "solution": "地盤溫度會隨深度與時間變化，若兩點不在可比深度或時間，很難區分是井場位置還是取樣造成差異。應配對合理的深度與時段，再用原始基線及運轉歷史界定井間的可能貢獻。",
+    "explanation": "地盤溫度會隨深度與時間變化，若兩點不在可比深度或時間，很難區分是井場位置還是取樣造成差異。應配對合理的深度與時段，再用原始基線及運轉歷史界定井間的可能貢獻。",
+    "optionExplanations": [
+      "正確：先處理跨位置比較的主要混雜",
+      "兩點差不是平均地盤溫度",
+      "更換資料但仍未控制測量深度",
+      "短時極值不足以比較兩點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "換熱井群配置與長期地層熱干擾的數值與實驗比對（2016）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0306261916309898"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3335",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3335,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "閉式地中換熱井群｜同總年熱不同深度分布",
+    "question": "模擬把單井分成三個不同深度段，以便分析熱響應。兩方案總年放熱量相等，但一案多在上段交換，另一案分布較均。對分段溫度預測，下列何者合理？",
+    "options": [
+      "仍應以各段熱源位置與分布比較",
+      "分段只能用來存檔，對空間結果無關",
+      "把所有熱都放最深段，兩方案一定更準",
+      "年總量相等就可直接令每個分段同溫"
+    ],
+    "answer": 0,
+    "solution": "井段受熱的位置會影響其附近的地盤與其他井段，總放熱相等並未消去空間分布差異。分段模型可保留不同深度的貢獻。若資料不足，應註明簡化的負荷分配，而非逕把各段溫度設成一樣。",
+    "explanation": "井段受熱的位置會影響其附近的地盤與其他井段，總放熱相等並未消去空間分布差異。分段模型可保留不同深度的貢獻。若資料不足，應註明簡化的負荷分配，而非逕把各段溫度設成一樣。",
+    "optionExplanations": [
+      "正確：保留等總量但不同熱源位置的差",
+      "分段本來就用來保留空間分布",
+      "沒有依據能把兩組都集中在深處",
+      "把整年能量相等推成每位置結果相等"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "串並聯換熱井群 g 函數與時間空間疊加（Cimmino，2019）",
+        "url": "https://doi.org/10.1080/23744731.2019.1622937"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4218",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4218,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜專用教室雙重下限",
+    "question": "一般職訓機構的專用教室為34平方公尺，安排27名學員，沒有特別規定。僅核第4條第二項面積，結果為何？",
+    "options": [
+      "只需核總面積，無平均面積門檻",
+      "教室總面積不足，但平均面積足",
+      "教室總面積足，但平均面積不足",
+      "總面積及平均面積均足"
+    ],
+    "answer": 2,
+    "solution": "辦法分別要求專用教室至少三十平方公尺，以及平均每人至少一點三平方公尺。三十四已達整間下限，但二十七人需要三十五點一平方公尺，實際仍少一點一，故不能用滿足教室下限推論一定可容納二十七人。",
+    "explanation": "辦法分別要求專用教室至少三十平方公尺，以及平均每人至少一點三平方公尺。三十四已達整間下限，但二十七人需要三十五點一平方公尺，實際仍少一點一，故不能用滿足教室下限推論一定可容納二十七人。",
+    "optionExplanations": [
+      "每位學員的平均空間是另一獨立要件。",
+      "教室三十四已超過三十，平均反而不足。",
+      "正確：總面積和平均面積分別比較。",
+      "三十四小於二十七乘一點三。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "職業訓練機構設立及管理辦法（95年11月13日勞職企字第0951180605號令修正發布；依第22條及中央法規標準法第13條，95年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "職業訓練機構設立及管理辦法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080008&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4219",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4219,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜訓練設施基本組合",
+    "question": "一所職訓機構已配置專用教室及實作場所，各課程也有設備。依第4條第一項，尚需檢討哪類學員共用設施設備？",
+    "options": [
+      "飲水及盥洗設備",
+      "只有駕訓區，不須再設日常設備",
+      "各班教室均應附設對外營業餐館",
+      "應一律附設旅館和遊憩中心"
+    ],
+    "answer": 0,
+    "solution": "第4條第一項在教室、訓練場所和訓練設備之外，另外明列配置飲水及盥洗設備等，並符合訓練品質規範。辦理專業訓練需要的學生基本服務與訓練器材不同，並不能僅靠工作臺或機具解決。",
+    "explanation": "第4條第一項在教室、訓練場所和訓練設備之外，另外明列配置飲水及盥洗設備等，並符合訓練品質規範。辦理專業訓練需要的學生基本服務與訓練器材不同，並不能僅靠工作臺或機具解決。",
+    "optionExplanations": [
+      "正確：屬本項明列的基本服務配備。",
+      "有特殊訓練場地仍應核基本配備。",
+      "本條未要求另營餐館。",
+      "住宿遊憩並非本項一律要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "職業訓練機構設立及管理辦法（95年11月13日勞職企字第0951180605號令修正發布；依第22條及中央法規標準法第13條，95年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "職業訓練機構設立及管理辦法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080008&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4220",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4220,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜訓練容量換算訓練師",
+    "question": "一般機構核定訓練容量為31人。僅依第5條第一項，至少須置幾位職業訓練師？",
+    "options": [
+      "一人",
+      "三人",
+      "四人",
+      "兩人"
+    ],
+    "answer": 1,
+    "solution": "第5條按訓練容量每十五人至少置一人，餘數未滿十五人也以十五人計。三十一人可分為十五、十五及一，最後一人仍進一組配置，故至少三位。不能因四捨五入把最後一人當作沒有容量。",
+    "explanation": "第5條按訓練容量每十五人至少置一人，餘數未滿十五人也以十五人計。三十一人可分為十五、十五及一，最後一人仍進一組配置，故至少三位。不能因四捨五入把最後一人當作沒有容量。",
+    "optionExplanations": [
+      "以單班名義忽略容量比例。",
+      "正確：三十一除十五後的餘數仍須進一個級距。",
+      "三個級距已滿足最低數，不要求第四人。",
+      "只認兩個完整十五，忽略尾數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "職業訓練機構設立及管理辦法（95年11月13日勞職企字第0951180605號令修正發布；依第22條及中央法規標準法第13條，95年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "職業訓練機構設立及管理辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080008&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4221",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4221,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜公立學校附設先核准",
+    "question": "公立學校擬附設職業訓練機構。依第6條，向中央請求登記、發證之前需要什麼？",
+    "options": [
+      "先向民營事業所在地主管機關申請第7條許可",
+      "由申請校直接發自己的設立證書",
+      "先報各該直接監督機關核准",
+      "先招生並開訓，事後再報監督機關核准"
+    ],
+    "answer": 2,
+    "solution": "第6條適用政府設立及公營事業或公立學校附設，程序先報直接監督機關核准，再檢附核准書及其他文件送中央登記、申領設立證書。此路徑與第7條的民間一般許可不同，不以場址的地方初審取代直接監督。",
+    "explanation": "第6條適用政府設立及公營事業或公立學校附設，程序先報直接監督機關核准，再檢附核准書及其他文件送中央登記、申領設立證書。此路徑與第7條的民間一般許可不同，不以場址的地方初審取代直接監督。",
+    "optionExplanations": [
+      "題設不是第七條的民間附設程序。",
+      "學校不是中央設立證書的發證機關。",
+      "正確：符合公立附設案應先做的程序。",
+      "核准應在登記之前，並非開訓後補作。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "職業訓練機構設立及管理辦法（95年11月13日勞職企字第0951180605號令修正發布；依第22條及中央法規標準法第13條，95年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "職業訓練機構設立及管理辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080008&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4222",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4222,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜公設案消防證明文件",
+    "question": "政府機關設立職訓機構的登記附件已有使照及設備清冊，消防檢查合格證明是十四個月前取得。依第6條第七款，何項說明適當？",
+    "options": [
+      "只需提交曾合格的證明，沒有取得時間條件",
+      "消防證明可用設備商一般保固函代替",
+      "有使用執照便不需要消防檢查證明",
+      "還須最近一年內且有效的消防安全檢查合格證明"
+    ],
+    "answer": 3,
+    "solution": "條文把建築物使用執照與最近一年內的有效消防安全檢查合格證明並列。使照可佐證用途及使用許可，不能替代消防檢查；一份十四個月前的證明即使曾合格，也不符合本款最近一年的文件條件。",
+    "explanation": "條文把建築物使用執照與最近一年內的有效消防安全檢查合格證明並列。使照可佐證用途及使用許可，不能替代消防檢查；一份十四個月前的證明即使曾合格，也不符合本款最近一年的文件條件。",
+    "optionExplanations": [
+      "忽略最近一年內。",
+      "設備保固不是主管機關的消防安全檢查證明。",
+      "使照與消防證明的功能不同。",
+      "正確：同時保留有效性和最近一年的限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "職業訓練機構設立及管理辦法（95年11月13日勞職企字第0951180605號令修正發布；依第22條及中央法規標準法第13條，95年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "職業訓練機構設立及管理辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080008&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4223",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4223,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜民營事業附設的地方審核",
+    "question": "申請公司登記在甲市，擬附設訓練中心在乙縣。依第7條的一般許可程序，地方審核應找誰？",
+    "options": [
+      "擬任負責人戶籍地的主管機關審核",
+      "甲市地方主管機關審核後自行發證",
+      "公司可逕向中央申請，無地方審核",
+      "乙縣地方主管機關審核後送中央"
+    ],
+    "answer": 3,
+    "solution": "第7條對民營事業機構及指定法人的設立或附設採兩級程序，先由申請設立機構所在地的地方主管機關審核，再送中央許可及發給設立證書。公司登記地與負責人住址不必和訓練設施一樣，管轄以後者為準。",
+    "explanation": "第7條對民營事業機構及指定法人的設立或附設採兩級程序，先由申請設立機構所在地的地方主管機關審核，再送中央許可及發給設立證書。公司登記地與負責人住址不必和訓練設施一樣，管轄以後者為準。",
+    "optionExplanations": [
+      "戶籍地不是本條管轄因素。",
+      "公司登記地與機構設立地不同，地方也非最後發證。",
+      "本條要求地方審核在先。",
+      "正確：乙縣是擬設場址，符合地方管轄準則。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "職業訓練機構設立及管理辦法（95年11月13日勞職企字第0951180605號令修正發布；依第22條及中央法規標準法第13條，95年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "職業訓練機構設立及管理辦法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080008&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4224",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4224,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜民間附設的土地書件",
+    "question": "民營事業附設職訓中心時，只有訓練場所位置圖及配置圖。依第8條第三款，還需檢具哪組土地文件？",
+    "options": [
+      "基地房價及鄰租戶招募簡章",
+      "土地使用分區及土地使用權證明影本",
+      "施作廠商與營運場所租金報價就足夠",
+      "全棟實際通勤量及位置照片"
+    ],
+    "answer": 1,
+    "solution": "第8條把場所位置與配置圖列為第四款，土地使用分區及土地使用權證明影本則另列第三款。圖面說明位置與如何配置，分區及權利文件說明能否合法用於該目的及是否具備使用權，所以兩項不能互換。",
+    "explanation": "第8條把場所位置與配置圖列為第四款，土地使用分區及土地使用權證明影本則另列第三款。圖面說明位置與如何配置，分區及權利文件說明能否合法用於該目的及是否具備使用權，所以兩項不能互換。",
+    "optionExplanations": [
+      "價格與招募資料不能表明土地管制與權源。",
+      "正確：土地分區與使用權兩方面均須提供。",
+      "租金報價不構成已具權利證據。",
+      "照片或通勤量不足以證明土地使用權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "職業訓練機構設立及管理辦法（95年11月13日勞職企字第0951180605號令修正發布；依第22條及中央法規標準法第13條，95年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "職業訓練機構設立及管理辦法第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080008&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4225",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4225,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜社團法人附設的組織附件",
+    "question": "社團法人附設職訓機構，已備一般土地文件和圖說。依第8條第七款，應加入哪一組社團法人設立主體資料？",
+    "options": [
+      "只交民營公司股東名冊及銀行存款證明",
+      "只交學員課表、場地門禁名單及設備型錄",
+      "只交董事會紀錄及財團法人捐贈清冊",
+      "章程、大會紀錄、法人及立案文件、監督機關同意"
+    ],
+    "answer": 3,
+    "solution": "第8條對民營事業、社團法人、財團法人分款設文件。社團法人須有設立主體章程、大會紀錄、法人登記證書影本、立案證書，以及直接監督機關同意附設的文件影本，不能用其他法人型態的文件替換。",
+    "explanation": "第8條對民營事業、社團法人、財團法人分款設文件。社團法人須有設立主體章程、大會紀錄、法人登記證書影本、立案證書，以及直接監督機關同意附設的文件影本，不能用其他法人型態的文件替換。",
+    "optionExplanations": [
+      "公司股東資料與社團大會、立案制度不同。",
+      "營運資料不是設立主體依據。",
+      "財團法人所用的書件結構不同。",
+      "正確：對應第七款要求的社團法人書件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "職業訓練機構設立及管理辦法（95年11月13日勞職企字第0951180605號令修正發布；依第22條及中央法規標準法第13條，95年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "職業訓練機構設立及管理辦法第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080008&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4226",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4226,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜財團法人設立的財產附件",
+    "question": "以財團法人直接設立職業訓練機構，團隊已有位置圖、土地資料、章程和董事會紀錄。依第9條第六款，財產部分仍要補何種文件？",
+    "options": [
+      "捐贈財產清冊與其證明文件",
+      "教室現有耗材和講義的印刷報價",
+      "全區所有公有不動產的價值評估資料",
+      "預定學員的資產及所得清冊"
+    ],
+    "answer": 0,
+    "solution": "第9條是以財團法人設立職訓機構的許可文件清單，第六款明列捐贈財產清冊及證明。目的在於核對設立者所申報捐贈財產的內容與來源，不以學員資力、區域不動產行情或耗材成本替代。",
+    "explanation": "第9條是以財團法人設立職訓機構的許可文件清單，第六款明列捐贈財產清冊及證明。目的在於核對設立者所申報捐贈財產的內容與來源，不以學員資力、區域不動產行情或耗材成本替代。",
+    "optionExplanations": [
+      "正確：捐贈財產的清冊與證據皆屬列明文件。",
+      "耗材報價未證實捐贈財產。",
+      "公有資產通盤估價與本款無關。",
+      "不是調查學員私產。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "職業訓練機構設立及管理辦法（95年11月13日勞職企字第0951180605號令修正發布；依第22條及中央法規標準法第13條，95年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "職業訓練機構設立及管理辦法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080008&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4227",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4227,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜許可後請領設立證書",
+    "question": "民營職訓機構已獲設立許可，但尚無設立證書。依第10條第一項，一般應從何時起、多久內報請發證？",
+    "options": [
+      "設立計畫書開始起草後一個月內",
+      "許可後二年內",
+      "招生簡章首次公告後三個月內",
+      "從營業登記完成後五年內"
+    ],
+    "answer": 1,
+    "solution": "第10條將設立許可與正式設立證書分為兩步。經許可後須於二年內檢附規定文件，循第七條的地方審核和中央發證路徑，原因是正式發證還要核對完成圖說、使用執照、消防及設備等落實資料。",
+    "explanation": "第10條將設立許可與正式設立證書分為兩步。經許可後須於二年內檢附規定文件，循第七條的地方審核和中央發證路徑，原因是正式發證還要核對完成圖說、使用執照、消防及設備等落實資料。",
+    "optionExplanations": [
+      "起草日期不能取代機關許可。",
+      "正確：以許可後二年為一般申請期間。",
+      "招生簡章不是起算事件。",
+      "不是從營業登記開始算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "職業訓練機構設立及管理辦法（95年11月13日勞職企字第0951180605號令修正發布；依第22條及中央法規標準法第13條，95年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "職業訓練機構設立及管理辦法第10條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080008&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4228",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4228,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜設立證書超期與核准延長",
+    "question": "已獲許可的職訓中心有正當理由，請中央主管機關延長申領設立證書。就第10條第二項，核准延長多久？",
+    "options": [
+      "一年",
+      "兩年",
+      "可延長到場地完工而無期限",
+      "六個月"
+    ],
+    "answer": 0,
+    "solution": "第10條第二項指有正當理由並報請中央主管機關核准時，得延長一年；已逾原期限或延長後仍逾期，依職業訓練法規定處理。工期需要可以成為理由，但不能因此推導訓練場地完工以前可無期限延長。",
+    "explanation": "第10條第二項指有正當理由並報請中央主管機關核准時，得延長一年；已逾原期限或延長後仍逾期，依職業訓練法規定處理。工期需要可以成為理由，但不能因此推導訓練場地完工以前可無期限延長。",
+    "optionExplanations": [
+      "正確：辦法寫明經核准延長一年。",
+      "兩年是原發證申請期間，不是延長量。",
+      "須經核准且期間有界線。",
+      "半年不是本條所定期間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "職業訓練機構設立及管理辦法（95年11月13日勞職企字第0951180605號令修正發布；依第22條及中央法規標準法第13條，95年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "職業訓練機構設立及管理辦法第10條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080008&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4229",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4229,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜設立計畫書的基地及建築資料",
+    "question": "訓練中心的設立計畫只寫課程與經費。依第11條第五、六款，規劃文件缺少哪一組資料？",
+    "options": [
+      "基地市價與全區施工日報",
+      "水電維護商評比及門牌申請紀錄",
+      "學員報名來源與發票資料",
+      "土地面積與使用權、建築設計與使用權取得情形"
+    ],
+    "answer": 3,
+    "solution": "第11條要求設立計畫書內有土地面積及其使用權取得情形，也要說明建築物設計及使用權取得情形。土地和建築的權利可各自確認，完成前期說明亦不等於後續許可或使照文件可省。",
+    "explanation": "第11條要求設立計畫書內有土地面積及其使用權取得情形，也要說明建築物設計及使用權取得情形。土地和建築的權利可各自確認，完成前期說明亦不等於後續許可或使照文件可省。",
+    "optionExplanations": [
+      "價格及施工日報並非法定設立計畫項目。",
+      "維護商與門牌不能說明空間權源。",
+      "學員和發票資料不屬這兩款。",
+      "正確：土地及建築兩層級、權源及設計均完整。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "職業訓練機構設立及管理辦法（95年11月13日勞職企字第0951180605號令修正發布；依第22條及中央法規標準法第13條，95年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "職業訓練機構設立及管理辦法第11條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080008&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4230",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4230,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜分支機構單獨證書",
+    "question": "既有職訓機構開新教室據點，組織與人事各自獨立，但財務仍完全由主機構統編管理。依第12條，能否申領分支機構單獨證書？",
+    "options": [
+      "可，組織獨立是唯一要件",
+      "可，新據點位置不同即自動獨立",
+      "可，有各自負責的班級教師即可",
+      "不符，須同時具有獨立組織、人事及財務"
+    ],
+    "answer": 3,
+    "solution": "第12條允許合於條件的分支機構經原直接監督機關或地方主管機關審核，由中央單獨發給設立證書，但限制組織、人事及財務皆獨立。題示財務未獨立，不能用場地分開或人力安排代替第三項。",
+    "explanation": "第12條允許合於條件的分支機構經原直接監督機關或地方主管機關審核，由中央單獨發給設立證書，但限制組織、人事及財務皆獨立。題示財務未獨立，不能用場地分開或人力安排代替第三項。",
+    "optionExplanations": [
+      "組織獨立仍不足。",
+      "地址不同不等同組織人事財務獨立。",
+      "教師配置不能補足分支財務獨立。",
+      "正確：三個層面的要求是合併成立，不可缺一。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "職業訓練機構設立及管理辦法（95年11月13日勞職企字第0951180605號令修正發布；依第22條及中央法規標準法第13條，95年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "職業訓練機構設立及管理辦法第12條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080008&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4231",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4231,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜證書載明訓練規模",
+    "question": "一張職訓機構設立證書已有名稱、所在地和負責人。依第13條第三、四款，課程營運範圍仍須列何項？",
+    "options": [
+      "一般建築材料品牌及經費決算",
+      "附近交通班次及最低招生收費",
+      "訓練實施方式、職類及容量",
+      "場地所有權人名單和租金單價"
+    ],
+    "answer": 2,
+    "solution": "第13條的證書不是只辨識機構名稱和地址，也應載訓練實施方式、訓練職類及容量，以界定核准辦理的內容和規模。場地或財務資料可能附在申請或管理文件中，卻不是第三、四款所列的證書訓練範圍。",
+    "explanation": "第13條的證書不是只辨識機構名稱和地址，也應載訓練實施方式、訓練職類及容量，以界定核准辦理的內容和規模。場地或財務資料可能附在申請或管理文件中，卻不是第三、四款所列的證書訓練範圍。",
+    "optionExplanations": [
+      "材料決算不代表訓練核定內容。",
+      "交通班次和收費非該款所需。",
+      "正確：明列方式、職類及容量。",
+      "權利名冊不是職類與容量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "職業訓練機構設立及管理辦法（95年11月13日勞職企字第0951180605號令修正發布；依第22條及中央法規標準法第13條，95年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "職業訓練機構設立及管理辦法第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080008&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4232",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4232,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜遷址與增加訓練容量",
+    "question": "某職訓機構同時搬遷及增額訓練容量。依第14條，兩項各對應何種中央處理？",
+    "options": [
+      "搬遷與容量均僅由內部董事會備查",
+      "所在地變更證書記載，容量變更報核定",
+      "所在地報核定容量，容量只換地址",
+      "兩者都不影響許可，只在門口重掛證書"
+    ],
+    "answer": 1,
+    "solution": "第14條把名稱、所在地及負責人變更分為證書記載變更；實施方式、職類與容量變更則須報中央核定。兩種程序並均準用第六、七條的路徑，不能因同時提出或已有登記即視為同一種事務處理。",
+    "explanation": "第14條把名稱、所在地及負責人變更分為證書記載變更；實施方式、職類與容量變更則須報中央核定。兩種程序並均準用第六、七條的路徑，不能因同時提出或已有登記即視為同一種事務處理。",
+    "optionExplanations": [
+      "董事會備查不等於主管機關變更。",
+      "正確：依變動標的分別區分證書記載與實質核定。",
+      "兩個處理對象被錯配。",
+      "重掛舊證不會反映合法變更。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "職業訓練機構設立及管理辦法（95年11月13日勞職企字第0951180605號令修正發布；依第22條及中央法規標準法第13條，95年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "職業訓練機構設立及管理辦法第14條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080008&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4233",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4233,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜訓練設備的常備清冊",
+    "question": "職訓機構已有設備採購契約，負責人認為上架後不用維護現在的設備清冊，只要查帳即可。依第15條第一項何者正確？",
+    "options": [
+      "訓練設備清冊仍屬必須備置的資料",
+      "可用教室座位表代替設備清冊",
+      "只有會計簿籍須備置，設備清冊不再需要",
+      "只須保留設備供應商名片以供詢價"
+    ],
+    "answer": 0,
+    "solution": "第15條第一項的營運備置資料包括會計簿籍，也另外列明訓練設備清冊。採購契約證明歷史交易，現況清冊能核對可供訓練使用的器材明細，兩者目的不同，不能以只保留契約、座位表或廠商名片代替。",
+    "explanation": "第15條第一項的營運備置資料包括會計簿籍，也另外列明訓練設備清冊。採購契約證明歷史交易，現況清冊能核對可供訓練使用的器材明細，兩者目的不同，不能以只保留契約、座位表或廠商名片代替。",
+    "optionExplanations": [
+      "正確：設備清冊為明列的持續備置項目。",
+      "座位表不能顯示訓練設備資產。",
+      "簿籍與設備清冊均被列入。",
+      "廠商聯絡資料不記載現有設備。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "職業訓練機構設立及管理辦法（95年11月13日勞職企字第0951180605號令修正發布；依第22條及中央法規標準法第13條，95年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "職業訓練機構設立及管理辦法第15條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080008&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4234",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4234,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜樓層平面圖的申請資訊",
+    "question": "身心障礙者職訓機構的平面圖只有主要出入口和示意動線。依準則第5條第一項第五款，還要補哪些基本資訊？",
+    "options": [
+      "註明樓層、各隔間面積、總面積及用途說明",
+      "標示全體學員的戶籍地址與報名號碼",
+      "只補建築外觀色票、家具廠牌與桌椅材質",
+      "只補全棟承租價格，不必顯示隔間面積"
+    ],
+    "answer": 0,
+    "solution": "準則第5條要求樓層平面圖說以平方公尺標明樓層、各隔間面積及總面積並說明用途。審查要能區分不同使用區及據以檢查各處空間，不是只看一條進出動線、單一總面積，或與場地無關的個人資料。",
+    "explanation": "準則第5條要求樓層平面圖說以平方公尺標明樓層、各隔間面積及總面積並說明用途。審查要能區分不同使用區及據以檢查各處空間，不是只看一條進出動線、單一總面積，或與場地無關的個人資料。",
+    "optionExplanations": [
+      "正確：完整列出法定圖面應表達的面積與用途。",
+      "不需要學員私人地址來標場地。",
+      "裝修選材不是本款的圖說內容。",
+      "租價不能代替各隔間面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "身心障礙者職業訓練機構設立管理及補助準則（112年3月31日勞動發特字第1120503497A號令修正發布；依第24條第2項，該次修正條文自111年5月1日施行）",
+    "explanationSources": [
+      {
+        "title": "身心障礙者職業訓練機構設立管理及補助準則第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080028&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4235",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4235,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜非自有場址的使用期間與公證",
+    "question": "身心障礙者職訓機構以非自有的既有辦公室申請，先備三年租約但未公證。依準則第5條第一項第四款，應如何補足？",
+    "options": [
+      "應以房價評估報告代替租約",
+      "使用期已達，仍須按條文辦理租約公證",
+      "應把租期增為四年，無需公證",
+      "只要三年，就不必辦任何公證"
+    ],
+    "answer": 1,
+    "solution": "準則針對土地或建物非申請主體所有的情況，要求檢附二年以上租約或使用同意書並經法院公證。題中三年已超過二年下限，但租期和公證是兩項不可相互抵換的要求，不能只因年數較長就認為程序已完備。",
+    "explanation": "準則針對土地或建物非申請主體所有的情況，要求檢附二年以上租約或使用同意書並經法院公證。題中三年已超過二年下限，但租期和公證是兩項不可相互抵換的要求，不能只因年數較長就認為程序已完備。",
+    "optionExplanations": [
+      "估價不是使用權源文件。",
+      "正確：期間與公證分開檢核，欠缺後者。",
+      "四年不是門檻，公證仍不能省。",
+      "條文未授權較長租期得免公證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "身心障礙者職業訓練機構設立管理及補助準則（112年3月31日勞動發特字第1120503497A號令修正發布；依第24條第2項，該次修正條文自111年5月1日施行）",
+    "explanationSources": [
+      {
+        "title": "身心障礙者職業訓練機構設立管理及補助準則第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080028&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4236",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4236,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜設立計畫的服務對象資訊",
+    "question": "申請身心障礙者職訓機構，計畫有教室配置和訓練職類，卻只寫「供身心障礙者」。依第6條第四款，服務對象欄還需寫到哪項？",
+    "options": [
+      "場址地主的家屬人數及戶籍",
+      "每間工場的鑰匙保管人姓名",
+      "服務對象的障別及障礙程度",
+      "受訓者的預定住宅房價和收入"
+    ],
+    "answer": 2,
+    "solution": "第6條第四款明確要求設立計畫書載服務對象障別與障礙程度。這些資訊會連動訓練設備、人員和場地需求，不能把對象概括寫成身心障礙者，便視為已考量不同使用型態或服務強度。",
+    "explanation": "第6條第四款明確要求設立計畫書載服務對象障別與障礙程度。這些資訊會連動訓練設備、人員和場地需求，不能把對象概括寫成身心障礙者，便視為已考量不同使用型態或服務強度。",
+    "optionExplanations": [
+      "地主資料不是服務對象需求。",
+      "鑰匙管理與障別及程度無關。",
+      "正確：障別與程度是應載計畫內容。",
+      "個人房價和收入不屬本款。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "身心障礙者職業訓練機構設立管理及補助準則（112年3月31日勞動發特字第1120503497A號令修正發布；依第24條第2項，該次修正條文自111年5月1日施行）",
+    "explanationSources": [
+      {
+        "title": "身心障礙者職業訓練機構設立管理及補助準則第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080028&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4237",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4237,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜許可證的明顯位置",
+    "question": "地方已核發身心障礙者職訓機構許可證。經營者想把正本鎖在僅主管有鑰匙的辦公櫃。依第7條第二項，何者符合？",
+    "options": [
+      "只要有證書，不必公開辨識",
+      "僅於機構人員的私人帳號上傳影本",
+      "懸掛在機構內足資辨識的明顯處",
+      "放在機構負責人住所並按年回報即可"
+    ],
+    "answer": 2,
+    "solution": "第7條第一項明定許可證的發給及記載項目，第二項則另外要求在機構內足資辨識的明顯處懸掛。放在封閉櫃子內有利保管，卻不能讓使用者在現場辨識機構持有的法定許可。",
+    "explanation": "第7條第一項明定許可證的發給及記載項目，第二項則另外要求在機構內足資辨識的明顯處懸掛。放在封閉櫃子內有利保管，卻不能讓使用者在現場辨識機構持有的法定許可。",
+    "optionExplanations": [
+      "領有許可與明顯揭示是不同義務。",
+      "私人帳號不能替代現場懸掛。",
+      "正確：位置在機構內並且明顯可辨。",
+      "經營者私宅不屬機構內。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "身心障礙者職業訓練機構設立管理及補助準則（112年3月31日勞動發特字第1120503497A號令修正發布；依第24條第2項，該次修正條文自111年5月1日施行）",
+    "explanationSources": [
+      {
+        "title": "身心障礙者職業訓練機構設立管理及補助準則第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080028&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4238",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4238,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜障別差異下的訓練空間",
+    "question": "身心障礙者職訓專用教室及實作場所均達一般面積。規劃人認為只要面積達標，就不必按本期學員障別調整設備。依第8條第三項，何者正確？",
+    "options": [
+      "仍應按不同障別需求提供無障礙環境、特殊設備及使用面積",
+      "平均面積達到後，可不考慮障別與設備",
+      "只要講師能口頭協助，無障礙環境可以全部省略",
+      "只有教室入口方便進入即可，不必查實作場所"
+    ],
+    "answer": 0,
+    "solution": "準則第8條第三項在面積最低值以外，仍要求專用教室及訓練場所按開辦不同障別學員的特殊需求，提供無障礙環境、應有的特殊設備和使用面積。把平均使用面積當作所有障別的適配證明，不符本項多層要求。",
+    "explanation": "準則第8條第三項在面積最低值以外，仍要求專用教室及訓練場所按開辦不同障別學員的特殊需求，提供無障礙環境、應有的特殊設備和使用面積。把平均使用面積當作所有障別的適配證明，不符本項多層要求。",
+    "optionExplanations": [
+      "正確：按具體的障別和使用情境判斷。",
+      "一般最低面積不足以證明特殊需求已滿足。",
+      "人員協助不能概括免除無障礙場地。",
+      "實作訓練場所在條文涵蓋中。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "身心障礙者職業訓練機構設立管理及補助準則（112年3月31日勞動發特字第1120503497A號令修正發布；依第24條第2項，該次修正條文自111年5月1日施行）",
+    "explanationSources": [
+      {
+        "title": "身心障礙者職業訓練機構設立管理及補助準則第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080028&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4239",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4239,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜綜合設立服務空間區隔",
+    "question": "依法綜合設立的多服務機構，把職訓工作區與其他服務區不分界地共用。就準則第10條第二項，何者適當？",
+    "options": [
+      "只要兩個部門採同一人員管理就不必分開",
+      "只需把職訓及其他服務的設備各貼一種標籤",
+      "有一份共同時程便免空間區隔",
+      "職業訓練場地須和提供其他服務之場地區隔"
+    ],
+    "answer": 3,
+    "solution": "準則第10條第一項要求綜合設立機構仍依各相關法規處理人員及設施，第二項並特別要求職業訓練場地與其他服務場地區隔。管理人同一、設備貼不同標籤或有一份流程表，都不會使空間區隔自行成立。",
+    "explanation": "準則第10條第一項要求綜合設立機構仍依各相關法規處理人員及設施，第二項並特別要求職業訓練場地與其他服務場地區隔。管理人同一、設備貼不同標籤或有一份流程表，都不會使空間區隔自行成立。",
+    "optionExplanations": [
+      "設管理人不會改變場地要求。",
+      "標籤辨識不等於空間區隔。",
+      "共同排程不是條文允許的免除理由。",
+      "正確：正確區分不同服務的實際場地。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "身心障礙者職業訓練機構設立管理及補助準則（112年3月31日勞動發特字第1120503497A號令修正發布；依第24條第2項，該次修正條文自111年5月1日施行）",
+    "explanationSources": [
+      {
+        "title": "身心障礙者職業訓練機構設立管理及補助準則第10條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080028&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4240",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4240,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜訓練地址變動的換證",
+    "question": "一處已許可的身心障礙者職訓機構遷新地址。針對許可證記載事項所涉第11條，如何辦理？",
+    "options": [
+      "等能力評鑑完成再向中央申辦，期間不受限",
+      "於變動前後三十日內向當地主管機關報變更登記並換證",
+      "只需公開網頁營運地址，便可保存舊證",
+      "只需把舊許可證的地址由承租人手寫更正"
+    ],
+    "answer": 1,
+    "solution": "地址是許可證登記事項。準則第11條規定許可證記載事項或主管人員有變動時，於變動前後三十日內報當地主管機關變更登記並換發許可證；與現場揭示或網站聯絡資訊的更新是不同要求。",
+    "explanation": "地址是許可證登記事項。準則第11條規定許可證記載事項或主管人員有變動時，於變動前後三十日內報當地主管機關變更登記並換發許可證；與現場揭示或網站聯絡資訊的更新是不同要求。",
+    "optionExplanations": [
+      "評鑑不是變更期限之前提。",
+      "正確：換證時限及當地主管機關均符合。",
+      "網站更新不能取代許可證變更。",
+      "自行更改不等於主管機關換證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "身心障礙者職業訓練機構設立管理及補助準則（112年3月31日勞動發特字第1120503497A號令修正發布；依第24條第2項，該次修正條文自111年5月1日施行）",
+    "explanationSources": [
+      {
+        "title": "身心障礙者職業訓練機構設立管理及補助準則第11條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080028&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4241",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4241,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜復訓後報備時間",
+    "question": "身心障礙者職訓機構已依規停訓，校舍恢復可用後復訓。依準則第15條第三項，復訓時要怎麼做？",
+    "options": [
+      "只於門口貼出復訓日期，毋須報主管機關",
+      "復訓後三十日內報當地主管機關備查",
+      "停訓曾核准，便永久免報復訓事實",
+      "復訓後六個月再通知中央主管機關"
+    ],
+    "answer": 1,
+    "solution": "準則第15條在停訓前的核定之外，另要求復訓後三十日內向當地主管機關備查，使機關能核對實際恢復服務的時點。曾取得停訓核定，不能代替後續復訓的通報；公告學生上課也不能視為向主管機關備查。",
+    "explanation": "準則第15條在停訓前的核定之外，另要求復訓後三十日內向當地主管機關備查，使機關能核對實際恢復服務的時點。曾取得停訓核定，不能代替後續復訓的通報；公告學生上課也不能視為向主管機關備查。",
+    "optionExplanations": [
+      "現場公告沒有履行備查。",
+      "正確：時點、期限和主管機關均與第三項相符。",
+      "停訓與復訓各有程序。",
+      "六個月不是復訓備查期限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "身心障礙者職業訓練機構設立管理及補助準則（112年3月31日勞動發特字第1120503497A號令修正發布；依第24條第2項，該次修正條文自111年5月1日施行）",
+    "explanationSources": [
+      {
+        "title": "身心障礙者職業訓練機構設立管理及補助準則第15條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080028&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4242",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4242,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜設施不良的限期改善",
+    "question": "地方查核發現身心障礙者職訓機構公共及安全衛生設施不良。依準則第16條第二項，哪類行政處理順序正確？",
+    "options": [
+      "一經發現即自動停止法人資格，不給改善期間",
+      "由中央機關直接免除場所設施要求",
+      "通知限期改善，未改善得廢止設立許可並公告",
+      "對現況只可輔導，沒有條件式廢止許可的可能"
+    ],
+    "answer": 2,
+    "solution": "第16條第二項把訓練場所、設備或公共及安全衛生設施不良列為當地主管機關應通知限期改善情形。屆期仍不改善，始得依本項廢止設立許可並公告；初查不直接使法人身分消滅，也不是只准口頭輔導。",
+    "explanation": "第16條第二項把訓練場所、設備或公共及安全衛生設施不良列為當地主管機關應通知限期改善情形。屆期仍不改善，始得依本項廢止設立許可並公告；初查不直接使法人身分消滅，也不是只准口頭輔導。",
+    "optionExplanations": [
+      "法人資格與機構設立許可不同，且略過限期。",
+      "條文處理改善，不是免除設備要求。",
+      "正確：先限期改善，再視結果決定是否廢止。",
+      "條文明定屆期不改的廢止途徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "身心障礙者職業訓練機構設立管理及補助準則（112年3月31日勞動發特字第1120503497A號令修正發布；依第24條第2項，該次修正條文自111年5月1日施行）",
+    "explanationSources": [
+      {
+        "title": "身心障礙者職業訓練機構設立管理及補助準則第16條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080028&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4243",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4243,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜解散時補助設備處理",
+    "question": "受政府補助購置訓練設備的身心障礙者職訓機構擬解散。依準則第17條第一項第三款，解散計畫應如何處理這類設備？",
+    "options": [
+      "只盤點普通自購設備，政府補助設備不用說明",
+      "先私下出售後可不留下設備去向資料",
+      "載明接受獎補助所購訓練設備的處理方法",
+      "只要繳回許可證即可不提交解散計畫"
+    ],
+    "answer": 2,
+    "solution": "第17條要求解散計畫載明相關事由、學員安排、受政府機關獎補助設備的處理方法與經費等資料。繳回許可證是並行動作，不替代解散計畫；設備持有者也不能只用自己的處分意願省略書面說明。",
+    "explanation": "第17條要求解散計畫載明相關事由、學員安排、受政府機關獎補助設備的處理方法與經費等資料。繳回許可證是並行動作，不替代解散計畫；設備持有者也不能只用自己的處分意願省略書面說明。",
+    "optionExplanations": [
+      "這一款就是針對獎補助設備。",
+      "先出售不能免除說明設備處理方法。",
+      "正確：正確對應補助資產的解散計畫責任。",
+      "繳證與送解散計畫須分別履行。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "身心障礙者職業訓練機構設立管理及補助準則（112年3月31日勞動發特字第1120503497A號令修正發布；依第24條第2項，該次修正條文自111年5月1日施行）",
+    "explanationSources": [
+      {
+        "title": "身心障礙者職業訓練機構設立管理及補助準則第17條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080028&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4244",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4244,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜地方補助設備及額度公告",
+    "question": "某市擬補助身心障礙者機構購置職訓設備。依準則第18條，除設備費可列補助項目外，地方主管機關還應如何處理年度範圍及額度？",
+    "options": [
+      "以全國機構統一額度作準，地方不得每年公告",
+      "由單一設備廠商決定所有補助上限",
+      "公告只需列設備品牌，無須呈現範圍及額度",
+      "考量轄區需求和服務績效，每年公告補助範圍及額度"
+    ],
+    "answer": 3,
+    "solution": "第18條將與職業訓練有關的設備費列為得補助項目之一，又要求直轄市或縣市主管機關考量轄區需求狀況及機構服務績效，每年公告補助範圍和額度。能列為項目不等同所有機構或器材一律獲同額。",
+    "explanation": "第18條將與職業訓練有關的設備費列為得補助項目之一，又要求直轄市或縣市主管機關考量轄區需求狀況及機構服務績效，每年公告補助範圍和額度。能列為項目不等同所有機構或器材一律獲同額。",
+    "optionExplanations": [
+      "條文直接要求地方年度公告。",
+      "廠商無權設定行政補助。",
+      "只公開品牌缺少法定範圍與額度。",
+      "正確：主管機關、兩項考量及年度公告都符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "身心障礙者職業訓練機構設立管理及補助準則（112年3月31日勞動發特字第1120503497A號令修正發布；依第24條第2項，該次修正條文自111年5月1日施行）",
+    "explanationSources": [
+      {
+        "title": "身心障礙者職業訓練機構設立管理及補助準則第18條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080028&flno=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4245",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4245,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "職業訓練設施｜補助購置設備的列帳",
+    "question": "機構以地方職訓補助購買一項價值12,000元的訓練設備，擬視同短期耗材不用登記。依準則第20條第六款，何者正確？",
+    "options": [
+      "應列入財產並列冊保管",
+      "待設備報廢時才需要登錄現有財產",
+      "未達兩萬元，一律可不列冊",
+      "只需保留統一發票，無須列入財產"
+    ],
+    "answer": 0,
+    "solution": "第20條第六款要求接受補助所購置而超過條文所述一萬元門檻的設備列入財產及列冊保管。題中一萬二千元高於一萬，所以不受門檻端點語意影響；發票僅證明購置，不能代替資產列冊管理。",
+    "explanation": "第20條第六款要求接受補助所購置而超過條文所述一萬元門檻的設備列入財產及列冊保管。題中一萬二千元高於一萬，所以不受門檻端點語意影響；發票僅證明購置，不能代替資產列冊管理。",
+    "optionExplanations": [
+      "正確：一萬二千高於門檻且應列財產。",
+      "列帳應在設備現存使用時就辦理。",
+      "條文列的是一萬元，不是兩萬。",
+      "發票不等同列帳和保管。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "身心障礙者職業訓練機構設立管理及補助準則（112年3月31日勞動發特字第1120503497A號令修正發布；依第24條第2項，該次修正條文自111年5月1日施行）",
+    "explanationSources": [
+      {
+        "title": "身心障礙者職業訓練機構設立管理及補助準則第20條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0080028&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3611",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3611,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜環形截面與傳力",
+    "question": "假想建築紙管為圓形同心環，外徑 100 mm、內徑 80 mm。短試件置中受壓，若以所有紙材的標稱截面求均勻應力，應取哪一面積？",
+    "options": [
+      "1,600π mm²",
+      "2,500π mm²",
+      "3,600π mm²",
+      "900π mm²"
+    ],
+    "answer": 3,
+    "solution": "軸向承壓截面只計紙材，不包含中心空洞。外圓半徑五十毫米、內圓半徑四十毫米，以兩個面積相減為圓周率乘兩千五百減一千六百，得到九百倍圓周率。直徑本身不是半徑，會導致四倍面積差異。",
+    "explanation": "軸向承壓截面只計紙材，不包含中心空洞。外圓半徑五十毫米、內圓半徑四十毫米，以兩個面積相減為圓周率乘兩千五百減一千六百，得到九百倍圓周率。直徑本身不是半徑，會導致四倍面積差異。",
+    "optionExplanations": [
+      "這是內孔的面積，不是紙管材料",
+      "計入整個外圓而未扣中央空洞",
+      "誤將兩個直徑當兩個半徑使用",
+      "正確：兩個同心圓面積相減恰好保留管材"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tezuka、Yamada 等：建築結構紙管的力學性質及含水量影響（原始研究）",
+        "url": "https://keio.elsevierpure.com/en/publications/application-of-paper-tube-to-the-member-of-building-structure-i-m/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3612",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3612,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜環形截面與傳力",
+    "question": "在理想均質圓紙管中，外半徑 50 mm、內半徑 40 mm。若與同外徑的實心圓比較，兩者截面慣性矩比約為何？",
+    "options": [
+      "0.4096",
+      "0.5904",
+      "0.2000",
+      "0.3600"
+    ],
+    "answer": 1,
+    "solution": "圓面積對中心直徑的慣性矩與半徑四次方成正比。同心環的慣性矩可由外實心值減內孔相對同軸的值，因此比為一減零點八的四次方，即零點五九零四。它不同於紙材面積比，因為抗彎距離也會參與積分。",
+    "explanation": "圓面積對中心直徑的慣性矩與半徑四次方成正比。同心環的慣性矩可由外實心值減內孔相對同軸的值，因此比為一減零點八的四次方，即零點五九零四。它不同於紙材面積比，因為抗彎距離也會參與積分。",
+    "optionExplanations": [
+      "此為空洞慣性矩占外實心截面的比例",
+      "正確：同外圓的慣性矩減去孔洞慣性矩",
+      "只用半徑的一次變化，少了距離加權",
+      "這是紙材面積比，不是抗彎慣性矩比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tezuka、Yamada 等：建築結構紙管的力學性質及含水量影響（原始研究）",
+        "url": "https://keio.elsevierpure.com/en/publications/application-of-paper-tube-to-the-member-of-building-structure-i-m/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3613",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3613,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜環形截面與傳力",
+    "question": "兩根假想環形紙管試驗標距相同且外徑相同。甲的紙材截面面積是同外徑實心圓的 0.36 倍；乙是 0.51 倍。兩者相同含水狀態、縱向模數相同，短段做相同軸向應變時，哪管承受較大軸力？",
+    "options": [
+      "乙，約是甲的 1.42 倍",
+      "兩者相同，因外徑一致",
+      "乙，約是甲的 2.01 倍",
+      "甲，約是乙的 1.42 倍"
+    ],
+    "answer": 0,
+    "solution": "假設軸向應變與縱向模數都相同，兩件紙材中的理想平均應力相同，但軸力是應力乘實際紙材面積。既然兩者共用同外圓基準，直接用零點五一除零點三六得約一點四二；不用引入截面面積的平方或抗彎慣性矩。",
+    "explanation": "假設軸向應變與縱向模數都相同，兩件紙材中的理想平均應力相同，但軸力是應力乘實際紙材面積。既然兩者共用同外圓基準，直接用零點五一除零點三六得約一點四二；不用引入截面面積的平方或抗彎慣性矩。",
+    "optionExplanations": [
+      "正確：同應力時的力比就是材料面積比",
+      "同外徑不代表承壓材料截面相同",
+      "面積比不應再平方",
+      "比例方向取反，甲的紙材較少"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tezuka、Yamada 等：建築結構紙管的力學性質及含水量影響（原始研究）",
+        "url": "https://keio.elsevierpure.com/en/publications/application-of-paper-tube-to-the-member-of-building-structure-i-m/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3614",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3614,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜環形截面與傳力",
+    "question": "理想薄壁圓紙管以壁中面半徑 R 作基準，小段的壁厚 t 相對半徑很小。若半徑增加為 1.5R，欲維持同材料的線質量與壁面均勻性，薄壁近似下新壁厚應約為何？",
+    "options": [
+      "原壁厚的三分之二",
+      "原壁厚的九分之四",
+      "與原壁厚相同",
+      "原壁厚的一點五倍"
+    ],
+    "answer": 0,
+    "solution": "薄壁環的紙材截面近似為中面圓周乘厚度。線質量則為相同密度乘這個面積，因此要保持相同，就要使半徑和厚度的乘積相同。半徑乘一點五之後，厚度應除一點五。這是截面幾何換算，沒有推論別項結構性能。",
+    "explanation": "薄壁環的紙材截面近似為中面圓周乘厚度。線質量則為相同密度乘這個面積，因此要保持相同，就要使半徑和厚度的乘積相同。半徑乘一點五之後，厚度應除一點五。這是截面幾何換算，沒有推論別項結構性能。",
+    "optionExplanations": [
+      "正確：環長增加所以同面積厚度比例應取倒數",
+      "將半徑影響錯以平方處理",
+      "固定厚度且增大半徑會增加紙材量",
+      "同時增加半徑及厚度會增加線質量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tezuka、Yamada 等：建築結構紙管的力學性質及含水量影響（原始研究）",
+        "url": "https://keio.elsevierpure.com/en/publications/application-of-paper-tube-to-the-member-of-building-structure-i-m/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3615",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3615,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜環形截面與傳力",
+    "question": "均質紙管的同心截面採外半徑 60 mm、內半徑 58 mm。令 R 為中面半徑、t 為壁厚，採中面周長乘壁厚計算面積，即 2πRt。此值與精確環面積比較為何？",
+    "options": [
+      "兩式給 236π mm²，這裡的面積恰相等",
+      "只有精確式給 236π，壁中面式給 232π",
+      "精確式為 472π，壁中面式為 236π",
+      "只有精確式給 236π，壁中面式給 240π"
+    ],
+    "answer": 0,
+    "solution": "外半徑平方減內半徑平方可以完全分解為兩半徑的和乘差。中面半徑五十九毫米是兩者平均，厚度兩毫米正是差，因此乘圓周率後兩式都是兩百三十六倍圓周率。截面面積可如此恰等，不表示所有薄壁性質也沒有近似。",
+    "explanation": "外半徑平方減內半徑平方可以完全分解為兩半徑的和乘差。中面半徑五十九毫米是兩者平均，厚度兩毫米正是差，因此乘圓周率後兩式都是兩百三十六倍圓周率。截面面積可如此恰等，不表示所有薄壁性質也沒有近似。",
+    "optionExplanations": [
+      "正確：用中面半徑時可完整重現平方差",
+      "這是以內半徑代入的數字",
+      "精確環面積不需另外乘二",
+      "這是以外半徑當成中面半徑的結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tezuka、Yamada 等：建築結構紙管的力學性質及含水量影響（原始研究）",
+        "url": "https://keio.elsevierpure.com/en/publications/application-of-paper-tube-to-the-member-of-building-structure-i-m/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3616",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3616,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜環形截面與傳力",
+    "question": "建築紙管短柱的軸向試驗與平壓試驗都以「壓縮」標示。圖說上哪句最正確？",
+    "options": [
+      "平壓與軸向均沿長軸，只是試件長度不同",
+      "兩者都用壓力，施力相對管軸方向不同",
+      "把平壓標籤換成軸壓即可套用軸向縮短",
+      "只要力單位相同，兩者等效應力必相同"
+    ],
+    "answer": 1,
+    "solution": "軸向短柱由端部加力，使管壁沿長度受壓；平壓則是橫向施力，主要觀測截面在外力下的形狀及變形反應。即使同一種材料和荷重符號，力量的傳入方向不同，試驗量測到的剛度或應力就不能當成同一種。",
+    "explanation": "軸向短柱由端部加力，使管壁沿長度受壓；平壓則是橫向施力，主要觀測截面在外力下的形狀及變形反應。即使同一種材料和荷重符號，力量的傳入方向不同，試驗量測到的剛度或應力就不能當成同一種。",
+    "optionExplanations": [
+      "差異不是只來自試件長度",
+      "正確：同為壓力但相對紙管長軸不同",
+      "改名稱不會改變實驗載入力路",
+      "同單位不會轉換接觸面與截面定義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "中央大學研究成果：使用後紙管結構的力學試驗案例（原始研究）",
+        "url": "https://scholars.ncu.edu.tw/en/publications/case-study-of-an-aged-paper-tube-structure/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3617",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3617,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜環形截面與傳力",
+    "question": "假想紙管的小變形彎曲，管壁上有一點離中性軸垂距 40 mm，另一個離 10 mm，兩點在同一側且材料均質。若第一點正應力大小為 3.2 MPa，第二點約多少？",
+    "options": [
+      "0.8 MPa，應力方向與第一點相反",
+      "0.8 MPa，同為同側張或壓",
+      "3.2 MPa，因是同一曲率",
+      "0.2 MPa，同為同側張或壓"
+    ],
+    "answer": 1,
+    "solution": "在小變形且平截面成立的模型中，正應變與距中性軸的帶號距離成正比。同材質使正常應力也服從同樣比例。第二點離中性軸只剩四分之一，但仍在相同一側，所以應力絕對值為零點八兆帕，符號不變。",
+    "explanation": "在小變形且平截面成立的模型中，正應變與距中性軸的帶號距離成正比。同材質使正常應力也服從同樣比例。第二點離中性軸只剩四分之一，但仍在相同一側，所以應力絕對值為零點八兆帕，符號不變。",
+    "optionExplanations": [
+      "只有在相反中性軸側時才反號",
+      "正確：距離比四分之一，且兩點同側",
+      "同曲率不表示離軸不同點有同應力",
+      "錯把距離比例平方"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tezuka、Yamada 等：建築結構紙管的力學性質及含水量影響（原始研究）",
+        "url": "https://keio.elsevierpure.com/en/publications/application-of-paper-tube-to-the-member-of-building-structure-i-m/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3618",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3618,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜環形截面與傳力",
+    "question": "圓紙管截面空洞稍偏一側。若仍依完整同心環公式取某個軸的慣性矩，需要先確認哪項幾何疑慮？",
+    "options": [
+      "孔洞內沒有材料，所以孔洞位置不影響面積矩",
+      "只要外圓直徑未改，任何向的計算本來相同",
+      "可直接用外圓周長代替結構截面的慣性矩",
+      "孔洞與外圓的圓心不同使相減不可都繞各自中心"
+    ],
+    "answer": 3,
+    "solution": "截面慣性矩是針對指定軸所計算的面積二次矩，不能將外圓關於它自身圓心的矩直接減去偏心孔關於另一個圓心的數字。若要相減必先把兩項移到同一參考軸，且剩餘截面的形心也未必仍在外圓中心。",
+    "explanation": "截面慣性矩是針對指定軸所計算的面積二次矩，不能將外圓關於它自身圓心的矩直接減去偏心孔關於另一個圓心的數字。若要相減必先把兩項移到同一參考軸，且剩餘截面的形心也未必仍在外圓中心。",
+    "optionExplanations": [
+      "孔洞位置會改變被扣掉的面積距離權重",
+      "外直徑相同卻不控制剩餘截面對稱性",
+      "周長和慣性矩既量綱不同也無法直接替用",
+      "正確：兩積分應採同一軸線，偏心移軸不可略"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tezuka、Yamada 等：建築結構紙管的力學性質及含水量影響（原始研究）",
+        "url": "https://keio.elsevierpure.com/en/publications/application-of-paper-tube-to-the-member-of-building-structure-i-m/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3619",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3619,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜調濕狀態與正規化",
+    "question": "紙管試驗同時報實測含水量與環境相對濕度。讀者想知道測試時紙材所含水分，應以何項理解？",
+    "options": [
+      "讀試件含水量，另把相對濕度當環境條件",
+      "先以紙管含水量扣除空氣相對濕度求實際值",
+      "兩者均為比例，取兩個百分比平均即可",
+      "把空氣相對濕度的數字直接填成紙管含水量"
+    ],
+    "answer": 0,
+    "solution": "環境相對濕度描述空氣在該溫度的水蒸氣到飽和的程度，紙本身含水量則根據材料的質量或指定量測方法定義。兩者有可能相關，但單位同樣以百分比顯示並不代表可以互換。試驗報告應分列材料狀態和環境調節條件。",
+    "explanation": "環境相對濕度描述空氣在該溫度的水蒸氣到飽和的程度，紙本身含水量則根據材料的質量或指定量測方法定義。兩者有可能相關，但單位同樣以百分比顯示並不代表可以互換。試驗報告應分列材料狀態和環境調節條件。",
+    "optionExplanations": [
+      "正確：材料含水量回答材料狀態，環境另列",
+      "兩者不是同一量，不能直接相減",
+      "平均兩物理量不能生成紙材水分",
+      "空氣與材料百分比的分母不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tezuka、Yamada 等：建築結構紙管的力學性質及含水量影響（原始研究）",
+        "url": "https://keio.elsevierpure.com/en/publications/application-of-paper-tube-to-the-member-of-building-structure-i-m/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3620",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3620,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜調濕狀態與正規化",
+    "question": "紙管切片潮濕質量 54 g，乾燥基準質量 50 g。若題目採「水質量除乾燥質量」，其含水量為何？",
+    "options": [
+      "4.0%",
+      "7.4%",
+      "92.6%",
+      "8.0%"
+    ],
+    "answer": 3,
+    "solution": "潮濕與乾燥的質量差是四克，先把這四克辨認為試片所含水分。題目採乾基，分母是五十克，不是五十四克。四除五十為零點零八，也就是百分之八。不同報告若採濕基，數字可不同且應先核對定義。",
+    "explanation": "潮濕與乾燥的質量差是四克，先把這四克辨認為試片所含水分。題目採乾基，分母是五十克，不是五十四克。四除五十為零點零八，也就是百分之八。不同報告若採濕基，數字可不同且應先核對定義。",
+    "optionExplanations": [
+      "把四克直接當成百分數",
+      "這是以潮濕總質量為分母",
+      "把乾物占潮濕質量當成水分",
+      "正確：以質量差除題定乾燥基準質量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tezuka、Yamada 等：建築結構紙管的力學性質及含水量影響（原始研究）",
+        "url": "https://keio.elsevierpure.com/en/publications/application-of-paper-tube-to-the-member-of-building-structure-i-m/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3621",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3621,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜調濕狀態與正規化",
+    "question": "兩份紙管資料中，甲含水量為乾基 20%，乙為濕基 18%。若都改用濕基，哪件材料水分比例較高？",
+    "options": [
+      "甲較高，甲換算仍是 20%",
+      "甲較高，甲換算約 25.0%",
+      "乙較高，甲換算約 16.7%",
+      "甲乙相同，定義不同可相互抵銷"
+    ],
+    "answer": 2,
+    "solution": "可取甲乾重一百克當基準，乾基百分之二十便是水二十克，潮濕總重一百二十克。改按同一濕基換算，要將水重除以總重，比例為六分之一約百分之十六點七，低於乙的十八。這就是不能用兩份報表裸數直接排序的原因。",
+    "explanation": "可取甲乾重一百克當基準，乾基百分之二十便是水二十克，潮濕總重一百二十克。改按同一濕基換算，要將水重除以總重，比例為六分之一約百分之十六點七，低於乙的十八。這就是不能用兩份報表裸數直接排序的原因。",
+    "optionExplanations": [
+      "保留乾基數字與濕基直接對照",
+      "換算分母方向錯誤，濕基必小於對應乾基",
+      "正確：改用共同的濕基分母才能排序",
+      "換算後百分比仍然不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tezuka、Yamada 等：建築結構紙管的力學性質及含水量影響（原始研究）",
+        "url": "https://keio.elsevierpure.com/en/publications/application-of-paper-tube-to-the-member-of-building-structure-i-m/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3622",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3622,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜調濕狀態與正規化",
+    "question": "同一紙管試片的乾燥基準質量 200 g。第一階濕質量 228 g，第二階 212 g。假定除含水外質量不變，求乾基含水量變動。",
+    "options": [
+      "從 12% 降至 6%，降 6 個百分點",
+      "從 14% 降至 6%，相對降幅 8%",
+      "從 28% 降至 12%，降 16 個百分點",
+      "從 14% 降至 6%，降 8 個百分點"
+    ],
+    "answer": 3,
+    "solution": "先由兩時點實測質量各扣乾質量，得到二十八與十二克水。兩者依同一分母二百克換算為十四與六的百分比，絕對差是八個百分點。若問相對於原含水量的下降比例，應再用八除以十四，與八個百分點不同。",
+    "explanation": "先由兩時點實測質量各扣乾質量，得到二十八與十二克水。兩者依同一分母二百克換算為十四與六的百分比，絕對差是八個百分點。若問相對於原含水量的下降比例，應再用八除以十四，與八個百分點不同。",
+    "optionExplanations": [
+      "第一個數並未依題定乾基分母求得",
+      "數值八是百分點，相對降幅不是百分之八",
+      "以水重的克數當作含水百分比",
+      "正確：以相同乾基分母計算並使用百分點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tezuka、Yamada 等：建築結構紙管的力學性質及含水量影響（原始研究）",
+        "url": "https://keio.elsevierpure.com/en/publications/application-of-paper-tube-to-the-member-of-building-structure-i-m/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3623",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3623,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜調濕狀態與正規化",
+    "question": "一組紙管調濕後立刻稱重加載，另一組離開調濕環境半日才測。報告想歸因兩組差異給指定含水狀態，最應補哪筆資料？",
+    "options": [
+      "用測後照片看顏色決定加載時含水量",
+      "只附調濕箱在前一天設定的相對濕度",
+      "加載時的材料含水狀態或其可追溯測量",
+      "把兩組同一日試驗視為相同含水狀態"
+    ],
+    "answer": 2,
+    "solution": "紙管離開所設定的環境後，其材料水分仍可能改變。若兩組等待時間不一，先前調濕的名義條件未必代表加載當下的狀態。應保留即時材料資料或可重現的測量流程，無法回推時要標明限制，不以日期或外觀替代。",
+    "explanation": "紙管離開所設定的環境後，其材料水分仍可能改變。若兩組等待時間不一，先前調濕的名義條件未必代表加載當下的狀態。應保留即時材料資料或可重現的測量流程，無法回推時要標明限制，不以日期或外觀替代。",
+    "optionExplanations": [
+      "一般照片不是材料含水量的直接測量",
+      "箱內設定不一定代表後來試片的水分",
+      "正確：確認配對的量測資料確實對應載入狀態",
+      "同日與同含水條件是不同事實"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tezuka、Yamada 等：建築結構紙管的力學性質及含水量影響（原始研究）",
+        "url": "https://keio.elsevierpure.com/en/publications/application-of-paper-tube-to-the-member-of-building-structure-i-m/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3624",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3624,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜調濕狀態與正規化",
+    "question": "兩組紙管用同一管壁面積 A 作軸壓比較，測得乾燥組壓力 24 kN、調濕組 20 kN 都對應同一應變。若後者被誤以含空洞面積 2A 報名義應力，再和前者相比，顯示的比值及同分母比值各是多少？",
+    "options": [
+      "兩種比都等於 1.67",
+      "兩種比都等於 0.83",
+      "誤報比約 0.42，同分母比約 0.83",
+      "誤報比約 0.83，同分母比約 0.42"
+    ],
+    "answer": 2,
+    "solution": "正確比較要把兩個力除同一種紙材面積，面積相約後為二十除二十四，約零點八三。誤用兩倍面積只出現在分子所對應的調濕組，使其報表應力又減半，變成約零點四二。故基準不一可能誇大實驗組間差。",
+    "explanation": "正確比較要把兩個力除同一種紙材面積，面積相約後為二十除二十四，約零點八三。誤用兩倍面積只出現在分子所對應的調濕組，使其報表應力又減半，變成約零點四二。故基準不一可能誇大實驗組間差。",
+    "optionExplanations": [
+      "對除以兩倍面積的方向判斷相反",
+      "只有正確共用分母時才是這個值",
+      "正確：先按照各報表不同分母，再恢復共用分母",
+      "顛倒失真前後的大小"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tezuka、Yamada 等：建築結構紙管的力學性質及含水量影響（原始研究）",
+        "url": "https://keio.elsevierpure.com/en/publications/application-of-paper-tube-to-the-member-of-building-structure-i-m/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3625",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3625,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜調濕狀態與正規化",
+    "question": "某論文在指定水分範圍內用短紙管做材料軸壓與彎曲。讀者想了解一根幾何、紙層與長度皆不同的紙管。哪一句較有根據？",
+    "options": [
+      "只要新試體也標明含水量就已證明所有反應相同",
+      "同是紙管，原試驗可直接給任何新試體的承重值",
+      "原試驗與新試體的跨度不同，可直接忽略接合條件",
+      "只把原試驗視為其範圍內的材料對照，再確認可比性"
+    ],
+    "answer": 3,
+    "solution": "試驗原本限定材料、形狀、調濕及測試邊界，所以資料可協助辨認機制和相對趨勢，不等同不受限制的設計性質。當長度、截面與層構都不同，應先說明哪些條件相容。未驗證的外推不宜混入試驗報告的實測欄。",
+    "explanation": "試驗原本限定材料、形狀、調濕及測試邊界，所以資料可協助辨認機制和相對趨勢，不等同不受限制的設計性質。當長度、截面與層構都不同，應先說明哪些條件相容。未驗證的外推不宜混入試驗報告的實測欄。",
+    "optionExplanations": [
+      "含水只是影響力學的一項因素",
+      "產品名稱相同無法保證性質可直接換用",
+      "跨度改變不能排除接合和支承影響",
+      "正確：先檢驗來源與待比較試件相符的部分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tezuka、Yamada 等：建築結構紙管的力學性質及含水量影響（原始研究）",
+        "url": "https://keio.elsevierpure.com/en/publications/application-of-paper-tube-to-the-member-of-building-structure-i-m/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3626",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3626,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜調濕狀態與正規化",
+    "question": "兩組紙管的組平均軸向模數都為 2.0 GPa。甲有 1.9、2.0、2.1；乙有 1.4、2.0、2.6 GPa。只根據這六個數據，哪個敘述成立？",
+    "options": [
+      "所列平均相同，但乙的觀測極差為甲的六倍",
+      "乙有較高的最大值，所以組平均較高",
+      "所列平均相同，故兩組材料變異亦相同",
+      "甲的極差較大，因其最小值較高"
+    ],
+    "answer": 0,
+    "solution": "兩組平均分別是三個讀值合計六再除以三，均為二。極差是最大值減最小值，甲為零點二，乙為一點二吉帕，乙是甲六倍。此處只能報所列樣本的極差差別，樣本有限，尚不能把結果當成母體變化的精確倍數。",
+    "explanation": "兩組平均分別是三個讀值合計六再除以三，均為二。極差是最大值減最小值，甲為零點二，乙為一點二吉帕，乙是甲六倍。此處只能報所列樣本的極差差別，樣本有限，尚不能把結果當成母體變化的精確倍數。",
+    "optionExplanations": [
+      "正確：平均與觀測極差是不同的資料摘要",
+      "最大值提高同時也有較低最小值",
+      "相同平均不限制差值分布",
+      "極差取兩端之差，不能只看最小值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tezuka、Yamada 等：建築結構紙管的力學性質及含水量影響（原始研究）",
+        "url": "https://keio.elsevierpure.com/en/publications/application-of-paper-tube-to-the-member-of-building-structure-i-m/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3627",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3627,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜平壓、彎曲與試驗邊界",
+    "question": "同一假想紙管切段的徑向平壓試驗，兩側標記間原距 90 mm，受壓後量得 86 mm；垂直方向原距亦 90 mm，受壓後量得 92 mm。何者適合描述截面變形？",
+    "options": [
+      "兩方向均縮短 4 mm，因原始是圓形",
+      "兩方向均伸長 2 mm，因較大半徑增加",
+      "在兩量測方向分別縮短 4 mm、伸長 2 mm",
+      "合併報軸向縮短 2 mm，因兩方向相抵"
+    ],
+    "answer": 2,
+    "solution": "兩條測線原先等長不代表後續仍應等長。沿第一條線看，八十六比九十少四毫米；垂直方向九十二比九十多兩毫米。這是兩個方向的截面變形，不是管柱高度的縮短。因測線互相垂直，也不能只用代數差報單一變位。",
+    "explanation": "兩條測線原先等長不代表後續仍應等長。沿第一條線看，八十六比九十少四毫米；垂直方向九十二比九十多兩毫米。這是兩個方向的截面變形，不是管柱高度的縮短。因測線互相垂直，也不能只用代數差報單一變位。",
+    "optionExplanations": [
+      "忽略第二方向實測的伸長",
+      "最大寬度不能推論另一方向也增加",
+      "正確：照題設兩條正交寬度分開記錄變動",
+      "將截面內兩變形錯當軸向位移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "中央大學研究成果：使用後紙管結構的力學試驗案例（原始研究）",
+        "url": "https://scholars.ncu.edu.tw/en/publications/case-study-of-an-aged-paper-tube-structure/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3628",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3628,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜平壓、彎曲與試驗邊界",
+    "question": "假想紙管平壓試驗，接觸壓板的兩個標靶靠近試片上、下緣。在共用實驗室座標下兩點都向下，分別為 1.8 mm、0.4 mm。若儀器想報兩標靶間的相對閉合量，是多少？",
+    "options": [
+      "0.4 mm",
+      "1.4 mm",
+      "1.8 mm",
+      "2.2 mm"
+    ],
+    "answer": 1,
+    "solution": "共同向下的兩個點彼此靠近多少，須以較上標靶的下移扣掉較下標靶的下移。兩點有一起移動的部分，不能都算做閉合。依相同全局基準相減為一點四毫米；這與試件兩端的軸向短縮仍是不同方向。",
+    "explanation": "共同向下的兩個點彼此靠近多少，須以較上標靶的下移扣掉較下標靶的下移。兩點有一起移動的部分，不能都算做閉合。依相同全局基準相減為一點四毫米；這與試件兩端的軸向短縮仍是不同方向。",
+    "optionExplanations": [
+      "只取下方標靶相對實驗室的位移",
+      "正確：上點比下點多移動的量應才計閉合",
+      "忽略下側參考點也動了",
+      "相加會重複納入同向的共同移動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "中央大學研究成果：使用後紙管結構的力學試驗案例（原始研究）",
+        "url": "https://scholars.ncu.edu.tw/en/publications/case-study-of-an-aged-paper-tube-structure/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3629",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3629,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜平壓、彎曲與試驗邊界",
+    "question": "假想紙管平壓標本長度 100 mm，於指定變形讀到的總反力 600 N；另一相同形狀標本長度 150 mm，反力 780 N。僅以各件長度正規化，何者正確？",
+    "options": [
+      "甲為 4.0 N/mm、乙為 5.2 N/mm，乙較高",
+      "甲為 6.0 N/mm、乙為 5.2 N/mm，甲較高",
+      "甲為 6.0 N/mm、乙為 7.8 N/mm，乙較高",
+      "同形狀的兩件線反力必同，不能各按標本長度計"
+    ],
+    "answer": 1,
+    "solution": "在此種徑向平壓試驗，總力量可以按切段的長度報成線量，但兩件必須除以各自的切段長度。第一件是六百除一百，第二件是七百八十除一百五十。總反力較高的第二件不必有較高的線量；這個換算並非等效材料壓應力。",
+    "explanation": "在此種徑向平壓試驗，總力量可以按切段的長度報成線量，但兩件必須除以各自的切段長度。第一件是六百除一百，第二件是七百八十除一百五十。總反力較高的第二件不必有較高的線量；這個換算並非等效材料壓應力。",
+    "optionExplanations": [
+      "第一件誤用第二件一百五十毫米長度",
+      "正確：各用自己的長度計得六與五點二",
+      "第二件誤用第一件一百毫米長度",
+      "幾何形狀相同不等於總力與標距同比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "中央大學研究成果：使用後紙管結構的力學試驗案例（原始研究）",
+        "url": "https://scholars.ncu.edu.tw/en/publications/case-study-of-an-aged-paper-tube-structure/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3630",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3630,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜平壓、彎曲與試驗邊界",
+    "question": "紙管短段平壓時，在彈性讀值區域從 0.5 mm、0.8 kN 增至 1.5 mm、2.1 kN。若研究者只報這一段徑向增量斜率，最佳標示為何？",
+    "options": [
+      "1.4 kN/mm，試驗區間斜率",
+      "1.6 kN/mm，材料縱向模數",
+      "1.3 kN/mm，試驗區間斜率",
+      "2.1 kN/mm，材料徑向模數"
+    ],
+    "answer": 2,
+    "solution": "區間斜率要使用同一量測位置前後的力差及位移差，而非由某一點直接連到數值原點。力增一點三千牛頓、位移增一毫米，算得斜率一點三千牛頓每毫米。這量包含試片幾何及邊界，不是以壓力單位標示的材料模數。",
+    "explanation": "區間斜率要使用同一量測位置前後的力差及位移差，而非由某一點直接連到數值原點。力增一點三千牛頓、位移增一毫米，算得斜率一點三千牛頓每毫米。這量包含試片幾何及邊界，不是以壓力單位標示的材料模數。",
+    "optionExplanations": [
+      "為末點的反力除讀值，不是指定區間",
+      "只取起點比值，亦非材料軸向模數",
+      "正確：正確使用兩點的差並保留量測邊界",
+      "忽略起始反力並錯標物理量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "中央大學研究成果：使用後紙管結構的力學試驗案例（原始研究）",
+        "url": "https://scholars.ncu.edu.tw/en/publications/case-study-of-an-aged-paper-tube-structure/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3631",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3631,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜平壓、彎曲與試驗邊界",
+    "question": "某舊紙管案例對歷時與新材料做同種試驗，報告附了壓縮、張力、平壓、硬度、彎曲資料。哪項讀法能避免超出論文證據？",
+    "options": [
+      "取所有測試平均後得到唯一通用彈性模數",
+      "每類指標分別對照，沒有量測的反應不靠名稱推論",
+      "硬度較高必代表全長組件有較小使用撓度",
+      "硬度相近便可推定軸壓和平壓結果完全相同"
+    ],
+    "answer": 1,
+    "solution": "不同測試對應的變形模式、應力量綱和尺度不一。有些目標是表面性質，有些反映整段紙管的彎曲或短柱軸向反應。應按同一種試驗及其狀態比較，不能從部分結果相近，自動推出所有力學模式或新應用皆等同。",
+    "explanation": "不同測試對應的變形模式、應力量綱和尺度不一。有些目標是表面性質，有些反映整段紙管的彎曲或短柱軸向反應。應按同一種試驗及其狀態比較，不能從部分結果相近，自動推出所有力學模式或新應用皆等同。",
+    "optionExplanations": [
+      "多類測試量無法平均為單一材料模數",
+      "正確：以同一物理量作對照才符合證據",
+      "整長撓度也依邊界、幾何與連接",
+      "硬度不能推出其他試驗曲線完全相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "中央大學研究成果：使用後紙管結構的力學試驗案例（原始研究）",
+        "url": "https://scholars.ncu.edu.tw/en/publications/case-study-of-an-aged-paper-tube-structure/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3632",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3632,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜平壓、彎曲與試驗邊界",
+    "question": "假想紙管梁試驗有左右兩個支座，軸向重複試驗則改由兩個端壓板夾住。報告把兩者統稱端部支承。進行模型對照時，最應先釐清什麼？",
+    "options": [
+      "試片若長度一致，可把兩端簡化為同邊界",
+      "只取試驗最大荷重便能辨認轉動是否自由",
+      "各端可移動、可轉動的方向及力的引入面",
+      "兩次是否都用同一條縱向黑色基準線"
+    ],
+    "answer": 2,
+    "solution": "梁支座可能容許轉動或某方向平移，軸壓板則以接觸方式沿長度引入力。使用相同「端部」名稱不會讓自由度與力的分布相同。數值模型需要明確列出哪些位移受到限制、荷重方向和接觸面，才可以對應實驗。",
+    "explanation": "梁支座可能容許轉動或某方向平移，軸壓板則以接觸方式沿長度引入力。使用相同「端部」名稱不會讓自由度與力的分布相同。數值模型需要明確列出哪些位移受到限制、荷重方向和接觸面，才可以對應實驗。",
+    "optionExplanations": [
+      "幾何長度一致不等於邊界一致",
+      "峰值力不足以判斷端部能否轉動",
+      "正確：支承自由度及加載邊界決定理想化方式",
+      "記號相同不能補足機械拘束資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "中央大學研究成果：使用後紙管結構的力學試驗案例（原始研究）",
+        "url": "https://scholars.ncu.edu.tw/en/publications/case-study-of-an-aged-paper-tube-structure/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3633",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3633,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜平壓、彎曲與試驗邊界",
+    "question": "某理想紙管梁在一處切成完整圓環截面，均勻軸向應變為 −600 με，彎曲另使測線甲增 +250 με、測線乙增 −250 με。採拉正壓負，合成應變為何？",
+    "options": [
+      "甲 −350、乙 −850 με，兩點均壓縮",
+      "甲 +350、乙 −850 με，一拉一壓",
+      "甲 +250、乙 −250 με，一拉一壓",
+      "甲 −850、乙 −350 με，兩點均壓縮"
+    ],
+    "answer": 0,
+    "solution": "在題設線性模型中，均勻軸向應變與彎曲附加應變可依符號疊加。甲先有負六百，再加正兩百五十，所得仍為負三百五十；乙加的是負兩百五十，成負八百五十。不可只看彎曲分量的正負就宣稱管壁一定分成拉壓兩側。",
+    "explanation": "在題設線性模型中，均勻軸向應變與彎曲附加應變可依符號疊加。甲先有負六百，再加正兩百五十，所得仍為負三百五十；乙加的是負兩百五十，成負八百五十。不可只看彎曲分量的正負就宣稱管壁一定分成拉壓兩側。",
+    "optionExplanations": [
+      "正確：保留均勻量及帶符號的彎曲增量",
+      "甲的正向彎曲增量未抵過原有壓縮",
+      "漏掉均勻的軸向壓縮應變",
+      "甲乙的彎曲增量標錯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tezuka、Yamada 等：建築結構紙管的力學性質及含水量影響（原始研究）",
+        "url": "https://keio.elsevierpure.com/en/publications/application-of-paper-tube-to-the-member-of-building-structure-i-m/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3634",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3634,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構紙管試件｜平壓、彎曲與試驗邊界",
+    "question": "紙管讀值表稱「樣管新舊比較」，但舊樣是建築使用後取樣、新樣另由不同批次抽取。如何描述證據最適當？",
+    "options": [
+      "新樣號碼較大，就可當作舊樣的使用前狀態",
+      "兩樣外觀相同即能排除製造及環境差異",
+      "可將兩樣本差異完全歸於使用時間",
+      "可描述樣本差異，但年齡效果未必能與批次分離"
+    ],
+    "answer": 3,
+    "solution": "不同批次與不同使用條件可能同時影響量測，所以即使新舊標籤明確，也不能只有一組比對便唯一辨認老化的因果量。報告可如實呈現各樣本的測試狀態、歷史以及對照限制，避免把觀測差當成通用的年齡換算係數。",
+    "explanation": "不同批次與不同使用條件可能同時影響量測，所以即使新舊標籤明確，也不能只有一組比對便唯一辨認老化的因果量。報告可如實呈現各樣本的測試狀態、歷史以及對照限制，避免把觀測差當成通用的年齡換算係數。",
+    "optionExplanations": [
+      "樣號並不提供同一原試件的縱向資料",
+      "目視不能證明製程和使用環境一致",
+      "批次及保存歷程仍可能共同影響",
+      "正確：分開觀測組間差及因果歸因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "中央大學研究成果：使用後紙管結構的力學試驗案例（原始研究）",
+        "url": "https://scholars.ncu.edu.tw/en/publications/case-study-of-an-aged-paper-tube-structure/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
