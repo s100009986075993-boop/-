@@ -11275,5 +11275,3717 @@ if (typeof originalBank !== "undefined" && originalBank.length === 16041) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4552",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4552,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：搭接與周邊分工",
+    "question": "已核可用 Ram Board 紙板，工班準備把原廠紙板接縫帶既用在紙板搭接也直接黏到成品地坪。哪項覆核正確？",
+    "options": [
+      "接縫帶限黏板間；完成面周邊另查相容的邊帶",
+      "接縫與周邊同材即可免查，重點只在帶寬",
+      "接縫帶可跨任意基材，邊帶只用於兩板搭接",
+      "先將接縫帶貼到地坪，再用邊帶黏在接縫帶上"
+    ],
+    "answer": 0,
+    "solution": "廠商把接縫帶設計成連接保護板，明示不得直接貼在完成地面。若想固定周邊，應另以可接觸該地材的邊帶及試貼條件審查。兩者名稱相近，但黏接對象不同；以板間黏得牢來推論對成品安全，可能在移除時反而造成缺失。",
+    "explanation": "廠商把接縫帶設計成連接保護板，明示不得直接貼在完成地面。若想固定周邊，應另以可接觸該地材的邊帶及試貼條件審查。兩者名稱相近，但黏接對象不同；以板間黏得牢來推論對成品安全，可能在移除時反而造成缺失。",
+    "optionExplanations": [
+      "正確：正確區別紙板內接和完成面周邊",
+      "同樣帶寬不代表基材相容",
+      "顛倒兩種膠帶的基本用途",
+      "仍讓被禁止的接縫帶直接貼地"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ram Board 紙板接縫帶",
+        "url": "https://www.ramboard.com/product/seam-tape/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4553",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4553,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：接縫覆蓋淨寬",
+    "question": "三幅保護板各寬 1000 mm，並排後有兩道縱縫各搭接 20 mm。忽略牆邊裁切，連續淨覆蓋寬多少？",
+    "options": [
+      "2940 mm",
+      "3000 mm",
+      "2960 mm",
+      "2980 mm"
+    ],
+    "answer": 2,
+    "solution": "相鄰保護板搭接的寬帶雖有兩層材料，在地面的淨覆蓋寬只能算一次。三幅有兩個板間介面，總名義寬三千毫米扣兩次二十毫米，得到二千九百六十毫米。不宜把搭接數量等同幅數；首末的外邊在本題沒有另一幅搭接。",
+    "explanation": "相鄰保護板搭接的寬帶雖有兩層材料，在地面的淨覆蓋寬只能算一次。三幅有兩個板間介面，總名義寬三千毫米扣兩次二十毫米，得到二千九百六十毫米。不宜把搭接數量等同幅數；首末的外邊在本題沒有另一幅搭接。",
+    "optionExplanations": [
+      "把三幅當成三個搭接扣除",
+      "兩道被重複計算的區域均未扣",
+      "正確：兩個搭接各只扣一次",
+      "少扣一道與相鄰幅的重疊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trimaco X-Board 接縫帶",
+        "url": "https://trimaco.com/products/heavy-duty-tapes/x-board-paint-remodel-seam-tape/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4554",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4554,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：捲邊回彈處理",
+    "question": "紙板剛展開時有明顯回捲，但底地已核可可覆，未上任何膠帶。怎麼處理能分辨捲材回彈而非黏結失效？",
+    "options": [
+      "封住全部邊線後再判斷紙板原來的彎曲方向",
+      "先依原廠展平或反捲處理，再查邊線能否平貼",
+      "把所有翹邊沿地板貼上板縫帶，不看材料回彈",
+      "保護板未貼膠代表所有翹曲都是底面含水問題"
+    ],
+    "answer": 1,
+    "solution": "捲材在尚未使用膠帶時即向原捲曲方向回彈，不能據此判定已發生黏結失效。先做原廠建議的平展步驟，再觀察紙板本身的趨勢與適當膠帶在真實界面上的表現。若直接強硬貼住，很難區分材料回彈與界面沾附問題。",
+    "explanation": "捲材在尚未使用膠帶時即向原捲曲方向回彈，不能據此判定已發生黏結失效。先做原廠建議的平展步驟，再觀察紙板本身的趨勢與適當膠帶在真實界面上的表現。若直接強硬貼住，很難區分材料回彈與界面沾附問題。",
+    "optionExplanations": [
+      "先封邊使初態難以追溯",
+      "正確：先處理可見的捲材形狀再查貼附",
+      "未查回捲且將板縫帶錯用在地面",
+      "現象不足以單獨歸因於基面含水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trimaco 紙板反捲處理",
+        "url": "https://trimaco.com/blog/reducing-curl-when-rolling-out-floorshell/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4555",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4555,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：邊帶的基材排除",
+    "question": "現場所選 Ram Board 90-Day 邊帶的規格明列不宜直接用於天然石材。本段只有十天，承商據此提出可貼在石材正面。應判？",
+    "options": [
+      "可用同廠板縫帶代替，天然石無須另挑保護",
+      "只要兩次試貼加總不到十天，就可忽略材質排除",
+      "可同意；十天小於產品名義九十日",
+      "短工期不解除基材限制，重選保護界面"
+    ],
+    "answer": 3,
+    "solution": "邊帶的名義時間限制並不代表每種表面都適用。原廠規格明列天然石材等細弱飾面排除條件，故工程少於九十日也不解除此限制。應改選不使不相容膠直接接觸石材的做法，並確認對該材料的實際保護與拆除條件。",
+    "explanation": "邊帶的名義時間限制並不代表每種表面都適用。原廠規格明列天然石材等細弱飾面排除條件，故工程少於九十日也不解除此限制。應改選不使不相容膠直接接觸石材的做法，並確認對該材料的實際保護與拆除條件。",
+    "optionExplanations": [
+      "板縫帶原本就不應直接黏成品",
+      "試貼不能自動推翻明示禁止使用範圍",
+      "期限以適用材質為前提",
+      "正確：同時遵守材質限制和工期條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ram Board 90 日邊帶規格",
+        "url": "https://www.ramboard.com/wp-content/uploads/2021/07/RB_90DayEdgeTape_SpecSheet.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4556",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4556,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：印刷朝向辨識",
+    "question": "Ram Board 用於已核可的地毯區。紙板兩面外觀接近，一面有印刷標誌。哪項放樣要求與原廠針對避免轉印的提醒一致？",
+    "options": [
+      "讓標誌朝上，不讓印刷面貼著毯面",
+      "讓標誌朝下，以免走動磨掉產品資訊",
+      "保留地毯區印刷面朝下，其餘級別再分",
+      "用透明板縫帶覆標誌後整面仍朝下鋪"
+    ],
+    "answer": 0,
+    "solution": "原廠對地毯上的鋪設提出標誌朝上的提醒，以避免有印字的一面直接碰到地毯帶來轉印疑慮。現場可在下料後依此檢查各片的朝向，不應只為把標誌隱藏就反鋪，也不能自行假定在印刷上加一層膠帶足以取代原有面向要求。",
+    "explanation": "原廠對地毯上的鋪設提出標誌朝上的提醒，以避免有印字的一面直接碰到地毯帶來轉印疑慮。現場可在下料後依此檢查各片的朝向，不應只為把標誌隱藏就反鋪，也不能自行假定在印刷上加一層膠帶足以取代原有面向要求。",
+    "optionExplanations": [
+      "正確：符合防轉印的指定紙板方向",
+      "直接令印刷接觸地毯",
+      "在題定地材上仍採反向",
+      "加帶未符合原廠對整板面向指示"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ram Board 官方 FAQ",
+        "url": "https://www.ramboard.com/faq/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4557",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4557,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：透氣聲明與工序放行",
+    "question": "新作面層養護條件尚未確認，採購以原廠透氣接縫帶為理由要求立刻整面覆蓋。監造先做什麼？",
+    "options": [
+      "先查地材與面層允許覆蓋時點",
+      "直接覆蓋，透氣接縫帶等同任何面層都已養護完成",
+      "固定增加一排透氣帶，不必查新作面層的限制",
+      "用完成日當天一樣適合覆蓋的假定取代工序核准"
+    ],
+    "answer": 0,
+    "solution": "透氣接縫帶的目的在允許一定水氣移動，不是地材養護完成的證明。對新作飾面仍須先確認產品和面層原廠對覆蓋時點、條件及界面的限制，再作樣板。保護方案能否先做應與面層交接記錄一起查，不可憑單一附件功能跨越。",
+    "explanation": "透氣接縫帶的目的在允許一定水氣移動，不是地材養護完成的證明。對新作飾面仍須先確認產品和面層原廠對覆蓋時點、條件及界面的限制，再作樣板。保護方案能否先做應與面層交接記錄一起查，不可憑單一附件功能跨越。",
+    "optionExplanations": [
+      "正確：保留管制面層實際狀態的查核",
+      "單一產品特性不能證明養護達標",
+      "增加接縫帶不會改變原廠覆蓋前限制",
+      "完成施工日期不等於允許遮覆日期"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ram Board 透氣接縫帶",
+        "url": "https://www.ramboard.com/product/vapor-cure-tape/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4558",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4558,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：小樣拆除檢查",
+    "question": "產品基材符合邊帶的適用條件，欲在高價地面作首件驗收。為使試樣對交屋有用，最應確認什麼？",
+    "options": [
+      "選任何廢膠帶試貼，只要同寬便可為代用結果",
+      "只把材料貼在紙板背面，不讓樣測到地材",
+      "只測新貼當下的初黏，不拆樣",
+      "在隱蔽處試貼、拆除，再查膠痕"
+    ],
+    "answer": 3,
+    "solution": "原廠提醒在不顯眼的局部先作相容性試驗，因移除結果取決於實際地材、表面及條件。光看初黏足不足，無法回答拆除有無殘膠或表面受損。試樣應保留用料資訊和代表性停留、拆除紀錄，並用本案表面去驗證，才能約束後續成品作業。",
+    "explanation": "原廠提醒在不顯眼的局部先作相容性試驗，因移除結果取決於實際地材、表面及條件。光看初黏足不足，無法回答拆除有無殘膠或表面受損。試樣應保留用料資訊和代表性停留、拆除紀錄，並用本案表面去驗證，才能約束後續成品作業。",
+    "optionExplanations": [
+      "帶寬相同不能代替實際指定型式",
+      "紙板背不是最後需要保護的地面",
+      "省了本題最關鍵的拆除觀察",
+      "正確：能直接查初貼以外的交屋風險"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ram Board 90 日邊帶規格",
+        "url": "https://www.ramboard.com/wp-content/uploads/2021/07/RB_90DayEdgeTape_SpecSheet.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4559",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4559,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：舊鍍膜易脫保護",
+    "question": "一處原地坪保護區已出現局部舊塗層剝落，邊帶資料說不宜用於有脫落傾向的表面。哪種前置措施較好？",
+    "options": [
+      "把黏帶拉緊，利用拉力將鬆膜固定到交屋",
+      "先記錄剝落，採不直黏該區的核准做法",
+      "加更強初黏帶防止表層繼續剝落",
+      "等膠帶覆蓋缺陷後把地面當成無損記錄"
+    ],
+    "answer": 1,
+    "solution": "鬆動塗層顯示表面黏聚力可能已不足，不能透過更緊或更黏的保護帶推定狀況改善。先留照片和範圍紀錄，可讓撤離時辨明原有缺陷與新損傷；依原廠限制避免直接貼弱面，再協調替代方式，不應讓紙板遮住原本須交接的問題。",
+    "explanation": "鬆動塗層顯示表面黏聚力可能已不足，不能透過更緊或更黏的保護帶推定狀況改善。先留照片和範圍紀錄，可讓撤離時辨明原有缺陷與新損傷；依原廠限制避免直接貼弱面，再協調替代方式，不應讓紙板遮住原本須交接的問題。",
+    "optionExplanations": [
+      "施拉力不是原廠提出的鬆膜修復",
+      "正確：記錄原況並避用在不適表面",
+      "更高初黏不會使舊塗膜恢復完整",
+      "掩蓋缺陷會使後續責任無法分辨"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ram Board 90 日邊帶規格",
+        "url": "https://www.ramboard.com/wp-content/uploads/2021/07/RB_90DayEdgeTape_SpecSheet.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4560",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4560,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：異物封入停檢",
+    "question": "品質巡查在即將鋪板的成品表面發現砂粒，材料沒有明顯水濕。何種流程妥當？",
+    "options": [
+      "先封周邊，再從板上掃地取代覆前清潔",
+      "砂粒留在板下更不會散開，可以直接覆蓋",
+      "增加保護板厚度，等完工再取出粒料",
+      "清除砂粒並確認表面乾淨再鋪板"
+    ],
+    "answer": 3,
+    "solution": "原廠展板前準備包括清除地面灰塵和鬆散粒料。粗粒如果留在下面，板面使用中受踩壓或位移時仍可能磨損完成面，即使上方紙板沒有穿破也不能排除。把清潔作為封閉前的停檢步驟，才能看見真正將被蓋住的部位。",
+    "explanation": "原廠展板前準備包括清除地面灰塵和鬆散粒料。粗粒如果留在下面，板面使用中受踩壓或位移時仍可能磨損完成面，即使上方紙板沒有穿破也不能排除。把清潔作為封閉前的停檢步驟，才能看見真正將被蓋住的部位。",
+    "optionExplanations": [
+      "上方掃除無法清理已封在下面的顆粒",
+      "封在下面不等於不會壓磨",
+      "更厚板不能消除板下砂粒",
+      "正確：先移除可造成夾磨傷的異物"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ram Board 紙板保護工序",
+        "url": "https://www.ramboard.com/blog/how-to-install-ram-board-a-step-by-step-guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4561",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4561,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：金屬短限與日程",
+    "question": "90-Day 邊帶規格對適用金屬表面另說不建議超過 30 日。若日程是第 5 天貼、第 40 天撤除，以日差計算。判讀何者正確？",
+    "options": [
+      "留置 30 日，剛好符合金屬表面建議",
+      "留置 35 日，低於金屬上限 55 日",
+      "留置 35 日，比金屬表面的建議上限多 5 日",
+      "留置 40 日，但仍低於所有表面的統一 90 日"
+    ],
+    "answer": 2,
+    "solution": "本題留置期由粘貼至揭除，應從四十減五，得三十五日。不應直接以工程日序當作在場天數。原廠對金屬有另列較短時間建議，三十五日超出五日；宜修改排程或另選合適方案，而不宜搬用一般名稱中的九十日。",
+    "explanation": "本題留置期由粘貼至揭除，應從四十減五，得三十五日。不應直接以工程日序當作在場天數。原廠對金屬有另列較短時間建議，三十五日超出五日；宜修改排程或另選合適方案，而不宜搬用一般名稱中的九十日。",
+    "optionExplanations": [
+      "把特定上限誤當已計出的留置期",
+      "比較基準應是三十不是九十日",
+      "正確：按日差和特殊基材上限同時核算",
+      "誤把完工日序當膠帶已用時間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ram Board 90 日邊帶規格",
+        "url": "https://www.ramboard.com/wp-content/uploads/2021/07/RB_90DayEdgeTape_SpecSheet.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4562",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4562,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：工地漏液後複檢",
+    "question": "產品頁將成品紙板說成耐溢漏，現場一桶液體濺在一條接縫旁。只把板表面擦乾，能不能判底地一定乾燥？",
+    "options": [
+      "不能；應保留可疑濕板原封以免紀錄散失",
+      "能；只要板表紙印未變色即可判定地面乾燥",
+      "不能；清除後檢查接縫與板下",
+      "能；商品耐漏即保證已裝接縫永不透液"
+    ],
+    "answer": 2,
+    "solution": "商品耐溢漏和施工完成後所有縫、端部在每次溢漏中都沒進液，是不同主張。現場還要保存事件位置並查接縫有沒有失效、板底和基面是否潮濕，再按界面要求更換或恢復保護。不能用正面被抹乾或印紋仍完整推論地面一定無影響。",
+    "explanation": "商品耐溢漏和施工完成後所有縫、端部在每次溢漏中都沒進液，是不同主張。現場還要保存事件位置並查接縫有沒有失效、板底和基面是否潮濕，再按界面要求更換或恢復保護。不能用正面被抹乾或印紋仍完整推論地面一定無影響。",
+    "optionExplanations": [
+      "原封濕板只會延誤處置與查驗",
+      "印色未變不能驗證板底乾燥",
+      "正確：查真正可能滲過的邊與底面",
+      "把商品功能擴大成工地的滴水不漏"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ram Board 官方 FAQ",
+        "url": "https://www.ramboard.com/faq/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4563",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4563,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：切割下承面保護",
+    "question": "要切短已搬到完成地坪上的紙板，施工員打算直接沿原地面按壓裁斷。按原廠說明應如何控制？",
+    "options": [
+      "另設可犧牲背墊裁切，隔離成品",
+      "沿地坪接縫走刀以地材邊作施工導軌",
+      "在成品直接裁，紙板本身就足以隔開刀具",
+      "薄紙板直接裁，厚紙板才須查背墊"
+    ],
+    "answer": 0,
+    "solution": "原廠說明切料時若不是使用可避免傷及下方表面的專用方法，應在紙板和完成面之間設適當的犧牲墊層。尺寸裁得正確只完成一項要求，也要防止切具越過板厚傷及成品。凡刃具可能接觸下表面，不能把原地板或接縫視為裁切工作台。",
+    "explanation": "原廠說明切料時若不是使用可避免傷及下方表面的專用方法，應在紙板和完成面之間設適當的犧牲墊層。尺寸裁得正確只完成一項要求，也要防止切具越過板厚傷及成品。凡刃具可能接觸下表面，不能把原地板或接縫視為裁切工作台。",
+    "optionExplanations": [
+      "正確：有控制切入深度與成品隔離的安排",
+      "地坪接縫不應當裁切導軌",
+      "切割本來就會貫過原紙板",
+      "薄紙板尤其不能自行當刃具阻擋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ram Board 官方 FAQ",
+        "url": "https://www.ramboard.com/faq/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4564",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4564,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：鄰區不同膠材清單",
+    "question": "同一樓層分為地毯、石材及已知相容的覆膜板三區。包工把同一捲邊帶規格統登所有區域，只留「工地標配」。何者更好？",
+    "options": [
+      "以區域大小排序，大片自然能用較黏的帶",
+      "只記紙板厚度，其餘材料分區不需記錄",
+      "同一樓層視為同一種基材，統登已足夠",
+      "分區列認可的帶材或不黏接方案"
+    ],
+    "answer": 3,
+    "solution": "即使保護板可在多個地面使用，其周邊固定可能碰到不同完成面。膠種的相容性和可移除條件需逐區核對，並將板間接縫和與地面接觸的封邊界面分開記載。全樓同一種通用名不但不便驗收，也難追查撤除時某一區是否用錯材料。",
+    "explanation": "即使保護板可在多個地面使用，其周邊固定可能碰到不同完成面。膠種的相容性和可移除條件需逐區核對，並將板間接縫和與地面接觸的封邊界面分開記載。全樓同一種通用名不但不便驗收，也難追查撤除時某一區是否用錯材料。",
+    "optionExplanations": [
+      "面積不能決定對飾面是否相容",
+      "板厚記錄看不出膠帶接觸哪一面",
+      "同樓層並不代表各區材料相同",
+      "正確：把限制連回每個真實完成面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trimaco 保護材防位移工序",
+        "url": "https://trimaco.com/blog/how-do-you-get-trimaco-surface-protection-to-stay-in-place/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4565",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4565,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：折返曲面分片",
+    "question": "平地保護紙須避開一個不能黏貼的立柱基座，樣板上用整幅畫了一個內凹切口。展開後內凹端開始撕裂並延伸到使用區。驗收應先修正何處？",
+    "options": [
+      "保證原全幅只要加重壓住就不會再撕開",
+      "加強把紙板黏在基座正面，略過原禁黏要求",
+      "沿撕裂位置把底面當切割台，成品無須隔開",
+      "調整分片與接縫，基座仍不黏貼"
+    ],
+    "answer": 3,
+    "solution": "保護板在障礙旁要能保持不將成品作為黏著或裁切基材，版型若在內凹角開始撕裂，已不能靠原整幅版型證明耐用。先用可執行的分片定位及適合於板間的接合手法重新試樣，並核對露孔與撕口是否消除，而不是更改被保護介面限制。",
+    "explanation": "保護板在障礙旁要能保持不將成品作為黏著或裁切基材，版型若在內凹角開始撕裂，已不能靠原整幅版型證明耐用。先用可執行的分片定位及適合於板間的接合手法重新試樣，並核對露孔與撕口是否消除，而不是更改被保護介面限制。",
+    "optionExplanations": [
+      "加重沒有驗證新裂口能否受控",
+      "直接黏基座會違反已知限制",
+      "把地面當裁臺可能造成新傷",
+      "正確：在不動禁黏基座的條件下改善分片"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ram Board 紙板保護工序",
+        "url": "https://www.ramboard.com/blog/how-to-install-ram-board-a-step-by-step-guide/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4566",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4566,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：背封帶捲數與禁拼",
+    "question": "三條獨立直縫各長 23 m，一捲接縫帶 50 m，規定同一直縫不能拼兩捲，忽略耗損。最低幾捲？",
+    "options": [
+      "3 捲，因每條必須使用一捲新帶",
+      "4 捲，因需把每條縫分左右兩邊貼",
+      "1 捲，因每條不超過 50 m",
+      "2 捲，一捲完成兩條、另一捲完成一條"
+    ],
+    "answer": 3,
+    "solution": "每條縫的連續帶需二十三公尺，一捲可分成兩段各二十三公尺，且兩段都沒有在單條縫內拼接。三條共需六十九公尺，超過一捲；分成兩捲仍能滿足每條連續的專案約束。禁拼是約束每條的帶段，不是說每條都得新開一捲。",
+    "explanation": "每條縫的連續帶需二十三公尺，一捲可分成兩段各二十三公尺，且兩段都沒有在單條縫內拼接。三條共需六十九公尺，超過一捲；分成兩捲仍能滿足每條連續的專案約束。禁拼是約束每條的帶段，不是說每條都得新開一捲。",
+    "optionExplanations": [
+      "剩餘長度仍足以做第二條完整縫",
+      "沒有左右各貼一次的題設",
+      "一捲無法供三條合計的六十九公尺",
+      "正確：兩條共四十六公尺且各自連續"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ram Board 紙板接縫帶",
+        "url": "https://www.ramboard.com/product/seam-tape/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4567",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4567,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：潮濕與清潔分別查驗",
+    "question": "完成面先擦過，仍有可見濕帶。正式允許使用的邊帶需貼在乾淨乾燥面。這個停檢點怎麼標？",
+    "options": [
+      "清潔起效就一併視為乾燥，可以貼",
+      "趁濕貼能保留相容性紀錄，不必再檢",
+      "清潔已做，乾燥尚未符合，待核對再貼",
+      "紙板先覆住濕區，邊帶後續即可無條件通過"
+    ],
+    "answer": 2,
+    "solution": "原廠的清潔乾燥條件是同時要滿足，不是表面擦過便能推定水氣或濕帶消失。先保留兩項分開的紀錄，等看不到不符合的表面狀態並依核准條件確認後再操作。提前覆蓋會遮住真正需要查的部位，不構成完成乾燥的證明。",
+    "explanation": "原廠的清潔乾燥條件是同時要滿足，不是表面擦過便能推定水氣或濕帶消失。先保留兩項分開的紀錄，等看不到不符合的表面狀態並依核准條件確認後再操作。提前覆蓋會遮住真正需要查的部位，不構成完成乾燥的證明。",
+    "optionExplanations": [
+      "擦過的面仍可能留水",
+      "與原廠要求乾燥面相反",
+      "正確：將已完成工序與未完成條件分列",
+      "遮掉濕區不是核實其乾燥"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ram Board 90 日邊帶規格",
+        "url": "https://www.ramboard.com/wp-content/uploads/2021/07/RB_90DayEdgeTape_SpecSheet.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4568",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4568,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：工序交接局部開封",
+    "question": "完成面局部檢測需打開一小段保護，隔天同區仍有其他工班作業。哪種做法可維持保護的連續性？",
+    "options": [
+      "把所有檢測區記成未拆，依原鋪設簽認",
+      "查看底地後恢復保護並留復位紀錄",
+      "打開後任其保持開口，最後拆除時再確認",
+      "只把散開紙板推近，不恢復交界檢查"
+    ],
+    "answer": 1,
+    "solution": "原始覆蓋合格不能證明後續局部開封仍維持相同的完整性。作業復位宜看底面有沒有引入粒屑，板材是否損壞，重新確認接縫與周邊，並保留實際變更紀錄。這樣下一隊看到的保護狀態才與現況相符，而不是依已失效的原紀錄。",
+    "explanation": "原始覆蓋合格不能證明後續局部開封仍維持相同的完整性。作業復位宜看底面有沒有引入粒屑，板材是否損壞，重新確認接縫與周邊，並保留實際變更紀錄。這樣下一隊看到的保護狀態才與現況相符，而不是依已失效的原紀錄。",
+    "optionExplanations": [
+      "記成未拆會造成紀錄失真",
+      "正確：完整處理打開後新增的未知狀態",
+      "保留開口無法持續保護同區",
+      "靠近不保證接縫與邊線恢復"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trimaco 保護材防位移工序",
+        "url": "https://trimaco.com/blog/how-do-you-get-trimaco-surface-protection-to-stay-in-place/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4569",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4569,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：材料規格的使用層",
+    "question": "採購把 Ram Board 的 42 mil 直接填成 42 mm，並說舊版門腳留縫可即刻扣掉這一尺寸。先改正哪件事？",
+    "options": [
+      "用額定厚度代替所有鋪設搭接處的厚度即可",
+      "先按千分之一英吋換算，再核疊層",
+      "mil 與 mm 是兩種同值縮寫，數字正確",
+      "42 mil 等於 4.2 mm，可直接套裝完總厚"
+    ],
+    "answer": 1,
+    "solution": "原廠用英制千分之一吋表示單層紙板名義厚度。四十二個千分之一吋乘二十五點四毫米每吋，約為一點零七毫米。裝後的局部複疊或接縫帶另會影響淨空，不應在未量實際斷面前，把換算後的單層值套為所有部位厚度。",
+    "explanation": "原廠用英制千分之一吋表示單層紙板名義厚度。四十二個千分之一吋乘二十五點四毫米每吋，約為一點零七毫米。裝後的局部複疊或接縫帶另會影響淨空，不應在未量實際斷面前，把換算後的單層值套為所有部位厚度。",
+    "optionExplanations": [
+      "搭接材與膠帶會改變局部疊厚",
+      "正確：既改正單位也區分單層與實裝",
+      "兩種單位換算係數並非一",
+      "將 mil 位值換算錯誤"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ram Board 官方 FAQ",
+        "url": "https://www.ramboard.com/faq/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4570",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4570,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：帶材揭露順序",
+    "question": "一段邊帶曾在當週重新貼過，旁段則保留原安裝日期。撤除清單只寫全區首次安裝日。如何改善可追溯性？",
+    "options": [
+      "只記紙板到貨日期，不查現場實際使用起點",
+      "各段都改記交屋日，用完工日當作貼帶日",
+      "分段核對施貼及更替日期",
+      "各段都改記最近日期，視為所有膠帶重新貼過"
+    ],
+    "answer": 2,
+    "solution": "可提前或分區撤除的帶材，其名義期限應從實際貼附開始計。若有更換，原段與新段的留置條件可能不同，不能把較新的日期套在舊段上。留下分段及每次更替資訊，才能合理安排揭除順序，也有助於追查某個區段的表面狀態。",
+    "explanation": "可提前或分區撤除的帶材，其名義期限應從實際貼附開始計。若有更換，原段與新段的留置條件可能不同，不能把較新的日期套在舊段上。留下分段及每次更替資訊，才能合理安排揭除順序，也有助於追查某個區段的表面狀態。",
+    "optionExplanations": [
+      "材料到場不等於已經接觸地面",
+      "交屋日期不能代表施貼日",
+      "正確：同時保存真實貼用時間與差異",
+      "會低估仍在場的舊段留置日"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ram Board 90 日邊帶規格",
+        "url": "https://www.ramboard.com/wp-content/uploads/2021/07/RB_90DayEdgeTape_SpecSheet.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4571",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4571,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：自黏薄膜不跨品類",
+    "question": "同一廠商的藍色自黏硬地面薄膜產品頁適用於若干非孔隙硬面，並明載不推薦木地板。工班希望同呈藍色即可和其他木地板保護材互換。怎麼判？",
+    "options": [
+      "薄膜先貼到未完成木地板，可自動避開限制",
+      "查指定品項可用的基材，不靠顏色",
+      "顏色相同代表膠材已確認可用所有表面",
+      "只要木地板有亮光，就等同於硬質非孔面可用"
+    ],
+    "answer": 1,
+    "solution": "薄膜外觀顏色不會決定膠材與地面的接觸反應。廠商這款產品明確區分適合表面，並不建議用於木地板，即使眼看光滑也不能推定可用。宜將材質及品名逐一配對，按正式資料選其他符合木地板條件的保護用品，不可自行跨品類。",
+    "explanation": "薄膜外觀顏色不會決定膠材與地面的接觸反應。廠商這款產品明確區分適合表面，並不建議用於木地板，即使眼看光滑也不能推定可用。宜將材質及品名逐一配對，按正式資料選其他符合木地板條件的保護用品，不可自行跨品類。",
+    "optionExplanations": [
+      "施工狀態未完成不使用途限制失效",
+      "正確：以該型明示用法辨識貨件",
+      "顏色不是相容性證明",
+      "外觀看起來光亮不推翻不推薦事項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Protective Products 地面保護材 FAQ",
+        "url": "https://www.protectiveproducts.com/floor-protection-faq.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4572",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4572,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：階段撤換耗量",
+    "question": "同一走道兩段各鋪 12 m² 保護板。第一階段兩段都必須先鋪，第二階段一段受污染全換，一段保留；材料用量另預留 4 m²。按專案計最低備料多少？",
+    "options": [
+      "40 m²",
+      "36 m²",
+      "28 m²",
+      "52 m²"
+    ],
+    "answer": 0,
+    "solution": "初鋪兩段共二十四平方公尺，第二階段只換一段而增加十二，再加題定四平方公尺備品，所以最低四十平方公尺。不能只用完工當下一次覆蓋面積當成全工期消耗，也不能把保留區算成重複報廢。分段更新可對照保護狀態紀錄與材料清冊。",
+    "explanation": "初鋪兩段共二十四平方公尺，第二階段只換一段而增加十二，再加題定四平方公尺備品，所以最低四十平方公尺。不能只用完工當下一次覆蓋面積當成全工期消耗，也不能把保留區算成重複報廢。分段更新可對照保護狀態紀錄與材料清冊。",
+    "optionExplanations": [
+      "正確：工期用量完整計入初鋪、換板及備品",
+      "尚未納入指定備品",
+      "僅兼顧初鋪和備品，漏掉換板",
+      "錯算第二階段兩區全部更換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trimaco 保護材防位移工序",
+        "url": "https://trimaco.com/blog/how-do-you-get-trimaco-surface-protection-to-stay-in-place/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4573",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4573,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：透明材與驗收視窗",
+    "question": "供貨照片看得透薄膜，工地主張可用目視隔著膜驗地面的接觸痕跡，不用依已核准的小樣拆驗。應如何判？",
+    "options": [
+      "看得見原色就可確定揭膜一定無膠痕",
+      "透明越高越能保證施工後零刮痕",
+      "仍須拆驗相容試樣的接觸表面",
+      "只檢查薄膜本身是否透明，不再做底面查驗"
+    ],
+    "answer": 2,
+    "solution": "透過透明保護材可以發現某些外觀異常，但膠邊與飾面的變化、細小壓痕及撤除後是否留膠，可能在覆蓋狀態無法看清。具保護功能與適用基材的聲明也不是工地拆驗結果，若試樣計畫原定要清楚揭除檢查，應照樣完成並記錄。",
+    "explanation": "透過透明保護材可以發現某些外觀異常，但膠邊與飾面的變化、細小壓痕及撤除後是否留膠，可能在覆蓋狀態無法看清。具保護功能與適用基材的聲明也不是工地拆驗結果，若試樣計畫原定要清楚揭除檢查，應照樣完成並記錄。",
+    "optionExplanations": [
+      "視色無法顯示可能殘膠",
+      "透光與機械損傷沒有必然關係",
+      "正確：區分使用期巡視與移除後驗收",
+      "只看薄膜不能驗收真正的成品地面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Protective Products 地面保護材 FAQ",
+        "url": "https://www.protectiveproducts.com/floor-protection-faq.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4574",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4574,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：端向尖角翹起",
+    "question": "人員沿長向行走，現場發現短邊一角從搭接線方向掀起；縱縫表觀正常。查驗應怎麼分區？",
+    "options": [
+      "把行走方向箭頭改成反向就不必處理翹角",
+      "查短端與交會角，不能只復查原先的長縫",
+      "短邊區只有較小面積，不列巡檢範圍",
+      "將長縫加一層帶，即可略過已見短端"
+    ],
+    "answer": 1,
+    "solution": "保護面內除了縱向板間線，還有裁短後的橫向接頭及其交角。局部起翹於短端，不能靠長縫照片確認該處狀態。應沿實際踩踏和推行路徑查看每個可能受力入口，先恢復接頭連續和貼合，避免延伸鬆脫或使下面成品失去遮護。",
+    "explanation": "保護面內除了縱向板間線，還有裁短後的橫向接頭及其交角。局部起翹於短端，不能靠長縫照片確認該處狀態。應沿實際踩踏和推行路徑查看每個可能受力入口，先恢復接頭連續和貼合，避免延伸鬆脫或使下面成品失去遮護。",
+    "optionExplanations": [
+      "改標示不會讓翹角恢復貼平",
+      "正確：在真正失效位置及相鄰角位補驗",
+      "面積小也可能是進入縫的起點",
+      "加貼正常的長縫略過已知缺陷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trimaco 保護材防位移工序",
+        "url": "https://trimaco.com/blog/how-do-you-get-trimaco-surface-protection-to-stay-in-place/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4575",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4575,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：露邊面積與責任照片",
+    "question": "油漆工將卸料區照片標成「全覆蓋」，照片卻未取到兩邊臨牆各 0.1 m；此兩帶也屬指定保護面。採什麼補查？",
+    "options": [
+      "補拍牆邊覆蓋範圍並記錄位置日期",
+      "先宣告兩側損傷一定出自上一工班",
+      "只拍作業區中央大面，照片有紙板即可",
+      "以到場板材總面積代替是否覆蓋指定邊線的證據"
+    ],
+    "answer": 0,
+    "solution": "材料進場量與中央有覆蓋只能證明局部作業，不能回答牆邊兩帶有沒有被保護。應依專案輪廓留可判讀的全區及局部照片，必要時有比例尺與位置標記。發現露邊也應先記真實狀態和交接時間，沒有證據不能推定是誰造成。",
+    "explanation": "材料進場量與中央有覆蓋只能證明局部作業，不能回答牆邊兩帶有沒有被保護。應依專案輪廓留可判讀的全區及局部照片，必要時有比例尺與位置標記。發現露邊也應先記真實狀態和交接時間，沒有證據不能推定是誰造成。",
+    "optionExplanations": [
+      "正確：使影像能驗證實際覆蓋邊界",
+      "無事實時不可先分派損傷責任",
+      "拍中央仍不包含待查邊帶",
+      "板材數量不表示鋪在哪一面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trimaco 保護材防位移工序",
+        "url": "https://trimaco.com/blog/how-do-you-get-trimaco-surface-protection-to-stay-in-place/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4576",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4576,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：中間停工與產品貯存",
+    "question": "兩箱 90-Day 邊帶均未開封，製造商規格另寫建議購後一年內使用。工地清冊有人把未使用儲存期限和貼上後九十日合成同一個限期。怎麼更正？",
+    "options": [
+      "分列庫存期限與施貼後留置期限",
+      "把兩期限相加作可貼期限，不檢查貼用狀態",
+      "九十日是未開封貯存時間，貼後可留一年",
+      "一年代表貼上後的保證期，九十日不再有用"
+    ],
+    "answer": 0,
+    "solution": "原廠的購後多久使用是備料及產品狀態管理，施貼後多久拆除則管理與成品接觸的時間，兩者起算事件不一樣。對實際已施貼部分仍應依基材限制核算；庫存尚未用不代表施貼後日期已開始，兩段期限也不能任意相加或交換。",
+    "explanation": "原廠的購後多久使用是備料及產品狀態管理，施貼後多久拆除則管理與成品接觸的時間，兩者起算事件不一樣。對實際已施貼部分仍應依基材限制核算；庫存尚未用不代表施貼後日期已開始，兩段期限也不能任意相加或交換。",
+    "optionExplanations": [
+      "正確：保留兩套起算條件與使用情境",
+      "期限用途不同，並非可以加總",
+      "將庫存和完成面接觸時間顛倒",
+      "錯將購後建議視為貼用保證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ram Board 90 日邊帶規格",
+        "url": "https://www.ramboard.com/wp-content/uploads/2021/07/RB_90DayEdgeTape_SpecSheet.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4577",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4577,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：不同班次材料去向",
+    "question": "日班簽領接縫帶和邊帶各一批，夜班施工照片只看得到邊帶包裝，未確認實際於板間用哪卷。批次驗收怎麼改善？",
+    "options": [
+      "明天改拍同色新卷，補作昨夜已用證據",
+      "核對用料標籤、施工位置及留樣",
+      "以剩卷最短的一卷當全部用料，無須看位置",
+      "以照片有品牌即可判全部接口已使用正確產品"
+    ],
+    "answer": 1,
+    "solution": "同廠帶材可用在不同的真實接觸界面，證明有哪一款進場而沒有把它連到使用區域，仍不能判斷是否在正確位置施工。留樣和領料資訊要與現場分段相連，如補拍只能取得當下狀態，也應據實說明，而不能補造已完成的過程證據。",
+    "explanation": "同廠帶材可用在不同的真實接觸界面，證明有哪一款進場而沒有把它連到使用區域，仍不能判斷是否在正確位置施工。留樣和領料資訊要與現場分段相連，如補拍只能取得當下狀態，也應據實說明，而不能補造已完成的過程證據。",
+    "optionExplanations": [
+      "事後另拍新卷不能證明前日用料",
+      "正確：把證據從品牌追溯到真正使用界面",
+      "剩料量不能分辨何處用了哪一款",
+      "同一品牌不能代表兩種帶材同用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ram Board 紙板接縫帶",
+        "url": "https://www.ramboard.com/product/seam-tape/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4578",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4578,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：搭接抬高與臨時操作",
+    "question": "一段成品保護在無搭接處實測高 1.1 mm，重疊區連帶局部高 2.6 mm。依專案相鄰活動家具的臨時容許淨空 2.3 mm，哪項記錄正確？",
+    "options": [
+      "重疊區可過，單層區超出淨空 0.3 mm",
+      "兩區均可過，按單層厚度 1.1 mm 查即可",
+      "兩區平均高 1.85 mm，故皆可過",
+      "單層區可過，重疊區高出核准的活動淨空 0.3 mm"
+    ],
+    "answer": 3,
+    "solution": "與活動構件相交的地方要看接近處實裝的最大疊高，不宜以單層名義厚度或兩處平均代替。此例單層低於二點三，重疊為二點六而超過零點三。應記錄問題的確切位置，按核准保護做法調整搭接布置或操作安排，不任意降低成品構件。",
+    "explanation": "與活動構件相交的地方要看接近處實裝的最大疊高，不宜以單層名義厚度或兩處平均代替。此例單層低於二點三，重疊為二點六而超過零點三。應記錄問題的確切位置，按核准保護做法調整搭接布置或操作安排，不任意降低成品構件。",
+    "optionExplanations": [
+      "兩區測試結論正好對調",
+      "未計重疊的額外高度",
+      "平均不能改變已知局部超量",
+      "正確：取實際局部厚度逐區比較"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ram Board 官方 FAQ",
+        "url": "https://www.ramboard.com/faq/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4579",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4579,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪臨時保護：成品先後施工條件",
+    "question": "一區已獲允許覆板，隔壁近期追加修補舊塗層，原覆蓋核可紀錄未包含補修段。第二班問是否能把舊批核可沿用到整片。怎麼判？",
+    "options": [
+      "全部採相同完成日期，以便一次簽核",
+      "同牌號塗料就推定所有區域同時可覆",
+      "保留已核可區紀錄，對新增補修界面重核放行",
+      "只要跨區用一片板，補修處可沿用已核可條件"
+    ],
+    "answer": 2,
+    "solution": "地面的保護相容性與覆蓋時點跟實際表面狀態及施工批次有關。新增修補不會因位在原批准樓層就具有相同養護條件。應分界記錄已核可區及待確認區，核對補修材料及其交接工序後才延伸保護，而不宜將紙板跨區視為已批准。",
+    "explanation": "地面的保護相容性與覆蓋時點跟實際表面狀態及施工批次有關。新增修補不會因位在原批准樓層就具有相同養護條件。應分界記錄已核可區及待確認區，核對補修材料及其交接工序後才延伸保護，而不宜將紙板跨區視為已批准。",
+    "optionExplanations": [
+      "合併日期會失去真實資訊",
+      "牌號同也可能處於不同施工狀態",
+      "正確：把既有核可限制在原條件並查新面層",
+      "一片板只是覆蓋方式，非相容性的證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trimaco 保護材防位移工序",
+        "url": "https://trimaco.com/blog/how-do-you-get-trimaco-surface-protection-to-stay-in-place/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3496",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3496,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/集熱與排風路徑",
+    "question": "一間無機械送排風的展間擬用外牆太陽煙囪抽排室內空氣。圖示有受日照的吸收面、沿高度的氣道及頂端排口。何者是正常受照且流路暢通時的主要機制？",
+    "options": [
+      "把受熱氣道封閉後靠玻璃向室內排氣",
+      "只用玻璃自身吸水時的壓差抽風",
+      "吸收面加熱氣道空氣，浮升促使排風",
+      "玻璃直接把日射轉成排風馬達電量"
+    ],
+    "answer": 2,
+    "solution": "太陽輻射使吸收面升溫，再由吸收面向氣道空氣傳熱。若排口及補氣路徑可用，較熱的氣柱可產生浮力壓差，協助室內空氣經煙囪排出。這種通風驅動不必先把日照轉成電能，也不等於吸收面直接把熱送入室內。",
+    "explanation": "太陽輻射使吸收面升溫，再由吸收面向氣道空氣傳熱。若排口及補氣路徑可用，較熱的氣柱可產生浮力壓差，協助室內空氣經煙囪排出。這種通風驅動不必先把日照轉成電能，也不等於吸收面直接把熱送入室內。",
+    "optionExplanations": [
+      "封閉流路會妨礙出氣。",
+      "玻璃吸水不是此處的通風驅動。",
+      "正確：指出先熱交換再產生浮升的路徑。",
+      "題目沒有光電或排風馬達。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 24.2 Engineering Reference：區域太陽煙囪氣道及流量模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=1700"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3497",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3497,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/補氣與排氣成對",
+    "question": "小教室上午試用太陽煙囪。整修後將主要外氣補氣口關死，其他外殼縫也近乎氣密；煙囪熱端已達原測試溫度。此刻不宜只依什麼預期原本的排氣量？",
+    "options": [
+      "重新判定的完整空氣流路",
+      "補氣開口壓差實測",
+      "不變的煙囪吸收面溫度",
+      "重新量到的各出入口流量"
+    ],
+    "answer": 2,
+    "solution": "吸收面達到原溫並不保證室內排氣量不變。穩定排氣需要有補充空氣進入室內，若補氣路徑被封，即使集熱條件近似，整體阻力及分配仍會改變。應確認補氣來處、開口狀態與同時量到的流量。",
+    "explanation": "吸收面達到原溫並不保證室內排氣量不變。穩定排氣需要有補充空氣進入室內，若補氣路徑被封，即使集熱條件近似，整體阻力及分配仍會改變。應確認補氣來處、開口狀態與同時量到的流量。",
+    "optionExplanations": [
+      "重查流路是必要的診斷而非錯誤假設。",
+      "量測壓差有助識別補氣受限現象。",
+      "正確：相同熱端溫度未保留原補氣條件。",
+      "直接測量有助檢核實際更新後的運轉。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 24.2 Engineering Reference：區域太陽煙囪氣道及流量模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=1700"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3498",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3498,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/單一試驗換氣率",
+    "question": "一間試驗房體積 45 m³；排口測得穩定對外流量 0.075 m³/s，且新風補充與排出相等。只求這條路徑換算的名義每小時換氣次數。",
+    "options": [
+      "3.00 次/h",
+      "16.67 次/h",
+      "6.00 次/h",
+      "1.67 次/h"
+    ],
+    "answer": 2,
+    "solution": "先將每秒排風零點零七五立方公尺乘三千六百秒，得到每小時二百七十立方公尺。再除房間體積四十五立方公尺，得到每小時六次。此數僅是已知室外補氣與排氣相等時的名義換氣倍數，不能表示每個座位有同樣氣流。",
+    "explanation": "先將每秒排風零點零七五立方公尺乘三千六百秒，得到每小時二百七十立方公尺。再除房間體積四十五立方公尺，得到每小時六次。此數僅是已知室外補氣與排氣相等時的名義換氣倍數，不能表示每個座位有同樣氣流。",
+    "optionExplanations": [
+      "不是所給排風與房間體積的比值。",
+      "不符合排風流量和房間體積組合。",
+      "正確：換成每小時流量後除房間容積。",
+      "未正確換成每小時的通過量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "《Experimental investigations on solar chimney for room ventilation》原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X05003014"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3499",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3499,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/反推開口流速",
+    "question": "煙囪排口自由面積經量測為 0.12 m²，採可信的截面面積平均出流速度 0.65 m/s。忽略局部短時回流，該口對外體積流量是多少？",
+    "options": [
+      "120.0 L/s",
+      "65.0 L/s",
+      "46.8 L/s",
+      "78.0 L/s"
+    ],
+    "answer": 3,
+    "solution": "通過一個截面的體積流量為正向速度對面積的積分；已給同一自由截面的平均速度時，可直接乘自由面積。零點一二乘零點六五等於每秒零點零七八立方公尺，換成每秒七十八公升。若速度僅是中央單點讀值，則不能直接視為截面平均。",
+    "explanation": "通過一個截面的體積流量為正向速度對面積的積分；已給同一自由截面的平均速度時，可直接乘自由面積。零點一二乘零點六五等於每秒零點零七八立方公尺，換成每秒七十八公升。若速度僅是中央單點讀值，則不能直接視為截面平均。",
+    "optionExplanations": [
+      "這只把面積數字換了尺度，未乘速度。",
+      "速度不能單靠移小數點換成公升每秒。",
+      "與自由面積和平均速度的乘積不符。",
+      "正確：面積乘平均速度，再換單位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "《Experimental investigations on solar chimney for room ventilation》原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X05003014"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3500",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3500,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/分支模型的輸入角色",
+    "question": "EnergyPlus 的簡化太陽煙囪模型中，甲、乙區的相對進氣分配比明列 2:3。若這一運轉點的煙囪總流量為 0.20 m³/s，按題給比例應分派多少？",
+    "options": [
+      "甲 0.12、乙 0.08 m³/s",
+      "甲 0.08、乙 0.12 m³/s",
+      "甲 0.10、乙 0.10 m³/s",
+      "甲 0.04、乙 0.16 m³/s"
+    ],
+    "answer": 1,
+    "solution": "題示相對分配是輸入條件，歸一化後甲取五分之二、乙取五分之三。用總流量分別相乘得到零點零八及零點一二立方公尺每秒，合計仍等於煙囪總流量。這項算式沒有證明真實房間會自動產生相同比例，實際流量仍需驗證。",
+    "explanation": "題示相對分配是輸入條件，歸一化後甲取五分之二、乙取五分之三。用總流量分別相乘得到零點零八及零點一二立方公尺每秒，合計仍等於煙囪總流量。這項算式沒有證明真實房間會自動產生相同比例，實際流量仍需驗證。",
+    "optionExplanations": [
+      "甲乙比例位置顛倒。",
+      "正確：將兩分配比歸一化後乘總量。",
+      "兩區平均與二比三不符。",
+      "未按題設分支比相乘。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 24.2 Engineering Reference：區域太陽煙囪氣道及流量模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=1700"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3501",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3501,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/氣道溫度分層",
+    "question": "一支受日照的試驗氣道，上端空氣溫度明顯高於下端。圖說只用上端感測值當作「全道均溫」以估浮力。哪個重核最直接？",
+    "options": [
+      "將吸收板最熱點當成整段的空氣溫度",
+      "量取不同高度氣溫，再檢視整段平均假設",
+      "只算最高樓層的牆體傳熱係數",
+      "改用氣道表面紅外線數值代替全部氣溫"
+    ],
+    "answer": 1,
+    "solution": "浮力估算需要氣柱沿程空氣密度或對應溫度。日照氣道可能因吸收面逐段供熱而有垂直梯度，單取上端熱值不代表整條氣柱平均，更不能以面板表面溫度取代空氣。應比較沿高度實測資料與計算近似值。",
+    "explanation": "浮力估算需要氣柱沿程空氣密度或對應溫度。日照氣道可能因吸收面逐段供熱而有垂直梯度，單取上端熱值不代表整條氣柱平均，更不能以面板表面溫度取代空氣。應比較沿高度實測資料與計算近似值。",
+    "optionExplanations": [
+      "表面高點不是空氣平均。",
+      "正確：可確認溫度梯度，以及代表均值的有效性。",
+      "牆體熱傳參數沒有描述沿高氣柱。",
+      "紅外線表面溫度與氣柱溫度不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 24.2 Engineering Reference：區域太陽煙囪氣道及流量模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=1700"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3502",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3502,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/現場遮蔭對照",
+    "question": "同一館舍的太陽煙囪改造後出流增加，但新一輪量測時原本遮住吸收面的鄰棟陰影恰好消失。想識別改造本身的影響，何者最適當？",
+    "options": [
+      "只按兩次測試使用同一排口就比較",
+      "只以改造後最高出流作為原改造效益",
+      "以兩次氣象站日總量取代逐時記錄",
+      "配對吸收面實際受照、風況與開口狀態"
+    ],
+    "answer": 3,
+    "solution": "太陽煙囪受立面日照驅動，鄰棟陰影變化可能先改變吸收熱，不需改造就能影響出流。比較應記錄受照面實際輻照度及氣流邊界，如風況、補氣和排口狀態，再用相近工況配對，以免將天氣或遮蔭效果誤認成改造效果。",
+    "explanation": "太陽煙囪受立面日照驅動，鄰棟陰影變化可能先改變吸收熱，不需改造就能影響出流。比較應記錄受照面實際輻照度及氣流邊界，如風況、補氣和排口狀態，再用相近工況配對，以免將天氣或遮蔭效果誤認成改造效果。",
+    "optionExplanations": [
+      "同排口仍不能固定日照和風。",
+      "最高單筆無法區分改造與其他變因。",
+      "日總量無法識別測試時立面的遮蔭。",
+      "正確：讓主要熱源和通風邊界可比較。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "《Experimental investigations on solar chimney for room ventilation》原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X05003014"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3503",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3503,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/日照失去的控制假設",
+    "question": "午間試驗顯示太陽煙囪可達高排風。管理方想依此取消夜間與陰雨條件的最低換氣檢討。哪一項是合理的評估順序？",
+    "options": [
+      "先補測低日照與夜間工況，再確認必要備援",
+      "用外牆顏色決定夜間換氣率",
+      "把午間最大值當成全天最低值",
+      "只在夜間調亮室內照明便可保證原氣流"
+    ],
+    "answer": 0,
+    "solution": "午間受照性能只證明該工況的出流。夜間和陰雨時，太陽加熱弱，風力、餘熱及背景溫差都可能與日間不同，究竟仍有多少通風應另行確認；有換氣要求時，要檢核低驅動工況與備援，不應用極佳工況保證全年。",
+    "explanation": "午間受照性能只證明該工況的出流。夜間和陰雨時，太陽加熱弱，風力、餘熱及背景溫差都可能與日間不同，究竟仍有多少通風應另行確認；有換氣要求時，要檢核低驅動工況與備援，不應用極佳工況保證全年。",
+    "optionExplanations": [
+      "正確：補測設計上可能最弱的時段和補救安排。",
+      "牆色不足以知道夜間熱壓和氣流。",
+      "高值不能成為最小值證據。",
+      "一般室內燈不是已驗證的太陽煙囪加熱來源。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "《Experimental investigations on solar chimney for room ventilation》原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X05003014"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3504",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3504,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/熱收支指標",
+    "question": "教學試片吸收面有效面積 2.4 m²，平面入射日照 500 W/m²，短波吸收率 0.75。只求吸收面的短波吸收功率，不計其後對空氣、玻璃或戶外的傳熱分配。",
+    "options": [
+      "300 W",
+      "900 W",
+      "1,200 W",
+      "600 W"
+    ],
+    "answer": 1,
+    "solution": "乘入射輻照度與受照面積得到整片一千二百瓦入射功率。以四分之三被吸收得九百瓦。這是材料收到的短波能量率，而不是煙囪傳給氣流的顯熱率；兩者之差受表面熱交換、散熱及試件蓄熱影響。",
+    "explanation": "乘入射輻照度與受照面積得到整片一千二百瓦入射功率。以四分之三被吸收得九百瓦。這是材料收到的短波能量率，而不是煙囪傳給氣流的顯熱率；兩者之差受表面熱交換、散熱及試件蓄熱影響。",
+    "optionExplanations": [
+      "這一數值是未由吸收面吸收的入射份額。",
+      "正確：先求總入射功率，再乘吸收率。",
+      "入射量尚未扣除未吸收份額。",
+      "與題示有效面積及吸收比例不符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 24.2 Engineering Reference：區域太陽煙囪氣道及流量模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=1700"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3505",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3505,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/流體獲熱比",
+    "question": "某段氣道穩態量得空氣質量流率 0.12 kg/s，平均進、出口分別 25、35°C；比熱取 1.00 kJ/(kg·K)。當時吸收面短波吸收 2.0 kW。以題設比值「氣流顯熱增加／吸收功率」表示，溫升利用比例為何？",
+    "options": [
+      "60%",
+      "40%",
+      "12%",
+      "100%"
+    ],
+    "answer": 0,
+    "solution": "在題設的穩態乾空氣近似中，空氣得到的顯熱是質量流率、比熱和溫升相乘，即零點一二乘一再乘十，得到一點二千瓦。除以二千瓦吸收功率是百分之六十。分子不是抽出空氣原本已有的全部焓，也不等於整棟空調節能。",
+    "explanation": "在題設的穩態乾空氣近似中，空氣得到的顯熱是質量流率、比熱和溫升相乘，即零點一二乘一再乘十，得到一點二千瓦。除以二千瓦吸收功率是百分之六十。分子不是抽出空氣原本已有的全部焓，也不等於整棟空調節能。",
+    "optionExplanations": [
+      "正確：空氣獲得的一點二千瓦除以二。",
+      "這是吸收功率未計入氣流的份額。",
+      "把質量流率的數字直接視為比例。",
+      "未分開吸收熱和氣流實收的熱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 24.2 Engineering Reference：區域太陽煙囪氣道及流量模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=1700"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3506",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3506,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/阻力與日射的區別",
+    "question": "排出口為防落葉加上細密網後，吸收面受照沒有下降，氣道出流卻減少。最先可針對哪一項比較？",
+    "options": [
+      "增加室內溫度計數量，不查排口",
+      "新舊排口配件的自由面積與流動阻力",
+      "以網的外框面積推定開孔完全相等",
+      "只比較吸收板顏色的電腦畫面"
+    ],
+    "answer": 1,
+    "solution": "太陽煙囪的總流量由熱驅動與各處阻力共同決定。網框尺寸雖可維持，網孔與開口有效通過面積仍會改變，還可能有額外局部壓損。先重查密網前後的壓差及開口特性，可以分辨出口阻力是否抵銷原本驅動。",
+    "explanation": "太陽煙囪的總流量由熱驅動與各處阻力共同決定。網框尺寸雖可維持，網孔與開口有效通過面積仍會改變，還可能有額外局部壓損。先重查密網前後的壓差及開口特性，可以分辨出口阻力是否抵銷原本驅動。",
+    "optionExplanations": [
+      "增加測溫不直接檢查新裝網構。",
+      "正確：是出流改變但日照不變時的直接變因。",
+      "外框同尺寸不能代表可通過面積。",
+      "色樣不量測排氣構造的壓損。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "《Experimental investigations on solar chimney for room ventilation》原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X05003014"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3507",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3507,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/出流反向的觀測",
+    "question": "立面某風況下，示蹤證實煙囪頂部間歇有流入；設計計算只列正向平均出流。查驗紀錄以下哪種處理能保存真正的通風資訊？",
+    "options": [
+      "維持感測方向並分列各時段及方向的流量",
+      "用數值絕對值平均後全計為排風",
+      "只留中午順流，其他當作協議誤差",
+      "把反向筆數直接當成外氣體積"
+    ],
+    "answer": 0,
+    "solution": "同一開口在變動風壓或熱壓下可能有方向變化。若把反向數值取絕對值當成排風，就會把進入和排出混記，也不能查逆流發生在哪些外部條件。保留時間、方向與流量，才能計算淨流並判讀是否需求額外控制。",
+    "explanation": "同一開口在變動風壓或熱壓下可能有方向變化。若把反向數值取絕對值當成排風，就會把進入和排出混記，也不能查逆流發生在哪些外部條件。保留時間、方向與流量，才能計算淨流並判讀是否需求額外控制。",
+    "optionExplanations": [
+      "正確：具有符號和時間的紀錄保留氣流方向。",
+      "會把實際流入也當成流出。",
+      "選取順流資料會造成偏誤。",
+      "次數不含持續時間及各次流量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "《Experimental investigations on solar chimney for room ventilation》原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X05003014"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3508",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3508,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/排口分期淨量",
+    "question": "以向室外為正，某排口連續前 10 分鐘流量 ＋0.10 m³/s，後 5 分鐘為 −0.04 m³/s，皆可按段視作恆定。這 15 分鐘經該口的淨排氣體積為何？",
+    "options": [
+      "72 m³",
+      "48 m³",
+      "60 m³",
+      "12 m³"
+    ],
+    "answer": 1,
+    "solution": "先把兩段持續時間換成秒。正段六百秒乘零點一為六十立方公尺，後段三百秒乘負零點零四為負十二立方公尺。正負相加得四十八立方公尺，代表該口的淨排氣而非總通過量。",
+    "explanation": "先把兩段持續時間換成秒。正段六百秒乘零點一為六十立方公尺，後段三百秒乘負零點零四為負十二立方公尺。正負相加得四十八立方公尺，代表該口的淨排氣而非總通過量。",
+    "optionExplanations": [
+      "把反向量也按正向加總。",
+      "正確：正段六十減掉反向十二。",
+      "忽略了反向流入時間段。",
+      "只計了反向流入量的大小。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 24.2 Engineering Reference：區域太陽煙囪氣道及流量模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=1700"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3509",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3509,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/採暖牆與排風邊界",
+    "question": "同一展示圖畫出兩套日射氣道。甲把加熱空氣送回房間供暖；乙從房間吸氣後把暖氣送到屋外。何者是乙被當成通風煙囪的關鍵？",
+    "options": [
+      "熱空氣是否沿排風路徑離開建築",
+      "玻璃是否使用同一尺寸",
+      "兩套的外觀是否都有空氣層",
+      "吸收表面是否有相同色相"
+    ],
+    "answer": 0,
+    "solution": "被動採暖與通風設備可能都使用日射加熱面及空氣層，但它們的連接方式和目標有差異。通風煙囪在題設是將房內空氣經氣道向外排，並需要新氣補入；再循環採暖會把暖空氣送回室內，不能算作同一股對外排氣。",
+    "explanation": "被動採暖與通風設備可能都使用日射加熱面及空氣層，但它們的連接方式和目標有差異。通風煙囪在題設是將房內空氣經氣道向外排，並需要新氣補入；再循環採暖會把暖空氣送回室內，不能算作同一股對外排氣。",
+    "optionExplanations": [
+      "正確：用空氣最終流向區分兩種系統用途。",
+      "玻璃尺寸無法判定換氣還是循環。",
+      "外觀同有空氣層並不代表用途相同。",
+      "色相不能區分氣流的連通。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ong、Chow，《Performance of a solar chimney》原始研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X03001142"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3510",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3510,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/空氣更新與冷量",
+    "question": "某時段太陽煙囪確實提高室內排氣。補入的新風比室內更熱，含濕量也較高。就這股外氣的熱濕影響，哪項結論合理？",
+    "options": [
+      "換氣增加仍可能增加冷房與除濕負荷",
+      "室內外溫濕條件不必列入比較",
+      "排氣量一增加就能同時冷卻並除濕",
+      "煙囪吸收的日射量等於室內冷負荷降低"
+    ],
+    "answer": 0,
+    "solution": "換氣率描述空氣更新，不等同於去除顯熱或水分。若補入空氣比室內熱且潮濕，要維持原室內條件，外氣可能增加需處理的顯熱與潛熱。判斷是否可替代空調，必須同時看室外狀態、室內需求和實際送排流量。",
+    "explanation": "換氣率描述空氣更新，不等同於去除顯熱或水分。若補入空氣比室內熱且潮濕，要維持原室內條件，外氣可能增加需處理的顯熱與潛熱。判斷是否可替代空調，必須同時看室外狀態、室內需求和實際送排流量。",
+    "optionExplanations": [
+      "正確：同時區分通風量、顯熱及含濕量。",
+      "室內外狀態是估算熱濕影響的必要資訊。",
+      "較熱較濕的外氣不必然冷卻去濕。",
+      "吸收熱與室內空調負荷的邊界不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 24.2 Engineering Reference：區域太陽煙囪氣道及流量模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=1700"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3511",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3511,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/氣道幾何與相關性",
+    "question": "一份單一太陽煙囪試驗中較寬氣道帶來較大流量，同時受照面及排口也被加大。若設計者只想知道「氣道淨深」的獨立效果，應如何補強證據？",
+    "options": [
+      "先把量到的流量除以原本房間容積",
+      "以較大的那組直接認定淨深一定是唯一原因",
+      "比較試驗使用的建築顏色是否相近",
+      "維持其餘主要尺度及工況，另作只改深度的比較"
+    ],
+    "answer": 3,
+    "solution": "既有試驗同時改變氣道深度、吸收面及排口，這些都可能影響熱交換、浮力或通過能力。較大流量是一組系統結果，不能把差異全部歸給深度單一因素。要辨識獨立影響，需控制其他變因，並在清楚範圍內比較多組深度結果。",
+    "explanation": "既有試驗同時改變氣道深度、吸收面及排口，這些都可能影響熱交換、浮力或通過能力。較大流量是一組系統結果，不能把差異全部歸給深度單一因素。要辨識獨立影響，需控制其他變因，並在清楚範圍內比較多組深度結果。",
+    "optionExplanations": [
+      "改表示成換氣率不會消除變因。",
+      "從同時變動的實驗不能歸因單一原因。",
+      "建物顏色不足以控制幾何和熱邊界。",
+      "正確：隔離欲判定的幾何變因。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "《Experimental investigations on solar chimney for room ventilation》原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X05003014"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3512",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3512,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/局部風速與全室",
+    "question": "班級討論太陽煙囪試驗，已知道屋頂排氣總量達計畫值，但後排有學生覺得滯悶。若要查室內氣流分布，哪個補測可直接回答？",
+    "options": [
+      "比較吸收玻璃的寬度是否一致",
+      "把各座位風速硬設成同一排口速度",
+      "在煙囪最高截面再量一次總風量",
+      "座席區分點量測風速並確認補氣到排口路徑"
+    ],
+    "answer": 3,
+    "solution": "整體排氣達標只能說明有多少氣流離開。在室內可能有短路或偏流，佔用區各座位風速未必達到同樣程度。確認補氣路徑並在代表座位及高度做多點量測，才能判讀局部滯悶，不能拿單一排口總量替代。",
+    "explanation": "整體排氣達標只能說明有多少氣流離開。在室內可能有短路或偏流，佔用區各座位風速未必達到同樣程度。確認補氣路徑並在代表座位及高度做多點量測，才能判讀局部滯悶，不能拿單一排口總量替代。",
+    "optionExplanations": [
+      "玻璃尺寸不能取代實際速度分布。",
+      "不同位置的空氣速度受局部流場影響。",
+      "總量重測仍不足以說明座席位置。",
+      "正確：針對佔用區的分布及可能氣流短路。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "《Natural ventilation performance of classroom with solar chimney system》現地教室研究",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378778812002976"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3513",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3513,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/模型與外氣去向",
+    "question": "EnergyPlus 的簡化太陽煙囪模型輸出一個區域的煙囪誘發換氣量。團隊欲直接以這個數字證明房間的外氣保證由指定西側新風口進入。應如何判讀？",
+    "options": [
+      "每個模型均會自動求所有立面裂縫位置",
+      "只要換氣量大就能確認西側是唯一來源",
+      "把分支相對流量比例用作外牆位置資料",
+      "可估算誘發換氣量，未證明特定補氣路線"
+    ],
+    "answer": 3,
+    "solution": "該簡化模型將由煙囪排出的區域空氣以室外空氣滲入補充處理，並不因此取得指定開口的實際補氣來源及各細縫的分配。若成果必須說明西側進氣路線，要用能描述各通道的氣流網路或現場量測另行確認，而非過度外推模型的總量。",
+    "explanation": "該簡化模型將由煙囪排出的區域空氣以室外空氣滲入補充處理，並不因此取得指定開口的實際補氣來源及各細縫的分配。若成果必須說明西側進氣路線，要用能描述各通道的氣流網路或現場量測另行確認，而非過度外推模型的總量。",
+    "optionExplanations": [
+      "簡化模型不會由總量重建所有細縫。",
+      "量夠大也不能證明僅有一個補氣口。",
+      "分配比是輸入約束，不能變成開口座標。",
+      "正確：區域量與實際開口的來源是不同證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 24.2 Engineering Reference：區域太陽煙囪氣道及流量模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=1700"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3514",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3514,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/時間配對與指標",
+    "question": "熱煙囪監測有兩套感測器，日射表時鐘比風量表快 15 分鐘。雲影、陣風均在短時間內變動。要檢視日照與排風延遲，應先做什麼？",
+    "options": [
+      "使兩資料曲線的人為峰值永遠相合",
+      "只比較兩組每日最大值的絕對差",
+      "將時間基準同步後保留實際物理延遲",
+      "把差值全當煙囪的真實熱延遲"
+    ],
+    "answer": 2,
+    "solution": "若儀器時間本身未對齊，同一次遮蔭或外氣擾動會在紀錄中錯位，看起來像假的反應延遲。應先用共同事件或校時資料修正時標，再辨別煙囪氣道及吸收面的熱容量影響；不能為了比對而任意把實際反應延遲消除。",
+    "explanation": "若儀器時間本身未對齊，同一次遮蔭或外氣擾動會在紀錄中錯位，看起來像假的反應延遲。應先用共同事件或校時資料修正時標，再辨別煙囪氣道及吸收面的熱容量影響；不能為了比對而任意把實際反應延遲消除。",
+    "optionExplanations": [
+      "強迫峰值重合會隱藏真實延遲。",
+      "最大值會丟失時間先後與天氣變動。",
+      "正確：先消除量測時標誤差，再分析真正延遲。",
+      "時間偏移已知，不能歸為實體延遲。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "《Experimental investigations on solar chimney for room ventilation》原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X05003014"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3515",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3515,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽煙囪通風/排口面速非均勻",
+    "question": "一個煙囪排口分為兩個穩態向外子區：0.03 m² 部分速度 1.5 m/s，0.09 m² 部分速度 0.50 m/s，各子區內可當均勻。哪個是整口面積加權平均速度？",
+    "options": [
+      "1.50 m/s",
+      "0.50 m/s",
+      "0.75 m/s",
+      "1.00 m/s"
+    ],
+    "answer": 2,
+    "solution": "每一子區先算體積流量，小面積快速區和大面積慢速區分別貢獻零點零四五立方公尺每秒。加為零點零九，再除總自由面積零點一二，得每秒零點七五公尺。兩個速度的簡單平均忽略了兩個面積不相等。",
+    "explanation": "每一子區先算體積流量，小面積快速區和大面積慢速區分別貢獻零點零四五立方公尺每秒。加為零點零九，再除總自由面積零點一二，得每秒零點七五公尺。兩個速度的簡單平均忽略了兩個面積不相等。",
+    "optionExplanations": [
+      "只用了高速子區。",
+      "只用了低速子區。",
+      "正確：先加流量後除自由面積。",
+      "未按面積給兩個速度不同權重。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "《Experimental investigations on solar chimney for room ventilation》原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038092X05003014"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4470",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4470,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜主管與委託執行",
+    "question": "臺中市辦理公共工程拆遷補償，想委託工程所在地區公所協助執行。依自治條例第二條，何者符合機關分工？",
+    "options": [
+      "地政局為主管機關，所有案件由區公所自行核定",
+      "建設局為主管機關，得委託所屬區公所執行",
+      "區公所為主管機關，建設局僅能提供測量資料",
+      "都發局為主管機關，區公所只能協助提供選址意見"
+    ],
+    "answer": 1,
+    "solution": "第二條將臺中市政府建設局列為本自治條例的主管機關，並明定得委託市政府所屬各區公所執行。應區別整套規範由誰主管與特定執行事項是否得委託，不會因受委託辦理而將區公所變成新的法定主管機關。",
+    "explanation": "第二條將臺中市政府建設局列為本自治條例的主管機關，並明定得委託市政府所屬各區公所執行。應區別整套規範由誰主管與特定執行事項是否得委託，不會因受委託辦理而將區公所變成新的法定主管機關。",
+    "optionExplanations": [
+      "地政局並非本條例主管，區公所也非一律自行核定。",
+      "正確：主管及受委託執行對象均符合條文。",
+      "受委託執行不能置換法定主管機關。",
+      "都發局非本條例指定主管。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 2 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4471",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4471,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜第一次登記類型",
+    "question": "公共工程須拆遷一棟已完成建物第一次登記的房屋。依第三條第一款，何者正確？",
+    "options": [
+      "仍須同時持有土地所有權及最近一期營業稅據",
+      "應先符合未登記工廠動力機具補助條件才納入",
+      "完成建物第一次登記是該款列明的一種建物類型",
+      "只有取得當年度建築執照才算該款建物"
+    ],
+    "answer": 2,
+    "solution": "第三條第一款把依建築法興建和完成建物第一次登記以「或」連結，兩者是列舉的不同途徑。題設已有建物第一次登記，不宜誤將執照、土地所有權或營業繳稅資料當成該款另外要求的累加要件；這只是分類，尚非給付結論。",
+    "explanation": "第三條第一款把依建築法興建和完成建物第一次登記以「或」連結，兩者是列舉的不同途徑。題設已有建物第一次登記，不宜誤將執照、土地所有權或營業繳稅資料當成該款另外要求的累加要件；這只是分類，尚非給付結論。",
+    "optionExplanations": [
+      "土地所有權與營業稅據並非此款附加條件。",
+      "機具處理費是另一個標的與制度。",
+      "正確：第一次登記本身就是第一款所列。",
+      "該款不限定當年度領照。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 3 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4472",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4472,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜執照有效與圖樣一致",
+    "question": "臺中市一棟建築領有建築執照，確於效期內興建，但構造與核准圖樣不同。題設僅據第三條第二款判斷，何者正確？",
+    "options": [
+      "符合第二款，只要土地位置正確，構造差異不妨礙",
+      "不符合第二款，須在有效期間施工且構造及位置按核准圖樣",
+      "符合第二款，效期內興建即可，構造不在本款審查",
+      "不符合第二款，理由是第二款不承認建築執照"
+    ],
+    "answer": 1,
+    "solution": "第三條第二款並非只看領過執照，還要在執照有效期間興建，且構造及位置均按核准工程圖樣施工。題設雖符合時間要件，構造一項欠缺已無法循本款認定；至於是否屬於第三條的其他建物類型，不在本題範圍。",
+    "explanation": "第三條第二款並非只看領過執照，還要在執照有效期間興建，且構造及位置均按核准工程圖樣施工。題設雖符合時間要件，構造一項欠缺已無法循本款認定；至於是否屬於第三條的其他建物類型，不在本題範圍。",
+    "optionExplanations": [
+      "位置正確不能替代構造正確。",
+      "正確：三項事實應同時比對，構造差異即不符。",
+      "把構造一致要件省略。",
+      "第二款明列依建築法領照或建築許可。 "
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 3 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4473",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4473,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜都市計畫發布前完成",
+    "question": "某臺中市建物無題設建照文件，但可證明在該市都市計畫重新發布前已完成。單就第三條列舉，哪個說法適當？",
+    "options": [
+      "都市計畫日期只能決定機具搬遷補助，與建物類型無關",
+      "可檢視第三款的發布前完成類型，不因缺建照直接排除",
+      "須在重新發布後興建才符合第三款",
+      "第三條只承認有初次登記的建物，不看都市計畫日期"
+    ],
+    "answer": 1,
+    "solution": "第三條所列建物不只涵蓋依建築法興建或取得登記，第三款亦明列臺中市都市計畫重新發布前完成的建物。因此本題若能證明建物完工在基準日前，得按第三款進行分類；仍須分別核對個案日期證明和其他補償程序，不宜從缺建照資料直接否定。",
+    "explanation": "第三條所列建物不只涵蓋依建築法興建或取得登記，第三款亦明列臺中市都市計畫重新發布前完成的建物。因此本題若能證明建物完工在基準日前，得按第三款進行分類；仍須分別核對個案日期證明和其他補償程序，不宜從缺建照資料直接否定。",
+    "optionExplanations": [
+      "日期直接關係第三款的建物類型。",
+      "正確：條文確有獨立的發布前完工類型。",
+      "完工與重新發布的順序顛倒。",
+      "第一次登記不是所有款項的共同條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 3 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4474",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4474,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜重建價格及樓層面積",
+    "question": "臺中市公共工程須拆除一棟第三條建物，外牆或外柱面以內應計拆除面積兩層各為 40、35 平方公尺。假設適用重建單價均為每平方公尺 2 萬元，未納入物價調整前，重建價格多少？",
+    "options": [
+      "新臺幣 300 萬元",
+      "新臺幣 80 萬元",
+      "新臺幣 75 萬元",
+      "新臺幣 150 萬元"
+    ],
+    "answer": 3,
+    "solution": "第四條以應拆面積乘適用重建單價，且拆除面積按各層外牆或外柱面以內認列。題設兩層面積應相加為七十五平方公尺，再乘每平方公尺兩萬元，得到一百五十萬元。題目已排除物價調整，不另推定樓層單價或以地價替代。",
+    "explanation": "第四條以應拆面積乘適用重建單價，且拆除面積按各層外牆或外柱面以內認列。題設兩層面積應相加為七十五平方公尺，再乘每平方公尺兩萬元，得到一百五十萬元。題目已排除物價調整，不另推定樓層單價或以地價替代。",
+    "optionExplanations": [
+      "把兩層合計面積再重複乘兩次。",
+      "只算四十平方公尺那一層。",
+      "等於以每平方公尺一萬元計算。",
+      "正確：兩層面積相加後乘兩萬元。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4475",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4475,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜物價上漲免調區間",
+    "question": "某臺中市拆遷案物價調整前損失補償費為 200 萬元。假設依法比較的指數比基準高 9%，且已到應調整的次年。依第四條公式，物價調整後是多少？",
+    "options": [
+      "208 萬元",
+      "192 萬元",
+      "210 萬元",
+      "218 萬元"
+    ],
+    "answer": 0,
+    "solution": "第四條規定比較結果須超過百分之五才於次年起調整，但計入金額的是指數變動絕對值扣掉百分之五的部分。本題上漲百分之九，淨加成百分之四；二百萬元增百分之四為二百零八萬元，不是把九個百分點全額加上。",
+    "explanation": "第四條規定比較結果須超過百分之五才於次年起調整，但計入金額的是指數變動絕對值扣掉百分之五的部分。本題上漲百分之九，淨加成百分之四；二百萬元增百分之四為二百零八萬元，不是把九個百分點全額加上。",
+    "optionExplanations": [
+      "正確：百分之九減五後只加百分之四。",
+      "方向錯誤，題設指數上漲。",
+      "把百分之五當成實際加成。",
+      "把九個百分點全數加入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4476",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4476,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜物價調整觸發年限",
+    "question": "臺中市承辦人比對兩年指數分別為甲年上升恰 5%、乙年下跌 6%，兩者均以法定基準比較。依第四條，只看是否觸發與時點，哪項正確？",
+    "options": [
+      "甲不觸發；乙於當年六月起調整",
+      "甲不觸發；乙於次年一月一日起調整",
+      "甲、乙均觸發，自各當年六月起調整",
+      "只有甲觸發，只有物價上漲可調整"
+    ],
+    "answer": 1,
+    "solution": "第四條使用增減超過百分之五，不限上漲，並把調整起日定為次年一月一日。上升恰百分之五未超過；下跌百分之六的絕對幅度超過，應至次年度起調。本題測的是門檻與時間，不把六月的指數取樣日等同生效日。",
+    "explanation": "第四條使用增減超過百分之五，不限上漲，並把調整起日定為次年一月一日。上升恰百分之五未超過；下跌百分之六的絕對幅度超過，應至次年度起調。本題測的是門檻與時間，不把六月的指數取樣日等同生效日。",
+    "optionExplanations": [
+      "六月是採用的指數月份而非調整起日。",
+      "正確：等於門檻不調整，下跌超過也能於次年觸發。",
+      "甲不到嚴格門檻且起日不對。",
+      "跌幅也計入超過判定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4477",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4477,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜剩餘可用但位於保留地",
+    "question": "臺中市建物部分拆除後，剩餘建物結構安全且可繼續使用，但位置落在公共設施保留地。依第五條第一項，何者正確？",
+    "options": [
+      "保留地地位會使補償機關不經申請當然判定全拆",
+      "不能申請，必須同時具結構危險與無法使用",
+      "仍得申請全部拆除，因剩餘位於公共設施保留地是獨立事由",
+      "不能申請，結構危險是所有全拆的必要前提"
+    ],
+    "answer": 2,
+    "solution": "第五條第一項以「或」連結剩餘部分有結構安全疑慮、不能繼續使用、位於公共設施保留地三種事由。題設雖排除前兩種，仍可符合第三種而申請全部拆除。條文是得申請，並不是直接免申請或當然核定全拆。",
+    "explanation": "第五條第一項以「或」連結剩餘部分有結構安全疑慮、不能繼續使用、位於公共設施保留地三種事由。題設雖排除前兩種，仍可符合第三種而申請全部拆除。條文是得申請，並不是直接免申請或當然核定全拆。",
+    "optionExplanations": [
+      "得申請並不等於機關自動核定。",
+      "把任一事由誤作兩項同時具備。",
+      "正確：三種事由各可獨立成立，且仍須提出申請。",
+      "把並列事由的其中一種誤認必備。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4478",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4478,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜門面修復深度界線",
+    "question": "臺中市部分拆除後，建物剩餘結構安全，臨接建築線寬 2.2 公尺；從建築線量的最小深度為 2.4 公尺，內含騎樓 1.1 公尺。依第五條門面修復費的明示條件，判斷為何？",
+    "options": [
+      "不符合，扣除騎樓後深度只有 1.3 公尺",
+      "符合，臨接建築線寬足夠便無須再檢核深度",
+      "不符合，因臨接寬度本身須逾 2.5 公尺",
+      "符合，以含騎樓深度 2.4 公尺直接判斷"
+    ],
+    "answer": 0,
+    "solution": "第五條第二項須同時滿足最小臨接寬度、扣除騎樓後深度和結構安全。題設臨接二點二公尺達至少二公尺，但二點四扣一點一只剩一點三公尺，未達至少一點五公尺。騎樓深度不能放在淨深度內判斷。",
+    "explanation": "第五條第二項須同時滿足最小臨接寬度、扣除騎樓後深度和結構安全。題設臨接二點二公尺達至少二公尺，但二點四扣一點一只剩一點三公尺，未達至少一點五公尺。騎樓深度不能放在淨深度內判斷。",
+    "optionExplanations": [
+      "正確：扣騎樓得一點三，未達法定一點五。",
+      "寬度和深度是同時要符合的條件。",
+      "二點五公尺並非此款臨接寬度門檻。",
+      "應扣騎樓，不以正面總深直接對照。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4479",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4479,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜拆除補償面積界線",
+    "question": "臺中市某公共工程涉及建物部分拆除，建築線與原外牆不重合。依第五條第三項，何者符合認定拆除界線及核算面積的規則？",
+    "options": [
+      "界線以原外牆中心為準，面積向道路側延伸 0.5 公尺",
+      "界線以土地權狀地界為準，部分拆除一律不得延伸",
+      "界線依住戶選擇，面積以原地籍整筆計算",
+      "界線以建築線為準，核算面積得從拆除界線向內延伸 0.5 公尺"
+    ],
+    "answer": 3,
+    "solution": "第五條第三項區分建物部分拆除界線的依據與損失補償費的面積計算。前者以建築線為準，後者可依拆除界線向內延伸半公尺認列；該計算規定並不表示可把延伸量改往道路方向，也不是整筆土地一併計價。",
+    "explanation": "第五條第三項區分建物部分拆除界線的依據與損失補償費的面積計算。前者以建築線為準，後者可依拆除界線向內延伸半公尺認列；該計算規定並不表示可把延伸量改往道路方向，也不是整筆土地一併計價。",
+    "optionExplanations": [
+      "基準及延伸方向均不符。",
+      "不是一律按權狀地界，也明定得延伸。",
+      "界線非由戶主選擇，補償非算整筆土地。",
+      "正確：兩個計算層次及延伸方向均正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4480",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4480,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜門面費立面面積",
+    "question": "臺中市建物部分拆除，已符合申領門面修復費條件。原拆除立面 27 平方公尺，受拆樓地板面積 55 平方公尺，題設重建單價 1 萬元。依第五條，不作其他調整時門面修復費基礎金額多少？",
+    "options": [
+      "27 萬元",
+      "82 萬元",
+      "55 萬元",
+      "28 萬元"
+    ],
+    "answer": 0,
+    "solution": "第五條第二項把門面修復費的數量基礎訂為原拆除的立面面積，而不是拆除樓地板面積。題設以二十七平方公尺乘每平方公尺一萬元得二十七萬元；五十五平方公尺是另一項建物損失補償可能用的資料，不能合計或取差。",
+    "explanation": "第五條第二項把門面修復費的數量基礎訂為原拆除的立面面積，而不是拆除樓地板面積。題設以二十七平方公尺乘每平方公尺一萬元得二十七萬元；五十五平方公尺是另一項建物損失補償可能用的資料，不能合計或取差。",
+    "optionExplanations": [
+      "正確：以二十七平方公尺立面為計價數量。",
+      "將不同補償項目的面積直接加總。",
+      "用錯數量，五十五是樓地板面積。",
+      "兩種面積相減沒有條文依據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4481",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4481,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜設籍期限例外",
+    "question": "臺中市受拆遷戶一名新生兒因出生在徵收公告前不足六個月才設籍，題設必須隨家戶遷移。依第六條，僅就設籍時間如何認定？",
+    "options": [
+      "因出生設籍是不受六個月期限限制的例外",
+      "所有設籍未滿六個月者一律不列入",
+      "只有原始屋主遷入屬例外，子女出生不在範圍",
+      "出生例外只適用徵收公告後當日設籍者"
+    ],
+    "answer": 0,
+    "solution": "第六條通常要求住戶人口在徵收公告前六個月已設戶籍，但明列因結婚、出生、收養或認領而設籍者不受該期限制。本題明示出生並須隨戶遷移，就設籍時點不應排除；這並非對所有短期遷入人口免除期限。",
+    "explanation": "第六條通常要求住戶人口在徵收公告前六個月已設戶籍，但明列因結婚、出生、收養或認領而設籍者不受該期限制。本題明示出生並須隨戶遷移，就設籍時點不應排除；這並非對所有短期遷入人口免除期限。",
+    "optionExplanations": [
+      "正確：出生是第六條但書列名事由。",
+      "漏掉因出生的設籍期限例外。",
+      "例外依設籍原因，不依原始房屋所有權。",
+      "公告後當日不是本項所列的唯一時點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 6 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4482",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4482,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜部分拆除遷移費",
+    "question": "臺中市某合法建物住戶五人，均符合人口遷移要件；工程只造成部分拆除，須暫行遷移。依第六條，整戶暫行遷移費金額多少？",
+    "options": [
+      "8 萬 4000 元",
+      "5 萬 4000 元",
+      "8 萬元",
+      "6 萬 7000 元"
+    ],
+    "answer": 3,
+    "solution": "第六條對全部拆除的人口遷移費與部分拆除的暫行遷移費採兩套表列級距。五人且是部分拆除，對照第二款五人欄為每戶六萬七千元；不能套用第一款五人全拆的八萬四千元，也不是將金額乘上五名住戶。",
+    "explanation": "第六條對全部拆除的人口遷移費與部分拆除的暫行遷移費採兩套表列級距。五人且是部分拆除，對照第二款五人欄為每戶六萬七千元；不能套用第一款五人全拆的八萬四千元，也不是將金額乘上五名住戶。",
+    "optionExplanations": [
+      "這是全拆五人適用的金額。",
+      "這是部分拆除二到四人級距。",
+      "這是部分拆除六人以上級距。",
+      "正確：符合部分拆除、五人、每戶三項限定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 6 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4483",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4483,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜遷移費戶長代表",
+    "question": "臺中市公共工程拆遷人口遷移費已完成資格審認。屋主不在該戶設籍，戶內成員有四人。僅就第六條第二項，應由誰代表領取？",
+    "options": [
+      "共同居住中最年長人",
+      "每位設籍成員各別領取",
+      "不在該戶的房屋所有人",
+      "該戶戶長"
+    ],
+    "answer": 3,
+    "solution": "第六條第二項將人口遷移費指定由戶長代表領取。題設屋主和戶長不是同一身分，建築物權屬所衍生的補償程序不應與以戶為單位的遷移費混用；亦無須由各個家戶成員按人數向機關分頭領取。",
+    "explanation": "第六條第二項將人口遷移費指定由戶長代表領取。題設屋主和戶長不是同一身分，建築物權屬所衍生的補償程序不應與以戶為單位的遷移費混用；亦無須由各個家戶成員按人數向機關分頭領取。",
+    "optionExplanations": [
+      "年齡和戶長身分不能等同。",
+      "款項按戶設計且應由戶長代表。",
+      "所有權人身分不會自動取得本項領取權。",
+      "正確：戶長是第二項明示代表。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 6 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4484",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4484,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜設備遷移費用項目",
+    "question": "臺中市拆遷案需搬走既有生產設備；申請人把設備拆卸、運送、原設備重新安裝及購買新設備都列為同一補助。依第七條第一項，哪組屬所列範圍？",
+    "options": [
+      "新設備買價和擴產線費用，不計搬運",
+      "舊設備留在原址，只補助新廠租金",
+      "既有設備拆卸、搬運及安裝，按附表標準",
+      "既有設備拆卸和搬運，另加購新設備全額"
+    ],
+    "answer": 2,
+    "solution": "第七條第一項的標的是因拆遷須遷移的動力機具、生產原料或經營設備，所需拆卸、搬運及安裝費依附表補助。搬移既有設備不同於購買新設備或新增生產線，新投資不能混列為該條第一項所明定的搬遷費。",
+    "explanation": "第七條第一項的標的是因拆遷須遷移的動力機具、生產原料或經營設備，所需拆卸、搬運及安裝費依附表補助。搬移既有設備不同於購買新設備或新增生產線，新投資不能混列為該條第一項所明定的搬遷費。",
+    "optionExplanations": [
+      "新設備及擴產並非設備移置的三類成本。",
+      "新廠租金不在此款，且題設確需搬移。",
+      "正確：三類成本均為明示的遷移項目。",
+      "漏掉重新安裝並加入條文未列的購新。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 7 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4485",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4485,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜合法營業縮減損失",
+    "question": "臺中市合法營業用建物經部分拆遷，題設能繼續營業但規模確實縮小。依第八條，主管機關宜採哪一判斷？",
+    "options": [
+      "只有完全停業才可依本條處理，營業縮小從不適用",
+      "營業規模縮小也屬可能情形，按中央營業損失補償基準辦理",
+      "營業縮小必以動力機具遷移查估單取代營業損失查估",
+      "營業縮小只估建物外牆，不能另有營業損失"
+    ],
+    "answer": 1,
+    "solution": "第八條明列因拆遷導致營業停止或營業規模縮小兩種狀況，未以完全停業作為共同門檻；具體營業損失循土地及土地改良物徵收營業損失補償基準辦理。這個費目與建物重建價格或搬遷機具造成的費用彼此有別。",
+    "explanation": "第八條明列因拆遷導致營業停止或營業規模縮小兩種狀況，未以完全停業作為共同門檻；具體營業損失循土地及土地改良物徵收營業損失補償基準辦理。這個費目與建物重建價格或搬遷機具造成的費用彼此有別。",
+    "optionExplanations": [
+      "把「停止或縮小」改成只能停止。",
+      "正確：縮小是並列事由之一，計算依中央基準。",
+      "設備搬遷資料不能全面替代營業損失查估。",
+      "建物重建與營業損失屬不同費目。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 8 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4486",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4486,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜自動拆遷獎勵基數",
+    "question": "臺中市公共工程須拆遷符合第三條的建物，建築物補償費核定為 300 萬元，住戶於工程施工日前配合自動拆遷。依第九條，僅計可按標準發給的獎勵金為何？",
+    "options": [
+      "510 萬元",
+      "210 萬元",
+      "90 萬元",
+      "126 萬元"
+    ],
+    "answer": 1,
+    "solution": "第九條規定對第三條建物於施工日前主動配合拆遷，除原損失補償費以外，還得按建築物補償費百分之七十發給自動拆遷獎勵金。以三百萬元乘百分之七十得二百一十萬元；題目只問獎勵，不把原有補償費加回。",
+    "explanation": "第九條規定對第三條建物於施工日前主動配合拆遷，除原損失補償費以外，還得按建築物補償費百分之七十發給自動拆遷獎勵金。以三百萬元乘百分之七十得二百一十萬元；題目只問獎勵，不把原有補償費加回。",
+    "optionExplanations": [
+      "是補償與獎勵相加，非單列獎勵。",
+      "正確：以三百萬乘百分之七十得二百一十萬。",
+      "套用百分之三十，混淆其他法定費目。",
+      "套用其他建物一般處理費百分之四十二。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 9 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4487",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4487,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜其他建物一般處理費",
+    "question": "臺中市公共工程案的建物不屬第三條，且不符合第十條第一項但書的整體開發過渡情形，但有在施工日前自動拆遷。依第十條第一項本文，何種計價名目及比例可採？",
+    "options": [
+      "按建物補償標準的 70% 發給一般損失補償費",
+      "按人口遷移標準的 60% 發給建物拆遷處理費",
+      "按建物補償標準的 42% 發給拆遷處理費",
+      "按自行拆遷實支費的 30% 發給過渡救濟金"
+    ],
+    "answer": 2,
+    "solution": "第十條第一項本文的標的是第三條以外的其他建物，符合施工日前自動拆遷時，得按建物補償標準百分之四十二發拆遷處理費。其法定名目和計價基數不是第三條建物的損失補償或住戶人口遷移費，也不使用但書救濟算法。",
+    "explanation": "第十條第一項本文的標的是第三條以外的其他建物，符合施工日前自動拆遷時，得按建物補償標準百分之四十二發拆遷處理費。其法定名目和計價基數不是第三條建物的損失補償或住戶人口遷移費，也不使用但書救濟算法。",
+    "optionExplanations": [
+      "百分之七十涉及其他條款或過渡但書。",
+      "人口遷移是第二項不同費目。",
+      "正確：適用本文，按建物標準的百分之四十二。",
+      "無依實支拆遷費計算的本項方式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 10 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      },
+      {
+        "title": "臺中市政府公報：第十條正式修正公布令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/376307/107%E5%B9%B4%E5%86%AC%E5%AD%97%E7%AC%AC%E4%B8%80%E6%9C%9F.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4488",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4488,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜整體開發過渡比例",
+    "question": "臺中市某不屬第三條的建物，題設完全符合第十條第一項但書的日期、整體開發及公告條件，亦於工程施工日前自動拆遷。建物補償標準為 100 萬元；救濟金加上該但書的拆遷處理費合計多少？",
+    "options": [
+      "100 萬元",
+      "70 萬元",
+      "112 萬元",
+      "91 萬元"
+    ],
+    "answer": 3,
+    "solution": "本案既符合第十條第一項但書，先按建物補償標準百分之七十得救濟金七十萬元，自動拆遷再按救濟金而非原建物標準的百分之三十得二十一萬元，合計九十一萬元。不能再加同項本文百分之四十二的一般處理費。",
+    "explanation": "本案既符合第十條第一項但書，先按建物補償標準百分之七十得救濟金七十萬元，自動拆遷再按救濟金而非原建物標準的百分之三十得二十一萬元，合計九十一萬元。不能再加同項本文百分之四十二的一般處理費。",
+    "optionExplanations": [
+      "第二階段誤用原建物補償標準。",
+      "漏掉按救濟金計的拆遷處理費。",
+      "把一般處理費與但書救濟金一起加。",
+      "正確：救濟金七十加救濟金的百分之三十，即二十一。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 10 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      },
+      {
+        "title": "臺中市政府公報：第十條正式修正公布令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/376307/107%E5%B9%B4%E5%86%AC%E5%AD%97%E7%AC%AC%E4%B8%80%E6%9C%9F.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4489",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4489,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜其他建物人口補助",
+    "question": "臺中市某建物不屬第三條；其住戶符合第六條所定人口遷移條件，按該條對應金額為 8 萬元。依第十條第二項，應以多少人口遷移費發給補助？",
+    "options": [
+      "8 萬元",
+      "5 萬 6000 元",
+      "4 萬 8000 元",
+      "3 萬 3600 元"
+    ],
+    "answer": 2,
+    "solution": "第十條第二項就不在第三條內的其他建物設有人口遷移費補助，只要符合第六條，按其對應數額的百分之六十發給。題設以八萬元為基礎，乘百分之六十為四萬八千元；別將同條第一項屬於建物實體的拆遷處理費比例代入。",
+    "explanation": "第十條第二項就不在第三條內的其他建物設有人口遷移費補助，只要符合第六條，按其對應數額的百分之六十發給。題設以八萬元為基礎，乘百分之六十為四萬八千元；別將同條第一項屬於建物實體的拆遷處理費比例代入。",
+    "optionExplanations": [
+      "未依第二項折減。",
+      "百分之七十不適用本項人口遷移補助。",
+      "正確：八萬元乘百分之六十為四萬八。",
+      "百分之四十二是其他建物一般拆遷處理費比率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 10 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      },
+      {
+        "title": "臺中市政府公報：第十條正式修正公布令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/376307/107%E5%B9%B4%E5%86%AC%E5%AD%97%E7%AC%AC%E4%B8%80%E6%9C%9F.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4490",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4490,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜未登記事業機具處理費",
+    "question": "臺中市某未依法設立登記事業持有最近一期繳納營業稅據，並於工程施工日前自動遷移機具。依第十一條，查估遷移費 20 萬元時，何種費目、金額可採？",
+    "options": [
+      "得按 12 萬元發給處理費",
+      "應照 20 萬元全額發給正式遷移費",
+      "未登記事業不得受任何處理費",
+      "應依 8.4 萬元發給建物拆遷處理費"
+    ],
+    "answer": 0,
+    "solution": "第十一條以未合法設立登記事業或工廠原則不發給動力機具及設備遷移費，但最近一期營業繳稅證明及配合施工日前自動拆遷均具備時，得按機具查估遷移費百分之六十發處理費。二十萬乘六成是十二萬元，不是建物補償。",
+    "explanation": "第十一條以未合法設立登記事業或工廠原則不發給動力機具及設備遷移費，但最近一期營業繳稅證明及配合施工日前自動拆遷均具備時，得按機具查估遷移費百分之六十發處理費。二十萬乘六成是十二萬元，不是建物補償。",
+    "optionExplanations": [
+      "正確：機具基數乘百分之六十，配合名目為處理費。",
+      "非正式全額遷移費，該條明定按比例。",
+      "有稅據及按期自動拆遷時存在明示例外。",
+      "建物百分之四十二不能拿來算機具處理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 11 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4491",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4491,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜未登記營業補助要件",
+    "question": "某臺中市未合法設立登記事業符合有實際營業及最近一期完繳營業稅據的情形，但未在施工日前自動搬離營業物品。依第十二條但書，何者適當？",
+    "options": [
+      "符合營業損失補助，完稅本身足以替代搬離",
+      "符合正式營業損失補償，營業事實等於合法設立",
+      "只要公文已發出，營業物品何時搬離不影響補助",
+      "尚不符合營業損失補助，因未具按期自動搬離"
+    ],
+    "answer": 3,
+    "solution": "第十二條對未合法設立登記者原則不發給營業損失，例外補助須兼有營業事實、持最近一期完繳營業稅據，以及在工程施工日前自動搬離營業物品。即使題設前兩項已滿足，仍不能忽略第三項，完納營業稅也不是補辦設立登記。",
+    "explanation": "第十二條對未合法設立登記者原則不發給營業損失，例外補助須兼有營業事實、持最近一期完繳營業稅據，以及在工程施工日前自動搬離營業物品。即使題設前兩項已滿足，仍不能忽略第三項，完納營業稅也不是補辦設立登記。",
+    "optionExplanations": [
+      "稅據不替代搬離條件。",
+      "事實營業與合法登記不同。",
+      "通知發出不是取代搬離期限的事由。",
+      "正確：欠缺按期自行搬離，不能適用例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 12 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4492",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4492,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜施工後給付證明",
+    "question": "臺中市某案申請自動拆遷獎勵金，僅附工程前照片；拆遷後影像及題設原有水、電、瓦斯服務的停用相關證明均尚未提出。依第十三條，何者正確？",
+    "options": [
+      "補居民遷移後的戶籍資料即可代替所有證明",
+      "應補自動拆除後照片及相關斷水、斷電、斷瓦斯證明",
+      "已有工程前照片即可發給，不必補其他文件",
+      "只附拆除後照片即足，不需任何服務中止證明"
+    ],
+    "answer": 1,
+    "solution": "第十三條對自動拆遷獎勵金等費目有給付前的文件要件，應提交自動拆除後照片及斷水、斷電、斷瓦斯相關證明。題設原本均有這些服務，工程前照片或戶籍遷出只證明不同事實，不能取代本條要核對的拆除結果與停用資料。",
+    "explanation": "第十三條對自動拆遷獎勵金等費目有給付前的文件要件，應提交自動拆除後照片及斷水、斷電、斷瓦斯相關證明。題設原本均有這些服務，工程前照片或戶籍遷出只證明不同事實，不能取代本條要核對的拆除結果與停用資料。",
+    "optionExplanations": [
+      "戶籍資料並不證明各項服務已中止。",
+      "正確：條文明定的照片時點及證明範圍均正確。",
+      "只有施工前影像不能證明自動拆除結果。",
+      "拆後照片仍須搭配斷水電瓦斯相關證明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 13 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4493",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4493,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜查估前測定與圖冊",
+    "question": "臺中市準備現場查估建物拆遷，已有徵收地籍分割圖與用地清冊，道路中心樁已測定，但拆除線尚未測定。依第十四條，應如何排程？",
+    "options": [
+      "畫出示意圖即可，無須參照徵收地籍分割圖",
+      "中心樁已測定即可，拆除線可在估價完成後才補",
+      "待中心樁及拆除線均測定後，依地籍分割圖及用地清冊會勘",
+      "有用地清冊就可直接查估，兩種測定都免"
+    ],
+    "answer": 2,
+    "solution": "第十四條把道路中心樁和拆除線的測定完成列為建物查估的先行條件，之後依徵收地籍分割圖及用地清冊會同會勘。題設已有部分資料，不等於同時完成兩項測定；先算估價再倒補拆除線容易把不同面積和設備範圍混作一筆。",
+    "explanation": "第十四條把道路中心樁和拆除線的測定完成列為建物查估的先行條件，之後依徵收地籍分割圖及用地清冊會同會勘。題設已有部分資料，不等於同時完成兩項測定；先算估價再倒補拆除線容易把不同面積和設備範圍混作一筆。",
+    "optionExplanations": [
+      "示意圖不能取代法定圖冊。",
+      "缺拆除線測定，時序錯誤。",
+      "正確：先等兩項測定完成，再使用指定圖冊資料。",
+      "用地清冊不代替現場測定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 14 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4494",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4494,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜現場會勘的記錄與確認",
+    "question": "臺中市某公共工程的建物拆遷線已測定，承辦人要在會勘記錄中納入建物與附帶設備。依第十四條，何者符合紀錄及確認方式？",
+    "options": [
+      "房屋全部拍外觀照片即可，不必再逐項記錄",
+      "只由估價承辦人登錄總額，不必保留設備明細",
+      "會同承租人清點，由承包商簽認替代所有人簽章",
+      "會同所有權人，逐項入調查表附照片並由其認可簽章"
+    ],
+    "answer": 3,
+    "solution": "第十四條的現場會勘要求會同建物所有權人，對建物及附帶設備逐項記載於調查表並拍照附貼，最後由建物所有人認可後簽名或蓋章。自行填總額或僅拍外觀都不足以達成項目可追溯與所有權人確認的程序要求。",
+    "explanation": "第十四條的現場會勘要求會同建物所有權人，對建物及附帶設備逐項記載於調查表並拍照附貼，最後由建物所有人認可後簽名或蓋章。自行填總額或僅拍外觀都不足以達成項目可追溯與所有權人確認的程序要求。",
+    "optionExplanations": [
+      "外觀照片不會取代逐項調查表。",
+      "漏掉所有權人會勘和明細。",
+      "承租人或承包商不是本條所定確認人。",
+      "正確：同時符合會同、逐項、照片及簽章。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 14 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4495",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4495,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜特殊項目的委託查估",
+    "question": "臺中市公共工程有一筆屬自治條例列有的補償項目，但因性質特殊，客觀上無法按該條例方式查估。依第十五條，何種做法有明文依據？",
+    "options": [
+      "只憑所有權人所報單價，全額照列",
+      "逕行不予補償，不可使用其他專業資料",
+      "得委託專業或學術單位查估",
+      "直接用附近案件最高價格，不得另查估"
+    ],
+    "answer": 2,
+    "solution": "第十五條針對自治條例已列但性質特殊、以原定規範不能查估的項目，提供委託專業或學術單位查估的途徑。不能因定型規則難套用就逕拒，也不等於可繞過查估而直接用最高市場單價或按所有權人自己的估價付款。",
+    "explanation": "第十五條針對自治條例已列但性質特殊、以原定規範不能查估的項目，提供委託專業或學術單位查估的途徑。不能因定型規則難套用就逕拒，也不等於可繞過查估而直接用最高市場單價或按所有權人自己的估價付款。",
+    "optionExplanations": [
+      "自報單價不是獨立專業查估。",
+      "條文設有委託途徑，不能因此直接拒絕。",
+      "正確：符合特異項目與不能按條例查估的雙重前提。",
+      "鄰案最高價不是本條所列替代方法。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 15 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4496",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4496,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜所有權人異議後複查",
+    "question": "臺中市公共工程案件中，所有權人對建物查估的設備項目有異議，未對徵收範圍另提爭議。依第十六條，何者是明文程序？",
+    "options": [
+      "建設局或工程主辦機關應會同有關機關複查",
+      "所有權人只有對最後總價異議時才會複查",
+      "由工程承包商單獨決定是否更動查估內容",
+      "須先由所有權人在法院勝訴，主辦機關才可查核"
+    ],
+    "answer": 0,
+    "solution": "第十六條將「查估內容」和「估價」都納為所有權人得提出異議的對象，並由建設局或工程主辦機關會同有關機關複查。題設即使只對附帶設備項目有異議，沒有爭執金額或用地界線，也不會因而被排除在此條複查程序之外。",
+    "explanation": "第十六條將「查估內容」和「估價」都納為所有權人得提出異議的對象，並由建設局或工程主辦機關會同有關機關複查。題設即使只對附帶設備項目有異議，沒有爭執金額或用地界線，也不會因而被排除在此條複查程序之外。",
+    "optionExplanations": [
+      "正確：對內容異議亦應依法會同機關複查。",
+      "不只查估總價，內容本身也在範圍。",
+      "不能由承包商獨自取代機關複查。",
+      "條文不要求先有法院勝訴。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 16 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4497",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4497,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程拆遷補償｜文化資產接管與保存獎勵",
+    "question": "臺中市公共工程原須拆遷符合第三條的建物，後經市府公告登錄為文化資產並配合保存。依第十六條之一，何時得循本條辦理保存獎勵？",
+    "options": [
+      "於市府文化資產主管機關接管後，依條文比照計算",
+      "登錄公告當日即無條件核發，不須接管",
+      "只須所有人同意保存，不必完成公告指定或登錄",
+      "先由所有人拆除文化資產，才可比照保存獎勵"
+    ],
+    "answer": 0,
+    "solution": "第十六條之一是為公共工程須拆遷但依法保留的第三條建物設特別路徑，需要市府公告指定或登錄為文化資產、配合保存，且在市府文化資產主管機關接管後，才得依條文比照辦理。保存獎勵計算同自動拆遷獎勵，但不等於先拆除建物。",
+    "explanation": "第十六條之一是為公共工程須拆遷但依法保留的第三條建物設特別路徑，需要市府公告指定或登錄為文化資產、配合保存，且在市府文化資產主管機關接管後，才得依條文比照辦理。保存獎勵計算同自動拆遷獎勵，但不等於先拆除建物。",
+    "optionExplanations": [
+      "正確：符合公告後配合保存，且依法接管後處理的順序。",
+      "公告並非單獨足夠，條文另要求接管。",
+      "所有人同意不等於市府正式指定或登錄。",
+      "先拆除和配合保存的前提相反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市辦理公共工程拆遷建築改良物補償自治條例；107 年 9 月 21 日府授法規字第 1070226834 號令修正第 10 條，依第 18 條及地方制度法第 32 條，自 107 年 9 月 23 日生效。第 10 條明列的 107 年 8 月 23 日是過渡規定的判斷基準，並非同一次公布日。",
+    "explanationSources": [
+      {
+        "title": "臺中市辦理公共工程拆遷建築改良物補償自治條例第 16 條之 1",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001490"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3827",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3827,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜跨度尺度與變形分離",
+    "question": "木工字擱柵跨中的位移包含彎曲與剪切兩項。甲、乙試片的抗彎性質一致，但乙的腹板對剪切較柔。在相同支承和荷重下，為何不能預期兩件總撓度一致？",
+    "options": [
+      "腹板剪切仍可能使總撓度不同",
+      "兩件抗彎相同就保證所有變形相同",
+      "腹板較柔表示彎曲變形必為零",
+      "只要截面形狀稱工字，撓度便不受腹板影響"
+    ],
+    "answer": 0,
+    "solution": "把總撓度視為彎曲與剪切之和時，相同抗彎性質至多讓彎曲部分在同荷重和支承下近似相同。腹板的剪切變形若不同，總結果仍會改變。因此比較工字擱柵不能只對照翼緣或整個截面的彎曲指標，還須留意剪切反應。",
+    "explanation": "把總撓度視為彎曲與剪切之和時，相同抗彎性質至多讓彎曲部分在同荷重和支承下近似相同。腹板的剪切變形若不同，總結果仍會改變。因此比較工字擱柵不能只對照翼緣或整個截面的彎曲指標，還須留意剪切反應。",
+    "optionExplanations": [
+      "正確：一部分一致不等於兩項合計相同",
+      "漏掉同時存在的腹板剪切變形",
+      "較柔與彎曲分量為零沒有直接關係",
+      "名稱不能限定腹板剪切性質"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3828",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3828,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜跨度尺度與變形分離",
+    "question": "假想木工字梁在同一指定載入配置下，計算彎曲撓度 4.0 mm、剪切撓度 1.0 mm，兩項均向下且可疊加。剪切量占總量比例是多少？",
+    "options": [
+      "80%",
+      "25%",
+      "20%",
+      "100%"
+    ],
+    "answer": 2,
+    "solution": "總位移不是僅取彎曲部分，定位於相同測點且同向的兩項應相加為五毫米。剪切所占分量是一除以五，因此為百分之二十。若分母改用四毫米便會回答剪切與彎曲兩分量之比，而不是剪切在總位移內的份額。",
+    "explanation": "總位移不是僅取彎曲部分，定位於相同測點且同向的兩項應相加為五毫米。剪切所占分量是一除以五，因此為百分之二十。若分母改用四毫米便會回答剪切與彎曲兩分量之比，而不是剪切在總位移內的份額。",
+    "optionExplanations": [
+      "是彎曲所占百分比",
+      "誤以彎曲量當作總量",
+      "正確：以兩分量合計為分母",
+      "剪切只是一項，不是總和"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3829",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3829,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜跨度尺度與變形分離",
+    "question": "教學木工字擱柵模型規定相同跨中力下彎曲撓度隨跨度立方、剪切撓度隨跨度一次。起初兩項為 2、1 mm，跨度增加一倍。依此模型總撓度變多少？",
+    "options": [
+      "18 mm",
+      "24 mm",
+      "10 mm",
+      "6 mm"
+    ],
+    "answer": 0,
+    "solution": "跨度變二倍時，要按不同規則分別更新兩部分。彎曲由二毫米乘八得到十六，剪切由一毫米乘二變成二，相加為十八。若拿原來總量三毫米整筆都套立方或一次方，在題目雙重機制下會高估或低估總撓度。",
+    "explanation": "跨度變二倍時，要按不同規則分別更新兩部分。彎曲由二毫米乘八得到十六，剪切由一毫米乘二變成二，相加為十八。若拿原來總量三毫米整筆都套立方或一次方，在題目雙重機制下會高估或低估總撓度。",
+    "optionExplanations": [
+      "正確：彎曲乘八、剪切乘二，再相加",
+      "把剪切部分也套上跨度立方",
+      "只局部改變兩成分，沒有依指定比例",
+      "把彎曲部分錯套成一次關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3830",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3830,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜跨度尺度與變形分離",
+    "question": "假想長、短兩件木工字梁以幾何比例調整跨度，但截面材料一樣、相同集中力。若模型寫撓度為 aL³+bL，且 a、b 都正，哪項描述有根據？",
+    "options": [
+      "跨度增加時，剪切撓度的絕對量必變小",
+      "跨度增加時，剪切占總撓度的比率會降低",
+      "兩項各自增大，所以剪切占比一定不變",
+      "彎曲部分與跨度一次方相關，剪切隨立方"
+    ],
+    "answer": 1,
+    "solution": "剪切所占比例為後項除總量，可將分子、分母同除跨度，化成常數除一個隨跨度平方增加的分母。跨度增加後剪切的絕對量仍會變大，但彎曲增加更快，因而剪切占比反而下降。比較份額時要分清總量與各項變動。",
+    "explanation": "剪切所占比例為後項除總量，可將分子、分母同除跨度，化成常數除一個隨跨度平方增加的分母。跨度增加後剪切的絕對量仍會變大，但彎曲增加更快，因而剪切占比反而下降。比較份額時要分清總量與各項變動。",
+    "optionExplanations": [
+      "剪切絕對量仍與跨度呈正比",
+      "正確：彎曲隨尺度增加更快，帶動占比下降",
+      "兩項增幅不同，分配比例會移動",
+      "將兩個項目的跨度次方互換了"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3831",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3831,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜跨度尺度與變形分離",
+    "question": "同一理想木工字擱柵三點測試，形式為 δ/P=aL³+bL，變數皆採一致單位。此題只問用何種整理可由兩跨度做直線配對估 a、b？",
+    "options": [
+      "縱軸取 δ/P，橫軸取 L",
+      "縱軸取 δ/P，橫軸取 L³，且必通原點",
+      "縱軸取 δL/P，橫軸取 L²",
+      "縱軸取 δ/(PL)，橫軸取 L²"
+    ],
+    "answer": 3,
+    "solution": "把方程兩邊同除跨度，成為變位除力量與跨度的乘積等於常數乘跨度平方再加另一常數。於是以跨度平方當橫座標、經跨度正規化的柔度當縱軸，可從兩點估計斜率與截距。直接畫原柔度對跨度一般保留非線性。",
+    "explanation": "把方程兩邊同除跨度，成為變位除力量與跨度的乘積等於常數乘跨度平方再加另一常數。於是以跨度平方當橫座標、經跨度正規化的柔度當縱軸，可從兩點估計斜率與截距。直接畫原柔度對跨度一般保留非線性。",
+    "optionExplanations": [
+      "仍保留立方和一次，非單一仿射關係",
+      "尚有剪切一次項，且不應強制通原點",
+      "乘上跨度會形成四次和二次項",
+      "正確：除跨度使立方與一次項變成二次與常數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3832",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3832,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜跨度尺度與變形分離",
+    "question": "對理想木工字梁已得到 δ/(PL)=cL²+d。試驗給 L² 分別為 4、9 的兩個標準化量，對應 δ/(PL) 為 0.9、1.9（同一套單位），估 c、d 各為何？",
+    "options": [
+      "0.20、0.10",
+      "0.20、0.90",
+      "0.10、0.20",
+      "0.40、0.10"
+    ],
+    "answer": 0,
+    "solution": "新座標下兩點的橫向差為五，縱向差為一，所以斜率為零點二。直線截距可把此斜率代回第一點，用零點九減零點二乘四，得到零點一。不能把第一個縱向讀值直接視為截距，因量測點的跨度平方並非零。",
+    "explanation": "新座標下兩點的橫向差為五，縱向差為一，所以斜率為零點二。直線截距可把此斜率代回第一點，用零點九減零點二乘四，得到零點一。不能把第一個縱向讀值直接視為截距，因量測點的跨度平方並非零。",
+    "optionExplanations": [
+      "正確：先計兩點的線斜率，再取任何一點回代",
+      "把首點縱值當成零橫座標的截距",
+      "互換線性係數與常數的位置",
+      "斜率沒有依橫軸兩讀數差計算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3833",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3833,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜跨度尺度與變形分離",
+    "question": "某研究對跨度相同的兩件木工字梁，在一次力級取得靜力撓度。若只用這個總撓度，想同時估這個梁的獨立彎曲與剪切柔度，哪個說法合適？",
+    "options": [
+      "有一個總撓度便可任意定出兩個獨立柔度值",
+      "通常需要獨立量測或改變條件，單點不足以分離",
+      "量取試件重量後就必能唯一得到兩個變形項",
+      "兩個分量在方程內各出現一次，所以均可解"
+    ],
+    "answer": 1,
+    "solution": "同一配置下只量到一個總位移，反映兩個未知柔度乘上各係數後的加總。即使相同條件做重複測試能降低雜訊，也不增加新的力學關係式。若希望分開兩個分量，可以使用不同跨度或相應的額外觀測，但不能直接從單點拆開。",
+    "explanation": "同一配置下只量到一個總位移，反映兩個未知柔度乘上各係數後的加總。即使相同條件做重複測試能降低雜訊，也不增加新的力學關係式。若希望分開兩個分量，可以使用不同跨度或相應的額外觀測，但不能直接從單點拆開。",
+    "optionExplanations": [
+      "任意分配有多解，不能當已量得",
+      "正確：辨析單一觀測不能解兩個獨立未知",
+      "重量不是這個靜力模型的第二個獨立柔度式",
+      "方程同時含兩未知並不提供兩條獨立式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3834",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3834,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜跨度尺度與變形分離",
+    "question": "資料表將「忽略剪切反推的等效抗彎剛度」與「另行分離出的抗彎剛度」放在同欄。何者是正確修正？",
+    "options": [
+      "各自標出模型假設，不將表觀值當純彎曲值",
+      "柱狀圖顏色一致即可省略變形來源資訊",
+      "因單位一致，兩種資料其實相同",
+      "把等效二字刪掉即可避免混淆"
+    ],
+    "answer": 0,
+    "solution": "依總撓度反算而忽略剪切，會把剪切變形也等效進彎曲柔度；另用模型或量測分離之後的數字代表不同層級的定義。兩者即使都用抗彎剛度的單位，也必須清楚標出反算條件，才能與其他試體做合理比較。",
+    "explanation": "依總撓度反算而忽略剪切，會把剪切變形也等效進彎曲柔度；另用模型或量測分離之後的數字代表不同層級的定義。兩者即使都用抗彎剛度的單位，也必須清楚標出反算條件，才能與其他試體做合理比較。",
+    "optionExplanations": [
+      "正確：相同單位下仍須區分反算假設",
+      "視覺樣式不能提供模型條件",
+      "同單位不保證在同一撓度模型內",
+      "刪名稱不會消除物理差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3835",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3835,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜模態資料與可觀測性",
+    "question": "木工字擱柵橫向振動試驗記第一和第二個可辨識頻率。資料整理前，最應說清哪項內容？",
+    "options": [
+      "只有支承名稱，無須管激發及測點位置",
+      "兩個頻率各自對應的振態及支承條件",
+      "把任何兩個譜峰都視為相同振態的重複值",
+      "將較大的峰自動標為彎曲剛度本身"
+    ],
+    "answer": 1,
+    "solution": "單一頻率是一種動態反應指標，振態不同就代表沿樑的變形形狀可能不同。支承及激發與量測位置也影響哪些模式容易被觀察。因此比對多個頻率應保留模式辨識與測試邊界，不能直接把任一譜峰當剛度數表。",
+    "explanation": "單一頻率是一種動態反應指標，振態不同就代表沿樑的變形形狀可能不同。支承及激發與量測位置也影響哪些模式容易被觀察。因此比對多個頻率應保留模式辨識與測試邊界，不能直接把任一譜峰當剛度數表。",
+    "optionExplanations": [
+      "測點與激發位置是判讀可觀測性的資訊",
+      "正確：模式與邊界決定兩峰應如何被解讀",
+      "兩峰未必是同一變形模式",
+      "頻率和抗彎剛度並非同一物理量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3836",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3836,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜模態資料與可觀測性",
+    "question": "假想木工字擱柵的截面材料不變，用兩類試驗型式辨識參數。模型中某模態總變形能 12 J，分為彎曲 9 J 和剪切 3 J；另一模態總能 15 J，其中剪切 6 J。哪個模態的剪切能占比較高？",
+    "options": [
+      "第二模態 50%，高於第一的 25%",
+      "兩個都 25%，因試片相同",
+      "第二模態 40%，高於第一的 25%",
+      "第一模態 75%，高於第二的 60%"
+    ],
+    "answer": 2,
+    "solution": "比較的是指定振態中剪切能量對其整體變形能的比例，不是兩振態間的剪切能量倍數。第一用三焦耳除十二焦耳為四分之一，第二用六除十五得五分之二。模態改變可以改變兩部分的相對權重，而不需假設材料本身已變。",
+    "explanation": "比較的是指定振態中剪切能量對其整體變形能的比例，不是兩振態間的剪切能量倍數。第一用三焦耳除十二焦耳為四分之一，第二用六除十五得五分之二。模態改變可以改變兩部分的相對權重，而不需假設材料本身已變。",
+    "optionExplanations": [
+      "第二模態錯用第一模態的總能量",
+      "相同試片不會限制不同振態的能量份額",
+      "正確：用各模態的總能量作各自分母",
+      "兩個比例都是彎曲在總能中的份額"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3837",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3837,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜模態資料與可觀測性",
+    "question": "同一木工字梁的某一可辨振態試驗，第一次檯架照片顯示某支承有鬆動，第二次重作支承。兩次頻率不同且質量估計相同。何種結論合適？",
+    "options": [
+      "先查邊界差，同質量不足以將變化全歸為材性",
+      "質量一樣時頻率不同，只可能是材料模數改變",
+      "把兩次頻率取平均一定等於理想模型值",
+      "支承變化只影響初始位置，不影響振動頻率"
+    ],
+    "answer": 0,
+    "solution": "相同材料和質量仍可能透過支承彈性或拘束改變模態剛度。既然已有支承變更的紀錄，應先保留並對照這一差異。頻率的量測只能報該配置下的結果，不應從沒有保持相同邊界的兩輪資料推斷整支梁的材料模數變動。",
+    "explanation": "相同材料和質量仍可能透過支承彈性或拘束改變模態剛度。既然已有支承變更的紀錄，應先保留並對照這一差異。頻率的量測只能報該配置下的結果，不應從沒有保持相同邊界的兩輪資料推斷整支梁的材料模數變動。",
+    "optionExplanations": [
+      "正確：邊界是頻率反應的重要變因之一",
+      "相同質量不會消除支承變動",
+      "平均值未必對應任何理想支承值",
+      "支承狀態也會改變動態允許模式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3838",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3838,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜模態資料與可觀測性",
+    "question": "木工字梁敲擊測試時，感測器恰好位在某一對稱振態的位移節點，其他測點已確認該振態存在。該感測器的記錄應如何理解？",
+    "options": [
+      "可將支承頻率視為這個不存在的振態",
+      "沒有強峰可證明該振態在整根梁不存在",
+      "感測器讀值小代表試件質量必然很低",
+      "可能因該點對此振態反應很小而不易辨識"
+    ],
+    "answer": 3,
+    "solution": "模態形狀中某些位置的理想振幅可接近零，即使整根梁存在該振態，剛好放在節點附近的感測器也可能抓不到強反應。應依其餘測點或移動感測位置來判讀，不能把局部訊號微弱等同整件結構缺少某個模式。",
+    "explanation": "模態形狀中某些位置的理想振幅可接近零，即使整根梁存在該振態，剛好放在節點附近的感測器也可能抓不到強反應。應依其餘測點或移動感測位置來判讀，不能把局部訊號微弱等同整件結構缺少某個模式。",
+    "optionExplanations": [
+      "缺讀值不應被無根據的峰值取代",
+      "別處已量得此振態，單點不能否定",
+      "振幅還依激發與振態，無法唯一推出質量",
+      "正確：節點單點的可觀測性較低"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3839",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3839,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜模態資料與可觀測性",
+    "question": "理想對稱工字擱柵的同一個振態，兩等距點在同一時刻讀到 +2 與 −2 mm。以兩點讀值代數平均當唯一資料，會漏掉什麼？",
+    "options": [
+      "兩端相同方向，平均已保留全部運動",
+      "每點運動都必等於零因平均為零",
+      "讀值應為 +4 mm，因合成須取絕對值",
+      "漏掉這個反對稱分量，雖然兩點都有動作"
+    ],
+    "answer": 3,
+    "solution": "同步兩點若等幅反向，代數平均會把正負分量抵銷，但這只是平均這個觀測量成了零。各自的運動依然存在。保留有號分量或利用差資料可分辨反對稱形狀，不能由一個均值就宣告實際試件在各測點都靜止。",
+    "explanation": "同步兩點若等幅反向，代數平均會把正負分量抵銷，但這只是平均這個觀測量成了零。各自的運動依然存在。保留有號分量或利用差資料可分辨反對稱形狀，不能由一個均值就宣告實際試件在各測點都靜止。",
+    "optionExplanations": [
+      "兩點明示為相反方向",
+      "平均為零可由非零正負分量相消",
+      "絕對值相加不能保留反對稱符號",
+      "正確：局部兩點動作等量反向而平均不可見"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3840",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3840,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜模態資料與可觀測性",
+    "question": "一份木梁振動報告用相同試件，在一個模態以跨中讀值定為 1；第二份用另一個位置讀值定為 1。能否將兩份無因次振幅的數字大小直接當作真實位移比較？",
+    "options": [
+      "不能，所以這兩份圖永遠無法作相對形狀比對",
+      "可以，模態形狀都無因次，分母任意而數值不變",
+      "不能，須對齊正規化基準及載振狀態",
+      "可以，只要寫上相同 Hz，就有相同的絕對位移"
+    ],
+    "answer": 2,
+    "solution": "模態形狀的比例常以某一個點或某種數學基準設定。使用不同分母會使同一形狀的各點數字差一個尺度，不表示物理振幅一定不同。若只比較相對形狀，可以先統一正規化；若比較實際位移，仍需實際載振狀態與有量綱記錄。",
+    "explanation": "模態形狀的比例常以某一個點或某種數學基準設定。使用不同分母會使同一形狀的各點數字差一個尺度，不表示物理振幅一定不同。若只比較相對形狀，可以先統一正規化；若比較實際位移，仍需實際載振狀態與有量綱記錄。",
+    "optionExplanations": [
+      "改採共用正規化後可比較相對形狀",
+      "分母改變通常會改變所報數字",
+      "正確：必須區分圖形的比例與試驗的絕對位移",
+      "頻率並不能提供位移幅度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3841",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3841,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜模態資料與可觀測性",
+    "question": "一組假想木工字梁的觀測頻率 10 Hz，模型預估 12 Hz。若誤差定義為（預估−觀測）/觀測，何者正確？",
+    "options": [
+      "模型高估約 16.7%",
+      "模型低估 20%",
+      "模型高估 20%",
+      "高估 2%，因差為 2 Hz"
+    ],
+    "answer": 2,
+    "solution": "先依指定順序用十二減十得到正兩赫茲。接著以觀測的十赫茲作分母，得到正零點二，也就是高估百分之二十。若改以模型值當分母才會約百分之十六點七，與題設的相對誤差定義並不同。",
+    "explanation": "先依指定順序用十二減十得到正兩赫茲。接著以觀測的十赫茲作分母，得到正零點二，也就是高估百分之二十。若改以模型值當分母才會約百分之十六點七，與題設的相對誤差定義並不同。",
+    "optionExplanations": [
+      "把預估值錯作分母",
+      "正差不應解讀為低估",
+      "正確：正差除觀測值對應正的百分之二十",
+      "頻率差的裸數不是百分比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3842",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3842,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜模態資料與可觀測性",
+    "question": "木工字梁研究用多振態資料估算彎曲與剪切，另一研究只報第一個頻率。能否說任何一個第一頻率都能獨自識別兩個剛度？",
+    "options": [
+      "可以，第一模態峰值大就包含兩份剛度數字",
+      "可以，頻率同時依兩項剛度所以都唯一",
+      "不能，因此多模態頻率也無法作任何比對",
+      "不能，還需密度邊界及更多獨立模態或觀測"
+    ],
+    "answer": 3,
+    "solution": "在解析或辨識模型中，單一頻率是多個參數作用後得到的一個觀測。它和兩個剛度都有關，不表示知道一個讀值就能各別求出二者。若有多振態獨立資訊及合適的模型，則可能提高辨識力，還應核對質量和邊界。",
+    "explanation": "在解析或辨識模型中，單一頻率是多個參數作用後得到的一個觀測。它和兩個剛度都有關，不表示知道一個讀值就能各別求出二者。若有多振態獨立資訊及合適的模型，則可能提高辨識力，還應核對質量和邊界。",
+    "optionExplanations": [
+      "峰值大小沒有提供兩個獨立剛度量",
+      "同一關係式含兩個未知仍不夠",
+      "多樣觀測在模型條件成立時可用於比較",
+      "正確：單一輸出不能唯一確定所有參數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3843",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3843,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜模型驗證及量測邊界",
+    "question": "木工字擱柵的模型以兩跨度校準後，對第三跨度預估總撓度 6.2 mm。第三跨度同配置實測 7.0 mm。若殘差定義為「實測減預估」，如何報？",
+    "options": [
+      "+13.2 mm，模型高估該驗證點",
+      "+0.8 mm，模型低估該驗證點",
+      "−0.8 mm，模型低估該驗證點",
+      "+0.8 mm，模型高估該驗證點"
+    ],
+    "answer": 1,
+    "solution": "依題的殘差方向，以實測七毫米扣掉六點二毫米為正零點八毫米。正號此時表示量值比模型高，也就是模型在這一點偏小。它是第三跨度的一筆結果，不宜再作為已被拿來校準模型的點，也不能給出所有跨度的總體偏差。",
+    "explanation": "依題的殘差方向，以實測七毫米扣掉六點二毫米為正零點八毫米。正號此時表示量值比模型高，也就是模型在這一點偏小。它是第三跨度的一筆結果，不宜再作為已被拿來校準模型的點，也不能給出所有跨度的總體偏差。",
+    "optionExplanations": [
+      "把實測與預測相加沒有形成殘差",
+      "正確：正殘差等於實測較大，即模型低估",
+      "先後相減的符號顛倒",
+      "正值在題定意義下不表示模型較大"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3844",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3844,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜模型驗證及量測邊界",
+    "question": "假想木工字梁跨度試驗的估計方程為 M = aX+b，其兩讀點 X 分別 4.0、4.2。兩次 M 量測差有 ±0.04 單位的不確定度。只依 ΔM/ΔX 差值，斜率一項約有多少不確定度？",
+    "options": [
+      "±0.20",
+      "±0.008",
+      "±0.04",
+      "±5.0"
+    ],
+    "answer": 0,
+    "solution": "兩橫座標類似時，分母差相當小。題目給的是縱差本身的不確定度，因此可直接取零點零四除以零點二，得到斜率的不確定度正負零點二零。若兩跨度的橫向差量更大，在相同的縱差噪音下，這一項影響才會較小。",
+    "explanation": "兩橫座標類似時，分母差相當小。題目給的是縱差本身的不確定度，因此可直接取零點零四除以零點二，得到斜率的不確定度正負零點二零。若兩跨度的橫向差量更大，在相同的縱差噪音下，這一項影響才會較小。",
+    "optionExplanations": [
+      "正確：縱差不確定度要除以實際橫差",
+      "把兩量乘起來，不是斜率擾動",
+      "漏除橫向差，還是縱差本身",
+      "取比值倒數，相當於顛倒兩種擾動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3845",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3845,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜模型驗證及量測邊界",
+    "question": "一批木工字擱柵在同一跨度、同一力級重複測十次，另一批在不同跨度做兩次。欲驗證既有模型能不能外推跨距時，兩做法各能提供什麼？",
+    "options": [
+      "兩種做法都是十次獨立跨距資訊",
+      "前者看重現性，後者才補不同跨距的條件變化",
+      "十次重複便可精確取代新跨度的測試",
+      "不同跨度也只反映同條件下的儀器重現性"
+    ],
+    "answer": 1,
+    "solution": "同一配置下重複有助於估計讀值重現性，不會讓取樣自動跨到其他尺度。若在另一跨度重新測試，則可以觀察模型在改變幾何條件後的預測能力，但仍需保持其他設定可比。兩者的證據功能不同，不能只依試驗次數互換。",
+    "explanation": "同一配置下重複有助於估計讀值重現性，不會讓取樣自動跨到其他尺度。若在另一跨度重新測試，則可以觀察模型在改變幾何條件後的預測能力，但仍需保持其他設定可比。兩者的證據功能不同，不能只依試驗次數互換。",
+    "optionExplanations": [
+      "量測次數不是獨立跨距數",
+      "正確：清楚區分重複同條件與測新條件",
+      "在同跨度增加次數不代表試過其他跨度",
+      "跨距不同是新的條件而非同條件重複"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3846",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3846,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜模型驗證及量測邊界",
+    "question": "兩組木工字梁試驗都用固定地面為位移基準。甲試驗讀得跨中向下 5 mm、參考支座向下 1 mm；乙讀跨中向下 6 mm、參考支座向下 2 mm。若各試驗的兩支座都等量同向下降，此兩筆相對變位為何？",
+    "options": [
+      "甲 4 mm、乙 8 mm",
+      "兩筆都 4 mm",
+      "甲 5 mm、乙 6 mm",
+      "甲 6 mm、乙 8 mm"
+    ],
+    "answer": 1,
+    "solution": "跨中絕對讀值可能包含支承對固定基準的運動。題意指定使用支座線作參考，前一筆用五減一得四毫米，後一筆六減二也得四毫米。不同的絕對位移在同向修正後可以對應同一相對結構變形。",
+    "explanation": "跨中絕對讀值可能包含支承對固定基準的運動。題意指定使用支座線作參考，前一筆用五減一得四毫米，後一筆六減二也得四毫米。不同的絕對位移在同向修正後可以對應同一相對結構變形。",
+    "optionExplanations": [
+      "兩次必各用自己的同向位移扣除",
+      "正確：各自扣該測試支座的共同下移",
+      "仍採絕對讀值而未校正",
+      "將共同位移重計一次而非扣除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3847",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3847,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜模型驗證及量測邊界",
+    "question": "理想木工字梁在基準模型中彎曲撓度 6 mm、剪切撓度 2 mm。若同載下只使有效剪切剛度成原本兩倍，且題設假定彎曲部分不變，總變位何者正確？",
+    "options": [
+      "6 mm",
+      "4 mm",
+      "10 mm",
+      "7 mm"
+    ],
+    "answer": 3,
+    "solution": "在這個固定力和線性剪切的模型，剪切位移與剪切剛度成反比，故剛度變成兩倍使原本兩毫米變為一毫米。彎曲項已指定維持六毫米，合計七毫米。不能把整個總量都減半，也不會因有限剛度而把剪切變位完全消除。",
+    "explanation": "在這個固定力和線性剪切的模型，剪切位移與剪切剛度成反比，故剛度變成兩倍使原本兩毫米變為一毫米。彎曲項已指定維持六毫米，合計七毫米。不能把整個總量都減半，也不會因有限剛度而把剪切變位完全消除。",
+    "optionExplanations": [
+      "消除剪切項相當於假定無限剛度",
+      "將兩個不同來源的變形都減半",
+      "把剪切位移隨剛度的方向算反",
+      "正確：保留彎曲份額，僅將剪切項除二"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3848",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3848,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜模型驗證及量測邊界",
+    "question": "某木工字擱柵原始研究提供不同系列與跨度的靜態和振動對照。引用於另一含不同腹板材質且支承不同的構件時，應避開哪項聲明？",
+    "options": [
+      "另行確認支承及量測的可比性",
+      "原研究可供解釋何以須保留剪切變形",
+      "要把原試驗材料與新構件的差異表列",
+      "該原始測值可不經確認直接作新構件的實測值"
+    ],
+    "answer": 3,
+    "solution": "原研究中的數據本身只是在特定試件和條件取得。腹板材質及支承若有改變，將原數字直接當成使用中另一個構件的實測會混淆來源。仍可引用研究解釋機理、比對模型和幫助規劃比較，但應明確說明哪些條件不同，不能冒充新量測。",
+    "explanation": "原研究中的數據本身只是在特定試件和條件取得。腹板材質及支承若有改變，將原數字直接當成使用中另一個構件的實測會混淆來源。仍可引用研究解釋機理、比對模型和幫助規劃比較，但應明確說明哪些條件不同，不能冒充新量測。",
+    "optionExplanations": [
+      "先確認試驗配置是合宜作法",
+      "用研究作原理解說並不超出證據",
+      "材料差異是合理的可比性資訊",
+      "正確：跨試體使用須區分既有案例與實測紀錄"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3849",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3849,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜模型驗證及量測邊界",
+    "question": "教學木梁用模型估出兩跨度的抗彎和剪切參數。學生再用相同兩筆量測，發現比對均吻合。哪一項最應另做，才可說具有獨立驗證？",
+    "options": [
+      "將兩筆資料換單位即可視為另一次校準",
+      "重複拿相同兩筆畫圖，畫的次數更多就算驗證",
+      "再取未用於估參數的跨度或另一獨立試件資料",
+      "取其中一筆較吻合的點，移去另一筆稱作驗證"
+    ],
+    "answer": 2,
+    "solution": "用於擬合的資料是模型學得參數的來源，吻合其中的點並不能單獨證明它能反映新條件。若希望檢查外推，應比對沒有參與調整的跨度或其他可比試體的量測。重新繪圖、換單位或略掉部分數據不會產生新的獨立資料。",
+    "explanation": "用於擬合的資料是模型學得參數的來源，吻合其中的點並不能單獨證明它能反映新條件。若希望檢查外推，應比對沒有參與調整的跨度或其他可比試體的量測。重新繪圖、換單位或略掉部分數據不會產生新的獨立資料。",
+    "optionExplanations": [
+      "換單位不產生新樣本",
+      "同一資料多次展示仍是同一筆證據",
+      "正確：用未參與校準的觀測作獨立對照",
+      "選取已校準點不是新的驗證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3850",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3850,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木工字擱柵彎曲與剪切｜模型驗證及量測邊界",
+    "question": "假想木工字梁以兩跨度辨識得到 δ/(PL)=0.20L²+0.10。橫軸計算值 L²=16 時，另一件同邊界的實測縱值為 3.5。依此簡化模型，預測值及實測減預測各是何值？",
+    "options": [
+      "3.20、+0.30",
+      "0.90、+2.60",
+      "3.30、+0.20",
+      "3.30、−0.20"
+    ],
+    "answer": 2,
+    "solution": "依已給模型把十六代入橫軸位置，以零點二乘十六再加截距零點一，預測是三點三。實測為三點五，兩者照題指定的順序相減為正零點二。這裡比較的是以跨度正規化過的柔度，非直接把縱座標叫毫米撓度。",
+    "explanation": "依已給模型把十六代入橫軸位置，以零點二乘十六再加截距零點一，預測是三點三。實測為三點五，兩者照題指定的順序相減為正零點二。這裡比較的是以跨度正規化過的柔度，非直接把縱座標叫毫米撓度。",
+    "optionExplanations": [
+      "漏掉常數剪切項所以預測量偏低",
+      "把跨度而非跨度平方直接當成橫座標",
+      "正確：以指定新橫座標代入完整方程後再求殘差",
+      "預測數正確，但實測與模型的相減順序反了"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Structures 作者原始研究：由擱柵橫向振動分辨木工字梁彎曲與剪切剛度",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029621007938"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
