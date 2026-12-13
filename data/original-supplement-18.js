@@ -11363,5 +11363,3805 @@ if (typeof originalBank !== "undefined" && originalBank.length === 14441) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4104",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4104,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "分割管孔飾蓋安裝界面",
+    "question": "既有室內圓管已固定，樣板只允許從管側放上飾蓋，不准拆管。Sioux Chief 926 產品說明中哪種構造可對應？",
+    "options": [
+      "飾蓋一側可張開，由側邊圍合",
+      "把管口拆開後由內部擴孔",
+      "飾蓋背後有一支懸吊螺桿",
+      "完整套環一定由管端往牆套"
+    ],
+    "answer": 0,
+    "solution": "原廠指出這個系列做成一側可以張開的形式，目的是在管已就位時仍可從旁裝飾蓋。這只改變飾蓋的進入路徑，不需要處理原管接頭，也不表示這個裝飾件用來承托管身。",
+    "explanation": "原廠指出這個系列做成一側可以張開的形式，目的是在管已就位時仍可從旁裝飾蓋。這只改變飾蓋的進入路徑，不需要處理原管接頭，也不表示這個裝飾件用來承托管身。",
+    "optionExplanations": [
+      "正確：符合原廠說明的側開用途",
+      "不需要改動原有管路界面",
+      "掛件結構不是所述飾蓋特點",
+      "這正是要避免的端部套入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief SnapOne 926 規格及安裝",
+        "url": "https://www.siouxchief.com/docs/default-source/spec-sheets/other/926-Series---SnapOne-CTS-F-C-Plate---Spec-Sheet#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4105",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4105,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "分割管孔飾蓋型式辨識",
+    "question": "Sioux Chief 923-1614C01 和亮鉻外觀塑膠蓋混在同一驗收箱。就正式型號的原廠規格，這份金屬件描述是？",
+    "options": [
+      "無鉸鏈白色鋼蓋",
+      "鉸鏈式鍍鉻鋼",
+      "完整不分割的拋光銅環",
+      "鉸鏈式鍍鉻聚丙烯"
+    ],
+    "answer": 1,
+    "solution": "指定料號在原廠品表屬金屬鉸鏈型地面與天花飾蓋，材料為鍍鉻鋼。外觀上其他零件也可能呈鉻色，但亮度不能證明底材是鋼。到貨表應分開核材料、飾面和開合結構。",
+    "explanation": "指定料號在原廠品表屬金屬鉸鏈型地面與天花飾蓋，材料為鍍鉻鋼。外觀上其他零件也可能呈鉻色，但亮度不能證明底材是鋼。到貨表應分開核材料、飾面和開合結構。",
+    "optionExplanations": [
+      "原廠件不是無鉸鏈白色表面",
+      "正確：三項與此料號的資料都一致",
+      "型式及底材都不同",
+      "同色但底材並非此款"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief 923 鉸鏈飾蓋產品頁",
+        "url": "https://www.siouxchief.com/Products/923-1614C01"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4106",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4106,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "分割管孔飾蓋型式辨識",
+    "question": "Sioux Chief 926 系列的鍍鉻色樣看似金屬，主張主體就是鋼；原廠技術資料列的鍍鉻款底材到底是？",
+    "options": [
+      "壓鑄鋅",
+      "不鏽鋼",
+      "陽極鋁",
+      "聚丙烯"
+    ],
+    "answer": 3,
+    "solution": "這個家族在材料欄列的是聚丙烯與鍍鉻聚丙烯，不是以鉻色來分類金屬強度。收樣紀錄應明列基材和外觀飾面有不同意義；把表面名稱直接當成主體材質，會把另一構造類別混進產品表。",
+    "explanation": "這個家族在材料欄列的是聚丙烯與鍍鉻聚丙烯，不是以鉻色來分類金屬強度。收樣紀錄應明列基材和外觀飾面有不同意義；把表面名稱直接當成主體材質，會把另一構造類別混進產品表。",
+    "optionExplanations": [
+      "表未列此款為鋅合金",
+      "鉻色不代表不鏽鋼",
+      "該款並非陽極處理金屬",
+      "正確：與原廠材料欄直接相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief SnapOne 926 規格及安裝",
+        "url": "https://www.siouxchief.com/docs/default-source/spec-sheets/other/926-Series---SnapOne-CTS-F-C-Plate---Spec-Sheet#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4107",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4107,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "飾蓋覆蓋與剖面尺寸",
+    "question": "選用 Sioux Chief 926 的 ¾ CTS，原廠飾蓋外徑 2.78 吋。若裝飾孔徑 2.40 吋、理想同心、不計面型倒角，每一側名目遮蓋寬度？",
+    "options": [
+      "0.14 吋",
+      "0.28 吋",
+      "0.19 吋",
+      "0.38 吋"
+    ],
+    "answer": 2,
+    "solution": "零件外徑減牆孔直徑是零點三八吋，因為兩個圓的圓心相同，這個差會平均分到直徑的兩端。單邊的名目覆蓋就是零點一九吋；實際偏心、外框形狀及完工容差仍需另外驗。",
+    "explanation": "零件外徑減牆孔直徑是零點三八吋，因為兩個圓的圓心相同，這個差會平均分到直徑的兩端。單邊的名目覆蓋就是零點一九吋；實際偏心、外框形狀及完工容差仍需另外驗。",
+    "optionExplanations": [
+      "使用未給定的差額",
+      "不符兩個題設直徑的半差",
+      "正確：兩圓直徑差除以二",
+      "這是總直徑差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief SnapOne 926 規格及安裝",
+        "url": "https://www.siouxchief.com/docs/default-source/spec-sheets/other/926-Series---SnapOne-CTS-F-C-Plate---Spec-Sheet#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4108",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4108,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "飾蓋覆蓋與剖面尺寸",
+    "question": "對照 Sioux Chief 淺型 910-2 與同樣名目 ½ 吋的 911-2。兩件飾蓋同外徑，實際內孔是否可用相同的量規驗收？",
+    "options": [
+      "可以，兩型均為 0.840 吋內徑",
+      "不行，因兩型外徑不同且內徑相同",
+      "不行，兩型內徑分別為 0.625 與 0.840 吋",
+      "可以，兩型均為 0.625 吋內徑"
+    ],
+    "answer": 2,
+    "solution": "兩種產品名目數一樣，前者依銅管名目尺寸，後者按鐵管名目尺寸，實際接管開孔分開列。外框遮蔽直徑雖然同為二點四八零吋，不能拿這個共通外形來判定相同中心內孔應過同一規格。",
+    "explanation": "兩種產品名目數一樣，前者依銅管名目尺寸，後者按鐵管名目尺寸，實際接管開孔分開列。外框遮蔽直徑雖然同為二點四八零吋，不能拿這個共通外形來判定相同中心內孔應過同一規格。",
+    "optionExplanations": [
+      "只有後者是此值",
+      "內外變化關係被說反",
+      "正確：依兩種內孔值各自控制",
+      "只有前者是此值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief 910／911／923 淺型飾蓋規格",
+        "url": "https://siouxchief.com/docs/default-source/spec-sheets/other/910-911-923-Series---Shallow-Escutcheons---Spec-Sheet#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4109",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4109,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "飾蓋覆蓋與剖面尺寸",
+    "question": "司控圖採 Sioux Chief 淺型 911-6D，旁邊另列一般款 911-6。若改採 D 款只為改善遮邊，哪個尺寸確實變大且管側內徑不變？",
+    "options": [
+      "飾蓋外徑由 3.240 到 3.500 吋",
+      "中心內徑由 1.900 到 2.375 吋",
+      "外徑由 3.500 縮回 3.240 吋",
+      "中心內徑由 1.900 縮成 1.500 吋"
+    ],
+    "answer": 0,
+    "solution": "型錄分別列兩款同樣接一又二分之一吋級的管，中心開孔都為一點九吋，但外框尺寸不同。遮邊問題因此應辨明改的是外覆蓋範圍，不是換管徑或誤用二吋級的其他內孔。",
+    "explanation": "型錄分別列兩款同樣接一又二分之一吋級的管，中心開孔都為一點九吋，但外框尺寸不同。遮邊問題因此應辨明改的是外覆蓋範圍，不是換管徑或誤用二吋級的其他內孔。",
+    "optionExplanations": [
+      "正確：兩件外徑記載正確",
+      "這不是指定 D 款內孔",
+      "外徑增加而非縮小",
+      "兩件中心孔均未變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief 910／911／923 淺型飾蓋規格",
+        "url": "https://siouxchief.com/docs/default-source/spec-sheets/other/910-911-923-Series---Shallow-Escutcheons---Spec-Sheet#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4110",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4110,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "飾蓋覆蓋與剖面尺寸",
+    "question": "Sioux Chief 923 1½ 吋 Tubular 有 Deep Box 及 Deep Bell 兩件；板前總容許淨深 1.50 吋，僅查原廠深度。哪個品型可在此深度內？",
+    "options": [
+      "Deep Bell，標 1.30 吋",
+      "兩款都在 1.50 吋內",
+      "兩款都需大於 1.50 吋",
+      "Deep Box，標 1.30 吋"
+    ],
+    "answer": 0,
+    "solution": "這兩款雖同中心孔及外徑，原廠剖面的軸向高度不同。喇叭型是一點三零吋而小於可用空間，盒型是一點七二吋已超出。這只是幾何選型，不能由同樣的徑向尺寸代替獨立的深向查驗。",
+    "explanation": "這兩款雖同中心孔及外徑，原廠剖面的軸向高度不同。喇叭型是一點三零吋而小於可用空間，盒型是一點七二吋已超出。這只是幾何選型，不能由同樣的徑向尺寸代替獨立的深向查驗。",
+    "optionExplanations": [
+      "正確：採用有餘裕的實際高度",
+      "盒型實際超出空間",
+      "喇叭型實際未超出",
+      "把喇叭型的高度誤給盒型"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief 923 深型飾蓋規格",
+        "url": "https://cdn.siouxchief.com/prodscmwebsite/SpecSheets/923%20SERIES%20-%20DEEP%20ESCUTCHEONS%20-%20SPEC%20SHEET.PDF#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4111",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4111,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "分割管孔飾蓋安裝界面",
+    "question": "Oatey HDC1117 樣板周邊有突出轉接外形，只比較原廠為何做成盒形深蓋。哪項最貼近產品說明？",
+    "options": [
+      "為了讓深蓋可容納並罩過轉接外形",
+      "為了將深蓋變成管路止漏墊片",
+      "為了用外緣作為膨脹縫補強件",
+      "為了讓盒形承托整段管件重量"
+    ],
+    "answer": 0,
+    "solution": "原廠說明盒形可利於裝配並套過特定轉接頭，方案功能仍是遮蔽通孔及收邊。即使構件較深，看起來能包住零件，也不能把它當作管道連接、承重、止水或其他工程性能的證明。",
+    "explanation": "原廠說明盒形可利於裝配並套過特定轉接頭，方案功能仍是遮蔽通孔及收邊。即使構件較深，看起來能包住零件，也不能把它當作管道連接、承重、止水或其他工程性能的證明。",
+    "optionExplanations": [
+      "正確：對應原廠給出的剖面選用理由",
+      "飾蓋非密封接頭",
+      "不是控制結構縫的材料",
+      "原廠沒有給出承托設計用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oatey HDC1117 深型飾蓋",
+        "url": "https://www.oatey.com/products/P_038753005225/oatey-deep-pattern-flanges?upc=038753005225"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4112",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4112,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "飾蓋覆蓋與剖面尺寸",
+    "question": "Sioux Chief 927 的 2 吋 IPS 飾蓋以原廠外徑 4.40 吋居中試放；櫃板圓孔半徑 2.25 吋。只依名目值判遮蔽何者正確？",
+    "options": [
+      "飾蓋全徑少 0.05 吋，不能全遮",
+      "飾蓋全徑多 0.10 吋，可以全遮",
+      "飾蓋全徑少 0.10 吋，不能全遮",
+      "飾蓋直徑與開口完全相同"
+    ],
+    "answer": 2,
+    "solution": "題目提供的櫃板洞是半徑，換成全徑應乘二等於四點五零吋。飾蓋外徑只有四點四零吋，按中心對正仍不夠遮完整圓口，全徑差為零點一零吋。這不是拿半徑直接比外徑。",
+    "explanation": "題目提供的櫃板洞是半徑，換成全徑應乘二等於四點五零吋。飾蓋外徑只有四點四零吋，按中心對正仍不夠遮完整圓口，全徑差為零點一零吋。這不是拿半徑直接比外徑。",
+    "optionExplanations": [
+      "零點零五是半徑差不是全徑差",
+      "外框沒有比開孔大",
+      "正確：先統一至全徑再比較",
+      "兩者的全徑並不相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief 927 IPS 尺寸資料表",
+        "url": "https://cdn.siouxchief.com/prodscmwebsite/SpecSheets/927%20SERIES%20-%20SNAPONE%20IPS%20F%26C%20PLATE%20-%20SPEC%20SHEET.PDF"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4113",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4113,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "飾蓋覆蓋與剖面尺寸",
+    "question": "Sioux Chief 920、921 白色淺型件的孔徑須按品型另驗，原廠寸表的 C 欄卻是其剖面共同尺寸。依該欄應標什麼？",
+    "options": [
+      "外徑 9/16 吋",
+      "厚度 9/16 吋",
+      "內徑 9/16 吋",
+      "最小安裝留縫 9/16 吋"
+    ],
+    "answer": 1,
+    "solution": "原廠尺寸橫列表將圓面外徑、套入管外的內徑及厚度各自分欄。此處九個十六分之一吋是兩系列的厚度，不表示所有管子通用或外部遮孔尺寸相同；材規的 C 欄應保留正確量測方向。",
+    "explanation": "原廠尺寸橫列表將圓面外徑、套入管外的內徑及厚度各自分欄。此處九個十六分之一吋是兩系列的厚度，不表示所有管子通用或外部遮孔尺寸相同；材規的 C 欄應保留正確量測方向。",
+    "optionExplanations": [
+      "外徑是分列的平面尺寸",
+      "正確：C 對應剖面厚度標註",
+      "內孔需依相應管制式",
+      "該欄不是現場施工留縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief 920／921 TrimTite 尺寸資料表",
+        "url": "https://cdn.siouxchief.com/prodscmwebsite/SpecSheets/920%20%26%20921%20SERIES%20-%20TRIMTITE%20ESCUTCHEON%20-%20SPEC%20SHEET.PDF"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4114",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4114,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "分割管孔飾蓋型式辨識",
+    "question": "不能把手冊的兩種系列互用。原廠 TrimTite 料號編排中，哪個系列配 CTS，哪個系列配 IPS？",
+    "options": [
+      "920 與 921 均只配 CTS",
+      "920 配 CTS，921 配 IPS",
+      "920 配 IPS，921 配 CTS",
+      "920 與 921 均只配 IPS"
+    ],
+    "answer": 1,
+    "solution": "原廠把兩個系列與不同名目管徑制式對應，料單要從被包覆的尺寸制式開始，再讀後綴。即使同色且產品名稱近似，也不能只依某一個英吋數字就想成中心孔會相同，或將系列欄位顛倒。",
+    "explanation": "原廠把兩個系列與不同名目管徑制式對應，料單要從被包覆的尺寸制式開始，再讀後綴。即使同色且產品名稱近似，也不能只依某一個英吋數字就想成中心孔會相同，或將系列欄位顛倒。",
+    "optionExplanations": [
+      "忽略 921 原廠配 IPS",
+      "正確：對應原廠系列編碼和管制式",
+      "把兩個制式和料號完全對調",
+      "忽略 920 原廠配 CTS"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief 920／921 TrimTite 尺寸資料表",
+        "url": "https://cdn.siouxchief.com/prodscmwebsite/SpecSheets/920%20%26%20921%20SERIES%20-%20TRIMTITE%20ESCUTCHEON%20-%20SPEC%20SHEET.PDF"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4115",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4115,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "分割管孔飾蓋型式辨識",
+    "question": "Sioux Chief 927-6 和 927-6W 都要鋼色管旁試作，工程只是想比較蓋面顏色。原廠產品清單的兩款差異是？",
+    "options": [
+      "兩款均為白色，不分外觀",
+      "前者鉻色，後者白色",
+      "前者白色，後者鉻色",
+      "兩款均為鉻色，只分環高度"
+    ],
+    "answer": 1,
+    "solution": "原廠產品清單同列一又二分之一吋的兩個料號，管制式相同而飾面不同。是否帶有後綴要核對產品頁上的實際色別，不應由相鄰安裝管的顏色代替查驗，也不表示兩款厚薄不同。",
+    "explanation": "原廠產品清單同列一又二分之一吋的兩個料號，管制式相同而飾面不同。是否帶有後綴要核對產品頁上的實際色別，不應由相鄰安裝管的顏色代替查驗，也不表示兩款厚薄不同。",
+    "optionExplanations": [
+      "無後綴者不屬白色",
+      "正確：完整料號對應兩種外觀",
+      "兩件的顏色對調",
+      "帶後綴者仍與鉻色有別"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief 927 原廠產品頁內的 IPS 型式表",
+        "url": "https://www.siouxchief.com/Products/927-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4116",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4116,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "飾蓋覆蓋與剖面尺寸",
+    "question": "Oatey Dearborn 1107C 的原廠說明列 ½ 吋名目，也在尺寸敘述提到可配 CTS 的 ⅝ 吋。這兩欄應怎麼讀？",
+    "options": [
+      "前者是牆厚，後者是飾蓋最大高度",
+      "兩個數字都不是尺寸，是包裝標示",
+      "前者是品型名目，後者是所對應的管外徑",
+      "前者是外蓋直徑，後者是原建築開孔"
+    ],
+    "answer": 2,
+    "solution": "原廠對這款高型裝飾配件同時列名目半吋與適配五個八分之一吋外徑的管，並未將兩者視為同一實量。送審表應把名目制式與實測套合界面放在不同欄位，不能當成牆孔尺寸。",
+    "explanation": "原廠對這款高型裝飾配件同時列名目半吋與適配五個八分之一吋外徑的管，並未將兩者視為同一實量。送審表應把名目制式與實測套合界面放在不同欄位，不能當成牆孔尺寸。",
+    "optionExplanations": [
+      "兩者均非牆厚或高度",
+      "明確都是產品尺寸資訊",
+      "正確：正確辨別名目與套合尺寸",
+      "不能用作外蓋或開牆孔的數值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dearborn 1107C 原廠規格",
+        "url": "https://www.oatey.com/products/P_041193107534/dearborn-high-pattern-chromeplated-flanges?upc=041193107459"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4117",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4117,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "分割管孔飾蓋安裝界面",
+    "question": "Sioux Chief 淺鋼型的桌上裝配樣板以空管模擬，端部大件尚未就位。按原廠裝配次序，飾蓋何時確認碰到已完成牆面？",
+    "options": [
+      "先沿空管推靠完成牆，再裝端部配件",
+      "先永久固定端部件，再將飾蓋從上壓過",
+      "尺寸圖只需飾蓋懸在牆前，不接觸牆面",
+      "端部大件完工後才從後面把環硬塞入"
+    ],
+    "answer": 0,
+    "solution": "這份淺型說明要求先沿管件送入，讓飾蓋抵住已完成牆面，然後才完成端部零件。樣板只需演示界面先後，不用接通或處理任何管線；不能把這種由管端送入的構造理解成側開件。",
+    "explanation": "這份淺型說明要求先沿管件送入，讓飾蓋抵住已完成牆面，然後才完成端部零件。樣板只需演示界面先後，不用接通或處理任何管線；不能把這種由管端送入的構造理解成側開件。",
+    "optionExplanations": [
+      "正確：原廠的先靠牆後裝端接順序",
+      "永久固定在這個步驟之後",
+      "原廠要求與完成牆接觸",
+      "原廠說明並不以端部裝好為前提"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief 910／911／923 淺型飾蓋規格",
+        "url": "https://siouxchief.com/docs/default-source/spec-sheets/other/910-911-923-Series---Shallow-Escutcheons---Spec-Sheet#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4118",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4118,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "飾蓋覆蓋與剖面尺寸",
+    "question": "Sioux Chief ½ IPS 的淺型 911-2 高 0.440 吋；深喇叭型 923-2322C00 高 1.10 吋。只查剖面，後者高出多少？",
+    "options": [
+      "0.440 吋",
+      "0.560 吋",
+      "1.540 吋",
+      "0.660 吋"
+    ],
+    "answer": 3,
+    "solution": "兩個同接近原管尺寸的件指定不同外形深淺，剖面相減是一點一零扣零點四四零，得到零點六六零吋。這是不同零件單獨就位時的比較，不應將它們套疊或把其中一件高度本身當作差量。",
+    "explanation": "兩個同接近原管尺寸的件指定不同外形深淺，剖面相減是一點一零扣零點四四零，得到零點六六零吋。這是不同零件單獨就位時的比較，不應將它們套疊或把其中一件高度本身當作差量。",
+    "optionExplanations": [
+      "只抄淺件自己的高度",
+      "錯把第一個值捨為整一吋",
+      "將兩件深度相加",
+      "正確：一點一零減零點四四零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief 910／911／923 淺型飾蓋規格",
+        "url": "https://siouxchief.com/docs/default-source/spec-sheets/other/910-911-923-Series---Shallow-Escutcheons---Spec-Sheet#page=1"
+      },
+      {
+        "title": "Sioux Chief 923 深型飾蓋規格",
+        "url": "https://cdn.siouxchief.com/prodscmwebsite/SpecSheets/923%20SERIES%20-%20DEEP%20ESCUTCHEONS%20-%20SPEC%20SHEET.PDF#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4119",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4119,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "分割管孔飾蓋型式辨識",
+    "question": "Dearborn 5353 的詢價品項寫「一吋 IPS 一般鋼分割環」，要比對的是成品遮孔而不是支承。從原廠產品頁哪項定位正確？",
+    "options": [
+      "替代管吊桿承托原管重量",
+      "替代配管承壓接頭",
+      "用來改變原管流向",
+      "提供牆、地或天花管孔收面"
+    ],
+    "answer": 3,
+    "solution": "產品頁把它列在管口附近的完工飾件，可在牆、樓地板或天花相應界面遮住穿孔。分割後可圍在既有管外，不因此等於管吊件、壓力零件或流路功能件；這些用途都不能由完成面外觀推定。",
+    "explanation": "產品頁把它列在管口附近的完工飾件，可在牆、樓地板或天花相應界面遮住穿孔。分割後可圍在既有管外，不因此等於管吊件、壓力零件或流路功能件；這些用途都不能由完成面外觀推定。",
+    "optionExplanations": [
+      "原廠並未說此飾件可承托",
+      "不負責管接密封或承壓",
+      "不直接形成管內流路",
+      "正確：符合產品明列的完成面用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oatey Dearborn 鐵管尺寸飾蓋",
+        "url": "https://www.oatey.com/products/P_041193120311/dearborn-floor-and-ceiling-plates-for-iron-pipe-size-tube?upc=041193054487"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4120",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4120,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "飾蓋覆蓋與剖面尺寸",
+    "question": "Sioux Chief 923-2335C00 的尺寸圖用 A、B、C 比對孔與盒身輪廓。C 的量測方向是什麼？",
+    "options": [
+      "平行完成牆面的大外徑",
+      "朝中心伸入的圓孔直徑",
+      "沿管軸的外殼前後高度",
+      "兩個安裝孔間的水平孔距"
+    ],
+    "answer": 2,
+    "solution": "原廠把 C 標成高度，其量測方向是在側視圖從飾蓋前緣到後端靠牆邊。這個值表示突出完成面的空間，不代表正視的外圓或中心孔；標註前應先確認是正視或側視。",
+    "explanation": "原廠把 C 標成高度，其量測方向是在側視圖從飾蓋前緣到後端靠牆邊。這個值表示突出完成面的空間，不代表正視的外圓或中心孔；標註前應先確認是正視或側視。",
+    "optionExplanations": [
+      "外徑對應 B 欄",
+      "中心內徑在 A 欄",
+      "正確：側視圖的軸向高度與表格一致",
+      "沒有把 C 表示成孔距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief 923 深型飾蓋規格",
+        "url": "https://cdn.siouxchief.com/prodscmwebsite/SpecSheets/923%20SERIES%20-%20DEEP%20ESCUTCHEONS%20-%20SPEC%20SHEET.PDF#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4121",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4121,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "分割管孔飾蓋安裝界面",
+    "question": "Sioux Chief 920／921 的送審資料僅問原廠描述的「形狀記憶」所做之事，不問未辨明的樹脂基材。應怎麼理解？",
+    "options": [
+      "用主動開關改變牆面孔位",
+      "使管的名目尺寸自動變大",
+      "使外框可承托與支撐管重",
+      "使飾蓋保持原形並抓住管外"
+    ],
+    "answer": 3,
+    "solution": "在所指定資料表中，形狀記憶是飾蓋能維持自身輪廓及夾住對應管外的特性。這並不改變建築孔大小、管尺寸或承托方式，查驗名稱應保留在飾件的配合特性欄而非放到管路結構。",
+    "explanation": "在所指定資料表中，形狀記憶是飾蓋能維持自身輪廓及夾住對應管外的特性。這並不改變建築孔大小、管尺寸或承托方式，查驗名稱應保留在飾件的配合特性欄而非放到管路結構。",
+    "optionExplanations": [
+      "不是主動控制牆洞的設備",
+      "飾蓋不改變原管尺寸",
+      "產品說的是穩住飾件而非承重",
+      "正確：符合尺寸資料所述的外部抓持"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief 920／921 TrimTite 尺寸資料表",
+        "url": "https://cdn.siouxchief.com/prodscmwebsite/SpecSheets/920%20%26%20921%20SERIES%20-%20TRIMTITE%20ESCUTCHEON%20-%20SPEC%20SHEET.PDF"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4122",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4122,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "分割管孔飾蓋型式辨識",
+    "question": "Oatey 原廠飾蓋型錄把 1101R 和同系列一般淺蓋分開，甲方問這款額外可調零件是什麼？",
+    "options": [
+      "可調懸吊螺桿",
+      "可調金屬通孔鑽座",
+      "可調橡膠套環",
+      "可調牆內管接頭"
+    ],
+    "answer": 2,
+    "solution": "在低型鍍鉻類別中，原廠單獨將這個料號註為有可調橡膠套環，並列兩種名目尺寸。它仍是飾蓋產品，不能由可調即推成緊固在天花的管吊件，也不能把套環說成埋在牆內的配管接頭。",
+    "explanation": "在低型鍍鉻類別中，原廠單獨將這個料號註為有可調橡膠套環，並列兩種名目尺寸。它仍是飾蓋產品，不能由可調即推成緊固在天花的管吊件，也不能把套環說成埋在牆內的配管接頭。",
+    "optionExplanations": [
+      "配件未用螺桿提供懸吊",
+      "產品不是成孔工具構件",
+      "正確：符合型錄對 1101R 的個別註記",
+      "橡膠套是飾蓋不是壓力接件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oatey 原廠飾蓋型錄第 289 印刷頁",
+        "url": "https://www.oatey.com/sites/default/files/2023-02/LCS911M_Oatey2023ProdCat_020123_LR.pdf#page=289"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4123",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4123,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "分割管孔飾蓋型式辨識",
+    "question": "Sioux Chief 923-2522C04 的送樣單要保留其中配套的止付螺絲。原廠將這個機械固定配件列在哪類基材的深形飾蓋？",
+    "options": [
+      "壓鑄聚丙烯",
+      "鑄黃銅",
+      "薄板陽極鋁",
+      "無底材的電鍍層"
+    ],
+    "answer": 1,
+    "solution": "原廠列這款為附止付螺絲的深型鑄黃銅飾蓋，外部可呈鉻色。驗收時應把本體材料、表面處理及連接件分欄，不因外表亮鉻就將它和其他外觀近似的鋼或塑膠件併成同一構造。",
+    "explanation": "原廠列這款為附止付螺絲的深型鑄黃銅飾蓋，外部可呈鉻色。驗收時應把本體材料、表面處理及連接件分欄，不因外表亮鉻就將它和其他外觀近似的鋼或塑膠件併成同一構造。",
+    "optionExplanations": [
+      "此品並非塑膠製件",
+      "正確：底材與原廠附件清單相符",
+      "未列陽極鋁底材",
+      "表面色無法代替鑄造基材"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief 鑄黃銅飾蓋產品表",
+        "url": "https://www.siouxchief.com/Products/923-2522C04"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4124",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4124,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "飾蓋覆蓋與剖面尺寸",
+    "question": "Sioux Chief 926 三個 CTS 尺寸的工程剖面想用同一個高度標記，但內外孔不同。按照原廠高度表應統一標哪項？",
+    "options": [
+      "0.875 吋",
+      "0.45 吋",
+      "0.625 吋",
+      "1.125 吋"
+    ],
+    "answer": 1,
+    "solution": "規格表內三個管級的中心孔和外徑分別有變化，垂直高度欄則都列零點四五吋。因此只可根據表將高度統一，不應連內部開孔也視為固定，更不能把其中一個管級的內孔抄作全系列高度。",
+    "explanation": "規格表內三個管級的中心孔和外徑分別有變化，垂直高度欄則都列零點四五吋。因此只可根據表將高度統一，不應連內部開孔也視為固定，更不能把其中一個管級的內孔抄作全系列高度。",
+    "optionExplanations": [
+      "是另種內孔而不是高度",
+      "正確：三個型號的高度都相同此值",
+      "是其中一種內孔而不是高度",
+      "是較大內孔而不是高度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief SnapOne 926 規格及安裝",
+        "url": "https://www.siouxchief.com/docs/default-source/spec-sheets/other/926-Series---SnapOne-CTS-F-C-Plate---Spec-Sheet#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4125",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4125,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "分割管孔飾蓋型式辨識",
+    "question": "比較同是 1½ 吋的 Sioux Chief 深型資料欄，923-2326C00 是 IPS，923-2336C00 是 Tubular；哪一個較能對應外徑 1.50 吋的演示空管，只比較名目中心孔？",
+    "options": [
+      "923-2326C00 的內徑是 1.50 吋",
+      "兩款中心內徑均是 1.50 吋",
+      "兩款中心內徑均是 1.90 吋",
+      "923-2336C00 的內徑是 1.50 吋"
+    ],
+    "answer": 3,
+    "solution": "同樣寫一又二分之一吋，鋼管名目和薄管實外徑的套合數值不一樣。原廠把前者的中心孔列為一點九零吋、後者為一點五零吋。審查要用可見演示空管的量測外徑配相應孔，不讀名目數字便放行。",
+    "explanation": "同樣寫一又二分之一吋，鋼管名目和薄管實外徑的套合數值不一樣。原廠把前者的中心孔列為一點九零吋、後者為一點五零吋。審查要用可見演示空管的量測外徑配相應孔，不讀名目數字便放行。",
+    "optionExplanations": [
+      "前者其實是一點九零吋",
+      "混淆同名目與同內孔",
+      "後者與前者的內孔不相同",
+      "正確：薄管欄與指定實測直徑相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief 923 深型飾蓋規格",
+        "url": "https://cdn.siouxchief.com/prodscmwebsite/SpecSheets/923%20SERIES%20-%20DEEP%20ESCUTCHEONS%20-%20SPEC%20SHEET.PDF#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4126",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4126,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "飾蓋覆蓋與剖面尺寸",
+    "question": "Sioux Chief 的 927 ¾ 吋品型，名目飾蓋外徑 2.97 吋。現場只檢查平面幾何限界：飾蓋中心到鄰近板邊 1.42 吋，有多少會跨出板邊？",
+    "options": [
+      "0.065 吋",
+      "0.130 吋",
+      "不會跨出",
+      "0.485 吋"
+    ],
+    "answer": 0,
+    "solution": "先將零件全徑二點九七換為半徑一點四八五，再與中心到邊的現場水平距離一點四二比較。超出零點零六五吋；如果把差再乘二，等於誤把單側貼邊限制當成左右兩側對稱的問題。",
+    "explanation": "先將零件全徑二點九七換為半徑一點四八五，再與中心到邊的現場水平距離一點四二比較。超出零點零六五吋；如果把差再乘二，等於誤把單側貼邊限制當成左右兩側對稱的問題。",
+    "optionExplanations": [
+      "正確：正確用單側半徑比較",
+      "把單側差加倍",
+      "半徑已大於中心到邊",
+      "沒有扣正確板邊距離"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief 927 IPS 尺寸資料表",
+        "url": "https://cdn.siouxchief.com/prodscmwebsite/SpecSheets/927%20SERIES%20-%20SNAPONE%20IPS%20F%26C%20PLATE%20-%20SPEC%20SHEET.PDF"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4127",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4127,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "分割管孔飾蓋型式辨識",
+    "question": "Oatey 原廠樓地板飾圈型錄把 5340 與 5340H 並列，查到兩者同為 ½ CTS。標在採購竣工表的 H 依原廠欄位代表何意？",
+    "options": [
+      "原廠另列重規格款",
+      "代表把鉻色自動改白色",
+      "代表中心變成 ½ IPS",
+      "代表換成一吋管規"
+    ],
+    "answer": 0,
+    "solution": "型錄小標把帶該字尾的料號列為較重規格等級，兩件在這一列的管制式與對應外徑仍相同。採購應保存指定等級差異，不能把字尾推成管材或飾面更換，也不代表整件可當承力五金。",
+    "explanation": "型錄小標把帶該字尾的料號列為較重規格等級，兩件在這一列的管制式與對應外徑仍相同。採購應保存指定等級差異，不能把字尾推成管材或飾面更換，也不代表整件可當承力五金。",
+    "optionExplanations": [
+      "正確：原廠字尾表給出的等級意義",
+      "字尾是等級而非白色代號",
+      "兩件仍列相同 CTS",
+      "一吋是另一尺寸列"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oatey 原廠地面天花蓋表",
+        "url": "https://www.oatey.com/sites/default/files/2023-02/LCS911M_Oatey2023ProdCat_020123_LR.pdf#page=291"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4128",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4128,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "分割管孔飾蓋型式辨識",
+    "question": "Dearborn 原廠型錄的低型飾件 1099 與 1099B，尺寸列相同。各到兩原箱，前款 50／箱，後款 250／箱。合計有多少件？",
+    "options": [
+      "700 件",
+      "600 件",
+      "500 件",
+      "300 件"
+    ],
+    "answer": 1,
+    "solution": "包裝表用不同字尾分別列每箱五十與二百五十，即使套合尺寸一樣，箱數換件數也不能用一種欄位。兩箱各別相乘為一百與五百，合計六百；工程要先照型號分開點交再核此總數。",
+    "explanation": "包裝表用不同字尾分別列每箱五十與二百五十，即使套合尺寸一樣，箱數換件數也不能用一種欄位。兩箱各別相乘為一百與五百，合計六百；工程要先照型號分開點交再核此總數。",
+    "optionExplanations": [
+      "多加一百件，非題設交貨",
+      "正確：兩種箱數乘各自裝量再加",
+      "只計後一型兩箱",
+      "只計算各一箱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oatey 原廠飾蓋型錄第 289 印刷頁",
+        "url": "https://www.oatey.com/sites/default/files/2023-02/LCS911M_Oatey2023ProdCat_020123_LR.pdf#page=289"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4129",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4129,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "分割管孔飾蓋型式辨識",
+    "question": "Oatey 原廠清冊要把已到貨的 1117 號附進「低型」、「高喇叭型」或「盒形深型」欄，不比較數量。哪欄才符合型錄？",
+    "options": [
+      "高喇叭型",
+      "獨立管外保護套",
+      "盒形深型",
+      "低型鍍鉻"
+    ],
+    "answer": 2,
+    "solution": "原廠型錄把形式依低型、喇叭高型及盒形深型分段列，指定這個品號在盒形深型的欄內。收件若只看鉻面都一樣就省略剖面類別，容易在需要容凸出界面時錯拿另一種形狀。",
+    "explanation": "原廠型錄把形式依低型、喇叭高型及盒形深型分段列，指定這個品號在盒形深型的欄內。收件若只看鉻面都一樣就省略剖面類別，容易在需要容凸出界面時錯拿另一種形狀。",
+    "optionExplanations": [
+      "高喇叭形的截面不同",
+      "不是獨立包管套件品號",
+      "正確：對應原廠型錄類別表頭",
+      "低型是另外分開的類別"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oatey 原廠飾蓋型錄第 289 印刷頁",
+        "url": "https://www.oatey.com/sites/default/files/2023-02/LCS911M_Oatey2023ProdCat_020123_LR.pdf#page=289"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4130",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4130,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "飾蓋覆蓋與剖面尺寸",
+    "question": "指定 Sioux Chief 深型 923-2335C00 的名目外徑 3.00 吋。舊對稱孔徑 2.60 吋，安裝後飾蓋中心向一側偏移 0.15 吋。最薄一側還有多少名目覆蓋？",
+    "options": [
+      "0.25 吋",
+      "0.35 吋",
+      "0.20 吋",
+      "0.05 吋"
+    ],
+    "answer": 3,
+    "solution": "兩圓同心時，單側覆蓋由直徑差零點四除以二得到零點二吋。一旦中心偏移，較薄的一側要再扣偏移的零點一五，因此只剩零點零五吋；不要拿較寬一側的結果去證明另一側遮住。",
+    "explanation": "兩圓同心時，單側覆蓋由直徑差零點四除以二得到零點二吋。一旦中心偏移，較薄的一側要再扣偏移的零點一五，因此只剩零點零五吋；不要拿較寬一側的結果去證明另一側遮住。",
+    "optionExplanations": [
+      "不符合名目差和偏移量",
+      "這是較寬而不是最薄的一側",
+      "此為假定同心才有的覆蓋",
+      "正確：以半差扣中心偏量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief 923 深型飾蓋規格",
+        "url": "https://cdn.siouxchief.com/prodscmwebsite/SpecSheets/923%20SERIES%20-%20DEEP%20ESCUTCHEONS%20-%20SPEC%20SHEET.PDF#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4131",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4131,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "分割管孔飾蓋型式辨識",
+    "question": "Sioux Chief 923-2522C04 與同類 2 吋 IPS 鑄黃銅裝飾件寫在同一排。班長希望依最小訂購量一次挑一件作異徑樣板；原廠一袋與最小訂購如何分辨？",
+    "options": [
+      "此型每袋兩件且最小訂量二十件",
+      "此型每袋一件但最小訂量十二件",
+      "此型每袋十二件但最小訂量一件",
+      "此型每袋及最小訂量均為一件"
+    ],
+    "answer": 3,
+    "solution": "原廠表列指定鑄黃銅件按每袋一件供應，最小訂量也是一件，另有整箱欄位。規劃樣板時須分清單袋、最小可訂批量與整箱才不會漏報數量，其他系列的起訂值不代表此型亦相同。",
+    "explanation": "原廠表列指定鑄黃銅件按每袋一件供應，最小訂量也是一件，另有整箱欄位。規劃樣板時須分清單袋、最小可訂批量與整箱才不會漏報數量，其他系列的起訂值不代表此型亦相同。",
+    "optionExplanations": [
+      "兩欄均不是原廠表的數量",
+      "把其他系列的起訂值套進",
+      "袋裝不為十二件",
+      "正確：如實讀單包與起訂欄"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sioux Chief 鑄黃銅飾蓋產品表",
+        "url": "https://www.siouxchief.com/Products/923-2522C04"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3176",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3176,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜光學量與燈光視覺",
+    "question": "遮陽貼膜玻璃試片同時列出可見光透射率與總太陽光透射率。要初步比較窗邊的自然光保留，不預測眩光時優先看哪項？",
+    "options": [
+      "把日射透射率直接當成眩光評分",
+      "只看膜材每平方米質量",
+      "以玻璃厚度比直接換算自然光",
+      "可見光透射率及其量測條件"
+    ],
+    "answer": 3,
+    "solution": "可見光透射率描述在指定光學條件下通過試片的可見光比例，比橫跨更廣波段的太陽光透射率更直接用於初比自然光。若進一步判斷眩光，仍要知道光的方向、亮度分布、窗座位置與視線，並非靠單一透射率就能完成。",
+    "explanation": "可見光透射率描述在指定光學條件下通過試片的可見光比例，比橫跨更廣波段的太陽光透射率更直接用於初比自然光。若進一步判斷眩光，仍要知道光的方向、亮度分布、窗座位置與視線，並非靠單一透射率就能完成。",
+    "optionExplanations": [
+      "太陽總量和眩光本身不是同一物理量",
+      "密度面質量不代表穿光比例",
+      "厚度比不能替代光學量測",
+      "正確：這是較貼近題設可見光比較的指標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lawrence Berkeley National Laboratory FLEXLAB：窗膜方向性、眩光及冷房原型試驗",
+        "url": "https://flexlab.lbl.gov/improving-window-films-reduce-cooling-loads-and-glare"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3177",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3177,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜角度方向量測",
+    "question": "某貼膜以微結構讓入射光往其他方向散射。研究者想分辨兩種膜是否把同一束入射光導到不同出射方向，哪份檢測最直接？",
+    "options": [
+      "入射與出射的方向性散射資料",
+      "一個未記角度的平均總透射比例",
+      "只有每月空調總用電",
+      "只有兩款樣品外觀和包裝照片"
+    ],
+    "answer": 0,
+    "solution": "微結構會改變不同入射方向下出射光的角度分布。要判別光被導往哪裡，應查可隨入射及出射角變化的量測，例如雙向散射分布；只給總透射率，可說明通過的總量，但無法知道這些光集中或分散到哪些方向。",
+    "explanation": "微結構會改變不同入射方向下出射光的角度分布。要判別光被導往哪裡，應查可隨入射及出射角變化的量測，例如雙向散射分布；只給總透射率，可說明通過的總量，但無法知道這些光集中或分散到哪些方向。",
+    "optionExplanations": [
+      "正確：雙向資料正好保留入射和出射資訊",
+      "總量不指定各出射方向",
+      "電表只能反映另一環境績效",
+      "外觀沒有對應的光束方向量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lawrence Berkeley National Laboratory FLEXLAB：窗膜方向性、眩光及冷房原型試驗",
+        "url": "https://flexlab.lbl.gov/improving-window-films-reduce-cooling-loads-and-glare"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3178",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3178,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜同透射亦可能不同眩光",
+    "question": "兩片候選貼膜在題定照明條件的總可見光透射率一樣。甲把透過光集中朝座位視線，乙使同量光分散。只靠總透射率能判眩光一樣嗎？",
+    "options": [
+      "不能，還須看觀察者方向上的亮度分布",
+      "能，只要總透射率相同亮度分布必同",
+      "不能，因總透射率高必定代表完全不透光",
+      "能，光源方向在室內不影響眼睛"
+    ],
+    "answer": 0,
+    "solution": "眩光評估與視野內的亮度及光斑配置相關，不只看通過玻璃的全部光量。兩種膜雖透過同量光，但如果把光分配到不同方向，某一座位看到的局部亮度可能不同。因此仍要按視線位置及可視條件查實際分布。",
+    "explanation": "眩光評估與視野內的亮度及光斑配置相關，不只看通過玻璃的全部光量。兩種膜雖透過同量光，但如果把光分配到不同方向，某一座位看到的局部亮度可能不同。因此仍要按視線位置及可視條件查實際分布。",
+    "optionExplanations": [
+      "正確：以觀察點亮度分布辨識可能的差異",
+      "總量相同不能保證每個方向分配一致",
+      "把較高透射率理解成零透射沒有根據",
+      "視線和光的方向正是評估因素"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lawrence Berkeley National Laboratory FLEXLAB：窗膜方向性、眩光及冷房原型試驗",
+        "url": "https://flexlab.lbl.gov/improving-window-films-reduce-cooling-loads-and-glare"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3179",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3179,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜配對房間的測試設計",
+    "question": "兩相似測試房比較貼膜對冷房的效果，甲貼膜並新增外遮陽，乙不貼膜且無外遮陽。若只想分離膜本身的差異，應怎麼改？",
+    "options": [
+      "讓甲再降低空調設定，以放大比較",
+      "固定其他條件，只比較貼膜",
+      "把兩個房間的日射遮蔽差異全部當成貼膜效果",
+      "直接比較一次即可完整分出兩種原因"
+    ],
+    "answer": 1,
+    "solution": "加貼膜和加外遮陽都可能改變到達室內的日射。若兩者在同一試驗組一起改，觀察到的是整組改造效果，無法直接拆出膜的貢獻。把窗面、外部遮蔽、設備時程與設定控制在可比條件，才能較可靠地分離貼膜。",
+    "explanation": "加貼膜和加外遮陽都可能改變到達室內的日射。若兩者在同一試驗組一起改，觀察到的是整組改造效果，無法直接拆出膜的貢獻。把窗面、外部遮蔽、設備時程與設定控制在可比條件，才能較可靠地分離貼膜。",
+    "optionExplanations": [
+      "新增冷房設定差異會使成因更難分離",
+      "正確：單因素對照較能判別希望研究的效果",
+      "兩種日射控制不是同一種介入",
+      "單次兩組不同條件不足以各別歸因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lawrence Berkeley National Laboratory FLEXLAB：窗膜方向性、眩光及冷房原型試驗",
+        "url": "https://flexlab.lbl.gov/improving-window-films-reduce-cooling-loads-and-glare"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3180",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3180,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜靜態膜不自動切換",
+    "question": "立面改造採無控制器、正常狀況光學性質固定的貼膜。有人說夏天會遮蔽日射，冬天則會由訊號主動切成一塊透明窗。如何判斷？",
+    "options": [
+      "冬季日射不可能穿過任何玻璃",
+      "固定膜不能切換，仍需分季評估",
+      "貼膜只影響夏天，冬天可完全不查",
+      "所有靜態膜都會依室溫接收控制訊號"
+    ],
+    "answer": 1,
+    "solution": "靜態膜沒有預定的主動切換機構，不能假設冬季自動還原成未貼膜的光學表現。其物性在給定狀態下固定，但季節、入射角和日照時間仍可能讓實際負荷效果不同；因此冬夏應各自按環境與需求比較。",
+    "explanation": "靜態膜沒有預定的主動切換機構，不能假設冬季自動還原成未貼膜的光學表現。其物性在給定狀態下固定，但季節、入射角和日照時間仍可能讓實際負荷效果不同；因此冬夏應各自按環境與需求比較。",
+    "optionExplanations": [
+      "冬季太陽仍可能透過外窗",
+      "正確：依題設部件不含控制功能並保留分季查證",
+      "即使物性固定也可能有冬季影響",
+      "這類膜未提供主動控制的證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL Fernandes 等：非金屬外貼式隔熱窗膜檢測與案例",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/2026-11/lbnl-non-metalized_window_film-report_2026sep25_for_publication_508_compliant_luis_fernandes.pdf#page=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3181",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3181,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜比較試片與整塊玻璃",
+    "question": "檢測附件只提供游離膜樣的數值，試驗玻璃組件含原窗玻璃、貼膜與其他層。要描述貼膜後整窗可見光性能，何者較妥？",
+    "options": [
+      "按膜樣的數值直接當整窗值",
+      "直接把所有型號都填成膜樣最高值",
+      "僅以玻璃框顏色填測試數字",
+      "另取得相同窗組與貼合條件的資料"
+    ],
+    "answer": 3,
+    "solution": "試片只代表膜材在特定測量方式下的光學狀態。實際玻璃系統有基片及其他構件，貼合和多層光學路徑也可能改變透射。以同樣樣品組成與量測條件的資料來描述整窗，才避免把材料層的單項結果套給組件。",
+    "explanation": "試片只代表膜材在特定測量方式下的光學狀態。實際玻璃系統有基片及其他構件，貼合和多層光學路徑也可能改變透射。以同樣樣品組成與量測條件的資料來描述整窗，才避免把材料層的單項結果套給組件。",
+    "optionExplanations": [
+      "試片的界線不涵蓋全部窗組",
+      "不同設計和光學狀態不能任意以最大值取代",
+      "框色不是系統的透射率",
+      "正確：組裝態資料和所求性能範圍相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL Fernandes 等：非金屬外貼式隔熱窗膜檢測與案例",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/2026-11/lbnl-non-metalized_window_film-report_2026sep25_for_publication_508_compliant_luis_fernandes.pdf#page=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3182",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3182,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜光學三項的收支檢核",
+    "question": "題設某入射角下已量出貼膜玻璃示教片的入射太陽光反射比例 0.30、透射比例 0.42。若無其他光學收支，吸收比例應為？",
+    "options": [
+      "0.58",
+      "0.72",
+      "0.12",
+      "0.28"
+    ],
+    "answer": 3,
+    "solution": "以入射能量總量視為一，反射、透射和在整個玻璃試片中被吸收的三個部分應相加為一。從一扣掉零點三與零點四二後剩下零點二八。這只處理光學收支，吸收的熱再往內或往外傳的比例仍需另外確定。",
+    "explanation": "以入射能量總量視為一，反射、透射和在整個玻璃試片中被吸收的三個部分應相加為一。從一扣掉零點三與零點四二後剩下零點二八。這只處理光學收支，吸收的熱再往內或往外傳的比例仍需另外確定。",
+    "optionExplanations": [
+      "只扣透射，漏掉反射項",
+      "是反射加透射的合計",
+      "以透射與反射相減無法得到吸收",
+      "正確：三個比例依題設必須加總為一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL Fernandes 等：非金屬外貼式隔熱窗膜檢測與案例",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/2026-11/lbnl-non-metalized_window_film-report_2026sep25_for_publication_508_compliant_luis_fernandes.pdf#page=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3183",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3183,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜視線辨認的測試位置",
+    "question": "開放辦公室改造前後中央照度相近，靠窗座位仍抱怨眩光。若想確認貼膜有沒有改進這個座位的眩光，何者最直接？",
+    "options": [
+      "從室外遠景照片判定室內視線",
+      "同條件量該座位視線的亮度分布",
+      "只核對照明回路的額定電流",
+      "改用整週室內平均氣溫比較"
+    ],
+    "answer": 1,
+    "solution": "室內中央的一個照度點衡量的是該位置接收的光量，不能代表靠窗座位看向外面時視野中最亮的部分。若目的是眩光，應在相符的視線與現場狀態量到亮度分布，並保留日照方向、遮簾及觀察位的變動。",
+    "explanation": "室內中央的一個照度點衡量的是該位置接收的光量，不能代表靠窗座位看向外面時視野中最亮的部分。若目的是眩光，應在相符的視線與現場狀態量到亮度分布，並保留日照方向、遮簾及觀察位的變動。",
+    "optionExplanations": [
+      "室外視角與座位的眩光來源不同",
+      "正確：以有問題的位置與相同場景進行量測",
+      "電流資訊不能描述視野亮度",
+      "平均氣溫是熱而非視覺指標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lawrence Berkeley National Laboratory FLEXLAB：窗膜方向性、眩光及冷房原型試驗",
+        "url": "https://flexlab.lbl.gov/improving-window-films-reduce-cooling-loads-and-glare"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3184",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3184,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜入射角異向效應",
+    "question": "示教膜具方向選擇性。現場直射已改成較斜的入射角，手上只有正入射的光譜量測。如何把資料用到該工況？",
+    "options": [
+      "補同樣貼膜的斜入射資料",
+      "只改溫度單位即可推得光學差異",
+      "假設所有入射角一定等值",
+      "用同一值且註明已現場量得斜射"
+    ],
+    "answer": 0,
+    "solution": "方向選擇性的光學構造可能對不同入射角有不同的透射或散射，正入射數據能用於指定角度，不足以代表斜射條件。應另取得最近實際角度的實測或經校對的模型；如果只是沿用現有輸入，不可記為已量到。",
+    "explanation": "方向選擇性的光學構造可能對不同入射角有不同的透射或散射，正入射數據能用於指定角度，不足以代表斜射條件。應另取得最近實際角度的實測或經校對的模型；如果只是沿用現有輸入，不可記為已量到。",
+    "optionExplanations": [
+      "正確：保留量測有效的角度界線",
+      "溫度換算不能提供角度光學分布",
+      "題設正指出方向可能不同",
+      "這會把未量到的資料當成實測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lawrence Berkeley National Laboratory FLEXLAB：窗膜方向性、眩光及冷房原型試驗",
+        "url": "https://flexlab.lbl.gov/improving-window-films-reduce-cooling-loads-and-glare"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3185",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3185,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜入射與透射的相對變化",
+    "question": "低角度工況的兩個相同玻璃試片受到等量的太陽光。原試片透射比例 0.48，貼膜試片是 0.30。題目問相對原透射量減少多少，不計別的熱流？",
+    "options": [
+      "37.5%",
+      "60%",
+      "62.5%",
+      "18%"
+    ],
+    "answer": 0,
+    "solution": "入射量相同時，透射量可按各自的比例和共同入射量比較。兩者相差零點一八，除以原來透射比例零點四八後為百分之三十七點五。若僅把零點一八寫成百分之十八，描述的是相對入射量的比例差，不是問題要求的基準。",
+    "explanation": "入射量相同時，透射量可按各自的比例和共同入射量比較。兩者相差零點一八，除以原來透射比例零點四八後為百分之三十七點五。若僅把零點一八寫成百分之十八，描述的是相對入射量的比例差，不是問題要求的基準。",
+    "optionExplanations": [
+      "正確：差值除以原透射比例",
+      "此結果將新比例或比較方向用錯",
+      "這是貼膜後保留相對原透射量的份額",
+      "差為十八個百分點而非相對原值的減幅"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL Fernandes 等：非金屬外貼式隔熱窗膜檢測與案例",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/2026-11/lbnl-non-metalized_window_film-report_2026sep25_for_publication_508_compliant_luis_fernandes.pdf#page=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3186",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3186,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜透明不表示阻擋無效",
+    "question": "兩種靜態貼膜的外觀都接近透明。若要比較是否減少透過窗戶的整個太陽輻射波段，較直接的資料是？",
+    "options": [
+      "取色器抓到的可見圖示色碼",
+      "成品的淨重差",
+      "只測房間中央的照度一次",
+      "整組玻璃的太陽透射資料"
+    ],
+    "answer": 3,
+    "solution": "肉眼所見的透明主要反映可見光，人眼不會感知全部太陽輻射。即使可見外觀接近，仍有可能在其他波段有不同的透光比例。若要比較整個太陽波段，應保留光譜資料或按同一太陽光測量口徑的總透射比，而非等同外觀。",
+    "explanation": "肉眼所見的透明主要反映可見光，人眼不會感知全部太陽輻射。即使可見外觀接近，仍有可能在其他波段有不同的透光比例。若要比較整個太陽波段，應保留光譜資料或按同一太陽光測量口徑的總透射比，而非等同外觀。",
+    "optionExplanations": [
+      "可見色碼並不包含完整日射頻譜",
+      "重量並不告訴透射波段",
+      "單點照度不涵蓋太陽能量",
+      "正確：相符的整體或分波段資料可直接比較"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL Fernandes 等：非金屬外貼式隔熱窗膜檢測與案例",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/2026-11/lbnl-non-metalized_window_film-report_2026sep25_for_publication_508_compliant_luis_fernandes.pdf#page=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3187",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3187,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜前後月報控制氣象",
+    "question": "兩間有相同窗向的辦公室先後一個月測試，貼膜期比未貼期平均陰天更多。僅以冷房月表的下降宣稱是貼膜造成，還欠哪種證據？",
+    "options": [
+      "貼膜型錄的印刷日期",
+      "屋面排水管顏色與室內桌距",
+      "若電表有小數就無須氣象",
+      "對照日射與運轉條件"
+    ],
+    "answer": 3,
+    "solution": "陰天增多可降低窗的入射日射及空調所需冷量，即使不貼膜也可能造成月表下降。要把改變歸到貼膜而非氣候，應有同時段的可比對照，或用可查的日射與運轉紀錄校正前後差異，並說明未能控制的其餘條件。",
+    "explanation": "陰天增多可降低窗的入射日射及空調所需冷量，即使不貼膜也可能造成月表下降。要把改變歸到貼膜而非氣候，應有同時段的可比對照，或用可查的日射與運轉紀錄校正前後差異，並說明未能控制的其餘條件。",
+    "optionExplanations": [
+      "無法說明兩個月有多少日射",
+      "與日射或設備運轉核對無直接關係",
+      "精度不能消除系統性氣象差異",
+      "正確：控制或量測其他變因才可以查效果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL Fernandes 等：非金屬外貼式隔熱窗膜檢測與案例",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/2026-11/lbnl-non-metalized_window_film-report_2026sep25_for_publication_508_compliant_luis_fernandes.pdf#page=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3188",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3188,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜單試區與全年外推",
+    "question": "LBNL 原型貼膜在兩種太陽角度季節工況做試驗。報告草案將這個情況寫成「所有緯度與朝向都已整年實測」。哪種說法較對？",
+    "options": [
+      "應把研究寫成全年數字但不用補資料",
+      "註明試驗範圍，新案另評估",
+      "試區已涵蓋所有緯度，不善於比較",
+      "恰當，兩工況即代表任何朝向全年"
+    ],
+    "answer": 1,
+    "solution": "原型在少數具有代表性的太陽角度工況下量測，可以表示這些工況中的設備和室內結果，並不自動涵蓋各緯度、窗向和全年遮擋情境。引用時要明示實測的試區與條件，若需全年另採模型或跨季節量測並清楚區分兩者。",
+    "explanation": "原型在少數具有代表性的太陽角度工況下量測，可以表示這些工況中的設備和室內結果，並不自動涵蓋各緯度、窗向和全年遮擋情境。引用時要明示實測的試區與條件，若需全年另採模型或跨季節量測並清楚區分兩者。",
+    "optionExplanations": [
+      "全年報告應有其模型或量測依據",
+      "正確：將研究結果限制在證據所涵蓋的範圍",
+      "沒有證據已量過各緯度",
+      "兩種工況未遍及任意位置和季節"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lawrence Berkeley National Laboratory FLEXLAB：窗膜方向性、眩光及冷房原型試驗",
+        "url": "https://flexlab.lbl.gov/improving-window-films-reduce-cooling-loads-and-glare"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3189",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3189,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜無功耗膜與照明交互作用",
+    "question": "一個外窗貼膜本身不用電，但使窗旁自然光減少。為比較改造後整房的實際用電，仍須核對哪項？",
+    "options": [
+      "貼膜不用電故不可能影響其他設備",
+      "測過窗玻璃厚度就可以得出照明電量",
+      "照明控制是否因可用自然光改變而調整電燈",
+      "只核對貼膜出廠時的包裝用量"
+    ],
+    "answer": 2,
+    "solution": "靜態膜本身無需供電，不代表不會間接改變建築能耗。若有依日光調整的人工照明，窗旁可用自然光改變可能影響點燈程度或時程，所以應把照明用電與操作一併查核，不能把空調電量單獨當整房結果。",
+    "explanation": "靜態膜本身無需供電，不代表不會間接改變建築能耗。若有依日光調整的人工照明，窗旁可用自然光改變可能影響點燈程度或時程，所以應把照明用電與操作一併查核，不能把空調電量單獨當整房結果。",
+    "optionExplanations": [
+      "部件本身零耗電不排除系統連動",
+      "厚度不能推定開燈時程和耗電",
+      "正確：這是外窗光改變對設備用電的直接連動",
+      "包裝沒有說明房間用電控制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lawrence Berkeley National Laboratory FLEXLAB：窗膜方向性、眩光及冷房原型試驗",
+        "url": "https://flexlab.lbl.gov/improving-window-films-reduce-cooling-loads-and-glare"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3190",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3190,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜運轉指標和光學量不可相減",
+    "question": "驗證表上分別有「朝房內的日射透射量較少 2.4 kWh」與「照明表顯示電耗多 0.9 kWh」。能否直接用二者相減當成總節電量？",
+    "options": [
+      "不能，但將透射值除以玻璃厚度後就能相減",
+      "可以，因寫成相同單位即為同種用電",
+      "須用同口徑的冷房與照明用電",
+      "可以，透射少多少就是節電多少"
+    ],
+    "answer": 2,
+    "solution": "兩個量雖都用千瓦時表示，第一個是窗上的太陽輻射能量，第二個卻是電器的耗電量。要比較建物淨節電，應使用相同計量期間的冷房與照明耗電，或清楚建立負荷與電量的模型；不能只憑單位相同就把不同邊界的物理量互抵。",
+    "explanation": "兩個量雖都用千瓦時表示，第一個是窗上的太陽輻射能量，第二個卻是電器的耗電量。要比較建物淨節電，應使用相同計量期間的冷房與照明耗電，或清楚建立負荷與電量的模型；不能只憑單位相同就把不同邊界的物理量互抵。",
+    "optionExplanations": [
+      "除玻璃厚度不會把輻射能轉成用電",
+      "能量單位相同不代表量測用途一致",
+      "正確：先取得可合計的電力消耗口徑",
+      "日射變化不是直接量到的空調電量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lawrence Berkeley National Laboratory FLEXLAB：窗膜方向性、眩光及冷房原型試驗",
+        "url": "https://flexlab.lbl.gov/improving-window-films-reduce-cooling-loads-and-glare"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3191",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3191,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜膜貼的位置與模型邊界",
+    "question": "參考資料是外貼在玻璃戶外面量得的室內輻射及窗溫。另一案樣板把同一膜放在室內面。欲推用原試驗結果，需多檢查哪項？",
+    "options": [
+      "另核膜的位置及窗組熱邊界",
+      "以兩片玻璃的相同外觀代替熱工資料",
+      "視膜貼在任何一面都一定表現完全一致",
+      "只核對外牆的樓層編號"
+    ],
+    "answer": 0,
+    "solution": "膜放在玻璃系統不同位置，吸收太陽能的位置與向內、向外散去的邊界可能都改變。外貼模型量到的玻璃溫度與室內效果屬於當時組合，不能不加註就套到內貼。應取得對應配置的資料，或明確交代採用何種重新計算。",
+    "explanation": "膜放在玻璃系統不同位置，吸收太陽能的位置與向內、向外散去的邊界可能都改變。外貼模型量到的玻璃溫度與室內效果屬於當時組合，不能不加註就套到內貼。應取得對應配置的資料，或明確交代採用何種重新計算。",
+    "optionExplanations": [
+      "正確：需檢查膜相對基片與兩側的構造條件",
+      "同樣外觀不代表熱表現相同",
+      "光學層位置改變可能影響能量去向",
+      "樓層編號不是貼合面及熱邊界來源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL Fernandes 等：非金屬外貼式隔熱窗膜檢測與案例",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/2026-11/lbnl-non-metalized_window_film-report_2026sep25_for_publication_508_compliant_luis_fernandes.pdf#page=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3192",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3192,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜眩光與表面感受各量各的",
+    "question": "受測者稱「不刺眼但靠窗仍熱」，監測表只留眩光數據。想說明這次觀察，應如何處理？",
+    "options": [
+      "兩者必須一起變好或一起變差",
+      "以眩光數字改寫成皮膚溫度",
+      "分開記錄，再補熱環境量測",
+      "外窗安裝新膜即代表所有不適都已解除"
+    ],
+    "answer": 2,
+    "solution": "眩光和靠窗熱感是不同面向。前者與視野中的亮度、角度及光源位置有關，後者還受空氣和周遭表面溫度、輻射等影響。不刺眼不能替代熱環境量測，應各自保留觀察，再補相符的熱資料解釋。",
+    "explanation": "眩光和靠窗熱感是不同面向。前者與視野中的亮度、角度及光源位置有關，後者還受空氣和周遭表面溫度、輻射等影響。不刺眼不能替代熱環境量測，應各自保留觀察，再補相符的熱資料解釋。",
+    "optionExplanations": [
+      "不同感受可能因各自的環境量分開變化",
+      "視覺指標不能轉成體表溫度量測",
+      "正確：按不同現象使用對應的檢測證據",
+      "有改造不等於所有主客觀條件均改善"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lawrence Berkeley National Laboratory FLEXLAB：窗膜方向性、眩光及冷房原型試驗",
+        "url": "https://flexlab.lbl.gov/improving-window-films-reduce-cooling-loads-and-glare"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3193",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3193,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜上下玻璃的不同取樣口徑",
+    "question": "示教窗上部與下部各自貼了不同膜，取景位置接收到的直射光主要來自上部。有人拿上下同權平均的量測值證明該光斑會改善。何者較可靠？",
+    "options": [
+      "把下半窗光學資料當成上部直射證據",
+      "兩種膜的算術平均在任何座位都足夠",
+      "查光斑所對應的窗帶與方向",
+      "只量玻璃總面積，不再查光路"
+    ],
+    "answer": 2,
+    "solution": "上下區雖同屬一窗，光線可能因太陽的角度、窗框遮擋或座位在室內的位置，而只來自其中一部分。全窗平均數可用於某些總量的初估，但不能證明特定光斑的位置和亮度，所以應按該光路對到實際區域與方向。",
+    "explanation": "上下區雖同屬一窗，光線可能因太陽的角度、窗框遮擋或座位在室內的位置，而只來自其中一部分。全窗平均數可用於某些總量的初估，但不能證明特定光斑的位置和亮度，所以應按該光路對到實際區域與方向。",
+    "optionExplanations": [
+      "題設指出直射主要來自上部",
+      "平均值不能保留這個空間對應",
+      "正確：用光斑對應的玻璃區與光路查實際條件",
+      "面積只能描述尺度，不能辨識照射路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lawrence Berkeley National Laboratory FLEXLAB：窗膜方向性、眩光及冷房原型試驗",
+        "url": "https://flexlab.lbl.gov/improving-window-films-reduce-cooling-loads-and-glare"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3194",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3194,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜膜軸線與量測座標",
+    "question": "試驗先量一片有方向性的窗膜，轉到另一面裝置後旋轉了九十度。照片只留窗外觀，無法確認膜軸線是否也轉過。在比較向天花導光成分前，應先補哪項？",
+    "options": [
+      "將光源角度假定不變即可",
+      "以透過光總量代替轉向資訊",
+      "對齊膜軸線與試驗座標",
+      "僅將兩張照片亮度平均"
+    ],
+    "answer": 2,
+    "solution": "對有幾何方向性的膜，入射到同一外觀正面的光，若膜本身的主軸轉過，出射方向分布可能不一樣。研究者應留下材料主軸相對窗框、光源與實驗座標的方向，再以共同坐標比較往天花的光，不能用只保存的外觀相片取代。",
+    "explanation": "對有幾何方向性的膜，入射到同一外觀正面的光，若膜本身的主軸轉過，出射方向分布可能不一樣。研究者應留下材料主軸相對窗框、光源與實驗座標的方向，再以共同坐標比較往天花的光，不能用只保存的外觀相片取代。",
+    "optionExplanations": [
+      "即使光源角度不變，膜主軸仍可能旋轉",
+      "通過的總能量不記出射方向",
+      "正確：共同方向基準使相對角度可比",
+      "影像亮度不足以判定膜主軸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lawrence Berkeley National Laboratory FLEXLAB：窗膜方向性、眩光及冷房原型試驗",
+        "url": "https://flexlab.lbl.gov/improving-window-films-reduce-cooling-loads-and-glare"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3195",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3195,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有窗遮陽膜性能與查驗｜區分光學和房間熱量",
+    "question": "外貼膜試片的太陽透射比例下降，說明書據此填「室內冷房需求下降同樣百分比」。除了日射透射還有什麼差異？",
+    "options": [
+      "凡有透射變化即可直接換算冷房總負荷",
+      "仍有玻璃再放熱及其他負荷",
+      "房間冷房只由膜的可見光外觀決定",
+      "玻璃不會吸收日射，故不必有熱平衡"
+    ],
+    "answer": 1,
+    "solution": "日射直接穿透只是一部分輸入，玻璃吸收及後續向室內傳遞的能量、室內設備人員等其他熱源及空調運轉也影響冷房。即使測得膜降低太陽透射，也不能將同一百分比直接寫成全房冷房需求的降低幅度。",
+    "explanation": "日射直接穿透只是一部分輸入，玻璃吸收及後續向室內傳遞的能量、室內設備人員等其他熱源及空調運轉也影響冷房。即使測得膜降低太陽透射，也不能將同一百分比直接寫成全房冷房需求的降低幅度。",
+    "optionExplanations": [
+      "把玻璃一項光學變化等同房間全部負荷",
+      "正確：必須把光學路徑及負荷範圍分清楚",
+      "外觀不能決定冷房熱收支",
+      "放射傳熱可包含不同的吸收與再放熱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL Fernandes 等：非金屬外貼式隔熱窗膜檢測與案例",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/2026-11/lbnl-non-metalized_window_film-report_2026sep25_for_publication_508_compliant_luis_fernandes.pdf#page=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4022",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4022,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜法定服務對象",
+    "question": "公所製作親子廁所盥洗室服務說明，哪一種表述最符合《兒童及少年福利與權益保障法》第33條之2設定的規劃對象？",
+    "options": [
+      "適合六歲以下兒童與照顧者共同使用",
+      "專供六歲以下兒童自行如廁",
+      "專供有餵乳需要的人單獨使用",
+      "適合學齡兒童與照顧者共同使用"
+    ],
+    "answer": 0,
+    "solution": "本條規劃對象包含六歲以下兒童及照顧者，重點在共同使用，而非僅縮小一般衛生器具。解讀設計需求時應同時考慮兒童的使用尺度與照顧者的操作需求，不宜以其他服務的對象或年齡取代。",
+    "explanation": "本條規劃對象包含六歲以下兒童及照顧者，重點在共同使用，而非僅縮小一般衛生器具。解讀設計需求時應同時考慮兒童的使用尺度與照顧者的操作需求，不宜以其他服務的對象或年齡取代。",
+    "optionExplanations": [
+      "正確：正確對應年齡界線及共同使用的要求。",
+      "自行如廁刪失法條明定的照顧者。",
+      "哺集乳空間與親子廁所的法定功能不同。",
+      "學齡並非本條採用的年齡界線。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "兒童及少年福利與權益保障法（第33條之2於104年12月16日華總一義字第10400146751號令公布，依該條第4項於公布後二年即106年12月16日施行；全法最近公布110年1月20日，第33條之2未於該次修正）",
+    "explanationSources": [
+      {
+        "title": "兒童及少年福利與權益保障法第33條之2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050001&flno=33-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4023",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4023,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜機關對外服務面積",
+    "question": "縣政府辦公大樓共7,600平方公尺，其中可供民眾申辦業務或服務的場所為4,950平方公尺，且無同條其他資格。依第33條之2第一項第一款，如何判斷？",
+    "options": [
+      "已達門檻，只要設有民眾申辦窗口",
+      "未達門檻，以對外申辦或服務場所計",
+      "未達門檻，面積須以最大單層計算",
+      "已達門檻，以整棟辦公大樓面積計"
+    ],
+    "answer": 1,
+    "solution": "機關門檻比較的是供民眾申辦或受服務的場所總樓地板面積，本例為四千九百五十平方公尺，未達五千平方公尺。整棟較大的辦公面積不能直接代入，法條也沒有用最大單層或窗口數作判定。",
+    "explanation": "機關門檻比較的是供民眾申辦或受服務的場所總樓地板面積，本例為四千九百五十平方公尺，未達五千平方公尺。整棟較大的辦公面積不能直接代入，法條也沒有用最大單層或窗口數作判定。",
+    "optionExplanations": [
+      "有窗口仍須檢查指定場所的面積。",
+      "正確：對外服務範圍才是本款的面積母數。",
+      "單層最大面積不是本款所定母數。",
+      "整棟面積可能含不提供民眾申辦的辦公區。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "兒童及少年福利與權益保障法（第33條之2於104年12月16日華總一義字第10400146751號令公布，依該條第4項於公布後二年即106年12月16日施行；全法最近公布110年1月20日，第33條之2未於該次修正）",
+    "explanationSources": [
+      {
+        "title": "兒童及少年福利與權益保障法第33條之2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050001&flno=33-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4024",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4024,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜轉乘站類型",
+    "question": "甲為服務面積5,100平方公尺的非交會轉乘捷運站，乙為服務面積恰5,000平方公尺的航空站。假設均不屬其他列舉類型，第33條之2第一項第三款如何適用？",
+    "options": [
+      "僅甲達該款場所及面積條件",
+      "兩站皆達該款場所及面積條件",
+      "兩站皆未達該款場所及面積條件",
+      "僅乙達該款場所及面積條件"
+    ],
+    "answer": 3,
+    "solution": "該款對捷運的列舉對象是交會轉乘站，不是所有捷運站；甲的服務面積充足仍欠缺場所類型。乙屬明列的航空站，而且五千平方公尺以上包含正好五千，不必等到實際面積超過五千。",
+    "explanation": "該款對捷運的列舉對象是交會轉乘站，不是所有捷運站；甲的服務面積充足仍欠缺場所類型。乙屬明列的航空站，而且五千平方公尺以上包含正好五千，不必等到實際面積超過五千。",
+    "optionExplanations": [
+      "甲缺少交會轉乘，乙的面積並未低於門檻。",
+      "甲的捷運站性質不屬本款列舉。",
+      "乙在面積等於門檻時已符合。",
+      "正確：航空站類型及含等號的面積門檻皆符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "兒童及少年福利與權益保障法（第33條之2於104年12月16日華總一義字第10400146751號令公布，依該條第4項於公布後二年即106年12月16日施行；全法最近公布110年1月20日，第33條之2未於該次修正）",
+    "explanationSources": [
+      {
+        "title": "兒童及少年福利與權益保障法第33條之2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050001&flno=33-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4025",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4025,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜百貨營業範圍",
+    "question": "一家民營百貨公司的營業場所總樓地板面積為9,900平方公尺，另有非營業的備用辦公區600平方公尺。沒有其他同條資格，何者正確？",
+    "options": [
+      "不論面積大小均達百貨公司門檻",
+      "納入備用辦公區後即達門檻",
+      "單依百貨公司規定尚未達門檻",
+      "以營業面積適用五千平方公尺門檻"
+    ],
+    "answer": 2,
+    "solution": "百貨公司依第33條之2第一項第四款使用一萬平方公尺以上的營業場所總樓地板面積門檻。題中非營業辦公區已明確排除，故比較的是九千九百平方公尺，並不是建築物所有空間相加後的數字。",
+    "explanation": "百貨公司依第33條之2第一項第四款使用一萬平方公尺以上的營業場所總樓地板面積門檻。題中非營業辦公區已明確排除，故比較的是九千九百平方公尺，並不是建築物所有空間相加後的數字。",
+    "optionExplanations": [
+      "百貨公司仍有明定的營業面積門檻。",
+      "非營業區不是第四款指定的面積。",
+      "正確：商業類型與營業場所面積必須一起判讀。",
+      "五千平方公尺是部分其他場所的門檻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "兒童及少年福利與權益保障法（第33條之2於104年12月16日華總一義字第10400146751號令公布，依該條第4項於公布後二年即106年12月16日施行；全法最近公布110年1月20日，第33條之2未於該次修正）",
+    "explanationSources": [
+      {
+        "title": "兒童及少年福利與權益保障法第33條之2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050001&flno=33-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4026",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4026,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜醫院之兒科病房",
+    "question": "四間醫院均不屬第33條之2其他款的場所。依第五款，哪間醫院因本身條件而屬應規劃設置親子廁所盥洗室的類型？",
+    "options": [
+      "有兒科病房的地區醫院",
+      "僅有兒科門診的區域醫院",
+      "有兒科病房的區域醫院",
+      "無兒科病房的大型區域醫院"
+    ],
+    "answer": 2,
+    "solution": "第五款結合醫院的級別和有無兒科病房兩個條件。區域級已達醫院等級下限，但仍須設有兒科病房；有兒科門診、整棟面積較大或有其他兒童服務，皆不能代替條文所列的病房。",
+    "explanation": "第五款結合醫院的級別和有無兒科病房兩個條件。區域級已達醫院等級下限，但仍須設有兒科病房；有兒科門診、整棟面積較大或有其他兒童服務，皆不能代替條文所列的病房。",
+    "optionExplanations": [
+      "地區醫院未達區域級以上的文字條件。",
+      "兒科門診不等於兒科病房。",
+      "正確：同時符合區域級和兒科病房條件。",
+      "大面積不能取代兒科病房。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "兒童及少年福利與權益保障法（第33條之2於104年12月16日華總一義字第10400146751號令公布，依該條第4項於公布後二年即106年12月16日施行；全法最近公布110年1月20日，第33條之2未於該次修正）",
+    "explanationSources": [
+      {
+        "title": "兒童及少年福利與權益保障法第33條之2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050001&flno=33-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4027",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4027,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜園區條款",
+    "question": "一個合法觀光遊樂業園區，營業建築只有3,800平方公尺。若僅檢查第33條之2第一項第六款，何者最符合？",
+    "options": [
+      "以園區身分納入，不另套用面積門檻",
+      "僅滿足兒童設施場地條件才納入",
+      "以全部營業面積比較一萬平方公尺",
+      "以營業面積比較五千平方公尺"
+    ],
+    "answer": 0,
+    "solution": "第六款以觀光遊樂業的園區為適用類型，並未附加像車站、機關或百貨公司各款的面積門檻。不同款是按場所性質分別判斷，不能把其他場所規定的數字搬來作園區免設的依據。",
+    "explanation": "第六款以觀光遊樂業的園區為適用類型，並未附加像車站、機關或百貨公司各款的面積門檻。不同款是按場所性質分別判斷，不能把其他場所規定的數字搬來作園區免設的依據。",
+    "optionExplanations": [
+      "正確：園區類型是本款要件，無附加面積數。",
+      "本款不把是否有某種兒童設施列為附加條件。",
+      "一萬是百貨公司及零售式量販店的門檻。",
+      "五千的門檻來自其他款。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "兒童及少年福利與權益保障法（第33條之2於104年12月16日華總一義字第10400146751號令公布，依該條第4項於公布後二年即106年12月16日施行；全法最近公布110年1月20日，第33條之2未於該次修正）",
+    "explanationSources": [
+      {
+        "title": "兒童及少年福利與權益保障法第33條之2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050001&flno=33-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4028",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4028,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜既有場所改善程序",
+    "question": "受限期改善命令的公共場所，因既有構造致設置確有困難。依第33條之2第二項，對替代改善方式的描述何者正確？",
+    "options": [
+      "管理機關負責人提具計畫，中央經濟主管機關核定",
+      "建築師簽認替代措施後，通知場所自行決定改善期限",
+      "設備供應商提具配置，地方衛生主管機關核定",
+      "所有權人或管理機關負責人提具計畫，地方建築主管機關核定"
+    ],
+    "answer": 3,
+    "solution": "設置有困難不等同直接免設。所有權人或管理機關負責人得提出替代改善計畫，向直轄市或縣市建築主管機關申報，由該機關核定並核定改善期限。設計或設備專業人員出具文件，不能取代主管機關的決定。",
+    "explanation": "設置有困難不等同直接免設。所有權人或管理機關負責人得提出替代改善計畫，向直轄市或縣市建築主管機關申報，由該機關核定並核定改善期限。設計或設備專業人員出具文件，不能取代主管機關的決定。",
+    "optionExplanations": [
+      "經濟主管機關辦理相關商品標準，不核定替代計畫。",
+      "簽認不能取代核定，也非場所自行定期限。",
+      "供應商及地方衛生主管機關並非本項指定角色。",
+      "正確：提具人和管轄機關均符合法條。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "兒童及少年福利與權益保障法（第33條之2於104年12月16日華總一義字第10400146751號令公布，依該條第4項於公布後二年即106年12月16日施行；全法最近公布110年1月20日，第33條之2未於該次修正）",
+    "explanationSources": [
+      {
+        "title": "兒童及少年福利與權益保障法第33條之2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050001&flno=33-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4029",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4029,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜設備規格與商品標準",
+    "question": "研擬標準時，有一組處理場所須設何種親子設備及設備規格，另一組處理相關商品標準建立。依第33條之2第三項，中央職權如何分工？",
+    "options": [
+      "前後兩者均由地方建築主管機關",
+      "前者由建築主管機關，後者由經濟主管機關",
+      "前後兩者均由中央衛生福利主管機關",
+      "前者由經濟主管機關，後者由建築主管機關"
+    ],
+    "answer": 1,
+    "solution": "法條區分場所設置管理與商品標準。設備項目、規格及設置須遵行事項由中央建築主管機關訂辦法；相關商品標準由中央經濟主管機關建立。地方辦理改善案件的權責，不能反推為這兩項全國規範的制定權。",
+    "explanation": "法條區分場所設置管理與商品標準。設備項目、規格及設置須遵行事項由中央建築主管機關訂辦法；相關商品標準由中央經濟主管機關建立。地方辦理改善案件的權責，不能反推為這兩項全國規範的制定權。",
+    "optionExplanations": [
+      "地方辦理改善與中央規範制定不同。",
+      "正確：正確區分場所設置規範和商品標準。",
+      "不能以母法一般行政分類取代第三項分工。",
+      "兩機關對應任務方向顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "兒童及少年福利與權益保障法（第33條之2於104年12月16日華總一義字第10400146751號令公布，依該條第4項於公布後二年即106年12月16日施行；全法最近公布110年1月20日，第33條之2未於該次修正）",
+    "explanationSources": [
+      {
+        "title": "兒童及少年福利與權益保障法第33條之2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050001&flno=33-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4030",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4030,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜設施範圍與圖面",
+    "question": "建築圖只圈列一間獨立式親子廁所，並聲稱親子廁所盥洗室的定義不包括男女廁所內的兒童設備。依辦法第2條，何者正確？",
+    "options": [
+      "男女廁所的兒童設備也屬親子廁所盥洗室範圍",
+      "統一將兒童設備歸為無障礙廁所附屬設備",
+      "只有獨立室內的設備屬親子廁所盥洗室範圍",
+      "僅尿布臺與兒童馬桶屬親子廁所盥洗室範圍"
+    ],
+    "answer": 0,
+    "solution": "第二條的定義不只是指出一個空間名稱，也涵蓋設在男女廁所的兒童設備，例如兒童小便器、洗面盆和安全座椅。圖面若把後者排除在檢核之外，容易漏掉分散設置部分，不能只由獨立室的平面判斷。",
+    "explanation": "第二條的定義不只是指出一個空間名稱，也涵蓋設在男女廁所的兒童設備，例如兒童小便器、洗面盆和安全座椅。圖面若把後者排除在檢核之外，容易漏掉分散設置部分，不能只由獨立室的平面判斷。",
+    "optionExplanations": [
+      "正確：同時涵蓋獨立室以及設於男女廁所的兒童設備。",
+      "無障礙規定為另一制度，不能取代本條定義。",
+      "把規定範圍縮成只包括獨立室。",
+      "條文所列設備不限這兩類。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4031",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4031,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜低樓層配置",
+    "question": "一處依法適用本辦法的三層公共場所，依第3條第一項編列親子設施。若不考慮第4條的數量增設，哪種配置符合基本要求？",
+    "options": [
+      "一處獨立親子廁所，男女廁所各有三種指定設備",
+      "兩處獨立親子廁所，男女廁所均不配置兒童設備",
+      "一處獨立親子廁所，男女廁所合計有三種指定設備",
+      "無獨立親子廁所，男女廁所各有三種指定設備"
+    ],
+    "answer": 0,
+    "solution": "三層以下公共場所的基本配置採兩部分並行：至少一處獨立式親子廁所，另在男女廁所分別配置兒童小便器、兒童洗面盆與兒童安全座椅至少各一。把三種設備在男女廁所之間拆開分配，不符合分別設置。",
+    "explanation": "三層以下公共場所的基本配置採兩部分並行：至少一處獨立式親子廁所，另在男女廁所分別配置兒童小便器、兒童洗面盆與兒童安全座椅至少各一。把三種設備在男女廁所之間拆開分配，不符合分別設置。",
+    "optionExplanations": [
+      "正確：兩部分均到位，三種設備各設於男女兩側。",
+      "增加獨立廁所不能省去男女廁所應設設備。",
+      "合計配置不是分別配置。",
+      "男女廁所的設備不能取代獨立廁所。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4032",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4032,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜加設之樓層組與面積",
+    "question": "一處九層公共場所，第四至第六層各為880、1,000、980平方公尺，第七至第九層各為810、1,002、800平方公尺。僅問第3條第二項的加設判定，哪組觸發規定？",
+    "options": [
+      "兩個新增三層組皆不觸發",
+      "兩個新增三層組皆觸發",
+      "僅第四至第六層組觸發",
+      "僅第七至第九層組觸發"
+    ],
+    "answer": 3,
+    "solution": "第二項的面積條件是新增三層組中任一層超過一千平方公尺，而非三層合計或達到一千。第四至第六層最大恰一千，不符合超過的用語；第七至第九層中有一層一千零二，故該組觸發。",
+    "explanation": "第二項的面積條件是新增三層組中任一層超過一千平方公尺，而非三層合計或達到一千。第四至第六層最大恰一千，不符合超過的用語；第七至第九層中有一層一千零二，故該組觸發。",
+    "optionExplanations": [
+      "後組已有單層超過，不必其餘樓層也超過。",
+      "把剛好一千當成超過一千。",
+      "前組未超過，後組才有超過的一層。",
+      "正確：兩組最大值分別為一千與一千零二，只有後者超過。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4033",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4033,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜服務樓層範圍",
+    "question": "館舍管理單位將一處獨立式親子廁所標成同時服務館舍連續四層；暫不討論該館應設總數。單就第3條第三項，該標定何者正確？",
+    "options": [
+      "四層在有電梯時可列為同一服務範圍",
+      "四層超出一處獨立室容許的服務範圍",
+      "四層可列入，但一樓層應有兒童洗面盆",
+      "四層可列入，但各層須有導引標示"
+    ],
+    "answer": 1,
+    "solution": "獨立式親子廁所的服務樓層是單獨檢核項目。第三項規定一處的服務範圍不可逾三層，並未因設有電梯、增補標示或其他類型兒童設備而允許四層。全館應設總處數則須另依前兩項判別。",
+    "explanation": "獨立式親子廁所的服務樓層是單獨檢核項目。第三項規定一處的服務範圍不可逾三層，並未因設有電梯、增補標示或其他類型兒童設備而允許四層。全館應設總處數則須另依前兩項判別。",
+    "optionExplanations": [
+      "電梯改善通達，不會放寬法定服務樓層。",
+      "正確：四層多於法定上限三層。",
+      "兒童洗面盆不能換取獨立室超範圍服務。",
+      "有引導標示仍不能跨過服務樓層上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4034",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4034,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜依應設大便器總數分級",
+    "question": "依設備編第37條算得一處公共場所應設大便器總數為39個。若暫不扣除獨立式親子廁所既有設備，僅依設置辦法第4條第一項算出的增設數量為何？",
+    "options": [
+      "安全座椅3個，尿布臺、小便器、馬桶各1個",
+      "安全座椅1個，尿布臺、小便器、馬桶各3個",
+      "安全座椅4個，尿布臺、小便器、馬桶各2個",
+      "安全座椅3個，尿布臺、小便器、馬桶合計1個"
+    ],
+    "answer": 0,
+    "solution": "第4條以法定大便器應設總數為基準，安全座椅每達十個增加一個，其餘指定三類每達二十個各增一個。三十九中有三個完整的十及一個完整的二十，不以剩餘數無條件進位。這個結果尚未扣抵，也非取代其他條的基本配置。",
+    "explanation": "第4條以法定大便器應設總數為基準，安全座椅每達十個增加一個，其餘指定三類每達二十個各增一個。三十九中有三個完整的十及一個完整的二十，不以剩餘數無條件進位。這個結果尚未扣抵，也非取代其他條的基本配置。",
+    "optionExplanations": [
+      "正確：依完整級距分別為三與一，後三類各自計入。",
+      "安全座椅與其餘類的級距對調。",
+      "把未達下一級的餘數錯誤進位。",
+      "尿布臺、小便器、馬桶不是合併三選一。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4035",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4035,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜扣抵之條文界線",
+    "question": "設備表依第4條第一項算完增設數後，設計人提出扣抵同類設備。同處獨立式親子廁所已設該項設備時，如何判斷來源與範圍？",
+    "options": [
+      "可拿獨立式親子廁所任一設備互抵",
+      "可扣除此場所之外另一棟的同類設備",
+      "可取消第3條男女廁所的基本配備",
+      "可在第4條增設量扣抵，但第3條配置另核"
+    ],
+    "answer": 3,
+    "solution": "第4條第二項允許扣除獨立式親子廁所內同類已設設備；扣抵限定於同條前項各款應設的數量。不能由此取消第3條明定的分別設置義務，也不應拿別類設備或同案場所之外的設備代替。",
+    "explanation": "第4條第二項允許扣除獨立式親子廁所內同類已設設備；扣抵限定於同條前項各款應設的數量。不能由此取消第3條明定的分別設置義務，也不應拿別類設備或同案場所之外的設備代替。",
+    "optionExplanations": [
+      "須辨認應設項目，沒有跨類互抵規定。",
+      "扣抵對象為此公共場所獨立室內已設設備。",
+      "第3條的分別配置並非此扣抵的標的。",
+      "正確：扣抵只作用於第4條前項，基本配置仍應另核。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4036",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4036,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜獨立式位置",
+    "question": "室內配置只從女廁內部可進入一間親子室，男性照顧者須先穿過女廁。依設置辦法第5條，修正原則是什麼？",
+    "options": [
+      "在男女廁所外單獨設置並有獨立出入口",
+      "維持房間位置，改列為女廁公共設備",
+      "由男廁另設內門，兩側廁所均可進入",
+      "維持房間位置，補寫照顧者均可進入"
+    ],
+    "answer": 0,
+    "solution": "獨立式親子廁所須設在男女廁所外，並且有獨立出入口。檢核重點不是廁間是否有門板隔開，而是使用者可否從男女廁所之外到達該室。讓兩側廁所各開內門，仍沒有把它作為廁所外的獨立空間。",
+    "explanation": "獨立式親子廁所須設在男女廁所外，並且有獨立出入口。檢核重點不是廁間是否有門板隔開，而是使用者可否從男女廁所之外到達該室。讓兩側廁所各開內門，仍沒有把它作為廁所外的獨立空間。",
+    "optionExplanations": [
+      "正確：符合設在男女廁所外及獨立出入的要求。",
+      "改列名稱不會使該房間成為獨立式。",
+      "兩個廁所內門不能取代外部獨立出入口。",
+      "開放宣示不會變更房間的空間位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4037",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4037,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜照顧者設備",
+    "question": "一間獨立式親子廁所已有兒童安全座椅、尿布臺、兒童馬桶與兒童洗面盆，沒有成人可用的衛生設備。依第5條第二款，尚應補哪些設備？",
+    "options": [
+      "供照顧者使用的掛勾與清潔槽",
+      "供照顧者使用的馬桶與置物臺",
+      "供照顧者使用的馬桶與洗面盆",
+      "供照顧者使用的洗面盆與座椅"
+    ],
+    "answer": 2,
+    "solution": "第二款對獨立式親子廁所的設備清單，同時列入兒童設施及照顧者使用的馬桶與洗面盆。題示兒童用品已齊，還要找出照顧者的兩項衛生設備，不能把陪同者解讀為只能陪伴而不必可就地如廁盥洗。",
+    "explanation": "第二款對獨立式親子廁所的設備清單，同時列入兒童設施及照顧者使用的馬桶與洗面盆。題示兒童用品已齊，還要找出照顧者的兩項衛生設備，不能把陪同者解讀為只能陪伴而不必可就地如廁盥洗。",
+    "optionExplanations": [
+      "掛勾與清潔槽不補足兩項必要設備。",
+      "置物臺不能代替照顧者洗面盆。",
+      "正確：補足條文列出的兩項照顧者衛生設備。",
+      "座椅不是條文所要求的照顧者馬桶。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4038",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4038,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜與無障礙廁所合併之例外",
+    "question": "公共場所已另行配足依法應設的無障礙廁所，另有一間不屬法定應設數的無障礙廁所。單就第5條第三款，是否可考慮將這一間與獨立式親子廁所合併？",
+    "options": [
+      "加設雙重標誌後，可免除親子廁所其他設備要求",
+      "符合不得合併原則的例外，仍須檢核其餘條件",
+      "只要無障礙廁所存在，就一概不得與親子室合併",
+      "可把依法定數量應設的無障礙廁所一併合併"
+    ],
+    "answer": 1,
+    "solution": "第5條第三款原則禁止把親子廁所與無障礙廁所合併，但對非依法令應設的那一間設有例外。題示已另行配足法定無障礙設施，這一間可進入例外的檢討；並不意味出入口、設備或其他規定就一併免除。",
+    "explanation": "第5條第三款原則禁止把親子廁所與無障礙廁所合併，但對非依法令應設的那一間設有例外。題示已另行配足法定無障礙設施，這一間可進入例外的檢討；並不意味出入口、設備或其他規定就一併免除。",
+    "optionExplanations": [
+      "合併例外不會更改其他設備義務。",
+      "正確：精確區分是否依法應設，又保留其他檢討。",
+      "忽略非依法應設之無障礙廁所的例外。",
+      "依法應設的廁所仍受不得合併原則。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4039",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4039,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜通路與出入口淨寬",
+    "question": "獨立式親子廁所通路寬88公分，出入口淨寬81公分。僅核第5條第四款的尺寸，正確審查紀錄為何？",
+    "options": [
+      "通路寬已達標，入口淨寬不足",
+      "通路與入口兩處都未達標",
+      "通路寬不足，入口淨寬已達標",
+      "通路與入口兩處都已達標"
+    ],
+    "answer": 2,
+    "solution": "第四款把兩個量測位置分開，通路寬至少九十公分，出入口淨寬至少八十公分。八十八距通路門檻還差二公分，八十一則比入口門檻多一公分，不能將兩個數字混用，也不能把出入口門扇標稱寬當淨寬。",
+    "explanation": "第四款把兩個量測位置分開，通路寬至少九十公分，出入口淨寬至少八十公分。八十八距通路門檻還差二公分，八十一則比入口門檻多一公分，不能將兩個數字混用，也不能把出入口門扇標稱寬當淨寬。",
+    "optionExplanations": [
+      "以不同位置的限值相互替換。",
+      "把合格的出入口淨寬也誤判不足。",
+      "正確：分別以九十與八十公分檢核正確。",
+      "忽略通路還差二公分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4040",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4040,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜安全座椅之型式與承載",
+    "question": "下列座椅皆附防跌裝置且位置符合要求。就第6條第一項第一款第一目，哪一組型式、座面離地與承載符合規格？",
+    "options": [
+      "摺疊式，65公分，可承載30公斤",
+      "固定式，39公分，可承載32公斤",
+      "固定式，60公分，可承載29公斤",
+      "摺疊式，66公分，可承載35公斤"
+    ],
+    "answer": 0,
+    "solution": "兒童安全座椅可用固定式或摺疊式；座椅面應在離地四十至六十五公分，承載能力至少三十公斤。兩項數值都包含端點，所以座面六十五及載重三十均合於界線；加大承載不能補救高度超限。",
+    "explanation": "兒童安全座椅可用固定式或摺疊式；座椅面應在離地四十至六十五公分，承載能力至少三十公斤。兩項數值都包含端點，所以座面六十五及載重三十均合於界線；加大承載不能補救高度超限。",
+    "optionExplanations": [
+      "正確：型式可用，兩個數字都正好符合各自界線。",
+      "座高低於四十，承載較高也不能補。",
+      "承載二十九不足三十。",
+      "座高六十六超過上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4041",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4041,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜照顧視線",
+    "question": "承載及座面尺寸均符合的安全座椅，被配置在照顧者正常使用馬桶時無法看到的轉角後。依第6條第一款第二目，何者是最直接的檢討重點？",
+    "options": [
+      "提高座椅的容許載重以補足視線限制",
+      "調整座椅位置，使照顧者可隨時看到兒童",
+      "增加座椅前方地面標線以補足視線限制",
+      "改用固定型座椅以補足視線限制"
+    ],
+    "answer": 1,
+    "solution": "條文直接要求座椅位置能讓照顧者隨時看到兒童，另需留設足夠使用空間。題中遮擋來自平面位置，即使設備本身的承載、尺寸都合格，仍須查照顧者在室內實際使用時的視線，不能靠設備型式或地面標線代償。",
+    "explanation": "條文直接要求座椅位置能讓照顧者隨時看到兒童，另需留設足夠使用空間。題中遮擋來自平面位置，即使設備本身的承載、尺寸都合格，仍須查照顧者在室內實際使用時的視線，不能靠設備型式或地面標線代償。",
+    "optionExplanations": [
+      "產品承載不會消除視線遮擋。",
+      "正確：直接修正照顧視線受阻的缺失。",
+      "標線可提示位置但不能修正視線。",
+      "固定式與摺疊式均須符合視線。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4042",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4042,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜尿布臺設備文件",
+    "question": "驗收一款摺疊式尿布臺，檯面使用高度恰80公分、已設安全裝置。若僅查修正後的第6條第一項第二款第一目，尚應要求哪種佐證？",
+    "options": [
+      "摺疊式改成固定式的更換紀錄",
+      "產品符合兒童座椅30公斤規定",
+      "檯面必須在75公分以下的測量記錄",
+      "產品符合CNS 16095的佐證"
+    ],
+    "answer": 3,
+    "solution": "現行條文容許固定或摺疊式，有安全裝置且使用時檯面距地不超過八十公分，並符合指定的國家標準。題述的高度已達可容許界線，仍應檢核產品是否符合該標準，而不是把兒童安全座椅的承載值套來驗收尿布臺。",
+    "explanation": "現行條文容許固定或摺疊式，有安全裝置且使用時檯面距地不超過八十公分，並符合指定的國家標準。題述的高度已達可容許界線，仍應檢核產品是否符合該標準，而不是把兒童安全座椅的承載值套來驗收尿布臺。",
+    "optionExplanations": [
+      "摺疊式並未排除。",
+      "三十公斤是兒童安全座椅的條文數值。",
+      "法定上限是八十公分，不是七十五。",
+      "正確：核對條文明定的尿布臺國家標準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4043",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4043,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜操作空間最小尺度",
+    "question": "尿布臺兩側的可用矩形操作空間，左側長59、深55公分，右側長65、深49公分，不可旋轉使用。依第6條第二款第二目，兩側配置是否合格？",
+    "options": [
+      "左側合格，深度可彌補不足長度",
+      "右側合格，長度可彌補不足深度",
+      "兩側合格，可將長深分開取較佳一側",
+      "兩側皆不合格，須在同一側各達長深下限"
+    ],
+    "answer": 3,
+    "solution": "第6條要求至少一側有長六十公分且深五十公分以上的照顧者操作空間。左側長度不足，右側深度不足；兩個尺度應當出現在同一側，不能跨側拼接，也不能以總面積超過長深乘積與否代替長寬檢核。",
+    "explanation": "第6條要求至少一側有長六十公分且深五十公分以上的照顧者操作空間。左側長度不足，右側深度不足；兩個尺度應當出現在同一側，不能跨側拼接，也不能以總面積超過長深乘積與否代替長寬檢核。",
+    "optionExplanations": [
+      "左側長五十九低於六十。",
+      "右側深四十九低於五十。",
+      "必須同側成立，不能分別擇優。",
+      "正確：沒有任一側同時達到長、深下限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4044",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4044,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜尿布臺廢棄物收納",
+    "question": "照顧者可以在尿布臺旁找到一般開口垃圾桶，但現場沒有任何附蓋垃圾桶。依第6條第二款第三目，哪個處理方向才對？",
+    "options": [
+      "開口垃圾桶可保留，多設一個即合格",
+      "設有蓋的垃圾桶，與尿布臺服務一起核對",
+      "設一般紙類回收箱，即可取代垃圾桶",
+      "只要定時清倒，開口垃圾桶已符合"
+    ],
+    "answer": 1,
+    "solution": "在尿布臺相關要求中，除設備及操作空間外，第三目明定必須提供附有蓋子的垃圾桶。條文沒有用清倒頻率、容器數或回收箱來替代帶蓋條件，因此驗收應看現場提供的容器是否具備蓋子。",
+    "explanation": "在尿布臺相關要求中，除設備及操作空間外，第三目明定必須提供附有蓋子的垃圾桶。條文沒有用清倒頻率、容器數或回收箱來替代帶蓋條件，因此驗收應看現場提供的容器是否具備蓋子。",
+    "optionExplanations": [
+      "多設不會使原有開口桶變成附蓋。",
+      "正確：正面符合相關垃圾桶的構造要求。",
+      "紙類回收箱不等同附蓋垃圾桶。",
+      "管理頻率並非附蓋的法定替代項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4045",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4045,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜小便器量測基準",
+    "question": "兒童小便器突出端離完成地板面33公分，設備另標記排水口離地28公分。第6條第三款應如何檢查？",
+    "options": [
+      "量突出端，上限35公分所以合格",
+      "量突出端，離地33公分不符合",
+      "量排水口，離地28公分已符合",
+      "量設備中心線，以離地40公分為上限"
+    ],
+    "answer": 1,
+    "solution": "第6條第三款指定的是兒童小便器突出端至地板面的距離，上限為三十二公分。突出端三十三公分超標一公分，排水口較低不代表人體實際跨入或接近的突出端符合；查驗不能改用設備中心線或其他界點。",
+    "explanation": "第6條第三款指定的是兒童小便器突出端至地板面的距離，上限為三十二公分。突出端三十三公分超標一公分，排水口較低不代表人體實際跨入或接近的突出端符合；查驗不能改用設備中心線或其他界點。",
+    "optionExplanations": [
+      "三十五公分不是小便器的高度上限。",
+      "正確：對應突出端量測與三十二公分上限。",
+      "排水口不是這一款指定的基準。",
+      "中心線與四十公分均不對應本文。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4046",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4046,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜洗面盆兩種量距",
+    "question": "成年照顧者與兒童使用不同洗面盆。四組兒童洗面盆均用感應式水龍頭，以下哪組「盆上緣距地／出水口距盆邊」符合第6條第五款第一目？",
+    "options": [
+      "57公分／35公分",
+      "62公分／36公分",
+      "58公分／35公分",
+      "63公分／34公分"
+    ],
+    "answer": 2,
+    "solution": "兒童洗面盆有兩項不同的尺度：盆上緣至地板面是高度，允許五十八至六十二公分；水龍頭出水口到盆邊的距離最多三十五公分。兩組數值需要各自符合，感應式龍頭符合操作項，卻不會放寬任何量距條件。",
+    "explanation": "兒童洗面盆有兩項不同的尺度：盆上緣至地板面是高度，允許五十八至六十二公分；水龍頭出水口到盆邊的距離最多三十五公分。兩組數值需要各自符合，感應式龍頭符合操作項，卻不會放寬任何量距條件。",
+    "optionExplanations": [
+      "高度低於五十八，距離合格也無法補正。",
+      "出水口離盆邊三十六已超過上限。",
+      "正確：高度正好在下限，出水口距離正好在上限。",
+      "盆上緣六十三高於上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4047",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4047,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜安全設備使用說明",
+    "question": "尿布臺和兒童安全座椅均只有商品名稱與清潔方法，未標註其他使用資訊。依第6條第二項，兩類設備應增貼哪組內容？",
+    "options": [
+      "材質、適用年齡、清潔日期",
+      "載重、保固期間、維修廠商",
+      "載重、適用年齡、使用方式",
+      "產品標價、型號、製造批次"
+    ],
+    "answer": 2,
+    "solution": "第6條第二項明確指向第一項第一、二款的安全座椅及尿布臺，都須把載重、使用年齡與使用方式向使用者說明。商品名稱、維修資料或清潔資訊可有其他用途，但沒有提供規範要求的三類使用訊息。",
+    "explanation": "第6條第二項明確指向第一項第一、二款的安全座椅及尿布臺，都須把載重、使用年齡與使用方式向使用者說明。商品名稱、維修資料或清潔資訊可有其他用途，但沒有提供規範要求的三類使用訊息。",
+    "optionExplanations": [
+      "未提供載重或使用方式。",
+      "保固與維修資料不替代年齡及使用方式。",
+      "正確：三項均對應且同時適用兩種設備。",
+      "交易或追溯資訊不替代適齡、安全使用說明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4048",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4048,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜樓層引導資訊",
+    "question": "百貨館內一樓轉角指標已標「親子廁所盥洗室」及方向箭頭，但實際設施在二樓，現有指標未說明樓層。就第7條第一款，應加註什麼？",
+    "options": [
+      "該廁所所有設備的英文名稱",
+      "該層所有廁所衛生設備總數",
+      "該親子廁所盥洗室所在樓層",
+      "該處獨立式廁所出入口淨寬"
+    ],
+    "answer": 2,
+    "solution": "引導標示的任務是協助使用者定位場所與樓層。第7條第一款除了場所及樓層引導，也要求加註所在樓層，單有方向箭頭不一定能讓人知道該在哪一層離開電梯。至於設備種類與位置圖另有規定，不能以它們代替樓層資訊。",
+    "explanation": "引導標示的任務是協助使用者定位場所與樓層。第7條第一款除了場所及樓層引導，也要求加註所在樓層，單有方向箭頭不一定能讓人知道該在哪一層離開電梯。至於設備種類與位置圖另有規定，不能以它們代替樓層資訊。",
+    "optionExplanations": [
+      "英文名稱視需要，與加註樓層是兩件事。",
+      "各設備總數不是方向標上所需資訊。",
+      "正確：補上使用者必須抵達的樓層。",
+      "淨寬是設計規格，非第一款引導內容。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4049",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4049,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "親子廁所盥洗室｜入口與廁間的標誌分工",
+    "question": "設施提供尿布臺及兒童馬桶。管理方已在廁所門口設整體設備種類標誌，但未在設有設備的廁間門口放個別種類標誌。依第7條第二款應如何查？",
+    "options": [
+      "個別種類只做進樓層導引，不必進廁間門口",
+      "整體設備標誌已有，廁間門口不用補",
+      "將整體種類標誌改到服務櫃檯即可",
+      "依實際種類補該廁間入口的個別標誌"
+    ],
+    "answer": 3,
+    "solution": "第7條第二款區別廁所門口的整體設備種類標誌，以及依實際設備設在廁間門口的個別種類標誌。前者告知此處提供哪些設備，後者幫助使用者找到特定廁間。題中已完成前者，仍應按實設類別補作廁間標誌。",
+    "explanation": "第7條第二款區別廁所門口的整體設備種類標誌，以及依實際設備設在廁間門口的個別種類標誌。前者告知此處提供哪些設備，後者幫助使用者找到特定廁間。題中已完成前者，仍應按實設類別補作廁間標誌。",
+    "optionExplanations": [
+      "樓層引導和設備所在廁間標誌用途不同。",
+      "整體種類資訊不會取代個別廁間標誌。",
+      "服務櫃檯不是規定的整體標誌位置。",
+      "正確：按實際設備種類補足廁間層級的標示。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "公共場所親子廁所盥洗室設置辦法（106年12月15日台內營字第1060818995號令發布，106年12月16日施行；113年10月30日台內國字第1130812600號令修正第3、6、8條，依第8條第2項及中央法規標準法第13條自113年11月1日發生效力）",
+    "explanationSources": [
+      {
+        "title": "公共場所親子廁所盥洗室設置辦法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070263&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3443",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3443,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜節點與自應力",
+    "question": "紙上張拉整體網架將連續拉索和離散壓桿畫為兩種線。若只辨識理想構件的作用類型，哪一項符合這個模型？",
+    "options": [
+      "拉索以固定的壓縮支承為主",
+      "拉索與壓桿都只傳無方向力矩",
+      "拉索取軸向拉力，壓桿取軸向壓力",
+      "壓桿的幾何存在就表示不受力"
+    ],
+    "answer": 2,
+    "solution": "網架描述以理想接點和軸力路徑看整體組成。拉索依題定模型只能承受拉伸，離散桿以壓力路徑表示；實物當然還要另行核對材料及接點。首先應分清不同構件的工作作用，不能把圖面線條都視為相同固定端。",
+    "explanation": "網架描述以理想接點和軸力路徑看整體組成。拉索依題定模型只能承受拉伸，離散桿以壓力路徑表示；實物當然還要另行核對材料及接點。首先應分清不同構件的工作作用，不能把圖面線條都視為相同固定端。",
+    "optionExplanations": [
+      "理想拉索不是壓縮桿。",
+      "忽略了已定義的軸向作用。",
+      "正確：符合題設的兩類理想軸力構件。",
+      "構件類型不可以靠線條排除內力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3444",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3444,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜節點與自應力",
+    "question": "某個理想張拉整體網架沒有另施外力，但有一組非零的索力和桿力，已核對每個節點都平衡。最恰當的描述為何？",
+    "options": [
+      "節點力不平衡但可忽略",
+      "存在自平衡內力狀態",
+      "必有一個未列外加重量才能出現任何內力",
+      "節點平衡保證所有內力必為零"
+    ],
+    "answer": 1,
+    "solution": "每個節點的向量力和為零，不代表每一條連到節點的構件自身也無內力。若各條內力依合適方向及量值彼此平衡，在沒有另外外荷載的簡化中，仍可有非零自應力狀態。這個陳述與是否受到荷載引起額外反應是不同問題。",
+    "explanation": "每個節點的向量力和為零，不代表每一條連到節點的構件自身也無內力。若各條內力依合適方向及量值彼此平衡，在沒有另外外荷載的簡化中，仍可有非零自應力狀態。這個陳述與是否受到荷載引起額外反應是不同問題。",
+    "optionExplanations": [
+      "題目已確認節點平衡。",
+      "正確：符合非零內力而節點合量為零的情形。",
+      "自平衡狀態不需添未列外力。",
+      "將向量總和零誤解為所有分量零。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3445",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3445,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜節點與自應力",
+    "question": "紙上張拉整體的單一節點，左右兩索各拉向外，其軸力相同為 T。各索與水平夾角 30°，兩索的鉛直分量均向上。若此點只另有壓桿向下 10 kN，則 T 為多少？",
+    "options": [
+      "5 kN",
+      "17.32 kN",
+      "20 kN",
+      "10 kN"
+    ],
+    "answer": 3,
+    "solution": "左右水平投影對稱而抵銷，鉛直向則各以索力乘三十度正弦。兩股上向投影合為兩倍 T 乘零點五，因此正好等於一個完整的 T。它須和向下十千牛壓桿分量平衡，不能只計一側或把三十度的水平投影換進去。",
+    "explanation": "左右水平投影對稱而抵銷，鉛直向則各以索力乘三十度正弦。兩股上向投影合為兩倍 T 乘零點五，因此正好等於一個完整的 T。它須和向下十千牛壓桿分量平衡，不能只計一側或把三十度的水平投影換進去。",
+    "optionExplanations": [
+      "把向下總量均分後未再考慮斜向投影。",
+      "使用錯誤的三角關係。",
+      "只用一根索的鉛直分量。",
+      "正確：兩個半索力的鉛直分量合為十。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3446",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3446,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜節點與自應力",
+    "question": "一組理想張拉整體自應力在固定幾何、忽略自重的線性節點方程下已核對。若把每一條內力都同乘正數 1.5，保持構件方向不變。哪項可直接判定？",
+    "options": [
+      "各節點力和仍為零，拉壓符號不變",
+      "每個節點都出現原力和的 1.5 kN",
+      "確定整個實物變形與剛度都完全不變",
+      "只拉索可倍率改動而壓桿不可"
+    ],
+    "answer": 0,
+    "solution": "固定方向下平衡方程為同質的線性加總，每個節點原合力是零。乘同一個正倍率會保留合力零及各構件原本的符號，但不會從靜力方程直接證明實物能達到該狀態或具有同樣剛度。這只是題設約束下的平衡檢核。",
+    "explanation": "固定方向下平衡方程為同質的線性加總，每個節點原合力是零。乘同一個正倍率會保留合力零及各構件原本的符號，但不會從靜力方程直接證明實物能達到該狀態或具有同樣剛度。這只是題設約束下的平衡檢核。",
+    "optionExplanations": [
+      "正確：同乘正數後仍滿足同質方程。",
+      "零合力乘一點五仍是零。",
+      "平衡條件不等於變形和勁度不變。",
+      "題設原本是所有內力同乘。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3447",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3447,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜節點與自應力",
+    "question": "某教學網架的一些索已帶內力，但外部題定荷載新增量為零。學生宣稱「測到索內力一定是這次外荷載增加造成」。怎麼修正？",
+    "options": [
+      "只看索的材料名稱便可知外力",
+      "分開製成的自應力、當次外加載重及引起的增量",
+      "只要當次外力為零就把索讀值填成零",
+      "可以把合力和全部索力用同一個欄位"
+    ],
+    "answer": 1,
+    "solution": "某次錄得的內力可能由既有自應力或外部作用等不同來源構成。新增外荷載等於零，不會讓初始參考狀態的索力消失。報告要分別說明初始參考、輸入荷載歷程及當次量到的改變，避免把絕對內力全歸於剛剛發生的作用。",
+    "explanation": "某次錄得的內力可能由既有自應力或外部作用等不同來源構成。新增外荷載等於零，不會讓初始參考狀態的索力消失。報告要分別說明初始參考、輸入荷載歷程及當次量到的改變，避免把絕對內力全歸於剛剛發生的作用。",
+    "optionExplanations": [
+      "材料不是載重歷程。",
+      "正確：先列狀態與增量的定義。",
+      "元素原來可有內力。",
+      "局部內力與整體外力不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3448",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3448,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜節點與自應力",
+    "question": "課堂節點模型受兩道構件作用，右向分別 +4、−1 kN。沒有外力，但另有第三道構件的水平分量可平衡。第三分量是多少？",
+    "options": [
+      "−4 kN",
+      "+3 kN",
+      "−5 kN",
+      "−3 kN"
+    ],
+    "answer": 3,
+    "solution": "題目只求水平分量，因此把同一節點上已知兩項按共同正軸合加。正四扣一為正三，沒有其他外力的條件下第三項須給相同量值的負分量才能取得平衡。即使題目還可有鉛直向方程，也不能把別方向的量加入這條平衡。",
+    "explanation": "題目只求水平分量，因此把同一節點上已知兩項按共同正軸合加。正四扣一為正三，沒有其他外力的條件下第三項須給相同量值的負分量才能取得平衡。即使題目還可有鉛直向方程，也不能把別方向的量加入這條平衡。",
+    "optionExplanations": [
+      "忽略第二道構件的分量。",
+      "這是已知兩道力的合量。",
+      "誤將負一當正一相加。",
+      "正確：取已知合量的相反數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3449",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3449,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜節點與自應力",
+    "question": "一份張拉整體教學網架的檢核表標示三條索的力皆為 +4 kN。若正號只是事先定義為拉伸，何項還不能從這三個正號判定？",
+    "options": [
+      "所記三個索力大小相同",
+      "報表的力單位是千牛",
+      "三條索在全域水平軸上的分量是否同向",
+      "三道構件皆按題定記為拉伸"
+    ],
+    "answer": 2,
+    "solution": "拉索力的正號在此表示構件沿自己的軸被拉，而不是說三根索在全域座標指向同一邊。在同一節點做平衡時，各索須按照從節點通往另一端的幾何方向投影。即使軸力符號同為正，全域水平分量仍可能各有正負或為零。",
+    "explanation": "拉索力的正號在此表示構件沿自己的軸被拉，而不是說三根索在全域座標指向同一邊。在同一節點做平衡時，各索須按照從節點通往另一端的幾何方向投影。即使軸力符號同為正，全域水平分量仍可能各有正負或為零。",
+    "optionExplanations": [
+      "三筆量值都為四。",
+      "題幹已列千牛。",
+      "正確：仍缺索的各自方向。",
+      "正號已定義為拉伸。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3450",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3450,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜節點與自應力",
+    "question": "一個假想網架自應力的三道報表索力為 6、12、15 kN。若依已帶力狀態將第二道定為相對值 1，同一組前三個量怎麼寫？",
+    "options": [
+      "0.50、1.00、1.25",
+      "0.50、1.00、2.50",
+      "6.00、1.00、15.00",
+      "0.40、0.80、1.00"
+    ],
+    "answer": 0,
+    "solution": "要保留同一個力型中的各構件比例，正規化須讓每一筆共同除以同一參考量。題目指定第二道的十二千牛，不能以第三道為一，也不能只改第二道。完成的是比值向量，並不是實物的力真的變成這個單位。",
+    "explanation": "要保留同一個力型中的各構件比例，正規化須讓每一筆共同除以同一參考量。題目指定第二道的十二千牛，不能以第三道為一，也不能只改第二道。完成的是比值向量，並不是實物的力真的變成這個單位。",
+    "optionExplanations": [
+      "正確：三筆一致除以十二。",
+      "第三筆又換用了不同分母。",
+      "只有一筆被縮放。",
+      "改用第三道作參考。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3451",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3451,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜線性組合與力型",
+    "question": "教學把兩組自平衡內力向量寫成同構件順序 (+4,+2,−6) 和 (+1,+3,−4) kN。紙上證實線性平衡容許兩組疊加；新組合取第一組加第二組兩倍。所得向量為何？",
+    "options": [
+      "(+8,+4,−12) kN",
+      "(+6,+8,+14) kN",
+      "(+5,+5,−10) kN",
+      "(+6,+8,−14) kN"
+    ],
+    "answer": 3,
+    "solution": "在固定幾何的同質線性方程中，可依題定疊加兩組平衡狀態。第二組各項先同乘二，再按相同構件編號加到第一組。壓構件的負號不能在加總後擅自改成正；對實物是否可取此組合，另外仍要查相容與材料限制。",
+    "explanation": "在固定幾何的同質線性方程中，可依題定疊加兩組平衡狀態。第二組各項先同乘二，再按相同構件編號加到第一組。壓構件的負號不能在加總後擅自改成正；對實物是否可取此組合，另外仍要查相容與材料限制。",
+    "optionExplanations": [
+      "只把第一組乘二。",
+      "第三項壓符號出錯。",
+      "兩組只各加一次。",
+      "正確：各位置用第一組加兩個第二組分量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3452",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3452,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜線性組合與力型",
+    "question": "在固定幾何的課堂矩陣圖中，A 把桿件軸力向量 n 轉換成各節點的合力。若無外力又要求非零自應力，哪個條件最合適？",
+    "options": [
+      "An＝n，且 n 不是零向量",
+      "An＝0，且 n 不是零向量",
+      "A 的每一個係數都必為零",
+      "An 的每個分量都等於最大軸力"
+    ],
+    "answer": 1,
+    "solution": "矩陣的輸出描述內力對各節點造成的同軸合量。如果沒有另列外力，每個節點要平衡就要求這個輸出全為零；而自應力存在表示輸入內力仍可非零。矩陣元可含構件的投影方向，並不必逐項變成零。",
+    "explanation": "矩陣的輸出描述內力對各節點造成的同軸合量。如果沒有另列外力，每個節點要平衡就要求這個輸出全為零；而自應力存在表示輸入內力仍可非零。矩陣元可含構件的投影方向，並不必逐項變成零。",
+    "optionExplanations": [
+      "節點合量不能直接等於構件軸力列。",
+      "正確：n 落在平衡矩陣的零空間。",
+      "零輸出不表示每個係數必零。",
+      "最大值無法代替節點合力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3453",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3453,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜線性組合與力型",
+    "question": "一個課堂網架兩個節點部分資料以縱軸表示。節點 P 記 +2、−2 kN，節點 Q 記 +1、−3 kN。若無其他力，哪個節點沿已記方向不平衡及其餘量為何？",
+    "options": [
+      "Q，−2 kN",
+      "Q，+4 kN",
+      "P，+4 kN",
+      "兩個皆已平衡"
+    ],
+    "answer": 0,
+    "solution": "必須分別在每個節點列出所有作用的有號分量，不能把不同物體或正負號混成整體一筆。P 的正二和負二相消；Q 的正一和負三形成下向餘量負二。此處只查已記方向，不應宣稱其他方向也已滿足條件。",
+    "explanation": "必須分別在每個節點列出所有作用的有號分量，不能把不同物體或正負號混成整體一筆。P 的正二和負二相消；Q 的正一和負三形成下向餘量負二。此處只查已記方向，不應宣稱其他方向也已滿足條件。",
+    "optionExplanations": [
+      "正確：Q 的兩項在該軸合為負二。",
+      "Q 不能用絕對值相加。",
+      "P 的符號反向，應相減。",
+      "Q 仍有非零的餘量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3454",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3454,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜線性組合與力型",
+    "question": "一種張拉整體的模型，兩個自應力向量都是固定幾何平衡式的數學解。其中一組卻要求一條只能承拉的理想索受壓。應如何判斷？",
+    "options": [
+      "把該條的絕對值當作用便能維持平衡",
+      "該組雖通過方程，仍違反索的允許力符號",
+      "任何平衡解都自動符合索只能承拉",
+      "只要翻這一條索的符號就不用重算"
+    ],
+    "answer": 1,
+    "solution": "節點方程只表達向量力和，並不保證每種構件都能提供數學解所要求的方向。若索只能拉而求出壓向分量，便要同時檢查不等式限制。任意修改一條索的符號也會改變它對相鄰節點的貢獻，不能當成同一個解。",
+    "explanation": "節點方程只表達向量力和，並不保證每種構件都能提供數學解所要求的方向。若索只能拉而求出壓向分量，便要同時檢查不等式限制。任意修改一條索的符號也會改變它對相鄰節點的貢獻，不能當成同一個解。",
+    "optionExplanations": [
+      "取絕對值會改變節點受力。",
+      "正確：必須同時符合構件種類及平衡。",
+      "數學方程不含這項材料方向限制。",
+      "單改一條會破壞既有方程。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3455",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3455,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜線性組合與力型",
+    "question": "某模型索的軸向分力 T＝5 kN，當時與水平軸成 53.13°，取 sin 約 0.8、cos 約 0.6。若只問沿水平的分量大小，答案為何？",
+    "options": [
+      "8.33 kN",
+      "3 kN",
+      "4 kN",
+      "5 kN"
+    ],
+    "answer": 1,
+    "solution": "在節點取為沿水平起量的夾角後，水平分量是原長向力乘方向角的餘弦。題給零點六，可直接乘五得三。四千牛屬鉛直投影；不能將原軸力全量作為水平，除非索本身已與所問的方向平行。",
+    "explanation": "在節點取為沿水平起量的夾角後，水平分量是原長向力乘方向角的餘弦。題給零點六，可直接乘五得三。四千牛屬鉛直投影；不能將原軸力全量作為水平，除非索本身已與所問的方向平行。",
+    "optionExplanations": [
+      "將方向係數放在分母。",
+      "正確：五乘零點六。",
+      "是依正弦取得的鉛直分量。",
+      "未將力投影。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3456",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3456,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜線性組合與力型",
+    "question": "張拉整體原型試驗有兩張外形相近的照片。若欲判定個別構件的內力配置是否相等，還需要哪項資料？",
+    "options": [
+      "照片外框的色彩",
+      "只用位移看來接近便足夠",
+      "建築室內的燈具數量",
+      "對應桿索內力或有可驗證參數的力學模型"
+    ],
+    "answer": 3,
+    "solution": "同一幾何附近可存在不同規模或分派的自應力，照片通常只保留外形資訊。若要比較內力，應取得可追查的力值、材料及參考狀態，或採有證據支持的模型估計。外觀近似可提示幾何一致，不能單憑它驗證力的配置。",
+    "explanation": "同一幾何附近可存在不同規模或分派的自應力，照片通常只保留外形資訊。若要比較內力，應取得可追查的力值、材料及參考狀態，或採有證據支持的模型估計。外觀近似可提示幾何一致，不能單憑它驗證力的配置。",
+    "optionExplanations": [
+      "外框色彩不能還原構件力。",
+      "形狀與自應力不同。",
+      "燈具數沒有此用途。",
+      "正確：需有對應內力的量測或模型。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3457",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3457,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜線性組合與力型",
+    "question": "紙上網架的一道索力原有 9 kN。荷載狀態改變時，力錶以原先受力狀態歸零，顯示 −2 kN。若數字為相同正軸的增量，新的索力是多少？",
+    "options": [
+      "7 kN",
+      "2 kN",
+      "−2 kN",
+      "11 kN"
+    ],
+    "answer": 0,
+    "solution": "力錶的零位由先前已受力的狀態設定，並不表示那時候完全無張力。從原先九千牛加上負二的增量，結果為七。若只討論本次變更，負二可作增量報告，但寫成新的總張力便漏掉既有初始量。",
+    "explanation": "力錶的零位由先前已受力的狀態設定，並不表示那時候完全無張力。從原先九千牛加上負二的增量，結果為七。若只討論本次變更，負二可作增量報告，但寫成新的總張力便漏掉既有初始量。",
+    "optionExplanations": [
+      "正確：九加帶符號增量負二。",
+      "將增量的絕對值當總張力。",
+      "只報量錶增量。",
+      "誤把卸減當成增加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3458",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3458,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜線性組合與力型",
+    "question": "同一個張拉整體網架的圖以 T 標明構件材料類別，另一份圖以 T 表示構件力數值。引用兩張圖時，應怎麼避免混淆？",
+    "options": [
+      "用兩張圖面頁碼相加作取代",
+      "刪除所有圖例，只留下構件線條",
+      "明列每張圖 T 的物理意義與力的單位",
+      "保留同符號就表示同一變數"
+    ],
+    "answer": 2,
+    "solution": "符號只是讀圖的約定，既可說明哪一個構件類別，也可用於記錄某個力值。資料交換時應把符號對應至明確的力量、單位及位置，不宜因採同字母就互抄。保留原圖的定義後才可核對兩份報告究竟在比較什麼。",
+    "explanation": "符號只是讀圖的約定，既可說明哪一個構件類別，也可用於記錄某個力值。資料交換時應把符號對應至明確的力量、單位及位置，不宜因採同字母就互抄。保留原圖的定義後才可核對兩份報告究竟在比較什麼。",
+    "optionExplanations": [
+      "頁次不提供力學內容。",
+      "刪圖例使意義更難辨認。",
+      "正確：分開類別和有量綱的力。",
+      "符號可隨圖例用於不同量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3459",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3459,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜初始狀態與量測",
+    "question": "一份張拉整體教具的力錶紀錄，對同一條索在兩個時刻採兩種基準。第一份從未受力時起報 11 kN，第二份由已有 7 kN 狀態歸零，且報導額外增加 4 kN。若兩份讀值指同一最終狀態，能否相容？",
+    "options": [
+      "不能，同一條索不能重新歸零",
+      "能，七加四等於十一",
+      "不能，十一必須直接等於四",
+      "能，但須把七和四相減"
+    ],
+    "answer": 1,
+    "solution": "有些力錶報當前總值，有些在重設之後只報變化量。若第二次的零基準本身對應七千牛，再增加四千牛就會得到與第一份相同的最終十一千牛。兩份資料可以相容，不表示可以不加註記就將總值與增量放進同一欄。",
+    "explanation": "有些力錶報當前總值，有些在重設之後只報變化量。若第二次的零基準本身對應七千牛，再增加四千牛就會得到與第一份相同的最終十一千牛。兩份資料可以相容，不表示可以不加註記就將總值與增量放進同一欄。",
+    "optionExplanations": [
+      "儀器可重新定基準。",
+      "正確：按報表定義換成共同總值。",
+      "未先處理兩份的基準差。",
+      "本題題設為正向增加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3460",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3460,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜初始狀態與量測",
+    "question": "實驗室為張拉整體原型做兩種不同預先受力狀態。研究摘要想只憑某節點符合靜力平衡，宣稱兩種模型的自然頻率必完全相等。哪句較正確？",
+    "options": [
+      "平衡不等於動態等效，仍須比較有效剛度和質量",
+      "節點合力為零表示自然頻率也是零",
+      "靜力平衡保證所有振動模型相同",
+      "只要兩狀態的總重量相同就不用查剛度"
+    ],
+    "answer": 0,
+    "solution": "靜力平衡告訴我們節點在該狀態沒有未平衡作用，而自然頻率涉及擾動時的勁度與有效質量。兩組預先受力即使都能平衡，仍可能具有不同動態反應。需要另讀相應範圍內的量測及模型才能比較頻率，不能把平衡當頻率條件。",
+    "explanation": "靜力平衡告訴我們節點在該狀態沒有未平衡作用，而自然頻率涉及擾動時的勁度與有效質量。兩組預先受力即使都能平衡，仍可能具有不同動態反應。需要另讀相應範圍內的量測及模型才能比較頻率，不能把平衡當頻率條件。",
+    "optionExplanations": [
+      "正確：兩種比較的物理目標不同。",
+      "靜力和頻率不可按零值彼此套用。",
+      "靜平衡不能唯一指定擾動反應。",
+      "頻率還會受有效勁度影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3461",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3461,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜初始狀態與量測",
+    "question": "假想張拉整體原型以相同採樣比例畫三測點的有號水平變位，甲狀態 [0,3,5] mm，乙 [2,5,7] mm。哪個比較由這三筆可直接判斷？",
+    "options": [
+      "兩狀態對應點皆加 2 mm，測點間差量在這幾筆未改",
+      "所有點都成為原讀值兩倍",
+      "甲乙的第二點與第三點間差由 2 變 7 mm",
+      "整個構造一定沒有任何局部變形"
+    ],
+    "answer": 0,
+    "solution": "逐點相減得三個等量的正二毫米。對這三筆資料，乙的兩點差和甲的相同，因此變化表現為已測坐標的共同平移。尚未量到的點或其他方向不由此確定，不能把在三點的比較擴寫成整座原型全部部位都無變形。",
+    "explanation": "逐點相減得三個等量的正二毫米。對這三筆資料，乙的兩點差和甲的相同，因此變化表現為已測坐標的共同平移。尚未量到的點或其他方向不由此確定，不能把在三點的比較擴寫成整座原型全部部位都無變形。",
+    "optionExplanations": [
+      "正確：同增量使任兩個已測點差值相消。",
+      "第二點由三變五，不是倍增。",
+      "第三點和第二點在兩組都相差二。",
+      "其他未知位置尚不具證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3462",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3462,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜初始狀態與量測",
+    "question": "某張張拉整體學術圖用一條長度量線驗證一根桿的變形。是否能由單一量線直接證實網架所有其他桿都不變長？",
+    "options": [
+      "能，只要都屬於同一網架",
+      "不能，長度變化永遠無法實測",
+      "不能，其他構件的長度及約束未被量得",
+      "能，軸力圖有顏色即可"
+    ],
+    "answer": 2,
+    "solution": "一個構件的兩個端點之間的量測，只能說明該構件在該狀態的距離變化。整體的其他桿可能因幾何及連接不同而出現其他運動。需採更多位置或具證據的相容模型，才有依據去比較尚未觀測的每一根桿。",
+    "explanation": "一個構件的兩個端點之間的量測，只能說明該構件在該狀態的距離變化。整體的其他桿可能因幾何及連接不同而出現其他運動。需採更多位置或具證據的相容模型，才有依據去比較尚未觀測的每一根桿。",
+    "optionExplanations": [
+      "共享系統並不保證相同變形。",
+      "適當設置量具可以量長度。",
+      "正確：單一標距量測的範圍有限。",
+      "顏色不提供長度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3463",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3463,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜初始狀態與量測",
+    "question": "課堂以向量檢查一個網架節點，不考慮第三方向。兩道已知力分量分別 (+3,+4) 及 (−5,−1) kN。若沒有其他外力，第三道合力分量應為何？",
+    "options": [
+      "(−8,−5) kN",
+      "(−2,+3) kN",
+      "(+2,−3) kN",
+      "(+8,+5) kN"
+    ],
+    "answer": 2,
+    "solution": "先在水平軸將正三與負五加成負二，在另一軸將正四與負一加成正三。若第三道為唯一未列作用，兩軸各自須用合量的反號才能平衡。不能只按有向力的絕對量直加，亦不能將一個軸的數目抄到另一方向。",
+    "explanation": "先在水平軸將正三與負五加成負二，在另一軸將正四與負一加成正三。若第三道為唯一未列作用，兩軸各自須用合量的反號才能平衡。不能只按有向力的絕對量直加，亦不能將一個軸的數目抄到另一方向。",
+    "optionExplanations": [
+      "不是先用絕對值再翻號。",
+      "這是兩道已知作用的合量。",
+      "正確：對總分量 (−2,+3) 取反。",
+      "忽略各分量帶號後相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3464",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3464,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜初始狀態與量測",
+    "question": "張拉整體原型圖注明「在未開啟外加荷載之前，已調整部分內部構件長度」。能否把這個狀態必然等同於所有構件自然長度？",
+    "options": [
+      "能，外力沒開啟便一定用自然長度",
+      "不能，因結構模型不需要初始狀態",
+      "能，拍到相同屋頂高度便足夠",
+      "不能，調整後可有變形與彼此平衡的內力"
+    ],
+    "answer": 3,
+    "solution": "在帶自應力的結構，外部荷載開始施加的時點可以早於或晚於記錄基準，但此時構件未必都處於自身無應力的自然長度。各構件在裝配後仍能共同拉壓作用，所以應適當保留幾何、初始內力及荷載時序。",
+    "explanation": "在帶自應力的結構，外部荷載開始施加的時點可以早於或晚於記錄基準，但此時構件未必都處於自身無應力的自然長度。各構件在裝配後仍能共同拉壓作用，所以應適當保留幾何、初始內力及荷載時序。",
+    "optionExplanations": [
+      "題中調整過構造參數。",
+      "初態是有意義的模型條件。",
+      "相同外觀不足以判定自然長度。",
+      "正確：零外載及元件自然狀態須分開。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3465",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3465,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜初始狀態與量測",
+    "question": "某教具量到同一截面的一項力與速度分量，想計算沿同一直線方向的瞬時作功率。若軸力 +8 N、對應端的速度 −0.20 m/s，定向配對後作功率為何？",
+    "options": [
+      "+1.60 W",
+      "−40 W",
+      "0 W",
+      "−1.60 W"
+    ],
+    "answer": 3,
+    "solution": "對同一個有號坐標，瞬時功率由力與對應速度做內積。本例力指向正側，速度指向反側，因此兩者乘起來為負。八牛頓乘負零點二公尺每秒等於負一點六瓦，這並不表示整個試驗循環的總工作也一定為負。",
+    "explanation": "對同一個有號坐標，瞬時功率由力與對應速度做內積。本例力指向正側，速度指向反側，因此兩者乘起來為負。八牛頓乘負零點二公尺每秒等於負一點六瓦，這並不表示整個試驗循環的總工作也一定為負。",
+    "optionExplanations": [
+      "遺失力和速度相反的符號。",
+      "把速度作分母。",
+      "兩向相反而非垂直，不會得到零內積。",
+      "正確：八乘負零點二。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3466",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3466,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "張拉整體網架｜初始狀態與量測",
+    "question": "一張張拉整體實驗摘要只說「以主動調整把屋面維持在指定坡向」。若只是驗證幾何輸出，首要該看什麼？",
+    "options": [
+      "只看有幾根壓桿",
+      "把試片名稱重新命名為固定系統",
+      "控制目標、有效測點及調整前後同基準的坡度",
+      "直接宣稱內力在每一處都沒變"
+    ],
+    "answer": 2,
+    "solution": "要核對屋面幾何，需要先定義想維持的坡度以及用哪些測點計算，再按同樣的空間參考比較調整前後。這種資料回答幾何目標，並不直接驗證全構件的內力不變，或證明別的位移方向都已受控。",
+    "explanation": "要核對屋面幾何，需要先定義想維持的坡度以及用哪些測點計算，再按同樣的空間參考比較調整前後。這種資料回答幾何目標，並不直接驗證全構件的內力不變，或證明別的位移方向都已受控。",
+    "optionExplanations": [
+      "桿數不能說明量到的幾何結果。",
+      "施工或模型名稱不等於驗證。",
+      "正確：坡度比較要有相同幾何定義。",
+      "幾何控制可以伴隨內力變化。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fest、Shea、Domer、Smith：Adjustable tensegrity structures，EPFL 原始全尺寸試驗",
+        "url": "https://infoscience.epfl.ch/bitstreams/a22fd7df-2a6b-4d08-88de-9c60cf5beb92/download"
+      },
+      {
+        "title": "Adam、Smith：Tensegrity Active Control: Multiobjective Approach，原始原型試驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%290887-3801%282007%2921%3A1%283%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
