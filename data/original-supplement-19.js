@@ -3795,5 +3795,3721 @@ if (typeof originalBank !== "undefined" && originalBank.length === 14841) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4160",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4160,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：毛開口辨識",
+    "question": "審查 Bobrick B-43944 的全嵌入型設備施工圖，機電只問牆內毛開口，不問飾面完成後外框尺寸。按原廠英制資料，毛開口的寬與高是哪一組？",
+    "options": [
+      "寬 15¾ 英吋、高 54½ 英吋",
+      "寬 16 英吋、高 56 英吋",
+      "寬 17¼ 英吋、高 54¾ 英吋",
+      "寬 16 英吋、高 54¾ 英吋"
+    ],
+    "answer": 3,
+    "solution": "本題問的是指定機型可穿入已設框毛開口的尺寸，不是掛在牆面上的外框投影，也不可套用別廠同類產品的尺度。原廠安裝段的英制尺寸為十六英吋寬、五十四又四分之三英吋高；完工面至櫃後的有效深度則屬另一個必須個別檢查的方向。",
+    "explanation": "本題問的是指定機型可穿入已設框毛開口的尺寸，不是掛在牆面上的外框投影，也不可套用別廠同類產品的尺度。原廠安裝段的英制尺寸為十六英吋寬、五十四又四分之三英吋高；完工面至櫃後的有效深度則屬另一個必須個別檢查的方向。",
+    "optionExplanations": [
+      "這組是另一廠的同類設備毛開口",
+      "保留正確寬但誤用了高度",
+      "把其他外形寬誤當開口寬",
+      "正確：兩個尺寸都來自該型號的毛開口規定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick B-43944 技術資料（安裝及構造）",
+        "url": "https://www.bobrick.com/wp-content/uploads/B-43944_td.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4161",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4161,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：背面突入深度",
+    "question": "Bobrick B-43944 安裝區從本側完成面到對側基準面量得 4⅜ 英吋，但對側線槽進入凹位 ⅝ 英吋。只按原廠 4 英吋最小深度判斷，在整片線槽重疊區尚缺多少？",
+    "options": [
+      "剛好無餘量",
+      "缺 ⅝ 英吋",
+      "剩 ⅜ 英吋",
+      "缺 ¼ 英吋"
+    ],
+    "answer": 3,
+    "solution": "最小深度應從本側完成面量至實際限制面，不能把對側線槽已占用的深度也算入可裝空間。四又八分之三扣除八分之五為三又四分之三英吋，比四英吋要求少四分之一。此為指定機型的局部幾何查核，不代表可以移切既有管線。",
+    "explanation": "最小深度應從本側完成面量至實際限制面，不能把對側線槽已占用的深度也算入可裝空間。四又八分之三扣除八分之五為三又四分之三英吋，比四英吋要求少四分之一。此為指定機型的局部幾何查核，不代表可以移切既有管線。",
+    "optionExplanations": [
+      "扣除突入後並未達到最小值",
+      "只把線槽凸量當差值",
+      "三分之八的餘量忽略對側突入",
+      "正確：有效三又四分之三英吋而缺四分之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick B-43944 技術資料（安裝及構造）",
+        "url": "https://www.bobrick.com/wp-content/uploads/B-43944_td.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4162",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4162,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：牆裙交界",
+    "question": "Bobrick B-43944 裝在半高磁磚牆裙上，磁磚面凸出其上方的牆面，金屬外框跨越交界。依原廠，應怎麼處理上半部外框與完成牆面的空隙？",
+    "options": [
+      "上部只加深牆內開口而不處理面縫",
+      "把背後墊片全移至門外側遮住間隙",
+      "按詳圖安排槽材或填料補平該界面",
+      "完全留空讓罩框上下兩段自行貼合"
+    ],
+    "answer": 2,
+    "solution": "設備面框沿垂直方向同時跨越兩個不同平面。Bobrick 安裝說明要求在超出牆裙頂線時，以鋁槽或其他填料消除框緣與完成牆面之間的縫。牆內開口加深或移動鎖固位置都不會改變面層兩平面的高差，也不該用正面露出的臨時墊片代替收口。",
+    "explanation": "設備面框沿垂直方向同時跨越兩個不同平面。Bobrick 安裝說明要求在超出牆裙頂線時，以鋁槽或其他填料消除框緣與完成牆面之間的縫。牆內開口加深或移動鎖固位置都不會改變面層兩平面的高差，也不該用正面露出的臨時墊片代替收口。",
+    "optionExplanations": [
+      "開口深度不抹平表面高差",
+      "此墊片用途和位置皆非正面收口",
+      "正確：處理的是框緣與完成面高差",
+      "保留縫未符合原廠界面要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick B-43944 技術資料（安裝及構造）",
+        "url": "https://www.bobrick.com/wp-content/uploads/B-43944_td.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4163",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4163,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：墊片位置",
+    "question": "Bobrick B-43944 的櫃體已送入毛開口，班組準備在圖上標成 S 的位置鎖固。依原廠安裝說明，應先在哪裡放墊片？",
+    "options": [
+      "各 S 點的牆裙表面與可拆前板之間",
+      "各 S 點的飾框與門面轉角之間",
+      "各 S 點的開口框架與櫃體之間",
+      "各 S 點的集廢內袋與套框之間"
+    ],
+    "answer": 2,
+    "solution": "原廠把圖上的 S 標為櫃體安裝時的對應位置，要求在框架與櫃體間加墊後才固定。這樣所查的是規定部位有沒有支墊，不是單純看外露飾框是否貼牆。集廢內袋、可拆前板和紙巾門面均屬服務或表面構件，不是此部位要求的框架界面。",
+    "explanation": "原廠把圖上的 S 標為櫃體安裝時的對應位置，要求在框架與櫃體間加墊後才固定。這樣所查的是規定部位有沒有支墊，不是單純看外露飾框是否貼牆。集廢內袋、可拆前板和紙巾門面均屬服務或表面構件，不是此部位要求的框架界面。",
+    "optionExplanations": [
+      "可拆前板不在固定界面",
+      "飾框與門面不是毛開口支墊",
+      "正確：對應圖面標記與兩接觸構件",
+      "內袋框不該承接此安裝處理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick B-43944 技術資料（安裝及構造）",
+        "url": "https://www.bobrick.com/wp-content/uploads/B-43944_td.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4164",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4164,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：板件材料分區",
+    "question": "抬頭均標 Bobrick B-43944 型式，送審資料卻把可拆垃圾前板及內藏主櫃都寫 0.8 毫米厚。按原廠技術資料，何者正確？",
+    "options": [
+      "0.8 毫米可同時對應前板及主櫃",
+      "0.8 毫米可對應主櫃，前板為 1.2 毫米",
+      "0.8 毫米只對應前板，主櫃為 1.2 毫米",
+      "1.2 毫米可同時對應前板及主櫃"
+    ],
+    "answer": 1,
+    "solution": "手冊分件規定材質與厚度，即使皆為同類不鏽鋼，主櫃與成形可拆前板也不可只用一個板厚代表。此型號主櫃為二十二號約零點八毫米，可拆前板為十八號約一點二毫米；送審時應按實際部位標記，不應從較厚的零件推定其餘板件相同。",
+    "explanation": "手冊分件規定材質與厚度，即使皆為同類不鏽鋼，主櫃與成形可拆前板也不可只用一個板厚代表。此型號主櫃為二十二號約零點八毫米，可拆前板為十八號約一點二毫米；送審時應按實際部位標記，不應從較厚的零件推定其餘板件相同。",
+    "optionExplanations": [
+      "讓前板誤用較薄尺寸",
+      "正確：兩個部位各自對應手冊厚度",
+      "把分件厚度互換",
+      "讓主櫃誤用前板尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick B-43944 技術資料（安裝及構造）",
+        "url": "https://www.bobrick.com/wp-content/uploads/B-43944_td.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4165",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4165,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：可拆清潔面",
+    "question": "驗收 Bobrick B-43944 後，清潔人員需要定期清理集廢區櫃內表面，但不打算從毛開口拆整個櫃。原廠指定哪一局部界面可用於這目的？",
+    "options": [
+      "預留開口四周的支墊",
+      "可拆卸的下方集廢前板",
+      "壓在牆面的周邊飾框",
+      "上方紙巾導角與托盤"
+    ],
+    "answer": 1,
+    "solution": "技術資料在操作段指出下方集廢櫃的前板可拆，讓日常清潔可接觸櫃內區域。周邊外框與開口支墊是櫃的固定或收口界面，不應被當成日常服務拆件；上方的紙巾導角則屬另一個空間。交屋文件應把這些部位及其用途分開註記。",
+    "explanation": "技術資料在操作段指出下方集廢櫃的前板可拆，讓日常清潔可接觸櫃內區域。周邊外框與開口支墊是櫃的固定或收口界面，不應被當成日常服務拆件；上方的紙巾導角則屬另一個空間。交屋文件應把這些部位及其用途分開註記。",
+    "optionExplanations": [
+      "安裝墊片不作服務開口",
+      "正確：前板被原廠設計為可拆清潔界面",
+      "周邊飾框是牆面交界而非清潔面",
+      "紙巾托盤不是集廢區可拆前板"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick B-43944 技術資料（安裝及構造）",
+        "url": "https://www.bobrick.com/wp-content/uploads/B-43944_td.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4166",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4166,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：選配件維修辨識",
+    "question": "Bobrick B-43944 的零件清冊中誤把 LinerMate 寫成「引導每次出一張擦手紙」。按原廠產品定位應改為什麼？",
+    "options": [
+      "把折紙進料定位在紙巾出料槽",
+      "把垃圾內袋保留在集廢容器區",
+      "把下集廢櫃容量擴充為明裝式",
+      "把前方不鏽鋼飾框撐離牆面"
+    ],
+    "answer": 1,
+    "solution": "產品零件表應將擦手紙分配與垃圾袋保持兩個功能分開。LinerMate 位在集廢區，便於裝入及取出可拋式內袋，並把內袋留在容器內；它不是負責紙巾抽取的導引件，也不會把全嵌入型櫃體改成明裝。維修替換應按部件的工作位置判別。",
+    "explanation": "產品零件表應將擦手紙分配與垃圾袋保持兩個功能分開。LinerMate 位在集廢區，便於裝入及取出可拋式內袋，並把內袋留在容器內；它不是負責紙巾抽取的導引件，也不會把全嵌入型櫃體改成明裝。維修替換應按部件的工作位置判別。",
+    "optionExplanations": [
+      "誤用上部出紙配件的功能",
+      "正確：屬於垃圾袋安置及保持配件",
+      "配件不改變櫃體裝設型式",
+      "與外框收口是不同界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick B-43944 技術資料（安裝及構造）",
+        "url": "https://www.bobrick.com/wp-content/uploads/B-43944_td.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4167",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4167,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：兩型深度比對",
+    "question": "室內改修允許的凹處淨深為 2¾ 英吋，不挪動背面設施；寬高及前面外凸另已檢討。只以 ASI 0469 和 0469-2 的原廠淨深要求比較，有何結論？",
+    "options": [
+      "全嵌入型達到深度尺寸，半嵌入型不足",
+      "兩款都達到題定的牆內深度尺寸",
+      "兩款都未達題定的牆內深度尺寸",
+      "半嵌入型達到深度尺寸，全嵌入型不足"
+    ],
+    "answer": 3,
+    "solution": "原廠列全嵌入型毛開口為四英吋深，半嵌入款的凹入最小深度是二英吋。現場有二又四分之三英吋大於二但小於四，只有後者滿足本題這一方向。這並不等於已完成整體驗收；前方外凸、所有定位和其他施工條件需依相應圖面另核。",
+    "explanation": "原廠列全嵌入型毛開口為四英吋深，半嵌入款的凹入最小深度是二英吋。現場有二又四分之三英吋大於二但小於四，只有後者滿足本題這一方向。這並不等於已完成整體驗收；前方外凸、所有定位和其他施工條件需依相應圖面另核。",
+    "optionExplanations": [
+      "顛倒兩種安裝方式與門檻",
+      "全嵌入需要四英吋而不足",
+      "半嵌入達最低二英吋",
+      "正確：現況深度介在兩種要求之間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASI 0469-2 半嵌入型產品資料",
+        "url": "https://americanspecialties.com/product/paper-towel-dispenser-waste-receptacle-semi-recessed-0469-2/"
+      },
+      {
+        "title": "ASI 0469 全嵌入型產品資料",
+        "url": "https://americanspecialties.com/product/paper-towel-dispenser-waste-receptacle-recessed-0469/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4168",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4168,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：飾框遮邊計算",
+    "question": "ASI 0469 正面外尺寸寬 17¼ 英吋，標準毛開口寬 15¾ 英吋。假設兩者中心對正，且只計幾何投影，單側外框越過開口多少？",
+    "options": [
+      "1¼ 英吋",
+      "¾ 英吋",
+      "⅜ 英吋",
+      "1½ 英吋"
+    ],
+    "answer": 1,
+    "solution": "正面寬比毛開口寬多一又二分之一英吋，當兩者中心對正，寬差平均分到左右，單側為四分之三英吋。這只是幾何覆蓋，不應當成施工容許誤差；如口邊實際缺角或設備偏心，仍要比對最不利側的可見範圍及安裝條件。",
+    "explanation": "正面寬比毛開口寬多一又二分之一英吋，當兩者中心對正，寬差平均分到左右，單側為四分之三英吋。這只是幾何覆蓋，不應當成施工容許誤差；如口邊實際缺角或設備偏心，仍要比對最不利側的可見範圍及安裝條件。",
+    "optionExplanations": [
+      "不能由這兩個原廠寬度算得",
+      "正確：總寬差平均分配到兩側",
+      "將寬差多除了一次",
+      "把兩側總覆寬誤當單側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASI 0469 全嵌入型產品資料",
+        "url": "https://americanspecialties.com/product/paper-towel-dispenser-waste-receptacle-recessed-0469/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4169",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4169,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：等寬不等外深",
+    "question": "ASI 0469-BL 與標準 0469 的原廠毛開口相同。改選前者，按產品的總外深資料，哪一個碰撞模型變更正確？",
+    "options": [
+      "保持毛開口三尺寸，總外深增加 8 英吋",
+      "毛開口和總外深一律加深 8 英吋",
+      "毛開口加深 8 英吋，保持原來總外深",
+      "保持毛開口三尺寸，總外深增加 4 英吋"
+    ],
+    "answer": 0,
+    "solution": "兩款資料列出的毛開口同為十五又四分之三英吋寬、五十四又二分之一英吋高及四英吋深。但總外深十二又四分之一減四又四分之一等於八英吋。不能因為沿用毛開口就保留原外形模型；也不能把外形多出的深度錯轉為牆內毛開口增加。",
+    "explanation": "兩款資料列出的毛開口同為十五又四分之三英吋寬、五十四又二分之一英吋高及四英吋深。但總外深十二又四分之一減四又四分之一等於八英吋。不能因為沿用毛開口就保留原外形模型；也不能把外形多出的深度錯轉為牆內毛開口增加。",
+    "optionExplanations": [
+      "正確：兩款毛開口相同而總外深差八英吋",
+      "兩個深度不是同步增加",
+      "變更了產品沒有要求加深的凹位",
+      "誤把差量估成四英吋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASI 0469-BL 18 加侖型產品尺寸",
+        "url": "https://americanspecialties.com/product/paper-towel-dispenser-waste-receptacle-18-gallon-0469-bl/"
+      },
+      {
+        "title": "ASI 0469 全嵌入型產品資料",
+        "url": "https://americanspecialties.com/product/paper-towel-dispenser-waste-receptacle-recessed-0469/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4170",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4170,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：無門規格確認",
+    "question": "核定清單指定 ASI Traditional 無前門擦手紙分配與集廢組合，交貨標籤卻只有 0469。下列哪種查驗最能辨識這項差異？",
+    "options": [
+      "核對無門型號 0469-ND 與送審照片",
+      "只量四英吋開口深度確認無門配置",
+      "看同系列名稱就可推定沒有前門",
+      "以原廠標準 0469 相同開口直接驗收"
+    ],
+    "answer": 0,
+    "solution": "原廠另有以未配門為特徵的零件型號，名稱及型號尾碼能和標準型清楚區分。這兩款毛開口尺寸相同，所以尺寸相符不是前門配置相符的證據。收貨須對照已核定的完整型號及實際外觀，而非為了節省返工，把同一個洞口尺寸當成採購規格一致。",
+    "explanation": "原廠另有以未配門為特徵的零件型號，名稱及型號尾碼能和標準型清楚區分。這兩款毛開口尺寸相同，所以尺寸相符不是前門配置相符的證據。收貨須對照已核定的完整型號及實際外觀，而非為了節省返工，把同一個洞口尺寸當成採購規格一致。",
+    "optionExplanations": [
+      "正確：完整型號和外觀直接對應無門條件",
+      "單一深度不證明有門或無門",
+      "同系列涵蓋多種款式",
+      "開口相同無法判斷配置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASI 0469-ND 無門型產品資料",
+        "url": "https://americanspecialties.com/product/open-cabinet-waste-receptacle-recessed/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4171",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4171,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：矮空間選型",
+    "question": "在展示用試作牆，既有預留區高僅 28 英吋，可另外依核定圖調整寬深，暫只判斷毛開口高度。ASI ROVAL 204623 與 20469 哪個符合這個高度上限？",
+    "options": [
+      "兩型毛開口高都低於限制",
+      "204623 符合，20469 不符合",
+      "20469 符合，204623 不符合",
+      "兩型毛開口高都超過限制"
+    ],
+    "answer": 1,
+    "solution": "原廠資料分別列出兩款的毛開口高度，較短的二零四六二三為二十六又十六分之七英吋，另一款為五十四又八分之三英吋。若上限二十八，只有前者在範圍。此為一道單變因選型題，不代表現場已符合深度、所需正面寬度及正常服務空間。",
+    "explanation": "原廠資料分別列出兩款的毛開口高度，較短的二零四六二三為二十六又十六分之七英吋，另一款為五十四又八分之三英吋。若上限二十八，只有前者在範圍。此為一道單變因選型題，不代表現場已符合深度、所需正面寬度及正常服務空間。",
+    "optionExplanations": [
+      "較長型超過限制甚多",
+      "正確：兩個原廠高度分處上限兩側",
+      "把短型與長型互換",
+      "較短型尚有高度空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASI ROVAL 204623 產品資料",
+        "url": "https://americanspecialties.com/product/204623/"
+      },
+      {
+        "title": "ASI ROVAL 20469 產品資料",
+        "url": "https://americanspecialties.com/product/20469/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4172",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4172,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：改櫃模組相容性",
+    "question": "Bobrick 經典系列工程要用 368-60 集廢模組，圖上另出現 ConturaSeries B-43944。採購應怎麼判讀原廠相容性？",
+    "options": [
+      "只列 B-43944、B-43949、B-4369 系列適用",
+      "所有 Bobrick 嵌入和明裝組合櫃均適用",
+      "只列 B-3944、B-3961、B-3974 系列適用",
+      "所有不鏽鋼十二至十八加侖組合櫃均適用"
+    ],
+    "answer": 2,
+    "solution": "本題不是看新模組是否有相同顏色與容量，而是看原廠是否認可特定機身系列搭配。產品頁把三個經典系列列在相容說明，沒有把名稱相近的其他飾面系列一併列入。若圖上另外出現其他型號，應獨立驗證，不能用不鏽鋼、明裝或嵌入概稱當成互換證據。",
+    "explanation": "本題不是看新模組是否有相同顏色與容量，而是看原廠是否認可特定機身系列搭配。產品頁把三個經典系列列在相容說明，沒有把名稱相近的其他飾面系列一併列入。若圖上另外出現其他型號，應獨立驗證，不能用不鏽鋼、明裝或嵌入概稱當成互換證據。",
+    "optionExplanations": [
+      "這三款不是該產品頁列出的系列",
+      "安裝類型不能概括配合介面",
+      "正確：三個相容系列可在該模組資料核對",
+      "材料與容量不證明配合性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick 368-60 可換集廢模組產品資料",
+        "url": "https://www.bobrick.com/product/368-60/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4173",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4173,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：明裝分型",
+    "question": "業主不允許在牆上做嵌入毛開口，並保留 Bobrick ConturaSeries、15 加侖、紙巾與廢紙合櫃的需求。哪個型號符合原廠目錄的這三個條件？",
+    "options": [
+      "B-43644 嵌入型",
+      "B-43944 嵌入型",
+      "B-43699 明裝型",
+      "B-43949 明裝型"
+    ],
+    "answer": 3,
+    "solution": "原廠同系列列有十五加侖及三加侖的紙巾與集廢組合，各自另分明裝與嵌入兩種。十五加侖的明裝組合為題選型；只按外觀或型號前幾碼，可能誤買成容量不同或需要牆內毛開口的版本。清冊應同時記載容量、裝設形式與功能組合。",
+    "explanation": "原廠同系列列有十五加侖及三加侖的紙巾與集廢組合，各自另分明裝與嵌入兩種。十五加侖的明裝組合為題選型；只按外觀或型號前幾碼，可能誤買成容量不同或需要牆內毛開口的版本。清冊應同時記載容量、裝設形式與功能組合。",
+    "optionExplanations": [
+      "是嵌入式集廢件且容量不同",
+      "有十五加侖但屬嵌入",
+      "是明裝但容量為三加侖",
+      "正確：同時滿足明裝容量及雙用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick ConturaSeries 明裝與嵌入型清冊",
+        "url": "https://www.bobrick.com/product-catalog/collections/contura/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4174",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4174,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：飾面出廠查驗",
+    "question": "Bobrick B-43944 訂單註記原廠標準外露飾面與邊部幾何。幾個展示樣品中，哪份標註符合原廠描述？",
+    "options": [
+      "外露面緞面，飾框及門一律保留直角尖邊",
+      "外露面為鏡面，飾框及門的邊角為圓弧處理",
+      "外露面為鏡面，飾框及門一律保留直角尖邊",
+      "外露面緞面，飾框及門的邊角為圓弧處理"
+    ],
+    "answer": 3,
+    "solution": "技術資料指定外露不鏽鋼為緞面，並指出框、前門及廢紙容器的角與邊作圓弧以配合該系列。緞面屬表面質感，圓弧屬幾何收邊，兩個特徵須個別確認。用同種不鏽鋼並不能推定一定為鏡面，也無從據此取消預定的邊角幾何。",
+    "explanation": "技術資料指定外露不鏽鋼為緞面，並指出框、前門及廢紙容器的角與邊作圓弧以配合該系列。緞面屬表面質感，圓弧屬幾何收邊，兩個特徵須個別確認。用同種不鏽鋼並不能推定一定為鏡面，也無從據此取消預定的邊角幾何。",
+    "optionExplanations": [
+      "忽略原廠的圓弧處理",
+      "鏡面並非此型標準外露飾面",
+      "兩項外觀條件都不符",
+      "正確：表面處理與輪廓特徵同時符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick B-43944 技術資料（安裝及構造）",
+        "url": "https://www.bobrick.com/wp-content/uploads/B-43944_td.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4175",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4175,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：紙巾導角辨識",
+    "question": "Bobrick B-43944 的紙巾櫃做維護樣板時，會打開前門補料。哪個零件是原廠用來避免前門打開時尚存紙巾成疊向前掉落？",
+    "options": [
+      "覆在垃圾桶上口的袋套框",
+      "框住整個牆洞的外露法蘭",
+      "櫃內九十度回折紙巾導角",
+      "跨在托盤中線的單張抽取尼龍棒"
+    ],
+    "answer": 2,
+    "solution": "原廠技術說明分開描述托盤中央的尼龍棒以及櫃裡的回折導角。回折導角主要在補料開門時抑制剩餘紙巾向前掉出，尼龍棒則處理平時的逐張出紙。垃圾桶的套框與外露法蘭分別位於其他界面，不能因為也有導向或邊緣就當成防掉紙件。",
+    "explanation": "原廠技術說明分開描述托盤中央的尼龍棒以及櫃裡的回折導角。回折導角主要在補料開門時抑制剩餘紙巾向前掉出，尼龍棒則處理平時的逐張出紙。垃圾桶的套框與外露法蘭分別位於其他界面，不能因為也有導向或邊緣就當成防掉紙件。",
+    "optionExplanations": [
+      "袋套框的用途在集廢區",
+      "牆開口飾框不是紙巾導角",
+      "正確：內部導角設計針對開門落紙",
+      "尼龍棒用於平時的一張一張抽取"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick B-43944 技術資料（安裝及構造）",
+        "url": "https://www.bobrick.com/wp-content/uploads/B-43944_td.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4176",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4176,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：紙型容量差",
+    "question": "Bobrick B-43944 的補給計畫從每櫃滿載 C 折改為原廠支援的多折紙。若有六個同型櫃均補滿，按設備規定容量比較，紙巾總量增加幾張？",
+    "options": [
+      "1,200 張",
+      "3,600 張",
+      "4,800 張",
+      "200 張"
+    ],
+    "answer": 0,
+    "solution": "原廠列單櫃最多六百張 C 折或八百張多折紙，單櫃差二百，因此六櫃總差一千二百張。三千六百是舊紙型總滿載量，四千八百是新紙型總滿載量，題目問差額不能任選一端。容量是型錄上限而非現場消耗速率或清潔頻次的預測。",
+    "explanation": "原廠列單櫃最多六百張 C 折或八百張多折紙，單櫃差二百，因此六櫃總差一千二百張。三千六百是舊紙型總滿載量，四千八百是新紙型總滿載量，題目問差額不能任選一端。容量是型錄上限而非現場消耗速率或清潔頻次的預測。",
+    "optionExplanations": [
+      "正確：先求單櫃差額再乘六",
+      "這是六櫃 C 折總量",
+      "這是六櫃多折總量",
+      "只算出單一櫃的差額"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick B-43944 技術資料（安裝及構造）",
+        "url": "https://www.bobrick.com/wp-content/uploads/B-43944_td.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4177",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4177,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：框架固定件點收",
+    "question": "Bobrick B-43944 到貨稽核時，承包商表示原廠已把固定至框架用的螺絲一併附在櫃內。按該型號技術資料，應如何處理？",
+    "options": [
+      "原廠配件包必然含框架固定螺絲",
+      "安裝螺絲須由施工方另外配備",
+      "有牆面飾框即可省略框架螺絲",
+      "改用出紙尼龍棒當做框架固定件"
+    ],
+    "answer": 1,
+    "solution": "列出螺絲規格不表示原廠把零件隨貨附上，這款的安裝段明列固定螺絲不供應，故施工方在進場前須核實另備。集廢配件或擦手紙機構即使已附在櫃內，也不存在它們可代替接到框架的固定件這種關係。核對清冊應區分規格和供應範圍。",
+    "explanation": "列出螺絲規格不表示原廠把零件隨貨附上，這款的安裝段明列固定螺絲不供應，故施工方在進場前須核實另備。集廢配件或擦手紙機構即使已附在櫃內，也不存在它們可代替接到框架的固定件這種關係。核對清冊應區分規格和供應範圍。",
+    "optionExplanations": [
+      "把規格列出錯解成配件已附",
+      "正確：正確辨識此料未隨櫃供應",
+      "外框收口不取代必要固定",
+      "抽紙件不能承接櫃體固定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick B-43944 技術資料（安裝及構造）",
+        "url": "https://www.bobrick.com/wp-content/uploads/B-43944_td.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4178",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4178,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：比較型號換算",
+    "question": "ASI 20469 的目錄列有比較型號 B-43944。施工方按照前者預留 15⅝ 英吋毛寬，現場要實際改用 Bobrick B-43944，其原廠要求 16 英吋。若左右對稱修改，單側名義應加多少？",
+    "options": [
+      "3⁄8 英吋",
+      "5⁄16 英吋",
+      "3⁄16 英吋",
+      "1⁄8 英吋"
+    ],
+    "answer": 2,
+    "solution": "比較型號用於查找相近品項，不代表兩份安裝圖可以互換。由十六英吋減十五又八分之五英吋得總差八分之三，題設要從兩側各半修正，因此每側十六分之三英吋。現場若不能挪動原中心線或不可改框，仍需按真實條件另提出修正方案。",
+    "explanation": "比較型號用於查找相近品項，不代表兩份安裝圖可以互換。由十六英吋減十五又八分之五英吋得總差八分之三，題設要從兩側各半修正，因此每側十六分之三英吋。現場若不能挪動原中心線或不可改框，仍需按真實條件另提出修正方案。",
+    "optionExplanations": [
+      "是開口總差而非單側值",
+      "來自錯誤的英吋分數換算",
+      "正確：總差八分之三按兩側分配",
+      "左右合計仍小於所需增加量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASI ROVAL 20469 產品資料",
+        "url": "https://americanspecialties.com/product/20469/"
+      },
+      {
+        "title": "Bobrick B-43944 技術資料（尺度圖）",
+        "url": "https://www.bobrick.com/wp-content/uploads/B-43944_td.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4179",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4179,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：較大容量不可等同",
+    "question": "ASI 20469 紙巾集廢組合提交替代文件，原規格對集廢容器設硬性下限 15.0 加侖，不允許以四捨五入達標；紙量及尺寸另檢討。按原廠 14.8 加侖資料應記錄什麼？",
+    "options": [
+      "比下限多 0.2 加侖而已符合條件",
+      "比下限少 0.2 加侖但已符合條件",
+      "比下限少 0.2 加侖而未達條件",
+      "恰等於下限而不需再看容量"
+    ],
+    "answer": 2,
+    "solution": "設備送審應把規格中可接受的比較方法寫清楚。此處原廠標稱十四點八加侖，設計下限十五點零，兩者實差零點二加侖且題目不讓用進位消除。設備可能在其他條件適合，但僅依此表容量不能判合格，應先釐清是否另允許替代條件。",
+    "explanation": "設備送審應把規格中可接受的比較方法寫清楚。此處原廠標稱十四點八加侖，設計下限十五點零，兩者實差零點二加侖且題目不讓用進位消除。設備可能在其他條件適合，但僅依此表容量不能判合格，應先釐清是否另允許替代條件。",
+    "optionExplanations": [
+      "大小關係顛倒",
+      "非題設允許的允差或進位方式",
+      "正確：以原廠未進位標稱值判斷差額",
+      "原廠標示不是十五點零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASI ROVAL 20469 產品資料",
+        "url": "https://americanspecialties.com/product/20469/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4180",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4180,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：導入口翻邊",
+    "question": "Bobrick B-43944 的樣品抽紙時紙邊被開口刮破，品管計畫需對照原廠指出的托盤出紙口幾何。哪個部位最適合優先檢查？",
+    "options": [
+      "圓形過渡托盤上的折邊出紙口",
+      "櫃內背向使用者的安裝孔",
+      "集廢前板的最上緣折邊",
+      "外圍裝飾框上的上端圓弧"
+    ],
+    "answer": 0,
+    "solution": "原廠對送紙槽特別採圓滑的托盤及折邊開口以減少抽取時扯破紙巾。應先查紙實際通過的邊緣是否符合核定樣品、是否有毛邊或運送損傷。即使集廢板上緣也有折邊，它不在抽紙的接觸路徑，不能用該處合格證明送紙槽沒有問題。",
+    "explanation": "原廠對送紙槽特別採圓滑的托盤及折邊開口以減少抽取時扯破紙巾。應先查紙實際通過的邊緣是否符合核定樣品、是否有毛邊或運送損傷。即使集廢板上緣也有折邊，它不在抽紙的接觸路徑，不能用該處合格證明送紙槽沒有問題。",
+    "optionExplanations": [
+      "正確：出紙口是技術資料所指避免扯裂的部位",
+      "固定孔與紙張接觸無關",
+      "此折邊服務於不同表面",
+      "外框不在紙巾抽出路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick B-43944 技術資料（安裝及構造）",
+        "url": "https://www.bobrick.com/wp-content/uploads/B-43944_td.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4181",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4181,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：出紙與耗材變更",
+    "question": "已核定 Bobrick B-43944，業主只在原廠允用的 C 折與多折紙之間切換，不考慮其他耗材。哪一項改裝決策符合原廠？",
+    "options": [
+      "兩種紙型都不用另配轉接器或調整設備",
+      "兩種紙型皆必須另加紙型轉接座",
+      "換成 C 折時必須將櫃框移出開口",
+      "換成多折時必須換另一組集廢容器"
+    ],
+    "answer": 0,
+    "solution": "原廠使用說明把這兩類摺法都列為不用調整或轉接器即可供紙的型式，並另列各自最大可容張數。改變耗材形式並不需要把集廢區或整個設備毛開口一同改造，但也不能將此結論擴大為任意其他摺法、紙捲或紙張尺寸一概能用。",
+    "explanation": "原廠使用說明把這兩類摺法都列為不用調整或轉接器即可供紙的型式，並另列各自最大可容張數。改變耗材形式並不需要把集廢區或整個設備毛開口一同改造，但也不能將此結論擴大為任意其他摺法、紙捲或紙張尺寸一概能用。",
+    "optionExplanations": [
+      "正確：對應已列兩種摺法的同一出紙系統",
+      "原廠允用條件不要求轉接座",
+      "框架安裝與已允用紙型無此要求",
+      "廢紙容器不因同款核准紙型而更換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick B-43944 技術資料（安裝及構造）",
+        "url": "https://www.bobrick.com/wp-content/uploads/B-43944_td.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4182",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4182,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：未到對側的工項資訊",
+    "question": "Bobrick B-43944 施工圖的對側隔間目前留白，發包已有給水及風管工項。為確認毛開口不受對側影響，應先查哪一份資料？",
+    "options": [
+      "只有集廢容量表，對照各層垃圾總量",
+      "只有原廠紙巾清單，對照兩種紙張折法",
+      "只有正面立面，對照設備顏色與磁磚縫",
+      "合成牆剖面，對照管路與凹位的實際交疊"
+    ],
+    "answer": 3,
+    "solution": "原廠安裝說明要求預防對側構造突出到開口，並配合管、通氣與管線位置。只查正面可能看見寬高而看不到管路由背側侵入；應由共同定位的剖面或合成圖核對深度與範圍。如對側設施尚未定位，審查記錄仍應保留待協調，不宜先稱無干涉。",
+    "explanation": "原廠安裝說明要求預防對側構造突出到開口，並配合管、通氣與管線位置。只查正面可能看見寬高而看不到管路由背側侵入；應由共同定位的剖面或合成圖核對深度與範圍。如對側設施尚未定位，審查記錄仍應保留待協調，不宜先稱無干涉。",
+    "optionExplanations": [
+      "容量不能證明構造互不衝突",
+      "紙型資料沒有對側設施定位",
+      "立面只有投影無法判定深度占用",
+      "正確：機電與凹位剖面可驗證立體干涉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick B-43944 技術資料（安裝及構造）",
+        "url": "https://www.bobrick.com/wp-content/uploads/B-43944_td.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4183",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4183,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：服務換件與整機分界",
+    "question": "Bobrick B-43944 只有中央尼龍棒組件磨損，其他櫃體及出紙導角完好。原廠將這個部件定義成什麼類型，供保固後備品清冊編列？",
+    "options": [
+      "須連同所有毛框一併拆換的櫃件",
+      "只能隨本體出廠不能在現場更換的件",
+      "須連同整個集廢內袋框更換的附件",
+      "可按現場更換的獨立棒組列備料"
+    ],
+    "answer": 3,
+    "solution": "技術資料明列圓形尼龍棒及其固定件組成的組件可以在現場更換。配件損耗時應先依原廠零件對照檢查備料，不必因此把可用的櫃體、牆邊框架或下方垃圾內袋配件都歸為消耗品。此項考的是備品分工而不是指定拆裝螺絲的操作。",
+    "explanation": "技術資料明列圓形尼龍棒及其固定件組成的組件可以在現場更換。配件損耗時應先依原廠零件對照檢查備料，不必因此把可用的櫃體、牆邊框架或下方垃圾內袋配件都歸為消耗品。此項考的是備品分工而不是指定拆裝螺絲的操作。",
+    "optionExplanations": [
+      "框體不在此次耗損部件範圍",
+      "可現場替換與此說相反",
+      "配件分屬出紙與集廢兩區",
+      "正確：原廠明說該棒組可在現場更換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick B-43944 技術資料（安裝及構造）",
+        "url": "https://www.bobrick.com/wp-content/uploads/B-43944_td.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4184",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4184,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：出料口定位點",
+    "question": "Bobrick B-43944 的原廠尺寸圖標示 operable part 的量測點，現場僅用來核對廠圖一致性，不據此判斷法規。放樣員應測哪個點？",
+    "options": [
+      "紙巾分配開口上緣",
+      "整組金屬外框下緣",
+      "紙巾櫃前門最上緣",
+      "下方垃圾前板上緣"
+    ],
+    "answer": 0,
+    "solution": "原廠圖上的文字箭頭把該尺寸指定到紙巾分配開口的上方邊緣。門板外部高度、垃圾前板上緣與最下方飾框是另外的測量點，用錯會把整機高度或下層部位誤當出紙口定位。這裡只考讀產品圖標記，不由單一定位尺寸推論無障礙法規。",
+    "explanation": "原廠圖上的文字箭頭把該尺寸指定到紙巾分配開口的上方邊緣。門板外部高度、垃圾前板上緣與最下方飾框是另外的測量點，用錯會把整機高度或下層部位誤當出紙口定位。這裡只考讀產品圖標記，不由單一定位尺寸推論無障礙法規。",
+    "optionExplanations": [
+      "正確：圖內標記指向出紙口的上緣",
+      "外框下緣也不是指定出料點",
+      "上方門板外緣不是出料口邊界",
+      "集廢前板屬其他功能區"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick B-43944 技術資料（尺度圖）",
+        "url": "https://www.bobrick.com/wp-content/uploads/B-43944_td.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4185",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4185,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：內袋框材料表",
+    "question": "Bobrick B-43944 內袋保持件的材質單把塑膠套及支承帶標成「整組同一片沖壓不鏽鋼」。按原廠應如何更正？",
+    "options": [
+      "單一不鏽鋼片拉深且不含塑膠套",
+      "成形塑膠套配 U 形支承帶且為鉚接",
+      "全塑膠支承一體成形且無組裝",
+      "兩片紙巾導槽拼焊成 U 形容器"
+    ],
+    "answer": 1,
+    "solution": "原廠將內袋架分成成形塑膠套及一件 U 形支承帶，並說明為鉚接構造。雖然設備的外露直立主面是金屬，不能依外觀把內藏襯袋保持件全寫成沖壓不鏽鋼。送審時應分辨這個組合、一次成形的集廢前板及紙巾托盤，是不同零件。",
+    "explanation": "原廠將內袋架分成成形塑膠套及一件 U 形支承帶，並說明為鉚接構造。雖然設備的外露直立主面是金屬，不能依外觀把內藏襯袋保持件全寫成沖壓不鏽鋼。送審時應分辨這個組合、一次成形的集廢前板及紙巾托盤，是不同零件。",
+    "optionExplanations": [
+      "缺少成形塑膠套",
+      "正確：與原廠列出的構件及組裝方法相符",
+      "忽略有支承帶及鉚接",
+      "把紙巾區零件置入集廢位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick B-43944 技術資料（安裝及構造）",
+        "url": "https://www.bobrick.com/wp-content/uploads/B-43944_td.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4186",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4186,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：半嵌入套框",
+    "question": "ASI 0469-2 被送審成「全嵌入型縮小開口而不設附加框」，但訂單指定原廠半嵌入組合。按產品頁描述，該細部需確認何者？",
+    "options": [
+      "半嵌入用鋼質套框的適配",
+      "加寬上方的紙巾導料棒",
+      "取消框具並改為台面掛裝",
+      "把垃圾內桶當作外部接框"
+    ],
+    "answer": 0,
+    "solution": "原廠將這型號描述為使用鋼質收套框的半嵌入組合，並列出適合較淺的牆內凹位。其做法不是任意縮小一般型的開口便能當成半嵌入。產品套框處理設備和牆的關係，紙巾棒、集廢桶及其他固定方式都不是此半嵌入構造的替代零件。",
+    "explanation": "原廠將這型號描述為使用鋼質收套框的半嵌入組合，並列出適合較淺的牆內凹位。其做法不是任意縮小一般型的開口便能當成半嵌入。產品套框處理設備和牆的關係，紙巾棒、集廢桶及其他固定方式都不是此半嵌入構造的替代零件。",
+    "optionExplanations": [
+      "正確：原廠半嵌入型明列鋼質套框",
+      "紙巾棒是分紙配件",
+      "台面安裝不是該型式",
+      "收框和廢紙容器用途不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASI 0469-2 半嵌入型產品資料",
+        "url": "https://americanspecialties.com/product/paper-towel-dispenser-waste-receptacle-semi-recessed-0469-2/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4187",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4187,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "嵌牆擦手紙櫃：跨型備品標籤",
+    "question": "庫房打算把 Bobrick 43944-134 備品只貼「B-43944 全嵌入專用」，保養組也有 B-43949。原廠產品頁支持哪份更精確的配對說明？",
+    "options": [
+      "由垃圾桶容量推定所有同容量櫃必適配",
+      "內袋保持件只適用 B-43949 不適用 B-43944",
+      "內袋保持件明列可用 B-43944 與 B-43949",
+      "由安裝方式推定所有明裝櫃都可配"
+    ],
+    "answer": 2,
+    "solution": "這支備品是十五加侖內袋保持件，廠商產品資料直接列出兩個特定型號，一個全嵌入、一個明裝，所以原標籤縮小了廠商明列適用範圍。採購應保留註記兩個已列型號，對其他品牌或型號要看幾何與文件，不能只由同容量或安裝類別推定。",
+    "explanation": "這支備品是十五加侖內袋保持件，廠商產品資料直接列出兩個特定型號，一個全嵌入、一個明裝，所以原標籤縮小了廠商明列適用範圍。採購應保留註記兩個已列型號，對其他品牌或型號要看幾何與文件，不能只由同容量或安裝類別推定。",
+    "optionExplanations": [
+      "容量相同仍可能有不同形狀",
+      "誤把嵌入型排除",
+      "正確：兩款均屬原廠直接標示適用機型",
+      "明裝並非通用相容的證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bobrick 43944-134 內袋保持件產品資料",
+        "url": "https://www.bobrick.com/product/43944-134/?browse_category=combination-towel-waste-units"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3216",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3216,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：水管至面板的接觸阻力",
+    "question": "兩塊實驗毛細管天花板的水溫、材料、流量和室況相同，只有乙板在管網和可見面材之間有零星脫黏空隙。若其他熱路相同，最合理的局部結果為何？",
+    "options": [
+      "乙板脫黏處與管水更接近等溫",
+      "乙板脫黏處只使天花面積增大",
+      "乙板脫黏處只改變可見光反射",
+      "乙板脫黏處傳熱通量傾向較低"
+    ],
+    "answer": 3,
+    "solution": "空隙增加管網與飾面之間的等效熱阻，使相同水側至室側溫差下該區的熱量交換減少。這是接觸不良造成的局部傳熱問題，與面積計算或管內流量變更不同，宜配合表面溫度分布來解讀。",
+    "explanation": "空隙增加管網與飾面之間的等效熱阻，使相同水側至室側溫差下該區的熱量交換減少。這是接觸不良造成的局部傳熱問題，與面積計算或管內流量變更不同，宜配合表面溫度分布來解讀。",
+    "optionExplanations": [
+      "跨層熱阻上升使兩側更難接近等溫",
+      "幾何面積並未增加",
+      "變化涉及熱連接，不只是反光",
+      "正確：空隙提高跨層熱阻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Do 等，毛細管輻射天花板研製與熱性能實測",
+        "url": "https://doi.org/10.1080/00038628.2024.2381715"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3217",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3217,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：金屬展熱路徑",
+    "question": "原型輻射冷卻板中，研究者在相鄰毛細管之間加入與管面有良好接觸的導熱金屬片。這項改變最直接改善哪一種熱流路徑？",
+    "options": [
+      "沿金屬片向管間區域的面內傳導",
+      "由室內空氣到飾面的外側對流",
+      "由水泵到毛細管主管的流體輸送",
+      "從面板背側隔熱層向上方的傳導"
+    ],
+    "answer": 0,
+    "solution": "面內高導熱片把兩條管間面材的熱量更容易帶往冷管，減弱只有貼管位置特別冷的條帶現象。在相同水力條件下，接觸品質和展熱片的連續性才是這一改變的重點，並不表示外氣或光線的路徑也改變。",
+    "explanation": "面內高導熱片把兩條管間面材的熱量更容易帶往冷管，減弱只有貼管位置特別冷的條帶現象。在相同水力條件下，接觸品質和展熱片的連續性才是這一改變的重點，並不表示外氣或光線的路徑也改變。",
+    "optionExplanations": [
+      "正確：金屬片改善平面方向的導熱",
+      "未改動房間側氣流條件",
+      "加片不等於提高水迴路輸送",
+      "金屬片作用在管網與飾面一側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Do 等，輕型輻射天花板熱性能實驗",
+        "url": "https://doi.org/10.1016/j.enbuild.2025.115966"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3218",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3218,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：局部通量與分區加權",
+    "question": "一塊毛細管實驗板的有效面積為 1.8 m²，其中靠供水側 0.6 m² 量得 105 W/m²，剩餘 1.2 m² 均為 60 W/m²。板面面積平均熱通量是多少？",
+    "options": [
+      "135 W/m²",
+      "82.5 W/m²",
+      "75 W/m²",
+      "165 W/m²"
+    ],
+    "answer": 2,
+    "solution": "總換熱量為兩區熱通量各乘其面積再相加，也就是六十三加七十二等於一百三十五瓦。除以整塊一點八平方公尺，得到七十五瓦每平方公尺。面積不相等時，不能直接平均兩支感測器讀值。",
+    "explanation": "總換熱量為兩區熱通量各乘其面積再相加，也就是六十三加七十二等於一百三十五瓦。除以整塊一點八平方公尺，得到七十五瓦每平方公尺。面積不相等時，不能直接平均兩支感測器讀值。",
+    "optionExplanations": [
+      "這個數字是熱率而非面積通量",
+      "此值未考慮面積權重",
+      "正確：總熱率除以全區面積",
+      "直接相加兩區通量不具意義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Do 等，毛細管輻射天花板研製與熱性能實測",
+        "url": "https://doi.org/10.1080/00038628.2024.2381715"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3219",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3219,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：板面通量與樓地板基準",
+    "question": "某測試室樓地板 24 m²，僅 8 m² 天花是有水循環的主動面板；主動面板平均淨換熱 96 W/m²。以樓地板面積表示的換熱強度是多少？",
+    "options": [
+      "32 W/m²",
+      "768 W/m²",
+      "288 W/m²",
+      "96 W/m²"
+    ],
+    "answer": 0,
+    "solution": "用主動面積乘板面通量得七百六十八瓦，再除以二十四平方公尺，得每平方公尺樓地板三十二瓦。同一個測得容量因分母不同會有不同密度數值，報告須同時註明主動面積及樓地板面積才可比較。",
+    "explanation": "用主動面積乘板面通量得七百六十八瓦，再除以二十四平方公尺，得每平方公尺樓地板三十二瓦。同一個測得容量因分母不同會有不同密度數值，報告須同時註明主動面積及樓地板面積才可比較。",
+    "optionExplanations": [
+      "正確：先求總熱率再換面積基準",
+      "數值是總瓦數",
+      "把面積比倒置了",
+      "這是主動板面基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Do 等，毛細管輻射天花板研製與熱性能實測",
+        "url": "https://doi.org/10.1080/00038628.2024.2381715"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3220",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3220,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：熱像與放射率",
+    "question": "實驗室用紅外熱像比較兩塊毛細管冷卻板，一塊露出亮金屬，另一塊是霧面飾材。兩塊接觸溫度計讀值接近，熱像結果卻相差甚大。先核對什麼最合理？",
+    "options": [
+      "把兩塊面板的水溫都換為絕對溫度",
+      "用室內乾球溫度代替接觸探頭",
+      "按板片投影面積修正逐點面溫",
+      "表面放射率和反射背景設定"
+    ],
+    "answer": 3,
+    "solution": "熱像儀是從到達鏡頭的紅外輻射推估面溫。低放射率的金屬表面可能反映周圍物體的輻射，與霧面材料的讀值不可直接並列。可利用已知放射率表面及接觸溫度點交叉確認，先辨別是儀器設定差異或真實溫差。",
+    "explanation": "熱像儀是從到達鏡頭的紅外輻射推估面溫。低放射率的金屬表面可能反映周圍物體的輻射，與霧面材料的讀值不可直接並列。可利用已知放射率表面及接觸溫度點交叉確認，先辨別是儀器設定差異或真實溫差。",
+    "optionExplanations": [
+      "更換水溫溫標無法校正表面熱像",
+      "空氣溫度不等於面溫",
+      "面積換算不能修正單點熱像溫度",
+      "正確：放射與反射都影響熱像推定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Do 等，毛細管輻射天花板研製與熱性能實測",
+        "url": "https://doi.org/10.1080/00038628.2024.2381715"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3221",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3221,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：板上側熱率分流",
+    "question": "穩態加熱實驗中，毛細管面板水側失去 206 W，面向房間的淨放熱為 154 W；題設無其他熱路。面板上側的淨放熱是多少？",
+    "options": [
+      "206 W",
+      "52 W",
+      "154 W",
+      "360 W"
+    ],
+    "answer": 1,
+    "solution": "以整塊面板為控制體，穩態沒有儲熱變化，水側交出的熱量分成朝房間與朝上側兩股。從總量二百零六瓦扣掉室側一百五十四瓦得五十二瓦；不能把水側總輸出直接稱作房間獲得的熱量。",
+    "explanation": "以整塊面板為控制體，穩態沒有儲熱變化，水側交出的熱量分成朝房間與朝上側兩股。從總量二百零六瓦扣掉室側一百五十四瓦得五十二瓦；不能把水側總輸出直接稱作房間獲得的熱量。",
+    "optionExplanations": [
+      "水側總量包含兩個方向",
+      "正確：是總輸出減室側通量所得",
+      "這是另一側的已知數值",
+      "相加會重複計入熱量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Do 等，輕型輻射天花板熱性能實驗",
+        "url": "https://doi.org/10.1016/j.enbuild.2025.115966"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3222",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3222,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：背側隔熱的控制邊界",
+    "question": "比較兩個毛細管冷卻板的板背隔熱層時，若更換隔熱後水側總換熱量降低，何者是判定室內側換熱是否也降低的有效方法？",
+    "options": [
+      "視水側降低的瓦數等於室內側降幅",
+      "只讀天花上方的單點乾球溫度",
+      "另量室側淨熱率或建立分側熱平衡",
+      "以隔熱材料重量直接重算室側瓦數"
+    ],
+    "answer": 2,
+    "solution": "水側總熱率可能同時包含面向房間與吊頂上方的傳熱。當背側熱阻升高，量到的總量可以因背側分流減少而下降，即使室內側並未按相同幅度變動。若要得到房間側結果，必須另外量測或把兩側熱量分開核算。",
+    "explanation": "水側總熱率可能同時包含面向房間與吊頂上方的傳熱。當背側熱阻升高，量到的總量可以因背側分流減少而下降，即使室內側並未按相同幅度變動。若要得到房間側結果，必須另外量測或把兩側熱量分開核算。",
+    "optionExplanations": [
+      "水側差量不是室側差量",
+      "上方單點溫度不含完整熱率",
+      "正確：分側資料可隔離背側熱增益",
+      "重量不是隔熱層熱通量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Do 等，輕型輻射天花板熱性能實驗",
+        "url": "https://doi.org/10.1016/j.enbuild.2025.115966"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3223",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3223,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：一階時間常數",
+    "question": "一塊輕型毛細管天花板的熱通量可視為一階系統，水側階躍後由 20 漸達 100 W/m²。經過一個時間常數，熱通量約為何？題設變化量達最終變化的 63%。",
+    "options": [
+      "83.0 W/m²",
+      "50.4 W/m²",
+      "70.4 W/m²",
+      "63.0 W/m²"
+    ],
+    "answer": 2,
+    "solution": "要將六成三乘以起點到終點的差八十，而不是直接乘最後一百。此時相較原起點已增加五十點四，再加回原來的二十，即七十點四瓦每平方公尺。時間常數表示暫態進度，並非板面最後能力。",
+    "explanation": "要將六成三乘以起點到終點的差八十，而不是直接乘最後一百。此時相較原起點已增加五十點四，再加回原來的二十，即七十點四瓦每平方公尺。時間常數表示暫態進度，並非板面最後能力。",
+    "optionExplanations": [
+      "誤將最終值百分比加上起點",
+      "它僅是相對起點的增量",
+      "正確：已加回原始非零通量",
+      "誤將最終值當全程變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Do 等，輕型輻射天花板熱性能實驗",
+        "url": "https://doi.org/10.1016/j.enbuild.2025.115966"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3224",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3224,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：同終點不同響應",
+    "question": "在相同室況下，兩種毛細管天花板由同一熱通量開始、最後都到 110 W/m²，甲的擬合時間常數 6 分鐘，乙為 15 分鐘。一階近似下，哪個結論成立？",
+    "options": [
+      "甲較快完成相同百分比的變化",
+      "甲的穩態通量比乙高出九單位",
+      "乙的室內平均輻射溫度必然較低",
+      "乙在達穩態後需要更多換熱面積"
+    ],
+    "answer": 0,
+    "solution": "同一個終點及起點下，時間常數越小，達到同一相對進度所需時間越短。甲與乙的最後通量是題目已指定的同一數值，不能把快慢誤讀成容量差，也不能從此直接推論人體熱感或面積需求。",
+    "explanation": "同一個終點及起點下，時間常數越小，達到同一相對進度所需時間越短。甲與乙的最後通量是題目已指定的同一數值，不能把快慢誤讀成容量差，也不能從此直接推論人體熱感或面積需求。",
+    "optionExplanations": [
+      "正確：一階響應的同一比例時間隨常數縮放",
+      "最後通量題設相同",
+      "人體所見表面與其他條件未知",
+      "未提供不同面積需求的依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Do 等，輕型輻射天花板熱性能實驗",
+        "url": "https://doi.org/10.1016/j.enbuild.2025.115966"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3225",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3225,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：初始條件與暫態對照",
+    "question": "研究者宣稱新原型比舊毛細管板反應快，卻以已先冷卻過的新板與常溫開始的舊板比較「到達相同絕對面溫」的秒數。對這項比較最恰當的修正為何？",
+    "options": [
+      "僅把先到的那塊面板增加量測頻率",
+      "只把所有溫度由攝氏改寫成絕對溫標",
+      "以兩板平均重量代替各自暫態曲線",
+      "匹配初始狀態及擾動，再比較相對變化曲線"
+    ],
+    "answer": 3,
+    "solution": "已冷卻過的面板離指定溫度原本就較近，到達時間縮短不一定表示熱響應變快。應盡量讓兩板的初始溫差與水側變動可比，並比較各自的無因次變化率或擬合時間常數，才能把初始偏差和板體特性分開。",
+    "explanation": "已冷卻過的面板離指定溫度原本就較近，到達時間縮短不一定表示熱響應變快。應盡量讓兩板的初始溫差與水側變動可比，並比較各自的無因次變化率或擬合時間常數，才能把初始偏差和板體特性分開。",
+    "optionExplanations": [
+      "取樣密度不能消除不同起點",
+      "換算溫標不移除初始差異",
+      "重量不等於實測反應歷程",
+      "正確：控制起始與擾動可排除先冷優勢"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Do 等，輕型輻射天花板熱性能實驗",
+        "url": "https://doi.org/10.1016/j.enbuild.2025.115966"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3226",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3226,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：面板測點代表性",
+    "question": "一塊毛細管面板的熱像呈現沿管線的冷條帶與管間較暖區。若只有一支熱流計且可重複同條件試驗，哪個測法較能代表整板平均？",
+    "options": [
+      "每次都貼在最低溫條帶的同一位置",
+      "在各類區域輪流量測並按區域面積加權",
+      "把每次最大的瞬時熱流當全板常數",
+      "只將管線中心的位置取樣求簡單平均"
+    ],
+    "answer": 1,
+    "solution": "沿管條帶和管間區域面積及通量可能不同，選定量測點應能代表兩類區域，再用其相對面積加權。只量最低溫處或管線中心等於偏向單一熱路，難以說明整板交換能力；比較重做時也須保持工況。",
+    "explanation": "沿管條帶和管間區域面積及通量可能不同，選定量測點應能代表兩類區域，再用其相對面積加權。只量最低溫處或管線中心等於偏向單一熱路，難以說明整板交換能力；比較重做時也須保持工況。",
+    "optionExplanations": [
+      "反覆量極冷點無法消除空間偏差",
+      "正確：分區取樣可反映板面異質性",
+      "瞬間最大值不是面平均",
+      "只採管線附近會漏掉管間區域"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Do 等，毛細管輻射天花板研製與熱性能實測",
+        "url": "https://doi.org/10.1080/00038628.2024.2381715"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3227",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3227,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：水路串聯量測判讀",
+    "question": "兩塊相同面積的毛細管冷卻板串聯，同一股水依序通過。穩態時依流向量得 16.0、17.2、17.7°C。流量和比熱皆固定，兩板吸熱量的比值前板：後板為何？",
+    "options": [
+      "1.2：1",
+      "3.4：1",
+      "2.4：1",
+      "1：1"
+    ],
+    "answer": 2,
+    "solution": "同一流量下，兩段水側吸熱量與各自溫升成正比。前板溫升一點二度，後板零點五度，兩者相除為二點四。直接比較絕對溫度或拿整個串列總溫升除最後一段，都不能得出兩塊板分別的交換量。",
+    "explanation": "同一流量下，兩段水側吸熱量與各自溫升成正比。前板溫升一點二度，後板零點五度，兩者相除為二點四。直接比較絕對溫度或拿整個串列總溫升除最後一段，都不能得出兩塊板分別的交換量。",
+    "optionExplanations": [
+      "一點二只是第一段的溫差",
+      "三點四誤用總溫升與末段相比",
+      "正確：逐段溫升比為一點二比零點五",
+      "同流量不代表兩段溫升同值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Do 等，毛細管輻射天花板研製與熱性能實測",
+        "url": "https://doi.org/10.1080/00038628.2024.2381715"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3228",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3228,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：位置與人體所見表面",
+    "question": "同一測試房內兩個量測點的乾球溫度相同。甲點可以直視大片冷卻天花板，乙點上方有接近室溫的大型遮板，其餘相同。何者較符合輻射交換？",
+    "options": [
+      "乙的冷卻水溫必然高於甲",
+      "乙的直接冷面輻射影響較弱",
+      "只有空氣相對濕度能區分兩處熱感",
+      "兩點平均輻射溫度必然完全一樣"
+    ],
+    "answer": 1,
+    "solution": "局部輻射環境與各個所見表面的溫度和視角比例有關。室溫遮板代替一部分原來可見的冷面，削弱該方向對人體的輻射冷卻。兩點乾球溫度相同不能據此判斷平均輻射溫度相同，也不用假定水溫改變。",
+    "explanation": "局部輻射環境與各個所見表面的溫度和視角比例有關。室溫遮板代替一部分原來可見的冷面，削弱該方向對人體的輻射冷卻。兩點乾球溫度相同不能據此判斷平均輻射溫度相同，也不用假定水溫改變。",
+    "optionExplanations": [
+      "冷板管水未設定改變",
+      "正確：遮板降低人體對冷板的視因數",
+      "濕度無法代表方向性輻射",
+      "所見表面的溫度構成可不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Do 等，周邊辦公區輻射天花板實驗",
+        "url": "https://doi.org/10.1016/j.enbuild.2025.116531"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3229",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3229,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：推估模型的驗證範圍",
+    "question": "某毛細管冷卻室研究以實測的垂直空氣溫度與速度剖面檢核 CFD，並報告在已測工況下兩者吻合。哪項說明最恰當？",
+    "options": [
+      "相同模型可直接省略其他空間的量測",
+      "未量測的輻射熱不對稱因此沒有誤差",
+      "吻合支持該量測變數及工況下的模型表現",
+      "模型已證明能準確預報任何局部表面結露"
+    ],
+    "answer": 2,
+    "solution": "所述驗證只對選擇的溫度、速度及測試條件提供支持，不能外推為所有場景的整體精度。結露需局部面溫與空氣露點，輻射不對稱則需方向性或多面資訊；這些觀測量均未由空氣剖面單獨驗證。",
+    "explanation": "所述驗證只對選擇的溫度、速度及測試條件提供支持，不能外推為所有場景的整體精度。結露需局部面溫與空氣露點，輻射不對稱則需方向性或多面資訊；這些觀測量均未由空氣剖面單獨驗證。",
+    "optionExplanations": [
+      "不同房間邊界與流場會改變",
+      "熱輻射是另外的評估變數",
+      "正確：證據的範圍對應到實測項目",
+      "結露並不是靠空氣剖面單獨驗證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Xie 等，毛細管冷卻天花板表面與室內熱環境實驗",
+        "url": "https://doi.org/10.1177/1420326X20917740"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3230",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3230,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：已測面溫與室內氣溫",
+    "question": "毛細管天花板研究在坐姿頭部與踝部量空氣溫度，另以貼附探頭量板面溫度。哪組資料可直接求頭與踝的垂直空氣溫差？",
+    "options": [
+      "天花面溫減頭部空氣值",
+      "天花面溫減踝部空氣值",
+      "供回水溫差減天花面溫",
+      "頭部空氣值減踝部空氣值"
+    ],
+    "answer": 3,
+    "solution": "垂直空氣溫差比較的是同一位置附近兩個不同高度的空氣狀態。天花板探頭量的是固體表面，水溫則屬於另一介質，任一項拿來代替頭或踝都會改變指標定義，亦無法和人體高度的空氣溫差比較。",
+    "explanation": "垂直空氣溫差比較的是同一位置附近兩個不同高度的空氣狀態。天花板探頭量的是固體表面，水溫則屬於另一介質，任一項拿來代替頭或踝都會改變指標定義，亦無法和人體高度的空氣溫差比較。",
+    "optionExplanations": [
+      "混用了表面與空氣",
+      "混用了不同物理量測對象",
+      "水溫差不是人體高度的氣溫差",
+      "正確：兩筆都是規定高度的空氣溫度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Xie 等，毛細管冷卻天花板表面與室內熱環境實驗",
+        "url": "https://doi.org/10.1177/1420326X20917740"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3231",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3231,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：天花通量和舒適不能等同",
+    "question": "兩個周邊辦公區冷卻試驗中，天花主動板的平均通量相同。乙區人員更靠近受日照玻璃。還應量測哪一項來判別兩處的局部輻射熱環境？",
+    "options": [
+      "全室面板的平均水流量",
+      "同高度的室內平均風速",
+      "天花板平均表面溫度",
+      "占用點的方向性輻射"
+    ],
+    "answer": 3,
+    "solution": "天花板通量只描述面板交換熱的強度，不能代表窗面在人體視野中的輻射負荷。靠窗時窗面溫度、人體所見比例和直射日光都可能使局部感受不同，應在占用位置量測輻射條件並說明日照暴露狀況。",
+    "explanation": "天花板通量只描述面板交換熱的強度，不能代表窗面在人體視野中的輻射負荷。靠窗時窗面溫度、人體所見比例和直射日光都可能使局部感受不同，應在占用位置量測輻射條件並說明日照暴露狀況。",
+    "optionExplanations": [
+      "水流量無法表示靠窗的人所受輻射",
+      "風速涉及對流，非佔用點輻射資訊",
+      "冷板溫度不足以表達局部熱窗的作用",
+      "正確：能辨別熱窗與冷頂的局部影響"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Do 等，周邊辦公區輻射天花板實驗",
+        "url": "https://doi.org/10.1016/j.enbuild.2025.116531"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3232",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3232,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：平行支路與總管讀值",
+    "question": "四支平行毛細管由同一分集水器供水。穩態時已確認其中三支流量相同，第四支未量；總管流量保持相同。若要判斷有無一支局部失流，下列何者正確？",
+    "options": [
+      "有總量便可證明四支流量完全相同",
+      "只有總量無法判定，須知道各支流量",
+      "四支的管徑一致便可確定流量平均",
+      "只要兩支的流量相同便知其他支路"
+    ],
+    "answer": 1,
+    "solution": "分集水器總量是各支路流率相加的結果。維持總量表示加總不變，但不能保證每條分流都未改變，其他支路可能分得更多。若只知三支彼此同量但沒有其大小，仍無法由總量單獨反推出第四支流量。",
+    "explanation": "分集水器總量是各支路流率相加的結果。維持總量表示加總不變，但不能保證每條分流都未改變，其他支路可能分得更多。若只知三支彼此同量但沒有其大小，仍無法由總量單獨反推出第四支流量。",
+    "optionExplanations": [
+      "總量不限制每一支都相等",
+      "正確：分流個別值還需量測或其他獨立條件",
+      "管徑相同不代表各支路阻力相同",
+      "知道部分支路相等沒有補齊分配量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Do 等，毛細管輻射天花板研製與熱性能實測",
+        "url": "https://doi.org/10.1080/00038628.2024.2381715"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3233",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3233,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：跨研究數值的可比性",
+    "question": "一篇研究公布單片毛細管板測台的峰值通量，另一篇公布實際周邊試驗室多片面板的整段平均。僅見前者數值較高，最合理的結論是什麼？",
+    "options": [
+      "先對齊平均時段與面積、熱路和工況再談優劣",
+      "兩者都用相同單位便可直接排定名次",
+      "前者證明後者供水流量小於量程",
+      "前者在任意辦公室皆必然更節電"
+    ],
+    "answer": 0,
+    "solution": "峰值與平均值屬於不同統計量，同一單位不表示比較基準相同。測台與房間的水側條件、面板有效面積及室內熱環境也可能不同。合理做法是確認量測邊界和時間定義，必要時建立共同工況後再比較。",
+    "explanation": "峰值與平均值屬於不同統計量，同一單位不表示比較基準相同。測台與房間的水側條件、面板有效面積及室內熱環境也可能不同。合理做法是確認量測邊界和時間定義，必要時建立共同工況後再比較。",
+    "optionExplanations": [
+      "正確：建立等同條件才可形成性能對照",
+      "單位相同不能補足測試定義差異",
+      "不能由兩個不同指標反推儀表量程",
+      "板面通量不含整體耗電與負載資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Do 等，輕型輻射天花板熱性能實驗",
+        "url": "https://doi.org/10.1016/j.enbuild.2025.115966"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3234",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3234,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：冷窗補償的試驗解讀",
+    "question": "某周邊區測試只在一種日照與負載條件下，觀察到靠窗加一小組輻射板後，佔用區量到的舒適指標改善有限。如何描述該結果才不過度外推？",
+    "options": [
+      "證明額外面板的水側熱率為零",
+      "限於已測佈置與負載，不能判定靠窗加板永遠無效",
+      "證明對任何朝向窗戶都完全沒有作用",
+      "證明室內空氣速度不再影響舒適性"
+    ],
+    "answer": 1,
+    "solution": "量測反映該次面板位置、受照窗面、房間負載和取樣配置的合成結果。改善有限不等於完全沒有額外換熱，更不能成為所有朝向與使用情境的定律。應記錄局部輻射及空氣條件，再用不同工況重複檢驗。",
+    "explanation": "量測反映該次面板位置、受照窗面、房間負載和取樣配置的合成結果。改善有限不等於完全沒有額外換熱，更不能成為所有朝向與使用情境的定律。應記錄局部輻射及空氣條件，再用不同工況重複檢驗。",
+    "optionExplanations": [
+      "舒適改善幅度不能直接反推水側熱率",
+      "正確：把推論限制在觀測邊界",
+      "未檢驗所有窗向與負載",
+      "空氣速度仍為獨立熱舒適變項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Do 等，周邊辦公區輻射天花板實驗",
+        "url": "https://doi.org/10.1016/j.enbuild.2025.116531"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3235",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3235,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與熱環境／毛細管輻射天花板：通風干預與因果隔離",
+    "question": "毛細管天花板研究先關閉送風，再同時調高進水溫度並開啟送風。第二次測到較暖的板面。若要把這個差量單獨歸因於送風，還缺什麼對照？",
+    "options": [
+      "在相同進水溫度和其他條件下只改送風狀態",
+      "再另換一塊面材與管網距離都不同的板",
+      "增加一個室外溫度值但保持兩變數同改",
+      "只量兩次最高值且忽略負載及流量"
+    ],
+    "answer": 0,
+    "solution": "送風與進水溫度同時改變，面板熱交換及表面溫度可能受到兩者各自及其交互影響。要辨認送風本身的效應，至少要有相同水溫及負載等條件下的送風開關對照，不能把兩次量測差直接當作單一變因的貢獻。",
+    "explanation": "送風與進水溫度同時改變，面板熱交換及表面溫度可能受到兩者各自及其交互影響。要辨認送風本身的效應，至少要有相同水溫及負載等條件下的送風開關對照，不能把兩次量測差直接當作單一變因的貢獻。",
+    "optionExplanations": [
+      "正確：單因子對照才支持效應歸因",
+      "更換板會引入額外混淆",
+      "加讀室外值仍未隔離送風效應",
+      "選最大值不能排除共同變動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Xie 等，毛細管冷卻天花板表面與室內熱環境實驗",
+        "url": "https://doi.org/10.1177/1420326X20917740"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4078",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4078,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜法規互補",
+    "question": "一項離島公共設施計畫有細部土地管理問題，離島建設條例沒有就該問題另訂規定。解題時應採何種判讀順序？",
+    "options": [
+      "認為計畫在離島，土地管理因此沒有規範",
+      "直接以行政指導替代全部其他法律要求",
+      "只查工程契約，不必注意普遍適用的法律",
+      "先確認條例未規定之範圍，再適用其他法律"
+    ],
+    "answer": 3,
+    "solution": "條例第1條除了設定推動建設與保存自然文化的立法目標，也說明本條例未規定時適用其他法律。因此離島身分不構成全面排除法律的理由，應先辨識有無具體特別規定，再找可填補該問題的法律。",
+    "explanation": "條例第1條除了設定推動建設與保存自然文化的立法目標，也說明本條例未規定時適用其他法律。因此離島身分不構成全面排除法律的理由，應先辨識有無具體特別規定，再找可填補該問題的法律。",
+    "optionExplanations": [
+      "沒有專條不等於法律真空。",
+      "行政指導不能概括替代法定義務。",
+      "契約不能任意排除其他適用法律。",
+      "正確：符合條例與其他法律的互補關係。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例（113年8月7日華總一義字第11300068941號令修正第5條，依第20條及中央法規標準法第13條於113年8月9日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例第1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030121&flno=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4079",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4079,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜隔離的陸路定義",
+    "question": "甲島僅靠渡輪往返臺灣本島，乙島已有跨海橋樑直接通達臺灣本島。若僅判斷施行細則第2條所稱「隔離」，何者正確？",
+    "options": [
+      "甲乙皆不隔離，有任何交通服務即不隔離",
+      "甲仍可能符合隔離，乙已有陸路連結",
+      "甲因有渡輪不再隔離，乙因跨海仍隔離",
+      "甲乙皆隔離，交通方式不影響隔離定義"
+    ],
+    "answer": 1,
+    "solution": "施行細則的隔離是與臺灣本島無橋樑、海底隧道等陸路連結。渡輪是水路服務，不能以有定期航班判定已有陸路；跨海橋雖跨水域，仍直接提供陸路連結。本題只考隔離，並未替甲核定完整離島資格。",
+    "explanation": "施行細則的隔離是與臺灣本島無橋樑、海底隧道等陸路連結。渡輪是水路服務，不能以有定期航班判定已有陸路；跨海橋雖跨水域，仍直接提供陸路連結。本題只考隔離，並未替甲核定完整離島資格。",
+    "optionExplanations": [
+      "不是任何一種交通服務都構成陸路。",
+      "正確：正確將水路交通與陸路交通分開。",
+      "把水路服務當成陸路，並且忽略橋樑。",
+      "條文明定存在陸路會影響判斷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例施行細則（90年4月24日行政院（90）台內字第022271號令發布，依第10條及中央法規標準法第13條於90年4月26日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例施行細則第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030129&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4080",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4080,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜天然島嶼與潮位",
+    "question": "下列四種地貌均與臺灣本島無陸路交通。僅依施行細則第2條的島嶼定義，何者符合？",
+    "options": [
+      "天然形成且最高高潮仍露出水面，非離岸沙洲",
+      "天然形成而僅低潮露出水面，非離岸沙洲",
+      "人工填築且最高高潮仍露出水面，非離岸沙洲",
+      "天然形成且高潮仍露出水面的離岸沙洲"
+    ],
+    "answer": 0,
+    "solution": "施行細則要求島嶼是天然形成並於自然狀況四面環水，且最高潮時仍露出水面的陸地，另明文排除離岸沙洲。題中須同時看形成來源、露出水面的潮位及是否屬沙洲，不能只靠當日低潮照片。",
+    "explanation": "施行細則要求島嶼是天然形成並於自然狀況四面環水，且最高潮時仍露出水面的陸地，另明文排除離岸沙洲。題中須同時看形成來源、露出水面的潮位及是否屬沙洲，不能只靠當日低潮照片。",
+    "optionExplanations": [
+      "正確：有天然性、高潮露出及非沙洲的各項條件。",
+      "僅低潮露出未通過最高水位判斷。",
+      "人工填築不符天然形成的文字。",
+      "離岸沙洲被明文排除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例施行細則（90年4月24日行政院（90）台內字第022271號令發布，依第10條及中央法規標準法第13條於90年4月26日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例施行細則第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030129&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4081",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4081,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜建設指導委員會的任務",
+    "question": "政府規劃離島公共服務設施政策，希望跨機關審議綜合實施方案。依第4條，哪項是離島建設指導委員會的主要職掌？",
+    "options": [
+      "審議離島綜合建設實施方案及協調重大建設推動",
+      "簽發各單棟建築的使用執照與門牌",
+      "受理個人土地界址登記和測量發證",
+      "獨占各地目的事業公設審查並完成驗收"
+    ],
+    "answer": 0,
+    "solution": "離島建設指導委員會在條例架構下承擔的是建設的審議、監督、協調與指導，條文明列其主要職掌包括審議綜合建設實施方案並協調重大建設計畫推動。不可把政策協調誤認為取得各別建照或地政證件發給權。",
+    "explanation": "離島建設指導委員會在條例架構下承擔的是建設的審議、監督、協調與指導，條文明列其主要職掌包括審議綜合建設實施方案並協調重大建設計畫推動。不可把政策協調誤認為取得各別建照或地政證件發給權。",
+    "optionExplanations": [
+      "正確：對應明定的方案審議及重大計畫協調。",
+      "門牌及使照不是委員會此項職掌。",
+      "個人地籍測量與登記不等同離島建設方案審議。",
+      "委員會並不包辦所有專業審查與驗收。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例（113年8月7日華總一義字第11300068941號令修正第5條，依第20條及中央法規標準法第13條於113年8月9日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030121&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4082",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4082,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜方案基準與期別",
+    "question": "縣府要起草離島綜合建設實施方案。依第5條開頭，哪一項是正確擬訂方式？",
+    "options": [
+      "依單棟公有建物預算擬為一年一期",
+      "由設計顧問以五年一期排定即可",
+      "依縣市綜合發展計畫擬為四年一期",
+      "以本島年度運輸計畫為惟一擬訂依據"
+    ],
+    "answer": 2,
+    "solution": "第5條將縣市綜合發展計畫指定為縣市主管機關擬訂離島綜合建設實施方案的上位基礎，期別為四年一期。單一工程預算或個別顧問期程可以是方案資訊，卻不能取代法定參考計畫及四年期的架構。",
+    "explanation": "第5條將縣市綜合發展計畫指定為縣市主管機關擬訂離島綜合建設實施方案的上位基礎，期別為四年一期。單一工程預算或個別顧問期程可以是方案資訊，卻不能取代法定參考計畫及四年期的架構。",
+    "optionExplanations": [
+      "個案預算及一年一期都不是本條規範。",
+      "顧問排程無法決定法定方案的期間。",
+      "正確：擬訂依據與四年期均符合。",
+      "本島年度運輸計畫不是本條指定依據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例（113年8月7日華總一義字第11300068941號令修正第5條，依第20條及中央法規標準法第13條於113年8月9日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030121&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4083",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4083,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜分年經費與執行分工",
+    "question": "縣府方案只有四年合計總經費和工程清單，缺少逐年資訊。依第5條第十三、十四款，哪些內容應補列？",
+    "options": [
+      "只列全期總金額及決標後的施工廠商清單",
+      "分年實施計畫、執行分工及各年財務需求與來源",
+      "只列土地所有人名冊與各案材料配送方式",
+      "只補每年的案名，不必列權責分工或經費來源"
+    ],
+    "answer": 1,
+    "solution": "第5條把分年實施與執行分工列在同一款，並另要求分年財務需求與經費來源。全期合計數不足以看出各年編列與執行責任，因此規劃文件應使項目、時序、分工及財源於各年可對照，而不只提供總表。",
+    "explanation": "第5條把分年實施與執行分工列在同一款，並另要求分年財務需求與經費來源。全期合計數不足以看出各年編列與執行責任，因此規劃文件應使項目、時序、分工及財源於各年可對照，而不只提供總表。",
+    "optionExplanations": [
+      "決標清單不是擬訂階段的分年計畫。",
+      "正確：補齊兩款明列的執行與財務資訊。",
+      "土地與配送資料沒有完成這兩款所問內容。",
+      "案件名稱本身不呈現權責及財務規劃。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例（113年8月7日華總一義字第11300068941號令修正第5條，依第20條及中央法規標準法第13條於113年8月9日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030121&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4084",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4084,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜方案審議及核定順序",
+    "question": "縣市主管機關完成實施方案草案。依第6條第一項，何種程序才使方案可以實施？",
+    "options": [
+      "縣府先公布實施，再報行政院事後備查",
+      "行政院核定即可，無須指導委員會審議",
+      "目的事業中央機關核定，免報行政院",
+      "指導委員會審議通過，報行政院核定後實施"
+    ],
+    "answer": 3,
+    "solution": "第6條第一項將離島建設指導委員會的審議通過，與行政院的核定分為前後程序。縣市主管機關的完成草案不等於生效實施，也不是只要其中一級審查即可，應依條文明示的核定權限與順序辦理。",
+    "explanation": "第6條第一項將離島建設指導委員會的審議通過，與行政院的核定分為前後程序。縣市主管機關的完成草案不等於生效實施，也不是只要其中一級審查即可，應依條文明示的核定權限與順序辦理。",
+    "optionExplanations": [
+      "擅自先實施且把核定降成備查。",
+      "省略本條前置的委員會審議。",
+      "不是由個別目的事業機關取代行政院。",
+      "正確：分清先審議、再核定、後實施。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例（113年8月7日華總一義字第11300068941號令修正第5條，依第20條及中央法規標準法第13條於113年8月9日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030121&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4085",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4085,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜通盤檢討與必要修正",
+    "question": "某縣實施方案通過未滿四年，但縣綜合發展計畫先修正，確有配合調整方案的必要。條例第6條第二項如何規範？",
+    "options": [
+      "可配合調整，但只須由縣府內部核存",
+      "只能等四年屆滿，再考慮是否修正",
+      "得配合進行必要修正，仍循施行方案的原核定程序",
+      "以目的事業單位函文代替修正與核定"
+    ],
+    "answer": 2,
+    "solution": "第6條第二項不僅規定每四年應通盤檢討，也允許配合縣市綜合發展計畫進行必要修正。提前修正並不表示程序簡化，仍依同條第一項經指導委員會審議通過，再報行政院核定。",
+    "explanation": "第6條第二項不僅規定每四年應通盤檢討，也允許配合縣市綜合發展計畫進行必要修正。提前修正並不表示程序簡化，仍依同條第一項經指導委員會審議通過，再報行政院核定。",
+    "optionExplanations": [
+      "條文明定修正須循前項，不能內部核存。",
+      "忽略配合上位計畫必要修正的機制。",
+      "正確：同時對照提前修正的情形及原程序。",
+      "單一機關函文無法替代法定核定程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例（113年8月7日華總一義字第11300068941號令修正第5條，依第20條及中央法規標準法第13條於113年8月9日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030121&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4086",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4086,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜上位計畫補納",
+    "question": "縣市綜合發展計畫尚未訂離島建設計畫，縣府正整備施行方案及縣市綜合發展計畫的下次修正。細則第3條如何處理兩份文件？",
+    "options": [
+      "改用承包商的工程日誌作為縣市綜合發展計畫附件即可",
+      "施行方案明列上位計畫相關內容，上位計畫修正時納入離島建設",
+      "施行方案只寫投資名錄，上位計畫永久不需補入離島建設",
+      "上位計畫修正時把離島建設移交鄉公所自行存查"
+    ],
+    "answer": 1,
+    "solution": "細則第3條要求離島綜合建設實施方案明列縣市綜合發展計畫中相關內容；若該上位計畫尚無離島建設計畫，應於修正時納入。這不只是把兩份文件名稱放在一起，而是使後續離島實施方案的政策依據可以追溯。",
+    "explanation": "細則第3條要求離島綜合建設實施方案明列縣市綜合發展計畫中相關內容；若該上位計畫尚無離島建設計畫，應於修正時納入。這不只是把兩份文件名稱放在一起，而是使後續離島實施方案的政策依據可以追溯。",
+    "optionExplanations": [
+      "承商日誌不構成綜合發展計畫修正。",
+      "正確：同時回答下位方案的載明及上位計畫缺項的處理。",
+      "投資名錄不替代相關內容，上位缺項也須補入。",
+      "主管規劃不轉交鄉公所單獨存查即完成。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例施行細則（90年4月24日行政院（90）台內字第022271號令發布，依第10條及中央法規標準法第13條於90年4月26日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例施行細則第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030129&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4087",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4087,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜方案角色與空間範圍",
+    "question": "規劃團隊寫了公共設施列表、經費與時程。依細則第4條第一項，方案目標及實施範圍仍須特別說明哪組內容？",
+    "options": [
+      "各工區施工照片、發包方式及竣工日",
+      "離島角色定位、未來發展目標及實施空間範圍",
+      "承攬公司統編、工期及材料清單",
+      "建物房號、服務窗口班表及開館時段"
+    ],
+    "answer": 1,
+    "solution": "細則第4條第一項規範的是方案層級的總體目標，包含離島在區域中的角色定位、未來發展目標及實施空間範圍。個別設施的營運、承攬或竣工資訊，有其工程管理價值，卻不是這一項規劃所需的尺度。",
+    "explanation": "細則第4條第一項規範的是方案層級的總體目標，包含離島在區域中的角色定位、未來發展目標及實施空間範圍。個別設施的營運、承攬或竣工資訊，有其工程管理價值，卻不是這一項規劃所需的尺度。",
+    "optionExplanations": [
+      "屬執行結果、發包或紀錄資訊。",
+      "正確：三個內容均是總體方案要先界定的資訊。",
+      "偏向個案施工管理而非總體目標。",
+      "偏向完成後單棟建物的服務資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例施行細則（90年4月24日行政院（90）台內字第022271號令發布，依第10條及中央法規標準法第13條於90年4月26日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例施行細則第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030129&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4088",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4088,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜島嶼脆弱度因應",
+    "question": "一處離島擬訂綜合建設實施策略，僅列工程預算，未處理島嶼的脆弱度及成長壓力。僅依細則第4條第二項，應如何補足？",
+    "options": [
+      "改列固定資產折舊、土地帳值和建材採購",
+      "將脆弱度留下，不必載入方案實施策略",
+      "載明成長管理、島嶼特色及脆弱度因應策略",
+      "僅寫單案施工保險保額，不必處理整體策略"
+    ],
+    "answer": 2,
+    "solution": "細則第4條第二項對實施策略明列整體發展、成長管理，以及島嶼特色與脆弱度因應。預算有助資源分配，但不能代替這些政策選擇；施工保險是個案管理工具，也無法回答島嶼整體面對的脆弱與成長議題。",
+    "explanation": "細則第4條第二項對實施策略明列整體發展、成長管理，以及島嶼特色與脆弱度因應。預算有助資源分配，但不能代替這些政策選擇；施工保險是個案管理工具，也無法回答島嶼整體面對的脆弱與成長議題。",
+    "optionExplanations": [
+      "資產及採購資訊不能代替空間發展策略。",
+      "與條文要求載明脆弱度因應相反。",
+      "正確：直接補足條文列出的策略面向。",
+      "單案保險不能回答區域層級的成長與脆弱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例施行細則（90年4月24日行政院（90）台內字第022271號令發布，依第10條及中央法規標準法第13條於90年4月26日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例施行細則第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030129&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4089",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4089,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜基本服務與建設規模",
+    "question": "兩離島人口、自然條件及服務需求不同，卻被提案統一用一套公共設施設計容量。依施行細則第5條，較適當的方案原則是什麼？",
+    "options": [
+      "僅以能吸引觀光人流為準，各島套用相同規模",
+      "完全依既有設施容量，不檢視人口與環境變化",
+      "以每年能花完的工程預算單獨決定規模",
+      "確保居民基本公共服務，再配合各島條件訂項目和規模"
+    ],
+    "answer": 3,
+    "solution": "細則第5條要求方案確保離島居民的基本公共服務與設施，同時依島嶼環境及發展狀況訂建設項目與規模。不同離島未必需要同一規格；容量判斷應回到居民服務保障及地方條件，而非僅由遊客或預算控制。",
+    "explanation": "細則第5條要求方案確保離島居民的基本公共服務與設施，同時依島嶼環境及發展狀況訂建設項目與規模。不同離島未必需要同一規格；容量判斷應回到居民服務保障及地方條件，而非僅由遊客或預算控制。",
+    "optionExplanations": [
+      "以觀光需求取代居民基本服務及島情。",
+      "既有容量不能省略現況與發展評估。",
+      "年度預算不等於服務需求及環境適配。",
+      "正確：結合基本服務底線與因地制宜規模。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例施行細則（90年4月24日行政院（90）台內字第022271號令發布，依第10條及中央法規標準法第13條於90年4月26日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例施行細則第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030129&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4090",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4090,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜公聽會時點",
+    "question": "方案已在縣府內部完成，承辦人建議先送離島建設指導委員會審議，再視結果是否辦公聽會。依細則第6條第二項，何者正確？",
+    "options": [
+      "送指導委員會審議前應辦公聽會",
+      "行政院核定後辦場說明即可代替",
+      "待委員會審議通過後才應辦公聽會",
+      "只要曾向目的事業機關徵詢即可免辦"
+    ],
+    "answer": 0,
+    "solution": "細則將公聽會安排於送離島建設指導委員會審議之前，目的在讓公眾和相關團體代表的意見能進入審議資料。擬訂期間視需要徵詢目的事業機關是另一項行政過程，不能取代這項時序明確的公眾參與。",
+    "explanation": "細則將公聽會安排於送離島建設指導委員會審議之前，目的在讓公眾和相關團體代表的意見能進入審議資料。擬訂期間視需要徵詢目的事業機關是另一項行政過程，不能取代這項時序明確的公眾參與。",
+    "optionExplanations": [
+      "正確：掌握送審之前的法定時序。",
+      "核定之後的說明無法讓意見先入審議。",
+      "在委員會審議之後已晚於規定時點。",
+      "機關徵詢和公聽會的對象與功能不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例施行細則（90年4月24日行政院（90）台內字第022271號令發布，依第10條及中央法規標準法第13條於90年4月26日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例施行細則第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030129&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4091",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4091,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜地方用地審查規定",
+    "question": "縣市已接獲離島重大建設投資計畫土地使用變更需求。就施行細則第7條，地方主管機關應備何種執行依據？",
+    "options": [
+      "以建築師簽證書直接作土地使用核定準則",
+      "由投資機構自行發布用途認定公告",
+      "以中央事業機關的公文收件回執代替地方審查規定",
+      "訂定土地使用變更審查規定，以利地方辦理"
+    ],
+    "answer": 3,
+    "solution": "施行細則第7條對應母法第7條第三項，由縣市核定一定類別之土地使用變更。細則要求縣市主管機關訂定審查規定以便執行，投資人文件或建築師簽證可以是審查資料，但不具有地方審查規範的地位。",
+    "explanation": "施行細則第7條對應母法第7條第三項，由縣市核定一定類別之土地使用變更。細則要求縣市主管機關訂定審查規定以便執行，投資人文件或建築師簽證可以是審查資料，但不具有地方審查規範的地位。",
+    "optionExplanations": [
+      "專業簽證不是機關制定的審查準則。",
+      "投資者不負責制定審查標準。",
+      "普通收件回執不是地方審查規定。",
+      "正確：對應本條賦予地方主管機關的制度責任。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例施行細則（90年4月24日行政院（90）台內字第022271號令發布，依第10條及中央法規標準法第13條於90年4月26日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例施行細則第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030129&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4092",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4092,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜預算不足補足程序",
+    "question": "一項依離島建設條例第15條編列的離島建設預算不足。依施行細則第9條，補足的程序何者正確？",
+    "options": [
+      "報離島建設指導委員會審議，行政院核定後由基金補足",
+      "由基金先直接撥款，完工後通知委員會備查",
+      "報諮詢委員無異議後，由地方任選其他機關預算補足",
+      "由承包商先借款墊付，再由縣府自動按月還款"
+    ],
+    "answer": 0,
+    "solution": "細則第9條對條例第15條所列經費不足的處理訂明三階段：指導委員會審議、行政院核定，之後由離島開發建設基金補足。基金來源和撥付要先符合程序，不能用契約墊付款、事後備查或其他機關預算逕行替代。",
+    "explanation": "細則第9條對條例第15條所列經費不足的處理訂明三階段：指導委員會審議、行政院核定，之後由離島開發建設基金補足。基金來源和撥付要先符合程序，不能用契約墊付款、事後備查或其他機關預算逕行替代。",
+    "optionExplanations": [
+      "正確：符合審議、核定、基金補足的法定順序。",
+      "將基金融通順序與事先核定要求倒置。",
+      "無異議及地方任選預算不符合程序。",
+      "製造條文沒有的承包商墊付安排。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例施行細則（90年4月24日行政院（90）台內字第022271號令發布，依第10條及中央法規標準法第13條於90年4月26日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例施行細則第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030129&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4093",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4093,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜用地審查期間起訖",
+    "question": "經中央主管機關核定為離島重大建設投資計畫，申請人另外提出土地使用變更案。依第7條第一項，一年上限的起訖是什麼？",
+    "options": [
+      "送交環境影響說明書至核發建築使用執照",
+      "土地取得登記完成至第一部設備試運轉",
+      "行政院核定投資計畫至建築物竣工驗收",
+      "申請人送件至土地使用分區或用地變更完成審查"
+    ],
+    "answer": 3,
+    "solution": "第7條第一項將期限作用在土地使用變更的審議程序，並點明由申請人送件到土地使用分區或用地變更完成審查。計畫核定是適用前提，不是這個期間的起算點；建築竣工、驗收與使照也不在這個起訖判斷內。",
+    "explanation": "第7條第一項將期限作用在土地使用變更的審議程序，並點明由申請人送件到土地使用分區或用地變更完成審查。計畫核定是適用前提，不是這個期間的起算點；建築竣工、驗收與使照也不在這個起訖判斷內。",
+    "optionExplanations": [
+      "環評與使照不是本項所定期間兩端。",
+      "土地登記及設備運轉是不同作業。",
+      "起訖不在本項土地變更審查。",
+      "正確：兩端點和適用程序均與條文一致。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例（113年8月7日華總一義字第11300068941號令修正第5條，依第20條及中央法規標準法第13條於113年8月9日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030121&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4094",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4094,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜特別土地核定權限",
+    "question": "某案已屬離島重大建設投資計畫，後續涉及都市計畫主要計畫變更。依條例第7條第三項，該項變更由何者核定？",
+    "options": [
+      "行政院所設投資審查機關",
+      "縣市政府",
+      "行政院直接核定該項變更",
+      "國家發展委員會直接核定"
+    ],
+    "answer": 1,
+    "solution": "第7條第三項對離島重大建設投資計畫的都市計畫主要計畫及非都市土地使用變更指定由縣市政府核定。行政院對身分或計畫核定的角色不能直接代入下一階段的土地案件，也不能由機關的政策協調角色推導出核定權。",
+    "explanation": "第7條第三項對離島重大建設投資計畫的都市計畫主要計畫及非都市土地使用變更指定由縣市政府核定。行政院對身分或計畫核定的角色不能直接代入下一階段的土地案件，也不能由機關的政策協調角色推導出核定權。",
+    "optionExplanations": [
+      "條文明指定機關不是這種投資審查機關。",
+      "正確：依條例的特別規定確認地方核定權限。",
+      "把重大投資計畫核定和土地主要計畫變更核定混用。",
+      "國發會政策角色不取代地方政府核定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例（113年8月7日華總一義字第11300068941號令修正第5條，依第20條及中央法規標準法第13條於113年8月9日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030121&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4095",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4095,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜公有土地提供程序",
+    "question": "經核定的離島重大建設投資計畫使用公有土地，擬由行政機關以設定地上權提供民間機構使用。依第8條第一項，何者符合其程序架構？",
+    "options": [
+      "民間機構得直接占用，再由主管機關補記期限",
+      "主管機關無須撥用，且必須提供無期限權利",
+      "目的事業主管機關可在辦理撥用後訂定期限提供",
+      "縣市政府須一律出售所有權後才可提供使用"
+    ],
+    "answer": 2,
+    "solution": "第8條第一項對計畫所需公有用地，以目的事業主管機關辦理撥用在先，再訂期限用出租、地上權等法定方式提供使用。設地上權是法定方式之一，並不是必須出售所有權，條文也不是讓受益人先占用後再補程序。",
+    "explanation": "第8條第一項對計畫所需公有用地，以目的事業主管機關辦理撥用在先，再訂期限用出租、地上權等法定方式提供使用。設地上權是法定方式之一，並不是必須出售所有權，條文也不是讓受益人先占用後再補程序。",
+    "optionExplanations": [
+      "先行占用不是本項設定的行政順序。",
+      "省略撥用且設無期限，均偏離本項文字。",
+      "正確：符合先撥用、定期限、依法定途徑提供的架構。",
+      "法條有土地使用權等方式，非必先售權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例（113年8月7日華總一義字第11300068941號令修正第5條，依第20條及中央法規標準法第13條於113年8月9日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030121&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4096",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4096,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜私有用地協議與申請徵收",
+    "question": "已核定由民間機構辦理的離島重大公共建設需用私地。單論第8條第二項一般路徑，若雙方未能協議價購，何者可辦理徵收？",
+    "options": [
+      "民間機構可用自己名義逕行徵收",
+      "工程監造依法代替主管機關辦理",
+      "土地代管人可直接登記為公有",
+      "目的事業主管機關得辦理"
+    ],
+    "answer": 3,
+    "solution": "第二項先由目的事業主管機關或民間機構與土地所有權人按一般買賣價格協議價購。協議不成或無法協議時，得辦理徵收的是目的事業主管機關；參與前階段協議的民間機構，不能因此取得自行徵收的行政權限。",
+    "explanation": "第二項先由目的事業主管機關或民間機構與土地所有權人按一般買賣價格協議價購。協議不成或無法協議時，得辦理徵收的是目的事業主管機關；參與前階段協議的民間機構，不能因此取得自行徵收的行政權限。",
+    "optionExplanations": [
+      "民間可協議，不因此擁有徵收權。",
+      "監造角色與徵收行政權不相干。",
+      "土地代管不能辦理私地轉為公有。",
+      "正確：正確區別價購協議參與者與徵收辦理者。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例（113年8月7日華總一義字第11300068941號令修正第5條，依第20條及中央法規標準法第13條於113年8月9日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030121&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4097",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4097,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜區段徵收的中央核准",
+    "question": "主管機關考慮選定適當地區以因應民間投資離島重大建設的土地需求。依第8條第三項，選定後逕行辦理區段徵收前要經何步驟？",
+    "options": [
+      "由民間投資人書面同意即可",
+      "等第一期工程驗收後備查",
+      "報請中央主管機關核准",
+      "由工地所在鄉鎮公所勘驗後核定"
+    ],
+    "answer": 2,
+    "solution": "第8條第三項容許目的事業主管機關或縣市政府選定適當地區，但先報請中央主管機關核准，才可依該項逕行辦理區段徵收。選定適當地區是前置規劃，並不自行發生中央核准的法律效果。",
+    "explanation": "第8條第三項容許目的事業主管機關或縣市政府選定適當地區，但先報請中央主管機關核准，才可依該項逕行辦理區段徵收。選定適當地區是前置規劃，並不自行發生中央核准的法律效果。",
+    "optionExplanations": [
+      "投資人同意不會替代公權力核准。",
+      "完工備查不能取代徵收前核准。",
+      "正確：兼顧前置選地與中央核准的時序。",
+      "鄉鎮勘驗非本項指定核准程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "離島建設條例（113年8月7日華總一義字第11300068941號令修正第5條，依第20條及中央法規標準法第13條於113年8月9日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島建設條例第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030121&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4098",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4098,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜重要產業規模訂定機關",
+    "question": "擬議的離島重要產業投資案件需要查核最小投資額和土地開發規模。依核定標準第3條，這兩項由誰訂定？",
+    "options": [
+      "各中央目的事業主管機關",
+      "擬提送計畫的投資人自行認定",
+      "行政院的指導委員召集人個人訂定",
+      "任何縣市政府得替各產業統一訂定"
+    ],
+    "answer": 0,
+    "solution": "第3條約定重要產業投資計畫須為中央目的事業主管機關政策上輔導的建設，或為所列的地方相關計畫。對於最小投資額及土地開發規模，條文把訂定權交給各中央目的事業主管機關，不能用自行判斷的統一金額代替。",
+    "explanation": "第3條約定重要產業投資計畫須為中央目的事業主管機關政策上輔導的建設，或為所列的地方相關計畫。對於最小投資額及土地開發規模，條文把訂定權交給各中央目的事業主管機關，不能用自行判斷的統一金額代替。",
+    "optionExplanations": [
+      "正確：正確指出尺度隨各中央目的事業機關訂定。",
+      "投資人填報不等於制定門檻。",
+      "召集人個人沒有此項標準的訂定角色。",
+      "地方可參與計畫與初審，不據此訂各業門檻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "離島重大建設投資計畫核定標準（100年11月29日院臺經字第1000053491號令修正名稱及全文，100年12月1日發生效力；103年6月18日院臺綜字第1030136872號令修正第6條，依第8條及中央法規標準法第13條於103年6月20日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島重大建設投資計畫核定標準第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030130&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4099",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4099,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜民間公共建設類型",
+    "question": "私人公司計畫興建普通自用辦公室，認為只要雇用本地員工就是交由民間辦理的離島重大公共建設。依核定標準第4條第一項，何者正確？",
+    "options": [
+      "辦公室面向公眾開窗，即具重大公共建設資格",
+      "該類原則須符合促參法所稱重大公共建設",
+      "私人投資只要增加就業，即等同受託公共建設",
+      "所在地為離島，即可省略公共建設性質判定"
+    ],
+    "answer": 1,
+    "solution": "核定標準第4條第一項將交由民間機構辦理公共建設的類型連結到促進民間參與公共建設法規定的重大公共建設。私人設施具有在地經濟效果，不代表已具公共建設法定性質，也不能直接作為此類投資認定的充分原因。",
+    "explanation": "核定標準第4條第一項將交由民間機構辦理公共建設的類型連結到促進民間參與公共建設法規定的重大公共建設。私人設施具有在地經濟效果，不代表已具公共建設法定性質，也不能直接作為此類投資認定的充分原因。",
+    "optionExplanations": [
+      "建築外觀條件與此類型的法律要件不同。",
+      "正確：援引條文對公共建設類型的法定標準。",
+      "地方就業效益不等同公共建設資格。",
+      "離島位置不是免查公共建設性質的理由。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "離島重大建設投資計畫核定標準（100年11月29日院臺經字第1000053491號令修正名稱及全文，100年12月1日發生效力；103年6月18日院臺綜字第1030136872號令修正第6條，依第8條及中央法規標準法第13條於103年6月20日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島重大建設投資計畫核定標準第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030130&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4100",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4100,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜離島特殊環境之適度放寬",
+    "question": "離島公共建設因特殊島嶼環境確有需求，但規模與本島常見案例不同。依核定標準第4條第二項，何者有權視需要酌予放寬重大公共建設範圍？",
+    "options": [
+      "各中央目的事業主管機關",
+      "負責提供土地的民間投資人",
+      "建築師公會的個案審查小組",
+      "地方招商評選委員會"
+    ],
+    "answer": 0,
+    "solution": "第4條第二項讓各中央目的事業主管機關視離島特殊環境需要，對前項重大公共建設的範圍酌予放寬。這是有權機關依法衡酌的設計，不是島嶼位置使條件自動消失，也不是招商機關或投資人對政策的承諾可直接代替。",
+    "explanation": "第4條第二項讓各中央目的事業主管機關視離島特殊環境需要，對前項重大公共建設的範圍酌予放寬。這是有權機關依法衡酌的設計，不是島嶼位置使條件自動消失，也不是招商機關或投資人對政策的承諾可直接代替。",
+    "optionExplanations": [
+      "正確：條文指定機關可依特殊需要裁量。",
+      "投資人提出需求不能自行放寬。",
+      "公會未取得本項放寬權限。",
+      "地方招商評選不是條文機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "離島重大建設投資計畫核定標準（100年11月29日院臺經字第1000053491號令修正名稱及全文，100年12月1日發生效力；103年6月18日院臺綜字第1030136872號令修正第6條，依第8條及中央法規標準法第13條於103年6月20日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島重大建設投資計畫核定標準第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030130&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4101",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4101,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜送審投資計畫書圖",
+    "question": "民間準備一件一般離島重大建設投資計畫的初審文件。依核定標準第5條第一項，應組合哪組書圖資料？",
+    "options": [
+      "施工竣工、設施移交、關帳驗收、決算資料",
+      "僅土地買賣契約、員工履歷與聯絡人資料",
+      "土地使用、興建、營運管理、財務計畫資料",
+      "僅招商公告、媒體簡介、案件命名及形象照"
+    ],
+    "answer": 2,
+    "solution": "第5條第一項的申請文件須讓機關能理解土地如何使用、工程如何興建、後續營運管理及財務計畫。這些是核定重大建設投資計畫需要的前期資訊，並不是待施工完工後的結算文件，宣傳資料也不能補足實質內容。",
+    "explanation": "第5條第一項的申請文件須讓機關能理解土地如何使用、工程如何興建、後續營運管理及財務計畫。這些是核定重大建設投資計畫需要的前期資訊，並不是待施工完工後的結算文件，宣傳資料也不能補足實質內容。",
+    "optionExplanations": [
+      "竣工、關帳及決算時點過晚。",
+      "只有權利契約和聯絡文件，缺多類實質計畫。",
+      "正確：涵蓋條文列舉的四類前期資料。",
+      "宣傳附件不能交代土地、興建、營運或財務。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "離島重大建設投資計畫核定標準（100年11月29日院臺經字第1000053491號令修正名稱及全文，100年12月1日發生效力；103年6月18日院臺綜字第1030136872號令修正第6條，依第8條及中央法規標準法第13條於103年6月20日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島重大建設投資計畫核定標準第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030130&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4102",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4102,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜初審與中央產業審定分工",
+    "question": "一般離島重大建設投資計畫的申請書已備齊。承辦人要把「是否列在地方綜合發展、離島綜合建設方案」與「財務可行性、總量管控」指派到第5條的審查層級，何者正確？",
+    "options": [
+      "中央目的事業主管機關查地方計畫，縣市專查總量財務",
+      "全由縣市辦理兩類審查，行政院只收備查",
+      "縣市查地方計畫，中央目的事業主管機關查財務與總量",
+      "全由行政院初審兩類問題，地方不參與基本資料查核"
+    ],
+    "answer": 2,
+    "solution": "第5條先由縣市政府查基本資料和案件是否列於地方相關計畫，再送中央目的事業主管機關審定政策方向、總量、投資合理性與財務可行性，最後報行政院核定。地方初審不是取代專業產業審定，也不是行政院只收件備查。",
+    "explanation": "第5條先由縣市政府查基本資料和案件是否列於地方相關計畫，再送中央目的事業主管機關審定政策方向、總量、投資合理性與財務可行性，最後報行政院核定。地方初審不是取代專業產業審定，也不是行政院只收件備查。",
+    "optionExplanations": [
+      "兩層工作對調。",
+      "省略中央專業審定，且行政院並非僅備查。",
+      "正確：正確把地方計畫及中央專業審定放在各自層級。",
+      "將三階段合併，忽略地方初審。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "離島重大建設投資計畫核定標準（100年11月29日院臺經字第1000053491號令修正名稱及全文，100年12月1日發生效力；103年6月18日院臺綜字第1030136872號令修正第6條，依第8條及中央法規標準法第13條於103年6月20日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島重大建設投資計畫核定標準第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030130&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4103",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4103,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜已核定公共建設之特別程序",
+    "question": "申請標的本身已是經行政院核定的公共建設計畫。依核定標準第5條第二項，申請為離島重大建設投資計畫時何者正確？",
+    "options": [
+      "由縣市查核計畫即完成投資計畫核定，行政院不再參與",
+      "由中央目的事業主管機關查核內容後報行政院核定，免循第一項程序",
+      "仍須由縣市先初審，但不必經中央目的事業機關轉報",
+      "已核定公共建設可直接取得本項身分，不須再由行政院核定"
+    ],
+    "answer": 1,
+    "solution": "第5條第二項簡化的是一般申請的前置程序。若同一公共建設已經行政院核定，改由中央目的事業主管機關查核計畫內容並逕報行政院核定；並不是直把過去的公共建設核定視為新的離島重大建設投資計畫核定。",
+    "explanation": "第5條第二項簡化的是一般申請的前置程序。若同一公共建設已經行政院核定，改由中央目的事業主管機關查核計畫內容並逕報行政院核定；並不是直把過去的公共建設核定視為新的離島重大建設投資計畫核定。",
+    "optionExplanations": [
+      "縣市查核不能取代第二項的程序。",
+      "正確：同時掌握簡化路徑及仍需行政院核定。",
+      "該案免循一般初審，且仍需中央查核轉報。",
+      "把前案核定錯當作自動取得新法定身分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "離島重大建設投資計畫核定標準（100年11月29日院臺經字第1000053491號令修正名稱及全文，100年12月1日發生效力；103年6月18日院臺綜字第1030136872號令修正第6條，依第8條及中央法規標準法第13條於103年6月20日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島重大建設投資計畫核定標準第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030130&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4104",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4104,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜第一級環境敏感區的例外",
+    "question": "擬申請核定的土地在區域計畫所稱第一級環境敏感地區。依第6條，什麼條件才有可能適用明文例外？",
+    "options": [
+      "政府興辦設施經內政部會商認定，且獲敏感地中央目的主管機關同意",
+      "政府興辦設施經縣市認定，且只要發函給社區代表即可",
+      "私人公益設施經內政部收件，只要事業單位同意不用會商",
+      "民間自行投資設施經地方政府招商同意，且提出未來維護計畫"
+    ],
+    "answer": 0,
+    "solution": "第6條原則排除第一級環境敏感地區。例外限內政部會商中央目的事業主管機關認定由政府興辦的公共設施或公用事業，並經該環境敏感地區的中央目的事業主管機關同意興辦。不能只憑單一地方函或標榜公益即進入例外。",
+    "explanation": "第6條原則排除第一級環境敏感地區。例外限內政部會商中央目的事業主管機關認定由政府興辦的公共設施或公用事業，並經該環境敏感地區的中央目的事業主管機關同意興辦。不能只憑單一地方函或標榜公益即進入例外。",
+    "optionExplanations": [
+      "正確：同時檢視政府興辦、中央會商認定和目的機關同意。",
+      "縣市認定和通知社區無法替代兩項中央程序。",
+      "單純收件或私人公益主張不是法定例外。",
+      "招商同意未符合政府興辦及中央判斷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "離島重大建設投資計畫核定標準（100年11月29日院臺經字第1000053491號令修正名稱及全文，100年12月1日發生效力；103年6月18日院臺綜字第1030136872號令修正第6條，依第8條及中央法規標準法第13條於103年6月20日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島重大建設投資計畫核定標準第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030130&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4105",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4105,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "離島建設｜核定身分與實質計畫審查",
+    "question": "已由行政院核定為離島重大建設投資計畫的方案，後續仍涉及事業計畫及依法應辦的環評。依核定標準第7條，如何理解這次核定的效果？",
+    "options": [
+      "已有行政院核定，環評及事業計畫不再需要審查",
+      "核定代表環評完成，但事業計畫仍需縣市備查",
+      "核定僅取代事業計畫審查，其餘一律採事後補件",
+      "計畫身分核定後，相關實質審查仍依法辦理"
+    ],
+    "answer": 3,
+    "solution": "核定標準第7條明示，行政院同意重大建設投資計畫身分後，土地使用變更、事業計畫及環境影響評估等實質審查，仍循相關法令辦理。前一個核定改變的是計畫資格，不能當作所有專門審查已通過或已被免除。",
+    "explanation": "核定標準第7條明示，行政院同意重大建設投資計畫身分後，土地使用變更、事業計畫及環境影響評估等實質審查，仍循相關法令辦理。前一個核定改變的是計畫資格，不能當作所有專門審查已通過或已被免除。",
+    "optionExplanations": [
+      "由一次核定推導全面免審，與條文相反。",
+      "環評不因身分核定而自動完成。",
+      "事業計畫也不在本條所稱可取代範圍。",
+      "正確：依規定分開資格認定與實質審查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "離島重大建設投資計畫核定標準（100年11月29日院臺經字第1000053491號令修正名稱及全文，100年12月1日發生效力；103年6月18日院臺綜字第1030136872號令修正第6條，依第8條及中央法規標準法第13條於103年6月20日發生效力）",
+    "explanationSources": [
+      {
+        "title": "離島重大建設投資計畫核定標準第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030130&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3491",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3491,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜主軸剛度與斜向反應",
+    "question": "矩形壁樁班級模型長邊沿 x、短邊沿 y，樁深沿 z。若水平力向 x，且截面均質，應取哪個截面慣性矩？",
+    "options": [
+      "繞 x 軸，長邊尺寸取三次方",
+      "繞 y 軸，短邊尺寸取三次方",
+      "繞 y 軸，長邊尺寸取三次方",
+      "繞 x 軸，短邊尺寸取三次方"
+    ],
+    "answer": 2,
+    "solution": "水平荷載與直立樁軸形成的彎曲平面是水平長邊方向和深度方向所張成的平面。彎矩的軸垂直於這個平面，故繞短邊方向的軸。求慣性矩時要對量測點至該軸的距離平方積分，正是長邊方向的座標。",
+    "explanation": "水平荷載與直立樁軸形成的彎曲平面是水平長邊方向和深度方向所張成的平面。彎矩的軸垂直於這個平面，故繞短邊方向的軸。求慣性矩時要對量測點至該軸的距離平方積分，正是長邊方向的座標。",
+    "optionExplanations": [
+      "取成長邊軸與荷載彎曲平面不垂直",
+      "軸對但距離應沿長邊量測",
+      "正確：繞短邊方向軸時長邊是彎曲截面深度",
+      "短邊三次方屬另一主軸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港科技大學：矩形壁樁全尺度水平載重試驗與方向效應",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/behavior-of-laterally-loaded-large-section-barrettes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3492",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3492,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜主軸剛度與斜向反應",
+    "question": "假設均質壁樁截面長短邊比為三，長短邊分別沿 x 與 y。兩個荷載方向各自引起彎曲，僅比較截面抗彎剛度，x 向對 y 向之比為何？",
+    "options": [
+      "二十七比一",
+      "一比三",
+      "三比一",
+      "九比一"
+    ],
+    "answer": 3,
+    "solution": "長邊方向位移的彎曲繞短邊主軸，其慣性矩為短邊乘長邊立方再除以十二；短邊方向位移恰好交換兩個尺寸。同材質使彈性模數消去，分子分母各留下一次截面尺寸抵銷，最後是長短邊比例的平方，不是立方。",
+    "explanation": "長邊方向位移的彎曲繞短邊主軸，其慣性矩為短邊乘長邊立方再除以十二；短邊方向位移恰好交換兩個尺寸。同材質使彈性模數消去，分子分母各留下一次截面尺寸抵銷，最後是長短邊比例的平方，不是立方。",
+    "optionExplanations": [
+      "只看立方忘記另一寬度也交換",
+      "大小方向反轉且次方不對",
+      "用長短邊的一次比漏算一階距離",
+      "正確：交換慣性矩的兩個尺寸後得到平方比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港科技大學：矩形壁樁全尺度水平載重試驗與方向效應",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/behavior-of-laterally-loaded-large-section-barrettes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3493",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3493,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜主軸剛度與斜向反應",
+    "question": "假想矩形壁樁樁頭兩個水平主向的柔度分別為 x 向 0.2、y 向 0.6 mm/kN，無交叉項。斜力 10 kN 的分量為 x 向 8、y 向 6 kN，沿施力方向的位移為何？",
+    "options": [
+      "3.94 mm",
+      "1.60 mm",
+      "3.44 mm",
+      "5.20 mm"
+    ],
+    "answer": 2,
+    "solution": "先按方向拆開反應，兩個位移是八乘零點二與六乘零點六。沿施力方向不是位移向量全長，也不是直接將正交數值加總；兩位移分別乘上力方向的分量比例再相加，計得一點二八加二點一六。",
+    "explanation": "先按方向拆開反應，兩個位移是八乘零點二與六乘零點六。沿施力方向不是位移向量全長，也不是直接將正交數值加總；兩位移分別乘上力方向的分量比例再相加，計得一點二八加二點一六。",
+    "optionExplanations": [
+      "約為反應位移向量的全長",
+      "只算長邊方向且未再投影",
+      "正確：把兩個分向位移投影回施力線後求和",
+      "直接相加兩個正交位移未投影"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港科技大學：矩形壁樁全尺度水平載重試驗與方向效應",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/behavior-of-laterally-loaded-large-section-barrettes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3494",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3494,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜主軸剛度與斜向反應",
+    "question": "同一理想矩形壁樁水平柔度主值為 0.2 與 0.6 mm/kN。把量測座標旋轉，使第一新軸與兩主軸各成 45°，第一方向受力而第二方向不受力。何者成立？",
+    "options": [
+      "第一新軸柔度等於兩主值之差",
+      "兩個新軸都可能量到位移",
+      "第二新軸必無任何位移",
+      "第一新軸柔度等於兩主值總和"
+    ],
+    "answer": 1,
+    "solution": "主軸下沒有耦合並不代表任何轉過的量測軸都沒有。沿第一新軸的外力會分配到兩個主軸，而柔度不同使各自位移不再等幅。回投影後，第二軸的量值取決於主值的差且不消失，第一軸則取兩主值平均。",
+    "explanation": "主軸下沒有耦合並不代表任何轉過的量測軸都沒有。沿第一新軸的外力會分配到兩個主軸，而柔度不同使各自位移不再等幅。回投影後，第二軸的量值取決於主值的差且不消失，第一軸則取兩主值平均。",
+    "optionExplanations": [
+      "主值差不是沿受力向的投影柔度",
+      "正確：主值不同使新座標出現非零交叉柔度",
+      "主向無交叉項不能移用到任意轉角",
+      "施力與位移均需方向投影，總和過大"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港科技大學：矩形壁樁全尺度水平載重試驗與方向效應",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/behavior-of-laterally-loaded-large-section-barrettes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3495",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3495,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜主軸剛度與斜向反應",
+    "question": "同面積的兩個均質矩形樁模型，一個正方形，另一個長短比為四。長方形長邊沿 x。長方形與正方形相比，在相同 x 向彎曲下的截面慣性矩比為何？",
+    "options": [
+      "十六比一",
+      "二比一",
+      "一比四",
+      "四比一"
+    ],
+    "answer": 3,
+    "solution": "令正方形邊長為一個單位，維持相同面積且長短比四，可將長邊寫為兩個單位、短邊寫為半個單位。考慮長邊方向的水平彎曲時，對應慣性矩為短邊乘長邊三次方再除以十二，與正方形相比前面的尺寸乘積變成四倍。",
+    "explanation": "令正方形邊長為一個單位，維持相同面積且長短比四，可將長邊寫為兩個單位、短邊寫為半個單位。考慮長邊方向的水平彎曲時，對應慣性矩為短邊乘長邊三次方再除以十二，與正方形相比前面的尺寸乘積變成四倍。",
+    "optionExplanations": [
+      "把長短邊彼此比較的平方比誤當與原正方形比較",
+      "只取了等面積下長邊的放大倍數",
+      "是另個載入主向的大小關係",
+      "正確：同面積令長邊擴兩倍而短邊縮一半"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港科技大學：矩形壁樁全尺度水平載重試驗與方向效應",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/behavior-of-laterally-loaded-large-section-barrettes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3496",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3496,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜主軸剛度與斜向反應",
+    "question": "壁樁幾何長短比固定且材料相同，只將相似截面所有尺寸放大兩倍。若在同一均質假設下比較同主向彈性抗彎剛度，何者正確？",
+    "options": [
+      "變成四倍",
+      "變成十六倍",
+      "變成兩倍",
+      "變成八倍"
+    ],
+    "answer": 1,
+    "solution": "截面慣性矩可想成截面面積各小部分到中性軸的距離平方之加總。放大相似截面時，面積先放大四倍，所有距離平方也放大四倍，因此剛度變成十六倍。題目只比較截面彎曲性質，不以這個數字推算整根樁的土壤側向位移。",
+    "explanation": "截面慣性矩可想成截面面積各小部分到中性軸的距離平方之加總。放大相似截面時，面積先放大四倍，所有距離平方也放大四倍，因此剛度變成十六倍。題目只比較截面彎曲性質，不以這個數字推算整根樁的土壤側向位移。",
+    "optionExplanations": [
+      "只反映面積放大的量",
+      "正確：面積和距離平方均放大四倍",
+      "只反映邊長比例而非慣性矩",
+      "是只考慮彎曲截面深度的立方"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港科技大學：矩形壁樁全尺度水平載重試驗與方向效應",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/behavior-of-laterally-loaded-large-section-barrettes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3497",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3497,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜主軸剛度與斜向反應",
+    "question": "假想壁樁在一深度的彎矩分量繞 x、y 分別為 12、16 kN·m。截面兩主向抗彎剛度各為 24、64 MN·m²；求曲率向量大小，取約值。",
+    "options": [
+      "0.559 × 10⁻³ m⁻¹",
+      "0.227 × 10⁻³ m⁻¹",
+      "0.250 × 10⁻³ m⁻¹",
+      "0.750 × 10⁻³ m⁻¹"
+    ],
+    "answer": 0,
+    "solution": "按兩主軸各自除以剛度，且先把千牛頓和百萬牛頓統一成同一制式。曲率兩分量為千分之零點五與千分之零點二五每公尺。兩者在正交方向，不是代數直接加總；以平方和開根號，得到約千分之零點五五九每公尺。",
+    "explanation": "按兩主軸各自除以剛度，且先把千牛頓和百萬牛頓統一成同一制式。曲率兩分量為千分之零點五與千分之零點二五每公尺。兩者在正交方向，不是代數直接加總；以平方和開根號，得到約千分之零點五五九每公尺。",
+    "optionExplanations": [
+      "正確：分別換算兩正交分量再取長度",
+      "先合成彎矩再除以剛度總和不適用",
+      "將兩分量相減並捨去方向",
+      "直接相加絕對值，忽略正交"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港科技大學：矩形壁樁全尺度水平載重試驗與方向效應",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/behavior-of-laterally-loaded-large-section-barrettes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3498",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3498,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜主軸剛度與斜向反應",
+    "question": "同一壁樁測得長邊向小荷載較小位移。若換成不同深度各層土壤、且樁頭拘束也不同的場地，何者是合乎證據的解讀？",
+    "options": [
+      "截面剛度比可直接當作他地位移的反比",
+      "既有資料呈現該試驗邊界下的方向差異",
+      "只要截面方向相同，兩場地曲線便可重疊",
+      "原結果已說明方向差異全由土壤造成"
+    ],
+    "answer": 1,
+    "solution": "試驗同時包含樁身抗彎、周圍土壤對位移的抵抗以及樁頭邊界。觀察到方向差異可以作為該試體的比較依據，但不能將其中任一因素直接宣告成唯一原因。跨場址須分開比對截面、土層及量測和施力條件後才有可解釋性。",
+    "explanation": "試驗同時包含樁身抗彎、周圍土壤對位移的抵抗以及樁頭邊界。觀察到方向差異可以作為該試體的比較依據，但不能將其中任一因素直接宣告成唯一原因。跨場址須分開比對截面、土層及量測和施力條件後才有可解釋性。",
+    "optionExplanations": [
+      "截面剛度不包含土壤與邊界條件",
+      "正確：結論只覆蓋原本採用的條件與量測",
+      "其他場址仍有不可忽略的支持差異",
+      "截面本身具方向差異，不能排除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港科技大學：矩形壁樁全尺度水平載重試驗與方向效應",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/behavior-of-laterally-loaded-large-section-barrettes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3499",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3499,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜界面力與分布",
+    "question": "假想壁樁土槽資料整理為正面土壓合力 34 kN、各側壁切向合力 9 與 7 kN、樁底切向 5 kN，四者均沿同一方向抵抗水平力。該方向總土反力為何？",
+    "options": [
+      "34 kN",
+      "46 kN",
+      "50 kN",
+      "55 kN"
+    ],
+    "answer": 3,
+    "solution": "各面及底部是同一個樁體自由體上的作用來源，方向已約定都抵抗同一方向，故其分量可直接相加。正面與兩側合成五十千牛頓，再把底部切向五千牛頓納入得五十五。這只是題設的一次整體平衡，不把各項比例當成固定的材料常數。",
+    "explanation": "各面及底部是同一個樁體自由體上的作用來源，方向已約定都抵抗同一方向，故其分量可直接相加。正面與兩側合成五十千牛頓，再把底部切向五千牛頓納入得五十五。這只是題設的一次整體平衡，不把各項比例當成固定的材料常數。",
+    "optionExplanations": [
+      "把正面貢獻錯認成完整土反力",
+      "漏計其中一側壁的九千牛頓",
+      "只計三個立面漏掉底部",
+      "正確：各項是不同界面的同向反力，均須計入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Soils and Foundations：砂土中矩形剛性壁樁的水平載重試驗與數值分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038080626000776"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3500",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3500,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜界面力與分布",
+    "question": "假想壁樁沿 x 受水平力。面法向為 y 的側壁接觸資料中，平均法向應力 40 kPa、沿 x 的切應力 12 kPa，接觸面 3 m²。兩值若均勻，該單一側壁對 x 向反力大小為何？",
+    "options": [
+      "120 kN",
+      "156 kN",
+      "36 kN",
+      "84 kN"
+    ],
+    "answer": 2,
+    "solution": "接觸面雖在樁側，仍可因沿面切應力提供沿載入方向的力量。法向朝另一個正交方向，不能把法向應力的數值加入水平方向的對應分量。將沿題設方向的十二千帕乘面積三平方公尺，即為三十六千牛頓。",
+    "explanation": "接觸面雖在樁側，仍可因沿面切應力提供沿載入方向的力量。法向朝另一個正交方向，不能把法向應力的數值加入水平方向的對應分量。將沿題設方向的十二千帕乘面積三平方公尺，即為三十六千牛頓。",
+    "optionExplanations": [
+      "來自法向分量的乘積，屬正交向",
+      "把正交剪應力和法向應力直接相加",
+      "正確：只有沿受力向的切分量進入該式",
+      "法向與切向並非同線相反，不能相減"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Soils and Foundations：砂土中矩形剛性壁樁的水平載重試驗與數值分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038080626000776"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3501",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3501,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜界面力與分布",
+    "question": "假想壁樁某面水平壓力沿深度的分布為三角形，地表為零、至 3 m 深達 18 kPa；此面寬 2 m。該面每一深度的壓力都指向同一水平向，合力大小及作用深度為何？",
+    "options": [
+      "108 kN，在 2 m 深",
+      "36 kN，在 1 m 深",
+      "54 kN，在 2 m 深",
+      "54 kN，在 1.5 m 深"
+    ],
+    "answer": 2,
+    "solution": "壓力沿深度線性增加，先用三角形面積取得每單位面寬的水平力量，再乘二公尺面寬得到五十四千牛頓。力矩等效位置在三角形分布的形心，離強度為零端是全深的三分之二，所以是地表下二公尺。",
+    "explanation": "壓力沿深度線性增加，先用三角形面積取得每單位面寬的水平力量，再乘二公尺面寬得到五十四千牛頓。力矩等效位置在三角形分布的形心，離強度為零端是全深的三分之二，所以是地表下二公尺。",
+    "optionExplanations": [
+      "把底部壓力當作全深均布",
+      "合力與起算端的形心位置均不相符",
+      "正確：同時使用三角分布平均值與正確形心",
+      "將均布形心誤用在三角形上"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Soils and Foundations：砂土中矩形剛性壁樁的水平載重試驗與數值分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038080626000776"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3502",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3502,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜界面力與分布",
+    "question": "假想矩形壁樁分層模型中，兩處沿同一方向的反力，大小為 18 kN 與 30 kN，各作用於距樁頭 1 m 與 4 m。要保持合力及關於樁頭的彎矩，單力應置於何深？",
+    "options": [
+      "2.875 m",
+      "3.600 m",
+      "3.333 m",
+      "2.500 m"
+    ],
+    "answer": 0,
+    "solution": "先對原反力的作用點各自取矩，頭部力矩是十八乘一加三十乘四，即一百三十八千牛頓公尺。新合力為四十八千牛頓，力矩相等要求其深度等於總力矩除以合力。作用位置因較深反力較大，理應比兩個作用深度的算術中點更深。",
+    "explanation": "先對原反力的作用點各自取矩，頭部力矩是十八乘一加三十乘四，即一百三十八千牛頓公尺。新合力為四十八千牛頓，力矩相等要求其深度等於總力矩除以合力。作用位置因較深反力較大，理應比兩個作用深度的算術中點更深。",
+    "optionExplanations": [
+      "正確：各力乘力臂後相加再除四十八",
+      "比加權所得的作用點過深",
+      "不等於原來力矩除以總合力的值",
+      "只取兩深度的中點，沒有依力加權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Soils and Foundations：砂土中矩形剛性壁樁的水平載重試驗與數值分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038080626000776"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3503",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3503,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜界面力與分布",
+    "question": "壁樁模型報告列出同一側移下正面貢獻比固定。重新分析另一個側移點時，可直接沿用其分擔比例嗎？",
+    "options": [
+      "不能，須查另一位移下各介面反應",
+      "不能，應將正面反力一律忽略後再配",
+      "可以，因為圍繞的幾何面積沒有變",
+      "可以，整體平衡就唯一決定每面比例"
+    ],
+    "answer": 0,
+    "solution": "土壤正面反力、側壁切向反力與底部反力可能有不同的動員歷程。整體平衡只能限制合力，不能靠同一條平衡式得到每個來源的分攤。面積即使相同，壓力與切應力的變化仍可能不同，所以另一位移時依當時量測或模型重新判讀。",
+    "explanation": "土壤正面反力、側壁切向反力與底部反力可能有不同的動員歷程。整體平衡只能限制合力，不能靠同一條平衡式得到每個來源的分攤。面積即使相同，壓力與切應力的變化仍可能不同，所以另一位移時依當時量測或模型重新判讀。",
+    "optionExplanations": [
+      "正確：由各介面在指定變位的資料決定分擔",
+      "缺乏資料不等於該面沒有貢獻",
+      "面積固定不能約束壓力與切應力比例",
+      "總力的單一平衡式不能唯一解分量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Soils and Foundations：砂土中矩形剛性壁樁的水平載重試驗與數值分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038080626000776"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3504",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3504,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜界面力與分布",
+    "question": "理想壁樁土槽在相同頭部位移 6 mm 時，小模型總反力 18 kN，較大模型總反力 30 kN；僅比較這一觀測點的割線剛度。何者正確？",
+    "options": [
+      "較大模型為小模型的三分之二倍",
+      "較大模型為小模型的三分之五倍",
+      "較大模型割線剛度等於兩者反力平均",
+      "較大模型比小模型多十二千牛頓每毫米"
+    ],
+    "answer": 1,
+    "solution": "割線剛度的定義是從同一零點連到指定反力與位移座標的斜率，小模型為三，較大模型為五千牛頓每毫米。由於分母位移相同，兩剛度比例也等於兩反力的比例。但單點不能給出其他位移處的割線剛度或切線斜率。",
+    "explanation": "割線剛度的定義是從同一零點連到指定反力與位移座標的斜率，小模型為三，較大模型為五千牛頓每毫米。由於分母位移相同，兩剛度比例也等於兩反力的比例。但單點不能給出其他位移處的割線剛度或切線斜率。",
+    "optionExplanations": [
+      "大小比例與兩筆資料不符",
+      "正確：實際比為五除以三而非斜率之差",
+      "反力平均量綱並不是剛度",
+      "十二是反力差，除以位移才是剛度差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Soils and Foundations：砂土中矩形剛性壁樁的水平載重試驗與數值分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038080626000776"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3505",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3505,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜界面力與分布",
+    "question": "假想壁樁位移 4 mm 時正面及其他界面合力為 12 與 8 kN；位移 8 mm 時變成 18 與 22 kN。何者精確保留分攤與總力量的資訊？",
+    "options": [
+      "正面分率上升，因正面合力增加",
+      "正面分率下降，但正面合力增加",
+      "正面分率與正面合力都減少",
+      "正面分率固定，因總反力已增加"
+    ],
+    "answer": 1,
+    "solution": "分攤比例是分子合力除以當階段總合力。前一點為十二除二十，即六成；後一點為十八除四十，即四成五。正面合力由十二加到十八，卻因其他界面增加更快而使所占比例降低。把分攤與分力混在一起會給出相反趨勢。",
+    "explanation": "分攤比例是分子合力除以當階段總合力。前一點為十二除二十，即六成；後一點為十八除四十，即四成五。正面合力由十二加到十八，卻因其他界面增加更快而使所占比例降低。把分攤與分力混在一起會給出相反趨勢。",
+    "optionExplanations": [
+      "只看分子增加，忽略分母增幅",
+      "正確：分率與正面分力的變化方向確實不同",
+      "正面合力從十二增至十八，未減少",
+      "總反力增長不會自動固定界面比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Soils and Foundations：砂土中矩形剛性壁樁的水平載重試驗與數值分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038080626000776"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3506",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3506,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜界面力與分布",
+    "question": "有人用圓樁模型對比矩形壁樁，兩者截面面積都相同。若要就土體側向試驗建立合理比較，哪一項不應略過？",
+    "options": [
+      "將周邊力均視為同向正面壓力",
+      "只報截面面積，免再區分迎土方向",
+      "載入方向的迎土寬度與各面受力定義",
+      "只將圓樁直徑等同壁樁兩個主向寬度"
+    ],
+    "answer": 2,
+    "solution": "等截面面積控制的是一項幾何條件，並不控制面形、各方向的投影寬度或接觸面法線。比較時應報告和載入有關的幾何及反力定義，才知道差異可能來自哪裡。尤其是壁樁正面與側面反力概念不宜無條件套用到圓形面。",
+    "explanation": "等截面面積控制的是一項幾何條件，並不控制面形、各方向的投影寬度或接觸面法線。比較時應報告和載入有關的幾何及反力定義，才知道差異可能來自哪裡。尤其是壁樁正面與側面反力概念不宜無條件套用到圓形面。",
+    "optionExplanations": [
+      "面法向與剪切方向不同，不能混作同向",
+      "單一面積遺失重要方向資訊",
+      "正確：保留載入方向對接觸幾何的影響",
+      "一個圓直徑不能同時對應不同主向寬度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Soils and Foundations：砂土中矩形剛性壁樁的水平載重試驗與數值分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038080626000776"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3507",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3507,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜試驗讀值與證據界限",
+    "question": "假想壁樁試驗中，截面兩個對稱點相距 600 mm，量得軸向壓應變分別為 480、180 微應變。若平截面假設成立，該測線的曲率大小與中心壓應變為何？",
+    "options": [
+      "0.50 × 10⁻³ m⁻¹、330 微應變",
+      "1.00 × 10⁻³ m⁻¹、480 微應變",
+      "1.10 × 10⁻³ m⁻¹、330 微應變",
+      "0.50 × 10⁻³ m⁻¹、300 微應變"
+    ],
+    "answer": 0,
+    "solution": "平截面使沿測線的軸向應變在深度固定的截面上線性變化。中心壓應變是對稱兩讀值的平均，三百三十微應變；曲率是應變差三百微應變除以完整間距零點六公尺。曲率帶方向時另依座標，此處只問大小。",
+    "explanation": "平截面使沿測線的軸向應變在深度固定的截面上線性變化。中心壓應變是對稱兩讀值的平均，三百三十微應變；曲率是應變差三百微應變除以完整間距零點六公尺。曲率帶方向時另依座標，此處只問大小。",
+    "optionExplanations": [
+      "正確：平均取中心、差值除全間距各自對應物理量",
+      "誤用半間距並把單邊值當中心",
+      "把兩讀數相加後直接求梯度",
+      "將應變差當作中心應變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港科技大學：矩形壁樁全尺度水平載重試驗與方向效應",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/behavior-of-laterally-loaded-large-section-barrettes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3508",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3508,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜試驗讀值與證據界限",
+    "question": "假想壁樁用對稱應變計估算小荷載彎矩。兩表起始壓應變 30、20 微應變，載入後 160、50 微應變，距離 0.5 m，截面抗彎剛度 100 MN·m²。增量彎矩大小為何？",
+    "options": [
+      "20 kN·m",
+      "30 kN·m",
+      "40 kN·m",
+      "22 kN·m"
+    ],
+    "answer": 0,
+    "solution": "初始兩讀值已有不等，因此先分別以載入讀值減本表基準，取得一百三十與三十微應變。兩增量差一百微應變，除以全間距得到萬分之二每公尺，再乘剛度換算為二十千牛頓公尺。直接使用讀值會將初始差異錯算成載入效應。",
+    "explanation": "初始兩讀值已有不等，因此先分別以載入讀值減本表基準，取得一百三十與三十微應變。兩增量差一百微應變，除以全間距得到萬分之二每公尺，再乘剛度換算為二十千牛頓公尺。直接使用讀值會將初始差異錯算成載入效應。",
+    "optionExplanations": [
+      "正確：用兩表增量差求曲率，再乘指定剛度",
+      "三十不是用題設增量曲率和剛度的乘積",
+      "把全間距誤當半間距，數值倍增",
+      "未扣原始兩讀值的差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港科技大學：矩形壁樁全尺度水平載重試驗與方向效應",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/behavior-of-laterally-loaded-large-section-barrettes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3509",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3509,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜試驗讀值與證據界限",
+    "question": "壁樁水平試驗同一標靶的位移須相對穩定背景。樁頭表相對讀值在載入時增加 4.8 mm，但表的依附基座同向相對遠處座標移動 1.2 mm。樁頭對遠處的位移是多少？",
+    "options": [
+      "3.6 mm",
+      "4.8 mm",
+      "1.2 mm",
+      "6.0 mm"
+    ],
+    "answer": 3,
+    "solution": "表的讀值是樁頭相對於跟著移動的基座的差，並不是樁頭對遠處的直接座標。欲回到同一遠處基準，將樁頭對基座的正向位移加上基座對遠處的正向位移，兩者皆同號，故結果是六毫米。",
+    "explanation": "表的讀值是樁頭相對於跟著移動的基座的差，並不是樁頭對遠處的直接座標。欲回到同一遠處基準，將樁頭對基座的正向位移加上基座對遠處的正向位移，兩者皆同號，故結果是六毫米。",
+    "optionExplanations": [
+      "錯將已移動基座作為負位移",
+      "敘述中的儀表讀值未修正基座",
+      "只有基座漂移，不是樁頭絕對移動",
+      "正確：相對位移與同方向基座位移應相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港科技大學：矩形壁樁全尺度水平載重試驗與方向效應",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/behavior-of-laterally-loaded-large-section-barrettes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3510",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3510,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜試驗讀值與證據界限",
+    "question": "同一個壁樁試驗的水平力保持 40 kN，位移從到力後一分鐘的 5 mm 變成持力十分鐘的 8 mm。欲和另一試驗的「到力後一分鐘」割線剛度比較，該試驗應用哪一個值？",
+    "options": [
+      "5 kN/mm",
+      "0.125 mm/kN",
+      "13.3 kN/mm",
+      "8 kN/mm"
+    ],
+    "answer": 3,
+    "solution": "名義力相同但持力期間位移仍增加，故資料的讀取時間會影響由原點到該量測點的割線斜率。題目要求同一到力後一分鐘，就取四十千牛頓除以五毫米。不能使用十分鐘資料替代，也不能把同力下位移增量視作該割線的分母。",
+    "explanation": "名義力相同但持力期間位移仍增加，故資料的讀取時間會影響由原點到該量測點的割線斜率。題目要求同一到力後一分鐘，就取四十千牛頓除以五毫米。不能使用十分鐘資料替代，也不能把同力下位移增量視作該割線的分母。",
+    "optionExplanations": [
+      "使用持力十分鐘的位移作分母",
+      "這是短時點柔度而非剛度",
+      "誤將兩次讀值差當割線位移",
+      "正確：取同一讀值時窗的一分鐘位移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港科技大學：矩形壁樁全尺度水平載重試驗與方向效應",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/behavior-of-laterally-loaded-large-section-barrettes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3511",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3511,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜試驗讀值與證據界限",
+    "question": "假想壁樁水平力線與量測截面相差 0.5 m 高度。力為 24 kN；截面到施力點之間無其他水平外力。截面相較於就在施力點下方所多承受的彎矩大小為何？",
+    "options": [
+      "24 kN·m",
+      "48 kN·m",
+      "12 kN·m",
+      "12 kN"
+    ],
+    "answer": 2,
+    "solution": "將截面以上的樁頭段取成自由體，水平外力的作用線在截面外，會生成一個力矩。因題設無介於兩高度間的其他水平外力，兩截面因高度差造成的彎矩差等於水平力乘垂直力臂，並不是水平力自身加大。",
+    "explanation": "將截面以上的樁頭段取成自由體，水平外力的作用線在截面外，會生成一個力矩。因題設無介於兩高度間的其他水平外力，兩截面因高度差造成的彎矩差等於水平力乘垂直力臂，並不是水平力自身加大。",
+    "optionExplanations": [
+      "把二十四千牛頓直接寫成彎矩",
+      "除以力臂不符合轉矩定義",
+      "正確：兩截面的力臂差使彎矩差為二十四乘零點五",
+      "數值雖相同但單位是力而不是力矩"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港科技大學：矩形壁樁全尺度水平載重試驗與方向效應",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/behavior-of-laterally-loaded-large-section-barrettes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3512",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3512,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜試驗讀值與證據界限",
+    "question": "假想壁樁樁頭同高兩靶點在平面上相距 2.0 m，位於通過中心的 x 測線兩端；量得 y 向分別移動 2、6 mm。若量測區段維持剛體且轉角小，中心 y 平移及繞 z 轉角大小為何？",
+    "options": [
+      "2 mm、1 mrad",
+      "4 mm、2 mrad",
+      "4 mm、4 mrad",
+      "8 mm、2 mrad"
+    ],
+    "answer": 1,
+    "solution": "平移會使同高的兩個標靶有相同偏移，對稱布點使旋轉的相反分量可由平均抵銷。中心平移是四毫米；旋轉量需用位移差四毫米除以兩標靶的總間距二公尺，得到二毫弧度。這樣可避免將單點位移全當平移。",
+    "explanation": "平移會使同高的兩個標靶有相同偏移，對稱布點使旋轉的相反分量可由平均抵銷。中心平移是四毫米；旋轉量需用位移差四毫米除以兩標靶的總間距二公尺，得到二毫弧度。這樣可避免將單點位移全當平移。",
+    "optionExplanations": [
+      "把一個量測點誤視為中心，也錯算旋轉",
+      "正確：平均分離平移，兩端差值除完整基線得旋轉",
+      "轉角使用半基線卻同時用完整差值",
+      "將兩個讀值相加，少除以二"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港科技大學：矩形壁樁全尺度水平載重試驗與方向效應",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/behavior-of-laterally-loaded-large-section-barrettes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3513",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3513,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜試驗讀值與證據界限",
+    "question": "壁樁土槽研究同時列出實驗樁頭反力與數值模型預估的局部土壓分布。兩者畫在同圖時，哪種註解最不誤導？",
+    "options": [
+      "將局部面壓註記為反力儀器的直接原始讀值",
+      "宣告樁頭曲線接近即驗證每一面壓分布",
+      "說明模型所算所有分量均與反力各自獨立量測",
+      "標明反力量測、土壓推估各自的觀測邊界"
+    ],
+    "answer": 3,
+    "solution": "樁頭量測和局部界面壓力不是同一種證據。相同或近似的合力可能由不同的空間壓力分布產生，因此吻合樁頭曲線不表示每一處面壓都正確。將試驗直接量測與模型推估分開標示，可以避免把全局的比對誤作局部分布的交叉驗證。",
+    "explanation": "樁頭量測和局部界面壓力不是同一種證據。相同或近似的合力可能由不同的空間壓力分布產生，因此吻合樁頭曲線不表示每一處面壓都正確。將試驗直接量測與模型推估分開標示，可以避免把全局的比對誤作局部分布的交叉驗證。",
+    "optionExplanations": [
+      "未在該點裝儀器不能稱其為直接量測",
+      "整體曲線接近不會自動辨別局部解",
+      "用模型分量冒充獨立的量測結果",
+      "正確：區分直接觀測及模型推估，不能混稱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Soils and Foundations：砂土中矩形剛性壁樁的水平載重試驗與數值分析",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0038080626000776"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3514",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3514,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形壁樁側向行為｜試驗讀值與證據界限",
+    "question": "假想壁樁兩方向土槽試驗都採相同施力控制，第一次零點時 y 向有 0.4 mm 儀表偏置，後續各步不漂移。研究者欲比較加載 10 到 20 kN 間的增量割線斜率，如何處理？",
+    "options": [
+      "在各方向用同一表的兩點位移差求斜率",
+      "先取兩方向的位移平均，再乘共同力差",
+      "因有偏置便不可比較任何區間的反應",
+      "將兩點各自位移加 0.4 mm，再相加求斜率"
+    ],
+    "answer": 0,
+    "solution": "兩個相同儀表取得的同向位移在取差時，固定附加的讀值偏置會相消。用兩級力的差除以各自所測得的位移差，即為指定區間增量斜率。若偏置在不同荷載點會改變，這個抵銷就不成立，但題目已明示沒有漂移。",
+    "explanation": "兩個相同儀表取得的同向位移在取差時，固定附加的讀值偏置會相消。用兩級力的差除以各自所測得的位移差，即為指定區間增量斜率。若偏置在不同荷載點會改變，這個抵銷就不成立，但題目已明示沒有漂移。",
+    "optionExplanations": [
+      "正確：同一表的固定偏置不影響兩點差值",
+      "兩方向資料不能先平均且剛度是商而非乘積",
+      "固定零點偏差與載入過程漂移不可混同",
+      "相加讀數不是區間內的位移改變量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港科技大學：矩形壁樁全尺度水平載重試驗與方向效應",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/behavior-of-laterally-loaded-large-section-barrettes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
