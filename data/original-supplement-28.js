@@ -11131,5 +11131,3805 @@ if (typeof originalBank !== "undefined" && originalBank.length === 18441) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5224",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5224,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：簷面與簷底介面",
+    "question": "Ekena PVC 山牆花飾樣板把它畫成直接貼在最外側簷面板正面。依該廠圖說的常見配置，要怎麼更正剖面？",
+    "options": [
+      "放到簷面板上方，夾在屋面 finish 與簷口外緣間",
+      "放到山牆內側牆面，將簷底板與花飾切成兩段",
+      "放到簷面板下方且緊鄰其後，與簷底板形成安裝介面",
+      "放到簷面板外側且與外滴水邊齊，再直接貼正面"
+    ],
+    "answer": 2,
+    "solution": "這個產品的原廠說明把一般花飾放在簷面板下方且緊靠其後，並以簷底板作指定就位介面。簷面板較外突不等於必須正面貼花飾；圖面應把前後和上下關係都畫出來，避免現場只按立面外形把最外側板誤判為安裝面。",
+    "explanation": "這個產品的原廠說明把一般花飾放在簷面板下方且緊靠其後，並以簷底板作指定就位介面。簷面板較外突不等於必須正面貼花飾；圖面應把前後和上下關係都畫出來，避免現場只按立面外形把最外側板誤判為安裝面。",
+    "optionExplanations": [
+      "屋面表層不是本花飾安裝介面",
+      "把簷口懸飾錯畫成貼牆構造",
+      "正確：符合原廠指明的簷底及簷面前後關係",
+      "將裝飾件錯放到最外側簷面板正面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena PVC 山牆花飾安裝說明",
+        "url": "https://cdn.ekenamillwork.com/pdf/installation/GPP.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5225",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5225,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：模型開口確認",
+    "question": "鏤空 PVC 山牆花飾的外框已放入立面樣板。送審剖面在所有背面甚至不接觸簷底的局部都標同量黏料。照 Ekena 實體裝飾件說明，應先核對何處？",
+    "options": [
+      "以外輪廓四角為準，真正長邊接觸面全部跳過",
+      "以外輪廓所包面積為準，開放孔洞旁也同量",
+      "試放確認貼合面，只標接觸範圍",
+      "以視線見得到的正面為準，背面維持沒有黏料"
+    ],
+    "answer": 2,
+    "solution": "同件花飾的背部不一定每一處都能直接貼到固定面，尤其有透空紋樣時更需要先標定真實貼合區。來源要求黏料只施在會接觸安裝面的部位，配合所列緊固方式使用；視覺投影的整面大小並不是實際接觸面的替代量。",
+    "explanation": "同件花飾的背部不一定每一處都能直接貼到固定面，尤其有透空紋樣時更需要先標定真實貼合區。來源要求黏料只施在會接觸安裝面的部位，配合所列緊固方式使用；視覺投影的整面大小並不是實際接觸面的替代量。",
+    "optionExplanations": [
+      "只有四角不一定代表真正接觸面",
+      "投影會計入並未接觸的部位",
+      "正確：由實際相交界面指定局部材料",
+      "正面不是貼到簷底板的施工面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena PVC 山牆花飾安裝說明",
+        "url": "https://cdn.ekenamillwork.com/pdf/installation/GPP.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5226",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5226,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：定位線先於封遮",
+    "question": "兩樁尺寸相同的山牆花飾正面看似對稱，試裝確認一側靠尺需要上提。工班打算先用固定件定位，再靠補土遮住偏差。手冊適當工序為何？",
+    "options": [
+      "先畫外部輪廓，未試合即可正式定位",
+      "等所有飾件固定後才量雙側，平移靠補土",
+      "先試放並標位置線，確認後再正式就位",
+      "把第一件當成第二件固定孔基準，不另試放"
+    ],
+    "answer": 2,
+    "solution": "原廠要求先手持試放、選好位置並做記號，正式安裝才把記號當作定位依據。補土能處理適當表面瑕疵，不能讓已固住的整件回到核准位置。將定位檢查提前，可把安裝面差異留在能調整的階段，而非用表面材料隱藏偏差。",
+    "explanation": "原廠要求先手持試放、選好位置並做記號，正式安裝才把記號當作定位依據。補土能處理適當表面瑕疵，不能讓已固住的整件回到核准位置。將定位檢查提前，可把安裝面差異留在能調整的階段，而非用表面材料隱藏偏差。",
+    "optionExplanations": [
+      "圖形輪廓未檢查實際貼合",
+      "補土不能真正移動飾件",
+      "正確：定位可在固定前複核並更正",
+      "另一件不能證明現場介面相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena PVC 山牆花飾安裝說明",
+        "url": "https://cdn.ekenamillwork.com/pdf/installation/GPP.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5227",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5227,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：托架分型",
+    "question": "同一正立面收貨到的是背面有口、可套入木墊塊的 Ekena PVC 裝飾托架。領班套用實心型細節，將它畫成實體料正面上固定。哪一機制符合中空型手冊？",
+    "options": [
+      "對準背槽套入墊塊，再固定側面",
+      "先把背槽補平，利用兩側仿木紋作黏貼定位",
+      "將木墊塊移到造型部件外面，由正面壓住",
+      "不用墊塊，正面補幾顆螺絲即可等同實心型"
+    ],
+    "answer": 0,
+    "solution": "原廠明分有中空通道和實心兩種裝飾托架。中空件的裝設介面是一段先就位的墊塊，造型段將後槽套在墊塊上再從側邊接合。若套用實心件圖，不但顛倒支件落位關係，還會使到料時特意留出的背槽沒有相應界面可查。",
+    "explanation": "原廠明分有中空通道和實心兩種裝飾托架。中空件的裝設介面是一段先就位的墊塊，造型段將後槽套在墊塊上再從側邊接合。若套用實心件圖，不但顛倒支件落位關係，還會使到料時特意留出的背槽沒有相應界面可查。",
+    "optionExplanations": [
+      "正確：符合可套墊塊的空槽構造",
+      "填槽任意改變原有裝設界面",
+      "外壓不是手冊所示的內套接合",
+      "實心型工法不應直接代替空槽型"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena PVC 山牆裝飾托架安裝說明",
+        "url": "https://cdn.ekenamillwork.com/pdf/installation/GBP.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5228",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5228,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：槽內配合樣驗",
+    "question": "空心山牆飾件試套後沿斜面方向有明顯側晃，但正面可能被塗裝遮住。依 Ekena 要先查哪個未封閉介面？",
+    "options": [
+      "查墊塊是否吻合背槽及圖定截面",
+      "飾件面是否可兩頭先勾住以替代背槽配合",
+      "露出的山牆花紋是否可完全蓋過斜向間隙",
+      "最後一道漆是否改成較深色以使側晃不顯眼"
+    ],
+    "answer": 0,
+    "solution": "原廠中空做法要求木墊塊在飾件後方通道內貼合。若側晃出現在套合時，應先核對槽形、木塊相合性與安裝詳圖，再決定是否能接受；表面顏色和花紋遮住的是視線，不能讓內部有游移的介面變成已貼合。",
+    "explanation": "原廠中空做法要求木墊塊在飾件後方通道內貼合。若側晃出現在套合時，應先核對槽形、木塊相合性與安裝詳圖，再決定是否能接受；表面顏色和花紋遮住的是視線，不能讓內部有游移的介面變成已貼合。",
+    "optionExplanations": [
+      "正確：直接檢查原廠所列背槽配合",
+      "外側掛住未證明後槽貼合",
+      "遮住間隙只是改變可見性",
+      "改顏色不會改善套接"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena PVC 山牆裝飾托架安裝說明",
+        "url": "https://cdn.ekenamillwork.com/pdf/installation/GBP.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5229",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5229,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：固定坡比計算",
+    "question": "Ekena Athens 固定 7/12 坡比飾件的寬度可滿足位置。現場單側從基準線水平走 48 英吋，垂直上升 28 英吋。只就坡比判斷哪個正確？",
+    "options": [
+      "現場為 6/12，與該件差一個十二分單位",
+      "現場為 7/24，須換同系列較平緩版本",
+      "現場為 7/12，可續查其餘輪廓及介面",
+      "現場為 8/12，須選比該件更陡的版本"
+    ],
+    "answer": 2,
+    "solution": "坡比是垂直升高對同一段的水平行程，不用斜邊也不用整面跨距。以四十八作分母，把二十八比四十八同除四，得到七比十二，所以這一項與產品標示一致。不過是否可裝仍需另核對寬、高、背面配置與實際安裝介面。",
+    "explanation": "坡比是垂直升高對同一段的水平行程，不用斜邊也不用整面跨距。以四十八作分母，把二十八比四十八同除四，得到七比十二，所以這一項與產品標示一致。不過是否可裝仍需另核對寬、高、背面配置與實際安裝介面。",
+    "optionExplanations": [
+      "一半坡比只有在升高為二十四成立",
+      "把分母加倍錯用了全跨概念",
+      "正確：依上升量與水平行程同時化簡",
+      "斜率比八比十二小"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena Athens 固定坡比山牆花飾原廠產品頁",
+        "url": "https://www.ekenamillwork.com/Ekena-Millwork-Exterior-Millwork-GPP036X011X100ATH"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5230",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5230,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：雙折面不得強迫對稱",
+    "question": "一面既有山牆左右坡比實測不同，承包商要求把向左右對稱的成型飾件硬轉到其中一側貼合。該固定坡比產品的查核結論是？",
+    "options": [
+      "兩側分別量坡，必要時另選適配件",
+      "取兩側坡比平均，對稱預製件就能與兩側同時貼合",
+      "用過寬成品跨兩側屋面，厚度足就能吸收角差",
+      "以主入口可見側坡度為準，同系列另一側不另檢"
+    ],
+    "answer": 0,
+    "solution": "固定坡比的型號有既定外形，對稱件旋轉只改方位，不會改變兩支斜臂之間的夾角。若左右現場條件不同，單側取值、平均斜率或增加板厚都不能證明原本兩側貼合；應依實測另選有核准加工方式或能配合不對稱輪廓的飾件。",
+    "explanation": "固定坡比的型號有既定外形，對稱件旋轉只改方位，不會改變兩支斜臂之間的夾角。若左右現場條件不同，單側取值、平均斜率或增加板厚都不能證明原本兩側貼合；應依實測另選有核准加工方式或能配合不對稱輪廓的飾件。",
+    "optionExplanations": [
+      "正確：同時考慮固定件幾何及左右現況",
+      "平均會丟掉各側斜率",
+      "增加寬厚不是變更兩臂夾角",
+      "只看一側無法證明另一側介面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena Athens 固定坡比山牆花飾原廠產品頁",
+        "url": "https://www.ekenamillwork.com/Ekena-Millwork-Exterior-Millwork-GPP036X011X100ATH"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5231",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5231,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：功能與飾紋界線",
+    "question": "訂貨表中 Fypon 實心裝飾百葉正面具有斜葉紋樣。工班打算將它當機電圖註記的既有通風道出口。最適當的審查結論？",
+    "options": [
+      "只要上牆後朝向北面，就可按葉片角度通風",
+      "若背部另加細網，原先閉合葉紋便已有進風量",
+      "不改型號，把實心件放在空腔上即可當出風口",
+      "僅可視作外觀件，不能以百葉紋樣證明通風"
+    ],
+    "answer": 3,
+    "solution": "原廠的裝飾型是實心的一體式件，表面斜葉紋樣不構成可以讓氣流通過的孔；可通風型是另一個產品分類。安裝或審圖時要把立面外觀和機電連通驗證分開，不能讓一個只有浮雕外觀的成品填補需要通風的圖面要求。",
+    "explanation": "原廠的裝飾型是實心的一體式件，表面斜葉紋樣不構成可以讓氣流通過的孔；可通風型是另一個產品分類。安裝或審圖時要把立面外觀和機電連通驗證分開，不能讓一個只有浮雕外觀的成品填補需要通風的圖面要求。",
+    "optionExplanations": [
+      "朝向不能把實心片變成有孔",
+      "網片不會在實心飾件上建立通道",
+      "空腔前方仍被實心件封住",
+      "正確：裝飾外觀不等於連通開口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fypon 裝飾型與可通風型百葉原廠說明",
+        "url": "https://fypon.com/pages/louvers-gable-vents"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5232",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5232,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：裝飾用途的圖面註記",
+    "question": "結構與外裝圖檢討時，畫圖員把 Ekena PVC 山牆飾件的名稱「托架」視為可承接獨立簷口構材。宜怎麼改備註？",
+    "options": [
+      "註明實心款可承重、中空型才是裝飾",
+      "註明裝飾、不作支承",
+      "註明兩腳接在屋簷便能代替簷口構材",
+      "註明有背部木墊塊就可接收簷板載重"
+    ],
+    "answer": 1,
+    "solution": "製造商的 PVC 托架說明明列裝飾用途而非承重。它可以有讓自己就位的固定界面，但那不是為了傳遞屋頂或簷板外加荷載的構件；結構詳圖應維持既定獨立支承，不能以部件的外觀名稱、實心截面或附有木墊塊來更改用途。",
+    "explanation": "製造商的 PVC 托架說明明列裝飾用途而非承重。它可以有讓自己就位的固定界面，但那不是為了傳遞屋頂或簷板外加荷載的構件；結構詳圖應維持既定獨立支承，不能以部件的外觀名稱、實心截面或附有木墊塊來更改用途。",
+    "optionExplanations": [
+      "原廠不因實心型就允許承重",
+      "正確：與原廠對本品功能限制一致",
+      "接觸兩點也未改變產品用途",
+      "墊塊是飾件固定介面而非簷口承載證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena PVC 山牆裝飾托架安裝說明",
+        "url": "https://cdn.ekenamillwork.com/pdf/installation/GBP.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5233",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5233,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：配套件到場清點",
+    "question": "五座山牆各訂一套 Fypon GPK100，收貨查同一批共有 28 個應計入套件的飾件分片，不計螺件。有多少分片尚未齊？",
+    "options": [
+      "2 片",
+      "3 片",
+      "0 片",
+      "5 片"
+    ],
+    "answer": 0,
+    "solution": "原廠型錄此款每套以六個飾件分片發貨，一套不是一整件先組好。五座需三十片，現場只找到二十八片，缺兩片；仍須由包裝清單或分片形狀識別缺件種類，分片總數查得到差異，但不證明不同片都能交替頂用。",
+    "explanation": "原廠型錄此款每套以六個飾件分片發貨，一套不是一整件先組好。五座需三十片，現場只找到二十八片，缺兩片；仍須由包裝清單或分片形狀識別缺件種類，分片總數查得到差異，但不證明不同片都能交替頂用。",
+    "optionExplanations": [
+      "正確：五乘六為三十，再減二十八得二",
+      "三不是清點所得差數",
+      "把箱數或套數誤當成分片完整證明",
+      "少片數與計畫有五套無直接等同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fypon 2026 原廠全產品型錄，山牆花飾第 165 頁",
+        "url": "https://s3.us-east-1.amazonaws.com/cdn02.prod.aws.reeb.com/files/vendor/fypon/2026-Fypon-Full-Line-Catalog.pdf#page=165"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5234",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5234,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：坡比調整範圍",
+    "question": "四個山牆候選試區的實測坡比依次為 5/12、9/12、13/12、14/12。只比較 2026 Fypon GPK100 原廠列出的可調坡比，哪個候選符合？",
+    "options": [
+      "5/12 試區",
+      "9/12 試區",
+      "13/12 試區",
+      "14/12 試區"
+    ],
+    "answer": 1,
+    "solution": "型錄為這個可裁組的基本套件列自六比十二到十二比十二的調整範圍。四個候選中，九比十二在範圍以內，另外三個分別太緩或太陡。這只代表坡比條件可續審，並不替代對開口尺寸、完整分片及現場安裝介面的其他檢查。",
+    "explanation": "型錄為這個可裁組的基本套件列自六比十二到十二比十二的調整範圍。四個候選中，九比十二在範圍以內，另外三個分別太緩或太陡。這只代表坡比條件可續審，並不替代對開口尺寸、完整分片及現場安裝介面的其他檢查。",
+    "optionExplanations": [
+      "低於原廠所列最緩坡比",
+      "正確：此候選夾在下限與上限之間",
+      "高於原廠所列最陡坡比",
+      "此處更超出最陡坡比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fypon 2026 原廠全產品型錄，山牆花飾第 165 頁",
+        "url": "https://s3.us-east-1.amazonaws.com/cdn02.prod.aws.reeb.com/files/vendor/fypon/2026-Fypon-Full-Line-Catalog.pdf#page=165"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5235",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5235,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：GPK 零件與工序交付",
+    "question": "GPK100 採購單一欄是「原廠供應」，下一欄是「待承包商處理」。按原廠型錄，哪種交付註記正確？",
+    "options": [
+      "供應單側預製件；另一半一律現場由散板仿造",
+      "供應完整合體成品；現場只塗外表照輪廓貼",
+      "供應空盒模板；跟隨表格坡比自製全套花飾",
+      "供應分片與五金說明；現場修配、組裝列工項"
+    ],
+    "answer": 3,
+    "solution": "可調式套件的出貨描述含分片、安裝五金和說明，型錄同時明列需要現場修配與組裝。備標若把它寫成可調而且完全組好的整件，會漏掉試組、現場尺寸決定和修配驗收；供貨齊全與現場製作完成應分別確認。",
+    "explanation": "可調式套件的出貨描述含分片、安裝五金和說明，型錄同時明列需要現場修配與組裝。備標若把它寫成可調而且完全組好的整件，會漏掉試組、現場尺寸決定和修配驗收；供貨齊全與現場製作完成應分別確認。",
+    "optionExplanations": [
+      "兩側散板仿作不是這組供料內容",
+      "原廠並未說是免組配整件",
+      "不是只賣一張模板或空盒",
+      "正確：同時反映套裝供料和現地組配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fypon 2026 原廠全產品型錄，山牆花飾第 165 頁",
+        "url": "https://s3.us-east-1.amazonaws.com/cdn02.prod.aws.reeb.com/files/vendor/fypon/2026-Fypon-Full-Line-Catalog.pdf#page=165"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5236",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5236,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：山牆飾件型錄高寬作用",
+    "question": "比對 Fypon 2026 原廠 GPK100 立面型錄標註與建築圖，審查員把 96 英吋視為每一側從中心到端點。怎麼更正？",
+    "options": [
+      "96 英吋是左右單邊長，各可從中心量起",
+      "96 英吋是圖示 A 底部全寬，不是單邊量度",
+      "96 英吋是板厚，不能用於立面寬度",
+      "96 英吋是圖示 B 整體高，只需核對屋脊"
+    ],
+    "answer": 1,
+    "solution": "原廠圖表把底寬、整體高度和厚度分欄，九十六英吋對應 A 的底部全寬，不能乘二當作整件面寬。核對開口或中心留位時要先辨識標註的起迄點，例如投影寬與沿斜臂實長也不是同一個尺寸。",
+    "explanation": "原廠圖表把底寬、整體高度和厚度分欄，九十六英吋對應 A 的底部全寬，不能乘二當作整件面寬。核對開口或中心留位時要先辨識標註的起迄點，例如投影寬與沿斜臂實長也不是同一個尺寸。",
+    "optionExplanations": [
+      "把左右全寬誤作半寬",
+      "正確：辨對 A 的標示與左右兩端",
+      "板厚另有獨立欄位",
+      "B 是另外的整體高度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fypon 2026 原廠全產品型錄，山牆花飾第 165 頁",
+        "url": "https://s3.us-east-1.amazonaws.com/cdn02.prod.aws.reeb.com/files/vendor/fypon/2026-Fypon-Full-Line-Catalog.pdf#page=165"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5237",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5237,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：異套件版本的尺寸爭議",
+    "question": "同一 GPK100 搜尋結果有舊型錄的 51-5/8 英吋高和 2026 型錄的 48 英吋高。現場要靠尺寸確認是否碰到屋簷，應如何管理？",
+    "options": [
+      "取二數平均當通用高度，不必詢證批次",
+      "比對當批核准製造圖及實物後放樣",
+      "用現場平均簷高反推廠商應交哪一款尺寸",
+      "一律用較低的高度，永遠當作安全淨空"
+    ],
+    "answer": 1,
+    "solution": "同一代碼在兩份不同年份的原廠型錄中出現兩種高度時，不能任意把其中一個數當成所有產品的唯一值。應對照核准送審版本、訂購來源、製造尺寸和實際試放記錄，確認爭議才放樣；取平均或選有利數據都無法保證交付件合用。",
+    "explanation": "同一代碼在兩份不同年份的原廠型錄中出現兩種高度時，不能任意把其中一個數當成所有產品的唯一值。應對照核准送審版本、訂購來源、製造尺寸和實際試放記錄，確認爭議才放樣；取平均或選有利數據都無法保證交付件合用。",
+    "optionExplanations": [
+      "平均值不屬任何已列規格",
+      "正確：核實版本和當批實物才能解除幾何不確定",
+      "簷高無法證明交貨飾件尺寸",
+      "較低值會低估可能的碰撞"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fypon 2026 原廠全產品型錄，山牆花飾第 165 頁",
+        "url": "https://s3.us-east-1.amazonaws.com/cdn02.prod.aws.reeb.com/files/vendor/fypon/2026-Fypon-Full-Line-Catalog.pdf#page=165"
+      },
+      {
+        "title": "Fypon GPK100 原廠訂貨頁（與年度型錄另行核對）",
+        "url": "https://fypon.com/products/gable-pediment-basic-system?variant=29365034123357"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5238",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5238,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：濕面先暫停",
+    "question": "Signature Urethane 百葉飾件到場，牆與飾件背都已擦掉浮塵，但牆面仍有雨後濕痕。原廠程序放行前還要確認什麼？",
+    "options": [
+      "只要飾件正面乾，牆面潮濕不影響接合",
+      "牆面及飾件背面都完全乾燥，再照標記安裝",
+      "在潮濕牆面先點膠定位，正式固定自然會乾",
+      "只需牆面乾燥，背面沾水可由塗料吸收"
+    ],
+    "answer": 1,
+    "solution": "此飾件的說明將清除牆面與背面灰塵同時列出，還另要求兩面都完全乾燥再安裝。清潔不代表水分已消失；雨後只看正面或期待封閉後自己乾，均不能證明真實接合面達到製造商的施作前條件。",
+    "explanation": "此飾件的說明將清除牆面與背面灰塵同時列出，還另要求兩面都完全乾燥再安裝。清潔不代表水分已消失；雨後只看正面或期待封閉後自己乾，均不能證明真實接合面達到製造商的施作前條件。",
+    "optionExplanations": [
+      "看得到的正面不是膠接面",
+      "正確：同時滿足兩個相對接合面乾燥",
+      "膠點先封住的做法未符合先確認乾燥",
+      "背面也是明列的準備項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena Signature Urethane 山牆百葉安裝說明",
+        "url": "https://cdn.ekenamillwork.com/pdf/installation/GVS_Installation.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5239",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5239,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：正面朝下的臨放",
+    "question": "按 Ekena GVUR 裝飾百葉鬆件檢查背緣，必須暫時正面向下。現場應在哪種表面上翻放？",
+    "options": [
+      "乾淨的粗面地板，靠粗糙度使零件不動",
+      "固定件散放的工作桌，讓螺頭頂起裝飾面",
+      "乾淨柔軟的支承面，不刮傷或壓壞浮雕",
+      "裸露混凝土，翻放後再磨平任何外傷"
+    ],
+    "answer": 2,
+    "solution": "加工要接近背緣，所以飾件會短暫翻面，而外觀凸紋這時變成接觸點。原廠明列須置於不會刮傷或壓凹細節的柔軟表面，不宜把鏤空、凸邊或漆面任意壓在硬料與凸出的零件上，事後砂磨也可能讓紋樣失真。",
+    "explanation": "加工要接近背緣，所以飾件會短暫翻面，而外觀凸紋這時變成接觸點。原廠明列須置於不會刮傷或壓凹細節的柔軟表面，不宜把鏤空、凸邊或漆面任意壓在硬料與凸出的零件上，事後砂磨也可能讓紋樣失真。",
+    "optionExplanations": [
+      "粗面仍有磨傷風險",
+      "突出螺頭會集中接觸",
+      "正確：能在看背面時同時保護面紋",
+      "先傷後磨不是手冊允許的保護"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena 山牆百葉飾件安裝說明 GVUR",
+        "url": "https://cdn.ekenamillwork.com/pdf/installation/GVUR.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5240",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5240,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：飾面局部溢膠",
+    "question": "指定 Ekena GVUR 山牆裝飾百葉推貼後，外周只有幾處溢料、另外一處仍有局部空隙。依原廠工法先核對什麼？",
+    "options": [
+      "只封較大的間隙，小處全以底漆覆過",
+      "讓溢料全部硬化再整圈用塗料遮蔽",
+      "平整溢料與局部補隙，並擦去多餘外露料",
+      "將外周溢料清到後側，餘隙保留為通風道"
+    ],
+    "answer": 2,
+    "solution": "原廠把壓貼造成的局部溢料、外周仍不足的縫以及多餘外露料分開處理。依說明需要修整溢縫、必要時補縫，並擦去多餘材料；若把全部留到硬化再遮蓋，可能既沒有補到缺處又留下凸紋，不等於完成收面。",
+    "explanation": "原廠把壓貼造成的局部溢料、外周仍不足的縫以及多餘外露料分開處理。依說明需要修整溢縫、必要時補縫，並擦去多餘材料；若把全部留到硬化再遮蓋，可能既沒有補到缺處又留下凸紋，不等於完成收面。",
+    "optionExplanations": [
+      "底漆不是用來填補裝配空隙",
+      "只遮蔽不能保證接縫平順",
+      "正確：兼顧多餘與不足的兩種狀況",
+      "裝飾件周邊缺隙不是設計通風路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena 山牆百葉飾件安裝說明 GVUR",
+        "url": "https://cdn.ekenamillwork.com/pdf/installation/GVUR.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5241",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5241,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：凹槽非照圖挖牆",
+    "question": "Ekena PVC 裝飾百葉的施工圖中有兩個流程標題。有人抄到功能型的牆體開口工序，但本案已批准的只是無通風需求的貼飾。查核意見為何？",
+    "options": [
+      "貼飾先裝，再從後面把所有阻隔拆出",
+      "用既有牆的完整洞口作定位孔而不核型號",
+      "保留開牆工序，因為外觀看起來是百葉",
+      "按裝飾型貼面，不開牆"
+    ],
+    "answer": 3,
+    "solution": "同一份原廠安裝說明分別表示功能型與裝飾型，前者涉及專門的開口，後者的示意為貼裝牆面。已核准的純裝飾工作，不應因讀到同冊另一類流程就擴大拆改原牆；如有另案通風需求，應回設計與採購重新確認。",
+    "explanation": "同一份原廠安裝說明分別表示功能型與裝飾型，前者涉及專門的開口，後者的示意為貼裝牆面。已核准的純裝飾工作，不應因讀到同冊另一類流程就擴大拆改原牆；如有另案通風需求，應回設計與採購重新確認。",
+    "optionExplanations": [
+      "先貼再拆仍是未授權的開口變更",
+      "既有洞口也無法代替型號及功能核准",
+      "百葉外觀不足以支持開牆工作",
+      "正確：正確辨認同一手冊兩條不同流程"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena PVC 山牆百葉安裝說明 GVP（裝飾型作法）",
+        "url": "https://cdn.ekenamillwork.com/pdf/installation/GVP.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5242",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5242,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：表面補點的工序功能",
+    "question": "已按圖固定的 Ekena 實體聚氨酯花飾，固定點補料仍高出浮雕表面。工班只把花飾重塗一遍就送驗。手冊對此狀況的合理核對為何？",
+    "options": [
+      "整平補料高點，再查補漆銜接",
+      "用透明漆直接封住凸點，將補料列作永久裝飾紋",
+      "重新改造未碰到固定點的原雕紋，使凸點看似相同",
+      "不修補點而加厚整件塗膜，讓色一致就可放行"
+    ],
+    "answer": 0,
+    "solution": "原廠在實體款說明中把固定孔填補、修整與局部補飾分成相接的工序。若補料已有凸點，塗成相同顏色只能改善顏色差，不能恢復輪廓原來的平順。查驗應先核對補點本身是否與相鄰表面協調，再做必要的補漆。",
+    "explanation": "原廠在實體款說明中把固定孔填補、修整與局部補飾分成相接的工序。若補料已有凸點，塗成相同顏色只能改善顏色差，不能恢復輪廓原來的平順。查驗應先核對補點本身是否與相鄰表面協調，再做必要的補漆。",
+    "optionExplanations": [
+      "正確：形貌與顏色依順序分別處理",
+      "透明漆會保留凸點而非修整",
+      "改雕紋傷害既定成品",
+      "塗膜厚薄無法適當消除局部高點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena Signature Urethane 山牆花飾原廠安裝說明",
+        "url": "https://cdn.ekenamillwork.com/pdf/installation/GPS_Installation.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5243",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5243,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：PVC 深色面層版本",
+    "question": "Ekena PVC 花飾核准色的明度反射值文件為 50。工班提出一般高反射淺色採用的同一乳膠漆系列，沒有此深色配方的 PVC 專用資料。依手冊應如何查驗？",
+    "options": [
+      "以色票肉眼接近為準，反射值與塗料特性不需查",
+      "先核對專為 PVC 深色適用且具反熱特性的塗料",
+      "用同系列即可，不需查反熱配方或 PVC 適用性",
+      "把塗層加厚，反射值較低時不用換材料"
+    ],
+    "answer": 1,
+    "solution": "說明不把所有顏色當成相同施工條件。數值五十落在文件說的較深色範圍，應依原廠指向具反熱特性且明列用於這類基材的配方，並核准樣板。顏色看起來接近，不能代替塗料對特定基材和使用條件的產品證據。",
+    "explanation": "說明不把所有顏色當成相同施工條件。數值五十落在文件說的較深色範圍，應依原廠指向具反熱特性且明列用於這類基材的配方，並核准樣板。顏色看起來接近，不能代替塗料對特定基材和使用條件的產品證據。",
+    "optionExplanations": [
+      "色樣相近不能確認技術適用性",
+      "正確：同時核對深色反熱與基材相容條件",
+      "忽略手冊對深色的特定配方要求",
+      "加厚不證明具有該配方特性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena PVC 山牆花飾安裝說明",
+        "url": "https://cdn.ekenamillwork.com/pdf/installation/GPP.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5244",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5244,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：形似預塗仍待面飾",
+    "question": "Ekena PVC 山牆花飾的工程要求先完成指定顏色，再現場就位。有人因零件拆箱顏色均勻，提出不用安排安裝前後補飾。適當工序是何者？",
+    "options": [
+      "只在背面上色，讓可視面維持未核准外觀",
+      "把未指定出廠外觀當完工色，再封死接點",
+      "先全部裝妥才第一次決定顏色，無樣板即可",
+      "照樣板先完成面飾，安裝後只修必要接點"
+    ],
+    "answer": 3,
+    "solution": "此題有工程核准顏色及先件後補的條件，並非所有預製件出廠顏色都可替代完成色。Ekena 文件建議先塗裝，裝妥再做必要的局部修補。在工地由樣板控制色面，能同時避免遮住貼合與固定的查驗位置，並保留必要補飾工序。",
+    "explanation": "此題有工程核准顏色及先件後補的條件，並非所有預製件出廠顏色都可替代完成色。Ekena 文件建議先塗裝，裝妥再做必要的局部修補。在工地由樣板控制色面，能同時避免遮住貼合與固定的查驗位置，並保留必要補飾工序。",
+    "optionExplanations": [
+      "背面顏色不是可視面驗收項",
+      "均勻不代表與核准完成色一致",
+      "漏掉指定的先面飾計畫",
+      "正確：遵照核准色面並保留裝後修補"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena PVC 山牆花飾安裝說明",
+        "url": "https://cdn.ekenamillwork.com/pdf/installation/GPP.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5245",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5245,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：專用表格的完整型號",
+    "question": "Fypon Burnham Chamfered 的選型只寫品系名稱，依顧問需求是 7/12 版本。收到的報表把同系列其他坡比照片當作相同 SKU。怎麼查驗最有效？",
+    "options": [
+      "只數紙箱標準配件套數，不檢查裝飾件版本",
+      "只比名義高度，不再查產品代碼和實物標記",
+      "所有 Burnham Chamfered 同一立面剪影即可互換",
+      "查核批准變體的坡比、部件代碼與到料實物"
+    ],
+    "answer": 3,
+    "solution": "同系列銷售頁可以含不同變體，照片相似不能代表所供坡比一致。這個明列七比十二的產品變體應在選型、採購和現場標記間可追溯，再以實物試合核對。只對外箱數或一個高度欄位都不足以把整個幾何版本驗明。",
+    "explanation": "同系列銷售頁可以含不同變體，照片相似不能代表所供坡比一致。這個明列七比十二的產品變體應在選型、採購和現場標記間可追溯，再以實物試合核對。只對外箱數或一個高度欄位都不足以把整個幾何版本驗明。",
+    "optionExplanations": [
+      "箱數只證明數量非版本",
+      "單一維度不能確認產品變體",
+      "系列相同並不證明坡比相同",
+      "正確：使指定版本可追溯到實際交貨件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fypon Burnham Chamfered 7/12 原廠規格頁",
+        "url": "https://fypon.com/products/gable-bracket-pediment-burnham-chamfered?variant=39855625109597"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5246",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5246,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：既有飾框底形",
+    "question": "Fypon LVNS18X24 按「無窗台」配套。廠圖對底面另給底部外凸尺寸 1-5/8 英吋。假設詳圖與其同基準的前方做法只可用 1-1/2 英吋且不容改飾面，哪個結論正確？",
+    "options": [
+      "底部名義外凸超出 1/8 英吋，應調整選品或已核准界面",
+      "底部名義外凸尚餘 1/8 英吋，無需另查",
+      "外凸須正常加在最大可用尺寸上，共 3-1/8 英吋",
+      "無窗台規格代表沒有外凸，可直接核可"
+    ],
+    "answer": 0,
+    "solution": "沒有窗台是這款飾框的造型描述，不代表所有部位都和牆面齊。既然兩數使用相同基準，應把名義外凸與現場上限相比，十三個八分之一減十二個八分之一等於八分之一英吋超額；仍須另核對實際成品和可更動界面。",
+    "explanation": "沒有窗台是這款飾框的造型描述，不代表所有部位都和牆面齊。既然兩數使用相同基準，應把名義外凸與現場上限相比，十三個八分之一減十二個八分之一等於八分之一英吋超額；仍須另核對實際成品和可更動界面。",
+    "optionExplanations": [
+      "正確：十三個八分之一減十二個為一個八分之一",
+      "把尺寸短缺讀成餘量",
+      "上限與需求應互相比較而非相加",
+      "有明列底部外凸值，不因無窗台歸零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fypon LVNS18X24 原廠規格與型號說明",
+        "url": "https://fypon.com/products/decorative-louver-vertical-brickmould-style-no-sill"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5247",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5247,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：字首及現場辨識",
+    "question": "Fypon 的 LVNS18X24 與 FLVNS18X24 在方案清單被歸為相同飾面，承包商打算任選其一交貨。若分項目前要求的是無通風的純裝飾件，應核對什麼？",
+    "options": [
+      "採 FLVNS 代碼即可，因數字相同就等於同功能",
+      "實際驗貨只看十八乘二十四，不核對葉片及碼號",
+      "核完整 LVNS 代碼和實心造型",
+      "兩型都得用安裝背網封實，才能當裝飾件"
+    ],
+    "answer": 2,
+    "solution": "原廠回覆以相近代碼區分兩款，去掉前綴字母會讓尺寸相同卻未必相同用途的材料被當成一件。本題的無通風裝飾分項要核對完整產品碼和到場構造，不是為了決定風量；未核准的另一型也不能因寬高吻合就自動替代原件。",
+    "explanation": "原廠回覆以相近代碼區分兩款，去掉前綴字母會讓尺寸相同卻未必相同用途的材料被當成一件。本題的無通風裝飾分項要核對完整產品碼和到場構造，不是為了決定風量；未核准的另一型也不能因寬高吻合就自動替代原件。",
+    "optionExplanations": [
+      "尺寸後綴不能消除型式差異",
+      "只看標稱尺寸漏掉品項辨識",
+      "正確：與該廠這一對品號的用途和構造相符",
+      "背網不能把不同型式變成同一裝飾件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fypon LVNS18X24 原廠規格與型號說明",
+        "url": "https://fypon.com/products/decorative-louver-vertical-brickmould-style-no-sill"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5248",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5248,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：三角件分組防混",
+    "question": "同批有三套 Fypon 雙片式三角裝飾百葉，每套在不同山牆核准。收貨時組別標籤鬆脫，六片外觀接近。合理作業是什麼？",
+    "options": [
+      "按型號配左右件，先乾排",
+      "把六片全部消成一件進場，等固定後重新分割",
+      "先將六片統一黏在同一面，確認顏色後再拆開",
+      "任取兩片最快，不必核對實際花紋線的對合"
+    ],
+    "answer": 0,
+    "solution": "原廠產品明列雙片式三角裝飾百葉，所以到場後除了數量，也要證明各片確實能組成核准的完整外形。標記不清應先透過可追溯的實物乾排確認，而不是憑兩片都呈三角形就安裝，或用正式固定替代配對查驗。",
+    "explanation": "原廠產品明列雙片式三角裝飾百葉，所以到場後除了數量，也要證明各片確實能組成核准的完整外形。標記不清應先透過可追溯的實物乾排確認，而不是憑兩片都呈三角形就安裝，或用正式固定替代配對查驗。",
+    "optionExplanations": [
+      "正確：維持雙片產品的組別與可逆判定",
+      "重新分割改變原廠供料與圖案",
+      "正裝再拆會讓檢查失去可逆性",
+      "任意混片沒有證明線條能相接"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fypon 雙片式三角裝飾百葉原廠產品頁",
+        "url": "https://fypon.com/products/decorative-louver-two-piece-triangle-brickmould-style"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5249",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5249,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：週期與安裝季節紀錄",
+    "question": "專案採 Ekena PVC 山牆裝飾條，確認以該 GPP 說明內的「板對板接縫」做法核對，當天工區量 36°F。班組把先前 50°F 的 1/8 英吋設縫直接沿用。依所引表格如何判定？",
+    "options": [
+      "當天與原來不同，但應保留 1/16 英吋值",
+      "兩天都在 40–60°F，所以沿用 1/8 英吋",
+      "因當天更冷，改用高於 80°F 的密接值",
+      "現場應按低於 40°F 的 3/16 英吋值另核"
+    ],
+    "answer": 3,
+    "solution": "文件在一般 PVC 板的接縫把安裝時溫度區分為不同條件。三十六華氏度已低於四十，不在先前五十華氏度所屬的區間；用低溫下適用的三個十六分之一英吋來核對。本題限定板對板接點，不能直接套到一體式飾件或其他基材。",
+    "explanation": "文件在一般 PVC 板的接縫把安裝時溫度區分為不同條件。三十六華氏度已低於四十，不在先前五十華氏度所屬的區間；用低溫下適用的三個十六分之一英吋來核對。本題限定板對板接點，不能直接套到一體式飾件或其他基材。",
+    "optionExplanations": [
+      "此處低溫值不是十六分之一",
+      "三十六低於該區間下端",
+      "高溫密接條件不能反向使用",
+      "正確：三十六屬文件列的最低溫區"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena PVC 山牆花飾安裝說明",
+        "url": "https://cdn.ekenamillwork.com/pdf/installation/GPP.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5250",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5250,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：非對應包材的型號覆核",
+    "question": "核准施工樣板的 Ekena Saratoga 為 Signature Urethane 工廠底漆棕色版本，到貨外箱卻標 TrueCraft PVC。雖然色與鏤花看起來接近，驗收應如何處理？",
+    "options": [
+      "相同色就可接受，材質不會更動安裝資料來源",
+      "先隔離品項，回對核准材質、版本與相應施工文件",
+      "先依聚氨酯文件施工，再於完工欄改填 PVC",
+      "先依 PVC 貼面裝完，日後可按原樣板補色即可"
+    ],
+    "answer": 1,
+    "solution": "原廠名稱中的材質系列不是可忽略的裝飾用字，核准的聚氨酯與箱上所示 PVC 分屬不同產品。相似外觀只可作外觀核對的一部分，不能證明接合做法和塗裝條件相同；應先留置確認，將正確製造品與其對應版說明連起來再施工。",
+    "explanation": "原廠名稱中的材質系列不是可忽略的裝飾用字，核准的聚氨酯與箱上所示 PVC 分屬不同產品。相似外觀只可作外觀核對的一部分，不能證明接合做法和塗裝條件相同；應先留置確認，將正確製造品與其對應版說明連起來再施工。",
+    "optionExplanations": [
+      "色同不能代替材質與文件核實",
+      "正確：對照核准樣板與源文件避免錯配",
+      "先施工再改欄位破壞可追溯性",
+      "補色無法修正材料與工法未核准"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena Saratoga 山牆花飾原廠產品頁",
+        "url": "https://www.ekenamillwork.com/Ekena-Millwork-Exterior-Millwork-GBSSAR_P"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5251",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5251,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工廠預製山牆花飾：不同造型的全寬與坡比",
+    "question": "核准的 Ekena Saratoga 版本為 72 英吋寬、30 英吋高，產品另標 10/12。現場想用 30 除以 72 的結果當成此件坡比，理由是現貨只標這兩個外形尺寸。怎麼更正？",
+    "options": [
+      "直接認定 30/72 等於 10/12，外形尺寸已足夠",
+      "用整體高度減外凸厚度後除以全寬，即等同坡比",
+      "將外形高度、全寬與厚度相加後取平均成坡比",
+      "用指定的坡比欄去核實兩側，不把裝飾件長方框比當成坡比"
+    ],
+    "answer": 3,
+    "solution": "產品頁把飾件的全寬、全高、深度和適用坡比分開標記。全寬通常包含左右兩側，且外形高度可能含圖案的位置，不等於特定斜邊升高對其水平行程；本型號已有指定坡比，應用該欄和實地坡度比對，不把包絡矩形高寬比當成同一物理量。",
+    "explanation": "產品頁把飾件的全寬、全高、深度和適用坡比分開標記。全寬通常包含左右兩側，且外形高度可能含圖案的位置，不等於特定斜邊升高對其水平行程；本型號已有指定坡比，應用該欄和實地坡度比對，不把包絡矩形高寬比當成同一物理量。",
+    "optionExplanations": [
+      "三十比七十二不等於十比十二",
+      "厚度不該被減去重算斜率",
+      "不同比例與維度不能如此合成",
+      "正確：保存獨立的產品坡比與外形檢核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena Saratoga 山牆花飾原廠產品頁",
+        "url": "https://www.ekenamillwork.com/Ekena-Millwork-Exterior-Millwork-GBSSAR_P"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3976",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3976,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜主動與被動漏流",
+    "question": "A、B 兩戶的壓力已調到接近相同，但跨區送風設備在測試時仍開著。要把主風機讀值拿來估邊界被動漏流，還須檢核哪項？",
+    "options": [
+      "把跨區設備型錄的最高流量一律扣去",
+      "另查跨區設備流量及狀態，不把它當成被動漏流",
+      "兩戶等壓證明跨區送風設備已無流量",
+      "只把兩戶壓力再提高，不用核對設備"
+    ],
+    "answer": 1,
+    "solution": "護側等壓減少的是由被動漏道兩端壓差造成的流動。正在運轉的跨區送風機會自身提供壓頭，即使房間平均壓力相近仍可送風。若目的是量被動氣密，應按一致試驗條件確認設備狀態，避免把主動和被動分量合併解讀。",
+    "explanation": "護側等壓減少的是由被動漏道兩端壓差造成的流動。正在運轉的跨區送風機會自身提供壓頭，即使房間平均壓力相近仍可送風。若目的是量被動氣密，應按一致試驗條件確認設備狀態，避免把主動和被動分量合併解讀。",
+    "optionExplanations": [
+      "型錄最大流量不一定等於試驗時實際量。",
+      "正確：主動設備的壓頭與牆面被動壓差不同。",
+      "房間等壓不代表運轉設備無法送風。",
+      "提高共同壓力不能補救未記錄的主動送風。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL，Building America Field Test Best Practices 82173（鼓風門與護側測試）",
+        "url": "https://docs.nlr.gov/docs/fy23osti/82173.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3977",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3977,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜未護的樓層界面",
+    "question": "某戶的左右鄰戶都正確等壓，但上層住戶沒有參與。量測者準備把受測風機總流量直接填成「純外殼漏風量」。應怎麼註記？",
+    "options": [
+      "結果仍可含通往未護上層的漏風",
+      "左右已護，便代表樓板也完成護側",
+      "扣掉上層的通風設備型錄風量即可",
+      "總流量只代表上層，不包含對外通道"
+    ],
+    "answer": 0,
+    "solution": "護側只抑制壓力實際匹配的界面；沒有護側的上層仍可能與受測戶存在壓差。應在報告列明左右受控、上方未控制，不能直接把剩餘總量全視為對外，除非另有獨立資料證明未護界面可忽略。",
+    "explanation": "護側只抑制壓力實際匹配的界面；沒有護側的上層仍可能與受測戶存在壓差。應在報告列明左右受控、上方未控制，不能直接把剩餘總量全視為對外，除非另有獨立資料證明未護界面可忽略。",
+    "optionExplanations": [
+      "正確：未護相鄰區仍可被同一受測風機計入。",
+      "等壓條件不會自動延伸到另一樓層。",
+      "設計換氣風量不等同測試所量的漏風。",
+      "外殼承受壓差，其漏流仍可存在。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL，Building America Field Test Best Practices 82173（鼓風門與護側測試）",
+        "url": "https://docs.nlr.gov/docs/fy23osti/82173.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3978",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3978,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜用共同零點換算",
+    "question": "兩戶測壓均以同一室外探管作參考。受測戶 A 顯示 −50 Pa，護側戶 B 顯示 −46 Pa。A 相對 B 的帶符號壓差為何？",
+    "options": [
+      "−96 Pa",
+      "+4 Pa",
+      "−50 Pa",
+      "−4 Pa"
+    ],
+    "answer": 3,
+    "solution": "相對某戶的壓差應取兩戶壓力相減。兩讀數具有同一參考時，可直接以負五十減負四十六得到負四帕，表示受測戶壓力更低；這也是為何僅看兩台都顯示負壓，不足以確認已等壓。",
+    "explanation": "相對某戶的壓差應取兩戶壓力相減。兩讀數具有同一參考時，可直接以負五十減負四十六得到負四帕，表示受測戶壓力更低；這也是為何僅看兩台都顯示負壓，不足以確認已等壓。",
+    "optionExplanations": [
+      "應相減而非把兩負值相加。",
+      "這是反向的 B 相對 A 壓差。",
+      "負五十描述 A 對室外，不是 A 對 B。",
+      "正確：A 相對 B 較低四帕，帶負號。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL/DOE，連棟住宅分戶氣密與等壓護側實地研究 63226",
+        "url": "https://docs.nlr.gov/docs/fy15osti/63226.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3979",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3979,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜探管基準不一致",
+    "question": "室外迎風面比背風面壓力高 7 Pa。兩測壓表各以不同外牆作零點，都顯示 −50 Pa。如何確認是否真的完成護側？",
+    "options": [
+      "增加兩個風機風量，直到流量完全一樣",
+      "把兩個讀數的單位改成毫米水柱再比較",
+      "把兩個負五十取平均，再判定護側成功",
+      "以相同外部參考量測，或直接量兩戶壓差"
+    ],
+    "answer": 3,
+    "solution": "兩台儀表各自扣除不同外部壓力，顯示值相同不表示室內的絕對壓力相同。最直接的作法是查共用基準或直接量測跨界面壓差；風機是否同風量，以及壓力採何種單位，都不能修復基準錯置。",
+    "explanation": "兩台儀表各自扣除不同外部壓力，顯示值相同不表示室內的絕對壓力相同。最直接的作法是查共用基準或直接量測跨界面壓差；風機是否同風量，以及壓力採何種單位，都不能修復基準錯置。",
+    "optionExplanations": [
+      "兩戶外殼漏風不同時，風量本來未必相同。",
+      "換單位無法移除實際風壓差。",
+      "平均值仍混用兩個不同的零點。",
+      "正確：共同參考或直接差壓才能確認界面狀態。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL，Building America Field Test Best Practices 82173（鼓風門與護側測試）",
+        "url": "https://docs.nlr.gov/docs/fy23osti/82173.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3980",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3980,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜主機與護側流量不可相加",
+    "question": "A 與 B 都對戶外 50 Pa 且界面壓差為零，A 風機 290 m³/h，B 風機 410 m³/h。若無其他空間與漏路，要報 A 的對外漏風量應填何值？",
+    "options": [
+      "120 m³/h",
+      "700 m³/h",
+      "290 m³/h",
+      "410 m³/h"
+    ],
+    "answer": 2,
+    "solution": "題目把量測範圍限定為單一受測戶 A，且與 B 等壓，公共界面沒有測試壓差。此時 A 的風量平衡只須配合 A 本身的對外漏路；B 風機之流量用來維持 B 的壓力，不能當成 A 的一部分。",
+    "explanation": "題目把量測範圍限定為單一受測戶 A，且與 B 等壓，公共界面沒有測試壓差。此時 A 的風量平衡只須配合 A 本身的對外漏路；B 風機之流量用來維持 B 的壓力，不能當成 A 的一部分。",
+    "optionExplanations": [
+      "風機量相減不代表 A 的對外量。",
+      "相加是在求兩個戶的合計，不是 A。",
+      "正確：使用受測戶自身風機的同步讀值。",
+      "這是護側戶 B 的讀值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL/DOE，連棟住宅分戶氣密與等壓護側實地研究 63226",
+        "url": "https://docs.nlr.gov/docs/fy15osti/63226.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3981",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3981,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜同壓配對差值",
+    "question": "相同受測戶及相同 50 Pa 狀態，未護測得 540 m³/h，護側良好時測得 390 m³/h。假設只有一個鄰戶、無其他交變漏路。可估哪個差值？",
+    "options": [
+      "只知風機壓力，無任何可比較的量",
+      "未護狀態的跨戶漏流為 930 m³/h",
+      "對外漏流為 150 m³/h",
+      "未護狀態的跨戶漏流為 150 m³/h"
+    ],
+    "answer": 3,
+    "solution": "在兩次的戶外壓差均固定、其餘路徑沒有改變且唯一鄰戶被成功等壓的假設下，減少的風機需求就是未護狀態中被抑制的跨戶漏流。五百四十減三百九十得一百五十；護後剩下來的才是此題的對外量。",
+    "explanation": "在兩次的戶外壓差均固定、其餘路徑沒有改變且唯一鄰戶被成功等壓的假設下，減少的風機需求就是未護狀態中被抑制的跨戶漏流。五百四十減三百九十得一百五十；護後剩下來的才是此題的對外量。",
+    "optionExplanations": [
+      "題目已提供匹配壓差下的流量，可在假設下相減。",
+      "相加會重複納入對外部分。",
+      "對外量取護後的三百九十。",
+      "正確：兩次量測之差對應原先的跨戶漏流。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL/DOE，連棟住宅分戶氣密與等壓護側實地研究 63226",
+        "url": "https://docs.nlr.gov/docs/fy15osti/63226.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3982",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3982,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜量測值相減前的配對",
+    "question": "未護測試只做到對外 45 Pa，護側報告卻標示 50 Pa。廠商想把兩個風量直接相減當分戶漏風。應先做什麼？",
+    "options": [
+      "照舊相減，再把差額標成五十帕量值",
+      "只要通風系統是同一套，壓差就可忽略",
+      "先取得共同對外壓差的兩組流量",
+      "將較低壓差的風量乘五十，不用單位換算"
+    ],
+    "answer": 2,
+    "solution": "外殼漏流本身會隨對外壓差改變。若把不同壓差的結果直接相減，差值會混入外殼流量因壓差改變造成的差異，不再只反映護側效果。應在同一壓差重測，或在已有適用實測曲線時以同一基準比較。",
+    "explanation": "外殼漏流本身會隨對外壓差改變。若把不同壓差的結果直接相減，差值會混入外殼流量因壓差改變造成的差異，不再只反映護側效果。應在同一壓差重測，或在已有適用實測曲線時以同一基準比較。",
+    "optionExplanations": [
+      "更改報告標籤並不讓原始讀值互相可比。",
+      "設備型式相同無法使兩個壓差相等。",
+      "正確：配對同一試驗壓差，才可能分辨變因。",
+      "壓差不應被任意用作無量綱倍率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL，Building America Field Test Best Practices 82173（鼓風門與護側測試）",
+        "url": "https://docs.nlr.gov/docs/fy23osti/82173.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3983",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3983,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜共同緩衝夾層",
+    "question": "共用閣樓連接兩戶上方。雖然 A 與 B 已同為 +50 Pa，閣樓相對室外只有 +18 Pa。只由這組資料可判斷什麼？",
+    "options": [
+      "閣樓與 A 等壓，因閣樓跨兩戶",
+      "受測戶與閣樓仍有 32 Pa 壓差",
+      "閣樓與 A 的壓差為 68 Pa",
+      "共用閣樓必然沒有漏風路徑"
+    ],
+    "answer": 1,
+    "solution": "兩戶相同只說明兩者間的直接壓差，不能假定跨越兩戶的閣樓成為同一壓力區。受測戶對閣樓應以正五十減正十八，得到正三十二帕；若有縫隙，這道界面仍可通過空氣，需另判讀。",
+    "explanation": "兩戶相同只說明兩者間的直接壓差，不能假定跨越兩戶的閣樓成為同一壓力區。受測戶對閣樓應以正五十減正十八，得到正三十二帕；若有縫隙，這道界面仍可通過空氣，需另判讀。",
+    "optionExplanations": [
+      "閣樓已經量到較低壓力，不應併為同區。",
+      "正確：受測戶相對閣樓高三十二帕。",
+      "兩讀數同以室外參考，應相減。",
+      "存在壓差不直接證明通道大小，亦不證明零洩漏。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL，Building America Field Test Best Practices 82173（鼓風門與護側測試）",
+        "url": "https://docs.nlr.gov/docs/fy23osti/82173.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3984",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3984,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜串聯壓降的判讀",
+    "question": "簡化模型把室內 A、牆內空腔 C、室外 O 視為串聯路徑，壓力依序 +50、+32、0 Pa。只問壓降，不假設各段阻力律。哪項正確？",
+    "options": [
+      "兩段必各降 25 Pa，因為串聯",
+      "A 到 C 降 18 Pa，C 到 O 降 32 Pa",
+      "A 到 C 降 32 Pa，C 到 O 降 18 Pa",
+      "A 到 C 降 82 Pa，C 到 O 降 32 Pa"
+    ],
+    "answer": 1,
+    "solution": "每一段壓降都是該段上游節點減去下游節點。室內到空腔的差為十八，空腔到室外的差為三十二，兩段加起來才是總共五十。串聯不保證節點在中間壓力；這組壓差也未定出各漏縫面積。",
+    "explanation": "每一段壓降都是該段上游節點減去下游節點。室內到空腔的差為十八，空腔到室外的差為三十二，兩段加起來才是總共五十。串聯不保證節點在中間壓力；這組壓差也未定出各漏縫面積。",
+    "optionExplanations": [
+      "串聯的分段壓降由各段特性決定，不必均分。",
+      "正確：按相鄰節點計算，兩段總和是五十。",
+      "把空腔對室外壓力誤當作第一段壓降。",
+      "同參考壓力用差而非以壓力相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL/DOE，連棟住宅分戶氣密與等壓護側實地研究 63226",
+        "url": "https://docs.nlr.gov/docs/fy15osti/63226.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3985",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3985,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜壓力指數的非線性",
+    "question": "某跨戶界面的示意模型為 Q=C|Δp|^0.65，冷暖邊界固定。護側粗調剩 8 Pa，再細調剩 2 Pa。細調後的殘餘漏流約為粗調後的多少？",
+    "options": [
+      "75%",
+      "25%",
+      "65%",
+      "41%"
+    ],
+    "answer": 3,
+    "solution": "同一道界面且係數不變，兩流量之比等於兩壓差大小之比的零點六五次方。二比八是四分之一，取零點六五次方得到約零點四一。低壓差下仍可能有殘餘漏流，不能將壓差降低幅度直接當成流量降低幅度。",
+    "explanation": "同一道界面且係數不變，兩流量之比等於兩壓差大小之比的零點六五次方。二比八是四分之一，取零點六五次方得到約零點四一。低壓差下仍可能有殘餘漏流，不能將壓差降低幅度直接當成流量降低幅度。",
+    "optionExplanations": [
+      "這是壓差減少的比例，不是殘流比例。",
+      "這是假設漏流和壓差線性才成立。",
+      "零點六五是指數，不是流量比。",
+      "正確：四分之一的零點六五次方約零點四一。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL，Blower-door Techniques for Measuring Interzonal Leakage 原始實驗",
+        "url": "https://web.ornl.gov/sci/buildings/conf-archive/2013%20B12%20papers/090_Hult.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3986",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3986,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜互換測試區的目的",
+    "question": "同一棟雙拼住宅，量完左戶 A 並以右戶 B 護側後，團隊又改以 B 為受測戶、A 為護側。什麼是這個角色互換可補強的判讀？",
+    "options": [
+      "單靠互換即可自動定位 A 的每一道漏縫",
+      "互換後兩戶在自然使用時換氣率必相等",
+      "得到 B 自身在同等壓條件下的漏風結果",
+      "能把每次的護側風量視為 A 的外氣量"
+    ],
+    "answer": 2,
+    "solution": "更換主量測邊界可以另外得到另一戶在相同測試條件下的對外等剩餘漏流，便於對照兩戶結果。它沒有增添漏縫位置資訊，也不是在模擬自然運轉時的氣象或使用條件，不能延伸為那些主張。",
+    "explanation": "更換主量測邊界可以另外得到另一戶在相同測試條件下的對外等剩餘漏流，便於對照兩戶結果。它沒有增添漏縫位置資訊，也不是在模擬自然運轉時的氣象或使用條件，不能延伸為那些主張。",
+    "optionExplanations": [
+      "整體壓力與流量不會提供每道縫的位置。",
+      "自然換氣另受氣象、使用及通風影響。",
+      "正確：互換使 B 成為被單獨報告的受測區。",
+      "受測結果與護側設備用途必須分開。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL，Blower-door Techniques for Measuring Interzonal Leakage 原始實驗",
+        "url": "https://web.ornl.gov/sci/buildings/conf-archive/2013%20B12%20papers/090_Hult.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3987",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3987,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜兩路加成的教學簡模",
+    "question": "受測戶相對室外 +50 Pa，相對未護鄰戶 +10 Pa。模型中 A 對外漏流 300 m³/h，A 到鄰戶漏流 80 m³/h；全是由 A 流出，且穩定。A 的送風機須平衡多少？",
+    "options": [
+      "380 m³/h",
+      "300 m³/h",
+      "220 m³/h",
+      "80 m³/h"
+    ],
+    "answer": 0,
+    "solution": "把受測區視為一個穩定控制體，題目指定兩條路徑都從該區流出，風機的淨送風要等於兩個外流量的合計。相加得到三百八十；若有一條是流入，才用不同符號，不能只由該路徑是對外或對鄰戶決定。",
+    "explanation": "把受測區視為一個穩定控制體，題目指定兩條路徑都從該區流出，風機的淨送風要等於兩個外流量的合計。相加得到三百八十；若有一條是流入，才用不同符號，不能只由該路徑是對外或對鄰戶決定。",
+    "optionExplanations": [
+      "正確：兩條均向外，故相加平衡。",
+      "只平衡對外的一條，漏掉對鄰戶流量。",
+      "相減等於假設一條是流入，與前提不同。",
+      "單記跨戶出流，沒有平衡外殼。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL，Blower-door Techniques for Measuring Interzonal Leakage 原始實驗",
+        "url": "https://web.ornl.gov/sci/buildings/conf-archive/2013%20B12%20papers/090_Hult.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3988",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3988,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜整棟等壓的盲點",
+    "question": "整棟測試將各戶室內門連通，整棟對室外達同一正壓，外殼流量低於目標。可否用這一結果替代各戶分隔界面的氣密驗證？",
+    "options": [
+      "可以，外殼合格便證明戶間全部合格",
+      "不行，測試時內部隔界未承受目標壓差",
+      "不行，因試驗完全沒有量到任何外牆",
+      "可以，只要將整棟流量除以戶數"
+    ],
+    "answer": 1,
+    "solution": "整棟測試的目標是室內整體與室外的分界。連通的各戶在近等壓時，戶間界面不承受能反映其氣密程度的測試驅動，所以即使外殼達標，也不能替代分戶界面測試；應根據評估目的選擇邊界。",
+    "explanation": "整棟測試的目標是室內整體與室外的分界。連通的各戶在近等壓時，戶間界面不承受能反映其氣密程度的測試驅動，所以即使外殼達標，也不能替代分戶界面測試；應根據評估目的選擇邊界。",
+    "optionExplanations": [
+      "外殼與戶間氣密是不同範圍。",
+      "正確：壓差沒有實質加到要評估的內部界面。",
+      "整棟外殼仍是本試驗實際量測對象。",
+      "平均分戶數不會新增界面證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL，Building America Field Test Best Practices 82173（鼓風門與護側測試）",
+        "url": "https://docs.nlr.gov/docs/fy23osti/82173.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3989",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3989,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜同步紀錄必要性",
+    "question": "測試人員先讀受測流量，再隔三分鐘讀鄰戶壓力。當日風壓波動大，兩項無同步時間戳。最合理的資料處理是什麼？",
+    "options": [
+      "先將兩個數值加總後，再除以兩個時刻",
+      "不當成可靠配對，應補測同步穩定時段",
+      "只選最大受測風量與最小護側壓差配對",
+      "把後一筆壓力直接填入較早資料欄"
+    ],
+    "answer": 1,
+    "solution": "護側是否成功應和取樣受測風量的同一時間段對照。在外界變動時，前後兩個獨立時刻可能不是同一壓力條件，不宜拿後測值證明前測一直等壓；應保存同步訊號並以穩定區段比對。",
+    "explanation": "護側是否成功應和取樣受測風量的同一時間段對照。在外界變動時，前後兩個獨立時刻可能不是同一壓力條件，不宜拿後測值證明前測一直等壓；應保存同步訊號並以穩定區段比對。",
+    "optionExplanations": [
+      "不同物理量不能直接相加，而且會破壞時間相關。",
+      "正確：同步觀測可以檢查當時界面是否接近等壓。",
+      "取極值配對更可能把不同工況拼在一起。",
+      "填入另一時刻的值不能證明前一筆狀態。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL，Blower-door Techniques for Measuring Interzonal Leakage 原始實驗",
+        "url": "https://web.ornl.gov/sci/buildings/conf-archive/2013%20B12%20papers/090_Hult.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3990",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3990,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜開關門狀態與邊界",
+    "question": "兩次護側配對都達相同壓力差，但第一次關著通向共用機房的門，第二次將它打開讓機房納入住戶壓力區。報告要將差值解讀為分戶改善，哪裡有問題？",
+    "options": [
+      "開門一律表示建物外殼漏風增加",
+      "能只按新增地坪面積比例消掉影響",
+      "測試邊界已改，不能把差值歸給同一界面改善",
+      "只要同為五十帕，邊界變化可以忽略"
+    ],
+    "answer": 2,
+    "solution": "房門狀態可能讓原本不屬受測區的空間加入風機控制邊界，改變哪幾道牆與哪組開口承受壓差。即使表上的壓差相同，兩次涵蓋的漏路可能不同，應先固定或重現界線，再談改善量。",
+    "explanation": "房門狀態可能讓原本不屬受測區的空間加入風機控制邊界，改變哪幾道牆與哪組開口承受壓差。即使表上的壓差相同，兩次涵蓋的漏路可能不同，應先固定或重現界線，再談改善量。",
+    "optionExplanations": [
+      "新增控制空間後改變的方向取決於實際漏路。",
+      "地坪比例不能修正未知的壓力分區。",
+      "正確：配對測試必須保留相同控制範圍。",
+      "同樣壓差不能補回不同試驗邊界。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL，Building America Field Test Best Practices 82173（鼓風門與護側測試）",
+        "url": "https://docs.nlr.gov/docs/fy23osti/82173.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3991",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3991,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜有限精度的差值",
+    "question": "在相同壓差的假想實驗，未護與護側量值各為 518、506 m³/h；各自標註同等基礎的最大可能誤差 ±10 m³/h，未知相關性。以保守上下界判斷，可否排除真差為零？",
+    "options": [
+      "不能，差值 12 的最壞界限約 ±20 m³/h",
+      "可以，因為兩個誤差一定完全抵銷",
+      "不能，因為差值實際必定小於零",
+      "可以，因為兩個讀值都大於十"
+    ],
+    "answer": 0,
+    "solution": "相減時若一筆偏高十、另一筆偏低十，兩筆對差值的偏差可能相加到二十。標稱差十二對應保守區間負八至三十二，其中包括零。這個界限不等於統計信賴區間，只說目前條件不能排除零差。",
+    "explanation": "相減時若一筆偏高十、另一筆偏低十，兩筆對差值的偏差可能相加到二十。標稱差十二對應保守區間負八至三十二，其中包括零。這個界限不等於統計信賴區間，只說目前條件不能排除零差。",
+    "optionExplanations": [
+      "正確：差值保守範圍含零，不能排除。",
+      "未給相關性，不能預設誤差必抵銷。",
+      "含零不等於確定負流或負差。",
+      "應關注相減後差值，不是各絕對風量大小。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL，Blower-door Techniques for Measuring Interzonal Leakage 原始實驗",
+        "url": "https://web.ornl.gov/sci/buildings/conf-archive/2013%20B12%20papers/090_Hult.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3992",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3992,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜方向資料不可平均掉",
+    "question": "在同等壓差大小下，正壓與負壓的跨戶漏流估計分別為 95 與 145 m³/h。若目的在查壓力方向是否影響漏道，最有用的做法是什麼？",
+    "options": [
+      "把正壓的值改標成負壓補齊資料",
+      "只報兩筆平均，並宣稱沒有方向差異",
+      "取較高值當兩方向完全一致的實測值",
+      "保留方向與各自壓力、流量，先檢查重現性"
+    ],
+    "answer": 3,
+    "solution": "不同方向的壓力可能讓柔性界面密合或張開，也可能反映測試擾動。針對方向差異的研究，應分別保存正壓和負壓條件，做可重複的對照；平均可當另類摘要，但不能代替方向性資料或證明原因。",
+    "explanation": "不同方向的壓力可能讓柔性界面密合或張開，也可能反映測試擾動。針對方向差異的研究，應分別保存正壓和負壓條件，做可重複的對照；平均可當另類摘要，但不能代替方向性資料或證明原因。",
+    "optionExplanations": [
+      "修改方向標記會破壞可追溯性。",
+      "平均後看不見題目要驗的方向效應。",
+      "較高值不等同其他方向的真實讀數。",
+      "正確：同時保留兩個結果，才能檢查差異重現。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL，Blower-door Techniques for Measuring Interzonal Leakage 原始實驗",
+        "url": "https://web.ornl.gov/sci/buildings/conf-archive/2013%20B12%20papers/090_Hult.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3993",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3993,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜不能將硬壓差當平時換氣",
+    "question": "屋主看到報告中「護側、50 Pa 時對外 340 m³/h」，想據此直接說住宅平常每小時自然引入同量新風。哪項說法正確？",
+    "options": [
+      "這是指定試驗壓差下的漏流，不是自然新風量",
+      "可以，因為風機是放在住宅門口",
+      "只需除以相鄰住宅的體積即可當自然通風量",
+      "護側成功就可忽略所有日常壓力差異"
+    ],
+    "answer": 0,
+    "solution": "風機測試把壓差控制在指定較高值，用來表徵邊界漏道能力。平時的自然引入量取決於風、室內外溫差、開口狀態和機械通風，不能把試驗數字原樣當作平時換氣；如需估算須另有適當運轉或氣象資料。",
+    "explanation": "風機測試把壓差控制在指定較高值，用來表徵邊界漏道能力。平時的自然引入量取決於風、室內外溫差、開口狀態和機械通風，不能把試驗數字原樣當作平時換氣；如需估算須另有適當運轉或氣象資料。",
+    "optionExplanations": [
+      "正確：報告應明列此流量的測試條件及限制。",
+      "風機的位置不使測試等同自然狀態。",
+      "鄰戶體積也不會把試驗壓差轉成平時壓差。",
+      "等壓只存在於特定試驗安排下。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL，Building America Field Test Best Practices 82173（鼓風門與護側測試）",
+        "url": "https://docs.nlr.gov/docs/fy23osti/82173.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3994",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3994,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜同一護側一項路徑改變",
+    "question": "受測 A 維持同一對外壓差，B 完全護側且測量不變；另一側 C 未護。改善後 A 的受測風量少 60 m³/h。若 C 該面施工也同時更改，能把 60 全歸於外牆嗎？",
+    "options": [
+      "能，B 的護側成立便代表 C 不漏",
+      "能，任何剩餘量在護側後都只代表外牆",
+      "不能，未護 C 的漏流可能也改變",
+      "不能，因此也無法描述總受測風量有變化"
+    ],
+    "answer": 2,
+    "solution": "護側 B 只排除 B 界面在題設狀態下的驅動。C 仍未護且屬改動範圍，因此六十流量的差可以來自外牆、通往 C 或兩者共同；報告可如實描述總讀值下降，但若要拆分貢獻，還需隔離或分測資料。",
+    "explanation": "護側 B 只排除 B 界面在題設狀態下的驅動。C 仍未護且屬改動範圍，因此六十流量的差可以來自外牆、通往 C 或兩者共同；報告可如實描述總讀值下降，但若要拆分貢獻，還需隔離或分測資料。",
+    "optionExplanations": [
+      "B 的壓力控制不會替 C 建立等壓。",
+      "未受控的相鄰空間仍可納入剩餘量。",
+      "正確：兩種剩餘路徑同時有變因，不能唯一定因。",
+      "總讀值可直接比較，不等於可以分攤原因。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL/DOE，連棟住宅分戶氣密與等壓護側實地研究 63226",
+        "url": "https://docs.nlr.gov/docs/fy15osti/63226.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3995",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3995,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "分戶多區氣密試驗｜比較表的測量邊界",
+    "question": "比較三種已完成的氣密試驗時，有全棟、單戶未護及單戶部分護側。要讓數字可核對，表中除了 m³/h 之外最需要並列哪組資訊？",
+    "options": [
+      "受測與護側區域、其壓差參考及未護界面",
+      "只列換氣率小數位數，不必說明邊界",
+      "各戶租金、入口材質顏色與照片張數",
+      "主測風機外觀、照片色溫與測試人員名字"
+    ],
+    "answer": 0,
+    "solution": "三種試驗不僅風量不同，更可能對不同漏道施壓。表明哪個區是受測區、哪些區同步控制、參考點與目標壓差，才能判斷是否在可比條件中；未護界面也要清楚標出，以避免讀者將任何部分護側數字誤稱純外殼流量。",
+    "explanation": "三種試驗不僅風量不同，更可能對不同漏道施壓。表明哪個區是受測區、哪些區同步控制、參考點與目標壓差，才能判斷是否在可比條件中；未護界面也要清楚標出，以避免讀者將任何部分護側數字誤稱純外殼流量。",
+    "optionExplanations": [
+      "正確：這些項目說明結果實際包含哪些路徑。",
+      "提高小數位不能彌補未說明的測試範圍。",
+      "這些與空氣流動或分區條件無直接關係。",
+      "器材照片不足以復原壓差的量測邊界。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL，Building America Field Test Best Practices 82173（鼓風門與護側測試）",
+        "url": "https://docs.nlr.gov/docs/fy23osti/82173.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5142",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5142,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜附表未列用途",
+    "question": "臺中某都市計畫變更的分區不在地方回饋原則附表內，目的事業中央主管機關已定有對應回饋要求。依第2點第三項，應如何處理？",
+    "options": [
+      "跳過現行適用規定，逕由市都委會任意指定比例",
+      "依可適用的都市計畫書或中央目的事業相關規定核對",
+      "比照目的事業類似度最高的附表項目自動選比例",
+      "凡附表無列即不必回饋"
+    ],
+    "answer": 1,
+    "solution": "第2點第三項不是用附表將所有土地變更分類窮盡；若非列舉分區，先依該都市計畫書或目的事業中央主管機關訂定的設置及審議規定等辦理，只有無相關規定可循時才由市都委會審議。題中已知有相關規定，不應擅自比照或免除。",
+    "explanation": "第2點第三項不是用附表將所有土地變更分類窮盡；若非列舉分區，先依該都市計畫書或目的事業中央主管機關訂定的設置及審議規定等辦理，只有無相關規定可循時才由市都委會審議。題中已知有相關規定，不應擅自比照或免除。",
+    "optionExplanations": [
+      "只有無相關規定才交由委員會審議決定。",
+      "正確：依現有對應文件的優先處理順序。",
+      "類似度最高並非法定選據方法。",
+      "未列附表不等於免回饋。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫土地使用變更回饋審議原則；109年6月29日府授都計字第1090142302號函訂定，原函指定109年7月1日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫土地使用變更回饋審議原則第2點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003877"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5143",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5143,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜個案發文起算",
+    "question": "臺中都市計畫個案變更會議記錄在開會翌日發文，方案不是核定前須完成回饋的個案。土地權利人應依第3點從何時起多久內與市府簽協議？",
+    "options": [
+      "自建築執照收件日起三個月內",
+      "自委員會會議紀錄發文日起三個月內",
+      "自土地登記完成日起三個月內",
+      "自委員會開會日起三個月內"
+    ],
+    "answer": 1,
+    "solution": "第3點第一項以都市計畫委員會會議紀錄的發文日作為三個月簽訂協議的起算事件。開會與紀錄發文可能不同日，後段的地政或建管程序不是該期限的啟動條件。題目也明確排除了核定前完成而得免簽的情形。",
+    "explanation": "第3點第一項以都市計畫委員會會議紀錄的發文日作為三個月簽訂協議的起算事件。開會與紀錄發文可能不同日，後段的地政或建管程序不是該期限的啟動條件。題目也明確排除了核定前完成而得免簽的情形。",
+    "optionExplanations": [
+      "建照申請為另一套程序。",
+      "正確：紀錄發文是明列的起算事實。",
+      "地政登記不是簽訂協議的時計。",
+      "開會日與紀錄發文日有別。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫土地使用變更回饋審議原則；109年6月29日府授都計字第1090142302號函訂定，原函指定109年7月1日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫土地使用變更回饋審議原則第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003877"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5144",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5144,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜通盤檢討準用邊界",
+    "question": "臺中某都市計畫案屬通盤檢討，不是個案變更。承辦認為既然準用第3點第一項，就仍一定要在會議紀錄發文後三個月內簽約。何者正確？",
+    "options": [
+      "準用第一項且三個月期限必然相同",
+      "不準用第一項，所以通盤檢討永遠不用簽約",
+      "僅準用三個月期限，不適用其他協議要求",
+      "準用第一項，但不受第一項簽約期限限制"
+    ],
+    "answer": 3,
+    "solution": "第3點第二項讓都市計畫通盤檢討準用第一項，同時明文排除前項簽訂協議書的期限限制。也就是其他適用部分可以沿用，但不把個案變更的三個月期限機械移植。這不等於通盤檢討自動沒有任何協議義務。",
+    "explanation": "第3點第二項讓都市計畫通盤檢討準用第一項，同時明文排除前項簽訂協議書的期限限制。也就是其他適用部分可以沿用，但不把個案變更的三個月期限機械移植。這不等於通盤檢討自動沒有任何協議義務。",
+    "optionExplanations": [
+      "忽略第二項的但書。",
+      "不受期限限制不等於全部免簽。",
+      "剛好把排除的期限當成唯一準用事項。",
+      "正確：準用與期限排除必須一起閱讀。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫土地使用變更回饋審議原則；109年6月29日府授都計字第1090142302號函訂定，原函指定109年7月1日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫土地使用變更回饋審議原則第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003877"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5145",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5145,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜核定前完成的協議例外",
+    "question": "臺中一件土地使用個案變更案，計畫明定回饋措施應在都市計畫核定前完成。就第3點所列的協議程序，何者正確？",
+    "options": [
+      "得免完成回饋，只需向都發局備存協議草案",
+      "得免簽協議且因此不必執行任何回饋",
+      "符合得免簽協議的情形，原應完成的回饋仍須做",
+      "仍一律簽協議，並可改於都市計畫核定後回饋"
+    ],
+    "answer": 2,
+    "solution": "第3點第一項但書，對回饋措施應在計畫核定前完成者允許免簽協議書。例外的標的是協議這一步，不是回饋本體；題目給定的核定前完成要求仍在，不能把它改成核定後履行或直接免除土地及代金等回饋事項。",
+    "explanation": "第3點第一項但書，對回饋措施應在計畫核定前完成者允許免簽協議書。例外的標的是協議這一步，不是回饋本體；題目給定的核定前完成要求仍在，不能把它改成核定後履行或直接免除土地及代金等回饋事項。",
+    "optionExplanations": [
+      "書面草案不能替代核定前完成。",
+      "混淆行政程序省略與實質義務免除。",
+      "正確：免的是簽協議而非回饋行為。",
+      "忽略但書，亦錯移履行期限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫土地使用變更回饋審議原則；109年6月29日府授都計字第1090142302號函訂定，原函指定109年7月1日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫土地使用變更回饋審議原則第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003877"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5146",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5146,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜小面積折繳非當然",
+    "question": "臺中某變更案依法應回饋的土地面積剛好一千平方公尺，基地沒有其他特殊條件。申請人想全部折繳。依第4點何者正確？",
+    "options": [
+      "面積必須少於一千才可能折繳，等於一千不算",
+      "只能任意折繳一半，市都委會不得同意全部",
+      "面積符合，無須經委員會同意即當然可折繳",
+      "面積符合一千以下情形，但仍須市都委會同意"
+    ],
+    "answer": 3,
+    "solution": "第4點以應回饋土地面積超過一千平方公尺時原則無償捐地，並指出一千平方公尺以下或基地特殊時，經委員會同意得全部或部分折繳。剛好一千落在以下範圍，但委員會同意仍是獨立的程序條件。",
+    "explanation": "第4點以應回饋土地面積超過一千平方公尺時原則無償捐地，並指出一千平方公尺以下或基地特殊時，經委員會同意得全部或部分折繳。剛好一千落在以下範圍，但委員會同意仍是獨立的程序條件。",
+    "optionExplanations": [
+      "將一千以下誤讀為嚴格少於。",
+      "條文容許全部或一部，未規定折半。",
+      "面積達標不自動完成同意。",
+      "正確：數值含等於，且須同意才適用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫土地使用變更回饋審議原則；109年6月29日府授都計字第1090142302號函訂定，原函指定109年7月1日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫土地使用變更回饋審議原則第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003877"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5147",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5147,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜公共設施地交付前清理",
+    "question": "臺中土地回饋案擬捐贈鄰里性公共設施用地，尚有承租及他項權利，且未完成簡易綠美化。依第5點第1項第1款，何者正確？",
+    "options": [
+      "完成整地綠美化、解除法律關係並經目的事業機關同意後捐贈",
+      "只要綠美化完成，租賃及他項權利保留不影響捐贈",
+      "土地鄰接計畫道路即等同取得目的事業機關同意",
+      "可先辦捐贈，租賃、權利及場地問題一律由市府後續處理"
+    ],
+    "answer": 0,
+    "solution": "第5點對回饋的公共設施用地要求先處理整地與簡易綠美化，並解除租賃、他項權利及限制登記等法律關係，再由目的事業主管機關同意後捐贈予市府。即使區位對，也不能用道路條件代替前置整備及行政同意。",
+    "explanation": "第5點對回饋的公共設施用地要求先處理整地與簡易綠美化，並解除租賃、他項權利及限制登記等法律關係，再由目的事業主管機關同意後捐贈予市府。即使區位對，也不能用道路條件代替前置整備及行政同意。",
+    "optionExplanations": [
+      "正確：同時符合實體整備、法律清理及行政認可。",
+      "法律關係亦須清理，不只做環境工程。",
+      "鄰路是區位原則而非主管機關同意。",
+      "將明定捐贈前的條件倒置為市府事後處理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫土地使用變更回饋審議原則；109年6月29日府授都計字第1090142302號函訂定，原函指定109年7月1日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫土地使用變更回饋審議原則第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003877"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5148",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5148,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜可建築回饋土地的道路條件",
+    "question": "臺中都市計畫變更選擇回饋可建築土地。哪項方案最合第5點第1項第2款的區位和圖書要求？",
+    "options": [
+      "完整可建築，但臨八公尺未開闢計畫道路，仍與已開闢相同",
+      "群分成不可單獨建築的小片地，分散在計畫區內且不標示",
+      "位於變更範圍外，只要用地足夠即可不列入計畫書",
+      "完整可建築、位在變更範圍內、臨八公尺以上已開闢計畫道路，並標於計畫書"
+    ],
+    "answer": 3,
+    "solution": "第5點第一項第二款要求回饋可建築土地具完整可建築性，區位標示在計畫書，並以變更範圍內臨八公尺以上已開闢計畫道路為原則。不能照抄公共設施回饋用地的道路文字而漏掉已開闢，亦不宜將不可建築畸零片地作同等處理。",
+    "explanation": "第5點第一項第二款要求回饋可建築土地具完整可建築性，區位標示在計畫書，並以變更範圍內臨八公尺以上已開闢計畫道路為原則。不能照抄公共設施回饋用地的道路文字而漏掉已開闢，亦不宜將不可建築畸零片地作同等處理。",
+    "optionExplanations": [
+      "欠缺「已開闢」的原則條件。",
+      "缺完整可建築性且未標示。",
+      "漏掉變更範圍內原則及計畫書標示。",
+      "正確：基地、道路現況與計畫書標示均吻合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫土地使用變更回饋審議原則；109年6月29日府授都計字第1090142302號函訂定，原函指定109年7月1日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫土地使用變更回饋審議原則第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003877"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5149",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5149,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜估價人數及協審",
+    "question": "臺中應回饋土地面積一千二百平方公尺，市都委會因基地特殊同意折繳代金。計畫承辦要處理專業估價的委託及審查。依第5點何者正確？",
+    "options": [
+      "本府必須恰委託兩家，遇到管制案件不用公會協審",
+      "由申請人指定一家報價，直接作折繳基礎",
+      "本府委託三家以上專業估價者，並經公會協審",
+      "由公會單獨查估而不另委託任何專業估價者"
+    ],
+    "answer": 2,
+    "solution": "應回饋面積超過一千平方公尺又經委員會同意折繳時，第5點規定市府委託三家以上專業估價者查估，並經公會協審。有政府委託、足人數及公會協審三項要求，缺一不能把估價程序視為完整。",
+    "explanation": "應回饋面積超過一千平方公尺又經委員會同意折繳時，第5點規定市府委託三家以上專業估價者查估，並經公會協審。有政府委託、足人數及公會協審三項要求，缺一不能把估價程序視為完整。",
+    "optionExplanations": [
+      "兩家低於規定且不能免公會協審。",
+      "不是由申請人自行挑一家。",
+      "正確：面積門檻、人數、委託及協審都相符。",
+      "公會協審不取代前階段委託估價。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫土地使用變更回饋審議原則；109年6月29日府授都計字第1090142302號函訂定，原函指定109年7月1日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫土地使用變更回饋審議原則第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003877"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5150",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5150,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜變更後估價的現值下限",
+    "question": "臺中某特殊基地回饋面積一千二百平方公尺且獲准折繳，三家估價平均每平方公尺九千元，當年當地平均公告土地現值為七千元。只依第5點大面積規則，代金應取多少？",
+    "options": [
+      "一千一百七十六萬元",
+      "一千三百二十萬元",
+      "八百四十萬元",
+      "一千零八十萬元"
+    ],
+    "answer": 0,
+    "solution": "回饋土地面積超過一千平方公尺且准折繳之案例依第5點取專業估價平均，但不得低於當年當地平均公告土地現值的十四成。七千乘一點四是九千八百，高於估價平均九千；再乘回饋面積一千二百得一千一百七十六萬元。",
+    "explanation": "回饋土地面積超過一千平方公尺且准折繳之案例依第5點取專業估價平均，但不得低於當年當地平均公告土地現值的十四成。七千乘一點四是九千八百，高於估價平均九千；再乘回饋面積一千二百得一千一百七十六萬元。",
+    "optionExplanations": [
+      "正確：以上下限比較後採九千八百元計算。",
+      "相當於每平方公尺一萬一千元，沒有題設依據。",
+      "以原公告現值直接乘面積，未提高十四成。",
+      "只採估價九千元，低於應保留的下限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫土地使用變更回饋審議原則；109年6月29日府授都計字第1090142302號函訂定，原函指定109年7月1日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫土地使用變更回饋審議原則第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003877"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5151",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5151,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜小額折繳例外的價基",
+    "question": "臺中變更案依法得折繳，應回饋面積八十平方公尺，變更前土地平均公告現值每平方公尺一萬五千元。依第5點小額但書，依規定估算後可否用估算額折繳？",
+    "options": [
+      "估算一百六十八萬元，但低於二百萬元不得使用特例",
+      "估算二百一十萬元，超過特例門檻",
+      "估算一百六十八萬元，低於二百萬元，得依該額折繳",
+      "估算一百二十萬元，可直接按未加成現值折繳"
+    ],
+    "answer": 2,
+    "solution": "本例依小額但書以回饋土地面積乘變更前平均公告現值的一點四倍。八十乘一萬五千再乘一點四為一百六十八萬元，確實低於二百萬元，得按估算額折繳；這是例外計算選項，不應和一般查估變更後地價混算。",
+    "explanation": "本例依小額但書以回饋土地面積乘變更前平均公告現值的一點四倍。八十乘一萬五千再乘一點四為一百六十八萬元，確實低於二百萬元，得按估算額折繳；這是例外計算選項，不應和一般查估變更後地價混算。",
+    "optionExplanations": [
+      "把低於門檻的法律效果說反。",
+      "計算結果不符題示數字。",
+      "正確：基數、加成與門檻均正確。",
+      "漏乘法規所列一點四倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫土地使用變更回饋審議原則；109年6月29日府授都計字第1090142302號函訂定，原函指定109年7月1日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫土地使用變更回饋審議原則第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003877"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5152",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5152,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜個案代金的雙時間條件",
+    "question": "臺中個案變更代金於年中已核計，預計同年年底核定。義務人想於核定後、仍在同一年度的日期才繳。依第5點個案變更規則，何者正確？",
+    "options": [
+      "精確期限採通盤檢討得視情況規定，可自行等核定後",
+      "同年度核計並繳足即符合，不必在核定之前",
+      "應同時在核計當年且核定前繳，不能核定後才繳",
+      "只要在核定前就行，可以跨越核計年度"
+    ],
+    "answer": 2,
+    "solution": "第5點將個案變更代金的時間要求寫成核計當年及都市計畫核定前，須同時成立。題設雖然還在同一年，但繳費落到核定後，便欠缺第二條件。通盤檢討另有依情況調期的規定，不是個案可逕用的判準。",
+    "explanation": "第5點將個案變更代金的時間要求寫成核計當年及都市計畫核定前，須同時成立。題設雖然還在同一年，但繳費落到核定後，便欠缺第二條件。通盤檢討另有依情況調期的規定，不是個案可逕用的判準。",
+    "optionExplanations": [
+      "不同計畫程序的彈性不能自行移植。",
+      "缺核定前這一條件。",
+      "正確：兩個時間條件必須同時遵守。",
+      "缺核計當年這一條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫土地使用變更回饋審議原則；109年6月29日府授都計字第1090142302號函訂定，原函指定109年7月1日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫土地使用變更回饋審議原則第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003877"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5153",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5153,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜回饋代金的入帳基金",
+    "question": "臺中土地使用變更案的回饋代金已繳。財務清冊進行法源對帳，僅依第5點，下列應入哪個基金？",
+    "options": [
+      "臺中市都市更新及都市發展建設基金",
+      "臺中市市地重劃基金",
+      "臺中市地方教育發展基金",
+      "臺中市住宅基金"
+    ],
+    "answer": 0,
+    "solution": "第5點第二項第四款規定折繳代金應繳入臺中市都市更新及都市發展建設基金。應依款項源自都市計畫土地使用變更回饋的法定性質入帳，不能看到變更後位在重劃區、含住宅或附設教育使用便自行變換會計歸屬。",
+    "explanation": "第5點第二項第四款規定折繳代金應繳入臺中市都市更新及都市發展建設基金。應依款項源自都市計畫土地使用變更回饋的法定性質入帳，不能看到變更後位在重劃區、含住宅或附設教育使用便自行變換會計歸屬。",
+    "optionExplanations": [
+      "正確：該特定基金由條文直接指定。",
+      "市地重劃與變更回饋代金非同一財源。",
+      "教育功能不能改寫法定代金入帳對象。",
+      "住宅用途未改變應繳基金的條文明列。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫土地使用變更回饋審議原則；109年6月29日府授都計字第1090142302號函訂定，原函指定109年7月1日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫土地使用變更回饋審議原則第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003877"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5154",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5154,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜程序成本負擔",
+    "question": "臺中土地權利人辦理土地回饋，發生捐贈土地相關稅捐、規費及另項回饋金查估費。只問第6點，費用由哪一方負擔？",
+    "options": [
+      "目的事業主管機關",
+      "捐贈後維護土地的管理人",
+      "土地權利關係人",
+      "出具估價報告的公會"
+    ],
+    "answer": 2,
+    "solution": "第6點把捐贈土地的相關稅捐規費與回饋金估價費用，都分配由土地權利關係人負擔。即使估價程序由市府委託並經公會協審，程序的管理和最終費用負擔仍是不同問題，也不能因未來別人管理就轉嫁成本。",
+    "explanation": "第6點把捐贈土地的相關稅捐規費與回饋金估價費用，都分配由土地權利關係人負擔。即使估價程序由市府委託並經公會協審，程序的管理和最終費用負擔仍是不同問題，也不能因未來別人管理就轉嫁成本。",
+    "optionExplanations": [
+      "目的事業角色不等於負擔費用。",
+      "受贈後管理不是本次成本的負擔事由。",
+      "正確：正是本點明定負擔的主體。",
+      "專業協審與支付估價費分屬不同角色。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫土地使用變更回饋審議原則；109年6月29日府授都計字第1090142302號函訂定，原函指定109年7月1日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫土地使用變更回饋審議原則第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003877"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5155",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5155,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜違協議後分區處理",
+    "question": "臺中土地權利人未履行已簽回饋協議。只問回饋審議原則第7點，關於恢復原使用分區的機制何者正確？",
+    "options": [
+      "都市計畫一經核定，市府永遠不得檢討恢復",
+      "市府只可要求私下換地，法定計畫程序不能使用",
+      "違約日當天原分區自動恢復，不需計畫程序",
+      "市府得依都市計畫法定程序檢討變更恢復"
+    ],
+    "answer": 3,
+    "solution": "第7點把違反協議和市府可檢討恢復原計畫使用分區連結起來，但仍要求依都市計畫法定程序行事。題目不推定分區因單次違約立即自動回復，亦不假設計畫一旦核定後維持不變而不可能再依法調整。",
+    "explanation": "第7點把違反協議和市府可檢討恢復原計畫使用分區連結起來，但仍要求依都市計畫法定程序行事。題目不推定分區因單次違約立即自動回復，亦不假設計畫一旦核定後維持不變而不可能再依法調整。",
+    "optionExplanations": [
+      "條文保留市府按程序檢討的權限。",
+      "將法定程序錯誤排除。",
+      "仍須依法定程序，不會當日自動回復。",
+      "正確：區分得檢討與即時回復。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫土地使用變更回饋審議原則；109年6月29日府授都計字第1090142302號函訂定，原函指定109年7月1日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫土地使用變更回饋審議原則第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003877"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5156",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5156,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜計畫圖籍不合與減免",
+    "question": "臺中某都市計畫重製案，查得原核定計畫、樁位成果與地籍分割資料不合，須調整變更。依第8點，應如何理解與回饋的關係？",
+    "options": [
+      "只要有圖籍落差即當然全免回饋",
+      "應由地政事務所直接免除都市計畫回饋",
+      "這類差異一定要加倍回饋，委員會不得調整",
+      "市都委會得審酌減免，非當然全免"
+    ],
+    "answer": 3,
+    "solution": "第8點第三款將原核定計畫、樁位與地籍分割資料不合而須調整，列為市都委會可審酌減免的事由。它處理實務中的圖籍調整，卻未將可審酌改成必須完全免除，更不是地政事務所可自行決定變更回饋。",
+    "explanation": "第8點第三款將原核定計畫、樁位與地籍分割資料不合而須調整，列為市都委會可審酌減免的事由。它處理實務中的圖籍調整，卻未將可審酌改成必須完全免除，更不是地政事務所可自行決定變更回饋。",
+    "optionExplanations": [
+      "把得審酌誤成自動全免。",
+      "主管審酌者是市都委會。",
+      "忽略條文對這類案件的彈性。",
+      "正確：符合列舉事由，效果為審酌權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫土地使用變更回饋審議原則；109年6月29日府授都計字第1090142302號函訂定，原函指定109年7月1日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫土地使用變更回饋審議原則第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003877"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5157",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5157,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜計畫前合法房屋證明",
+    "question": "臺中權利人主張其土地上在都市計畫發布前即有房屋，想依第8點第五款申請減免。下列何項最符合該款證明要求？",
+    "options": [
+      "鄰居證明屋齡很久，即取代合法認定",
+      "建築主管機關審查屬發布實施前的合法房屋認定文件",
+      "發布後才取得的房屋門牌證明",
+      "單憑在發布前拍攝的房屋外觀照片"
+    ],
+    "answer": 1,
+    "solution": "第8點第五款不只詢問房屋是否早於都市計畫，也要求土地所有權人出具經建築主管機關審查屬計畫發布實施前合法房屋的認定文件。照片、舊門牌或證人可能是線索，仍不是本款指定的最終行政認定文件。",
+    "explanation": "第8點第五款不只詢問房屋是否早於都市計畫，也要求土地所有權人出具經建築主管機關審查屬計畫發布實施前合法房屋的認定文件。照片、舊門牌或證人可能是線索，仍不是本款指定的最終行政認定文件。",
+    "optionExplanations": [
+      "證人陳述不等於主管機關審查文件。",
+      "正確：同時證明時間、合法性及主管機關認定。",
+      "發布後門牌不證明發布前的合法資格。",
+      "照片只顯示曾存在，不當然合法。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫土地使用變更回饋審議原則；109年6月29日府授都計字第1090142302號函訂定，原函指定109年7月1日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫土地使用變更回饋審議原則第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003877"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5158",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5158,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜特殊案部分不適用",
+    "question": "臺中申請土地使用變更的條件確有特殊性，擬請求個別不適用某項地方回饋原則。就第9點何者正確？",
+    "options": [
+      "任何特殊案件都不能就部分原則作例外處理",
+      "可經市都委會同意不適用本原則部分規定",
+      "都市計畫承辦於收件時口頭答覆即可免除全部原則",
+      "只要權利人自行聲明特殊，整套規定均自動不適用"
+    ],
+    "answer": 1,
+    "solution": "第9點為特殊申請保留經市都委會同意不適用部分原則的空間。法定主體是委員會，授權範圍為部分規定。是否特殊並不由權利人單方面判斷，也不會在一提出例外要求後整套回饋規範即失其適用。",
+    "explanation": "第9點為特殊申請保留經市都委會同意不適用部分原則的空間。法定主體是委員會，授權範圍為部分規定。是否特殊並不由權利人單方面判斷，也不會在一提出例外要求後整套回饋規範即失其適用。",
+    "optionExplanations": [
+      "條文確實設有部分例外。",
+      "正確：機關及例外範圍均與明文一致。",
+      "承辦口頭說明不是正式審議授權。",
+      "當事人聲明不等於委員會同意。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫土地使用變更回饋審議原則；109年6月29日府授都計字第1090142302號函訂定，原函指定109年7月1日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫土地使用變更回饋審議原則第9點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003877"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5159",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5159,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜可申請分期的金額",
+    "question": "臺中住宅區變更為商業區，依法核定應繳回饋金八十萬元。依分期辦法第3條，如其他條件皆具備，何者是得申請分期的部分？",
+    "options": [
+      "一百一十萬元",
+      "八十萬元",
+      "五十萬元",
+      "三十萬元"
+    ],
+    "answer": 2,
+    "solution": "第3條將得申請分期的範圍限於超過三十萬元的部分，而非整筆在跨越門檻時一起分期。題設總額八十萬元，扣掉門檻三十萬元剩五十萬元，只有這個差額落入申請範圍，並非已當然核准分期。",
+    "explanation": "第3條將得申請分期的範圍限於超過三十萬元的部分，而非整筆在跨越門檻時一起分期。題設總額八十萬元，扣掉門檻三十萬元剩五十萬元，只有這個差額落入申請範圍，並非已當然核准分期。",
+    "optionExplanations": [
+      "不能把門檻加到總額上。",
+      "整筆核定額不是分期範圍。",
+      "正確：八十萬元減三十萬元。",
+      "三十萬元是先扣除的起算門檻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫住宅區變更為商業區回饋金分期繳納作業辦法；100年4月27日府授法規字第1000073225號令發布；第8條及地方制度法第32條，100年4月29日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫住宅區變更為商業區回饋金分期繳納作業辦法第3條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000598"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5160",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5160,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜分期期間與期數",
+    "question": "臺中住變商的回饋金採辦法容許的最長完整期程，每三個月一期。只問第4條，最長三年完整換算共有幾期？",
+    "options": [
+      "三十六期",
+      "十二期",
+      "九期",
+      "六期"
+    ],
+    "answer": 1,
+    "solution": "第4條規定每三個月為一期，分期期間最長不得超過三年。三年等於三十六個月，除以每期三個月等於十二期。這是把法定最長期間換算成完整期數，未改變應按年息加計利息，也不表示每份契約必須訂滿十二期。",
+    "explanation": "第4條規定每三個月為一期，分期期間最長不得超過三年。三年等於三十六個月，除以每期三個月等於十二期。這是把法定最長期間換算成完整期數，未改變應按年息加計利息，也不表示每份契約必須訂滿十二期。",
+    "optionExplanations": [
+      "把每月誤認為一期。",
+      "正確：三十六個月除三個月等於十二。",
+      "九期只有二十七個月，未到最長。",
+      "相當於每半年一期，不符題設。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫住宅區變更為商業區回饋金分期繳納作業辦法；100年4月27日府授法規字第1000073225號令發布；第8條及地方制度法第32條，100年4月29日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫住宅區變更為商業區回饋金分期繳納作業辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000598"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5161",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5161,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜一般分期利息口徑",
+    "question": "臺中住宅區變更為商業區的回饋金已合法分期，義務人均未逾期。僅依分期辦法第4條，平常分期利息按何口徑計？",
+    "options": [
+      "以年息百分之一加計",
+      "只要如期繳納即無利息",
+      "以年息百分之十二加計",
+      "以每期百分之一加計"
+    ],
+    "answer": 0,
+    "solution": "第4條用三個月安排每期，是繳款時間單位；利息率則另用年息百分之一。不能將每一期誤套同一個百分之一，也不能把第6條的遲延利率拿來算正常分期。題目未問付款表或精算方式，只比較明列的計息口徑。",
+    "explanation": "第4條用三個月安排每期，是繳款時間單位；利息率則另用年息百分之一。不能將每一期誤套同一個百分之一，也不能把第6條的遲延利率拿來算正常分期。題目未問付款表或精算方式，只比較明列的計息口徑。",
+    "optionExplanations": [
+      "正確：正常分期採年息百分之一。",
+      "無遲延不代表原約定分期無利息。",
+      "百分之十二是逾期的遲延利率。",
+      "把年度利率改成逐期利率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫住宅區變更為商業區回饋金分期繳納作業辦法；100年4月27日府授法規字第1000073225號令發布；第8條及地方制度法第32條，100年4月29日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫住宅區變更為商業區回饋金分期繳納作業辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000598"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5162",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5162,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜擔保先於執照領取",
+    "question": "臺中住變商案件申請分期回饋金，義務人希望先領變更使用執照後再附擔保。依第5條第一項，下列正確順序是什麼？",
+    "options": [
+      "提供等值擔保，與都發局訂分期契約後才能領照",
+      "先與建築師簽繳款承諾，就可免等值擔保領照",
+      "先領照，再提供擔保並訂契約",
+      "只要付第一期金額，尚未訂約也能領照"
+    ],
+    "answer": 0,
+    "solution": "第5條把與都發局訂立分期繳納契約及提供對價等值擔保設為領取使用執照或變更使用執照的前置條件。個別繳款、案件已收件或私人承諾並非等值擔保與分期契約本身，不可用來交換領照程序的先後。",
+    "explanation": "第5條把與都發局訂立分期繳納契約及提供對價等值擔保設為領取使用執照或變更使用執照的前置條件。個別繳款、案件已收件或私人承諾並非等值擔保與分期契約本身，不可用來交換領照程序的先後。",
+    "optionExplanations": [
+      "正確：擔保和分期契約在領照之前。",
+      "建築師承諾不代替市府契約與擔保。",
+      "倒置法定先後。",
+      "只付款仍缺第5條要求的條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫住宅區變更為商業區回饋金分期繳納作業辦法；100年4月27日府授法規字第1000073225號令發布；第8條及地方制度法第32條，100年4月29日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫住宅區變更為商業區回饋金分期繳納作業辦法第5條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000598"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5163",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5163,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜不動產擔保順位",
+    "question": "臺中住變商回饋金分期案件，義務人提出同一筆價值等額的不動產作擔保，但願提供的順位只有第二順位。依第5條第二項如何認定？",
+    "options": [
+      "不動產一律不得作擔保，因此第一順位也不能用",
+      "第二順位可接受，但須改以不動產租賃契約記載",
+      "只要足額即可，第一順位和第二順位沒有差別",
+      "不符合以不動產抵押擔保時的第一順位要求"
+    ],
+    "answer": 3,
+    "solution": "第5條第二項列舉銀行定存單、國庫債券、不動產第一順位抵押及銀行履約保證等擔保品種類。題中價值等額仍不是足夠條件，若選不動產抵押，須有第一順位。不能拿與順位無關的租賃資料替代，也非完全排除不動產擔保。",
+    "explanation": "第5條第二項列舉銀行定存單、國庫債券、不動產第一順位抵押及銀行履約保證等擔保品種類。題中價值等額仍不是足夠條件，若選不動產抵押，須有第一順位。不能拿與順位無關的租賃資料替代，也非完全排除不動產擔保。",
+    "optionExplanations": [
+      "條文有條件容許第一順位抵押。",
+      "租賃契約不能把第二順位變成第一順位。",
+      "等值與可接受擔保種類各有要件。",
+      "正確：金額相符仍欠抵押所定順位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫住宅區變更為商業區回饋金分期繳納作業辦法；100年4月27日府授法規字第1000073225號令發布；第8條及地方制度法第32條，100年4月29日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫住宅區變更為商業區回饋金分期繳納作業辦法第5條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000598"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5164",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5164,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜擔保文件辨識",
+    "question": "臺中回饋金分期擬以銀行文件作等值擔保。承辦只針對第5條第二項的類型做預檢，哪一種在明文列舉中？",
+    "options": [
+      "銀行提供的一般信用狀況證明",
+      "銀行提供的餘額查詢明細",
+      "銀行對借款意向的商業函件",
+      "銀行依法出具的履約保證"
+    ],
+    "answer": 3,
+    "solution": "本條擔保品的列舉是限制條件。可用的銀行相關文件包括定期存單及銀行履約保證，不是所有銀行出具的證明都能產生擔保效果。餘額、信用或借款意向文件只是資訊或合作意向，不能和履約保證這種列舉擔保混同。",
+    "explanation": "本條擔保品的列舉是限制條件。可用的銀行相關文件包括定期存單及銀行履約保證，不是所有銀行出具的證明都能產生擔保效果。餘額、信用或借款意向文件只是資訊或合作意向，不能和履約保證這種列舉擔保混同。",
+    "optionExplanations": [
+      "信用狀況不等同銀行替履約作保。",
+      "查詢明細本身不屬列舉擔保品。",
+      "意向函並不是法條所列保證。",
+      "正確：銀行履約保證有在法定名單。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫住宅區變更為商業區回饋金分期繳納作業辦法；100年4月27日府授法規字第1000073225號令發布；第8條及地方制度法第32條，100年4月29日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫住宅區變更為商業區回饋金分期繳納作業辦法第5條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000598"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5165",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5165,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜連續遲延的額外效果",
+    "question": "臺中某住變商回饋金義務人連續第二期未依約定期限清償。依第6條，除遲延利息外，尚有何種效果？",
+    "options": [
+      "只有逾期的兩期成為到期，其餘不得變動",
+      "只停止計息，未到期的款項可以延後",
+      "視為分期餘額全部到期",
+      "改採重新排期，最長期間重新起算"
+    ],
+    "answer": 2,
+    "solution": "第6條對不按契約期限繳納先規定按年息百分之十二加計遲延利息，若連續二期遲延再發生視為全部到期的效果。這不是只加收兩期的利息，也不能無條件重訂付款期間。題目已明示連續二期，故達加速到期要件。",
+    "explanation": "第6條對不按契約期限繳納先規定按年息百分之十二加計遲延利息，若連續二期遲延再發生視為全部到期的效果。這不是只加收兩期的利息，也不能無條件重訂付款期間。題目已明示連續二期，故達加速到期要件。",
+    "optionExplanations": [
+      "錯過連續遲延的擴及全部效果。",
+      "規定要求加計遲延利息，並不是停息。",
+      "正確：連續二期觸發全部到期。",
+      "未規定重新排期或重算最長期間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫住宅區變更為商業區回饋金分期繳納作業辦法；100年4月27日府授法規字第1000073225號令發布；第8條及地方制度法第32條，100年4月29日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫住宅區變更為商業區回饋金分期繳納作業辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000598"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5166",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5166,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜間斷遲延的分流效果",
+    "question": "臺中回饋金分期案例第一期遲延、第二期按期、第三期又遲延。只判斷第6條且無其他情節，何者正確？",
+    "options": [
+      "第二期正常繳款可取消前後兩次遲延效果",
+      "個別遲延仍計遲延利息，但尚非連續二期遲延",
+      "只要未連續兩期，任何遲延都不加利息",
+      "兩次遲延即視為全部到期，中間按期與否無關"
+    ],
+    "answer": 1,
+    "solution": "第6條分開個別違反契約繳納期限與連續二期遲延兩個層次。第一、第三期皆遲延仍各有遲延利息問題，但被正常繳付的第二期分隔，不能僅靠累計兩次就把全數款項提前視為到期。",
+    "explanation": "第6條分開個別違反契約繳納期限與連續二期遲延兩個層次。第一、第三期皆遲延仍各有遲延利息問題，但被正常繳付的第二期分隔，不能僅靠累計兩次就把全數款項提前視為到期。",
+    "optionExplanations": [
+      "正常繳款會打斷連續，不能消除其他期的遲延。",
+      "正確：同時保留個別遲延利息，排除連續條件。",
+      "有遲延即有利息，不以連續為前提。",
+      "將「連續二期」誤讀成累計兩期。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫住宅區變更為商業區回饋金分期繳納作業辦法；100年4月27日府授法規字第1000073225號令發布；第8條及地方制度法第32條，100年4月29日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫住宅區變更為商業區回饋金分期繳納作業辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000598"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5167",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5167,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜非都市土地開發的準用",
+    "question": "臺中一個非都市土地開發案有相關開發影響費，承辦只問是否可能依本分期繳納辦法辦理。依第7條何者正確？",
+    "options": [
+      "非都市土地都適用住變商都市計畫變更程序",
+      "得按第7條準用分期繳納規定，仍應查個案條件",
+      "此類開發影響費在本條下直接免除繳納",
+      "因為不是住變商，開發影響費一定不在分期範圍"
+    ],
+    "answer": 1,
+    "solution": "第7條將本市其他都市計畫變更、非都市土地開發的相關回饋金、代金及開發影響費納入分期規定準用。準用的是付款程序，不把非都市土地改成都市計畫範圍，也不表示金額本身免繳或所有個案一律核准。",
+    "explanation": "第7條將本市其他都市計畫變更、非都市土地開發的相關回饋金、代金及開發影響費納入分期規定準用。準用的是付款程序，不把非都市土地改成都市計畫範圍，也不表示金額本身免繳或所有個案一律核准。",
+    "optionExplanations": [
+      "措施限於付款規定，不改土地計畫制度。",
+      "正確：準用正涉及非都市土地開發影響費。",
+      "分期是付款節奏，並非免除義務。",
+      "忽略第7條的擴及範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫住宅區變更為商業區回饋金分期繳納作業辦法；100年4月27日府授法規字第1000073225號令發布；第8條及地方制度法第32條，100年4月29日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫住宅區變更為商業區回饋金分期繳納作業辦法第7條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000598"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5168",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5168,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜回饋型態不是容積權",
+    "question": "臺中方案主持人誤認都市計畫土地使用變更的地方回饋只可能支付代金。只問第2點第一項的法定型態，何者正確？",
+    "options": [
+      "公共設施用地、可建築土地或折繳代金",
+      "可建築土地、營業登記費或房屋稅",
+      "容積權利、使用執照或現場施工服務",
+      "公共設施用地、容積權利或建照規費"
+    ],
+    "answer": 0,
+    "solution": "第2點第一項列出的回饋有一定比例以上的公共設施用地、可建築土地或折繳代金，並按附表核計比例。題目只測可用型態，不主張申請人可以無條件任選；各種法定備案、捐贈及折繳程序仍要依其他點另查。",
+    "explanation": "第2點第一項列出的回饋有一定比例以上的公共設施用地、可建築土地或折繳代金，並按附表核計比例。題目只測可用型態，不主張申請人可以無條件任選；各種法定備案、捐贈及折繳程序仍要依其他點另查。",
+    "optionExplanations": [
+      "正確：三種類型都由第一項正面列舉。",
+      "營業與稅務付費不代替計畫回饋。",
+      "三種均非此處法定回饋型態。",
+      "容積權利及建照規費並非所列型態。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫土地使用變更回饋審議原則；109年6月29日府授都計字第1090142302號函訂定，原函指定109年7月1日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫土地使用變更回饋審議原則第2點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003877"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5169",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5169,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市計畫回饋｜恢復原區位與審酌減免",
+    "question": "臺中一塊原屬可建築分區的土地，曾變更為公共設施用地，未徵收亦未開闢，檢討已無保留必要並擬恢復原使用分區性質。依第8點何者正確？",
+    "options": [
+      "符合原分區恢復型情形，市都委會得審酌減免",
+      "只要土地原私有，即當然全部免回饋",
+      "必須先徵收並完成公共設施後，才有減免可能",
+      "取消公共設施用地後一律不得恢復原分區性質"
+    ],
+    "answer": 0,
+    "solution": "第8點第一款考慮土地原可建築、曾轉公共設施、尚未徵收或開闢，後來經檢討不必保留而恢復原分區性質。題目逐一提供這些條件，結果是市都委會得審酌減免，並不靠私人所有權身分取得自動全免。",
+    "explanation": "第8點第一款考慮土地原可建築、曾轉公共設施、尚未徵收或開闢，後來經檢討不必保留而恢復原分區性質。題目逐一提供這些條件，結果是市都委會得審酌減免，並不靠私人所有權身分取得自動全免。",
+    "optionExplanations": [
+      "正確：所有列舉事實對應原分區恢復事由。",
+      "是否私有並非本款全免判準。",
+      "條文考量的恰是尚未徵收或開闢。",
+      "忽略得恢復原性質的法定事由。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫土地使用變更回饋審議原則；109年6月29日府授都計字第1090142302號函訂定，原函指定109年7月1日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫土地使用變更回饋審議原則第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003877"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4403",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4403,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜孔隙結構與影像定義",
+    "question": "兩個透水混凝土圓柱都量得相同總孔隙率。甲有許多小孔，乙有較少的大孔。根據總孔隙率相同，何者可以直接成立？",
+    "options": [
+      "只確認總孔隙率相同",
+      "兩個試件的壓縮曲線必逐點相同",
+      "兩個試件的孔道連通方向必相同",
+      "兩個試件的孔隙數量和位置必相同"
+    ],
+    "answer": 0,
+    "solution": "總孔隙率只總結空隙體積和總試件體積的比值，沒有保留孔隙大小、分布或能否相通的資料。不同孔隙結構即使合計體積相同，也可能造成不同的材料變形和壓縮反應。",
+    "explanation": "總孔隙率只總結空隙體積和總試件體積的比值，沒有保留孔隙大小、分布或能否相通的資料。不同孔隙結構即使合計體積相同，也可能造成不同的材料變形和壓縮反應。",
+    "optionExplanations": [
+      "正確：只說明全體積的比例",
+      "總比例不足以指定力學曲線",
+      "連通方向需要另行觀察",
+      "小孔與大孔可用不同數量達相同總體積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4404",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4404,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜孔隙結構與影像定義",
+    "question": "透水混凝土切片照片顯示表面孔面積占比約百分之二十，另一項體積法量到有效孔隙率百分之十五。為何不應直接宣稱測錯？",
+    "options": [
+      "二維截面與三維有效連通孔隙的定義不同",
+      "體積法所得一律都必高於切面值",
+      "只要孔隙占比皆用百分率，兩數就該一致",
+      "截面孔面積一定比任何體積孔隙率準確"
+    ],
+    "answer": 0,
+    "solution": "單張切面上的孔隙投影可含被切到的孤立孔，且仍是特定位置的二維資訊。有效孔隙率通常採用不同的試驗定義與可達空間範圍，所以兩值有差應先檢查所量是否同一物理量。",
+    "explanation": "單張切面上的孔隙投影可含被切到的孤立孔，且仍是特定位置的二維資訊。有效孔隙率通常採用不同的試驗定義與可達空間範圍，所以兩值有差應先檢查所量是否同一物理量。",
+    "optionExplanations": [
+      "正確：量測維度及連通判準不同",
+      "大小順序沒有此通則",
+      "單位相同不保證定義相同",
+      "不能用二維值一概替代體積法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4405",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4405,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜孔隙結構與影像定義",
+    "question": "假想試體體積五百立方公分，影像重建估計孔隙一百二十五立方公分。其中按試驗定義可從指定表面連通的孔隙體積八十立方公分。可連通孔隙占全部孔隙比例為何？",
+    "options": [
+      "百分之十六",
+      "百分之六十四",
+      "百分之二十五",
+      "百分之三十六"
+    ],
+    "answer": 1,
+    "solution": "本題問的是全部孔隙之中有多少體積符合指定連通，分母應取一百二十五而不是整塊試件五百。用八十除以一百二十五得到百分之六十四。若改問占試體總體積才用五百作分母。",
+    "explanation": "本題問的是全部孔隙之中有多少體積符合指定連通，分母應取一百二十五而不是整塊試件五百。用八十除以一百二十五得到百分之六十四。若改問占試體總體積才用五百作分母。",
+    "optionExplanations": [
+      "這是連通孔占整體試件的比例",
+      "正確：連通孔體積除全部孔體積",
+      "這是總孔隙占整體試件的比例",
+      "這是其餘孔隙占所有孔隙的比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4406",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4406,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜孔隙結構與影像定義",
+    "question": "兩張等面積切面由同一試體的不同位置切出，甲局部有大孔集中，乙孔較均勻。擬以切片影像估整體隨機孔隙，應如何安排？",
+    "options": [
+      "多位置取樣，列明取向與離散",
+      "只取孔較大的一片當成真實全體孔隙",
+      "只取孔較均勻的一片並視為無統計誤差",
+      "以肉眼取兩片中較漂亮的一張作全試體代表"
+    ],
+    "answer": 0,
+    "solution": "切片量測只提供有限平面上的孔隙資訊。若孔隙群集，單一截面尤其易受到位置影響；多位置及明確的取向可以揭露樣本間變動，再把統計結果限定在實際量測及抽樣的範圍。",
+    "explanation": "切片量測只提供有限平面上的孔隙資訊。若孔隙群集，單一截面尤其易受到位置影響；多位置及明確的取向可以揭露樣本間變動，再把統計結果限定在實際量測及抽樣的範圍。",
+    "optionExplanations": [
+      "正確：保留取樣位置並交代變異",
+      "選大孔片會有取樣偏差",
+      "均勻外觀不保證具代表性",
+      "主觀選片沒有適切的抽樣依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4407",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4407,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜孔隙結構與影像定義",
+    "question": "透水混凝土影像分析把所有與切片邊界接觸的區塊標為孔隙，其中有些是裁切遮蔽形成的無資料像素。這會造成什麼資料問題？",
+    "options": [
+      "只會改變照片顏色，不影響統計",
+      "可以自動恢復所有真實孔隙的原始三維形狀",
+      "所有邊界像素等同混凝土，不必分標",
+      "把無資料與真實孔洞合併，可能高估孔隙占比"
+    ],
+    "answer": 3,
+    "solution": "無資料區與被辨識為孔洞的區域不是同一件事。若將遮蔽的像素也列入孔面積，計算分子便可能包含不存在於有效樣本域的空間；應先建立可分析的範圍並標示缺值。",
+    "explanation": "無資料區與被辨識為孔洞的區域不是同一件事。若將遮蔽的像素也列入孔面積，計算分子便可能包含不存在於有效樣本域的空間；應先建立可分析的範圍並標示缺值。",
+    "optionExplanations": [
+      "分類會直接改變計數面積",
+      "二維標記無法恢復三維形狀",
+      "真實邊緣孔仍可能存在",
+      "正確：錯把缺少觀察當成空隙"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4408",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4408,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜孔隙結構與影像定義",
+    "question": "兩個試件總孔隙率相同而抗壓不同。研究發現甲孔隙多沿單一方向群集、乙較分散，但兩種試件的漿體性能也不相同。何者說法較準確？",
+    "options": [
+      "由總孔隙相同可推定漿體性能一定不相關",
+      "漿體不同表示兩組根本不能測出任何反應",
+      "未能排除漿體差異",
+      "已證明差異完全取決於孔隙的群集方向"
+    ],
+    "answer": 2,
+    "solution": "當孔隙空間分布和漿體性質同時不同，量測的抗壓差便可能包含兩個因素及其交互作用。現有結果可以提出候選機制，但要單獨辨識群集方向，仍需相容對照或獨立的量測資料。",
+    "explanation": "當孔隙空間分布和漿體性質同時不同，量測的抗壓差便可能包含兩個因素及其交互作用。現有結果可以提出候選機制，但要單獨辨識群集方向，仍需相容對照或獨立的量測資料。",
+    "optionExplanations": [
+      "孔隙率不決定漿體性質",
+      "仍可描述已量到的反應差",
+      "正確：避免將同時變化誤寫成單一因果",
+      "未控制漿體性能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4409",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4409,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜孔隙結構與影像定義",
+    "question": "一個假想透水混凝土影像資料在同一位置有兩個獨立孔，只有在較粗解析度的影像中，兩孔像素才被判為相連。可用它確認實體連通嗎？",
+    "options": [
+      "不能，因此一定要將兩孔都標成完全無孔",
+      "不能，須先排除解析度把薄隔牆抹去的影響",
+      "可以，影像越粗越能保留所有薄隔牆",
+      "可以，只要粗圖顯示連接即一定是真實通道"
+    ],
+    "answer": 1,
+    "solution": "解析度有限或影像平滑可能使細薄的固體區域消失，讓原本分開的孔在影像上看起來連通。要報告三維或實際的可通路徑，還需更適合的量測或交叉檢查，並標明尺度。",
+    "explanation": "解析度有限或影像平滑可能使細薄的固體區域消失，讓原本分開的孔在影像上看起來連通。要報告三維或實際的可通路徑，還需更適合的量測或交叉檢查，並標明尺度。",
+    "optionExplanations": [
+      "真孔是否存在與彼此是否連通不同",
+      "正確：可先檢查是否為影像處理產生的連接",
+      "降低解析力可能抹去薄構造",
+      "粗解析度不充分證明物理連通"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4410",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4410,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜孔隙結構與影像定義",
+    "question": "同批立方試體以影像分析得到孔徑統計。報告把「平均孔徑」直接寫成「最大孔的直徑」。兩者關係為何？",
+    "options": [
+      "最大孔徑必定等於平均孔徑的一半",
+      "兩種統計量，須註明定義",
+      "兩者一定完全相同，因孔都有三維體積",
+      "只要取同一張影像，兩者便會自動相等"
+    ],
+    "answer": 1,
+    "solution": "平均孔徑總結所有納入計算的孔，最大孔徑描述其中最大的一個，在分布不一致時通常不能互換。此外不規則孔可採等效圓徑或其他代表長度，應註明定義及有效取樣範圍。",
+    "explanation": "平均孔徑總結所有納入計算的孔，最大孔徑描述其中最大的一個，在分布不一致時通常不能互換。此外不規則孔可採等效圓徑或其他代表長度，應註明定義及有效取樣範圍。",
+    "optionExplanations": [
+      "不存在固定倍數",
+      "正確：區分平均和極值且記錄等效尺度",
+      "立體孔沒有同一尺寸保證",
+      "同一數據也可有不同統計指標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4411",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4411,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜單軸壓縮與曲線判讀",
+    "question": "相同透水混凝土壓縮試體的外輪廓面積一萬平方毫米，某截面影像估固相投影七千五百平方毫米。五十千牛頓時，報告定義名義壓應力按外輪廓面積計；編者應如何標示？",
+    "options": [
+      "約六點六七兆帕，代表外輪廓名義值",
+      "二十兆帕，代表外輪廓名義值",
+      "五兆帕，等於每個骨材接觸點的壓力",
+      "五兆帕，且不是固體內逐點的應力"
+    ],
+    "answer": 3,
+    "solution": "依題設的名義應力定義，用外荷載除以完整外輪廓面積，不能因有影像提供固相投影而自行改分母。相同外力在多孔固體內可沿不同局部路徑分配，名義值也不等同各位置的真實應力。",
+    "explanation": "依題設的名義應力定義，用外荷載除以完整外輪廓面積，不能因有影像提供固相投影而自行改分母。相同外力在多孔固體內可沿不同局部路徑分配，名義值也不等同各位置的真實應力。",
+    "optionExplanations": [
+      "採用了指定基準以外的固相面積",
+      "採用了孔隙面積",
+      "名義平均不給局部壓力",
+      "正確：五萬牛頓除一萬平方毫米"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4412",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4412,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜單軸壓縮與曲線判讀",
+    "question": "壓盤按相同速度壓縮兩透水混凝土試體，研究者用側面標距追蹤應變。甲試體一端的整平層變形較多。若要比較試體內部軸向應變，優先使用什麼？",
+    "options": [
+      "僅用兩個試體的最大載重",
+      "僅用機臺壓盤的總行程",
+      "把壓盤全行程全部當成試體內位移",
+      "試體側面相同有效標距的局部縮短"
+    ],
+    "answer": 3,
+    "solution": "壓盤的行程可以包括機架、試件端面與整平層的壓縮，而試件材料內部應變應由選定標距內的縮短求得。用匹配標距的資料可減少把裝置或端層伸縮算為試件本身的誤差。",
+    "explanation": "壓盤的行程可以包括機架、試件端面與整平層的壓縮，而試件材料內部應變應由選定標距內的縮短求得。用匹配標距的資料可減少把裝置或端層伸縮算為試件本身的誤差。",
+    "optionExplanations": [
+      "力不給位移或應變",
+      "總行程含外部變形",
+      "把額外變形混到材料觀測中",
+      "正確：位置對應材料本身標距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4413",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4413,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜單軸壓縮與曲線判讀",
+    "question": "兩支透水混凝土試體的峰值抗壓名義應力相同。若要確認初期受壓剛度是否相同，最重要是取得哪一項？",
+    "options": [
+      "兩個試體峰值出現當下的影像顏色",
+      "兩個試體未測試前的名義標準高度",
+      "同低應變段的應力應變曲線",
+      "兩試體各自的峰值數字再取平均"
+    ],
+    "answer": 2,
+    "solution": "峰值描述曲線上可達的最大應力，沒有提供初期的斜率。初期剛度應在清楚定義的低應變區段比較應力變化與應變變化，並注意兩件所用標距與名義應力定義是否一致。",
+    "explanation": "峰值描述曲線上可達的最大應力，沒有提供初期的斜率。初期剛度應在清楚定義的低應變區段比較應力變化與應變變化，並注意兩件所用標距與名義應力定義是否一致。",
+    "optionExplanations": [
+      "外觀不提供低應變區變化",
+      "只有起始幾何不能得到斜率",
+      "正確：可直接計算同區間斜率",
+      "取平均仍只是峰值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4414",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4414,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜單軸壓縮與曲線判讀",
+    "question": "兩個假想透水混凝土小試體的受壓曲線以同一外輪廓面積換算。甲乙在同一應變點的名義應力均五兆帕；在下一個共同應變點，甲增加兩兆帕、乙增加一兆帕。該區間的割線模數如何比？",
+    "options": [
+      "甲是乙三倍",
+      "乙是甲兩倍",
+      "兩者相同",
+      "甲是乙兩倍"
+    ],
+    "answer": 3,
+    "solution": "割線模數是指定兩點之間的應力增加量除以相應的應變增加量。本題兩個試件用同一應變區間，分母相同，故比值等於兩個應力增量之比。前一端的應力相等不保證下一段斜率相等。",
+    "explanation": "割線模數是指定兩點之間的應力增加量除以相應的應變增加量。本題兩個試件用同一應變區間，分母相同，故比值等於兩個應力增量之比。前一端的應力相等不保證下一段斜率相等。",
+    "optionExplanations": [
+      "應使用增量，不是取任意終點倍數",
+      "分子大小順序顛倒",
+      "只看起始應力相同",
+      "正確：同分母，兩與一之比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4415",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4415,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜單軸壓縮與曲線判讀",
+    "question": "比較含隨機孔隙的壓縮小試體時，研究者只用一支高值和另一組一支低值就宣布材型差，兩組均無重複量測。主要欠缺什麼？",
+    "options": [
+      "各組重複試體與樣本間離散資料",
+      "試件肉眼照片的背景材質",
+      "將兩高低數值平均後再當成每一組",
+      "固定將兩組力單位改成同一種公制再重寫結論"
+    ],
+    "answer": 0,
+    "solution": "隨機孔隙的大小及位置可能使相同材料組中也出現不同反應。每組只測單一樣本，無法區分組別差與組內自然離散，因此應取得重複試驗、用一致方法報告分布，再作受限的比較。",
+    "explanation": "隨機孔隙的大小及位置可能使相同材料組中也出現不同反應。每組只測單一樣本，無法區分組別差與組內自然離散，因此應取得重複試驗、用一致方法報告分布，再作受限的比較。",
+    "optionExplanations": [
+      "正確：可以分辨組內散布與組間差",
+      "外觀背景不是重複資料",
+      "平均兩組是消除差別而非驗證",
+      "相同單位不足以確定孔隙變異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4416",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4416,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜單軸壓縮與曲線判讀",
+    "question": "各組都做單軸壓縮，但第一組採峰前標準區間擬合模數，第二組採含峰後軟化的全區段作割線。可直接說模數差就是透水混凝土孔隙構造不同嗎？",
+    "options": [
+      "不能，因此孔隙構造永遠不會影響反應",
+      "可以，峰後資料較長足可替代所有峰前資訊",
+      "不能，應恢復同一應變區間與模數定義再對照",
+      "可以，模數以同一壓力單位記便可相比"
+    ],
+    "answer": 2,
+    "solution": "模數從何段曲線取得是計算定義的一部分。峰後軟化的段落與峰前初期斜率所代表的物理狀態不同；若區間不對齊，數值差可能是取值方法造成，不能全部歸因孔隙。",
+    "explanation": "模數從何段曲線取得是計算定義的一部分。峰後軟化的段落與峰前初期斜率所代表的物理狀態不同；若區間不對齊，數值差可能是取值方法造成，不能全部歸因孔隙。",
+    "optionExplanations": [
+      "資料不足不等於孔隙永遠無影響",
+      "峰後不能直接代替峰前剛度",
+      "正確：先控制不同取法這項混淆",
+      "同單位不能讓定義一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4417",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4417,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜單軸壓縮與曲線判讀",
+    "question": "透水混凝土兩批的名義應力均按外輪廓面積換算。某報告另以有效孔隙率估算固相面積，想直接當成受壓截面的真實承力面。這項換算最需留意什麼？",
+    "options": [
+      "換算面積後可視為孔隙確定完全不影響力學",
+      "有效孔隙率必等於任一切面所有孔隙面積比",
+      "只要用它乘外輪廓面積便可得每個接觸點力值",
+      "有效孔隙率是體積概念，不等於指定切面有效傳力面積"
+    ],
+    "answer": 3,
+    "solution": "有效孔隙率描述指定試驗條件可到達的孔空間比例。即使以其補數作幾何估算，也不能確認某一截面各部位的固相是否連續參與壓縮；欲談真實承力區仍須截面與傳力的額外資料。",
+    "explanation": "有效孔隙率描述指定試驗條件可到達的孔空間比例。即使以其補數作幾何估算，也不能確認某一截面各部位的固相是否連續參與壓縮；欲談真實承力區仍須截面與傳力的額外資料。",
+    "optionExplanations": [
+      "換算不會消除孔結構對反應的影響",
+      "取樣平面與體積測試不同",
+      "整體面積不提供局部分力",
+      "正確：體積比例與力學接觸範圍不是同一定義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4418",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4418,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜單軸壓縮與曲線判讀",
+    "question": "同一台機器測透水混凝土的應力應變曲線，因一組試體先停止，兩組都量到峰值，但只有一組完整保留峰後區。何者適當？",
+    "options": [
+      "應把已量得的兩組峰值全部刪除",
+      "只可比較兩組共有的峰值",
+      "可從同一峰值推斷兩組衰減形狀相同",
+      "可把先停止組的峰後全部記為零應力"
+    ],
+    "answer": 1,
+    "solution": "量到峰值上下的資料完整度會限制結論範圍。兩組的峰值皆有觀測，可就同定義的峰值比較，但沒有量到的峰後曲線不能補為零或假定等同另一組；應個別註明試驗停止狀態。",
+    "explanation": "量到峰值上下的資料完整度會限制結論範圍。兩組的峰值皆有觀測，可就同定義的峰值比較，但沒有量到的峰後曲線不能補為零或假定等同另一組；應個別註明試驗停止狀態。",
+    "optionExplanations": [
+      "可以保留已合法量到的峰值",
+      "正確：資料齊足的量可以比較",
+      "峰值不決定衰減形狀",
+      "停止代表缺資料而非零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4419",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4419,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜材料對照和模型範圍",
+    "question": "透水混凝土原始研究同時測骨材粒級及孔隙分布。若比較同一種骨材粒級的兩種試件，哪一點仍應量測而不能先假定相同？",
+    "options": [
+      "量測形成的孔徑與連通分布",
+      "所有試件標題使用的字體家族",
+      "材料名稱在表格內的位置是否對齊",
+      "骨材粒級標示文字是否完全同樣長"
+    ],
+    "answer": 0,
+    "solution": "同粒級可以控制投入骨材的名義尺度，但最後形成的孔洞仍受到整體分布與材料配置的影響。要把孔隙性質與力學反應連在一起，應以實際影像或其他物理觀測確認孔隙狀態。",
+    "explanation": "同粒級可以控制投入骨材的名義尺度，但最後形成的孔洞仍受到整體分布與材料配置的影響。要把孔隙性質與力學反應連在一起，應以實際影像或其他物理觀測確認孔隙狀態。",
+    "optionExplanations": [
+      "正確：粒級不是孔隙分布的充分條件",
+      "排版不能提供材料觀測",
+      "表格位置不影響孔隙結構",
+      "文字長短不是實際粒級和孔隙"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4420",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4420,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜材料對照和模型範圍",
+    "question": "同一批透水混凝土以斷層重建得到兩張水平切片，第一張的孔和第二張的孔在平面投影中部分重合，但中間層尚未掃描。可否直接認定孔道已連接兩層？",
+    "options": [
+      "可以，只要兩層孔隙率相同就能補足中間層",
+      "不可，還需中間層的連續通路證據",
+      "可以，投影重合即保證兩層相通",
+      "不可，因此一定沒有任何通路"
+    ],
+    "answer": 1,
+    "solution": "不同高度的孔洞投影可以重合，即使中間仍有固體結構將其分隔。連通表示三維上存在連續路徑，不是二維投影重合；應先補中間位置的觀測或其他可識別連通的試驗。",
+    "explanation": "不同高度的孔洞投影可以重合，即使中間仍有固體結構將其分隔。連通表示三維上存在連續路徑，不是二維投影重合；應先補中間位置的觀測或其他可識別連通的試驗。",
+    "optionExplanations": [
+      "比例相同亦無法重建缺失切片",
+      "正確：空間連續須有中間資料支持",
+      "投影不提供兩表面的連接狀態",
+      "資料欠缺不表示必無通路"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4421",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4421,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜材料對照和模型範圍",
+    "question": "課堂對同一透水混凝土體積域分成三區，體積比為一比二比一，孔隙率分別十、二十與三十百分點。合計總孔隙率與中心區孔隙占全部孔隙的比例各為何？",
+    "options": [
+      "總孔隙率百分之三十，中心區占一半",
+      "總孔隙率百分之二十，中心區占一半",
+      "總孔隙率百分之二十五，中心區占四分之一",
+      "總孔隙率百分之二十，中心區占三分之一"
+    ],
+    "answer": 1,
+    "solution": "將三區體積份數視為一、二、一時，各區孔體積比例為零點一、零點四、零點三。總孔體積零點八除四份總體積得百分之二十，中心區的零點四除零點八則為全部孔體積的一半。",
+    "explanation": "將三區體積份數視為一、二、一時，各區孔體積比例為零點一、零點四、零點三。總孔體積零點八除四份總體積得百分之二十，中心區的零點四除零點八則為全部孔體積的一半。",
+    "optionExplanations": [
+      "把單區最高孔隙率當全體",
+      "正確：兩個問題使用不同但正確的分母",
+      "兩個分母都未依實際體積份數",
+      "以區域數量代替中心區孔體積比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4422",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4422,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜材料對照和模型範圍",
+    "question": "影像把一塊透水混凝土截面中兩個形狀不同的孔換算為相同的等面積圓徑。研究者能不能因此判定兩孔在同方向受壓的應力集中完全一致？",
+    "options": [
+      "不能，形狀、方向與周邊固體條件仍可能不同",
+      "可以，同等孔面積保證尖端曲率一樣",
+      "可以，等面積圓徑已描述所有幾何細節",
+      "不能，所以能確定兩孔周界長度一定相同"
+    ],
+    "answer": 0,
+    "solution": "等面積圓徑把不同幾何用面積這一項資訊換算為尺度。它不保留孔的長短軸、周界細節或對載向的姿態；因此不能從同一等效圓徑推出每一處的局部應力或周界皆相同。",
+    "explanation": "等面積圓徑把不同幾何用面積這一項資訊換算為尺度。它不保留孔的長短軸、周界細節或對載向的姿態；因此不能從同一等效圓徑推出每一處的局部應力或周界皆相同。",
+    "optionExplanations": [
+      "正確：保留等效指標未包含的幾何狀態",
+      "尖端曲率不由面積唯一決定",
+      "同面積不是完全同形",
+      "周長可能不一樣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4423",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4423,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜材料對照和模型範圍",
+    "question": "透水混凝土研究報告同時考察試件孔隙與力學反應。若想把壓縮結果用來宣稱水流通暢，應如何處理？",
+    "options": [
+      "只要試件有明顯孔洞就保證整體通水表現",
+      "利用壓縮機的行程除時間當成水流速度",
+      "另取與水流連通及水力反應對應的觀測",
+      "由壓縮峰值直接讀出可通過的流量"
+    ],
+    "answer": 2,
+    "solution": "力學曲線和水流性能是兩種不同的觀測。孔可能相互連通也可能被固體隔開，抗壓資料不一定包含孔道通量的資訊。若要主張通水，還需要對應的孔道連通證據與水力量測。",
+    "explanation": "力學曲線和水流性能是兩種不同的觀測。孔可能相互連通也可能被固體隔開，抗壓資料不一定包含孔道通量的資訊。若要主張通水，還需要對應的孔道連通證據與水力量測。",
+    "optionExplanations": [
+      "可見孔不代表全域連通",
+      "壓頭速度不是試件內水速",
+      "正確：分開驗證不同性能",
+      "力沒有流量單位及關聯資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4424",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4424,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜材料對照和模型範圍",
+    "question": "從壓縮結果建立孔隙模型。訓練資料只包含小骨材粒級，待預測試件則使用大粒級且孔道特徵超出量測範圍。何者是合理的標記？",
+    "options": [
+      "用小粒級曲線吻合即已驗證大粒級",
+      "同為透水混凝土即可當成內插",
+      "這是超出已校核資料範圍的外推",
+      "新骨材粒級不必重新核對"
+    ],
+    "answer": 2,
+    "solution": "模型吻合既有資料只代表在所試條件內有一定的支援。新的骨材粒級及孔道分布既未被校核，將其代入屬於外推；宜另以相符的試件量測確認適用範圍，而非聲稱已驗證。",
+    "explanation": "模型吻合既有資料只代表在所試條件內有一定的支援。新的骨材粒級及孔道分布既未被校核，將其代入屬於外推；宜另以相符的試件量測確認適用範圍，而非聲稱已驗證。",
+    "optionExplanations": [
+      "既有組校核並非新組驗證",
+      "材料名稱相同不能消除範圍",
+      "正確：如實標注預測超出訓練條件",
+      "新的孔隙分布仍須檢查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4425",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4425,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜材料對照和模型範圍",
+    "question": "有兩個透水混凝土截面以同樣影像解析度處理。影像分析員為了讓顯示對比相近，重新選擇各自的孔隙二值化門檻。若兩張圖換算的孔隙率不同，應多核對什麼？",
+    "options": [
+      "孔隙率差值一律認定為材料密度差",
+      "切面保持同大小就可排除所有影像偏差",
+      "門檻定義、遮罩與分割靈敏度造成的偏差",
+      "只保留比較好看的圖而不提供二值化設定"
+    ],
+    "answer": 2,
+    "solution": "像素是孔或固體的分割門檻會改變統計面積，特別是處在兩類之間的邊界區。兩張圖若採不同門檻，應保留處理規則及靈敏度核對，避免把演算法選擇造成的差當成材性差。",
+    "explanation": "像素是孔或固體的分割門檻會改變統計面積，特別是處在兩類之間的邊界區。兩張圖若採不同門檻，應保留處理規則及靈敏度核對，避免把演算法選擇造成的差當成材性差。",
+    "optionExplanations": [
+      "密度差未被單獨量測",
+      "同尺寸不足以控制分割方式",
+      "正確：核對處理步驟能辨別偏差",
+      "需要規則才可重現"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4426",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4426,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "透水混凝土孔隙與壓縮｜材料對照和模型範圍",
+    "question": "一張壓縮試驗的影像顯示少數大孔位於破裂影像附近，但試驗前沒有該位置的載荷或應力圖。研究結論可以怎樣寫？",
+    "options": [
+      "已證明每個大孔都是破裂的唯一原因",
+      "大孔位置和載重毫無關聯，應刪除影像",
+      "可由相鄰影像直接確定所有孔的內部壓力",
+      "僅能確認位置接近"
+    ],
+    "answer": 3,
+    "solution": "空間位置鄰近可以提出可能的機制，但同一位置還可能有固體連接、材料局部差異或邊界因素。若要建立因果，需要與載入過程、起始孔分布和其他獨立量測對照，不能只以事後影像結論。",
+    "explanation": "空間位置鄰近可以提出可能的機制，但同一位置還可能有固體連接、材料局部差異或邊界因素。若要建立因果，需要與載入過程、起始孔分布和其他獨立量測對照，不能只以事後影像結論。",
+    "optionExplanations": [
+      "唯一原因超出資料",
+      "仍可保留關聯觀測",
+      "影像未直接量測孔內壓力",
+      "正確：是有限觀測而非完整因果證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Neithalath Lab，原研究團隊的透水混凝土隨機孔隙與壓縮應力應變報告",
+        "url": "https://faculty.engineering.asu.edu/neithalath/pervious-concretes"
+      },
+      {
+        "title": "透水混凝土孔隙影像及抗壓性能原始實驗，IJCSM",
+        "url": "https://link.springer.com/article/10.1186/s40069-020-00404-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
