@@ -11643,5 +11643,3825 @@ if (typeof originalBank !== "undefined" && originalBank.length === 16841) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4776",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4776,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：排向依交貨方案",
+    "question": "兩批 2TEC2 編織乙烯基卷材中，甲隨貨明示同向，乙隨貨明示交替向。工班拿 Bolon 一律同向的手冊要求兩批都做同向。該怎麼審？",
+    "options": [
+      "兩批均交替，因只要改方向接縫就會消失",
+      "兩批均同向，因所有織造卷材方向規則完全相同",
+      "兩批按各自隨貨指示核背箭頭，不能拿另一廠牌規則覆蓋",
+      "丟掉箭頭資訊，只從顏色決定鋪設方向"
+    ],
+    "answer": 2,
+    "solution": "原廠對此卷材提供同向和交替兩種配置，但實作取決於每批隨貨的指定說明。另一廠牌的公開習慣無法決定本批條料的箭頭關係。應保留工地排版條次和背面方向，再按批准樣板確認視覺，不應把同一配置套到已明示不同的批次。",
+    "explanation": "原廠對此卷材提供同向和交替兩種配置，但實作取決於每批隨貨的指定說明。另一廠牌的公開習慣無法決定本批條料的箭頭關係。應保留工地排版條次和背面方向，再按批准樣板確認視覺，不應把同一配置套到已明示不同的批次。",
+    "optionExplanations": [
+      "並非每批都指定交替，也無法保證無縫",
+      "把另一產品做法擴大到所有卷材",
+      "正確：同時遵守廠牌及批次的適用條件",
+      "色澤不提供各卷背面實際方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "2TEC2 卷材原廠手冊 鋪向和接縫",
+        "url": "https://files.2tec2.com/production/docs/Installation-Instructions/2TEC2_Installation-instructions_EN_LR.pdf?dm=1777546275#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4777",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4777,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：裁法依圖案系列分流",
+    "question": "2TEC2 專案含 Herringbone 與 Lustre 卷材，施工表規定兩型用相同疊壓雙裁定位方法。依原廠先改哪項？",
+    "options": [
+      "人字紋以首幅切邊定位次幅，兩型分列工法",
+      "兩者必須先找同一固定圖案重複節距，裁法相同",
+      "Lustre 使用首幅人字尖作方向，毋須按其系列方法",
+      "人字紋切完第一幅後，第二幅不必比第一幅定位"
+    ],
+    "answer": 0,
+    "solution": "原廠把人字款與列名的一般系列分作不同的接縫裁配程序。前者先建立一幅可作導引的切邊，再以它配另一幅；不能多訂一個假定的圖案重複節距來代替實樣。分類施工前應以核准圖樣和正確款式確認，而非只讀一頁通用排向。",
+    "explanation": "原廠把人字款與列名的一般系列分作不同的接縫裁配程序。前者先建立一幅可作導引的切邊，再以它配另一幅；不能多訂一個假定的圖案重複節距來代替實樣。分類施工前應以核准圖樣和正確款式確認，而非只讀一頁通用排向。",
+    "optionExplanations": [
+      "正確：指出該圖案系列用的不同裁配基準",
+      "手冊不支持用固定重複節距代替本工序",
+      "Lustre 並不是用人字尖作其裁配依據",
+      "第二幅仍須參照首幅切邊位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "2TEC2 卷材原廠手冊 鋪向和接縫",
+        "url": "https://files.2tec2.com/production/docs/Installation-Instructions/2TEC2_Installation-instructions_EN_LR.pdf?dm=1777546275#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4778",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4778,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：跨幅橫接限制",
+    "question": "Bolon 條紋卷材工地短料剩很多，班長想把許多短段沿短邊橫拼，理由是各段編織線能跨全寬準確相接。原說明支持哪項？",
+    "options": [
+      "只要材料同批，所有短端都可跨全寬無差異對紋",
+      "優先布置多道橫向接縫，只驗短端對齊",
+      "只需把短段任意反向，即能使兩側條紋對中",
+      "避免短邊橫拼，尤其條紋或圖案款"
+    ],
+    "answer": 3,
+    "solution": "原廠的卷材工序提醒應避開橫跨幅面的接縫，對長條及圖樣特別重要，原因是條紋不能保證在整個幅寬完全對中。剩餘材料可用性要服從排版與外觀，而不能從同批與否推論不同裁段一接就是連續圖線。改排應先以全幅樣板確認。",
+    "explanation": "原廠的卷材工序提醒應避開橫跨幅面的接縫，對長條及圖樣特別重要，原因是條紋不能保證在整個幅寬完全對中。剩餘材料可用性要服從排版與外觀，而不能從同批與否推論不同裁段一接就是連續圖線。改排應先以全幅樣板確認。",
+    "optionExplanations": [
+      "同批仍不一定能橫跨全寬對紋",
+      "只檢邊緣對齊忽略跨縫的織紋關係。",
+      "反向會改變紋向且未證能修正錯位",
+      "正確：把原廠對橫向接法的實際限制帶入排料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bolon 織紋地材原廠手冊 卷材工序",
+        "url": "https://www.bolon.com/asset/download-asset?id=25217#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4779",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4779,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：貼合前實際疊幅長算",
+    "question": "2TEC2 Lustre 樣板兩幅各有可用寬 1.95 m，手冊適用的接縫前重疊 3 cm，未另做牆邊裁切。試排兩幅共同覆蓋的外寬為何？",
+    "options": [
+      "3.90 m",
+      "3.87 m",
+      "3.60 m",
+      "3.84 m"
+    ],
+    "answer": 1,
+    "solution": "兩幅各一點九五米，相加三點九零；疊區同一段地面同時被兩幅遮住，僅可計一次，因此總和扣零點零三得到三點八七米。這是雙層疊放時試排的外包覆蓋，不是要求最終接頭仍保留一層重疊或允許任意變更製程。",
+    "explanation": "兩幅各一點九五米，相加三點九零；疊區同一段地面同時被兩幅遮住，僅可計一次，因此總和扣零點零三得到三點八七米。這是雙層疊放時試排的外包覆蓋，不是要求最終接頭仍保留一層重疊或允許任意變更製程。",
+    "optionExplanations": [
+      "沒扣重疊區使雙層算成兩次",
+      "正確：只扣一次兩幅重複覆蓋帶",
+      "誤把三厘米換算成零點三米",
+      "同一重疊寬被扣兩次"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "2TEC2 卷材原廠手冊 鋪向和接縫",
+        "url": "https://files.2tec2.com/production/docs/Installation-Instructions/2TEC2_Installation-instructions_EN_LR.pdf?dm=1777546275#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4780",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4780,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：技術地板不可沿用卷材",
+    "question": "一區為固定整體基層，另區是需留板縫和取板機能的技術地板。2TEC2 卷材工班想兩區連續貼同一卷，由原廠的支持範圍如何查？",
+    "options": [
+      "卷材箭頭沿板縫即可證明能保留原取板機能",
+      "技術地板另核相容產品及細部",
+      "兩區鋪法相同，只要永久黏合更強即可",
+      "技術地板本身全由小片板組成，所以任何卷材都適用"
+    ],
+    "answer": 1,
+    "solution": "原廠資料明確區分卷材與可用於技術地板的其他產品型式，這份卷材手冊沒有支持直接鋪於該類底層。不應只憑相近表面或黏劑能貼住就視為相容。應先確立區域類型，確認接縫可用及後續維護要求，再由核准方案選型。",
+    "explanation": "原廠資料明確區分卷材與可用於技術地板的其他產品型式，這份卷材手冊沒有支持直接鋪於該類底層。不應只憑相近表面或黏劑能貼住就視為相容。應先確立區域類型，確認接縫可用及後續維護要求，再由核准方案選型。",
+    "optionExplanations": [
+      "箭頭只關乎卷材鋪向非底層可維護性",
+      "正確：保留原廠用途邊界及技術地板功能",
+      "提高黏結不解決用途限制",
+      "小片底板不代表卷材可直接覆蓋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "2TEC2 卷材適用性與下地",
+        "url": "https://files.2tec2.com/production/docs/Installation-Instructions/2TEC2_Installation-instructions_EN_LR.pdf?dm=1777546275#page=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4781",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4781,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：雙裁後的兩條餘料",
+    "question": "兩幅編織卷材重疊雙裁後，下面那幅的狹長餘帶還留在邊內，表面兩整幅看似靠緊。接縫檢查應怎麼做？",
+    "options": [
+      "清兩幅邊料，再核成品切邊貼靠",
+      "將兩條邊料都壓留於底側以維持疊幅",
+      "只清上幅看得到的餘料，底幅留著可作墊帶",
+      "只查正面線的位置，不驗兩幅是否清完餘邊"
+    ],
+    "answer": 0,
+    "solution": "原廠把裁後移除兩幅邊料列成獨立工序。目視線條對到不代表底下狹帶沒有夾住，殘帶可使應平接的邊緣跳高或妨礙接合。應在仍可掀看時查兩側剩下的真正成品切邊，而不是只移除顯眼的一條就報完。",
+    "explanation": "原廠把裁後移除兩幅邊料列成獨立工序。目視線條對到不代表底下狹帶沒有夾住，殘帶可使應平接的邊緣跳高或妨礙接合。應在仍可掀看時查兩側剩下的真正成品切邊，而不是只移除顯眼的一條就報完。",
+    "optionExplanations": [
+      "正確：符合原廠步驟並控制平接界面",
+      "完工不是維持最初的雙層疊放",
+      "殘帶並非指定的長向墊件",
+      "正面線並不能證明下層無夾料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "2TEC2 卷材原廠手冊 鋪向和接縫",
+        "url": "https://files.2tec2.com/production/docs/Installation-Instructions/2TEC2_Installation-instructions_EN_LR.pdf?dm=1777546275#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4782",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4782,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：接縫前照明觀樣",
+    "question": "Bolon 樣板在窗前順光看兩幅顏色很接近，但到走廊反方向看一邊明顯暗。如何辦理驗收？",
+    "options": [
+      "只將相鄰兩幅互換位置，不查方向和批號",
+      "核批號、鋪向，再依實際視角比樣",
+      "只要燈光一變，便可判定工廠一定混色",
+      "第一個觀看角度接近即放行，其他位置一定相同"
+    ],
+    "answer": 1,
+    "solution": "原廠提醒編織面的所見深淺可受光、鋪設方向及觀看者位置影響。判斷不宜只用偶然角度，也不能把所有差異都先歸責材料。先核查實際批次、背面箭頭和樣板規則，再用指定照明與使用方向看同一接縫，才能區分製品、鋪向與視覺效果。",
+    "explanation": "原廠提醒編織面的所見深淺可受光、鋪設方向及觀看者位置影響。判斷不宜只用偶然角度，也不能把所有差異都先歸責材料。先核查實際批次、背面箭頭和樣板規則，再用指定照明與使用方向看同一接縫，才能區分製品、鋪向與視覺效果。",
+    "optionExplanations": [
+      "互換並未核對造成明暗差的方向和批號。",
+      "正確：以多條實際證據把可變的視覺因素分開",
+      "不同光照無法單獨證明工廠混料",
+      "單一角度不能代表其他使用位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bolon 織紋地材原廠手冊 卷材工序",
+        "url": "https://www.bolon.com/asset/download-asset?id=25217#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4783",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4783,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：半幅翻搭之黏貼尺度",
+    "question": "2TEC2 工序先翻起兩相鄰已預裁幅的一半作黏貼。題設兩幅各寬 2.0 m、長 4.5 m，忽略線縫，第一次翻起露出的底面合計多少？",
+    "options": [
+      "9.0 m²",
+      "18.0 m²",
+      "4.5 m²",
+      "13.5 m²"
+    ],
+    "answer": 0,
+    "solution": "每幅翻半寬露出一公尺，兩幅同時翻得總寬二，乘共同鋪長四點五得九平方公尺。另半幅要依後續步驟處理，不能把總面積十八平方公尺都報成本次已開放。實際使用仍按黏劑說明和施工可及區域控制，本題只算幾何。",
+    "explanation": "每幅翻半寬露出一公尺，兩幅同時翻得總寬二，乘共同鋪長四點五得九平方公尺。另半幅要依後續步驟處理，不能把總面積十八平方公尺都報成本次已開放。實際使用仍按黏劑說明和施工可及區域控制，本題只算幾何。",
+    "optionExplanations": [
+      "正確：兩幅的各半幅加總後求面積",
+      "算出兩幅全部而非本工序半面",
+      "只計一幅的半寬",
+      "相當於多交一半幅的外露面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "2TEC2 卷材黏貼與滾壓",
+        "url": "https://files.2tec2.com/production/docs/Installation-Instructions/2TEC2_Installation-instructions_EN_LR.pdf?dm=1777546275#page=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4784",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4784,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：條紋寬與疊排總寬",
+    "question": "Bolon By You Stripe 的特殊說明以接縫附近合計約 6 cm 的兩道條紋作疊排核對，裁後看一道約 3 cm。工班把兩側合計值當成單一道完成寬。如何更正？",
+    "options": [
+      "單一道維持 6 cm，因成品只看一道",
+      "條紋寬一律取 4 cm，而不查系列規則",
+      "6 cm 是兩道的目標量，單一道裁後約 3 cm",
+      "單一道要求 9 cm，因要把兩個數相加"
+    ],
+    "answer": 2,
+    "solution": "特殊圖案的裁配說明先看兩道條紋共同落位，再用一道成品紋寬核對視覺結果。合計量和單道量分屬不同查驗時點，不可以把六公分當作一道完成條紋。通用卷材的疊料尺寸也不等於本系列的成品紋寬。",
+    "explanation": "特殊圖案的裁配說明先看兩道條紋共同落位，再用一道成品紋寬核對視覺結果。合計量和單道量分屬不同查驗時點，不可以把六公分當作一道完成條紋。通用卷材的疊料尺寸也不等於本系列的成品紋寬。",
+    "optionExplanations": [
+      "把兩道合計誤填成一道",
+      "拿通用搭幅誤當圖案寬",
+      "正確：保留布局總量與成品單道寬的差別",
+      "兩數並非相加的獨立組件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bolon 特殊圖案卷材裁配",
+        "url": "https://www.bolon.com/asset/download-asset?id=25217#page=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4785",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4785,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：格紋光面和斑面",
+    "question": "Bolon By You Grid 試樣由一條光面紋接一條斑面紋，工班想只維持斑面等寬，切到光面忽寬忽窄。哪個檢驗方向與特殊說明一致？",
+    "options": [
+      "只驗斑面等寬，不管光面能否接續",
+      "比較各幅的長向基準，不檢光斑面搭接",
+      "將每道光面一律擴到 6 cm，合起來再裁",
+      "核光斑面疊位，光面約 1.5 cm"
+    ],
+    "answer": 3,
+    "solution": "這個圖案的原廠特別工序先以光面完整疊在斑面位置，再以裁後光面寬約一點五公分為控制。斑面寬在該做法屬次要，不應調換主次而把光面的真實接合變化忽略。可把兩個區帶在樣板上分別標清後查驗。",
+    "explanation": "這個圖案的原廠特別工序先以光面完整疊在斑面位置，再以裁後光面寬約一點五公分為控制。斑面寬在該做法屬次要，不應調換主次而把光面的真實接合變化忽略。可把兩個區帶在樣板上分別標清後查驗。",
+    "optionExplanations": [
+      "只查次要條件會漏掉指定值",
+      "長向基準不能代替該型搭接位置和裁後光面尺寸。",
+      "六公分不是本款單道光面目標",
+      "正確：與文件所列裁切主次和界面一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bolon 特殊圖案卷材裁配",
+        "url": "https://www.bolon.com/asset/download-asset?id=25217#page=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4786",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4786,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：大圓點裁線限制",
+    "question": "Bolon By You Dot 的兩幅已按文件疊排，師傅因刀線最短而讓雙裁線恰穿過一連串大圓點。哪種修正符合製品圖？",
+    "options": [
+      "按本款移動裁線以避開大圓點，再看試接效果",
+      "改沿每一顆大點整圈去料，再把各片拼回",
+      "只改兩幅色號，不需要查具體裁線位置",
+      "保留穿越大點的直線，因大點位置原本不用管"
+    ],
+    "answer": 0,
+    "solution": "這一圖案在特殊工序中明示雙裁時避開大圓點，因為裁線落在大型圖案位置可能讓缺口形態更容易被辨識。應在未正式定位時查看接縫線與圖案，再按樣板確認可接受的位置；不是每個短直切方向都合適，也不需逐點把成品形狀挖空。",
+    "explanation": "這一圖案在特殊工序中明示雙裁時避開大圓點，因為裁線落在大型圖案位置可能讓缺口形態更容易被辨識。應在未正式定位時查看接縫線與圖案，再按樣板確認可接受的位置；不是每個短直切方向都合適，也不需逐點把成品形狀挖空。",
+    "optionExplanations": [
+      "正確：裁線控制保留文件指定的圖案區",
+      "切掉完整圖案不是說明提出的方法",
+      "更換顏色不判定線相交的位置",
+      "忽略大圓點這項明示要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bolon 特殊圖案卷材裁配",
+        "url": "https://www.bolon.com/asset/download-asset?id=25217#page=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4787",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4787,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：雙方格重複尺度",
+    "question": "Bolon By You Geometric 的兩個相鄰方格一組寬 15 cm，工地樣板呈 7.5 加 7.5 cm 合格。改樣仍每組 15 cm，但改成 6.5 加 8.5 cm。依文件能否說完全等同？",
+    "options": [
+      "不能，整組重複值相同但單格偏離約 7.5 cm 的控制",
+      "可，單格檢查由總寬唯一決定",
+      "可，為 15 cm 的組合只有一種裁線可能",
+      "不能，因改樣的兩個方格總合為 16 cm"
+    ],
+    "answer": 0,
+    "solution": "原廠分別提到相鄰兩格的圖樣重複寬，以及裁出單格約七點五公分。六點五加八點五雖仍是十五，但個別格子在兩道分別有一公分偏差，並非與對稱樣件相同。是否可接受要看原廠與核准樣，而不能只用總和證明單格完全配上。",
+    "explanation": "原廠分別提到相鄰兩格的圖樣重複寬，以及裁出單格約七點五公分。六點五加八點五雖仍是十五，但個別格子在兩道分別有一公分偏差，並非與對稱樣件相同。是否可接受要看原廠與核准樣，而不能只用總和證明單格完全配上。",
+    "optionExplanations": [
+      "正確：區分整段重複和個別格子的變化",
+      "合計正確不保證各項單獨正確",
+      "相同總寬確實可能由不同分配給出",
+      "兩數加總仍為十五而非十六"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bolon 特殊圖案卷材裁配",
+        "url": "https://www.bolon.com/asset/download-asset?id=25217#page=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4788",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4788,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：TRULY綠色區露出",
+    "question": "Bolon TRULY #1 的原廠裁配圖要求綠色區的成品可見帶約 2 cm。試放可見帶 2.7 cm，經批准可只縮可見帶。相對目標應縮多少？",
+    "options": [
+      "2.0 cm",
+      "0.7 cm",
+      "2.7 cm",
+      "4.7 cm"
+    ],
+    "answer": 1,
+    "solution": "本款在上疊整個色區後要依文件裁至留出指定的綠帶。題目只採可見幅寬比較，現量二點七減設計二得零點七公分。這是露出面超額，不是毛料預裁搭量，也不可把調整量套到未核準的其他顏色區。若接頭位置受限制仍應回到實際圖面。",
+    "explanation": "本款在上疊整個色區後要依文件裁至留出指定的綠帶。題目只採可見幅寬比較，現量二點七減設計二得零點七公分。這是露出面超額，不是毛料預裁搭量，也不可把調整量套到未核準的其他顏色區。若接頭位置受限制仍應回到實際圖面。",
+    "optionExplanations": [
+      "二公分是成品目標本身",
+      "正確：求同一可見線的現況與目標差量",
+      "二點七是修正前的讀值",
+      "加總沒有算出多露的量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bolon TRULY #1 原廠裁配",
+        "url": "https://www.bolon.com/asset/download-asset?id=25217#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4789",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4789,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：掀料後基準保全",
+    "question": "Bolon 長接縫試排成功後，兩幅局部翻起，一端紙面標記也跟著被掀走。原廠的相應做法如何保持接頭位置？",
+    "options": [
+      "將試排記號只畫在要被拆的狹窄廢條上",
+      "翻幅後以牆最近邊當新線，先前位置一律取消",
+      "翻幅前將接縫位置標到底面，翻回時依原線定位",
+      "沿卷材名稱印字線重新猜定所有接縫"
+    ],
+    "answer": 2,
+    "solution": "手冊的分幅展開操作包括在基面標出已核對接縫的位置，因此地材局部折回時仍能維持真實線位。可動片上的暫時記號可能在翻折或去料時消失，應將已驗位置保留至可重現的底面基準，而不以無關牆邊或印字代替。",
+    "explanation": "手冊的分幅展開操作包括在基面標出已核對接縫的位置，因此地材局部折回時仍能維持真實線位。可動片上的暫時記號可能在翻折或去料時消失，應將已驗位置保留至可重現的底面基準，而不以無關牆邊或印字代替。",
+    "optionExplanations": [
+      "裁邊移除後原記號不可復得",
+      "新線未被證明等同試排位置",
+      "正確：在真實設置位置保存已驗過的接線",
+      "產品字線不是房間內的基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bolon 織紋地材原廠手冊 卷材工序",
+        "url": "https://www.bolon.com/asset/download-asset?id=25217#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4790",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4790,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：壓輾從何處開始",
+    "question": "2TEC2 卷材黏貼後要做壓輾。施工紀錄只寫「用滾輪」，工班向同一側直推並說方向無關。原廠列哪種檢驗作業方式？",
+    "options": [
+      "沿牆到牆一次平行直推，毋須查看兩側",
+      "由四個角都向幅中央堆疊壓輾路徑",
+      "只壓一個接縫並當成整幅面都已走到",
+      "由中央以約 45° 向側邊壓輾"
+    ],
+    "answer": 3,
+    "solution": "原廠將壓輾用於排除貼合後幅材下面所留的空氣及促成背面接觸，並在這個工序指明由幅中央向邊緣作約四十五度的動作。記錄時區分所用用具、行進方向和處理範圍，不能只寫設備到場就視為每幅均按指定方式施作。",
+    "explanation": "原廠將壓輾用於排除貼合後幅材下面所留的空氣及促成背面接觸，並在這個工序指明由幅中央向邊緣作約四十五度的動作。記錄時區分所用用具、行進方向和處理範圍，不能只寫設備到場就視為每幅均按指定方式施作。",
+    "optionExplanations": [
+      "方向和覆蓋範圍未符合列示做法",
+      "由外往中與原廠方向相反",
+      "僅接縫動作不能代表整幅面",
+      "正確：連同原廠行進路徑和功能查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "2TEC2 卷材黏貼與滾壓",
+        "url": "https://files.2tec2.com/production/docs/Installation-Instructions/2TEC2_Installation-instructions_EN_LR.pdf?dm=1777546275#page=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4791",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4791,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：中央主線避開彎牆",
+    "question": "2TEC2 卷材的第一道長邊將靠牆，現地牆距基準線上端 5 mm、下端 17 mm，不適合直接作直線。施工如何控制？",
+    "options": [
+      "用整幅成品原邊貼住牆兩端，忽略中間形狀",
+      "從兩測值平均 11 mm 起算，便可證明全線沒有不規則",
+      "將鋪設線和彎牆都改以最近測點代替",
+      "保留獨立直基準，讓端部預留可實際裁配的寬，再量貼牆線"
+    ],
+    "answer": 3,
+    "solution": "原廠提醒不宜直接把整幅未加工邊貼牆，施工起點應先建立與指定基準協調的直線。牆不直時，整條材需保有可調的邊部取形量而不能照它扭彎內接縫方向。直接把少量測點平均只給一個數，不代表實際所有牆段位置。",
+    "explanation": "原廠提醒不宜直接把整幅未加工邊貼牆，施工起點應先建立與指定基準協調的直線。牆不直時，整條材需保有可調的邊部取形量而不能照它扭彎內接縫方向。直接把少量測點平均只給一個數，不代表實際所有牆段位置。",
+    "optionExplanations": [
+      "成品原邊不能隨實牆兩處不同",
+      "平均值不能證實局部輪廓",
+      "單點無法描述整個牆長",
+      "正確：同時控制內部直縫和牆邊實配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "2TEC2 卷材原廠手冊 鋪向和接縫",
+        "url": "https://files.2tec2.com/production/docs/Installation-Instructions/2TEC2_Installation-instructions_EN_LR.pdf?dm=1777546275#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4792",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4792,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：原色換片的適用範圍",
+    "question": "ntgrate 原廠 FAQ 分別說明方片可備同批備品，而卷材受損可能需整片範圍更換。承商要以方片的局部換片手法直接核准卷材補洞。如何判？",
+    "options": [
+      "一律用任意同色小方片填補卷材即可",
+      "只要同色同批就能局部更換任何已黏卷材",
+      "依卷材修繕指引核查更換範圍",
+      "將剩餘碎片當成原廠承諾可完成修理"
+    ],
+    "answer": 2,
+    "solution": "原廠把方片備用及卷材受損分別描述，因兩種鋪面原來的分片和固定方式不相同。方片同批與同向有助修復外觀，卻不表示卷材也能照同一邊界更換。應先查實際範圍及原廠作法，再審可見線及後續維護，不逕用調色遮蔽。",
+    "explanation": "原廠把方片備用及卷材受損分別描述，因兩種鋪面原來的分片和固定方式不相同。方片同批與同向有助修復外觀，卻不表示卷材也能照同一邊界更換。應先查實際範圍及原廠作法，再審可見線及後續維護，不逕用調色遮蔽。",
+    "optionExplanations": [
+      "同色小片不代表符合卷材原系統",
+      "批次也不能消除裁縫與黏貼限制",
+      "正確：保留不同產品型式的維修限制",
+      "碎料存在不證明修法受到支持"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ntgrate 原廠施工與保養 FAQ",
+        "url": "https://www.ntgrate.eu/en/frequently-asked-questions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4793",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4793,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：交貨缺失的停止點",
+    "question": "一卷 Bolon 可見明顯線紋扭折且與批准樣不符，仍未黏貼。班長要先把整區做完再回報製品缺陷。原廠資料支持什麼？",
+    "options": [
+      "只要求另一批同色卷材，不留原來疑似缺陷證據",
+      "在繼續施工前記錄並通報，暫保留卷段定位資料",
+      "安裝全部後才通報，因為施工前不必看布面",
+      "先把有缺陷區移到家具下，就視為不須回報"
+    ],
+    "answer": 1,
+    "solution": "原廠文件把材料缺失通報安排於續作之前。尚未黏結時留存卷號、段位及失常照片，能把出廠材料疑慮與後來手法造成的問題分開，亦可避免把可處置材料固定住。掩飾到家具下或換貨而無記錄都不利後續核對。",
+    "explanation": "原廠文件把材料缺失通報安排於續作之前。尚未黏結時留存卷號、段位及失常照片，能把出廠材料疑慮與後來手法造成的問題分開，亦可避免把可處置材料固定住。掩飾到家具下或換貨而無記錄都不利後續核對。",
+    "optionExplanations": [
+      "更換前仍應保留原始查證資料",
+      "正確：保留工序前置停檢和可追溯的資料",
+      "與手冊明示的時點相反",
+      "掩蓋不等於確認可接受"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bolon 原廠卷材瑕疵通報",
+        "url": "https://www.bolon.com/asset/download-asset?id=25217#page=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4794",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4794,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：工序後的纖維短線",
+    "question": "雙裁並取出兩條餘料後，接縫的完工切邊冒出幾條細白纖維。2TEC2 說明將少量外露纖維視為可在這階段處理。應如何紀錄？",
+    "options": [
+      "把所有露線當作砌築灰塵，沿成品縫塞填料",
+      "依手冊在黏貼封閉前處理外露纖維，復核切邊仍對合",
+      "任其被膠覆住，就能算沒有外露線",
+      "先用加厚色漆遮纖維，不必再看對合"
+    ],
+    "answer": 1,
+    "solution": "此卷材先清掉雙切餘料，再查真正組合的切口，原廠也列出小量白纖維突出的處理時機。應在兩邊仍可查驗的階段處置並復驗是否能緊貼，而非讓外露線進入封閉界面。若情況超出小量外露，應另行確認不當作同一情形。",
+    "explanation": "此卷材先清掉雙切餘料，再查真正組合的切口，原廠也列出小量白纖維突出的處理時機。應在兩邊仍可查驗的階段處置並復驗是否能緊貼，而非讓外露線進入封閉界面。若情況超出小量外露，應另行確認不當作同一情形。",
+    "optionExplanations": [
+      "纖維與外來灰塵來由不同",
+      "正確：涵蓋原廠時機和相接的實際結果",
+      "膠覆會掩蓋而未檢完成品質",
+      "加漆並非原廠的切口處理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "2TEC2 卷材原廠手冊 鋪向和接縫",
+        "url": "https://files.2tec2.com/production/docs/Installation-Instructions/2TEC2_Installation-instructions_EN_LR.pdf?dm=1777546275#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4795",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4795,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：原壁與損傷光帶",
+    "question": "同批兩幅在封樣方向一致；走道一側先完工，後加側射照明，其固定點正好沿可見縫。若要判是新光源放大陰影，還是尺寸縫真的變寬，先做什麼？",
+    "options": [
+      "用新光源下的黑線寬當實際開口的唯一尺度",
+      "同位置量縫比施工紀錄，另記照明",
+      "認定光線改變等於兩幅卷材相對位移",
+      "遮去燈具後便將原本所有接縫判為無縫"
+    ],
+    "answer": 1,
+    "solution": "織造表面和接縫視覺會依照明及觀看方向而改變，但黑影寬不必等於實際切邊間距。用同基準同測點的實尺和已批准樣板驗真實幾何，再以實際光源另看外觀，才能分辨光影或施工尺寸。不能只看片斷照明好壞直接改寫卷材位置的記錄。",
+    "explanation": "織造表面和接縫視覺會依照明及觀看方向而改變，但黑影寬不必等於實際切邊間距。用同基準同測點的實尺和已批准樣板驗真實幾何，再以實際光源另看外觀，才能分辨光影或施工尺寸。不能只看片斷照明好壞直接改寫卷材位置的記錄。",
+    "optionExplanations": [
+      "陰影無法直接當作淨開口",
+      "正確：同時建立實際縫寬和觀視條件資料",
+      "光源行為不能證明材料已發生位移",
+      "換光不會證明真實接頭沒有縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bolon 織紋地材原廠手冊 卷材工序",
+        "url": "https://www.bolon.com/asset/download-asset?id=25217#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4796",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4796,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：末端工作餘量呈現",
+    "question": "2TEC2 核准同方向鋪的一幅需覆蓋完工長 5.38 m，工場規定兩端各留 45 mm 以供末端實配，未計其他損耗。至少取毛料多長？",
+    "options": [
+      "5.83 m",
+      "5.425 m",
+      "5.47 m",
+      "5.29 m"
+    ],
+    "answer": 2,
+    "solution": "成品鋪長和可裁工作餘量不得混為一數。兩個端頭各四十五毫米，合計九十毫米即零點零九米；加完工的五點三八，得到五點四七米。此值僅供毛料領取，兩端最後需按實體界面裁配，而不是永久保有這個外尺寸。",
+    "explanation": "成品鋪長和可裁工作餘量不得混為一數。兩個端頭各四十五毫米，合計九十毫米即零點零九米；加完工的五點三八，得到五點四七米。此值僅供毛料領取，兩端最後需按實體界面裁配，而不是永久保有這個外尺寸。",
+    "optionExplanations": [
+      "將毫米換成米時多一個位數",
+      "只納入單端餘量",
+      "正確：正確加回兩端並換算相同單位",
+      "錯把待裁用的預留量扣掉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "2TEC2 卷材原廠手冊 鋪向和接縫",
+        "url": "https://files.2tec2.com/production/docs/Installation-Instructions/2TEC2_Installation-instructions_EN_LR.pdf?dm=1777546275#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4797",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4797,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：帶材拆除與黏接部位",
+    "question": "Bolon 工序用遮帶協助標出接縫中線，手冊將它於仍可觸及時取掉。工班擬保留遮帶在兩幅下，視為永久黏結基層。應怎麼判？",
+    "options": [
+      "保留遮帶在底下，改登為原廠指定夾層",
+      "遮帶已經貼黏，所以可替代所有卷材黏料",
+      "改用另一款永久遮帶，維持原接縫工序不變",
+      "按工序移除暫用定位遮帶"
+    ],
+    "answer": 3,
+    "solution": "原廠用遮帶協助保留施作線，但設計用途不是在真實接合界面永久存在。手冊安排在仍可取及時移除，避免膠合後變成未知的分隔層。線位合格與材料層次是兩個查項，故工序照片應在掩蓋前留下可辨識的狀態。",
+    "explanation": "原廠用遮帶協助保留施作線，但設計用途不是在真實接合界面永久存在。手冊安排在仍可取及時移除，避免膠合後變成未知的分隔層。線位合格與材料層次是兩個查項，故工序照片應在掩蓋前留下可辨識的狀態。",
+    "optionExplanations": [
+      "未經文件許可增加永久夾層",
+      "遮帶未取代指定黏接材料",
+      "達成暫時定位不等於批准留下永久介面。",
+      "正確：保留暫時定位與長期黏結的分工"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bolon 織紋地材原廠手冊 卷材工序",
+        "url": "https://www.bolon.com/asset/download-asset?id=25217#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4798",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4798,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：接縫用料的表面溢出",
+    "question": "Bolon Green Weld 的指定接頭有少量料溢到可見織面，廠商程序特別提到避免溢出和清理。何種檢驗較完整？",
+    "options": [
+      "在整面加一層同料，就可讓外觀均一而不用記錄",
+      "只看膠在可見面越多越實，底面不用查",
+      "檢接觸位置與溢料，整理後再驗",
+      "接縫走向直，所有溢料到交屋再用硬器任意刮掉"
+    ],
+    "answer": 2,
+    "solution": "同一接縫要同時照顧兩幅相接處和人眼看到的織紋表面。原廠明示避免用料溢到表面並提供擦淨步驟，因此看到溢料不能只把它當成黏合充足。應先依核准流程整理，確認未改變接縫線位或造成新的表面缺失。",
+    "explanation": "同一接縫要同時照顧兩幅相接處和人眼看到的織紋表面。原廠明示避免用料溢到表面並提供擦淨步驟，因此看到溢料不能只把它當成黏合充足。應先依核准流程整理，確認未改變接縫線位或造成新的表面缺失。",
+    "optionExplanations": [
+      "大面覆料會改變原面層且不符工法",
+      "前表殘料不證明接觸良好",
+      "正確：同時查到用料的應在位置和可見面",
+      "等待硬刮不是原廠的表面整理方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bolon 織紋地材原廠手冊 卷材工序",
+        "url": "https://www.bolon.com/asset/download-asset?id=25217#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4799",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4799,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：房間批次不得混派",
+    "question": "2TEC2 同色卷料分為兩個染批，兩間房都允許用其中任一完整批。工班欲把每個染批各切一半分配給兩房，方便兩班同時領。依原廠要怎麼排？",
+    "options": [
+      "將兩批數字改為同一標籤後，再混切兩間",
+      "同色即可讓每間同時使用兩批，無須區分",
+      "只按各室所用總長分派，不記染批資料",
+      "各房同染批，保留卷料標籤"
+    ],
+    "answer": 3,
+    "solution": "該指南的開工查驗明示一個空間應用同一染批，多房施工也不要任意混批。色名相同不代表批與批的外觀連續一定相同。把房間邊界和出貨卷碼同時登錄，才能在適量領料時維持一室一批，而不是先按容易派料的作法切出混批。",
+    "explanation": "該指南的開工查驗明示一個空間應用同一染批，多房施工也不要任意混批。色名相同不代表批與批的外觀連續一定相同。把房間邊界和出貨卷碼同時登錄，才能在適量領料時維持一室一批，而不是先按容易派料的作法切出混批。",
+    "optionExplanations": [
+      "更換標籤會失去號碼與實件對應",
+      "同色未推翻不混染批的要求",
+      "總長合用不足以驗證每室單一批次",
+      "正確：遵守房間染批分區及可追溯條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "2TEC2 原廠卷材批號及調適條件",
+        "url": "https://files.2tec2.com/production/docs/Installation-Instructions/2TEC2_Installation-instructions_EN_LR.pdf?dm=1777546275#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4800",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4800,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：後續踢腳安裝介面",
+    "question": "Bolon 卷材完工線與踢腳板交接，新施工計畫把踢腳先永久裝好，認為再沿其下緣塞卷材與原廠建議一致。較適合的回覆？",
+    "options": [
+      "原廠建議先鋪地材再安踢腳",
+      "不管順序，室內地面若有踢腳就不能用卷材",
+      "原廠建議相反，永遠要先安踢腳",
+      "只驗顏色，任何收口閉合都自動符合"
+    ],
+    "answer": 0,
+    "solution": "文件對有踢腳的場景推薦在鋪面之後再裝踢腳。這使地材靠牆及剩餘切料可在未被踢腳遮住時查見。如果專案確須改用先安方案，應另查受影響的靠邊空間和工序，不能把與手冊相反的排程直接說成原廠推薦。",
+    "explanation": "文件對有踢腳的場景推薦在鋪面之後再裝踢腳。這使地材靠牆及剩餘切料可在未被踢腳遮住時查見。如果專案確須改用先安方案，應另查受影響的靠邊空間和工序，不能把與手冊相反的排程直接說成原廠推薦。",
+    "optionExplanations": [
+      "正確：精確區分原廠建議與案場例外審查",
+      "踢腳位置與材料型式並非此種全面排斥",
+      "把早晚順序完全顛倒",
+      "飾面顏色不能驗證下部實際收邊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bolon 原廠踢腳收口",
+        "url": "https://www.bolon.com/asset/download-asset?id=25217#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4801",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4801,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：料庫與施工室暴露條件",
+    "question": "施工品質單只記錄卷材在室外遮棚已到期，未記室內溫濕度、何時移入實際房間。原廠同列貯放和施工調適，哪種證據仍要補？",
+    "options": [
+      "分列料庫環境與施工室實測、卷材移入房間及停留的狀態",
+      "以原密封包裝判室內條件必已符合",
+      "用貨車抵工地日期代替入房時間與室內條件",
+      "依其他房的空調數字填寫，不查這批施工位置"
+    ],
+    "answer": 0,
+    "solution": "倉貯是對運轉前材料狀態的管理，現場調適則要求地材在實際要施工的房間達到產品設定的條件。室外棚下的保存紀錄不能補上另一場所實測值，也不能證明卷材在房間內已停留。查驗應把兩類紀錄及真正使用區分開對照。",
+    "explanation": "倉貯是對運轉前材料狀態的管理，現場調適則要求地材在實際要施工的房間達到產品設定的條件。室外棚下的保存紀錄不能補上另一場所實測值，也不能證明卷材在房間內已停留。查驗應把兩類紀錄及真正使用區分開對照。",
+    "optionExplanations": [
+      "正確：區分兩個不同的工序與實際場所",
+      "密封不提供室內溫濕測值",
+      "同場收貨不是房間內環境及停留證明",
+      "他房條件未必和指定施工室相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "2TEC2 原廠卷材儲放與調適",
+        "url": "https://files.2tec2.com/production/docs/Installation-Instructions/2TEC2_Installation-instructions_EN_LR.pdf?dm=1777546275#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4802",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4802,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：狹長洗衣房接線落點",
+    "question": "裁配圖只允許一道長接縫：距已驗直基準 1.85 m。另有一線管檢修蓋邊緣距此基準 1.80 m，完工後接縫與蓋最近須留至少 75 mm。若兩條線平行且不改位，實際淨距如何？",
+    "options": [
+      "3650 mm，因兩個座標應加起來",
+      "25 mm，距要求少 50 mm",
+      "75 mm，恰能通過",
+      "50 mm，距要求少 25 mm"
+    ],
+    "answer": 3,
+    "solution": "兩條平行線都從同一已驗過的基線量，距離應取相減結果。一點八五減一點八〇是零點零五米即五十毫米，與題意七十五毫米還差二十五。放樣若要修改，應再確認接合線位置與卷材幅向，不宜因兩條基準線各自尺寸正確就放行交界。",
+    "explanation": "兩條平行線都從同一已驗過的基線量，距離應取相減結果。一點八五減一點八〇是零點零五米即五十毫米，與題意七十五毫米還差二十五。放樣若要修改，應再確認接合線位置與卷材幅向，不宜因兩條基準線各自尺寸正確就放行交界。",
+    "optionExplanations": [
+      "同側兩坐標相加不代表兩線距",
+      "把短缺與實際淨距交換",
+      "將題目的最低要求當成量測值",
+      "正確：核對同基準的量值差及實際少量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "2TEC2 卷材原廠手冊 鋪向和接縫",
+        "url": "https://files.2tec2.com/production/docs/Installation-Instructions/2TEC2_Installation-instructions_EN_LR.pdf?dm=1777546275#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4803",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4803,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "編織乙烯基卷材：翻幅黏接不同時段",
+    "question": "房間內一幅的第一側已鋪壓，第二側尚未上膠，報工表卻填「此整幅已完成雙側壓輾」。應怎麼修正？",
+    "options": [
+      "從全幅表面有鬆邊代表兩側都已做完",
+      "將未黏側寫成已封閉，免重新比對接縫",
+      "分側記錄黏貼與壓輾實況",
+      "只要任一半已壓輾，整幅兩側自動完成"
+    ],
+    "answer": 2,
+    "solution": "原廠卷材工序以兩個半幅分次折回、黏貼並恢復，再按實體狀況進行壓輾。不能把一半已完成的狀態沿用到未施作的一半，也不能靠攤開後的照片表示下層兩邊都已完成。分區紀錄能讓下一班知道哪些接縫仍需處理。",
+    "explanation": "原廠卷材工序以兩個半幅分次折回、黏貼並恢復，再按實體狀況進行壓輾。不能把一半已完成的狀態沿用到未施作的一半，也不能靠攤開後的照片表示下層兩邊都已完成。分區紀錄能讓下一班知道哪些接縫仍需處理。",
+    "optionExplanations": [
+      "鬆邊不足以證明雙側施工過程",
+      "不實紀錄會掩蓋尚未完成區",
+      "正確：以真實工序分區記錄避免提前簽認",
+      "任一側施工不替另一側完成"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "2TEC2 卷材黏貼與滾壓",
+        "url": "https://files.2tec2.com/production/docs/Installation-Instructions/2TEC2_Installation-instructions_EN_LR.pdf?dm=1777546275#page=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3656",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3656,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/正對比的分母",
+    "question": "模型以背景為基準，字樣輝度為 36、背景 24 cd/m²，同受 6 cd/m² 均勻等效幕光。加幕之後的字樣相對背景對比是多少？",
+    "options": [
+      "0.67",
+      "0.40",
+      "0.50",
+      "0.80"
+    ],
+    "answer": 1,
+    "solution": "均勻幕光同加於字樣與背景，兩者差仍為十二，但背景基準由二十四提高為三十，故十二除三十得零點四。這是題設的對比計算，不代表視覺測試必然得到相同的辨讀表現。",
+    "explanation": "均勻幕光同加於字樣與背景，兩者差仍為十二，但背景基準由二十四提高為三十，故十二除三十得零點四。這是題設的對比計算，不代表視覺測試必然得到相同的辨讀表現。",
+    "optionExplanations": [
+      "零點六七是原本背景與字樣的輝度比。",
+      "正確：十二除以加幕後的三十。",
+      "以未加幕背景二十四當分母。",
+      "此數為加幕前後對比的比例，不是加幕後對比本身。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "CIE S 017:2020 e-ILV：等效幕光輝度",
+        "url": "https://cie.co.at/eilvterm/17-22-104"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3657",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3657,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/負對比保留明暗極性",
+    "question": "深字 8、亮底 20 cd/m²，一起疊入 4 cd/m² 均勻幕光。以帶正負號的（字－底）／底表示，哪組差值與對比正確？",
+    "options": [
+      "−12 cd/m²、−0.60",
+      "−12 cd/m²、−0.50",
+      "−16 cd/m²、−0.67",
+      "−8 cd/m²、−0.33"
+    ],
+    "answer": 1,
+    "solution": "畫面幕光在這個模型中同量作用，字和底分別由八、二十變成十二、二十四。因此差仍為負十二，除以新的背景二十四為負零點五；負號意味字比底暗，不代表輝度為負。",
+    "explanation": "畫面幕光在這個模型中同量作用，字和底分別由八、二十變成十二、二十四。因此差仍為負十二，除以新的背景二十四為負零點五；負號意味字比底暗，不代表輝度為負。",
+    "optionExplanations": [
+      "使用了加幕前的背景分母。",
+      "正確：差值不變，以加幕背景作分母並保留負號。",
+      "把幕光只加到底造成差值錯誤。",
+      "把相同的幕光只加到暗字而沒有加到底。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "CIE S 017:2020 e-ILV：等效幕光輝度",
+        "url": "https://cie.co.at/eilvterm/17-22-104"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3658",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3658,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/眼位照度與公式單位",
+    "question": "研究小光源的簡化式 Lᵥ＝10E／θ²，已指定 θ 用度。試驗員想量取 E，下列哪一項才符合式子的自變數？",
+    "options": [
+      "視標面上由所有燈具造成的照度",
+      "測試座位水平桌面上該光源所致照度",
+      "眩光燈具表面朝眼方向的輝度",
+      "眼位且垂直視線的平面上該光源所致照度"
+    ],
+    "answer": 3,
+    "solution": "這個模型需要眩光源在觀察者眼位造成的照度，且受光平面垂直於當時看向視標的視線。桌面照度和燈具輝度都可另外量測，但缺了眼位的入射方向與幾何資訊就不可以直接代入。",
+    "explanation": "這個模型需要眩光源在觀察者眼位造成的照度，且受光平面垂直於當時看向視標的視線。桌面照度和燈具輝度都可另外量測，但缺了眼位的入射方向與幾何資訊就不可以直接代入。",
+    "optionExplanations": [
+      "視標位置不同，還混入非眩光源的光。",
+      "水平桌面的取向與眼位受光面不同。",
+      "輝度是另一光度量，不能放進照度欄。",
+      "正確：眼位受光平面與 E 的來源都一致。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "Boucher 等，Dynamic Glare Evaluation Along a Route，式 (4)",
+        "url": "https://files.cie.co.at/x046_2019/x046-PO159.pdf#page=6"
+      },
+      {
+        "title": "CIE 146:2002 官方摘要：失能眩光式與適用角域",
+        "url": "https://www.cie.co.at/publications/cie-collection-glare-2002"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3659",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3659,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/方向偏角與衰減比例",
+    "question": "用已知適用的點光源比較模型 Lᵥ 正比於 E／θ²。兩次眼位照度相同，光源與視線的夾角從 6° 改成 18°，新幕光是舊值幾倍？",
+    "options": [
+      "1／6",
+      "1／27",
+      "1／3",
+      "1／9"
+    ],
+    "answer": 3,
+    "solution": "夾角放大三倍，簡化模型的角度放在平方分母，所以幕光減為九分之一。這是在眼位該光源照度維持不變的比較，實際挪動燈具時若距離或配光也改變，不能假定照度自然固定。",
+    "explanation": "夾角放大三倍，簡化模型的角度放在平方分母，所以幕光減為九分之一。這是在眼位該光源照度維持不變的比較，實際挪動燈具時若距離或配光也改變，不能假定照度自然固定。",
+    "optionExplanations": [
+      "錯把角度放大三倍後再乘二。",
+      "把平方反比改為立方反比。",
+      "將平方反比誤當成單次反比。",
+      "正確：六比十八為三分之一，平方得到九分之一。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "Boucher 等，Dynamic Glare Evaluation Along a Route，式 (4)",
+        "url": "https://files.cie.co.at/x046_2019/x046-PO159.pdf#page=6"
+      },
+      {
+        "title": "CIE 146:2002 官方摘要：失能眩光式與適用角域",
+        "url": "https://www.cie.co.at/publications/cie-collection-glare-2002"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3660",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3660,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/兩個離軸點源的加總",
+    "question": "假設 Lᵥ＝10E／θ² 且兩點源貢獻可以相加。A 的 E＝1.8 lx、θ＝6°，B 的 E＝3.2 lx、θ＝8°，總值為何？",
+    "options": [
+      "1.00 cd/m²",
+      "0.50 cd/m²",
+      "0.78 cd/m²",
+      "1.39 cd/m²"
+    ],
+    "answer": 0,
+    "solution": "每個光源的照度需依它與視線的夾角個別加權，不可先合併照度，再隨意挑一個代表角。甲項十八除三十六、乙項三十二除六十四，兩項各半，總輝度為每平方米一坎德拉。",
+    "explanation": "每個光源的照度需依它與視線的夾角個別加權，不可先合併照度，再隨意挑一個代表角。甲項十八除三十六、乙項三十二除六十四，兩項各半，總輝度為每平方米一坎德拉。",
+    "optionExplanations": [
+      "正確：兩點源先各自除以角度平方再相加。",
+      "只算得任一個點源的貢獻。",
+      "把兩照度加起後誤用八度代表全部。",
+      "把兩照度加起後誤用六度代表全部。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "Boucher 等，Dynamic Glare Evaluation Along a Route，式 (4)",
+        "url": "https://files.cie.co.at/x046_2019/x046-PO159.pdf#page=6"
+      },
+      {
+        "title": "CIE 146:2002 官方摘要：失能眩光式與適用角域",
+        "url": "https://www.cie.co.at/publications/cie-collection-glare-2002"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3661",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3661,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/避開簡式外推",
+    "question": "一點亮源只偏離注視線 0.4°。引用的 CIE 年齡修正 Stiles–Holladay 式註明適用 1°＜θ＜30°。應如何處理這次資料？",
+    "options": [
+      "改採涵蓋 0.4° 的小角度式並核對所需參數",
+      "在試算表把 0.4° 改為 1°再沿用原式",
+      "套原式並把結果列為一般有效範圍",
+      "把眩光角設為亮源外緣和視線的夾角"
+    ],
+    "answer": 0,
+    "solution": "適用角度是公式證據的一部分。零點四度超出所給版本的低角界限，而 CIE 另有涵蓋這個角度的小角度版本；應重新核對變數和適用條件。改讀值、夾角定義或只作記號都不能擴大公式範圍。",
+    "explanation": "適用角度是公式證據的一部分。零點四度超出所給版本的低角界限，而 CIE 另有涵蓋這個角度的小角度版本；應重新核對變數和適用條件。改讀值、夾角定義或只作記號都不能擴大公式範圍。",
+    "optionExplanations": [
+      "正確：改用角度範圍實際覆蓋觀測值的模型。",
+      "截斷到邊界不是該量測的真實角度。",
+      "一般有效範圍不包含這筆資料。",
+      "不能改動眩光角的定義來迴避低角限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "CIE 146:2002 官方摘要：失能眩光式與適用角域",
+        "url": "https://www.cie.co.at/publications/cie-collection-glare-2002"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3662",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3662,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/大角度模型的參數",
+    "question": "光源在視線外 42°。比較 CIE 146:2002 摘要中的不同版本，下列哪個模型及輸入選擇適當？",
+    "options": [
+      "年齡修正式並輸入年齡和角度",
+      "一般失能眩光式，核對年齡與眼部色素因子",
+      "小角度式且把眼部色素換算為室內色溫",
+      "一般失能眩光式，但年齡因子只適用於小角度"
+    ],
+    "answer": 1,
+    "solution": "四十二度超出年齡修正式與小角度式的上界，應考慮一般失能眩光式。技術摘要指出三式都包含年齡，而一般版本在大於三十度的角域還涉及眼部色素因子；這些都不是室內配光參數。",
+    "explanation": "四十二度超出年齡修正式與小角度式的上界，應考慮一般失能眩光式。技術摘要指出三式都包含年齡，而一般版本在大於三十度的角域還涉及眼部色素因子；這些都不是室內配光參數。",
+    "optionExplanations": [
+      "四十二度不在這一版本的區間。",
+      "正確：模型範圍和在大角度需用的變數都相符。",
+      "小角度式不適用；色溫也不是色素。",
+      "年齡因子並不只存在於小角度式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "CIE 146:2002 官方摘要：失能眩光式與適用角域",
+        "url": "https://www.cie.co.at/publications/cie-collection-glare-2002"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3663",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3663,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/門檻增量與原基準",
+    "question": "道路視認試驗的題設資料：沒有眩光時最低可辨對比 0.08，打開眩光源後成為 0.10。依門檻增量的意思，增加百分率是多少？",
+    "options": [
+      "20%",
+      "25%",
+      "2%",
+      "80%"
+    ],
+    "answer": 1,
+    "solution": "門檻增量問的是為保有同等視認，所需對比比原來多多少百分比。相差零點零二，應除沒有眩光時的零點零八，所以為四分之一。不能拿更高的眩光後門檻當作計算的起點。",
+    "explanation": "門檻增量問的是為保有同等視認，所需對比比原來多多少百分比。相差零點零二，應除沒有眩光時的零點零八，所以為四分之一。不能拿更高的眩光後門檻當作計算的起點。",
+    "optionExplanations": [
+      "誤除以開光源後的門檻。",
+      "正確：以無眩光門檻為基準計算增量百分比。",
+      "零點零二是對比差，不是相對原來的百分率。",
+      "此為原本門檻占新門檻的比例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "CIE S 017:2020 e-ILV：門檻增量",
+        "url": "https://cie.co.at/eilvterm/17-31-145"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3664",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3664,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/分開視認閾與主觀反應",
+    "question": "夜間視認試驗更換燈具後，受試者對同一目標的門檻增量降低，問卷的不適分數卻上升。應怎麼整理結果？",
+    "options": [
+      "用兩項的算術平均數判斷總眩光一定改善",
+      "將不適度上升寫成門檻增量上升的同義結論",
+      "分別報告視認閾改善與不適感增加",
+      "以門檻增量相抵不適分數後判定變化為零"
+    ],
+    "answer": 2,
+    "solution": "門檻增量反映眩光存在時要多大的對比才能維持辨認表現。主觀不適屬於另一測量面向，兩者可能向不同方向移動。除非另有可解釋的綜合方法，不能把不同單位的數值直接合併，不應抹去矛盾的實測結果。",
+    "explanation": "門檻增量反映眩光存在時要多大的對比才能維持辨認表現。主觀不適屬於另一測量面向，兩者可能向不同方向移動。除非另有可解釋的綜合方法，不能把不同單位的數值直接合併，不應抹去矛盾的實測結果。",
+    "optionExplanations": [
+      "兩種測量沒有約定相同量尺。",
+      "不適度變化不能替代門檻增量。",
+      "正確：兩者各依觀測值報告，保留差異。",
+      "兩種不同尺度不能直接相減。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "CIE S 017:2020 e-ILV：門檻增量",
+        "url": "https://cie.co.at/eilvterm/17-31-145"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3665",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3665,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/依注視方向定位來源",
+    "question": "候車廊兩座資訊牌位於不同方向，同一高亮源對兩牌的眼位照度近似相等，但相對注視方向的偏離角不同。如何比較它對辨讀各牌的作用？",
+    "options": [
+      "採兩牌水平投影的距離差作唯一指標",
+      "只用兩塊牌表面的平均照度作共同輸入",
+      "兩塊牌改用同一牆面法線和亮源的夾角",
+      "兩塊牌各用其實際視線與亮源偏角"
+    ],
+    "answer": 3,
+    "solution": "眩光模型中的角度是光源相對正在看的方向，眼在同一處看不同目標也會改變偏角。同一光源不能因此被視為效果固定，應逐一定位每個視標。牌面照度與牆面法線可以支援其他檢查，但不是此處的偏角。",
+    "explanation": "眩光模型中的角度是光源相對正在看的方向，眼在同一處看不同目標也會改變偏角。同一光源不能因此被視為效果固定，應逐一定位每個視標。牌面照度與牆面法線可以支援其他檢查，但不是此處的偏角。",
+    "optionExplanations": [
+      "投影距離不能取代眼位角度及照度。",
+      "牌面平均照度不提供光源與眼睛視線的相對方向。",
+      "牆面取向不是觀察者向兩牌的視線。",
+      "正確：實際注視方向決定每塊牌的光源偏角。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "Boucher 等，Dynamic Glare Evaluation Along a Route，式 (4)",
+        "url": "https://files.cie.co.at/x046_2019/x046-PO159.pdf#page=6"
+      },
+      {
+        "title": "CIE 146:2002 官方摘要：失能眩光式與適用角域",
+        "url": "https://www.cie.co.at/publications/cie-collection-glare-2002"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3666",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3666,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/飽和影像的證據界限",
+    "question": "靜態走廊已拍具座標校正的輝度影像。高亮來源在所有曝光中都是飽和白片。要重新估算幕光，哪一處理較有依據？",
+    "options": [
+      "用走廊陰影區的亮度比例回推白片峰值",
+      "把白片像素值直接視作光源輝度的上限",
+      "裁掉白片，只用剩餘區域估算原條件幕光",
+      "重測可捕捉亮源未飽和值的曝光並校正"
+    ],
+    "answer": 3,
+    "solution": "飽和只說明所接收的訊號超過該量測範圍，沒有記錄亮源真值。應有一組能涵蓋亮源的未飽和量測，再把它與暗部可用資訊正確對位及校正。顯示白色不是輝度單位，附近陰影也不能補足缺失資料。",
+    "explanation": "飽和只說明所接收的訊號超過該量測範圍，沒有記錄亮源真值。應有一組能涵蓋亮源的未飽和量測，再把它與暗部可用資訊正確對位及校正。顯示白色不是輝度單位，附近陰影也不能補足缺失資料。",
+    "optionExplanations": [
+      "暗部比例無法補出已截斷的源訊號。",
+      "飽和不給真實峰值的上限。",
+      "排除此源只能描述沒有它的另一個估算。",
+      "正確：重新量測要有未飽和光源及可換成輝度的校正。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "Boucher 等，動態眩光與 HDR 輝度影像，§§2–3",
+        "url": "https://files.cie.co.at/x046_2019/x046-PO159.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3667",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3667,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/移動場景的曝光同步",
+    "question": "比較固定路段多曝光取像方案。設備 A 同步取得長短曝光，設備 B 依次取得且車輛位置明顯改變。若要合成同一瞬間的輝度圖，何者較恰當？",
+    "options": [
+      "採 A，仍須做視點配準與光度校正",
+      "採 B，因不同時刻的光源位置可以逐像素取平均",
+      "採 A，因同步後可把所有相機直接線性加總",
+      "採 B，因取像時間差能自動消除畫面飽和"
+    ],
+    "answer": 0,
+    "solution": "移動會讓依序取得的畫面含有不同的目標與光源幾何，混合像素未必對應同一場景。同時取得亮暗曝光可減少時間不同造成的偏差，但多鏡頭的座標與亮度反應仍須校正，不能把數值直接相加。",
+    "explanation": "移動會讓依序取得的畫面含有不同的目標與光源幾何，混合像素未必對應同一場景。同時取得亮暗曝光可減少時間不同造成的偏差，但多鏡頭的座標與亮度反應仍須校正，不能把數值直接相加。",
+    "optionExplanations": [
+      "正確：同步取像減少動態不一致，並保留必要校正。",
+      "逐像素平均會混合不同車輛位置的影像。",
+      "同步不會把視差與增益差消除。",
+      "時間差不會把飽和值變回原值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "Boucher 等，動態眩光與 HDR 輝度影像，§§2–3",
+        "url": "https://files.cie.co.at/x046_2019/x046-PO159.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3668",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3668,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/光源投影到眼位照度",
+    "question": "對相同大小的小亮區，估算眼位照度用 E≈LΩ cos θ。甲、乙有同輝度與同立體角，θ 分別為 12°、24°。在這一步，乙相比甲如何？",
+    "options": [
+      "略小，比值為 cos24°／cos12°",
+      "略大，比值為 cos12°／cos24°",
+      "相等，因輝度與立體角都一樣",
+      "減為四分之一，因角度放大兩倍"
+    ],
+    "answer": 0,
+    "solution": "這一步由明亮小區的輝度與它所佔立體角估算垂直視線平面的照度，還須乘入射的投影因子。二十四度的餘弦略小，故乙的照度略低。角度平方另在把照度轉為幕光的模型中出現。",
+    "explanation": "這一步由明亮小區的輝度與它所佔立體角估算垂直視線平面的照度，還須乘入射的投影因子。二十四度的餘弦略小，故乙的照度略低。角度平方另在把照度轉為幕光的模型中出現。",
+    "optionExplanations": [
+      "正確：照度以餘弦投影加權，兩個共同量消去。",
+      "把乙對甲的比值倒置。",
+      "忽略了方向造成的投影差異。",
+      "用了幕光式的平方項來算平面照度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "Boucher 等，眼位照度與像素貢獻，式 (5)–(6)",
+        "url": "https://files.cie.co.at/x046_2019/x046-PO159.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3669",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3669,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/面光源像素不要用總量代替分區",
+    "question": "一塊窄長發光招牌跨越離注視點較近及較遠的區域。若有經校正的像素角度及輝度，要用角度敏感模型比較兩區貢獻，哪個做法正確？",
+    "options": [
+      "對兩區只比較像素數較多的是哪區",
+      "先平均所有像素的輝度再配最近角度",
+      "各區先以對應光度、立體角與偏角加權後再合計",
+      "用全牌中心角，兩區貢獻再依面積平分"
+    ],
+    "answer": 2,
+    "solution": "同一塊面光源的各部分未必對注視軸同樣遠，估算幕光時近軸和遠軸貢獻權重不同。可使用題給有效角域內校正好的像素，先算各自對眼位照度的貢獻，再施加角度權重。共同中心角會隱藏這些差異。",
+    "explanation": "同一塊面光源的各部分未必對注視軸同樣遠，估算幕光時近軸和遠軸貢獻權重不同。可使用題給有效角域內校正好的像素，先算各自對眼位照度的貢獻，再施加角度權重。共同中心角會隱藏這些差異。",
+    "optionExplanations": [
+      "亮度、角度與立體角不同時，像素數不是貢獻量。",
+      "把遠端區的輝度也配到近端角度。",
+      "正確：各元素使用實際對應值，再以相同模型相加。",
+      "平分假設了兩區有相同的角度權重。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "Boucher 等，眼位照度與像素貢獻，式 (5)–(6)",
+        "url": "https://files.cie.co.at/x046_2019/x046-PO159.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3670",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3670,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/定點測試控制條件",
+    "question": "為隔離窗旁一片反光材帶來的等效幕光，計畫比較遮住與不遮住該反光區的兩組辨讀。哪種做法最能避免把別的變化混進差異？",
+    "options": [
+      "未遮住時換成大字版，以配合現場工作",
+      "只維持桌面平均照度，並在兩條走道比較",
+      "遮住時同步將視標調亮，維持主觀可讀性",
+      "固定眼位、視標與背景條件，只改反光區可見性"
+    ],
+    "answer": 3,
+    "solution": "有意比較的因素是反光源是否可見，而辨認同時受到目標大小、背景輝度及視線幾何影響。兩次應讓眼位與目標保持一致並驗證背景機制未被遮擋改變。若一起放大字或調亮，便不能歸因於遮光本身。",
+    "explanation": "有意比較的因素是反光源是否可見，而辨認同時受到目標大小、背景輝度及視線幾何影響。兩次應讓眼位與目標保持一致並驗證背景機制未被遮擋改變。若一起放大字或調亮，便不能歸因於遮光本身。",
+    "optionExplanations": [
+      "不同字幅會帶入另一原因。",
+      "平均水平照度相同不足以保證視角與目標相同。",
+      "調亮視標會同時改變辨讀條件。",
+      "正確：保持重要視覺變數一致，唯獨改變研究因子。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "CIE S 017:2020 e-ILV：等效幕光輝度",
+        "url": "https://cie.co.at/eilvterm/17-22-104"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3671",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3671,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/遮光後實際對比的改善量",
+    "question": "背景為 16 cd/m²，標字與背景輝度差固定 8 cd/m²。加遮板讓均勻幕光從 16 降至 4 cd/m²，又不改字與背景本身。依題設模型，對比從多少變多少？",
+    "options": [
+      "0.50 → 0.40",
+      "0.50 → 2.00",
+      "0.25 → 0.40",
+      "0.25 → 0.50"
+    ],
+    "answer": 2,
+    "solution": "遮光前的對比為八除以既有背景十六加上幕光十六，得四分之一。遮光後分母變成二十，仍用相同輝度差八，得零點四。遮板沒有去除全部幕光，也沒有改寫字樣本來的輝度。",
+    "explanation": "遮光前的對比為八除以既有背景十六加上幕光十六，得四分之一。遮光後分母變成二十，仍用相同輝度差八，得零點四。遮板沒有去除全部幕光，也沒有改寫字樣本來的輝度。",
+    "optionExplanations": [
+      "第一個值忽略遮光前的幕光。",
+      "第二個值把剩餘幕光單獨當成分母。",
+      "正確：分別以三十二和二十為分母。",
+      "後一數值漏掉剩餘的四單位幕光。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "CIE S 017:2020 e-ILV：等效幕光輝度",
+        "url": "https://cie.co.at/eilvterm/17-22-104"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3672",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3672,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/相同幕光在不同背景的作用",
+    "question": "兩個視標未加幕光時的對比都等於 0.5。甲的背景 8 cd/m²，乙的背景 32 cd/m²。皆加均勻幕光 8 cd/m²，所得對比各為何？",
+    "options": [
+      "甲 0.40、乙 0.25",
+      "甲 0.25、乙 0.25",
+      "甲 0.25、乙 0.40",
+      "甲 0.50、乙 0.50"
+    ],
+    "answer": 2,
+    "solution": "兩標原對比相等不表示絕對輝度差相等：依題設甲差四、乙差十六。共同加入八單位幕光後，背景分別為十六、四十，因而得到零點二五及零點四。較暗背景在這個簡式中受到較大的相對折減。",
+    "explanation": "兩標原對比相等不表示絕對輝度差相等：依題設甲差四、乙差十六。共同加入八單位幕光後，背景分別為十六、四十，因而得到零點二五及零點四。較暗背景在這個簡式中受到較大的相對折減。",
+    "optionExplanations": [
+      "把甲乙兩個結果對調。",
+      "兩個背景受同量幕光的比例不同。",
+      "正確：四除十六、十六除四十。",
+      "只保留原對比，忽略背景分母增加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "CIE S 017:2020 e-ILV：等效幕光輝度",
+        "url": "https://cie.co.at/eilvterm/17-22-104"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3673",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3673,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/辨別國外道路模型與室內驗收",
+    "question": "有報告算出展廳某固定視線的等效幕光，想引用一道道路照明門檻增量限制值，直接發給展廳整體合格結論。應採何做法？",
+    "options": [
+      "留作局部模型比較，另確認室內視作業適用指標與驗收依據",
+      "把所有室內點的幕光取平均後套用道路限制",
+      "接受，只要展廳的最亮處低於道路最亮處",
+      "接受，因兩者的幕光皆用同一輝度單位"
+    ],
+    "answer": 0,
+    "solution": "某一視線的幕光估計不能代表展廳內所有座位和觀看工作，道路門檻還涉及夜間道路特定的目標及適應背景定義。結果可用於題設條件的方案比較，但工程驗收須另查用途一致的依據，不可直接以跨場景門檻出具合格結論。",
+    "explanation": "某一視線的幕光估計不能代表展廳內所有座位和觀看工作，道路門檻還涉及夜間道路特定的目標及適應背景定義。結果可用於題設條件的方案比較，但工程驗收須另查用途一致的依據，不可直接以跨場景門檻出具合格結論。",
+    "optionExplanations": [
+      "正確：局部結果保留其價值，合格判準另行核對。",
+      "平均值不補足用途與評估路徑不相符。",
+      "最高輝度不代表觀察角、背景或任務相同。",
+      "量綱相同不能證明模型或門檻適用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "CIE S 017:2020 e-ILV：門檻增量",
+        "url": "https://cie.co.at/eilvterm/17-31-145"
+      },
+      {
+        "title": "Boucher 等，動態眩光與 HDR 輝度影像，§§2–3",
+        "url": "https://files.cie.co.at/x046_2019/x046-PO159.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3674",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3674,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/同時改照度與偏角",
+    "question": "在小光源有效角域，改造後其眼位照度是原來的 2.25 倍，但視線偏角從 8° 變成 12°，其它不變。依 Lᵥ＝10E／θ²，結果如何？",
+    "options": [
+      "增為 1.5 倍",
+      "仍為 1.0 倍",
+      "降為約 0.67 倍",
+      "增為 2.25 倍"
+    ],
+    "answer": 1,
+    "solution": "偏角由八增至十二，等於增加成一點五倍；角度平方項剛好變成二點二五倍。眼位照度也增加同樣的二點二五倍，所以分子與分母同比增加，幕光估值不變。這說明不能只看光強或角度的一項。",
+    "explanation": "偏角由八增至十二，等於增加成一點五倍；角度平方項剛好變成二點二五倍。眼位照度也增加同樣的二點二五倍，所以分子與分母同比增加，幕光估值不變。這說明不能只看光強或角度的一項。",
+    "optionExplanations": [
+      "用了偏角一次方而非平方。",
+      "正確：兩項貢獻剛好抵銷，所得比值一。",
+      "只採角度比，沒有納入兩個變化。",
+      "只採照度變化，沒有納入偏角變化。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "Boucher 等，Dynamic Glare Evaluation Along a Route，式 (4)",
+        "url": "https://files.cie.co.at/x046_2019/x046-PO159.pdf#page=6"
+      },
+      {
+        "title": "CIE 146:2002 官方摘要：失能眩光式與適用角域",
+        "url": "https://www.cie.co.at/publications/cie-collection-glare-2002"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3675",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3675,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "眩光與視覺/區分快照與最不利使用時點",
+    "question": "動態日照下，同一資訊牌晨、午、暮有不同光源偏角及眼位照度。想找這三個已量測時點中模型估值最大者，該怎麼計算？",
+    "options": [
+      "只抓三時段中偏角最小者",
+      "只抓三時段中眼位照度最大者",
+      "以三時段各自的同時照度與偏角算完再比較",
+      "把最高眼位照度和最小偏角拼成單一「實測」值"
+    ],
+    "answer": 2,
+    "solution": "角度與照度都隨時間改變，估算發生於哪個時刻就要用該時刻相互配對的資料。把不同時點的極值拼在一起頂多可能形成保守的情境估算，不代表在任何一個已量測時點同時出現，更不能稱為實測。",
+    "explanation": "角度與照度都隨時間改變，估算發生於哪個時刻就要用該時刻相互配對的資料。把不同時點的極值拼在一起頂多可能形成保守的情境估算，不代表在任何一個已量測時點同時出現，更不能稱為實測。",
+    "optionExplanations": [
+      "最小角不必然對應最大模型值。",
+      "單一照度排序未包含光源方向因素。",
+      "正確：先以時間對齊的變數計算，才有可比較的時點。",
+      "拼合極值不是原三時段中任一筆觀測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設視覺模型和測試條件練習，非室內外照明合格基準。",
+    "explanationSources": [
+      {
+        "title": "Boucher 等，動態眩光與 HDR 輝度影像，§§2–3",
+        "url": "https://files.cie.co.at/x046_2019/x046-PO159.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4694",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4694,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜財產用途分類",
+    "question": "臺中市清點兩處市有房地，一處由市府作辦公用，另一處依法直接開放民眾使用。依市有財產管理自治條例，兩處依序屬何種財產類型？",
+    "options": [
+      "公務用、公共用，皆為公用財產",
+      "公共用、公務用，皆為公用財產",
+      "公務用、非公用，只有前者為公用財產",
+      "事業用、公務用，皆為公用財產"
+    ],
+    "answer": 0,
+    "solution": "第五條的公用財產依使用性質再分公務用、公共用及事業用。市府辦公用的房地是機關供辦公的財產，屬公務用；另一處是直接供公共使用，屬公共用。兩者都在公用財產的大類，而不是依供民眾使用就認作非公用。",
+    "explanation": "第五條的公用財產依使用性質再分公務用、公共用及事業用。市府辦公用的房地是機關供辦公的財產，屬公務用；另一處是直接供公共使用，屬公共用。兩者都在公用財產的大類，而不是依供民眾使用就認作非公用。",
+    "optionExplanations": [
+      "正確：機關辦公與直接供公共使用對應兩種公用亞類。",
+      "將機關辦公與公共開放的分類對調。",
+      "直接供公共使用正是公共用財產的定義。",
+      "市府辦公情境未敘及市營事業機構使用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4695",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4695,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜多機關共用的管理指定",
+    "question": "臺中市一座市有辦公建築由兩個市府機關共同使用，不屬同一機關管理。依市有財產管理自治條例，最後由誰指定管理機關？",
+    "options": [
+      "轄區地政事務所按門牌逕定",
+      "共同使用機關各自指定",
+      "臺中市政府財政局依主管身分逕定",
+      "臺中市政府"
+    ],
+    "answer": 3,
+    "solution": "第七條通常以業務主管機關或直接使用機關為公用財產的管理機關。但兩個以上機關共同使用且不屬同一機關管理時，第二項明定由臺中市政府指定。市府財政局雖為整部自治條例的主管機關，不能據此把特別指定的權責直接視為財政局。",
+    "explanation": "第七條通常以業務主管機關或直接使用機關為公用財產的管理機關。但兩個以上機關共同使用且不屬同一機關管理時，第二項明定由臺中市政府指定。市府財政局雖為整部自治條例的主管機關，不能據此把特別指定的權責直接視為財政局。",
+    "optionExplanations": [
+      "地政事務所受理登記，不依門牌決定管理機關。",
+      "多個使用機關並非各自指定同一筆財產之管理機關。",
+      "自治條例主管機關與個案指定權者須區別。",
+      "正確：本府在多機關共用的特定情形具有指定權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 7 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4696",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4696,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜所有權登記與管理登記分列",
+    "question": "臺中市都發局為一棟市有不動產的管理機關。首次向管轄地政事務所辦理登記時，所有權與管理機關名義應如何記載？",
+    "options": [
+      "所有權及管理機關皆登記都發局",
+      "所有權登記臺中市，管理機關登記都發局",
+      "所有權登記都發局，管理機關登記臺中市",
+      "所有權及管理機關皆登記臺中市"
+    ],
+    "answer": 1,
+    "solution": "第十條要求管理機關以臺中市名義向管轄地政事務所為市有不動產所有權登記，再另以各管理機關名義為管理機關登記。應分清市所保有的不動產所有權和執行管理的機關分工，不能因都發局經管就把所有權人也記成該局。",
+    "explanation": "第十條要求管理機關以臺中市名義向管轄地政事務所為市有不動產所有權登記，再另以各管理機關名義為管理機關登記。應分清市所保有的不動產所有權和執行管理的機關分工，不能因都發局經管就把所有權人也記成該局。",
+    "optionExplanations": [
+      "管理機關經管不表示成為該不動產所有權人。",
+      "正確：所有權與管理機關依兩項名義分別登記。",
+      "把所有權與管理機關的法定名義對調。",
+      "管理機關不是與所有權同樣一律寫臺中市。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 10 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4697",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4697,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜產籍異動週期與系統",
+    "question": "臺中市某機關經管市有房地。機關內已有簡易清冊，但需要安排正式產籍的列報作業。第十三條規定的組合為何？",
+    "options": [
+      "用都發局建照系統，按半年列報財產異動",
+      "用財政局設置的財產管理系統，按每一會計年度僅列報一次異動",
+      "用財政局設置的財產管理系統，按半年列報異動",
+      "用機關自有清冊，按年度送地政事務所代列"
+    ],
+    "answer": 2,
+    "solution": "第十三條要求管理機關將市有財產分別設財產帳、卡及表冊列管，以財政局設置的財產管理系統作業，異動情形按半年列報。財政局會計年度終了的整體彙總是另一程序，不能拿年結取代各管理機關本來的半年列報。",
+    "explanation": "第十三條要求管理機關將市有財產分別設財產帳、卡及表冊列管，以財政局設置的財產管理系統作業，異動情形按半年列報。財政局會計年度終了的整體彙總是另一程序，不能拿年結取代各管理機關本來的半年列報。",
+    "optionExplanations": [
+      "建照系統和產籍財產管理系統不是同一系統。",
+      "把財政局年終彙總誤當管理機關列報時間。",
+      "正確：系統與列報週期都符合第十三條。",
+      "自有清冊與向地政送件不能替代法定列管。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 13 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4698",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4698,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜學校取得新建不動產",
+    "question": "臺中市某市立學校新建一棟市有校務用建築，依題意已取得該不動產。依自治條例，針對該不動產列管應在何時完成哪些事項？",
+    "options": [
+      "取得後三個月內辦理登記及登帳建卡",
+      "取得後六個月內辦理登記及登帳建卡",
+      "到下一會計年度時才開始辦理登記和列管",
+      "取得後三個月內僅辦理登記，財產卡等到拆除時建立"
+    ],
+    "answer": 0,
+    "solution": "第十四條把所屬機關、學校因新建等原因取得不動產列入規範，從取得後起算三個月，依第十條與第十三條辦理登記，以及登帳建卡列管。產籍管理不能只完成地政登記而不建財產帳卡，列報異動的週期也不是最初登記的期限。",
+    "explanation": "第十四條把所屬機關、學校因新建等原因取得不動產列入規範，從取得後起算三個月，依第十條與第十三條辦理登記，以及登帳建卡列管。產籍管理不能只完成地政登記而不建財產帳卡，列報異動的週期也不是最初登記的期限。",
+    "optionExplanations": [
+      "正確：登記及登帳建卡都應在取得後三個月內辦理。",
+      "誤把其他行政週期用為新取得不動產期限。",
+      "本條不以會計年度切換作為起算依據。",
+      "只辦地政登記不足以完成本條列管程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 14 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4699",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4699,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜權利異動在訴訟中",
+    "question": "臺中市某經管機關認為一棟市有房屋的管理權將有異動，但該項財產正處於相關訴訟中。第十六條如何規定此特殊情形？",
+    "options": [
+      "一審宣判後立即依初判辦理，不待確定",
+      "機關內部確認後直接結案，不必理會訴訟",
+      "由使用機關自行選擇按判決或原內部決定",
+      "待判決確定後依判決辦理"
+    ],
+    "answer": 3,
+    "solution": "第十六條通常由管理機關按第十三條列報市有財產所有權或管理權的異動；進入訴訟的財產則有特別規則，應等判決確定再依判決辦理。看到一審宣判並不一定已有確定判決，不能用內部會議決定來取代司法程序結果。",
+    "explanation": "第十六條通常由管理機關按第十三條列報市有財產所有權或管理權的異動；進入訴訟的財產則有特別規則，應等判決確定再依判決辦理。看到一審宣判並不一定已有確定判決，不能用內部會議決定來取代司法程序結果。",
+    "optionExplanations": [
+      "判決作成與確定是不同時點。",
+      "內部確認不能代替對訴訟財產的特殊程序。",
+      "條文沒有把是否採判決結果交給使用機關裁量。",
+      "正確：確定判決的時點與依判決辦理的方式均正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 16 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4700",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4700,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜產權憑證保管",
+    "question": "臺中市機關清查經管的市有建物，其中一批是市有房屋產權憑證，不是有價證券。依第十八條，憑證應如何管理？",
+    "options": [
+      "移交市庫或代理機構，不在機關編號裝訂",
+      "編號裝訂，由管理機關保管",
+      "交由地政事務所保管，管理機關只留清冊",
+      "交給任一實際使用人保管，管理機關不需保管"
+    ],
+    "answer": 1,
+    "solution": "第十八條將產權憑證及有價證券設為兩種不同保管對象。房屋產權憑證應編號裝訂並由管理機關保管；交市庫或市庫代理機構的要求針對有價證券。即使實際的建物使用人不是管理機關，也不能據此把產權憑證改為任由使用者保管。",
+    "explanation": "第十八條將產權憑證及有價證券設為兩種不同保管對象。房屋產權憑證應編號裝訂並由管理機關保管；交市庫或市庫代理機構的要求針對有價證券。即使實際的建物使用人不是管理機關，也不能據此把產權憑證改為任由使用者保管。",
+    "optionExplanations": [
+      "交市庫或代理機構是有價證券的規定。",
+      "正確：與產權憑證的法定整理及保管義務相符。",
+      "不動產登記機關不是本條所列憑證保管者。",
+      "使用人不當然承接管理機關憑證保管責任。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 18 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4701",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4701,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜兼用與原定用途",
+    "question": "臺中市某市有公用展覽空間持續依計畫及規定用途營運，並在不影響展覽時兼供他人使用。只就第十九條第二項所稱不違背原定用途判斷，下列何者正確？",
+    "options": [
+      "管理機關須先停掉原展覽用途，才符合該詞定義",
+      "須先將該空間變成非公用財產，才可符合該詞定義",
+      "管理機關持續原規定用途而兼供他人使用，符合該詞定義",
+      "僅有空間目前沒人用即可符合，不必看是否依計畫使用"
+    ],
+    "answer": 2,
+    "solution": "第十九條第二項把不違背原定用途界定為管理機關依計畫及規定用途使用中，另兼由他人使用。題示原展覽用途仍執行，再讓他人兼用，正好符合這兩個要素；這僅回答該用語的定義，並不排除個案還有其他許可或契約程序。",
+    "explanation": "第十九條第二項把不違背原定用途界定為管理機關依計畫及規定用途使用中，另兼由他人使用。題示原展覽用途仍執行，再讓他人兼用，正好符合這兩個要素；這僅回答該用語的定義，並不排除個案還有其他許可或契約程序。",
+    "optionExplanations": [
+      "停掉原用途與依規定用途使用中的前提相反。",
+      "條文本身談公用財產，不要求先改為非公用。",
+      "正確：保留法定原用途及兼用，兩個要素俱全。",
+      "空置不當然代表依計畫及規定用途使用中。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 19 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4702",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4702,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜受贈前先釐清產權",
+    "question": "臺中市某學校擬接受私人捐贈一間可供教學的房屋，查到房屋所有權仍有爭議。依自治條例，受贈機關在此情形應如何辦理？",
+    "options": [
+      "先估算價格並建卡，即可把權屬爭議留待後續",
+      "按捐贈人陳述直接接管，再另行確認產權",
+      "先查明爭議並等糾紛解決後再辦",
+      "只要使用維護費能支應，就可直接辦完受贈"
+    ],
+    "answer": 2,
+    "solution": "第二十三條第一項把產權有無糾紛列為受贈機關的事前查核；如有糾紛，待解決後才能辦理。使用或維護成本屬另一層財產負擔審查，建卡與價格評估也有其發生時點，都不是取代受贈前查明並處理產權爭議的手段。",
+    "explanation": "第二十三條第一項把產權有無糾紛列為受贈機關的事前查核；如有糾紛，待解決後才能辦理。使用或維護成本屬另一層財產負擔審查，建卡與價格評估也有其發生時點，都不是取代受贈前查明並處理產權爭議的手段。",
+    "optionExplanations": [
+      "估價和建卡不能代替確認產權。",
+      "不應把接管安排在產權爭議解決前。",
+      "正確：先查有無糾紛，有爭議須待解決後辦理。",
+      "維護經費無虞不代表產權爭議已解決。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 23 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4703",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4703,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜附負擔贈與的契約審批",
+    "question": "臺中市一所市立學校擬接受一間教學樓贈與，契約約定受贈學校須另外提供場地予贈與人使用，題設屬附負擔贈與。依第二十四條，對契約應如何處理？",
+    "options": [
+      "契約經校內權責人決行後僅報財政局備查",
+      "先簽約再送地政事務所核准契約",
+      "將擬訂之契約先報臺中市政府核准",
+      "先完成所有權移轉再補送臺中市政府備查"
+    ],
+    "answer": 2,
+    "solution": "第二十四條第一項規定受贈機關或學校接管並辦理所有權移轉登記；第二項另外對附條件或附負擔的贈與，要求把擬訂的契約先報市府核准。個案具有題示負擔，故應把市府核准置於契約簽訂與後續受贈移轉之前。",
+    "explanation": "第二十四條第一項規定受贈機關或學校接管並辦理所有權移轉登記；第二項另外對附條件或附負擔的贈與，要求把擬訂的契約先報市府核准。個案具有題示負擔，故應把市府核准置於契約簽訂與後續受贈移轉之前。",
+    "optionExplanations": [
+      "備查和核准不同，且條文指定市府。",
+      "地政事務所辦理登記，不是此項契約核准者。",
+      "正確：擬訂契約先報市府核准，符合附負擔規則。",
+      "移轉後再補送備查不符合事前核准。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 24 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4704",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4704,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜用途變更的核准與地政例外",
+    "question": "臺中市一所市府管有的公務用辦公樓擬因實際需求改原定用途，題設不涉及徵收或撥用土地。只問市有財產管理自治條例第二十五條的程序，何者正確？",
+    "options": [
+      "基於實際需要，由現場使用人自己決定",
+      "基於實際需要，並報臺中市政府核准",
+      "取得財政局的口頭意見就可改用途",
+      "改用途只須送市府事後備查"
+    ],
+    "answer": 1,
+    "solution": "第二十五條要求公用財產依預定計畫及規定用途或事業目的使用；要改用途須有事實需要且報市府核准。徵收或撥用土地另依地政法令，是本項明列的例外，但題意已排除，不能據此省略本案的財產用途變更核准。",
+    "explanation": "第二十五條要求公用財產依預定計畫及規定用途或事業目的使用；要改用途須有事實需要且報市府核准。徵收或撥用土地另依地政法令，是本項明列的例外，但題意已排除，不能據此省略本案的財產用途變更核准。",
+    "optionExplanations": [
+      "使用人沒有直接變更法定用途的權力。",
+      "正確：同時符合事實需要及市府核准兩項條件。",
+      "口頭意見不等同正式核准。",
+      "本條要求核准，不能改為事後備查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 25 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4705",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4705,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜轉非公用前先徵詢需求",
+    "question": "臺中市某停用的原公務用建築，管理機關擬報市府核准變更為非公用財產，題設無其他特別法。依第二十六條，在變更性質之前應做何事？",
+    "options": [
+      "先徵詢各機關使用需求，優先供公用使用",
+      "先取得市場估價，估價高於帳面即可優先出售",
+      "先辦非公用出租，收到需求再回復公用",
+      "徵詢目前使用人同意即可，不必確認其他機關需求"
+    ],
+    "answer": 0,
+    "solution": "第二十六條第一項允許在用途廢止、無保留必要或基於事實需要時循程序變更財產性質，但第二項刻意保留另一個公務檢核：變更為非公用以前，管理機關先徵詢各機關使用需求，公用使用具有優先順序，不以收益高低決定。",
+    "explanation": "第二十六條第一項允許在用途廢止、無保留必要或基於事實需要時循程序變更財產性質，但第二項刻意保留另一個公務檢核：變更為非公用以前，管理機關先徵詢各機關使用需求，公用使用具有優先順序，不以收益高低決定。",
+    "optionExplanations": [
+      "正確：先查其他機關需求，是公用優先的事前程序。",
+      "估價結果不取代公用優先及需求確認。",
+      "先行出租跳過了法規要求的徵詢。",
+      "徵詢對象為各機關，不限目前使用人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 26 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4706",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4706,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜組織裁併後的接管",
+    "question": "臺中市兩個市屬機關因組織改組合併，原業務由新機關承接，相關市有辦公樓原由被合併機關管理。依第二十七條，如何決定財產接管？",
+    "options": [
+      "改組後所有房地一律由財政局接管",
+      "按組織或業務異動後的結果，依公用及非公用分工移交有關機關",
+      "改組視同財產由臺中市移轉給新的地方自治團體",
+      "改組後一律保留舊機關為管理機關"
+    ],
+    "answer": 1,
+    "solution": "第二十七條對裁併、改組、業務調整或改隸等情形採實際組織或業務結果為判斷基點，再銜接第七、八條的財產管理機關分工。機關名稱和業務配置變動，並不代表市的所有權必須異動，也沒有一律移交財政局的規則。",
+    "explanation": "第二十七條對裁併、改組、業務調整或改隸等情形採實際組織或業務結果為判斷基點，再銜接第七、八條的財產管理機關分工。機關名稱和業務配置變動，並不代表市的所有權必須異動，也沒有一律移交財政局的規則。",
+    "optionExplanations": [
+      "財政局不是所有改組財產的接管人。",
+      "正確：按改組後事實適用管理分工接管。",
+      "管理權分工變更與市有所有權移轉不同。",
+      "忽略實際組織或業務異動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 27 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4707",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4707,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜公用不動產交換使用程序",
+    "question": "臺中市兩個市屬機關想因公務需求交換各自管理的市有公用建築。題設沒有事業機構或統一購置動產，且交換會改變管理機關。依法何者完整？",
+    "options": [
+      "雙方同意即可移轉使用，年底彙整時再報市府備查",
+      "市府核准即可移轉，無須取得雙方同意或變更管理登記",
+      "雙方同意、報市府核准後移轉使用，並辦管理機關變更登記",
+      "先把兩棟建物所有權各登記為使用機關，再由雙方交換"
+    ],
+    "answer": 2,
+    "solution": "第二十八條規定各機關為公務或公共需要相互使用公用財產時，原則上須雙方同意並報市府核准才移轉。本案又涉及不動產管理機關異動，須辦理管理機關變更登記，但所有權仍為臺中市，不能把管理分工誤當所有權交易。",
+    "explanation": "第二十八條規定各機關為公務或公共需要相互使用公用財產時，原則上須雙方同意並報市府核准才移轉。本案又涉及不動產管理機關異動，須辦理管理機關變更登記，但所有權仍為臺中市，不能把管理分工誤當所有權交易。",
+    "optionExplanations": [
+      "欠缺移轉前的市府核准。",
+      "市府核准不能取代雙方同意及異動登記。",
+      "正確：一般移轉要件和不動產管理登記均有考量。",
+      "應改的是管理機關名義，非建物的所有權歸屬。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 28 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4708",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4708,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜事業機構經管財產的計價移轉",
+    "question": "臺中市某市屬機關因公共需要，必須使用一筆由事業機構經管的市有公用財產，且依法走第二十八條第一項的移轉程序。第二項還有何特別要求？",
+    "options": [
+      "應一律以無償贈與方式移轉",
+      "應辦理計價移轉",
+      "應先公開標售，得標機關才可使用",
+      "應直接轉作非公用財產才可移轉"
+    ],
+    "answer": 1,
+    "solution": "第二十八條第二項對第一項移轉再設特別規則：必須使用的財產如果由事業機構經管，應辦理計價移轉。這是在一般公用財產移轉使用程序上增加的要求，並非把公用財產出售，也不是把財產先轉成非公用或一律無償提供。",
+    "explanation": "第二十八條第二項對第一項移轉再設特別規則：必須使用的財產如果由事業機構經管，應辦理計價移轉。這是在一般公用財產移轉使用程序上增加的要求，並非把公用財產出售，也不是把財產先轉成非公用或一律無償提供。",
+    "optionExplanations": [
+      "條文明有計價要求，不是無償贈與。",
+      "正確：事業機構經管財產是計價移轉條件。",
+      "本案為機關間的公用財產移轉使用，不是標售。",
+      "不須從公用變非公用才能走本項規則。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 28 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4709",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4709,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜核准撥用後的1個月起點",
+    "question": "臺中市某市有非公用不動產已獲核准撥用，管理機關變更登記於後續才完成。撥用機關應依第三十一條自何時起一個月內函財政局備查？",
+    "options": [
+      "完成管理機關變更登記時",
+      "現場使用人移交鑰匙時",
+      "撥用機關提出初次申請時",
+      "核准撥用機關作成核准時"
+    ],
+    "answer": 0,
+    "solution": "第三十一條先要求非公用不動產在核准撥用後辦理管理機關變更登記，然後從登記完成起一個月內，由撥用機關函財政局備查。核准來函和權責登記完成是兩個不同節點，題目限定的是後者起算的備查期限。",
+    "explanation": "第三十一條先要求非公用不動產在核准撥用後辦理管理機關變更登記，然後從登記完成起一個月內，由撥用機關函財政局備查。核准來函和權責登記完成是兩個不同節點，題目限定的是後者起算的備查期限。",
+    "optionExplanations": [
+      "正確：條文以管理機關變更登記完成作為起算事實。",
+      "交鑰匙是事實移交，與登記完成不同。",
+      "初次申請更早於法定起點。",
+      "核准是前階段，並非本條備查期限起點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 31 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4710",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4710,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜非公用土地短借不得供建築",
+    "question": "臺中市一所公立學校擬為臨時教學需求，依第三十五條短期借用市有非公用土地十個月，並要在借用土地上建校舍。只問本條，何者正確？",
+    "options": [
+      "十個月在期間內，公立學校可直接免契約並供建築",
+      "十個月在期間內，但短期借用土地不得供建築使用",
+      "十個月超過期間上限，不能依本條借用",
+      "十個月在期間內，且只要取得本府同意即可供建築"
+    ],
+    "answer": 1,
+    "solution": "第三十五條允許特定機關因臨時或緊急公務或公共使用而短期借用非公用財產，期限不得逾一年。題示十個月沒有超過期限，但標的是土地而非既有房屋，因此有另一項明文限制不得供建築使用，符合其一仍不能排除另一限制。",
+    "explanation": "第三十五條允許特定機關因臨時或緊急公務或公共使用而短期借用非公用財產，期限不得逾一年。題示十個月沒有超過期限，但標的是土地而非既有房屋，因此有另一項明文限制不得供建築使用，符合其一仍不能排除另一限制。",
+    "optionExplanations": [
+      "公立學校沒有跳過借用契約或土地限用的例外。",
+      "正確：期間沒有超過一年，但土地用途另外受到限制。",
+      "十個月少於十二個月，沒有超過期間。",
+      "一般核准借用不會消除本條禁止供建築的要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 35 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4711",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4711,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜借期中停止的返還通知",
+    "question": "臺中市某市屬機關短期借用市有非公用房屋當作行政臨時空間，其工程已提早完成，機關決定今天停止使用。依第三十六條，應何時通知管理機關派員收回？",
+    "options": [
+      "先讓房屋空置到原借期屆滿才通知",
+      "照原借期屆滿前半個月再通知",
+      "今日停止使用時即通知",
+      "在下一會計年度結束時通知即可"
+    ],
+    "answer": 2,
+    "solution": "第三十六條分正常屆期與中途停止兩個通知時點。若一直使用到借期屆滿，才在屆滿前半個月通知；題設是中途停止使用，借用機關應在該事件發生時即通知管理機關派員收回，不能持有空間不交還直到原定到期日。",
+    "explanation": "第三十六條分正常屆期與中途停止兩個通知時點。若一直使用到借期屆滿，才在屆滿前半個月通知；題設是中途停止使用，借用機關應在該事件發生時即通知管理機關派員收回，不能持有空間不交還直到原定到期日。",
+    "optionExplanations": [
+      "原借期尚未到不構成延後通知理由。",
+      "半個月規則用於正常屆期，不取代中途停止通知。",
+      "正確：中途停止使用觸發現在的通知並派員收回。",
+      "會計年度與收回通知時點無關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 36 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4712",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4712,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜不可抗力毀損的查驗程序",
+    "question": "臺中市某借用機關依自治條例借用市有非公用房屋，因不可抗力造成毀損，仍待管理機關查明。第三十八條所定的通知對象與期間為何？",
+    "options": [
+      "半個月內通知地政事務所查驗",
+      "三日內通知管理機關查驗",
+      "七日內通知管理機關查驗",
+      "三日內通知財政局查驗"
+    ],
+    "answer": 1,
+    "solution": "第三十八條專門處理借用物因不可抗力毀損或滅失，借用機關須在三日內通知管理機關查驗。查明屬實之後，才接到終止借用關係、收回借用物或辦理報廢的程序，不能以一般借期通知或災後盤點期限來替換本條。",
+    "explanation": "第三十八條專門處理借用物因不可抗力毀損或滅失，借用機關須在三日內通知管理機關查驗。查明屬實之後，才接到終止借用關係、收回借用物或辦理報廢的程序，不能以一般借期通知或災後盤點期限來替換本條。",
+    "optionExplanations": [
+      "地政事務所無此查驗身分，半個月也非本條期間。",
+      "正確：三日內、管理機關查驗，兩項符合。",
+      "管理機關正確但七日不是辦理期限。",
+      "即使財政局主管財產管理，本條指定管理機關查驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 38 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4713",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4713,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜改善費與借用收回",
+    "question": "臺中市某市屬機關借用市有非公用房屋作臨時使用，借用期間曾有修繕。其後因公需要依法收回房屋，依第三十九條，借用方能否主張該筆修繕費補償？",
+    "options": [
+      "只有增建不得補償，修繕必須按剩餘年限估算",
+      "收回原因若為因公需要，借用方就能請求補償",
+      "依法收回時，不得依本條請求借用期間修繕補償",
+      "依法收回時，可以按修繕發票金額請求全額補償"
+    ],
+    "answer": 2,
+    "solution": "第三十九條列舉借用後應收回的情形，包括因公需要收回使用。第二項另就借用期間的增建、改良或修繕統一規定，於收回時不得請求補償。所以題設修繕有無發票不是本題的法定判斷關鍵，也沒有對此收回事由設補償例外。",
+    "explanation": "第三十九條列舉借用後應收回的情形，包括因公需要收回使用。第二項另就借用期間的增建、改良或修繕統一規定，於收回時不得請求補償。所以題設修繕有無發票不是本題的法定判斷關鍵，也沒有對此收回事由設補償例外。",
+    "optionExplanations": [
+      "增建、改良及修繕皆在第二項範圍。",
+      "因公需要是收回事由，不是補償例外。",
+      "正確：本條明文涵蓋修繕，收回時不得請求補償。",
+      "實際支出憑證不會使本條禁止轉為法定請求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 39 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4714",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4714,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜都市計畫公共設施用地的續租",
+    "question": "臺中市某市有非公用都市計畫公共設施用地原已出租，且已建築使用。承租人擬以自治條例第四十六條續租但同時擴增使用範圍。僅就該條，何者正確？",
+    "options": [
+      "應一律終止既有租約，無任何暫准續租規定",
+      "得暫准續租，並可擴大到原核准範圍外",
+      "只要同意調高租金，續租的使用方式即不受限制",
+      "得暫准續租，但限於現狀使用"
+    ],
+    "answer": 3,
+    "solution": "第四十六條首先禁止將都市計畫公共設施用地出租作妨礙都市計畫用途的使用，對已出租且已建築使用的既有案件則得暫准續租，但須限於現狀。這個續租規定不是擴大用途或占用範圍的許可，也不能因租金調整解除現狀限制。",
+    "explanation": "第四十六條首先禁止將都市計畫公共設施用地出租作妨礙都市計畫用途的使用，對已出租且已建築使用的既有案件則得暫准續租，但須限於現狀。這個續租規定不是擴大用途或占用範圍的許可，也不能因租金調整解除現狀限制。",
+    "optionExplanations": [
+      "原已出租並已建築者有暫准續租空間。",
+      "擴增超出現狀，不在本條暫准範圍。",
+      "租金高低不改變使用的法定限制。",
+      "正確：條件符合時可暫准，使用仍限現狀。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 46 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4715",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4715,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜報廢判斷不能只看年限",
+    "question": "臺中市某市有辦公建築已達財物標準分類所定最低使用年限，但題示建物仍堪使用，且未發現其他法定報廢事由。僅按自治條例第六十五條第一項第一款，可否報廢？",
+    "options": [
+      "不符合該款，須同時達年限且不堪使用",
+      "符合該款，只要使用單位提出想更換的書面意願",
+      "符合該款，只要達年限與是否堪用無關",
+      "不符合該款，因該款只認不堪使用而不看年限"
+    ],
+    "answer": 0,
+    "solution": "第六十五條第一項第一款用且將已達最低使用年限與不堪使用兩條件結合。題示建築雖已達年限但仍能使用，因此僅憑年限不成立該款。其他款可能有不同法定原因，但題目已排除，不得自行把使用單位更換意願視為該款依據。",
+    "explanation": "第六十五條第一項第一款用且將已達最低使用年限與不堪使用兩條件結合。題示建築雖已達年限但仍能使用，因此僅憑年限不成立該款。其他款可能有不同法定原因，但題目已排除，不得自行把使用單位更換意願視為該款依據。",
+    "optionExplanations": [
+      "正確：年限與不堪使用須同時存在，題示只符合其一。",
+      "使用單位的偏好不能代替第一款要件。",
+      "漏掉不堪使用這個法定條件。",
+      "條文仍要求已達最低使用年限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 65 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4716",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4716,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜不同公有地上的已報廢建物",
+    "question": "臺中市一市有建築改良物已完成合法報廢程序，坐落的土地產權屬另一公有機關；該土地管理機關同意接管。依第六十六條，何者正確？",
+    "options": [
+      "須拆至空地後方能交還，即使管理機關同意亦同",
+      "只要完成報廢即能直接移交，不必徵詢土地管理機關",
+      "應把土地所有權先登記為臺中市，再移交建築改良物",
+      "可依現狀辦理移交，無須先拆除"
+    ],
+    "answer": 3,
+    "solution": "第六十六條第二項針對建築改良物已報廢且土地屬其他公有的情形，設有徵詢土地管理機關同意後依現狀移交的方式，因此無須為了完成財產程序而先拆除。這項規定不是所有報廢物無條件移交，也不要求改變土地所有權。",
+    "explanation": "第六十六條第二項針對建築改良物已報廢且土地屬其他公有的情形，設有徵詢土地管理機關同意後依現狀移交的方式，因此無須為了完成財產程序而先拆除。這項規定不是所有報廢物無條件移交，也不要求改變土地所有權。",
+    "optionExplanations": [
+      "本項明文允許經同意後現狀移交。",
+      "漏掉土地管理機關同意的程序。",
+      "移交建物不是把他公有土地先移轉為市有。",
+      "正確：報廢完成、其他公有土地及同意三要件符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 66 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4717",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4717,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜災害後管理機關的財產檢查",
+    "question": "臺中市某區遭遇天災，管理機關在區域內經管的房屋可能受損。只問市有財產管理自治條例第七十條的管理機關義務，何者正確？",
+    "options": [
+      "緊急檢查受災區域內所經管財產、適當處理並把結果層報市府查核",
+      "等承租人提出修繕請求後再調查，且只查有出租的財產",
+      "緊急檢查後將所有市有不動產一律報廢，不必層報市府",
+      "等年度定期檢核再處理，結果只存機關卷宗"
+    ],
+    "answer": 0,
+    "solution": "第七十條讓財產管理機關在事故發生後立刻檢查受災區域內所經管財產，再依狀況適當處理並層報市府查核。檢查是財產管理的緊急義務，不等於對所有財產做出相同報廢處分，也不必等年度檢核或承租人提出要求才發動。",
+    "explanation": "第七十條讓財產管理機關在事故發生後立刻檢查受災區域內所經管財產，再依狀況適當處理並層報市府查核。檢查是財產管理的緊急義務，不等於對所有財產做出相同報廢處分，也不必等年度檢核或承租人提出要求才發動。",
+    "optionExplanations": [
+      "正確：涵蓋急查、適當處理和層報查核三環節。",
+      "範圍是受災區域內所經管財產，不限出租物。",
+      "報廢不是不分狀況一律執行，且應層報。",
+      "定期檢核不能代替緊急檢查，僅存卷也不夠。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有財產管理自治條例；現行 114/07/09 府授法規字第1140190766號令修正公布版本；依第七十五條及地方制度法第三十二條，未另定日期之本次修正於 114/07/11 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產管理自治條例第 70 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4718",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4718,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜公共候車設施的使用主體",
+    "question": "臺中市一市府機關經管並按原用途使用市有公用財產。另一政府機關擬在不出具使用權同意書的前提下，借用部分空間設置公共候車亭，並約定不營利。只問無償原則所列用途，何者正確？",
+    "options": [
+      "只有管理機關是學校時，才可供候車亭設置",
+      "候車亭只能適用非公用財產短期借用規則",
+      "無償原則僅適用室內空間，不包括候車亭",
+      "政府機關設公車候車亭屬列舉類型，得依原則審查"
+    ],
+    "answer": 3,
+    "solution": "無償提供使用原則第二點第一項第二款，將政府機關或學校設置公車候車亭列為可無償提供的公共用途之一。題設中的市有公用性質、原用途持續使用、不出具使用權同意書及契約不營利，仍須符合各自前提，並非列舉用途即可自動取得使用。",
+    "explanation": "無償提供使用原則第二點第一項第二款，將政府機關或學校設置公車候車亭列為可無償提供的公共用途之一。題設中的市有公用性質、原用途持續使用、不出具使用權同意書及契約不營利，仍須符合各自前提，並非列舉用途即可自動取得使用。",
+    "optionExplanations": [
+      "設置者可為政府機關或學校，不限管理機關種類。",
+      "題設是市有公用財產，且原則列有候車亭。",
+      "原則明列戶外設施，沒有只限室內的要求。",
+      "正確：政府機關設置候車亭明列於第二款。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有公用財產無償提供使用原則；市府法規資料庫載現行修正日期為 114/01/06，府授財產字第1130372430號函；未將沿革所載修正日另作生效日命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有公用財產無償提供使用原則第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004416"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4719",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4719,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜公益活動短期期間界線",
+    "question": "臺中市某依法成立的法人擬借用依原用途管理的市有公用場地舉辦公益活動，其他要件均相符。擬用期間恰一年，依無償原則第二點的短期定義，何者正確？",
+    "options": [
+      "只要不營利，公益活動不設短期期限",
+      "期限須不滿一年，恰一年已經超限",
+      "法人辦公益活動的短期上限為六個月",
+      "一年在短期的法定範圍內"
+    ],
+    "answer": 3,
+    "solution": "無償提供使用原則第二點第一項第四款將法人或非法人團體舉辦公益活動納入短期提供用途；第二項定義短期為使用期間在一年以下。因此期間恰為一年仍落在定義內，一年以下不是未滿一年，也不能因公益活動不營利而取消期間界線。",
+    "explanation": "無償提供使用原則第二點第一項第四款將法人或非法人團體舉辦公益活動納入短期提供用途；第二項定義短期為使用期間在一年以下。因此期間恰為一年仍落在定義內，一年以下不是未滿一年，也不能因公益活動不營利而取消期間界線。",
+    "optionExplanations": [
+      "不營利和短期期限是兩個條件。",
+      "把一年以下誤讀為未滿一年。",
+      "原則未區分另有六個月的法人上限。",
+      "正確：一年以下包含等值的一年。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有公用財產無償提供使用原則；市府法規資料庫載現行修正日期為 114/01/06，府授財產字第1130372430號函；未將沿革所載修正日另作生效日命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有公用財產無償提供使用原則第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004416"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4720",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4720,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜市有與國有公用財產互惠",
+    "question": "臺中市政府機關經管的公用財產與另一中央機關經管的國有公用財產，擬在符合其他前提下，基於平等互惠相互提供使用。依無償原則第二點，這是哪一類情形？",
+    "options": [
+      "列舉的市有與國有公用財產互惠使用",
+      "非公用不動產與民間的產權交換",
+      "法人團體為辦公益活動短期借用",
+      "市有非公用不動產對一般機關的撥用"
+    ],
+    "answer": 0,
+    "solution": "第二點第一項第三款特別列出與國有公用財產間基於平等互惠而相互提供使用。題幹兩個標的均為公用財產，且行為是提供使用而不是變更所有權。故不應把出於互惠的使用安排，誤列作非公用的撥用或與私人之間的產權交換。",
+    "explanation": "第二點第一項第三款特別列出與國有公用財產間基於平等互惠而相互提供使用。題幹兩個標的均為公用財產，且行為是提供使用而不是變更所有權。故不應把出於互惠的使用安排，誤列作非公用的撥用或與私人之間的產權交換。",
+    "optionExplanations": [
+      "正確：公用與公用且互惠使用，吻合第三款。",
+      "題意沒有私有標的及產權交換。",
+      "此處雙方是機關，並非團體公益活動的短期情境。",
+      "題意沒有非公用財產或撥用程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有公用財產無償提供使用原則；市府法規資料庫載現行修正日期為 114/01/06，府授財產字第1130372430號函；未將沿革所載修正日另作生效日命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有公用財產無償提供使用原則第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004416"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4721",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4721,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有建築與財產管理｜無償不是使用者可營利",
+    "question": "臺中市某非法人團體擬短期無償使用市有公用場地從事公益活動，並要求契約允許自己在場內兼作營利行為。僅依無償原則，契約應怎麼處理？",
+    "options": [
+      "只要使用權同意書不出具，就可准許營利",
+      "公益活動符合條件即可在契約中准許任意營利",
+      "只要契約期間不超過一年，即可不列營利限制",
+      "應約定使用者不得有營利行為"
+    ],
+    "answer": 3,
+    "solution": "無償提供使用原則第二點把無償供公共、公務或公益使用的契約限制另列，要求約定使用者不得有營利行為。主活動的公益定位和借用期限只處理各自條件，均不能替代契約中的不營利要求，未出具使用權同意書也不是豁免理由。",
+    "explanation": "無償提供使用原則第二點把無償供公共、公務或公益使用的契約限制另列，要求約定使用者不得有營利行為。主活動的公益定位和借用期限只處理各自條件，均不能替代契約中的不營利要求，未出具使用權同意書也不是豁免理由。",
+    "optionExplanations": [
+      "未出具同意書只是前提，不取代契約限制。",
+      "公益資格不會使契約可以刪掉營利限制。",
+      "期限吻合不等於其他條件可免除。",
+      "正確：不營利是條文明定的契約約定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有公用財產無償提供使用原則；市府法規資料庫載現行修正日期為 114/01/06，府授財產字第1130372430號函；未將沿革所載修正日另作生效日命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有公用財產無償提供使用原則第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004416"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4019",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4019,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜平面覆蓋及交疊",
+    "question": "某矩形柱的試驗研究用中央一圈與四個角部圈構成橫向鋼材區域。僅從這個幾何描述，可否把五圈所圍區直接視為五個完全分離的面積？",
+    "options": [
+      "不能，因此五圈的實際投影面積無法求出",
+      "可以，圈數為五即代表五區互斥",
+      "不能，還須確認圍合投影是否有交疊",
+      "可以，只要箍鋼彼此不是同一根"
+    ],
+    "answer": 2,
+    "solution": "多圈的個別幾何可與其他圈重疊，也可能在某些部位不相交。若計算整體被涵蓋的面積，須先明確定義各區邊界及共有部份，不能把每圈面積都直接加成不重疊總量。這個幾何判斷不等同對重疊部位實際拘束程度的量測。",
+    "explanation": "多圈的個別幾何可與其他圈重疊，也可能在某些部位不相交。若計算整體被涵蓋的面積，須先明確定義各區邊界及共有部份，不能把每圈面積都直接加成不重疊總量。這個幾何判斷不等同對重疊部位實際拘束程度的量測。",
+    "optionExplanations": [
+      "有輪廓資料便可計幾何投影，不是完全不可能",
+      "圈數不提供區域是否互相交集",
+      "正確：計算聯集之前應檢查重複覆蓋的區域",
+      "區域能否交疊與鋼材是否同段是不同問題"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4020",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4020,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜平面覆蓋及交疊",
+    "question": "假想五螺旋箍平面示意，其中中央閉區面積 28,000 mm²、四旁閉區各 8,000 mm²。題定每個旁區與中央各交疊 2,000 mm²；旁區相互不交疊。幾何聯集面積是多少？",
+    "options": [
+      "52,000 mm²",
+      "44,000 mm²",
+      "58,000 mm²",
+      "60,000 mm²"
+    ],
+    "answer": 0,
+    "solution": "不扣重疊時五個區的面積和是二萬八千加四倍八千，合六萬平方毫米。中央與每一旁區的交集皆被算兩次，應各扣一次，共扣八千。最後聯集為五萬兩千平方毫米；題目並沒有把此聯集直接當作規範定義的核心有效面積。",
+    "explanation": "不扣重疊時五個區的面積和是二萬八千加四倍八千，合六萬平方毫米。中央與每一旁區的交集皆被算兩次，應各扣一次，共扣八千。最後聯集為五萬兩千平方毫米；題目並沒有把此聯集直接當作規範定義的核心有效面積。",
+    "optionExplanations": [
+      "正確：逐個扣除四項互不重疊的中央交集",
+      "將交集多扣一次並造成面積不足",
+      "只扣一項交集，還留三項重複",
+      "只加五區，未刪重複部分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4021",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4021,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜平面覆蓋及交疊",
+    "question": "假想矩形柱截面模型 A 的箍圈聯集覆蓋全平面 65%，模型 B 為 80%。若只問平面「未覆蓋比例」由 A 到 B 的相對下降，以 A 的未覆蓋部分為基準，約是多少？",
+    "options": [
+      "15.0%",
+      "57.1%",
+      "18.8%",
+      "42.9%"
+    ],
+    "answer": 3,
+    "solution": "先換成比較所需的未覆蓋量：甲是一減零點六五等於零點三五，乙是零點二零。未覆蓋少了十五個百分點，相對於原先未覆蓋的三成五再取比例，十五除三十五得到約百分之四十二點九。這只是簡圖面積及分母換算。",
+    "explanation": "先換成比較所需的未覆蓋量：甲是一減零點六五等於零點三五，乙是零點二零。未覆蓋少了十五個百分點，相對於原先未覆蓋的三成五再取比例，十五除三十五得到約百分之四十二點九。這只是簡圖面積及分母換算。",
+    "optionExplanations": [
+      "只是兩比例的百分點差，不是相對下降率",
+      "乙剩下的未覆蓋比，不是已下降部分",
+      "錯用乙的已覆蓋比例為分母",
+      "正確：以甲的未覆蓋比例作分母"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4022",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4022,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜平面覆蓋及交疊",
+    "question": "假想多螺旋箍模型把兩個旁區標為面積各 7,500 mm²，其中彼此交疊面積 1,500 mm²。只在這兩區的聯集中，有多少面積是恰被一個圈覆蓋？",
+    "options": [
+      "15,000 mm²",
+      "1,500 mm²",
+      "12,000 mm²",
+      "13,500 mm²"
+    ],
+    "answer": 2,
+    "solution": "各旁區先去掉自己含有的共同區，才剩恰屬自己這一圈的面積，每區為六千平方毫米。兩個獨有區互不重疊，合一萬兩千。若只從兩區面積和扣一次交集，會保留共同區並得到完整聯集，並非恰覆蓋一次的面積。",
+    "explanation": "各旁區先去掉自己含有的共同區，才剩恰屬自己這一圈的面積，每區為六千平方毫米。兩個獨有區互不重疊，合一萬兩千。若只從兩區面積和扣一次交集，會保留共同區並得到完整聯集，並非恰覆蓋一次的面積。",
+    "optionExplanations": [
+      "兩圈的原始面積和，尚未分開覆蓋次數",
+      "此是恰被兩圈覆蓋的部分",
+      "正確：將交集從兩圈各自的面積扣一次",
+      "這是全聯集，仍含重複覆蓋區的一份"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4023",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4023,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜平面覆蓋及交疊",
+    "question": "某矩形柱的多螺箍簡圖已按圓形或矩形畫出各圈覆蓋範圍。哪一項不應僅憑平面幾何就宣告已知？",
+    "options": [
+      "已明示輪廓上兩測點的平面距離",
+      "圖上有標出的各圈平面構形",
+      "有足夠尺寸時可算出的區域幾何面積",
+      "核心每一位置的實際側向作用大小"
+    ],
+    "answer": 3,
+    "solution": "平面圖提供鋼筋或箍圈的位置與尺度，可以算幾何範圍，不會直接給各部位在特定材料與荷載下的應力。側向作用還依接觸、鋼材處於何應變狀態及試件的約束反應。研究若只畫配置，應把量測或模型估的側力與平面範圍分開。",
+    "explanation": "平面圖提供鋼筋或箍圈的位置與尺度，可以算幾何範圍，不會直接給各部位在特定材料與荷載下的應力。側向作用還依接觸、鋼材處於何應變狀態及試件的約束反應。研究若只畫配置，應把量測或模型估的側力與平面範圍分開。",
+    "optionExplanations": [
+      "完整標註可求這個幾何量",
+      "所畫的輪廓即是幾何描述",
+      "有相應尺度時可用幾何計算",
+      "正確：實際受力需要相應量測或力學模型"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4024",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4024,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜平面覆蓋及交疊",
+    "question": "兩個假想矩形柱的平面每件外框面積 100,000 mm²。甲的多螺箍幾何聯集為 70,000 mm²，乙在相同總外框內的聯集增為 77,000 mm²。只問聯集占外框的比例變化，哪個數含義正確？",
+    "options": [
+      "由 70% 到 77%，增加十個百分點",
+      "由 70% 到 77%，增加七個百分點",
+      "由 77% 到 70%，減少七個百分點",
+      "由 70% 到 77%，相對增加 7%"
+    ],
+    "answer": 1,
+    "solution": "先把兩個聯集面積分別除相同的外框面積得到百分之七十及百分之七十七。兩比例的直接差是七個百分點。若想報相對於甲的增加幅度，應將這七個百分點再除原先百分之七十，才會得到百分之十。兩種說法應清楚區分。",
+    "explanation": "先把兩個聯集面積分別除相同的外框面積得到百分之七十及百分之七十七。兩比例的直接差是七個百分點。若想報相對於甲的增加幅度，應將這七個百分點再除原先百分之七十，才會得到百分之十。兩種說法應清楚區分。",
+    "optionExplanations": [
+      "十是另一種相對百分率，不是點數",
+      "正確：同樣的全區分母後，百分點差是七",
+      "原先為七十；較大面積屬第二組",
+      "七是百分點差，不是相對於原值百分比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4025",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4025,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜平面覆蓋及交疊",
+    "question": "假想兩份多圈柱平面圖的橫向與縱向幾何縮尺各自均為原圖 1/2，不考慮線寬。原圖標出的交疊區面積 80 平方單位，等比縮圖上的交疊區為何？",
+    "options": [
+      "320 平方單位",
+      "40 平方單位",
+      "80 平方單位",
+      "20 平方單位"
+    ],
+    "answer": 3,
+    "solution": "題目同時把兩個平面長度比例都縮成二分之一。面積由這兩維共同構成，所以面積比例為一半乘一半等於四分之一。不論交疊區形狀是否規整，只要兩份圖形等比相似，原始面積八十的四分之一就是二十。這不修改實際試件任何尺寸。",
+    "explanation": "題目同時把兩個平面長度比例都縮成二分之一。面積由這兩維共同構成，所以面積比例為一半乘一半等於四分之一。不論交疊區形狀是否規整，只要兩份圖形等比相似，原始面積八十的四分之一就是二十。這不修改實際試件任何尺寸。",
+    "optionExplanations": [
+      "把縮小倍數反向作放大",
+      "只把面積當成一個方向長度縮小",
+      "保留原主圖面積而未縮放",
+      "正確：面積需按線性比例的平方換算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4026",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4026,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜平面覆蓋及交疊",
+    "question": "兩個多螺箍試體用一樣的圈數，但一圖列各圈共享區、另一張只列每圈自有面積。若要在同一圖比較面積，哪種處理適合？",
+    "options": [
+      "取較大的數值一次代替兩組原始分區紀錄",
+      "先辨明每表是聯集、個別面積和，或僅不重疊區",
+      "只要圈數一樣，兩個面積定義可視為相同",
+      "將單位都換成平方公尺便不用核對共有區"
+    ],
+    "answer": 1,
+    "solution": "多個面積加總可將重疊區計多次；幾何聯集只保留一次；自有區可能完全排除共有部分。三種觀測定義能同時合理存在，但不得只靠相同單位或圈數就相互替代。應保留圖例的計數方式，才能做可追溯的數值比較。",
+    "explanation": "多個面積加總可將重疊區計多次；幾何聯集只保留一次；自有區可能完全排除共有部分。三種觀測定義能同時合理存在，但不得只靠相同單位或圈數就相互替代。應保留圖例的計數方式，才能做可追溯的數值比較。",
+    "optionExplanations": [
+      "以較大值替代會失去原始證據",
+      "正確：把有無重複計或排除共有區分開",
+      "圈數相同仍可能用了不同面積定義",
+      "量綱一致不等於幾何分區一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4027",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4027,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜橫向鋼材計量基準",
+    "question": "假想橫向鋼材實驗以「每相同柱高內的鋼材體積」比較。甲的每米鋼材體積 160 cm³，乙為 120 cm³。忽略材料密度差，以甲為分母，乙少多少？",
+    "options": [
+      "25%",
+      "33.3%",
+      "40%",
+      "75%"
+    ],
+    "answer": 0,
+    "solution": "同一計量高度下只比較兩個量測體積，乙比甲少四十立方公分。題問相對於甲的減量，故四十除一百六十等於零點二五。若直接用乙體積除以甲，會得到保留量百分之七十五；分母換成乙又是另一種相對差。",
+    "explanation": "同一計量高度下只比較兩個量測體積，乙比甲少四十立方公分。題問相對於甲的減量，故四十除一百六十等於零點二五。若直接用乙體積除以甲，會得到保留量百分之七十五；分母換成乙又是另一種相對差。",
+    "optionExplanations": [
+      "正確：先取減量再除甲的原始量",
+      "錯用乙體積為減量的分母",
+      "將體積差裸數當成百分數",
+      "是乙保留的相對份額，不是減量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4028",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4028,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜橫向鋼材計量基準",
+    "question": "假想柱試件上部有 0.8 m 的一段，每米量到橫向鋼材 3 kg；下部另 1.2 m，每米為 5 kg。問全高試件的平均每米質量多少？",
+    "options": [
+      "5.0 kg/m",
+      "4.0 kg/m",
+      "4.2 kg/m",
+      "8.4 kg/m"
+    ],
+    "answer": 2,
+    "solution": "不同區段的質量分別用自己的每米量乘自己的長度，得到二點四及六公斤。總質量八點四公斤要除兩段長度總和二公尺，平均每米四點二公斤。不能直接平均三與五，除非兩段長度本來相同，也不宜將總重標成每米值。",
+    "explanation": "不同區段的質量分別用自己的每米量乘自己的長度，得到二點四及六公斤。總質量八點四公斤要除兩段長度總和二公尺，平均每米四點二公斤。不能直接平均三與五，除非兩段長度本來相同，也不宜將總重標成每米值。",
+    "optionExplanations": [
+      "只用下方區段的線質量",
+      "未依不同段長，誤取等權平均",
+      "正確：以分段長度作權重，合量對總高正規化",
+      "此為總質量，未除全長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4029",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4029,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜橫向鋼材計量基準",
+    "question": "兩個柱試件的圍束鋼材總重量一樣，但一件鋼材主要在端段、另一件分散於全高。研究者能否將它們的任一高度局部鋼量都寫成相同？",
+    "options": [
+      "不能，總量一致不保證沿高度分布一致",
+      "能，只要總量相等即能保證同切面相等",
+      "能，用試件名稱判定分布相同",
+      "不能，故兩組總重也必各自量錯"
+    ],
+    "answer": 0,
+    "solution": "整件重量是沿試件全長所有箍件共同的合量，可能有不只一種空間分配產生同一本帳。若研究比較指定高度或局部量測區，要用與該位置相對應的鋼量與尺寸，而不能只憑相同總重量填入所有高度的實際數值。",
+    "explanation": "整件重量是沿試件全長所有箍件共同的合量，可能有不只一種空間分配產生同一本帳。若研究比較指定高度或局部量測區，要用與該位置相對應的鋼量與尺寸，而不能只憑相同總重量填入所有高度的實際數值。",
+    "optionExplanations": [
+      "正確：柱總重量和局部配置是不同層級的資料",
+      "不同高度的鋼量可以重分配而仍保持總量",
+      "名稱不足以生成沿高度的資料",
+      "局部未知不會推翻總重的直接量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4030",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4030,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜橫向鋼材計量基準",
+    "question": "假想柱試片甲有四個小圈鋼材各重 0.15 kg，中央圈重 0.40 kg；乙只有中央一圈，重 0.85 kg。兩試片材料同密度且計量高度相同，只比較鋼材用量，何者正確？",
+    "options": [
+      "甲共 1.25 kg，比乙多 0.40 kg",
+      "甲共 0.55 kg，比乙少 0.30 kg",
+      "甲共 0.60 kg，比乙少 0.25 kg",
+      "甲共 1.00 kg，比乙多 0.15 kg"
+    ],
+    "answer": 3,
+    "solution": "甲的四個小圈先按每一小圈零點一五公斤求合計，得到零點六，再加中央的零點四等於一公斤。題目指定相同計量高度，和乙零點八五公斤相比只需相減，得到多零點一五。圈數不是質量，仍要保留不同圈的個別數字。",
+    "explanation": "甲的四個小圈先按每一小圈零點一五公斤求合計，得到零點六，再加中央的零點四等於一公斤。題目指定相同計量高度，和乙零點八五公斤相比只需相減，得到多零點一五。圈數不是質量，仍要保留不同圈的個別數字。",
+    "optionExplanations": [
+      "甲的指定質量數據無法合到一點二五",
+      "只將一個小圈加進甲，漏了三個",
+      "僅算甲的小圈部分",
+      "正確：按各類件的數量與質量分開統計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4031",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4031,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜橫向鋼材計量基準",
+    "question": "假想兩個等高試樣，甲分中央圈 2.4 kg、所有角圈 3.6 kg；乙中央圈 2.0 kg、所有角圈 3.0 kg。若比較中央圈占圈組材料比例，何者成立？",
+    "options": [
+      "乙比例較高，因乙的總圈組較輕",
+      "兩件皆 40%，但中央圈的實體質量不同",
+      "兩件比率同為 2/3，因中央除以角圈組",
+      "甲比例較高，因甲的中央圈較重"
+    ],
+    "answer": 1,
+    "solution": "兩組比例各用中央質量除自己的全部圈組質量。甲是二點四除六，乙是二除五，皆等零點四。若拿中央圈相對角圈的比值，才會得到三分之二。報表中中央圈的絕對量即使不同，也可有相同的分配比例。",
+    "explanation": "兩組比例各用中央質量除自己的全部圈組質量。甲是二點四除六，乙是二除五，皆等零點四。若拿中央圈相對角圈的比值，才會得到三分之二。報表中中央圈的絕對量即使不同，也可有相同的分配比例。",
+    "optionExplanations": [
+      "總質量與中央質量在兩件都改變了",
+      "正確：各自分母都包含中央與角圈",
+      "以未含中央的角圈量當分母，定義不同",
+      "絕對質量差不足以比較比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4032",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4032,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜橫向鋼材計量基準",
+    "question": "原始文章比較多螺旋柱與單一周邊箍的材料用量。若研究另改了試片高度和通過的荷載歷程，最適當的資料整理方式是？",
+    "options": [
+      "直接把較小荷載當較小鋼量的證據",
+      "材料量較少能證明所有受力指標均較佳",
+      "看到多箍與單箍即不用存高度",
+      "材料量、計量高度與荷載紀錄分開標示"
+    ],
+    "answer": 3,
+    "solution": "材料計量是一種幾何與用料資料，荷載時程則記載試驗邊界，兩者不是同一指標。不同高度還會影響直接合量的可比性，所以應保留沿高定義及載入步驟。研究不得把一項用料變動當成其他未量測物理反應的自動證據。",
+    "explanation": "材料計量是一種幾何與用料資料，荷載時程則記載試驗邊界，兩者不是同一指標。不同高度還會影響直接合量的可比性，所以應保留沿高定義及載入步驟。研究不得把一項用料變動當成其他未量測物理反應的自動證據。",
+    "optionExplanations": [
+      "荷載量不直接量到鋼材質量",
+      "每種力學表現仍應由相應實驗支持",
+      "試件高度是總量比較必要條件之一",
+      "正確：保留三類資料，以防因比較分母不同而混淆"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4033",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4033,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜橫向鋼材計量基準",
+    "question": "假想研究把兩套多螺旋箍的質量都由公斤換成立方公分再比較。甲、乙材料密度可能不同。若要證明質量比與體積比相同，需要哪項前提？",
+    "options": [
+      "兩柱的外框截面相同已足夠",
+      "只要體積位數相同就能忽略密度",
+      "兩套所用的等效材料密度相同",
+      "兩套共有相同種類的量具即可"
+    ],
+    "answer": 2,
+    "solution": "材料質量等於相關體積乘密度。因此兩件質量比除以體積比，等於相應的等效材料密度之比。只有密度相同時這一因子才相消。不同截面的柱數或邊長不替材料密度做證，讀表應區分總質量與鋼材占用體積。",
+    "explanation": "材料質量等於相關體積乘密度。因此兩件質量比除以體積比，等於相應的等效材料密度之比。只有密度相同時這一因子才相消。不同截面的柱數或邊長不替材料密度做證，讀表應區分總質量與鋼材占用體積。",
+    "optionExplanations": [
+      "柱外形和鋼材密度是不同資料",
+      "顯示位數相同不是構成比例相等的條件",
+      "正確：同密度可在兩種比值換算中約去",
+      "設備同款不影響物理關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4034",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4034,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜橫向鋼材計量基準",
+    "question": "五螺旋箍試驗的每米比較表一列為實測質量，另一列為模型畫出的幾何面積。能否直接用一個欄位互相替代？",
+    "options": [
+      "可以；只要統一小數位即可互換",
+      "不能；所以幾何面積資料毫無參考價值",
+      "不能；須分清量測物理量和所採長度、密度等定義",
+      "可以；兩列都在描述同一套柱鋼材"
+    ],
+    "answer": 2,
+    "solution": "每米質量包含材料密度及其在指定柱高中實際占的體積；幾何面積是一個平面的面積，未交代長度或同一材料。要建立換算需有明確關係及完整尺度，不應僅因兩欄都與箍配置相關便相互代換。可分欄保存各自有效資訊。",
+    "explanation": "每米質量包含材料密度及其在指定柱高中實際占的體積；幾何面積是一個平面的面積，未交代長度或同一材料。要建立換算需有明確關係及完整尺度，不應僅因兩欄都與箍配置相關便相互代換。可分欄保存各自有效資訊。",
+    "optionExplanations": [
+      "小數位不能補足缺少的物理關係",
+      "有定義的截面資料依然有幾何用途",
+      "正確：不同物理量要有幾何與材料換算才可相連",
+      "與同一構件有關也不代表量綱同一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4035",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4035,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜軸壓與測點證據",
+    "question": "假想多箍柱對稱兩側外圈同一時間讀 +240、+360 με。若另以報表定義「兩點差相對於兩點平均」描寫橫向讀值不均，結果為何？",
+    "options": [
+      "20%，代表兩側實際應力相同",
+      "40%，只描述兩個測點",
+      "50%，並可直接視為全箍平均變形",
+      "120%，與箍圈其他位置無關"
+    ],
+    "answer": 1,
+    "solution": "兩筆讀值相減得到一百二十微應變，等權平均為三百。依題指定的比例以一百二十除三百得百分之四十。這個相對差只有兩個測點的資訊，不能從圖示對稱性推論各點恰好相同，也沒有重建未測環向各處的應變。",
+    "explanation": "兩筆讀值相減得到一百二十微應變，等權平均為三百。依題指定的比例以一百二十除三百得百分之四十。這個相對差只有兩個測點的資訊，不能從圖示對稱性推論各點恰好相同，也沒有重建未測環向各處的應變。",
+    "optionExplanations": [
+      "將差值再多除一次，並錯推兩點相等",
+      "正確：按照所定差與平均求得百分之四十",
+      "用較小讀值而非兩點平均作分母",
+      "原本兩值差為一百二十微應變，不能直接寫百分比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4036",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4036,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜軸壓與測點證據",
+    "question": "一組多螺旋箍柱試驗只報柱軸壓縮，無箍筋局部量具。對「五圈各自橫向拉應變」的資料應如何呈現？",
+    "options": [
+      "設為未直接量測，勿把柱軸應變代寫成各圈應變",
+      "箍筋存在，所以各圈必定拉伸相同且無須量測",
+      "將軸壓平均值除五即得到五圈各自讀值",
+      "軸壓應變可直填成每個箍圈的橫向拉應變"
+    ],
+    "answer": 0,
+    "solution": "柱軸壓縮是柱件沿長度方向的整體或指定區段機械反應。箍圈若有局部拉伸，則是另一個方向與另一層級的材料變形。從單一軸向量難以唯一判定每圈的局部大小，應如實寫明有無實測及任何估計的依據。",
+    "explanation": "柱軸壓縮是柱件沿長度方向的整體或指定區段機械反應。箍圈若有局部拉伸，則是另一個方向與另一層級的材料變形。從單一軸向量難以唯一判定每圈的局部大小，應如實寫明有無實測及任何估計的依據。",
+    "optionExplanations": [
+      "正確：軸向與箍材局部應變不可當作相同觀測",
+      "同一根柱內的各箍反應未必相同",
+      "五圈不會以算術均分一個不同方向的量",
+      "兩者方向與測點不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4037",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4037,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜軸壓與測點證據",
+    "question": "假想試柱兩支沿軸長的量表標距不同，第一次由 100 mm 測長縮短 0.18 mm，第二塊由 150 mm 測長縮短 0.24 mm。何者軸壓幅值較大？",
+    "options": [
+      "第一約 1,800 με，大於第二 1,600 με",
+      "第二較大，因量到 0.24 mm 大於 0.18 mm",
+      "兩者相同，因這都是軸縮量",
+      "第二約 1,800 με，大於第一 1,600 με"
+    ],
+    "answer": 0,
+    "solution": "每一筆長度變化須除自身量測前標距。甲零點一八除一百為千分之一點八；乙零點二四除一百五十為千分之一點六。換成微應變後，雖然第二塊錄得較大毫米變動，它的相對變化幅值反而較低。",
+    "explanation": "每一筆長度變化須除自身量測前標距。甲零點一八除一百為千分之一點八；乙零點二四除一百五十為千分之一點六。換成微應變後，雖然第二塊錄得較大毫米變動，它的相對變化幅值反而較低。",
+    "optionExplanations": [
+      "正確：每筆分母不同，先正規化再比較",
+      "只比變位不代表相對長度變化",
+      "同量測方向仍可各有不同應變",
+      "將甲乙對應標距顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4038",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4038,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜軸壓與測點證據",
+    "question": "假想箍圈柱有兩個相鄰荷載讀點同時測軸向力及端縮：80 kN 對 1.0 mm，110 kN 對 1.5 mm。只問兩筆之間的斜率，同值可視為材料模數嗎？",
+    "options": [
+      "60 kN/mm，是試件斜率非材料模數",
+      "60 GPa，試件幾何無須考慮",
+      "約 73.3 kN/mm，是此區間的材料模數",
+      "30 kN/mm，是軸向力的變化量"
+    ],
+    "answer": 0,
+    "solution": "兩點的力增加三十千牛頓，長度縮短增加零點五毫米，斜率是六十千牛頓每毫米。此力與位移的比包含材料及試件尺寸，並涉及支承。若問材料模數要另以所定的應力和局部應變相除，不能只把力位移單位改寫成壓力。",
+    "explanation": "兩點的力增加三十千牛頓，長度縮短增加零點五毫米，斜率是六十千牛頓每毫米。此力與位移的比包含材料及試件尺寸，並涉及支承。若問材料模數要另以所定的應力和局部應變相除，不能只把力位移單位改寫成壓力。",
+    "optionExplanations": [
+      "正確：採指定差值計算，並區分構件及材料層級",
+      "無法只靠改單位與名稱得到材料模數",
+      "用末點對原點的斜率，還錯寫物理性質",
+      "三十只是力差，未除縮短量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4039",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4039,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜軸壓與測點證據",
+    "question": "某原始五螺箍與傳統箍柱對照表同列變形與鋼材少用百分比；兩種試件在同一讀點有同樣軸力。能否由此宣告兩種設計在所有荷載下都等效？",
+    "options": [
+      "可以，只要鋼量較省便能保證任一設計等效",
+      "不能，資料只對指定試件與讀點提供比較",
+      "不能，因此資料不能用來教學比較差異",
+      "可以，同一荷載的一點已等於完整行為"
+    ],
+    "answer": 1,
+    "solution": "同一讀點的力量相同只建立一項觀測，並未給出其餘荷載範圍的斜率、各處變形或界面量。研究只對相應材料及邊界得出證據，不能從一筆同值跨到任意構件設計。可如實比較試體的量測條件和曲線種類，但不得代替額外的實驗評估。",
+    "explanation": "同一讀點的力量相同只建立一項觀測，並未給出其餘荷載範圍的斜率、各處變形或界面量。研究只對相應材料及邊界得出證據，不能從一筆同值跨到任意構件設計。可如實比較試體的量測條件和曲線種類，但不得代替額外的實驗評估。",
+    "optionExplanations": [
+      "材料用量是另一指標，不能證明等效性",
+      "正確：區分測試狀態與未驗證的更廣主張",
+      "有效試驗仍可用於限定範圍下的比較",
+      "一個荷載點無法重建整條曲線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4040",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4040,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜軸壓與測點證據",
+    "question": "甲多箍柱的研究比較高程中點處平均側向值，乙研究採載入端附近局部值。兩報均使用微應變。判讀應優先核對何事？",
+    "options": [
+      "把兩值平均就代表任一局部讀數",
+      "測點高程、方向及取值方式能否對應",
+      "只要兩試件外輪廓相同測點一定相同",
+      "微應變同單位足證兩筆可直接交換"
+    ],
+    "answer": 1,
+    "solution": "同物理單位不代表量在同一區域，柱中間與載入端附近可能有不同邊界效應，平均值與一點讀值也不等同。應先對照量具方向、空間位置及摘要方法，再決定何處可比較。不同量測條件仍可如實報告，而不是默默改換測點。",
+    "explanation": "同物理單位不代表量在同一區域，柱中間與載入端附近可能有不同邊界效應，平均值與一點讀值也不等同。應先對照量具方向、空間位置及摘要方法，再決定何處可比較。不同量測條件仍可如實報告，而不是默默改換測點。",
+    "optionExplanations": [
+      "平均不能假稱是兩筆中任一實際讀值",
+      "正確：相同位置定義與量測方法才能做直接比較",
+      "外輪廓相同不代表量具放相同位置",
+      "量綱一致不能補出差異的高程資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4041",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4041,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜軸壓與測點證據",
+    "question": "假想兩試件均在指定壓縮階段，甲測四個同高橫向點為 210、300、330、360 με；乙四點均為 300 με。何者是比較已量讀值的適當說法？",
+    "options": [
+      "甲平均 330、乙平均 300 με，故較大",
+      "乙散布較大，因四筆數字在同一方向",
+      "兩組平均皆 300 με，但四點讀值散布不同",
+      "兩組平均一樣，證明全柱任一處應變相同"
+    ],
+    "answer": 2,
+    "solution": "甲四點加總一千兩百，除四為三百；乙既然四點都為三百，平均也一樣。但甲已量到最大三百六十與最小二百一十，差一百五十，乙這四點沒有此差。等平均只說同一摘要相同，沒有抹去局部讀值。",
+    "explanation": "甲四點加總一千兩百，除四為三百；乙既然四點都為三百，平均也一樣。但甲已量到最大三百六十與最小二百一十，差一百五十，乙這四點沒有此差。等平均只說同一摘要相同，沒有抹去局部讀值。",
+    "optionExplanations": [
+      "甲平均取全部四數，不是挑選某點",
+      "乙在所列讀點沒有變異，不能說散布較大",
+      "正確：平均相同不能取代點位差與散布",
+      "有限測點與平均無法代表全柱所有位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4042",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4042,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "五螺旋箍柱比較試驗｜軸壓與測點證據",
+    "question": "文本提到足尺多螺旋柱實驗某一試件的觀測。若要拿來評估截面、材料及載入力都不同的另一個模型，哪些是合理用途？",
+    "options": [
+      "足尺既等同任何工程情境，數字可直接取用",
+      "把原測試圖的相片改成新圖即可替代量測",
+      "既然條件不全相同，就不能引用任何原始觀察",
+      "說明可能的力學機制並逐項檢查新模型可比性"
+    ],
+    "answer": 3,
+    "solution": "足尺表示試樣的幾何尺度等級，不代表材料細節、號型或所有可能載入力均與新模型一樣。既有來源可以輔助解釋觀察機制，但新的尺寸、材性、支承與輸入仍須獨立核對。報告不能把對先前實驗的引用冒稱新件已完成量測或已通過驗證。",
+    "explanation": "足尺表示試樣的幾何尺度等級，不代表材料細節、號型或所有可能載入力均與新模型一樣。既有來源可以輔助解釋觀察機制，但新的尺寸、材性、支承與輸入仍須獨立核對。報告不能把對先前實驗的引用冒稱新件已完成量測或已通過驗證。",
+    "optionExplanations": [
+      "尺度不是取得普遍材料性質的證明",
+      "圖像替換無法新增機械實測",
+      "可以引用有明確來源及限定的觀察",
+      "正確：把研究證據用在範圍明確的背景比較"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家地震工程研究中心會議作者論文：多重螺旋箍 SRC 柱足尺壓縮試驗",
+        "url": "https://conf.ncree.org.tw/proceedings/i0951012/data/pdf/4icee-0049.pdf"
+      },
+      {
+        "title": "NCREE 第十六屆交流報告：多重相扣螺旋箍的複合柱試驗",
+        "url": "https://seebus.ncree.org/download/abstracts/abstract_seebus2014.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
