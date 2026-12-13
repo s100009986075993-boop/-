@@ -3795,5 +3795,3861 @@ if (typeof originalBank !== "undefined" && originalBank.length === 17641) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4944",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4944,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：承接點分工",
+    "question": "RCR-COP 標準純銅雨鏈接頭已列入核定換裝。施工圖上同時畫出原附 V 鉤和接頭下方的 D 形扣，應如何按商品說明更正？",
+    "options": [
+      "鏈首只接到原 V 鉤，讓接頭套筒另外吊掛",
+      "鏈首加掛在原 V 鉤與 D 形扣之間任一處",
+      "鏈首直接接原 V 鉤，D 形扣改當槽口蓋片",
+      "鏈首接接頭的 D 形扣或其銷，不再疊加原 V 鉤"
+    ],
+    "answer": 3,
+    "solution": "這款套件在槽口形成導水件，並以下端的扣件作為核定鏈首懸掛點。原廠特別說配套時不需雨鏈本體另附的安裝鉤。安裝詳圖若把兩種替代的上端結點疊加，容易改變首杯位置及預定的下垂基準。",
+    "explanation": "這款套件在槽口形成導水件，並以下端的扣件作為核定鏈首懸掛點。原廠特別說配套時不需雨鏈本體另附的安裝鉤。安裝詳圖若把兩種替代的上端結點疊加，容易改變首杯位置及預定的下垂基準。",
+    "optionExplanations": [
+      "接頭應坐入槽口而非懸吊於原鉤",
+      "部位可選說法不符合核定詳圖",
+      "原鉤不是該套件下方掛點",
+      "正確：指定扣點有效且不重加替代鉤件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：RCR-COP 標準銅接頭資料",
+        "url": "https://www.rainchains.com/products/rain-chain-copper-installation-kit-rcr-cop"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4945",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4945,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：鏈長計量基準",
+    "question": "本案槽底離完成地坪 108 英寸，安裝套件扣點低於槽底 3 英寸，盆口高 9 英寸，鏈尾預定懸在盆口上方 2 英寸。鏈本體下垂長應多少？",
+    "options": [
+      "100 英寸",
+      "94 英寸",
+      "96 英寸",
+      "98 英寸"
+    ],
+    "answer": 1,
+    "solution": "先以槽底高度扣掉上部接頭的下垂，使扣點離地一百零五英寸。下部鏈尾離地高度是盆口九英寸再加盆口上方兩英寸，因此鏈身實長為一百零五減十一；盆高與淨空不能任意擇一。",
+    "explanation": "先以槽底高度扣掉上部接頭的下垂，使扣點離地一百零五英寸。下部鏈尾離地高度是盆口九英寸再加盆口上方兩英寸，因此鏈身實長為一百零五減十一；盆高與淨空不能任意擇一。",
+    "optionExplanations": [
+      "此值無法對應題設的兩個端點",
+      "正確：扣點與鏈尾的高差是九十四英寸",
+      "只計盆口高度、未留上方淨空",
+      "將盆口上方的淨空誤作下方"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：雨鏈選型與安裝常見問題",
+        "url": "https://www.rainchains.com/pages/frequently-asked-questions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4946",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4946,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：出口漏接辨識",
+    "question": "一座地面樣架，水從槽孔流出時有部分沿槽底外側向旁邊走，再在距鏈首較遠處滴落。哪項措施最直接指向原廠解釋？",
+    "options": [
+      "核對導水接頭是否把水在出槽處向下導入鏈首",
+      "更換鏈尾連接環但不檢查槽底濕痕起點",
+      "把首杯以下全部杯件轉向相反但保持裸孔",
+      "加深接水盆而不改上端槽孔與鏈首關係"
+    ],
+    "answer": 0,
+    "solution": "廠方指出只有裸孔時，水可能沿槽底外表面移動、繞過鏈首而在遠處滴落。題意的分流已發生在上端，應先查孔口至鏈首的導水界面。盆或鏈尾的變更不能把已經從上方岔走的水重新接回。",
+    "explanation": "廠方指出只有裸孔時，水可能沿槽底外表面移動、繞過鏈首而在遠處滴落。題意的分流已發生在上端，應先查孔口至鏈首的導水界面。盆或鏈尾的變更不能把已經從上方岔走的水重新接回。",
+    "optionExplanations": [
+      "正確：檢核與槽底側向滴水直接相關的上端界面",
+      "鏈尾接環不是題示濕痕的發生點",
+      "轉動下方杯件不能改裸孔處的分流",
+      "加深下方容器無法處理孔周滴落路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：RCR-COP 標準銅接頭資料",
+        "url": "https://www.rainchains.com/products/rain-chain-copper-installation-kit-rcr-cop"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4947",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4947,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：礦物外觀驗收",
+    "question": "一批未表面塗覆的真銅雨鏈，試架幾個雨次後有些變深，有些尚未呈熟悉的綠藍色。原廠 FAQ 下哪項驗收說法合理？",
+    "options": [
+      "記錄為可能的自然色變，仍另查杯口與接件是否受損",
+      "應以固定雨次後的同一色階作為唯一驗收依據",
+      "因未一起轉綠，認定所有不同色澤的鏈皆材質錯誤",
+      "只要轉深就表示銅鏈已失去接水作用"
+    ],
+    "answer": 0,
+    "solution": "原廠資料說明未上漆銅件會自然變深，但是否及何時形成綠藍外觀會受環境與雨水條件影響。色澤改變不能自動證明材料錯誤或功能失效；光澤檢查仍須與是否有變形、脫落等實質缺失分開。",
+    "explanation": "原廠資料說明未上漆銅件會自然變深，但是否及何時形成綠藍外觀會受環境與雨水條件影響。色澤改變不能自動證明材料錯誤或功能失效；光澤檢查仍須與是否有變形、脫落等實質缺失分開。",
+    "optionExplanations": [
+      "正確：符合自然色變可能性且保留功能檢查",
+      "沒有固定雨次對應唯一色階的依據",
+      "轉綠並非每件和每處都一樣",
+      "外觀轉深不能單獨代表失去功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：雨鏈選型與安裝常見問題",
+        "url": "https://www.rainchains.com/pages/frequently-asked-questions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4948",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4948,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：開孔和喉部區別",
+    "question": "以 RCR-LG-BLK 專用接頭核尺寸，表列出口直徑 3 英寸，原廠另建議新開 3¼ 英寸圓孔。樣板來料檢驗卡怎麼填？",
+    "options": [
+      "槽孔和出口都用三，認為二者等義",
+      "槽孔和出口都用三又四分之一，免分欄",
+      "槽孔用三，出口本體用三又四分之一",
+      "槽孔用三又四分之一，出口本體用三"
+    ],
+    "answer": 3,
+    "solution": "原廠表把大型出水接頭本體的口徑與現場槽孔的建議尺寸分列。孔需要容納實際裝配，不能把出水口徑直接當作槽口施工尺寸。分開記錄二者，才可避免檢驗合格部品卻仍出現預留孔不符。",
+    "explanation": "原廠表把大型出水接頭本體的口徑與現場槽孔的建議尺寸分列。孔需要容納實際裝配，不能把出水口徑直接當作槽口施工尺寸。分開記錄二者，才可避免檢驗合格部品卻仍出現預留孔不符。",
+    "optionExplanations": [
+      "出口值不能取代建議開孔值",
+      "開孔值也不能作本體口徑規格",
+      "把零件與開孔標示反過來",
+      "正確：正確分列新槽孔與出口零件量值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：RCR-LG-BLK 大型黑色接頭資料",
+        "url": "https://www.rainchains.com/products/large-rain-chain-copper-installation-kit-rcr-lg-blk"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4949",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4949,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：杯件式收料",
+    "question": "RainChains 杯型雨鏈到貨只有各個杯及單獨包裝的頂部連接線，承商稱箱內遺失一條應貫穿各杯的長鏈。先如何處理？",
+    "options": [
+      "把杯和連接線分別判為兩種互不相干的供料",
+      "因無整條貫穿鏈而拒絕所有杯型產品入場",
+      "對照杯件組裝圖核對杯與連接線數量，不先認定缺長鏈",
+      "依環形雨鏈清單催補整條長鏈，再打開杯件包"
+    ],
+    "answer": 2,
+    "solution": "原廠說明此杯型串聯是靠杯部連接線與上下杯對接構成整鏈，並不一定另有從頭貫穿到底的獨立鏈條。收料應先比對正式型號配置和組件完整性，防止拿另一種環鏈產品的想像把正確裝箱誤判。",
+    "explanation": "原廠說明此杯型串聯是靠杯部連接線與上下杯對接構成整鏈，並不一定另有從頭貫穿到底的獨立鏈條。收料應先比對正式型號配置和組件完整性，防止拿另一種環鏈產品的想像把正確裝箱誤判。",
+    "optionExplanations": [
+      "杯與上部連接線共同構成串聯",
+      "沒有假定的長鏈不等於必然缺件",
+      "正確：依型號確認杯與連接件構成",
+      "環形產品清單不是杯型驗料依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：雨鏈選型與安裝常見問題",
+        "url": "https://www.rainchains.com/pages/frequently-asked-questions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4950",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4950,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：特定安裝套件位置",
+    "question": "Monarch 三件式接頭附一個帶十字桿的圓件。按該型說明，裝配時它是哪個界面的配件？",
+    "options": [
+      "置於導水接頭開口，攔住較大的雜物",
+      "藏於杯口正下方，替代用來懸掛的螺栓",
+      "夾於支件與地面當端部防撞墊使用",
+      "置於雨鏈末杯下面，加重接水盆底部"
+    ],
+    "answer": 0,
+    "solution": "原廠三件式說明把底板、倒帽狀出水接頭與十字攔雜物圓件各放在不同位置。十字圓件最後置於接頭開口，用途是攔大雜物，而不是吊掛雨鏈或防擺。圖面零件若畫錯部位，接頭也就失去預期功能。",
+    "explanation": "原廠三件式說明把底板、倒帽狀出水接頭與十字攔雜物圓件各放在不同位置。十字圓件最後置於接頭開口，用途是攔大雜物，而不是吊掛雨鏈或防擺。圖面零件若畫錯部位，接頭也就失去預期功能。",
+    "optionExplanations": [
+      "正確：位置和用途都符合該套件說明",
+      "吊掛功能另由螺栓界面負責",
+      "不作地面防撞墊",
+      "不是末端配重附件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Monarch Abode：三件式雨鏈接頭安裝",
+        "url": "https://www.monarchabode.com/blogs/blog/how-to-install-a-rain-chain-using-monarchs-3-pc-gutter-adaptor-kit"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4951",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4951,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：末端限擺留量",
+    "question": "Monarch 雨鏈下端連到重盆以限制擺動，施工者將每個鏈節都拉到繃緊。依原廠 FAQ 應如何調整？",
+    "options": [
+      "再提高接水盆位置，使鏈節受更高預張力",
+      "保留安裝所需鬆量，限制擺動而不將鏈節拉伸",
+      "以較小杯代替所有接件檢查且仍保持預拉",
+      "保持繃緊到底，以預拉消除全部風吹位移"
+    ],
+    "answer": 1,
+    "solution": "原廠允許使用加重盆或地面附件限制下端晃動，但明示不可把全鏈拉伸，否則會給鏈節額外壓力甚至損壞。此部位目的為限制過大擺動，不是靠提高構件預張力去消除所有可能的位移。",
+    "explanation": "原廠允許使用加重盆或地面附件限制下端晃動，但明示不可把全鏈拉伸，否則會給鏈節額外壓力甚至損壞。此部位目的為限制過大擺動，不是靠提高構件預張力去消除所有可能的位移。",
+    "optionExplanations": [
+      "更高預張力會加重不必要作用",
+      "正確：同時符合限擺及不可拉伸的兩項要求",
+      "換小杯不消除繃緊造成的負擔",
+      "預拉消除位移恰違背不要拉伸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Monarch Abode：雨鏈安裝與底端附件 FAQ",
+        "url": "https://www.monarchabode.com/pages/rain-chain-faq"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4952",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4952,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：偏位附件相容",
+    "question": "已核定 RainChains 大型接頭，送審卻選一般系列 RCR-EXT-OS-BLK。應如何放行？",
+    "options": [
+      "若需求偏兩英寸就不用查接合界面",
+      "退回標準配件，查大型接頭相容的配件",
+      "只要兩種接頭都有掛扣便直接放行",
+      "只看黑色粉體表面是否一致就放行"
+    ],
+    "answer": 1,
+    "solution": "原廠將這個偏位附件限定在常規平面與半圓接頭，不適用大型款。位移距離、材料外觀與接合界面是三項不同資料，即使顏色和用途相似，也須確認附件與原接頭的機械界面符合供應商列明的組合。",
+    "explanation": "原廠將這個偏位附件限定在常規平面與半圓接頭，不適用大型款。位移距離、材料外觀與接合界面是三項不同資料，即使顏色和用途相似，也須確認附件與原接頭的機械界面符合供應商列明的組合。",
+    "optionExplanations": [
+      "所需偏位不能替代型號核對",
+      "正確：符合明列系列限制",
+      "都有掛扣不能證明前端接合相同",
+      "顏色不能證明介面可以裝合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：兩英寸黑色偏位附件型號及限制",
+        "url": "https://www.rainchains.com/products/black-2-inch-extension-kit-offset-rcr-os-blk"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4953",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4953,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：商品供料邊界",
+    "question": "一般安裝接頭出現在 RCR-EXT-OS-BLK 的組裝照片，但訂單只買偏位件。未收到一般接頭，應先判定什麼？",
+    "options": [
+      "原安裝接頭另售，按供料範圍驗收",
+      "照片表示全部零件同箱，故到貨不全",
+      "偏位件已含上端全部介面，不需要原接頭",
+      "附件必包含原接頭和新的鏈首扣件"
+    ],
+    "answer": 0,
+    "solution": "原廠明說照片裡一般接頭不包含在此附件內，需要另購。照片能解釋組裝後的外觀與關係，卻未必是包裝清單。應先比對型號及商品明列的供應內容，再依訂單計點，避免把從未下訂的物件視為缺件。",
+    "explanation": "原廠明說照片裡一般接頭不包含在此附件內，需要另購。照片能解釋組裝後的外觀與關係，卻未必是包裝清單。應先比對型號及商品明列的供應內容，再依訂單計點，避免把從未下訂的物件視為缺件。",
+    "optionExplanations": [
+      "正確：依原廠供料範圍正確判讀",
+      "把示意圖當作完整包裝清單",
+      "偏位件只補充原系列接頭",
+      "原接頭與原掛扣不是新附件標配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：兩英寸黑色偏位附件型號及限制",
+        "url": "https://www.rainchains.com/products/black-2-inch-extension-kit-offset-rcr-os-blk"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4954",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4954,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：偏位平面座標",
+    "question": "鏈首圖面位置為（50，20）公分，座標向東、北為正。常規附件選擇約兩英寸向南偏位，鏈首新座標約在哪？",
+    "options": [
+      "（50，25.08）公分",
+      "（55.08，20）公分",
+      "（50，14.92）公分",
+      "（44.92，20）公分"
+    ],
+    "answer": 2,
+    "solution": "向南只改變北向座標而不改東向座標。兩英寸換算五點零八公分，從二十公分扣除得十四點九二。這是依產品約略偏位計出的放樣位置，接盆中心仍應以成品組合實際試擺再核查。",
+    "explanation": "向南只改變北向座標而不改東向座標。兩英寸換算五點零八公分，從二十公分扣除得十四點九二。這是依產品約略偏位計出的放樣位置，接盆中心仍應以成品組合實際試擺再核查。",
+    "optionExplanations": [
+      "座標向北移",
+      "座標向東移",
+      "正確：北向減五點零八，東向不動",
+      "座標向西移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：兩英寸黑色偏位附件型號及限制",
+        "url": "https://www.rainchains.com/products/black-2-inch-extension-kit-offset-rcr-os-blk"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4955",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4955,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：附件疊接限制",
+    "question": "兩英寸黑色偏位與六英寸直延件各適用標準接頭，舊現場計畫將兩件串接。如何審查？",
+    "options": [
+      "不能串接，兩份原廠說明明列不得併用",
+      "各有自己的螺絲時即可用零件齊全代替審查",
+      "只要是一般接頭就可將附件直接併用",
+      "更改相接順序後即可保證允許兩件串接"
+    ],
+    "answer": 0,
+    "solution": "單件能接核定接頭，不表示它能接到另一件附件後面。這兩個商品對於彼此併用有明列限制，不能從每件各別相容就推論組合沒有問題。應調整配置或另尋核定的方案，不可把接合順序當測試合格。",
+    "explanation": "單件能接核定接頭，不表示它能接到另一件附件後面。這兩個商品對於彼此併用有明列限制，不能從每件各別相容就推論組合沒有問題。應調整配置或另尋核定的方案，不可把接合順序當測試合格。",
+    "optionExplanations": [
+      "正確：遵守組合限制而非各別相容性",
+      "緊固件齊備不代表附件可以互接",
+      "母接頭相容不延伸到附件串接",
+      "順序更改不能解除原廠限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：兩英寸黑色偏位附件型號及限制",
+        "url": "https://www.rainchains.com/products/black-2-inch-extension-kit-offset-rcr-os-blk"
+      },
+      {
+        "title": "RainChains：六英寸白色延長接頭資料",
+        "url": "https://www.rainchains.com/products/6-extension-rcr-ext-wht-6-installatino-kit-extension-white"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4956",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4956,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：盆底排空附件",
+    "question": "Monarch 銅盆試水後要排空，交接單應說明哪項原廠 FAQ 所述操作？",
+    "options": [
+      "只要取下最低一杯，盆內就會自動排放",
+      "移去屋簷接頭便可使盆底自然排空",
+      "保持底側封住，把鏈尾拉直當作虹吸",
+      "利用可鬆開的底部五金放水，另查接排路徑"
+    ],
+    "answer": 3,
+    "solution": "原廠說明這系列盆底的螺栓螺帽處可鬆開放水。排空點、雨鏈上部接頭和排出後的承接位置各是獨立界面，維護交接不應只記得如何拆鏈；放水後會去哪裡也仍需依核定設施確認。",
+    "explanation": "原廠說明這系列盆底的螺栓螺帽處可鬆開放水。排空點、雨鏈上部接頭和排出後的承接位置各是獨立界面，維護交接不應只記得如何拆鏈；放水後會去哪裡也仍需依核定設施確認。",
+    "optionExplanations": [
+      "最低一杯不是盆底的放水件",
+      "移除屋簷接頭與盆底排放無關",
+      "拉直雨鏈不能使封閉盆自動虹吸",
+      "正確：正確區分排空口及其下游去向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Monarch Abode：雨鏈安裝與底端附件 FAQ",
+        "url": "https://www.monarchabode.com/pages/rain-chain-faq"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4957",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4957,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：外形與凹位",
+    "question": "現場凹口最小有效內徑 17¾ 英寸，Monarch 銅盆標稱十八英寸，僅依兩項名目值比較，何者正確？",
+    "options": [
+      "尺寸恰好相等，可以無干涉放入",
+      "有四分之一英寸的直徑干涉",
+      "有二分之一英寸的直徑干涉",
+      "有四分之一英寸的直徑淨餘量"
+    ],
+    "answer": 1,
+    "solution": "平面套合要以盆外徑和凹口最小有效內徑相減。十八英寸比十七又四分之三大四分之一，所以無法按圖說無干涉裝入。這是總直徑差，不是兩側各少四分之一，也不能拿其他方向上的盆高來補。",
+    "explanation": "平面套合要以盆外徑和凹口最小有效內徑相減。十八英寸比十七又四分之三大四分之一，所以無法按圖說無干涉裝入。這是總直徑差，不是兩側各少四分之一，也不能拿其他方向上的盆高來補。",
+    "optionExplanations": [
+      "兩標稱值並不相等",
+      "正確：數值和判斷方向都正確",
+      "把直徑差又加倍一次",
+      "尺寸差方向顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Monarch Abode：十八英寸錘紋銅盆附鏈與尺寸",
+        "url": "https://www.monarchabode.com/products/pure-copper-hammered-anchoring-basin-18-inches"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4958",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4958,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：上板覆蓋方向",
+    "question": "Monarch 三件式上板長寬 6×4.5 英寸，既有長孔為 5×3 英寸並要求上板中心與孔中心重合。原物不能再加工，哪種放樣正確？",
+    "options": [
+      "短邊對長孔方向，長向每端覆四分之一英寸，短向每端覆一又二分之一英寸",
+      "長邊對長孔方向，長向每端覆半英寸，短向每端覆四分之三英寸",
+      "長邊對長孔方向，長向每端覆一英寸，短向每端覆一又二分之一英寸",
+      "短邊對長孔方向，長向與短向每端都是正的四分之三英寸"
+    ],
+    "answer": 1,
+    "solution": "要先定方向再算覆蓋。板六英寸沿孔五英寸，差一英寸由兩端各分半英寸；四點五沿孔三英寸，差一點五所以兩側各零點七五。若轉九十度，板件短邊比長孔短，無法全蓋，不能把缺口算成正搭接。",
+    "explanation": "要先定方向再算覆蓋。板六英寸沿孔五英寸，差一英寸由兩端各分半英寸；四點五沿孔三英寸，差一點五所以兩側各零點七五。若轉九十度，板件短邊比長孔短，無法全蓋，不能把缺口算成正搭接。",
+    "optionExplanations": [
+      "短邊與長孔同向會出現缺口而非搭接",
+      "正確：方向與兩軸中心分配都正確",
+      "把雙邊合計差值當成單邊搭接",
+      "轉九十度後不可能兩軸都得到正搭接"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Monarch Abode：三件式雨鏈接頭安裝",
+        "url": "https://www.monarchabode.com/blogs/blog/how-to-install-a-rain-chain-using-monarchs-3-pc-gutter-adaptor-kit"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4959",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4959,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：盆料附鏈與配重",
+    "question": "十八英寸 Monarch 盆已附短鏈，配重材料表仍應另確認什麼？",
+    "options": [
+      "換較長銅鏈就等同配重完成",
+      "憑盆底螺帽厚度判盆體穩定",
+      "平滑石配重與實際盆位",
+      "直接把最後一杯反扣當既定配重"
+    ],
+    "answer": 2,
+    "solution": "原廠把盆內短鏈列為末端的連接件，另建議以平滑石增加穩定度。這兩項有不同功能，收料查到包裝裡有鏈不能當作已具備所有設計配重，也不能以末端幾個五金的數量代替落地樣板核對。",
+    "explanation": "原廠把盆內短鏈列為末端的連接件，另建議以平滑石增加穩定度。這兩項有不同功能，收料查到包裝裡有鏈不能當作已具備所有設計配重，也不能以末端幾個五金的數量代替落地樣板核對。",
+    "optionExplanations": [
+      "延長連接件並非指定加重",
+      "螺帽尺寸無法代替盆體穩定條件",
+      "正確：配重物和位置都保留實物查核",
+      "倒扣杯改變串接而不是建議配重"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Monarch Abode：十八英寸錘紋銅盆附鏈與尺寸",
+        "url": "https://www.monarchabode.com/products/pure-copper-hammered-anchoring-basin-18-inches"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4960",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4960,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：非鉛直流束改版",
+    "question": "入鏈水源由鉛直落入首杯變更為無槽斜向出水。若僅保持原鏈垂線，不另檢查，為何不能直接承認同樣接水？",
+    "options": [
+      "有三件式附件就能自動將離口水束吸回",
+      "盆口足夠大即可讓鏈首重新進入水流",
+      "鏈身原垂線未動即可完全接住任何角度",
+      "水束可越過首杯，須查交會點"
+    ],
+    "answer": 3,
+    "solution": "原廠提醒雨鏈較能配合向下的直流水源，斜向拋出的水束可能錯過鏈首。水束與首杯的相對位置一旦改變，先前那套樣板就不能代表新做法。需在核定條件下查新接點，且不能承諾所有降雨都無漏接。",
+    "explanation": "原廠提醒雨鏈較能配合向下的直流水源，斜向拋出的水束可能錯過鏈首。水束與首杯的相對位置一旦改變，先前那套樣板就不能代表新做法。需在核定條件下查新接點，且不能承諾所有降雨都無漏接。",
+    "optionExplanations": [
+      "無法由附件存在推出能收回離開的水",
+      "加大下游盆不修正首杯受水",
+      "鏈未動不代表水路相同",
+      "正確：指出決定入鏈的水束幾何關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：雨鏈選型與安裝常見問題",
+        "url": "https://www.rainchains.com/pages/frequently-asked-questions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4961",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4961,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：標準接頭備用套片",
+    "question": "RCR-COP 標準銅件附較大套片，這個部件是為什麼情況準備？",
+    "options": [
+      "減少下部盆中心螺栓的孔徑",
+      "把最低一杯與盆底拉成固定距離",
+      "加長鏈身中段以免兩段接頭相碰",
+      "覆接較大的槽孔，仍須量測"
+    ],
+    "answer": 3,
+    "solution": "原廠將額外較大套片描述為在槽口較大時可用的配件。它不是挪到下方的重物或雨鏈長度調整材料，安裝也不是遇到任意口徑就自動適用。仍要將槽孔範圍、套片尺寸與實際接管邊緣比對。",
+    "explanation": "原廠將額外較大套片描述為在槽口較大時可用的配件。它不是挪到下方的重物或雨鏈長度調整材料，安裝也不是遇到任意口徑就自動適用。仍要將槽孔範圍、套片尺寸與實際接管邊緣比對。",
+    "optionExplanations": [
+      "與盆底五金的孔位無關",
+      "不在鏈尾限擺介面",
+      "不是鏈長的中段延伸件",
+      "正確：是上端對較大槽孔的備用覆接片"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：RCR-COP 標準銅接頭資料",
+        "url": "https://www.rainchains.com/products/rain-chain-copper-installation-kit-rcr-cop"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4962",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4962,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：落地銅盤固定件方位",
+    "question": "3145-A 銅接盤的底側黃銅件與上側帶環件位置容易畫反。原廠裝配的首件進入方向是什麼？",
+    "options": [
+      "底側黃銅件從盤上穿孔，帶環件移至盤底",
+      "兩件都裝於盤底，盤上方不留連接點",
+      "底側黃銅件從盤下穿孔，帶環件留在上側",
+      "兩件都放在上方，底孔保持無固接件"
+    ],
+    "answer": 2,
+    "solution": "原廠組裝先從盤下把底件送過孔，再從盤上接帶環件，形成由盤上承接細鏈的界面。詳圖應指出接盤的正背面和細鏈連到哪側，避免將可接近的掛接位置落到盤底不易查收的方向。",
+    "explanation": "原廠組裝先從盤下把底件送過孔，再從盤上接帶環件，形成由盤上承接細鏈的界面。詳圖應指出接盤的正背面和細鏈連到哪側，避免將可接近的掛接位置落到盤底不易查收的方向。",
+    "optionExplanations": [
+      "兩個構件的上下方位相反",
+      "失去盤上可接細鏈的掛環",
+      "正確：與原廠穿孔方向及上環位置一致",
+      "未把指定底件穿過盤孔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：3145-A 銅盤掛環原廠工序",
+        "url": "https://www.rainchains.com/blogs/resources/copper-dish-with-loop-assembly-guide-and-video"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4963",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4963,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：導水等級不是工程流量",
+    "question": "RainChains 行錄某杯式產品 Waterflow Index 為五級。會審想用它替換某條既有閉口落水管的公升每秒數字；應該如何閱讀？",
+    "options": [
+      "僅作產品間相對比較，不當作流量",
+      "把等級五解釋為流量恒定每秒五公升",
+      "把等級乘所有杯數即可換算公升每秒",
+      "只要是最高等級即可不需另外核對水路"
+    ],
+    "answer": 0,
+    "solution": "原廠明說這個指標是其主觀的產品比較，考量達地水量與飛濺。它沒有公升每秒單位、不代表指定水頭與試驗條件，不能拿來代替工程流量或落水管核算。現場挑選樣品也應把功能與外觀分開審查。",
+    "explanation": "原廠明說這個指標是其主觀的產品比較，考量達地水量與飛濺。它沒有公升每秒單位、不代表指定水頭與試驗條件，不能拿來代替工程流量或落水管核算。現場挑選樣品也應把功能與外觀分開審查。",
+    "optionExplanations": [
+      "正確：正確辨認相對等級與工程量的差異",
+      "五是相對評級不是流量讀數",
+      "杯數乘評級不會變成有單位的流量",
+      "最高級仍不能取代系統核對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：雨鏈選型與安裝常見問題",
+        "url": "https://www.rainchains.com/pages/frequently-asked-questions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4964",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4964,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：垂直接管後移扣點",
+    "question": "RainChains 六英寸直延件加至常規接頭後，地面樣板仍把 D 形扣裝在舊接頭孔，使新段未被用來懸鏈。如何改正？",
+    "options": [
+      "只把新延件轉九十度，扣點仍不動",
+      "把扣留於舊孔，另掛一條反向細鏈",
+      "按手冊把原扣移到直延件底孔",
+      "在新延件中間增添一個不指定的掛點"
+    ],
+    "answer": 2,
+    "solution": "原廠明列加裝直延件時，鏈首扣須由原接頭移到延件底部孔位。不能只加上導水段而保留舊懸點，否則構件定義的末端出水位置與懸點沒有配合。確認底孔的指定位置後再複核首杯就位。",
+    "explanation": "原廠明列加裝直延件時，鏈首扣須由原接頭移到延件底部孔位。不能只加上導水段而保留舊懸點，否則構件定義的末端出水位置與懸點沒有配合。確認底孔的指定位置後再複核首杯就位。",
+    "optionExplanations": [
+      "旋轉不能把舊掛點移至新底孔",
+      "原扣未移，新增細鏈未對應手冊",
+      "正確：符合直延件加長後的原扣重定位",
+      "未指定的中間點不符合原廠安裝頁"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：六英寸白色延長接頭資料",
+        "url": "https://www.rainchains.com/products/6-extension-rcr-ext-wht-6-installatino-kit-extension-white"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4965",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4965,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：相鄰杯漏扣診斷",
+    "question": "3124 銅鐘杯在地面組裝，下一杯已裝上兩端螺帽，但提起上一杯時它仍單獨掉離。優先確認哪一處？",
+    "options": [
+      "上杯是否已改用較長的單獨外掛管",
+      "下杯連接線有無穿過上杯底線",
+      "下一杯外緣是否已完全封死不漏水",
+      "兩只外螺帽是否應改成只鎖一側"
+    ],
+    "answer": 1,
+    "solution": "原廠杯組說明要先從前杯固定底線穿過下一段連接線，再把該連接線兩端裝到接續杯。只鎖完新杯兩個螺帽並不表示兩杯已互扣。若前杯底線未被穿接，兩個各自完成的杯件仍是互不相接的。",
+    "explanation": "原廠杯組說明要先從前杯固定底線穿過下一段連接線，再把該連接線兩端裝到接續杯。只鎖完新杯兩個螺帽並不表示兩杯已互扣。若前杯底線未被穿接，兩個各自完成的杯件仍是互不相接的。",
+    "optionExplanations": [
+      "外掛管不是杯件互扣所需構件",
+      "正確：直接核對相鄰杯真正互扣的界面",
+      "封住杯緣不會連接相鄰杯件",
+      "少鎖一側不是解決漏穿線的方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：3124 銅鐘杯串接工序",
+        "url": "https://www.rainchains.com/blogs/resources/rain-chains-assembly-guide-video"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4966",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4966,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：內角幾何不符",
+    "question": "3141-COP 角斗樣板在實測內角 105 度的立面無法兩面靠合，型錄說明是否容許直接用同一型號硬置？",
+    "options": [
+      "只核對正面寬度即可，不必確認背面夾角",
+      "可，因角斗單純是銅且材質允許各角度",
+      "可，因圖上的四個槽孔表示角度可無段調整",
+      "退回查角度相容性，此型為九十度"
+    ],
+    "answer": 3,
+    "solution": "原廠對該角斗的描述是符合九十度的內角位置。兩面角度大於直角時，僅比正面寬度或有無安裝孔不能證明背側會正確貼靠。現場應先釐清基面與型號相合，不能在樣板不合時仍硬行固定。",
+    "explanation": "原廠對該角斗的描述是符合九十度的內角位置。兩面角度大於直角時，僅比正面寬度或有無安裝孔不能證明背側會正確貼靠。現場應先釐清基面與型號相合，不能在樣板不合時仍硬行固定。",
+    "optionExplanations": [
+      "正面寬度不包含背側幾何契合",
+      "銅材本身不能保證型號可改成任意角度",
+      "鍵孔不等於構造可無段改夾角",
+      "正確：尺寸不合時回到實際角度審查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：3141-COP 內角集水斗書面資料",
+        "url": "https://www.rainchains.com/products/pure-thick-copper-corner-leaderhead-3141-cop"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4967",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4967,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：可拆格網維修線",
+    "question": "3141-COP 角斗上方網片在樣板圖上被畫成永久黏死，使用方需清除落葉。原廠資料怎麼改註？",
+    "options": [
+      "格網移到鍊條末端，以便滿盆後抽出",
+      "網片需永久封閉，以防止清潔時取下",
+      "網片需夾於兩段杯間，作為相鄰連接件",
+      "上部防雜物格網須保持可拆"
+    ],
+    "answer": 3,
+    "solution": "原廠將格網描述為可取下的黃銅部件，位在角斗頂部讓水流過而攔住較大雜物。若細部圖畫成黏死，會失去取下清理的設計意圖。完工應確認上緣構造保留可拆性而不是只有網片外觀。",
+    "explanation": "原廠將格網描述為可取下的黃銅部件，位在角斗頂部讓水流過而攔住較大雜物。若細部圖畫成黏死，會失去取下清理的設計意圖。完工應確認上緣構造保留可拆性而不是只有網片外觀。",
+    "optionExplanations": [
+      "移到末端離開角斗進水口",
+      "永久固定取消了指定的可拆條件",
+      "格網不是組接杯件的連接線",
+      "正確：保留原廠可拆位置及攔雜物功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：3141-COP 內角集水斗書面資料",
+        "url": "https://www.rainchains.com/products/pure-thick-copper-corner-leaderhead-3141-cop"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4968",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4968,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：落地終點排水",
+    "question": "室外雨鏈完成地面樣架試水，水已達接水盆，但盆滿後流向牆腳並滯留。哪項結案判定適當？",
+    "options": [
+      "雨水已達盆就能全案結案，盆外流向不列檢查",
+      "只把上部扣點改成較大類型就能判牆腳合格",
+      "上段可記錄，下端排水尚未驗收",
+      "改用大口杯就能代替下端排去條件"
+    ],
+    "answer": 2,
+    "solution": "指南提醒底端若缺乏合適排去方式，水仍會停在基礎附近。試水應區分鏈體是否成功把水傳至下方，與滿盆後水能否往核定方向排去；這兩項可能一項合格而另一項仍應修正。",
+    "explanation": "指南提醒底端若缺乏合適排去方式，水仍會停在基礎附近。試水應區分鏈體是否成功把水傳至下方，與滿盆後水能否往核定方向排去；這兩項可能一項合格而另一項仍應修正。",
+    "optionExplanations": [
+      "把抵達接盆誤作整個排水完整",
+      "上扣大小與牆腳下游排放不同",
+      "正確：分開上段傳水和下端排去兩個關口",
+      "大口杯不能讓末端積水排走"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Monarch Abode：雨鏈工序指南",
+        "url": "https://www.monarchabode.com/blogs/blog/how-to-install-rain-chain-complete-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4969",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4969,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：細鏈端環復閉",
+    "question": "3145-A 銅盤掛環已組好，接上的細鏈端環為了穿入黃銅環仍微開。依原廠安裝流程哪項尚未完成？",
+    "options": [
+      "將黃銅整體帶環件壓在盆底下去代替端環",
+      "復閉細鏈端環並核對鏈末所需長度",
+      "把端環改接到處於盆底的黃銅件外緣",
+      "保留端環微開，令細鏈靠自重維持固定"
+    ],
+    "answer": 1,
+    "solution": "組裝說明先打開細鏈端環讓它穿入上側黃銅掛環，下一步要把端環閉合。這是連接細部的完工狀態，不能只因兩件暫時互套就視為完成；調完長度仍需確定掛接的端環維持復閉。",
+    "explanation": "組裝說明先打開細鏈端環讓它穿入上側黃銅掛環，下一步要把端環閉合。這是連接細部的完工狀態，不能只因兩件暫時互套就視為完成；調完長度仍需確定掛接的端環維持復閉。",
+    "optionExplanations": [
+      "帶環件位置不該為掩飾漏閉而移動",
+      "正確：明確完成原廠要求的端環閉合",
+      "改接非指定外緣失去原設計掛點",
+      "自重不能代替端環復閉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：3145-A 銅盤掛環原廠工序",
+        "url": "https://www.rainchains.com/blogs/resources/copper-dish-with-loop-assembly-guide-and-video"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4970",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4970,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：同尺寸盤選配差異",
+    "question": "RainChains 3145-AL 與 3145-BLK 公稱皆十六英寸、三英寸高。採購要求每盆自帶掛環及環鏈包，依原廠頁如何理解？",
+    "options": [
+      "兩款都無掛環，必須無條件加點選購",
+      "兩款尺寸相同，掛環及環鏈皆自動隨附",
+      "黑款列隨附套件，素鋁款需確認有加選",
+      "素鋁款一定隨附，只有黑款需另外核對"
+    ],
+    "answer": 2,
+    "solution": "產品頁把黑款寫為包含盆掛環鏈套件，素鋁款則顯示可以另選。直徑與高度一致只表示外形資料相同，不能據以推論出貨配件一致。採購文件應依型號逐項列明需要的掛環配置。",
+    "explanation": "產品頁把黑款寫為包含盆掛環鏈套件，素鋁款則顯示可以另選。直徑與高度一致只表示外形資料相同，不能據以推論出貨配件一致。採購文件應依型號逐項列明需要的掛環配置。",
+    "optionExplanations": [
+      "黑款商品已明列套件包含",
+      "外形相同不等於包裝內容相同",
+      "正確：符合兩個商品所列不同供應範圍",
+      "將兩款對環鏈的記載對調"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RainChains：3145-AL 鋁盤掛環選配",
+        "url": "https://www.rainchains.com/products/pure-aluminum-hand-hammered-basin-dish-3145-al"
+      },
+      {
+        "title": "RainChains：3145-BLK 黑盤附掛環",
+        "url": "https://www.rainchains.com/products/black-16-aluminum-hammered-dish-3145-blk"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4971",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4971,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋簷雨鏈施工：沖水觀察可代表什麼",
+    "question": "核定雨鏈試水只觀察某次溫和流量下各杯能接續，記錄單能否標註所有降雨條件無飛濺？",
+    "options": [
+      "不可，記試水條件及杯間傳水，飛濺不能泛化",
+      "可，杯有底部孔就可推知任何降雨均無飛濺",
+      "可，只要鏈照直懸掛即排除實際風雨變動",
+      "不可，但只要改成環鏈式就能在所有雨勢無飛濺"
+    ],
+    "answer": 0,
+    "solution": "Monarch 表明飛濺會受雨況等多項因素影響，環鏈與杯式在同一位置也不保證完全相同。一次樣板觀察能提供該條件下的連續接水資訊，不能證成所有強度及風況一律零飛濺，驗收語意要符合實證範圍。",
+    "explanation": "Monarch 表明飛濺會受雨況等多項因素影響，環鏈與杯式在同一位置也不保證完全相同。一次樣板觀察能提供該條件下的連續接水資訊，不能證成所有強度及風況一律零飛濺，驗收語意要符合實證範圍。",
+    "optionExplanations": [
+      "正確：把檢驗結論限制於實際觀測條件",
+      "杯孔存在不等於大雨時不溢出",
+      "懸掛方向不能排除其他雨況變因",
+      "環式也不能保證所有情境不飛濺"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Monarch Abode：雨鏈安裝與底端附件 FAQ",
+        "url": "https://www.monarchabode.com/pages/rain-chain-faq"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3776",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3776,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／配光檔的資料層次",
+    "question": "建築師收到燈具的 IES 配光檔，把表中的每個數字都當作出光方向某點的照度。依光度資料的常見輸出，應如何改讀？",
+    "options": [
+      "先視為燈下工作面已測的勒克斯資料",
+      "每個方向的值都是同一個整燈流明",
+      "配光數值是燈具各方向的色溫",
+      "方向數值常為坎德拉，照度須另依場景求取"
+    ],
+    "answer": 3,
+    "solution": "配光資料的方向表描述光強如何隨角度改變，常以坎德拉表示。這是燈具在指定方向的光度，並不直接指定接收面的距離、法向或遮蔽。要估算工作面照度，須先讀對方向與單位，再依照明場景處理。",
+    "explanation": "配光資料的方向表描述光強如何隨角度改變，常以坎德拉表示。這是燈具在指定方向的光度，並不直接指定接收面的距離、法向或遮蔽。要估算工作面照度，須先讀對方向與單位，再依照明場景處理。",
+    "optionExplanations": [
+      "勒克斯是接收面上的照度，不是這個方向表的典型量。",
+      "流明是光通量，一個方向值不是全部角域的積分。",
+      "色溫不由角向光強值直接給出。",
+      "正確：光強尚須結合場景和接收面才能推估照度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：室內環境評估指南，燈具配光檔與照明模擬",
+        "url": "https://www.energy.gov/sites/default/files/2024-05/femp-energy-efficiency-indoor-environmental-quality-assessment-guide.pdf#page=18"
+      },
+      {
+        "title": "IES：Learn About IES Files，燈具光度資料、配光和使用限制",
+        "url": "https://ies.org/education/learn-about-ies-files/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3777",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3777,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／規格語意與光譜",
+    "question": "兩份燈具 IES 配光的各方向光強幾乎一致，選型另要求比較各波長出光比例。哪一份資料最切題？",
+    "options": [
+      "相對光譜功率分布資料",
+      "只列燈具全光通量的表",
+      "兩盞燈的配光極座標圖",
+      "中心方向的峰值光強"
+    ],
+    "answer": 0,
+    "solution": "光強是將輻射按光視效率加權後的量，角向光強相同並不要求光譜內容相同。題目要求比較的是光輸出如何分配在不同波長，須取得有波長軸的光譜資料；配光圖及全光通量可以繼續用於別的用途，但不能填補該差異。",
+    "explanation": "光強是將輻射按光視效率加權後的量，角向光強相同並不要求光譜內容相同。題目要求比較的是光輸出如何分配在不同波長，須取得有波長軸的光譜資料；配光圖及全光通量可以繼續用於別的用途，但不能填補該差異。",
+    "optionExplanations": [
+      "正確：光譜資料直接指出各波長的相對成分。",
+      "總光通量只是單一整合數值。",
+      "極座標配光圖顯示角度而非波長。",
+      "單方向峰值無法重建光譜。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：室內環境評估指南，燈具配光檔與照明模擬",
+        "url": "https://www.energy.gov/sites/default/files/2024-05/femp-energy-efficiency-indoor-environmental-quality-assessment-guide.pdf#page=18"
+      },
+      {
+        "title": "IES：Learn About IES Files，燈具光度資料、配光和使用限制",
+        "url": "https://ies.org/education/learn-about-ies-files/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3778",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3778,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／光強乘立體角",
+    "question": "一盞試驗燈在某區域的光強均勻為 125 cd。該區在燈具座標中覆蓋 0.80 sr，換算分區光通量為多少？",
+    "options": [
+      "125 lm",
+      "156.25 lm",
+      "0.0064 lm",
+      "100 lm"
+    ],
+    "answer": 3,
+    "solution": "光強可以理解為每單位立體角的光通量。對題設這一塊方向區域，因為光強均勻，光通量就是 125 lm/sr 乘 0.80 sr，得 100 lm。這不是燈具全光通量，除非已知其他方向都沒有出光。",
+    "explanation": "光強可以理解為每單位立體角的光通量。對題設這一塊方向區域，因為光強均勻，光通量就是 125 lm/sr 乘 0.80 sr，得 100 lm。這不是燈具全光通量，除非已知其他方向都沒有出光。",
+    "optionExplanations": [
+      "忽略了題設區域並非一球面度。",
+      "倒用立體角，變成相除。",
+      "反向將立體角除以光強，量綱也不符。",
+      "正確：用均勻光強乘該區立體角。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE e-ILV：luminous intensity，單位立體角光通量",
+        "url": "https://cie.co.at/eilvterm/17-21-045"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3779",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3779,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／旋轉對稱帶的分區流明",
+    "question": "燈具的極角由向下軸起算。假設 60° 至 90°、全方位角範圍內光強均為 200 cd，其餘角域不參與本題。此環帶的光通量約多少？",
+    "options": [
+      "314 lm",
+      "628 lm",
+      "1,257 lm",
+      "400 lm"
+    ],
+    "answer": 1,
+    "solution": "全方位角環帶的立體角可由球面面積比取得，等於二π乘上兩端極角餘弦之差。此處寬廣環帶為二π乘（0.5−0）即 π sr，因光強均勻，分區光通量為 200π，約 628 lm，不用把角度差直接當立體角。",
+    "explanation": "全方位角環帶的立體角可由球面面積比取得，等於二π乘上兩端極角餘弦之差。此處寬廣環帶為二π乘（0.5−0）即 π sr，因光強均勻，分區光通量為 200π，約 628 lm，不用把角度差直接當立體角。",
+    "optionExplanations": [
+      "把角域算成半個方位圈。",
+      "正確：全方位角積分得 π sr，乘光強後成立。",
+      "相當於使用一整個半球的 2π sr。",
+      "用其他近似係數，並非該球面環帶。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE e-ILV：luminous flux；方向光強與立體角的積分",
+        "url": "https://cie.co.at/eilvterm/17-21-039"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3780",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3780,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／方位扇區與立體角",
+    "question": "以同一向下軸為起點，在極角 0° 至 60°、方位角只占 90° 的扇區中，光強均為 80 cd。此扇區光通量最接近多少？",
+    "options": [
+      "251 lm",
+      "62.8 lm",
+      "40.0 lm",
+      "125.7 lm"
+    ],
+    "answer": 1,
+    "solution": "極角零至六十度的圓錐在全方位角有二π乘（1−0.5）等於 π sr。題設只取四分之一的水平角，實際為 π／4 sr。由於光強在整個扇區內一樣，乘 80 cd 得 20π lm，約 62.8 lm。另三個方位扇區不屬於所問的角域。",
+    "explanation": "極角零至六十度的圓錐在全方位角有二π乘（1−0.5）等於 π sr。題設只取四分之一的水平角，實際為 π／4 sr。由於光強在整個扇區內一樣，乘 80 cd 得 20π lm，約 62.8 lm。另三個方位扇區不屬於所問的角域。",
+    "optionExplanations": [
+      "按完整方位圈計算，少了四分之一條件。",
+      "正確：按指定方位占比與極角立體角計入。",
+      "未乘方位的弧度範圍。",
+      "將九十度誤作半個方位圈。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE e-ILV：luminous flux；方向光強與立體角的積分",
+        "url": "https://cie.co.at/eilvterm/17-21-039"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3781",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3781,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／角度分組與球面權重",
+    "question": "同一燈具的兩個全方位角環帶，甲為極角 0° 至 30°，乙為 60° 至 90°。假設兩帶光強均勻且都是 100 cd。哪帶流明較多？",
+    "options": [
+      "甲乙相同，因為極角差和光強相同",
+      "甲較多，因為較接近向下軸",
+      "乙較多，因為所占立體角較大",
+      "無法比較，此題沒有燈具掛高"
+    ],
+    "answer": 2,
+    "solution": "對同樣三十度極角寬度，靠近極軸側的球帶周長較小，因此立體角較小。甲的全方位角立體角為二π乘（1−cos30°），乙為二π乘（cos60°−cos90°）。兩者光強既相同，立體角較大的乙即有較多分區流明。",
+    "explanation": "對同樣三十度極角寬度，靠近極軸側的球帶周長較小，因此立體角較小。甲的全方位角立體角為二π乘（1−cos30°），乙為二π乘（cos60°−cos90°）。兩者光強既相同，立體角較大的乙即有較多分區流明。",
+    "optionExplanations": [
+      "相同角度差不等於相同球面區域。",
+      "靠近極軸的同寬球帶反而較小。",
+      "正確：將同一光強乘不同的球帶立體角。",
+      "燈具掛高不影響光源座標的分區光通量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE e-ILV：luminous flux；方向光強與立體角的積分",
+        "url": "https://cie.co.at/eilvterm/17-21-039"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3782",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3782,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／區域相加與角域覆蓋",
+    "question": "配光報告列出三個互不重疊區的流明 450、260、90 lm，已知仍有一個區未列。關於前三區之和，何者合理？",
+    "options": [
+      "可直接標 800 lm 為整燈完整光通量",
+      "應把三區取平均 267 lm 才能一起報",
+      "可直接標 800 cd 為整燈峰值光強",
+      "是已列區的 800 lm，小心不當作整燈值"
+    ],
+    "answer": 3,
+    "solution": "由於前三區不重疊，可以將已完成的三段流明相加，得八百流明。未列的第四區如有光輸出，整燈光通量會更大。這個合計可據實標註為已涵蓋的角域，不能用空缺資料假定整個球面已經積分。",
+    "explanation": "由於前三區不重疊，可以將已完成的三段流明相加，得八百流明。未列的第四區如有光輸出，整燈光通量會更大。這個合計可據實標註為已涵蓋的角域，不能用空缺資料假定整個球面已經積分。",
+    "optionExplanations": [
+      "第四區尚未說是零。",
+      "光通量可加，平均不是合計。",
+      "相加的是光通量，結果不是坎德拉。",
+      "正確：承認只涵蓋題設的三個區域。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE e-ILV：luminous flux；方向光強與立體角的積分",
+        "url": "https://cie.co.at/eilvterm/17-21-039"
+      },
+      {
+        "title": "IES 照明詞彙：zonal constant，區域平均光強換算分區流明",
+        "url": "https://ies.org/definitions/zonal-constant/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3783",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3783,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／巢狀統計範圍",
+    "question": "報告以向下軸為零度，列出 0°–30° 累計 280 lm、0°–60° 累計 700 lm、0°–90° 累計 950 lm。要列出中間 30°–60° 這一帶，應填多少？",
+    "options": [
+      "980 lm",
+      "420 lm",
+      "250 lm",
+      "700 lm"
+    ],
+    "answer": 1,
+    "solution": "報告的數列已按共同起點累計，零至六十度包含零至三十度。只要中間一帶，須由 700 扣去 280，得 420 lm。這是分區流明重整，在同一燈具方向與量測條件下以相減避免重複計入。",
+    "explanation": "報告的數列已按共同起點累計，零至六十度包含零至三十度。只要中間一帶，須由 700 扣去 280，得 420 lm。這是分區流明重整，在同一燈具方向與量測條件下以相減避免重複計入。",
+    "optionExplanations": [
+      "將有重疊的兩塊相加了。",
+      "正確：把前段從較大累計範圍扣除。",
+      "是較外側六十至九十度的差。",
+      "仍保留零至三十度的流明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE e-ILV：luminous flux；方向光強與立體角的積分",
+        "url": "https://cie.co.at/eilvterm/17-21-039"
+      },
+      {
+        "title": "IES 照明詞彙：zonal constant，區域平均光強換算分區流明",
+        "url": "https://ies.org/definitions/zonal-constant/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3784",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3784,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／量測資料的座標方向",
+    "question": "單側投光燈的配光非常不對稱。模型工作者把燈具繞其垂直軸轉 90°，但希望保留原配光呈現。應修改哪一項？",
+    "options": [
+      "把燈具資料改成全方位角的平均光強",
+      "對燈具的每個極角數值加 90°",
+      "在世界座標轉換中套用燈具方位角",
+      "把所有方向的光強一律乘 0.9"
+    ],
+    "answer": 2,
+    "solution": "繞垂直軸的轉向會將燈具局部配光轉到不同的世界方位。應保留原始燈具光度表，再把燈具的安裝方位反映到座標轉換；這種剛體旋轉並不改變各原方向的光強大小，也不等於把各極角統一增加九十度。",
+    "explanation": "繞垂直軸的轉向會將燈具局部配光轉到不同的世界方位。應保留原始燈具光度表，再把燈具的安裝方位反映到座標轉換；這種剛體旋轉並不改變各原方向的光強大小，也不等於把各極角統一增加九十度。",
+    "optionExplanations": [
+      "方位平均會抹掉需要保留的不對稱。",
+      "繞垂直軸影響方位，而非一律增加極角。",
+      "正確：局部配光維持，世界方向同步旋轉。",
+      "光度比例不隨單純剛體旋轉改變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：室內環境評估指南，燈具配光檔與照明模擬",
+        "url": "https://www.energy.gov/sites/default/files/2024-05/femp-energy-efficiency-indoor-environmental-quality-assessment-guide.pdf#page=18"
+      },
+      {
+        "title": "IES：Learn About IES Files，燈具光度資料、配光和使用限制",
+        "url": "https://ies.org/education/learn-about-ies-files/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3785",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3785,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／配光對稱性與單剖面",
+    "question": "某型壁洗燈只拿到一張穿過主光軸的光強剖面圖，沒有其他方位角資料，也不能假設旋轉對稱。可否用該單圖重建完整三維配光？",
+    "options": [
+      "不可，須取得其他方位或有根據的對稱條件",
+      "可以，將該剖面取反後即得到所有方位",
+      "不需要，配光與建築模型中的燈具方向無關",
+      "可以，完整剖面即包含所有方向"
+    ],
+    "answer": 0,
+    "solution": "一道剖面所呈現的是特定方向平面上的光強。對不保證旋轉對稱的燈具，其他方位可能有不同強度及峰值位置，故無法由單一平面確定完整三維資料。應取足夠的其他方位角資料，或引用經證明的對稱性再重建。",
+    "explanation": "一道剖面所呈現的是特定方向平面上的光強。對不保證旋轉對稱的燈具，其他方位可能有不同強度及峰值位置，故無法由單一平面確定完整三維資料。應取足夠的其他方位角資料，或引用經證明的對稱性再重建。",
+    "optionExplanations": [
+      "正確：需要其他角向資料或確實的對稱依據。",
+      "反射該剖面不能補足未知的非對稱方向。",
+      "燈具方向會改變建築空間中光度分布。",
+      "剖面只對應一組方位平面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：室內環境評估指南，燈具配光檔與照明模擬",
+        "url": "https://www.energy.gov/sites/default/files/2024-05/femp-energy-efficiency-indoor-environmental-quality-assessment-guide.pdf#page=18"
+      },
+      {
+        "title": "IES：Learn About IES Files，燈具光度資料、配光和使用限制",
+        "url": "https://ies.org/education/learn-about-ies-files/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3786",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3786,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／不同立體角的平均光強",
+    "question": "配光區甲占 0.20 sr，均勻 600 cd；相鄰不重疊的區乙占 0.60 sr，均勻 200 cd。合併區的立體角加權平均光強是多少？",
+    "options": [
+      "800 cd",
+      "240 cd",
+      "300 cd",
+      "400 cd"
+    ],
+    "answer": 2,
+    "solution": "甲與乙各有 120 lm，合計 240 lm。合併的區域覆蓋 0.80 sr，平均光強是分區合計光通量除以總立體角，因此為 240／0.80＝300 cd。兩區佔的球面比例不同，不能對兩個坎德拉數值取不加權平均。",
+    "explanation": "甲與乙各有 120 lm，合計 240 lm。合併的區域覆蓋 0.80 sr，平均光強是分區合計光通量除以總立體角，因此為 240／0.80＝300 cd。兩區佔的球面比例不同，不能對兩個坎德拉數值取不加權平均。",
+    "optionExplanations": [
+      "把兩個不同方向區域強度直接加在一起。",
+      "數字等於合計流明，不是平均坎德拉。",
+      "正確：用總流明除以總立體角。",
+      "未反映兩區立體角差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE e-ILV：luminous flux；方向光強與立體角的積分",
+        "url": "https://cie.co.at/eilvterm/17-21-039"
+      },
+      {
+        "title": "IES 照明詞彙：zonal constant，區域平均光強換算分區流明",
+        "url": "https://ies.org/definitions/zonal-constant/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3787",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3787,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／歸一光強的實值還原",
+    "question": "某廠另附一張已明示歸一化的角向表，某方向為 320 cd/klm，且明定分母是整燈出光。該產品在表所指的同一工況實測 2,500 lm，此方向光強為何？",
+    "options": [
+      "320 cd",
+      "800 cd",
+      "128 cd",
+      "800,000 cd"
+    ],
+    "answer": 1,
+    "solution": "這張表已明定光強以每千流明的整燈輸出表示。題目實測工況的二千五百流明應先換成二點五千流明，再乘表中的每千流明光強，得到八百坎德拉。若原檔是絕對光強，就不應再做這類乘算。",
+    "explanation": "這張表已明定光強以每千流明的整燈輸出表示。題目實測工況的二千五百流明應先換成二點五千流明，再乘表中的每千流明光強，得到八百坎德拉。若原檔是絕對光強，就不應再做這類乘算。",
+    "optionExplanations": [
+      "相當於假定整燈只有一千流明。",
+      "正確：三百二十乘二點五所得。",
+      "錯把歸一化的值除以輸出。",
+      "以流明的數字直接乘，漏轉為千流明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：室內環境評估指南，燈具配光檔與照明模擬",
+        "url": "https://www.energy.gov/sites/default/files/2024-05/femp-energy-efficiency-indoor-environmental-quality-assessment-guide.pdf#page=18"
+      },
+      {
+        "title": "IES：Learn About IES Files，燈具光度資料、配光和使用限制",
+        "url": "https://ies.org/education/learn-about-ies-files/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3788",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3788,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／表內乘數與避免重複校正",
+    "question": "某配光匯出資料的說明寫明角表須乘 1.25 才是實際 cd，軟體匯入報告已列此乘數套用。若原始該方向角表為 400，計算工作表應採何值？",
+    "options": [
+      "625 cd",
+      "400 cd",
+      "320 cd",
+      "500 cd"
+    ],
+    "answer": 3,
+    "solution": "依題目說明，原始值四百乘上一次比例係數一點二五即可得五百坎德拉。軟體已做這項換算，日後使用匯入後的數值時不再加乘。同一換算條件只套用一次，否則會把方向光強估高。",
+    "explanation": "依題目說明，原始值四百乘上一次比例係數一點二五即可得五百坎德拉。軟體已做這項換算，日後使用匯入後的數值時不再加乘。同一換算條件只套用一次，否則會把方向光強估高。",
+    "optionExplanations": [
+      "又對已換算的五百再乘一次。",
+      "當成原始表已是最後實值。",
+      "將應乘用的比例方向顛倒。",
+      "正確：該乘數套用一次後的角向實值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL Radiance：ies2rad 光度交換、燭光數據與定向基準",
+        "url": "https://radsite.lbl.gov/radiance/man_html/ies2rad.1.html"
+      },
+      {
+        "title": "IES：ANSI/IES LM-63-19(R25)，光度電子交換格式",
+        "url": "https://ies.org/products/approved-method-ies-standard-file-format-for-the-electronic-transfer-of-photometric-data-and-related-information/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3789",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3789,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／量測角表的行列對應",
+    "question": "本題一份簡化光度表明訂：每一列是一個方位角，列中的三值依極角 0°、30°、60° 排列。方位角 90° 那一列為 600、450、180 cd。指定方向（方位 90°、極角 60°）應取多少？",
+    "options": [
+      "600 cd",
+      "450 cd",
+      "180 cd",
+      "只能取全列平均 410 cd"
+    ],
+    "answer": 2,
+    "solution": "讀這張表應先找到題設的方位角九十度那一列，才沿該列的極角欄索引零、三十及六十度。所求是第三欄一百八十坎德拉。查詢一個特定方向，不必取整列平均，也不能混淆題設明列的兩種角度。",
+    "explanation": "讀這張表應先找到題設的方位角九十度那一列，才沿該列的極角欄索引零、三十及六十度。所求是第三欄一百八十坎德拉。查詢一個特定方向，不必取整列平均，也不能混淆題設明列的兩種角度。",
+    "optionExplanations": [
+      "這是指定方位下的極角零度值。",
+      "這是指定方位下的極角三十度值。",
+      "正確：指定的方位列與極角欄所交會。",
+      "全列平均不是特定角向值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL Radiance：ies2rad 光度交換、燭光數據與定向基準",
+        "url": "https://radsite.lbl.gov/radiance/man_html/ies2rad.1.html"
+      },
+      {
+        "title": "IES：ANSI/IES LM-63-19(R25)，光度電子交換格式",
+        "url": "https://ies.org/products/approved-method-ies-standard-file-format-for-the-electronic-transfer-of-photometric-data-and-related-information/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3790",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3790,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／角向插值假設",
+    "question": "同一方位剖面的 20°、40° 分別是 700、300 cd；沒有其他量測點。題設允許在兩角間用角度線性插值。25° 的估計光強為何？",
+    "options": [
+      "600 cd",
+      "500 cd",
+      "650 cd",
+      "400 cd"
+    ],
+    "answer": 0,
+    "solution": "二十五度位於區間自二十度起的五度處，占整段二十度的四分之一。套用題設線性規則，光強在四百坎德拉落差中自左端下降一百，故得到六百坎德拉。這是模型插值，不應標示成另一次直接量測。",
+    "explanation": "二十五度位於區間自二十度起的五度處，占整段二十度的四分之一。套用題設線性規則，光強在四百坎德拉落差中自左端下降一百，故得到六百坎德拉。這是模型插值，不應標示成另一次直接量測。",
+    "optionExplanations": [
+      "正確：從七百扣去落差的四分之一。",
+      "相當於取角區間中點三十度。",
+      "誤認二十五度僅為區間的八分之一。",
+      "取了整段落差本身而非插值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：室內環境評估指南，燈具配光檔與照明模擬",
+        "url": "https://www.energy.gov/sites/default/files/2024-05/femp-energy-efficiency-indoor-environmental-quality-assessment-guide.pdf#page=18"
+      },
+      {
+        "title": "IES：Learn About IES Files，燈具光度資料、配光和使用限制",
+        "url": "https://ies.org/education/learn-about-ies-files/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3791",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3791,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／座標不可識別與檔案匯入",
+    "question": "一個匯入工具只有光強數字，卻失去原始角度表與燈具的光度座標定義。若要把這些數字配回圖面中的照射方向，第一步應是什麼？",
+    "options": [
+      "一律假定等角並與最高強度對到正北",
+      "以原數列由大到小分派至角度",
+      "把每項均分在所有方位以維持整燈流明",
+      "找回含角向資料與定義的原始光度檔"
+    ],
+    "answer": 3,
+    "solution": "沒有角度表，原數列的每個位置不再有明確的幾何方向。方向索引和光度座標是配光資料可用的必要資訊；即使數字精確，也不能按大小恢復角度。應找回相應原始檔與角度定義，再把燈具本地座標連到安裝方向。",
+    "explanation": "沒有角度表，原數列的每個位置不再有明確的幾何方向。方向索引和光度座標是配光資料可用的必要資訊；即使數字精確，也不能按大小恢復角度。應找回相應原始檔與角度定義，再把燈具本地座標連到安裝方向。",
+    "optionExplanations": [
+      "等角和朝北都沒有題設依據。",
+      "把資料依大小重排會破壞原角向關聯。",
+      "均分不會復原已消失的定向資料。",
+      "正確：原始定義才可恢復數字和方向的對照。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL Radiance：ies2rad 光度交換、燭光數據與定向基準",
+        "url": "https://radsite.lbl.gov/radiance/man_html/ies2rad.1.html"
+      },
+      {
+        "title": "IES：ANSI/IES LM-63-19(R25)，光度電子交換格式",
+        "url": "https://ies.org/products/approved-method-ies-standard-file-format-for-the-electronic-transfer-of-photometric-data-and-related-information/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3792",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3792,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／絕對配光與亮度比例假設",
+    "question": "絕對光強的配光檔在一方向為 300 cd。低輸出模式總流明變成原本四成，另經量測確認整個角向形狀僅等比例縮小。符合該假設時，此方向光強是多少？",
+    "options": [
+      "300 cd",
+      "180 cd",
+      "120 cd",
+      "750 cd"
+    ],
+    "answer": 2,
+    "solution": "題幹已補足只有流明比不足以代表方向光強的限制：整個配光形狀在低輸出模式只按同一比例縮小。故該方向三百坎德拉乘以零點四等於一百二十坎德拉；如不同方向光度有不同變化，就不能用此單一係數。",
+    "explanation": "題幹已補足只有流明比不足以代表方向光強的限制：整個配光形狀在低輸出模式只按同一比例縮小。故該方向三百坎德拉乘以零點四等於一百二十坎德拉；如不同方向光度有不同變化，就不能用此單一係數。",
+    "optionExplanations": [
+      "無視已給的等比例縮小。",
+      "計的是減少的光強，不是低輸出值。",
+      "正確：低輸出模式保留四成的各方向光強。",
+      "相當於除以零點四，方向用反了。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：室內環境評估指南，燈具配光檔與照明模擬",
+        "url": "https://www.energy.gov/sites/default/files/2024-05/femp-energy-efficiency-indoor-environmental-quality-assessment-guide.pdf#page=18"
+      },
+      {
+        "title": "IES：Learn About IES Files，燈具光度資料、配光和使用限制",
+        "url": "https://ies.org/education/learn-about-ies-files/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3793",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3793,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／不等取樣步距與積分",
+    "question": "量測資料在接近光軸一帶每 2° 一個光強值，其他區域每 10° 一值。若把所有列值直接等權平均再乘總立體角，主要問題是什麼？",
+    "options": [
+      "會讓取樣密集區過度代表，應按各代表立體角積分",
+      "主要問題是分區不能使用流明作單位",
+      "只要原值為 cd，所有角度本來就應等權",
+      "平均每列會自動校正非等距量測"
+    ],
+    "answer": 0,
+    "solution": "取樣密集可能只是為了掌握快速變化，並不等於那批樣本占更大的實際球面區域。估算光通量要依每個方向樣本所代表的立體角做積分或數值加權；直接每筆等權平均會讓樣本數多的區域占不當比重。",
+    "explanation": "取樣密集可能只是為了掌握快速變化，並不等於那批樣本占更大的實際球面區域。估算光通量要依每個方向樣本所代表的立體角做積分或數值加權；直接每筆等權平均會讓樣本數多的區域占不當比重。",
+    "optionExplanations": [
+      "正確：以幾何代表範圍而非筆數決定權重。",
+      "分區光通量正是可用流明表示。",
+      "量值單位並不規定取樣權重。",
+      "等權平均無法自動反映各樣本代表角域。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE e-ILV：luminous flux；方向光強與立體角的積分",
+        "url": "https://cie.co.at/eilvterm/17-21-039"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3794",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3794,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／高角區的光通量比例",
+    "question": "以某燈具全光通量 2,400 lm 為分母，指定高角區域的積分為 180 lm。若僅問高角區占整燈輸出的百分比，應填多少？",
+    "options": [
+      "92.5%",
+      "7.5%",
+      "13.3%",
+      "0.075%"
+    ],
+    "answer": 1,
+    "solution": "指定角區比例是該區積分所得流明除以相同工況下的整燈流明。此題為 180／2,400＝0.075，也就是百分之七點五。這個比值僅說明光通量落在某個指定的角域，不等於只靠它就完成眩光或法規判定。",
+    "explanation": "指定角區比例是該區積分所得流明除以相同工況下的整燈流明。此題為 180／2,400＝0.075，也就是百分之七點五。這個比值僅說明光通量落在某個指定的角域，不等於只靠它就完成眩光或法規判定。",
+    "optionExplanations": [
+      "算成題設指定高角區以外的比例。",
+      "正確：指定區光通量占整燈的正確比例。",
+      "把大數與小數的關係或百分比尺度讀錯。",
+      "把分數直接寫成百分號，漏乘一百。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE e-ILV：luminous flux；方向光強與立體角的積分",
+        "url": "https://cie.co.at/eilvterm/17-21-039"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3795",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3795,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築照明／方位旋轉與光通量不變",
+    "question": "把燈具繞垂直軸旋轉 180°，沒有遮蔽物，燈具輸出不變。光度資料的前後兩個相反方位半區若都在同一向下半球，怎麼解讀？",
+    "options": [
+      "向下總流明不變；固定世界前後半區的分配可互換",
+      "前後半區一律各占一半，因為整燈輸出固定",
+      "向下總流明加倍，前後半區不變",
+      "向下總流明變零，因方位轉到背面"
+    ],
+    "answer": 0,
+    "solution": "垂直軸旋轉維持每道光線的上下極角，也不改其光強。因而整個向下半球的光通量不變；對固定在空間的前後半區而言，兩個相反方位旋轉後交換位置，原來不對稱的前後分配可能互換，不能由總流明不變推定各半區相同。",
+    "explanation": "垂直軸旋轉維持每道光線的上下極角，也不改其光強。因而整個向下半球的光通量不變；對固定在空間的前後半區而言，兩個相反方位旋轉後交換位置，原來不對稱的前後分配可能互換，不能由總流明不變推定各半區相同。",
+    "optionExplanations": [
+      "正確：保留向下角域總值，局部分配隨轉向。",
+      "總值固定不要求局部各半均分。",
+      "旋轉不會憑空增加出光。",
+      "水平轉向不使光束必定改向上。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE e-ILV：luminous flux；方向光強與立體角的積分",
+        "url": "https://cie.co.at/eilvterm/17-21-039"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4862",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4862,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜補辦不是設計合規豁免",
+    "question": "臺中一未得許可先行建造的私人建物，雖經工程師確認結構安全，實際使用仍不符合都市計畫分區規定。依補辦建築執照辦法第四條，何者正確？",
+    "options": [
+      "只要提出營建餘土流向資料，就可排除都市計畫限制",
+      "補辦不必檢查當時或現行法規是否符合",
+      "只要結構安全無虞，就可不受分區規定補辦",
+      "仍須符合都市計畫等法令"
+    ],
+    "answer": 3,
+    "solution": "第四條允許擅自建造的建築物補辦的前提是符合建築法、都市計畫法及相關法令。結構安全是建築審查的一部分，不會自行消除使用分區衝突；提交另一項附件也不能把整體合規要件改成只檢查其中一種。",
+    "explanation": "第四條允許擅自建造的建築物補辦的前提是符合建築法、都市計畫法及相關法令。結構安全是建築審查的一部分，不會自行消除使用分區衝突；提交另一項附件也不能把整體合規要件改成只檢查其中一種。",
+    "optionExplanations": [
+      "餘土資料屬申請書件，不會排除分區。",
+      "第四條明文要求規範符合。",
+      "安全結果與分區合法性各自判斷。",
+      "正確：都市計畫合規仍是補辦門檻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物補辦建築執照辦法；101/05/07 府授法規字第10100730311號令訂定發布；依第十條及地方制度法第三十二條，101/05/09 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物補辦建築執照辦法第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001333"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4863",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4863,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜已施作部分的施工紀錄",
+    "question": "臺中一擅自建造的建物要補辦執照，尚需為已完成部分製作施工報告書。沒有時間條件例外。依第五條，報告至少應敘明哪組資料？",
+    "options": [
+      "現行租賃契約、土地公告現值、使用人名冊",
+      "設計模型版本、外觀透視圖及申報人職稱",
+      "完工後房屋保險成本及未來維修預算",
+      "開工及各階段施作日期、營建賸餘土石方流向資料"
+    ],
+    "answer": 3,
+    "solution": "第五條第一項第一款對已施作部分要求施工報告書，用以說明施工實際過程及營建餘土的紀錄。條文關注已開工與各工程階段的施作日期、賸餘土石方流向，不是後續租賃、保險或設計美觀的資料，也不是只附一張完成照片。",
+    "explanation": "第五條第一項第一款對已施作部分要求施工報告書，用以說明施工實際過程及營建餘土的紀錄。條文關注已開工與各工程階段的施作日期、賸餘土石方流向，不是後續租賃、保險或設計美觀的資料，也不是只附一張完成照片。",
+    "optionExplanations": [
+      "租賃及土地價格資料不是施工紀錄。",
+      "設計行政資料不能替代施工事實紀錄。",
+      "維修經費與已施作日期及流向不同。",
+      "正確：兩類都出現在已施作部分的施工報告所需內容。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物補辦建築執照辦法；101/05/07 府授法規字第10100730311號令訂定發布；依第十條及地方制度法第三十二條，101/05/09 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物補辦建築執照辦法第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001333"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4864",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4864,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜原縣市不同的餘土附件切結例外",
+    "question": "臺中兩建物均於民國九十二年八月完成。甲在原臺中縣轄區，乙在原臺中市轄區；起造人都能以切結敘明完成日及餘土處理情形。只依補辦辦法第五條第二項，哪一棟可免申附餘土流向資料？",
+    "options": [
+      "僅乙可免",
+      "甲乙都不能免",
+      "僅甲可免",
+      "甲乙都可免"
+    ],
+    "answer": 0,
+    "solution": "第五條第二項把原臺中縣轄區的既成日期訂為九十二年五月十六日前，原臺中市轄區為同年十月九日前，符合者得以起造人所列事項的切結免附餘土流向資料。八月落在兩個日期之間，故原市乙符合，而原縣甲不符合。",
+    "explanation": "第五條第二項把原臺中縣轄區的既成日期訂為九十二年五月十六日前，原臺中市轄區為同年十月九日前，符合者得以起造人所列事項的切結免附餘土流向資料。八月落在兩個日期之間，故原市乙符合，而原縣甲不符合。",
+    "optionExplanations": [
+      "正確：同一完成月份在原市截止前但在原縣截止後。",
+      "原市乙八月早於十月截止，且切結前提具備。",
+      "把原縣市不同截止時點對調。",
+      "原縣甲八月已晚於五月截止。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物補辦建築執照辦法；101/05/07 府授法規字第10100730311號令訂定發布；依第十條及地方制度法第三十二條，101/05/09 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物補辦建築執照辦法第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001333"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4865",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4865,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜結構鑑定的出具名義",
+    "question": "臺中一補辦建造執照案已有部分結構完成，依法須檢附結構安全鑑定報告。申請人請一位開業技師個人出具，主張等同公會名義。僅問第五條第三項，何者正確？",
+    "options": [
+      "只要技師具執業資格，即可個人名義出具",
+      "只能由原監造建築師以個人名義出具",
+      "由條文列名的公會或學術研究機構出具",
+      "由施工廠商切結後可代替鑑定報告"
+    ],
+    "answer": 2,
+    "solution": "第五條第三項對補辦建造執照的結構安全鑑定報告，指定以建築師公會、相關專業技師公會或學術研究機構之名義出具。若由公會出具，另檢查主持鑑定者資格，這是另一層條件；個別技師可以有主持資格，但個人名義不能迴避機構出具的要求。",
+    "explanation": "第五條第三項對補辦建造執照的結構安全鑑定報告，指定以建築師公會、相關專業技師公會或學術研究機構之名義出具。若由公會出具，另檢查主持鑑定者資格，這是另一層條件；個別技師可以有主持資格，但個人名義不能迴避機構出具的要求。",
+    "optionExplanations": [
+      "個人執業資格不等同機構出具。",
+      "原監造身分不替代條文核可的出具名義。",
+      "正確：機構名義與主持者的資格分開規範。",
+      "施工切結不是依法應附鑑定報告。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物補辦建築執照辦法；101/05/07 府授法規字第10100730311號令訂定發布；依第十條及地方制度法第三十二條，101/05/09 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物補辦建築執照辦法第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001333"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4866",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4866,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜補照業務主管機關",
+    "question": "臺中某建物補照需要先整理地籍、分區與門牌資料。就建築物補辦建築執照辦法第二條，哪一單位是此辦法所定的主管機關？",
+    "options": [
+      "臺中市政府民政局",
+      "臺中市政府地政局",
+      "臺中市政府財政局",
+      "臺中市政府都市發展局"
+    ],
+    "answer": 3,
+    "solution": "第二條指定臺中市政府都市發展局為本辦法的主管機關。地籍圖、使用分區或門牌可能各有各的資料提供單位，但協助取得證明不等於主管補照。題目只問這部地方辦法的主管機關，也不表示資料備妥就會獲准。",
+    "explanation": "第二條指定臺中市政府都市發展局為本辦法的主管機關。地籍圖、使用分區或門牌可能各有各的資料提供單位，但協助取得證明不等於主管補照。題目只問這部地方辦法的主管機關，也不表示資料備妥就會獲准。",
+    "optionExplanations": [
+      "門牌相關協助不使民政局成為補照主管。",
+      "地籍相關業務不等於補照主管。",
+      "稅費證明不是判斷此辦法主管機關的依據。",
+      "正確：條文直接指定都發局。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物補辦建築執照辦法；101/05/07 府授法規字第10100730311號令訂定發布；依第十條及地方制度法第三十二條，101/05/09 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物補辦建築執照辦法第 2 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001333"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4867",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4867,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜完工案件補辦同時送件",
+    "question": "臺中一座已完工的擅自建造建物符合補辦建造執照基本範圍，業主打算先單獨送建照，數年後再申請補辦使照。依第六條何者正確？",
+    "options": [
+      "應同時申請補辦建照與使照",
+      "兩件程序相互獨立，任何時間申請均不受限制",
+      "已完工者只補建照即可，不需再補使照",
+      "應先完成使照登記才能申請建照"
+    ],
+    "answer": 0,
+    "solution": "第六條將已建造完成的案件納入同時申請規則，送補辦建造或雜項執照時，要一併提出補辦使用執照的申請。這是提出申請時的銜接要求，不表示兩執照必然同時核發，也不容許把使用執照的申請延後到任意時間。",
+    "explanation": "第六條將已建造完成的案件納入同時申請規則，送補辦建造或雜項執照時，要一併提出補辦使用執照的申請。這是提出申請時的銜接要求，不表示兩執照必然同時核發，也不容許把使用執照的申請延後到任意時間。",
+    "optionExplanations": [
+      "正確：同時申請是已完成建物的明定程序。",
+      "條文設有同時申請規則。",
+      "建照補辦不免使用執照補辦。",
+      "實質上不是先取得使照再申請建照。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物補辦建築執照辦法；101/05/07 府授法規字第10100730311號令訂定發布；依第十條及地方制度法第三十二條，101/05/09 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物補辦建築執照辦法第 6 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001333"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4868",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4868,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜未列設計圖的既成部分",
+    "question": "臺中一擅自建造補辦案早已施作一間突出棚架，該棚架未納入申請補辦設計圖說。只問第七條，何時須如何處理？",
+    "options": [
+      "補辦執照核發後再看看是否需要拆",
+      "只須在施工報告註明，不必清理",
+      "核發建造或雜項執照之前，由申請方自行拆除",
+      "即使未在設計圖，辦妥使照後當然取得合法地位"
+    ],
+    "answer": 2,
+    "solution": "第七條以補辦許可所送的設計圖說作為申請範圍的界線。若已施作部分沒有列入該圖說，應在核發建造執照或雜項執照前自行拆除，而不是等使用執照核發後，再選擇是否保留。施工報告的文字不能改變圖說納入範圍。",
+    "explanation": "第七條以補辦許可所送的設計圖說作為申請範圍的界線。若已施作部分沒有列入該圖說，應在核發建造執照或雜項執照前自行拆除，而不是等使用執照核發後，再選擇是否保留。施工報告的文字不能改變圖說納入範圍。",
+    "optionExplanations": [
+      "核發後才決定不符合明定時點。",
+      "附註不替代自行拆除。",
+      "正確：本條明定未列部分應在執照核發前自行拆除。",
+      "不在核定圖說並不因此當然合法。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物補辦建築執照辦法；101/05/07 府授法規字第10100730311號令訂定發布；依第十條及地方制度法第三十二條，101/05/09 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物補辦建築執照辦法第 7 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001333"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4869",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4869,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜已到屋頂的開工與勘驗例外",
+    "question": "臺中某補辦建照案結構體已建到屋頂版完成，與申請設計圖說相符，並提具證明安全的結構安全鑑定報告。依第八條可以免除哪些步驟？",
+    "options": [
+      "可免申報開工、勘驗及使用執照",
+      "免申報開工與勘驗，但不能據此免申請使照",
+      "僅可免使照申請，仍要申報開工與勘驗",
+      "只免勘驗，開工及其他程序一律不能免"
+    ],
+    "answer": 1,
+    "solution": "第八條一般仍要求補辦取得建造或雜項執照之後申報開工、勘驗、申請使用執照，但符合屋頂版已完成、圖說相符及有鑑定報告證明安全的例外，僅免開工與勘驗兩項。不能以已符合結構例外自動排除使用執照申請。",
+    "explanation": "第八條一般仍要求補辦取得建造或雜項執照之後申報開工、勘驗、申請使用執照，但符合屋頂版已完成、圖說相符及有鑑定報告證明安全的例外，僅免開工與勘驗兩項。不能以已符合結構例外自動排除使用執照申請。",
+    "optionExplanations": [
+      "把未列的使用執照程序也免除。",
+      "正確：例外只列明開工、勘驗。",
+      "正好顛倒了免除標的。",
+      "條文同時免開工和勘驗，不只勘驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物補辦建築執照辦法；101/05/07 府授法規字第10100730311號令訂定發布；依第十條及地方制度法第三十二條，101/05/09 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物補辦建築執照辦法第 8 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001333"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4870",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4870,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜建照圖審後的駁回起算",
+    "question": "臺中已完成建物補辦時已同時申請建照與使照，但自建造執照圖說審查完竣至今已七個月，仍未取得使照。只就第六條，都發局有何權限？",
+    "options": [
+      "不得駁回，因當初兩照同時申請已足",
+      "只有查到結構危險才能駁回",
+      "應從原建築完成日計一年，不看圖說審查日",
+      "得駁回；審完後超過六月未取得使照"
+    ],
+    "answer": 3,
+    "solution": "第六條但書的程序控制以建造執照圖說審查完竣作為起點。如果其後六個月內仍未補辦取得使用執照，都發局得駁回。題示七個月已過此界線，雖曾同時送件，但送出使用執照申請和實際取得使用執照不是同一事件。",
+    "explanation": "第六條但書的程序控制以建造執照圖說審查完竣作為起點。如果其後六個月內仍未補辦取得使用執照，都發局得駁回。題示七個月已過此界線，雖曾同時送件，但送出使用執照申請和實際取得使用執照不是同一事件。",
+    "optionExplanations": [
+      "提出申請不能取代實際取得。",
+      "本項程序不是以結構危險為唯一條件。",
+      "條文從圖說審查完竣起算而非舊建物完成。",
+      "正確：滿足六個月後仍未取得使照的得駁回事由。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物補辦建築執照辦法；101/05/07 府授法規字第10100730311號令訂定發布；依第十條及地方制度法第三十二條，101/05/09 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物補辦建築執照辦法第 6 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001333"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4871",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4871,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜補辦許可不銷除既有責任",
+    "question": "臺中某建物補照順利，起造人主張事後取得執照即可排除對先行建造的行政處罰。依補辦辦法第九條，何者正確？",
+    "options": [
+      "只有新任設計人須接受第八十六條處罰",
+      "補辦不排除建築法第八十六條處罰",
+      "取得執照後，先前的一切責任自動消失",
+      "只能對營造公司課予責任，起造人不受規定"
+    ],
+    "answer": 1,
+    "solution": "第九條仍要求起造人、使用人依建築法第八十六條規定處罰；原設計人、監造人與承造人的特定違規另循同法第八十五條。補辦處理建築物後續的許可狀態，而不會將本來未經許可先行建造的事實及其責任一筆勾銷。",
+    "explanation": "第九條仍要求起造人、使用人依建築法第八十六條規定處罰；原設計人、監造人與承造人的特定違規另循同法第八十五條。補辦處理建築物後續的許可狀態，而不會將本來未經許可先行建造的事實及其責任一筆勾銷。",
+    "optionExplanations": [
+      "第八十六條在本條指起造人、使用人。",
+      "正確：補辦與依法追究先前行為可並存。",
+      "沒有取得執照就全面取消行政責任的規定。",
+      "起造人明列於第九條。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物補辦建築執照辦法；101/05/07 府授法規字第10100730311號令訂定發布；依第十條及地方制度法第三十二條，101/05/09 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物補辦建築執照辦法第 9 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001333"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4872",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4872,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜早期未領建照建物的適用",
+    "question": "臺中一私人建物從未領建造執照，已由有效資料證明民國五十九年完成。僅就自治條例第三十七條第一項第一款的適用範圍判斷，何者正確？",
+    "options": [
+      "第一款只適用公有建築，本案不適用",
+      "必須在民國六十九年之後完工才符合",
+      "屬其範圍，可依規申請補發使照",
+      "因從未領建照，永遠不在第三十七條範圍"
+    ],
+    "answer": 2,
+    "solution": "第三十七條第一項就是針對未領建造執照的特定早期建築補申請使用執照，第一款涵蓋民國六十年十二月二十二日本法修正公布前已完成者。題示五十九年早於該日，符合此一門檻，但仍須備具後續申請文件及其他應符合要求。",
+    "explanation": "第三十七條第一項就是針對未領建造執照的特定早期建築補申請使用執照，第一款涵蓋民國六十年十二月二十二日本法修正公布前已完成者。題示五十九年早於該日，符合此一門檻，但仍須備具後續申請文件及其他應符合要求。",
+    "optionExplanations": [
+      "第一款沒有僅限公有建築的文字。",
+      "把早期適用門檻誤讀為較晚完成。",
+      "正確：完工時間早於第一款基準。",
+      "未領建照是本條所需辨識的背景，不是全面排除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；市府現行庫 112/03/31 府授法規字第1120085363號令修正公布，該次修正依附則及地方制度法第三十二條自 112/04/02 生效；所引條按現行編號。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 37 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4873",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4873,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜非都市早期路徑的用途排除",
+    "question": "臺中某無建照建物已完成於民國六十一年，不在都市計畫區。題示它屬供公眾使用建築，且不適用第三十七條第一項第一款。只依第二款能否納入？",
+    "options": [
+      "不能，因第二款只適用都市計畫區內",
+      "能，時點足夠早即可，不問用途",
+      "不能，第二款排除供公眾使用的建物",
+      "能，第二款只排公有，不排供公眾使用"
+    ],
+    "answer": 2,
+    "solution": "第三十七條第一項第二款除了完成日期及位於實施都市計畫外，還限定建物須非供公眾使用或公有。題目已有位址及時點資料，但屬供公眾使用類型，因此只看位置和落成時間仍不能適用第二款；第一款也由題幹排除。",
+    "explanation": "第三十七條第一項第二款除了完成日期及位於實施都市計畫外，還限定建物須非供公眾使用或公有。題目已有位址及時點資料，但屬供公眾使用類型，因此只看位置和落成時間仍不能適用第二款；第一款也由題幹排除。",
+    "optionExplanations": [
+      "第二款正是處理都市計畫外。",
+      "年分與分區不是全部要件。",
+      "正確：公眾使用是第二款的排除事項。",
+      "條文同時列供公眾使用及公有的排除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；市府現行庫 112/03/31 府授法規字第1120085363號令修正公布，該次修正依附則及地方制度法第三十二條自 112/04/02 生效；所引條按現行編號。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 37 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4874",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4874,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜未領建照補使照的現況圖組",
+    "question": "臺中一未領建照的早期建物符合第三十七條第一項，需補申請使用執照。就第二項第三款，哪組圖說正確？",
+    "options": [
+      "基地位置圖、地盤圖、建築物平面圖及立面圖",
+      "土地所有權狀、市價估價及建物新門牌",
+      "原建造執照及核准設計圖說",
+      "節能設計專篇和外牆材料送驗紀錄"
+    ],
+    "answer": 0,
+    "solution": "第三十七條第二項對從未領建造執照的早期建物，要求以位置、地盤、建物平面及立面等圖面建立案件的建築資訊。原領建造執照與核准設計圖屬第三十八條有舊建照的不同路徑，無法當成題示未曾領照時的指定圖組。",
+    "explanation": "第三十七條第二項對從未領建造執照的早期建物，要求以位置、地盤、建物平面及立面等圖面建立案件的建築資訊。原領建造執照與核准設計圖屬第三十八條有舊建照的不同路徑，無法當成題示未曾領照時的指定圖組。",
+    "optionExplanations": [
+      "正確：四種均明列於第二項第三款。",
+      "權利及價值資料並非本款圖組。",
+      "混用已持舊建造執照的申請路徑。",
+      "不是這類補使照所列的基本圖組。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；市府現行庫 112/03/31 府授法規字第1120085363號令修正公布，該次修正依附則及地方制度法第三十二條自 112/04/02 生效；所引條按現行編號。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 37 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4875",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4875,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜增改修能否併同申辦",
+    "question": "臺中一早期未領建照的建物符合第三十七條第一項，正準備補申請使用執照，另計畫依法申辦一處修建。只就第三十七條末項，何者正確？",
+    "options": [
+      "只能先取得補發使照，再另行啟動修建申請",
+      "增建才得併辦，修建不得",
+      "改建才是唯一可辦的項目",
+      "修建得併同補申請核發使用執照辦理"
+    ],
+    "answer": 3,
+    "solution": "第三十七條末項直接處理早期建物補申請使用執照時另有工程的情況，增建、改建、修建得併同辦理。本題問能否程序合併，不是在免除修建本身應作的專業簽證、設計與合規判斷，也沒有先補照數月才能申請的限制。",
+    "explanation": "第三十七條末項直接處理早期建物補申請使用執照時另有工程的情況，增建、改建、修建得併同辦理。本題問能否程序合併，不是在免除修建本身應作的專業簽證、設計與合規判斷，也沒有先補照數月才能申請的限制。",
+    "optionExplanations": [
+      "本條明文容許併同辦理。",
+      "修建也明列，不限增建。",
+      "並非只有改建可併辦。",
+      "正確：末項將修建與增改建一併列入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；市府現行庫 112/03/31 府授法規字第1120085363號令修正公布，該次修正依附則及地方制度法第三十二條自 112/04/02 生效；所引條按現行編號。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 37 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4876",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4876,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜舊建照無中間勘驗的證明",
+    "question": "臺中一建築在民國六十年十二月二十二日本法修正公布前已領建造執照，未曾辦理中間勘驗，現在依第三十八條補申請使照。就第一項第二款，應檢附哪一項？",
+    "options": [
+      "改附承造人當年出工證明即可",
+      "只需繳費，無須補交與中間勘驗有關的文件",
+      "未進行的中間勘驗可用空白勘驗表代替",
+      "建築師或專業工業技師出具的安全鑑定書"
+    ],
+    "answer": 3,
+    "solution": "第三十八條第一項第二款區分施工中有無辦理中間勘驗。有辦理者依規檢附勘驗紀錄；未辦理者須提出建築師或專業工業技師出具的安全鑑定書。題目限定文件選擇，並未認為選到鑑定書就可排除條文另訂的處罰。",
+    "explanation": "第三十八條第一項第二款區分施工中有無辦理中間勘驗。有辦理者依規檢附勘驗紀錄；未辦理者須提出建築師或專業工業技師出具的安全鑑定書。題目限定文件選擇，並未認為選到鑑定書就可排除條文另訂的處罰。",
+    "optionExplanations": [
+      "出工證明不是安全鑑定書。",
+      "規費不能取代本款所需文件。",
+      "空白紀錄不能證明原勘驗，亦非指定替代件。",
+      "正確：未辦中間勘驗者使用指定專業安全鑑定書。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；市府現行庫 112/03/31 府授法規字第1120085363號令修正公布，該次修正依附則及地方制度法第三十二條自 112/04/02 生效；所引條按現行編號。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 38 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4877",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4877,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜併變更起造人名義的權證",
+    "question": "臺中一早期已領舊建造執照的案件，依第三十八條補申請使照時，同時要變更起造人名義。只問第一項第三款，應附哪些額外文件？",
+    "options": [
+      "只有營造業聘僱名冊",
+      "只有申請人新的通訊地址",
+      "土地及房屋權利證明文件",
+      "只有申請人新舊印章各一枚"
+    ],
+    "answer": 2,
+    "solution": "第三十八條把同時變更起造人名義作為特定附件的觸發條件，要求土地與房屋權利證明。舊建照及核定圖說仍屬另一款的基本申請資料，印鑑、通訊地址或營造業資料則不能證明變更所涉及的兩類實體不動產權利。",
+    "explanation": "第三十八條把同時變更起造人名義作為特定附件的觸發條件，要求土地與房屋權利證明。舊建照及核定圖說仍屬另一款的基本申請資料，印鑑、通訊地址或營造業資料則不能證明變更所涉及的兩類實體不動產權利。",
+    "optionExplanations": [
+      "聘僱名冊與起造人權利不同。",
+      "地址只提供聯絡方式，並非權證。",
+      "正確：兩類權利證明都須附。",
+      "印章不替代實體權利證明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；市府現行庫 112/03/31 府授法規字第1120085363號令修正公布，該次修正依附則及地方制度法第三十二條自 112/04/02 生效；所引條按現行編號。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 38 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4878",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4878,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜既有部分違建的安全簽證",
+    "question": "臺中一早期建物依第三十七條補使照，其中部分屬違章。業主主張只要分列面積便可向都發局申請。依第三十九條，何者正確？",
+    "options": [
+      "把違建面積列明後即可認定所有部分合法",
+      "由管委會出具無意見函，可取代專業簽證",
+      "只要拆開地籍權狀便不必就安全簽證",
+      "先由建築師簽證不妨礙防火避難及消防設備使用安全"
+    ],
+    "answer": 3,
+    "solution": "第三十九條對部分違建的早期建物補申請使用執照設有先行簽證要求，建築師須確認該違建部分不妨礙其他部分的防火避難與消防設備使用安全後才能申請。都發局對違建部分另循違章建築規定辦理，沒有因本次簽證而改成合法的效果。",
+    "explanation": "第三十九條對部分違建的早期建物補申請使用執照設有先行簽證要求，建築師須確認該違建部分不妨礙其他部分的防火避難與消防設備使用安全後才能申請。都發局對違建部分另循違章建築規定辦理，沒有因本次簽證而改成合法的效果。",
+    "optionExplanations": [
+      "分列面積不能改變違建身分，也不替代簽證。",
+      "管委會不是本條所定的專業簽證人。",
+      "地籍文件不處理避難及消防設備安全。",
+      "正確：點出需先簽證、確認的是其他部分安全。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；市府現行庫 112/03/31 府授法規字第1120085363號令修正公布，該次修正依附則及地方制度法第三十二條自 112/04/02 生效；所引條按現行編號。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 39 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4879",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4879,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜增設設備免計的面積種類",
+    "question": "臺中一公眾使用的早期建物依第三十八條補使照，擬增設安全梯與昇降設備。只問第四十條末段允許免計之項目，何者正確？",
+    "options": [
+      "得直接刪除原建物使用面積的登記",
+      "得免計入建築面積",
+      "當然免計所有容積樓地板面積",
+      "當然免計土地登記的基地面積"
+    ],
+    "answer": 1,
+    "solution": "第四十條先規定供公眾使用建物的出入口、走廊與樓梯檢查，再對增設安全梯、昇降設備明定可免計入建築面積。這是一項建築面積的認列例外，不能逕將它擴張為所有樓地板、土地登記或原有建物面積的變更。",
+    "explanation": "第四十條先規定供公眾使用建物的出入口、走廊與樓梯檢查，再對增設安全梯、昇降設備明定可免計入建築面積。這是一項建築面積的認列例外，不能逕將它擴張為所有樓地板、土地登記或原有建物面積的變更。",
+    "optionExplanations": [
+      "條文不授權刪改原建物登記。",
+      "正確：條文用語是建築面積。",
+      "容積樓地板面積是另一項指標，非本句明文。",
+      "建築面積不能與基地登記面積互換。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；市府現行庫 112/03/31 府授法規字第1120085363號令修正公布，該次修正依附則及地方制度法第三十二條自 112/04/02 生效；所引條按現行編號。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 40 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4880",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4880,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜都市計畫發布前的既有許可",
+    "question": "臺中一早期建物正依第三十七條補申請使照，且在都市計畫發布以前已取得該用途的營利事業許可。只問第四十一條，何者正確？",
+    "options": [
+      "一律不受都市計畫法約束，連未取得營業許可者也一樣",
+      "題示符合該條用途規定的明文例外",
+      "例外只適用既有土地所有權狀，不看營利事業許可",
+      "必須在都市計畫發布後取得許可方符合例外"
+    ],
+    "answer": 1,
+    "solution": "第四十一條原則要求補申請使照的建築物用途符合都市計畫法及有關法令，但在都市計畫發布以前已取得營利事業許可的案件，明列不在此限。本題只限這項用途的法定例外，不等於補照免審，也不能把許可取得時點顛倒。",
+    "explanation": "第四十一條原則要求補申請使照的建築物用途符合都市計畫法及有關法令，但在都市計畫發布以前已取得營利事業許可的案件，明列不在此限。本題只限這項用途的法定例外，不等於補照免審，也不能把許可取得時點顛倒。",
+    "optionExplanations": [
+      "但書並非所有補照案件的通用豁免。",
+      "正確：發布前已取得特定許可，符合明文但書。",
+      "所有權狀無法替代營利事業許可。",
+      "本條比較的是發布以前而非以後。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；市府現行庫 112/03/31 府授法規字第1120085363號令修正公布，該次修正依附則及地方制度法第三十二條自 112/04/02 生效；所引條按現行編號。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 41 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4881",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4881,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜拆照可用測量成果圖作附件",
+    "question": "臺中一拆除執照申請已有建物現況彩照及合法證明，但沒有原始建築物平面圖。依第四十八條第一項第二款，何者是可替代的明文文件？",
+    "options": [
+      "鄰地所有權人提供的地籍位置手繪圖",
+      "建物水費繳款單",
+      "地政機關建物測量成果圖謄本",
+      "施工廠商的工程報價簡圖"
+    ],
+    "answer": 2,
+    "solution": "第四十八條第一項第二款對建築物圖面給兩種文件選項，可附建築物平面圖或地政機關建物測量成果圖謄本。題示原始平面圖無法提供，可用後者滿足這一款，但不表示已有外觀照片就免提供基本建物圖面，也不改變其他應附文件。",
+    "explanation": "第四十八條第一項第二款對建築物圖面給兩種文件選項，可附建築物平面圖或地政機關建物測量成果圖謄本。題示原始平面圖無法提供，可用後者滿足這一款，但不表示已有外觀照片就免提供基本建物圖面，也不改變其他應附文件。",
+    "optionExplanations": [
+      "鄰地手繪圖不是地政機關建物測量成果圖。",
+      "水費單不是建物圖面。",
+      "正確：地政建物測量成果圖謄本是明文替代件。",
+      "廠商報價不是正式測量成果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；市府現行庫 112/03/31 府授法規字第1120085363號令修正公布，該次修正依附則及地方制度法第三十二條自 112/04/02 生效；所引條按現行編號。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 48 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4882",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4882,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜道路占用附件適用限制",
+    "question": "臺中一拆照案施工依法不使用道路，主管機關要求核對附件。依第四十八條第一項第四款的文字，是否須附使用道路範圍？",
+    "options": [
+      "仍必須附，所有拆照都需繪使用道路範圍",
+      "不用，該款僅限使用道路的申請",
+      "不必送拆除執照申請，未用道路即排除",
+      "不需交其他文件，只須以口頭聲明不占道路"
+    ],
+    "answer": 1,
+    "solution": "第四十八條第一項第四款把使用道路範圍的附件標為限使用道路者，題意已明確排除使用。因而免附限用附件，但案件仍須循拆照程序提出平面圖或成果圖、現況照片等適用文件；不占道路並非免除全部的拆除執照申請。",
+    "explanation": "第四十八條第一項第四款把使用道路範圍的附件標為限使用道路者，題意已明確排除使用。因而免附限用附件，但案件仍須循拆照程序提出平面圖或成果圖、現況照片等適用文件；不占道路並非免除全部的拆除執照申請。",
+    "optionExplanations": [
+      "忽略明文限於使用道路者。",
+      "正確：本款附件只在有使用道路時適用。",
+      "免一項附件不是免執照。",
+      "不占道路不能取代其他法定書圖。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；市府現行庫 112/03/31 府授法規字第1120085363號令修正公布，該次修正依附則及地方制度法第三十二條自 112/04/02 生效；所引條按現行編號。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 48 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4883",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4883,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜施工計畫書可於開工檢附",
+    "question": "臺中一拆照申請已齊備其他適用文件，起造人詢問施工計畫書是否依法可以到開工時再附。依第四十八條第二項，何者正確？",
+    "options": [
+      "施工計畫書得於開工時檢附",
+      "所有適用文件均可拖到開工時才附",
+      "施工計畫書不可以開工時附，只能竣工時附",
+      "只要規模夠小，施工計畫書一律無須檢附"
+    ],
+    "answer": 0,
+    "solution": "第四十八條第一項將施工計畫書列為申請拆照的附件，同條第二項又就該份文件特別允許於開工時檢附。這個程序彈性只指施工計畫書，沒有把其他附件的時點全部改到開工，也不是給一項可以不做計畫書的概括豁免。",
+    "explanation": "第四十八條第一項將施工計畫書列為申請拆照的附件，同條第二項又就該份文件特別允許於開工時檢附。這個程序彈性只指施工計畫書，沒有把其他附件的時點全部改到開工，也不是給一項可以不做計畫書的概括豁免。",
+    "optionExplanations": [
+      "正確：第二項明示可於開工時檢附。",
+      "不能把單一附件例外推及全部。",
+      "條文的例外時點是開工而非竣工。",
+      "本條沒有一律免附的規模限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；市府現行庫 112/03/31 府授法規字第1120085363號令修正公布，該次修正依附則及地方制度法第三十二條自 112/04/02 生效；所引條按現行編號。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 48 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4884",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4884,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜拆照分開申請後兩段起算",
+    "question": "臺中某拆除執照未與建築執照併申請。只問第四十九條第一項，申報開工與申報竣工的起算時點及期間各為何？",
+    "options": [
+      "領得拆照後六個月報開工，開工後三個月報竣工",
+      "兩項都從領得拆照起算，各為六個月",
+      "領得拆照後三個月內申報開工，開工後六個月內申報竣工",
+      "兩項都從實際開工起算，各為三個月"
+    ],
+    "answer": 2,
+    "solution": "第四十九條第一項對分開申請的拆照設定不同里程碑，開工申報由領得拆除執照後起算三個月，竣工申報則從開工後起算六個月。這兩個起算事件不可合成一個，逾期未申報另有執照失效的法定效果。",
+    "explanation": "第四十九條第一項對分開申請的拆照設定不同里程碑，開工申報由領得拆除執照後起算三個月，竣工申報則從開工後起算六個月。這兩個起算事件不可合成一個，逾期未申報另有執照失效的法定效果。",
+    "optionExplanations": [
+      "把三個月與六個月倒置。",
+      "竣工時計不從領照直接起算。",
+      "正確：分別核對領照與開工兩個起點及期間。",
+      "開工申報有領照起算條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；市府現行庫 112/03/31 府授法規字第1120085363號令修正公布，該次修正依附則及地方制度法第三十二條自 112/04/02 生效；所引條按現行編號。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 49 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4885",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4885,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜拆除監督人變更須報備",
+    "question": "臺中建物拆除期間，原先負責法定監督的建築師因故更換。依第四十九條第二項，對人員異動應如何處理？",
+    "options": [
+      "向都發局報備",
+      "要到申請完竣證明時再由鄰戶追認",
+      "向地政事務所報請核定監督人",
+      "只在營造公司內部表單記一筆"
+    ],
+    "answer": 0,
+    "solution": "第四十九條第二項將拆除監督交由具法定身分的建築師，或營造業及其專任工程人員執行，並要求相關監督人員異動時向都發局報備。人員變動不能只作為工地內部行政紀錄，也不是由地政登記機關或鄰戶追認。",
+    "explanation": "第四十九條第二項將拆除監督交由具法定身分的建築師，或營造業及其專任工程人員執行，並要求相關監督人員異動時向都發局報備。人員變動不能只作為工地內部行政紀錄，也不是由地政登記機關或鄰戶追認。",
+    "optionExplanations": [
+      "正確：更換法定監督人須向都發局報備。",
+      "鄰戶追認沒有主管機關報備的效果。",
+      "地政事務所不是本條受理機關。",
+      "只有內部紀錄不符合報備。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；市府現行庫 112/03/31 府授法規字第1120085363號令修正公布，該次修正依附則及地方制度法第三十二條自 112/04/02 生效；所引條按現行編號。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 49 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4886",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4886,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜異位置的竣工證明併辦",
+    "question": "臺中一拆除執照併同建造執照申請，舊拆除建物與新建建物不坐落同一位置。依第四十九條第三項，得在何時一併辦拆除竣工證明？",
+    "options": [
+      "只可在拆除執照申請當日",
+      "申請使用執照時",
+      "建築線指定到期前",
+      "第一次申請土地鑑界時"
+    ],
+    "answer": 1,
+    "solution": "第四十九條第三項的併辦需要拆除執照已併同建築執照申請，且拆除建物與新建建物不位於同一位置。題設條件具備，因此申請使用執照時得併辦拆除竣工證明；不是辦鑑界、指定建築線或首次申請拆照時就預先認定完竣。",
+    "explanation": "第四十九條第三項的併辦需要拆除執照已併同建築執照申請，且拆除建物與新建建物不位於同一位置。題設條件具備，因此申請使用執照時得併辦拆除竣工證明；不是辦鑑界、指定建築線或首次申請拆照時就預先認定完竣。",
+    "optionExplanations": [
+      "拆照申請時尚非此處的完工證明程序。",
+      "正確：兩項前提具備，時點為申請使用執照。",
+      "建築線效期不是可併辦的判斷。",
+      "鑑界非第三項關聯程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；市府現行庫 112/03/31 府授法規字第1120085363號令修正公布，該次修正依附則及地方制度法第三十二條自 112/04/02 生效；所引條按現行編號。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 49 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4887",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4887,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜全部拆除免附圖種",
+    "question": "臺中某案已將建築物全部拆除並按規申請竣工證明。依第五十條第一款，明文哪類附件得免附？",
+    "options": [
+      "建物平面圖及立面圖",
+      "現地彩色照片",
+      "拆除期間監督證明",
+      "處理完成的營建餘土或建築廢棄物證明"
+    ],
+    "answer": 0,
+    "solution": "第五十條第一款要求建築物平面圖及立面圖，但至全部拆除者明定可免這兩類圖面。其他款另有現況照片、監督文件及相應的處理完成文件，並未因本款免圖而一律不用送。答題應辨認條文在哪一款給出特定免件。",
+    "explanation": "第五十條第一款要求建築物平面圖及立面圖，但至全部拆除者明定可免這兩類圖面。其他款另有現況照片、監督文件及相應的處理完成文件，並未因本款免圖而一律不用送。答題應辨認條文在哪一款給出特定免件。",
+    "optionExplanations": [
+      "正確：免件標在第一款圖面，不及於其他項目。",
+      "彩照另列第二款。",
+      "監督證明是第三款。",
+      "處理完成證明是第四款。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；市府現行庫 112/03/31 府授法規字第1120085363號令修正公布，該次修正依附則及地方制度法第三十二條自 112/04/02 生效；所引條按現行編號。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 50 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4888",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4888,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜拆除賸餘六層的鑑定出具者",
+    "question": "臺中一建物部分拆除後賸餘部分正好為六層，非供公眾使用。依第五十條第五款，該賸餘部分應附何種文件？",
+    "options": [
+      "建築師公會或相關專業技師公會出具的結構安全鑑定報告",
+      "只要非供公眾使用，完全不需安全證明",
+      "由營造公司以保證書替代全部安全文件",
+      "建築師個人出具結構安全證明便一定足夠"
+    ],
+    "answer": 0,
+    "solution": "第五十條第五款通常要求未全部拆除的賸餘部分由建築師出具結構安全證明，但六層以上或供公眾使用的案件要提高為公會出具的鑑定報告。題示剛好六層即達其一，即使非公眾使用也應依較高的文件要求。",
+    "explanation": "第五十條第五款通常要求未全部拆除的賸餘部分由建築師出具結構安全證明，但六層以上或供公眾使用的案件要提高為公會出具的鑑定報告。題示剛好六層即達其一，即使非公眾使用也應依較高的文件要求。",
+    "optionExplanations": [
+      "正確：六層已在以上範圍，須公會鑑定報告。",
+      "供公眾使用與六層是任一條件。",
+      "營造保證書不是公會鑑定。",
+      "沒有套用六層以上的但書。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；市府現行庫 112/03/31 府授法規字第1120085363號令修正公布，該次修正依附則及地方制度法第三十二條自 112/04/02 生效；所引條按現行編號。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 50 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4889",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4889,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市補照與拆除建管｜竣工處理證明的時間性",
+    "question": "臺中工地完成拆除，正式申請拆除竣工證明。附件目前只有清運契約，尚無建築廢棄物已處理的證明。依第五十條第四款應如何？",
+    "options": [
+      "清運契約就等同已處理完成，可免補",
+      "補餘土或建築廢棄物處理完成證明",
+      "拆除後現況照片足以取代廢棄物處理證明",
+      "施工前的廢棄物數量估算可取代完成證明"
+    ],
+    "answer": 1,
+    "solution": "第五十條第四款要求的是營建賸餘土石方或建築廢棄物的處理完成證明。清運契約可以證實雙方先前約定工作，但不能證明這批材料已照規定處理完成；拆除基地清空及環境照片同樣是另一項附件資訊，不能替代處理端紀錄。",
+    "explanation": "第五十條第四款要求的是營建賸餘土石方或建築廢棄物的處理完成證明。清運契約可以證實雙方先前約定工作，但不能證明這批材料已照規定處理完成；拆除基地清空及環境照片同樣是另一項附件資訊，不能替代處理端紀錄。",
+    "optionExplanations": [
+      "契約不能單獨證明履行完畢。",
+      "正確：條文重點是已實際完成處理的證明。",
+      "照片另有用途，不取代處理完成證明。",
+      "數量估算是預期，不是完成文件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；市府現行庫 112/03/31 府授法規字第1120085363號令修正公布，該次修正依附則及地方制度法第三十二條自 112/04/02 生效；所引條按現行編號。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 50 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4163",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4163,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜相對短縮及量測起點",
+    "question": "用兩條豎向桿件作教學模型，一條代表核心筒、一條代表周邊柱。兩者頂端都向下移動，能否就此認定這兩個代表端點沒有相對變形？",
+    "options": [
+      "不能，須比較同一時間與基準下各自的位移差",
+      "可以，兩構件都有相同樓層數即可保證等位移",
+      "不能，但差量必等於兩向下位移幅值的加總",
+      "可以，兩頂端方向相同表示差為零"
+    ],
+    "answer": 0,
+    "solution": "兩個端點同向移動只是符號一致，仍可能有不同的位移幅值。伸臂連結所見到的相對運動需要將兩邊都換成共同參考，依次序取差。這有別於每條構件對地量到的絕對移動；相同幾何高度也不會自動讓兩讀值一樣。",
+    "explanation": "兩個端點同向移動只是符號一致，仍可能有不同的位移幅值。伸臂連結所見到的相對運動需要將兩邊都換成共同參考，依次序取差。這有別於每條構件對地量到的絕對移動；相同幾何高度也不會自動讓兩讀值一樣。",
+    "optionExplanations": [
+      "正確：兩端差量需要保留各自大小及符號",
+      "設置高度不會決定兩邊實際縮短",
+      "同向移動的相對量不是兩幅值相加",
+      "相同方向下仍可有不同幅值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4164",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4164,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜相對短縮及量測起點",
+    "question": "假想核心筒與周邊柱在同一基準下，竣測頂端各下移 8 與 11 mm。若以下移為正且問周柱相對核心的量，何值？",
+    "options": [
+      "−3 mm",
+      "+11 mm",
+      "+19 mm",
+      "+3 mm"
+    ],
+    "answer": 3,
+    "solution": "同一坐標下周邊柱對核心的相對位移，就是周邊柱的十一毫米減核心的八毫米。所得正三表示周邊柱比較多下移。倘只報十一，則仍以固定參考測單一周柱；兩個下移值作算術總和也沒有回答它們之間的相對位置。",
+    "explanation": "同一坐標下周邊柱對核心的相對位移，就是周邊柱的十一毫米減核心的八毫米。所得正三表示周邊柱比較多下移。倘只報十一，則仍以固定參考測單一周柱；兩個下移值作算術總和也沒有回答它們之間的相對位置。",
+    "optionExplanations": [
+      "相減兩個測點的次序顛倒",
+      "只用周柱單點對原基準的資料",
+      "將同向位移相加而非取相對量",
+      "正確：按周柱減核心的次序取有號差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4165",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4165,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜相對短縮及量測起點",
+    "question": "一個假想雙柱模型在伸臂連結開始觀測前，周柱與核心的下移讀值已是 5、3 mm；開始後末次讀值 12、7 mm。以各構件開始時為新的配對基準，周柱相對核心的下移增量是多少？",
+    "options": [
+      "+7 mm",
+      "+5 mm",
+      "+3 mm",
+      "+2 mm"
+    ],
+    "answer": 2,
+    "solution": "兩條構件應先各向開始讀數取差，周柱為十二減五得七毫米，核心七減三得四毫米。差動增量是七減四等於正三。直接拿末次兩值相減會將連結啟用之前已形成的兩毫米差也算入，不符合題設的新觀測基準。",
+    "explanation": "兩條構件應先各向開始讀數取差，周柱為十二減五得七毫米，核心七減三得四毫米。差動增量是七減四等於正三。直接拿末次兩值相減會將連結啟用之前已形成的兩毫米差也算入，不符合題設的新觀測基準。",
+    "optionExplanations": [
+      "只計周柱自己的下移增量",
+      "是兩條末位置差，未扣初始差",
+      "正確：分別扣既有基準，再比較構件的增量",
+      "這是開始時已有的兩點差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4166",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4166,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜相對短縮及量測起點",
+    "question": "假想模型的兩條豎向桿件初始高度相同，理想豎向均勻壓縮應變大小各 450、550 με，考察高度 4 m。兩側無互相拘束時，軸縮量相差多少？",
+    "options": [
+      "0.40 mm",
+      "1.80 mm",
+      "2.20 mm",
+      "0.10 mm"
+    ],
+    "answer": 0,
+    "solution": "軸縮長度等於工程應變幅值乘初始考察長度。兩者的應變大小差一百微應變，乘四千毫米得到零點四毫米。這是題定相同有效高度且應變均勻的自由觀測，如果沿高應變有明顯變化，則需要按段計而非將單點代入整段。",
+    "explanation": "軸縮長度等於工程應變幅值乘初始考察長度。兩者的應變大小差一百微應變，乘四千毫米得到零點四毫米。這是題定相同有效高度且應變均勻的自由觀測，如果沿高應變有明顯變化，則需要按段計而非將單點代入整段。",
+    "optionExplanations": [
+      "正確：同長度乘帶對應的應變差",
+      "只是較小應變柱的全部軸縮",
+      "只是較大應變柱的全部軸縮",
+      "只取了微應變差後未乘長度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4167",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4167,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜相對短縮及量測起點",
+    "question": "假想核心與周柱沿高各兩段。第一段長 2 m，兩邊自由壓縮應變差（周柱減核心）100 με；第二段長 3 m，該差 −50 με。依帶號差逐段加總，周柱對核心的自由軸縮差為何？",
+    "options": [
+      "+0.05 mm",
+      "+0.35 mm",
+      "+0.20 mm",
+      "−0.15 mm"
+    ],
+    "answer": 0,
+    "solution": "各段材料差值可能不同方向，須先乘各段原長。第一段一百微應變乘兩千毫米得正零點二，第二段負五十乘三千得負零點一五，總和為正零點零五。不同長度不能將兩個應變差直接等權平均，也不能只看幅值忽略符號。",
+    "explanation": "各段材料差值可能不同方向，須先乘各段原長。第一段一百微應變乘兩千毫米得正零點二，第二段負五十乘三千得負零點一五，總和為正零點零五。不同長度不能將兩個應變差直接等權平均，也不能只看幅值忽略符號。",
+    "optionExplanations": [
+      "正確：各段按自己的長度與有號差相乘後合計",
+      "將第二段對應的反向差改取絕對值",
+      "只有第一段的貢獻",
+      "只有第二段的貢獻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4168",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4168,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜相對短縮及量測起點",
+    "question": "某研究的核心和周邊柱縮短紀錄，一支量到單一樓層的標距，另一支從基底量到較高層。能否直接用兩讀值做同層的相對縮短？",
+    "options": [
+      "可以，把較大讀值當高層位移代表整棟即可",
+      "不能，須先使兩個標距、端點及參考範圍對應",
+      "可以，因縮短皆用長度單位紀錄",
+      "不能，所以刪除任何未與另一邊等長的觀測"
+    ],
+    "answer": 1,
+    "solution": "單一樓層標距只表示該段的伸縮，從底層跨到更高處會累計其它區域的變動。兩筆原始資料自身可以有效，但若要求同樓層相對量，須先補對應的同端點資料或證實的轉換關係，不能只從毫米數直接相減就聲稱受到相同邊界。",
+    "explanation": "單一樓層標距只表示該段的伸縮，從底層跨到更高處會累計其它區域的變動。兩筆原始資料自身可以有效，但若要求同樓層相對量，須先補對應的同端點資料或證實的轉換關係，不能只從毫米數直接相減就聲稱受到相同邊界。",
+    "optionExplanations": [
+      "較大的位移也不是每層同一量",
+      "正確：須先對齊兩種不同覆蓋範圍的幾何定義",
+      "相同量綱未補齊測量範圍",
+      "不同範圍的資料仍可各自作原定用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4169",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4169,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜相對短縮及量測起點",
+    "question": "同一實驗的周柱自由縮短與核心簡圖上均指向下，但圖表把核心座標改為向上為正。未反算共同軸之前，可否將兩欄直接相減？",
+    "options": [
+      "可以，相減會自然消除任何座標符號差",
+      "可以，只要兩個量都為同單位即可取差",
+      "不可，應先把數字換到共同正向",
+      "不可，因此任何向上為正的紀錄都不應保存"
+    ],
+    "answer": 2,
+    "solution": "相對運動需要同一有號座標，否則一個負讀值可能只是另一組軸定義下同方向的實際移動。需先轉換兩個分量的正向後才使用減法。方向記法不同並不使原始資料失效，但其比較必須有可追溯的對應規則。",
+    "explanation": "相對運動需要同一有號座標，否則一個負讀值可能只是另一組軸定義下同方向的實際移動。需先轉換兩個分量的正向後才使用減法。方向記法不同並不使原始資料失效，但其比較必須有可追溯的對應規則。",
+    "optionExplanations": [
+      "若先用混合正軸相減可能把同向誤當反向",
+      "量綱相同不會修正座標符號",
+      "正確：正方向須先對齊再做物理差",
+      "向上為正本來就是合法規則之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4170",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4170,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜相對短縮及量測起點",
+    "question": "伸臂教學模型畫有連到核心的梁與周邊柱。若周柱和核心在未連結時有自由縮短差，連結後的實際兩軸位移可否不經分析直接沿用未連結時的兩讀值？",
+    "options": [
+      "可以，只要柱截面及軸力名義作用相同",
+      "可以，梁只承受自重，任何其他接點約束必為零",
+      "不可，連結會改變力與變形相容條件",
+      "不可，因此未連接前的量測沒有實驗用途"
+    ],
+    "answer": 2,
+    "solution": "未連結時兩邊可以按各自材料與載入自由移動，一旦形成力路，可能為了幾何相容而重新分攤作用力，也會改變各件最終的變形。若有已量的自由差，仍可作分析或比較輸入，但不能將它冒稱為已連結構造的直接量測。",
+    "explanation": "未連結時兩邊可以按各自材料與載入自由移動，一旦形成力路，可能為了幾何相容而重新分攤作用力，也會改變各件最終的變形。若有已量的自由差，仍可作分析或比較輸入，但不能將它冒稱為已連結構造的直接量測。",
+    "optionExplanations": [
+      "已填同一外力名義也不會排除分擔方式改變",
+      "接點可能傳遞額外作用而非只承重",
+      "正確：連結會在兩條原可獨立的路徑間導入力學相容",
+      "自由反應是合理的模型參考資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4171",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4171,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜理想連結反力與矩",
+    "question": "假想核心周柱連桿的有效垂向剛度為 4 kN/mm。題設同一方向的受限相對量為 1.5 mm，且此區間內從零量開始線性。連桿感應的作用量幅值為何？",
+    "options": [
+      "6.0 kN",
+      "0.375 kN",
+      "2.67 kN",
+      "4.0 kN"
+    ],
+    "answer": 0,
+    "solution": "題目已給這個理想連桿從零起算的關係，應以等效垂向剛度乘所限制方向的相對位移。四乘一點五得到六千牛頓。它是量測模型所定義的單一力分量，不能直接當成周柱的所有軸力，也不由此推出實際連結的承載上限。",
+    "explanation": "題目已給這個理想連桿從零起算的關係，應以等效垂向剛度乘所限制方向的相對位移。四乘一點五得到六千牛頓。它是量測模型所定義的單一力分量，不能直接當成周柱的所有軸力，也不由此推出實際連結的承載上限。",
+    "optionExplanations": [
+      "正確：模型力值直接由有效斜率乘相對位移",
+      "用位移除係數沒有得到力",
+      "將剛度除位移，量綱不符",
+      "只抄剛度的數字，缺位移乘項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4172",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4172,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜理想連結反力與矩",
+    "question": "假想核心和周柱原本自由軸縮差為 2.0 mm。教學中模擬一個只傳豎向力的連接，題定相對位置校正等效柔度總和 0.50 mm/kN。若連接恰要抵消這個差且線性，所需力幅值為何？",
+    "options": [
+      "4 kN",
+      "1 kN",
+      "0.25 kN",
+      "2 kN"
+    ],
+    "answer": 0,
+    "solution": "柔度寫的是每一千牛頓能使兩邊的相對位移改變多少毫米，所以若要抵消已知的兩毫米錯動，需用兩毫米除以零點五毫米每千牛頓。得到四千牛頓。這不是只依某一根構件的自由量來判定，而是在題指定相容模型中回算的力。",
+    "explanation": "柔度寫的是每一千牛頓能使兩邊的相對位移改變多少毫米，所以若要抵消已知的兩毫米錯動，需用兩毫米除以零點五毫米每千牛頓。得到四千牛頓。這不是只依某一根構件的自由量來判定，而是在題指定相容模型中回算的力。",
+    "optionExplanations": [
+      "正確：已給兩路合成柔度，按相對量除以柔度",
+      "將毫米量乘柔度，方向與量綱不符",
+      "把柔度與所需位移的順序顛倒",
+      "漏用已給系統柔度，直接重抄位移數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4173",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4173,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜理想連結反力與矩",
+    "question": "柱核心連結的教學簡圖上，周柱側受連桿上拉 +10 kN，核心側另有一個反作用力。若以向上為共同正軸且只問連桿兩端的內部交換力，核心側數值為何？",
+    "options": [
+      "−20 kN",
+      "−10 kN",
+      "+10 kN",
+      "0 kN"
+    ],
+    "answer": 1,
+    "solution": "題意的兩端力是在只傳該方向作用的連桿模型中交換的內力，不能把兩端畫成向同一側的外加載重。若周柱側受向上十千牛頓，核心側另一端受向下同量，因此用共同坐標記成負十。這不表示整根核心筒只承這一道力。",
+    "explanation": "題意的兩端力是在只傳該方向作用的連桿模型中交換的內力，不能把兩端畫成向同一側的外加載重。若周柱側受向上十千牛頓，核心側另一端受向下同量，因此用共同坐標記成負十。這不表示整根核心筒只承這一道力。",
+    "optionExplanations": [
+      "沒有理由把已知一道力再倍增",
+      "正確：傳入兩個構件的內部力等量反向",
+      "兩端方向不能都沿同一軸號",
+      "核心水平或其他自重不影響這組交換力方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4174",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4174,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜理想連結反力與矩",
+    "question": "假想核心伸臂模型兩端向相反的豎力幅值均 30 kN，兩作用線相距 6 m。其他反力不列入題定的這對力，關於這對力的力偶矩幅值為何？",
+    "options": [
+      "360 kN·m",
+      "0 kN·m",
+      "90 kN·m",
+      "180 kN·m"
+    ],
+    "answer": 3,
+    "solution": "兩豎力等量反向所以其合力是零，但作用線分隔六公尺，仍形成一對力偶。矩可拿其中一個力幅值三十乘完整作用線間距六，得到一百八十千牛頓公尺。若以中點取矩則要各乘半距後同號加總，答案一樣。",
+    "explanation": "兩豎力等量反向所以其合力是零，但作用線分隔六公尺，仍形成一對力偶。矩可拿其中一個力幅值三十乘完整作用線間距六，得到一百八十千牛頓公尺。若以中點取矩則要各乘半距後同號加總，答案一樣。",
+    "optionExplanations": [
+      "重複將兩力各乘一次全間距",
+      "零合力不等於零合矩",
+      "以半距計一道力而漏了另一道",
+      "正確：用一個力乘兩力間完整的垂直距離"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4175",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4175,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜理想連結反力與矩",
+    "question": "核心外伸梁的分析圖只列周柱的兩個豎向分力大小。若要比較其對核心轉角試算的影響，還缺哪一種幾何資訊？",
+    "options": [
+      "不用補，兩道反力幅值足以給出全部矩",
+      "力對核心參考線的力臂與方向",
+      "試算檔顏色及線型",
+      "只需柱截面圖的比例，不需要力作用線"
+    ],
+    "answer": 1,
+    "solution": "角度的模型通常還需依各作用線與參考點間的力臂求矩，再依轉動邊界和結構剛度估變形。已有兩力幅值並未給定它們的作用位置、方向或距離，因此不能從一欄力量直接改稱轉矩。先把自由體與參考軸附上會更清楚。",
+    "explanation": "角度的模型通常還需依各作用線與參考點間的力臂求矩，再依轉動邊界和結構剛度估變形。已有兩力幅值並未給定它們的作用位置、方向或距離，因此不能從一欄力量直接改稱轉矩。先把自由體與參考軸附上會更清楚。",
+    "optionExplanations": [
+      "只靠力的裸數並沒有長度維度",
+      "正確：需要有號力及幾何位置才可形成矩",
+      "圖樣樣式對力矩量綱無作用",
+      "截面尺度不能代替實際力線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4176",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4176,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜理想連結反力與矩",
+    "question": "假想核心連結兩根周柱沿 x 軸分列在 −4 m 與 +4 m，並有相同剛度。教學資料把兩根同時量讀的上向作用寫成 8、12 kN。問對核心軸位置的合矩大小，即同一平面中力臂有號相乘後合計的絕對值。",
+    "options": [
+      "32 kN·m",
+      "80 kN·m",
+      "16 kN·m",
+      "0 kN·m"
+    ],
+    "answer": 2,
+    "solution": "兩道力量都向上，但作用在核心的左右，對所取位置的矩符號反向。負側八乘負四給負三十二，正側十二乘正四給正四十八，合正十六千牛頓公尺。現有兩豎力也有非零合力，因此不是只由等幅反向力構成的純力偶。",
+    "explanation": "兩道力量都向上，但作用在核心的左右，對所取位置的矩符號反向。負側八乘負四給負三十二，正側十二乘正四給正四十八，合正十六千牛頓公尺。現有兩豎力也有非零合力，因此不是只由等幅反向力構成的純力偶。",
+    "optionExplanations": [
+      "用完整柱距乘兩力差，會多一倍",
+      "視成相同方向力矩而將兩幅值相加",
+      "正確：使用有號力臂並按實際分力合計",
+      "幾何對稱不代表兩支實測力量一樣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4177",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4177,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜理想連結反力與矩",
+    "question": "一個明訂兩根構件都線性、等位移並聯的豎向試模，周柱等效斜率 12 kN/mm、核心 8 kN/mm。共同接受總外力 10 kN 時，周柱分得多少？",
+    "options": [
+      "4 kN",
+      "5 kN",
+      "10 kN",
+      "6 kN"
+    ],
+    "answer": 3,
+    "solution": "在同位移並列的假想條件下，兩件各自按剛度乘同一縮短量來分擔力量。總斜率為二十千牛頓每毫米，周柱占十二除二十即六成，所以十的六成為六千牛頓。這個理想化只適用題定共同位移，不能假定任何遠端伸臂都使每段同量。",
+    "explanation": "在同位移並列的假想條件下，兩件各自按剛度乘同一縮短量來分擔力量。總斜率為二十千牛頓每毫米，周柱占十二除二十即六成，所以十的六成為六千牛頓。這個理想化只適用題定共同位移，不能假定任何遠端伸臂都使每段同量。",
+    "optionExplanations": [
+      "是較柔核心在此模型中分到的部分",
+      "等位移不會使不同斜率的載入必相等",
+      "忽略核心也具有題定非零的作用",
+      "正確：按各構件剛度在總剛度中的份額分配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4178",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4178,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜理想連結反力與矩",
+    "question": "研究者說同一伸臂構件有「豎向相容內力」以及「整棟承受的對外豎力」，兩欄可以不問自由體範圍便互相替代嗎？",
+    "options": [
+      "可以，局部作用值必等於所有樓層自重",
+      "可以，兩種力使用同一牛頓單位便等同",
+      "不能，先辨該力是局部交換還是外部合量",
+      "不能，因此模型中不可記錄任何一種內力"
+    ],
+    "answer": 2,
+    "solution": "跨構件的內部力可以在合併整體時彼此抵銷，而施加到外部的總載重仍會保留於整體平衡式。若先討論單一構件，這些內部交換也可能是它的外力項。必須明確說明分析邊界才能解讀欄位，不應因都以力表達便互換。",
+    "explanation": "跨構件的內部力可以在合併整體時彼此抵銷，而施加到外部的總載重仍會保留於整體平衡式。若先討論單一構件，這些內部交換也可能是它的外力項。必須明確說明分析邊界才能解讀欄位，不應因都以力表達便互換。",
+    "optionExplanations": [
+      "局部交換力不必等同總重量",
+      "量綱一致不等於同一受力項目",
+      "正確：截取不同範圍時，內外力分類可能不同",
+      "局部內力仍有計算及報表用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4179",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4179,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜量測邊界及比較證據",
+    "question": "伸臂連結構架的兩條豎向柱材在同時採相同高程測點。測得左、右兩個有號值分別下移 5 及 9 mm。若以等權平均描寫共同位置，另以右減左描寫差動，何者正確？",
+    "options": [
+      "共同下移 14 mm，右相對左多 4 mm",
+      "共同下移 4 mm，右相對左多 7 mm",
+      "共同下移 7 mm，右相對左少 4 mm",
+      "共同下移 7 mm，右相對左多 4 mm"
+    ],
+    "answer": 3,
+    "solution": "兩件下移量的等權平均由五加九除二，計七毫米。右邊的相對差要以右片九扣左片五，得正四毫米。共同量和差動量可從相同一組觀測獨立整理，不能直接將數字相加後稱為共同位置，亦不應顛倒比較順序。",
+    "explanation": "兩件下移量的等權平均由五加九除二，計七毫米。右邊的相對差要以右片九扣左片五，得正四毫米。共同量和差動量可從相同一組觀測獨立整理，不能直接將數字相加後稱為共同位置，亦不應顛倒比較順序。",
+    "optionExplanations": [
+      "兩數合量不是平均",
+      "將兩種摘要的意義交換",
+      "將右減左的結果寫成左減右",
+      "正確：平均及右減左各依相應的題設定義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4180",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4180,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜量測邊界及比較證據",
+    "question": "伸臂課堂模型有兩個有號的相對讀值：未加側力前為 +1.2 mm，載到指定側力後成 −0.8 mm。若只報兩時點的差動變化，哪個值？",
+    "options": [
+      "−0.8 mm",
+      "−2.0 mm",
+      "−0.4 mm",
+      "+2.0 mm"
+    ],
+    "answer": 1,
+    "solution": "用末值扣初值，負零點八減正一點二得到負兩毫米。讀值跨越正負兩個方向，不能拿兩數絕對值先相減。末值只是以原零點衡量的位置，不是從第一時點開始真正經歷的變動。因此曲線應保留荷載前的初始讀值。",
+    "explanation": "用末值扣初值，負零點八減正一點二得到負兩毫米。讀值跨越正負兩個方向，不能拿兩數絕對值先相減。末值只是以原零點衡量的位置，不是從第一時點開始真正經歷的變動。因此曲線應保留荷載前的初始讀值。",
+    "optionExplanations": [
+      "是末時相對原基準的數值，不是兩次變化",
+      "正確：取末減初時保留原來正負記錄",
+      "將兩原值取幅值才相減，相反方向消失",
+      "把末減初的取值次序倒過來"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4181",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4181,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜量測邊界及比較證據",
+    "question": "一種實驗模型允許連結構件自由轉動，另一款模型為理想完全拘束。兩組若某部位位移相近，足以證明整個力路的內力都相同嗎？",
+    "options": [
+      "足夠；一次的位移會決定所有反力方向及幅值",
+      "足夠；同一張幾何圖上約束種類無妨",
+      "不足；因此兩組位移觀測都必然不可信",
+      "不足；同一位移摘要不能唯一確定各路徑所傳內力"
+    ],
+    "answer": 3,
+    "solution": "連結轉角條件會影響模型相容與力的分攤。即使某個所測位移點碰巧相近，也可能有其他相對轉角、受力分壓或軸力不同。報告可說明所測點的相似程度，若要確定完整內力分配，仍需相應量測、其他觀測點或驗證過的估算。",
+    "explanation": "連結轉角條件會影響模型相容與力的分攤。即使某個所測位移點碰巧相近，也可能有其他相對轉角、受力分壓或軸力不同。報告可說明所測點的相似程度，若要確定完整內力分配，仍需相應量測、其他觀測點或驗證過的估算。",
+    "optionExplanations": [
+      "單位移點不足以求正反力全分量",
+      "同外形仍可有不同轉動邊界",
+      "原始觀測依然有效，只是主張的範圍有限",
+      "正確：一個輸出不能取代整套內部力分布證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4182",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4182,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜量測邊界及比較證據",
+    "question": "原來的兩個實驗報不同粗細的核心與周柱，甲紀錄某點「相對位移」，乙只紀錄「該點對地位移」。為比對兩曲線，優先要補何事？",
+    "options": [
+      "只保留原點為零，其他差異不用說明",
+      "確認乙是否另有參考構件的同時段位移可算相對量",
+      "將乙的數值直接當甲的相對量便可對照",
+      "按兩模型照片比例改數字，不需查原始資料"
+    ],
+    "answer": 1,
+    "solution": "相對讀值是兩個測點或構件位置差，對地位移則只有一點相對固定環境。若乙缺少被比較的另一端，無法只憑名稱或數字完成相對化。應查乙的同期參考量並明示兩邊的方向。缺少資料時仍可分別報兩份資料的不同定義。",
+    "explanation": "相對讀值是兩個測點或構件位置差，對地位移則只有一點相對固定環境。若乙缺少被比較的另一端，無法只憑名稱或數字完成相對化。應查乙的同期參考量並明示兩邊的方向。缺少資料時仍可分別報兩份資料的不同定義。",
+    "optionExplanations": [
+      "兩條曲線即使都設定零起點仍可能範圍不同",
+      "正確：另有參考位置才可重建所需差",
+      "絕對與相對資料未必相同",
+      "照片比例不能恢復未測物理量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4183",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4183,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜量測邊界及比較證據",
+    "question": "假想某伸臂測試的角度前、後兩點分別 +1 與 +3 mrad，對應轉矩 8 與 14 kN·m。若定義區間斜率為矩增量除角增量，欲換為每弧度的單位，數值為何？",
+    "options": [
+      "3 kN·m/rad",
+      "7,000 kN·m/rad",
+      "3,000 kN·m/rad",
+      "約 4,667 kN·m/rad"
+    ],
+    "answer": 2,
+    "solution": "兩點的彎矩差六千牛頓公尺，角增量二毫弧度要先換成零點零零二弧度。相除得到三千千牛頓公尺每弧度。此欄與以毫弧度表示時的裸數三不同；若只用末矩除末角，又變成從零點到末點的另一種斜率。",
+    "explanation": "兩點的彎矩差六千牛頓公尺，角增量二毫弧度要先換成零點零零二弧度。相除得到三千千牛頓公尺每弧度。此欄與以毫弧度表示時的裸數三不同；若只用末矩除末角，又變成從零點到末點的另一種斜率。",
+    "optionExplanations": [
+      "此為每毫弧度的裸比值",
+      "分子誤用末點矩而未扣起始",
+      "正確：採矩及角的實際增量並對分母換單位",
+      "以末點接原點而非指定區間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4184",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4184,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜量測邊界及比較證據",
+    "question": "某篇實際研究比較核心、周柱及連結效應。新模型的高度、軸向剛度和邊界都不清楚。何種引述符合證據？",
+    "options": [
+      "因樣本不同，不應提原研究中對它自有試件所見的任何現象",
+      "據原研究解釋可能機制，不能把它的力與位移當新樣本已測",
+      "外形看似相同，故可忽略支承是否一致",
+      "同為伸臂便可照抄原先試算結論作數值驗證"
+    ],
+    "answer": 1,
+    "solution": "研究的模型與資料使用指定的幾何、材料及相容條件。它們可協助理解伸臂與豎向分擔的關聯，但若新構形的相對尺度或邊界仍不明，就沒有把原反應移植成新觀測的根據。報告應清楚指出模型來源和仍需獨立核對的內容。",
+    "explanation": "研究的模型與資料使用指定的幾何、材料及相容條件。它們可協助理解伸臂與豎向分擔的關聯，但若新構形的相對尺度或邊界仍不明，就沒有把原反應移植成新觀測的根據。報告應清楚指出模型來源和仍需獨立核對的內容。",
+    "optionExplanations": [
+      "可在範圍清楚時引用既有觀察",
+      "正確：引用機制不等於宣稱新件已有實測值",
+      "外觀相近不可能靠自己確認邊界",
+      "同系統名稱不能證明剛度與荷重條件一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4185",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4185,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜量測邊界及比較證據",
+    "question": "假想兩類伸臂分析都報「核心頂端位移下降 20%」。一組以未連結時 10 mm 作分母，另一組以 15 mm。相應減量各是多少？",
+    "options": [
+      "8 mm、12 mm",
+      "20 mm、20 mm",
+      "3 mm、2 mm",
+      "2 mm、3 mm"
+    ],
+    "answer": 3,
+    "solution": "相同比例可對應不同實體減量，須乘各自作為分母的基準值。百分之二十乘十毫米是兩毫米，乘十五是三毫米。相對比例不會直接告訴讀者較大的絕對差；若要報剩餘位移，還須拿原先變位減上述減量。",
+    "explanation": "相同比例可對應不同實體減量，須乘各自作為分母的基準值。百分之二十乘十毫米是兩毫米，乘十五是三毫米。相對比例不會直接告訴讀者較大的絕對差；若要報剩餘位移，還須拿原先變位減上述減量。",
+    "optionExplanations": [
+      "計算的是兩件各自的剩餘量",
+      "將百分數直接誤標為實體長度",
+      "把兩個基準與所對應減量對換",
+      "正確：兩份各按自己給出的起始基準換算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4186",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4186,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "伸臂構架柱核心軸縮相容｜量測邊界及比較證據",
+    "question": "一份核心周柱試驗用同時刻的幾個測點校準模型，復用同一批數據展示結果很接近。若要稱取得另一獨立對照，須做什麼？",
+    "options": [
+      "用未參與校準的讀值或另一次可追溯試驗比對",
+      "把已用的數據再畫一張圖即可得到獨立證據",
+      "用同一圖板的另一條座標線即可提供新試驗",
+      "將模型的預估號改成人工數字可作獨立樣本"
+    ],
+    "answer": 0,
+    "solution": "曾用來設定模型參數的原始讀值，可以評估模型是否能重現這些輸入，但和事先未採用的另一份證據不同。獨立對照應留出另外的測點、時段或另一可比較的實驗，並揭露有無先看到資料，而不能只把同一紀錄換格式後重複使用。",
+    "explanation": "曾用來設定模型參數的原始讀值，可以評估模型是否能重現這些輸入，但和事先未採用的另一份證據不同。獨立對照應留出另外的測點、時段或另一可比較的實驗，並揭露有無先看到資料，而不能只把同一紀錄換格式後重複使用。",
+    "optionExplanations": [
+      "正確：須避免用參與調參的同一證據冒充驗證",
+      "再繪並未增加新的資料",
+      "座標線不等同新的對照條件",
+      "人為改結果並非獨立實測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "The Structural Design of Tall and Special Buildings 作者原始研究：伸臂構架及核心周柱差異軸縮",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/tal.1701"
+      },
+      {
+        "title": "Construction and Building Materials 作者研究（2017）：高層複合柱的差異軸向縮短",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.091"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
