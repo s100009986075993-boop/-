@@ -7575,5 +7575,3705 @@ if (typeof originalBank !== "undefined" && originalBank.length === 16041) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4524",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4524,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：新增磚與舊地坪工序",
+    "question": "既有磁磚不准拆，旁邊是待收口的完成混凝土地面，設計採 Schluter RENO-RAMP 系列。宜選哪種工序對應型式？",
+    "options": [
+      "評估不帶磁磚埋入腳的改裝型 RAMP-K",
+      "兩款都需把既有磁磚整排先剔除，無選型差異",
+      "採標準型並將埋入腳直接放在舊磁磚可見面",
+      "採標準型並由低側硬推埋入腳進舊磁磚下方"
+    ],
+    "answer": 0,
+    "solution": "標準款靠穿孔腳埋入新磚底黏結層，已完成保留地坪不具同樣接合工序。原廠另有不帶埋入腳的改裝款用於這類相鄰既有地坪的界面。應先就兩側基面與剖面審查改裝款，不把可改裝當作不用核對相容與現況的通用允許。",
+    "explanation": "標準款靠穿孔腳埋入新磚底黏結層，已完成保留地坪不具同樣接合工序。原廠另有不帶埋入腳的改裝款用於這類相鄰既有地坪的界面。應先就兩側基面與剖面審查改裝款，不把可改裝當作不用核對相容與現況的通用允許。",
+    "optionExplanations": [
+      "正確：符合保留完成面的工序及原廠款別",
+      "無腳款本來就是用於免擾動的改裝情形",
+      "埋入腳露在磁磚面不是其指定位置",
+      "硬推既有黏結層未經批准且不符合工序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-RAMP 及 -K 工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-RAMP--K/p/RENO_RAMP?filterValues=%7B%22facets%22%3A%22false%22%7D&siteName=schluter.com&siteUid=schluter-us"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4525",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4525,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：可調臂作用界線",
+    "question": "磁磚側固定完成、另一側地材標高與預排有小差異，RENO-V 樣件有球槽式可調臂。哪一部分在此設計中用來配合低側高度？",
+    "options": [
+      "取下球槽，讓地材直接壓住固定腳作為斜面",
+      "可動斜臂調角，磁磚側埋入腳不動",
+      "用球槽把整排磁磚提高，斜臂角度不變",
+      "把砂漿內的埋入腳向上折成低側折邊"
+    ],
+    "answer": 1,
+    "solution": "原廠的剖面是兩部分分工。穿孔腳埋在較高磁磚的黏結層，活動臂可繞接點改變斜角去貼合旁邊地材。此調整不是磁磚完成標高的任意校正功能，也不是在黏結層內彎折埋入件；仍要核對選定型材與兩端條件相容。",
+    "explanation": "原廠的剖面是兩部分分工。穿孔腳埋在較高磁磚的黏結層，活動臂可繞接點改變斜角去貼合旁邊地材。此調整不是磁磚完成標高的任意校正功能，也不是在黏結層內彎折埋入件；仍要核對選定型材與兩端條件相容。",
+    "optionExplanations": [
+      "拆去活動接頭破壞原設計功能",
+      "正確：活動臂對應外側高度而埋腳維持設計方向",
+      "球槽不是調整已完成磁磚標高的工具",
+      "固定腳不是外側過渡面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-V 產品及工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-V/p/RENO_V"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4526",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4526,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：先補斜段空腔",
+    "question": "RENO-U 固定斜面型材做施工樣，固定腳上下黏結料已有包覆，但斜段下側留出連續空腔。哪項應作為補驗？",
+    "options": [
+      "用面層填縫深度代替斜面下方實際填實狀況",
+      "查斜面下空腔是否按工法填實，與埋腳另列",
+      "斜段看見空腔是原廠指定伸縮槽，不要填",
+      "埋腳包覆合格即可略過斜段下空腔"
+    ],
+    "answer": 1,
+    "solution": "該型材工法分別要求把斜面下方空腔填入黏結砂漿以及使穿孔埋入腳與磚邊有完整包覆支承。兩個部位從表面看都不顯眼，但其中一項已做不會使另一項自然完成。應從施工停檢或剖面留樣查驗斜段底部，不以表面填縫推論內部。",
+    "explanation": "該型材工法分別要求把斜面下方空腔填入黏結砂漿以及使穿孔埋入腳與磚邊有完整包覆支承。兩個部位從表面看都不顯眼，但其中一項已做不會使另一項自然完成。應從施工停檢或剖面留樣查驗斜段底部，不以表面填縫推論內部。",
+    "optionExplanations": [
+      "磚旁面縫與斜段下方空間不是同一部位",
+      "正確：準確辨認空腔與穿孔腳兩個區域",
+      "型錄要求填實，非保留作伸縮腔",
+      "埋腳合格不能證明斜段底填滿"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-U 型錄及工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-U/p/EU100"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4527",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4527,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：界面露頭量",
+    "question": "按專案把 RENO-V 型錄「齊平或約 1 mm 內微低、不得高出」寫成驗收帶 −1 至 0 mm。三處量到型材頂相對磁磚面：甲 −0.6、乙 +0.2、丙 −1.5 mm。哪處符合該專案帶？",
+    "options": [
+      "只有甲",
+      "乙與丙",
+      "甲與乙",
+      "甲與丙"
+    ],
+    "answer": 0,
+    "solution": "比較時先約定以磁磚面為零點，正值代表型材突出，負值代表內縮。甲低零點六在題定範圍內，乙是正突，丙向下超過一毫米。這是依專案明示的量測帶判定，沒有把原廠所寫約值解作所有工程一律適用的剛性允收標準。",
+    "explanation": "比較時先約定以磁磚面為零點，正值代表型材突出，負值代表內縮。甲低零點六在題定範圍內，乙是正突，丙向下超過一毫米。這是依專案明示的量測帶判定，沒有把原廠所寫約值解作所有工程一律適用的剛性允收標準。",
+    "optionExplanations": [
+      "正確：僅甲位在題設閉區間",
+      "乙丙分別越過正負兩側界線",
+      "乙雖小但屬凸出",
+      "丙內縮超過題設下限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-V 產品及工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-V/p/RENO_V"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4528",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4528,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：地毯端收容槽",
+    "question": "樣板指定 RENO-TK 接較低地毯，希望裸露地毯裁邊不直接外露。哪處要在剖面照查驗？",
+    "options": [
+      "地毯端是否蓋過高側磁磚完成面",
+      "地毯端是否進入高側砂漿內穿孔腳",
+      "地毯端是否以表面填縫替代藏入槽",
+      "地毯端是否進入斜翼下側的遮護槽"
+    ],
+    "answer": 3,
+    "solution": "此類型材在低側斜翼下設置保護及遮住地毯切邊的槽，與高側供固定的穿孔腳不同。收口應查看地毯端實際與遮護槽的位置關係，而非僅從正上方看沒有切線便判合格，也不可把地毯塞進高側磁磚黏結層。",
+    "explanation": "此類型材在低側斜翼下設置保護及遮住地毯切邊的槽，與高側供固定的穿孔腳不同。收口應查看地毯端實際與遮護槽的位置關係，而非僅從正上方看沒有切線便判合格，也不可把地毯塞進高側磁磚黏結層。",
+    "optionExplanations": [
+      "蓋過高側與設計交界用途不同",
+      "穿孔腳是型材在磁磚側的固定介面",
+      "表面填縫並非藏入地毯端的措施",
+      "正確：查的是原廠指定地毯收容部位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-TK 型錄及工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-TK/p/ETK125"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4529",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4529,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：剝離膜厚計入高度",
+    "question": "工地使用 RENO-U 與原廠地坪隔離膜並按其詳圖把膜置於穿孔腳之上。承商以磁磚標稱厚度直接確認型材，沒有把膜厚計入。如何補核？",
+    "options": [
+      "把膜厚視為落在腳下，不用核對圖實",
+      "不必計膜厚，門側收邊只用磁磚名義厚度",
+      "計入腳上膜厚，查磚面與型材剖面",
+      "將膜厚加到相鄰低側地板的採購厚度即可"
+    ],
+    "answer": 2,
+    "solution": "原廠資料表對此型材搭配隔離膜的做法，特別提醒選取高度時要計入跨在腳上的膜厚。在同一基準上膜位於腳與磁磚面之間，不能漏算或自動移到另一側。應回到實際圖樣畫出各層再查樣板，避免同一材料因被列兩次或完全不列而造成高度偏差。",
+    "explanation": "原廠資料表對此型材搭配隔離膜的做法，特別提醒選取高度時要計入跨在腳上的膜厚。在同一基準上膜位於腳與磁磚面之間，不能漏算或自動移到另一側。應回到實際圖樣畫出各層再查樣板，避免同一材料因被列兩次或完全不列而造成高度偏差。",
+    "optionExplanations": [
+      "擅改膜與埋腳在圖中的相對位置",
+      "漏計原廠明示的搭配層",
+      "正確：按實際相對位置把膜列入高側斷面",
+      "把高側斷面問題轉移到不相干的低側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 地坪型材資料表",
+        "url": "https://assets.schluter.com/asset/570120892212/document_fkpq5q8afd67l9f4unaspal14b/floor-profiles-data-sheet.pdf?content-disposition=inline#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4530",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4530,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：埋腳覆蓋停檢",
+    "question": "新作磁磚區試裝型材，砂漿只在穿孔腳下方，瓷磚邊上方未留足料，監造將入場抽查。何種驗收調整最合適？",
+    "options": [
+      "覆磚前查穿孔腳上方的砂漿包覆",
+      "保留腳上下空隙，表縫硬化後就會自動形成支承",
+      "用型材頂邊色差代替抽查砂漿覆蓋",
+      "只查看底部黏住，不需查磚邊下料床連續性"
+    ],
+    "answer": 0,
+    "solution": "穿孔腳下壓入黏結料是起始工序，鋪磚前仍要在腳上方補料，使穿孔區及緊鄰磚邊得到連續承托。表面填縫和顏色不是內部覆蓋的證據。趁施工仍可見時檢查，能避免完工後只剩外觀而無法確認這一層是否欠缺。",
+    "explanation": "穿孔腳下壓入黏結料是起始工序，鋪磚前仍要在腳上方補料，使穿孔區及緊鄰磚邊得到連續承托。表面填縫和顏色不是內部覆蓋的證據。趁施工仍可見時檢查，能避免完工後只剩外觀而無法確認這一層是否欠缺。",
+    "optionExplanations": [
+      "正確：完整對應上下埋置與磚邊支承",
+      "面縫硬化不會補滿其下未填區",
+      "色差沒有提供黏結層覆蓋資訊",
+      "只驗單面漏查原廠要求之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 地坪型材資料表",
+        "url": "https://assets.schluter.com/asset/570120892212/document_fkpq5q8afd67l9f4unaspal14b/floor-profiles-data-sheet.pdf?content-disposition=inline#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4531",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4531,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：斜段落地和抵鄰面",
+    "question": "同為 RENO-U，細部有「前尖落至水泥完成面」和「前尖抵相鄰薄地材」兩種。採購想只憑高側磁磚厚度讓兩詳圖通用。最恰當的覆核是什麼？",
+    "options": [
+      "在剖面確認前尖是落地或抵低側地材",
+      "把低側可見地材厚度全部算進磁磚黏結層",
+      "只確認磁磚背標厚度，無需查看低側構造",
+      "以斜面角度相同作為可無條件互換證據"
+    ],
+    "answer": 0,
+    "solution": "原廠說明固定斜面可接低側完成面，前緣如何碰到鄰材是實際剖面的一部分。若前尖落至基準面或與另材抵接，即使高側相同，低端的空隙及標高仍可能不同。確認範圍不能只看磁磚厚度，要依材料收頭位置和真實樣板檢驗。",
+    "explanation": "原廠說明固定斜面可接低側完成面，前緣如何碰到鄰材是實際剖面的一部分。若前尖落至基準面或與另材抵接，即使高側相同，低端的空隙及標高仍可能不同。確認範圍不能只看磁磚厚度，要依材料收頭位置和真實樣板檢驗。",
+    "optionExplanations": [
+      "正確：核對落點、低地材及完成面是直接證據",
+      "兩側材料厚度無法隨意移作高側黏結層",
+      "忽略了兩圖實際不相同的低端部分",
+      "相同斜角不足以證明兩端落點相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-U 型錄及工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-U/p/EU100"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4532",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4532,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：定位片與不鏽鋼變體",
+    "question": "原樣鋁質 RENO-TK 以整合定位翼留磚縫，改成不鏽鋼款後沒有同樣定位翼。應如何控制接縫？",
+    "options": [
+      "在磁磚上切出一條定位翼替代型材零件",
+      "沿用靠翼安裝法，把不同構造視為欠件",
+      "按不鏽鋼款另留指定磚旁間距",
+      "以鋼條與磁磚直接壓緊，取消所有磚旁縫"
+    ],
+    "answer": 2,
+    "solution": "同族型材的不同材質可能沒有同樣的整合定位零件。原廠對不鏽鋼款另指示要保留適當間距，因此不能因看不見定位翼就把磚壓緊，或判斷鋼件短少。驗收宜依本件實際款式查好接縫與操作方式，不以舊樣的配件數量替代材料版型。",
+    "explanation": "同族型材的不同材質可能沒有同樣的整合定位零件。原廠對不鏽鋼款另指示要保留適當間距，因此不能因看不見定位翼就把磚壓緊，或判斷鋼件短少。驗收宜依本件實際款式查好接縫與操作方式，不以舊樣的配件數量替代材料版型。",
+    "optionExplanations": [
+      "改造磁磚並非指示的補位方式",
+      "不存在的定位翼不是交貨短缺",
+      "正確：依不鏽鋼款實際說明控制間距",
+      "和說明中需留間距相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-TK 型錄及工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-TK/p/ETK125"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4533",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4533,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：填縫前防污染",
+    "question": "陽極處理鋁的斜條剛安裝，當日已有砂漿淺痕留在可見面。哪項安排與廠商收尾要點合適？",
+    "options": [
+      "把輕微殘料留下作為防滑加工的一部分",
+      "上色覆蓋砂漿，省掉可見面檢驗",
+      "趁施工階段依說明清除，不刮傷表面",
+      "等到砂漿全硬再以粗磨具統一刮除"
+    ],
+    "answer": 2,
+    "solution": "原廠對陽極處理表面特別提示需儘早除去黏結料或填縫料，處理用具也不能損傷表層。將砂漿留到硬化再粗磨會把清理問題變為飾面受傷風險。正確的收尾應辨別本來面層與殘料，清潔後再按已批准樣品對照外觀。",
+    "explanation": "原廠對陽極處理表面特別提示需儘早除去黏結料或填縫料，處理用具也不能損傷表層。將砂漿留到硬化再粗磨會把清理問題變為飾面受傷風險。正確的收尾應辨別本來面層與殘料，清潔後再按已批准樣品對照外觀。",
+    "optionExplanations": [
+      "殘料不是產品的防滑做法",
+      "掩蓋沒有解決隔離或污染問題",
+      "正確：完成指定時間點和不傷面的雙要求",
+      "粗磨和延後與面層保護相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-RAMP 及 -K 工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-RAMP--K/p/RENO_RAMP?filterValues=%7B%22facets%22%3A%22false%22%7D&siteName=schluter.com&siteUid=schluter-us"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4534",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4534,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：終端橫向對縫",
+    "question": "剖面圖要求型材與磁磚的縫在三個測點都落在 1.5–3 mm。實測依序 1.3、2.4、3.1 mm，班長以平均值為由申請全段合格。怎麼記錄？",
+    "options": [
+      "僅最中間測點不合格，兩端可判合格",
+      "總段不能判合格，至少兩處越過規定帶",
+      "平均落帶即可，全段合格",
+      "只第一測點不合格，其餘均合格"
+    ],
+    "answer": 1,
+    "solution": "規格已明寫各測點皆須落帶，不能用平均數抵銷兩端的相反偏差。第一處小於下限，末處大於上限，只有中間值符合。宜查型材線位、磚側排版是否漂移，並回報各處數據與測站，不能只留平均值讓後續看不出變化。",
+    "explanation": "規格已明寫各測點皆須落帶，不能用平均數抵銷兩端的相反偏差。第一處小於下限，末處大於上限，只有中間值符合。宜查型材線位、磚側排版是否漂移，並回報各處數據與測站，不能只留平均值讓後續看不出變化。",
+    "optionExplanations": [
+      "中點反而是唯一在範圍內的點",
+      "正確：首末兩個點分別越界",
+      "平均合格不代表各個測點合格",
+      "末點三點一毫米同樣越界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 地坪型材資料表",
+        "url": "https://assets.schluter.com/asset/570120892212/document_fkpq5q8afd67l9f4unaspal14b/floor-profiles-data-sheet.pdf?content-disposition=inline#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4535",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4535,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：重作黏結與污染面",
+    "question": "改裝用 RENO-RAMP-K 已搭配裸露混凝土，但樣板底面能拿起，留樣剖面見先前的防護紙仍在黏結界面內。怎麼辨識缺失？",
+    "options": [
+      "用鄰接地材牴住當固定，即使下方無連接也可",
+      "防護紙阻斷黏合；重做前核對接觸面",
+      "把防護紙當成原廠指定隔離膜，無需追溯",
+      "可見面水平即可交付，紙在內不影響黏著"
+    ],
+    "answer": 1,
+    "solution": "改裝款雖不帶埋入腳，仍是藉底部的黏結料與適當基面接合，不是靠自己重量坐在兩側。若施工保護紙夾在界面，真實作用面已不是已審查的基層，應查原因及恢復指定接合；外觀落位不等於內部黏結已形成。",
+    "explanation": "改裝款雖不帶埋入腳，仍是藉底部的黏結料與適當基面接合，不是靠自己重量坐在兩側。若施工保護紙夾在界面，真實作用面已不是已審查的基層，應查原因及恢復指定接合；外觀落位不等於內部黏結已形成。",
+    "optionExplanations": [
+      "側向抵住不替代底部黏結",
+      "正確：直接指向被隔開的黏結界面",
+      "保護紙未經列作該系統設計層",
+      "平整只是位置合格，非接合結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-RAMP 及 -K 工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-RAMP--K/p/RENO_RAMP?filterValues=%7B%22facets%22%3A%22false%22%7D&siteName=schluter.com&siteUid=schluter-us"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4536",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4536,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：球槽試動時點",
+    "question": "完成面兩側尚未定點，Reno-V 活動斜臂被材料包裝貼帶暫時綁定。工班想覆磚埋腳後才核對是否能碰低側。應如何排程？",
+    "options": [
+      "先讓穿孔腳完全被覆，最後再看有無相容的低側",
+      "只測名義磁磚長邊，不必試活動臂的傾角",
+      "先鎖定臂貼帶，以包裝姿態推定現場落點",
+      "先拆運輸貼帶，試臂端落位再作埋腳"
+    ],
+    "answer": 3,
+    "solution": "低側是由活動臂從球槽轉向以配合，包裝固定姿態不等於所需成品姿態。鋪磚是一個使埋入腳及周邊重新調整更困難的階段，仍可逆時先用等剖面樣材確認落點較可靠。這個查驗不是任意扳動已完成砂漿，而是避免到後段才發現型式不相容。",
+    "explanation": "低側是由活動臂從球槽轉向以配合，包裝固定姿態不等於所需成品姿態。鋪磚是一個使埋入腳及周邊重新調整更困難的階段，仍可逆時先用等剖面樣材確認落點較可靠。這個查驗不是任意扳動已完成砂漿，而是避免到後段才發現型式不相容。",
+    "optionExplanations": [
+      "把可先發現的干涉留到腳已不可見",
+      "材料長邊不能表達臂端低側剖面",
+      "暫時固定角與施工不能互推",
+      "正確：把可逆試配放在埋沒界面以前"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-V 產品及工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-V/p/RENO_V"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4537",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4537,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：相鄰地材替代審查",
+    "question": "原批准以 RENO-TK 接地毯，改版後低側變為硬質片材；設計要求原磁磚側不改，其餘尚未送樣。最合理的變更審查？",
+    "options": [
+      "重審低側是進槽或抵接，再核對兩端",
+      "將硬片以跟地毯相同方法硬塞，毋須查剖面",
+      "地材換名對任何收邊剖面不會有影響",
+      "只看原磁磚厚度相同，即延用地毯端槽"
+    ],
+    "answer": 0,
+    "solution": "原工法的斜翼下槽是為遮護地毯切邊而設，改為硬質薄片後，材料端部的形狀和與型材的接觸方式可能不同。即使磁磚面沒有修改，也應重新核對低側是否要藏槽、抵接或另選型式。不能把一側未改當成整個材料轉接節點可以免審。",
+    "explanation": "原工法的斜翼下槽是為遮護地毯切邊而設，改為硬質薄片後，材料端部的形狀和與型材的接觸方式可能不同。即使磁磚面沒有修改，也應重新核對低側是否要藏槽、抵接或另選型式。不能把一側未改當成整個材料轉接節點可以免審。",
+    "optionExplanations": [
+      "正確：分開檢查保留的高側及已變的低側",
+      "強迫壓入不是確認相容性的證據",
+      "替換地材正可能改端部處理需求",
+      "高側不變不說明低端收容合適"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-TK 型錄及工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-TK/p/ETK125"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4538",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4538,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：短榫是否為定位翼",
+    "question": "留樣照片看到型材有一個接近磚邊的小定位翼和一條較長、有梯形孔的臂。工班把兩者都寫成「定位控制接縫」。如何更正？",
+    "options": [
+      "小翼埋入砂漿固定，長孔腳露出來作磚縫",
+      "兩者功能相同，任何一條都可剪除",
+      "小翼留磚旁縫，長孔腳埋入黏結層作固定界面",
+      "兩者都是低地材接頭，與磁磚側無關"
+    ],
+    "answer": 2,
+    "solution": "原廠資料把靠磚的小型間距零件和下方的穿孔腳分開描述。前者有助於設定磁磚旁的留縫，後者需要在黏結砂漿裏作固定界面；把它們併成同一功能會讓放樣和停檢都無法辨認區域。收口圖應把兩件按所在高度與接觸部位分別標註。",
+    "explanation": "原廠資料把靠磚的小型間距零件和下方的穿孔腳分開描述。前者有助於設定磁磚旁的留縫，後者需要在黏結砂漿裏作固定界面；把它們併成同一功能會讓放樣和停檢都無法辨認區域。收口圖應把兩件按所在高度與接觸部位分別標註。",
+    "optionExplanations": [
+      "把固定件及定位翼的作用對調",
+      "可否裁掉不能以相似外形推定",
+      "正確：與兩部位的尺寸姿態和用途吻合",
+      "兩件皆位於高側節點相關位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-U 型錄及工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-U/p/EU100"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4539",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4539,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：圖實同一產品查驗",
+    "question": "低側案圖寫 RENO-V 可調，送審外觀照片只有一條金屬斜面，附件無剖面。怎麼判定不是把固定斜面當成同款？",
+    "options": [
+      "按圖名首字相同採購，不查低端節點",
+      "用斜面的表面顏色辨識是否可調",
+      "只拿一張產品完工照，即可認定可調",
+      "用剖面及實物查球槽與活動臂"
+    ],
+    "answer": 3,
+    "solution": "固定斜面和活動臂都有機會從上方看成單一條帶，且表面色澤相似，不能據此確定可調性。需要製品資料或實物剖面看見活動臂和接點，才能與指定功能比對。等到埋腳後才發現固定與活動型互換，就不是單純表色變更。",
+    "explanation": "固定斜面和活動臂都有機會從上方看成單一條帶，且表面色澤相似，不能據此確定可調性。需要製品資料或實物剖面看見活動臂和接點，才能與指定功能比對。等到埋腳後才發現固定與活動型互換，就不是單純表色變更。",
+    "optionExplanations": [
+      "系列同字頭不表示同操作功能",
+      "同一顏色可出現在不同結構",
+      "完工上視圖欠缺活動接點證據",
+      "正確：剖面足以辨別關鍵自由度及材料身份"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-V 產品及工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-V/p/RENO_V"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4540",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4540,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：清潔劑與表面款",
+    "question": "交付清潔計畫要對所有陽極處理鋁條長期用磨料恢復亮度。按 Schluter 保養資料哪項更正較妥？",
+    "options": [
+      "先將陽極飾層磨除，再按一般鋁清潔",
+      "依飾面選中性清潔方式，避免磨料",
+      "所有款一律用粗磨，越亮代表越符合原樣",
+      "只查填縫顏色，後續保養不必指定工具"
+    ],
+    "answer": 1,
+    "solution": "原廠建議定期採中性清潔方式，並對陽極鋁提出不應使用磨蝕性清潔品。飾面變亮不代表維持原本表層；不同材料的保養條件應按實際款別列入交付，不應把其他金屬材的拋整做法未經驗證就移用到陽極鋁上。",
+    "explanation": "原廠建議定期採中性清潔方式，並對陽極鋁提出不應使用磨蝕性清潔品。飾面變亮不代表維持原本表層；不同材料的保養條件應按實際款別列入交付，不應把其他金屬材的拋整做法未經驗證就移用到陽極鋁上。",
+    "optionExplanations": [
+      "移除指定飾層不屬日常保養",
+      "正確：同時符合定期清潔及陽極層限制",
+      "粗磨不代表恢復原表面",
+      "忽略了清潔方式會影響表面耐用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-RAMP 及 -K 工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-RAMP--K/p/RENO_RAMP?filterValues=%7B%22facets%22%3A%22false%22%7D&siteName=schluter.com&siteUid=schluter-us"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4541",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4541,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：牆邊留縫連續界面",
+    "question": "另一工班要把既有磁磚貼到密封的牆腳，金屬轉接型材正好碰終點；圖上另有既定牆面周邊接縫，須在此節點延續。最合適的施工核對項目為何？",
+    "options": [
+      "依專案細部確認端頭不跨填周邊縫，勿把一般收邊當成接縫系統",
+      "只在牆上做色線標註，型材端仍可用硬料填死",
+      "將轉接剖面圖未示的周邊縫視為已取消",
+      "將型材剖面中的磚旁縫直接等同牆面周邊縫，不必另看詳圖"
+    ],
+    "answer": 0,
+    "solution": "異材收邊資料說明一般磚邊型材與黏結地坪的接合，但題中的牆周邊縫是另一個已設計界面。轉接條到牆端時應保持該界面按專案作法延續，不能以一般的磚旁填縫說明取消其他接縫。現場要比對兩種詳圖並在遮蔽前查核端頭。",
+    "explanation": "異材收邊資料說明一般磚邊型材與黏結地坪的接合，但題中的牆周邊縫是另一個已設計界面。轉接條到牆端時應保持該界面按專案作法延續，不能以一般的磚旁填縫說明取消其他接縫。現場要比對兩種詳圖並在遮蔽前查核端頭。",
+    "optionExplanations": [
+      "正確：依題設確保兩種不同接縫各自保留",
+      "色線不能維持實際的構造分隔",
+      "不能由一般剖面未繪出即否決專案要求",
+      "兩種縫的位置和功能並不相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 地坪型材資料表",
+        "url": "https://assets.schluter.com/asset/570120892212/document_fkpq5q8afd67l9f4unaspal14b/floor-profiles-data-sheet.pdf?content-disposition=inline#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4542",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4542,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：材料單位換算",
+    "question": "英制型錄對 TK 地毯藏邊槽並列 1/4 in 與約 6 mm。設計師拿這兩個數據判定商品改版。較合理的查驗方式是什麼？",
+    "options": [
+      "相加成 12.35 mm，作為實際藏邊空間",
+      "認定已默改為兩種槽，不可用同型號",
+      "選較大數字一律放行厚邊地毯，不必試配",
+      "先理解為同一標示的近似換算，再以實物可容納條件查驗"
+    ],
+    "answer": 3,
+    "solution": "一吋等於二十五點四毫米，四分之一吋換算六點三五毫米，而資料同列約六毫米可能只是公英制表述取整。兩數近似並非足以確認版本有變，更不是兩段可用空間；要查是否容納指定地毯，仍取實際藏邊剖面和物料作樣板驗證。",
+    "explanation": "一吋等於二十五點四毫米，四分之一吋換算六點三五毫米，而資料同列約六毫米可能只是公英制表述取整。兩數近似並非足以確認版本有變，更不是兩段可用空間；要查是否容納指定地毯，仍取實際藏邊剖面和物料作樣板驗證。",
+    "optionExplanations": [
+      "兩數是描述單一槽的不同單位",
+      "小差可能單純來自公制取整",
+      "不能用較大標示保證材料一定裝得下",
+      "正確：區別近似換算與真正零件變更"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-TK 型錄及工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-TK/p/ETK125"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4543",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4543,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：軟硬界面標線",
+    "question": "原直線接縫需讓斜條名義中心與圖上基準一致。現況兩端中心均距基準 2 mm，同方向；中點距基準 7 mm 同方向。測量重點應放在哪項？",
+    "options": [
+      "只存在整段 2 mm 平行偏移，不需看線形",
+      "整條一律偏 7 mm，把兩端改填 7 mm",
+      "把問題定為截面高低差，只需再量高側磚標高",
+      "除整體偏移外，中點較兩端連線再偏 5 mm，需查線形"
+    ],
+    "answer": 3,
+    "solution": "若偏差在各測站相同才是整段平行位移。這裏兩端各二毫米，連線的中間位置仍應約二毫米；實測中點偏七毫米，有額外五毫米的彎曲或局部線位偏差。應確認測點基準同一，再留兩端與中間讀數，方可區分整體平移與局部線形。",
+    "explanation": "若偏差在各測站相同才是整段平行位移。這裏兩端各二毫米，連線的中間位置仍應約二毫米；實測中點偏七毫米，有額外五毫米的彎曲或局部線位偏差。應確認測點基準同一，再留兩端與中間讀數，方可區分整體平移與局部線形。",
+    "optionExplanations": [
+      "漏記中間額外偏差",
+      "把單點讀值覆蓋其餘真實紀錄",
+      "本題量的是平面線位不是完成面高程",
+      "正確：既辨認共同平移量也量化局部差值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-RAMP 及 -K 工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-RAMP--K/p/RENO_RAMP?filterValues=%7B%22facets%22%3A%22false%22%7D&siteName=schluter.com&siteUid=schluter-us"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4544",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4544,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：縮排與切端暴露",
+    "question": "型材端部裁切後緊接牆腳轉角，端面可能有毛邊，但量測斜面高度通過。應補哪項檢查？",
+    "options": [
+      "以型材全長公差替代與牆腳接合的局部查驗",
+      "高度通過代表端部必然安全，不另外檢查",
+      "另查裁切毛邊、收口及鄰材接觸",
+      "用面層清潔劑遮住毛邊，不再看切口"
+    ],
+    "answer": 2,
+    "solution": "沿全段完成面高度逐點測到合格，不代表裁切端面已整齊。切口接牆腳是局部節點，要針對端面形狀和鄰料貼合檢查，並用不損飾面的方式處理。若只保存出貨長度或一般外觀記錄，仍不能知道在實際收口縫有沒有突出毛邊。",
+    "explanation": "沿全段完成面高度逐點測到合格，不代表裁切端面已整齊。切口接牆腳是局部節點，要針對端面形狀和鄰料貼合檢查，並用不損飾面的方式處理。若只保存出貨長度或一般外觀記錄，仍不能知道在實際收口縫有沒有突出毛邊。",
+    "optionExplanations": [
+      "全長尺度不能代替牆腳局部幾何",
+      "完工高度不包含切口平整度",
+      "正確：直接補驗已知可能存在的局部切面問題",
+      "清潔劑無法消除切割毛邊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-RAMP 及 -K 工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-RAMP--K/p/RENO_RAMP?filterValues=%7B%22facets%22%3A%22false%22%7D&siteName=schluter.com&siteUid=schluter-us"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4545",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4545,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：地毯裁線備量",
+    "question": "低側地毯的完成線由放樣基準量到 905 mm，TK 樣板合格的端部實際須額外伸入槽 4 mm；素坯地毯這一向可用 932 mm。題設不另加鋸耗，裁後保留下多少素坯餘長？",
+    "options": [
+      "19 mm",
+      "27 mm",
+      "31 mm",
+      "23 mm"
+    ],
+    "answer": 3,
+    "solution": "地毯的可視完成線不等同實際裁線，還要留出藏入收口槽的那一段。此例按樣板多保留四毫米，成品裁長九百零九毫米；從素坯九百三十二毫米扣除，得到二十三毫米。藏邊量來自題設實物，不是把原廠槽的名義寬度強行當成實際插入量。",
+    "explanation": "地毯的可視完成線不等同實際裁線，還要留出藏入收口槽的那一段。此例按樣板多保留四毫米，成品裁長九百零九毫米；從素坯九百三十二毫米扣除，得到二十三毫米。藏邊量來自題設實物，不是把原廠槽的名義寬度強行當成實際插入量。",
+    "optionExplanations": [
+      "題目只需增加一次四毫米藏入餘量",
+      "直接扣可見完成線，漏掉藏入",
+      "把要伸入的長度誤作退回裁線",
+      "正確：先計藏入量再用素坯減成品"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-TK 型錄及工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-TK/p/ETK125"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4546",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4546,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：外露色碼的系統差",
+    "question": "同一施工工序已批准可調斜條的陽極鋁色樣。替代案提供另系列黃銅色的金屬條，形狀看似相同，但未見其調整構造。適當的審查方式？",
+    "options": [
+      "只要都是金屬便可沿用每項裝配及維護規範",
+      "調整功能與表面飾樣分開查驗",
+      "看到斜面外觀相似，就免比對系列的剖面",
+      "先核黃銅色相近，即代表活動構造和接口都相容"
+    ],
+    "answer": 1,
+    "solution": "色澤與調整機構是兩項不同性能，一個項目外觀相近不能據此核定另一項。型錄的陽極鋁可調款需要對照剖面及材料資料，而替代材料的表面保養或固定構造也可能不同。合適的等同性審查應將已核定樣與替代件逐項列，不能只從單一外觀推斷。",
+    "explanation": "色澤與調整機構是兩項不同性能，一個項目外觀相近不能據此核定另一項。型錄的陽極鋁可調款需要對照剖面及材料資料，而替代材料的表面保養或固定構造也可能不同。合適的等同性審查應將已核定樣與替代件逐項列，不能只從單一外觀推斷。",
+    "optionExplanations": [
+      "金屬材之間的面層和工序仍可能不同",
+      "正確：要求足以判別材料和活動界面的資料",
+      "斜面外觀不足以核對裝配構造",
+      "近似顏色不能證明球槽或活動臂存在"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-V 產品及工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-V/p/RENO_V"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4547",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4547,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：近端空隙的量測方向",
+    "question": "樣板要求 RENO-U 前尖抵接低側片材，現場拍到細縫。甲說是橫向未抵靠，乙說是型材底下垂直離地。最能先釐清的是什麼？",
+    "options": [
+      "將同一張由上俯拍的照片直接判定已完整承托",
+      "只量高側磚面標高改善低側縫隙判讀",
+      "分別記錄端尖與片材的平向距離及下側垂直空隙",
+      "只在斜面上量一條斜距，把結果同時當作兩種縫寬"
+    ],
+    "answer": 2,
+    "solution": "固定斜面低端可能在水平方向未抵到鄰材，也可能在垂直方向未落在指定的接觸面。兩種幾何的處理點不同，應以實樣截面和共同基準分方向記錄，而不是把一個投影影像或斜距當成兩種量。釐清後再按專案圖面核對真正需要處理的接點。",
+    "explanation": "固定斜面低端可能在水平方向未抵到鄰材，也可能在垂直方向未落在指定的接觸面。兩種幾何的處理點不同，應以實樣截面和共同基準分方向記錄，而不是把一個投影影像或斜距當成兩種量。釐清後再按專案圖面核對真正需要處理的接點。",
+    "optionExplanations": [
+      "俯視圖不會直接證明下方接觸",
+      "高側讀值未直接測到低側兩種空隙",
+      "正確：能把兩個可能成因分開查核",
+      "斜距無法同時表達兩個分量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-U 型錄及工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-U/p/EU100"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4548",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4548,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：覆蓋照片可追溯性",
+    "question": "鋪磚前雖有拍照，但影像只有砂漿桶和型材包裝，無法辨認哪一段腳已經覆蓋。停檢點宜留什麼紀錄？",
+    "options": [
+      "留具定位的鋪磚前覆料近照",
+      "保留同款材料袋即可，不需看任何工序",
+      "只以現場簽到時間推定每段覆料皆完成",
+      "補拍一張完工地面的遠照，可直接證明當時覆蓋"
+    ],
+    "answer": 0,
+    "solution": "原廠工序把壓入埋腳和鋪磚前補覆當成依序操作，查核照片應能看見正在檢驗的部位，並和段位連結。材料袋與人員時間只能證明部分背景，不能顯示各段砂漿是否完成。若已封閉又沒有證據，記錄應據實標明缺驗，不能把外觀照片補作施工證明。",
+    "explanation": "原廠工序把壓入埋腳和鋪磚前補覆當成依序操作，查核照片應能看見正在檢驗的部位，並和段位連結。材料袋與人員時間只能證明部分背景，不能顯示各段砂漿是否完成。若已封閉又沒有證據，記錄應據實標明缺驗，不能把外觀照片補作施工證明。",
+    "optionExplanations": [
+      "正確：具備可辨認的時間階段及實際部位",
+      "材料存在不表示在指定位置使用",
+      "簽到表不能證明每一段工法完整",
+      "完工外觀不能回溯已遮住的層次"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 地坪型材資料表",
+        "url": "https://assets.schluter.com/asset/570120892212/document_fkpq5q8afd67l9f4unaspal14b/floor-profiles-data-sheet.pdf?content-disposition=inline#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4549",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4549,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：有孔腳與活動節點填料",
+    "question": "工地收到歐規 RENO-V 同款產品說明，專案已確定是原廠列出的重負荷場合。班長說活動臂下空腔一律不得回填，否則看不出球槽。哪項回覆合理？",
+    "options": [
+      "所有場合都不填，能看到球槽就是完整工法",
+      "有孔腳覆料已做，斜臂底部必然同時填滿",
+      "將磚旁填縫剔除來產生回填空間",
+      "依重負荷工序檢查斜臂下方回填"
+    ],
+    "answer": 3,
+    "solution": "資料把活動臂調整與重負荷用途下的斜臂背面回填分為可同時成立的要求。應依專案已選條件留施工證據，分別看球槽配低側的設定以及斜段下的包覆。這只確認是否做到產品說明，不能以完成回填當成已證明任何交通荷載都適用。",
+    "explanation": "資料把活動臂調整與重負荷用途下的斜臂背面回填分為可同時成立的要求。應依專案已選條件留施工證據，分別看球槽配低側的設定以及斜段下的包覆。這只確認是否做到產品說明，不能以完成回填當成已證明任何交通荷載都適用。",
+    "optionExplanations": [
+      "與所給特定場合回填明示相反",
+      "有孔腳之下與斜臂空腔不同",
+      "磚旁接縫不是斜臂背面的填實區",
+      "正確：保留場合條件與兩界面分項控制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 歐洲 RENO-V 資料",
+        "url": "https://eu.schluter.com/en-DE/transition-profiles-276/e/20682/reno-v"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4550",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4550,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：施工方向與整段配合",
+    "question": "L 形高低地材交界的產品詳圖箭頭一直指向低側，工班轉九十度後保留了同一箭頭方向，造成第二段斜翼朝向磁磚高側。怎麼修正查驗？",
+    "options": [
+      "全圖只用一個固定平面方向作為型材正向",
+      "以型材長度一致判定轉角方向已對",
+      "分段核對局部剖面，斜翼各朝低側",
+      "第二段把埋腳與斜翼互換功能使用"
+    ],
+    "answer": 2,
+    "solution": "過渡型材的剖面方向取決於局部材料配置，而非圖紙上永遠往同一個方位。轉角時需將局部剖面與高側磁磚及低側材料重新連結，否則埋腳和斜段會掉到錯誤的一側。型材長或外貌相同並不能取代對局部方向的核對。",
+    "explanation": "過渡型材的剖面方向取決於局部材料配置，而非圖紙上永遠往同一個方位。轉角時需將局部剖面與高側磁磚及低側材料重新連結，否則埋腳和斜段會掉到錯誤的一側。型材長或外貌相同並不能取代對局部方向的核對。",
+    "optionExplanations": [
+      "轉角後全局方位與局部低側不一致",
+      "長度並不證明安裝方位",
+      "正確：高低側辨識正是部件方向依據",
+      "兩個部件功能不能互換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-V 產品及工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-V/p/RENO_V"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4551",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4551,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "異材地坪轉接：相鄰硬地材覆口跳差",
+    "question": "工地改變低側薄片排縫，斜條只有一個 30 mm 長的邊段下方恰好處於交叉縫，外觀直尺仍通過。哪個驗收安排較有意義？",
+    "options": [
+      "多填表面縫以遮蓋交會線，再免核對低側",
+      "抽查端部與交叉縫的局部支承接觸",
+      "只查最長直段，相鄰交叉縫可自動視為同樣",
+      "將薄片排縫與斜條驗收完全分離，不用比圖"
+    ],
+    "answer": 1,
+    "solution": "兩材料交界若與另一條排縫交會，局部剖面可能不同於長直段。外觀直尺檢查能量到上方姿態，但不必然解釋低端接觸是否在短段失去或發生邊緣空隙。查驗應對應現場排縫圖留點，特別核對端部和交會處，而非只抽取最容易達標的直段。",
+    "explanation": "兩材料交界若與另一條排縫交會，局部剖面可能不同於長直段。外觀直尺檢查能量到上方姿態，但不必然解釋低端接觸是否在短段失去或發生邊緣空隙。查驗應對應現場排縫圖留點，特別核對端部和交會處，而非只抽取最容易達標的直段。",
+    "optionExplanations": [
+      "表面遮縫不提供低側貼合的證據",
+      "正確：新增測站對應實際有差異的局部接點",
+      "典型直段結果不能直接涵蓋交會處",
+      "排縫會影響局部剖面相接條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 美國 RENO-U 型錄及工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Profiles/For-Floors/Sloped-Transitions/Schluter-RENO-U/p/EU100"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3476",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3476,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/明視量的報告界線",
+    "question": "夜間步道改燈後，兩方案使用同一套明視光度標定，測得鋪面平均輝度相同。若要用中間光度學評估周邊視野的辨識，還欠哪項關鍵資訊？",
+    "options": [
+      "兩款產品造型的視覺偏好",
+      "適應視野的輝度及其光譜資訊",
+      "鋪面照度計的整體數量",
+      "燈具金屬外殼的長度與重量"
+    ],
+    "answer": 1,
+    "solution": "明視輝度採明視光譜效率函數。中間光度模型還要知道視野適應狀態及光譜對明暗視的相對輸出，不能只用相同的明視平均值就斷言周邊辨識效果相同。這是量測界線的差異，也不是用模型取代現場測試。",
+    "explanation": "明視輝度採明視光譜效率函數。中間光度模型還要知道視野適應狀態及光譜對明暗視的相對輸出，不能只用相同的明視平均值就斷言周邊辨識效果相同。這是量測界線的差異，也不是用模型取代現場測試。",
+    "optionExplanations": [
+      "造型偏好與所求光度條件不同。",
+      "正確：可提供適應條件和光譜輸入。",
+      "增加照度計並不補入光譜和觀察視野。",
+      "機械資料不能求中間視覺的光譜權重。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE 257:2026：CIE 中間光度法在戶外照明之實務應用建議",
+        "url": "https://www.cie.co.at/publications/recommendations-practical-application-cie-system-mesopic-photometry-outdoor-lighting"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3477",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3477,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/S/P 分母與分子",
+    "question": "某夜間照明光源按暗視光度計得 1,050 lm，按明視光度計得 750 lm。以同一光源輸出為基準，它的暗視對明視比 S/P 為何？",
+    "options": [
+      "2.40",
+      "0.71",
+      "1.40",
+      "300"
+    ],
+    "answer": 2,
+    "solution": "光源的暗視對明視比是依各自光譜效率加權後，暗視光通量除以明視光通量。題示相除得到一點四，兩項都是光通量所以比值無因次。這個比值描述光譜特性，不能單獨用來指定某一位置的輝度或照明品質。",
+    "explanation": "光源的暗視對明視比是依各自光譜效率加權後，暗視光通量除以明視光通量。題示相除得到一點四，兩項都是光通量所以比值無因次。這個比值描述光譜特性，不能單獨用來指定某一位置的輝度或照明品質。",
+    "optionExplanations": [
+      "把兩者相加後除以明視量，多算了一個自身。",
+      "分子與分母的次序顛倒。",
+      "正確：暗視量除以明視量。",
+      "是兩量之差而非比值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE TN 005:2016：中間光度應用的光源性能與 S/P",
+        "url": "https://www.cie.co.at/publications/specifying-product-performance-mesopic-applications"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3478",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3478,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/混光比例試算",
+    "question": "同一觀察方向同時收到兩路獨立光：甲的明視輝度 0.30 cd/m²、S/P 為 1.0；乙的明視輝度 0.10 cd/m²、S/P 為 2.2。假設每一比值均適用各自到達的光，且光度可加，混合光的 S/P 為何？",
+    "options": [
+      "2.20",
+      "1.15",
+      "1.60",
+      "1.30"
+    ],
+    "answer": 3,
+    "solution": "先把每一路明視量乘自己的暗明視比，得到甲零點三零、乙零點二二。兩者合計暗視量零點五二，再除總明視量零點四零，所以混合比是一點三。不是直接對一點零及二點二平均，因為兩路明視貢獻不同。",
+    "explanation": "先把每一路明視量乘自己的暗明視比，得到甲零點三零、乙零點二二。兩者合計暗視量零點五二，再除總明視量零點四零，所以混合比是一點三。不是直接對一點零及二點二平均，因為兩路明視貢獻不同。",
+    "optionExplanations": [
+      "只用了第二路的光譜比。",
+      "未照兩路光度合計計算。",
+      "直接平均兩個比值，忽略明視貢獻不同。",
+      "正確：暗視輝度和除以明視輝度和。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE TN 005:2016：中間光度應用的光源性能與 S/P",
+        "url": "https://www.cie.co.at/publications/specifying-product-performance-mesopic-applications"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3479",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3479,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/反求暗視輝度",
+    "question": "某陰影觀察方向已用光譜算出明視輝度 0.24 cd/m²，同一方向到眼光的 S/P 為 1.75。它的暗視輝度為何？",
+    "options": [
+      "0.42 cd/m²",
+      "1.99 cd/m²",
+      "0.14 cd/m²",
+      "0.24 cd/m²"
+    ],
+    "answer": 0,
+    "solution": "此處比值適用到達眼睛的同一方向光，按照定義暗視輝度為明視輝度乘暗視對明視比。零點二四乘一點七五得到零點四二。這項乘法只換算到暗視加權，不表示實際觀察者已處在純暗視，更不是中間輝度的完整公式。",
+    "explanation": "此處比值適用到達眼睛的同一方向光，按照定義暗視輝度為明視輝度乘暗視對明視比。零點二四乘一點七五得到零點四二。這項乘法只換算到暗視加權，不表示實際觀察者已處在純暗視，更不是中間輝度的完整公式。",
+    "optionExplanations": [
+      "正確：代入同束光的比值相乘。",
+      "把輝度與無因次比相加沒有物理意義。",
+      "把乘法誤作除法。",
+      "明視輝度並不是換算後的暗視值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE TN 005:2016：中間光度應用的光源性能與 S/P",
+        "url": "https://www.cie.co.at/publications/specifying-product-performance-mesopic-applications"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3480",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3480,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/加權量而非實有光子",
+    "question": "同一盞外廊燈的暗視光通量報為 900 lm、明視為 600 lm。下列哪種解釋合適？",
+    "options": [
+      "兩欄以不同光譜效率評價同一輸出",
+      "燈具夜間會多產生 300 lm 的明視光",
+      "兩欄應相加作為燈具標準光通量",
+      "燈具實體電功率會因此變成一點五倍"
+    ],
+    "answer": 0,
+    "solution": "同一輻射光譜分別以暗視和明視效率計算，數值可不相同。這是人眼光譜權重的觀察模型，不是燈具把更多電能變成另一股光，也不是兩條能量可加總的獨立光路。比對產品資料時要明白欄位所用的觀察基準。",
+    "explanation": "同一輻射光譜分別以暗視和明視效率計算，數值可不相同。這是人眼光譜權重的觀察模型，不是燈具把更多電能變成另一股光，也不是兩條能量可加總的獨立光路。比對產品資料時要明白欄位所用的觀察基準。",
+    "optionExplanations": [
+      "正確：定義中使用不同光譜效率。",
+      "不同加權結果不是額外的明視光源。",
+      "相加會對同一束光計數兩次。",
+      "光度差不會改變產品耗電。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE TN 005:2016：中間光度應用的光源性能與 S/P",
+        "url": "https://www.cie.co.at/publications/specifying-product-performance-mesopic-applications"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3481",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3481,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/適應界域判讀",
+    "question": "依 CIE 191:2010 的非正軸作業分類，關注暗處、過渡區及高亮處的平均適應輝度分別為 0.002、0.20、8 cd/m²。哪些數值落在中間光度範圍？",
+    "options": [
+      "0.20 與 8",
+      "只有 0.20",
+      "只有 0.002",
+      "三者全是"
+    ],
+    "answer": 1,
+    "solution": "依題指定的非正軸適用範圍，平均適應輝度小於零點零零五屬暗視量，零點零零五到五屬中間量，高於五用明視量。因此題給三處只有零點二在中間，不是把一般照度值套入此界線，也不對所有視覺任務宣稱通用。",
+    "explanation": "依題指定的非正軸適用範圍，平均適應輝度小於零點零零五屬暗視量，零點零零五到五屬中間量，高於五用明視量。因此題給三處只有零點二在中間，不是把一般照度值套入此界線，也不對所有視覺任務宣稱通用。",
+    "optionExplanations": [
+      "八超過明視端界線。",
+      "正確：位於題指適應輝度區間。",
+      "該值比暗視與中間視覺界線還低。",
+      "題給三者分布在不同範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE 國際照明詞彙 17-21-035，CIE 191:2010 非正軸光度分類",
+        "url": "https://cie.co.at/eilvterm/17-21-035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3482",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3482,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/標準使用限制",
+    "question": "景觀照明顧問算出中間輝度較高，想把結果直接寫成「專案既有的明視輝度驗收門檻已通過」。合約並未允許換用指標。何者合適？",
+    "options": [
+      "依合約指定的明視基準驗收",
+      "將兩量平均後與合約值比較",
+      "以中間值直接抵明視要求",
+      "用 S/P 單值判斷合約"
+    ],
+    "answer": 0,
+    "solution": "中間模型與傳統明視量的定義和適用範圍不同。若合約要求按明視量測，就須依指定的儀器、位置與界線驗收；中間輝度可以另作分析，但不能在未經同意下換成合約證明，更不能直接與不同基準的門檻作混合判斷。",
+    "explanation": "中間模型與傳統明視量的定義和適用範圍不同。若合約要求按明視量測，就須依指定的儀器、位置與界線驗收；中間輝度可以另作分析，但不能在未經同意下換成合約證明，更不能直接與不同基準的門檻作混合判斷。",
+    "optionExplanations": [
+      "正確：維持合約及量測基準的一致。",
+      "不同基準的平均不是合約指定量。",
+      "混用度量會造成錯誤的合約判定。",
+      "比值不代表指定點的驗收量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE 257:2026：CIE 中間光度法在戶外照明之實務應用建議",
+        "url": "https://www.cie.co.at/publications/recommendations-practical-application-cie-system-mesopic-photometry-outdoor-lighting"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3483",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3483,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/入眼光譜與鋪面",
+    "question": "兩條試驗步道採同一燈具，其產品 S/P 相同，但一段鋪面對短波反射較弱。若要評估各段由鋪面回到眼睛的光度權重，哪項處理適當？",
+    "options": [
+      "使用燈具出廠耗電量換算",
+      "沿用燈具輸出比就會得到同一結果",
+      "只比較兩段鋪面的材料厚度",
+      "將鋪面後的反射光譜納入"
+    ],
+    "answer": 3,
+    "solution": "產品比值適用於原來的輸出光譜。鋪面若對不同波長有不同反射率，進到觀察者眼睛的光譜可能被重新分配。因此需要考慮光源、表面光譜反射與觀察幾何，或直接量到眼方向的光，而不是把燈具標稱比例推廣到每個點。",
+    "explanation": "產品比值適用於原來的輸出光譜。鋪面若對不同波長有不同反射率，進到觀察者眼睛的光譜可能被重新分配。因此需要考慮光源、表面光譜反射與觀察幾何，或直接量到眼方向的光，而不是把燈具標稱比例推廣到每個點。",
+    "optionExplanations": [
+      "電功率不是光譜比值。",
+      "未考慮中間表面的選擇性反射。",
+      "厚度不足以得出反射光的權重。",
+      "正確：取得較接近視覺所接收的光譜比例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA HRT-15-047（2015）第七章：夜間視覺光譜與中間光度原始試驗",
+        "url": "https://www.fhwa.dot.gov/publications/research/safety/15047/008.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3484",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3484,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/單位辨認",
+    "question": "照明圖上有四類資料。要依平均適應輝度決定中間光度法的適用範圍，應選哪一項作為檢核起點？",
+    "options": [
+      "路面水平照度 12 lx",
+      "燈具明視光通量 2,000 lm",
+      "適應視野平均輝度 0.70 cd/m²",
+      "燈具額定功率 36 W"
+    ],
+    "answer": 2,
+    "solution": "適應亮度反映觀察者朝其視野所接收的表面輝度，採坎德拉每平方公尺。水平照度是落在平面上的光通量面密度；燈具輸出流明和電輸入瓦數也不是觀察位置的輝度。題意要先辨認所引用範圍的物理量。",
+    "explanation": "適應亮度反映觀察者朝其視野所接收的表面輝度，採坎德拉每平方公尺。水平照度是落在平面上的光通量面密度；燈具輸出流明和電輸入瓦數也不是觀察位置的輝度。題意要先辨認所引用範圍的物理量。",
+    "optionExplanations": [
+      "照度與輝度的單位和幾何均不同。",
+      "額定光通量未指明照射和觀察條件。",
+      "正確：這是與適用範圍同基準的輝度量。",
+      "電功率不描述觀察者視野。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE 國際照明詞彙 17-21-035，CIE 191:2010 非正軸光度分類",
+        "url": "https://cie.co.at/eilvterm/17-21-035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3485",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3485,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/照明型錄兩個指標",
+    "question": "某燈具型錄只給色溫及一般明視光通量；多家試銷產品相同色溫。若希望補足中間光度比較所需的產品資料，應優先索取什麼？",
+    "options": [
+      "配光外觀照片及照度計品牌",
+      "同一輸出條件的 S/P 或光譜資料",
+      "相同色溫產品在相同點的重量",
+      "燈具外殼色差與平均反光率"
+    ],
+    "answer": 1,
+    "solution": "相關色溫描述色品位置接近的白光類型，不唯一決定整條光譜。需要適用於相同輸出條件的暗明視比，或具足夠解析的光譜以計算該比，再搭配實地適應輝度。型錄已有的明視光通量仍保留，不應用色溫代替比例。",
+    "explanation": "相關色溫描述色品位置接近的白光類型，不唯一決定整條光譜。需要適用於相同輸出條件的暗明視比，或具足夠解析的光譜以計算該比，再搭配實地適應輝度。型錄已有的明視光通量仍保留，不應用色溫代替比例。",
+    "optionExplanations": [
+      "照片與儀器品牌不能確定加權比。",
+      "正確：可直接取得或計算該產品的比值。",
+      "重量與暗明視加權無關。",
+      "外殼外觀不提供光源的光譜功率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE TN 005:2016：中間光度應用的光源性能與 S/P",
+        "url": "https://www.cie.co.at/publications/specifying-product-performance-mesopic-applications"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3486",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3486,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/觀察任務的角度",
+    "question": "夜間入口改造前，研究只記錄視線正中央的標誌閱讀時間。設計團隊想引用這批數據，主張側面邊緣障礙的發現表現也已驗證。何者恰當？",
+    "options": [
+      "可以，只要兩個目標都在同一建築上",
+      "可以，閱讀與側向察覺的視角需求相同",
+      "不足，改用日間相機飽和度就足夠",
+      "不足，應用適合的偏視角任務另測"
+    ],
+    "answer": 3,
+    "solution": "正視文字辨認和周邊目標發現會刺激不同視野位置，對目標大小、對比和適應條件的敏感性也不同。中間光度學所關注的任務不能由文字讀速直接替代；若目標是了解側向察覺，應設定相應視角與觀察條件測驗。",
+    "explanation": "正視文字辨認和周邊目標發現會刺激不同視野位置，對目標大小、對比和適應條件的敏感性也不同。中間光度學所關注的任務不能由文字讀速直接替代；若目標是了解側向察覺，應設定相應視角與觀察條件測驗。",
+    "optionExplanations": [
+      "同一建築不代表觀察任務相同。",
+      "兩個任務的視角及判準不同。",
+      "圖像飽和度不測人眼周邊辨識。",
+      "正確：試驗需對應主張的周邊視覺任務。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA HRT-15-047（2015）第七章：夜間視覺光譜與中間光度原始試驗",
+        "url": "https://www.fhwa.dot.gov/publications/research/safety/15047/008.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3487",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3487,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/調光後更新輸入",
+    "question": "某夜景燈具在低亮時改變了多通道的混光比例。若要以同一套中間光度程序比較不同調光時段，應怎麼做？",
+    "options": [
+      "只量測滿功率的 S/P，套用全時段",
+      "只用亮度旋鈕刻度當作 S/P",
+      "量測各主要設定的輝度及光譜",
+      "只記錄各時段的輸入電壓"
+    ],
+    "answer": 2,
+    "solution": "多通道照明調整時，光通量和光譜形狀都可能改變。滿功率的比值不必適用低功率時段，而且適應輝度也可能變。要合理比較，應取得主要運轉狀態的光譜及觀察輝度，讓各時段中間光度使用對應輸入。",
+    "explanation": "多通道照明調整時，光通量和光譜形狀都可能改變。滿功率的比值不必適用低功率時段，而且適應輝度也可能變。要合理比較，應取得主要運轉狀態的光譜及觀察輝度，讓各時段中間光度使用對應輸入。",
+    "optionExplanations": [
+      "未處理光譜隨設定不同而移動。",
+      "旋鈕刻度不是暗明視比例。",
+      "正確：讓光譜與適應輸入對應實際運轉。",
+      "單記電壓未提供光譜與視野亮度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE TN 005:2016：中間光度應用的光源性能與 S/P",
+        "url": "https://www.cie.co.at/publications/specifying-product-performance-mesopic-applications"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3488",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3488,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/干擾視野的對照",
+    "question": "步道點亮後，附近大型廣告螢幕剛好在第二晚亮起。測試者發現兩晚步道入口辨識成績不同，直接全部歸因於步道燈。主要缺失為何？",
+    "options": [
+      "只要測步道燈輸入瓦數，不必記錄周邊",
+      "把螢幕用電算作步道照明用電",
+      "沒把螢幕可能改變的視野適應與眩光分開",
+      "兩晚是在相同地方，不可能有干擾因素"
+    ],
+    "answer": 2,
+    "solution": "大面積亮源可能改變觀察視野的適應輝度，亦可能引進原來沒有的眩光。這些影響即使在步道燈設定相同也能改變觀察任務結果。要識別步道改造的效果，至少要安排可比較的周邊光源狀態或將該變因明確記錄。",
+    "explanation": "大面積亮源可能改變觀察視野的適應輝度，亦可能引進原來沒有的眩光。這些影響即使在步道燈設定相同也能改變觀察任務結果。要識別步道改造的效果，至少要安排可比較的周邊光源狀態或將該變因明確記錄。",
+    "optionExplanations": [
+      "輸入電功率不代表現場視野條件。",
+      "用電邊界不是此處辨識表現的因果問題。",
+      "正確：辨認夜間視覺試驗的相鄰光源變因。",
+      "同位置的周邊亮源仍可改變條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA HRT-15-047（2015）第七章：夜間視覺光譜與中間光度原始試驗",
+        "url": "https://www.fhwa.dot.gov/publications/research/safety/15047/008.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3489",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3489,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/反算混光條件",
+    "question": "一對光通道在同一方向各貢獻明視輝度，甲係數 S/P=1.0，乙=2.0。要使混光 S/P 恰為 1.4，乙應占合計明視輝度的多少？",
+    "options": [
+      "60%",
+      "20%",
+      "70%",
+      "40%"
+    ],
+    "answer": 3,
+    "solution": "設乙的明視貢獻比例為 x。甲比例為剩餘份額，暗明視比便為一乘甲的份額，加二乘乙的份額，即一加 x。目標一點四對應 x 等於百分之四十。這是光度的混合份額，不是兩光源電功率的分配。",
+    "explanation": "設乙的明視貢獻比例為 x。甲比例為剩餘份額，暗明視比便為一乘甲的份額，加二乘乙的份額，即一加 x。目標一點四對應 x 等於百分之四十。這是光度的混合份額，不是兩光源電功率的分配。",
+    "optionExplanations": [
+      "代入會得到一點六。",
+      "代入只會得到一點二。",
+      "不符合一加乙份額的等式。",
+      "正確：以明視加權求得乙的貢獻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE TN 005:2016：中間光度應用的光源性能與 S/P",
+        "url": "https://www.cie.co.at/publications/specifying-product-performance-mesopic-applications"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3490",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3490,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/模型尺度與取樣",
+    "question": "一張夜間輝度影像同時含行人主要觀察區與遠端空中標誌。分析者把整幅照片最亮一個像素直接取作平均適應輝度。何者正確？",
+    "options": [
+      "合理，夜間視野最亮處總是分析區",
+      "應先定義任務相關適應視野，再按方法取樣",
+      "將一個最高像素轉為照度即可",
+      "合理，最大輝度即代表視野平均"
+    ],
+    "answer": 1,
+    "solution": "適應輝度的評估需要按適用方法明確定義視野及觀看條件。最亮像素通常只代表某個小亮源，不等於該任務的平均適應量；相反地也不應直接把所有遠景一併採用。先訂觀察區域和採樣方法才能重現結果。",
+    "explanation": "適應輝度的評估需要按適用方法明確定義視野及觀看條件。最亮像素通常只代表某個小亮源，不等於該任務的平均適應量；相反地也不應直接把所有遠景一併採用。先訂觀察區域和採樣方法才能重現結果。",
+    "optionExplanations": [
+      "亮源位置不一定是任務相關區域。",
+      "正確：先立適應視野，再估其量值。",
+      "單位換算不能修正選樣錯誤。",
+      "最大值不等於指定範圍的平均。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE 257:2026：CIE 中間光度法在戶外照明之實務應用建議",
+        "url": "https://www.cie.co.at/publications/recommendations-practical-application-cie-system-mesopic-photometry-outdoor-lighting"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3491",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3491,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/進入暗區的適應歷程",
+    "question": "夜間步道某段測試安排一半受測者從很亮的入口立即進入，另一半已在較暗區停留一段時間。兩組都看同一目標。哪項紀錄最能釐清前置視覺條件的差異？",
+    "options": [
+      "記錄進場前亮度條件及適應經過時間",
+      "只記測量員使用的燈具型號",
+      "讓兩組以不同目標補足差異",
+      "只記終點同一數字的場地面積"
+    ],
+    "answer": 0,
+    "solution": "視覺適應會受到先前與當下的刺激影響。即使最後照度與目標相同，剛從明亮入口進入的人、已停留較暗環境的人，觀察初期仍可能有不同狀態。比較改燈前後時必須控制或記錄前置照明與經過時間，不宜只記最後的空間條件。",
+    "explanation": "視覺適應會受到先前與當下的刺激影響。即使最後照度與目標相同，剛從明亮入口進入的人、已停留較暗環境的人，觀察初期仍可能有不同狀態。比較改燈前後時必須控制或記錄前置照明與經過時間，不宜只記最後的空間條件。",
+    "optionExplanations": [
+      "正確：能辨識先前光暴露及其時間。",
+      "燈具型號不表示人受光的過程。",
+      "再改變目標會引入另外的變因。",
+      "場地面積不能描述受測者適應歷程。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE 國際照明詞彙 17-22-012，視覺適應及光刺激",
+        "url": "https://cie.co.at/eilvterm/17-22-012"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3492",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3492,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/外推到全案節電",
+    "question": "報告在低亮度的少數測點估出中間輝度增加，團隊擬直接宣稱全案改燈可節電固定比例。要補足哪類證據？",
+    "options": [
+      "單一測點的戶外溫度與濕度",
+      "明視和中間輝度差放大到總面積",
+      "改燈前後產品淨重與包裝大小",
+      "實際功率與時程、配光及各項照明驗收"
+    ],
+    "answer": 3,
+    "solution": "中間光度數值只是在給定光譜及觀察條件下的評估，並不是電能或作業時間。要估算節電，要有實際輸入功率、運轉或調光時程，並確認相關區域照明要求仍可維持。不能將一處的輝度提升當作整案節電比例。",
+    "explanation": "中間光度數值只是在給定光譜及觀察條件下的評估，並不是電能或作業時間。要估算節電，要有實際輸入功率、運轉或調光時程，並確認相關區域照明要求仍可維持。不能將一處的輝度提升當作整案節電比例。",
+    "optionExplanations": [
+      "氣象資料不夠計算用電或視覺表現。",
+      "輝度差並不能直接轉為電能。",
+      "產品重量不代表使用電能。",
+      "正確：同時支撐電能計算和可驗收的照明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE 257:2026：CIE 中間光度法在戶外照明之實務應用建議",
+        "url": "https://www.cie.co.at/publications/recommendations-practical-application-cie-system-mesopic-photometry-outdoor-lighting"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3493",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3493,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/明視配光資料用途",
+    "question": "步道招標擬要求廠方只交 S/P 比，不附燈具明視配光。對於檢查亮帶及暗區是否均勻，應如何判讀？",
+    "options": [
+      "可由比值換算每支燈具架高",
+      "同一比值的燈具一定有相同光束",
+      "要求補配光與布設幾何資料",
+      "只憑比例就能重建全套配光"
+    ],
+    "answer": 2,
+    "solution": "暗明視比是輻射依兩種視覺函數評價的比例，不描述光束射向何處。要查步道不同位置的光分布，要有光度分布與架高、間距、朝向等幾何資訊；現場觀察還要按實際鋪面及用光條件核對，不可由光譜比重建空間指向。",
+    "explanation": "暗明視比是輻射依兩種視覺函數評價的比例，不描述光束射向何處。要查步道不同位置的光分布，要有光度分布與架高、間距、朝向等幾何資訊；現場觀察還要按實際鋪面及用光條件核對，不可由光譜比重建空間指向。",
+    "optionExplanations": [
+      "架高不能由無因次光度比推回。",
+      "不同配光可以碰巧有同一光譜比。",
+      "正確：取得燈光向各方向的光度及實際配置。",
+      "光譜比沒有角度分布資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE TN 005:2016：中間光度應用的光源性能與 S/P",
+        "url": "https://www.cie.co.at/publications/specifying-product-performance-mesopic-applications"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3494",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3494,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/研究試驗到在地設計",
+    "question": "FHWA 夜觀試驗用指定燈光、受測者與目標作法得到結果。有人把單一研究結果直接當作臺灣建築照明的強制規範。這樣判斷有何問題？",
+    "options": [
+      "原始研究僅支持其試驗條件，不能代替適用規定",
+      "國外研究不能用於理解任何光學原理",
+      "只要研究有車道，所有室內空間也可照用",
+      "中間光度結果一旦發表即成為所有地區法規"
+    ],
+    "answer": 0,
+    "solution": "原始研究可以作為理解光譜、適應狀態與視覺任務的證據，但研究條件、量測方法與實地設計可能不同。強制規範須依專案適用法規或契約另查。這個界線既避免把研究當法規，也保留用研究改善設計假設的價值。",
+    "explanation": "原始研究可以作為理解光譜、適應狀態與視覺任務的證據，但研究條件、量測方法與實地設計可能不同。強制規範須依專案適用法規或契約另查。這個界線既避免把研究當法規，也保留用研究改善設計假設的價值。",
+    "optionExplanations": [
+      "正確：區分經驗證據與具拘束力的規定。",
+      "可參考原理，並不必排斥全部學術證據。",
+      "空間及任務不同，結果不可全面外推。",
+      "研究發表沒有直接立法作用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA HRT-15-047（2015）第七章：夜間視覺光譜與中間光度原始試驗",
+        "url": "https://www.fhwa.dot.gov/publications/research/safety/15047/008.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3495",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3495,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間照明的中間視覺/輝度對比的基準",
+    "question": "在同一明視輝度影像，目標為 0.12 cd/m²、背景 0.30 cd/m²。依題定的有正負對比公式「目標減背景，再除背景」，應如何記錄？",
+    "options": [
+      "−0.18，目標較暗",
+      "−0.60，目標較暗",
+      "+0.60，目標較亮",
+      "+0.40，目標較亮"
+    ],
+    "answer": 1,
+    "solution": "先算目標與背景的差是負零點一八，再除以背景零點三零，得到負零點六。負號表明目標比背景暗，且此比值無因次。兩個輝度來自明視影像，此計算只表示明視對比，不直接等同中間視覺的實測可見性。",
+    "explanation": "先算目標與背景的差是負零點一八，再除以背景零點三零，得到負零點六。負號表明目標比背景暗，且此比值無因次。兩個輝度來自明視影像，此計算只表示明視對比，不直接等同中間視覺的實測可見性。",
+    "optionExplanations": [
+      "只算了輝度差，未除背景。",
+      "正確：按指定公式，以同基準背景輝度正規化。",
+      "差值的方向判反。",
+      "零點四是目標與背景的比，不是指定對比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA HRT-15-047（2015）第七章：夜間視覺光譜與中間光度原始試驗",
+        "url": "https://www.fhwa.dot.gov/publications/research/safety/15047/008.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4442",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4442,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜道路轄管範圍",
+    "question": "某道路位於臺中市行政區內，但管理權責不屬臺中市且不存在題設以外的委託或委辦。僅依自治條例第二條，能否只憑地理位置判定屬該條例所稱道路？",
+    "options": [
+      "能，只要在行政區域內即屬之",
+      "能，但附屬工程一律不在道路範圍",
+      "不能，因本條例只適用都市計畫道路",
+      "不能，須同時屬本市轄管，該定義並含附屬工程"
+    ],
+    "answer": 3,
+    "solution": "第二條所稱道路具有地域與管轄兩個要件，指臺中市行政區域內由該市轄管的道路，並明列其附屬工程。個別道路恰在市域內只符合其中一個條件，不能無視管理權責，也不能擅自將適用範圍縮成都市計畫道路。",
+    "explanation": "第二條所稱道路具有地域與管轄兩個要件，指臺中市行政區域內由該市轄管的道路，並明列其附屬工程。個別道路恰在市域內只符合其中一個條件，不能無視管理權責，也不能擅自將適用範圍縮成都市計畫道路。",
+    "optionExplanations": [
+      "漏掉轄管要件。",
+      "第二條明文納入附屬工程。",
+      "都市計畫道路不是第二條唯一類型。",
+      "正確：地域及轄管要件均正確，且附屬工程納入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路管理自治條例；109 年 9 月 29 日府授法規字第 1090234640 號令公布修正；依第 44 條及地方制度法第 32 條，該次修正自 109 年 10 月 1 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路管理自治條例第 2 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001710"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4443",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4443,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜跨執行機關權責",
+    "question": "臺中市一案同時牽涉道路養護、交通設施調整及排水溝清潔。若涉及自治條例第三條的兩個以上執行機關事項，第四條由誰協調？",
+    "options": [
+      "由有利害關係的住戶共同決議",
+      "由最先受理的執行機關接管全案",
+      "由臺中市政府協調有關機關",
+      "由原工程監造建築師決定權責"
+    ],
+    "answer": 2,
+    "solution": "第四條針對道路管理事項牽涉兩個以上機關的案件，指定由臺中市政府協調各有關機關辦理。工程內部分工、監造契約及住戶意見可能與實務協作有關，但都不是自治條例用來重新分配各局處法定職責的依據。",
+    "explanation": "第四條針對道路管理事項牽涉兩個以上機關的案件，指定由臺中市政府協調各有關機關辦理。工程內部分工、監造契約及住戶意見可能與實務協作有關，但都不是自治條例用來重新分配各局處法定職責的依據。",
+    "optionExplanations": [
+      "住戶意見不替代本府協調。",
+      "收件時間不使執行機關接管其他權責。",
+      "正確：跨執行機關事項由本府協調。",
+      "建築師沒有自治條例所定協調身分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路管理自治條例；109 年 9 月 29 日府授法規字第 1090234640 號令公布修正；依第 44 條及地方制度法第 32 條，該次修正自 109 年 10 月 1 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路管理自治條例第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001710"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4444",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4444,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜路肩總寬換算",
+    "question": "一段臺中市道路的路基有效寬為 12 m，車道合計 8 m，行車分隔設施寬 1 m，兩側剩餘對稱。依第五條路肩定義，每側路肩寬多少？",
+    "options": [
+      "5.5 m",
+      "3.0 m",
+      "1.5 m",
+      "2.0 m"
+    ],
+    "answer": 2,
+    "solution": "自治條例第五條把路肩界定為路基有效寬扣掉車道及行車分隔設施後所剩兩側路基面。先從十二公尺扣八公尺和一公尺，剩三公尺為兩側合計；因題設兩側對稱，再除以二，得到每側一點五公尺。",
+    "explanation": "自治條例第五條把路肩界定為路基有效寬扣掉車道及行車分隔設施後所剩兩側路基面。先從十二公尺扣八公尺和一公尺，剩三公尺為兩側合計；因題設兩側對稱，再除以二，得到每側一點五公尺。",
+    "optionExplanations": [
+      "只扣分隔設施，漏扣車道。",
+      "三公尺是兩側合計。",
+      "正確：扣兩項後再按對稱均分。",
+      "只扣車道，漏扣分隔設施。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路管理自治條例；109 年 9 月 29 日府授法規字第 1090234640 號令公布修正；依第 44 條及地方制度法第 32 條，該次修正自 109 年 10 月 1 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路管理自治條例第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001710"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4445",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4445,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜道路改善計畫會商",
+    "question": "臺中市開始編擬跨年道路附屬設施改善與維護計畫。依自治條例第六條，何者符合擬定主體與會商程序？",
+    "options": [
+      "各道路附近的住戶共同議決，再送建設局備查",
+      "工程承包商自行編擬全市計畫，市府無須會商",
+      "交通局逐段編製，不需邀其他機關會商",
+      "建設局邀有關機關會商，視實際需要擬定計畫"
+    ],
+    "answer": 3,
+    "solution": "第六條要求建設局邀集有關機關會商，再視實際需要擬定道路及附屬設施修築、改善及維護管理計畫，因此不是單一承包商的施工計畫，亦不能把交通專業或住戶參與誤當成主辦機關依法邀集會商的替代程序。",
+    "explanation": "第六條要求建設局邀集有關機關會商，再視實際需要擬定道路及附屬設施修築、改善及維護管理計畫，因此不是單一承包商的施工計畫，亦不能把交通專業或住戶參與誤當成主辦機關依法邀集會商的替代程序。",
+    "optionExplanations": [
+      "住戶議決不是條文明定程序。",
+      "承包商執行工程不等同擬訂本條計畫。",
+      "交通局不是本條指定主體，且會商不可直接刪除。",
+      "正確：主體及會商、依需求擬定皆符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路管理自治條例；109 年 9 月 29 日府授法規字第 1090234640 號令公布修正；依第 44 條及地方制度法第 32 條，該次修正自 109 年 10 月 1 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路管理自治條例第 6 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001710"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4446",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4446,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜自行興建道路的銜接",
+    "question": "臺中市某團體自行興建的道路要接上現有道路；題設非都市計畫道路。依第七條，哪項是銜接前的行政要求？",
+    "options": [
+      "向交通局申請號誌，不須提出道路規劃圖",
+      "檢附工程規劃書圖向建設局申請核准",
+      "先完工通車，再憑竣工照片報區公所備查",
+      "僅向管線管理機構交配置圖即完成"
+    ],
+    "answer": 1,
+    "solution": "第七條處理自行興建道路與現有道路的銜接，無論新建道路是否屬都市計畫道路，均要檢附工程規劃書圖向建設局申請核准。只有條文後段的完工報驗另以都市計畫道路為條件，非都市計畫道路不是免除事前申請的理由。",
+    "explanation": "第七條處理自行興建道路與現有道路的銜接，無論新建道路是否屬都市計畫道路，均要檢附工程規劃書圖向建設局申請核准。只有條文後段的完工報驗另以都市計畫道路為條件，非都市計畫道路不是免除事前申請的理由。",
+    "optionExplanations": [
+      "號誌事項不能替代工程規劃書圖及核准。",
+      "正確：具規劃書圖、受理機關及核准程序。",
+      "完工備查不能取代事前核准。",
+      "管線單位不是第七條許可受理機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路管理自治條例；109 年 9 月 29 日府授法規字第 1090234640 號令公布修正；依第 44 條及地方制度法第 32 條，該次修正自 109 年 10 月 1 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路管理自治條例第 7 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001710"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4447",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4447,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜轄管道路範圍自主修築",
+    "question": "臺中市一事業機構想在市府維護管理的既有道路範圍自行修築；沒有新道路接入。依第八條，應先向誰申請？",
+    "options": [
+      "完工後才向原承包商交竣工圖核准",
+      "由管理機構內部決議即可進入既有道路修築",
+      "一律由建築執照的受理窗口收工程圖後備查",
+      "向各該道路管理機關檢附工程規劃書圖申請核准"
+    ],
+    "answer": 3,
+    "solution": "第八條的事實是人民、團體或事業機構進入市府維護管理的道路範圍自行修築，而非另建一條道路再銜接。該情境須事前持工程規劃書圖向各該道路管理機關申請核准，機構內部同意或交竣工圖都不能代替此步驟。",
+    "explanation": "第八條的事實是人民、團體或事業機構進入市府維護管理的道路範圍自行修築，而非另建一條道路再銜接。該情境須事前持工程規劃書圖向各該道路管理機關申請核准，機構內部同意或交竣工圖都不能代替此步驟。",
+    "optionExplanations": [
+      "交竣工圖是在完工後，且承包商無核准權。",
+      "事業內部批准不等於道路主管程序。",
+      "建築執照窗口不當然是此案道路管理機關。",
+      "正確：道路範圍內自行修築對應各該道路管理機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路管理自治條例；109 年 9 月 29 日府授法規字第 1090234640 號令公布修正；依第 44 條及地方制度法第 32 條，該次修正自 109 年 10 月 1 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路管理自治條例第 8 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001710"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4448",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4448,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜加鋪路面的界面標高",
+    "question": "臺中市道路辦理加鋪，施工圖只標瀝青厚度，未安排側溝排水和孔蓋標高。第九條第一項要求補上哪兩類協調？",
+    "options": [
+      "注意路拱及側溝排水，通知相關機構配合使孔蓋等頂面與路面平齊",
+      "不調整設施，改由承包商在每處設施外設警示牌",
+      "把側溝入水口一併封平，避免路面水流至側溝",
+      "僅按加鋪厚度施工，完工後讓孔蓋永久低於路面"
+    ],
+    "answer": 0,
+    "solution": "第九條要求道路加鋪兼顧流水可循路拱進入側溝，並通知相關機構配合把人孔、手孔等設施頂面調整到與新路面平齊。路面的完成標高不是只看加鋪厚度，既有設施和整段排水條件也需要同步處理。",
+    "explanation": "第九條要求道路加鋪兼顧流水可循路拱進入側溝，並通知相關機構配合把人孔、手孔等設施頂面調整到與新路面平齊。路面的完成標高不是只看加鋪厚度，既有設施和整段排水條件也需要同步處理。",
+    "optionExplanations": [
+      "正確：同時落實排水與設施頂面平齊。",
+      "警示不能代替標高協調。",
+      "封平排水入口違背注意側溝排水。",
+      "孔蓋低陷不符平齊要求，也未處理排水。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路管理自治條例；109 年 9 月 29 日府授法規字第 1090234640 號令公布修正；依第 44 條及地方制度法第 32 條，該次修正自 109 年 10 月 1 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路管理自治條例第 9 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001710"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4449",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4449,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜私人擋土牆維護",
+    "question": "臺中市道路旁的擋土牆經確認為私人所有。依第十八條第二項，誰負自行維護責任？",
+    "options": [
+      "毗鄰道路的所有使用者",
+      "建設局一律代私人負擔維護",
+      "擋土牆所有權人",
+      "曾施作牆體但早已驗收的原承包商"
+    ],
+    "answer": 2,
+    "solution": "第十八條第一項對道路擋土牆規定建設局檢視維護，但第二項把私人所有的擋土牆另列，由所有權人自行維護。題設已先排除公有情形，維護責任不能只看擋土牆是否鄰路，也不由曾經施工或經過道路的身分決定。",
+    "explanation": "第十八條第一項對道路擋土牆規定建設局檢視維護，但第二項把私人所有的擋土牆另列，由所有權人自行維護。題設已先排除公有情形，維護責任不能只看擋土牆是否鄰路，也不由曾經施工或經過道路的身分決定。",
+    "optionExplanations": [
+      "一般道路使用者並非私人牆所有權人。",
+      "用公有道路擋土牆一般規定蓋掉私人例外。",
+      "正確：第二項明定私人所有由所有權人維護。",
+      "完工施工身分本身不能取代所有權人義務。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路管理自治條例；109 年 9 月 29 日府授法規字第 1090234640 號令公布修正；依第 44 條及地方制度法第 32 條，該次修正自 109 年 10 月 1 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路管理自治條例第 18 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001710"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4450",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4450,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜緊急排水障礙處置",
+    "question": "臺中市道路範圍內有人自行設物妨礙側溝排水，建設局認定情況急迫。依第十九條，能否不先等改善期限屆滿便處置？",
+    "options": [
+      "情況急迫時，建設局得逕行修復或拆除",
+      "所有案件均須先限期，期限未屆不得處置",
+      "急迫時仍須取得設置人書面同意後才可處置",
+      "只能開罰，不得命修復、拆除或代為處置"
+    ],
+    "answer": 0,
+    "solution": "第十九條對破壞、更改或設置礙排水、交通安全的設施，通常是先通知限期修復或拆除，屆期不做才由建設局代辦。但急迫情況有可逕行修復或拆除的明示例外，本題不能把一般程序當成所有案件都不得提前處理。",
+    "explanation": "第十九條對破壞、更改或設置礙排水、交通安全的設施，通常是先通知限期修復或拆除，屆期不做才由建設局代辦。但急迫情況有可逕行修復或拆除的明示例外，本題不能把一般程序當成所有案件都不得提前處理。",
+    "optionExplanations": [
+      "正確：符合條文明定急迫例外。",
+      "漏掉急迫時得逕行之但書。",
+      "沒有設置人先書面同意的條件。",
+      "條文明列修復及拆除手段。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路管理自治條例；109 年 9 月 29 日府授法規字第 1090234640 號令公布修正；依第 44 條及地方制度法第 32 條，該次修正自 109 年 10 月 1 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路管理自治條例第 19 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001710"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4451",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4451,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜候車亭設置圖說審查",
+    "question": "臺中市汽車客運業者擬在道路旁增設一處候車亭。依第二十二條，應如何辦理設置地點與圖面？",
+    "options": [
+      "只交候車亭外觀立面給交通局備查，可先設置",
+      "交運輸公司總部核可，由建設局事後清查即可",
+      "先由所在地區公所做口頭同意，完工後不必報核定",
+      "送規劃地點及位置平面圖，由交通局會同相關機關核定"
+    ],
+    "answer": 3,
+    "solution": "第二十二條規定汽車客運業於道路旁新設或增設候車亭等設施，須先提出規劃設置地點及位置平面圖，由交通局會同建設局、警察局及相關機關核定後才可設置。外觀立面、口頭同意與業者內部核可都不是該審查的替代文件。",
+    "explanation": "第二十二條規定汽車客運業於道路旁新設或增設候車亭等設施，須先提出規劃設置地點及位置平面圖，由交通局會同建設局、警察局及相關機關核定後才可設置。外觀立面、口頭同意與業者內部核可都不是該審查的替代文件。",
+    "optionExplanations": [
+      "缺定位平面與正式核定，不能先設置。",
+      "內部核可不會取代交通局會同核定。",
+      "區公所口頭同意不符合指定程序。",
+      "正確：圖說及跨機關事前核定流程均正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路管理自治條例；109 年 9 月 29 日府授法規字第 1090234640 號令公布修正；依第 44 條及地方制度法第 32 條，該次修正自 109 年 10 月 1 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路管理自治條例第 22 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001710"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4452",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4452,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜跨路通行設施辨識",
+    "question": "某臺中市公共建築群的方案是跨越道路上空，連通兩棟建築物而供行人使用。哪項判斷符合架空走廊及地下通道設置管理辦法第三條？",
+    "options": [
+      "屬單棟建物室內走道，跨路區段不影響分類",
+      "不屬架空走廊，該法定名稱只供車輛使用",
+      "屬地下通道，只要跨過地面道路即是地下通道",
+      "屬架空走廊，行人通行也是定義所含用途"
+    ],
+    "answer": 3,
+    "solution": "第三條從是否跨越道路、在道路上空或地下，以及連接建築物或公有公共設施來辨別兩類設施。題設是道路上空連通兩棟建築，供行人通行也符合用途，因此不能將它當作地下通道或單棟建物內的普通走道。",
+    "explanation": "第三條從是否跨越道路、在道路上空或地下，以及連接建築物或公有公共設施來辨別兩類設施。題設是道路上空連通兩棟建築，供行人通行也符合用途，因此不能將它當作地下通道或單棟建物內的普通走道。",
+    "optionExplanations": [
+      "跨越道路且連通兩棟，不是單棟內走道。",
+      "車輛不是唯一適用的通行者。",
+      "地下通道必須穿越道路地下。",
+      "正確：題設的位置、連接對象及行人用途都符合架空走廊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路架空走廊及地下通道設置管理辦法；府授法規字第 1090070916 號令修正之現行版。市府法規內容標示民國 109 年 3 月 30 日，沿革欄記為同年 3 月 3 日；日期不作為作答依據。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路架空走廊及地下通道設置管理辦法第 3 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001924"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4453",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4453,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜供公眾建物面積通道",
+    "question": "在臺中市擬連通道路兩側供公眾使用建築物，兩棟各自的總樓地板面積都正好 10,000 平方公尺，沒有專案同意。只就第四條第一項第一款的一般面積途徑，條件是否達成？",
+    "options": [
+      "已達成，本款只需任一樓層面積逾三千",
+      "未達成，此款只開放公有不開放供公眾使用者",
+      "未達成，該款要求逾一萬平方公尺",
+      "已達成，等於一萬就達一般門檻"
+    ],
+    "answer": 2,
+    "solution": "第四條第一項第一款的普通門檻寫的是總樓地板面積逾一萬平方公尺，不是恰達一萬平方公尺。供公眾使用及公有建築物均為本款文字列舉，特殊情形經建設局專案同意是另項但書，不能拿來讓題設無專案同意案件直接達標。",
+    "explanation": "第四條第一項第一款的普通門檻寫的是總樓地板面積逾一萬平方公尺，不是恰達一萬平方公尺。供公眾使用及公有建築物均為本款文字列舉，特殊情形經建設局專案同意是另項但書，不能拿來讓題設無專案同意案件直接達標。",
+    "optionExplanations": [
+      "三千平方公尺與本款樓地板面積不是同一條件。",
+      "供公眾使用建築物亦在本款適用範圍。",
+      "正確：恰一萬不等於逾一萬。",
+      "把嚴格大於誤讀成大於或等於。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路架空走廊及地下通道設置管理辦法；府授法規字第 1090070916 號令修正之現行版。市府法規內容標示民國 109 年 3 月 30 日，沿革欄記為同年 3 月 3 日；日期不作為作答依據。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路架空走廊及地下通道設置管理辦法第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001924"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4454",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4454,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜兩棟均逾樓層數",
+    "question": "臺中市同一商業區一棟十三層、另一棟十二層建物擬跨路連通。僅檢核第四條第一項第二款的地區與樓層條件，結果為何？",
+    "options": [
+      "成立，兩棟都達十二層就是門檻",
+      "不成立，兩棟都必須各自逾十二層",
+      "成立，兩棟樓層合計超過二十四層即可",
+      "成立，至少一棟逾十二層即可"
+    ],
+    "answer": 1,
+    "solution": "第四條把住宅區或商業區的樓層資格寫為欲連通建築物高度均逾十二層，須逐棟判定。十三層符合，但十二層等於門檻而沒有超過；即使平均或合計樓層數較高也不能代替逐棟符合，本題沒有排除其他款的可能資格。",
+    "explanation": "第四條把住宅區或商業區的樓層資格寫為欲連通建築物高度均逾十二層，須逐棟判定。十三層符合，但十二層等於門檻而沒有超過；即使平均或合計樓層數較高也不能代替逐棟符合，本題沒有排除其他款的可能資格。",
+    "optionExplanations": [
+      "達十二層不等於逾十二層。",
+      "正確：一棟未超過，整個樓層途徑即不成立。",
+      "樓層加總不是本款規定。",
+      "條文用均，非擇一棟。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路架空走廊及地下通道設置管理辦法；府授法規字第 1090070916 號令修正之現行版。市府法規內容標示民國 109 年 3 月 30 日，沿革欄記為同年 3 月 3 日；日期不作為作答依據。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路架空走廊及地下通道設置管理辦法第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001924"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4455",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4455,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜分區基地門檻",
+    "question": "臺中市有兩組跨路連通方案，甲的兩側建築基地各為住宅區 6000 平方公尺；乙的兩側各為商業區 3100 平方公尺。只比較第四條第一項第三款的基地條件，何者符合？",
+    "options": [
+      "只有乙",
+      "甲、乙均不符合",
+      "甲、乙均符合",
+      "只有甲"
+    ],
+    "answer": 0,
+    "solution": "第四條第一項第三款分別對住宅區和商業區訂出基地面積須超過六千、三千平方公尺，不能將樓地板面積代入。甲的面積恰為住宅區門檻並未超過，乙在商業區且超出當區門檻一百平方公尺，因此只有乙符合這個途徑。",
+    "explanation": "第四條第一項第三款分別對住宅區和商業區訂出基地面積須超過六千、三千平方公尺，不能將樓地板面積代入。甲的面積恰為住宅區門檻並未超過，乙在商業區且超出當區門檻一百平方公尺，因此只有乙符合這個途徑。",
+    "optionExplanations": [
+      "正確：甲等於不通過，乙超過三千。",
+      "乙大於商業區三千平方公尺。",
+      "甲不符合住宅區逾六千的要件。",
+      "兩組類別使用各自門檻，結論恰相反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路架空走廊及地下通道設置管理辦法；府授法規字第 1090070916 號令修正之現行版。市府法規內容標示民國 109 年 3 月 30 日，沿革欄記為同年 3 月 3 日；日期不作為作答依據。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路架空走廊及地下通道設置管理辦法第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001924"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4456",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4456,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜公有公共設施同意",
+    "question": "臺中市的通道案符合建築物條件，並欲連通一處有主管機關的公有公共設施。依第四條第二項，尚須取得何種同意？",
+    "options": [
+      "施工監造人對公共設施借用的同意",
+      "相鄰私人建物承租人之同意",
+      "以建築物資格符合取代所有設施同意",
+      "欲連通之公有公共設施主管機關同意"
+    ],
+    "answer": 3,
+    "solution": "本辦法第四條把建築物可提出申請的要件與連通公有公共設施的額外同意分開。本題既然確實連通公有公共設施，就應取得該設施主管機關同意；建築物本身符合地區、面積或樓層資格，不代表可替公有公共設施主管機關作出同意。",
+    "explanation": "本辦法第四條把建築物可提出申請的要件與連通公有公共設施的額外同意分開。本題既然確實連通公有公共設施，就應取得該設施主管機關同意；建築物本身符合地區、面積或樓層資格，不代表可替公有公共設施主管機關作出同意。",
+    "optionExplanations": [
+      "監造人無該管理法定同意身分。",
+      "建築承租人不是公共設施主管機關。",
+      "符合第一項不能免除第二項。",
+      "正確：屬第四條第二項明定的額外同意。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路架空走廊及地下通道設置管理辦法；府授法規字第 1090070916 號令修正之現行版。市府法規內容標示民國 109 年 3 月 30 日，沿革欄記為同年 3 月 3 日；日期不作為作答依據。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路架空走廊及地下通道設置管理辦法第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001924"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4457",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4457,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜不同所有權人文件",
+    "question": "臺中市某架空走廊擬接兩棟分屬不同所有權人的建築物，且不涉及共用部分。除題設已有的一般權利證明文件，依第五條還須加附何種證明？",
+    "options": [
+      "二棟建築物所有權人同意書",
+      "只需兩棟各自使用者的租約影本",
+      "僅任一側所有權人同意書",
+      "兩棟建築的管理員各出一份證明即可"
+    ],
+    "answer": 0,
+    "solution": "第五條第一項第二款要求土地及建築物權利證明，兩端建物不是同一所有權人時，還須附兩棟各自所有權人同意書。題設未涉區分所有建築物共用部分，故重點是不同權利人都要同意，並不是用住戶、承租人或管理員的文件替代。",
+    "explanation": "第五條第一項第二款要求土地及建築物權利證明，兩端建物不是同一所有權人時，還須附兩棟各自所有權人同意書。題設未涉區分所有建築物共用部分，故重點是不同權利人都要同意，並不是用住戶、承租人或管理員的文件替代。",
+    "optionExplanations": [
+      "正確：二棟分屬不同所有權人，兩側的同意均有必要。",
+      "租約不等同兩建物所有權人的同意。",
+      "少一端的所有權同意。",
+      "管理員不是本款指定的同意主體。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路架空走廊及地下通道設置管理辦法；府授法規字第 1090070916 號令修正之現行版。市府法規內容標示民國 109 年 3 月 30 日，沿革欄記為同年 3 月 3 日；日期不作為作答依據。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路架空走廊及地下通道設置管理辦法第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001924"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4458",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4458,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜共用部分會議決議",
+    "question": "臺中市設置架空走廊，必須穿經一棟區分所有建築物的共用部分。僅就第五條對共用部分的要求，哪項紀錄應備？",
+    "options": [
+      "管理委員會主任委員簽名即可",
+      "最鄰接的兩位住戶簽署同意即可",
+      "架空走廊設計人提出的共用區示意圖即可",
+      "區分所有權人會議決議"
+    ],
+    "answer": 3,
+    "solution": "第五條明定涉及區分所有建築物共用部分，應經區分所有權人會議決議。設計人應先辨別圖面中使用的是否為共用部分，再備妥相應決議。僅由管委會主委或鄰近個別住戶同意，均不能代替本條明定的共同決策程序。",
+    "explanation": "第五條明定涉及區分所有建築物共用部分，應經區分所有權人會議決議。設計人應先辨別圖面中使用的是否為共用部分，再備妥相應決議。僅由管委會主委或鄰近個別住戶同意，均不能代替本條明定的共同決策程序。",
+    "optionExplanations": [
+      "主委單獨簽名不是區權人會議決議。",
+      "相鄰住戶同意不表示共有人會議完成。",
+      "示意圖只能辨識位置，不能證明決議。",
+      "正確：法定程序清楚指定區分所有權人會議。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路架空走廊及地下通道設置管理辦法；府授法規字第 1090070916 號令修正之現行版。市府法規內容標示民國 109 年 3 月 30 日，沿革欄記為同年 3 月 3 日；日期不作為作答依據。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路架空走廊及地下通道設置管理辦法第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001924"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4459",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4459,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜穿越土地權利文件",
+    "question": "臺中市架空走廊案需要穿越一筆市有土地及一筆第三人私有土地。依第五條第二項，應分別檢附哪兩種文件？",
+    "options": [
+      "兩筆均向市政府申請地價證明，免土地同意",
+      "市府發給市有地土地使用權同意書，並附私人所有權人同意書",
+      "兩筆由紅線範圍圖一份替代權利證明",
+      "市有地向私人管理員取同意，私有地由市府統一同意"
+    ],
+    "answer": 1,
+    "solution": "第五條第二項依穿越土地權屬決定文件：市有土地要附臺中市政府發給的土地使用權同意書，其他土地附其所有權人同意書。位置圖只能說明空間範圍，不能代替土地權利證明；兩筆權屬不同，也不能只找同一機關一概同意。",
+    "explanation": "第五條第二項依穿越土地權屬決定文件：市有土地要附臺中市政府發給的土地使用權同意書，其他土地附其所有權人同意書。位置圖只能說明空間範圍，不能代替土地權利證明；兩筆權屬不同，也不能只找同一機關一概同意。",
+    "optionExplanations": [
+      "地價證明不具有使用同意的作用。",
+      "正確：兩份文件各自對應市有地及私人土地。",
+      "紅線圖僅能表達規劃位置。",
+      "兩種發給權限倒置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路架空走廊及地下通道設置管理辦法；府授法規字第 1090070916 號令修正之現行版。市府法規內容標示民國 109 年 3 月 30 日，沿革欄記為同年 3 月 3 日；日期不作為作答依據。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路架空走廊及地下通道設置管理辦法第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001924"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4460",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4460,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜興建及長期維護文件",
+    "question": "臺中市跨路通道申請書的興建計畫有地點及結構規劃，卻無施工動線與維護管理計畫。依第五條，兩項應如何補足？",
+    "options": [
+      "只需維護管理，施工動線待施工階段口頭說明",
+      "均補入興建計畫書，不能等到工程完工才準備",
+      "只需施工動線，後續維護不屬本條申請內容",
+      "已有結構規劃即可，用它同時代替兩份計畫"
+    ],
+    "answer": 1,
+    "solution": "第五條將設置原則、施工範圍、結構規劃及施工動線和維護管理等分別作為興建計畫書內容。通常結構文件說明如何受力，不能代替施工動線或設施日後由誰如何管理的規劃；本題兩項皆在送件文件階段即應備妥。",
+    "explanation": "第五條將設置原則、施工範圍、結構規劃及施工動線和維護管理等分別作為興建計畫書內容。通常結構文件說明如何受力，不能代替施工動線或設施日後由誰如何管理的規劃；本題兩項皆在送件文件階段即應備妥。",
+    "optionExplanations": [
+      "施工動線同樣須在送件計畫載明。",
+      "正確：兩種計畫均由第五條列入興建計畫書。",
+      "漏掉維護管理。",
+      "結構規劃與動線、維管為不同學習與申請項目。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路架空走廊及地下通道設置管理辦法；府授法規字第 1090070916 號令修正之現行版。市府法規內容標示民國 109 年 3 月 30 日，沿革欄記為同年 3 月 3 日；日期不作為作答依據。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路架空走廊及地下通道設置管理辦法第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001924"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4461",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4461,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜併建照的申請身分",
+    "question": "臺中市新建案把架空走廊申請與建築執照併案送件，期間起造人變更。依第六條，這項申請身分及變更應如何處理？",
+    "options": [
+      "只能由竣工後所有權人申請，起造人變更毋須通報",
+      "得由起造人申請，起造人變更時報建設局備查",
+      "得由承包商申請，換承包商時報交通局核准",
+      "只能由監造建築師申請，變更報地政機關備查"
+    ],
+    "answer": 1,
+    "solution": "第六條對於興建申請併同建造執照送件設有申請身分彈性，可由建築物起造人提出；其後如果起造人變更，應向建設局備查。併案不等於免除跨路設施的後續案件管理，也沒有把承包人及設計監造人變成唯一申請人。",
+    "explanation": "第六條對於興建申請併同建造執照送件設有申請身分彈性，可由建築物起造人提出；其後如果起造人變更，應向建設局備查。併案不等於免除跨路設施的後續案件管理，也沒有把承包人及設計監造人變成唯一申請人。",
+    "optionExplanations": [
+      "限制成竣工所有權人不符併案例外。",
+      "正確：起造人及變更備查都明列於第六條。",
+      "承包人及交通局均非本條所指。",
+      "監造人不具專屬申請身分，變更也不送地政機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路架空走廊及地下通道設置管理辦法；府授法規字第 1090070916 號令修正之現行版。市府法規內容標示民國 109 年 3 月 30 日，沿革欄記為同年 3 月 3 日；日期不作為作答依據。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路架空走廊及地下通道設置管理辦法第 6 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001924"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4462",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4462,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜都市設計與建管移送",
+    "question": "臺中市建設局收到地下通道興建案，內容涉及都市設計及建築管理。依第七條，應如何處理這部分審核？",
+    "options": [
+      "由建設局移送都市發展局審核",
+      "由申請人送交通局複審，不經建設局移送",
+      "由建設局自行審完，都市發展局不得參與",
+      "由區公所作成僅供參考的意見即結案"
+    ],
+    "answer": 0,
+    "solution": "第五條申請先向建設局提出，案件如涉及都市設計或建築管理，第七條另明列由建設局移送都市發展局審核。應區分對外收件窗口與跨專業工作的審核機關；尤其不能用交通局或區公所的一般意見代替建管及都市設計審核。",
+    "explanation": "第五條申請先向建設局提出，案件如涉及都市設計或建築管理，第七條另明列由建設局移送都市發展局審核。應區分對外收件窗口與跨專業工作的審核機關；尤其不能用交通局或區公所的一般意見代替建管及都市設計審核。",
+    "optionExplanations": [
+      "正確：建設局移送，都市發展局審核。",
+      "交通局非本條指定審核對象。",
+      "建設局收件後仍應移送該專業部分。",
+      "區公所的參考意見不會完成此項審核。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路架空走廊及地下通道設置管理辦法；府授法規字第 1090070916 號令修正之現行版。市府法規內容標示民國 109 年 3 月 30 日，沿革欄記為同年 3 月 3 日；日期不作為作答依據。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路架空走廊及地下通道設置管理辦法第 7 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001924"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4463",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4463,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜保證金基準及時間",
+    "question": "臺中市私部門架空走廊計畫核准，計畫書載明建造成本新臺幣 2400 萬元，無免繳身分。依第八條，保證金與繳納時點何者正確？",
+    "options": [
+      "240 萬元，須在申報開工前繳交",
+      "2400 萬元，須於取得使用許可後繳交",
+      "120 萬元，須在申報開工前繳交",
+      "240 萬元，須在勘驗合格後繳交"
+    ],
+    "answer": 0,
+    "solution": "第八條以審核通過的興建計畫書建造成本十分之一為保證金，兩千四百萬元乘十分之一為兩百四十萬元，並須於申報開工前繳。保證金與依另一標準計收的道路使用費不同，取得使用許可屬於返還條件，並非首次繳交時點。",
+    "explanation": "第八條以審核通過的興建計畫書建造成本十分之一為保證金，兩千四百萬元乘十分之一為兩百四十萬元，並須於申報開工前繳。保證金與依另一標準計收的道路使用費不同，取得使用許可屬於返還條件，並非首次繳交時點。",
+    "optionExplanations": [
+      "正確：總建造成本除以十，並在申報開工前付。",
+      "用全部建造成本，並把繳交時點誤作取照後。",
+      "採了百分之五，非規定百分之十。",
+      "金額雖對，但勘驗在施工完成之後。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路架空走廊及地下通道設置管理辦法；府授法規字第 1090070916 號令修正之現行版。市府法規內容標示民國 109 年 3 月 30 日，沿革欄記為同年 3 月 3 日；日期不作為作答依據。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路架空走廊及地下通道設置管理辦法第 8 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001924"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4464",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4464,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜道路使用費與保證金免繳",
+    "question": "兩件臺中市架空走廊案都已核准，甲為臺中市政府所屬學校，乙為不具市府隸屬關係的私立學校。只依第八條第一項的明示例外，哪個組合正確？",
+    "options": [
+      "甲可免保證金，仍須繳道路使用費；乙兩者均免",
+      "甲、乙皆因學校身分而當然免繳兩項",
+      "甲可免道路使用費及保證金；乙未列為該例外",
+      "甲可免道路使用費，仍須繳保證金；乙兩者均免"
+    ],
+    "answer": 2,
+    "solution": "第八條規定核准興建後原則上同時繳道路使用費與保證金，並明示臺中市政府所屬機關和學校免予繳交。題設的甲具市府隸屬關係，免兩種費用；乙雖為學校但不屬市府，不能只以教育用途直接套用同一免繳。",
+    "explanation": "第八條規定核准興建後原則上同時繳道路使用費與保證金，並明示臺中市政府所屬機關和學校免予繳交。題設的甲具市府隸屬關係，免兩種費用；乙雖為學校但不屬市府，不能只以教育用途直接套用同一免繳。",
+    "optionExplanations": [
+      "甲不能只免保證金，乙亦不符此例外。",
+      "學校名稱不等於市府所屬。",
+      "正確：免繳範圍含兩項，且身分限市府所屬。",
+      "甲免繳範圍少算，乙錯套市府隸屬例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路架空走廊及地下通道設置管理辦法；府授法規字第 1090070916 號令修正之現行版。市府法規內容標示民國 109 年 3 月 30 日，沿革欄記為同年 3 月 3 日；日期不作為作答依據。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路架空走廊及地下通道設置管理辦法第 8 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001924"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4465",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4465,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜保證金無息退還時點",
+    "question": "臺中市某地下通道已竣工，承辦人尚未取得使用許可就申請辦理保證金退還。依第八條第三項，何時符合條件？",
+    "options": [
+      "施工日程所定的完工日到期即加息退還",
+      "興建完成且取得使用許可後無息退還",
+      "承包人出具完工切結書後可先無息退還",
+      "取得建築執照後在開工前先退還一半"
+    ],
+    "answer": 1,
+    "solution": "第八條第三項把保證金的退還放在興建完成且取得使用許可之後，並明定無息。題設已有工程完工而尚缺使用許可，故並未達全部條件。竣工日期、完工切結或原建築執照都不等於跨路通道取得其使用許可。",
+    "explanation": "第八條第三項把保證金的退還放在興建完成且取得使用許可之後，並明定無息。題設已有工程完工而尚缺使用許可，故並未達全部條件。竣工日期、完工切結或原建築執照都不等於跨路通道取得其使用許可。",
+    "optionExplanations": [
+      "僅日期屆滿不足，也不加息。",
+      "正確：達到工程完工與取得使用許可才可無息退還。",
+      "切結書不能代替使用許可。",
+      "建築執照並非本項退還條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路架空走廊及地下通道設置管理辦法；府授法規字第 1090070916 號令修正之現行版。市府法規內容標示民國 109 年 3 月 30 日，沿革欄記為同年 3 月 3 日；日期不作為作答依據。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路架空走廊及地下通道設置管理辦法第 8 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001924"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4466",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4466,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜完工勘驗與啟用",
+    "question": "臺中市某架空走廊剛完工，管理方擬先開放民眾使用再請主管機關勘驗。依第九條，何者符合啟用順序？",
+    "options": [
+      "申報建造完成後即能試開，不必等勘驗",
+      "建築師自行查驗完成即可啟用，再補送許可",
+      "建設局會同相關機關勘驗合格並發給使用許可後啟用",
+      "先啟用累積使用紀錄，作為核發許可的必要附件"
+    ],
+    "answer": 2,
+    "solution": "第九條將建造完成、建設局會同相關機關勘驗合格、發給使用許可、正式啟用依序連接。施工端自行初驗或建築師查核不能代替主管機關勘驗，民眾先行使用也不是取得許可的法定前置條件；不宜把行政時點和工程時點混淆。",
+    "explanation": "第九條將建造完成、建設局會同相關機關勘驗合格、發給使用許可、正式啟用依序連接。施工端自行初驗或建築師查核不能代替主管機關勘驗，民眾先行使用也不是取得許可的法定前置條件；不宜把行政時點和工程時點混淆。",
+    "optionExplanations": [
+      "工程完成不等於行政許可完成。",
+      "自行查驗未滿足會同勘驗與核發許可要求。",
+      "正確：勘驗合格及持有使用許可均為啟用前條件。",
+      "條文不需要先啟用才可發照，順序相反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路架空走廊及地下通道設置管理辦法；府授法規字第 1090070916 號令修正之現行版。市府法規內容標示民國 109 年 3 月 30 日，沿革欄記為同年 3 月 3 日；日期不作為作答依據。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路架空走廊及地下通道設置管理辦法第 9 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001924"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4467",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4467,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜使用後維護主體",
+    "question": "臺中市某私人架空走廊啟用後，團隊主張既然跨市有道路，維護便應由建設局全數接手。依第十條，何者負維護管理？",
+    "options": [
+      "建設局因通道跨路而當然成為唯一維管人",
+      "申請人、建築物所有人或管理人",
+      "市府交通局依一般車道養護制度全數負擔",
+      "原設計建築師必須無期限承擔維管"
+    ],
+    "answer": 1,
+    "solution": "第十條直接列出設施興建完成後的維護管理主體，包括申請人、建築物所有人或管理人。建設局受理及核發使用許可的權責不同於完成後日常維管；跨越市有道路也不能僅憑位置推定市府接手，或將責任留給設計者。",
+    "explanation": "第十條直接列出設施興建完成後的維護管理主體，包括申請人、建築物所有人或管理人。建設局受理及核發使用許可的權責不同於完成後日常維管；跨越市有道路也不能僅憑位置推定市府接手，或將責任留給設計者。",
+    "optionExplanations": [
+      "主管機關角色不等同日常維管。",
+      "正確：屬第十條明列的維管義務主體。",
+      "通道專用維管不會自動併入一般道路養護。",
+      "設計身分不是第十條所列維管身分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路架空走廊及地下通道設置管理辦法；府授法規字第 1090070916 號令修正之現行版。市府法規內容標示民國 109 年 3 月 30 日，沿革欄記為同年 3 月 3 日；日期不作為作答依據。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路架空走廊及地下通道設置管理辦法第 10 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001924"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4468",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4468,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜用途違反和限期改善",
+    "question": "臺中市某地下通道管理人違反核定用途，題設無其他緊急法令程序。依第十一條，建設局就使用許可應採哪個流程？",
+    "options": [
+      "先通知限期改善，屆期未改善則廢止使用許可",
+      "由管理人自行決定是否改善，機關不得廢止許可",
+      "僅補收道路使用費，無論用途是否改回都維持許可",
+      "不用通知即永久停止許可，不再處理後續"
+    ],
+    "answer": 0,
+    "solution": "第十一條把違反原核定用途或沒有盡到維護管理責任列為處理事由，建設局應先通知限期改善，期限屆滿仍未改善才廢止使用許可。是否另有封閉或回復原狀，在該條後段另作處理，不應拿來取代題問的許可程序。",
+    "explanation": "第十一條把違反原核定用途或沒有盡到維護管理責任列為處理事由，建設局應先通知限期改善，期限屆滿仍未改善才廢止使用許可。是否另有封閉或回復原狀，在該條後段另作處理，不應拿來取代題問的許可程序。",
+    "optionExplanations": [
+      "正確：先處理限改，再依未改善情形廢止。",
+      "設施管理人無權排除法定廢止程序。",
+      "補費不能代替改正用途，廢止仍有明文。",
+      "跳過條文明定的限期改善。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路架空走廊及地下通道設置管理辦法；府授法規字第 1090070916 號令修正之現行版。市府法規內容標示民國 109 年 3 月 30 日，沿革欄記為同年 3 月 3 日；日期不作為作答依據。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路架空走廊及地下通道設置管理辦法第 11 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001924"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4469",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4469,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市道路管理｜公共設施交通安全會辦",
+    "question": "臺中市某道路範圍內公共設施配置變更，會涉及道路交通安全；題設屬自治條例第二十九、三十條。在變更時，哪種會辦流程符合第三十條？",
+    "options": [
+      "只在最初申請才會同交通局及警察局，變更不會辦",
+      "變更一律改交都發局單獨決定，不辦交通會審",
+      "道路管理機關會同交通局及警察局辦理",
+      "由設施設計人簽核，不必與道路管理機關聯繫"
+    ],
+    "answer": 2,
+    "solution": "自治條例第三十條第三項規定，設置申請涉及道路交通安全時，道路管理機關應會同交通局及警察局辦理，變更案件也一樣。會辦不是由最初核定覆蓋後續一切改動，也不能只由提出變更的設計人自行簽核完結。",
+    "explanation": "自治條例第三十條第三項規定，設置申請涉及道路交通安全時，道路管理機關應會同交通局及警察局辦理，變更案件也一樣。會辦不是由最初核定覆蓋後續一切改動，也不能只由提出變更的設計人自行簽核完結。",
+    "optionExplanations": [
+      "條文寫明變更時亦同。",
+      "都發局單獨決定並非本條指定流程。",
+      "正確：機關及變更也適用的要求皆符合。",
+      "設計簽證不會取代跨機關會辦。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市道路管理自治條例；109 年 9 月 29 日府授法規字第 1090234640 號令公布修正；依第 44 條及地方制度法第 32 條，該次修正自 109 年 10 月 1 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市道路管理自治條例第 30 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001710"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3803",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3803,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜鋼材截面及接觸周界",
+    "question": "假想兩支直徑均 16 mm 的圓鋼筋構成一束。在只保留原總鋼材面積的模型中，單一等效圓徑約是多少？",
+    "options": [
+      "16.0 mm",
+      "11.3 mm",
+      "22.6 mm",
+      "32.0 mm"
+    ],
+    "answer": 2,
+    "solution": "圓形截面面積和直徑平方成正比，兩支相同的鋼筋面積加總為單根兩倍。因此等效直徑不是兩倍，而是原徑乘根號二，得到約二十二點六毫米。這裡只保留鋼材面積，外側接觸周長和材料實際排列未必一樣。",
+    "explanation": "圓形截面面積和直徑平方成正比，兩支相同的鋼筋面積加總為單根兩倍。因此等效直徑不是兩倍，而是原徑乘根號二，得到約二十二點六毫米。這裡只保留鋼材面積，外側接觸周長和材料實際排列未必一樣。",
+    "optionExplanations": [
+      "漏掉第二支鋼筋的面積",
+      "把平方根放在分母，使截面縮小",
+      "正確：圓徑平方隨鋼材總面積加倍",
+      "將兩直徑直接加總，面積反而四倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3804",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3804,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜鋼材截面及接觸周界",
+    "question": "四支同徑圓鋼筋每支直徑 12 mm。若只算同面積的單一等效圓周長，與四支彼此完全分離且全周可接觸的總周長，兩者相除得到多少？",
+    "options": [
+      "等效圓周長為散置總周長的 0.25 倍",
+      "等效圓周長為散置總周長的 2.00 倍",
+      "等效圓周長為散置總周長的 0.50 倍",
+      "等效圓周長為散置總周長的 1.00 倍"
+    ],
+    "answer": 2,
+    "solution": "同面積替代要求圓徑增為根號四倍，即二十四毫米。圓周長隨直徑一次變化，等效一圓的周長為二十四乘圓周率；四支全周加總則是四十八乘圓周率。兩者相比只有一半，說明守恆面積不會同時守恆周長。",
+    "explanation": "同面積替代要求圓徑增為根號四倍，即二十四毫米。圓周長隨直徑一次變化，等效一圓的周長為二十四乘圓周率；四支全周加總則是四十八乘圓周率。兩者相比只有一半，說明守恆面積不會同時守恆周長。",
+    "optionExplanations": [
+      "將等效圓直徑誤為原單根大小",
+      "把所問等效圓和散置總量對調",
+      "正確：等面積的直徑增兩倍，而總周長增四倍",
+      "相同面積不代表接觸周長集合同量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3805",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3805,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜鋼材截面及接觸周界",
+    "question": "假想兩支直徑 10 mm 的鋼筋完全外露。另一組有同徑兩支，但每根只有 270° 的圓周可與主要材料接觸。第二組的總有效幾何周長是多少？",
+    "options": [
+      "第一組的 100%",
+      "第一組的 150%",
+      "第一組的 75%",
+      "第一組的 50%"
+    ],
+    "answer": 2,
+    "solution": "兩組的筋數與直徑都相同，題目只改每一支鋼筋被納入接觸計算的圓弧比例。每根二百七十度除以三百六十度等於四分之三，兩支都同樣乘此比例，所以總有效周長也是第一組四分之三。這只是題設幾何，不是假定任何真實束筋必有該圓弧。",
+    "explanation": "兩組的筋數與直徑都相同，題目只改每一支鋼筋被納入接觸計算的圓弧比例。每根二百七十度除以三百六十度等於四分之三，兩支都同樣乘此比例，所以總有效周長也是第一組四分之三。這只是題設幾何，不是假定任何真實束筋必有該圓弧。",
+    "optionExplanations": [
+      "忘記每根並非完整圓周參與",
+      "兩組各有兩支，不能只對比較組多乘數量",
+      "正確：兩支數量相消，剩可接觸弧段比例",
+      "將四分之一遮蔽份額算了兩遍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3806",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3806,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜鋼材截面及接觸周界",
+    "question": "束筋試驗中，研究者把單一等面積圓畫在註解圖。下列哪項訊息尚不能從這個等效圓精確確定？",
+    "options": [
+      "題記為一個同面積的計算模型",
+      "試件每支與混凝土實際接觸的周界",
+      "圖示約定的等效直徑與總面積關係",
+      "等效圓幾何所保留的總斷面積"
+    ],
+    "answer": 1,
+    "solution": "等效圓由總鋼材面積決定，因而提供面積與直徑換算的方便方式。但束內鋼筋排列、相互接觸及周圍材料是否進入間隙，都不是一圈外形給出的資料。需要接面觀測或清楚另外定義有效周長，才可討論所用的黏結面積。",
+    "explanation": "等效圓由總鋼材面積決定，因而提供面積與直徑換算的方便方式。但束內鋼筋排列、相互接觸及周圍材料是否進入間隙，都不是一圈外形給出的資料。需要接面觀測或清楚另外定義有效周長，才可討論所用的黏結面積。",
+    "optionExplanations": [
+      "這是題目已明說的模型作用",
+      "正確：面積同等不足以恢復各根界面幾何",
+      "圓直徑可由保留的面積算回",
+      "總面積本來就是等效圓保留的量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3807",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3807,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜鋼材截面及接觸周界",
+    "question": "教學的三支同徑束筋總面積 540 mm²，三根各自平均軸向應力為 80、100、120 MPa。若各根長向應力於其截面均勻，總拉力為何？",
+    "options": [
+      "54 kN",
+      "18 kN",
+      "60 kN",
+      "162 kN"
+    ],
+    "answer": 0,
+    "solution": "三支同徑使每根鋼材面積同為一百八十平方毫米。將各支的應力乘自己的面積後加總，相當於把八十與一百及一百二十兆帕的和乘一百八十。得到五萬四千牛頓，即五十四千牛頓。不能把總面積重複分配給每根個別應力。",
+    "explanation": "三支同徑使每根鋼材面積同為一百八十平方毫米。將各支的應力乘自己的面積後加總，相當於把八十與一百及一百二十兆帕的和乘一百八十。得到五萬四千牛頓，即五十四千牛頓。不能把總面積重複分配給每根個別應力。",
+    "optionExplanations": [
+      "正確：每根各以自己的截面面積計力後加總",
+      "是其中一根用了平均應力的力量",
+      "並非乘各支面積後正確相加的結果",
+      "將總面積錯套到每一根分力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3808",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3808,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜鋼材截面及接觸周界",
+    "question": "兩支相同彈性模數的束筋截面各 150、250 mm²；某截面處應變計讀 800、400 με。若只想找到「合計拉力除總面積」的等效應變，按同一模數換算，應為何？",
+    "options": [
+      "550 με",
+      "600 με",
+      "500 με",
+      "1,200 με"
+    ],
+    "answer": 0,
+    "solution": "兩鋼筋模數相同，總力量等於共同模數乘兩根應變各乘其截面的和。再除總鋼材面積和該模數，等效應變等於依面積加權的平均。一百五十取八百、兩百五十取四百，合後除四百，得到五百五十微應變。",
+    "explanation": "兩鋼筋模數相同，總力量等於共同模數乘兩根應變各乘其截面的和。再除總鋼材面積和該模數，等效應變等於依面積加權的平均。一百五十取八百、兩百五十取四百，合後除四百，得到五百五十微應變。",
+    "optionExplanations": [
+      "正確：依每支受力截面的面積作為權重",
+      "將不等截面的兩應變做純算術平均",
+      "權重不符合一百五十與兩百五十之比",
+      "只把兩應變相加而未保留總面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3809",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3809,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜鋼材截面及接觸周界",
+    "question": "兩束鋼筋的鋼材總截面一致，但甲是並排、乙分向排列。針對總拉力傳入混凝土的比較，哪個敘述合理？",
+    "options": [
+      "同樣鋼種可省去鋼筋實際相鄰關係",
+      "應註明相鄰關係與接觸幾何，再比較界面讀值",
+      "若幾何不同，兩組原始量測皆不可使用",
+      "總面積相同就已決定兩組所有界面應力相同"
+    ],
+    "answer": 1,
+    "solution": "鋼材總面積描述的是一定截面上的鋼量，未包含每根與周圍介質的相互接觸方式。若力需由筋面進入混凝土，排列差異可能影響量測的局部反應。兩組原始資料仍可使用，但應說清幾何、承載條件及其比較適用性。",
+    "explanation": "鋼材總面積描述的是一定截面上的鋼量，未包含每根與周圍介質的相互接觸方式。若力需由筋面進入混凝土，排列差異可能影響量測的局部反應。兩組原始資料仍可使用，但應說清幾何、承載條件及其比較適用性。",
+    "optionExplanations": [
+      "鋼材材性和接觸幾何是不同條件",
+      "正確：力的傳遞還依接觸界面與排列",
+      "幾何不同比較時需加註而非捨棄證據",
+      "總面積不能推回完整應力場"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3810",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3810,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜鋼材截面及接觸周界",
+    "question": "理想化的三支束筋沿橫向設在 −30、0、+30 mm，三支平行軸拉力分別 6、12、18 kN。若改用一個等效力保留總軸力與對中心的力矩，其作用線在哪一邊偏多少？",
+    "options": [
+      "+30 mm",
+      "+20 mm",
+      "0 mm",
+      "+10 mm"
+    ],
+    "answer": 3,
+    "solution": "總拉力為三十六千牛頓。正側十八千牛頓乘正三十毫米，負側六千牛頓乘負三十毫米，中間一支力臂為零，所得帶號矩為正三百六十千牛頓毫米。以合矩除總拉力得正十毫米。與束筋截面的幾何中心不同，合力位置取決於分力。",
+    "explanation": "總拉力為三十六千牛頓。正側十八千牛頓乘正三十毫米，負側六千牛頓乘負三十毫米，中間一支力臂為零，所得帶號矩為正三百六十千牛頓毫米。以合矩除總拉力得正十毫米。與束筋截面的幾何中心不同，合力位置取決於分力。",
+    "optionExplanations": [
+      "直接把外側大力的所在當合力線",
+      "將兩邊力矩都以同號相加後估算過大",
+      "幾何排列對稱不保證分力對稱",
+      "正確：使用帶號力矩除所有分力總和"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3811",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3811,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜區段受力平衡",
+    "question": "假想束筋鋼材拉力沿嵌入段由外端 24 kN 減到 10 kN。區間長 100 mm，題設總有效接觸周長 70 mm，忽略其他力路。平均界面剪應力幅值為何？",
+    "options": [
+      "0.20 MPa",
+      "1.4 MPa",
+      "3.4 MPa",
+      "2.0 MPa"
+    ],
+    "answer": 3,
+    "solution": "把鋼筋該段取成自由體，兩端軸力的差十四千牛頓，必由區間界面合剪力提供。有效面積是接觸周長七十乘長度一百，得到七千平方毫米。將一萬四千牛頓除以上述面積，即每平方毫米二牛頓。",
+    "explanation": "把鋼筋該段取成自由體，兩端軸力的差十四千牛頓，必由區間界面合剪力提供。有效面積是接觸周長七十乘長度一百，得到七千平方毫米。將一萬四千牛頓除以上述面積，即每平方毫米二牛頓。",
+    "optionExplanations": [
+      "沒有一致換算千牛頓與平方毫米",
+      "把內端還留在鋼材的拉力當成界面傳力",
+      "把外端全部軸力都當成區間傳力",
+      "正確：以兩端軸力差除指定表面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3812",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3812,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜區段受力平衡",
+    "question": "同一根束筋試件有兩連續區段，標距各 50 mm，起點、中點、終點的鋼筋合計拉力為 30、18、12 kN。兩段採相同有效周長。何者成立？",
+    "options": [
+      "第一段平均傳力應力是第二段兩倍",
+      "兩段平均剪應力之比是 30 除 12",
+      "兩段平均剪應力相同，因幾何相同",
+      "第二段平均剪應力是第一段兩倍"
+    ],
+    "answer": 0,
+    "solution": "兩段長度和有效周長相同，使各自平均界面剪應力的面積分母一致。第一段軸力下降十二千牛頓，第二段只下降六；依自由體平衡，須比較傳往混凝土的力差，而不是直接比較起點和終點剩餘拉力。因此第一的平均值是第二的兩倍。",
+    "explanation": "兩段長度和有效周長相同，使各自平均界面剪應力的面積分母一致。第一段軸力下降十二千牛頓，第二段只下降六；依自由體平衡，須比較傳往混凝土的力差，而不是直接比較起點和終點剩餘拉力。因此第一的平均值是第二的兩倍。",
+    "optionExplanations": [
+      "正確：用每段力差，而非總力端值",
+      "只用端點剩餘力之比，沒拿區段差",
+      "同幾何不強迫各段傳力相同",
+      "把較大的一段與較小的一段顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3813",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3813,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜區段受力平衡",
+    "question": "束筋拉拔課堂模型取某段，長 80 mm，外端合計軸力 20 kN；假設該段有效周長 60 mm、平均界面剪應力 2 MPa，內端尚有多少拉力？",
+    "options": [
+      "20.0 kN",
+      "29.6 kN",
+      "9.6 kN",
+      "10.4 kN"
+    ],
+    "answer": 3,
+    "solution": "先由平均界面剪應力乘有效表面積，得到二乘六十乘八十為九千六百牛頓，也就是九點六千牛頓。這是外端軸力經這一段傳給周圍的量。內端的拉力須由二十減九點六，留下十點四，不能直接把已傳走的力當剩餘力。",
+    "explanation": "先由平均界面剪應力乘有效表面積，得到二乘六十乘八十為九千六百牛頓，也就是九點六千牛頓。這是外端軸力經這一段傳給周圍的量。內端的拉力須由二十減九點六，留下十點四，不能直接把已傳走的力當剩餘力。",
+    "optionExplanations": [
+      "未將已發生的界面力反映到內端",
+      "把向外傳離的力在內端反向加回",
+      "這個是區間傳給混凝土的力",
+      "正確：外端二十扣除區段已傳走的九點六"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3814",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3814,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜區段受力平衡",
+    "question": "同一束筋報表用每支全周和的名義周長算一組平均黏結應力，另一組用標測的有效周長，但兩組都量到同一區段力差。何者適當？",
+    "options": [
+      "用更長周長的那組必得到較高報表應力",
+      "同力差下不論分母取什麼都會是同應力",
+      "兩應力先標所用周長，不能當成接面反應已不同",
+      "只要兆帕一致，分母無須明示"
+    ],
+    "answer": 2,
+    "solution": "平均應力同時依分子力量與接面積定義而變，接面積又包含使用的周長和區段長度。若只是改變周長定義，在真實力差不變的情況仍可得不同報表值。需要保留各算式所採的接觸界面範圍，才可把兩組結果放在共同基準比較。",
+    "explanation": "平均應力同時依分子力量與接面積定義而變，接面積又包含使用的周長和區段長度。若只是改變周長定義，在真實力差不變的情況仍可得不同報表值。需要保留各算式所採的接觸界面範圍，才可把兩組結果放在共同基準比較。",
+    "optionExplanations": [
+      "以較大的周長當分母會降低平均量",
+      "同力量不能消除面積定義差異",
+      "正確：不同正規化基準足以改變報表應力",
+      "單位相同不會補足遺漏的面積定義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3815",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3815,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜區段受力平衡",
+    "question": "假想一支束內帶感測器的鋼筋面積 200 mm²、線彈性模數 200 GPa。它在某兩處的軸向應變先後為 600 與 400 με，兩處軸向力差約為何？",
+    "options": [
+      "16 kN",
+      "40 kN",
+      "24 kN",
+      "8 kN"
+    ],
+    "answer": 3,
+    "solution": "先以帶號應變差取得兩百微應變，再乘鋼材彈性模數得四十兆帕的平均應力差。乘該支自己的兩百平方毫米截面，為八千牛頓。也可各算兩處力再相減，但不能將其中一處的絕對力量直接當成區段傳力。",
+    "explanation": "先以帶號應變差取得兩百微應變，再乘鋼材彈性模數得四十兆帕的平均應力差。乘該支自己的兩百平方毫米截面，為八千牛頓。也可各算兩處力再相減，但不能將其中一處的絕對力量直接當成區段傳力。",
+    "optionExplanations": [
+      "是後一處的絕對軸力，不是差量",
+      "四十是應力差的兆帕數，未轉為力量",
+      "是前一處的絕對軸力，未扣後處",
+      "正確：用應變差乘相同模數與這根鋼材面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3816",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3816,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜區段受力平衡",
+    "question": "一個束筋拉拔試件只設一支鋼筋的應變表，另記夾具總拉力。只憑這兩類讀值能否畫出另外兩支鋼筋各自的沿長力分布？",
+    "options": [
+      "不能，其他支的分布需量測或有經證實的分配條件",
+      "能，只要總力相同就可假定每支相同應變",
+      "能，已測一支的沿長曲線可作另外兩支原始紀錄",
+      "不能，所以已測這支的讀值也必作廢"
+    ],
+    "answer": 0,
+    "solution": "夾具總力可作外部平衡及資料核對，但只給束筋的合量，不唯一解出每根在各截面的受力。另兩根若無應變量測，需經合理模型假設或其他獨立證據才能估算。不可把一條已測曲線複製成其他鋼筋的原始紀錄。",
+    "explanation": "夾具總力可作外部平衡及資料核對，但只給束筋的合量，不唯一解出每根在各截面的受力。另兩根若無應變量測，需經合理模型假設或其他獨立證據才能估算。不可把一條已測曲線複製成其他鋼筋的原始紀錄。",
+    "optionExplanations": [
+      "正確：分開總合量與成員局部分布的證據",
+      "平衡總力不足以保證三支分力相同",
+      "單根量測並不直接代表其他鋼材",
+      "未測數據不會否定實際已測的記錄"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3817",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3817,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜區段受力平衡",
+    "question": "束筋測試報同一區段的總傳力 12 kN，周長基準 80 mm，量測長 50 mm。新版圖表改採 100 mm 的名義周長，其他皆不變。兩種平均應力依序為何？",
+    "options": [
+      "3.0、2.4 MPa",
+      "兩者均 3.0 MPa",
+      "2.4、3.0 MPa",
+      "3.0、3.75 MPa"
+    ],
+    "answer": 0,
+    "solution": "同一分子一萬兩千牛頓，原基準面積是四千平方毫米，新則是五千平方毫米。因此兩個平均應力是三點零和二點四兆帕。周長的名義取法改變後，面積變大會讓報表平均值下降，但不代表試件量得的傳力也隨之改變。",
+    "explanation": "同一分子一萬兩千牛頓，原基準面積是四千平方毫米，新則是五千平方毫米。因此兩個平均應力是三點零和二點四兆帕。周長的名義取法改變後，面積變大會讓報表平均值下降，但不代表試件量得的傳力也隨之改變。",
+    "optionExplanations": [
+      "正確：各自用周長乘同一段長正規化",
+      "忽略報表換了面積基準",
+      "把舊新周長分母互換",
+      "名義周長變大時，平均應力不會增大"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3818",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3818,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜區段受力平衡",
+    "question": "三支理想束筋在同一截面的總拉力 45 kN。獨立量測證明兩外側筋在該截面各為 12 kN。假定沒有其他鋼材承受這項總力，中間筋分力及占比為何？",
+    "options": [
+      "21 kN，約 46.7%",
+      "33 kN，約 73.3%",
+      "24 kN，約 53.3%",
+      "15 kN，約 33.3%"
+    ],
+    "answer": 0,
+    "solution": "三根各自的軸力加起來才是題設的束筋總軸力。從四十五扣掉兩根各十二的外筋力，留下二十一千牛頓。再除總力四十五，取得約百分之四十六點七。均分法只有三根確實等力時才適用，本題已量得兩根分力。",
+    "explanation": "三根各自的軸力加起來才是題設的束筋總軸力。從四十五扣掉兩根各十二的外筋力，留下二十一千牛頓。再除總力四十五，取得約百分之四十六點七。均分法只有三根確實等力時才適用，本題已量得兩根分力。",
+    "optionExplanations": [
+      "正確：用截面平衡扣除兩根已知分力",
+      "只扣除其中一支外筋",
+      "是兩根外筋合量及其比例",
+      "擅自改成三根均分總量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3819",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3819,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜局部滑移與量測證據",
+    "question": "一件假想束筋試驗在同方向上，以固定地面判讀鋼筋端位移 +1.8 mm，旁邊混凝土固定參考點為 +0.3 mm。以鋼端相對混凝土為正滑移，得到多少？",
+    "options": [
+      "−1.5 mm",
+      "+1.5 mm",
+      "+2.1 mm",
+      "+1.8 mm"
+    ],
+    "answer": 1,
+    "solution": "兩類讀值在同一全局方向並以同一基準量測，局部滑移要以鋼端位置扣除混凝土相鄰點的運動。正一點八減正零點三得到正一點五毫米。若未扣材料參考點移動，會將一部分共同平移誤認成界面相對滑移。",
+    "explanation": "兩類讀值在同一全局方向並以同一基準量測，局部滑移要以鋼端位置扣除混凝土相鄰點的運動。正一點八減正零點三得到正一點五毫米。若未扣材料參考點移動，會將一部分共同平移誤認成界面相對滑移。",
+    "optionExplanations": [
+      "將要求的相對方向顛倒",
+      "正確：以鋼端減混凝土在同方向的位移",
+      "將兩度平移相加而非取差",
+      "只保留鋼端對地面的位移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3820",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3820,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜局部滑移與量測證據",
+    "question": "同一束筋拉拔報告分成「載入端滑移」與「未直接施力端滑移」。一次試驗分別記到兩條不同曲線。可如何描述？",
+    "options": [
+      "兩條線應合成一條並刪除取值位置",
+      "都是滑移，所以每個載力的數字應相同",
+      "兩者對應不同部位，需分開報其標距與參考",
+      "較小的那支表一定故障"
+    ],
+    "answer": 2,
+    "solution": "兩端與周圍混凝土的變形狀態及鋼筋沿長受力可能不同，因此兩端相對位移不一定一致。即使物理單位一樣，兩個位置仍是各自的觀測。為能重做或理解曲線應加註測點、參考與加載邊界，不必在沒有證據時先判某一表有故障。",
+    "explanation": "兩端與周圍混凝土的變形狀態及鋼筋沿長受力可能不同，因此兩端相對位移不一定一致。即使物理單位一樣，兩個位置仍是各自的觀測。為能重做或理解曲線應加註測點、參考與加載邊界，不必在沒有證據時先判某一表有故障。",
+    "optionExplanations": [
+      "刪除相對位置使數據難以解讀",
+      "相同量綱無法證明不同位置反應相同",
+      "正確：保留兩個端部觀測的物理與幾何定義",
+      "較小不等於儀器有錯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3821",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3821,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜局部滑移與量測證據",
+    "question": "假想束筋試驗有兩筆同量測基準的記錄，當荷載 4、10 kN 時端部滑移為 0.30、0.70 mm。課堂問兩筆間的端部載力－滑移斜率，哪項正確？",
+    "options": [
+      "約 13.3 kN/mm",
+      "25.0 kN/mm",
+      "約 14.3 kN/mm",
+      "15.0 kN/mm"
+    ],
+    "answer": 3,
+    "solution": "兩點之間力增加六千牛頓，而滑移增加零點四毫米，故所取弦線斜率是六除零點四，等於十五千牛頓每毫米。它只對應指定的量測區間與試件邊界，並不代表任意滑移狀態的斜率，更不能說這是材料的彈性模數。",
+    "explanation": "兩點之間力增加六千牛頓，而滑移增加零點四毫米，故所取弦線斜率是六除零點四，等於十五千牛頓每毫米。它只對應指定的量測區間與試件邊界，並不代表任意滑移狀態的斜率，更不能說這是材料的彈性模數。",
+    "optionExplanations": [
+      "用首點連原點而忽略後點",
+      "把末點全部力量除區間滑移差",
+      "用末點連原點，而非指定兩點",
+      "正確：用兩端觀測的力差和滑移差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3822",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3822,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜局部滑移與量測證據",
+    "question": "假想同一拉拔位移時，束筋與周圍材料在外端發生滑移 0.50 mm，區間內另一端滑移 0.10 mm。依坐標從外端朝另一端為正，兩端距離 100 mm。兩滑移讀值之間平均梯度為何？",
+    "options": [
+      "−0.040 mm/mm",
+      "−0.004 mm/mm",
+      "+0.004 mm/mm",
+      "+0.006 mm/mm"
+    ],
+    "answer": 1,
+    "solution": "沿題目指定的坐標正向，後方滑移讀值減去外端，為零點一減零點五等於負零點四毫米。再除測點間距一百毫米，得到每毫米負零點零零四毫米。平均梯度只表達兩測點之間的變化率，不表示區間內每個位置必以此值線性變化。",
+    "explanation": "沿題目指定的坐標正向，後方滑移讀值減去外端，為零點一減零點五等於負零點四毫米。再除測點間距一百毫米，得到每毫米負零點零零四毫米。平均梯度只表達兩測點之間的變化率，不表示區間內每個位置必以此值線性變化。",
+    "optionExplanations": [
+      "少一個十倍的間距換算",
+      "正確：末讀值減初讀值後除全測距並保留符號",
+      "把中心坐標順序反轉了",
+      "將不同位置滑移絕對值相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3823",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3823,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜局部滑移與量測證據",
+    "question": "某束筋拉拔只有荷載／滑移曲線，報告沒追蹤嵌入段表面交換的局部力。哪個陳述不能由曲線單獨證明？",
+    "options": [
+      "局部未量測的資訊可在報告中註明未知",
+      "整段各小區間的界面應力分布都已知",
+      "所報曲線應記錄加載狀態及相對參考",
+      "已有該試體端部力與滑移可作對照"
+    ],
+    "answer": 1,
+    "solution": "構件總力和端部滑移是整體或指定點的反應，可以用於比較同一定義的測試。它們一般不足以反推出沿長每個小區間的局部黏結應力，因多種空間分布可產生類似整體關係。若要說明局部量，應另有分布的資訊或模型假設。",
+    "explanation": "構件總力和端部滑移是整體或指定點的反應，可以用於比較同一定義的測試。它們一般不足以反推出沿長每個小區間的局部黏結應力，因多種空間分布可產生類似整體關係。若要說明局部量，應另有分布的資訊或模型假設。",
+    "optionExplanations": [
+      "對未知的局部量應保留原不確定性",
+      "正確：沒有獨立空間資料時不能唯一辨認局部分布",
+      "清楚加載與參考有利資料重現",
+      "試驗已有對應原始觀測以供端部比較"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3824",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3824,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜局部滑移與量測證據",
+    "question": "假想拉拔試驗分兩個參考邊界：試驗機讀推進 1.2 mm；感測器另量得指定嵌入區段兩端沿同一方向的相對變位 0.75 mm。若兩數均確定且只有嵌入段內外位移串接，應如何報不在這段中的總變位？",
+    "options": [
+      "約 1.2 mm，這是扣掉嵌入位移的量",
+      "約 1.95 mm，應把兩個裝置變位相加",
+      "約 0.75 mm，這是嵌入段外的讀值",
+      "約 0.45 mm，原因仍須獨立追查"
+    ],
+    "answer": 3,
+    "solution": "按照題設，試驗機的移動量包含被直接量到的段內位移和其餘區域的合計。將一點二扣掉零點七五留下零點四五毫米。此差只表達兩觀測邊界之間的未分類總量，尚不能說它全由某一個夾具或界面發生。",
+    "explanation": "按照題設，試驗機的移動量包含被直接量到的段內位移和其餘區域的合計。將一點二扣掉零點七五留下零點四五毫米。此差只表達兩觀測邊界之間的未分類總量，尚不能說它全由某一個夾具或界面發生。",
+    "optionExplanations": [
+      "這是總量而非扣除後的外區",
+      "已在總量之內的位移不可再加一次",
+      "這是段內直接讀值，與所求區段不同",
+      "正確：總量扣可核對的段內量，保留其他來源未辨認"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3825",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3825,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜局部滑移與量測證據",
+    "question": "兩個束筋原始案例採北向座標為正與向施力端為正，所報滑移符號不同。欲比較同一次運動的資料，最重要是哪個動作？",
+    "options": [
+      "把兩資料都取絕對值等同保留完整方向",
+      "選正值的圖表，不比較負值資料",
+      "核對兩個正向定義，將讀數換成同一座標",
+      "將圖的線色換成一樣就足以比對"
+    ],
+    "answer": 2,
+    "solution": "同一相對移動在不同正向定義下可以出現相反符號，並不表示試樣反應不符合力學。研究者欲比較方向，需先辨明兩個正向指向，再依關係轉換數值及其對應荷載。只取絕對值雖保留幅值，卻無法判別滑移何方。",
+    "explanation": "同一相對移動在不同正向定義下可以出現相反符號，並不表示試樣反應不符合力學。研究者欲比較方向，需先辨明兩個正向指向，再依關係轉換數值及其對應荷載。只取絕對值雖保留幅值，卻無法判別滑移何方。",
+    "optionExplanations": [
+      "取絕對值會丟失方向",
+      "負值可能是正確方向記錄不可丟掉",
+      "正確：同一物理運動先採同一座標才能比較符號",
+      "線色是呈現方式，不解決定義差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3826",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3826,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "束筋局部傳力試驗｜局部滑移與量測證據",
+    "question": "假想研究記甲與乙兩束筋均在相同 2 mm 端部滑移時，各重複兩次，總力是甲的 14、18 kN 與乙的 15、17 kN。若只描述兩組觀測原始數據，何者準確？",
+    "options": [
+      "甲最大值較大，所以甲 的平均也較大",
+      "兩組平均都是 16 kN，但觀測極差不同",
+      "兩組平均相同，故每個重複試件觀測都相同",
+      "乙的觀測極差比較大，因為最小值較大"
+    ],
+    "answer": 1,
+    "solution": "平均分別將各組兩個力值加總後除以二，剛好都為十六千牛頓。極差則取同組最大減最小，甲是四千牛頓，乙是二千牛頓。這是指定滑移同時點的有限觀測散布，不可由兩個重複樣本精確宣布母體的變異程度。",
+    "explanation": "平均分別將各組兩個力值加總後除以二，剛好都為十六千牛頓。極差則取同組最大減最小，甲是四千牛頓，乙是二千牛頓。這是指定滑移同時點的有限觀測散布，不可由兩個重複樣本精確宣布母體的變異程度。",
+    "optionExplanations": [
+      "最大值與較低的最小值會在平均互抵",
+      "正確：要同時保留集中趨勢及重複量測差",
+      "同平均不表示對應數字完全一致",
+      "極差使用兩個端值，不由最小的一個決定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metelli 等第一手研究：束筋局部黏結行為試驗（Heriot-Watt 正本）",
+        "url": "https://researchportal.hw.ac.uk/files/44846014/suco.202000576.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
