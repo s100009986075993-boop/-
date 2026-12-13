@@ -7622,5 +7622,3869 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4636",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4636,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：面框與開孔區分",
+    "question": "核准樣為 GDK 圖中外框 445 × 70 mm 的鋁柵，工班把這兩個外框數字當作踢腳開孔大小。怎麼修正？",
+    "options": [
+      "先依 412 × 57 mm 安裝尺度套實樣，再放樣",
+      "按 445 × 70 mm 直接開孔，外框與入板尺寸相同",
+      "按 445 × 57 mm 開孔，只在高度方向扣邊",
+      "按 412 × 70 mm 開孔，取每個方向較大尺寸"
+    ],
+    "answer": 0,
+    "solution": "原廠把表面看到的罩件尺寸與進板的安裝尺度分開。拿外框當切割樣，會把原本應遮蓋孔緣的搭邊扣掉。應先確認型號的安裝圖與實件中跨入板材的部位，不能只用外觀看到的長高推論切口。這不是從全板面積估算通風性能。",
+    "explanation": "原廠把表面看到的罩件尺寸與進板的安裝尺度分開。拿外框當切割樣，會把原本應遮蓋孔緣的搭邊扣掉。應先確認型號的安裝圖與實件中跨入板材的部位，不能只用外觀看到的長高推論切口。這不是從全板面積估算通風性能。",
+    "optionExplanations": [
+      "正確：取安裝剖面尺度而非照外框切",
+      "開成外廓尺寸可能失去搭邊遮口",
+      "仍以外框寬取代進板寬",
+      "以外框高度錯代入板高度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GDK DAN KAMI 廚櫃配件尺度圖",
+        "url": "https://www.gdkdankami.com/document/1/c76_ACCESORIOS%20COCINA%20WEB.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4637",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4637,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：水平遮蓋餘量",
+    "question": "一件面框寬 445 mm 的格柵，批准孔寬 412 mm；兩個中心線原應對齊。現場面框向右偏 4 mm。以孔兩側計面框覆蓋寬，左、右各為何？",
+    "options": [
+      "左 16.5、右 16.5 mm",
+      "左 29、右 37 mm",
+      "左 12.5、右 20.5 mm",
+      "左 20.5、右 12.5 mm"
+    ],
+    "answer": 2,
+    "solution": "外框與孔寬差三十三毫米，原對中時左右各十六點五毫米。面框往右移四毫米後，左外緣也往右，蓋住左孔緣較少；右邊則相反。兩量一減一加仍總共三十三毫米。這只檢核外觀遮邊，不代表固定腳也能照同一偏量裝入。",
+    "explanation": "外框與孔寬差三十三毫米，原對中時左右各十六點五毫米。面框往右移四毫米後，左外緣也往右，蓋住左孔緣較少；右邊則相反。兩量一減一加仍總共三十三毫米。這只檢核外觀遮邊，不代表固定腳也能照同一偏量裝入。",
+    "optionExplanations": [
+      "忽略題示的右向偏移",
+      "誤把全寬差作單側基準",
+      "正確：依移動方向先減左再增右",
+      "把偏移後兩側的結果交換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GDK DAN KAMI 廚櫃配件尺度圖",
+        "url": "https://www.gdkdankami.com/document/1/c76_ACCESORIOS%20COCINA%20WEB.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4638",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4638,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：通過截面與外框面積",
+    "question": "Naber 格柵 1 外廓 480 × 84 mm，原廠頁另列約 265 cm² 載明通過截面。做材料紀錄時應記哪個值為原廠的格柵通過截面？",
+    "options": [
+      "約 668.2 cm²，把外廓與截面相加",
+      "約 138.2 cm²，將外廓面積扣表列截面",
+      "403.2 cm²，因外廓乘積都是可通區",
+      "約 265 cm²，不直接以外廓乘積代替"
+    ],
+    "answer": 3,
+    "solution": "計算外廓所得四百零三點二平方公分涵蓋框與葉片等部件，不是空氣可穿過的實際開放面。原廠已另列約二百六十五平方公分，可作該件的對照資料。完工仍需查背後有無遮堵，不能把產品數字直接視為整套櫃體的氣流量。",
+    "explanation": "計算外廓所得四百零三點二平方公分涵蓋框與葉片等部件，不是空氣可穿過的實際開放面。原廠已另列約二百六十五平方公分，可作該件的對照資料。完工仍需查背後有無遮堵，不能把產品數字直接視為整套櫃體的氣流量。",
+    "optionExplanations": [
+      "兩項資料的物理意義不宜相加",
+      "差額不是原廠標示的開放截面",
+      "將外框和葉片也當為開孔",
+      "正確：引用原廠對應欄並保留約值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Naber PRIME flow 底座格柵 1",
+        "url": "https://naber.com/en/PRIME-flow-Base-ventilation-grid-1-W-84-mm-L-480-mm-silver/8033012"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4639",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4639,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：孔背與面框雙對焦",
+    "question": "場勘發現格柵掛在踢腳正面，但背後切口整條較格柵的有效葉格往下錯位，只有上部很薄一條相通。應怎麼驗收？",
+    "options": [
+      "只要格柵水平就代表背孔已相通",
+      "以格柵牌號估算，背孔錯位不列缺失",
+      "用同色膠填前面框邊，略過背孔檢查",
+      "從前後兩面核對格柵的有效區與板孔重合"
+    ],
+    "answer": 3,
+    "solution": "面框能貼平踢腳板，只形成視覺收邊；空氣可否由柵間進入後方，仍由格柵有效開口與踢腳實際孔口的交集控制。已知兩者錯位，就要用前後或剖面核對交集是否符合圖樣，而不能直接以原廠零件數值當成全組狀態。",
+    "explanation": "面框能貼平踢腳板，只形成視覺收邊；空氣可否由柵間進入後方，仍由格柵有效開口與踢腳實際孔口的交集控制。已知兩者錯位，就要用前後或剖面核對交集是否符合圖樣，而不能直接以原廠零件數值當成全組狀態。",
+    "optionExplanations": [
+      "水平外觀沒有證明背孔位置",
+      "部件資料不能修正現場遮擋",
+      "前框填邊無法令錯位後孔移動",
+      "正確：看到入口葉間和後切口是否真實重合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Naber PRIME flow 底座格柵 1",
+        "url": "https://naber.com/en/PRIME-flow-Base-ventilation-grid-1-W-84-mm-L-480-mm-silver/8033012"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4640",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4640,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：同長格柵異面高",
+    "question": "設計板面限格柵外高不超過 95 mm，樣本 Naber 格柵 1 和 2 同長 480 mm。按原廠外廓高度先篩怎麼做？",
+    "options": [
+      "格柵 2 先保留；格柵 1 高度超限 11 mm",
+      "格柵 1 先保留；格柵 2 高度超限 9 mm",
+      "兩款都剔除，因 480 mm 高於 95 mm",
+      "兩款都保留，因兩者同長"
+    ],
+    "answer": 1,
+    "solution": "同產品家族有同長不同外高的格柵，應抓題目所控制的垂直方向比較。第一款八十四毫米落在九十五以下，第二款一百零四超出九毫米。這輪只做外廓篩查，沒證明第一款的開孔、背部空間和其他核准條件都已有符合。",
+    "explanation": "同產品家族有同長不同外高的格柵，應抓題目所控制的垂直方向比較。第一款八十四毫米落在九十五以下，第二款一百零四超出九毫米。這輪只做外廓篩查，沒證明第一款的開孔、背部空間和其他核准條件都已有符合。",
+    "optionExplanations": [
+      "把八十四的餘量誤當超限",
+      "正確：選擇正確的尺寸方向與兩款數據",
+      "四百八十是水平長不是垂直高度",
+      "同長無法通過高度篩查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Naber PRIME flow 底座格柵 2",
+        "url": "https://naber.com/en/PRIME-flow-Base-ventilation-grid-2-W-104-mm-L-480-mm-silver/8033013"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4641",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4641,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：壓入與外罩工序",
+    "question": "Furnica 型錄的一個家具格柵示範為壓入預製孔，其外緣應與板就位；Naber 示範款為在開孔前方固定。施工員將兩種款都寫成壓入。應如何更正？",
+    "options": [
+      "全統一壓入，因兩者都屬面板格柵",
+      "比對選定貨號，分辨壓入與開孔前方固定",
+      "只要格柵長寬近似即不用查工序",
+      "兩型都只用周邊封膠代替原廠安裝"
+    ],
+    "answer": 1,
+    "solution": "兩件的名稱都提到踢腳通風，但和面板相接的做法不同。壓入款需要一個能容納本體的準備孔，固定於孔前者要按其連接位置留接合面。若只靠外輪廓或通用用途合併工法，可能導致開孔、背部或固定界面與實際配件不合。",
+    "explanation": "兩件的名稱都提到踢腳通風，但和面板相接的做法不同。壓入款需要一個能容納本體的準備孔，固定於孔前者要按其連接位置留接合面。若只靠外輪廓或通用用途合併工法，可能導致開孔、背部或固定界面與實際配件不合。",
+    "optionExplanations": [
+      "共同名稱不足以證明工序一致",
+      "正確：保留設計中不同的安裝接合關係",
+      "尺寸類似不能代替樣件的裝配圖",
+      "任意封膠不替代設計的固定方法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Furnica 家具用鋁格柵產品",
+        "url": "https://furnica.com/products/aluminum-air-vent-grill-18-7-8-x-3-1-8-inch-silver"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4642",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4642,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：踢腳退卸空間",
+    "question": "專案踢腳板原要可整片取下清潔，後加格柵後，板能正常就位卻無法按原方向拆出，因格柵面緣被相鄰端板扣住。如何查？",
+    "options": [
+      "記錄就位狀態，另查卸出路徑與端板干涉",
+      "原來踢腳可拆，新增格柵後自動仍可",
+      "只確認格柵未突出通道，就不必實際拆出",
+      "維持到底座外觀齊平，維護功能毋須檢驗"
+    ],
+    "answer": 0,
+    "solution": "踢腳可拆是完工後的使用要求，不等於當下組起來不干涉。如果新增的格柵與端板發生搭扣，就要量其位移所需的側向或前向空間，核對原認可的拆除程序。驗收用能完成的操作證據，不能用靜止看來齊整的樣子作為替代。",
+    "explanation": "踢腳可拆是完工後的使用要求，不等於當下組起來不干涉。如果新增的格柵與端板發生搭扣，就要量其位移所需的側向或前向空間，核對原認可的拆除程序。驗收用能完成的操作證據，不能用靜止看來齊整的樣子作為替代。",
+    "optionExplanations": [
+      "正確：同時覆核成品及維護過程",
+      "新增構件可改變原來的拆卸條件",
+      "不突出通道不是拆卸路徑證據",
+      "平順外觀不能替代原專案維護要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Furnica 家具用鋁格柵產品",
+        "url": "https://furnica.com/products/aluminum-air-vent-grill-18-7-8-x-3-1-8-inch-silver"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4643",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4643,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：名義通過截面差",
+    "question": "Naber 格柵 1 表列約 265 cm²，格柵 2 約 327 cm²。採購要在零件比較欄說明格柵 2 比格柵 1 多多少，不推論裝後氣流。哪項正確？",
+    "options": [
+      "約多 20 cm²",
+      "約多 592 cm²",
+      "約多 62 cm²",
+      "約多 96 cm²"
+    ],
+    "answer": 2,
+    "solution": "應取原廠對兩件所列可通過截面相減，三百二十七減二百六十五得約六十二平方公分。二十毫米是兩款外廓高度之差，不可當成面積。這個零件比較不考慮背後孔口或障礙變化，因此只可用於產品資料核對，不等於換貨就會增加相同比例的實際風量。",
+    "explanation": "應取原廠對兩件所列可通過截面相減，三百二十七減二百六十五得約六十二平方公分。二十毫米是兩款外廓高度之差，不可當成面積。這個零件比較不考慮背後孔口或障礙變化，因此只可用於產品資料核對，不等於換貨就會增加相同比例的實際風量。",
+    "optionExplanations": [
+      "把外高差當成截面差",
+      "採兩截面相加而非比較差值",
+      "正確：由兩個同量綱表列值相減",
+      "不是兩個表列截面的差量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Naber PRIME flow 底座格柵 2",
+        "url": "https://naber.com/en/PRIME-flow-Base-ventilation-grid-2-W-104-mm-L-480-mm-silver/8033013"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4644",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4644,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：切口高度公差",
+    "question": "某踢腳格柵的試樣開孔核准為 57 ± 0.5 mm，高度三測站為 56.4、57.3、57.5 mm。按每點要求應判什麼？",
+    "options": [
+      "只有 57.3 mm 通過，兩個端點一律排除",
+      "兩點通過，只有 57.5 mm 超過上限",
+      "三點均通過，因為平均在公差中",
+      "兩點通過，只有 56.4 mm 少 0.1 mm"
+    ],
+    "answer": 3,
+    "solution": "專案允許區間為五十六點五至五十七點五毫米，等於上下界算通過。五十六點四比下限小零點一，其餘兩個值各自落在範圍內。不要把三處平均拿來當成單點或把上界一律排除，應記錄窄處在現場哪一區。",
+    "explanation": "專案允許區間為五十六點五至五十七點五毫米，等於上下界算通過。五十六點四比下限小零點一，其餘兩個值各自落在範圍內。不要把三處平均拿來當成單點或把上界一律排除，應記錄窄處在現場哪一區。",
+    "optionExplanations": [
+      "題目沒有要求嚴格小於邊界",
+      "上限值本身屬於允收範圍",
+      "平均不能遮蓋未符合的測站",
+      "正確：依兩界判讀並定位超差方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GDK DAN KAMI 廚櫃配件尺度圖",
+        "url": "https://www.gdkdankami.com/document/1/c76_ACCESORIOS%20COCINA%20WEB.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4645",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4645,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：下部封邊增厚",
+    "question": "同一格柵試嵌成功後才在孔上、下緣各貼 1.2 mm 厚封邊條。加工底板原孔恰為核准的 57 mm 成品淨高。完成後不改原孔時淨高為何？",
+    "options": [
+      "54.6 mm",
+      "57.0 mm",
+      "59.4 mm",
+      "55.8 mm"
+    ],
+    "answer": 0,
+    "solution": "兩條封邊都是向開孔的可用空間增加厚度，各占一點二毫米，應從原空間扣去合計二點四毫米。因核准尺度是成品淨高，放樣需考慮會進到孔內的飾材；未貼邊時能裝，不表示貼完兩面後仍有那個淨高。",
+    "explanation": "兩條封邊都是向開孔的可用空間增加厚度，各占一點二毫米，應從原空間扣去合計二點四毫米。因核准尺度是成品淨高，放樣需考慮會進到孔內的飾材；未貼邊時能裝，不表示貼完兩面後仍有那個淨高。",
+    "optionExplanations": [
+      "正確：扣除上下兩側侵入量",
+      "沒有考量孔緣新增加的材料",
+      "把向內占去空間誤作放大開孔",
+      "只扣其中一邊的厚度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GDK DAN KAMI 廚櫃配件尺度圖",
+        "url": "https://www.gdkdankami.com/document/1/c76_ACCESORIOS%20COCINA%20WEB.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4646",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4646,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：面框直平與踢腳回彈",
+    "question": "格柵未裝時可在平臺驗出面框平；裝後長向有一角翹起，拆下仍可平放。要再查哪個界面最能解釋？",
+    "options": [
+      "判為原廠整件必永久彎曲，無須量板材",
+      "查板件扭曲與背座接觸是否同面",
+      "以顏色深淺驗證是否有背座凸起",
+      "磨薄翹角可見面即可，略過板面狀態"
+    ],
+    "answer": 1,
+    "solution": "格柵拆下恢復平直，說明有理由把目光轉到安裝條件，不能只以裝上的姿態判為成品原始變形。可按已批准的實際裝配位置查踢腳板的平直、孔緣和接觸點，記錄裝前裝後差異，而不是調磨可見面掩蓋未確認的強迫變形。",
+    "explanation": "格柵拆下恢復平直，說明有理由把目光轉到安裝條件，不能只以裝上的姿態判為成品原始變形。可按已批准的實際裝配位置查踢腳板的平直、孔緣和接觸點，記錄裝前裝後差異，而不是調磨可見面掩蓋未確認的強迫變形。",
+    "optionExplanations": [
+      "與拆下仍平的觀察不一致",
+      "正確：比對能解釋兩種狀態差異的接觸面",
+      "顏色不是幾何支座的驗證方式",
+      "先改表面不一定解決板接觸偏差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Furnica 家具用鋁格柵產品",
+        "url": "https://furnica.com/products/aluminum-air-vent-grill-18-7-8-x-3-1-8-inch-silver"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4647",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4647,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：不同定尺不混料",
+    "question": "Häfele 型錄列兩件 60 mm 高、b 為 46 mm 的格柵，長度表一件 300 mm、一件 500 mm。料單若只留「高 60、b 46」，為何還要補資料？",
+    "options": [
+      "只要顏色同，長度不影響板的開口與固定",
+      "另列格柵長度與對應的產品料號",
+      "所有成品可在現場無條件截短或拼成任意長",
+      "高度相同已可認定兩件定尺也相同"
+    ],
+    "answer": 1,
+    "solution": "型錄同一高度及內部高度可對應多個水平長度，並分列個別貨號。若料單只存垂直尺度，無從核對需要落在當前踢腳區的水平尺寸。可否裁配也須依產品資料，不應以購得較長的貨直接在現場切短當預設補救。",
+    "explanation": "型錄同一高度及內部高度可對應多個水平長度，並分列個別貨號。若料單只存垂直尺度，無從核對需要落在當前踢腳區的水平尺寸。可否裁配也須依產品資料，不應以購得較長的貨直接在現場切短當預設補救。",
+    "optionExplanations": [
+      "色澤不決定實物外框能否對孔",
+      "正確：補齊區分兩款所欠的水平定尺",
+      "任意裁拼未由所給資料允許",
+      "兩組高度相等無法推出水平長相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Häfele 通風格柵產品型錄",
+        "url": "https://www.hafele.com/INTERSHOP/static/WFS/Haefele-COM-Site/-/Haefele-COM/en_US/opentext/assets/com/Hafele_Serbia_catalog.pdf#page=64"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4648",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4648,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫥櫃踢腳通風格柵／背夾定位",
+    "question": "櫃腳格柵插入樣板孔時可以就位，但本案背夾只在板背兩段保留的承接面上才能扣住。試件把這兩段切除，正面外框仍平整。加驗哪一項最能判斷是否確實固定？",
+    "options": [
+      "再用格柵外框高度算通過截面",
+      "以整個面框的長度代替夾點檢查",
+      "從正面重測表面與地板色差",
+      "試查背夾與保留板背的扣合"
+    ],
+    "answer": 3,
+    "solution": "正面座平只說明面框靠在板表，並不表示背面的夾件已將格柵固定。題設指定要有可扣的承接面，應在樣板背側直接查夾件和板背是否咬合，不應以看不見的項目推定合格。",
+    "explanation": "正面座平只說明面框靠在板表，並不表示背面的夾件已將格柵固定。題設指定要有可扣的承接面，應在樣板背側直接查夾件和板背是否咬合，不應以看不見的項目推定合格。",
+    "optionExplanations": [
+      "開口截面與夾件承接是不同測項",
+      "外長不代表兩段扣合存在",
+      "色差不是扣合證據",
+      "正確：直接查核題設固定界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Furnica 家具用鋁格柵產品",
+        "url": "https://furnica.com/products/aluminum-air-vent-grill-18-7-8-x-3-1-8-inch-silver"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4649",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4649,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：衝突定位先後",
+    "question": "踢腳完成面前方格柵與板孔皆可互合，但背後一塊已核准補強板遮住約一半有效區。最適合的變更流程？",
+    "options": [
+      "先保留原補強並提報開口位置整合",
+      "只換一個更長面框，不管背板覆蓋",
+      "自行裁去補強板，因外框合適就代表可進行",
+      "從正面油漆遮住看得到的背板即可簽收"
+    ],
+    "answer": 0,
+    "solution": "格柵與踢腳孔機件相配不能保證後方空間未被其他部件截斷。既有補強板有另外的核准用途，不能因可能遮柵便擅改；應留下遮蔽位置及各部件實況，協調可接受的孔、裝飾件位置或其他設計處置，再按批准樣板複驗。",
+    "explanation": "格柵與踢腳孔機件相配不能保證後方空間未被其他部件截斷。既有補強板有另外的核准用途，不能因可能遮柵便擅改；應留下遮蔽位置及各部件實況，協調可接受的孔、裝飾件位置或其他設計處置，再按批准樣板複驗。",
+    "optionExplanations": [
+      "正確：保留原部件要求並提出可重驗的介面事證",
+      "外框變長不必然清除背後遮擋",
+      "任意削減已核准部件超出表面安裝",
+      "色面遮掩不會恢復實際通過面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Naber PRIME flow 底座格柵 1",
+        "url": "https://naber.com/en/PRIME-flow-Base-ventilation-grid-1-W-84-mm-L-480-mm-silver/8033012"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4650",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4650,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：進入深度的餘量",
+    "question": "GDK 所示樣件入板深度 11 mm；此座踢腳從正面基準到後方的不可碰護板只有 10.2 mm。若禁止挖穿後板，應如何初判？",
+    "options": [
+      "所需深度多 0.8 mm，待改型或取得核准做法",
+      "不足 1.8 mm，因還要從 11 mm 扣 1 mm 外觀縫",
+      "足夠，因為面框寬與深度相互補償",
+      "尚餘 0.8 mm，安裝位置可直接放行"
+    ],
+    "answer": 0,
+    "solution": "深度須在同一正面基準上向內量。產品進板十一毫米，比場地可用十點二多零點八；即使面框的寬高有餘，也不能填補後方的深度差。既不許破壞後板，應更改核准件或條件並再試配，不可用外觀靠齊掩蓋內部擠壓。",
+    "explanation": "深度須在同一正面基準上向內量。產品進板十一毫米，比場地可用十點二多零點八；即使面框的寬高有餘，也不能填補後方的深度差。既不許破壞後板，應更改核准件或條件並再試配，不可用外觀靠齊掩蓋內部擠壓。",
+    "optionExplanations": [
+      "正確：沿共同基準得出深度不足量",
+      "額外外觀縫沒有列入題設",
+      "其他方向尺寸不補償該深度",
+      "把所需大於可用誤作有餘"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GDK DAN KAMI 廚櫃配件尺度圖",
+        "url": "https://www.gdkdankami.com/document/1/c76_ACCESORIOS%20COCINA%20WEB.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4651",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4651,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：同向葉片檢查",
+    "question": "同排格柵外框上下近似對稱，但剖面圖指定葉片依同方向排放。樣板第二件整件倒裝，寬高和開孔仍合格。如何判？",
+    "options": [
+      "將未倒裝的兩件也倒過來即可不用核圖",
+      "由色澤判斷方向，單靠表面相近放行",
+      "孔尺寸通過，仍須另驗葉片的安裝方向",
+      "只驗外框寬高，方向一律可互換"
+    ],
+    "answer": 2,
+    "solution": "外框幾何允許裝入兩個姿態，不代表葉片及內部界面的設計兩個姿態相同。題目明示完工方向一致，應在現場用剖面和方向記號核對裝配，再驗整排正面。若僅因倒裝時外框仍入孔就放行，會漏掉設計原先控制的安裝方位。",
+    "explanation": "外框幾何允許裝入兩個姿態，不代表葉片及內部界面的設計兩個姿態相同。題目明示完工方向一致，應在現場用剖面和方向記號核對裝配，再驗整排正面。若僅因倒裝時外框仍入孔就放行，會漏掉設計原先控制的安裝方位。",
+    "optionExplanations": [
+      "整排同樣裝反仍不符合圖面",
+      "顏色不是剖面方向的證據",
+      "正確：將機械可裝和設計方向分列",
+      "忽略題設的同向要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Naber PRIME flow 底座格柵 1",
+        "url": "https://naber.com/en/PRIME-flow-Base-ventilation-grid-1-W-84-mm-L-480-mm-silver/8033012"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4652",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4652,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：罩件與鄰片合縫",
+    "question": "踢腳格柵框寬與孔皆按圖，但格柵位在兩片板的拆合縫上方並跨縫一半。圖面要求左右片可單獨取下。哪項先審？",
+    "options": [
+      "用填縫材料把兩片板做成一片並保留標示可單拆",
+      "把格柵留在舊位，兩片板拆卸一律同時進行",
+      "只量格柵孔的單一高度，範圍通過就放行",
+      "調整格柵固定介面，讓兩片板各自可卸"
+    ],
+    "answer": 3,
+    "solution": "裝飾格柵的尺寸試合是零件本身的檢查，跨過分片縫則會影響兩塊板能否彼此獨立移動。已明定各片可單拆，就要重新查格柵固定及覆蓋位置，試拆兩方向。加封兩片或改成同時拆都不是符合原要求的處置。",
+    "explanation": "裝飾格柵的尺寸試合是零件本身的檢查，跨過分片縫則會影響兩塊板能否彼此獨立移動。已明定各片可單拆，就要重新查格柵固定及覆蓋位置，試拆兩方向。加封兩片或改成同時拆都不是符合原要求的處置。",
+    "optionExplanations": [
+      "把兩片變一體改變功能",
+      "同時拆不等於各能單獨拆",
+      "孔高不會回答兩片是否互相連住",
+      "正確：保持獨立拆卸的構造界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Furnica 家具用鋁格柵產品",
+        "url": "https://furnica.com/products/aluminum-air-vent-grill-18-7-8-x-3-1-8-inch-silver"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4653",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4653,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：施工定尺與多列覆核",
+    "question": "需在三個踢腳區裝 300 mm 長格柵，各區有一個對稱開口區，淨長為 304、309、293 mm。圖面要求外框至少兩側各留 4 mm 才不碰鄰封板。哪一區可先通過外框篩選？",
+    "options": [
+      "304 與 309 mm 兩區",
+      "只有 309 mm 區",
+      "三區皆可",
+      "304 與 293 mm 兩區"
+    ],
+    "answer": 1,
+    "solution": "格柵需容納三百毫米外框再加兩側各四毫米的留量，所以最小可用淨長三百零八毫米。三百零九達標，三百零四雖較面框寬但不足兩側空間，二百九十三甚至短於面框。這只作定位範圍篩選，不包含開孔深度或配件固定審查。",
+    "explanation": "格柵需容納三百毫米外框再加兩側各四毫米的留量，所以最小可用淨長三百零八毫米。三百零九達標，三百零四雖較面框寬但不足兩側空間，二百九十三甚至短於面框。這只作定位範圍篩選，不包含開孔深度或配件固定審查。",
+    "optionExplanations": [
+      "三百零四不足兩側留量",
+      "正確：唯一達最小三百零八毫米的可用區",
+      "另外兩區尚缺必要的放樣空間",
+      "兩處均不能達規定外框加餘量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Häfele 通風格柵產品型錄",
+        "url": "https://www.hafele.com/INTERSHOP/static/WFS/Haefele-COM-Site/-/Haefele-COM/en_US/opentext/assets/com/Hafele_Serbia_catalog.pdf#page=64"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4654",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4654,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：自由截面串聯上限",
+    "question": "同一開口路徑上，格柵標示有效開口 265 cm²，背方核准框件實際通過淨截面 210 cm²，兩者是前後串聯。未做氣流測試時可直接確定哪個幾何結論？",
+    "options": [
+      "整體至少有 265 cm²，背框資料不相關",
+      "前後截面相加為 475 cm²，因兩件都有孔",
+      "串聯可通過的截面不可能超過較小的 210 cm²",
+      "兩數平均為 237.5 cm²，可當完工氣流量"
+    ],
+    "answer": 2,
+    "solution": "兩個件是同一路徑先後經過，不能像獨立且真正並聯的開口一樣相加。已知背框自身截面較小，從幾何而言可通區不可能超越該瓶頸，況且前後錯位還可能更少。幾何上限不是預測空氣運轉流量，沒有其他資料不能推論。",
+    "explanation": "兩個件是同一路徑先後經過，不能像獨立且真正並聯的開口一樣相加。已知背框自身截面較小，從幾何而言可通區不可能超越該瓶頸，況且前後錯位還可能更少。幾何上限不是預測空氣運轉流量，沒有其他資料不能推論。",
+    "optionExplanations": [
+      "背框為同一路徑的一部分",
+      "相加把不同斷面當作兩條出入口",
+      "正確：掌握串聯約束及資料能支持的界線",
+      "平均面積不能當流量且量綱不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Naber PRIME flow 底座格柵 1",
+        "url": "https://naber.com/en/PRIME-flow-Base-ventilation-grid-1-W-84-mm-L-480-mm-silver/8033012"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4655",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4655,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：實物端蓋與排縫相交",
+    "question": "格柵面框的角端與預定踢腳飾條接點距離很近。料冊只留裸柵的外長，實物另有突出端蓋。應如何更正入場檢查？",
+    "options": [
+      "沿櫃門前緣測寬，作為踢腳端點證據",
+      "只測產品通過截面，間接推算端蓋凸量",
+      "以包含端蓋的成品外廓核對留縫",
+      "憑裸柵外長放行，端蓋齊色便不占長度"
+    ],
+    "answer": 2,
+    "solution": "加工圖若只取裸件，便可能漏掉完工實物會出現的端部包絡。是否碰飾條須從踢腳的共同基準用包含端蓋的實寸核對，還要和實際合縫位置比。有效截面屬葉間幾何，不提供端蓋長度，也不能替代正常拆裝過程所需的空間。",
+    "explanation": "加工圖若只取裸件，便可能漏掉完工實物會出現的端部包絡。是否碰飾條須從踢腳的共同基準用包含端蓋的實寸核對，還要和實際合縫位置比。有效截面屬葉間幾何，不提供端蓋長度，也不能替代正常拆裝過程所需的空間。",
+    "optionExplanations": [
+      "櫃門寬不量到踢腳縫和端蓋",
+      "兩種資料在不同部位且非同量",
+      "正確：恢復整件安裝態的真正外廓資訊",
+      "同色端蓋仍會實際占用空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Furnica 家具用鋁格柵產品",
+        "url": "https://furnica.com/products/aluminum-air-vent-grill-18-7-8-x-3-1-8-inch-silver"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4656",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4656,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：板背錯依起算邊",
+    "question": "踢腳高 100 mm，圖明示孔上邊距完成板頂 12 mm、孔高 57 mm。加工組從完成板底往上量 12 mm 當孔下邊。錯誤的孔上邊與正確的孔上邊相差多少？",
+    "options": [
+      "相同，因孔高都為 57 mm",
+      "低了 19 mm",
+      "高了 19 mm",
+      "低了 12 mm"
+    ],
+    "answer": 1,
+    "solution": "以底緣為零，正確孔頂應是一百減十二得到八十八毫米；加工組從底到孔下邊為十二，再加孔高五十七，得到六十九毫米。錯的孔頂比正確低十九毫米。兩孔形狀相同仍可能整組位置不同，驗收應明確標出同一個起算邊。",
+    "explanation": "以底緣為零，正確孔頂應是一百減十二得到八十八毫米；加工組從底到孔下邊為十二，再加孔高五十七，得到六十九毫米。錯的孔頂比正確低十九毫米。兩孔形狀相同仍可能整組位置不同，驗收應明確標出同一個起算邊。",
+    "optionExplanations": [
+      "相同高度不代表孔坐標相同",
+      "正確：正確把兩套量測轉到同一底面基準",
+      "錯把偏差方向顛倒",
+      "十二毫米是設計退量不是兩孔的位置差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GDK DAN KAMI 廚櫃配件尺度圖",
+        "url": "https://www.gdkdankami.com/document/1/c76_ACCESORIOS%20COCINA%20WEB.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4657",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4657,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：運送防損邊角辨識",
+    "question": "鋁格柵面框運至現場，包裝一角壓痕正對一支內葉片變形。供貨人說外框仍平，變形就只能算裝置問題。何種證據安排更好？",
+    "options": [
+      "只有面框畸變才可算到貨問題，內葉片不計",
+      "先固定到踢腳後再留證，所有變形一律歸加工",
+      "把外箱壓痕擦平，免得影響後續外觀判讀",
+      "保持到貨原狀，分記包裝與葉片變形位置"
+    ],
+    "answer": 3,
+    "solution": "外框平直和內葉片自身形狀應分項查，不可因一項合格就判另一項變形只能由現場安裝引起。若拆箱時已有可見壓痕或葉片變形，宜留存兩者相對位置和未組裝樣件，再比對實際安裝紀錄，以便區分到貨與後續作業。",
+    "explanation": "外框平直和內葉片自身形狀應分項查，不可因一項合格就判另一項變形只能由現場安裝引起。若拆箱時已有可見壓痕或葉片變形，宜留存兩者相對位置和未組裝樣件，再比對實際安裝紀錄，以便區分到貨與後續作業。",
+    "optionExplanations": [
+      "內葉片同樣是完整貨件的一部分",
+      "裝完才記可能疊加現場施工變因",
+      "清掉原痕會破壞追溯資料",
+      "正確：能保存未安裝前的狀態與包材對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GDK DAN KAMI 廚櫃配件尺度圖",
+        "url": "https://www.gdkdankami.com/document/1/c76_ACCESORIOS%20COCINA%20WEB.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4658",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4658,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫥櫃踢腳通風格柵／孔後視覺界面",
+    "question": "同一列格柵的面框與葉片色號都符合樣板，但從使用位置可看到一區背後露出淺色未完工板面，另一區沒有。竣工紀錄怎麼寫較妥？",
+    "options": [
+      "因面框色號相同，判定兩區成品外觀一致",
+      "只用背面照片決定格柵型號是否出錯",
+      "分開記錄格柵色號和孔後看得到的板面",
+      "將可見淺色部分都記成格柵出廠塗裝缺失"
+    ],
+    "answer": 2,
+    "solution": "葉片之間的視線可能看到後方界面，因此成品呈現既受格柵自身飾面影響，也受背景影響。應從核准的觀看條件區分兩者並保留接面觀測，不能在格柵已與色樣一致時把背景一律記為格柵飾面缺陷。",
+    "explanation": "葉片之間的視線可能看到後方界面，因此成品呈現既受格柵自身飾面影響，也受背景影響。應從核准的觀看條件區分兩者並保留接面觀測，不能在格柵已與色樣一致時把背景一律記為格柵飾面缺陷。",
+    "optionExplanations": [
+      "格柵同色不代表背景不可見",
+      "單憑背面照片無法判定提供了錯誤型號",
+      "正確：區分零件本色與完成視角的背景",
+      "淺色是後方板面不必然是出廠塗裝缺失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GDK DAN KAMI 廚櫃配件尺度圖",
+        "url": "https://www.gdkdankami.com/document/1/c76_ACCESORIOS%20COCINA%20WEB.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4659",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4659,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：現場遮面保護撤離",
+    "question": "樣件烤漆結束後，為保護葉片而覆的臨時紙仍留在格柵背面，正面已有可見的通孔。交付時可依正面照片判斷打通嗎？",
+    "options": [
+      "能；面框顏色均勻時，截面必完全開放",
+      "先查是否拆淨背紙，再確認有效開口",
+      "能；看到前面通孔即代表背面紙已取掉",
+      "不能；應保留遮蔽紙，避免背面有機會露出"
+    ],
+    "answer": 1,
+    "solution": "前面的孔、後面的孔和中間是否還有遮蔽物是不同的視角。臨時保護留在背面時，即使葉片從前面看有縫也可能沒有通路。交付應從可核對的兩側查驗遮蔽物是否已移去並保留紀錄，不以漆面均勻或出廠額定資料代替。",
+    "explanation": "前面的孔、後面的孔和中間是否還有遮蔽物是不同的視角。臨時保護留在背面時，即使葉片從前面看有縫也可能沒有通路。交付應從可核對的兩側查驗遮蔽物是否已移去並保留紀錄，不以漆面均勻或出廠額定資料代替。",
+    "optionExplanations": [
+      "表面色澤不是背面遮蔽的證據",
+      "正確：查實際使用狀態而非只看正面",
+      "前片看得到孔不能推出後面情況",
+      "保留紙會維持已知阻礙"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Naber PRIME flow 底座格柵 1",
+        "url": "https://naber.com/en/PRIME-flow-Base-ventilation-grid-1-W-84-mm-L-480-mm-silver/8033012"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4660",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4660,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：淨寬四分判讀",
+    "question": "打樣圖要求開孔居中，縱向所占寬為 412 mm，踢腳區的中心距左端 260 mm。採用從左界算座標的電腦圖時，孔左與右邊何者正確？",
+    "options": [
+      "0、412 mm",
+      "260、672 mm",
+      "54、466 mm",
+      "108、412 mm"
+    ],
+    "answer": 2,
+    "solution": "居中的孔要以中心線為基準拆成左右半寬，各二百零六毫米。以同一左界坐標扣和加二百零六，得五十四與四百六十六毫米。若把中心直接當孔一邊會讓整孔偏位；只在圖上標寬度不能確認切口有被置在指定中心。",
+    "explanation": "居中的孔要以中心線為基準拆成左右半寬，各二百零六毫米。以同一左界坐標扣和加二百零六，得五十四與四百六十六毫米。若把中心直接當孔一邊會讓整孔偏位；只在圖上標寬度不能確認切口有被置在指定中心。",
+    "optionExplanations": [
+      "雖寬度正確但中心移到二百零六",
+      "把中心線當成開孔左邊",
+      "正確：分別從中心扣、加半寬",
+      "兩點之差不是四百一十二且不以中心對稱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GDK DAN KAMI 廚櫃配件尺度圖",
+        "url": "https://www.gdkdankami.com/document/1/c76_ACCESORIOS%20COCINA%20WEB.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4661",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4661,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：背孔照片抽驗點",
+    "question": "已有格柵固定完成照和原廠產品照，但兩張都未反映施工中的出孔形狀。後續區域怎樣留驗收證據最有用？",
+    "options": [
+      "遮蔽前保存含可讀尺度與區段的孔背實照",
+      "只拍牆上的竣工總圖，無須連到實際區段",
+      "等格柵正面裝完再用條紋色深推斷開孔狀況",
+      "補拍同款的型錄圖即可等同現場開孔照"
+    ],
+    "answer": 0,
+    "solution": "踢腳孔的完成尺寸與位置是現場加工的結果，產品型錄可說明原件但不會顯示工地孔口。遮蔽前查尺寸和孔背輪廓並把照片連回分區，才具可追溯性。如果當時沒有證據，應說明缺驗或補做允許的實物複驗，不可用型錄替代現況。",
+    "explanation": "踢腳孔的完成尺寸與位置是現場加工的結果，產品型錄可說明原件但不會顯示工地孔口。遮蔽前查尺寸和孔背輪廓並把照片連回分區，才具可追溯性。如果當時沒有證據，應說明缺驗或補做允許的實物複驗，不可用型錄替代現況。",
+    "optionExplanations": [
+      "正確：可用於追溯真正被遮蔽的部位",
+      "總圖與實物仍需逐段連結",
+      "條紋色深不是孔寬位置的來源",
+      "型錄本身不能證明工地符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Furnica 家具用鋁格柵產品",
+        "url": "https://furnica.com/products/aluminum-air-vent-grill-18-7-8-x-3-1-8-inch-silver"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4662",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4662,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：試組旋轉方向保留",
+    "question": "工場把原核准長橫放的格柵改縱放，理由是產品開放截面不因轉 90° 改變。工程櫃腳板座高度固定，能否如此認定？",
+    "options": [
+      "不可直接替換；需複核橫直尺寸與固定",
+      "不能，因旋轉會使標示的平方公分也自動翻倍",
+      "可以，因任何格柵方向都不影響固定點",
+      "可以，只要產品本身開放面積相同就不必比圖"
+    ],
+    "answer": 0,
+    "solution": "轉動同一配件或許不改其自身的幾何開放區總量，卻會改變它在固定矩形板面上的橫直尺寸、連接點與孔口重疊情況。應保留原先核准的方向，若需改版就重新驗證這些界面，不可從面積一項相同推論裝上後也能合格。",
+    "explanation": "轉動同一配件或許不改其自身的幾何開放區總量，卻會改變它在固定矩形板面上的橫直尺寸、連接點與孔口重疊情況。應保留原先核准的方向，若需改版就重新驗證這些界面，不可從面積一項相同推論裝上後也能合格。",
+    "optionExplanations": [
+      "正確：辨識產品面積和現場裝配是兩類檢核",
+      "幾何面積不會因平面轉向而倍增",
+      "固定位置可能會隨旋轉改變",
+      "忽略長短邊交換後的空間限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Naber PRIME flow 底座格柵 1",
+        "url": "https://naber.com/en/PRIME-flow-Base-ventilation-grid-1-W-84-mm-L-480-mm-silver/8033012"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4663",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4663,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "櫃腳通風格柵：格柵與木緣觸感",
+    "question": "格柵裝在常抹拭的櫃腳正面，面框與木板平齊，但檢驗片沿框角移動時被凸出的金屬毛邊勾住。如何判？",
+    "options": [
+      "讓框邊先遮到木板上以隱藏毛邊，再免查",
+      "框面量到平即可放行，勾住只是顏色不均",
+      "用加大切孔方式改善框角表面凸邊",
+      "分項查平齊度和框角的毛邊，記錄處置"
+    ],
+    "answer": 3,
+    "solution": "面框齊平指主要接合面沒有整體高差，局部切端毛邊仍可能突出及刮住清潔布。應把問題位置留影並核對面框加工、角部和實際接觸所見，依核准飾面修整或換件再複查。不要用擴大原孔或重做外輪廓來掩蓋尚未歸因的表面缺陷。",
+    "explanation": "面框齊平指主要接合面沒有整體高差，局部切端毛邊仍可能突出及刮住清潔布。應把問題位置留影並核對面框加工、角部和實際接觸所見，依核准飾面修整或換件再複查。不要用擴大原孔或重做外輪廓來掩蓋尚未歸因的表面缺陷。",
+    "optionExplanations": [
+      "遮了木面不等於凸邊消失",
+      "勾住是局部幾何，並非色差",
+      "放大切口無法直接去掉金屬毛邊",
+      "正確：兩項檢查各自對應真實缺點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Furnica 家具用鋁格柵產品",
+        "url": "https://furnica.com/products/aluminum-air-vent-grill-18-7-8-x-3-1-8-inch-silver"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3556",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3556,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／量測構造",
+    "question": "屋頂氣象站以水平儀器量測全球水平輻照度 GHI。甲方要求另一路獨立直接量得直射法向輻照度 DNI。哪項配置最符合目的？",
+    "options": [
+      "追日架上的窄視場直射日射儀",
+      "朝天空的水平總日射儀",
+      "加裝遮擋直射日盤的水平散射儀",
+      "朝地面量測上行反射的日射儀"
+    ],
+    "answer": 0,
+    "solution": "法向直射輻照度代表垂直於日束的入射功率密度，儀器必須對準太陽方向並限制視場。水平總日射儀同時收進水平投影直射與天空散射，其他的遮蔽或向下安裝則服務不同的量測量。",
+    "explanation": "法向直射輻照度代表垂直於日束的入射功率密度，儀器必須對準太陽方向並限制視場。水平總日射儀同時收進水平投影直射與天空散射，其他的遮蔽或向下安裝則服務不同的量測量。",
+    "optionExplanations": [
+      "正確：追日和窄視場符合直射量測方向",
+      "量到的是水平總量",
+      "排除日盤是量散射的配置",
+      "朝地面主要量上行短波"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NOAA｜SURFRAD 短波輻射各通道量測網",
+        "url": "https://gml.noaa.gov/grad/surfrad/overview.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3557",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3557,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／光譜響應",
+    "question": "屋頂監測設備改用和舊機原理不同的短波感測器。在晴天讀值很接近，陰天兩機差距變大。哪項文件最能支持判斷是否可合併長期序列？",
+    "options": [
+      "兩機在各天空條件下的並列比測與校正資料",
+      "廠商提供的外殼與配線顏色",
+      "單張晴天正午的對照讀數",
+      "兩機裝在相同金屬架的照片"
+    ],
+    "answer": 0,
+    "solution": "不同種類的日射感測元件可能有不同的光譜響應，天空狀態改變時，先前晴天的一點一致未必能維持。新舊資料若要銜接，應保留有代表性的並列量測、可溯源校正及量測條件，據以估計更換帶來的不連續。",
+    "explanation": "不同種類的日射感測元件可能有不同的光譜響應，天空狀態改變時，先前晴天的一點一致未必能維持。新舊資料若要銜接，應保留有代表性的並列量測、可溯源校正及量測條件，據以估計更換帶來的不連續。",
+    "optionExplanations": [
+      "正確：可以檢查在不同狀態下是否存在系統差異",
+      "外觀與配線不等同量測響應",
+      "單一狀態不能代表陰天或不同日角",
+      "共用支架並不驗證光譜與刻度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL 與合作團隊｜太陽輻射量測與品質檢查手冊，第 4 版",
+        "url": "https://elib.dlr.de/208148/1/Hanbook2024NRELversion.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3558",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3558,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／感測靈敏度",
+    "question": "校正單中，水平總日射儀靈敏度是 12 μV/(W/m²)。在穩定測試中，電壓訊號為 6.6 mV，已去除零點偏移。換算的輻照度是多少？",
+    "options": [
+      "792 W/m²",
+      "550 W/m²",
+      "55 W/m²",
+      "6,600 W/m²"
+    ],
+    "answer": 1,
+    "solution": "先統一電壓量綱，六點六毫伏相當於六千六百微伏，再除以每單位輻照度對應的十二微伏，得每平方公尺五百五十瓦。這一步是校正式換算，不能把電壓的數字直接當成能量或先乘靈敏度。",
+    "explanation": "先統一電壓量綱，六點六毫伏相當於六千六百微伏，再除以每單位輻照度對應的十二微伏，得每平方公尺五百五十瓦。這一步是校正式換算，不能把電壓的數字直接當成能量或先乘靈敏度。",
+    "optionExplanations": [
+      "沒有以電壓除以靈敏度",
+      "正確：6,600 μV 除以每單位的 12 μV",
+      "將電壓的倍率少算十倍",
+      "把訊號電壓數字直接當瓦數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL 與合作團隊｜太陽輻射量測與品質檢查手冊，第 4 版",
+        "url": "https://elib.dlr.de/208148/1/Hanbook2024NRELversion.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3559",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3559,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／反推的病態性",
+    "question": "僅有同時量測的 GHI 和 DHI，若固定兩儀器相減的絕對不確定度相同，太陽很接近水平地平線時，為何反算 DNI 較不可靠？",
+    "options": [
+      "散射量會自動等於直射法向量",
+      "投影餘弦很小，除法放大誤差",
+      "兩路相減已完全消除儀器誤差",
+      "低太陽角的水平面法線會改變方向"
+    ],
+    "answer": 1,
+    "solution": "由水平直射反推法向值，要將總量與散射的差額除以天頂角餘弦。太陽愈靠近地平線，此餘弦愈接近零，使相同幅度的差額誤差對反推值有更大影響，故須保留低日角資料品質的限制。",
+    "explanation": "由水平直射反推法向值，要將總量與散射的差額除以天頂角餘弦。太陽愈靠近地平線，此餘弦愈接近零，使相同幅度的差額誤差對反推值有更大影響，故須保留低日角資料品質的限制。",
+    "optionExplanations": [
+      "散射和法向直射是獨立分量",
+      "正確：同樣的分子誤差除以小數會變大",
+      "相減不必然抵消各路誤差",
+      "水平面法線由安裝方向決定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL 與合作團隊｜太陽輻射量測與品質檢查手冊，第 4 版",
+        "url": "https://elib.dlr.de/208148/1/Hanbook2024NRELversion.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3560",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3560,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／品質指標",
+    "question": "案場規定閉合偏差採『量得 GHI 減重建 GHI，差值除以重建值』。同步樣本的兩個 GHI 分別為 472 和 500 W/m²。帶符號的閉合偏差是多少？",
+    "options": [
+      "+5.6%",
+      "−5.9%",
+      "+5.9%",
+      "−5.6%"
+    ],
+    "answer": 3,
+    "solution": "依本案的約定，量得值小於重建值，分子為負二十八，分母取五百，因此偏差是負百分之五點六。若要判讀原因，還須看儀器校準、時間對應及太陽角度，不能僅憑負號指定壞掉的通道。",
+    "explanation": "依本案的約定，量得值小於重建值，分子為負二十八，分母取五百，因此偏差是負百分之五點六。若要判讀原因，還須看儀器校準、時間對應及太陽角度，不能僅憑負號指定壞掉的通道。",
+    "optionExplanations": [
+      "把差額方向顛倒",
+      "使用量得值作分母",
+      "同時換了分母及符號",
+      "正確：差額 −28 除以 500"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL 與合作團隊｜太陽輻射量測與品質檢查手冊，第 4 版",
+        "url": "https://elib.dlr.de/208148/1/Hanbook2024NRELversion.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3561",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3561,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／追日遮蔽判讀",
+    "question": "晴天近中午，水平總日射與直射表都無明顯變化，但遮球偏離散射表的太陽方位，且該通道突然讀高。應先把哪個現象列為候選？",
+    "options": [
+      "直射表視場瞬間遮住水平散射表",
+      "日束漏入名義散射通道",
+      "地面反射完全消失",
+      "太陽仰角因遮球調整而上升"
+    ],
+    "answer": 1,
+    "solution": "散射儀靠遮球阻擋日盤方向的直射光，若位置偏移，就可能有部分日束落到探頭，令讀值高於意圖量得的天空散射。這是一個待核實的儀器狀況，不能先認定天空真的發生同樣幅度的變化。",
+    "explanation": "散射儀靠遮球阻擋日盤方向的直射光，若位置偏移，就可能有部分日束落到探頭，令讀值高於意圖量得的天空散射。這是一個待核實的儀器狀況，不能先認定天空真的發生同樣幅度的變化。",
+    "optionExplanations": [
+      "未給定兩儀器的位置遮蔽關係",
+      "正確：遮蔽物偏移可使直射混入",
+      "反射消失不說明該路增加",
+      "遮球不決定太陽實際位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NOAA｜SURFRAD 短波輻射各通道量測網",
+        "url": "https://gml.noaa.gov/grad/surfrad/overview.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3562",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3562,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／水平校準",
+    "question": "一個本應水平的總日射儀在檢查時發現腳座朝西略傾，附近無遮蔽物且晴空。最合宜的資料修正前置為何？",
+    "options": [
+      "用不分時段的固定常數補回",
+      "只擦拭日射儀外罩便不必檢查水平",
+      "直接將記錄欄改為東向立面日射",
+      "記錄傾角方向並重新整平"
+    ],
+    "answer": 3,
+    "solution": "總水平日射的定義以水平面為基準。儀器略傾會改變直射投影，方向與影響量會隨太陽位置變動。應先確認傾角、方向和影響的時間範圍，再整平儀器與標記資料，不能當成固定偏移。",
+    "explanation": "總水平日射的定義以水平面為基準。儀器略傾會改變直射投影，方向與影響量會隨太陽位置變動。應先確認傾角、方向和影響的時間範圍，再整平儀器與標記資料，不能當成固定偏移。",
+    "optionExplanations": [
+      "偏差隨日角和傾向變動",
+      "清潔不能修正傾斜",
+      "西傾也不等於指定東向立面",
+      "正確：確認實際受光平面才可判讀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL 與合作團隊｜太陽輻射量測與品質檢查手冊，第 4 版",
+        "url": "https://elib.dlr.de/208148/1/Hanbook2024NRELversion.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3563",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3563,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／雲邊與同步",
+    "question": "三支屋頂輻照儀各自記錄，雲快速經過時閉合誤差特別大；檢查發現通道時間戳相差數十秒。比較前應先處理什麼？",
+    "options": [
+      "先調三支儀器比例直到平均值一致",
+      "固定使用晴天正午的太陽天頂角",
+      "以共同時間基準重建對應取樣窗",
+      "以一天的有效測點數代替每筆時間戳"
+    ],
+    "answer": 2,
+    "solution": "短時間雲影會讓直射與散射迅速變動，分別取到雲進來之前和之後的分量，不能代表同時照射的一個水平面。必須先把時間戳與平均窗對齊，再判斷閉合異常是否還存在。",
+    "explanation": "短時間雲影會讓直射與散射迅速變動，分別取到雲進來之前和之後的分量，不能代表同時照射的一個水平面。必須先把時間戳與平均窗對齊，再判斷閉合異常是否還存在。",
+    "optionExplanations": [
+      "直接調比例可能掩蓋不同步問題",
+      "正午角度不能代表其他時刻",
+      "正確：雲移很快時必須確保分量同時",
+      "筆數無法建立時間對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NOAA｜SURFRAD 短波輻射各通道量測網",
+        "url": "https://gml.noaa.gov/grad/surfrad/overview.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3564",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3564,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／能量彙整",
+    "question": "兩個連續時段的 GHI 平均值分別為 500 W/m²（12 分鐘）和 300 W/m²（18 分鐘）。該半小時水平面累積入射能量為多少？",
+    "options": [
+      "380 Wh/m²",
+      "800 Wh/m²",
+      "200 Wh/m²",
+      "190 Wh/m²"
+    ],
+    "answer": 3,
+    "solution": "將每一段的平均輻照度乘該時段的小時數才是能量。前段十二分鐘等於零點二小時，後段十八分鐘等於零點三小時，得到一百及九十瓦時每平方公尺，兩段相加為一百九十。",
+    "explanation": "將每一段的平均輻照度乘該時段的小時數才是能量。前段十二分鐘等於零點二小時，後段十八分鐘等於零點三小時，得到一百及九十瓦時每平方公尺，兩段相加為一百九十。",
+    "optionExplanations": [
+      "是半小時的平均功率密度數值而非能量",
+      "把兩時段的功率密度直接相加",
+      "假設兩段各十五分鐘",
+      "正確：500×0.2＋300×0.3"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL 與合作團隊｜太陽輻射量測與品質檢查手冊，第 4 版",
+        "url": "https://elib.dlr.de/208148/1/Hanbook2024NRELversion.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3565",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3565,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／立面轉置資訊",
+    "question": "正在比較同址東、西玻璃立面的入射短波能量，只拿到屋頂水平 GHI。可否把同一條 GHI 時序直接當兩個立面的入射？",
+    "options": [
+      "只需用樓高修正，不必知道日角",
+      "可以，地點相同就有同一受光平面",
+      "不能；須依立面方向轉置",
+      "可把水平值平均分一半給每面"
+    ],
+    "answer": 2,
+    "solution": "水平值的直射投影基準不同於東、西兩立面，天空散射與地面反射所見範圍也可能不同。把同址水平序列用於立面，須先取得或估算所需分量，再依朝向、傾角與遮擋進行轉置。",
+    "explanation": "水平值的直射投影基準不同於東、西兩立面，天空散射與地面反射所見範圍也可能不同。把同址水平序列用於立面，須先取得或估算所需分量，再依朝向、傾角與遮擋進行轉置。",
+    "optionExplanations": [
+      "樓高無法替代日角與方向資料",
+      "地點相同不等於法線相同",
+      "正確：各立面需要與其法線和可視環境配合",
+      "沒有守恆規則把水平量平均分給牆"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL 與合作團隊｜太陽輻射量測與品質檢查手冊，第 4 版",
+        "url": "https://elib.dlr.de/208148/1/Hanbook2024NRELversion.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3566",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3566,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／背向日束",
+    "question": "忽略近地遮擋，某立面是單面受光，外向法線與朝向太陽的向量夾角為 110°。只問正面直接日束的入射分量，何者正確？",
+    "options": [
+      "0，太陽在受光面背側",
+      "取餘弦絕對值乘 DNI",
+      "仍使用水平投影的正值",
+      "將負值列作牆面向外發射"
+    ],
+    "answer": 0,
+    "solution": "在題設的單面收光量中，太陽位於受光面背側時，正面沒有直射日束入射。負餘弦用於辨認方向，不能取絕對值變成正面得熱，也不代表該牆面正在產生等量向外的短波輻射。",
+    "explanation": "在題設的單面收光量中，太陽位於受光面背側時，正面沒有直射日束入射。負餘弦用於辨認方向，不能取絕對值變成正面得熱，也不代表該牆面正在產生等量向外的短波輻射。",
+    "optionExplanations": [
+      "正確：背向太陽，正面直射分量截為零",
+      "絕對值會把背面誤當正面",
+      "水平面與指定立面投影不同",
+      "幾何負號不是發射量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL 與合作團隊｜太陽輻射量測與品質檢查手冊，第 4 版",
+        "url": "https://elib.dlr.de/208148/1/Hanbook2024NRELversion.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3567",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3567,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／遮罩與天空視域",
+    "question": "以長時間固定遮帶量 DHI，圖面顯示遮帶除了日盤，也遮去部分原應量得的天空立體角。哪一說法較正確？",
+    "options": [
+      "應將 DNI 直接加回當遮帶修正值",
+      "固定遮帶只影響設備重量",
+      "遮越多天空，散射讀值就越接近無遮蔽",
+      "應檢查遮帶造成的散射損失及修正"
+    ],
+    "answer": 3,
+    "solution": "理想的散射通道排除日盤方向的直射，但仍需代表其餘天空的散射。固定遮帶遮住的天空區域可能比目的所需更大，造成額外散射損失；修正需要量測構造及天空條件的依據。",
+    "explanation": "理想的散射通道排除日盤方向的直射，但仍需代表其餘天空的散射。固定遮帶遮住的天空區域可能比目的所需更大，造成額外散射損失；修正需要量測構造及天空條件的依據。",
+    "optionExplanations": [
+      "法向直射不等同於被擋的散射",
+      "遮帶會改變探頭所見角範圍",
+      "額外遮住天空可減少散射讀值",
+      "正確：除了遮擋日束，還要檢查失去多少散射"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL 與合作團隊｜太陽輻射量測與品質檢查手冊，第 4 版",
+        "url": "https://elib.dlr.de/208148/1/Hanbook2024NRELversion.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3568",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3568,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／水平地表反照率",
+    "question": "同一時窗使用一對相對朝向的儀器，在代表性地表上量到上行反射短波 135 W/m²、下行短波 675 W/m²。依題示比值估地表短波反照率是多少？",
+    "options": [
+      "0.25",
+      "5.00",
+      "0.20",
+      "0.80"
+    ],
+    "answer": 2,
+    "solution": "反照率在本題以向上反射的短波除以入射至地表的向下短波來估算；上、下行讀值須有相同時間窗，並代表同一地表條件。題目的輸入值相除為零點二，而非扣除反射後留下的比例。",
+    "explanation": "反照率在本題以向上反射的短波除以入射至地表的向下短波來估算；上、下行讀值須有相同時間窗，並代表同一地表條件。題目的輸入值相除為零點二，而非扣除反射後留下的比例。",
+    "optionExplanations": [
+      "把下行和上行先相減才作分母",
+      "顛倒了上、下行分母",
+      "正確：135÷675 得 0.20",
+      "是未反射的互補比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NOAA｜SURFRAD 短波輻射各通道量測網",
+        "url": "https://gml.noaa.gov/grad/surfrad/overview.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3569",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3569,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／閉合診斷界線",
+    "question": "在一致時間和角度下，三路日射閉合殘差超出專案範圍。若沒有任一路獨立校準證據，可以直接判定哪一路壞掉嗎？",
+    "options": [
+      "只能判定太陽位置演算法失效",
+      "不能；需核對各通道",
+      "可直接判定水平總量儀器故障",
+      "可直接判定散射通道故障"
+    ],
+    "answer": 1,
+    "solution": "三分量關係提供冗餘檢核，閉合異常只表示這些量在現有條件下不能互相支持。它可能來自某一通道或多項因素，也可能是投影、安裝或記錄不一致；未有獨立參考，不能指認單一元件。",
+    "explanation": "三分量關係提供冗餘檢核，閉合異常只表示這些量在現有條件下不能互相支持。它可能來自某一通道或多項因素，也可能是投影、安裝或記錄不一致；未有獨立參考，不能指認單一元件。",
+    "optionExplanations": [
+      "角度錯誤也只是可能來源",
+      "正確：殘差不是單一故障的證明",
+      "水平通道只是多個可能之一",
+      "不能只靠差額指定散射通道"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NOAA｜SURFRAD 短波輻射各通道量測網",
+        "url": "https://gml.noaa.gov/grad/surfrad/overview.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3570",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3570,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／積分缺值",
+    "question": "屋頂總水平日射資料在晴天正午停錄 45 分鐘，白天其他時段都有資料。要交付當日日入射量，哪項處理比較可追溯？",
+    "options": [
+      "刪除故障記錄，將剩餘平均當完整日能量",
+      "把缺段當作天候造成的零入射",
+      "用觀測秒數除全天秒數補成完整輻照度",
+      "標記缺段，說明不完整或另列估補假設"
+    ],
+    "answer": 3,
+    "solution": "儀器停錄代表缺值，不能提供該時段能量為零的證據。若要補估，需說明用何種鄰站或模型及其不確定度，保留觀測與估補的區別，使使用者知道總量不是全部由實測時段積分得到。",
+    "explanation": "儀器停錄代表缺值，不能提供該時段能量為零的證據。若要補估，需說明用何種鄰站或模型及其不確定度，保留觀測與估補的區別，使使用者知道總量不是全部由實測時段積分得到。",
+    "optionExplanations": [
+      "平均功率也不是完整日能量",
+      "沒有記錄不代表沒有日射",
+      "單純依有效比例不能重建正午輸出",
+      "正確：保留缺值且使估補可追溯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL 與合作團隊｜太陽輻射量測與品質檢查手冊，第 4 版",
+        "url": "https://elib.dlr.de/208148/1/Hanbook2024NRELversion.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3571",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3571,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／測點代表性",
+    "question": "要建立供立面研究使用的地區太陽資源基準，現有水平感測器每日下午被屋頂設備平台遮住。哪個處理最合理？",
+    "options": [
+      "標記遮蔽並另設開敞基準點",
+      "調大感測器比例到每天能量一致",
+      "遮蔽固定時可以叫無遮蔽資源資料",
+      "保留遮蔽並把低值一律視為雲量"
+    ],
+    "answer": 0,
+    "solution": "固定障礙遮掉日束或部分天空，讀值仍可反映該點受遮蔽的局部曝露，但不能冒充開敞天空基準。應保存測點配置、受遮蔽時間等資訊，並以適合的開敞測點取得基準。",
+    "explanation": "固定障礙遮掉日束或部分天空，讀值仍可反映該點受遮蔽的局部曝露，但不能冒充開敞天空基準。應保存測點配置、受遮蔽時間等資訊，並以適合的開敞測點取得基準。",
+    "optionExplanations": [
+      "正確：區隔測點局部條件與地區基準",
+      "比例調整不能重建被遮蔽分量",
+      "固定且可重現仍然是有遮蔽",
+      "日影不能直接歸作天候"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL 與合作團隊｜太陽輻射量測與品質檢查手冊，第 4 版",
+        "url": "https://elib.dlr.de/208148/1/Hanbook2024NRELversion.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3572",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3572,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／記錄器飽和",
+    "question": "連續晴天午間的總水平輻照度序列多次精確停在同一頂值，而並列參考儀仍正常上升。已排除雲與陰影。應優先查什麼？",
+    "options": [
+      "把平臺資料直接作為天空散射",
+      "同日午夜的日射角比正午大多少",
+      "感測輸出與記錄器輸入量程是否飽和",
+      "是否所有午間必須共用同一輻照值"
+    ],
+    "answer": 2,
+    "solution": "如果高強度時段發生固定頂值平台，而獨立儀器仍有變動，就需要檢查輸入量程、類比轉數位的上限與軟體截限。未釐清前宜保留原始訊號並標記受限值，不應把平台直接視為真實太陽輻照上限。",
+    "explanation": "如果高強度時段發生固定頂值平台，而獨立儀器仍有變動，就需要檢查輸入量程、類比轉數位的上限與軟體截限。未釐清前宜保留原始訊號並標記受限值，不應把平台直接視為真實太陽輻照上限。",
+    "optionExplanations": [
+      "分量類型不能靠頂值形狀決定",
+      "夜間太陽角不會解釋固定輸出上限",
+      "正確：固定頂值可能來自記錄鏈的量程上限",
+      "不同正午工況可以有不同輻照值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL 與合作團隊｜太陽輻射量測與品質檢查手冊，第 4 版",
+        "url": "https://elib.dlr.de/208148/1/Hanbook2024NRELversion.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3573",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3573,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／交叉核對上行量",
+    "question": "某案同報水平 GHI、DNI、DHI 與反射短波上行量。要以其中的 DHI、DNI 重建 GHI，是否還要把朝上行進的地表反射數值直接相加？",
+    "options": [
+      "要先乘樓地板面積後直接加在輻照度",
+      "只有直射非常強才加上",
+      "不用；它是另一個方向的量測通道",
+      "要；為補足建築物附近所有能量"
+    ],
+    "answer": 2,
+    "solution": "重建的全球水平輻照度是向下的天空散射加上直射在水平面的投影。朝上行進的地表反射則是另一個界面的上行分量，可能與立面得熱及地表能量平衡有關，但不是這項向下水平閉合式的加項。",
+    "explanation": "重建的全球水平輻照度是向下的天空散射加上直射在水平面的投影。朝上行進的地表反射則是另一個界面的上行分量，可能與立面得熱及地表能量平衡有關，但不是這項向下水平閉合式的加項。",
+    "optionExplanations": [
+      "面積相乘會使量綱成為功率",
+      "日束強弱不改變 GHI 定義",
+      "正確：兩者通量方向與用途不同",
+      "關心建築總交換也須定義受光面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NOAA｜SURFRAD 短波輻射各通道量測網",
+        "url": "https://gml.noaa.gov/grad/surfrad/overview.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3574",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3574,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／轉置實測對照",
+    "question": "數值模型報告是建築光電傾斜面所收全部短波，現地只有同一建築的水平日射表。若要直接驗證模型所報的面上量，應優先加測什麼？",
+    "options": [
+      "在垂直於日束的追日面量 DNI 並當作總量",
+      "在同向同傾角的代表位置量平面總輻照度",
+      "在室內玻璃後量工作面照度",
+      "以氣溫曲線代替受光量測"
+    ],
+    "answer": 1,
+    "solution": "直接驗證要求測量界面與模型輸出一致。與光電面具有相同面向及傾角的日射儀可量到該平面的總入射，並應比對遮影狀況；法向直射、照度或氣溫都不同於這項總短波量。",
+    "explanation": "直接驗證要求測量界面與模型輸出一致。與光電面具有相同面向及傾角的日射儀可量到該平面的總入射，並應比對遮影狀況；法向直射、照度或氣溫都不同於這項總短波量。",
+    "optionExplanations": [
+      "只有法向直射，缺少該面其他分量",
+      "正確：取相同受光面且核對遮蔽條件",
+      "照度是視光度量，且已穿過玻璃",
+      "氣溫不能替代輻照度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL 與合作團隊｜太陽輻射量測與品質檢查手冊，第 4 版",
+        "url": "https://elib.dlr.de/208148/1/Hanbook2024NRELversion.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3575",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3575,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射量測與輻射分量／低日角報告",
+    "question": "資料規則規定『天頂角小於 80° 且重建輻照度大於 50 W/m²，才評比相對閉合偏差』。紀錄天頂角剛好 80°，重建值 75 W/m²。應如何分類？",
+    "options": [
+      "排除該樣本，保留記錄",
+      "因重建值達門檻便列入評比",
+      "因天頂角在門檻值上可列入評比",
+      "把相對偏差寫成零以代表沒測"
+    ],
+    "answer": 0,
+    "solution": "同列的兩個資料條件須同時滿足，題設的角度使用嚴格小於，等於八十度並不符合。這是是否進入檢核樣本的判斷，不表示儀器一定正常或故障；原始讀數仍應與篩選理由一同保留。",
+    "explanation": "同列的兩個資料條件須同時滿足，題設的角度使用嚴格小於，等於八十度並不符合。這是是否進入檢核樣本的判斷，不表示儀器一定正常或故障；原始讀數仍應與篩選理由一同保留。",
+    "optionExplanations": [
+      "正確：角度不符，故不能進入該項統計",
+      "輻照條件只滿足其中一項",
+      "等於不滿足嚴格小於",
+      "未評比不能當成通過或零偏差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL 與合作團隊｜太陽輻射量測與品質檢查手冊，第 4 版",
+        "url": "https://elib.dlr.de/208148/1/Hanbook2024NRELversion.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4554",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4554,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市市有不動產危老重建｜申請人身分",
+    "question": "臺中市某建築事務所代作危老計畫，不是重建後新建建築物起造人。依處理原則第二點，哪一方才屬於危老申請人？",
+    "options": [
+      "提出危老重建申請的新建起造人",
+      "僅代作重建計畫的建築事務所",
+      "任何於重建基地上有居住事實者",
+      "既有建物原承造人，不論新案身分"
+    ],
+    "answer": 0,
+    "solution": "第二點把危老申請人定義為依危老條例申請重建且為新建建築物起造人者。建築師事務所可以提供圖說服務或協助，但服務契約不使其變成申請人；舊建物的施工、居住等事實也不能取代依法申請及新建案的起造人身分。",
+    "explanation": "第二點把危老申請人定義為依危老條例申請重建且為新建建築物起造人者。建築師事務所可以提供圖說服務或協助，但服務契約不使其變成申請人；舊建物的施工、居住等事實也不能取代依法申請及新建案的起造人身分。",
+    "optionExplanations": [
+      "正確：兩項法定身分條件齊備。",
+      "代辦計畫不等於起造人。",
+      "居住事實不在定義內。",
+      "原承造人與新建建物起造人不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 7 月 9 日府授財開字第 1130165804 號函訂定，明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004466"
+      },
+      {
+        "title": "臺中市政府府授財開字第 1130165804 號函（原函影本）",
+        "url": "https://www.tccarch.org.tw/Upload/20240717095942_69201.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4555",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4555,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市市有不動產危老重建｜市產清冊及地籍資料",
+    "question": "臺中市的起造人要申請市有不動產參與危老重建，希望讓管理機關確認基地範圍及其中的市產。哪一組是第三點明定須備的市產辨識資料？",
+    "options": [
+      "基地內市有土地與建物清冊，附地籍圖",
+      "施工人員的專業證明及工地名冊",
+      "施工後的竣工照片及使用執照影本",
+      "周邊私人房屋租金調查及租期清冊"
+    ],
+    "answer": 0,
+    "solution": "第三點把辨識市產所需的資料列為危老基地內市有土地及建築物清冊、地籍圖。申請階段要先核對哪些土地與建物涉及市產，才可進入管理與參與方式評估，不能等到重建完工或以附近的租賃行情替代。",
+    "explanation": "第三點把辨識市產所需的資料列為危老基地內市有土地及建築物清冊、地籍圖。申請階段要先核對哪些土地與建物涉及市產，才可進入管理與參與方式評估，不能等到重建完工或以附近的租賃行情替代。",
+    "optionExplanations": [
+      "正確：資料均屬第三點第一項第四款。",
+      "人員名冊不能辨識重建基地內財產。",
+      "屬將來建築完工資訊，非此階段市產證明。",
+      "不具市有不動產清冊或地籍內容。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 7 月 9 日府授財開字第 1130165804 號函訂定，明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則第 3 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004466"
+      },
+      {
+        "title": "臺中市政府府授財開字第 1130165804 號函（原函影本）",
+        "url": "https://www.tccarch.org.tw/Upload/20240717095942_69201.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4556",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4556,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市市有不動產危老重建｜文件補正及不同意",
+    "question": "臺中市危老申請人送件不完備，管理機關已通知限期補正，期滿仍無完整補件。依第三點後段，什麼處理符合規定？",
+    "options": [
+      "必須直接命私人建物停用，不能處理市有財產參與",
+      "管理機關得不同意市有不動產參與重建",
+      "只要已補任一文件，市產就視為同意參與",
+      "管理機關應簽合建契約，缺件留待完工補"
+    ],
+    "answer": 1,
+    "solution": "第三點規定申請文件不全須通知限期補正，屆期未補正或補正不全，管理機關得不同意參與。規定處理的是市有不動產是否同意加入，不是對私人房屋使用狀態作處分；已交不完整的補件亦不會變成市產同意。",
+    "explanation": "第三點規定申請文件不全須通知限期補正，屆期未補正或補正不全，管理機關得不同意參與。規定處理的是市有不動產是否同意加入，不是對私人房屋使用狀態作處分；已交不完整的補件亦不會變成市產同意。",
+    "optionExplanations": [
+      "本點未規定私人建物停用。",
+      "正確：屆期補正仍不全即屬規定情形。",
+      "未備齊不會被視為當然同意。",
+      "尚缺文件無依法簽約義務。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 7 月 9 日府授財開字第 1130165804 號函訂定，明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則第 3 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004466"
+      },
+      {
+        "title": "臺中市政府府授財開字第 1130165804 號函（原函影本）",
+        "url": "https://www.tccarch.org.tw/Upload/20240717095942_69201.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4557",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4557,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市市有不動產危老重建｜標售讓售評估因子",
+    "question": "臺中市市有不動產採標售或專案讓售參與重建。依當地處理原則第四點，估價評估除依市有財產管理自治條例相關規定外，可適度加計哪組效益？",
+    "options": [
+      "既有住戶的個人搬家收據與交通費",
+      "容積獎勵及拆除改建效益",
+      "起造人的個人所得及貸款餘額",
+      "私人停車位營運的實收費率"
+    ],
+    "answer": 1,
+    "solution": "第四點要求標售或專案讓售的計價依臺中市市有財產管理自治條例第六十二條處理，且估價時得適度加計容積獎勵及拆除改建效益。這是市產開發效益方向，非把個人財務現況、搬家支出或私營停車收支加進法定價格。",
+    "explanation": "第四點要求標售或專案讓售的計價依臺中市市有財產管理自治條例第六十二條處理，且估價時得適度加計容積獎勵及拆除改建效益。這是市產開發效益方向，非把個人財務現況、搬家支出或私營停車收支加進法定價格。",
+    "optionExplanations": [
+      "住戶費用不等同拆除改建對市值的效益。",
+      "正確：兩項皆為第四點明列可適度加計因子。",
+      "個人信貸不屬市有不動產計價項目。",
+      "實收費率不是本點列舉加計效益。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 7 月 9 日府授財開字第 1130165804 號函訂定，明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004466"
+      },
+      {
+        "title": "臺中市政府府授財開字第 1130165804 號函（原函影本）",
+        "url": "https://www.tccarch.org.tw/Upload/20240717095942_69201.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4558",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4558,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市市有不動產危老重建｜合建分回標的說明",
+    "question": "臺中市市有資產以協議合建參與危老重建。起造人目前只交未來土地和建物清冊。依第五點第一項，其市府分回說明尚需補何項？",
+    "options": [
+      "以未來建物廣告替代全部分回價值資料",
+      "舊住戶每月管理費總額及辦公家具清冊",
+      "施工人員名冊及職業災害保險費繳款單",
+      "補分回停車位清冊，附價值說明和參考資料"
+    ],
+    "answer": 3,
+    "solution": "第五點對協議合建的估價資料，要求管理機關通知申請人提出市府分回的重建後土地、建築物與停車位清冊，並附價值計算說明及參考資料。總體設計或宣傳資料即使提到有停車位，亦不能代替個別分配標的和價值佐證。",
+    "explanation": "第五點對協議合建的估價資料，要求管理機關通知申請人提出市府分回的重建後土地、建築物與停車位清冊，並附價值計算說明及參考資料。總體設計或宣傳資料即使提到有停車位，亦不能代替個別分配標的和價值佐證。",
+    "optionExplanations": [
+      "廣告與估價所需清冊有別。",
+      "均不是題問的重建後分回資料。",
+      "是人員管理而非分回標的。",
+      "正確：補上本點列明的缺漏資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 7 月 9 日府授財開字第 1130165804 號函訂定，明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004466"
+      },
+      {
+        "title": "臺中市政府府授財開字第 1130165804 號函（原函影本）",
+        "url": "https://www.tccarch.org.tw/Upload/20240717095942_69201.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4559",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4559,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市市有不動產危老重建｜估價日期的參照點",
+    "question": "臺中市市有不動產協議合建案要設定重建前市有土地價值估算日期。依第五點第二項，時間應以何事件為界？",
+    "options": [
+      "以市府核定重建計畫後六個月為區間",
+      "以合建契約簽訂後六個月為區間",
+      "向管理機關申請參與日前六個月內",
+      "以原使照核發日前六個月為區間"
+    ],
+    "answer": 2,
+    "solution": "第五點第二項把重建前市有土地的價值估算日期，設定在危老申請人向管理機關申請參與重建日前六個月內。這是估價的價格時點，並不是協議成立期限；核定、簽訂後續契約或舊使用執照日期也不是同一參照點。",
+    "explanation": "第五點第二項把重建前市有土地的價值估算日期，設定在危老申請人向管理機關申請參與重建日前六個月內。這是估價的價格時點，並不是協議成立期限；核定、簽訂後續契約或舊使用執照日期也不是同一參照點。",
+    "optionExplanations": [
+      "核定後不是申請前。",
+      "簽約是後續事件，不是估價基準。",
+      "正確：期限方向及起算所參照事件均正確。",
+      "舊使照時點與參與申請無關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 7 月 9 日府授財開字第 1130165804 號函訂定，明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004466"
+      },
+      {
+        "title": "臺中市政府府授財開字第 1130165804 號函（原函影本）",
+        "url": "https://www.tccarch.org.tw/Upload/20240717095942_69201.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4560",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4560,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市市有不動產危老重建｜府外專業委員比例",
+    "question": "臺中市組成六人的市有不動產危老協議合建專案小組。僅依第六點第二項，府外專家學者至少要幾人？",
+    "options": [
+      "三人",
+      "五人",
+      "二人",
+      "四人"
+    ],
+    "answer": 0,
+    "solution": "第六點第二項一方面要求專案小組全體至少五名，另一方面要求府外專家學者人數不小於全體二分之一。題設全體是六名，六乘二分之一剛好三人。性別比例的原則不同，不能拿全體最低五人替代府外專家比例計算。",
+    "explanation": "第六點第二項一方面要求專案小組全體至少五名，另一方面要求府外專家學者人數不小於全體二分之一。題設全體是六名，六乘二分之一剛好三人。性別比例的原則不同，不能拿全體最低五人替代府外專家比例計算。",
+    "optionExplanations": [
+      "正確：六人的半數為三，剛達最低。",
+      "五是全體委員數最低，非府外成員最低。",
+      "二未達一半，可能混用性別比例。",
+      "四能符合但不是最低。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 7 月 9 日府授財開字第 1130165804 號函訂定，明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則第 6 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004466"
+      },
+      {
+        "title": "臺中市政府府授財開字第 1130165804 號函（原函影本）",
+        "url": "https://www.tccarch.org.tw/Upload/20240717095942_69201.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4561",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4561,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市市有不動產危老重建｜估價後的核定次序",
+    "question": "臺中市協議合建案已完成不動產估價。依第六點，管理機關應在開始協議分配前辦妥哪組程序？",
+    "options": [
+      "直接憑估價報告協議，未談成才報市府檢討",
+      "先簽合建契約，再提專案小組審查補件",
+      "協議完成後再由起造人自行決定最低應分配比例",
+      "專案小組先審，再報市府核定價值及最低比例"
+    ],
+    "answer": 3,
+    "solution": "第六點明定先由專案小組審查重建前市有不動產權利價值及重建後分配比例合理性，再簽報市府核定市有不動產重建前權值與重建後最低應分配比例。完成核定才進入協議並簽合建契約，不能只有估價就先決定分回。",
+    "explanation": "第六點明定先由專案小組審查重建前市有不動產權利價值及重建後分配比例合理性，再簽報市府核定市有不動產重建前權值與重建後最低應分配比例。完成核定才進入協議並簽合建契約，不能只有估價就先決定分回。",
+    "optionExplanations": [
+      "估價完成不會省去專案小組及核定。",
+      "契約不是專案小組審查的前置步驟。",
+      "最低應分配比例由機關簽報市府核定。",
+      "正確：審查、核定的先後及標的皆正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 7 月 9 日府授財開字第 1130165804 號函訂定，明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則第 6 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004466"
+      },
+      {
+        "title": "臺中市政府府授財開字第 1130165804 號函（原函影本）",
+        "url": "https://www.tccarch.org.tw/Upload/20240717095942_69201.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4562",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4562,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市市有不動產危老重建｜核定後協議期限",
+    "question": "臺中市已核定重建前權利價值及重建後最低分配比例。管理機關與危老申請人到核定日後六個月已屆期仍未達成協議。依第六點，接續效果為何？",
+    "options": [
+      "視為同意，由申請人選擇分配比例",
+      "視為不同意參與重建",
+      "原期限無效，一律再延長六個月",
+      "視為已簽合建契約但暫緩發照"
+    ],
+    "answer": 1,
+    "solution": "第六點第一項第三款把管理機關及申請人達成協議的期限，定為核定價值及最低比例之後六個月。屆期未達成，條文視為不同意參與重建，而不是依申請人所定條件自動成立；這段期限也不同於第五點估價基準日往前的六個月。",
+    "explanation": "第六點第一項第三款把管理機關及申請人達成協議的期限，定為核定價值及最低比例之後六個月。屆期未達成，條文視為不同意參與重建，而不是依申請人所定條件自動成立；這段期限也不同於第五點估價基準日往前的六個月。",
+    "optionExplanations": [
+      "期限經過不形成同意。",
+      "正確：條文明定屆期未達成之效果。",
+      "未另有一律展延規定。",
+      "未協議不會被當成已簽合建。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 7 月 9 日府授財開字第 1130165804 號函訂定，明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則第 6 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004466"
+      },
+      {
+        "title": "臺中市政府府授財開字第 1130165804 號函（原函影本）",
+        "url": "https://www.tccarch.org.tw/Upload/20240717095942_69201.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4563",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4563,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市市有不動產危老重建｜少戶分配得領權利金",
+    "question": "臺中市某市有財產參與危老重建後，市府分配權利價值已達最小分配面積單元，但重建後建築物及其坐落土地可分配的戶數合計只有二戶。依第七點，何者正確？",
+    "options": [
+      "必須領取權利金，不得就時點進行協議",
+      "按分回權值領取權利金，另協議領取時點",
+      "二戶並未低於二戶，故不得領取權利金",
+      "只要權值達最小單元就不得領權利金"
+    ],
+    "answer": 1,
+    "solution": "第七點以符合任一情形為得領取權利金條件，除分配權值未達最小單元外，也包括建築物及坐落土地分配戶數合計二戶以下。本案恰二戶仍符合，條文採得辦而非強制，且管理機關與危老申請人要協議領取的時點。",
+    "explanation": "第七點以符合任一情形為得領取權利金條件，除分配權值未達最小單元外，也包括建築物及坐落土地分配戶數合計二戶以下。本案恰二戶仍符合，條文採得辦而非強制，且管理機關與危老申請人要協議領取的時點。",
+    "optionExplanations": [
+      "條文並非強制領取，且時點應協議。",
+      "正確：二戶以下含二，並須協議領取時點。",
+      "二戶以下包含恰為二戶。",
+      "未達最小單元和少戶是兩個獨立情形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 7 月 9 日府授財開字第 1130165804 號函訂定，明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則第 7 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004466"
+      },
+      {
+        "title": "臺中市政府府授財開字第 1130165804 號函（原函影本）",
+        "url": "https://www.tccarch.org.tw/Upload/20240717095942_69201.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4564",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4564,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市市有不動產危老重建｜重建後仍有公用需求",
+    "question": "臺中市一處市有公用房舍位於危老基地，管理機關評估分回空間仍供公共業務使用。依第八點第一項，應如何辦理？",
+    "options": [
+      "簽報市府核定後自行辦理，並書面通知申請人",
+      "不論需求如何一律先變更非公用後移財政局",
+      "僅由管理機關口頭通知申請人即可，不用簽報",
+      "由危老申請人自行判斷公用需求並通知承包商"
+    ],
+    "answer": 0,
+    "solution": "第八點以重建後分配標的是否仍有公用需求作分流。有公用需求時，由管理機關簽報市府核定後自行辦理並書面通知危老申請人；無公用需求才走變更非公用及後續移辦程序，兩條路不能以口頭聯繫相互取代。",
+    "explanation": "第八點以重建後分配標的是否仍有公用需求作分流。有公用需求時，由管理機關簽報市府核定後自行辦理並書面通知危老申請人；無公用需求才走變更非公用及後續移辦程序，兩條路不能以口頭聯繫相互取代。",
+    "optionExplanations": [
+      "正確：符合有公用需要的核定、辦理及書面通知路徑。",
+      "誤用無公用需求的分支。",
+      "仍須府核定，且通知應以書面。",
+      "需求評估是管理機關而非私方起造人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 7 月 9 日府授財開字第 1130165804 號函訂定，明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則第 8 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004466"
+      },
+      {
+        "title": "臺中市政府府授財開字第 1130165804 號函（原函影本）",
+        "url": "https://www.tccarch.org.tw/Upload/20240717095942_69201.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4565",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4565,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市市有不動產危老重建｜無公用需求的移辦",
+    "question": "臺中市公用資產納入危老範圍，管理機關評估重建後無公用需求，市府也未指定其他機關。依第八點第二項，接續流程為何？",
+    "options": [
+      "原機關保留公用身分，自行逕為協議合建",
+      "把申請文件退給起造人，由私方直接處分市產",
+      "先改列非公用財產，並將申請文件移財政局",
+      "移財政局後仍保留公用，不用辦理用途變更"
+    ],
+    "answer": 2,
+    "solution": "第八點第二項先要求無公用需求的公用財產依市有財產管理相關規定變更為非公用，然後連同第三點規定申請文件移由財政局統籌。題設未指定其他機關，故不適用例外；用途轉換與行政移辦不能顛倒或省略。",
+    "explanation": "第八點第二項先要求無公用需求的公用財產依市有財產管理相關規定變更為非公用，然後連同第三點規定申請文件移由財政局統籌。題設未指定其他機關，故不適用例外；用途轉換與行政移辦不能顛倒或省略。",
+    "optionExplanations": [
+      "誤用仍有公用需求的分支。",
+      "私人起造人無市有不動產處分權。",
+      "正確：先變更財產性質後移財政局。",
+      "不能在未依法變更非公用時逕按本項移辦。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 7 月 9 日府授財開字第 1130165804 號函訂定，明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則第 8 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004466"
+      },
+      {
+        "title": "臺中市政府府授財開字第 1130165804 號函（原函影本）",
+        "url": "https://www.tccarch.org.tw/Upload/20240717095942_69201.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4566",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4566,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市市有不動產危老重建｜重建案占用清理",
+    "question": "臺中市某參與危老重建的市有不動產在計畫審查前已被他人占用。依第九點，納入重建是否會解除原機關對占用的清理責任？",
+    "options": [
+      "原則上解除，只有占用者重建後出售時須追管",
+      "尚未解除，但管理機關須等竣工後才可清理",
+      "不解除，仍應依市有不動產被占用原則清理",
+      "解除，應改由起造人接手清理，不另列機關責任"
+    ],
+    "answer": 2,
+    "solution": "第九點對參與重建而有被占用情形的市有不動產，仍要求管理機關依被占用處理原則積極清理。具備重建計畫與清理既有占用屬不同工作，前者不會使管理機關失去法定管理責任，也不以取得竣工或出售紀錄為前提。",
+    "explanation": "第九點對參與重建而有被占用情形的市有不動產，仍要求管理機關依被占用處理原則積極清理。具備重建計畫與清理既有占用屬不同工作，前者不會使管理機關失去法定管理責任，也不以取得竣工或出售紀錄為前提。",
+    "optionExplanations": [
+      "占用處理不以重建後出售為條件。",
+      "本點要求積極清理，沒有一律等完工的規定。",
+      "正確：續由管理機關依指定規則積極處理。",
+      "私方不因參與重建而自動接下市產清理權責。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 7 月 9 日府授財開字第 1130165804 號函訂定，明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則第 9 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004466"
+      },
+      {
+        "title": "臺中市政府府授財開字第 1130165804 號函（原函影本）",
+        "url": "https://www.tccarch.org.tw/Upload/20240717095942_69201.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4567",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4567,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市市有不動產危老重建｜特種基金重建權利歸屬",
+    "question": "臺中市某特種基金經管市有不動產參與危老重建，題目只問重建後取得建物及土地等權利的歸屬，不涉及出售。依第十點第一項，何者正確？",
+    "options": [
+      "不論來源，一律立即轉為私人起造人財產",
+      "重建後取得的權利歸屬基金財產",
+      "重建後只依財政局估價師的名義登記權利",
+      "一律變更為一般市庫現金，不許保有重建房地"
+    ],
+    "answer": 1,
+    "solution": "第十點第一項允許各管理機關自行辦理基金經管市有不動產參與重建，並明定重建後取得的土地、建築物等權利屬基金財產。這與特定取得來源的房地事後出售時所得是否應解繳市庫不同，不能把權利取得及處分兩個階段合併。",
+    "explanation": "第十點第一項允許各管理機關自行辦理基金經管市有不動產參與重建，並明定重建後取得的土地、建築物等權利屬基金財產。這與特定取得來源的房地事後出售時所得是否應解繳市庫不同，不能把權利取得及處分兩個階段合併。",
+    "optionExplanations": [
+      "參與重建不使其成為私人起造人的財產。",
+      "正確：第一項明文規範重建後權利歸屬基金。",
+      "估價人員不取得估價標的權利。",
+      "權利取得階段不會強制轉為現金。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 7 月 9 日府授財開字第 1130165804 號函訂定，明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則第 10 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004466"
+      },
+      {
+        "title": "臺中市政府府授財開字第 1130165804 號函（原函影本）",
+        "url": "https://www.tccarch.org.tw/Upload/20240717095942_69201.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4568",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4568,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市市有不動產危老重建｜非基金購贈來源出售收益",
+    "question": "臺中市某基金經管不動產重建前非該基金價購或受贈取得。重建後取得房地出售，收入 3000 萬元，題設得歸墊必要費用 180 萬元，無其他費用。依第十點應解繳市庫多少？",
+    "options": [
+      "180 萬元",
+      "3000 萬元",
+      "3180 萬元",
+      "2820 萬元"
+    ],
+    "answer": 3,
+    "solution": "第十點第二項對原市有不動產不是基金價購或受贈取得者，規定重建後權利出售所得先歸墊基金支付的必要費用，其餘解繳市庫。題設三千萬元收入扣一百八十萬元得二千八百二十萬元；這不是另一個階段的分配權值計算。",
+    "explanation": "第十點第二項對原市有不動產不是基金價購或受贈取得者，規定重建後權利出售所得先歸墊基金支付的必要費用，其餘解繳市庫。題設三千萬元收入扣一百八十萬元得二千八百二十萬元；這不是另一個階段的分配權值計算。",
+    "optionExplanations": [
+      "這是歸墊項，不是剩餘收入。",
+      "未扣可歸墊費用。",
+      "把可歸墊費用反向加到收入。",
+      "正確：出售所得扣除題設可歸墊必要費用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 7 月 9 日府授財開字第 1130165804 號函訂定，明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則第 10 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004466"
+      },
+      {
+        "title": "臺中市政府府授財開字第 1130165804 號函（原函影本）",
+        "url": "https://www.tccarch.org.tw/Upload/20240717095942_69201.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4569",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4569,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市市有不動產危老重建｜法人起造人身分附件",
+    "question": "臺中市一家已依法設立的法人為新建案的起造人，向市有不動產管理機關申請參與重建。依第三點第一項第二款，何組身分附件符合明文？",
+    "options": [
+      "依法設立登記證明及負責人國民身分證正反面影本",
+      "僅附公司章與其租用事務所的門牌照片",
+      "僅附一般員工識別證影本與法人名片",
+      "負責人建築師證書影本加承造人登記，無須法人設立證明"
+    ],
+    "answer": 0,
+    "solution": "第三點第一項第二款區分自然人及團體法人。法人不是只附某位人員的身分證明，須另有依法設立登記的證明；自然人附件則另循其規定。題設法人的附件因此須同時證明法人合法身分與其負責人身分。",
+    "explanation": "第三點第一項第二款區分自然人及團體法人。法人不是只附某位人員的身分證明，須另有依法設立登記的證明；自然人附件則另循其規定。題設法人的附件因此須同時證明法人合法身分與其負責人身分。",
+    "optionExplanations": [
+      "正確：完整符合兩件法人項下的身分附件。",
+      "公司章與門牌不是規定的登記證明。",
+      "員工及名片不能證明法人的法定身分。",
+      "專業證照並不等於法人依法設立登記。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 7 月 9 日府授財開字第 1130165804 號函訂定，明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則第 3 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004466"
+      },
+      {
+        "title": "臺中市政府府授財開字第 1130165804 號函（原函影本）",
+        "url": "https://www.tccarch.org.tw/Upload/20240717095942_69201.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4570",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4570,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市市有不動產危老重建｜市有財產重建表式",
+    "question": "臺中市機關擬自行改用一般房屋租用書表當作市有不動產參與危老重建表式。依第十一點，統一所需書表格式由哪一機關另定？",
+    "options": [
+      "重建基地所在的地政事務所",
+      "土地或建物使用者共同組成的委員會",
+      "申請人委任的設計事務所",
+      "臺中市政府財政局"
+    ],
+    "answer": 3,
+    "solution": "第十一點指定臺中市政府財政局另定本原則所需書表格式。工程主辦端或建築師協助完成文件，不會因此有資格更改全市適用的格式；地政事務所雖提供地籍資料，也不是訂定這一套市產參與重建書表的機關。",
+    "explanation": "第十一點指定臺中市政府財政局另定本原則所需書表格式。工程主辦端或建築師協助完成文件，不會因此有資格更改全市適用的格式；地政事務所雖提供地籍資料，也不是訂定這一套市產參與重建書表的機關。",
+    "optionExplanations": [
+      "地政機關不是第十一點指定者。",
+      "個別使用者組成的委員會無統一表式權。",
+      "事務所可以製作送件資料，不能自行另定法定表式。",
+      "正確：財政局是條文明定的定表單位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 7 月 9 日府授財開字第 1130165804 號函訂定，明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有不動產參與危險及老舊建築物加速重建處理原則第 11 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004466"
+      },
+      {
+        "title": "臺中市政府府授財開字第 1130165804 號函（原函影本）",
+        "url": "https://www.tccarch.org.tw/Upload/20240717095942_69201.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4571",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4571,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市市有不動產危老重建｜北市全體起造人證明",
+    "question": "臺北市市有房地參與危老重建案由兩位自然人起造人共同提出。只看臺北市處理原則第三點第一項第二款，何種身分證明準備正確？",
+    "options": [
+      "一律只能使用公司登記資料，因有多人即視為法人",
+      "持護照者必須另提出財產比率證明才能適用本款",
+      "只附代表人的資料，另一人即使是起造人也免附",
+      "均應檢附，條文所列護照或居留證可採用"
+    ],
+    "answer": 3,
+    "solution": "臺北市第三點第一項明列全體起造人應提出身分證明，自然人得提出國民身分證正反面、護照或居留證影本。這與起造人較多時推派一名代表送件是不同要求，不能因由一人送件而省掉另一位起造人的身分資料。",
+    "explanation": "臺北市第三點第一項明列全體起造人應提出身分證明，自然人得提出國民身分證正反面、護照或居留證影本。這與起造人較多時推派一名代表送件是不同要求，不能因由一人送件而省掉另一位起造人的身分資料。",
+    "optionExplanations": [
+      "多人不等於法人，題設明為自然人。",
+      "本款不設財產比率作為護照影本條件。",
+      "代表送件不縮小身分證明範圍。",
+      "正確：全體起造人及自然人可用文件類別均吻合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 10 月 14 日府財開字第 11330258651 號令修正發布部分條文，明定 113 年 10 月 16 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則第 3 點",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL091874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4572",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4572,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市市有不動產危老重建｜合建估價日期一致",
+    "question": "臺北市協議合建申請附件把同一案重建前的權利價值基準日訂在五月，重建後價值及成本改用八月。依臺北市第三點，這組文件應如何檢討？",
+    "options": [
+      "各項成本與前後權利價值的基準日應一致",
+      "前後估值分屬不同標的，法律要求不同日期",
+      "只統一重建前後權利價值日期，成本可任意時點",
+      "只統一成本日期，前後權價可以不一致"
+    ],
+    "answer": 0,
+    "solution": "臺北市第三點分別規範一般申請附件與協議合建加附文件，並要求其中的各項成本及重建前後權利價值鑑價基準日具一致性。基準一致才能比較相同時間尺度的估值，不能因重建後標的尚未興建，便自動改用不同基準日。",
+    "explanation": "臺北市第三點分別規範一般申請附件與協議合建加附文件，並要求其中的各項成本及重建前後權利價值鑑價基準日具一致性。基準一致才能比較相同時間尺度的估值，不能因重建後標的尚未興建，便自動改用不同基準日。",
+    "optionExplanations": [
+      "正確：同時涵蓋成本及重建前後權價。",
+      "不同標的不是使用不同日期的理由。",
+      "一致性要求也包括成本。",
+      "重建前後權利價值必須納入一致性檢查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 10 月 14 日府財開字第 11330258651 號令修正發布部分條文，明定 113 年 10 月 16 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則第 3 點",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL091874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4573",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4573,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市市有不動產危老重建｜推派單一申請代表",
+    "question": "臺北市危老案有三位起造人，已備全體同意文件及身分資料。只看第三點第四項，多位起造人對申請方式還需完成哪個程序？",
+    "options": [
+      "三位須各自遞交一份獨立重建申請",
+      "全體應推派一人作申請代表",
+      "由受託估價師代為指定其中一人代表即可",
+      "應由全體私有土地所有人各派一人輪流送件"
+    ],
+    "answer": 1,
+    "solution": "臺北市第三點第四項明定起造人有二人以上應推派一人代表申請。這是多位起造人的對外程序，不表示只剩代表須提出身分資料與同意文件；不能拆成三件，也不應由與起造人無關的估價師或土地所有人代為安排。",
+    "explanation": "臺北市第三點第四項明定起造人有二人以上應推派一人代表申請。這是多位起造人的對外程序，不表示只剩代表須提出身分資料與同意文件；不能拆成三件，也不應由與起造人無關的估價師或土地所有人代為安排。",
+    "optionExplanations": [
+      "不是分別提出多件。",
+      "正確：達兩人以上依法推一人。",
+      "估價師不是可決定程序代表者。",
+      "以起造人為主，不是土地所有人輪流。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 10 月 14 日府財開字第 11330258651 號令修正發布部分條文，明定 113 年 10 月 16 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則第 3 點",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL091874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4574",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4574,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市市有不動產危老重建｜市有地參與方式分界",
+    "question": "臺北市兩起案件不適用中央除外規定，甲、市有土地 150 平方公尺；乙、市有土地 500 平方公尺。依臺北市第五點的面積段，兩件各採何途徑？",
+    "options": [
+      "甲專案讓售；乙標售",
+      "甲、乙均專案讓售",
+      "甲標售；乙協議合建",
+      "甲、乙均協議合建"
+    ],
+    "answer": 0,
+    "solution": "臺北市第五點將市有土地面積一百五十平方公尺以下列為專案讓售，超過一百五十而五百以下列標售，超過五百才是協議合建。本案恰卡兩個邊界，兩個以下都包含等於，甲及乙不會同時跨到各自的下一個級距。",
+    "explanation": "臺北市第五點將市有土地面積一百五十平方公尺以下列為專案讓售，超過一百五十而五百以下列標售，超過五百才是協議合建。本案恰卡兩個邊界，兩個以下都包含等於，甲及乙不會同時跨到各自的下一個級距。",
+    "optionExplanations": [
+      "正確：恰一百五十屬第一級，恰五百屬第二級。",
+      "乙已超過專案讓售門檻。",
+      "兩件都被錯推到下一級。",
+      "兩件都未超過協議合建的五百門檻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 10 月 14 日府財開字第 11330258651 號令修正發布部分條文，明定 113 年 10 月 16 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則第 5 點",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL091874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4575",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4575,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市市有不動產危老重建｜標售優先承購順序",
+    "question": "臺北市某市有地依第五點採標售參與危老重建。標售方發現另有依法具優先承購資格的人，而起造人亦主張優先。依該點第二款，起造人的待遇何者正確？",
+    "options": [
+      "原法定優先承購權一律因危老標售消滅",
+      "起造人無任何可能的優先，須與所有人普通競價",
+      "起造人可不限原有法定優先權逕以底價半價購買",
+      "原有法定優先者除外，起造人同條件優先"
+    ],
+    "answer": 3,
+    "solution": "臺北市第五點第二款對該市標售程序保留原有法定優先承購者，也給起造人以同樣條件優先承購的可能。此制度是維持既有法定權利層次，再處理起造人依同條件承購，並非以降低價格取代優先次序，也不是讓既有權利消失。",
+    "explanation": "臺北市第五點第二款對該市標售程序保留原有法定優先承購者，也給起造人以同樣條件優先承購的可能。此制度是維持既有法定權利層次，再處理起造人依同條件承購，並非以降低價格取代優先次序，也不是讓既有權利消失。",
+    "optionExplanations": [
+      "條文反而明示保留原法定優先承購者。",
+      "該點明定起造人可有同條件優先。",
+      "無折價或優先於原法定權利的一般授權。",
+      "正確：同樣條件且保留原法定優先權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 10 月 14 日府財開字第 11330258651 號令修正發布部分條文，明定 113 年 10 月 16 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則第 5 點",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL091874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4576",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4576,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市市有不動產危老重建｜重建前數筆市有地估價",
+    "question": "臺北市市有不動產協議合建涉及同一危老案中的三筆市有地。依臺北市第六點第一款，重建前市有土地權利價值應按哪種方法估算？",
+    "options": [
+      "把每筆都當成重建完成的樓地板單元各別估算",
+      "以素地價值評估，多筆市有地合併評估",
+      "以全部私人土地成交價直接替代市有土地權利價值",
+      "只評價其中面積最大一筆，其餘自動免估價"
+    ],
+    "answer": 1,
+    "solution": "臺北市第六點第一款就重建前市有土地以素地價值評估，市有土地有數筆時應合併評估。重建前土地與重建後取得樓地板權利的價值時點和標的都不同，不能拿預計成立的單元換算，也不能任意省去其他市有地。",
+    "explanation": "臺北市第六點第一款就重建前市有土地以素地價值評估，市有土地有數筆時應合併評估。重建前土地與重建後取得樓地板權利的價值時點和標的都不同，不能拿預計成立的單元換算，也不能任意省去其他市有地。",
+    "optionExplanations": [
+      "誤用重建後標的與時點。",
+      "正確：素地法及多筆合併皆符合本款。",
+      "私地成交可為參考但不直接取代法定對象。",
+      "本款不許只取面積最大的一筆。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 10 月 14 日府財開字第 11330258651 號令修正發布部分條文，明定 113 年 10 月 16 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則第 6 點",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL091874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4577",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4577,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市市有不動產危老重建｜重建後市有土地權值試算",
+    "question": "臺北市協議合建案，重建計畫草案內含規定容積獎勵之重建後土地及建築總價值 12 億元，合理重建成本 2 億元，重建前市有土地權值占基地土地權值 15%。僅依第六點第三款，重建後市有土地權利價值是多少？",
+    "options": [
+      "0.3 億元",
+      "10 億元",
+      "1.5 億元",
+      "1.8 億元"
+    ],
+    "answer": 2,
+    "solution": "臺北市第六點第三款先從含所定獎勵的重建後土地及建物總價值扣除合理重建成本，再乘重建前市有土地權價占基地土地權價的比例。十二億減二億後為十億，十億乘百分之十五為一點五億，不以總價或成本單獨使用市產比例。",
+    "explanation": "臺北市第六點第三款先從含所定獎勵的重建後土地及建物總價值扣除合理重建成本，再乘重建前市有土地權價占基地土地權價的比例。十二億減二億後為十億，十億乘百分之十五為一點五億，不以總價或成本單獨使用市產比例。",
+    "optionExplanations": [
+      "只乘成本部分，不是扣除後淨額。",
+      "扣成本但沒有乘市有權值比例。",
+      "正確：先扣成本再乘市有土地權值占比。",
+      "十二億直接乘比例，未扣合理成本。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 10 月 14 日府財開字第 11330258651 號令修正發布部分條文，明定 113 年 10 月 16 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則第 6 點",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL091874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4578",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4578,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市市有不動產危老重建｜市有地上改良物入帳",
+    "question": "臺北市危老案市有土地上有市有建築物及其他土地改良物。依臺北市第六點第四款，協議合建估價時如何處理？",
+    "options": [
+      "因土地採素地價值，地上所有改良物一律不估",
+      "待重建完工才計入重建後私有土地權值",
+      "依都市更新規定查估，計入重建前市有土地權值",
+      "只按房屋稅單的稅額還原為地價，不必查估補償"
+    ],
+    "answer": 2,
+    "solution": "第六點第一款說明市有土地價值本身的素地評估，第四款則處理市有土地上的市有建物及土地改良物，應比照都市更新法規查估補償並計入重建前市有土地權利價值。兩個程序互補，不是藉素地評估漏算地上權益。",
+    "explanation": "第六點第一款說明市有土地價值本身的素地評估，第四款則處理市有土地上的市有建物及土地改良物，應比照都市更新法規查估補償並計入重建前市有土地權利價值。兩個程序互補，不是藉素地評估漏算地上權益。",
+    "optionExplanations": [
+      "將第一款誤讀為第四款的免估條件。",
+      "私有或重建後權值不是本款入帳位置。",
+      "正確：查估依據和列入重建前權值都正確。",
+      "房屋稅單不能取代特別查估補償。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 10 月 14 日府財開字第 11330258651 號令修正發布部分條文，明定 113 年 10 月 16 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則第 6 點",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL091874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4579",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4579,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市市有不動產危老重建｜特殊分回用途得領權利金",
+    "question": "臺北市某市有資產協議合建，分回標的有三戶且已達最小單元，但題設僅能作工業廠房，無其他適用限制。依第七點但書，何者符合？",
+    "options": [
+      "必須強制由政府領取權利金，不須協商",
+      "不可領取，因三戶不屬二戶以下，其他條件不必查",
+      "得按分回權值領權利金，與全體起造人協議時點",
+      "只有分回標的是一般住宅時才可用權利金替代"
+    ],
+    "answer": 2,
+    "solution": "臺北市第七點但書有三類可以按重建後分配權利價值領取權利金的情形，工業廠房或其他合併經營較具效益等特殊用途，與不足最小單元和二戶以下不同。本題仍可依第三款辦理，條文是得領取且要與全體起造人協議時點。",
+    "explanation": "臺北市第七點但書有三類可以按重建後分配權利價值領取權利金的情形，工業廠房或其他合併經營較具效益等特殊用途，與不足最小單元和二戶以下不同。本題仍可依第三款辦理，條文是得領取且要與全體起造人協議時點。",
+    "optionExplanations": [
+      "條文保留選擇及協議。",
+      "二戶不是三款共有條件。",
+      "正確：工業廠房情形可獨立成立，且須協議。",
+      "一般住宅不是這款的必要用途。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 10 月 14 日府財開字第 11330258651 號令修正發布部分條文，明定 113 年 10 月 16 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則第 7 點",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL091874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4580",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4580,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市市有不動產危老重建｜申請重建與供地文件區別",
+    "question": "臺北市採協議合建，申請人剛取得管理機關專簽報府核准後出具的同意申請重建文件，重建計畫仍未核准，尚未簽訂合建契約。能否把該文件當成土地使用權同意書？",
+    "options": [
+      "可以；兩文件自專簽報府核准後一律同時成立",
+      "可以；只要財產管理機關已收初審資料就視為供地同意",
+      "不能；但理由是協議合建案件永遠不會出具土地使用權同意書",
+      "不能；土地使用權同意書待核准重建計畫並簽約後才得另出具"
+    ],
+    "answer": 3,
+    "solution": "臺北市第九點分開管理機關報准後可先出具的同意申請重建文件，以及用於申請建築執照的土地使用權同意書。題設為協議合建，後者另須等重建主管機關核准計畫並簽妥合建契約；前者不會因名稱含同意便轉作供地文件。",
+    "explanation": "臺北市第九點分開管理機關報准後可先出具的同意申請重建文件，以及用於申請建築執照的土地使用權同意書。題設為協議合建，後者另須等重建主管機關核准計畫並簽妥合建契約；前者不會因名稱含同意便轉作供地文件。",
+    "optionExplanations": [
+      "專簽同意申請不會同步產生土地使用權同意。",
+      "初審收件並未完成核准及簽約。",
+      "合建仍可於要件齊備後出具。",
+      "正確：兩階段以及核准重建計畫加簽合建兩要件均正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 10 月 14 日府財開字第 11330258651 號令修正發布部分條文，明定 113 年 10 月 16 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則第 9 點",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL091874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4581",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4581,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市市有不動產危老重建｜讓售標售的出售時點",
+    "question": "臺北市一案市有地預定以專案讓售方式參與危老重建。管理機關先行出具同意申請重建文件，但重建計畫尚未核准。依第九點，何時可辦理出售？",
+    "options": [
+      "先完成合建契約及結構勘驗後才可出售",
+      "取得建造執照前任何時間都可以先出售",
+      "應待主管機關核准重建計畫，才能出售",
+      "同意申請文件一出具便可同日出售"
+    ],
+    "answer": 2,
+    "solution": "臺北市第九點對專案讓售與標售的出售節點，要求危老重建主管機關先核准重建計畫。同意申請重建文件只供申請重建所用，不表示已核准計畫；合建契約與土地使用權同意書是另一參與方式的處理，不能當成此處的出售條件。",
+    "explanation": "臺北市第九點對專案讓售與標售的出售節點，要求危老重建主管機關先核准重建計畫。同意申請重建文件只供申請重建所用，不表示已核准計畫；合建契約與土地使用權同意書是另一參與方式的處理，不能當成此處的出售條件。",
+    "optionExplanations": [
+      "混用協議合建而且加入無關勘驗。",
+      "不能以相對於建造執照的時間替代計畫核准。",
+      "正確：應有計畫核准才進入出售。",
+      "預先同意申請不是計畫核准。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則；113 年 10 月 14 日府財開字第 11330258651 號令修正發布部分條文，明定 113 年 10 月 16 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺北市市有不動產參與危險及老舊建築物加速重建處理原則第 9 點",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL091874"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3899",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3899,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜交叉拉帶與投影",
+    "question": "假想矩形薄鋼牆下框固定，上框整體向右平移，框高不變。原有兩條交叉扁帶都僅拉力有效。哪一條的幾何長度先增加？",
+    "options": [
+      "由左下角接到右上角的扁帶",
+      "由右下角接到左上角的扁帶",
+      "兩條皆等幅增加，因同為對角斜帶",
+      "兩條都不變，因上框與下框仍平行"
+    ],
+    "answer": 0,
+    "solution": "右上角向右後，它與左下角的水平距離較原來大，垂直差依題保持相同，因此對角長度因平方和增加而伸長。另一條的兩端水平距離減少，若扁帶只在拉力時有效，應先區分哪條幾何伸長才可討論主要力路。",
+    "explanation": "右上角向右後，它與左下角的水平距離較原來大，垂直差依題保持相同，因此對角長度因平方和增加而伸長。另一條的兩端水平距離減少，若扁帶只在拉力時有效，應先區分哪條幾何伸長才可討論主要力路。",
+    "optionExplanations": [
+      "正確：右上角平移增加左下與右上的水平距離",
+      "這條的水平距離於小右移下反而減少",
+      "兩端跨距一增一減，不會同時伸長",
+      "水平框線平行不代表矩形對角長度不變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3900",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3900,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜交叉拉帶與投影",
+    "question": "假想兩個鋼帶牆斜帶長度相同且軸向剛度相同。甲帶水平投影比 0.60，乙帶 0.80。兩框只作水平小位移、另一條帶不承力。若要使兩根受拉帶得到同一伸長量，甲框位移須為乙框的幾倍？",
+    "options": [
+      "約 1.33 倍",
+      "0.75 倍",
+      "兩者相同",
+      "約 1.78 倍"
+    ],
+    "answer": 0,
+    "solution": "在相同的目標伸長條件，框的水平移動乘斜帶的水平投影比應相等。甲的投影較小，必需要較大的框水平移動；兩框位移比等於乙的零點八除甲的零點六，得到約一點三三。題問運動相容，不需要再將得到的軸向力投影一次。",
+    "explanation": "在相同的目標伸長條件，框的水平移動乘斜帶的水平投影比應相等。甲的投影較小，必需要較大的框水平移動；兩框位移比等於乙的零點八除甲的零點六，得到約一點三三。題問運動相容，不需要再將得到的軸向力投影一次。",
+    "optionExplanations": [
+      "正確：相同軸向伸長，所需水平位移依投影比取反比",
+      "把所需位移取成投影比的正比",
+      "相同斜帶長度與剛度不會讓投影相等",
+      "錯用力與位移都投影時的平方比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3901",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3901,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜交叉拉帶與投影",
+    "question": "某假想鋼帶牆框的對角初長 5 m，初始水平距離 3 m、垂直 4 m。右上端同時向右 10 mm、向下 3 mm，左下端固定。以小變位投影，斜帶沿原對角線的長度變化約多少？",
+    "options": [
+      "增加 3.6 mm",
+      "增加 8.4 mm",
+      "增加 6.0 mm",
+      "增加 7.0 mm"
+    ],
+    "answer": 0,
+    "solution": "同一相對位移可分到兩個全局方向，兩項分別依原斜帶在這兩個方向的投影加權。向右十毫米貢獻正六，向下三毫米沿斜帶原向上定義則貢獻負二點四。合計正三點六，不能只看水平或把向下的作用當成正向伸長。",
+    "explanation": "同一相對位移可分到兩個全局方向，兩項分別依原斜帶在這兩個方向的投影加權。向右十毫米貢獻正六，向下三毫米沿斜帶原向上定義則貢獻負二點四。合計正三點六，不能只看水平或把向下的作用當成正向伸長。",
+    "optionExplanations": [
+      "正確：正向投影六，負向投影二點四，合計三點六",
+      "把向下的位移也誤作正的軸向伸長",
+      "只計水平分量而忽略端點的同時下移",
+      "未用斜帶方向餘弦，直接相減兩垂直分量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3902",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3902,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜交叉拉帶與投影",
+    "question": "在理想交叉扁帶牆，兩根斜帶完全對稱，且它們只在拉伸受力，沒有預力。上一半載入向右時只一條拉帶有效；改成等幅向左後，哪種力路最符合假設？",
+    "options": [
+      "同一條帶維持承拉，無須改變受力路徑",
+      "兩條帶分工互換，幾何較長者才是拉力路徑",
+      "兩條帶均以相同壓力抵抗左移",
+      "兩條帶在左移時均無作用，因曾只靠一條"
+    ],
+    "answer": 1,
+    "solution": "載入反向會使先前拉長的對角轉而縮短，另一條則在新方向拉長。理想扁帶僅拉力有效，因而有效斜帶對調。相同大小的外移不表示同一根斜帶在兩個半循環都維持同一模式；題意也沒有給它承壓的能力。",
+    "explanation": "載入反向會使先前拉長的對角轉而縮短，另一條則在新方向拉長。理想扁帶僅拉力有效，因而有效斜帶對調。相同大小的外移不表示同一根斜帶在兩個半循環都維持同一模式；題意也沒有給它承壓的能力。",
+    "optionExplanations": [
+      "原拉帶在反向後不再是初先被拉長的一條",
+      "正確：位移反向造成兩斜帶的長短變化互換",
+      "已明定不承受有效壓力",
+      "反向會使原先另一條斜帶伸長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3903",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3903,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜交叉拉帶與投影",
+    "question": "假想一根冷彎薄鋼牆斜帶，與水平夾角 60°，力值已知為 18 kN。若只有此帶提供水平抵抗，題設框頂這項水平反力大小是多少？",
+    "options": [
+      "9.0 kN",
+      "36.0 kN",
+      "18.0 kN",
+      "15.6 kN"
+    ],
+    "answer": 0,
+    "solution": "沿斜帶的拉力要先投影到所問的水平方向。角度已由水平起算，故應乘六十度餘弦零點五，得到九千牛頓。正弦乘出的是垂直分量，不能將這兩個正交值彼此相加改成水平反力，也不能把全部帶力當同方向。",
+    "explanation": "沿斜帶的拉力要先投影到所問的水平方向。角度已由水平起算，故應乘六十度餘弦零點五，得到九千牛頓。正弦乘出的是垂直分量，不能將這兩個正交值彼此相加改成水平反力，也不能把全部帶力當同方向。",
+    "optionExplanations": [
+      "正確：水平分量由對水平角度的餘弦取得",
+      "投影不能將原拉力幅值放大",
+      "只有拉帶水平才會得全力",
+      "此值對應垂直分量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3904",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3904,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜交叉拉帶與投影",
+    "question": "假想鋼帶只沿軸線線彈性，軸向剛度 40 kN/mm，斜帶水平投影比為 0.6。框只作小水平位移，忽略其他件。所見的等效水平剛度是多少？",
+    "options": [
+      "24.0 kN/mm",
+      "66.7 kN/mm",
+      "40.0 kN/mm",
+      "14.4 kN/mm"
+    ],
+    "answer": 3,
+    "solution": "框的水平位移先投影一次到斜帶軸向，成為原位移的零點六倍。乘軸向剛度給出帶內拉力後，須再投影一次才能回到水平力，所以等效斜率為四十乘零點六的平方，得十四點四千牛頓每毫米。只做一次投影會混淆其中一端的物理量。",
+    "explanation": "框的水平位移先投影一次到斜帶軸向，成為原位移的零點六倍。乘軸向剛度給出帶內拉力後，須再投影一次才能回到水平力，所以等效斜率為四十乘零點六的平方，得十四點四千牛頓每毫米。只做一次投影會混淆其中一端的物理量。",
+    "optionExplanations": [
+      "將位移或分力的其中一次投影漏掉",
+      "將正向投影誤用成反向放大",
+      "把斜帶軸向剛度當成整牆水平斜率",
+      "正確：位移轉軸向與力回水平各乘同一投影比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3905",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3905,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜交叉拉帶與投影",
+    "question": "鋼帶斜撐牆的試驗看到兩條帶交叉，但圖未畫交叉處是否互相連接。對力路的合理描述為何？",
+    "options": [
+      "兩條都是鋼，因此相遇會自行傳遞等量力量",
+      "平面交會即一定能把力從一條帶傳到另一條",
+      "沒有交叉處資料，所以連各角是否受力都不能量",
+      "交叉不等於有中間傳力節點；應查實際接合定義"
+    ],
+    "answer": 3,
+    "solution": "兩條帶在投影圖上穿過彼此的位置，和它們在交點確實有連接或承壓是不同前提。若模型要將交點當成獨立節點，就應有實際的接合資訊；沒有資料時不能只根據圖線交會補上一個傳力關節，但各帶端的讀值仍可量測。",
+    "explanation": "兩條帶在投影圖上穿過彼此的位置，和它們在交點確實有連接或承壓是不同前提。若模型要將交點當成獨立節點，就應有實際的接合資訊；沒有資料時不能只根據圖線交會補上一個傳力關節，但各帶端的讀值仍可量測。",
+    "optionExplanations": [
+      "材料相同無法決定是否有接觸拘束",
+      "畫在同一投影面不代表已經相連",
+      "局部未知不否定可觀測到的端部反應",
+      "正確：須證明兩條作用路徑有實際連接"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3906",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3906,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜交叉拉帶與投影",
+    "question": "一根假想薄鋼帶由兩標記正方向相對伸長 3 mm；相同時刻框頂水平位移 5 mm。報表想稱第一筆值為「整框層間位移」。是否合適？",
+    "options": [
+      "合適；相對位移測得的毫米數可互相更名",
+      "不合適；因此都不可保留為實驗數據",
+      "不合適；斜帶標距與框頂相對下框的方向和邊界不同",
+      "合適；因兩個數都屬於同一試驗同一時刻"
+    ],
+    "answer": 2,
+    "solution": "鋼帶標距變化沿局部斜向描述某區段伸長；整框層間位移則要定義上框相對下框的水平動作。這兩筆觀測可能相關，但因測點、方向與參考不同，不可只憑同一時間就互相代換。適當表格應分列並保留關係。",
+    "explanation": "鋼帶標距變化沿局部斜向描述某區段伸長；整框層間位移則要定義上框相對下框的水平動作。這兩筆觀測可能相關，但因測點、方向與參考不同，不可只憑同一時間就互相代換。適當表格應分列並保留關係。",
+    "optionExplanations": [
+      "單位一樣仍需要相同幾何定義",
+      "可保留來源清楚的兩筆不同物理量",
+      "正確：局部變形和整框位移是不同的觀測量",
+      "同時接受載入不會使兩值等義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3907",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3907,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜整框平衡及底框移動",
+    "question": "假想交叉斜帶牆影像顯示上框和下框同向右移 8 mm，另一個試次上框移 8 mm 時下框不移。兩次兩框構件均保持水平。何者是已給資料能支持的結論？",
+    "options": [
+      "兩次相對層移都為零，因框線仍水平",
+      "第一次相對層移十六毫米，第二次八毫米",
+      "兩次均相對層移八毫米，因上框動作相同",
+      "第一次相對層移為零，第二次為八毫米"
+    ],
+    "answer": 3,
+    "solution": "上框相對下框的整框層移由兩條框線的同向位置差決定。第一輪兩者共同右移，差保持不變；第二輪下框固定，上框的八毫米全部屬於相對位移。兩條框線仍水平表示沒有告知傾斜，不表示它們相對橫向的位置一樣。",
+    "explanation": "上框相對下框的整框層移由兩條框線的同向位置差決定。第一輪兩者共同右移，差保持不變；第二輪下框固定，上框的八毫米全部屬於相對位移。兩條框線仍水平表示沒有告知傾斜，不表示它們相對橫向的位置一樣。",
+    "optionExplanations": [
+      "平行框線也能在相對位置上發生側移",
+      "將同向的共同移動相加",
+      "相同上框位移仍須扣各次下框讀值",
+      "正確：共同平移相消，只在第二次留下相對移動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3908",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3908,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜整框平衡及底框移動",
+    "question": "假想薄鋼牆上框與下框相對地面都向右，分別為 14 與 4 mm，框高 2.5 m。若只問扣除下框共同移動後的名義位移角，為何？",
+    "options": [
+      "0.72%",
+      "0.56%",
+      "0.16%",
+      "0.40%"
+    ],
+    "answer": 3,
+    "solution": "相對位移應從上框讀數扣下框向同方向的讀數，得到十毫米。再除以框高兩千五百毫米，是零點零零四，也就是百分之零點四。直接使用上框相對地面的位移，會把底框共同移動計入，使這個相對角度被估得較高。",
+    "explanation": "相對位移應從上框讀數扣下框向同方向的讀數，得到十毫米。再除以框高兩千五百毫米，是零點零零四，也就是百分之零點四。直接使用上框相對地面的位移，會把底框共同移動計入，使這個相對角度被估得較高。",
+    "optionExplanations": [
+      "把同向移動相加造成重算",
+      "量到的是上框對地面，未扣下框",
+      "只用下框移動，並非兩框相對量",
+      "正確：上框與下框各用同坐標相減後除框高"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3909",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3909,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜整框平衡及底框移動",
+    "question": "某理想牆片水平力為 10 kN。試驗簡圖的一對豎向反力相距 2 m，且互相反向，外力作用高度 3 m，且無其他力矩。要求單側豎向反力幅值。",
+    "options": [
+      "6.7 kN",
+      "30 kN",
+      "15 kN",
+      "10 kN"
+    ],
+    "answer": 2,
+    "solution": "外加水平力對下框形成的力矩等於十千牛頓乘三公尺，共三十千牛頓公尺。若兩支豎向反力同量反向，它們形成一個力偶，矩等於單側反力幅值乘二公尺的完整間距。用三十除二得到十五，不能把反力加兩次。",
+    "explanation": "外加水平力對下框形成的力矩等於十千牛頓乘三公尺，共三十千牛頓公尺。若兩支豎向反力同量反向，它們形成一個力偶，矩等於單側反力幅值乘二公尺的完整間距。用三十除二得到十五，不能把反力加兩次。",
+    "optionExplanations": [
+      "顛倒兩種力臂的比值",
+      "這是外加矩的數字，並非力幅值",
+      "正確：水平外力的矩除反力間的完整水平間距",
+      "未使用外力高度與力偶間距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3910",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3910,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜整框平衡及底框移動",
+    "question": "假想薄鋼帶牆試驗的底座兩條反力線相隔 2 m，另一個測試裝置則為 1.5 m。若兩組須平衡同一個 12 kN·m 的外矩，且只用等幅反向的豎向反力偶，較窄裝置單側反力多多少？",
+    "options": [
+      "多 2 kN",
+      "多 4 kN",
+      "兩者相同",
+      "少 2 kN"
+    ],
+    "answer": 0,
+    "solution": "兩組反力偶的矩都要等於十二千牛頓公尺，先以各自間距作力臂相除。較寬組得到六千牛頓，較窄組得到八千牛頓，因力臂變短需要較大的單側反力，差為二千牛頓。這個比較限定於題意的單一反力偶分擔。",
+    "explanation": "兩組反力偶的矩都要等於十二千牛頓公尺，先以各自間距作力臂相除。較寬組得到六千牛頓，較窄組得到八千牛頓，因力臂變短需要較大的單側反力，差為二千牛頓。這個比較限定於題意的單一反力偶分擔。",
+    "optionExplanations": [
+      "正確：以相同力矩分別除兩個完整間距後求差",
+      "把兩個方向的增量重複加總",
+      "外矩雖同，兩力線的間距不同",
+      "力臂縮短所需力會增大，方向算反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3911",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3911,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜整框平衡及底框移動",
+    "question": "假想牆頂載力 18 kN，施力儀器以地面為零讀位移 9 mm；獨立表量下框同向位移 3 mm。若以相對下框的水平位移算該點原點割線剛度，求何數？",
+    "options": [
+      "1.5 kN/mm",
+      "3.0 kN/mm",
+      "2.0 kN/mm",
+      "6.0 kN/mm"
+    ],
+    "answer": 1,
+    "solution": "依題下框不作固定零點，應先用上框位置九毫米扣底框三毫米，得到相對條件下的六毫米。原點割線剛度題定用十八千牛頓除這六毫米，因此為三。若用九毫米或把位移相加，變成把底框運動也加進整框變形。",
+    "explanation": "依題下框不作固定零點，應先用上框位置九毫米扣底框三毫米，得到相對條件下的六毫米。原點割線剛度題定用十八千牛頓除這六毫米，因此為三。若用九毫米或把位移相加，變成把底框運動也加進整框變形。",
+    "optionExplanations": [
+      "上框與下框不應相加",
+      "正確：先算正確兩框相對位移再規範斜率",
+      "用上框的絕對位移作分母",
+      "錯把底框移動當全部框的相對變形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3912",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3912,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜整框平衡及底框移動",
+    "question": "冷彎薄鋼架扁帶牆做往復載入，只有框頂荷載和水平位移兩欄。可否當作地錨與每一斜帶的個別分力均已量得？",
+    "options": [
+      "不能，所以原始框頂曲線不可引用",
+      "可以，將框頂力平均分給每個地錨及斜帶即可",
+      "不能，整框合力不唯一辨認各元件局部力",
+      "可以，框頂的測得力量就是每一根斜帶的力量"
+    ],
+    "answer": 2,
+    "solution": "整框荷載與位移寫的是整體反應，可能由斜帶、框架、接面及地錨共同造成。多種局部力的分配都可合成相同框頂力，不能由整體曲線單獨判明每件力。要報個別分力，需獨立量測或標明力學推估及必要假設。",
+    "explanation": "整框荷載與位移寫的是整體反應，可能由斜帶、框架、接面及地錨共同造成。多種局部力的分配都可合成相同框頂力，不能由整體曲線單獨判明每件力。要報個別分力，需獨立量測或標明力學推估及必要假設。",
+    "optionExplanations": [
+      "整體曲線仍可在它的界限內使用",
+      "均分假設未由原始兩欄量測給出",
+      "正確：分清合量與局部量的證據",
+      "局部拉力方向及大小並非框頂合力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3913",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3913,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜整框平衡及底框移動",
+    "question": "一組假想扁帶牆頂向右平移 8 mm，同一高度的左、右兩個標點水平位移分別為 7 與 9 mm，框頂標稱位移用左右平均。左右差保留來看出何事？",
+    "options": [
+      "左右觀測不同，可能仍有局部變形或參考差值需查",
+      "平均值可證明所有局部帶力數值完全一致",
+      "成對測點的數字一有差，全部原始觀測縱使同基準也錯",
+      "兩讀值平均是 8，表示兩點各自已量等於 8"
+    ],
+    "answer": 0,
+    "solution": "兩個讀數可分別描述左、右觀測量，平均只留下整體的一個摘要。因原來相差兩毫米，兩端狀態可能不同，也可能需核對感測器與參考座；不宜因平均剛好等於名義值，就把各點重新填成同一讀值。",
+    "explanation": "兩個讀數可分別描述左、右觀測量，平均只留下整體的一個摘要。因原來相差兩毫米，兩端狀態可能不同，也可能需核對感測器與參考座；不宜因平均剛好等於名義值，就把各點重新填成同一讀值。",
+    "optionExplanations": [
+      "正確：平均會遮掉現有點間差，須保留原始讀值",
+      "單一位移摘要不能量出各條斜帶力",
+      "點間不同也有可能是真實的局部反應",
+      "各值明定是七與九，並非同為八"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3914",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3914,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜整框平衡及底框移動",
+    "question": "整理鋼帶斜撐牆的受力附圖：在兩次試驗中，加載位置標高不同但水平力相等。若想比較底框反矩，為什麼仍要記錄作用高度？",
+    "options": [
+      "同水平力本來就有相同底框矩，無須記高度",
+      "力以千牛頓報表後，作用高度不再需有單位",
+      "因反矩只由加載標高決定，不需知道力",
+      "水平力對底框的力臂變了，矩大小未必相同"
+    ],
+    "answer": 3,
+    "solution": "繞底框的外力矩需要力的大小及作用線對該參考的垂直距離。相同的水平力若在不同高度施作，力臂便不同，仍可產生不一樣的外矩。柱腳或框底反應須和試驗的實際荷載路徑對照，不是只比兩份表中的力量欄。",
+    "explanation": "繞底框的外力矩需要力的大小及作用線對該參考的垂直距離。相同的水平力若在不同高度施作，力臂便不同，仍可產生不一樣的外矩。柱腳或框底反應須和試驗的實際荷載路徑對照，不是只比兩份表中的力量欄。",
+    "optionExplanations": [
+      "忽略了力作用線對框底的位置",
+      "力和距離須保留各自單位以形成矩",
+      "矩須力和距離同時知道",
+      "正確：高度提供與水平力共用的力臂"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3915",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3915,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜往復歷程及量測判讀",
+    "question": "假想鋼帶有等效鬆弛行程 0.8 mm，超過後其沿軸線斜率為 12 kN/mm；沿帶兩端的正向伸長達 1.3 mm。題意假設鬆弛部分不承力，問帶中張力。",
+    "options": [
+      "15.6 kN",
+      "6.0 kN",
+      "9.6 kN",
+      "25.2 kN"
+    ],
+    "answer": 1,
+    "solution": "只有超過鬆弛行程的那部分會按題設線性斜率形成拉力。先從總伸長一點三毫米扣零點八，留下半毫米有效拉伸。再將十二千牛頓每毫米乘零點五，得六千牛頓。若直接把全行程乘剛度，會額外把不承力的區域算進去。",
+    "explanation": "只有超過鬆弛行程的那部分會按題設線性斜率形成拉力。先從總伸長一點三毫米扣零點八，留下半毫米有效拉伸。再將十二千牛頓每毫米乘零點五，得六千牛頓。若直接把全行程乘剛度，會額外把不承力的區域算進去。",
+    "optionExplanations": [
+      "直接從零起算彈性力，未扣鬆弛",
+      "正確：去除未承力的行程才套斜率",
+      "用鬆弛長本身當成有效拉伸",
+      "把未承力行程誤加後再求力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3916",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3916,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜往復歷程及量測判讀",
+    "question": "假想左右兩條交叉扁帶在初始長度都有 0.6 mm 的拉向鬆弛，沒有初始張力。框頂單一方向平移時，伸長的帶軸向伸長量近似框頂位移的 0.75 倍。初次可傳正拉力之前，框頂位移至少要越過哪個幅值？",
+    "options": [
+      "1.25 mm",
+      "0.45 mm",
+      "0.60 mm",
+      "0.80 mm"
+    ],
+    "answer": 3,
+    "solution": "框頂位移先投影到斜帶的有效長度方向，乘零點七五才成為帶的軸向伸長。要消掉零點六的鬆弛，框頂幅值應取零點六除零點七五，等於零點八毫米。正好在此點只是軸向鬆弛清除，題設張力須在再增加時才成為正。",
+    "explanation": "框頂位移先投影到斜帶的有效長度方向，乘零點七五才成為帶的軸向伸長。要消掉零點六的鬆弛，框頂幅值應取零點六除零點七五，等於零點八毫米。正好在此點只是軸向鬆弛清除，題設張力須在再增加時才成為正。",
+    "optionExplanations": [
+      "使用投影係數倒數但未乘鬆弛距離",
+      "用了乘法，誤將框頂需求再縮小",
+      "混同帶伸長和框頂位移",
+      "正確：把指定帶向行程換回框頂方向所需的位移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3917",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3917,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜往復歷程及量測判讀",
+    "question": "一根薄鋼帶整體力曲線在靠近反向時有一小段斜率較低。若只看到整框曲線，哪項是有根據的臨時說明？",
+    "options": [
+      "斜率低已證明指定鋼帶一定發生了鬆脫",
+      "曲線不高便可證明架體地點發生材料改變",
+      "可報該區斜率變小，不能單由曲線證明是某一帶鬆弛",
+      "由整條曲線就能直接辨認所有螺接處的個別運動"
+    ],
+    "answer": 2,
+    "solution": "曲線某段斜率變低是全體裝置下的觀察，可以在明確座標與時間區間報告。若要歸因於扁帶的鬆弛、框底變位或接點間的相對滑動，還要對應的局部量測或可驗證模型。從僅有的整框圖不能把其中一個原因定為已證實。",
+    "explanation": "曲線某段斜率變低是全體裝置下的觀察，可以在明確座標與時間區間報告。若要歸因於扁帶的鬆弛、框底變位或接點間的相對滑動，還要對應的局部量測或可驗證模型。從僅有的整框圖不能把其中一個原因定為已證實。",
+    "optionExplanations": [
+      "單一整框曲線不具唯一局部指向",
+      "不會只從高低得到材性改變的證明",
+      "正確：分開實際斜率變化和原因假設",
+      "各連接需額外取對應的位置與方向讀值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3918",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3918,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜往復歷程及量測判讀",
+    "question": "兩組薄鋼帶牆往復試驗，甲用名義層間位移角比較曲線、乙圖用頂位移毫米值，兩框高分別 2.4 m 與 3.0 m。何項可作相同整框應變尺度比較？",
+    "options": [
+      "用當時荷載代替框高作除數兜成百分值",
+      "分別用各自框高把有效頂移轉同一比例",
+      "兩框讀相同毫米即可說位移角相同",
+      "統一用短框高度除兩件位移，忽略實際框高"
+    ],
+    "answer": 1,
+    "solution": "層間位移角的名義量以頂對底的位移為分子，所屬框體高度為分母。兩個框高不同，同樣毫米不對應相同比例。若比較的是漂移尺度，就要各用自己的構架高度，並確認都先扣除了適用的基底移動，再把兩結果放在共同定義。",
+    "explanation": "層間位移角的名義量以頂對底的位移為分子，所屬框體高度為分母。兩個框高不同，同樣毫米不對應相同比例。若比較的是漂移尺度，就要各用自己的構架高度，並確認都先扣除了適用的基底移動，再把兩結果放在共同定義。",
+    "optionExplanations": [
+      "力量沒有框高度的長度單位",
+      "正確：用實際幾何定義做共同尺度比較",
+      "不同高度時相同位移不會同時有相同比率",
+      "統一錯分母會改變較高框的物理定義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3919",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3919,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜往復歷程及量測判讀",
+    "question": "在某假想試驗架中，一道斜帶在右移半循環力為 8 kN，左移半循環換另一道且帶力為 6 kN。兩道帶的水平投影比絕對值均 0.75。只比兩半循環相應水平抵抗的幅值差。",
+    "options": [
+      "4.5 kN",
+      "1.5 kN",
+      "2.0 kN",
+      "10.5 kN"
+    ],
+    "answer": 1,
+    "solution": "題問的是兩半循環各自水平幅值，而不是兩個有號反力在同一時刻作用。八乘零點七五是六千牛頓，六乘零點七五是四點五。兩幅值的差是一點五。若改問有號量的差，還須先固定座標與反力定義，並保留發生時點。",
+    "explanation": "題問的是兩半循環各自水平幅值，而不是兩個有號反力在同一時刻作用。八乘零點七五是六千牛頓，六乘零點七五是四點五。兩幅值的差是一點五。若改問有號量的差，還須先固定座標與反力定義，並保留發生時點。",
+    "optionExplanations": [
+      "只算較小半循環的有效水平值",
+      "正確：先分別投影再相減兩個絕對幅值",
+      "只比較帶軸拉力的原始差",
+      "把不同半循環的兩個水平反力幅值合加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3920",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3920,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜往復歷程及量測判讀",
+    "question": "同樣是交叉鋼帶牆，一篇試驗固定框底，另一篇允許部分底邊移動。兩者的曲線寫了同樣「側拉」欄位，應如何引用？",
+    "options": [
+      "相同欄名足夠讓兩試驗等價",
+      "底邊設定和整框曲線是完全無關的資料",
+      "保留底框邊界與相對位移基準，方能比較",
+      "只取兩篇較大的最大力即可共用作實驗結果"
+    ],
+    "answer": 2,
+    "solution": "框底移動既可能改變荷載在不同部位的傳遞，也會影響儀器看到的上框絕對位移。比較前須釐清支承自由度與報表是否扣除底移。若條件本來不同，可以並列研究觀察，但不宜將一條曲線當作另一試體的直接資料。",
+    "explanation": "框底移動既可能改變荷載在不同部位的傳遞，也會影響儀器看到的上框絕對位移。比較前須釐清支承自由度與報表是否扣除底移。若條件本來不同，可以並列研究觀察，但不宜將一條曲線當作另一試體的直接資料。",
+    "optionExplanations": [
+      "命名相同不能診斷邊界等價",
+      "底框狀態影響變形和力量路徑",
+      "正確：不同支承的試驗應說明其物理基準",
+      "峰值不能代替整段配置及曲線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3921",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3921,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜往復歷程及量測判讀",
+    "question": "假想鋼帶牆資料同圖有單向初次載入，以及第 5 個完成的反向循環；研究要列「第一次達指定右移程度的力量」。何項正確？",
+    "options": [
+      "將所有右向力取平均後就稱第一次",
+      "取第一次右移到指定程度的同步力值",
+      "一律取第五圈較大的力值",
+      "選兩條力線靠左的那個讀值以代表右移第一次"
+    ],
+    "answer": 1,
+    "solution": "載入歷程中的「第一次」要求選定達到該位移的首個時間點，再查同一時刻的方向與力量。後續循環即便達到同位移，也可能有不同反應，不宜覆蓋先前紀錄。平均或峰值是另一類統計，需要不同的資料欄位。",
+    "explanation": "載入歷程中的「第一次」要求選定達到該位移的首個時間點，再查同一時刻的方向與力量。後續循環即便達到同位移，也可能有不同反應，不宜覆蓋先前紀錄。平均或峰值是另一類統計，需要不同的資料欄位。",
+    "optionExplanations": [
+      "歷程平均不等於一次觀測點",
+      "正確：依位移門檻及時間次序找同步紀錄",
+      "第五圈不是題目指的第一回",
+      "圖上左右位置不能取代指定時間及方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3922",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3922,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎鋼扁帶斜撐牆｜往復歷程及量測判讀",
+    "question": "原始鋼帶牆研究的教學摘要有框體曲線、試件配置和元件量測描述。引用到不同外框尺寸與帶角的另一件試樣，哪種陳述可接受？",
+    "options": [
+      "只按照框高比就保證可換所有局部測值",
+      "直接使用原文章力量當成新試件的實測",
+      "採研究機制作比較背景，保留新試件未知的值",
+      "不需知道兩件的配置，因都屬於冷彎鋼"
+    ],
+    "answer": 2,
+    "solution": "結構試驗對不同鋼帶配置、外框和邊界的量測只在相應條件內有直接證據。原資料可協助解讀載入方向及局部力路，卻沒測到新的試件，不能聲稱整條曲線或各接點的位移已知。比對應保留須另查材料、幾何與量測的範圍。",
+    "explanation": "結構試驗對不同鋼帶配置、外框和邊界的量測只在相應條件內有直接證據。原資料可協助解讀載入方向及局部力路，卻沒測到新的試件，不能聲稱整條曲線或各接點的位移已知。比對應保留須另查材料、幾何與量測的範圍。",
+    "optionExplanations": [
+      "框高比不足以處理局部材料和邊界差",
+      "原文章數值不對應另一格局或載入",
+      "正確：合理利用來源，但不冒稱已替另一試件量測",
+      "材料大類相同不決定所有外框條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "McGill 與 AISI 實驗原報告：冷彎鋼扁帶斜撐牆（RP08-5）",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP08-5.pdf"
+      },
+      {
+        "title": "Engineering Structures 作者原始實驗：輕型冷彎斜帶牆的往復載入",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0141029608002630"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
