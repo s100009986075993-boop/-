@@ -11302,5 +11302,3801 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4440",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4440,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：量尺落點",
+    "question": "既有平鏡底邊坐在通長金屬承托條上，頂部另有兩個小夾。MirrorMate 丈量欄的高度應採哪種方式？",
+    "options": [
+      "頂玻璃邊至底承托條外緣，不加頂夾高度",
+      "從頂夾外緣量至底玻璃邊，僅計頂夾突量",
+      "從頂夾外緣量至底承托條外緣，兩者均計",
+      "從頂玻璃邊量至底玻璃邊，五金一律另列"
+    ],
+    "answer": 0,
+    "solution": "原廠分別處理鏡子實際坐入的通長底條與離散夾件。底條納入高度量測，小夾不納入鏡的高寬但仍須在五金資訊欄記錄。兩種欄位不能互相代替，否則後續可能把丈量誤差當成框材加工的尺寸問題。",
+    "explanation": "原廠分別處理鏡子實際坐入的通長底條與離散夾件。底條納入高度量測，小夾不納入鏡的高寬但仍須在五金資訊欄記錄。兩種欄位不能互相代替，否則後續可能把丈量誤差當成框材加工的尺寸問題。",
+    "optionExplanations": [
+      "正確：量測與原廠兩種五金的分類一致",
+      "對兩種附件的處理方向剛好相反",
+      "頂夾應另註而非加到鏡高",
+      "漏計鏡已坐入的底條"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate 尺寸丈量",
+        "url": "https://mirrormate.com/pages/measure"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4441",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4441,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：尺寸進位方向",
+    "question": "MirrorMate 依頁面量測至 1/8 吋。若鏡寬 39-7/16 吋、高 27-13/16 吋，表內應填什麼？",
+    "options": [
+      "39-3/8 × 27-7/8 吋",
+      "39-1/2 × 27-3/4 吋",
+      "39-3/8 × 27-3/4 吋",
+      "39-1/2 × 27-7/8 吋"
+    ],
+    "answer": 2,
+    "solution": "右側分數先換算成十六分之一吋再逐一找不超過實測的八分之一吋刻度。寬的七個刻度退到六個，高的十三個刻度退到十二個。此為該商品欄位指定向下取值，不應用一般最近刻度時往上進位的習慣，也不表示施工現場可任意縮減原本鏡片尺寸。",
+    "explanation": "右側分數先換算成十六分之一吋再逐一找不超過實測的八分之一吋刻度。寬的七個刻度退到六個，高的十三個刻度退到十二個。此為該商品欄位指定向下取值，不應用一般最近刻度時往上進位的習慣，也不表示施工現場可任意縮減原本鏡片尺寸。",
+    "optionExplanations": [
+      "寬度正確但高度往上進位",
+      "高度正確但寬度往上進位",
+      "正確：寬高兩數均按各自前一刻度取值",
+      "兩數都向上而非向下取值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate 尺寸丈量",
+        "url": "https://mirrormate.com/pages/measure"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4442",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4442,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：牆面收斜量測",
+    "question": "右側貼近牆轉角，鏡邊距牆上端 3/4 吋、下端 1/4 吋。按 Hudson 產品頁的調查方式，送多少資料最能避免加工後側邊干涉？",
+    "options": [
+      "送兩端差 1/2 吋，不標任一實際淨距",
+      "僅送最大 3/4 吋，留小端給現場收裁",
+      "分列兩端淨距，標出較窄處及量測方向",
+      "僅送上下平均 1/2 吋，減少圖面尺寸項目"
+    ],
+    "answer": 2,
+    "solution": "原廠要求鏡靠牆時記錄該邊上端及下端，不是以單次讀值代表整條邊。這裡兩端不等，說明牆角方向或局部輪廓必須在製作前被看見。分列原讀值及方位能保留最窄處的位置，平均、最大或純差值都省去了可能產生干涉的資料。",
+    "explanation": "原廠要求鏡靠牆時記錄該邊上端及下端，不是以單次讀值代表整條邊。這裡兩端不等，說明牆角方向或局部輪廓必須在製作前被看見。分列原讀值及方位能保留最窄處的位置，平均、最大或純差值都省去了可能產生干涉的資料。",
+    "optionExplanations": [
+      "差值沒有可用的絕對尺寸基準",
+      "最大值無法代表另一端的實際空間",
+      "正確：既記錄真實讀值，也保留所在位置",
+      "平均值抹去最小側距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate Hudson 型錄",
+        "url": "https://mirrormate.com/products/hudson-midnight-steel-frame"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4443",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4443,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：零淨距框背界面",
+    "question": "既有平鏡左邊緊靠牆，樣板會議有人說「MirrorMate 一定需要把框繞到鏡背，所以左邊至少得留一條槽」。依原廠系統應如何判斷？",
+    "options": [
+      "框以牆面為主要附著面，左側需增設獨立牆邊",
+      "框要套住鏡片側背，需另把鏡體與牆拉開",
+      "正面貼框，可按零淨距齊邊",
+      "框只能裝在四邊淨距一致的既有鏡，不能左右不同"
+    ],
+    "answer": 2,
+    "solution": "此系列是加在既有壁掛鏡正面的裝飾框，並非包裹玻璃側面及背面的槽框。若某邊沒有外伸空間，可按該側零淨距做齊邊；有空間的一側另按原廠資料處理。外觀遮住鏡邊與更動鏡片原有固定方式是不同事項。",
+    "explanation": "此系列是加在既有壁掛鏡正面的裝飾框，並非包裹玻璃側面及背面的槽框。若某邊沒有外伸空間，可按該側零淨距做齊邊；有空間的一側另按原廠資料處理。外觀遮住鏡邊與更動鏡片原有固定方式是不同事項。",
+    "optionExplanations": [
+      "原廠安裝面是鏡面而非相鄰牆",
+      "把正面貼附誤讀成側背包槽",
+      "正確：對應正面裝飾貼附和局部零淨距",
+      "各邊實測不同可分別回報"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate FAQ",
+        "url": "https://mirrormate.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4444",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4444,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：長短鍵槽深度",
+    "question": "MirrorMate 樣板包確定每角各有一長一短組框鍵。兩個背孔的入口形狀相同，內側孔較深。何種配對符合該樣板工法？",
+    "options": [
+      "短鍵先入外槽，長鍵配內側深槽",
+      "短鍵先入內槽，長鍵配外側淺槽",
+      "兩鍵依外觀任配，入口同形即等深",
+      "長鍵先入外槽，短鍵配內側深槽"
+    ],
+    "answer": 0,
+    "solution": "原廠指出同形孔口不表示孔深一樣，內槽比外槽深，目的在容納較長的接合鍵。確認樣板屬長短兩型後，先配外槽短鍵，再配內槽長鍵；其他型式可能發同長鍵，不能將本樣板的具體配對當作所有鏡框套件的固定零件表。",
+    "explanation": "原廠指出同形孔口不表示孔深一樣，內槽比外槽深，目的在容納較長的接合鍵。確認樣板屬長短兩型後，先配外槽短鍵，再配內槽長鍵；其他型式可能發同長鍵，不能將本樣板的具體配對當作所有鏡框套件的固定零件表。",
+    "optionExplanations": [
+      "正確：順序與深度配對皆符合該套件",
+      "把內外槽分工顛倒",
+      "同形孔口並沒有證明兩孔等深",
+      "長鍵誤入較淺的外槽"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate 裝飾框安裝",
+        "url": "https://mirrormate.com/pages/how-to-install"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4445",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4445,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：試靠與保留底紙",
+    "question": "MirrorMate 已組好的框準備在完整鏡面上試靠，臨時角定位塊隨包附上。原廠規定哪種離型紙處理方式可以先確認覆蓋與貼合，再永久黏貼？",
+    "options": [
+      "先揭框本體離型紙，臨時定位塊維持原封",
+      "同時揭框與定位塊，靠鏡後再把框移回檢驗",
+      "全部維持原封，直接以目測取代定位塊記錄",
+      "先揭定位塊背紙，保留框背紙"
+    ],
+    "answer": 3,
+    "solution": "試靠是用來確認框是否完整遮住鏡邊並與鏡面貼實，不應讓永久膠帶在檢驗前先接觸玻璃。按工法可先準備臨時定位塊，框本體仍有底紙，確認後利用定位塊保留已驗位置，取下框才揭去框的底紙。兩者的黏貼時間與目的不能混用。",
+    "explanation": "試靠是用來確認框是否完整遮住鏡邊並與鏡面貼實，不應讓永久膠帶在檢驗前先接觸玻璃。按工法可先準備臨時定位塊，框本體仍有底紙，確認後利用定位塊保留已驗位置，取下框才揭去框的底紙。兩者的黏貼時間與目的不能混用。",
+    "optionExplanations": [
+      "可能在尚未試靠前就黏到鏡面",
+      "失去把主框保持未黏的檢驗條件",
+      "沒有留住已試合的正式對位資訊",
+      "正確：保留主框可逆試靠並先備臨時定位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate 裝飾框安裝",
+        "url": "https://mirrormate.com/pages/how-to-install"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4446",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4446,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：上內角定位",
+    "question": "MirrorMate 試靠完成後，本框只附兩個定位塊。圖面標哪兩點才與原廠保留對位的方式一致？",
+    "options": [
+      "兩個上方內角，固定在鏡面作引導",
+      "右上與左下外角，固定在框面作永久部件",
+      "兩個下方內角，固定在框背作永久支承",
+      "兩個上方外角，固定在牆面作引導"
+    ],
+    "answer": 0,
+    "solution": "原廠的定位塊在試靠時依靠框的兩個上內角標出位置，貼在鏡面上，框暫時取下時仍留在原處。重新送入時才用兩點找回已驗證的姿態，框貼好後定位塊取下。它們不是用來加固鏡子或代替框角自身組接的零件。",
+    "explanation": "原廠的定位塊在試靠時依靠框的兩個上內角標出位置，貼在鏡面上，框暫時取下時仍留在原處。重新送入時才用兩點找回已驗證的姿態，框貼好後定位塊取下。它們不是用來加固鏡子或代替框角自身組接的零件。",
+    "optionExplanations": [
+      "正確：與內角位置及暫時定位用途一致",
+      "對角外置會偏離原廠引導位置",
+      "臨時塊不裝在框背當永久承件",
+      "外角和牆面均不是指定基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate 裝飾框安裝",
+        "url": "https://mirrormate.com/pages/how-to-install"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4447",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4447,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：鏡片邊可見性",
+    "question": "樣品圖顯示裝飾框從正面遮住玻璃端線，監造從斜側看見一小段鏡片側面。單據只指定 MirrorMate 標準正面框，未要求側封。應怎麼判讀？",
+    "options": [
+      "側面仍見玻璃表示裝飾框應接到鏡片背面的槽",
+      "正面覆蓋及側面收口分驗，兩者不可混稱",
+      "任何位置可見玻璃側面，即可判定鏡片固定失效",
+      "正面既已遮到，便可保證玻璃的側面一定全包"
+    ],
+    "answer": 1,
+    "solution": "原廠區分讓前面看起來掩住鏡邊與實際把框料包到玻璃端面外側。本產品不繞包鏡緣，因而側看的視線與正看不同。先依圖面和樣板分別查正面覆蓋及側面收口需求，不能據此替原有鏡片固定方式作合格或故障的推論。",
+    "explanation": "原廠區分讓前面看起來掩住鏡邊與實際把框料包到玻璃端面外側。本產品不繞包鏡緣，因而側看的視線與正看不同。先依圖面和樣板分別查正面覆蓋及側面收口需求，不能據此替原有鏡片固定方式作合格或故障的推論。",
+    "optionExplanations": [
+      "標準產品沒有繞包玻璃側背",
+      "正確：分開檢驗外觀覆蓋和實體側封",
+      "現象本身不能判斷原鏡固定狀況",
+      "正面遮蔽不證明側面全包"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate FAQ",
+        "url": "https://mirrormate.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4448",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4448,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：框材與金屬色",
+    "question": "浴室改造資料把銀色外觀自動登錄成真金屬實體框，並以此取消實物樣品。按 MirrorMate 型錄體系，何種覆核最合理？",
+    "options": [
+      "查框面反光程度，以亮度代替型錄基材資料",
+      "按指定款基材欄及飾層樣品核對",
+      "查指定款色名有無銀字，有銀即可列金屬",
+      "查是否適用浴室，適用即依不鏽鋼列料"
+    ],
+    "answer": 1,
+    "solution": "原廠說明許多款式使用木質纖維板配裝飾包覆，也有少數採其他木質複合底材，並提醒以各款資料確認。所以銀色、亮度或適用場所只提供外觀或產品場景，不能替代基材認定。送審宜將產品代碼、基材資訊及同色留樣分別對應。",
+    "explanation": "原廠說明許多款式使用木質纖維板配裝飾包覆，也有少數採其他木質複合底材，並提醒以各款資料確認。所以銀色、亮度或適用場所只提供外觀或產品場景，不能替代基材認定。送審宜將產品代碼、基材資訊及同色留樣分別對應。",
+    "optionExplanations": [
+      "反光可能來自表面包覆",
+      "正確：基材與外觀證據各有對應的查驗項目",
+      "銀是色名不能決定內部組成",
+      "場域適用不表示一定使用某金屬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate FAQ",
+        "url": "https://mirrormate.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4449",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4449,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：擋水背板與櫃緣",
+    "question": "鏡底貼著擋水背板且左右鏡緣與浴櫃左右外側完全相齊；送審只有鏡寬高。按 MirrorMate 的詢問方式，應補什麼最有用？",
+    "options": [
+      "在量測高度自行加上整片擋水背板的高度",
+      "只填浴櫃材質，不需標明側邊線或底端",
+      "用浴櫃深度替代鏡寬，讓原廠再估比例",
+      "同時註記底端零淨距和兩側對齊櫃緣情形"
+    ],
+    "answer": 3,
+    "solution": "產品丈量頁區分鏡高寬、周圍障礙、以及底緣貼背板時鏡緣是否和洗手櫃緣對齊。若這組幾何條件成立，原廠表示可能針對框寬微調，使完成外觀能對準櫃緣。工地應傳達關係，不可在沒有加工確認前自己把櫃深或背板高加進鏡尺寸。",
+    "explanation": "產品丈量頁區分鏡高寬、周圍障礙、以及底緣貼背板時鏡緣是否和洗手櫃緣對齊。若這組幾何條件成立，原廠表示可能針對框寬微調，使完成外觀能對準櫃緣。工地應傳達關係，不可在沒有加工確認前自己把櫃深或背板高加進鏡尺寸。",
+    "optionExplanations": [
+      "背板高不是鏡高的一部分",
+      "材質不能表達兩條線是否對齊",
+      "浴櫃深與鏡的正立面寬無關",
+      "正確：兩項資訊正是原廠要求的交界條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate 尺寸丈量",
+        "url": "https://mirrormate.com/pages/measure"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4450",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4450,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：更換前樣品避讓",
+    "question": "玻璃完好不動，鏡框外側緊鄰另一扇鏡櫃門。平面投影初看兩物不重疊，評估樣板時何種做法最能排查新框前凸後的碰擦？",
+    "options": [
+      "將鏡櫃只試關閉位置，確認收邊正視線未重疊",
+      "量鄰門面板總寬，不帶入飾框突出或開合方向",
+      "將樣品只靠在背牆上，以牆面與鏡邊的平距推定",
+      "按背凹朝外實擺斷面樣品，再檢查鄰門正常開合包絡"
+    ],
+    "answer": 3,
+    "solution": "原廠建議對近鄰障礙先拿框樣品按正常方位靠在玻璃上，再看旁櫃門開啟或燈具是否碰到。框材的實際出面會改變接觸條件，門只有在關位不碰也無法代表整個開啟過程。以實樣、正確基準與原有門扇動作交互驗證更可靠。",
+    "explanation": "原廠建議對近鄰障礙先拿框樣品按正常方位靠在玻璃上，再看旁櫃門開啟或燈具是否碰到。框材的實際出面會改變接觸條件，門只有在關位不碰也無法代表整個開啟過程。以實樣、正確基準與原有門扇動作交互驗證更可靠。",
+    "optionExplanations": [
+      "僅驗關位漏掉開啟中途近接",
+      "門寬單一數值無法表示三維碰擦",
+      "牆面不是框實際貼附的玻璃基準",
+      "正確：同時涵蓋正確安裝面、出面與鄰門動作"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate FAQ",
+        "url": "https://mirrormate.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4451",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4451,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：三定位件分布",
+    "question": "一組較大套件附有第三個定位塊，現場發現其中一塊被拿去貼在框外的底邊，打算與上方兩塊一同當作背扣。哪項更正符合 MirrorMate 概念？",
+    "options": [
+      "兩塊挪到底邊，第三塊長留中間作扣件",
+      "兩塊挪到外角，第三塊貼牆作頂部吊點",
+      "保留上內角定位，第三件長留底端作承托",
+      "上內角及中點作定位，用後按工法移除"
+    ],
+    "answer": 3,
+    "solution": "第三件是讓有附加定位塊的套件按製造商指示在中間有額外定位，並不是永久扣件或下部承托。試靠後保留這些記號作為入位引導，框本體貼好後須依流程移除臨時塊。它和已組好的鏡框接角件、也和舊鏡五金，都不是同一類零件。",
+    "explanation": "第三件是讓有附加定位塊的套件按製造商指示在中間有額外定位，並不是永久扣件或下部承托。試靠後保留這些記號作為入位引導，框本體貼好後須依流程移除臨時塊。它和已組好的鏡框接角件、也和舊鏡五金，都不是同一類零件。",
+    "optionExplanations": [
+      "更動主定位點且混淆臨時與永久件",
+      "外角貼牆及吊點皆非這套件用途",
+      "原廠沒有讓第三件永久承托的做法",
+      "正確：符合第三件中間定位及暫用原則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate 裝飾框安裝",
+        "url": "https://mirrormate.com/pages/how-to-install"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4452",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4452,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：斜接標記與幾何",
+    "question": "MirrorMate 套件有附原廠補色筆，工班只處理接角切口顏色，發現框正面兩片仍一高一低。驗收重點應為何？",
+    "options": [
+      "先查拼面齊平，不靠補色遮高差",
+      "補色完成後色線變淡，可把高差列為合格",
+      "只檢補色筆型號與製造批次，不檢查板面",
+      "在高的一片正面擴大補色區即可取代對位"
+    ],
+    "answer": 0,
+    "solution": "套件附筆時，對切口可見的生材邊部補色，是降低接線色差的手段；原廠同時要求正面角段相接整齊。高度差屬收口幾何問題，不能靠色澤接近宣告消失。組接須另看兩面平整與接縫，做完外觀修色不代表其餘檢驗可省。",
+    "explanation": "套件附筆時，對切口可見的生材邊部補色，是降低接線色差的手段；原廠同時要求正面角段相接整齊。高度差屬收口幾何問題，不能靠色澤接近宣告消失。組接須另看兩面平整與接縫，做完外觀修色不代表其餘檢驗可省。",
+    "optionExplanations": [
+      "正確：將視覺色差與面層高差分作兩項處理",
+      "較不顯眼不代表高差符合要求",
+      "筆的批次不能驗證端部接合品質",
+      "改色面積無法改變構件相對標高"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate 裝飾框安裝",
+        "url": "https://mirrormate.com/pages/how-to-install"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4453",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4453,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：接合件盤點上限",
+    "question": "十二套 MirrorMate 樣板框，八套清單列每角兩枚連接鍵，四套列每角三枚；每套四角，實點共有 114 枚，均為合適規格且無備品。相較本批清冊如何？",
+    "options": [
+      "多 2 枚",
+      "剛好齊全",
+      "少 2 枚",
+      "少 6 枚"
+    ],
+    "answer": 0,
+    "solution": "兩鍵型每套需要八枚，八套合計六十四枚；三鍵型每套需十二枚，四套合計四十八枚，總需求一百一十二枚。現場實點一百一十四枚，因此實際是比需求多兩枚。仍須看各分裝的長短及配套件數不能只靠總數。",
+    "explanation": "兩鍵型每套需要八枚，八套合計六十四枚；三鍵型每套需十二枚，四套合計四十八枚，總需求一百一十二枚。現場實點一百一十四枚，因此實際是比需求多兩枚。仍須看各分裝的長短及配套件數不能只靠總數。",
+    "optionExplanations": [
+      "正確：清冊總值是 112 枚，實收多兩枚",
+      "實收並非正好等於清冊",
+      "實收與清冊差為兩枚但非短少",
+      "清冊計算不支持短六枚"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate 裝飾框安裝",
+        "url": "https://mirrormate.com/pages/how-to-install"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4454",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4454,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：套框臨時姿態",
+    "question": "在教學樣框上，師傅擬先把下角的永久膠貼牢，再往上扳至兩個定位角塊。哪種程序較符合說明？",
+    "options": [
+      "用上內角定位不先碰鏡，入位確認後由上緣開始貼靠",
+      "把右邊永久黏好，再旋轉上內角對樣",
+      "抽掉角定位塊才把全框不分方向貼上",
+      "讓下角先固定，再把上緣推入所需位置"
+    ],
+    "answer": 0,
+    "solution": "原廠讓定位塊在主框未接觸玻璃前引導已組裝的框回到原試靠位置，然後從上緣開始將框往鏡面貼靠。先黏住一個非指定下角再扳動，會把那一點當成不必要的旋轉支點，讓精確對位變困難，也不符合定位塊的流程目的。",
+    "explanation": "原廠讓定位塊在主框未接觸玻璃前引導已組裝的框回到原試靠位置，然後從上緣開始將框往鏡面貼靠。先黏住一個非指定下角再扳動，會把那一點當成不必要的旋轉支點，讓精確對位變困難，也不符合定位塊的流程目的。",
+    "optionExplanations": [
+      "正確：保留不先黏死的定位階段且貼靠方向正確",
+      "同樣造成提前固定的轉動限制",
+      "移除定位參照才貼會失去定位依據",
+      "下角先黏妨礙前置定位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate 裝飾框安裝",
+        "url": "https://mirrormate.com/pages/how-to-install"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4455",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4455,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：正面膠痕查驗時點",
+    "question": "演練中發現組框角接合時有少量膠從正面露出，尚在原廠規定的早期清理時段。現場如何安排工序？",
+    "options": [
+      "先整面貼到鏡再檢查溢膠，乾固後處理即可",
+      "翻正驗角時按說明清理溢膠",
+      "先用補色筆把膠痕蓋住，最後再看框角平整",
+      "讓膠痕先完全乾燥，以是否能剝掉作為驗收"
+    ],
+    "answer": 1,
+    "solution": "原廠把正面溢膠的檢查和清理放在組框後翻正查角的階段，並要求在指明的時間內處理，不是等框已交付或膠痕乾固才看。這是裝飾表面管理，仍應與貼靠鏡面和角部齊平另外檢查，不能用顏色遮蓋來替代清理。",
+    "explanation": "原廠把正面溢膠的檢查和清理放在組框後翻正查角的階段，並要求在指明的時間內處理，不是等框已交付或膠痕乾固才看。這是裝飾表面管理，仍應與貼靠鏡面和角部齊平另外檢查，不能用顏色遮蓋來替代清理。",
+    "optionExplanations": [
+      "永久就位後會錯過早期清理窗口",
+      "正確：承接原廠時間窗口和翻正查角順序",
+      "補色不能去除表面膠痕",
+      "乾後可否剝落不是說明列出的驗收程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate 裝飾框安裝",
+        "url": "https://mirrormate.com/pages/how-to-install"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4456",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4456,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：伸邊最大值比較",
+    "question": "鏡寬 36 吋，左邊零空間，右邊可用 7/8 吋；計畫書明示本次採 MirrorMate 右邊最大名義外伸且左邊對齊。正立面的框最外寬應標多少？",
+    "options": [
+      "36-5/8 吋",
+      "37-1/2 吋",
+      "36-7/8 吋",
+      "37-1/4 吋"
+    ],
+    "answer": 0,
+    "solution": "此系列在有淨距的一側最多伸出八分之五吋；右邊雖有八分之七吋，題設仍只能採該名義最大伸量。左邊為零因此不另外加寬，框的外寬等於鏡體三十六吋再加右側八分之五吋。兩側並不是一律採對稱最大外伸。",
+    "explanation": "此系列在有淨距的一側最多伸出八分之五吋；右邊雖有八分之七吋，題設仍只能採該名義最大伸量。左邊為零因此不另外加寬，框的外寬等於鏡體三十六吋再加右側八分之五吋。兩側並不是一律採對稱最大外伸。",
+    "optionExplanations": [
+      "正確：正確將左側零和右側最大外伸加總",
+      "同時錯用可用餘量與左右側條件",
+      "把右邊場地淨距當成產品最大外伸",
+      "兩側都誤加八分之五吋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate 尺寸丈量",
+        "url": "https://mirrormate.com/pages/measure"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4457",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4457,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：整體入位路徑",
+    "question": "以實樣確認框就位後不碰頂部燈罩，但整框平推到鏡面時中途會卡燈罩。原廠如何區分這兩個條件？",
+    "options": [
+      "僅以鏡框包裝能進門證明裝框路徑也有空間",
+      "分開查就位淨距與入位經過的路徑",
+      "既然末態可放，便可照原樣直接推入不必再檢",
+      "將框最外寬縮小，寬度一減少一定能卸除頂部碰撞"
+    ],
+    "answer": 1,
+    "solution": "原廠將鄰物不碰完成狀態與會阻礙正面直入的情況分開，建議後者另行求證合適的入位做法。框成品外廓和實際移動路徑需要的包絡不同，障礙可能只在中間姿態出現。工地不應為了末態合格就忽略路徑問題，或現場任意改裁造型框。",
+    "explanation": "原廠將鄰物不碰完成狀態與會阻礙正面直入的情況分開，建議後者另行求證合適的入位做法。框成品外廓和實際移動路徑需要的包絡不同，障礙可能只在中間姿態出現。工地不應為了末態合格就忽略路徑問題，或現場任意改裁造型框。",
+    "optionExplanations": [
+      "房門搬運包絡與鏡面附近障礙不同",
+      "正確：正確把安裝路徑列為獨立查核",
+      "最後一刻無碰擦不能推回全路徑無碰撞",
+      "縮減平面寬並不必然解決頂部碰撞"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate FAQ",
+        "url": "https://mirrormate.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4458",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4458,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：工廠特切資料",
+    "question": "同一側沒有外伸淨距，且舊鏡有夾件，現場不得動任何舊固定。MirrorMate 訂做表應如何回報才不致漏掉剖面條件？",
+    "options": [
+      "只勾有夾件，認定原廠會自動知道是哪一側",
+      "在寬高各加夾件外尺寸，其他欄位留空",
+      "在同側一併標零淨距、夾件位置及外形，先確認特切相容",
+      "只勾無淨距，將舊夾列為不影響任何套件"
+    ],
+    "answer": 2,
+    "solution": "原廠丈量資料要求對於緊貼障礙且有夾件或底條的狀態同時申報，因為兩條件可能需要不同的框背讓位加工。框的實際相容性須按已記錄五金幾何確認，不由現場挪動舊件配合，也不能以加大玻璃尺寸代替局部剖面紀錄。",
+    "explanation": "原廠丈量資料要求對於緊貼障礙且有夾件或底條的狀態同時申報，因為兩條件可能需要不同的框背讓位加工。框的實際相容性須按已記錄五金幾何確認，不由現場挪動舊件配合，也不能以加大玻璃尺寸代替局部剖面紀錄。",
+    "optionExplanations": [
+      "沒有位置和淨距資訊不能推定加工部位",
+      "全框尺寸加量不等於局部做讓位",
+      "正確：具備確認工廠特切所需的空間和附件資訊",
+      "漏填夾件就少了框背開口資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate 尺寸丈量",
+        "url": "https://mirrormate.com/pages/measure"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4459",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4459,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：先核對鏡緣基準",
+    "question": "定製框收貨後，圖上紀錄的 802 mm 是鏡正面到左牆外角的距離，不是鏡寬。品檢發現框長不符，拍照應優先留什麼證據？",
+    "options": [
+      "只拍左牆到鏡正面的距離，不讓兩個鏡邊入鏡",
+      "只拍已塗裝浴櫃外觀，證明有足夠場地",
+      "只拍供應箱貼紙，以箱號代替外廓實測",
+      "保留原鏡邊尺度，記錄框試靠的位置"
+    ],
+    "answer": 3,
+    "solution": "原廠的尺寸覆核要求能看到鏡的寬高尺量和框試靠狀態，才能追索是量錯基準、下單紀錄與現場不一致，或實件外廓有差。牆角量尺有它的用途，但不等於玻璃邊至邊的寬度。只留箱號也無法證明是裁料不符還是用錯尺寸。",
+    "explanation": "原廠的尺寸覆核要求能看到鏡的寬高尺量和框試靠狀態，才能追索是量錯基準、下單紀錄與現場不一致，或實件外廓有差。牆角量尺有它的用途，但不等於玻璃邊至邊的寬度。只留箱號也無法證明是裁料不符還是用錯尺寸。",
+    "optionExplanations": [
+      "紀錄的那項不是本次待確認的鏡寬",
+      "場地照片不能證明試靠尺寸正確",
+      "箱號不提供實際的鏡片或框外廓",
+      "正確：可將定製資料、基準尺寸和實際呈現交叉核對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate FAQ",
+        "url": "https://mirrormate.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4460",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4460,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：上方障礙左右讀值",
+    "question": "鏡上方一盞長燈不動。鏡頂到燈罩同一平面的可用淨距左 11 mm、右 17 mm；框在兩測點都希望上伸 13 mm。只比較該平面兩測點，工地應記什麼？",
+    "options": [
+      "左端侵入 4 mm，右端尚餘 2 mm",
+      "左端侵入 2 mm，右端尚餘 4 mm",
+      "兩端均無侵入，平均餘 1 mm",
+      "右端侵入 2 mm，左端尚餘 4 mm"
+    ],
+    "answer": 1,
+    "solution": "原廠提醒鄰近燈具等水平障礙時應分列左右兩側距離。此例把安裝外伸量分別與同位置的淨距比較：左側十三比十一多二，右側十七扣十三還有四。採平均值會漏掉已碰的左端，而靜態兩點通過仍不能代替整條上緣與入位路徑確認。",
+    "explanation": "原廠提醒鄰近燈具等水平障礙時應分列左右兩側距離。此例把安裝外伸量分別與同位置的淨距比較：左側十三比十一多二，右側十七扣十三還有四。採平均值會漏掉已碰的左端，而靜態兩點通過仍不能代替整條上緣與入位路徑確認。",
+    "optionExplanations": [
+      "數值對應的局部差額互換",
+      "正確：分別對兩個測點作同平面相減",
+      "平均餘量不能推翻左端局部碰撞",
+      "交換了左右兩端測量結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate Hudson 型錄",
+        "url": "https://mirrormate.com/products/hudson-midnight-steel-frame"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4461",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4461,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：鏡框長件斜拼辨識",
+    "question": "Essex 尺寸輸入後，訂單明示其長料需由兩段斜拼。試組時於長直段中看到一條斜縫，尚未查品質有無高差。下列先行判讀何者妥當？",
+    "options": [
+      "誤認斜縫為四個角縫之一，把它移到框角再固定",
+      "只要斜縫在直段，就必定是運輸裂斷",
+      "先對照有無工廠斜拼，再查接面",
+      "只要單據列斜拼，就可免看對合面高差"
+    ],
+    "answer": 2,
+    "solution": "原廠有些較長框條需把兩段以斜向接口組成一根長料，因而訂單明示的斜線不宜直接當作運損裂縫。加工圖確認應有的接線後，還要查拼合縫、表面順平及是否另有非規劃裂痕；斜拼方式並未取消對完成面的檢查要求。",
+    "explanation": "原廠有些較長框條需把兩段以斜向接口組成一根長料，因而訂單明示的斜線不宜直接當作運損裂縫。加工圖確認應有的接線後，還要查拼合縫、表面順平及是否另有非規劃裂痕；斜拼方式並未取消對完成面的檢查要求。",
+    "optionExplanations": [
+      "直段斜拼和角部組接並非同一個節點",
+      "忽略長料本來可能有中間拼接口",
+      "正確：分清設計接點與需要另外驗收的品質",
+      "有指定拼接不等於做工必然合格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate Essex 型錄",
+        "url": "https://mirrormate.com/products/essex-white-satin-frame"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4462",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4462,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：角部試樣實用範圍",
+    "question": "施工處收到尺寸很小的 MirrorMate 角部風格樣，需分辨它能證明什麼、不能證明什麼。哪項符合用途？",
+    "options": [
+      "可認定既有鏡片原固定承載合格，不需另驗",
+      "可判定所有框曲折的入位路徑，不需整體試靠",
+      "能驗局部色樣，不能替代全框尺寸",
+      "可直接得出全框必要淨長，不需要全鏡尺寸"
+    ],
+    "answer": 2,
+    "solution": "角部樣品反映該框款的局部造型與表面，在同一位置靠樣也能初查鄰物。他處的牆偏斜、全長裁料和整框移動包絡不由這一小塊樣件完整呈現。樣品應和鏡的全尺寸、各邊障礙紀錄及組框實物試靠配合，不可當成既有鏡固定承載的證明。",
+    "explanation": "角部樣品反映該框款的局部造型與表面，在同一位置靠樣也能初查鄰物。他處的牆偏斜、全長裁料和整框移動包絡不由這一小塊樣件完整呈現。樣品應和鏡的全尺寸、各邊障礙紀錄及組框實物試靠配合，不可當成既有鏡固定承載的證明。",
+    "optionExplanations": [
+      "樣品不是承載查驗工具",
+      "整體入位不會被局部靠樣完整驗證",
+      "正確：範圍限於局部外觀和斷面試比",
+      "全框淨長依各邊實測才能得知"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate 角部樣品",
+        "url": "https://mirrormate.com/products/corner-sample-frame-set"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4463",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4463,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：角鍵未齊平",
+    "question": "翻正前，一角的外槽鍵仍從框背突出，該角正面拼線在台上看似對合。依原廠組框檢查應如何處置？",
+    "options": [
+      "把背鍵突出當作局部定位腳，不再對鏡試靠",
+      "回查背鍵是否到齊平位置，再複驗正面平整",
+      "以增加前側膠厚來填掉背部突起",
+      "只因正面線合上就放行，背部不用看"
+    ],
+    "answer": 1,
+    "solution": "原廠文字要求背面的接角鍵入位齊平，組成後仍要翻看正面角部是否縫合與順平。只看正面正確不能排除背部有機件突起，背側是後續靠向鏡面的界面，突出可能妨礙試合。應讓兩個面均有查驗，不以其他填料或定位件重新定義製件問題。",
+    "explanation": "原廠文字要求背面的接角鍵入位齊平，組成後仍要翻看正面角部是否縫合與順平。只看正面正確不能排除背部有機件突起，背側是後續靠向鏡面的界面，突出可能妨礙試合。應讓兩個面均有查驗，不以其他填料或定位件重新定義製件問題。",
+    "optionExplanations": [
+      "此處連接鍵不是試靠定位腳",
+      "正確：背部入位和外觀是互補的驗收項目",
+      "正側增厚不是對應的背鍵修正",
+      "正面對合沒有證明背件確已進槽"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate 裝飾框安裝",
+        "url": "https://mirrormate.com/pages/how-to-install"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4464",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4464,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：交付後清潔",
+    "question": "完工時業主收到 MirrorMate 框清潔卡。他想把框和鏡當成整片玻璃一起直接噴滿後用硬刷去印。哪條交接文字與原廠保養區分一致？",
+    "options": [
+      "框面按玻璃處理，直接上藥後用硬刷強刷",
+      "框以輕拭為主；鏡清潔劑先在布上，再擦鏡面",
+      "只要框是銀色，就可視同裸露金屬以強力清潔",
+      "框與鏡都直接噴滿，再依同一器材刮洗"
+    ],
+    "answer": 1,
+    "solution": "原廠將木質及木質基材的飾框和玻璃鏡面分開保養。框以除塵或略濕軟布輕拭，玻璃用清潔劑時原廠亦建議先施在布上，避免直接大量噴在成品。這是表面維護分區，不能由外觀像金屬就推論能以硬刷或強烈藥劑處理。",
+    "explanation": "原廠將木質及木質基材的飾框和玻璃鏡面分開保養。框以除塵或略濕軟布輕拭，玻璃用清潔劑時原廠亦建議先施在布上，避免直接大量噴在成品。這是表面維護分區，不能由外觀像金屬就推論能以硬刷或強烈藥劑處理。",
+    "optionExplanations": [
+      "把木質飾框錯當成玻璃處理",
+      "正確：同時說對框的輕拭及鏡的布上用劑",
+      "外觀金屬色不代表金屬基材或耐清潔性",
+      "直接全噴與刮洗偏離保養原則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate FAQ",
+        "url": "https://mirrormate.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4465",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4465,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：牆漆工序隔離",
+    "question": "工序可自由排定，浴室要重新刷牆且安裝既有鏡的 MirrorMate 裝飾框。哪一項安排更符合原廠對飾框表面的照護？",
+    "options": [
+      "先把裝飾框作為牆漆試塗基板，再決定色樣",
+      "先裝框再刷牆，使用高黏遮蔽帶緊貼框面",
+      "兩項同時進行，讓遮蔽膠帶長留框面到交屋",
+      "先塗完牆面再裝框，避免膠帶貼框面"
+    ],
+    "answer": 3,
+    "solution": "原廠建議牆面重漆安排在飾框安裝前，並提醒不宜把油漆遮蔽膠帶直接貼上已完成的框面，因為揭除可能傷到表面飾層。兩項工作可協調順序時，先完成牆漆可減少碰污及遮蔽需要。牆漆樣板也應用待塗牆基材，而非讓已完成飾框充當基板。",
+    "explanation": "原廠建議牆面重漆安排在飾框安裝前，並提醒不宜把油漆遮蔽膠帶直接貼上已完成的框面，因為揭除可能傷到表面飾層。兩項工作可協調順序時，先完成牆漆可減少碰污及遮蔽需要。牆漆樣板也應用待塗牆基材，而非讓已完成飾框充當基板。",
+    "optionExplanations": [
+      "框並不是牆漆的正確樣板基面",
+      "高黏膠帶直接接觸已完成飾面",
+      "膠帶滯留不能降低飾面受傷疑慮",
+      "正確：先後順序和表面保護都一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate FAQ",
+        "url": "https://mirrormate.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4466",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4466,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：框背凹槽預檢",
+    "question": "未揭主框底紙試靠時，某一小段特別靠不平，其他三邊大致貼合；與舊鏡原有五金沒有施工關連，也不可調舊件。怎麼查最能分辨框背局部接觸？",
+    "options": [
+      "只重測外廓對角線；一樣長就略過局部凸物",
+      "記錄牆漆顏色；相同表示鏡框背一定可貼",
+      "對照翹起位置下方的框背槽與鏡前凸物",
+      "擴大整框外廓取代對局部突出物的位置查驗"
+    ],
+    "answer": 2,
+    "solution": "原廠在框背有供局部凸物避讓的凹位，並要求未正式黏貼前確認全面貼合。此例其餘大致貼合，應將起翹的位置對應到框背的凹位和鏡面周圍原有凸件，從實際剖面看是否重合。外框的對角線可查整體方正，不能自行否定局部接觸問題。",
+    "explanation": "原廠在框背有供局部凸物避讓的凹位，並要求未正式黏貼前確認全面貼合。此例其餘大致貼合，應將起翹的位置對應到框背的凹位和鏡面周圍原有凸件，從實際剖面看是否重合。外框的對角線可查整體方正，不能自行否定局部接觸問題。",
+    "optionExplanations": [
+      "對角線相等不證明框背所有處貼平",
+      "牆漆顏色與裝飾框背接觸無關",
+      "正確：查的是接觸異常所在的部件界面",
+      "全框放大不能固定局部凹槽的相對位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate FAQ",
+        "url": "https://mirrormate.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4467",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4467,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有平鏡裝飾框：連接角與雙側薄層",
+    "question": "工班展示 MirrorMate 切角膠層流程，一人提議同時把四個接角兩側厚塗，等全部刷好再組。哪個流程符合原廠？",
+    "options": [
+      "先在四個角的正面重塗，背面保持完全無膠",
+      "全框已正式貼鏡後，再從可見正面往縫口填膠",
+      "四角兩側都先厚塗，再用厚膠當找平層",
+      "逐角處理，在一側薄且均勻塗布後對合"
+    ],
+    "answer": 3,
+    "solution": "原廠採逐角組框，接合端的一側薄塗並勻開後對合，並非先厚塗四角等待，也不是利用多餘膠作為找平材料。框角平順仍須靠妥善的組接與檢驗，避免厚膠讓合縫判讀困難或外露。此做法是框件端部處理，與鏡片的固定沒有關係。",
+    "explanation": "原廠採逐角組框，接合端的一側薄塗並勻開後對合，並非先厚塗四角等待，也不是利用多餘膠作為找平材料。框角平順仍須靠妥善的組接與檢驗，避免厚膠讓合縫判讀困難或外露。此做法是框件端部處理，與鏡片的固定沒有關係。",
+    "optionExplanations": [
+      "把正飾面與應施膠的接合面弄反",
+      "貼鏡後由正面填縫不等同原本端部貼合",
+      "厚膠不是工法規定的找平層",
+      "正確：與逐角、一面薄層及先對合的流程一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MirrorMate 裝飾框安裝",
+        "url": "https://mirrormate.com/pages/how-to-install"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3416",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3416,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音空室與裝樣的參考",
+    "question": "實驗室受託在殘響室量一批吸音板，只提供安裝樣板之後的殘響時間。若要把板的吸音與試驗室原有吸音分開，還缺哪筆資料？",
+    "options": [
+      "樣板外箱的體積",
+      "另一間室裝別款板的殘響時間",
+      "同室同頻帶的空室殘響時間",
+      "樣板測完後在空氣中的重量"
+    ],
+    "answer": 2,
+    "solution": "裝樣之後量到的是整個空間的衰減，不是樣板獨占的作用。需要同一試驗室的空室紀錄，且頻帶與量測條件須相對應，再由吸音量的改變估計試樣貢獻。別室或別產品的數值不能當這次的空室基線。",
+    "explanation": "裝樣之後量到的是整個空間的衰減，不是樣板獨占的作用。需要同一試驗室的空室紀錄，且頻帶與量測條件須相對應，再由吸音量的改變估計試樣貢獻。別室或別產品的數值不能當這次的空室基線。",
+    "optionExplanations": [
+      "外箱體積不提供試驗室的衰減基線",
+      "室形與不同樣板都會影響衰減",
+      "正確：在同一室取得未上樣的比較狀態",
+      "重量不是空室殘響的資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 354:2003：殘響室吸音量測的適用範圍",
+        "url": "https://www.iso.org/standard/34545.html"
+      },
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3417",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3417,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音倒數差與等效吸音",
+    "question": "同一殘響室體積 200 m³，同頻空室 T60 為 8 秒、上樣後 4 秒。本題忽略空氣吸收修正，採 Sabine 模型。試樣增加的等效吸音面積約是多少？",
+    "options": [
+      "32.20 m²",
+      "8.05 m²",
+      "2.01 m²",
+      "4.03 m²"
+    ],
+    "answer": 3,
+    "solution": "題設的等效吸音量等於零點一六一乘容積再除以殘響時間，所以要相減的是上樣與空室的時間倒數項。先以未四捨五入的兩項相減，八點零五減四點零二五，得到約四點零三平方公尺。",
+    "explanation": "題設的等效吸音量等於零點一六一乘容積再除以殘響時間，所以要相減的是上樣與空室的時間倒數項。先以未四捨五入的兩項相減，八點零五減四點零二五，得到約四點零三平方公尺。",
+    "optionExplanations": [
+      "這只是公式中乘容積的常數",
+      "這是上樣後整室等效值",
+      "沒有使用指定的倒數差",
+      "正確：兩個同室量測值換算後相減"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 354:2003：殘響室吸音量測的適用範圍",
+        "url": "https://www.iso.org/standard/34545.html"
+      },
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3418",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3418,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音面積分母口徑",
+    "question": "某面材的實測新增等效吸音面積在 500 Hz 為 8.8 m²，題設受處理的牆面積為 11 m²。同頻帶的試樣吸音係數應報為何？",
+    "options": [
+      "0.80",
+      "2.20",
+      "1.25",
+      "8.80"
+    ],
+    "answer": 0,
+    "solution": "若量測的是覆貼型材料，係數需除以試驗紀錄定義的受處理面積，而非直接拿等效吸音面積代替。此處八點八除以十一等於零點八，數值沒有面積單位，仍是同一頻帶及安裝條件的報告結果。",
+    "explanation": "若量測的是覆貼型材料，係數需除以試驗紀錄定義的受處理面積，而非直接拿等效吸音面積代替。此處八點八除以十一等於零點八，數值沒有面積單位，仍是同一頻帶及安裝條件的報告結果。",
+    "optionExplanations": [
+      "正確：等效面積除以受處理面積",
+      "這兩數相減不能得到係數",
+      "把兩個面積的分子分母互換",
+      "仍是等效吸音面積數值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 354:2003：殘響室吸音量測的適用範圍",
+        "url": "https://www.iso.org/standard/34545.html"
+      },
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3419",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3419,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音離散物件等效吸音",
+    "question": "同樣擺位的八件專用吸音椅，樣組的新增等效吸音面積在某頻帶為 4.8 m²。試題指定只求此擺法下每件平均，如何報告？",
+    "options": [
+      "每件 0.60，作為椅面吸音係數",
+      "每件 4.8 m²，總值不需除",
+      "等效吸音量 38.4 m²／件",
+      "每件平均等效吸音面積 0.60 m²"
+    ],
+    "answer": 3,
+    "solution": "這是離散物件的群組測試，測得的是全組等效吸音面積。除以八件得到這個擺法與頻帶下的平均值零點六平方公尺每件；沒有定義椅面的受處理面積，不應把它寫成無因次的材料吸音係數。",
+    "explanation": "這是離散物件的群組測試，測得的是全組等效吸音面積。除以八件得到這個擺法與頻帶下的平均值零點六平方公尺每件；沒有定義椅面的受處理面積，不應把它寫成無因次的材料吸音係數。",
+    "optionExplanations": [
+      "平均吸音面積不是面材係數",
+      "把整組總量當成每件",
+      "加總後不能再乘件數作每件值",
+      "正確：保留群組條件及正確的單位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 354:2003：殘響室吸音量測的適用範圍",
+        "url": "https://www.iso.org/standard/34545.html"
+      },
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3420",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3420,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音自由邊長比較",
+    "question": "殘響室擺 2 m × 2 m 試樣一塊，或改擺四塊各 1 m × 1 m，四塊互不相接。只算幾何上開放邊長／面積，後一擺法是前一擺法幾倍？",
+    "options": [
+      "兩倍",
+      "四倍",
+      "三倍",
+      "一樣"
+    ],
+    "answer": 0,
+    "solution": "兩組總頂面都是四平方公尺。整塊周長八公尺，四小塊周長合計十六公尺，因此單位面積的自由邊長從二增加到四，為兩倍。此計算本身不是量測的吸音係數，也不表示吸音量一定加倍。",
+    "explanation": "兩組總頂面都是四平方公尺。整塊周長八公尺，四小塊周長合計十六公尺，因此單位面積的自由邊長從二增加到四，為兩倍。此計算本身不是量測的吸音係數，也不表示吸音量一定加倍。",
+    "optionExplanations": [
+      "正確：邊長面積比的分母相同，分子倍增",
+      "把塊件數直接當作周長倍率",
+      "分割成四塊不會使邊長變成原來三倍",
+      "同面積仍可有不同邊界長度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TNO ten Wolde：殘響室試樣自由邊影響實驗",
+        "url": "https://repository.tno.nl/SingleDoc?docId=78615"
+      },
+      {
+        "title": "SINTEF：周邊框在試樣吸音量測中的位置效應",
+        "url": "https://www.sintef.no/en/publications/publication/019beb5fb06a-6c627bb7-03c2-4078-af8d-dfdc9f37727d/"
+      },
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3421",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3421,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音實測邊框效應",
+    "question": "用同一片多孔試樣做兩輪，唯一變量是由外露邊緣改為周邊框包覆。顧問將兩份實測曲線的差描述成「材料成分一定不同」。怎麼判讀？",
+    "options": [
+      "只要表面同寬便證明分貝完全不變",
+      "分列不同邊框下的結果",
+      "做法相同，兩份數據可直接合併",
+      "包覆一律使所有頻帶的報告值提高"
+    ],
+    "answer": 1,
+    "solution": "周邊框會改變邊緣是否直接接觸聲場，也可能改變局部散射與吸收；不同頻帶的影響未必同方向。應保留框體及樣板安裝方法並在相應條件下比較，不可把兩份曲線的變化直接歸咎於配方。",
+    "explanation": "周邊框會改變邊緣是否直接接觸聲場，也可能改變局部散射與吸收；不同頻帶的影響未必同方向。應保留框體及樣板安裝方法並在相應條件下比較，不可把兩份曲線的變化直接歸咎於配方。",
+    "optionExplanations": [
+      "名目面寬未描述邊緣曝露狀態",
+      "正確：先辨識有變更的安裝變量",
+      "試體周邊條件已不是同一做法",
+      "試驗不能據此一律推定各頻帶增大"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TNO ten Wolde：殘響室試樣自由邊影響實驗",
+        "url": "https://repository.tno.nl/SingleDoc?docId=78615"
+      },
+      {
+        "title": "SINTEF：周邊框在試樣吸音量測中的位置效應",
+        "url": "https://www.sintef.no/en/publications/publication/019beb5fb06a-6c627bb7-03c2-4078-af8d-dfdc9f37727d/"
+      },
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3422",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3422,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音大於一的試驗值",
+    "question": "有限面積吸音樣品在某頻帶試驗報告係數 1.08，產品文案擬說每一束入射聲都被吸收 108%。應如何更正？",
+    "options": [
+      "實測係數只能轉填為散射係數",
+      "可推論所有樣品尺寸都等於 1.08",
+      "代表材料自己發出反相能量",
+      "是面積換算值，非聲束能量比"
+    ],
+    "answer": 3,
+    "solution": "殘響室把新增的等效吸音面積除以試樣名義受處理面積。有限試件的邊緣與聲場會影響這個等效量，所以個別報告可出現略大於一的值，卻不代表每束入射聲傳給被動材料的能量被吸收超過百分之百。",
+    "explanation": "殘響室把新增的等效吸音面積除以試樣名義受處理面積。有限試件的邊緣與聲場會影響這個等效量，所以個別報告可出現略大於一的值，卻不代表每束入射聲傳給被動材料的能量被吸收超過百分之百。",
+    "optionExplanations": [
+      "吸音與散射量的物理意義不同",
+      "有限試件邊界改變後可能有不同報告值",
+      "這份數據沒有量到任何主動聲源",
+      "正確：區分試驗操作定義和單束能量比值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TNO ten Wolde：殘響室試樣自由邊影響實驗",
+        "url": "https://repository.tno.nl/SingleDoc?docId=78615"
+      },
+      {
+        "title": "SINTEF：周邊框在試樣吸音量測中的位置效應",
+        "url": "https://www.sintef.no/en/publications/publication/019beb5fb06a-6c627bb7-03c2-4078-af8d-dfdc9f37727d/"
+      },
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3423",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3423,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音空腔改變不能合併樣組",
+    "question": "同一款吸音板有直接貼牆與背後留空的殘響室報告。採購希望先平均兩份的低頻吸音係數，當成側牆新作法的設計輸入。何者妥當？",
+    "options": [
+      "因面材相同可直接平均",
+      "只要實驗室相同就可任取較高者",
+      "低頻會自動抵消安裝差異",
+      "比對實際背腔，選相符資料"
+    ],
+    "answer": 3,
+    "solution": "吸音試樣的背側空腔會改變聲波在背材、面層及空氣中的作用，尤其不能只用面層名稱便將兩種物理配置視為等價。應先對照背後深度、支承和邊界，再挑可以代表實案的數據。",
+    "explanation": "吸音試樣的背側空腔會改變聲波在背材、面層及空氣中的作用，尤其不能只用面層名稱便將兩種物理配置視為等價。應先對照背後深度、支承和邊界，再挑可以代表實案的數據。",
+    "optionExplanations": [
+      "忽略已知安裝不一致",
+      "測試室一致不能讓試件安裝等價",
+      "低頻仍可能受到背腔條件影響",
+      "正確：以目標構造對照原試驗條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      },
+      {
+        "title": "ISO 354:2003：殘響室吸音量測的適用範圍",
+        "url": "https://www.iso.org/standard/34545.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3424",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3424,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音溫濕度對空室基線",
+    "question": "實驗用空室在週一量測、上樣在週五量測，濕度與溫度明顯不同。報告擬直接把高頻衰減差全部歸給樣板。先應修正哪個問題？",
+    "options": [
+      "核對空氣吸收與基線可比性",
+      "高頻本來不受空氣吸收影響",
+      "只要材料標籤相同，不需要交代測試日期",
+      "把板材尺寸換成公分即可"
+    ],
+    "answer": 0,
+    "solution": "同一測試場地若環境條件有變，空氣本身的吸收與聲速等量也可能不同。尤其高頻的衰減差不能全算到板材，應依採用方法檢視環境記錄、修正適用性，必要時補在可比條件下的空室量測。",
+    "explanation": "同一測試場地若環境條件有變，空氣本身的吸收與聲速等量也可能不同。尤其高頻的衰減差不能全算到板材，應依採用方法檢視環境記錄、修正適用性，必要時補在可比條件下的空室量測。",
+    "optionExplanations": [
+      "正確：先排除空室與裝樣比較中的環境差",
+      "高頻反而需要注意空氣吸收",
+      "產品名稱不保證兩輪環境相同",
+      "改面積表示不會排除濕度差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      },
+      {
+        "title": "ISO 354:2003：殘響室吸音量測的適用範圍",
+        "url": "https://www.iso.org/standard/34545.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3425",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3425,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音等效量空氣修正",
+    "question": "題設兩輪測試換算後的等效總吸音差為 12.6 m²，其中已獨立知有 1.4 m² 是兩輪空氣吸收改變。樣板有效面積 14 m²，本題允許將兩項線性分開。修正後樣板的係數為何？",
+    "options": [
+      "0.80",
+      "1.00",
+      "1.40",
+      "0.90"
+    ],
+    "answer": 0,
+    "solution": "量出的總差中須先移除已知並非樣板造成的空氣吸收增量，得十一點二平方公尺；再除以十四平方公尺，得到零點八。這是題設可分離而簡化的算例，不是所有環境的固定空氣修正量。",
+    "explanation": "量出的總差中須先移除已知並非樣板造成的空氣吸收增量，得十一點二平方公尺；再除以十四平方公尺，得到零點八。這是題設可分離而簡化的算例，不是所有環境的固定空氣修正量。",
+    "optionExplanations": [
+      "正確：先分開背景增量再除試樣面積",
+      "把空氣增量加回去而非扣除",
+      "這是題給空氣吸收增量的數值",
+      "以未扣修正的總差直接除面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      },
+      {
+        "title": "ISO 354:2003：殘響室吸音量測的適用範圍",
+        "url": "https://www.iso.org/standard/34545.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3426",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3426,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音位置抽樣及擴散場",
+    "question": "研究團隊發現裝樣後某一頻帶，在房間一角量到的殘響明顯比中段長。想報出具代表性的試驗結果，何者較合理？",
+    "options": [
+      "只保留讀值最大的位置",
+      "直接把該位置數值當各室通用常數",
+      "用多測點和聲源檢查空間差",
+      "每次都換反射材料，等於消除位置差"
+    ],
+    "answer": 2,
+    "solution": "殘響室方法以聲場有足夠擴散為前提，單點差異偏大時可能與室形、反射或局部模態有關。應依方法配置足夠測點與聲源，保留散布及條件，不應只選最符合期待的一筆數據。",
+    "explanation": "殘響室方法以聲場有足夠擴散為前提，單點差異偏大時可能與室形、反射或局部模態有關。應依方法配置足夠測點與聲源，保留散布及條件，不應只選最符合期待的一筆數據。",
+    "optionExplanations": [
+      "挑取最大值造成有方向的偏差",
+      "一處數值不能代表其他位置或實驗室",
+      "正確：用較有代表性的取樣檢驗場內差異",
+      "更換材料又引入新變量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      },
+      {
+        "title": "ISO 354:2003：殘響室吸音量測的適用範圍",
+        "url": "https://www.iso.org/standard/34545.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3427",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3427,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音動態範圍的接受",
+    "question": "某頻帶衰減曲線剛下降便碰到房間的背景聲底，後段幾乎水平。用直線回歸估計聲衰減，何者是適當做法？",
+    "options": [
+      "把衰減直接記作零秒",
+      "檢查有效衰減窗，必要時重測",
+      "只看聲源關閉瞬間的最大能量",
+      "把水平尾段也納入增強樣本數"
+    ],
+    "answer": 1,
+    "solution": "背景聲底讓衰減尾端看似變慢，與試樣真實造成的衰減無法分離。擬合應使用符合方法且有足夠訊噪比的衰減區間；若有效範圍不足，應如實標示或調整量測後重測，不把尾段硬套入。",
+    "explanation": "背景聲底讓衰減尾端看似變慢，與試樣真實造成的衰減無法分離。擬合應使用符合方法且有足夠訊噪比的衰減區間；若有效範圍不足，應如實標示或調整量測後重測，不把尾段硬套入。",
+    "optionExplanations": [
+      "資料不足不等於零殘響",
+      "正確：先確認可用範圍才有可靠擬合",
+      "峰值大小與衰減斜率不同",
+      "水平段不是可用的線性自由衰減"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      },
+      {
+        "title": "ISO 354:2003：殘響室吸音量測的適用範圍",
+        "url": "https://www.iso.org/standard/34545.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3428",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3428,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音衰減斜率外推",
+    "question": "某有效直線擬合段在 0.50 秒內下降 20 dB。題設背景充分低且此段斜率可外推。相當的 60 dB 殘響時間是多少？",
+    "options": [
+      "3.00 秒",
+      "0.50 秒",
+      "1.50 秒",
+      "0.17 秒"
+    ],
+    "answer": 2,
+    "solution": "等速衰減二十分貝用零點五秒，六十分貝是其三倍，所以在題設直線外推下為一點五秒。估算不代表儀器實際觀察到完整六十分貝衰減；前提是所選區間有可代表的斜率。",
+    "explanation": "等速衰減二十分貝用零點五秒，六十分貝是其三倍，所以在題設直線外推下為一點五秒。估算不代表儀器實際觀察到完整六十分貝衰減；前提是所選區間有可代表的斜率。",
+    "optionExplanations": [
+      "等於把題設衰減間距再多放大一倍",
+      "只取二十分貝所需的時間",
+      "正確：以同斜率將兩個時間和分貝差比對",
+      "使用倒數倍率而非放大時間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      },
+      {
+        "title": "ISO 354:2003：殘響室吸音量測的適用範圍",
+        "url": "https://www.iso.org/standard/34545.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3429",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3429,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音報告中的實驗重現性",
+    "question": "同一團隊同一室三次量測的係數為 0.70、0.72、0.71，另一實驗室按自身安裝量得 0.84。報告可下哪個結論？",
+    "options": [
+      "兩室重現性很好，因前三筆集中",
+      "四筆平均能證明試驗配置完全相同",
+      "分述重複性與室間差異",
+      "第二室數值高，所以必定儀器故障"
+    ],
+    "answer": 2,
+    "solution": "同一實驗室短時間的數據集中，只反映這套流程的局部重複性。另一室的差異仍可能來自安裝、聲場、環境或儀器程序；要對室間重現性下結論，需比對方法並有適當的可比觀測。",
+    "explanation": "同一實驗室短時間的數據集中，只反映這套流程的局部重複性。另一室的差異仍可能來自安裝、聲場、環境或儀器程序；要對室間重現性下結論，需比對方法並有適當的可比觀測。",
+    "optionExplanations": [
+      "同一室重複性不能代替室間重現性",
+      "平均值無法證明量測條件一樣",
+      "正確：保留兩種證據各自的適用範圍",
+      "目前不能排除配置或環境等原因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      },
+      {
+        "title": "ISO 354:2003：殘響室吸音量測的適用範圍",
+        "url": "https://www.iso.org/standard/34545.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3430",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3430,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音頻帶對應目標",
+    "question": "小型會議室要改善的主頻帶是 250 Hz。候選吸音板報告只有 1,000 Hz 數值和單一總評級。下一步較適當？",
+    "options": [
+      "把所有頻帶都指定成總評級",
+      "查同安裝條件下 250 Hz 的分頻試驗",
+      "總評級相同便可推定低頻相等",
+      "只用 1,000 Hz 的值代填 250 Hz"
+    ],
+    "answer": 1,
+    "solution": "面材的吸音通常隨頻率與安裝條件改變。總評級壓縮了多頻帶資訊，一千赫茲的情況也不能直接代表二百五十赫茲；若工程的主目標是指定低頻，應取得相應的分頻及構造證據。",
+    "explanation": "面材的吸音通常隨頻率與安裝條件改變。總評級壓縮了多頻帶資訊，一千赫茲的情況也不能直接代表二百五十赫茲；若工程的主目標是指定低頻，應取得相應的分頻及構造證據。",
+    "optionExplanations": [
+      "這樣會抹除設計關心的頻帶差異",
+      "正確：所需頻帶及安裝條件均相符才可比較",
+      "總評級可能由不同頻率組合構成",
+      "把不同頻帶當成相同需要額外證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 354:2003：殘響室吸音量測的適用範圍",
+        "url": "https://www.iso.org/standard/34545.html"
+      },
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3431",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3431,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音同一試驗室的選材差",
+    "question": "相同的受處理面積 12 m²，甲乙在同試驗室同工況的等效吸音量分別是 9.0 及 7.2 m²。若問甲比乙的吸音係數大多少，應填何值？",
+    "options": [
+      "0.75",
+      "0.15",
+      "0.60",
+      "1.80"
+    ],
+    "answer": 1,
+    "solution": "需要換算成同一名義面積上的無因次係數再比較。甲乙新增的等效吸音差是一點八平方公尺，除以題給的十二平方公尺，便是零點一五；零點七五和零點六是兩個各自的係數，不是差。",
+    "explanation": "需要換算成同一名義面積上的無因次係數再比較。甲乙新增的等效吸音差是一點八平方公尺，除以題給的十二平方公尺，便是零點一五；零點七五和零點六是兩個各自的係數，不是差。",
+    "optionExplanations": [
+      "這是甲的係數",
+      "正確：兩個等效吸音面積之差除以同一面積",
+      "這是乙的係數",
+      "這是吸音面積差而非係數差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 354:2003：殘響室吸音量測的適用範圍",
+        "url": "https://www.iso.org/standard/34545.html"
+      },
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3432",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3432,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音單件平均的應用限制",
+    "question": "展館計畫把原本試驗中分開擺的吸音物件改成緊密叢集。計算人員照「件數乘原試驗每件平均」宣稱結果完全相同。應如何看待？",
+    "options": [
+      "只要件數相同則總吸音必然相同",
+      "把件數改成體積即可解決資料不足",
+      "先檢查新擺法的遮蔽差異",
+      "緊密排列使各頻帶必定增為兩倍"
+    ],
+    "answer": 2,
+    "solution": "原測試每件平均僅代表指定擺位和樣組，物件擠在一起時有效暴露面與聲波到達的路徑可改變。因此單件數乘法至多是在假設交互作用不變時的初估，不能未經檢查便認定等價。",
+    "explanation": "原測試每件平均僅代表指定擺位和樣組，物件擠在一起時有效暴露面與聲波到達的路徑可改變。因此單件數乘法至多是在假設交互作用不變時的初估，不能未經檢查便認定等價。",
+    "optionExplanations": [
+      "件數不能描述聲路的改變",
+      "改計單位不會補回擺位的證據",
+      "正確：承認原數據擺位的限制並指出需查的資料",
+      "無測試不能認定所有頻帶按固定倍率增大"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      },
+      {
+        "title": "ISO 354:2003：殘響室吸音量測的適用範圍",
+        "url": "https://www.iso.org/standard/34545.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3433",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3433,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音等效吸收量與獨立測量",
+    "question": "設計團隊看到某吸音材料殘響室的吸音係數較高，就以相同數字填入隔間的空氣音隔音欄位。正確的處理是什麼？",
+    "options": [
+      "另取隔間傳聲試驗，兩種量不同",
+      "只要頻帶相同便能相互代用",
+      "吸音高就可填相同數值作隔音",
+      "將吸音係數乘十即可得隔音分貝"
+    ],
+    "answer": 0,
+    "solution": "殘響室吸音報告描述在室內減少的反射聲能與整室衰減；隔間隔音檢驗的是穿到另一側的聲能，受完整構造與接縫影響。兩者物理量和測試邊界不同，不能以吸音值改標名稱代替傳聲證據。",
+    "explanation": "殘響室吸音報告描述在室內減少的反射聲能與整室衰減；隔間隔音檢驗的是穿到另一側的聲能，受完整構造與接縫影響。兩者物理量和測試邊界不同，不能以吸音值改標名稱代替傳聲證據。",
+    "optionExplanations": [
+      "正確：正確區分室內衰減與隔間傳聲",
+      "同頻帶依然不代表測試目的相同",
+      "高吸音也可能仍有透聲",
+      "兩種物理量沒有這個固定換算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 354:2003：殘響室吸音量測的適用範圍",
+        "url": "https://www.iso.org/standard/34545.html"
+      },
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3434",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3434,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音差量大小與量測不確定度",
+    "question": "兩款板在同頻帶分別報 0.74 與 0.76，兩結果的不確定區間依題設皆為 ±0.05，其他證據未提供。怎樣報告最妥？",
+    "options": [
+      "後者必高於前者，因報值較高",
+      "可把前者四捨五入為零",
+      "先把不確定度當作固定偏差從兩數扣除",
+      "區間重疊，不能判定優劣"
+    ],
+    "answer": 3,
+    "solution": "前一區間約零點六九到零點七九，後一區間約零點七一到零點八一，區間有明顯重疊。可記錄不同的估計值，但只憑這兩項摘要資料，未必能在題設精度辨認真實優劣，宜保留量測條件與不確定度。",
+    "explanation": "前一區間約零點六九到零點七九，後一區間約零點七一到零點八一，區間有明顯重疊。可記錄不同的估計值，但只憑這兩項摘要資料，未必能在題設精度辨認真實優劣，宜保留量測條件與不確定度。",
+    "optionExplanations": [
+      "小差異不宜在沒有進一步證據時下必然結論",
+      "原數值的大小與四捨五入尺度不符",
+      "不確定度不是已知單向偏差",
+      "正確：區間重疊且未提供比較所需的資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      },
+      {
+        "title": "ISO 354:2003：殘響室吸音量測的適用範圍",
+        "url": "https://www.iso.org/standard/34545.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3435",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3435,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學實驗｜殘響室吸音同時改兩項造成混淆",
+    "question": "兩室比較中，實驗室乙改用較大的試樣並將它移至牆角，另外一切近似相同。見到低頻吸音量變化，若要判別由何項改動引起，應採何法？",
+    "options": [
+      "全部歸因於尺寸，因位置不改聲場",
+      "同室逐一改變尺寸或位置",
+      "全部歸因於牆角，因面積本來不影響",
+      "先按體積比例把結果還原就能確定"
+    ],
+    "answer": 1,
+    "solution": "尺寸與位置同時變，兩份結果不能識別哪個因素導致差異，還可能受兩條件交互影響。應設固定其他條件的可比組：在同位置比較尺寸，再在同尺寸比較位置，以便辨認各項效應。",
+    "explanation": "尺寸與位置同時變，兩份結果不能識別哪個因素導致差異，還可能受兩條件交互影響。應設固定其他條件的可比組：在同位置比較尺寸，再在同尺寸比較位置，以便辨認各項效應。",
+    "optionExplanations": [
+      "房間的位置會影響聲場入射",
+      "正確：逐項控制才能識別各因素",
+      "試體尺寸可改變邊長面積關係",
+      "體積換算無法辨識同時改動的原因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Scrosati 等：殘響室吸音多實驗室重現性研究",
+        "url": "https://doi.org/10.1016/j.apacoust.2020.107298"
+      },
+      {
+        "title": "ISO 354:2003：殘響室吸音量測的適用範圍",
+        "url": "https://www.iso.org/standard/34545.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4358",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4358,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜未登記寺廟籌備途徑",
+    "question": "某未登記寺廟由三人組成籌備處，在暫行條例施行前無整幢宗教活動建築物，但寺廟興辦事業計畫已獲主管機關核准。僅查第3條，何者正確？",
+    "options": [
+      "有三名籌備人及已核准計畫，符合所問法定組合",
+      "三名籌備人已足，不必有任何先前事實",
+      "未有整幢宗教建物，絕不可能納入",
+      "必須同時有建物、核准計畫和籌備處註記"
+    ],
+    "answer": 0,
+    "solution": "第3條第二項針對未登記寺廟，先要求三人以上籌備，並在條例施行前具整幢宗教建物、興辦事業計畫核准或指定註記之一。題中沒有建物但核准計畫存在，符合擇一要件；其餘不動產與程序條件仍另檢核。",
+    "explanation": "第3條第二項針對未登記寺廟，先要求三人以上籌備，並在條例施行前具整幢宗教建物、興辦事業計畫核准或指定註記之一。題中沒有建物但核准計畫存在，符合擇一要件；其餘不動產與程序條件仍另檢核。",
+    "optionExplanations": [
+      "正確：人數和施行前的擇一事由均符合。",
+      "人數不能取代施行前事由。",
+      "整幢建物是可擇的事由之一。",
+      "三事由是擇一，不必全部存在。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4359",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4359,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜受贈不動產的範圍",
+    "question": "條例施行前，某宗教社團法人受贈活動場所，所有權登記於自然人名下，且無第4條第二項的排除事由。只看第一項，何者正確？",
+    "options": [
+      "只有以自有資金購買的不動產適用",
+      "受贈且以自然人名義登記可納入",
+      "受贈場所一律須在條例施行後取得才適用",
+      "只有法人從法院拍定的不動產適用"
+    ],
+    "answer": 1,
+    "solution": "第4條第一項列出施行前以自然人名義登記的不動產，其來源可為宗教團體出自有資金購買、受贈，或由契約等證據足以確認實質所有。其中受贈本身是一條成立路徑，不必再次證明宗教團體有支付買價。",
+    "explanation": "第4條第一項列出施行前以自然人名義登記的不動產，其來源可為宗教團體出自有資金購買、受贈，或由契約等證據足以確認實質所有。其中受贈本身是一條成立路徑，不必再次證明宗教團體有支付買價。",
+    "optionExplanations": [
+      "把受贈排除，和第二款不符。",
+      "正確：受贈及自然人名義符合列舉條件。",
+      "時點是施行前，不是施行後。",
+      "法條沒有以法院拍定為必要。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4360",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4360,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜已註記不動產不納入",
+    "question": "某筆宗教團體實質所有的不動產，已依土地登記規則第104條第二項辦理所有權註記。單依暫行條例第4條第二項，何者正確？",
+    "options": [
+      "應先把註記視為本條例的更名登記完成",
+      "只要屋主同意，任何所有權註記均不構成排除",
+      "不動產已辦該項註記，排除適用本條例",
+      "因有註記而優先適用本條例"
+    ],
+    "answer": 2,
+    "solution": "第4條第二項第二款把已依土地登記規則指定條次完成所有權註記的不動產排除。這是個別不動產的適用限制，和第三條對某些未登記寺廟籌備處的資格查證分屬不同層次，不宜把作為資格的註記混成此處反而可申請。",
+    "explanation": "第4條第二項第二款把已依土地登記規則指定條次完成所有權註記的不動產排除。這是個別不動產的適用限制，和第三條對某些未登記寺廟籌備處的資格查證分屬不同層次，不宜把作為資格的註記混成此處反而可申請。",
+    "optionExplanations": [
+      "註記不應直接等同本條例的更名。",
+      "屋主同意不能排除條文明列的不適用。",
+      "正確：依個別不動產既有註記狀態適用排除。",
+      "條文並未把已有註記設為優先。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4361",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4361,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜申請截止與十年施行期間",
+    "question": "一名承辦人將暫行條例施行十年，解讀為可在十年期間任何時間依第5條提出新的權利歸屬審認。按115年修正條文，何者正確？",
+    "options": [
+      "六年只指更名登記，權利審認仍可申請十年",
+      "提出申請限自條例施行起六年內，不等同十年施行期",
+      "條例每次修正後另重起十年申請期",
+      "申請期限依每個團體的法人登記日起算六年"
+    ],
+    "answer": 1,
+    "solution": "第5條規定六年是從條例施行日起算的權利歸屬審認申請窗口，逾期不受理；第16條的十年則是條例整體施行期間。主管機關公布這次修正延長到一百一十七年六月九日止，並不是新修正日期重啟另一段十年期間。",
+    "explanation": "第5條規定六年是從條例施行日起算的權利歸屬審認申請窗口，逾期不受理；第16條的十年則是條例整體施行期間。主管機關公布這次修正延長到一百一十七年六月九日止，並不是新修正日期重啟另一段十年期間。",
+    "optionExplanations": [
+      "六年是第5條的審認申請，不只更名。",
+      "正確：分清提出申請與條文整體施行的兩種期間。",
+      "修正未規定重開起算點。",
+      "法條以條例施行日起算，非個別法人設立。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=5"
+      },
+      {
+        "title": "臺中市北屯區公所：公告第5條修正及截止日",
+        "url": "https://www.beitun.taichung.gov.tw/3981498/post"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4362",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4362,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜法定申請人與資格文件",
+    "question": "一個宗教法人欲依第6條申請，志工表示自己是場地管理者，可不經代表人、也不附資格說明，以自己名義送件。何者正確？",
+    "options": [
+      "申請書只要有地址，便無須區分申請人身分",
+      "應一律由自然人登記名義人取代團體提出",
+      "實際使用場地的任何志工皆可自行提出",
+      "應由團體負責人或代表人提出並檢附資格證明"
+    ],
+    "answer": 3,
+    "solution": "第6條要求宗教團體負責人或代表人提出申請，並檢附其資格證明文件。管理現場是一種事實工作，不等同足以代表團體行使申請權，所有權登記名義人亦屬關係人而非當然的團體代表者。",
+    "explanation": "第6條要求宗教團體負責人或代表人提出申請，並檢附其資格證明文件。管理現場是一種事實工作，不等同足以代表團體行使申請權，所有權登記名義人亦屬關係人而非當然的團體代表者。",
+    "optionExplanations": [
+      "地址不證明申請者的資格。",
+      "登記名義人通常是需同意與通知者，非本款代表。",
+      "志工身分本身沒有法定代表權。",
+      "正確：符合條文明定的代表與證明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4363",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4363,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜得免附謄本的界線",
+    "question": "申請所用地籍謄本可由機關以電腦查詢。依第6條第一項第五款，哪一項可省而不致曲解條文？",
+    "options": [
+      "清冊與謄本均同時免除",
+      "查得到地籍資料即不須提供實質所有證據",
+      "只可免清冊，謄本一律必要",
+      "得免提出地籍謄本，但仍要提出不動產清冊"
+    ],
+    "answer": 3,
+    "solution": "第6條第一項第五款將不動產清冊及地籍謄本並列，並附但書讓得以電腦查詢的地籍謄本免提出。這個行政簡化的範圍是謄本，不能反推同一款的清冊與另款的實質所有相關證據也一併免除。",
+    "explanation": "第6條第一項第五款將不動產清冊及地籍謄本並列，並附但書讓得以電腦查詢的地籍謄本免提出。這個行政簡化的範圍是謄本，不能反推同一款的清冊與另款的實質所有相關證據也一併免除。",
+    "optionExplanations": [
+      "條文只指定謄本可免。",
+      "能查地籍不代表已證明實質所有。",
+      "正好與例外標的顛倒。",
+      "正確：享有行政簡化但保留免除以外的書件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4364",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4364,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜共有人雙門檻",
+    "question": "需要取得同意的共有人共8人，4人書面同意，合計應有部分65%。假設無其他同意，依第6條第一項第六款何者正確？",
+    "options": [
+      "尚不足，4人未逾一半且65%未逾三分之二",
+      "尚不足，必須所有共有人全部同意才行",
+      "已足，持分超過半數就無須再算人數",
+      "已足，人數達到一半即符合雙門檻"
+    ],
+    "answer": 0,
+    "solution": "一般規則需共有人超過半數且持分合計超過半數；持分逾三分之二者才不計人數。四名對八名正好一半，百分之六十五又未超過三分之二，故沒有取得一般或特別途徑的必要同意。",
+    "explanation": "一般規則需共有人超過半數且持分合計超過半數；持分逾三分之二者才不計人數。四名對八名正好一半，百分之六十五又未超過三分之二，故沒有取得一般或特別途徑的必要同意。",
+    "optionExplanations": [
+      "正確：雙門檻與例外門檻均精確判讀。",
+      "本條沒有一律要求全體同意。",
+      "須逾三分之二才不計人數。",
+      "人數要求是逾二分之一，非達。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4365",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4365,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜逾三分之二持分例外",
+    "question": "共有人9人，其中3人同意，合計應有部分70%。其他同意資料無誤。依第6條第一項第六款，這組同意是否達數值門檻？",
+    "options": [
+      "已達，持分逾三分之二者不計人數",
+      "未達，持分須超過75%始得不計人數",
+      "未達，除非同意共有人超過5人",
+      "已達，只因同意人數達到三分之一"
+    ],
+    "answer": 0,
+    "solution": "一般要求共有人數與持分都超過二分之一，另設持分逾三分之二時不計人數。百分之七十大於三分之二，雖三人未過九人之半，仍可用持分例外；其理由不是以三分之一人數作為法定替代。",
+    "explanation": "一般要求共有人數與持分都超過二分之一，另設持分逾三分之二時不計人數。百分之七十大於三分之二，雖三人未過九人之半，仍可用持分例外；其理由不是以三分之一人數作為法定替代。",
+    "optionExplanations": [
+      "正確：持分強度已觸發不計人數條款。",
+      "門檻是嚴格超過三分之二，不是百分之七十五。",
+      "忽略例外且誤讀人數條件。",
+      "法條沒有同意三分之一人數即通過的規則。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4366",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4366,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜籌備協議的代表繼任機制",
+    "question": "未登記寺廟的全體籌備人協議書已有姓名、簽章及代表人，未說明代表人死亡或變更時如何接任。依第6條第二項第四款，還要加什麼？",
+    "options": [
+      "留白交地方承辦日後指定任一接手者",
+      "繼任者產生方式及程序",
+      "登載鄰近合格建築的最長耐用年數",
+      "只要寫明其他人一律不得繼任"
+    ],
+    "answer": 1,
+    "solution": "第6條第二項要求籌備處協議書除當下的籌備人與公推代表外，還載籌備人及代表人死亡或變更時繼任者如何產生與所循程序。協議應處理人員變動後仍能運作的制度，不能只填現任身份讓規則空白。",
+    "explanation": "第6條第二項要求籌備處協議書除當下的籌備人與公推代表外，還載籌備人及代表人死亡或變更時繼任者如何產生與所循程序。協議應處理人員變動後仍能運作的制度，不能只填現任身份讓規則空白。",
+    "optionExplanations": [
+      "不能以機關任意指定取代協議內容。",
+      "正確：明確補上人事變動的延續程序。",
+      "建築壽命和本款無關。",
+      "完全禁止繼任不能當作條文要求的方法。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4367",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4367,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜繼承同意的交叉證明",
+    "question": "題示不動產登記名義人已死亡，依法得由繼承人出具相應同意。除同意書，依第6條第三項尚須檢具何種文件組？",
+    "options": [
+      "施工建照、使用執照與不動產仲介名冊",
+      "不動產所在地歷年航照與地價歷史資料",
+      "死亡記事戶籍謄本、全體繼承人現戶戶籍謄本及繼承系統表",
+      "所有繼承人身分證字號手寫清單即可"
+    ],
+    "answer": 2,
+    "solution": "第6條第三項列出可核對何人死亡、誰是現有繼承人以及彼此關係的三種證明。這些書件用於機關核對同意者有無相應身分，單只有名單或土地建築的實物資料，不能回復法定繼承及身分的查核。",
+    "explanation": "第6條第三項列出可核對何人死亡、誰是現有繼承人以及彼此關係的三種證明。這些書件用於機關核對同意者有無相應身分，單只有名單或土地建築的實物資料，不能回復法定繼承及身分的查核。",
+    "optionExplanations": [
+      "建物許可與繼承人的資格不同。",
+      "航照地價無法判定誰具有同意資格。",
+      "正確：死亡現況、現戶資料及權利關係均可相互核對。",
+      "手寫清單不能完整證明繼承關係。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4368",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4368,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜原申請欠缺可補正的程序",
+    "question": "機關受理權利歸屬審認，認為原申請缺一項可補充的資料。僅依第7條，機關應如何要求？",
+    "options": [
+      "不論缺什麼都立即駁回且不告知理由",
+      "通知申請人在三個月內補正",
+      "等公告期滿後，由登記機關口頭代補",
+      "通知異議人十日內代為補正原申請"
+    ],
+    "answer": 1,
+    "solution": "第7條規定主管機關在原申請文件有欠而可補正時，應通知申請人三個月內補正。這與公告後提出異議的人文件不全所適用的十日補正，不是同一程序；公告或登記機關亦不得用口頭代為填具原資料。",
+    "explanation": "第7條規定主管機關在原申請文件有欠而可補正時，應通知申請人三個月內補正。這與公告後提出異議的人文件不全所適用的十日補正，不是同一程序；公告或登記機關亦不得用口頭代為填具原資料。",
+    "optionExplanations": [
+      "法條要求先通知而非無條件即駁。",
+      "正確：適用原申請人可補正案件與三個月。",
+      "登記機關不能代辦申請文件。",
+      "混用異議人補正程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4369",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4369,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜公告的多處揭示",
+    "question": "審查合格後，主管機關只在自己的網頁公告，並書面通知權利人。依第8條第三項，還應補何種公開途徑？",
+    "options": [
+      "僅在不動產仲介網站上刊登交易資訊",
+      "只需網頁加粗標題，無其他場所要求",
+      "改寄全體信徒後便可不再公開揭示",
+      "主管機關公告欄、所在地公所及宗教團體處所"
+    ],
+    "answer": 3,
+    "solution": "第8條第三項要求公告同時揭示在主管機關的公告欄與網頁、標的不動產所在地鄉鎮市區公所及宗教團體處所；必要時才另增其他途徑。書面通知個別人是另一項工作，不能代替多個法定揭示場所。",
+    "explanation": "第8條第三項要求公告同時揭示在主管機關的公告欄與網頁、標的不動產所在地鄉鎮市區公所及宗教團體處所；必要時才另增其他途徑。書面通知個別人是另一項工作，不能代替多個法定揭示場所。",
+    "optionExplanations": [
+      "仲介交易頁不符合指定渠道。",
+      "網頁不是唯一法定揭示處。",
+      "對個人寄信不是揭示公告。",
+      "正確：補足網頁外三種明定場所。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4370",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4370,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜公告標的的建物識別",
+    "question": "權利歸屬審認書件合格，公告草稿形容建物所在街角卻未載地號或建號。依第8條第二項第一款，應補列什麼？",
+    "options": [
+      "只以建物暱稱當識別，不能用地號",
+      "不動產坐落的地號或建號",
+      "只列主管機關的聯絡電話便足夠",
+      "只列借用期間及契約價額"
+    ],
+    "answer": 1,
+    "solution": "本條第二項要求公告具有足供識別的標的資料，第一款明列不動產坐落地號或建號。街角描述有助理解位置，但不足以辨別同地段的不同地籍標的；聯絡方式與價款也不能補足法律上要公告哪項權利。",
+    "explanation": "本條第二項要求公告具有足供識別的標的資料，第一款明列不動產坐落地號或建號。街角描述有助理解位置，但不足以辨別同地段的不同地籍標的；聯絡方式與價款也不能補足法律上要公告哪項權利。",
+    "optionExplanations": [
+      "暱稱沒有地號或建號的法定作用。",
+      "正確：以地政公開標識辨認審認標的。",
+      "電話只供查詢，不能代替必要項。",
+      "租期或價額無法唯一辨認建築物。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4371",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4371,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜異議書件十日補正",
+    "question": "一名具資格的利害關係人在公告期間提出異議，但缺支持其身分的文件。接到補正通知仍未在十日內補正。依第9條第二項，何者適當？",
+    "options": [
+      "主管機關必須讓他展延到三個月",
+      "該異議不予受理",
+      "即使沒補也算已提出完整異議",
+      "因異議資料欠缺，必須直接駁回宗教團體的原申請"
+    ],
+    "answer": 1,
+    "solution": "第9條把是否於公告期間提出，以及異議資料有無於限期補正，做為受理條件。缺資料而經通知十日內補正，屆期不補或仍不符，即不受理這份異議。這不等於原申請必駁，也不適用第7條給原申請人的三個月。",
+    "explanation": "第9條把是否於公告期間提出，以及異議資料有無於限期補正，做為受理條件。缺資料而經通知十日內補正，屆期不補或仍不符，即不受理這份異議。這不等於原申請必駁，也不適用第7條給原申請人的三個月。",
+    "optionExplanations": [
+      "三個月適用另一種補正。",
+      "正確：針對的是該件未依限補正的異議。",
+      "條文要求通知後仍須補妥。",
+      "原申請人與異議人應分開判斷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4372",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4372,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜公告後傳達異議的期間",
+    "question": "主管機關已受理利害關係人的異議。依第10條第一項第一款，何時內須將異議書送達原申請人？",
+    "options": [
+      "自初次收件日起一個月內，不看公告是否期滿",
+      "自原申請人提出回應日起二十日內",
+      "自公告期滿日起二十日內",
+      "自行政機關收到法院起訴證明日起十日內"
+    ],
+    "answer": 2,
+    "solution": "本款要求主管機關在公告期滿之日起二十日內，把異議書送達申請人，之後要求申請人依送達起點在指定期限回應。不要把後續向異議人送達回應期限、當事人提起訴訟的報送期限，同前一階段的送達義務混用。",
+    "explanation": "本款要求主管機關在公告期滿之日起二十日內，把異議書送達申請人，之後要求申請人依送達起點在指定期限回應。不要把後續向異議人送達回應期限、當事人提起訴訟的報送期限，同前一階段的送達義務混用。",
+    "optionExplanations": [
+      "收件不是本款所定起點。",
+      "先送異議書，才有回應；不得倒置。",
+      "正確：公告期滿是機關送異議書的起算。",
+      "起訴報文是後續程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第10條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4373",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4373,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜異議人收到回應後的表態",
+    "question": "聲明異議的人已收到主管機關送達的申請人書面回應。如果要維持異議，依第10條第一項第二款，應於多久內表明？",
+    "options": [
+      "自回應意見送達日起一個月內",
+      "自收到權利移轉同意書起十日內",
+      "自政府收到回應日起二十日內，不以送達為準",
+      "自提出最初異議日起三個月內"
+    ],
+    "answer": 0,
+    "solution": "主管機關收受申請人的回應後須在二十日內送給異議人，異議人本身的回應期則另算自送達日起一個月。最初提出異議或主管機關收件等時間不是異議人維持異議期限的起算，這兩段期限不能相互套用。",
+    "explanation": "主管機關收受申請人的回應後須在二十日內送給異議人，異議人本身的回應期則另算自送達日起一個月。最初提出異議或主管機關收件等時間不是異議人維持異議期限的起算，這兩段期限不能相互套用。",
+    "optionExplanations": [
+      "正確：異議人自收到回應的送達日算一個月。",
+      "權利移轉同意書不是該階段送達標的。",
+      "二十日屬機關轉送，不是異議人期限。",
+      "提出初次異議時尚未收到回應。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第10條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4374",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4374,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜訴訟繫屬前後行政程序",
+    "question": "申請審認涉及的不動產所有權歸屬爭議正在法院審理。依第10條第三、四項，主管機關如何辦理？",
+    "options": [
+      "一有訴訟即永久駁回，不得再續行",
+      "仍得先更名，等待法院判決再回復原狀",
+      "只能對不動產改門牌，其他繼續審認",
+      "應停止審認，停止事由消滅後續行辦理"
+    ],
+    "answer": 3,
+    "solution": "第10條規定申請人或異議人依指定方式提起訴訟，或所有權歸屬爭議已在法院審理時，主管機關應停止權利歸屬審認。停止事由消滅後須續行，停止是暫時的程序安排，並非永久或不待結果即駁回。",
+    "explanation": "第10條規定申請人或異議人依指定方式提起訴訟，或所有權歸屬爭議已在法院審理時，主管機關應停止權利歸屬審認。停止事由消滅後須續行，停止是暫時的程序安排，並非永久或不待結果即駁回。",
+    "optionExplanations": [
+      "條文明定可以續行。",
+      "訴訟尚在進行，不能先決定更名。",
+      "門牌處理無法代替依法停止。",
+      "正確：同時處理審理期間及停止事由消滅後。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第10條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4375",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4375,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜起訴後送交主管機關文件",
+    "question": "異議程序中有人依通知向法院起訴。依第10條第二項，應如何使主管機關知悉？",
+    "options": [
+      "接到異議通知即告機關，不用送任何起訴文件",
+      "起訴後三個月內把不動產照片交地政機關即可",
+      "起訴日起十日內送起訴狀繕本及起訴證明文件影本",
+      "只在判決確定之日把結果告知宗教團體"
+    ],
+    "answer": 2,
+    "solution": "第10條第二項要求當事人在依法提起訴訟後十日內，將起訴狀繕本和起訴證明文件影本送主管機關。這一通知與是否已取得確定判決不同，也不是一般地籍事務；訴訟若進行中，另影響審認是否停止。",
+    "explanation": "第10條第二項要求當事人在依法提起訴訟後十日內，將起訴狀繕本和起訴證明文件影本送主管機關。這一通知與是否已取得確定判決不同，也不是一般地籍事務；訴訟若進行中，另影響審認是否停止。",
+    "optionExplanations": [
+      "口頭告知不足，條文有指定書件。",
+      "三個月及送地政機關均非本段。",
+      "正確：期間、附件及送件對象都合條文。",
+      "只等結案非本項起訴告知。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第10條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4376",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4376,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜原申請人未回應異議",
+    "question": "主管機關已依法送達受理的異議書，但申請人未在第10條規定的期限內提出回應意見。依第11條第三款，主管機關如何處理原申請？",
+    "options": [
+      "不必作任何處理，依法永遠停止",
+      "由異議人代為提出申請人的回應",
+      "敘明理由駁回申請",
+      "視為完全沒有異議，直接囑託更名"
+    ],
+    "answer": 2,
+    "solution": "第11條第三款明列申請人未依第10條第一項第一款提出回應意見，主管機關應敘明理由駁回。申請人沉默並不等於異議人撤回或未表明維持異議，亦不能把法院審理時的停止程序套到回應逾期。",
+    "explanation": "第11條第三款明列申請人未依第10條第一項第一款提出回應意見，主管機關應敘明理由駁回。申請人沉默並不等於異議人撤回或未表明維持異議，亦不能把法院審理時的停止程序套到回應逾期。",
+    "optionExplanations": [
+      "本款要求有理由的駁回，不是永久停留。",
+      "異議人不得代理對立一方作回應。",
+      "正確：正確指出原申請人逾期的法定處理。",
+      "混淆申請人不回應與無異議。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第11條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4377",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4377,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜雙方均未提訴的結果",
+    "question": "在異議人依法表明仍有異議後，主管機關已通知當事人起訴。法定期間屆滿，申請人和異議人都沒起訴。依第11條第四款，怎麼處理？",
+    "options": [
+      "因雙方都未起訴可立即視為所有權移轉",
+      "因無人起訴必須先等到十年施行期結束",
+      "敘明理由駁回權利歸屬審認申請",
+      "以行政機關自行代替當事人起訴再繼續"
+    ],
+    "answer": 2,
+    "solution": "第11條第四款對已進入須提訴的程序，申請人和異議人均未依規提訴時，明定主管機關應敘明理由駁回。這並非從未出現異議，也不因沒有法庭案件就使初始主張自動成立。不動產歸屬不得用沉默直接移轉。",
+    "explanation": "第11條第四款對已進入須提訴的程序，申請人和異議人均未依規提訴時，明定主管機關應敘明理由駁回。這並非從未出現異議，也不因沒有法庭案件就使初始主張自動成立。不動產歸屬不得用沉默直接移轉。",
+    "optionExplanations": [
+      "無人提訴並未取得更名的法律事由。",
+      "駁回條件成立無須等到全法落日。",
+      "正確：適用已通知提起訴訟卻雙方均未辦的情況。",
+      "機關不是此款明列應起訴的爭議雙方。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第11條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4378",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4378,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜公告期滿無異議的登記啟動",
+    "question": "一件申請依法公告期滿無人提出異議。就第12條第一項第一款，主管機關接續的行政行為為何？",
+    "options": [
+      "列冊囑託不動產登記機關依條件辦更名或限制登記",
+      "不查申請類型，一律立即把整筆地轉公有",
+      "只將公告存檔，法律不許向登記機關作後續處置",
+      "由申請人自行填訂地籍資料後不需機關處理"
+    ],
+    "answer": 0,
+    "solution": "第12條將公告期滿無人提出異議列為主管機關應列冊囑託登記的情形之一。這一步使審認結果進入地政登記端，實際適用更名或限制仍須依第13條判斷；沒有人異議不代表必一律更名，也不使權利轉成公有。",
+    "explanation": "第12條將公告期滿無人提出異議列為主管機關應列冊囑託登記的情形之一。這一步使審認結果進入地政登記端，實際適用更名或限制仍須依第13條判斷；沒有人異議不代表必一律更名，也不使權利轉成公有。",
+    "optionExplanations": [
+      "正確：登記啟動及依類型選擇登記均正確。",
+      "無異議不表示任何財產自動歸公有。",
+      "本條明定可囑託登記。",
+      "申請人不能自行改地籍資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第12條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4379",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4379,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜異議人撤訴之相反效果",
+    "question": "申請人按期回應，異議人表明仍有異議且依法提起訴訟，後來由異議人自行撤訴。依第12條第一項第三款，何者正確？",
+    "options": [
+      "必須由法院替行政機關主動更名",
+      "異議人撤訴是主管機關列冊囑託登記的情形之一",
+      "異議人撤訴與申請人撤訴完全相同，一律駁回",
+      "撤訴後任何一方都可直接改地籍簿"
+    ],
+    "answer": 1,
+    "solution": "第12條第一項第三款明定異議人依程序提起訴訟後撤回，屬機關列冊囑託更名或限制登記的情形；第11條第四款則對申請人提起訴訟後撤回規定駁回。應先辨認撤訴者身份，不能套用團體內部程序。",
+    "explanation": "第12條第一項第三款明定異議人依程序提起訴訟後撤回，屬機關列冊囑託更名或限制登記的情形；第11條第四款則對申請人提起訴訟後撤回規定駁回。應先辨認撤訴者身份，不能套用團體內部程序。",
+    "optionExplanations": [
+      "法院撤訴不表示由法院立即辦理地政登記。",
+      "正確：依撤訴當事人身分選正確處理。",
+      "申請人及異議人撤訴有不同效果。",
+      "任何一方不得自行改登記。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第12條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4380",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4380,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜宗教法人可承受時更名",
+    "question": "某宗教財團法人依法完成權利審認，建築物原登記為其他自然人所有，且確無依法不得承受情形。依第13條第一項，何種登記合適？",
+    "options": [
+      "囑託更名登記為該宗教法人所有",
+      "直接辦理所有權登記至地方政府名下",
+      "凡原以自然人名義登記就只能限制登記",
+      "只有將建築物先拆除後才能變更地籍"
+    ],
+    "answer": 0,
+    "solution": "第13條第一項第一款對宗教財團法人、宗教社團法人或已登記寺廟，若原以其他自然人為所有權登記名義人且無不得承受的問題，採囑託更名為申請人所有。是否已被審認及可承受均重要，不是凡借名皆只能限制。",
+    "explanation": "第13條第一項第一款對宗教財團法人、宗教社團法人或已登記寺廟，若原以其他自然人為所有權登記名義人且無不得承受的問題，採囑託更名為申請人所有。是否已被審認及可承受均重要，不是凡借名皆只能限制。",
+    "optionExplanations": [
+      "正確：申請主體與不動產權利狀態均符合更名。",
+      "機關並非因審認而取得所有權。",
+      "忽略明定的更名登記途徑。",
+      "法定程序不要求先拆除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4381",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4381,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜未登記寺廟的限制登記",
+    "question": "依法符合條例資格、但尚未辦寺廟登記的寺廟，對以他人名義登記的宗教處所完成審認。依第13條第一項第二款，初始如何囑託？",
+    "options": [
+      "直接辦宗教團體所有權更名，毋須寺廟登記",
+      "不准任何登記，只能在宗教場所門口張貼結果",
+      "直接更名為任何一名籌備會代表所有",
+      "為限制登記並註明權利歸屬審認的宗教團體"
+    ],
+    "answer": 3,
+    "solution": "尚未寺廟登記的寺廟即使具有暫行條例申請資格，取得審認後並不立即辦成所有權更名。第13條第一項第二款要求囑託限制登記並註明審認的宗教團體，以待後續依法符合可更名或移轉的條件。",
+    "explanation": "尚未寺廟登記的寺廟即使具有暫行條例申請資格，取得審認後並不立即辦成所有權更名。第13條第一項第二款要求囑託限制登記並註明審認的宗教團體，以待後續依法符合可更名或移轉的條件。",
+    "optionExplanations": [
+      "漏掉未辦寺廟登記先限制的規則。",
+      "具備審認結果後有列冊囑託途徑。",
+      "代表人不會因此成為應登記的新所有權人。",
+      "正確：取得審認與能立即作所有權更名是兩件事。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4382",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4382,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜落日時既有限制登記",
+    "question": "某筆依第13條第一項第二款辦限制登記的不動產，一直到本條例的施行期間屆滿仍未轉登。依第二項，主管機關採何種行政處理？",
+    "options": [
+      "只有原宗教團體可以自行把登記方式改為所有權",
+      "再以第5條六年期間起算一次，限制自動延長",
+      "屆滿後自動轉為永久所有權登記",
+      "限制登記事項屆滿失效，由主管機關列冊囑託塗銷"
+    ],
+    "answer": 3,
+    "solution": "第13條第二項把限制登記事項的效力連到暫行條例施行期間。期間屆滿後其限制失效，主管機關應列冊囑託該不動產登記機關辦塗銷；不會把過渡期間取得的限制登記自動變成永久所有權。",
+    "explanation": "第13條第二項把限制登記事項的效力連到暫行條例施行期間。期間屆滿後其限制失效，主管機關應列冊囑託該不動產登記機關辦塗銷；不會把過渡期間取得的限制登記自動變成永久所有權。",
+    "optionExplanations": [
+      "登記方式須依法由機關處理。",
+      "六年是申請期，不是限制登記延長規定。",
+      "限制登記不是將來自動取得所有權的保證。",
+      "正確：分別識別失效及主管機關囑託塗銷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4383",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4383,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜完成寺廟登記後的轉登",
+    "question": "已依第13條第一項第二款就宗教處所辦限制登記，初因寺廟未登記。籌備處施行前取得並以其他自然人為所有權登記人，現完成寺廟登記且無依法不得承受情況。依第三項第一款，何者正確？",
+    "options": [
+      "由新成立的任意法人取代寺廟取得權利",
+      "取得寺廟登記後一律要重新公告六年",
+      "只要原來限制登記就永遠不得更名",
+      "得檢具寺廟登記證辦更名為寺廟所有"
+    ],
+    "answer": 3,
+    "solution": "第13條第三項第一款預留了限制登記後的後續處理。題示取得樣態、自然人名義及無不得承受均符合，而且已完成寺廟登記，因此可檢具寺廟登記證向不動產登記機關辦更名，不是先前的限制登記自動生效變成所有權。",
+    "explanation": "第13條第三項第一款預留了限制登記後的後續處理。題示取得樣態、自然人名義及無不得承受均符合，而且已完成寺廟登記，因此可檢具寺廟登記證向不動產登記機關辦更名，不是先前的限制登記自動生效變成所有權。",
+    "optionExplanations": [
+      "完成權利人資格的是寺廟，不是任一無關法人。",
+      "沒有要求等六年公告。",
+      "條文明定條件成立得轉登。",
+      "正確：以完成寺廟登記和證件作為後續更名依據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4384",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4384,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜限制登記事項的繼承例外",
+    "question": "已限制登記的不動產仍形式登記於自然人名義，該人死亡。僅就第14條第一項但書，依法辦繼承是否一律被移轉禁止擋住？",
+    "options": [
+      "例外只有買賣，繼承不在列舉",
+      "一切移轉都禁止，包含依法繼承",
+      "不一律禁止，繼承列為所有權禁止移轉的例外",
+      "一有繼承，所有限制事項與抵押限制立即失效"
+    ],
+    "answer": 2,
+    "solution": "第14條第一項對限制登記事項原則禁止所有權移轉與設定指定權利，但但書列出繼承不受所有權禁止移轉限制。繼承能依規進行，不代表一切限制或其他物權設定的規則同時自動消滅，也不意味任何交易均可例外。",
+    "explanation": "第14條第一項對限制登記事項原則禁止所有權移轉與設定指定權利，但但書列出繼承不受所有權禁止移轉限制。繼承能依規進行，不代表一切限制或其他物權設定的規則同時自動消滅，也不意味任何交易均可例外。",
+    "optionExplanations": [
+      "繼承明確列舉，一般買賣非任意例外。",
+      "忽略第三款明文繼承。",
+      "正確：精確限定為法定繼承移轉例外。",
+      "沒有其他限制一併失效的效果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第14條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4385",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4385,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "宗教團體不動產權利歸屬｜審認登記後才發現虛偽證據",
+    "question": "已依暫行條例完成更名登記後，主管機關發現確有事實證明原申請資料係偽造。依第15條，應如何處理？",
+    "options": [
+      "囑託不動產登記機關塗銷更名登記",
+      "因已完成登記，機關永遠不能處理偽造資料",
+      "直接命建物所有使用人搬遷且保留更名",
+      "只能重新通知所有權人意願，不得向登記機關囑託"
+    ],
+    "answer": 0,
+    "solution": "第15條處理更名或限制登記完成後，才發現申請文件偽造、變造或虛偽不實等情況。這一步應由主管機關囑託不動產登記機關塗銷該更名或限制登記，並非原申請尚未完成時直接駁回的同一階段。",
+    "explanation": "第15條處理更名或限制登記完成後，才發現申請文件偽造、變造或虛偽不實等情況。這一步應由主管機關囑託不動產登記機關塗銷該更名或限制登記，並非原申請尚未完成時直接駁回的同一階段。",
+    "optionExplanations": [
+      "正確：對已發生的登記採法定塗銷途徑。",
+      "法律對完成後始發現仍有規定。",
+      "搬遷與塗銷登記無法互換。",
+      "條文明定向登記機關囑託。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "宗教團體以自然人名義登記不動產處理暫行條例（111年6月8日華總一義字第11100048101號令制定公布，依第16條及中央法規標準法第13條於111年6月10日發生效力；115年6月8日華總一義字第11500054041號令修正第5條，115年6月10日發生效力，官方公告收件至117年6月9日）",
+    "explanationSources": [
+      {
+        "title": "宗教團體以自然人名義登記不動產處理暫行條例第15條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060137&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3731",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3731,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜材料取樣與標段",
+    "question": "電弧積層鋼拉伸小試片的掃描截面面積在 90 到 115 mm² 變化。試驗圖若明定全程用參考面積 100 mm² 表示工程應力，載力 15 kN 時應標多少？",
+    "options": [
+      "167 MPa",
+      "150 MPa",
+      "15 MPa",
+      "130 MPa"
+    ],
+    "answer": 1,
+    "solution": "工程應力的報表值取實測外力除以題指定的原始參考面積。十五千牛頓須換為一萬五千牛頓，除以一百平方毫米便是一百五十兆帕。用最小或最大掃描截面計算會得到另一種名義應力，本題未採這些分母。",
+    "explanation": "工程應力的報表值取實測外力除以題指定的原始參考面積。十五千牛頓須換為一萬五千牛頓，除以一百平方毫米便是一百五十兆帕。用最小或最大掃描截面計算會得到另一種名義應力，本題未採這些分母。",
+    "optionExplanations": [
+      "將不同的最小掃描面積用作分母",
+      "正確：使用題指定的一百平方毫米",
+      "直接把力的數字改成應力單位",
+      "改使用最大掃描面積，基準不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE 原始研究：電弧積層鋼管柱整件反應研究",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0003427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3732",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3732,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜材料取樣與標段",
+    "question": "兩件積層鋼試片的外加拉力相同，都是 18 kN。甲以掃描平均淨面積 120 mm² 報工程應力，乙以未加工外包面積 150 mm² 報。哪句正確？",
+    "options": [
+      "依各原定義為 120 與 150 MPa，甲較小",
+      "依各原定義為 150 與 120 MPa，差不全代表材料差",
+      "兩件差三十兆帕，因此甲材料強度已經高三十兆帕",
+      "兩者壓力相同，工程應力一定一樣"
+    ],
+    "answer": 1,
+    "solution": "用各自採用的面積作分母會得到一百五十與一百二十兆帕。這兩個數字的差至少含有不同分母的作用，不能直接等同材料強度差。若要確立比較基礎，應保留兩種面積的取得方法及試片狀態，必要時重新採一致定義。",
+    "explanation": "用各自採用的面積作分母會得到一百五十與一百二十兆帕。這兩個數字的差至少含有不同分母的作用，不能直接等同材料強度差。若要確立比較基礎，應保留兩種面積的取得方法及試片狀態，必要時重新採一致定義。",
+    "optionExplanations": [
+      "把兩件的面積互換",
+      "正確：分別改用各自的分母，明示比較限制",
+      "不同分母可能造成差值，且此點不一定是強度",
+      "同力於不同分母下不會產生同應力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE 原始研究：電弧積層鋼管柱整件反應研究",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0003427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3733",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3733,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜材料取樣與標段",
+    "question": "同一批積層鋼材切取沿堆疊方向與平行走銲方向的小試片。在某一線彈性比對段，兩組標距均 50 mm；同應力下伸長分別 0.05、0.04 mm。兩組對應的主方向模數之比如何？",
+    "options": [
+      "堆疊方向是走銲方向的 0.20 倍",
+      "堆疊方向是走銲方向的 1.25 倍",
+      "兩方向模數相同，因標距都一樣",
+      "堆疊方向是走銲方向的 0.80 倍"
+    ],
+    "answer": 3,
+    "solution": "因標距相等，工程應變直接隨所量伸長成比例。模數是應力除應變，在兩組應力相同時與量到的伸長為反比。堆疊向的伸長略大，故模數較小；比值應用走銲向的零點零四除以堆疊向的零點零五，得到零點八。",
+    "explanation": "因標距相等，工程應變直接隨所量伸長成比例。模數是應力除應變，在兩組應力相同時與量到的伸長為反比。堆疊向的伸長略大，故模數較小；比值應用走銲向的零點零四除以堆疊向的零點零五，得到零點八。",
+    "optionExplanations": [
+      "將減少的百分比當成剩下的完整比例",
+      "直接用伸長正比，將分子反了",
+      "標距一致但兩次伸長不同",
+      "正確：同應力同標距下用伸長反比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Imperial College London：電弧積層鋼與鋼柱實驗，材料取樣、雷射掃描與數位影像紀錄",
+        "url": "https://spiral.imperial.ac.uk/entities/publication/c13e0abf-09a8-4164-a803-85213277eb6b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3734",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3734,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜材料取樣與標段",
+    "question": "製作積層鋼柱的試驗研究另有一組材料片，作者已標明取片方向與位置。比較新件資料時，何者適合？",
+    "options": [
+      "將一支材料片的數據當成任何方向標準值",
+      "取樣位置有記錄便可刪除尺寸及應變標距",
+      "保留方向及取樣來源，不把單向片當全柱各向資料",
+      "只要外觀有相同層紋，就可省略所有材料試驗"
+    ],
+    "answer": 2,
+    "solution": "材料小片只描述被取樣位置以及某個載入方向的反應。整個積層鋼柱還包含其幾何、實際材料分布與邊界，不能從一份小樣本就換得所有方向的構件資料。應把試片特性與整件力位移資料分別保存，避免超出證據範圍。",
+    "explanation": "材料小片只描述被取樣位置以及某個載入方向的反應。整個積層鋼柱還包含其幾何、實際材料分布與邊界，不能從一份小樣本就換得所有方向的構件資料。應把試片特性與整件力位移資料分別保存，避免超出證據範圍。",
+    "optionExplanations": [
+      "單方向資料不能自動生成其他方向數字",
+      "尺寸及標距仍是資料定義的一環",
+      "正確：取樣位置及方向用於限定材料數據的適用範圍",
+      "外觀相似不證實機械性質一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Imperial College London：電弧積層鋼與鋼柱實驗，材料取樣、雷射掃描與數位影像紀錄",
+        "url": "https://spiral.imperial.ac.uk/entities/publication/c13e0abf-09a8-4164-a803-85213277eb6b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3735",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3735,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜材料取樣與標段",
+    "question": "假想積層鋼拉伸試片長度標距為 40 mm；其工作標段分成長 10 與 30 mm 的兩段，線彈性且同軸拉力，兩區局部應變分別為 350 與 650 με。全標距的平均應變為何？",
+    "options": [
+      "575 με",
+      "650 με",
+      "300 με",
+      "500 με"
+    ],
+    "answer": 0,
+    "solution": "全標距伸長是兩段真實伸長相加。兩段不同長，前段占四分之一，後段占四分之三。將三百五十微應變取四分之一與六百五十微應變取四分之三相加，是五百七十五微應變；平均的權重須依照原標距中各段實際長度。",
+    "explanation": "全標距伸長是兩段真實伸長相加。兩段不同長，前段占四分之一，後段占四分之三。將三百五十微應變取四分之一與六百五十微應變取四分之三相加，是五百七十五微應變；平均的權重須依照原標距中各段實際長度。",
+    "optionExplanations": [
+      "正確：以十與三十毫米做長度權重",
+      "只是局部較大的讀值，不是全距平均",
+      "兩個應變差不等於總標距的結果",
+      "將兩局部應變誤作等權平均"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Imperial College London：電弧積層鋼與鋼柱實驗，材料取樣、雷射掃描與數位影像紀錄",
+        "url": "https://spiral.imperial.ac.uk/entities/publication/c13e0abf-09a8-4164-a803-85213277eb6b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3736",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3736,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜材料取樣與標段",
+    "question": "兩組電弧積層鋼試片一個保留表面起伏，另一個把試驗標段加工成均勻矩形。若要比較伸長數據，最先要記錄的兩項為何？",
+    "options": [
+      "焊道在照片中的顏色與拍攝角度",
+      "實際標距及標段處理狀態",
+      "先把所有伸長以同一倍率改到相同範圍",
+      "裝置外觀及開始實驗的日曆日期"
+    ],
+    "answer": 1,
+    "solution": "工程應變係把標段伸長除原始標距，因此不先知道標距就無法比較毫米讀值。保留或加工表面也會改變測區幾何與報表所用的面積定義。妥善整理兩組試驗先應保留這些受測條件，而不是在資料上事後任意縮放。",
+    "explanation": "工程應變係把標段伸長除原始標距，因此不先知道標距就無法比較毫米讀值。保留或加工表面也會改變測區幾何與報表所用的面積定義。妥善整理兩組試驗先應保留這些受測條件，而不是在資料上事後任意縮放。",
+    "optionExplanations": [
+      "照片外觀不能取代幾何及取值定義",
+      "正確：標距與表面狀態都影響能否作合理對照",
+      "任意調整數字無法建立共同的實驗基準",
+      "時日不是決定預測機械比較的充分條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE 原始研究：電弧積層鋼管柱整件反應研究",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0003427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3737",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3737,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜材料取樣與標段",
+    "question": "某積層鋼試片的軸向應變與另一試片的局部表面應變來自不同標距。研究者稱兩者都是微應變。哪項適當？",
+    "options": [
+      "同單位表示可不看取樣位置而直接代替",
+      "把兩個微應變相加即為全柱變形",
+      "微應變是同一單位，仍須區分位置、方向與標距",
+      "用試片長度名稱可判定錄得的方向完全相同"
+    ],
+    "answer": 2,
+    "solution": "微應變是把無因次的應變縮放顯示，並不說明儀表量了哪一段或哪個方向。局部表面資料與較長標距資料可以同時呈現不同結果而不矛盾。應先查讀值對應的測點、受力方向和量測標距，再做合乎定義的比較。",
+    "explanation": "微應變是把無因次的應變縮放顯示，並不說明儀表量了哪一段或哪個方向。局部表面資料與較長標距資料可以同時呈現不同結果而不矛盾。應先查讀值對應的測點、受力方向和量測標距，再做合乎定義的比較。",
+    "optionExplanations": [
+      "測點與方向不一時未必是同一物理讀數",
+      "應變不是整根柱的直接位移",
+      "正確：同一單位不能代替測量幾何資訊",
+      "長度名稱不會補出缺少的軸向定義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Imperial College London：電弧積層鋼與鋼柱實驗，材料取樣、雷射掃描與數位影像紀錄",
+        "url": "https://spiral.imperial.ac.uk/entities/publication/c13e0abf-09a8-4164-a803-85213277eb6b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3738",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3738,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜材料取樣與標段",
+    "question": "假想積層鋼兩次拉伸量測以同一讀值系統測出總伸長 0.26 mm。甲標距 40 mm，乙 50 mm。若只依各自標距正規化，哪個應變較高？",
+    "options": [
+      "兩件皆 260 με，因伸長量相同",
+      "兩件皆 0.26 με，因儀器讀值一致",
+      "甲 6,500 με，高於乙 5,200 με",
+      "甲 5,200 με，低於乙 6,500 με"
+    ],
+    "answer": 2,
+    "solution": "工程應變取所量伸長除試件相應的原始標距。用同一個零點二六毫米分別除四十與五十，得到千分之六點五和千分之五點二。轉為微應變後成為六千五百及五千兩百，故同伸長但原標距較短者相對變形較大。",
+    "explanation": "工程應變取所量伸長除試件相應的原始標距。用同一個零點二六毫米分別除四十與五十，得到千分之六點五和千分之五點二。轉為微應變後成為六千五百及五千兩百，故同伸長但原標距較短者相對變形較大。",
+    "optionExplanations": [
+      "伸長不是應變，仍須除標距並換單位",
+      "把毫米位移直接當成微應變",
+      "正確：使用不同的分母正確把伸長正規化",
+      "甲乙數值使用了彼此的標距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Imperial College London：電弧積層鋼與鋼柱實驗，材料取樣、雷射掃描與數位影像紀錄",
+        "url": "https://spiral.imperial.ac.uk/entities/publication/c13e0abf-09a8-4164-a803-85213277eb6b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3739",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3739,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜掃描參考與幾何差",
+    "question": "假想積層柱的掃描中心線在底、中、頂分別記 +1.0、+5.5、+3.0 mm。若以兩端連線作基準，中央偏離多少？",
+    "options": [
+      "+1.5 mm",
+      "+4.5 mm",
+      "+5.5 mm",
+      "+3.5 mm"
+    ],
+    "answer": 3,
+    "solution": "底與頂的位置值不是零，故以這兩端形成的直線作基準時，其中點等於一與三的平均，即正二毫米。中央實際中心座標正五點五減去此基準值，得到正三點五毫米。原始中央位置保留了整體平移及兩端傾斜，不能直接當初始彎曲。",
+    "explanation": "底與頂的位置值不是零，故以這兩端形成的直線作基準時，其中點等於一與三的平均，即正二毫米。中央實際中心座標正五點五減去此基準值，得到正三點五毫米。原始中央位置保留了整體平移及兩端傾斜，不能直接當初始彎曲。",
+    "optionExplanations": [
+      "直接扣兩端和而不是中央平均",
+      "只扣掉底端而未依兩端建立基準",
+      "當成原始中央位置而未扣直線",
+      "正確：中央量值扣掉兩端線性插值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Imperial College London：電弧積層鋼與鋼柱實驗，材料取樣、雷射掃描與數位影像紀錄",
+        "url": "https://spiral.imperial.ac.uk/entities/publication/c13e0abf-09a8-4164-a803-85213277eb6b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3740",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3740,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜掃描參考與幾何差",
+    "question": "假想掃描積層鋼板的五條等寬截面測線給厚度 4、4、5、6、8 mm，其中最外兩條各只代表半格，其餘各代表一整格。以測線的代表寬度做厚度平均，為何？",
+    "options": [
+      "5.25 mm",
+      "6.75 mm",
+      "5.00 mm",
+      "5.40 mm"
+    ],
+    "answer": 0,
+    "solution": "先把邊界兩條測線各配一半權重，再把內部三條各配一份。厚度加權總和為二加四加五加六加四，共二十一；權重總和為四。以二十一除四得五點二五毫米。不加權的數字會以較大比例計入端點，不能替代配寬的平均。",
+    "explanation": "先把邊界兩條測線各配一半權重，再把內部三條各配一份。厚度加權總和為二加四加五加六加四，共二十一；權重總和為四。以二十一除四得五點二五毫米。不加權的數字會以較大比例計入端點，不能替代配寬的平均。",
+    "optionExplanations": [
+      "正確：依各測線代表區段做加權並除總權重",
+      "把五讀值總和除以四卻沒有按半格加權",
+      "沒有保留較大端點厚度的半格貢獻",
+      "五讀值無權平均為五點四，但不是題定值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Imperial College London：電弧積層鋼與鋼柱實驗，材料取樣、雷射掃描與數位影像紀錄",
+        "url": "https://spiral.imperial.ac.uk/entities/publication/c13e0abf-09a8-4164-a803-85213277eb6b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3741",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3741,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜掃描參考與幾何差",
+    "question": "掃描一根積層柱的理想外輪廓時，甲從柱體兩端估中心軸，乙以柱中央一小片表面相鄰波紋取圓滑半徑。哪個數字適合直接當作初始全柱不直度？",
+    "options": [
+      "中央表面波紋一個半徑即可代替全柱中心線",
+      "把全柱中心偏離與表面波紋相加必得精確值",
+      "用同一個掃描儀就可交換兩類幾何值",
+      "兩端參考的中心線偏離量，且要覆蓋全柱測區"
+    ],
+    "answer": 3,
+    "solution": "初始全柱不直度是沿柱長比較中心線和整體參考軸的差，局部表面的小波紋是另一類空間尺度。用完整中心線及指定參考能描述所問量，局部表面特徵可另記但不足以推回整根柱的外形，更不應把不同尺度硬加成同一指標。",
+    "explanation": "初始全柱不直度是沿柱長比較中心線和整體參考軸的差，局部表面的小波紋是另一類空間尺度。用完整中心線及指定參考能描述所問量，局部表面特徵可另記但不足以推回整根柱的外形，更不應把不同尺度硬加成同一指標。",
+    "optionExplanations": [
+      "局部表面幾何無法代表中心線的整體偏離",
+      "兩種不規則要各有定義再比較",
+      "儀器相同不代表取到相同量",
+      "正確：全柱線形需同一參考與完整測區"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Imperial College London：電弧積層鋼與鋼柱實驗，材料取樣、雷射掃描與數位影像紀錄",
+        "url": "https://spiral.imperial.ac.uk/entities/publication/c13e0abf-09a8-4164-a803-85213277eb6b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3742",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3742,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜掃描參考與幾何差",
+    "question": "某空管柱試驗讀測軸線偏移。原始時中點相對左、右端連線偏 +1.4 mm；施力後仍用各時點兩端連線，中點偏 +3.5 mm。只能報哪個量？",
+    "options": [
+      "施力後的偏離增量為 +3.5 mm",
+      "偏離增量必等於柱頭絕對位移",
+      "兩時點的相對偏離增量為 +2.1 mm",
+      "施力後的偏離增量為 +4.9 mm"
+    ],
+    "answer": 2,
+    "solution": "兩時點的列值都有自己的端線，因而描述的是該時點相對端線的形狀。可用後讀值正三點五扣起始正一點四，取得相對偏離增加正兩點一毫米。這個結果沒有包含柱頭相對地面的純平移，也未記錄柱端的任何絕對位移。",
+    "explanation": "兩時點的列值都有自己的端線，因而描述的是該時點相對端線的形狀。可用後讀值正三點五扣起始正一點四，取得相對偏離增加正兩點一毫米。這個結果沒有包含柱頭相對地面的純平移，也未記錄柱端的任何絕對位移。",
+    "optionExplanations": [
+      "後一點的總偏離不是所問增量",
+      "兩端相對線形不是柱頭對固定基準的位移",
+      "正確：先區分原始形狀，再使用同一定義取差",
+      "誤將同向初始偏離加入變化量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE 原始研究：電弧積層鋼管柱整件反應研究",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0003427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3743",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3743,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜掃描參考與幾何差",
+    "question": "兩組積層柱的影像變形紀錄，一組有側向變位、一組只有軸向壓縮。欲比較含側向彎曲的反應，最適當的處理為何？",
+    "options": [
+      "只有一組有側向，就把它填到兩組記錄",
+      "僅視軸向力大小即可確定整個側向曲線",
+      "將兩組的軸向縮短量直接當側向變位",
+      "先取得對應側向資料，或保留其中一組未知"
+    ],
+    "answer": 3,
+    "solution": "軸向壓縮和側向位移是不同方向的運動。即使外力以軸向施加，初始線形與邊界可能使柱產生彎曲；但這不能由一組的軸向記錄直接定位完整側向形狀。缺測應標記，若採模型估算，也應和實測紀錄分開呈現。",
+    "explanation": "軸向壓縮和側向位移是不同方向的運動。即使外力以軸向施加，初始線形與邊界可能使柱產生彎曲；但這不能由一組的軸向記錄直接定位完整側向形狀。缺測應標記，若採模型估算，也應和實測紀錄分開呈現。",
+    "optionExplanations": [
+      "另一件的量測不能當未測件資料",
+      "力量一個數值不足以決定整個空間曲線",
+      "軸向不能不經模型轉成側向讀值",
+      "正確：尊重各組有無獨立量測的證據差別"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE 原始研究：電弧積層鋼管柱整件反應研究",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0003427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3744",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3744,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜掃描參考與幾何差",
+    "question": "理想積層柱的觀測基線先以零力時向東為正。感測軟體改為向西為正，且未改儀器位置。原來記 +2.3 mm 的同一運動在新記號如何？",
+    "options": [
+      "−2.3 mm，物理運動仍朝東",
+      "−2.3 mm，物理運動也改向西",
+      "+4.6 mm，因改變方向後應倍增",
+      "+2.3 mm，物理運動必改向西"
+    ],
+    "answer": 0,
+    "solution": "重新設定正軸會反轉同一向量在該軸上的數值記號，但不會改變試件在現實中的移動。原本朝東二點三毫米，西方為新正向後，朝東對應負二點三。要比對不同圖表先將方向標籤和數值一併核對，而不是改寫實際動向。",
+    "explanation": "重新設定正軸會反轉同一向量在該軸上的數值記號，但不會改變試件在現實中的移動。原本朝東二點三毫米，西方為新正向後，朝東對應負二點三。要比對不同圖表先將方向標籤和數值一併核對，而不是改寫實際動向。",
+    "optionExplanations": [
+      "正確：反向坐標只反轉數值而不反轉實際移動",
+      "新負向的實際方向仍東",
+      "坐標反向不改變位移大小",
+      "原 + 向東，不能直接當新 + 向西"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE 原始研究：電弧積層鋼管柱整件反應研究",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0003427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3745",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3745,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜掃描參考與幾何差",
+    "question": "積層柱掃描有一部分被夾具遮蔽，軟體依鄰近點補出平滑輪廓。報告哪個標籤合理？",
+    "options": [
+      "曲線平滑可當成材料彈性已測得",
+      "遮蔽區是插補估計，實測覆蓋另列",
+      "有輪廓圖就不必紀錄原掃描遮蔽",
+      "平滑補點即代表該區每點都是真實掃描"
+    ],
+    "answer": 1,
+    "solution": "掃描能直接量測的區域取決於可見範圍，未直接觀測點只可由演算法依假設補點。即使畫成完整曲線，也應區分原始測點、插補區及補值方法。這讓讀者知道哪些幾何量有直接證據，哪些受到模型選擇影響。",
+    "explanation": "掃描能直接量測的區域取決於可見範圍，未直接觀測點只可由演算法依假設補點。即使畫成完整曲線，也應區分原始測點、插補區及補值方法。這讓讀者知道哪些幾何量有直接證據，哪些受到模型選擇影響。",
+    "optionExplanations": [
+      "幾何平滑不會測得材料模數",
+      "正確：保留資料來源及未直接量測的界線",
+      "覆蓋不足會影響資料可信度，不能忽略",
+      "插補數學結果不等於該點有原始量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Imperial College London：電弧積層鋼與鋼柱實驗，材料取樣、雷射掃描與數位影像紀錄",
+        "url": "https://spiral.imperial.ac.uk/entities/publication/c13e0abf-09a8-4164-a803-85213277eb6b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3746",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3746,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜掃描參考與幾何差",
+    "question": "假想同型積層柱的跨中掃描標靶在兩次未加載讀值為 0.8 與 1.2 mm；實驗員取二者平均作初始基準。加載後一讀值為 2.6 mm。依指定基準相減的增量為何？",
+    "options": [
+      "1.6 mm",
+      "1.8 mm",
+      "2.6 mm",
+      "1.4 mm"
+    ],
+    "answer": 0,
+    "solution": "基準取兩個初始讀值的等權平均，即一毫米，不是先選擇較小或較大的紀錄。由二點六毫米減去這個基準得到一點六毫米。這只依題指定的重複讀值平均處理，若兩次初始形狀其實不同，仍須先追查條件原因。",
+    "explanation": "基準取兩個初始讀值的等權平均，即一毫米，不是先選擇較小或較大的紀錄。由二點六毫米減去這個基準得到一點六毫米。這只依題指定的重複讀值平均處理，若兩次初始形狀其實不同，仍須先追查條件原因。",
+    "optionExplanations": [
+      "正確：用題設兩筆平均作為同一初始點",
+      "只扣除較小的初始讀值",
+      "只知後讀值不等於量測增量",
+      "只扣除較大的初始讀值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Imperial College London：電弧積層鋼與鋼柱實驗，材料取樣、雷射掃描與數位影像紀錄",
+        "url": "https://spiral.imperial.ac.uk/entities/publication/c13e0abf-09a8-4164-a803-85213277eb6b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3747",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3747,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜構件對照及量測邊界",
+    "question": "假想積層鋼構件試驗甲質量 20 kg，指定觀測點力量 80 kN；乙質量 25 kg，該點力量 90 kN。用各自測試點的力除試片質量時哪項正確？",
+    "options": [
+      "乙比值必較大，因 90 kN 大於 80 kN",
+      "甲 4.0、乙 3.6 kN/kg，甲的比值較高",
+      "兩件比值相等，因乙的質量和力量都高",
+      "甲 3.2、乙 4.5 kN/kg，乙的比值較高"
+    ],
+    "answer": 1,
+    "solution": "題目要的是指定點的承載讀值相對樣本質量，不是絕對力量排序。甲八十除二十等於四，乙九十除二十五等於三點六。不宜把量到的單一點相對質量比當成材料通用強度或任意截面條件的效率，除非試驗所指具體點可比。",
+    "explanation": "題目要的是指定點的承載讀值相對樣本質量，不是絕對力量排序。甲八十除二十等於四，乙九十除二十五等於三點六。不宜把量到的單一點相對質量比當成材料通用強度或任意截面條件的效率，除非試驗所指具體點可比。",
+    "optionExplanations": [
+      "高分子不能保證比值也更高",
+      "正確：各件使用自己的質量分母再排序",
+      "質量與力的增幅不同",
+      "誤用對方試片的質量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Imperial College London：電弧積層鋼與鋼柱實驗，材料取樣、雷射掃描與數位影像紀錄",
+        "url": "https://spiral.imperial.ac.uk/entities/publication/c13e0abf-09a8-4164-a803-85213277eb6b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3748",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3748,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜構件對照及量測邊界",
+    "question": "假想積層鋼材額外受測部分的質量為 2.0 kg、原試驗件為 20 kg；同一統一位移點的反力增加 12 kN。題目要求「按平均每公斤額外質量的力差」報數。",
+    "options": [
+      "6.0 kN/kg",
+      "0.55 kN/kg",
+      "24 kN·kg",
+      "0.60 kN/kg"
+    ],
+    "answer": 0,
+    "solution": "比較採增量定義時，分子是兩件在指定可比較位移點的力差，分母是額外試件部分的質量差，而不是整件總重。十二除以兩公斤為六千牛頓每公斤。這只說明實驗中兩試體按該點正規化的結果，不推出可普遍套用的材性。",
+    "explanation": "比較採增量定義時，分子是兩件在指定可比較位移點的力差，分母是額外試件部分的質量差，而不是整件總重。十二除以兩公斤為六千牛頓每公斤。這只說明實驗中兩試體按該點正規化的結果，不推出可普遍套用的材性。",
+    "optionExplanations": [
+      "正確：除以新增質量而非整件重量",
+      "以兩部分合計的整件總質量代替新增量",
+      "將兩量相乘，量綱不符合題目",
+      "用原試件總質量當分母"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Imperial College London：電弧積層鋼與鋼柱實驗，材料取樣、雷射掃描與數位影像紀錄",
+        "url": "https://spiral.imperial.ac.uk/entities/publication/c13e0abf-09a8-4164-a803-85213277eb6b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3749",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3749,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜構件對照及量測邊界",
+    "question": "積層鋼柱的實驗同時有小試片拉伸曲線與柱體壓縮曲線。欲敘述「柱體的整體承力行為」，何者合理？",
+    "options": [
+      "只採小試片拉伸峰值，直接當柱體的力量",
+      "優先使用柱體試驗，材料片用於了解材料局部性質",
+      "單一柱負重曲線已量得材料各方向拉伸性質",
+      "小試片與柱的曲線都用力值可互相替代"
+    ],
+    "answer": 1,
+    "solution": "小試片拉伸與完整柱體壓縮有不同的物理尺度、施力方式及支承。材料資料可用來建立模型的材料資訊，但整件曲線也含幾何、初始形狀和實驗邊界。要作整體承力聲明，不宜用一條材料片曲線直接代替。",
+    "explanation": "小試片拉伸與完整柱體壓縮有不同的物理尺度、施力方式及支承。材料資料可用來建立模型的材料資訊，但整件曲線也含幾何、初始形狀和實驗邊界。要作整體承力聲明，不宜用一條材料片曲線直接代替。",
+    "optionExplanations": [
+      "力峰值對應的試件尺度和邊界不同",
+      "正確：整件反應由完整構件的試驗支撐",
+      "整件壓縮曲線不會單獨重建所有材向",
+      "同一單位並不等於同一被測物理系統"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Imperial College London：電弧積層鋼與鋼柱實驗，材料取樣、雷射掃描與數位影像紀錄",
+        "url": "https://spiral.imperial.ac.uk/entities/publication/c13e0abf-09a8-4164-a803-85213277eb6b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3750",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3750,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜構件對照及量測邊界",
+    "question": "假想同根積層鋼柱左右兩個軸向量錶，相隔固定距離，第二錶和第一錶方向一致。左端縮短 2.4 mm、右端縮短 3.6 mm。課堂只求兩錶平均縮短及其差，何者正確？",
+    "options": [
+      "平均 3.0 mm，差 6.0 mm",
+      "平均 6.0 mm，差 1.2 mm",
+      "平均 0.6 mm，差 3.0 mm",
+      "平均 3.0 mm，右減左 1.2 mm"
+    ],
+    "answer": 3,
+    "solution": "兩個縮短讀值須先各自保留同一正方向，再依兩種不同統計定義計算。平均將兩數相加後除二得到三毫米，右減左是三點六減二點四等於一點二毫米。這只是兩支表的摘要，不足以描述所有截面的位置與變形。",
+    "explanation": "兩個縮短讀值須先各自保留同一正方向，再依兩種不同統計定義計算。平均將兩數相加後除二得到三毫米，右減左是三點六減二點四等於一點二毫米。這只是兩支表的摘要，不足以描述所有截面的位置與變形。",
+    "optionExplanations": [
+      "六是兩數總和而非差",
+      "兩數的和不是平均",
+      "半差和平均的定義不應混放",
+      "正確：平均及差分別使用不同算式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE 原始研究：電弧積層鋼管柱整件反應研究",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0003427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3751",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3751,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜構件對照及量測邊界",
+    "question": "某理想積層鋼柱用攝影測點定應變，同一支試驗機的全程推進 1.8 mm，標段實測縮短 1.2 mm。若試驗設置中只有標段與標段外的位移分量相加，標段外位移為何？",
+    "options": [
+      "0.6 mm",
+      "3.0 mm",
+      "1.8 mm",
+      "1.2 mm"
+    ],
+    "answer": 0,
+    "solution": "推進量是所指定兩部分移動之總和，因此可從全程的一點八毫米扣除標段直接量到的一點二毫米，留下零點六毫米。該差只代表所定義的標段之外總移動，未提供外區各處究竟是裝置、端部或材料造成的單獨讀值。",
+    "explanation": "推進量是所指定兩部分移動之總和，因此可從全程的一點八毫米扣除標段直接量到的一點二毫米，留下零點六毫米。該差只代表所定義的標段之外總移動，未提供外區各處究竟是裝置、端部或材料造成的單獨讀值。",
+    "optionExplanations": [
+      "正確：由總推進扣除標段縮短",
+      "錯把已含標段的總和再加入標段",
+      "此為兩部分的全程總和",
+      "此為標段已量到的變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE 原始研究：電弧積層鋼管柱整件反應研究",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0003427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3752",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3752,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜構件對照及量測邊界",
+    "question": "積層柱實驗計畫中，試驗重量變化和剛度變化各有表列。當摘要說某項「上升兩成」，哪項應先補充？",
+    "options": [
+      "只要是百分比就可以同時表示重量與剛度",
+      "補產品照片即可確認上升的是哪一個量",
+      "說明哪個物理量及使用哪件作比例基準",
+      "把百分比換成百分點就可以不提基準值"
+    ],
+    "answer": 2,
+    "solution": "相對上升比例是某物理量的增量除以基準，需明確知道比較前後是指哪兩組數以及哪個量。重量和整體剛度都有可能計算百分比，但意義不同。沒有清楚的分子分母，就不能以百分比的格式自行猜是哪一項結果。",
+    "explanation": "相對上升比例是某物理量的增量除以基準，需明確知道比較前後是指哪兩組數以及哪個量。重量和整體剛度都有可能計算百分比，但意義不同。沒有清楚的分子分母，就不能以百分比的格式自行猜是哪一項結果。",
+    "optionExplanations": [
+      "不同物理量各自都可以算比例但不能混",
+      "外觀不能復原原先報告的算式",
+      "正確：物理量與參考分母是計算的必要資料",
+      "把百分數換字樣不會交代缺少的基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Imperial College London：電弧積層鋼與鋼柱實驗，材料取樣、雷射掃描與數位影像紀錄",
+        "url": "https://spiral.imperial.ac.uk/entities/publication/c13e0abf-09a8-4164-a803-85213277eb6b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3753",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3753,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜構件對照及量測邊界",
+    "question": "理想積層鋼柱某次載入在相同時刻記錄壓縮力 30 kN、位移 2 mm。若另一輪報告用這個力搭配較晚時刻 3 mm 的位移建立點剛度，主要問題是什麼？",
+    "options": [
+      "較晚記錄的位移總是應優先用於配較早的力",
+      "可把兩位移相加強制算一個共同分母",
+      "不應配對不同狀態，應取同一載入時刻的兩量",
+      "兩資料來自同一試件，所以配在任一時刻都可以"
+    ],
+    "answer": 2,
+    "solution": "荷重和變位需要共同描述試件在某一狀態下的反應。兩個量不屬於同一時刻時，從其除法得到的數字可能不對應原實驗的任一狀態。比較應保留同步配對與資料時間，若有持力階也須用同一時窗或明確指定讀點。",
+    "explanation": "荷重和變位需要共同描述試件在某一狀態下的反應。兩個量不屬於同一時刻時，從其除法得到的數字可能不對應原實驗的任一狀態。比較應保留同步配對與資料時間，若有持力階也須用同一時窗或明確指定讀點。",
+    "optionExplanations": [
+      "較晚不代表和先前的力處於相同狀態",
+      "任意相加不能改善曲線的同步性",
+      "正確：一個曲線點須由相應時間的兩個量構成",
+      "同一試件仍可能有改變中的反應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Imperial College London：電弧積層鋼與鋼柱實驗，材料取樣、雷射掃描與數位影像紀錄",
+        "url": "https://spiral.imperial.ac.uk/entities/publication/c13e0abf-09a8-4164-a803-85213277eb6b"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3754",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3754,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "電弧積層鋼構件試驗｜構件對照及量測邊界",
+    "question": "某積層鋼構件研究以同一批次的特定截面及邊界做少量完整量測。想引述另一製程或尺寸，最可取的是哪一項？",
+    "options": [
+      "只要同用積層鋼即可直接共用各力值",
+      "將原曲線按兩試件重量比縮放即保證正確",
+      "試件同為管狀便可忽略支點及初始形狀",
+      "保留案例結論只對應原試驗，再驗證新件的適用性"
+    ],
+    "answer": 3,
+    "solution": "構件試驗的結果與截面、材料區域配置、支承狀態和實驗載入都有關。少量試件提供的是這些條件下的行為證據，不會自動決定某個不同尺寸、不同製程產品的力量及位移。若要比較應列共通與未知條件，再取得可追溯的對照。",
+    "explanation": "構件試驗的結果與截面、材料區域配置、支承狀態和實驗載入都有關。少量試件提供的是這些條件下的行為證據，不會自動決定某個不同尺寸、不同製程產品的力量及位移。若要比較應列共通與未知條件，再取得可追溯的對照。",
+    "optionExplanations": [
+      "同類製造名稱不代表所有物性和幾何同一",
+      "僅依重量比沒有力學相似關係的保證",
+      "同樣外形仍可有不同邊界與線形",
+      "正確：限定既有來源的適用範圍並用新資料補證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASCE 原始研究：電弧積層鋼管柱整件反應研究",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0003427"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
