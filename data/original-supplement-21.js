@@ -7507,5 +7507,3801 @@ if (typeof originalBank !== "undefined" && originalBank.length === 15641) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4412",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4412,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：門框端部節點",
+    "question": "室內門樣板指定側套線採 1644，角部使用獨立 Bullseye 飾塊。木作班長看見原來無角塊的切料表仍要求門楣套線兩端斜切。哪種更正符合這次節點？",
+    "options": [
+      "套線端正切，分別碰接角塊",
+      "套線端斜切，露出角塊背凹",
+      "套線端正切，前後交疊於塊前",
+      "套線端斜切，兩條先接再覆塊"
+    ],
+    "answer": 0,
+    "solution": "角塊在立面上占有原本兩條套線交會的位置，橫料與直料分別到達相應的方形塊邊。不需兩條木線先拼成斜角，也不可把塊當成遮蓋既有斜接的薄片。放樣時應依已定位的塊邊重取淨長，並試拼確認端口沒有張縫。",
+    "explanation": "角塊在立面上占有原本兩條套線交會的位置，橫料與直料分別到達相應的方形塊邊。不需兩條木線先拼成斜角，也不可把塊當成遮蓋既有斜接的薄片。放樣時應依已定位的塊邊重取淨長，並試拼確認端口沒有張縫。",
+    "optionExplanations": [
+      "正確：獨立轉接塊取代兩條套線直接斜接",
+      "露背凹不是正規的套線端部界面",
+      "線條覆蓋在塊面不等於邊緣對接",
+      "預先斜接未保留角塊所占空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ornamental Mouldings 1644 套線",
+        "url": "https://ornamental.com/unfinished-poplar-1644-casing-7/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4413",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4413,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：門腳與踢腳剖面",
+    "question": "同一牆面基準下，側套線突出 13 mm，堆疊踢腳突出 21 mm，門腳塊突出 27 mm。樣板希望兩條線都收在門腳塊內、不冒出塊面。下列哪項剖面判讀正確？",
+    "options": [
+      "兩條線均可收頭；側套線只退 6 mm",
+      "僅踢腳可收頭；側套線比塊面突出 8 mm",
+      "兩條線均可收頭；較厚踢腳仍退 6 mm",
+      "僅側套線可收頭；踢腳比塊面突出 6 mm"
+    ],
+    "answer": 2,
+    "solution": "比較進退須讓三件飾件共享同一背面基準。門腳塊比踢腳再往前六毫米，比側套線再往前十四毫米，因此兩者都能在平面上退於塊面。這只是剖面深度判斷，還應另試拼接觸面的高度、寬度及木線造型，不能以突出量代替全部驗收。",
+    "explanation": "比較進退須讓三件飾件共享同一背面基準。門腳塊比踢腳再往前六毫米，比側套線再往前十四毫米，因此兩者都能在平面上退於塊面。這只是剖面深度判斷，還應另試拼接觸面的高度、寬度及木線造型，不能以突出量代替全部驗收。",
+    "optionExplanations": [
+      "側套線與塊面相差十四毫米",
+      "八毫米是兩條線之差不是塊的退量",
+      "正確：門腳塊比兩種線都突出",
+      "把踢腳相對塊面的進退方向顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ornamental Mouldings 松木 742 門腳塊",
+        "url": "https://ornamental.com/unfinished-pine-742-block-6-1-2/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4414",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4414,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：套線修繕件厚度",
+    "question": "乾區既有門樣以 1644 木套線標準剖面作底，採購拿來同為 4 吋寬、7 呎長的 OML19。若背面貼同一底平面，替代件最大的直接差別為何？",
+    "options": [
+      "標示厚度多 1/2 吋，接縫只是底平面有差",
+      "標示厚度少 1/4 吋，只要調整厚度即相同",
+      "標示厚度完全相同，只須核對名義長度",
+      "標示厚度多 1/4 吋，不能以同寬同長判為同剖面"
+    ],
+    "answer": 3,
+    "solution": "原廠產品資料列兩支套線同為四吋乘七呎，但原樣的名義厚度為二分之一吋，替代候選為四分之三吋。背面在同一平面時，面層端口可能出現四分之一吋的深度變化，而且兩者造型語彙也不相同。驗收不應用平面外廓相同取代剖面確認。",
+    "explanation": "原廠產品資料列兩支套線同為四吋乘七呎，但原樣的名義厚度為二分之一吋，替代候選為四分之三吋。背面在同一平面時，面層端口可能出現四分之一吋的深度變化，而且兩者造型語彙也不相同。驗收不應用平面外廓相同取代剖面確認。",
+    "optionExplanations": [
+      "厚度差不是二分之一吋",
+      "厚度改變方向顛倒且造型仍待確認",
+      "只核對長度漏掉兩個剖面特徵",
+      "正確：計算四分之三減二分之一與資料一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ornamental Mouldings 1644 套線",
+        "url": "https://ornamental.com/unfinished-poplar-1644-casing-7/"
+      },
+      {
+        "title": "Ornamental Mouldings OML19 套線",
+        "url": "https://ornamental.com/unfinished-poplar-oml19-casing-7/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4415",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4415,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：裝飾留邊放樣",
+    "question": "門頭使用 4-1/2 吋方角塊，4 吋平剖面寬套線要求置於角塊正中。兩側的均等露邊標註應填多少？",
+    "options": [
+      "每側 1/8 吋",
+      "每側 3/8 吋",
+      "每側 1/4 吋",
+      "每側 1/2 吋"
+    ],
+    "answer": 2,
+    "solution": "角塊寬度先扣掉套線占據的四吋，剩餘的是左右兩側合計的二分之一吋。因為題目限定套線中心線對準角塊中心，總剩餘長度應平分，每側四分之一吋。若圖示改成一側齊邊，餘量會集中在另一側，因此不能在未確定基準前直接套用此數。",
+    "explanation": "角塊寬度先扣掉套線占據的四吋，剩餘的是左右兩側合計的二分之一吋。因為題目限定套線中心線對準角塊中心，總剩餘長度應平分，每側四分之一吋。若圖示改成一側齊邊，餘量會集中在另一側，因此不能在未確定基準前直接套用此數。",
+    "optionExplanations": [
+      "再將已平分的結果多除一次",
+      "兩側合計成四分之三吋會超出餘量",
+      "正確：寬差二分之一吋分給兩側",
+      "把兩側合計餘量算成每側餘量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ornamental Mouldings 1644 套線",
+        "url": "https://ornamental.com/unfinished-poplar-1644-casing-7/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4416",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4416,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：完成面標高傳遞",
+    "question": "左右門腳塊頂緣要同一水平。右側完成地坪比左側高 3 mm，兩件門腳塊均 165 mm 高、要靠地安裝，且本樣板允許修切無花紋底端。怎麼做才能使塊頂仍同高且貼地？",
+    "options": [
+      "左塊頂端修去 3 mm，保持底端外廓",
+      "右塊墊高 3 mm，保持原件外廓",
+      "左塊底端修去 3 mm，保留上端造型",
+      "右塊底端修去 3 mm，保留上端造型"
+    ],
+    "answer": 3,
+    "solution": "兩件原高度一樣，直接各自靠地時較高地坪側的塊頂也會高三毫米。應使右塊高度減為一百六十二毫米，再以右側較高的地面為起點，兩頂才會同高。已允許修底且上端造型須保留，不能靠抬高另一件留下離地縫來冒充兩項均滿足。",
+    "explanation": "兩件原高度一樣，直接各自靠地時較高地坪側的塊頂也會高三毫米。應使右塊高度減為一百六十二毫米，再以右側較高的地面為起點，兩頂才會同高。已允許修底且上端造型須保留，不能靠抬高另一件留下離地縫來冒充兩項均滿足。",
+    "optionExplanations": [
+      "左件頂端下降與所需方向相反",
+      "右側再墊會增加頂高並失去貼地",
+      "縮短原本較低的一側會擴大高差",
+      "正確：局部高度減量抵銷地坪標高增量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ornamental Mouldings 松木 742 門腳塊",
+        "url": "https://ornamental.com/unfinished-pine-742-block-6-1-2/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4417",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4417,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：放樣定位覆核",
+    "question": "普通房門的塊件因牆邊收口要用左右手不同的定位線。哪份開工前樣板紀錄最能確認每塊裝回試拼的位置沒有互換？",
+    "options": [
+      "將兩塊重疊比厚，取其中一塊畫公用線",
+      "用門框外總寬，只在兩塊上標製造批號",
+      "按左右實位試排，將定位輪廓標在底面",
+      "用門扇中心代替兩塊邊線，留待帶膠調整"
+    ],
+    "answer": 2,
+    "solution": "先按每塊實際安裝位置試排，是為了把飾面、套線邊和底面彼此的關係轉成現場可重現的記號。兩側條件既然不完全相同，就不應將一側的線複製到另一側。依工法在試排後描記塊邊，才能在回裝時對線，而批號主要用來追溯物料。",
+    "explanation": "先按每塊實際安裝位置試排，是為了把飾面、套線邊和底面彼此的關係轉成現場可重現的記號。兩側條件既然不完全相同，就不應將一側的線複製到另一側。依工法在試排後描記塊邊，才能在回裝時對線，而批號主要用來追溯物料。",
+    "optionExplanations": [
+      "同厚或可重疊不能代表局部收邊相同",
+      "批號無法記錄各飾塊在牆面的落點",
+      "正確：把已核對的各件輪廓留在原施工位置",
+      "中心線不能代替各塊輪廓或留邊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "House of Fara 角塊及門腳塊安裝說明",
+        "url": "https://images.thdstatic.com/catalog/pdfImages/cc/cca7517c-e65a-425f-90e0-4a06c1dd1303.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4418",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4418,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：窗角與門腳零件辨識",
+    "question": "886 系列方塊與配套殖民式長方裝飾塊一起入場，標籤脫落。對照原廠用途，哪一方式可先把窗周四角和門側地腳的零件分開？",
+    "options": [
+      "窗底兩角找高形過渡塊；其餘一律不需角塊",
+      "窗套頂角找方塊；窗底改用與門腳同型的長塊",
+      "窗套角找高形過渡塊；門地腳找方形同心紋飾塊",
+      "窗套角找方形同心紋飾塊；門地腳找高形過渡塊"
+    ],
+    "answer": 3,
+    "solution": "方形同心紋角塊可在門框上角或窗套的四角組成飾面節點；高形門腳塊則在門側套線落地處把踢腳和門側木線分開收口。兩者都能具有裝飾效果，但形狀與預定相接的組件不同。按原廠用途分組以後，再核對批次、尺寸和實際表面。",
+    "explanation": "方形同心紋角塊可在門框上角或窗套的四角組成飾面節點；高形門腳塊則在門側套線落地處把踢腳和門側木線分開收口。兩者都能具有裝飾效果，但形狀與預定相接的組件不同。按原廠用途分組以後，再核對批次、尺寸和實際表面。",
+    "optionExplanations": [
+      "窗底角不是地面踢腳交接位置",
+      "原廠窗角配置不限於頂部兩角",
+      "把窗角及地腳兩種部件的作用互換",
+      "正確：分法同時符合窗套及地腳兩個用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ornamental Mouldings 886 門頭角塊與門腳塊搭配",
+        "url": "https://ornamental.com/unfinished-poplar-886-block-3-1-4/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4419",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4419,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：門腳高度兩型選配",
+    "question": "同採 886C 角塊的門框有兩種踢腳高度，設計要求整個踢腳端面均被門腳塊承接。高區踢腳 7 吋，候選門腳塊中何者符合原廠對高踢腳的配套方向且高度足夠？",
+    "options": [
+      "選 8 吋高 889PBWHW，再試拼剖面",
+      "選 6-1/2 吋高 888PBWHW，再試拼剖面",
+      "選 3-1/4 吋高 886C，再試拼剖面",
+      "選 7 吋高側套線末段，再試拼剖面"
+    ],
+    "answer": 0,
+    "solution": "原廠將較高踢腳的搭配選項列為八吋高的門腳塊。當題目只先篩選高度，八吋可以包住七吋高的踢腳端部，而六吋半會讓踢腳高出半吋。正式盤點仍要分別確認寬度、深度及收口線，不能把高件的適用分類延伸成任何剖面都一定適用。",
+    "explanation": "原廠將較高踢腳的搭配選項列為八吋高的門腳塊。當題目只先篩選高度，八吋可以包住七吋高的踢腳端部，而六吋半會讓踢腳高出半吋。正式盤點仍要分別確認寬度、深度及收口線，不能把高件的適用分類延伸成任何剖面都一定適用。",
+    "optionExplanations": [
+      "正確：八吋達到題設的端部高度並屬配套",
+      "六吋半不足以涵蓋七吋端面",
+      "方塊為窗角或門頭部件且高度不足",
+      "側套線末段不是專門的原廠門腳配套"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ornamental Mouldings 886 門頭角塊與門腳塊搭配",
+        "url": "https://ornamental.com/unfinished-poplar-886-block-3-1-4/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4420",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4420,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：白橡木與預底漆",
+    "question": "木作留樣板要求門腳件最後仍清楚看見天然白橡木紋，送審同時附了 Ekena Americraft 白橡木與 Endurathane Medway 預底漆件。哪項材料判讀有據？",
+    "options": [
+      "以兩件都可剪裁為由共用同一材料留樣",
+      "以兩件都有造型為由共用透明飾面簽樣",
+      "以白橡木可染色實木件做透明飾面打樣",
+      "以 Medway 出廠底漆層直接作天然木紋樣"
+    ],
+    "answer": 2,
+    "solution": "白橡木款發佈資料明列實木和可染色等級，具備做保留真實木理打樣的材料前提；仍須經實際樣板確認成色。Medway 是另一種已做底漆的成型裝飾件，外形也有造型但不能替代指定實木的自然紋理。幾何加工的能力與飾面材料判定是不同事項。",
+    "explanation": "白橡木款發佈資料明列實木和可染色等級，具備做保留真實木理打樣的材料前提；仍須經實際樣板確認成色。Medway 是另一種已做底漆的成型裝飾件，外形也有造型但不能替代指定實木的自然紋理。幾何加工的能力與飾面材料判定是不同事項。",
+    "optionExplanations": [
+      "可否剪裁不構成材料等同性",
+      "有造型與是否保留木紋無因果關係",
+      "正確：符合實木材質及透明木理的試樣需求",
+      "預上底漆不是天然白橡木的證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena Millwork 白橡木傳統門腳塊",
+        "url": "https://www.ekenamillwork.com/Ekena-Millwork-Moulding-Trim-PB05X07X01TR5WO"
+      },
+      {
+        "title": "Ekena Millwork Medway 造型門腳塊",
+        "url": "https://www.ekenamillwork.com/Ekena-Millwork-Moulding-Trim-PB05X08X01ME"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4421",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4421,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：門腳件最大平面厚度",
+    "question": "白橡木 Ekena 門腳塊標稱突出 1 吋，Medway 標稱 1-1/4 吋。兩件用同一背板定位，旁側造型有一片全高度平行飾面距背板 1-1/8 吋，要求門腳不凸過該面。只按名義最大突出判讀，哪一項正確？",
+    "options": [
+      "兩件均超出，Medway 較接近界面",
+      "Medway 未超出，白橡木件超出",
+      "兩件均未超出，白橡木較接近界面",
+      "白橡木件未超出，Medway 超出"
+    ],
+    "answer": 3,
+    "solution": "必須比較與背板垂直的產品突出量，不是靠門腳件的正立面寬高來判斷。相對給定的界面，一吋少八分之一吋；一又四分之一吋則多八分之一吋。因此名義上只有白橡木件可保留退距，實際核可還須讀產品剖面及確認樣板背基準相同。",
+    "explanation": "必須比較與背板垂直的產品突出量，不是靠門腳件的正立面寬高來判斷。相對給定的界面，一吋少八分之一吋；一又四分之一吋則多八分之一吋。因此名義上只有白橡木件可保留退距，實際核可還須讀產品剖面及確認樣板背基準相同。",
+    "optionExplanations": [
+      "一吋的木件尚有八分之一吋退距",
+      "將兩個產品的突出深度判反",
+      "一又四分之一吋會越過界面",
+      "正確：兩個產品突出值分處界面兩側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena Millwork 白橡木傳統門腳塊",
+        "url": "https://www.ekenamillwork.com/Ekena-Millwork-Moulding-Trim-PB05X07X01TR5WO"
+      },
+      {
+        "title": "Ekena Millwork Medway 造型門腳塊",
+        "url": "https://www.ekenamillwork.com/Ekena-Millwork-Moulding-Trim-PB05X08X01ME"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4422",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4422,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：門腳塊左右斜出牆面",
+    "question": "白橡木腳塊試擺，門側邊貼牆但外側邊浮起，兩邊從正面看均在劃線位置。下列哪項複驗最能確認既有牆面是否造成塊面偏轉？",
+    "options": [
+      "取門腳塊全高及端面留邊，與採購清冊逐項核對",
+      "沿正面再測一次兩邊到門洞的水平距離，核對同寬",
+      "以直尺跨過飾塊背後的牆面測局部平整，再以背面基準試貼",
+      "改取門框四角的兩條對角線，核對整個洞口方正"
+    ],
+    "answer": 2,
+    "solution": "正視放樣可以證明左右邊落於預定圖線，但無法證明背面全貼牆。若一邊浮起，應以跨越該接觸區的直尺檢核牆面平整和凸點，再在同一基準上試貼，必要時也對照塊背是否平直。單量平面投影或整個洞口對角線不會直接定位背後接觸問題。",
+    "explanation": "正視放樣可以證明左右邊落於預定圖線，但無法證明背面全貼牆。若一邊浮起，應以跨越該接觸區的直尺檢核牆面平整和凸點，再在同一基準上試貼，必要時也對照塊背是否平直。單量平面投影或整個洞口對角線不會直接定位背後接觸問題。",
+    "optionExplanations": [
+      "材料長度與端面寬非局部牆面證據",
+      "重測平面留邊不能判斷向外浮起",
+      "正確：測量接觸面而非只確認立面位置",
+      "洞口方正與牆面局部凸起可同時存在"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena Millwork 白橡木傳統門腳塊",
+        "url": "https://www.ekenamillwork.com/Ekena-Millwork-Moulding-Trim-PB05X07X01TR5WO"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4423",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4423,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：補釘孔階段驗收",
+    "question": "依 House of Fara 角塊工法，帶班在填釘孔後的交接註記中寫「填補料剛抹完略高於木面，待乾後續處理」。哪項解讀正確？",
+    "options": [
+      "不待填補乾透，立即上面漆封住凸面",
+      "現階段即判完成，終驗應容許永久凸起",
+      "填補必須仍為濕態時立刻磨到木面以下",
+      "先保留預留量，完全乾後打磨至與飾面齊平"
+    ],
+    "answer": 3,
+    "solution": "說明的略高是考量填料乾燥可能有收縮，不是要求完成時留下高點。完全乾後才應將補處細磨至與周邊表面相連，隨後才是飾面階段。現場應把填孔、乾燥、整平和塗裝分作可辨別的工序，避免以面漆掩飾乾燥前尚未修整的不平。",
+    "explanation": "說明的略高是考量填料乾燥可能有收縮，不是要求完成時留下高點。完全乾後才應將補處細磨至與周邊表面相連，隨後才是飾面階段。現場應把填孔、乾燥、整平和塗裝分作可辨別的工序，避免以面漆掩飾乾燥前尚未修整的不平。",
+    "optionExplanations": [
+      "塗裝不應取代乾燥後整平",
+      "誤把中間狀態當作終驗標準",
+      "濕態磨低既非原廠流程也可能留下凹痕",
+      "正確：保留取量到乾後才確認最終齊平"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "House of Fara 角塊及門腳塊安裝說明",
+        "url": "https://images.thdstatic.com/catalog/pdfImages/cc/cca7517c-e65a-425f-90e0-4a06c1dd1303.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4424",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4424,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：門楣封樣線型方向",
+    "question": "圖上已明示 1644 直槽線型沿套線長向走，在角塊界線前結束。現場拿板橫比後提議將短裁段旋轉九十度，讓角塊旁的長槽轉向跨過套線寬。哪項審查合適？",
+    "options": [
+      "維持長槽平行各自套線長軸，並在角塊邊收終",
+      "兩條套線均把長槽改斜，只需左右一致",
+      "順槽切去角塊表面飾紋以延續全部線型",
+      "允許長槽垂直長軸，角塊被當成延伸面"
+    ],
+    "answer": 0,
+    "solution": "原廠的套線屬長槽造型，題目又指定線槽跟隨每段套線自己的長軸，因此水平件和垂直件應各沿長軸表現。角塊是獨立飾件，允許在它邊上結束而不是要把槽線搬到塊面。樣板應同時呈現線槽方向和件間接縫，不能只看部件寬度。",
+    "explanation": "原廠的套線屬長槽造型，題目又指定線槽跟隨每段套線自己的長軸，因此水平件和垂直件應各沿長軸表現。角塊是獨立飾件，允許在它邊上結束而不是要把槽線搬到塊面。樣板應同時呈現線槽方向和件間接縫，不能只看部件寬度。",
+    "optionExplanations": [
+      "正確：同時符合槽向及圖示收終位置",
+      "左右一致不能補正全部裝反",
+      "切平角塊會破壞獨立裝飾與指定收終",
+      "旋轉後違反所給的長軸方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ornamental Mouldings 1644 套線",
+        "url": "https://ornamental.com/unfinished-poplar-1644-casing-7/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4425",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4425,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：方塊直角定位",
+    "question": "樣板檢核時，套線端口已確認正切，兩塊頭飾的中心都碰到十字定位點。門楣靠其中一塊試拼時，接縫由上到下逐漸張開。要分辨塊件旋轉與套線裁長錯誤，應再看哪一組現象？",
+    "options": [
+      "只把縫的較大端當作每端應加的長度，另切長料",
+      "只比較兩角塊中心點竪向標高，維持原有塊方向",
+      "只核對橫料的中央色澤及施工標籤，不碰塊件",
+      "核對塊接合邊與套線端面的平行度，並對比縫兩端寬度"
+    ],
+    "answer": 3,
+    "solution": "十字點可約束平面位置，但角塊仍可繞該點轉動。若接合兩面的方向不平行，縫會呈楔形；只有間距改變而兩面保持平行時，縫才會整條近似等寬。以兩端縫寬和貼合邊方向交互驗證，可以區分旋轉與單純裁短，避免盲目補長。",
+    "explanation": "十字點可約束平面位置，但角塊仍可繞該點轉動。若接合兩面的方向不平行，縫會呈楔形；只有間距改變而兩面保持平行時，縫才會整條近似等寬。以兩端縫寬和貼合邊方向交互驗證，可以區分旋轉與單純裁短，避免盲目補長。",
+    "optionExplanations": [
+      "依最大縫補長不會矯正兩面夾角",
+      "相同中心標高仍無法限制塊的旋轉角",
+      "顏色與標籤不能判斷楔形縫成因",
+      "正確：同時識別角度與平行間距兩項因素"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "House of Fara 角塊及門腳塊安裝說明",
+        "url": "https://images.thdstatic.com/catalog/pdfImages/cc/cca7517c-e65a-425f-90e0-4a06c1dd1303.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4426",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4426,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：上角塊清冊與用量",
+    "question": "裝飾工程有七樘門，每樘只做走道側兩枚門楣角塊；三扇窗各做室內側四枚同款角塊。備品按實裝數的 10% 無條件進位，每盒五枚且不拆盒。至少訂多少整盒？",
+    "options": [
+      "5 盒",
+      "7 盒",
+      "6 盒",
+      "8 盒"
+    ],
+    "answer": 2,
+    "solution": "門用十四枚，窗用十二枚，合計二十六枚。備品的原計算是二點六枚，依題意進位後成三枚，因此需涵蓋二十九枚。每盒五枚，五盒只有二十五枚，六盒有三十枚可以滿足最低數量。這次只計算相同型號的上角件，門腳塊須另開料號。",
+    "explanation": "門用十四枚，窗用十二枚，合計二十六枚。備品的原計算是二點六枚，依題意進位後成三枚，因此需涵蓋二十九枚。每盒五枚，五盒只有二十五枚，六盒有三十枚可以滿足最低數量。這次只計算相同型號的上角件，門腳塊須另開料號。",
+    "optionExplanations": [
+      "五盒連原需二十六枚都不足",
+      "七盒可滿足但不是最低訂購量",
+      "正確：六盒三十枚大於等於二十九枚",
+      "八盒多於應訂最低完整盒數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ornamental Mouldings 886 門頭角塊與門腳塊搭配",
+        "url": "https://ornamental.com/unfinished-poplar-886-block-3-1-4/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4427",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4427,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：套線定尺鋸耗",
+    "question": "一支 1644 套線長 84 吋，兩端不需預修，每段均須另從料尾鋸斷，鋸耗每刀 1/8 吋。窗樣板擬從同支裁出 40 吋和 43-7/8 吋各一段。哪項判讀正確？",
+    "options": [
+      "不能單支供料，差 1/4 吋",
+      "不能單支供料，差 1/8 吋",
+      "可恰好供料，料尾剩 0 吋",
+      "可以單支供料，尚餘 1/8 吋"
+    ],
+    "answer": 1,
+    "solution": "兩個成品共八十三又八分之七吋，不能把剩下的八分之一吋全數視為可用餘料。題目明定兩個成品都須鋸切，每刀八分之一吋，合計四分之一吋鋸耗，總料需求為八十四又八分之一吋。由於超過單支供料長度，須調整配料或採用另一支。",
+    "explanation": "兩個成品共八十三又八分之七吋，不能把剩下的八分之一吋全數視為可用餘料。題目明定兩個成品都須鋸切，每刀八分之一吋，合計四分之一吋鋸耗，總料需求為八十四又八分之一吋。由於超過單支供料長度，須調整配料或採用另一支。",
+    "optionExplanations": [
+      "把總鋸耗誤當最後的供料短缺",
+      "正確：八十四又八分之一吋比定尺多八分之一",
+      "只加了一刀而漏掉第二刀鋸耗",
+      "把裁切前名義餘量當成裁切後餘料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ornamental Mouldings 1644 套線",
+        "url": "https://ornamental.com/unfinished-poplar-1644-casing-7/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4428",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4428,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：雙料同型錄寬度語義",
+    "question": "1644 門套 30 吋款頁面，同時出現品名的 30 吋以及套線規格的 4 吋。估算門側套線外露面寬時，應怎麼讀？",
+    "options": [
+      "用 4 吋作單支套線名義面寬，另查門套選型資料",
+      "用 4 吋作門扇尺寸，另外從 30 吋分切木線",
+      "將兩數相加作單側成品總寬，視為現場安裝寬",
+      "用 30 吋作單支套線名義面寬，另查木材厚度"
+    ],
+    "answer": 0,
+    "solution": "商品名稱裡的尺寸是套件選型標示，不代表每一支木線都是這麼寬。規格欄直接給出的四吋才是套線面寬，尚要依原廠說明現場丈量裁切和對位。實務上也不應以某個商品命名尺寸直接代入門洞完成後的淨空驗證。",
+    "explanation": "商品名稱裡的尺寸是套件選型標示，不代表每一支木線都是這麼寬。規格欄直接給出的四吋才是套線面寬，尚要依原廠說明現場丈量裁切和對位。實務上也不應以某個商品命名尺寸直接代入門洞完成後的淨空驗證。",
+    "optionExplanations": [
+      "正確：以規格欄的套線寬為量測比較基準",
+      "把部件寬和套件選型尺寸互換",
+      "兩數功能不同，不能相加成飾面寬",
+      "型號名稱寬不是單支套線資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ornamental Mouldings 1644 30 吋門套",
+        "url": "https://ornamental.com/unfinished-poplar-30-1644-casing-kit-6-9/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4429",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4429,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：門腳塊端面避讓",
+    "question": "同一門樣左側門腳貼牆轉角，規定靠框內邊不得改動，固定基準到轉角淨寬 4-7/8 吋。Ekena 白橡木傳統件與 Medway 皆不許切邊。先只篩正立面寬，哪項正確？",
+    "options": [
+      "兩件皆可進，Medway 餘寬較小",
+      "白橡木件可進，Medway 太寬",
+      "Medway 可進，白橡木件太寬",
+      "兩件都太寬，白橡木件差距較小"
+    ],
+    "answer": 1,
+    "solution": "已知內邊線不變且不可切邊，須用門腳塊立面寬對照牆角前可用寬。白橡木款寬四又二分之一吋，比淨寬少八分之三吋；較寬款寬五又四分之一吋，比淨寬多八分之三吋。此結論只篩寬度，還未包括厚度、頂部造型或鄰材接合。",
+    "explanation": "已知內邊線不變且不可切邊，須用門腳塊立面寬對照牆角前可用寬。白橡木款寬四又二分之一吋，比淨寬少八分之三吋；較寬款寬五又四分之一吋，比淨寬多八分之三吋。此結論只篩寬度，還未包括厚度、頂部造型或鄰材接合。",
+    "optionExplanations": [
+      "較寬件會超出並非尚有餘寬",
+      "正確：較窄件的外緣留在牆角線之內",
+      "兩款寬度相對界線的結論顛倒",
+      "較窄件仍有可用寬度未占滿"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena Millwork 白橡木傳統門腳塊",
+        "url": "https://www.ekenamillwork.com/Ekena-Millwork-Moulding-Trim-PB05X07X01TR5WO"
+      },
+      {
+        "title": "Ekena Millwork Medway 造型門腳塊",
+        "url": "https://www.ekenamillwork.com/Ekena-Millwork-Moulding-Trim-PB05X08X01ME"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4430",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4430,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：截面測點記錄",
+    "question": "門腳塊上端保留斜面，實測從共同背板量得下段最凸處 26 mm、踢腳抵接高度的塊側剖面 18 mm。踢腳在同一抵接高度突出 20 mm，詳圖要求踢腳不得越過門腳塊。應如何判定？",
+    "options": [
+      "不符；抵接點踢腳越過門腳塊 2 mm",
+      "符合；整塊最大深度仍多出 6 mm",
+      "不符；踢腳在抵接高度落後 2 mm",
+      "符合；跨比較兩高度取平均後尚有 2 mm"
+    ],
+    "answer": 0,
+    "solution": "帶斜面的飾塊各高度的有效出面尺寸並不固定。是否在接觸線上冒頭，應取兩部件同高度且同背基準的截面，二十比十八多兩毫米。門腳塊別處出得更深並不能彌補真正接合高度的不足，使用名義最大值或跨高度平均都會掩蓋缺失。",
+    "explanation": "帶斜面的飾塊各高度的有效出面尺寸並不固定。是否在接觸線上冒頭，應取兩部件同高度且同背基準的截面，二十比十八多兩毫米。門腳塊別處出得更深並不能彌補真正接合高度的不足，使用名義最大值或跨高度平均都會掩蓋缺失。",
+    "optionExplanations": [
+      "正確：在真正抵接剖面作同點比較，差為二毫米",
+      "最大尺寸來自不同高度不能套用",
+      "差值正確但冒出方向判反",
+      "平均深度不能描述局部碰接截面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena Millwork Medway 造型門腳塊",
+        "url": "https://www.ekenamillwork.com/Ekena-Millwork-Moulding-Trim-PB05X08X01ME"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4431",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4431,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：下端相接邊方向",
+    "question": "件均無標示上下，白橡木門腳塊樣品正面頂部有造型凸唇，詳圖指定凸唇朝上、側套線從上收於平接面。組裝前哪個流程最能避免同外形尺寸裝反？",
+    "options": [
+      "只驗每件包裝上的寬與高，毋須核對上下節點",
+      "用正視加側視樣板同時核對凸唇方向及上方接面",
+      "只看踢腳端面是否能靠在塊側，不管上端造型",
+      "先將兩塊量到同高，固定後再推定凸唇位置"
+    ],
+    "answer": 1,
+    "solution": "高與寬相同的角飾件即使顛倒仍可能落在放樣輪廓內。先按設計的正視方向比對凸唇，再從側視試接上方套線，可以同時確認造型上下與平接界面，並在不固定的試裝階段排除錯誤。只核對包裝或側面的踢腳不能看出這兩項。",
+    "explanation": "高與寬相同的角飾件即使顛倒仍可能落在放樣輪廓內。先按設計的正視方向比對凸唇，再從側視試接上方套線，可以同時確認造型上下與平接界面，並在不固定的試裝階段排除錯誤。只核對包裝或側面的踢腳不能看出這兩項。",
+    "optionExplanations": [
+      "名義長寬不含安裝正向",
+      "正確：兩方向查點兼顧造型與接合面",
+      "只測一個側界面漏掉頂端方向",
+      "確認同高不能區分倒置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ekena Millwork 白橡木傳統門腳塊",
+        "url": "https://www.ekenamillwork.com/Ekena-Millwork-Moulding-Trim-PB05X07X01TR5WO"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4432",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4432,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：釘頭深度製程判讀",
+    "question": "輔導員示範 House of Fara 工法，填補前以角塊局部木面為零位。甲釘頭約下沉 1/16 吋，乙釘頭與木面平齊。依該說明，如何記錄兩處？",
+    "options": [
+      "甲乙皆近指定深度；兩者只差是否已塗裝",
+      "甲近指定工序深度；乙未留出同樣的填補凹位",
+      "甲乙皆偏低過深；要凸出木面才可覆填",
+      "乙近指定工序深度；甲改作不填釘孔的留樣"
+    ],
+    "answer": 1,
+    "solution": "這份工法把釘頭略埋於裝飾木面下方，使其上方能保有填料空間，並提供約十六分之一吋的示範深度；並非將釘頭做到齊面即可。比較時以各釘孔附近木面為準，不用角塊最高浮紋當零點，也不把這個製程深度誤作完工後釘孔的允收凹陷。",
+    "explanation": "這份工法把釘頭略埋於裝飾木面下方，使其上方能保有填料空間，並提供約十六分之一吋的示範深度；並非將釘頭做到齊面即可。比較時以各釘孔附近木面為準，不用角塊最高浮紋當零點，也不把這個製程深度誤作完工後釘孔的允收凹陷。",
+    "optionExplanations": [
+      "深度不同不是塗裝階段的差別",
+      "正確：甲處符合示範值且乙缺少同樣凹位",
+      "凸出的釘頭並無填補材料凹位",
+      "齊面不是工法所列深度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "House of Fara 角塊及門腳塊安裝說明",
+        "url": "https://images.thdstatic.com/catalog/pdfImages/cc/cca7517c-e65a-425f-90e0-4a06c1dd1303.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4433",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4433,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：門楣淨料與臨時量尺",
+    "question": "門頭兩方角塊各寬 110 mm，其中心距為 1,026 mm。圖面要求兩側各留 1 mm 可見縫，橫套線在兩塊同水平且相互面對的內邊之間。橫套線成品長應為多少？",
+    "options": [
+      "916 mm",
+      "804 mm",
+      "1,024 mm",
+      "914 mm"
+    ],
+    "answer": 3,
+    "solution": "中心距不是角塊內邊的淨距。兩個方塊各以中心向內占五十五毫米，合計從一千零二十六毫米扣一百一十毫米得到九百一十六毫米。設計又要求兩端各一毫米接縫，成品長再扣兩毫米為九百一十四毫米；若零縫碰接則才會用前者。",
+    "explanation": "中心距不是角塊內邊的淨距。兩個方塊各以中心向內占五十五毫米，合計從一千零二十六毫米扣一百一十毫米得到九百一十六毫米。設計又要求兩端各一毫米接縫，成品長再扣兩毫米為九百一十四毫米；若零縫碰接則才會用前者。",
+    "optionExplanations": [
+      "只扣塊件內伸量，沒有扣設計縫",
+      "以兩個整塊寬都向內占用而多扣",
+      "只有扣縫沒有從中心距改算淨長",
+      "正確：先扣兩個半塊寬，再扣兩邊接縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "House of Fara 角塊及門腳塊安裝說明",
+        "url": "https://images.thdstatic.com/catalog/pdfImages/cc/cca7517c-e65a-425f-90e0-4a06c1dd1303.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4434",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4434,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：同心紋面缺角判讀",
+    "question": "未塗裝的 886 同心紋角塊到場，試放時角部有缺損，傷口切入第一道圓槽；點補後外形雖填滿，圓槽仍無法連續。樣板已要求完整同心紋且不允許補色留痕。如何驗收？",
+    "options": [
+      "只驗傷口離釘位距離，未碰釘位就判飾面通過",
+      "不以補滿外形即通過，另換可呈現完整槽紋的合格件",
+      "只驗塊的包絡寬高，合於規格即以外形通過",
+      "調換同心紋中心位置，略過圓槽中斷直接驗收"
+    ],
+    "answer": 1,
+    "solution": "原廠用同心紋作為此型號的表面識別，題設也特別把紋路完整性列為樣板條件。缺角補平只復原了整體邊界，不能視為槽紋同樣回復。形狀、表面紋路與接合孔位應分項驗收，若按要求無法無痕重現，不能依外廓合格直接放行。",
+    "explanation": "原廠用同心紋作為此型號的表面識別，題設也特別把紋路完整性列為樣板條件。缺角補平只復原了整體邊界，不能視為槽紋同樣回復。形狀、表面紋路與接合孔位應分項驗收，若按要求無法無痕重現，不能依外廓合格直接放行。",
+    "optionExplanations": [
+      "避開釘位與紋路完整是不同項目",
+      "正確：另確認表面紋路才能符合樣板要求",
+      "外廓檢查未含紋理深度和連續性",
+      "改置中心不會修復受損的第一圈槽紋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ornamental Mouldings 886 門頭角塊與門腳塊搭配",
+        "url": "https://ornamental.com/unfinished-poplar-886-block-3-1-4/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4435",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4435,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：開口改版追蹤",
+    "question": "同一案有 30 吋及 32 吋的 1644 門套套件，外觀面寬相同。門型表改版後，工班拿舊貼紙說「都長一樣」要先裁。何種做法可避免現場把可裁型套件當作無條件共用？",
+    "options": [
+      "按新版洞口與套件型號重新配對，現場丈量試配才裁",
+      "按套線面寬重新配對，保留舊洞口指示後先裁",
+      "先裁已改版門，等樣板裝妥再核對盒面型號",
+      "只核對色號與木料樹種，將兩款混為一種料"
+    ],
+    "answer": 0,
+    "solution": "原廠把同一線型供為不同門套型號，而且仍要求按實際門框丈量裁切。外觀面寬相同只代表同樣的套線橫斷尺寸，無法證明組合料長或門楣適用範圍一樣。改版時先把門型表和實測尺寸一併還原到相應產品，再放料裁切，才有追溯依據。",
+    "explanation": "原廠把同一線型供為不同門套型號，而且仍要求按實際門框丈量裁切。外觀面寬相同只代表同樣的套線橫斷尺寸，無法證明組合料長或門楣適用範圍一樣。改版時先把門型表和實測尺寸一併還原到相應產品，再放料裁切，才有追溯依據。",
+    "optionExplanations": [
+      "正確：同時確認適用門型與完成面實測界面",
+      "保留舊洞口資料會使改版形同無效",
+      "裁切在型號確認之前可能無法復原",
+      "相近色和同樹種不代表料長通用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ornamental Mouldings 1644 30 吋門套",
+        "url": "https://ornamental.com/unfinished-poplar-30-1644-casing-kit-6-9/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4436",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4436,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：透明染色楊木封樣",
+    "question": "同批未塗裝楊木 1644 套線與造型塊完成試拼後，業主由不透明白漆改成透出木紋的染色樣。說明哪項材質驗收方式最適切？",
+    "options": [
+      "比較兩件出廠裸材顏色，裸材相近就認定染後同色",
+      "用實際套線與塊件裁餘料作並排同製程樣，審查相接的色和紋",
+      "以不同樹種的平板通過同色樣，即可放行實際造型件",
+      "將單獨染好的套線樣置於門中，角塊沿用原白漆留樣"
+    ],
+    "answer": 1,
+    "solution": "未塗裝只說明工廠交貨狀態，並不保證不同部件在染色後同樣吸色。改成透明飾面後，木理、槽形和補處都可能影響相接外觀，因此應用兩種真實部件製作並排樣板，將相同製程試樣一起檢視，再固定可接受色差與紋路效果。",
+    "explanation": "未塗裝只說明工廠交貨狀態，並不保證不同部件在染色後同樣吸色。改成透明飾面後，木理、槽形和補處都可能影響相接外觀，因此應用兩種真實部件製作並排樣板，將相同製程試樣一起檢視，再固定可接受色差與紋路效果。",
+    "optionExplanations": [
+      "裸材相似不保證實際染後相似",
+      "正確：用實物和相同製程評估接合後外觀",
+      "不同樹種及平板不能代替真實接縫",
+      "角塊仍用白漆樣無法代表修改做法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ornamental Mouldings 1644 套線",
+        "url": "https://ornamental.com/unfinished-poplar-1644-casing-7/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4437",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4437,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：共享料裁切排序",
+    "question": "兩樘門的門楣各要一支 29 吋長 1644，同次工程另需兩支 26 吋同款短套線。庫存只剩兩支 84 吋，分別要出兩段，題定每成品均耗 1/8 吋。若希望兩支餘料一樣長供日後同尺寸維護，何種配料對？",
+    "options": [
+      "一支配兩個 29 吋，另一支配兩個 26 吋；各餘 29 吋",
+      "每支配 29 吋與 26 吋各一；各餘 28-3/4 吋",
+      "每支配 29 吋與 26 吋各一；各餘 29 吋",
+      "一支配兩個 29 吋，另一支配兩個 26 吋；各餘 28-3/4 吋"
+    ],
+    "answer": 1,
+    "solution": "以一長一短分配，每支各消耗五十五吋成品及兩刀共四分之一吋鋸耗，餘二十八又四分之三吋。若依長度同類集中裁切，仍可供四個成品，但兩支剩餘長會不同。這裡的目標不是單純料數最少，而是保留兩支相同的可用餘長。",
+    "explanation": "以一長一短分配，每支各消耗五十五吋成品及兩刀共四分之一吋鋸耗，餘二十八又四分之三吋。若依長度同類集中裁切，仍可供四個成品，但兩支剩餘長會不同。這裡的目標不是單純料數最少，而是保留兩支相同的可用餘長。",
+    "optionExplanations": [
+      "集中配料與忽略鋸耗兩者均不符",
+      "正確：同類各一的耗料與鋸耗完全相同",
+      "只以八十四減五十五而未扣鋸耗",
+      "兩支集中分配耗掉的長度差六吋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ornamental Mouldings 1644 套線",
+        "url": "https://ornamental.com/unfinished-poplar-1644-casing-7/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4438",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4438,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：轉角紋理與砂痕",
+    "question": "採 House of Fara 木質角塊安裝法，樣板用可見木紋的飾面。補孔已乾，監造發現有人以橫跨木紋的砂痕作為「已整平」標誌。何種指示較合適？",
+    "options": [
+      "改打磨同心圓邊緣，使釘孔略低於周邊呈陰影",
+      "維持橫向深砂痕，將它作為補孔完成記號",
+      "細磨整平補處，檢視砂痕是否順紋且未傷周圍木面",
+      "先刷透明塗料，再沿木紋打磨未乾補處"
+    ],
+    "answer": 2,
+    "solution": "木面釘孔填料完全乾燥後才整平，原廠提到細粒砂紙與沿木紋打磨。透明木紋樣板上，跨紋的刮痕有機會在完成飾面更明顯，不能拿它當驗收證據。應檢查補處是否接近與木面平齊，並保住鄰近原有紋理，再進行後續塗裝。",
+    "explanation": "木面釘孔填料完全乾燥後才整平，原廠提到細粒砂紙與沿木紋打磨。透明木紋樣板上，跨紋的刮痕有機會在完成飾面更明顯，不能拿它當驗收證據。應檢查補處是否接近與木面平齊，並保住鄰近原有紋理，再進行後續塗裝。",
+    "optionExplanations": [
+      "填補的目標不是另造釘孔陰影",
+      "故意保留橫向刮痕並非完成標誌",
+      "正確：符合乾後細磨的順序與順紋要求",
+      "先塗再磨未乾補料顛倒工序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "House of Fara 角塊及門腳塊安裝說明",
+        "url": "https://images.thdstatic.com/catalog/pdfImages/cc/cca7517c-e65a-425f-90e0-4a06c1dd1303.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4439",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4439,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "門框裝飾木作：門套可見縫部位鑑別",
+    "question": "以門腳塊收邊的側套線試拼後，正面看最前端相碰，但背側有由磨斜端面形成的三角縫；詳圖要求整個端面貼靠，角塊沒有供藏縫的凹槽。如何判定？",
+    "options": [
+      "不符；前緣接觸不能代表端面全接合，應回查裁切面",
+      "符合；評估端面貼靠時只看最前面的交界線",
+      "符合；只要背縫未越過塊寬即可當作設計留空",
+      "不符；必須把塊件改為同角度斜切才算原廠作法"
+    ],
+    "answer": 0,
+    "solution": "正面邊緣碰到只證明局部線接觸，背側楔縫表示兩個實際相接面未按指定整面貼靠。題目已排除隱藏槽及留縫設計，不能自行把空隙視為允收。宜先比對端口平整及接觸方向，依樣板修正套線切口，而不是立即改動樣板已定的方塊幾何。",
+    "explanation": "正面邊緣碰到只證明局部線接觸，背側楔縫表示兩個實際相接面未按指定整面貼靠。題目已排除隱藏槽及留縫設計，不能自行把空隙視為允收。宜先比對端口平整及接觸方向，依樣板修正套線切口，而不是立即改動樣板已定的方塊幾何。",
+    "optionExplanations": [
+      "正確：整面貼靠與前邊碰到須分開檢查",
+      "只看正面線會漏掉已知背側縫",
+      "沒有證據可以把背縫當成設計空腔",
+      "斜切原本合格的塊不是必然的改善"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "House of Fara 角塊及門腳塊安裝說明",
+        "url": "https://images.thdstatic.com/catalog/pdfImages/cc/cca7517c-e65a-425f-90e0-4a06c1dd1303.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3396",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3396,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰內融與外融水路",
+    "question": "盤管蓄冰設備兩款都由盤管內的載冷液於充冷時結冰。甲在放冷時仍使用同一盤管內的流路，乙放冷時改走冰的外部水路。依原理甲、乙各為何？",
+    "options": [
+      "甲外融、乙內融",
+      "兩者都是外融",
+      "甲內融、乙外融",
+      "兩者都是內融"
+    ],
+    "answer": 2,
+    "solution": "名稱在這裡取決於放冷時的水路和冰從哪一側開始融化。甲沿原盤管回路換熱，融化先由靠盤管一側發生；乙在外部另有水路，首先從冰層外側換熱。兩者充冷同樣可在盤管外結冰。",
+    "explanation": "名稱在這裡取決於放冷時的水路和冰從哪一側開始融化。甲沿原盤管回路換熱，融化先由靠盤管一側發生；乙在外部另有水路，首先從冰層外側換熱。兩者充冷同樣可在盤管外結冰。",
+    "optionExplanations": [
+      "把兩種放冷路徑的分類反置",
+      "甲的載冷液仍在盤管內",
+      "正確：依是否沿原盤管分為內融與外融",
+      "乙另走盤管外水路"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3397",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3397,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰充冷面的辨識",
+    "question": "蓄冰模型的低溫載冷液封閉在盤管內，盤管外水受到冷卻。開始充冷後，哪段描述正確？",
+    "options": [
+      "槽水先在靠近盤管外表面的地方結冰",
+      "載冷液必須和槽水混合才結冰",
+      "冰必須在盤管內阻住載冷液",
+      "熱由低溫載冷液傳給較暖槽水"
+    ],
+    "answer": 0,
+    "solution": "盤管的作用是分隔兩側液體又允許換熱。充冷時低溫載冷液先經管壁從旁邊槽水移走熱，槽水在外壁附近先結冰；盤管內液體並非這套假定系統要儲存的結冰物質。",
+    "explanation": "盤管的作用是分隔兩側液體又允許換熱。充冷時低溫載冷液先經管壁從旁邊槽水移走熱，槽水在外壁附近先結冰；盤管內液體並非這套假定系統要儲存的結冰物質。",
+    "optionExplanations": [
+      "正確：冷卻先作用在管壁旁的水",
+      "管壁可隔開液體並傳熱",
+      "題設供結冰的是盤管外的水",
+      "實際熱量由較暖槽水流向低溫流體"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3398",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3398,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰輸出溫度未必達設定點",
+    "question": "簡化蓄冰模型出口設定要達 5°C，工況給定入口 11°C 且仍有冰，但當時測得出口 7°C。何種查驗方向較合理？",
+    "options": [
+      "有冰就必然可達所有設定點",
+      "改用額定能量直接當出口溫度",
+      "把入口溫度當成實際出口即可",
+      "查即時放冷上限與流量是否足以達標"
+    ],
+    "answer": 3,
+    "solution": "槽內還有冰只代表仍有若干儲能，並不保證那一刻的換熱、流量與進水條件足以把出口降到設定點。應比對當時可供冷率與達標所需的冷率；不能用額定容量或結冰狀態取代出口實測。",
+    "explanation": "槽內還有冰只代表仍有若干儲能，並不保證那一刻的換熱、流量與進水條件足以把出口降到設定點。應比對當時可供冷率與達標所需的冷率；不能用額定容量或結冰狀態取代出口實測。",
+    "optionExplanations": [
+      "可用能量與可達速率不同",
+      "能量與溫度不是同一物理量",
+      "入口與出口是兩處邊界",
+      "正確：針對設定點未滿足查瞬時輸出限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3399",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3399,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰旁通混合目標",
+    "question": "放冷迴路同一流體且比熱近似固定，三通閥下游的簡化混水節點把 4°C 槽支路和 10°C 旁通流混為 7°C。忽略熱損，總流量中槽支路占多少？",
+    "options": [
+      "30%",
+      "60%",
+      "70%",
+      "50%"
+    ],
+    "answer": 3,
+    "solution": "兩股同一種流體且比熱相近，忽略損失時混水溫度按質量流量加權。七度剛好是四度和十度的中間值，所以兩股質量流量相同。若液體種類或比熱差異不可略，需改以各流股焓量計算。",
+    "explanation": "兩股同一種流體且比熱相近，忽略損失時混水溫度按質量流量加權。七度剛好是四度和十度的中間值，所以兩股質量流量相同。若液體種類或比熱差異不可略，需改以各流股焓量計算。",
+    "optionExplanations": [
+      "槽流比例太小會使混水偏暖",
+      "比例過大會使混水低於七度",
+      "這個值會使混水更接近四度",
+      "正確：設定溫度居兩支路等距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3400",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3400,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰充冷時間步限幅",
+    "question": "試算時槽可儲 500 kWh，目前已充至 96%。未考慮容量上限的充冷率要求為 100 kW，下一步長 30 分鐘，假定無其他限制。該時間步實際充冷能量至多多少？",
+    "options": [
+      "50 kWh",
+      "20 kWh",
+      "40 kWh",
+      "30 kWh"
+    ],
+    "answer": 1,
+    "solution": "目前尚有百分之四的空間，是五百乘零點零四得到二十度熱能。雖然荷載乘半小時會要求充入五十度，不能超過剩餘容量。二十度為整個時間步可充入的能量上限，不是瞬時充冷率。",
+    "explanation": "目前尚有百分之四的空間，是五百乘零點零四得到二十度熱能。雖然荷載乘半小時會要求充入五十度，不能超過剩餘容量。二十度為整個時間步可充入的能量上限，不是瞬時充冷率。",
+    "optionExplanations": [
+      "這是未考慮上限的要求量",
+      "正確：剩餘容量限制總充冷能量",
+      "將剩餘能量誤當成平均功率的數值",
+      "用五十減二十算的是未滿足量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3401",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3401,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰放冷時間步的平均功率",
+    "question": "放冷時間步長 15 分鐘，槽內尚可供冷 12 kWh。本步開始時需求 72 kW，其餘條件均不限制。受儲量限制，整步平均至多供冷多少？",
+    "options": [
+      "18 kW",
+      "12 kW",
+      "48 kW",
+      "72 kW"
+    ],
+    "answer": 2,
+    "solution": "十二度是能夠分配到這個時間步的能量；十五分鐘是四分之一小時，故以十二除零點二五得平均四十八千瓦。即使一開始能提供更高的瞬時冷率，也不能靠十二度能量維持七十二千瓦一整步。",
+    "explanation": "十二度是能夠分配到這個時間步的能量；十五分鐘是四分之一小時，故以十二除零點二五得平均四十八千瓦。即使一開始能提供更高的瞬時冷率，也不能靠十二度能量維持七十二千瓦一整步。",
+    "optionExplanations": [
+      "十八度是需求乘本步時間所得能量",
+      "把能力的單位由能量直接改寫成速率",
+      "正確：容量除以步長給整步平均上限",
+      "供應全步所需的能量超過剩餘量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3402",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3402,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰荷載與換熱上限",
+    "question": "三個限制在同一時點換成平均冷率：使用端要求 85 kW、盤管換熱可給 68 kW、剩餘冰在該步最多對應 76 kW。忽略其他限制，這一步供冷可取多少？",
+    "options": [
+      "85 kW",
+      "76 kW",
+      "79 kW",
+      "68 kW"
+    ],
+    "answer": 3,
+    "solution": "可交付的冷率要同時不大於使用需求、盤管能交換的能量速率，以及儲量對本步時間的限制。因此取三者最小的六十八千瓦；只要有一項達不到，即使另外兩項容許更大也不會提高本步供冷。",
+    "explanation": "可交付的冷率要同時不大於使用需求、盤管能交換的能量速率，以及儲量對本步時間的限制。因此取三者最小的六十八千瓦；只要有一項達不到，即使另外兩項容許更大也不會提高本步供冷。",
+    "optionExplanations": [
+      "只取需求沒有考慮供方約束",
+      "遵守儲量但超過盤管限制",
+      "中間或平均不是同時滿足的方法",
+      "正確：符合三個條件的最大值是最小上限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3403",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3403,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰儲量與可用放冷率",
+    "question": "兩個槽的記錄都有相同標稱 kWh 和相同剩冰比例。若要判斷一段短時間是否可提供同樣 kW 冷率，還缺什麼資訊？",
+    "options": [
+      "只要比同一個剩冰百分比即可",
+      "各槽對應的流量、進出水溫與換熱條件",
+      "兩槽外觀烤漆是否同色",
+      "把標稱容量改寫成另一種能量單位"
+    ],
+    "answer": 1,
+    "solution": "相同能量與冰量比例並未描述換熱的速度，盤管熱阻、流量、工質溫度及控制都可能不同。需取得相應工況下的即時放冷量或量測資料，不能由容量相同直接推出短時供冷率相同。",
+    "explanation": "相同能量與冰量比例並未描述換熱的速度，盤管熱阻、流量、工質溫度及控制都可能不同。需取得相應工況下的即時放冷量或量測資料，不能由容量相同直接推出短時供冷率相同。",
+    "optionExplanations": [
+      "剩冰比例是狀態而不是冷率",
+      "正確：這些條件可支持相應冷率的比較",
+      "顏色不能推得盤管換熱速率",
+      "改變容量單位不會新增速率資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3404",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3404,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰帳面充放電量",
+    "question": "槽端熱量計顯示上午儲有 160 kWh，隔熱外殼滲入 8 kWh 熱，另向末端交付 45 kWh 冷量，無補充充冷。結束時還有多少可供冷能量？",
+    "options": [
+      "123 kWh",
+      "213 kWh",
+      "107 kWh",
+      "115 kWh"
+    ],
+    "answer": 2,
+    "solution": "外界滲熱會消耗槽原本可供冷的能量，末端使用的冷量也要從同一儲量扣除。因此一百六十減掉八及四十五，剩一百零七度冷能。這裡採獨立題設含損失的能量帳，不是無損槽模型的假設。",
+    "explanation": "外界滲熱會消耗槽原本可供冷的能量，末端使用的冷量也要從同一儲量扣除。因此一百六十減掉八及四十五，剩一百零七度冷能。這裡採獨立題設含損失的能量帳，不是無損槽模型的假設。",
+    "optionExplanations": [
+      "把滲入的熱錯當成增加的冷量",
+      "加總會使放冷後的儲量反增",
+      "正確：交付和漏熱都使可用冷量下降",
+      "只扣交付量，漏算儲存損失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3405",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3405,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰模型有無槽損",
+    "question": "顧問在 EnergyPlus 簡化蓄冰物件結果看到沒有槽體靜置熱損，就寫實體槽全年零漏熱。怎麼解讀？",
+    "options": [
+      "該物件沒有算這一項，不等於實體槽沒有損失",
+      "軟體沒有計漏熱代表物理上漏熱為零",
+      "可用出口設定溫度代替整年槽損",
+      "只要模擬週期夠長，程式會自動包括所有漏熱"
+    ],
+    "answer": 0,
+    "solution": "簡化模型的說明將槽體熱損排除，因此輸出中沒有該項屬於模型邊界，不能當成現場設備的保證。若要估全年冷量帳，應另取合適的熱損模型、產品資料或實測檢核靜置損失。",
+    "explanation": "簡化模型的說明將槽體熱損排除，因此輸出中沒有該項屬於模型邊界，不能當成現場設備的保證。若要估全年冷量帳，應另取合適的熱損模型、產品資料或實測檢核靜置損失。",
+    "optionExplanations": [
+      "正確：指出模型未計算不表示現場為零",
+      "混淆模型省略與物理不存在",
+      "溫度設定不能單獨換算熱損",
+      "拉長時間不會新增未建模的機制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3406",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3406,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰時間步載冷輸出",
+    "question": "蓄冰槽放冷時水側質量流量 3 kg/s，熱容 4 kJ/(kg·K)，槽端入口 11°C、出口 6°C，狀態穩定 20 分鐘。忽略其他熱流，這 20 分鐘槽端交付熱交換量是多少？",
+    "options": [
+      "240 kWh",
+      "20 kWh",
+      "60 kWh",
+      "5 kWh"
+    ],
+    "answer": 1,
+    "solution": "流量乘比熱和溫差得到六十千瓦冷率。二十分鐘等於三分之一小時，所以本段槽端交付冷量為二十度熱能。六十只是速率，若另把它當成二十分鐘能量則多算三倍。",
+    "explanation": "流量乘比熱和溫差得到六十千瓦冷率。二十分鐘等於三分之一小時，所以本段槽端交付冷量為二十度熱能。六十只是速率，若另把它當成二十分鐘能量則多算三倍。",
+    "optionExplanations": [
+      "此值不是速率乘正確時間",
+      "正確：六十千瓦乘三分之一小時所得",
+      "六十是千瓦冷率不是本段能量",
+      "五是進出口溫差不是能量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3407",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3407,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰循環性能與電表邊界",
+    "question": "教學案一個充放週期在槽端可交付 210 kWh 冷量，充冷期間壓縮機電表為 60 kWh，專用泵為 10 kWh。題定性能比須以這兩具電表合計為分母，值為何？",
+    "options": [
+      "4.2",
+      "3.0",
+      "21.0",
+      "3.5"
+    ],
+    "answer": 1,
+    "solution": "系統邊界已明定把充冷壓縮機與專用泵耗電都算入。冷量二百一十除以七十得到三，並不是只看壓縮機的性能值；也不可把這個限定週期的比直接當全年總系統性能。",
+    "explanation": "系統邊界已明定把充冷壓縮機與專用泵耗電都算入。冷量二百一十除以七十得到三，並不是只看壓縮機的性能值；也不可把這個限定週期的比直接當全年總系統性能。",
+    "optionExplanations": [
+      "此值用了不符題設的分母",
+      "正確：以兩支指定電表合計為分母",
+      "只計十度泵耗電",
+      "只計六十度壓縮機用電"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3408",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3408,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰節費和節電兩筆量",
+    "question": "基準時段用電 55 kWh、每度 6 元；產生相同可用冷量的移峰方案在離峰耗 65 kWh、每度 2 元。只計題給電費，成果為何？",
+    "options": [
+      "省電10度，電費多200元",
+      "少用電10度，電費不變",
+      "多用電10度，電費少200元",
+      "用電不變，電費少200元"
+    ],
+    "answer": 2,
+    "solution": "比較耗電量，從五十五增加到六十五度，多用十度。原電費三百三十元、新電費一百三十元，減少兩百元。電費受不同電價影響，所以移峰省費與實際節省用電量是兩個不同的觀察指標。",
+    "explanation": "比較耗電量，從五十五增加到六十五度，多用十度。原電費三百三十元、新電費一百三十元，減少兩百元。電費受不同電價影響，所以移峰省費與實際節省用電量是兩個不同的觀察指標。",
+    "optionExplanations": [
+      "耗電及費用都判成反方向",
+      "忽略不同價格與耗電差",
+      "正確：正確區分耗電上升與費用下降",
+      "兩方案的耗電沒有相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3409",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3409,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰查證機組移峰績效",
+    "question": "機房加冰槽後報告寫「槽白天供冷 120 kW，因此建築最高需量必減 120 kW」。如何確認是否真的減少該數字？",
+    "options": [
+      "只查冰槽名牌的額定冷量",
+      "用 120 kW 直接作為電力下降幅度",
+      "比對兩日冰槽可見冰面的面積",
+      "查同類負載下的建築電表需量、機組與泵耗電"
+    ],
+    "answer": 3,
+    "solution": "槽端一百二十千瓦是冷量交換速率，不是建築用電值。最高需量還取決於機組效率、泵輔機和同時開啟的建築用電，應以可比較的工況核對電表時序，而非直接拿冷量千瓦當省下的電力。",
+    "explanation": "槽端一百二十千瓦是冷量交換速率，不是建築用電值。最高需量還取決於機組效率、泵輔機和同時開啟的建築用電，應以可比較的工況核對電表時序，而非直接拿冷量千瓦當省下的電力。",
+    "optionExplanations": [
+      "名牌未反映建築需量",
+      "熱冷率和用電功率不能一比一折算",
+      "冰面面積不是電力需量",
+      "正確：建立在電量與同時負荷的相關證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3410",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3410,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰分時差異與正負號",
+    "question": "某模型報表欄增加冷儲量視為正，第一步有 +0.10、第二步有 −0.18 的額定容量分率變化，初始比例 0.75，其他不變。期末為何？",
+    "options": [
+      "0.83",
+      "0.93",
+      "0.57",
+      "0.67"
+    ],
+    "answer": 3,
+    "solution": "兩步相對於同一額定容量基準，故可將帶符號的分率變化依序帶入初始值。先由零點七五加至零點八五，再扣除零點一八，得到期末零點六七，過程並未超過滿槽或低於零。",
+    "explanation": "兩步相對於同一額定容量基準，故可將帶符號的分率變化依序帶入初始值。先由零點七五加至零點八五，再扣除零點一八，得到期末零點六七，過程並未超過滿槽或低於零。",
+    "optionExplanations": [
+      "把淨減少量當成增加",
+      "只加了放冷數字而方向和事件都錯",
+      "只扣放冷，漏加先前的充冷",
+      "正確：保留同基準的充放兩種正負變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3411",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3411,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰負載時段總量分配",
+    "question": "兩小時的冷量需求依序為 120、80 kW。槽本日可交付 70 kWh，放冷率足以在任一小時耗完。若目標只讓兩小時剩餘需由主機供的最大冷率最低（每小時內固定），兩段槽冷率應分配多少？",
+    "options": [
+      "70、0 kW",
+      "0、70 kW",
+      "55、15 kW",
+      "35、35 kW"
+    ],
+    "answer": 2,
+    "solution": "兩小時等長，分配的兩項冷率數值加總為七十。主機合計冷率為一百三十，最大值不可能低於平均六十五。第一小時由槽供五十五、第二小時供十五，恰使兩小時主機都供六十五，達到此題的最低峰值。",
+    "explanation": "兩小時等長，分配的兩項冷率數值加總為七十。主機合計冷率為一百三十，最大值不可能低於平均六十五。第一小時由槽供五十五、第二小時供十五，恰使兩小時主機都供六十五，達到此題的最低峰值。",
+    "optionExplanations": [
+      "第二小時的八十仍高於可達下界",
+      "第一小時仍由主機全額供冷",
+      "正確：餘下兩段主機均需六十五千瓦",
+      "會留下八十五與四十五的峰值差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3412",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3412,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰槽的簡化初始條件",
+    "question": "比較兩個運轉週的蓄冰模擬。兩週起始都被工具設為滿冰，但實際其中一週開機時並未充滿。要怎麼減少起始條件造成的判讀偏差？",
+    "options": [
+      "核對初始冰量及適當暖機，再選可比分析區間",
+      "只把收尾圖表改成百分比",
+      "讓所有出水點都用同一溫度顏色",
+      "用第一個短時間點代表全年"
+    ],
+    "answer": 0,
+    "solution": "若模型起始強制滿冰，第一段供冷可能依賴現場從未具備的冷儲量。應以實際狀態、準備期或合適暖機循環解讀，並確認進入正式比較時初始影響已受控制，不靠重新繪圖掩蓋狀態差異。",
+    "explanation": "若模型起始強制滿冰，第一段供冷可能依賴現場從未具備的冷儲量。應以實際狀態、準備期或合適暖機循環解讀，並確認進入正式比較時初始影響已受控制，不靠重新繪圖掩蓋狀態差異。",
+    "optionExplanations": [
+      "正確：直接對準被列為不同的初始冰量因素",
+      "改比例不會修正初始狀態",
+      "色碼無法調整模型能量帳",
+      "早期通常最容易受起始假設影響"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3413",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3413,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰可用量估算的量測邊界",
+    "question": "盤管槽估算冰量的報告，欲用一個循環的槽水側吸取和釋出熱量重建上下限，卻僅有主機累計用電，沒有槽端水量或出入水溫。何者正確？",
+    "options": [
+      "用最高需量代替每循環能量",
+      "需槽邊界熱量計或可推算的同步流溫資料",
+      "依主機額定冷率乘全月時數即可得到每循環冰量",
+      "把用電全量視作相變潛能"
+    ],
+    "answer": 1,
+    "solution": "主機用電作用於設備邊界，還受效率、直接供冷和其他耗能影響，不能直接當槽的進出冷量。如要重建槽的能量帳，宜取同一邊界的同步質量流量與進出水溫，或經核對的熱量計，並區分儲存損失。",
+    "explanation": "主機用電作用於設備邊界，還受效率、直接供冷和其他耗能影響，不能直接當槽的進出冷量。如要重建槽的能量帳，宜取同一邊界的同步質量流量與進出水溫，或經核對的熱量計，並區分儲存損失。",
+    "optionExplanations": [
+      "瞬間最大功率不是週期交付能量",
+      "正確：這才對應槽邊界的能量量測",
+      "額定冷率不能代表各週期的實際工況",
+      "電耗中不只有傳入槽內的冷能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3414",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3414,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰低溫載冷液資料",
+    "question": "兩用相同體積流量計的蓄冰盤管，甲用水，乙用題設性質不同的乙二醇水溶液。量到相同溫差，能否假定兩者同樣供冷率？",
+    "options": [
+      "不能，體積流量需換成質量流量並使用工質比熱",
+      "能，流量表是體積表就不需密度",
+      "能，把兩者都換算為管徑即可",
+      "能，只要溫差一樣就與工質無關"
+    ],
+    "answer": 0,
+    "solution": "冷率依質量流量乘比熱及溫差計算，相同體積流量不代表相同質量流量，溫差相同也無法排除兩種工質比熱的差異。因此應依相應濃度和工作溫度使用資料，再在同一熱量邊界比較。",
+    "explanation": "冷率依質量流量乘比熱及溫差計算，相同體積流量不代表相同質量流量，溫差相同也無法排除兩種工質比熱的差異。因此應依相應濃度和工作溫度使用資料，再在同一熱量邊界比較。",
+    "optionExplanations": [
+      "正確：對應能量衡算所需的量測量",
+      "忽略體積與質量單位間的密度關係",
+      "管徑未提供工質性質",
+      "不同工質的比熱會影響熱量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3415",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3415,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄冷模型｜盤管蓄冰辨識荷載符號模型",
+    "question": "在 EnergyPlus 簡化冰槽物件的文件定義下，某時間步計算出零冷負荷（其他條件一致）。模型對槽水流的處理是哪項？",
+    "options": [
+      "流體旁通，出口溫度用入口溫度",
+      "流體維持全部經槽且滿額放冷",
+      "以外氣乾球溫度作為模型出口",
+      "把槽強制充滿"
+    ],
+    "answer": 0,
+    "solution": "對這個簡化物件，零負荷表示冰槽當步不應充冷或放冷，控制以旁通路徑讓入口流體不經過槽換熱，所以出口採入口溫度。這是題指軟體的控制定義，不替實機閥控制的調校作結論。",
+    "explanation": "對這個簡化物件，零負荷表示冰槽當步不應充冷或放冷，控制以旁通路徑讓入口流體不經過槽換熱，所以出口採入口溫度。這是題指軟體的控制定義，不替實機閥控制的調校作結論。",
+    "optionExplanations": [
+      "正確：符合零負荷的旁通模型",
+      "零負荷與滿額放冷不相容",
+      "外氣乾球並不是該文件的旁通溫度",
+      "無充冷請求且不會自動滿槽"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus 工程參考：簡化與詳細盤管蓄冰模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=816"
+      },
+      {
+        "title": "EnergyPlus 25.1 工程參考：冰槽放冷／充冷演算法、能量與側界",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/ice-thermal-storage.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4330",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4330,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜鑑定標準取值時點",
+    "question": "一棟適用本自治條例的既有建築，認可機構鑑定後，檢討人員爭執應比較哪一時點的國家氯離子標準值。第3條指定何者？",
+    "options": [
+      "屋主決定申請補助時最有利的標準值",
+      "最早建造執照掛號年度的標準值",
+      "鑑定時的國家標準值",
+      "首次買賣移轉登記時的標準值"
+    ],
+    "answer": 2,
+    "solution": "第3條在界定高氯離子混凝土建物時，要求由經都發局認可之機關鑑定，超過的是鑑定時國家標準值；並有必要補強、防蝕或拆除重建。身分認定不能任選最有利的年份，也不是單以曾經搬入或興建時的時間作為門檻。",
+    "explanation": "第3條在界定高氯離子混凝土建物時，要求由經都發局認可之機關鑑定，超過的是鑑定時國家標準值；並有必要補強、防蝕或拆除重建。身分認定不能任選最有利的年份，也不是單以曾經搬入或興建時的時間作為門檻。",
+    "optionExplanations": [
+      "所有權人不能自行選標準年份。",
+      "不是建照掛號年度。",
+      "正確：正確指出條文選擇的比較時點。",
+      "買賣登記不決定鑑定比較標準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第3條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4331",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4331,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜較早已申報勘驗之部分",
+    "question": "臺北市某民間興建建物84年1月23日前已有部分申報勘驗，另有部分於該日之後始申報。單就第4條用語，適用範圍如何理解？",
+    "options": [
+      "只要有一處較早勘驗，整棟所有後續部分皆自動適用",
+      "以建物現所有權人入住日作唯一適用基準",
+      "僅以第一次建照申請日期判斷，不管勘驗",
+      "民間興建的適用範圍以該日前已申報勘驗的部分為限"
+    ],
+    "answer": 3,
+    "solution": "第4條以民間興建中於指定日期之前已申報勘驗的部分為界，另把臺北市政府興建的國民住宅列入。題設屬民間興建，不應把既有部分的早期勘驗當成整棟其餘部分亦符合的依據，並且不能改採入住或建照日。",
+    "explanation": "第4條以民間興建中於指定日期之前已申報勘驗的部分為界，另把臺北市政府興建的國民住宅列入。題設屬民間興建，不應把既有部分的早期勘驗當成整棟其餘部分亦符合的依據，並且不能改採入住或建照日。",
+    "optionExplanations": [
+      "把一部分擴張成整棟全部，超出法條文字。",
+      "入住時間不是本條限界。",
+      "建照申請日不等於申報勘驗日。",
+      "正確：依法按實際已申報勘驗部分分辨。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第4條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4332",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4332,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜鑑定結果的報備附件",
+    "question": "認可之鑑定機構已認定一棟民宅是高氯離子混凝土建築物。依第5條第一項，所有權人接下來須依法提出什麼？",
+    "options": [
+      "三十日內備文附鑑定報告，向都發局報備",
+      "取得報告六個月後才可請地政機關報備",
+      "只通知原建商，由建商決定是否送件",
+      "把報告留存管委會便已完成公部門程序"
+    ],
+    "answer": 0,
+    "solution": "第5條要求所有權人在受認可機構鑑定後，如果結果屬高氯離子混凝土建築物，須在三十日內備文檢附鑑定報告向都發局報備。這一步須向指定機關作行政處理，不能以留下記錄、聯繫施工方或等候補助日期代替。",
+    "explanation": "第5條要求所有權人在受認可機構鑑定後，如果結果屬高氯離子混凝土建築物，須在三十日內備文檢附鑑定報告向都發局報備。這一步須向指定機關作行政處理，不能以留下記錄、聯繫施工方或等候補助日期代替。",
+    "optionExplanations": [
+      "正確：正確交代期間、資料與機關。",
+      "期限及機關均不合。",
+      "原建商非此處應作報備的唯一主體。",
+      "管委會留存不等於報局。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第5條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4333",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4333,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜整棟協助鑑定之雙重門檻",
+    "question": "已鑑定部分符合其他法定條件並建議整棟鑑定；範圍三戶，占整棟區分所有權9.5%。按第5條第二項，可否依這一申請路徑請都發局協助？",
+    "options": [
+      "只查比例，戶數不影響此路徑",
+      "比例達標，但戶數至少須四戶",
+      "同時達標，可因戶數三戶而免查比例",
+      "戶數達標，區分所有權比例尚不足"
+    ],
+    "answer": 3,
+    "solution": "第5條第二項就部分鑑定結果得請都發局協助整幢或整棟鑑定，設已鑑定戶數二戶以上、區分所有權比例百分之十以上兩個門檻。三戶符合戶數，但百分之九點五不足百分之十，不能以多一戶抵減所欠比例。",
+    "explanation": "第5條第二項就部分鑑定結果得請都發局協助整幢或整棟鑑定，設已鑑定戶數二戶以上、區分所有權比例百分之十以上兩個門檻。三戶符合戶數，但百分之九點五不足百分之十，不能以多一戶抵減所欠比例。",
+    "optionExplanations": [
+      "戶數與比例都明定。",
+      "九點五低於十，戶數下限兩戶。",
+      "兩個門檻不是擇一。",
+      "正確：兩項均須達，只有戶數已足。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第5條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4334",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4334,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜未配合全棟鑑定的程序",
+    "question": "都發局受理符合法定條件的全棟協助鑑定申請，仍有區分所有權人未辦理鑑定。依第5條第三項，都發局有何程序？",
+    "options": [
+      "只要接到申請就必須立即強制拆除其建物",
+      "得限期命辦；屆期未完成得依法強制執行",
+      "只能請已鑑定者補錢，無權命未配合者辦理",
+      "得直接用所有權人群組投票作成替代鑑定"
+    ],
+    "answer": 1,
+    "solution": "都發局在受理協助申請後，可依第三項對未辦鑑定的所有權人命其限期辦理，如逾期未完成，得依行政執行法強制執行。鑑定義務的執行不是拆除公告，也不能用私人投票等方式代替法定鑑定。",
+    "explanation": "都發局在受理協助申請後，可依第三項對未辦鑑定的所有權人命其限期辦理，如逾期未完成，得依行政執行法強制執行。鑑定義務的執行不是拆除公告，也不能用私人投票等方式代替法定鑑定。",
+    "optionExplanations": [
+      "鑑定程序不會直接觸發強制拆除。",
+      "正確：符合法定先限期、逾期得執行的次序。",
+      "條文明定可對未辦者限期。",
+      "私人表決不能代替專業鑑定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第5條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4335",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4335,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜鑑定報告的具體處理",
+    "question": "認可鑑定機構向建物所有權人交了一頁檢測數字，沒有說明劣化程度或可採處理方向。依第6條，何者才是應補成果？",
+    "options": [
+      "劣化程度判定報告及明確具體處理措施",
+      "僅加上儀器品牌與量測人員電話",
+      "只用鑑定費用收據替代判定報告",
+      "等所有權人議決拆除後才須判斷劣化"
+    ],
+    "answer": 0,
+    "solution": "第6條規定鑑定機構依都發局所定原則辦理，並向建物所有權人提出劣化程度判定報告與明確具體的處理措施。個別量測資料可支持判定，卻不能說明全案應如何處理；單據也不能替代專業書面成果。",
+    "explanation": "第6條規定鑑定機構依都發局所定原則辦理，並向建物所有權人提出劣化程度判定報告與明確具體的處理措施。個別量測資料可支持判定，卻不能說明全案應如何處理；單據也不能替代專業書面成果。",
+    "optionExplanations": [
+      "正確：應將判定與後續措施都交給所有權人。",
+      "聯絡及廠牌不會補足專業判斷。",
+      "收據證明支付，不是鑑定成果。",
+      "鑑定本來需提出判定，而非待私人議決。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第6條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4336",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4336,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜鑑定須拆除重建之法定處理",
+    "question": "某建物經認可機構鑑定須拆除重建。依自治條例第7條第一項，何者是都發局最先應辦的事項？",
+    "options": [
+      "由土地所有權人組成研議小組即可取代公告",
+      "等待建物簽訂銷售契約後才自行解除列管",
+      "列管公告，依法通知所有權人停用並限期命拆",
+      "只把結果函送施工廠商，無須通知所有權人"
+    ],
+    "answer": 2,
+    "solution": "第7條第一項對鑑定須拆除重建者，要求都發局列管公告，同時依建築法通知所有權人停止使用並限期拆除。解除列管並非初始措施，私人討論或通知施工人也不會讓這些對外行政措施失去必要。",
+    "explanation": "第7條第一項對鑑定須拆除重建者，要求都發局列管公告，同時依建築法通知所有權人停止使用並限期拆除。解除列管並非初始措施，私人討論或通知施工人也不會讓這些對外行政措施失去必要。",
+    "optionExplanations": [
+      "小組不能代替主管機關公告。",
+      "鑑定須拆除時是列管與限期，不是以買賣解除。",
+      "正確：完整區分列管公告及對所有權人的通知。",
+      "法條指定通知所有權人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第7條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4337",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4337,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜專案重建的原有開發基準",
+    "question": "列管須拆除的建築擬依第7條第二項專案申請重建。經都發局核准後，何組基準是該項允許回復檢討的原有量體資料？",
+    "options": [
+      "不查原有基準，一律採鄰地最近核准量體",
+      "原建蔽率、原容積率或原總樓地板面積，以及原院落深度",
+      "各層均按重建後擬售價格反算建蔽率",
+      "只採現場自行增建的樓地板面積作合法上限"
+    ],
+    "answer": 1,
+    "solution": "第7條第二項在經都發局專案核准的前提，容許按原建蔽率、原容積率或原總樓地板面積及原院落深度重建。借用原建築的法定基準不同於承認後來的任意增建量體，也不能用鄰地的核准案代為決定。",
+    "explanation": "第7條第二項在經都發局專案核准的前提，容許按原建蔽率、原容積率或原總樓地板面積及原院落深度重建。借用原建築的法定基準不同於承認後來的任意增建量體，也不能用鄰地的核准案代為決定。",
+    "optionExplanations": [
+      "鄰地量體不能替代本案原核准資料。",
+      "正確：正確指出專案原基準之項目。",
+      "預測售價不構成規則基準。",
+      "現場增建不當然是法定原基準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第7條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4338",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4338,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜第一、二種住宅區高度界線",
+    "question": "符合第7條第二、三項的臺北市第二種住宅區重建建物，擬查一部分的高度，該部分至面前道路中心線水平距離恰9公尺。只按第7條第三項但書，該部分高度最多多少？",
+    "options": [
+      "36公尺",
+      "50公尺",
+      "45公尺",
+      "不限高度"
+    ],
+    "answer": 2,
+    "solution": "第7條第三項對第一、二種住宅區可放寬指定高度與後院深度相關規定，但仍限定各部分高度不得超過該點至面前道路中心線水平距離的五倍。題中距離九公尺，乘五是四十五；規定放寬不是免除所有高度檢核。",
+    "explanation": "第7條第三項對第一、二種住宅區可放寬指定高度與後院深度相關規定，但仍限定各部分高度不得超過該點至面前道路中心線水平距離的五倍。題中距離九公尺，乘五是四十五；規定放寬不是免除所有高度檢核。",
+    "optionExplanations": [
+      "誤以四倍距離換算。",
+      "引用了不是九公尺的距離或錯誤倍數。",
+      "正確：九乘五為四十五公尺。",
+      "特別規定仍保有五倍高度界線。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第7條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4339",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4339,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜第三種住宅區後側深度",
+    "question": "一案位於第三種住宅區，擬依第7條第二、三項重建。檢討後院深度比時，從基地後面基地線水平深入2公尺處，何者正確？",
+    "options": [
+      "後院限制只在超過三公尺處才恢復",
+      "仍位於三公尺內，後院深度比不得小於該區規定",
+      "從都市道路中心線量三公尺作為後院的基準",
+      "既符合重建特例，三公尺內外都不限制"
+    ],
+    "answer": 1,
+    "solution": "第7條第三項在第三種住宅區把後院深度比分成自後面基地線起三公尺內與其外。題中二公尺在前一範圍，仍不得低於該區後院深度比規定；較遠部分的放寬不會反向作用到緊鄰後界內側。",
+    "explanation": "第7條第三項在第三種住宅區把後院深度比分成自後面基地線起三公尺內與其外。題中二公尺在前一範圍，仍不得低於該區後院深度比規定；較遠部分的放寬不會反向作用到緊鄰後界內側。",
+    "optionExplanations": [
+      "限制區間被顛倒。",
+      "正確：依後面基地線作正確基準並套三公尺。",
+      "道路中心線用於其他高度比較，非此處。",
+      "三公尺內仍受該區限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第7條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4340",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4340,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜重建放寬部分的停車法令",
+    "question": "某列管重建方案含原容積及超出原容積的放寬部分，已排除繳代金的特別情況。依第7條第四項，兩部分停車數量法源如何分？",
+    "options": [
+      "全部都按原申請建照時法令，不分面積",
+      "全部一律只能按申請重建時法令，原部分無例外",
+      "原部分適用重建時法令，放寬部分適用原建照時法令",
+      "原部分得按原申請建照時法令；放寬部分適用申請重建時法令"
+    ],
+    "answer": 3,
+    "solution": "第四項把原核准容積率或原總樓地板面積之重建部分，與超出原容積的放寬部分分開：原部分可用原申請建照時的規定，新增放寬部分須用申請重建時法令。兩時點不可對調，本題不採基地條件符合代金的但書。",
+    "explanation": "第四項把原核准容積率或原總樓地板面積之重建部分，與超出原容積的放寬部分分開：原部分可用原申請建照時的規定，新增放寬部分須用申請重建時法令。兩時點不可對調，本題不採基地條件符合代金的但書。",
+    "optionExplanations": [
+      "放寬量須用新申請時之規定。",
+      "條文給原有部分採舊規定的途徑。",
+      "新舊法規對象對調。",
+      "正確：對兩個量體適用法規版本分開檢查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第7條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4341",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4341,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜同使用執照基地一併重建",
+    "question": "同一使用執照基地內部分整棟建物已依法列管，結構體未獨立造成無法獨棟重建；基地內全部建物擬一併拆除重建。依第7條末項，何者正確？",
+    "options": [
+      "僅列管部分可以重建，同基地其餘各棟絕對不能併辦",
+      "只要門牌相鄰但不同使用執照基地，亦可直接一併準用",
+      "符合指定條件時，一併重建得準用第二至第五項",
+      "同基地所有建物不論是否一併拆除，都能自動援引優惠"
+    ],
+    "answer": 2,
+    "solution": "第7條末項著眼於同一使用執照基地中，部分整幢或整棟已列管且因結構未獨立或地籍未分割無法取得產權而不能獨立拆除重建。基地所有建物一併拆除重建時，才可準用所列各項，並非地理相近或同一基地即可無條件適用。",
+    "explanation": "第7條末項著眼於同一使用執照基地中，部分整幢或整棟已列管且因結構未獨立或地籍未分割無法取得產權而不能獨立拆除重建。基地所有建物一併拆除重建時，才可準用所列各項，並非地理相近或同一基地即可無條件適用。",
+    "optionExplanations": [
+      "法條特設全部一併重建的可能。",
+      "相鄰不等於同一使用執照基地。",
+      "正確：明確連結共用基地、不能單拆及全部併辦前提。",
+      "漏掉所有建物一併拆除重建。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第7條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4342",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4342,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜停止使用展延的證明",
+    "question": "已被列管並通知停止使用的所有權人，欲依第7條之1提具資料申請展延。哪一種內容對應條文本身？",
+    "options": [
+      "只附施工廠商報價單，展延當然生效",
+      "具簽證的安全判定書或原鑑定機構報告，載明一定期間無即刻危險且尚可使用",
+      "僅附附近同類建築租賃廣告證明租屋困難",
+      "住戶投票一致同意居住即可延長，不用送主管機關"
+    ],
+    "answer": 1,
+    "solution": "第七條之一讓所有權人以專業技師或建築師現勘簽證之安全判定書，或原鑑定機構報告作申請依據；文件須載明一定期間無即刻性危險、尚可繼續使用。提出申請不同於機關已准，不得由住戶決議或成本資料替代安全判定。",
+    "explanation": "第七條之一讓所有權人以專業技師或建築師現勘簽證之安全判定書，或原鑑定機構報告作申請依據；文件須載明一定期間無即刻性危險、尚可繼續使用。提出申請不同於機關已准，不得由住戶決議或成本資料替代安全判定。",
+    "optionExplanations": [
+      "報價內容不能導致條文展延。",
+      "正確：文件途徑及證明命題均有條文依據。",
+      "租金或租屋困難不證成安全。",
+      "住戶同意無法代替簽證及審查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第7條之1",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4343",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4343,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜補強完工與取消列管",
+    "question": "依鑑定要求補強的建物已完工，所有權人只有承商竣工單。依第8條第一項，要取消列管還要做什麼？",
+    "options": [
+      "監造或施工商記錄完工即自動解除列管",
+      "管委會自行公告完工後，主管機關不得查驗",
+      "委認可鑑定機構複核簽證，報都發局核定後公告取消",
+      "只需付清工程款，列管次日即終止"
+    ],
+    "answer": 2,
+    "solution": "第8條要求完工後由所有權人委都發局認可鑑定機構辦理複核簽證，證明規定工程已完成，再報都發局核定後取消列管並公告。承商竣工單只表示其工作已做，不具備獨立複核與法定核定效果。",
+    "explanation": "第8條要求完工後由所有權人委都發局認可鑑定機構辦理複核簽證，證明規定工程已完成，再報都發局核定後取消列管並公告。承商竣工單只表示其工作已做，不具備獨立複核與法定核定效果。",
+    "optionExplanations": [
+      "一般承商紀錄不代替複核簽證。",
+      "管委會不能自行作主管處分。",
+      "正確：有專業複核與主管核定的完整順序。",
+      "付款與法定取消列管的條件不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第8條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4344",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4344,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜補強期限延展",
+    "question": "某所有權人因不可歸責於己的情形，無法在指定期限內完成已列管的補強。僅依第8條第二項，哪項適當？",
+    "options": [
+      "所有權人可在公開公告中自行設定新期限",
+      "得向都發局申請展延，不因此自動延長",
+      "任何情況逾期一概不得申請展延",
+      "只需事後向承商口頭告知，即法定延長"
+    ],
+    "answer": 1,
+    "solution": "第8條第二項對不可歸責於所有權人的情況設申請展延的途徑，讓都發局依個案處理，而非只有原期屆滿一律不得延展。不可歸責是提出申請的事由，不會因事由存在而使所有權人取得單方定期或自動延期的權力。",
+    "explanation": "第8條第二項對不可歸責於所有權人的情況設申請展延的途徑，讓都發局依個案處理，而非只有原期屆滿一律不得延展。不可歸責是提出申請的事由，不會因事由存在而使所有權人取得單方定期或自動延期的權力。",
+    "optionExplanations": [
+      "期限不能由所有權人單方改定。",
+      "正確：符合原因及向主管機關申請的程序。",
+      "忽略條文明文的延展途徑。",
+      "告知承商與報主管機關不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第8條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4345",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4345,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜補強補助申請起算",
+    "question": "所有權人如期完成防蝕工程並備妥完工照、費用及複核簽證。依第8條第三項，補助申請的三十日期間從何基準起算？",
+    "options": [
+      "指定期限屆滿後",
+      "都發局列管公告發布時",
+      "開始估價或材料進場時",
+      "所有權人購買建物時"
+    ],
+    "answer": 0,
+    "solution": "本項把補助申請放在依指定期限完成工程後，並以指定期限屆滿起算三十日內向都發局送費用、照片及複核簽證等。不能用購屋、列管公告或開工日期代替本條的期限基準，也不要混同工程本身完成期限。",
+    "explanation": "本項把補助申請放在依指定期限完成工程後，並以指定期限屆滿起算三十日內向都發局送費用、照片及複核簽證等。不能用購屋、列管公告或開工日期代替本條的期限基準，也不要混同工程本身完成期限。",
+    "optionExplanations": [
+      "正確：對應條文的指定期限屆滿。",
+      "列管起點與補助申請起算不同。",
+      "估價及進場也不構成指定期限到期。",
+      "房屋買賣日期非本案工期。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第8條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4346",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4346,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜如期補強核實補助上限",
+    "question": "假設符合第8條補助條件，某一戶的可核實費用為126,000元。依第四項，光就每戶法定上限，最多可核多少？",
+    "options": [
+      "100,000元",
+      "150,000元",
+      "200,000元",
+      "126,000元"
+    ],
+    "answer": 0,
+    "solution": "第8條第四項先採依實支費用核實發給，但每戶補助不得超過十萬元。可核實支出十二萬六千元高於上限，不能因費用證明足而全額給付，也不能套用拆除重建採用的其他條件或費用上限。",
+    "explanation": "第8條第四項先採依實支費用核實發給，但每戶補助不得超過十萬元。可核實支出十二萬六千元高於上限，不能因費用證明足而全額給付，也不能套用拆除重建採用的其他條件或費用上限。",
+    "optionExplanations": [
+      "正確：核實額與十萬元上限取較低。",
+      "不是補強或防蝕補助的上限。",
+      "混入了拆除重建的不同額度概念。",
+      "超過每戶十萬元。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第8條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4347",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4347,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜可補強樓棟合意重建",
+    "question": "一幢被鑑定可加勁補強的列管建物，所有權人合意拆除重建。僅依第8條末項，相關補助每戶總和限制為何？",
+    "options": [
+      "仍只能提出一筆十萬元，不得準用任何重建條文",
+      "可同領十萬元及二十萬元，絕無總額限制",
+      "不得超過二十萬元",
+      "可按每戶自行分配，不設上限"
+    ],
+    "answer": 2,
+    "solution": "第8條末項對鑑定可加勁補強或防蝕處理、而經所有權人合意拆除重建的案件，明列可準用前條指定各項，另設每戶補助費用總和不得超過二十萬元。不能由兩種措施的個別數字推導可無條件疊加。",
+    "explanation": "第8條末項對鑑定可加勁補強或防蝕處理、而經所有權人合意拆除重建的案件，明列可準用前條指定各項，另設每戶補助費用總和不得超過二十萬元。不能由兩種措施的個別數字推導可無條件疊加。",
+    "optionExplanations": [
+      "忽略條文明定可以準用的機制。",
+      "個別額度不構成可超過合計上限。",
+      "正確：正確對應這一情境的合計上限。",
+      "每戶有明定總額限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第8條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4348",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4348,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜減免稅務機關通知",
+    "question": "主管機關收到符合規定、鑑定須補強的案件。依第9條第一項，房屋稅減免的行政分工為何？",
+    "options": [
+      "業主只向水費機關申請，即自動減免房屋稅",
+      "鑑定機構出具意見書即可自行變更稅籍",
+      "都發局可直接用修繕發票調降全市稅率",
+      "都發局應通知主管稅捐稽徵機關依法處理"
+    ],
+    "answer": 3,
+    "solution": "第9條第一項對鑑定須加勁補強、防蝕或拆除重建者，要求都發局通知主管稅捐稽徵機關依法減免房屋稅捐。都發局負責相關建物資訊通知，並非自行設定稅率，鑑定人或用水機關也不行使稅捐機關職權。",
+    "explanation": "第9條第一項對鑑定須加勁補強、防蝕或拆除重建者，要求都發局通知主管稅捐稽徵機關依法減免房屋稅捐。都發局負責相關建物資訊通知，並非自行設定稅率，鑑定人或用水機關也不行使稅捐機關職權。",
+    "optionExplanations": [
+      "水費行政和房屋稅不同。",
+      "專業鑑定不能單獨變動稅籍。",
+      "都發局通知而非改稅率。",
+      "正確：辨明通知方與稅務執行機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第9條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4349",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4349,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜監造承造責任之移送",
+    "question": "建物經鑑定屬高氯離子混凝土建築物，資料顯示涉及原監造人責任且可能有刑責。依第10條，都發局的處理？",
+    "options": [
+      "僅提民間調解即可排除懲戒及司法程序",
+      "只通知管委會，不依法移送",
+      "只由都發局代替法院終局判刑",
+      "依法移送相關懲戒委員會，涉及刑責並移送司法機關"
+    ],
+    "answer": 3,
+    "solution": "第10條就原相關監造人或承造人應負的責任，規定依法移送相關懲戒委員會審議；涉及刑事責任時再移送司法機關偵辦。主管建築機關移送並不等於先認定刑事有罪，私人協調也不代替該條角色。",
+    "explanation": "第10條就原相關監造人或承造人應負的責任，規定依法移送相關懲戒委員會審議；涉及刑事責任時再移送司法機關偵辦。主管建築機關移送並不等於先認定刑事有罪，私人協調也不代替該條角色。",
+    "optionExplanations": [
+      "調解不能排除條文的法定移送。",
+      "通知住戶組織不取代移送。",
+      "都發局不是判刑機關。",
+      "正確：行政專業責任與可能的刑事責任分流。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市高氯離子混凝土建築物善後處理自治條例（115年11月13日府法綜字第1153072761號令增訂第7條之1；依第11條及地方制度法第32條第4項，115年11月15日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市高氯離子混凝土建築物善後處理自治條例第10條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4350",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4350,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜準則定義之原容積率",
+    "question": "設計人把辦法的原容積率直接照抄舊建照上的容積率，不再檢討。依善後處理準則第3條第三款，何者才是所定定義？",
+    "options": [
+      "一律沿用早年建照表上的原始百分比，不作核算",
+      "依掛號申請重建建照時的技術規則核算原建築容積樓地板面積，再除基地面積",
+      "以全棟估價所得的租賃收益除以基地成本",
+      "以首層含庭院面積除地價作為原容積率"
+    ],
+    "answer": 1,
+    "solution": "準則第3條第三款的原容積率，是就原建築物地面以上及地下各層，依掛號申請重建建照時的建築技術規則核算容積樓地板面積，再除基地面積。舊建照資料用於辨識原有建築，但不代表法定定義就是照抄原百分比。",
+    "explanation": "準則第3條第三款的原容積率，是就原建築物地面以上及地下各層，依掛號申請重建建照時的建築技術規則核算容積樓地板面積，再除基地面積。舊建照資料用於辨識原有建築，但不代表法定定義就是照抄原百分比。",
+    "optionExplanations": [
+      "漏掉現行條文指定的重算方式。",
+      "正確：把原建物事實與重建掛號時的核算規則分開。",
+      "收益與成本不是容積計算項。",
+      "首層和地價無法表明容積樓地板面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市政府辦理高氯離子混凝土建築物善後處理準則（109年1月8日府法綜字第1093000407號令修正發布全文10條；依第10條及地方制度法第32條第4項，109年1月10日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市政府辦理高氯離子混凝土建築物善後處理準則第3條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL055086"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4351",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4351,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜原總樓地板面積範圍",
+    "question": "依善後處理準則第3條第四款整理原總樓地板面積；原建照核准地面以上900、地下350平方公尺，後來未經核准加建60。原總樓地板面積是多少？",
+    "options": [
+      "900平方公尺",
+      "1,310平方公尺",
+      "960平方公尺",
+      "1,250平方公尺"
+    ],
+    "answer": 3,
+    "solution": "準則第3條第四款的原總樓地板面積，是原建物申請建照時獲核准的地面以上及地下各層樓地板面積之和。九百加三百五十得一千二百五十，無核准的後增部分不計；地下層也不能在這一總量定義中全數排除。",
+    "explanation": "準則第3條第四款的原總樓地板面積，是原建物申請建照時獲核准的地面以上及地下各層樓地板面積之和。九百加三百五十得一千二百五十，無核准的後增部分不計；地下層也不能在這一總量定義中全數排除。",
+    "optionExplanations": [
+      "漏掉已核准地下樓層。",
+      "誤把未核准後增六十加入。",
+      "既漏地下又加違反題設的後增面積。",
+      "正確：正確相加兩類核准樓地板面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市政府辦理高氯離子混凝土建築物善後處理準則（109年1月8日府法綜字第1093000407號令修正發布全文10條；依第10條及地方制度法第32條第4項，109年1月10日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市政府辦理高氯離子混凝土建築物善後處理準則第3條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL055086"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4352",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4352,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜專案重建原容積率算法",
+    "question": "依善後處理準則第4條第一款採原容積率路徑，地面以上原容積樓地板面積A₁為1,000、地下B₁為200、不計容積C₁為300平方公尺。重建總樓地板面積最大值？",
+    "options": [
+      "1,560平方公尺",
+      "1,860平方公尺",
+      "1,950平方公尺",
+      "1,500平方公尺"
+    ],
+    "answer": 1,
+    "solution": "此路徑按準則把地上與地下原容積面積相加，乘百分之一百三十，再另外加計不計容積的部分。題中是一千二百乘一點三為一千五百六十，再加三百為一千八百六十，不計容積部分並不再次乘上放寬比例。",
+    "explanation": "此路徑按準則把地上與地下原容積面積相加，乘百分之一百三十，再另外加計不計容積的部分。題中是一千二百乘一點三為一千五百六十，再加三百為一千八百六十，不計容積部分並不再次乘上放寬比例。",
+    "optionExplanations": [
+      "漏掉外加的三百。",
+      "正確：容積基礎先放大，再加不計容積量。",
+      "等同誤將可外加的不計容積面積也放大。",
+      "只是三部分原數相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市政府辦理高氯離子混凝土建築物善後處理準則（109年1月8日府法綜字第1093000407號令修正發布全文10條；依第10條及地方制度法第32條第4項，109年1月10日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市政府辦理高氯離子混凝土建築物善後處理準則第4條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL055086"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4353",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4353,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜地下層面積的重建配置",
+    "question": "依第4條專案核准重建，設計人擬把原核准及其放寬的地下樓地板面積挪到地上樓層。僅查第三款，何者正確？",
+    "options": [
+      "只有放寬部分應在地下，原核准面積可全移地上",
+      "只要地下樓梯仍在原位，地下樓地板面積均可不留",
+      "放寬後全部可移地上，無需受樓層限制",
+      "這些地下層原核准及放寬面積重建時仍應配置地下層"
+    ],
+    "answer": 3,
+    "solution": "準則第4條第三款明定地下層原核准及放寬的樓地板面積在重建時應配置於地下層。總樓地板面積上限及樓層配置限制功能不同，算出放寬面積不等於可全部移到地面以上，也不能用樓梯位置代替。",
+    "explanation": "準則第4條第三款明定地下層原核准及放寬的樓地板面積在重建時應配置於地下層。總樓地板面積上限及樓層配置限制功能不同，算出放寬面積不等於可全部移到地面以上，也不能用樓梯位置代替。",
+    "optionExplanations": [
+      "第三款同時限制原核准地下量。",
+      "樓梯位置與地下樓地板量不可互換。",
+      "漏掉明文的地下配置。",
+      "正確：同時涵蓋地下原核准與放寬兩種量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市政府辦理高氯離子混凝土建築物善後處理準則（109年1月8日府法綜字第1093000407號令修正發布全文10條；依第10條及地方制度法第32條第4項，109年1月10日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市政府辦理高氯離子混凝土建築物善後處理準則第4條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL055086"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4354",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4354,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜補助戶數的門牌基準",
+    "question": "重建補助提出前，住戶把某戶室內自分隔為兩個使用單元。依準則第7條第二項，補助戶數如何認定？",
+    "options": [
+      "以完工後新設的門牌數作回溯認定",
+      "按照施工前現場劃出的每一處入口計",
+      "以列管公告當時地政機關登記產權之門牌計",
+      "受理補助時依住戶戶籍人口重新計算"
+    ],
+    "answer": 2,
+    "solution": "準則第7條第二項以列管公告當時地政機關登記產權的門牌計算申請補助戶數。該時點及登記來源是為維持一致基準，室內後續小隔間、門牌自編或人口變動，不會依該款自動增加可計戶數。",
+    "explanation": "準則第7條第二項以列管公告當時地政機關登記產權的門牌計算申請補助戶數。該時點及登記來源是為維持一致基準，室內後續小隔間、門牌自編或人口變動，不會依該款自動增加可計戶數。",
+    "optionExplanations": [
+      "不用完工後的資料回溯替換。",
+      "現場出入口不等同登記門牌。",
+      "正確：同時符合列管公告時及地政登記門牌。",
+      "依的是產權門牌，不是人口戶籍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市政府辦理高氯離子混凝土建築物善後處理準則（109年1月8日府法綜字第1093000407號令修正發布全文10條；依第10條及地方制度法第32條第4項，109年1月10日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市政府辦理高氯離子混凝土建築物善後處理準則第7條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL055086"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4355",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4355,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜拆除重建補助書件用途",
+    "question": "甲為已拆除完成的重建補助，乙為改善完工的加勁補強補助。若只查準則第7條第三項，甲而非乙需要哪一組與拆除本身相關的資料？",
+    "options": [
+      "拆除核准證明文件及拆除完成照片",
+      "社區公共設施的保固清冊及交接附件",
+      "建築物所有權狀影本及相關費用申請書",
+      "加勁補強費用付款證明及複核簽證報告"
+    ],
+    "answer": 0,
+    "solution": "準則第7條第三項針對拆除重建補助列拆除核准證明與拆除完成照片，證明有合法程序並已完成拆除。補強費用與複核報告是另一種申請文件；所有權資料及個別費用申請書並不是只有拆除一類才需要。",
+    "explanation": "準則第7條第三項針對拆除重建補助列拆除核准證明與拆除完成照片，證明有合法程序並已完成拆除。補強費用與複核報告是另一種申請文件；所有權資料及個別費用申請書並不是只有拆除一類才需要。",
+    "optionExplanations": [
+      "正確：直接對應拆除核准和拆除完工的專屬附件。",
+      "公共設施一般保固附件不是本款拆除證明。",
+      "兩種類型都需要所有權證明及其申請書。",
+      "這一組是第七條第四項補強用途。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市政府辦理高氯離子混凝土建築物善後處理準則（109年1月8日府法綜字第1093000407號令修正發布全文10條；依第10條及地方制度法第32條第4項，109年1月10日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市政府辦理高氯離子混凝土建築物善後處理準則第7條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL055086"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4356",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4356,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜補助成果效益評估",
+    "question": "所有權人已獲准補助，主張都發局一經匯款就不得再作任何成果考核。依準則第7條第六項，何者正確？",
+    "options": [
+      "都發局得定期辦理補助案件成果考核及效益評估",
+      "成果評估只可由受補助者自行做並拒交資料",
+      "撥款後一律不得追蹤、考核任何補助成果",
+      "由不動產仲介每年決定考核成績，機關不得參與"
+    ],
+    "answer": 0,
+    "solution": "準則第7條在補助核定撥付之外，末項仍保留都發局得定期辦理成果考核以及效益評估的權限。完成匯款是經費支付階段，不能由此推論行政機關對補助成果已無檢視權，或把該權限移給市場服務人員。",
+    "explanation": "準則第7條在補助核定撥付之外，末項仍保留都發局得定期辦理成果考核以及效益評估的權限。完成匯款是經費支付階段，不能由此推論行政機關對補助成果已無檢視權，或把該權限移給市場服務人員。",
+    "optionExplanations": [
+      "正確：符合官方定期成果考核及效益評估。",
+      "受補助人不是本條指定唯一考核者。",
+      "忽略末項明定的行政權限。",
+      "不動產仲介不承接都發局的權限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市政府辦理高氯離子混凝土建築物善後處理準則（109年1月8日府法綜字第1093000407號令修正發布全文10條；依第10條及地方制度法第32條第4項，109年1月10日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市政府辦理高氯離子混凝土建築物善後處理準則第7條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL055086"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4357",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4357,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市高氯離子建物｜不實申請與追回補助",
+    "question": "補助已經核撥，後續查出受補助人提出隱匿事實的文件。依準則第8條，都發局得採何種處理？",
+    "options": [
+      "撤銷或廢止原核准補助的一部或全部，並追回相應費用",
+      "轉移至其他補助計畫即可，無須處理原核准",
+      "直接沒收受補助人名下全部不動產",
+      "只能口頭警告，既已匯款就不得處理"
+    ],
+    "answer": 0,
+    "solution": "準則第8條對以詐欺或其他不正當方法，或檢具虛偽、隱匿等不實資料申請者，容許都發局撤銷或廢止原核准處分之一部或全部，並追回已發補助的一部或全部。針對原補助處分及已撥款處理，不等於沒收不動產。",
+    "explanation": "準則第8條對以詐欺或其他不正當方法，或檢具虛偽、隱匿等不實資料申請者，容許都發局撤銷或廢止原核准處分之一部或全部，並追回已發補助的一部或全部。針對原補助處分及已撥款處理，不等於沒收不動產。",
+    "optionExplanations": [
+      "正確：對原核准和已撥款都有明文的處理途徑。",
+      "改補助名目未處理不實申請。",
+      "法條未設沒收全部不動產。",
+      "付款不消滅依法追回的權限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市政府辦理高氯離子混凝土建築物善後處理準則（109年1月8日府法綜字第1093000407號令修正發布全文10條；依第10條及地方制度法第32條第4項，109年1月10日發生效力）",
+    "explanationSources": [
+      {
+        "title": "臺北市政府辦理高氯離子混凝土建築物善後處理準則第8條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL055086"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3707",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3707,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜持載變形與初值",
+    "question": "兩根再生塑膠仿木板的梁試驗尺寸相同。甲是施加長時間固定力，乙只做快速加載斜率。若要從實驗直接判讀持續變形，應查哪份資料？",
+    "options": [
+      "甲，需看力維持期間各時刻的變形",
+      "兩份均不可，只能依材料名稱判讀",
+      "乙，快速載入最高值已包含任意時長的效應",
+      "兩份均可，因試片長度與材料相同"
+    ],
+    "answer": 0,
+    "solution": "持續變形的判讀需要確認外力大致維持不變，並比較多個時刻對應的位移。快速載入曲線可以建立瞬時反應基準，但沒有後續的持力時間資訊。即使試片外形相同，也不可能由快載的一個點直接重建持載位移曲線。",
+    "explanation": "持續變形的判讀需要確認外力大致維持不變，並比較多個時刻對應的位移。快速載入曲線可以建立瞬時反應基準，但沒有後續的持力時間資訊。即使試片外形相同，也不可能由快載的一個點直接重建持載位移曲線。",
+    "optionExplanations": [
+      "正確：持力歷程提供延時位移的直接觀測",
+      "材料名稱不能代替力與時間紀錄",
+      "快速載入沒有指定持力時間",
+      "幾何相同仍不會生成時間資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3708",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3708,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜持載變形與初值",
+    "question": "假想塑木板持定荷重下，剛讀到載重時位移 2.4 mm，六小時後 3.6 mm。若定義「延時增加量相對初始位移」的比為何？",
+    "options": [
+      "0.33",
+      "1.50",
+      "0.67",
+      "0.50"
+    ],
+    "answer": 3,
+    "solution": "所問是六小時後的總位移扣掉初始值，剩下延時增加量一點二毫米，再以初始二點四毫米為分母，所得為零點五。總位移是初始與後續增加的合成，用總位移作分子則會得到另一個倍數而非本題定義。",
+    "explanation": "所問是六小時後的總位移扣掉初始值，剩下延時增加量一點二毫米，再以初始二點四毫米為分母，所得為零點五。總位移是初始與後續增加的合成，用總位移作分子則會得到另一個倍數而非本題定義。",
+    "optionExplanations": [
+      "使用末位移當新增位移的分母",
+      "總量除初始位移的結果",
+      "將初始量除以末量，未用指定增量",
+      "正確：增量扣除初始後再依初始正規化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3709",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3709,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜持載變形與初值",
+    "question": "持力塑木板試驗的三個瞬間位置相對初始地面基準為：放力前 +0.3 mm、才到目標力 +2.0 mm、八小時 +3.2 mm。若求從到力後才開始增加的變形量，為何？",
+    "options": [
+      "2.9 mm",
+      "1.2 mm",
+      "1.7 mm",
+      "3.2 mm"
+    ],
+    "answer": 1,
+    "solution": "題目指定到達目標力的時刻作時間起點，所以應比較八小時和才到力的同表讀值。兩者相減後為一點二毫米。放力前的非零位置可用於另算初始載入變形，但不該代替此題的起始讀數；固定零點在單表取差中也會相消。",
+    "explanation": "題目指定到達目標力的時刻作時間起點，所以應比較八小時和才到力的同表讀值。兩者相減後為一點二毫米。放力前的非零位置可用於另算初始載入變形，但不該代替此題的起始讀數；固定零點在單表取差中也會相消。",
+    "optionExplanations": [
+      "此為試驗全程從放力前開始的總變化",
+      "正確：以指定的到力讀值為最初時間",
+      "是尚未進入持力前的初始變形",
+      "是末位置裸值，未扣指定初始時刻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3710",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3710,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜持載變形與初值",
+    "question": "一根塑木板保持同一力。位移第 1 小時 2.2 mm、第 3 小時 3.0 mm、第 9 小時 3.6 mm。兩時間區間平均延時變形速率何者正確？",
+    "options": [
+      "每小時 0.40 與 0.60 mm",
+      "每小時 0.80 與 0.60 mm",
+      "每小時 0.40 與 0.10 mm",
+      "每小時 0.27 與 0.10 mm"
+    ],
+    "answer": 2,
+    "solution": "第一區間由第一小時到第三小時，長兩小時；多零點八毫米，所以平均每小時零點四。第二區間長六小時，多零點六，平均每小時零點一。比較斜率要用區間歷時，不能把時刻讀數直接當成每一段分母。",
+    "explanation": "第一區間由第一小時到第三小時，長兩小時；多零點八毫米，所以平均每小時零點四。第二區間長六小時，多零點六，平均每小時零點一。比較斜率要用區間歷時，不能把時刻讀數直接當成每一段分母。",
+    "optionExplanations": [
+      "第二段少除六小時的區間長",
+      "只計算位移差而未換算速率",
+      "正確：用每區間的位移差除各自時間差",
+      "首段從第一小時至第三小時，不是三小時"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3711",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3711,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜持載變形與初值",
+    "question": "兩份塑木梁持力試驗相同邊界都在相同時點取總位移。甲施力 4 kN、位移 6 mm；乙施力 5 kN、位移 6.5 mm。若題意只比較該點位移除以施力，哪組較高？",
+    "options": [
+      "乙 1.50 mm/kN，高於甲的 1.30 mm/kN",
+      "兩組相同，因差不到一毫米",
+      "乙較高，因總位移 6.5 mm 較大",
+      "甲 1.50 mm/kN，高於乙的 1.30 mm/kN"
+    ],
+    "answer": 3,
+    "solution": "原始位移受力的大小不一，不能只比兩個毫米數。分別把各位移除以對應力，甲為六除四等於一點五，乙為六點五除五等於一點三毫米每千牛頓。這是題設在該時點的構件柔度比對，不涉及任意加載下的普遍比例。",
+    "explanation": "原始位移受力的大小不一，不能只比兩個毫米數。分別把各位移除以對應力，甲為六除四等於一點五，乙為六點五除五等於一點三毫米每千牛頓。這是題設在該時點的構件柔度比對，不涉及任意加載下的普遍比例。",
+    "optionExplanations": [
+      "兩組對應順序取反",
+      "數字接近仍不代表兩個柔度相等",
+      "沒有考慮乙採用較高的作用力",
+      "正確：以各自力量正規化後甲的讀值較高"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3712",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3712,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜持載變形與初值",
+    "question": "塑木持力試驗以「位移」表示跨中撓度，另一份文獻以「應變」表示梁側的小測長伸長。如何保留兩者區別？",
+    "options": [
+      "取各自最大值相除即可恢復未量測資訊",
+      "報出位置、長度基準以及各自單位",
+      "把各欄都標毫米即可視為直接變形量",
+      "兩者共用時間軸，故是同一物理量"
+    ],
+    "answer": 1,
+    "solution": "跨中的撓度是一處相對支座的長度變化；應變則是指定測長內的相對長度變化，並有方向。兩個量可用於不同層級的判讀，卻不能只靠圖上數據時間相同便互換。保留儀器位置、標距和讀值單位較能支持可追溯比較。",
+    "explanation": "跨中的撓度是一處相對支座的長度變化；應變則是指定測長內的相對長度變化，並有方向。兩個量可用於不同層級的判讀，卻不能只靠圖上數據時間相同便互換。保留儀器位置、標距和讀值單位較能支持可追溯比較。",
+    "optionExplanations": [
+      "峰值資料不足以反推完整量測場",
+      "正確：所問需保留物理量和量測幾何邊界",
+      "應變本身不等同毫米位移",
+      "同一時點也能量到不同類型的反應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3713",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3713,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜持載變形與初值",
+    "question": "塑木板定力試驗某點瞬時柔度 0.30 mm/kN；依題設線性疊加，三小時的延時增量柔度另為 0.12 mm/kN。力為 5 kN，三小時總位移為何？",
+    "options": [
+      "0.90 mm",
+      "1.50 mm",
+      "0.60 mm",
+      "2.10 mm"
+    ],
+    "answer": 3,
+    "solution": "總柔度需要合併瞬時和之後的延遲兩部分，也就是零點三零加零點一二毫米每千牛頓。乘持定的五千牛頓後得到兩點一毫米。若只採一項，得到的只是瞬時或延時的份額；在題定線性下這兩項應相加而非相減。",
+    "explanation": "總柔度需要合併瞬時和之後的延遲兩部分，也就是零點三零加零點一二毫米每千牛頓。乘持定的五千牛頓後得到兩點一毫米。若只採一項，得到的只是瞬時或延時的份額；在題定線性下這兩項應相加而非相減。",
+    "optionExplanations": [
+      "把後續增加錯當成抵消瞬時變化",
+      "只計瞬時柔度",
+      "只計延時增量柔度",
+      "正確：相同作用力乘兩個合計柔度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3714",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3714,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜持載變形與初值",
+    "question": "一份研究報隔天下午的塑木板撓度比隔日早晨小，但荷重紀錄不完整。能否直接宣告材料具備負的持載變形？",
+    "options": [
+      "不能，應將較小值直接從報表中刪除",
+      "能，兩時刻位移差的負號就是完整材料證明",
+      "能，只要使用同一片板就不需要荷重紀錄",
+      "不能，先檢查力、溫度與量測點是否一致"
+    ],
+    "answer": 3,
+    "solution": "持載時間比較要求兩時刻的荷重與量測條件清楚。取到較小讀值可能涉及卸載、環境、參考點或儀器變化，題目沒有資料可以排除這些差異。因此可以報讀值差，不能直接把其負號當成材料本身的普遍反應。",
+    "explanation": "持載時間比較要求兩時刻的荷重與量測條件清楚。取到較小讀值可能涉及卸載、環境、參考點或儀器變化，題目沒有資料可以排除這些差異。因此可以報讀值差，不能直接把其負號當成材料本身的普遍反應。",
+    "optionExplanations": [
+      "保留異常讀值後追查才可核實",
+      "數字為負不會自動提供原因",
+      "同一片板仍可能遭遇不同載入與環境",
+      "正確：先讓觀測邊界足以支持因果判讀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3715",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3715,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜溫度及條件辨析",
+    "question": "兩份塑木梁持載曲線相差明顯，甲試驗室溫度為 20°C，乙為 35°C；兩組也不是同一來源材料。哪句結論適合公開？",
+    "options": [
+      "只要同屬塑木，材料來源就可視為相同",
+      "因溫度明確不同，全部差異可以用溫度解釋",
+      "可以報組間差，但不能單歸因給溫度",
+      "溫度未一致，應不留任何原始數據"
+    ],
+    "answer": 2,
+    "solution": "溫度可能影響聚合物組件的延時變形，材料組成與批次也可能造成差別。兩項條件同時改變時，這種兩組比較無法分離其中一項的效應。應保留原始差異、載入與環境紀錄，再安排相同材料及其他條件的適當對照。",
+    "explanation": "溫度可能影響聚合物組件的延時變形，材料組成與批次也可能造成差別。兩項條件同時改變時，這種兩組比較無法分離其中一項的效應。應保留原始差異、載入與環境紀錄，再安排相同材料及其他條件的適當對照。",
+    "optionExplanations": [
+      "材料通稱不能證明相同成分與批次",
+      "只知道溫度不同並不能排除材料差",
+      "正確：兩個變因同時不同，不能唯一歸因",
+      "資料可在註明界限後作為原始觀測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3716",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3716,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜溫度及條件辨析",
+    "question": "假想塑木梁長標距 2.0 m，升溫 15°C；沿梁長量到自由熱伸長 1.8 mm。若假設量測範圍均溫線性，等效線膨脹係數為何？",
+    "options": [
+      "6 × 10⁻⁶/°C",
+      "120 × 10⁻⁶/°C",
+      "60 × 10⁻⁶/°C",
+      "900 × 10⁻⁶/°C"
+    ],
+    "answer": 2,
+    "solution": "自由熱伸長等於等效線膨脹係數乘初始標距與溫度差。將標距換成兩千毫米，分母為兩千乘十五，拿實測一點八毫米除後得到六十乘十的負六次方每攝氏度。此數是題設溫度區間的等效材料讀值，不是移植其他製品的通值。",
+    "explanation": "自由熱伸長等於等效線膨脹係數乘初始標距與溫度差。將標距換成兩千毫米，分母為兩千乘十五，拿實測一點八毫米除後得到六十乘十的負六次方每攝氏度。此數是題設溫度區間的等效材料讀值，不是移植其他製品的通值。",
+    "optionExplanations": [
+      "公尺與毫米被混用後少一個十倍",
+      "相當於把標距縮成一半",
+      "正確：以同一長度單位代入標距及溫差",
+      "只除標距，還未消除本階段溫差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3717",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3717,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜溫度及條件辨析",
+    "question": "同一假想塑木板只在兩端間自由伸縮，兩段各長 1.0 m，線膨脹係數均為 50×10⁻⁶/°C。第一段升溫 10°C，第二段升溫 20°C。只求兩段沿長向總自由伸長。",
+    "options": [
+      "3.00 mm",
+      "1.50 mm",
+      "0.75 mm",
+      "2.00 mm"
+    ],
+    "answer": 1,
+    "solution": "題設兩段在長度方向串接且可自由伸縮，所以總伸長是兩個各自伸長相加。第一段用一千毫米乘五十乘十的負六次方再乘十得到零點五毫米。第二段溫差加倍，得到一毫米，相加為一點五毫米。",
+    "explanation": "題設兩段在長度方向串接且可自由伸縮，所以總伸長是兩個各自伸長相加。第一段用一千毫米乘五十乘十的負六次方再乘十得到零點五毫米。第二段溫差加倍，得到一毫米，相加為一點五毫米。",
+    "optionExplanations": [
+      "把兩段的溫差和值重複套用整個標距",
+      "正確：各段使用自身溫差後加總",
+      "只以兩段平均伸長當成總量",
+      "將較大的溫差套用整個兩公尺"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3718",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3718,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜溫度及條件辨析",
+    "question": "假想塑木梁上下表面測得溫差增加但荷重不變，影片顯示下彎同時增大。只就該一次資料，哪個聲明有足夠證據？",
+    "options": [
+      "可宣稱溫度梯度一定是增撓唯一原因",
+      "影片已有撓度，不必保留溫度或時間資料",
+      "可證明持力後所有增撓都一定與溫度無關",
+      "只能報時點相關，不能把全部增撓歸因單一機制"
+    ],
+    "answer": 3,
+    "solution": "上下表面溫差可能帶來彎曲，也可能同時存在持力的延時變形與其他邊界變化。一次共同出現不足以分開各項。要支持個別機制可尋找控制同一溫差與載入時刻，或不用持力的對照，而目前資料適合如實呈現。",
+    "explanation": "上下表面溫差可能帶來彎曲，也可能同時存在持力的延時變形與其他邊界變化。一次共同出現不足以分開各項。要支持個別機制可尋找控制同一溫差與載入時刻，或不用持力的對照，而目前資料適合如實呈現。",
+    "optionExplanations": [
+      "沒有分開溫度與持載時間等變數",
+      "紀錄變因是建立可比性的必要條件",
+      "觀測不能排除影響，也未證明其比例",
+      "正確：共同出現不會自動說明唯一因果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3719",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3719,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜溫度及條件辨析",
+    "question": "塑木梁試驗甲報 35°C，乙報 20°C。甲在環境達溫後立刻加載，乙等到梁內部觀測點穩定再加載。溫度詮釋應先釐清什麼？",
+    "options": [
+      "區分空氣設定值、試片量測位置及載入時刻",
+      "不同報告只要用攝氏單位便不需注明位置",
+      "同一臺控溫箱即可省去等候與溫度曲線",
+      "兩個試驗的設定溫度即可當成梁內所有點實測值"
+    ],
+    "answer": 0,
+    "solution": "環境設定值描述的是控溫裝置或空氣的條件，塑木梁內部各點不一定在同一時刻達到它。若以溫度討論撓度，應先確定測點、試體當時的讀值與開始載入的相對時間。把設定數字與材料實測混為一談會誤判比較條件。",
+    "explanation": "環境設定值描述的是控溫裝置或空氣的條件，塑木梁內部各點不一定在同一時刻達到它。若以溫度討論撓度，應先確定測點、試體當時的讀值與開始載入的相對時間。把設定數字與材料實測混為一談會誤判比較條件。",
+    "optionExplanations": [
+      "正確：需區分實際試片及環境資料的觀測範圍",
+      "單位一致不會補上測點資訊",
+      "同一設備不能證明材料熱狀態已一致",
+      "設定值並不是梁內各點的直接量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3720",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3720,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜溫度及條件辨析",
+    "question": "假想塑木梁一小時觀察中，放在同臺架的無外力對照樣件隨溫度移動 0.6 mm，持力樣件由同一基準移動 1.4 mm。若題設兩樣件有相同熱位移且變形可線性分開，扣溫度後的持力相關增量是多少？",
+    "options": [
+      "2.0 mm",
+      "0.6 mm",
+      "1.4 mm",
+      "0.8 mm"
+    ],
+    "answer": 3,
+    "solution": "只有在題目明示兩個匹配試件有相同熱位移且可疊加時，才可用無外力對照估計熱的部分。持力樣件的總位移一點四毫米，扣掉等時間的零點六毫米熱位移估計後，剩零點八毫米。這不是從單件曲線推得普遍修正值。",
+    "explanation": "只有在題目明示兩個匹配試件有相同熱位移且可疊加時，才可用無外力對照估計熱的部分。持力樣件的總位移一點四毫米，扣掉等時間的零點六毫米熱位移估計後，剩零點八毫米。這不是從單件曲線推得普遍修正值。",
+    "optionExplanations": [
+      "熱項屬於持力總量，不應再加入",
+      "單獨報了對照的位移而非持力份量",
+      "仍含有對照試件指示的熱反應",
+      "正確：以符合相同熱狀況的對照量為減項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3721",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3721,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜溫度及條件辨析",
+    "question": "實驗比較同一塑木板的兩段溫度時程：各時段都用相同時長，量到持力後的附加位移速率依序為 0.4 與 0.8 mm/h。每一段維持 2 h，且題設速率在各段固定，兩段附加量合計為何？",
+    "options": [
+      "2.4 mm",
+      "1.2 mm",
+      "0.6 mm",
+      "4.8 mm"
+    ],
+    "answer": 0,
+    "solution": "此題的速率是每一段各自固定，位移增加量可用該段速率乘該段歷時。第一段為零點八毫米，第二段是一點六毫米，合計兩點四。只把兩速率相加仍是每小時的量，直接當成毫米或把每段時間重複用於兩項也不對。",
+    "explanation": "此題的速率是每一段各自固定，位移增加量可用該段速率乘該段歷時。第一段為零點八毫米，第二段是一點六毫米，合計兩點四。只把兩速率相加仍是每小時的量，直接當成毫米或把每段時間重複用於兩項也不對。",
+    "optionExplanations": [
+      "正確：各段將速率乘時長之後才求和",
+      "只相加速率，未乘對應兩小時",
+      "求的是兩速率的平均，不是累計量",
+      "將兩段總時長重複分配予每一段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3722",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3722,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜溫度及條件辨析",
+    "question": "一根塑木板外層受日照，側面遮蔽。同一時刻想將試件溫度和截面變形交叉比對，何種描述合理？",
+    "options": [
+      "區分不同表面或深度測點，不能用一點代整體",
+      "一支室溫表便可證明每處截面都均溫",
+      "相同材料下所有測點的溫度必同時相等",
+      "只保留日照方向，刪除所有時序溫度資料"
+    ],
+    "answer": 0,
+    "solution": "不同表面和截面位置可能處於不同的加熱或散熱條件，因此一支探頭的讀值只屬於指定位置及時間。研究若要將溫度差和變形配對，應保留多處量測及其基準。沒有對應資料時，不能把均溫假設寫成已測得的結果。",
+    "explanation": "不同表面和截面位置可能處於不同的加熱或散熱條件，因此一支探頭的讀值只屬於指定位置及時間。研究若要將溫度差和變形配對，應保留多處量測及其基準。沒有對應資料時，不能把均溫假設寫成已測得的結果。",
+    "optionExplanations": [
+      "正確：把數據對應到其時間與空間位置",
+      "室溫表不是整個材料截面的量測",
+      "同材料不足以消除熱環境差異",
+      "時序是對照變形記錄的重要資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3723",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3723,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜卸載回復與對照證據",
+    "question": "一個塑木梁模型卸載前位移 5 mm，卸載瞬間降至 2 mm，靜置兩小時後 1 mm，起點為零。瞬間回復與兩小時內續回復各為何？",
+    "options": [
+      "2 mm 與 1 mm",
+      "3 mm 與 2 mm",
+      "3 mm 與 1 mm",
+      "4 mm 與 1 mm"
+    ],
+    "answer": 2,
+    "solution": "卸力前後的一次跳變是五減二等於三毫米，卸載後靜置又從二降到一，回復一毫米。末讀值仍離原零點一毫米，但不是瞬間回復或延後回復的總量。以兩個不同區間的起、終觀測分別取差即可辨別這三件事。",
+    "explanation": "卸力前後的一次跳變是五減二等於三毫米，卸載後靜置又從二降到一，回復一毫米。末讀值仍離原零點一毫米，但不是瞬間回復或延後回復的總量。以兩個不同區間的起、終觀測分別取差即可辨別這三件事。",
+    "optionExplanations": [
+      "二是卸下外力後的剩餘位移",
+      "第二個數用錯起點，應為二減一",
+      "正確：各階段用自己前後紀錄相減",
+      "四是到末時的累積回復而非瞬間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3724",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3724,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜卸載回復與對照證據",
+    "question": "假想兩次塑木梁卸載前皆撓 6 mm。短期觀測結束時，甲殘餘 1.2 mm、乙殘餘 0.6 mm。以當前資料能支持什麼？",
+    "options": [
+      "甲殘餘率小，因甲回復量比乙少",
+      "所報時點乙殘餘率 10%，小於甲的 20%",
+      "短期殘餘除以載前撓度均為零",
+      "乙一定永久殘餘 10%，甲一定永久殘餘 20%"
+    ],
+    "answer": 1,
+    "solution": "短時窗內的殘餘率按題定卸載前峰值六毫米為分母。甲由一點二除六得兩成，乙由零點六除六得一成。這只支持指定觀測時點的比較，若尚未取得足夠長的回復歷程就不能定論這些變形終將永遠留存。",
+    "explanation": "短時窗內的殘餘率按題定卸載前峰值六毫米為分母。甲由一點二除六得兩成，乙由零點六除六得一成。這只支持指定觀測時點的比較，若尚未取得足夠長的回復歷程就不能定論這些變形終將永遠留存。",
+    "optionExplanations": [
+      "甲殘餘數字較大，不是較小",
+      "正確：比率分別取各末讀值除六並標明時段",
+      "題目指定的卸載前撓度並非零",
+      "短時殘餘不是已證明的永久值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3725",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3725,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜卸載回復與對照證據",
+    "question": "塑木資料有兩段減少位移的紀錄：第一是卸下力量後的回復，第二是原本持力但改變溫度的紀錄。如何標註才好？",
+    "options": [
+      "兩段都減變形，可共稱成完全相同回復",
+      "由減少量最大的一段替另一段填數",
+      "分開標明力的歷程、溫度與各段測量時窗",
+      "只保留變形曲線而刪去載入與環境"
+    ],
+    "answer": 2,
+    "solution": "不同測試路徑可能同樣出現位移減少，不能依資料線的斜率方向就把機制一律認為相同。保留兩段各自的外力是否卸除、溫度以及時間範圍，才能正確討論回復、熱變形與其他因素。缺少條件的部分應如實寫明。",
+    "explanation": "不同測試路徑可能同樣出現位移減少，不能依資料線的斜率方向就把機制一律認為相同。保留兩段各自的外力是否卸除、溫度以及時間範圍，才能正確討論回復、熱變形與其他因素。缺少條件的部分應如實寫明。",
+    "optionExplanations": [
+      "同方向曲線仍不保證原因同一",
+      "不同試料或條件的資料不可任意互補",
+      "正確：位移下降須放回各自的試驗情境判讀",
+      "刪去條件會破壞可追溯性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3726",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3726,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜卸載回復與對照證據",
+    "question": "塑木樓板的試片先達 5 kN，記即時變形 2 mm，隨後卸載到 3 kN。研究報表又把 3 kN 後的資料叫「5 kN 持載」。不考慮模型推估，何處需要更正？",
+    "options": [
+      "明確將 3 kN 標作新的力階，不用 5 kN 描述後段",
+      "延時階段有先前峰值，故全部都可標當成 5 kN",
+      "最早的位移讀值足以恢復整段外力紀錄",
+      "若位移沒有立刻歸零，代表力仍固定在 5 kN"
+    ],
+    "answer": 0,
+    "solution": "外力荷載級別由量測力量的實際變化決定，不由是否留有位移推定。降至三千牛頓就進入新的持力階，即使之前最大曾到五千牛頓。若研究希望表達路徑效應，應保留前段歷史與後段實際力值，而不是只寫峰值。",
+    "explanation": "外力荷載級別由量測力量的實際變化決定，不由是否留有位移推定。降至三千牛頓就進入新的持力階，即使之前最大曾到五千牛頓。若研究希望表達路徑效應，應保留前段歷史與後段實際力值，而不是只寫峰值。",
+    "optionExplanations": [
+      "正確：把當前階段力與曾經的峰值分開",
+      "早期峰值不能代替後續施力",
+      "全程力值不能由一次撓度讀出",
+      "有位移不等同力量維持原值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3727",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3727,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜卸載回復與對照證據",
+    "question": "同一塑木梁三支長向應變計在一次靜置後重設表頭：原讀 −100、+120、+90 με，重設後三讀值均需補回 +20 με 才能與舊時基準銜接。哪一項配對正確？",
+    "options": [
+      "首讀應加 20、其餘應減 20，因有正負不同",
+      "更換基線不只加常數，須全部乘二",
+      "舊同基準的重設讀值應各加 20，任兩讀值差不受影響",
+      "較大的三個讀值一律視為降低 20"
+    ],
+    "answer": 2,
+    "solution": "題目給的是相同的基準補值，不是材料真的在每處發生二十微應變變化。對各有號讀值應照定義加同一量，負數也不例外。若比較同一時點兩支表的絕對差，相同補值在相減時會消去。仍需保留原先量測時的基準資訊。",
+    "explanation": "題目給的是相同的基準補值，不是材料真的在每處發生二十微應變變化。對各有號讀值應照定義加同一量，負數也不例外。若比較同一時點兩支表的絕對差，相同補值在相減時會消去。仍需保留原先量測時的基準資訊。",
+    "optionExplanations": [
+      "讀數正負不會改變資料的基線定義",
+      "添加常數和倍乘比例是不同的校正",
+      "正確：同一基線偏置按相同符號加，差值不變",
+      "題示應加二十而非扣二十"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3728",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3728,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜卸載回復與對照證據",
+    "question": "比較兩組塑木梁在持力和卸載各一段，原始表說甲試件卸載後 10 分鐘測剩餘 1.6 mm，乙卸載後 90 分鐘測剩餘 0.9 mm。結論要比較「同時點哪件回復較多」應怎麼做？",
+    "options": [
+      "將乙的九十分鐘資料除以九當作十分鐘讀值",
+      "保留兩筆原量測，先補同一卸載後時距的讀值",
+      "用兩份報告各自的試驗日期取代卸載後時距",
+      "直接選乙，因任何遲測所得的位移都較能代表即時回復"
+    ],
+    "answer": 1,
+    "solution": "回復曲線可能隨卸載後時間改變，取樣時距不相當時，較小的殘餘值可能只是多觀察了八十分鐘。比較應先找到相同時距或有效的時間模型，並同時核對卸載前初始值。不能先假定恢復與時間呈線性，再任意換一個讀數。",
+    "explanation": "回復曲線可能隨卸載後時間改變，取樣時距不相當時，較小的殘餘值可能只是多觀察了八十分鐘。比較應先找到相同時距或有效的時間模型，並同時核對卸載前初始值。不能先假定恢復與時間呈線性，再任意換一個讀數。",
+    "optionExplanations": [
+      "沒有題設許可的線性比例",
+      "正確：兩組比較需對齊時間與初始資料",
+      "日曆日期不是從卸載起經過的時間",
+      "遲一點的資料不能當成立即的直接讀值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LSU 大學典藏原始研究：再生聚合物仿木構件的彎曲潛變",
+        "url": "https://repository.lsu.edu/gradschool_disstheses/7108/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3729",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3729,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜卸載回復與對照證據",
+    "question": "原始研究使用專門塑木梁試體測長期變形。比較另一個不知配方、斷面與支承的產品時，何種引用最準確？",
+    "options": [
+      "用來了解可能的延時反應，另查新產品相應證據",
+      "只要斷面不詳，原研究本身也必失效",
+      "產品名稱有「再生」兩字，長期機械性質即相同",
+      "直接把原研究的數值照搬至其他產品"
+    ],
+    "answer": 0,
+    "solution": "原始研究對指定材料、支點、荷重與溫度範圍提供證據，但這些結果未必能直用於另一個配方、斷面或跨距。讀者可用來辨明持載時間等可能的影響，再為新產品找對應量測。這既保留來源價值，也不擴大適用範圍。",
+    "explanation": "原始研究對指定材料、支點、荷重與溫度範圍提供證據，但這些結果未必能直用於另一個配方、斷面或跨距。讀者可用來辨明持載時間等可能的影響，再為新產品找對應量測。這既保留來源價值，也不擴大適用範圍。",
+    "optionExplanations": [
+      "正確：把研究情境的證據和新件需求分開",
+      "新產品資料欠缺不否定原研究的觀測",
+      "商品特徵不能證明機械性質一致",
+      "原始數字依賴原有試體和測試狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "再生塑膠／木屑仿木踏板的結構性質：作者原始試驗",
+        "url": "https://doi.org/10.1016/S0921-3449(00)00081-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3730",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3730,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "再生塑木板持載試驗｜卸載回復與對照證據",
+    "question": "同批塑木梁各有兩件完整觀測。甲末位移讀值 4、6 mm；乙為 4.8、5.2 mm。平均均為 5 mm，要描述這兩組實測散布，何者正確？",
+    "options": [
+      "甲與乙極差皆 0，因平均相同",
+      "甲觀測極差 2 mm，乙 0.4 mm；不能視為同樣重現程度",
+      "只有均值相等就可保證母體變異一樣",
+      "甲觀測極差 4 mm、乙 4.8 mm"
+    ],
+    "answer": 1,
+    "solution": "極差需用最大值減最小值而不是看平均。甲為六減四等於兩毫米，乙為五點二減四點八等於零點四毫米。兩件一組的結果只能表達所列觀測的範圍，尚不支持精確估計產品全體的變異或可靠程度。",
+    "explanation": "極差需用最大值減最小值而不是看平均。甲為六減四等於兩毫米，乙為五點二減四點八等於零點四毫米。兩件一組的結果只能表達所列觀測的範圍，尚不支持精確估計產品全體的變異或可靠程度。",
+    "optionExplanations": [
+      "把兩個組平均相減錯當成各自極差",
+      "正確：另列極差並保留少量觀測的限制",
+      "均值不決定資料分布或母體差異",
+      "使用各組最小值代替最大與最小之差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "再生塑膠／木屑仿木踏板的結構性質：作者原始試驗",
+        "url": "https://doi.org/10.1016/S0921-3449(00)00081-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
