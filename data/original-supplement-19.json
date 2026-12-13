@@ -11218,5 +11218,3709 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4216",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4216,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：牆片與槽肩用途",
+    "question": "Acorn 標準型清潔槽樣品圖希望保護貼在槽肩後方的牆面免受濺水，哪個配件工作項最直接？",
+    "options": [
+      "設於槽體正上方的拖布架",
+      "設於槽後牆面的 KWG 護牆片",
+      "設於槽口外露緣的防撞條",
+      "設於外露槽肩的不鏽鋼頂蓋"
+    ],
+    "answer": 1,
+    "solution": "原廠把 KWG 列為防濺的護牆件，保護的是被濺水接觸的附近牆面；頂蓋和防撞條服務於預鑄槽肩或盆口的外露緣，拖布架則承接收納用品。即使都可能用不鏽鋼，施工圖應按位置與功能分項，不能把槽肩做了保護便當成後牆也有防濺構件。",
+    "explanation": "原廠把 KWG 列為防濺的護牆件，保護的是被濺水接觸的附近牆面；頂蓋和防撞條服務於預鑄槽肩或盆口的外露緣，拖布架則承接收納用品。即使都可能用不鏽鋼，施工圖應按位置與功能分項，不能把槽肩做了保護便當成後牆也有防濺構件。",
+    "optionExplanations": [
+      "用來收納而不是保護牆面",
+      "正確：型錄對應到牆面防濺的位置",
+      "護邊保護槽口而非背牆",
+      "槽肩頂蓋不替代垂直牆片"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acorn 12 英吋清潔槽送審表",
+        "url": "https://www.acorneng.com/uploads/fileLibrary/mssh.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4217",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4217,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：工廠翼緣選邊",
+    "question": "Acorn 標準高度系列的核定平面要求工廠貼磚翼緣位於右側及後側。原廠如何在同一選項中註記？",
+    "options": [
+      "勾選 TF2 並指定左與後",
+      "勾選 TF2 並指定右與後",
+      "勾選 TF3 並取消方向標註",
+      "勾選 TF1 並註記右與後"
+    ],
+    "answer": 1,
+    "solution": "型錄把工廠設置的翼緣分為後面一側、相鄰兩側和三側。選兩側時還要說明右後或左後，二者雖同是兩側但不能互換。維持原核定靠牆方位，應指定右與後兩個面，而不是只寫兩面，否則左右型式仍有一項未決而可能製造錯邊。",
+    "explanation": "型錄把工廠設置的翼緣分為後面一側、相鄰兩側和三側。選兩側時還要說明右後或左後，二者雖同是兩側但不能互換。維持原核定靠牆方位，應指定右與後兩個面，而不是只寫兩面，否則左右型式仍有一項未決而可能製造錯邊。",
+    "optionExplanations": [
+      "翼緣的實際左側位置選錯",
+      "正確：型式與左右方向都和核定圖吻合",
+      "三側不是原圖的兩側條件",
+      "一側型不能加工成題設兩側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acorn 12 英吋清潔槽送審表",
+        "url": "https://www.acorneng.com/uploads/fileLibrary/mssh.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4218",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4218,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：牆面粗底與翼緣",
+    "question": "查驗 Acorn 工廠貼磚翼緣型的清潔槽牆腳收口，已看到磁磚覆翼並落到盆肩。哪一種隱蔽構造仍與原廠正確剖面不同？",
+    "options": [
+      "粗底板止於翼緣上方，不覆在其外",
+      "完成磁磚位於翼緣的可見側前方",
+      "粗底板向下搭到翼緣外，壓住翼緣",
+      "完成磁磚的下緣由槽肩承接"
+    ],
+    "answer": 2,
+    "solution": "手冊的正確剖面讓完成牆面跨過翼緣並落在槽肩，卻特別禁止粗底材料本身去覆蓋該翼緣，兩層要求不可混淆。檢查磁磚看起來貼合，不會自動證明內部板材的位置正確。品管應就粗底板止口和面材覆蓋兩件事分別留查驗記錄。",
+    "explanation": "手冊的正確剖面讓完成牆面跨過翼緣並落在槽肩，卻特別禁止粗底材料本身去覆蓋該翼緣，兩層要求不可混淆。檢查磁磚看起來貼合，不會自動證明內部板材的位置正確。品管應就粗底板止口和面材覆蓋兩件事分別留查驗記錄。",
+    "optionExplanations": [
+      "粗底應避免覆住翼緣",
+      "這是完成面對翼緣的位置",
+      "正確：粗底覆翼與手冊標示不符",
+      "屬原廠正確剖面的關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acorn Terrazzo 清潔槽安裝手冊",
+        "url": "https://www.acorneng.com/uploads/fileLibrary/3030-738-000%20Terrazzo%20Mop%20Sink.pdf?v=638982703087976303#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4219",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4219,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：工廠與外加翼緣",
+    "question": "Acorn 標準高度清潔槽已指定工廠成形的 TF 選項，工料清冊又加列 KF 作為同一條邊的必要隨箱件。依手冊和送審表如何修正？",
+    "options": [
+      "取消兩件，改以槽外防撞條當貼磚翼緣",
+      "兩件都屬工廠同時埋在同一側，均保留",
+      "工廠成形翼緣保留，取消同邊外加 KF",
+      "同邊保留 KF，並取消原指定工廠成形翼緣"
+    ],
+    "answer": 2,
+    "solution": "工廠設置的翼緣在出廠時便與槽件結合，另裝的 KF 是無內建翼緣時提供的配件，標準型送審表也指 KF 不適用於已指定工廠翼緣的型式。既然已核定工廠件，不能把外加條再當該邊的必備料；防撞條更不承擔牆面貼磚收口。",
+    "explanation": "工廠設置的翼緣在出廠時便與槽件結合，另裝的 KF 是無內建翼緣時提供的配件，標準型送審表也指 KF 不適用於已指定工廠翼緣的型式。既然已核定工廠件，不能把外加條再當該邊的必備料；防撞條更不承擔牆面貼磚收口。",
+    "optionExplanations": [
+      "外露防撞不是牆面貼磚翼緣",
+      "KF 本身為分開交付的配件",
+      "正確：維持已核定工廠件且不重複列外加件",
+      "無故把工廠件改成另購方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acorn 12 英吋清潔槽送審表",
+        "url": "https://www.acorneng.com/uploads/fileLibrary/mssh.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4220",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4220,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：工廠安裝不可改釘牆",
+    "question": "Acorn 工廠翼緣型的清潔槽在樣板階段，包商想將外露翼緣釘入建築牆板幫助磁磚定位。依原廠細部，哪項品管意見合理？",
+    "options": [
+      "以釘牆取代槽肩，讓磁磚全懸空",
+      "把翼緣固定在牆體後再核對磁磚",
+      "翼緣不固定在牆體，磁磚依原剖面收口",
+      "將翼緣拆去只在槽肩以護邊代替"
+    ],
+    "answer": 2,
+    "solution": "Acorn 的側剖面在工廠翼緣選項明示不得把翼緣與建築牆固定，正確圖則呈現完成牆面覆住翼緣並靠到槽肩。槽件自帶配件不宜另充作牆面固定件或磁磚托件；本題查工程界面的分工，不是把這個要求推廣到所有品牌或清潔槽做法。",
+    "explanation": "Acorn 的側剖面在工廠翼緣選項明示不得把翼緣與建築牆固定，正確圖則呈現完成牆面覆住翼緣並靠到槽肩。槽件自帶配件不宜另充作牆面固定件或磁磚托件；本題查工程界面的分工，不是把這個要求推廣到所有品牌或清潔槽做法。",
+    "optionExplanations": [
+      "磁磚下端並非靠該釘法懸空",
+      "此式不是用釘接牆體定位",
+      "正確：把工廠翼緣與牆體分離是指定要求",
+      "護邊和原翼緣服務不同界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acorn Terrazzo 清潔槽安裝手冊",
+        "url": "https://www.acorneng.com/uploads/fileLibrary/3030-738-000%20Terrazzo%20Mop%20Sink.pdf?v=638982703087976303#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4221",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4221,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：護邊組包數量",
+    "question": "FIAT 計畫用盆口護邊 E77AA，兩組 E77AA24000 加三組 E77AA36000。按原廠組包，每種長度各會收到多少？",
+    "options": [
+      "24 英吋七條，36 英吋六條",
+      "24 英吋七條，36 英吋三條",
+      "24 英吋四條，36 英吋三條",
+      "24 英吋四條，36 英吋六條"
+    ],
+    "answer": 1,
+    "solution": "短款每盒兩條二十四英吋，兩盒共四條；混長款每盒一條二十四和一條三十六，三盒再提供三條短及三條長。合起來短七、長三，也符合五個盒各兩條的總數。下單不能把尾碼三十六解讀成一盒兩條長，以免短側的備品計畫出錯。",
+    "explanation": "短款每盒兩條二十四英吋，兩盒共四條；混長款每盒一條二十四和一條三十六，三盒再提供三條短及三條長。合起來短七、長三，也符合五個盒各兩條的總數。下單不能把尾碼三十六解讀成一盒兩條長，以免短側的備品計畫出錯。",
+    "optionExplanations": [
+      "混長盒不會各給兩條長",
+      "正確：把混長盒中的一長一短均列入",
+      "漏計混長盒中所附的短護邊",
+      "漏計混長三條短且多計長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FIAT E77AA 擠型乙烯護邊",
+        "url": "https://fiatproducts.com/products/accessories/e77aa-extruded-vinyl-bumper-guards/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4222",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4222,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：側壁高度與外露護邊",
+    "question": "Stern-Williams MTB-3624 的外露短邊已指定澆鑄一體的不鏽鋼頂帽。交貨卻附一條獨立的擠型乙烯護邊。下列哪項登錄恰當？",
+    "options": [
+      "護邊在外露緣，表示必是槽體工廠鑄入",
+      "不同構成，不能把分件護邊當核定鑄入頂帽",
+      "同為防護，依尺寸即可認定同樣鑄入構成",
+      "只要邊已可碰觸便無需確認材料和作法"
+    ],
+    "answer": 1,
+    "solution": "原廠對這款外露邊給出乙烯或鋁製防撞條與工廠鑄入不鏽鋼頂帽等選擇。幾種都可作邊緣防護，但現場看到另裝的一條護邊，不能據此宣稱具備已核定的不鏽鋼一體帽。查驗應對照材料、成形方式及選配部位三者，再判斷是否要提變更。",
+    "explanation": "原廠對這款外露邊給出乙烯或鋁製防撞條與工廠鑄入不鏽鋼頂帽等選擇。幾種都可作邊緣防護，但現場看到另裝的一條護邊，不能據此宣稱具備已核定的不鏽鋼一體帽。查驗應對照材料、成形方式及選配部位三者，再判斷是否要提變更。",
+    "optionExplanations": [
+      "外露位置不能證明是鑄入配件",
+      "正確：另附護條不同於槽體原鑄帽",
+      "保護功能相近不等於構造相同",
+      "材料與做法均屬已核定送審條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Stern-Williams MTB-3624 清潔槽",
+        "url": "https://sternwilliams.com/product/terrazzo-mop-sink-mtb-3624/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4223",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4223,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：標準槽表面缺陷",
+    "question": "Acorn 標準高度預鑄水磨石清潔槽拆封後，外露平整度看似合格，但已磨光面上有一串小凹孔。依原廠規格，何項查驗合理？",
+    "options": [
+      "以水磨石顏色吻合代替外露孔洞查驗",
+      "登錄外露完成面凹孔待處理，不能僅以光澤合格放行",
+      "用所附飾邊遮住開孔而不列外露面缺陷",
+      "因槽面已有磨光，所有小孔自動算正常"
+    ],
+    "answer": 1,
+    "solution": "標準高度系列的原廠指示是外露面磨平、封閉，完成面不得有氣孔或凹點。磨光、色澤與表面孔洞是獨立檢驗項目，即使遠看光澤足以達樣板效果也不表示孔洞已被接受。應先標記缺陷及查詢核定處理方式，不任意以鋪設附屬部件來遮掩。",
+    "explanation": "標準高度系列的原廠指示是外露面磨平、封閉，完成面不得有氣孔或凹點。磨光、色澤與表面孔洞是獨立檢驗項目，即使遠看光澤足以達樣板效果也不表示孔洞已被接受。應先標記缺陷及查詢核定處理方式，不任意以鋪設附屬部件來遮掩。",
+    "optionExplanations": [
+      "色澤與孔洞屬不同查驗項目",
+      "正確：須查實際外露光面是否有凹孔",
+      "遮掩不等於完成面符合規格",
+      "光澤不足以排除原廠禁止的凹孔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acorn 12 英吋清潔槽送審表",
+        "url": "https://www.acorneng.com/uploads/fileLibrary/mssh.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4224",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4224,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：窄深尺寸比對",
+    "question": "Acorn 降低型清潔槽的名義深度不得超過 26 英吋，名義正面寬須 36 英吋，並選 6 英吋高。下列哪款完成全部紙面比對？",
+    "options": [
+      "TRH-303006",
+      "TRH-362410",
+      "TRH-363206",
+      "TRH-362406"
+    ],
+    "answer": 3,
+    "solution": "題設深度上限須用表內第二方向的尺寸判斷，不能用正面的三十六英吋取代。三十六乘二十四乘六的型號同時符合三個條件；三十六乘三十二的產品太深，十英吋高版本則不達指定高度，而三十英吋見方版本不符合要求的正面寬。實物仍須看製造尺寸。",
+    "explanation": "題設深度上限須用表內第二方向的尺寸判斷，不能用正面的三十六英吋取代。三十六乘二十四乘六的型號同時符合三個條件；三十六乘三十二的產品太深，十英吋高版本則不達指定高度，而三十英吋見方版本不符合要求的正面寬。實物仍須看製造尺寸。",
+    "optionExplanations": [
+      "名義正面寬不是三十六",
+      "深度可用但高度為十英吋",
+      "後向深度為三十二超過限制",
+      "正確：三個名義尺寸都符合條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acorn 降低型清潔槽送審表",
+        "url": "https://www.acorneng.com/uploads/fileLibrary/msrh.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4225",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4225,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：留槽製造容差",
+    "question": "Acorn 降低型標稱 32 英吋的槽體，尺寸表容差為 ±¼ 英吋。飾面開口實量 32⅛ 英吋，不計施工安裝空隙，最大允差槽體可能比開口大多少？",
+    "options": [
+      "還有 ⅛ 英吋餘量",
+      "最大槽體剛好貼齊",
+      "大 ¼ 英吋",
+      "大 ⅛ 英吋"
+    ],
+    "answer": 3,
+    "solution": "用名義三十二英吋加製造容差四分之一，最大為三十二又四分之一英吋。以最大值與實量開口三十二又八分之一比較仍會超出八分之一英吋。這是名義容差上緣的檢核，並不表示每一件都超寬，工地應再以個體實量和必要施工縫確認。",
+    "explanation": "用名義三十二英吋加製造容差四分之一，最大為三十二又四分之一英吋。以最大值與實量開口三十二又八分之一比較仍會超出八分之一英吋。這是名義容差上緣的檢核，並不表示每一件都超寬，工地應再以個體實量和必要施工縫確認。",
+    "optionExplanations": [
+      "名義尺寸有八分之一而最大值沒有",
+      "最大值比開口大而非等於",
+      "把整個製造容差誤當干涉",
+      "正確：最大尺寸減已完成開口等於八分之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acorn 降低型清潔槽送審表",
+        "url": "https://www.acorneng.com/uploads/fileLibrary/msrh.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4226",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4226,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：FIAT 轉角護牆覆蓋量",
+    "question": "FIAT MSG3624 由一片 36×12 與一片 24×12 英吋護牆片組成。估算兩片標稱正面展開面積，不扣孔洞與折邊、不計角件，共為幾平方英尺？",
+    "options": [
+      "4 平方英尺",
+      "2½ 平方英尺",
+      "6 平方英尺",
+      "5 平方英尺"
+    ],
+    "answer": 3,
+    "solution": "兩面相垂直仍應各按名義立面計算再相加，三十六乘十二加二十四乘十二為七百二十平方英吋，再除以一百四十四得五平方英尺。兩片交角支架不在計量範圍，也不能以盆口寬乘槽體深所得的平面面積，代替垂直護牆片的正立面展開量。",
+    "explanation": "兩面相垂直仍應各按名義立面計算再相加，三十六乘十二加二十四乘十二為七百二十平方英吋，再除以一百四十四得五平方英尺。兩片交角支架不在計量範圍，也不能以盆口寬乘槽體深所得的平面面積，代替垂直護牆片的正立面展開量。",
+    "optionExplanations": [
+      "相當於兩片均以二十四乘十二估算",
+      "為合計面積折半而非兩片合計",
+      "相當於兩片均以三十六乘十二估算",
+      "正確：短長片面積合計再作單位換算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FIAT MSG 系列防濺護牆片產品資料",
+        "url": "https://fiatproducts.com/products/accessories/msg-series-splash-guards/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4227",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4227,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：護片橫向孔距",
+    "question": "FIAT MSG 單片 28 英吋護牆片的安裝孔各離左右邊 ½ 英吋。兩列孔中心橫向距離是多少？",
+    "options": [
+      "27 英吋",
+      "29 英吋",
+      "28 英吋",
+      "27½ 英吋"
+    ],
+    "answer": 0,
+    "solution": "取左右兩列孔的中心，不是取金屬片的外邊。由總寬二十八英吋扣左右各半英吋，一共扣一英吋，橫向孔距為二十七。實物放樣時中心距和單側邊距是兩種不同量測，若只扣一側，外形雖量對但孔群仍無法和兩側預留位置對上。",
+    "explanation": "取左右兩列孔的中心，不是取金屬片的外邊。由總寬二十八英吋扣左右各半英吋，一共扣一英吋，橫向孔距為二十七。實物放樣時中心距和單側邊距是兩種不同量測，若只扣一側，外形雖量對但孔群仍無法和兩側預留位置對上。",
+    "optionExplanations": [
+      "正確：正確扣掉兩側的孔邊距",
+      "把應扣量加到總寬",
+      "直接取外形總寬",
+      "只扣到一側半英吋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FIAT MSG 詳圖與尺寸表",
+        "url": "https://fiatproducts.com/wp-content/uploads/2024/06/SS-Wall-Guards-MSGs.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4228",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4228,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：護片最低孔定位",
+    "question": "依 FIAT MSG 詳圖，一列有三個孔，首孔距板頂 ¾ 英吋，相鄰垂直中心距 5¼ 英吋。最末孔中心距板頂多少？",
+    "options": [
+      "10½ 英吋",
+      "6 英吋",
+      "11¾ 英吋",
+      "11¼ 英吋"
+    ],
+    "answer": 3,
+    "solution": "同列三孔之間共有兩個孔距，從板頂到首孔還要先加四分之三英吋。兩乘五又四分之一為十又二分之一，再加四分之三得十一又四分之一。直接取兩孔差只算得到首末中心距，不能拿去當末孔相對板頂的放樣尺寸。",
+    "explanation": "同列三孔之間共有兩個孔距，從板頂到首孔還要先加四分之三英吋。兩乘五又四分之一為十又二分之一，再加四分之三得十一又四分之一。直接取兩孔差只算得到首末中心距，不能拿去當末孔相對板頂的放樣尺寸。",
+    "optionExplanations": [
+      "只是首末孔的垂直差",
+      "算的是中間孔距板頂",
+      "誤將另一個尺寸當頂端邊距",
+      "正確：先算兩個孔距再加首孔邊距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FIAT MSG 詳圖與尺寸表",
+        "url": "https://fiatproducts.com/wp-content/uploads/2024/06/SS-Wall-Guards-MSGs.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4229",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4229,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：護片截面翻邊驗收",
+    "question": "FIAT MSG 護牆片拆封後，品管看到其中一件下緣是平直無折角。對照原廠側剖面，如何判讀？",
+    "options": [
+      "需查是否供錯，下緣應能辨出 45 度折邊",
+      "板上開孔達六個就代表下緣成形一定合格",
+      "應把下緣改成直角才能對應原廠剖面",
+      "符合原廠側圖，該護片下緣為平直裁剪"
+    ],
+    "answer": 0,
+    "solution": "原廠 MSG 系列尺圖將正面六孔與下緣成形分開表示，側圖注明下方折曲角。只見到孔數正確並不能說明下緣已加工，若外露下緣全直，可先查料號與加工樣板。這是讀原廠幾何圖而不是要求在施工現場自行改折替代出廠成形。",
+    "explanation": "原廠 MSG 系列尺圖將正面六孔與下緣成形分開表示，側圖注明下方折曲角。只見到孔數正確並不能說明下緣已加工，若外露下緣全直，可先查料號與加工樣板。這是讀原廠幾何圖而不是要求在施工現場自行改折替代出廠成形。",
+    "optionExplanations": [
+      "正確：原廠側視圖標出下緣折角",
+      "孔數與金屬截面是兩種查驗",
+      "把四十五度錯改成九十度",
+      "與側視圖指定折角相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FIAT MSG 詳圖與尺寸表",
+        "url": "https://fiatproducts.com/wp-content/uploads/2024/06/SS-Wall-Guards-MSGs.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4230",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4230,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：護牆配件角件點收",
+    "question": "FIAT MSG2424000 正式點交時找到兩面各 24×12 英吋護牆片，未找到角件。只看該型號原廠供應清單，如何登錄？",
+    "options": [
+      "角件只有該廠單片護牆型才會附上",
+      "兩護片是牆橋，角件必原鑄於盆本體",
+      "兩護片齊全，仍有一個原配角件未點到",
+      "兩護片齊全，即代表此型號全數齊備"
+    ],
+    "answer": 2,
+    "solution": "型錄將這一組明列兩片不鏽鋼護牆板再加轉角連接件，片數齊全與轉角件齊全須分開登錄。實際是否裝在不同包內或已和板材一同放置可以用到貨單追查，但不能只憑有兩片就說整箱符合清冊，角件也不是清潔槽本體的鑄成部分。",
+    "explanation": "型錄將這一組明列兩片不鏽鋼護牆板再加轉角連接件，片數齊全與轉角件齊全須分開登錄。實際是否裝在不同包內或已和板材一同放置可以用到貨單追查，但不能只憑有兩片就說整箱符合清冊，角件也不是清潔槽本體的鑄成部分。",
+    "optionExplanations": [
+      "資料未說僅單片型附角件",
+      "把護牆轉角件誤認為盆本體構造",
+      "正確：該套件清冊在兩片之外還列角件",
+      "漏核一個附件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FIAT MSG 系列防濺護牆片產品資料",
+        "url": "https://fiatproducts.com/products/accessories/msg-series-splash-guards/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4231",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4231,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：單面護片型號",
+    "question": "FIAT MSG 圖表中，單一背牆要 32 英吋寬、12 英吋高的不鏽鋼防濺片，本件採購不需要相鄰第二面與轉角件。最對應的圖面型號是哪一項？",
+    "options": [
+      "MSG3232 兩片轉角型",
+      "MSG28 單片型",
+      "MSG32 單片型",
+      "MSG3624 兩片轉角型"
+    ],
+    "answer": 2,
+    "solution": "原廠把同一標稱高度的護牆片依尺寸和片數分組。題目要求單面且寬三十二英吋，所以要在可見寬對應後，再看單片或轉角套組。名稱看似接近的雙面款是另一個交付組合；隨意取另一尺寸的板也不能在採購驗收時當成相等。",
+    "explanation": "原廠把同一標稱高度的護牆片依尺寸和片數分組。題目要求單面且寬三十二英吋，所以要在可見寬對應後，再看單片或轉角套組。名稱看似接近的雙面款是另一個交付組合；隨意取另一尺寸的板也不能在採購驗收時當成相等。",
+    "optionExplanations": [
+      "寬度相同但多一面與角件",
+      "片數相符但名義寬度不足",
+      "正確：寬高和單片型式皆符合",
+      "同時不符指定寬度和片數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FIAT MSG 詳圖與尺寸表",
+        "url": "https://fiatproducts.com/wp-content/uploads/2024/06/SS-Wall-Guards-MSGs.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4232",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4232,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：外加翼緣黏接基面",
+    "question": "Acorn 未內建工廠翼緣的預鑄槽要試配其 KF 外加貼磚翼緣。原廠建議先查哪兩個面沒有製造殘油或薄膜？",
+    "options": [
+      "不鏽鋼護牆片與拖把掛架正面",
+      "預鑄槽肩與 KF 翼緣配合面",
+      "相鄰牆上磁磚外側與槽底非接觸面",
+      "整塊地板與塑膠容器的外部底面"
+    ],
+    "answer": 1,
+    "solution": "這個配件的黏接界面位在槽肩和外加翼緣本身，手冊建議在組裝前去除這兩處可能附著的薄膜、油脂等製造殘留。只把可見牆面或非接觸部位擦亮，不能代替實際接合區的準備。施工前紀錄應指出哪兩面一起被檢查，而不是只寫環境乾淨。",
+    "explanation": "這個配件的黏接界面位在槽肩和外加翼緣本身，手冊建議在組裝前去除這兩處可能附著的薄膜、油脂等製造殘留。只把可見牆面或非接觸部位擦亮，不能代替實際接合區的準備。施工前紀錄應指出哪兩面一起被檢查，而不是只寫環境乾淨。",
+    "optionExplanations": [
+      "其他配件與 KF 黏接無直接關係",
+      "正確：手冊同時指定槽肩及配件接合面",
+      "所列不屬於這組黏接的雙面",
+      "地坪和塑膠桶不在配合界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acorn 加裝貼磚翼緣詳圖",
+        "url": "https://www.acorneng.com/uploads/fileLibrary/3030-738-000%20Terrazzo%20Mop%20Sink.pdf?v=638982703087976303#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4233",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4233,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：外加翼緣對縫",
+    "question": "Acorn KF 外加翼緣試裝已貼到槽肩，但兩者之間還有局部縫。依原廠推薦細部，縫應列在哪種處理項？",
+    "options": [
+      "列在遠離槽肩的上端金屬護牆片拋光",
+      "列為盆口防撞條的表面上色作業",
+      "列為外露磁磚上端的普通灰塵清潔",
+      "列槽肩與 KF 交界的耐水膠材封合"
+    ],
+    "answer": 3,
+    "solution": "原廠加裝範例有雙面泡棉膠帶作為配件定位，也另提及槽肩與翼緣之間剩餘間隙以耐水膠材補合。即使護牆片光亮或磁磚表面已清潔，也不能表示這個接合隙已處理。品管的工作位置要記在正確界面，避免把外觀處理錯列為封合。",
+    "explanation": "原廠加裝範例有雙面泡棉膠帶作為配件定位，也另提及槽肩與翼緣之間剩餘間隙以耐水膠材補合。即使護牆片光亮或磁磚表面已清潔，也不能表示這個接合隙已處理。品管的工作位置要記在正確界面，避免把外觀處理錯列為封合。",
+    "optionExplanations": [
+      "金屬片拋光不能填補這道縫",
+      "防撞條色澤不改善翼緣接隙",
+      "上端清潔和貼磚翼緣接口分屬兩事",
+      "正確：對應加裝說明指出的剩餘界面縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acorn 加裝貼磚翼緣詳圖",
+        "url": "https://www.acorneng.com/uploads/fileLibrary/3030-738-000%20Terrazzo%20Mop%20Sink.pdf?v=638982703087976303#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4234",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4234,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：底床承托範圍",
+    "question": "Acorn 預鑄清潔槽的樣板剖面顯示底下只有周邊砂漿框，中間空出。若找平層的形式尚可修正，依原廠應檢查何項？",
+    "options": [
+      "只要周邊有砂漿框，中間空腔是指定做法",
+      "只要槽口看似水平，中間不需要承托",
+      "砂或砂漿床承托整個槽底與樓地板之間的區域",
+      "把砂漿填在牆護片後方即符合底床條件"
+    ],
+    "answer": 2,
+    "solution": "原廠找平說明指出，砂漿或砂須覆蓋清潔槽與建築地坪之間整個區域，以適應不平整的底面。只做一圈或只在幾點楔平，不能用槽口表面看似水平代替確認背下承托範圍。側牆護片有無背襯又是另一個獨立部位，不能和槽底承托互換。",
+    "explanation": "原廠找平說明指出，砂漿或砂須覆蓋清潔槽與建築地坪之間整個區域，以適應不平整的底面。只做一圈或只在幾點楔平，不能用槽口表面看似水平代替確認背下承托範圍。側牆護片有無背襯又是另一個獨立部位，不能和槽底承托互換。",
+    "optionExplanations": [
+      "周邊一圈會留下中央未覆區",
+      "表面水平不證明底床有全面覆蓋",
+      "正確：符合原廠整個底床區域的要求",
+      "牆後處理不是槽底樓板界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acorn 清潔槽搬運與底部承托手冊",
+        "url": "https://www.acorneng.com/uploads/fileLibrary/3030-738-000%20Terrazzo%20Mop%20Sink.pdf?v=638982703087976303#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4235",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4235,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：運輸表面查驗",
+    "question": "Acorn 水磨石清潔槽搬到現場，乾面上有疑似運送裂線，沒有要求用破壞工具。依原廠手冊，哪項初步觀察最恰當？",
+    "options": [
+      "用表面色差貼紙覆住，乾後就不必查裂線",
+      "立即把可疑線磨掉，再認定沒有運輸損傷",
+      "用清水濕布拭表面，觀察蒸發時可見的細線",
+      "立在窄邊上來回晃，依聲音確定有無裂線"
+    ],
+    "answer": 2,
+    "solution": "原廠對運輸損傷的表面檢查建議，以沾水濕布擦面後觀察水分蒸發時細裂是否顯現。這是外觀初查，不代表能證明內部無裂，亦不應取代缺陷處置。水磨石槽搬運更應避免立在窄邊，遮蓋或磨去可疑線反而讓點交紀錄難以還原原狀。",
+    "explanation": "原廠對運輸損傷的表面檢查建議，以沾水濕布擦面後觀察水分蒸發時細裂是否顯現。這是外觀初查，不代表能證明內部無裂，亦不應取代缺陷處置。水磨石槽搬運更應避免立在窄邊，遮蓋或磨去可疑線反而讓點交紀錄難以還原原狀。",
+    "optionExplanations": [
+      "遮蓋未提供裂線資訊",
+      "破壞表面不能證明收貨無損",
+      "正確：手冊指定的非破壞外觀觀察方法",
+      "手冊反而要求避免立於槽邊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acorn 清潔槽搬運與底部承托手冊",
+        "url": "https://www.acorneng.com/uploads/fileLibrary/3030-738-000%20Terrazzo%20Mop%20Sink.pdf?v=638982703087976303#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4236",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4236,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：雙牆就位留縫",
+    "question": "一件實測寬度 36 英吋的 Acorn 清潔槽置於兩側互相平行的牆之間。若按原廠建議兩側各留 ¼ 英吋，不計其他誤差，理論牆間淨寬須多少？",
+    "options": [
+      "36½ 英吋",
+      "36¼ 英吋",
+      "35½ 英吋",
+      "36 英吋"
+    ],
+    "answer": 0,
+    "solution": "該手冊的找平及就位段要求與貼鄰牆留四分之一英吋。題設左右同時有牆，所以用實測槽寬三十六加兩次四分之一得到三十六又二分之一英吋；只加一次只能完成單邊。此處不把製造容差重複加到實際量過的槽體，也不包含別的維修需要。",
+    "explanation": "該手冊的找平及就位段要求與貼鄰牆留四分之一英吋。題設左右同時有牆，所以用實測槽寬三十六加兩次四分之一得到三十六又二分之一英吋；只加一次只能完成單邊。此處不把製造容差重複加到實際量過的槽體，也不包含別的維修需要。",
+    "optionExplanations": [
+      "正確：按實測槽寬加左右兩道留縫",
+      "只加一道牆側留縫",
+      "留縫應增加牆間淨寬而非縮減",
+      "等於本體寬無法留題設的雙側縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acorn 清潔槽搬運與底部承托手冊",
+        "url": "https://www.acorneng.com/uploads/fileLibrary/3030-738-000%20Terrazzo%20Mop%20Sink.pdf?v=638982703087976303#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4237",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4237,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：靠牆寬與槽肩寬區分",
+    "question": "FIAT MSB3624 清潔槽的金屬收邊細部，需要預先知道槽肩的規格。有人把「10 英吋高槽壁」當作可供金屬收邊貼合的槽肩寬度。原廠圖說如何更正？",
+    "options": [
+      "槽壁和槽肩的兩個尺寸都等於一英吋",
+      "槽肩與槽壁尺寸均不小於十英吋",
+      "槽肩寬十英吋，槽壁高不小於一英吋",
+      "槽壁高十英吋，槽肩寬不小於一英吋"
+    ],
+    "answer": 3,
+    "solution": "型錄把槽壁高度與肩部的橫向可用寬分成兩個尺寸，十英吋是槽壁高，肩部至少一英吋寬。製作收邊前要確認所量的方向與落位面，不可用看來更大的垂直高度代替橫向放樣，更不能把最低一英吋寫成每件產品肩部測量必須恰為一英吋。",
+    "explanation": "型錄把槽壁高度與肩部的橫向可用寬分成兩個尺寸，十英吋是槽壁高，肩部至少一英吋寬。製作收邊前要確認所量的方向與落位面，不可用看來更大的垂直高度代替橫向放樣，更不能把最低一英吋寫成每件產品肩部測量必須恰為一英吋。",
+    "optionExplanations": [
+      "槽壁高並非一英吋",
+      "槽肩的最小標稱不是十英吋",
+      "將槽肩寬與槽壁高顛倒",
+      "正確：兩尺寸方向及最低條件均符合資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FIAT Molded Stone 盆肩與構造資料",
+        "url": "https://fiatproducts.com/wp-content/uploads/2025/06/MSB2424_3624-B.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4238",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4238,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：軟護邊材料切換",
+    "question": "某一條 FIAT 護邊本指定 E77AA 系列的擠型乙烯件，採購欲用 E88AA 系列同長產品替換。僅憑同長可以如何判定？",
+    "options": [
+      "兩者名義長度可相同，但材料為不同系統，需送審",
+      "兩者都是不鏽鋼，只有盆口材質不同",
+      "兩者同長可視為完全相同的原供料",
+      "兩者都是乙烯，僅外露折邊寬度不同"
+    ],
+    "answer": 0,
+    "solution": "原廠將 E77AA 描述為擠型乙烯護邊，E88AA 則為不鏽鋼護邊。即使取用同一名義長，仍不是同一材料規格，不宜在現場以外廓吻合直接判為原訂等同。若有替代需求，應分開提出新料號及材料對照，亦不應據此宣稱所有批次包裝相同。",
+    "explanation": "原廠將 E77AA 描述為擠型乙烯護邊，E88AA 則為不鏽鋼護邊。即使取用同一名義長，仍不是同一材料規格，不宜在現場以外廓吻合直接判為原訂等同。若有替代需求，應分開提出新料號及材料對照，亦不應據此宣稱所有批次包裝相同。",
+    "optionExplanations": [
+      "正確：材料改變構成不同，不能只核長度",
+      "E77AA 原廠列乙烯",
+      "同長只通過一個幾何檢查",
+      "E88AA 原廠列不鏽鋼而非乙烯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FIAT E77AA 擠型乙烯護邊",
+        "url": "https://fiatproducts.com/products/accessories/e77aa-extruded-vinyl-bumper-guards/"
+      },
+      {
+        "title": "FIAT E88AA 不鏽鋼護邊產品資料",
+        "url": "https://fiatproducts.com/products/accessories/e88aa-stainless-steel-bumper-guards/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4239",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4239,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：一體鋼帽與側牆翼緣用料",
+    "question": "Stern-Williams SB-300 系列收貨有不鏽鋼鑄入頂帽，以及兩條牆腳貼磚翼緣。只因兩件都不鏽鋼，有人將其當同一料刪除一項。何者是正確做法？",
+    "options": [
+      "合併為同一配件，檢查槽肩就不用檢查牆緣",
+      "分列槽肩的連續頂帽和選定牆邊的貼磚翼緣",
+      "兩件合併成地面滴水線，依底板上色點收",
+      "以頂帽取代牆翼，使每一側一律不用收口"
+    ],
+    "answer": 1,
+    "solution": "原廠資料把連續不鏽鋼帽成形於槽肩，選配的貼磚翼緣則位於相應靠牆側並高出槽肩。材料相同不代表形狀、安置面或供貨選項相同，一件到貨也不代表另一項附設內容已備。設備立面和剖面應分開查這兩個介面，各自照訂單確認。",
+    "explanation": "原廠資料把連續不鏽鋼帽成形於槽肩，選配的貼磚翼緣則位於相應靠牆側並高出槽肩。材料相同不代表形狀、安置面或供貨選項相同，一件到貨也不代表另一項附設內容已備。設備立面和剖面應分開查這兩個介面，各自照訂單確認。",
+    "optionExplanations": [
+      "遺漏靠牆翼緣的檢驗",
+      "正確：同材料仍須按使用部位及介面分項",
+      "兩件都不是所述底部滴水件",
+      "頂帽沒有原廠貼磚翼緣的立向幾何"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Stern-Williams SB-300 成型槽",
+        "url": "https://sternwilliams.com/product/serviceptor-rectangular/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4240",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4240,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：Crescent 門檻高差",
+    "question": "Stern-Williams Crescent CRS-2200 的外側槽肩高 12 英吋、降低的正面門檻高 6 英吋。若兩者都以同一外部樓地板基準讀取，正面降低量應登錄多少？",
+    "options": [
+      "6 英吋",
+      "9¾ 英吋",
+      "18 英吋",
+      "3¾ 英吋"
+    ],
+    "answer": 0,
+    "solution": "這道題比較兩個自同一外部地面基準的高度。十二減六得到六英吋，並非把外部十二英吋換成盆內九又四分之三英吋後再相減。型錄可能同一剖面呈現內外兩套尺寸，查門檻變化應先確定共同基準，再由同類高程做差。",
+    "explanation": "這道題比較兩個自同一外部地面基準的高度。十二減六得到六英吋，並非把外部十二英吋換成盆內九又四分之三英吋後再相減。型錄可能同一剖面呈現內外兩套尺寸，查門檻變化應先確定共同基準，再由同類高程做差。",
+    "optionExplanations": [
+      "正確：同基準的十二與六相減",
+      "那是盆內量得的肩高而非門檻差",
+      "將兩高度相加而非比較差值",
+      "使用了不同基準的盆內肩高"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Stern-Williams CRS-2200 原廠規格",
+        "url": "https://sternwilliams.com/wp-content/uploads/2024/05/CRS2200_Crescent_Spec-A.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4241",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4241,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：相同尺寸的選配區分",
+    "question": "Stern-Williams Crescent 的訂單需要 28 英吋見方名義範圍內、指定不鏽鋼帽且有兩道貼磚翼緣。依規格表哪個料號同時涵蓋？",
+    "options": [
+      "CRS-2202 有帽及兩翼緣",
+      "CRS-2200 有不鏽鋼帽型",
+      "任一上述型號，因為外形相同",
+      "CRS-2210 未配不鏽鋼帽型"
+    ],
+    "answer": 0,
+    "solution": "原廠在訂購選項把是否有不鏽鋼帽，以及有沒有兩道貼磚翼緣分開。尺寸表內三個料號的平面名義尺寸一樣，並不能在選用時互代；題設明訂要有帽且兩翼緣，就要保留同時含這兩種選項的欄位。設備點收也應查料號之外的實物配件。",
+    "explanation": "原廠在訂購選項把是否有不鏽鋼帽，以及有沒有兩道貼磚翼緣分開。尺寸表內三個料號的平面名義尺寸一樣，並不能在選用時互代；題設明訂要有帽且兩翼緣，就要保留同時含這兩種選項的欄位。設備點收也應查料號之外的實物配件。",
+    "optionExplanations": [
+      "正確：指定料號同時列兩個要求",
+      "這欄沒有列題設的兩翼緣",
+      "相同外形不能保證選配相同",
+      "沒有不鏽鋼帽不符合要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Stern-Williams CRS-2200 原廠規格",
+        "url": "https://sternwilliams.com/wp-content/uploads/2024/05/CRS2200_Crescent_Spec-A.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4242",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4242,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：三面混長護片配置",
+    "question": "設備間三面牆的護牆片名義長分別為後壁 36 英吋、左右側壁各 24 英吋。Acorn KWG 型錄哪一套可在不裁切、不補一片的條件下對應？",
+    "options": [
+      "KWG3-36 三面等長型",
+      "KWG3-24 三面等長型",
+      "KWG2-3624 兩面混長型",
+      "KWG3-362424 三面混長型"
+    ],
+    "answer": 3,
+    "solution": "查型錄先檢視護牆片要覆三面，再確認一長兩短的名義長。三面混長款列三十六與兩個二十四，對應這次配置；兩面款缺一邊，三面等長款無法同時滿足不同長度。寫了同是 KWG 並不能省略牆數和各側尺寸，應在收料單把後側和兩側分項。",
+    "explanation": "查型錄先檢視護牆片要覆三面，再確認一長兩短的名義長。三面混長款列三十六與兩個二十四，對應這次配置；兩面款缺一邊，三面等長款無法同時滿足不同長度。寫了同是 KWG 並不能省略牆數和各側尺寸，應在收料單把後側和兩側分項。",
+    "optionExplanations": [
+      "短邊不符題設二十四英吋",
+      "後邊不符題設三十六英吋",
+      "只有兩面不能完整覆蓋",
+      "正確：三面數與一長兩短均匹配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Acorn KWG 不鏽鋼護牆片",
+        "url": "https://www.acorneng.com/products/options/ss-wall-guard-kwg"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4243",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4243,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄清潔槽：完工地坪先後關係",
+    "question": "Stern-Williams SB-300 的樣板圖把預鑄槽底模擬直接座落未做地坪飾面的粗基層，後續只從外緣補飾面。按原廠產品頁的安裝界面，如何釐清？",
+    "options": [
+      "原廠標示完成地坪上裝設，應先核對組裝界面",
+      "原廠允許任意支承面，只查前方鋼帽高度",
+      "原廠標示粗樓板上裝設，補外緣即可",
+      "原廠只准用護牆片把槽底懸空"
+    ],
+    "answer": 0,
+    "solution": "此型原廠資料明列清潔槽安置於完成地坪上；若圖面把槽放在粗基層且僅外側補面，就與所標示的界面不同，應在樣板審查時就校正高程及收邊關係。這項來源不應延伸為所有清潔盆的通用施工次序，應按題指定的機型判讀。",
+    "explanation": "此型原廠資料明列清潔槽安置於完成地坪上；若圖面把槽放在粗基層且僅外側補面，就與所標示的界面不同，應在樣板審查時就校正高程及收邊關係。這項來源不應延伸為所有清潔盆的通用施工次序，應按題指定的機型判讀。",
+    "optionExplanations": [
+      "正確：完成地坪是該型資料明列構造",
+      "型錄已列出地坪介面而非任意",
+      "將完成面誤作粗樓板",
+      "護牆片不具有底部承托功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Stern-Williams SB-300 成型槽",
+        "url": "https://sternwilliams.com/product/serviceptor-rectangular/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3256",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3256,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：簾布單件與窗系統邊界",
+    "question": "供應商只提供蜂巢簾布本身的熱阻。研究人員想比較不同窗框與蜂巢簾組裝後的整窗 U 值。下一步該做什麼？",
+    "options": [
+      "只以玻璃中心的裸窗 U 值代替結果",
+      "把簾布熱阻倒數當成每種整窗的數值",
+      "用窗框正面寬度取代所有熱阻資料",
+      "針對含玻璃、窗框及簾件的組合評估"
+    ],
+    "answer": 3,
+    "solution": "整窗的熱量可透過玻璃、窗框、窗緣與簾邊未封區域等不同路徑。簾布的熱阻只代表單一部分，裝入窗洞後的間隙和位置也會改變結果。應明確指定組成、窗口面積與測試邊界，再評估整窗性能。",
+    "explanation": "整窗的熱量可透過玻璃、窗框、窗緣與簾邊未封區域等不同路徑。簾布的熱阻只代表單一部分，裝入窗洞後的間隙和位置也會改變結果。應明確指定組成、窗口面積與測試邊界，再評估整窗性能。",
+    "optionExplanations": [
+      "裸窗玻璃中心缺少窗框和簾件",
+      "布料測值不是整個組件",
+      "尺寸不能單獨代表熱傳",
+      "正確：可反映各部件及非均勻熱路"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berkeley Lab：蜂巢簾加裝視窗的熱傳實測與模型驗證",
+        "url": "https://eta-publications.lbl.gov/publications/numerical-and-experimental-validation"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3257",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3257,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：邊緣並聯面積",
+    "question": "蜂巢簾窗在簡化無日照模型中，中央 1.6 m² 的等效 U 值為 1.5 W/(m²·K)，沿邊 0.4 m² 的等效 U 值為 4.0 W/(m²·K)。在兩區溫差相同時，整組 U 值為何？",
+    "options": [
+      "4.00 W/(m²·K)",
+      "2.00 W/(m²·K)",
+      "5.50 W/(m²·K)",
+      "2.75 W/(m²·K)"
+    ],
+    "answer": 1,
+    "solution": "兩區可視為同溫差下的並聯傳熱，把每區的係數乘以對應面積後相加得到四瓦每開爾文。以總面積兩平方公尺去除，得二瓦每平方公尺開爾文。面積不同不能使用未加權平均，總熱導也不是面積基準的係數。",
+    "explanation": "兩區可視為同溫差下的並聯傳熱，把每區的係數乘以對應面積後相加得到四瓦每開爾文。以總面積兩平方公尺去除，得二瓦每平方公尺開爾文。面積不同不能使用未加權平均，總熱導也不是面積基準的係數。",
+    "optionExplanations": [
+      "此為合計熱導的數值，單位不同",
+      "正確：熱導相加後除總面積",
+      "不能直接累加分區的單位面積係數",
+      "未按面積比例加權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berkeley Lab：蜂巢簾加裝視窗的熱傳實測與模型驗證",
+        "url": "https://eta-publications.lbl.gov/publications/numerical-and-experimental-validation"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3258",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3258,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：局部邊隙熱流占比",
+    "question": "同一蜂巢簾試樣中央平均熱通量 14 W/m²、面積 1.8 m²；周邊條帶平均 42 W/m²、面積 0.2 m²。周邊約占所列總熱流率多少？",
+    "options": [
+      "33%",
+      "10%",
+      "25%",
+      "75%"
+    ],
+    "answer": 2,
+    "solution": "中央換熱率為二十五點二瓦，邊緣換熱率為八點四瓦，總計三十三點六瓦。八點四除以三十三點六等於四分之一。沿邊只占面積一成卻占熱量四分之一，這說明只按窗的幾何比例不能替代實際的熱流分配。",
+    "explanation": "中央換熱率為二十五點二瓦，邊緣換熱率為八點四瓦，總計三十三點六瓦。八點四除以三十三點六等於四分之一。沿邊只占面積一成卻占熱量四分之一，這說明只按窗的幾何比例不能替代實際的熱流分配。",
+    "optionExplanations": [
+      "分母若只用中央熱流便會誤得約三分之一",
+      "這是邊面積所占比例",
+      "正確：這是邊緣瓦數占總瓦數的比例",
+      "這是中央熱率的比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berkeley Lab：蜂巢簾加裝視窗的熱傳實測與模型驗證",
+        "url": "https://eta-publications.lbl.gov/publications/numerical-and-experimental-validation"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3259",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3259,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：位置對照",
+    "question": "兩次靜態熱箱試驗使用同一蜂巢簾布，第二次同時把簾面往玻璃移近並改用不同上方固定件。若要單獨檢驗玻璃至簾面距離的作用，應增設哪項對照？",
+    "options": [
+      "把兩次熱箱結果都換成英制單位",
+      "維持新舊配置並另外改戶外溫度",
+      "固定五金型式和邊隙，只改變簾玻距離",
+      "再改簾面伸展量，取三次平均"
+    ],
+    "answer": 2,
+    "solution": "玻璃間距、固定件和邊緣開口可能各自改變空氣交換與熱路。若兩項同時變動，看見的差不一定來自距離。對照試驗要把其他有關幾何與熱邊界保持一致，才能把變化歸因於被檢驗的間距。",
+    "explanation": "玻璃間距、固定件和邊緣開口可能各自改變空氣交換與熱路。若兩項同時變動，看見的差不一定來自距離。對照試驗要把其他有關幾何與熱邊界保持一致，才能把變化歸因於被檢驗的間距。",
+    "optionExplanations": [
+      "單位轉換不能區分原因",
+      "外部溫度改變又引入新變因",
+      "正確：可阻斷安裝件和邊縫帶來的混淆",
+      "伸展量改動仍未隔離距離效應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berkeley Lab：蜂巢簾加裝視窗的熱傳實測與模型驗證",
+        "url": "https://eta-publications.lbl.gov/publications/numerical-and-experimental-validation"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3260",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3260,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：蜂巢孔格伸展紀錄",
+    "question": "兩塊標為同型號的蜂巢簾在測試時拉到不同高度，但檢查者只比對產品型號。哪筆新增紀錄最能協助判讀這個差異對孔腔自然對流的影響？",
+    "options": [
+      "閉簾後的玻璃中央照度",
+      "側框鍍層的反光率與色號",
+      "兩樣簾布的全展開標稱長度",
+      "孔格實際形狀及各處長寬比"
+    ],
+    "answer": 3,
+    "solution": "簾格被拉展程度不同時，實際空腔形狀和特徵比例可能改變，因此會影響封閉腔內空氣浮力和換熱的對照。名稱或標稱型號不會告知試體當時的幾何狀態，須記錄測試時的展開條件與尺寸。",
+    "explanation": "簾格被拉展程度不同時，實際空腔形狀和特徵比例可能改變，因此會影響封閉腔內空氣浮力和換熱的對照。名稱或標稱型號不會告知試體當時的幾何狀態，須記錄測試時的展開條件與尺寸。",
+    "optionExplanations": [
+      "照度不提供孔腔截面尺度",
+      "反光率非孔腔幾何指標",
+      "標稱長度不能表示當次格腔變形",
+      "正確：對應被實際測試的孔腔幾何"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berkeley Lab：蜂巢簾加裝視窗的熱傳實測與模型驗證",
+        "url": "https://eta-publications.lbl.gov/publications/numerical-and-experimental-validation"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3261",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3261,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：零太陽量測與吸收",
+    "question": "報告僅在黑暗熱箱測出裝蜂巢簾視窗的熱傳係數，並未提供簾布透射、反射或吸收率。可以直接由這次結果推得什麼？",
+    "options": [
+      "只支持該無日照工況的熱傳判讀",
+      "可直接求日照下顯熱得熱係數",
+      "可計算可見光透射及戶外眩光",
+      "可判定午后日照透過簾面後的光譜"
+    ],
+    "answer": 0,
+    "solution": "無日照熱箱以設定溫差引起的熱移動測試傳熱，沒有量到短波照射後的穿透與表面吸收。即使知道該情形的熱傳係數，也不能替代日照得熱、可見光透射或光譜量測，這些結果需要另外的光熱資料。",
+    "explanation": "無日照熱箱以設定溫差引起的熱移動測試傳熱，沒有量到短波照射後的穿透與表面吸收。即使知道該情形的熱傳係數，也不能替代日照得熱、可見光透射或光譜量測，這些結果需要另外的光熱資料。",
+    "optionExplanations": [
+      "正確：只涵蓋試驗施加的熱邊界",
+      "缺少太陽輻射量與光學輸入",
+      "沒有量測可見光或視覺環境",
+      "無日照測試不能推回穿透光譜"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berkeley Lab：蜂巢簾加裝視窗的熱傳實測與模型驗證",
+        "url": "https://eta-publications.lbl.gov/publications/numerical-and-experimental-validation"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3262",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3262,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：空腔相關式誤差方向",
+    "question": "某蜂巢簾孔格在兩種長寬比下的參考熱流均為 50 W/m²。用同一簡化空腔模型後，兩種分別得到 40 和 60 W/m²。若研究者只報平均有號相對誤差 0%，還應如何補報？",
+    "options": [
+      "報告平均絕對相對誤差也是零",
+      "同時列出 ±20% 分項及 20% 平均絕對誤差",
+      "只報零即可證明每種長寬比都符合精度",
+      "兩組誤差相加後以兩參考值相乘作分母"
+    ],
+    "answer": 1,
+    "solution": "兩筆結果相對各自的參考值，一筆低估十分之二、一筆高估十分之二。它們的正負號會在算術平均互相抵銷，但絕對值不會抵銷。因此要同時列出方向與個別差異，不應把平均有號數字當成精度全貌。",
+    "explanation": "兩筆結果相對各自的參考值，一筆低估十分之二、一筆高估十分之二。它們的正負號會在算術平均互相抵銷，但絕對值不會抵銷。因此要同時列出方向與個別差異，不應把平均有號數字當成精度全貌。",
+    "optionExplanations": [
+      "絕對偏差都是兩成而非零",
+      "正確：保留各情形方向且不把幅度抵銷",
+      "零平衡不等於兩筆零誤差",
+      "乘上兩個參考量會破壞誤差的量綱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berkeley Lab：蜂巢簾加裝視窗的熱傳實測與模型驗證",
+        "url": "https://eta-publications.lbl.gov/publications/numerical-and-experimental-validation"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3263",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3263,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：簾盒的線性熱橋換算",
+    "question": "某蜂巢簾裝窗的基礎窗件不含金屬簾盒熱橋；模型以每米 0.16 W/(m·K) 的附加線熱導計入，金屬簾盒跨長 1.5 m。若兩側溫差 18 K，附加熱率是多少？",
+    "options": [
+      "0.24 W",
+      "4.32 W",
+      "2.88 W",
+      "27.0 W"
+    ],
+    "answer": 1,
+    "solution": "線熱導用來描述每單位長度、每單位溫差造成的額外傳熱。先乘長度得到每開爾文零點二四瓦，再乘實際溫差十八開爾文，為四點三二瓦。此為題設新增路徑的熱率，不能直接套到其他窗型。",
+    "explanation": "線熱導用來描述每單位長度、每單位溫差造成的額外傳熱。先乘長度得到每開爾文零點二四瓦，再乘實際溫差十八開爾文，為四點三二瓦。此為題設新增路徑的熱率，不能直接套到其他窗型。",
+    "optionExplanations": [
+      "這是每開爾文的附加熱導",
+      "正確：每米線熱導乘跨度再乘溫差",
+      "漏掉簾盒跨度",
+      "只將長度與溫差相乘"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berkeley Lab：蜂巢簾加裝視窗的熱傳實測與模型驗證",
+        "url": "https://eta-publications.lbl.gov/publications/numerical-and-experimental-validation"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3264",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3264,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：熱箱局部測溫的模型驗證",
+    "question": "蜂巢簾視窗兩次實測總熱率相近，但研究者懷疑一種裝法讓更多熱走窗邊。若模型已分出中央和周邊，怎麼驗證熱路分布？",
+    "options": [
+      "同一工況另量中央與周邊的分區通量",
+      "只把室內恆溫器資料接得更完整",
+      "將總熱率和總熱阻做單位互換",
+      "用整窗熱率反推兩分區必然一模一樣"
+    ],
+    "answer": 0,
+    "solution": "總熱率是各路徑的累加，兩組相同總量可以由不同的分區組合產生。分區通量或可校正的表面量測可以提供額外證據，檢驗模型是否把熱量分配到正確的位置。僅憑整窗合計看不出局部差異。",
+    "explanation": "總熱率是各路徑的累加，兩組相同總量可以由不同的分區組合產生。分區通量或可校正的表面量測可以提供額外證據，檢驗模型是否把熱量分配到正確的位置。僅憑整窗合計看不出局部差異。",
+    "optionExplanations": [
+      "正確：增加可獨立辨別熱路的量測資料",
+      "恆溫器不是局部熱流量測",
+      "換單位的合計仍沒分區資訊",
+      "同總量下仍可能有多解"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berkeley Lab：蜂巢簾加裝視窗的熱傳實測與模型驗證",
+        "url": "https://eta-publications.lbl.gov/publications/numerical-and-experimental-validation"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3265",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3265,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：不同起始氣密性的雙屋對照",
+    "question": "研究者在兩間相似試驗屋只替其中一間加蜂巢簾，想用供暖電量差估計效果。施工前哪筆資料能特別檢驗兩屋滲風差異這項混淆？",
+    "options": [
+      "兩間室外立面照片的白平衡",
+      "同一壓差程序的基線氣密量測",
+      "兩屋簾布訂單的件數與布料顏色",
+      "兩間室內靠窗座椅的標稱高度"
+    ],
+    "answer": 1,
+    "solution": "即使房屋外觀相同，滲風量差也會使室內維持同樣溫度所需的加熱不同。安裝前以一致程序比對氣密性，可判斷是否有不易察覺的基線差異；也應另控制用電、氣象與室內設定，不能只看家具配置。",
+    "explanation": "即使房屋外觀相同，滲風量差也會使室內維持同樣溫度所需的加熱不同。安裝前以一致程序比對氣密性，可判斷是否有不易察覺的基線差異；也應另控制用電、氣象與室內設定，不能只看家具配置。",
+    "optionExplanations": [
+      "照片的色彩設定非氣密測試",
+      "正確：可比對安裝之前的滲風基線",
+      "簾布訂單不能證明原屋氣密相當",
+      "座椅高度不能衡量滲風"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL：試驗屋雙層蜂巢簾時段控制實測",
+        "url": "https://www.pnnl.gov/publications/testing-performance-and-dynamic-control-energy-efficient-cellular-shades-pnnl-lab"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3266",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3266,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：夜間時段電量換算",
+    "question": "在配對試驗屋先確認兩個時段基線可比。夜間放下蜂巢簾 7 小時，相比控制屋平均少用 140 W 的供暖電功率；其餘時段運作相同且差為零。該日少耗多少供暖電量？",
+    "options": [
+      "0.98 kWh",
+      "980 kWh",
+      "0.14 kWh",
+      "3.36 kWh"
+    ],
+    "answer": 0,
+    "solution": "平均電功率差是零點一四千瓦，持續七小時，相乘為零點九八千瓦時。未覆蓋的其餘時段題設沒有差額，所以不應把功率差外推整天。此為該日量測時段的用電差，不等同於全年固定值。",
+    "explanation": "平均電功率差是零點一四千瓦，持續七小時，相乘為零點九八千瓦時。未覆蓋的其餘時段題設沒有差額，所以不應把功率差外推整天。此為該日量測時段的用電差，不等同於全年固定值。",
+    "optionExplanations": [
+      "正確：千瓦與有效作用小時相乘",
+      "九百八十是瓦時，未換成千瓦時",
+      "只把功率換成千瓦並未積分時間",
+      "誤把有效時間當作全天二十四小時"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL：試驗屋雙層蜂巢簾時段控制實測",
+        "url": "https://www.pnnl.gov/publications/testing-performance-and-dynamic-control-energy-efficient-cellular-shades-pnnl-lab"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3267",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3267,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：部署時間與玻璃面積暴露",
+    "question": "某四小時試驗依序是全閉覆蓋 2.0 m² 一小時、半閉覆蓋 1.0 m² 兩小時、全開一小時。若僅求覆蓋幾何的時間平均百分比，比例為何？",
+    "options": [
+      "50%",
+      "62.5%",
+      "100%",
+      "75%"
+    ],
+    "answer": 0,
+    "solution": "以區間面積乘時間求覆蓋面積小時，前後各段累計四平方公尺小時；總可能覆蓋為兩平方公尺乘四小時，共八平方公尺小時。比例等於二分之一。這個幾何曝露指標本身不是熱量節能率。",
+    "explanation": "以區間面積乘時間求覆蓋面積小時，前後各段累計四平方公尺小時；總可能覆蓋為兩平方公尺乘四小時，共八平方公尺小時。比例等於二分之一。這個幾何曝露指標本身不是熱量節能率。",
+    "optionExplanations": [
+      "正確：有效覆蓋面積小時除以最大可能值",
+      "此數值來自不符合各區間長度的權重",
+      "整段不是全閉狀態",
+      "只算非全開的時間比會忽略半幅"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL：試驗屋雙層蜂巢簾時段控制實測",
+        "url": "https://www.pnnl.gov/publications/testing-performance-and-dynamic-control-energy-efficient-cellular-shades-pnnl-lab"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3268",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3268,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：正午熱收益與夜間損失",
+    "question": "同一蜂巢簾在晴朗供暖日可以擋住白天日照收益，也能減少夜間熱損。若要比較「中午開、夜晚閉」和「全天閉」，應優先對照什麼？",
+    "options": [
+      "只比較兩策略在白天是否看得見玻璃",
+      "只選其中一天室內的最高溫作決定",
+      "只比較沒有陽光的一小時窗面傳熱係數",
+      "白天得熱及夜間漏熱在同等供暖服務下的淨耗能"
+    ],
+    "answer": 3,
+    "solution": "在供暖季，控制時刻改變了太陽能入室與夜間散失兩個相反面向。只用夜間係數或室內某一溫度極值無法判定全天的加熱電量，需要把各時段的日照和其他負載當邊界，並維持同樣的室內設定來比較。",
+    "explanation": "在供暖季，控制時刻改變了太陽能入室與夜間散失兩個相反面向。只用夜間係數或室內某一溫度極值無法判定全天的加熱電量，需要把各時段的日照和其他負載當邊界，並維持同樣的室內設定來比較。",
+    "optionExplanations": [
+      "是否看到玻璃不能計算熱收支",
+      "最高溫不足以代表加熱能量",
+      "欠缺日間短波得熱資料",
+      "正確：同時檢驗兩個方向和相同服務基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL：試驗屋雙層蜂巢簾時段控制實測",
+        "url": "https://www.pnnl.gov/publications/testing-performance-and-dynamic-control-energy-efficient-cellular-shades-pnnl-lab"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3269",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3269,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：平均日與相反時段",
+    "question": "簡化一對蜂巢簾控制試驗：白天策略甲相較乙多耗 0.55 kWh 供暖，夜間則少耗 0.85 kWh；計量範圍相同且兩時段互不重疊。甲全日相較乙怎樣？",
+    "options": [
+      "多耗 1.40 kWh",
+      "多耗 0.30 kWh",
+      "少耗 0.30 kWh",
+      "少耗 1.40 kWh"
+    ],
+    "answer": 2,
+    "solution": "用甲減乙的同一符號記白天為正零點五五，夜間是負零點八五，代數和為負零點三零千瓦時。少量用電是一天的合計結果，不代表白天與夜晚同時降低，也不能單取任一時段作整日判斷。",
+    "explanation": "用甲減乙的同一符號記白天為正零點五五，夜間是負零點八五，代數和為負零點三零千瓦時。少量用電是一天的合計結果，不代表白天與夜晚同時降低，也不能單取任一時段作整日判斷。",
+    "optionExplanations": [
+      "把夜間少耗也當成增加",
+      "顛倒比較基準",
+      "正確：將異號時段量以同一基準相加",
+      "把白天多耗也算成節省"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL：試驗屋雙層蜂巢簾時段控制實測",
+        "url": "https://www.pnnl.gov/publications/testing-performance-and-dynamic-control-energy-efficient-cellular-shades-pnnl-lab"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3270",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3270,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：保持室況而非固定能耗",
+    "question": "蜂巢簾試驗的控制屋全天設定 22°C，實驗屋設定 20°C，後者耗電較少。若目的是估計簾具而不是調低溫度的效益，何者合適？",
+    "options": [
+      "將兩屋進線功率調成一樣即可證明節能",
+      "把耗電量除以各自的攝氏設定值即可校正",
+      "讓兩屋室內溫度設定及使用排程相同，再比電量",
+      "只保留瞬時最低耗電的時段做平均"
+    ],
+    "answer": 2,
+    "solution": "室溫設定偏低可能本身降低傳熱驅動與供暖需求。若以此組合直接歸因給簾具，便混入溫度設定的效應。固定相同供暖條件、排程及可比的外部天氣，才能讓量測差接近目標的單一改變。",
+    "explanation": "室溫設定偏低可能本身降低傳熱驅動與供暖需求。若以此組合直接歸因給簾具，便混入溫度設定的效應。固定相同供暖條件、排程及可比的外部天氣，才能讓量測差接近目標的單一改變。",
+    "optionExplanations": [
+      "固定耗電會改變比較目的",
+      "除以攝氏數值並不是有效能耗校正",
+      "正確：比同樣暖度服務下的電量才可判讀",
+      "選極端時段會引入挑選偏差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL：試驗屋雙層蜂巢簾時段控制實測",
+        "url": "https://www.pnnl.gov/publications/testing-performance-and-dynamic-control-energy-efficient-cellular-shades-pnnl-lab"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3271",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3271,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：內側玻璃溫度與總耗熱",
+    "question": "寒冷測試中，室內蜂巢簾放下後整窗熱損降低，但簾後的室內側玻璃表面溫度也降低。為何這兩項觀察可以同時成立？",
+    "options": [
+      "簾阻隔室內向玻璃供熱，並增加整體熱阻",
+      "玻璃表面更冷代表整窗必定熱損增加",
+      "窗系統熱阻增加必使所有內部節點升溫",
+      "玻璃面溫已等同房間的平均輻射溫度"
+    ],
+    "answer": 0,
+    "solution": "蜂巢簾新增的熱阻位於室內空氣與玻璃之間，室內向玻璃補充的熱量可能變少，讓玻璃更接近室外冷端。同時整窗總熱損可以下降。單一節點降溫與整個窗系統傳熱效率是兩種不同觀測量。",
+    "explanation": "蜂巢簾新增的熱阻位於室內空氣與玻璃之間，室內向玻璃補充的熱量可能變少，讓玻璃更接近室外冷端。同時整窗總熱損可以下降。單一節點降溫與整個窗系統傳熱效率是兩種不同觀測量。",
+    "optionExplanations": [
+      "正確：可同時解釋內部節點溫度及合成熱率",
+      "單看玻璃面溫不能反推合成熱率",
+      "加在某段的熱阻會重新分配節點溫度",
+      "房間輻射溫度由可見各表面合成"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL：蜂巢簾的熱與水氣試驗",
+        "url": "https://www.pnnl.gov/publications/evaluation-thermal-and-moisture-performance-insulating-shades"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3272",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3272,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：窗框冷點採樣",
+    "question": "某蜂巢簾窗在供暖條件下用玻璃中央熱電偶觀察到溫度正常，但試驗照片顯示冷點疑在玻璃下緣與框交接。哪種補測最適合檢查照片提出的假說？",
+    "options": [
+      "把玻璃中央測值平均到兩個試驗日",
+      "以較慢速度重新量中央單一點",
+      "只記錄房間地板中央的溫度",
+      "在玻璃下緣和窗框設測點並記錄時間與同時室況"
+    ],
+    "answer": 3,
+    "solution": "簾後空氣流動和窗框邊界都可能讓溫度沿窗面變化。若疑似冷處在下緣和框，測點應涵蓋該位置並與原中央點同時比較。室內濕度和室外溫度也應一併紀錄，但單點中心不能替代邊部量測。",
+    "explanation": "簾後空氣流動和窗框邊界都可能讓溫度沿窗面變化。若疑似冷處在下緣和框，測點應涵蓋該位置並與原中央點同時比較。室內濕度和室外溫度也應一併紀錄，但單點中心不能替代邊部量測。",
+    "optionExplanations": [
+      "跨日平均會掩蓋現象而不增加空間資訊",
+      "時間取樣改動無法補足空間位置",
+      "地板點不是疑似的玻璃或框位置",
+      "正確：直接取樣疑似冷點和時間狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL：蜂巢簾的熱與水氣試驗",
+        "url": "https://www.pnnl.gov/publications/evaluation-thermal-and-moisture-performance-insulating-shades"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3273",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3273,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：日照區間的外推限制",
+    "question": "並排房間實測只包含兩面朝向，接著用模型估算全國不同氣候及房屋年代的蜂巢簾節能量。結果表中怎麼標記較正確？",
+    "options": [
+      "把房間實測全部稱作模型輸出即可",
+      "把模型跑到的每個情景標成已實地驗證",
+      "只列全國總量不標適用的建築及氣候假設",
+      "區分兩房間實測與其餘條件的模擬推估"
+    ],
+    "answer": 3,
+    "solution": "實測對應特定玻璃、氣候與運轉模式，對模型在相近條件的合理性可以提供支持。全國估算還根據房屋分布、氣象與使用情境等假設，未逐一量測，應將兩類結果分開表述並註明推估的範圍。",
+    "explanation": "實測對應特定玻璃、氣候與運轉模式，對模型在相近條件的合理性可以提供支持。全國估算還根據房屋分布、氣象與使用情境等假設，未逐一量測，應將兩類結果分開表述並註明推估的範圍。",
+    "optionExplanations": [
+      "已有真實量測，不能改標為模擬",
+      "驗證部分情況不等於驗證所有模擬",
+      "聚合量仍需說明假設與權重",
+      "正確：正確區分觀測證據與外推"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ORNL：蜂巢簾量測與建築能耗模擬",
+        "url": "https://www.ornl.gov/publication/national-energy-savings-potential-cellular-shades-measurement-and-simulation-study"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3274",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3274,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：電暖基線與熱泵切換",
+    "question": "一份蜂巢簾配對實驗以電阻式供暖量出熱負載降低約 2.4 kWh。若另以季節近似 COP＝3 的熱泵提供相同減少的熱量，且忽略其他耗電變化，電量約少多少？",
+    "options": [
+      "3.0 kWh",
+      "0.8 kWh",
+      "2.4 kWh",
+      "7.2 kWh"
+    ],
+    "answer": 1,
+    "solution": "題設將電阻式供暖量測解讀為少需的熱量，熱泵每用一千瓦時電可交付約三千瓦時熱。因此用省下的二點四千瓦時熱除以三，得零點八千瓦時電。不同氣候或負載會改變實際性能，此處只用給定條件。",
+    "explanation": "題設將電阻式供暖量測解讀為少需的熱量，熱泵每用一千瓦時電可交付約三千瓦時熱。因此用省下的二點四千瓦時熱除以三，得零點八千瓦時電。不同氣候或負載會改變實際性能，此處只用給定條件。",
+    "optionExplanations": [
+      "三是比值，不是減少用電量",
+      "正確：熱量差除以供暖性能係數",
+      "誤把減少熱量直接當熱泵電量",
+      "把熱量乘性能係數而非相除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL：試驗屋雙層蜂巢簾時段控制實測",
+        "url": "https://www.pnnl.gov/publications/testing-performance-and-dynamic-control-energy-efficient-cellular-shades-pnnl-lab"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3275",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3275,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／室內蜂巢簾：重複量測分辨率",
+    "question": "在無日照狀態拆裝同一蜂巢簾，量到前後熱率相差 1.6 W；同裝法反覆測試的讀值最大波動約 2 W。對「裝法必然改變了熱率」的判斷何者妥當？",
+    "options": [
+      "直接把 1.6 W 乘濕度即可排除誤差",
+      "正差值已證明改裝後熱性能明顯更好",
+      "現有差額未明顯超過重複波動，須增加配對量測",
+      "既然同款，所有觀察到的差都必是零"
+    ],
+    "answer": 2,
+    "solution": "前後差額落在目前重複量測的典型波動範圍內，單一對數據難以隔離裝配差與量測變異。應在相近的邊界下重複安裝與測量，再用配對差的變異估計能否辨認效果，不宜先宣稱因果確定。",
+    "explanation": "前後差額落在目前重複量測的典型波動範圍內，單一對數據難以隔離裝配差與量測變異。應在相近的邊界下重複安裝與測量，再用配對差的變異估計能否辨認效果，不宜先宣稱因果確定。",
+    "optionExplanations": [
+      "濕度乘積不能處理量測不確定性",
+      "正號本身不能證明差異可辨認",
+      "正確：現有證據不足，重複測試可提升判讀品質",
+      "同款仍可能因安裝差造成不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berkeley Lab：蜂巢簾加裝視窗的熱傳實測與模型驗證",
+        "url": "https://eta-publications.lbl.gov/publications/numerical-and-experimental-validation"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4134",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4134,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜評定建議送件路徑",
+    "question": "一所大學長期研究某處具保育價值、界線明確的濕地，希望建議評定。依第2條，大學準備分析報告書後應往哪裡送？",
+    "options": [
+      "送地政事務所向土地所有權人登記",
+      "送所在地直轄市或縣市主管機關轉送中央",
+      "必須由土地所有權人委託才可送件",
+      "逕送農業部的任何附屬試驗機構"
+    ],
+    "answer": 1,
+    "solution": "辦法第2條將學術機構列為得提出評定建議的申請人之一。申請人檢具分析報告書後走地方主管機關轉送中央的流程；地方得建議、中央也得依職權辦理，但這些權限不等於民間申請可隨意變更送件路徑。",
+    "explanation": "辦法第2條將學術機構列為得提出評定建議的申請人之一。申請人檢具分析報告書後走地方主管機關轉送中央的流程；地方得建議、中央也得依職權辦理，但這些權限不等於民間申請可隨意變更送件路徑。",
+    "optionExplanations": [
+      "地政登記不是本辦法評定程序。",
+      "正確：學術機構得提建議，並透過地方轉送。",
+      "明列學術機構，非須地主委託始得申請。",
+      "非任何試驗機構均有轉送或評定權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "重要濕地評定變更廢止及民眾參與實施辦法（104年1月30日台內營字第1040800695號令發布，第16條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "重要濕地評定變更廢止及民眾參與實施辦法第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070218&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4135",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4135,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜建議範圍圖比例尺",
+    "question": "一份重要濕地評定報告的建議範圍圖，已標區位、道路橋梁和界線。下列比例尺何者符合第3條第一項第五款？",
+    "options": [
+      "一比兩萬五千",
+      "一比六千",
+      "一比四千",
+      "一比一萬"
+    ],
+    "answer": 2,
+    "solution": "本款要求建議範圍圖的比例尺不得小於五千分之一。比例尺度比較應看分數本身，分母愈小，表示同一實地長度繪在圖上愈長。四千分之一大於五千分之一，其餘三種圖比例均較小。",
+    "explanation": "本款要求建議範圍圖的比例尺不得小於五千分之一。比例尺度比較應看分數本身，分母愈小，表示同一實地長度繪在圖上愈長。四千分之一大於五千分之一，其餘三種圖比例均較小。",
+    "optionExplanations": [
+      "此比例尺更小，未達規定。",
+      "分母六千使比例小於下限。",
+      "正確：分母四千，使實地細節在圖上放大。",
+      "一萬分之一比五千分之一小。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "重要濕地評定變更廢止及民眾參與實施辦法（104年1月30日台內營字第1040800695號令發布，第16條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "重要濕地評定變更廢止及民眾參與實施辦法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070218&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4136",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4136,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜土地及建築使用現況",
+    "question": "評定報告作者把濕地周邊的土地權屬及建築使用現況規入「自然環境」。依第3條第二項，兩項應歸入何類？",
+    "options": [
+      "人文環境資料",
+      "環境檢測結果",
+      "氣象與水文資料",
+      "濕地等級與面積"
+    ],
+    "answer": 0,
+    "solution": "辦法依資料所描述的現象分類。人口、道路或路徑、公共與公用設備，以及土地權屬與建築使用現況都屬人文環境；氣象、水文、地形和動植物才是另列的自然環境。這使現有建築及權利狀況得以和自然條件分項檢視。",
+    "explanation": "辦法依資料所描述的現象分類。人口、道路或路徑、公共與公用設備，以及土地權屬與建築使用現況都屬人文環境；氣象、水文、地形和動植物才是另列的自然環境。這使現有建築及權利狀況得以和自然條件分項檢視。",
+    "optionExplanations": [
+      "正確：兩項都在人文環境的明列項目。",
+      "權屬及房屋使用不是檢測數值。",
+      "兩者不是氣象或水文現象。",
+      "等級與面積屬評定及位置基本資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "重要濕地評定變更廢止及民眾參與實施辦法（104年1月30日台內營字第1040800695號令發布，第16條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "重要濕地評定變更廢止及民眾參與實施辦法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070218&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4137",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4137,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜程序審查與補正時間",
+    "question": "重要濕地建議案中央受理後需補正。依第5條第一項，何者正確區分法定的兩個期間？",
+    "options": [
+      "受理後九十日內程序審查，補正自最初送件日起算三十日",
+      "受理後三十日內程序審查，接獲補正通知起九十日內補正",
+      "程序審查沒有期限，只有送回補件後六十日的補正期",
+      "受理後九十日內完成程序審查，接獲補正通知起三十日內補正"
+    ],
+    "answer": 3,
+    "solution": "第5條把中央機關完成程序審查和申請人補正分開規定。中央自受理該案起九十日內完成程序審查，應補正者依通知書實際接獲日起三十日內補正。初次送件日不能代替收受補正通知日。",
+    "explanation": "第5條把中央機關完成程序審查和申請人補正分開規定。中央自受理該案起九十日內完成程序審查，應補正者依通知書實際接獲日起三十日內補正。初次送件日不能代替收受補正通知日。",
+    "optionExplanations": [
+      "把申請人接獲通知的基準改錯。",
+      "把機關和申請人的期限對調。",
+      "忽略中央的法定程序審查期間。",
+      "正確：期限及起算事件均與條文一致。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "重要濕地評定變更廢止及民眾參與實施辦法（104年1月30日台內營字第1040800695號令發布，第16條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "重要濕地評定變更廢止及民眾參與實施辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070218&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4138",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4138,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜評選範圍合理性",
+    "question": "重要濕地建議線涵蓋部分既有建築用地。依第6條第三款，審議其建議範圍時，最直接的一項合理性檢核為何？",
+    "options": [
+      "是否只包含申請人自己所有的土地",
+      "是否和最近一次航照影像的拍攝日期相同",
+      "是否兼顧保育目標及相關土地使用現況",
+      "是否一律把所有都市土地都排除"
+    ],
+    "answer": 2,
+    "solution": "第6條規劃合理性的評估項目包含範圍是否兼顧保育目標及相關土地使用現況。土地現況是規劃證據之一，不能理解成只要有建築或都市土地就自動排除，也不應以某張照片拍攝時點或私人所有權作唯一界線。",
+    "explanation": "第6條規劃合理性的評估項目包含範圍是否兼顧保育目標及相關土地使用現況。土地現況是規劃證據之一，不能理解成只要有建築或都市土地就自動排除，也不應以某張照片拍攝時點或私人所有權作唯一界線。",
+    "optionExplanations": [
+      "所有權人意願有其角色，非只劃自有土地。",
+      "照片日期不能代替法定實質評估。",
+      "正確：直接對應第三款對範圍的雙面判斷。",
+      "條文未將都市土地一律排除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "重要濕地評定變更廢止及民眾參與實施辦法（104年1月30日台內營字第1040800695號令發布，第16條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "重要濕地評定變更廢止及民眾參與實施辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070218&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4139",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4139,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜增益後必要變更",
+    "question": "原重要濕地因水文改善持續增加面積。地方擬據此建議擴大界線。僅就第7條第一項第四款，哪組條件能支持啟動變更？",
+    "options": [
+      "必須證明所有濕地價值都完全消失才可建議",
+      "只要新舊圖比例不同即可認定濕地實質擴大",
+      "只要目測水域變大，任何土地即自動納入",
+      "有調查監測及科學證據，證明範圍或等級有調整必要"
+    ],
+    "answer": 3,
+    "solution": "第四款特別承認天然或人為因素使面積增加或生物多樣性提升的情況，但仍須有調查監測與科學研究證據，並說明範圍或等級變動的必要。面積增加與價值消失不是同一類型，目測或圖面大小也不等於實證。",
+    "explanation": "第四款特別承認天然或人為因素使面積增加或生物多樣性提升的情況，但仍須有調查監測與科學研究證據，並說明範圍或等級變動的必要。面積增加與價值消失不是同一類型，目測或圖面大小也不等於實證。",
+    "optionExplanations": [
+      "價值完全消失不屬本款所問的改善型事實。",
+      "圖紙的比例尺改變不代表濕地實際面積增加。",
+      "目測不是規定的科學證據，且無自動納入效果。",
+      "正確：符合增益、證據及變動必要性的要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "重要濕地評定變更廢止及民眾參與實施辦法（104年1月30日台內營字第1040800695號令發布，第16條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "重要濕地評定變更廢止及民眾參與實施辦法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070218&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4140",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4140,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜變更報告必要性及替代方案",
+    "question": "團隊提出重要濕地界線變更報告；現況圖已齊，但僅列選定的變更方案，未交代為何必要和有無替代。依第7條第四項，何者正確？",
+    "options": [
+      "報告有主管簽名即可免附替代方案",
+      "已列變更地號就不必補必要性或其他方案",
+      "替代方案只在土地完成移轉後才須列出",
+      "報告須說明變更或廢止的必要性及替代方案"
+    ],
+    "answer": 3,
+    "solution": "第7條要求變更或廢止分析報告就現況及影響作說明，並把必要性和替代方案專列為應有內容。圖說地號可以辨識變動範圍，卻不說明為何要如此變更或可否採對濕地影響不同的其他方案。",
+    "explanation": "第7條要求變更或廢止分析報告就現況及影響作說明，並把必要性和替代方案專列為應有內容。圖說地號可以辨識變動範圍，卻不說明為何要如此變更或可否採對濕地影響不同的其他方案。",
+    "optionExplanations": [
+      "簽署程序不會取消實質文件要求。",
+      "地號只識別標的，並不完成論證。",
+      "沒有規定等移轉土地才列。",
+      "正確：依法說明決策必要性並保留比較選項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "重要濕地評定變更廢止及民眾參與實施辦法（104年1月30日台內營字第1040800695號令發布，第16條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "重要濕地評定變更廢止及民眾參與實施辦法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070218&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4141",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4141,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜評定說明會會議資料上網",
+    "question": "中央辦理重要濕地評定說明會，已宣傳日期、地點，尚未把會議資料公布於專屬網頁。依第9條第二款的資料準備規定，何者正確？",
+    "options": [
+      "先登新聞紙上的時間地點資料，即無須登會議資料",
+      "應在舉行前十五日登載會議資料",
+      "只要說明會當天登載就符合",
+      "於會議終了後十日內登載，即可代替事前登載"
+    ],
+    "answer": 1,
+    "solution": "第9條第二款的日期及地點廣泛周知，和事前將會議資料登載於專屬網頁，是兩個不同義務。條文設說明會舉行前十五日的資料登載時間，讓參加者預讀，不能以當天讀資料或會後補傳替代。",
+    "explanation": "第9條第二款的日期及地點廣泛周知，和事前將會議資料登載於專屬網頁，是兩個不同義務。條文設說明會舉行前十五日的資料登載時間，讓參加者預讀，不能以當天讀資料或會後補傳替代。",
+    "optionExplanations": [
+      "對時間地點的宣傳與文件公開不同。",
+      "正確：精確掌握會議資料上網期限。",
+      "會議當日不是前十五日。",
+      "會後刊載不能完成事前資訊提供。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "重要濕地評定變更廢止及民眾參與實施辦法（104年1月30日台內營字第1040800695號令發布，第16條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "重要濕地評定變更廢止及民眾參與實施辦法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070218&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4142",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4142,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜說明會通知的對象",
+    "question": "評定說明會已登網，承辦人只書面通知土地所有權人而未聯繫當地居民。依第9條第四款，應採哪項措施？",
+    "options": [
+      "請會後收到紀錄的團體轉述即可",
+      "只在場地門口加貼非公開告示",
+      "商請當地村里長通知當地居民參加",
+      "將居民一概視為地主代理人，不另通知"
+    ],
+    "answer": 2,
+    "solution": "第9條除了電子資訊周知及指定機關和土地權利關係人通知，還要求商請當地村里長通知居民參加。居民不皆是土地所有權人，因此完成通知所有權人，不會一併代替四款中的居民參與通知。",
+    "explanation": "第9條除了電子資訊周知及指定機關和土地權利關係人通知，還要求商請當地村里長通知居民參加。居民不皆是土地所有權人，因此完成通知所有權人，不會一併代替四款中的居民參與通知。",
+    "optionExplanations": [
+      "會後轉述無法讓居民事前參加。",
+      "門口告示不取代村里長通知。",
+      "正確：符合使用村里通知管道的要求。",
+      "居民與地主不是完全重合的身分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "重要濕地評定變更廢止及民眾參與實施辦法（104年1月30日台內營字第1040800695號令發布，第16條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "重要濕地評定變更廢止及民眾參與實施辦法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070218&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4143",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4143,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜程序異議的主持處理",
+    "question": "評定說明會中與會者對主持人的程序決定即時提出異議；主持人判定無理由。依第10條第二項，須如何做？",
+    "options": [
+      "立即駁回並把異議及處理要旨列入紀錄",
+      "只要將異議報行政院處理，主持人不得回應",
+      "駁回後因無理由即可完全不記",
+      "異議一提出即須撤銷原決定，不看理由"
+    ],
+    "answer": 0,
+    "solution": "第10條區別異議有無理由作處理：有理由應即撤銷原處理或決定，無理由則應即駁回並把異議及處理要旨列入紀錄。無理由不是刪去發言歷程的原因，也不須把現場會議程序決定委交行政院。",
+    "explanation": "第10條區別異議有無理由作處理：有理由應即撤銷原處理或決定，無理由則應即駁回並把異議及處理要旨列入紀錄。無理由不是刪去發言歷程的原因，也不須把現場會議程序決定委交行政院。",
+    "optionExplanations": [
+      "正確：依法立即駁回並維持透明紀錄。",
+      "主持人這時應自行處理。",
+      "紀錄義務仍明文存在。",
+      "撤銷只針對有理由的情況。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "重要濕地評定變更廢止及民眾參與實施辦法（104年1月30日台內營字第1040800695號令發布，第16條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "重要濕地評定變更廢止及民眾參與實施辦法第10條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070218&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4144",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4144,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜未填發言單的意見",
+    "question": "居民在評定說明會現場發言，但沒有填書面發言單。依第11條，這段意見是否可以納入紀錄？",
+    "options": [
+      "只在會後補交投票統計時才可記錄",
+      "未交發言單，依法一概不得記入紀錄",
+      "得擇其要旨記錄，不以提交發言單為惟一途徑",
+      "若有錄影就無須製作會議紀錄"
+    ],
+    "answer": 2,
+    "solution": "第11條要求中央主管機關製作說明會紀錄，並允許發言人填寫署名發言單；沒有填單者得擇其要旨記錄。影音僅得輔助，不能據以取消會議紀錄，也不能因現場口頭表達就一概排除意見。",
+    "explanation": "第11條要求中央主管機關製作說明會紀錄，並允許發言人填寫署名發言單；沒有填單者得擇其要旨記錄。影音僅得輔助，不能據以取消會議紀錄，也不能因現場口頭表達就一概排除意見。",
+    "optionExplanations": [
+      "投票統計不是意見紀錄前提。",
+      "把可填書面誤作發言記錄必要條件。",
+      "正確：條文允許以要旨納入未填單者意見。",
+      "影音不取代規定的文字紀錄。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "重要濕地評定變更廢止及民眾參與實施辦法（104年1月30日台內營字第1040800695號令發布，第16條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "重要濕地評定變更廢止及民眾參與實施辦法第11條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070218&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4145",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4145,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜對會議紀錄的書面意見",
+    "question": "居民不是要在會上質疑主持決定，而是收到評定說明會紀錄後，發現文字未記錄一部分發言。依第12條第二項，可怎麼做？",
+    "options": [
+      "自收到紀錄三十日內書面向中央主管機關提出",
+      "只可在開會現場口頭提出，收到紀錄後一律不能反映",
+      "待行政院核定公告後再請土地登記機關更正紀錄",
+      "自中央發文日起十五日內向地方主管機關提出"
+    ],
+    "answer": 0,
+    "solution": "第12條第二項設的是收到紀錄後針對紀錄的書面程序，期間自收到紀錄起算三十日，對象是中央主管機關。它不是第10條要求即時聲明的會中程序異議，也不是對登記資料或原公告的變更請求。",
+    "explanation": "第12條第二項設的是收到紀錄後針對紀錄的書面程序，期間自收到紀錄起算三十日，對象是中央主管機關。它不是第10條要求即時聲明的會中程序異議，也不是對登記資料或原公告的變更請求。",
+    "optionExplanations": [
+      "正確：正確區分會後紀錄意見及其送達時間。",
+      "會中程序異議和紀錄意見是兩套程序。",
+      "土地登記機關不是此項書面處理機關。",
+      "起算、期限及對象均不符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "重要濕地評定變更廢止及民眾參與實施辦法（104年1月30日台內營字第1040800695號令發布，第16條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "重要濕地評定變更廢止及民眾參與實施辦法第12條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070218&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4146",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4146,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜送審小組的資料",
+    "question": "評定案將進入重要濕地審議小組。地方聲稱只要送預定範圍圖，勘查與公眾意見不應讓小組看到。依第13條，應送哪些資訊？",
+    "options": [
+      "現場勘查、說明會紀錄及人民或團體的書面具體意見",
+      "僅公告草圖和工程概算，不包含任何公眾意見",
+      "僅送中央機關內部開會時間及表決表",
+      "僅土地所有人名冊與全區地籍資料"
+    ],
+    "answer": 0,
+    "solution": "第13條要求中央進行評定、變更或廢止審議時，將現場勘查紀錄、說明會紀錄，以及人民或團體的書面具體意見一併供重要濕地審議小組參考。範圍圖可以作事實資料，不能取代公共參與的紀錄。",
+    "explanation": "第13條要求中央進行評定、變更或廢止審議時，將現場勘查紀錄、說明會紀錄，以及人民或團體的書面具體意見一併供重要濕地審議小組參考。範圍圖可以作事實資料，不能取代公共參與的紀錄。",
+    "optionExplanations": [
+      "正確：三類須送小組參考的資料齊全。",
+      "圖或概算不取代說明會與書面意見。",
+      "內部開會資料也不是本條資訊。",
+      "權利人名冊不等同現勘與公眾意見。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "重要濕地評定變更廢止及民眾參與實施辦法（104年1月30日台內營字第1040800695號令發布，第16條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "重要濕地評定變更廢止及民眾參與實施辦法第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070218&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4147",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4147,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜審議列席及退席",
+    "question": "申請人與居民代表已赴重要濕地審議小組說明意見，要求陳述完後留席參與小組內部審議。依第14條，何者正確？",
+    "options": [
+      "有提出書面意見者得自行決定是否留席",
+      "申請人及代表陳述意見完畢後均應退席",
+      "列席陳述即取得小組成員資格",
+      "僅居民代表須退席，申請人應留席至表決"
+    ],
+    "answer": 1,
+    "solution": "本條要求審議小組請申請人列席說明，相關人民或團體代表也可列席陳述意見；兩類人於陳述意見完畢後均應退席。列席權利為使決策者理解提案及利害關係人的資料，不能等同取得審議席次。",
+    "explanation": "本條要求審議小組請申請人列席說明，相關人民或團體代表也可列席陳述意見；兩類人於陳述意見完畢後均應退席。列席權利為使決策者理解提案及利害關係人的資料，不能等同取得審議席次。",
+    "optionExplanations": [
+      "意見送書面不會取得留席裁量。",
+      "正確：申請人和代表均有陳述完即退席的義務。",
+      "可列席不等於具有委員身分。",
+      "申請人也須退席。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "重要濕地評定變更廢止及民眾參與實施辦法（104年1月30日台內營字第1040800695號令發布，第16條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "重要濕地評定變更廢止及民眾參與實施辦法第14條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070218&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4148",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4148,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜公告後地方函知",
+    "question": "重要濕地評定已依母法完成公告。依本辦法第15條，中央主管機關須接著辦理何項函知？",
+    "options": [
+      "公告後十日內函示申請人重新製作範圍圖",
+      "自會議紀錄函復日起三十日通知地政事務所",
+      "公告後十日內函知直轄市或縣市主管機關",
+      "公告後三十日再次送行政院核定"
+    ],
+    "answer": 2,
+    "solution": "第15條查的是中央完成母法公告後的機關間通知，中央應於公告後十日內函知直轄市或縣市主管機關。不是重新核定，也不是重新提出區位圖；公告前送行政院及會議紀錄處理各有其階段。",
+    "explanation": "第15條查的是中央完成母法公告後的機關間通知，中央應於公告後十日內函知直轄市或縣市主管機關。不是重新核定，也不是重新提出區位圖；公告前送行政院及會議紀錄處理各有其階段。",
+    "optionExplanations": [
+      "條文未要求重作圖資。",
+      "時點與機關都與本條無關。",
+      "正確：正確對應公告後的時間和地方受文者。",
+      "行政院核定不是本條公告後追加步驟。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "重要濕地評定變更廢止及民眾參與實施辦法（104年1月30日台內營字第1040800695號令發布，第16條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "重要濕地評定變更廢止及民眾參與實施辦法第15條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070218&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4149",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4149,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜未登記場址的查詢資料",
+    "question": "開發人對一處未登記土地只是要查詢會不會落在重要濕地或納入整體規劃管理的周邊環境。依準則第2條，除名稱、基地面積、位置及地籍資料外，還應提供什麼？",
+    "options": [
+      "數位座標資料",
+      "相關公聽會各機關核定文",
+      "補償濕地多年監測定稿",
+      "既有使用執照會勘紀錄"
+    ],
+    "answer": 0,
+    "solution": "準則第2條處理擬開發區域是否位於指定濕地範圍的查詢。基地在水域或為未登記土地時，一般地籍欄位不足以精確定位，條文明定追加數位座標資料供定位；不必把尚未進入的替代補償或許可文件當作這一步件。",
+    "explanation": "準則第2條處理擬開發區域是否位於指定濕地範圍的查詢。基地在水域或為未登記土地時，一般地籍欄位不足以精確定位，條文明定追加數位座標資料供定位；不必把尚未進入的替代補償或許可文件當作這一步件。",
+    "optionExplanations": [
+      "正確：數位座標正是未登記或水域場址的補充。",
+      "核定文不是初步的地理位置查詢文件。",
+      "補償監測是另階段的實質文件。",
+      "使照會勘不提供本條的定位資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "濕地影響說明書認定基準及民眾參與準則（104年1月30日台內營字第1040801089號令發布，第15條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "濕地影響說明書認定基準及民眾參與準則第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070220&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4150",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4150,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜徵詢用水排水圖",
+    "question": "各級政府依母法徵詢中央主管機關意見，請申請人提供開發計畫規劃構想。依準則第3條第二款，哪組水務資料應隨附？",
+    "options": [
+      "住戶既往繳納的平均水費",
+      "灌溉業者營業地址及公司登記",
+      "衛生器具型號及樓層水表單價",
+      "用水來源及排水位置圖"
+    ],
+    "answer": 3,
+    "solution": "本階段查的是計畫與自然環境的連動。準則第3條第二款把用水來源和排水位置圖與開發目的、性質、規劃構想及圖說並列，使中央能辨認水流由何處取得以及往何處排放，不是單純比較建築物的購置成本或歷史帳單。",
+    "explanation": "本階段查的是計畫與自然環境的連動。準則第3條第二款把用水來源和排水位置圖與開發目的、性質、規劃構想及圖說並列，使中央能辨認水流由何處取得以及往何處排放，不是單純比較建築物的購置成本或歷史帳單。",
+    "optionExplanations": [
+      "既往水費不描述用水取水來源或排放點。",
+      "業者法人資料非本款項目。",
+      "器具型號和單價不能表明水脈去向。",
+      "正確：來源和排水位置均是條文明列的書圖。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "濕地影響說明書認定基準及民眾參與準則（104年1月30日台內營字第1040801089號令發布，第15條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "濕地影響說明書認定基準及民眾參與準則第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070220&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4151",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4151,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜基地水系與集水區範圍",
+    "question": "擬開發土地現況已在徵詢中央用的文件中，但圖說只有土地紅線。依準則第3條第三款，何者仍應補列？",
+    "options": [
+      "紅線內各主要製造設備的成本",
+      "只要更換紅線顏色即可",
+      "須等施工後才補交第一年營運水量",
+      "基地所在水系及集水區範圍"
+    ],
+    "answer": 3,
+    "solution": "準則第3條第三款同時列土地使用現況及基地所在水系與集水區範圍。紅線描述開發基地邊界，水文影響可能跨越地籍邊界，故僅靠紅線不足以表明地表水等環境關聯；圖說宜把基地置於其所處集水脈絡。",
+    "explanation": "準則第3條第三款同時列土地使用現況及基地所在水系與集水區範圍。紅線描述開發基地邊界，水文影響可能跨越地籍邊界，故僅靠紅線不足以表明地表水等環境關聯；圖說宜把基地置於其所處集水脈絡。",
+    "optionExplanations": [
+      "製造設備成本與現況水系無關。",
+      "紅線改色仍未表達水文關係。",
+      "現況圖面在徵詢階段已需提出。",
+      "正確：補上條文明列的兩種水文區位資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "濕地影響說明書認定基準及民眾參與準則（104年1月30日台內營字第1040801089號令發布，第15條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "濕地影響說明書認定基準及民眾參與準則第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070220&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4152",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4152,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜天然滯洪功能觸發條件",
+    "question": "一項位在重要濕地內的開發不是規劃明列限制或禁止行為，也非允許明智利用項目；擬填埋並有影響天然滯洪之虞。保育利用計畫已核定。依第4條，何者正確？",
+    "options": [
+      "用現場雨水收集桶代替法定說明文件",
+      "應擬具濕地影響說明書",
+      "須待實際淹水損害出現後才要說明",
+      "只要未全面填滿，無須環境說明"
+    ],
+    "answer": 1,
+    "solution": "題目已交代區位與功能分區的前提，填埋並有影響天然滯洪功能之虞，符合第4條第一項第三款的風險條件。條文檢視的是可能影響，不以實際淹水損害或填埋涵蓋全部區域作為提出說明書的必要前提。",
+    "explanation": "題目已交代區位與功能分區的前提，填埋並有影響天然滯洪功能之虞，符合第4條第一項第三款的風險條件。條文檢視的是可能影響，不以實際淹水損害或填埋涵蓋全部區域作為提出說明書的必要前提。",
+    "optionExplanations": [
+      "工程措施不是準則所要求的行政書件。",
+      "正確：前提及天然滯洪風險均符合規定。",
+      "不須等風險成為實際損害。",
+      "局部填埋仍可能有天然滯洪影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "濕地影響說明書認定基準及民眾參與準則（104年1月30日台內營字第1040801089號令發布，第15條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "濕地影響說明書認定基準及民眾參與準則第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070220&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4153",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4153,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜應擬具說明書的函轉",
+    "question": "中央依法認定某案應擬具濕地影響說明書。依準則第5條第一項，機關之間如何傳達這項決定？",
+    "options": [
+      "各級政府改由地主自行判斷是否須擬具文件",
+      "中央將決定直接登地籍簿，毋須函轉申請人",
+      "中央函復各級政府函轉申請人，並副知目的事業主管機關",
+      "中央只口頭通知基地施工人員，不通知公部門"
+    ],
+    "answer": 2,
+    "solution": "第5條第一項對應須擬說明書的認定，由中央函復各級政府，再由各級政府函轉開發或利用申請人，並副知目的事業主管機關。這是一套正式的決定傳達路徑，不是工程現場的人員通知或土地登記作業。",
+    "explanation": "第5條第一項對應須擬說明書的認定，由中央函復各級政府，再由各級政府函轉開發或利用申請人，並副知目的事業主管機關。這是一套正式的決定傳達路徑，不是工程現場的人員通知或土地登記作業。",
+    "optionExplanations": [
+      "應否製作是主管機關認定，非地主自決。",
+      "地籍登記不是本條認定的傳達機制。",
+      "正確：送達申請人且副知相關機關，與條文一致。",
+      "口頭通知不能代替明定送達路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "濕地影響說明書認定基準及民眾參與準則（104年1月30日台內營字第1040801089號令發布，第15條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "濕地影響說明書認定基準及民眾參與準則第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070220&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4154",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4154,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地開發審查｜回應公眾意見",
+    "question": "濕地開發公開會議後，說明書附件只把收到的意見逐一編號，另外勾選採納或不採納。依準則第13條最後一項，還應交代什麼？",
+    "options": [
+      "採納事項的理由即可",
+      "只附公開會議的錄音檔",
+      "只列未採納意見筆數",
+      "採納與未採納各自的理由"
+    ],
+    "answer": 3,
+    "solution": "法規將會議紀錄和意見處理區分開來。會議紀錄呈現陳述和提件，意見處理則必須說明哪些採納以及哪些不採納的理由。只有勾選結果或提供錄音，還不能交代主辦者如何評估各方提出的意見。",
+    "explanation": "法規將會議紀錄和意見處理區分開來。會議紀錄呈現陳述和提件，意見處理則必須說明哪些採納以及哪些不採納的理由。只有勾選結果或提供錄音，還不能交代主辦者如何評估各方提出的意見。",
+    "optionExplanations": [
+      "不採納的理由也要說明",
+      "錄音只能輔助會議紀錄",
+      "筆數不是處理理由",
+      "正確：須說明兩種處理結果的理由"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "濕地影響說明書認定基準及民眾參與準則（104年1月30日台內營字第1040801089號令發布，第15條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "濕地影響說明書認定基準及民眾參與準則第6、13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070220"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4155",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4155,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜施工與營運影響期間",
+    "question": "說明書詳細預測施工對水質的影響，但對完工後營運階段不作評估。依準則第7條第一項，何者正確？",
+    "options": [
+      "應依施工及營運利用期間各自評估",
+      "應只評營運，施工交承包商自行判斷",
+      "施工無汙染紀錄即可推定營運無影響",
+      "只需施工期，營運水質不在本條"
+    ],
+    "answer": 0,
+    "solution": "第7條第一項要求預測施工和營運利用期間兩個階段的影響；在工程施工中表現出的風險可能與營運排水、日常用水及使用者活動不同。只查其中一段，不能恰當預測另一段，故兩階段都應納入。",
+    "explanation": "第7條第一項要求預測施工和營運利用期間兩個階段的影響；在工程施工中表現出的風險可能與營運排水、日常用水及使用者活動不同。只查其中一段，不能恰當預測另一段，故兩階段都應納入。",
+    "optionExplanations": [
+      "正確：兩期間都屬明列要求。",
+      "施工也需評估，不是承包商單獨決定。",
+      "兩階段條件不同，無法直接類推。",
+      "營運利用同被列為評估期間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "濕地影響說明書認定基準及民眾參與準則（104年1月30日台內營字第1040801089號令發布，第15條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "濕地影響說明書認定基準及民眾參與準則第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070220&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4156",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4156,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜環境預測模型參數",
+    "question": "評估師用一個環境模型預測開發案的濕地影響，只有軟體名稱及彩色成果圖。依第7條第二項，哪一項應補充？",
+    "options": [
+      "軟體授權費、軟體銷售商及教學時數",
+      "原始結果圖改用彩印即可",
+      "適用條件、重要假設參數、精確性及適當性",
+      "僅增加圖例，省略所有假設與適用條件"
+    ],
+    "answer": 2,
+    "solution": "第7條第二項要求說明引用模式的適用條件、設定或假設的重要參數，以及用到本案的精確性和適當性。圖資能傳達成果，卻不能讓審查者追溯預測如何形成，也無法自行證明該模型適合本地條件。",
+    "explanation": "第7條第二項要求說明引用模式的適用條件、設定或假設的重要參數，以及用到本案的精確性和適當性。圖資能傳達成果，卻不能讓審查者追溯預測如何形成，也無法自行證明該模型適合本地條件。",
+    "optionExplanations": [
+      "軟體費用和訓練與模型適用性不同。",
+      "印刷清晰不代表模型檢證。",
+      "正確：完整補足模式可解釋及可判斷的資訊。",
+      "圖例無法代替模式假設和適用條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "濕地影響說明書認定基準及民眾參與準則（104年1月30日台內營字第1040801089號令發布，第15條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "濕地影響說明書認定基準及民眾參與準則第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070220&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4157",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4157,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜評估空間資訊量化",
+    "question": "濕地影響說明書描述影響區約在基地東側，但圖上沒標範圍，文內也無任何數量。依第8條第一項，哪種補強方式適當？",
+    "options": [
+      "多加幾張沒有地點標註的情境照",
+      "用適當比例尺的地圖標分布、數量，或以數據量化敘述",
+      "只寫可能有影響，不提供範圍或數值",
+      "把開發地點用地址取代所有相關評估圖表"
+    ],
+    "answer": 1,
+    "solution": "準則第8條第一項要求將位置、現況、迴避措施與影響預測範圍及替代方案等用適當比例尺地圖標分布或數量，或者以數據量化。只寫模糊方向，無法使讀者判明影響外緣及方案差異，不能滿足此項要求。",
+    "explanation": "準則第8條第一項要求將位置、現況、迴避措施與影響預測範圍及替代方案等用適當比例尺地圖標分布或數量，或者以數據量化。只寫模糊方向，無法使讀者判明影響外緣及方案差異，不能滿足此項要求。",
+    "optionExplanations": [
+      "無位置照片不能補空間分布。",
+      "正確：提供空間分布或可核對數據。",
+      "模糊語句還是無法定位或量化。",
+      "地址只有點位，不能描述影響範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "濕地影響說明書認定基準及民眾參與準則（104年1月30日台內營字第1040801089號令發布，第15條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "濕地影響說明書認定基準及民眾參與準則第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070220&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4158",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4158,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜非自有補償土地文件",
+    "question": "說明書的異地補償用地不是申請人所有。依準則第9條，哪種文件用來佐證該用地取得相應使用同意？",
+    "options": [
+      "僅附原開發基地的營運計畫代替",
+      "僅附替代用地區位地圖且不必提出權利文件",
+      "單獨一份施工機具進場時間表",
+      "土地使用同意書或公有土地申請開發同意證明"
+    ],
+    "answer": 3,
+    "solution": "第9條針對異地補償用地不是申請人自有的情況，要求使用同意書或公有土地申請開發同意證明。區位和地號能定位，並非當然有權使用；原開發基地的任何書面營運資料也不能證明另一補償基地的使用同意。",
+    "explanation": "第9條針對異地補償用地不是申請人自有的情況，要求使用同意書或公有土地申請開發同意證明。區位和地號能定位，並非當然有權使用；原開發基地的任何書面營運資料也不能證明另一補償基地的使用同意。",
+    "optionExplanations": [
+      "原開發辦法與另一塊土地權利不同。",
+      "區位圖不能替代土地同意。",
+      "施工時序不表彰地主同意。",
+      "正確：對應非自有補償土地的使用權利證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "濕地影響說明書認定基準及民眾參與準則（104年1月30日台內營字第1040801089號令發布，第15條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "濕地影響說明書認定基準及民眾參與準則第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070220&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4159",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4159,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜初送及定稿檔案",
+    "question": "申請人一開始附了濕地影響說明書電腦檔案，依審查結論重編最後定稿，擬只送紙本。依準則第12條第二項，如何辦理？",
+    "options": [
+      "電腦檔案只在定稿才需附，初送毋須",
+      "定稿本也應檢附電腦檔案",
+      "初稿與定稿皆得以一紙通知公文替代電腦檔案",
+      "初送附過一次即可，定稿不需再附"
+    ],
+    "answer": 1,
+    "solution": "第12條第二項要求申請書件時檢附電腦檔案，並說依審查結論提送定稿本時亦同。核定前後可能調整圖說和措施，故不能用舊版檔案永久代替定稿檔案；它與第一項的紙本格式要求為並行規範。",
+    "explanation": "第12條第二項要求申請書件時檢附電腦檔案，並說依審查結論提送定稿本時亦同。核定前後可能調整圖說和措施，故不能用舊版檔案永久代替定稿檔案；它與第一項的紙本格式要求為並行規範。",
+    "optionExplanations": [
+      "初送同樣須附電腦檔案。",
+      "正確：定稿與初送文件都應保有對應電腦檔案。",
+      "通知公文不是正式說明書檔。",
+      "漏了提送定稿時亦同的規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "濕地影響說明書認定基準及民眾參與準則（104年1月30日台內營字第1040801089號令發布，第15條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "濕地影響說明書認定基準及民眾參與準則第12條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070220&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4160",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4160,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜說明書初稿的預先公開",
+    "question": "依準則第13條申請開發審查許可以前，申請人已完成說明書初稿。初稿及公開會議等事項如何利用指定網頁公開？",
+    "options": [
+      "只在企業內網公開六十日供員工閱讀",
+      "在主管機關指定網頁公開三十日供表達意見",
+      "只在開會當天展示紙本，毋須上網",
+      "待取得許可後於專案工地貼海報十日"
+    ],
+    "answer": 1,
+    "solution": "第13條要求許可申請前按規定完成說明書初稿和辦公開會議，於指定網頁刊登行為名稱、場所及內容、涉及濕地、初稿及會議時間地點，公開三十日供民眾表達意見。公開工作不能延至取得許可後。",
+    "explanation": "第13條要求許可申請前按規定完成說明書初稿和辦公開會議，於指定網頁刊登行為名稱、場所及內容、涉及濕地、初稿及會議時間地點，公開三十日供民眾表達意見。公開工作不能延至取得許可後。",
+    "optionExplanations": [
+      "企業內網與對外指定網頁不同。",
+      "正確：公開目的、指定網頁及期間均符規定。",
+      "現場紙本不能代替指定網頁公開。",
+      "許可後才公開不合事前程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "濕地影響說明書認定基準及民眾參與準則（104年1月30日台內營字第1040801089號令發布，第15條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "濕地影響說明書認定基準及民眾參與準則第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070220&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4161",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4161,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "濕地規劃與開發｜開發公開會議後書面意見",
+    "question": "民間團體要在濕地影響說明書公開會議結束後就開發內容具名提出書面意見。依準則第14條，對象與期限如何安排？",
+    "options": [
+      "會後三十日內向申請者提出，並副知主管機關",
+      "會後十五日內向地方議會匿名投票",
+      "許可核發後三十日內只向設計人書面陳述",
+      "收到評定會議紀錄後向中央主管機關提出，無須副知"
+    ],
+    "answer": 0,
+    "solution": "第14條讓機關、任何人民或團體於公開會議表達意見，也得在會後三十日內，以書面列明姓名或名稱、地址及具體意見，向申請開發或利用者提出並副知主管機關。這與重要濕地評定說明會的會後紀錄意見制度不同。",
+    "explanation": "第14條讓機關、任何人民或團體於公開會議表達意見，也得在會後三十日內，以書面列明姓名或名稱、地址及具體意見，向申請開發或利用者提出並副知主管機關。這與重要濕地評定說明會的會後紀錄意見制度不同。",
+    "optionExplanations": [
+      "正確：提出、並副知的兩個對象及期間均正確。",
+      "期限、機關、匿名表達均不合條文。",
+      "許可後和設計人均非本條指定基準。",
+      "混成評定說明會紀錄的另一套意見程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "濕地影響說明書認定基準及民眾參與準則（104年1月30日台內營字第1040801089號令發布，第15條定與濕地保育法同日施行；依院臺建字第1030030131號令為104年2月2日）",
+    "explanationSources": [
+      {
+        "title": "濕地影響說明書認定基準及民眾參與準則第14條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070220&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3539",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3539,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜蒙皮共同抗彎",
+    "question": "木盒式樓板的試片沒有另設獨立上翼緣，只有上部結構蒙皮與腹板相連。若蒙皮參與正彎矩，何者最能描述它在跨中的作用？",
+    "options": [
+      "透過板面載重，蒙皮保持全長零面內應力",
+      "透過正彎矩，蒙皮轉成只受順跨方向拉力",
+      "透過界面傳力，蒙皮承擔部分順跨的壓力",
+      "透過支承反力，蒙皮只承擔橫跨方向支承"
+    ],
+    "answer": 2,
+    "solution": "正彎矩作用下，截面上部縮短，下部伸長。若上蒙皮與腹板的連接可以傳遞使兩者共同變形的界面剪力，蒙皮便可作為截面壓力的一部分參與抗彎。僅有蒙皮位於最上方，還不足以證明它具有同樣的共同作用。",
+    "explanation": "正彎矩作用下，截面上部縮短，下部伸長。若上蒙皮與腹板的連接可以傳遞使兩者共同變形的界面剪力，蒙皮便可作為截面壓力的一部分參與抗彎。僅有蒙皮位於最上方，還不足以證明它具有同樣的共同作用。",
+    "optionExplanations": [
+      "參與抗彎就可能產生面內正應力",
+      "正彎矩使截面上部趨於縮短而非伸長",
+      "正確：上部位置與界面傳力共同解釋其壓力",
+      "不是靠蒙皮作橫向支座來形成上翼緣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Structural behaviour of prefabricated stressed-skin engineered timber composite flooring systems（作者實驗）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352012419301468"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3540",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3540,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜蒙皮共同抗彎",
+    "question": "理想木盒模型把上蒙皮的壓力、下部構件的拉力簡為一對等大反向的合力，兩作用線垂距 0.32 m。若純彎矩為 24 kN·m，蒙皮的合壓力為何？",
+    "options": [
+      "7.68 kN",
+      "37.5 kN",
+      "18.75 kN",
+      "75 kN"
+    ],
+    "answer": 3,
+    "solution": "純彎截面的上、下合力互相抵銷，因而沒有淨軸力，卻可形成一個力偶。力偶的彎矩大小等於任一合力乘兩作用線之間的垂直距離，不是取兩個合力的數值相加。故以二十四除零點三二得到七十五千牛頓。",
+    "explanation": "純彎截面的上、下合力互相抵銷，因而沒有淨軸力，卻可形成一個力偶。力偶的彎矩大小等於任一合力乘兩作用線之間的垂直距離，不是取兩個合力的數值相加。故以二十四除零點三二得到七十五千牛頓。",
+    "optionExplanations": [
+      "應除以力臂，而非將彎矩乘力臂",
+      "誤將上下力的大小相加再乘全距",
+      "把同一個力偶重複分擔兩次",
+      "正確：單一力偶的力乘全力臂等於彎矩"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Structural behaviour of prefabricated stressed-skin engineered timber composite flooring systems（作者實驗）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352012419301468"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3541",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3541,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜蒙皮共同抗彎",
+    "question": "某理想木盒樓板的截面拉壓力臂固定 0.25 m，順跨 1.5 m 內正彎矩由 4 增至 16 kN·m。上蒙皮合壓力的區間平均變化率是多少？",
+    "options": [
+      "32 kN/m",
+      "12 kN/m",
+      "8 kN/m",
+      "48 kN/m"
+    ],
+    "answer": 0,
+    "solution": "上蒙皮合壓力在簡化力偶模型中等於彎矩除固定力臂。兩端的變化是十二千牛頓公尺除以零點二五公尺，即四十八千牛頓；求每公尺平均變化率還要除以區間長一點五公尺。此量可解讀為區間內合計的荷載傳遞率。",
+    "explanation": "上蒙皮合壓力在簡化力偶模型中等於彎矩除固定力臂。兩端的變化是十二千牛頓公尺除以零點二五公尺，即四十八千牛頓；求每公尺平均變化率還要除以區間長一點五公尺。此量可解讀為區間內合計的荷載傳遞率。",
+    "optionExplanations": [
+      "正確：先換合力差再以區間長正規化",
+      "只是原彎矩差，物理量也不相同",
+      "是彎矩變化率，尚未轉成合力變化率",
+      "只是合力變化量而未除區間長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Structural behaviour of prefabricated stressed-skin engineered timber composite flooring systems（作者實驗）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352012419301468"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3542",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3542,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜蒙皮共同抗彎",
+    "question": "在教學木盒模型的一段，三條上蒙皮與腹板交界共同傳遞總界面流 60 kN/m，題設外側兩條對稱、各自的傳力為中間一條的一半。中間交界力流是多少？",
+    "options": [
+      "20 kN/m",
+      "40 kN/m",
+      "15 kN/m",
+      "30 kN/m"
+    ],
+    "answer": 3,
+    "solution": "設中間交界力流為一份，兩條外側各為半份，總和便為兩份。三條線的總界面流六十千牛頓每公尺，除以兩份得到中間一條的三十。直接把總力流平均除三，只會對應三條線完全等分，與本題指定分攤不同。",
+    "explanation": "設中間交界力流為一份，兩條外側各為半份，總和便為兩份。三條線的總界面流六十千牛頓每公尺，除以兩份得到中間一條的三十。直接把總力流平均除三，只會對應三條線完全等分，與本題指定分攤不同。",
+    "optionExplanations": [
+      "放棄已知分擔而使三線均分",
+      "與外側各為中間半份的平衡不符",
+      "此為每一條外側交界的力流",
+      "正確：兩條外側的合流等於一條中間線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Structural behaviour of prefabricated stressed-skin engineered timber composite flooring systems（作者實驗）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352012419301468"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3543",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3543,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜蒙皮共同抗彎",
+    "question": "同尺寸的木盒樓板試片中，一件上蒙皮完整連續，另一件是分片且接縫不能傳順跨正力。若比較共同抗彎，何者合理？",
+    "options": [
+      "兩試件自重相同即代表共同抗彎程度相同",
+      "只要板材總面積相同，就能當連續有效翼緣",
+      "分片蒙皮可在各片內受力，但不能假定跨接縫連續傳力",
+      "上蒙皮分片後可用板寬總和證明界面無滑移"
+    ],
+    "answer": 2,
+    "solution": "蒙皮能在自身片段內承擔面內力，然而整段順跨的傳力還需要跨越片間接縫的路徑。題目指定接縫不能傳順跨正力，不能將其算成連續翼緣。板材面積或自重即使沒有改變，也未描述各部位的運動是否相容。",
+    "explanation": "蒙皮能在自身片段內承擔面內力，然而整段順跨的傳力還需要跨越片間接縫的路徑。題目指定接縫不能傳順跨正力，不能將其算成連續翼緣。板材面積或自重即使沒有改變，也未描述各部位的運動是否相容。",
+    "optionExplanations": [
+      "同自重不會決定有效共同作用",
+      "相同面積沒有提供跨縫傳力",
+      "正確：指出各片局部反應與跨縫力路的差別",
+      "總板寬不能證明界面不存在滑動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Structural behaviour of prefabricated stressed-skin engineered timber composite flooring systems（作者實驗）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352012419301468"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3544",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3544,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜蒙皮共同抗彎",
+    "question": "假想木盒截面正彎矩下，量測上蒙皮沿寬度的壓應力：中央 400 mm 區均勻為 5 MPa，兩側各 200 mm 區均勻為 2 MPa。以中央應力等效整片合力，有效寬度是多少？",
+    "options": [
+      "560 mm",
+      "800 mm",
+      "480 mm",
+      "680 mm"
+    ],
+    "answer": 0,
+    "solution": "等效寬度的意思是在指定參考應力下保留原本總壓力。蒙皮厚度固定可約去：中央項為四百乘五，兩側共四百乘二，再以中央的五除。這是一個指定應力分布的等效換算，並非規範對任一樓板的允許有效寬。",
+    "explanation": "等效寬度的意思是在指定參考應力下保留原本總壓力。蒙皮厚度固定可約去：中央項為四百乘五，兩側共四百乘二，再以中央的五除。這是一個指定應力分布的等效換算，並非規範對任一樓板的允許有效寬。",
+    "optionExplanations": [
+      "正確：保留整片壓力並使用中央值當基準",
+      "把整個實際寬度都當成中央高應力",
+      "低估兩側低應力仍有的貢獻",
+      "相當於高估兩側應力而改變總量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Structural behaviour of prefabricated stressed-skin engineered timber composite flooring systems（作者實驗）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352012419301468"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3545",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3545,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜蒙皮共同抗彎",
+    "question": "同一木盒樓板在兩個荷載下量得上下測線相隔 200 mm，壓、拉應變絕對值分別由 200、300 με 增到 320、380 με。不計剪切變形，量測線局部曲率增量大小為何？",
+    "options": [
+      "0.0025 m⁻¹",
+      "0.0002 m⁻¹",
+      "0.0010 m⁻¹",
+      "0.0035 m⁻¹"
+    ],
+    "answer": 2,
+    "solution": "上下測線位在拉壓不同側，所以應先依拉壓賦予正負號再求應變差。初始差為五百微應變，第二次為七百微應變，差的增量是兩百。除以零點二公尺的量測線間距，得千分之一每公尺，不能用任一階的曲率代替增量。",
+    "explanation": "上下測線位在拉壓不同側，所以應先依拉壓賦予正負號再求應變差。初始差為五百微應變，第二次為七百微應變，差的增量是兩百。除以零點二公尺的量測線間距，得千分之一每公尺，不能用任一階的曲率代替增量。",
+    "optionExplanations": [
+      "這是初次荷載的曲率而非增量",
+      "誤用拉壓兩側增量相減而非依符號處理",
+      "正確：兩次拉壓總差相減再除基距",
+      "這是第二次的總曲率，未扣初始值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Structural behaviour of prefabricated stressed-skin engineered timber composite flooring systems（作者實驗）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352012419301468"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3546",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3546,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜蒙皮共同抗彎",
+    "question": "木盒標本在負彎區段也將上蒙皮稱為上翼緣。測試後說明欲避免哪個混淆？",
+    "options": [
+      "查核上蒙皮沿所分析跨度的傳力連續性",
+      "分開記錄上、下測線的張壓符號",
+      "先註明正、負彎矩定義再對照曲線",
+      "把上翼緣的幾何位置當成其永遠受壓的判據"
+    ],
+    "answer": 3,
+    "solution": "翼緣的上與下是截面上的幾何名稱，並非固定的拉壓分類。彎矩方向變更時，截面的伸長側與縮短側可能交換。相同名稱的蒙皮還要視界面與接續狀態判讀，不能用名稱或所在上下決定其在任何截面都為壓力。",
+    "explanation": "翼緣的上與下是截面上的幾何名稱，並非固定的拉壓分類。彎矩方向變更時，截面的伸長側與縮短側可能交換。相同名稱的蒙皮還要視界面與接續狀態判讀，不能用名稱或所在上下決定其在任何截面都為壓力。",
+    "optionExplanations": [
+      "傳力連續性是有關共同作用的合理檢核",
+      "分別記錄兩側符號可減少混淆",
+      "先說明符號有助解釋拉壓變換",
+      "正確：上翼緣位置不能單獨決定受力符號"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Structural behaviour of prefabricated stressed-skin engineered timber composite flooring systems（作者實驗）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352012419301468"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3547",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3547,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜界面滑移與彎曲試驗",
+    "question": "某木盒樓板試驗記錄跨中絕對下移 6.0 mm，同時兩簡支標靶各下移 1.0、2.0 mm。以兩支點連線作移動基準，跨中相對下移多少？",
+    "options": [
+      "7.5 mm",
+      "5.0 mm",
+      "3.0 mm",
+      "4.5 mm"
+    ],
+    "answer": 3,
+    "solution": "用兩支點之間的連線作為基準時，其中點位移為兩端下移量的平均。因此基準線跨中本身也下移一點五毫米，須從跨中絕對讀值六毫米扣掉。這樣取得的是相對支承連線的變形，而不是量測設備所見的整體平移。",
+    "explanation": "用兩支點之間的連線作為基準時，其中點位移為兩端下移量的平均。因此基準線跨中本身也下移一點五毫米，須從跨中絕對讀值六毫米扣掉。這樣取得的是相對支承連線的變形，而不是量測設備所見的整體平移。",
+    "optionExplanations": [
+      "基準線下移應扣除而非加入",
+      "只扣單一支點的下移量",
+      "錯把支點移動相加而非取跨中插值",
+      "正確：跨中量值減去兩支點線性插值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Structural behaviour of prefabricated stressed-skin engineered timber composite flooring systems（作者實驗）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352012419301468"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3548",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3548,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜界面滑移與彎曲試驗",
+    "question": "某木盒實驗的兩個端部界面滑移計，讀值定義為上蒙皮相對腹板沿正跨向的位移。左端 −0.4 mm、右端 +0.8 mm。在兩端相距 2.0 m 的情況下，平均滑移梯度為何？",
+    "options": [
+      "−0.6 mm/m",
+      "+1.2 mm/m",
+      "+0.6 mm/m",
+      "+0.2 mm/m"
+    ],
+    "answer": 2,
+    "solution": "滑移本身有方向，取沿正向的變化時，應將右端值減左端值，得到一點二毫米。平均梯度則把這個帶號差值除兩端距離二公尺，得每公尺正零點六毫米。梯度表達兩點間變化，不代表其中間位置的實際滑移讀值。",
+    "explanation": "滑移本身有方向，取沿正向的變化時，應將右端值減左端值，得到一點二毫米。平均梯度則把這個帶號差值除兩端距離二公尺，得每公尺正零點六毫米。梯度表達兩點間變化，不代表其中間位置的實際滑移讀值。",
+    "optionExplanations": [
+      "採反向相減而誤翻符號",
+      "用了完整差但未除二公尺距離",
+      "正確：依座標取正向差並除測點距離",
+      "以滑移絕對值相減會漏掉過零變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Structural behaviour of prefabricated stressed-skin engineered timber composite flooring systems（作者實驗）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352012419301468"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3549",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3549,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜界面滑移與彎曲試驗",
+    "question": "木盒試驗同一位置，蒙皮和腹板各自採固定墊塊為參考去量沿跨向位移，讀得 +0.9 與 +0.6 mm。只問該點兩者的相對滑移，何者正確？",
+    "options": [
+      "蒙皮相對腹板為 +0.3 mm",
+      "蒙皮相對腹板為 +0.9 mm",
+      "蒙皮相對腹板為 +1.5 mm",
+      "蒙皮相對腹板為 −0.3 mm"
+    ],
+    "answer": 0,
+    "solution": "因兩個分量的方向與參考點一致，相對位移是蒙皮位移扣掉腹板位移，不需要重算固定墊塊移動。正零點三毫米表示蒙皮相對腹板往題設正向移動。若將腹板當成完全不動，會把其共同平移也誤認成界面滑移。",
+    "explanation": "因兩個分量的方向與參考點一致，相對位移是蒙皮位移扣掉腹板位移，不需要重算固定墊塊移動。正零點三毫米表示蒙皮相對腹板往題設正向移動。若將腹板當成完全不動，會把其共同平移也誤認成界面滑移。",
+    "optionExplanations": [
+      "正確：同向同基準下以蒙皮減腹板",
+      "漏扣腹板也有的同向位移",
+      "相加將共同平移重複計入",
+      "這是將腹板相對蒙皮的方向交換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Structural behaviour of prefabricated stressed-skin engineered timber composite flooring systems（作者實驗）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352012419301468"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3550",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3550,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜界面滑移與彎曲試驗",
+    "question": "木盒試件兩條剪力傳遞路徑並列，跨同一界面相對滑移均為 0.3 mm。一條線彈性剛度 18 kN/mm，另一條 12 kN/mm。現階總傳力是多少？",
+    "options": [
+      "2.16 kN",
+      "3.6 kN",
+      "9.0 kN",
+      "5.4 kN"
+    ],
+    "answer": 2,
+    "solution": "並列的路徑承受同一滑移，其個別力是各自剛度乘共同位移，所以總力等於剛度和乘位移。兩條路徑分別傳五點四與三點六千牛頓，相加是九。串聯等效式要求同力分配不同位移，不符合題設的同滑移條件。",
+    "explanation": "並列的路徑承受同一滑移，其個別力是各自剛度乘共同位移，所以總力等於剛度和乘位移。兩條路徑分別傳五點四與三點六千牛頓，相加是九。串聯等效式要求同力分配不同位移，不符合題設的同滑移條件。",
+    "optionExplanations": [
+      "用串聯的倒數剛度式會得此值",
+      "只取較柔一路的傳力",
+      "正確：兩條同滑移的路徑各傳力後相加",
+      "只取較硬一路的傳力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Structural behaviour of prefabricated stressed-skin engineered timber composite flooring systems（作者實驗）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352012419301468"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3551",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3551,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜界面滑移與彎曲試驗",
+    "question": "某木盒試體從原點載到 4 mm、16 kN，該段近似直線；再到 6 mm、18 kN，第二段亦近似直線。問第二段相較第一段的增量剛度比。",
+    "options": [
+      "0.75",
+      "0.50",
+      "1.33",
+      "0.25"
+    ],
+    "answer": 3,
+    "solution": "第一段每增加一毫米約增四千牛頓。第二段增加兩毫米只增加兩千牛頓，故其增量斜率為每毫米一千牛頓。題目問兩段斜率相比，不是問末端到原點的割線；一除四得四分之一，反映此區段斜率變小。",
+    "explanation": "第一段每增加一毫米約增四千牛頓。第二段增加兩毫米只增加兩千牛頓，故其增量斜率為每毫米一千牛頓。題目問兩段斜率相比，不是問末端到原點的割線；一除四得四分之一，反映此區段斜率變小。",
+    "optionExplanations": [
+      "把末點到原點的三與初段四相比",
+      "未同時用兩段各自的完整增量",
+      "將初段斜率除以末點到原點斜率",
+      "正確：選取各段的力差與位移差再相比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Structural behaviour of prefabricated stressed-skin engineered timber composite flooring systems（作者實驗）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352012419301468"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3552",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3552,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜界面滑移與彎曲試驗",
+    "question": "木盒樓板荷重曲線略有差異；甲件另有界面滑移與蒙皮應變同步紀錄、乙件只有跨中下移。何者是正確的證據解讀？",
+    "options": [
+      "乙僅需曲線較柔即可精確算出界面滑移",
+      "乙資料不足以將其變形差確定歸因界面滑移",
+      "乙只要同跨長，兩件的變形來源就完全一致",
+      "乙的跨中下移等於全部界面滑移沿跨加總"
+    ],
+    "answer": 1,
+    "solution": "跨中下移是結構整體反應的一部分，可能包含彎曲、剪切及連接相對運動。沒有另外的量測、邊界資訊或經驗模型時，這些成分一般不能只憑一個位移唯一分離。甲件的額外資料是觀測優勢，不可默認乙件也具有。",
+    "explanation": "跨中下移是結構整體反應的一部分，可能包含彎曲、剪切及連接相對運動。沒有另外的量測、邊界資訊或經驗模型時，這些成分一般不能只憑一個位移唯一分離。甲件的額外資料是觀測優勢，不可默認乙件也具有。",
+    "optionExplanations": [
+      "曲線變柔不能唯一斷定機制或數量",
+      "正確：保留整體反應可能有多種來源",
+      "同跨長不等於界面與材料行為相同",
+      "兩者是不同方向與物理性質的量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Structural behaviour of prefabricated stressed-skin engineered timber composite flooring systems（作者實驗）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352012419301468"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3553",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3553,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜界面滑移與彎曲試驗",
+    "question": "假想木盒試驗用兩件相同截面與材料但不同跨度的簡支件做跨中載重。若僅採彎曲變形，同樣的集中力下，跨長由 2.0 增到 3.0 m，撓度比為何？",
+    "options": [
+      "0.296",
+      "1.500",
+      "2.250",
+      "3.375"
+    ],
+    "answer": 3,
+    "solution": "簡支梁跨中集中力的跨中撓度，在忽略剪切與滑移並固定彈性剛度時，隨跨長的三次方變化。短跨和長跨試體若不滿足這些理想條件，不能直接按此縮尺。題設條件下長短倍數是一點五，其三次方為三點三七五。",
+    "explanation": "簡支梁跨中集中力的跨中撓度，在忽略剪切與滑移並固定彈性剛度時，隨跨長的三次方變化。短跨和長跨試體若不滿足這些理想條件，不能直接按此縮尺。題設條件下長短倍數是一點五，其三次方為三點三七五。",
+    "optionExplanations": [
+      "倒取成短試件與長試件的撓度比",
+      "只比較跨度的一次比例",
+      "使用了立方定律中較低的平方次",
+      "正確：固定荷重及抗彎剛度下要取跨長立方比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bending Performance of Box-Based Cross-Laminated Timber Systems（作者彎曲實驗）",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0000786"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3554",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3554,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜界面滑移與彎曲試驗",
+    "question": "某木盒試驗用同一荷重與位移資料算得「力對位移的斜率」，另一報告則將斜率換算成「等效抗彎剛度」。要比較這兩種數，應先確認何事？",
+    "options": [
+      "只記測試的量測日，以日期較新者為準",
+      "換算是否使用相應跨度、加載位置與支承模式",
+      "先將荷載斜率取倒數就自動成抗彎剛度",
+      "只要都是斜率，可不換單位直接比數字"
+    ],
+    "answer": 1,
+    "solution": "點載下的總體力位移斜率是該試驗配置的剛度，單位與截面抗彎剛度並不相同。只有說明梁的模型、施力與支承位置、跨長及採用的撓度公式後，才能有條件地反推等效抗彎剛度。只比較兩個裸數沒有共同物理基礎。",
+    "explanation": "點載下的總體力位移斜率是該試驗配置的剛度，單位與截面抗彎剛度並不相同。只有說明梁的模型、施力與支承位置、跨長及採用的撓度公式後，才能有條件地反推等效抗彎剛度。只比較兩個裸數沒有共同物理基礎。",
+    "optionExplanations": [
+      "日期不代表力學條件可比",
+      "正確：這些資料進入試驗斜率換算剛度的關係式",
+      "倒數為柔度，不是抗彎剛度",
+      "物理尺寸不同，數值不能直接代換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bending Performance of Box-Based Cross-Laminated Timber Systems（作者彎曲實驗）",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0000786"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3555",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3555,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜試體對照與測試邊界",
+    "question": "木盒樓板某橫截面的上蒙皮總壓力為 18 kN；對稱兩腹板間距 0.6 m。壓力沿跨向，偏向右腹板 0.10 m（相對中線）。若僅以兩條腹板線上平行且同向的力作靜力等效，右線應分得多少？",
+    "options": [
+      "9 kN",
+      "12 kN",
+      "15 kN",
+      "6 kN"
+    ],
+    "answer": 1,
+    "solution": "兩條線的合力須仍是十八千牛頓，而且對中線的力矩也須維持。以左線為取矩參考，可避開左線力；原合力離左線零點四公尺，右線離左線零點六公尺。右線力因此為十八乘零點四除零點六；這是靜力等效且未宣稱實際界面必按此分配。",
+    "explanation": "兩條線的合力須仍是十八千牛頓，而且對中線的力矩也須維持。以左線為取矩參考，可避開左線力；原合力離左線零點四公尺，右線離左線零點六公尺。右線力因此為十八乘零點四除零點六；這是靜力等效且未宣稱實際界面必按此分配。",
+    "optionExplanations": [
+      "等分不符原合力右偏的條件",
+      "正確：保留原合力對左線的同一力矩",
+      "力矩會超過原合力在所述位置的值",
+      "此值分給左線，不是右線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Structural behaviour of prefabricated stressed-skin engineered timber composite flooring systems（作者實驗）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352012419301468"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3556",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3556,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜試體對照與測試邊界",
+    "question": "木盒小樣本裝進試驗架後，量得檯面及木盒的總柔度 0.36 mm/kN。另用近似剛體參考件驗得試驗架柔度 0.12 mm/kN。假設兩者在同一荷載下位移相加，木盒自身剛度為何？",
+    "options": [
+      "約 4.17 kN/mm",
+      "約 8.33 kN/mm",
+      "約 2.78 kN/mm",
+      "約 2.08 kN/mm"
+    ],
+    "answer": 0,
+    "solution": "同一荷載造成試件和試驗架分別變形，量到的總位移是兩部分相加，因此應以相同單位的柔度做相減。木盒自身柔度為零點二四毫米每千牛頓，取其倒數得約四點一七千牛頓每毫米。直接拿總柔度倒數會包含試驗架變形。",
+    "explanation": "同一荷載造成試件和試驗架分別變形，量到的總位移是兩部分相加，因此應以相同單位的柔度做相減。木盒自身柔度為零點二四毫米每千牛頓，取其倒數得約四點一七千牛頓每毫米。直接拿總柔度倒數會包含試驗架變形。",
+    "optionExplanations": [
+      "正確：柔度扣除架體貢獻後取倒數",
+      "僅是空架柔度的倒數",
+      "是含試驗架的總剛度",
+      "柔度錯採相加再取倒數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Structural behaviour of prefabricated stressed-skin engineered timber composite flooring systems（作者實驗）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352012419301468"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3557",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3557,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜試體對照與測試邊界",
+    "question": "兩個假想木盒小樣本可比較相同支承下的彈性抗彎剛度。甲是 960 kN·m²、單位跨度質量 80 kg/m；乙是 1,040 kN·m²、104 kg/m。若報告採「剛度除單位跨度質量」作指標，何者正確？",
+    "options": [
+      "兩者指標相同，因乙的剛度也較大",
+      "甲指標為 12、乙為 10，因此甲較高",
+      "甲指標為 10、乙為 12，因此乙較高",
+      "指標排序與剛度本身相同，仍乙較高"
+    ],
+    "answer": 1,
+    "solution": "用同一單位計量後，甲以九百六十除八十得到十二，乙以一千零四十除一百零四得到十。乙的抗彎剛度較高，但每一單位線質量換得的剛度較低，因此兩種排序不同。指標並未包括支承或連接差異，也不可直接替代承載判定。",
+    "explanation": "用同一單位計量後，甲以九百六十除八十得到十二，乙以一千零四十除一百零四得到十。乙的抗彎剛度較高，但每一單位線質量換得的剛度較低，因此兩種排序不同。指標並未包括支承或連接差異，也不可直接替代承載判定。",
+    "optionExplanations": [
+      "剛度和質量不是相同比例變化",
+      "正確：按指定分母各自相除得到十二與十",
+      "把數值對應到錯誤的標本",
+      "未進行線質量正規化便阻斷比較"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bending Performance of Box-Based Cross-Laminated Timber Systems（作者彎曲實驗）",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0000786"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3558",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3558,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜試體對照與測試邊界",
+    "question": "一個教學木盒有效板材體積為 0.10 m³、平均密度 500 kg/m³，其餘腹板體積 0.06 m³、平均密度 650 kg/m³，其他項可忽略。若重量比較用相同重力常數，這件試片的質量是多少？",
+    "options": [
+      "104 kg",
+      "92 kg",
+      "89 kg",
+      "80 kg"
+    ],
+    "answer": 2,
+    "solution": "截面空腔不納入兩個實體構件的體積。蒙皮以其體積乘自身密度得五十公斤，腹板同法為三十九公斤，最後直接相加即可。這裡外觀的總體積沒有提供實際固體量，而兩種密度亦不能不加權地先求平均。",
+    "explanation": "截面空腔不納入兩個實體構件的體積。蒙皮以其體積乘自身密度得五十公斤，腹板同法為三十九公斤，最後直接相加即可。這裡外觀的總體積沒有提供實際固體量，而兩種密度亦不能不加權地先求平均。",
+    "optionExplanations": [
+      "把全部實體都使用腹板密度",
+      "先把兩種密度簡單平均會得到此結果",
+      "正確：各材料的體積乘各自密度後相加",
+      "把全部實體都使用蒙皮密度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bending Performance of Box-Based Cross-Laminated Timber Systems（作者彎曲實驗）",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0000786"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3559",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3559,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜試體對照與測試邊界",
+    "question": "不同木盒小樣本的試驗稱「同重量樓板」。若以兩試片的結果判斷每平方公尺的材料節省，最應先補充什麼？",
+    "options": [
+      "各試片代表的樓板面積與稱重範圍",
+      "把兩件含空腔外形的尺寸視為材料量",
+      "只記各試片的撓度與荷重時間",
+      "比較每試片的試驗開始時間"
+    ],
+    "answer": 0,
+    "solution": "相同試片重量只表示所稱邊界內的總質量一致。若試片代表不同板面積，單位面積質量仍可能不同；而稱重邊界是否納入面層、附屬件也會改變解讀。因此先確立同一功能面積及納入部件後，材料節省比較才有清楚的分母。",
+    "explanation": "相同試片重量只表示所稱邊界內的總質量一致。若試片代表不同板面積，單位面積質量仍可能不同；而稱重邊界是否納入面層、附屬件也會改變解讀。因此先確立同一功能面積及納入部件後，材料節省比較才有清楚的分母。",
+    "optionExplanations": [
+      "正確：每面積比較必須有一致分母與材料邊界",
+      "空腔外形量不是固體材料用量",
+      "這些可描述反應但不能提供材料用量分母",
+      "測試時間不是單位面積質量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bending Performance of Box-Based Cross-Laminated Timber Systems（作者彎曲實驗）",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0000786"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3560",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3560,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜試體對照與測試邊界",
+    "question": "木盒甲與乙的端部採相同支承，測點 甲號感測器距跨中 1 m、乙號測點 距跨中 0.5 m；比較某截面附近局部彎曲時，作者拿甲件的甲號測點與乙件的乙號測點 相比。哪項修正最關鍵？",
+    "options": [
+      "先把位移全部除質量，保留不同量測跨位",
+      "在相同無因次跨位與載入條件選擇量測點",
+      "將高反應測點與低反應測點任意互換",
+      "尺度相同即可忽略量測點距跨中不同"
+    ],
+    "answer": 1,
+    "solution": "測點相對支承與荷重的位置決定它處於哪一段內力與變形分布。即使兩件跨長相同，也不能用不同的跨向位置代表同一個截面。可先比對測點在跨內的相對座標以及加載型式，再選相對位置等效的資料作比較。",
+    "explanation": "測點相對支承與荷重的位置決定它處於哪一段內力與變形分布。即使兩件跨長相同，也不能用不同的跨向位置代表同一個截面。可先比對測點在跨內的相對座標以及加載型式，再選相對位置等效的資料作比較。",
+    "optionExplanations": [
+      "除以質量不會修正空間位置差",
+      "正確：保留座標及荷載位置的對應才能比較局部作用",
+      "以反應大小重排不能保證相同力學位置",
+      "相同尺度仍有不同跨內內力分布"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Structural behaviour of prefabricated stressed-skin engineered timber composite flooring systems（作者實驗）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352012419301468"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3561",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3561,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜試體對照與測試邊界",
+    "question": "試驗圖以相同當下荷重 12 kN 對應之瞬時撓度評估儲能；若題設為線性且單一路徑從零載入，木盒甲撓度 2 mm、乙 4 mm。比較外力所作的功。",
+    "options": [
+      "甲 24 J，乙 12 J",
+      "甲 12 J，乙 24 J",
+      "甲 6 J，乙 12 J",
+      "甲 24 J，乙 48 J"
+    ],
+    "answer": 1,
+    "solution": "在題設的線性加載，力對位移圖從原點到末態是一條直線。外力作功是其下三角形面積，即末端力乘末端位移的一半。一千牛頓乘一毫米為一焦耳，故甲是十二焦耳而乙是二十四焦耳；不能當外力始終維持最大值。",
+    "explanation": "在題設的線性加載，力對位移圖從原點到末態是一條直線。外力作功是其下三角形面積，即末端力乘末端位移的一半。一千牛頓乘一毫米為一焦耳，故甲是十二焦耳而乙是二十四焦耳；不能當外力始終維持最大值。",
+    "optionExplanations": [
+      "兩件的撓度對應順序反了",
+      "正確：各自取線性載入曲線下的三角面積",
+      "三角形面積又被多除以二",
+      "採矩形面積，錯當從起始維持峰值力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Structural behaviour of prefabricated stressed-skin engineered timber composite flooring systems（作者實驗）",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352012419301468"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3562",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3562,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木樓板盒式單元｜試體對照與測試邊界",
+    "question": "木盒小樣本報告同時提供實驗重量、彈性階段撓度與空盒可容設備的幾何空間。若問「實測某載入配置下的彈性變形」，首先應採何項資料？",
+    "options": [
+      "記載載入配置及測點的荷重與撓度紀錄",
+      "僅依有無內部空腔來讀出變形曲線",
+      "以實驗重量直接當作彈性變形量",
+      "以空腔尺寸直接換算為量測撓度"
+    ],
+    "answer": 0,
+    "solution": "載重配置、支承與量測位置是解讀實測撓度的必要資訊。空腔大小和重量可以幫助描述木盒幾何及質量，卻不是在特定外力下的位移原始資料。若要回答這一配置的彈性變形，應回到直接對應該加載與測點的實驗紀錄。",
+    "explanation": "載重配置、支承與量測位置是解讀實測撓度的必要資訊。空腔大小和重量可以幫助描述木盒幾何及質量，卻不是在特定外力下的位移原始資料。若要回答這一配置的彈性變形，應回到直接對應該加載與測點的實驗紀錄。",
+    "optionExplanations": [
+      "正確：與所問荷載狀態及實測物理量相符",
+      "知道空腔存在不能推出完整反應曲線",
+      "重量與位移的單位及意義不同",
+      "空腔尺寸和撓度不是可直接換算的兩量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bending Performance of Box-Based Cross-Laminated Timber Systems（作者彎曲實驗）",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0000786"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
