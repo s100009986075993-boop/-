@@ -11354,5 +11354,3809 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5000",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5000,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：主板與插翼厚度",
+    "question": "SHELF-E 樣板只量插入磁磚水平縫的部件。哪個尺寸是原廠名目插翼厚度，而非層板本體厚度？",
+    "options": [
+      "插翼與板身均約二毫米",
+      "插翼約二毫米，板身約四毫米",
+      "插翼約四毫米，板身約二毫米",
+      "插翼與板身均約四毫米"
+    ],
+    "answer": 1,
+    "solution": "原廠把可見主板和向兩側接縫延伸的薄翼分開標註。試配時必須知道入縫的是薄翼，不應把板身的厚度帶入接縫開口估算。否則即使層板外形正確，工班也可能不必要地擴大原本合用的開口。",
+    "explanation": "原廠把可見主板和向兩側接縫延伸的薄翼分開標註。試配時必須知道入縫的是薄翼，不應把板身的厚度帶入接縫開口估算。否則即使層板外形正確，工班也可能不必要地擴大原本合用的開口。",
+    "optionExplanations": [
+      "二毫米不代表層板整片厚度",
+      "正確：兩個尺寸各對應正確部位",
+      "將主板與插翼厚度互換",
+      "較厚主板值不能推作薄翼規格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter SHELF-E 美國原廠工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Accessories/Shelves/Schluter-SHELF-E/p/SHELF_E"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5001",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5001,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：填縫前預留區",
+    "question": "SHELF-E 依美國原廠新貼法施工，角架位置已畫好。填縫班想把全牆填滿，再重新挖開角架所需的整個區段。哪個判定符合指定新貼工序？",
+    "options": [
+      "把標記到陰角先填滿，外側其餘牆縫不做",
+      "標記到陰角的指定區間先留空，其他才填縫",
+      "只留兩個最遠端的小點，角部一律填死",
+      "全縫先塞滿，等填縫材未乾再插入層板"
+    ],
+    "answer": 1,
+    "solution": "手冊把正常填縫的牆段和要留給層板介面的空縫分開。新貼時應按原廠標記方式保留指定的角區，而非把改裝的挖除工序套回新作。待周邊填縫材定型後，再依細部對預留縫進行封合與層板安裝。",
+    "explanation": "手冊把正常填縫的牆段和要留給層板介面的空縫分開。新貼時應按原廠標記方式保留指定的角區，而非把改裝的挖除工序套回新作。待周邊填縫材定型後，再依細部對預留縫進行封合與層板安裝。",
+    "optionExplanations": [
+      "保留範圍與要填處正好顛倒",
+      "正確：正確保留標記與陰角之間的開口",
+      "孤立小點不能取代新作指定預留區",
+      "未按先留空且待填縫定型的順序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter SHELF-E 美國原廠工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Accessories/Shelves/Schluter-SHELF-E/p/SHELF_E"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5002",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5002,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：新作污染分流",
+    "question": "英國 SHELF-E-S1 新貼法已經試擺定位，現在要大量做水泥系填縫。保護層板完成面時，官方指引的放行動作是什麼？",
+    "options": [
+      "先在層板上抹填縫料，凝固後再擦淨整片",
+      "讓層板留在原位並把標示開口填滿後清洗",
+      "用同色膠抹過所有牆縫，以免取下層板",
+      "先取下層板、保留標示開口，待填縫材定型再裝"
+    ],
+    "answer": 3,
+    "solution": "英國安裝頁建議在填縫施作時先取下角層板，以免填縫材料污染表面，並同時保留做過記號的開口。這個拆裝節點應列入工序交接，不能把層板臨時放在位置就視為應與大面填縫同步完成。",
+    "explanation": "英國安裝頁建議在填縫施作時先取下角層板，以免填縫材料污染表面，並同時保留做過記號的開口。這個拆裝節點應列入工序交接，不能把層板臨時放在位置就視為應與大面填縫同步完成。",
+    "optionExplanations": [
+      "刻意污染表面不是原廠做法",
+      "未取下且封閉指定開口",
+      "不同接縫的材料與工序不能整面混用",
+      "正確：兼顧表面防污與預留開口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter SHELF-E-S1 英國原廠施工與材料",
+        "url": "https://eu.schluter.com/en-GB/shelves-223/e/22726/shelf-e-s1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5003",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5003,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：界面深度查驗",
+    "question": "既有貼磚牆有防水層，預定改裝 SHELF-E，只需在指定點提供薄翼空間。施工計畫應把什麼列為停止判斷？",
+    "options": [
+      "做到翼片可入且不碰磚後防水層就停止",
+      "做到看見磚後防水層破口才確認已足深",
+      "挖到基層中心，用較厚封膠補回原位",
+      "所有接縫深度一律相同，不理實際防水位置"
+    ],
+    "answer": 0,
+    "solution": "原廠改裝流程要求依翼位局部移除填縫，並提醒控制深度避免損傷既有防水。放行看的是薄翼能配置又保留背後設施，不是挖深才算牢靠。若無法證實介面空間或已有損傷，應暫停並依核定做法處理。",
+    "explanation": "原廠改裝流程要求依翼位局部移除填縫，並提醒控制深度避免損傷既有防水。放行看的是薄翼能配置又保留背後設施，不是挖深才算牢靠。若無法證實介面空間或已有損傷，應暫停並依核定做法處理。",
+    "optionExplanations": [
+      "正確：保留必要翼位與既有防水",
+      "防水層破口正是應避免的缺失",
+      "加深進入基材偏離薄翼用縫的目的",
+      "沒有依現場層次控制深度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter SHELF-E 美國原廠工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Accessories/Shelves/Schluter-SHELF-E/p/SHELF_E"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5004",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5004,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：不是所有壁板都可後裝",
+    "question": "客戶不願移除已完成平牆磁磚，施工班卻稱 SHELF-W 與可後裝的 SHELF-E 具同一片薄翼，能照搬。哪個回覆合理？",
+    "options": [
+      "W 型先鎖在可見磚中央，即等效原廠埋入",
+      "W 型與 E 型同為局部薄翼，可照搬同一追縫",
+      "W 型只換成薄些的板面，就會具備 E 型構造",
+      "兩型錨定構造不同，W 型需在貼磚時配合埋入"
+    ],
+    "answer": 3,
+    "solution": "直牆型有兩個穿孔梯形錨腿，設計讓它在貼磚過程中進入背面界面；角層板型的薄翼可依指定程序處理既有縫。品牌相同不等於埋件相同，已封閉的牆面不能只因商品近似而核准替代做法。",
+    "explanation": "直牆型有兩個穿孔梯形錨腿，設計讓它在貼磚過程中進入背面界面；角層板型的薄翼可依指定程序處理既有縫。品牌相同不等於埋件相同，已封閉的牆面不能只因商品近似而核准替代做法。",
+    "optionExplanations": [
+      "可見面鎖固不是原廠工法",
+      "混淆了平牆型的穿孔錨腿與角翼",
+      "更換板面厚度不能重作錨定構造",
+      "正確：指出兩型固定界面及施工時點差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter SHELF-W 美國原廠工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Accessories/Shelves/Schluter-SHELF-W/p/SHELF_W"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5005",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5005,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：窄縫開口位置",
+    "question": "SHELF-W 平牆樣板指定讓上排磁磚底線保持連續，實測灰縫僅三毫米。以原廠指引選哪個調整方向？",
+    "options": [
+      "從平牆背板挖洞到結構，讓上排重新起線",
+      "不必有缺口，因三毫米已超過四毫米界線",
+      "在層架下方磁磚預作必要缺口，上排線保留",
+      "將缺口一律留在上排，讓上排線被局部打斷"
+    ],
+    "answer": 2,
+    "solution": "這款平牆層板在縫小於名目四毫米時應有適配缺口。若由層板下方的磁磚讓位，就能保留上方連續的完成線，正是原廠在同一條文提供的外觀選擇。此判定仍須依實際層板與核定樣板比對。",
+    "explanation": "這款平牆層板在縫小於名目四毫米時應有適配缺口。若由層板下方的磁磚讓位，就能保留上方連續的完成線，正是原廠在同一條文提供的外觀選擇。此判定仍須依實際層板與核定樣板比對。",
+    "optionExplanations": [
+      "開深孔與磚邊適配無關",
+      "三毫米小於四毫米而非超過",
+      "正確：同時符合小於四毫米與上線保留",
+      "從上排讓位會打斷題設上方直線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter SHELF-W 美國原廠工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Accessories/Shelves/Schluter-SHELF-W/p/SHELF_W"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5006",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5006,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：不方正內角試配",
+    "question": "一個 SHELF-E 模型室內角實測 93 度，未大幅超出可試配範圍。依美國原廠 FAQ，第一個合理試移方向是什麼？",
+    "options": [
+      "略往角內試入，並確認兩側翼仍合理落在接縫",
+      "先去除任一插翼，靠剩餘一翼補償偏角",
+      "直接把兩面牆基層從正面改成直角再放層板",
+      "略往角外退出，視同小於九十度的內角"
+    ],
+    "answer": 0,
+    "solution": "品牌問答指出微小非直角可利用翼片位置的彈性先試配，大於九十度先略向角內放。這不是允許任意角度或取消任何翼片，而是在原有縫和兩側接合仍可核對的前提下，挑合適的位置與觀察方向。",
+    "explanation": "品牌問答指出微小非直角可利用翼片位置的彈性先試配，大於九十度先略向角內放。這不是允許任意角度或取消任何翼片，而是在原有縫和兩側接合仍可核對的前提下，挑合適的位置與觀察方向。",
+    "optionExplanations": [
+      "正確：採大於直角時建議的試移方向",
+      "少一翼已改變原構造關係",
+      "未先試配就不必要地變更牆面",
+      "採用了另一種角度狀況的方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter：不方正內角安裝 FAQ",
+        "url": "https://www.schluter.com/schluter-us/en_US/faq/install-the-shelf-e-inside-corner-not-square"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5007",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5007,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：預定縫與標線距離",
+    "question": "按英國 SHELF-E-S1 新貼手冊採原廠約十毫米標線。某側層板外角在由室內角沿牆量 182 毫米位置；標記需要在外角向角內退十毫米，從室內角量應標在哪？",
+    "options": [
+      "172 毫米",
+      "182 毫米",
+      "192 毫米",
+      "162 毫米"
+    ],
+    "answer": 0,
+    "solution": "題目以室內角為原點，往層板外側距離增加。從一百八十二毫米外角向室內角退十毫米，標點座標為一百七十二。不能把此標記距離當作薄翼厚度，也不能從室內角朝外再多放十毫米。",
+    "explanation": "題目以室內角為原點，往層板外側距離增加。從一百八十二毫米外角向室內角退十毫米，標點座標為一百七十二。不能把此標記距離當作薄翼厚度，也不能從室內角朝外再多放十毫米。",
+    "optionExplanations": [
+      "正確：從外角坐標扣除向內的退量",
+      "還停在層板外角沒有移動",
+      "朝外而非朝內移十毫米",
+      "相當於重複扣了十毫米"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter SHELF-E-S1 英國原廠施工與材料",
+        "url": "https://eu.schluter.com/en-GB/shelves-223/e/22726/shelf-e-s1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5008",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5008,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：窄縫組合分類",
+    "question": "同一個大樣分成陰角 E 型與平牆 W 型，原公司管控點是新貼標稱縫寬 2.5 毫米。只按這兩個產品資料判斷窄縫條件，哪個註記合理？",
+    "options": [
+      "E 型達最低縫寬，W 型仍須有匹配缺口",
+      "E 型及 W 型均以四毫米最低縫寬核對",
+      "E 型及 W 型皆達各自免缺口的界線",
+      "E 型未達最低縫寬，W 型卻不需缺口"
+    ],
+    "answer": 0,
+    "solution": "原廠 E 型要求新貼縫寬至少二毫米；美國 W 型則指明低於四毫米時應做磚邊缺口。二點五毫米位於兩條界線之間，所以同一個縫值導致兩種不同判斷。這不是全案每道牆縫都需要重放樣。",
+    "explanation": "原廠 E 型要求新貼縫寬至少二毫米；美國 W 型則指明低於四毫米時應做磚邊缺口。二點五毫米位於兩條界線之間，所以同一個縫值導致兩種不同判斷。這不是全案每道牆縫都需要重放樣。",
+    "optionExplanations": [
+      "正確：正確區分門檻及兩型處置",
+      "四毫米不適用作 E 型最低條件",
+      "二點五低於 W 型免缺口界線",
+      "把兩型門檻適用方向弄反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter SHELF-E 美國原廠工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Accessories/Shelves/Schluter-SHELF-E/p/SHELF_E"
+      },
+      {
+        "title": "Schluter SHELF-W 美國原廠工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Accessories/Shelves/Schluter-SHELF-W/p/SHELF_W"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5009",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5009,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：翼片點位轉印",
+    "question": "既有乾區磁磚牆改裝 SHELF-E，表面已固化。畫改裝標記時，何處最有依據成為局部移除原填縫的位置？",
+    "options": [
+      "從最接近的豎縫直接畫兩個水平鑽孔",
+      "固定抓層板花紋中央投影，各牆只標中央",
+      "試擺所選灰縫後標記各插翼實際進入點",
+      "照未裝的左右外緣，沿兩面牆標整排長縫"
+    ],
+    "answer": 2,
+    "solution": "改裝時需先決定使用哪一條原有灰縫，再把實際翼片位置投影到該縫。原廠並沒有要求將整條牆縫全部拆掉，而是清出指定點的局部空間。這樣可保留不相干的完成面，也能分辨本款與新貼預留的不同範圍。",
+    "explanation": "改裝時需先決定使用哪一條原有灰縫，再把實際翼片位置投影到該縫。原廠並沒有要求將整條牆縫全部拆掉，而是清出指定點的局部空間。這樣可保留不相干的完成面，也能分辨本款與新貼預留的不同範圍。",
+    "optionExplanations": [
+      "豎縫孔位不是這款水平翼的指定位置",
+      "正面花紋中心不反映兩翼位置",
+      "正確：依原廠局部標記實際翼片點位",
+      "拆整排並非局部改裝所需"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter SHELF-E 美國原廠工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Accessories/Shelves/Schluter-SHELF-E/p/SHELF_E"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5010",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5010,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：平牆下腿入位見證",
+    "question": "監造只准一次中途拍照，要看清英國 SHELF-W-S1 下腿確已進入新貼磁磚背後黏結床。下一道照片應排在什麼時點？",
+    "options": [
+      "磁磚尚未鋪到層板高度，只拍到板件送樣",
+      "下排到達安裝高度且下腿插妥，上排尚未封閉",
+      "整面磁磚已完成封膠，只照架子表面",
+      "上方灰縫已全部填完，從正面量測下腿"
+    ],
+    "answer": 1,
+    "solution": "英國頁先把下排壁磚貼到安裝高程，再將下錨腿放到新貼磁磚的黏結層，之後才繼續上部貼面。要查的是會被上部工序遮住的界面，見證點就應在下腿就位且仍看得見的時間，不是最後看附件表面。",
+    "explanation": "英國頁先把下排壁磚貼到安裝高程，再將下錨腿放到新貼磁磚的黏結層，之後才繼續上部貼面。要查的是會被上部工序遮住的界面，見證點就應在下腿就位且仍看得見的時間，不是最後看附件表面。",
+    "optionExplanations": [
+      "送樣照片不提供實際插入證據",
+      "正確：在待查部位完成而未封閉時存證",
+      "完工外觀無法看清背後接合",
+      "填完後從正面無法直接看到下腿"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter SHELF-W-S1 英國工序",
+        "url": "https://eu.schluter.com/en-GB/shelves-223/e/22912/shelf-w-s1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5011",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5011,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：臨時支撐移除點",
+    "question": "英國 SHELF-W-S1 的黏著床還未固化，層板暫撐影響下一工種通行。依原廠建議，是否可因層板表面已齊平就撤？",
+    "options": [
+      "暫撐排到最後即成永久支座，無需安排撤除",
+      "不得只憑表面齊平，支撐依黏著床固化節點移除",
+      "達層板名目厚度便撤，不用核對材料狀態",
+      "已齊平就撤，因正面視覺足以代替黏著查驗"
+    ],
+    "answer": 1,
+    "solution": "品牌建議支撐平牆層板直到瓷磚黏著床固化。定位平整是暫時支撐住時的觀測，不能替代隱蔽層達到固化條件。跨班交接應明列撤架條件與責任時點，不以口頭說已齊平就視為可移除。",
+    "explanation": "品牌建議支撐平牆層板直到瓷磚黏著床固化。定位平整是暫時支撐住時的觀測，不能替代隱蔽層達到固化條件。跨班交接應明列撤架條件與責任時點，不以口頭說已齊平就視為可移除。",
+    "optionExplanations": [
+      "臨時支撐與永久支承不是同一件事",
+      "正確：按原廠所述黏著床狀態放行",
+      "金屬厚度不回答黏著床狀態",
+      "外觀齊平不代表材料固化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter SHELF-W-S1 英國工序",
+        "url": "https://eu.schluter.com/en-GB/shelves-223/e/22912/shelf-w-s1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5012",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5012,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：內藏轉角條衝突",
+    "question": "SHELF-E 撞到內角 DILEX-EKE 的一小段，現有圖說同時要求保留其他轉角條。何種處置符合該原廠 FAQ？",
+    "options": [
+      "取消整段轉角條並硬填灰漿，不用查衝突範圍",
+      "只截去層板的薄翼，從此不處理型材界面",
+      "讓層板頂住凸出的型材並強迫扭平",
+      "只核定相撞的小段處理，形成缺口用適用封材填合"
+    ],
+    "answer": 3,
+    "solution": "美國廠頁稱較薄的 EKE 可能無須改，但遇到實際相撞可以局部處理那一段，安裝時應將因此形成的空位以合適封材補好。不能把個案介面建議理解成整條型材都應拆掉，亦不宜取消原層板薄翼。",
+    "explanation": "美國廠頁稱較薄的 EKE 可能無須改，但遇到實際相撞可以局部處理那一段，安裝時應將因此形成的空位以合適封材補好。不能把個案介面建議理解成整條型材都應拆掉，亦不宜取消原層板薄翼。",
+    "optionExplanations": [
+      "整條拆除超出製造商所述局部介面",
+      "不應為配合衝撞而任意毀除薄翼",
+      "強迫扭平會改變已核定層板面",
+      "正確：針對實際相撞範圍並處理缺口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter：DILEX 內角型材與層板交會 FAQ",
+        "url": "https://www.schluter.com/schluter-us/en_US/faq/corner-shelf-installed-with-dilex-at-inside-corners"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5013",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5013,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：凸弧型材施工順序",
+    "question": "平面樣板比較內角薄 EKE 和內角大弧 DILEX-AHK。已知 AHK 會與 SHELF-E 相撞，周邊磚尚未完成。依廠方建議，何時安排已核准的局部介面修正？",
+    "options": [
+      "先拆掉已確認不相撞的另一側完成面，再決定是否修改",
+      "先貼完整面磚並裝妥型材，任何修正留到交付以後",
+      "單憑板厚可證實大弧與薄型材一定同樣無干涉",
+      "盡量在安裝型材之前先套樣處理，以減少碰傷相鄰磚"
+    ],
+    "answer": 3,
+    "solution": "原廠區分大圓弧與較薄轉角型材，並提醒如果需配合層板處理金屬型材，理想上於型材安裝前完成。這是一個施工安排及保護相鄰磁磚的順序要求，不表示應在未核定介面時直接施工。",
+    "explanation": "原廠區分大圓弧與較薄轉角型材，並提醒如果需配合層板處理金屬型材，理想上於型材安裝前完成。這是一個施工安排及保護相鄰磁磚的順序要求，不表示應在未核定介面時直接施工。",
+    "optionExplanations": [
+      "不應先破壞不相撞的完成面",
+      "晚改作會增加成品暴露於碰傷",
+      "外廓和局部相撞比層板厚更有關聯",
+      "正確：順序對應較大外形及相鄰面保護"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter：DILEX 內角型材與層板交會 FAQ",
+        "url": "https://www.schluter.com/schluter-us/en_US/faq/corner-shelf-installed-with-dilex-at-inside-corners"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5014",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5014,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：雙側封合監測",
+    "question": "SHELF-E 層板已定位，班組在層板上方與牆相接處封合；下側同一接觸縫在鏡查中仍開放。按美國手冊，怎麼驗收？",
+    "options": [
+      "下側改為剛性填縫即可，上側材料不必相符",
+      "只有上側需封，隱蔽下側不在原廠要求內",
+      "上下兩面與磁磚的相接縫均應以適用封材完成",
+      "只需把層板板面透空處填滿，牆側可都不封"
+    ],
+    "answer": 2,
+    "solution": "原廠安裝程序把層板與牆磚的上、下兩接觸面都列在最後的封合工序。由正面只能看到上側不能替代下側查驗，容易讓未封處被誤認成完成。應對照兩面的實際工序並使用適用於該處的封材。",
+    "explanation": "原廠安裝程序把層板與牆磚的上、下兩接觸面都列在最後的封合工序。由正面只能看到上側不能替代下側查驗，容易讓未封處被誤認成完成。應對照兩面的實際工序並使用適用於該處的封材。",
+    "optionExplanations": [
+      "兩面的適用條件不能任由工序改換",
+      "下方不可見不是可以漏封的理由",
+      "正確：上下兩條都在原廠手冊列明",
+      "層板圖樣開口不是牆面接縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter SHELF-E 美國原廠工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Accessories/Shelves/Schluter-SHELF-E/p/SHELF_E"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5015",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5015,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：住戶用法的承諾界線",
+    "question": "SHELF-E 驗收完要編移交手冊。商家沒有公布最大荷重，物業卻希望直接寫「可站在上面清潔牆面」。怎麼修正？",
+    "options": [
+      "清楚標為設計用途內置物，不把它視為可站立踏台",
+      "不列任何用途，讓使用者按外觀自行判定",
+      "以現場一組有固定件，就可承諾任何人安全站立",
+      "以層板厚四毫米推定一個不須證明的載重量"
+    ],
+    "answer": 0,
+    "solution": "品牌明言不公布最大載重數字，提醒把衛浴層架當作站台有滑倒受傷風險。查驗文件能確認核定用途內的安裝，但不能憑板厚、一次現場觀感或附件數量推出人身承載保證。移交應清楚說明不作踏台。",
+    "explanation": "品牌明言不公布最大載重數字，提醒把衛浴層架當作站台有滑倒受傷風險。查驗文件能確認核定用途內的安裝，但不能憑板厚、一次現場觀感或附件數量推出人身承載保證。移交應清楚說明不作踏台。",
+    "optionExplanations": [
+      "正確：放行用途和禁止誤用都有製造商依據",
+      "刪除用途不利防止合理可預見的誤用",
+      "構件有固定不代表可按人體站用",
+      "板厚無法單獨推導可靠荷重"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter：層板用途和未公布荷重 FAQ",
+        "url": "https://www.schluter.com/schluter-us/en_US/faq/max-load-rating-for-the-shelves"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5016",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5016,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：不鏽鋼清潔交接",
+    "question": "拉絲不鏽鋼 SHELF-E 完工表面僅有日常指紋和軟污，清潔告知應優先寫哪項？",
+    "options": [
+      "用鋼絨粗刷，以明顯研痕取代擦拭",
+      "當鏡面研磨處理，每次磨掉金屬表層",
+      "用中性清潔劑與非磨蝕方式定期處理",
+      "用酸鹼性極強的清潔劑一次去除污痕"
+    ],
+    "answer": 2,
+    "solution": "原廠即使對不鏽鋼材也建議定期使用中性清潔劑，外表不宜用粗糙磨蝕工具處理。日常指紋不構成使用強力清潔品的理由。移交說明應照產品表面及手冊條件，避免為清掉原始污跡反而損害飾面。",
+    "explanation": "原廠即使對不鏽鋼材也建議定期使用中性清潔劑，外表不宜用粗糙磨蝕工具處理。日常指紋不構成使用強力清潔品的理由。移交說明應照產品表面及手冊條件，避免為清掉原始污跡反而損害飾面。",
+    "optionExplanations": [
+      "鋼絨不符合避免磨蝕工具條件",
+      "研磨會改變完成面而非普通清潔",
+      "正確：符合原廠中性清潔與不磨蝕要求",
+      "偏離日常清潔原廠建議"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter SHELF-E 美國原廠工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Accessories/Shelves/Schluter-SHELF-E/p/SHELF_E"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5017",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5017,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：非對稱方向樣板",
+    "question": "SHELF-E-S3 非對稱四角形，某轉角的一邊緊鄰牆上已核定的線型飾件。承商說「左右都是九十度所以方向不必標」。哪個圖說決定較適合？",
+    "options": [
+      "只標室內角九十度，兩邊配置無須區分",
+      "直接讓長側和短側互換，視為等尺寸",
+      "只寫花色與部位，不給裝配樣板方向",
+      "標哪條邊朝向哪面牆，核對長短投影與飾件"
+    ],
+    "answer": 3,
+    "solution": "原廠的四角形款有不對稱邊長，陰角本身接近直角不表示層板在兩牆上延伸相等。若有相鄰飾件，以放樣圖標左右界面並查實際投影，能及早發現旋向後造成的外觀或位置干涉，不靠「同樣是角落」放行。",
+    "explanation": "原廠的四角形款有不對稱邊長，陰角本身接近直角不表示層板在兩牆上延伸相等。若有相鄰飾件，以放樣圖標左右界面並查實際投影，能及早發現旋向後造成的外觀或位置干涉，不靠「同樣是角落」放行。",
+    "optionExplanations": [
+      "牆角角度不能證明兩側板長相等",
+      "兩個不對稱的延伸值不可假定相同",
+      "花色沒有提供左右安裝方向",
+      "正確：同時掌握板型不對稱及兩側實物關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter SHELF-E-S3 原廠非對稱圖型",
+        "url": "https://eu.schluter.com/en-DE/shelves-223/e/22818/shelf-e-s3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5018",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5018,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：角板深入量差",
+    "question": "圖例只比較英國 17.1 型錄兩張平面圖在同一側的外廓，直角三角形 E-S1 標 210 毫米，截角型 E-S2 標 195 毫米。由室內角沿同一牆線量，兩者所占長度差多少？",
+    "options": [
+      "三角形比截角型多十五毫米",
+      "兩式相同，因同屬 E 型系列",
+      "三角形比截角型少十五毫米",
+      "三角形比截角型多三十毫米"
+    ],
+    "answer": 0,
+    "solution": "題意指同一投影方向，直接用二百一十減一百九十五得到十五毫米。這代表樣板放到同一基準線時的單一方向外廓差，不等同裝配翼長或上、下灰縫的剩餘尺寸；同一系列也不代表三種外形相同。",
+    "explanation": "題意指同一投影方向，直接用二百一十減一百九十五得到十五毫米。這代表樣板放到同一基準線時的單一方向外廓差，不等同裝配翼長或上、下灰縫的剩餘尺寸；同一系列也不代表三種外形相同。",
+    "optionExplanations": [
+      "正確：依同側外量相減並保留方向",
+      "兩個款式有不同外量",
+      "差值符號與圖示數值相反",
+      "把此單方向差加倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter SHELF：17.1 型錄平面尺寸圖",
+        "url": "https://eu.schluter.com/statics/www_schlueter_gb_2x/downloads/cumulus/schlueter_db_17_1_shelf_uk.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5019",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5019,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：圖樣及環境資格",
+    "question": "髮絲紋 EB 成品圖板外觀已獲核定，後來要改到會受特殊清潔介質長期接觸的室內牆。廠家資料說特殊化學作用需另查。哪項核定紀錄妥當？",
+    "options": [
+      "外觀已核所以任何清潔介質都自動相容",
+      "先改相同色的鋁件，就可直接認定耐所有清潔介質",
+      "保留已核外觀，但就新的曝露條件另查實際適用",
+      "只比板身花紋的深度，不必調整文件條件"
+    ],
+    "answer": 2,
+    "solution": "廠頁列出 EB 材質，但也要求特殊化學或機械作用應事先驗證。表面觀感通過與特定清潔介質相容是兩種不同證據，不能因產品同色或同樣標成金屬就一併放行。用途變更時應重新核對預期曝露。",
+    "explanation": "廠頁列出 EB 材質，但也要求特殊化學或機械作用應事先驗證。表面觀感通過與特定清潔介質相容是兩種不同證據，不能因產品同色或同樣標成金屬就一併放行。用途變更時應重新核對預期曝露。",
+    "optionExplanations": [
+      "外觀沒有證明化學相容的能力",
+      "換材不等同獲得通用相容承諾",
+      "正確：分開原外觀決定及新曝露相容性",
+      "花紋深度不是介質適用的決定尺度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter SHELF-E-S1 英國原廠施工與材料",
+        "url": "https://eu.schluter.com/en-GB/shelves-223/e/22726/shelf-e-s1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5020",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5020,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：直牆置物水平間距",
+    "question": "型錄 SHELF-W 長度為 300 毫米。兩片同款沿同一平牆掛放且中心相距 360 毫米，各片中心與長度中點一致，不計翹曲。兩片最近側邊淨距為何？",
+    "options": [
+      "三十毫米",
+      "六十毫米",
+      "三百六十毫米",
+      "二百一十毫米"
+    ],
+    "answer": 1,
+    "solution": "中心距不是邊緣距，兩塊板各向間隙伸出一百五十毫米。由三百六十毫米扣去全部三百毫米，可得六十毫米。這一數值只對同方向與等長配置成立，不能當裝配孔位置或使用空間尺寸的通則。",
+    "explanation": "中心距不是邊緣距，兩塊板各向間隙伸出一百五十毫米。由三百六十毫米扣去全部三百毫米，可得六十毫米。這一數值只對同方向與等長配置成立，不能當裝配孔位置或使用空間尺寸的通則。",
+    "optionExplanations": [
+      "未按兩片各半長計算而錯分剩餘值",
+      "正確：中心距減去兩片半長的正確淨距",
+      "直接報中心距而未扣板的投影",
+      "只扣一塊的半長得到錯誤值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter SHELF：17.1 型錄平面尺寸圖",
+        "url": "https://eu.schluter.com/statics/www_schlueter_gb_2x/downloads/cumulus/schlueter_db_17_1_shelf_uk.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5021",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5021,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：封材固化的兩個時鐘",
+    "question": "貼磚試作安排上午完成標示區塊的填縫，下午確認已定型，才裝及打相容封材。物業想在封材尚未固化先放瓶罐，理由是填縫已定型。應如何判斷？",
+    "options": [
+      "金屬層板本身不固化，所以所有工序當下完成",
+      "能保持水平即不必等待封材，立即開放使用",
+      "不能借用填縫的完成時點，封材另有固化放行",
+      "填縫已定型即可承放，封材只用於色彩統一"
+    ],
+    "answer": 2,
+    "solution": "手冊先要求填縫材設定，再安裝及封合；最後仍須等待封材完成固化才使用。兩種材料在不同時點施工，一道工序合格不能作為另一道材料已成熟的證據。移交需以實際封材及核定條件安排使用時間。",
+    "explanation": "手冊先要求填縫材設定，再安裝及封合；最後仍須等待封材完成固化才使用。兩種材料在不同時點施工，一道工序合格不能作為另一道材料已成熟的證據。移交需以實際封材及核定條件安排使用時間。",
+    "optionExplanations": [
+      "金屬不固化不等於封材不須等待",
+      "外觀水平只是位置條件並非可用時點",
+      "正確：各道材料分開驗證且指向最後一項開放",
+      "填縫定型不能替代封材固化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter SHELF-E 美國原廠工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Accessories/Shelves/Schluter-SHELF-E/p/SHELF_E"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5022",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5022,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：圓角放置方向",
+    "question": "預製槽內採配套 SHELF-N 插架，工班拿到形狀大致對稱的架。依加拿大與英國兩份原廠施工說明，具有圓角的那一端應怎樣放？",
+    "options": [
+      "圓角朝上，不須分板的平面方向",
+      "向槽內背側，依配套磚邊定位",
+      "向槽外正面，讓圓角最突出",
+      "一律向左靠壁，與槽的前後無關"
+    ],
+    "answer": 1,
+    "solution": "加拿大頁要求圓角朝槽內，英國頁把這個方向明寫為朝背。二者對準的是組件的平面前後方向，不是用手感判斷哪邊適合外露。此題只談原廠配套插架擺向，不是對任何壁龕構造的一般規則。",
+    "explanation": "加拿大頁要求圓角朝槽內，英國頁把這個方向明寫為朝背。二者對準的是組件的平面前後方向，不是用手感判斷哪邊適合外露。此題只談原廠配套插架擺向，不是對任何壁龕構造的一般規則。",
+    "optionExplanations": [
+      "朝上不是題設的平面方向",
+      "正確：圓角向內後方符合這兩份指引",
+      "圓角外露和指定方向相反",
+      "左側概念沒有指示前後"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter SHELF-N 加拿大原廠工序",
+        "url": "https://www.schluter.ca/schluter-ca/en_CA/Shower-System/Accessories/Shelves/Schluter-SHELF-N/p/SHELF_N"
+      },
+      {
+        "title": "Schlüter SHELF-N-S1 英國原廠置板工序",
+        "url": "https://eu.schluter.com/en-GB/shelves-223/e/22865/shelf-n-s1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5023",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5023,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：擱放不是埋腳",
+    "question": "在已核定預製槽內，班組把 SHELF-N 剖面畫成 W 型的雙錨腿插入牆板，但產品到貨沒有錨腿。按英國 N 型指南，這張圖應如何改？",
+    "options": [
+      "補畫現場自製雙腿並穿入槽壁，依然當成 N 型",
+      "以架前懸臂端頂住上方磚，省略背部定位",
+      "畫為在適當高度先擱於磁磚邊緣，再續貼與封合",
+      "畫為從左、右牆正面膠黏，不使用磁磚邊"
+    ],
+    "answer": 2,
+    "solution": "英國原廠明列配套 N 型先放在已貼到相應高程的磁磚邊緣，之後續貼並依程序封合。W 型的穿孔錨腿是另種平牆用產品，不能看到同類外廓就將兩者的背後構造互換，也不應自行製造未核定的插腳。",
+    "explanation": "英國原廠明列配套 N 型先放在已貼到相應高程的磁磚邊緣，之後續貼並依程序封合。W 型的穿孔錨腿是另種平牆用產品，不能看到同類外廓就將兩者的背後構造互換，也不應自行製造未核定的插腳。",
+    "optionExplanations": [
+      "加入原件沒有的腿會改變安裝方法",
+      "前端不是該組施工的定位基準",
+      "正確：按配套置板界面及順序修正",
+      "原廠不是把磚邊完全排除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter SHELF-N-S1 英國原廠置板工序",
+        "url": "https://eu.schluter.com/en-GB/shelves-223/e/22865/shelf-n-s1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5024",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5024,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：新貼兩壁縫高差",
+    "question": "採 E 型的兩面牆分由不同班施工，預定插翼所在水平縫中心，一面為完成地坪上 1216 毫米，另一面為 1213 毫米。核定樣板允許兩面對位差最大一毫米，不得混用跨排縫。合理判定？",
+    "options": [
+      "實測差三毫米，但符合上限一毫米",
+      "實測差一毫米，恰達界線無須處理",
+      "實測差二毫米，因總差應先扣掉三分之一",
+      "實測差三毫米，超容許二毫米，先重核兩邊基線"
+    ],
+    "answer": 3,
+    "solution": "E 型薄翼須與兩側實際槽位配合，兩個高程應先用同一完成地坪基準比較。差值一千二百一十六減一千二百一十三為三毫米；相對本案容許一毫米，多出兩毫米。題給的是工程要求而非原廠通用允差。",
+    "explanation": "E 型薄翼須與兩側實際槽位配合，兩個高程應先用同一完成地坪基準比較。差值一千二百一十六減一千二百一十三為三毫米；相對本案容許一毫米，多出兩毫米。題給的是工程要求而非原廠通用允差。",
+    "optionExplanations": [
+      "三毫米大於約定的一毫米",
+      "把容許量當成實測大小",
+      "沒有指定要將差值按比例縮減",
+      "正確：以相同完成面基準算差並正確比較"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter SHELF-E 美國原廠工序",
+        "url": "https://www.schluter.com/schluter-us/en_US/Shower-System/Accessories/Shelves/Schluter-SHELF-E/p/SHELF_E"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5025",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5025,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：名目材面分層",
+    "question": "英國 SHELF 樣品有拉絲 EB 與有紋理塗裝 TS，兩種外觀接近。材料表怎麼區分，以免維護人員拿金屬視覺當同材？",
+    "options": [
+      "EB 註拉絲不鏽鋼；TS 註有紋理塗裝鋁",
+      "兩者都只註有紋理塗裝鋁，不記母材",
+      "兩者都只註拉絲不鏽鋼，不記表面",
+      "EB 註塗裝鋁；TS 註拉絲不鏽鋼"
+    ],
+    "answer": 0,
+    "solution": "廠家資料把拉絲不鏽鋼 EB 和有紋理的塗裝鋁 TS 分開，母材與外表處理應能從圖文識別。若只用金屬感或相近顏色命名，工地同一批次便可能拿錯養護建議或混料；樣板表宜同時記錄兩項。",
+    "explanation": "廠家資料把拉絲不鏽鋼 EB 和有紋理的塗裝鋁 TS 分開，母材與外表處理應能從圖文識別。若只用金屬感或相近顏色命名，工地同一批次便可能拿錯養護建議或混料；樣板表宜同時記錄兩項。",
+    "optionExplanations": [
+      "正確：列出兩種原廠板材與外觀正確對應",
+      "漏掉 EB 由不鏽鋼製成",
+      "漏掉了 TS 是塗裝鋁的事實",
+      "將兩款的材料描述互換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter SHELF-E-S1 英國原廠施工與材料",
+        "url": "https://eu.schluter.com/en-GB/shelves-223/e/22726/shelf-e-s1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5026",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5026,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：上錨腿跨工班",
+    "question": "英國 W 型下錨腿已就位暫撐，但上排班組想在上腿位置取消磁磚，全部改成補厚填縫材。為維持核定界面，下個接續工種應如何安排？",
+    "options": [
+      "兩腿皆改為正面明裝，不再接續上排磁磚",
+      "依圖繼續貼磚，讓上腿納入上部貼磚位置",
+      "把下腿轉到上側並留花紋面朝牆",
+      "只留填縫材條，將上腿整段視為外露邊框"
+    ],
+    "answer": 1,
+    "solution": "平牆型原廠工序在下腿放入黏結床後，還要於上腿的位置繼續貼磚。後續泥作沒有完成不是純外觀未收邊；它改變了設計的兩腿與貼面關係。交接時要明定哪個班次把上腿配進上排，不能改由厚填縫材代替。",
+    "explanation": "平牆型原廠工序在下腿放入黏結床後，還要於上腿的位置繼續貼磚。後續泥作沒有完成不是純外觀未收邊；它改變了設計的兩腿與貼面關係。交接時要明定哪個班次把上腿配進上排，不能改由厚填縫材代替。",
+    "optionExplanations": [
+      "明裝不屬原廠指定組合",
+      "正確：符合原廠下腿就位後的上排步驟",
+      "倒置不能完成上部磁磚介面",
+      "填縫條不是已核定的上腿貼合處"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter SHELF-W-S1 英國工序",
+        "url": "https://eu.schluter.com/en-GB/shelves-223/e/22912/shelf-w-s1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5027",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5027,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貼磚層板介面：三款平面選型",
+    "question": "同一櫃台內角樣架需求是「前方被削出平直的截角，兩個靠牆方向等長」。查英國 SHELF 系列平面圖，應從哪個樣件開始試配？",
+    "options": [
+      "四角形 E-S3，將其不等邊假定為等邊",
+      "三角形 E-S1，以尖角保留代替截角",
+      "平牆型 W-S1，以兩錨腿跨接室內角",
+      "五角形 E-S2，正視外廓按圖核對截角"
+    ],
+    "answer": 3,
+    "solution": "原廠分列三角形、截角五角形和非對稱四角形的角層板，而 W 是平直牆面的矩形件。此案除了陰角條件，還指定前緣形狀和兩側等長，故要以相符的五角型試配，完工也應看實際外廓而非單記款式名。",
+    "explanation": "原廠分列三角形、截角五角形和非對稱四角形的角層板，而 W 是平直牆面的矩形件。此案除了陰角條件，還指定前緣形狀和兩側等長，故要以相符的五角型試配，完工也應看實際外廓而非單記款式名。",
+    "optionExplanations": [
+      "非對稱款不應假設兩側等長",
+      "三角形沒有題目所指的五邊截角外廓",
+      "平牆型不能代替指定角板幾何",
+      "正確：平面外廓符合兩個同時提出的條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter：SHELF 系列與幾何",
+        "url": "https://eu.schluter.com/en-GB/shelf-shower-shelves-3256.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3816",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3816,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜氣象站與基地地況",
+    "question": "氣象檔的風速取自開闊機場，設計基地位於街廓內。建立 EnergyPlus 的局部風速設定時，哪項作法能保留兩處的地況差別？",
+    "options": [
+      "兩處都採用基地的地況參數",
+      "把兩處參數平均後設成相同",
+      "分別保存測站與基地的剖面參數",
+      "兩處都採用機場的地況參數"
+    ],
+    "answer": 2,
+    "solution": "量到的風速已帶有測站取樣高度和測站地況的影響。局部風速的換算先依測站參數還原到參考條件，再依基地參數和所需高度推估。直接用同一組地況會漏掉兩處的差異。",
+    "explanation": "量到的風速已帶有測站取樣高度和測站地況的影響。局部風速的換算先依測站參數還原到參考條件，再依基地參數和所需高度推估。直接用同一組地況會漏掉兩處的差異。",
+    "optionExplanations": [
+      "會把氣象站讀值當成受基地地況影響",
+      "平均參數不能保留來源和接收位置的差別",
+      "正確：可將風速來源與基地的剖面分開處理",
+      "會省略基地的地面條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference｜Local Wind Speed Calculation",
+        "url": "https://bigladdersoftware.com/epx/docs/8-4/engineering-reference/outside-surface-heat-balance.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3817",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3817,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜地況模型的高度比例",
+    "question": "同一基地剖面指數為 0.25，令其他乘數完全相同。以局部模型比較 4 m 和 64 m 時，64 m 風速是 4 m 的幾倍？",
+    "options": [
+      "8 倍",
+      "2 倍",
+      "16 倍",
+      "4 倍"
+    ],
+    "answer": 1,
+    "solution": "在共同剖面中，兩處局部風速相比時測站項與基地邊界層厚度都相消，留下高度比的指數次方。高度比為十六，十六的四次方根為二；不能把高度加倍或高度比直接當成風速比。",
+    "explanation": "在共同剖面中，兩處局部風速相比時測站項與基地邊界層厚度都相消，留下高度比的指數次方。高度比為十六，十六的四次方根為二；不能把高度加倍或高度比直接當成風速比。",
+    "optionExplanations": [
+      "此值不是題設剖面指數的結果",
+      "正確：十六的四次方根為二",
+      "十六只是高度比",
+      "四是將高度比取平方根"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference｜Local Wind Speed Calculation",
+        "url": "https://bigladdersoftware.com/epx/docs/8-4/engineering-reference/outside-surface-heat-balance.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3818",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3818,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜岸邊開闊與市區參數",
+    "question": "題設兩個基地假設有相同邊界層厚度 400 m、相同測站換算項。高度 25 m 時，只把基地風速剖面指數從 0.14 改為 0.33，局部模型算出的風速如何？",
+    "options": [
+      "不變，因為邊界層厚度未改",
+      "不變，因為同一份氣象檔",
+      "較高，因為指數變大",
+      "較低，因為底數小於一"
+    ],
+    "answer": 3,
+    "solution": "基地項的底數為二十五除以四百，小於一且大於零。對這種底數，提高指數會使乘數更小，故局部估算風速下降。本題控制其他變因，不代表實際地況改變時只有指數一項跟著改。",
+    "explanation": "基地項的底數為二十五除以四百，小於一且大於零。對這種底數，提高指數會使乘數更小，故局部估算風速下降。本題控制其他變因，不代表實際地況改變時只有指數一項跟著改。",
+    "optionExplanations": [
+      "指數本身就能改變結果",
+      "同一氣象檔不保證換算後風速相同",
+      "底數小於一時指數加大會降低結果",
+      "正確：這正是固定其他參數後的變化方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference｜Local Wind Speed Calculation",
+        "url": "https://bigladdersoftware.com/epx/docs/8-4/engineering-reference/outside-surface-heat-balance.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3819",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3819,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜測站儀器高度回填",
+    "question": "兩份模型讀入完全相同的風速序列，基地參數不變。查到量測風速的測站儀器高度其實比模型填寫值更高。依局部風速剖面、測站指數為正，更正高度後的基地風速估算會怎樣？",
+    "options": [
+      "不變，因為讀值相同",
+      "只會改變風向",
+      "降低，因為測站高度在分母",
+      "提高，因為高度分子變大"
+    ],
+    "answer": 2,
+    "solution": "在局部風速換算中，測站項包含測站邊界層厚度除以測站儀器高度，並取測站剖面指數次方。同一量測值發生在較高的採樣位置，代表推到同一個共同參考條件的風速估算變低。",
+    "explanation": "在局部風速換算中，測站項包含測站邊界層厚度除以測站儀器高度，並取測站剖面指數次方。同一量測值發生在較高的採樣位置，代表推到同一個共同參考條件的風速估算變低。",
+    "optionExplanations": [
+      "測站量測高度屬於換算參數",
+      "這一步調整的是速率而非風向",
+      "正確：高度在分母且指數為正",
+      "測站量測高度是該項的分母"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference｜Local Wind Speed Calculation",
+        "url": "https://bigladdersoftware.com/epx/docs/8-4/engineering-reference/outside-surface-heat-balance.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3820",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3820,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜自訂基地剖面設定",
+    "question": "能源模型需要以專案自訂的基地風速剖面指數與邊界層厚度取代 Building 物件的預設地況，應核對哪一項？",
+    "options": [
+      "Site:HeightVariation 的基地剖面欄位",
+      "只改 Site:WeatherStation 的測站量測高度",
+      "只改天氣檔使用時區",
+      "只改窗戶的開啟比例"
+    ],
+    "answer": 0,
+    "solution": "自訂基地高度變化條件可用 Site:HeightVariation 的風速剖面指數與邊界層厚度。Site:WeatherStation 說明的是風速資料的量測端，不能拿量測高度充當基地剖面設定；開口與時區另有各自用途。",
+    "explanation": "自訂基地高度變化條件可用 Site:HeightVariation 的風速剖面指數與邊界層厚度。Site:WeatherStation 說明的是風速資料的量測端，不能拿量測高度充當基地剖面設定；開口與時區另有各自用途。",
+    "optionExplanations": [
+      "正確：此物件可指定專案基地的自訂剖面",
+      "這是量測站的高度而非基地剖面",
+      "時區不會代替風速剖面的輸入",
+      "開啟比例影響通流構件而非地況"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 26.2 Input Output Reference｜Site:WeatherStation / Site:HeightVariation",
+        "url": "https://bigladdersoftware.com/epx/docs/26-2/input-output-reference/group-location-climate-weather-file-access.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3821",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3821,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜風速與外部節點風壓",
+    "question": "同一開口、同一方向下，模型把當地風速由 3 m/s 修正為 4.5 m/s。空氣密度及 Cp 不變且 Cp 不為零。僅看風壓項的絕對值，放大到原來的多少倍？",
+    "options": [
+      "3 倍",
+      "4.5 倍",
+      "1.5 倍",
+      "2.25 倍"
+    ],
+    "answer": 3,
+    "solution": "外部節點風壓項等於風壓係數乘以當地動壓，動壓與同一密度下的風速平方成正比。因此先把風速改變化為比值，再平方得到壓力項的改變。係數若為負，原符號不變。",
+    "explanation": "外部節點風壓項等於風壓係數乘以當地動壓，動壓與同一密度下的風速平方成正比。因此先把風速改變化為比值，再平方得到壓力項的改變。係數若為負，原符號不變。",
+    "optionExplanations": [
+      "沒有按照兩個風速的平方取比",
+      "把最後風速值誤當無因次倍率",
+      "這是風速比而不是動壓比",
+      "正確：風速比一點五的平方為二點二五"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 26.2 Engineering Reference｜AirflowNetwork Wind Pressure",
+        "url": "https://bigladdersoftware.com/epx/docs/26-2/engineering-reference/airflownetwork-model.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3822",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3822,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜由當地風壓反查風速",
+    "question": "測試時某外部節點的風壓項為 −9.6 Pa、Cp＝−0.40，空氣密度 1.20 kg/m³。只反推與此風壓項一致的當地風速量值，約為多少？",
+    "options": [
+      "8.0 m/s",
+      "4.0 m/s",
+      "6.3 m/s",
+      "5.2 m/s"
+    ],
+    "answer": 2,
+    "solution": "風壓項除以負的風壓係數會得到正的動壓二十四帕，再乘二除以空氣密度得到風速平方四十。開平方後約六點三公尺每秒。風壓相對參考值可以是負的，不等於風速量值為負。",
+    "explanation": "風壓項除以負的風壓係數會得到正的動壓二十四帕，再乘二除以空氣密度得到風速平方四十。開平方後約六點三公尺每秒。風壓相對參考值可以是負的，不等於風速量值為負。",
+    "optionExplanations": [
+      "帶回會得到比題目更大的負風壓幅度",
+      "反推結果的平方不等於四十",
+      "正確：二乘二十四除以一點二後開平方",
+      "若由風壓直接求風速而未正確除係數會偏低"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 26.2 Engineering Reference｜AirflowNetwork Wind Pressure",
+        "url": "https://bigladdersoftware.com/epx/docs/26-2/engineering-reference/airflownetwork-model.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3823",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3823,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜絕對風向的曲線座標",
+    "question": "以真北為 0° 且順時針計角，某南向外牆正遇西風（來向 270°）。在 EnergyPlus 外部節點選 Absolute 且不作對稱折角時，Cp 曲線查哪個角度？",
+    "options": [
+      "270°",
+      "90°",
+      "180°",
+      "0°"
+    ],
+    "answer": 0,
+    "solution": "絕對角以全模型共用的來風方位查曲線，不減去外牆法線。題設已明定西風的來向為二百七十度，亦沒有對稱折角，因此原值就是本題要查的角度。題目沒有要求換成氣流吹往的方向。",
+    "explanation": "絕對角以全模型共用的來風方位查曲線，不減去外牆法線。題設已明定西風的來向為二百七十度，亦沒有對稱折角，因此原值就是本題要查的角度。題目沒有要求換成氣流吹往的方向。",
+    "optionExplanations": [
+      "正確：直接用來風的真北方位",
+      "這是由絕對角扣掉南向法線後的相對角",
+      "這個角度表示正南來風",
+      "除非風從正北吹來才是此角度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 26.1 Input Output Reference｜AirflowNetwork 外部節點與風壓係數",
+        "url": "https://bigladdersoftware.com/epx/docs/26-1/input-output-reference/group-airflow-network.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3824",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3824,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜不同立面共用相對角表",
+    "question": "北向與東向立面有各自的外部節點，並依題設共用一條以表面法線為基準的 Cp 曲線。風從正東吹來，Relative 模式的北向與東向查表角各是多少？",
+    "options": [
+      "90°、0°",
+      "90°、90°",
+      "0°、90°",
+      "270°、0°"
+    ],
+    "answer": 0,
+    "solution": "相對角先取氣象風來向再減外牆向外法線方位。兩面牆各有自己的零度，不能因為同一份氣象檔便給兩個節點同一個查表角。東向立面此時是一股正對其法線方向吹來的風。",
+    "explanation": "相對角先取氣象風來向再減外牆向外法線方位。兩面牆各有自己的零度，不能因為同一份氣象檔便給兩個節點同一個查表角。東向立面此時是一股正對其法線方向吹來的風。",
+    "optionExplanations": [
+      "正確：東風相對北法線為九十度，相對東法線為零",
+      "這是套同一絕對角而未換算",
+      "把兩立面各自的查表角對調",
+      "北法線的方位是零不需反著扣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 26.1 Input Output Reference｜AirflowNetwork 外部節點與風壓係數",
+        "url": "https://bigladdersoftware.com/epx/docs/26-1/input-output-reference/group-airflow-network.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3825",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3825,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜非對稱立面壓力資料",
+    "question": "同一立面測得相對角 55° 的 Cp 與 305° 的 Cp 明顯不同，資料已確認無量測誤植。建立外部節點曲線時，哪個做法能保存差異？",
+    "options": [
+      "指定對稱並取兩點平均",
+      "以 Cp 正負分兩套並強制折角",
+      "指定對稱並略過 305° 的資料",
+      "用完整方位範圍並關閉對稱"
+    ],
+    "answer": 3,
+    "solution": "在對稱曲線的假設下，五十五度和三百零五度會對到同一查表位置，無法保留兩值。既然差異是有意辨識的方向效應，應用完整方位範圍的非對稱曲線並保留兩筆有效資料。",
+    "explanation": "在對稱曲線的假設下，五十五度和三百零五度會對到同一查表位置，無法保留兩值。既然差異是有意辨識的方向效應，應用完整方位範圍的非對稱曲線並保留兩筆有效資料。",
+    "optionExplanations": [
+      "平均會把方向差抹掉",
+      "係數的正負與是否幾何對稱是不同問題",
+      "捨去資料不是保留差異",
+      "正確：不折角可保留鏡像方位不同的數值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 26.1 Input Output Reference｜AirflowNetwork 外部節點與風壓係數",
+        "url": "https://bigladdersoftware.com/epx/docs/26-1/input-output-reference/group-airflow-network.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3826",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3826,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜相對角的對稱折返",
+    "question": "立面外法線方位 210°，氣象風來向 145°。使用來向減法線的 Relative 角，且曲線設定為繞 0° 對稱。最終曲線的輸入角是多少？",
+    "options": [
+      "295°",
+      "145°",
+      "35°",
+      "65°"
+    ],
+    "answer": 3,
+    "solution": "先相減得到負六十五度，若用全周表示則為二百九十五度。由於設定曲線繞零度對稱，必須摺回零到一百八十度，得到六十五度。把相對角改寫成全周表示不代表已完成摺回。",
+    "explanation": "先相減得到負六十五度，若用全周表示則為二百九十五度。由於設定曲線繞零度對稱，必須摺回零到一百八十度，得到六十五度。把相對角改寫成全周表示不代表已完成摺回。",
+    "optionExplanations": [
+      "這仍是未折回的全周相對角",
+      "這是氣象來向的絕對方位",
+      "題設角度差並非此值",
+      "正確：負六十五度的鏡像角為正六十五度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 26.1 Input Output Reference｜AirflowNetwork 外部節點與風壓係數",
+        "url": "https://bigladdersoftware.com/epx/docs/26-1/input-output-reference/group-airflow-network.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3827",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3827,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜方位係數插值",
+    "question": "某立面採線性插值，角度 35° 的 Cp 為 +0.47，角度 85° 的 Cp 為 −0.18。風向正落在查表角 65°，Cp 為多少？",
+    "options": [
+      "−0.050",
+      "+0.080",
+      "+0.275",
+      "+0.145"
+    ],
+    "answer": 1,
+    "solution": "查表角比第一個端點高三十度，兩個端點相差五十度，因此向第二個端點移動六成。將總差負零點六五乘以六成，再加回起始值零點四七，結果仍是略為正的係數。",
+    "explanation": "查表角比第一個端點高三十度，兩個端點相差五十度，因此向第二個端點移動六成。將總差負零點六五乘以六成，再加回起始值零點四七，結果仍是略為正的係數。",
+    "optionExplanations": [
+      "向負值端移動過頭",
+      "正確：按角度距離加權後是正零點零八",
+      "此值相當於只移動三成",
+      "這是未看角度位置而取兩端簡單平均"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 26.1 Input Output Reference｜AirflowNetwork 外部節點與風壓係數",
+        "url": "https://bigladdersoftware.com/epx/docs/26-1/input-output-reference/group-airflow-network.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3828",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3828,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜外部節點高度輸入",
+    "question": "一個外部節點高度填 8 m，但所連開口的表面中心高度是 11 m。在 Cp Type＝Input 並明確選擇 ExternalNode 高度方式時，局部風速採用哪個高度？",
+    "options": [
+      "11 m",
+      "8 m",
+      "兩者平均 9.5 m",
+      "取較高者避免低估"
+    ],
+    "answer": 1,
+    "solution": "以 ExternalNode 作為局部風壓高度來源時，使用外部節點物件內給定的高度；不是自動用開口幾何中心代替。題設把兩個高度刻意分開，因而可由所選欄位判斷應採八公尺。",
+    "explanation": "以 ExternalNode 作為局部風壓高度來源時，使用外部節點物件內給定的高度；不是自動用開口幾何中心代替。題設把兩個高度刻意分開，因而可由所選欄位判斷應採八公尺。",
+    "optionExplanations": [
+      "開口中心僅適用另一個高度選項",
+      "正確：設定明確要求使用指定節點高度",
+      "手冊沒有規定二者取平均",
+      "設定不是按保守性取較大者"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 26.1 Input Output Reference｜AirflowNetwork 外部節點與風壓係數",
+        "url": "https://bigladdersoftware.com/epx/docs/26-1/input-output-reference/group-airflow-network.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3829",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3829,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜開口中心高度與節點數目",
+    "question": "同一外牆有四個不同高度的外部開口，均以外部表面納入模型。工程師在 Cp Type＝Input 且 Height 選 OpeningHeight 時只建兩個 ExternalNode，理由是它們可引用同一 Cp 表。怎麼修正？",
+    "options": [
+      "刪除節點，只留一張係數表",
+      "保留兩節點，改成對稱曲線",
+      "建四節點，可在有根據時共用係數資料",
+      "把四個開口都換成外牆頂標高"
+    ],
+    "answer": 2,
+    "solution": "OpeningHeight 的輸入條件要求節點數與列在網路中的外部表面數一樣，以各表面的幾何中心高度供局部計算。引用同一份適用的風壓係數資料與共用外部節點並不是同一件事。",
+    "explanation": "OpeningHeight 的輸入條件要求節點數與列在網路中的外部表面數一樣，以各表面的幾何中心高度供局部計算。引用同一份適用的風壓係數資料與共用外部節點並不是同一件事。",
+    "optionExplanations": [
+      "Input 模式仍要有外部節點",
+      "曲線對稱不會取代節點個數條件",
+      "正確：節點應與四外部表面一一對應，係數仍可引用",
+      "應取各自中心而非統一頂高"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 26.1 Input Output Reference｜AirflowNetwork 外部節點與風壓係數",
+        "url": "https://bigladdersoftware.com/epx/docs/26-1/input-output-reference/group-airflow-network.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3830",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3830,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜風向陣列資料連結",
+    "question": "兩立面同時有北、東、南、西四個方位的風洞結果，但各立面的四個 Cp 不同。更適合的 AirflowNetwork 資料結構是什麼？",
+    "options": [
+      "每立面另定相同角度但開兩份獨立的角度陣列",
+      "一份共同風向陣列，各立面引用各自的係數清單",
+      "四立面係數共用同一筆數值且無角度表",
+      "把兩立面的八個係數串成不分立面的角度欄"
+    ],
+    "answer": 1,
+    "solution": "風向陣列決定各個係數資料的風向位置，並由各立面的係數清單引用。兩面各自擁有不同的壓力資料，但共用同一風向序列；若把兩面數值合在一起便失去對應關係。",
+    "explanation": "風向陣列決定各個係數資料的風向位置，並由各立面的係數清單引用。兩面各自擁有不同的壓力資料，但共用同一風向序列；若把兩面數值合在一起便失去對應關係。",
+    "optionExplanations": [
+      "此角度陣列是共同的唯一物件",
+      "正確：共同索引搭配各自的係數值可保存完整資料",
+      "不同立面數值不能壓成同一筆",
+      "八個值不能在無立面區分下對回四個角度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 26.1 Input Output Reference｜AirflowNetwork 外部節點與風壓係數",
+        "url": "https://bigladdersoftware.com/epx/docs/26-1/input-output-reference/group-airflow-network.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3831",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3831,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜風洞量測的 Cp 參考動壓",
+    "question": "風洞量得同一測點相對參考靜壓為 −3 Pa，實驗定義分母動壓 10 Pa。建模時該條曲線的參考速度基準已確認相容，模型在該風向的當地動壓為 25 Pa。這一節點應加上多少風壓項？",
+    "options": [
+      "−3.0 Pa",
+      "−0.30 Pa",
+      "−7.5 Pa",
+      "+7.5 Pa"
+    ],
+    "answer": 2,
+    "solution": "先用實驗的參考動壓把量測壓差化為無因次係數，得到負零點三。再依題設相容的參考基準，乘以模擬當下的二十五帕動壓，得負七點五帕。風洞本身的壓差不宜直接當成各時刻的建築風壓。",
+    "explanation": "先用實驗的參考動壓把量測壓差化為無因次係數，得到負零點三。再依題設相容的參考基準，乘以模擬當下的二十五帕動壓，得負七點五帕。風洞本身的壓差不宜直接當成各時刻的建築風壓。",
+    "optionExplanations": [
+      "這是風洞的原始量測壓差",
+      "負零點三是係數而非帕值",
+      "正確：按相容動壓基準轉換後的正確值",
+      "數值大小對但失掉負號"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 26.2 Engineering Reference｜AirflowNetwork Wind Pressure",
+        "url": "https://bigladdersoftware.com/epx/docs/26-2/engineering-reference/airflownetwork-model.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3832",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3832,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜不同高度時係數不能先相減",
+    "question": "相鄰開口 A、B 的當地動壓分別為 18 Pa、35 Pa；當下 Cp 分別為 +0.35、+0.18。排除浮力等其他項後，僅比較外側風壓項，何者正確？",
+    "options": [
+      "A、B 的外側風壓項相同",
+      "兩個風壓項皆為負",
+      "B 必較大，因 B 的當地動壓較大",
+      "A 必較大，因 A 的 Cp 較大"
+    ],
+    "answer": 0,
+    "solution": "外側風壓項由各點的動壓與其係數相乘，不同高度就不能只比係數或只比動壓。本題兩點分別是十八乘零點三五、三十五乘零點一八，恰好同為六點三帕；這不代表兩處淨流量必相等。",
+    "explanation": "外側風壓項由各點的動壓與其係數相乘，不同高度就不能只比係數或只比動壓。本題兩點分別是十八乘零點三五、三十五乘零點一八，恰好同為六點三帕；這不代表兩處淨流量必相等。",
+    "optionExplanations": [
+      "正確：兩個乘積剛好都是六點三帕",
+      "兩個正係數乘正動壓都是正值",
+      "B 的較大動壓被較小係數抵銷",
+      "A 的較大係數被較小動壓抵銷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 26.2 Engineering Reference｜AirflowNetwork Wind Pressure",
+        "url": "https://bigladdersoftware.com/epx/docs/26-2/engineering-reference/airflownetwork-model.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3833",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3833,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜幾何適用範圍",
+    "question": "一棟有深凹庭院和斜翼的建築，需判讀凹角各扇窗的風向差。對於以矩形建築估外表面平均 Cp 的方法，下列哪一個模型決策最妥當？",
+    "options": [
+      "有合適風洞或 CFD 資料時輸入對應位置的係數",
+      "把所有窗指定同一面平均係數免除偏差",
+      "保持矩形假設並把結果當成窗級實測值",
+      "以地面站的風速直接填入各窗的 Cp"
+    ],
+    "answer": 0,
+    "solution": "平均係數可用於與假設相容的幾何與用途，卻不能自動解析凹庭院內外每個窗口的擾流差異。有足以代表方位、位置與參考條件的實驗或數值資料時，可以按需建立輸入曲線。",
+    "explanation": "平均係數可用於與假設相容的幾何與用途，卻不能自動解析凹庭院內外每個窗口的擾流差異。有足以代表方位、位置與參考條件的實驗或數值資料時，可以按需建立輸入曲線。",
+    "optionExplanations": [
+      "正確：具位置代表性的輸入有能力保存立面差異",
+      "同值會消除而非辨識窗口差異",
+      "模型概化不會變成窗級實測",
+      "風速不是無因次壓力係數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 26.1 Input Output Reference｜AirflowNetwork 外部節點與風壓係數",
+        "url": "https://bigladdersoftware.com/epx/docs/26-1/input-output-reference/group-airflow-network.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3834",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3834,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜正負係數與實際通流",
+    "question": "某窗當下 Cp 為 +0.30。審查註記只看這個正值就判定窗戶必持續進風。哪項更正較妥當？",
+    "options": [
+      "進風判定成立，毋須考慮室內節點",
+      "要比較該開口兩端壓差與其他作用",
+      "Cp 只用於日射，不能進入通風模型",
+      "窗必排風，正 Cp 代表抽吸"
+    ],
+    "answer": 1,
+    "solution": "正 Cp 只說明該外部風壓項相對其參考值為正，並沒有指定室內節點壓力。實際通流要將局部浮力壓差、其餘開口及風機等作用納入網路，依開口的總壓差及構件關係判定。",
+    "explanation": "正 Cp 只說明該外部風壓項相對其參考值為正，並沒有指定室內節點壓力。實際通流要將局部浮力壓差、其餘開口及風機等作用納入網路，依開口的總壓差及構件關係判定。",
+    "optionExplanations": [
+      "漏掉室內端壓力與其他壓差",
+      "正確：網路計算須辨別壓差兩端和方向",
+      "Cp 可用來求外部風壓",
+      "正係數不是風壓抽吸的判定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 26.2 Engineering Reference｜AirflowNetwork Wind Pressure",
+        "url": "https://bigladdersoftware.com/epx/docs/26-2/engineering-reference/airflownetwork-model.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3835",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3835,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風風壓網路｜天氣序列的風壓平均",
+    "question": "簡化為兩個等長時段：局部風速各為 2、8 m/s，風向固定、Cp＝+0.50、ρ＝1.20 kg/m³。不先平均風速，直接計算兩時段後所得平均風壓項為何？",
+    "options": [
+      "7.50 Pa",
+      "19.20 Pa",
+      "8.70 Pa",
+      "10.20 Pa"
+    ],
+    "answer": 3,
+    "solution": "風壓平均應先把各時段風速平方，再按時間平均。兩個平方是四與六十四，平均三十四；乘以半個空氣密度再乘係數，得十點二帕。若先平均風速再平方，會漏掉速度波動對平均動壓的貢獻。",
+    "explanation": "風壓平均應先把各時段風速平方，再按時間平均。兩個平方是四與六十四，平均三十四；乘以半個空氣密度再乘係數，得十點二帕。若先平均風速再平方，會漏掉速度波動對平均動壓的貢獻。",
+    "optionExplanations": [
+      "先平均風速再平方會得到這個偏低值",
+      "只採高速時段的風壓",
+      "不是對兩個動壓作等時間平均",
+      "正確：對兩時段風壓算平均得到此值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 26.2 Engineering Reference｜AirflowNetwork Wind Pressure",
+        "url": "https://bigladdersoftware.com/epx/docs/26-2/engineering-reference/airflownetwork-model.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4918",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4918,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜公告金額等值納入",
+    "question": "臺中某一級機關辦理之公共工程恰達公告金額，沒有開口契約例外。依地方工程品質督導要點第二點，何者正確？",
+    "options": [
+      "金額不影響，僅災後工程才督導",
+      "要超過公告金額才算，不包含等值",
+      "屬機關督導小組應督導的通常規模",
+      "只能由另設區公所小組接手督導"
+    ],
+    "answer": 2,
+    "solution": "第二點要求市府所屬一級機關及區公所設督導小組，對本機關和所屬機關辦理的公告金額以上公共工程督導施工品質及進度。題示恰等於公告金額已在以上範圍內，又無其他例外，毋須把工程交給不相關的區公所。",
+    "explanation": "第二點要求市府所屬一級機關及區公所設督導小組，對本機關和所屬機關辦理的公告金額以上公共工程督導施工品質及進度。題示恰等於公告金額已在以上範圍內，又無其他例外，毋須把工程交給不相關的區公所。",
+    "optionExplanations": [
+      "督導規模並非僅由是否災後決定。",
+      "把以上誤解為嚴格大於。",
+      "正確：以上包含等於公告金額的案件。",
+      "自有及所屬機關工程屬原督導分工。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程品質督導小組設置及考核作業要點；市府現行 107/08/06 府授研品字第1070185348號函修正；依市府現行文本作答，不另假定函頒以外的生效日。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程品質督導小組設置及考核作業要點第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002825"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4919",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4919,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜免督導不免契約責任",
+    "question": "臺中一項路燈零星修復開口契約已適用市府要點所定的得免督導。依第二點，工程主辦單位的品質工作如何？",
+    "options": [
+      "仍應依工程契約規定辦理",
+      "須用年度績效考核全面取代契約品質管理",
+      "只有監造單位承諾才需要維持品質",
+      "得不再履行任何契約品質要求"
+    ],
+    "answer": 0,
+    "solution": "第二點對部分開口契約允許督導小組不執行督導，但句末特別保留工程主辦單位應依契約辦理的義務。題幹已指定類別及程序例外，該例外只改變此處的督導工作，不會取消履約品質或由別的考核制度接管契約內容。",
+    "explanation": "第二點對部分開口契約允許督導小組不執行督導，但句末特別保留工程主辦單位應依契約辦理的義務。題幹已指定類別及程序例外，該例外只改變此處的督導工作，不會取消履約品質或由別的考核制度接管契約內容。",
+    "optionExplanations": [
+      "正確：免的是小組督導，不是工程契約品質責任。",
+      "年度考核不取代契約執行。",
+      "品質要求依契約，不憑另行承諾啟動。",
+      "把程序例外擴張成免履約。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程品質督導小組設置及考核作業要點；市府現行 107/08/06 府授研品字第1070185348號函修正；依市府現行文本作答，不另假定函頒以外的生效日。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程品質督導小組設置及考核作業要點第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002825"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4920",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4920,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜執行秘書的資格與職責",
+    "question": "臺中某督導小組需補執行秘書。依地方要點第三點，何種人員選擇與職責搭配正確？",
+    "options": [
+      "由具工程管理專門知識或相關經驗人員兼任，承召集人指示處理日常事務",
+      "由市議會臨時指派，不必具相關知識或經驗",
+      "由承攬廠商指派，並自行決定督導結論",
+      "一律由設立機關首長兼任，主持所有考核評分"
+    ],
+    "answer": 0,
+    "solution": "第三點區分召集人與執行秘書。執行秘書由設立機關挑選具工程管理專門知識或相關工作經驗者兼任，承召集人之命處理日常事務。原則上由機關首長或指定高級主管綜理督導則是召集人的角色，不能把兩職互置。",
+    "explanation": "第三點區分召集人與執行秘書。執行秘書由設立機關挑選具工程管理專門知識或相關工作經驗者兼任，承召集人之命處理日常事務。原則上由機關首長或指定高級主管綜理督導則是召集人的角色，不能把兩職互置。",
+    "optionExplanations": [
+      "正確：人員資格及事務範圍均合於第三點。",
+      "市議會並非任用來源，且資格有要求。",
+      "工程承攬人不是指定機關。",
+      "機關首長角色並非當然執行秘書。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程品質督導小組設置及考核作業要點；市府現行 107/08/06 府授研品字第1070185348號函修正；依市府現行文本作答，不另假定函頒以外的生效日。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程品質督導小組設置及考核作業要點第 3 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002825"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4921",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4921,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜同角度照片與確認",
+    "question": "臺中督導缺失改善報告已敘明對策及結果，但只附改善完成後的照片。依第七點，哪項還需補強？",
+    "options": [
+      "只要照片清楚，完成後一張即可",
+      "須補完工前照片，但不需過程照片或小組確認",
+      "由廠商自存，毋須督導小組確認或備查",
+      "改善前、中、後均以同角度拍照，經督導小組確認後留存"
+    ],
+    "answer": 3,
+    "solution": "第七點要求缺失改善報告按對策與結果編製，並保存改善前、中、後的同角度影像，經督導小組確認後留存備查。僅有最後狀態不能顯示原缺失或改善過程，單由廠商自存也不能替代小組確認及留存。",
+    "explanation": "第七點要求缺失改善報告按對策與結果編製，並保存改善前、中、後的同角度影像，經督導小組確認後留存備查。僅有最後狀態不能顯示原缺失或改善過程，單由廠商自存也不能替代小組確認及留存。",
+    "optionExplanations": [
+      "只有終點照不符合三階段文件。",
+      "漏掉改善中的照片以及確認。",
+      "廠商自留不是小組的確認及留存。",
+      "正確：照片時序、角度及小組確認均正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程品質督導小組設置及考核作業要點；市府現行 107/08/06 府授研品字第1070185348號函修正；依市府現行文本作答，不另假定函頒以外的生效日。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程品質督導小組設置及考核作業要點第 7 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002825"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4922",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4922,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜績效考核委員的人數",
+    "question": "臺中市府辦理督導小組績效考核，擬置八名考核委員，其中一人為召集人。僅以第八點人數規格判斷，何者正確？",
+    "options": [
+      "不符，單一召集人之外最少要九名",
+      "不符，應為五名至七名",
+      "符合，召集人不計入八名",
+      "符合，本點只規定職稱不限定人數"
+    ],
+    "answer": 1,
+    "solution": "第八點明定績效考核作業由市府辦理並置五至七名考核委員，其中一人為召集人。題示八人已超過七人上限，且其中一人兼為召集人並不另行排除計數；不能將召集人職稱誤解為常委人數以外的額外席次。",
+    "explanation": "第八點明定績效考核作業由市府辦理並置五至七名考核委員，其中一人為召集人。題示八人已超過七人上限，且其中一人兼為召集人並不另行排除計數；不能將召集人職稱誤解為常委人數以外的額外席次。",
+    "optionExplanations": [
+      "條文沒有至少九名。",
+      "正確：八大於七，不符合明文區間。",
+      "召集人是委員中的一人。",
+      "五至七即為明定員額。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程品質督導小組設置及考核作業要點；市府現行 107/08/06 府授研品字第1070185348號函修正；依市府現行文本作答，不另假定函頒以外的生效日。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程品質督導小組設置及考核作業要點第 8 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002825"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4923",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4923,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜年度件數低時全數審查",
+    "question": "臺中某督導小組全年由高階主管執行督導共四件。依第十點，這四件應如何選作績效考核書面審查？",
+    "options": [
+      "四件都要書面審查",
+      "必須補到五件才可進行考核",
+      "按百分之三十抽一件即可",
+      "不到五件所以全部免書面審查"
+    ],
+    "answer": 0,
+    "solution": "第十點通常以全年度高階主管執行督導件數百分之三十為原則且不少於五件，但對原總件數本身少於五件的情形另定全數採書面審查。題示原有四件，應四件都審，並非按百分之三十抽樣或另補不存在的案件。",
+    "explanation": "第十點通常以全年度高階主管執行督導件數百分之三十為原則且不少於五件，但對原總件數本身少於五件的情形另定全數採書面審查。題示原有四件，應四件都審，並非按百分之三十抽樣或另補不存在的案件。",
+    "optionExplanations": [
+      "正確：總件數四小於五，適用全數書審。",
+      "毋須額外創造第五件。",
+      "少於五件時不是依比例抽一件。",
+      "少不是豁免，而是都要審。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程品質督導小組設置及考核作業要點；市府現行 107/08/06 府授研品字第1070185348號函修正；依市府現行文本作答，不另假定函頒以外的生效日。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程品質督導小組設置及考核作業要點第 10 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002825"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4924",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4924,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜考核分組辨識",
+    "question": "臺中市府辦理工程品質督導小組績效考核，案件來源為區公所。依地方要點第九點，應歸何組？",
+    "options": [
+      "由工程造價決定另分大型小型組",
+      "非工程專責機關組",
+      "市府所屬各區公所組",
+      "工程專責機關組"
+    ],
+    "answer": 2,
+    "solution": "第九點將督導績效考核分工程專責機關、非工程專責機關與各區公所三組，並列出屬第一組的局處。區公所另有自己的明列組別，不能因本案做過工程就把機關改列工程專責，也不以施工金額作為該條的分組方式。",
+    "explanation": "第九點將督導績效考核分工程專責機關、非工程專責機關與各區公所三組，並列出屬第一組的局處。區公所另有自己的明列組別，不能因本案做過工程就把機關改列工程專責，也不以施工金額作為該條的分組方式。",
+    "optionExplanations": [
+      "第九點不按工程金額分組。",
+      "非工程專責組沒有取代區公所組。",
+      "正確：區公所具獨立組別。",
+      "工程專責機關組另列市屬局處。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程品質督導小組設置及考核作業要點；市府現行 107/08/06 府授研品字第1070185348號函修正；依市府現行文本作答，不另假定函頒以外的生效日。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程品質督導小組設置及考核作業要點第 9 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002825"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4925",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4925,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜年度資料與完成審查里程碑",
+    "question": "臺中市督導小組承辦人規劃次年考核。依要點第十點，工程主辦機關函送上一年度資料以及完成書審的月份各如何？",
+    "options": [
+      "二月底前函送，三月底前完成審查",
+      "兩項均於十二月底前辦理",
+      "一月底前函送，六月底前完成審查",
+      "三月底前函送，二月底前完成審查"
+    ],
+    "answer": 0,
+    "solution": "第十點以書面審查為主，明定各工程主辦機關於每年二月底前函送前年度受考核資料至市府，並於每年三月底前完成審查。前者是送件，後者是審查完成，兩個時點用途不同，也不以會計年度終了日取代。",
+    "explanation": "第十點以書面審查為主，明定各工程主辦機關於每年二月底前函送前年度受考核資料至市府，並於每年三月底前完成審查。前者是送件，後者是審查完成，兩個時點用途不同，也不以會計年度終了日取代。",
+    "optionExplanations": [
+      "正確：送件和書審依序為二月底、三月底。",
+      "條文不是兩件都在年末。",
+      "月份不是一月及六月。",
+      "顛倒了兩個程序與月份。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程品質督導小組設置及考核作業要點；市府現行 107/08/06 府授研品字第1070185348號函修正；依市府現行文本作答，不另假定函頒以外的生效日。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程品質督導小組設置及考核作業要點第 10 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002825"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4926",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4926,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜個案督導資料的編卷",
+    "question": "臺中某工程主辦機關準備年度考核，想把三件不同工程的督導紀錄、缺失改善資料和函簽混在一卷。依地方要點第十點，個案卷宗應如何整理？",
+    "options": [
+      "同一承包商的所有案件必須合成一卷",
+      "每案各建立一卷，納入紀錄、改善資料及相關函簽等",
+      "只留統計總表，不保留任何個案卷宗",
+      "依照片張數每十張一卷，不辨案件"
+    ],
+    "answer": 1,
+    "solution": "第十點把全年度的統計表與個案督導卷宗分別列為績效考核書審資料，個案卷宗應含督導紀錄、缺失改善資料及相關函簽，並採一案一卷。以廠商、照片或月份混編不能任意取代逐個案的文件脈絡。",
+    "explanation": "第十點把全年度的統計表與個案督導卷宗分別列為績效考核書審資料，個案卷宗應含督導紀錄、缺失改善資料及相關函簽，並採一案一卷。以廠商、照片或月份混編不能任意取代逐個案的文件脈絡。",
+    "optionExplanations": [
+      "同廠商不代表同一督導案件。",
+      "正確：一案一卷是條文明定的呈現方式。",
+      "統計表不能取代個案督導卷宗。",
+      "照片數不是分卷依據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程品質督導小組設置及考核作業要點；市府現行 107/08/06 府授研品字第1070185348號函修正；依市府現行文本作答，不另假定函頒以外的生效日。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程品質督導小組設置及考核作業要點第 10 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002825"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4927",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4927,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜年度績效九十分的等第",
+    "question": "臺中一工程品質督導小組年度考核總分正好九十分。依地方要點第十一點，應列哪一等第？",
+    "options": [
+      "甲等",
+      "優等",
+      "乙等",
+      "丙等"
+    ],
+    "answer": 1,
+    "solution": "第十一點據絕對分數區間分等，九十分以上屬優等，八十分以上未滿九十分才屬甲等。題幹明給確定的九十，應以包含邊界的優等判定，不需要作分數四捨五入，也不是與其他機關排名後才決定此等第。",
+    "explanation": "第十一點據絕對分數區間分等，九十分以上屬優等，八十分以上未滿九十分才屬甲等。題幹明給確定的九十，應以包含邊界的優等判定，不需要作分數四捨五入，也不是與其他機關排名後才決定此等第。",
+    "optionExplanations": [
+      "甲等明定未滿九十。",
+      "正確：九十正好達包含等值的優等下限。",
+      "乙等是七十以上未滿八十。",
+      "丙等為未滿七十。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程品質督導小組設置及考核作業要點；市府現行 107/08/06 府授研品字第1070185348號函修正；依市府現行文本作答，不另假定函頒以外的生效日。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程品質督導小組設置及考核作業要點第 11 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002825"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4928",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4928,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜八十五分甲等的敘獎上限",
+    "question": "臺中某督導小組績效考核八十五分為甲等。依第十二點、考量貢獻後可辦的最高敘獎幅度為何？",
+    "options": [
+      "最高嘉獎二次",
+      "一律不予敘獎",
+      "最高嘉獎一次",
+      "一律記功一次"
+    ],
+    "answer": 0,
+    "solution": "第十二點不只區分優等或甲等，還在甲等中使用八十五分作為敘獎上限的分界。甲等達八十五分最高得嘉獎兩次，甲等未達才最高一次；條文也要求按個別貢獻及平衡覈實辦理，因此不是一律照上限核發。",
+    "explanation": "第十二點不只區分優等或甲等，還在甲等中使用八十五分作為敘獎上限的分界。甲等達八十五分最高得嘉獎兩次，甲等未達才最高一次；條文也要求按個別貢獻及平衡覈實辦理，因此不是一律照上限核發。",
+    "optionExplanations": [
+      "正確：八十五達分界，最高得嘉獎二次。",
+      "本案並非明文不予敘獎區間。",
+      "未達八十五的甲等才是此上限。",
+      "記功一次是優等最高幅度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程品質督導小組設置及考核作業要點；市府現行 107/08/06 府授研品字第1070185348號函修正；依市府現行文本作答，不另假定函頒以外的生效日。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程品質督導小組設置及考核作業要點第 12 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002825"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4929",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4929,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜先前丙等的優先序",
+    "question": "臺中某在建工程目前施工進度未落後，卻在前次由市府施工查核小組評為丙等。只問查核補充規定第二點，何者正確？",
+    "options": [
+      "丙等只有在前次為國土主管機關評定時才算",
+      "前次丙等本身就是優先擇取查核事由",
+      "無進度落後表示一律不得優先查核",
+      "須先獲工程優等才可被優先納入"
+    ],
+    "answer": 1,
+    "solution": "第二點以列舉條件之一決定優先擇取，並將前次經本府施工查核小組評定丙等列為第十款。進度落後是另一款，不是適用丙等案件的必要條件；題目只詢優先列入的事由，不能反推案件這次仍會評丙等。",
+    "explanation": "第二點以列舉條件之一決定優先擇取，並將前次經本府施工查核小組評定丙等列為第十款。進度落後是另一款，不是適用丙等案件的必要條件；題目只詢優先列入的事由，不能反推案件這次仍會評丙等。",
+    "optionExplanations": [
+      "此處評定者指定本府查核小組。",
+      "正確：先前市府查核丙等有明文優先事由。",
+      "各事由任一符合即可。",
+      "優等並非第十款的觸發等級。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程施工查核補充規定；市府現行 114/09/05 府授研品字第1140269877號函修正，未以未另核實之起效日期命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程施工查核補充規定第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000305"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4930",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4930,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜監造人無法出席的書面請假",
+    "question": "臺中某工程個案查核會議，監造單位應出席的人員因故不能到場。依查核補充規定第三點，何種處理正確？",
+    "options": [
+      "逕不出席，等會後收紀錄即可",
+      "由代理人自行決定出席，不必辦理請假",
+      "口頭通知承攬廠商，不用派代理人",
+      "書面向主辦機關請假，並指派代理人到場說明"
+    ],
+    "answer": 3,
+    "solution": "第三點為監造單位或承攬廠商因故不能到查核會議設兩個並列步驟，一是以書面向主辦機關請假，二是指派代理人到場說明。兩個動作各有用途，不能用會後收文或僅讓代理人出現，替代事前的書面程序。",
+    "explanation": "第三點為監造單位或承攬廠商因故不能到查核會議設兩個並列步驟，一是以書面向主辦機關請假，二是指派代理人到場說明。兩個動作各有用途，不能用會後收文或僅讓代理人出現，替代事前的書面程序。",
+    "optionExplanations": [
+      "會後收紀錄不補正出席義務。",
+      "代理不取消以書面請假。",
+      "形式、對象和代理均不符。",
+      "正確：書面請假及代理說明均符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程施工查核補充規定；市府現行 114/09/05 府授研品字第1140269877號函修正，未以未另核實之起效日期命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程施工查核補充規定第 3 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000305"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4931",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4931,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜查核紀錄的工作天期間",
+    "question": "臺中施工查核完成後，查核小組要送查核紀錄。依補充規定第四點，何者是送受查核單位的正確時限？",
+    "options": [
+      "自查核當日起七個日曆天內",
+      "監造回覆全部改善後七天內",
+      "查核月月底統一送達，不計工作天",
+      "自查核次日起七個工作天內"
+    ],
+    "answer": 3,
+    "solution": "第四點第三款第一目規定從查核次日開始計算，七個工作天內由查核小組送查核紀錄給受查核單位。應改善者之後再按指定期限辦理，因此不應先等改善完成才送，且工作天與日曆天的算法不可互換。",
+    "explanation": "第四點第三款第一目規定從查核次日開始計算，七個工作天內由查核小組送查核紀錄給受查核單位。應改善者之後再按指定期限辦理，因此不應先等改善完成才送，且工作天與日曆天的算法不可互換。",
+    "optionExplanations": [
+      "把次日改為當日且誤用日曆天。",
+      "改善程序在收到查核紀錄之後。",
+      "條文無月底統一發送的替代規則。",
+      "正確：起始日、天數種類和程序次序均正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程施工查核補充規定；市府現行 114/09/05 府授研品字第1140269877號函修正，未以未另核實之起效日期命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程施工查核補充規定第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000305"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4932",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4932,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜外聘門檻採出席為分母",
+    "question": "臺中某施工查核指派八名委員，當天出席六名，其中一名外聘。僅依第五點，是否應停止另訂期日？",
+    "options": [
+      "可查核，只要至少一名外聘就足夠",
+      "應停止，因本案六人未過八人的半數",
+      "應停止，出席雖過半但外聘未達出席者三分之一",
+      "可查核，委員出席超過一半即可"
+    ],
+    "answer": 2,
+    "solution": "第五點除全體指派委員出席過半外，還以實際出席者為分母要求外聘達三分之一。本題出席六人確已過八人的半數，但外聘一人占出席六人的六分之一，低於三分之一，因此應停止查核並另定期日。",
+    "explanation": "第五點除全體指派委員出席過半外，還以實際出席者為分母要求外聘達三分之一。本題出席六人確已過八人的半數，但外聘一人占出席六人的六分之一，低於三分之一，因此應停止查核並另定期日。",
+    "optionExplanations": [
+      "外聘有無不能取代比例計算。",
+      "六大於八的一半，並非出席不足。",
+      "正確：六分之一不夠，另一門檻通過也無法補足。",
+      "漏掉獨立的外聘比例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程施工查核補充規定；市府現行 114/09/05 府授研品字第1140269877號函修正，未以未另核實之起效日期命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程施工查核補充規定第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000305"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4933",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4933,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜受查核單位的行政支援",
+    "question": "臺中工程施工查核，受查核的工程主辦單位認為只須派一位承辦人到場，不必提供主管機關指定的材料送驗行政支援。依第六點何者正確？",
+    "options": [
+      "只須承辦人出席，其他工作可以不配合",
+      "行政支援只能由監造廠商承擔",
+      "應全程配合查核小組並提供所列行政支援",
+      "須先評丙等才產生支援義務"
+    ],
+    "answer": 2,
+    "solution": "第六點特別在會議出席規定之外，要求受查核單位全程配合查核小組，並提供車輛、材料送驗及工程項目檢驗等行政支援。只派承辦人出席不能完成所有配合工作，且規定沒有以查核評定為丙等才須開始支援的條件。",
+    "explanation": "第六點特別在會議出席規定之外，要求受查核單位全程配合查核小組，並提供車輛、材料送驗及工程項目檢驗等行政支援。只派承辦人出席不能完成所有配合工作，且規定沒有以查核評定為丙等才須開始支援的條件。",
+    "optionExplanations": [
+      "會議出席不涵蓋其他行政支援。",
+      "義務主體是受查核單位。",
+      "正確：全程配合與指定支援皆為明文。",
+      "查核階段即須配合，不待評分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程施工查核補充規定；市府現行 114/09/05 府授研品字第1140269877號函修正，未以未另核實之起效日期命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程施工查核補充規定第 6 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000305"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4934",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4934,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜部分已改善的展期送法",
+    "question": "臺中受查核工程的五項缺失已完成四項，另一項無法在限期內完成。依補充規定第八點，受查核單位如何送件？",
+    "options": [
+      "保留所有已完成資料，等展期後才一起回覆",
+      "先回復已完成四項，限期內函敘未完成原因並申請展期",
+      "到期後直接以口頭向查核委員申請",
+      "展期函只列案名，不必區分已完成與未完成"
+    ],
+    "answer": 1,
+    "solution": "第八點要求受查核單位在原限期內以函敘明原因申請展期，且先把已改善的部分回復查核小組。題示四項已完成，應先報；不能如期的剩餘事項才以理由申請展期。把全部資料留到期滿後會同時漏掉先回復和限期內函報。",
+    "explanation": "第八點要求受查核單位在原限期內以函敘明原因申請展期，且先把已改善的部分回復查核小組。題示四項已完成，應先報；不能如期的剩餘事項才以理由申請展期。把全部資料留到期滿後會同時漏掉先回復和限期內函報。",
+    "optionExplanations": [
+      "不符合先送已完成項目。",
+      "正確：已完成先回復，未完成限期內敘由申請。",
+      "申請應限期內以函文辦理。",
+      "應明示範圍及展期原因。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程施工查核補充規定；市府現行 114/09/05 府授研品字第1140269877號函修正，未以未另核實之起效日期命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程施工查核補充規定第 8 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000305"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4935",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4935,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜不同意展期的理由與責任",
+    "question": "臺中查核小組審查後不同意受查核單位的缺失改善展期。依第八點第二款，何者為正確通知與後續？",
+    "options": [
+      "只要向承攬廠商口頭拒絕，不必通知受查核單位",
+      "改為自動給三星期，不必發函",
+      "不必說明理由，直接收掉全部工程卷宗",
+      "敘述理由函知，並令檢討改善逾期責任歸屬"
+    ],
+    "answer": 3,
+    "solution": "第八點第二款明定查核小組要審查是否同意展期。同意者有函復和後續提報期限，不同意者須敘理由函知受查核單位，並令其檢討改善逾期的責任。對展期作成不許可，不表示可以省略理由或把通知改給不同對象。",
+    "explanation": "第八點第二款明定查核小組要審查是否同意展期。同意者有函復和後續提報期限，不同意者須敘理由函知受查核單位，並令其檢討改善逾期的責任。對展期作成不許可，不表示可以省略理由或把通知改給不同對象。",
+    "optionExplanations": [
+      "受查核單位為法定函知對象。",
+      "三星期非駁回後自動展期。",
+      "無理由與任意關卷皆非條文程序。",
+      "正確：理由、函知對象及責任檢討均符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程施工查核補充規定；市府現行 114/09/05 府授研品字第1140269877號函修正，未以未另核實之起效日期命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程施工查核補充規定第 8 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000305"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4936",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4936,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜未完全改善的補正期間",
+    "question": "臺中一工程報送改善資料後，被查核小組確認仍有缺失未完全改善。依第九點，下一階段補正期限的原則是什麼？",
+    "options": [
+      "補正期限以不逾六個月為原則",
+      "受查核單位可自行決定期限，無須受函通知",
+      "應立即將所有案件移送懲戒，不得補正",
+      "函請說明或限期補正，期限以不逾三星期為原則"
+    ],
+    "answer": 3,
+    "solution": "第九點處理改善資料顯示缺失尚未完全解決的情形，要求查核小組函請再次書面說明或限期補正，必要資料要在期限內提出。此階段的補正期限以不逾三星期為原則，不是任由受查核單位設定，也與首次會議日期無關。",
+    "explanation": "第九點處理改善資料顯示缺失尚未完全解決的情形，要求查核小組函請再次書面說明或限期補正，必要資料要在期限內提出。此階段的補正期限以不逾三星期為原則，不是任由受查核單位設定，也與首次會議日期無關。",
+    "optionExplanations": [
+      "沒有六個月的通常上限。",
+      "期限由行政函文管理，不是自行決定。",
+      "條文明定尚有書面說明或補正程序。",
+      "正確：補正動作與通常期限相符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程施工查核補充規定；市府現行 114/09/05 府授研品字第1140269877號函修正，未以未另核實之起效日期命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程施工查核補充規定第 9 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000305"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4937",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4937,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜認定改善逾期的回函日",
+    "question": "臺中某工程改善通知設定期限，受查核單位已辦回函。僅依第十點第二項，行政上以什麼日期作為改善是否逾期的認定基準？",
+    "options": [
+      "承攬廠商拍下完工照日期",
+      "改善工項最後施工日",
+      "受查核單位回函日期",
+      "市府第一次到場查核日期"
+    ],
+    "answer": 2,
+    "solution": "第十點第二項把缺失改善逾期的認定基準固定為受查核單位回函日期。工地實際完成日、照片日期及原查核日仍可能用於勾稽事件，但用途不同，不能取代條文明列的文書日期作為這一項逾期認定的基準。",
+    "explanation": "第十點第二項把缺失改善逾期的認定基準固定為受查核單位回函日期。工地實際完成日、照片日期及原查核日仍可能用於勾稽事件，但用途不同，不能取代條文明列的文書日期作為這一項逾期認定的基準。",
+    "optionExplanations": [
+      "照片只是一項佐證。",
+      "施工日不是該條採認的文書節點。",
+      "正確：回函日期是明定基準。",
+      "第一次查核與改善期限認定並不相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程施工查核補充規定；市府現行 114/09/05 府授研品字第1140269877號函修正，未以未另核實之起效日期命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程施工查核補充規定第 10 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000305"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4938",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4938,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜丙等後立即查責",
+    "question": "臺中某工地收到施工查核紀錄，查核等級為丙等。依補充規定第十一點，受查核單位何時做何事？",
+    "options": [
+      "只調整施工日誌，無須檢討疏失",
+      "等年度績效考核才檢討，不處理個案廠商責任",
+      "接獲紀錄後立即檢討疏失責任，簽辦人員行政與廠商契約責任",
+      "先等工程驗收後再決定是否檢討"
+    ],
+    "answer": 2,
+    "solution": "第十一點把個案評定丙等與接獲紀錄後立即檢討連結，受查核單位需依相關作業辦法追究具體疏失，簽辦所屬人員的行政責任和廠商契約責任。這不是只等年終績效考核的作業，也不應把機關人員或廠商責任任一整類省略。",
+    "explanation": "第十一點把個案評定丙等與接獲紀錄後立即檢討連結，受查核單位需依相關作業辦法追究具體疏失，簽辦所屬人員的行政責任和廠商契約責任。這不是只等年終績效考核的作業，也不應把機關人員或廠商責任任一整類省略。",
+    "optionExplanations": [
+      "施工紀錄整理不是責任處置。",
+      "年度考核不能取代個案立即檢討。",
+      "正確：時點與兩類責任均符。",
+      "接獲紀錄即應辦，不待驗收。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程施工查核補充規定；市府現行 114/09/05 府授研品字第1140269877號函修正，未以未另核實之起效日期命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程施工查核補充規定第 11 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000305"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4939",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4939,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜監造責任與暫停服務費",
+    "question": "臺中一查核改善案確認有重大不實，疏失歸責監造單位監造不實。依補充規定第十二點處理，哪種款項得暫停給付至完成改善？",
+    "options": [
+      "後續其他無關工程的所有契約價金",
+      "承攬廠商工程估驗款",
+      "監造服務費用",
+      "受查核機關全體人員薪資"
+    ],
+    "answer": 2,
+    "solution": "第十二點按疏失歸責分別設定處置。監造不實可涉及派駐現場人員撤換、契約罰則及暫停給付監造服務費用；暫停工程估驗款則是承攬廠商的施工責任類型。題目已將責任歸給監造，不能沿用另一類的付款項目。",
+    "explanation": "第十二點按疏失歸責分別設定處置。監造不實可涉及派駐現場人員撤換、契約罰則及暫停給付監造服務費用；暫停工程估驗款則是承攬廠商的施工責任類型。題目已將責任歸給監造，不能沿用另一類的付款項目。",
+    "optionExplanations": [
+      "未涵蓋無關工程的價金。",
+      "工程估驗款是不同歸責類型。",
+      "正確：監造不實對應監造服務費。",
+      "機關人事責任與監造費付款不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程施工查核補充規定；市府現行 114/09/05 府授研品字第1140269877號函修正，未以未另核實之起效日期命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程施工查核補充規定第 12 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000305"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4940",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4940,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜同工程多重獎勵事由",
+    "question": "臺中一工程於同年度符合數款施工查核獎勵事由，並無另行懲處情形。依第十三點，年度獎勵應如何核辦？",
+    "options": [
+      "年度結束後擇優、擇一獎勵一次",
+      "每月擇一，但年度結算再重複辦",
+      "任一工程只要符合兩款便不予獎勵",
+      "符合數款就逐款累計獎勵"
+    ],
+    "answer": 0,
+    "solution": "第十三點末段規定獎勵於每年度結束後辦理一次，同時符合數款應擇優、擇一獎勵一次。另有同工程同時出現敘獎及懲處時不予獎勵的例外，但題設沒有這種情形，因此不是逐款累加，也不是因同年得獎項目多而全數排除。",
+    "explanation": "第十三點末段規定獎勵於每年度結束後辦理一次，同時符合數款應擇優、擇一獎勵一次。另有同工程同時出現敘獎及懲處時不予獎勵的例外，但題設沒有這種情形，因此不是逐款累加，也不是因同年得獎項目多而全數排除。",
+    "optionExplanations": [
+      "正確：應在年度結束後擇優只辦一次。",
+      "每月加年度的重複方式不符。",
+      "不予獎勵是同時有懲處的另一情形。",
+      "條文明定不得逐款累計。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程施工查核補充規定；市府現行 114/09/05 府授研品字第1140269877號函修正，未以未另核實之起效日期命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程施工查核補充規定第 13 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000305"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4941",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4941,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜同為優等的獎金級距",
+    "question": "臺中有兩件同為施工查核優等的工程，甲恰達查核金額，乙未達；其承辦或協辦人員均具領取資格。僅比較第十三點第一款，甲每人的得加發金額比乙多多少？",
+    "options": [
+      "新臺幣一萬元",
+      "新臺幣五千元",
+      "新臺幣二萬五千元",
+      "新臺幣一萬五千元"
+    ],
+    "answer": 1,
+    "solution": "第十三點第一款把優等工程分為達查核金額以上及未達兩組，承辦協辦人員得加發一萬五千元或一萬元。甲達等值屬第一組，故只問差額應用一萬五減一萬得五千，不是任一組單筆上限，也不是兩者相加。",
+    "explanation": "第十三點第一款把優等工程分為達查核金額以上及未達兩組，承辦協辦人員得加發一萬五千元或一萬元。甲達等值屬第一組，故只問差額應用一萬五減一萬得五千，不是任一組單筆上限，也不是兩者相加。",
+    "optionExplanations": [
+      "一萬元是乙組原金額。",
+      "正確：一萬五與一萬元相減得五千。",
+      "二萬五是合計不是差額。",
+      "一萬五是甲組原金額。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程施工查核補充規定；市府現行 114/09/05 府授研品字第1140269877號函修正，未以未另核實之起效日期命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程施工查核補充規定第 13 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000305"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4942",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4942,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜丙等案件兩項一般疏失",
+    "question": "臺中一工程施工查核評定為丙等，紀錄確有兩項屬補充規定第十四點第一款下列的情形，且無第二款的加重情形。依該點，何者正確？",
+    "options": [
+      "承辦人僅口頭提醒，不記申誡",
+      "承辦人記申誡二次，主管記一次",
+      "只有一目以上才處分，兩目反而不處分",
+      "承辦人記申誡一次"
+    ],
+    "answer": 3,
+    "solution": "第十四點第一款對評為丙等且查核紀錄有該款二目以上者，規定承辦人記申誡一次。題設恰有二目，納入至少兩目的條件，又明確沒有第二款加重事項，不能逕把承辦人兩次與直屬主管一次的另一種處分一起套用。",
+    "explanation": "第十四點第一款對評為丙等且查核紀錄有該款二目以上者，規定承辦人記申誡一次。題設恰有二目，納入至少兩目的條件，又明確沒有第二款加重事項，不能逕把承辦人兩次與直屬主管一次的另一種處分一起套用。",
+    "optionExplanations": [
+      "條文已規定具體申誡。",
+      "另外組合屬第二款情形。",
+      "至少兩目包含正好兩目。",
+      "正確：二目達第一款且無第二款適用，記申誡一次。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程施工查核補充規定；市府現行 114/09/05 府授研品字第1140269877號函修正，未以未另核實之起效日期命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程施工查核補充規定第 14 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000305"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4943",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4943,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜未訂品質缺失違約金條款",
+    "question": "臺中某公共建築工程送施工查核，工程契約缺少品質缺失懲罰性違約金相關條款。依第十五點第二項，小組如何處理？",
+    "options": [
+      "應列為查核缺失",
+      "直接由小組自行訂定並修改已簽契約，不列缺失",
+      "只要承攬商書面承諾即可不列缺失",
+      "沒有約定就視為查核合格"
+    ],
+    "answer": 0,
+    "solution": "第十五點前段是依契約辦理扣款的行政通知，後段另針對工程、設計監造、專案管理等契約缺少品質缺失懲罰性違約金相關規定時，明確要求查核小組列為缺失。條款缺漏不是免列的理由，也不授權查核小組逕改雙方已簽契約。",
+    "explanation": "第十五點前段是依契約辦理扣款的行政通知，後段另針對工程、設計監造、專案管理等契約缺少品質缺失懲罰性違約金相關規定時，明確要求查核小組列為缺失。條款缺漏不是免列的理由，也不授權查核小組逕改雙方已簽契約。",
+    "optionExplanations": [
+      "正確：欠契約相關條款是明列的查核缺失。",
+      "不應以自行改契約取代列為缺失。",
+      "廠商承諾不是契約相關規定本身。",
+      "沒有約定正會觸發本項列缺失。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程施工查核補充規定；市府現行 114/09/05 府授研品字第1140269877號函修正，未以未另核實之起效日期命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程施工查核補充規定第 15 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000305"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4944",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4944,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜專家出席費支應",
+    "question": "臺中市工程品質督導小組依要點聘請外部工程專家出席。依第三點，這類出席費得從哪一類費用支應？",
+    "options": [
+      "只可由該專家自行吸收",
+      "工程管理費或相關費用",
+      "只能自承攬廠商營運利潤扣除",
+      "只能從其他案件罰鍰按比例分配"
+    ],
+    "answer": 1,
+    "solution": "第三點在規定工程專家學者可以派聘兼任之後，另設出席費的支應來源，由工程管理費或相關費用支應。專家協助工程督導是機關工作的一環，不能因專家是外聘便推定費用由本人、承攬廠商利潤或其他案件的罰鍰支付。",
+    "explanation": "第三點在規定工程專家學者可以派聘兼任之後，另設出席費的支應來源，由工程管理費或相關費用支應。專家協助工程督導是機關工作的一環，不能因專家是外聘便推定費用由本人、承攬廠商利潤或其他案件的罰鍰支付。",
+    "optionExplanations": [
+      "外聘不表示依法要自行負擔。",
+      "正確：條文列出的費用來源正是此類。",
+      "廠商利潤不是第三點所列來源。",
+      "條文沒有從其他案件罰鍰分配的機制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程品質督導小組設置及考核作業要點；市府現行 107/08/06 府授研品字第1070185348號函修正；依市府現行文本作答，不另假定函頒以外的生效日。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程品質督導小組設置及考核作業要點第 3 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002825"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4945",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4945,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共工程督導與查核｜落後幅度等值的優先查核",
+    "question": "臺中市府已按一致口徑確認一項公共工程的施工進度落後恰百分之十，且沒有其他第二點優先事由。依補充規定，該幅度是否已達優先擇取查核的條件？",
+    "options": [
+      "未達，必須超過百分之十",
+      "已達，但僅限前次查核丙等工程",
+      "未達，最低必須落後百分之二十",
+      "已達，百分之十以上包括等值"
+    ],
+    "answer": 3,
+    "solution": "第二點第四款將施工進度落後百分之十以上列為獨立的優先擇取事由。題目已給算定的幅度正好十，以上包含邊界，不用再額外要求前次丙等或其他款事由；至於查核之後是否記責或處分，則需依法另行判斷。",
+    "explanation": "第二點第四款將施工進度落後百分之十以上列為獨立的優先擇取事由。題目已給算定的幅度正好十，以上包含邊界，不用再額外要求前次丙等或其他款事由；至於查核之後是否記責或處分，則需依法另行判斷。",
+    "optionExplanations": [
+      "誤讀為嚴格超過十。",
+      "丙等是另款而非附加條件。",
+      "二十非本款的優先擇取門檻。",
+      "正確：等於十已屬十以上。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府工程施工查核補充規定；市府現行 114/09/05 府授研品字第1140269877號函修正，未以未另核實之起效日期命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府工程施工查核補充規定第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000305"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4211",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4211,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜輪廓與截面幾何",
+    "question": "兩塊砂漿薄板的材料與網層數相同，一塊截面平坦，另一塊沿跨度形成縱向折槽。評估整體縱向抗彎差異，何者應優先由截面模型重新求得？",
+    "options": [
+      "材料相對中性軸的分布",
+      "砂漿材料的彈性模數",
+      "每個量測點的時間間隔",
+      "鋼網鋼絲的富餘長度"
+    ],
+    "answer": 0,
+    "solution": "縱向折槽改變截面面積在深度方向的分布，因此不能用平板的慣性矩直接代表槽形板。保持同一材料也不必改寫砂漿的材料彈性模數；變的是各片材所在位置與整體幾何剛度。",
+    "explanation": "縱向折槽改變截面面積在深度方向的分布，因此不能用平板的慣性矩直接代表槽形板。保持同一材料也不必改寫砂漿的材料彈性模數；變的是各片材所在位置與整體幾何剛度。",
+    "optionExplanations": [
+      "正確：折槽使部分面積離中性軸更遠或近",
+      "彈性模數是材料參數",
+      "採樣頻率與截面性質無關",
+      "與題設整體抗彎要比較的物理量不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4212",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4212,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜輪廓與截面幾何",
+    "question": "教學對照中，平板和槽板的砂漿均為每平方米展開面積二十公斤。每平方米水平投影中，槽板需要一點二五平方米展開砂漿面。槽板每平方米投影的砂漿質量是多少？",
+    "options": [
+      "四十五公斤",
+      "二十五公斤",
+      "五公斤",
+      "十六公斤"
+    ],
+    "answer": 1,
+    "solution": "荷載統計須先確認面積是展開面還是投影面。根據題設，每一平方米投影由一點二五平方米板材形成，兩者相乘得到該投影面積應分攤的砂漿質量；差額五公斤不是計算後的總質量。",
+    "explanation": "荷載統計須先確認面積是展開面還是投影面。根據題設，每一平方米投影由一點二五平方米板材形成，兩者相乘得到該投影面積應分攤的砂漿質量；差額五公斤不是計算後的總質量。",
+    "optionExplanations": [
+      "不應加上另一片假想平板",
+      "正確：展開面每平方米質量乘面積係數",
+      "這是相較平板的增量",
+      "逆用換算會縮小質量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4213",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4213,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜輪廓與截面幾何",
+    "question": "某假想截面以兩個等面積砂漿翼緣代表，彼此中心相距六十毫米；粗模忽略兩翼自身慣性矩。同面積翼緣改為相距九十毫米，翼緣合計慣性矩變為原來幾倍？",
+    "options": [
+      "四點五倍",
+      "三倍",
+      "一點五倍",
+      "二點二五倍"
+    ],
+    "answer": 3,
+    "solution": "兩翼面積相同且對稱，中性軸位於兩中心之間。各翼對截面慣性矩的主要貢獻依平行軸定理是面積乘離軸距離平方，所以比較前後距離比例的平方，而不是直接用深度比。",
+    "explanation": "兩翼面積相同且對稱，中性軸位於兩中心之間。各翼對截面慣性矩的主要貢獻依平行軸定理是面積乘離軸距離平方，所以比較前後距離比例的平方，而不是直接用深度比。",
+    "optionExplanations": [
+      "兩翼在前後都存在，不能多乘二",
+      "用線性比再乘翼緣數",
+      "少了離軸距平方",
+      "正確：各翼的離軸距增為一點五倍後平方"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4214",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4214,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜輪廓與截面幾何",
+    "question": "一系列槽板試驗調換網層數時，也同時改變邊梁深度。測得新組初始剛度上升。哪個說法最嚴謹？",
+    "options": [
+      "已證明完全是邊梁變深所致",
+      "已證明完全是網層增加所致",
+      "只證實這組合變更的試體初始剛度較高",
+      "可分別求出兩項因素各自貢獻"
+    ],
+    "answer": 2,
+    "solution": "邊梁深度改變整體截面，增加鋼網也可能改變反應。由於兩個因素在這筆對照同時變動，資料只能支持不同配置之間的總體差異，尚不能判定其中一項的獨立效應或彼此的交互作用。",
+    "explanation": "邊梁深度改變整體截面，增加鋼網也可能改變反應。由於兩個因素在這筆對照同時變動，資料只能支持不同配置之間的總體差異，尚不能判定其中一項的獨立效應或彼此的交互作用。",
+    "optionExplanations": [
+      "沒有固定網層數",
+      "沒有固定邊梁深度",
+      "正確：不超過組合試驗的證據",
+      "需要額外對照組"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4215",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4215,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜輪廓與截面幾何",
+    "question": "槽板的單位長度等效截面中，題設同材且忽略各薄片自身慣性矩：基片面積三十平方公分，重心在高度零；上部附片面積十五平方公分，重心在九公分。形心高度是多少？",
+    "options": [
+      "六公分",
+      "四點五公分",
+      "九公分",
+      "三公分"
+    ],
+    "answer": 3,
+    "solution": "整體截面形心應以各片面積加權，不是取深度的中點。上部附片只占總面積三分之一，故其高度只按此比例貢獻平均值；同一彈性材料的未裂線彈性理想化才能直接用此形心作中性軸。",
+    "explanation": "整體截面形心應以各片面積加權，不是取深度的中點。上部附片只占總面積三分之一，故其高度只按此比例貢獻平均值；同一彈性材料的未裂線彈性理想化才能直接用此形心作中性軸。",
+    "optionExplanations": [
+      "顛倒了兩片面積權重",
+      "兩片面積不等不能算術平均高度",
+      "只取上片位置",
+      "正確：十五乘九再除以四十五"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4216",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4216,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜輪廓與截面幾何",
+    "question": "試驗報告擬比較兩種輪廓的等質量效能；每公斤乾砂漿的質量效益以同跨度初始剛度除以乾砂漿質量。甲為九千牛頓每毫米與三十公斤，乙為十與四十公斤。判斷何者正確？",
+    "options": [
+      "不能由題設算出此特定指標",
+      "兩者在此特定質量指標相同",
+      "甲在此特定質量指標較高",
+      "乙在此特定質量指標較高"
+    ],
+    "answer": 2,
+    "solution": "絕對剛度較大並不必然表示每公斤剛度較大。按照指定分母，甲的比值為零點三，乙為零點二五；如果研究目標改成每公斤整塊板，還需把鋼網與其他構件質量納入分母。",
+    "explanation": "絕對剛度較大並不必然表示每公斤剛度較大。按照指定分母，甲的比值為零點三，乙為零點二五；如果研究目標改成每公斤整塊板，還需把鋼網與其他構件質量納入分母。",
+    "optionExplanations": [
+      "題設已給足兩項質量與剛度",
+      "兩組比值相差零點零五",
+      "正確：零點三高於零點二五",
+      "只比絕對剛度忽略分母"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4217",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4217,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜輪廓與截面幾何",
+    "question": "槽板受彎時想驗證是否可近似平截面，因此不以峰值荷載作證據。何種量測最直接？",
+    "options": [
+      "單條鋼網的外觀與出廠標籤",
+      "多個試體的砂漿抗壓平均值",
+      "板跨中同一高度的一組反力",
+      "同一截面多個高度的縱向應變"
+    ],
+    "answer": 3,
+    "solution": "平截面假設可用截面深度方向的縱向應變是否近似線性來檢視。因此要在同一截面不同高度比較縱向應變；反力可以驗證平衡，材料文件可以補充背景，但無法直接顯示應變分布。",
+    "explanation": "平截面假設可用截面深度方向的縱向應變是否近似線性來檢視。因此要在同一截面不同高度比較縱向應變；反力可以驗證平衡，材料文件可以補充背景，但無法直接顯示應變分布。",
+    "optionExplanations": [
+      "標籤不能驗證彎曲運動",
+      "材料平均不等於構件應變場",
+      "反力不能直接反推出應變線性",
+      "正確：同截面高度分布對應假設"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4218",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4218,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜輪廓與截面幾何",
+    "question": "槽形板中央底片的一處鋼網深度不變，但觀測到邊梁深度增加後中性軸往上移。若兩個模型曲率相同且底片均仍在中性軸下，該網縱向應變大小如何變？",
+    "options": [
+      "由網深未變得應變必為零",
+      "依離軸距離增加而變大",
+      "依離軸距離增加而變小",
+      "由曲率相同得應變必相同"
+    ],
+    "answer": 1,
+    "solution": "在線彈性平截面理想化中，指定點的應變等於曲率乘該點離中性軸的帶號距離。底片鋼網位置雖不動，中性軸上移使兩者間距增加；在曲率不變且同側的條件下，該處應變大小增加。",
+    "explanation": "在線彈性平截面理想化中，指定點的應變等於曲率乘該點離中性軸的帶號距離。底片鋼網位置雖不動，中性軸上移使兩者間距增加；在曲率不變且同側的條件下，該處應變大小增加。",
+    "optionExplanations": [
+      "鋼網不是中性軸位置",
+      "正確：以中性軸為基準比較距離",
+      "線性關係不是反比",
+      "仍要比較局部離軸距離"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4219",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4219,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜鋼絲網配置與材料辨識",
+    "question": "比較筋網方向對槽形砂漿屋面試件縱向彎曲的影響。針對同為兩層網的試件，哪項紀錄最能補足層數不足以表達的資訊？",
+    "options": [
+      "編號刻在哪一端的紀錄",
+      "試驗儀器操作員的工號",
+      "試體照片存檔的解析度",
+      "鋼絲沿主跨及橫跨的方向配置"
+    ],
+    "answer": 3,
+    "solution": "網層數只是鋼網片數，不能表示沿不同方向的鋼絲數量、間距或截面。縱向彎曲主要涉及縱向應變與縱向力，所以若只註記雙層而不標主跨對應的網向，難以解讀兩組試件的行為差異。",
+    "explanation": "網層數只是鋼網片數，不能表示沿不同方向的鋼絲數量、間距或截面。縱向彎曲主要涉及縱向應變與縱向力，所以若只註記雙層而不標主跨對應的網向，難以解讀兩組試件的行為差異。",
+    "optionExplanations": [
+      "編號方位不代表鋼絲方向",
+      "不提供方向性材料資料",
+      "照片解析度不是方向紀錄",
+      "正確：可確認加勁相對跨向的配置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4220",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4220,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜鋼絲網配置與材料辨識",
+    "question": "理想試體有效縱向鋼網有十二根直徑一毫米鋼絲，所有鋼絲承受相同應力。計算總縱向鋼面積應如何處理？",
+    "options": [
+      "以鋼網覆蓋砂漿的投影面積代表",
+      "以十二乘直徑一毫米的半圓面積",
+      "以十二乘直徑一毫米的單絲圓面積",
+      "以直徑十二毫米的一個圓面積代表"
+    ],
+    "answer": 2,
+    "solution": "鋼絲各自穿越同一截面，縱向鋼面積應把每根的真實圓形截面加總。不能把十二根鋼絲視為直徑直接相加的一根大絲，因圓形面積與直徑平方成正比；鋪設投影面也不是受軸力面積。",
+    "explanation": "鋼絲各自穿越同一截面，縱向鋼面積應把每根的真實圓形截面加總。不能把十二根鋼絲視為直徑直接相加的一根大絲，因圓形面積與直徑平方成正比；鋪設投影面也不是受軸力面積。",
+    "optionExplanations": [
+      "表面覆蓋面積不是截面",
+      "完整鋼絲不是半圓",
+      "正確：各根面積相加約九點四二平方毫米",
+      "直徑相加後平方會額外放大"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4221",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4221,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜鋼絲網配置與材料辨識",
+    "question": "假想槽板開裂後，研究者依題設以固定彎矩及內力臂近似平衡。內力臂由三十增至四十五毫米，維持同一彎矩所需縱向鋼網拉力約為原來多少？",
+    "options": [
+      "二分之三",
+      "三分之一",
+      "三分之二",
+      "保持原值"
+    ],
+    "answer": 2,
+    "solution": "在此近似下，鋼網合力與砂漿壓力形成內力偶，彎矩等於合力乘力臂。彎矩保持固定時，所需拉力與力臂成反比，比例為原力臂除以新力臂。這不是對真實試件強度的估算。",
+    "explanation": "在此近似下，鋼網合力與砂漿壓力形成內力偶，彎矩等於合力乘力臂。彎矩保持固定時，所需拉力與力臂成反比，比例為原力臂除以新力臂。這不是對真實試件強度的估算。",
+    "optionExplanations": [
+      "反轉分子與分母",
+      "力臂沒有增至三倍",
+      "正確：三十除以四十五",
+      "錯把彎矩不變當成拉力不變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4222",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4222,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜鋼絲網配置與材料辨識",
+    "question": "比較兩個有相同總縱向鋼面積的槽形試件，其中鋼網分別配置在底部與靠近理想中性軸。何者能合理判斷兩者未裂彈性抗彎是否相同？",
+    "options": [
+      "需同時納入鋼網所在高度與材料性質",
+      "只需確認兩件鋼網總面積相同",
+      "只需確認兩件砂漿的總重量相同",
+      "只需確認跨中測點位於同一位置"
+    ],
+    "answer": 0,
+    "solution": "在彈性彎曲分析中，各材位置影響其變形與對抗彎剛度的貢獻。縱向鋼網面積相同，不代表分布及離中性軸的距離相同；因此要連同各材模數與所在高度，在一致模型中比較。",
+    "explanation": "在彈性彎曲分析中，各材位置影響其變形與對抗彎剛度的貢獻。縱向鋼網面積相同，不代表分布及離中性軸的距離相同；因此要連同各材模數與所在高度，在一致模型中比較。",
+    "optionExplanations": [
+      "正確：面積不是唯一截面資訊",
+      "忽略離軸位置",
+      "總重量沒有分布資訊",
+      "測點一致不表示兩截面相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4223",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4223,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜鋼絲網配置與材料辨識",
+    "question": "四組槽形板平均初始剛度，薄邊梁一層網為六、薄兩層為七、深一層為八、深兩層為十一，單位均同。資料中加一層網的增量在深邊梁比薄邊梁大多少？",
+    "options": [
+      "兩個剛度單位",
+      "一個剛度單位",
+      "三個剛度單位",
+      "四個剛度單位"
+    ],
+    "answer": 0,
+    "solution": "先在相同梁深內做網層對照。薄邊梁組增加一個單位，深邊梁組增加三個單位，因此兩種深度下的增量差是兩個單位。這是對所列平均值的交互作用描述，不含統計顯著性推論。",
+    "explanation": "先在相同梁深內做網層對照。薄邊梁組增加一個單位，深邊梁組增加三個單位，因此兩種深度下的增量差是兩個單位。這是對所列平均值的交互作用描述，不含統計顯著性推論。",
+    "optionExplanations": [
+      "正確：三減一得到差中之差",
+      "只讀薄組增量",
+      "只讀深組增量",
+      "兩個增量不取和"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4224",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4224,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜鋼絲網配置與材料辨識",
+    "question": "兩組同形槽板採用不同鋼絲直徑，但同時調整間距，讓單位寬度的縱向鋼截面面積相同。在第一次出現砂漿裂紋之前，可僅依此認定兩板表面應變分布完全相同嗎？",
+    "options": [
+      "不能，因相同總面積必然導致不同曲線",
+      "不能，尚需網位置、材料及邊界等資料",
+      "能，只要跨中位移能以毫米讀出",
+      "能，縱向總鋼面積已定義全部應變"
+    ],
+    "answer": 1,
+    "solution": "鋼截面面積等效是單項材料計量的結果，並未確認各網的高度、砂漿性質或支承條件。資料不足以保證構件應變相同，但也不能僅憑改變鋼絲直徑就斷言整條曲線必有差異。",
+    "explanation": "鋼截面面積等效是單項材料計量的結果，並未確認各網的高度、砂漿性質或支承條件。資料不足以保證構件應變相同，但也不能僅憑改變鋼絲直徑就斷言整條曲線必有差異。",
+    "optionExplanations": [
+      "不必然不同",
+      "正確：控制項尚不完整",
+      "相同單位不消除模型差異",
+      "只把一項參數當充分條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4225",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4225,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜鋼絲網配置與材料辨識",
+    "question": "同一試件跨中底面應變片兩支並列，起始低荷載區彼此吻合；之後只有一支出現突增，但同步相片顯示其標距內出現一條可見裂紋。下一步如何解讀較合理？",
+    "options": [
+      "將突增視為包含局部裂縫開口的讀值",
+      "把兩支的初始吻合解讀為峰值也必相同",
+      "僅取突增讀值當成完整板的任何點應變",
+      "把突增平均分配到整片槽板截面"
+    ],
+    "answer": 0,
+    "solution": "當裂縫穿越標距，量到的伸長可能含裂縫開口以及裂縫兩側的材料變形。單支讀值仍有資訊，但不能視為均勻材料應變或整塊板所有位置的代表；宜與鄰點和同步影像對照。",
+    "explanation": "當裂縫穿越標距，量到的伸長可能含裂縫開口以及裂縫兩側的材料變形。單支讀值仍有資訊，但不能視為均勻材料應變或整塊板所有位置的代表；宜與鄰點和同步影像對照。",
+    "optionExplanations": [
+      "正確：局部開口會進入量測區段",
+      "起始吻合不保證之後相同",
+      "單點不代表全板",
+      "不能把局部分佈攤成全截面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4226",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4226,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜鋼絲網配置與材料辨識",
+    "question": "同一批薄槽板，想同時區分砂漿開裂前剛度與裂後鋼網參與。哪種報告方式適當？",
+    "options": [
+      "只報各板最終峰值取代整條曲線",
+      "一律以原點至最後記錄點作直線",
+      "只報網層數並省略載重與位移",
+      "分開註明兩段載重區間與曲線斜率"
+    ],
+    "answer": 3,
+    "solution": "裂前及裂後的載重位移關係可能有不同斜率，而試驗也可能使用不同的區間定義。分段記錄區間與斜率，並同時交代裂紋觀察，能保留哪些變化出現在裂前、哪些出現在裂後的資訊。",
+    "explanation": "裂前及裂後的載重位移關係可能有不同斜率，而試驗也可能使用不同的區間定義。分段記錄區間與斜率，並同時交代裂紋觀察，能保留哪些變化出現在裂前、哪些出現在裂後的資訊。",
+    "optionExplanations": [
+      "峰值不能代替兩段剛度",
+      "跨越兩段會掩蓋差異",
+      "網量不等於曲線量測",
+      "正確：保留兩段的反應與定義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4227",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4227,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜荷載布置與數值驗證",
+    "question": "一片假想槽形屋面板的高度量測分為中線、左右凸起邊肢。已知載重條只接觸兩邊肢，跨中底片與載重條有明顯空隙。若模型要先重現載荷施加位置，應將分布荷載設定在哪裡？",
+    "options": [
+      "均勻分布於全部槽形表面",
+      "改分配在兩端的支承線上",
+      "分配在兩個實際接觸的邊肢",
+      "僅分配在有空隙的中央底片"
+    ],
+    "answer": 2,
+    "solution": "施力區要依試驗中載重裝置與試體的接觸位置建立。中央底片雖然會隨整體變形，卻未直接接受此載重條的接觸力。若改為全表面載入或把力放到支承線，會改變力傳遞路徑，不再重現這個試驗。",
+    "explanation": "施力區要依試驗中載重裝置與試體的接觸位置建立。中央底片雖然會隨整體變形，卻未直接接受此載重條的接觸力。若改為全表面載入或把力放到支承線，會改變力傳遞路徑，不再重現這個試驗。",
+    "optionExplanations": [
+      "全表面不是實際載入區",
+      "支承線是反力邊界",
+      "正確：兩邊肢是真正的施力界面",
+      "有空隙不傳此接觸壓力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4228",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4228,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜荷載布置與數值驗證",
+    "question": "槽板試驗由橫向連續分載條施力；模型則把同一總載重放在中部單點。兩者支反力合計相同。為什麼跨向撓度仍不一定相同？",
+    "options": [
+      "由支反力合計相同可確定各點位移相同",
+      "因總載重相同，必為砂漿彈性模數改變",
+      "橫斷面中的載重分布和局部變形未必相同",
+      "只要跨中位置相同就不必比較施力方式"
+    ],
+    "answer": 2,
+    "solution": "總反力與總荷載相等主要用來檢查整體平衡，不能表明荷載在槽板寬度上如何進入各肢。分載條與單點可能造成不同的局部彎曲與載重分布；應先使載入區域及測點對應後再比對撓度。",
+    "explanation": "總反力與總荷載相等主要用來檢查整體平衡，不能表明荷載在槽板寬度上如何進入各肢。分載條與單點可能造成不同的局部彎曲與載重分布；應先使載入區域及測點對應後再比對撓度。",
+    "optionExplanations": [
+      "平衡不決定位移場",
+      "沒有排除載入模型之差",
+      "正確：局部載入條件仍須一致",
+      "位置一致不代表分布一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4229",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4229,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜荷載布置與數值驗證",
+    "question": "兩個彈性槽板模型，對同一筆跨中力，跨中相對撓度皆四毫米；第一模型兩側同高度槽肢位移均四，第二模型同位置讀值二與六毫米。可得何判斷？",
+    "options": [
+      "兩模型吻合單點值，但槽肢位移對稱性不同",
+      "第二模型的槽肢平均位移只有兩毫米",
+      "第一模型比第二更不對稱",
+      "兩模型的變形場相同，因中央讀值相同"
+    ],
+    "answer": 0,
+    "solution": "跨中位移相同不能代表整個板的變形形狀相同。第一組對稱點位移差為零，第二組相差四毫米；即使兩側平均位移同為四毫米，兩側相對滑移或槽肢差動仍需在多點輸出中驗證。",
+    "explanation": "跨中位移相同不能代表整個板的變形形狀相同。第一組對稱點位移差為零，第二組相差四毫米；即使兩側平均位移同為四毫米，兩側相對滑移或槽肢差動仍需在多點輸出中驗證。",
+    "optionExplanations": [
+      "正確：單點與對稱性是不同驗證量",
+      "二和六的平均是四",
+      "第一組兩側讀值一樣",
+      "對稱點位移已不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4230",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4230,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜荷載布置與數值驗證",
+    "question": "以槽板試驗校正模型的彈性材料參數後，將同一試件、同一載重區間的跨中撓度重繪，模型與試驗吻合。此步驟是什麼？",
+    "options": [
+      "未使用任何資料的外部驗證",
+      "同一資料上的擬合查核",
+      "可證所有屋板模型精準",
+      "另一試體上的獨立驗證"
+    ],
+    "answer": 1,
+    "solution": "若模型參數已用這筆試驗同區間調整，再和同一資料比對只能檢查擬合表現。要談獨立預測，應另評估未參與調參的試件或獨立觀測資料，不能因曲線重疊就推定適用所有試體。",
+    "explanation": "若模型參數已用這筆試驗同區間調整，再和同一資料比對只能檢查擬合表現。要談獨立預測，應另評估未參與調參的試件或獨立觀測資料，不能因曲線重疊就推定適用所有試體。",
+    "optionExplanations": [
+      "已用這筆試驗校正",
+      "正確：驗證資料與校正資料相同",
+      "單一對照不能推及其他模型",
+      "尚未增加另一試體"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4231",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4231,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜荷載布置與數值驗證",
+    "question": "簡化假想槽板模型在相鄰三種網格對同一載重的跨中撓度結果為七點二、七點零五及七點零一毫米。要如何判讀？",
+    "options": [
+      "證實之後精細網格結果完全相同",
+      "證實任一局部砂漿應力均已收斂",
+      "證實模型與獨立物理試驗必吻合",
+      "支持該輸出對此範圍網格已趨穩"
+    ],
+    "answer": 3,
+    "solution": "三個離散結果在細化時變化逐步縮小，可以支持跨中撓度這個量在所驗範圍趨穩。但不同物理量對網格可能有不同敏感度；數值離散穩定與物理模型能否重現試驗，也必須分別檢查。",
+    "explanation": "三個離散結果在細化時變化逐步縮小，可以支持跨中撓度這個量在所驗範圍趨穩。但不同物理量對網格可能有不同敏感度；數值離散穩定與物理模型能否重現試驗，也必須分別檢查。",
+    "optionExplanations": [
+      "趨穩不等於後續數值完全一致",
+      "沒有提供局部應力結果",
+      "收斂與物理驗證不同",
+      "正確：結論限於受檢輸出及網格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4232",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4232,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜荷載布置與數值驗證",
+    "question": "簡化槽形試體將中央盤及左右邊肢等效為三條平行縱梁。某對稱橫載重條的平移拘束令三梁下撓相同，剛度比左、中央、右為三比二比三。施加十六千牛頓時，中央梁分到多少力？",
+    "options": [
+      "八千牛頓",
+      "四千牛頓",
+      "兩千牛頓",
+      "六千牛頓"
+    ],
+    "answer": 1,
+    "solution": "三條等效縱梁在該位置有共同位移，線彈性下各自的力隨各自剛度成比例。按總剛度比例，中央梁占八分之二，因此取總力的四分之一。若載重條沒有使三梁等位移，則不能直接用這個分配。",
+    "explanation": "三條等效縱梁在該位置有共同位移，線彈性下各自的力隨各自剛度成比例。按總剛度比例，中央梁占八分之二，因此取總力的四分之一。若載重條沒有使三梁等位移，則不能直接用這個分配。",
+    "optionExplanations": [
+      "不是將總力直接對半",
+      "正確：中央比值二除以總和八",
+      "兩是比例項，不是力",
+      "這是單邊肢的分量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4233",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4233,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜荷載布置與數值驗證",
+    "question": "研究者比較一塊槽形屋面試體的實測與有限元素撓度，接著在模型中將支承改成其他形式。報告對改變後的數值應如何標示？",
+    "options": [
+      "已證實的現場通用量測結果",
+      "未經該支承實測驗證的參數比較",
+      "可取代該類支承全部法定查核",
+      "原有試驗直接量得的第二套反應"
+    ],
+    "answer": 1,
+    "solution": "模型可用來研究假設改變所造成的影響，但模型改變之後的輸出不會變成實測。若新支承沒有對應的物理資料，須清楚標註為參數研究，並不要把它當成支承型式已經通過驗證。",
+    "explanation": "模型可用來研究假設改變所造成的影響，但模型改變之後的輸出不會變成實測。若新支承沒有對應的物理資料，須清楚標註為參數研究，並不要把它當成支承型式已經通過驗證。",
+    "optionExplanations": [
+      "沒有足夠實物證據",
+      "正確：區分參數結果與實測",
+      "數值測試不等於法定查核",
+      "沒有新支承的實驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4234",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4234,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼絲網砂漿槽形屋板｜荷載布置與數值驗證",
+    "question": "教學報告以同一荷載下實測撓度五毫米作參考。模型一預測四點五毫米，模型二預測五點五毫米；定義殘差為預測減實測。何者正確？",
+    "options": [
+      "兩者絕對誤差相同，殘差方向相反",
+      "模型一的絕對誤差較小",
+      "模型二的絕對誤差較小",
+      "兩模型的帶號殘差都是正值"
+    ],
+    "answer": 0,
+    "solution": "由預測值減去同一實測值，第一個模型得到負零點五毫米，第二個得到正零點五毫米。兩者偏離實測的大小一樣，但分別低估和高估；單一力級的相同誤差不代表整條曲線同樣準確。",
+    "explanation": "由預測值減去同一實測值，第一個模型得到負零點五毫米，第二個得到正零點五毫米。兩者偏離實測的大小一樣，但分別低估和高估；單一力級的相同誤差不代表整條曲線同樣準確。",
+    "optionExplanations": [
+      "正確：同距但分居參考值兩側",
+      "只是低估，差值大小未較小",
+      "只是高估，差值大小未較小",
+      "較低預測會給負號"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "鋼絲網砂漿槽形板試驗與有限元素分析（作者公開全文；DOI 10.1016/j.jestch.2015.05.008）",
+        "url": "https://www.researchgate.net/publication/278742763_Investigation_of_ferrocement_channels_using_experimental_and_finite_element_analysis"
+      },
+      {
+        "title": "鋼絲網砂漿屋面板彎曲試驗：網層數、截面及邊梁深度",
+        "url": "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/85/15897"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
