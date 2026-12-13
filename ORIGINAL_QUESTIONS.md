@@ -69,3 +69,5 @@ node scripts/check_original.cjs
 第 261 批起使用第十七補充卷 `data/original-supplement-17.json`，從 14,041 題接續。
 
 第 265 批起使用第十八補充卷 `data/original-supplement-18.json`，從 14,441 題接續；第十七卷固定於 .264。
+
+第 269 批起使用第十九補充卷 `data/original-supplement-19.json`，從 14,841 題接續；第十八卷固定於 .268。
