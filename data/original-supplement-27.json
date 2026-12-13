@@ -7494,5 +7494,3801 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5084",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5084,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外窗鑄石窗飾｜背牆分縫對位",
+    "question": "有窗頂飾件的粉刷牆上，砌塊背牆已設一道排定保留的伸縮縫。立面樣板打算以完整粉刷面直接跨過。照 Forticrete IG10 哪種處理符合施工圖核對？",
+    "options": [
+      "只在完成面補一條顏色線",
+      "讓背牆伸縮縫延續至粉刷面",
+      "把原背牆縫當成表面施工縫",
+      "以連續粉刷遮住後另刷底漆"
+    ],
+    "answer": 1,
+    "solution": "原廠在粉刷砌築基層的通則提醒，砌塊層的移動接縫應持續貫通至粉刷面。若為求外表連續直接跨越，背牆位移可能轉成粉刷層應變及開裂。檢核時先疊合基層分縫與立面收邊圖，而不只查看色澤。",
+    "explanation": "原廠在粉刷砌築基層的通則提醒，砌塊層的移動接縫應持續貫通至粉刷面。若為求外表連續直接跨越，背牆位移可能轉成粉刷層應變及開裂。檢核時先疊合基層分縫與立面收邊圖，而不只查看色澤。",
+    "optionExplanations": [
+      "著色不保留縫的變形能力",
+      "正確：延續實際位移界面",
+      "把移動縫誤當工序分界",
+      "塗裝不能取代伸縮界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forticrete：粉刷立面鑄石窗檯及窗頂工序 IG10",
+        "url": "https://assets.ctfassets.net/eta2vegx3yuv/5qck6qPQSKYvzGJvUGJiZB/15f052803c19b959719179a7867cf858/IG10.1-cast-stone-decorative-cills-heads-in-rendered-buildings.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5085",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5085,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：窗檯端部形態",
+    "question": "同樣稱為 Forticrete 鑄石窗檯，現場有一件擬落於兩側現成窗洞轉折之間，不讓檯端延到兩旁砌體。辨認哪一型其原始幾何最符合？",
+    "options": [
+      "只比外露材色，不必辨認端頭截面",
+      "選 Slip 型，窗檯置於兩側窗洞轉折之間",
+      "選 Stooled 型，兩端伸入兩旁砌體",
+      "兩款都要求伸入同一距離，不需比對"
+    ],
+    "answer": 1,
+    "solution": "原廠比較圖將 Slip 型置在窗洞兩側轉折之間，而 Stooled 型有外延端部形成不同的側面組合。兩者都可屬鑄石窗檯，但不能由正面花色或大概的開口長度推斷轉折是否相容；應按實際端部輪廓核樣。",
+    "explanation": "原廠比較圖將 Slip 型置在窗洞兩側轉折之間，而 Stooled 型有外延端部形成不同的側面組合。兩者都可屬鑄石窗檯，但不能由正面花色或大概的開口長度推斷轉折是否相容；應按實際端部輪廓核樣。",
+    "optionExplanations": [
+      "材色不決定端部是否會相撞",
+      "正確：位置與 Slip 型原廠幾何相符",
+      "是另一款伸到兩側的外形",
+      "兩款端部關係明顯不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forticrete：Slip 鑄石窗檯工序 IG1",
+        "url": "https://assets.ctfassets.net/eta2vegx3yuv/6Ar2iF30yrllUh8x6vKzmJ/803c49193d5327c5ec03f000b307ae4f/IG1-cast-stone-slip-cill-detail.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5086",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5086,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：粉刷完成面突距",
+    "question": "Forticrete 粉刷型 Slip 窗檯前緣已依砌塊面外推 75 毫米；本案粉刷厚 25 毫米。只按垂直面名目差，完成面的前緣露出多少？",
+    "options": [
+      "二十五毫米",
+      "一百毫米",
+      "七十五毫米",
+      "五十毫米"
+    ],
+    "answer": 3,
+    "solution": "砌塊面是施工時的基準；粉刷完成面向外移二十五毫米，因此同一固定前緣相對完成面只剩七十五減二十五，等於五十毫米。量測基準圖應記明是粗砌面或完成面，不能把原廠兩項同件尺寸相互替代。",
+    "explanation": "砌塊面是施工時的基準；粉刷完成面向外移二十五毫米，因此同一固定前緣相對完成面只剩七十五減二十五，等於五十毫米。量測基準圖應記明是粗砌面或完成面，不能把原廠兩項同件尺寸相互替代。",
+    "optionExplanations": [
+      "這是粉刷本身的厚度",
+      "加法方向把完成面算得更後退",
+      "原始砌塊面基準而非完成面",
+      "正確：扣去飾面外移後的有效突出"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forticrete：粉刷立面鑄石窗檯及窗頂工序 IG10",
+        "url": "https://assets.ctfassets.net/eta2vegx3yuv/5qck6qPQSKYvzGJvUGJiZB/15f052803c19b959719179a7867cf858/IG10.1-cast-stone-decorative-cills-heads-in-rendered-buildings.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5087",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5087,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：單件供貨門檻",
+    "question": "Forticrete Stooled 窗檯在所選高度的單件供應上限為 1547 毫米。清單包含 1490、1547 與 1570 毫米各一件。只查單件供貨上限，應如何填報？",
+    "options": [
+      "只有一四九零毫米可列為單件，另外兩件皆超界",
+      "前兩件可按長度討論單件，末件須查分段",
+      "三件都可按單件供應，不必核對窗檯型號",
+      "只有一五七零毫米可列為單件，前兩件須分段"
+    ],
+    "answer": 1,
+    "solution": "廠家把單件可供長度說成最高一千五百四十七毫米，且依具體高度而定。本題已鎖定該高度的上限，因此小於與恰等於上限者沒有超尺，較長者要按原廠分段詳圖再查；這不是對各高度一律保證。",
+    "explanation": "廠家把單件可供長度說成最高一千五百四十七毫米，且依具體高度而定。本題已鎖定該高度的上限，因此小於與恰等於上限者沒有超尺，較長者要按原廠分段詳圖再查；這不是對各高度一律保證。",
+    "optionExplanations": [
+      "誤把恰達上限視作超過",
+      "正確：正確處理上限等號及超長分段",
+      "最後一件超過已知上限",
+      "把尺寸大小與適用方向相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forticrete：Stooled 鑄石窗檯工序 IG2",
+        "url": "https://assets.ctfassets.net/eta2vegx3yuv/6RAspydQ7C51fGRr2HorXU/ffb3e0e7c944f7f2ad43fe269d5921d8/IG2-cast-stone-stooled-cill-detail.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5088",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5088,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：端座間保持淨空",
+    "question": "Forticrete 單件 Stooled 窗檯樣板，班組想在兩端座之間，把承水托盤上方以砂漿填滿，理由是肉眼看更紮實。按工序查驗怎麼判定？",
+    "options": [
+      "中間區保留自由空帶，砂漿床只按詳圖做於兩端座",
+      "上下兩面都要以剛性砂漿滿填，提高外觀整齊",
+      "只填中間，不必維持圖示兩端座的砂漿床",
+      "只在窗檯正面填一窄條封住視線，不查背側"
+    ],
+    "answer": 0,
+    "solution": "原廠單件 Stooled 詳圖將兩端有砂漿床的端座和兩端之間的自由區分開，明列中段托盤上方不得填砂漿。不能因為空隙看起來不像完成品，就把特意保留的界面填死；尚未遮蔽時應核對兩處實際做法。",
+    "explanation": "原廠單件 Stooled 詳圖將兩端有砂漿床的端座和兩端之間的自由區分開，明列中段托盤上方不得填砂漿。不能因為空隙看起來不像完成品，就把特意保留的界面填死；尚未遮蔽時應核對兩處實際做法。",
+    "optionExplanations": [
+      "正確：中段留空並維持兩端座的詳圖條件",
+      "滿填會侵入原廠要求的空帶",
+      "取消端座位置不符合核定詳圖",
+      "正面封條不能證明中段仍自由"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forticrete：Stooled 鑄石窗檯工序 IG2",
+        "url": "https://assets.ctfassets.net/eta2vegx3yuv/6RAspydQ7C51fGRr2HorXU/ffb3e0e7c944f7f2ad43fe269d5921d8/IG2-cast-stone-stooled-cill-detail.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5089",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5089,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：端縫材料分工",
+    "question": "Forticrete Slip 窗檯足尺樣板，端縫與兩旁砌體同色，但一邊用剛性勾縫砂漿卡死。依原廠端縫細節優先改哪一項？",
+    "options": [
+      "只在剛性砂漿外塗一層同色薄膜",
+      "用相容背襯與柔性封縫，顏色再配周邊",
+      "只維持顏色相同，剛性端縫仍可照留",
+      "把窗檯端縫與兩邊一起灌成無縫"
+    ],
+    "answer": 1,
+    "solution": "原廠要求 Slip 端縫可容納相對移動，建議背襯與同色柔性封材，並點明剛性勾縫會限制移動。驗收應將材料行為和顏色分成兩個條件；有相同顏色不能補償實際接縫已改成固定連接。",
+    "explanation": "原廠要求 Slip 端縫可容納相對移動，建議背襯與同色柔性封材，並點明剛性勾縫會限制移動。驗收應將材料行為和顏色分成兩個條件；有相同顏色不能補償實際接縫已改成固定連接。",
+    "optionExplanations": [
+      "表面薄層不會解除內部剛性拘束",
+      "正確：同時回到可移動界面及顏色要求",
+      "顏色接近不證明端縫有活動能力",
+      "灌死端縫消除原應保留自由度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forticrete：Slip 鑄石窗檯工序 IG1",
+        "url": "https://assets.ctfassets.net/eta2vegx3yuv/6Ar2iF30yrllUh8x6vKzmJ/803c49193d5327c5ec03f000b307ae4f/IG1-cast-stone-slip-cill-detail.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5090",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5090,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：不同窗檯端邊預留",
+    "question": "同一粉刷牆段用 Forticrete IG10：甲為 Slip 窗檯，乙為標準 Stooled 窗檯。按原廠砌塊放樣，每端應怎樣在圖上分開標？",
+    "options": [
+      "甲十毫米，乙五毫米",
+      "甲乙均十毫米",
+      "甲乙均五毫米",
+      "甲五毫米，乙十毫米"
+    ],
+    "answer": 3,
+    "solution": "這份粉刷立面指南按窗檯不同形制列出兩套放樣數值，標準 Slip 每端五毫米，標準 Stooled 每端十毫米。核對材料清單時首先確認品項，不能把相似外觀的兩個件套用一份同值端縫詳圖。",
+    "explanation": "這份粉刷立面指南按窗檯不同形制列出兩套放樣數值，標準 Slip 每端五毫米，標準 Stooled 每端十毫米。核對材料清單時首先確認品項，不能把相似外觀的兩個件套用一份同值端縫詳圖。",
+    "optionExplanations": [
+      "將兩個值交換到另一款",
+      "將較大的端預留錯套在 Slip",
+      "漏掉標準 Stooled 的十毫米",
+      "正確：兩款端縫與對應型式正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forticrete：粉刷立面鑄石窗檯及窗頂工序 IG10",
+        "url": "https://assets.ctfassets.net/eta2vegx3yuv/5qck6qPQSKYvzGJvUGJiZB/15f052803c19b959719179a7867cf858/IG10.1-cast-stone-decorative-cills-heads-in-rendered-buildings.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5091",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5091,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：承影線定位",
+    "question": "有一樘試作已核定在外牆砌塊面裝 Forticrete 裝飾窗頂。上端獨立承件圖已核定；室外立面審查只問原廠 IG10 所列裝飾窗頂相對周邊砌塊面的前推量。哪個數值？",
+    "options": [
+      "二十五毫米",
+      "五十毫米",
+      "十毫米",
+      "七十五毫米"
+    ],
+    "answer": 0,
+    "solution": "IG10 的裝飾窗頂段說明正面相對周邊砌塊要突出二十五毫米。此處不是查窗檯滴水突出量，也不是兩端周縫大小。要先把量測基準與要讀取的零件位置說清楚，才不會把同冊其他構件的尺寸抄過來。",
+    "explanation": "IG10 的裝飾窗頂段說明正面相對周邊砌塊要突出二十五毫米。此處不是查窗檯滴水突出量，也不是兩端周縫大小。要先把量測基準與要讀取的零件位置說清楚，才不會把同冊其他構件的尺寸抄過來。",
+    "optionExplanations": [
+      "正確：對應窗頂與粗砌塊面的前推指示",
+      "此數值混入部分窗檯完成面資料",
+      "此數值用在另處端縫而非正面前推",
+      "此數值混入窗檯粗面突出值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forticrete：粉刷立面鑄石窗檯及窗頂工序 IG10",
+        "url": "https://assets.ctfassets.net/eta2vegx3yuv/5qck6qPQSKYvzGJvUGJiZB/15f052803c19b959719179a7867cf858/IG10.1-cast-stone-decorative-cills-heads-in-rendered-buildings.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5092",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5092,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外窗鑄石窗飾｜洞口側面粉刷厚度",
+    "question": "Forticrete IG10 以立面粉刷最多名目 25 毫米、窗洞側面 15 毫米作為一般選配基準。本案立面 24 毫米，窗洞側面 17 毫米。應怎樣填樣板核對？",
+    "options": [
+      "把兩處厚度相加與二十五比較",
+      "只有外立面超過名目基準",
+      "兩處都落在各自標準厚度內",
+      "只有洞側超過基準，應另查配合"
+    ],
+    "answer": 3,
+    "solution": "立面與窗洞折入的側面是兩個不同的配合厚度。二十四未超過立面二十五，十七則超過側面十五的名目值，故應另核窗洞折角及鑄石收口的適配。這是該原廠安裝指引的選配條件，不是通用法規。",
+    "explanation": "立面與窗洞折入的側面是兩個不同的配合厚度。二十四未超過立面二十五，十七則超過側面十五的名目值，故應另核窗洞折角及鑄石收口的適配。這是該原廠安裝指引的選配條件，不是通用法規。",
+    "optionExplanations": [
+      "不同平面的厚度不作合計",
+      "二十四不超過二十五",
+      "十七超過窗洞側面值",
+      "正確：要逐位置對應各自尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forticrete：粉刷立面鑄石窗檯及窗頂工序 IG10",
+        "url": "https://assets.ctfassets.net/eta2vegx3yuv/5qck6qPQSKYvzGJvUGJiZB/15f052803c19b959719179a7867cf858/IG10.1-cast-stone-decorative-cills-heads-in-rendered-buildings.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5093",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5093,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：兩側黏結不是三面",
+    "question": "鑄石窗頂飾條一處核准用柔性接縫，施工者在縫底背襯添膠，將兩側及縫底都黏死。按 CSI 43，如何查驗？",
+    "options": [
+      "封縫僅黏著平行兩側，泡棉背襯不應黏住",
+      "只要表面平順，黏在何處不影響功能",
+      "改成只黏背襯，左右鑄石側壁可完全離開",
+      "兩側與縫底三面黏住，有助伸縮全部開放"
+    ],
+    "answer": 0,
+    "solution": "CSI把背襯與密封材兩側的黏附關係分開，背襯提供背部位置但不應變成第三黏面。兩條平行黏附面才能保持設計的接縫變形情況。表面看起來連續，沒有辦法代替施工時對截面和背襯狀態的見證。",
+    "explanation": "CSI把背襯與密封材兩側的黏附關係分開，背襯提供背部位置但不應變成第三黏面。兩條平行黏附面才能保持設計的接縫變形情況。表面看起來連續，沒有辦法代替施工時對截面和背襯狀態的見證。",
+    "optionExplanations": [
+      "正確：符合兩側黏附且不黏背襯要求",
+      "表面外觀不證明縫背正確",
+      "漏掉密封材對實體界面的雙側附著",
+      "三面拘束不是原廠公告的構造"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cast Stone Institute：接縫材料技術公告 43",
+        "url": "https://caststone.org/s/Sealant-Joints-Technical-Bulletin-43-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5094",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5094,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：背襯設定深度標高",
+    "question": "某窗套柔性直縫寬 11 毫米。按 CSI 43 指引，背襯從外露面往內的參考置入深度大致為多少？本題問背襯，不問封材本體尺寸。",
+    "options": [
+      "約零毫米",
+      "約二十二毫米",
+      "約十一毫米",
+      "約五點五毫米"
+    ],
+    "answer": 2,
+    "solution": "技術公告把泡棉棒的置入深度說成大約等於接縫寬。題目的十一毫米是可見口寬，答的是該說明的背襯概略位置，而不是把它當成所有密封材厚度的產品規則。專案仍要核對該封材的適用剖面。",
+    "explanation": "技術公告把泡棉棒的置入深度說成大約等於接縫寬。題目的十一毫米是可見口寬，答的是該說明的背襯概略位置，而不是把它當成所有密封材厚度的產品規則。專案仍要核對該封材的適用剖面。",
+    "optionExplanations": [
+      "將背襯置在表面，不符公告指引",
+      "將背襯位置算成縫寬兩倍",
+      "正確：等於縫寬的近似位置",
+      "這是寬度的一半"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cast Stone Institute：接縫材料技術公告 43",
+        "url": "https://caststone.org/s/Sealant-Joints-Technical-Bulletin-43-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5095",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5095,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：外觀像砂漿的柔縫",
+    "question": "核定鑄石外窗套凸紋周圍必須保持柔性，但立面希望視覺近似砂漿勾縫。按 CSI 43，應在樣板上測試哪條方向？",
+    "options": [
+      "在飾面把縫做成金屬實線，顏色一致即允許",
+      "先堵死接縫深處，外露面抹成相同色",
+      "選可用於指定界面的含砂質感封材，不改為剛性勾縫",
+      "將整道改成有細砂的剛性砂漿，視同柔性"
+    ],
+    "answer": 2,
+    "solution": "技術公告允許以帶砂質感的柔性封材取得類似傳統砂漿的視覺，因此可以保留已核准的接縫行為而不改掉實際材性。樣板要一併比對雙面附著與表面紋理，不應以色澤相似就接受剛性填死縫腔。",
+    "explanation": "技術公告允許以帶砂質感的柔性封材取得類似傳統砂漿的視覺，因此可以保留已核准的接縫行為而不改掉實際材性。樣板要一併比對雙面附著與表面紋理，不應以色澤相似就接受剛性填死縫腔。",
+    "optionExplanations": [
+      "金屬色不等於指定接縫性能",
+      "深處堵塞會改變原有介面",
+      "正確：按原文保留柔性並調整表面觀感",
+      "含砂名稱不使硬砂漿具柔縫性能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cast Stone Institute：接縫材料技術公告 43",
+        "url": "https://caststone.org/s/Sealant-Joints-Technical-Bulletin-43-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5096",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5096,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：修補前完成面封護時點",
+    "question": "鑄石外窗套仍有局部色差須送審且有施工粉塵。承商計畫先做全牆防潑水處理，再回來清理和檢查。依 CSI 範本哪個安排適合？",
+    "options": [
+      "先修整、清理、檢查並獲驗收，再安排所選表面處理",
+      "先做防潑水處理作防污，再把缺失封於下方",
+      "修整後立即處理，不須等到清理和核定",
+      "先檢查，之後直接做保護，清潔不必排入"
+    ],
+    "answer": 0,
+    "solution": "鑄石施工範本把修補、清理、檢查及驗收列在現場防潑水施作之前。外觀尚未核定若先覆護，就可能使原本可追蹤的缺失難以比對。應按核定工序完成前置工作，並以實際用材和現況安排再施作。",
+    "explanation": "鑄石施工範本把修補、清理、檢查及驗收列在現場防潑水施作之前。外觀尚未核定若先覆護，就可能使原本可追蹤的缺失難以比對。應按核定工序完成前置工作，並以實際用材和現況安排再施作。",
+    "optionExplanations": [
+      "正確：列明所有前置關卡才放行",
+      "先封護會跳過修補清潔及驗收",
+      "只做完修補不是全部前置工序",
+      "檢查不能取代必要清潔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cast Stone Institute：鑄石施工規格及檢查",
+        "url": "https://caststone.org/specifications"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5097",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5097,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：特製排版可追蹤",
+    "question": "立面鑄石窗套每道外露縫位置都須與兩旁磚線精確配合。項目卻用半客製一般供貨文件，沒有立面排版圖。依 CSI 45 如何避免責任落差？",
+    "options": [
+      "只核對採購總片數，任何縫位可於工地任排",
+      "半客製供料票一定含所有立面縫座標，無須確認",
+      "在合同明列完整排版、外露縫與相鄰工種配合，不能以供料票代替",
+      "以廠家樣本一張為準，後續現場再改排位"
+    ],
+    "answer": 2,
+    "solution": "公告區分半客製的單件加工資料與完整客製施工圖，後者通常有立面排版與縫位置。工程若要求精準接線，就應在合同先交代排版資訊及界面分工，不能期待已批准單件長度等於已核准面上每道縫。",
+    "explanation": "公告區分半客製的單件加工資料與完整客製施工圖，後者通常有立面排版與縫位置。工程若要求精準接線，就應在合同先交代排版資訊及界面分工，不能期待已批准單件長度等於已核准面上每道縫。",
+    "optionExplanations": [
+      "總片數不能控制板片與牆體接縫位置",
+      "半客製通常不提供完整排版圖",
+      "正確：將精確縫位所需資訊寫入合同",
+      "型錄示意無法代替現場界面圖"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CSI 45：半客製、全客製及排版圖責任",
+        "url": "https://caststone.org/s/Degrees-of-Customization-Technical-Bulletin-45.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5098",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5098,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：長件製作容差",
+    "question": "某 72 英寸鑄石窗飾帶採 CSI 典型尺寸允差：1/8 英寸或長度除以 360 取較大。實量比名目短 0.18 英寸，僅查該方向，有何結論？",
+    "options": [
+      "允差零點一二五英寸，此方向超差",
+      "允差零點三二五英寸，此方向在範圍內",
+      "允差零點二零英寸，此方向在範圍內",
+      "允差零點一七五英寸，此方向超差"
+    ],
+    "answer": 2,
+    "solution": "拿七十二英寸除以三百六十得到零點二零英寸，比八分之一的零點一二五大，題設不是把兩個量相加或取較小。短零點一八的絕對偏差沒有超過零點二，因此長度方向可通過，其他方向仍須另驗。",
+    "explanation": "拿七十二英寸除以三百六十得到零點二零英寸，比八分之一的零點一二五大，題設不是把兩個量相加或取較小。短零點一八的絕對偏差沒有超過零點二，因此長度方向可通過，其他方向仍須另驗。",
+    "optionExplanations": [
+      "誤取較小的八分之一",
+      "將兩條限值錯誤相加",
+      "正確：正確取大值並比較絕對差",
+      "並非依題給公式得到的允差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cast Stone Institute：製品容差和就位偏差",
+        "url": "https://caststone.org/tolerances"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5099",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5099,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：造料仿線與砌體格線",
+    "question": "設計在鑄石窗套上刻出假縫，以便對齊相鄰磚列。驗收只查整片外緣，假縫未量。依 CSI 容差說明，該怎麼補？",
+    "options": [
+      "假縫只是裝飾，沒有需要量的定位資訊",
+      "只量窗套成品重量，以重量確認線位",
+      "假縫未和鄰磚線接也只記成色差",
+      "加做假縫位置與相鄰預定線位的核對"
+    ],
+    "answer": 3,
+    "solution": "CSI 的容差資料將裝飾假縫等成形位置視為需要核對的細部，而不是只有整件的長寬才屬尺寸。當立面利用假縫延伸相鄰磚線，即使外緣合格也要以核定基準逐條對位，不可用色差或重量掩蓋錯位。",
+    "explanation": "CSI 的容差資料將裝飾假縫等成形位置視為需要核對的細部，而不是只有整件的長寬才屬尺寸。當立面利用假縫延伸相鄰磚線，即使外緣合格也要以核定基準逐條對位，不可用色差或重量掩蓋錯位。",
+    "optionExplanations": [
+      "裝飾功能不免除位置核對",
+      "重量無法反映假縫座標",
+      "線位變化不是色差問題",
+      "正確：把裝飾線所在位置納入驗收"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cast Stone Institute：製品容差和就位偏差",
+        "url": "https://caststone.org/tolerances"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5100",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5100,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：修補照不是立即界線",
+    "question": "新作鑄石窗套做合格樣板式局部補整，修補區才剛完成，看起來比乾壓母材淡。照 CSI 修補指南怎麼解釋？",
+    "options": [
+      "顏色只會立即變深，淡色絕對表示材料失效",
+      "顏色會固定不變，直接依當下照片作永久判定",
+      "即時色差可能隨養護和曝露改變，按約定時點複驗",
+      "剛修完應完全同色，否則所有表面立即拒收"
+    ],
+    "answer": 2,
+    "solution": "原廠相關行業指南指出乾壓鑄石修補區初期可能比原面偏淡，濕鑄則可能偏深；養護、氣候與曝露會改變視覺結果。不能只憑一張剛做完的照片作最終判斷，也不可因此免除規定時點的確認。",
+    "explanation": "原廠相關行業指南指出乾壓鑄石修補區初期可能比原面偏淡，濕鑄則可能偏深；養護、氣候與曝露會改變視覺結果。不能只憑一張剛做完的照片作最終判斷，也不可因此免除規定時點的確認。",
+    "optionExplanations": [
+      "不同鑄作與時間可能方向不同",
+      "歷程中顏色可能持續變化",
+      "正確：符合乾壓修補的早期外觀及複驗原則",
+      "立即同色不是公告的普遍預期"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cast Stone Institute：鑄石表面局部修補",
+        "url": "https://caststone.org/touchup-and-repair"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5101",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5101,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：砌內飾條勾縫時點",
+    "question": "本案窗旁裝飾楔件屬砌體嵌入型，核定採傳統勾縫不是柔性縫。班組想一次鋪設砂漿後立即以外露漿做終面。依公告 44 應怎麼審核？",
+    "options": [
+      "直接用柔封取代全案已核定勾縫",
+      "只批准最外一點漿色，不處理工序順序",
+      "鋪置與清縫再勾飾分開，不一次完成外露終面",
+      "鋪置後一次把所有外露漿擠平，無須留勾縫"
+    ],
+    "answer": 2,
+    "solution": "公告針對砌入裝飾件的傳統砂漿縫，建議把就位和後續清縫、修飾分開。砂漿的收縮和沉落不能靠就位時表面抹平完全控制，故需在適當階段按指定縫形完成；這不代表所有鑄石縫都應改用砂漿。",
+    "explanation": "公告針對砌入裝飾件的傳統砂漿縫，建議把就位和後續清縫、修飾分開。砂漿的收縮和沉落不能靠就位時表面抹平完全控制，故需在適當階段按指定縫形完成；這不代表所有鑄石縫都應改用砂漿。",
+    "optionExplanations": [
+      "任意改為柔縫超出題設核定",
+      "只驗顏色會漏掉施工程序",
+      "正確：保留核定縫種且按公告分開工序",
+      "擠平和馬上終飾正是公告不建議一路完成"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Continental Cast Stone：CSI 44 外露砂漿接縫修飾",
+        "url": "https://continentalcaststone.com/pointing-of-joints-design-tips-technical-bulletin-44/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5102",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5102,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：分段中縫與端縫不同",
+    "question": "Forticrete 分段 Stooled 窗檯的中縫和外端縫被填成同一做法。IG2 說分段零件相遇處要填實砂漿；外端另依移動界面。合理拆圖方式？",
+    "options": [
+      "把中段及外端全部留成未填的連續空縫",
+      "把分段中縫和兩個外端全部用硬砂漿鎖住",
+      "只看成品同色，不需再標出哪個界面是哪種縫",
+      "分畫中段件對件的砂漿縫與周邊可動收口"
+    ],
+    "answer": 3,
+    "solution": "同一件組合的中縫是兩段窗檯拼成一列的地方，原廠指引要求在該處填實砂漿；外端則屬窗檯與別的材料相遇的周邊，需要按各自的移動界面處理。材料表與大樣分列能避免把中縫要求誤施於所有接縫。",
+    "explanation": "同一件組合的中縫是兩段窗檯拼成一列的地方，原廠指引要求在該處填實砂漿；外端則屬窗檯與別的材料相遇的周邊，需要按各自的移動界面處理。材料表與大樣分列能避免把中縫要求誤施於所有接縫。",
+    "optionExplanations": [
+      "原廠並不要求中縫空置",
+      "把硬性的中縫做法誤套外端",
+      "同色看不到背後縫材用途差異",
+      "正確：正確識別哪個是分段本體接縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forticrete：Stooled 鑄石窗檯工序 IG2",
+        "url": "https://assets.ctfassets.net/eta2vegx3yuv/6RAspydQ7C51fGRr2HorXU/ffb3e0e7c944f7f2ad43fe269d5921d8/IG2-cast-stone-stooled-cill-detail.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5103",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5103,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：外牆濕作防濺",
+    "question": "Forticrete IG10 的鑄石窗檯樣板已固定，下一班將做周邊濕式粉刷。哪個安排最能按原廠防止濺污？",
+    "options": [
+      "粉刷前遮護窗檯表面及鄰接邊緣",
+      "先完成整面粉刷，再想辦法遮住已濺痕",
+      "由正式交接人擦色，不必做任何施工防護",
+      "只遮窗戶玻璃，裸露鑄石檯面留在外側"
+    ],
+    "answer": 0,
+    "solution": "原廠把遮護鑄石件和其邊緣列在粉刷作業之前，原因是濕作飛濺可能在完工面留下差異。表面已定色不表示可以等污染發生才彌補，兩班交接時應在開始粉刷前確認實物的保護範圍。",
+    "explanation": "原廠把遮護鑄石件和其邊緣列在粉刷作業之前，原因是濕作飛濺可能在完工面留下差異。表面已定色不表示可以等污染發生才彌補，兩班交接時應在開始粉刷前確認實物的保護範圍。",
+    "optionExplanations": [
+      "正確：時點及保護面兩者正確",
+      "已污染才保護無法防止前一工序濺污",
+      "完工處理不能代替濕作前防護",
+      "只遮玻璃不保護題設鑄石"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forticrete：粉刷立面鑄石窗檯及窗頂工序 IG10",
+        "url": "https://assets.ctfassets.net/eta2vegx3yuv/5qck6qPQSKYvzGJvUGJiZB/15f052803c19b959719179a7867cf858/IG10.1-cast-stone-decorative-cills-heads-in-rendered-buildings.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5104",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5104,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：窗頂角色列清楚",
+    "question": "復核 Forticrete IG10 中「decorative head with steel supporting lintel」送樣。包商只送可見鑄石窗頂，清單把已核定的獨立承件刪掉，稱兩件同部位所以能互代。如何處理？",
+    "options": [
+      "分別列裝飾件與原核定承件，不讓飾件取代",
+      "把裝飾件改名為過梁即可按原圖就位",
+      "從外觀不可見就可把原承件取消",
+      "以鑄石材質的重量猜測其可代原承件"
+    ],
+    "answer": 0,
+    "solution": "手冊就這種產品明確分開外露裝飾窗頂與另有專業核定的承件，裝飾件不是用來負擔上部砌體。施工查驗要核對供料角色與批准圖，不做承載推算，也不以相近所在位置逕讓兩件互換。",
+    "explanation": "手冊就這種產品明確分開外露裝飾窗頂與另有專業核定的承件，裝飾件不是用來負擔上部砌體。施工查驗要核對供料角色與批准圖，不做承載推算，也不以相近所在位置逕讓兩件互換。",
+    "optionExplanations": [
+      "正確：保留產品設計上明確的角色分界",
+      "更名不能改變製品用途",
+      "視覺不是承件是否需要的判斷",
+      "重量不足以證明核定用途或承載"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forticrete：粉刷立面鑄石窗檯及窗頂工序 IG10",
+        "url": "https://assets.ctfassets.net/eta2vegx3yuv/5qck6qPQSKYvzGJvUGJiZB/15f052803c19b959719179a7867cf858/IG10.1-cast-stone-decorative-cills-heads-in-rendered-buildings.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5105",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5105,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：已成形面與露面偏差",
+    "question": "某窗邊鑄石每個單件長度都符合允差；裝成後相鄰可見面錯階 0.16 英寸，本案依 CSI 另採相鄰面允差 ±1/8 英寸。檢查結果？",
+    "options": [
+      "錯階等於八分之一英寸，兩檢查同時通過",
+      "單件長度通過，但完成面錯階超過允差",
+      "單件長度已通過，完成面錯階自然合格",
+      "把零點一六分成兩件各半，故錯階可放行"
+    ],
+    "answer": 1,
+    "solution": "製品離廠尺寸和裝好後兩件相鄰表面的錯階是兩項獨立的驗證。零點一六英寸大於本案採用的零點一二五英寸；即使單件長度合格，也不能把該結果用來放行相鄰面差，更不可將實測階差拆半後再判。",
+    "explanation": "製品離廠尺寸和裝好後兩件相鄰表面的錯階是兩項獨立的驗證。零點一六英寸大於本案採用的零點一二五英寸；即使單件長度合格，也不能把該結果用來放行相鄰面差，更不可將實測階差拆半後再判。",
+    "optionExplanations": [
+      "零點一六不等於八分之一",
+      "正確：按成品位置的獨立允差作正確判斷",
+      "製造尺寸合格不等於安裝位置合格",
+      "題意的允差是相鄰量值，不是兩件偏量各半"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cast Stone Institute：製品容差和就位偏差",
+        "url": "https://caststone.org/tolerances"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5106",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5106,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外窗鑄石窗飾｜承件下軟縫",
+    "question": "Forticrete IG10 樣板選用「裝飾窗頂在獨立鋼製過樑下方」構造。只查該詳圖過樑下方的軟縫，應登錄多少？",
+    "options": [
+      "十五毫米",
+      "十毫米",
+      "二十五毫米",
+      "五毫米"
+    ],
+    "answer": 1,
+    "solution": "該原廠構造在過樑和裝飾窗頂之間使用十毫米的柔性縫，避免把窗頂視作直接貼靠或填硬的承樑。題目指定過樑正下方的界面，不是窗檯外端、抹灰厚度或露出量；施工仍須以核准詳圖與材料為準。",
+    "explanation": "該原廠構造在過樑和裝飾窗頂之間使用十毫米的柔性縫，避免把窗頂視作直接貼靠或填硬的承樑。題目指定過樑正下方的界面，不是窗檯外端、抹灰厚度或露出量；施工仍須以核准詳圖與材料為準。",
+    "optionExplanations": [
+      "不是過樑與窗頂間的尺寸",
+      "正確：符合指定樣板細部",
+      "不是承件下軟縫",
+      "不是本細部的軟縫值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forticrete：粉刷立面鑄石窗檯及窗頂工序 IG10",
+        "url": "https://assets.ctfassets.net/eta2vegx3yuv/5qck6qPQSKYvzGJvUGJiZB/15f052803c19b959719179a7867cf858/IG10.1-cast-stone-decorative-cills-heads-in-rendered-buildings.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5107",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5107,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：飾條見線接點數",
+    "question": "同一個 CSI 45 框套段，四個等長成品件每件可見長 214 毫米，件間三道核定顯縫各 8 毫米，兩端收口另計。只量這一段總長多少？",
+    "options": [
+      "八百五十六毫米",
+      "八百八十八毫米",
+      "八百八十毫米",
+      "八百七十二毫米"
+    ],
+    "answer": 2,
+    "solution": "四件的長度合計八百五十六毫米。相鄰件之間有三道縫共二十四毫米，合為八百八十，不能算入題意排除的兩端。這是核定排版的放樣計算，並不代表來源公告建議所有鑄石縫一律八毫米。",
+    "explanation": "四件的長度合計八百五十六毫米。相鄰件之間有三道縫共二十四毫米，合為八百八十，不能算入題意排除的兩端。這是核定排版的放樣計算，並不代表來源公告建議所有鑄石縫一律八毫米。",
+    "optionExplanations": [
+      "只算製品總長，忽略三處顯縫",
+      "多加一處未列的間縫",
+      "正確：板片計數及三道實際間縫都正確",
+      "少算了一道八毫米間縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CSI 45：半客製、全客製及排版圖責任",
+        "url": "https://caststone.org/s/Degrees-of-Customization-Technical-Bulletin-45.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5108",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5108,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：凹入抹縫試樣",
+    "question": "新做鑄石窗飾段核定使用可修飾的砂漿縫，外觀樣板尚未定縫面。依 CSI 44 作為普通外露樣段的建議，先選哪一種做核對？",
+    "options": [
+      "先評估留下未壓實的空洞，當作普通凹面",
+      "先評估壓實成凹面，再核對設計及接界",
+      "照未定縫形的樣板直接全面作業",
+      "把所有鑄石突出部都直接用同款砂漿凹縫"
+    ],
+    "answer": 1,
+    "solution": "公告對原本就核准使用砂漿的縫，說明合適工具應擠實材料靠向石材兩側，並列凹形為優先比較的選項。這不是要求所有位置都用硬縫，也不是以留空隙達到凹面。應由實物試作確認縫形和相鄰完成面。",
+    "explanation": "公告對原本就核准使用砂漿的縫，說明合適工具應擠實材料靠向石材兩側，並列凹形為優先比較的選項。這不是要求所有位置都用硬縫，也不是以留空隙達到凹面。應由實物試作確認縫形和相鄰完成面。",
+    "optionExplanations": [
+      "未壓實孔洞不是成型凹縫",
+      "正確：能配合公告所示縫面與密實要求",
+      "未定細節前不宜放任大面施工",
+      "突出構件可能另有柔縫需要"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Continental Cast Stone：CSI 44 外露砂漿接縫修飾",
+        "url": "https://continentalcaststone.com/pointing-of-joints-design-tips-technical-bulletin-44/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5109",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5109,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：窗框排版平衡分段",
+    "question": "某非承重門窗裝飾套框左側原排三段，長 175、175 及 108 毫米，外露接線明顯。合同要求採 CSI 45 典型建議的同段組成等尺件，哪項修改符合？",
+    "options": [
+      "將左右塗色相近便不需核對分段長度",
+      "保留最短段在正中，就把三段記為等尺",
+      "改為完全不同長的三段，依庫存隨機配位",
+      "重新核定同一框帶的等長段及其外露縫位"
+    ],
+    "answer": 3,
+    "solution": "公告在典型工地配合事項內提到門窗套飾由等尺件構成，目的在讓排版與外露接線能被預先協調。題目的短尾段打破規格要求，不能透過把它移到中間或改色解決，應重做等分排版與核樣。",
+    "explanation": "公告在典型工地配合事項內提到門窗套飾由等尺件構成，目的在讓排版與外露接線能被預先協調。題目的短尾段打破規格要求，不能透過把它移到中間或改色解決，應重做等分排版與核樣。",
+    "optionExplanations": [
+      "顏色不能代替等長分段",
+      "最短段的位置不改其長度",
+      "任意分段與合同採用的作法相反",
+      "正確：正確回到等尺要求與縫位核對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CSI 45：半客製、全客製及排版圖責任",
+        "url": "https://caststone.org/s/Degrees-of-Customization-Technical-Bulletin-45.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5110",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5110,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑄石窗框飾件：對比勾縫試色查驗",
+    "question": "鑄石窗飾樣牆使用高反差深色勾縫，剛收邊時偶見淺面有顏料殘跡。依 CSI 44，最終色樣如何批准？",
+    "options": [
+      "完成適當清潔的實體樣牆再確認，並查殘漿污染",
+      "深淺相差越大就越不可能留染痕",
+      "先做所有牆面後再讓新樣牆追認完工色",
+      "只看未清理小試片，先批准全案最終色澤"
+    ],
+    "answer": 0,
+    "solution": "公告提醒強烈對比的勾縫顏色可能讓鑄石受染，且清潔會改變含顏料砌體的觀感。須把核定樣牆按指定程序清理並檢查溢出的材料，再判斷成品色階與污痕，而不是靠濕漿或未清理面代表交付結果。",
+    "explanation": "公告提醒強烈對比的勾縫顏色可能讓鑄石受染，且清潔會改變含顏料砌體的觀感。須把核定樣牆按指定程序清理並檢查溢出的材料，再判斷成品色階與污痕，而不是靠濕漿或未清理面代表交付結果。",
+    "optionExplanations": [
+      "正確：同時處理實物樣牆、清潔時點及殘染問題",
+      "高反差不會消除受染可能性",
+      "先大量作業失去樣板防錯作用",
+      "未清理面不能代表交付觀感"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Continental Cast Stone：CSI 44 外露砂漿接縫修飾",
+        "url": "https://continentalcaststone.com/pointing-of-joints-design-tips-technical-bulletin-44/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5111",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5111,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外窗鑄石窗飾｜成品帶入工序",
+    "question": "外牆粉刷工班還有多道濕作，建築師希望減少外露 Stooled 鑄石窗檯被粉刷污染。尚可選用原廠系列。Forticrete IG10 提出什麼替代方向供查核？",
+    "options": [
+      "先對所有成品做深色染色",
+      "任取普通款延後硬塞進洞口",
+      "把原窗檯改作濕粉刷樣板",
+      "先查可後裝的 Stooled 款式"
+    ],
+    "answer": 3,
+    "solution": "指引針對 Stooled 成品提出可考慮後裝版本，目的在降低濕式粉刷時污染鑄石外露面。這是要在廠家系列中選用有配套工序的型式並按相應圖說協調，不是對任一標準件任意重排安裝。",
+    "explanation": "指引針對 Stooled 成品提出可考慮後裝版本，目的在降低濕式粉刷時污染鑄石外露面。這是要在廠家系列中選用有配套工序的型式並按相應圖說協調，不是對任一標準件任意重排安裝。",
+    "optionExplanations": [
+      "染色不改變濕作污染途徑",
+      "一般型不能自行改為後裝型",
+      "樣板用途不等於減少污染",
+      "正確：原廠提出後裝型作為選項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forticrete：粉刷立面鑄石窗檯及窗頂工序 IG10",
+        "url": "https://assets.ctfassets.net/eta2vegx3yuv/5qck6qPQSKYvzGJvUGJiZB/15f052803c19b959719179a7867cf858/IG10.1-cast-stone-decorative-cills-heads-in-rendered-buildings.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3876",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3876,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：量測線：區隔單一路徑",
+    "question": "同一說話位置有兩條量測線，一條沿工作桌，一條跨走道。哪種報告寫法能保留配置差異？",
+    "options": [
+      "把不同距離取樣合成一條代表線",
+      "只列距源最近的一點聲級",
+      "以天花板的吸音係數代表兩線",
+      "兩線各自擬合，再並列結果"
+    ],
+    "answer": 3,
+    "solution": "語音沿桌列與跨走道的傳播路徑可能因遮蔽、反射與開口而不同。先依路徑及距離分開整理，才能看出差異與較弱方向；混成一條線的平均值即使數字平穩，也可能掩蓋一條局部暴露較高的路徑。",
+    "explanation": "語音沿桌列與跨走道的傳播路徑可能因遮蔽、反射與開口而不同。先依路徑及距離分開整理，才能看出差異與較弱方向；混成一條線的平均值即使數字平穩，也可能掩蓋一條局部暴露較高的路徑。",
+    "optionExplanations": [
+      "混合掩蓋方向差異",
+      "單點無法作為距離趨勢",
+      "吸音係數不是路徑量測指標",
+      "正確：保留每條線距離與條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 3382-3:2022｜開放式辦公室聲學量測",
+        "url": "https://cdn.standards.iteh.ai/samples/77437/ce295b70a7b048509514492c8e2dffe2/ISO-3382-3-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3877",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3877,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：空間與時間衰減",
+    "question": "報告用空間聲級衰減率回答「聲源停止後多久才安靜」。應如何修正？",
+    "options": [
+      "改報兩座位的背景聲差",
+      "改取音量加倍時的音壓",
+      "改查聲源停止後的時間衰減",
+      "把每倍距離聲級降幅當秒數"
+    ],
+    "answer": 2,
+    "solution": "空間衰減問同一個聲源在不同距離處有多大聲；時間衰減看聲源中止後，固定位置的聲音能量隨時間如何降低。兩者的量測變數和物理意義不同，不能從每加倍距離的分貝數直接推出衰減秒數。",
+    "explanation": "空間衰減問同一個聲源在不同距離處有多大聲；時間衰減看聲源中止後，固定位置的聲音能量隨時間如何降低。兩者的量測變數和物理意義不同，不能從每加倍距離的分貝數直接推出衰減秒數。",
+    "optionExplanations": [
+      "背景差不是停止後衰減",
+      "變更源輸入不等於時間衰減",
+      "正確：固定位置觀測時間歷程",
+      "把距離指標誤當時間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 3382-3:2022｜開放式辦公室聲學量測",
+        "url": "https://cdn.standards.iteh.ai/samples/77437/ce295b70a7b048509514492c8e2dffe2/ISO-3382-3-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3878",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3878,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：倍距斜率的比較",
+    "question": "依 L(r)=L₄−D₂ log₂(r/4)，某線 4、8、16 m 擬合聲級為 57、51、45 dB。每加倍距離的降幅是多少？",
+    "options": [
+      "3 dB",
+      "12 dB",
+      "4 dB",
+      "6 dB"
+    ],
+    "answer": 3,
+    "solution": "四至八公尺是第一次距離加倍，八至十六公尺是第二次。相鄰兩組各降低六分貝，全段十二分貝是跨兩次加倍的總量，因此每次加倍的降幅是六分貝，而不是用十二公尺的線性距離作分母。",
+    "explanation": "四至八公尺是第一次距離加倍，八至十六公尺是第二次。相鄰兩組各降低六分貝，全段十二分貝是跨兩次加倍的總量，因此每次加倍的降幅是六分貝，而不是用十二公尺的線性距離作分母。",
+    "optionExplanations": [
+      "把每段差再除以二",
+      "這是兩次倍距的總降幅",
+      "不是倍距聲級差",
+      "正確：兩段各降六分貝"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 3382-3:2022｜開放式辦公室聲學量測",
+        "url": "https://cdn.standards.iteh.ai/samples/77437/ce295b70a7b048509514492c8e2dffe2/ISO-3382-3-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3879",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3879,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：基準距離外推",
+    "question": "某線 L₄=51 dB、D₂=7 dB。若題設倍距模型在 2–16 m 內有效，2 m 的聲級是多少？",
+    "options": [
+      "58 dB",
+      "37 dB",
+      "44 dB",
+      "51 dB"
+    ],
+    "answer": 0,
+    "solution": "兩公尺是四公尺的一半，對數項 log₂(2/4) 等於負一。將負一代入聲級等於四公尺基準值減去斜率乘對數的式子，就變成五十一加七，得到五十八分貝；距離縮短時聲級在此模型中上升。",
+    "explanation": "兩公尺是四公尺的一半，對數項 log₂(2/4) 等於負一。將負一代入聲級等於四公尺基準值減去斜率乘對數的式子，就變成五十一加七，得到五十八分貝；距離縮短時聲級在此模型中上升。",
+    "optionExplanations": [
+      "正確：縮短一個倍距增加七分貝",
+      "是十六公尺的值",
+      "是八公尺的值",
+      "仍停在四公尺基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 3382-3:2022｜開放式辦公室聲學量測",
+        "url": "https://cdn.standards.iteh.ai/samples/77437/ce295b70a7b048509514492c8e2dffe2/ISO-3382-3-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3880",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3880,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：兩條衰減線的交點",
+    "question": "甲線 L₄=56、D₂=8；乙線 L₄=52、D₂=4（均為 dB）。兩線在幾公尺處預測相同？",
+    "options": [
+      "8 m",
+      "12 m",
+      "16 m",
+      "4 m"
+    ],
+    "answer": 0,
+    "solution": "令兩條線的聲級相等，得到基準差四分貝由每加倍差四分貝抵消，因此 log₂(r/4) 等於一，距離是八公尺。兩線在八公尺同為四十八分貝，但交點前後的高低次序相反。",
+    "explanation": "令兩條線的聲級相等，得到基準差四分貝由每加倍差四分貝抵消，因此 log₂(r/4) 等於一，距離是八公尺。兩線在八公尺同為四十八分貝，但交點前後的高低次序相反。",
+    "optionExplanations": [
+      "正確：兩線均得四十八分貝",
+      "不是一個倍距",
+      "十六公尺甲已較低",
+      "四公尺基準仍差四分貝"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 3382-3:2022｜開放式辦公室聲學量測",
+        "url": "https://cdn.standards.iteh.ai/samples/77437/ce295b70a7b048509514492c8e2dffe2/ISO-3382-3-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3881",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3881,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：參考聲級與斜率非同義",
+    "question": "甲、乙兩線在 4 m 分別為 53、49 dB，倍距降幅同為 5 dB。哪項是模型的合理解讀？",
+    "options": [
+      "到十六公尺差距會變為 8 dB",
+      "乙的空間衰減率必較高",
+      "甲在各共同適用距離高 4 dB",
+      "兩線到八公尺就完全重合"
+    ],
+    "answer": 2,
+    "solution": "倍距降幅相同表示兩條線在對數距離圖上的斜率相同，並不表示兩線的聲級相同。套用共同距離時，扣掉的都是同一項，起點四分貝的差仍保留；只有降幅不同，差距才會隨距離改變。",
+    "explanation": "倍距降幅相同表示兩條線在對數距離圖上的斜率相同，並不表示兩線的聲級相同。套用共同距離時，扣掉的都是同一項，起點四分貝的差仍保留；只有降幅不同，差距才會隨距離改變。",
+    "optionExplanations": [
+      "兩線同幅變化不會加倍差距",
+      "題設斜率相等",
+      "正確：相減後對數項抵消",
+      "同斜率不會消除截距差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 3382-3:2022｜開放式辦公室聲學量測",
+        "url": "https://cdn.standards.iteh.ai/samples/77437/ce295b70a7b048509514492c8e2dffe2/ISO-3382-3-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3882",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3882,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：非倍距段求斜率",
+    "question": "同一路徑在 3 m 為 57 dB、12 m 為 47 dB。若用兩點建立倍距模型，其 D₂ 是多少？",
+    "options": [
+      "10 dB",
+      "1.1 dB",
+      "5 dB",
+      "2.5 dB"
+    ],
+    "answer": 2,
+    "solution": "三到十二公尺的距離比為四，可看成三到六、六到十二兩次加倍。總聲級差十除以兩次，得到每加倍降五分貝；每公尺平均差不能當成對數距離模型的倍距衰減率。",
+    "explanation": "三到十二公尺的距離比為四，可看成三到六、六到十二兩次加倍。總聲級差十除以兩次，得到每加倍降五分貝；每公尺平均差不能當成對數距離模型的倍距衰減率。",
+    "optionExplanations": [
+      "是全段降幅",
+      "錯按線性距離換算",
+      "正確：十除以兩次加倍",
+      "錯把四倍當作四次加倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 3382-3:2022｜開放式辦公室聲學量測",
+        "url": "https://cdn.standards.iteh.ai/samples/77437/ce295b70a7b048509514492c8e2dffe2/ISO-3382-3-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3883",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3883,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：遮蔽與聲源朝向",
+    "question": "比較兩種隔板的辦公室樣間，第一次語音聲源面向接收者，第二次卻背向。若目的是單獨比較隔板，應怎麼補測？",
+    "options": [
+      "改用同一校準全向聲源重測",
+      "換用不同吸音等級的地毯",
+      "只核對辦公桌的尺寸和顏色",
+      "增加問卷數，不改聲源"
+    ],
+    "answer": 0,
+    "solution": "前後聲源方向不同，接收差異可能來自聲源指向性，而不純是隔板配置。兩案都用同一校準的全向聲源，控制聲源位置、高度與輸出，再比對同一接收線。這樣才能隔離重要變因，而不是只用較多問卷掩蓋測法差異。",
+    "explanation": "前後聲源方向不同，接收差異可能來自聲源指向性，而不純是隔板配置。兩案都用同一校準的全向聲源，控制聲源位置、高度與輸出，再比對同一接收線。這樣才能隔離重要變因，而不是只用較多問卷掩蓋測法差異。",
+    "optionExplanations": [
+      "正確：移除前後指向性差異",
+      "會再加入一項變因",
+      "桌色無法修正聲場混淆",
+      "不消除測量程序混淆"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 3382-3:2022｜開放式辦公室聲學量測",
+        "url": "https://cdn.standards.iteh.ai/samples/77437/ce295b70a7b048509514492c8e2dffe2/ISO-3382-3-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3884",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3884,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：語音可懂度判讀",
+    "question": "隔板更換前後，某點的語音聲級同為 47 dB；更換後背景噪音上升。哪個判斷最恰當？",
+    "options": [
+      "音量相同表示倍距斜率為零",
+      "應再量 STI，不能只比較語音聲級",
+      "音量相同就有相同 STI",
+      "背景升高等同增加牆體隔音"
+    ],
+    "answer": 1,
+    "solution": "語音傳輸指數反映語音調變傳到接收位置的情況，受背景噪音與室內聲傳等影響。同一語音聲級並不保證相同的訊噪條件與語音清晰度，也不能用單一位置的聲級判定一條量測線的距離斜率。",
+    "explanation": "語音傳輸指數反映語音調變傳到接收位置的情況，受背景噪音與室內聲傳等影響。同一語音聲級並不保證相同的訊噪條件與語音清晰度，也不能用單一位置的聲級判定一條量測線的距離斜率。",
+    "optionExplanations": [
+      "一點兩狀態不能推空間斜率",
+      "正確：另取與語音可懂度相關的指標",
+      "相同語音音量不鎖定 STI",
+      "背景噪音不是構造隔音"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lee 與 Haan（2024）｜開放式辦公室隔板配置與語音私密性原始研究",
+        "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC11409137/unicode"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3885",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3885,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：干擾距離的等值門檻",
+    "question": "依研究使用的 r_D 定義，哪個量要與門檻 0.50 比較？",
+    "options": [
+      "語音傳輸指數 STI",
+      "吸音面積與地板面積之比",
+      "說話時間占工作時間比率",
+      "語音聲級相對背景的分貝差"
+    ],
+    "answer": 0,
+    "solution": "研究中的干擾距離依語音傳輸指數沿量測線的變化判定，門檻是無單位的零點五。這不是分貝，也不是材料或空間的面積比；若還要理解背景條件，應另保存語音和噪音量測資料。",
+    "explanation": "研究中的干擾距離依語音傳輸指數沿量測線的變化判定，門檻是無單位的零點五。這不是分貝，也不是材料或空間的面積比；若還要理解背景條件，應另保存語音和噪音量測資料。",
+    "optionExplanations": [
+      "正確：零點五是 STI 門檻",
+      "面積比不是語音傳輸量",
+      "時間比例不是此處門檻",
+      "訊噪比分貝不是 STI 數值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lee 與 Haan（2024）｜開放式辦公室隔板配置與語音私密性原始研究",
+        "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC11409137/unicode"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3886",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3886,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：門檻距離的題設內插",
+    "question": "題設只允許線性內插：同一線 6 m 的 STI 為 0.62，10 m 為 0.46。STI=0.50 約在何處？",
+    "options": [
+      "7 m",
+      "9 m",
+      "8 m",
+      "10 m"
+    ],
+    "answer": 1,
+    "solution": "從零點六二降到零點五零要降低零點一二，為該段總降幅零點一六的四分之三。將四公尺區間乘四分之三得三公尺，自六公尺加三等於九公尺；這是題設內插值，不代表標準指定同一擬合法。",
+    "explanation": "從零點六二降到零點五零要降低零點一二，為該段總降幅零點一六的四分之三。將四公尺區間乘四分之三得三公尺，自六公尺加三等於九公尺；這是題設內插值，不代表標準指定同一擬合法。",
+    "optionExplanations": [
+      "僅走區間四分之一",
+      "正確：走四分之三抵達門檻",
+      "走到中點仍為零點五四",
+      "終端已低於門檻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lee 與 Haan（2024）｜開放式辦公室隔板配置與語音私密性原始研究",
+        "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC11409137/unicode"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3887",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3887,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：未跨門檻的證據限制",
+    "question": "一條測線最遠測到 12 m，各點 STI 都大於 0.50；題目未提供擬合方式。何者是適當結論？",
+    "options": [
+      "這條線的干擾距離就是 12 m",
+      "距聲源 12 m 外均可保密",
+      "量測範圍內未觀測到門檻",
+      "把最遠點取整為 13 m 即可"
+    ],
+    "answer": 2,
+    "solution": "最遠實測點仍高於門檻，只能報告目前資料未在量測範圍觀測到門檻，並交代量測上限。若要給出確切距離，要補測可涵蓋門檻的區段或採有依據的模型，而不能拿最後一點直接填入。",
+    "explanation": "最遠實測點仍高於門檻，只能報告目前資料未在量測範圍觀測到門檻，並交代量測上限。若要給出確切距離，要補測可涵蓋門檻的區段或採有依據的模型，而不能拿最後一點直接填入。",
+    "optionExplanations": [
+      "最遠位置不一定是門檻位置",
+      "無範圍外的保密證據",
+      "正確：清楚限定實測證據",
+      "不能靠取整補出穿越點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lee 與 Haan（2024）｜開放式辦公室隔板配置與語音私密性原始研究",
+        "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC11409137/unicode"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3888",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3888,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：聲級門檻與清晰度門檻",
+    "question": "設案以 ISO 版本所列的舒適距離 r_C 與干擾距離 r_D 分項回報。為何不能互相代填？",
+    "options": [
+      "一項只看房間樓地板面積",
+      "一項以語音聲級、另一項以 STI 判定",
+      "兩項分別量天花和牆的材料厚度",
+      "兩項都只統計座位數"
+    ],
+    "answer": 1,
+    "solution": "舒適距離以語音聲級門檻處理，干擾距離則用語音傳輸指數門檻。背景和室內聲傳可能影響兩個判讀結果的相對位置，找出一個門檻的距離不能自行當成另一項，也不等於個人主觀保證。",
+    "explanation": "舒適距離以語音聲級門檻處理，干擾距離則用語音傳輸指數門檻。背景和室內聲傳可能影響兩個判讀結果的相對位置，找出一個門檻的距離不能自行當成另一項，也不等於個人主觀保證。",
+    "optionExplanations": [
+      "房間面積不是任一項直接判準",
+      "正確：指標及門檻物理量不同",
+      "不是材料厚度分類",
+      "不是座位計數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 3382-3:2022｜開放式辦公室聲學量測",
+        "url": "https://cdn.standards.iteh.ai/samples/77437/ce295b70a7b048509514492c8e2dffe2/ISO-3382-3-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3889",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3889,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：舒適距離倍距交越",
+    "question": "依題設 L(r)=L₄−D₂ log₂(r/4) 與 45 dB 交越判定。若 L₄=55、D₂=5 dB，交越距離是多少？",
+    "options": [
+      "20 m",
+      "8 m",
+      "12 m",
+      "16 m"
+    ],
+    "answer": 3,
+    "solution": "要從五十五分貝降至四十五分貝，需降低十分貝。每一次距離加倍降五分貝，所以距離須加倍兩次，由四處經八到十六公尺；這給出題設曲線的交越點，低於門檻則在交越點之外。",
+    "explanation": "要從五十五分貝降至四十五分貝，需降低十分貝。每一次距離加倍降五分貝，所以距離須加倍兩次，由四處經八到十六公尺；這給出題設曲線的交越點，低於門檻則在交越點之外。",
+    "optionExplanations": [
+      "不是四公尺的四倍",
+      "只減少五分貝",
+      "誤當等距加法",
+      "正確：十六公尺恰為四十五分貝"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 3382-3:2022｜開放式辦公室聲學量測",
+        "url": "https://cdn.standards.iteh.ai/samples/77437/ce295b70a7b048509514492c8e2dffe2/ISO-3382-3-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3890",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3890,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：隔板模型與現場驗證",
+    "question": "隔板方案在空間聲學電腦模型中有差異，完成後現場重測未得到顯著差異。報告應怎麼寫？",
+    "options": [
+      "只保留有差異的模型結果",
+      "並列兩證據，交代差異與條件",
+      "模型可直接取代所有實測",
+      "現場一定沒按模型施工"
+    ],
+    "answer": 1,
+    "solution": "模型結果可用於比較設定與探索差異，但現場會受位置、家具、背景和試驗變異影響。未達顯著應交代，在現有設計與樣本下未有足夠證據；這也不是證明兩配置物理上必定完全相同。",
+    "explanation": "模型結果可用於比較設定與探索差異，但現場會受位置、家具、背景和試驗變異影響。未達顯著應交代，在現有設計與樣本下未有足夠證據；這也不是證明兩配置物理上必定完全相同。",
+    "optionExplanations": [
+      "只列支持結果會造成偏誤",
+      "正確：保留模型假設和現場資訊",
+      "模擬與實測不能無條件互換",
+      "缺證據指向施工錯誤"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lee 與 Haan（2024）｜開放式辦公室隔板配置與語音私密性原始研究",
+        "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC11409137/unicode"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3891",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3891,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：使用中與空室條件",
+    "question": "同一個辦公室空室測了語音衰減，入住後大家表示實際感受不同。最合理的下一步？",
+    "options": [
+      "把感受差完全歸咎於隔間高度",
+      "用空室數值推定每人的工作效率",
+      "把空室測量標成入住時段",
+      "另記使用狀態、座位活動與背景"
+    ],
+    "answer": 3,
+    "solution": "空室物理條件可作為比較基準，但人員、實際聲源分布和背景聲會改變使用情境。保留空室標記，必要時另記入住後時段及背景，把工程量測和使用者感受分開分析，較能找到不一致的成因。",
+    "explanation": "空室物理條件可作為比較基準，但人員、實際聲源分布和背景聲會改變使用情境。保留空室標記，必要時另記入住後時段及背景，把工程量測和使用者感受分開分析，較能找到不一致的成因。",
+    "optionExplanations": [
+      "未建立隔板因果",
+      "聲學數值不直接給工作效率",
+      "等於誤標測試條件",
+      "正確：區分空室與實際使用狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lee 與 Haan（2024）｜開放式辦公室隔板配置與語音私密性原始研究",
+        "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC11409137/unicode"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3892",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3892,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：兩項變更的歸因",
+    "question": "甲案同時升高桌屏、加上天花吸音。兩項能獨立調整且可重測，何種設計最能區分各自影響及交互作用？",
+    "options": [
+      "多測完成配置但不重做對照",
+      "只用一般吸音係數表估影響",
+      "兩項一起改，再延長正式量測",
+      "測原案、各單改與兩項同改"
+    ],
+    "answer": 3,
+    "solution": "四組包含全未改、只改桌屏、只改天花、兩項皆改。在保持語音源及測線一致的前提下，能比較各單項改變，也可檢查同改效果與兩個單改效果相加是否不同；只看前後兩組無從分解。",
+    "explanation": "四組包含全未改、只改桌屏、只改天花、兩項皆改。在保持語音源及測線一致的前提下，能比較各單項改變，也可檢查同改效果與兩個單改效果相加是否不同；只看前後兩組無從分解。",
+    "optionExplanations": [
+      "重複同一組不補單改對照",
+      "材料資訊不代表整體實測效應",
+      "仍無法分拆兩項改變",
+      "正確：對照涵蓋兩因子各種組合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lee 與 Haan（2024）｜開放式辦公室隔板配置與語音私密性原始研究",
+        "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC11409137/unicode"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3893",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3893,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：局部漏傳的測點配置",
+    "question": "桌屏中段連續，走道端留開口。若只測屏中央後方，哪種補測最能檢查走道端漏傳？",
+    "options": [
+      "增測靠走道端的接收路徑",
+      "將室內所有位置換成天花測點",
+      "提高話源音量但保留原中央線",
+      "只量走道端的材料反射率"
+    ],
+    "answer": 0,
+    "solution": "連續屏中央可能比開口端有較好的遮蔽，但單一中央位置不能代表繞行路徑。維持來源與量測條件，增設能涵蓋開口端的測線，再依距離比較聲級或語音傳輸，才能判斷端部是否較易傳聲。",
+    "explanation": "連續屏中央可能比開口端有較好的遮蔽，但單一中央位置不能代表繞行路徑。維持來源與量測條件，增設能涵蓋開口端的測線，再依距離比較聲級或語音傳輸，才能判斷端部是否較易傳聲。",
+    "optionExplanations": [
+      "正確：幾何路徑直接對應疑點",
+      "失去辦公座位接收條件",
+      "沒有補足端部空間位置",
+      "材料反射率不直接量到繞行"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lee 與 Haan（2024）｜開放式辦公室隔板配置與語音私密性原始研究",
+        "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC11409137/unicode"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3894",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3894,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：跨專案比較的量測條件",
+    "question": "兩棟辦公室要比較哪個配置減少跨桌列傳聲。下列哪種資料最適合直接用來對照？",
+    "options": [
+      "甲案竣工照片與乙案打卡紀錄",
+      "兩案同一程序的聲源、方向、距離與背景紀錄",
+      "甲案聲學模型與乙案投訴人數",
+      "甲案空室與乙案施工中不同測距的單點"
+    ],
+    "answer": 1,
+    "solution": "跨案比較需盡可能一致的聲源設定、量測方向與距離，並記錄背景及使用狀態。若用模型值對抱怨量，或拿施工單點和空室不同距離比較，差異可能來自測法而非配置本身，無法直接支持優劣。",
+    "explanation": "跨案比較需盡可能一致的聲源設定、量測方向與距離，並記錄背景及使用狀態。若用模型值對抱怨量，或拿施工單點和空室不同距離比較，差異可能來自測法而非配置本身，無法直接支持優劣。",
+    "optionExplanations": [
+      "兩者不是相同聲學量",
+      "正確：記錄可對照的變因與程序",
+      "模型與投訴數不能直接互代",
+      "測距和施工狀態不一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 3382-3:2022｜開放式辦公室聲學量測",
+        "url": "https://cdn.standards.iteh.ai/samples/77437/ce295b70a7b048509514492c8e2dffe2/ISO-3382-3-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3895",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3895,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放式辦公室語音空間量測：背景分頻的證據",
+    "question": "兩處測點背景總聲級同為 40 dBA；甲主要是低頻設備聲，乙在語音主要頻帶有較多背景能量。可把兩處背景對語音的影響當相同嗎？",
+    "options": [
+      "可以，已使用相同 A 加權",
+      "不宜，只有混響時間能判斷",
+      "不宜，還要比較頻帶條件",
+      "可以，音壓總值已涵蓋頻譜"
+    ],
+    "answer": 2,
+    "solution": "總聲級是一個把各頻帶合成的數字，不同頻譜可能得到相同結果。背景若集中於更影響語音調變與傳輸的頻帶，可能影響可懂度；應保持語音測試信號與程序相同，另外保留頻帶資料並測量語音傳輸指數。",
+    "explanation": "總聲級是一個把各頻帶合成的數字，不同頻譜可能得到相同結果。背景若集中於更影響語音調變與傳輸的頻帶，可能影響可懂度；應保持語音測試信號與程序相同，另外保留頻帶資料並測量語音傳輸指數。",
+    "optionExplanations": [
+      "A 加權相同不代表頻帶一致",
+      "混響時間無法獨自代表背景遮蔽",
+      "正確：語音與背景頻譜可能有不同關係",
+      "總值不能反推出唯一頻譜"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 3382-3:2022｜開放式辦公室聲學量測",
+        "url": "https://cdn.standards.iteh.ai/samples/77437/ce295b70a7b048509514492c8e2dffe2/ISO-3382-3-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5002",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5002,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜土地使用獨立性",
+    "question": "臺中某室內店面已被認定符合地方免辦變更使用執照的規模，但擬議用途不在該都市計畫分區容許項目內。僅依該免辦辦法第3條，哪一項判斷正確？",
+    "options": [
+      "可比照鄰近分區的容許使用項目",
+      "只須維持執照核定的樓地板面積",
+      "仍須符合原分區容許使用項目",
+      "可依新申請的營業登記項目使用"
+    ],
+    "answer": 2,
+    "solution": "第3條保留都市計畫土地使用分區管制及非都市土地使用管制。免辦變更使用執照只是特定建築行政程序的例外，不會把分區不容許項目改為容許。判讀時應先確認基地所在分區，再查擬議用途，而不能拿其他文件或面積條件替代這項檢核。",
+    "explanation": "第3條保留都市計畫土地使用分區管制及非都市土地使用管制。免辦變更使用執照只是特定建築行政程序的例外，不會把分區不容許項目改為容許。判讀時應先確認基地所在分區，再查擬議用途，而不能拿其他文件或面積條件替代這項檢核。",
+    "optionExplanations": [
+      "相鄰分區的容許項目不會移轉至本基地。",
+      "維持面積仍未回答新用途是否容許。",
+      "正確：免辦不會排除所在地之土地使用限制。",
+      "營業登記項目不能取代土地使用管制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法；110年4月21日府授法規字第1100092609號令修正；依第10條及地方制度法第32條自110年4月23日施行。",
+    "explanationSources": [
+      {
+        "title": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法第 3 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001001"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5003",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5003,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜用途分類依據",
+    "question": "臺中事務所核對使用類組的免辦申請。商家招牌寫「工作室」，所有人要求直接用這個名稱填類組。依第4條，宜查哪項資料認定類組？",
+    "options": [
+      "建築物使用類組及變更使用辦法附表二的使用項目舉例",
+      "經濟部公司行號營業項目代碼表的項目名稱",
+      "臺中免辦辦法附表二的構造等變更案例",
+      "土地使用分區證明所載的分區名稱"
+    ],
+    "answer": 0,
+    "solution": "第4條第二項指定以中央的建築物使用類組及變更使用辦法附表二之使用項目舉例認定類組。這裡的附表二不是臺中免辦辦法自己的附表二，兩張表處理的問題不同。招牌、營業填報與分區資料均不能直接代替用途類組的認定。",
+    "explanation": "第4條第二項指定以中央的建築物使用類組及變更使用辦法附表二之使用項目舉例認定類組。這裡的附表二不是臺中免辦辦法自己的附表二，兩張表處理的問題不同。招牌、營業填報與分區資料均不能直接代替用途類組的認定。",
+    "optionExplanations": [
+      "正確：中央附表二是本款指向的認定資料。",
+      "營業項目代碼並非建築使用類組本身。",
+      "地方附表二處理其他與原核定使用不合的變更。",
+      "分區管制與建築使用類組是不同層次。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法；110年4月21日府授法規字第1100092609號令修正；依第10條及地方制度法第32條自110年4月23日施行。",
+    "explanationSources": [
+      {
+        "title": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001001"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5004",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5004,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜原核准平面圖",
+    "question": "臺中一件符合第4條且仍須申請免辦的類組變更，已備申請書、建物權利證明、使用執照影本及目前使用平面圖。依第6條，哪一份仍應補齊？",
+    "options": [
+      "土地登記最新地籍圖",
+      "裝修廠商採購估價單",
+      "原核准的平面圖",
+      "擬設營業招牌尺寸圖"
+    ],
+    "answer": 2,
+    "solution": "第6條第一項要求建物權利證明、使用執照影本及原核准平面圖，讓都發局依行政原核定狀態核對使用。題中提供的是現況使用平面圖，不能直接替代原核准平面圖，兩者即便外觀相似也對應不同的查核目的。",
+    "explanation": "第6條第一項要求建物權利證明、使用執照影本及原核准平面圖，讓都發局依行政原核定狀態核對使用。題中提供的是現況使用平面圖，不能直接替代原核准平面圖，兩者即便外觀相似也對應不同的查核目的。",
+    "optionExplanations": [
+      "地籍圖並不證明原核准室內配置。",
+      "估價單是工程費用資料，不是原核准證明。",
+      "正確：原核准平面圖是明列的第三項文件。",
+      "招牌尺寸圖不是這一項送件所列資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法；110年4月21日府授法規字第1100092609號令修正；依第10條及地方制度法第32條自110年4月23日施行。",
+    "explanationSources": [
+      {
+        "title": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法第 6 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001001"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5005",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5005,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜雙機關副知與登記",
+    "question": "臺中某供公眾使用場所的類組變更符合第4條，但地方附表沒有免申請例外，且該場所須辦理立案。依第6條，下列哪個順序和副知關係正確？",
+    "options": [
+      "先申請免辦；核准後僅通知目的事業主管機關，立案後再由其副知消防局",
+      "先辦立案；立案後都發局副知消防局，免辦核准後由地主副知兩局",
+      "先申請免辦；核准後都發局副知消防局，立案後目的事業主管機關副知兩局",
+      "先辦消防立案；由消防局函送目的事業主管機關，再由後者核准免辦"
+    ],
+    "answer": 2,
+    "solution": "須立案的個案應先申請免辦。建物供公眾使用時，都發局核准免辦後要副知消防局；目的事業主管機關辦完立案之後，另將登記資料副知都發局及消防局。這是兩個不同階段的資料移轉，不能把先後次序或通知機關合併。",
+    "explanation": "須立案的個案應先申請免辦。建物供公眾使用時，都發局核准免辦後要副知消防局；目的事業主管機關辦完立案之後，另將登記資料副知都發局及消防局。這是兩個不同階段的資料移轉，不能把先後次序或通知機關合併。",
+    "optionExplanations": [
+      "漏列免辦核准後對消防局，以及立案後對都發局的副知。",
+      "立案不是先辦的那一步，地主也非後段副知機關。",
+      "正確：先後順序與兩次副知的主體及對象都符合。",
+      "核准免辦的是都發局，非目的事業主管機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法；110年4月21日府授法規字第1100092609號令修正；依第10條及地方制度法第32條自110年4月23日施行。",
+    "explanationSources": [
+      {
+        "title": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法第 6 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001001"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5006",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5006,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜專業簽證文件",
+    "question": "臺中既有建物的變更適用第5條且須申請，設計團隊整理第7條施工前應附的專業簽證表與簽證設計圖。何種分工符合條文分列的文件？",
+    "options": [
+      "簽證表列建築師、結構與各項設備專業技師；設計圖列建築師及結構技師簽證",
+      "簽證表只列建築師及結構技師；設計圖另只須設備專業技師簽證",
+      "簽證表由建築師簽名；設計圖改附結構技師的完工查驗簽證",
+      "簽證表只列設備專業技師；設計圖由建築師及設備專業技師簽證"
+    ],
+    "answer": 0,
+    "solution": "第7條第一項第四款列簽證表，第五款另列簽證設計圖說，兩者不是同一項文件。前者包括建築師、結構技師與各項設備專業技師，後者列建築師和結構技師。題目只問本條所列施工前文件，不據此排除其他法令的專業簽證責任。",
+    "explanation": "第7條第一項第四款列簽證表，第五款另列簽證設計圖說，兩者不是同一項文件。前者包括建築師、結構技師與各項設備專業技師，後者列建築師和結構技師。題目只問本條所列施工前文件，不據此排除其他法令的專業簽證責任。",
+    "optionExplanations": [
+      "正確：兩份文件的專業者範圍符合兩個相鄰款。",
+      "設備技師屬條文列出的簽證表範圍，不可只移到圖說。",
+      "完工查驗資料不能換作施工前簽證設計圖。",
+      "表單刪去了建築師和結構技師，圖說也少結構技師。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法；110年4月21日府授法規字第1100092609號令修正；依第10條及地方制度法第32條自110年4月23日施行。",
+    "explanationSources": [
+      {
+        "title": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法第 7 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001001"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5007",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5007,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜核准與施工起點",
+    "question": "臺中一件符合第5條但必須申請免辦的變更，已遞件且收到收件編號，尚未獲准。下列哪項安排符合第7條規定的施工起點？",
+    "options": [
+      "依收件編號先施工，再等都發局核准",
+      "待收到竣工查驗預約，便可施作該變更",
+      "待結構技師簽證，便可施工並補都發局核准",
+      "等都發局核准後，再動工施作該變更"
+    ],
+    "answer": 3,
+    "solution": "對須申請的第5條變更，第7條第一項把都發局核准設為施工的前置條件。收件只代表交件，專業圖說簽證只是送審內容，不能代替主管機關核准。第二項的竣工報請核准則在工程完成後才發生，不能用後段程序倒置開工條件。",
+    "explanation": "對須申請的第5條變更，第7條第一項把都發局核准設為施工的前置條件。收件只代表交件，專業圖說簽證只是送審內容，不能代替主管機關核准。第二項的竣工報請核准則在工程完成後才發生，不能用後段程序倒置開工條件。",
+    "optionExplanations": [
+      "有收件編號不代表案件已獲准。",
+      "預約後段查驗不能提前解除施工前限制。",
+      "專業簽證不是主管機關的核准。",
+      "正確：核准在先、施工在後。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法；110年4月21日府授法規字第1100092609號令修正；依第10條及地方制度法第32條自110年4月23日施行。",
+    "explanationSources": [
+      {
+        "title": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法第 7 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001001"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5008",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5008,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜補強竣工證據",
+    "question": "臺中免辦案件完成施工，涉及結構補強，且已備竣工申請書、建築師竣工查驗簽證及竣工照片。依第7條另須檢附哪一組資料？",
+    "options": [
+      "結構補強竣工查驗簽證報告書及施工中照片",
+      "原核准平面圖及簽署的補強開工紀錄",
+      "建築物耐震能力評估報告及現況實測圖",
+      "結構補強竣工查驗簽證報告書及竣工照片"
+    ],
+    "answer": 0,
+    "solution": "第7條第二項第四款針對涉及結構補強的案件另列補強竣工查驗簽證報告書及施工中照片。竣工照片已屬一般要求，不能再以同一組竣工照片替代施工中照片。耐震評估結果所涉先期證明，亦不會代替實際施工和查驗紀錄。",
+    "explanation": "第7條第二項第四款針對涉及結構補強的案件另列補強竣工查驗簽證報告書及施工中照片。竣工照片已屬一般要求，不能再以同一組竣工照片替代施工中照片。耐震評估結果所涉先期證明，亦不會代替實際施工和查驗紀錄。",
+    "optionExplanations": [
+      "正確：補強查驗報告與施工中照片兩項都須兼具。",
+      "原核准資料和開工紀錄不能證明補強完工查驗。",
+      "評估與實測圖不是補強竣工階段所列的兩份文件。",
+      "竣工照片已列一般應備項目，缺施工中照片。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法；110年4月21日府授法規字第1100092609號令修正；依第10條及地方制度法第32條自110年4月23日施行。",
+    "explanationSources": [
+      {
+        "title": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法第 7 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001001"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5009",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5009,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜耐震評估報告的來源",
+    "question": "臺中案例依耐震能力評估結果辦理補強，且屬第7條須事先申請的範圍。受委託辦理評估的對象，哪組完整符合第7條第一項所列種類？",
+    "options": [
+      "建築師公會、相關專業技師公會、專業機構或學術團體",
+      "建物所有權人、承租人、仲介公司或房屋管理人",
+      "建設公司、管理委員會、工地主任或銷售機構",
+      "土地管理機關、戶政事務所、承造廠商或代理人"
+    ],
+    "answer": 0,
+    "solution": "依建築物耐震能力評估結果進行補強時，第7條第一項第七款要求附上委託所列團體或機構辦理的評估報告。這項要求有特定觸發條件，並非每一件地方免辦申請一律附耐震評估；但一旦觸發，不可只以當事人自述或工程銷售資料替代。",
+    "explanation": "依建築物耐震能力評估結果進行補強時，第7條第一項第七款要求附上委託所列團體或機構辦理的評估報告。這項要求有特定觸發條件，並非每一件地方免辦申請一律附耐震評估；但一旦觸發，不可只以當事人自述或工程銷售資料替代。",
+    "optionExplanations": [
+      "正確：全為該款明列的受委託評估對象。",
+      "權利或管理身分不是本款列舉的專業團體。",
+      "工程利害關係人或施工角色不等於條文列舉的評估主體。",
+      "政務窗口、承造與代理人的角色不是本款列舉。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法；110年4月21日府授法規字第1100092609號令修正；依第10條及地方制度法第32條自110年4月23日施行。",
+    "explanationSources": [
+      {
+        "title": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法第 7 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001001"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5010",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5010,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜獨立室內裝修程序",
+    "question": "臺中某店面已獲核准免辦變更使用執照，整修工程另屬依法應辦室內裝修審查的範圍。依第8條，免辦函對該義務有何影響？",
+    "options": [
+      "以免辦函替代室內裝修審查核准",
+      "室內裝修仍按其管理辦法辦理",
+      "只需在消防局錄案，不依裝修辦法",
+      "等營業登記完成後即可免除裝修審查"
+    ],
+    "answer": 1,
+    "solution": "第8條明定取得免辦變更使用執照的核准，仍須依消防法及建築物室內裝修管理辦法等相關規定處理。題目已給定室內裝修本身屬應審查範圍，因此地方的變更使用程序例外不會免除另一套法令所生的申請義務。",
+    "explanation": "第8條明定取得免辦變更使用執照的核准，仍須依消防法及建築物室內裝修管理辦法等相關規定處理。題目已給定室內裝修本身屬應審查範圍，因此地方的變更使用程序例外不會免除另一套法令所生的申請義務。",
+    "optionExplanations": [
+      "免辦函不能替代室內裝修審查核准。",
+      "正確：免辦與室內裝修審查屬不同程序。",
+      "消防錄案不能替代室內裝修管理規定。",
+      "營業登記沒有消滅該既有法定義務。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法；110年4月21日府授法規字第1100092609號令修正；依第10條及地方制度法第32條自110年4月23日施行。",
+    "explanationSources": [
+      {
+        "title": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法第 8 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001001"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5011",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5011,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜營業代碼與建築用途核對",
+    "question": "臺中申請營利事業登記的營業項目已正確填列經濟部代碼，承租人認為不需再比對建築物用途。依建築物營業用途作業規定第3點，應如何審查？",
+    "options": [
+      "以經濟部代碼填列完成作為核對建築用途的充分依據",
+      "改由土地分區證明取代代碼和建築使用類組核對",
+      "只看租約約定的營業範圍，不另看建築使用類組",
+      "核對代碼填列之外，仍須符合建築使用類組及用途"
+    ],
+    "answer": 3,
+    "solution": "第3點同時要求按經濟部的營業項目代碼表填寫，並符合建築物所屬使用類組及用途。代碼主要回答營業內容如何申報，建築用途回答該場所原合法使用能否對應申請的用途。代碼填對不會自動滿足後一項，也不是租賃契約可改變的條件。",
+    "explanation": "第3點同時要求按經濟部的營業項目代碼表填寫，並符合建築物所屬使用類組及用途。代碼主要回答營業內容如何申報，建築用途回答該場所原合法使用能否對應申請的用途。代碼填對不會自動滿足後一項，也不是租賃契約可改變的條件。",
+    "optionExplanations": [
+      "只完成代碼欄，沒有完成場所用途核對。",
+      "土地分區資料的功能不同，不能同時代替兩項。",
+      "租約授權範圍無法改變建築的合法用途。",
+      "正確：代碼填載與建築用途符合是並列要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府審查建築物營業用途作業規定；100年1月26日府授都建字第0991003545號函；官方公開現行頁，未另列生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府審查建築物營業用途作業規定第 3 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000179"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5012",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5012,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜營業審查與核准函",
+    "question": "臺中既有場所依地方一定規模以下辦法取得「核准免辦」函，再提出建築物營業用途審查。依作業規定第4點，哪項是該免辦情況明列的使用證明？",
+    "options": [
+      "目的事業主管機關的登記收件單",
+      "地方規則的免辦核准函",
+      "消防局收到副知的內部收文單",
+      "承租人與房東確認用途的同意書"
+    ],
+    "answer": 1,
+    "solution": "營業用途作業規定第4點第一款把地方免辦制度的核准函列為特定情形的建築物使用證明文件。題目已設定確有核准函，此時應提出該正式核准文件，而不是用其他機關收文或當事人的私契證明建築行政程序已完成。",
+    "explanation": "營業用途作業規定第4點第一款把地方免辦制度的核准函列為特定情形的建築物使用證明文件。題目已設定確有核准函，此時應提出該正式核准文件，而不是用其他機關收文或當事人的私契證明建築行政程序已完成。",
+    "optionExplanations": [
+      "登記收件單不證明都發局已作出核准。",
+      "正確：核准函就是該款就免辦情形點名的文件。",
+      "消防副知收文只是通知流轉，非核准本身。",
+      "私人用途同意書不能證明行政核准。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府審查建築物營業用途作業規定；100年1月26日府授都建字第0991003545號函；官方公開現行頁，未另列生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府審查建築物營業用途作業規定第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000179"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5013",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5013,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜公共使用樓層的用途圖",
+    "question": "臺中供公眾使用建築的一層，原核准圖上同層有兩種用途，均位於同一土地使用分區。現申請該樓層營業用途審查，依第4點何者正確？",
+    "options": [
+      "須同時具兩種用途及跨兩種分區，才須附平面圖說",
+      "僅當層內劃有停車空間，才須附原核准使用相關圖說",
+      "只有土地跨兩種以上分區時，才有應附平面圖說的情形",
+      "同層有兩種用途，已構成應附竣工平面圖說的情形"
+    ],
+    "answer": 3,
+    "solution": "第4點第三款先以供公眾使用建築為前提，將申請樓層有兩種以上用途，和跨越兩種以上土地使用分區列為替代條件。題目雖不跨分區，但在同一申請樓層已出現兩種用途，足以觸發這項平面圖說文件要求。",
+    "explanation": "第4點第三款先以供公眾使用建築為前提，將申請樓層有兩種以上用途，和跨越兩種以上土地使用分區列為替代條件。題目雖不跨分區，但在同一申請樓層已出現兩種用途，足以觸發這項平面圖說文件要求。",
+    "optionExplanations": [
+      "兩條件為擇一，不是必須同時具備。",
+      "停車空間不是此公共使用混合樓層條件的必要要素。",
+      "跨分區只是另一條件，不是唯一條件。",
+      "正確：用途數已達該款門檻，不須再跨兩分區。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府審查建築物營業用途作業規定；100年1月26日府授都建字第0991003545號函；官方公開現行頁，未另列生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府審查建築物營業用途作業規定第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000179"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5014",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5014,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜私人建物局部核定用途",
+    "question": "臺中非供公眾使用建築的申請樓層，有一部分在執照圖列作停車空間。營業申請書表示不把那一部分列入營業面積。依第4點第三款，對該樓層的圖說仍應如何檢核？",
+    "options": [
+      "仍屬應附使用執照相關竣工平面圖說的情形",
+      "須該樓層同時有停車空間及避難室才須附平面圖",
+      "營業範圍已不占用，故可不附任何相關平面圖",
+      "改附店面租約，就不必確認執照的部分停車用途"
+    ],
+    "answer": 0,
+    "solution": "第4點第三款第二目以非供公眾使用建物的申請樓層部分核定為停車空間或避難室，作為應附圖說的情形。即使申請人自稱已將停車空間排除，仍須靠圖說查明界線，這與禁止實際占用該空間是兩個不同的檢核。",
+    "explanation": "第4點第三款第二目以非供公眾使用建物的申請樓層部分核定為停車空間或避難室，作為應附圖說的情形。即使申請人自稱已將停車空間排除，仍須靠圖說查明界線，這與禁止實際占用該空間是兩個不同的檢核。",
+    "optionExplanations": [
+      "正確：申請樓層有部分列為停車空間即符合規定。",
+      "條文並未要求該樓層同時有兩類設施。",
+      "自述排除不能免除用圖證實原核定邊界。",
+      "租約是私人權利安排，不呈現完整原核定用途。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府審查建築物營業用途作業規定；100年1月26日府授都建字第0991003545號函；官方公開現行頁，未另列生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府審查建築物營業用途作業規定第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000179"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5015",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5015,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜無法補發圖說的替代證據",
+    "question": "臺中某營業用途案件確實無法取得原平面圖，也無法申請補發。事務所擬採由建築師依現場實測簽證繪圖的途徑，依第4點何者符合此途徑的圖說條件？",
+    "options": [
+      "比例五十分之一，僅標註全層總樓地板面積",
+      "比例一百分之一，僅標註門牌及主要出入口",
+      "比例二百分之一，標註營業範圍及面積",
+      "比例一百分之一，標註營業範圍及面積"
+    ],
+    "answer": 3,
+    "solution": "第4點第三款第三目有兩個先決事實：無法檢具平面圖，且無法申請補發。若選用建築師現場實測簽證圖說而非其他列舉證明，比例得為五十分之一或一百分之一，並須標明營業範圍與面積；只符合比例仍不完整。",
+    "explanation": "第4點第三款第三目有兩個先決事實：無法檢具平面圖，且無法申請補發。若選用建築師現場實測簽證圖說而非其他列舉證明，比例得為五十分之一或一百分之一，並須標明營業範圍與面積；只符合比例仍不完整。",
+    "optionExplanations": [
+      "比例可用，但全層總面積不代替營業範圍及面積。",
+      "門牌和出入口不能代替應標示的營業範圍及面積。",
+      "二百分之一不是所列此類實測圖比例。",
+      "正確：比例與範圍、面積標註均齊備。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府審查建築物營業用途作業規定；100年1月26日府授都建字第0991003545號函；官方公開現行頁，未另列生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府審查建築物營業用途作業規定第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000179"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5016",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5016,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜分區證明與執照地號",
+    "question": "臺中某店面歷經土地重測，分區證明的地號與使用執照記載不同。申請營業用途審查時，依第4點第五款應補哪一份特定資料？",
+    "options": [
+      "門牌整編證明的第二份影本",
+      "建築改良物登記簿謄本",
+      "不動產租賃契約的付款表",
+      "營業項目代碼查詢結果"
+    ],
+    "answer": 1,
+    "solution": "第4點第五款正處理分區證明與使用執照地號不同，且有分割、重測或需要確定營業面積的情形，明列應附建築改良物登記簿謄本。門牌與地號是不同辨識方式，檢附門牌資料不會消除應提供的登記證明。",
+    "explanation": "第4點第五款正處理分區證明與使用執照地號不同，且有分割、重測或需要確定營業面積的情形，明列應附建築改良物登記簿謄本。門牌與地號是不同辨識方式，檢附門牌資料不會消除應提供的登記證明。",
+    "optionExplanations": [
+      "門牌整編有另一文件項目，不能替代本款。",
+      "正確：這是條款針對地號落差所列資料。",
+      "租金支付證據不建立建物登記對應。",
+      "營業代碼與地號重測無關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府審查建築物營業用途作業規定；100年1月26日府授都建字第0991003545號函；官方公開現行頁，未另列生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府審查建築物營業用途作業規定第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000179"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5017",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5017,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜營業使用維護切結",
+    "question": "臺中營業用途審查文件內，申請人擬簽一份僅說明租期內自行保固招牌的切結。依第4點第八款，該款要求的是哪一種內容？",
+    "options": [
+      "證明既有公共設施為租賃範圍，並切結只做內部使用",
+      "證明申請範圍未妨礙相關設施，並切結依法維護其合法使用與安全",
+      "證明維持商號名稱不變，並切結續用原本營業項目代碼",
+      "證明營業地點標示正確，並切結自行維護招牌外觀"
+    ],
+    "answer": 1,
+    "solution": "第4點第八款的切結證明聚焦於申請範圍不得妨礙防火避難設施或構造設備，及依法維護設施合法使用和設備安全。不涉及如何設計或施工；題目重點是辨認應證明及持續維護的對象，而不是以商業或租賃承諾替代。",
+    "explanation": "第4點第八款的切結證明聚焦於申請範圍不得妨礙防火避難設施或構造設備，及依法維護設施合法使用和設備安全。不涉及如何設計或施工；題目重點是辨認應證明及持續維護的對象，而不是以商業或租賃承諾替代。",
+    "optionExplanations": [
+      "租用公共設施不表示可以納入營業範圍。",
+      "正確：正確包含既有不妨礙狀態與後續維護。",
+      "商號和代碼不是安全設施的切結內容。",
+      "招牌外觀保證不是本款所要求的切結。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府審查建築物營業用途作業規定；100年1月26日府授都建字第0991003545號函；官方公開現行頁，未另列生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府審查建築物營業用途作業規定第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000179"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5018",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5018,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜舊建物樓上營業證明",
+    "question": "臺中一件舊有合法建物擬使用第三層營業，該建物未領使用執照。就營業用途審查第4點第九款，不論另有其他應附資料，下列哪項文件方式正確？",
+    "options": [
+      "以管委會維護紀錄正本替代專業者的安全簽證",
+      "將上一手營業登記影印，由申請人註明結構安全",
+      "由出租人開立樓層使用證明，影本蓋公司章即可",
+      "提交建築師、結構技師或相關技師開立的結構安全證明正本"
+    ],
+    "answer": 3,
+    "solution": "第4點第九款針對使用舊有建物第二層以上且未領使用執照的情形，要求建築師、結構技師或相關技師開立結構安全證明。下一段另外指定正本並載明營業地址、地號、面積及專業者資料，不能僅用出租人陳述或先前營業登記。",
+    "explanation": "第4點第九款針對使用舊有建物第二層以上且未領使用執照的情形，要求建築師、結構技師或相關技師開立結構安全證明。下一段另外指定正本並載明營業地址、地號、面積及專業者資料，不能僅用出租人陳述或先前營業登記。",
+    "optionExplanations": [
+      "管理維護與專業安全證明的目的不同。",
+      "既有營業登記不等於建築結構安全簽證。",
+      "出租人不是該款開證的專業角色，影本也不合。",
+      "正確：樓層、未領證、專業人員與正本條件均相符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府審查建築物營業用途作業規定；100年1月26日府授都建字第0991003545號函；官方公開現行頁，未另列生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府審查建築物營業用途作業規定第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000179"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5019",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5019,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜非都市土地應附文件",
+    "question": "臺中一處營業用途審查基地已確定屬非都市土地，提出的執照圖則有原用途註記。就第4點第二款核對土地管制文件，下列哪一項正確？",
+    "options": [
+      "應提供非都市土地編定用地證明",
+      "營業項目代碼表能代替土地管制文件",
+      "權利證明已列地號即可取代編定用地證明",
+      "執照原用途圖說可同時視為編定用地證明"
+    ],
+    "answer": 0,
+    "solution": "第4點分列建築使用證明、土地使用分區證明或非都市土地編定用地證明，以及在條件下應附的竣工圖說。題目確定標的屬非都市土地，所以土地管制這一項應以編定用地證明核對，而不能推定建築原用途即等於土地編定。",
+    "explanation": "第4點分列建築使用證明、土地使用分區證明或非都市土地編定用地證明，以及在條件下應附的竣工圖說。題目確定標的屬非都市土地，所以土地管制這一項應以編定用地證明核對，而不能推定建築原用途即等於土地編定。",
+    "optionExplanations": [
+      "正確：非都市土地依法規列舉附編定用地證明。",
+      "營業種類不是土地管制資料。",
+      "標示地號可辨識土地，但不證明編定用途。",
+      "建築原核准用途與土地編定應分開核對。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府審查建築物營業用途作業規定；100年1月26日府授都建字第0991003545號函；官方公開現行頁，未另列生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府審查建築物營業用途作業規定第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000179"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5020",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5020,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜營業範圍與非營業設施",
+    "question": "臺中一樓營業案把建物原核定、自用的附設儲藏室編入對外營業範圍，其他申請文件均備齊。依營業用途作業規定第6點，哪項成立？",
+    "options": [
+      "附設儲藏室未收費時，可以納入營業範圍",
+      "只要營業代碼與申請書相符，即可將其納入",
+      "附設自用儲藏室不得占入申請的營業範圍",
+      "自用儲藏室屬私領域，所有人同意即可占入"
+    ],
+    "answer": 2,
+    "solution": "第6點將建築物附設停車空間、防空避難設備、自用儲藏室及其他公共設施明列為營業範圍不得占用的空間。它關心的是申請圖界線和核定附設設施是否重疊，不以房東同意、個別房間收費與否或文件形式完整而改變。",
+    "explanation": "第6點將建築物附設停車空間、防空避難設備、自用儲藏室及其他公共設施明列為營業範圍不得占用的空間。它關心的是申請圖界線和核定附設設施是否重疊，不以房東同意、個別房間收費與否或文件形式完整而改變。",
+    "optionExplanations": [
+      "是否個別收費不是條文安排的辨識要件。",
+      "代碼相符不會免除營業範圍限制。",
+      "正確：自用儲藏室是條文明列不得占用的附設空間。",
+      "所有人的私法同意並不提供本點例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府審查建築物營業用途作業規定；100年1月26日府授都建字第0991003545號函；官方公開現行頁，未另列生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府審查建築物營業用途作業規定第 6 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000179"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5021",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5021,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜類組與構造兩類免辦表",
+    "question": "臺中既有建物擬議變動不涉及使用類組變更，但與原核定使用不同且涉及主要構造。設計人想核對有無地方免辦規定。依該辦法第4、5條，下列哪項正確？",
+    "options": [
+      "查中央辦法附表二，直接以用途類組名稱作為免辦判準",
+      "僅依營業用途審查文件表，確認所附文件完整即得免辦",
+      "查第4條附表一，因同一類組是使用類組變更情形",
+      "查第5條附表二，確認是否符合其中所列情形"
+    ],
+    "answer": 3,
+    "solution": "地方法規以第4條附表一處理使用類組的變更，以第5條附表二處理主要構造、防火區劃等與原核定使用不合的變更。題目已排除換類組，應核對後一張表；即使符合所列情形，還要再看第7條是否須申請。",
+    "explanation": "地方法規以第4條附表一處理使用類組的變更，以第5條附表二處理主要構造、防火區劃等與原核定使用不合的變更。題目已排除換類組，應核對後一張表；即使符合所列情形，還要再看第7條是否須申請。",
+    "optionExplanations": [
+      "中央類組附表是認定用途，不是地方構造免辦表。",
+      "營業用途送件清單不能判定建築變更免辦。",
+      "題目未換類組，不能以第4條情形判斷。",
+      "正確：依法改查第5條所指的地方附表二。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法；110年4月21日府授法規字第1100092609號令修正；依第10條及地方制度法第32條自110年4月23日施行。",
+    "explanationSources": [
+      {
+        "title": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001001"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5022",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5022,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜特殊原則的適用對象",
+    "question": "臺中一件變更使用執照案的申請用途，不屬維護公共安全方案營建管理執行計畫的第一或第二順序。法律練習只問市府「變更使用執照違章建築處理原則」第2點的適用範圍，何者正確？",
+    "options": [
+      "不落在該原則處理對象，仍須另外查其他適用規定",
+      "整幢曾供公眾使用一律適用，不必辨別申請用途",
+      "所有變更使用案一律適用，第一二順序只影響收件順序",
+      "只有發現任何違建時才適用，申請用途的順序不是要件"
+    ],
+    "answer": 0,
+    "solution": "第2點是依變更使用案的申請用途識別處理對象，明列維護公共安全方案營建管理執行計畫第一及第二順序對象。題示用途沒有落入該名單，不能直接引用此原則當作本案處理程序；但不因此變成免受其他建築或違建法規規範。",
+    "explanation": "第2點是依變更使用案的申請用途識別處理對象，明列維護公共安全方案營建管理執行計畫第一及第二順序對象。題示用途沒有落入該名單，不能直接引用此原則當作本案處理程序；但不因此變成免受其他建築或違建法規規範。",
+    "optionExplanations": [
+      "正確：先排除本原則，再依個案核對其他規定。",
+      "曾經使用的事實不能替代新申請用途的分類。",
+      "第一及第二順序是本原則適用條件。",
+      "發現違建不是此點唯一判斷依據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市建築物變更使用執照違章建築處理原則；105年8月26日府授都管字第1050186183號函修正第3點；官方公開現行頁，未另列生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物變更使用執照違章建築處理原則第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5023",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5023,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜列舉違規的處置證明",
+    "question": "臺中變更使用案已符合該市違章處理原則第2點，查有第3點列舉、須併案處理且不適用例外的違章。只問核准前應具備的文件與程序，何者正確？",
+    "options": [
+      "申請人只須簽承諾書，核准後再補完成前照片",
+      "承辦機關先核准，申請人完工後才另送處置計畫",
+      "申請人應先協調處置完成，附完成後照片入卷",
+      "以處置前照片記錄位置，即可代替完成後照片"
+    ],
+    "answer": 2,
+    "solution": "第3點以申請案核准之前完成違章處置為條件，並明定由申請人自行協調，拆除完成後照片列入申請卷宗。此是文件與程序判斷，不是在指定實際拆除工法，也不因原始現況已拍照紀錄而改變完成證明。",
+    "explanation": "第3點以申請案核准之前完成違章處置為條件，並明定由申請人自行協調，拆除完成後照片列入申請卷宗。此是文件與程序判斷，不是在指定實際拆除工法，也不因原始現況已拍照紀錄而改變完成證明。",
+    "optionExplanations": [
+      "處置承諾不能替代已完成的事實與照片。",
+      "不能把主案核准提前到原則所列前置要求之前。",
+      "正確：在核准前處理完並附完成後照片才符合條文。",
+      "處置前照片與完成後照片證明的是不同狀態。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市建築物變更使用執照違章建築處理原則；105年8月26日府授都管字第1050186183號函修正第3點；官方公開現行頁，未另列生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物變更使用執照違章建築處理原則第 3 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5024",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5024,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜無礙避難設施例外",
+    "question": "臺中某變更使用案適用市府違章處理原則，一設施是地面層外既有遮雨棚架，依法定必要出入口寬度核對確無妨礙逃生，且不涉及第3點其他列舉項目。只看第3點第1款，何者正確？",
+    "options": [
+      "因是建築物外部構件，只有主管機關核准後才可判斷",
+      "不因它是棚架而列為本款必須併案的違建",
+      "只要未納入營業面積，便可認定所有違建均豁免處理",
+      "一律依本款併案處置，是否妨礙逃生不在考慮範圍"
+    ],
+    "answer": 1,
+    "solution": "第3點第一款處理地面層必要出入口受阻或封閉的情形，但將無礙逃生的遮雨棚架等設施排除。題目已明確給出無礙逃生及不涉及其他款的條件，因此不能僅以棚架名稱要求依本款併案，但也不能據此推論它已被認定合法。",
+    "explanation": "第3點第一款處理地面層必要出入口受阻或封閉的情形，但將無礙逃生的遮雨棚架等設施排除。題目已明確給出無礙逃生及不涉及其他款的條件，因此不能僅以棚架名稱要求依本款併案，但也不能據此推論它已被認定合法。",
+    "optionExplanations": [
+      "題目已依必要出入口條件確認事實，本款未設定此種先核准的判斷程序。",
+      "正確：是否妨礙逃生是本款例外的重點。",
+      "營業圖界線並非本款例外條件，也不免除其他規定。",
+      "忽略條文對無礙逃生設施的明文排除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市建築物變更使用執照違章建築處理原則；105年8月26日府授都管字第1050186183號函修正第3點；官方公開現行頁，未另列生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物變更使用執照違章建築處理原則第 3 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5025",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5025,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜屋頂避難面積例外",
+    "question": "臺中某變更使用案適用市府違章處理原則，申請範圍在三樓，與地面層屬同一戶，可經該戶室內梯自地面層直接避難逃生。依第3點第2款，僅對該款屋頂平台避難面積檢討應如何認定？",
+    "options": [
+      "只要和地面層是同一戶可免檢討，不必查戶內梯和直接逃生",
+      "三樓均不適用例外，只有地下或地面層可免檢討",
+      "題示三項條件合於例外，本款屋頂平台項目可免檢討",
+      "只要三樓以下即免檢討，不論有無同戶及地面層逃生條件"
+    ],
+    "answer": 2,
+    "solution": "第3點第二款對位於三樓以下與地面層同一戶、並可經該戶室內梯自地面層直接避難逃生者設例外。這些事實需一併出現，不能只抓樓層數或只抓所有人稱呼。例外限於本款的屋頂平台項目，不表示其他條款一併免查。",
+    "explanation": "第3點第二款對位於三樓以下與地面層同一戶、並可經該戶室內梯自地面層直接避難逃生者設例外。這些事實需一併出現，不能只抓樓層數或只抓所有人稱呼。例外限於本款的屋頂平台項目，不表示其他條款一併免查。",
+    "optionExplanations": [
+      "仍須符合戶內梯及自地面層直接避難。",
+      "條文也有符合所列事實的三樓以下同戶例外。",
+      "正確：同一戶、樓層及直接逃生要件均已給定。",
+      "樓層不是這一類例外的唯一要件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市建築物變更使用執照違章建築處理原則；105年8月26日府授都管字第1050186183號函修正第3點；官方公開現行頁，未另列生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物變更使用執照違章建築處理原則第 3 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5026",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5026,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜不同逃生路徑例外",
+    "question": "臺中一件變更使用案適用市府違章處理原則。題設該案可不經直通樓梯直接避難逃生，且不涉及其他款事項。就第3點第3款本身，何者正確？",
+    "options": [
+      "即使能直接逃生，本款仍只准地面層與地下層免檢討",
+      "該條件符合本款免檢討例外，其他規定另行查核",
+      "凡建物設有直通樓梯，本款一律沒有免檢討可能",
+      "該條件只有第3點第2款的屋頂平台例外可用"
+    ],
+    "answer": 1,
+    "solution": "第3點第三款處理直通樓梯有妨礙法定樓梯寬度的違建，同款另設不經直通樓梯而能直接避難逃生的例外。本題只測該既定空間條件對本款程序的效果，沒有將直通樓梯是否存在直接當作否定例外，也沒有把第二款條件搬入第三款。",
+    "explanation": "第3點第三款處理直通樓梯有妨礙法定樓梯寬度的違建，同款另設不經直通樓梯而能直接避難逃生的例外。本題只測該既定空間條件對本款程序的效果，沒有將直通樓梯是否存在直接當作否定例外，也沒有把第二款條件搬入第三款。",
+    "optionExplanations": [
+      "本款例外以逃生路徑為準，未以這兩樓層為限。",
+      "正確：直接逃生且不經該類樓梯是第三款列明的例外。",
+      "有設置樓梯本身不是剝奪例外的條件。",
+      "屋頂平台和直通樓梯分屬不同款，各有例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市建築物變更使用執照違章建築處理原則；105年8月26日府授都管字第1050186183號函修正第3點；官方公開現行頁，未另列生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物變更使用執照違章建築處理原則第 3 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5027",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5027,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜所有權內的專業簽證例外",
+    "question": "臺中適用該市變更使用違章處理原則的案件，有一處位於申請人所有權範圍內的防火間隔違建。建築師已檢討簽證確認現況符合建築技術規則所指兩條規定，且題示不涉及整體性防火間隔和防火巷。只看第3點第5款，何者正確？",
+    "options": [
+      "產權在申請人名下即須處置，本款無簽證例外",
+      "有建築師簽證後可連同整體性防火間隔一併排除檢核",
+      "建築師簽證只替代現況照，仍須由地主出具承諾書才構成例外",
+      "符合本款專業簽證的例外，不依本款要求併案處置"
+    ],
+    "answer": 3,
+    "solution": "第3點第五款針對申請人所有權範圍內的防火間隔違建，但經建築師檢討簽證現況符合條文明指的兩條規定者除外。第三點第六款另列整體性防火間隔及防火巷，不可把第五款的限定例外擴張套用到第六款。",
+    "explanation": "第3點第五款針對申請人所有權範圍內的防火間隔違建，但經建築師檢討簽證現況符合條文明指的兩條規定者除外。第三點第六款另列整體性防火間隔及防火巷，不可把第五款的限定例外擴張套用到第六款。",
+    "optionExplanations": [
+      "忽略第五款但書。",
+      "整體性事項屬第六款不同範圍。",
+      "補一份地主承諾書不是條文列出的例外加件。",
+      "正確：所有權範圍與規定所需專業簽證已明確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市建築物變更使用執照違章建築處理原則；105年8月26日府授都管字第1050186183號函修正第3點；官方公開現行頁，未另列生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物變更使用執照違章建築處理原則第 3 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5028",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5028,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜未列舉事項的另案處理",
+    "question": "臺中變更使用案適用該市違章處理原則。同幢有一處違章，已確認完全不屬第3點各款，且未因其他事由要求併案。依第4點應如何處置？",
+    "options": [
+      "由都發局逕視為合法使用，不再啟動違章管理程序",
+      "將違章位置載入變更使用新執照，以執照取代後續處理",
+      "依違章建築處理辦法另續處，不依本原則要求併案拆除",
+      "仍納入變更使用執照案，必須等拆除合格後才能核准"
+    ],
+    "answer": 2,
+    "solution": "第4點把第3點以外的違章建築，留由一般違章建築處理辦法續行，不要求與變更使用核准併案拆除。它分開兩條程序，並沒有給違章合法化的效果。考題應以是否屬第3點列舉為界，而不是以同幢即全部合併。",
+    "explanation": "第4點把第3點以外的違章建築，留由一般違章建築處理辦法續行，不要求與變更使用核准併案拆除。它分開兩條程序，並沒有給違章合法化的效果。考題應以是否屬第3點列舉為界，而不是以同幢即全部合併。",
+    "optionExplanations": [
+      "未要求併案不等於認定為合法或不處理。",
+      "新執照無法替代第4點指向的違章處理。",
+      "正確：依一般違章規定續處與不併案是並存效果。",
+      "超出第3點範圍時第4點不要求併案拆除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市建築物變更使用執照違章建築處理原則；105年8月26日府授都管字第1050186183號函修正第3點；官方公開現行頁，未另列生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物變更使用執照違章建築處理原則第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002891"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5029",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5029,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中既有建築用途管理｜附表一明列的直接變更",
+    "question": "臺中建案符合地方免辦辦法附表一，且該列明載免提出申請，分區容許及其他適用規定均符合。本案不另須營業或立案登記。只就第6條第一項，哪項辦理方式正確？",
+    "options": [
+      "須待目的事業主管機關完成營業登記，才可變更使用",
+      "得不向都發局提出該免辦申請，逕行變更使用",
+      "應改向消防局申請核准免辦，以取代向都發局送件",
+      "仍須提供權利證明及執照圖說，始得向都發局申請免辦"
+    ],
+    "answer": 1,
+    "solution": "第6條第一項先規定一般免辦申請應具文件向都發局提出，另對附表一明定得免申請的案件允許逕行變更。題目刻意排除營業或立案登記及其他法令未盡事項，所測僅是該項針對特定附表案例的程序簡化。",
+    "explanation": "第6條第一項先規定一般免辦申請應具文件向都發局提出，另對附表一明定得免申請的案件允許逕行變更。題目刻意排除營業或立案登記及其他法令未盡事項，所測僅是該項針對特定附表案例的程序簡化。",
+    "optionExplanations": [
+      "題示不須營業登記，不能把登記當作必經程序。",
+      "正確：明載免申請的情況適用第6條例外。",
+      "消防局不是本條的免辦申請核准機關。",
+      "套用了同項一般應送件程序，未辨認例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法；110年4月21日府授法規字第1100092609號令修正；依第10條及地方制度法第32條自110年4月23日施行。",
+    "explanationSources": [
+      {
+        "title": "臺中市一定規模以下建築物申請免辦理變更使用執照辦法第 6 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001001"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4283",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4283,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜曲殼幾何與分層參與",
+    "question": "兩份曲殼試驗圖都畫有下層薄磚、上層混凝土。一份說明中僅將磚層視為澆置時的承托面，另一份最後也計其結構參與。這兩張圖的外觀相近，工程解讀上有何差別？",
+    "options": [
+      "磚層是不是位於混凝土下面",
+      "混凝土最後是否仍覆蓋在磚面上",
+      "平面圖是否能辨識曲殼方向",
+      "有無把磚層納入最終內力計算"
+    ],
+    "answer": 3,
+    "solution": "薄磚留在構件內只代表它沒有取下，並不能說明是否把其剛度及內力列入最終結構模型。兩個假設的材料組成相同，但參與受力的範圍不同，須另以界面傳力及整體試驗支持。",
+    "explanation": "薄磚留在構件內只代表它沒有取下，並不能說明是否把其剛度及內力列入最終結構模型。兩個假設的材料組成相同，但參與受力的範圍不同，須另以界面傳力及整體試驗支持。",
+    "optionExplanations": [
+      "兩張圖已畫同一上下關係",
+      "這是外觀上的共同狀態",
+      "平面方向不是要比較的假定",
+      "正確：是最後計算邊界的差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4284",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4284,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜曲殼幾何與分層參與",
+    "question": "薄磚複合曲殼按實際曲面鋪設，水平均布載重已給每平方米水平投影值。若把它分成等曲面面積但坡度不同的區域，應如何量化每區總豎向力？",
+    "options": [
+      "以各區水平投影面積乘以給定載重",
+      "取所有區中心標高的平均作面積",
+      "用各區平均拱高乘以給定載重",
+      "按各區曲面積乘載重，因鋪設面積相等"
+    ],
+    "answer": 0,
+    "solution": "每平方米的荷載必須和其定義面積一致。本題給的是水平投影基準，坡度不同的等曲面積分區不一定有等投影面積；逐區先求投影再乘單位荷載，可以維持全殼的豎向力守恆。",
+    "explanation": "每平方米的荷載必須和其定義面積一致。本題給的是水平投影基準，坡度不同的等曲面積分區不一定有等投影面積；逐區先求投影再乘單位荷載，可以維持全殼的豎向力守恆。",
+    "optionExplanations": [
+      "正確：配合題給投影基準",
+      "平均高程不能轉成分區面積",
+      "坡高長度不是面積",
+      "混用曲面與投影面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4285",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4285,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜曲殼幾何與分層參與",
+    "question": "一片假想薄磚複合曲殼在同一殼面截面上，兩模型分別給磚層壓力八千牛頓及混凝土壓力十二千牛頓，或磚層零及混凝土二十千牛頓。兩組壓力同向。僅用全截面二十千牛頓的總壓力可分辨兩模型嗎？",
+    "options": [
+      "不可，因此兩種模型局部應力也完全相同",
+      "可以，磚層有力時總壓力一定更大",
+      "可以，總壓力必須只來自混凝土",
+      "不可，總壓力相同而分層參與可能不同"
+    ],
+    "answer": 3,
+    "solution": "總內力是各層內力相加，題中的兩組都得到二十千牛頓。這個合量沒有保留每層受力的資訊，若要區分薄磚是否參與，需有分層應變、材料模式及相應的力學量測。",
+    "explanation": "總內力是各層內力相加，題中的兩組都得到二十千牛頓。這個合量沒有保留每層受力的資訊，若要區分薄磚是否參與，需有分層應變、材料模式及相應的力學量測。",
+    "optionExplanations": [
+      "總值相同並不能代表同分布",
+      "對照總數已相同",
+      "第一模型含有磚層分量",
+      "正確：分層配比不由同一總值決定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4286",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4286,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜曲殼幾何與分層參與",
+    "question": "同一曲殼試體採用非對稱荷載，法向位移場測得一側較大。若想判斷是荷載分布不對稱或試體形狀偏差，最有用的額外資料為何？",
+    "options": [
+      "以名義設計的對稱剖面替代實測幾何",
+      "對照無載初始曲面及實際載荷空間分布",
+      "將所有測點沿殼面取平均後不看位置",
+      "只取最大位移的大小作唯一判定"
+    ],
+    "answer": 1,
+    "solution": "非對稱位移可能來自外載分布、初始曲面或支承條件。要辨別前兩者，應保存兩種獨立的觀測資料；只看最後位移會把影響疊在一起，也不能用名義形狀替代實體偏差。",
+    "explanation": "非對稱位移可能來自外載分布、初始曲面或支承條件。要辨別前兩者，應保存兩種獨立的觀測資料；只看最後位移會把影響疊在一起，也不能用名義形狀替代實體偏差。",
+    "optionExplanations": [
+      "預先假定名義對稱妨礙辨別",
+      "正確：有兩個可獨立核對的變數",
+      "平均抹去空間形狀",
+      "峰值不能說明影響來源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4287",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4287,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜曲殼幾何與分層參與",
+    "question": "薄磚和混凝土雙層在曲殼的一處量得過界面開口。若題目只問此讀數可支持的觀察，下列何者恰當？",
+    "options": [
+      "整個殼的界面所有處都出現等量開口",
+      "同位置沿界面相對滑移必為相同數值",
+      "同一位置必無任何切向的相對變形",
+      "該測點附近兩層具有法向相對分離"
+    ],
+    "answer": 3,
+    "solution": "界面開口對應於沿界面法線方向的兩層相對位移。切向滑移是另一個位移分量；單一點有開口不能提供切向的大小與方向，也不能推及其他位置都存在同樣的狀態。",
+    "explanation": "界面開口對應於沿界面法線方向的兩層相對位移。切向滑移是另一個位移分量；單一點有開口不能提供切向的大小與方向，也不能推及其他位置都存在同樣的狀態。",
+    "optionExplanations": [
+      "單點不足以取得全場",
+      "正交分量無固定大小關係",
+      "不能由法向結論排除切向",
+      "正確：開口直接表示法向相對位移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4288",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4288,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜曲殼幾何與分層參與",
+    "question": "薄磚拱面下方的一處光學目標以固定實驗室坐標量位移，報告要同時描述沿殼面的移動與垂直曲面的移動。應採哪項方法？",
+    "options": [
+      "依該點的局部切向與法向分解全域位移",
+      "把水平分量一律稱為切向位移",
+      "把豎直分量一律稱為法向位移",
+      "不分方向直接將各帶號分量相加"
+    ],
+    "answer": 0,
+    "solution": "彎曲曲面各點的切平面與法線方向未必和實驗室坐標一致，因此應在各點使用相應的局部坐標系。只有特別水平的殼面局部才可把鉛直軸直接視為法線，不能全場直接套用。",
+    "explanation": "彎曲曲面各點的切平面與法線方向未必和實驗室坐標一致，因此應在各點使用相應的局部坐標系。只有特別水平的殼面局部才可把鉛直軸直接視為法線，不能全場直接套用。",
+    "optionExplanations": [
+      "正確：按每點的表面方位分解",
+      "水平未必與曲面相切",
+      "豎直未必沿表面法線",
+      "分量代數和不代表指定方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4289",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4289,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜曲殼幾何與分層參與",
+    "question": "某假想局部曲面薄磚層法線和全域豎直方向平行，混凝土目標向下三毫米、薄磚目標向下同為三毫米。切向位移未量。可支持什麼？",
+    "options": [
+      "兩材料在兩個主方向的應力均完全一致",
+      "監測位置的任何界面相對位移均為零",
+      "監測位置的鉛直相對位移為零",
+      "整片薄磚與混凝土等效完全黏結"
+    ],
+    "answer": 2,
+    "solution": "同時同向的兩個鉛直讀值相等，可支持指定位置在此方向沒有相對位移。量測既沒有給切向資訊，也不是整個界面的資料，故不能直接把結果解讀為所有方向或所有位置皆完全黏結。",
+    "explanation": "同時同向的兩個鉛直讀值相等，可支持指定位置在此方向沒有相對位移。量測既沒有給切向資訊，也不是整個界面的資料，故不能直接把結果解讀為所有方向或所有位置皆完全黏結。",
+    "optionExplanations": [
+      "位移差零也不等於應力相同",
+      "切向沒有量到",
+      "正確：同方向同時讀值相減為零",
+      "局部單方向不代表整體"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4290",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4290,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜曲殼幾何與分層參與",
+    "question": "薄磚混凝土曲殼的內外表面曲率皆為正，但研究只在殼面正中央量得一個點的豎向位移。能否由這筆資料辨識受力是否由膜作用主導？",
+    "options": [
+      "不能，因此能直接確定只有局部板彎曲",
+      "不能，還需多點變形、應變或受力資料",
+      "能，有曲面形狀就必定純膜作用",
+      "能，量到一點位移就已取得全部內力"
+    ],
+    "answer": 1,
+    "solution": "殼面幾何使膜作用成為可能，但荷載與邊界也可引入局部彎曲。單一位移只報告一個位置的反應，不能區分各機制所占比例；可增設面內應變和截面變形作對照。",
+    "explanation": "殼面幾何使膜作用成為可能，但荷載與邊界也可引入局部彎曲。單一位移只報告一個位置的反應，不能區分各機制所占比例；可增設面內應變和截面變形作對照。",
+    "optionExplanations": [
+      "資訊不足也不能斷定只有彎曲",
+      "正確：需要可區分機制的資料",
+      "曲面不排除彎曲",
+      "單位移不能求完整內力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4291",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4291,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜界面行為與量測邊界",
+    "question": "複合曲殼實驗另取部分薄磚、砂漿和混凝土，各自做材料試驗；若只看到個別材料數據，最欠缺哪項獨立資訊才能知道共同受力程度？",
+    "options": [
+      "薄磚生產廠的辦公地址",
+      "磚層與混凝土層間實際傳力關係",
+      "沒有組合時各試件採用的外觀顏色",
+      "所有個別材料的檔案命名方式"
+    ],
+    "answer": 1,
+    "solution": "個別材料試驗可以給各材的物性，卻不能表明兩層組合後能傳多少剪力或承受多少相對位移。複合程度還須透過界面試驗及整體變形核對，不能把各材的性能直接當成界面的性能。",
+    "explanation": "個別材料試驗可以給各材的物性，卻不能表明兩層組合後能傳多少剪力或承受多少相對位移。複合程度還須透過界面試驗及整體變形核對，不能把各材的性能直接當成界面的性能。",
+    "optionExplanations": [
+      "辦公地址與傳力無直接關係",
+      "正確：這是組合後新增的力學資訊",
+      "色彩不是界面力學觀測",
+      "命名不能描述傳力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4292",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4292,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜界面行為與量測邊界",
+    "question": "兩組薄磚混凝土曲面界面小試片尺寸相同。一組試驗讓兩面沿界面互相滑動，另一組讓兩層沿法線互相分離。若兩組峰值力相同，能否把兩種量測曲線合併成一條？",
+    "options": [
+      "不能，因此兩件的峰值必須重新改寫",
+      "可以，因試片尺寸相同即可換用",
+      "不能，兩試驗的主作用方向與位移分量不同",
+      "可以，因峰值相同即完全定義整條曲線"
+    ],
+    "answer": 2,
+    "solution": "剪滑與開口是不同的界面變形模式，峰值力碰巧相同，不會讓兩種作用的完整曲線一致。報告需要清楚說明受力方向及量到的相對位移，再分別核對以何種方式提供給模型。",
+    "explanation": "剪滑與開口是不同的界面變形模式，峰值力碰巧相同，不會讓兩種作用的完整曲線一致。報告需要清楚說明受力方向及量到的相對位移，再分別核對以何種方式提供給模型。",
+    "optionExplanations": [
+      "分開解讀不需改寫觀測",
+      "尺寸相同不改訊號分量",
+      "正確：主變形模式不同",
+      "單一峰值不能定出全曲線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4293",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4293,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜界面行為與量測邊界",
+    "question": "同材兩塊薄磚與混凝土界面試片，甲面積八千平方毫米、反力十二千牛頓，乙面積一萬二千平方毫米、反力十八千牛頓。兩讀值均為同一規範化位移時取得。名義平均應力如何比較？",
+    "options": [
+      "相同，皆為一點五兆帕",
+      "相同，皆為三兆帕",
+      "甲高百分之五十",
+      "乙高百分之五十"
+    ],
+    "answer": 0,
+    "solution": "反力隨名義面積一起增長，故不能以絕對力判斷面積平均的比較。應對每片分別將牛頓數除以平方毫米數，兩片皆為一點五牛頓每平方毫米；結果也不能代表局部峰值應力。",
+    "explanation": "反力隨名義面積一起增長，故不能以絕對力判斷面積平均的比較。應對每片分別將牛頓數除以平方毫米數，兩片皆為一點五牛頓每平方毫米；結果也不能代表局部峰值應力。",
+    "optionExplanations": [
+      "正確：各自用名義面積除得同值",
+      "沒有再乘二的依據",
+      "分別計算才可知面積效應",
+      "十八與十二的力比不等於應力比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4294",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4294,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜界面行為與量測邊界",
+    "question": "複合殼模型的混凝土彈性模數加大，同時把界面剪切剛度調低，仍能和同一條全殼載重位移曲線吻合。其含義是什麼？",
+    "options": [
+      "較大模數證明界面在實體沒有任何滑移",
+      "較小界面剛度證明全殼未承受混凝土力",
+      "此一整體曲線可能無法唯一識別兩項參數",
+      "兩項材料參數皆已被此曲線唯一量得"
+    ],
+    "answer": 2,
+    "solution": "全殼位移由多項機制疊加控制，不同參數組合可能互相補償。即使配對同一條曲線，也不足以確定各輸入值唯一；可增加界面滑移、局部應變或材料量測作獨立驗證。",
+    "explanation": "全殼位移由多項機制疊加控制，不同參數組合可能互相補償。即使配對同一條曲線，也不足以確定各輸入值唯一；可增加界面滑移、局部應變或材料量測作獨立驗證。",
+    "optionExplanations": [
+      "材料模數不能直接判斷界面狀態",
+      "變弱不等於不參與",
+      "正確：觀測可能對兩因子無法分離",
+      "已存在多個可吻合組合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4295",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4295,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜界面行為與量測邊界",
+    "question": "界面小試片要重現薄磚與上殼剪滑效果。試驗甲在法向有穩定壓力，試驗乙法向自由。在相同滑移下，甲切向反力較大。何種記述較妥當？",
+    "options": [
+      "只用相同滑移值便證明兩者的名義應力總相同",
+      "兩邊界下的反力不同，不能稱為不受壓力影響的同一曲線",
+      "此結果可以直接證明無壓和有壓界面全程等效",
+      "此差異證明兩試片的砂漿彈性模數必定不同"
+    ],
+    "answer": 1,
+    "solution": "法向壓力可能使界面接觸狀態和滑移反應不同。兩組反力差異先記錄為對應兩種邊界的結果；若要分離摩擦、黏結及本體變形的作用，還須有進一步的控制條件及獨立量測。",
+    "explanation": "法向壓力可能使界面接觸狀態和滑移反應不同。兩組反力差異先記錄為對應兩種邊界的結果；若要分離摩擦、黏結及本體變形的作用，還須有進一步的控制條件及獨立量測。",
+    "optionExplanations": [
+      "相同位移不保證相同反力",
+      "正確：不忽略法向邊界的試驗差異",
+      "此讀值已不相同且非全程資訊",
+      "無法由一次比較確定材料模數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4296",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4296,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜界面行為與量測邊界",
+    "question": "上層混凝土與下層磚瓦之間有不規則輪廓，研究按照相同的名義平面面積列出比較結果。在資料表中應如何稱呼以力除以該面積所得數值？",
+    "options": [
+      "用真實起伏面積取得的局部峰值",
+      "材料各位置一致的彈性常數",
+      "不規則界面的逐點應力值",
+      "按名義面積計算的平均應力"
+    ],
+    "answer": 3,
+    "solution": "平均應力的定義須註明所用面積。題設面積是名義平面域，不是帶微小起伏的真面，也不是有效接觸點的總和。因此表中只可標記參考周界的平均，不能當作任何局部點的實際應力。",
+    "explanation": "平均應力的定義須註明所用面積。題設面積是名義平面域，不是帶微小起伏的真面，也不是有效接觸點的總和。因此表中只可標記參考周界的平均，不能當作任何局部點的實際應力。",
+    "optionExplanations": [
+      "並未使用真實起伏面積",
+      "不是材料應力應變比例",
+      "平均值未定位各點",
+      "正確：與分子分母的定義一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4297",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4297,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜界面行為與量測邊界",
+    "question": "同一剪力級下，薄磚複合界面跟蹤兩個法向間距讀值由零點四到零點九毫米，為同一零點參考；同時切向相對滑移由一點零減至零點八毫米。應如何分開報告其增量？",
+    "options": [
+      "法向減少零點二，切向增加零點五毫米",
+      "法向增加零點五，切向減少零點二毫米",
+      "合成一項滑移增加零點七毫米即可",
+      "兩者都增加零點五毫米"
+    ],
+    "answer": 1,
+    "solution": "法向與切向需各自使用相同分量的後值扣前值。法向從零點四到零點九為增加，切向從一點零到零點八是減少；兩方向正交，不能不經定義就把絕對增量相加並當作一項滑移。",
+    "explanation": "法向與切向需各自使用相同分量的後值扣前值。法向從零點四到零點九為增加，切向從一點零到零點八是減少；兩方向正交，不能不經定義就把絕對增量相加並當作一項滑移。",
+    "optionExplanations": [
+      "交換了分量",
+      "正確：各自保留方向及增減",
+      "正交分量不可如此相加",
+      "切向不是增加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4298",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4298,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜界面行為與量測邊界",
+    "question": "兩組複合曲面試體，外形和砂漿材料相同，但圈選的界面兩層先黏結，另一組僅保持單向法向接觸。若模型預設兩種界面完全相同，含義是什麼？",
+    "options": [
+      "可以直接完整呈現兩種界面的變形差異",
+      "只會將兩種試體的磚材形心高度改變",
+      "只會將曲殼正上方的荷載數值放大",
+      "省略了開口及縱向傳力條件可能不同的效果"
+    ],
+    "answer": 3,
+    "solution": "單向接觸通常只能表達指定方向的壓接，不等同能抗開口或依黏結傳力。即使材料及曲面相同，將兩種界面設定一致會刪除這些條件差異；應依問題選擇及檢視模型。",
+    "explanation": "單向接觸通常只能表達指定方向的壓接，不等同能抗開口或依黏結傳力。即使材料及曲面相同，將兩種界面設定一致會刪除這些條件差異；應依問題選擇及檢視模型。",
+    "optionExplanations": [
+      "模型未放入差異就不能再現該差異",
+      "沒有更改材料幾何位置",
+      "不是更改外載的指令",
+      "正確：明確忽略不同的相對運動約束"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4299",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4299,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜足尺曲殼與數值驗證",
+    "question": "複合殼試體網格顯示最大位移在距頂點一小段弧長處；照相機只在頂點設標記。此時圖上「試驗頂點位移」與「模型全殼最大值」如何比較？",
+    "options": [
+      "以模型最大值取代試驗尚未量到的資料",
+      "將兩者差值一律歸因於混凝土材料參數",
+      "把模型的頂點同向值另取出後與實測比對",
+      "直接將模型最大值與試驗頂點值當成同一量"
+    ],
+    "answer": 2,
+    "solution": "試驗的量測位置和數值模型的極值所在位置並不相同，因此這兩個結果對應不同物理量。應先把模型輸出取在與實驗相同測點及方向，若要核對全殼最大值，則需增加適當的全場觀測。",
+    "explanation": "試驗的量測位置和數值模型的極值所在位置並不相同，因此這兩個結果對應不同物理量。應先把模型輸出取在與實驗相同測點及方向，若要核對全殼最大值，則需增加適當的全場觀測。",
+    "optionExplanations": [
+      "模型結果不是實測缺值",
+      "位置不一致已是另一種原因",
+      "正確：同點同方向可直接比較",
+      "最大點未必在頂點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4300",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4300,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜足尺曲殼與數值驗證",
+    "question": "同樣的薄磚銜接混凝土局部區，模型把兩材交界的法向反力都取沿各材外法線為正；匯出到同一全域方向才可比對作用與反作用。在界面分析中怎麼查平衡？",
+    "options": [
+      "將兩反力投影到同一全域方向後檢查是否抵消",
+      "將下層的力改成位移再做代數相減",
+      "只核對兩欄絕對值，不必檢查方向與位置",
+      "將各材外法線上的正數直接相加視為界面外荷載"
+    ],
+    "answer": 0,
+    "solution": "兩材料在共同界面上的外法線朝向相反，兩邊各自採外法線正號時，表中的正數不一定指向同一全域方向。檢查作用與反作用前，應轉到共同坐標及對應接觸位置，再比較合力。",
+    "explanation": "兩材料在共同界面上的外法線朝向相反，兩邊各自採外法線正號時，表中的正數不一定指向同一全域方向。檢查作用與反作用前，應轉到共同坐標及對應接觸位置，再比較合力。",
+    "optionExplanations": [
+      "正確：相同坐標下檢查力平衡",
+      "力與位移不能代數相減",
+      "大小相同不足以說明方向與作用處",
+      "無視各自外法線可能相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4301",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4301,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜足尺曲殼與數值驗證",
+    "question": "複合殼試驗報告以同一殼區的乾燥階段與潮濕階段做小載重循環。試驗發現總質量變大，同時下層薄磚與上部混凝土之間的滑移曲線也略變。研究者可以先確認什麼？",
+    "options": [
+      "兩種狀態的反應不同，尚需介面與質量分開對照",
+      "差異全部由兩材界面作用改變",
+      "差異全部由水的額外質量產生",
+      "只要總質量有增量就不必留滑移資料"
+    ],
+    "answer": 0,
+    "solution": "同時變動的質量及界面反應是兩類觀測，不能只因兩項都變化就判定其中一項完全造成曲線差異。可在保持其餘條件相近的分材與界面試驗中另行對照，避免把伴隨關係當成單一因果。",
+    "explanation": "同時變動的質量及界面反應是兩類觀測，不能只因兩項都變化就判定其中一項完全造成曲線差異。可在保持其餘條件相近的分材與界面試驗中另行對照，避免把伴隨關係當成單一因果。",
+    "optionExplanations": [
+      "正確：讀值都有資訊但不能唯一歸因",
+      "未排除質量等差異",
+      "未排除界面等差異",
+      "會失去辨識界面變形的主要證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4302",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4302,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜足尺曲殼與數值驗證",
+    "question": "研究者想比對複合拱殼有限元素的「磚層下表面應變」和「混凝土上表面應變」。現場只有磚層下表面量測。如何寫核對紀錄最嚴謹？",
+    "options": [
+      "兩層上下接近，因此均已被直接核對",
+      "取兩層模型值平均後視為兩面皆吻合",
+      "將磚下讀值反號並聲稱上層已驗證",
+      "磚下可直接核對，上層仍屬模型預測"
+    ],
+    "answer": 3,
+    "solution": "直接驗證須有對應位置及方向的量測。下表面符合實驗不代表上表面分布也符合；即使模型可從假定的截面運動推估上層應變，這仍屬預測，不能描述為已有獨立實測支持。",
+    "explanation": "直接驗證須有對應位置及方向的量測。下表面符合實驗不代表上表面分布也符合；即使模型可從假定的截面運動推估上層應變，這仍屬預測，不能描述為已有獨立實測支持。",
+    "optionExplanations": [
+      "接近不表示同一量測位置",
+      "平均吻合不能證明兩面都吻合",
+      "反號本身不是上面讀值",
+      "正確：分開已驗證與待驗證的輸出"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4303",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4303,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜足尺曲殼與數值驗證",
+    "question": "薄磚與混凝土界面的小試片受拉與受剪分開量測。某分析取界面切向力—位移一段：零點五毫米時二千牛頓、一點五毫米時四千牛頓。另一界面不同寬度，且只有峰值力。問兩者可否從所列資料直接比相同區段的面積正規化剛度？",
+    "options": [
+      "可以，比較第一組最大點與第二組峰值即可",
+      "不能，第二組缺同區段位移資料，且兩組仍須各用面積",
+      "可以，只用第一組斜率除兩組平均面積",
+      "不能，因為兩組具有不同寬度就絕對不可正規化"
+    ],
+    "answer": 1,
+    "solution": "面積正規化剛度需先在相同位移區間求各組的力位移斜率，再用各自明確的參考面積。第二組只有峰值力，缺乏對應的位移曲線；不同寬度正是應說明正規化的理由，而非禁止比較。",
+    "explanation": "面積正規化剛度需先在相同位移區間求各組的力位移斜率，再用各自明確的參考面積。第二組只有峰值力，缺乏對應的位移曲線；不同寬度正是應說明正規化的理由，而非禁止比較。",
+    "optionExplanations": [
+      "不是同一位移區間的斜率",
+      "正確：缺區間資料不能換算成相同指標",
+      "不應以第一組斜率替代第二組",
+      "有足夠資料仍可正規化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4304",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4304,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜足尺曲殼與數值驗證",
+    "question": "某殼體試驗評估其永久薄磚層與上殼共同作用，紀錄一條裂紋出現在表面。研究報告不能僅由該條外觀裂紋斷言什麼？",
+    "options": [
+      "裂紋已在同位置貫穿全部磚與混凝土厚度",
+      "需查其他面與試驗量測才能判斷深度",
+      "可把它標在曲面上的指定量測網格區",
+      "表面影像可提供歷程中裂紋所在位置"
+    ],
+    "answer": 0,
+    "solution": "外觀影像能顯示視側的裂紋位置，但沒有厚度方向的完整資訊。界面及背面可能有不同反應；若要宣稱裂紋貫穿兩種材料，需要上下面及其他與厚度方向相關的證據。",
+    "explanation": "外觀影像能顯示視側的裂紋位置，但沒有厚度方向的完整資訊。界面及背面可能有不同反應；若要宣稱裂紋貫穿兩種材料，需要上下面及其他與厚度方向相關的證據。",
+    "optionExplanations": [
+      "正確：表面開裂不足以證明貫穿",
+      "這符合資訊的限制",
+      "表面觀察仍能做空間註記",
+      "位置是影像可觀測資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4305",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4305,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜足尺曲殼與數值驗證",
+    "question": "一件曲殼小比例模型的幾何相似，但薄磚與上層混凝土用材也全部更換；正規化後的曲面高度相同。報告能否用該模型量值直接預報原尺寸相同荷載下的變形？",
+    "options": [
+      "不能，因此該模型不能用於任何研究",
+      "可以，只要模型覆有同色表面",
+      "不能，尚需材料、載重與邊界的相似關係",
+      "可以，正規化幾何已確保力學相似"
+    ],
+    "answer": 2,
+    "solution": "幾何相似只給形狀比例，不保證材料、接合與荷載的尺度律也相似。若無相應的力學相似條件，模型可提供定性比較或驗證部分假設，但不能用量到的位移直接預報原尺寸。",
+    "explanation": "幾何相似只給形狀比例，不保證材料、接合與荷載的尺度律也相似。若無相應的力學相似條件，模型可提供定性比較或驗證部分假設，但不能用量到的位移直接預報原尺寸。",
+    "optionExplanations": [
+      "仍可能用來做限定的比較",
+      "色彩不提供力學相似性",
+      "正確：尚需力學及邊界條件",
+      "等形狀不等於等物理比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4306",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4306,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄磚永久模板複合曲殼｜足尺曲殼與數值驗證",
+    "question": "同一組曲殼的模型分析依序做純外載、加入自重兩案，結果兩案位移不同。要辨識殼面上薄磚自重是否就是全部差值來源，應怎麼查？",
+    "options": [
+      "以有無薄磚外觀直接分配差值",
+      "以兩案最大總位移相減就能識別薄磚自重",
+      "核對新增自重是否含所有參與材料及其分布",
+      "以混凝土強度相同證明只有薄磚自重改變"
+    ],
+    "answer": 2,
+    "solution": "模型中啟用的自重可能同時包括磚、砂漿、混凝土和其他部件。即使分析的其他設定不變，兩案反應差仍只對應設定中新增的總體重力項；須檢查分材質量及空間分布，才能確認薄磚的單獨貢獻。",
+    "explanation": "模型中啟用的自重可能同時包括磚、砂漿、混凝土和其他部件。即使分析的其他設定不變，兩案反應差仍只對應設定中新增的總體重力項；須檢查分材質量及空間分布，才能確認薄磚的單獨貢獻。",
+    "optionExplanations": [
+      "外觀不給模型重力設定",
+      "位移差不能直接分材",
+      "正確：查清實際加入了哪些荷載",
+      "強度不表示其他自重為零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ETH Zürich：薄磚拱作為鋼筋混凝土永久模板的原始試驗",
+        "url": "https://www.block.arch.ethz.ch/brg/files/LOPEZ_2019_EngStruct_tile-vault-integrated-formwork-concrete_1552814639.pdf"
+      },
+      {
+        "title": "薄磚與鋼筋混凝土複合雙曲率圓頂足尺試驗",
+        "url": "https://upcommons.upc.edu/entities/publication/23c61e1a-3a0d-4169-9406-3a2dc39f769f"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
