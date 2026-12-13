@@ -11555,5 +11555,3921 @@ if (typeof originalBank !== "undefined" && originalBank.length === 18841) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5336",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5336,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：同孔徑的不同外形",
+    "question": "Sandkuhl 四英吋圓形與六角形陶土展示瓶格的孔徑同為四英吋。送審單只寫孔徑，不寫要匹配既有蜂巢面。驗料最應補什麼？",
+    "options": [
+      "加註孔徑單位但不必寫產品外形或型號",
+      "只核對實際孔徑，外形差異不影響既有排法",
+      "同為十二英吋深即可互用，不必查立面",
+      "列六角外廓，核配既有接觸面"
+    ],
+    "answer": 3,
+    "solution": "四英吋描述的是容器所通過的內孔，沒有代表單元外面是圓形還是有平邊的六角形。兩款即便深度也相同，仍需用外形和既有陣列的相鄰接面來辨別是否可配，不能用任一共用尺寸做整件替換的充分證據。",
+    "explanation": "四英吋描述的是容器所通過的內孔，沒有代表單元外面是圓形還是有平邊的六角形。兩款即便深度也相同，仍需用外形和既有陣列的相鄰接面來辨別是否可配，不能用任一共用尺寸做整件替換的充分證據。",
+    "optionExplanations": [
+      "改單位沒有確認受驗型號",
+      "省掉對排布至關重要的外形",
+      "深度相同不會使兩種外形吻合",
+      "正確：把內孔與需互配的外形兩項分開核對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandkuhl 原廠瓶格型號及尺寸",
+        "url": "https://www.sandkuhl.com/index_htm_files/wine%20tile.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5337",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5337,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：六角外廓轉向驗尺",
+    "question": "一枚 Sandkuhl 六角瓶格的兩平行面外距 5 英吋，兩對角最外跨距 5¾ 英吋。小樣放置方向使頂點正好沿櫃口最窄方向；該淨寬 5½ 英吋，只比外廓。何者正確？",
+    "options": [
+      "兩向都須以孔徑 4 英吋當作最大外寬",
+      "直跨方向仍有 ½ 英吋餘量，可以直接放入",
+      "直跨方向恰好齊櫃口，不需辨外形朝向",
+      "頂點跨距超過 ¼ 英吋"
+    ],
+    "answer": 3,
+    "solution": "原廠六角外形有平面對面和角點對角點兩筆不同的外廓值。已知限制方向是角點相對，應用五又四分之三英吋減去五又二分之一英吋，短四分之一。只按五英吋就會錯把尚有半英吋餘量當成可放入的證明。",
+    "explanation": "原廠六角外形有平面對面和角點對角點兩筆不同的外廓值。已知限制方向是角點相對，應用五又四分之三英吋減去五又二分之一英吋，短四分之一。只按五英吋就會錯把尚有半英吋餘量當成可放入的證明。",
+    "optionExplanations": [
+      "四英吋的孔內通道不控制整件外廓",
+      "使用了未朝限制方向的平面對面值",
+      "五又四分之三不等於五又二分之一",
+      "正確：依題定朝向用角點跨距比淨口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandkuhl 原廠瓶格型號及尺寸",
+        "url": "https://www.sandkuhl.com/index_htm_files/wine%20tile.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5338",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5338,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：深度最不利值",
+    "question": "按 Sandkuhl 六角原廠放樣圖，標稱軸向長 12 英吋且允許 ±⅛ 英吋；櫃體限制用 12 又 1/16 英吋，只比單件外深。結果為何？",
+    "options": [
+      "恰能放入，因允許差能從最長端以外另扣",
+      "全部不合，因最短件也比櫃口深 1/16 英吋",
+      "全部可放，因名義 12 英吋比櫃口稍短",
+      "不保證可放，最深件會超 1/16 英吋"
+    ],
+    "answer": 3,
+    "solution": "從施工圖上看到的十二英吋不是每件永遠等於此數，且原廠有明列正負八分之一。按最不利可到十二又十六分之二，淨深只到十二又十六分之一，所以最大可能超出十六分之一。這表示不能整批無條件放行，不是斷言每片都超長。",
+    "explanation": "從施工圖上看到的十二英吋不是每件永遠等於此數，且原廠有明列正負八分之一。按最不利可到十二又十六分之二，淨深只到十二又十六分之一，所以最大可能超出十六分之一。這表示不能整批無條件放行，不是斷言每片都超長。",
+    "optionExplanations": [
+      "容許差用於形成最大，不是其外再減",
+      "允許較短件為十一又八分之七",
+      "只比名義忽略上偏差",
+      "正確：以允許最大件比實際限制作包絡檢核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandkuhl 原廠六角瓶格放樣圖",
+        "url": "https://www.sandkuhl.com/index_htm_files/Wine%20Tile%20Layout%20Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5339",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5339,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：完成格位與供應部件",
+    "question": "Weston Mill 核准 7 瓶位 Keystone 套件，採購表欲寫「7 件均為普通六角件」。查原廠後應怎麼改？",
+    "options": [
+      "每套 2 普通件加 3 Keystone 件，共可 7 格",
+      "每套 5 普通件內含 2 餘件，容量僅 5 格",
+      "3 普通、2 Keystone；容量 7",
+      "每套 7 普通件，不含兩側特別件"
+    ],
+    "answer": 2,
+    "solution": "這套產品的可用瓶位來自組合之後的空間，並不表示供貨的每個陶土件恰好等於一個瓶位。原廠將三個普通段及兩個側部件分列，一套額定七瓶。材料清單應保留件別和套件容量兩個欄位，收貨才不會因把數字七當零件數而漏掉側件。",
+    "explanation": "這套產品的可用瓶位來自組合之後的空間，並不表示供貨的每個陶土件恰好等於一個瓶位。原廠將三個普通段及兩個側部件分列，一套額定七瓶。材料清單應保留件別和套件容量兩個欄位，收貨才不會因把數字七當零件數而漏掉側件。",
+    "optionExplanations": [
+      "普通件和側件件數顛倒",
+      "誤把五個部件當作五個瓶位",
+      "正確：原廠的構成數、分類與容量皆配對",
+      "把容量誤寫成普通件數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Weston Mill 原廠 7 格 Keystone 套件規格",
+        "url": "https://www.wmpot.co.uk/terracotta-wine-rack-7-bottle-keystone-set"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5340",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5340,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：側部專件的配置",
+    "question": "Weston Mill 桌上小型展示採核准 Keystone 套件，班組擬把中部普通件和成型側翼視為同一種陶片任換。原廠給側翼的界面資訊為何？",
+    "options": [
+      "代替全部標準六角段，在正中形成相同內孔",
+      "作獨立底面蓋片，與標準六角段無須接觸",
+      "成型側翼與既有六角段互接",
+      "接到其他任何廠的圓外形瓶格，只要顏色相近"
+    ],
+    "answer": 2,
+    "solution": "Weston Mill 把 Keystone 形狀繪為標準六角段的配對件，且說在組合側部可與旁邊段件互接。其外觀和位置是經成套配合的，不能用同為陶土或接近的顏色推定可互換。本題只辨別零件角色，不以套件名稱證明任何承載或固定需求。",
+    "explanation": "Weston Mill 把 Keystone 形狀繪為標準六角段的配對件，且說在組合側部可與旁邊段件互接。其外觀和位置是經成套配合的，不能用同為陶土或接近的顏色推定可互換。本題只辨別零件角色，不以套件名稱證明任何承載或固定需求。",
+    "optionExplanations": [
+      "側翼不是全部主要六角段的替用品",
+      "忽略了其明列互接的側部界面",
+      "正確：符合原廠這個配套的相對位置和用途",
+      "跨原廠與圓形輪廓均未確認相容"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Weston Mill 原廠側翼 Keystone 件規格",
+        "url": "https://www.wmpot.co.uk/individual-terracotta-wine-rack-keystone-section"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5341",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5341,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：混用六角與矩形系列",
+    "question": "Schumacher 一樓樣本資料列 Vinowab 及 Vinoset，櫃內要的是可乾試六角外形而非直列矩形。查這兩款應選何者進行樣板確認？",
+    "options": [
+      "兩款都是矩形，以 Vinobo 代替六角",
+      "Vinowab 為六角，Vinoset 是矩形列款",
+      "Vinoset 為六角，Vinowab 是地板磚",
+      "兩款外形相同，只能靠表面深淺辨別"
+    ],
+    "answer": 1,
+    "solution": "製造商將可作六角排布的 Vinowab 與矩形成列的 Vinoset 分為兩個成品，另有 Vinobo 作地面使用。這些名稱可同列在一套展示方案，但採購和現場試樣仍要對外形及對應部位，不應因為都以陶土製作便在圖面上混用產品。",
+    "explanation": "製造商將可作六角排布的 Vinowab 與矩形成列的 Vinoset 分為兩個成品，另有 Vinobo 作地面使用。這些名稱可同列在一套展示方案，但採購和現場試樣仍要對外形及對應部位，不應因為都以陶土製作便在圖面上混用產品。",
+    "optionExplanations": [
+      "Vinobo 不是替代六角瓶格的產品",
+      "正確：從原廠資料找出正確型號與外形",
+      "將兩款功能和地板吻合關係錯分",
+      "原廠所列外形本身就不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schumacher 原廠 Vinowab／Vinoset／Vinobo 規格",
+        "url": "https://www.ziegelei-schumacher.ch/en/backsteine/weinlagerung"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5342",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5342,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：樣瓶的通徑餘量",
+    "question": "Schumacher Vinowab 標示孔徑 10.5 cm，Vinoset 9.5 cm。規格要求以假瓶外徑 9.8 cm 加總直徑餘量 0.4 cm，先做名義選樣；哪個符合？",
+    "options": [
+      "只有 Vinowab，名義孔徑大於等於 10.2 cm",
+      "只有 Vinoset，因其孔較貼合假瓶外徑",
+      "兩款皆不符合，因其孔徑不能剛好等於假瓶",
+      "兩款都符合，因為假瓶外徑不足 10 cm"
+    ],
+    "answer": 0,
+    "solution": "查驗指定的不是把樣瓶勉強塞進去，而是先按預定名義直徑保留額外空間。九點八加零點四須十點二公分，因此十點五可繼續實物試合，九點五不夠。這是選型初篩，還要確認實際胎體窄處、樣瓶凸肩和安裝後的取放方向。",
+    "explanation": "查驗指定的不是把樣瓶勉強塞進去，而是先按預定名義直徑保留額外空間。九點八加零點四須十點二公分，因此十點五可繼續實物試合，九點五不夠。這是選型初篩，還要確認實際胎體窄處、樣瓶凸肩和安裝後的取放方向。",
+    "optionExplanations": [
+      "正確：將樣瓶尺寸與總餘量合計後再比較",
+      "較貼緊不等於達到需留餘量",
+      "題目以最小通行量判讀，不要求剛好相等",
+      "不到十仍大於較小款孔徑且漏了餘量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schumacher 原廠 Vinowab／Vinoset／Vinobo 規格",
+        "url": "https://www.ziegelei-schumacher.ch/en/backsteine/weinlagerung"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5343",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5343,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：接合不是全系列通則",
+    "question": "Sandkuhl 展示瓶格同系列可見圓、六角和八角。用圓型更換原六角樣板時，工班想直接照搬原排法及是否可乾排。應怎麼回覆？",
+    "options": [
+      "按新形狀核對原廠允許排列方式",
+      "所有外形可一律仿六角相鄰面，不必另行驗證",
+      "越換成圓形越不必確認排列，各種允許方式等效",
+      "圓形內孔相同就按六角排版，外部接觸不影響"
+    ],
+    "answer": 0,
+    "solution": "原廠說裝配可依形狀及預期的排放方式選擇，並未宣稱所有外廓一律採同一方法。六角平邊與圓形弧面提供的相鄰接觸不同，本案換型要回到認可的樣板與文件，不以孔徑或材質相同就保留原工法。",
+    "explanation": "原廠說裝配可依形狀及預期的排放方式選擇，並未宣稱所有外廓一律採同一方法。六角平邊與圓形弧面提供的相鄰接觸不同，本案換型要回到認可的樣板與文件，不以孔徑或材質相同就保留原工法。",
+    "optionExplanations": [
+      "正確：保持原廠依形狀和配置選擇的方法",
+      "通用作法這項推論沒有來源依據",
+      "換形狀不是減少核對的理由",
+      "只核孔徑漏掉外部相鄰接法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandkuhl 原廠瓶格型號及尺寸",
+        "url": "https://www.sandkuhl.com/index_htm_files/wine%20tile.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5344",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5344,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：多孔件與單孔件面寬",
+    "question": "Claytile 一個 228 mm 雙孔件在模型中以兩個 115 mm 單孔件端對端無縫代替。只比較這組的製造平均寬度，淨占位如何變化？",
+    "options": [
+      "維持 228 mm，因每組都是兩個內孔",
+      "減少 2 mm，因雙孔原件本身略寬",
+      "增加 2 mm，接縫與實物差另行核對",
+      "增加 15 mm，因雙孔件高度為 130 mm"
+    ],
+    "answer": 2,
+    "solution": "瓶位數一樣不是模數寬度相等的證明。照 Claytile 表的名義平均值，兩個單孔寬合為二百三十，比一件雙孔的二百二十八多二毫米。樣板若還需要接縫或需考慮燒成誤差，實際差異必須另測，不能從平均值直接替代完工尺寸。",
+    "explanation": "瓶位數一樣不是模數寬度相等的證明。照 Claytile 表的名義平均值，兩個單孔寬合為二百三十，比一件雙孔的二百二十八多二毫米。樣板若還需要接縫或需考慮燒成誤差，實際差異必須另測，不能從平均值直接替代完工尺寸。",
+    "optionExplanations": [
+      "孔數相等仍有外廓差尺寸",
+      "把雙孔件與兩個單孔的寬度比較方向寫反",
+      "正確：兩件各一百一十五減去原件二百二十八",
+      "高度不能加入寬向值比較"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Claytile 原廠單孔與雙孔陶土瓶格資料",
+        "url": "https://www.claytile.co.za/wp-content/uploads/2017/01/Wine-Racks.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5345",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5345,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：每棧板瓶位不等於件數",
+    "question": "Claytile 紅陶單孔每棧板 240 件，雙孔每板 120 件。若各買一板見樣，查瓶位不計遺失，兩板合計多少？",
+    "options": [
+      "240 瓶位",
+      "360 瓶位",
+      "600 瓶位",
+      "480 瓶位"
+    ],
+    "answer": 3,
+    "solution": "收貨清單的三百六十件只是陶土模組本體的件數，並未把每件有幾個內孔算進去。單孔托盤有二百四十孔，雙孔托盤一百二十件各有兩孔，亦是二百四十，所以總共四百八十。驗料最好分列孔數與件數，避免把其中一項當作另一項核銷。",
+    "explanation": "收貨清單的三百六十件只是陶土模組本體的件數，並未把每件有幾個內孔算進去。單孔托盤有二百四十孔，雙孔托盤一百二十件各有兩孔，亦是二百四十，所以總共四百八十。驗料最好分列孔數與件數，避免把其中一項當作另一項核銷。",
+    "optionExplanations": [
+      "只算一個托盤，少一半",
+      "這是兩個棧板的部件總數",
+      "對某一個托盤多重算了瓶位",
+      "正確：單孔二百四十加雙孔二百四十"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Claytile 原廠單孔與雙孔陶土瓶格資料",
+        "url": "https://www.claytile.co.za/wp-content/uploads/2017/01/Wine-Racks.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5346",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5346,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：釉端可見方位",
+    "question": "Weston Mill 瓶格系列有可選的裝飾釉端，設計核准的展示架要讓端面局部亮澤、其餘保留原陶感。備料及安裝怎麼核對？",
+    "options": [
+      "所有端面均朝櫃背，以維持核准展示位置的亮面",
+      "先核有釉端的實物與照片，按圖控制端面朝向",
+      "只核外箱上一般陶土名稱，出露方向固定後再決定",
+      "另配帶整體高亮塗層的任何款，都可視同釉端"
+    ],
+    "answer": 1,
+    "solution": "原廠將裝飾釉端列為可選外觀，不是所有單元或整件都必然具有的處理。送審應讓實際有釉的端面與設計指定的可見位置對上，再用樣板檢查顏色和朝向，不以紙箱系列名稱或全件亮面取代屬局部的視覺要求。",
+    "explanation": "原廠將裝飾釉端列為可選外觀，不是所有單元或整件都必然具有的處理。送審應讓實際有釉的端面與設計指定的可見位置對上，再用樣板檢查顏色和朝向，不以紙箱系列名稱或全件亮面取代屬局部的視覺要求。",
+    "optionExplanations": [
+      "選用後藏入櫃背不能呈現前面要求",
+      "正確：確定正確的表面選項與指定端面位置",
+      "一般系列名無法確定是否含釉端",
+      "全器亮澤不是局部釉端要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Weston Mill 陶土瓶格系列：可選裝飾釉面端",
+        "url": "https://www.terracotta.uk.com/wine_racks"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5347",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5347,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：磚面估量與可用位置",
+    "question": "以 Lambert Polygone 名義估量係數規劃 2 平方公尺側櫃填充，資料列每平方公尺 72 塊及 66 瓶。準備驗收表應如何區分？",
+    "options": [
+      "兩欄都估 144，假定每塊一定增加一瓶位",
+      "備料估 144 塊、估計瓶位 132；完工仍需點驗",
+      "備料估 132 塊、預估瓶位 144，兩欄可互填",
+      "兩欄都估 132，剔除一部分磚即可成同樣陣列"
+    ],
+    "answer": 1,
+    "solution": "製造商用不同係數標示每平方公尺的陶土用件和展示瓶數，不能拿材料塊數直接推完工瓶位。二平方公尺分別乘七十二及六十六得到一百四十四及一百三十二，這還只是規劃估算；邊界截斷和實際可用的孔位仍要在成品查驗。",
+    "explanation": "製造商用不同係數標示每平方公尺的陶土用件和展示瓶數，不能拿材料塊數直接推完工瓶位。二平方公尺分別乘七十二及六十六得到一百四十四及一百三十二，這還只是規劃估算；邊界截斷和實際可用的孔位仍要在成品查驗。",
+    "optionExplanations": [
+      "給了製造商沒有承諾的一件一瓶對應",
+      "正確：兩個係數各乘面積，並維持估算與驗收分開",
+      "把材料係數和瓶位係數上下互換",
+      "拿瓶位數替代材料用量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tuilerie Lambert 原廠 Polygone 型陶土瓶格",
+        "url": "https://tuilerielambert.fr/page/50/tuile-a-vin-terre-cuite-polygone.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5348",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5348,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：計量取樣終點",
+    "question": "Lambert Polygone 標示單件 2.171 kg，但註明會變動。倉管以合計 20 件估淨材料重量，提出直接用名義值做地櫃可用荷重認證。合適回覆為何？",
+    "options": [
+      "原廠寫重量可變，就完全不能做名義搬運估算",
+      "43.42 kg 可作材料估算，不能代替實秤或支承驗證",
+      "43.42 kg 是認證的最大值，有瓶時仍可直接沿用",
+      "兩重量乘積為 21.71 kg，足以證明支承能力"
+    ],
+    "answer": 1,
+    "solution": "依產品正常名義單重估算，二十件乘二點一七一為四十三點四二公斤，還不含瓶、框或附材。廠方註明重量有變異，估算值和實際荷重核查為不同證據，也不能由貨物重量反推出支承件的承載能力。",
+    "explanation": "依產品正常名義單重估算，二十件乘二點一七一為四十三點四二公斤，還不含瓶、框或附材。廠方註明重量有變異，估算值和實際荷重核查為不同證據，也不能由貨物重量反推出支承件的承載能力。",
+    "optionExplanations": [
+      "變異仍允許標明條件的名義估量",
+      "正確：給出可追溯估量並限定其使用範圍",
+      "名義估量未證成最大荷重或含瓶實載",
+      "把件數錯當十件，並不構成承載檢驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tuilerie Lambert 原廠 Polygone 型陶土瓶格",
+        "url": "https://tuilerielambert.fr/page/50/tuile-a-vin-terre-cuite-polygone.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5349",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5349,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：空龕能進與能取出",
+    "question": "某設計已用原廠孔徑及外廓表確認砂土色瓶格可置入壁櫃，完成後上緣卻多了裝飾線。雖可放在格內，假瓶肩部移出會撞線。驗收最適合怎麼修？",
+    "options": [
+      "只用最小直徑瓶子試出入，其他尺寸一律視為可用",
+      "以單支假瓶能放進便判定，同外孔型號的取出通常無礙",
+      "用假瓶全程試放、試取，查前緣干涉",
+      "從後牆再增加內深，便能證明假瓶必可直出"
+    ],
+    "answer": 2,
+    "solution": "原廠規格只提供瓶格自身通道與外廓，未包括工地新增的櫃線或瓶肩在取出過程要經過的空間。安裝樣板應試到放進去及取出完成，分辨是瓶格內孔還是外加部材造成干涉，單看名義尺寸不能證明真實介面。",
+    "explanation": "原廠規格只提供瓶格自身通道與外廓，未包括工地新增的櫃線或瓶肩在取出過程要經過的空間。安裝樣板應試到放進去及取出完成，分辨是瓶格內孔還是外加部材造成干涉，單看名義尺寸不能證明真實介面。",
+    "optionExplanations": [
+      "以特殊小瓶代驗不能證明指定假瓶適用",
+      "可置入不等於實際取出方向和手勢無干涉",
+      "正確：試驗包含此構造實際的兩個方向及新裝飾線",
+      "增加內深不會移除正面干涉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandkuhl 原廠瓶格型號及尺寸",
+        "url": "https://www.sandkuhl.com/index_htm_files/wine%20tile.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5350",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5350,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：大孔小孔的訂製門檻",
+    "question": "Sandkuhl 4 英吋八角瓶格被指定為普通現貨，排程未查供應，因為同廠也有常見 4 英吋圓款。原廠規格提醒應加哪一筆？",
+    "options": [
+      "八角件照現貨數進場即可，八角不需專門預排",
+      "先將圓件交貨到場，改作八角外形後按原計量",
+      "圓與八角孔徑相同，最小量可從圓款直接沿用",
+      "屬特殊訂單，先核最低訂量"
+    ],
+    "answer": 3,
+    "solution": "產品網頁同樣寫四英吋內孔的兩款，其訂貨條件不相同。八角款另明列特殊訂單與最低量，圓款有相同內孔不構成現貨或交期的證明。計畫應把實際指定外形寫入供應核對，免得到場後才把錯型的外形當成可自行修改。",
+    "explanation": "產品網頁同樣寫四英吋內孔的兩款，其訂貨條件不相同。八角款另明列特殊訂單與最低量，圓款有相同內孔不構成現貨或交期的證明。計畫應把實際指定外形寫入供應核對，免得到場後才把錯型的外形當成可自行修改。",
+    "optionExplanations": [
+      "未按原廠特殊訂貨註記工作",
+      "擅改外廓不符合核准產品規格",
+      "孔徑共用不能移轉供貨條件",
+      "正確：分開確認原廠對指定八角型號的供應限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandkuhl 原廠瓶格型號及尺寸",
+        "url": "https://www.sandkuhl.com/index_htm_files/wine%20tile.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5351",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5351,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：屏風候選不是無條件替代",
+    "question": "Sandkuhl 官網說瓶格也可作 screen tile 並請聯絡原廠。設計人準備把產品名稱直接畫成高立面的核准裝飾隔屏、施工免再查。合理審查是哪項？",
+    "options": [
+      "用同孔徑替換不同外形，無須查隔屏構造圖",
+      "頁面既說可用作屏片，便可取消隔屏節點審查",
+      "可列候選，但依各案用途查原廠和整體詳圖",
+      "因有開孔，所有產品不得用於任何屏片"
+    ],
+    "answer": 2,
+    "solution": "來源提到可作為屏片用途，但沒有給定每個高度、邊界和連接的通用核准節點。應把頁面文字證據當候選材料方向，再依設計實際適用及核可細節判斷；不必反向說任何屏片都不能用，也不能把一般型錄一句話當成成品驗收。",
+    "explanation": "來源提到可作為屏片用途，但沒有給定每個高度、邊界和連接的通用核准節點。應把頁面文字證據當候選材料方向，再依設計實際適用及核可細節判斷；不必反向說任何屏片都不能用，也不能把一般型錄一句話當成成品驗收。",
+    "optionExplanations": [
+      "孔徑不等於同外廓或安裝介面",
+      "跳過專案整體介面與型號適用查驗",
+      "正確：區分產品可能用途與整體設計確認",
+      "全面禁止與原廠描述不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandkuhl 原廠瓶格型號及尺寸",
+        "url": "https://www.sandkuhl.com/index_htm_files/wine%20tile.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5352",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5352,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：深度不從立面面積換算",
+    "question": "室內陳列採 Schumacher Vinowab 與 Vinoset 型錄，兩者刻意使用相同首個 30 cm 尺寸，但截面不一。建築圖想確認是否可套一種前面排版與留口。依何進行最可靠？",
+    "options": [
+      "因孔徑固有差，只量地櫃高度無需管朝向及深度",
+      "把兩產品的單件重量差換算成同一立面面積即可",
+      "分別核對截面和軸向尺寸",
+      "直接用首個尺寸當作兩器的可視面寬度，其他免查"
+    ],
+    "answer": 2,
+    "solution": "多方向產品尺寸構成的是一個有朝向的立體物，表格一項相同不表示另外兩向、孔位及面型都一致。應先與製造商圖面及實物確認要沿深度還是從立面看，各面腔體的適配不能用重量、型號共用尺寸或單一高度反推。",
+    "explanation": "多方向產品尺寸構成的是一個有朝向的立體物，表格一項相同不表示另外兩向、孔位及面型都一致。應先與製造商圖面及實物確認要沿深度還是從立面看，各面腔體的適配不能用重量、型號共用尺寸或單一高度反推。",
+    "optionExplanations": [
+      "只有高度未檢查限位與姿態",
+      "重量差不能換算實際外形面積",
+      "正確：分清立面與剖面方向並保留圖證",
+      "將首個尺寸無條件當作面寬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schumacher 原廠 Vinowab／Vinoset／Vinobo 規格",
+        "url": "https://www.ziegelei-schumacher.ch/en/backsteine/weinlagerung"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5353",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5353,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：同一廠成品系列的用途分離",
+    "question": "Schumacher 施工標單把 Vinobo 寫成「圓形瓶孔位置補片」，因它和 Vinowab 均為同色陶土。按原廠資料怎樣修正？",
+    "options": [
+      "Vinobo 是地面陶磚，瓶孔系統須選對應成型件",
+      "Vinobo 和 Vinowab 皆為屏片，可按單價互相替代",
+      "Vinobo 是在瓶格正面黏貼的色板，和瓶孔無關",
+      "Vinobo 是 Vinowab 的縮小半孔配件，可直接安在邊端"
+    ],
+    "answer": 0,
+    "solution": "原廠把 Vinobo 明列為地板而非瓶格，而 Vinowab 是帶空洞的模組。即使製造材料及色調相近，地面模組並不能提供瓶孔輪廓的端部配合。退補料時應回到產品用途、形狀與所需界面，避免因為同系列而挪用不同部位的件。",
+    "explanation": "原廠把 Vinobo 明列為地板而非瓶格，而 Vinowab 是帶空洞的模組。即使製造材料及色調相近，地面模組並不能提供瓶孔輪廓的端部配合。退補料時應回到產品用途、形狀與所需界面，避免因為同系列而挪用不同部位的件。",
+    "optionExplanations": [
+      "正確：用途及造型符合該廠清單的區分",
+      "產品位置不同不能按價格互換",
+      "它不是瓶格正面的貼色配件",
+      "源資料未將其列為縮小半孔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schumacher 原廠 Vinowab／Vinoset／Vinobo 規格",
+        "url": "https://www.ziegelei-schumacher.ch/en/backsteine/weinlagerung"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5354",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5354,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：前後單向取用",
+    "question": "Weston Mill 單件原本指定在兩側都能拿取的穿透式展示龕。審核資料發現這個單件有一端封閉。哪個結論正確？",
+    "options": [
+      "反過來裝之後兩端都能同時取放",
+      "只要整件不在牆中，封閉端就視同完全開孔",
+      "封閉端只有造型效果，不影響從該端插入",
+      "不適用兩側取放，改選確認通孔件"
+    ],
+    "answer": 3,
+    "solution": "這家原廠的普通陶土段明列有一端封閉，因此兩端的通行條件不等同。翻轉可以改變可接近的一側，卻不會把封閉面變成開口。若使用需求是同一瓶位可前後取用，應先修訂選樣或用途，不能靠櫃體抽空就認定雙向。",
+    "explanation": "這家原廠的普通陶土段明列有一端封閉，因此兩端的通行條件不等同。翻轉可以改變可接近的一側，卻不會把封閉面變成開口。若使用需求是同一瓶位可前後取用，應先修訂選樣或用途，不能靠櫃體抽空就認定雙向。",
+    "optionExplanations": [
+      "翻向只會更換哪一端朝外",
+      "是否嵌牆不改變陶土封端",
+      "封閉不是可穿透的外觀線",
+      "正確：按成品事實區分單向與雙向需求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Weston Mill 原廠單件陶土瓶格",
+        "url": "https://www.wmpot.co.uk/individual-terracotta-wine-rack-section"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5355",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5355,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：型錄名稱的同廠變體錯配",
+    "question": "Weston Mill 12 格和 20 格組都附 Keystone。某固定展示空位只放一組，淨外寬 41 cm、淨高 55 cm；只按型錄約值初篩，要求不少於 12 格。何者可繼續試樣？",
+    "options": [
+      "12 格組，約寬 32.5 cm 高 40 cm",
+      "20 格組，寬 43 cm 能以高 55 cm 餘量互抵",
+      "兩組皆不可，12 格未達不少於 12 格",
+      "兩組皆可，因兩組的側翼件數相同"
+    ],
+    "answer": 0,
+    "solution": "空位的寬高要各自比對，原廠十二格組約三十二點五乘四十，符合初篩及至少十二瓶的條件。二十格組約四十三乘五十九，兩方向都大於供給的空間；即使共用側翼件數，也不代表整組相同大小或可將高與寬相互抵銷。",
+    "explanation": "空位的寬高要各自比對，原廠十二格組約三十二點五乘四十，符合初篩及至少十二瓶的條件。二十格組約四十三乘五十九，兩方向都大於供給的空間；即使共用側翼件數，也不代表整組相同大小或可將高與寬相互抵銷。",
+    "optionExplanations": [
+      "正確：兩向均在範圍內且等於最低格數已足夠",
+      "個別兩向都越界，不能互抵",
+      "不少於包括等於十二",
+      "側翼件數不代表整組輪廓不變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Weston Mill 原廠 12 格 Keystone 套件規格",
+        "url": "https://www.wmpot.co.uk/terracotta-wine-rack-12-bottle-keystone-set"
+      },
+      {
+        "title": "Weston Mill 原廠 20 格 Keystone 套件規格",
+        "url": "https://www.wmpot.co.uk/terracotta-wine-rack-20-bottle-keystone-set"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5356",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5356,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：正面模數圖的用途",
+    "question": "工程設計擬在兩個矮櫃各放 4 英吋 Sandkuhl 六角陣列。其中一座的直立收邊變成階狀，不是完整矩形。如何可靠審查個件數？",
+    "options": [
+      "將另一座矩形櫃件數直接複製，只改收口飾板",
+      "按核准完成輪廓在原廠六角放樣圖上逐排點件",
+      "將最長寬與最大高相乘再除孔面積，結果當確定件數",
+      "按每件重量倒推窗口件數，不另畫排列方式"
+    ],
+    "answer": 1,
+    "solution": "原廠對這個尺寸特別指向六角放樣圖來決定數量。階狀邊界會改變每一列的實際可放件數，矩形包絡或孔面積都不能排除被切去的部分；逐排用核定外形點清普通件及局部配合位置，才能把容量與備料表連回實際圖面。",
+    "explanation": "原廠對這個尺寸特別指向六角放樣圖來決定數量。階狀邊界會改變每一列的實際可放件數，矩形包絡或孔面積都不能排除被切去的部分；逐排用核定外形點清普通件及局部配合位置，才能把容量與備料表連回實際圖面。",
+    "optionExplanations": [
+      "矩形實績不等於階狀櫃的可用位置",
+      "正確：用對應的模數圖逐列處理不規則端界",
+      "矩形包絡會計入不屬於完成形的區域",
+      "重量不提供每排形狀和件數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sandkuhl 原廠瓶格型號及尺寸",
+        "url": "https://www.sandkuhl.com/index_htm_files/wine%20tile.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5357",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5357,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：同名異廠的外徑證據",
+    "question": "Superior Clay 4 英吋圓形外徑型錄為 5⅛ 英吋，Sandkuhl 4 英吋圓款外徑為 5¼ 英吋。若既有固定櫃口淨寬 5 3/16 英吋，僅依名義外徑，哪個符合初篩？",
+    "options": [
+      "僅 Superior Clay 型號，Sandkuhl 外徑多 1/16 英吋",
+      "兩者皆不符合，因原廠外徑不同不應比較",
+      "兩者皆符合，內孔同為 4 英吋所以可互換",
+      "僅 Sandkuhl，直徑 5¼ 英吋仍小於 5 3/16 英吋"
+    ],
+    "answer": 0,
+    "solution": "把八分之一與四分之一換算成十六分之二與四後可見，櫃口的十六分之三只容名義較小的第一件。這檢查用的是外徑而非共用孔名，仍需再驗實物、取放方向及核定安裝餘量，不能用名義初篩取代完工確認。",
+    "explanation": "把八分之一與四分之一換算成十六分之二與四後可見，櫃口的十六分之三只容名義較小的第一件。這檢查用的是外徑而非共用孔名，仍需再驗實物、取放方向及核定安裝餘量，不能用名義初篩取代完工確認。",
+    "optionExplanations": [
+      "正確：兩件外徑分別落在限值兩側",
+      "不同外徑應分別比較而非都排除",
+      "把內孔誤作框架的淨口限制",
+      "四份十六分之一大於三份"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Superior Clay 原廠瓶格技術型錄第 32 頁",
+        "url": "https://superiorclay.com/wp-content/uploads/2020/06/superior-clay-catalog.pdf#page=32"
+      },
+      {
+        "title": "Sandkuhl 原廠瓶格型號及尺寸",
+        "url": "https://www.sandkuhl.com/index_htm_files/wine%20tile.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5358",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5358,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：法文尺寸註記的內外分界",
+    "question": "Tuilerie Thibault 官方型錄將瓶格列成 9.5(int.)×23.5 cm。翻譯人把「int.」刪掉後在木作會議宣稱 9.5 cm 就是陶件最大外寬。為何要改？",
+    "options": [
+      "9.5 cm 是內尺寸，外廓另核",
+      "9.5 cm 為外廓是對的，因所有陶管都沒有厚度",
+      "把 23.5 cm 當作固定外寬，免看實物",
+      "內外尺寸可取平均就不會高估或低估"
+    ],
+    "answer": 0,
+    "solution": "圖表清楚用內尺寸縮寫標記九點五公分，所以它不能被轉抄成樁板或壁龕的外口尺度。同頁亦有圓形與六角形，外廓不可由通孔大小唯一推得。木作覆核應保留翻譯註記，並從製造圖或核准樣件測到實際外包，而非改用另一項長度替代。",
+    "explanation": "圖表清楚用內尺寸縮寫標記九點五公分，所以它不能被轉抄成樁板或壁龕的外口尺度。同頁亦有圓形與六角形，外廓不可由通孔大小唯一推得。木作覆核應保留翻譯註記，並從製造圖或核准樣件測到實際外包，而非改用另一項長度替代。",
+    "optionExplanations": [
+      "正確：保留來源對內徑與外廓的明確分工",
+      "沒有理由認定陶壁厚等於零",
+      "另一方向數值不會自動成為外寬",
+      "平均值不是已知或實測的外包尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tuilerie Thibault 原廠瓶格名義內孔與外形類型",
+        "url": "https://www.tuilerie-thibault.com/brique-accessoire-amenagement.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5359",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5359,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：零星補件與全套面數",
+    "question": "Weston Mill 說可在既有套件加普通件。本案估計需要 4 個普通件補件，進料單欲直接將舊 12 格加 4 報為成品 16 格，但沒有新版排圖。應核對什麼？",
+    "options": [
+      "認定維持 12 格，原廠既成套便從未允許配加單件",
+      "核對新版樣板的實際可用孔位",
+      "改報 20 格，因同廠名錄有 20 格套裝且能增件",
+      "直接記為 16 格，每補一普通件必然使總格位增加一"
+    ],
+    "answer": 1,
+    "solution": "普通零件可加到特定套件，並未在任何新排法都給出可用孔位的固定線性增量。該廠的套件容量本來是按特定組合的可用空間列出；更動後仍要查配置與完成瓶位，不可以用補件件數去替代實際成品的計量。",
+    "explanation": "普通零件可加到特定套件，並未在任何新排法都給出可用孔位的固定線性增量。該廠的套件容量本來是按特定組合的可用空間列出；更動後仍要查配置與完成瓶位，不可以用補件件數去替代實際成品的計量。",
+    "optionExplanations": [
+      "文件允許配加單個部件，非永遠不能擴充",
+      "正確：允許增件仍需另按新安排點驗可用位置",
+      "另一產品容量與本次組合無直接關係",
+      "把是否實際可用簡化成無條件一加一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Weston Mill 原廠單件陶土瓶格",
+        "url": "https://www.wmpot.co.uk/individual-terracotta-wine-rack-section"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5360",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5360,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：封端深度與露出區段",
+    "question": "Weston Mill 單件名義外長 19.5 cm 且一端封閉。詳圖在其正面只留 3 cm 的不碰撞區，而設計假瓶全長 24 cm，直向完全平行插入、不壓縮，先不計封端壁厚。哪個判斷成立？",
+    "options": [
+      "只要假瓶外徑小於孔，軸向露出可忽略",
+      "封端壁厚會再增加內部可插長，所以可能合格",
+      "露出至少 4.5 cm，即使先不計壁厚也已超出預留",
+      "正面只露 3 cm，因為單件名義深度就是可用全深"
+    ],
+    "answer": 2,
+    "solution": "假瓶最多只能進入不大於整件外長的深度，且封端本身還會占掉一部分。即使先給它最寬鬆的十九點五公分進入長度，外部仍至少露出二十四減十九點五，即四點五公分，比預留三公分多。實物可能需要更大空間，不能拿這個下界當最終尺寸。",
+    "explanation": "假瓶最多只能進入不大於整件外長的深度，且封端本身還會占掉一部分。即使先給它最寬鬆的十九點五公分進入長度，外部仍至少露出二十四減十九點五，即四點五公分，比預留三公分多。實物可能需要更大空間，不能拿這個下界當最終尺寸。",
+    "optionExplanations": [
+      "徑向可通過不能抵銷長向干涉",
+      "壁厚會縮小可插長而非增加",
+      "正確：由外長當樂觀上界，得到露出下限仍不合",
+      "即使使用整件外長亦不止露出三公分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Weston Mill 原廠單件陶土瓶格",
+        "url": "https://www.wmpot.co.uk/individual-terracotta-wine-rack-section"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5361",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5361,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：原廠示意的成品分流",
+    "question": "同件原廠 Superior Clay 四孔單元與普通單孔均為陶土，承包商用若干相同重量的單孔將核准四孔成型模組替掉。哪個查驗最合適？",
+    "options": [
+      "核對模組外廓、孔位及相鄰接面",
+      "總重量接近就可替換，四孔及單孔不必核查外形",
+      "使四個單孔同色後，外廓自然和四孔成型件一致",
+      "依孔數四相同即可替換，外縫與進深無需查"
+    ],
+    "answer": 0,
+    "solution": "原廠將小型單格和一體四格分成不同供貨構造。即使四個單格也有四孔，與工廠成形的多孔件相比，其外部輪廓、單件外縫與相鄰位置仍可能不同。應把核准部件的圖與實物逐項對照，保留樣板證實相容，不以總重量或顏色相似自動替換。",
+    "explanation": "原廠將小型單格和一體四格分成不同供貨構造。即使四個單格也有四孔，與工廠成形的多孔件相比，其外部輪廓、單件外縫與相鄰位置仍可能不同。應把核准部件的圖與實物逐項對照，保留樣板證實相容，不以總重量或顏色相似自動替換。",
+    "optionExplanations": [
+      "正確：關照成形件幾何與核准樣板",
+      "重量是據件秤量不是斷面證據",
+      "顏色不會改變孔位與牆厚",
+      "孔數不能證明外部接縫或安裝相容"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Superior Clay 原廠陶土瓶格",
+        "url": "https://superiorclay.com/other-clay-products/wine-storage-tiles/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5362",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5362,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：供應變異不能推結構等級",
+    "question": "Lambert Polygone 規格頁說重量可變，標題用自鎖、模組。排版核准後，班組擬據此在不換附圖的情況下把陶土格當作落地隔牆主要固定件。應如何區分資料？",
+    "options": [
+      "有模組名稱就能標為主要固定件，不再需附構造圖",
+      "重量有變異表示每件有更高額定強度，可任意選",
+      "自鎖就等於已承認所有隔牆固定用法",
+      "型錄幾何不是隔牆固定依據"
+    ],
+    "answer": 3,
+    "solution": "原廠頁在談瓶格成品與模組排列，不能從自鎖幾何或變動的單重推導建築隔牆用途的承載或固定認證。室內展示的色澤、模數和孔位可按原文件驗收；一旦改成主要固定功能，便是另一項需經專業審核及相應證據的工作。",
+    "explanation": "原廠頁在談瓶格成品與模組排列，不能從自鎖幾何或變動的單重推導建築隔牆用途的承載或固定認證。室內展示的色澤、模數和孔位可按原文件驗收；一旦改成主要固定功能，便是另一項需經專業審核及相應證據的工作。",
+    "optionExplanations": [
+      "模組名稱不是建築固定認可",
+      "每件重量變動不能推導額定能力",
+      "自鎖沒有為所有用途作固定驗證",
+      "正確：產品板型排版和隔牆固定能力的證據並不相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tuilerie Lambert 原廠 Polygone 型陶土瓶格",
+        "url": "https://tuilerielambert.fr/page/50/tuile-a-vin-terre-cuite-polygone.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5363",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5363,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶土瓶格與展示龕介面：乾排佐證與結合決策",
+    "question": "Claytile 陶土六角雙孔樣架僅供測試面外尺寸，原廠本品列可乾式成形排列。工班擬先以永久膠封死小樣，再驗各部位是否會碰。哪一項順序最合適？",
+    "options": [
+      "將試裝的臨時排列直接當正式核准，不需覆核",
+      "先可逆乾排，再核朝向及外緣",
+      "先把所有件黏死，遇到干涉再磨掉成品邊",
+      "預先省略最外一列，使任何排版都不會接觸櫃體"
+    ],
+    "answer": 1,
+    "solution": "這是構件外形與櫃體介面的樣板檢查，不必在幾何問題未找出前不可逆地固定。製造商這款容許乾排形式，故可先取樣比對接邊、外圍尺寸、板朝向與照片記錄；試過後再按核定設計決定正式做法，不能因小樣吻合就宣稱其他條件全部合格。",
+    "explanation": "這是構件外形與櫃體介面的樣板檢查，不必在幾何問題未找出前不可逆地固定。製造商這款容許乾排形式，故可先取樣比對接邊、外圍尺寸、板朝向與照片記錄；試過後再按核定設計決定正式做法，不能因小樣吻合就宣稱其他條件全部合格。",
+    "optionExplanations": [
+      "試裝不涵蓋全部正式驗收項目",
+      "正確：使用可逆的檢查方式且把正式工法另核",
+      "先黏死會讓干涉難以無損修正",
+      "少放一列改了題設的完整排列"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Claytile 原廠單孔與雙孔陶土瓶格資料",
+        "url": "https://www.claytile.co.za/wp-content/uploads/2017/01/Wine-Racks.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4056",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4056,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜中央與護環的分工",
+    "question": "一臺防護熱板裝置在中央計量板之外另有可控的熱護環。實習生建議將護環斷電，只保留中央板功率申報導熱係數。護環原本的用意是什麼？",
+    "options": [
+      "用電力大小取代試片厚度量測",
+      "讓計量區與試片側邊形成更大的刻意溫差",
+      "把所有外緣熱量集中算到中央功率",
+      "減少計量區側向漏熱"
+    ],
+    "answer": 3,
+    "solution": "計量區要使輸入功率主要沿試片厚度通過。在中央板周邊設定合適的熱護環，可壓低兩區的溫差，讓橫向流動較小。如果直接斷電，側向邊界通常改變；中央加熱器雖然仍有數字，卻不能自動代表只穿過計量區的熱量。",
+    "explanation": "計量區要使輸入功率主要沿試片厚度通過。在中央板周邊設定合適的熱護環，可壓低兩區的溫差，讓橫向流動較小。如果直接斷電，側向邊界通常改變；中央加熱器雖然仍有數字，卻不能自動代表只穿過計量區的熱量。",
+    "optionExplanations": [
+      "加熱功率不能替代尺寸測量。",
+      "刻意加大橫向溫差反而容易造成漏熱。",
+      "目標是減少側漏而非把側漏加入。",
+      "正確：護環用來維持可接受的熱流方向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NPL：防護熱板導熱係數雙邊量測比對",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4057",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4057,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜兩片共用一個中央熱源",
+    "question": "雙面防護熱板裝上兩片完全相同的材料，兩側冷板同溫，已達穩態且沒有其他熱路。中央計量板電熱功率為 16 W。每片試片接收的淨熱流率？",
+    "options": [
+      "32 W",
+      "16 W",
+      "8 W",
+      "4 W"
+    ],
+    "answer": 2,
+    "solution": "中央熱源以兩片試片為對稱出路；當兩側條件相同且可忽略旁路，兩片各分得相同熱量。十六瓦是整個中央計量板的輸出，因此每個計量面對應八瓦。若再以單片面積換算熱通量，應從八瓦而不是十六瓦開始。",
+    "explanation": "中央熱源以兩片試片為對稱出路；當兩側條件相同且可忽略旁路，兩片各分得相同熱量。十六瓦是整個中央計量板的輸出，因此每個計量面對應八瓦。若再以單片面積換算熱通量，應從八瓦而不是十六瓦開始。",
+    "optionExplanations": [
+      "乘二讓單片大於熱源總輸出。",
+      "十六瓦是兩面的總值。",
+      "正確：兩個相同熱路各分到一半。",
+      "不應在分兩側之後又無故除二。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NPL：防護熱板導熱係數雙邊量測比對",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4058",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4058,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜雙面配置的有效導熱係數",
+    "question": "一臺已穩定的雙面試驗裝置，兩試片相同，各厚 0.040 m，各面有效計量面積 0.25 m²，每片溫差 20 K。中央區總功率 12.5 W，忽略旁路。每片的有效導熱係數是多少？",
+    "options": [
+      "0.200 W/(m·K)",
+      "0.025 W/(m·K)",
+      "0.100 W/(m·K)",
+      "0.050 W/(m·K)"
+    ],
+    "answer": 3,
+    "solution": "中央十二點五瓦由兩片均分，各片六點二五瓦。穩態傅立葉關係把導熱係數寫成單片熱流率乘厚度，再除以單片的面積和溫差。所以六點二五乘零點零四，除以零點二五乘二十，得零點零五瓦每公尺開爾文。",
+    "explanation": "中央十二點五瓦由兩片均分，各片六點二五瓦。穩態傅立葉關係把導熱係數寫成單片熱流率乘厚度，再除以單片的面積和溫差。所以六點二五乘零點零四，除以零點二五乘二十，得零點零五瓦每公尺開爾文。",
+    "optionExplanations": [
+      "未依題給試片與計量區條件正規化。",
+      "重複把單片熱流再除二。",
+      "把中央區總功率全部分配給一片。",
+      "正確：使用單片功率及單片幾何。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NPL：防護熱板導熱係數雙邊量測比對",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4059",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4059,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜平均試驗溫度的報法",
+    "question": "某試片熱面 31°C，冷面 11°C；資料欄要求填試片兩面平均溫度和兩面溫差。依序該填哪組？",
+    "options": [
+      "20°C、21 K",
+      "21°C、20 K",
+      "42°C、20 K",
+      "21°C、42 K"
+    ],
+    "answer": 1,
+    "solution": "試片平均溫度來自兩個面值相加再除二，為攝氏二十一度；溫差是熱面扣冷面，為二十開爾文。兩項分別說明材料在何種熱狀態受測及驅動熱流的溫差，不能用其中一項取代另一項。報不同溫度條件時尤其要寫清兩者。",
+    "explanation": "試片平均溫度來自兩個面值相加再除二，為攝氏二十一度；溫差是熱面扣冷面，為二十開爾文。兩項分別說明材料在何種熱狀態受測及驅動熱流的溫差，不能用其中一項取代另一項。報不同溫度條件時尤其要寫清兩者。",
+    "optionExplanations": [
+      "交換了平均與溫差。",
+      "正確：平均二十一度，兩面相差二十度。",
+      "兩面相加還不是平均溫度。",
+      "四十二為兩面讀數之和，不是差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NPL：防護熱板導熱係數雙邊量測比對",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4060",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4060,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜護環面積不是計量面積",
+    "question": "某報告以計量板面積 0.20 m² 為既定模型參數。改稿誤把外護環都算進去，形成 0.32 m²，而功率、厚度、溫差不變。用同一公式後，結果為原導熱係數的多少？",
+    "options": [
+      "160%",
+      "37.5%",
+      "100%",
+      "62.5%"
+    ],
+    "answer": 3,
+    "solution": "用熱流率乘厚度除以面積再除溫差計算。其他數值不動、只換分母面積時，新舊比等於原面積零點二除以誤用的零點三二，得百分之六十二點五。這是分母改了造成的數值偏差，不是材料性質真的下降。",
+    "explanation": "用熱流率乘厚度除以面積再除溫差計算。其他數值不動、只換分母面積時，新舊比等於原面積零點二除以誤用的零點三二，得百分之六十二點五。這是分母改了造成的數值偏差，不是材料性質真的下降。",
+    "optionExplanations": [
+      "把反比寫成面積新值除舊值。",
+      "這是相對少掉的百分比，而非剩下的值。",
+      "面積是公式的一部分，不會被抵消。",
+      "正確：導熱係數與題定計量面積呈反比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NPL：防護熱板導熱係數雙邊量測比對",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4061",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4061,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜計量有效面積的半縫",
+    "question": "本題明定有效面積為中央計量板表面加護環間隙表面的一半。若兩個面積依序為 0.120 和 0.004 m²，應在熱流計算用哪個值？",
+    "options": [
+      "0.120 m²",
+      "0.062 m²",
+      "0.124 m²",
+      "0.122 m²"
+    ],
+    "answer": 3,
+    "solution": "NIST 裝置說明把有效計量區定到間隙的中線；按本題模型，間隙面積零點零零四平方公尺只有一半歸計量板。把零點零零二加到零點一二零，得到零點一二二。若換了裝置，應核對它的有效計量區定義，而不是改用整個試片外框。",
+    "explanation": "NIST 裝置說明把有效計量區定到間隙的中線；按本題模型，間隙面積零點零零四平方公尺只有一半歸計量板。把零點零零二加到零點一二零，得到零點一二二。若換了裝置，應核對它的有效計量區定義，而不是改用整個試片外框。",
+    "optionExplanations": [
+      "完全忽略了題定的半縫修正。",
+      "把中央板面積也誤除二。",
+      "將整個縫面積都歸中央。",
+      "正確：中央板加半個護環縫面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST 原始研究：防護熱板暫態熱反應與有效面積",
+        "url": "https://nvlpubs.nist.gov/nistpubs/jres/123/jres.123.001.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4062",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4062,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜穩定溫度尚不代表熱流穩態",
+    "question": "防護熱板剛達溫度設定值，兩面溫差已接近目標，但計量區輸入功率連續十分鐘仍單向下降。若要報穩態材料性質，當下最適合做什麼？",
+    "options": [
+      "確認面溫與功率共同穩定",
+      "只取十分鐘中最低功率當最終值",
+      "把室溫波動補進試片厚度作修正",
+      "宣告已穩態，因控溫數字先到了"
+    ],
+    "answer": 0,
+    "solution": "材料及裝置可能仍在貯存或釋放熱，控溫器顯示到點並不保證所有熱流已穩定。若計量功率還有明顯趨勢，就不能把它直接視為穩態試片通過量。要依裝置要求再確認時間歷程，待相關溫度和功率條件皆達標才取值。",
+    "explanation": "材料及裝置可能仍在貯存或釋放熱，控溫器顯示到點並不保證所有熱流已穩定。若計量功率還有明顯趨勢，就不能把它直接視為穩態試片通過量。要依裝置要求再確認時間歷程，待相關溫度和功率條件皆達標才取值。",
+    "optionExplanations": [
+      "正確：功率仍飄移須和面溫一起核對。",
+      "挑最小讀值不會建立穩態。",
+      "室溫變化不能改寫試片尺寸。",
+      "單項溫度達標不能排除熱蓄積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST 原始研究：防護熱板暫態熱反應與有效面積",
+        "url": "https://nvlpubs.nist.gov/nistpubs/jres/123/jres.123.001.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4063",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4063,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜護環比計量區冷時的偏向",
+    "question": "簡化試驗中發現護環比中央計量板稍冷，並已確認有正的橫向熱量由中央流去護環。若把中央的全部電功率當成穿透試片的熱量，其他量不變，估得導熱係數會往哪邊偏？",
+    "options": [
+      "不偏，因試片熱面與冷面溫差未變",
+      "偏低，因中央板旁邊較冷",
+      "資料顯示只有厚度會改變",
+      "偏高，分子含額外漏熱"
+    ],
+    "answer": 3,
+    "solution": "在題設的熱流方向下，中央區電功率要同時補足穿過試片的熱與送往護環的熱。把兩者相加的功率都指定成試片通過量，就放大了計算式的分子，導熱係數偏高。若實際護環較熱、流向相反，不能照抄這個偏向。",
+    "explanation": "在題設的熱流方向下，中央區電功率要同時補足穿過試片的熱與送往護環的熱。把兩者相加的功率都指定成試片通過量，就放大了計算式的分子，導熱係數偏高。若實際護環較熱、流向相反，不能照抄這個偏向。",
+    "optionExplanations": [
+      "面溫差不變不足以消除分子偏差。",
+      "僅看護環冷暖，忽略已定的漏熱方向。",
+      "題設變動的是功率分配而非厚度。",
+      "正確：穿越試片的熱量被多計。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST 原始研究：防護熱板的邊緣熱流控制",
+        "url": "https://www.nist.gov/publications/high-temperature-guarded-hot-plate-apparatus-control-edge-heat-loss"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4064",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4064,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜外側環境的兩個漏熱邊界",
+    "question": "一臺裝置中央板和護環已幾乎同溫，實驗室便打算把試片外周直接放在遠低於試片平均溫度的環境。這樣可否說邊緣漏熱的兩個問題都已控制？",
+    "options": [
+      "可以，中央和護環同溫就沒有任何旁路",
+      "可以，外部環境必只影響電源線顏色",
+      "不能，外周仍能和環境換熱",
+      "不能，因護環不應和中央計量區接近同溫"
+    ],
+    "answer": 2,
+    "solution": "中央與護環接近同溫，主要是在減少兩區間隙的橫向交換；試片最外側及護環外緣還有通往周邊環境的熱路。這兩處在物理上不同，控制其中一個不代表另一個也自然達標，需依設備條件和邊緣量測共同檢查。",
+    "explanation": "中央與護環接近同溫，主要是在減少兩區間隙的橫向交換；試片最外側及護環外緣還有通往周邊環境的熱路。這兩處在物理上不同，控制其中一個不代表另一個也自然達標，需依設備條件和邊緣量測共同檢查。",
+    "optionExplanations": [
+      "內部間隙與最外緣不是同一介面。",
+      "周邊溫度會改變邊緣熱交換。",
+      "正確：外緣環境是另一條可能的熱路。",
+      "接近同溫反而是護環的重要用意。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST 原始研究：防護熱板的邊緣熱流控制",
+        "url": "https://www.nist.gov/publications/high-temperature-guarded-hot-plate-apparatus-control-edge-heat-loss"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4065",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4065,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜雙側不對稱不得均分",
+    "question": "兩側試片面積和厚度相同，但甲材料的熱阻比乙小，兩側溫差相同。中央板總功率有讀值；忽略旁路時，可以一律各給一半再求兩種材料導熱性質嗎？",
+    "options": [
+      "不行，熱阻低的一側熱流較大",
+      "可以，同樣面積和厚度一定各半",
+      "可以，因中央熱板只有一個電表",
+      "不行，較低熱阻側一定分到較少熱流"
+    ],
+    "answer": 0,
+    "solution": "兩側從中央向各自冷板形成兩條並聯熱路；同溫差下熱流率和熱阻成反比。因此熱阻不同時，總功率只告訴兩路合計，不能給出各自熱量。需有可獨立求各側熱流的方法，或按試驗方法配對相同樣品以建立對稱條件。",
+    "explanation": "兩側從中央向各自冷板形成兩條並聯熱路；同溫差下熱流率和熱阻成反比。因此熱阻不同時，總功率只告訴兩路合計，不能給出各自熱量。需有可獨立求各側熱流的方法，或按試驗方法配對相同樣品以建立對稱條件。",
+    "optionExplanations": [
+      "正確：相同溫差下，低熱阻側的熱流較大。",
+      "相同外形並未使材料熱阻相同。",
+      "電表讀到總數不表示兩路均分。",
+      "把熱流對熱阻的反比方向說反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NPL：防護熱板導熱係數雙邊量測比對",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4066",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4066,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜受壓厚度及樣品狀態",
+    "question": "同批可壓縮纖維保溫材，甲報告標自由厚度 50 mm，裝上防護熱板後實際間距 44 mm；乙用安裝間距報告。要做兩次結果的工程比較，先確定哪項？",
+    "options": [
+      "把甲資料全換成乙厚度而不記原條件",
+      "核對受壓厚度和夾持條件",
+      "只對兩張報告的標示公稱厚度",
+      "兩者取平均後便可互換任何讀值"
+    ],
+    "answer": 1,
+    "solution": "保溫材受壓時，幾何厚度和密度都可能跟自由狀態不同。導熱係數推算式中的厚度要對應真正通熱的試件狀態；若未核對板間距、夾持或是否有間隔限位，報告中同一個名義厚度並不能建立公平比較。",
+    "explanation": "保溫材受壓時，幾何厚度和密度都可能跟自由狀態不同。導熱係數推算式中的厚度要對應真正通熱的試件狀態；若未核對板間距、夾持或是否有間隔限位，報告中同一個名義厚度並不能建立公平比較。",
+    "optionExplanations": [
+      "任意換厚度會破壞可追溯性。",
+      "正確：應對照實際參與量測的厚度及狀態。",
+      "自由狀態與上機狀態可能不同。",
+      "平均不能補回不相同的壓縮情況。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NPL：防護熱板導熱係數雙邊量測比對",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4067",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4067,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜有效熱阻與厚度",
+    "question": "教學題用均質單層試片，防護熱板測得材料有效導熱係數 0.040 W/(m·K)，受測厚度 0.080 m。只問厚度方向的面積熱阻，不加任何表面膜阻，結果為何？",
+    "options": [
+      "0.0032 m²·K/W",
+      "0.5 m²·K/W",
+      "2.0 m²·K/W",
+      "0.12 m²·K/W"
+    ],
+    "answer": 2,
+    "solution": "對題定平板的一維穩態材料層，面積熱阻等於厚度除導熱係數。零點零八除以零點零四得到二平方公尺開爾文每瓦。工程若描述整面牆，其他構造層、表面換熱或並聯部位須另外確認，不能將此單層試片值當成整個牆身的數值。",
+    "explanation": "對題定平板的一維穩態材料層，面積熱阻等於厚度除導熱係數。零點零八除以零點零四得到二平方公尺開爾文每瓦。工程若描述整面牆，其他構造層、表面換熱或並聯部位須另外確認，不能將此單層試片值當成整個牆身的數值。",
+    "optionExplanations": [
+      "把除法做成了相乘。",
+      "零點五是二的倒數。",
+      "正確：單層面積熱阻是厚度除導熱係數。",
+      "兩個有不同單位的數值不能直接相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NPL：防護熱板導熱係數雙邊量測比對",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4068",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4068,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜測面溫與室溫不是同一個邊界",
+    "question": "防護熱板報告提供接觸板面的熱溫與冷溫，另一份隔熱簡報拿試驗室空氣溫度和冷卻水溫度當同一個溫差。比較以前該先做什麼？",
+    "options": [
+      "確認溫度界面後再比較",
+      "拿最高讀值減最低讀值作通用溫差",
+      "把兩份資料中所有溫度都取平均再比較",
+      "只要讀值都是攝氏度，即可直接替換"
+    ],
+    "answer": 0,
+    "solution": "用來求材料熱傳的驅動溫差，要對應真正的熱邊界。即使實驗室空氣、冷卻水和板面各自量得正確，也可能因中間的接觸及換熱而不同。報告要說明量測點的位置，不能用兩個不同界面的讀數直接代替試片板面差。",
+    "explanation": "用來求材料熱傳的驅動溫差，要對應真正的熱邊界。即使實驗室空氣、冷卻水和板面各自量得正確，也可能因中間的接觸及換熱而不同。報告要說明量測點的位置，不能用兩個不同界面的讀數直接代替試片板面差。",
+    "optionExplanations": [
+      "正確：先核准溫度的空間定義才可比較。",
+      "極端讀值可能來自不相干位置。",
+      "平均會掩蓋不同的熱邊界。",
+      "相同單位不等於同一量測界面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NPL：防護熱板導熱係數雙邊量測比對",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4069",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4069,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜接觸熱阻不等於本體性質",
+    "question": "兩次用同一保溫板做試驗，第二次選到外表面較不平整的試片，測點在接觸的熱板與冷板上；若接觸熱阻上升且材料本體不變，按板面溫差不修正地計算材料導熱係數，會怎樣？",
+    "options": [
+      "不受影響，接觸熱阻不是熱路的一部分",
+      "可能偏低，因量到接觸熱阻",
+      "表觀導熱係數一定偏高，因溫差全在板內",
+      "實測熱流一定變大，因接觸面更粗糙"
+    ],
+    "answer": 1,
+    "solution": "板面之間可能同時跨越材料本體與兩處接觸面。多出來的接觸阻力使同一板面溫差下的熱流變小，或使同一熱流需較大板面溫差；若把整段阻力都歸材料，按厚度與熱流換算就可能得到較低的表觀導熱係數。",
+    "explanation": "板面之間可能同時跨越材料本體與兩處接觸面。多出來的接觸阻力使同一板面溫差下的熱流變小，或使同一熱流需較大板面溫差；若把整段阻力都歸材料，按厚度與熱流換算就可能得到較低的表觀導熱係數。",
+    "optionExplanations": [
+      "其阻力正位於量測的板面之間。",
+      "正確：接觸阻力和本體在同一熱路上。",
+      "題定接觸阻力上升，不是減少。",
+      "增加串聯熱阻不會使同溫差熱流增加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NPL：防護熱板導熱係數雙邊量測比對",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4070",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4070,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜方向改變影響各向異性",
+    "question": "一種纖維材料先以厚度方向受熱，另有面內方向的資料。供應商要以較低的一組數字統一標註兩個方向。比較文件該如何整理？",
+    "options": [
+      "按熱流與纖維方向分別列示",
+      "把厚度與面內兩數相加當單一係數",
+      "只報纖維的顏色，不必說明熱流方向",
+      "取較低數字後即自動代表任何方向"
+    ],
+    "answer": 0,
+    "solution": "各向異性材料沿不同方向可以有不同熱傳性質。防護熱板資料需要標明熱通過的方向及樣品取向，才可以把量測值用回相符的構造評估；只取數字較低的一組會掩蓋方向差異，也不能憑簡單加總合成全方向係數。",
+    "explanation": "各向異性材料沿不同方向可以有不同熱傳性質。防護熱板資料需要標明熱通過的方向及樣品取向，才可以把量測值用回相符的構造評估；只取數字較低的一組會掩蓋方向差異，也不能憑簡單加總合成全方向係數。",
+    "optionExplanations": [
+      "正確：分開保留取向，才不會混用物性。",
+      "兩個方向的係數不能如此合併。",
+      "顏色無法取代取向與量測條件。",
+      "較低值不保證代表另一方向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NPL：防護熱板導熱係數雙邊量測比對",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4071",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4071,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜量測正規化不能混入護環功率",
+    "question": "一臺理想化雙面防護熱板使用兩片相同試片，冷板同溫，中央計量板輸入 10 W，外護環本身的電表讀 7 W，且兩區已達熱平衡而無可量的跨縫熱流。每片試片在中央有效面積中，應先採多少熱流率？",
+    "options": [
+      "10 W",
+      "7 W",
+      "5 W",
+      "8.5 W"
+    ],
+    "answer": 2,
+    "solution": "護環耗電是它自己在維持邊界，不是中央計量區的輸入。題設跨縫熱流可以忽略，中央的十瓦按兩片對稱量測的理想條件平分，因此每片的中央熱流率是五瓦。把護環電量併入分子，會把不屬於中央計量區的熱算進去。",
+    "explanation": "護環耗電是它自己在維持邊界，不是中央計量區的輸入。題設跨縫熱流可以忽略，中央的十瓦按兩片對稱量測的理想條件平分，因此每片的中央熱流率是五瓦。把護環電量併入分子，會把不屬於中央計量區的熱算進去。",
+    "optionExplanations": [
+      "沒有把中央熱量分成兩側。",
+      "七瓦是護環電表。",
+      "正確：中央計量十瓦由兩片均分。",
+      "把十與七相加再均分，範圍錯了。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NPL：防護熱板導熱係數雙邊量測比對",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4072",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4072,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜比較實驗室差值與不確定度",
+    "question": "兩實驗室測同一標準試片，回報導熱係數 0.0400、0.0408 W/(m·K)。題給兩值差的擴充不確定度為 0.0010 W/(m·K)。就這組資料何者較妥？",
+    "options": [
+      "觀察差值非零，但不足以確定兩實驗室有偏差",
+      "兩個顯示值相同，所以差為零",
+      "確定第二實驗室一定高出 0.0008",
+      "把不確定度加在差值上，就能證明有偏差"
+    ],
+    "answer": 0,
+    "solution": "兩結果相差零點零零零八，仍小於題給可用於比較的差值擴充不確定度零點零零一。應同時保留觀察差與不確定度，但不能用這一組資料斷言實驗室有可確立的系統差；這也不等於已經證明沒有任何誤差。",
+    "explanation": "兩結果相差零點零零零八，仍小於題給可用於比較的差值擴充不確定度零點零零一。應同時保留觀察差與不確定度，但不能用這一組資料斷言實驗室有可確立的系統差；這也不等於已經證明沒有任何誤差。",
+    "optionExplanations": [
+      "正確：區分看得到的差與能確立的偏差。",
+      "兩個中心讀值確實不相同。",
+      "未將已給的不確定度用於判定。",
+      "不能任意加大差來取得顯著結論。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NPL：防護熱板導熱係數雙邊量測比對",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4073",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4073,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜大面牆體與樣片試驗",
+    "question": "整面外牆有金屬連接件、板間拼縫及多層構造。指定單片保溫材已有防護熱板數據。要用這份數據宣告整面牆的熱傳性能，何者較合宜？",
+    "options": [
+      "把材料樣片的試驗功率當整棟耗能",
+      "用作材料輸入，另評估牆體熱橋",
+      "將試片的導熱係數直接等同整牆 U 值",
+      "只要層厚相同就把金屬連接件省略"
+    ],
+    "answer": 1,
+    "solution": "防護熱板結果一般描述特定試片、方向、厚度及試驗條件下的熱性質；整面牆還有拼縫、金屬熱橋及多層的阻力或其他路徑。應將材料值作為其中一個輸入，依實際牆體邊界與構造另作整體分析或測試，不能直接把兩種數值互換。",
+    "explanation": "防護熱板結果一般描述特定試片、方向、厚度及試驗條件下的熱性質；整面牆還有拼縫、金屬熱橋及多層的阻力或其他路徑。應將材料值作為其中一個輸入，依實際牆體邊界與構造另作整體分析或測試，不能直接把兩種數值互換。",
+    "optionExplanations": [
+      "小型試驗功率不代表整棟使用條件。",
+      "正確：由試片到整牆，需要考量更多熱路。",
+      "導熱係數和 U 值對象與單位不同。",
+      "金屬接點可能形成平行傳熱路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NPL：防護熱板導熱係數雙邊量測比對",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4074",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4074,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜不同平均溫度的可比性",
+    "question": "兩項纖維材報告都用 20 K 的板面差，甲試驗平均溫度 10°C，乙為 40°C。兩者數值不同，是否可只據溫差相同就判為兩種材料本身不同？",
+    "options": [
+      "不可，因 20 K 在較熱時不是同一溫差單位",
+      "可以，平均溫度只用在換算華氏",
+      "不可，應對照相同平均溫度下的性質",
+      "可以，固定溫差已代表狀態全部相同"
+    ],
+    "answer": 2,
+    "solution": "在兩端溫差相等時，兩端仍可一起向較熱或較冷的方向平移，改變試片的平均熱狀態。有效導熱係數與材料的溫度條件可能有關，故比較需對齊平均溫度或查證適用的溫度關係，否則不能歸因為材料品種差。",
+    "explanation": "在兩端溫差相等時，兩端仍可一起向較熱或較冷的方向平移，改變試片的平均熱狀態。有效導熱係數與材料的溫度條件可能有關，故比較需對齊平均溫度或查證適用的溫度關係，否則不能歸因為材料品種差。",
+    "optionExplanations": [
+      "開爾文溫差沒有因環境較熱而改變單位。",
+      "平均溫度是物性量測的重要條件。",
+      "正確：須分別對照平均溫度及溫差兩種條件。",
+      "只對齊溫差並未對齊絕對溫度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NPL：防護熱板導熱係數雙邊量測比對",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4075",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4075,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "防護熱板量測｜需保留的試驗原始資料",
+    "question": "某防護熱板報告只留一欄「保溫值合格」，次年想重算該次樣品的有效導熱係數。哪套原始資料最有用？",
+    "options": [
+      "只有加熱時間和建築物耗電單據",
+      "計量區功率、有效面積、受測厚度和兩面溫度",
+      "廠房尺寸、板材外觀照片及驗收人姓名",
+      "僅有總箱體外觀及材料分類標籤"
+    ],
+    "answer": 1,
+    "solution": "在熱流近似一維的穩態框架下，這幾個量可以帶入傅立葉關係求材料的有效導熱係數。實際重算還應知道裝置用單面或雙面、是否穩態和任何熱路校正；若只有合格勾選或照片，無法恢復這些可追溯的量測量。",
+    "explanation": "在熱流近似一維的穩態框架下，這幾個量可以帶入傅立葉關係求材料的有效導熱係數。實際重算還應知道裝置用單面或雙面、是否穩態和任何熱路校正；若只有合格勾選或照片，無法恢復這些可追溯的量測量。",
+    "optionExplanations": [
+      "帳單電量不是該計量區的穩態功率。",
+      "正確：四個主要量測量皆有，並可追查熱路條件。",
+      "只有背景及外觀，欠缺熱量和溫差。",
+      "分類標籤不含試驗的運算要素。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST／NPL：防護熱板導熱係數雙邊量測比對",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5254",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5254,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜普通案的透天連續棟數",
+    "question": "臺中商業區內，都市計畫書載明應整建的更新地區中，有四棟接續的二十八年合法透天。題設無特別審議通過，亦不符合其他構型。就第4條第二項何者正確？",
+    "options": [
+      "符合，透天只須接續三棟以上",
+      "屋齡逾二十年即涵蓋所有法定構型條件",
+      "當地是商業區，所以不必檢查接續棟數",
+      "接續不足五棟，該構型不符"
+    ],
+    "answer": 3,
+    "solution": "第4條第二項在本題一般案件中要分開核對地區、屋齡、合法性與建物構型。透天式須接續五棟以上；已有四棟且其他選項不成立，老舊及商業區身分本身不能補足棟數。題目也已排除特殊審議或地區免限制路徑。",
+    "explanation": "第4條第二項在本題一般案件中要分開核對地區、屋齡、合法性與建物構型。透天式須接續五棟以上；已有四棟且其他選項不成立，老舊及商業區身分本身不能補足棟數。題目也已排除特殊審議或地區免限制路徑。",
+    "optionExplanations": [
+      "法定基準不是三棟。",
+      "屋齡不會代替棟數。",
+      "分區符合後仍查構型。",
+      "正確：四小於五，其他要件不能取代。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5255",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5255,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜雙併的樓層及棟數",
+    "question": "臺中普通補助範圍有三棟雙併式合法建物，均為二樓、屋齡二十五年，其他分區與計畫前提均符合。只按第4條第2項第2款，何者正確？",
+    "options": [
+      "雙併建物一律要達五棟，三棟必不達棟數",
+      "只要兩棟就完全符合，無樓層門檻",
+      "棟數有二棟以上，但沒有三層樓以上",
+      "雙併建物達三棟，可抵掉樓層不足"
+    ],
+    "answer": 2,
+    "solution": "第4條第二項第二款對雙併式建築物同時有三層樓以上與二棟以上的要求。三棟超過棟數下限，但每棟二樓不達指定樓層，不能用更多棟來抵銷較低樓層，也不應把透天式的接續棟數門檻套進這一款。",
+    "explanation": "第4條第二項第二款對雙併式建築物同時有三層樓以上與二棟以上的要求。三棟超過棟數下限，但每棟二樓不達指定樓層，不能用更多棟來抵銷較低樓層，也不應把透天式的接續棟數門檻套進這一款。",
+    "optionExplanations": [
+      "五棟是其他構型的門檻。",
+      "漏掉獨立樓層要求。",
+      "正確：分開比較兩個數字才得正確答案。",
+      "條文未提供以棟數抵扣樓層的機制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5256",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5256,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜公告優先地區的例外",
+    "question": "臺中市府正式公告劃定的一處優先整建更新地區，樓群未達一般補助範圍常用構型。僅依第4條第3項，對第2項各款構型如何處理？",
+    "options": [
+      "只要名稱叫優先，就當然免除所有補助審議程序",
+      "第一項第四款的地區不受前項各款限制",
+      "仍必須逐一滿足全部構型，公告沒有任何效果",
+      "僅文化保存案免構型限制，優先更新地區仍不免"
+    ],
+    "answer": 1,
+    "solution": "第4條第三項列第一項第三款與第四款的範圍不受前項各款限制。正式公告劃定優先整建地區屬第一項第四款，故不能因構型條件的一般不足就逕行否定；但例外只處理這段限制，並不代替補助申請或審查。",
+    "explanation": "第4條第三項列第一項第三款與第四款的範圍不受前項各款限制。正式公告劃定優先整建地區屬第一項第四款，故不能因構型條件的一般不足就逕行否定；但例外只處理這段限制，並不代替補助申請或審查。",
+    "optionExplanations": [
+      "構型例外不等於補助自動核准。",
+      "正確：符合明列的第四款範圍。",
+      "忽略第三項的明確排除。",
+      "第四款也列在同一例外規定中。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5257",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5257,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜設計證據與權利清冊",
+    "question": "臺中整建維護實施者已備一般都市更新事業計畫，要再補本補助第5條第四項的專屬事項。哪一組最完整？",
+    "options": [
+      "一般宣傳手冊、補助領據、出席活動名冊",
+      "建造費用、工程進度條圖、得標廠商資格表",
+      "整建標準、指定圖說及所有權人清冊",
+      "取得執照後的竣工書圖、廠商保固紀錄及房屋稅單"
+    ],
+    "answer": 2,
+    "solution": "第5條並非只核對都市更新事業計畫的一般內容，另要求維護、整建或充實設備的標準，位置與平立剖等圖說，以及土地及合法建物所有權人清冊。申請補助時要這些計畫證據，而不該以竣工後領款材料或招標記錄取代。",
+    "explanation": "第5條並非只核對都市更新事業計畫的一般內容，另要求維護、整建或充實設備的標準，位置與平立剖等圖說，以及土地及合法建物所有權人清冊。申請補助時要這些計畫證據，而不該以竣工後領款材料或招標記錄取代。",
+    "optionExplanations": [
+      "領據名單不能代替合法權利證明及技術文件。",
+      "沒有設計圖說或所有權人清冊。",
+      "正確：三組額外內容都在條文列舉。",
+      "是後段竣工及保固脈絡，不是完整申請補助計畫。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第5條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5258",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5258,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜補助審查兩階段",
+    "question": "臺中某整建維護補助已由都發局設置的審查小組完成初審。依第5條第三項，下一步如何？",
+    "options": [
+      "應送都市更新及爭議處理審議會審議",
+      "改送區公所決定最終補助金額",
+      "初審通過即已完成全部審議，案件毋須再送",
+      "申請人直接申請第二期撥款，不必等待正式核准"
+    ],
+    "answer": 0,
+    "solution": "第5條第二項給都發局設置小組進行初審的空間，第三項明列一旦經小組初審，案件要送都更審議會審議。初審是審查的一個階段，並非正式最終核准或款項查驗，因此題中還要將案送都更審議會。",
+    "explanation": "第5條第二項給都發局設置小組進行初審的空間，第三項明列一旦經小組初審，案件要送都更審議會審議。初審是審查的一個階段，並非正式最終核准或款項查驗，因此題中還要將案送都更審議會。",
+    "optionExplanations": [
+      "正確：正確區分小組初審與審議會審查。",
+      "區公所不是所列次階段審議者。",
+      "把初審當作完整審議。",
+      "案件未正式核准及施工查驗，不能跳到撥款。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第5條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5259",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5259,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜公告期限與政策迫切例外",
+    "question": "臺中一件補助案超過公告申請期限，申請人主張具迫切性，尚未被都發局核准。依第6條，哪一項最精確？",
+    "options": [
+      "只要準備資料在截止前完成，即可任何時間提出",
+      "只要自行聲明具迫切性就一律受理",
+      "通常逾期不受理；政策性或迫切性須經都發局核准才例外",
+      "案件具有政策價值即可自動進入次年度，不需主管機關核准"
+    ],
+    "answer": 2,
+    "solution": "第6條以公告期間內提出為受理原則，逾期通常不受理；具政策性或迫切性的案件，還需都發局核准才取得例外。這兩種理由可構成要件之一，但自身的申請陳述或資料備妥日期不能代替行政核准。",
+    "explanation": "第6條以公告期間內提出為受理原則，逾期通常不受理；具政策性或迫切性的案件，還需都發局核准才取得例外。這兩種理由可構成要件之一，但自身的申請陳述或資料備妥日期不能代替行政核准。",
+    "optionExplanations": [
+      "法定事件是提出，而非自行備齊。",
+      "當事人聲明不能替代都發局核准。",
+      "正確：一般期限與例外核准均正確。",
+      "沒有自動移轉年度這種程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5260",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5260,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜騎樓整平的範圍單位",
+    "question": "臺中一件擬補助騎樓整平案只選完整連續路段中央的一小片，未曾取得都發局專案核准。依第7條第三項，應怎麼調整？",
+    "options": [
+      "可在完工後再以線上照片替代專案核准",
+      "只要納入一棟建物，即符合申請補助範圍",
+      "整平範圍只由施工廠商依成本決定，不受程序要求",
+      "原則以完整街廓或路段為單位，欲不同須專案核准"
+    ],
+    "answer": 3,
+    "solution": "第7條第三項以完整街廓或路段作為騎樓整平補助單位，基於同一行人動線的連續性，個別片段一般不能單獨作為單位。都發局專案核准可處理特殊情況，但在未獲專案核准的題設中不能自行省略。",
+    "explanation": "第7條第三項以完整街廓或路段作為騎樓整平補助單位，基於同一行人動線的連續性，個別片段一般不能單獨作為單位。都發局專案核准可處理特殊情況，但在未獲專案核准的題設中不能自行省略。",
+    "optionExplanations": [
+      "照片不會讓未經專案核准變成已核准。",
+      "一棟未必構成完整街廓或路段。",
+      "施工成本不能改變申請範圍。",
+      "正確：兼顧一般申請單位及專案例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第7條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5261",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5261,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜規劃設計亦可屬補助",
+    "question": "臺中團隊打算申請立面修繕，都更事業預算表已分開規劃設計與實施費用。就第7條補助的經費類型，何者正確？",
+    "options": [
+      "只補規劃設計，實施必須全由所有權人支付",
+      "規劃設計及實施經費都可審查",
+      "把規劃設計費與工程費相加便當然全數核給",
+      "只補施工實施，規劃設計一律不是補助來源"
+    ],
+    "answer": 1,
+    "solution": "第7條第二項把前項所列補助的費用擴及規劃設計和實施兩個階段。能列入可補助經費類型，與機關最後按比例及上限核准多少是兩件事，仍要對照核定項目和金額；不能推定設計費排除或所有成本照單全給。",
+    "explanation": "第7條第二項把前項所列補助的費用擴及規劃設計和實施兩個階段。能列入可補助經費類型，與機關最後按比例及上限核准多少是兩件事，仍要對照核定項目和金額；不能推定設計費排除或所有成本照單全給。",
+    "optionExplanations": [
+      "忽略條文明列實施經費。",
+      "正確：可補助費用涵蓋兩階段且金額仍待核。",
+      "經費可列不表示給付百分之百。",
+      "忽略條文納入規劃設計。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第7條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5262",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5262,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜電梯分項上限",
+    "question": "臺中整建維護案核准補助總額八百萬元，申請施作增設昇降機部分擬列補助四百萬元。單就第8條第二項昇降機分項上限，何者正確？",
+    "options": [
+      "上限四百四十萬元，擬列尚未達上限",
+      "上限四百萬元，恰好符合",
+      "上限三百六十萬元，擬列超出四十萬元",
+      "上限八百萬元，核准總額可全用於昇降機"
+    ],
+    "answer": 2,
+    "solution": "第8條第二項對增設昇降機以核准補助金額百分之四十五為上限，不是總工程費也不是耐震改善的百分之五十五。八百乘零點四五為三百六十，故四百超過四十萬元，不能因整案金額已有核准就取消分項上限。",
+    "explanation": "第8條第二項對增設昇降機以核准補助金額百分之四十五為上限，不是總工程費也不是耐震改善的百分之五十五。八百乘零點四五為三百六十，故四百超過四十萬元，不能因整案金額已有核准就取消分項上限。",
+    "optionExplanations": [
+      "套用了耐震項目的百分之五十五。",
+      "錯用百分之五十。",
+      "正確：八百乘百分之四十五後比對差額。",
+      "把整案上限誤認為可全列單項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第8條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5263",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5263,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜耐震分項的計算基礎",
+    "question": "臺中整建維護計畫補助項目成本一千二百萬元，核准總補助六百萬元。依第8條第二項，提列提高耐震能力項目的補助，分項上限是多少？",
+    "options": [
+      "六百六十萬元",
+      "六百萬元",
+      "二百七十萬元",
+      "三百三十萬元"
+    ],
+    "answer": 3,
+    "solution": "第8條第二項對提高耐震能力的補助，採核准補助金額百分之五十五，故以六百萬元乘零點五五得到三百三十萬元。不是對成本一千二百萬元直接乘百分比，也不是以昇降機分項規定的百分之四十五核算。",
+    "explanation": "第8條第二項對提高耐震能力的補助，採核准補助金額百分之五十五，故以六百萬元乘零點五五得到三百三十萬元。不是對成本一千二百萬元直接乘百分比，也不是以昇降機分項規定的百分之四十五核算。",
+    "optionExplanations": [
+      "把補助成本的全部當作分項基數。",
+      "忽略分項不得超過核准額一定比例。",
+      "錯採昇降機的百分之四十五。",
+      "正確：核准額六百乘百分之五十五。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第8條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5264",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5264,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜公告地區比例與總額",
+    "question": "臺中一件屬市府公告整建更新地區的申請案，補助項目總額一千八百萬元，比例上限百分之七十，沒有都更審議會通過總額例外。只問第8條兩重限額，最高核准補助是多少？",
+    "options": [
+      "一千二百六十萬元",
+      "一千萬元",
+      "一千八百萬元",
+      "九百萬元"
+    ],
+    "answer": 1,
+    "solution": "地區適用第8條第一項第二款時，先按一千八百萬元乘百分之七十算出一千二百六十萬元。但第三項另定每案最高一千萬元，未經都更審議會通過例外就仍受約束。兩項上限取較小，因此不是直接使用七成金額。",
+    "explanation": "地區適用第8條第一項第二款時，先按一千八百萬元乘百分之七十算出一千二百六十萬元。但第三項另定每案最高一千萬元，未經都更審議會通過例外就仍受約束。兩項上限取較小，因此不是直接使用七成金額。",
+    "optionExplanations": [
+      "僅計比例，未再檢查總額。",
+      "正確：兼顧比例上限與一千萬元絕對上限。",
+      "未檢查任何一項限制。",
+      "誤取百分之五十的其他類型。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第8條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5265",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5265,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜首期款的起點及許可附件",
+    "question": "臺中補助案事業計畫剛核定，施作項目涉及開工前應申請建築許可。依第9條第一項第一款，哪種首期請款符合規定？",
+    "options": [
+      "工程竣工時再申請首期，僅附施工前照片",
+      "開工後一年內申請七成，不須提供任何許可文件",
+      "核定後六十日內請三成，附許可影本",
+      "查驗通過之後申請三成，把許可留到保固期才確認"
+    ],
+    "answer": 2,
+    "solution": "第9條第一款以都市更新事業計畫核定為第一期六十日的起點，核撥補助額百分之三十。若補助項目有開工前應辦的建築許可，須在這次請款附許可影本。查驗通過是尾款的另一個節點，不應搬來當第一期起算。",
+    "explanation": "第9條第一款以都市更新事業計畫核定為第一期六十日的起點，核撥補助額百分之三十。若補助項目有開工前應辦的建築許可，須在這次請款附許可影本。查驗通過是尾款的另一個節點，不應搬來當第一期起算。",
+    "optionExplanations": [
+      "首期不等到竣工且附件不只照片。",
+      "施工期及比例不是首期規定。",
+      "正確：六十日、三成及建築許可影本都符合。",
+      "不能延後首期起算和應附許可。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第9條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5266",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5266,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜尾款以查驗通過起算",
+    "question": "臺中整建補助的工程已竣工，工地主任打算以自己的竣工日期直接算尾款申請期限。依第9條第一項第二款，應從哪個日期起算？",
+    "options": [
+      "自承攬契約簽訂之日起一年內申請尾款",
+      "由都發局查驗通過後六十日內申請",
+      "自行完成工程之日起三十日內申請",
+      "自事業計畫核定之日起六十日內申請尾款"
+    ],
+    "answer": 1,
+    "solution": "第9條第二期先要求竣工後提交施工前中後照片與竣工圖供都發局查驗，通過查驗後，才於六十日內提出賸餘補助額的請款。工程竣工和機關查驗通過可在不同日，兩者不應混作同一個起算事實。",
+    "explanation": "第9條第二期先要求竣工後提交施工前中後照片與竣工圖供都發局查驗，通過查驗後，才於六十日內提出賸餘補助額的請款。工程竣工和機關查驗通過可在不同日，兩者不應混作同一個起算事實。",
+    "optionExplanations": [
+      "契約簽訂不啟動尾款申請鐘點。",
+      "正確：用查驗通過而非單方完工起算。",
+      "以竣工取代查驗且天數錯誤。",
+      "核定日起算六十日是前段事項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第9條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5267",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5267,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜請款影本的例外",
+    "question": "臺中申請整建補助撥款，送來領據影本、核定計畫影本，以及施工收據影本，沒有原始收據。僅依第9條第2項的影本規則，哪些不能用影本替代？",
+    "options": [
+      "所有請款書件均可用影本，收據也不例外",
+      "只有核定計畫書要正本，收據改用影本無妨",
+      "所有請款書件都只收正本，影本一律不能用",
+      "統一發票、收據或原始憑證不能以影本替代"
+    ],
+    "answer": 3,
+    "solution": "第9條第二項容許第一項應檢附之其他文件用影本代替，但將統一發票、收據或原始憑證列為除外。法規對支出憑證的查核不同於設計或申請文件，不能從核定計畫可附影本就推得原始支付憑證也可影印。",
+    "explanation": "第9條第二項容許第一項應檢附之其他文件用影本代替，但將統一發票、收據或原始憑證列為除外。法規對支出憑證的查核不同於設計或申請文件，不能從核定計畫可附影本就推得原始支付憑證也可影印。",
+    "optionExplanations": [
+      "忽略對原始憑證的例外。",
+      "正好錯認哪些文件不得以影本處理。",
+      "其他文件未被一律要求正本。",
+      "正確：不適用影本替代的正是原始支出資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第9條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5268",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5268,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜請款第一次展期上限",
+    "question": "臺中補助案因故未能如期提出第一期請款，擬第一次敘明理由提出四十五日延展。依第9條第三項前段，何者正確？",
+    "options": [
+      "請款得申請展期，但最長三十日且以一次為限",
+      "請款絕對不得延展，無任何理由申請途徑",
+      "第一次請款展期最長六十日，可按四十五日申請",
+      "第一次請款展期准六個月，並可以二次為限"
+    ],
+    "answer": 0,
+    "solution": "第9條第三項分述請款期間與因不可抗力造成的施工期間展期。前段對請款未及提出者許敘明理由申請，但不得超過三十日且限一次，所以四十五日超過這類展期。六個月及二次上限是另述施工竣工的故障處理規則。",
+    "explanation": "第9條第三項分述請款期間與因不可抗力造成的施工期間展期。前段對請款未及提出者許敘明理由申請，但不得超過三十日且限一次，所以四十五日超過這類展期。六個月及二次上限是另述施工竣工的故障處理規則。",
+    "optionExplanations": [
+      "正確：符合請款特定期間與次數。",
+      "前段明文容許敘由申請。",
+      "將原請款的六十日移作展期上限。",
+      "套用了施工展期規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第9條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5269",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5269,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜不可抗力的施工展期",
+    "question": "臺中整建補助遇天然災害無法如期竣工，工程團隊打算申請第三次施工展期。依第9條第三項後段，何者正確？",
+    "options": [
+      "施工展期只允許三十日一次，與請款完全相同",
+      "需都發局同意；最多兩次、每次六個月",
+      "只要監造承認延誤，就不必取得都發局同意",
+      "因天然災害不受展期次數限制，第三次毋須同意"
+    ],
+    "answer": 1,
+    "solution": "第9條第三項後段在施工期間受天然災害或不可抗力影響不能如期竣工時，允許報都發局同意展期，每次最多六個月並以兩次為限。這不同於請款延期的三十日一次，也不是只憑承造或監造認定就可另立展期。",
+    "explanation": "第9條第三項後段在施工期間受天然災害或不可抗力影響不能如期竣工時，允許報都發局同意展期，每次最多六個月並以兩次為限。這不同於請款延期的三十日一次，也不是只憑承造或監造認定就可另立展期。",
+    "optionExplanations": [
+      "誤把請款展期當施工展期。",
+      "正確：期間、次數及核准者三項均正確。",
+      "最終仍須都發局同意。",
+      "天然災害是觸發理由，不會消除程序上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第9條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5270",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5270,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜同案曾受他機關補助",
+    "question": "臺中同一整建維護案先前已獲別的機關補助，現再依本辦法申請。只問第10條對本次金額的影響，何者正確？",
+    "options": [
+      "都發局得就已有補助酌減本次金額",
+      "以前獲補助時本次必須依原申請金額全數核給",
+      "只認同一市府主管機關補助，他機關一律不算",
+      "只要以前獲任何補助就一律不予受理"
+    ],
+    "answer": 0,
+    "solution": "第10條對同一申請案，已經都發局或其他機關構補助者，使用的是得酌減補助金額。它不是通用的重複補助全禁條款，也不是僅排除由都發局自身支應的重複情況，可依題設已獲他機關補助調整本次數額。",
+    "explanation": "第10條對同一申請案，已經都發局或其他機關構補助者，使用的是得酌減補助金額。它不是通用的重複補助全禁條款，也不是僅排除由都發局自身支應的重複情況，可依題設已獲他機關補助調整本次數額。",
+    "optionExplanations": [
+      "正確：同案既有外機關補助亦可酌減。",
+      "忽略主管機關酌減權限。",
+      "條文明列其他機關構亦計。",
+      "將數額調整擴張成一律不受理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第10條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5271",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5271,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜查驗後五年與例外",
+    "question": "臺中受補助整建的建物竣工查驗後三年，管理人因外觀喜好打算任意更改受補助項目。未有天然災害或不可抗力及都發局同意。依第11條何者正確？",
+    "options": [
+      "項目一旦受補助，就永久不能依法變更",
+      "已過三年即可任意變更，法律未保留五年責任",
+      "只要管理人而非所有人提出，即可不受限制",
+      "仍在五年限制內，不得任意變更受補助項目"
+    ],
+    "answer": 3,
+    "solution": "第11條第一項自工程竣工查驗後起算五年，限制建物所有權人或管理人任意改動補助整建維護項目。題設只過三年且沒有不可抗力與都發局同意，限制仍在，不因作決定的是管理人而免除。",
+    "explanation": "第11條第一項自工程竣工查驗後起算五年，限制建物所有權人或管理人任意改動補助整建維護項目。題設只過三年且沒有不可抗力與都發局同意，限制仍在，不因作決定的是管理人而免除。",
+    "optionExplanations": [
+      "條文有期間及例外，不是永久禁止。",
+      "誤將五年縮成三年。",
+      "管理人亦為限制的對象。",
+      "正確：時間在五年內且無法定例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第11條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5272",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5272,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜補助追繳與未還後果",
+    "question": "臺中整建補助案未按核定計畫實施，都發局依規追繳，申請人收到限期繳還通知後仍不繳。只依第11條第三項，哪一項效果正確？",
+    "options": [
+      "都發局應自動增加後續補助額以供抵扣",
+      "都發局只能延長一期，仍須受理下次申請",
+      "法院須先執行財產扣押，才可停止受理",
+      "都發局不再受理其補助申請"
+    ],
+    "answer": 3,
+    "solution": "第11條第二項對未按計畫實施或五年內任意變更者，容許要求改善或追繳，第三項另規定被通知限期繳還卻仍不還時，都發局不再受理其補助申請。應分辨追繳命令與欠款屆期不繳後的案件管理效果。",
+    "explanation": "第11條第二項對未按計畫實施或五年內任意變更者，容許要求改善或追繳，第三項另規定被通知限期繳還卻仍不還時，都發局不再受理其補助申請。應分辨追繳命令與欠款屆期不繳後的案件管理效果。",
+    "optionExplanations": [
+      "沒有增加給付讓當事人自行抵扣的規定。",
+      "條文不是必先延長一期。",
+      "不以法院扣押先完成作為要件。",
+      "正確：期限到仍不還觸發不再受理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第11條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5273",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5273,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中整建維護都更補助｜政策總預算上限",
+    "question": "臺中某年整建維護補助申請量大增，單案依法可達上限的合計額高於基金當年度編列。依第12條，年度補助總經費應如何控制？",
+    "options": [
+      "以基金年度預算為上限並公告",
+      "只要每件不超各自上限，總額可無限制突破預算",
+      "以基金所有存款餘額為限，不需看年度預算或公告",
+      "以申請人核准總數為限，金額由各區公所另外找款"
+    ],
+    "answer": 0,
+    "solution": "第12條指出整建維護補助由市府都市更新及都市發展建設基金支應，並以其年度預算額度作為同年度可補助總經費上限，由都發局公告。這與逐案比例或金額上限制分開，使每案即使單獨符合也不代表可以無視年度總量。",
+    "explanation": "第12條指出整建維護補助由市府都市更新及都市發展建設基金支應，並以其年度預算額度作為同年度可補助總經費上限，由都發局公告。這與逐案比例或金額上限制分開，使每案即使單獨符合也不代表可以無視年度總量。",
+    "optionExplanations": [
+      "正確：單案規定外另要核對年度預算。",
+      "忽略全年合計的法定上限。",
+      "基金餘額不等於依法編列的年度支出額度。",
+      "主管與年度金額基準都錯。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新整建維護補助實施辦法；107年3月22日府授法規字第1070058902號令修正第4、7、9條；依第14條及地方制度法第32條，107年3月24日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新整建維護補助實施辦法第12條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001217"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5274",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5274,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市更新基金治理｜基金的屬性與主管",
+    "question": "臺中市政府整理附屬基金帳列，都市更新及都市發展建設基金應按照第2條標怎樣的屬性與主管機關？",
+    "options": [
+      "屬預算法所定特種基金，以都發局為主管",
+      "屬民間信託財產，以都市更新審議會為主管",
+      "屬獨立法人自籌基金，以財產管理機關為主管",
+      "屬一般普通基金，以地政局為主管"
+    ],
+    "answer": 0,
+    "solution": "第2條明定這項基金為預算法第四條第一項第二款的特種基金，主管機關為臺中市政府都市發展局。都市更新審議或基金管理機制不改變法定主管，也不能因有捐贈及其他收入就改作民間信託或一般基金帳務。",
+    "explanation": "第2條明定這項基金為預算法第四條第一項第二款的特種基金，主管機關為臺中市政府都市發展局。都市更新審議或基金管理機制不改變法定主管，也不能因有捐贈及其他收入就改作民間信託或一般基金帳務。",
+    "optionExplanations": [
+      "正確：兩個分類資料均是條文所定。",
+      "收支並非民間信託且審議會不是所列主管。",
+      "基金性質與權責主體未因此法人化。",
+      "普通基金及地政局兩項不符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新及都市發展建設基金收支保管運用辦法；111年4月28日府授法規字第1110105005號令修正；依第9條及地方制度法第32條，111年4月30日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新及都市發展建設基金收支保管運用辦法第2條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000603"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5275",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5275,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市更新基金治理｜更新完成後房地租收來源",
+    "question": "臺中市收取更新地區整建完成後出租房地的收入。依基金辦法第3條，這屬於哪一種收入分類？",
+    "options": [
+      "中央政府補助收入",
+      "辦理都市計畫變更所得之回饋代金",
+      "本府依預算程序撥充之收入",
+      "辦理都市更新事業所得之收入"
+    ],
+    "answer": 3,
+    "solution": "第3條第三款第一目把更新地區經重建整建完成後，讓售、標售及出租房地所得列為辦理都市更新事業收入。題目沒有規劃分區的折繳，也非某機關補助或預算撥款，租收來源應從已完成的都更事業處分或利用確認。",
+    "explanation": "第3條第三款第一目把更新地區經重建整建完成後，讓售、標售及出租房地所得列為辦理都市更新事業收入。題目沒有規劃分區的折繳，也非某機關補助或預算撥款，租收來源應從已完成的都更事業處分或利用確認。",
+    "optionExplanations": [
+      "租金非中央補助。",
+      "變更回饋代金是另有計畫變更請求的收入類別。",
+      "原付款是承租人而非預算撥充。",
+      "正確：出租完工都更房地屬該款明列收入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新及都市發展建設基金收支保管運用辦法；111年4月28日府授法規字第1110105005號令修正；依第9條及地方制度法第32條，111年4月30日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新及都市發展建設基金收支保管運用辦法第3條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000603"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5276",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5276,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市更新基金治理｜宜居回饋收入分列",
+    "question": "臺中市收到一筆明確依法辦理宜居建築計畫繳納的回饋金，不涉及分區變更。依基金辦法第3條，入帳分類何者精確？",
+    "options": [
+      "市府基金存款孳息",
+      "都市計畫變更回饋代金",
+      "歸宜居建築回饋金",
+      "都市更新事業房地標售收入"
+    ],
+    "answer": 2,
+    "solution": "第3條列舉來源時，將辦理宜居建築所繳回饋金放在獨立第六款，和都市計畫變更或一般容積獎勵回饋分類並列。雖然名稱都含回饋，所據行政事件不同，不應將題中已知宜居建築來源移作分區變更的代金。",
+    "explanation": "第3條列舉來源時，將辦理宜居建築所繳回饋金放在獨立第六款，和都市計畫變更或一般容積獎勵回饋分類並列。雖然名稱都含回饋，所據行政事件不同，不應將題中已知宜居建築來源移作分區變更的代金。",
+    "optionExplanations": [
+      "這不是既存基金存款產生的利息。",
+      "題目排除計畫分區變更。",
+      "正確：直接使用該款專屬收入類別。",
+      "沒有更新房地出售事實。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新及都市發展建設基金收支保管運用辦法；111年4月28日府授法規字第1110105005號令修正；依第9條及地方制度法第32條，111年4月30日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新及都市發展建設基金收支保管運用辦法第3條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000603"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5277",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5277,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市更新基金治理｜整建前研究及規劃費支出",
+    "question": "臺中更新地區房屋要辦整建，承辦編列前期研究、規劃設計及必要測量費。依基金辦法第4條，這些項目可歸哪一類用途？",
+    "options": [
+      "可列實施都市更新事業的相關費用",
+      "只能以融資本息費用統一列支",
+      "只能作都市計畫定期通盤檢討經費",
+      "僅可作中央補助收入，不能作基金支出"
+    ],
+    "answer": 0,
+    "solution": "第4條第二款第四目把更新地區房屋重建、整建或維護的研究規劃設計、工程及測量等列為事業支出。這些費用不因發生於實作之前就不得編列，只要實際用途在更新事業所需成本範圍，仍可依預算程序審查。",
+    "explanation": "第4條第二款第四目把更新地區房屋重建、整建或維護的研究規劃設計、工程及測量等列為事業支出。這些費用不因發生於實作之前就不得編列，只要實際用途在更新事業所需成本範圍，仍可依預算程序審查。",
+    "optionExplanations": [
+      "正確：符合都更事業成本支出情境。",
+      "研究測量與償還融資本息不同。",
+      "通盤檢討是另列都市計畫用途。",
+      "所問是支出，不是中央補助收入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新及都市發展建設基金收支保管運用辦法；111年4月28日府授法規字第1110105005號令修正；依第9條及地方制度法第32條，111年4月30日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新及都市發展建設基金收支保管運用辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000603"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5278",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5278,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市更新基金治理｜出租房地經常成本",
+    "question": "臺中都市更新基金所涉更新地區出租房屋，每年需投保並辦理必要維護。依基金辦法第4條，哪個說法正確？",
+    "options": [
+      "只有第一年出租可列支，嗣後應當然排除",
+      "維護費只能由基金孳息逐筆直接相抵",
+      "出租房屋保險和維護均屬事業支出",
+      "出租房屋保險一定不能使用本基金"
+    ],
+    "answer": 2,
+    "solution": "第4條第二款第五目把更新地區出租房屋日常管理、維護、稅捐、折舊、保險及訴訟等列為事業支出。不僅重建時的投入，更新完成並出租後亦有依法可編列之經常成本，但仍須依實際用途與預算程序辦理。",
+    "explanation": "第4條第二款第五目把更新地區出租房屋日常管理、維護、稅捐、折舊、保險及訴訟等列為事業支出。不僅重建時的投入，更新完成並出租後亦有依法可編列之經常成本，但仍須依實際用途與預算程序辦理。",
+    "optionExplanations": [
+      "條文無只限第一年之規定。",
+      "未限定逐筆用孳息相抵。",
+      "正確：維護及保險都在列舉事項。",
+      "保險明列於該款。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新及都市發展建設基金收支保管運用辦法；111年4月28日府授法規字第1110105005號令修正；依第9條及地方制度法第32條，111年4月30日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新及都市發展建設基金收支保管運用辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000603"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5279",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5279,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市更新基金治理｜基金款項存放",
+    "question": "臺中都市更新及都市發展建設基金有一筆專供環境改善的餘款，財務單位要決定儲存方式。依第6條應如何？",
+    "options": [
+      "在金融機構設立基金專戶儲存",
+      "混存任何機關的零用金即可，無開立專戶要求",
+      "以私人企業帳戶代為監管並由主管保管存摺",
+      "留在各工程廠商帳戶直到動支"
+    ],
+    "answer": 0,
+    "solution": "第6條規定本基金的款項應在金融機構設立專戶儲存，重點是基金資金可單獨管理及核對，不只是資金名義有都市用途。轉存廠商私人帳戶或混進零用金都不能替代法定專戶的保管方式。",
+    "explanation": "第6條規定本基金的款項應在金融機構設立專戶儲存，重點是基金資金可單獨管理及核對，不只是資金名義有都市用途。轉存廠商私人帳戶或混進零用金都不能替代法定專戶的保管方式。",
+    "optionExplanations": [
+      "正確：金融機構及專戶兩項均明列。",
+      "錯把專戶要求省略。",
+      "個人或企業代持不能作專戶的替代。",
+      "廠商帳戶不是基金專戶。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新及都市發展建設基金收支保管運用辦法；111年4月28日府授法規字第1110105005號令修正；依第9條及地方制度法第32條，111年4月30日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新及都市發展建設基金收支保管運用辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000603"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5280",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5280,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市更新基金治理｜基金應編附屬單位預算",
+    "question": "臺中某承辦以基金為由，想在年度只做機關內部收支清冊，不依預算、決算及會計法令處理。依第7條，何者正確？",
+    "options": [
+      "基金只需編一般市府公務預算，不可有附屬單位預算",
+      "應編列附屬單位預算，財務程序仍依相關法律辦理",
+      "基金只適用採購程序，決算與會計規定均不適用",
+      "基金不需法定預算，僅由承辦保存清冊即可"
+    ],
+    "answer": 1,
+    "solution": "第7條對都市更新基金要求編附屬單位預算，其預算、決算及會計財務處理並依預算法、決算法、會計法及相關法令。即使基金款項已有專戶，專戶管理和預決算責任也不互為替代，不能只用內部清單保持帳務。",
+    "explanation": "第7條對都市更新基金要求編附屬單位預算，其預算、決算及會計財務處理並依預算法、決算法、會計法及相關法令。即使基金款項已有專戶，專戶管理和預決算責任也不互為替代，不能只用內部清單保持帳務。",
+    "optionExplanations": [
+      "否定了條文要求的附屬單位預算。",
+      "正確：指定預算類型且依法處理財務。",
+      "採購程序不會替代預決算及會計法律。",
+      "機關內部清冊不足以完成法定程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新及都市發展建設基金收支保管運用辦法；111年4月28日府授法規字第1110105005號令修正；依第9條及地方制度法第32條，111年4月30日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新及都市發展建設基金收支保管運用辦法第7條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000603"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5281",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5281,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中都市更新基金治理｜基金結束及剩餘權益",
+    "question": "市府評估後認定，既有的都市更新與都市發展建設專用基金已無保留必要。僅依臺中市基金辦法第8條，停止運作及剩餘權益應如何處理？",
+    "options": [
+      "結束後不必結算，餘款由承辦單位自行分配",
+      "結束並辦理結算，餘存權益歸臺中市政府",
+      "基金目的消失後仍永久存續，不能決定結束",
+      "所有權益全部退給最後一件補助的受補助人"
+    ],
+    "answer": 1,
+    "solution": "第8條規定無存續必要時應予結束並辦理結算，再確定剩餘權益歸本府。剩餘權益也不因某一都市更新案最後使用資金而轉成對該受補助人的債權，亦不得跳過認定資產與負債的結算程序。",
+    "explanation": "第8條規定無存續必要時應予結束並辦理結算，再確定剩餘權益歸本府。剩餘權益也不因某一都市更新案最後使用資金而轉成對該受補助人的債權，亦不得跳過認定資產與負債的結算程序。",
+    "optionExplanations": [
+      "結算不容省略。",
+      "正確：符合結束、結算及市府歸屬順序。",
+      "無存續必要正是應結束的條件。",
+      "最後受補助者無法定剩餘權益。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市更新及都市發展建設基金收支保管運用辦法；111年4月28日府授法規字第1110105005號令修正；依第9條及地方制度法第32條，111年4月30日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市更新及都市發展建設基金收支保管運用辦法第8條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000603"
+      },
+      {
+        "title": "地方制度法第32條｜自治規則生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4499",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4499,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜分枝荷載與主幹平衡",
+    "question": "屋蓋由樹狀鋼柱分成多個支點，若屋蓋節點圖只記錄各分枝頂端的標高一致，能否證明各分枝承受的屋蓋反力一致？",
+    "options": [
+      "可以，頂端標高一致即代表力相同",
+      "不能，所以必由單根分枝承擔全部荷載",
+      "可以，只要分枝數目是偶數",
+      "不能，還要知道各支點荷載及相容條件"
+    ],
+    "answer": 3,
+    "solution": "標高是支點空間位置的資訊，沒有說明其實際載重或分枝剛度。屋蓋支承反力還受到支承間相容、局部荷載分布及幾何條件影響，不能由同一標高直接推定均分。",
+    "explanation": "標高是支點空間位置的資訊，沒有說明其實際載重或分枝剛度。屋蓋支承反力還受到支承間相容、局部荷載分布及幾何條件影響，不能由同一標高直接推定均分。",
+    "optionExplanations": [
+      "標高不等於反力資料",
+      "欠缺資料不代表只剩單一路徑",
+      "分枝數不決定反力",
+      "正確：需要力學及相容資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4500",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4500,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜分枝荷載與主幹平衡",
+    "question": "在假想傳力模型，樹狀柱一側有兩個屋蓋支點，另一側有一個。三個支點的鉛直力皆同方向，沒有提供作用位置與樹幹距離。為求關於樹幹的彎矩，缺少哪項？",
+    "options": [
+      "樹幹名稱在表格內的欄位順序",
+      "各支點力到幹軸的有向力臂",
+      "樹幹表面塗裝的乾燥後色澤",
+      "三個支點圖上的編號字體"
+    ],
+    "answer": 1,
+    "solution": "鉛直力會因其作用線相對樹幹的偏距而產生力矩。只有力方向及支點數不足以得到各項力矩的大小與正負；需要各作用線的平面位置及與指定樹幹軸的幾何關係。",
+    "explanation": "鉛直力會因其作用線相對樹幹的偏距而產生力矩。只有力方向及支點數不足以得到各項力矩的大小與正負；需要各作用線的平面位置及與指定樹幹軸的幾何關係。",
+    "optionExplanations": [
+      "欄位順序不能代表幾何",
+      "正確：力矩由力與對應力臂決定",
+      "不提供力的作用位置",
+      "編號不表示偏距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4501",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4501,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜分枝荷載與主幹平衡",
+    "question": "假想樹狀節點有三根分枝。兩枝的鉛直向下載重各四千牛頓，分別在樹幹左右等距一公尺；第三枝向下載重二千牛頓作用在幹軸上。由此三力傳入的鉛直合力與對幹軸的側彎矩為何？",
+    "options": [
+      "向下八千牛頓、彎矩零",
+      "向下十千牛頓、彎矩零",
+      "向下十千牛頓、彎矩八千牛頓米",
+      "向下二千牛頓、彎矩四千牛頓米"
+    ],
+    "answer": 1,
+    "solution": "所有鉛直力向下，三者應相加為十千牛頓。兩側等量力在相反側距離相同，造成相反力矩而抵消；第三力通過幹軸沒有側彎力臂，因此軸向合力仍存在但該方向的彎矩為零。",
+    "explanation": "所有鉛直力向下，三者應相加為十千牛頓。兩側等量力在相反側距離相同，造成相反力矩而抵消；第三力通過幹軸沒有側彎力臂，因此軸向合力仍存在但該方向的彎矩為零。",
+    "optionExplanations": [
+      "漏計中軸上的鉛直力",
+      "正確：三力皆計入，側彎矩互抵",
+      "側力矩符號相反不相加",
+      "對稱側力只抵消彎矩不抵消合力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4502",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4502,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜分枝荷載與主幹平衡",
+    "question": "樹形柱拔高一支分枝的屋蓋支點，但支點平面位置不變，該支點荷載仍純粹鉛直。關於此單一力對固定幹軸參考點的力矩，下列何者正確？",
+    "options": [
+      "支點標高提高會按高度比例放大此垂直力的側彎矩",
+      "須將高度差直接當成垂直力的水平力臂",
+      "其力矩不因單純改變沿自身作用線的位置而改變",
+      "此力一旦上移便成純水平力而不再有垂直反力"
+    ],
+    "answer": 2,
+    "solution": "鉛直力對指定點的力矩取決於橫跨力作用線的垂直距離。只沿鉛直作用線提高施力位置，並沒有改變該距離，故此一外力的力矩不變；整個分枝的幾何或內力可另受變化影響。",
+    "explanation": "鉛直力對指定點的力矩取決於橫跨力作用線的垂直距離。只沿鉛直作用線提高施力位置，並沒有改變該距離，故此一外力的力矩不變；整個分枝的幾何或內力可另受變化影響。",
+    "optionExplanations": [
+      "用到和力平行的高度差",
+      "高度差不是此力的垂距",
+      "正確：沿力作用線移動不改力矩",
+      "改作用位置不改力的方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4503",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4503,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜分枝荷載與主幹平衡",
+    "question": "樹狀屋蓋柱的分岔節點模型把枝端都視為各自獨立的屋蓋支承。若上部屋蓋有連續樓蓋或桁架，模型還需考慮什麼？",
+    "options": [
+      "屋蓋支點必完全互不相關",
+      "上部構造造成的支點位移與反力耦合",
+      "將屋蓋重量只計在樹幹而省略分枝傳力",
+      "只看分枝截面照片就確定所有荷載分配"
+    ],
+    "answer": 1,
+    "solution": "連續屋蓋可因一個支點位移使其他支點的反力重新分配。各分枝端不一定互相獨立，應由實際上部構造、支承規則及分枝變形一起界定，也不宜省略屋蓋到樹幹的中間荷載路徑。",
+    "explanation": "連續屋蓋可因一個支點位移使其他支點的反力重新分配。各分枝端不一定互相獨立，應由實際上部構造、支承規則及分枝變形一起界定，也不宜省略屋蓋到樹幹的中間荷載路徑。",
+    "optionExplanations": [
+      "連續屋蓋可能造成耦合",
+      "正確：應包括上部構造與分支反應的關係",
+      "省略正要研究的分枝受力",
+      "照片不提供完整支承條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4504",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4504,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜分枝荷載與主幹平衡",
+    "question": "想比較兩種樹形鋼柱的頂部荷載分配，一試體枝端為球鉸承座，另一試體枝端限制轉動。研究設計最大的比較限制為何？",
+    "options": [
+      "枝端轉動拘束不同，結果不可直接相比",
+      "使用同材種即可保證這兩種支承反力同分布",
+      "在同一測試室安裝就可排除支承差異",
+      "忽略端部支承而只比較模型外觀即可"
+    ],
+    "answer": 0,
+    "solution": "枝端的轉動限制是傳力邊界的一部分，會影響分枝能否傳矩以及位移相容。兩構造若連這一條件也不同，觀察到的差異不能只歸給樹形外觀；應同條件比較或分別描述邊界。",
+    "explanation": "枝端的轉動限制是傳力邊界的一部分，會影響分枝能否傳矩以及位移相容。兩構造若連這一條件也不同，觀察到的差異不能只歸給樹形外觀；應同條件比較或分別描述邊界。",
+    "optionExplanations": [
+      "正確：直接指出力矩和位移的邊界差",
+      "材料相同不足以保證支承相同",
+      "地點不固定力學約束",
+      "外觀不提供轉動邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4505",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4505,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜分枝荷載與主幹平衡",
+    "question": "教學樹狀鋼柱有兩支承點施加相同鉛直力。左支點離樹幹一公尺，右支點離樹幹一點五公尺。若試驗擬只改右支點荷載以保留左右力矩平衡，右側荷載應為左側幾倍？",
+    "options": [
+      "相同",
+      "二分之三",
+      "二分之一",
+      "三分之二"
+    ],
+    "answer": 3,
+    "solution": "為使兩側側彎矩抵消，應等同兩個力乘各自對幹軸的力臂。右側作用點較遠，所需力便較小；以左臂長除以右臂長得到三分之二。這不代表每根枝內力按同樣比例，僅是外力矩平衡。",
+    "explanation": "為使兩側側彎矩抵消，應等同兩個力乘各自對幹軸的力臂。右側作用點較遠，所需力便較小；以左臂長除以右臂長得到三分之二。這不代表每根枝內力按同樣比例，僅是外力矩平衡。",
+    "optionExplanations": [
+      "相同荷載在不同偏距下有淨力矩",
+      "偏距較大所需力非較大",
+      "另一臂不是兩倍長",
+      "正確：左臂一除右臂一點五"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4506",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4506,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜分枝荷載與主幹平衡",
+    "question": "大跨屋頂的一棵樹形柱被簡化在一張平面剖圖，但實際其中有一支分枝從圖面伸出。何者是合理的模型核對？",
+    "options": [
+      "只用同樣比例尺即可證明不存在扭轉",
+      "將圖面上看不到的分枝當成不存在",
+      "直接假定所有分枝力都落在畫出的平面",
+      "補第三向幾何與荷載，或證成可省略"
+    ],
+    "answer": 3,
+    "solution": "平面模型會略去垂直於圖面的座標及力分量。若分枝不共面，其空間位置可能讓力有不同的作用點或分量；須另作空間檢查，或說明何種對稱或載入條件能使所省略分量不影響目標。",
+    "explanation": "平面模型會略去垂直於圖面的座標及力分量。若分枝不共面，其空間位置可能讓力有不同的作用點或分量；須另作空間檢查，或說明何種對稱或載入條件能使所省略分量不影響目標。",
+    "optionExplanations": [
+      "比例尺不限制空間內力",
+      "省略繪圖不代表省略力",
+      "真實分枝未必共面",
+      "正確：清楚說明簡化的力學範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4507",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4507,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜鑄鋼節點及量測位置",
+    "question": "鑄鋼樹形分岔節點的短試片拉伸資料，和包含主幹、分枝的節點試驗放在同一報告。前者可直接提供哪一類訊息？",
+    "options": [
+      "整棟屋蓋在任意方向的全域變形",
+      "枝端裝置的所有接觸反力大小",
+      "試片的應力與應變關係",
+      "分岔節點所有分枝逐點的載荷分布"
+    ],
+    "answer": 2,
+    "solution": "拉伸小試片依其尺寸、材質與測試條件提供材料反應，適合支援材料參數。節點整體還有曲面、分枝角度及支承；要知道節點上各處變形與傳力，須有另一尺度的量測或可核對的模型。",
+    "explanation": "拉伸小試片依其尺寸、材質與測試條件提供材料反應，適合支援材料參數。節點整體還有曲面、分枝角度及支承；要知道節點上各處變形與傳力，須有另一尺度的量測或可核對的模型。",
+    "optionExplanations": [
+      "小試片不是屋蓋原型",
+      "枝端裝置未在材料試片內",
+      "正確：這是材料試驗能直接取得的資料",
+      "未包含分岔幾何"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4508",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4508,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜鑄鋼節點及量測位置",
+    "question": "鑄鋼分岔節點的兩支分枝圓周表面各設應變計。甲枝沿本支軸線貼設，乙枝沿鑄件圓周切向貼設。要比較兩枝「沿各自枝軸的應變」，怎樣處理？",
+    "options": [
+      "補量乙枝軸向或可換算的應變分量",
+      "直接比較現有兩張曲線，因兩計型號相同",
+      "將兩測值改為正數即可消除方向差",
+      "把乙枝切線數值除以分枝長就當軸向應變"
+    ],
+    "answer": 0,
+    "solution": "應變計讀到的是其量測軸方向的拉伸或縮短。乙的圓周切向不是枝軸方向，數值不能直接代表所問的軸向分量；需新取得該方向觀測或使用足夠的應變分量及正確座標轉換。",
+    "explanation": "應變計讀到的是其量測軸方向的拉伸或縮短。乙的圓周切向不是枝軸方向，數值不能直接代表所問的軸向分量；需新取得該方向觀測或使用足夠的應變分量及正確座標轉換。",
+    "optionExplanations": [
+      "正確：把兩枝所量的物理分量對齊",
+      "同型號不保證同貼設方向",
+      "取絕對值也不能轉換坐標",
+      "再除長度不會變換測向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4509",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4509,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜鑄鋼節點及量測位置",
+    "question": "教學樹形節點的三個枝端向下載重依序二、四、六千牛頓。各力相對主幹的東向距離為正一、負一、零公尺；北向距離為零、零、正一公尺。合力穿越水平參考面的位置相對主幹為何？",
+    "options": [
+      "約東零點一六七、北零點五公尺",
+      "約西零點五、北零點一六七公尺",
+      "東西零、北一公尺",
+      "約西零點一六七、北零點五公尺"
+    ],
+    "answer": 3,
+    "solution": "用各鉛直力加權其水平位置，合力為十二千牛頓。東向加權和為二減四，即負二；北向為六。分別除以十二，就得到合力作用線在參考平面向西約六分之一公尺及向北半公尺。",
+    "explanation": "用各鉛直力加權其水平位置，合力為十二千牛頓。東向加權和為二減四，即負二；北向為六。分別除以十二，就得到合力作用線在參考平面向西約六分之一公尺及向北半公尺。",
+    "optionExplanations": [
+      "把東向負號讀反",
+      "互換兩個坐標的數字",
+      "將第三枝的座標誤當總合力位置",
+      "正確：東向負二、北向正六各除十二"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4510",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4510,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜鑄鋼節點及量測位置",
+    "question": "兩個外形相同的鑄鋼分岔件，一個在鑄件本體量應變，另一個只量外接分枝遠處相同側的應變。哪個判讀恰當？",
+    "options": [
+      "遠處分枝只能代替鑄件所有點的應變",
+      "都在同側所以應變必數值一致",
+      "位置不同，不宜當同一局部應變",
+      "塑形後兩件試驗的外形相同便不需記位置"
+    ],
+    "answer": 2,
+    "solution": "分岔鑄件附近的曲面幾何不同於遠處分枝，製作方法和截面變化亦可能改變應變分布。即使同側貼設，也要先知道站位與方向，不能用遠處讀數替代岔點局部的材料反應。",
+    "explanation": "分岔鑄件附近的曲面幾何不同於遠處分枝，製作方法和截面變化亦可能改變應變分布。即使同側貼設，也要先知道站位與方向，不能用遠處讀數替代岔點局部的材料反應。",
+    "optionExplanations": [
+      "遠處單點不能推完整區域",
+      "同側不是相同站位",
+      "正確：位置影響量測所代表的反應",
+      "試體外形不抹除受力位置差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4511",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4511,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜鑄鋼節點及量測位置",
+    "question": "對於足尺分岔試驗，有限元素的整體變形剛好吻合。如果想確定枝管和主幹交接的局部應變形狀也可信，要再做何者？",
+    "options": [
+      "以節點材料試片厚度作空間曲面驗證",
+      "只看整體撓度吻合即可",
+      "比對各處同位置、同方向的應變",
+      "把所有局部應變先用同一數字取代"
+    ],
+    "answer": 2,
+    "solution": "整體撓度可能由多組不同的局部配置累積而成，並不能唯一驗證分岔過渡區的應變場。應檢查數值與實驗的量測位置、方向及載荷階段，再比對可觀測的局部變形反應。",
+    "explanation": "整體撓度可能由多組不同的局部配置累積而成，並不能唯一驗證分岔過渡區的應變場。應檢查數值與實驗的量測位置、方向及載荷階段，再比對可觀測的局部變形反應。",
+    "optionExplanations": [
+      "材料尺寸不量節點變形",
+      "一個整體輸出不驗證局部場",
+      "正確：對應局部量才可直接驗證",
+      "會刪掉局部差異的證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4512",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4512,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜鑄鋼節點及量測位置",
+    "question": "模型把樹形分岔的主幹和分枝相接處設定為完全鉸接，實體為一體鑄鋼節點。若直接以模型解釋主幹近根部的轉角，首要缺漏是什麼？",
+    "options": [
+      "應說明分岔的轉動傳遞被如何近似及驗證",
+      "鉸接模型必和一體鑄件保有完全相同轉角",
+      "只要材料相同則鉸接和連續兩種邊界必等價",
+      "一體鑄造代表任意部位轉角都為零"
+    ],
+    "answer": 0,
+    "solution": "完全鉸接是釋放轉動傳遞的一種理想化，而一體鑄件通常仍需根據幾何與剛度決定實際轉動反應。若研究需解讀主幹轉角，宜比較理想化與量測或更完整的模型，而非直接套等價。",
+    "explanation": "完全鉸接是釋放轉動傳遞的一種理想化，而一體鑄件通常仍需根據幾何與剛度決定實際轉動反應。若研究需解讀主幹轉角，宜比較理想化與量測或更完整的模型，而非直接套等價。",
+    "optionExplanations": [
+      "正確：說明被簡化的機械連續性",
+      "兩類邊界未必等效",
+      "材料相同不能消除連續性差別",
+      "連續鑄件仍可彎曲變形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4513",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4513,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜鑄鋼節點及量測位置",
+    "question": "鑄鋼分岔處四周貼設應變計，只有兩片因遮蔽未成功量測。報告保留已測兩片的數字。若要宣稱周向已被完整驗證，尚缺什麼？",
+    "options": [
+      "取有訊號兩片的平均當完整周向分布",
+      "只要試體屬鑄鋼，便不需要另外的周向資訊",
+      "缺位置的可靠讀值或經檢查的補充場資料",
+      "只需把未測兩片的數字全部改填零"
+    ],
+    "answer": 2,
+    "solution": "鑄件周向應變可能因荷載、分岔幾何與拘束而變動。半數測片不工作，表示資料空間覆蓋不足；可以報告已看到的兩處，但不可將未測直接填零或以平均代替整條圓周的驗證。",
+    "explanation": "鑄件周向應變可能因荷載、分岔幾何與拘束而變動。半數測片不工作，表示資料空間覆蓋不足；可以報告已看到的兩處，但不可將未測直接填零或以平均代替整條圓周的驗證。",
+    "optionExplanations": [
+      "平均不能恢復缺失位置的起伏",
+      "材料名稱不是周向場量測",
+      "正確：明示空間覆蓋有缺口",
+      "缺值非物理零值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4514",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4514,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜鑄鋼節點及量測位置",
+    "question": "同一鑄鋼樹形節點試驗的反力和量測有三個組件：兩枝端各由獨立力計讀二和四千牛頓，主幹底部支承讀五點六千牛頓；題設同軸、準靜態但未扣設備自重。若僅做平衡核對何者適當？",
+    "options": [
+      "相差零點四千牛頓，先查零點和外力",
+      "兩枝反力的差值二即等於支承反力",
+      "主幹讀值低，所以分枝內力必等於零",
+      "將三個讀值加總可取代真正平衡查核"
+    ],
+    "answer": 0,
+    "solution": "先對同一方向的外載和反力查平衡，枝端讀值合計為六，與支承五點六相差零點四。題設未扣裝置及基準值，因此應核對力計校正、自重和是否漏記其他力，不能直接把差值定成材料內力。",
+    "explanation": "先對同一方向的外載和反力查平衡，枝端讀值合計為六，與支承五點六相差零點四。題設未扣裝置及基準值，因此應核對力計校正、自重和是否漏記其他力，不能直接把差值定成材料內力。",
+    "optionExplanations": [
+      "正確：算出差異但未超出證據範圍",
+      "兩經指定同向外力須相加",
+      "差異不能推斷各枝為零",
+      "作用與反力應作有向平衡"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4515",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4515,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜多枝模型與試驗邊界",
+    "question": "彈性分析中兩根分枝各自轉接到同一鑄鋼幹部。足尺試驗以對稱夾具在兩枝端施力，反力雖對稱，但右枝位移大於左枝。可直接確認的結果是什麼？",
+    "options": [
+      "主幹不會再承受任何力",
+      "兩枝端量得位移不相同，仍應核對初始幾何與夾具",
+      "由相同力可證實兩枝位移應一樣，故應刪右側數值",
+      "已能確定所有偏差都是材質造成"
+    ],
+    "answer": 1,
+    "solution": "外力對稱可以作為所預期的理想條件，而並非先保證量測反應也對稱。若兩側位移差確實存在，應先報告差異並檢查實體幾何、裝置與量測參考，不能在未核對前唯一歸因或刪除。",
+    "explanation": "外力對稱可以作為所預期的理想條件，而並非先保證量測反應也對稱。若兩側位移差確實存在，應先報告差異並檢查實體幾何、裝置與量測參考，不能在未核對前唯一歸因或刪除。",
+    "optionExplanations": [
+      "枝端外力仍要傳至支承",
+      "正確：保留量測事實與原因待查",
+      "有力對稱仍可能有剛度或邊界差",
+      "未排除夾具和幾何差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4516",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4516,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜多枝模型與試驗邊界",
+    "question": "同一鑄件有四個分枝端，原型試驗只同時載入其中三端。要對比四端全載入的模型，若未載入端的設備仍含支承，第一步應如何處理？",
+    "options": [
+      "保留未載端的支承，且不在該端加載",
+      "刪除整根未施載的分枝與其連接",
+      "只用三端模型總荷載除以四套給每端",
+      "給未施載端相同荷載以保持模型對稱"
+    ],
+    "answer": 0,
+    "solution": "不施加外力與完全拿掉支承並不是同一條件。未施載端的設備可能仍限制部分方向的位移，讓該枝出現拘束反應，因此應按實際裝置保留必要邊界，再比較原型與模型的結果。",
+    "explanation": "不施加外力與完全拿掉支承並不是同一條件。未施載端的設備可能仍限制部分方向的位移，讓該枝出現拘束反應，因此應按實際裝置保留必要邊界，再比較原型與模型的結果。",
+    "optionExplanations": [
+      "正確：分開載入條件和拘束條件",
+      "刪除會改變主體結構與傳力",
+      "平均施載改寫試驗實況",
+      "對稱假設不符合該次試驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4517",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4517,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜多枝模型與試驗邊界",
+    "question": "鑄鋼分岔試件在模型中將三枝頂端都標成固定於同一剛板；實驗中實際是三個可獨立移動的壓頭。若只錄下壓頭合力，何項模型條件尚需核對？",
+    "options": [
+      "各壓頭的顯示螢幕大小是否相等",
+      "各枝端的位移是否受共同約束",
+      "壓頭的原廠顏色是否一致",
+      "合力足以代替所有枝端的移動條件"
+    ],
+    "answer": 1,
+    "solution": "把三枝端連到同一剛板會施加位移相容及可能的轉動限制，並不是只指定總合力。實際使用各自移動的壓頭時，不一定有同樣的共同位移條件；須補裝置控制與枝端讀值證明。",
+    "explanation": "把三枝端連到同一剛板會施加位移相容及可能的轉動限制，並不是只指定總合力。實際使用各自移動的壓頭時，不一定有同樣的共同位移條件；須補裝置控制與枝端讀值證明。",
+    "optionExplanations": [
+      "顯示器尺寸不是裝置控制條件",
+      "正確：共同相容條件需另核對",
+      "顏色不決定受力邊界",
+      "合力不是位移約束"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4518",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4518,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜多枝模型與試驗邊界",
+    "question": "完整樹狀柱試驗裝置允許兩枝頂端分別定荷載；一份報告把同步載入和先左後右載入的兩曲線疊一起。兩者在某時刻合力相同，能直接認定分枝內部反應同樣嗎？",
+    "options": [
+      "可以，因只要同一試驗裝置便有同一歷程",
+      "不能，因此最後的讀數就只能用任意平均代替",
+      "可以，合力相同必定保證各枝分力一樣",
+      "不能，當時各枝分力及先前載入歷程可不同"
+    ],
+    "answer": 3,
+    "solution": "相同合力只約束各枝受力的總量，沒有指定其各自比例。不同加載次序也可能造成不同初始變形或反力路徑。因此比較同一時刻的局部反應時，應確認每枝的力及整個載入歷程。",
+    "explanation": "相同合力只約束各枝受力的總量，沒有指定其各自比例。不同加載次序也可能造成不同初始變形或反力路徑。因此比較同一時刻的局部反應時，應確認每枝的力及整個載入歷程。",
+    "optionExplanations": [
+      "同裝置也可有不同加載順序",
+      "不可用平均替代局部或歷程資料",
+      "同加總可由多種分配組成",
+      "正確：不把外力總和平等看成各枝平等"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4519",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4519,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜多枝模型與試驗邊界",
+    "question": "模型對線彈性階段的樹形節點，在模擬的兩個荷載方向上都有完整資料。一組僅用第一個方向調參成功，想檢查第二方向。應如何使用第二方向？",
+    "options": [
+      "僅比較兩個載向的柱幹截面名稱",
+      "把第二載向反覆調參直到吻合再稱獨立驗證",
+      "只查第一載向再用同圖線重複描第二方向",
+      "固定參數，預測第二載向的分枝應變後比對"
+    ],
+    "answer": 3,
+    "solution": "試驗資料若已參與參數調整，只能說已用於模型校正。第二方向若要作獨立檢查，就應先固定參數，再對照相同載向和應變位置的數據，檢查模型是否能預測未參與調整的反應。",
+    "explanation": "試驗資料若已參與參數調整，只能說已用於模型校正。第二方向若要作獨立檢查，就應先固定參數，再對照相同載向和應變位置的數據，檢查模型是否能預測未參與調整的反應。",
+    "optionExplanations": [
+      "截面名稱不是荷載反應",
+      "重新調整會改成第二次校正",
+      "沒有比較第二方向資料",
+      "正確：保留資料未參與調整"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4520",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4520,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜多枝模型與試驗邊界",
+    "question": "鑄造樹形節點的試驗報告公開的是單向竪力測試。如果工程閱讀者問其是否已證明所有空間荷載方向都等效，何者較合適？",
+    "options": [
+      "已測一個載向就能核可其他任何實際構造",
+      "因為鑄件為鋼，其幾何必在所有方向完全對稱",
+      "只證實受測方向和邊界內的反應",
+      "單向物理測試可直接涵蓋任意空間方向"
+    ],
+    "answer": 2,
+    "solution": "足尺試驗能提供特定載向和邊界下的反應證據，但不同方向的載入、分枝位置或支承可能觸發不同的變形。應明確標註已試範圍，不把材料是鋼或足尺兩個事實誤設為全方向驗證。",
+    "explanation": "足尺試驗能提供特定載向和邊界下的反應證據，但不同方向的載入、分枝位置或支承可能觸發不同的變形。應明確標註已試範圍，不把材料是鋼或足尺兩個事實誤設為全方向驗證。",
+    "optionExplanations": [
+      "原型測試不替代各案的分析及核對",
+      "材料名稱不決定空間幾何",
+      "正確：有限實驗只支援已試條件",
+      "其他載向沒有量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4521",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4521,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜多枝模型與試驗邊界",
+    "question": "假想樹形鑄鋼節點同一應變片，兩種載入階段讀到主分枝為正三百與負一百微應變。另有一個裝置基準偏移，在兩個時點均為正五十微應變。扣除基準後，兩時點實體應變變化量是多少？",
+    "options": [
+      "負四百微應變",
+      "負三百五十微應變",
+      "正四百微應變",
+      "負三百微應變"
+    ],
+    "answer": 0,
+    "solution": "兩時點都加上同一個基準偏移，因此用後時點減前時點計算變化時偏移會抵消。也可各自扣除五十後再作差，結果相同；要保留帶號，從正值走到負值所得到的增量是負值。",
+    "explanation": "兩時點都加上同一個基準偏移，因此用後時點減前時點計算變化時偏移會抵消。也可各自扣除五十後再作差，結果相同；要保留帶號，從正值走到負值所得到的增量是負值。",
+    "optionExplanations": [
+      "正確：負一百減正三百為負四百",
+      "只對其中一個時點扣基準",
+      "將變化方向顛倒",
+      "少算跨過零點的一段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4522",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4522,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樹形分枝鋼柱與鑄鋼節點｜多枝模型與試驗邊界",
+    "question": "樹形分岔節點影像顯示三支枝管中僅左支在某一荷載級有清楚局部變形，另兩支被夾具遮住。圖說可採何種用語？",
+    "options": [
+      "把左枝的變形平均給三支再稱多枝實測",
+      "只報左枝已觀測現象，另兩枝記為未觀測",
+      "左枝觀測到即可宣布所有枝管都同量變形",
+      "影像遮蔽的兩支必不發生局部變形"
+    ],
+    "answer": 1,
+    "solution": "遮蔽會造成資料缺值，不等同試體沒有反應。可信的報告應保留左枝量測可信範圍，將其他位置標為未觀測。若要比較三支差異，就需要其他角度或獨立感測器的資料。",
+    "explanation": "遮蔽會造成資料缺值，不等同試體沒有反應。可信的報告應保留左枝量測可信範圍，將其他位置標為未觀測。若要比較三支差異，就需要其他角度或獨立感測器的資料。",
+    "optionExplanations": [
+      "改算平均不會產生新量測",
+      "正確：區分觀測到與沒有觀測",
+      "無法由左枝外推其他兩枝",
+      "未觀測不代表零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "樹形柱鑄鋼節點垂直荷載原始試驗與分析",
+        "url": "https://www.nature.com/articles/s41598-024-62138-4"
+      },
+      {
+        "title": "樹形分枝鋼柱構件原始試驗",
+        "url": "https://iopscience.iop.org/article/10.1088/1757-899X/888/1/012044"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
