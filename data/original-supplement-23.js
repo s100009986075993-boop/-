@@ -11487,5 +11487,3801 @@ if (typeof originalBank !== "undefined" && originalBank.length === 16441) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4664",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4664,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：分體裙板施工順序",
+    "question": "Mincey WS1APR 樣板的前緣為分體裙板，水平臺板的完成長還要按現場修整。怎麼安排先後？",
+    "options": [
+      "將裙板與板一律當成工廠整體件，不作現場長度核對",
+      "兩件同時靠外窗框對位，不用比較各自相接面",
+      "先固定裙板，再由裙板頂推擠臺板到它原來的位置",
+      "先整配並安裝水平臺板，再量裙板、與其下緣頂接"
+    ],
+    "answer": 3,
+    "solution": "原廠將分體裙板列為後續抵接水平板下方的另件。先完成臺板才能取得真實長度與下緣，並依原廠所需同長度條件去修配裙板。把未修整的毛坯長度當完成長或先固定裙板，容易在左右端留下錯位，不能靠最後填縫補掉幾何差。",
+    "explanation": "原廠將分體裙板列為後續抵接水平板下方的另件。先完成臺板才能取得真實長度與下緣，並依原廠所需同長度條件去修配裙板。把未修整的毛坯長度當完成長或先固定裙板，容易在左右端留下錯位，不能靠最後填縫補掉幾何差。",
+    "optionExplanations": [
+      "此型明列分體裙板而非整體鑄造",
+      "分件相接應核對直接碰接而非共用窗框假定",
+      "以尚未知尺寸的裙板先定錯誤基準",
+      "正確：順序能取得臺板的實際完成尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mincey Marble WS1APR 分體裙板",
+        "url": "https://minceymarble.com/docs/installation-instructions-windowsill-line-and-edge-options.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4665",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4665,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：整體下折與另件判別",
+    "question": "訂單核准 Mincey WS-DD 整體下折型，入場卻有一條另包的小裙板，施工員主張只要外觀看起來相似即可套用分體圖。如何審查？",
+    "options": [
+      "先把另件扣到底部，即可當整體鑄造通過",
+      "核對貨號與截面，區分分體和整體下折",
+      "兩種工法都照分體處理，前緣只比顏色",
+      "將另件翻轉到臺面，就能等同核准下折型"
+    ],
+    "answer": 1,
+    "solution": "整體下折屬同一件窗臺板的成型前端，分體裙板則另下料並從下方接合。外觀都可能有下垂線條，但件數和接縫的控制不同。入場應按已核定的料號和剖面確認，不得用多出的另件拼一個近似外觀就把原選型與施工工序視為相同。",
+    "explanation": "整體下折屬同一件窗臺板的成型前端，分體裙板則另下料並從下方接合。外觀都可能有下垂線條，但件數和接縫的控制不同。入場應按已核定的料號和剖面確認，不得用多出的另件拼一個近似外觀就把原選型與施工工序視為相同。",
+    "optionExplanations": [
+      "另接小件不會變成同一鑄造本體",
+      "正確：先查何種前緣構造是核准品而非只看外觀",
+      "忽略已知兩種截面的根本差異",
+      "往臺面加另件不形成原廠下折外形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mincey Marble 整體下折前緣",
+        "url": "https://minceymarble.com/docs/installation-instructions-windowsill-line-and-edge-options.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4666",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4666,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：造型前緣單板篩選",
+    "question": "案方要求室內窗臺板成品長 104 吋且不允許橫向拼接，兩候選是標準 WS 與 WS-OG 造型前緣。只按原廠最高長度 120／98 吋衡量，該怎麼篩？",
+    "options": [
+      "兩者皆不可，因所有同廠窗臺板長度上限一致",
+      "先保留標準 WS；WS-OG 超長",
+      "兩者皆可單件，因均適用室內窗臺",
+      "WS-OG 可保留，標準 WS 比設計長度短"
+    ],
+    "answer": 1,
+    "solution": "廠商對兩種前緣形式分別列單件長度，標準型可到一百二十吋，本題的一百零四吋落在上限內；曲面造型款只到九十八吋，不能拿標準型的供貨能力替代它。這是按長度先篩款式，深度、表面及與窗框的貼合仍須獨立確認。",
+    "explanation": "廠商對兩種前緣形式分別列單件長度，標準型可到一百二十吋，本題的一百零四吋落在上限內；曲面造型款只到九十八吋，不能拿標準型的供貨能力替代它。這是按長度先篩款式，深度、表面及與窗框的貼合仍須獨立確認。",
+    "optionExplanations": [
+      "原廠依不同截面有不同的長度上限",
+      "正確：結論符合兩個原廠的單件長度值",
+      "同供室內安裝不能證明有同定尺",
+      "兩款實際公布的上限互換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mincey Marble WS-OG 成型前緣",
+        "url": "https://minceymarble.com/docs/installation-instructions-windowsill-line-and-edge-options.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4667",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4667,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：前伸量量測面",
+    "question": "專案圖明示窗臺前緣自完成室內牆面伸出 22 mm。毛牆至前緣留 31 mm，之後新增 9 mm 壁板讓完成牆面向室內移。若窗臺前緣不動，完成後應記？",
+    "options": [
+      "仍可得 31 mm，不需計新增牆板",
+      "變成 40 mm，因壁板厚須加算",
+      "仍可得 22 mm，恰符題設",
+      "只剩 9 mm，以壁板厚替代前伸值"
+    ],
+    "answer": 2,
+    "solution": "前伸量的基準是朝室內完成後的牆面，不是原來毛牆。壁板新增厚度使量測起點向窗臺前端靠近九毫米，原三十一減九得到二十二。應用同一剖面的兩個面來量，不可把完成層厚度加到前伸，也不能把材厚本身視為前伸量。",
+    "explanation": "前伸量的基準是朝室內完成後的牆面，不是原來毛牆。壁板新增厚度使量測起點向窗臺前端靠近九毫米，原三十一減九得到二十二。應用同一剖面的兩個面來量，不可把完成層厚度加到前伸，也不能把材厚本身視為前伸量。",
+    "optionExplanations": [
+      "仍取毛面不是設計基準",
+      "位移方向計反",
+      "正確：從毛面距離扣除完成面前進量",
+      "單獨壁板厚無法作為前伸量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mincey Marble 標準窗臺",
+        "url": "https://minceymarble.com/docs/installation-instructions-windowsill-line-and-edge-options.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4668",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4668,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：乾配前線和旁口",
+    "question": "Wilsonart 窗部線條已裁好，工班要直接上膠，說窗口名義寬已由圖上核准。若要按照原說明減少成品歪斜，該補哪步？",
+    "options": [
+      "讓收口輪廓由最後封縫決定，不須早一步檢查",
+      "只查板的用料厚度，不做與窗口實際配合",
+      "先以實件乾配各邊及轉角，再確認位置與開槽",
+      "先上膠再把角件強推靠齊，以膠填任何錯位"
+    ],
+    "answer": 2,
+    "solution": "原廠明列裁切後先乾配，再行固定。名義窗口尺寸無法保證轉角兩邊方正、各個站點都有同樣寬等真實條件。用可拆的狀態查看角口和板邊，可在尚能修正時發現偏差；不應把黏貼或封縫的完成外觀誤當幾何試驗。",
+    "explanation": "原廠明列裁切後先乾配，再行固定。名義窗口尺寸無法保證轉角兩邊方正、各個站點都有同樣寬等真實條件。用可拆的狀態查看角口和板邊，可在尚能修正時發現偏差；不應把黏貼或封縫的完成外觀誤當幾何試驗。",
+    "optionExplanations": [
+      "封縫不是取代乾配的尺寸決定工序",
+      "料厚不能說明窗口的局部幾何",
+      "正確：在仍可回退的階段查真實貼合",
+      "先上膠後強推減少調整空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilsonart Wetwall 室內窗搭接手冊",
+        "url": "https://www.wilsonart.com/media/Technical_Resources/en/wetwall_window_sill_installation_guide.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4669",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4669,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：分段拼接風險",
+    "question": "Mincey 標準窗臺板遇超出單件長度的開口，樣板兩段材料厚度略不同。工程已批准做分段，何種品質條件最應事前處理？",
+    "options": [
+      "只提高較厚一段，使它確實蓋住薄段接縫",
+      "照相近色並拼，不另管厚差造成的錯台",
+      "兩段下都加相同厚的墊片，便一定消掉厚差",
+      "乾配後核對拼縫兩側標高，並查完成面的可見線"
+    ],
+    "answer": 3,
+    "solution": "原廠建議儘可能單件，原因之一是分件可有材厚變化。若現場確已批准拼接，須在兩片相鄰處看頂面是否接順、必要時按說明進行調整，而不是只檢顏色。兩片同高增墊不會消除相對高度差，還可能一起偏離原圖完成標高。",
+    "explanation": "原廠建議儘可能單件，原因之一是分件可有材厚變化。若現場確已批准拼接，須在兩片相鄰處看頂面是否接順、必要時按說明進行調整，而不是只檢顏色。兩片同高增墊不會消除相對高度差，還可能一起偏離原圖完成標高。",
+    "optionExplanations": [
+      "抬高較厚段可能加劇高差",
+      "相近顏色不會改變接頭高差",
+      "同步升高保留原有相對差值",
+      "正確：直接處理分段主要面差和其外觀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mincey Marble 室內鑄石窗臺原廠工序",
+        "url": "https://minceymarble.com/docs/installation-instructions-windowsill-line-and-edge-options.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4670",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4670,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：左右耳切線入樣板",
+    "question": "兩窗臺板送樣：外露前緣一側的窗套比另一側更突出。設計指定臺板的左右外伸量以各自完成窗套外邊為基準。應採哪個丈量方式？",
+    "options": [
+      "從同一牆角量臺板總長即可，不必標註各切口位置",
+      "兩側窗口實測取平均，用一個缺口複製左右",
+      "左右各以自己的完成窗套外邊放樣試合",
+      "只取窗口毛胚中線讓兩端對稱切，忽略完成窗套"
+    ],
+    "answer": 2,
+    "solution": "窗臺板可以做出貼住兩側窗洞的裁口，但該裁口與可見耳部使用的實際基準須依設計。兩邊窗套不完全相同時，應分別量左右的成品邊，而非沿毛窗中線複製單邊數字。這使試配時能判斷何處不合，避免用總長合格掩蓋單側問題。",
+    "explanation": "窗臺板可以做出貼住兩側窗洞的裁口，但該裁口與可見耳部使用的實際基準須依設計。兩邊窗套不完全相同時，應分別量左右的成品邊，而非沿毛窗中線複製單邊數字。這使試配時能判斷何處不合，避免用總長合格掩蓋單側問題。",
+    "optionExplanations": [
+      "總長資料不能告訴兩孔口的局部位置",
+      "取平均會抹除兩側不同條件",
+      "正確：左右基準符合題目各自的成品界面",
+      "對稱切未保證依完成邊的外伸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mincey Marble 標準窗臺",
+        "url": "https://minceymarble.com/docs/installation-instructions-windowsill-line-and-edge-options.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4671",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4671,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：板背降口作用",
+    "question": "採用 Huayi 型錄顯示後側底面有降口的室內木窗臺板。承商將它旋轉，讓降口朝室內可見前緣。應怎麼看？",
+    "options": [
+      "將有降口的一側當成分體裙板另裝",
+      "可照裝，前後互換不影響入座",
+      "用後降口當外部雨緣，不核對室內界面",
+      "核對前鼻及窗框側的後降口方向"
+    ],
+    "answer": 3,
+    "solution": "原廠對這種室內板型的說明把後下方的降口用於配合窗框，而前面是指定的鼻形。前後放反即使寬長相同，實際入座剖面及可見造型仍會改變。驗收應先保留方向及剖面記錄，避免以外觀近似的面積或材料去推定可互換。",
+    "explanation": "原廠對這種室內板型的說明把後下方的降口用於配合窗框，而前面是指定的鼻形。前後放反即使寬長相同，實際入座剖面及可見造型仍會改變。驗收應先保留方向及剖面記錄，避免以外觀近似的面積或材料去推定可互換。",
+    "optionExplanations": [
+      "降口在本體不是另件裙板",
+      "有方向性的剖面不能無條件互換",
+      "題目是室內界面不是外部雨緣",
+      "正確：正確對應前端外觀與後端配合功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Huayi 室內窗臺板型錄",
+        "url": "https://www.huayimoulding.com/window-sills.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4672",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4672,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：修切後飾面交接",
+    "question": "已核准原廠底漆型 MDF 窗臺板，現場兩端試切後露出芯材。誰的驗收判讀較合理？",
+    "options": [
+      "因芯材看見就認定窗口木材一律不符採購",
+      "外觀部位只管大片臺面，切端全不列驗收",
+      "拿原廠白底漆證明現場裁口已塗完",
+      "分列原底漆與切端狀況，依核准飾面複驗"
+    ],
+    "answer": 3,
+    "solution": "原廠示出底漆型板材含可上面漆的工廠表層，但現場再加工會產生未經同一製程的切面。不得將原廠大面的白底漆當成裁口也有塗層的證據。按批准樣本留記裁口的芯材及後續飾面，才能區分預先製作與現場整配兩道工序。",
+    "explanation": "原廠示出底漆型板材含可上面漆的工廠表層，但現場再加工會產生未經同一製程的切面。不得將原廠大面的白底漆當成裁口也有塗層的證據。按批准樣本留記裁口的芯材及後續飾面，才能區分預先製作與現場整配兩道工序。",
+    "optionExplanations": [
+      "芯材外露本身不證明用錯材",
+      "缺少已實際加工部位的成品檢驗",
+      "把出貨狀態錯套到新生切口",
+      "正確：正確分開現場切端與原廠塗層界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Huayi 室內窗臺板型錄",
+        "url": "https://www.huayimoulding.com/window-sills.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4673",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4673,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：兩端裁量與原中心",
+    "question": "WS1APR 裙板毛坯長 1540 mm，已安裝臺板完成長 1494 mm。案圖裙板印紋中心須對臺板中心，不計額外刀耗。若兩端等量裁，單端需裁多少？",
+    "options": [
+      "11.5 mm",
+      "23 mm",
+      "46 mm",
+      "24 mm"
+    ],
+    "answer": 1,
+    "solution": "依原廠的分件配合，裙板裁後需跟已安裝臺板同長。毛料與成品相差四十六毫米；題目要求保留原中心，便分到兩個端頭，各去二十三毫米。若把全部裁量集中一側雖可能同長，印紋中心卻會偏離設計指定的位置。",
+    "explanation": "依原廠的分件配合，裙板裁後需跟已安裝臺板同長。毛料與成品相差四十六毫米；題目要求保留原中心，便分到兩個端頭，各去二十三毫米。若把全部裁量集中一側雖可能同長，印紋中心卻會偏離設計指定的位置。",
+    "optionExplanations": [
+      "把已均分的長度錯除第二次",
+      "正確：按成品長核算餘料再左右均分",
+      "將總裁量錯套到每一端",
+      "兩端再多去二毫米會縮短成品"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mincey Marble WS1APR 分體裙板",
+        "url": "https://minceymarble.com/docs/installation-instructions-windowsill-line-and-edge-options.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4674",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4674,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：不同料號圖樣誤讀",
+    "question": "Huayi 圖示的英式圓鼻型沒有後降口，圖面被當成所有圓鼻木臺板的通用剖面。現場核准的實物樣有後降口。應怎麼處理？",
+    "options": [
+      "比對特定核准樣品和訂製圖，不套典型剖面",
+      "通用圖的寬厚相同即可免做後緣試合",
+      "硬刨去後降口以配合一般型錄圖片",
+      "只以圓鼻名稱判為同型，後底截面不用核對"
+    ],
+    "answer": 0,
+    "solution": "原廠指出頁面上的圖是常見型式及示意尺寸，實際可按訂製圖或實物生產。前鼻外觀相近不表示窗框一邊的接口也一樣。既已有經核准的樣件，應先用它和具體型號資料驗證後降口位置，再處理與窗框的對合；不應擅改出貨品。",
+    "explanation": "原廠指出頁面上的圖是常見型式及示意尺寸，實際可按訂製圖或實物生產。前鼻外觀相近不表示窗框一邊的接口也一樣。既已有經核准的樣件，應先用它和具體型號資料驗證後降口位置，再處理與窗框的對合；不應擅改出貨品。",
+    "optionExplanations": [
+      "正確：把示意和本案經核可的實件分開",
+      "外廓差不出來不代表背部已貼合",
+      "典型圖片不能授權改造現有型材",
+      "前面外觀無法指示後端連接截面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Huayi 室內窗臺板型錄",
+        "url": "https://www.huayimoulding.com/window-sills.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4675",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4675,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：裁端倒鈍的查項",
+    "question": "標準鑄石臺板裁切後，工班只驗板子進得去，未按說明檢視新切口，前緣也與原有整面樣板不同。應核查什麼？",
+    "options": [
+      "前緣原有倒角，可自動替代兩端新切口整修",
+      "分開驗成型前緣與加工後的切端",
+      "先補色遮住切痕即視為所有邊同樣平順",
+      "只核合縫外觀，毛邊在端面便無須記錄"
+    ],
+    "answer": 1,
+    "solution": "原廠在裁切後另要求整理新切邊，以降低處理及收口時尖銳邊緣問題。原有鑄造前緣則可能已做成型或倒鈍，兩類部位不應混作一項。應核對現場切口與窗口配合及其表面，不能因板能被塞入或原前鼻做得好就免查。",
+    "explanation": "原廠在裁切後另要求整理新切邊，以降低處理及收口時尖銳邊緣問題。原有鑄造前緣則可能已做成型或倒鈍，兩類部位不應混作一項。應核對現場切口與窗口配合及其表面，不能因板能被塞入或原前鼻做得好就免查。",
+    "optionExplanations": [
+      "前緣修整不會改變兩端切口",
+      "正確：確實檢查發生新加工的端面",
+      "顏色遮蓋沒有做幾何修整",
+      "毛邊可能影響收口和操作"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mincey Marble 標準窗臺",
+        "url": "https://minceymarble.com/docs/installation-instructions-windowsill-line-and-edge-options.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4676",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4676,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：窗飾封樣素材辨識",
+    "question": "同時收到白底漆 MDF 和白底漆指接松兩種窗臺木料，圖指定指接松。兩包在遠處同樣白。哪項收貨策略有效？",
+    "options": [
+      "白色一致即可合併兩包，不須留材質區分",
+      "把沒有可見木紋者一定列成指接松",
+      "先核芯材與來源，底漆外觀另查",
+      "只看鼻形相同便宣告兩款基材及塗層同批"
+    ],
+    "answer": 2,
+    "solution": "供應商對兩種基材都提供白底漆成品，可以有相同的表觀顏色與類似的造型。採購既指定指接松，就須依型材身分、文件及有代表性的試樣核實基材，再把面漆樣品另列，而不應拿白色來判定芯材或製程完全相同。",
+    "explanation": "供應商對兩種基材都提供白底漆成品，可以有相同的表觀顏色與類似的造型。採購既指定指接松，就須依型材身分、文件及有代表性的試樣核實基材，再把面漆樣品另列，而不應拿白色來判定芯材或製程完全相同。",
+    "optionExplanations": [
+      "底色相同不能認定材質",
+      "是否見木紋受底漆影響不可靠",
+      "正確：同時掌握產品範圍及真實基材證據",
+      "鼻形是外觀幾何而非芯材證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Huayi 室內窗臺板型錄",
+        "url": "https://www.huayimoulding.com/window-sills.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4677",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4677,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：靠牆第二基準覆核",
+    "question": "鑄石窗臺板底部試貼平整，但其後邊和室內窗框在左端有空隙、中間碰到、右端又有空隙。怎樣查最有用？",
+    "options": [
+      "從左到右分站對照窗框線及臺板背邊",
+      "只量板材正面鼻形長度，背面間隙不需管",
+      "將板的兩端用力量壓到中間同一狀態作為成品判斷",
+      "量中央碰點後就認定全長密貼"
+    ],
+    "answer": 0,
+    "solution": "底部承托介面與靠窗框的後緣介面是不同方向的幾何。已知後緣局部接觸而兩端有縫，應查後邊的平直、曲度或採樣是否準確，並從不同站點量出差值。中央接住不能代替全段檢驗，也不就此斷言窗臺板有承載上的問題。",
+    "explanation": "底部承托介面與靠窗框的後緣介面是不同方向的幾何。已知後緣局部接觸而兩端有縫，應查後邊的平直、曲度或採樣是否準確，並從不同站點量出差值。中央接住不能代替全段檢驗，也不就此斷言窗臺板有承載上的問題。",
+    "optionExplanations": [
+      "正確：分開檢查背緣與底部的實際幾何",
+      "前鼻長度不能顯示後邊曲度",
+      "強扳不代表正常裝配後的自然貼合",
+      "僅中央一點漏掉兩端缺失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mincey Marble 標準窗臺",
+        "url": "https://minceymarble.com/docs/installation-instructions-windowsill-line-and-edge-options.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4678",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4678,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：深度與端長兩方向",
+    "question": "核准 WS-OG 的原廠資料把成型品寬（臺板前後深度）上限寫為 20 吋。現場提 21 吋深、80 吋長的一件。只按兩個表列尺寸，哪一敘述正確？",
+    "options": [
+      "長度在 98 吋內，但深度超限，不能僅憑長度放行",
+      "二者皆不合規，因為兩個數均大於 20 吋",
+      "深度在 20 吋內，但長度超限，需縮短",
+      "二者皆合格，因為 21 吋及 80 吋都小於 98"
+    ],
+    "answer": 0,
+    "solution": "文件分列產品的最大長度和最大前後幅面；兩方向限制不能相互抵用。八十吋在該款長度範圍，但二十一吋深超過前後幅面上限。即使現場願意讓料也要另經確認合格款式，不能只依主長度把較小的另一項材幅限制略掉。",
+    "explanation": "文件分列產品的最大長度和最大前後幅面；兩方向限制不能相互抵用。八十吋在該款長度範圍，但二十一吋深超過前後幅面上限。即使現場願意讓料也要另經確認合格款式，不能只依主長度把較小的另一項材幅限制略掉。",
+    "optionExplanations": [
+      "正確：以各自上限核對兩個方向的尺度",
+      "把深度上限套在水平總長",
+      "把兩項適用結果都判反",
+      "使用長度上限替代深度上限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mincey Marble WS-OG 成型前緣",
+        "url": "https://minceymarble.com/docs/installation-instructions-windowsill-line-and-edge-options.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4679",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4679,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：模板與舊面變化",
+    "question": "窗口舊貼面保留狀況改變，原模板是在拆舊面之前描出。新側面移進 3 mm，工班想用模具一次切第二批。如何控制變更？",
+    "options": [
+      "將每片臺板總長縮 3 mm 就有效，不管移進在哪側",
+      "只更新批號但仍用舊窄腰外形，完成面看不出差",
+      "重對新完成面，更新模板與適用窗號",
+      "原模板有簽名，不需核對其起算面的變化"
+    ],
+    "answer": 2,
+    "solution": "模板只代表製作當下的界面，牆與窗側的飾層改變可造成局部輪廓而非整件均勻縮短。應重新見證受影響的側面位置，確認哪些窗號使用新模板，不能用舊簽名證明新條件仍一致。如此才可避免以同一外長裁掉未變動的另一端。",
+    "explanation": "模板只代表製作當下的界面，牆與窗側的飾層改變可造成局部輪廓而非整件均勻縮短。應重新見證受影響的側面位置，確認哪些窗號使用新模板，不能用舊簽名證明新條件仍一致。如此才可避免以同一外長裁掉未變動的另一端。",
+    "optionExplanations": [
+      "縮總長不會從現有條件辨識應修哪處",
+      "只改標記無法同步修正實際形狀",
+      "正確：更新真實幾何及適用批次才可反覆製作",
+      "核准過的舊資料可能已失效"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilsonart Wetwall 室內窗搭接手冊",
+        "url": "https://www.wilsonart.com/media/Technical_Resources/en/wetwall_window_sill_installation_guide.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4680",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4680,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：平放前置時段",
+    "question": "Wilsonart Wetwall 該批板需平放至少 48 小時。若週二 09:30 開始平放，週四 08:00 預定裁切，依時間差如何？",
+    "options": [
+      "僅 46.5 小時，至少再等 1.5 小時",
+      "已有 48 小時，週四 08:00 可裁",
+      "僅 24 小時，還須再等一天",
+      "已有 49.5 小時，比最低多 1.5 小時"
+    ],
+    "answer": 0,
+    "solution": "週二上午九點半加四十八小時到週四同一時間，因此八點還早一個半小時，實已平放四十六個半小時。這個時間針對該原廠指南列出的裁切前放置條件，不能拿日曆跨過兩日就當成小時數足夠或替其他材料套用。",
+    "explanation": "週二上午九點半加四十八小時到週四同一時間，因此八點還早一個半小時，實已平放四十六個半小時。這個時間針對該原廠指南列出的裁切前放置條件，不能拿日曆跨過兩日就當成小時數足夠或替其他材料套用。",
+    "optionExplanations": [
+      "正確：以實際時刻算出剩餘時差",
+      "單計日曆日期跨兩天會多算一點五小時",
+      "週三同一時點才是二十四小時",
+      "把提早誤算成超過規定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilsonart Wetwall 室內窗搭接手冊",
+        "url": "https://www.wilsonart.com/media/Technical_Resources/en/wetwall_window_sill_installation_guide.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4681",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4681,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：面層不代替基層許可",
+    "question": "Wilsonart 室內窗部工法的既有瓷磚可作候選底面。但抽查現場磚局部鬆動並有水漬，班長說「材料名稱列在表內」就可放行。如何記錄？",
+    "options": [
+      "加大板件把鬆動磚面全部遮住即可",
+      "原廠列既有瓷磚即可無條件黏貼",
+      "材料可候選，仍須查乾燥和實際牢固度",
+      "只要窗飾板新且平，底面不在驗收範圍"
+    ],
+    "answer": 2,
+    "solution": "產品指南一方面列可用的底面種類，另一方面也要求實際底面清潔、乾燥、整正。名義材料相符並不把現場濕痕或鬆動消掉。應先留下實況且核對實際狀態是否可施工，再由專案依系統做法處理，不用靠新板遮蔽舊面的待驗問題。",
+    "explanation": "產品指南一方面列可用的底面種類，另一方面也要求實際底面清潔、乾燥、整正。名義材料相符並不把現場濕痕或鬆動消掉。應先留下實況且核對實際狀態是否可施工，再由專案依系統做法處理，不用靠新板遮蔽舊面的待驗問題。",
+    "optionExplanations": [
+      "遮住沒有證明問題已獲處理",
+      "把材料名單擴大為無條件允許",
+      "正確：所有列入的底面仍須符合施工條件",
+      "新件品質不能替補舊基層狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilsonart Wetwall 室內窗搭接手冊",
+        "url": "https://www.wilsonart.com/media/Technical_Resources/en/wetwall_window_sill_installation_guide.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4682",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4682,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：現場混用黏合料",
+    "question": "室內同案有鑄石臺板與 Wilsonart Wetwall 窗飾。師傅將鑄石說明中的一般施工黏著材料照抄到 Wetwall。如何處理材料送審？",
+    "options": [
+      "兩者同屬室內窗飾，即可互套相同黏合料",
+      "兩系統分開核對各自的指定黏著材料",
+      "只要都是透明或白色，即可宣告兩種黏劑等同",
+      "只查臺板標號，黏著材料不需納入驗收"
+    ],
+    "answer": 1,
+    "solution": "各原廠的黏合說明是針對本身的成品與底層組合，不是通用處方。這本 Wetwall 說明特別指定板材黏著材料且排除一般施工黏劑。應分開核對產品幕後資料及樣板，不能以同樣使用於窗臺或兩者外觀顏色接近代替材質相容性。",
+    "explanation": "各原廠的黏合說明是針對本身的成品與底層組合，不是通用處方。這本 Wetwall 說明特別指定板材黏著材料且排除一般施工黏劑。應分開核對產品幕後資料及樣板，不能以同樣使用於窗臺或兩者外觀顏色接近代替材質相容性。",
+    "optionExplanations": [
+      "相同使用場合不保證黏著材通用",
+      "正確：維持兩個原廠系統各自的材料規格",
+      "顏色不足以判定材料種類相容",
+      "臺板識別不能取代施工搭配審查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilsonart Wetwall 室內窗搭接手冊",
+        "url": "https://www.wilsonart.com/media/Technical_Resources/en/wetwall_window_sill_installation_guide.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4683",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4683,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：櫃與窗飾輪廓交會",
+    "question": "舊書櫃與窗牆之間留 45 mm 名義間隙，完成後墊片又把書櫃向窗側移 7 mm；門板按樣板開啟需 40 mm 淨隙。若窗臺耳部是這條間隙的固定邊，會怎樣？",
+    "options": [
+      "剩 40 mm，符合已批准開啟淨距",
+      "實得 52 mm，多 12 mm",
+      "僅 38 mm，開啟所需淨距少 2 mm",
+      "仍有 45 mm，因窗臺耳部未移動"
+    ],
+    "answer": 2,
+    "solution": "間隙量於兩件的相對位置，縱使窗臺耳部未動，鄰櫃一旦靠近便會縮小。從四十五扣七得到三十八毫米，比四十毫米的試樣條件少二。應按傢俱在真實使用位置的包絡和已核准耳部幾何複驗，不改動窗體或無條件削去耳部。",
+    "explanation": "間隙量於兩件的相對位置，縱使窗臺耳部未動，鄰櫃一旦靠近便會縮小。從四十五扣七得到三十八毫米，比四十毫米的試樣條件少二。應按傢俱在真實使用位置的包絡和已核准耳部幾何複驗，不改動窗體或無條件削去耳部。",
+    "optionExplanations": [
+      "未套入實際向窗側的七毫米",
+      "把位移方向算反",
+      "正確：先修正實有淨隙再跟需要的路徑比較",
+      "只有一件移動也會改變相對淨隙"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Huayi 室內窗臺板型錄",
+        "url": "https://www.huayimoulding.com/window-sills.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4684",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4684,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：前厚後薄檢核",
+    "question": "Mincey WS-HH 樣板圖前端厚 1-1/2 吋、後方本體厚 3/4 吋。承商用前端厚度來做後方預留槽的深度控制。兩處名義厚度差是多少？",
+    "options": [
+      "3/4 吋，後方較厚，前端應以後方值核對",
+      "3/4 吋，前端較厚，後方依自己剖面查核",
+      "2-1/4 吋，兩量相加即可作後方淨空",
+      "沒有差，因為是同一塊類鑄石窗臺板"
+    ],
+    "answer": 1,
+    "solution": "原廠剖面因成型前緣加大而出現不同厚度，前端一又二分之一減後方四分之三，得到四分之三吋。這不是材料不均造成的缺陷，而是該款的部位設計。後側入位應照實際後方截面預留，不可用前鼻最凸位置代替。",
+    "explanation": "原廠剖面因成型前緣加大而出現不同厚度，前端一又二分之一減後方四分之三，得到四分之三吋。這不是材料不均造成的缺陷，而是該款的部位設計。後側入位應照實際後方截面預留，不可用前鼻最凸位置代替。",
+    "optionExplanations": [
+      "大小方向相反",
+      "正確：正確取得差量和哪側較厚",
+      "把兩部位厚度相加沒有意義",
+      "同件材料也可有不同設計截面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mincey Marble 錘形前緣",
+        "url": "https://minceymarble.com/docs/installation-instructions-windowsill-line-and-edge-options.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4685",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4685,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：開孔與飾面方向",
+    "question": "對 Wilsonart Wetwall 的窗部飾板做開口，操作表只寫「背面先導切孔」，和原廠文件對切割方向的說明不一致。切料前怎麼查？",
+    "options": [
+      "先貼好再從背方切穿，省去角孔與試配",
+      "直接照面板背面下刀，不讀產品指南",
+      "任何飾面方向都不重要，成形尺寸相等即可",
+      "查原廠由飾面側切孔的工序並試配"
+    ],
+    "answer": 3,
+    "solution": "原廠對窗口裁切寫明以飾面側操作，並列先準備角部孔及適用的切割方法。製程方向是指定工序的一部分，不能因其他面材有不同作法便直接沿用。加工後仍須按實際設置點試配，不能等固定後才發現邊線不在批准位置。",
+    "explanation": "原廠對窗口裁切寫明以飾面側操作，並列先準備角部孔及適用的切割方法。製程方向是指定工序的一部分，不能因其他面材有不同作法便直接沿用。加工後仍須按實際設置點試配，不能等固定後才發現邊線不在批准位置。",
+    "optionExplanations": [
+      "未允許先固定再略過指定步驟",
+      "與本產品文件的切割面相反",
+      "輪廓尺度不能取代已指定的加工方向",
+      "正確：按原廠指南區分導孔、加工面和試配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilsonart Wetwall 室內窗搭接手冊",
+        "url": "https://www.wilsonart.com/media/Technical_Resources/en/wetwall_window_sill_installation_guide.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4686",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4686,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：鄰窗複製板色紋",
+    "question": "同色印紋窗臺板到場，第一塊供核准的是型材連續的長向紋理，第二片卻把圖紋做成反向。完工尺寸均在允差內。如何驗收？",
+    "options": [
+      "與封樣在實際位置比對紋路方向，尺寸另驗",
+      "尺寸通過就可不驗方向，因色號相同",
+      "顏色接近即可將印紋方向改為隨機交錯",
+      "圖紋反向不必記錄，只需增加同色收口膠"
+    ],
+    "answer": 0,
+    "solution": "同一色號通常用於標示效果範圍，但板的紋理方向仍可在截裁或放置時反向。批准樣若有明確方向，需把完工輪廓與視覺連續性分開檢查，不能用品質圖的尺寸數據替代。先在實際光線下擺樣比較，再以案內要求確認替換或修正的結果。",
+    "explanation": "同一色號通常用於標示效果範圍，但板的紋理方向仍可在截裁或放置時反向。批准樣若有明確方向，需把完工輪廓與視覺連續性分開檢查，不能用品質圖的尺寸數據替代。先在實際光線下擺樣比較，再以案內要求確認替換或修正的結果。",
+    "optionExplanations": [
+      "正確：分列選樣方向與完工尺寸兩項",
+      "同色不代表紋理朝向一致",
+      "擅改橫料配置超出批准意圖",
+      "封膠不能更改面材紋理方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mincey Marble 室內鑄石窗臺原廠工序",
+        "url": "https://minceymarble.com/docs/installation-instructions-windowsill-line-and-edge-options.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4687",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4687,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：窗飾選擇而非改窗",
+    "question": "FenXtra 室內收口示意有不露附加框線的牆面回邊，也有外露臺板和下方獨立裙板。改圖只要求改後者的裙板造型，可以推出什麼？",
+    "options": [
+      "只改獨立裝飾件圖，不推定窗體做法變更",
+      "裙板一改，窗扇與中柱位置必須同時重新排定",
+      "下方獨立飾件等同外窗的主要固定方式",
+      "若有回邊便不可能另有室內窗臺板"
+    ],
+    "answer": 0,
+    "solution": "廠商將房間側的窗臺板及裙板作為與窗洞門窗系統協調的裝飾件。改變下方另件的造型要釐清圖面、相接及飾面，但不應擴大解讀成擅改窗體的固定或佔位。本題中仍要核對被指定的範圍，別將室內造型修改和其他窗框功能混同。",
+    "explanation": "廠商將房間側的窗臺板及裙板作為與窗洞門窗系統協調的裝飾件。改變下方另件的造型要釐清圖面、相接及飾面，但不應擴大解讀成擅改窗體的固定或佔位。本題中仍要核對被指定的範圍，別將室內造型修改和其他窗框功能混同。",
+    "optionExplanations": [
+      "正確：保留室內裝飾替換的正確範圍",
+      "無證據認為需同時修改窗扇或中柱",
+      "獨立裝飾件並未取代窗的固定系統",
+      "牆面回邊不必然排除下方臺板"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FenXtra 室內窗飾面剖面",
+        "url": "https://fenxtra-windows.com/en/installation-finishes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4688",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4688,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：共同基準的裙板頂縫",
+    "question": "裙板核准頂端貼靠已安裝窗臺。實測左端接觸，右端有 2 mm 縫，兩件長度都等於完工圖。改善前優先檢查哪一項？",
+    "options": [
+      "把裙板再裁短 2 mm，一定能讓上緣右端貼合",
+      "核對兩面接合線與側牆是否造成推斜",
+      "只重測兩件總長，若同長就把裂口記成正常",
+      "把安裝寫成整體下折，取消分體界面查項"
+    ],
+    "answer": 1,
+    "solution": "板與裙長度相同只表示水平方向的總量一致，並沒有查兩條要頂接的邊在剖面上是否平行。若一端合而另一端有隙，應分別在左右兩側核對臺板底線、裙頂與實際靠牆位置。不能未釐清成因就靠裁短或修改記錄讓異常消失。",
+    "explanation": "板與裙長度相同只表示水平方向的總量一致，並沒有查兩條要頂接的邊在剖面上是否平行。若一端合而另一端有隙，應分別在左右兩側核對臺板底線、裙頂與實際靠牆位置。不能未釐清成因就靠裁短或修改記錄讓異常消失。",
+    "optionExplanations": [
+      "縮短水平長不必然消除上緣角差",
+      "正確：查能直接造成楔縫的實際幾何",
+      "同長不能說明兩條接面平行",
+      "材料實為分體不能改寫成整體件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mincey Marble WS1APR 分體裙板",
+        "url": "https://minceymarble.com/docs/installation-instructions-windowsill-line-and-edge-options.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4689",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4689,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板與裙板／光澤驗收",
+    "question": "室內窗臺的成品照片是在窗邊斜照下拍的，裙板樣板卻在均勻室內光中拍攝，供貨人依照片看起來一亮一暗判定兩批型材光澤不同。驗收前先如何核對？",
+    "options": [
+      "靠窗的照片一律優先作為光澤基準",
+      "只比較照片中的外露寬度及投影",
+      "對兩張照片自動白平衡後直接判定",
+      "用同一照明和觀察角度比對兩件實物"
+    ],
+    "answer": 3,
+    "solution": "窗邊斜照、視角和曝光會改變照片上的反光與明暗，不能單靠兩張不同條件的照片判定成品光澤不同。將兩件實物置於共同的驗收條件下，與核准樣板一併觀察，較能辨別飾面本身是否有差異。",
+    "explanation": "窗邊斜照、視角和曝光會改變照片上的反光與明暗，不能單靠兩張不同條件的照片判定成品光澤不同。將兩件實物置於共同的驗收條件下，與核准樣板一併觀察，較能辨別飾面本身是否有差異。",
+    "optionExplanations": [
+      "靠窗不一定符合核准的照明條件",
+      "幾何外露量不能代替光澤判讀",
+      "白平衡不能統一反射方向或曝光",
+      "正確：同條件實物比對可減少拍攝條件差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FenXtra 室內窗飾面剖面",
+        "url": "https://fenxtra-windows.com/en/installation-finishes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4690",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4690,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：前鼻留隙累計",
+    "question": "按完工圖一排窗臺前鼻間有兩處接縫，總可見長 2400 mm，左、右兩件成品長分別 798、802 mm，接縫分別 3、4 mm。中件成品應多長？",
+    "options": [
+      "797 mm",
+      "800 mm",
+      "807 mm",
+      "793 mm"
+    ],
+    "answer": 3,
+    "solution": "總可見長度包含三個板件和兩道設計給定的可見接縫。已完成兩件長合計一千六百毫米，兩縫共七毫米，故中件應是一千六百零七從二千四百扣除後的七百九十三毫米。若擅把接縫當成同一件材料就會使完成長度超出。",
+    "explanation": "總可見長度包含三個板件和兩道設計給定的可見接縫。已完成兩件長合計一千六百毫米，兩縫共七毫米，故中件應是一千六百零七從二千四百扣除後的七百九十三毫米。若擅把接縫當成同一件材料就會使完成長度超出。",
+    "optionExplanations": [
+      "只扣三毫米其中一道縫",
+      "漏扣兩條縫的占長",
+      "將接縫反向加到了板的裁長",
+      "正確：扣足兩側板長及各個真實接縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mincey Marble 室內鑄石窗臺原廠工序",
+        "url": "https://minceymarble.com/docs/installation-instructions-windowsill-line-and-edge-options.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4691",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4691,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內窗臺板：量測標記和鼻形界線",
+    "question": "同一閃彎鼻形在正投影上，頂面曲線起點比實際最前端退後 6 mm。專案指定前伸 22 mm 指最前端到完成牆面；量測員卻交付頂面起點到牆 22 mm 的照片。成品實際前伸何者正確？",
+    "options": [
+      "28 mm，比指定值多 6 mm",
+      "16 mm，比指定值少 6 mm",
+      "22 mm，因兩點仍在同一鼻部",
+      "6 mm，只採曲線起點的退後值"
+    ],
+    "answer": 0,
+    "solution": "題目已將要量的最前端和曲線開始位置分開，曲線開始點向牆所在方向退了六毫米。由起點量到牆是二十二，真正最大前伸再加六，為二十八毫米。幾何示意圖應清楚標明終點是外包絡而不是某條收邊的轉折線。",
+    "explanation": "題目已將要量的最前端和曲線開始位置分開，曲線開始點向牆所在方向退了六毫米。由起點量到牆是二十二，真正最大前伸再加六，為二十八毫米。幾何示意圖應清楚標明終點是外包絡而不是某條收邊的轉折線。",
+    "optionExplanations": [
+      "正確：按共同牆面基準把終點差加回",
+      "把位於室內更前方的終點方向算反",
+      "同在一個型材上並不代表同坐標",
+      "六毫米只描述兩測點間差不是總前伸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mincey Marble WS-OG 成型前緣",
+        "url": "https://minceymarble.com/docs/installation-instructions-windowsill-line-and-edge-options.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3576",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3576,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／觀測量",
+    "question": "外牆立面的集雨器收得風帶到牆前的雨量。同一牆的內側沒有看到水跡。這份外側資料最直接代表什麼？",
+    "options": [
+      "測點的外側雨暴露量",
+      "該幅牆的穿透漏水量",
+      "場地全部屋面的雨水量",
+      "室內表面吸收的水分"
+    ],
+    "answer": 0,
+    "solution": "立面集雨器的讀值是該測點外側到達收集面的水量，通常按孔口面積換算。雨水是否流進牆內，還受接縫、毛細作用及排水層等構造控制，不能由雨暴露資料直接推成內側入水量。",
+    "explanation": "立面集雨器的讀值是該測點外側到達收集面的水量，通常按孔口面積換算。雨水是否流進牆內，還受接縫、毛細作用及排水層等構造控制，不能由雨暴露資料直接推成內側入水量。",
+    "optionExplanations": [
+      "正確：量測邊界在牆面外側",
+      "漏水量須另查水進入構造的途徑",
+      "局部立面測點不代表全部屋面",
+      "沒有量內表面吸收"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Blocken 與 Carmeliet｜低層建築立面風驅雨實測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0167610505000978"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3577",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3577,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／立面等效水深",
+    "question": "一支立面集雨器的收集開口是 0.025 m²。一次雨事件內，記錄到體積 90 mL，題設沒有溢流或損失。折算至該開口面積的等效雨深為何？",
+    "options": [
+      "0.36 mm",
+      "36 mm",
+      "3.6 mm",
+      "2.25 mm"
+    ],
+    "answer": 2,
+    "solution": "九十毫升等於零點零九公升。一公升均布在一平方公尺厚度是一毫米，因此用九十毫升換算的公升數除以零點零二五平方公尺，得到三點六毫米。這是收集面上的等效量，不是雨水進入牆厚的深度。",
+    "explanation": "九十毫升等於零點零九公升。一公升均布在一平方公尺厚度是一毫米，因此用九十毫升換算的公升數除以零點零二五平方公尺，得到三點六毫米。這是收集面上的等效量，不是雨水進入牆厚的深度。",
+    "optionExplanations": [
+      "體積換算差一個十倍",
+      "同樣是十倍的量級誤差",
+      "正確：0.09 公升÷0.025 平方公尺",
+      "將面積當乘數而非除數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Blocken 與 Carmeliet｜低層建築立面風驅雨實測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0167610505000978"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3578",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3578,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／捕集比逾一",
+    "question": "開敞處水平雨量 8 mm，同一事件立面角部測點是 10 mm。學員認為立面捕集比大於 1 必定錯誤，因為比值應像機率。如何判讀？",
+    "options": [
+      "一定錯，捕集比是收集效率",
+      "先將水平雨量替換成中央立面讀值",
+      "一律把捕集比裁切為 1",
+      "不能只因大於 1 就判錯"
+    ],
+    "answer": 3,
+    "solution": "捕集比的分子、分母來自不同方向與不同位置的等效雨深，不是同一組水量中捕捉成功的份額。氣流和雨滴軌跡可能使局部立面暴露較重，讀值仍需檢查儀器與暴雨期間的資料品質。",
+    "explanation": "捕集比的分子、分母來自不同方向與不同位置的等效雨深，不是同一組水量中捕捉成功的份額。氣流和雨滴軌跡可能使局部立面暴露較重，讀值仍需檢查儀器與暴雨期間的資料品質。",
+    "optionExplanations": [
+      "不是由同一批分母中的雨滴取子集",
+      "分母應是對應時段的水平參照雨量",
+      "裁切可能把真實曝露或量測異常都藏住",
+      "正確：1.25 不違反捕集比定義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Eindhoven｜外牆風驅雨的時空分布模型與現地比較",
+        "url": "https://research.tue.nl/en/publications/spatial-and-temporal-distribution-of-driving-rain-on-a-low-rise-b/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3579",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3579,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／雨事件加權",
+    "question": "某測點兩個有雨時段的水平雨深為 1、9 mm，對應時段捕集比分別 0.8、0.2。需報整起事件的立面雨深與水平雨深之比，為何？",
+    "options": [
+      "0.50",
+      "0.26",
+      "0.20",
+      "0.80"
+    ],
+    "answer": 1,
+    "solution": "先將各時段的水平雨深乘該時段捕集比，得立面雨深零點八及一點八毫米。再把合計二點六毫米除以水平合計十毫米，才是事件尺度的比值。直接平均兩個比值忽略了不同時段的雨量權重。",
+    "explanation": "先將各時段的水平雨深乘該時段捕集比，得立面雨深零點八及一點八毫米。再把合計二點六毫米除以水平合計十毫米，才是事件尺度的比值。直接平均兩個比值忽略了不同時段的雨量權重。",
+    "optionExplanations": [
+      "是兩時段比值的算術平均",
+      "正確：(1×0.8＋9×0.2)÷10",
+      "只採較大降雨時段的比值",
+      "只採較小降雨時段的比值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Eindhoven｜外牆風驅雨的時空分布模型與現地比較",
+        "url": "https://research.tue.nl/en/publications/spatial-and-temporal-distribution-of-driving-rain-on-a-low-rise-b/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3580",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3580,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／未定義分母",
+    "question": "某五分鐘區間沒有記錄到水平雨量，靠近屋簷的立面集雨器卻仍有讀值。若要建立時段捕集比，最合理的資料處理是什麼？",
+    "options": [
+      "標記比值未定義，查來水",
+      "水平值是零便把兩項都改成零",
+      "以整天水平雨量替代五分鐘分母",
+      "立面有值所以把比值設為一百比一"
+    ],
+    "answer": 0,
+    "solution": "以立面雨深除以同段水平雨深時，零分母不能給出有效比值。立面讀數可能受延遲滴水、儀器累積計量或不同測點雨況影響，應先確認該時段的量測邊界並保留原始資料。",
+    "explanation": "以立面雨深除以同段水平雨深時，零分母不能給出有效比值。立面讀數可能受延遲滴水、儀器累積計量或不同測點雨況影響，應先確認該時段的量測邊界並保留原始資料。",
+    "optionExplanations": [
+      "正確：零分母需標記，讀值不應先刪",
+      "會抹除可供診斷的紀錄",
+      "時間尺度不同，不能代表該區間捕集比",
+      "指定固定比值沒有物理依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Blocken 與 Carmeliet｜外牆風驅雨量測誤差研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0360132305003094"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3581",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3581,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／戶外參照",
+    "question": "研究想比較兩個不同建築外形的立面風驅雨。戶外風雨參考站設在其中一棟的緊鄰背風牆旁。設站時最應重新考慮哪件事？",
+    "options": [
+      "只要離兩棟中心的距離一樣即可",
+      "參考站需不需要與集雨器外觀相同",
+      "能否代表少受建物干擾的來流",
+      "能否將參考站當成該背風牆的濕度計"
+    ],
+    "answer": 2,
+    "solution": "用於解釋或模型輸入的參考風雨應盡可能反映來流，而不是其中一棟造成的尾流。若地點受遮蔽，風向、風速或水平雨量的參照可能已與局部建物耦合，使兩棟的比較失去共同基準。",
+    "explanation": "用於解釋或模型輸入的參考風雨應盡可能反映來流，而不是其中一棟造成的尾流。若地點受遮蔽，風向、風速或水平雨量的參照可能已與局部建物耦合，使兩棟的比較失去共同基準。",
+    "optionExplanations": [
+      "等距不確保沒有氣流或遮擋影響",
+      "外觀不是來流代表性的依據",
+      "正確：自由場站是兩棟比較的重要輸入",
+      "風雨站不等同表面濕度量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Blocken 與 Carmeliet｜低層建築立面風驅雨實測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0167610505000978"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3582",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3582,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／屋簷滴水偏差",
+    "question": "同一立面頂端一支集雨器剛好在屋簷滴水線下方。晴雨影片顯示不少水是先落在簷上再集中滴入。若要研究直接打到牆面的雨，怎麼處理？",
+    "options": [
+      "改用另一面牆的所有量測值",
+      "把滴水點資料乘立面面積推成全棟雨量",
+      "把屋簷通水稱為該高度的直接打雨",
+      "分辨簷滴與直接撞擊雨，另註量測偏差"
+    ],
+    "answer": 3,
+    "solution": "直接打雨是雨滴從空氣抵達立面的通量，屋簷匯流後滴入儀器則是另一條進水途徑。若研究只要前者，應避免或辨識簷滴的污染，同時保存資料及照片，以區分不同外牆受水機制。",
+    "explanation": "直接打雨是雨滴從空氣抵達立面的通量，屋簷匯流後滴入儀器則是另一條進水途徑。若研究只要前者，應避免或辨識簷滴的污染，同時保存資料及照片，以區分不同外牆受水機制。",
+    "optionExplanations": [
+      "不同朝向測點不可任意取代",
+      "局部集中滴水並不代表整棟平均",
+      "把滴水與直接撞擊混為一談",
+      "正確：需按題定的直接受雨界線分類"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Blocken 與 Carmeliet｜外牆風驅雨量測誤差研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0360132305003094"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3583",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3583,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／時間分布",
+    "question": "甲、乙兩次雨事件的立面總受水相同，但甲在短時間集中，乙分散在較長時間。若要拿這兩筆資料比較牆體濕潤演變，還需要什麼？",
+    "options": [
+      "雨通量時序及材料、初始濕況等資料",
+      "把兩次雨量同時乘室內樓地板面積",
+      "只要知道總量相同即可確定濕潤歷程一樣",
+      "只補量立面朝向，便無須時間記錄"
+    ],
+    "answer": 0,
+    "solution": "立面打雨的累計值不包含何時有雨，以及雨強與其間乾燥的交替。即使兩次總量相同，牆面吸收和逕流的歷程也可能不同，必須配合表面性質、接收通量時序和原先的含水狀態理解。",
+    "explanation": "立面打雨的累計值不包含何時有雨，以及雨強與其間乾燥的交替。即使兩次總量相同，牆面吸收和逕流的歷程也可能不同，必須配合表面性質、接收通量時序和原先的含水狀態理解。",
+    "optionExplanations": [
+      "正確：總量不能替代時間序列和材料條件",
+      "無關的樓板面積不提供濕潤歷程",
+      "濕潤演變會受降雨時序影響",
+      "朝向不能重建雨強與乾燥間隔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Abuku、Blocken 與 Roels｜外牆受雨後的濕度反應，實測與數值比較",
+        "url": "https://doi.org/10.1016/j.jweia.2009.06.006"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3584",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3584,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／分區資料",
+    "question": "依題設將一面測試牆分成上區 6 m²、下區 14 m²。兩區各測得代表性受雨深度 5、2 mm，且可按面積視為均勻。全牆平均受雨深度是多少？",
+    "options": [
+      "4.1 mm",
+      "3.5 mm",
+      "7.0 mm",
+      "2.9 mm"
+    ],
+    "answer": 3,
+    "solution": "題目已指定兩筆量測各自代表一個面積區，因此應加總五乘六與二乘十四的面積加權值，再除以總面積二十平方公尺。等效平均是二點九毫米，不能只取兩個測點的算術平均。",
+    "explanation": "題目已指定兩筆量測各自代表一個面積區，因此應加總五乘六與二乘十四的面積加權值，再除以總面積二十平方公尺。等效平均是二點九毫米，不能只取兩個測點的算術平均。",
+    "optionExplanations": [
+      "將上區與下區的面積對調了",
+      "沒有依區域面積加權",
+      "把兩個深度直接相加",
+      "正確：(5×6＋2×14)÷20"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Blocken 與 Carmeliet｜低層建築立面風驅雨實測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0167610505000978"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3585",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3585,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／模型比對",
+    "question": "數值模型與監測都顯示『整幅牆的平均累積量』一樣，但模型對上緣預測偏高、下半部偏低。若任務是找出暴露熱點，可以怎麼說？",
+    "options": [
+      "只須比對牆內空氣溫度",
+      "平均量吻合，空間分布仍未驗證",
+      "把模型上下分區互換即可通過",
+      "既然平均相同，局部必定都正確"
+    ],
+    "answer": 1,
+    "solution": "整體平均會把區域高估和低估互相抵銷。定位熱點所需的驗證標的是測點或分區的空間分布，應在一致的邊界與時段比較其局部差異，不能因整體量吻合就把模型解讀為每一區都準確。",
+    "explanation": "整體平均會把區域高估和低估互相抵銷。定位熱點所需的驗證標的是測點或分區的空間分布，應在一致的邊界與時段比較其局部差異，不能因整體量吻合就把模型解讀為每一區都準確。",
+    "optionExplanations": [
+      "室內氣溫不直接驗證撞雨分布",
+      "正確：先確認熱點所需的局部資料",
+      "互換會掩蓋流場與定位誤差",
+      "平均一致未限定各分區"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Eindhoven｜外牆風驅雨的時空分布模型與現地比較",
+        "url": "https://research.tue.nl/en/publications/spatial-and-temporal-distribution-of-driving-rain-on-a-low-rise-b/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3586",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3586,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／風向分群",
+    "question": "長期資料中，同一立面點在西南風雨事件與東南風雨事件的捕集比分布不同。要建成供立面比較用的摘要，首先怎麼分？",
+    "options": [
+      "只用降雨開始的第一分鐘風向歸全事件",
+      "將同一立面在所有事件當成相同暴露",
+      "按事件風向及雨況分組，再列比較基準",
+      "把不同風向的比值先全部取絕對值"
+    ],
+    "answer": 2,
+    "solution": "風驅雨取決於風帶雨滴接近建物的方向以及雨強，建物局部流場也會隨風向改變。若同一測點有不同的分布，應把量測或模型的相應風雨條件列清楚，避免將不同來流條件混為一個常數。",
+    "explanation": "風驅雨取決於風帶雨滴接近建物的方向以及雨強，建物局部流場也會隨風向改變。若同一測點有不同的分布，應把量測或模型的相應風雨條件列清楚，避免將不同來流條件混為一個常數。",
+    "optionExplanations": [
+      "先確認事件內是否轉向",
+      "相同測點不代表全部事件來流相同",
+      "正確：風向分群能留住不同曝露條件",
+      "絕對值不會辨識氣流方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Blocken 與 Carmeliet｜低層建築立面風驅雨實測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0167610505000978"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3587",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3587,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／風向命名",
+    "question": "一面牆的外向法線朝西。氣象資料的西風照通常定義表示從西吹向東。若只分類遠場來流與這面牆的大致關係，何者正確？",
+    "options": [
+      "這是側風側，因風向與牆面平行",
+      "不能辨認，因風向只表示風速大小",
+      "這是背風側，因空氣往東吹",
+      "這是迎風側，局部量仍需另評估"
+    ],
+    "answer": 3,
+    "solution": "風向名稱通常依風吹來的方向，向西的外牆首先面向由西來的流場，因此就方位分類為迎風側。不過建築周圍仍有分離、附著和鄰棟遮擋等現象，不能據此給各測點相同受雨量。",
+    "explanation": "風向名稱通常依風吹來的方向，向西的外牆首先面向由西來的流場，因此就方位分類為迎風側。不過建築周圍仍有分離、附著和鄰棟遮擋等現象，不能據此給各測點相同受雨量。",
+    "optionExplanations": [
+      "西風相對該牆面是正向來流",
+      "風向提供方向，與風速大小不同",
+      "把風吹往方向與風源混淆",
+      "正確：外牆正面迎向來流來源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Blocken 與 Carmeliet｜低層建築立面風驅雨實測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0167610505000978"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3588",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3588,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／粒徑假設",
+    "question": "模型甲與乙使用相同的水平雨量及參考風速，但假定的雨滴粒徑分布不同。對兩者局部立面受雨結果，哪一推論合理？",
+    "options": [
+      "不必知道風向便可由粒徑直接定出落點",
+      "仍可能不同，雨滴軌跡還受粒徑影響",
+      "必相同，相同總雨量等於滴徑分布相同",
+      "粒徑只影響光線，不影響飛行軌跡"
+    ],
+    "answer": 1,
+    "solution": "在同一流場中，雨滴大小關係到落速與隨氣流轉向的程度。即使參考風速和水平總雨量相同，不同粒徑分布也可能改變雨滴到達各高度與轉角的機率，仍要檢查模型所採雨滴輸入及驗證。",
+    "explanation": "在同一流場中，雨滴大小關係到落速與隨氣流轉向的程度。即使參考風速和水平總雨量相同，不同粒徑分布也可能改變雨滴到達各高度與轉角的機率，仍要檢查模型所採雨滴輸入及驗證。",
+    "optionExplanations": [
+      "落點仍依賴方向、速度和建物幾何",
+      "正確：局部通量依不同雨滴運動而變",
+      "同一雨量可由不同大小與數量組成",
+      "滴徑影響對氣流與重力的反應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Eindhoven｜外牆風驅雨的時空分布模型與現地比較",
+        "url": "https://research.tue.nl/en/publications/spatial-and-temporal-distribution-of-driving-rain-on-a-low-rise-b/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3589",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3589,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／量測蒸發誤差",
+    "question": "一支外牆集雨器要累積到足夠水量才翻斗計次。雨事件由許多相隔長時間的小陣雨組成。哪項誤差需要注意？",
+    "options": [
+      "只要雨強低，量測結束就必定精確",
+      "部分未計次的水可能在乾歇時蒸發",
+      "翻斗會在乾歇中增加同體積的雨量",
+      "蒸發只影響室內濕度，與集水無關"
+    ],
+    "answer": 1,
+    "solution": "小陣雨有一部分收集水可能尚未達到翻斗計量門檻，若其後出現乾歇，集水器及導水路徑內的水可能蒸發，導致讀值偏低。事件誤差不能只參考單一翻斗的名義計量精度。",
+    "explanation": "小陣雨有一部分收集水可能尚未達到翻斗計量門檻，若其後出現乾歇，集水器及導水路徑內的水可能蒸發，導致讀值偏低。事件誤差不能只參考單一翻斗的名義計量精度。",
+    "optionExplanations": [
+      "弱陣雨反而容易受未計次與蒸發影響",
+      "正確：未滿計量門檻的收集水可在間歇時損失",
+      "沒有新水流入，翻斗不會補出量值",
+      "蒸發可以直接減少可計量的水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Blocken 與 Carmeliet｜外牆風驅雨量測誤差研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0360132305003094"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3590",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3590,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／動態接線核對",
+    "question": "立面雨量記錄兩個通道的讀值高低每次都和現場人工倒水辨識的編號相反。測試人員應怎麼處理資料？",
+    "options": [
+      "先核對感測器與記錄通道",
+      "將數值高的一路一律定為近屋頂感測器",
+      "直接把全期兩個測點的平均改為相同",
+      "修改周圍風速，使高低順序符合照片"
+    ],
+    "answer": 0,
+    "solution": "空間分布依賴每筆時間序列和正確測點的連結。若用已知的小流量辨識發現通道對應不符，應先確認錯接何時開始、保留原始紀錄並註記更正，不能以預期高度梯度猜測來源。",
+    "explanation": "空間分布依賴每筆時間序列和正確測點的連結。若用已知的小流量辨識發現通道對應不符，應先確認錯接何時開始、保留原始紀錄並註記更正，不能以預期高度梯度猜測來源。",
+    "optionExplanations": [
+      "正確：需辨別實體 ID 與通道標籤",
+      "高低不能只靠總量推測",
+      "平均化會抹掉真正的局部差異",
+      "改風速不能修正接線對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Blocken 與 Carmeliet｜低層建築立面風驅雨實測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0167610505000978"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3591",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3591,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／暴露與進入率",
+    "question": "某試驗牆受雨深 4.5 mm，題目另假設進入背後排水空腔的份額為 0.02。題問依假設折算入空腔的等效水深，不作實案結論，為何？",
+    "options": [
+      "9.00 mm",
+      "0.90 mm",
+      "4.41 mm",
+      "0.09 mm"
+    ],
+    "answer": 3,
+    "solution": "題目給的是從外側受雨量到排水空腔的假定份額，把四點五毫米乘百分之二，即零點零九毫米。它不是外牆捕集比，也沒有說剩餘部分全部被材料吸收；份額取值仍只能用在題定條件。",
+    "explanation": "題目給的是從外側受雨量到排水空腔的假定份額，把四點五毫米乘百分之二，即零點零九毫米。它不是外牆捕集比，也沒有說剩餘部分全部被材料吸收；份額取值仍只能用在題定條件。",
+    "optionExplanations": [
+      "把比例尺度換算錯了",
+      "將百分之二誤當百分之二十",
+      "是未進入空腔的互補量",
+      "正確：4.5×0.02"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Abuku、Blocken 與 Roels｜外牆受雨後的濕度反應，實測與數值比較",
+        "url": "https://doi.org/10.1016/j.jweia.2009.06.006"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3592",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3592,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／相鄰建物效應",
+    "question": "兩間樣屋立面同向、形狀相同，一間前方增建相鄰量體。用舊的孤立建物局部分布預測有遮擋者時，最恰當何者？",
+    "options": [
+      "沿用舊分布且一律將風驅雨減半",
+      "只要屋頂高度一樣就可直接搬用分布",
+      "先核對新鄰棟改變的來流及局部暴露",
+      "近鄰只改變外觀，不改變空氣流動"
+    ],
+    "answer": 2,
+    "solution": "相鄰量體可能遮擋某區，也可能使周圍氣流改道、令另一些測點的暴露改變。孤立試件所得規律不能未經檢查就套用到新周邊條件，宜利用現場資料或相應模型核對變化。",
+    "explanation": "相鄰量體可能遮擋某區，也可能使周圍氣流改道、令另一些測點的暴露改變。孤立試件所得規律不能未經檢查就套用到新周邊條件，宜利用現場資料或相應模型核對變化。",
+    "optionExplanations": [
+      "沒有資料支持各處一律減半",
+      "屋頂高度只是幾何的其中一項",
+      "正確：鄰棟可能造成遮蔽或流向重分布",
+      "量體會與風場交互作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Blocken 與 Carmeliet｜低層建築立面風驅雨實測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0167610505000978"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3593",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3593,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／冷牆的第二水源",
+    "question": "分項比較夜間牆面濕度時，某牆在無降雨夜仍出現表面水珠。研究方向最適當為何？",
+    "options": [
+      "加查結露條件，別一概記為風驅雨",
+      "把外氣露點改成牆內溫度",
+      "無降雨就排除一切表面水分",
+      "把水珠量直接納入有降雨時的捕集比"
+    ],
+    "answer": 0,
+    "solution": "表面遇到水除了外部雨滴撞擊，也可能是溫度降到周遭空氣露點以下，水汽直接在表面凝結。應分開記錄雨量、表面溫度和附近濕度，判別水分來源；不能把無雨水珠硬分配給降雨項。",
+    "explanation": "表面遇到水除了外部雨滴撞擊，也可能是溫度降到周遭空氣露點以下，水汽直接在表面凝結。應分開記錄雨量、表面溫度和附近濕度，判別水分來源；不能把無雨水珠硬分配給降雨項。",
+    "optionExplanations": [
+      "正確：另有表面結露這種合理來源",
+      "露點和牆內溫度是不同物理量",
+      "無降雨不代表不可能出現凝結",
+      "不同來源不宜都列為打雨"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Abuku、Blocken 與 Roels｜外牆受雨後的濕度反應，實測與數值比較",
+        "url": "https://doi.org/10.1016/j.jweia.2009.06.006"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3594",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3594,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／容器事件記錄",
+    "question": "研究用無翻斗的集水容器收一場雨。容器上次已排空，本次調查時發現達容量上限 150 mL，現場照片又有溢流。對這一筆可做哪項報告？",
+    "options": [
+      "記為正好 150 mL 且完整",
+      "只要溢流就按 300 mL 補記",
+      "記為至少 150 mL，不當成精確總量",
+      "改記零，因容器未裝下全部雨水"
+    ],
+    "answer": 2,
+    "solution": "容量上限加上溢流證據表示有部分水未保留。保留的水只支持到達量不小於現存容量，無法用來估算究竟溢出了多少。應明確標記這筆資料只提供下限，不作正常完整事件的精確值。",
+    "explanation": "容量上限加上溢流證據表示有部分水未保留。保留的水只支持到達量不小於現存容量，無法用來估算究竟溢出了多少。應明確標記這筆資料只提供下限，不作正常完整事件的精確值。",
+    "optionExplanations": [
+      "遺漏溢流量不能稱精確",
+      "沒有證據判斷溢流量等於一個容量",
+      "正確：溢流資料有下限但沒有完整累積值",
+      "有確定已集到的水，不是零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Blocken 與 Carmeliet｜外牆風驅雨量測誤差研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0360132305003094"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3595",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3595,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風驅雨暴露與量測／代表性輸出",
+    "question": "業主要把一次西風暴雨走查中的『某高度最高外牆受雨讀值』交給下一位建築師。哪種摘要最能避免被當成常年設計值？",
+    "options": [
+      "刪去日期，改成不分風向的常用值",
+      "附測點和天候，註明單場峰值",
+      "只提供數字及外牆顏色",
+      "將峰值寫成年平均，再附城市名"
+    ],
+    "answer": 1,
+    "solution": "外牆風驅雨在時間與空間都不均勻。單次事件的測點峰值可作現場診斷證據，但不等於某種常年統計或所有方位的設計輸入；應保留它所代表的地點、天候、測量時間和邊界。",
+    "explanation": "外牆風驅雨在時間與空間都不均勻。單次事件的測點峰值可作現場診斷證據，但不等於某種常年統計或所有方位的設計輸入；應保留它所代表的地點、天候、測量時間和邊界。",
+    "optionExplanations": [
+      "將事件資料泛化會超出證據",
+      "正確：附條件能清楚限制引用範圍",
+      "缺少風雨工況與時戳",
+      "峰值與年平均不是同一種統計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Blocken 與 Carmeliet｜低層建築立面風驅雨實測",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0167610505000978"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4582",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4582,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜私有場所公廁的實質定義",
+    "question": "臺中市一民營商場的廁所位於私有建物內，但開放給不特定人士使用，不以員工或會員為限。依第三條第六款，是否屬公廁？",
+    "options": [
+      "不屬公廁，因只有公有建築內的廁所才可納入",
+      "不屬公廁，因商場開放時間有限就排除",
+      "屬公廁，但必須先由市府接管所有權才成立",
+      "屬公廁，私有場所也可因開放給不特定對象而符合"
+    ],
+    "answer": 3,
+    "solution": "第三條第六款以臺中市公、私場所開放供不特定對象使用定義公廁。題設商場為私有不影響它在開放期間供不特定人使用的性質，重點是實質使用對象，不在所有權移轉給市府或是否全天候開放。",
+    "explanation": "第三條第六款以臺中市公、私場所開放供不特定對象使用定義公廁。題設商場為私有不影響它在開放期間供不特定人使用的性質，重點是實質使用對象，不在所有權移轉給市府或是否全天候開放。",
+    "optionExplanations": [
+      "定義同時包括公有、私有兩種場所。",
+      "開放時段長短並非該款排除條件。",
+      "所有權接管不是公廁成立要件。",
+      "正確：符合私有場所與不特定對象的明文定義。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市環境清潔維護自治條例；112 年 8 月 28 日府授法規字第 1120244678 號令修正；依第 20 條及地方制度法第 32 條，一般修正自 112 年 8 月 30 日生效；第 10 條另有延後施行規定。",
+    "explanationSources": [
+      {
+        "title": "臺中市環境清潔維護自治條例第 3 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4583",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4583,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜指定清除地區認定",
+    "question": "臺中市展場設計團隊判斷第四條工作場所是否在指定清除地區，僅持都市計畫分區圖。第三條第一款另應查哪一類資料？",
+    "options": [
+      "住戶管委會在網站列出的打掃路線",
+      "都市計畫的建蔽率及容積率清冊",
+      "執行機關的指定清除地區公告",
+      "任何相近商場場所的使用執照"
+    ],
+    "answer": 2,
+    "solution": "第三條第一款的指定清除地區，依法由執行機關基於環境衛生需要公告指定。都市計畫和建物使用執照各有其他目的，並不直接表示環境衛生的公告界線；個別管委會排班也不會將私人管理範圍提升為法定清除地區。",
+    "explanation": "第三條第一款的指定清除地區，依法由執行機關基於環境衛生需要公告指定。都市計畫和建物使用執照各有其他目的，並不直接表示環境衛生的公告界線；個別管委會排班也不會將私人管理範圍提升為法定清除地區。",
+    "optionExplanations": [
+      "住戶自行管理路線沒有法定指定效力。",
+      "分區參數不能代替環境衛生公告。",
+      "正確：公告才是該款指定地區的辨識資料。",
+      "個別使用執照不證明指定範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市環境清潔維護自治條例；112 年 8 月 28 日府授法規字第 1120244678 號令修正；依第 20 條及地方制度法第 32 條，一般修正自 112 年 8 月 30 日生效；第 10 條另有延後施行規定。",
+    "explanationSources": [
+      {
+        "title": "臺中市環境清潔維護自治條例第 3 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4584",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4584,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜建材堆置與外圍清潔",
+    "question": "臺中市指定清除地區內，一店面整修臨時堆置建材，設在其使用土地內。依第四條第一項，哪項清潔責任適當？",
+    "options": [
+      "只須清潔私有租地，任何外圍公共區域由市府負責",
+      "須清掃四周二公尺內所有相鄰私人建物室內",
+      "使用土地及其四周二公尺內公共區域均須清掃維持清潔",
+      "只清潔土地四周二公尺內，所用土地不在責任內"
+    ],
+    "answer": 2,
+    "solution": "第四條第一項第三款包含堆置建築材料或作為工作場所，對所使用土地及四周二公尺內的公共區域均課清掃與保持清潔責任。外部範圍限公共區域，不能反向拉進其他私人室內，也不能僅以土地權屬排除靠近工地的公共面。",
+    "explanation": "第四條第一項第三款包含堆置建築材料或作為工作場所，對所使用土地及四周二公尺內的公共區域均課清掃與保持清潔責任。外部範圍限公共區域，不能反向拉進其他私人室內，也不能僅以土地權屬排除靠近工地的公共面。",
+    "optionExplanations": [
+      "忽略周圍公共區域的責任。",
+      "相鄰私人室內不是該點公共區域。",
+      "正確：所用土地與法定公共外圍都在內。",
+      "所使用土地本身也在責任範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市環境清潔維護自治條例；112 年 8 月 28 日府授法規字第 1120244678 號令修正；依第 20 條及地方制度法第 32 條，一般修正自 112 年 8 月 30 日生效；第 10 條另有延後施行規定。",
+    "explanationSources": [
+      {
+        "title": "臺中市環境清潔維護自治條例第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4585",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4585,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜攤位清潔配套",
+    "question": "臺中市指定清除地區設有固定期的戶外展售攤位。依第四條第二項，攤位除一般清掃之外，還應設什麼設備？",
+    "options": [
+      "只留紙板裝飾牆，不必另設分類回收",
+      "在適當地點設不影響環境衛生的廢棄物分類回收及貯存設施",
+      "在所有攤位正前方設不分種類的大箱，環境影響不必考量",
+      "只要求承租人自備清潔手套，不用配置收集設備"
+    ],
+    "answer": 1,
+    "solution": "第四條第二項對指定地區內設攤營業另設一項配置義務，須在適當且無影響環境衛生之虞的位置設置廢棄物分類回收及貯存設施。一般清掃責任並不能取代設備配置，設有箱體也還要考慮分類和放置位置。",
+    "explanation": "第四條第二項對指定地區內設攤營業另設一項配置義務，須在適當且無影響環境衛生之虞的位置設置廢棄物分類回收及貯存設施。一般清掃責任並不能取代設備配置，設有箱體也還要考慮分類和放置位置。",
+    "optionExplanations": [
+      "裝飾牆不可代替分類回收設施。",
+      "正確：設備類型與設置原則符合條文明文。",
+      "位置需適當，且不能否定分類。",
+      "清潔手套是個人工具，不是收集配置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市環境清潔維護自治條例；112 年 8 月 28 日府授法規字第 1120244678 號令修正；依第 20 條及地方制度法第 32 條，一般修正自 112 年 8 月 30 日生效；第 10 條另有延後施行規定。",
+    "explanationSources": [
+      {
+        "title": "臺中市環境清潔維護自治條例第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4586",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4586,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜戶外活動清潔計畫",
+    "question": "臺中市指定清除地區的一般戶外活動達環保局公告規模，既非集會也非遊行。依第四條第三項，主辦單位如何辦理清潔維護計畫？",
+    "options": [
+      "活動日十四日前送環保局備查",
+      "只在活動現場張貼計畫便可，不須送件",
+      "活動日十四日後補送環保局核准",
+      "活動往前七日送建設局備查"
+    ],
+    "answer": 0,
+    "solution": "第四條第三項對達一定規模的其他戶外活動另要求主辦單位於活動日十四日前檢附環境清潔維護計畫書，送環保局備查。題設已確定達應適用的公告規模，應區別活動前備查與活動後紀錄，也不能交由其他機關或只公告。",
+    "explanation": "第四條第三項對達一定規模的其他戶外活動另要求主辦單位於活動日十四日前檢附環境清潔維護計畫書，送環保局備查。題設已確定達應適用的公告規模，應區別活動前備查與活動後紀錄，也不能交由其他機關或只公告。",
+    "optionExplanations": [
+      "正確：期限、受理機關和備查性質均吻合。",
+      "場內張貼不能取代送環保局備查。",
+      "活動後錯過事前期限，且不是核准。",
+      "七日與建設局均非本條要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市環境清潔維護自治條例；112 年 8 月 28 日府授法規字第 1120244678 號令修正；依第 20 條及地方制度法第 32 條，一般修正自 112 年 8 月 30 日生效；第 10 條另有延後施行規定。",
+    "explanationSources": [
+      {
+        "title": "臺中市環境清潔維護自治條例第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4587",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4587,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜四公尺巷弄各半責任",
+    "question": "臺中市都市計畫區內，一條恰寬 4 公尺的公共巷弄兩側都有住戶且有水溝。只就第五條第一項第四款，住戶清除責任如何分配？",
+    "options": [
+      "四公尺正好不包含，住戶不用依本款分擔",
+      "全由門牌號碼較小一方清除，另一方免責",
+      "按房屋樓地板面積比例分擔，未住者即不必處理",
+      "相對或相鄰戶各半清除路面及水溝"
+    ],
+    "answer": 3,
+    "solution": "第五條第一項第四款用寬四公尺以內作為公共巷弄路面及水溝的責任分配條件，恰四公尺包含在內。條文明定相對戶或相鄰戶各半清除，而非看門牌順序、樓地板面積比或僅由地勢較低的一戶全負。",
+    "explanation": "第五條第一項第四款用寬四公尺以內作為公共巷弄路面及水溝的責任分配條件，恰四公尺包含在內。條文明定相對戶或相鄰戶各半清除，而非看門牌順序、樓地板面積比或僅由地勢較低的一戶全負。",
+    "optionExplanations": [
+      "四公尺以內包含恰四公尺。",
+      "門牌順序不是分攤依據。",
+      "比例建立於各半，不是房屋面積。",
+      "正確：寬度邊界及各半責任均符合條文。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市環境清潔維護自治條例；112 年 8 月 28 日府授法規字第 1120244678 號令修正；依第 20 條及地方制度法第 32 條，一般修正自 112 年 8 月 30 日生效；第 10 條另有延後施行規定。",
+    "explanationSources": [
+      {
+        "title": "臺中市環境清潔維護自治條例第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4588",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4588,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜非都省道兩側範圍",
+    "question": "臺中市某非都市計畫區用地不在工業區，位置距省道一側 18 公尺。只依第五條第二項的地域範圍，是否屬第一項適用地區？",
+    "options": [
+      "不屬，省道一側只計十公尺",
+      "屬，非都省道路側二十公尺內是獨立一款",
+      "不屬，非都市計畫區必須同時位於工業區",
+      "屬，但理由是全市任何非都市土地均適用"
+    ],
+    "answer": 1,
+    "solution": "第五條第二項分別列都市計畫區、區外工業區、非都市計畫區省道兩側二十公尺範圍，這幾款是替代情形。題設距路側十八未超過二十，即使不在工業區也可落入第三款；不能從這個案例推廣到全市所有非都市土地。",
+    "explanation": "第五條第二項分別列都市計畫區、區外工業區、非都市計畫區省道兩側二十公尺範圍，這幾款是替代情形。題設距路側十八未超過二十，即使不在工業區也可落入第三款；不能從這個案例推廣到全市所有非都市土地。",
+    "optionExplanations": [
+      "規定不是十公尺。",
+      "正確：省道兩側二十公尺範圍可單獨成立。",
+      "錯把不同款當成共同要件。",
+      "非都市範圍仍受地域條件限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市環境清潔維護自治條例；112 年 8 月 28 日府授法規字第 1120244678 號令修正；依第 20 條及地方制度法第 32 條，一般修正自 112 年 8 月 30 日生效；第 10 條另有延後施行規定。",
+    "explanationSources": [
+      {
+        "title": "臺中市環境清潔維護自治條例第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4589",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4589,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜公共空間的維護主體",
+    "question": "臺中市都市計畫區內有一處已指定管理機構的道路安全島及相鄰公園。只依第五條第一項第五款，應由何者妥善清除公共設施範圍內的廢棄物？",
+    "options": [
+      "距設施最近的住家，與管理機構無關",
+      "由負責該公共設施範圍的管理機構清除",
+      "任何進入設施範圍的行人共同負全日清掃",
+      "原工程設計建築師，無論是否仍受委任"
+    ],
+    "answer": 1,
+    "solution": "第五條第一項第五款就道路安全島、綠地、公園與其他公共場所，特別對管理機構規範妥善清除廢棄物。公共設施附近的住家責任若另有巷弄條件，由其他款分別判讀；不宜因空間開放便把該款管理責任改由過路行人承擔。",
+    "explanation": "第五條第一項第五款就道路安全島、綠地、公園與其他公共場所，特別對管理機構規範妥善清除廢棄物。公共設施附近的住家責任若另有巷弄條件，由其他款分別判讀；不宜因空間開放便把該款管理責任改由過路行人承擔。",
+    "optionExplanations": [
+      "相鄰住家不因此接下安全島公園維護。",
+      "正確：管理機構是此款明列的對象。",
+      "普遍開放不使每位行人成為管理機構。",
+      "設計者與後續公共場所管理人不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市環境清潔維護自治條例；112 年 8 月 28 日府授法規字第 1120244678 號令修正；依第 20 條及地方制度法第 32 條，一般修正自 112 年 8 月 30 日生效；第 10 條另有延後施行規定。",
+    "explanationSources": [
+      {
+        "title": "臺中市環境清潔維護自治條例第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4590",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4590,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜公共營業場所外部巷道級距",
+    "question": "臺中市有兩個事業所設的公共營業場所，甲樓地板總面積 5000 平方公尺，乙 10,000 平方公尺。依第六條，兩者所在地周圍巷道清除責任距離分別是多少？",
+    "options": [
+      "甲十公尺，乙二十公尺",
+      "甲、乙均二十公尺",
+      "甲十公尺，乙十公尺",
+      "甲二公尺，乙十公尺"
+    ],
+    "answer": 0,
+    "solution": "第六條按事業樓地板總面積分級，五千以上未滿一萬屬十公尺，一萬以上屬二十公尺，前兩款外才是二公尺。題設恰達兩個級距下限，甲應採十公尺，乙應採二十公尺；這項範圍是事業所在地周圍的巷道。",
+    "explanation": "第六條按事業樓地板總面積分級，五千以上未滿一萬屬十公尺，一萬以上屬二十公尺，前兩款外才是二公尺。題設恰達兩個級距下限，甲應採十公尺，乙應採二十公尺；這項範圍是事業所在地周圍的巷道。",
+    "optionExplanations": [
+      "正確：兩個「以上」都包含恰到門檻。",
+      "五千尚未達一萬，非最高級。",
+      "一萬平方公尺屬二十公尺級。",
+      "把正好達門檻錯歸前一級。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市環境清潔維護自治條例；112 年 8 月 28 日府授法規字第 1120244678 號令修正；依第 20 條及地方制度法第 32 條，一般修正自 112 年 8 月 30 日生效；第 10 條另有延後施行規定。",
+    "explanationSources": [
+      {
+        "title": "臺中市環境清潔維護自治條例第 6 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4591",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4591,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜活動流動廁所申請機關",
+    "question": "臺中市一戶外活動主辦單位需要臨時公共衛生空間。僅依自治條例第十一條第一項，向何者申請設置流動廁所？",
+    "options": [
+      "由鄰近固定公廁管理人向道路管理機關提出",
+      "由主辦單位向建管機關申請永久廁所使用執照",
+      "由每位參加者向地政機關個別提出申請",
+      "由主辦單位向臺中市政府環境保護局申請"
+    ],
+    "answer": 3,
+    "solution": "自治條例第十一條第一項針對臺中市舉辦各種集會活動，提供由主辦單位向環保局申請設置流動廁所的途徑。它不是申請改建場地的建造或使照程序，也不要求參加者個別提出。後續收費與使用則另循公告及要點。",
+    "explanation": "自治條例第十一條第一項針對臺中市舉辦各種集會活動，提供由主辦單位向環保局申請設置流動廁所的途徑。它不是申請改建場地的建造或使照程序，也不要求參加者個別提出。後續收費與使用則另循公告及要點。",
+    "optionExplanations": [
+      "現有公廁管理人不是條文所列基本申請主體。",
+      "把活動臨時設施誤作永久建管審查。",
+      "一般參加者與地政機關均不適用。",
+      "正確：申請人及受理機關均符合條例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市環境清潔維護自治條例；112 年 8 月 28 日府授法規字第 1120244678 號令修正；依第 20 條及地方制度法第 32 條，一般修正自 112 年 8 月 30 日生效；第 10 條另有延後施行規定。",
+    "explanationSources": [
+      {
+        "title": "臺中市環境清潔維護自治條例第 11 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4592",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4592,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜公廁清潔維護權責",
+    "question": "臺中市私營場所固定公廁已納入地方評鑑，場方稱環保局評分後即應接管廁間清掃及相關設施維護。依第十一條之一第一項，何者正確？",
+    "options": [
+      "由當日第一位使用者維護全部設施",
+      "都由環保局直接清潔、維護，不再由場所處理",
+      "公廁所有人或管理人持續清潔與維護",
+      "只負責衛生用品，相關設施維護一律交建設局"
+    ],
+    "answer": 2,
+    "solution": "第十一條之一第一項明定公廁的環境衛生及相關設施由所有人或管理人清潔維護並管理。環保局的角色是依軟硬體設置及維護情形評鑑分級，執行評鑑不意味著接管日常工作，也不會把設備修繕移給其他公共機關。",
+    "explanation": "第十一條之一第一項明定公廁的環境衛生及相關設施由所有人或管理人清潔維護並管理。環保局的角色是依軟硬體設置及維護情形評鑑分級，執行評鑑不意味著接管日常工作，也不會把設備修繕移給其他公共機關。",
+    "optionExplanations": [
+      "使用者並非該項法定管理角色。",
+      "把評鑑機關當作日常維護人。",
+      "正確：場所所有人或管理人是第一項指定主體。",
+      "條文同時涵蓋相關設施，未一律移交建設局。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市環境清潔維護自治條例；112 年 8 月 28 日府授法規字第 1120244678 號令修正；依第 20 條及地方制度法第 32 條，一般修正自 112 年 8 月 30 日生效；第 10 條另有延後施行規定。",
+    "explanationSources": [
+      {
+        "title": "臺中市環境清潔維護自治條例第 11 條之 1",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4593",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4593,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜公廁評鑑分級邊界",
+    "question": "臺中市一公廁經環保局評鑑後為 86 分，另一處為 85 分。依第十一條之一所列正式分級，兩處依序是何級？",
+    "options": [
+      "特優級、優等級",
+      "優等級、特優級",
+      "優等級、普通級",
+      "普通級、優等級"
+    ],
+    "answer": 2,
+    "solution": "第十一條之一以一百分為滿分，九十五以上特優，八十六到九十四優等，七十六到八十五普通。本題兩個分數是相鄰級距交界：八十六正好是優等下限，八十五是普通上限，不能把兩處又用平均合併分類。",
+    "explanation": "第十一條之一以一百分為滿分，九十五以上特優，八十六到九十四優等，七十六到八十五普通。本題兩個分數是相鄰級距交界：八十六正好是優等下限，八十五是普通上限，不能把兩處又用平均合併分類。",
+    "optionExplanations": [
+      "兩處均未達所列較高級距。",
+      "八十五沒有達特優。",
+      "正確：八十六及八十五分別落在相鄰兩級。",
+      "將上下限的級別給對調。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市環境清潔維護自治條例；112 年 8 月 28 日府授法規字第 1120244678 號令修正；依第 20 條及地方制度法第 32 條，一般修正自 112 年 8 月 30 日生效；第 10 條另有延後施行規定。",
+    "explanationSources": [
+      {
+        "title": "臺中市環境清潔維護自治條例第 11 條之 1",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4594",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4594,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜年度評比獎勵對象",
+    "question": "臺中市公廁年度評比的優良單位及其維護人員已獲獎。依第十一條之二，環保局可對何者表揚或獎勵？",
+    "options": [
+      "只有廁所原設計人有資格，不包括維護單位",
+      "年度評比獲獎的績優單位與人員都可以",
+      "只有單位可列入，所有人員均不得表揚",
+      "須逐一給予每位公廁使用者固定現金"
+    ],
+    "answer": 1,
+    "solution": "第十一條之二採得表揚或獎勵的規定，對象是年度公廁評比獲獎的績優單位及人員。此處不是公廁衛生責任的移轉，也不等於人人可領固定費用；單位與人員皆明示可能成為績優獎勵對象。",
+    "explanation": "第十一條之二採得表揚或獎勵的規定，對象是年度公廁評比獲獎的績優單位及人員。此處不是公廁衛生責任的移轉，也不等於人人可領固定費用；單位與人員皆明示可能成為績優獎勵對象。",
+    "optionExplanations": [
+      "原設計人不是唯一身分。",
+      "正確：法條明列績優單位及人員。",
+      "漏列人員。",
+      "公廁使用者不等於評比獲獎績優人員。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市環境清潔維護自治條例；112 年 8 月 28 日府授法規字第 1120244678 號令修正；依第 20 條及地方制度法第 32 條，一般修正自 112 年 8 月 30 日生效；第 10 條另有延後施行規定。",
+    "explanationSources": [
+      {
+        "title": "臺中市環境清潔維護自治條例第 11 條之 2",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4595",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4595,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜未核准設施清理程序",
+    "question": "臺中市一個未經核准的舊衣回收設施設在人行道上。只依第十二條第一項，環保局應如何處理至可以逕行清理？",
+    "options": [
+      "將廣告公告貼在區公所後即刻清理，不必等期限",
+      "只要鄰店報案即直接清理，無須公告或通知",
+      "張貼公告並限期通知；逾期得按廢棄物清理",
+      "放在現場即取得永久設置權，環保局只能勸導"
+    ],
+    "answer": 2,
+    "solution": "第十二條第一項對位於道路、人行道且未核准設置的舊衣回收設施，有在設施明顯處貼公告及通知行為人限期清理等程序。逾期未清理才視同廢棄物，得由環保局逕行清理；題設不能用鄰店通報省略公告及通知。",
+    "explanation": "第十二條第一項對位於道路、人行道且未核准設置的舊衣回收設施，有在設施明顯處貼公告及通知行為人限期清理等程序。逾期未清理才視同廢棄物，得由環保局逕行清理；題設不能用鄰店通報省略公告及通知。",
+    "optionExplanations": [
+      "公告位置不符，也不能跳過期限。",
+      "省略明示的公告及通知。",
+      "正確：符合公告、通知、屆期和得逕清理的時序。",
+      "未核准設置不會因放置行為取得永久權利。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市環境清潔維護自治條例；112 年 8 月 28 日府授法規字第 1120244678 號令修正；依第 20 條及地方制度法第 32 條，一般修正自 112 年 8 月 30 日生效；第 10 條另有延後施行規定。",
+    "explanationSources": [
+      {
+        "title": "臺中市環境清潔維護自治條例第 12 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4596",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4596,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜停放期間道路污染",
+    "question": "臺中市裝修運輸車停在公有道路上，題設車輛已造成路面污染，但當時未行駛。僅判斷第十三條的適用，何者正確？",
+    "options": [
+      "只管氣味溢散，不管路面污染",
+      "停放於公有道路亦適用，禁止因車輛污染路面",
+      "車輛停住即與第十三條無關",
+      "只有先確定車輛行經指定清除地區才可能適用"
+    ],
+    "answer": 1,
+    "solution": "第十三條並列行經或停放在指定清除區域內或公有道路上的各式車輛，禁止污染路地面、臭味溢散等造成環境污染的情形。題設停放在公有道路已屬其規範範圍，問題不因引擎是否啟動或車輛是否在行駛而改變。",
+    "explanation": "第十三條並列行經或停放在指定清除區域內或公有道路上的各式車輛，禁止污染路地面、臭味溢散等造成環境污染的情形。題設停放在公有道路已屬其規範範圍，問題不因引擎是否啟動或車輛是否在行駛而改變。",
+    "optionExplanations": [
+      "污染路地面亦明文列入。",
+      "正確：停放及公有道路都在條文明列。",
+      "條文明列停放。",
+      "不要求公有道路另外落於指定清除區才受規範。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市環境清潔維護自治條例；112 年 8 月 28 日府授法規字第 1120244678 號令修正；依第 20 條及地方制度法第 32 條，一般修正自 112 年 8 月 30 日生效；第 10 條另有延後施行規定。",
+    "explanationSources": [
+      {
+        "title": "臺中市環境清潔維護自治條例第 13 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4597",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4597,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜工作場所限改及罰鍰",
+    "question": "臺中市指定清除地區內工作場所未維持第四條第一項要求的外圍公共區域清潔，環保局擬依第十六條第一項處理。何者是該項明定流程？",
+    "options": [
+      "先限改，逾期罰 1,200 至 6,000 元，得按次處罰",
+      "不須改善通知，直接撤銷建築物使用執照",
+      "無須限期，任何首次未清掃即處三萬元至六萬元",
+      "必須只勸導，不得依本條罰鍰"
+    ],
+    "answer": 0,
+    "solution": "第十六條第一項把違反第四條第一項等清潔義務列為應通知限期改善的事項。屆期未改善才依規定處一千二百到六千元，並且得按次處罰。不能以其他設施的罰鍰區間替代，也不是改依建築物使用執照撤銷來處理。",
+    "explanation": "第十六條第一項把違反第四條第一項等清潔義務列為應通知限期改善的事項。屆期未改善才依規定處一千二百到六千元，並且得按次處罰。不能以其他設施的罰鍰區間替代，也不是改依建築物使用執照撤銷來處理。",
+    "optionExplanations": [
+      "正確：先限改、後罰鍰及得按次均符合。",
+      "該項未規定撤銷使用執照。",
+      "漏掉前置改善通知且錯用罰鍰區間。",
+      "屆期未改善有明定罰則。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市環境清潔維護自治條例；112 年 8 月 28 日府授法規字第 1120244678 號令修正；依第 20 條及地方制度法第 32 條，一般修正自 112 年 8 月 30 日生效；第 10 條另有延後施行規定。",
+    "explanationSources": [
+      {
+        "title": "臺中市環境清潔維護自治條例第 16 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4598",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4598,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜未備查清潔計畫的罰則",
+    "question": "臺中市達應申報規模的一般戶外活動主辦單位，未依第四條第三項提出清潔計畫備查。僅看第十六條第二項，何者正確？",
+    "options": [
+      "應比照工作場所先命限期改善，屆期後本項才成立",
+      "處 1,200 至 6,000 元，未列限改前提",
+      "只可撤回活動後備查，不可處罰",
+      "本項罰鍰範圍為三萬元至六萬元，適用時可追繳清潔費"
+    ],
+    "answer": 1,
+    "solution": "第十六條將一般清掃義務與未在事前送件的義務分在不同項處理。第二項針對違反第四條第三項，直接列一千二百元至六千元罰鍰，未如第一項明列先限期改善的構成前提；本題不將兩者的處理條件互相套用。",
+    "explanation": "第十六條將一般清掃義務與未在事前送件的義務分在不同項處理。第二項針對違反第四條第三項，直接列一千二百元至六千元罰鍰，未如第一項明列先限期改善的構成前提；本題不將兩者的處理條件互相套用。",
+    "optionExplanations": [
+      "把第一項限改的文字帶入第二項。",
+      "正確：違反項目、金額及本項文字均吻合。",
+      "第二項有明定罰鍰。",
+      "金額未對應本項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市環境清潔維護自治條例；112 年 8 月 28 日府授法規字第 1120244678 號令修正；依第 20 條及地方制度法第 32 條，一般修正自 112 年 8 月 30 日生效；第 10 條另有延後施行規定。",
+    "explanationSources": [
+      {
+        "title": "臺中市環境清潔維護自治條例第 16 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4599",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4599,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜稽查提示身分的限界",
+    "question": "臺中市某場所管理人已違反本自治條例，執行稽查人員依規請其提示身分證明，題設其無故拒絕。依第十九條，有何獨立效果？",
+    "options": [
+      "可處六百元以上三千元以下罰鍰",
+      "一律以原處分罰鍰加倍，不存在另外區間",
+      "須先公告十四日才可對無故拒絕處罰",
+      "須改依公廁評分制度降一級"
+    ],
+    "answer": 0,
+    "solution": "第十九條要求有違反自治條例的事實、執行稽查人員請求提示身分證明、受請求人無故拒絕，才落入此處的獨立罰鍰規定。原先清潔義務與拒絕提示的評價不同，不是將原違規金額簡單加倍，也不是公廁評鑑方式。",
+    "explanation": "第十九條要求有違反自治條例的事實、執行稽查人員請求提示身分證明、受請求人無故拒絕，才落入此處的獨立罰鍰規定。原先清潔義務與拒絕提示的評價不同，不是將原違規金額簡單加倍，也不是公廁評鑑方式。",
+    "optionExplanations": [
+      "正確：題設均符合構成要件及該項罰鍰區間。",
+      "本條有明列金額範圍，並非原罰倍數。",
+      "本條未設十四日公告前置。",
+      "公廁評鑑與拒絕提示身分無關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市環境清潔維護自治條例；112 年 8 月 28 日府授法規字第 1120244678 號令修正；依第 20 條及地方制度法第 32 條，一般修正自 112 年 8 月 30 日生效；第 10 條另有延後施行規定。",
+    "explanationSources": [
+      {
+        "title": "臺中市環境清潔維護自治條例第 19 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001298"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4600",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4600,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜移動式公廁型式",
+    "question": "臺中市環保局依流動廁所使用管理要點提供活動場地設施。下列何者符合第二點定義的型式及使用方式？",
+    "options": [
+      "拖引至指定位置，並供公眾使用",
+      "只讓承辦員工乘坐的拖車，不供公眾進入",
+      "公眾可使用的地下固定衛生間，但沒有可移動設施",
+      "在公園固定基礎上永久興建並供公眾使用的廁所"
+    ],
+    "answer": 0,
+    "solution": "第二點所稱流動廁所不是所有對公眾開放的固定公廁，而是由拖車頭拖引到指定場所停放，具有可移動及供公眾使用的特性。判斷要同時看運送與設置型式及使用對象，不能只因有馬桶或可開放便套用局內流廁服務。",
+    "explanation": "第二點所稱流動廁所不是所有對公眾開放的固定公廁，而是由拖車頭拖引到指定場所停放，具有可移動及供公眾使用的特性。判斷要同時看運送與設置型式及使用對象，不能只因有馬桶或可開放便套用局內流廁服務。",
+    "optionExplanations": [
+      "正確：移動方式、停放位置及供公眾使用均和定義一致。",
+      "只有員工乘坐及非供公眾使用不符定義。",
+      "地下固定廁所不屬本要點流動型式。",
+      "在固定基礎上不具要點所指移動型式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府環境保護局流動廁所使用管理要點；100 年 3 月 29 日府授環衛字第 100006412 號函訂定之現行版本；官方公開頁未明列不同於函頒日的生效日，日期不作題意。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府環境保護局流動廁所使用管理要點第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4601",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4601,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜跨市服務與場地安全",
+    "question": "一活動由臺中市團體主辦，會場實際在臺中市行政區外。只看流動廁所使用管理要點第三點，能否以主辦方登記地在臺中市申借服務？",
+    "options": [
+      "不能，會場須在市內且不妨礙交通與行人",
+      "可以，行政區外只要活動不收門票可辦",
+      "可以，只要主辦方在臺中市登記，停放任何縣市都可",
+      "不能，但其理由是流動廁所限供臺中市各機關使用"
+    ],
+    "answer": 0,
+    "solution": "第三點以服務實際所在區域限制在臺中市行政區，且停放地點不得妨礙交通及行人安全。主辦單位登記在臺中市或是否營利都不能改變會場所在地；受理對象則由第四點另定，流廁服務並非只對機關開放。",
+    "explanation": "第三點以服務實際所在區域限制在臺中市行政區，且停放地點不得妨礙交通及行人安全。主辦單位登記在臺中市或是否營利都不能改變會場所在地；受理對象則由第四點另定，流廁服務並非只對機關開放。",
+    "optionExplanations": [
+      "正確：行政服務依實際地點，另外要求交通與行人安全。",
+      "收費與否不是地域例外。",
+      "主辦方登記地不能取代服務地域限制。",
+      "流廁亦可由民間團體或市民依規租用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府環境保護局流動廁所使用管理要點；100 年 3 月 29 日府授環衛字第 100006412 號函訂定之現行版本；官方公開頁未明列不同於函頒日的生效日，日期不作題意。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府環境保護局流動廁所使用管理要點第 3 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4602",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4602,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜公立學校與民間團體",
+    "question": "臺中市一市屬學校辦慶典，另有一個在市內的民間團體辦公共活動。按第四點，兩者的基本申請類型如何區分？",
+    "options": [
+      "學校和民間團體都只能申請免費借用",
+      "兩者都只能付費租用，沒有免費借用類型",
+      "民間團體得免費借用，市屬學校只能付費",
+      "學校得申請免費借用，民間團體得申請租用"
+    ],
+    "answer": 3,
+    "solution": "第四點對各機關學校辦政策宣導或慶典、集會，設有得申請免費借用的管道；公私團體以及市民舉辦集會或活動，則得申請租用。公益性或是否免費入場並非讓民間團體一律比照市屬學校免費申借的法定依據。",
+    "explanation": "第四點對各機關學校辦政策宣導或慶典、集會，設有得申請免費借用的管道；公私團體以及市民舉辦集會或活動，則得申請租用。公益性或是否免費入場並非讓民間團體一律比照市屬學校免費申借的法定依據。",
+    "optionExplanations": [
+      "漏掉對民間團體的租用規定。",
+      "漏掉機關學校的免費借用管道。",
+      "兩類對象的申請方式與條文相反。",
+      "正確：分別符合第四點的兩個對象類型。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府環境保護局流動廁所使用管理要點；100 年 3 月 29 日府授環衛字第 100006412 號函訂定之現行版本；官方公開頁未明列不同於函頒日的生效日，日期不作題意。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府環境保護局流動廁所使用管理要點第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4603",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4603,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜申請期限及日曆辨識",
+    "question": "臺中市申請流動廁所使用，日期落在上班日與例假日交錯的一週。依第五點，事前申請的時間單位與要求何者正確？",
+    "options": [
+      "使用前三個日曆日辦理，即使其中全是假日亦同",
+      "使用前七個辦公日辦理，七為租借最長天數",
+      "只要在使用當日先找場地，之後可以補辦",
+      "使用三個辦公日前辦理，不是三個日曆日前"
+    ],
+    "answer": 3,
+    "solution": "第五點把流廁申租借的事前期限規定為使用三個辦公日前，要以機關實際辦公日計，不等於從使用當日回算三個連續日曆日。七日是另一點租借期間的上限，不能當作本點的申請提前天數。",
+    "explanation": "第五點把流廁申租借的事前期限規定為使用三個辦公日前，要以機關實際辦公日計，不等於從使用當日回算三個連續日曆日。七日是另一點租借期間的上限，不能當作本點的申請提前天數。",
+    "optionExplanations": [
+      "假日不應直接視為辦公日。",
+      "混淆申請期限與服務期間。",
+      "使用日補辦不符合事前期限。",
+      "正確：保留辦公日和事前期限兩項要件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府環境保護局流動廁所使用管理要點；100 年 3 月 29 日府授環衛字第 100006412 號函訂定之現行版本；官方公開頁未明列不同於函頒日的生效日，日期不作題意。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府環境保護局流動廁所使用管理要點第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4604",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4604,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜租用登記與免費借用公函",
+    "question": "臺中市市屬場館擬免費借流廁，市民團體則想付費租用。依第五點，兩者如何提交申請？",
+    "options": [
+      "兩者都必須使用紙本公函，不可經網路",
+      "借用以公函；租用向清潔隊網路或電話登記",
+      "兩者皆只需使用當天在現場口頭告知",
+      "免費借用可電話登記；付費租用須以機關公函送件"
+    ],
+    "answer": 1,
+    "solution": "第五點對免費借用及付費租用規定了兩個送件管道。前者應以公函檢具申請文件，後者得透過網路或電話向環保局清潔隊登記。兩者仍須共同遵守期限及資訊要求，不能因使用不同管道便省略整體申請或只在現場口頭說明。",
+    "explanation": "第五點對免費借用及付費租用規定了兩個送件管道。前者應以公函檢具申請文件，後者得透過網路或電話向環保局清潔隊登記。兩者仍須共同遵守期限及資訊要求，不能因使用不同管道便省略整體申請或只在現場口頭說明。",
+    "optionExplanations": [
+      "付費租用明文可用網路或電話登記。",
+      "正確：公函及網路電話兩組管道配對正確。",
+      "現場告知並非條文認可方式。",
+      "把兩類規定對調。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府環境保護局流動廁所使用管理要點；100 年 3 月 29 日府授環衛字第 100006412 號函訂定之現行版本；官方公開頁未明列不同於函頒日的生效日，日期不作題意。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府環境保護局流動廁所使用管理要點第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4605",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4605,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜停放查勘文件重點",
+    "question": "臺中市一團體申租流廁已明列活動名稱，但未填確切使用時間及停放地點，尚無法現勘。依第五點第一項第三款，必須補何者？",
+    "options": [
+      "先開放使用再以照片驗證通行是否受阻",
+      "只補租用人銀行存摺影本，營運地址可代停放地點",
+      "補使用時間及停放地點，供現勘交通狀況",
+      "只補活動海報、無須確認停放地點及現勘"
+    ],
+    "answer": 2,
+    "solution": "第五點要求申請者詳細填寫流廁使用時間及停放地點，以利現場勘查，並以無妨礙交通為租借條件。活動名稱、主辦方營運地址和實際停放位置不同，收件時應先有可勘查的資料，而非事後開放使用才判定影響。",
+    "explanation": "第五點要求申請者詳細填寫流廁使用時間及停放地點，以利現場勘查，並以無妨礙交通為租借條件。活動名稱、主辦方營運地址和實際停放位置不同，收件時應先有可勘查的資料，而非事後開放使用才判定影響。",
+    "optionExplanations": [
+      "應先勘查，而非先使用。",
+      "銀行資料不能作停放位置證明。",
+      "正確：補資料並確認交通不受妨礙的順序正確。",
+      "海報不會標示審查所需固定位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府環境保護局流動廁所使用管理要點；100 年 3 月 29 日府授環衛字第 100006412 號函訂定之現行版本；官方公開頁未明列不同於函頒日的生效日，日期不作題意。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府環境保護局流動廁所使用管理要點第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4606",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4606,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜流動廁所租借最長期間",
+    "question": "臺中市活動要連續使用流廁八個日曆日，包含周末但將其中某天停辦活動、廁所仍擬留場。只依要點第六點，這次要留場多久才不超本點上限？",
+    "options": [
+      "最長七個日曆天，留場八個日曆天超限",
+      "只要現場活動日不逾七天，留置本身沒有期限",
+      "最長七個辦公天，周末可以不計",
+      "最長八個日曆天，停辦一天即可"
+    ],
+    "answer": 0,
+    "solution": "第六點明示不提供長期租借，且租借期間最多七個日曆天。使用期間採日曆天而非辦公日，題設即使中途有例假日或某天不對外活動，只要設備持續留場都在同一租借期間，不會自動從八天變成七天。",
+    "explanation": "第六點明示不提供長期租借，且租借期間最多七個日曆天。使用期間採日曆天而非辦公日，題設即使中途有例假日或某天不對外活動，只要設備持續留場都在同一租借期間，不會自動從八天變成七天。",
+    "optionExplanations": [
+      "正確：日曆天上限為七，不能扣除周末。",
+      "租期有日曆上限，不只看活動日。",
+      "辦公日是申請期限的單位，非租期。",
+      "第六點不是給八日上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府環境保護局流動廁所使用管理要點；100 年 3 月 29 日府授環衛字第 100006412 號函訂定之現行版本；官方公開頁未明列不同於函頒日的生效日，日期不作題意。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府環境保護局流動廁所使用管理要點第 6 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4607",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4607,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜兩日使用的維管與用品",
+    "question": "臺中市某活動連續租借流廁恰二日。依第七點第一款，何者是管理、衛生用品及對使用者收費的正確安排？",
+    "options": [
+      "維護與用品皆由入廁者自行商定，申請者不負責",
+      "二日仍由環保局負擔所有維護及衛生用品，三日起才轉移",
+      "維護由申請者負責，但得對入廁者另收用品費",
+      "申請者負責維護管理及衛生用品，不得向使用者另收費"
+    ],
+    "answer": 3,
+    "solution": "第七點第一款一般由環保局負責清掃，但出租借在二日以上時，維護管理和入廁人所需衛生用品由申請者負責，且不得另行收費。題設恰為二日已包含在內，應將申請租金與向現場使用人另收衛生用品費分開看。",
+    "explanation": "第七點第一款一般由環保局負責清掃，但出租借在二日以上時，維護管理和入廁人所需衛生用品由申請者負責，且不得另行收費。題設恰為二日已包含在內，應將申請租金與向現場使用人另收衛生用品費分開看。",
+    "optionExplanations": [
+      "申請者仍承擔明列責任。",
+      "二日以上已包含恰二，不是三日起。",
+      "不得向入廁者另行收費。",
+      "正確：達二日即有維管及用品義務且不得另收。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府環境保護局流動廁所使用管理要點；100 年 3 月 29 日府授環衛字第 100006412 號函訂定之現行版本；官方公開頁未明列不同於函頒日的生效日，日期不作題意。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府環境保護局流動廁所使用管理要點第 7 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4608",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4608,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜設備受損通報與賠償",
+    "question": "臺中市流廁租用期間，有設備明確因活動管理疏失而受損。依第七點第二款，何者正確？",
+    "options": [
+      "所有損失一律由環保局處理，不問人為或過失",
+      "申請者不需通報，只要把故障廁所留置現場",
+      "僅在已查不出原因的損壞才須由申請者負賠償",
+      "即時通報環保局修理，申請人負賠償責任"
+    ],
+    "answer": 3,
+    "solution": "第七點第二款先要求設施妥善維護，有損壞應即時通報環保局修理；再把人為因素或過失造成的損失交由申請者負賠償責任。這兩種要求可以同時成立，不能以已通報修理便認定免責，也不能等到活動結束才通知。",
+    "explanation": "第七點第二款先要求設施妥善維護，有損壞應即時通報環保局修理；再把人為因素或過失造成的損失交由申請者負賠償責任。這兩種要求可以同時成立，不能以已通報修理便認定免責，也不能等到活動結束才通知。",
+    "optionExplanations": [
+      "規定有依人為或過失區分賠償。",
+      "損壞應即時通報。",
+      "條文的觸發是人為因素或過失，而非原因不明。",
+      "正確：管理過失符合賠償條件，且仍須即時通報。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府環境保護局流動廁所使用管理要點；100 年 3 月 29 日府授環衛字第 100006412 號函訂定之現行版本；官方公開頁未明列不同於函頒日的生效日，日期不作題意。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府環境保護局流動廁所使用管理要點第 7 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4609",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4609,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中環境清潔與公廁｜公告租金級距計算",
+    "question": "依臺中市環保局流動廁所使用管理要點第八點，某大型流廁白天時段與小型流廁全天時段各計一次，已確認可分開承租且不考慮其他費用。兩筆公告租金合計多少？",
+    "options": [
+      "新臺幣 5000 元",
+      "新臺幣 5800 元",
+      "新臺幣 5200 元",
+      "新臺幣 4600 元"
+    ],
+    "answer": 2,
+    "solution": "第八點表將大型和小型、白天和全天分列。題設按大型白天二千四百元及小型全天二千八百元各一次相加，得到五千二百元。這只是指定公告級距下的算式，不表示任何兩部設備一定可以在同一例假日由同人另外租到。",
+    "explanation": "第八點表將大型和小型、白天和全天分列。題設按大型白天二千四百元及小型全天二千八百元各一次相加，得到五千二百元。這只是指定公告級距下的算式，不表示任何兩部設備一定可以在同一例假日由同人另外租到。",
+    "optionExplanations": [
+      "把大型白天錯用成小型白天。",
+      "兩者都誤用全天時段。",
+      "正確：兩組尺寸及時段的正確價目相加。",
+      "兩者都誤用白天時段。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府環境保護局流動廁所使用管理要點；100 年 3 月 29 日府授環衛字第 100006412 號函訂定之現行版本；官方公開頁未明列不同於函頒日的生效日，日期不作題意。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府環境保護局流動廁所使用管理要點第 8 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3923",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3923,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜沿縫滑移與法向運動",
+    "question": "兩塊預鑄混凝土牆的接縫沿垂直方向延伸。若左、右牆片互相上下錯動，且縫寬不變，主要應記錄何種接縫運動？",
+    "options": [
+      "兩片牆共有的剛體平移",
+      "僅沿面外方向的牆身彎曲",
+      "沿縫的相對剪切滑移",
+      "垂直於縫面的正向開口"
+    ],
+    "answer": 2,
+    "solution": "接縫延伸方向是垂直的，兩塊牆片上下錯動是在這個平面內沿縫的相對位移。題目已說縫寬不變，故不能將這項變化解讀成法向開口。若兩片完全同步上下移動才是共同平移，和這裡有相對滑動不同。",
+    "explanation": "接縫延伸方向是垂直的，兩塊牆片上下錯動是在這個平面內沿縫的相對位移。題目已說縫寬不變，故不能將這項變化解讀成法向開口。若兩片完全同步上下移動才是共同平移，和這裡有相對滑動不同。",
+    "optionExplanations": [
+      "兩牆片位置的差已經改變",
+      "題給的是平面內上下運動",
+      "正確：沿原縫方向的相對量是剪切滑移",
+      "開口指縫的法向寬度變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3924",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3924,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜沿縫滑移與法向運動",
+    "question": "假想預鑄牆接縫採同時量左右兩片的有號位移，向上為正。左片 +1.6 mm、右片 −0.4 mm，定義右相對左沿縫滑移，數值為何？",
+    "options": [
+      "−2.0 mm",
+      "+2.0 mm",
+      "−1.2 mm",
+      "−0.4 mm"
+    ],
+    "answer": 0,
+    "solution": "題目已指出右片相對左片，因此要從右片的坐標變動扣掉左片的變動。負零點四減正一點六等於負二毫米，表示右片比左片向下相對移動。用兩絕對值相減會漏掉兩片本來在全球參考中朝相反方向。",
+    "explanation": "題目已指出右片相對左片，因此要從右片的坐標變動扣掉左片的變動。負零點四減正一點六等於負二毫米，表示右片比左片向下相對移動。用兩絕對值相減會漏掉兩片本來在全球參考中朝相反方向。",
+    "optionExplanations": [
+      "正確：依右減左的定義使用完整帶號讀值",
+      "採左對右的次序導致符號相反",
+      "把兩個絕對值相減沒有保留原方向",
+      "只引用右片對地的移動，未計左片"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3925",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3925,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜沿縫滑移與法向運動",
+    "question": "假想試驗的接縫記錄沿縫力 18 kN、與縫垂直的壓力 6 kN。這兩個量分別是相互正交的分量。整組作用幅值約為何？",
+    "options": [
+      "12.0 kN",
+      "24.0 kN",
+      "18.0 kN",
+      "19.0 kN"
+    ],
+    "answer": 3,
+    "solution": "接縫面內沿縫和面法線是兩個互垂方向，力向量的全長應以十八平方加六平方再開根號，約十八點九七千牛頓。這個幅值不能代替原來沿縫剪力，也不會把垂直於縫面的壓縮記成沿縫作用。",
+    "explanation": "接縫面內沿縫和面法線是兩個互垂方向，力向量的全長應以十八平方加六平方再開根號，約十八點九七千牛頓。這個幅值不能代替原來沿縫剪力，也不會把垂直於縫面的壓縮記成沿縫作用。",
+    "optionExplanations": [
+      "只適用同線相反的兩個分量",
+      "只適用同向分量，題給兩軸不同",
+      "漏計法向分量對向量長度的影響",
+      "正確：利用正交分量的平方和開根號"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3926",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3926,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜沿縫滑移與法向運動",
+    "question": "假想預鑄牆兩側同一面高度，法向縫寬由 1.2 增至 1.6 mm，右相對左的沿縫坐標從 −0.3 到 +0.4 mm。要求開口增量與沿縫滑移增量各為何？",
+    "options": [
+      "+1.6 mm、+0.4 mm",
+      "+0.4 mm、+0.7 mm",
+      "+0.4 mm、+0.1 mm",
+      "+0.7 mm、+0.4 mm"
+    ],
+    "answer": 1,
+    "solution": "兩種量都要以後值扣初始值，而且保持其方向定義。縫寬的差為零點四毫米，沿縫後值正零點四須扣掉負零點三，得到正零點七毫米。位移分量的終值不是本題所問的增量，兩個試驗軸也不能對調。",
+    "explanation": "兩種量都要以後值扣初始值，而且保持其方向定義。縫寬的差為零點四毫米，沿縫後值正零點四須扣掉負零點三，得到正零點七毫米。位移分量的終值不是本題所問的增量，兩個試驗軸也不能對調。",
+    "optionExplanations": [
+      "只讀最後大小，未扣兩個起始值",
+      "正確：法向與沿縫各在自己的有號讀值取時間差",
+      "沿縫漏掉負號所對應的起始位置",
+      "把兩個座標的增量對換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3927",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3927,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜沿縫滑移與法向運動",
+    "question": "預鑄剪力牆兩側各有一個位移標記。本應有一對獨立的基準，檢查卻發現兩組支架都固接在同一片牆。要報沿縫滑移，先做什麼？",
+    "options": [
+      "維持同側支架，以讀值一半作修正",
+      "將同牆兩個讀數相加當作縫滑移",
+      "更正標記與各自牆片的剛性連結",
+      "只改量測單位，不改支架連結"
+    ],
+    "answer": 2,
+    "solution": "相對滑移是接縫兩側牆片的位移差。若兩組支架只跟著同一牆片移動，另一側的位置在量測上沒有被約束到讀數，須先核對並更正標記所代表的牆片，才能確認取得的差值跨越接縫。",
+    "explanation": "相對滑移是接縫兩側牆片的位移差。若兩組支架只跟著同一牆片移動，另一側的位置在量測上沒有被約束到讀數，須先核對並更正標記所代表的牆片，才能確認取得的差值跨越接縫。",
+    "optionExplanations": [
+      "缺少另一牆資料，沒有固定乘數可修正",
+      "同牆求和沒有第二牆片的運動資料",
+      "正確：兩個標記應分屬要比較的各片牆",
+      "單位換算不能改變參考物"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3928",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3928,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜沿縫滑移與法向運動",
+    "question": "假想預鑄牆接縫兩側的量表軸與沿縫方向夾 60°，依題給配置只感測沿縫純滑移的投影，尚無法向變位。此表讀 0.40 mm，真正的沿縫滑移幅值是多少？",
+    "options": [
+      "0.80 mm",
+      "約 0.46 mm",
+      "0.20 mm",
+      "0.40 mm"
+    ],
+    "answer": 0,
+    "solution": "量表軸只讀到沿縫純位移在它的方向上的分量。軸與沿縫方向的夾角六十度，投影是原滑移乘餘弦零點五。因此從表讀取的零點四還原原滑移要除以零點五；若同時有法向變動而未量到，就不能直接用此單一校正。",
+    "explanation": "量表軸只讀到沿縫純位移在它的方向上的分量。軸與沿縫方向的夾角六十度，投影是原滑移乘餘弦零點五。因此從表讀取的零點四還原原滑移要除以零點五；若同時有法向變動而未量到，就不能直接用此單一校正。",
+    "optionExplanations": [
+      "正確：除以已知幾何投影比才能還原原滑移",
+      "將角度從另一軸起算而誤用正弦",
+      "又把讀值乘投影比，將分量縮得更小",
+      "漏掉量測軸與沿縫不重合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3929",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3929,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜沿縫滑移與法向運動",
+    "question": "同一垂直接縫的某一側平衡，教學模型記錄沿縫兩個位置的同向剪力 10、20 kN。它們分別作用在距底部 1、2 m 的位置；若做沿縫合力簡化，這兩力的作用線位在同一垂線上。合力大小為何？",
+    "options": [
+      "10 kN",
+      "50 kN",
+      "40 kN",
+      "30 kN"
+    ],
+    "answer": 3,
+    "solution": "兩力量方向同為沿縫的垂直方向，且作用線位置亦共線。求向量合力時直接加兩個有號分量即可，十加二十得三十千牛頓。兩個施力高度不會把共線的垂直分量變成對底部參考點的不同水平力臂。",
+    "explanation": "兩力量方向同為沿縫的垂直方向，且作用線位置亦共線。求向量合力時直接加兩個有號分量即可，十加二十得三十千牛頓。兩個施力高度不會把共線的垂直分量變成對底部參考點的不同水平力臂。",
+    "optionExplanations": [
+      "將同向力量錯當成相反方向",
+      "將高度各乘力再誤標為總力量",
+      "插入高度數字當成力的加權而改變合力",
+      "正確：同向同軸的力各取幅值相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3930",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3930,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜沿縫滑移與法向運動",
+    "question": "假想預鑄牆接縫剪力計在確認無荷載時仍顯示正值。接續試驗要比較初載入區間的剪力與滑移，資料整理前應先做什麼？",
+    "options": [
+      "從接縫滑移欄位扣相同數字",
+      "用最大載力倒推每一筆零點",
+      "一律把所有小荷載當作零",
+      "核實零點偏值並保留校正記錄"
+    ],
+    "answer": 3,
+    "solution": "無荷載讀值可能來自感測器偏移，也可能有未發現的預壓。確認無外力且基準適當後，才可按校正採用適當的零點修正，並保留原始資料和方法；未查清前，不宜讓圖表看似由零開始而任意移動訊號。",
+    "explanation": "無荷載讀值可能來自感測器偏移，也可能有未發現的預壓。確認無外力且基準適當後，才可按校正採用適當的零點修正，並保留原始資料和方法；未查清前，不宜讓圖表看似由零開始而任意移動訊號。",
+    "optionExplanations": [
+      "滑移與力的單位及通道都不同",
+      "最大載力不能獨立給出偏值",
+      "會抹掉真實的小荷載",
+      "正確：保留零點檢查與改正的可追溯性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3931",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3931,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜多測點資料與內力平衡",
+    "question": "假想三層接縫量測，圖上各層的沿縫位移都以上一層同側標記為基準，依序給 +0.2、+0.4、−0.1 mm。若只求從第一層底至第三層頂、沿同一相對坐標的總差，何值？",
+    "options": [
+      "+0.7 mm",
+      "+0.5 mm",
+      "−0.5 mm",
+      "+0.3 mm"
+    ],
+    "answer": 1,
+    "solution": "因三段各自以相鄰測站為起點，總差可由三段相對變化逐段相加得到。正零點二加正零點四再加負零點一即正零點五。最後的一段方向相反，須保留符號，不能把變化量都據正值合併成另外的累計路徑長度。",
+    "explanation": "因三段各自以相鄰測站為起點，總差可由三段相對變化逐段相加得到。正零點二加正零點四再加負零點一即正零點五。最後的一段方向相反，須保留符號，不能把變化量都據正值合併成另外的累計路徑長度。",
+    "optionExplanations": [
+      "忽略最後一段負向符號",
+      "正確：相鄰兩站增量可串接，用完整有號和",
+      "顛倒最上到最下的相對方向",
+      "漏掉第一段已存在的正向變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3932",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3932,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜多測點資料與內力平衡",
+    "question": "假想兩片預鑄牆由兩高度不同的合力元件傳遞沿縫力。下處 +20 kN、上處 +10 kN。取牆片自由體，若中間另有獨立同向外力 +5 kN，需由另一外部支承沿縫平衡多少有號量？",
+    "options": [
+      "−30 kN",
+      "−35 kN",
+      "−25 kN",
+      "+35 kN"
+    ],
+    "answer": 1,
+    "solution": "自由體所受三項外力在同一沿縫坐標中都為正，合力先加成三十五千牛頓。若沒有其他沿縫作用，支承必提供反方向同大小的力來維持平衡，為負三十五千牛頓。上下位置不同不會免除任何一項的力平衡。",
+    "explanation": "自由體所受三項外力在同一沿縫坐標中都為正，合力先加成三十五千牛頓。若沒有其他沿縫作用，支承必提供反方向同大小的力來維持平衡，為負三十五千牛頓。上下位置不同不會免除任何一項的力平衡。",
+    "optionExplanations": [
+      "漏掉另一個五千牛頓的同向外力",
+      "正確：合計所有沿縫外力後取其相反數",
+      "將題設同向的中段力誤當反向",
+      "支承方向須抵住外力和而不是一起作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3933",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3933,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜多測點資料與內力平衡",
+    "question": "一件連續試牆的接縫上、下兩觀測點分隔 1.5 m，沿縫相對位移 2.4 與 0.9 mm（上、下）。高度向上為正，求沿高度的平均變化率。",
+    "options": [
+      "+2.2 mm/m",
+      "−1.0 mm/m",
+      "+1.0 mm/m",
+      "+1.6 mm/m"
+    ],
+    "answer": 2,
+    "solution": "沿高度由下到上，數值由零點九增加到二點四毫米，差是一點五毫米，分母是測點間距一點五公尺，得每公尺正一毫米。此梯度是兩端差的區間平均，不代表任何中間位置都精確遵循線性變化。",
+    "explanation": "沿高度由下到上，數值由零點九增加到二點四毫米，差是一點五毫米，分母是測點間距一點五公尺，得每公尺正一毫米。此梯度是兩端差的區間平均，不代表任何中間位置都精確遵循線性變化。",
+    "optionExplanations": [
+      "把上下兩個點的讀值相加了",
+      "用相反正向造成記號為負",
+      "正確：以上讀值減下讀值，再除其測站實際間距",
+      "用了上讀值除間距而未扣下讀值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3934",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3934,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜多測點資料與內力平衡",
+    "question": "假想垂直縫的三個等向剪力元件在同一載入時刻各承擔 4、7、9 kN。若要標明最上方元件以外的兩個元件合計占整個接縫轉移力比例，為何？",
+    "options": [
+      "65%",
+      "55%",
+      "45%",
+      "35%"
+    ],
+    "answer": 1,
+    "solution": "三項同向力加總等於二十千牛頓。題問排除最上方九千牛頓後的比例，因此分子是最下與中部四加七共十一。十一除二十是百分之五十五。若直接拿最上方的九作分子，會回答被排除那一件的份額而不是其他兩件。",
+    "explanation": "三項同向力加總等於二十千牛頓。題問排除最上方九千牛頓後的比例，因此分子是最下與中部四加七共十一。十一除二十是百分之五十五。若直接拿最上方的九作分子，會回答被排除那一件的份額而不是其他兩件。",
+    "optionExplanations": [
+      "將最上方與最下方誤當所選的兩件",
+      "正確：先選所求兩元件的合力，再除同一時刻全體",
+      "這是被排除的最上元件占比",
+      "僅保留中央元件，漏掉最下方"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3935",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3935,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜多測點資料與內力平衡",
+    "question": "同一牆組的接縫含多個測定點，僅有牆頂位移一筆。可否呈現「每個高度的局部滑移已量得」？",
+    "options": [
+      "可以；曲線讀值可按樓層數均分作為實測",
+      "不可；因此牆頂位移也不能在報告列出",
+      "可以；牆頂相當於任一水平截面",
+      "不可；牆頂位移不能代替各處滑移"
+    ],
+    "answer": 3,
+    "solution": "牆頂的整體位移可能包含多個區域一起變形，和接縫不同高度的兩板相對滑動不是同一個量。若接縫的局部位移沒有實測，需標注未觀測；依模型計算時另列假設。不能把一個全局讀值平均切分就聲稱已有分布量測。",
+    "explanation": "牆頂的整體位移可能包含多個區域一起變形，和接縫不同高度的兩板相對滑動不是同一個量。若接縫的局部位移沒有實測，需標注未觀測；依模型計算時另列假設。不能把一個全局讀值平均切分就聲稱已有分布量測。",
+    "optionExplanations": [
+      "均分僅是理想化，非資料本身",
+      "原始整牆量測仍有可比性",
+      "單一位置不是整塊牆的等效量具",
+      "正確：整體變位與不同高度局部資料非同一觀測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3936",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3936,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜多測點資料與內力平衡",
+    "question": "同一假想連接段在 1.0 mm 沿縫滑移時，整段荷載達 8 kN；在 2.5 mm 時達 14 kN。只找兩點弦線斜率為何？",
+    "options": [
+      "5.6 kN/mm",
+      "8.0 kN/mm",
+      "9.3 kN/mm",
+      "4.0 kN/mm"
+    ],
+    "answer": 3,
+    "solution": "從兩給定點相減，力差六千牛頓、滑移差一點五毫米。相除得到每毫米四千牛頓。將任一點直接與坐標零點相連，計算的是從原點起的割線而不是題目的兩點區間，因此可能分別得到不同數字。要保留原本的斜率定義。",
+    "explanation": "從兩給定點相減，力差六千牛頓、滑移差一點五毫米。相除得到每毫米四千牛頓。將任一點直接與坐標零點相連，計算的是從原點起的割線而不是題目的兩點區間，因此可能分別得到不同數字。要保留原本的斜率定義。",
+    "optionExplanations": [
+      "末點連原點，未使用前點",
+      "首點連原點，漏掉第二點",
+      "誤把末點的總荷載除區間滑移差",
+      "正確：依題採兩點的力與滑移差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3937",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3937,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜多測點資料與內力平衡",
+    "question": "假想一條豎縫在跨兩層的量測中，底端到樓板線的局部滑移梯度為 +0.6 mm/m、長 2 m；樓板線到頂端梯度為 −0.2 mm/m、長 3 m。如果梯度在各段恆定，頂相對底的滑移變化量多少？",
+    "options": [
+      "+1.8 mm",
+      "+0.6 mm",
+      "+0.4 mm",
+      "−0.6 mm"
+    ],
+    "answer": 1,
+    "solution": "由梯度還原一段的變動，應乘該段長度。第一段得到正一點二毫米，第二段得到負零點六毫米。把兩個相鄰區間的變動沿同一基準加總，得正零點六毫米。兩次梯度不可直接相加當成位移，也不能把不同符號的變動皆取正。",
+    "explanation": "由梯度還原一段的變動，應乘該段長度。第一段得到正一點二毫米，第二段得到負零點六毫米。把兩個相鄰區間的變動沿同一基準加總，得正零點六毫米。兩次梯度不可直接相加當成位移，也不能把不同符號的變動皆取正。",
+    "optionExplanations": [
+      "將後半段負變化取絕對值",
+      "正確：兩段各乘標距，再用帶符號值串接",
+      "直接加梯度，沒有乘各段幾何長度",
+      "沿相反的頂至底方向讀變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3938",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3938,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜多測點資料與內力平衡",
+    "question": "原始試驗中接縫垂直方向和兩片牆相對面外的感測資料都出現。若報告只保留「最大位移」，應補什麼？",
+    "options": [
+      "顯示相同單位即可辨認是何種位移",
+      "把量測方向未知的最大量歸為沿縫量即可",
+      "應交代位移方向、比較位置與相對參考點",
+      "只補最大值發生的報表列數，方向可省"
+    ],
+    "answer": 2,
+    "solution": "任何最大值仍依原先觀測量的定義而有意義。接面豎向相對位移、面外點位移、牆頂絕對位移都可能用毫米，但其受力方向不同。應把極值和軸線、局部位置、參考點一併報告，避免將另一觀測量錯看為接縫剪切滑移。",
+    "explanation": "任何最大值仍依原先觀測量的定義而有意義。接面豎向相對位移、面外點位移、牆頂絕對位移都可能用毫米，但其受力方向不同。應把極值和軸線、局部位置、參考點一併報告，避免將另一觀測量錯看為接縫剪切滑移。",
+    "optionExplanations": [
+      "位置不同仍可使用相同長度單位",
+      "方向未知不可由報告人事後自行指定",
+      "正確：補足辨認極值所屬物理量的幾何資料",
+      "列數不能說明觀測軸或相對點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3939",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3939,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜子組件及整牆證據界線",
+    "question": "假想預鑄牆接縫在梁式子組件中讀到兩片板的相對滑移 0.8 mm。整牆試驗在同一總力時的牆頂變位為 2.5 mm。能否把兩值直接相減，宣告未量部分恰為 1.7 mm？",
+    "options": [
+      "不能，因此兩筆實測資料應都報為零",
+      "能，整牆變形必為該子組件的同一次局部加總",
+      "能，毫米相同且總力相同，便可視為串接",
+      "不能，兩筆資料來自不同試體及不同量測邊界"
+    ],
+    "answer": 3,
+    "solution": "子組件相對滑移與整牆的牆頂變位不僅量測位置不同，還不是同一次試驗的兩部分。除非有經驗證可對應兩試件的幾何、邊界與串接模型，不能將它們直接相減稱為另一測量。應先保留各自的尺度、載入路徑及資料定義。",
+    "explanation": "子組件相對滑移與整牆的牆頂變位不僅量測位置不同，還不是同一次試驗的兩部分。除非有經驗證可對應兩試件的幾何、邊界與串接模型，不能將它們直接相減稱為另一測量。應先保留各自的尺度、載入路徑及資料定義。",
+    "optionExplanations": [
+      "不能互扣也不否定兩邊原始量測",
+      "不同試驗無法直接對應同一次位移組成",
+      "同一總力不保證兩邊運動機制相同",
+      "正確：不同模型及量測位置不等於單一試件可直接扣除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3940",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3940,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜子組件及整牆證據界線",
+    "question": "假想一組獨立接縫試件模型先以三個對照樣本估參數，另用一個完整預鑄牆實驗看全牆荷載與位移。何者最適合評述「驗證」？",
+    "options": [
+      "只要三個小試樣都用過，整牆量測不再有作用",
+      "少一張影像便可否定整牆曲線所有量測結果",
+      "只能對照全牆反應，局部要另驗",
+      "全牆曲線吻合時，可直接代填未測連接單元的力值"
+    ],
+    "answer": 2,
+    "solution": "子組件資料能提供局部模型的依據，額外的整牆試驗可檢查模型有沒有重現已量到的全局反應。但多種局部分布可能產生相近的整體曲線，因此沒有對應局部物理量的實測比較，仍不能宣告每個位置的模型分量均獲驗證。",
+    "explanation": "子組件資料能提供局部模型的依據，額外的整牆試驗可檢查模型有沒有重現已量到的全局反應。但多種局部分布可能產生相近的整體曲線，因此沒有對應局部物理量的實測比較，仍不能宣告每個位置的模型分量均獲驗證。",
+    "optionExplanations": [
+      "局部小樣本不必然覆蓋整牆條件",
+      "缺局部影像不代表已有全局資料錯誤",
+      "正確：整體比對和局部驗證需不同層級資料",
+      "模型預估不可宣稱未量到的局部值是實測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3941",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3941,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜子組件及整牆證據界線",
+    "question": "原始預鑄牆研究中的試片用水平與垂直載重配合，不同的報告另有垂直方向先加載。為何需要保留施力順序？",
+    "options": [
+      "歷程會改變接觸及變形反應",
+      "把兩軸力大小直接算術相加即可代替歷程",
+      "只要最後總大小一致，過程對任一量測都無影響",
+      "載入順序只影響圖表線色，與試驗本質無關"
+    ],
+    "answer": 0,
+    "solution": "先施加的荷載可能先改變接面接觸、滑移或構件形狀，其後再走到同樣的標稱力分量，不表示路徑與試件內在狀態完全一樣。資料要對應到實際施力和讀值時刻，才能合理解讀兩種配置的劃定範圍與可比性。",
+    "explanation": "先施加的荷載可能先改變接面接觸、滑移或構件形狀，其後再走到同樣的標稱力分量，不表示路徑與試件內在狀態完全一樣。資料要對應到實際施力和讀值時刻，才能合理解讀兩種配置的劃定範圍與可比性。",
+    "optionExplanations": [
+      "正確：多軸載入的路徑需要保留作為比較條件",
+      "不同方向不能只相加，更無法復原時間",
+      "末端讀值相等也可能來自不同歷程",
+      "加載順序可以是力學的因子而非圖像資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3942",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3942,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜子組件及整牆證據界線",
+    "question": "兩篇垂直接縫試驗報「平均剪應力 2 MPa」。第一按剪切面總標稱面積 5,000 mm²，第二按真正被採計區 8,000 mm²。用每篇自己的報表面積反推所量總剪力，何者正確？",
+    "options": [
+      "第一與第二均 2 kN",
+      "第一 10 kN、第二 16 kN",
+      "第一與第二均 13 kN",
+      "第一 16 kN、第二 10 kN"
+    ],
+    "answer": 1,
+    "solution": "由報表平均剪應力乘回所採分母，可回到力量。兩兆帕乘五千平方毫米得一萬牛頓，第二篇乘八千平方毫米得一萬六千。相同平均應力可能以不同面積正規化得到，未先確認分母便不宜預期力大小一定一致。",
+    "explanation": "由報表平均剪應力乘回所採分母，可回到力量。兩兆帕乘五千平方毫米得一萬牛頓，第二篇乘八千平方毫米得一萬六千。相同平均應力可能以不同面積正規化得到，未先確認分母便不宜預期力大小一定一致。",
+    "optionExplanations": [
+      "將兆帕直接改成千牛頓，缺少面積",
+      "正確：按每篇自己定義的面積恢復力量",
+      "用平均面積去取代各自的分母",
+      "將兩篇面積與所列順序顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3943",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3943,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜子組件及整牆證據界線",
+    "question": "假想預鑄牆接縫比較兩個模型，在第一、第二已量的試驗點實際的局部滑移分別 0.5、1.0 mm。模型一預測 0.4、1.1，模型二預測 0.7、0.9 mm。若只以兩點絕對誤差和比較，哪組較小？",
+    "options": [
+      "模型一 0.2 mm，低於模型二的 0.3 mm",
+      "模型二 0.1 mm，低於模型一的 0.2 mm",
+      "模型二更小，因其第二點低於實測",
+      "模型一與二都是 0，因正負誤差可互抵"
+    ],
+    "answer": 0,
+    "solution": "模型一兩個點各差零點一毫米，所以絕對誤差和為零點二。模型二第一點差零點二而第二點差零點一，合零點三。題目採絕對誤差，應避免有號正負抵銷後看似不偏，但只靠兩點也不代表模型對所有條件都較準。",
+    "explanation": "模型一兩個點各差零點一毫米，所以絕對誤差和為零點二。模型二第一點差零點二而第二點差零點一，合零點三。題目採絕對誤差，應避免有號正負抵銷後看似不偏，但只靠兩點也不代表模型對所有條件都較準。",
+    "optionExplanations": [
+      "正確：將每個誤差取絕對值後再相加",
+      "漏算第二個模型的一項誤差",
+      "預測點在實測上或下不是比較標準",
+      "以有號和代替絕對誤差，且第二模型也未全抵銷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3944",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3944,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜子組件及整牆證據界線",
+    "question": "比較兩件預鑄牆的接縫試驗時，都給了最高剪力；甲的是設備提前停止時的最大實測值，乙已紀錄到明確的力回落。可否將兩個數字直接當成兩者都已測得的極限進行排名？",
+    "options": [
+      "不可；應交代停止條件和觀測區間",
+      "不可，應刪除兩次全部試驗力資料",
+      "可以，報表寫最大，所以兩者都證實已達極限",
+      "可以，力回落只會使終點資訊一樣不重要"
+    ],
+    "answer": 0,
+    "solution": "測試中最高已記錄的力不一定等於試件的物理峰值，尤其設備提前停機時可能沒有看到其後變化。乙則留有回落的載入部分，可依實驗定義另行描述。合適做法是區分已觀測量和已確認的極限，不進行無共同基準的排名。",
+    "explanation": "測試中最高已記錄的力不一定等於試件的物理峰值，尤其設備提前停機時可能沒有看到其後變化。乙則留有回落的載入部分，可依實驗定義另行描述。合適做法是區分已觀測量和已確認的極限，不進行無共同基準的排名。",
+    "optionExplanations": [
+      "正確：各試件資料截取範圍不同，應如實交代",
+      "有效原始量測仍可保留與註明限制",
+      "最高紀錄值未必為真實極限",
+      "有無回落和停止理由都與判讀有關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3945",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3945,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜子組件及整牆證據界線",
+    "question": "假想牆縫沿高兩段，第一段傳遞的等效剪力增量 8 kN、對應局部滑移增量 0.4 mm；第二段 4 kN、0.2 mm。只按各段增量斜率比較，得到何結論？",
+    "options": [
+      "第一段斜率為第二兩倍，因力差較大",
+      "第二段斜率較大，因其滑移增量比較小",
+      "兩段同為 20 kN/mm，但不代表各自力與滑移都相同",
+      "兩段斜率均為 12 kN/mm，因總力差相加"
+    ],
+    "answer": 2,
+    "solution": "各段的斜率須由自己有效範圍內的兩個增量取比。第一段八除零點四與第二段四除零點二都等於二十千牛頓每毫米。雖然增量斜率相等，二者的實際力差及滑移差仍各自不同，不能以此反推整條曲線相同。",
+    "explanation": "各段的斜率須由自己有效範圍內的兩個增量取比。第一段八除零點四與第二段四除零點二都等於二十千牛頓每毫米。雖然增量斜率相等，二者的實際力差及滑移差仍各自不同，不能以此反推整條曲線相同。",
+    "optionExplanations": [
+      "只有分子較大，分母同時也較大",
+      "獨看分母不能比較兩段的比值",
+      "正確：兩段各自量取增量比後相等",
+      "力量增量合量不是任何一段斜率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3946",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3946,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預鑄牆垂直接縫剪力試驗｜子組件及整牆證據界線",
+    "question": "一份預鑄牆實驗拍到環形連接試件與完整牆樣本。若照片外形看似類似，可以不看實驗配置直接替換測定力值嗎？",
+    "options": [
+      "不能；須先核對邊界與觀測位置",
+      "可以，標準化照片就等同完整量測",
+      "不行，因所有照片沒有任何記錄價值",
+      "可以，環形機構名稱相同就可通用數字"
+    ],
+    "answer": 0,
+    "solution": "照片能協助理解試件外形與部件位置，但不能替代載入邊界、材料資料或有號力量及位移紀錄。相似外觀也可能對應不同的力路及測量尺度。資料可用於圖解構形，若要替換數值還須證明兩個試驗的物理條件確實可比。",
+    "explanation": "照片能協助理解試件外形與部件位置，但不能替代載入邊界、材料資料或有號力量及位移紀錄。相似外觀也可能對應不同的力路及測量尺度。資料可用於圖解構形，若要替換數值還須證明兩個試驗的物理條件確實可比。",
+    "optionExplanations": [
+      "正確：力與位移仍需要可追溯的實驗資料",
+      "照片本身不是力與位移兩項讀數",
+      "照片對定位與試樣辨識仍可能有價值",
+      "部件名稱相同不足以恢復試驗條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "丹麥技術大學原始研究：兩層預鑄鋼筋混凝土剪力牆的足尺試驗",
+        "url": "https://orbit.dtu.dk/files/366572966/1-s2.0-S0141029624010496-main.pdf"
+      },
+      {
+        "title": "Shear Performance of Vertical Joints between Precast Concrete (PC) Wall Panels（作者接縫原始試驗）",
+        "url": "https://koreascience.or.kr/article/JAKO202320748505417.page?lang=en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
