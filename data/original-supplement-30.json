@@ -7430,5 +7430,3929 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5420",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5420,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：安裝時點",
+    "question": "Flannery 室內線條兩款中，一款有可貼接縫帶翼片，另一款沒有。哪份封板工序卡符合其通用說明？",
+    "options": [
+      "有貼帶翼片者封板前裝，無者封板後裝",
+      "兩款皆先封線條再與骨架一併定位",
+      "兩款皆等石膏板接縫批土完成再裝",
+      "有貼帶翼片者封板後裝，無者封板前裝"
+    ],
+    "answer": 3,
+    "solution": "兩種剖面並非只差外觀；可批覆翼片的線條在石膏板安裝後就位，但須事先規劃可容納型材的空間。沒有可貼帶翼片的品項則在封板前裝妥。施工計畫需把型號和封板時點一起列出，不應只憑同為鋁擠型合併。",
+    "explanation": "兩種剖面並非只差外觀；可批覆翼片的線條在石膏板安裝後就位，但須事先規劃可容納型材的空間。沒有可貼帶翼片的品項則在封板前裝妥。施工計畫需把型號和封板時點一起列出，不應只憑同為鋁擠型合併。",
+    "optionExplanations": [
+      "兩種安裝時點顛倒",
+      "沒有依翼片類型區別封板前後",
+      "可批翼片須與後續接縫處理配合",
+      "正確：保留兩種類型的正確前後關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flannery：室內鋁線條安裝與工廠交會件",
+        "url": "https://flannerytrim.com/info/maufacturers-specifications/"
+      },
+      {
+        "title": "Stockton：Flannery DWR 型材及工廠交會／彎曲表單入口",
+        "url": "https://www.stocktonproducts.com/Fdetails.tpl?eqCATEGORYdatarq=Flannery&eqIDNAMEdatarq=DWR"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5421",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5421,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：工廠交會件",
+    "question": "同一條平直裝飾線的兩個十字交點中心相距 94″，每個朝向區間的標準預製支腳從中心伸出 6″。直料兩端直接平接不另留縫，兩交點之間那支直料取多長？",
+    "options": [
+      "82″",
+      "94″",
+      "88″",
+      "106″"
+    ],
+    "answer": 0,
+    "solution": "量測基準是兩交點的中心，並非兩個預製件的端面。朝向區間的兩支預製腳各占六英寸，中心距須扣兩次才是直料兩切端的距離。九十四減十二得八十二英寸，題目沒有要另加斜接或伸縮餘量。",
+    "explanation": "量測基準是兩交點的中心，並非兩個預製件的端面。朝向區間的兩支預製腳各占六英寸，中心距須扣兩次才是直料兩切端的距離。九十四減十二得八十二英寸，題目沒有要另加斜接或伸縮餘量。",
+    "optionExplanations": [
+      "正確：扣除兩端預製件支腳",
+      "把中心距誤認為端面淨距",
+      "只扣其中一端",
+      "將預製腳重複加回量測距離"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flannery：室內鋁線條安裝與工廠交會件",
+        "url": "https://flannerytrim.com/info/maufacturers-specifications/"
+      },
+      {
+        "title": "Stockton：Flannery DWR 型材及工廠交會／彎曲表單入口",
+        "url": "https://www.stocktonproducts.com/Fdetails.tpl?eqCATEGORYdatarq=Flannery&eqIDNAMEdatarq=DWR"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5422",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5422,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：斷面辨識",
+    "question": "Flannery V 形凹縫型號表列 DWV 375-75 的深度 3/8″、寬 3/4″；DWV 625-375 深 5/8″、寬 3/8″；DWV 625-100 深 5/8″、寬 1″。立面要求寬不超過 1/2″、剖面需深 5/8″，哪一送樣合適？",
+    "options": [
+      "三款外觀深度均合適",
+      "DWV 375-75",
+      "DWV 625-100",
+      "DWV 625-375"
+    ],
+    "answer": 3,
+    "solution": "先用剖面深度留下兩款深八分之五英寸的型材，再比較槽口實際寬度。八分之三英寸寬符合不超過半英寸的限制；一英寸寬即使深度正確仍不合。這個選型同時有立面及剖面的兩個約束。",
+    "explanation": "先用剖面深度留下兩款深八分之五英寸的型材，再比較槽口實際寬度。八分之三英寸寬符合不超過半英寸的限制；一英寸寬即使深度正確仍不合。這個選型同時有立面及剖面的兩個約束。",
+    "optionExplanations": [
+      "並非三款深度相同，寬度也需檢查",
+      "深度與寬度都不合",
+      "深度對，但槽口過寬",
+      "正確：深度為八分之五且槽口不寬於一半"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flannery：V 形凹縫型材剖面與規格",
+        "url": "https://flannerytrim.com/wp-content/uploads/2016/04/Flannery-Drywall-V-Reveal-DWV-Product-Sheet-2025.pdf#page=1"
+      },
+      {
+        "title": "Stockton：Flannery DWV 斷面與尺寸表",
+        "url": "https://stocktonproducts.com/Fdetails.tpl?action=search&eqCATEGORYdatarq=Flannery&eqIDNAMEdatarq=DWV"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5423",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5423,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：固定界面",
+    "question": "樣牆補了一條板內 Flannery DWR，剖面看到螺釘都從裝飾槽底朝板後穿過，兩側批覆翼片未固定。依原廠施工圖，哪項應修正？",
+    "options": [
+      "留下原孔並以厚批土遮蓋槽底",
+      "經批覆翼片固定至板與骨架",
+      "改將螺釘孔全部集中槽底中心",
+      "只固定槽口飾面的一側前緣"
+    ],
+    "answer": 1,
+    "solution": "型材的固定翼片與可見的凹槽是不同的構造區。該 DWR 剖面要求透過翼片向石膏板及骨架固定，並將接縫材料放在指定的翼片區。用批土把槽底孔蓋住並未把固定移到正確位置，反而可能改變應呈現的深槽輪廓。",
+    "explanation": "型材的固定翼片與可見的凹槽是不同的構造區。該 DWR 剖面要求透過翼片向石膏板及骨架固定，並將接縫材料放在指定的翼片區。用批土把槽底孔蓋住並未把固定移到正確位置，反而可能改變應呈現的深槽輪廓。",
+    "optionExplanations": [
+      "遮孔無法改正固定路徑",
+      "正確：固定件經原廠指定翼片路徑",
+      "裝飾槽底不是圖示固定部位",
+      "前緣不能當成翼片固定區"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flannery：DWR 線條、接片及端蓋",
+        "url": "https://flannerytrim.com/product/drywall-reveal/"
+      },
+      {
+        "title": "Stockton：Flannery DWR 規格及接片對照",
+        "url": "https://www.stocktonproducts.com/Fdetails.tpl?eqCATEGORYdatarq=Flannery&eqIDNAMEdatarq=DWR"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5424",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5424,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：端點界面",
+    "question": "DWR 裝飾線在室內平牆中途停止，設計要看得見有明確封口的末端，不允許用批土抹成淺坡結束。Flannery 對應配件是？",
+    "options": [
+      "連接凸牆兩面的外陽角件",
+      "平直連接兩段的對準片",
+      "水平與垂直交會的十字件",
+      "可貼帶收面的凹縫端蓋"
+    ],
+    "answer": 3,
+    "solution": "終止點不是直段接續或兩個平面交界，而要有獨立的末端輪廓。原廠為牆面或石膏板天花內部的終點提供可貼帶端蓋，使翼片可配合飾面且槽端清楚封起。局部工法須在放樣時先確認端蓋是否與口寬配合。",
+    "explanation": "終止點不是直段接續或兩個平面交界，而要有獨立的末端輪廓。原廠為牆面或石膏板天花內部的終點提供可貼帶端蓋，使翼片可配合飾面且槽端清楚封起。局部工法須在放樣時先確認端蓋是否與口寬配合。",
+    "optionExplanations": [
+      "陽角件不能處理同平面內的端頭",
+      "直線對準片不能形成封口",
+      "十字件不是單一終止",
+      "正確：業者將此配件用於槽線中途停止"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flannery：DWR 線條、接片及端蓋",
+        "url": "https://flannerytrim.com/product/drywall-reveal/"
+      },
+      {
+        "title": "Stockton：Flannery DWR 規格及接片對照",
+        "url": "https://www.stocktonproducts.com/Fdetails.tpl?eqCATEGORYdatarq=Flannery&eqIDNAMEdatarq=DWR"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5425",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5425,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：異材界面",
+    "question": "門框旁的石膏板終止在另一個同平面飾材，詳圖要求用 Fry Reglet 本系列的單側端界凹縫。依原廠產品用途，優先從哪件核對？",
+    "options": [
+      "牆轉入天花用 W 形線條",
+      "外陽角轉折用雙側角線",
+      "採同平面收邊的 F 型",
+      "板內兩側延續用標準凹線"
+    ],
+    "answer": 2,
+    "solution": "F 形的對應場景是石膏板在同一完成面碰到窗臺、側框或其他收尾材料。一端切合終止條件，另一端處理板面，不能把平面交界畫成天花折角。選型後還應比對翼片與門框位置，不以字母外型作唯一依據。",
+    "explanation": "F 形的對應場景是石膏板在同一完成面碰到窗臺、側框或其他收尾材料。一端切合終止條件，另一端處理板面，不能把平面交界畫成天花折角。選型後還應比對翼片與門框位置，不以字母外型作唯一依據。",
+    "optionExplanations": [
+      "題設沒有牆接天花轉折",
+      "陽角不是異材同平面界面",
+      "正確：適用兩種同平面材料終止相接",
+      "標準板內型針對板間連續分割"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fry Reglet：同平面 F 形端界凹縫",
+        "url": "https://fryreglet.com/f-reveal-drmf/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5426",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5426,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：放樣與保護",
+    "question": "室內線條已固定，將批接縫及噴紋理。以 Flannery 指引作監造查核，接縫帶與暫時遮蔽膠帶在凹槽附近如何區分？",
+    "options": [
+      "兩種帶都只貼在型材後側看不到處",
+      "保留槽緣，施工遮蔽槽口",
+      "接縫帶跨槽永久覆蓋；槽口不遮蔽",
+      "接縫帶放在槽底；批覆翼片先遮住"
+    ],
+    "answer": 1,
+    "solution": "接縫帶服務翼片與板面的飾面接合，不應越過可見槽邊；遮蔽材料則是施工暫時保護可見槽口，避免批土或噴紋理進入。兩者作用與去留不同，不能用永久接縫帶替代保護，更不能把需要處理的翼片一起遮住。",
+    "explanation": "接縫帶服務翼片與板面的飾面接合，不應越過可見槽邊；遮蔽材料則是施工暫時保護可見槽口，避免批土或噴紋理進入。兩者作用與去留不同，不能用永久接縫帶替代保護，更不能把需要處理的翼片一起遮住。",
+    "optionExplanations": [
+      "固定後的暫時保護應在可見槽口",
+      "正確：分清永久接縫區與暫時防污區",
+      "永久封槽違反裝飾輪廓要求",
+      "槽底不是接縫帶位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flannery：室內鋁線條安裝與工廠交會件",
+        "url": "https://flannerytrim.com/info/maufacturers-specifications/"
+      },
+      {
+        "title": "Stockton：Flannery DWR 型材及工廠交會／彎曲表單入口",
+        "url": "https://www.stocktonproducts.com/Fdetails.tpl?eqCATEGORYdatarq=Flannery&eqIDNAMEdatarq=DWR"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5427",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5427,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：角部安裝",
+    "question": "某外凸雙面石膏板轉角，設計要階狀的凹線，不要傳統尖陽角。依 Flannery，哪種型材針對這個接口？",
+    "options": [
+      "單片中段遮蔽膠帶",
+      "搭配直平連接的對準片",
+      "DWR 平牆中段凹縫線條",
+      "DWRW 外角線條"
+    ],
+    "answer": 3,
+    "solution": "外凸角由兩張不同方向的板面相接，須用能在兩個面接到板面且形成階狀外觀的角型材。原廠明定這是 DWRW 的用途；平牆分割型或接片各解決別的接口，即使外露寬度看起來接近也不等於同斷面。",
+    "explanation": "外凸角由兩張不同方向的板面相接，須用能在兩個面接到板面且形成階狀外觀的角型材。原廠明定這是 DWRW 的用途；平牆分割型或接片各解決別的接口，即使外露寬度看起來接近也不等於同斷面。",
+    "optionExplanations": [
+      "膠帶不是完成角部型材",
+      "對準片不提供階狀外觀剖面",
+      "平板中段不同於折角",
+      "正確：原廠明示用於外凸雙面轉角"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flannery：外陽角 DWRW 型材",
+        "url": "https://flannerytrim.com/product/drywall-reveal-corner/"
+      },
+      {
+        "title": "Stockton：Flannery DWRW 型材表",
+        "url": "https://stocktonproducts.com/Fdetails.tpl?action=search&eqCATEGORYdatarq=Flannery&eqIDNAMEdatarq=DWRW"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5428",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5428,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：定位餘量",
+    "question": "指定 Trim-Tex PVC 建築凹縫條，內凹部分外側實測 9/16″，詳圖要求左右板切邊各留原廠示範的 1/16″ 餘量。本案毛開槽淨寬應取？",
+    "options": [
+      "5/8″",
+      "9/16″",
+      "11/16″",
+      "3/4″"
+    ],
+    "answer": 2,
+    "solution": "毛開槽尺寸應將內凹部位的實際外廓與兩側找平餘量相加，而不是使用漂亮的完成露出寬度。九個十六分之一加兩個十六分之一得到十六分之十一。此處的兩側均為題定，不能據此放大其他材質產品公差。",
+    "explanation": "毛開槽尺寸應將內凹部位的實際外廓與兩側找平餘量相加，而不是使用漂亮的完成露出寬度。九個十六分之一加兩個十六分之一得到十六分之十一。此處的兩側均為題定，不能據此放大其他材質產品公差。",
+    "optionExplanations": [
+      "只加一邊的餘量",
+      "完全沒留板邊調整餘量",
+      "正確：加上兩邊各一個十六分之一",
+      "總共多加三個而非兩個十六分之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trim-Tex：建築凹縫條相交與批土示範",
+        "url": "https://www.trim-tex.com/blog/working-with-architectural-reveal-beads"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5429",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5429,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：交會工序",
+    "question": "內裝用 Trim-Tex 建築凹縫條繞柱，與現場標準外陽角護條相接。兩者未裝；以下哪個安排符合製造商示範？",
+    "options": [
+      "先定凹縫條，再裝會接觸的護角條",
+      "兩條全塗飾後，再送到柱面定位",
+      "先完成兩道批土，再裝兩種線條",
+      "先定護角條，再依外角截斷凹縫條"
+    ],
+    "answer": 0,
+    "solution": "這個指定的塑膠凹縫系統要求先安裝凹縫條，再安裝會與它接觸的角條；兩種型材的可批翼片及外露凸緣仍需另做乾試。這不是所有牆板陽角的通則，而是該相交做法中保留整齊接合的先後條件。",
+    "explanation": "這個指定的塑膠凹縫系統要求先安裝凹縫條，再安裝會與它接觸的角條；兩種型材的可批翼片及外露凸緣仍需另做乾試。這不是所有牆板陽角的通則，而是該相交做法中保留整齊接合的先後條件。",
+    "optionExplanations": [
+      "正確：符合指定產品與接觸護角的順序",
+      "裝前全塗佔用批面接口又沒解決先後",
+      "批土不能先於需搭接的兩種翼片",
+      "把原廠說明的先後顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trim-Tex：建築凹縫條相交與批土示範",
+        "url": "https://www.trim-tex.com/blog/working-with-architectural-reveal-beads"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5430",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5430,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：交會工序",
+    "question": "Trim-Tex 指定樣是將板內凹縫接入標準九十度外陽角護條。工場只削掉可見凸緣，擋住試配的兩件批土翼片都未修角。該怎麼改？",
+    "options": [
+      "兩件翼片皆試配四十五度退切",
+      "只再修凹縫條的可見槽底",
+      "把兩件全部翼片切成無翼露槽條",
+      "保留翼片重疊，用批土把凸點抹平"
+    ],
+    "answer": 0,
+    "solution": "這個外陽角示範中，互相抵觸的部位是兩件型材各自的批土翼片，切成四十五度可為交會凸緣讓位。只削外露裝飾槽並不能解除下方翼片頂撞，完全去翼又破壞完成層相接。退切後還須乾試端面及凸緣吻合。",
+    "explanation": "這個外陽角示範中，互相抵觸的部位是兩件型材各自的批土翼片，切成四十五度可為交會凸緣讓位。只削外露裝飾槽並不能解除下方翼片頂撞，完全去翼又破壞完成層相接。退切後還須乾試端面及凸緣吻合。",
+    "optionExplanations": [
+      "正確：原廠指定兩件交會翼片的讓位處理",
+      "修槽底不能消除翼片互撞",
+      "把界面整段去翼超過所需",
+      "重疊凸起的幾何問題仍在"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trim-Tex：建築凹縫條相交與批土示範",
+        "url": "https://www.trim-tex.com/blog/working-with-architectural-reveal-beads"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5431",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5431,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：放樣與保護",
+    "question": "Trim-Tex PVC 樣牆採繩條暫塞槽口防批土。工班計畫第一層放入後留到所有批次乾完再拔。如何安排？",
+    "options": [
+      "只在最後一批批完立刻塞進槽底",
+      "第一批拔除後，後面各批不再保護",
+      "第一批前放入，完工後留作黑槽底",
+      "每一批前放入，該批後抽掉再重複"
+    ],
+    "answer": 3,
+    "solution": "繩條是各批暫時阻止材料進入內凹面的工具，不是完成件配件。示範是在單次批覆後抽出，再隨後續各批重做。若從第一批一直留著，乾層可能把繩與槽口一同包住，亦不再能逐批檢查槽邊。",
+    "explanation": "繩條是各批暫時阻止材料進入內凹面的工具，不是完成件配件。示範是在單次批覆後抽出，再隨後續各批重做。若從第一批一直留著，乾層可能把繩與槽口一同包住，亦不再能逐批檢查槽邊。",
+    "optionExplanations": [
+      "最後才塞不能防止之前材料侵入",
+      "後面批覆同樣有落入槽口的風險",
+      "繩不應留作完成裝飾槽底",
+      "正確：與原廠逐批遮蔽除去方式一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trim-Tex：建築凹縫條相交與批土示範",
+        "url": "https://www.trim-tex.com/blog/working-with-architectural-reveal-beads"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5432",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5432,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：異材界面",
+    "question": "Fry Reglet Snap-In 送樣剖面把壁布切邊停在外露，增設嵌入件卻未碰到切邊。指定用該件處理壁布翹邊時，最應核查什麼？",
+    "options": [
+      "只核嵌入件顏色和壁布一致",
+      "嵌入件外唇實際覆住壁布切邊",
+      "壁布在槽下藏一層而切邊外露",
+      "嵌入件槽底端正但切邊保持外露"
+    ],
+    "answer": 1,
+    "solution": "這款牆面嵌件的功能不只是改變鋁槽顏色，還利用唇邊蓋住壁布末端，降低起翹。即使嵌件在槽內扣合，若唇邊沒有覆到實際的裁切邊，仍未達指定功能；要從已做成的剖面及末端檢驗。",
+    "explanation": "這款牆面嵌件的功能不只是改變鋁槽顏色，還利用唇邊蓋住壁布末端，降低起翹。即使嵌件在槽內扣合，若唇邊沒有覆到實際的裁切邊，仍未達指定功能；要從已做成的剖面及末端檢驗。",
+    "optionExplanations": [
+      "色彩相符不能驗證幾何搭接",
+      "正確：覆切邊是原廠明示的實際作用",
+      "後面另加層仍無法遮住外露邊緣",
+      "嵌進槽內本身不足以覆邊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fry Reglet：Snap-In 嵌件適用範圍與型號對照",
+        "url": "https://fryreglet.com/snap-in-reveal/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5433",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5433,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：組合核對",
+    "question": "本案牆面基底型材標為 DRMF-625-75，另裝 Fry Reglet Snap-In。供應商說按基底而非系列名配對，送件應是哪型號？",
+    "options": [
+      "DRM-SNAP-IN-375",
+      "DRM-SNAP-IN-625",
+      "DRM-SNAP-IN-50",
+      "依任一可裁短的嵌件型號"
+    ],
+    "answer": 1,
+    "solution": "原廠相容表把基底型材號碼對到嵌入件規格；指定的四分之三相關基底列在八分之五嵌件一欄。先依表確定斷面能相容，然後再處理長度及顏色。裁短只改沿長度方向，不能將不合的嵌扣截面改成正確。",
+    "explanation": "原廠相容表把基底型材號碼對到嵌入件規格；指定的四分之三相關基底列在八分之五嵌件一欄。先依表確定斷面能相容，然後再處理長度及顏色。裁短只改沿長度方向，不能將不合的嵌扣截面改成正確。",
+    "optionExplanations": [
+      "較小嵌件不在此基底的配對表內",
+      "正確：規格表直接列為適配型號",
+      "此列不含題示基底編號",
+      "裁切長度不會改變截面咬合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fry Reglet：Snap-In 嵌件適用範圍與型號對照",
+        "url": "https://fryreglet.com/snap-in-reveal/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5434",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5434,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：應用界線",
+    "question": "壁布嵌件 Snap-In 於直牆樣件效果良好，設計變更想原樣移到頭頂石膏板凹槽。依原廠產品頁如何處理？",
+    "options": [
+      "另核天花適用件",
+      "只要天花是同色壁布就可沿用牆件",
+      "換成較短嵌段後視為天花可用",
+      "加密嵌段並保持同型號即可安裝"
+    ],
+    "answer": 0,
+    "solution": "原廠限定此嵌入件應在牆面使用，不應貼用於天花。因此變更牆改天花必須另選有效應用，不能把直牆樣品作為頭頂安裝允許的證據。縮短、分段或改顏色都沒有證明跨越應用界線。",
+    "explanation": "原廠限定此嵌入件應在牆面使用，不應貼用於天花。因此變更牆改天花必須另選有效應用，不能把直牆樣品作為頭頂安裝允許的證據。縮短、分段或改顏色都沒有證明跨越應用界線。",
+    "optionExplanations": [
+      "正確：忠實保留原廠牆面與天花區分",
+      "同飾面材質不能擴展適用面",
+      "縮短不是天花核可依據",
+      "段數增加不能改變使用限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fry Reglet：Snap-In 嵌件適用範圍與型號對照",
+        "url": "https://fryreglet.com/snap-in-reveal/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5435",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5435,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：斷面辨識",
+    "question": "平牆內標準凹縫和走向相同的 V 槽樣板同時進場，圖上要求槽口有斜面視覺，不接受平直方槽。哪種驗法最直接？",
+    "options": [
+      "用磁鐵確認條帶是否吸住",
+      "抽查端面斷面是否有設計斜面",
+      "量成品線條的總長及包裝長度",
+      "核對每件陽極處理顏色的色票"
+    ],
+    "answer": 1,
+    "solution": "原廠的 V 形線條與一般方形凹槽的主要區分是外露剖面的斜面。相同走向、長度與顏色不代表可替代。應將實體端面與已核定局部剖面互相比對，避免被平面圖上兩條同方向的細線誤導。",
+    "explanation": "原廠的 V 形線條與一般方形凹槽的主要區分是外露剖面的斜面。相同走向、長度與顏色不代表可替代。應將實體端面與已核定局部剖面互相比對，避免被平面圖上兩條同方向的細線誤導。",
+    "optionExplanations": [
+      "磁吸情況無法分辨指定形狀",
+      "正確：直接檢驗要區分的可見幾何",
+      "長度與斜面無直接關聯",
+      "顏色不確認斷面是否有斜面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flannery：V 形凹縫型材剖面與規格",
+        "url": "https://flannerytrim.com/wp-content/uploads/2016/04/Flannery-Drywall-V-Reveal-DWV-Product-Sheet-2025.pdf#page=1"
+      },
+      {
+        "title": "Stockton：Flannery DWV 斷面與尺寸表",
+        "url": "https://stocktonproducts.com/Fdetails.tpl?action=search&eqCATEGORYdatarq=Flannery&eqIDNAMEdatarq=DWV"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5436",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5436,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：切配與對準",
+    "question": "走道以兩支 DWR 直料相接，其中一支凹槽左緣比另一支高，料的精切端面已確認無偏。應優先檢驗何處？",
+    "options": [
+      "槽口是否用同色漆填平整段",
+      "直線對準接片是否共同定位兩段",
+      "兩段之間是否另補外陽角護件",
+      "中途端蓋是否先封在其中一段"
+    ],
+    "answer": 1,
+    "solution": "直料平接的視覺品質取決於兩段可見槽緣連續。原廠的直線接片用於同平面接續定位，若兩段有高低錯位應核對是否正確承接兩段及框面定位。封口端蓋或外陽角件不是用來對直平面的手段。",
+    "explanation": "直料平接的視覺品質取決於兩段可見槽緣連續。原廠的直線接片用於同平面接續定位，若兩段有高低錯位應核對是否正確承接兩段及框面定位。封口端蓋或外陽角件不是用來對直平面的手段。",
+    "optionExplanations": [
+      "油漆遮色仍無法修正台階",
+      "正確：直線接片與同平面連續是對應功能",
+      "外陽角件用途是平面轉折",
+      "端蓋會封線而非延續"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flannery：DWR 線條、接片及端蓋",
+        "url": "https://flannerytrim.com/product/drywall-reveal/"
+      },
+      {
+        "title": "Stockton：Flannery DWR 規格及接片對照",
+        "url": "https://www.stocktonproducts.com/Fdetails.tpl?eqCATEGORYdatarq=Flannery&eqIDNAMEdatarq=DWR"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5437",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5437,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：工廠交會件",
+    "question": "指定 Flannery 工廠預製交會件的立面有一條較寬水平線跨過較細直線。承包商說工廠只能同款型材交會，擬把兩線改同寬。哪項審查合理？",
+    "options": [
+      "送異型交會詳圖給原廠確認可製性",
+      "拆去工廠件固定翼片以容納兩型",
+      "改同寬即可，不需更改核定立面",
+      "維持原立面但現場用塗裝代替槽"
+    ],
+    "answer": 0,
+    "solution": "製造商指出預製交會可由相同或不同線條組成，不應因為送件看見常規同型款就擅自改設計。確切組合仍需要詳圖和製造確認，特別是不同寬度及深度的相遇如何收邊，不能反過來保證任意款皆可搭配。",
+    "explanation": "製造商指出預製交會可由相同或不同線條組成，不應因為送件看見常規同型款就擅自改設計。確切組合仍需要詳圖和製造確認，特別是不同寬度及深度的相遇如何收邊，不能反過來保證任意款皆可搭配。",
+    "optionExplanations": [
+      "正確：確認異型製作條件而不是擅改",
+      "切除翼片破壞原本交會件界面",
+      "同寬改變設計且未經確認",
+      "平面塗裝不等同裝飾凹槽"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flannery：室內鋁線條安裝與工廠交會件",
+        "url": "https://flannerytrim.com/info/maufacturers-specifications/"
+      },
+      {
+        "title": "Stockton：Flannery DWR 型材及工廠交會／彎曲表單入口",
+        "url": "https://www.stocktonproducts.com/Fdetails.tpl?eqCATEGORYdatarq=Flannery&eqIDNAMEdatarq=DWR"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5438",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5438,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：曲線送料",
+    "question": "Flannery 曲面線條工廠以十呎料成形，該案按製造商典型每支可用九呎估算。三個獨立弧段長各 8、8、6 呎，每段不得有中接，且不可改形借用餘段。理論至少幾支？",
+    "options": [
+      "四支",
+      "一支",
+      "兩支",
+      "三支"
+    ],
+    "answer": 3,
+    "solution": "每支可用長按九呎而不是原料十呎；三個弧段皆能由一支連續可用段取得，但最短六呎也無法和任何一個八呎弧段同取一支。現場不容許在弧段內增接，不能以累加總長後把短餘料跨段合併計算。",
+    "explanation": "每支可用長按九呎而不是原料十呎；三個弧段皆能由一支連續可用段取得，但最短六呎也無法和任何一個八呎弧段同取一支。現場不容許在弧段內增接，不能以累加總長後把短餘料跨段合併計算。",
+    "optionExplanations": [
+      "三支已能各供一段，不必四支",
+      "單支不足最長兩段且不能分接",
+      "十八呎少於總長，且三段各需連續料",
+      "正確：每支可容納一段，無法兩段共支"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flannery：室內鋁線條安裝與工廠交會件",
+        "url": "https://flannerytrim.com/info/maufacturers-specifications/"
+      },
+      {
+        "title": "Stockton：Flannery DWR 型材及工廠交會／彎曲表單入口",
+        "url": "https://www.stocktonproducts.com/Fdetails.tpl?eqCATEGORYdatarq=Flannery&eqIDNAMEdatarq=DWR"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5439",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5439,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：曲線送料",
+    "question": "同一弧牆之凹縫剖面有性能無關的兩處量測邊，工廠彎曲表單只看到「半徑一個數」且未指定基準。送製前需補哪項才能對應成品？",
+    "options": [
+      "把半徑改成牆施工圖的標準字高",
+      "改寫為弧段總尺與塗色的名稱",
+      "註明半徑基準線和彎向",
+      "再附凹槽最深度和整包運輸重量"
+    ],
+    "answer": 2,
+    "solution": "凹型材近側和遠側不是同一圓弧，寫一個半徑而沒有指到哪個線會使型材成品落在不同幾何控制線上。工廠表單也需內彎、外彎或拱向等方向資訊。應在送審剖面與平面留下同一量測基準供覆核。",
+    "explanation": "凹型材近側和遠側不是同一圓弧，寫一個半徑而沒有指到哪個線會使型材成品落在不同幾何控制線上。工廠表單也需內彎、外彎或拱向等方向資訊。應在送審剖面與平面留下同一量測基準供覆核。",
+    "optionExplanations": [
+      "字高是表記不是產品幾何",
+      "長度與色名不能定半徑的基準和方向",
+      "正確：兩項都是原廠曲料參數",
+      "槽深可能相關但不能辨別指定基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flannery：室內鋁線條安裝與工廠交會件",
+        "url": "https://flannerytrim.com/info/maufacturers-specifications/"
+      },
+      {
+        "title": "Stockton：Flannery DWR 型材及工廠交會／彎曲表單入口",
+        "url": "https://www.stocktonproducts.com/Fdetails.tpl?eqCATEGORYdatarq=Flannery&eqIDNAMEdatarq=DWR"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5440",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5440,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：曲線送料",
+    "question": "凹線預製規則是通常每支可用 9′。一條連續裝飾圓弧半徑 6′，圓心角 90°，本案未核准接頭；設計可向原廠詢另規格。哪項判斷正確？",
+    "options": [
+      "約 6.00′，普通直條可借用",
+      "約 9.42′，常規可用段不足",
+      "約 8.49′，常規可用段剛好",
+      "約 37.70′，需按周長整圈備料"
+    ],
+    "answer": 1,
+    "solution": "線條沿九十度真弧行進，所需長是四分之一圓周，也就是半徑乘圓周率的一半。六乘該係數約九點四二呎，不能以兩端之弦長代替。常規九呎可用段不足，需在核准不增接的前提下另確認可用長度。",
+    "explanation": "線條沿九十度真弧行進，所需長是四分之一圓周，也就是半徑乘圓周率的一半。六乘該係數約九點四二呎，不能以兩端之弦長代替。常規九呎可用段不足，需在核准不增接的前提下另確認可用長度。",
+    "optionExplanations": [
+      "把半徑直接當成四分之一弧長",
+      "正確：真弧超過設計前提的可用長",
+      "此為正弦幾何得出的弦長近似值",
+      "整圈長不是此九十度段的需求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flannery：室內鋁線條安裝與工廠交會件",
+        "url": "https://flannerytrim.com/info/maufacturers-specifications/"
+      },
+      {
+        "title": "Stockton：Flannery DWR 型材及工廠交會／彎曲表單入口",
+        "url": "https://www.stocktonproducts.com/Fdetails.tpl?eqCATEGORYdatarq=Flannery&eqIDNAMEdatarq=DWR"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5441",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5441,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：交會工序",
+    "question": "大型正方格牆採 Flannery Square Panel System 減少多線現場交會。按照原廠示範，第一片定位前應先建立哪一組控制線？",
+    "options": [
+      "只取距牆頂最近的一條水平線",
+      "兩條相互平行的樓層標高線",
+      "任選施工走道的兩條延伸線",
+      "一條水平及一條垂直控制線"
+    ],
+    "answer": 3,
+    "solution": "首片會提供其他方格接續的起點，若只有一條水平線，就不能同時控制初始片在水平方向上的位置以及垂直格線。原廠示範先定一橫一豎，再定位首片，其餘按格序對準及檢查，避免偏移一路積到端部。",
+    "explanation": "首片會提供其他方格接續的起點，若只有一條水平線，就不能同時控制初始片在水平方向上的位置以及垂直格線。原廠示範先定一橫一豎，再定位首片，其餘按格序對準及檢查，避免偏移一路積到端部。",
+    "optionExplanations": [
+      "只約束其中一個方向",
+      "平行線仍缺一個方向的定位",
+      "未指定與設計格方向相符的基準",
+      "正確：用兩個方向定位首片格網起點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flannery：DWR 線條、接片及端蓋",
+        "url": "https://flannerytrim.com/product/drywall-reveal/"
+      },
+      {
+        "title": "Stockton：Flannery DWR 規格及接片對照",
+        "url": "https://www.stocktonproducts.com/Fdetails.tpl?eqCATEGORYdatarq=Flannery&eqIDNAMEdatarq=DWR"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5442",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5442,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：品項查核",
+    "question": "Flannery 的 DWR 50-125 和 DWR 50-25 皆為表內有庫存的半英寸深度。前者要用標準對準片接兩支線條，進料表已勾「有標準片」。應怎麼查？",
+    "options": [
+      "只有 DWR 50-125 隨表供應",
+      "兩款都有，因深度和系列相同",
+      "DWR 50-125 表列不適用，需另核接頭",
+      "兩款都沒有，因寬度小於半英寸"
+    ],
+    "answer": 2,
+    "solution": "庫存與接片可用性是不同的產品欄，即使深度及系列相同，也未必對應同一套接頭。表中八分之一英寸寬的該品號接片標不適用；四分之一英寸寬的對照款確可用。應另核該窄型材的接合安排，而不是默認隨附件。",
+    "explanation": "庫存與接片可用性是不同的產品欄，即使深度及系列相同，也未必對應同一套接頭。表中八分之一英寸寬的該品號接片標不適用；四分之一英寸寬的對照款確可用。應另核該窄型材的接合安排，而不是默認隨附件。",
+    "optionExplanations": [
+      "該窄型號正是標示不適用",
+      "深度相同不能推定附件相同",
+      "正確：按該表讀出窄型號的附件限制",
+      "對照款表明可用，不能一概而論"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flannery：DWR 線條、接片及端蓋",
+        "url": "https://flannerytrim.com/product/drywall-reveal/"
+      },
+      {
+        "title": "Stockton：Flannery DWR 規格及接片對照",
+        "url": "https://www.stocktonproducts.com/Fdetails.tpl?eqCATEGORYdatarq=Flannery&eqIDNAMEdatarq=DWR"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5443",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5443,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：飾面界線",
+    "question": "工程採 Flannery DWR 的原始 Mill Finish 組件，圖定現場有色完成面。進料人見其色澤安全便直接簽終驗。應怎樣修正？",
+    "options": [
+      "將它列為待處理底材，依塗料系統完成",
+      "先加貼保護帶，再把原色當成顏色驗收",
+      "把金屬色等同圖說塗色，免後續工序",
+      "因為是鋁材，直接當作有色陽極成品"
+    ],
+    "answer": 0,
+    "solution": "Mill Finish 是供後續現場底塗和面塗的原始表面，並不是圖定成色。製造商指示先按塗料方要求清潔及處理、採相容底塗再上完成層。進料可核品項與未損狀態，但尚不能簽成色終驗或把原色當陽極。",
+    "explanation": "Mill Finish 是供後續現場底塗和面塗的原始表面，並不是圖定成色。製造商指示先按塗料方要求清潔及處理、採相容底塗再上完成層。進料可核品項與未損狀態，但尚不能簽成色終驗或把原色當陽極。",
+    "optionExplanations": [
+      "正確：依原廠的現場完成面路徑辦理",
+      "保護帶不會產生有色面塗",
+      "實物原色不是已核定成色",
+      "裸鋁狀態不是指定陽極製品"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flannery：室內鋁線條安裝與工廠交會件",
+        "url": "https://flannerytrim.com/info/maufacturers-specifications/"
+      },
+      {
+        "title": "Stockton：Flannery DWR 型材及工廠交會／彎曲表單入口",
+        "url": "https://www.stocktonproducts.com/Fdetails.tpl?eqCATEGORYdatarq=Flannery&eqIDNAMEdatarq=DWR"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5444",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5444,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：組合核對",
+    "question": "需要明確不開通氣孔的 Fry Reglet 板內凹槽，圖定深與寬都是 5/8″。送件卻列 DRM-625-V-625；哪個處置符合原廠表？",
+    "options": [
+      "改非通氣 DRM-50-625 保持寬度",
+      "把開孔在現場補住並沿用 V 型號",
+      "更正為同尺寸的非通氣 DRM-625-625",
+      "因兩個數字都對，保留 V 型號"
+    ],
+    "answer": 2,
+    "solution": "這一列在相同寬度與深度下同時有開孔版與非開孔版，而料號的中段可區分兩者。同尺寸型材並非等於同功能；在已指定不開孔的部位應從非通氣欄取正確料號，不能讓尺寸檢核掩蓋品項錯誤。",
+    "explanation": "這一列在相同寬度與深度下同時有開孔版與非開孔版，而料號的中段可區分兩者。同尺寸型材並非等於同功能；在已指定不開孔的部位應從非通氣欄取正確料號，不能讓尺寸檢核掩蓋品項錯誤。",
+    "optionExplanations": [
+      "寬度對但深度變成半英寸",
+      "現場填孔不等於採購無孔成品",
+      "正確：保留兩個尺寸且符合非通氣欄",
+      "原型號屬有通氣孔列"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fry Reglet：Drywall Reveal 斷面、通氣與供貨註記",
+        "url": "https://fryreglet.com/reveal-molding/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5445",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5445,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：交會工序",
+    "question": "一組 Flannery 工廠接合件到貨，送樣剖面把工廠焊道畫在可見槽底。依其預製接點資料，最該對照哪一點？",
+    "options": [
+      "是否用收面漆把兩件固定在一起",
+      "是否在段內取消翼片全部露焊",
+      "原件斜接後在安裝翼片位置焊接",
+      "原件是否只焊槽底中央露面"
+    ],
+    "answer": 2,
+    "solution": "原廠說明先把交會幾何斜接，再在安裝翼片焊合。外露槽底仍需檢查連續及乾淨，不能把看得到焊道當作品質證明；確認實物端面、焊接位置和送審詳圖一致，比僅從正面外觀猜製法可靠。",
+    "explanation": "原廠說明先把交會幾何斜接，再在安裝翼片焊合。外露槽底仍需檢查連續及乾淨，不能把看得到焊道當作品質證明；確認實物端面、焊接位置和送審詳圖一致，比僅從正面外觀猜製法可靠。",
+    "optionExplanations": [
+      "飾面塗層不是兩件預製接點的接合",
+      "原本正要保留可固定可批覆的翼片",
+      "正確：可批覆的安裝翼片是原廠列的焊接處",
+      "不是製造商指定的外露焊接位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Flannery：DWR 線條、接片及端蓋",
+        "url": "https://flannerytrim.com/product/drywall-reveal/"
+      },
+      {
+        "title": "Stockton：Flannery DWR 規格及接片對照",
+        "url": "https://www.stocktonproducts.com/Fdetails.tpl?eqCATEGORYdatarq=Flannery&eqIDNAMEdatarq=DWR"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5446",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5446,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：尺寸與交期",
+    "question": "Fry Reglet 構造圖選用 DRM-625-600，採購把它當作與普通六吋以下項目相同的常備品項。據尺寸表註怎麼改？",
+    "options": [
+      "這款有星註，另確認最少訂量和交期",
+      "星註只代表外露面粉體顏色不同",
+      "它的六英寸尺寸是常備且無訂量限制",
+      "改填六英寸通氣料號即可消除星註"
+    ],
+    "answer": 0,
+    "solution": "原廠尺寸表的星註指出該款不是常態庫存且有最低訂量與較長交期。同寬的通氣欄也有星註；不能僅憑能列型號就承諾普通交期。施工排程先核料件才能判斷放樣與樣板完成期限。",
+    "explanation": "原廠尺寸表的星註指出該款不是常態庫存且有最低訂量與較長交期。同寬的通氣欄也有星註；不能僅憑能列型號就承諾普通交期。施工排程先核料件才能判斷放樣與樣板完成期限。",
+    "optionExplanations": [
+      "正確：總結星註的實際供貨含義",
+      "星註與粉體顏色無關",
+      "可訂購不等於現貨",
+      "六英寸通氣型同被列為星註"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fry Reglet：Drywall Reveal 斷面、通氣與供貨註記",
+        "url": "https://fryreglet.com/reveal-molding/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5447",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5447,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板裝飾凹縫：牆頂轉折",
+    "question": "樣板施工將 Fry Reglet W 型凹縫條由室內牆頂折角改成牆面中央兩張平板之間，理由是槽寬相同。如何審圖？",
+    "options": [
+      "以接片加密代替轉折剖面差異",
+      "將原折角型材的兩翼夾平便等同中段線條",
+      "回到牆頂原剖面，不以等寬替代",
+      "同槽寬可互換，翻向後直接放在中央"
+    ],
+    "answer": 2,
+    "solution": "W 形型材的原廠用途是牆面與石膏板天花的交界，並非只依外露槽寬選擇。牆面正中兩板分割與立面轉入水平面在剖面上不同；更改前要比較界面位置及翼片方位，不能由同一開口寬度推定通用。",
+    "explanation": "W 形型材的原廠用途是牆面與石膏板天花的交界，並非只依外露槽寬選擇。牆面正中兩板分割與立面轉入水平面在剖面上不同；更改前要比較界面位置及翼片方位，不能由同一開口寬度推定通用。",
+    "optionExplanations": [
+      "接片密度不能改變剖面幾何",
+      "自行夾平會改變核准產品截面",
+      "正確：依原廠使用場景與界面剖面分辨",
+      "等寬只是一個截面參數不是適用證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fry Reglet：牆頂交界 W 型凹縫",
+        "url": "https://fryreglet.com/w-reveal/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4116",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4116,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜窄頻辨識",
+    "question": "海風來時，建築外遮陽金屬面附近出現短暫哨音。整段的 A 加權等效音量與平靜時接近，應加看什麼紀錄才容易辨別哨音是否存在？",
+    "options": [
+      "把測點的背景頻譜等同事件頻譜",
+      "同一時段的月平均用電曲線",
+      "只保留整段積分聲量的單一值",
+      "事件時段的窄頻頻譜或時頻圖"
+    ],
+    "answer": 3,
+    "solution": "短時且集中於小段頻率的哨音，可能在長時間或寬頻整合後不明顯。先以窄頻或時頻資料查看事件中是否有突出窄峰，再與背景時段比較；這能辨認音調特性，但單靠一個窄峰還不能確定發聲的面板。",
+    "explanation": "短時且集中於小段頻率的哨音，可能在長時間或寬頻整合後不明顯。先以窄頻或時頻資料查看事件中是否有突出窄峰，再與背景時段比較；這能辨認音調特性，但單靠一個窄峰還不能確定發聲的面板。",
+    "optionExplanations": [
+      "背景和事件是待比較資料，不能先畫等號",
+      "用電量不提供聲音頻率資訊",
+      "整段單值會失去可能已被平均的窄峰",
+      "正確：保留頻率與時間細節才能看短時窄峰"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IBPSA 原研究：穿孔立面板的風致氣動噪音",
+        "url": "https://publications.ibpsa.org/proceedings/simbuild/2018/papers/simbuild2018_C038.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4117",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4117,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜入射方向矩陣",
+    "question": "同型立面穿孔板在風洞，風正對板面時安靜；實地僅在斜風時遭投訴。實驗程式應如何調整，才能直接檢驗這個差異？",
+    "options": [
+      "維持正入射，只將麥克風朝另一方向",
+      "重做正入射並加長每次的錄音時間",
+      "同時改板厚和孔型以提高量測差異",
+      "保留試體，對照多個入射角與風速"
+    ],
+    "answer": 3,
+    "solution": "氣動音是流場與構件幾何相互作用的結果。風向改變會改變孔口附近流經路徑，正入射無聲不能推到斜風工況；在相同試體及聲學量測條件下掃描風速與角度，較能辨識是否存在特定觸發區。",
+    "explanation": "氣動音是流場與構件幾何相互作用的結果。風向改變會改變孔口附近流經路徑，正入射無聲不能推到斜風工況；在相同試體及聲學量測條件下掃描風速與角度，較能辨識是否存在特定觸發區。",
+    "optionExplanations": [
+      "改聲音的量測方向沒有改變流入方向",
+      "同一風向延長記錄仍漏掉斜風條件",
+      "同時改構件會混入其他變因",
+      "正確：把風速和角度列為工況可以對照實際條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IBPSA 原研究：穿孔立面板的風致氣動噪音",
+        "url": "https://publications.ibpsa.org/proceedings/simbuild/2018/papers/simbuild2018_C038.pdf"
+      },
+      {
+        "title": "加拿大聲學學會原論文：建築穿孔板的風致聲學試驗",
+        "url": "https://awc.caa-aca.ca/index.php/AWC/awc17/paper/viewFile/487/248"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4118",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4118,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜局部流速",
+    "question": "示教風口試片的孔口平均流速模型取 U＝Q/A。假設一段有 0.32 m³/s 流量全部通過總淨開孔面積 0.08 m²。哪個數字與說法相符？",
+    "options": [
+      "4.0 m/s，等於各孔出口的最大瞬時值",
+      "0.0256 m/s，可直接反推戶外平均風速",
+      "4.0 m/s，是題設開孔截面的平均值",
+      "0.25 m/s，是穿孔內各處必同的速度"
+    ],
+    "answer": 2,
+    "solution": "將通過截面的總體積流率除以總開孔面積，得到每秒四公尺。這是對流量與面積的面平均，不表示每一孔的流量相同，也不能直接讀出陣風峰值；真正風況還須評估實體外表面位置與壓差對孔口的作用。",
+    "explanation": "將通過截面的總體積流率除以總開孔面積，得到每秒四公尺。這是對流量與面積的面平均，不表示每一孔的流量相同，也不能直接讀出陣風峰值；真正風況還須評估實體外表面位置與壓差對孔口的作用。",
+    "optionExplanations": [
+      "平均值並不能證明局部最大值",
+      "乘積量綱不等於流速",
+      "正確：依題設分母得到截面的平均流速",
+      "倒置除法且把平均誤當每孔均勻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大聲學學會原論文：建築穿孔板的風致聲學試驗",
+        "url": "https://awc.caa-aca.ca/index.php/AWC/awc17/paper/viewFile/487/248"
+      },
+      {
+        "title": "ENI 辦公大樓個案原研究：可透風雙層外牆的風與氣動聲風險",
+        "url": "https://mdpi-res.com/d_attachment/fluids/fluids-06-00415/article_deploy/fluids-06-00415.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4119",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4119,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜案例外推",
+    "question": "一則商辦案例指出某種穿孔板的風噪只在特定組合出現。另一案雖用同型金屬板，但遮陽方向及樓角位置不同。引用案例時最恰當的說法是什麼？",
+    "options": [
+      "只要樓層高度不同就能排除風噪風險",
+      "只憑材料延展性就能代替聲學與風況資料",
+      "可列為相似風險線索，另查新案的暴露與細部",
+      "同型板材即可確定兩案的音調與分貝相同"
+    ],
+    "answer": 2,
+    "solution": "案例提供的觀察來自它特有的面板、安裝、地點以及風況。即便板型一樣，樓角流動和來風角度仍可不同，所以應將既有現象用作篩檢線索，並以新案的細部與局部流場驗證，不宜直接複製發生機率或噪聲量。",
+    "explanation": "案例提供的觀察來自它特有的面板、安裝、地點以及風況。即便板型一樣，樓角流動和來風角度仍可不同，所以應將既有現象用作篩檢線索，並以新案的細部與局部流場驗證，不宜直接複製發生機率或噪聲量。",
+    "optionExplanations": [
+      "樓層高度差不是充分排除依據",
+      "單一材料機械性質無法代替風聲證據",
+      "正確：有條件地引用案例保留不同工況的影響",
+      "材料相同無法確保氣動邊界相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IBPSA 原研究：穿孔立面板的風致氣動噪音",
+        "url": "https://publications.ibpsa.org/proceedings/simbuild/2018/papers/simbuild2018_C038.pdf"
+      },
+      {
+        "title": "ENI 辦公大樓個案原研究：可透風雙層外牆的風與氣動聲風險",
+        "url": "https://mdpi-res.com/d_attachment/fluids/fluids-06-00415/article_deploy/fluids-06-00415.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4120",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4120,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜頻率追蹤",
+    "question": "陣風事件裡，錄音的突出頻率隨著同步的局部風速升高而上升，但沒有量測面板振動。這組觀察最適合怎麼寫入報告？",
+    "options": [
+      "聲音與風速一起改變，支持風相關機制，仍未排除結構耦合",
+      "風速一變，等效音量必按同一比例增加",
+      "所有外牆面板一定有完全一致的共振頻率",
+      "已證明只能是室內隔牆的單一固定共振"
+    ],
+    "answer": 0,
+    "solution": "頻率對風速的追蹤是檢查流動來源的線索，但只有聲音和局部風速同步，仍不夠判定流動是否直接輻射或透過構件振動發聲。還應尋找空氣聲與面板振動的時頻關聯，勿把觀察的相關關係寫成已證實的唯一機制。",
+    "explanation": "頻率對風速的追蹤是檢查流動來源的線索，但只有聲音和局部風速同步，仍不夠判定流動是否直接輻射或透過構件振動發聲。還應尋找空氣聲與面板振動的時頻關聯，勿把觀察的相關關係寫成已證實的唯一機制。",
+    "optionExplanations": [
+      "正確：相關支持風因素，但不能只靠此分離機制",
+      "音量幅值不是頻率變化的同義指標",
+      "單點變化不代表材料或所有構件特徵一致",
+      "缺乏能唯一指向室內隔牆的證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IBPSA 原研究：穿孔立面板的風致氣動噪音",
+        "url": "https://publications.ibpsa.org/proceedings/simbuild/2018/papers/simbuild2018_C038.pdf"
+      },
+      {
+        "title": "TU Delft 原實驗論文：建築與構造物的風致聲音",
+        "url": "https://repository.tudelft.nl/record/uuid%3Af8a014ad-c255-450e-ae5b-fba5201ae081"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4121",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4121,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜背景機器聲對照",
+    "question": "模型安裝前，風洞麥克風在同一風速就有 312 Hz 音峰；裝上立面樣品後該峰仍幾乎同高。最合理的第一步為何？",
+    "options": [
+      "直接把 312 Hz 從所有其他試驗紀錄刪除",
+      "不再量空風洞，只提高設備轉速使音峰消失",
+      "把 312 Hz 當作試體獨有的風噪證據",
+      "標成可能的設備背景，做同工況重複或來源對照"
+    ],
+    "answer": 3,
+    "solution": "有樣品和無樣品在同一設定出現相近音峰，故音峰至少不能憑安裝後紀錄歸為樣品獨有。可用對照工況檢查風洞馬達、渠道或其他背景成分，並保存原始頻譜，避免從所有樣品資料任意剪除同頻訊號。",
+    "explanation": "有樣品和無樣品在同一設定出現相近音峰，故音峰至少不能憑安裝後紀錄歸為樣品獨有。可用對照工況檢查風洞馬達、渠道或其他背景成分，並保存原始頻譜，避免從所有樣品資料任意剪除同頻訊號。",
+    "optionExplanations": [
+      "樣品也可能有同頻成分，不能一概刪除",
+      "更改風速將改變新的比較工況",
+      "基線已存在同頻內容，歸因尚不足",
+      "正確：應先保留基線並逐條檢查背景來源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大聲學學會原論文：建築穿孔板的風致聲學試驗",
+        "url": "https://awc.caa-aca.ca/index.php/AWC/awc17/paper/viewFile/487/248"
+      },
+      {
+        "title": "TU Delft 原實驗論文：建築與構造物的風致聲音",
+        "url": "https://repository.tudelft.nl/record/uuid%3Af8a014ad-c255-450e-ae5b-fba5201ae081"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4122",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4122,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜聲級能量扣除",
+    "question": "同一頻帶，以不相干且穩定的背景作對照。樣品裝上量得 63 dB，未裝時為 60 dB。按能量相減，樣品單獨的等效聲級約多少？",
+    "options": [
+      "58 dB",
+      "66 dB",
+      "3 dB",
+      "60 dB"
+    ],
+    "answer": 3,
+    "solution": "分貝是對能量比取對數，需先將兩讀值轉回同基準的線性能量來相減，再取對數表示。六十三分貝約是六十分貝的兩倍能量，扣掉一份背景後剩近一份，故約六十分貝；若背景明顯變動或聲源相干，不能沿用題設。",
+    "explanation": "分貝是對能量比取對數，需先將兩讀值轉回同基準的線性能量來相減，再取對數表示。六十三分貝約是六十分貝的兩倍能量，扣掉一份背景後剩近一份，故約六十分貝；若背景明顯變動或聲源相干，不能沿用題設。",
+    "optionExplanations": [
+      "題設能量差近背景能量，不是低兩分貝",
+      "這方向反而把樣品與背景加倍",
+      "直接扣分貝只得到兩讀值的分貝差",
+      "正確：線性能量相減後得到約六十分貝"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大聲學學會原論文：建築穿孔板的風致聲學試驗",
+        "url": "https://awc.caa-aca.ca/index.php/AWC/awc17/paper/viewFile/487/248"
+      },
+      {
+        "title": "IBPSA 原研究：穿孔立面板的風致氣動噪音",
+        "url": "https://publications.ibpsa.org/proceedings/simbuild/2018/papers/simbuild2018_C038.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4123",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4123,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜遮蔽與聲音路徑",
+    "question": "立面外走道能錄到哨音，但隔著局部閉窗，工作面錄音很低。要說明室內與室外差異，哪種判讀有根據？",
+    "options": [
+      "室內讀值低即代表其他窗況也都相同",
+      "外側有風聲但室內暴露尚需看傳聲路徑與窗況",
+      "窗戶關閉意味外側來源沒有發生",
+      "外側出現哨音就能把同一聲級套用到室內"
+    ],
+    "answer": 1,
+    "solution": "聲音在構件附近產生與室內人員暴露是兩個層次。窗扇、玻璃、縫隙及測點相對位置都可影響傳入量；關窗條件下的結果只支持該工況，不排除外部確有發聲，也不能外推到開窗或其他室內位置。",
+    "explanation": "聲音在構件附近產生與室內人員暴露是兩個層次。窗扇、玻璃、縫隙及測點相對位置都可影響傳入量；關窗條件下的結果只支持該工況，不排除外部確有發聲，也不能外推到開窗或其他室內位置。",
+    "optionExplanations": [
+      "量測沒有涵蓋所有窗況",
+      "正確：區分外部發聲及氣密邊界下的傳入",
+      "窗況改變接收條件並不否定外部來源",
+      "室內外聲級受傳播路徑影響不能照搬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IBPSA 原研究：穿孔立面板的風致氣動噪音",
+        "url": "https://publications.ibpsa.org/proceedings/simbuild/2018/papers/simbuild2018_C038.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4124",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4124,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜方向與速度共現",
+    "question": "某風向占觀測年度時間 25%；在該風向內，20% 的時間風速落入樣件的音調觸發區。只算此方向和速度同時成立的比例，答案為何？",
+    "options": [
+      "20%",
+      "5%",
+      "80%",
+      "45%"
+    ],
+    "answer": 1,
+    "solution": "題目給的是風向的邊際比例，以及風速在指定風向內的條件比例。把全年的四分之一再乘該子集合的五分之一，得到全年的百分之五。這表示風條件同時成立的時間占比，不等於實際一定發聲的時間或住戶受影響時間。",
+    "explanation": "題目給的是風向的邊際比例，以及風速在指定風向內的條件比例。把全年的四分之一再乘該子集合的五分之一，得到全年的百分之五。這表示風條件同時成立的時間占比，不等於實際一定發聲的時間或住戶受影響時間。",
+    "optionExplanations": [
+      "只報方向子集合內比例而非全年",
+      "正確：依條件比例乘方向比例，結果百分之五",
+      "沒有用到風向的時數權重",
+      "把條件比例與邊際比例相加不適用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ENI 辦公大樓個案原研究：可透風雙層外牆的風與氣動聲風險",
+        "url": "https://mdpi-res.com/d_attachment/fluids/fluids-06-00415/article_deploy/fluids-06-00415.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4125",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4125,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜觸發時間統計",
+    "question": "試驗紀錄以每格 10 分鐘統計。甲共有 8 格落在觸發風況，但其中只有 3 格同時辨認出音峰。若問已被聲學資料確認有峰的總時間格是多少？",
+    "options": [
+      "80 分鐘，因能觸發的時段均計有峰",
+      "30 分鐘，按三個已確認的時間格",
+      "不能列任何時間格，只能列最高分貝",
+      "50 分鐘，為風況格減音峰格"
+    ],
+    "answer": 1,
+    "solution": "觸發風況為候選時段，音峰提供另一層觀察。在指定八格中只有三格同時具聲學證據，故有峰的時間格合計三十分鐘；這只說明計數的時間格，無法表示哨音連續足足三十分鐘，也不包括無資料時段。",
+    "explanation": "觸發風況為候選時段，音峰提供另一層觀察。在指定八格中只有三格同時具聲學證據，故有峰的時間格合計三十分鐘；這只說明計數的時間格，無法表示哨音連續足足三十分鐘，也不包括無資料時段。",
+    "optionExplanations": [
+      "候選工況不等同已觀察發聲",
+      "正確：三格各十分鐘，分開說明時間解析度",
+      "題目已知各格有無峰，可算計數時段",
+      "五格是沒有辨認出峰的候選時段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ENI 辦公大樓個案原研究：可透風雙層外牆的風與氣動聲風險",
+        "url": "https://mdpi-res.com/d_attachment/fluids/fluids-06-00415/article_deploy/fluids-06-00415.pdf"
+      },
+      {
+        "title": "IBPSA 原研究：穿孔立面板的風致氣動噪音",
+        "url": "https://publications.ibpsa.org/proceedings/simbuild/2018/papers/simbuild2018_C038.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4126",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4126,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜定位證據",
+    "question": "住戶同時指認兩道相鄰金屬飾條。單支麥克風在室內量到一個穩定窄峰。哪組補充資料更能區分兩者為聲源或反射面？",
+    "options": [
+      "把兩道飾條依總長度直接分配聲壓",
+      "只換高一級的錄音位元深度，不移動測點",
+      "同一事件的多點聲場，並做候選構件對照",
+      "同址的室內地坪顏色與反射率型錄"
+    ],
+    "answer": 2,
+    "solution": "單一接收點量到的聲音包含可能的反射與多個來源疊加，不能唯一追溯到某一飾條。同步多點資料配合構件與工況對照，可以逐步檢查聲源位置；若定位方法的解析度不足，還須在報告中保留不能區分的可能性。",
+    "explanation": "單一接收點量到的聲音包含可能的反射與多個來源疊加，不能唯一追溯到某一飾條。同步多點資料配合構件與工況對照，可以逐步檢查聲源位置；若定位方法的解析度不足，還須在報告中保留不能區分的可能性。",
+    "optionExplanations": [
+      "飾條長度不提供聲壓分配規則",
+      "錄音位元深度增加不會新增空間測點",
+      "正確：空間資料與構件對照有助區分來源和反射",
+      "材料資料並非此次風鳴的空間證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft 原實驗論文：建築與構造物的風致聲音",
+        "url": "https://repository.tudelft.nl/record/uuid%3Af8a014ad-c255-450e-ae5b-fba5201ae081"
+      },
+      {
+        "title": "IBPSA 原研究：穿孔立面板的風致氣動噪音",
+        "url": "https://publications.ibpsa.org/proceedings/simbuild/2018/papers/simbuild2018_C038.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4127",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4127,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜流場與振動並測",
+    "question": "開孔立面樣板在某試驗點有聲學窄峰。欲釐清是構件振動帶動發聲，還是流動本身有突出的聲音，較直接的新增證據為何？",
+    "options": [
+      "只問受試者聽到音色偏尖或偏沉",
+      "把所有訊號換成每小時平均值",
+      "換用結構更重的試體但不記錄風況",
+      "同步量局部流場、振動、聲音"
+    ],
+    "answer": 3,
+    "solution": "氣動直接聲和由板件振動再輻射的聲音都可能出現在相近的頻率。把流動、構件振動與聲音在同一時基量下，可比較其出現時序與頻率，並配合對照試驗釐清；但相同頻率本身仍不能證明單一因果方向。",
+    "explanation": "氣動直接聲和由板件振動再輻射的聲音都可能出現在相近的頻率。把流動、構件振動與聲音在同一時基量下，可比較其出現時序與頻率，並配合對照試驗釐清；但相同頻率本身仍不能證明單一因果方向。",
+    "optionExplanations": [
+      "聽感資訊不能直接指出耦合方式",
+      "過度平均會捨棄瞬態頻率與對時資訊",
+      "更換試體且漏記風況會混入變因",
+      "正確：同步測量提供可辨識訊號如何變動的資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft 原實驗論文：建築與構造物的風致聲音",
+        "url": "https://repository.tudelft.nl/record/uuid%3Af8a014ad-c255-450e-ae5b-fba5201ae081"
+      },
+      {
+        "title": "加拿大聲學學會原論文：建築穿孔板的風致聲學試驗",
+        "url": "https://awc.caa-aca.ca/index.php/AWC/awc17/paper/viewFile/487/248"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4128",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4128,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜現地並發干擾",
+    "question": "現場窄頻聲通常在斜風下出現，但同幾天屋頂設備恰好也啟停頻繁。哪種觀測安排最能分開兩種影響？",
+    "options": [
+      "對時記錄風、設備與音訊",
+      "只比較不同月份的平均溫度或租用率",
+      "一律將每次設備啟動標成該聲的唯一原因",
+      "有風吹時只記風速，不記是否開設備"
+    ],
+    "answer": 0,
+    "solution": "風與設備啟停可以剛好同時發生，若只記其中一條條件就難以辨認共變。應在相同時基下標明兩者與錄音，找有風但設備關，以及風弱而設備運轉等可對照段落，再分析相關的音峰，不先宣布唯一聲源。",
+    "explanation": "風與設備啟停可以剛好同時發生，若只記其中一條條件就難以辨認共變。應在相同時基下標明兩者與錄音，找有風但設備關，以及風弱而設備運轉等可對照段落，再分析相關的音峰，不先宣布唯一聲源。",
+    "optionExplanations": [
+      "正確：完整同步紀錄提供分組和排除共變的依據",
+      "月統計不足以比對短暫發聲事件",
+      "同時出現並非唯一因果證據",
+      "遺漏設備狀態會保留原有的混淆"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IBPSA 原研究：穿孔立面板的風致氣動噪音",
+        "url": "https://publications.ibpsa.org/proceedings/simbuild/2018/papers/simbuild2018_C038.pdf"
+      },
+      {
+        "title": "TU Delft 原實驗論文：建築與構造物的風致聲音",
+        "url": "https://repository.tudelft.nl/record/uuid%3Af8a014ad-c255-450e-ae5b-fba5201ae081"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4129",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4129,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜相同開孔率界線",
+    "question": "兩款金屬屏板開孔率相同，一款為圓孔，另一款為細縫，孔壁厚度也不同。沒有風噪試驗的情況下，能否認為氣動音相同？",
+    "options": [
+      "相同，因孔壁厚度只影響板自重",
+      "不同，所以可依開孔率直接算出分貝差",
+      "不能，孔形和孔邊條件會影響發聲",
+      "相同，因總開孔面積相同已定義孔口流動"
+    ],
+    "answer": 2,
+    "solution": "開孔率只是面積比，不會把孔口尺度、邊緣、板厚與風向的效應納入。即便兩試體總開口一樣，單孔的流動分離及互相干擾仍可不同，因此不能由比例等同推出聲級或頻譜相同，需對照細部及同工況的證據。",
+    "explanation": "開孔率只是面積比，不會把孔口尺度、邊緣、板厚與風向的效應納入。即便兩試體總開口一樣，單孔的流動分離及互相干擾仍可不同，因此不能由比例等同推出聲級或頻譜相同，需對照細部及同工況的證據。",
+    "optionExplanations": [
+      "板厚同時可能改變流經孔道的條件",
+      "知道開孔率本身並不足以求聲級差",
+      "正確：幾何細部與流動條件仍須考量",
+      "面積比沒有描述個別孔口周邊流動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大聲學學會原論文：建築穿孔板的風致聲學試驗",
+        "url": "https://awc.caa-aca.ca/index.php/AWC/awc17/paper/viewFile/487/248"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4130",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4130,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜頻率解析度",
+    "question": "某風洞用固定時間窗做基本頻譜，教學近似頻率格距 Δf＝1/T。單窗從 0.25 s 改為 1.00 s，格距依序如何變化？",
+    "options": [
+      "4 Hz 到 1 Hz",
+      "1 Hz 到 4 Hz",
+      "0.25 Hz 到 1 Hz",
+      "4 Hz 到 0.25 Hz"
+    ],
+    "answer": 0,
+    "solution": "將兩種窗長分別取倒數得到四赫茲及一赫茲，較長窗的頻率格較密。但較細的格距不代表所有近頻成分必可分開，窗函數、訊噪比與音峰是否在窗口內穩定仍會影響判讀，也會犧牲某些短事件的時間定位。",
+    "explanation": "將兩種窗長分別取倒數得到四赫茲及一赫茲，較長窗的頻率格較密。但較細的格距不代表所有近頻成分必可分開，窗函數、訊噪比與音峰是否在窗口內穩定仍會影響判讀，也會犧牲某些短事件的時間定位。",
+    "optionExplanations": [
+      "正確：各取時間秒數的倒數求得正確格距",
+      "較長窗口應縮小頻率格距而不是放大",
+      "把時間本身誤當作頻率格距",
+      "一秒的倒數是一赫茲"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft 原實驗論文：建築與構造物的風致聲音",
+        "url": "https://repository.tudelft.nl/record/uuid%3Af8a014ad-c255-450e-ae5b-fba5201ae081"
+      },
+      {
+        "title": "IBPSA 原研究：穿孔立面板的風致氣動噪音",
+        "url": "https://publications.ibpsa.org/proceedings/simbuild/2018/papers/simbuild2018_C038.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4131",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4131,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜改造配對驗證",
+    "question": "樣板只調整了孔口收邊，第二次量測恰好使用不同風速與不同角度，哨音未出現。報告最妥當的階段結論是什麼？",
+    "options": [
+      "新版已證明在全年所有風向都沒有音調",
+      "只能寫本次新工況未觀察到，需同工況對照",
+      "新版已證明只影響隔音而不影響發聲",
+      "不必再驗證，因設計變更之前已錄到聲音"
+    ],
+    "answer": 1,
+    "solution": "聲音可能對風速及入射方向敏感，所以兩次的差別不只一個構件變因。後次未聽見只能說在後次測試條件下沒有觀察到，無法單獨歸因於收邊；應以相同風速角度做配對，再確認較完整的工況範圍。",
+    "explanation": "聲音可能對風速及入射方向敏感，所以兩次的差別不只一個構件變因。後次未聽見只能說在後次測試條件下沒有觀察到，無法單獨歸因於收邊；應以相同風速角度做配對，再確認較完整的工況範圍。",
+    "optionExplanations": [
+      "有限工況不能推定全年全方向均安靜",
+      "正確：先描述觀測並要求控制變項的對照試驗",
+      "未測聲音透射量，無隔音效果的證據",
+      "首次有聲並不能驗證第二次變更的效果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大聲學學會原論文：建築穿孔板的風致聲學試驗",
+        "url": "https://awc.caa-aca.ca/index.php/AWC/awc17/paper/viewFile/487/248"
+      },
+      {
+        "title": "IBPSA 原研究：穿孔立面板的風致氣動噪音",
+        "url": "https://publications.ibpsa.org/proceedings/simbuild/2018/papers/simbuild2018_C038.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4132",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4132,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜監測點代表性",
+    "question": "取自鄰近氣象站的十分鐘平均風速與高層轉角錄音對不上。若要分析實際觸發條件，應先增加什麼證據？",
+    "options": [
+      "增設面板近處的同步風況紀錄",
+      "把高樓轉角讀值固定等同氣象站的平均值",
+      "只用室內空調設定值補齊各段風速",
+      "站點更久的歷年年雨量表"
+    ],
+    "answer": 0,
+    "solution": "同一區域的氣象站風速可描述地區背景，但高層轉角附近的面板會受到建築幾何導流、遮擋及陣風等作用。為判讀短時風鳴，至少需要與錄音對時且具代表性的局部風況，或經現地驗證可以映射到當地的資料。",
+    "explanation": "同一區域的氣象站風速可描述地區背景，但高層轉角附近的面板會受到建築幾何導流、遮擋及陣風等作用。為判讀短時風鳴，至少需要與錄音對時且具代表性的局部風況，或經現地驗證可以映射到當地的資料。",
+    "optionExplanations": [
+      "正確：局部與對時資料才適合比較聲音觸發",
+      "不同位置的暴露不容許直接畫等號",
+      "空調設定值不是外部立面流場資料",
+      "雨量多年統計不提供該時段局部風況"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ENI 辦公大樓個案原研究：可透風雙層外牆的風與氣動聲風險",
+        "url": "https://mdpi-res.com/d_attachment/fluids/fluids-06-00415/article_deploy/fluids-06-00415.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4133",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4133,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜音調凸出量",
+    "question": "內部篩檢只用「同一頻帶峰值與鄰頻帶基線的讀值差」作音調凸出指標。題設峰為 57 dB，鄰帶基線 49 dB。如何報告？",
+    "options": [
+      "約 56 dB，是以兩帶聲能相減的聲源量",
+      "8 dB，且為題設定義的凸出量",
+      "106 dB，為兩帶數值總和",
+      "1.16 dB，為峰值與鄰帶比值"
+    ],
+    "answer": 1,
+    "solution": "這一題明訂用兩個已換成分貝的頻譜讀值直接作差，因此五十七減四十九是八分貝。此指標只是題定的窄峰對鄰近基線差，不是做兩個獨立聲源的能量扣除，也不宜宣稱已按某種正式音調評定程序。",
+    "explanation": "這一題明訂用兩個已換成分貝的頻譜讀值直接作差，因此五十七減四十九是八分貝。此指標只是題定的窄峰對鄰近基線差，不是做兩個獨立聲源的能量扣除，也不宜宣稱已按某種正式音調評定程序。",
+    "optionExplanations": [
+      "題目不採獨立聲源能量相減",
+      "正確：與題目定義一致，不擴大為聲源量",
+      "分貝數字直接相加沒有對應題目指標",
+      "分貝值的算術比不是所定義的差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IBPSA 原研究：穿孔立面板的風致氣動噪音",
+        "url": "https://publications.ibpsa.org/proceedings/simbuild/2018/papers/simbuild2018_C038.pdf"
+      },
+      {
+        "title": "TU Delft 原實驗論文：建築與構造物的風致聲音",
+        "url": "https://repository.tudelft.nl/record/uuid%3Af8a014ad-c255-450e-ae5b-fba5201ae081"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4134",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4134,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜可比錄音幾何",
+    "question": "同一立面樣件兩次風洞試驗麥克風位置不同，第二次音峰低了 5 dB。欲比對樣件的發聲是否降低，先查哪個條件？",
+    "options": [
+      "兩次收音位置、朝向及周圍反射條件",
+      "只確認兩次錄影檔畫質和時間相等",
+      "用試驗室天花高度直接將兩次讀值等化",
+      "只查麥克風是否同一商標而不確認擺位"
+    ],
+    "answer": 0,
+    "solution": "麥克風位置改變會讓量得的聲壓受距離、輻射方向和反射場影響，讀值差未必代表樣件本身發聲減少。先確認兩次量測幾何可比或取得有據的傳播修正，再查風速、風向及樣品的重複性，較能避免把位置差算成改善。",
+    "explanation": "麥克風位置改變會讓量得的聲壓受距離、輻射方向和反射場影響，讀值差未必代表樣件本身發聲減少。先確認兩次量測幾何可比或取得有據的傳播修正，再查風速、風向及樣品的重複性，較能避免把位置差算成改善。",
+    "optionExplanations": [
+      "正確：位置與朝向、反射可造成可觀的量測差",
+      "影片畫質不是聲壓量測幾何的資料",
+      "單一室高無法等化不同聲場位置",
+      "相同品牌儀器不能抵銷位置改變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TU Delft 原實驗論文：建築與構造物的風致聲音",
+        "url": "https://repository.tudelft.nl/record/uuid%3Af8a014ad-c255-450e-ae5b-fba5201ae081"
+      },
+      {
+        "title": "加拿大聲學學會原論文：建築穿孔板的風致聲學試驗",
+        "url": "https://awc.caa-aca.ca/index.php/AWC/awc17/paper/viewFile/487/248"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4135",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4135,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "立面風致氣動噪音｜無聲測試的適用範圍",
+    "question": "外屏板報告只在乾燥、三個送風角度的條件下沒有窄峰。合宜的設計會議摘要應寫什麼？",
+    "options": [
+      "沒有聲峰即可認定整個立面完全隔音",
+      "現場遇到任何濕度及風斜角時均可免複核",
+      "未發現窄峰限於本次所測條件，未測工況仍待查",
+      "乾燥工況可代表帶雨陣風，因測的是金屬板"
+    ],
+    "answer": 2,
+    "solution": "陰性試驗有明確適用範圍，表示在所列的送風與試體狀態未觀察到該現象。原型的風向、速度域或表面狀態沒有覆蓋時，不能視為已被排除；同樣，檢查氣動發聲不是量測立面的整體隔音能力。",
+    "explanation": "陰性試驗有明確適用範圍，表示在所列的送風與試體狀態未觀察到該現象。原型的風向、速度域或表面狀態沒有覆蓋時，不能視為已被排除；同樣，檢查氣動發聲不是量測立面的整體隔音能力。",
+    "optionExplanations": [
+      "無氣動聲峰與構件隔音是不同性能",
+      "未量到其他風角與濕態工況",
+      "正確：忠實表達觀測邊界並保留未測情況",
+      "同一材質不使測試工況自動等效"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大聲學學會原論文：建築穿孔板的風致聲學試驗",
+        "url": "https://awc.caa-aca.ca/index.php/AWC/awc17/paper/viewFile/487/248"
+      },
+      {
+        "title": "IBPSA 原研究：穿孔立面板的風致氣動噪音",
+        "url": "https://publications.ibpsa.org/proceedings/simbuild/2018/papers/simbuild2018_C038.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5338",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5338,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜主財產卡與附屬設備",
+    "question": "臺中市有建物與附有的設備需依規登錄，主財產卡欄位不足。依產籍管理作業要點第3點，何者正確？",
+    "options": [
+      "只登錄主體，附屬設備另以空號處理不入帳",
+      "以主體設卡，登錄設備並在欄位不足時加設輔助卡",
+      "一律以各組成設備自行命名工程項目，主體不設卡",
+      "只要附屬設備數量多就混合成無明細的總額卡"
+    ],
+    "answer": 1,
+    "solution": "第3點的一物一卡有組成財產的具體規則，有多種組成或附有設備時用組成或主體財產設卡，將其組成和設備登入，欄位不足得加輔助卡。不能因主體已有資產卡，就跳過有關附屬設備的可追蹤紀錄。",
+    "explanation": "第3點的一物一卡有組成財產的具體規則，有多種組成或附有設備時用組成或主體財產設卡，將其組成和設備登入，欄位不足得加輔助卡。不能因主體已有資產卡，就跳過有關附屬設備的可追蹤紀錄。",
+    "optionExplanations": [
+      "附屬財產仍應載明。",
+      "正確：保留主體卡、附屬明細及輔助欄位。",
+      "工程名稱不取代主體設卡。",
+      "可設輔助卡，非取消細項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5339",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5339,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜已建電子帳卡的替代",
+    "question": "臺中市機關已有依規建檔的財產電子帳卡，另有相同內容的列印版本。僅依第3點第三項，是否一律仍要另手抄紙本帳卡？",
+    "options": [
+      "電子帳卡可替代，不過只能保留金額與名稱兩欄",
+      "電子資料只能作備品清冊，不得替代財產帳卡",
+      "已電子建檔的得使用電子檔或其列印資料替代",
+      "僅財產卡可電子保存，明細分類帳一律手抄"
+    ],
+    "answer": 2,
+    "solution": "第3點在設置財產卡與明細分類帳之外，明定已建立電子資料檔案的帳卡可以電子檔或其列印資料替代。媒介改變不代表減免登載項目或真實性要求，也不是說電子帳卡只能服務某一種資產。",
+    "explanation": "第3點在設置財產卡與明細分類帳之外，明定已建立電子資料檔案的帳卡可以電子檔或其列印資料替代。媒介改變不代表減免登載項目或真實性要求，也不是說電子帳卡只能服務某一種資產。",
+    "optionExplanations": [
+      "替代媒介不表示可刪除欄位。",
+      "明文允許已建電子檔的帳卡使用。",
+      "正確：電子檔或列印資料都可作替代。",
+      "規定未限定只有財產卡可用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5340",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5340,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜分類表無對應編號",
+    "question": "某臺中公有建築專用配件需立產籍，承辦找不到完全相符的財物標準分類編號。依第4點應如何登錄？",
+    "options": [
+      "直接仿鄰近機關自行造一組無需說明的編號",
+      "改用承攬契約編號，且不記實際資產名義",
+      "先不列產籍，等中央另發新碼",
+      "按性質或年限相似分類，並於財產卡註明實情"
+    ],
+    "answer": 3,
+    "solution": "第4點先以行政院訂頒的財物標準分類處理財產編號、名稱、單位及年限。在找不到相符編號時，由管理機關衡酌性質或年限相近的財產編號辦理，並在卡上註明實際情形，不須因無專用名稱而暫緩資產登記。",
+    "explanation": "第4點先以行政院訂頒的財物標準分類處理財產編號、名稱、單位及年限。在找不到相符編號時，由管理機關衡酌性質或年限相近的財產編號辦理，並在卡上註明實際情形，不須因無專用名稱而暫緩資產登記。",
+    "optionExplanations": [
+      "不能自行創碼又不交代分類。",
+      "契約編號不是財產分類。",
+      "有相近編號途徑，不須等待新碼。",
+      "正確：相似分類與實際情形註記都符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5341",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5341,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜有價取得土地的列帳",
+    "question": "臺中市某地以有償撥用取得，取得價九百萬元，當期申報地價六百萬元，非事業用財產。依第6點何者正確？",
+    "options": [
+      "不適用土地計價，先以零元登載",
+      "按取得價格九百萬元列帳",
+      "只按申報地價六百萬元列帳",
+      "以二者平均七百五十萬元列帳"
+    ],
+    "answer": 1,
+    "solution": "第6點土地一般按當期申報地價，但價購、徵收或有償撥用等有償取得的情形，明定依取得價格。本例已知有償撥用價額九百萬，應走特則，不因申報地價也可查到就混合計算或採一般值替代。",
+    "explanation": "第6點土地一般按當期申報地價，但價購、徵收或有償撥用等有償取得的情形，明定依取得價格。本例已知有償撥用價額九百萬，應走特則，不因申報地價也可查到就混合計算或採一般值替代。",
+    "optionExplanations": [
+      "明有取得價格，不應先列零。",
+      "正確：有償撥用適用取得價格口徑。",
+      "漏掉有償撥用的特別規定。",
+      "未規定對兩種基數取平均。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5342",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5342,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜房屋原價不詳的次序",
+    "question": "臺中管理機關接手一棟非事業用市有建物，查無建築支出和取得原價，但已有稅捐機關評定的當期現值。依第6點應用何種登帳值？",
+    "options": [
+      "使用同基地土地申報地價直接當成房屋值",
+      "不用公部門評定值，直接由機關自行估定",
+      "使用稅捐機關當期評定現值",
+      "照管理機關最近新建案的單價估一個折舊後價額"
+    ],
+    "answer": 2,
+    "solution": "第6點對房屋建築及設備，先按原建築支出或購入原價列帳。兩者無法查明時順承稅捐機關當期評定現值，無評定現值再由管理機關估定。題目已取得評定現值，尚不必跳到自行估定這個補充順位。",
+    "explanation": "第6點對房屋建築及設備，先按原建築支出或購入原價列帳。兩者無法查明時順承稅捐機關當期評定現值，無評定現值再由管理機關估定。題目已取得評定現值，尚不必跳到自行估定這個補充順位。",
+    "optionExplanations": [
+      "土地價值非房屋部分的替代依據。",
+      "自行估定須欠缺評定現值，題中並不欠缺。",
+      "正確：正是原價不可查時的次序。",
+      "有正式評定資料不宜以別案估值替代。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5343",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5343,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜受贈資產無憑證",
+    "question": "臺中某管理機關收到一批無事業用途的建築展示設備捐贈，贈與人未提供價值資料，市面有可比品。依第6點如何處理？",
+    "options": [
+      "原捐贈人無憑證即由收件承辦隨意賦值",
+      "受贈代表價金零元，全部以零元列帳",
+      "立即要求財政局按土地申報地價折算設備價值",
+      "由受贈機關辦市場訪價，不能訪價才自行估定"
+    ],
+    "answer": 3,
+    "solution": "第6點受贈財產通常採捐贈者提出憑證及相關資料。欠缺資料時，先由受贈機關辦理市場訪價，若無法訪價才自行估定。受贈沒有支付交易金額，仍有財產價值須依指定次序建立，不是帳上自然等於零元。",
+    "explanation": "第6點受贈財產通常採捐贈者提出憑證及相關資料。欠缺資料時，先由受贈機關辦理市場訪價，若無法訪價才自行估定。受贈沒有支付交易金額，仍有財產價值須依指定次序建立，不是帳上自然等於零元。",
+    "optionExplanations": [
+      "仍須先審可否市場訪價，不能任意定額。",
+      "取得對價為零，不必然是帳面價值零。",
+      "土地申報地價不能量化建築展示設備。",
+      "正確：受贈機關及兩階段估值順序正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5344",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5344,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜整批動產以每件單價",
+    "question": "臺中機關買十二件可分別管理的家具，每件九千元，各估使用三年，總價十萬八千元，無其他法規例外。只按第6點的動產列管門檻何者正確？",
+    "options": [
+      "使用超過兩年即可，金額不需再核對",
+      "年限足，但逐件未達一萬元",
+      "年限低於門檻，須達五年方能列帳",
+      "總價超過一萬元，整批十二件必須全入財產帳"
+    ],
+    "answer": 1,
+    "solution": "第6點動產原則同時以價額一萬元以上及使用年限兩年以上判斷，整批購買看每件單價。每件九千未達金額門檻，雖年限三年合格且批次總價已遠超一萬，仍不能把不同物品合價當單件資產列帳。",
+    "explanation": "第6點動產原則同時以價額一萬元以上及使用年限兩年以上判斷，整批購買看每件單價。每件九千未達金額門檻，雖年限三年合格且批次總價已遠超一萬，仍不能把不同物品合價當單件資產列帳。",
+    "optionExplanations": [
+      "年限與價額須同時成立。",
+      "正確：正確對照每件單價及兩年條件。",
+      "三年已符合兩年下限。",
+      "把合計總價錯作法律的單件口徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5345",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5345,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜財產帳元以下處理",
+    "question": "臺中市有財產依規計算的資產價值為新臺幣七萬二千三百五十六元六角，填列新財產卡。依第7點應登載多少？",
+    "options": [
+      "七萬二千三百五十六元",
+      "七萬二千三百五十七元",
+      "七萬二千三百五十六元六角",
+      "七萬二千三百六十元"
+    ],
+    "answer": 1,
+    "solution": "第7點規定登記財產價值一律以新臺幣元計值，不滿一元以四捨五入處理。題中三百五十六元後還有六角，六角超過半元，所以應進位至三百五十七元；不是一律捨去小數，也不會改到十元位。",
+    "explanation": "第7點規定登記財產價值一律以新臺幣元計值，不滿一元以四捨五入處理。題中三百五十六元後還有六角，六角超過半元，所以應進位至三百五十七元；不是一律捨去小數，也不會改到十元位。",
+    "optionExplanations": [
+      "忽略六角進位。",
+      "正確：六角按元位四捨五入須進一。",
+      "保留到角不合以元列記。",
+      "十元位不是本條單位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5346",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5346,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜機關內部保管移交",
+    "question": "臺中同一機關因業務調整將市有建物附屬設備保管人從甲交乙，沒有移撥至其他機關，財產總值不變。依第8點應如何填證？",
+    "options": [
+      "按移交日填財產移動單",
+      "按點交日填財產增減值單",
+      "按採購日重作財產增加單",
+      "按結算日填財產減損單"
+    ],
+    "answer": 0,
+    "solution": "第8點第二款處理「同一機關內」因業務需要變更使用單位或保管人的情形，按移交日期作財產移動單。題設保管責任已轉移，卻不是所有權變動、新取得或增加原值，所需憑證不能以財產增值或減帳單取代。",
+    "explanation": "第8點第二款處理「同一機關內」因業務需要變更使用單位或保管人的情形，按移交日期作財產移動單。題設保管責任已轉移，卻不是所有權變動、新取得或增加原值，所需憑證不能以財產增值或減帳單取代。",
+    "optionExplanations": [
+      "正確：符合內部移動的事由與日期。",
+      "本案資產價值沒有變動。",
+      "沒有新取得財產。",
+      "未減帳，不用減損單。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5347",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5347,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜大修延年增列原值",
+    "question": "臺中市有房屋的大修事實經核定延長耐用年限並須增列財產原值。依第8點第三款應怎樣辦理？",
+    "options": [
+      "只按保管人移交日作財產移動單",
+      "按異動原因發生日填財產增減值單",
+      "以全新取得日作財產增加單，並刪舊產籍",
+      "按報廢原由填財產減損單並註銷"
+    ],
+    "answer": 1,
+    "solution": "第8點第三款對大修而延長耐用年限或增加服務潛能、須增列資產原值，交由財產增減值單列明，且日期為增減異動原因發生日。既有公共資產價值變動和新增另一件資產不同，也不代表應先將原建物報廢。",
+    "explanation": "第8點第三款對大修而延長耐用年限或增加服務潛能、須增列資產原值，交由財產增減值單列明，且日期為增減異動原因發生日。既有公共資產價值變動和新增另一件資產不同，也不代表應先將原建物報廢。",
+    "optionExplanations": [
+      "財產移動單處理保管及單位異動。",
+      "正確：變動類別及填造日期均正確。",
+      "不是取得新件，不能刪原資料。",
+      "有大修續用，不是財產減損。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5348",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5348,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜土地憑證得用明細清冊",
+    "question": "臺中管理機關釐正單批土地類財產的產籍，已製作足以辨識個別土地資料的土地明細清冊。依第8點第二項，該清冊可有何用途？",
+    "options": [
+      "清冊即土地權狀本身，可取代地政機關登記",
+      "任何非土地資產均可比照一律以此清冊替代",
+      "土地類財產得以清冊代替前項登記憑證",
+      "清冊只能留作彙報，不得用在異動登記"
+    ],
+    "answer": 2,
+    "solution": "第8點第一項就異動種類設增加單、移動單及增減值或減損憑證；第二項則針對土地類財產，允許土地明細清冊代替這些登記憑證。那是市有帳卡的作業工具，不是土地使用權書狀或可無限延伸到其他財產類的例外。",
+    "explanation": "第8點第一項就異動種類設增加單、移動單及增減值或減損憑證；第二項則針對土地類財產，允許土地明細清冊代替這些登記憑證。那是市有帳卡的作業工具，不是土地使用權書狀或可無限延伸到其他財產類的例外。",
+    "optionExplanations": [
+      "財產內部帳證不等於地政權利登記。",
+      "替代特許限於土地類財產。",
+      "正確：土地明細清冊是該項明文替代。",
+      "會計登記憑證可以此替代，非僅統計。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5349",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5349,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜工程名稱不是財產項目",
+    "question": "臺中公有辦公廳舍整修工程完成驗收，確有認定的新財產與既有價值增加。承辦欲在產籍將「二樓整修工程」當作唯一財產名稱。依第9點第一項何者正確？",
+    "options": [
+      "應依實際增加或增值填對應憑證，不得直接以工程名稱登列",
+      "受驗收項目屬工程而非財產，因此一律不辦異動",
+      "工程項目已驗收，可以整個工程名稱替代財產分類",
+      "只有契約最終金額須入帳，不必辨明工程形成哪件資產"
+    ],
+    "answer": 0,
+    "solution": "第9點要求在承攬廠商提報驗收完成後，按工程所形成的實際財產增加或增值填寫增加單或增減值單，不可把施工契約工程名稱直接當成財產名稱。工程表陳述服務內容，產籍應使實際可辨認及盤點的財產與帳相符。",
+    "explanation": "第9點要求在承攬廠商提報驗收完成後，按工程所形成的實際財產增加或增值填寫增加單或增減值單，不可把施工契約工程名稱直接當成財產名稱。工程表陳述服務內容，產籍應使實際可辨認及盤點的財產與帳相符。",
+    "optionExplanations": [
+      "正確：按財產實物及異動型態而非工程名。",
+      "工程所生資產涉及新增、增值仍須入帳。",
+      "把工程項目當作資產違反明文。",
+      "只有總金額難以追蹤實際財產。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第9點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5350",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5350,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜新建房屋第一次登記",
+    "question": "臺中市有建築已竣工並領得使用執照。依第9點第二項，正確的階段成果是哪一組？",
+    "options": [
+      "一年內只做內部財產登帳，權屬機關登記可永久免辦",
+      "三個月內辦所有權第一次及管理機關登記，並完成財產登帳",
+      "使照核發不必再辦事項，自動視為已完成地政及財產帳",
+      "向稅籍機關申設房屋稅籍，即可取代兩種地政登記"
+    ],
+    "answer": 1,
+    "solution": "第9點第二項分開地政與內部產籍兩條線。新建工程竣工且領用使用執照後三個月內，向轄區地政辦首次所有權及管理機關登記，並完成財產帳。使用執照本身不是權利登記、房屋稅籍更不能代替財產帳。",
+    "explanation": "第9點第二項分開地政與內部產籍兩條線。新建工程竣工且領用使用執照後三個月內，向轄區地政辦首次所有權及管理機關登記，並完成財產帳。使用執照本身不是權利登記、房屋稅籍更不能代替財產帳。",
+    "optionExplanations": [
+      "超出期限且漏兩項地政登記。",
+      "正確：期限、兩種登記和財產登帳都正確。",
+      "使照只有使用行政作用，不辦地政。",
+      "房屋稅籍與所有權登記用途不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第9點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5351",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5351,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜財產帳卡滅失補建",
+    "question": "臺中市有建物的部分紙本財產卡因漏水毀損無法讀取，留有依之前核定資料編製的明細。依第11點何者正確？",
+    "options": [
+      "帳卡毀損即同步註銷產籍，不論資產是否完好",
+      "僅以財產外觀照片取代任何帳卡，無需補建",
+      "應辦理財產帳卡補建，而非註銷仍存在的財產",
+      "保留損毀紙張但不再整理可辨識的資料"
+    ],
+    "answer": 2,
+    "solution": "第11點明定已設置的財產帳卡應妥善保管，遇毀損或遺失應補建。實體建物和管理帳卡為不同對象，紙本受損不等於財產實物報損或不動產已滅失，不能只因媒介事故就把公共資產從產籍剔除。",
+    "explanation": "第11點明定已設置的財產帳卡應妥善保管，遇毀損或遺失應補建。實體建物和管理帳卡為不同對象，紙本受損不等於財產實物報損或不動產已滅失，不能只因媒介事故就把公共資產從產籍剔除。",
+    "optionExplanations": [
+      "錯把資料滅失當作資產滅失。",
+      "照片是佐證，不是全部的財產管理資料。",
+      "正確：維持資產登載並依法補帳卡。",
+      "留受損紙本不是補建。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第11點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5352",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5352,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜重測後不動產帳面修正",
+    "question": "臺中某市有地完成地籍整理，地政登記面積由八百平方公尺變為七百九十平方公尺，管理帳仍載舊值。依第12點第一項應如何？",
+    "options": [
+      "維持舊登載值，因實地地界未搬動",
+      "只在外部公告改面積，帳卡照舊留待日後處分",
+      "按地政整理結果釐正財產帳及財產卡",
+      "一定整筆註銷後不必辦理任何資料移轉"
+    ],
+    "answer": 2,
+    "solution": "第12點把帳卡與實際狀況不符的更正延伸到地政機關地籍整理造成的面積或價值增減。八百變七百九十已屬登載差異，需要按可稽核的資料作釐正，而不是只公布新圖或一律註銷整個土地資產。",
+    "explanation": "第12點把帳卡與實際狀況不符的更正延伸到地政機關地籍整理造成的面積或價值增減。八百變七百九十已屬登載差異，需要按可稽核的資料作釐正，而不是只公布新圖或一律註銷整個土地資產。",
+    "optionExplanations": [
+      "即便界線未移動，法定帳載資料變化仍須處理。",
+      "外部公開不能代替內部修正。",
+      "正確：依地政確認資料修正同一筆資產。",
+      "面積異動不是資產消失。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第12點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5353",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5353,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜有物無帳的補登",
+    "question": "臺中盤點市有建築設備確見實物，但財產卡及明細帳均未列，管理機關找不到原始取得資料。依第12點第二項哪種做法正確？",
+    "options": [
+      "只向使用單位詢問估計價格後依其口頭回覆逕作決定",
+      "先按近年平均工程契約總價以整批設備入帳",
+      "先查原始資料，確無資料由管理機關估定資料入帳",
+      "無法查到的資產一律推定私人所有而不再盤點"
+    ],
+    "answer": 2,
+    "solution": "第12點第二項處理有物無帳，第一步是查明原取得資料再補登，查無才由管理機關自行估定相關資料據以入帳。它不是找不到市價就可以放棄管理的規則，也不意味可用各案總預算讓數件無明細財產合成一筆。",
+    "explanation": "第12點第二項處理有物無帳，第一步是查明原取得資料再補登，查無才由管理機關自行估定相關資料據以入帳。它不是找不到市價就可以放棄管理的規則，也不意味可用各案總預算讓數件無明細財產合成一筆。",
+    "optionExplanations": [
+      "口頭線索不代替管理機關查明及估定。",
+      "契約平均價未對應實物及帳目。",
+      "正確：有調查優先、確無資料估定補帳兩階段。",
+      "沒有原取得資料不使市有權變為私人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第12點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5354",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5354,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜免發權利證明非免登記",
+    "question": "臺中管理機關已替市有土地建物辦理產權登記，正在整理權狀及其他權利憑證。就第13點，何項可採？",
+    "options": [
+      "依土地登記規則申請免核發土地建物權狀，其他憑證仍依規保管",
+      "任何權利憑證只要是市產，均可自動丟棄不保管",
+      "辦免核權狀即視同當初不必辦產權登記",
+      "一定要取得所有土地紙本權狀，不能提出免發申請"
+    ],
+    "answer": 0,
+    "solution": "第13點對市有土地和建物所有權狀，允管理機關依土地登記規則申請免核發權利書狀；對其他憑證，除另有法規仍應妥善保管。免發一種證書沒有改變不動產權利登記本身或其他資產文件的存管需求。",
+    "explanation": "第13點對市有土地和建物所有權狀，允管理機關依土地登記規則申請免核發權利書狀；對其他憑證，除另有法規仍應妥善保管。免發一種證書沒有改變不動產權利登記本身或其他資產文件的存管需求。",
+    "optionExplanations": [
+      "正確：區分土地建物書狀及其他憑證。",
+      "沒有全面拋棄權利文書的授權。",
+      "發狀與權利登記是兩個不同事項。",
+      "地方要點保留申請免發的途徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第13點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5355",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5355,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜保管人異動正式交接",
+    "question": "臺中機關的財產帳卡管理人員調職，新接手者僅收到一封電子郵件寫「已交辦」。依第14點何者才完整？",
+    "options": [
+      "只有現場門禁卡與鑰匙需要交接，財產帳留原人保管",
+      "以電子郵件文字知悉即可，不用列冊",
+      "待年度盤點後自行比對，舊人不須交接任何文件",
+      "將財產帳卡、權利憑證及應移交事項列冊正式交接"
+    ],
+    "answer": 3,
+    "solution": "第14點著眼人員異動時的公務責任界線，原保管財產帳、財產卡、財產權利憑證、財產登記憑證等，應依交代制度列冊辦正式交接。當事人轉寄一封已交辦文字，不足確定待交件內容、完整性與接手責任。",
+    "explanation": "第14點著眼人員異動時的公務責任界線，原保管財產帳、財產卡、財產權利憑證、財產登記憑證等，應依交代制度列冊辦正式交接。當事人轉寄一封已交辦文字，不足確定待交件內容、完整性與接手責任。",
+    "optionExplanations": [
+      "使用鑰匙與財產帳卡是不同資料，不能漏後者。",
+      "簡單知悉不等於完成列冊。",
+      "年度盤點不能取代異動發生時的交接。",
+      "正確：列冊指定文件並依法正式交接。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第14點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5356",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5356,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜報損查核文件的時計",
+    "question": "臺中一件需依第15點第二項提報的市有建物財產毀損事故發生後，管理機關應以何種期限及流程提報查核？",
+    "options": [
+      "事故當日起一年內由承攬商直接送法院",
+      "以機關每年盤點節點替代提報，不須個案查核表",
+      "翌日起三個月內造表，經上級報市府轉審計",
+      "待財產異動全部結案五個月後才送區公所"
+    ],
+    "answer": 2,
+    "solution": "第15點第二項以事件發生翌日為起點，在三個月內填製查核報告表並附證明，交由直屬上級機關填查核意見，報本府再轉審計機關。此為個案調查和上級審核紀錄，不能因已有年度盤點作業便省去查核鏈。",
+    "explanation": "第15點第二項以事件發生翌日為起點，在三個月內填製查核報告表並附證明，交由直屬上級機關填查核意見，報本府再轉審計機關。此為個案調查和上級審核紀錄，不能因已有年度盤點作業便省去查核鏈。",
+    "optionExplanations": [
+      "不是一年，也不由承商送法院。",
+      "報損查核程序與例行盤點分開。",
+      "正確：起算、期間及逐層提報程序皆正確。",
+      "不以最終結案再開始算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第15點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5357",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5357,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜五十年後的評估程序",
+    "question": "臺中一座已完工五十二年的市有辦公建物及附屬設施群，擬辦財產報廢。依第15點末段，何者依法必要？",
+    "options": [
+      "先完成報廢後，等有居民提案再辦文化資產評估",
+      "先辦文資評估，報廢附證明",
+      "只有原本已指定古蹟才辦評估，非列管建物均免",
+      "只要建造執照已超過五十年即可直接報廢"
+    ],
+    "answer": 1,
+    "solution": "第15點末段為超過五十年的市有建造物及其附屬設施群保留報廢前文化資產評估，並要求在報廢時附有證明。五十二年超過門檻，題中不因未確定已列冊為古蹟而排除，行政處理也不能把評估倒置到報廢完成後。",
+    "explanation": "第15點末段為超過五十年的市有建造物及其附屬設施群保留報廢前文化資產評估，並要求在報廢時附有證明。五十二年超過門檻，題中不因未確定已列冊為古蹟而排除，行政處理也不能把評估倒置到報廢完成後。",
+    "optionExplanations": [
+      "條文要求報廢前完成評估。",
+      "正確：年限達到要求，先評估再附證明。",
+      "是否已指定不是本段唯一門檻。",
+      "達年限觸發的是評估，不是直接報廢。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第15點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5358",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5358,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜不動產減損登載時點",
+    "question": "臺中某市有不動產已經核准報廢，但依依法辦理程序尚未完成拆除。依第16點，管理機關何時可作產籍減損？",
+    "options": [
+      "財產卡上備註待拆，便當作已辦滅失及稅籍註銷",
+      "收到報廢核准函即先辦減損，拆除日以後再補照片即可",
+      "可在決議報廢前先把帳減為零，日後才向地政登記",
+      "待拆除完竣後再作產籍減損並辦滅失登記及註銷稅籍"
+    ],
+    "answer": 3,
+    "solution": "第16點一般以核定公文做減損單，市有不動產則特別要求等拆除完竣後才辦產籍減損異動，並向地政及稅捐機關處理滅失登記與註銷稅籍。僅有報廢核准行政文件，還不能在拆除未實現的情況直接核減產籍。",
+    "explanation": "第16點一般以核定公文做減損單，市有不動產則特別要求等拆除完竣後才辦產籍減損異動，並向地政及稅捐機關處理滅失登記與註銷稅籍。僅有報廢核准行政文件，還不能在拆除未實現的情況直接核減產籍。",
+    "optionExplanations": [
+      "帳卡備註不是地政及稅籍的法定程序。",
+      "報廢核准不等同實體已拆除。",
+      "未依核定和實體完成時點辦理。",
+      "正確：不動產有拆除完成後的特別門檻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第16點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5359",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5359,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜年度實盤最低要求",
+    "question": "臺中機關今年已做一次不定期抽盤，打算因此不做任何定期盤點。只依第17點第一項，何者正確？",
+    "options": [
+      "做一次不定期抽盤就當然替代定期盤點",
+      "只要財產權屬圖齊全，盤點是否辦理由機關完全自訂",
+      "每三年一次定期盤點即可，其餘不限",
+      "每會計年度仍至少定期盤點一次"
+    ],
+    "answer": 3,
+    "solution": "第17點對每一會計年度規定至少辦理一次定期盤點，不定期盤點可因管理需要追加。題目中的臨時抽盤即便真的完成，只是多一項查核，不應在沒有其他例外規定時，直接扣掉當年度的定期盤點工作。",
+    "explanation": "第17點對每一會計年度規定至少辦理一次定期盤點，不定期盤點可因管理需要追加。題目中的臨時抽盤即便真的完成，只是多一項查核，不應在沒有其他例外規定時，直接扣掉當年度的定期盤點工作。",
+    "optionExplanations": [
+      "條文未許以臨時抽盤一概替代。",
+      "權屬圖不會免除實物管理盤點。",
+      "定期頻率是每一會計年度而非三年。",
+      "正確：定期最低要求與追加彈性並存。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第17點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5360",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5360,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜計畫與監盤員指派",
+    "question": "臺中機關安排財產盤點，財產管理組自作計畫及清冊，又認為自己就能指定同組保管人當唯一監盤。依第17點第三項第一款，正確方式為何？",
+    "options": [
+      "由工程承包商直接代監盤，財產管理單位不參與",
+      "可取消盤點計畫，改由估價公司全包且毋須監盤",
+      "由保管人自行監盤即可，不需主管核定",
+      "管理單位擬計畫，首長核定檢核單位監盤"
+    ],
+    "answer": 3,
+    "solution": "第17點將盤點計畫由財產管理單位擬具，另要求機關首長指定或核定政風、會計、檢核或稽核單位派員監盤。盤點承辦和監盤程序並非完全同一角色，故不宜只由保管者自行清點並視為已完成監盤安排。",
+    "explanation": "第17點將盤點計畫由財產管理單位擬具，另要求機關首長指定或核定政風、會計、檢核或稽核單位派員監盤。盤點承辦和監盤程序並非完全同一角色，故不宜只由保管者自行清點並視為已完成監盤安排。",
+    "optionExplanations": [
+      "工程承包商無本款所定監盤資格。",
+      "條文要求擬具盤點計畫。",
+      "保管人單獨辦不能提供本款監盤。",
+      "正確：有正式計畫及首長指定或核定的監盤。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第17點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5361",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5361,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜盤點照片及核閱",
+    "question": "臺中管理機關完成不動產財產盤點，承辦暫只有日期和結果的電子表單。依第17點第三項第四款，應補哪項文書流轉？",
+    "options": [
+      "附不動產現況照片，簽會監盤人員並陳首長核閱",
+      "只把照片傳工程承包商，不需簽會監盤者",
+      "由財產保管人代核閱，首長不必參與",
+      "只需保留空白簽到表，日期結果均不用送閱"
+    ],
+    "answer": 0,
+    "solution": "第17點第三項第四款要求管理單位製作有盤點日期及結果的紀錄，附不動產現況照片，簽會監盤人員，再陳請機關首長核閱。電子表單已載部分內容，不能因此漏掉可辨識現況的照片和監盤知會、首長核閱。",
+    "explanation": "第17點第三項第四款要求管理單位製作有盤點日期及結果的紀錄，附不動產現況照片，簽會監盤人員，再陳請機關首長核閱。電子表單已載部分內容，不能因此漏掉可辨識現況的照片和監盤知會、首長核閱。",
+    "optionExplanations": [
+      "正確：三項補件及流轉都符合。",
+      "承包商不取代監盤人員的簽會。",
+      "首長核閱不能由保管者逕替。",
+      "清冊已有日期及結果仍須正式核閱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第17點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5362",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5362,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜移撥的單據去向",
+    "question": "臺中機關甲將市產移撥給市屬學校乙。依第18點的三份撥出單制度，完成簽署後乙應如何入帳並如何回件？",
+    "options": [
+      "乙留一份增列，一份退甲減損",
+      "乙只填內部移動單，甲仍維持同一資產帳值",
+      "甲收回三份全數入帳，乙無須作財產增加單",
+      "乙保留兩份並各作減損單，甲不再登入帳卡"
+    ],
+    "answer": 0,
+    "solution": "第18點三份財產撥出單中，撥出機關原留一份，其餘兩份由撥入機關會同簽署，留一份供財產增加，另一份退由撥出機關據以填財產減損。跨機關的兩端帳務不同，不是同機關換保管人填移動單。",
+    "explanation": "第18點三份財產撥出單中，撥出機關原留一份，其餘兩份由撥入機關會同簽署，留一份供財產增加，另一份退由撥出機關據以填財產減損。跨機關的兩端帳務不同，不是同機關換保管人填移動單。",
+    "optionExplanations": [
+      "正確：簽單去向與兩端會計變化相符。",
+      "錯用單一機關內部保管移動的憑證。",
+      "乙管理新財產需有增加的帳面資料。",
+      "乙應增加，甲仍須減損。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第18點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5363",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5363,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜註銷不等於無痕刪卡",
+    "question": "臺中某建物已依法完成不動產滅失處理並領有效減損單。辦產籍註銷時，依第19點哪一項紀錄正確？",
+    "options": [
+      "減損紀錄欄留單號、原因及核定公文，其他事項欄註記註銷",
+      "在財產卡只寫已拆，減損欄與公文不留資料",
+      "以施工照片當作唯一註銷證明，不填註銷文字",
+      "直接刪除財產卡與歷史資料，避免重複顯示"
+    ],
+    "answer": 0,
+    "solution": "第19點要求完成註銷的財產卡仍保存可追查的異動紀錄，包括減損單號、減損原因及核定公文，並在其他事項欄註記註銷。目標是能區分已退出現行資產和從未入帳的事項，不應在帳卡中無痕刪除整筆。",
+    "explanation": "第19點要求完成註銷的財產卡仍保存可追查的異動紀錄，包括減損單號、減損原因及核定公文，並在其他事項欄註記註銷。目標是能區分已退出現行資產和從未入帳的事項，不應在帳卡中無痕刪除整筆。",
+    "optionExplanations": [
+      "正確：保留核定鏈及專欄註銷標識。",
+      "缺少條文列舉之可追溯資訊。",
+      "現況照片無法替代登載的減損資料。",
+      "無痕刪除不符合兩步註銷規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第19點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5364",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5364,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜半年與年度報表",
+    "question": "臺中某機關財產管理人員每半年編財產增減表與分類量值統計表。依第20點在年度終了還要另編何項？",
+    "options": [
+      "該機關現有所有租賃契約合集",
+      "每一項新財產的所有使用手冊",
+      "全市財產鑑估價年度委託書",
+      "前一年度財產總目錄總表"
+    ],
+    "answer": 3,
+    "solution": "第20點第一項規定每半年編財產增減及分類量值統計兩表，並在年度終了編兩表及前一年度財產總目錄總表，再報直屬上級機關彙送財政局。這份多出的總目錄是年報程序的明列項，不由設備手冊或契約合冊取代。",
+    "explanation": "第20點第一項規定每半年編財產增減及分類量值統計兩表，並在年度終了編兩表及前一年度財產總目錄總表，再報直屬上級機關彙送財政局。這份多出的總目錄是年報程序的明列項，不由設備手冊或契約合冊取代。",
+    "optionExplanations": [
+      "租賃契約不能替代各類財產的總目錄。",
+      "設備手冊不是全機關產籍年度總表。",
+      "管理機關未負年度全市估價委託。",
+      "正確：是年度終了另增的法定報表。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第20點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5365",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5365,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市有財產產籍｜市府未定的帳卡格式",
+    "question": "臺中機關核對書表時，發現財政局尚未另定其中一種產籍資料格式。依第22點應如何處理？",
+    "options": [
+      "未定部分參照國有財產產籍管理作業要點的格式及內容",
+      "所有帳卡一律須按最新民間會計軟體的預設模板",
+      "直接停止財產登記，直到中央逐件核定",
+      "只依其他城市形式任意挑一版，沒有適用順序"
+    ],
+    "answer": 0,
+    "solution": "第22點把市府財政局另定財產帳、財產卡和書表格式列為優先；未定部分再參照國有財產產籍管理作業要點所訂格式及內容。這不是財政局無格式便沒有規則，也不表示可直接用民間工作軟體或其他城市的版式替換。",
+    "explanation": "第22點把市府財政局另定財產帳、財產卡和書表格式列為優先；未定部分再參照國有財產產籍管理作業要點所訂格式及內容。這不是財政局無格式便沒有規則，也不表示可直接用民間工作軟體或其他城市的版式替換。",
+    "optionExplanations": [
+      "正確：國有產籍格式是正式的後備基準。",
+      "商用軟體模板無從取代規定內容。",
+      "已有參照程序，未須停止登記。",
+      "其他地方格式不是本點所指來源。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市市有財產產籍管理作業要點；114年9月1日府授財產字第1140242721號函修正，現行官方沿革依修正日記載；未另核得具體生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市市有財產產籍管理作業要點第22點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000425"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4571",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4571,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜層面方向和壓縮對照",
+    "question": "切取積層列印混凝土試片之後，外觀為相同的正方體。若報告要比較沿層面及垂直層面的壓縮反應，最重要的是哪項紀錄？",
+    "options": [
+      "在試片上保留原始層面方向和加載方向",
+      "記錄搬運試片時面向實驗室入口的位置",
+      "只拍攝一張沒有方向資訊的正視圖",
+      "只以試片邊長及密度重新命名"
+    ],
+    "answer": 0,
+    "solution": "正方體幾何可以互換，但列印材料的層間界面不因切成正方體而消失。若要比較不同受力方向，須保存試件相對原始積層的座標，並標明壓力沿哪一軸施加，否則方向組別無法追溯。",
+    "explanation": "正方體幾何可以互換，但列印材料的層間界面不因切成正方體而消失。若要比較不同受力方向，須保存試件相對原始積層的座標，並標明壓力沿哪一軸施加，否則方向組別無法追溯。",
+    "optionExplanations": [
+      "正確：保留真正的製程座標與載向",
+      "門口方位與積層無直接關係",
+      "缺少照片方位無法定位",
+      "尺寸與密度不能識別層面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4572",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4572,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜層面方向和壓縮對照",
+    "question": "甲實驗室把垂直層面的壓縮稱為第三方向，乙實驗室把沿條帶的壓縮稱為第三方向。要做室間同方向比較，應先如何整理？",
+    "options": [
+      "以層面及條帶定義重映射地方軸名",
+      "先除以各自強度最大值即可免查方向",
+      "直接把兩組第三方向資料合併",
+      "將兩組所有方向數字都取平均代替比較"
+    ],
+    "answer": 0,
+    "solution": "同一方向名稱在不同實驗室可能表示不同的物理方位。比較前先依條帶方向、層面法線及切樣圖把本地命名映射到共同座標，才能確定同一欄資料真是同一種載向。",
+    "explanation": "同一方向名稱在不同實驗室可能表示不同的物理方位。比較前先依條帶方向、層面法線及切樣圖把本地命名映射到共同座標，才能確定同一欄資料真是同一種載向。",
+    "optionExplanations": [
+      "正確：以受力相對實體層面的方向做對應",
+      "正規化不會更換物理方向",
+      "相同名稱不足以證明同一方向",
+      "平均會丟失正要比較的方向性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4573",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4573,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜層面方向和壓縮對照",
+    "question": "假想列印砂漿三組試片沿共同標記的三個正交方向壓縮，名義峰值分別為二十、二十五、十六兆帕。若以沿條帶二十兆帕為參考，另兩方向的相對峰值各為何？",
+    "options": [
+      "百分之八十及百分之一百二十五",
+      "百分之一百二十五及百分之六十四",
+      "百分之一百二十五及百分之八十",
+      "百分之四十二及百分之二十六"
+    ],
+    "answer": 2,
+    "solution": "相對峰值須把每一方向的名義值分別除以同一指定基準二十兆帕。二十五除二十為一點二五，十六除二十為零點八；這不是各強度值在三組總和中的份額，也不代表所有位移級的比例。",
+    "explanation": "相對峰值須把每一方向的名義值分別除以同一指定基準二十兆帕。二十五除二十為一點二五，十六除二十為零點八；這不是各強度值在三組總和中的份額，也不代表所有位移級的比例。",
+    "optionExplanations": [
+      "顛倒比較方向的結果",
+      "十六錯除以二十五",
+      "正確：用指定共同分母逐一計算",
+      "將分母誤取三方向總和"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4574",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4574,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜層面方向和壓縮對照",
+    "question": "某項列印與澆製對照，每一個方向都試驗列印試片，澆製試片則只在一個規定方向受壓。讀報時要避免什麼誤讀？",
+    "options": [
+      "稱澆製試片為被採用的參考組",
+      "把一向澆製試驗當成三向證據",
+      "列明澆製試體的實際載入方向",
+      "以三個方向區分列印試片"
+    ],
+    "answer": 1,
+    "solution": "澆製試體若只量到一種方向，可以作為研究明定的參考，但其餘方向並沒有直接量測。除非有獨立資料或足以支持的假設，不能將單方向結果展開成全部方向皆已實測。",
+    "explanation": "澆製試體若只量到一種方向，可以作為研究明定的參考，但其餘方向並沒有直接量測。除非有獨立資料或足以支持的假設，不能將單方向結果展開成全部方向皆已實測。",
+    "optionExplanations": [
+      "可明確標註它是參考值",
+      "正確：未試方向不應寫成已有實測",
+      "此項可維持資料透明",
+      "這與列印試驗配置一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4575",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4575,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜層面方向和壓縮對照",
+    "question": "同一積層板的試片分別沿不同方向切取，一組靠板端、一組靠板中。若讀到兩組抗壓不同，要把差別主要歸到方向，還缺什麼？",
+    "options": [
+      "將兩方向合併成一個平均後再宣布原因",
+      "改用相同單位即可把方向差分離",
+      "只要都從同一積層板便排除任何位置效應",
+      "按方向配對取樣位置"
+    ],
+    "answer": 3,
+    "solution": "同一積層板內也可能依邊緣和中心而有不同初始狀態。若每種方向只對應到一個位置區域，方向差與空間位置差就混在一起。可依相近站位配對，或讓各方向於相同區域皆有樣本。",
+    "explanation": "同一積層板內也可能依邊緣和中心而有不同初始狀態。若每種方向只對應到一個位置區域，方向差與空間位置差就混在一起。可依相近站位配對，或讓各方向於相同區域皆有樣本。",
+    "optionExplanations": [
+      "合併平均會降低可辨識性",
+      "單位換算不能控制變因",
+      "同板仍可有空間變異",
+      "正確：減少切樣位置與方向的混淆"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4576",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4576,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜層面方向和壓縮對照",
+    "question": "室間比對將同一條帶軸標為正或負向各測一組，但兩組都用雙端壓縮且同一方向定義層面。若要確認實驗是否真的比較不同材料方向，先問什麼？",
+    "options": [
+      "反號就一定轉成垂直層面的新材料軸",
+      "查反向標記與實際邊界是否等同",
+      "只要試體立方體，正負向的接觸必完全相同",
+      "受力線方向翻轉後材料密度必加倍"
+    ],
+    "answer": 1,
+    "solution": "軸線的正負命名和受壓相對層面的方位不是同一件事。反向改名可能仍沿同一材料軸，並未把載荷從沿層改為跨層。若試件兩端條件不同，則須另標記承壓端和切取歷程。",
+    "explanation": "軸線的正負命名和受壓相對層面的方位不是同一件事。反向改名可能仍沿同一材料軸，並未把載荷從沿層改為跨層。若試件兩端條件不同，則須另標記承壓端和切取歷程。",
+    "optionExplanations": [
+      "誤把反向當正交",
+      "正確：同軸反號不會本身造成九十度轉向",
+      "同形狀未必有同端面條件",
+      "方向標號不是密度量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4577",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4577,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜層面方向和壓縮對照",
+    "question": "室間試驗比較混凝土列印和澆製，同樣標示為壓縮測試，但採樣大小及載入裝置有差。要提供可追查的資料表，最應保留下列哪項？",
+    "options": [
+      "只存實驗室名字，不保留試片及量測資訊",
+      "樣本尺寸、形式方向、載入條件與資料換算定義",
+      "統一圖線粗細後刪去壓力計校正紀錄",
+      "所有數值只留下名次，不列單位及試片形狀"
+    ],
+    "answer": 1,
+    "solution": "壓縮結果可能受試片尺寸、受力方向及量測基準影響，跨實驗室比較必須讓讀者能核對方法差異。保留原始方法和換算定義，可將可比值與須保留疑問的值分開描述。",
+    "explanation": "壓縮結果可能受試片尺寸、受力方向及量測基準影響，跨實驗室比較必須讓讀者能核對方法差異。保留原始方法和換算定義，可將可比值與須保留疑問的值分開描述。",
+    "optionExplanations": [
+      "不能重建資料的物理定義",
+      "正確：可核對方法和試片條件",
+      "圖形樣式不能替代校正證據",
+      "名次不提供判讀所需條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4578",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4578,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜層面方向和壓縮對照",
+    "question": "一組列印混凝土沿層面測得名義強度低於另一方向，但峰前的壓縮模數相近。何者是適當陳述？",
+    "options": [
+      "初期模數相近便證明兩方向峰值相同",
+      "強度和初期模數是不同輸出，可呈現不同方向差異",
+      "兩輸出單位一致所以不必各自報告",
+      "強度較低必表示初期模數由同一比例降低"
+    ],
+    "answer": 1,
+    "solution": "初期壓縮模數描述早期應力隨應變改變的斜率，名義強度描述試驗可到達的最高應力。兩者雖相關，但並不由同一個數值直接決定，更不必沿不同材料方向都以同一比例改變。",
+    "explanation": "初期壓縮模數描述早期應力隨應變改變的斜率，名義強度描述試驗可到達的最高應力。兩者雖相關，但並不由同一個數值直接決定，更不必沿不同材料方向都以同一比例改變。",
+    "optionExplanations": [
+      "斜率相近不決定終點",
+      "正確：兩物理量各自定義與量測",
+      "同量綱仍有不同力學意義",
+      "峰值不能唯一決定初期斜率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4579",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4579,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜抗拉及彎曲試法",
+    "question": "列印混凝土室間研究有三點及四點彎曲、劈裂和直接拉伸等不同試驗。若兩筆資料都標成「抗拉相關」，是否可直接當成同一個材料值？",
+    "options": [
+      "不可，試驗產生的應力分布與換算定義不同",
+      "可以，兩者只要都含拉應力就完全等義",
+      "不可，因此所有這類試驗都應刪除",
+      "可以，相同壓力單位即可不分試法"
+    ],
+    "answer": 0,
+    "solution": "不同測試的拉應力可能由直接拉力、局部劈裂或彎曲產生。各法的應力分布及名義量換算依賴各自假設，故應註明試法與單位，不能只因都關乎抗拉而混作同一欄。",
+    "explanation": "不同測試的拉應力可能由直接拉力、局部劈裂或彎曲產生。各法的應力分布及名義量換算依賴各自假設，故應註明試法與單位，不能只因都關乎抗拉而混作同一欄。",
+    "optionExplanations": [
+      "正確：有不同載入方式與定義要核對",
+      "含拉應力不等於同一試驗量",
+      "仍可分別檢討各法資料",
+      "相同單位仍能表達不同名義強度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4580",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4580,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜抗拉及彎曲試法",
+    "question": "同一組積層列印試片做彎曲。一試件最受拉區的主拉應力跨過層間界面，另一試件最受拉區的主拉應力沿著層面。報告中的方向欄最重要寫什麼？",
+    "options": [
+      "只留試片外觀照片但不示界面位置",
+      "只寫夾具施力為向下，不說試片如何旋轉",
+      "把兩試片都標註為同一方向，因為都叫彎曲試驗",
+      "註明主拉應力與層面法線的相對關係"
+    ],
+    "answer": 3,
+    "solution": "彎曲的加載頭方向不等於主要拉應力在材料中的方向。要評估該拉應力是拉過層間界面還是沿層延伸，須同時說明最受拉區、試件方位和層面法線，而不是只給外力方向。",
+    "explanation": "彎曲的加載頭方向不等於主要拉應力在材料中的方向。要評估該拉應力是拉過層間界面還是沿層延伸，須同時說明最受拉區、試件方位和層面法線，而不是只給外力方向。",
+    "optionExplanations": [
+      "照片無界面資訊不足",
+      "未記錄試片方向，不能判讀內部拉應力",
+      "試法相同不代表方向相同",
+      "正確：能定出主拉力相對層面的位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4581",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4581,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜抗拉及彎曲試法",
+    "question": "教學比較四點彎曲時，試樣取面相同，但不同取向使軸向拉應力在甲跨過多道層間界面、乙始終沿層面。若甲讀到較小峰值，能否因此直接反推出每一道界面各自的抗拉值？",
+    "options": [
+      "不能，整體彎曲受應力梯度及多重界面共同影響",
+      "可以，峰值除以界面道數即各界面抗拉強度",
+      "可以，沿層試片應力和跨層應力相減即可求每一道",
+      "不能，所以所有界面完全沒有承受任何拉力"
+    ],
+    "answer": 0,
+    "solution": "試片的名義彎曲峰值是整體外力按幾何換算的輸出，界面位於不同受力位置時未必均分也未必同時發展。若要分辨單一道界面的反應，還須有其局部位移、應變或直接試驗證據。",
+    "explanation": "試片的名義彎曲峰值是整體外力按幾何換算的輸出，界面位於不同受力位置時未必均分也未必同時發展。若要分辨單一道界面的反應，還須有其局部位移、應變或直接試驗證據。",
+    "optionExplanations": [
+      "正確：整體訊號不能唯一分配到每道",
+      "沒有各界面均分應力的假設支持",
+      "兩方向差不是單一界面量測",
+      "不能辨識不等於不承受拉力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4582",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4582,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜抗拉及彎曲試法",
+    "question": "某列印試樣直接拉伸時，夾具兩端中心線未對準標距中軸。報告仍將量到的結果標為純單軸應力。宜加做什麼判讀？",
+    "options": [
+      "把夾持方向稱為垂直層面即可驗證單軸",
+      "核對偏心及可能混入的彎曲應變",
+      "將兩端的力值改為絕對值就可消除偏心",
+      "只看總力讀值相同便忽略軸線"
+    ],
+    "answer": 1,
+    "solution": "若拉力作用線沒有通過標距的適當位置，除了拉應力還可能產生彎矩或不均勻應變。應檢查實際夾具對中及兩側讀值，不能在沒有支持的情況下把全部反應自動當成純拉。",
+    "explanation": "若拉力作用線沒有通過標距的適當位置，除了拉應力還可能產生彎矩或不均勻應變。應檢查實際夾具對中及兩側讀值，不能在沒有支持的情況下把全部反應自動當成純拉。",
+    "optionExplanations": [
+      "相對層面方向與是否偏心各自獨立",
+      "正確：需要驗證載入形式的假定",
+      "換符號不能搬移作用線",
+      "力值相同仍可能施加偏心"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4583",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4583,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜抗拉及彎曲試法",
+    "question": "列印砂漿的劈裂實驗得到與直接拉伸不同的名義強度。若要報告試驗比較，哪一項作法最妥當？",
+    "options": [
+      "若有落差就刪去較低的那一組",
+      "保留各試法名稱及其應力換算式的來源",
+      "把兩名義值全改成最大施加力",
+      "以兩個讀值的平均取代各自試驗資料"
+    ],
+    "answer": 1,
+    "solution": "劈裂強度是從指定施力及截面幾何按試驗模型換算；直接拉伸又取不同的參考截面。列出試法與名義應力的定義，可以說清楚差異來自於何種觀測方式，而不是將不同測試隨意合併。",
+    "explanation": "劈裂強度是從指定施力及截面幾何按試驗模型換算；直接拉伸又取不同的參考截面。列出試法與名義應力的定義，可以說清楚差異來自於何種觀測方式，而不是將不同測試隨意合併。",
+    "optionExplanations": [
+      "大小不是刪除正當資料的理由",
+      "正確：定義足以追查不同試驗量",
+      "力和應力不可如此互置",
+      "平均掩蓋試法區別"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4584",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4584,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜抗拉及彎曲試法",
+    "question": "在教學配對中，規定以澆製參考值為分母。甲實驗室列印彎曲名義值六、澆製五兆帕；乙為八與十兆帕。哪個描述正確？",
+    "options": [
+      "甲與乙的相對值完全相同，因列印都高於五",
+      "兩實驗室的列印結果相同，因基準不同可忽略分子",
+      "乙相對較高，只因八比六大",
+      "甲相對較高、乙相對較低；乙列印值仍較大"
+    ],
+    "answer": 3,
+    "solution": "對照值應使用各實驗室的澆製樣品作分母。甲為六除五等於百分之一百二十，乙為八除十等於百分之八十。兩者相對各自參考的方向不同，但仍可另外報告列印試樣的絕對值。",
+    "explanation": "對照值應使用各實驗室的澆製樣品作分母。甲為六除五等於百分之一百二十，乙為八除十等於百分之八十。兩者相對各自參考的方向不同，但仍可另外報告列印試樣的絕對值。",
+    "optionExplanations": [
+      "比較時不能沿用甲的分母給乙",
+      "兩個分子明顯不同",
+      "絕對值排序不等於相對排序",
+      "正確：甲大於百分百、乙低於百分百，八仍大於六"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4585",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4585,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜抗拉及彎曲試法",
+    "question": "兩批列印試件的彎曲總峰值相近，但某批裂縫先走層間，另一批只看到非界面處的表面裂紋。應怎麼報告試驗結果？",
+    "options": [
+      "分列峰值和可見裂紋位置",
+      "把全部裂紋無條件判為層間破壞",
+      "峰值相近就證明裂縫路徑相同",
+      "兩裂紋位置不同，因此其中一批峰值必無效"
+    ],
+    "answer": 0,
+    "solution": "整體峰值代表荷載最大時的量測，而裂紋的位置和路徑是另一組空間觀察。即使兩試件峰值接近，也可能出現不同變形發展；應分開保留兩種資訊，並註明觀測到的表面範圍。",
+    "explanation": "整體峰值代表荷載最大時的量測，而裂紋的位置和路徑是另一組空間觀察。即使兩試件峰值接近，也可能出現不同變形發展；應分開保留兩種資訊，並註明觀測到的表面範圍。",
+    "optionExplanations": [
+      "正確：兩項結果可同時存在而非互相替代",
+      "不能忽略已見非界面的路徑",
+      "整體峰值不決定局部路徑",
+      "不同模式不會自動使峰值量測無效"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4586",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4586,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜抗拉及彎曲試法",
+    "question": "研究者用較少試片的劈裂結果概估列印層間性質，報告最後寫成「所有列印混凝土的通用界面拉力」。何者適當？",
+    "options": [
+      "只要有一批結果大於澆製便可確認全球通用",
+      "以同一名詞描述所有列印材料就可通用",
+      "限定受測材料、方向及試法",
+      "既有劈裂試驗即可取代任何界面直接試驗"
+    ],
+    "answer": 2,
+    "solution": "有限試驗能提供所受測材料和加載方式的代表性結果，無法覆蓋不同設備、材料及界面狀態。若結論關於層間拉力，需交代試法如何使界面受力，並說明數據可適用的範圍。",
+    "explanation": "有限試驗能提供所受測材料和加載方式的代表性結果，無法覆蓋不同設備、材料及界面狀態。若結論關於層間拉力，需交代試法如何使界面受力，並說明數據可適用的範圍。",
+    "optionExplanations": [
+      "一個比較組不能推遍其他配置",
+      "名稱不是材料等效證據",
+      "正確：保留資料的條件及試法限制",
+      "劈裂與直接拉伸的應力狀態不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4587",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4587,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜室間比對與試驗品質",
+    "question": "積層混凝土室間比對報告，多家實驗室各用同一標準試驗計畫，但現地機臺與樣本來源仍可能不同。相同計畫能保證什麼？",
+    "options": [
+      "結果有差就表示至少一組作假",
+      "所有試體各方向的物性應必定相同",
+      "程序基準相同，試驗結果未必相同",
+      "已使所有機台校正值與材料組成自動一致"
+    ],
+    "answer": 2,
+    "solution": "共同試驗計畫能限制或記錄程序差異，使室間比較較可追蹤；它不會自動消除材料、切樣、設備或操作者的變異。研究仍需保存各自的實行記錄及差異，而非把所有結果視為可交換。",
+    "explanation": "共同試驗計畫能限制或記錄程序差異，使室間比較較可追蹤；它不會自動消除材料、切樣、設備或操作者的變異。研究仍需保存各自的實行記錄及差異，而非把所有結果視為可交換。",
+    "optionExplanations": [
+      "可有真實變異和量測差",
+      "程序相同不消除方向性",
+      "正確：標準程序提供可比基準但變異可能仍存",
+      "不能靠文件使設備材料一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4588",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4588,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜室間比對與試驗品質",
+    "question": "某實驗室發現一組列印砂漿試片尺寸偏離計畫，仍以透明註記留下原始數據。若與另組完全符合尺寸的試件比較，較好的分析作法是哪一個？",
+    "options": [
+      "把尺寸欄刪掉後合併所有數據成新基準",
+      "以全部結果的中位數保證可消除尺寸偏差",
+      "分層保留並分析程序偏差",
+      "只要數值偏高就納入，偏低就標遺失"
+    ],
+    "answer": 2,
+    "solution": "材料試驗的名義量可能受尺寸、切口及支承範圍影響。應保留原始讀值和程序偏差，並在分析中分組或進行敏感度檢查，不應只按結果高低決定是否剔除，否則會混入人為選擇。",
+    "explanation": "材料試驗的名義量可能受尺寸、切口及支承範圍影響。應保留原始讀值和程序偏差，並在分析中分組或進行敏感度檢查，不應只按結果高低決定是否剔除，否則會混入人為選擇。",
+    "optionExplanations": [
+      "刪欄會失去核對條件",
+      "中位數不能保證消除系統性的尺寸影響",
+      "正確：保留偏差及可比較的範圍",
+      "以結果篩選可能偏誤結論"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4589",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4589,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜室間比對與試驗品質",
+    "question": "三家實驗室甲乙丙分別發布了二、四、六個試樣的同方向印製混凝土平均模數，依序為二十、二十一、二十四。若想讓每一個試樣等權，而非讓每家實驗室等權，總平均何者正確？",
+    "options": [
+      "二十一點六七",
+      "二十四點零零",
+      "二十二點零零",
+      "二十二點三三"
+    ],
+    "answer": 3,
+    "solution": "在假定各平均已四捨五入至可用精度的課堂算式中，應乘上各室的試樣數後加總，最後除以總樣本十二。分子為四十加八十四加一百四十四，共二百六十八；除十二約為二十二點三三。",
+    "explanation": "在假定各平均已四捨五入至可用精度的課堂算式中，應乘上各室的試樣數後加總，最後除以總樣本十二。分子為四十加八十四加一百四十四，共二百六十八；除十二約為二十二點三三。",
+    "optionExplanations": [
+      "使用三個室平均等權",
+      "僅採試樣數最多的實驗室",
+      "不是依指定樣本數權重",
+      "正確：按各室實際試樣數加權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4590",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4590,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜室間比對與試驗品質",
+    "question": "十支列印混凝土試樣均從同一條大型印製試體切取，另外五支來自五條互相獨立的試體。若直接將十五支全當成十五個獨立的印製批次，哪裡有問題？",
+    "options": [
+      "要求把五支獨立來源刪除才可比較",
+      "樣本越多必表示上游批次完全獨立",
+      "十五切片並非十五獨立來源",
+      "各試樣各有編號即可保證獨立"
+    ],
+    "answer": 2,
+    "solution": "同一大型試體切出的多支試樣可能共享原料、印製及環境的來源變異。它們能提供同一上游樣本的重複資料，但不是不同印製批次的獨立重複。比較時應保留上游試體及切片的分層。",
+    "explanation": "同一大型試體切出的多支試樣可能共享原料、印製及環境的來源變異。它們能提供同一上游樣本的重複資料，但不是不同印製批次的獨立重複。比較時應保留上游試體及切片的分層。",
+    "optionExplanations": [
+      "不同來源仍有價值且應分層",
+      "多讀值可以來自共同來源",
+      "正確：區分切片層次及上游來源層次",
+      "編號不能消除共有來源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4591",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4591,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜室間比對與試驗品質",
+    "question": "公開室間研究指出一個實驗室的列印試片採樣方向有疑義，其他實驗室紀錄完整。欲檢查是否影響跨室結論，何項作法最透明？",
+    "options": [
+      "只保留較明顯支持結論的分析版本",
+      "把方向可疑結果改標成與趨勢一致的組別",
+      "直接刪除不確定組，且不留下樣本數",
+      "同時報告納入及暫不納入疑義組的結果和理由"
+    ],
+    "answer": 3,
+    "solution": "當缺少可追蹤的方向紀錄時，可以先保留標記並做有無該組的敏感度比較。公開兩種範圍、樣本數和排除理由，可讓讀者判別結論是否依賴該組，也避免把未確認的資料寫成已證實。",
+    "explanation": "當缺少可追蹤的方向紀錄時，可以先保留標記並做有無該組的敏感度比較。公開兩種範圍、樣本數和排除理由，可讓讀者判別結論是否依賴該組，也避免把未確認的資料寫成已證實。",
+    "optionExplanations": [
+      "只挑一個版本會遮蔽不確定性",
+      "以趨勢反過來修改原條件會偏誤",
+      "不透明刪除會讓範圍難確認",
+      "正確：可追蹤納入條件及結果敏感性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4592",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4592,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜室間比對與試驗品質",
+    "question": "只收到另一實驗室格式轉換後的一欄數據，有些試片沒有載入方向。要納入列印混凝土方向性比較，應如何標注？",
+    "options": [
+      "直接把測得的所有力值都刪除以後再改寫",
+      "將方向空白的讀值全補到樣本數最少的一組",
+      "以數值大小猜測哪個一定沿層或跨層",
+      "標為方向未確認，勿將它們猜配到任一方向組"
+    ],
+    "answer": 3,
+    "solution": "方向欄位是研究目標的主要條件。缺失時可以保留原始反應供其他分析，但不能憑數值大小或想平衡人數就自行歸組。必須回查切樣及載向紀錄才能進行可靠的方向比較。",
+    "explanation": "方向欄位是研究目標的主要條件。缺失時可以保留原始反應供其他分析，但不能憑數值大小或想平衡人數就自行歸組。必須回查切樣及載向紀錄才能進行可靠的方向比較。",
+    "optionExplanations": [
+      "缺欄位不表示原始量測可任意刪除",
+      "會製造從未記錄的方向資訊",
+      "隱含了欲驗證的既定大小關係",
+      "正確：保留未確認狀態與資料完整性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4593",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4593,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜室間比對與試驗品質",
+    "question": "模型先以某家實驗室的列印試體資料調參，後來想用另家結果當外部核對；發現兩家有不同試片方向定義。先要做哪件事？",
+    "options": [
+      "選第二家最接近的一個值視為全部吻合",
+      "只需把兩組圖上方向文字改成相同",
+      "對齊方向與條件後再驗證",
+      "先用第二家資料改參數，再稱獨立結果"
+    ],
+    "answer": 2,
+    "solution": "不同來源的資料能作外部核對，前提是知道與模型對應的物理方向及測試條件。未先對齊定義就拿來比可能反映方法差而非模型差；再用新資料調整參數也會失去該部分的獨立性。",
+    "explanation": "不同來源的資料能作外部核對，前提是知道與模型對應的物理方向及測試條件。未先對齊定義就拿來比可能反映方法差而非模型差；再用新資料調整參數也會失去該部分的獨立性。",
+    "optionExplanations": [
+      "單一選擇值不能概括整組曲線",
+      "統一文字未必改變切樣方向",
+      "正確：先做物理條件對齊後固定模型比對",
+      "重調會變成新校正"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4594",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4594,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "積層列印混凝土室間試驗｜室間比對與試驗品質",
+    "question": "室間試驗部分實驗室僅做壓縮，部分也做拉伸或彎曲。若組合資料表寫成「每一實驗室都驗證所有測試法」，應改為何？",
+    "options": [
+      "列參與各試法的實驗室與樣本持有情形",
+      "把所有不同試驗欄合成一欄並刪除來源",
+      "不論未試驗的欄位都補零",
+      "一律以有彎曲資料的實驗室代替未做的單位"
+    ],
+    "answer": 0,
+    "solution": "並非所有實驗室都進行相同的測試。報告應標明參與範圍與未執行的項目；未測試不等於反應為零，也不應把其他單位的讀值填入缺項。這能保留不同測試法樣本量的透明度。",
+    "explanation": "並非所有實驗室都進行相同的測試。報告應標明參與範圍與未執行的項目；未測試不等於反應為零，也不應把其他單位的讀值填入缺項。這能保留不同測試法樣本量的透明度。",
+    "optionExplanations": [
+      "正確：讓數據分母與參與範圍清楚",
+      "合欄會丟失試法差與原始來源",
+      "無觀測不是測量零",
+      "其他來源不能替代"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RILEM 304-ADC 原始室間研究：試驗方法與壓縮結果",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02686-x"
+      },
+      {
+        "title": "RILEM 304-ADC 原始室間研究：彎曲及抗拉試驗對照",
+        "url": "https://link.springer.com/article/10.1617/s11527-025-02687-w"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
