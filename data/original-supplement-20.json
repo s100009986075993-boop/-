@@ -11310,5 +11310,3809 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4328",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4328,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：導軌後舌查驗",
+    "question": "Rev-A-Shelf 53WC 靜態樣板在預組導軌時，軌靠到側件，正面螺絲也已鎖，後方金屬舌片卻未咬合。按 I-53WC-0225，該節點如何判定？",
+    "options": [
+      "導軌已有正面螺絲，後舌可保持外露",
+      "後舌仍未入位，不可只憑正面有螺絲放行",
+      "後舌只做裝箱辨識，用後也不需咬合",
+      "將櫃門前片裝好後便會代替後舌接合"
+    ],
+    "answer": 1,
+    "solution": "這份手冊在軌與左右側件組起來的第一步，明示導軌應接到後方金屬舌片；正面螺絲的存在只證明其中另一個位置已安裝。品管應先確認後部接合是否完整，再檢查底盤關係。門板是後續安裝的飾面件，不能替代上一步的後舌介面。",
+    "explanation": "這份手冊在軌與左右側件組起來的第一步，明示導軌應接到後方金屬舌片；正面螺絲的存在只證明其中另一個位置已安裝。品管應先確認後部接合是否完整，再檢查底盤關係。門板是後續安裝的飾面件，不能替代上一步的後舌介面。",
+    "optionExplanations": [
+      "只查到了另一處螺絲",
+      "正確：手冊的後舌咬合條件尚未達成",
+      "原廠將其畫成接合件",
+      "門板不在導軌後側界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf I-53WC-0225 組裝與櫃門安裝原廠手冊",
+        "url": "https://s1.img-b.com/build.com/mediabase/specifications/rev-a-shelf/1191174/rev-a-shelf-53wc-1535scdm-1-installation-sheet.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4329",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4329,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：模板的嵌門退距",
+    "question": "53WC 的櫃門在關閉時嵌於開口內。模板位置若照無門板時櫃面前緣，將忽略什麼項目？",
+    "options": [
+      "內嵌門不改變底部模板的前後位置",
+      "要將模板按內嵌門厚度後退",
+      "要把模板向外推出相同的門厚",
+      "要將模板以門高的一半向上抬"
+    ],
+    "answer": 1,
+    "solution": "原廠的底盤放樣是在櫃底以模板標定位，但特別提醒嵌入門的門片本身將占用開口內的前後空間，因此模板要後退以配合門厚。這個調整與門板向上下推移無關，也不是門高覆疊的計算；即使門面規格不變，仍應在粗定位圖上交代模板基準。",
+    "explanation": "原廠的底盤放樣是在櫃底以模板標定位，但特別提醒嵌入門的門片本身將占用開口內的前後空間，因此模板要後退以配合門厚。這個調整與門板向上下推移無關，也不是門高覆疊的計算；即使門面規格不變，仍應在粗定位圖上交代模板基準。",
+    "optionExplanations": [
+      "忽略原廠對內嵌位置的註記",
+      "正確：方向及要配合的門板厚度正確",
+      "向外移會加劇前後干涉",
+      "門高不是此模板的軸向扣量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf I-53WC-0225 組裝與櫃門安裝原廠手冊",
+        "url": "https://s1.img-b.com/build.com/mediabase/specifications/rev-a-shelf/1191174/rev-a-shelf-53wc-1535scdm-1-installation-sheet.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4330",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4330,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：覆蓋門孔位換算",
+    "question": "53WC 原廠門板定位表的開口高 23 英吋，置中的覆蓋門高 24½ 英吋。已由開口下緣量出槽孔定位為 3¼ 英吋。由門下緣重標，應為多少？",
+    "options": [
+      "三又四分之一英吋",
+      "四又四分之三英吋",
+      "四英吋",
+      "二又二分之一英吋"
+    ],
+    "answer": 2,
+    "solution": "門板比開口高一又二分之一英吋，且置中，所以每端覆疊四分之三英吋。手冊說門大於開口時要加上覆疊量，故從較低的新門下緣量到同一槽孔為三又四分之一再加四分之三，等於四英吋。不能把兩端總差全部算在下邊，或將覆疊關係顛倒。",
+    "explanation": "門板比開口高一又二分之一英吋，且置中，所以每端覆疊四分之三英吋。手冊說門大於開口時要加上覆疊量，故從較低的新門下緣量到同一槽孔為三又四分之一再加四分之三，等於四英吋。不能把兩端總差全部算在下邊，或將覆疊關係顛倒。",
+    "optionExplanations": [
+      "沒有納入新下緣落差",
+      "錯把門與洞的全高差加在一端",
+      "正確：置中覆量為四分之三且須往上加",
+      "用了嵌門時的減法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf I-53WC-0225 門板放樣",
+        "url": "https://s1.img-b.com/build.com/mediabase/specifications/rev-a-shelf/1191174/rev-a-shelf-53wc-1535scdm-1-installation-sheet.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4331",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4331,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：厚部與門架墊塊",
+    "question": "Rev-A-Shelf 53WC 樣板門的中間是較薄填板，厚料在外側，原托架碰不到。手冊列的塑膠間隔件應查何種用途？",
+    "options": [
+      "墊高桶底以代替較大容量桶",
+      "隔開兩只垃圾桶使不必安裝門架",
+      "塞於滑軌底面使整個架體超高",
+      "使門架伸到門板較厚部分固定"
+    ],
+    "answer": 3,
+    "solution": "原廠寫明門上托架應對應門板較厚區域，並提供塑膠墊件供托架在必要時加長到達該區。安裝處理的是門面承接的厚部位置，不是提高滑軌、桶底或隔開雙桶。已經定位到薄填板時，不能用外觀平整證明該組門面托架符合原廠配合方式。",
+    "explanation": "原廠寫明門上托架應對應門板較厚區域，並提供塑膠墊件供托架在必要時加長到達該區。安裝處理的是門面承接的厚部位置，不是提高滑軌、桶底或隔開雙桶。已經定位到薄填板時，不能用外觀平整證明該組門面托架符合原廠配合方式。",
+    "optionExplanations": [
+      "桶的容量與該墊件用途無關",
+      "墊塊不能取代門架本體",
+      "墊件不屬滑軌底下的高程處理",
+      "正確：對應手冊的托架展距與門厚部"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf I-53WC-0225 組裝與櫃門安裝原廠手冊",
+        "url": "https://s1.img-b.com/build.com/mediabase/specifications/rev-a-shelf/1191174/rev-a-shelf-53wc-1535scdm-1-installation-sheet.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4332",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4332,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：單桶後部固定",
+    "question": "Rev-A-Shelf 53WC 單桶到貨樣品後方有一道連接件，清冊希望知道它不只是外觀裝飾。依 I-53WC-0225 如何說明？",
+    "options": [
+      "能取代安在後面的所有導軌和墊塊",
+      "能留住單桶位置並分出後方收納區",
+      "能將單桶自動切換為第二容器",
+      "能取消櫃底架並改由櫃側承接"
+    ],
+    "answer": 1,
+    "solution": "手冊在最後放入桶的步驟指明，單桶型有連接件維持桶的位置，也在後部形成一處收納區。它沒有增加第二桶的功能，也不能當作導軌本身。查驗應看現場桶數與配合方式，不能看到一條後部金屬件，就認定已具其他容量或固定性能。",
+    "explanation": "手冊在最後放入桶的步驟指明，單桶型有連接件維持桶的位置，也在後部形成一處收納區。它沒有增加第二桶的功能，也不能當作導軌本身。查驗應看現場桶數與配合方式，不能看到一條後部金屬件，就認定已具其他容量或固定性能。",
+    "optionExplanations": [
+      "連接件不能代替軌和門架間隔件",
+      "正確：兩個作用均在指定單桶說明",
+      "物件仍是一只桶而非雙桶機構",
+      "原廠底架安裝方式並未改變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf I-53WC-0225 組裝與櫃門安裝原廠手冊",
+        "url": "https://s1.img-b.com/build.com/mediabase/specifications/rev-a-shelf/1191174/rev-a-shelf-53wc-1535scdm-1-installation-sheet.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4333",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4333,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：名義櫃體與實際寬",
+    "question": "原廠 Orion Gray 表把 53WC-1535SCDM-113 與 53WC-1527SCDM-213 同列十五英吋櫃體。條件只核名義機構寬是否不逾實測淨寬十一英吋。哪一個組合符合？",
+    "options": [
+      "雙27夸脫符合，單35夸脫不符合",
+      "單35夸脫符合，雙27夸脫不符合",
+      "兩種都符合，標稱櫃級相同",
+      "兩種都不符合，均需十五英吋淨寬"
+    ],
+    "answer": 1,
+    "solution": "同為十五英吋櫃級是原廠對櫃體的級別，不是此設備實際寬度。原廠單桶款寬十又八分之七，低於十一；雙桶款寬十一又四分之一，則大於十一。只比幾何寬得到上述結果，其他側邊安裝裕度、門前干涉與深度仍須按詳圖單獨審查。",
+    "explanation": "同為十五英吋櫃級是原廠對櫃體的級別，不是此設備實際寬度。原廠單桶款寬十又八分之七，低於十一；雙桶款寬十一又四分之一，則大於十一。只比幾何寬得到上述結果，其他側邊安裝裕度、門前干涉與深度仍須按詳圖單獨審查。",
+    "optionExplanations": [
+      "把兩款寬窄關係對調",
+      "正確：各款實寬位於十一英吋不同側",
+      "櫃級同不等於本體同寬",
+      "混淆櫃級與淨開口的買料基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf 53WC Orion Gray 原廠型錄",
+        "url": "https://rev-a-shelf.com/media/wysiwyg/pdf/236_IWF_NP2018_Lores.pdf#page=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4334",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4334,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：側吊與底托圖樣",
+    "question": "Rev-A-Shelf 兩種木框滑出桶 4WCTM 與 4WCBM 的簡圖都被寫成底部固定。按原廠系列資料，哪份更改正確？",
+    "options": [
+      "兩款都只能吊在活動門背面",
+      "4WCTM 裝至櫃側，4WCBM 裝在櫃底",
+      "4WCBM 裝至櫃側，4WCTM 裝在櫃底",
+      "兩款皆裝到櫃側板不碰櫃底"
+    ],
+    "answer": 1,
+    "solution": "兩款都可見楓木框與附設的門面托架，外觀像並不表示與櫃體固定的位置一樣。系列資料把前一種說成側牆安裝，後一種說成櫃底安裝；若底部已被其他件占住，不能照同一份簡圖辦。門架接到門面是另一個介面，與系統固定到櫃體不是一回事。",
+    "explanation": "兩款都可見楓木框與附設的門面托架，外觀像並不表示與櫃體固定的位置一樣。系列資料把前一種說成側牆安裝，後一種說成櫃底安裝；若底部已被其他件占住，不能照同一份簡圖辦。門架接到門面是另一個介面，與系統固定到櫃體不是一回事。",
+    "optionExplanations": [
+      "門架不取代櫃體固定部位",
+      "正確：同時對應兩系列的固定位置",
+      "互換側與底的原廠說法",
+      "後者其實是底裝"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf 4WCTM 原廠型錄",
+        "url": "https://rev-a-shelf.com/media/wysiwyg/pdf/wastecontainerbroch_final_Lores.pdf#page=15"
+      },
+      {
+        "title": "Rev-A-Shelf 4WCBM 原廠型錄",
+        "url": "https://rev-a-shelf.com/media/wysiwyg/pdf/wastecontainerbroch_final_Lores.pdf#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4335",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4335,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：桶蓋採購邊界",
+    "question": "Rev-A-Shelf 5149 核定單35夸脫基本套組，同時要求一個原廠聚合物桶蓋。採購把桶蓋當作基本箱內預設隨附，依原廠表如何更正？",
+    "options": [
+      "每箱固定附兩個桶蓋，無須備品",
+      "原廠無任何三十五夸脫桶蓋可配",
+      "桶蓋有供應但另售，應另列一項",
+      "桶蓋在所有標準箱內，不能另外採購"
+    ],
+    "answer": 2,
+    "solution": "5149 的原廠系列表說三十五和五十夸脫聚合物桶蓋有對應產品但需另外購買。單桶可以有餐廚收納和加蓋需求，是否附貨不能從桶數或面板套裝名推論。應以清單分別確認桶、底部組件和配套桶蓋的供應，避免安裝完成才發現附件漏訂。",
+    "explanation": "5149 的原廠系列表說三十五和五十夸脫聚合物桶蓋有對應產品但需另外購買。單桶可以有餐廚收納和加蓋需求，是否附貨不能從桶數或面板套裝名推論。應以清單分別確認桶、底部組件和配套桶蓋的供應，避免安裝完成才發現附件漏訂。",
+    "optionExplanations": [
+      "單桶和雙桶不會自動附兩蓋",
+      "原廠確實列出相應容量的可選蓋",
+      "正確：列為配套另購符合原廠",
+      "原廠沒有把桶蓋列為預設隨箱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf 5149 系列原廠型錄",
+        "url": "https://rev-a-shelf.com/media/wysiwyg/pdf/wastecontainerbroch_final_Lores.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4336",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4336,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：兩方向模板基準",
+    "question": "Rev-A-Shelf 5149 T-5149-D3550-0119 樣板定位時，哪個做法同時符合原廠指定的左右基準與前後基準？",
+    "options": [
+      "模板置中，紙樣前緣齊關閉門板的背面",
+      "模板置中，紙樣後緣齊櫃門的正面",
+      "模板靠左，紙樣後緣齊關閉門板的背面",
+      "模板靠右，紙樣前緣齊櫃門的正面"
+    ],
+    "answer": 0,
+    "solution": "原廠模板要左右置中，又要以模板的紙前緣對門板背面。兩個方向不能互相代替，若只把紙樣向左右調到視覺對稱但不查前緣，仍可能讓底座相對門片的位置偏前或偏後。記錄應以實際關門的那一面作基準，不把面板厚度忽略。",
+    "explanation": "原廠模板要左右置中，又要以模板的紙前緣對門板背面。兩個方向不能互相代替，若只把紙樣向左右調到視覺對稱但不查前緣，仍可能讓底座相對門片的位置偏前或偏後。記錄應以實際關門的那一面作基準，不把面板厚度忽略。",
+    "optionExplanations": [
+      "正確：左右置中及前緣對門背均正確",
+      "模板後緣與門正面的兩個參照都錯",
+      "用錯模板邊且未左右置中",
+      "左右及前後都與原模板對法不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf T-5149-D3550-0119 原廠定位模板",
+        "url": "https://images.thdstatic.com/catalog/pdfImages/0a/0a38fabc-c778-4564-b3eb-9dbcc7a4ef02.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4337",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4337,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：試黏與永久固定",
+    "question": "5149 雙桶示範門已用附的雙面膠對正，安裝班組想先呈報永久固定已完成。原廠手冊如何區分兩個工序？",
+    "options": [
+      "先有雙面膠便表示所附螺絲用於第一次調平",
+      "雙面膠只試定位，後續以指定螺絲固定門板",
+      "只要雙面膠黏得緊，永久門面固定就是膠帶",
+      "永久門片由桶架滑到定位時自然卡合"
+    ],
+    "answer": 1,
+    "solution": "該模板說明先用雙面膠把門板暫時定位，然後小心拉出並用指定螺絲把門和支架永久連接。兩個步驟用途不同，試黏能留住定位面但不能取代最終固定。點交照片若只看到暫黏的門縫整齊，應標為定位完成而不是永久安裝完成。",
+    "explanation": "該模板說明先用雙面膠把門板暫時定位，然後小心拉出並用指定螺絲把門和支架永久連接。兩個步驟用途不同，試黏能留住定位面但不能取代最終固定。點交照片若只看到暫黏的門縫整齊，應標為定位完成而不是永久安裝完成。",
+    "optionExplanations": [
+      "螺絲是最終固定而非試對水平",
+      "正確：保留試黏與機械固定的分界",
+      "套件膠帶不是永久固定材料",
+      "桶架滑行不會形成指定門固定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf T-5149-D3550-0119 原廠定位模板",
+        "url": "https://images.thdstatic.com/catalog/pdfImages/0a/0a38fabc-c778-4564-b3eb-9dbcc7a4ef02.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4338",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4338,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：門板固定量",
+    "question": "5149 雙35或雙50夸脫模板規定，最後要用所有八支指定短螺絲鎖門。一區三台，工料清冊另抓兩支備品，只計門板固定的短螺絲需幾支？",
+    "options": [
+      "二十六支",
+      "二十四支",
+      "十五支",
+      "十七支"
+    ],
+    "answer": 0,
+    "solution": "每台八支是從門面裝入托架的固定件，不是每台鎖底座的五支。三台乘八等於二十四，再依題目加兩支備品為二十六。備品兩支是全區共有，不能逐台加，也不把其他類別安裝螺絲或附設門面的拉手算進同一個數量欄位。",
+    "explanation": "每台八支是從門面裝入托架的固定件，不是每台鎖底座的五支。三台乘八等於二十四，再依題目加兩支備品為二十六。備品兩支是全區共有，不能逐台加，也不把其他類別安裝螺絲或附設門面的拉手算進同一個數量欄位。",
+    "optionExplanations": [
+      "正確：計入三台實裝與全區備品",
+      "少計題設兩支備品",
+      "誤用底板固定數且漏備品",
+      "誤用每台五支底板固定件再加備品"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf T-5149-D3550-0119 原廠定位模板",
+        "url": "https://images.thdstatic.com/catalog/pdfImages/0a/0a38fabc-c778-4564-b3eb-9dbcc7a4ef02.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4339",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4339,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：門架高低調位",
+    "question": "Rev-A-Shelf 5149 只要調裝好門片相對框架的上下位置，不希望改它的左右中心，按原廠圖四優先對照哪個部位？",
+    "options": [
+      "支架後側使門前後傾斜的調整槽",
+      "兩條導軌最後端用來限位的舌片",
+      "底座相對櫃底的前後模板邊",
+      "直接連到門板托架的垂直槽"
+    ],
+    "answer": 3,
+    "solution": "原廠把門面的位置調整按方向分開，與門板相連的垂直槽就是上下一向的調整介面。前後模板用於櫃底放樣、導軌尾端接合是另件施工，裙板下方的傾斜調整也不是改高低。先確定現場要修的方向，可以避免移錯零件並引入新的面縫偏差。",
+    "explanation": "原廠把門面的位置調整按方向分開，與門板相連的垂直槽就是上下一向的調整介面。前後模板用於櫃底放樣、導軌尾端接合是另件施工，裙板下方的傾斜調整也不是改高低。先確定現場要修的方向，可以避免移錯零件並引入新的面縫偏差。",
+    "optionExplanations": [
+      "傾斜槽用於前後姿態",
+      "導軌限位不是門面找高用",
+      "底板模板不作門上下調整",
+      "正確：垂直槽對應題設高低調整"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf T-5149-D3550-0119 原廠定位模板",
+        "url": "https://images.thdstatic.com/catalog/pdfImages/0a/0a38fabc-c778-4564-b3eb-9dbcc7a4ef02.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4340",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4340,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：門片傾角機構",
+    "question": "5149 裝完後門片下部齊平、上部向外偏，暫只查手冊所指的傾角調整原理，不談更換門。哪一種判讀符合原廠圖五？",
+    "options": [
+      "用玻璃門鉸鏈做傾斜修正，櫃架不變動",
+      "前面螺絲須全部取消而由後方單點翻折",
+      "門的傾角靠左右移動整個櫃底模板修正",
+      "後面槽孔讓門可繞托架前方作姿態修正"
+    ],
+    "answer": 3,
+    "solution": "圖五在裙板下指示傾角調整的位置，並說明後部是槽孔，容許門在托架前側作轉動。這不是單純將門沿垂直槽提升，也不表示要拋棄前端的固定件。題目僅比對方案原理，實際若櫃身未方正，應在門面微調前先把既有誤差分立記錄。",
+    "explanation": "圖五在裙板下指示傾角調整的位置，並說明後部是槽孔，容許門在托架前側作轉動。這不是單純將門沿垂直槽提升，也不表示要拋棄前端的固定件。題目僅比對方案原理，實際若櫃身未方正，應在門面微調前先把既有誤差分立記錄。",
+    "optionExplanations": [
+      "這不是玻璃門鉸鏈介面",
+      "手冊不要求取消全部前螺絲",
+      "櫃底左右移動會改別的方向",
+      "正確：原廠所標的後槽及前方轉動點相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf T-5149-D3550-0119 原廠定位模板",
+        "url": "https://images.thdstatic.com/catalog/pdfImages/0a/0a38fabc-c778-4564-b3eb-9dbcc7a4ef02.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4341",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4341,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：櫃底路徑是否需拆軌",
+    "question": "5149 雙35或雙50夸脫底架樣板從完整開口可就位。工序審查者提出「不拆開兩側滑軌就不能固定櫃底」。原廠模板怎麼區分？",
+    "options": [
+      "每次一定分開滑軌，否則原廠不允許安裝",
+      "不論空間障礙，原廠禁止分開任何滑軌",
+      "先拆去滑軌後留門板直接連到固定底架",
+      "可在需要時分開滑軌，並非每次一定拆軌"
+    ],
+    "answer": 3,
+    "solution": "原廠在底部固定步驟中允許有施工便利時分開滑軌，但也明說拆離不是必要。現場是否需額外拆件應由作業空間決定，不能把允許手段寫成共同的必做工序。也不能為了省事省去滑軌本身，分開方便安裝與交付不需要導軌是不同意思。",
+    "explanation": "原廠在底部固定步驟中允許有施工便利時分開滑軌，但也明說拆離不是必要。現場是否需額外拆件應由作業空間決定，不能把允許手段寫成共同的必做工序。也不能為了省事省去滑軌本身，分開方便安裝與交付不需要導軌是不同意思。",
+    "optionExplanations": [
+      "把可選方式誤定為必要",
+      "原廠並未禁止在需要時分開",
+      "使用功能仍需原設滑軌",
+      "正確：符合原廠的可選工序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf T-5149-D3550-0119 原廠定位模板",
+        "url": "https://images.thdstatic.com/catalog/pdfImages/0a/0a38fabc-c778-4564-b3eb-9dbcc7a4ef02.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4342",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4342,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：標稱高度變更檢核",
+    "question": "局部櫃內只剩淨高 21 英吋。Rev-A-Shelf 53WC-1535SCDM-113 與 53WC-1550SCDM-113 的深寬另已處理，若設計想把已評估的單35夸脫改為單50夸脫，按型錄名義高度何者正確？",
+    "options": [
+      "改後仍有一又八分之七英吋餘量",
+      "改後恰與二十一英吋齊平",
+      "改後超過上限一又八分之七英吋",
+      "改後名義比原型低三又八分之七英吋"
+    ],
+    "answer": 2,
+    "solution": "型錄單五十夸脫款高二十二又八分之七英吋，比櫃內二十一高一又八分之七，故幾何尺寸先不通過。較小的單三十五夸脫高度十九，不可把同級櫃寬或相同樣式代成同高度。此處只算器具外形，不是容器能否從上方抽換的服務檢討。",
+    "explanation": "型錄單五十夸脫款高二十二又八分之七英吋，比櫃內二十一高一又八分之七，故幾何尺寸先不通過。較小的單三十五夸脫高度十九，不可把同級櫃寬或相同樣式代成同高度。此處只算器具外形，不是容器能否從上方抽換的服務檢討。",
+    "optionExplanations": [
+      "量值相同但大小關係反了",
+      "型錄高度高於二十一",
+      "正確：高與上限相減得該超出量",
+      "較大容器機架組合並非較低"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf 53WC Orion Gray 原廠型錄",
+        "url": "https://rev-a-shelf.com/media/wysiwyg/pdf/236_IWF_NP2018_Lores.pdf#page=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4343",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4343,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：側框機構材料",
+    "question": "設計把 Rev-A-Shelf 5149 樣本架列為楓木燕尾框，對照 4WCBM 樣本也列同一材料。原廠系列型錄應如何修正？",
+    "options": [
+      "5149 保留楓木框，4WCBM 改寫陽極氧化鋁框",
+      "兩種都改為粉體鋼線框，沒有木與鋁選項",
+      "兩個都保留楓木燕尾框，僅桶件表面有差",
+      "5149 改寫陽極氧化鋁框，4WCBM 保留楓木燕尾框"
+    ],
+    "answer": 3,
+    "solution": "判讀材料欄應按系列與部件核對。產品型錄把五一四九的框體明列為陽極氧化鋁，四系底托款則明列楓木燕尾框，桶若同為聚合物也不能反推架材相同。施工備品和立面樣本應分開貼上框材與面板色，不用另一系列的框樣代填。",
+    "explanation": "判讀材料欄應按系列與部件核對。產品型錄把五一四九的框體明列為陽極氧化鋁，四系底托款則明列楓木燕尾框，桶若同為聚合物也不能反推架材相同。施工備品和立面樣本應分開貼上框材與面板色，不用另一系列的框樣代填。",
+    "optionExplanations": [
+      "把兩個框材對調了",
+      "粉體鋼線屬其他產品而非這兩列",
+      "5149 的框不是楓木",
+      "正確：框材分別符合各自的原廠型錄"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf 5149 系列原廠型錄",
+        "url": "https://rev-a-shelf.com/media/wysiwyg/pdf/wastecontainerbroch_final_Lores.pdf#page=8"
+      },
+      {
+        "title": "Rev-A-Shelf 4WCBM 原廠型錄",
+        "url": "https://rev-a-shelf.com/media/wysiwyg/pdf/wastecontainerbroch_final_Lores.pdf#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4344",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4344,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：雙桶名義容積目標",
+    "question": "Rev-A-Shelf 53WC 型錄有雙27與雙35夸脫。題定每台至少 65 夸脫的名義總容積、兩桶均使用且不混裝不同機架，其他條件不論。哪個通過？",
+    "options": [
+      "雙27與雙35兩款均不足",
+      "只有雙27夸脫型足夠",
+      "只有雙35夸脫型足夠",
+      "雙27與雙35兩款均足夠"
+    ],
+    "answer": 2,
+    "solution": "雙桶總量把每只的名義容積分別加起來，兩只二十七是五十四，兩只三十五是七十，門檻為六十五，所以只後者足夠。此處先比較名義容積，不保證可容任何形狀物件，也不代表垃圾重量可以依容積同比例增加。櫃洞尺寸及服務路徑仍需另審。",
+    "explanation": "雙桶總量把每只的名義容積分別加起來，兩只二十七是五十四，兩只三十五是七十，門檻為六十五，所以只後者足夠。此處先比較名義容積，不保證可容任何形狀物件，也不代表垃圾重量可以依容積同比例增加。櫃洞尺寸及服務路徑仍需另審。",
+    "optionExplanations": [
+      "七十已達六十五",
+      "把兩組容積判斷倒轉",
+      "正確：七十超過門檻，五十四低於門檻",
+      "五十四未達六十五"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf 53WC Orion Gray 原廠型錄",
+        "url": "https://rev-a-shelf.com/media/wysiwyg/pdf/236_IWF_NP2018_Lores.pdf#page=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4345",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4345,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：扣件分層點收",
+    "question": "Rev-A-Shelf 53WC 的新版組裝書，底盤接到導軌使用 M4×10 毫米平頭件。五台同型樣架均用足數，加兩支整組備品，這個子項需領幾支？",
+    "options": [
+      "二十二支",
+      "四十二支",
+      "十二支",
+      "二十支"
+    ],
+    "answer": 0,
+    "solution": "原廠先接導軌到側件，再另列底盤到導軌所用的四支指定平頭螺絲。本題只計後一層介面，五台實裝二十支，再加兩支備品，合二十二支。每台用於框架接櫃底的八支和導軌接側件的兩支，均不應加在這項短平頭扣件中。",
+    "explanation": "原廠先接導軌到側件，再另列底盤到導軌所用的四支指定平頭螺絲。本題只計後一層介面，五台實裝二十支，再加兩支備品，合二十二支。每台用於框架接櫃底的八支和導軌接側件的兩支，均不應加在這項短平頭扣件中。",
+    "optionExplanations": [
+      "正確：底盤接軌每台四支乘五加二",
+      "把接櫃底的八支誤取代每台四支",
+      "誤用接導軌側件的每台兩支",
+      "只有二十支實裝未列備品"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf I-53WC-0225 組裝與櫃門安裝原廠手冊",
+        "url": "https://s1.img-b.com/build.com/mediabase/specifications/rev-a-shelf/1191174/rev-a-shelf-53wc-1535scdm-1-installation-sheet.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4346",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4346,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：左右支架門型展距",
+    "question": "Rev-A-Shelf 5149 同一靜態門架的兩個樣板，一個為全覆蓋門片，另一個為內嵌門片。依模板的側向原則，兩組支架如何相對定位？",
+    "options": [
+      "支架位置永遠固定，只改底架前後",
+      "兩組都移向同一側，不必核門型",
+      "覆蓋門支架偏中心，嵌門支架偏外",
+      "覆蓋門支架偏外，嵌門支架偏向中心"
+    ],
+    "answer": 3,
+    "solution": "原廠於試裝之前提示，嵌門要讓門板托架朝機台中心移，全覆蓋門則需要向外展。這是門板與固定厚部的左右對位，和模板依嵌門厚度作前後退縮屬不同方向。即便底架與櫃體都已就位，仍須按兩種門片形狀分別確認支架的相對位置。",
+    "explanation": "原廠於試裝之前提示，嵌門要讓門板托架朝機台中心移，全覆蓋門則需要向外展。這是門板與固定厚部的左右對位，和模板依嵌門厚度作前後退縮屬不同方向。即便底架與櫃體都已就位，仍須按兩種門片形狀分別確認支架的相對位置。",
+    "optionExplanations": [
+      "不應以底架前後調整取代左右展距",
+      "無依據將兩組移到同一側",
+      "將內移與外展顛倒",
+      "正確：與原廠兩種門型的側向原則一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf T-5149-D3550-0119 原廠定位模板",
+        "url": "https://images.thdstatic.com/catalog/pdfImages/0a/0a38fabc-c778-4564-b3eb-9dbcc7a4ef02.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4347",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4347,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：深向最接近值",
+    "question": "Rev-A-Shelf 53WC Orion Gray 兩款的櫃內可用名義深度只有 22³⁄₁₆ 英吋，寬、高均先不論。對深 22⅛ 的雙27和深 22¼ 的單35，何種檢核正確？",
+    "options": [
+      "雙27有十六分之一餘量，單35不足十六分之一",
+      "兩款深度一樣，均有十六分之一餘量",
+      "兩款深度雖不同，均不足十六分之一",
+      "雙27不足十六分之一，單35有十六分之一餘量"
+    ],
+    "answer": 0,
+    "solution": "統一用十六分之一英吋表示深向分數，淨空為三個十六分之一，雙桶為兩個十六分之一，單桶則為四個十六分之一。故兩款各差一格但正負相反。這只是在最接近的深向尺寸做紙面檢查，仍未計入關門後門板厚度與其他安裝餘量。",
+    "explanation": "統一用十六分之一英吋表示深向分數，淨空為三個十六分之一，雙桶為兩個十六分之一，單桶則為四個十六分之一。故兩款各差一格但正負相反。這只是在最接近的深向尺寸做紙面檢查，仍未計入關門後門板厚度與其他安裝餘量。",
+    "optionExplanations": [
+      "正確：大小夾在兩個深度值中間",
+      "兩款型錄深度有八分之一英吋差",
+      "較淺款仍在題設可用範圍",
+      "兩款通過方向調換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf 53WC Orion Gray 原廠型錄",
+        "url": "https://rev-a-shelf.com/media/wysiwyg/pdf/236_IWF_NP2018_Lores.pdf#page=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4348",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4348,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：門縫調整後鎖回",
+    "question": "53WC 樣板門縫偏心，調整側面托架螺栓後外觀已對齊。手冊規定調整完成尚須查哪一件事？",
+    "options": [
+      "將剛鬆開的托架側螺栓重新擰緊",
+      "以可拆除試黏膠帶替代調整螺栓",
+      "保持側螺栓鬆動以便日常使用時微調",
+      "用蓋子頂住門面，側螺栓不須處理"
+    ],
+    "answer": 0,
+    "solution": "原廠說調整門的位置時要鬆開門托架側部螺栓，門片對齊後要再擰緊。視覺外觀已正不代表固定狀態合格，品管須把重新確定固定留在查驗流程。日常活動發生在既有滑軌，不能靠故意留鬆門架螺栓達成，也不能用膠帶或桶蓋代替。",
+    "explanation": "原廠說調整門的位置時要鬆開門托架側部螺栓，門片對齊後要再擰緊。視覺外觀已正不代表固定狀態合格，品管須把重新確定固定留在查驗流程。日常活動發生在既有滑軌，不能靠故意留鬆門架螺栓達成，也不能用膠帶或桶蓋代替。",
+    "optionExplanations": [
+      "正確：調整完仍要復核側栓固定",
+      "臨時膠帶未承接側部緊固",
+      "保持鬆動和原廠收尾要求相反",
+      "桶蓋不屬門托架的固定要件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf I-53WC-0225 組裝與櫃門安裝原廠手冊",
+        "url": "https://s1.img-b.com/build.com/mediabase/specifications/rev-a-shelf/1191174/rev-a-shelf-53wc-1535scdm-1-installation-sheet.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4349",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4349,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：調位方向橫移",
+    "question": "5149 的門面高度與傾角均已合格，只需讓門向左平移。原廠圖四對應哪種調整方式？",
+    "options": [
+      "以直接接門的垂直槽把門片往上調",
+      "把櫃底定位模板往後推以改橫向門縫",
+      "使用連到兩托架的四個螺帽作水平移位",
+      "用裙下後槽讓門片繞前端調傾角"
+    ],
+    "answer": 2,
+    "solution": "原廠把上下、左右及傾斜列成不同微調。本題不希望改變合格的高度與傾角，應查連到兩處支架的四個螺帽所對應的左右調整。若沿垂直槽移位或使用後部傾角機構，會改錯方向；櫃底模板則對應安裝基準而非已裝門片的左右調節。",
+    "explanation": "原廠把上下、左右及傾斜列成不同微調。本題不希望改變合格的高度與傾角，應查連到兩處支架的四個螺帽所對應的左右調整。若沿垂直槽移位或使用後部傾角機構，會改錯方向；櫃底模板則對應安裝基準而非已裝門片的左右調節。",
+    "optionExplanations": [
+      "改的是已通過的高度",
+      "前後模板不決定門的橫向微調",
+      "正確：原廠圖四的水平調整分項",
+      "改的是已通過的傾角"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf T-5149-D3550-0119 原廠定位模板",
+        "url": "https://images.thdstatic.com/catalog/pdfImages/0a/0a38fabc-c778-4564-b3eb-9dbcc7a4ef02.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4350",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4350,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：5SBWC 色蓋識別",
+    "question": "Rev-A-Shelf 5SBWC 原廠資料的兩桶用途將 15 公升垃圾桶與 8 公升回收桶分色。餐廚收納樣板一大一小的蓋都拆下，原廠配對為何？",
+    "options": [
+      "八公升兩個綠蓋，十五公升不附蓋",
+      "十五公升配白蓋，八公升配綠蓋",
+      "十五公升兩個白蓋，八公升不附蓋",
+      "十五公升配綠蓋，八公升配白蓋"
+    ],
+    "answer": 1,
+    "solution": "產品表將這款低櫃的兩個不同容積的桶與蓋色一起說明，大桶用白蓋，小桶配綠蓋。配色不是單從容積比例可推出的慣例，而是這款的原廠配套識別。工程若另訂回收標籤可以分開配合，仍應先按照兩個實物及其蓋面確認供貨。",
+    "explanation": "產品表將這款低櫃的兩個不同容積的桶與蓋色一起說明，大桶用白蓋，小桶配綠蓋。配色不是單從容積比例可推出的慣例，而是這款的原廠配套識別。工程若另訂回收標籤可以分開配合，仍應先按照兩個實物及其蓋面確認供貨。",
+    "optionExplanations": [
+      "大桶同樣有指定白蓋",
+      "正確：兩容積對應原廠列出的蓋色",
+      "原廠給的是兩款各一蓋",
+      "大小桶蓋色顛倒了"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf 5SBWC 兩桶配置原廠型錄",
+        "url": "https://rev-a-shelf.com/media/wysiwyg/pdf/2017_AWFSbrochure_Lores.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4351",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4351,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：旋出式與直線式查驗",
+    "question": "Rev-A-Shelf 水槽下型錄的 8-010 圖要求桶隨櫃配件旋出時帶動蓋抬起。到貨商提出改成 5SBWC 直線雙桶，並稱運動方式完全相同。應怎麼記錄？",
+    "options": [
+      "兩款唯一差異是大小，原廠都指定旋出",
+      "直線雙桶靠開門角度讓原蓋同步抬升",
+      "旋出抬蓋和底部直線雙桶並非同一動作",
+      "只要兩種都可取桶，運動方式就相同"
+    ],
+    "answer": 2,
+    "solution": "原廠下櫃配件表把八零一零列為桶旋出時提升蓋，另一類則由滑軌直線移出並有兩只不同容量的容器。兩種機構可能服務相似的收納需求，但對前方與側邊所需空間並不一定相同。代用品須依自己的運動路徑做圖，而不能將兩張開啟動線視為相等。",
+    "explanation": "原廠下櫃配件表把八零一零列為桶旋出時提升蓋，另一類則由滑軌直線移出並有兩只不同容量的容器。兩種機構可能服務相似的收納需求，但對前方與側邊所需空間並不一定相同。代用品須依自己的運動路徑做圖，而不能將兩張開啟動線視為相等。",
+    "optionExplanations": [
+      "五系雙桶資料是直線抽出",
+      "原廠未說直線雙桶具同步抬蓋機制",
+      "正確：正確區分旋轉抬蓋與直線抽出",
+      "能取桶並非相同啟閉運動的證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf 水槽下收納容器產品型錄",
+        "url": "https://rev-a-shelf.com/media/wysiwyg/pdf/wastecontainerbroch_final_Lores.pdf#page=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4352",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4352,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：櫃面構造類別限定",
+    "question": "Rev-A-Shelf 4WCTM-WNRM 型錄說明適用十八及二十一英吋 full access 櫃體。新樣板雖名義十八英吋，櫃前卻有明顯面框。可否只靠名義櫃級判定適配？",
+    "options": [
+      "可以，胡桃木框架會抵銷櫃前面框",
+      "可以，名義十八英吋足以代表無框櫃",
+      "不行，因該系列一概只能裝二十一英吋櫃",
+      "不行，還要確認全可通及無框配置條件"
+    ],
+    "answer": 3,
+    "solution": "原廠把該系列的應用同時指定基櫃名義大小及 full access 設計，不能把兩個條件縮成一個數字。面框可能改變實際通過寬度和固定位置，僅看兩件都寫十八不足以驗收。此處不是否定可經新設計取得相容，而是不能用原型錄這一列直接放行。",
+    "explanation": "原廠把該系列的應用同時指定基櫃名義大小及 full access 設計，不能把兩個條件縮成一個數字。面框可能改變實際通過寬度和固定位置，僅看兩件都寫十八不足以驗收。此處不是否定可經新設計取得相容，而是不能用原型錄這一列直接放行。",
+    "optionExplanations": [
+      "材料外觀不能改變面框幾何",
+      "櫃級數值不表示前面沒有面框",
+      "原廠同時提及十八和二十一兩種",
+      "正確：同時核櫃級與開口構造類型"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf 4WCTM-WNRM 產品表",
+        "url": "https://rev-a-shelf.com/media/wysiwyg/pdf/267_FullAccess_2018_Lores.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4353",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4353,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：RV 安裝供貨分層",
+    "question": "加購計畫用 Rev-A-Shelf RV 線架桶，指定底座拉出時要與櫃門連動。承包商只列基本箱，不列門片的連接套裝。依 RV 系列資料，應核對哪個缺項？",
+    "options": [
+      "門面安裝已由線框側面永久預裝",
+      "底座固定件屬另售，門組一定附",
+      "RV 配套的門面安裝組為另售",
+      "只需補一桶蓋，便能讓櫃門連動"
+    ],
+    "answer": 2,
+    "solution": "原廠對 RV 系列表明櫃底有指定固定方式，但讓系統與門面相接的安裝組為另購項。基本機構可在櫃內移動，不代表到場必然有能連住門板的構件。供料清冊應把門拉動方式、原廠配件與實際到貨一併核對，不以桶蓋或框架形式代替。",
+    "explanation": "原廠對 RV 系列表明櫃底有指定固定方式，但讓系統與門面相接的安裝組為另購項。基本機構可在櫃內移動，不代表到場必然有能連住門板的構件。供料清冊應把門拉動方式、原廠配件與實際到貨一併核對，不以桶蓋或框架形式代替。",
+    "optionExplanations": [
+      "線架不能證明已有門背附件",
+      "將兩項供應分工反寫",
+      "正確：原廠明列該門面套件需另購",
+      "桶蓋不是讓門與機構連動的零件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf RV 系列原廠型錄",
+        "url": "https://rev-a-shelf.com/media/wysiwyg/pdf/wastecontainerbroch_final_Lores.pdf#page=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4354",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4354,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：桶材與標稱容積合核",
+    "question": "Rev-A-Shelf 5149 設計要求不鏽鋼雙桶，其原廠系列資料又列許多聚合物容量。下列何組在所列不鏽鋼選項中？",
+    "options": [
+      "雙三十二夸脫不鏽鋼",
+      "雙五十夸脫不鏽鋼",
+      "雙三十五夸脫不鏽鋼",
+      "雙二十七夸脫不鏽鋼"
+    ],
+    "answer": 0,
+    "solution": "同一架體系列可以提供聚合物容器或不鏽鋼容器，原廠在不鏽鋼欄特別列三十二夸脫的單桶或雙桶。二十七、三十五和五十雖出現於同頁雙桶產品，屬聚合物列。採購須查清桶件材料與單桶標稱，而不能從框體是鋁材再推定任一桶的材質。",
+    "explanation": "同一架體系列可以提供聚合物容器或不鏽鋼容器，原廠在不鏽鋼欄特別列三十二夸脫的單桶或雙桶。二十七、三十五和五十雖出現於同頁雙桶產品，屬聚合物列。採購須查清桶件材料與單桶標稱，而不能從框體是鋁材再推定任一桶的材質。",
+    "optionExplanations": [
+      "正確：同時符合雙桶容積和桶件材料",
+      "五十也屬另一種材質欄位",
+      "三十五不是本表的不鏽鋼桶規格",
+      "二十七的雙桶列在聚合物規格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf 5149 系列原廠型錄",
+        "url": "https://rev-a-shelf.com/media/wysiwyg/pdf/wastecontainerbroch_final_Lores.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4355",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4355,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "下櫃拉出桶：不同軌道行程屬性",
+    "question": "Rev-A-Shelf RV 基本系列規格有四分之三行程及全行程版本。承包商只填「RV 系列皆可抽到全長」，應怎麼核正？",
+    "options": [
+      "系列內有不同伸展型式，應按本件軌道選項核對",
+      "RV 的所有型號都只有四分之三行程",
+      "RV 的所有型號都只有全行程導軌",
+      "伸展程度由桶身顏色決定，不用查滑軌"
+    ],
+    "answer": 0,
+    "solution": "原廠系列頁列多組軌道：有四分之三伸展的歐式軌，也有四分之三或全伸展的滾珠種類。以整個系列一律聲稱全行程會抹掉可選差異，甚至使預定的後部取用空間估錯。驗收應核對核定機構、料號與實物所用滑軌，而非桶色或單一系列名。",
+    "explanation": "原廠系列頁列多組軌道：有四分之三伸展的歐式軌，也有四分之三或全伸展的滾珠種類。以整個系列一律聲稱全行程會抹掉可選差異，甚至使預定的後部取用空間估錯。驗收應核對核定機構、料號與實物所用滑軌，而非桶色或單一系列名。",
+    "optionExplanations": [
+      "正確：保留原廠不同軌道選項的區別",
+      "忽略原廠也列全伸展",
+      "無視頁面存在四分之三行程",
+      "顏色不是軌道行程的證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rev-A-Shelf RV 系列原廠型錄",
+        "url": "https://rev-a-shelf.com/media/wysiwyg/pdf/wastecontainerbroch_final_Lores.pdf#page=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3336",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3336,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜反射束的方向",
+    "question": "午後斜射光從牆面法線的右側照到一片理想回歸反射外牆。只問其主要出射束，何者合理？",
+    "options": [
+      "全部進入不透明牆的背面",
+      "平均向各方向以相同亮度射出",
+      "大致沿原來入射路徑折返",
+      "向法線另一側作鏡面反射"
+    ],
+    "answer": 2,
+    "solution": "回歸反射的重點是主要反射能量大致沿入射途徑返回來源方向。普通鏡面在斜入射時會往法線另一側偏折；漫反射則分散到許多方向。三者可有相近的總量，卻不在同一方向集中。",
+    "explanation": "回歸反射的重點是主要反射能量大致沿入射途徑返回來源方向。普通鏡面在斜入射時會往法線另一側偏折；漫反射則分散到許多方向。三者可有相近的總量，卻不在同一方向集中。",
+    "optionExplanations": [
+      "不透明外牆不以透射為主",
+      "描述的是理想化漫射表面的亮度分布",
+      "正確：符合朝光源方向返回的特徵",
+      "把回歸反射當成鏡面反射"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "街谷回歸反射立面之方向性量測與能量評估（Rossi 等，2015）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0306261915001683"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3337",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3337,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜斜照才易分辨兩類",
+    "question": "在正入射測試，理想鏡面與理想回歸反射板主要反射束都回到原來軸線。要進一步分辨二者，應怎麼量？",
+    "options": [
+      "仍只在正入射重測總反射十次",
+      "改變斜入射角並量返回與鏡射位置",
+      "把兩片基板改為同一顏色再秤重",
+      "記錄牆前空氣溫度即可"
+    ],
+    "answer": 1,
+    "solution": "正入射時回返方向與鏡射方向落在同一軸線，單靠這個角度容易混淆。改為已知斜角後，沿原來路徑折返的位置與鏡射位置分開，配合方向感測就可比較兩個峰所在的位置。",
+    "explanation": "正入射時回返方向與鏡射方向落在同一軸線，單靠這個角度容易混淆。改為已知斜角後，沿原來路徑折返的位置與鏡射位置分開，配合方向感測就可比較兩個峰所在的位置。",
+    "optionExplanations": [
+      "重測總量仍找不到反射束位置",
+      "正確：斜角讓原本重疊的兩方向分離",
+      "顏色與重量不決定方向峰",
+      "無法由空氣溫度分出光束方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "街谷回歸反射立面之方向性量測與能量評估（Rossi 等，2015）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0306261915001683"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3338",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3338,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜總反射相同但街谷逸出不同",
+    "question": "兩種立面板的日射總反射率都是 0.70。設計目標是盡量減少日射轉送到對街窗戶。僅憑 0.70 是否足以排序？",
+    "options": [
+      "不足，但只要多量板厚即可得知",
+      "足夠，兩材對街玻璃收到的光一定相同",
+      "足夠，兩材熱容量必完全相等",
+      "不足，仍需反射方向與街谷幾何"
+    ],
+    "answer": 3,
+    "solution": "日射總反射率只告訴有多少反射，不說往何處。對街窗收到多少還看反射束的方向、立面朝向、兩棟間距與窗位。有相同總反射量的板材仍可能把日射分送到天空、路面或對側外牆。",
+    "explanation": "日射總反射率只告訴有多少反射，不說往何處。對街窗收到多少還看反射束的方向、立面朝向、兩棟間距與窗位。有相同總反射量的板材仍可能把日射分送到天空、路面或對側外牆。",
+    "optionExplanations": [
+      "板厚不能自行給出方向分布",
+      "忽視光能分布的方向",
+      "熱容量是不同材料性能",
+      "正確：街谷內的遮蔽和接收位置會改變實際照射"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "縮尺街谷高反射立面實驗及開口反射比（2021）",
+        "url": "https://doi.org/10.1016/j.energy.2021.120801"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3339",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3339,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜入射路徑的遮蔽條件",
+    "question": "實驗把回歸反射層裝在街谷受陽光直射的那一面。有人報告「任何時候反射光都依原路穿回太空」。應如何縮小這個主張？",
+    "options": [
+      "需看當時入射角、來源與可見天空路徑",
+      "遮蔽只影響室溫、不影響可達的光路",
+      "立面下緣與上緣的出射條件一定相同",
+      "只要是回歸反射，照射角不必比較"
+    ],
+    "answer": 0,
+    "solution": "對可直達牆面的日射，理想回返光有機會沿透空原路返回。實材有角度範圍及擴散，另一方面街谷內還有來自其他表面的反射光；需按當時來源和遮蔽物判斷能逸出多少。",
+    "explanation": "對可直達牆面的日射，理想回返光有機會沿透空原路返回。實材有角度範圍及擴散，另一方面街谷內還有來自其他表面的反射光；需按當時來源和遮蔽物判斷能逸出多少。",
+    "optionExplanations": [
+      "正確：把光源與街谷幾何一起考慮",
+      "遮擋直接影響光路",
+      "立面不同高度視域可能不同",
+      "材料及場景有角度限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "縮尺街谷高反射立面實驗及開口反射比（2021）",
+        "url": "https://doi.org/10.1016/j.energy.2021.120801"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3340",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3340,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜反射量中的窄角有效份額",
+    "question": "教學試片接收 600 W 日射，總反射率 0.75。反射光中 60% 在所定義的窄角回返範圍內。只問進入此窄角的功率，為多少？",
+    "options": [
+      "450 W",
+      "150 W",
+      "270 W",
+      "360 W"
+    ],
+    "answer": 2,
+    "solution": "先用入射量乘總反射率，得四百五十瓦反射功率。百分之六十以這四百五十瓦而非六百瓦為基準，乘完為二百七十瓦。剩餘反射光仍可能到別處，但不計入所問的窄角範圍。",
+    "explanation": "先用入射量乘總反射率，得四百五十瓦反射功率。百分之六十以這四百五十瓦而非六百瓦為基準，乘完為二百七十瓦。剩餘反射光仍可能到別處，但不計入所問的窄角範圍。",
+    "optionExplanations": [
+      "只計總反射，沒有分方向",
+      "這是不透明假設定下的非反射份額",
+      "正確：依總反射後再取其中份額",
+      "把百分之六十直接乘入射量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "街谷回歸反射立面之方向性量測與能量評估（Rossi 等，2015）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0306261915001683"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3341",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3341,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜同方向份額下的材料比較",
+    "question": "甲、乙兩片在同日射功率下，甲總反射率 0.80、反射中回返份額 0.50；乙分別為 0.60、0.75。只比較相對入射功率的回返比，何者較高？",
+    "options": [
+      "甲為 0.50，比乙高",
+      "乙為 0.45，甲為 0.40",
+      "甲為 0.80，比乙高",
+      "甲乙都為 0.60"
+    ],
+    "answer": 1,
+    "solution": "回返份額是以反射功率為分母，要轉成對全部入射量的比例就再乘總反射率。甲零點八乘零點五是零點四，乙零點六乘零點七五是零點四五。總反射較高並不必然代表回返比也高。",
+    "explanation": "回返份額是以反射功率為分母，要轉成對全部入射量的比例就再乘總反射率。甲零點八乘零點五是零點四，乙零點六乘零點七五是零點四五。總反射較高並不必然代表回返比也高。",
+    "optionExplanations": [
+      "採了反射光內份額且判反",
+      "正確：兩種基準換算正確",
+      "把總反射比當回返比",
+      "沒有依各案條件換算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "街谷回歸反射立面之方向性量測與能量評估（Rossi 等，2015）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0306261915001683"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3342",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3342,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜腔體多次反射功率",
+    "question": "簡化街谷兩牆都不透光。A牆接收 500 W，反射率 0.80，其中四分之一到B牆。B牆吸收率為 0.60。只問第一次抵達B後在B吸收的功率，為多少？",
+    "options": [
+      "75 W",
+      "240 W",
+      "100 W",
+      "60 W"
+    ],
+    "answer": 3,
+    "solution": "第一步在甲牆反射的功率是四百瓦。其中四分之一送到乙牆，故乙第一次接到一百瓦。乘乙的吸收率得六十瓦。這個簡化只算題述光路，不含後續反射或由其他方向來的日射。",
+    "explanation": "第一步在甲牆反射的功率是四百瓦。其中四分之一送到乙牆，故乙第一次接到一百瓦。乘乙的吸收率得六十瓦。這個簡化只算題述光路，不含後續反射或由其他方向來的日射。",
+    "optionExplanations": [
+      "忽略初次反射率",
+      "沒有取送往乙的方向比例",
+      "這是乙第一次接到、而非吸收的功率",
+      "正確：依兩次作用分別計算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "縮尺街谷高反射立面實驗及開口反射比（2021）",
+        "url": "https://doi.org/10.1016/j.energy.2021.120801"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3343",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3343,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜立面改造與街谷合併測量",
+    "question": "原型報告分別列單片材料反射率與整個小型街谷向上離開的輻射比例。哪一項更直接對應「有多少入射能逃出街谷」？",
+    "options": [
+      "窗邊一點在某秒的照度",
+      "單片表面反射率，因它涵蓋全部街谷",
+      "任一立面塗料的罐量",
+      "以街谷開口為邊界的入、出射比"
+    ],
+    "answer": 3,
+    "solution": "街谷出射份額需在對應整個街谷的邊界量測，才包含其他面和多次反射。單片的反射率適於描述材料，並不是合成街谷的逸出比例。比較前後應固定入射條件、開口和幾何的定義。",
+    "explanation": "街谷出射份額需在對應整個街谷的邊界量測，才包含其他面和多次反射。單片的反射率適於描述材料，並不是合成街谷的逸出比例。比較前後應固定入射條件、開口和幾何的定義。",
+    "optionExplanations": [
+      "單點照度並非邊界的總能流",
+      "材料測值不能直接替代合成整體",
+      "塗料數量不是輻射比例",
+      "正確：答對空間尺度與比較基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "縮尺街谷高反射立面實驗及開口反射比（2021）",
+        "url": "https://doi.org/10.1016/j.energy.2021.120801"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3344",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3344,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜分離角度與表面差異",
+    "question": "兩試片在不同日照入射角測得返回方向功率，乙比甲大。要判斷差異是表面而非角度造成，怎麼修正實驗？",
+    "options": [
+      "只比各自戶外資料的全日最大值",
+      "兩者在同一組入射角逐一配對比較",
+      "把朝向改了但不記固定採樣角",
+      "每種只在一個、且相異的角度測試"
+    ],
+    "answer": 1,
+    "solution": "出射方向及回返信號可能隨入射角改變。欲分離材料效應，要配對入射角、強度及量測收光定義，再逐一比兩種試片的結果。不同條件下的個別最大值既不對應同一時間，也可能不是同一角度。",
+    "explanation": "出射方向及回返信號可能隨入射角改變。欲分離材料效應，要配對入射角、強度及量測收光定義，再逐一比兩種試片的結果。不同條件下的個別最大值既不對應同一時間，也可能不是同一角度。",
+    "optionExplanations": [
+      "各自最大值可能來自不同條件",
+      "正確：使角度不再是比較中的混雜因子",
+      "未記方向就無法配對量測",
+      "材質和角度仍同時改變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "街谷回歸反射立面之方向性量測與能量評估（Rossi 等，2015）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0306261915001683"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3345",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3345,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜由太陽直射轉成漫天光",
+    "question": "一片回歸反射試牆在晴天有明顯單一方向反射峰，陰天沒有清楚峰。依這兩次觀察，哪項解釋合理？",
+    "options": [
+      "陰天所有日光仍完全來自同一方向",
+      "天空來光的方向分布改變，不能將晴天峰值照搬",
+      "只要有反射峰，天空就一定完全無雲",
+      "陰天時板材一定永久失去反射功能"
+    ],
+    "answer": 1,
+    "solution": "晴天的直射日光有明顯來向，陰天光可從大片天空抵達。同樣的表面若接受不同角分布的光，出射峰便可能不同。是否有峰還和雲況、牆面朝向及量測角度有關，不能先把差異歸為材料故障。",
+    "explanation": "晴天的直射日光有明顯來向，陰天光可從大片天空抵達。同樣的表面若接受不同角分布的光，出射峰便可能不同。是否有峰還和雲況、牆面朝向及量測角度有關，不能先把差異歸為材料故障。",
+    "optionExplanations": [
+      "雲影響直射與漫射比例",
+      "正確：保留入射分布與表面響應兩因素",
+      "峰值不能單獨證明完整天候狀態",
+      "來光改變就可改變觀測結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "街谷回歸反射立面之方向性量測與能量評估（Rossi 等，2015）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0306261915001683"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3346",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3346,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜區分亮度與熱反射",
+    "question": "某外牆回歸反射層在朝來源方向看起來很亮。若目標是估室內冷房負荷，下一步應優先查哪一組量？",
+    "options": [
+      "用立面顏色的商品名稱判斷全年節電",
+      "直接拿牆上最亮點的亮度代替瓦數",
+      "查太陽光能方向分布與外殼實際熱路",
+      "只量相機彩度與白平衡"
+    ],
+    "answer": 2,
+    "solution": "亮度屬視覺相關量，並非整個太陽輻射功率，也不直接對應進室內的熱。冷房負荷還需考察光的方向與能量、外殼吸收及建築熱傳，再加上室內運轉及天候條件，不能用照片的最亮點估計。",
+    "explanation": "亮度屬視覺相關量，並非整個太陽輻射功率，也不直接對應進室內的熱。冷房負荷還需考察光的方向與能量、外殼吸收及建築熱傳，再加上室內運轉及天候條件，不能用照片的最亮點估計。",
+    "optionExplanations": [
+      "商品名稱無法換算全年系統能效",
+      "量測物理量和單位不對",
+      "正確：分別處理入射吸收與室內熱負荷",
+      "只校正影像不能取得所需熱路"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "縮尺街谷高反射立面實驗及開口反射比（2021）",
+        "url": "https://doi.org/10.1016/j.energy.2021.120801"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3347",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3347,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜街道指標與空氣溫差獨立",
+    "question": "縮尺街谷試驗測得向上反射比提高，但尚未量街內風速和空氣溫度。最可接受的結論是什麼？",
+    "options": [
+      "先報反射比的改變，降溫須另驗",
+      "已量得全市行人高度的年均降溫",
+      "已證明所有戶型整年都節電",
+      "已證明風速增加足以降低體感三度"
+    ],
+    "answer": 0,
+    "solution": "縮尺試驗若只量光能反射，支持的是該模型及試驗方向的輻射結果。空氣溫度與人行環境還與通風、材料儲熱及蒸發等有關，不能從單一反射值直接量化都市溫差或電量節省。",
+    "explanation": "縮尺試驗若只量光能反射，支持的是該模型及試驗方向的輻射結果。空氣溫度與人行環境還與通風、材料儲熱及蒸發等有關，不能從單一反射值直接量化都市溫差或電量節省。",
+    "optionExplanations": [
+      "正確：分開已觀測量和待驗證結果",
+      "觀測尺度和時間都不足",
+      "沒有量建築運轉與電量",
+      "風速與體感項未取得"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "縮尺街谷高反射立面實驗及開口反射比（2021）",
+        "url": "https://doi.org/10.1016/j.energy.2021.120801"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3348",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3348,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜外牆面積不同的開口有效比",
+    "question": "教學街谷兩區的單位面積入射日射功率相同。區一 2 m² 的入射能有 50% 第一次反射後出開口；區二 6 m² 對應比值 30%。忽略多次反射，整體按兩區總入射量計的逸出比？",
+    "options": [
+      "80%",
+      "40%",
+      "50%",
+      "35%"
+    ],
+    "answer": 3,
+    "solution": "兩區單位入射量相同，總光能按面積分配。把二乘零點五和六乘零點三相加後除以八，得零點三五。不能把相同權重給兩塊不同大小的牆面，且此比只處理第一次反射後逸出的量。",
+    "explanation": "兩區單位入射量相同，總光能按面積分配。把二乘零點五和六乘零點三相加後除以八，得零點三五。不能把相同權重給兩塊不同大小的牆面，且此比只處理第一次反射後逸出的量。",
+    "optionExplanations": [
+      "把兩比值直接相加",
+      "誤用兩區等權重",
+      "忽略較大面積的較低比值",
+      "正確：正確依入射能面積加權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "縮尺街谷高反射立面實驗及開口反射比（2021）",
+        "url": "https://doi.org/10.1016/j.energy.2021.120801"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3349",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3349,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜對側遮影與感測誤差",
+    "question": "現場比較兩種立面對對街候車點的太陽反射。甲案候車點量得較低值，但測時剛有外遮陽影子蓋過感測器。應如何驗證材料效應？",
+    "options": [
+      "只保留陰影資料並換成日均值",
+      "記下遮影並在同遮蔽情境配對重測",
+      "以施工樓層高低取代感測器方向",
+      "直接把差額全歸甲材"
+    ],
+    "answer": 1,
+    "solution": "不同遮蔽會影響到達感測器的射線，即使材料一樣也可能量到不同讀值。若要分出立面的貢獻，須以可比的日照、遮影和測點方向對照，並記錄無法去除的背景反射。",
+    "explanation": "不同遮蔽會影響到達感測器的射線，即使材料一樣也可能量到不同讀值。若要分出立面的貢獻，須以可比的日照、遮影和測點方向對照，並記錄無法去除的背景反射。",
+    "optionExplanations": [
+      "不能用改報平均消除混雜",
+      "正確：對照控制重要干擾來源",
+      "樓層不能代替感測幾何",
+      "忽略已知測點有受遮影"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "縮尺街谷高反射立面實驗及開口反射比（2021）",
+        "url": "https://doi.org/10.1016/j.energy.2021.120801"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3350",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3350,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜量測視場和環境回光",
+    "question": "感測器對準試片回返方向，視野卻還包含窗後的亮色支架。文稿沒有單獨量背景。為避免把支架的光誤報成試片反射，先做什麼？",
+    "options": [
+      "只把儀器讀到的峰重複相加",
+      "修改太陽角標記，不須重測背景",
+      "用遮光範圍或背景對照隔離試片訊號",
+      "提高亮支架的反射率後沿用原始讀值"
+    ],
+    "answer": 2,
+    "solution": "感測器讀的是視野內所有可到達的輻射，不會自動辨認試片與支架。控制探頭視場，或先測空架在相同條件的貢獻，才能檢查訊號歸屬。這與同一儀器重複讀值的穩定性屬於不同問題。",
+    "explanation": "感測器讀的是視野內所有可到達的輻射，不會自動辨認試片與支架。控制探頭視場，或先測空架在相同條件的貢獻，才能檢查訊號歸屬。這與同一儀器重複讀值的穩定性屬於不同問題。",
+    "optionExplanations": [
+      "重複把同樣的背景計入",
+      "標記角度並未隔離背景",
+      "正確：隔離視場或扣除可追溯背景",
+      "增加系統誤差，不能改善判讀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "街谷回歸反射立面之方向性量測與能量評估（Rossi 等，2015）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0306261915001683"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3351",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3351,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜不同基準單位不可直接相加",
+    "question": "報告列同一街谷「整個開口離開的功率」與「行人點接到的輻照度」。有人直接把 100 W 與 100 W/m² 相加稱總曝曬。何項修正對？",
+    "options": [
+      "分列面積積分與點值，需共同邊界才整合",
+      "同數值相加等於二百瓦",
+      "兩者都是輻射，可以忽略分母",
+      "把兩值都除以同一街谷體積後相加"
+    ],
+    "answer": 0,
+    "solution": "整個開口的瓦數是對面積累計的功率，某點瓦每平方公尺是該處每單位面積的能流密度。不能將單位不同、方向與邊界也不同的值直接相加；需要先明訂要比較的面與對應量測範圍。",
+    "explanation": "整個開口的瓦數是對面積累計的功率，某點瓦每平方公尺是該處每單位面積的能流密度。不能將單位不同、方向與邊界也不同的值直接相加；需要先明訂要比較的面與對應量測範圍。",
+    "optionExplanations": [
+      "正確：保留各量的物理尺度",
+      "少了面積換算與空間定義",
+      "物理量同類並非單位可混加",
+      "除以同一體積不會使單位變成一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "縮尺街谷高反射立面實驗及開口反射比（2021）",
+        "url": "https://doi.org/10.1016/j.energy.2021.120801"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3352",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3352,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜改變街谷比例時的對照",
+    "question": "兩套街谷模型使用一樣的回歸反射立面，另一側牆高度加高，原先看得到天空的部分有遮蔽。能否把原第一套整街向外的逸出比原封不動搬去？",
+    "options": [
+      "不能，較高外牆改變可逃逸的方向",
+      "不能，因升高牆必把材料反射率變零",
+      "能，因街谷高寬比只影響聲音",
+      "能，塗層一樣即整街不變"
+    ],
+    "answer": 0,
+    "solution": "同一材料可有相同的局部方向特性，但街谷的邊界幾何改變後，光路可能被截住或反彈至別面。原模型結果連同其高寬和入射條件才有意義，不能由塗層相同推出兩套街谷同一逸出率。",
+    "explanation": "同一材料可有相同的局部方向特性，但街谷的邊界幾何改變後，光路可能被截住或反彈至別面。原模型結果連同其高寬和入射條件才有意義，不能由塗層相同推出兩套街谷同一逸出率。",
+    "optionExplanations": [
+      "正確：按可見天空與遮擋重新評估",
+      "幾何改變不等於材料失去反射",
+      "高寬比也影響輻射光路",
+      "錯把材料性質當整街結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "縮尺街谷高反射立面實驗及開口反射比（2021）",
+        "url": "https://doi.org/10.1016/j.energy.2021.120801"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3353",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3353,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜回歸測試不能兼當耐久數據",
+    "question": "新試片的日射方向反射測試達到預期。若規格還要求知道外牆經一季落塵和清潔後是否維持，最合理的新增資料？",
+    "options": [
+      "只測裝箱重量",
+      "僅確認鋁框樣品尺寸",
+      "同條件比較暴露前後的方向反射",
+      "沿用出廠一次光學測值"
+    ],
+    "answer": 2,
+    "solution": "方向反射的初始值只說明新表面的表現；落塵、潮濕及清潔都可能影響實際表面。若要評估耐久性，應保留暴露或維護的條件、用同一入射和量測方法比較前後，不能用一次出廠值代替。",
+    "explanation": "方向反射的初始值只說明新表面的表現；落塵、潮濕及清潔都可能影響實際表面。若要評估耐久性，應保留暴露或維護的條件、用同一入射和量測方法比較前後，不能用一次出廠值代替。",
+    "optionExplanations": [
+      "重量不能說明光學變化",
+      "框尺寸不是表面反射的耐久證據",
+      "正確：前後可比資料能回答是否維持",
+      "只證實初始性能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "街谷回歸反射立面之方向性量測與能量評估（Rossi 等，2015）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0306261915001683"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3354",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3354,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜把短波和長波分開",
+    "question": "改造選了能把較多日射送回來源方向的表面，報告又宣稱「夜間的長波放射率也一定提高」。何項更正恰當？",
+    "options": [
+      "日射與長波是同一指標，只要數值相近",
+      "完全沒有長波交換的可能",
+      "回歸反射強就保證夜間較冷",
+      "長波放射率需另查，不能由日射方向推出"
+    ],
+    "answer": 3,
+    "solution": "回歸反射測試關注入射日射及其短波出射方向；夜間表面與天空間的重要波段為熱長波。兩者可受材料不同波段性質控制，不能由短波測值直接指定長波放射率或推論夜間溫度。",
+    "explanation": "回歸反射測試關注入射日射及其短波出射方向；夜間表面與天空間的重要波段為熱長波。兩者可受材料不同波段性質控制，不能由短波測值直接指定長波放射率或推論夜間溫度。",
+    "optionExplanations": [
+      "把波段和物理定義混在一起",
+      "不應因沒有日射就否定熱輻射",
+      "沒有夜間熱平衡與長波量測",
+      "正確：明確分開兩類性能及證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "縮尺街谷高反射立面實驗及開口反射比（2021）",
+        "url": "https://doi.org/10.1016/j.energy.2021.120801"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3355",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3355,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "街谷回歸反射立面｜高反射不等於眼睛不受照",
+    "question": "連棟牆上回歸反射塗層在模擬有較多能量向上逃逸。有人因此不做街角步道看向立面的亮度查核。還缺哪種證據？",
+    "options": [
+      "步道觀察者的視域亮度與不同日照時段",
+      "只需查街底晴天氣溫",
+      "只需記錄產品總反射率，不用位置",
+      "只要向上比例大，所有沿街視角都沒有亮區"
+    ],
+    "answer": 0,
+    "solution": "整個街谷逸出的總能量比例無法描述某一視線當下看到的局部亮度。除了比較對地表和牆面的輻射，還要檢視使用者位置、立面可見區域與太陽角造成的亮斑，才可討論眼部的視覺感受。",
+    "explanation": "整個街谷逸出的總能量比例無法描述某一視線當下看到的局部亮度。除了比較對地表和牆面的輻射，還要檢視使用者位置、立面可見區域與太陽角造成的亮斑，才可討論眼部的視覺感受。",
+    "optionExplanations": [
+      "正確：需要可對應真實看向的位置及時段資料",
+      "空氣溫度並非光源視野亮度",
+      "材料總量欠缺人眼方向和時段",
+      "從總量不應推出每一方向都安全"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "縮尺街谷高反射立面實驗及開口反射比（2021）",
+        "url": "https://doi.org/10.1016/j.energy.2021.120801"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4246",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4246,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜主管機關",
+    "question": "建物外牆安全檢查完成，申報人要依臺北市辦法申報。第2條指定的主管機關是哪一個？",
+    "options": [
+      "臺北市政府文化局",
+      "臺北市政府都市發展局",
+      "臺北市政府環境保護局",
+      "內政部國土管理署"
+    ],
+    "answer": 1,
+    "solution": "本辦法是臺北市自治規則，第2條指定臺北市政府都市發展局為主管機關。雖然個案可能另涉環境或文化資產等程序，其他業務所屬主管機關不會因此取代本外牆診斷申報規則指定的都發局。",
+    "explanation": "本辦法是臺北市自治規則，第2條指定臺北市政府都市發展局為主管機關。雖然個案可能另涉環境或文化資產等程序，其他業務所屬主管機關不會因此取代本外牆診斷申報規則指定的都發局。",
+    "optionExplanations": [
+      "文化局另有文化業務，不是本規則機關。",
+      "正確：直接對應市級規則指定的主管機關。",
+      "環境保護局不主管本辦法。",
+      "中央機關不是本市自治規則指定的受理者。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第2條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4247",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4247,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜申報主體",
+    "question": "集合住宅管委會依法成立。住戶說即使管委會存在，外牆安全申報也只能委任建築師以建築師自己的申報人身分辦理。依第3條第一款何者正確？",
+    "options": [
+      "建築師只要簽報告就當然變成建物申報人",
+      "管委會可作申報人",
+      "住戶組成聯絡群組後便可自行作法定申報人",
+      "申報人須為施作外牆工程的原承商"
+    ],
+    "answer": 1,
+    "solution": "第3條第一款依母自治條例將建築物所有權人、公寓大廈管理委員會或管理負責人定為申報人。受託人可製作報告及依職權承辦，與申報義務的法定主體不相同，不能靠報告簽名自動變成管委會的替代人。",
+    "explanation": "第3條第一款依母自治條例將建築物所有權人、公寓大廈管理委員會或管理負責人定為申報人。受託人可製作報告及依職權承辦，與申報義務的法定主體不相同，不能靠報告簽名自動變成管委會的替代人。",
+    "optionExplanations": [
+      "簽證與身為申報人不能畫等號。",
+      "正確：管委會在法定列舉，受託人的角色另行規定。",
+      "聯絡群組沒有當然的法定主體地位。",
+      "原承商未列為法定申報人類型。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第3條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4248",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4248,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜機構認可的人數門檻",
+    "question": "技術團體已有臺北市認可申請條件中其他資料，並置專業診斷人員2名、專業檢查人員2名。僅就第3條第二款人員配置，何者正確？",
+    "options": [
+      "兩種人員皆達門檻",
+      "須加一名機構行政人員即可補正",
+      "診斷不足一人，檢查已達門檻",
+      "診斷人數達標，檢查尚缺一人"
+    ],
+    "answer": 3,
+    "solution": "第3條將專業診斷檢查機構的診斷人員及檢查人員分開規範，分別至少二人及三人。現有診斷人員滿足要求，檢查少一，增補一般行政人員不能取代經認可的專業檢查人數。",
+    "explanation": "第3條將專業診斷檢查機構的診斷人員及檢查人員分開規範，分別至少二人及三人。現有診斷人員滿足要求，檢查少一，增補一般行政人員不能取代經認可的專業檢查人數。",
+    "optionExplanations": [
+      "忽略檢查的第三名人員。",
+      "行政人員不是專業檢查人員。",
+      "誤把個別門檻相互對調。",
+      "正確：二達診斷門檻，檢查二小於三。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第3條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4249",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4249,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜技術士路徑的年資",
+    "question": "某人持建築塗裝乙級證照，有兩年建築工程實務，培訓與其他條件均符合。單查第3條第四款第二目，他是否符合該途徑？",
+    "options": [
+      "不符，還要有三年以上土木或建築工程實務",
+      "符合，完成培訓即可折抵一年經驗",
+      "不符，因本目只承認泥水證照",
+      "符合，持乙級以上證照無須年資"
+    ],
+    "answer": 0,
+    "solution": "第3條第四款第二目的證照條件包括泥水、建築塗裝等職類，並同時要求三年以上土木或建築工程實務。本題適用該路徑，兩年未滿三年，培訓屬另一資格環節，不能任意折抵不足的實務年資。",
+    "explanation": "第3條第四款第二目的證照條件包括泥水、建築塗裝等職類，並同時要求三年以上土木或建築工程實務。本題適用該路徑，兩年未滿三年，培訓屬另一資格環節，不能任意折抵不足的實務年資。",
+    "optionExplanations": [
+      "正確：該證照類別可用，但年資尚少一年。",
+      "辦法未規定培訓可替代實務年資。",
+      "建築塗裝在列舉職類，非只承認泥水。",
+      "此項要求證照與年資同時具備。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第3條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4250",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4250,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜外牆工程實務路徑",
+    "question": "某人在營造業已有五年外牆工程實務，未持乙級證照。他修完公告時數，仍待都發局認可。依第3條第四款第三目，何者正確？",
+    "options": [
+      "可採業別及外牆年資途徑，仍須認可",
+      "經企業人事主管認可即可取代都發局認可",
+      "只要沒有技術士證照，不論行業年資均不能申請",
+      "有五年外牆實務，立即自動成為認可的專業檢查人員"
+    ],
+    "answer": 0,
+    "solution": "第四款第三目讓從事營造等指定相關行業、且具五年以上外牆工程實務者，以不同於技術士證照的方式符合職業經驗條件。共同前提仍包括依公告完成訓練並經都發局認可，企業內部派工不能替代行政認可。",
+    "explanation": "第四款第三目讓從事營造等指定相關行業、且具五年以上外牆工程實務者，以不同於技術士證照的方式符合職業經驗條件。共同前提仍包括依公告完成訓練並經都發局認可，企業內部派工不能替代行政認可。",
+    "optionExplanations": [
+      "正確：辨明另一種資格途徑且仍有認可要件。",
+      "雇主無法代替主管機關。",
+      "將第二目證照誤作所有路徑的一律條件。",
+      "符合實務年資不會自動取得認可。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第3條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4251",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4251,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜診斷與檢查之職業資格",
+    "question": "一名合格外牆專業檢查人員係依技術士證照及工程年資獲認可，沒有建築師或土木、結構技師執業身分。能否僅憑此直接成為專業診斷人員？",
+    "options": [
+      "不能，診斷須符合另定開（執）業身分",
+      "可以，所有外牆專業檢查人員均能直接診斷",
+      "不能，因只有消防設備師才可辦此診斷",
+      "可以，只須由管理委員會同意他簽證診斷"
+    ],
+    "answer": 0,
+    "solution": "辦法第三條分別定義專業診斷與檢查人員。診斷資格要求開業建築師、執業土木技師或執業結構技師，還須完成訓練並經認可；檢查可有另外的證照和年資途徑。檢查的認可不能直接變成診斷認可。",
+    "explanation": "辦法第三條分別定義專業診斷與檢查人員。診斷資格要求開業建築師、執業土木技師或執業結構技師，還須完成訓練並經認可；檢查可有另外的證照和年資途徑。檢查的認可不能直接變成診斷認可。",
+    "optionExplanations": [
+      "正確：分清兩種專業範圍及診斷的執業前提。",
+      "把檢查當成自動取得診斷資格。",
+      "本條不以消防設備師為唯一身分。",
+      "管委會委託無法改變法定專業資格。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第3條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4252",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4252,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜年限起算至初報",
+    "question": "臺北市一棟地面十一層以上且在公告範圍的建物，使用執照核發於86年5月，無全面更新。依第4條，初次申報最遲何時？",
+    "options": [
+      "116年5月底",
+      "117年12月31日",
+      "118年12月31日",
+      "116年12月31日"
+    ],
+    "answer": 1,
+    "solution": "第4條第一項第一款自使用執照核發起算三十年，八十六年五月到一百一十六年五月滿三十年，初次申報期限是次年度十二月三十一日。滿年當日只是觸發基準，不等同當日或當年底即逾期限。",
+    "explanation": "第4條第一項第一款自使用執照核發起算三十年，八十六年五月到一百一十六年五月滿三十年，初次申報期限是次年度十二月三十一日。滿年當日只是觸發基準，不等同當日或當年底即逾期限。",
+    "optionExplanations": [
+      "把滿年月份當成期限。",
+      "正確：八十六加三十為一百一十六，再取次年年底。",
+      "多算了一個年度。",
+      "漏掉法定次年度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第4條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4253",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4253,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜評定疑慮的六個月期限",
+    "question": "一棟尚不在例行年限申報範圍的建築物，經都發局評定外牆具有潛在危險疑慮。依第4條第一項第二款，何時應完成該次申報？",
+    "options": [
+      "住戶先向承商提出請求日起三十日",
+      "首次聽到傳聞起十年內",
+      "使用執照發證後次年度年底前",
+      "評定通知送達日起六個月內"
+    ],
+    "answer": 3,
+    "solution": "第4條第二款針對都發局評定具有潛在危險疑慮者，另設一次申報義務，從評定通知送達日起六個月內辦理。這不是第一款定期申報的建物年限，且居民傳聞或自行聯繫承商不構成正式起算點。",
+    "explanation": "第4條第二款針對都發局評定具有潛在危險疑慮者，另設一次申報義務，從評定通知送達日起六個月內辦理。這不是第一款定期申報的建物年限，且居民傳聞或自行聯繫承商不構成正式起算點。",
+    "optionExplanations": [
+      "聯絡承商不是主管機關評定送達。",
+      "傳聞與十年間隔均不適用。",
+      "這不是本款的用照年限程序。",
+      "正確：應以評定通知實際送達為起點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第4條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4254",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4254,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜第二次定期申報",
+    "question": "一棟符合公告門檻的臺北市建築物，使用執照於70年10月核發，已辦初報且無可免申報情況。僅依第4條第一項第一款，何時最遲辦第二次？",
+    "options": [
+      "120年12月31日",
+      "121年12月31日",
+      "111年12月31日",
+      "130年12月31日"
+    ],
+    "answer": 1,
+    "solution": "條文第二次不是從初次申報日期再算十年，而是依使用執照核發日起算滿五十年，於次年度年底前辦理。七十年加五十年為一百二十年，接著取一百二十一年十二月三十一日作最遲時間。",
+    "explanation": "條文第二次不是從初次申報日期再算十年，而是依使用執照核發日起算滿五十年，於次年度年底前辦理。七十年加五十年為一百二十年，接著取一百二十一年十二月三十一日作最遲時間。",
+    "optionExplanations": [
+      "一百二十是滿五十年的年度，非期限年度。",
+      "正確：從原使照算五十年，再取次年度最後一天。",
+      "混用初次與後續頻率的時間。",
+      "再多加九年不符合第二次明定期限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第4條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4255",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4255,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜距下一定期申報不足十年",
+    "question": "一棟同時適用定期申報的建物已依潛在危險評定完成一次申報，距下一原定申報日尚有九年。就第4條第一款但書，何者正確？",
+    "options": [
+      "下一次僅在距離滿十年時才能免申報",
+      "得免此後所有週期及風險評定後的申報",
+      "得免下一次該次申報，非免除所有定期義務",
+      "距下次不足十年，反而須提前兩次申報"
+    ],
+    "answer": 2,
+    "solution": "第4條但書是在完成申報之後到下次應申報日不足十年時，容許免辦該次申報，不是把所有後續監管義務取消。九年符合未滿十年，也不能將免該次的規定理解成對其他可能送達風險評定通知一律免責。",
+    "explanation": "第4條但書是在完成申報之後到下次應申報日不足十年時，容許免辦該次申報，不是把所有後續監管義務取消。九年符合未滿十年，也不能將免該次的規定理解成對其他可能送達風險評定通知一律免責。",
+    "optionExplanations": [
+      "門檻條件顛倒，未滿十年才是明文。",
+      "豁免不會永遠覆蓋新的義務。",
+      "正確：限於下一個指定週期，九年確實少於十。",
+      "條文使該次可免，非加倍申報。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第4條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4256",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4256,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜全面更新的一般重新起算",
+    "question": "外牆飾面已全面更新，依法不必領變更使用執照。依第4條第二項，欲重新起算應怎麼做？",
+    "options": [
+      "依最後支付工資的日期重算，向地政機關備查",
+      "只以承商請款日期重新起算，不必備查",
+      "送外牆修繕完工照及指定文件予都發局備查",
+      "只在管委會會議紀錄記載新起算日期"
+    ],
+    "answer": 2,
+    "solution": "辦法對不需變更使用執照的全面更新，要求申報人檢具外牆修繕完工照片和其他都發局指定文件，送都發局備查後年限才可重新起算。施工付款、內部決議或地政紀錄無法代替這個重新起算的外部行政條件。",
+    "explanation": "辦法對不需變更使用執照的全面更新，要求申報人檢具外牆修繕完工照片和其他都發局指定文件，送都發局備查後年限才可重新起算。施工付款、內部決議或地政紀錄無法代替這個重新起算的外部行政條件。",
+    "optionExplanations": [
+      "受文機關和起點均不符合本條。",
+      "請款事件不具重新起算效果。",
+      "正確：文件及受文機關符合一般全面更新流程。",
+      "內部紀錄不能替代機關備查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第4條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4257",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4257,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜領變更使照的重新起算",
+    "question": "臺北市外牆飾面全面更新案，依法必須領得變更使用執照。依第4條第二項但書，何時重新起算？",
+    "options": [
+      "自工程備料之日起，以承商寄出文件為準",
+      "以原始使用執照日期為準，永不得重新起算",
+      "取得變更使照日重算，免送備查",
+      "自施工放樣之日起，並仍須走一般備查"
+    ],
+    "answer": 2,
+    "solution": "第4條第二項針對應領變更使用執照者，排除一般的完工照片備查程序，另以領得變更使用執照的日期為重算點。這與不需變更使照的一般全面更新路徑不同，不能依開工或施工各階段自行選日期。",
+    "explanation": "第4條第二項針對應領變更使用執照者，排除一般的完工照片備查程序，另以領得變更使用執照的日期為重算點。這與不需變更使照的一般全面更新路徑不同，不能依開工或施工各階段自行選日期。",
+    "optionExplanations": [
+      "進料與寄件不是條文定的行政事件。",
+      "領變更執照本就允許重算。",
+      "正確：直接對應需要變更使照案件之特殊起算。",
+      "施工放樣不是起算點且不須一般備查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第4條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4258",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4258,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜初步檢查報告簽證",
+    "question": "申報人已聘一般外牆施工商拍照，想由自己在照片彙整簽名當檢查報告。依第5條第一項，誰應受託並製作簽證？",
+    "options": [
+      "專業診斷檢查機構或專業檢查人員",
+      "任一原外牆施工商及其助手",
+      "住戶代表及管委會主任委員",
+      "只向建管處提供照片，不須簽證"
+    ],
+    "answer": 0,
+    "solution": "第5條第一項要求申報前委託專業診斷檢查機構或專業檢查人員辦理安全檢查，由該機構或人員製作報告書並簽證負責。照片可以是附件，施工或管理人員也可配合，但沒有指定資格就不能取代這項簽證。",
+    "explanation": "第5條第一項要求申報前委託專業診斷檢查機構或專業檢查人員辦理安全檢查，由該機構或人員製作報告書並簽證負責。照片可以是附件，施工或管理人員也可配合，但沒有指定資格就不能取代這項簽證。",
+    "optionExplanations": [
+      "正確：簽證主體與前階段專業受託者一致。",
+      "一般施工承商不當然具認可資格。",
+      "住戶及管委會的申報身分不等同專業簽證。",
+      "照片不代替報告和簽證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第5條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4259",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4259,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜已立即改善完成的申報路徑",
+    "question": "外牆檢查報告認定有缺失，但專業檢查人員已立即改善完成，列為第5條第二項第二款。應走哪一條申報路徑？",
+    "options": [
+      "檢查完成即免提任何記錄和申報",
+      "檢附申報及檢查報告等文件直接申報",
+      "先要求主管機關命限期改善後才得送件",
+      "即使已改善也必須另製診斷改善報告才可受理"
+    ],
+    "answer": 1,
+    "solution": "條文把免改善及已由專業人員立即改善完成，和危害公共安全之虞而不能立刻改善分開處理。前兩者檢附規定書件即可逕向都發局申報，並非免報，也不需要把第三種才有的診斷改善報告視為一律必備。",
+    "explanation": "條文把免改善及已由專業人員立即改善完成，和危害公共安全之虞而不能立刻改善分開處理。前兩者檢附規定書件即可逕向都發局申報，並非免報，也不需要把第三種才有的診斷改善報告視為一律必備。",
+    "optionExplanations": [
+      "仍須申報及提供檢查報告。",
+      "正確：屬立即改善完成的直接申報路徑。",
+      "期限改善是另一種受理結果。",
+      "額外診斷文件屬第三款類型。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第5條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4260",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4260,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜不能立即改善時的診斷簽證",
+    "question": "外牆安全初檢顯示可能危害公共安全且無法立即改善，原檢查者只有專業檢查人員認可。依第5條第三項第二款，何者應作診斷改善報告及簽證？",
+    "options": [
+      "由修繕承包商用估價單代替簽證報告",
+      "由申報人自行出具新的檢查報告即可",
+      "原檢查人員不論是否有診斷資格都可簽",
+      "專業診斷檢查機構或專業診斷人員"
+    ],
+    "answer": 3,
+    "solution": "因危害公共安全風險而不能立即改善者，須以檢查報告為基礎，再由專業診斷檢查機構或專業診斷人員製作診斷改善報告並簽證。只有檢查認可的個人不能以原報告簽名直接延伸到另一種法定工作。",
+    "explanation": "因危害公共安全風險而不能立即改善者，須以檢查報告為基礎，再由專業診斷檢查機構或專業診斷人員製作診斷改善報告並簽證。只有檢查認可的個人不能以原報告簽名直接延伸到另一種法定工作。",
+    "optionExplanations": [
+      "工程估價沒有診斷報告的內容及責任。",
+      "申報人不等於專業診斷人員。",
+      "檢查認可不一定涵蓋診斷。",
+      "正確：適用第三類結果應走的診斷報告路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第5條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4261",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4261,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜補正通知期間及效果",
+    "question": "都發局通知外牆申報欠缺文件，申報人收件後只補一部分，期限屆滿仍未補全。依第5條第四、五項，如何處理？",
+    "options": [
+      "通知發文日起六個月內不限次補件，均視為已申報",
+      "只要首次送件有掛號，申報始終有效",
+      "送達起三十日補正；未補全視為未申報",
+      "逾期補正不全由都發局代填文件後予以備查"
+    ],
+    "answer": 2,
+    "solution": "辦法要求從補正通知送達日起三十日內補正，屆期未補或仍不全則不受理，並視為未申報。曾寄過原申報並非完成申報的充分條件，受理與否依文件能否在期內補足處理。",
+    "explanation": "辦法要求從補正通知送達日起三十日內補正，屆期未補或仍不全則不受理，並視為未申報。曾寄過原申報並非完成申報的充分條件，受理與否依文件能否在期內補足處理。",
+    "optionExplanations": [
+      "發文與送達不同，期限也不是六個月。",
+      "掛號不等於申報被接受。",
+      "正確：起點、期限與逾期效果三者均正確。",
+      "主管機關不替當事人補足必要文件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第5條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4262",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4262,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜備查與限期改善",
+    "question": "兩件外牆申報都已受理，甲由專業人員立即改善完成；乙仍有危害公共安全之虞而不能立即改善。第6條的後續公文何者正確？",
+    "options": [
+      "甲乙均備查，無須下限期通知",
+      "甲逕處不受理，乙免改善並備查",
+      "甲乙均先限期改善，不判斷是否已改善",
+      "甲予備查；乙通知申報人限期改善"
+    ],
+    "answer": 3,
+    "solution": "第6條規範受理後的不同行政處理。免改善或由指定專業人員已立即改善完成者予以備查；有危害公共安全之虞而無法立即改善者，應向申報人通知限期改善。本案都已受理，不能再以先前文件不足的程序處理。",
+    "explanation": "第6條規範受理後的不同行政處理。免改善或由指定專業人員已立即改善完成者予以備查；有危害公共安全之虞而無法立即改善者，應向申報人通知限期改善。本案都已受理，不能再以先前文件不足的程序處理。",
+    "optionExplanations": [
+      "乙應限期改善，不直接備查。",
+      "甲乙的受理後結果被倒置。",
+      "甲已立即改善，無須均發限期通知。",
+      "正確：分出已改善與尚有危害風險的兩類處置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第6條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4263",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4263,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜不定期查核委託",
+    "question": "都發局擬由相關專業團體辦理建物外牆申報的不定期查核。依第7條第二項，哪個解讀符合？",
+    "options": [
+      "得委託相關專業機構或團體辦理",
+      "原申報人可自行決定要不要派人查核",
+      "查核一律只能由市長親自進行",
+      "非要等建物公開出售後才能查核"
+    ],
+    "answer": 0,
+    "solution": "第7條授予都發局就診斷檢查或申報實施不定期查核的權限，第二項允許委託相關專業機構或團體辦理。這是機關運用專業協助的形式，不表示申報人能選擇是否受查，也沒有必須等房屋交易的前提。",
+    "explanation": "第7條授予都發局就診斷檢查或申報實施不定期查核的權限，第二項允許委託相關專業機構或團體辦理。這是機關運用專業協助的形式，不表示申報人能選擇是否受查，也沒有必須等房屋交易的前提。",
+    "optionExplanations": [
+      "正確：正確描述查核得依法委託。",
+      "原申報人不是決定主管機關是否查核的人。",
+      "條文並未排除專業組織受託查核。",
+      "不定期查核不以出售與否為準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第7條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4264",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4264,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜可優先查核的具體事證",
+    "question": "居民向都發局提出有日期及位置的照片和報告差異，指有申報不實。何項符合第7條第三項？",
+    "options": [
+      "收到舉報即當然廢止檢查人員認可",
+      "只要不記名揣測，主管機關皆必須優先抽查",
+      "住戶檢舉不影響任何查核排序，因只可定期查",
+      "可優先查核，不直接判定不實"
+    ],
+    "answer": 3,
+    "solution": "第7條第三項就民眾提出具體事證檢舉，或局方審認有不實疑慮者，採得優先實施不定期查核。開始查核與認定不實及做處分不是同階段，未經核實的猜測也不等於已提出具體事證。",
+    "explanation": "第7條第三項就民眾提出具體事證檢舉，或局方審認有不實疑慮者，採得優先實施不定期查核。開始查核與認定不實及做處分不是同階段，未經核實的猜測也不等於已提出具體事證。",
+    "optionExplanations": [
+      "檢舉還不是事實認定或廢止處分。",
+      "概括臆測不是法定具體事證。",
+      "第7條有不定期及優先查核。",
+      "正確：正確限定優先查核的條件和效力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第7條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4265",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4265,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜廢止認可後不得再認可期間",
+    "question": "一名專業檢查人員因申報不實被都發局依規廢止認可，擬於廢止滿兩年後重新取得認可。依第8條，何者正確？",
+    "options": [
+      "只要超過一年即可重新取得認可",
+      "滿兩年便自動回復原認可，不必申請",
+      "仍在自廢止日起三年內不得再認可的期間",
+      "廢止後永遠不能再取得認可"
+    ],
+    "answer": 2,
+    "solution": "第8條允許都發局依不實或阻礙查核等情形廢止認可，並規定自廢止認可日起三年內不得再認可。經過兩年仍少一年，考量起點應是廢止日而不是原始發證或不實行為發生日期；規範也非終身禁止。",
+    "explanation": "第8條允許都發局依不實或阻礙查核等情形廢止認可，並規定自廢止認可日起三年內不得再認可。經過兩年仍少一年，考量起點應是廢止日而不是原始發證或不實行為發生日期；規範也非終身禁止。",
+    "optionExplanations": [
+      "一年不是本條的限制期限。",
+      "沒有滿兩年即自動回復的規定。",
+      "正確：兩年還在明定三年限制內。",
+      "禁止限制是三年，不是永久。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報辦法（113年3月26日（113）府法綜字第1133012652號令修正發布全文10條；第10條明載自發布日施行，臺北市建管處函轉載113年3月26日生效。題目均以現行制度為前提，不用發布前後日期作答案）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報辦法第8條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL092871"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4266",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4266,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜機構認可的法人書件",
+    "question": "專業診斷檢查機構首次向都發局申請認可證，已有申請書和專業人員名冊及認可證影本，但沒有機構法定主體證明。依管理要點第2點，須補哪種文件？",
+    "options": [
+      "以上一年度承攬金額摘要代替",
+      "僅附外牆工程業主推薦函",
+      "法人登記證明文件影本",
+      "負責人的機車行照影本"
+    ],
+    "answer": 2,
+    "solution": "管理要點第2點明列機構申請認可證的申請書、法人登記證明影本以及專業人員名冊及認可證影本。人員資格可顯示專業陣容，卻不能證明申請機構是何種登記的法律主體，故須另外附法人登記資料。",
+    "explanation": "管理要點第2點明列機構申請認可證的申請書、法人登記證明影本以及專業人員名冊及認可證影本。人員資格可顯示專業陣容，卻不能證明申請機構是何種登記的法律主體，故須另外附法人登記資料。",
+    "optionExplanations": [
+      "營業表現不能代替法人登記。",
+      "推薦函不是法人登記文件。",
+      "正確：法律主體證明正是法人登記影本。",
+      "車籍無法證明機構法人身分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報之機構與人員管理要點（113年9月26日北市都建字第11361654411號令修正第4、8點，明定113年10月7日生效）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報之機構與人員管理要點第2點",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL093164"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4267",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4267,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜機構更名與專業人員異動",
+    "question": "某專業診斷檢查機構先更名，另有專業人員異動。依管理要點第2點第二項，兩種程序如何分？",
+    "options": [
+      "更名與人員異動一律只由機構內部留檔",
+      "更名僅自行公告；人員異動須辦機構新設",
+      "只更新人員姓名即可，機構更名沒有換證程序",
+      "更名申請換證；人員異動檢附資料報備查"
+    ],
+    "answer": 3,
+    "solution": "管理要點規定機構變更名稱或法定代表人等，依認可申請資料辦理換證；專業診斷或檢查人員異動，原則檢附相關文件報都發局備查。所變更的是機構的識別或專業名冊，要分別採規定程序。",
+    "explanation": "管理要點規定機構變更名稱或法定代表人等，依認可申請資料辦理換證；專業診斷或檢查人員異動，原則檢附相關文件報都發局備查。所變更的是機構的識別或專業名冊，要分別採規定程序。",
+    "optionExplanations": [
+      "兩者都需與主管機關辦程序。",
+      "名稱不能只自行公告，人員異動非當然新設。",
+      "更名正是明列需換證事項。",
+      "正確：分清機構名稱換證與人員異動備查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報之機構與人員管理要點（113年9月26日北市都建字第11361654411號令修正第4、8點，明定113年10月7日生效）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報之機構與人員管理要點第2點",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL093164"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4268",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4268,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜個人認可證效期",
+    "question": "一位專業診斷人員認可證已屆五年，尚未換發。依管理要點第5點第一項，原證的法律狀態如何？",
+    "options": [
+      "五年屆滿未換發，原證失其效力",
+      "原證自動延長兩年後才停止效力",
+      "只有機構證五年，個人證永久有效",
+      "有一個尚未完工的委託即自動繼續有效"
+    ],
+    "answer": 0,
+    "solution": "管理要點第5點對機構、專業診斷人員和專業檢查人員的認可證一律列有效期限五年，逾期沒有換發即失效。證照效力並非由剩餘承案數或是否仍受雇決定，題示屆期未換不能視為有效延長。",
+    "explanation": "管理要點第5點對機構、專業診斷人員和專業檢查人員的認可證一律列有效期限五年，逾期沒有換發即失效。證照效力並非由剩餘承案數或是否仍受雇決定，題示屆期未換不能視為有效延長。",
+    "optionExplanations": [
+      "正確：正確適用五年加不換發的效果。",
+      "條文沒有自動延長兩年。",
+      "五年也適用個人證。",
+      "尚有委託不是法定延長原因。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報之機構與人員管理要點（113年9月26日北市都建字第11361654411號令修正第4、8點，明定113年10月7日生效）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報之機構與人員管理要點第5點",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL093164"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4269",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4269,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜機構與個人換證送件",
+    "question": "某機構的認可證要換發，所屬專業檢查人員的個人認可證同時需換發。依管理要點第5點第二項第一款，哪項是正確分工？",
+    "options": [
+      "機構及個人皆直接向管委會更換",
+      "機構及個人皆直接向主管機關局長個人換發",
+      "機構向都發局，個人向培訓機構申請換發",
+      "機構向培訓機構，個人由施工廠自行換發"
+    ],
+    "answer": 2,
+    "solution": "管理要點把機構憑證與個人憑證採不同換證途徑。機構向都發局申請；個人向培訓機構申請，由培訓機構按號序製作新證，送主管機關用印後轉送。個人經由培訓機構並非表示沒有機關用印。",
+    "explanation": "管理要點把機構憑證與個人憑證採不同換證途徑。機構向都發局申請；個人向培訓機構申請，由培訓機構按號序製作新證，送主管機關用印後轉送。個人經由培訓機構並非表示沒有機關用印。",
+    "optionExplanations": [
+      "管委會是可能申報人，不是發證單位。",
+      "機關須參與用印但個人不是如此直接申請。",
+      "正確：同時指出兩種換證的受理角色。",
+      "機構與個人的受理管道錯誤。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報之機構與人員管理要點（113年9月26日北市都建字第11361654411號令修正第4、8點，明定113年10月7日生效）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報之機構與人員管理要點第5點",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL093164"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4270",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4270,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜遺失認可證的補發及費用",
+    "question": "個人專業檢查人員認可證仍有效但遺失。依管理要點第5點第二項第二款，何者符合補發原則？",
+    "options": [
+      "補發可由雇主自行打印，不必主管機關用印",
+      "一律重新參加所有考試，規費上限兩千元",
+      "只在社群公告遺失就有效，原證無須補發",
+      "培訓機構制證送用印，行政費上限200元"
+    ],
+    "answer": 3,
+    "solution": "管理要點規定認可證遺失或污損可申請補發，專業診斷或檢查人員的補證由培訓機構製作，送主管機關用印後再轉交；可酌收行政作業費，但每件最高二百元。補證不等於重新申請完整認可。",
+    "explanation": "管理要點規定認可證遺失或污損可申請補發，專業診斷或檢查人員的補證由培訓機構製作，送主管機關用印後再轉交；可酌收行政作業費，但每件最高二百元。補證不等於重新申請完整認可。",
+    "optionExplanations": [
+      "雇主不是補作和用印單位。",
+      "不必依此重新全套受訓，金額也不符。",
+      "社群公告不是機關證書補發。",
+      "正確：補發製作、用印和費用上限均符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報之機構與人員管理要點（113年9月26日北市都建字第11361654411號令修正第4、8點，明定113年10月7日生效）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報之機構與人員管理要點第5點",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL093164"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4271",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4271,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜專業人數不足的補足期",
+    "question": "專業診斷檢查機構因一名人員的認可證被註銷，配置確已低於規定人數。依管理要點第5點第二項第三款，如何補足？",
+    "options": [
+      "自下一會計年度開始日起一年內補足即可",
+      "二個月內補足並報都發局備查",
+      "在下次五年換證時補足即可",
+      "由機構增加行政人員取代專業員額，不必備查"
+    ],
+    "answer": 1,
+    "solution": "管理要點就人員認可被註銷或廢止造成員額不足，要求自事實發生之日起二個月內依規補足並報都發局備查。此屬維持最低行政認可配置的義務，不是機構可等到下一次換證才自行調整的人力盤點。",
+    "explanation": "管理要點就人員認可被註銷或廢止造成員額不足，要求自事實發生之日起二個月內依規補足並報都發局備查。此屬維持最低行政認可配置的義務，不是機構可等到下一次換證才自行調整的人力盤點。",
+    "optionExplanations": [
+      "年度預算時點不構成起算條件。",
+      "正確：起算點、二個月及報備均符條文。",
+      "機構換證周期不能取代補足期間。",
+      "一般行政員額不能補專業認可人員。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報之機構與人員管理要點（113年9月26日北市都建字第11361654411號令修正第4、8點，明定113年10月7日生效）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報之機構與人員管理要點第5點",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL093164"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4272",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4272,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆診斷申報｜機構停業時認可證",
+    "question": "一間專業診斷檢查機構辦理停業，未歇業，打算日後申請復業。依管理要點第6點第一款，對原機構認可證如何處理？",
+    "options": [
+      "停業必須永久交還且以後不得換發",
+      "停業繳銷，復業核准後換發",
+      "先把機構證交員工保管，日後變成個人證",
+      "停業不必處理證照，復業當天自動沿用"
+    ],
+    "answer": 1,
+    "solution": "第6點第一款分開機構停業與日後恢復的證照階段。停業時把原領認可證繳交都發局註銷，申請復業核准後，再依第二點提出換發。機構暫停營運並非終身禁止專業服務，但也不能留著原證直接恢復。",
+    "explanation": "第6點第一款分開機構停業與日後恢復的證照階段。停業時把原領認可證繳交都發局註銷，申請復業核准後，再依第二點提出換發。機構暫停營運並非終身禁止專業服務，但也不能留著原證直接恢復。",
+    "optionExplanations": [
+      "規定保留復業後申請換發的途徑。",
+      "正確：停業先註銷，復業核准後另行換發。",
+      "機構證與個人證類型不會互轉。",
+      "停業已有送繳註銷義務。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查及申報之機構與人員管理要點（113年9月26日北市都建字第11361654411號令修正第4、8點，明定113年10月7日生效）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查及申報之機構與人員管理要點第6點",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL093164"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4273",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4273,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市外牆申報｜檢查及診斷改善書表",
+    "question": "管理室整理外牆申報空白書表，未有任何施工或診斷結果。只核臺北市申報作業須知第2點，兩種報告在官方附件中如何分列？",
+    "options": [
+      "附表一檢查、附表二診斷改善",
+      "附表一是診斷改善，附表二是初檢",
+      "附表一只供全面更新，沒有初檢表",
+      "兩類都填外牆飾面全面更新書表"
+    ],
+    "answer": 0,
+    "solution": "須知將檢查結果使用的檢查報告書與須另作診斷時使用的診斷改善報告書分成兩套書表，前者列為附表一，後者是附表二。表件分列不等於每案都要做兩次專業作業，實際應備文件仍按案件程序判定。",
+    "explanation": "須知將檢查結果使用的檢查報告書與須另作診斷時使用的診斷改善報告書分成兩套書表，前者列為附表一，後者是附表二。表件分列不等於每案都要做兩次專業作業，實際應備文件仍按案件程序判定。",
+    "optionExplanations": [
+      "正確：正確對應兩套空白書表",
+      "把兩類附件次序互換",
+      "將第三點全面更新與第二點申報表混用",
+      "錯把全面更新表理解為所有情形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市建築物外牆安全診斷檢查申報作業須知（110年8月12日（110）北市都建字第11061643911號令修正發布，明定110年8月16日生效；舊母法條次不作考點，只依仍列的附表）",
+    "explanationSources": [
+      {
+        "title": "臺北市建築物外牆安全診斷檢查申報作業須知第2點",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL093443"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3635",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3635,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜支管方向與力線",
+    "question": "圓管節點的支管試驗軸力 25 kN，支管與主管軸線夾角 60°。只求垂直於主管軸的力分量大小。",
+    "options": [
+      "21.7 kN",
+      "25.0 kN",
+      "28.9 kN",
+      "12.5 kN"
+    ],
+    "answer": 0,
+    "solution": "夾角以主管長軸起算，所以沿主管的分量應乘餘弦，垂直分量則乘正弦。六十度的正弦約零點八六六，乘二十五得約二十一點七千牛頓。所求是外力向固定軸的幾何投影，不是焊道每段分到的局部力。",
+    "explanation": "夾角以主管長軸起算，所以沿主管的分量應乘餘弦，垂直分量則乘正弦。六十度的正弦約零點八六六，乘二十五得約二十一點七千牛頓。所求是外力向固定軸的幾何投影，不是焊道每段分到的局部力。",
+    "optionExplanations": [
+      "正確：乘題設角度的正弦",
+      "總力不能取代一個斜向分量",
+      "除正弦不符合向軸投影",
+      "此為沿主管的投影"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3636",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3636,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜支管方向與力線",
+    "question": "假想 T 節點測試的支管外力與主管垂直，力線過主管軸的指定參考點。只問這個外力關於該點的總力矩。",
+    "options": [
+      "為施力乘主管外半徑",
+      "為零，因力線通過參考點",
+      "為施力乘支管周長",
+      "需等於兩端反力的大小之和"
+    ],
+    "answer": 1,
+    "solution": "力矩取決於參考點到該外力作用線的垂直距離，而不是到施力面某一點的直接距離。題給的作用線通過參考點，垂直力臂為零，因此這道外力對該點力矩是零。這並未宣告局部主管壁反應一定為零。",
+    "explanation": "力矩取決於參考點到該外力作用線的垂直距離，而不是到施力面某一點的直接距離。題給的作用線通過參考點，垂直力臂為零，因此這道外力對該點力矩是零。這並未宣告局部主管壁反應一定為零。",
+    "optionExplanations": [
+      "主管半徑不等於此力線的力臂",
+      "正確：力臂為零但力量和局部反應仍可存在",
+      "周長不是到作用線的垂距",
+      "反力總和不是力矩，單位不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3637",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3637,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜支管方向與力線",
+    "question": "同一試驗節點的兩支管沿 x 向分別施力 +10 與 −10 kN。兩力作用線沿 y 各位於 +30 與 −30 mm。兩力的合量描述何者正確？",
+    "options": [
+      "合力零，力偶矩大小 0.30 kN·m",
+      "合力零，力偶矩大小 0.60 kN·m",
+      "合力 20 kN，力矩大小 0.60 kN·m",
+      "合力零，力矩也為零"
+    ],
+    "answer": 1,
+    "solution": "兩個力量大小相同且方向相反，所以向量總和等於零。它們各自的作用線卻有六十毫米的垂直間距，分別對中點造成同方向的矩。力偶的大小用一道十千牛頓乘完整間距零點零六公尺，得到零點六千牛頓公尺。",
+    "explanation": "兩個力量大小相同且方向相反，所以向量總和等於零。它們各自的作用線卻有六十毫米的垂直間距，分別對中點造成同方向的矩。力偶的大小用一道十千牛頓乘完整間距零點零六公尺，得到零點六千牛頓公尺。",
+    "optionExplanations": [
+      "只計到中點的單一力之矩",
+      "正確：兩力相消而兩個力矩同向相加",
+      "反向施力不能以絕對大小相加為合力",
+      "兩條作用線平行但不重合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3638",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3638,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜支管方向與力線",
+    "question": "圓管 X 節點的兩根支管在主管相對兩側施力。實驗圖將「總支管力」標成兩支管力大小的加總。這個圖表數字可直接理解為自由體的外力合向量大小嗎？",
+    "options": [
+      "不可，還須按每一支管的方向算向量和",
+      "可以，標成總或加總就已保證是合向量",
+      "不可，應無條件以支管力的算術平均代替",
+      "可以，兩根支管同材質時方向不用納入"
+    ],
+    "answer": 0,
+    "solution": "圖表中的合計若按各力的絕對值求出，描述的是一種資料整理方式，不含彼此方向。自由體平衡需要用帶符號的分量及實際力線。兩根支管縱使材質相同而且力值相等，也可能依施力方向而有完全不同的向量和。",
+    "explanation": "圖表中的合計若按各力的絕對值求出，描述的是一種資料整理方式，不含彼此方向。自由體平衡需要用帶符號的分量及實際力線。兩根支管縱使材質相同而且力值相等，也可能依施力方向而有完全不同的向量和。",
+    "optionExplanations": [
+      "正確：先區分表格定義與自由體所需的量",
+      "字詞相同不能保證計算方式相同",
+      "平均同樣不能代取向量相加",
+      "材料不決定力方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3639",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3639,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜支管方向與力線",
+    "question": "假想圓管 T 節點的一道外力分為沿主管 +12 kN 與橫向 −16 kN。試驗室把朝舊橫向反向定為新橫向，沿主管的正軸不變。新記錄應如何表示？",
+    "options": [
+      "+12、+16 kN；向量大小仍 20 kN",
+      "−12、+16 kN；向量大小仍 20 kN",
+      "+16、+12 kN；向量大小改為 28 kN",
+      "+12、−16 kN；向量大小改為 28 kN"
+    ],
+    "answer": 0,
+    "solution": "改變坐標的正向並未改變施力，只改變其數值記號。題設僅將橫向正軸反過來，所以橫向從負十六變為正十六，沿主管仍是正十二。兩正交分量的平方和再開根號仍為二十，不能把分量直接加總當作向量大小。",
+    "explanation": "改變坐標的正向並未改變施力，只改變其數值記號。題設僅將橫向正軸反過來，所以橫向從負十六變為正十六，沿主管仍是正十二。兩正交分量的平方和再開根號仍為二十，不能把分量直接加總當作向量大小。",
+    "optionExplanations": [
+      "正確：僅反轉題設那一軸，大小保持不變",
+      "把另一個沒有更動的軸也反向",
+      "新軸未交換兩個分量，向量長也非加總",
+      "橫向符號仍採舊軸，且大小誤用加總"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3640",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3640,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜支管方向與力線",
+    "question": "假想圓管節點在同一平面有兩道橫向外力，+18 kN 作用於主管軸位置 x=0.1 m，+6 kN 作用於 x=0.5 m。若只是靜力等效成同向單力，作用位置應在何處？",
+    "options": [
+      "x=0.20 m",
+      "x=0.60 m",
+      "x=0.30 m",
+      "x=0.40 m"
+    ],
+    "answer": 0,
+    "solution": "同方向兩道橫向力可先相加為二十四千牛頓。關於同一參考位置的力矩是十八乘零點一加六乘零點五，合計四點八千牛頓公尺。要保留總力與總矩，等效單力的位置為總矩除以二十四，故是零點二公尺。",
+    "explanation": "同方向兩道橫向力可先相加為二十四千牛頓。關於同一參考位置的力矩是十八乘零點一加六乘零點五，合計四點八千牛頓公尺。要保留總力與總矩，等效單力的位置為總矩除以二十四，故是零點二公尺。",
+    "optionExplanations": [
+      "正確：以兩力大小加權原作用位置",
+      "把位置直接加總沒有保留原力矩",
+      "只取位置平均，忽略兩力大小不同",
+      "與力矩比值不符，偏向較小荷載的位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3641",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3641,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜支管方向與力線",
+    "question": "圓管 X 節點同一載入時刻的兩側支管局部軸對全局正交方向投影分別為（0.6,0.8）與（0.6,−0.8）。若軸向力量分別 +10、+15 kN，合力第一軸、第二軸分量為何？",
+    "options": [
+      "+3、−4 kN",
+      "+25、0 kN",
+      "+15、+20 kN",
+      "+15、−4 kN"
+    ],
+    "answer": 3,
+    "solution": "兩支管以各自局部正軸定義輸入力，因此轉到全局需先乘各自方向的投影。第一軸分別得到六與九，合十五；第二軸則八加負十二，合負四。兩側夾角的幅值相同，不足以讓第二軸必完全抵銷，還要看原力大小。",
+    "explanation": "兩支管以各自局部正軸定義輸入力，因此轉到全局需先乘各自方向的投影。第一軸分別得到六與九，合十五；第二軸則八加負十二，合負四。兩側夾角的幅值相同，不足以讓第二軸必完全抵銷，還要看原力大小。",
+    "optionExplanations": [
+      "第一軸誤把同向作用寫成相減",
+      "不分解局部力，也忽略兩支管的力不等",
+      "第二軸誤用絕對值",
+      "正確：先分解再沿相同全局軸帶號相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3642",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3642,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜支管方向與力線",
+    "question": "圓管 X 節點模型將所有支管軸線交點連到同一節點，但實驗另量得主管面局部動作。何者合理？",
+    "options": [
+      "量得主管面動作即代表原力向量不守恆",
+      "軸線交點模型可助求全局平衡，不直接提供主管面變位",
+      "節點定位一旦一致，主管壁各點必同移",
+      "主管面動作與試驗位移定義無關，可當成雜訊"
+    ],
+    "answer": 1,
+    "solution": "桿件軸線的交點是全局簡化下理想化的傳力位置，並沒有逐一描述主管上各測點所處的真實表面。表面的相對移動可能是局部變形的一部分，仍能同時遵守整體平衡，因此要另外說明讀值位置和模型可觀測邊界。",
+    "explanation": "桿件軸線的交點是全局簡化下理想化的傳力位置，並沒有逐一描述主管上各測點所處的真實表面。表面的相對移動可能是局部變形的一部分，仍能同時遵守整體平衡，因此要另外說明讀值位置和模型可觀測邊界。",
+    "optionExplanations": [
+      "局部變形不表示整體力不平衡",
+      "正確：不同尺度的模型與讀值不能互相直接代入",
+      "同一節點只是全局理想化，非剛體假設的證明",
+      "有方向和參考定義的局部讀值可以提供獨立資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3643",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3643,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜局部輪廓與變位校正",
+    "question": "圓管 T 節點影像量測依題意用四點直徑。橫向直徑由 100 到 102 mm，垂直直徑由 100 到 98 mm。若定義橢圓化指標為當下兩徑差除原初直徑，得到多少？",
+    "options": [
+      "2%",
+      "0%",
+      "4%",
+      "−2%"
+    ],
+    "answer": 2,
+    "solution": "先分開取兩條測線的新直徑，再算彼此的差，而不是只查某一條直徑增量。兩條線分別增兩毫米和減兩毫米，當下兩徑差為四毫米，以原初直徑一百毫米正規化得到百分之四。這只是題設定義的形變指標。",
+    "explanation": "先分開取兩條測線的新直徑，再算彼此的差，而不是只查某一條直徑增量。兩條線分別增兩毫米和減兩毫米，當下兩徑差為四毫米，以原初直徑一百毫米正規化得到百分之四。這只是題設定義的形變指標。",
+    "optionExplanations": [
+      "只取任一方向的變化量",
+      "誤將一增一減相抵而忽視兩徑差",
+      "正確：兩徑差四除以題設基準一百",
+      "只用其中一個方向的帶號變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3644",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3644,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜局部輪廓與變位校正",
+    "question": "假想圓管 X 節點的上、下局部標靶位移均依相同全球正軸量得，分別為 +1.6 與 +0.4 mm。兩標靶的測線中點平移與端點距離改變分量為何？",
+    "options": [
+      "中點平移 +2.0 mm，端點分量差 +1.2 mm",
+      "中點平移 +0.6 mm，端點分量差 +1.0 mm",
+      "中點平移 +1.0 mm，端點分量差 +1.2 mm",
+      "中點平移 +1.0 mm，端點分量差 +2.0 mm"
+    ],
+    "answer": 2,
+    "solution": "線段中點位置等於兩端位置平均，兩點同向平移的一部分因此保留在平均值。端點差則看上端的增量減下端的增量，共同的平移在相減中抵銷。平均一點六與零點四得到一，帶號相減得到一點二毫米。",
+    "explanation": "線段中點位置等於兩端位置平均，兩點同向平移的一部分因此保留在平均值。端點差則看上端的增量減下端的增量，共同的平移在相減中抵銷。平均一點六與零點四得到一，帶號相減得到一點二毫米。",
+    "optionExplanations": [
+      "未把端點位置和除二，錯報中點",
+      "將相對改變的一半混作中點平移",
+      "正確：中點採位置平均，兩端差採帶號減法",
+      "把位置和誤用為端點相對改變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3645",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3645,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜局部輪廓與變位校正",
+    "question": "同一圓管 T 節點假想載入，靠支管端感測器讀值增加 2.7 mm；遠離接面設定的主管參考線在同方向移動 0.9 mm。若兩者共用固定零點，指定支管端對主管參考線的變位是多少？",
+    "options": [
+      "0.9 mm",
+      "2.7 mm",
+      "3.6 mm",
+      "1.8 mm"
+    ],
+    "answer": 3,
+    "solution": "題問支管端相對主管參考線，兩個觀察相對相同固定零點，因此可取兩者位移增量的有號差。支管端向正方向二點七而參考線也向正方向零點九，兩者相減是一點八。未扣參考線時，報出的不是指定相對變位。",
+    "explanation": "題問支管端相對主管參考線，兩個觀察相對相同固定零點，因此可取兩者位移增量的有號差。支管端向正方向二點七而參考線也向正方向零點九，兩者相減是一點八。未扣參考線時，報出的不是指定相對變位。",
+    "optionExplanations": [
+      "只列參考線本身的變動",
+      "只列支管端對固定基準的讀數",
+      "相加會把參考線移動算成額外相對量",
+      "正確：端部位移減去同向參考線的移動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3646",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3646,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜局部輪廓與變位校正",
+    "question": "某圓管節點實驗以兩個主管側標靶的間距變化觀測局部截面幅度。影像整體在畫面中平移，且假定兩標靶隨畫面一起等量平移。對這個間距量會怎樣？",
+    "options": [
+      "共同平移從同時量測的端點差中抵銷",
+      "間距必增加等於畫面平移量",
+      "須把兩端點從螢幕左緣的距離相加才可消除",
+      "同向平移會讓間距乘二"
+    ],
+    "answer": 0,
+    "solution": "平移對兩個標靶的全局位置增加相同向量，所以相減時共同項會完全抵銷。若相機或標靶另有局部轉動、不同步或比例校正問題，還須另行處理。本題只指定共同平移，並不表示本來的相對變位讀值會被平移改變。",
+    "explanation": "平移對兩個標靶的全局位置增加相同向量，所以相減時共同項會完全抵銷。若相機或標靶另有局部轉動、不同步或比例校正問題，還須另行處理。本題只指定共同平移，並不表示本來的相對變位讀值會被平移改變。",
+    "optionExplanations": [
+      "正確：使用差值保留真實相對運動而消除共同項",
+      "同向同量的位置改變不等於間距改變",
+      "用位置和反而無法抵消共同平移",
+      "兩端移動一樣，無須乘二"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3647",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3647,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜局部輪廓與變位校正",
+    "question": "T 節點小行程試驗採同力串接假設。整體斜率 20 kN/mm，已知只含試驗機與節點兩部分；單獨試驗機斜率 50 kN/mm。換算節點的斜率約多少？",
+    "options": [
+      "30.0 kN/mm",
+      "14.3 kN/mm",
+      "33.3 kN/mm",
+      "70.0 kN/mm"
+    ],
+    "answer": 2,
+    "solution": "力相同且位移相加時，要加的是兩部分的柔度而非斜率。總柔度是二十分之一，試驗機柔度是五十分之一毫米每千牛頓；相減得零點零三，再取倒數即三十三點三。若不先轉倒數，直接用兩斜率作差並不是同力相加的邏輯。",
+    "explanation": "力相同且位移相加時，要加的是兩部分的柔度而非斜率。總柔度是二十分之一，試驗機柔度是五十分之一毫米每千牛頓；相減得零點零三，再取倒數即三十三點三。若不先轉倒數，直接用兩斜率作差並不是同力相加的邏輯。",
+    "optionExplanations": [
+      "將兩剛度數字直接相減",
+      "把機架柔度重複加進總量",
+      "正確：扣除試驗機柔度後再取倒數",
+      "把兩個斜率相加當成並聯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3648",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3648,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜局部輪廓與變位校正",
+    "question": "若 T 節點影像只擷取某測線的一個直徑，報告寫成「該截面任一方位圓度皆已確定」。哪個修正恰當？",
+    "options": [
+      "測線方向與截面方向可任意互換，不需註明",
+      "把單徑乘圓周率就能確定各點皆均勻變形",
+      "只量一個方向已足以證明當時截面仍是圓",
+      "只能報當時指定測線的直徑，尚需其他方位資料"
+    ],
+    "answer": 3,
+    "solution": "一條測線只限定那一方向上兩點的相互距離，許多不同輪廓都能符合該測線的同一數字。要判斷是否近圓或估計變形分布，需要其他角度測線或輪廓觀測。誤用圓周公式等於先假定想要證明的圓形結論。",
+    "explanation": "一條測線只限定那一方向上兩點的相互距離，許多不同輪廓都能符合該測線的同一數字。要判斷是否近圓或估計變形分布，需要其他角度測線或輪廓觀測。誤用圓周公式等於先假定想要證明的圓形結論。",
+    "optionExplanations": [
+      "忽略標靶方向使結果無從對照",
+      "圓周公式需要已知形狀，不能反過來證明",
+      "單一方向的讀值不能排除各向不同",
+      "正確：指出單條測線提供的約束和不足"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3649",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3649,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜局部輪廓與變位校正",
+    "question": "假想鋼圓管試件參考直徑 160 mm，一個標靶局部位移 2.4 mm；另一個不同直徑 120 mm 的試件記 2.1 mm。僅計各自位移除自己的直徑，哪個無因次變位較大？",
+    "options": [
+      "第一件 2.40%，大於第二件 2.10%",
+      "第二件 1.75%，大於第一件 1.50%",
+      "兩件變位比例相同，只是尺度不同",
+      "第一件 2.00%，大於第二件 1.31%"
+    ],
+    "answer": 1,
+    "solution": "不能只依毫米大小排序，因為課堂的無因次定義還要除各自參考直徑。第一件的二點四除一百六十為百分之一點五；第二件二點一除一百二十得百分之一點七五。這是以尺寸衡量相對位移，並不是提出容許變位的門檻。",
+    "explanation": "不能只依毫米大小排序，因為課堂的無因次定義還要除各自參考直徑。第一件的二點四除一百六十為百分之一點五；第二件二點一除一百二十得百分之一點七五。這是以尺寸衡量相對位移，並不是提出容許變位的門檻。",
+    "optionExplanations": [
+      "把毫米數直接當百分比",
+      "正確：用各自的直徑作分母後排序反轉",
+      "形成相同比值需位移按直徑同比",
+      "將兩件試體的直徑分母交換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3650",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3650,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜局部輪廓與變位校正",
+    "question": "圓管節點的試驗在支管端量位移，電腦模型則直接輸出主管局部面上某點的位移。兩條曲線斜率不同時，第一步為何？",
+    "options": [
+      "先以兩者差異證明試驗材料模數標錯",
+      "先把力和位移軸互換成同樣的相對方向",
+      "先把所有位移值乘同一個常數直到重合",
+      "先比對量測定義和模型取值點是否相同"
+    ],
+    "answer": 3,
+    "solution": "支管端位移與主管表面的局部點移可能涵蓋不同長度和變形路徑。測點、方向及參考線未對齊時，曲線斜率不是相同物理量的直接對照。應先使模型取值和實驗量測的邊界一致，才適合討論哪些原因造成剩餘差異。",
+    "explanation": "支管端位移與主管表面的局部點移可能涵蓋不同長度和變形路徑。測點、方向及參考線未對齊時，曲線斜率不是相同物理量的直接對照。應先使模型取值和實驗量測的邊界一致，才適合討論哪些原因造成剩餘差異。",
+    "optionExplanations": [
+      "不應在量測對應未清楚時單歸因材料",
+      "互換圖軸沒有解決取值點的差異",
+      "任意改比例會扭曲實驗證據",
+      "正確：先建立兩曲線比較的是同一量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3651",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3651,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜試驗對照與量測邊界",
+    "question": "同樣是圓鋼管節點作者實驗，一篇用 T 形單一支管，另一篇用 X 形兩側支管。若要建構可追溯比較表，最應分列哪兩項？",
+    "options": [
+      "表格欄位順序與使用介面配色",
+      "通路報價與試件上色方法",
+      "主管截面照片與論文引用數目",
+      "支管布置與各支管施力路徑"
+    ],
+    "answer": 3,
+    "solution": "節點分類不是作圖上替換一個字母即可。一根與兩根支管的外力路徑、主管邊界的平衡以及所量局部位置可能不同。比較表應留存形狀分類和每根支管如何加載，並區分實驗中的外力與主管反力，才能在同類條件下作合理對照。",
+    "explanation": "節點分類不是作圖上替換一個字母即可。一根與兩根支管的外力路徑、主管邊界的平衡以及所量局部位置可能不同。比較表應留存形狀分類和每根支管如何加載，並區分實驗中的外力與主管反力，才能在同類條件下作合理對照。",
+    "optionExplanations": [
+      "欄位順序與顏色不是力學邊界",
+      "價格與表面樣式不建立試驗可比性",
+      "照片不能代替各件實際加載資訊",
+      "正確：布置與施力路徑均關乎力的傳入方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3652",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3652,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜試驗對照與量測邊界",
+    "question": "假想主管兩端的量測截面資料為帶號軸力，左段 +20 kN、右段 +12 kN，題定以從左向右的內力方向為一致記號。不計節點區自重，支管加於中段之沿主管有號外力 P 以 +x 為正；以左切面內力為 −20、右切面為 +12，求 P。",
+    "options": [
+      "−8 kN",
+      "+8 kN",
+      "+32 kN",
+      "−32 kN"
+    ],
+    "answer": 1,
+    "solution": "同一小段取自由體時，兩切面應使用朝向該自由體的實際箭頭。題目已把左、右切面外露的內力分別記成負二十與正十二，兩者代數和是負八。要使水平達平衡，中段額外支管力需正八千牛頓以抵銷，而不是取兩側力量的大小和。",
+    "explanation": "同一小段取自由體時，兩切面應使用朝向該自由體的實際箭頭。題目已把左、右切面外露的內力分別記成負二十與正十二，兩者代數和是負八。要使水平達平衡，中段額外支管力需正八千牛頓以抵銷，而不是取兩側力量的大小和。",
+    "optionExplanations": [
+      "這是兩端力之和，尚未取平衡反向",
+      "正確：將兩切面有號力量相加，再取平衡反向",
+      "把右端和左端當成同向絕對值處理",
+      "將兩端大小相加再取錯誤的合力符號"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3653",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3653,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜試驗對照與量測邊界",
+    "question": "同一圓管節點原始垂直直徑為 120 mm，獨立校正確知載入方向兩側均向中心且等量移動。此時直接量到上側移動 1.2 mm。若僅求垂直直徑的線性縮短，哪一值符合假設？",
+    "options": [
+      "1.2 mm",
+      "4.8 mm",
+      "2.4 mm",
+      "0.6 mm"
+    ],
+    "answer": 2,
+    "solution": "上、下兩側朝彼此靠近，在題目明示的對稱模型中，下側向內的幅度與上側相同。兩側所造成的間距封閉量應相加，因此是兩倍的一點二毫米。若只有單邊記錄且沒有獨立的左右或上下等量條件，就不能援用這個倍數。",
+    "explanation": "上、下兩側朝彼此靠近，在題目明示的對稱模型中，下側向內的幅度與上側相同。兩側所造成的間距封閉量應相加，因此是兩倍的一點二毫米。若只有單邊記錄且沒有獨立的左右或上下等量條件，就不能援用這個倍數。",
+    "optionExplanations": [
+      "只算所量的一側而漏了另一側",
+      "將兩側已加總的變化又重複乘二",
+      "正確：兩個等幅且向內的移動使間距共縮二點四",
+      "將單邊縮入量再除二，未計兩側相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3654",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3654,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜試驗對照與量測邊界",
+    "question": "研究者以鋼圓管節點初始力量斜率作比較。甲的試片每側量到反力 6 kN，兩側均計，儀器記位移 1.5 mm；乙報總反力 9 kN、同定義的位移 1.0 mm。以總反力除位移，何者正確？",
+    "options": [
+      "甲 4、乙 9 kN/mm，乙較大",
+      "甲 8、乙 6 kN/mm，甲較大",
+      "甲 8、乙 9 kN/mm，乙較大",
+      "甲 12、乙 9 kN/mm，甲較大"
+    ],
+    "answer": 2,
+    "solution": "先統一反力的報表邊界。甲每側六千牛頓而題目要求兩側各算一次，故合計十二，再除以自身位移一點五得到八。乙已提供總反力九千牛頓，不能又按甲的分母使用。乙斜率九高於甲的八，不能只比較總力量。",
+    "explanation": "先統一反力的報表邊界。甲每側六千牛頓而題目要求兩側各算一次，故合計十二，再除以自身位移一點五得到八。乙已提供總反力九千牛頓，不能又按甲的分母使用。乙斜率九高於甲的八，不能只比較總力量。",
+    "optionExplanations": [
+      "僅計甲組一側反力",
+      "把甲組位移誤用來算乙組",
+      "正確：先將各組反力化成相同統計範圍再除位移",
+      "沒有用甲的一點五毫米作分母"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3655",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3655,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜試驗對照與量測邊界",
+    "question": "假想圓鋼管節點對稱試驗在這一步的兩側受力皆固定為 8 kN，兩側各沿自己的受力方向移動 1.5 mm。某報告用各側力和各側位移的乘積之和報保持力的外功，數值為何？",
+    "options": [
+      "24 J",
+      "48 J",
+      "0 J",
+      "12 J"
+    ],
+    "answer": 0,
+    "solution": "力的作功先在各自支管移動方向上計算，兩邊的位移即使在全局位置的符號相反，力量方向也一起反向，所以單邊的功仍同為正。每側固定八千牛頓乘一點五毫米為十二焦耳，兩側合計二十四，不可將力與位移都先混成一個合量再乘。",
+    "explanation": "力的作功先在各自支管移動方向上計算，兩邊的位移即使在全局位置的符號相反，力量方向也一起反向，所以單邊的功仍同為正。每側固定八千牛頓乘一點五毫米為十二焦耳，兩側合計二十四，不可將力與位移都先混成一個合量再乘。",
+    "optionExplanations": [
+      "正確：每側有正十二焦耳，再分別加總",
+      "合計的力錯配合計的位移，造成重複",
+      "全局方向反轉時對應的力和位移皆翻轉",
+      "只算一支管的作功"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3656",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3656,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜試驗對照與量測邊界",
+    "question": "圓管節點實驗在兩次相同外力點量了主管側讀值，但只有一件加裝局部放大攝影。報告想比較焊接處附近的表面位移，哪個做法合理？",
+    "options": [
+      "從標稱主管直徑相同推定近接面讀值相同",
+      "有一件有攝影，就用它替另一件補成實測",
+      "各自交代可比的點位，沒有局部量測的一件應標未知",
+      "用全局反力相同便直接填兩件局部位移相同"
+    ],
+    "answer": 2,
+    "solution": "整體反力可能由不同空間分布的應力與變位產生。局部影像只代表拍到的那一件、那一時刻和那一區，不能藉名字或尺寸相同把它複製成另一件資料。應保留有限資料，並把模型或推估明確標為非直接觀測。",
+    "explanation": "整體反力可能由不同空間分布的應力與變位產生。局部影像只代表拍到的那一件、那一時刻和那一區，不能藉名字或尺寸相同把它複製成另一件資料。應保留有限資料，並把模型或推估明確標為非直接觀測。",
+    "optionExplanations": [
+      "相同幾何不排除試件及邊界差異",
+      "攝影成果不能跨樣本當成原始資料",
+      "正確：保存觀測界限，避免把缺值假裝實測",
+      "全局力並不唯一決定局部位移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3657",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3657,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜試驗對照與量測邊界",
+    "question": "圓管試件的荷重位移資料採固定符號，低載至 2 kN 時位移 0.5 mm，高載至 8 kN 時 2.0 mm。若以兩點斜率回推直線截距，當位移零時外力為何？",
+    "options": [
+      "4 kN",
+      "6 kN",
+      "2 kN",
+      "0 kN"
+    ],
+    "answer": 3,
+    "solution": "兩點之間力增了六千牛頓，位移增了一點五毫米，斜率為四。若只把這段資料理想延長成同一直線，從零點五毫米退回原點位移需要扣去四乘零點五，即二千牛頓，正抵銷低載點的力量。此為指定直線的截距而非未測區域的實測。",
+    "explanation": "兩點之間力增了六千牛頓，位移增了一點五毫米，斜率為四。若只把這段資料理想延長成同一直線，從零點五毫米退回原點位移需要扣去四乘零點五，即二千牛頓，正抵銷低載點的力量。此為指定直線的截距而非未測區域的實測。",
+    "optionExplanations": [
+      "四是斜率的數字不是零位移力",
+      "六是兩已測點力量的差而非截距",
+      "誤把已有位移的低載點當成截距",
+      "正確：將斜率乘位移變化並從已知點回推"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3658",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3658,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "焊接圓鋼管節點｜試驗對照與量測邊界",
+    "question": "圓管節點測試報告分列支管端豎向位移、主管環向某點的工程應變。如何讓兩條圖的物理量不混淆？",
+    "options": [
+      "都改寫成百分比便代表同一相對變形",
+      "各自保留位移單位與應變標距、方向及位置",
+      "都改寫成毫米便可直接相減",
+      "用哪個變量達最大值決定兩者的換算"
+    ],
+    "answer": 1,
+    "solution": "支管端位移是某個觀測點沿特定參考的長度變化。環向應變描述的是感測器標距內相對原長的變化，需講清標距和方向。兩者可用來限制不同層級的反應，但不能只改顯示單位或讀峰值就推得一個通用轉換。",
+    "explanation": "支管端位移是某個觀測點沿特定參考的長度變化。環向應變描述的是感測器標距內相對原長的變化，需講清標距和方向。兩者可用來限制不同層級的反應，但不能只改顯示單位或讀峰值就推得一個通用轉換。",
+    "optionExplanations": [
+      "不同測點與參考不能只靠百分比標籤統一",
+      "正確：清楚標示兩種量測方向和物理尺度",
+      "應變非直接長度，還須指定標距",
+      "峰值不足以建立可追溯的空間對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "香港大學原始研究：高強度圓管 T、X 節點試驗",
+        "url": "https://hub.hku.hk/handle/10722/349386"
+      },
+      {
+        "title": "ASCE 原始研究：冷成形高強度鋼圓管 X 節點之試驗和數值分析",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0001806"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
