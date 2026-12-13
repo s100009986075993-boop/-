@@ -3815,5 +3815,3909 @@ if (typeof originalBank !== "undefined" && originalBank.length === 16841) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4720",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4720,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：印刷跨縫套印",
+    "question": "客製 Digiclad 是一幅橫跨三片板的連續壁圖。原廠兩件式印刷罩條已加工，工班考慮用同色未印罩條。完工驗收應以什麼區分？",
+    "options": [
+      "罩條能扣上便代表印刷設計也通過",
+      "核對罩條能扣合，印紋也能接續",
+      "只讀兩片板的製造方式，罩條表面不用驗",
+      "用同色罩條統一視覺，不另驗圖樣延續"
+    ],
+    "answer": 1,
+    "solution": "客製牆板的兩件式罩面可以印上跨接縫的那一小段圖像，原廠要求正確落在中芯條以使左右印刷連續。遮覆整齊和圖像能對上是兩個目標。當改用未印件，可能仍遮住縫但會在圖中少一段，不能用顏色接近代替套印。",
+    "explanation": "客製牆板的兩件式罩面可以印上跨接縫的那一小段圖像，原廠要求正確落在中芯條以使左右印刷連續。遮覆整齊和圖像能對上是兩個目標。當改用未印件，可能仍遮住縫但會在圖中少一段，不能用顏色接近代替套印。",
+    "optionExplanations": [
+      "只完成機械扣合不足以驗圖",
+      "正確：分列扣合及印圖連續，符合用途",
+      "原廠罩面本身可能帶界面圖案",
+      "同色不能復原局部圖線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Altro 澳洲 Digiclad 客製印刷牆板原廠工序",
+        "url": "https://www.altro.com/au/technical-documents/altro-whiterock-digiclad-custom-installation-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4721",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4721,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：圖面板間占寬",
+    "question": "客製 Digiclad 四片成品板各寬 800 mm，採文件所述 6 mm 芯條兩件式印刷接頭；假設每片端緣抵芯條，兩外端無邊型材。橫向總寬是多少？",
+    "options": [
+      "3200 mm",
+      "3224 mm",
+      "3218 mm",
+      "3236 mm"
+    ],
+    "answer": 2,
+    "solution": "各片合計三千二百毫米，相鄰四片之間只有三條內接頭。依此款工法每一接頭需納入六毫米中芯條位置，三處合計十八毫米，所以全寬三千二百一十八毫米。未來若改用別的工法，仍須回到各自截面重算而非沿用這一數。",
+    "explanation": "各片合計三千二百毫米，相鄰四片之間只有三條內接頭。依此款工法每一接頭需納入六毫米中芯條位置，三處合計十八毫米，所以全寬三千二百一十八毫米。未來若改用別的工法，仍須回到各自截面重算而非沿用這一數。",
+    "optionExplanations": [
+      "把板件連加但漏掉已存在的芯條",
+      "將四片誤作四條內接頭",
+      "正確：計滿三條內接頭的基座占寬",
+      "把每條芯部尺寸當成兩側各一份"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Altro 澳洲 Digiclad 客製印刷牆板原廠工序",
+        "url": "https://www.altro.com/au/technical-documents/altro-whiterock-digiclad-custom-installation-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4722",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4722,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：兩件式覆蓋的單側量",
+    "question": "採 Vantage 兩件式罩條，文件要求中心脊兩側各留 2–3 mm。現場實測左 1.5 mm、右 3.5 mm。總和 5 mm，是否可按兩側相加判通過？",
+    "options": [
+      "只有左偏小，右大於上限仍符合",
+      "只有右偏大，左小於下限仍符合",
+      "不能；左偏小與右偏大要分別登錄",
+      "可；總和落在 4–6 mm 就可放行"
+    ],
+    "answer": 2,
+    "solution": "此工法的留量是脊條兩邊各自量，並不是只有一個總縫寬。左側一點五低於下限二，右側三點五高於上限三；雖合計五落在兩數合計的範圍，卻不能說兩側活動與覆蓋關係都達到原設計，應依逐側數值查回位置。",
+    "explanation": "此工法的留量是脊條兩邊各自量，並不是只有一個總縫寬。左側一點五低於下限二，右側三點五高於上限三；雖合計五落在兩數合計的範圍，卻不能說兩側活動與覆蓋關係都達到原設計，應依逐側數值查回位置。",
+    "optionExplanations": [
+      "右側也越界不能略過",
+      "左側也越界不能略過",
+      "正確：各單側都按設計的區間分別判定",
+      "總量可掩蓋兩端相反方向的偏差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Altro 澳洲 Vantage 牆板安裝",
+        "url": "https://www.altro.com/au/technical-documents/altro-whiterock-vantage-installation-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4723",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4723,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：單件條內口護邊",
+    "question": "Altro 客製 G831 單件接縫條內側有墊條。師傅碰到未修邊板口就用力推，墊條被刮傷。依原廠怎麼說？",
+    "options": [
+      "依文件修微斜邊，試配並復查傷件",
+      "按兩件罩條做法使用單件而略過進板邊處理",
+      "按原順序強推，再以試裝後墊條外觀判定",
+      "修去型材內口擋邊，復驗外面看得見的部分"
+    ],
+    "answer": 0,
+    "solution": "原廠提醒單件型材在板邊需有小倒角，才能較易套入並免內側墊條因受強壓刮傷。這和最後扣上罩面的兩件式工序不同。應留樣確認倒邊及墊條狀況，已見受損需據實記錄，不能以外表覆蓋完整當作內部也無缺陷。",
+    "explanation": "原廠提醒單件型材在板邊需有小倒角，才能較易套入並免內側墊條因受強壓刮傷。這和最後扣上罩面的兩件式工序不同。應留樣確認倒邊及墊條狀況，已見受損需據實記錄，不能以外表覆蓋完整當作內部也無缺陷。",
+    "optionExplanations": [
+      "正確：正確改善裝配並復查內部容易受損的部位",
+      "兩種接法不應因外觀近似就直接互套",
+      "強推與手冊提醒相反",
+      "切掉功能件不是原廠處理方法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Altro 澳洲 Digiclad 客製印刷牆板原廠工序",
+        "url": "https://www.altro.com/au/technical-documents/altro-whiterock-digiclad-custom-installation-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4724",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4724,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：膜邊先揭時點",
+    "question": "PALCLAD 配套 H 件的樣板需保留大面保護膜，板已定位，但工班想不揭邊緣就扣上蓋，完工再拉出膜。應怎樣改？",
+    "options": [
+      "扣蓋前先揭板邊約 2 cm 的膜",
+      "不需揭任何膜，因膜可當型材永久密封材料",
+      "全鋪前一開始撕掉每片全部膜為唯一允許工法",
+      "所有邊緣膜讓蓋條夾住，完成時再硬抽"
+    ],
+    "answer": 0,
+    "solution": "原廠把板片排好後、扣上罩條之前先揭邊膜列為獨立工序，能避免薄膜被困在待扣合的位置。主要面可依施工需求維持受保護，並非要早早全撕，也不是留在背蓋裡當永久接合材料。操作後可看見接頭部位是否乾淨。",
+    "explanation": "原廠把板片排好後、扣上罩條之前先揭邊膜列為獨立工序，能避免薄膜被困在待扣合的位置。主要面可依施工需求維持受保護，並非要早早全撕，也不是留在背蓋裡當永久接合材料。操作後可看見接頭部位是否乾淨。",
+    "optionExplanations": [
+      "正確：符合邊膜由扣蓋界面預先退出的次序",
+      "保護膜沒有被列作永久配合用料",
+      "將先揭局部誤當開始全撕的規定",
+      "會把膜留在難以清出的部位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PALRAM 澳版 PALCLAD Pro 接縫件圖解",
+        "url": "https://www.palram.com/au/wp-content/uploads/sites/3/2020/03/PALCLAD_Pro_Au_Brochoure.pdf#page=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4725",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4725,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：原產圖外罩條方向",
+    "question": "長段 Trusscore 伸縮接頭的 H 罩條裝好一小段，工班由側視見罩條齒形偏在 U 基槽外側，外觀仍寬度一致。怎麼驗？",
+    "options": [
+      "加補漆掩飾外縫即視為接頭進槽",
+      "查罩條齒是否對槽並確實嵌合",
+      "只核正面寬度，未對槽一樣可報扣合",
+      "把罩條整件翻面，讓齒背去代替基槽"
+    ],
+    "answer": 1,
+    "solution": "技術指南的兩件式長接頭要使罩條的齒與基座通道對準，然後才扣合。表面量寬得出的是可見尺寸，不能證明背面的齒形真的落入插槽，尤其局部偏出會在看似一致的外觀下漏掉。先按核查位置復驗實際接口，再簽認完成。",
+    "explanation": "技術指南的兩件式長接頭要使罩條的齒與基座通道對準，然後才扣合。表面量寬得出的是可見尺寸，不能證明背面的齒形真的落入插槽，尤其局部偏出會在看似一致的外觀下漏掉。先按核查位置復驗實際接口，再簽認完成。",
+    "optionExplanations": [
+      "色漆不會改正齒槽對位",
+      "正確：確認指定齒槽真正相接而非只覆住",
+      "正面大小無法辨認隱蔽扣合",
+      "反面沒有被批准為替代扣合界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trusscore 長排板伸縮接頭技術說明",
+        "url": "https://trusscore.com/guides/expansion-joints.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4726",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4726,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：印板定位註記保護",
+    "question": "Digiclad 整幅印圖鋪到一半，施工員準備用力在印面直接刻一個不會消掉的水平記號。按原廠保持可見面的方式怎麼做？",
+    "options": [
+      "先將大面原膜全部拔去，再在裸印面畫刻線",
+      "將定位記號刻在兩段圖像交界，用飾罩隨意遮掉",
+      "把永久工作線直接刻在印面，再比對圖像位置",
+      "保留護膜，以遮帶標臨時基準"
+    ],
+    "answer": 3,
+    "solution": "原廠指出在工作範圍可用遮帶等可移除材料記錄基準，並避免以重壓的筆劃損傷印刷表面。水平控制線的用途是放樣，不是讓原本連續圖像在交付後留一道永續刻痕。應把識別與保護兩件事同時兼顧，而不靠事後罩條掩蓋。",
+    "explanation": "原廠指出在工作範圍可用遮帶等可移除材料記錄基準，並避免以重壓的筆劃損傷印刷表面。水平控制線的用途是放樣，不是讓原本連續圖像在交付後留一道永續刻痕。應把識別與保護兩件事同時兼顧，而不靠事後罩條掩蓋。",
+    "optionExplanations": [
+      "移除膜後硬刻失去保護且會損傷印紋",
+      "遮住不代表印面未被破壞",
+      "標記永久留在成品造成新缺陷",
+      "正確：保有基準資訊而不傷正式印面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Altro 澳洲 Digiclad 客製印刷牆板原廠工序",
+        "url": "https://www.altro.com/au/technical-documents/altro-whiterock-digiclad-custom-installation-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4727",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4727,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：端封條用途界面",
+    "question": "圖示 Digiclad 有一側牆板到門邊終止，外露斷口不再與下一片板相連。就型材分類最先查什麼？",
+    "options": [
+      "查 A833 封邊與外露端配合",
+      "一律換成兩板間連接條，以中芯互接下一片",
+      "把內外角造型件當作任何平面終止都合用",
+      "不用型材或末端細部，因沒有別片要相接"
+    ],
+    "answer": 0,
+    "solution": "原廠所列起訖件用來收住板材的裸露上緣或側邊；板間接頭則處理兩片同一平面的接口。題目這一端沒有下一片，因此應先核實封邊截面是否確實包覆外露端，再看門邊相鄰的設計。不能把所有型材都當成同一種中接件。",
+    "explanation": "原廠所列起訖件用來收住板材的裸露上緣或側邊；板間接頭則處理兩片同一平面的接口。題目這一端沒有下一片，因此應先核實封邊截面是否確實包覆外露端，再看門邊相鄰的設計。不能把所有型材都當成同一種中接件。",
+    "optionExplanations": [
+      "正確：配合單端終止且外露的實際目的",
+      "不應預設還有第二片板可接",
+      "平面端與向外向內轉角的功能不同",
+      "板沒有續接仍可能需要完整切端收邊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Altro 澳洲 Digiclad 客製印刷牆板原廠工序",
+        "url": "https://www.altro.com/au/technical-documents/altro-whiterock-digiclad-custom-installation-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4728",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4728,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：印刷帶上下裁配",
+    "question": "G831 單件式印刷接縫條長 2150 mm，牆面完成罩條長 2110 mm，要求原印刷幾何中心不動且兩端均可裁。在不計刀耗時單端應裁多少？",
+    "options": [
+      "40 mm",
+      "20 mm",
+      "10 mm",
+      "25 mm"
+    ],
+    "answer": 1,
+    "solution": "原件與成品的長度相差四十毫米，需要維持印花的原中心，所以兩端對稱各減二十毫米。若把全部長量集中在一端，雖裁後總長相同，接縫中段的圖形位置也會相對板面移動。裁後需再用已定位的兩側板圖核對。",
+    "explanation": "原件與成品的長度相差四十毫米，需要維持印花的原中心，所以兩端對稱各減二十毫米。若把全部長量集中在一端，雖裁後總長相同，接縫中段的圖形位置也會相對板面移動。裁後需再用已定位的兩側板圖核對。",
+    "optionExplanations": [
+      "把兩端合計量當作單端裁量",
+      "正確：均分總裁量且保留印花中心",
+      "再次多除，實際不會達到成品長",
+      "兩端共切五十毫米會裁過頭"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Altro 澳洲 Digiclad 客製印刷牆板原廠工序",
+        "url": "https://www.altro.com/au/technical-documents/altro-whiterock-digiclad-custom-installation-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4729",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4729,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：內外角配件截面",
+    "question": "PALCLAD 配件排在同箱有 J 型、內角與外角，電梯廳凹進窗口位置有形成凹角的兩片板。最先應核對什麼？",
+    "options": [
+      "選外角型裁短處理凹角，長度一致即可",
+      "取 J 型作內角，因凡收口端都相同",
+      "三型皆先以白色相同為由套用同一截面",
+      "查內角剖面能否接合兩片板"
+    ],
+    "answer": 3,
+    "solution": "內角是兩個面向內轉折圍出的接頭，凸角則從相反的一側外露。原廠把內外角及單邊終止件分列，原因是截面接觸方向不同。依現況角形取對應樣片，可以先查兩片是否在所定位置回轉，而不是只看長度或顏色在箱內相近。",
+    "explanation": "內角是兩個面向內轉折圍出的接頭，凸角則從相反的一側外露。原廠把內外角及單邊終止件分列，原因是截面接觸方向不同。依現況角形取對應樣片，可以先查兩片是否在所定位置回轉，而不是只看長度或顏色在箱內相近。",
+    "optionExplanations": [
+      "剪短不會把凸角形狀改成凹角",
+      "單邊封端不是讓兩面回轉的角件",
+      "顏色不是角形相容的證據",
+      "正確：把實際凹角連至相符的截面品項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PALRAM 澳版 PALCLAD Pro 接縫件圖解",
+        "url": "https://www.palram.com/au/wp-content/uploads/sites/3/2020/03/PALCLAD_Pro_Au_Brochoure.pdf#page=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4730",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4730,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：長接頭不中斷",
+    "question": "Trusscore 已核准長排板有一道 H 伸縮條，施工員為了讓同色掛板居中，將該道上段的基槽省去，只保留中段和下段。這樣完工可以驗收嗎？",
+    "options": [
+      "可用正面細線模擬上段接縫，不查背後件",
+      "漏段應另審；原接頭要求通長",
+      "保留中段基座，上段只補同色罩面",
+      "量外露板面平整便簽驗，不核基槽是否通長"
+    ],
+    "answer": 1,
+    "solution": "該原廠對這道長段接頭說明應沿整個板長延續。短段罩件即使外觀能組合，仍不代表缺少上方基槽的部位已符合選定構造。要查每處接頭是否連續並按圖有完整部件，不能以圖線、牆飾或外觀平整替代實際組裝。",
+    "explanation": "該原廠對這道長段接頭說明應沿整個板長延續。短段罩件即使外觀能組合，仍不代表缺少上方基槽的部位已符合選定構造。要查每處接頭是否連續並按圖有完整部件，不能以圖線、牆飾或外觀平整替代實際組裝。",
+    "optionExplanations": [
+      "畫線不能代替實際基座",
+      "正確：符合技術說明明列的連續範圍",
+      "中段有料不等於上段亦存在設計構造",
+      "平整外觀不能證明背件通長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trusscore 長排板伸縮接頭技術說明",
+        "url": "https://trusscore.com/guides/expansion-joints.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4731",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4731,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：館內圖像工作順序",
+    "question": "一套 Digiclad 壁圖跨兩端不等深的凹柱，核定要從中間圖案位置起裝。兩端收尾尚未取形。哪項施工順序比較合理？",
+    "options": [
+      "先把兩端裁為同一個模具，再移動中圖讓圖案恰好塞入",
+      "保持中間定點，逐側排板後對兩個端板分別實測取形",
+      "中心定位合格即可認定兩端特殊輪廓相同",
+      "先安任一端，再把圖中定位線當成可忽略贅線"
+    ],
+    "answer": 1,
+    "solution": "原廠網站描述從中間往外排時，末端板需按實際兩側情形取形。中心圖案已核准定點，就不能為了簡化端料把整幅圖推走。各端輪廓可能不相同，等到靠近端界時分側量取可以維持壁圖定位與實際邊界的雙重條件。",
+    "explanation": "原廠網站描述從中間往外排時，末端板需按實際兩側情形取形。中心圖案已核准定點，就不能為了簡化端料把整幅圖推走。各端輪廓可能不相同，等到靠近端界時分側量取可以維持壁圖定位與實際邊界的雙重條件。",
+    "optionExplanations": [
+      "預裁同型會遺漏左右凹位差異",
+      "正確：中心定位不改並兼顧不等的末端輪廓",
+      "中央一點不決定兩個獨立端部",
+      "忽略已批准中心起裝的基本條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Altro 澳洲 Digiclad 客製印刷牆板原廠工序",
+        "url": "https://www.altro.com/au/technical-documents/altro-whiterock-digiclad-custom-installation-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4732",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4732,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：露邊底座與表面罩件",
+    "question": "下載 A833 開端件說明，現場有可見罩蓋但未見其底座；班長想將罩蓋直接壓到板邊，就把開端件標為完成。怎麼驗？",
+    "options": [
+      "兩件都同叫封邊，可只選較薄一件做完整收口",
+      "以罩蓋能貼住板邊，推定背後底座已扣合",
+      "先取消底件，再由置入保護膜作永久支座",
+      "查底座、罩面是否齊全且互相配合"
+    ],
+    "answer": 3,
+    "solution": "原廠描述此封邊是兩件式，底部件與可見罩面各有位置。驗收不能只看到罩面，就推定底座已裝或正確接觸；邀施工前留樣或確認兩件的實際配合會較可靠。保護膜在這個接口只是工程保護，也不是當成底座的材料。",
+    "explanation": "原廠描述此封邊是兩件式，底部件與可見罩面各有位置。驗收不能只看到罩面，就推定底座已裝或正確接觸；邀施工前留樣或確認兩件的實際配合會較可靠。保護膜在這個接口只是工程保護，也不是當成底座的材料。",
+    "optionExplanations": [
+      "同屬一套不代表兩個件可互換或可省",
+      "只看到前面不足以證明底面存在",
+      "保護膜不是安裝底座",
+      "正確：保留兩件式系統必要配套的查核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Altro 澳洲 Digiclad 客製印刷牆板原廠工序",
+        "url": "https://www.altro.com/au/technical-documents/altro-whiterock-digiclad-custom-installation-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4733",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4733,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：直向邊框口相反",
+    "question": "Trusscore 直向板工人預裝上緣 J 條，槽口背離下一步要送進的板端。問怎樣簽驗？",
+    "options": [
+      "可先驗成品，因清單上有 J 型件即可",
+      "以正面一條線對齊認定槽口方向無影響",
+      "先按核定方向試入，再查槽口定位",
+      "略去試入，改把板邊推在槽背當成卡合"
+    ],
+    "answer": 2,
+    "solution": "J 槽要留一個能容納指定板緣的開放方向，與下一步送板的路徑相配。已知槽口背對入板邊，清單有零件也不能證明組合有效。應比對核准剖面及實際試入，不可改成板端碰在槽背上再宣告原本應完成的收邊。",
+    "explanation": "J 槽要留一個能容納指定板緣的開放方向，與下一步送板的路徑相配。已知槽口背對入板邊，清單有零件也不能證明組合有效。應比對核准剖面及實際試入，不可改成板端碰在槽背上再宣告原本應完成的收邊。",
+    "optionExplanations": [
+      "到貨或存在與實際方向不同",
+      "正面線齊可能仍是裝反",
+      "正確：用具體的入槽界面完成查核",
+      "靠槽背不是板端進入通道"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trusscore 直向板與單件邊框",
+        "url": "https://trusscore.com/resources/trusscore-wall-and-ceilingboard-vertical-quickstart-guide.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4734",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4734,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：接邊位置與材料長領用",
+    "question": "專案需 3 條通長印刷接縫罩，各長 2.45 m；庫存每支 5 m，不許任何單道拼接，也無切損。至少幾支？",
+    "options": [
+      "2 支",
+      "3 支",
+      "4 支",
+      "1 支"
+    ],
+    "answer": 0,
+    "solution": "單支五公尺可提供兩個完整二點四五公尺，合計四點九，仍符合每道不得拼接條件。三道的總長七點三五公尺也證明一支不足，因此兩支為最低。這是按施工長度規則的領料題，並不代表兩個任意印紋位置可直接共用同一支。",
+    "explanation": "單支五公尺可提供兩個完整二點四五公尺，合計四點九，仍符合每道不得拼接條件。三道的總長七點三五公尺也證明一支不足，因此兩支為最低。這是按施工長度規則的領料題，並不代表兩個任意印紋位置可直接共用同一支。",
+    "optionExplanations": [
+      "正確：兩支可確實提供三段不拼的長件",
+      "每支可切兩全段，三支不是最低",
+      "比能符合條件的最低數更多",
+      "一支不足總長也不足三全段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Altro 澳洲 Digiclad 客製印刷牆板原廠工序",
+        "url": "https://www.altro.com/au/technical-documents/altro-whiterock-digiclad-custom-installation-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4735",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4735,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：工廠圖印與現場色鏡",
+    "question": "A831 罩條顏色與牆底色相同，但罩上把字體上下顛倒。拆前照片顯示牆片左右已對好。首輪查什麼？",
+    "options": [
+      "核查罩條上下及裁截位置，再比對兩側圖面",
+      "將色澤相同作唯一證據，文字方向不列驗收",
+      "用同色筆走過顛倒文字即可證明正確",
+      "將兩片已對好的牆片一起轉向，不查罩條"
+    ],
+    "answer": 0,
+    "solution": "印刷罩條在壁圖中填的是具體一段圖樣，正確的上下方向和切截高度都會影響接口是否合成原圖。兩側板面已對好時，宜先查這條狹小部件本身，保留未改動主板的證據。背景色一樣無法補救文字顛倒或符號位置倒置。",
+    "explanation": "印刷罩條在壁圖中填的是具體一段圖樣，正確的上下方向和切截高度都會影響接口是否合成原圖。兩側板面已對好時，宜先查這條狹小部件本身，保留未改動主板的證據。背景色一樣無法補救文字顛倒或符號位置倒置。",
+    "optionExplanations": [
+      "正確：在兩側板已合格的前提下驗罩條自身",
+      "底色不是全部印刷的驗收項",
+      "補色不足以修正文字方向",
+      "會改動正常板件並漏查異常件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Altro 澳洲 Digiclad 客製印刷牆板原廠工序",
+        "url": "https://www.altro.com/au/technical-documents/altro-whiterock-digiclad-custom-installation-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4736",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4736,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：比對厚度的起算面",
+    "question": "專案樣板中 A831 底座露出部位原量至完成罩面 7 mm，收貨新件的 7 mm 卻從另一標示面量起。班長說數字同即相容。怎麼處理？",
+    "options": [
+      "換成同顏色就能免驗兩個基準面",
+      "只對照兩份數字均為 7 mm，直接簽驗",
+      "用兩件 7 mm 相加作新罩厚",
+      "按相同剖面與量測端點重測"
+    ],
+    "answer": 3,
+    "solution": "同一數字在不同標示方向或不同起點上量得，不能用來證明兩件裝完後會在同一平面或有同一扣合深度。應從核准基面至罩面用一致量尺，比較端點所在並保留剖面。顏色與著色批次只適用於外觀檢查，不是交換尺度基準的理由。",
+    "explanation": "同一數字在不同標示方向或不同起點上量得，不能用來證明兩件裝完後會在同一平面或有同一扣合深度。應從核准基面至罩面用一致量尺，比較端點所在並保留剖面。顏色與著色批次只適用於外觀檢查，不是交換尺度基準的理由。",
+    "optionExplanations": [
+      "同色不改變尺寸所量部位",
+      "數字一致不代表描述同一幾何",
+      "把互相對照的名義厚錯作可相加",
+      "正確：以共同剖面、端點和接觸面復核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Altro 澳洲 Digiclad 客製印刷牆板原廠工序",
+        "url": "https://www.altro.com/au/technical-documents/altro-whiterock-digiclad-custom-installation-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4737",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4737,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：工序暫存未啟封罩面",
+    "question": "PALCLAD 配上額外的彩色罩條，工班將未安裝的兩道罩件中途混入已拆膜的板材，隔日無法找回確切顏色位置。次日怎麼補核？",
+    "options": [
+      "按核准色與位置試排再扣合",
+      "只看罩件均能入槽，顏色位置直接放行",
+      "以膠水先固定同尺寸罩件，隔日再做無需拆除的改色",
+      "因板面膜已揭，就隨意就近扣入任一罩件"
+    ],
+    "answer": 0,
+    "solution": "扣蓋前不僅要準備好板邊，還須知道每支罩面的身份與預定位置。當工程配色本來有分區而現場失去標記，應先停在仍可調的試排階段，依核准樣與料表恢復對應。尺寸能扣上不會重建遺失的外觀配置，也不能保證日後塗改合乎規格。",
+    "explanation": "扣蓋前不僅要準備好板邊，還須知道每支罩面的身份與預定位置。當工程配色本來有分區而現場失去標記，應先停在仍可調的試排階段，依核准樣與料表恢復對應。尺寸能扣上不會重建遺失的外觀配置，也不能保證日後塗改合乎規格。",
+    "optionExplanations": [
+      "正確：在可逆階段把已知配色資訊還原",
+      "能入槽只證明裝配的其中一項",
+      "提前固定使錯誤難以追溯和重排",
+      "揭膜不會決定罩件配色"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PALRAM 澳版 PALCLAD Pro 接縫件圖解",
+        "url": "https://www.palram.com/au/wp-content/uploads/sites/3/2020/03/PALCLAD_Pro_Au_Brochoure.pdf#page=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4738",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4738,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：插接片裝配間封護",
+    "question": "牆面上半的接頭先做，下半隔日才接續。延遲期間罩面未扣，裸露插槽被另一班堆料撞歪。正式裝罩前怎麼做？",
+    "options": [
+      "因尚未完成，先把撞傷處登錄合格再覆蓋",
+      "用工具壓到掛上即可放行，不必記何處變形",
+      "只查看新罩件是否平直，基座變形不會傳到罩面",
+      "查基槽直度及撞傷，先處理再扣合"
+    ],
+    "answer": 3,
+    "solution": "兩件式工序允許先看到底件，進入最終扣合前這是最後可容易檢查基槽幾何的階段。發現另班碰撞就需先留跡與實量嵌口輪廓，再按核准做法處理後試扣；一旦凹變被前罩遮住，就不能以完工照片補證當時已平直。",
+    "explanation": "兩件式工序允許先看到底件，進入最終扣合前這是最後可容易檢查基槽幾何的階段。發現另班碰撞就需先留跡與實量嵌口輪廓，再按核准做法處理後試扣；一旦凹變被前罩遮住，就不能以完工照片補證當時已平直。",
+    "optionExplanations": [
+      "未完成並不授權改寫損傷紀錄",
+      "強行壓入會隱藏已知基槽損傷",
+      "只驗罩件不足以證明基槽正常",
+      "正確：把封閉前可見的真實受損界面查完"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trusscore 長排板伸縮接頭技術說明",
+        "url": "https://trusscore.com/guides/expansion-joints.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4739",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4739,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：牆上分片接線避讓",
+    "question": "兩道印刷板接縫都從同一牆角標記，理想左右坐標 600、1800 mm。現場兩者均向右 5 mm；某人拿量到的間距仍為 1200 mm 就簽「接縫完全於原位」。較好判讀？",
+    "options": [
+      "間隔未變，但整組坐標偏右五毫米，要分列驗收",
+      "兩個接縫一共右偏十毫米，所以間距也加十",
+      "距離相同就能推出兩道均在原位",
+      "左右接頭各向相反方向偏五毫米，平均才正常"
+    ],
+    "answer": 0,
+    "solution": "接頭之間的距離是兩個坐標之差，同方向平移同量不會改變該差值。但從牆角量得到的基準位置仍共同偏右，若牆圖要求原位則需要另列位置不符。將外觀排版的間距和責任所據的絕對位置分別記，才不會用正確的數值遮掉另一項缺失。",
+    "explanation": "接頭之間的距離是兩個坐標之差，同方向平移同量不會改變該差值。但從牆角量得到的基準位置仍共同偏右，若牆圖要求原位則需要另列位置不符。將外觀排版的間距和責任所據的絕對位置分別記，才不會用正確的數值遮掉另一項缺失。",
+    "optionExplanations": [
+      "正確：同時計算絕對定位和相對尺寸",
+      "同向同量會互相抵銷而非加到差值",
+      "間距不能恢復整組的平移",
+      "題目明示兩道同方向移動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Altro 澳洲 Digiclad 客製印刷牆板原廠工序",
+        "url": "https://www.altro.com/au/technical-documents/altro-whiterock-digiclad-custom-installation-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4740",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4740,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：接頭和板面差異聲明",
+    "question": "完整的印刷罩面從正視看線條合拍，但手沿縫摸到局部罩件前凸。若班長以色圖已對作所有成品驗收，何項更正有用？",
+    "options": [
+      "以更亮的外層漆遮住高差即可",
+      "用印刷線條接續驗收作為凸面驗收依據",
+      "分驗印圖與出面，另查扣件入槽",
+      "量基材板邊寬度，但不用測旁邊的罩件"
+    ],
+    "answer": 2,
+    "solution": "客製牆板接合除了圖案連續，還有罩面本身與底座進位的檢查。圖線能對上不代表沒有朝室內凸出的斷面高差。應測局部凸面與相鄰正常段並核對罩齒，如需修理再重驗兩條件，否則整面壁圖會留一個未經確認的接頭。",
+    "explanation": "客製牆板接合除了圖案連續，還有罩面本身與底座進位的檢查。圖線能對上不代表沒有朝室內凸出的斷面高差。應測局部凸面與相鄰正常段並核對罩齒，如需修理再重驗兩條件，否則整面壁圖會留一個未經確認的接頭。",
+    "optionExplanations": [
+      "油漆不能去掉前凸",
+      "印圖結果不能代替罩件落座幾何",
+      "正確：兩種不同驗收現象分開查到實際接口",
+      "板寬與罩凸並非同一查項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Altro 澳洲 Digiclad 客製印刷牆板原廠工序",
+        "url": "https://www.altro.com/au/technical-documents/altro-whiterock-digiclad-custom-installation-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4741",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4741,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：一片板和兩個出口",
+    "question": "同一端板要沿左右兩條完成邊分別貼入封邊型材，若裝固定的一端後，另一端的預定槽口實際被突出物攔住。怎麼安排闔縫？",
+    "options": [
+      "先核對完工輪廓尺寸，直接按原順序固定",
+      "先把兩端都固定死，硬彎板塞入任意一邊",
+      "先查入位空間，再按順序試配",
+      "直接省略其中一端封邊並以圖線補畫"
+    ],
+    "answer": 2,
+    "solution": "兩側封邊的最終輪廓雖可能容下同一片板，但兩個插入點同時限制路徑時，既有凸物可妨礙進槽。應在可調試拼階段依實際裝配順序核對端邊如何進入，不因完工看似放得下就強行扳板或取消一端零件。",
+    "explanation": "兩側封邊的最終輪廓雖可能容下同一片板，但兩個插入點同時限制路徑時，既有凸物可妨礙進槽。應在可調試拼階段依實際裝配順序核對端邊如何進入，不因完工看似放得下就強行扳板或取消一端零件。",
+    "optionExplanations": [
+      "最終外廓不必然包住裝入路徑",
+      "強彎不是原廠已經核可的方案",
+      "正確：察看實際過程以及兩個接合點",
+      "省料改變了題目兩端收邊要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trusscore 直向板與單件邊框",
+        "url": "https://trusscore.com/resources/trusscore-wall-and-ceilingboard-vertical-quickstart-guide.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4742",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4742,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：板緣切口留膜後的基準",
+    "question": "印刷牆片切邊的遮帶工作線跨過兩個要演示的 motif，觀察者想沿遮帶外邊量圖像位置。何種做法較妥？",
+    "options": [
+      "沿遮帶外邊直接認定為印圖永久尺度",
+      "用護膜厚度平均值取代實量圖案偏差",
+      "以核准圖案與牆面基準複測",
+      "只按遮帶顏色辨認牆面左右分區"
+    ],
+    "answer": 2,
+    "solution": "遮帶可保護印面並協助建立暫時製程記號，但它的外緣可能有安放偏差且會移除。完成圖案位置需按可重現的正式基準核對圖形本身或指定參考點，不能把臨時遮帶的邊當作交貨後的原印製圖線。這也能避免混淆色線與施工輔助線。",
+    "explanation": "遮帶可保護印面並協助建立暫時製程記號，但它的外緣可能有安放偏差且會移除。完成圖案位置需按可重現的正式基準核對圖形本身或指定參考點，不能把臨時遮帶的邊當作交貨後的原印製圖線。這也能避免混淆色線與施工輔助線。",
+    "optionExplanations": [
+      "將可變的工作帶當成成品標線",
+      "膜厚與平面印紋位置無對應關係",
+      "正確：使用可重現的正式基準作實質查核",
+      "其顏色不提供準確的相對坐標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Altro 澳洲 Digiclad 客製印刷牆板原廠工序",
+        "url": "https://www.altro.com/au/technical-documents/altro-whiterock-digiclad-custom-installation-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4743",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4743,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：圖案露出寬度與裁去量",
+    "question": "正面可見條上有一個 12 mm 寬的圖像符號，左右必須各留 3 mm 同色留白。場地口原可見寬 22 mm，後加單側裝飾片遮去 5 mm。僅就寬度查可行性？",
+    "options": [
+      "剩 22 mm，裝飾片不改罩條可見寬",
+      "剩 27 mm，裝飾片使可見區增加",
+      "剩 17 mm，仍多 2 mm，因為只有一側需留白",
+      "可見寬剩 17 mm，較符號和留白所需少 1 mm"
+    ],
+    "answer": 3,
+    "solution": "圖案本體需要十二毫米，兩側留白再加共六，所以最小可見寬為十八毫米。鄰件擋去五毫米後只剩十七，短一毫米。原始罩面物理寬也許沒有改變，但被遮後能在完工看到的範圍變了，兩個尺度須分開核算。",
+    "explanation": "圖案本體需要十二毫米，兩側留白再加共六，所以最小可見寬為十八毫米。鄰件擋去五毫米後只剩十七，短一毫米。原始罩面物理寬也許沒有改變，但被遮後能在完工看到的範圍變了，兩個尺度須分開核算。",
+    "optionExplanations": [
+      "遮蓋明確減少可見寬",
+      "將遮擋方向判錯為增加",
+      "題目要求兩邊，不能只算單側",
+      "正確：同時扣除遮擋並加計雙側留白"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Altro 澳洲 Digiclad 客製印刷牆板原廠工序",
+        "url": "https://www.altro.com/au/technical-documents/altro-whiterock-digiclad-custom-installation-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4744",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4744,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：縫線篩查與罩面長度",
+    "question": "某列核准罩條長 2000 mm，牆上自地到上限的同一直線淨距 1993 mm；底端另要留 4 mm 空位且上端要求齊，不計切耗。需裁掉多少？",
+    "options": [
+      "3 mm",
+      "11 mm",
+      "7 mm",
+      "4 mm"
+    ],
+    "answer": 1,
+    "solution": "上端齊平時，罩條可佔高度應由現場淨距減底端四毫米，得一千九百八十九。再用原件兩千減成品一千九百八十九，需裁十一。七毫米是原件與牆上全淨高的差，若忽略額外空位，做好的罩面底必不會符合這個工地要求。",
+    "explanation": "上端齊平時，罩條可佔高度應由現場淨距減底端四毫米，得一千九百八十九。再用原件兩千減成品一千九百八十九，需裁十一。七毫米是原件與牆上全淨高的差，若忽略額外空位，做好的罩面底必不會符合這個工地要求。",
+    "optionExplanations": [
+      "把應增加的退量誤從誤差扣除",
+      "正確：先計成品高度再求裁除量",
+      "只處理未留底空的總高差",
+      "僅是底部保留空間本身"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PALRAM 澳版 PALCLAD Pro 接縫件圖解",
+        "url": "https://www.palram.com/au/wp-content/uploads/sites/3/2020/03/PALCLAD_Pro_Au_Brochoure.pdf#page=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4745",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4745,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：看似可互用的產品體系",
+    "question": "投標兩套 H 罩條外面皆白色、見面寬度相同，底座齒槽型式不同。監造應要求承包人如何證明替代？",
+    "options": [
+      "只確認兩個料號都有英文字 H",
+      "見面寬符合即可把新面扣在所有舊底座上",
+      "用外觀尺寸相同作為無條件通用證明",
+      "比對底座、齒形、板緣及試樣"
+    ],
+    "answer": 3,
+    "solution": "型材名稱及露明寬度描述的都只是某類外觀或功能，真正的相容性還要看罩齒能不能嵌進基槽、板緣是否按各系統要求接合。新件頂面看似同寬也不能當成不同底座相互吻合的證明，應用有對應層次的截面及實樣確認。",
+    "explanation": "型材名稱及露明寬度描述的都只是某類外觀或功能，真正的相容性還要看罩齒能不能嵌進基槽、板緣是否按各系統要求接合。新件頂面看似同寬也不能當成不同底座相互吻合的證明，應用有對應層次的截面及實樣確認。",
+    "optionExplanations": [
+      "型名相似沒有證明尺寸吻合",
+      "從未驗證的替代不可直接沿用",
+      "見面寬同不代表背槽形狀一樣",
+      "正確：取得影響扣合的實際幾何與材料證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trusscore 長排板伸縮接頭技術說明",
+        "url": "https://trusscore.com/guides/expansion-joints.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4746",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4746,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：印條先裁哪一端",
+    "question": "印刷罩條毛料 2300 mm，成品 2250 mm，下端的標記要與第一片板底圖樣對應，且核准只裁未註記的一端。採購以對稱裁切較漂亮為由提出改法。何者符合本案？",
+    "options": [
+      "兩端各 25 mm，印刷關係仍不變",
+      "兩端各 50 mm，因原長與成品差 50 mm",
+      "上端去 50 mm，保留下端參考標記",
+      "下端去 50 mm，上端不動即可保留下端"
+    ],
+    "answer": 2,
+    "solution": "固定位在下端而非材料中點，裁短總量五十毫米須放於沒有被指定的上端。如果在兩端都去料，雖可能最後量得同一成品長度，下端開始圖樣也跟著移去而失去正式定位。此題關鍵是保存哪個對位基準，而非裁切外形是否對稱。",
+    "explanation": "固定位在下端而非材料中點，裁短總量五十毫米須放於沒有被指定的上端。如果在兩端都去料，雖可能最後量得同一成品長度，下端開始圖樣也跟著移去而失去正式定位。此題關鍵是保存哪個對位基準，而非裁切外形是否對稱。",
+    "optionExplanations": [
+      "裁掉下方會切去圖樣起算點",
+      "雙裁五十的成品將短五十毫米",
+      "正確：把必要裁量集中於不影響基準的一端",
+      "直接去掉需要保留的標記"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Altro 澳洲 Digiclad 客製印刷牆板原廠工序",
+        "url": "https://www.altro.com/au/technical-documents/altro-whiterock-digiclad-custom-installation-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4747",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4747,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內PVC牆板接頭：角罩線性顯示與出面",
+    "question": "兩截外角裝飾條在轉角銜接，從正面觀察線條一致，但一段垂直於兩面交線的凸出量比另一段大。實樣單位該怎麼表達？",
+    "options": [
+      "以出廠白色號作尺度基準，免量兩段實況",
+      "用同一截面基準量兩段凸量",
+      "沿可見斜線量一個總長，即可代替兩段凸量",
+      "只核相同圖案，把凸出差列為視覺錯覺"
+    ],
+    "answer": 1,
+    "solution": "成品外角具有兩個相交的貼附面，觀察線形順並不能說明各段垂直出面一樣。需在同一方向和原剖面起算，記下每個測點向外凸出的實際數值。如果用斜量或只推圖案長相，可能將測點錯位誤認成沒有接合差。",
+    "explanation": "成品外角具有兩個相交的貼附面，觀察線形順並不能說明各段垂直出面一樣。需在同一方向和原剖面起算，記下每個測點向外凸出的實際數值。如果用斜量或只推圖案長相，可能將測點錯位誤認成沒有接合差。",
+    "optionExplanations": [
+      "色號不能充當幾何測量基準",
+      "正確：保留有效的垂直量測證據與位置",
+      "斜量線的長度不等於剖面出量",
+      "一致圖樣仍可能有物理錯台"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PALRAM 澳版 PALCLAD Pro 接縫件圖解",
+        "url": "https://www.palram.com/au/wp-content/uploads/sites/3/2020/03/PALCLAD_Pro_Au_Brochoure.pdf#page=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3616",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3616,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／低速儀器選型",
+    "question": "座席調查預期風速 0.15 m/s，風向不固定，只需速率。已知甲為校正範圍 0.05～1.0 m/s 的全向熱式探頭，乙為起測值 0.9 m/s 的皮托管。哪種安排符合任務？",
+    "options": [
+      "用乙並延長取樣時間",
+      "用甲但只回報正負風向",
+      "用甲並記錄校正範圍",
+      "用乙並提高顯示位數"
+    ],
+    "answer": 2,
+    "solution": "預估風速在甲的校正範圍內，題目只需要點位速率而非速度向量，因此甲符合量測目標。乙的起測值高於預估的座席風速，拉長記錄時間或讀到更多小數位，均不能補足不足的低速量測能力。",
+    "explanation": "預估風速在甲的校正範圍內，題目只需要點位速率而非速度向量，因此甲符合量測目標。乙的起測值高於預估的座席風速，拉長記錄時間或讀到更多小數位，均不能補足不足的低速量測能力。",
+    "optionExplanations": [
+      "時間長不能補足量程。",
+      "純速率不提供正負風向。",
+      "正確：量測目標與探頭範圍相符。",
+      "顯示位數不等於有效量程。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—Fundamentals，Measurement and Instruments：Air Velocity Measurement",
+        "url": "https://handbook.ashrae.org/Handbooks/F21/SI/F21_Ch38/F21_Ch38_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3617",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3617,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／熱式換能原理",
+    "question": "一支定溫式熱線探頭在相同空氣溫度下移入較快的穩定氣流，控制器仍要維持同一熱線溫度。哪一項最合理？",
+    "options": [
+      "所需電功率上升",
+      "以靜壓上升作為讀值",
+      "熱線溫度必須下降",
+      "所需電功率下降"
+    ],
+    "answer": 0,
+    "solution": "在其餘條件相同且可正常換熱的情況，較快氣流使熱線散熱增加。定溫模式的回授為了維持原本熱線溫度，必須補入較大的電功率，再由校正關係把訊號換算為量測的空氣速率。",
+    "explanation": "在其餘條件相同且可正常換熱的情況，較快氣流使熱線散熱增加。定溫模式的回授為了維持原本熱線溫度，必須補入較大的電功率，再由校正關係把訊號換算為量測的空氣速率。",
+    "optionExplanations": [
+      "正確：維持定溫需增加供熱補償。",
+      "熱式探頭並非以靜壓換算。",
+      "題設是回授維持溫度。",
+      "散熱增大時所需補熱不是下降。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—Fundamentals，Measurement and Instruments：Air Velocity Measurement",
+        "url": "https://handbook.ashrae.org/Handbooks/F21/SI/F21_Ch38/F21_Ch38_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3618",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3618,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／速率與向量",
+    "question": "會議室門縫上某點沿同一軸每半分鐘在 +0.28 和 −0.28 m/s 之間交替。假設理想全向速率探頭沒有延遲，兩個狀態等時。整分鐘應如何解讀？",
+    "options": [
+      "平均速率為零且軸向平均 0.28 m/s",
+      "平均速率 0.28 m/s，軸向平均為零",
+      "平均速率與平均軸向速度都為零",
+      "平均速率與平均軸向速度皆為 0.56 m/s"
+    ],
+    "answer": 1,
+    "solution": "全向速率探頭回報的是速度向量的大小，兩段流動雖然方向相反，速率的絕對值卻相同。把兩段等時間資料取平均後，速率仍有零點二八公尺每秒；另以有方向的分量作等時間平均，正負數值才會互相抵銷。",
+    "explanation": "全向速率探頭回報的是速度向量的大小，兩段流動雖然方向相反，速率的絕對值卻相同。把兩段等時間資料取平均後，速率仍有零點二八公尺每秒；另以有方向的分量作等時間平均，正負數值才會互相抵銷。",
+    "optionExplanations": [
+      "把兩種平均顛倒了。",
+      "正確：同曝露時間分別平均大小與帶號分量。",
+      "速率是大小，正反不抵銷。",
+      "不應將兩個瞬間速率直接相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—Fundamentals，Measurement and Instruments：Air Velocity Measurement",
+        "url": "https://handbook.ashrae.org/Handbooks/F21/SI/F21_Ch38/F21_Ch38_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3619",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3619,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／探頭姿態效應",
+    "question": "同一風洞設定下，某標示全向的熱球探頭朝不同方向得到不同讀值。若要獨立檢查方向敏感性，最合適的是什麼？",
+    "options": [
+      "保持速度不變，只移至截面另一位置",
+      "固定測點和參考速度，依序改變朝向",
+      "比較兩個溫度，各取單次任意朝向",
+      "固定朝向，只逐級改變風洞速度"
+    ],
+    "answer": 1,
+    "solution": "要隔離方向敏感性，應以同一參考流速與同一測點為基準，其餘條件一致時只改變探頭相對氣流的方向。不同方向之讀值差便可用來描述姿態效應，而不是混入截面不均或空氣溫度不同的影響。",
+    "explanation": "要隔離方向敏感性，應以同一參考流速與同一測點為基準，其餘條件一致時只改變探頭相對氣流的方向。不同方向之讀值差便可用來描述姿態效應，而不是混入截面不均或空氣溫度不同的影響。",
+    "optionExplanations": [
+      "換測點可能混入流場不均。",
+      "正確：控制其他條件後改朝向可隔離此影響。",
+      "同時改溫度且未控制朝向。",
+      "這比較速度響應而非方向差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Melikov 等：室內低風速與局部吹風量測誤差（原始研究）",
+        "url": "https://orbit.dtu.dk/en/publications/accuracy-limitations-for-low-velocity-measurements-and-draft-asse/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3620",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3620,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／旋轉偏差量化",
+    "question": "低速標準台固定 0.20 m/s，某探頭在四種指定朝向分別讀得 0.18、0.22、0.21、0.19 m/s。朝向造成的讀值最大差（不是對基準的最大偏差）是多少？",
+    "options": [
+      "0.02 m/s",
+      "0.01 m/s",
+      "0.03 m/s",
+      "0.04 m/s"
+    ],
+    "answer": 3,
+    "solution": "題目要的是四種朝向之間最高與最低讀值的全距，而不是每筆和參考值之差。四筆中的最高與最低為零點二二及零點一八公尺每秒，兩者相減得零點零四公尺每秒；參考值僅用來說明風速固定。",
+    "explanation": "題目要的是四種朝向之間最高與最低讀值的全距，而不是每筆和參考值之差。四筆中的最高與最低為零點二二及零點一八公尺每秒，兩者相減得零點零四公尺每秒；參考值僅用來說明風速固定。",
+    "optionExplanations": [
+      "這是最高或最低對基準的最大偏差。",
+      "相鄰讀值差不是全距。",
+      "這是誤把零點一九當成最低讀值所得。",
+      "正確：以四筆讀值的最高減最低。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Melikov 等：室內低風速與局部吹風量測誤差（原始研究）",
+        "url": "https://orbit.dtu.dk/en/publications/accuracy-limitations-for-low-velocity-measurements-and-draft-asse/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3621",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3621,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／自熱浮力誤差",
+    "question": "熱球探頭放在已確認非常接近靜止的空氣中，讀值仍略高於零；同一裝置重新確認校正與環境後，此現象仍與探頭通電發熱相關。何者可能是原因？",
+    "options": [
+      "取樣時間越長就必然產生風",
+      "探頭加熱誘發局部自然對流",
+      "全向探頭會量到靜水壓",
+      "空氣速率必定等於室溫差"
+    ],
+    "answer": 1,
+    "solution": "探頭工作時需要加熱，周圍空氣溫度改變後，密度差可形成浮升流動。當背景風極弱時，探頭自身引起的自然對流可能對散熱訊號占明顯比例，所以不能把接近零流速的非零讀值直接認定為房間真的有同等風速。",
+    "explanation": "探頭工作時需要加熱，周圍空氣溫度改變後，密度差可形成浮升流動。當背景風極弱時，探頭自身引起的自然對流可能對散熱訊號占明顯比例，所以不能把接近零流速的非零讀值直接認定為房間真的有同等風速。",
+    "optionExplanations": [
+      "取樣本身不會必然驅動氣流。",
+      "正確：受熱浮力會影響低速下的探頭訊號。",
+      "全向熱球由散熱換算速率。",
+      "溫度差與速率不是同一個物理量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Melikov 等：室內低風速與局部吹風量測誤差（原始研究）",
+        "url": "https://orbit.dtu.dk/en/publications/accuracy-limitations-for-low-velocity-measurements-and-draft-asse/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3622",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3622,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／低速差壓量級",
+    "question": "用理想關係 q＝ρv²／2 比較兩個已知點位，空氣密度相同。若風速從 0.60 m/s 降至 0.15 m/s，後者的動壓是前者的幾分之幾？",
+    "options": [
+      "十六分之一",
+      "四分之一",
+      "二分之一",
+      "八分之一"
+    ],
+    "answer": 0,
+    "solution": "在密度維持一致的條件下，動壓比等於風速比的平方。零點一五是零點六零的四分之一，平方後便只剩十六分之一。這說明低速時差壓訊號會快速縮小，不能把儀器在較高風速的表現直接外推到室內微風。",
+    "explanation": "在密度維持一致的條件下，動壓比等於風速比的平方。零點一五是零點六零的四分之一，平方後便只剩十六分之一。這說明低速時差壓訊號會快速縮小，不能把儀器在較高風速的表現直接外推到室內微風。",
+    "optionExplanations": [
+      "正確：四分之一平方為十六分之一。",
+      "這是風速比而非動壓比。",
+      "非線性平方關係不能只折半。",
+      "平方不是在分母加倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—Fundamentals，Measurement and Instruments：Air Velocity Measurement",
+        "url": "https://handbook.ashrae.org/Handbooks/F21/SI/F21_Ch38/F21_Ch38_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3623",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3623,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／暫態與穩定窗口",
+    "question": "校正風洞切換設定後，參考儀到第 42 秒才穩定；量測規程另要求使用連續 30 秒的穩態資料。以下哪段可採？",
+    "options": [
+      "45～75 秒",
+      "12～42 秒",
+      "36～66 秒",
+      "30～60 秒"
+    ],
+    "answer": 0,
+    "solution": "選取資料時，整段三十秒必須落在參考流已經穩定的區間。即使較早的視窗在末段有一部分穩定，前半段仍混入設定切換的過程。從第四十五秒到第七十五秒的區間，才同時符合題給起點與長度條件。",
+    "explanation": "選取資料時，整段三十秒必須落在參考流已經穩定的區間。即使較早的視窗在末段有一部分穩定，前半段仍混入設定切換的過程。從第四十五秒到第七十五秒的區間，才同時符合題給起點與長度條件。",
+    "optionExplanations": [
+      "正確：視窗滿三十秒且都在穩定之後。",
+      "全段落在穩定之前或邊界。",
+      "有一部分暫態資料混入。",
+      "開始於參考儀仍在變動時。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "A Compact Wind Tunnel for Calibrating Anemometers Used for Indoor Airflow（原始研究）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10198602/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3624",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3624,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／溫度補償驗證",
+    "question": "同一全向量測器要在冷送風附近與暖座席量測，兩區空氣溫度差較大。若擔心換能誤差，哪個查核最能區分溫度效應？",
+    "options": [
+      "只在低溫增加量測次數",
+      "把暖區量測高度改成另一點位",
+      "找兩區不同的風速取差",
+      "在相同參考速率下跨溫度比較"
+    ],
+    "answer": 3,
+    "solution": "熱式探頭的散熱與氣流速率及熱交換條件都有關。用同一參考速率，於預期溫度範圍內對照輸出，能檢查溫度補償是否充分；若直接比較冷暖區的兩組現場數值，仍無法判斷讀值差來自真風速還是溫度偏差。",
+    "explanation": "熱式探頭的散熱與氣流速率及熱交換條件都有關。用同一參考速率，於預期溫度範圍內對照輸出，能檢查溫度補償是否充分；若直接比較冷暖區的兩組現場數值，仍無法判斷讀值差來自真風速還是溫度偏差。",
+    "optionExplanations": [
+      "重複低溫讀值不等於跨溫度校驗。",
+      "量測高度變動也可改變流場。",
+      "同時改變速率使原因混雜。",
+      "正確：控制參考速率可分離溫度影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Melikov 等：室內低風速與局部吹風量測誤差（原始研究）",
+        "url": "https://orbit.dtu.dk/en/publications/accuracy-limitations-for-low-velocity-measurements-and-draft-asse/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3625",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3625,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／動態響應影響變異",
+    "question": "兩支探頭通過穩態核對，同時並置記錄週期性短脈衝；慢響應探頭讀得較低的峰值與速率標準差，但較長時間平均值相近。推論何者最合理？",
+    "options": [
+      "穩態通過保證兩支尖峰相同",
+      "慢探頭可能平滑短暫起伏",
+      "慢探頭反映真實脈衝較弱",
+      "以兩支峰值差當作固定零偏"
+    ],
+    "answer": 1,
+    "solution": "探頭在穩定風速下能讀準，不表示也能追蹤短時間內的變化。慢響應會把快速脈衝攤平，可能降低峰值及算出的標準差；同時出現接近的長時間平均，並不排斥兩支探頭對高頻變動的反應不同。",
+    "explanation": "探頭在穩定風速下能讀準，不表示也能追蹤短時間內的變化。慢響應會把快速脈衝攤平，可能降低峰值及算出的標準差；同時出現接近的長時間平均，並不排斥兩支探頭對高頻變動的反應不同。",
+    "optionExplanations": [
+      "穩態誤差與時間響應是不同特性。",
+      "正確：頻率響應可影響瞬態和離散程度。",
+      "兩支並置時不能如此解釋。",
+      "固定零偏不能解釋動態平滑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Melikov 等：室內低風速與局部吹風量測誤差（原始研究）",
+        "url": "https://orbit.dtu.dk/en/publications/accuracy-limitations-for-low-velocity-measurements-and-draft-asse/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3626",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3626,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／量測湍流強度",
+    "question": "座席同一點的風速平均值為 0.24 m/s，該時窗瞬時速率標準差為 0.06 m/s。若以標準差除以平均速率定義強度，應記錄多少？",
+    "options": [
+      "25%",
+      "6%",
+      "4%",
+      "30%"
+    ],
+    "answer": 0,
+    "solution": "這裡的強度是相對變動程度，先確認標準差和平均速率採用同一時窗、單位一致，再以零點零六除以零點二四。結果為零點二五，換算成百分比是百分之二十五，且不代表平均風速本身增加相同比例。",
+    "explanation": "這裡的強度是相對變動程度，先確認標準差和平均速率採用同一時窗、單位一致，再以零點零六除以零點二四。結果為零點二五，換算成百分比是百分之二十五，且不代表平均風速本身增加相同比例。",
+    "optionExplanations": [
+      "正確：標準差為平均值的四分之一。",
+      "把標準差的數字當成強度。",
+      "倒數四不是題設公式。",
+      "不是將兩個速率數值直接相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Melikov 等：室內低風速與局部吹風量測誤差（原始研究）",
+        "url": "https://orbit.dtu.dk/en/publications/accuracy-limitations-for-low-velocity-measurements-and-draft-asse/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3627",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3627,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／分時通風曝露",
+    "question": "辦公桌旁低風速記錄保留兩個資料完整的風機狀態，0.10 m/s 持續 6 分鐘，0.30 m/s 持續 2 分鐘。若只需這 8 分鐘的時間平均速率，是哪個值？",
+    "options": [
+      "0.125 m/s",
+      "0.180 m/s",
+      "0.200 m/s",
+      "0.150 m/s"
+    ],
+    "answer": 3,
+    "solution": "兩個風機狀態所占時間不同，應先把各速率乘上持續時間，再除以完整記錄的八分鐘。兩段加權和為一點二，除以八得到零點一五公尺每秒；若直接取兩讀值的算術平均，便會高估短時間快風狀態的影響。",
+    "explanation": "兩個風機狀態所占時間不同，應先把各速率乘上持續時間，再除以完整記錄的八分鐘。兩段加權和為一點二，除以八得到零點一五公尺每秒；若直接取兩讀值的算術平均，便會高估短時間快風狀態的影響。",
+    "optionExplanations": [
+      "不是兩段的時長加權平均。",
+      "與時間加權計算不符。",
+      "這個值把不同時長當成等時。",
+      "正確：以六分鐘及兩分鐘為權重。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Melikov 等：室內低風速與局部吹風量測誤差（原始研究）",
+        "url": "https://orbit.dtu.dk/en/publications/accuracy-limitations-for-low-velocity-measurements-and-draft-asse/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3628",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3628,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／局部風感調查量",
+    "question": "使用者抱怨冷氣吹頸，即使房間恆溫器的溫度看似正常。想分析局部吹風不適，哪組紀錄較完整？",
+    "options": [
+      "頸部位置的空氣溫度、平均速率及速率波動",
+      "室外相對濕度、日照方向及開窗面積",
+      "全室平均溫度、空間高度及外牆方位",
+      "風機總送風量、盤管水溫及電表讀值"
+    ],
+    "answer": 0,
+    "solution": "局部吹風發生在人體特定位置，恆溫器即使代表區域平均控制狀態，也可能看不到座席附近的冷氣流。測到受影響位置的空氣溫度、平均風速及風速起伏，才有足夠資訊判讀是冷風或變動氣流造成的不適。",
+    "explanation": "局部吹風發生在人體特定位置，恆溫器即使代表區域平均控制狀態，也可能看不到座席附近的冷氣流。測到受影響位置的空氣溫度、平均風速及風速起伏，才有足夠資訊判讀是冷風或變動氣流造成的不適。",
+    "optionExplanations": [
+      "正確：同時取得局部溫度與風速的平均和起伏。",
+      "室外變數不是位置特定的室內量測。",
+      "全室溫度忽略個別座位狀態。",
+      "設備總量不代表頸部流場。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Melikov 等：室內低風速與局部吹風量測誤差（原始研究）",
+        "url": "https://orbit.dtu.dk/en/publications/accuracy-limitations-for-low-velocity-measurements-and-draft-asse/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3629",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3629,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／風洞截面均勻度",
+    "question": "準備讓兩支不同外形的低速探頭在同一風洞比較，但原先在截面中央校正，這次擬把其中一支放近側壁。先做哪個查核最有意義？",
+    "options": [
+      "把近壁讀值一律用中心值覆寫",
+      "以同一轉速直接當兩點風速相同",
+      "用參考儀比對兩個位置的局部速率",
+      "只比較各探頭銘牌精度"
+    ],
+    "answer": 2,
+    "solution": "風洞同一截面不保證各處速率完全一致，且近壁條件可能與中心不同。以同一參考儀在兩個預定位置比對局部風速，可以判定是否具有可比條件；不宜只因風機設定相同，就把位置差全部算在探頭上。",
+    "explanation": "風洞同一截面不保證各處速率完全一致，且近壁條件可能與中心不同。以同一參考儀在兩個預定位置比對局部風速，可以判定是否具有可比條件；不宜只因風機設定相同，就把位置差全部算在探頭上。",
+    "optionExplanations": [
+      "覆寫會失去已存在的空間差。",
+      "轉速相同不是截面均勻的證明。",
+      "正確：以參考量測拆開位置及探頭差異。",
+      "銘牌精度無法驗證當下流場。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "A Compact Wind Tunnel for Calibrating Anemometers Used for Indoor Airflow（原始研究）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10198602/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3630",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3630,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／安裝阻塞檢查",
+    "question": "校正台移入較粗的固定架後，測到同一測點的參考流速改變。要確認固定架對校正結果的影響，適合採哪個比較？",
+    "options": [
+      "把裝架後的一切變化歸於讀值漂移",
+      "先拆固定架並改到另一台測試",
+      "同設定下比較裝架與未裝架的參考速率",
+      "只比較兩次沒有同步的探頭輸出"
+    ],
+    "answer": 2,
+    "solution": "固定架可能改變有限測試截面的流場。用同一風洞設定及同一參考位置做有架與無架對照，能查核裝夾本身的影響；若同時換風洞或只看待測探頭的輸出，風源差異和讀值偏差仍可能和阻塞效應混在一起。",
+    "explanation": "固定架可能改變有限測試截面的流場。用同一風洞設定及同一參考位置做有架與無架對照，能查核裝夾本身的影響；若同時換風洞或只看待測探頭的輸出，風源差異和讀值偏差仍可能和阻塞效應混在一起。",
+    "optionExplanations": [
+      "不能排除架體改變流場。",
+      "換設備讓測試條件不一致。",
+      "正確：利用單一變因控制可辨識裝架效應。",
+      "缺少獨立參考不足以判明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "A Compact Wind Tunnel for Calibrating Anemometers Used for Indoor Airflow（原始研究）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10198602/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3631",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3631,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／零點偏移對比",
+    "question": "同一探頭在兩場量測的前後零流速檢查，分別為 0.01 與 0.05 m/s。實際座席讀值常只有 0.10 m/s。應採哪個處理方式？",
+    "options": [
+      "把兩場資料視作同一零點條件",
+      "標記偏移疑慮並查核，避免直接併比較",
+      "兩筆零檢相加，逕以 0.06 m/s 全部扣除",
+      "保留到更多小數位便可消除偏移"
+    ],
+    "answer": 1,
+    "solution": "接近零流速的檢查差已占座席讀值的明顯比例，低速資料可能受零點漂移或自熱相關效應影響。在原因未分清、修正方式未驗證前，應標記受影響範圍並查核，而不應把不同場次直接合併解讀。",
+    "explanation": "接近零流速的檢查差已占座席讀值的明顯比例，低速資料可能受零點漂移或自熱相關效應影響。在原因未分清、修正方式未驗證前，應標記受影響範圍並查核，而不應把不同場次直接合併解讀。",
+    "optionExplanations": [
+      "前後零檢數字不同。",
+      "正確：先確認低速量測偏移是否可修正。",
+      "題目沒有證據支持兩偏移相加並全段套用。",
+      "解析度不能消除系統偏移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "A Compact Wind Tunnel for Calibrating Anemometers Used for Indoor Airflow（原始研究）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10198602/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3632",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3632,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／比較前後與不確定度",
+    "question": "座席改善前量得 0.17 m/s，改善後 0.19 m/s；兩次同樣以約 ±0.03 m/s 的範圍表示不確定度，未做成對抵銷分析。最合理的報告是？",
+    "options": [
+      "認定提升 0.02 m/s 已超出兩次誤差",
+      "將兩次平均所得作為改善後真值",
+      "不確定度重疊可證明真值完全相等",
+      "報告差異與不確定度，不確認已有提高"
+    ],
+    "answer": 3,
+    "solution": "後測讀值比前測高零點零二公尺每秒，但兩筆讀值的不確定範圍重疊。題目沒有差分的不確定度分析，也沒有證據能排除姿態與重複量測因素，因此可如實列出數值變化，卻不足以確認真實速率一定提高。",
+    "explanation": "後測讀值比前測高零點零二公尺每秒，但兩筆讀值的不確定範圍重疊。題目沒有差分的不確定度分析，也沒有證據能排除姿態與重複量測因素，因此可如實列出數值變化，卻不足以確認真實速率一定提高。",
+    "optionExplanations": [
+      "零點零二甚至小於單次給定的不確定範圍半寬。",
+      "兩時點平均不能代替後測真值。",
+      "重疊表示不能由這些數字確認差異，不證明完全相等。",
+      "正確：同時揭露觀測差與判讀限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Melikov 等：室內低風速與局部吹風量測誤差（原始研究）",
+        "url": "https://orbit.dtu.dk/en/publications/accuracy-limitations-for-low-velocity-measurements-and-draft-asse/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3633",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3633,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／瞬間記錄與取樣策略",
+    "question": "緩慢記錄的探頭看不到送風短脈衝。有人只提高資料記錄取樣率，仍用同一慢響應探頭。哪種說法適當？",
+    "options": [
+      "先把所有訊號取長時平均再認峰值",
+      "提高取樣率一定能重建原始峰值",
+      "要另外檢驗探頭本身的動態頻寬",
+      "只要總筆數多即可抵銷響應延遲"
+    ],
+    "answer": 2,
+    "solution": "資料記錄器取樣再密，也只能更細地記下探頭已輸出的訊號。若熱式探頭本身在電路之前已把短脈衝衰減，就不等於恢復真實峰值。要評估瞬態，應檢查量測鏈的動態響應以及記錄速度，而非只看點數。",
+    "explanation": "資料記錄器取樣再密，也只能更細地記下探頭已輸出的訊號。若熱式探頭本身在電路之前已把短脈衝衰減，就不等於恢復真實峰值。要評估瞬態，應檢查量測鏈的動態響應以及記錄速度，而非只看點數。",
+    "optionExplanations": [
+      "長時平均會弱化而不是保留峰值。",
+      "被前端衰減的訊號不會因記錄變快恢復。",
+      "正確：探頭與記錄鏈皆須配合事件快慢。",
+      "筆數多不足以消除前端平滑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Melikov 等：室內低風速與局部吹風量測誤差（原始研究）",
+        "url": "https://orbit.dtu.dk/en/publications/accuracy-limitations-for-low-velocity-measurements-and-draft-asse/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3634",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3634,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／數值模擬比對量",
+    "question": "室內模型輸出同一點位逐秒三方向速度，現場全向探頭只量速率。兩者時間窗已對齊，暫不考慮探頭響應和不確定度，哪個比較量合適？",
+    "options": [
+      "只平均模型中最大方向的帶號分量",
+      "先平均各向量分量，再算平均向量大小",
+      "把模型三個分量直接相加後取平均",
+      "每秒先算三分量向量大小，再對時窗平均"
+    ],
+    "answer": 3,
+    "solution": "現場觀察的是每一時刻速度的大小，把模型分量先組成瞬時向量並取其長度，再依符合的時窗作平均，才是同一被測量。若先把帶正負的分量平均，方向的抵銷可能讓平均向量長度低於平均速率。",
+    "explanation": "現場觀察的是每一時刻速度的大小，把模型分量先組成瞬時向量並取其長度，再依符合的時窗作平均，才是同一被測量。若先把帶正負的分量平均，方向的抵銷可能讓平均向量長度低於平均速率。",
+    "optionExplanations": [
+      "單一帶號方向無法表示三維速率。",
+      "平均向量大小不是平均瞬時大小。",
+      "直接相加會受座標與符號影響。",
+      "正確：與現場量測的三維速度大小定義相符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Melikov 等：室內低風速與局部吹風量測誤差（原始研究）",
+        "url": "https://orbit.dtu.dk/en/publications/accuracy-limitations-for-low-velocity-measurements-and-draft-asse/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3635",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3635,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內低風速量測／雙向開口淨量",
+    "question": "一扇門分成上下兩個等面積區，每區 0.50 m²。上區均勻以 0.30 m/s 流出、下區均勻以 0.20 m/s 流入，均與門面垂直。若以流出為正，求整扇門的淨流量。",
+    "options": [
+      "−0.050 m³/s",
+      "+0.100 m³/s",
+      "+0.050 m³/s",
+      "+0.250 m³/s"
+    ],
+    "answer": 2,
+    "solution": "淨流量要把流出面積乘外向速度，流入面積乘內向帶號速度，再合計兩者。流出為正零點一五，流入為負零點一，合計正零點零五立方公尺每秒。若只取得速率而無方向，兩區相加就會錯把雙向交換量當成淨流量。",
+    "explanation": "淨流量要把流出面積乘外向速度，流入面積乘內向帶號速度，再合計兩者。流出為正零點一五，流入為負零點一，合計正零點零五立方公尺每秒。若只取得速率而無方向，兩區相加就會錯把雙向交換量當成淨流量。",
+    "optionExplanations": [
+      "顛倒題設流出為正的符號約定。",
+      "忽略每一分區面積只有一半。",
+      "正確：帶正負通量相加得到正零點零五。",
+      "把進出兩者量的大小相加，不是淨量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—Fundamentals，Measurement and Instruments：Air Velocity Measurement",
+        "url": "https://handbook.ashrae.org/Handbooks/F21/SI/F21_Ch38/F21_Ch38_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4638",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4638,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜用地主管機關與公益目的",
+    "question": "臺中市某私人公司為自家員工休息，在自己街廓內的商業用地興建小涼亭。只就免辦建築執照處理原則第二點前段，何者適當？",
+    "options": [
+      "只要取得公司同意即可適用，不用確認公共設施用地",
+      "不適用；小規模不能取代公用條件",
+      "只要涼亭不是室內，就當然不受申請主體限制",
+      "六十平方公尺以下的任何私有商業用地涼亭均可適用"
+    ],
+    "answer": 1,
+    "solution": "第二點的簡化措施不是所有小型涼亭普遍適用，而是用地主管機關基於公益及公共使用目的，在列舉的公共設施用地興建並經目的事業主管機關許可。題設在私人商業用地供員工休息，不能只比尺寸便推定符合。",
+    "explanation": "第二點的簡化措施不是所有小型涼亭普遍適用，而是用地主管機關基於公益及公共使用目的，在列舉的公共設施用地興建並經目的事業主管機關許可。題設在私人商業用地供員工休息，不能只比尺寸便推定符合。",
+    "optionExplanations": [
+      "被管理公司的內部同意不是規定機關許可。",
+      "正確：有公益、興建主體與用地範圍要件。",
+      "戶外設置不等於免於資格限制。",
+      "面積合格不能代替用途及基地條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4639",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4639,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜非都市公共設施用地",
+    "question": "臺中市用地主管機關在非都市土地上的殯葬公共設施用地，擬基於公共使用興建符合規模的涼亭，並獲目的事業主管機關許可。只就第二點適用區位，何者正確？",
+    "options": [
+      "只有都市計畫區的公園才可依本原則辦理",
+      "只要靠公路，任何非都市土地皆適用",
+      "非都市殯葬公共設施用地也在明文範圍",
+      "非都市土地一律不在適用範圍"
+    ],
+    "answer": 2,
+    "solution": "第二點區位列有都市計畫區各種公共設施用地，也把非都市土地的交通、水利、遊憩及殯葬公共設施用地納入。題設是明列的非都市殯葬用地；適用並非基於是否靠道路，也不能把不屬列舉的私人土地全部包含。",
+    "explanation": "第二點區位列有都市計畫區各種公共設施用地，也把非都市土地的交通、水利、遊憩及殯葬公共設施用地納入。題設是明列的非都市殯葬用地；適用並非基於是否靠道路，也不能把不屬列舉的私人土地全部包含。",
+    "optionExplanations": [
+      "漏掉都市內其他類別及非都市公共設施用地。",
+      "道路相鄰不會使所有非都市用地適用。",
+      "正確：殯葬公共設施用地屬非都市列舉。",
+      "非都市區位並未一概排除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4640",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4640,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜免照仍要目的主管機關許可",
+    "question": "園方的公益涼亭規模符合上限，且工程費已核定。主辦人據此認為不必再取得目的事業主管機關許可。按臺中市免照處理原則第二點，何者適當？",
+    "options": [
+      "必須先領建造執照才可申請免辦建築執照",
+      "用地資格及小型規模足夠，任何事前行政程序均免",
+      "主辦單位內部核定工程預算等同目的事業主管機關許可",
+      "免建築執照仍以目的事業主管機關許可為條件"
+    ],
+    "answer": 3,
+    "solution": "第二點的免照是免通常建築執照，但同時明定須經目的事業主管機關許可。用地符合、大小符合或工程預算已通過均不是許可的替代文件；也不能把特別處理流程理解成需要先走完所要免除的一般建照流程。",
+    "explanation": "第二點的免照是免通常建築執照，但同時明定須經目的事業主管機關許可。用地符合、大小符合或工程預算已通過均不是許可的替代文件；也不能把特別處理流程理解成需要先走完所要免除的一般建照流程。",
+    "optionExplanations": [
+      "不必先取得欲免辦的建照才得適用。",
+      "免建照未取消其他程序。",
+      "預算文件功能不同於許可。",
+      "正確：許可是第二點明定前提。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4641",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4641,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜既有未許可工作物",
+    "question": "臺中市一公共場所工作物在處理原則生效前已興建完成，並非臨時性建築物，經查當初也未依建築法取得許可即建造及使用。只看第六點第二項的既有對象定義，何者正確？",
+    "options": [
+      "只列有尚未動工的臨時性建築物",
+      "屬列舉類型，但另須檢核適用條件",
+      "所有既有工作物不問使用情況均視同合法",
+      "只有原本已持建造執照者才在這項定義"
+    ],
+    "answer": 1,
+    "solution": "第六點第二項把臨時性建築物，以及未依建築法取得許可而擅自建造使用的建築物或雜項工作物列為既有案件對象。題設即使不是臨時性建物，也可以落在後者的定義；這不等於補正或免照已成立，續應查第二點及竣工相關規定。",
+    "explanation": "第六點第二項把臨時性建築物，以及未依建築法取得許可而擅自建造使用的建築物或雜項工作物列為既有案件對象。題設即使不是臨時性建物，也可以落在後者的定義；這不等於補正或免照已成立，續應查第二點及竣工相關規定。",
+    "optionExplanations": [
+      "既有案不是尚未動工，且不只臨時性建築物。",
+      "正確：明列既有擅建使用類，仍須其他要件。",
+      "定義不表示所有工作物自動合法。",
+      "持有執照不是後者的定義條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 6 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4642",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4642,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜遮蔭設施簷高與面積",
+    "question": "臺中市公益公共設施用地有一座遮蔭設施，樓地板面積 55 平方公尺、簷高 6.2 公尺。單看第二點第二款規模，是否符合？",
+    "options": [
+      "符合，只要樓地板面積低於六十即不查簷高",
+      "符合，簷高沒有超過六點五公尺即可",
+      "不符，因面積上限只有六平方公尺",
+      "不符，面積達標但簷高超過六公尺"
+    ],
+    "answer": 3,
+    "solution": "第二點第一項第二款同時限制涼亭、遮蔭設施的樓地板面積六十平方公尺以下及簷高六公尺以下。題設五十五符合面積，但六點二大於六而不合高度，不能以較小的面積補償簷高，也不能使用其他設施的上限。",
+    "explanation": "第二點第一項第二款同時限制涼亭、遮蔭設施的樓地板面積六十平方公尺以下及簷高六公尺以下。題設五十五符合面積，但六點二大於六而不合高度，不能以較小的面積補償簷高，也不能使用其他設施的上限。",
+    "optionExplanations": [
+      "漏掉簷高要件。",
+      "該款簷高上限不是六點五公尺。",
+      "六平方公尺上限屬票亭。",
+      "正確：兩項獨立檢查，高度不合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4643",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4643,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜花架高度類型",
+    "question": "臺中市公園公共設施用地規劃高度 4.6 公尺的花架，題設不兼作涼亭，其他適用條件無疑義。就第二點第一項第三款的尺度，結果為何？",
+    "options": [
+      "符合，只要花架水平投影沒有超過六十平方公尺",
+      "符合，因為所有公園遮蔭工作物都用六公尺簷高",
+      "不符合，花架等類似構造物高度不得超過四點五公尺",
+      "不符合，因花架一律須低於三公尺"
+    ],
+    "answer": 2,
+    "solution": "第二點第一項第三款對花架棚等類似構造物用高度四點五公尺以下判斷。題設明確不是涼亭或一般遮蔭設施，故不能借用第二款的面積或簷高限制；對照四點六大於四點五，才是本款規模不符合的原因。",
+    "explanation": "第二點第一項第三款對花架棚等類似構造物用高度四點五公尺以下判斷。題設明確不是涼亭或一般遮蔭設施，故不能借用第二款的面積或簷高限制；對照四點六大於四點五，才是本款規模不符合的原因。",
+    "optionExplanations": [
+      "本款以高度判斷，不以面積替代。",
+      "六公尺簷高屬第二款，不能統一套用。",
+      "正確：類型相符且高度超過明定上限。",
+      "三公尺不是法文設定的上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4644",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4644,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜按幢檢討而非合計",
+    "question": "臺中市公共設施用地上有兩幢彼此獨立的涼亭，每幢樓地板面積 36 平方公尺、簷高 5 公尺，其他條件均具備。只就第二點，如何查樓地板面積？",
+    "options": [
+      "只以面積較大一幢再乘二，才是各幢規模",
+      "平均十八平方公尺後，改以票亭六平方公尺上限檢核",
+      "分幢個別以三十六對照六十平方公尺",
+      "合計七十二平方公尺，兩幢均視為超限"
+    ],
+    "answer": 2,
+    "solution": "第二點第二項規定按幢個別檢討樓地板面積。本例兩幢各三十六平方公尺，各自低於該類設施六十平方公尺上限，不應將兩幢合成七十二作為一幢判定。個別檢討不等於只算平均，也不能把涼亭改採票亭的門檻。",
+    "explanation": "第二點第二項規定按幢個別檢討樓地板面積。本例兩幢各三十六平方公尺，各自低於該類設施六十平方公尺上限，不應將兩幢合成七十二作為一幢判定。個別檢討不等於只算平均，也不能把涼亭改採票亭的門檻。",
+    "optionExplanations": [
+      "沒有將其中一幢加倍檢核的規定。",
+      "平均不是本項方法，六平方公尺亦錯類。",
+      "正確：各幢獨立對照所適用規模。",
+      "合併不同幢不符合第二項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4645",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4645,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜同幢多用途面積基準",
+    "question": "臺中市一幢設施同時供路外停車場票亭、涼亭使用，題設適用本原則，僅問第二點第二項如何選擇檢討的樓地板面積規模。應用哪一基準？",
+    "options": [
+      "把六與六十相加，以六十六平方公尺檢討",
+      "採所涉用途規模中較大的六十平方公尺檢討",
+      "任選一種規模，不需要依法比較",
+      "採所涉用途規模中較小的六平方公尺檢討"
+    ],
+    "answer": 1,
+    "solution": "第二點第二項除了要求先按幢區分，還處理同幢內供二種以上用途的案件，樓地板面積依前項較大面積規定檢討。票亭的六與涼亭的六十不是可累加的兩份額度，題問也沒有授權申請人自行挑選較小或另立規模。",
+    "explanation": "第二點第二項除了要求先按幢區分，還處理同幢內供二種以上用途的案件，樓地板面積依前項較大面積規定檢討。票亭的六與涼亭的六十不是可累加的兩份額度，題問也沒有授權申請人自行挑選較小或另立規模。",
+    "optionExplanations": [
+      "依法取較大，不做加總。",
+      "正確：同幢不同用途比較面積門檻後取較大。",
+      "有明確選取規則，非由申請人任選。",
+      "錯取較小標準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4646",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4646,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜退縮與免建照並行",
+    "question": "臺中市一涼亭符合免建照處理原則第二點資格，主管機關擬因此免掉土地退縮檢核。依第三點，何種判斷正確？",
+    "options": [
+      "只要位於非都市土地，一律不用考量退縮",
+      "免建築執照會自動排除退縮建築規定",
+      "退縮距離由施工單位自行決定，無其他準據",
+      "仍須依該用地適用的退縮規定檢核"
+    ],
+    "answer": 3,
+    "solution": "第三點將第二點所列建築物及雜項工作物的退縮要求保留，應符合所涉都市計畫土地或非都市土地的退縮建築規定。免的是建築執照程序，不是把用地空間控制一併解除；施工團隊也不能用施工便利改變退縮要求。",
+    "explanation": "第三點將第二點所列建築物及雜項工作物的退縮要求保留，應符合所涉都市計畫土地或非都市土地的退縮建築規定。免的是建築執照程序，不是把用地空間控制一併解除；施工團隊也不能用施工便利改變退縮要求。",
+    "optionExplanations": [
+      "第三點明列非都市土地退縮。",
+      "免照不等於免退縮。",
+      "施工單位無權任決退縮。",
+      "正確：行政免照與土地退縮同時適用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 3 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4647",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4647,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜施工前雙類文件",
+    "question": "臺中市一遮蔭設施符合免照條件，起造人準備開工，已取得目的事業主管機關的許可。依第四點，向都發局備查還須如何準備？",
+    "options": [
+      "附許可文件及說明位置、規模和樓地板面積的使用計畫書",
+      "僅附工程標價單及門牌照片，無須提供許可文件",
+      "先開工，等竣工時只有照片就可代替使用計畫書",
+      "在施工前把使用計畫書送地政事務所核發一般建照"
+    ],
+    "answer": 0,
+    "solution": "第四點將施工前程序定位為由起造人檢附使用計畫書及目的主管機關許可文件，向都發局備查。計畫書應說明設置位置、興建規模及樓地板面積；不能用日後照片、投標價格或未具相同資料的單一表格代替。",
+    "explanation": "第四點將施工前程序定位為由起造人檢附使用計畫書及目的主管機關許可文件，向都發局備查。計畫書應說明設置位置、興建規模及樓地板面積；不能用日後照片、投標價格或未具相同資料的單一表格代替。",
+    "optionExplanations": [
+      "正確：符合送件主體、時點、機關及資料。",
+      "投標及門牌資料不是規定應附文件。",
+      "竣工資料不能代替施工前備查。",
+      "受理是都發局備查，不是地政發照。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4648",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4648,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜施工現場張貼",
+    "question": "臺中市免照公園遮蔭設施已取得都發局施工前備查函，計畫擬只留在承辦科辦公室。依第四點，現場還須如何處理？",
+    "options": [
+      "等完工後才貼在主管機關辦公場所",
+      "公文只需登錄自家採購系統，不須向現場周知",
+      "將備查函影本寄附近商家，現場可不張貼",
+      "將備查函張貼於施工現場周知"
+    ],
+    "answer": 3,
+    "solution": "第四點在起造人將使用計畫與許可文件報都發局備查後，另要求把備查函張貼在施工現場周知。這是簡化建照程序仍有的一環，取得備查函只是前一步，文件留在公務檔案或事後才公告不會替代施工現場的張貼。",
+    "explanation": "第四點在起造人將使用計畫與許可文件報都發局備查後，另要求把備查函張貼在施工現場周知。這是簡化建照程序仍有的一環，取得備查函只是前一步，文件留在公務檔案或事後才公告不會替代施工現場的張貼。",
+    "optionExplanations": [
+      "地點與時點都不符。",
+      "內部登錄不能替代公開周知。",
+      "寄放不等於現場張貼。",
+      "正確：張貼文件、地點及施工時段符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4649",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4649,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜竣工備查和套繪後使用",
+    "question": "臺中市一免建築執照公共設施已竣工，起造人已將第五點所列文件送都發局，但尚未完成套繪管制。依第五點，何者正確？",
+    "options": [
+      "尚不能使用，應報備查並經套繪管制後始可使用",
+      "送件即滿足要求，可立即開放",
+      "現場還留施工前備查函，即可不做竣工套繪",
+      "用地主管機關自行列印圖冊即可替代都發局套繪"
+    ],
+    "answer": 0,
+    "solution": "第五點把竣工後的備查及套繪管制設定為設施開始使用前應完成的程序。施工前備查證明先前送件，並不能代替竣工成果確認；已經送件尚未被納入套繪，也不表示完成兩道使用前程序，仍不能先行開放。",
+    "explanation": "第五點把竣工後的備查及套繪管制設定為設施開始使用前應完成的程序。施工前備查證明先前送件，並不能代替竣工成果確認；已經送件尚未被納入套繪，也不表示完成兩道使用前程序，仍不能先行開放。",
+    "optionExplanations": [
+      "正確：兩道竣工後程序皆完成才可使用。",
+      "欠缺套繪，送件不是終點。",
+      "施工前、竣工後兩種時序不能替換。",
+      "自行列冊不是都發局備查及套繪。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4650",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4650,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜土地使用權證明",
+    "question": "臺中市免照的遮蔭設施已竣工，起造人持有竣工照片、說明書及題設其他竣工圖說，卻沒有基地使用權資料。依第五點，仍需補什麼文件？",
+    "options": [
+      "工地周圍無漏水的鄰戶證明",
+      "土地使用權利證明文件",
+      "承造人報價及請款紀錄",
+      "公園使用人滿意度調查"
+    ],
+    "answer": 1,
+    "solution": "第五點第一項第一款明列土地使用權利證明文件。施工照片及建築成果圖說用於確認實際成品，不能證明起造人有權於基地設置並使用該設施。題設其他資料均已備，不代表土地權利證明可省略，亦與工程價金或使用民調不同。",
+    "explanation": "第五點第一項第一款明列土地使用權利證明文件。施工照片及建築成果圖說用於確認實際成品，不能證明起造人有權於基地設置並使用該設施。題設其他資料均已備，不代表土地權利證明可省略，亦與工程價金或使用民調不同。",
+    "optionExplanations": [
+      "鄰戶意見並非土地使用權源。",
+      "正確：是竣工備查清楚列舉的第一款文件。",
+      "請款紀錄不能證明基地使用權。",
+      "滿意度不具土地權利證明效力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4651",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4651,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜都市計畫書圖一致性",
+    "question": "臺中市都市計畫區內公共綠地上的免照設施已建成，竣工案需按第五點核對原法定土地規劃。不看設備圖或照片，哪組文件最直接回應這項要求？",
+    "options": [
+      "建設經費的付款摘要及發票明細",
+      "依廠商工法簡介所畫的裝配手冊",
+      "依都市計畫書圖規定檢討之圖說",
+      "維修操作人員排班表及備品單"
+    ],
+    "answer": 2,
+    "solution": "第五點第一項第二款將依都市計畫書圖規定檢討的圖說列為竣工後備查文件，用於對照實際設施和都市計畫的法定內容。裝配、保固、預算和營運都有自己的用途，卻不能代替將規劃限制落實在竣工圖說上的法律檢核。",
+    "explanation": "第五點第一項第二款將依都市計畫書圖規定檢討的圖說列為竣工後備查文件，用於對照實際設施和都市計畫的法定內容。裝配、保固、預算和營運都有自己的用途，卻不能代替將規劃限制落實在竣工圖說上的法律檢核。",
+    "optionExplanations": [
+      "付款票據不反映空間上位規定。",
+      "裝配手冊說明如何組裝，不是都市計畫檢討。",
+      "正確：是第二款明示資料類型。",
+      "維護排班資料不證明圖面符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4652",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4652,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜竣工書件與現況影像",
+    "question": "臺中市某免照涼亭竣工送件，以開工前拍的基地照片及施工前使用計畫替代結案資料。依第五點第三、四款，應補哪些文件？",
+    "options": [
+      "維護建議書及其他項目的市場單價調查",
+      "工地開闢前的周邊店面照片及租賃清冊",
+      "竣工照片及竣工說明書",
+      "監造工作排班及園區出遊人數統計"
+    ],
+    "answer": 2,
+    "solution": "第五點第一項第三、四款要求竣工照片及竣工說明書，兩份都反映設施做好後的實際情況。施工前基地照片與使用計畫只能說明原狀或預定作法，不能用來證明竣工成果；其他排班或市場資料也不具備同樣的紀錄作用。",
+    "explanation": "第五點第一項第三、四款要求竣工照片及竣工說明書，兩份都反映設施做好後的實際情況。施工前基地照片與使用計畫只能說明原狀或預定作法，不能用來證明竣工成果；其他排班或市場資料也不具備同樣的紀錄作用。",
+    "optionExplanations": [
+      "維護建議與單價資料非本兩款文件。",
+      "影像時點在開工前，不能作完工證明。",
+      "正確：兩項均為條文列舉的竣工文件。",
+      "人數與排班不反映建築成果內容。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4653",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4653,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜一般竣工圖說簽章",
+    "question": "臺中市公共設施用地一座生效後新建免照涼亭，起造人擬提交第五點第五款的完整位置及竣工建築圖說。依該款，何者是明列圖說簽章資格？",
+    "options": [
+      "任何有技師證書者，不限類科及登記",
+      "建物使用單位的課長或設備採購人員",
+      "依法登記開業的建築師或公職建築師",
+      "工程承攬廠商工地主任，不問建築師資格"
+    ],
+    "answer": 2,
+    "solution": "第五點第五款對一般免照設施竣工時的成套位置、平立剖及結構等圖說與安全證明要求依法登記開業或公職建築師簽章。第六點對生效前既有設施的結構安全證明另有可簽人員，本題已說明是生效後新建，不可把既有案例外搬過來。",
+    "explanation": "第五點第五款對一般免照設施竣工時的成套位置、平立剖及結構等圖說與安全證明要求依法登記開業或公職建築師簽章。第六點對生效前既有設施的結構安全證明另有可簽人員，本題已說明是生效後新建，不可把既有案例外搬過來。",
+    "optionExplanations": [
+      "不是任何技師均可承擔圖說簽章。",
+      "使用者所屬公務職稱本身不等於公職建築師。",
+      "正確：符合新建一般竣工文書所列建築師身分。",
+      "工地主任不因施工管理就取得簽章資格。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4654",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4654,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜消防文件例外範圍",
+    "question": "臺中市一免照工作物竣工，市府消防局已核准免辦消防安全審查。依第五點，該核准可以免附哪類文件？",
+    "options": [
+      "只免竣工照片，消防安全設備圖仍必須附",
+      "免附消防設備圖及消防竣工查驗核准文件",
+      "全部竣工圖說和土地使用權資料都免附",
+      "只免竣工說明書，消防查驗核准文件仍須附"
+    ],
+    "answer": 1,
+    "solution": "第五點第二項的例外由臺中市政府消防局先核准免辦理消防安全審查，且只明定得免附前項第六款的消防設備圖說及竣工查驗核准文件。位置、權利、竣工照片等其他款文件仍應依規定處理，不能把消防類別的免附擴張到全部備查。",
+    "explanation": "第五點第二項的例外由臺中市政府消防局先核准免辦理消防安全審查，且只明定得免附前項第六款的消防設備圖說及竣工查驗核准文件。位置、權利、竣工照片等其他款文件仍應依規定處理，不能把消防類別的免附擴張到全部備查。",
+    "optionExplanations": [
+      "照片不是第六款免附文件。",
+      "正確：例外對象為第六款且不是全面免附。",
+      "未涉及土地權利及其他竣工材料。",
+      "說明書屬另一款，消防局例外不免說明書。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4655",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4655,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜生效前既有設施的適用路徑",
+    "question": "一座供公眾使用的臨時涼亭在臺中市免照處理原則生效前已完工，且符合第二點。按第六點，現在應如何處理？",
+    "options": [
+      "不能自動合法化；符合第二點仍依第三、五點辦理",
+      "既有臨時建物永遠不適用本原則任何程序",
+      "可不檢查退縮，也不必報竣工備查",
+      "應視同今日重新動工，先走通常建造執照才可提出"
+    ],
+    "answer": 0,
+    "solution": "第六點針對生效前已興建完成且符合第二點的既有建築物或工作物，提供依第三點及前點處理的途徑。亦即仍須退縮檢核及竣工備查等，不是舊設施全部逕予合法化，也不是將既有臨時性建築物一律排除。",
+    "explanation": "第六點針對生效前已興建完成且符合第二點的既有建築物或工作物，提供依第三點及前點處理的途徑。亦即仍須退縮檢核及竣工備查等，不是舊設施全部逕予合法化，也不是將既有臨時性建築物一律排除。",
+    "optionExplanations": [
+      "正確：既有符合仍須遵守明示退縮及完工程序。",
+      "正好忽略條文明列的既有臨時例。",
+      "漏掉第三及第五點。",
+      "本點另設既有案途徑，不是假裝今日新開工。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 6 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4656",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4656,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜既有案安全證明主體",
+    "question": "臺中市一座生效前已興建完成且符合第二點的既有工作物，現須依第六點提出結構安全證明。僅就這份證明，下列何者是第六點明列可簽證的人員？",
+    "options": [
+      "結構技師",
+      "原工程水電採購經手人",
+      "一般營造廠行政經理",
+      "只有設施設計製圖員"
+    ],
+    "answer": 0,
+    "solution": "第六點針對符合條件的生效前既有設施，明定其結構安全證明可由依法登記開業建築師、公職建築師、土木技師或結構技師簽證。題目只問既有案特定安全證明，不應把專門製圖、採購或營造行政身分當成專業簽證資格。",
+    "explanation": "第六點針對符合條件的生效前既有設施，明定其結構安全證明可由依法登記開業建築師、公職建築師、土木技師或結構技師簽證。題目只問既有案特定安全證明，不應把專門製圖、採購或營造行政身分當成專業簽證資格。",
+    "optionExplanations": [
+      "正確：結構技師明文列於第六點。",
+      "採購經手與結構安全專業不同。",
+      "行政職稱不足以符合本點。",
+      "製圖不是結構安全簽證資格。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 6 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4657",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4657,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜施工到使用的責任交界",
+    "question": "臺中市免照設施正進入施工，其後將由公園使用機關接手管理。依第七點，施工期間和完工後的責任怎麼分？",
+    "options": [
+      "免辦建照後，施工及使用安全均由一般使用民眾自負",
+      "施工單位完工後永久擔任法定使用機關，不得交接",
+      "施工單位管施工，使用機關管完工後使用與安全",
+      "使用機關自開工即取代施工單位承擔全部施工管理"
+    ],
+    "answer": 2,
+    "solution": "第七點以工程完竣作責任分界，施工期間由施工單位負責施工管理及安全，完工後由使用機關維護設施合法使用以及構造與設備安全。免照不會消除這些責任，也不表示施工者和日後使用者始終是同一行政主體。",
+    "explanation": "第七點以工程完竣作責任分界，施工期間由施工單位負責施工管理及安全，完工後由使用機關維護設施合法使用以及構造與設備安全。免照不會消除這些責任，也不表示施工者和日後使用者始終是同一行政主體。",
+    "optionExplanations": [
+      "免照不是責任免除，使用人非此所稱使用機關。",
+      "完工後由使用機關負維護。",
+      "正確：前後權責均按第七點明示分流。",
+      "施工時法文明定施工單位負責。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 7 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4658",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4658,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜完工後使用機關列管",
+    "question": "臺中市免照公園設施已有第五點竣工備查。工程交由使用機關接管後，僅就第七點，哪種財產或設施記錄應辦理？",
+    "options": [
+      "已有竣工備查函即無須再作任何列管",
+      "使用機關應將已報備查的建物或工作物造冊列管",
+      "由地政事務所自動建立設備清單，使用機關無須管理",
+      "只須由承包商留存一份材料清單，不必由機關造冊"
+    ],
+    "answer": 1,
+    "solution": "第七點除了完工後應維護合法使用、構造及設備安全，另外要求使用機關把已報備查的建築物或工作物造冊列管。竣工備查使相關資料送主管機關，列管則供實際使用單位後續管理，是不同層級的紀錄責任。",
+    "explanation": "第七點除了完工後應維護合法使用、構造及設備安全，另外要求使用機關把已報備查的建築物或工作物造冊列管。竣工備查使相關資料送主管機關，列管則供實際使用單位後續管理，是不同層級的紀錄責任。",
+    "optionExplanations": [
+      "竣工備查不會取代使用機關造冊。",
+      "正確：第七點明定使用機關列冊管理。",
+      "此項責任未轉移給地政事務所。",
+      "承包商材料清單不是機關列管。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 7 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4659",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4659,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜拆除後解除套繪",
+    "question": "臺中市依原則已備查套繪完成的一座遮蔭設施決定拆除。僅按第七點，辦理拆除時須向哪個機關處理何種事項？",
+    "options": [
+      "無須辦理，拆除後套繪自動失去效力",
+      "送臺中市政府都市發展局解除套繪管制",
+      "送公會代替都發局註銷原有套繪管制",
+      "送環保主管機關解除原環境規劃列管"
+    ],
+    "answer": 1,
+    "solution": "第七點對已備查列管的建物或工作物，在拆除時設有向都發局解除套繪管制的要求。實體設施已拆除並不自動修正行政圖籍，仍須依法更新其列管狀態；保固解除或一般公會備查都不能消除原有的套繪管理記錄。",
+    "explanation": "第七點對已備查列管的建物或工作物，在拆除時設有向都發局解除套繪管制的要求。實體設施已拆除並不自動修正行政圖籍，仍須依法更新其列管狀態；保固解除或一般公會備查都不能消除原有的套繪管理記錄。",
+    "optionExplanations": [
+      "仍有送都發局解除的規定。",
+      "正確：正確機關及註銷內容均吻合。",
+      "公會並非第七點要求送請的機關。",
+      "本點的套繪解除應由都發局辦理，不是環境列管程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 7 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4660",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4660,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜主管機關監督計畫執行",
+    "question": "臺中市一免照設施設置後，使用機關將它當作臨時儲物區，主管方要確認是否與使用計畫相符。依第八點第一項，哪一方應監督使用人依使用計畫書執行？",
+    "options": [
+      "設施所在的地政事務所",
+      "設施經費補助機關",
+      "設施竣工前的承造施工單位",
+      "目的事業主管機關"
+    ],
+    "answer": 3,
+    "solution": "第八點第一項對使用狀況的監督責任指定目的事業主管機關，監督的標準為事前使用計畫書的內容。第七點的施工安全、使用機關列管以及都發局備查是不同工作，不能用承包商或設備廠商的履約責任取代行政監督。",
+    "explanation": "第八點第一項對使用狀況的監督責任指定目的事業主管機關，監督的標準為事前使用計畫書的內容。第七點的施工安全、使用機關列管以及都發局備查是不同工作，不能用承包商或設備廠商的履約責任取代行政監督。",
+    "optionExplanations": [
+      "地政事務所不是本點明定督導使用計畫的機關。",
+      "提供經費不等於取得第八點指定的使用監督權責。",
+      "施工單位負施工管理及安全，不是此處使用計畫的監督單位。",
+      "正確：法規明定監督者為目的事業主管機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 8 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4661",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4661,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜違反計畫的自行處置",
+    "question": "臺中市目的事業主管機關已認定某免照設施違反使用計畫書。依第八點第二項，建築物所有權人及使用人接下來應如何？",
+    "options": [
+      "自行拆除或恢復原狀",
+      "等機關補發正式建照便可維持原使用狀況",
+      "向鄰近使用者寄出通知，通知後一律合法",
+      "只須提出新的市場價格評估報告"
+    ],
+    "answer": 0,
+    "solution": "第八點第二項把目的事業主管機關的認定當成後續處理前提，認定違反使用計畫後，建築物所有權人、使用人應自行拆除或恢復原狀，而不是先保留違反狀態等待一般程序。第三項另處理沒有自行處置的情形。",
+    "explanation": "第八點第二項把目的事業主管機關的認定當成後續處理前提，認定違反使用計畫後，建築物所有權人、使用人應自行拆除或恢復原狀，而不是先保留違反狀態等待一般程序。第三項另處理沒有自行處置的情形。",
+    "optionExplanations": [
+      "正確：處理主體及可履行事項符合第二項。",
+      "尚非取得新許可即得回溯保留，條文明定應處理。",
+      "送鄰戶通知不能取代拆除或回復。",
+      "價格報告不是恢復合法使用的方式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 8 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4662",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4662,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜未自行回復的後續法制",
+    "question": "臺中市免照工作物已被認定違反使用計畫，所有人及使用人均未依第八點第二項自行拆除或恢復。依同點末項，後續依何種規定辦理？",
+    "options": [
+      "依一般公物借用獎勵辦法辦理",
+      "只把設施從今日的活動清冊移除即可",
+      "仍只能由設備廠商提供免費維修，不能改循行政途徑",
+      "依違章建築相關規定辦理"
+    ],
+    "answer": 3,
+    "solution": "第八點第三項處理被認定違反使用計畫後又不自行拆除或恢復原狀的案件，後續依違章建築相關規定辦理。這是對不履行事後處置的法規銜接，不能因起初曾走免建照程序就免除後續建築管理，也不是僅修改活動清冊。",
+    "explanation": "第八點第三項處理被認定違反使用計畫後又不自行拆除或恢復原狀的案件，後續依違章建築相關規定辦理。這是對不履行事後處置的法規銜接，不能因起初曾走免建照程序就免除後續建築管理，也不是僅修改活動清冊。",
+    "optionExplanations": [
+      "公物借用獎勵無涉違反計畫。",
+      "清冊異動不等於依法處置。",
+      "廠商維修不能取代違章管理。",
+      "正確：第三項直接指定違章建築相關規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築物或雜項工作物免辦建築執照處理原則；115 年 1 月 12 日府授都建字第 11500142181 號令訂定並自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築物或雜項工作物免辦建築執照處理原則第 8 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004733"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4663",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4663,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜申請不適用條文的說明",
+    "question": "臺中市公共工程團隊主張其設施依建築法第九十九條第一項可核定不適用建築法之一部，僅打算附上工程名稱，不逐條說明。依臺中市建築管理自治條例第六十三條第一項，應如何送件？",
+    "options": [
+      "向都發局申請核定，敘明擬不適用的條款及理由",
+      "由承包商於完工後自列排除項目，不經核定",
+      "有公共工程名稱就當然不適用建築法，免說明",
+      "向地政事務所辦理產權登記即可完成條款排除"
+    ],
+    "answer": 0,
+    "solution": "本題問母法授權下的地方建築管理程序，不是處理原則第二點列舉規模。自治條例第六十三條第一項要求起造人敘明不適用建築法全部或一部的條款及理由，申請都發局核定。題設只有工程名稱無法辨識排除範圍及判斷基礎。",
+    "explanation": "本題問母法授權下的地方建築管理程序，不是處理原則第二點列舉規模。自治條例第六十三條第一項要求起造人敘明不適用建築法全部或一部的條款及理由，申請都發局核定。題設只有工程名稱無法辨識排除範圍及判斷基礎。",
+    "optionExplanations": [
+      "正確：申請對象、程序及內容均符合。",
+      "承包商不是起造人申請核定的替代主體。",
+      "工程性質不能省略書面說明與核定。",
+      "地政登記無法排除建築法條款。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；112 年 3 月 31 日修正公布之現行規定，依第 71 條及地方制度法第 32 條，該次修正自 112 年 4 月 2 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 63 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      },
+      {
+        "title": "地方制度法第 32 條：地方自治法規生效規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4664",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4664,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜中央既定書表的優先",
+    "question": "臺中市一建管申請書表已有中央主管機關制定格式，承辦人欲改用本地自製表式完全取代。依臺中市建築管理自治條例第六十九條第一項，何者正確？",
+    "options": [
+      "已有中央訂定者，從中央規定",
+      "所有建管書表一律由都發局重製，中央格式只供參考",
+      "中央格式只對政府工程適用，私人個案自由選",
+      "只要可轉成電子檔，即可忽略中央已定格式"
+    ],
+    "answer": 0,
+    "solution": "臺中市建築管理自治條例第六十九條第一項一般由都發局另定需要的書圖表件格式，但對中央主管機關已定的格式特設從其規定的但書。是否可使用電子檔是下一項關於媒介的規則，不會讓已由中央訂定的基本文件格式直接失效。",
+    "explanation": "臺中市建築管理自治條例第六十九條第一項一般由都發局另定需要的書圖表件格式，但對中央主管機關已定的格式特設從其規定的但書。是否可使用電子檔是下一項關於媒介的規則，不會讓已由中央訂定的基本文件格式直接失效。",
+    "optionExplanations": [
+      "正確：條文的中央既定例外須遵循。",
+      "忽略中央已定時從其規定。",
+      "本項沒有按政府私人個案分流。",
+      "電子媒介與適用既有格式不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；112 年 3 月 31 日修正公布之現行規定，依第 71 條及地方制度法第 32 條，該次修正自 112 年 4 月 2 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 69 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      },
+      {
+        "title": "地方制度法第 32 條：地方自治法規生效規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4665",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4665,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公共設施免辦建照｜電子檢附指定格式",
+    "question": "承辦都發局收件的建管圖說時，有人認為手機拍下圖面後就可當合規電子文件，不必理會簽證及歸檔。依臺中市建築管理自治條例，何者適當？",
+    "options": [
+      "書圖只能紙本，電子簽證與歸檔一律不許辦理",
+      "只要是電子檔即可，任何檔案規格都不能要求",
+      "電子檔如何處理由申請人指定，主管機關只能收存",
+      "書圖採都發局指定格式，簽證歸檔另依其規定"
+    ],
+    "answer": 3,
+    "solution": "第六十九條第二項允許相關申請書圖文件依都發局指定格式採電子文件檢附，並將電子簽證與電子檔案歸檔的規定交都發局另定。電子送件是開放另一媒介，不表示格式不受控，也不能用普通照片直接替代規定所需的電子簽證。",
+    "explanation": "第六十九條第二項允許相關申請書圖文件依都發局指定格式採電子文件檢附，並將電子簽證與電子檔案歸檔的規定交都發局另定。電子送件是開放另一媒介，不表示格式不受控，也不能用普通照片直接替代規定所需的電子簽證。",
+    "optionExplanations": [
+      "忽略法文允許電子檢附。",
+      "不能從得電子送件推定無格式限制。",
+      "主管機關仍有指定格式及規則的權責。",
+      "正確：媒介、格式、簽證與歸檔的權限均吻合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；112 年 3 月 31 日修正公布之現行規定，依第 71 條及地方制度法第 32 條，該次修正自 112 年 4 月 2 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 69 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      },
+      {
+        "title": "地方制度法第 32 條：地方自治法規生效規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3971",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3971,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜槽底與側壁傳力",
+    "question": "插入式預鑄柱基試驗的圖上，上段柱件、槽內界面及下方基座分開標記。若討論柱件的外力如何到下方基座，哪種描述最合理？",
+    "options": [
+      "由柱件經接觸及填隙介面等路徑傳到基座",
+      "柱與座各自承受完整外力，互不影響",
+      "力一到柱中心就不再需要經任何接觸",
+      "只要外觀是杯槽，力便只由槽底的一點傳遞"
+    ],
+    "answer": 0,
+    "solution": "柱件與基座之間並非同一物體，從柱外載進入下構造，須有對應可作用的接觸或傳遞介面。柱底與槽壁可能具有不同方向的反力，合起來維持自由體平衡。僅有外形名稱不能決定分配比例或說明每項作用大小。",
+    "explanation": "柱件與基座之間並非同一物體，從柱外載進入下構造，須有對應可作用的接觸或傳遞介面。柱底與槽壁可能具有不同方向的反力，合起來維持自由體平衡。僅有外形名稱不能決定分配比例或說明每項作用大小。",
+    "optionExplanations": [
+      "正確：整體傳力需要插入段與座之間的互作用",
+      "獨立畫自由體時仍有成對的介面作用",
+      "柱件位於何處不會消除介面力的必要",
+      "外形不能決定只有單一路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3972",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3972,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜槽底與側壁傳力",
+    "question": "假想插入式柱座模型的外加向下軸力 80 kN。槽底垂直向上力計讀 55 kN，兩側沿柱壁向上的分量合計需補足其餘分量，且無其他垂直力。兩側沿柱方向合力為何？",
+    "options": [
+      "55 kN",
+      "135 kN",
+      "25 kN",
+      "80 kN"
+    ],
+    "answer": 2,
+    "solution": "在柱件自由體上，槽底及兩側垂直反力均向上，共同平衡外加八十千牛頓。槽底已量到五十五千牛頓，所以剩下可由兩側提供的總和是二十五。這個單一平衡式只給兩側合量，不會決定各側的力一定各為一半。",
+    "explanation": "在柱件自由體上，槽底及兩側垂直反力均向上，共同平衡外加八十千牛頓。槽底已量到五十五千牛頓，所以剩下可由兩側提供的總和是二十五。這個單一平衡式只給兩側合量，不會決定各側的力一定各為一半。",
+    "optionExplanations": [
+      "沿用槽底本身的讀值",
+      "垂直平衡要扣已知同向反力而非相加",
+      "正確：由已知總軸力減可確認底部反力",
+      "把已由槽底承擔的量也分給兩側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3973",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3973,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜槽底與側壁傳力",
+    "question": "教學柱座模型某段只有兩面的水平作用。A 面水平力 +14 kN，在參考標高 0.20 m；B 面 −9 kN，在 0.60 m。題設以 F×高度為正力矩，應得整段水平合力及力矩何值？",
+    "options": [
+      "+5 kN、−2.6 kN·m",
+      "−5 kN、−2.6 kN·m",
+      "+5 kN、+2.6 kN·m",
+      "+23 kN、+8.2 kN·m"
+    ],
+    "answer": 0,
+    "solution": "水平合力用有號分量相加，十四加負九得到正五。力矩依題約定，分別以十四乘零點二及負九乘零點六相加，為二點八減五點四等於負二點六千牛頓公尺。力矩的記號不由合力記號單獨決定。",
+    "explanation": "水平合力用有號分量相加，十四加負九得到正五。力矩依題約定，分別以十四乘零點二及負九乘零點六相加，為二點八減五點四等於負二點六千牛頓公尺。力矩的記號不由合力記號單獨決定。",
+    "optionExplanations": [
+      "正確：力量與矩分別採有號相加，不需同正負",
+      "整段合力有號和為正五而非負五",
+      "合力正確，但矩誤取相反號",
+      "用兩道力的絕對幅值算錯了方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3974",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3974,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜槽底與側壁傳力",
+    "question": "插入式柱座的某假想荷重級，兩塊互不重疊的壁面接觸區有同方向反力。各區面積 5,000、10,000 mm²，平均壓應力為 6、3 MPa。可如何表示兩區接觸力？",
+    "options": [
+      "第一區 20 kN、第二區 60 kN",
+      "第一區 6 kN、第二區 3 kN",
+      "第一區 30 kN、第二區 60 kN",
+      "兩區均為 30 kN"
+    ],
+    "answer": 3,
+    "solution": "每區的接觸力量應以自己的平均壓力乘自己的面積。第一區六乘五千、第二區三乘一萬，都得到三萬牛頓。雖然第二區平均壓力只有一半，但它所代表的面積較大，使兩個合力碰巧相等。這也未描述單一區內應力均勻性。",
+    "explanation": "每區的接觸力量應以自己的平均壓力乘自己的面積。第一區六乘五千、第二區三乘一萬，都得到三萬牛頓。雖然第二區平均壓力只有一半，但它所代表的面積較大，使兩個合力碰巧相等。這也未描述單一區內應力均勻性。",
+    "optionExplanations": [
+      "未將兩項壓力與自己的面積正確配對",
+      "直接把應力的兆帕數改成力量",
+      "第二項將第一區壓力錯套到第二區",
+      "正確：每區壓力乘各自面積，再由牛頓換算千牛頓"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3975",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3975,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜槽底與側壁傳力",
+    "question": "兩種柱基模型一個以外槽底面反力作資料，另一以柱身側面觀測力作資料。判讀前何者必須確認？",
+    "options": [
+      "受力面、方向與對應自由體是否相同",
+      "圖例顏色是否一樣即可代表相同力路",
+      "兩筆都用千牛頓就可以無條件互換",
+      "取兩份報表中較大的值當全部反力"
+    ],
+    "answer": 0,
+    "solution": "槽底和槽側所在位置及法線方向可以不同，測量可能是全體合量，也可能只取某一表面。用相同長度與力量單位不代表物理定義一樣。閱讀時應先找到測量跨越的部位、所報方向及在自由體中的地位，才適合做數值比較。",
+    "explanation": "槽底和槽側所在位置及法線方向可以不同，測量可能是全體合量，也可能只取某一表面。用相同長度與力量單位不代表物理定義一樣。閱讀時應先找到測量跨越的部位、所報方向及在自由體中的地位，才適合做數值比較。",
+    "optionExplanations": [
+      "正確：先辨認力的觀測邊界而非只看數字",
+      "影像顏色不決定物理量",
+      "同單位可能對應不同分力",
+      "較大不保證覆蓋其他未計入的分量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3976",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3976,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜槽底與側壁傳力",
+    "question": "理想槽座模型的柱軸外力 30 kN 作用線通過槽底參考點東側 0.08 m。若相同大小與方向的新荷載作用線改在西側 0.04 m，且東側定為正力臂，兩次外矩各是？",
+    "options": [
+      "−2.4、+1.2 kN·m",
+      "+2.4、−2.4 kN·m",
+      "+2.4、+1.2 kN·m",
+      "+2.4、−1.2 kN·m"
+    ],
+    "answer": 3,
+    "solution": "題已指定力臂的方向記法，兩道相同軸力乘各自參考點的有號垂距即可。第一次三十乘正零點零八得正二點四，第二次乘負零點零四得負一點二。移到另一側而力量不變時，力矩的正負和大小都有可能變。",
+    "explanation": "題已指定力臂的方向記法，兩道相同軸力乘各自參考點的有號垂距即可。第一次三十乘正零點零八得正二點四，第二次乘負零點零四得負一點二。移到另一側而力量不變時，力矩的正負和大小都有可能變。",
+    "optionExplanations": [
+      "兩次的力臂符號均顛倒",
+      "只改力矩正負卻忽略垂距減半",
+      "忽略第二次跨到參考點另一側",
+      "正確：分別乘兩個有號力臂並維持同一力方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3977",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3977,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜槽底與側壁傳力",
+    "question": "兩片槽壁各有一個水平合力，兩力大小相等、方向相反。試驗員想區分這是同線抵銷還是形成力偶，還應保留何種資料？",
+    "options": [
+      "將一側的反力大小乘兩次當成矩",
+      "兩作用線間的垂直距離與作用方向",
+      "只把兩組力量合計為零而不記位置",
+      "只記兩區的長度與顏色"
+    ],
+    "answer": 1,
+    "solution": "一對等量的反向水平力若位於同一作用線，對任一點的合矩為零；若兩力線垂直相隔，則形成大小為單力乘垂距的力偶。應保留作用線相對位置與方向，不能以合力為零替代合矩判讀。",
+    "explanation": "一對等量的反向水平力若位於同一作用線，對任一點的合矩為零；若兩力線垂直相隔，則形成大小為單力乘垂距的力偶。應保留作用線相對位置與方向，不能以合力為零替代合矩判讀。",
+    "optionExplanations": [
+      "只有力量無法求得具正確量綱的矩",
+      "正確：力偶取決於反向力及作用線的垂距",
+      "合力量值不能判斷有無力偶",
+      "外觀資料不足以辨認作用線及方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3978",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3978,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜槽底與側壁傳力",
+    "question": "預鑄柱局部座面加載圖只繪幾個反力的箭頭，沒有標任何分布。哪一項不能只由箭頭所示合力推斷？",
+    "options": [
+      "自由體中該力的方向",
+      "圖中已定義的參考坐標及正向",
+      "接觸面上每個位置的實際壓力大小",
+      "合力若已在圖例寫明，該合量的數值"
+    ],
+    "answer": 2,
+    "solution": "集中箭頭可能只是把整個面上的分布力積分成一個合量。其方向和數值若由圖明確定義，可據以平衡；但是許多不同空間分布都能給出同一合量。要知道局部接觸應力，需要額外的面量測、定義清楚的模型或分布假設。",
+    "explanation": "集中箭頭可能只是把整個面上的分布力積分成一個合量。其方向和數值若由圖明確定義，可據以平衡；但是許多不同空間分布都能給出同一合量。要知道局部接觸應力，需要額外的面量測、定義清楚的模型或分布假設。",
+    "optionExplanations": [
+      "方向若在圖中標清即可讀出",
+      "參考軸屬於已給模型資訊",
+      "正確：合力不唯一恢復空間應力分配",
+      "已列明的合量仍是有根據的數字"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3979",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3979,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜槽口位移與相對轉角",
+    "question": "假想柱座實驗沿插入高度有兩組水平相對位移片，上標靶 +1.5 mm、下標靶 +0.3 mm，相距 400 mm。若柱相對槽的共同平移可抵消且其餘近似剛體，小轉角幅值為何？",
+    "options": [
+      "1.2 mrad",
+      "4.5 mrad",
+      "1.5 mrad",
+      "3.0 mrad"
+    ],
+    "answer": 3,
+    "solution": "兩位移片量的是柱對槽在相同水平方向的動作，用兩者相減就會扣掉同時的平移成分。差一點二毫米除實際標距四百毫米，是千分之三弧度。這個值是線性小角近似，不直接告知槽內每處的開口或轉動分布。",
+    "explanation": "兩位移片量的是柱對槽在相同水平方向的動作，用兩者相減就會扣掉同時的平移成分。差一點二毫米除實際標距四百毫米，是千分之三弧度。這個值是線性小角近似，不直接告知槽內每處的開口或轉動分布。",
+    "optionExplanations": [
+      "將毫米的差直接填成毫弧度",
+      "相加會保留兩筆共同平移而非角度差",
+      "又將已經取得的相對差值除二",
+      "正確：以上下有號差除兩測點完整間距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3980",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3980,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜槽口位移與相對轉角",
+    "question": "假想柱與槽座的橫向讀值先在兩個高度標點各為 +0.3、+0.7 mm；下一時刻各變成 +0.6、+1.4 mm。標點相距 0.40 m。用第二標點減第一的角度近似值，從首到末增加多少？",
+    "options": [
+      "0.4 mrad",
+      "1.0 mrad",
+      "2.0 mrad",
+      "3.0 mrad"
+    ],
+    "answer": 1,
+    "solution": "先以各時刻兩點位置之差求該刻的轉角對應變形。開始差零點四毫米，後來差零點八毫米，因此差的增加量只有零點四，再除以四百毫米得一毫弧度。後來全總角二不是相對初始的角增量，也不能將兩時刻角度相加。",
+    "explanation": "先以各時刻兩點位置之差求該刻的轉角對應變形。開始差零點四毫米，後來差零點八毫米，因此差的增加量只有零點四，再除以四百毫米得一毫弧度。後來全總角二不是相對初始的角增量，也不能將兩時刻角度相加。",
+    "optionExplanations": [
+      "差的增量是毫米，還需除基線取角",
+      "正確：取兩時刻的對應差，再除相同基距",
+      "這是末時全部轉角而非起始後新增",
+      "將起始角與末角同向加總"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3981",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3981,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜槽口位移與相對轉角",
+    "question": "柱座試驗在不同標高貼位移計。為何不應把全部高度的讀值先平均後只報一個數字，若目標是判斷柱槽相對轉動？",
+    "options": [
+      "平均數一定已等於實際旋轉的角度",
+      "只要有平均，任一點就和平均讀值一樣",
+      "可能抵銷上下差異，應保留有號空間分布",
+      "不同高度的數字可以改成同一個再求平均"
+    ],
+    "answer": 2,
+    "solution": "不同高度的相對位移關係可包含局部偏轉，平均化後只剩一個代表值，可能消掉上下差資訊。要觀察相對轉角，應保留各測點的坐標及符號，配合小角或其他幾何關係檢視。整體平移的平均與沿高度的梯度是不同資訊。",
+    "explanation": "不同高度的相對位移關係可包含局部偏轉，平均化後只剩一個代表值，可能消掉上下差資訊。要觀察相對轉角，應保留各測點的坐標及符號，配合小角或其他幾何關係檢視。整體平移的平均與沿高度的梯度是不同資訊。",
+    "optionExplanations": [
+      "平均的長度量並不是角度",
+      "平均不會令任一原始點必與其相同",
+      "正確：空間差異是辨認轉角所需的觀測",
+      "改寫原始資料會使兩高度差消失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3982",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3982,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜槽口位移與相對轉角",
+    "question": "插入柱基試驗在一側量開口 +0.60 mm，另一對稱標點量相對開口 −0.20 mm。若假設它們是共同平移加反向剛體運動，兩點以同一法向定義、距中心相等，共同成分為何？",
+    "options": [
+      "+0.80 mm",
+      "−0.20 mm",
+      "+0.40 mm",
+      "+0.20 mm"
+    ],
+    "answer": 3,
+    "solution": "同號的共同成分會同時出現在兩個讀值，反向剛體旋轉在對稱點的貢獻大小相同而符號相反。用兩個數字的均值就會消去這一反向量，得正零點二毫米。不先依題使用同一坐標而對負數取絕對，平均便不再是共同位置。",
+    "explanation": "同號的共同成分會同時出現在兩個讀值，反向剛體旋轉在對稱點的貢獻大小相同而符號相反。用兩個數字的均值就會消去這一反向量，得正零點二毫米。不先依題使用同一坐標而對負數取絕對，平均便不再是共同位置。",
+    "optionExplanations": [
+      "這是兩點的差，而非共同成分",
+      "從未量到中心自身的單一點位移",
+      "拿兩個讀數的絕對值求平均",
+      "正確：同側參考使兩反向旋轉項在平均中相抵"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3983",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3983,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜槽口位移與相對轉角",
+    "question": "某柱基對照組僅有柱頂向右 8 mm 的全局位移，沒有槽面自身的運動或柱桿彎曲資料。可否直接當成柱在槽口的相對滑移？",
+    "options": [
+      "不可，總位移不能分出柱彎曲、槽基準及局部滑移",
+      "可以，柱頂資料同樣以毫米表示即可對應",
+      "可以，外力施於柱頂便能量到整個接口",
+      "不可，所以整柱變形觀測一定無法引用"
+    ],
+    "answer": 0,
+    "solution": "柱頂對固定坐標的位移可以同時受到柱身彎曲、整組平移或接點運動。這筆數並非跨槽口兩側的直接讀數，因此不能重新標示為局部滑移。若要識別局部滑移，還要有同一參考下的量測或驗證過的對應模型。",
+    "explanation": "柱頂對固定坐標的位移可以同時受到柱身彎曲、整組平移或接點運動。這筆數並非跨槽口兩側的直接讀數，因此不能重新標示為局部滑移。若要識別局部滑移，還要有同一參考下的量測或驗證過的對應模型。",
+    "optionExplanations": [
+      "正確：一個全局觀測不唯一分離局部變位",
+      "相同單位不代表同一個測點與參考",
+      "施力點位置不能替代局部量具",
+      "整柱位移仍是來源清楚的有效觀測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3984",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3984,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜槽口位移與相對轉角",
+    "question": "假想杯形柱座對面接觸區在同時讀得法向變位，一側沿有號參考為 −0.25 mm，另一側為 −0.10 mm。在沒有改變正負號定義的情況下，技術員為下一輪試驗將兩儀器分別歸零。哪個聲明正確？",
+    "options": [
+      "兩表已歸零，原先兩點差從來不存在",
+      "兩點都是負值，所以無法比較法向運動",
+      "只留絕對值即可判斷每個表所示為開或合",
+      "原有兩值皆表示負向，差可報但須保留各自初始位置"
+    ],
+    "answer": 3,
+    "solution": "歸零是設定未來量測的基準，並不會刪掉先前記錄的動作，也沒有讓兩側曾經不同的法向讀數變成一樣。若有號規則未改，原來兩個負值都可以依原定義陳述；報差時應明示比較方向、讀值時點以及歸零前的基準。",
+    "explanation": "歸零是設定未來量測的基準，並不會刪掉先前記錄的動作，也沒有讓兩側曾經不同的法向讀數變成一樣。若有號規則未改，原來兩個負值都可以依原定義陳述；報差時應明示比較方向、讀值時點以及歸零前的基準。",
+    "optionExplanations": [
+      "重設儀器不是改變先前的物理運動",
+      "負值在同一坐標下仍可比較",
+      "取絕對值會遺失原本的方向",
+      "正確：新基準不改變歷史記錄的方向及差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3985",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3985,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜槽口位移與相對轉角",
+    "question": "一篇柱座研究分別列「底面接觸」和「牆側接觸」讀值，但其中一個攝影角度沒有拍到後側。哪一項資料聲明可接受？",
+    "options": [
+      "把所有曲線都刪除，因攝影範圍有限",
+      "用可見側影像冒稱兩側同時原始實測",
+      "將後側註明未直接觀測，區分模型或另一儀器資料",
+      "沒拍到就代表後側肯定沒反力"
+    ],
+    "answer": 2,
+    "solution": "單一攝影角度的影像限制的是可見位置，不能代替其他部位的原始觀測。若有另一種表或數值模型估量背面資料，應說明其取得方法。缺少視野不會自動證明背面沒有接觸，也不會否定其餘位置已實際量到的現象。",
+    "explanation": "單一攝影角度的影像限制的是可見位置，不能代替其他部位的原始觀測。若有另一種表或數值模型估量背面資料，應說明其取得方法。缺少視野不會自動證明背面沒有接觸，也不會否定其餘位置已實際量到的現象。",
+    "optionExplanations": [
+      "已有可追溯讀值仍可保留",
+      "另一側的影像不能代表未拍到位置",
+      "正確：保留已知與未知的資料界線",
+      "缺證據不等於不存在物理作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3986",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3986,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜槽口位移與相對轉角",
+    "question": "假想柱基試驗在同一荷載級比較縱向位置，靠上兩測值為 1.2、1.3 mm，靠下兩值為 0.1、0.2 mm。若報上、下各兩值等權平均之差，上減下為何？",
+    "options": [
+      "0.15 mm",
+      "1.10 mm",
+      "1.25 mm",
+      "2.20 mm"
+    ],
+    "answer": 1,
+    "solution": "先在各自測區內將兩個數加起來除二，得到上部一點二五，下部零點一五毫米。上部減下部差一點一。兩測區的總和相減會多算一倍，因此在改用區域均值時不能把資料數量或點權重混入所要的高度差。",
+    "explanation": "先在各自測區內將兩個數加起來除二，得到上部一點二五，下部零點一五毫米。上部減下部差一點一。兩測區的總和相減會多算一倍，因此在改用區域均值時不能把資料數量或點權重混入所要的高度差。",
+    "optionExplanations": [
+      "只得到下部的平均",
+      "正確：先分區正規化為均值再做兩區差",
+      "只得到上部的平均，未扣下方",
+      "直接取上方和減下方和，未求均值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3987",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3987,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜界面證據及模型假設",
+    "question": "教學槽座體系保持同一荷載時，量得柱件變形 2.5 mm，插入段與座相對位置變化 0.8 mm。模型特別假定兩者同方向相加、無其他自由度。總位移是多少？",
+    "options": [
+      "1.7 mm",
+      "3.3 mm",
+      "0.8 mm",
+      "2.5 mm"
+    ],
+    "answer": 1,
+    "solution": "題目明示兩項變形都反映在同一個最終位移方向，總值要將柱件自身變形與局部相對動作相加，二點五加零點八為三點三。實際試驗不一定能這樣直接相加，仍需檢查位移測點、正向，以及是否有共同參考和其他運動。",
+    "explanation": "題目明示兩項變形都反映在同一個最終位移方向，總值要將柱件自身變形與局部相對動作相加，二點五加零點八為三點三。實際試驗不一定能這樣直接相加，仍需檢查位移測點、正向，以及是否有共同參考和其他運動。",
+    "optionExplanations": [
+      "使用相減而不是題定的相加",
+      "正確：按題給兩項同向且無重疊的組成加總",
+      "只保留局部變位，漏柱件自身變形",
+      "漏計槽與柱的相對動作"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3988",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3988,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜界面證據及模型假設",
+    "question": "對照柱基試驗的照片顯示一件表面較平滑，另一件較粗糙。兩件同時使用不同載入高度。若曲線不同，哪種結論支持最充分？",
+    "options": [
+      "曲線有試驗差，尚不能單由表面型態解釋",
+      "可完全歸因粗糙與平滑，不必管載入高度",
+      "可完全歸因載入高度，無須記錄表面型態",
+      "因試驗配置不同，所有原始數字都不可信"
+    ],
+    "answer": 0,
+    "solution": "兩件同時改變接觸表面及施力作用高度，後者也會改變給定水平力對柱座的力矩。若要說明表面對反應的獨立影響，還要對照未改變的其他條件或另加資料。可以如實報曲線在原配置的差別，但無法從此比較唯一歸因。",
+    "explanation": "兩件同時改變接觸表面及施力作用高度，後者也會改變給定水平力對柱座的力矩。若要說明表面對反應的獨立影響，還要對照未改變的其他條件或另加資料。可以如實報曲線在原配置的差別，但無法從此比較唯一歸因。",
+    "optionExplanations": [
+      "正確：兩變因都可能作用，因果尚未分離",
+      "排除載入高度的說法沒有證據",
+      "同樣不能武斷排除表面的可能影響",
+      "欠缺對照不否定在相應配置的實測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3989",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3989,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜界面證據及模型假設",
+    "question": "同一插入式柱座的數值模型分開預估底反力與兩壁合反力。若試驗只測得柱頭總力且模型相近，哪個聲明合理？",
+    "options": [
+      "可把模型結果當成所有表原始輸出",
+      "總力得到對照，底與側的分擔仍需獨立量測支持",
+      "局部缺測，故整體反力也不可以比較",
+      "模型與總力接近等於每個局部反力已驗證"
+    ],
+    "answer": 1,
+    "solution": "整體合力只提供一條合量資訊，不同局部路徑的分配都可能形成近似的總值。即使全局吻合，也不能唯一推定槽底與兩側各自對應的反力。若要驗證分項，需有相對應的感測結果或其他證據，模型表格仍要標為模型結果。",
+    "explanation": "整體合力只提供一條合量資訊，不同局部路徑的分配都可能形成近似的總值。即使全局吻合，也不能唯一推定槽底與兩側各自對應的反力。若要驗證分項，需有相對應的感測結果或其他證據，模型表格仍要標為模型結果。",
+    "optionExplanations": [
+      "推估數值不構成實驗儀器的原始記錄",
+      "正確：模型總量與細部分配是不同程度的核對",
+      "整體資料仍可在原觀測範圍內評估",
+      "合量相近可由多種局部分配組合產生"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3990",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3990,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜界面證據及模型假設",
+    "question": "一份教學柱座模型在約定力級，槽口相對轉角為 4 mrad；教學上額外規定若無局部相對運動，轉角為零。此時能否直接把真實柱座的試驗反應稱為完全固定？",
+    "options": [
+      "能，轉角非零正好證明試體毫無局部變位",
+      "能，角度很小可不註明假設便視為完全固定",
+      "不能，理想固定和目前觀測到的非零轉角是不同描述",
+      "不能，因此這個柱座不可能傳遞任何內力"
+    ],
+    "answer": 2,
+    "solution": "完全固定是模型對相對轉角額外施加的零值假設，題中的量測顯示在此設定下仍有非零相對角。這不必然表示無法承擔力或模型不能簡化，但若使用完全固定近似，須說明適用範圍與實測之偏差，而不應將兩者寫成相等。",
+    "explanation": "完全固定是模型對相對轉角額外施加的零值假設，題中的量測顯示在此設定下仍有非零相對角。這不必然表示無法承擔力或模型不能簡化，但若使用完全固定近似，須說明適用範圍與實測之偏差，而不應將兩者寫成相等。",
+    "optionExplanations": [
+      "讀值非零與毫無相對變形相互矛盾",
+      "近似可以使用，但不能宣稱是已量得的零",
+      "正確：分開觀測結果與理想化邊界",
+      "有限接點轉動仍可透過多路徑傳力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3991",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3991,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜界面證據及模型假設",
+    "question": "假想柱座研究的兩試樣分別在外力 10 kN 量到 0.4 mm、0.6 mm 的某跨槽相對移動；另一量具可分辨每次最小 0.05 mm。只問這兩筆差相當最小分辨刻度的幾倍。",
+    "options": [
+      "2 倍",
+      "12 倍",
+      "8 倍",
+      "4 倍"
+    ],
+    "answer": 3,
+    "solution": "兩組在同一力級記的相對移動差為零點二毫米。把這個差除以儀器單一刻度零點零五毫米，即是四倍。這是讀值差相對刻度的換算，尚未說明精度、器材標定與兩試件的差是否在統計上具有顯著性。",
+    "explanation": "兩組在同一力級記的相對移動差為零點二毫米。把這個差除以儀器單一刻度零點零五毫米，即是四倍。這是讀值差相對刻度的換算，尚未說明精度、器材標定與兩試件的差是否在統計上具有顯著性。",
+    "optionExplanations": [
+      "分母或位移差值被誤分一半",
+      "以較大觀測值當差值分子",
+      "用較小觀測值代替兩者差",
+      "正確：先求兩量測值差，再用刻度正規化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3992",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3992,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜界面證據及模型假設",
+    "question": "柱座試驗採兩種插入槽型式；摘要只寫「接面最大值相同」，未交代力量、壓力、位移或方向。這個聲明需補什麼？",
+    "options": [
+      "只要圖名含接面，其他資料可留空",
+      "補上是哪個物理量、方向及相對參考",
+      "補一張同色試件照片就能決定是何物理量",
+      "可直接理解成整個接面的所有最大數相同"
+    ],
+    "answer": 1,
+    "solution": "「最大值」只說在一串數值中某筆最大，沒說那串量的是何種力、變形或面壓，也未說在哪一個方向與哪一位置。要比較不同槽型式的接面反應，至少要對應具體量、單位和坐標基準，不能靠同一名詞直接等同。",
+    "explanation": "「最大值」只說在一串數值中某筆最大，沒說那串量的是何種力、變形或面壓，也未說在哪一個方向與哪一位置。要比較不同槽型式的接面反應，至少要對應具體量、單位和坐標基準，不能靠同一名詞直接等同。",
+    "optionExplanations": [
+      "名稱沒有補出測點與取值定義",
+      "正確：最值必須隸屬明確的物理量及觀測方向",
+      "圖像顏色資訊不能復原量測物理量",
+      "不能從單一極值推論所有物理量同時相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3993",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3993,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜界面證據及模型假設",
+    "question": "柱座資料為甲達同一荷載時轉角 5 mrad、乙 8 mrad。比較者將乙轉角記作差 3 mrad，又用 60% 表示。第二個數如何解讀才成立？",
+    "options": [
+      "是甲乙轉角大小之比以百分數重報",
+      "是從乙到甲的相對減少幅度",
+      "以甲作分母的相對增加，不是增加的絕對角度",
+      "六成是新的角度單位，可取代毫弧度"
+    ],
+    "answer": 2,
+    "solution": "乙與甲的絕對差是三毫弧度。要得到百分之六十，應拿三除以甲的起始基準五。若改以乙作分母，則會是百分之三十七點五，故相對增加與減少不必有同一百分數。報表須留原變化量及用哪個試件作比率基準。",
+    "explanation": "乙與甲的絕對差是三毫弧度。要得到百分之六十，應拿三除以甲的起始基準五。若改以乙作分母，則會是百分之三十七點五，故相對增加與減少不必有同一百分數。報表須留原變化量及用哪個試件作比率基準。",
+    "optionExplanations": [
+      "總角之比八除五為一點六，不是六成",
+      "用乙作分母會得到不同比率",
+      "正確：用三除五的意義是乙相對甲增加六成",
+      "百分比是無因次量，不是角度單位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3994",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3994,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "插入式預鑄柱基試驗｜界面證據及模型假設",
+    "question": "設計團隊參考已發表的柱座實驗，但尚未比對新模型與既有試件的槽深、柱形與外力路徑。要引用原結果，何種方式較可靠？",
+    "options": [
+      "描述既有試驗的機制，保留新模型尚須驗證之處",
+      "正式報告不能提任何非同一試件的研究參考",
+      "用肉眼比較照片外輪廓即可直接用原力值",
+      "所有預鑄柱基都可套原試驗的定量結果"
+    ],
+    "answer": 0,
+    "solution": "材料、外形與邊界條件會一起影響柱基受力。既有試驗可提供類似體系的行為觀察，但若新件的幾何或施力方法不同，須驗證資料的適用性，或只把研究作為解釋背景。不能使既有實驗的數據看起來像新模型真的量過。",
+    "explanation": "材料、外形與邊界條件會一起影響柱基受力。既有試驗可提供類似體系的行為觀察，但若新件的幾何或施力方法不同，須驗證資料的適用性，或只把研究作為解釋背景。不能使既有實驗的數據看起來像新模型真的量過。",
+    "optionExplanations": [
+      "正確：限定背景機制、另核實新條件所需的值",
+      "如實表明出處與可比性即可引用",
+      "照片不能證實原力路及變形相容",
+      "構造類型相同未保證試驗邊界一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Journal of Civil Engineering and Management 作者實驗：外槽式柱與基座接合之實驗與數值分析",
+        "url": "https://journals.vilniustech.lt/index.php/JCEM/article/view/14100"
+      },
+      {
+        "title": "Architectural Institute of Japan 作者原始實驗：預鑄柱插入式柱基的應力傳遞",
+        "url": "https://www.jstage.jst.go.jp/article/aijs/59/466/59_KJ00004099951/_article/-char/en"
+      },
+      {
+        "title": "ACI 作者原始對照試驗：柱座牆與兩類界面行為",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=56491&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
