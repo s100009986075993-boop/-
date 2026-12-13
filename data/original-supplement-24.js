@@ -7719,5 +7719,3929 @@ if (typeof originalBank !== "undefined" && originalBank.length === 16841) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4748",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4748,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：掉漿網有向性",
+    "question": "外葉磚牆樣板依 MortarNet 指定方案做掉漿收集。現場把原廠梯形齒紋朝下、網片斜躺，稱只要網材存在就可。怎麼查？",
+    "options": [
+      "應按說明讓梯齒朝上且確認網件不斜躺",
+      "梯齒朝下較好，只要接近外葉磚就合格",
+      "把齒頭壓入砂漿縫再轉向外就可驗收",
+      "兩個方向相同，斜躺更容易達成原設計"
+    ],
+    "answer": 0,
+    "solution": "原廠把形狀和直立姿態列入施工要求，梯齒朝上使落下砂漿分在不同高度，被掛住而不形成緊靠底部的大片障礙。網材的名字及有無到場均不能取代剖面姿態確認，樣板應在尚未被外葉遮住時就記錄方向。",
+    "explanation": "原廠把形狀和直立姿態列入施工要求，梯齒朝上使落下砂漿分在不同高度，被掛住而不形成緊靠底部的大片障礙。網材的名字及有無到場均不能取代剖面姿態確認，樣板應在尚未被外葉遮住時就記錄方向。",
+    "optionExplanations": [
+      "正確：同時核對梯齒方向及直立狀態",
+      "齒朝下與所列安裝方向不符",
+      "原說明不是把梯齒植入砂漿縫",
+      "斜放未符合原廠預定使用方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions 掉漿收集網安裝",
+        "url": "https://mortarnet.com/mortarnet-with-insect-barrier/installation-instructions/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4749",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4749,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：嵌件不是空腔橫條",
+    "question": "同一個砌體排水樣板有 WeepVent 小嵌件與梯齒掉漿網。入場檢驗要配回各自部位，怎麼做？",
+    "options": [
+      "兩件只用任一即可，因為都在排水界面",
+      "小嵌件作連續空腔網，梯齒網塞外葉豎縫",
+      "兩件都裝在外葉可見豎縫，沒有任何空腔內網料",
+      "小嵌件對外葉開口豎縫，梯齒網對牆空腔內掉漿區"
+    ],
+    "answer": 3,
+    "solution": "小嵌件保持已留的豎向開口，梯齒網在空腔內先攔截落下的砂漿。兩者工作位置和尺寸不同，協同維持排出通路，不能把二者混作同一附件而掉料一項。對照點不能只畫在外立面的完成相片，也要有空腔裏的正確部位資訊。",
+    "explanation": "小嵌件保持已留的豎向開口，梯齒網在空腔內先攔截落下的砂漿。兩者工作位置和尺寸不同，協同維持排出通路，不能把二者混作同一附件而掉料一項。對照點不能只畫在外立面的完成相片，也要有空腔裏的正確部位資訊。",
+    "optionExplanations": [
+      "兩件功能互補，不是互相替代",
+      "用途和位置相互顛倒",
+      "梯齒網的工作空間被錯移到豎縫",
+      "正確：把不同形狀的部件對接到各自工作面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions 型錄 空腔牆",
+        "url": "https://mortarnet.com/wp-content/uploads/2018/08/mortar-net-solutions-product-brochure.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4750",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4750,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：額定豎縫尺寸識別",
+    "question": "WeepVent 標準尺寸列厚 1/2 吋、高 3-1/2 吋、長 2-5/8 吋。材料點收要將 1/2 吋登錄到哪個部位尺寸？",
+    "options": [
+      "開口沿外葉磚面的可見豎直高度",
+      "由牆外表面向內的全部嵌入長度",
+      "自泛水面起量的總安裝標高",
+      "嵌入豎縫的厚向，不用作嵌件可見高度"
+    ],
+    "answer": 3,
+    "solution": "看起來同樣用英吋，仍需辨識資料分列的厚、高與長。半吋是嵌件的厚向，三又二分之一吋才是高度，另一項則對應長度。把材料的厚度填入放樣標高或可見縫高，會讓後續實物選擇在根本不同的方向上比較。",
+    "explanation": "看起來同樣用英吋，仍需辨識資料分列的厚、高與長。半吋是嵌件的厚向，三又二分之一吋才是高度，另一項則對應長度。把材料的厚度填入放樣標高或可見縫高，會讓後續實物選擇在根本不同的方向上比較。",
+    "optionExplanations": [
+      "標示的高度另有自己的數字",
+      "與另一欄的二又八分之五吋不同",
+      "產品厚不是整個牆體的標高",
+      "正確：依原廠尺寸欄區分真正的厚向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions WeepVent 安裝原文",
+        "url": "https://mortarnet.com/wp-content/uploads/downloads/2022/05/weepvent-installation-instructions.pdf#page=1"
+      },
+      {
+        "title": "WeepVent 原廠圖說及尺寸安裝頁",
+        "url": "https://mortarnet.com/weepvent/weepvent-installation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4751",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4751,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：膜面上的落位",
+    "question": "原核准細部指示外葉縫內裝 WeepVent，現場把嵌件懸在已批准泛水材上方，中間多一層填實砂漿。技術說明如何查？",
+    "options": [
+      "嵌件應在泛水底面下，才能視為文件方向",
+      "嵌件應直接貼泛水面，中間不留實砂漿",
+      "小嵌件正面可見就可，不必查泛水面接觸",
+      "填實砂漿是所有嵌件標準必備的墊層"
+    ],
+    "answer": 1,
+    "solution": "WeepVent 原廠說明列直接落在泛水面上，竪向開口才在指定連通位置。工地若擅自增加一條實心墊層，立面看得到網孔並不表示底邊和後面仍與預定界面相接。應在遮起之前看層次，不能用正面照片代替底部實際接觸。",
+    "explanation": "WeepVent 原廠說明列直接落在泛水面上，竪向開口才在指定連通位置。工地若擅自增加一條實心墊層，立面看得到網孔並不表示底邊和後面仍與預定界面相接。應在遮起之前看層次，不能用正面照片代替底部實際接觸。",
+    "optionExplanations": [
+      "放到泛水下面不符合原說明",
+      "正確：依剖面實查位置和接觸的那一層",
+      "前面看得到配件不能證明底部連通",
+      "未有原廠文件支持多出的填實層"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions WeepVent 安裝原文",
+        "url": "https://mortarnet.com/wp-content/uploads/downloads/2022/05/weepvent-installation-instructions.pdf#page=1"
+      },
+      {
+        "title": "WeepVent 原廠圖說及尺寸安裝頁",
+        "url": "https://mortarnet.com/weepvent/weepvent-installation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4752",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4752,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：收集網點檢高度",
+    "question": "MortarNet 某核准剖面，泛水上翻頂距底面 400 mm；網頂高出同一底面 270 mm。以文件要求泛水至少超過其頂 6 in、1 in=25.4 mm，這個細部怎麼判？",
+    "options": [
+      "有 130 mm，已多於所需 6 in 的 6 mm",
+      "有 670 mm，因泛水頂及網頂須相加",
+      "有 152.4 mm，因文件標 6 in 就不需量實物",
+      "只有 130 mm 的高度差，比 152.4 mm 少 22.4 mm"
+    ],
+    "answer": 3,
+    "solution": "同一底面為共同基準，泛水高與網頂高應相減而非相加。實際餘量為四百減二百七十，得一百三十毫米；六吋換算一百五十二點四，因此短二十二點四。地點若有另核准細部仍須另查，本題只按所述文件與量測判。",
+    "explanation": "同一底面為共同基準，泛水高與網頂高應相減而非相加。實際餘量為四百減二百七十，得一百三十毫米；六吋換算一百五十二點四，因此短二十二點四。地點若有另核准細部仍須另查，本題只按所述文件與量測判。",
+    "optionExplanations": [
+      "將六吋未換算就當六毫米",
+      "兩截面從同起點量，需找兩頂間差",
+      "文件目標不等於實測已達標",
+      "正確：同時使用共同基準與正確英公制換算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions 掉漿收集網安裝",
+        "url": "https://mortarnet.com/mortarnet-with-insect-barrier/installation-instructions/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4753",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4753,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：開網不能代替外排通路",
+    "question": "提交 MortarNet Ultra 背後網標稱 90% 開織。包商因此把圖上原本的開口排水嵌件改為實心封堵。依原廠怎麼回應？",
+    "options": [
+      "同意封堵，開網比例高代表可穿過實心止口",
+      "任何空腔網都能取代外葉排水開口",
+      "保持圖上排水出口，開網是空腔部件而不是出口替代",
+      "可省，但只要以同色砂漿取代即可"
+    ],
+    "answer": 2,
+    "solution": "原廠將高開織率列為網材特性而非外排開口比例，並特別說這款仍須搭配排水孔。資料只代表通過該材料的空間條件，不證明水能穿出另一個實心界面。已設計的排出部位不能因入場網材的型錄數值好看便任意封掉。",
+    "explanation": "原廠將高開織率列為網材特性而非外排開口比例，並特別說這款仍須搭配排水孔。資料只代表通過該材料的空間條件，不證明水能穿出另一個實心界面。已設計的排出部位不能因入場網材的型錄數值好看便任意封掉。",
+    "optionExplanations": [
+      "實心止口和開網是兩個不同界面",
+      "網材不建立穿出外葉的開口",
+      "正確：依原廠說明保存空腔網與外排部件的配合",
+      "顏色與出口是否連通無關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MortarNet Ultra 原廠",
+        "url": "https://mortarnet.com/mortarnet-ultra/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4754",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4754,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：厚規格實測空隙",
+    "question": "依 MortarNet 2 in 版本的原廠安裝頁，內側容許空隙不超過 1/4 in。樣板網與內側剩 0.30 in。如何初判？",
+    "options": [
+      "超過 0.05 in，須回查配置而不能當作已合格",
+      "壁厚不等於空腔，故不能比較已給的實測值",
+      "略大於零即算通過，不受文件上限限制",
+      "尚餘 0.05 in，因許可上限是 0.35 in"
+    ],
+    "answer": 0,
+    "solution": "題目已使用與原廠相同的空隙部位，四分之一吋換成零點二五吋，零點三〇比它多零點零五。應依本款指引核對到貨厚別和設置位置，不將此版本的限定自動類推到其他厚規格；是否採不同組合需按個案核准。",
+    "explanation": "題目已使用與原廠相同的空隙部位，四分之一吋換成零點二五吋，零點三〇比它多零點零五。應依本款指引核對到貨厚別和設置位置，不將此版本的限定自動類推到其他厚規格；是否採不同組合需按個案核准。",
+    "optionExplanations": [
+      "正確：在同款、同位置的尺度上判超量",
+      "所給兩數同為具體空隙並可比較",
+      "文件設的是上限而非任意存在即可",
+      "原廠數字不是零點三五吋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions 掉漿收集網安裝",
+        "url": "https://mortarnet.com/mortarnet-with-insect-barrier/installation-instructions/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4755",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4755,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：同箱數量與補量",
+    "question": "WeepVent 標準規格每箱 125 件，依已核定各片牆清冊需實裝 239 件，另備 14 件，不拆售。最低訂幾箱？",
+    "options": [
+      "4 箱",
+      "2 箱",
+      "1 箱",
+      "3 箱"
+    ],
+    "answer": 3,
+    "solution": "按批准位置計實裝，備用件也必須先列進總需求。二百三十九加十四為二百五十三件，兩整箱只有二百五十件，尚差三件。至少需三箱才能完成配料，不能因只差幾件就逕自刪掉已定的備料數量或減少計畫孔位。",
+    "explanation": "按批准位置計實裝，備用件也必須先列進總需求。二百三十九加十四為二百五十三件，兩整箱只有二百五十件，尚差三件。至少需三箱才能完成配料，不能因只差幾件就逕自刪掉已定的備料數量或減少計畫孔位。",
+    "optionExplanations": [
+      "雖夠但不是最小整箱數",
+      "少三件不能同時滿足實裝及備品",
+      "單箱連實裝需求都不能涵蓋",
+      "正確：第三箱覆蓋追加三件的整箱限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions WeepVent 安裝原文",
+        "url": "https://mortarnet.com/wp-content/uploads/downloads/2022/05/weepvent-installation-instructions.pdf#page=1"
+      },
+      {
+        "title": "WeepVent 原廠圖說及尺寸安裝頁",
+        "url": "https://mortarnet.com/weepvent/weepvent-installation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4756",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4756,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：多層各自漏裝辨認",
+    "question": "三層普通外葉砌牆按核准細部各有一條泛水排出線。巡檢只有一樓牆腳有收集網，包商稱上兩道會由一樓代排。如何查？",
+    "options": [
+      "上層每道外面再貼色帶，即可取代空腔網",
+      "只查牆腳，以上空腔均視為共用一個底部攔網",
+      "按各道泛水層位查網，不以底部網代替",
+      "將檢驗樓層改成一層無縫，即可簽認全數完成"
+    ],
+    "answer": 2,
+    "solution": "原廠對施工分層列出相應使用方式，現場又已核定三道各自的泛水層位。高處落漿在到達下方之前可能已在上方被截留；下層一處合格不等於其他已核可的位置可略過。應使施工記錄逐一對應立面標高及圖號。",
+    "explanation": "原廠對施工分層列出相應使用方式，現場又已核定三道各自的泛水層位。高處落漿在到達下方之前可能已在上方被截留；下層一處合格不等於其他已核可的位置可略過。應使施工記錄逐一對應立面標高及圖號。",
+    "optionExplanations": [
+      "外面貼膜不形成空腔內收集",
+      "最底部有網不替上層完成構造",
+      "正確：每個實際已指定的節點各查",
+      "修改紀錄不能使未裝部位成為已完成"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions 掉漿收集網安裝",
+        "url": "https://mortarnet.com/mortarnet-with-insect-barrier/installation-instructions/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4757",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4757,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：規格間隔上限查測",
+    "question": "某樣板採 WeepVent 原廠間隔最大 24 in，四個相鄰嵌件由同一原點量得中心 0、23、48、70 in。哪一跨應先列超距？",
+    "options": [
+      "第二與第三的 25 in",
+      "第一與第二的 23 in",
+      "第三與第四的 22 in",
+      "全數合格，因平均跨距未超過 24 in"
+    ],
+    "answer": 0,
+    "solution": "上限應對相鄰每一跨比較，不是所有檢查點求平均。三個相鄰距離依序二十三、二十五和二十二吋，只有二十五超過二十四。應在能重現位置的檢查圖標清這一跨，按已批准佈置處理，不自行將原廠上限更改為平均要求。",
+    "explanation": "上限應對相鄰每一跨比較，不是所有檢查點求平均。三個相鄰距離依序二十三、二十五和二十二吋，只有二十五超過二十四。應在能重現位置的檢查圖標清這一跨，按已批准佈置處理，不自行將原廠上限更改為平均要求。",
+    "optionExplanations": [
+      "正確：找出第二跨的實際超距",
+      "第一跨未達上限",
+      "末跨位於允許範圍",
+      "平均值掩蓋了局部超差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions WeepVent 安裝原文",
+        "url": "https://mortarnet.com/wp-content/uploads/downloads/2022/05/weepvent-installation-instructions.pdf#page=1"
+      },
+      {
+        "title": "WeepVent 原廠圖說及尺寸安裝頁",
+        "url": "https://mortarnet.com/weepvent/weepvent-installation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4758",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4758,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：截留空間與防水身份",
+    "question": "施工比較兩組出廠品，第一是梯齒網，第二是另行核准的泛水片。承商說梯齒網本身已經是連續防水片，想減少一層。哪項判斷有依據？",
+    "options": [
+      "查兩件各自的功能；開織收集網不能當泛水膜",
+      "將二者功能都填成外緣外觀修飾，不需查空腔",
+      "只留下泛水片，把掉漿攔截要求視作已做",
+      "除掉泛水片，因網材目視覆蓋相同長度"
+    ],
+    "answer": 0,
+    "solution": "開織結構的目的為網中攔阻砂漿又保有通路，不是以完整阻水層導送水分。泛水片在已批准的剖面上有不同工作界面，原廠工序要求收集網放在其上。若移除任何一個附件，均不能憑另一件存在便簽認兩者的功能已完成。",
+    "explanation": "開織結構的目的為網中攔阻砂漿又保有通路，不是以完整阻水層導送水分。泛水片在已批准的剖面上有不同工作界面，原廠工序要求收集網放在其上。若移除任何一個附件，均不能憑另一件存在便簽認兩者的功能已完成。",
+    "optionExplanations": [
+      "正確：區分掉漿截留與泛水導引的功能",
+      "兩件皆有空腔內實際部位和用途",
+      "泛水不替代已指定的掉漿收集",
+      "覆蓋長度相同不代表材料性能相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions 掉漿收集網安裝",
+        "url": "https://mortarnet.com/mortarnet-with-insect-barrier/installation-instructions/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4759",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4759,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：封牆前剖面留影",
+    "question": "初次檢驗只留下外牆完工照片，沒有記梯齒網內側是否貼位；下一段仍未接著砌上。最有效的檢驗時間與紀錄？",
+    "options": [
+      "只抄材料送審通過日期而不需現場察看",
+      "以產品樣品廣告圖當作施工照保存",
+      "在後續砌層遮蔽前拍有標高及位置的剖面界面",
+      "只要等整棟完成拍正面，便能看到所有內部條件"
+    ],
+    "answer": 2,
+    "solution": "掉漿網的方向及與現有泛水材、外葉磚的相對位置在牆體閉合後多半看不見。此段仍開放，應趁施工中在可見界面查驗並留下區段、方位和照片。是否曾收料或外觀是否整齊，都不能充當內部定位的可追溯證據。",
+    "explanation": "掉漿網的方向及與現有泛水材、外葉磚的相對位置在牆體閉合後多半看不見。此段仍開放，應趁施工中在可見界面查驗並留下區段、方位和照片。是否曾收料或外觀是否整齊，都不能充當內部定位的可追溯證據。",
+    "optionExplanations": [
+      "送審核可與工地是否實裝是兩件事",
+      "出廠圖片不含此工地的實際安裝圖像",
+      "正確：把檢查安排在真正仍能看到內層時",
+      "完工正面無法回看空腔內網的位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions 掉漿收集網安裝",
+        "url": "https://mortarnet.com/mortarnet-with-insect-barrier/installation-instructions/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4760",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4760,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：網材搭設分區領料",
+    "question": "已正式核准的三段牆線各需連續 4.2、3.4、1.4 m 掉漿網。庫存由題目給定每支 5.0 m，工場規定每段整支連續，不計裁切耗損。最低領幾支？",
+    "options": [
+      "3 支，因每段都非以滿支長施工",
+      "2 支，並由一支同裁 4.2 與 1.4 m 段",
+      "2 支，可令 3.4 與 1.4 m 同取一支",
+      "1 支，因每個用段都短於 5 m"
+    ],
+    "answer": 2,
+    "solution": "其中四點二需單獨用一支，因和最短的一點四加起來仍超過五米；另兩段三點四加一點四等於四點八，可以同支裁出兩條連續料。題目只按長度和不拼接條件核料，不會因三段恰在不同牆線就要求三個新原料。",
+    "explanation": "其中四點二需單獨用一支，因和最短的一點四加起來仍超過五米；另兩段三點四加一點四等於四點八，可以同支裁出兩條連續料。題目只按長度和不拼接條件核料，不會因三段恰在不同牆線就要求三個新原料。",
+    "optionExplanations": [
+      "存在可用同支裁出的合法配對",
+      "四點二加一點四為五點六超長",
+      "正確：兩支料實際能取得三條不拼整段",
+      "整體用料九米超過一支長度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions 型錄 空腔牆",
+        "url": "https://mortarnet.com/wp-content/uploads/2018/08/mortar-net-solutions-product-brochure.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4761",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4761,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：單點位號選件",
+    "question": "為了改用不同高度磚，清冊修訂一區開口嵌件的高度型號。場內把新舊件混裝進相同箱，怎麼恢復檢驗？",
+    "options": [
+      "一樣都有開網即可合併，尺寸改版不需標識",
+      "按尺寸和標籤分類，再對回核准區域",
+      "把顏色最深當新版唯一辨識依據",
+      "從庫存取和以前一樣的數量即視為新件驗了"
+    ],
+    "answer": 1,
+    "solution": "原廠有分不同外廓尺寸的嵌件，外觀網紋相近未必是同件。因為不同牆區已修改高度分類，應將實件尺寸與原包裝身份對回批准清冊，不可在安裝後只靠看顏色猜測。抽樣還要記下使用位置，讓變更的批次在後續能查得出。",
+    "explanation": "原廠有分不同外廓尺寸的嵌件，外觀網紋相近未必是同件。因為不同牆區已修改高度分類，應將實件尺寸與原包裝身份對回批准清冊，不可在安裝後只靠看顏色猜測。抽樣還要記下使用位置，讓變更的批次在後續能查得出。",
+    "optionExplanations": [
+      "開網結構不能判斷尺寸相同",
+      "正確：兼顧品項身份及使用部位兩項證據",
+      "顏色不能保證對應特定高度",
+      "總件數不代表型號沒有混裝"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions WeepVent 尺寸與材料",
+        "url": "https://mortarnet.com/wp-content/uploads/downloads/2022/05/weepvent-submittal.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4762",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4762,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：收集網貼位與側空間",
+    "question": "某段外葉內面有局部凸出的砂漿凸塊，施工員想使網往內歪斜跨過凸塊，照樣記錄為原廠直立安裝。最妥當先做什麼？",
+    "options": [
+      "網有彈性即可證明歪斜是正常安裝姿態",
+      "將已核准的內部原構件任意打除，因網必須貼滿",
+      "先記凸塊及空腔，處理後復查直立網",
+      "以立面照片查不到歪斜就省略剖面檢查"
+    ],
+    "answer": 2,
+    "solution": "原廠說明不應在空腔裡把網倚斜當作正常。局部障礙使它失去指定姿態，應先留測並確認凸出物是否在允許處理範圍，再依批准做法復裝。不可從產品可壓縮推論可斜擺，也不能不問物件身分便裁動其他核准構件。",
+    "explanation": "原廠說明不應在空腔裡把網倚斜當作正常。局部障礙使它失去指定姿態，應先留測並確認凸出物是否在允許處理範圍，再依批准做法復裝。不可從產品可壓縮推論可斜擺，也不能不問物件身分便裁動其他核准構件。",
+    "optionExplanations": [
+      "可壓縮和可斜擺是不同的工法條件",
+      "不得因一個安裝問題任意破壞別的構件",
+      "正確：對已知干涉部位做可追溯處置",
+      "仰賴正面照片會掩蓋空腔問題"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions 設計應用 FAQ",
+        "url": "https://mortarnet.com/faqs/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4763",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4763,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：兩款厚度相加的邊界",
+    "question": "MortarNet FAQ 示例三吋空腔以一吋配兩吋件。現場題設同區有效實測 3.5 in，禁止留超出核准的空隙。可否只根據該示例放行原組合？",
+    "options": [
+      "不能，名義合計 3 in，與實測再寬 0.5 in 需重新核准",
+      "不能，原廠示例只能用於 1 in 空腔",
+      "可，示例三吋表示可覆蓋任何更寬的空腔",
+      "可，用一加二等於三點五的最接近數即可"
+    ],
+    "answer": 0,
+    "solution": "文件中的一吋加兩吋，只對應三吋量級的特定示例，不能自動伸用到更多的可用寬度。實測三點五比原合計多半吋，要回到核准槽寬、產品各厚別及界面要求確認。也不宜為配得進而擅自疊入未列的其他材料。",
+    "explanation": "文件中的一吋加兩吋，只對應三吋量級的特定示例，不能自動伸用到更多的可用寬度。實測三點五比原合計多半吋，要回到核准槽寬、產品各厚別及界面要求確認。也不宜為配得進而擅自疊入未列的其他材料。",
+    "optionExplanations": [
+      "正確：按示例基本算術找出未覆核的寬差",
+      "示例明確描述三吋不是一吋",
+      "擴張到更寬範圍沒有證據",
+      "相加得三而不是三點五"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions 設計應用 FAQ",
+        "url": "https://mortarnet.com/faqs/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4764",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4764,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：預備份數依施工狀態",
+    "question": "承商把樣板中已污染且判定不能回用的六件豎縫嵌件當作正式備品，倉檢應怎樣記？",
+    "options": [
+      "全部登為備品，因為它們外形仍完整",
+      "分列退用件與可交用備品，再按合格庫存補量",
+      "清掉外觀標記便能自行改列合格",
+      "用剩餘的掉漿網切六塊，無須確認可替換嵌件"
+    ],
+    "answer": 1,
+    "solution": "孔內嵌件須符合開口配合及網面潔淨，樣板裡已有污染而判退，不因形體未破就再列入可用庫存。物料紀錄應追溯取下原因及何者還能依規使用，不能把同時使用的背網當成有相同孔口塞件性能的替代料。",
+    "explanation": "孔內嵌件須符合開口配合及網面潔淨，樣板裡已有污染而判退，不因形體未破就再列入可用庫存。物料紀錄應追溯取下原因及何者還能依規使用，不能把同時使用的背網當成有相同孔口塞件性能的替代料。",
+    "optionExplanations": [
+      "形狀完整不代表可重新供用",
+      "正確：計入數量的前提是可用狀態已通過",
+      "改標記未查真實網面狀況",
+      "不同部件無法無條件互換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions WeepVent 尺寸與材料",
+        "url": "https://mortarnet.com/wp-content/uploads/downloads/2022/05/weepvent-submittal.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4765",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4765,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：可見豎縫接近密度",
+    "question": "廠商列候選嵌件為 90% 開織網，設計會議將其當成完成整面磚牆有 90% 排水開孔比。如何修正解讀？",
+    "options": [
+      "90% 代表每段施工都確保不會有砂漿堵塞",
+      "90% 是開孔總面積，無須再分牆體與嵌件",
+      "90% 表示能將積水量和流量定為已知",
+      "90% 描述網材構造，不能代入牆面開口占比或完整排水性能"
+    ],
+    "answer": 3,
+    "solution": "編織開放率是嵌件材料自身的描述，不是整個牆面開口的統計，也不是工地每一條有效通路的保證。完工仍要檢查是否被砂漿、封縫或其他部件擋住，且這些核查無法單獨給出流量。因此不能拿產品材料特性放大成全牆性能。",
+    "explanation": "編織開放率是嵌件材料自身的描述，不是整個牆面開口的統計，也不是工地每一條有效通路的保證。完工仍要檢查是否被砂漿、封縫或其他部件擋住，且這些核查無法單獨給出流量。因此不能拿產品材料特性放大成全牆性能。",
+    "optionExplanations": [
+      "材料比例不能保證施工狀態",
+      "混淆面材與整面牆的不同範圍",
+      "比例不足以直接給出水量時間關係",
+      "正確：對應使用範圍並控制推論界線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions WeepVent 尺寸與材料",
+        "url": "https://mortarnet.com/wp-content/uploads/downloads/2022/05/weepvent-submittal.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4766",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4766,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "空腔砌體排水細部｜開口上方的相對層位",
+    "question": "同一段外葉砌體按核准細部，窗頭泛水比牆腳泛水高。收集網已裝在兩處，但窗頭的網誤放到該處泛水下方。驗收何者正確？",
+    "options": [
+      "只要牆腳網在泛水上，窗頭不另查",
+      "窗頭放網時不需對照本處泛水位置",
+      "窗頭應核對網在本處泛水上，而非下方",
+      "窗頭與牆腳兩道網必須在同一標高"
+    ],
+    "answer": 2,
+    "solution": "兩道泛水位於不同層位，應分別依各自的排水細部檢查。題設收集網用來把掉漿擋在本處泛水及排出開口上方，並不因窗頭較高而改為泛水下方。牆腳即使驗收合格，也不能替窗頭的相對層位背書。",
+    "explanation": "兩道泛水位於不同層位，應分別依各自的排水細部檢查。題設收集網用來把掉漿擋在本處泛水及排出開口上方，並不因窗頭較高而改為泛水下方。牆腳即使驗收合格，也不能替窗頭的相對層位背書。",
+    "optionExplanations": [
+      "不同泛水層位分別驗收。",
+      "忽略泛水會錯判功能界面。",
+      "正確：本處網與泛水的相對位置要核對。",
+      "兩道泛水原已位於不同高程。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions 掉漿收集網安裝",
+        "url": "https://mortarnet.com/mortarnet-with-insect-barrier/installation-instructions/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4767",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4767,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：外觀色與截面不互證",
+    "question": "樣板嵌件與灰縫色澤一致，監造遠看難分小件是否實有裝入；圖上已列具體孔位。宜採什麼證據？",
+    "options": [
+      "逐位用近照或目視核實嵌件與留孔，再跟立面號對應",
+      "只看遠端色澤連續就認每處嵌件已到位",
+      "以同色砂漿點一點當開口驗收記號",
+      "只查埋設日期和供應商批號，不找實際孔位"
+    ],
+    "answer": 0,
+    "solution": "嵌件可以接近周圍縫材的顏色，因此全景外觀連續不足以分辨哪些位置真的有網，哪些已被砂漿誤填。近距離查對已批准的孔位有助於確認實際辨識，再用日期及批號作材料追溯，而不應將它們單獨當已安裝的證據。",
+    "explanation": "嵌件可以接近周圍縫材的顏色，因此全景外觀連續不足以分辨哪些位置真的有網，哪些已被砂漿誤填。近距離查對已批准的孔位有助於確認實際辨識，再用日期及批號作材料追溯，而不應將它們單獨當已安裝的證據。",
+    "optionExplanations": [
+      "正確：同時證明真實開口與指定位置",
+      "色澤平順不表示小件存在",
+      "同色實心填料不會保持開口",
+      "時間及批號不能代替實物所在位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions WeepVent 尺寸與材料",
+        "url": "https://mortarnet.com/wp-content/uploads/downloads/2022/05/weepvent-submittal.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4768",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4768,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：端部切段回折覆核",
+    "question": "碰到內凹立面折線時，某工班只把外葉的標示轉了九十度，掉漿網仍朝原直線伸到鄰機電空間，內凹那段沒有網。該怎麼查？",
+    "options": [
+      "只沿原直線確認其中一段，即包含凹折的另一段",
+      "將外牆矩形投影的寬當所有折段的長",
+      "沿實際空腔查網，不以立面線為準",
+      "只要過轉角的網料總長夠，放置方向不需要核對"
+    ],
+    "answer": 2,
+    "solution": "外立面轉成凹折後，仍需以每個有設計空腔的真實線位核對該段收集網。材料可能足夠卻放在錯誤方向，這與總用量不足是不同的缺失。應量折角前後的剖面與空腔位置，再按批准做法恢復連續。",
+    "explanation": "外立面轉成凹折後，仍需以每個有設計空腔的真實線位核對該段收集網。材料可能足夠卻放在錯誤方向，這與總用量不足是不同的缺失。應量折角前後的剖面與空腔位置，再按批准做法恢復連續。",
+    "optionExplanations": [
+      "只量原直線不能代表轉折後走向",
+      "投影寬不足以描述折段實際界面",
+      "正確：針對折角後實際空腔逐段覆核",
+      "材料長足夠不意味已放到指定位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions 掉漿收集網安裝",
+        "url": "https://mortarnet.com/mortarnet-with-insect-barrier/installation-instructions/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4769",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4769,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：豎縫局部上下差",
+    "question": "已批准的標準小嵌件厚 0.5 in，樣板所在豎縫呈梯形：上口可用 0.55 in，底部為 0.44 in。題設不許擠壓變形，只檢是否能穿入全高。怎麼判？",
+    "options": [
+      "上部多 0.05 in，代表整段均可無阻進入",
+      "底部比件厚少 0.06 in，不能依上口判全高相容",
+      "上下寬平均約 0.495 in，所以規格必然完全符合",
+      "只看外葉磚長度，大於 0.5 in 就可裝入"
+    ],
+    "answer": 1,
+    "solution": "能否通過全高受最窄處限制。上部五十五百分之一吋已有些餘量，但下緣四十四百分之一比半吋少六百分之一。以平均寬判斷或只試上口會漏掉局部干涉；按題設不允許壓件，應按開口真實截面在可見時核對。",
+    "explanation": "能否通過全高受最窄處限制。上部五十五百分之一吋已有些餘量，但下緣四十四百分之一比半吋少六百分之一。以平均寬判斷或只試上口會漏掉局部干涉；按題設不允許壓件，應按開口真實截面在可見時核對。",
+    "optionExplanations": [
+      "寬的一端不會解除另一端的干涉",
+      "正確：找出真正限制穿進的局部尺寸",
+      "平均數沒有局部通過能力",
+      "外葉磚長非豎縫實際可入尺度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions WeepVent 安裝原文",
+        "url": "https://mortarnet.com/wp-content/uploads/downloads/2022/05/weepvent-installation-instructions.pdf#page=1"
+      },
+      {
+        "title": "WeepVent 原廠圖說及尺寸安裝頁",
+        "url": "https://mortarnet.com/weepvent/weepvent-installation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4770",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4770,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：分段封閉節點身份",
+    "question": "基座原風雨線改版後，泛水細部在立面多出一個高低階接點。較早施工的直段驗收已通過。如何補最新檢查計畫？",
+    "options": [
+      "把新階段標成獨立工序點，核實兩側掉漿網及接排口對應",
+      "沿用已通過直段影像，視同階部完全相同",
+      "先在正面畫一條等高線讓階部看似消失再簽收",
+      "只記樓層完成總面積，不用標示變更點"
+    ],
+    "answer": 0,
+    "solution": "改版造成的立面階差可能讓兩側靠泛水的位置和接排口關係不同，已驗過的直線樣板不描述新交界。補列停檢點時要把照相、標高及相鄰作業納入，回查可見的構造是否按最新圖樣；如實記錄變更不能被一張先前照片取代。",
+    "explanation": "改版造成的立面階差可能讓兩側靠泛水的位置和接排口關係不同，已驗過的直線樣板不描述新交界。補列停檢點時要把照相、標高及相鄰作業納入，回查可見的構造是否按最新圖樣；如實記錄變更不能被一張先前照片取代。",
+    "optionExplanations": [
+      "正確：針對不同界面建立可重現的核查項",
+      "直段證據不足以驗新階差",
+      "立面遮蔽不能證明空腔連接正確",
+      "面積總數無法識別階部工序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions 掉漿收集網安裝",
+        "url": "https://mortarnet.com/mortarnet-with-insect-barrier/installation-instructions/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4771",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4771,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：覆面灰漿薄皮",
+    "question": "WeepVent 孔正面要與外葉縫周圍完成整齊，清洗後卻見砂漿薄皮把網目覆滿。是否可照正常立面收縫驗收？",
+    "options": [
+      "以產品名稱含排水就能保證被覆後仍正常",
+      "色面均一即為合格，網目不能露出",
+      "薄皮覆滿是嵌件的保護層，施工後應永久保留",
+      "正面整齊和網目暢通應分驗，薄皮仍是應查的堵塞"
+    ],
+    "answer": 3,
+    "solution": "嵌件在外葉的開口用來維持可辨識的通路，即使原厚度和露明高度適合，被後作薄砂漿遮掉也可能割斷連通。應先用近照和核准工法確認可見的網目狀態，再依失效界面做處理，而不是把原本留空的孔按普通實心灰縫來驗。",
+    "explanation": "嵌件在外葉的開口用來維持可辨識的通路，即使原厚度和露明高度適合，被後作薄砂漿遮掉也可能割斷連通。應先用近照和核准工法確認可見的網目狀態，再依失效界面做處理，而不是把原本留空的孔按普通實心灰縫來驗。",
+    "optionExplanations": [
+      "出廠名稱不能保證安裝後仍達成功能",
+      "外觀統一不證明開口暢通",
+      "薄皮沒有被原廠列為永久保護",
+      "正確：同時確認外觀與真正可用的網孔狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions WeepVent 安裝原文",
+        "url": "https://mortarnet.com/wp-content/uploads/downloads/2022/05/weepvent-installation-instructions.pdf#page=1"
+      },
+      {
+        "title": "WeepVent 原廠圖說及尺寸安裝頁",
+        "url": "https://mortarnet.com/weepvent/weepvent-installation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4772",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4772,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：網件側面與定位點",
+    "question": "型號指定的 MortarNet 外側有工廠製面層，工地在未覆砌時發現三片中兩片面層朝外、一片朝內。樣條三片的梯齒均朝上。如何登錄？",
+    "options": [
+      "只依出廠名稱確認，不需再看面層方向",
+      "齒向均正確但一片的面向裝反，兩項須分開查",
+      "面向有一片反了，則三片的齒向也全部錯",
+      "三片齒朝上即可視為前後面向也正確"
+    ],
+    "answer": 1,
+    "solution": "原廠說明一方面指定梯齒朝上，另一方面對外側面附層也有方向要求，並不是一項對了就自動完成另一項。樣本三片齒向無誤，仍應辨識那一片前後面顛倒及其位置，按照核准圖樣更正並留下複查記錄。不能用產品名稱代替安裝面向。",
+    "explanation": "原廠說明一方面指定梯齒朝上，另一方面對外側面附層也有方向要求，並不是一項對了就自動完成另一項。樣本三片齒向無誤，仍應辨識那一片前後面顛倒及其位置，按照核准圖樣更正並留下複查記錄。不能用產品名稱代替安裝面向。",
+    "optionExplanations": [
+      "名稱不能證明工地裝配的方向",
+      "正確：正確處理兩個不同維度的姿態約束",
+      "前後問題不代表其他各片上下翻倒",
+      "將上下姿態和前後姿態混為一件事"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions 掉漿收集網安裝",
+        "url": "https://mortarnet.com/mortarnet-with-insect-barrier/installation-instructions/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4773",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4773,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：外葉灰縫補修遮蔽位置",
+    "question": "已驗樣板左側有正式留孔，右側原為普通實填豎縫。補修單只寫「整面重新整縫」，未分兩種位置。施工前最應加上什麼？",
+    "options": [
+      "一律當作實填縫修補後再由外觀看哪些孔可割開",
+      "從牆腳標高判所有豎縫均應完全留空",
+      "以嵌件顏色分出新舊批，不需名冊或位置圖",
+      "在補修單標出應保留的開口位置"
+    ],
+    "answer": 3,
+    "solution": "同一外葉立面的豎縫並不都同功能，普通縫和裝嵌件的留孔有不同驗收要求。整面整縫的工作指示若未說例外，容易讓正常開口被當缺料填堵。應按已批准圖示先標出實際孔位及交接方式，不能在施工後再單靠認顏色猜測原規劃。",
+    "explanation": "同一外葉立面的豎縫並不都同功能，普通縫和裝嵌件的留孔有不同驗收要求。整面整縫的工作指示若未說例外，容易讓正常開口被當缺料填堵。應按已批准圖示先標出實際孔位及交接方式，不能在施工後再單靠認顏色猜測原規劃。",
+    "optionExplanations": [
+      "擅填後再切可能改變實際節點且失去紀錄",
+      "標高相同不代表每處都是留孔",
+      "顏色可協助辨識而不可代替批准孔位",
+      "正確：工前先保護與一般豎縫不同的功能部位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions WeepVent 安裝原文",
+        "url": "https://mortarnet.com/wp-content/uploads/downloads/2022/05/weepvent-installation-instructions.pdf#page=1"
+      },
+      {
+        "title": "WeepVent 原廠圖說及尺寸安裝頁",
+        "url": "https://mortarnet.com/weepvent/weepvent-installation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4774",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4774,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：局部換件與相鄰核對",
+    "question": "檢驗後只修正一個入口嵌件，處置時同一操作帶碰到了兩側相鄰嵌件。本區最後紀錄應如何補？",
+    "options": [
+      "將整面牆拆除重作，不依受影響範圍界定",
+      "重新查修件及會受同次作業影響的鄰處開口",
+      "沿用修正前的所有開口檢查，一律不重查",
+      "僅看新嵌件的出廠照片，兩側無須複驗"
+    ],
+    "answer": 1,
+    "solution": "修正工作若會接觸附近已驗部件，那些部件的隙寬、表面遮堵或嵌合位置可能被改動，不能只查新換件的材質。依實際動作範圍逐一確認相鄰狀態，保留前後記錄。這不表示全牆需重作，而應針對有證據可能改變的界面。",
+    "explanation": "修正工作若會接觸附近已驗部件，那些部件的隙寬、表面遮堵或嵌合位置可能被改動，不能只查新換件的材質。依實際動作範圍逐一確認相鄰狀態，保留前後記錄。這不表示全牆需重作，而應針對有證據可能改變的界面。",
+    "optionExplanations": [
+      "全牆無條件重作超出實際待驗範圍",
+      "正確：複驗有實際受影響可能的鄰處",
+      "舊紀錄不涵蓋已知本次可能受碰的狀態",
+      "出廠圖不能證明修後鄰件仍正常"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions WeepVent 安裝原文",
+        "url": "https://mortarnet.com/wp-content/uploads/downloads/2022/05/weepvent-installation-instructions.pdf#page=1"
+      },
+      {
+        "title": "WeepVent 原廠圖說及尺寸安裝頁",
+        "url": "https://mortarnet.com/weepvent/weepvent-installation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4775",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4775,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體空腔掉漿收集網：網材厚度與用量別列",
+    "question": "同一屋面下兩段外葉空腔方案，一段核定 1 in 網、另一段核定 2 in 網。每段長度相同，工班只發一種網料稱用量對了即可。如何領料？",
+    "options": [
+      "先按顏色取料，厚度改由外側嵌件補足",
+      "各區按核准的厚度及長度發料",
+      "長度一樣就讓兩段使用同一厚別，不看剖面",
+      "兩段皆用半厚，因每段領用長度合計充足"
+    ],
+    "answer": 1,
+    "solution": "收集網的長度表示往牆線方向要連續多少，厚別則用於另一個方向的空腔幾何。用量對並不代表厚度配套也對，分區領料應將兩項同列並保留下料位置。若拿不適合的厚別去配，即使同樣長仍不能證明已依批准配置。",
+    "explanation": "收集網的長度表示往牆線方向要連續多少，厚別則用於另一個方向的空腔幾何。用量對並不代表厚度配套也對，分區領料應將兩項同列並保留下料位置。若拿不適合的厚別去配，即使同樣長仍不能證明已依批准配置。",
+    "optionExplanations": [
+      "小嵌件不替代空腔內網厚",
+      "正確：依兩個不同方向的規格核對各區材料",
+      "長度等同不表示厚向可混用",
+      "總長無法補償厚別缺失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Mortar Net Solutions 掉漿收集網安裝",
+        "url": "https://mortarnet.com/mortarnet-with-insect-barrier/installation-instructions/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3636",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3636,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／兩層控制",
+    "question": "某多區 VAV 空調把末端要求彙整成送風管靜壓目標，另一個控制迴路讀取靜壓感測器。對這兩層的角色，哪種描述合適？",
+    "options": [
+      "上層調風機固定轉速，下層彙整要求",
+      "上層直接指定每區風量，下層改溫度",
+      "上層改壓力目標，下層調風機追蹤",
+      "上層算實測風壓，下層改全區需求"
+    ],
+    "answer": 2,
+    "solution": "末端區域回報的是本身是否需要更多可利用風壓，上層利用回報決定中央風管的靜壓設定點。負責追蹤實測壓力的內層再調節送風機。兩者分工的重點是區分可以改變的目標值與驅動設備的實際輸出。",
+    "explanation": "末端區域回報的是本身是否需要更多可利用風壓，上層利用回報決定中央風管的靜壓設定點。負責追蹤實測壓力的內層再調節送風機。兩者分工的重點是區分可以改變的目標值與驅動設備的實際輸出。",
+    "optionExplanations": [
+      "角色分工和固定轉速說法皆不符。",
+      "靜壓控制不直接指派各區風量或溫度。",
+      "正確：上層設定目標，內層依實測調節設備。",
+      "壓力須由量測回授，上層不替代感測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL OpenBuildingControl：多區 VAV 模型的分區請求和靜壓重設",
+        "url": "https://obc.lbl.gov/specification/example.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3637",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3637,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／末端請求判讀",
+    "question": "兩個 VAV 末端都開到 96%。甲的實測送風量持續低於本身風量目標，乙能追蹤自身目標。若規則要求「高開度且持續欠風」才提出靜壓請求，應如何判定？",
+    "options": [
+      "兩者同時送出，因開度一樣",
+      "乙送出，甲維持等待",
+      "兩者都不送，因都未到全開",
+      "甲送出，乙不送出"
+    ],
+    "answer": 3,
+    "solution": "題目要求同時滿足風門開度高及風量持續不足兩條件。甲兩個條件都符合，但乙即使風門開度相同，仍能交付自己要求的送風量。這也說明風門行程並不能單獨代替量測風量與風量設定之間的差異。",
+    "explanation": "題目要求同時滿足風門開度高及風量持續不足兩條件。甲兩個條件都符合，但乙即使風門開度相同，仍能交付自己要求的送風量。這也說明風門行程並不能單獨代替量測風量與風量設定之間的差異。",
+    "optionExplanations": [
+      "只比較了開度，忽略風量不足與否。",
+      "兩區的風量符合狀態正好相反。",
+      "題設用高開度而非要求全開。",
+      "正確：甲符合雙條件，乙沒有欠風。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL OpenBuildingControl：多區 VAV 模型的分區請求和靜壓重設",
+        "url": "https://obc.lbl.gov/specification/example.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3638",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3638,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／啟動驗證",
+    "question": "維護記錄顯示風機已收到起動命令，但狀態點仍未證實運轉。專案規定靜壓重設在運轉證實、且起動延時滿足後才啟用。此時應如何？",
+    "options": [
+      "等待運轉證實與延時條件",
+      "先依回風量進入重設迴路",
+      "只要靜壓感測有數字就啟用",
+      "收到命令即累加壓力請求"
+    ],
+    "answer": 0,
+    "solution": "起動命令只是要求設備啟動，不代表設備已運轉。重設邏輯若需證實投入再等待所定延時，便不能因送出命令或讀到壓力值而先根據末端要求上下調整目標，如此可避免將尚未建立的送風狀態當成穩定運轉。",
+    "explanation": "起動命令只是要求設備啟動，不代表設備已運轉。重設邏輯若需證實投入再等待所定延時，便不能因送出命令或讀到壓力值而先根據末端要求上下調整目標，如此可避免將尚未建立的送風狀態當成穩定運轉。",
+    "optionExplanations": [
+      "正確：題設兩項條件未完全滿足。",
+      "回風量不能擅自取代規程門檻。",
+      "風管可有壓力讀值但未證實送風機投入。",
+      "命令不等同運轉回授。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Guideline 36-2021 Addendum t：設定值重設與分區請求（第 5.1.14～5.1.15 節）",
+        "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/g36_2021_t_20240229.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3639",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3639,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／計算兩個界線",
+    "question": "某練習系統目前設定 238 Pa，總請求 6、忽略數 1，每有效請求升 9 Pa，單次升幅至多 23 Pa，壓力上限 250 Pa。這次更新後設定多少？",
+    "options": [
+      "277 Pa",
+      "261 Pa",
+      "250 Pa",
+      "283 Pa"
+    ],
+    "answer": 2,
+    "solution": "先由總請求六扣除容許忽略的一個，得到五個有效請求，理論升幅為四十五帕。按單次升幅限制只能先加二十三帕，計得二百六十一帕，再以系統壓力上限限制最後目標，故下一步是二百五十帕。",
+    "explanation": "先由總請求六扣除容許忽略的一個，得到五個有效請求，理論升幅為四十五帕。按單次升幅限制只能先加二十三帕，計得二百六十一帕，再以系統壓力上限限制最後目標，故下一步是二百五十帕。",
+    "optionExplanations": [
+      "沒有用題設有效請求和限制計算。",
+      "是套用升幅限制但未套設定上限。",
+      "正確：單次幅度先限，再受總設定上限限制。",
+      "忽略了每步升幅與壓力的兩道限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Guideline 36-2021 Addendum t：設定值重設與分區請求（第 5.1.14～5.1.15 節）",
+        "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/g36_2021_t_20240229.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3640",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3640,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／請求等於容許值",
+    "question": "教學控制規則為請求數不超過可忽略值時，每步調低 8 Pa；超過才升。若壓力設為 146 Pa，忽略值 2，這一周期恰有 2 個請求且未到下限，更新後是？",
+    "options": [
+      "138 Pa",
+      "154 Pa",
+      "146 Pa",
+      "162 Pa"
+    ],
+    "answer": 0,
+    "solution": "判斷式寫的是「不超過」，因此等於二也屬於調低區間，不是停住或升壓。當前壓力設定一百四十六帕，扣除本步八帕且不觸及下限，所以新的設定為一百三十八帕。注意這是目標更新，不是氣流瞬間實測。",
+    "explanation": "判斷式寫的是「不超過」，因此等於二也屬於調低區間，不是停住或升壓。當前壓力設定一百四十六帕，扣除本步八帕且不觸及下限，所以新的設定為一百三十八帕。注意這是目標更新，不是氣流瞬間實測。",
+    "optionExplanations": [
+      "正確：相等時仍走調低分支。",
+      "把八帕的調降改成調高。",
+      "相等不是保持不動。",
+      "把原始請求數乘上升壓步幅。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Guideline 36-2021 Addendum t：設定值重設與分區請求（第 5.1.14～5.1.15 節）",
+        "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/g36_2021_t_20240229.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3641",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3641,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／請求權重",
+    "question": "甲區原始請求 1、權重 2，乙區原始請求 2、權重 0，丙區原始請求 1、權重 1。控制器以加權合計後才扣掉可忽略的 1 個請求。應以幾個有效請求回應？",
+    "options": [
+      "4 個",
+      "1 個",
+      "2 個",
+      "3 個"
+    ],
+    "answer": 2,
+    "solution": "原始請求先在各區乘該區權重，得到甲二、乙零、丙一。加在上游成為三，然後再扣除可忽略的一個，得有效請求二個。乙區權重為零只使此種上游請求不被採計，不代表乙區已滿足送風或不需本地控制。",
+    "explanation": "原始請求先在各區乘該區權重，得到甲二、乙零、丙一。加在上游成為三，然後再扣除可忽略的一個，得有效請求二個。乙區權重為零只使此種上游請求不被採計，不代表乙區已滿足送風或不需本地控制。",
+    "optionExplanations": [
+      "接近未區分加權與忽略條件。",
+      "不是將原始有請求的區數直接扣除。",
+      "正確：加權總數三扣一即為二。",
+      "這是未扣除忽略值的加權合計。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Guideline 36-2021 Addendum t：設定值重設與分區請求（第 5.1.14～5.1.15 節）",
+        "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/g36_2021_t_20240229.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3642",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3642,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／記錄積分與有效時段",
+    "question": "某教學趨勢表以「有效運轉時，每段時數乘當段原始請求數再加總」記錄請求時數。三段各 12 分鐘，原始請求依序 0、2、3，最後一段風機未證實運轉。加總多少？",
+    "options": [
+      "0.4 請求·小時",
+      "0.2 請求·小時",
+      "0.6 請求·小時",
+      "1.0 請求·小時"
+    ],
+    "answer": 0,
+    "solution": "依題意只累加有效運轉的第一與第二段。每段十二分鐘是零點二小時，第一段權重為零個請求，第二段為兩個請求，寫入零點四請求小時。第三段即便有三個要求，因未被算作有效運轉所以不列入。",
+    "explanation": "依題意只累加有效運轉的第一與第二段。每段十二分鐘是零點二小時，第一段權重為零個請求，第二段為兩個請求，寫入零點四請求小時。第三段即便有三個要求，因未被算作有效運轉所以不列入。",
+    "optionExplanations": [
+      "正確：只積分兩段有效原始數。",
+      "只用了第二段時間，沒乘請求數。",
+      "只計停機段的三個請求，排除錯誤。",
+      "把無效的最後一段也納入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Guideline 36-2021 Addendum t：設定值重設與分區請求（第 5.1.14～5.1.15 節）",
+        "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/g36_2021_t_20240229.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3643",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3643,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／忽略個數的作用範圍",
+    "question": "一個分區的靜壓請求被上游容許忽略，但該區的本地風量調節仍正常。測試人員說「既然忽略請求，就應把那區風門鎖住」。合適的說法是？",
+    "options": [
+      "將風門鎖全閉，避免風量波動",
+      "忽略上游請求便停止該區所有量測",
+      "把該區整個移出送風支管",
+      "上游是否增壓與區內追蹤是不同決策"
+    ],
+    "answer": 3,
+    "solution": "忽略值是上游靜壓重設判斷要不要提高全系統壓力的門檻，並不會關閉分區自身的風量控制，也不等於撤銷通風需求。假如被忽略的區長期欠風，應釐清計測與分區需求，不是關閉其本地調節功能。",
+    "explanation": "忽略值是上游靜壓重設判斷要不要提高全系統壓力的門檻，並不會關閉分區自身的風量控制，也不等於撤銷通風需求。假如被忽略的區長期欠風，應釐清計測與分區需求，不是關閉其本地調節功能。",
+    "optionExplanations": [
+      "鎖風門混淆上游與本地控制。",
+      "忽略請求不需要停止感測。",
+      "上游權重不能直接判定移除支路。",
+      "正確：區內追蹤與上游設定是兩層。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Guideline 36-2021 Addendum t：設定值重設與分區請求（第 5.1.14～5.1.15 節）",
+        "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/g36_2021_t_20240229.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3644",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3644,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／感測偏差的呈現",
+    "question": "中央畫面一直顯示實測 180 Pa，恰等於設定點；同壓口用已校正參考表比對，穩態反覆量到 149 Pa。設計團隊先應相信哪項？",
+    "options": [
+      "壓力偏差可從調低室溫設定抵消",
+      "趨勢顯示追蹤不代表實際壓力正確",
+      "參考表較小，說明末端風量一定不足",
+      "畫面與設定相同便以畫面為準"
+    ],
+    "answer": 1,
+    "solution": "控制處理通常使用裝設在系統的感測器，若儀表存在偏差，內層把顯示值追到目標也不等於風管真實壓力等於目標。兩支儀表已在相同壓口及穩定條件比對，宜先查感測鏈，不能直接推論所有分區都欠風。",
+    "explanation": "控制處理通常使用裝設在系統的感測器，若儀表存在偏差，內層把顯示值追到目標也不等於風管真實壓力等於目標。兩支儀表已在相同壓口及穩定條件比對，宜先查感測鏈，不能直接推論所有分區都欠風。",
+    "optionExplanations": [
+      "室溫設定並非壓力校正工具。",
+      "正確：表面上跟隨目標須與獨立量測一起解讀。",
+      "風量仍取決於末端狀態，不能由一筆壓力推全區。",
+      "正好相同不足以排除感測器偏差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL OpenBuildingControl：多區 VAV 模型的分區請求和靜壓重設",
+        "url": "https://obc.lbl.gov/specification/example.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3645",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3645,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／查核定位訊號",
+    "question": "某 VAV 區風量不足時，控制器命令風門開 100%，獨立現場確認葉片只到約一半行程。相鄰分區穩定。第一個診斷方向是哪個？",
+    "options": [
+      "把該區命令值直接當實際全開",
+      "核對該末端的致動與連動件",
+      "調高全棟各區最大風量設定",
+      "重設冷卻設備的供水目標"
+    ],
+    "answer": 1,
+    "solution": "末端欠風的來源之一是命令無法在實體葉片上實現。既然獨立檢查明確指出實際行程不足，又非多區同步惡化，應先確認致動器、回授訊號及機械連動是否正確，不宜把單區的問題交給全系統加壓。",
+    "explanation": "末端欠風的來源之一是命令無法在實體葉片上實現。既然獨立檢查明確指出實際行程不足，又非多區同步惡化，應先確認致動器、回授訊號及機械連動是否正確，不宜把單區的問題交給全系統加壓。",
+    "optionExplanations": [
+      "畫面上滿輸出不表示葉片真的全開。",
+      "正確：先釐清已見實體行程差。",
+      "全區提高需求不解決單區連動。",
+      "水溫調節不能修正風門無法到位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL OpenBuildingControl：多區 VAV 模型的分區請求和靜壓重設",
+        "url": "https://obc.lbl.gov/specification/example.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3646",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3646,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／要求傳遞方向",
+    "question": "圖說把 VAV 的風管壓力請求箭頭畫成從中央空調箱發往末端。題意只問請求訊號流，不問送風方向。何者正確？",
+    "options": [
+      "末端送往室外風門，不經本系統",
+      "統計請求的人員送往室內溫度探頭",
+      "空調箱送往末端，因風的方向相同",
+      "末端回報供應它的空調系統"
+    ],
+    "answer": 3,
+    "solution": "靜壓請求是下游不滿足需求時回報，所指對象是提供所需空氣的中央系統，因此資料方向與供氣的物理方向相反。兩個方向可同時在控制圖出現，但應分別標示訊號與氣流，不能只沿風道箭頭推定。",
+    "explanation": "靜壓請求是下游不滿足需求時回報，所指對象是提供所需空氣的中央系統，因此資料方向與供氣的物理方向相反。兩個方向可同時在控制圖出現，但應分別標示訊號與氣流，不能只沿風道箭頭推定。",
+    "optionExplanations": [
+      "請求交由所屬的供氣系統處理。",
+      "溫度探頭不是統籌靜壓請求的設備。",
+      "風向不能代替訊號方向。",
+      "正確：末端提出需求，由上游彙整。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Guideline 36-2021 Addendum t：設定值重設與分區請求（第 5.1.14～5.1.15 節）",
+        "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/g36_2021_t_20240229.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3647",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3647,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／單區長期請求",
+    "question": "樓控顯示一區的原始請求幾乎整日存在，其他區很少要求；中央設定常抵上限。單憑這些趨勢，適當的下一步是什麼？",
+    "options": [
+      "因經常請求，直接取消該區供風",
+      "將長時請求取平均後比照無故障",
+      "把全系統上限提高，維持永久高壓",
+      "先核對該區風量、開度和需求是否合理"
+    ],
+    "answer": 3,
+    "solution": "一個長期回報的末端可能是確實送風不足，也可能反映儀表、風門或設定異常。只有請求歷時不能直接認定原因。應檢查區內實測與目標、設備行程和服務需求，再判斷需修正局部設備或改變策略。",
+    "explanation": "一個長期回報的末端可能是確實送風不足，也可能反映儀表、風門或設定異常。只有請求歷時不能直接認定原因。應檢查區內實測與目標、設備行程和服務需求，再判斷需修正局部設備或改變策略。",
+    "optionExplanations": [
+      "請求來源未明，不能直接剝奪供風。",
+      "平均化會遮蔽長期驅動者。",
+      "提高上限可能只加大其餘分區餘壓。",
+      "正確：同時查負荷與實測，判別是真需或異常。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Guideline 36-2021 Addendum t：設定值重設與分區請求（第 5.1.14～5.1.15 節）",
+        "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/g36_2021_t_20240229.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3648",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3648,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／請求解除遲滯",
+    "question": "某教學區風門高於 94% 才建立請求，已建立後須低於 86% 才解除。相鄰時間的開度為 96%、91%、87%、84%，且未有其他解除條件。在哪個讀點首次解除？",
+    "options": [
+      "96% 時",
+      "84% 時",
+      "91% 時",
+      "87% 時"
+    ],
+    "answer": 1,
+    "solution": "開度第一次超過九十四時進入有請求狀態，之後只有低於八十六才解除。降到九十一或八十七雖然低於啟動邊界，卻都未跨越解除邊界，所以要求持續。第四筆八十四首次低於解除條件，才解除請求。",
+    "explanation": "開度第一次超過九十四時進入有請求狀態，之後只有低於八十六才解除。降到九十一或八十七雖然低於啟動邊界，卻都未跨越解除邊界，所以要求持續。第四筆八十四首次低於解除條件，才解除請求。",
+    "optionExplanations": [
+      "此時開始請求，並非解除。",
+      "正確：第一筆跨過解除下界。",
+      "九十一低於啟動值不代表解除。",
+      "八十七仍未低於八十六。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Guideline 36-2021 Addendum t：設定值重設與分區請求（第 5.1.14～5.1.15 節）",
+        "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/g36_2021_t_20240229.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3649",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3649,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／序列測試",
+    "question": "重設測試由 158 Pa 起，請求數依序 0、3、0。題設忽略值 1，每步低請求降 7 Pa，高請求每個有效數升 11 Pa，不另觸發上下限。三步後多少？",
+    "options": [
+      "162 Pa",
+      "166 Pa",
+      "173 Pa",
+      "180 Pa"
+    ],
+    "answer": 1,
+    "solution": "第一步零請求，應由一百五十八降七，變一百五十一。第二步三個請求扣一，兩個有效各升十一，壓力目標到一百七十三。第三步又沒有請求，需再扣七，所以結果是一百六十六帕。",
+    "explanation": "第一步零請求，應由一百五十八降七，變一百五十一。第二步三個請求扣一，兩個有效各升十一，壓力目標到一百七十三。第三步又沒有請求，需再扣七，所以結果是一百六十六帕。",
+    "optionExplanations": [
+      "與依序更新的三段增減不符。",
+      "正確：兩次降七、一次升二十二的淨增為八。",
+      "只做到第二次更新便停止。",
+      "省略了兩個調降步驟。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Guideline 36-2021 Addendum t：設定值重設與分區請求（第 5.1.14～5.1.15 節）",
+        "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/g36_2021_t_20240229.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3650",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3650,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／通風與能耗的雙證據",
+    "question": "改用分區請求重設後，送風機電力下降。想判斷能否將這段趨勢當成「節能且維持通風」的成果，最好再取得哪組資料？",
+    "options": [
+      "兩張不同月份的整棟總電費",
+      "更換前後外氣風門型錄和賣價",
+      "相當工況的總外氣與代表區送風實測",
+      "只比較風機噪音和振動"
+    ],
+    "answer": 2,
+    "solution": "風機功率下降只證明該設備當時消耗減少，不會同時證明外氣量或各區運轉條件都達標。應在可比占用與負荷下，對照外氣引入與分區送風量測結果及專案通風目標，再據實說明節能及維持服務的情形。",
+    "explanation": "風機功率下降只證明該設備當時消耗減少，不會同時證明外氣量或各區運轉條件都達標。應在可比占用與負荷下，對照外氣引入與分區送風量測結果及專案通風目標，再據實說明節能及維持服務的情形。",
+    "optionExplanations": [
+      "整棟電費同時受許多無關項目影響。",
+      "型錄不提供該時點室外空氣流量。",
+      "正確：對照相當工況的流量和需求才能支持通風證據。",
+      "噪音不能用來證明通風量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL OpenBuildingControl：多區 VAV 模型的分區請求和靜壓重設",
+        "url": "https://obc.lbl.gov/specification/example.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3651",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3651,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／人工覆寫辨識",
+    "question": "試運轉時資料顯示末端請求由 0 增至 4，靜壓目標沒變。日誌同時明示該段以手動固定目標覆寫自動重設輸出。對這段記錄應如何判讀？",
+    "options": [
+      "標記為手動段，不用它判定自動重設表現",
+      "報告自動模式拒絕回應末端變化",
+      "直接認定所有區段的請求功能失效",
+      "以壓力沒有變動證明分區沒有需求"
+    ],
+    "answer": 0,
+    "solution": "手動覆寫有效時，輸出已被指定的固定目標取代，末端請求仍可存在，但不一定反映於實際設定。要驗證自動重設能否正確追隨請求，須另看確定已恢復自動輸出且處在有效運轉條件下的對照資料。",
+    "explanation": "手動覆寫有效時，輸出已被指定的固定目標取代，末端請求仍可存在，但不一定反映於實際設定。要驗證自動重設能否正確追隨請求，須另看確定已恢復自動輸出且處在有效運轉條件下的對照資料。",
+    "optionExplanations": [
+      "正確：模式不同需分段，另查自動段的重設響應。",
+      "自動輸出被覆寫，未能在該段展現。",
+      "手動段只能解釋當下輸出，非證明所有請求失效。",
+      "現有明示的請求數不能用固定輸出否定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL OpenBuildingControl：多區 VAV 模型的分區請求和靜壓重設",
+        "url": "https://obc.lbl.gov/specification/example.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3652",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3652,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／風功率的單位",
+    "question": "簡化風道模型假定總壓升（不是某點靜壓目標）由 400 Pa 變 310 Pa，兩狀態體積流率均為 2.0 m³/s，忽略效率變化且只算氣流獲得的功率。後者少多少？",
+    "options": [
+      "800 W",
+      "620 W",
+      "90 W",
+      "180 W"
+    ],
+    "answer": 3,
+    "solution": "簡化模型的氣流功率是體積流率乘風機總壓升，兩次流率相同，可直接將二乘上九十帕的壓升差，得到一百八十瓦。這是傳給空氣的功率變化，並未把馬達轉換效率列入，不能視為電表必然下降相同數值。",
+    "explanation": "簡化模型的氣流功率是體積流率乘風機總壓升，兩次流率相同，可直接將二乘上九十帕的壓升差，得到一百八十瓦。這是傳給空氣的功率變化，並未把馬達轉換效率列入，不能視為電表必然下降相同數值。",
+    "optionExplanations": [
+      "這是前一狀態的氣流功率。",
+      "這是後一狀態的氣流功率。",
+      "只取壓升差，未乘體積流率。",
+      "正確：總壓升差九十帕乘兩立方公尺每秒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UNL 作者研究：VAV 靜壓重設與風機功率的模擬分析",
+        "url": "https://digitalcommons.unl.edu/archengfacpub/32/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3653",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3653,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／負荷差異與推論",
+    "question": "固定靜壓組的送風機趨勢取自炎夏滿載，重設組只取自秋季輕載。兩組平均功率不同。若要量出控制策略自身的差異，如何改善？",
+    "options": [
+      "先分組刪去所有高功率點",
+      "用相同或可比負荷的對照再比較",
+      "挑各組最低的功率作代表",
+      "只把兩組所有小時加成全年"
+    ],
+    "answer": 1,
+    "solution": "高低負荷本來就可能改變風量與設備功率，若比較樣本的工況不同，策略和氣候效應便混在一起。要判斷重設策略的影響，需要用可比占用、負荷、設備邊界及量測方式取得對照，或說明採用的負荷校正。",
+    "explanation": "高低負荷本來就可能改變風量與設備功率，若比較樣本的工況不同，策略和氣候效應便混在一起。要判斷重設策略的影響，需要用可比占用、負荷、設備邊界及量測方式取得對照，或說明採用的負荷校正。",
+    "optionExplanations": [
+      "刪點不等於讓工況可比。",
+      "正確：控制負荷差可分開策略與季節影響。",
+      "單一最低點無法代表運轉性能。",
+      "較長統計仍可能混入兩類負荷差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UNL 作者研究：VAV 靜壓重設與風機功率的模擬分析",
+        "url": "https://digitalcommons.unl.edu/archengfacpub/32/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3654",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3654,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／臨界區變動",
+    "question": "辦公樓上午東側末端最常欠風，午後變由西側發出要求；起因都已查明是正常負荷變化。採多區靜壓重設時應如何理解？",
+    "options": [
+      "主導請求的區域可以隨負荷移轉",
+      "只用風機旁的末端代表每一區",
+      "依最早的缺風區永久鎖定唯一回報",
+      "按照午前午後平均室溫取消回報"
+    ],
+    "answer": 0,
+    "solution": "不同朝向及占用的分區冷卻需求可隨時段改變，同一區並非永遠是主管壓力目標的唯一依據。上游設計應接收相關區的有效要求，視各末端的實際需要調節，不宜因某時段曾是限制就固定忽略其他區。",
+    "explanation": "不同朝向及占用的分區冷卻需求可隨時段改變，同一區並非永遠是主管壓力目標的唯一依據。上游設計應接收相關區的有效要求，視各末端的實際需要調節，不宜因某時段曾是限制就固定忽略其他區。",
+    "optionExplanations": [
+      "正確：需求變動會改變何區先需要更多可用壓力。",
+      "靠近風機的末端不能代表其他支路工況。",
+      "會忽略下午成為控制限制的另一區。",
+      "平均室溫不能替代分區供風證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL OpenBuildingControl：多區 VAV 模型的分區請求和靜壓重設",
+        "url": "https://obc.lbl.gov/specification/example.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3655",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3655,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "變風量系統靜壓重設／趨勢對時",
+    "question": "一套樓控在整分抽錄壓力，另一套時鐘慢了三分鐘，記錄末端請求。看圖像是壓力在請求之前升高。要判斷順序，首要校核什麼？",
+    "options": [
+      "剔除壓力高於目標的讀值",
+      "把兩個畫面改用同一色線",
+      "校對時間基準與記錄間隔後重比",
+      "先用資料檔案大小對照"
+    ],
+    "answer": 2,
+    "solution": "事件先後需要把兩份日誌的時間基準對齊，還要確認取樣間隔及資料究竟在何刻更新。未修正已知的時鐘差時，曲線相對順序可能只是記時誤差，不足以證明上游設定在請求發生前就已經針對該事件作出反應。",
+    "explanation": "事件先後需要把兩份日誌的時間基準對齊，還要確認取樣間隔及資料究竟在何刻更新。未修正已知的時鐘差時，曲線相對順序可能只是記時誤差，不足以證明上游設定在請求發生前就已經針對該事件作出反應。",
+    "optionExplanations": [
+      "刪高值不能修正時計偏差。",
+      "顏色僅方便識別，時序沒有改善。",
+      "正確：先校正時鐘及取樣再判讀相位順序。",
+      "檔案長度和事件時戳不是同一資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL OpenBuildingControl：多區 VAV 模型的分區請求和靜壓重設",
+        "url": "https://obc.lbl.gov/specification/example.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4666",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4666,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜領照私有拆除的分類",
+    "question": "臺中市某私人業主已取得拆除執照，準備拆除自有建築。就市府餘土自治條例的工程定義，該拆除案歸哪一類？",
+    "options": [
+      "建築工程",
+      "單獨的第四類工程",
+      "公共工程",
+      "其他民間工程"
+    ],
+    "answer": 0,
+    "solution": "第二條第一項第三款把領有建築執照的私有建築工程列入建築工程，並明示包含建築物或雜項工作物拆除。認定時不能看到拆除兩字就排除本款，也不能把所有非政府興辦的工程一概放入其他民間工程。",
+    "explanation": "第二條第一項第三款把領有建築執照的私有建築工程列入建築工程，並明示包含建築物或雜項工作物拆除。認定時不能看到拆除兩字就排除本款，也不能把所有非政府興辦的工程一概放入其他民間工程。",
+    "optionExplanations": [
+      "正確：領照私有建築物拆除明列於本類。",
+      "拆除並非獨立第四類，應視各定義歸類。",
+      "題示並非政府等法定主體興辦的公共工程。",
+      "其他民間工程須先不屬建築及公共工程。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 2 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4667",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4667,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜校舍興辦工程權責",
+    "question": "臺中市公立學校主辦校舍公共工程。按餘土自治條例，主辦工程本身的餘土流向管制由誰負責？",
+    "options": [
+      "市府環境保護局",
+      "該公共工程主辦機關",
+      "工地所在區公所",
+      "市府都市發展局"
+    ],
+    "answer": 1,
+    "solution": "第三條把整部自治條例的主管機關與不同工程的個案權責分開。公共工程由工程主辦機關負責其主辦工程的餘土流向管制，而都發局的建築工程餘土流向職掌排除公共建築工程，不能僅以校舍是建築物判斷。",
+    "explanation": "第三條把整部自治條例的主管機關與不同工程的個案權責分開。公共工程由工程主辦機關負責其主辦工程的餘土流向管制，而都發局的建築工程餘土流向職掌排除公共建築工程，不能僅以校舍是建築物判斷。",
+    "optionExplanations": [
+      "環保局有環保計畫及相關法令職責，非此分工。",
+      "正確：主辦機關承擔自己主辦公共工程的餘土管制。",
+      "區公所的查報職責不替代主辦機關的流向管制。",
+      "都發局建築工程流向分工排除公共建築工程。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 3 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4668",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4668,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜民間受託土資場的公會義務",
+    "question": "臺中市將市府設置的土資場委託民間經營。受託經營方主張設置者是市府，故不必加入本市餘土資源處理商業同業公會。依自治條例如何判斷？",
+    "options": [
+      "只有自行申請設置的民營土資場應加入",
+      "受市府委託者僅在跨市收容時才應加入",
+      "受市府委託民間經營的土資場仍屬應加入者",
+      "只要加入設置者戶籍地的公會即可替代"
+    ],
+    "answer": 2,
+    "solution": "第五條第一項第六款同時列出市府自行經營與委託民間經營的土資場，同條末項再把其中受市府委託民間經營者明列為公會義務對象。題示需依實際經營方式判讀，不能只看資產屬於公部門，也沒有跨市收容之前提。",
+    "explanation": "第五條第一項第六款同時列出市府自行經營與委託民間經營的土資場，同條末項再把其中受市府委託民間經營者明列為公會義務對象。題示需依實際經營方式判讀，不能只看資產屬於公部門，也沒有跨市收容之前提。",
+    "optionExplanations": [
+      "入會義務並未限定於民間自行設場的類型。",
+      "跨轄區收容不是這項入會義務的發生條件。",
+      "正確：條文明列第六款委託民間經營的土資場。",
+      "條文指定本市公會，非以戶籍地替代。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4669",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4669,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜實方與鬆方簽證",
+    "question": "臺中市某私有建築工程的估算表只有鬆方，並未請承造人專任工程人員對鬆實比簽證。按餘土自治條例，如何確定申報計量基礎？",
+    "options": [
+      "原則按實方，有承造人專任工程人員簽證鬆實比例始得用鬆方",
+      "只要土資場提供過磅紀錄，就可任選體積基礎",
+      "原則按鬆方，有承造人專任工程人員簽證始能改用實方",
+      "由起造人選擇對合約較有利的體積基礎並切結"
+    ],
+    "answer": 0,
+    "solution": "第八條第三項同時規定餘土數量的簽證責任與預設計量基礎。實方是一般規則；欲改採鬆方，不是只有鬆方估算表就足夠，須由承造人的專任工程人員對鬆方與實方比例簽證負責，否則不能用例外取代原則。",
+    "explanation": "第八條第三項同時規定餘土數量的簽證責任與預設計量基礎。實方是一般規則；欲改採鬆方，不是只有鬆方估算表就足夠，須由承造人的專任工程人員對鬆方與實方比例簽證負責，否則不能用例外取代原則。",
+    "optionExplanations": [
+      "正確：實方是預設，鬆方的例外須符合所列簽證。",
+      "過磅資料不能取代鬆實比的專業簽證。",
+      "把原則與例外的方向顛倒。",
+      "起造人切結不是條文要求的比例簽證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 8 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4670",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4670,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜進公共工地的額外同意",
+    "question": "臺中一件領照私有建築工程，部分餘土依計畫擬送至公共工程工地。承造人向資訊服務中心申報種類、數量及去處之外，應另外取得何種同意文件？",
+    "options": [
+      "產土私有工程的起造人同意",
+      "該收受公共工程的主辦機關同意",
+      "出土工地所在地區公所同意",
+      "運送該批餘土業者的公會同意"
+    ],
+    "answer": 1,
+    "solution": "第十一條除要求承造人申報種類、數量與去處，對運到公共工程工地的情形另要求取得工程主辦機關同意文件。資訊申報與收受工地的機關同意各有功能，不能因為目的地寫在系統欄位，便認為該機關已表示同意。",
+    "explanation": "第十一條除要求承造人申報種類、數量與去處，對運到公共工程工地的情形另要求取得工程主辦機關同意文件。資訊申報與收受工地的機關同意各有功能，不能因為目的地寫在系統欄位，便認為該機關已表示同意。",
+    "optionExplanations": [
+      "起造人是私有工程的一方，非指定同意主體。",
+      "正確：收受端為公共工地時，須取得公共工程主辦機關文件。",
+      "區公所的地方函文不是公共工地同意文件。",
+      "承運業者或其公會不是收受工程主辦機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 11 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4671",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4671,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜公共工程總出土的級距",
+    "question": "臺中市一件公共工程預期總出土五十萬立方公尺，基地挖填平衡後，需外送二十萬立方公尺。自治條例的大規模工程收容場所評估，以何者判斷？",
+    "options": [
+      "未達門檻，因外送量僅二十萬立方公尺",
+      "未達門檻，因總出土量必須超過五十萬立方公尺",
+      "必須等實際完工量確定才能判斷是否達門檻",
+      "已達門檻，預期總出土量等於五十萬立方公尺"
+    ],
+    "answer": 3,
+    "solution": "第十三條第二項以規劃階段的工程預期總出土量作為標準，而不是以扣除基地回填後的外送量計算。條文用達五十萬立方公尺以上，等於五十萬就觸發主辦機關評估自行設置、審查或特約收容處理場所的義務。",
+    "explanation": "第十三條第二項以規劃階段的工程預期總出土量作為標準，而不是以扣除基地回填後的外送量計算。條文用達五十萬立方公尺以上，等於五十萬就觸發主辦機關評估自行設置、審查或特約收容處理場所的義務。",
+    "optionExplanations": [
+      "外送量與法定比較值不同。",
+      "以上包含等值，不必超過。",
+      "條文以預期總量觸發事前評估。",
+      "正確：近於門檻的等值已納入，且比較的是預期總出土量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 13 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4672",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4672,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜公共工程的招標及契約資訊",
+    "question": "臺中市發包一件公共工程，審查發現招標文件及工程契約只列了餘土數量。第十五條要求主辦機關一併寫入哪一組事項？",
+    "options": [
+      "操作班表、過磅品牌、油料來源及人員排班",
+      "會議通知、工會名冊、圖面索引及工務日誌",
+      "投標家數、地籍異動、地價基準及申報窗口",
+      "處理方式、環保工作、權責及違約處罰"
+    ],
+    "answer": 3,
+    "solution": "第十五條不是只要求確定有多少餘土，而是要讓處理分工和違約後果在招標及工程契約文件都可查明。處理方式、環保工作項目、權責與違約處罰均屬應載內容，並且在後續施工管理及督導時一起執行。",
+    "explanation": "第十五條不是只要求確定有多少餘土，而是要讓處理分工和違約後果在招標及工程契約文件都可查明。處理方式、環保工作項目、權責與違約處罰均屬應載內容，並且在後續施工管理及督導時一起執行。",
+    "optionExplanations": [
+      "所列為一般作業資訊，非本條四類契約要求。",
+      "會議或日誌資料不替代招標及契約中的法定事項。",
+      "該組內容不能交代餘土處理方式及違約約束。",
+      "正確：這四項即條文要求列入招標及契約的組合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 15 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4673",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4673,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜公共工程所在地副知",
+    "question": "臺中市公共工程的餘土處理計畫擬由主辦機關審核同意，處理地點位於另一縣。條文指定誰對哪一方副知？",
+    "options": [
+      "承包廠商副知出土地點所在區公所",
+      "收容場所副知承造人公司所在地政府",
+      "市府建管機關副知承運業者的公會",
+      "工程主辦機關副知處理地點所在縣市主管機關"
+    ],
+    "answer": 3,
+    "solution": "第十六條第一項的行政順序是由承包廠商在實際產出前，把公共工程餘土處理計畫送工程主辦機關審核同意，再由工程主辦機關副知處理地點的縣市主管機關。副知的區域是處理地點，不是出土工地或承造人公司地址。",
+    "explanation": "第十六條第一項的行政順序是由承包廠商在實際產出前，把公共工程餘土處理計畫送工程主辦機關審核同意，再由工程主辦機關副知處理地點的縣市主管機關。副知的區域是處理地點，不是出土工地或承造人公司地址。",
+    "optionExplanations": [
+      "承包廠商是送審人，不是條文指定副知者。",
+      "公司登記所在地不能替代處理地點。",
+      "受通知者並非運輸公會，且發文機關不同。",
+      "正確：主辦機關與處理地點主管機關的搭配正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 16 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4674",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4674,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜完工紀錄跨轄備查",
+    "question": "臺中市公共工程已完工，指定收容場所在另一縣市。主辦機關提交餘土處理紀錄備查時，對象為何？",
+    "options": [
+      "只向工程所在地縣市主管機關",
+      "只向收容處理場所所在地縣市主管機關",
+      "工程及收容處理場所所在地的兩地縣市主管機關",
+      "只向工程所在地及收容場所所在地的區公所"
+    ],
+    "answer": 2,
+    "solution": "第十九條第二項特別規定公共工程完工後的紀錄備查，並將工程所在地與收容處理場所所在地並列。兩地分屬不同縣市時，應由主辦機關向兩地的縣市主管機關報送，不因工程發包地或最終收容地其中一處已收到就免送另一處。",
+    "explanation": "第十九條第二項特別規定公共工程完工後的紀錄備查，並將工程所在地與收容處理場所所在地並列。兩地分屬不同縣市時，應由主辦機關向兩地的縣市主管機關報送，不因工程發包地或最終收容地其中一處已收到就免送另一處。",
+    "optionExplanations": [
+      "欠缺收容處理所在地一方。",
+      "欠缺工程所在地一方。",
+      "正確：兩地縣市主管機關均屬法定備查對象。",
+      "區公所不是本項指定受理層級。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 19 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4675",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4675,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜公共工程工區內臨時場所",
+    "question": "臺中一件市府公共工程擬在既有工程施工範圍內設置臨時餘土收容處理場所。依餘土自治條例，此類設置計畫由誰核定？",
+    "options": [
+      "公共工程主辦機關",
+      "地方營建餘土同業公會",
+      "工地所在的區公所",
+      "承包工程的營造公司"
+    ],
+    "answer": 0,
+    "solution": "第二十條的情境是為處理公共工程施工自身產生的餘土，地點也在原施工範圍內。兩個條件都成立時，臨時收容處理場所設置計畫明定由工程主辦機關核定，不能以承包商控制工區或有地方公會協助，就把核定權移轉。",
+    "explanation": "第二十條的情境是為處理公共工程施工自身產生的餘土，地點也在原施工範圍內。兩個條件都成立時，臨時收容處理場所設置計畫明定由工程主辦機關核定，不能以承包商控制工區或有地方公會協助，就把核定權移轉。",
+    "optionExplanations": [
+      "正確：符合條件時設置計畫由工程主辦機關核定。",
+      "同業公會並無本條所定設置計畫核定權。",
+      "區公所的查報分工不包括本項核定。",
+      "營造公司可能提送計畫，但不是核定主體。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 20 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4676",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4676,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜基地臨接路段寬度",
+    "question": "臺中市一處土資場擬設址，對外路線全程均為九公尺，但基地直接臨接的路段也是九公尺，且無其他特別法令。就第二十二條道路寬度而言，何者正確？",
+    "options": [
+      "沿線達 8 公尺；臨接段須 12 公尺，可退縮補足",
+      "只有已闢道路終點須達八公尺，基地臨接段無寬度要求",
+      "對外每段都須達十二公尺，基地臨接段僅須八公尺",
+      "所有路段均九公尺，超過八公尺即全部符合"
+    ],
+    "answer": 0,
+    "solution": "第二十二條第一項對基地所臨接的路段另設十二公尺條件，不足得以退縮；第二項則要求從基地連接到已開闢八公尺以上道路為止全段維持八公尺。題示九公尺只通過後者，不能拿一般連接路寬代替基地臨接寬度。",
+    "explanation": "第二十二條第一項對基地所臨接的路段另設十二公尺條件，不足得以退縮；第二項則要求從基地連接到已開闢八公尺以上道路為止全段維持八公尺。題示九公尺只通過後者，不能拿一般連接路寬代替基地臨接寬度。",
+    "optionExplanations": [
+      "正確：區分近接路段與整段對外連接的不同門檻。",
+      "第一項已規定基地直接臨接路段的寬度。",
+      "把基地臨接段與對外全段的寬度要求顛倒。",
+      "忽略基地範圍所臨接路段的十二公尺要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 22 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4677",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4677,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜學校與基地水平量測",
+    "question": "臺中市擬設土資場不在甲乙種工業區。基地外緣地界距某校舍外緣一百五十九公尺，距該校校地界僅一百三十公尺。僅就學校與土資場的距離規則，何者正確？",
+    "options": [
+      "按一百五十九公尺檢核，此項距離達門檻",
+      "取兩測值中較短者，此項距離未達門檻",
+      "兩值平均後檢核，此項距離未達門檻",
+      "按一百三十公尺檢核，此項距離未達門檻"
+    ],
+    "answer": 0,
+    "solution": "第二十三條第一項第五款規定學校等列舉對象的水平距離不得小於一百五十公尺，第三項對學校採土資場外緣地界到該建築物外緣，而不是以校地地界量測。因此題示採校舍外緣的一百五十九公尺，僅就這一項距離要求已符合。",
+    "explanation": "第二十三條第一項第五款規定學校等列舉對象的水平距離不得小於一百五十公尺，第三項對學校採土資場外緣地界到該建築物外緣，而不是以校地地界量測。因此題示採校舍外緣的一百五十九公尺，僅就這一項距離要求已符合。",
+    "optionExplanations": [
+      "正確：校舍外緣是本案法定終點，一百五十九大於一百五十。",
+      "法規指定量測端點，不是在多個量測結果中取最小值。",
+      "條文未規定對不同量測端點的結果平均。",
+      "校地界並非條文對普通學校所定量測終點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 23 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4678",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4678,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜非公有場兩案審查費",
+    "question": "臺中市一非公有土資場依法須分別提出一件變更及一件展期申請，不考慮任何其他個別費用。依自治條例，這兩案的審查費合計多少？",
+    "options": [
+      "新臺幣十五萬元",
+      "新臺幣十萬元",
+      "新臺幣二十萬元",
+      "新臺幣五萬元"
+    ],
+    "answer": 1,
+    "solution": "第二十四條第二項列入非公有土資場的變更和展期申請，並定每案在申請時要向都發局繳交五萬元。題幹已限定為兩件分開的申請，故各計一次後相加是十萬元，不能以申請主體或場地相同就只收一案，也不另計未敘明的費目。",
+    "explanation": "第二十四條第二項列入非公有土資場的變更和展期申請，並定每案在申請時要向都發局繳交五萬元。題幹已限定為兩件分開的申請，故各計一次後相加是十萬元，不能以申請主體或場地相同就只收一案，也不另計未敘明的費目。",
+    "optionExplanations": [
+      "相當於算三件，題幹只給兩案。",
+      "正確：兩件各五萬元，合計十萬元。",
+      "相當於算四件，無其餘計費依據。",
+      "只計一次，少算另一個獨立案件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 24 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4679",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4679,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜准收營建混合物的雙重條件",
+    "question": "臺中市某土資場已有普通餘土收容許可，準備另外收受營建混合物。依自治條例，除既有許可外須符合哪組條件？",
+    "options": [
+      "向環保機關報告即可，無須審查委員會同意",
+      "審查委員會同意，且依環保法令取得許可",
+      "都發局收到收費表後，直接適用既有餘土許可",
+      "審查委員會同意，環保許可可用公會函替代"
+    ],
+    "answer": 1,
+    "solution": "第二十五條對收受營建混合物設置兩道條件，須經土石方審查委員會審查同意，並且依環保法令取得相應許可。一般餘土已有收容許可並不能推論混合物也被允許，兩個額外程序各有自己的審查依據。",
+    "explanation": "第二十五條對收受營建混合物設置兩道條件，須經土石方審查委員會審查同意，並且依環保法令取得相應許可。一般餘土已有收容許可並不能推論混合物也被允許，兩個額外程序各有自己的審查依據。",
+    "optionExplanations": [
+      "單向環保機關報告既非許可，亦少另一道審查。",
+      "正確：同時滿足審查委員會同意和環保許可兩項。",
+      "收費表不是本條任一項准收營建混合物的依據。",
+      "公會函不替代環保法令許可。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 25 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4680",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4680,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜初審與公開展覽的先後",
+    "question": "臺中市都發局受理新設土資場申請後，承辦人擬通知申請人直接辦複審，再公開展覽。就一般程序而言，哪個次序正確？",
+    "options": [
+      "先公開展覽三十日，再送委員會初審及複審",
+      "委員會初審通過，公開展覽三十日後通知辦複審",
+      "初審通過即通知複審，公開展覽由申請人選做",
+      "受理先通知複審，複審通過後再辦公開展覽"
+    ],
+    "answer": 1,
+    "solution": "第二十七條把公開展覽置於一般新設土資場程序的兩階段審查之間。都發局受理後，先由委員會辦初審，通過後才公開展覽設置計畫三十日，到期後再通知申請人辦理複審；不能預先通知複審而將公開法定順序倒置。",
+    "explanation": "第二十七條把公開展覽置於一般新設土資場程序的兩階段審查之間。都發局受理後，先由委員會辦初審，通過後才公開展覽設置計畫三十日，到期後再通知申請人辦理複審；不能預先通知複審而將公開法定順序倒置。",
+    "optionExplanations": [
+      "公開展覽的前提是初審已通過。",
+      "正確：順序為初審通過、公開展覽、通知辦複審。",
+      "一般新設的公開展覽不是申請人可任意省略的流程。",
+      "把通知複審提到公開展覽之前。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 27 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4681",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4681,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜複審圖件比例分級",
+    "question": "臺中市某土資場複審案準備設置場地計畫，地形圖為一比五千，場區配置圖為一比六百。依第二十八條第一項第一款，何者正確？",
+    "options": [
+      "兩種圖均不符，因都應採一比一千二百",
+      "只有場區配置圖符合，地形圖也須採一比六百",
+      "只有地形圖符合，場區配置圖須大於而不能等於一比六百",
+      "兩圖各自等於所定的最小比例，均符合此項要求"
+    ],
+    "answer": 3,
+    "solution": "第二十八條依圖件用途設定不同尺度，區位類的地形圖和位置圖可用不小於一比五千，配置圖和場區配置則不得小於一比六百。題示兩圖各等於自己的下限，不能把局部配置的尺度反套給地形圖，也不能把不同程序的用圖尺度混在一起。",
+    "explanation": "第二十八條依圖件用途設定不同尺度，區位類的地形圖和位置圖可用不小於一比五千，配置圖和場區配置則不得小於一比六百。題示兩圖各等於自己的下限，不能把局部配置的尺度反套給地形圖，也不能把不同程序的用圖尺度混在一起。",
+    "optionExplanations": [
+      "一比一千二百不是這兩種複審圖件的共同規格。",
+      "地形圖與場區配置圖的最低要求不同。",
+      "不得小於允許等於一比六百。",
+      "正確：分別對照各圖件最低比例，等值均包含。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 28 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4682",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4682,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜建地變更編定與申請營運期限",
+    "question": "臺中市某土資場取得設置許可後，確有依法須辦理土地變更編定的期間。第二十九條所定依核准圖說興建及申請營運的期限，如何處理該期間？",
+    "options": [
+      "變更編定辦理期間得扣除，不計入一年期限",
+      "土地變更編定完成即視為已取得營運許可",
+      "變更編定但不得扣除，仍固定計入一年期限",
+      "一辦變更編定就自動給予額外完整一年"
+    ],
+    "answer": 0,
+    "solution": "第二十九條第二項在設置許可後原則上給一年辦理興建及營運申請；第四項對確實須辦土地變更編定者，允許扣除的是辦理期間。這與一律延長整年不同，也不免除後續提出申請與通過會勘審查的營運許可程序。",
+    "explanation": "第二十九條第二項在設置許可後原則上給一年辦理興建及營運申請；第四項對確實須辦土地變更編定者，允許扣除的是辦理期間。這與一律延長整年不同，也不免除後續提出申請與通過會勘審查的營運許可程序。",
+    "optionExplanations": [
+      "正確：得扣除確實辦理土地變更編定的期間。",
+      "土地編定與土資場營運許可是不同程序。",
+      "忽略第四項明定可扣除的情形。",
+      "扣除實際辦理期間不是一律增加完整一年。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 29 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4683",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4683,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜出土端申請與受土端佐證",
+    "question": "臺中市某建築案擬把餘土交給已獲主管機關同意收容的需土工程。依自治條例第三十二條，向都發局備查時，哪組當事人與文件搭配正確？",
+    "options": [
+      "產土工程承造人申請，並附需土工程承包廠商或承造人的進場同意書",
+      "產土工程承運業者申請，並附區公所的工地位置證明",
+      "需土工程承造人申請，並附產土工程承造人的進場同意書",
+      "需土工程的供料廠商申請，並附產土工程的原建照即可"
+    ],
+    "answer": 0,
+    "solution": "第三十二條將申請人放在餘土產生的一端，由產土工程承包廠商或承造人送都發局備查；而收受端的需土工程承包廠商或承造人須出具進場同意書。核對時要同時看提出申請的主體與被要求同意的另一端，不能把兩者位置對調。",
+    "explanation": "第三十二條將申請人放在餘土產生的一端，由產土工程承包廠商或承造人送都發局備查；而收受端的需土工程承包廠商或承造人須出具進場同意書。核對時要同時看提出申請的主體與被要求同意的另一端，不能把兩者位置對調。",
+    "optionExplanations": [
+      "正確：出土端提申請，收受端出具進場同意。",
+      "承運業者並非本條的申請人，位置證明也不替代同意。",
+      "兩端在條文所列的申請與文件角色被對調。",
+      "供料人並非申請主體，產土工程建照不是這項收受佐證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 32 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4684",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4684,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜營運期滿前未能完成的通知",
+    "question": "臺中市某土資場預知一批已合法承諾並收受的餘土，至核准使用期限屆滿前仍無法處理完。除將案件及未處理量列冊備查外，還須做什麼？",
+    "options": [
+      "通知土地所有權人改辦場地產權移轉",
+      "將案件列到次年報表後即可依原地繼續",
+      "通知起造人或承造人辦理變更處理場所",
+      "由場方自行延長該案的許可營運期限"
+    ],
+    "answer": 2,
+    "solution": "第三十三條末項不只要求針對既有案件將名稱及未處理量整理成清冊。若到許可使用期限屆滿前無法處理完畢，還須通知原工程的起造人或承造人辦理變更處理場所。內部報表不會使原處理地點的核准期限延長。",
+    "explanation": "第三十三條末項不只要求針對既有案件將名稱及未處理量整理成清冊。若到許可使用期限屆滿前無法處理完畢，還須通知原工程的起造人或承造人辦理變更處理場所。內部報表不會使原處理地點的核准期限延長。",
+    "optionExplanations": [
+      "處理場所變更並非土資場產權移轉。",
+      "延後記錄不能取代通知與變更。",
+      "正確：通知法定對象另辦處理場所變更。",
+      "場方不得以自行延長代替法定許可。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 33 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4685",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4685,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜自願終止義務與強制封場範圍",
+    "question": "臺中市某土資場經營管理人無繼續經營的意願。除此外無容量飽和、期限屆滿未展期或被勒令停止的情形。單依自治條例第三十四條，何者正確？",
+    "options": [
+      "無須申請終止，但經通知後必須把營運許可交公會",
+      "須申請終止，且單憑此理由即可依末項立即強制封場",
+      "只需通知員工，無須申請終止直到容量飽和",
+      "一個月內申請終止；此原因不在末項封場規定內"
+    ],
+    "answer": 3,
+    "solution": "第三十四條第一項第三款把無續營意願列作一個月內應申請終止營運的原因。末項觸發另定的催告、不得再申請設置及得強制封場機制，卻只列第一款、第二款與第四款。須分辨一般終止義務涵蓋的事項與末項法定原因清單。",
+    "explanation": "第三十四條第一項第三款把無續營意願列作一個月內應申請終止營運的原因。末項觸發另定的催告、不得再申請設置及得強制封場機制，卻只列第一款、第二款與第四款。須分辨一般終止義務涵蓋的事項與末項法定原因清單。",
+    "optionExplanations": [
+      "第一項第三款已明定須申請終止，非只交證。",
+      "末項沒有第三款，且另有催告後仍未申請的條件。",
+      "沒有續營意願本身已是一個法定原因。",
+      "正確：有一般終止申請義務，但題示不在末項列舉。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 34 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4686",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4686,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜承諾量和實際收受量的區分",
+    "question": "臺中市一個依自治條例設立的土資場，核准每月處理量為八百立方公尺，未取得都發局特別核准。就第三十五條第二項，一個月份的承諾處理量上限為多少？",
+    "options": [
+      "九千六百立方公尺",
+      "八千立方公尺",
+      "八百立方公尺",
+      "四千立方公尺"
+    ],
+    "answer": 1,
+    "solution": "第三十五條第二項規範特定收容場所的每月承諾處理量，不把此上限等同於實際收受量或核准每月處理量。沒有主管機關核准例外時，以核准每月處理量的十倍為上限；本題以八百乘十為八千立方公尺。",
+    "explanation": "第三十五條第二項規範特定收容場所的每月承諾處理量，不把此上限等同於實際收受量或核准每月處理量。沒有主管機關核准例外時，以核准每月處理量的十倍為上限；本題以八百乘十為八千立方公尺。",
+    "optionExplanations": [
+      "九千六百相當於乘十二，混入年度概念。",
+      "正確：用月核准量八百乘規定十倍，得到八千。",
+      "八百是題給核准每月處理量，未施用承諾倍數。",
+      "四千只乘五，不是條文倍數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 35 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4687",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4687,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜跨縣市月報送達",
+    "question": "臺中市土資場在依法准許的情況下，當月處理了來自另一縣市的餘土。對第三十六條第一項的月報表，除向餘土管理權責機關報送外，還應怎麼處理？",
+    "options": [
+      "只在次年一次彙報另一縣市政府",
+      "因已報臺中權責機關，外地不再報送",
+      "同時檢送該外縣市當地主管機關",
+      "改把月報全部只交另一縣市的工程承造人"
+    ],
+    "answer": 2,
+    "solution": "第三十六條末項在逐案申報與例行月報之外，加上跨縣市餘土的月報副向機制。題示合法收受來源不同轄區的餘土，不因場址在臺中且完成原本的報送，就免向涉及處理之其他縣市當地主管機關同步檢送月報表。",
+    "explanation": "第三十六條末項在逐案申報與例行月報之外，加上跨縣市餘土的月報副向機制。題示合法收受來源不同轄區的餘土，不因場址在臺中且完成原本的報送，就免向涉及處理之其他縣市當地主管機關同步檢送月報表。",
+    "optionExplanations": [
+      "條文是同時報送，不是次年一次。",
+      "原報送義務與跨縣市報送應同時履行。",
+      "正確：跨縣市餘土月報須同時檢送該地主管機關。",
+      "文件受領者為行政主管機關，不是工程承造人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 36 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4688",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4688,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜展覽與合併審查的面積界線",
+    "question": "臺中市土資場原核准面積九千平方公尺，僅擬增三千平方公尺，位置及其他經營內容均不變。依自治條例第三十七條程序例外，何者正確？",
+    "options": [
+      "增加量剛好是三分之一，雖可申請合併但不得免公開展覽",
+      "增加量剛好是三分之一，得申請合併初複審並免公開展覽三十日",
+      "增加量剛好是三分之一，得直接免申請並增加面積",
+      "增加量剛好是三分之一，必須低於三分之一才可申請合併初複審"
+    ],
+    "answer": 1,
+    "solution": "第三十七條以原核准面積為分母，九千平方公尺的三分之一是三千平方公尺。題示只增加此一面積，等值不超過條文上限，故得申請初、複審合併並免公開展覽三十日；這並不等於可以跳過申請或自行擴張許可範圍。",
+    "explanation": "第三十七條以原核准面積為分母，九千平方公尺的三分之一是三千平方公尺。題示只增加此一面積，等值不超過條文上限，故得申請初、複審合併並免公開展覽三十日；這並不等於可以跳過申請或自行擴張許可範圍。",
+    "optionExplanations": [
+      "本條對此例外一併允許免公開展覽。",
+      "正確：三千未超過九千的三分之一，且例外含兩種程序效果。",
+      "可申請合併，不等於免申請。",
+      "未超過包含等值，不須低於。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 37 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4689",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4689,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜次月核准量的超額扣除",
+    "question": "臺中市某收容處理場所當月實際收受量比原核准量多四百二十立方公尺。僅問第四十七條第三項，應從下個月原核准處理量扣多少？",
+    "options": [
+      "二百立方公尺",
+      "三百立方公尺",
+      "四百二十立方公尺",
+      "一百二十立方公尺"
+    ],
+    "answer": 3,
+    "solution": "第四十七條第三項的次月扣量，以當月超額之中超過三百立方公尺的部分為對象。當月超了四百二十，扣量是四百二十減三百，為一百二十立方公尺。本題沒有詢問裁罰金額，不能把第一項用於計罰的一百立方公尺級距套進扣量。",
+    "explanation": "第四十七條第三項的次月扣量，以當月超額之中超過三百立方公尺的部分為對象。當月超了四百二十，扣量是四百二十減三百，為一百二十立方公尺。本題沒有詢問裁罰金額，不能把第一項用於計罰的一百立方公尺級距套進扣量。",
+    "optionExplanations": [
+      "將一百二十依百立方公尺級距進位是混用其他項。",
+      "三百是扣量計算的臨界值，不是結果。",
+      "把當月全部超額當成次月扣除額。",
+      "正確：超額扣除臨界三百，得一百二十。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 47 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4690",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4690,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜臺中港推薦案的回饋單價",
+    "question": "臺中市一民間建築工程具公益性，依第五十二條之一經推薦至臺中港收容的土石方數量為二百四十立方公尺。依題示推薦數量計算，應收回饋金多少？",
+    "options": [
+      "新臺幣二萬四千元",
+      "新臺幣十二萬元",
+      "新臺幣二十四萬元",
+      "新臺幣十四萬四千元"
+    ],
+    "answer": 3,
+    "solution": "第五十二條之一的計費對象是市府目的事業主管機關依相關收容作業規定推薦至臺中港的相符非公共工程案件。條文按每立方公尺六百元計，二百四十立方公尺乘六百元為十四萬四千元，不是對所有臺中市民間工程一體計收。",
+    "explanation": "第五十二條之一的計費對象是市府目的事業主管機關依相關收容作業規定推薦至臺中港的相符非公共工程案件。條文按每立方公尺六百元計，二百四十立方公尺乘六百元為十四萬四千元，不是對所有臺中市民間工程一體計收。",
+    "optionExplanations": [
+      "二萬四千元相當於錯採每立方公尺一百元。",
+      "十二萬元相當於錯採每立方公尺五百元。",
+      "二十四萬元相當於錯採每立方公尺一千元。",
+      "正確：二百四十乘以六百等於十四萬四千。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市營建賸餘土石方管理自治條例；115/10/22 府授法規字第1150360829號令公布修正第五十二條之一；依第五十四條及地方制度法第三十二條，該次修正 115/10/24 生效，其餘引用條文未因該令修正。",
+    "explanationSources": [
+      {
+        "title": "臺中市營建賸餘土石方管理自治條例第 52之一 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4691",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4691,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜建築工程產土前申報文件",
+    "question": "臺中市領照私有建築工程擬辦一般餘土產出前申報。除申報書與處理計畫外，哪一份屬第三條第一項已列的事前必備文件？",
+    "options": [
+      "資訊服務中心流向月報表",
+      "餘土處理完成勘查紀錄表",
+      "餘土數量簽證負責表",
+      "可直接利用物料處理完成申報書"
+    ],
+    "answer": 2,
+    "solution": "申報作業辦法第三條第一項對一般案件的申報時間設定在產出前，文件包括數量簽證負責表，供主管機關事前核對預估數量及責任。另外三種文件依第五條屬處理完成階段或特定物料的追加文件，不能收到完工文件時才補做事前申報。",
+    "explanation": "申報作業辦法第三條第一項對一般案件的申報時間設定在產出前，文件包括數量簽證負責表，供主管機關事前核對預估數量及責任。另外三種文件依第五條屬處理完成階段或特定物料的追加文件，不能收到完工文件時才補做事前申報。",
+    "optionExplanations": [
+      "流向月報表列在處理完成申報的文件內。",
+      "完成勘查紀錄在產土處理完成後申報。",
+      "正確：數量簽證負責表列在產出前附件。",
+      "本表是特定物料處理完成時另附的文件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築工程賸餘土石方申報作業辦法；108/12/26 府授法規字第1080313249號令發布修正，依第十條及地方制度法第三十二條，108/12/28 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築工程賸餘土石方申報作業辦法第 3 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001709"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4692",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4692,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜小量案件附件例外的範圍",
+    "question": "臺中市某私有建築工程實際產出九十八立方公尺餘土，並已取得都發局依第五條第二項的許可。適用的附件減免是哪一項？",
+    "options": [
+      "得免附勘查紀錄表及流向月報表兩項",
+      "得免整份處理完成申報，僅保留業主記錄",
+      "得免附錄影光碟，其餘適用附件仍須檢附",
+      "得免附餘土載運處理證明，錄影光碟仍須檢附"
+    ],
+    "answer": 2,
+    "solution": "申報辦法第五條第二項同時要求實際產出未達一百立方公尺和已經都發局許可，題示兩項俱備。可是法律效果只限於免附第一項第五款錄影光碟，不影響提出處理完成申報，也不因單一附件例外而概括免除其他適用附件。",
+    "explanation": "申報辦法第五條第二項同時要求實際產出未達一百立方公尺和已經都發局許可，題示兩項俱備。可是法律效果只限於免附第一項第五款錄影光碟，不影響提出處理完成申報，也不因單一附件例外而概括免除其他適用附件。",
+    "optionExplanations": [
+      "兩表均非第一項第五款，不能一起免附。",
+      "免一項附件不是免申報。",
+      "正確：量與許可都具備，但只減免所指明的一種附件。",
+      "載運證明屬第一項第二款，不在本項減免。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築工程賸餘土石方申報作業辦法；108/12/26 府授法規字第1080313249號令發布修正，依第十條及地方制度法第三十二條，108/12/28 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築工程賸餘土石方申報作業辦法第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001709"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4693",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4693,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市營建餘土｜估實差異的任一門檻",
+    "question": "臺中市建築工程餘土估算一百二十立方公尺，實際處理量為一百三十八立方公尺。單依申報作業辦法第七條，是否得免申報變更處理計畫書？",
+    "options": [
+      "得免，因實際處理量一百三十八未達兩百立方公尺",
+      "不得免，兩項必須同時未達才適用",
+      "得免，雖差百分之十五，但絕對差十八立方公尺未達二十",
+      "不得免，百分之十五已達百分之十，體積差不再檢核"
+    ],
+    "answer": 2,
+    "solution": "第七條將未達百分之十或二十立方公尺列為免申報變更的例外。實際與預估相差十八立方公尺，以預估量為比較基礎算比例是百分之十五；比例不符但體積差未達二十，仍符合其中一個條件，並非兩個界線都須滿足。",
+    "explanation": "第七條將未達百分之十或二十立方公尺列為免申報變更的例外。實際與預估相差十八立方公尺，以預估量為比較基礎算比例是百分之十五；比例不符但體積差未達二十，仍符合其中一個條件，並非兩個界線都須滿足。",
+    "optionExplanations": [
+      "判斷基準是估實差額，不是實際量是否小於兩百。",
+      "條文以或相連，不以且相連。",
+      "正確：十八除以一百二十是百分之十五，但十八小於二十，故適用例外。",
+      "錯把比例當作唯一優先判斷門檻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築工程賸餘土石方申報作業辦法；108/12/26 府授法規字第1080313249號令發布修正，依第十條及地方制度法第三十二條，108/12/28 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築工程賸餘土石方申報作業辦法第 7 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001709"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3995",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3995,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜空間幾何及支承",
+    "question": "一張拱頂圖只畫單向剖面曲線，平面圖則顯示另一組同樣有曲率的拱面與其相交。判斷是否為交叉拱頂，哪項資料最有辨識力？",
+    "options": [
+      "只量主剖面的拱高與跨距比",
+      "兩組曲面及相交線的空間關係",
+      "兩個拱腳的平面水平座標",
+      "只核單一剖面上的拱腳距離"
+    ],
+    "answer": 1,
+    "solution": "一張剖面可以顯示某個方向有拱形，卻不一定能分辨另一方向是否也有拱面。交叉拱頂的幾何辨識重點在兩組曲面的交會，通常需要對照正交剖面、平面交線或空間模型，而不是只取單一高度或單向跨度。",
+    "explanation": "一張剖面可以顯示某個方向有拱形，卻不一定能分辨另一方向是否也有拱面。交叉拱頂的幾何辨識重點在兩組曲面的交會，通常需要對照正交剖面、平面交線或空間模型，而不是只取單一高度或單向跨度。",
+    "optionExplanations": [
+      "高跨比只描述一個切面。",
+      "正確：曲面及交線表達交叉拱頂的空間幾何。",
+      "兩支點不能單獨證明曲面交會。",
+      "單向跨度不足以辨別另一曲面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3996",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3996,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜空間幾何及支承",
+    "question": "假想交叉拱頂模型的方形投影每邊 3.0 m，模型僅以平面投影比較相鄰角連線與對角線。對角線的平面長度約為何？",
+    "options": [
+      "2.12 m",
+      "3.00 m",
+      "6.00 m",
+      "4.24 m"
+    ],
+    "answer": 3,
+    "solution": "從一角到相對角需要跨過兩個正交的邊長，平面對角長按平方和開根號，也就是三公尺乘根號二。得到約四點二四公尺；同一個交線若在真三維拱面上是曲線，它沿面的長度並不等於題目所問的平面投影長。",
+    "explanation": "從一角到相對角需要跨過兩個正交的邊長，平面對角長按平方和開根號，也就是三公尺乘根號二。得到約四點二四公尺；同一個交線若在真三維拱面上是曲線，它沿面的長度並不等於題目所問的平面投影長。",
+    "optionExplanations": [
+      "只有整條對角線的一半",
+      "這只是相鄰角之間的一條邊",
+      "把兩邊當成同一直線相加",
+      "正確：正交邊長用畢氏定理得到平面對角長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3997",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3997,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜空間幾何及支承",
+    "question": "假想交叉拱頂平面四角的水平反力採同一坐標，x 向依序 +4、−4、+7、−7 kN；其餘量未知。何種結論由所給資料可直接成立？",
+    "options": [
+      "四角 x 向合力為 3 kN，由兩較大值直接相減",
+      "四角合力零，故關於任何軸的所有矩均已為零",
+      "四角 x 向合力為 22 kN，方向均正",
+      "四角 x 向合力為零，但合矩仍需反力作用位置"
+    ],
+    "answer": 3,
+    "solution": "四角的正負 x 向力量相加為零。力矩還取決於作用線到參考位置的垂距，力相消不能提供所需的空間資訊。報告能以這組數支持該方向的力量總和，至於整個三維平衡以及關於任一坐標軸的矩，仍應有位置及其他分量。",
+    "explanation": "四角的正負 x 向力量相加為零。力矩還取決於作用線到參考位置的垂距，力相消不能提供所需的空間資訊。報告能以這組數支持該方向的力量總和，至於整個三維平衡以及關於任一坐標軸的矩，仍應有位置及其他分量。",
+    "optionExplanations": [
+      "漏掉其餘成對反向的平衡量",
+      "合力為零的力組仍可能形成力偶",
+      "將帶號力量改以幅值加總",
+      "正確：區別一維力量總和與三維取矩資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3998",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3998,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜空間幾何及支承",
+    "question": "交叉拱頂的縮尺平面模型中，某條對角量測線的兩端在投影平面的座標差為 x=3 m、y=4 m。若量到新的平面相對位移有 x=+2 mm、y=+1 mm，小變位下沿原測線投影為何？",
+    "options": [
+      "+2.0 mm",
+      "+0.4 mm",
+      "+2.2 mm",
+      "+3.0 mm"
+    ],
+    "answer": 0,
+    "solution": "原測線長為五公尺，對全局兩軸的一對方向係數為零點六、零點八。沿原測線的位移分量應逐項相乘再合計，二乘零點六得一點二，一乘零點八得零點八，共正兩毫米。這一投影不是觀測向量本身的歐氏長。",
+    "explanation": "原測線長為五公尺，對全局兩軸的一對方向係數為零點六、零點八。沿原測線的位移分量應逐項相乘再合計，二乘零點六得一點二，一乘零點八得零點八，共正兩毫米。這一投影不是觀測向量本身的歐氏長。",
+    "optionExplanations": [
+      "正確：兩軸各用原測線的方向比作權重",
+      "把同方向作出的兩個投影分量誤算為相減",
+      "這接近原變位向量的全長，不是投影",
+      "將直角坐標分量直接相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3999",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3999,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜空間幾何及支承",
+    "question": "交叉拱頂是兩道曲面交會的空間構形。若報告只展示沿單一對稱剖面的讀值，是否能直接聲稱已量得相鄰方向上所有變形？",
+    "options": [
+      "能；兩曲面相交後，所有測點等同一條線",
+      "不能；因此保留的剖面資料全部不具有價值",
+      "不能；剖面數據不能取代其他方向的空間觀測",
+      "能；同一灰縫方向已決定每點位移完全相同"
+    ],
+    "answer": 2,
+    "solution": "空間構造可在不同剖面和方向上呈現不同變形，而且交線附近與單一曲面區域的量測意義也可能不同。剖面讀值仍可用於它本來的觀測位置，但不足以單獨重建未測方向。欲聲稱有空間分布時需更多觀測或清楚標明模型推估。",
+    "explanation": "空間構造可在不同剖面和方向上呈現不同變形，而且交線附近與單一曲面區域的量測意義也可能不同。剖面讀值仍可用於它本來的觀測位置，但不足以單獨重建未測方向。欲聲稱有空間分布時需更多觀測或清楚標明模型推估。",
+    "optionExplanations": [
+      "交會不會讓不同位置合併成同點",
+      "某一路徑資料仍可回答對應剖面問題",
+      "正確：確定已量測的剖面並區分未觀測的方向",
+      "材料或灰縫方向不唯一決定每點位移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4000",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4000,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜空間幾何及支承",
+    "question": "假想交叉拱頂投影四角坐標為（0,0）、（4,0）、（4,3）、（0,3）m。若只在平面圖上以兩條對角線交點定位中央標記，這個點的坐標為何？",
+    "options": [
+      "（4,1.5）m",
+      "（2,3）m",
+      "（3,2）m",
+      "（2,1.5）m"
+    ],
+    "answer": 3,
+    "solution": "兩條矩形對角線在彼此一半的位置相交。取一對對角端點的平均，橫向由零和四得二，另一向由零和三得一點五。此作法只定位投影平面的中央標記，未給曲面中央標點高程，也不能直接算沿拱面到它的長度。",
+    "explanation": "兩條矩形對角線在彼此一半的位置相交。取一對對角端點的平均，橫向由零和四得二，另一向由零和三得一點五。此作法只定位投影平面的中央標記，未給曲面中央標點高程，也不能直接算沿拱面到它的長度。",
+    "optionExplanations": [
+      "橫軸仍在右邊，沒有取中點",
+      "只對橫軸取中點，另一軸仍在上邊",
+      "兩軸範圍和幾何定位不相符",
+      "正確：兩條對角線的平面中點為同一坐標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4001",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4001,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜空間幾何及支承",
+    "question": "假想兩個不同跨距交叉拱頂模型甲、乙，投影跨度分別 2、3 m，對稱拱高分別 0.6、0.9 m。若只比較拱高對跨度比例，這個結果如何解讀？",
+    "options": [
+      "甲比例 0.20、乙比例 0.30，因此乙較大",
+      "兩者均 3.33，因此所有測點形狀相等",
+      "兩者同為 0.30，但不代表支承與重量已等同",
+      "兩者同為 0.30，足證任一試驗下所有力皆相同"
+    ],
+    "answer": 2,
+    "solution": "計算無因次的高度比例需將各自拱高除自己跨度，零點六除二與零點九除三都是零點三。這個數很適合描述模型幾何相似的其中一項，但不能據它一項推出材料重量、曲面的所有細節或支承會同樣限制各自由度。",
+    "explanation": "計算無因次的高度比例需將各自拱高除自己跨度，零點六除二與零點九除三都是零點三。這個數很適合描述模型幾何相似的其中一項，但不能據它一項推出材料重量、曲面的所有細節或支承會同樣限制各自由度。",
+    "optionExplanations": [
+      "甲並未用自己的跨度正確求比",
+      "這是倒過來的跨度除高度，且後論不成立",
+      "正確：正規化幾何比相同，其他條件仍要獨立核實",
+      "單一幾何比例不足以擔保全部力學相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4002",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4002,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜空間幾何及支承",
+    "question": "同一交叉拱頂模型的平面形狀很規整，試驗報告卻分別標兩對支承。為什麼不應只因平面對稱就取消支承分組？",
+    "options": [
+      "所有方形構造的支承一定任意互換",
+      "若仍需標兩組就說明平面根本不是方形",
+      "平面形狀會直接決定兩對支承測值完全相同",
+      "材料形狀的對稱並不保證支承自由度及量測也對稱"
+    ],
+    "answer": 3,
+    "solution": "幾何對稱只控制形狀反射後是否相合，支承是否容許平移與轉動則是另一個邊界條件。研究若刻意採兩對不同支承，平面圖仍可保持同形。應分開保留相關支承位置、自由度與所配對的觀測，不依外形直接刪除條件。",
+    "explanation": "幾何對稱只控制形狀反射後是否相合，支承是否容許平移與轉動則是另一個邊界條件。研究若刻意採兩對不同支承，平面圖仍可保持同形。應分開保留相關支承位置、自由度與所配對的觀測，不依外形直接刪除條件。",
+    "optionExplanations": [
+      "同形不能決定每個支承的限制模式",
+      "形狀與邊界分組並不互斥",
+      "對稱外輪廓未必帶來對稱受力",
+      "正確：邊界及幾何是各自應確認的模型要素"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4003",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4003,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜相對位移與分布",
+    "question": "交叉拱頂在臺架位移記錄中，同一時刻支承 +2 mm、拱頂 +5 mm，皆對實驗室同向基準。所求拱頂相對支承的讀值為何？",
+    "options": [
+      "−3 mm",
+      "+3 mm",
+      "+5 mm",
+      "+7 mm"
+    ],
+    "answer": 1,
+    "solution": "同一世界坐標下，拱頂相對支承的位移要以拱頂讀值減支承讀值。正五扣正二是正三毫米。若只報拱頂對地面，會把兩者的共同偏移也留在數據內。其運動模式或其他部位的位置仍需額外標點支持。",
+    "explanation": "同一世界坐標下，拱頂相對支承的位移要以拱頂讀值減支承讀值。正五扣正二是正三毫米。若只報拱頂對地面，會把兩者的共同偏移也留在數據內。其運動模式或其他部位的位置仍需額外標點支持。",
+    "optionExplanations": [
+      "將「拱頂相對支承」的次序顛倒",
+      "正確：取所指定兩個實測位置的有號差",
+      "只使用絕對拱頂讀值，未進行相對換算",
+      "把共有動作加進了結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4004",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4004,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜相對位移與分布",
+    "question": "假想交叉拱頂的新版影像將同一標記整體放大兩倍，校正時每像素對應長度由 0.5 降為 0.25 mm。標記的兩軸像素位移由（6,8）變為（12,16）。實體向量是否改變？",
+    "options": [
+      "減為原一半，因每像素長度減半",
+      "改成（6,8）mm，因新像素值可直接當毫米",
+      "未改變，仍為（3,4）mm",
+      "增為原兩倍，因像素位移增加一倍"
+    ],
+    "answer": 2,
+    "solution": "攝影像素的變化不能脫離影像比例尺獨立解讀。原先六及八各乘零點五毫米每像素為三及四；新版十二和十六各乘零點二五仍是三及四。因為像素數加倍、單位像素的長度減半，同一物理移動可在兩份影像中有不同的像素位移。",
+    "explanation": "攝影像素的變化不能脫離影像比例尺獨立解讀。原先六及八各乘零點五毫米每像素為三及四；新版十二和十六各乘零點二五仍是三及四。因為像素數加倍、單位像素的長度減半，同一物理移動可在兩份影像中有不同的像素位移。",
+    "optionExplanations": [
+      "尺寸換算需把像素和比例尺共同計入",
+      "像素不等於毫米，仍需校正",
+      "正確：對各影像採其自身比例尺後，相應分量相同",
+      "漏用後影像每像素的長度降低"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4005",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4005,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜相對位移與分布",
+    "question": "同一交叉拱頂的四個同步位移標記，兩對對邊各自平均為 +1.2、−0.8 mm。若只求這兩個等權區域共同平均值，何者？",
+    "options": [
+      "+2.0 mm",
+      "+0.2 mm",
+      "+1.0 mm",
+      "−0.2 mm"
+    ],
+    "answer": 1,
+    "solution": "兩區讀值依題等權且共用正方向，因此應將帶符號的兩個平均再取算術平均。正一點二與負零點八相加剩正零點四，除二為正零點二毫米。若先取絕對值會失去相對正向的共同量，但區與區的差仍可另行保存。",
+    "explanation": "兩區讀值依題等權且共用正方向，因此應將帶符號的兩個平均再取算術平均。正一點二與負零點八相加剩正零點四，除二為正零點二毫米。若先取絕對值會失去相對正向的共同量，但區與區的差仍可另行保存。",
+    "optionExplanations": [
+      "算出兩區讀值的差，而非共通平均",
+      "正確：沿同軸保留正負並作等權平均",
+      "把兩區先取絕對值，方向資訊丟失",
+      "倒置了所報的移動正方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4006",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4006,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜相對位移與分布",
+    "question": "交叉拱頂臺架的平面一側有對稱標記，但另一側的兩標記沒成功同步。欲報同一時刻的左右相對位移，何項合宜？",
+    "options": [
+      "只要幅度接近就算同一時刻的原始資料",
+      "標清可配對的時刻，不把未同步的一側當成同步測量",
+      "把較晚的值改成較早便可得到原始同步資料",
+      "有相同測點名稱便可直接混合兩個時間讀值"
+    ],
+    "answer": 1,
+    "solution": "結構隨輸入運動而隨時間變化，兩點相對位移的定義需要在同一時刻、同一坐標取得各自讀值。若時鐘或插值修正有證據，應另外標示修正方式；若無法對齊，不能把未同步資料當成彼此可直接相減的原始資料。",
+    "explanation": "結構隨輸入運動而隨時間變化，兩點相對位移的定義需要在同一時刻、同一坐標取得各自讀值。若時鐘或插值修正有證據，應另外標示修正方式；若無法對齊，不能把未同步資料當成彼此可直接相減的原始資料。",
+    "optionExplanations": [
+      "幅度相近未證明是同一階段",
+      "正確：時間軸與空間方向皆需對應才可取差",
+      "任意改時間標籤不會恢復原始同步",
+      "測點名稱不提供同步性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4007",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4007,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜相對位移與分布",
+    "question": "假想交叉拱頂觀測線上有三點 x=0、1、2 m，位移為 0、−1.0、0 mm，兩端以直連線作基準。這三筆資料能支持什麼？",
+    "options": [
+      "中點相對兩端線偏 −1 mm，不能唯一描繪全線曲率",
+      "三筆已經足以完全重建三維曲面的所有變形",
+      "三筆平均非零就證明整條線等量下移",
+      "兩端值零代表中間任一點都不動"
+    ],
+    "answer": 0,
+    "solution": "兩端同為零，所以連線對正中點的基準也是零，當下中點偏移負一毫米。離散的三筆資料沒有給出其間每個位置的實際變化，若要對完整曲線或曲面反推，還要有模型假設、補插方式或更多點位量測。",
+    "explanation": "兩端同為零，所以連線對正中點的基準也是零，當下中點偏移負一毫米。離散的三筆資料沒有給出其間每個位置的實際變化，若要對完整曲線或曲面反推，還要有模型假設、補插方式或更多點位量測。",
+    "optionExplanations": [
+      "正確：可確定指定中點相對基準的讀值，範圍有限",
+      "三筆一維數據不能唯一確定三維場",
+      "中點和兩端讀值已明顯不同",
+      "端點固定時中部仍可能變形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4008",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4008,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜相對位移與分布",
+    "question": "同一組假想拱頂小實驗在三個同步時刻記拱頂絕對位移為 +1.2、+1.2、+1.2 mm；四角平均基準同時讀 +0.2、+0.5、+1.2 mm。拱頂相對該基準的三個值為何？",
+    "options": [
+      "+1.4、+1.7、+2.4 mm",
+      "三筆皆 +1.2 mm",
+      "+1.0、+0.7、0.0 mm",
+      "+0.2、+0.5、+1.2 mm"
+    ],
+    "answer": 2,
+    "solution": "每個時刻的拱頂對地面值即使相同，相對量仍需要當時的參考位置，應逐筆扣該時刻四角基準的有號位置。三次差依序是一、零點七及零毫米。若基準自己改變，絕對讀值不變不會保證相對讀值不變。",
+    "explanation": "每個時刻的拱頂對地面值即使相同，相對量仍需要當時的參考位置，應逐筆扣該時刻四角基準的有號位置。三次差依序是一、零點七及零毫米。若基準自己改變，絕對讀值不變不會保證相對讀值不變。",
+    "optionExplanations": [
+      "將對地位置套同向加總而不是相對量",
+      "只報拱頂絕對值並沒計基準",
+      "正確：每個時點都用其同步的基準做差",
+      "只報基準本身的位移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4009",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4009,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜相對位移與分布",
+    "question": "在比較交叉拱頂模型的兩片空間影像時，一張採固定相機，一張採動平台相機。若不先轉換座標，主要問題為何？",
+    "options": [
+      "把截圖轉成黑白即可恢復位移方向",
+      "可能把相機參考運動當成拱頂實際位移",
+      "兩份錄影都是影像，本來就不須建立共同軸",
+      "兩種相機只要像素數同，就不會有參考不一致"
+    ],
+    "answer": 1,
+    "solution": "影像提供的是標記相對攝影系統的坐標，攝影基準若跟平台一起移動，讀值還會含有這個基準的變化。比較前應校正並說明相對哪個座標量得，或在共同基準下重新表達。不然影像點的移動未必等同真實構件的移動。",
+    "explanation": "影像提供的是標記相對攝影系統的坐標，攝影基準若跟平台一起移動，讀值還會含有這個基準的變化。比較前應校正並說明相對哪個座標量得，或在共同基準下重新表達。不然影像點的移動未必等同真實構件的移動。",
+    "optionExplanations": [
+      "配色變更不會提供相機運動資料",
+      "正確：觀測值與世界坐標須有可追溯轉換",
+      "應統一軸與參考後再做數量比較",
+      "像素解析度不決定基準位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4010",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4010,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜相對位移與分布",
+    "question": "假想交叉拱頂同一時間 x 向位移讀值為 +1.5 mm、y 向為 −2.0 mm。資料表重定義 y 的正向，使其與舊 y 反向。哪個寫法合理？",
+    "options": [
+      "改成 x=+1.5、y=+2.0 mm，實際運動不改",
+      "改成 x=−1.5、y=+2.0 mm，兩軸皆反向",
+      "改成 x=+2.0、y=+1.5 mm，兩軸交換",
+      "維持兩筆原號，因座標重定不影響數字"
+    ],
+    "answer": 0,
+    "solution": "題意只換一個坐標軸的正向，既沒有交換軸，也沒有旋轉試驗模型，因此原先位移在那條軸上的數字要反號。另一軸記號依舊。這項純坐標變換不改變構件的物理移動方向，而是使已量到的移動以另一種正負定義表達。",
+    "explanation": "題意只換一個坐標軸的正向，既沒有交換軸，也沒有旋轉試驗模型，因此原先位移在那條軸上的數字要反號。另一軸記號依舊。這項純坐標變換不改變構件的物理移動方向，而是使已量到的移動以另一種正負定義表達。",
+    "optionExplanations": [
+      "正確：只變更所指定軸的分量記號",
+      "把未指定變更的 x 也改了",
+      "方向反轉不等於將兩物理軸互換",
+      "實際運動不變，數字可因正向不同而變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4011",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4011,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜縮尺、盲預測與證據",
+    "question": "交叉拱頂的假想盲測表預先提交甲模型資料估計拱頂讀值 3.2 mm，試後才量得 3.6 mm。以實測作分母，甲模型約低估多少？",
+    "options": [
+      "88.9%",
+      "0.4%",
+      "11.1%",
+      "12.5%"
+    ],
+    "answer": 2,
+    "solution": "先用實測三點六減預估三點二，差為零點四毫米，方向是模型比所測小。以實測為分母則為零點四除三點六約百分之十一點一。若改成預估作分母才得到百分之十二點五，依題意不能將兩個基準交替使用。",
+    "explanation": "先用實測三點六減預估三點二，差為零點四毫米，方向是模型比所測小。以實測為分母則為零點四除三點六約百分之十一點一。若改成預估作分母才得到百分之十二點五，依題意不能將兩個基準交替使用。",
+    "optionExplanations": [
+      "這是模型預估本身占實測的比例",
+      "零點四是長度差，不能裸改百分比",
+      "正確：依實測分母計算且保留低估方向",
+      "此比例以模型數字作分母"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4012",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4012,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜縮尺、盲預測與證據",
+    "question": "某交叉拱頂研究一組在試驗前即封存預測，另一組看到結果後才把模型調至與實測吻合。評估時如何稱呼較準確？",
+    "options": [
+      "分開標示事前預測與試後校準，不混為同一證據",
+      "只要模型名稱相同，便不必交代日期先後",
+      "兩組都應稱為完全未知實測的盲驗",
+      "後者與結果吻合，故兩組過程一定相同"
+    ],
+    "answer": 0,
+    "solution": "在試驗前提交的預測未曾使用即將取得的量測結果，而試後調整已利用觀測來修正參數。兩種結果都能提供資訊，但證據用途不同。報告須留存提交時點、變更內容及資料使用情形，不應把已調過的模型稱為獨立盲測。",
+    "explanation": "在試驗前提交的預測未曾使用即將取得的量測結果，而試後調整已利用觀測來修正參數。兩種結果都能提供資訊，但證據用途不同。報告須留存提交時點、變更內容及資料使用情形，不應把已調過的模型稱為獨立盲測。",
+    "optionExplanations": [
+      "正確：明確區分是否先看過相應實測資料",
+      "日期順序關乎資料使用範圍",
+      "後者已經看過量測，不屬同一定義",
+      "結果一致不代表校準流程一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4013",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4013,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜縮尺、盲預測與證據",
+    "question": "一個假想拱頂臺架研究以 1:5 縮尺表示原型。某對應對角投影距在模型上為 0.70 m；只做長度回換，原型約多少？",
+    "options": [
+      "0.70 m",
+      "0.14 m",
+      "17.50 m",
+      "3.50 m"
+    ],
+    "answer": 3,
+    "solution": "縮尺一比五說明模型長度是同一物理方向原型的五分之一。按這一線性量換回，零點七乘五就是三點五公尺。這個長度換算不會同時給出頻率、質量、作用力或材料剛度的縮尺規則，這些需要其餘相似條件。",
+    "explanation": "縮尺一比五說明模型長度是同一物理方向原型的五分之一。按這一線性量換回，零點七乘五就是三點五公尺。這個長度換算不會同時給出頻率、質量、作用力或材料剛度的縮尺規則，這些需要其餘相似條件。",
+    "optionExplanations": [
+      "沒有使用題給縮尺",
+      "顛倒由模型回原型的比例方向",
+      "把面積的平方倍率誤用在線性長度",
+      "正確：線性比例需乘原型的尺度因子五"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4014",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4014,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜縮尺、盲預測與證據",
+    "question": "假想兩個交叉拱頂模型的預測點，各相對實測的有號殘差依序：甲 −0.3、+0.3、+0.3 mm，乙 +0.1、+0.2、+0.1 mm。若只評分「各點絕對殘差加總」，哪一模型的預測較貼近實測？",
+    "options": [
+      "甲 0.3 mm，優於乙的 0.4 mm",
+      "乙 0.4 mm，優於甲的 0.9 mm",
+      "甲 0.9 mm，數字更大故較優",
+      "甲乙皆 0.4 mm"
+    ],
+    "answer": 1,
+    "solution": "每個位置的誤差先取絕對大小，以免模型有一點偏大、另一點偏小就相互抵銷。甲為三個零點三相加得到零點九；乙加成零點四，這個指定指標較小。只報這三點的誤差摘要，並不代替所有載入時刻的完整對照。",
+    "explanation": "每個位置的誤差先取絕對大小，以免模型有一點偏大、另一點偏小就相互抵銷。甲為三個零點三相加得到零點九；乙加成零點四，這個指定指標較小。只報這三點的誤差摘要，並不代替所有載入時刻的完整對照。",
+    "optionExplanations": [
+      "用帶符號的加總使甲的資料抵銷",
+      "正確：按各點的絕對殘差比較，總量越小越接近",
+      "誤差指標不是越大越吻合",
+      "甲三個點各為零點三的大小"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4015",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4015,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜縮尺、盲預測與證據",
+    "question": "交叉拱頂研究同時發布臺架實測與數值模擬圖。圖上未實測的某一區只有數值顏色，適當的標籤是？",
+    "options": [
+      "該區沒有實測，因此所有模型資料都必須刪除",
+      "顏色顯示有變位，所以可寫成實驗相機的直接量測",
+      "標示模型推估，區分同測點經驗證的觀測和未測區",
+      "只要實驗有錄影，未測點數字也就是直接觀測"
+    ],
+    "answer": 2,
+    "solution": "數值影像顯示的是建模者依幾何、材性與邊界條件估的某個反應。若同位置缺乏相應量測，就不能聲稱顏色圖已被直接測得。這不否定模型可在那些區域提出估計，但其用途、證據和具體不確定性應分開陳列。",
+    "explanation": "數值影像顯示的是建模者依幾何、材性與邊界條件估的某個反應。若同位置缺乏相應量測，就不能聲稱顏色圖已被直接測得。這不否定模型可在那些區域提出估計，但其用途、證據和具體不確定性應分開陳列。",
+    "optionExplanations": [
+      "仍可使用經妥善標記的模型資訊",
+      "模型顏色不是相機原始測點",
+      "正確：明確注明資料由哪一方式取得",
+      "有錄影不代表任何區域都量得數值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4016",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4016,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜縮尺、盲預測與證據",
+    "question": "假想交叉拱頂的平面模型採兩對不同支承。一個對照實驗只更換某一組的平移邊界，另一則同時更換支承及載入。哪個較適合探問「邊界的個別影響」？",
+    "options": [
+      "兩組只要外觀相似就會支持同一因果",
+      "同時改動支承與施力能更確定只是哪一項作用",
+      "不記錄其他條件也可以先將全部差異歸給邊界",
+      "在其他條件可比時，只有支承變更的組別更直接"
+    ],
+    "answer": 3,
+    "solution": "比較單一因素通常需要讓其餘條件保持可追溯且盡量相同，才不會把載入不同造成的變形混進支承影響。兩種更換都作用的試驗仍可描述觀察，但沒有額外對照，不能唯一分離哪一個因素造成了全部差值。",
+    "explanation": "比較單一因素通常需要讓其餘條件保持可追溯且盡量相同，才不會把載入不同造成的變形混進支承影響。兩種更換都作用的試驗仍可描述觀察，但沒有額外對照，不能唯一分離哪一個因素造成了全部差值。",
+    "optionExplanations": [
+      "外觀不能說明各接觸或載入力是否相同",
+      "同時更換反而引入不同原因",
+      "已知或未知其他條件都應明確紀錄",
+      "正確：只換一因素時較能隔離該因素"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4017",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4017,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜縮尺、盲預測與證據",
+    "question": "假想縮尺模型與原型在不同尺寸下各錄對稱方向峰位移：模型跨距 0.8 m 位移 2 mm；原型跨距 4.0 m 位移 12 mm。若比較各自位移除跨距，兩者依序為何？",
+    "options": [
+      "0.25%、0.30%",
+      "2.50%、3.00%",
+      "0.20%、0.12%",
+      "0.30%、0.25%"
+    ],
+    "answer": 0,
+    "solution": "把跨距用毫米表示，模型是兩毫米除以八百毫米，為百分之零點二五；原型是十二除四千，為百分之零點三零。若只說位移從二到十二就忘了長度也在變。無因次比較仍只能描述本題比例，不證明兩模型所有條件滿足相似尺度。",
+    "explanation": "把跨距用毫米表示，模型是兩毫米除以八百毫米，為百分之零點二五；原型是十二除四千，為百分之零點三零。若只說位移從二到十二就忘了長度也在變。無因次比較仍只能描述本題比例，不證明兩模型所有條件滿足相似尺度。",
+    "optionExplanations": [
+      "正確：兩個量各用自己跨距並統一單位求比",
+      "兩者均多了一個十倍",
+      "把兩個絕對位移按不明分母換寫",
+      "將兩組資料的對應結果顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4018",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4018,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體交叉拱頂量測與比對｜縮尺、盲預測與證據",
+    "question": "研究某類交叉拱頂時看見兩份試驗都用了「足尺」。是否可因此認定兩研究具有相同材料與支承？",
+    "options": [
+      "不可；足尺只指出尺度，仍需核對其餘條件",
+      "可以；模型不是縮尺就具有相同支承",
+      "可以；只要尺寸接近就可不確認材性",
+      "不可；所以任何足尺資料均不能直接引用"
+    ],
+    "answer": 0,
+    "solution": "足尺描述試件相對原型的幾何尺寸等級，不會替研究者決定材料性質、支承自由度、量測方式及載入狀態。即使兩試件都有足尺標籤，也只是一項比較條件。可以引用各自的原始結果，但應保留適用範圍及其他條件差別。",
+    "explanation": "足尺描述試件相對原型的幾何尺寸等級，不會替研究者決定材料性質、支承自由度、量測方式及載入狀態。即使兩試件都有足尺標籤，也只是一項比較條件。可以引用各自的原始結果，但應保留適用範圍及其他條件差別。",
+    "optionExplanations": [
+      "正確：尺度以外的材料及邊界條件仍須確認",
+      "是否足尺與支承能否移動無必然關係",
+      "外形接近不等於材性或試驗設定一致",
+      "不同研究仍可引用，只不能不加註條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bianchini 等大學典藏作者原始試驗：足尺砌體交叉拱頂振動臺研究",
+        "url": "https://unige.iris.cineca.it/handle/11567/1164336"
+      },
+      {
+        "title": "ETH Zurich SERA 原始實驗報告目錄：砌體交叉拱頂縮尺與足尺計畫",
+        "url": "https://www.sera.ethz.ch/en/technical-reports/access-to-research-infrastructure/index.html"
+      },
+      {
+        "title": "Napoli Federico II 典藏：交叉拱盲預測、試後估計與試驗之比較",
+        "url": "https://www.iris.unina.it/handle/11588/988980"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
