@@ -3858,5 +3858,3881 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4832",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4832,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：夾口與填芯分工",
+    "question": "承商收到現場張布牆的型材、填芯與布料，卻把布只蓋在填芯上就報告三件裝妥。若採 FabriTRAK，哪項需另驗？",
+    "options": [
+      "將型材當整面填芯，布可直接放在其上交付",
+      "填芯輪廓正確便視為布緣已被機構固定",
+      "驗布邊確實進入夾布口",
+      "只要布鋪過填芯中央，即可略去周邊夾口"
+    ],
+    "answer": 2,
+    "solution": "原廠將型材、填芯及表面布當作三種分工部件，布緣要被特定的夾口收住。面布僅罩住底材時，不能證明邊已固定或張力保持。驗收應分別看到填芯到位和面布如何收頭，不把某一項材料在場當成另外兩項工序也已做好。",
+    "explanation": "原廠將型材、填芯及表面布當作三種分工部件，布緣要被特定的夾口收住。面布僅罩住底材時，不能證明邊已固定或張力保持。驗收應分別看到填芯到位和面布如何收頭，不把某一項材料在場當成另外兩項工序也已做好。",
+    "optionExplanations": [
+      "張布型材與填芯不同，不能互換",
+      "只看到下部材料形狀不能檢查上面的布口",
+      "正確：能檢驗布緣的真正固定介面",
+      "布在中央接觸填芯並未受夾"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FabriTRAK 現場張布三層系統",
+        "url": "https://www.fabritrak.com/products/fabritrak-system"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4833",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4833,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：外端和中縫位置",
+    "question": "整面 Novawall 有一個單端終止，也有上下兩段布面相接的中縫。工班拿同一個單側收口剖面套兩處。如何審查？",
+    "options": [
+      "兩者都沿單外邊施工，不需看中縫有多少布邊",
+      "中縫放單側端邊即可，另一布邊留自由",
+      "兩處可依同一材料厚直接認定接口一致",
+      "端邊查 edge，兩面相接查 midwall 的核准截面"
+    ],
+    "answer": 3,
+    "solution": "原廠詳圖將周邊及雙布幅相遇的中縫分開畫，反映兩個位置的布緣走向不相同。中縫有兩個鄰面需要依其設計收束，不能因端邊與中縫出面深相近就把截面視為等同。核准圖要對到真正布幅進入的方向，才可確認接縫功能。",
+    "explanation": "原廠詳圖將周邊及雙布幅相遇的中縫分開畫，反映兩個位置的布緣走向不相同。中縫有兩個鄰面需要依其設計收束，不能因端邊與中縫出面深相近就把截面視為等同。核准圖要對到真正布幅進入的方向，才可確認接縫功能。",
+    "optionExplanations": [
+      "一張端邊截面不能證明能收兩面",
+      "自由邊沒有依中縫圖收住",
+      "厚度一項不能反映各個夾口方向",
+      "正確：依相鄰布幅數量和原廠截面分別核對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall 無滾邊方形截面",
+        "url": "https://novawall.com/wp-content/uploads/1in-Weltless-and-Concealed-Square-Edge-Details.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4834",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4834,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：中縫尺寸累計",
+    "question": "案採 Novawall 半吋中縫凹槽，三片完成可見布面各 580 mm，中間兩道凹槽各 1/2 in，外端不另計。題設 1 in=25.4 mm，正視總寬多少？",
+    "options": [
+      "1765.4 mm",
+      "1778.1 mm",
+      "1740 mm",
+      "1752.7 mm"
+    ],
+    "answer": 0,
+    "solution": "三個布面合計一千七百四十毫米；相鄰三片只有兩道內中縫，每道半吋等於十二點七毫米。兩槽合計二十五點四，總正視占寬一千七百六十五點四毫米。只有題目明示外端不另計時才可作此加總，不可把一吋厚度當成每一道可見槽寬。",
+    "explanation": "三個布面合計一千七百四十毫米；相鄰三片只有兩道內中縫，每道半吋等於十二點七毫米。兩槽合計二十五點四，總正視占寬一千七百六十五點四毫米。只有題目明示外端不另計時才可作此加總，不可把一吋厚度當成每一道可見槽寬。",
+    "optionExplanations": [
+      "正確：加足兩道而非三道的可見中縫",
+      "將布片數誤認成三道中縫",
+      "沒加入任何凹槽的尺寸",
+      "只計一條凹槽"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall 1 吋系列半吋中縫凹槽",
+        "url": "https://novawall.com/detail/1-square-edge-with-%C2%BD-reveal-midwall/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4835",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4835,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：有無滾邊的樣板",
+    "question": "工程已核准 StretchWall FastWrap，圖要求完成後不露嵌條式中線。查樣時有人出示有清楚外露凹槽的別型面作為等同。適當審查為何？",
+    "options": [
+      "把外露槽填成同色即可保證工法等同",
+      "有外露凹槽可視為無凹槽，因同樣使用布",
+      "布色與封樣相同即可不管邊界外觀",
+      "核對無滾邊無露槽，另審剖面變更"
+    ],
+    "answer": 3,
+    "solution": "FastWrap 的產品資料在外觀上明列沒有可見滾邊或凹槽，不能以其他樣件也使用張布就放行。不論工程是否接受改為露槽，須先把完工界面及可視線條差異說清並依核准樣確認。用同一布色不能抹掉剖面和接線的明確差別。",
+    "explanation": "FastWrap 的產品資料在外觀上明列沒有可見滾邊或凹槽，不能以其他樣件也使用張布就放行。不論工程是否接受改為露槽，須先把完工界面及可視線條差異說清並依核准樣確認。用同一布色不能抹掉剖面和接線的明確差別。",
+    "optionExplanations": [
+      "隨意填槽未獲得另一系統等效證據",
+      "清楚露槽和不露槽不是同一效果",
+      "同色也可能有不同邊部剖面",
+      "正確：直接以原廠可見界面核對要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "StretchWall FastWrap 兩點扣合",
+        "url": "https://www.stretchwall.com/fastwrap"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4836",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4836,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：外緣包色或露塑料",
+    "question": "Novawall 一吋 Classic Edge 資料允許外緣用同面布、對比布包覆或保留指定塑料表面，專案明選對比布包邊。送貨只有同面布和裸黑框，可否直接驗成相同？",
+    "options": [
+      "可以，原廠可選多款表示工程所有選項任一可交",
+      "不能，核准的對比包邊另列色樣和實際包覆",
+      "可以，有黑框就必然是對比布已包覆",
+      "只看中心布色，外緣材況不影響核收"
+    ],
+    "answer": 1,
+    "solution": "原廠列的是可設計的多種做法，不是已選定一種後可任意代換。裸的黑色型材仍與用指定對比布包覆的邊不同，完工樣板應分開標示面布和邊布。即使兩者顏色對比相似，材質、接合和織紋外觀也不一定符合已核准做法。",
+    "explanation": "原廠列的是可設計的多種做法，不是已選定一種後可任意代換。裸的黑色型材仍與用指定對比布包覆的邊不同，完工樣板應分開標示面布和邊布。即使兩者顏色對比相似，材質、接合和織紋外觀也不一定符合已核准做法。",
+    "optionExplanations": [
+      "可供選擇不代表可不經審查換用",
+      "正確：兼顧已批准的選項及實際收邊",
+      "裸框看起來對比不等於有包布",
+      "中心布色不會證明端邊做法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall 1 吋方邊／經典端邊",
+        "url": "https://novawall.com/detail/1-square-with-classic-edge-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4837",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4837,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：深度由何處建立",
+    "question": "Novawall 多厚度牆的核准詳圖為指定型材固定在襯架上。工班想只換一條外觀一樣的超深型材，取消原有襯架。該怎麼判？",
+    "options": [
+      "重核襯架及固定，不以總厚代替",
+      "填芯厚度可以替代圖上任一型材固定界面",
+      "只要完工面投影相同，所有襯架都可略去",
+      "外觀看相同即可認定新型材承諾代替襯架"
+    ],
+    "answer": 0,
+    "solution": "原廠的典型多深度剖面在襯架上裝配指定深度的型材，其厚度來自多個有效部位，而非一個任意加深的外框。若提出另型，應比較真實接合及完成面，不用總厚便自動取消襯架。此查驗也不是由飾面幾何推定有支撐特定物體的資格。",
+    "explanation": "原廠的典型多深度剖面在襯架上裝配指定深度的型材，其厚度來自多個有效部位，而非一個任意加深的外框。若提出另型，應比較真實接合及完成面，不用總厚便自動取消襯架。此查驗也不是由飾面幾何推定有支撐特定物體的資格。",
+    "optionExplanations": [
+      "正確：能辨別外輪廓相同但接合層次不同",
+      "填芯不等同沿邊固定介面",
+      "投影不提供固定位置證據",
+      "外觀接近不足以修改核准剖面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall 多英吋厚度與襯架式詳圖",
+        "url": "https://novawall.com/detail/typical-multi-inch-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4838",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4838,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：開啟扣合的實測部位",
+    "question": "FastWrap 現場樣布邊塞進可見輪廓但只有一個夾扣被確實關上，廠商資料列兩點式扣合。驗收要記什麼？",
+    "options": [
+      "把未合處藏在填芯下就可當作系統齊全",
+      "分別檢查兩處扣合與布緣夾持",
+      "若沒有外露滾邊，內夾扣是否閉合可略過",
+      "一點有扣即可寫整件完全符合兩點式工序"
+    ],
+    "answer": 1,
+    "solution": "此款把兩點式扣合與張布保持列為明確特性，布邊看似已被遮住與扣件實際就位是不同狀態。應在可看查的時候驗兩處配合和布料附著的適切性，未完成不應靠外觀遮蔽宣告。後續仍依正式樣板核對布面，不推論任何其他性能。",
+    "explanation": "此款把兩點式扣合與張布保持列為明確特性，布邊看似已被遮住與扣件實際就位是不同狀態。應在可看查的時候驗兩處配合和布料附著的適切性，未完成不應靠外觀遮蔽宣告。後續仍依正式樣板核對布面，不推論任何其他性能。",
+    "optionExplanations": [
+      "遮蔽無法使未合處重新扣好",
+      "正確：兩個扣點均驗實際狀態",
+      "無滾邊是外觀並非內件證據",
+      "單點閉合不能代表雙點同時完成"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "StretchWall FastWrap 兩點扣合",
+        "url": "https://www.stretchwall.com/fastwrap"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4839",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4839,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：側邊尺寸超限",
+    "question": "張布牆樣板從完成基面到鄰櫃所允許表面出面最多 42 mm。比對相同一吋型材，方案甲另有 12 mm 襯架、乙有 20 mm，題設其餘厚度為零且 1 in=25.4 mm。哪項成立？",
+    "options": [
+      "兩者皆超，因合計兩方案達 82.8 mm",
+      "甲名義 37.4 mm 可繼續驗；乙 45.4 mm 超限 3.4 mm",
+      "乙可，甲超限 3.4 mm",
+      "兩者皆合，因一吋等於 25.4 mm，低於上限"
+    ],
+    "answer": 1,
+    "solution": "一吋是型材單一層的尺寸，要跟各方案實際新增的襯架見量分別相加。甲二十五點四加十二為三十七點四，乙加二十是四十五點四，所以只有乙超過四十二。本題只對名義剖面初篩，實際收邊仍須查找平、布面摺收及鄰櫃關係。",
+    "explanation": "一吋是型材單一層的尺寸，要跟各方案實際新增的襯架見量分別相加。甲二十五點四加十二為三十七點四，乙加二十是四十五點四，所以只有乙超過四十二。本題只對名義剖面初篩，實際收邊仍須查找平、布面摺收及鄰櫃關係。",
+    "optionExplanations": [
+      "兩候選方案不是同時疊裝，不能相加比",
+      "正確：兩方案用同基準各自計總出面",
+      "將兩個厚度結果顛倒",
+      "忽略兩方案襯架都占實際深度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall 多英吋厚度與襯架式詳圖",
+        "url": "https://novawall.com/detail/typical-multi-inch-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4840",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4840,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：覆布透影試樣",
+    "question": "Novawall 指南的布面檢視中，工地主樣背後的粗大印字在指定照明下可明顯透出。只把正面布拉緊便核准夠不夠？",
+    "options": [
+      "把背後印字另以粗色筆描一遍作成品圖案",
+      "先驗襯布遮影，再看正面",
+      "先將地面照明調暗即不需說明襯裡選擇",
+      "夠，拉緊可證明下方印字以後一定看不到"
+    ],
+    "answer": 1,
+    "solution": "原廠提到若薄布在照亮時仍讓下方文字或圖形顯現，應考慮指定襯布或薄紗以免透影。拉伸順平只是表面張力和外觀皺摺的一項，不能證明遮擋底圖的效果。這項驗收應維持批准照明作法，實看底圖是否還可辨讀。",
+    "explanation": "原廠提到若薄布在照亮時仍讓下方文字或圖形顯現，應考慮指定襯布或薄紗以免透影。拉伸順平只是表面張力和外觀皺摺的一項，不能證明遮擋底圖的效果。這項驗收應維持批准照明作法，實看底圖是否還可辨讀。",
+    "optionExplanations": [
+      "描出背面字不符合消除透影的目的",
+      "正確：採用與可見透影成因對應的試樣措施",
+      "改暗照明無法驗原定使用環境",
+      "張緊不保證材料變得不透影"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall 布料選用及圖紋指南",
+        "url": "https://novawall.com/technical/fabrics/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4841",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4841,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：不規則布紋的合縫",
+    "question": "採手織布初樣，三段量得重複寬 97、101、103 mm。業主要求左右幅圖案逐點完全連續。只用平均約 100 mm 排尺能證明嗎？",
+    "options": [
+      "選一種照明角度即可修正重複量不一致",
+      "可以；平均約一百便能保證每處相同",
+      "先以第一段固定當全捲重複，不會有累積偏差",
+      "不可，應以各幅實樣確認對紋"
+    ],
+    "answer": 3,
+    "solution": "原廠布料指南提醒部分手織圖案的重複不固定，精確跨縫對花可能無法達到。三個現有讀值不同，取平均只取得代表數，不會把實際圖形等距。需要同裁料方向的實物樣展示可達範圍，再決定是否調整布種、設計或驗收條件。",
+    "explanation": "原廠布料指南提醒部分手織圖案的重複不固定，精確跨縫對花可能無法達到。三個現有讀值不同，取平均只取得代表數，不會把實際圖形等距。需要同裁料方向的實物樣展示可達範圍，再決定是否調整布種、設計或驗收條件。",
+    "optionExplanations": [
+      "變照明不會更改織造位置",
+      "平均不能消除局部尺寸差",
+      "一段不代表所有段的圖案間距",
+      "正確：使用已有的差異證據而非假定重複量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall 布料選用及圖紋指南",
+        "url": "https://novawall.com/technical/fabrics/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4842",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4842,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：卷序和織向保存",
+    "question": "採 Novawall form 規範施工，兩幅面布為同卷順序裁下，但工班將一幅旋轉 180° 以遷就角落。驗收要先看什麼？",
+    "options": [
+      "同卷裁出可任意旋轉，無須標示方向",
+      "先剪去所有箭記，保證每幅外觀一定一致",
+      "只按毛幅寬分塊，卷序及方向皆可不留",
+      "先核各幅裁序、織向及樣板"
+    ],
+    "answer": 3,
+    "solution": "原廠規範關注裁下布幅的順序與織向一致，工地若一幅旋轉，即使出自同一卷也已變更第二項。應以分幅編號及方向記錄和樣板交叉驗對，不能用品質只看出貨卷號的做法省去現地的放向與縫間圖紋。",
+    "explanation": "原廠規範關注裁下布幅的順序與織向一致，工地若一幅旋轉，即使出自同一卷也已變更第二項。應以分幅編號及方向記錄和樣板交叉驗對，不能用品質只看出貨卷號的做法省去現地的放向與縫間圖紋。",
+    "optionExplanations": [
+      "同卷不代表布幅旋轉後織向不變",
+      "移除標記反而失去核查依據",
+      "幅寬不含截取次序和前後資訊",
+      "正確：將來源排序和布面朝向各自驗實"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall Form 規範 施工布向",
+        "url": "https://novawall.com/wp-content/uploads/Novawall_Novawallform_longform_standard-2.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4843",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4843,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：接圖變形而非位置差",
+    "question": "兩塊幾何圖案布於中間接頭已把同一列角點對上，但靠近縫的方形已被拉成斜四邊形。本案採 Novawall Form 如何記？",
+    "options": [
+      "只要同列角對齊，局部拉斜不列品質",
+      "將方形稱為斜四邊形設計，就不需回原樣",
+      "另驗縫邊的圖紋變形",
+      "量兩幅尺寸相等便判中縫未變形"
+    ],
+    "answer": 2,
+    "solution": "原廠規範要求接縫沿線不使布的幾何或圖樣失真。一列標記對齊，只證明部分位置正確，不代表附近形狀仍如樣板。應以同一織向與實際圖庫線條比較是否變形，保留接線和圖像的各自結果，不靠報表改名掩蓋。",
+    "explanation": "原廠規範要求接縫沿線不使布的幾何或圖樣失真。一列標記對齊，只證明部分位置正確，不代表附近形狀仍如樣板。應以同一織向與實際圖庫線條比較是否變形，保留接線和圖像的各自結果，不靠報表改名掩蓋。",
+    "optionExplanations": [
+      "局部對齊沒有驗到整條範圍",
+      "改名並不使變形符合核准圖",
+      "正確：能分開定位成功與圖案仍被扭變",
+      "外部尺寸不能代表內部形狀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall Form 規範 施工布向",
+        "url": "https://novawall.com/wp-content/uploads/Novawall_Novawallform_longform_standard-2.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4844",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4844,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：短腳縫不是漏作",
+    "question": "Novawall Weltless 短腳端型故意在固定木作旁做 1/8 in 陰影縫。巡檢員以看到細黑縫為由下令全數補實。何項先查？",
+    "options": [
+      "先查該線得否對應原核准刻意陰影縫，再分辨是否有異常加寬",
+      "看到黑色小縫即一律填平，不必讀原圖",
+      "將 1/8 in 視同整個框架出面深度，免檢局部開口",
+      "只確認布同色即可判這條縫永遠屬缺失"
+    ],
+    "answer": 0,
+    "solution": "原廠短腳剖面可在木作等界面形成名義八分之一吋的陰影縫，這與漏料、裂開的縫不一定是同一件事。現場先核准線位及量測結果，確認尺寸和連續性，再決定是否處理。若直接封掉設計可見線，會破壞所選剖面的外觀。",
+    "explanation": "原廠短腳剖面可在木作等界面形成名義八分之一吋的陰影縫，這與漏料、裂開的縫不一定是同一件事。現場先核准線位及量測結果，確認尺寸和連續性，再決定是否處理。若直接封掉設計可見線，會破壞所選剖面的外觀。",
+    "optionExplanations": [
+      "正確：區別設計的保留線和真正缺失",
+      "未確認用途即擅自取消設計界面",
+      "把一個小可見縫寬和型材全深混為一談",
+      "色澤不判定縫是否符合圖樣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall 短腳無滾邊端型",
+        "url": "https://novawall.com/detail/1-weltless-edge-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4845",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4845,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：裝飾線隙的實測差",
+    "question": "專案在木作旁已批准短腳 1/8 in 陰影線，另將驗收名義定為 3.2 ± 0.4 mm。完工兩站 2.7 與 3.5 mm。依每站判斷，何者正確？",
+    "options": [
+      "2.7 mm 少 0.1 mm，3.5 mm 在帶內",
+      "2.7 mm 合、3.5 mm 多 0.3 mm",
+      "兩站都不合，必須精確是 3.2 mm",
+      "兩站都合，因平均在帶內"
+    ],
+    "answer": 0,
+    "solution": "題設明示專案允收下限二點八及上限三點六毫米，因此二點七比下限少零點一，另站三點五在區間。此題以已批准公制公差來判，不是把英制近似換算當八分之一吋的唯一國際施工允差。即使平均合適，也仍須據實定位窄處。",
+    "explanation": "題設明示專案允收下限二點八及上限三點六毫米，因此二點七比下限少零點一，另站三點五在區間。此題以已批准公制公差來判，不是把英制近似換算當八分之一吋的唯一國際施工允差。即使平均合適，也仍須據實定位窄處。",
+    "optionExplanations": [
+      "正確：用個別測值和同一公差帶查核",
+      "判錯兩站相對公差帶的位置",
+      "題目明確有正負允許區間",
+      "平均會漏掉已知窄於下界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall 短腳無滾邊端型",
+        "url": "https://novawall.com/detail/1-weltless-edge-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4846",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4846,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：同立面混用剖面",
+    "question": "Novawall 已批准同一立面用一組方邊與對應中縫，現場缺料想拿斜邊搭配露槽中縫。怎麼處理？",
+    "options": [
+      "另送剖面相容及可見接線",
+      "將凸出的斜邊局部磨成方邊直接交件",
+      "也叫張布牆，原則上所有剖面可隨處混",
+      "只要缺料區面積不大，可不比較原立面"
+    ],
+    "answer": 0,
+    "solution": "原廠對同一立面混用不同類型提出不建議的說明，例如把其他邊形和露槽中縫湊用。若工地需要替換，應回到相鄰部位和外觀的已核准組合，由正式樣板證明可用再施工。既有分類共同名稱不足以證明材料處理及接線幾何相同。",
+    "explanation": "原廠對同一立面混用不同類型提出不建議的說明，例如把其他邊形和露槽中縫湊用。若工地需要替換，應回到相鄰部位和外觀的已核准組合，由正式樣板證明可用再施工。既有分類共同名稱不足以證明材料處理及接線幾何相同。",
+    "optionExplanations": [
+      "正確：將供貨變更提到可驗證的介面層",
+      "未核准磨削並非讓系統實質相同",
+      "共用總名不會讓細部相容",
+      "面積小仍會改變已核定接線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall 施工節點及相容界面",
+        "url": "https://novawall.com/technical/architectural-details/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4847",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4847,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：直角末端不同節點",
+    "question": "同一公共走廊有內凹角和外凸柱角，兩處都用 FabriTRAK 方邊，但設備圖只給了一張內角。樣板準備缺什麼？",
+    "options": [
+      "兩處角度皆九十所以只須內角施工圖",
+      "把內角原圖水平放大成外角，調比例就能用",
+      "另列外角適用的剖面，核對轉面和布緣路徑",
+      "以端部歸類名稱替代實際區分角向"
+    ],
+    "answer": 2,
+    "solution": "直角只是兩面交會角度，布和夾條從哪一側折回受凹凸方向影響。原廠將內角和外角施工節點分列；即使都用方邊，仍需按真正角型示圖和試樣確認布走向。單改圖面尺寸不能把內凹輪廓變成外凸構造。",
+    "explanation": "直角只是兩面交會角度，布和夾條從哪一側折回受凹凸方向影響。原廠將內角和外角施工節點分列；即使都用方邊，仍需按真正角型示圖和試樣確認布走向。單改圖面尺寸不能把內凹輪廓變成外凸構造。",
+    "optionExplanations": [
+      "夾角數值相同不足以決定內外",
+      "比例改變不會顛倒折面相對位置",
+      "正確：補的是缺少的另一類實際角點關係",
+      "名稱不會讓兩種走向具體一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FabriTRAK 型材施工節點",
+        "url": "https://www.fabritrak.com/resources/trak-pdf-details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4848",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4848,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：材料先後下料卡",
+    "question": "FabriTRAK 現場組配須先知道各段型材和邊部形狀，項目中段設計還要改開口。班長直接訂做不可修正的整面包布，試圖省現地放樣。哪項實務更好？",
+    "options": [
+      "先把不可改的一塊固定，藉此決定新設計",
+      "若同用方邊，到貨外廓即可代替任何開口草圖",
+      "不用量，現地張布系統都必須預製整片到場",
+      "先分段放樣，待開口定稿再備料"
+    ],
+    "answer": 3,
+    "solution": "原廠說明這是可以現場製作與配合改圖的系統，型材、填充及面布最後要依實際界面形成。已知某分區尺寸還在變，先把不可回頭的整面成品固定反會使更動困難。先維持清晰的放樣基準與可調分段，才不會把包料當設計。",
+    "explanation": "原廠說明這是可以現場製作與配合改圖的系統，型材、填充及面布最後要依實際界面形成。已知某分區尺寸還在變，先把不可回頭的整面成品固定反會使更動困難。先維持清晰的放樣基準與可調分段，才不會把包料當設計。",
+    "optionExplanations": [
+      "強迫以未核准預製物倒推設計",
+      "外觀系列名稱不足以決定新開口",
+      "與原廠現場製作的特性不符",
+      "正確：利用已發布的現地組配特性保留變更空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FabriTRAK 現場張布三層系統",
+        "url": "https://www.fabritrak.com/products/fabritrak-system"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4849",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4849,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：樣板檢維護不是只驗美觀",
+    "question": "Novawall 多供應商競標案目前只交單塊布色卡，建築師要確認中縫能否對紋及後續換布作業。什麼驗收準備有辨識力？",
+    "options": [
+      "把裡面的型材全省掉，繃一塊布證明可維護",
+      "每家只拿框條短段，照單件光澤來推定",
+      "只比較色卡背書，不看接線和拆換需求",
+      "以實際型材做中縫與換布樣板"
+    ],
+    "answer": 3,
+    "solution": "原廠規範建議樣板能展示可維護性及對紋精度，色卡屬其中面布外觀證據，沒有原有型材和接頭就無法檢驗組合。若需比不同供應商，應讓各自原系統的關鍵界面在樣板上可觀察，再按同一組專案準則比較。",
+    "explanation": "原廠規範建議樣板能展示可維護性及對紋精度，色卡屬其中面布外觀證據，沒有原有型材和接頭就無法檢驗組合。若需比不同供應商，應讓各自原系統的關鍵界面在樣板上可觀察，再按同一組專案準則比較。",
+    "optionExplanations": [
+      "省掉真正持布的部件無法驗換布",
+      "型材一小段不能展示實布和工作界面",
+      "色卡不具接縫及維護路徑",
+      "正確：使兩個要驗的使用情境在實際系統上都可重現"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall 規範與樣板",
+        "url": "https://novawall.com/specifications/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4850",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4850,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：換布範圍與夾條保留",
+    "question": "原工程採 StretchWall SnapLoc，展牆更換一個區塊的印布，填芯和型材尚未判異常。主管要求先把所有埋入零件拆光再驗布。何種查驗較有效？",
+    "options": [
+      "在原布外再黏一層新布，不查可換布界面",
+      "先查局部換布，另驗型材狀況",
+      "直接全拆，即使原系統設計可換布也不處理",
+      "拿布色與之前相同即免驗真正夾口能否復位"
+    ],
+    "answer": 1,
+    "solution": "原廠說明該夾持系統允許重新張布或更換布料，因此先查受影響範圍、型材和填芯現狀，再依核准方式作局部操作。可換布設計不保證每場都可保留受損件，但也不能由換布要求直接推知全系統都必須拆掉。新布外觀要與復夾功能分驗。",
+    "explanation": "原廠說明該夾持系統允許重新張布或更換布料，因此先查受影響範圍、型材和填芯現狀，再依核准方式作局部操作。可換布設計不保證每場都可保留受損件，但也不能由換布要求直接推知全系統都必須拆掉。新布外觀要與復夾功能分驗。",
+    "optionExplanations": [
+      "外面加貼沒有驗到既定的機械介面",
+      "正確：對應原廠可換及現況複驗兩個面向",
+      "將更換單件無條件擴大成全部拆除",
+      "色樣不能證明夾持可恢復"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "StretchWall SnapLoc 系統",
+        "url": "https://www.stretchwall.com/snaploc"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4851",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4851,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：隱蔽夾槽的收料前查",
+    "question": "已有型材安裝照，預備下班前塞進填芯和布面。品管發現一段夾口有本來不該出現的掉漆屑，下一步最應查什麼？",
+    "options": [
+      "用更大片布料蓋住，獲悉有屑也可先簽收",
+      "只查已裝型材外觀寬度，夾槽不再查",
+      "記屑粒位置，清查夾口並試夾",
+      "先用面布把髒口封起，留待竣工再看"
+    ],
+    "answer": 2,
+    "solution": "布緣實際要進入夾槽，而材料掉屑可能讓夾口受擋，布裝完後通常看不清。這是施工仍可直接看見的停檢時刻，宜先保留異物位置並依相應工法處理，之後用實布試驗。只看出面或用更大的布蓋住不能驗證內部的真實配合。",
+    "explanation": "布緣實際要進入夾槽，而材料掉屑可能讓夾口受擋，布裝完後通常看不清。這是施工仍可直接看見的停檢時刻，宜先保留異物位置並依相應工法處理，之後用實布試驗。只看出面或用更大的布蓋住不能驗證內部的真實配合。",
+    "optionExplanations": [
+      "用布遮蓋並未消除問題",
+      "同寬不代表內槽無雜物",
+      "正確：在系統封閉前查明功能夾口",
+      "遮住異物將使後續判定更難"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FabriTRAK 現場張布三層系統",
+        "url": "https://www.fabritrak.com/products/fabritrak-system"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4852",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4852,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：中間連片雙向夾入",
+    "question": "兩幅布跨中縫，左布邊正常進入其夾口，右幅在展牆背光看不出有無實際夾住，樣表只列「中縫一處已完」。如何重寫一項複驗？",
+    "options": [
+      "記中縫長度完全一樣，無需查左右接觸點",
+      "分驗左右夾口及成品線位",
+      "一側已夾緊證明兩側同時到位",
+      "看下方填芯沒有露色即可判雙幅皆固定"
+    ],
+    "answer": 1,
+    "solution": "同一個中縫零件可服務相鄰的兩個布面，任一方向進入正常並不代表另一側也已做好。原廠截面可辨認兩個布邊的走向，可在仍能查見的階段分側驗布邊是否受持，再記接線外觀。把整條只登一處可能掩蓋單側未接實。",
+    "explanation": "同一個中縫零件可服務相鄰的兩個布面，任一方向進入正常並不代表另一側也已做好。原廠截面可辨認兩個布邊的走向，可在仍能查見的階段分側驗布邊是否受持，再記接線外觀。把整條只登一處可能掩蓋單側未接實。",
+    "optionExplanations": [
+      "縫長無法證明兩端部件都接好",
+      "正確：核對兩個不同的布邊與同一接縫",
+      "左幅合格不能代替右幅驗收",
+      "填料可見與布緣受持是不同現象"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall 無滾邊方形截面",
+        "url": "https://novawall.com/wp-content/uploads/1in-Weltless-and-Concealed-Square-Edge-Details.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4853",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4853,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：排版長度與抓布餘料",
+    "question": "依樣板定稿，一幅可見牆布長 1.72 m，左右各保留 45 mm 供夾口與模擬張布。圖案裁點需另留 10 mm，只在一端；不計刀耗。最少毛料長？",
+    "options": [
+      "1.82 m",
+      "1.91 m",
+      "1.775 m",
+      "1.81 m"
+    ],
+    "answer": 0,
+    "solution": "完工可見面之外，每端四十五毫米共九十，再加一側圖案處理十毫米，一共一百毫米即零點一公尺。毛長為一點八二公尺。三項是另列的裁切餘量，並非將已驗的成品外廓加寬到了可見面；工程仍須按原廠和實際樣板試配。",
+    "explanation": "完工可見面之外，每端四十五毫米共九十，再加一側圖案處理十毫米，一共一百毫米即零點一公尺。毛長為一點八二公尺。三項是另列的裁切餘量，並非將已驗的成品外廓加寬到了可見面；工程仍須按原廠和實際樣板試配。",
+    "optionExplanations": [
+      "正確：保留兩側持布及單側對紋的共一百毫米",
+      "把共用增加量再計一次",
+      "只算一側夾料且另有單側圖案量",
+      "漏計單側圖形的位置餘料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall Form 規範 施工布向",
+        "url": "https://novawall.com/wp-content/uploads/Novawall_Novawallform_longform_standard-2.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4854",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4854,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：不平的鄰木作與陰影線",
+    "question": "靠櫃短腳端的本案圖要求陰影線由指定木作完成面起量。原留白對毛櫃為 5 mm，封板新增等厚 2 mm 向布牆靠近。兩條面平行且張布框不動，完成留白是多少？",
+    "options": [
+      "2 mm",
+      "3 mm",
+      "5 mm",
+      "7 mm"
+    ],
+    "answer": 1,
+    "solution": "封板使木作完成邊往布牆方向多二毫米，固定的軌條邊仍在原處，所以實際間隙從五變三。圖要求量完成面，不能抄毛面讀值。題目在平行且無移動的幾何假定下計算，若現地兩端厚度不同還需依實際調整和線位查驗。",
+    "explanation": "封板使木作完成邊往布牆方向多二毫米，固定的軌條邊仍在原處，所以實際間隙從五變三。圖要求量完成面，不能抄毛面讀值。題目在平行且無移動的幾何假定下計算，若現地兩端厚度不同還需依實際調整和線位查驗。",
+    "optionExplanations": [
+      "二毫米是變動量，不是完工間隔",
+      "正確：依共同界面的實際進退方向扣去加厚量",
+      "使用整修前的過期基準",
+      "將向內侵入量當成增加間隙"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall 短腳無滾邊端型",
+        "url": "https://novawall.com/detail/1-weltless-edge-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4855",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4855,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：陰影下填芯印痕來源",
+    "question": "布側反光時摸起來有微凸，正看卻是和下方填芯板縫一致的直線。要分辨布紋與底層影響，先查什麼？",
+    "options": [
+      "將面布強力繼續繃緊便可覆核凹凸",
+      "用家具擋住有變化的線就視為成品合格",
+      "一律認定是表面印花設計，不查接縫所在",
+      "查填芯接縫及面布透影"
+    ],
+    "answer": 3,
+    "solution": "若有實際可感到的凸量，也許不只是布的印花，仍需把填芯接線及面布下的真實輪廓分開查。原廠有對透影使用襯布的建議，但不代表用襯布就能消除每一個切面突起。比對光照、實體幾何和被遮住的接頭後，才可決定是飾面或下層順平問題。",
+    "explanation": "若有實際可感到的凸量，也許不只是布的印花，仍需把填芯接線及面布下的真實輪廓分開查。原廠有對透影使用襯布的建議，但不代表用襯布就能消除每一個切面突起。比對光照、實體幾何和被遮住的接頭後，才可決定是飾面或下層順平問題。",
+    "optionExplanations": [
+      "加拉力不能證明填芯本身已順平",
+      "遮擋沒有修正已知凸量",
+      "看到有規律的線不能先認定是布印花",
+      "正確：同時用表面及基層資料定位來源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall 布料選用及圖紋指南",
+        "url": "https://novawall.com/technical/fabrics/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4856",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4856,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：雙布幅分別止於牆腳",
+    "question": "原施工的兩道中縫圖交會在牆底轉折，左側有木踢腳、右側有乙烯基踢腳。班長只拿可見線一致當成兩段安裝都用同一末端剖面的證據。如何覆核？",
+    "options": [
+      "拆去兩種踢腳改成布包地面以讓端部外觀一致",
+      "用牆面色差補圖說，不再區分下端接縫",
+      "分別比對兩種踢腳的端剖面及中縫抵達位置，再驗可見線",
+      "中縫在同一直線即推定兩種踢腳的底部界面一致"
+    ],
+    "answer": 2,
+    "solution": "原廠圖將木與乙烯基踢腳的收端細部分列，因相鄰材料及位置需要不同剖面的配合。正面上同一條視覺線可以經過不同下端界面，但不能因此將其中一份詳圖直接覆蓋另一份。應同時紀錄線條與真正底端位置，維持兩側跟核准圖一致。",
+    "explanation": "原廠圖將木與乙烯基踢腳的收端細部分列，因相鄰材料及位置需要不同剖面的配合。正面上同一條視覺線可以經過不同下端界面，但不能因此將其中一份詳圖直接覆蓋另一份。應同時紀錄線條與真正底端位置，維持兩側跟核准圖一致。",
+    "optionExplanations": [
+      "修改其他完工零件非本題核准作法",
+      "顏色無法說明布端如何實際結束",
+      "正確：兼顧兩個不同底部介面及表面排線",
+      "線齊不能證明不同踢腳型態相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall 無滾邊方形截面",
+        "url": "https://novawall.com/wp-content/uploads/1in-Weltless-and-Concealed-Square-Edge-Details.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4857",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4857,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：面層破損換布試樣",
+    "question": "張布牆更新時工具不慎只碰左段，右段表面無傷；拆裝時兩面共用同一道中縫。移交要重新做哪項？",
+    "options": [
+      "只檢右段無刮痕，忘了左端新的張布樣",
+      "先把未動區全拆除，工序不須依現場實況",
+      "除換布區外也複驗共用中縫另一側受影響的布邊",
+      "左段換新並顏色對，即其他被操作界面也全部通過"
+    ],
+    "answer": 2,
+    "solution": "局部更換看似只變一幅，但共用中接件可能在已批准的操作中也受到影響。復位時宜分清哪一段有更換、哪一處只是共同接點，驗其兩側實際持布及外觀和原樣的一致性。不必無故全拆，也不應只驗換面的顏色就把共用界面略過。",
+    "explanation": "局部更換看似只變一幅，但共用中接件可能在已批准的操作中也受到影響。復位時宜分清哪一段有更換、哪一處只是共同接點，驗其兩側實際持布及外觀和原樣的一致性。不必無故全拆，也不應只驗換面的顏色就把共用界面略過。",
+    "optionExplanations": [
+      "複驗不能漏掉已換的新布及其接口",
+      "全部拆除超過已知受影響部位",
+      "正確：按實際干涉範圍複驗相關兩邊",
+      "色彩符合不等於共同接點保持正常"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall 無滾邊方形截面",
+        "url": "https://novawall.com/wp-content/uploads/1in-Weltless-and-Concealed-Square-Edge-Details.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4858",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4858,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：原固定條的推視覺用途",
+    "question": "面積很小的牆布旁有一面要掛裝展覽物。記錄把張布條稱為可接受各種展掛重量的家具滑軌。依用途怎麼更正？",
+    "options": [
+      "只列為夾布部件，展掛另設",
+      "將面布張力當成展品連接容量，造型一致即可",
+      "只要布沒有皺就可推論型材能移掛任意重量",
+      "凡名中有軌便可列作滑動五金，不需查原用途"
+    ],
+    "answer": 0,
+    "solution": "產品資料把這類型材描述為協助夾持及張布並形成外觀界面的部件，沒有由布面平整或名稱推定其他用途的依據。送審應明確區分工程裝飾材料及另行核准的展掛接口，已裝的布系統不替後者證明適用。",
+    "explanation": "產品資料把這類型材描述為協助夾持及張布並形成外觀界面的部件，沒有由布面平整或名稱推定其他用途的依據。送審應明確區分工程裝飾材料及另行核准的展掛接口，已裝的布系統不替後者證明適用。",
+    "optionExplanations": [
+      "正確：回到製造商對這個部件的真正用途",
+      "布面的張力不能當另一類連接判定",
+      "平整不提供未知展示件相容資訊",
+      "軌字不代表所有軌構造用途相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FabriTRAK 現場張布三層系統",
+        "url": "https://www.fabritrak.com/products/fabritrak-system"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4859",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4859,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "現場張布牆：不假定縫用兩個邊條可代",
+    "question": "業主核准單件式半吋露槽中縫，承包商要用兩個單側端條於現場排出同寬白邊。只要兩方案可見寬度相同，等同性如何判？",
+    "options": [
+      "把中縫寬寫大一些即可補償所有配件差異",
+      "可見寬相同就保證整道施作相同",
+      "另驗兩側的夾入、槽寬沿線與相鄰剖面，不能只讀一點可見寬",
+      "雙端條兩個件一定比原一件更精密，免做樣板"
+    ],
+    "answer": 2,
+    "solution": "原廠提出單件中縫可精確形成預定露槽，相較於兩端件分別對位，兩件仍須控制相對位置。單一測點寬度相同不證明全線穩定或兩幅布都正確進入。替代審查應核剖面、通長量測以及實際樣板，清楚指出架構本來就不同。",
+    "explanation": "原廠提出單件中縫可精確形成預定露槽，相較於兩端件分別對位，兩件仍須控制相對位置。單一測點寬度相同不證明全線穩定或兩幅布都正確進入。替代審查應核剖面、通長量測以及實際樣板，清楚指出架構本來就不同。",
+    "optionExplanations": [
+      "調文字尺寸不會檢驗夾持和沿線幾何",
+      "一個寬度值只支持局部的一項",
+      "正確：用原件與擬代零件的全界面比較",
+      "零件數更多不代表定位自然更準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Novawall 1 吋系列半吋中縫凹槽",
+        "url": "https://novawall.com/detail/1-square-edge-with-%C2%BD-reveal-midwall/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3696",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3696,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜表觀與構件評級的範圍",
+    "question": "實驗室有一份獨立隔牆的 STC 報告。另一份針對完工相鄰房間的 ASTC 報告考慮接點側傳。何者能解釋兩份結果可能不同？",
+    "options": [
+      "只差報表的字母，評級本來相同",
+      "兩份都僅評牆接點，不含隔牆",
+      "房間評級包含隔牆直傳及組裝的側傳",
+      "ASTC 代表聲源在室外到室內"
+    ],
+    "answer": 2,
+    "solution": "獨立牆組件的試驗主要取得其隔牆直傳能力，完工相鄰房間還可能經由樓板、側壁及接合部傳聲。表觀指標涵蓋成組房間的傳遞，與單一構件的評級不能當成同一件事，也不能由標示有無 A 決定聲源位置。",
+    "explanation": "獨立牆組件的試驗主要取得其隔牆直傳能力，完工相鄰房間還可能經由樓板、側壁及接合部傳聲。表觀指標涵蓋成組房間的傳遞，與單一構件的評級不能當成同一件事，也不能由標示有無 A 決定聲源位置。",
+    "optionExplanations": [
+      "兩種指標的量測／估算邊界不一樣。",
+      "兩份都沒有排除隔牆本身。",
+      "正確：完工房間要考慮直路及其他實際相關路徑。",
+      "此題聲源位於發聲室而非室外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "加拿大國家研究委員會 soundPATHS，直傳、側傳及 ASTC",
+        "url": "https://nrc.canada.ca/en/research-development/products-services/software-applications/soundpaths-web-application-predict-sound-transmission-between-rooms"
+      },
+      {
+        "title": "ISO 12354-1:2017，空氣音直傳與側傳模型摘要",
+        "url": "https://www.iso.org/standard/70242.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3697",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3697,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜直傳代號的讀法",
+    "question": "某房間模型採 NRC 圖示，D、d 分別表示發聲與受聲側的分隔構件，F、f 表示兩側的側接構件。聲能穿過分隔牆本體並從其對面輻射，代號為何？",
+    "options": [
+      "Ff",
+      "Fd",
+      "Dd",
+      "Df"
+    ],
+    "answer": 2,
+    "solution": "兩個字母依序對應被激發的構件及向受聲房間放聲的構件。若兩端都是同一面分隔牆的兩側且沒有轉入旁邊構件，依題給代號就是大寫 D 接小寫 d，並不是收到來自牆頂樓板的聲。",
+    "explanation": "兩個字母依序對應被激發的構件及向受聲房間放聲的構件。若兩端都是同一面分隔牆的兩側且沒有轉入旁邊構件，依題給代號就是大寫 D 接小寫 d，並不是收到來自牆頂樓板的聲。",
+    "optionExplanations": [
+      "兩端都需從側接構件起訖。",
+      "發聲端先激發側接構件才符合。",
+      "正確：發聲側和受聲側都由分隔構件承擔。",
+      "受聲端要從側接構件輸出才是這條。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "NRC RR-331 第四版，§1.4 聲學路徑合成",
+        "url": "https://ccmpa.ca/wp-content/uploads/2019/01/20181220_RR-331_ASTC_Guide_4th_edition_final.pdf#page=17"
+      },
+      {
+        "title": "ISO 12354-1:2017，空氣音直傳與側傳模型摘要",
+        "url": "https://www.iso.org/standard/70242.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3698",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3698,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜側構件進而由分隔牆出聲",
+    "question": "採 Dd、Df、Fd、Ff 記錄分隔牆接點的傳聲。發聲室先激發與牆相接的樓板，聲能繞至分隔牆，最後由分隔牆在受聲室那一面輻射。應列哪條？",
+    "options": [
+      "Fd",
+      "Df",
+      "Ff",
+      "Dd"
+    ],
+    "answer": 0,
+    "solution": "聲音從發聲室側的樓板進入構造，所以首碼是側接構件大寫 F。能量透過接點後從受聲室的分隔牆放聲，末碼為小寫 d。需要核對激發與再輻射端，不能只按中途經過了哪一面牆分類。",
+    "explanation": "聲音從發聲室側的樓板進入構造，所以首碼是側接構件大寫 F。能量透過接點後從受聲室的分隔牆放聲，末碼為小寫 d。需要核對激發與再輻射端，不能只按中途經過了哪一面牆分類。",
+    "optionExplanations": [
+      "正確：發聲側是側構件，受聲側是分隔牆。",
+      "顛倒了兩端構件的角色。",
+      "末碼把受聲面的分隔牆放聲改成側構件。",
+      "沒有記下發聲側的樓板。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "NRC RR-331 第四版，§1.4 聲學路徑合成",
+        "url": "https://ccmpa.ca/wp-content/uploads/2019/01/20181220_RR-331_ASTC_Guide_4th_edition_final.pdf#page=17"
+      },
+      {
+        "title": "ISO 12354-1:2017，空氣音直傳與側傳模型摘要",
+        "url": "https://www.iso.org/standard/70242.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3699",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3699,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜分隔牆起振而側構件輻射",
+    "question": "隔牆現場試驗推估：發聲位先把分隔牆振起，牆底接點傳給受聲室連接的地板，由板面再輻射；門縫已排除。用 NRC 代號應怎麼寫？",
+    "options": [
+      "Df",
+      "Ff",
+      "Dd",
+      "Fd"
+    ],
+    "answer": 0,
+    "solution": "從分隔牆入構造故大寫 D，由對面房間的樓板放聲則接小寫 f。雖然源頭也激發分隔牆，受聲側並非由分隔牆本體輻射，因此不是直穿分隔牆這一路，也不同於空氣從門縫溜過。",
+    "explanation": "從分隔牆入構造故大寫 D，由對面房間的樓板放聲則接小寫 f。雖然源頭也激發分隔牆，受聲側並非由分隔牆本體輻射，因此不是直穿分隔牆這一路，也不同於空氣從門縫溜過。",
+    "optionExplanations": [
+      "正確：起於分隔牆、終於側接樓板。",
+      "首碼不符合題給的激發面。",
+      "忽略接點之後由地板輻射。",
+      "此為樓板到分隔牆的相反端點配置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "NRC RR-331 第四版，§1.4 聲學路徑合成",
+        "url": "https://ccmpa.ca/wp-content/uploads/2019/01/20181220_RR-331_ASTC_Guide_4th_edition_final.pdf#page=17"
+      },
+      {
+        "title": "ISO 12354-1:2017，空氣音直傳與側傳模型摘要",
+        "url": "https://www.iso.org/standard/70242.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3700",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3700,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜同一接點的三路不是一筆",
+    "question": "某模型對外牆與分隔牆的一處邊接點，已另有直穿分隔牆的 Dd 項，現在要列該接點所有三種結構側傳組合。不計通風口和漏縫，用哪組？",
+    "options": [
+      "Dd、Df、Ff",
+      "Dd、Fd、Ff",
+      "Df、Fd、Ff",
+      "Dd、Df、Fd"
+    ],
+    "answer": 2,
+    "solution": "直傳是分隔構件發聲側到受聲側，已在主要直傳欄一次記錄。接點另外需要分隔側到旁構件、旁構件到分隔側、旁構件到旁構件三種組合。若把直穿牆放進每一個接點表，將會重複計入，還會漏掉某一條實際側傳。",
+    "explanation": "直傳是分隔構件發聲側到受聲側，已在主要直傳欄一次記錄。接點另外需要分隔側到旁構件、旁構件到分隔側、旁構件到旁構件三種組合。若把直穿牆放進每一個接點表，將會重複計入，還會漏掉某一條實際側傳。",
+    "optionExplanations": [
+      "漏掉發聲室先激發側構件再由分隔面出聲。",
+      "漏掉從分隔牆到受聲側接構件。",
+      "正確：三組具備接點所需的所有端點排列。",
+      "把直穿牆放入接點，漏掉兩邊皆側接。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "NRC RR-331 第四版，§1.4 聲學路徑合成",
+        "url": "https://ccmpa.ca/wp-content/uploads/2019/01/20181220_RR-331_ASTC_Guide_4th_edition_final.pdf#page=17"
+      },
+      {
+        "title": "ISO 12354-1:2017，空氣音直傳與側傳模型摘要",
+        "url": "https://www.iso.org/standard/70242.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3701",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3701,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜兩個相同損失的功率相加",
+    "question": "在一個頻帶，兩條獨立路徑的等效傳輸損失都是 43 dB，共用同一入射功率基準，互不相干，無其他路徑。合成損失約多少？",
+    "options": [
+      "37 dB",
+      "40 dB",
+      "43 dB",
+      "46 dB"
+    ],
+    "answer": 1,
+    "solution": "相同基準下每條的功率透射比都是十的負四點三次方。兩條之和為單條的兩倍，合成損失減去十倍常用對數的二，約減三分貝。不能把損失的分貝數直接相加，也不是用壓力振幅的二十倍關係。",
+    "explanation": "相同基準下每條的功率透射比都是十的負四點三次方。兩條之和為單條的兩倍，合成損失減去十倍常用對數的二，約減三分貝。不能把損失的分貝數直接相加，也不是用壓力振幅的二十倍關係。",
+    "optionExplanations": [
+      "把減幅誤作六分貝。",
+      "正確：同樣的功率透射比加倍，損失約少三。",
+      "忽略了第二條的能量。",
+      "增添傳遞路徑不會讓隔音損失變大。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "NRC RR-331 第四版，§1.4 聲學路徑合成",
+        "url": "https://ccmpa.ca/wp-content/uploads/2019/01/20181220_RR-331_ASTC_Guide_4th_edition_final.pdf#page=17"
+      },
+      {
+        "title": "ISO 12354-1:2017，空氣音直傳與側傳模型摘要",
+        "url": "https://www.iso.org/standard/70242.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3702",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3702,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜分開計算直傳與側傳改善",
+    "question": "在一頻帶，直傳透射功率比為 0.0001，側傳合計 0.0004，共用基準，不相干。改善隔牆後直傳減至原四分之一，側傳不變。整體透射功率減少百分比？",
+    "options": [
+      "15%",
+      "25%",
+      "75%",
+      "60%"
+    ],
+    "answer": 0,
+    "solution": "改善前總透射比例是萬分之五，改善後為四點二五個萬分點，差零點七五萬分點。相對於原來的五個萬分點，總量下降百分之十五。直傳降百分之七十五但其量只占一部分，不能把構件改善比例套到整間房。",
+    "explanation": "改善前總透射比例是萬分之五，改善後為四點二五個萬分點，差零點七五萬分點。相對於原來的五個萬分點，總量下降百分之十五。直傳降百分之七十五但其量只占一部分，不能把構件改善比例套到整間房。",
+    "optionExplanations": [
+      "正確：以整體改善前的功率當分母。",
+      "總量並沒有減成原來的四分之三。",
+      "七十五是直傳這一條的降幅。",
+      "此數不是逐路透射比合成的結果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "NRC RR-331 第四版，§1.4 聲學路徑合成",
+        "url": "https://ccmpa.ca/wp-content/uploads/2019/01/20181220_RR-331_ASTC_Guide_4th_edition_final.pdf#page=17"
+      },
+      {
+        "title": "ISO 12354-1:2017，空氣音直傳與側傳模型摘要",
+        "url": "https://www.iso.org/standard/70242.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3703",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3703,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜甚麼構成隔音改善的上限",
+    "question": "一條不變的樓板側傳路徑之等效損失為 46 dB。題設各透射功率可加、都換到同一入射基準。即使直傳被降到接近零，若不處理此條，該頻帶的整體損失能否超過 46 dB？",
+    "options": [
+      "能，因損失會自各路徑直接相加",
+      "不能，因兩房間隔音不得超過 46 dB",
+      "不能；存在這條路徑便至少有它的透射功率",
+      "能，只要分隔牆名義損失達 60 dB"
+    ],
+    "answer": 2,
+    "solution": "固定的側路會提供一份無法由牆體改善消掉的透射能量，實際總和只能等於或大於這份。損失與透射比反向，所以整體損失在題設最多到四十六分貝，若仍有其他途徑就更低。這是題設的上界而不是通用法定限值。",
+    "explanation": "固定的側路會提供一份無法由牆體改善消掉的透射能量，實際總和只能等於或大於這份。損失與透射比反向，所以整體損失在題設最多到四十六分貝，若仍有其他途徑就更低。這是題設的上界而不是通用法定限值。",
+    "optionExplanations": [
+      "應先合透射功率比，不是直接合損失。",
+      "把例題上限誤讀成法規。",
+      "正確：總透射比例至少等於這一條。",
+      "改一面牆不會移除樓板這一路。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "NRC RR-331 第四版，§1.4 聲學路徑合成",
+        "url": "https://ccmpa.ca/wp-content/uploads/2019/01/20181220_RR-331_ASTC_Guide_4th_edition_final.pdf#page=17"
+      },
+      {
+        "title": "ISO 12354-1:2017，空氣音直傳與側傳模型摘要",
+        "url": "https://www.iso.org/standard/70242.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3704",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3704,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜最小損失不一定是大多數",
+    "question": "同一頻帶三條等效路徑的損失為 40、43、43 dB，皆共用基準。若只問後兩條合成的透射功率與第一條的比值，最接近多少？",
+    "options": [
+      "1.00",
+      "0.25",
+      "0.50",
+      "2.00"
+    ],
+    "answer": 0,
+    "solution": "一條四十三分貝路徑的透射比與四十分貝路徑相比，是十的負零點三次方，大約一半。後兩條相加約與第一條相等。兩條都比第一條弱，但合在一起仍約占總量一半，排名時不能只保留一條。",
+    "explanation": "一條四十三分貝路徑的透射比與四十分貝路徑相比，是十的負零點三次方，大約一半。後兩條相加約與第一條相等。兩條都比第一條弱，但合在一起仍約占總量一半，排名時不能只保留一條。",
+    "optionExplanations": [
+      "正確：兩條各約一半，合起來約一。",
+      "忽略對數與兩路的加總。",
+      "約是一條四十三分貝路徑的相對功率。",
+      "沒有對單條較高損失做衰減。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "NRC RR-331 第四版，§1.4 聲學路徑合成",
+        "url": "https://ccmpa.ca/wp-content/uploads/2019/01/20181220_RR-331_ASTC_Guide_4th_edition_final.pdf#page=17"
+      },
+      {
+        "title": "ISO 12354-1:2017，空氣音直傳與側傳模型摘要",
+        "url": "https://www.iso.org/standard/70242.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3705",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3705,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜把路徑資料翻成可驗證的分項",
+    "question": "受聲室整體降噪不足。現場能在不改動其他條件下暫時隔離一個經確認的側接振動路徑。想辨識它的影響，何種資料較強？",
+    "options": [
+      "改善後再量，但同時換較弱的試驗聲源",
+      "固定測試條件，逐帶比較前後",
+      "只問使用者當下感覺有沒有變安靜",
+      "用隔牆訂購型錄代替現場前後測"
+    ],
+    "answer": 1,
+    "solution": "要把差異歸因於某一路徑，最直接是使其他試驗條件可比，只切換該路徑，並紀錄對應頻帶的受聲場結果。換聲源強度會引入另一變數；型錄和主觀感覺也不能提供切換前後同一基準的證據。",
+    "explanation": "要把差異歸因於某一路徑，最直接是使其他試驗條件可比，只切換該路徑，並紀錄對應頻帶的受聲場結果。換聲源強度會引入另一變數；型錄和主觀感覺也不能提供切換前後同一基準的證據。",
+    "optionExplanations": [
+      "聲源更弱也可能使受聲結果下降。",
+      "正確：受控對照可檢視該路徑在各帶的影響。",
+      "沒有固定聲源及頻帶紀錄可比。",
+      "型錄的元件範圍和現場不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "ISO 10848-1:2017，建築構件側傳量測摘要",
+        "url": "https://www.iso.org/standard/67226.html"
+      },
+      {
+        "title": "ISO 12354-1:2017，空氣音直傳與側傳模型摘要",
+        "url": "https://www.iso.org/standard/70242.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3706",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3706,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜受聲頻帶資料先後順序",
+    "question": "聲學報告有各路徑的逐頻帶等效損失，另有各路徑自己的單值評級。要依頻帶模型做房間隔音單值，哪個順序適當？",
+    "options": [
+      "把聲音最高的一帶直接當單值",
+      "將各路徑單值減去樣本數後相加",
+      "先求所有路徑單值的算術平均",
+      "先逐帶合透射比，再依選定標準評級"
+    ],
+    "answer": 3,
+    "solution": "沿每個頻帶合併換成同一基準的功率透射資料，再得到此帶的整體損失。之後才能用選定的參考曲線與程序作房間單值。不同聲譜可能得到相同的路徑單值，所以先壓縮成單值會丟失必要資訊。",
+    "explanation": "沿每個頻帶合併換成同一基準的功率透射資料，再得到此帶的整體損失。之後才能用選定的參考曲線與程序作房間單值。不同聲譜可能得到相同的路徑單值，所以先壓縮成單值會丟失必要資訊。",
+    "optionExplanations": [
+      "參考評級不只取能量最大的一帶。",
+      "這個運算既不保存能量也不是評級步驟。",
+      "平均評級無法重建各帶透射。",
+      "正確：保留各頻帶的能量關係後再作評級。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "ISO 10848-1:2017，建築構件側傳量測摘要",
+        "url": "https://www.iso.org/standard/67226.html"
+      },
+      {
+        "title": "ISO 12354-1:2017，空氣音直傳與側傳模型摘要",
+        "url": "https://www.iso.org/standard/70242.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3707",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3707,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜模型不含的空氣繞道",
+    "question": "兩室接點模型只含固體構件的路徑。完工發現兩間另有共通的回風通道，且遮住傳聲開口的對照有效。如何修讀比較結果？",
+    "options": [
+      "把回風通道加入外牆 Ff，仍不改模型邊界",
+      "歸進直穿實體牆的 Dd，不另確認",
+      "認為回風通道每個頻帶必比所有固體路徑強",
+      "另列空氣繞道，不能當成已由固體接點模型覆蓋"
+    ],
+    "answer": 3,
+    "solution": "回風通道可以讓聲能依空氣連通傳遞，即使固體接點與隔牆本體不經這一路。題給模型的構件路徑並不包含它，應另建模或量測整理。對照只顯示這條有影響，不表示它在所有頻帶都最高。",
+    "explanation": "回風通道可以讓聲能依空氣連通傳遞，即使固體接點與隔牆本體不經這一路。題給模型的構件路徑並不包含它，應另建模或量測整理。對照只顯示這條有影響，不表示它在所有頻帶都最高。",
+    "optionExplanations": [
+      "固體接點的 Ff 不能代表未建模的空氣通路。",
+      "歸入直穿牆會混淆物理來源。",
+      "對照不提供全頻帶優勢。",
+      "正確：分開記模型內的構件與額外聲路。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "NRC RR-331 第四版，§1.4 聲學路徑合成",
+        "url": "https://ccmpa.ca/wp-content/uploads/2019/01/20181220_RR-331_ASTC_Guide_4th_edition_final.pdf#page=17"
+      },
+      {
+        "title": "ISO 12354-1:2017，空氣音直傳與側傳模型摘要",
+        "url": "https://www.iso.org/standard/70242.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3708",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3708,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜和頻率有關的主導路徑",
+    "question": "低頻帶觀測等效損失：直路 50 dB，側路 42 dB。較高頻帶則直路 48 dB、側路 58 dB。假定同帶同基準，優先診斷各頻帶哪條透射較強？",
+    "options": [
+      "兩頻帶都是側路",
+      "低側路，高直路",
+      "兩頻帶都是直路",
+      "低直路，高側路"
+    ],
+    "answer": 1,
+    "solution": "對同一入射基準，等效損失越小代表透過的能量比例越大。低帶四十二比五十小，較強的是側路；較高帶四十八比五十八小，較強的是直路。兩帶應分開推進診斷，不能沿用一次性的路徑排序。",
+    "explanation": "對同一入射基準，等效損失越小代表透過的能量比例越大。低帶四十二比五十小，較強的是側路；較高帶四十八比五十八小，較強的是直路。兩帶應分開推進診斷，不能沿用一次性的路徑排序。",
+    "optionExplanations": [
+      "較高帶直路損失較小。",
+      "正確：各頻帶都選損失較小的路徑。",
+      "低帶側路損失較小。",
+      "把兩張排序調換。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "NRC RR-331 第四版，§1.4 聲學路徑合成",
+        "url": "https://ccmpa.ca/wp-content/uploads/2019/01/20181220_RR-331_ASTC_Guide_4th_edition_final.pdf#page=17"
+      },
+      {
+        "title": "ISO 12354-1:2017，空氣音直傳與側傳模型摘要",
+        "url": "https://www.iso.org/standard/70242.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3709",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3709,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜強勁振動不等於對面最響",
+    "question": "受聲室只用振動計測到樓板某點振幅比側壁某點大。欲宣告樓板對整間房的輻射功率較大，還缺什麼？",
+    "options": [
+      "依板厚名義值估聲源頻率即可",
+      "還需整面振動、面積及輻射條件",
+      "再量兩個相同位置證明讀值可重複即可",
+      "只要拍照證明樓板材質相同"
+    ],
+    "answer": 1,
+    "solution": "局部振幅只代表所選點與讀值方向。結構向空間放出的聲功率還與有效振動範圍、頻帶、結構輻射條件等有關，不能把兩點振動幅度直接當成兩個構件出聲量的排序。量測要涵蓋足以代表構件的區域。",
+    "explanation": "局部振幅只代表所選點與讀值方向。結構向空間放出的聲功率還與有效振動範圍、頻帶、結構輻射條件等有關，不能把兩點振動幅度直接當成兩個構件出聲量的排序。量測要涵蓋足以代表構件的區域。",
+    "optionExplanations": [
+      "聲源頻率本身不足以比較兩面輻射。",
+      "正確：補足從振動觀測推到房間輻射的關鍵。",
+      "單點可重複仍未取得代表性表面資訊。",
+      "材質相同但支承、面積與振動模態可異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "NRC 原始側傳研究，接收葉構件速度差與區域",
+        "url": "https://nrc-publications.canada.ca/eng/view/accepted/?id=d28b4cd4-3e7d-47ad-aede-41d5f0685ef2#page=10"
+      },
+      {
+        "title": "ISO 10848-1:2017，建築構件側傳量測摘要",
+        "url": "https://www.iso.org/standard/67226.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3710",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3710,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜直傳基準改動後不能照搬側路",
+    "question": "甲案和乙案採同一份隔牆直傳報告，但乙案把室內牆上端連到連續結構管架，甲案在該處分開。若設計者想沿用甲案房間隔音預測結論，最先要驗什麼？",
+    "options": [
+      "只查兩案牆漆塗裝光澤",
+      "只查直傳報告的頁碼是否相同",
+      "比較兩房採取的同一型聲級計價格",
+      "重核實際連接及可能的新聲路"
+    ],
+    "answer": 3,
+    "solution": "在題設中牆本體報告相同，但連續構件可能改變分隔接點的傳遞方式，或新增通往另一邊的結構路。房間指標要把周邊連接和其他傳遞考量進來，不能把組件相同當成組裝及表現都相同。",
+    "explanation": "在題設中牆本體報告相同，但連續構件可能改變分隔接點的傳遞方式，或新增通往另一邊的結構路。房間指標要把周邊連接和其他傳遞考量進來，不能把組件相同當成組裝及表現都相同。",
+    "optionExplanations": [
+      "外觀性質不能指出接點是否連通。",
+      "報告相同不代表安裝邊界相同。",
+      "儀器價格與組裝的聲路無關。",
+      "正確：改接造成路徑改變，應先確認其實態。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "加拿大國家研究委員會 soundPATHS，直傳、側傳及 ASTC",
+        "url": "https://nrc.canada.ca/en/research-development/products-services/software-applications/soundpaths-web-application-predict-sound-transmission-between-rooms"
+      },
+      {
+        "title": "ISO 12354-1:2017，空氣音直傳與側傳模型摘要",
+        "url": "https://www.iso.org/standard/70242.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3711",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3711,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜哪些可以由事後總量反推",
+    "question": "某一頻帶整體透射比量到 0.0006，唯一已知的直傳為 0.0002，其餘恰有兩條結構側路，無任何其他聲路，均以同基準無相干功率相加。只依資料的結論？",
+    "options": [
+      "側路總和 0.0004，個別分配還不知道",
+      "側路各 0.0002，不能有其他分配",
+      "側路兩條各 0.0004",
+      "一條必為 0.0004、另一條為零"
+    ],
+    "answer": 0,
+    "solution": "以整體透射功率比例扣除題給直傳，可以得到側路的合計零點零零零四。它可能平均分配也可能某一路較多，總和與一條直路不足以解出兩個未知值，若要分項還需要獨立的受控測試或結構模型。",
+    "explanation": "以整體透射功率比例扣除題給直傳，可以得到側路的合計零點零零零四。它可能平均分配也可能某一路較多，總和與一條直路不足以解出兩個未知值，若要分項還需要獨立的受控測試或結構模型。",
+    "optionExplanations": [
+      "正確：一條方程能決定合計，不能拆分兩條。",
+      "各一半只是眾多可能的其中一組。",
+      "將總餘量當成每條，合計逾量。",
+      "沒有任一路完全不傳聲的證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "NRC RR-331 第四版，§1.4 聲學路徑合成",
+        "url": "https://ccmpa.ca/wp-content/uploads/2019/01/20181220_RR-331_ASTC_Guide_4th_edition_final.pdf#page=17"
+      },
+      {
+        "title": "ISO 12354-1:2017，空氣音直傳與側傳模型摘要",
+        "url": "https://www.iso.org/standard/70242.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3712",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3712,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜入射基準不一致",
+    "question": "兩組研究各給一條聲路的分貝損失，甲以分隔牆相同入射功率正規化，乙以自己研究局部激振的另一功率為分母。要用兩組值合成一個房間模型，第一步？",
+    "options": [
+      "只要都是 dB，直接做等效能量加總",
+      "把兩數取平均，以抵銷參考值差異",
+      "確認可轉換到同一入射基準與頻帶",
+      "把乙的單位改寫成 dBA 就可以加"
+    ],
+    "answer": 2,
+    "solution": "分貝是相對參考的對數值，單位相同不代表兩個正規化條件一致。需先知道各路定義及能否透過一致的輸入轉換，再作同頻帶的功率組合。改變字尾或取平均都不會補出未知的入射比例。",
+    "explanation": "分貝是相對參考的對數值，單位相同不代表兩個正規化條件一致。需先知道各路定義及能否透過一致的輸入轉換，再作同頻帶的功率組合。改變字尾或取平均都不會補出未知的入射比例。",
+    "optionExplanations": [
+      "未先處理分母差異就相加。",
+      "平均不能把兩個基準統一。",
+      "正確：先對齊參考與頻帶才有合成意義。",
+      "加權記號不會修正能量參考。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "NRC RR-331 第四版，§1.4 聲學路徑合成",
+        "url": "https://ccmpa.ca/wp-content/uploads/2019/01/20181220_RR-331_ASTC_Guide_4th_edition_final.pdf#page=17"
+      },
+      {
+        "title": "ISO 12354-1:2017，空氣音直傳與側傳模型摘要",
+        "url": "https://www.iso.org/standard/70242.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3713",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3713,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜接點可傳的不只是牆腳",
+    "question": "一間教室將隔牆加重，牆腳詳圖未改；天花上方的側壁與樓板在原來結構上仍連通。若要初判是否可能存在 Ff，應怎麼做？",
+    "options": [
+      "只依牆腳看到同型就判沒有側傳",
+      "追查相鄰側接構件是否在分隔處連通並可兩側輻射",
+      "把受聲區的吸音天花材料名稱當作路徑",
+      "只讀紙上隔牆直傳值，因更厚便足夠"
+    ],
+    "answer": 1,
+    "solution": "兩側側構件可以透過分隔邊界的接點連接，聲能先激發一側、再由另一側出聲。樓板或相鄰牆是可能的路徑，是否真的重要仍須了解連接與測試。單查牆腳、面材名稱或隔牆本身都不足以判定。",
+    "explanation": "兩側側構件可以透過分隔邊界的接點連接，聲能先激發一側、再由另一側出聲。樓板或相鄰牆是可能的路徑，是否真的重要仍須了解連接與測試。單查牆腳、面材名稱或隔牆本身都不足以判定。",
+    "optionExplanations": [
+      "牆腳只是其中的接點位置。",
+      "正確：找出符合兩端側接條件的路徑，再評估。",
+      "天花名義吸音不是結構連通證明。",
+      "提高直傳損失不會免除側傳檢查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "ISO 10848-1:2017，建築構件側傳量測摘要",
+        "url": "https://www.iso.org/standard/67226.html"
+      },
+      {
+        "title": "ISO 12354-1:2017，空氣音直傳與側傳模型摘要",
+        "url": "https://www.iso.org/standard/70242.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3714",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3714,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜實測接點和案場不一定相同",
+    "question": "選用 ISO 10848 類型的實驗室側傳量測資料時，另一工程的接點連接形式、角度與尺寸和樣本不同。何者較有依據？",
+    "options": [
+      "兩工程只要是同種板材就能直接沿用",
+      "實測是國際方法，所以不必核對細部",
+      "能找到單值評級時即可忽略安裝差異",
+      "先核構件、接點和量測定義的可比性"
+    ],
+    "answer": 3,
+    "solution": "側傳量測是對指定組裝及量測範圍的描述，可給接點比較或預測模型用。若另一工程的側構件和連接方式改變，需要先核可比性及模型適用性。國際量測方法統一的是試驗描述，並沒有宣告各種接點會得到同一結果。",
+    "explanation": "側傳量測是對指定組裝及量測範圍的描述，可給接點比較或預測模型用。若另一工程的側構件和連接方式改變，需要先核可比性及模型適用性。國際量測方法統一的是試驗描述，並沒有宣告各種接點會得到同一結果。",
+    "optionExplanations": [
+      "只核板材未納入連接方式差異。",
+      "方法一致不保證物件的受聲結果一致。",
+      "單值也受實際安裝和頻帶分布影響。",
+      "正確：檢查抽取的資料能否代表新案。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "ISO 10848-1:2017，建築構件側傳量測摘要",
+        "url": "https://www.iso.org/standard/67226.html"
+      },
+      {
+        "title": "ISO 12354-1:2017，空氣音直傳與側傳模型摘要",
+        "url": "https://www.iso.org/standard/70242.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3715",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3715,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音側傳｜只改善最弱路徑後再排序",
+    "question": "同基準下，試驗原直路、側路 A、側路 B 的功率比例分別是萬分之 1、6、2。改善後 A 只剩原本四分之一且另外兩條未變。此時最大的單一路徑及總透射比為何？",
+    "options": [
+      "側路 A；萬分之 4.5",
+      "直路；萬分之 2.5",
+      "側路 B；萬分之 3.5",
+      "側路 B；萬分之 4.5"
+    ],
+    "answer": 3,
+    "solution": "把側路 A 的六先降成一點五個萬分點，再與直路的一及 B 的二並列，此時排序已轉成 B 最大。總量含三條完整途徑，所以一加一點五加二為四點五個萬分點，不能因某一路徑成為最弱環節就漏算其他。",
+    "explanation": "把側路 A 的六先降成一點五個萬分點，再與直路的一及 B 的二並列，此時排序已轉成 B 最大。總量含三條完整途徑，所以一加一點五加二為四點五個萬分點，不能因某一路徑成為最弱環節就漏算其他。",
+    "optionExplanations": [
+      "總量正確，但仍沿用改善前排序。",
+      "直路不是最大，且遺漏側路 B。",
+      "少加直路的一個萬分點。",
+      "正確：B 的兩個萬分點最大，和為四點五。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "題設房間聲學模型與量測。不是臺灣工程的隔音驗收標準。",
+    "explanationSources": [
+      {
+        "title": "NRC RR-331 第四版，§1.4 聲學路徑合成",
+        "url": "https://ccmpa.ca/wp-content/uploads/2019/01/20181220_RR-331_ASTC_Guide_4th_edition_final.pdf#page=17"
+      },
+      {
+        "title": "ISO 12354-1:2017，空氣音直傳與側傳模型摘要",
+        "url": "https://www.iso.org/standard/70242.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4750",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4750,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜以使用執照與管理組織判定",
+    "question": "臺中四棟公寓大廈擬依本市管理維護使用空間設置辦法申辦。僅按第三條適用對象，何者符合？",
+    "options": [
+      "民國九十二年已領使照，只有物業公司而無管理委員會或管理負責人",
+      "民國九十四年已領使照，已成立管理委員會",
+      "民國九十二年已領建造執照，九十四年才領使照，已有管理委員會",
+      "民國九十二年已領使照，已設管理負責人"
+    ],
+    "answer": 3,
+    "solution": "第三條的判斷基礎不是開工或建造執照，而是公寓大廈已在指定日期以前領得使用執照；同時須設有管理委員會或管理負責人。題示九十二年已領使照且有管理負責人者，已滿足這兩個適用要件，而不是因此自動核可各項空間設置。",
+    "explanation": "第三條的判斷基礎不是開工或建造執照，而是公寓大廈已在指定日期以前領得使用執照；同時須設有管理委員會或管理負責人。題示九十二年已領使照且有管理負責人者，已滿足這兩個適用要件，而不是因此自動核可各項空間設置。",
+    "optionExplanations": [
+      "單有物業管理公司不等同法定管理組織。",
+      "使照晚於適用時限。",
+      "應比使照領得日期，不比建造執照日期。",
+      "正確：使照時間及管理組織均合規。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公寓大廈管理維護使用空間設置辦法；100/06/15 府授法規字第1000110234號令訂定發布，依第八條及地方制度法第三十二條於 100/06/17 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公寓大廈管理維護使用空間設置辦法第 3 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000975"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4751",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4751,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜豁免計入的兩種面積",
+    "question": "臺中既有公寓大廈依地方辦法設置了符合一定規模、高度的管理維護使用空間。依第三條第二項，可免計哪兩項？",
+    "options": [
+      "基地面積及法定空地面積",
+      "總樓地板面積及公寓大廈應有部分",
+      "建築面積及總樓地板面積",
+      "建築面積及原土地登記面積"
+    ],
+    "answer": 2,
+    "solution": "第三條第二項對依辦法且符合一定規模、高度的管理維護使用空間，所定例外是得免計入建築面積與總樓地板面積。這是兩個特定建築面積項目，不表示增減土地登記的基地，也不表示逕行變更各戶的共同財產持分。",
+    "explanation": "第三條第二項對依辦法且符合一定規模、高度的管理維護使用空間，所定例外是得免計入建築面積與總樓地板面積。這是兩個特定建築面積項目，不表示增減土地登記的基地，也不表示逕行變更各戶的共同財產持分。",
+    "optionExplanations": [
+      "基地面積與法定空地不是本項免計標的。",
+      "各戶應有部分不是本項免計內容。",
+      "正確：兩種免計項目均明列於條文。",
+      "土地登記面積不包含在條文明定組合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公寓大廈管理維護使用空間設置辦法；100/06/15 府授法規字第1000110234號令訂定發布，依第八條及地方制度法第三十二條於 100/06/17 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公寓大廈管理維護使用空間設置辦法第 3 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000975"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4752",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4752,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜設施用途與共用性",
+    "question": "臺中某公寓大廈依地方辦法設置社區會客室，管理委員會提議將它約定給一戶專用。依第四條可否？",
+    "options": [
+      "可作個別住戶專用，因會客室不在列舉對象內",
+      "可以約定專用，只要不讓外人進入",
+      "可以約定專用，管委會自行同意即可",
+      "不得改為專用，應維持共用"
+    ],
+    "answer": 3,
+    "solution": "第四條將社區會客室納入管理維護使用空間類型，並對這些空間的財產使用性質另設要求：須作為共用部分，由管理委員會或管理負責人管理，不得約定專用。因此社區內部縱有此提議，也不能用決議取代明文的共用條件。",
+    "explanation": "第四條將社區會客室納入管理維護使用空間類型，並對這些空間的財產使用性質另設要求：須作為共用部分，由管理委員會或管理負責人管理，不得約定專用。因此社區內部縱有此提議，也不能用決議取代明文的共用條件。",
+    "optionExplanations": [
+      "社區會客室明列在第三款。",
+      "是否對外開放不是准許專用的判斷。",
+      "管委會同意不能排除不得約定專用。",
+      "正確：會客室屬列舉空間，須維持共用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公寓大廈管理維護使用空間設置辦法；100/06/15 府授法規字第1000110234號令訂定發布，依第八條及地方制度法第三十二條於 100/06/17 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公寓大廈管理維護使用空間設置辦法第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000975"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4753",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4753,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜未列舉空間的核定者",
+    "question": "臺中某社區擬設一種未列在地方辦法第四條第一項前八款的管理維護使用空間，並欲主張可適用第九款。何者依法可作為該款的核定？",
+    "options": [
+      "管理委員會主任委員自行核定",
+      "建築師於竣工報告自行核定",
+      "臺中市政府都市發展局核定",
+      "區分所有權人會議自行核定"
+    ],
+    "answer": 2,
+    "solution": "第四條第一項前八款列出典型空間，第九款保留其他類型，但須由都發局核定。區分所有權人會議決議與建築師出具證明都有其他程序功能，不能替代對未列舉類型的主管機關核定，也不能由管理人替主管機關認定。",
+    "explanation": "第四條第一項前八款列出典型空間，第九款保留其他類型，但須由都發局核定。區分所有權人會議決議與建築師出具證明都有其他程序功能，不能替代對未列舉類型的主管機關核定，也不能由管理人替主管機關認定。",
+    "optionExplanations": [
+      "主任委員無主管機關核定職權。",
+      "建築師提供證明而非核定類型。",
+      "正確：第九款明定由都發局核定。",
+      "社區決議不是此款核定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公寓大廈管理維護使用空間設置辦法；100/06/15 府授法規字第1000110234號令訂定發布，依第八條及地方制度法第三十二條於 100/06/17 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公寓大廈管理維護使用空間設置辦法第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000975"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4754",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4754,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜基地外移設及騎樓限制",
+    "question": "臺中某社區擬設附屬管理室。方案甲在原核准基地外租一塊地；方案乙設在原核准基地內但占用騎樓地。僅就第五條第一款這兩項條件，何者正確？",
+    "options": [
+      "僅乙符合，只要空間有一部分在原基地內",
+      "兩案均不符；應在原基地且不占騎樓",
+      "兩方案皆符合，因防火及交通可留待竣工查驗",
+      "僅甲符合，租約等同把地納入原核准基地"
+    ],
+    "answer": 1,
+    "solution": "第五條第一款同時要求管理維護使用空間在原核准公寓大廈建築基地內，且不得占用所列道路、騎樓地等。基地外土地使用權不會把租用地轉成原核准基地，而條文對最小通路寬度的另外規定，也不會使占用騎樓地通過本題檢核。",
+    "explanation": "第五條第一款同時要求管理維護使用空間在原核准公寓大廈建築基地內，且不得占用所列道路、騎樓地等。基地外土地使用權不會把租用地轉成原核准基地，而條文對最小通路寬度的另外規定，也不會使占用騎樓地通過本題檢核。",
+    "optionExplanations": [
+      "在原基地不會豁免騎樓地的限制。",
+      "正確：甲不在原基地、乙占用騎樓，分別違反不同條件。",
+      "本項本身已要求兩項位置條件。",
+      "租約不是原核准基地範圍變更。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公寓大廈管理維護使用空間設置辦法；100/06/15 府授法規字第1000110234號令訂定發布，依第八條及地方制度法第三十二條於 100/06/17 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公寓大廈管理維護使用空間設置辦法第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000975"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4755",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4755,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜原核准基地的建築面積上限",
+    "question": "臺中某公寓大廈的原使照基地面積七百五十平方公尺。新增及既有各管理維護使用空間的建築面積合計七十八平方公尺。只檢查第五條第三款，結果如何？",
+    "options": [
+      "未超過，法定上限為八十平方公尺",
+      "未超過，因規定有二百平方公尺的上限",
+      "超過，法定上限為七十五平方公尺",
+      "現有數據無法判斷，須先知道原地上總樓地板面積"
+    ],
+    "answer": 2,
+    "solution": "第五條第三款以原核准使用執照的基地面積算各處管理維護使用空間合計建築面積上限。七百五十平方公尺乘百分之十為七十五，七十八超過三平方公尺。原地面層以上總樓地板面積及二百平方公尺是下一款另一種面積檢核。",
+    "explanation": "第五條第三款以原核准使用執照的基地面積算各處管理維護使用空間合計建築面積上限。七百五十平方公尺乘百分之十為七十五，七十八超過三平方公尺。原地面層以上總樓地板面積及二百平方公尺是下一款另一種面積檢核。",
+    "optionExplanations": [
+      "八十並非七百五十的百分之十。",
+      "二百平方公尺不是本款建築面積上限。",
+      "正確：依原核准基地面積得七十五，合計大於上限。",
+      "檢核本款只需題示基地與合計建築面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公寓大廈管理維護使用空間設置辦法；100/06/15 府授法規字第1000110234號令訂定發布，依第八條及地方制度法第三十二條於 100/06/17 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公寓大廈管理維護使用空間設置辦法第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000975"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4756",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4756,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜總樓地板面積雙上限",
+    "question": "臺中某大廈原地面層以上總樓地板面積二千三百平方公尺，各管理維護使用空間樓地板面積合計二百零五平方公尺。只問第五條第四款，結果如何？",
+    "options": [
+      "不能判斷，應把原地面以下樓地板面積也加入比較",
+      "超過，雖小於地上總樓地板面積一成，仍逾二百平方公尺",
+      "未超過，二百平方公尺只用在屋頂層",
+      "未超過，原地上總樓地板面積一成為二百三十平方公尺"
+    ],
+    "answer": 1,
+    "solution": "第五條第四款限制這些空間的樓地板面積合計，既不能超過原地面層以上總樓地板面積一成，又不能超過二百平方公尺。二千三百的一成是二百三十，本案應取較嚴的二百作上限，所以二百零五不符，即使還沒到二百三十也一樣。",
+    "explanation": "第五條第四款限制這些空間的樓地板面積合計，既不能超過原地面層以上總樓地板面積一成，又不能超過二百平方公尺。二千三百的一成是二百三十，本案應取較嚴的二百作上限，所以二百零五不符，即使還沒到二百三十也一樣。",
+    "optionExplanations": [
+      "本款明定分母用地面層以上。",
+      "正確：正確套用兩個並列上限並取較嚴者。",
+      "本款不是只限制設於屋頂的個別空間。",
+      "忽略二百平方公尺的第二道上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公寓大廈管理維護使用空間設置辦法；100/06/15 府授法規字第1000110234號令訂定發布，依第八條及地方制度法第三十二條於 100/06/17 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公寓大廈管理維護使用空間設置辦法第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000975"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4757",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4757,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜地面一層與其他樓層高度",
+    "question": "臺中某社區管理空間不在原有合法頂蓋物範圍；由地面一層與其上第二層各設一間，兩層層高度均為三點八公尺。只查第五條第五款高度，哪個結果正確？",
+    "options": [
+      "兩層皆符合，統一適用四點二公尺",
+      "地面一層符合，第二層超過高度限制",
+      "兩層皆超過，統一適用三點六公尺",
+      "地面一層超過，第二層符合"
+    ],
+    "answer": 1,
+    "solution": "第五條第五款把地面一層與其他樓層分開，前者不超過四點二公尺，其他樓層不超過三點六公尺。同一個三點八公尺介於兩個上限之間，故用在地面一層可通過，用在第二層則不能；題示也沒有原有合法頂蓋高度例外。",
+    "explanation": "第五條第五款把地面一層與其他樓層分開，前者不超過四點二公尺，其他樓層不超過三點六公尺。同一個三點八公尺介於兩個上限之間，故用在地面一層可通過，用在第二層則不能；題示也沒有原有合法頂蓋高度例外。",
+    "optionExplanations": [
+      "四點二僅適用地面一層。",
+      "正確：三點八低於四點二，但高於三點六。",
+      "三點六不是地面一層通常上限。",
+      "兩種樓層的法定上限被顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公寓大廈管理維護使用空間設置辦法；100/06/15 府授法規字第1000110234號令訂定發布，依第八條及地方制度法第三十二條於 100/06/17 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公寓大廈管理維護使用空間設置辦法第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000975"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4758",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4758,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜屋頂開設的樓層與面積",
+    "question": "臺中一社區擬在屋頂層安排一層、九十九平方公尺的管理維護使用空間，題設無既有合法頂蓋。僅就第五條第六款的屋頂層規定，何者正確？",
+    "options": [
+      "屋頂不得設管理維護使用空間，一層亦不准",
+      "一層符合，但屋頂空間只能達五十平方公尺",
+      "九十九平方公尺符合，但至少應做兩層",
+      "一層及九十九平方公尺均在本款限制內"
+    ],
+    "answer": 3,
+    "solution": "第五條第六款把地面層最多二層與屋頂層最多一層區分，屋頂層另外要求面積不超過一百平方公尺。題示一層且九十九平方公尺同時符合該款，不過這不代表全案不必另外核對其他面積限制、樓層高度及申報程序。",
+    "explanation": "第五條第六款把地面層最多二層與屋頂層最多一層區分，屋頂層另外要求面積不超過一百平方公尺。題示一層且九十九平方公尺同時符合該款，不過這不代表全案不必另外核對其他面積限制、樓層高度及申報程序。",
+    "optionExplanations": [
+      "條文明定可以設置，並附有層數和面積限制。",
+      "屋頂層所定上限是一百而非五十。",
+      "本款規定屋頂最多一層，而非至少兩層。",
+      "正確：一層在樓層限制內，九十九低於一百。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公寓大廈管理維護使用空間設置辦法；100/06/15 府授法規字第1000110234號令訂定發布，依第八條及地方制度法第三十二條於 100/06/17 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公寓大廈管理維護使用空間設置辦法第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000975"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4759",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4759,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜合法既有頂蓋內的原高度",
+    "question": "臺中某社區確有原有合法頂蓋物，擬在其範圍內按原樓層高度設管理室。依第五條第七款，對高度的法定處理何者正確？",
+    "options": [
+      "得改成高於原樓層高度，因條文不再限制任何高度",
+      "原構造物合法即自動豁免第五條全部規定",
+      "可依原樓層高度設置，僅適用條文所列高度例外",
+      "只要有原有頂蓋，即使不合法也可適用原高度"
+    ],
+    "answer": 2,
+    "solution": "第五條第七款有兩個明確前提，設置點位在原有合法頂蓋物範圍內，並按原樓層高度設置。符合時得適用前二款的高度例外，但範圍不是整條法規的概括豁免，也沒有許可把原有高度再任意增加。",
+    "explanation": "第五條第七款有兩個明確前提，設置點位在原有合法頂蓋物範圍內，並按原樓層高度設置。符合時得適用前二款的高度例外，但範圍不是整條法規的概括豁免，也沒有許可把原有高度再任意增加。",
+    "optionExplanations": [
+      "得設的高度是原樓層高度，並非任意增高。",
+      "特定高度例外非第五條所有條件的豁免。",
+      "正確：以範圍與合法性為前提，按原高度處理。",
+      "條文要求原有合法頂蓋，不只事實存在。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公寓大廈管理維護使用空間設置辦法；100/06/15 府授法規字第1000110234號令訂定發布，依第八條及地方制度法第三十二條於 100/06/17 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公寓大廈管理維護使用空間設置辦法第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000975"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4760",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4760,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜並行的專項審議",
+    "question": "臺中某社區維護空間設置確實涉及都市設計及開放空間審議。除辦法的一般申報外，依第五條第八款尚須如何辦理？",
+    "options": [
+      "只要都發局收下申報書即可取代各審議",
+      "由區分所有權人會議附註同意即可取代",
+      "請建築師簽證後即可免除各該審議",
+      "應經各該審查委員會審議通過"
+    ],
+    "answer": 3,
+    "solution": "第五條第八款不是要求所有空間無條件送兩種審議，而是涉及都市設計、開放空間審議規定的事項，應由各該審查委員會審議通過。題目已給涉及兩個領域，故不得用社區表決、建築師證明或事後收件來替代相應的審查結果。",
+    "explanation": "第五條第八款不是要求所有空間無條件送兩種審議，而是涉及都市設計、開放空間審議規定的事項，應由各該審查委員會審議通過。題目已給涉及兩個領域，故不得用社區表決、建築師證明或事後收件來替代相應的審查結果。",
+    "optionExplanations": [
+      "收件與實際審議通過不同。",
+      "社區內部決議不能代替外部審議。",
+      "法定專業證明並無免除條文明定審議的效果。",
+      "正確：涉及的專項應由各該審查委員會審議通過。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公寓大廈管理維護使用空間設置辦法；100/06/15 府授法規字第1000110234號令訂定發布，依第八條及地方制度法第三十二條於 100/06/17 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公寓大廈管理維護使用空間設置辦法第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000975"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4761",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4761,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜社區決議與竣工後申報",
+    "question": "臺中某公寓大廈擬依辦法設置管理維護空間。只問第六條的決議、申報主體與時點，哪個流程正確？",
+    "options": [
+      "管理負責人自己決議，完工後由所有住戶個別申報",
+      "管委會自己決議，完工前由設計人代替法定主體申報",
+      "區分所有權人會議決議，完工後由管委會或管理負責人申報",
+      "住戶口頭同意後由施工廠商申報，不必等完工"
+    ],
+    "answer": 2,
+    "solution": "第六條把社區同意和完工申報交給不同角色。設置須先有區分所有權人會議決議，施工完成後才能由管理委員會或管理負責人檢附書圖文件向都發局申報。不能以施工承攬契約替代決議，也不將申報責任分給所有住戶。",
+    "explanation": "第六條把社區同意和完工申報交給不同角色。設置須先有區分所有權人會議決議，施工完成後才能由管理委員會或管理負責人檢附書圖文件向都發局申報。不能以施工承攬契約替代決議，也不將申報責任分給所有住戶。",
+    "optionExplanations": [
+      "不能用管理人個人決定替代會議，也不用各戶申報。",
+      "管委會不取代區分所有權人會議，且時點不同。",
+      "正確：決議主體、申報主體及完工時點均相符。",
+      "缺少正式決議且申報主體不符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公寓大廈管理維護使用空間設置辦法；100/06/15 府授法規字第1000110234號令訂定發布，依第八條及地方制度法第三十二條於 100/06/17 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公寓大廈管理維護使用空間設置辦法第 6 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000975"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4762",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4762,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜配置與平面圖的比例",
+    "question": "臺中社區維護空間竣工申報備妥一比五百的配置圖及一比二百五十的平面圖。就第六條的比例要求，何者正確？",
+    "options": [
+      "兩份圖比例都合格",
+      "兩份圖均過小，統一要求一比二百",
+      "配置圖比例合格，平面圖比例過小",
+      "配置圖比例過小，平面圖合格"
+    ],
+    "answer": 2,
+    "solution": "第六條配置圖比例不得小於六百分之一，因此一比五百的比例較大而符合。平面圖不得小於二百分之一，一比二百五十的比例反而較小，不符合。檢查比例尺實際分數，不能把分母較大當作比例較大，也不能把不同用途圖面套同一界線。",
+    "explanation": "第六條配置圖比例不得小於六百分之一，因此一比五百的比例較大而符合。平面圖不得小於二百分之一，一比二百五十的比例反而較小，不符合。檢查比例尺實際分數，不能把分母較大當作比例較大，也不能把不同用途圖面套同一界線。",
+    "optionExplanations": [
+      "平面圖仍需至少一比二百。",
+      "配置圖另有一比六百的下限，不與平面圖相同。",
+      "正確：配置圖達下限，平面圖未達。",
+      "兩種比例與條文比較的結果被對調。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公寓大廈管理維護使用空間設置辦法；100/06/15 府授法規字第1000110234號令訂定發布，依第八條及地方制度法第三十二條於 100/06/17 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公寓大廈管理維護使用空間設置辦法第 6 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000975"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4763",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4763,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜結構與設備專業證明",
+    "question": "臺中社區設置的管理維護空間申報時，涉及結構與設備專業工程。依第六條第八款，對申報文件如何處理？",
+    "options": [
+      "專業工程部分可用建築師委託之相關專業工業技師簽證代替",
+      "結構或設備部分一律不得使用技師簽證文件",
+      "有廠商出貨證明即可免所有專業工程簽證",
+      "任一技師簽名均可替代全部書件和建築師證明"
+    ],
+    "answer": 0,
+    "solution": "第六條第八款一般要求建築師出具符合第五條的證明文件，但涉及結構及設備等專業工程部分，得以建築師委託的相關專業工業技師簽證文件替代。這是針對專業部分的例外，不把其他書件與建築師的一般文件全部免除。",
+    "explanation": "第六條第八款一般要求建築師出具符合第五條的證明文件，但涉及結構及設備等專業工程部分，得以建築師委託的相關專業工業技師簽證文件替代。這是針對專業部分的例外，不把其他書件與建築師的一般文件全部免除。",
+    "optionExplanations": [
+      "正確：限於專業部分及受建築師委託的相關技師。",
+      "條文確有明定可以替代的情況。",
+      "出貨證明無法代替工程專業簽證。",
+      "不能由任意技師替代全套申報文件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公寓大廈管理維護使用空間設置辦法；100/06/15 府授法規字第1000110234號令訂定發布，依第八條及地方制度法第三十二條於 100/06/17 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公寓大廈管理維護使用空間設置辦法第 6 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000975"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4764",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4764,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜納入定期公共安全檢查",
+    "question": "臺中社區依法完成一間維護管理室，管理人認為該空間得免計面積，應一併免定期公共安全檢查。依第七條，哪一判斷正確？",
+    "options": [
+      "只在每次移轉所有權才需要公共安全檢查",
+      "仍應納入定期公共安全檢查範圍",
+      "由社區規約自行決定是否納管，法規無要求",
+      "有減免面積就免去定期公共安全檢查"
+    ],
+    "answer": 1,
+    "solution": "第七條明定依辦法設置的管理維護使用空間應納入定期公共安全檢查範圍。面積是否免計和後續安全檢查是兩個不同制度，條文沒有因不計建築面積或總樓地板面積就取消檢查的連動規定，也不以所有權有無異動決定。",
+    "explanation": "第七條明定依辦法設置的管理維護使用空間應納入定期公共安全檢查範圍。面積是否免計和後續安全檢查是兩個不同制度，條文沒有因不計建築面積或總樓地板面積就取消檢查的連動規定，也不以所有權有無異動決定。",
+    "optionExplanations": [
+      "條文是定期要求，不等到移轉才適用。",
+      "正確：第七條有明定後續應納入檢查。",
+      "社區規約不能解除明定檢查義務。",
+      "面積減免不連動免安全檢查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公寓大廈管理維護使用空間設置辦法；100/06/15 府授法規字第1000110234號令訂定發布，依第八條及地方制度法第三十二條於 100/06/17 生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公寓大廈管理維護使用空間設置辦法第 7 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000975"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4765",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4765,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜歷年綜合設計納管",
+    "question": "臺中一基地的開放空間原依實施都市計畫地區建築基地綜合設計鼓勵辦法廢止前已納管。僅問市府開放空間管理維護要點第三點，何者正確？",
+    "options": [
+      "廢止前已納管的該開放空間仍在要點定義內",
+      "只有舊辦法廢止後敷設者才算開放空間",
+      "舊案須先實質改成現行新建開放空間才可能納入定義",
+      "該鼓勵辦法廢止後，所有先前納管空間一律排除"
+    ],
+    "answer": 0,
+    "solution": "第三點的定義兼顧既存與現行案件，不只引用建築技術規則對開放空間的定義，也包含特定綜合設計鼓勵辦法廢止前已納管者。題示在指定舊辦法廢止前納管，沒有因原建築獎勵辦法廢止即失去本要點的管理身分。",
+    "explanation": "第三點的定義兼顧既存與現行案件，不只引用建築技術規則對開放空間的定義，也包含特定綜合設計鼓勵辦法廢止前已納管者。題示在指定舊辦法廢止前納管，沒有因原建築獎勵辦法廢止即失去本要點的管理身分。",
+    "optionExplanations": [
+      "正確：舊辦法廢止前已納管者仍列入本要點。",
+      "前後時點顛倒，本處是廢止前納管。",
+      "重做或按現行規格重新納管不是本款定義條件。",
+      "忽略要點保留指定舊案的文義。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築基地開放空間管理維護要點；105/05/23 府授都管字第1050109043號令訂定，發布令明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築基地開放空間管理維護要點第 3 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002742"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4766",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4766,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜現況照片不是固定張數",
+    "question": "臺中某基地開放空間竣工後，起造人申請使用執照，已準備竣工圖說及現況照片。依要點第四點，審查照片的角度及張數，應採何種基準？",
+    "options": [
+      "以能表示開放空間全貌為準",
+      "由起造人只選照片最好看的局部",
+      "統一規定每個基地恰好四張",
+      "只要有一張附地籍圖即可免檢查現況照片"
+    ],
+    "answer": 0,
+    "solution": "第四點要求竣工圖說與現況照片一起送件供勘驗，並針對不同基地的實況，將照片角度及張數的要求寫成能表示開放空間全貌。法規未提供固定張數可不問完整性，單一地籍圖或只能呈現局部的照片也不能取代全貌資訊。",
+    "explanation": "第四點要求竣工圖說與現況照片一起送件供勘驗，並針對不同基地的實況，將照片角度及張數的要求寫成能表示開放空間全貌。法規未提供固定張數可不問完整性，單一地籍圖或只能呈現局部的照片也不能取代全貌資訊。",
+    "optionExplanations": [
+      "正確：法規以呈現全貌為客觀基準。",
+      "局部美觀不能取代展示全貌。",
+      "條文不使用一律四張的數量。",
+      "地籍圖不能替代規定附送的現況照片。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築基地開放空間管理維護要點；105/05/23 府授都管字第1050109043號令訂定，發布令明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築基地開放空間管理維護要點第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002742"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4767",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4767,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜新案執行計畫的提交時點",
+    "question": "臺中某新建案須新設並維護開放空間，且不是要點生效前已領建照的過渡案件。依第五點一般規則，起造人應在哪個階段檢附管理維護執行計畫書？",
+    "options": [
+      "辦理建造執照時",
+      "申請使用執照時才一律首次檢附",
+      "工程開放使用滿一年時",
+      "管理委員會成立後再由管委會首次補送"
+    ],
+    "answer": 0,
+    "solution": "第五點先定一般建造執照案件，起造人辦理建造執照時即應附管理維護執行計畫書，並另外對要點生效前已取得建照、尚未取得使照的案件給過渡規則。題設排除過渡情形，故不能套用無建照變更時才於使照檢附的例外。",
+    "explanation": "第五點先定一般建造執照案件，起造人辦理建造執照時即應附管理維護執行計畫書，並另外對要點生效前已取得建照、尚未取得使照的案件給過渡規則。題設排除過渡情形，故不能套用無建照變更時才於使照檢附的例外。",
+    "optionExplanations": [
+      "正確：一般新案在辦理建造執照時即附上。",
+      "在使照檢附是特定過渡情形，不適用此題。",
+      "正式開始使用後不是一般提交時點。",
+      "管委會成立後的移交並非起造人首次檢附義務。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築基地開放空間管理維護要點；105/05/23 府授都管字第1050109043號令訂定，發布令明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築基地開放空間管理維護要點第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002742"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4768",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4768,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜既有建照而未變更的過渡程序",
+    "question": "某臺中案在開放空間管理維護要點生效以前已領建造執照、尚未領使用執照，接下來完全不辦變更建造執照。起造人應在哪一步補檢附執行計畫書？",
+    "options": [
+      "必須先申請一次沒有實質內容的變更建照再檢附",
+      "公共設施完成移交後再由管委會首次送件",
+      "不用補檢附，生效前領建照即永久排除",
+      "併同申請使用執照時檢附"
+    ],
+    "answer": 3,
+    "solution": "第五點對生效前有建照無使照的案件分兩條支線。有申請變更建造執照者，於變更時併附；沒有變更建造執照者，則併申請使用執照時檢附。題示沒有變更，不必創造一次變更申請，既有建照也不會形成永遠免除的資格。",
+    "explanation": "第五點對生效前有建照無使照的案件分兩條支線。有申請變更建造執照者，於變更時併附；沒有變更建造執照者，則併申請使用執照時檢附。題示沒有變更，不必創造一次變更申請，既有建照也不會形成永遠免除的資格。",
+    "optionExplanations": [
+      "條文已直接指定無變更時的規則。",
+      "公共設施移交是另一時點及法律動作。",
+      "舊案有過渡安排而非全面免除。",
+      "正確：無建照變更支線明定併申請使照提交。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築基地開放空間管理維護要點；105/05/23 府授都管字第1050109043號令訂定，發布令明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築基地開放空間管理維護要點第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002742"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4769",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4769,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜維護計畫的必要內容",
+    "question": "臺中一基地的設計團隊所擬開放空間管理維護執行計畫，只有開放空間的效果圖，未寫維護方式。依第六點，下列何者確實屬要求記載事項？",
+    "options": [
+      "設施、管理維護事項及方式",
+      "區分所有權人的住宅出租紀錄及租金預測",
+      "施工廠商每月承包收入及現場人員排班",
+      "建物銷售總價及所有預售戶的各別付款方式"
+    ],
+    "answer": 0,
+    "solution": "第六點要求執行計畫載明開放空間設施、該等設施的管理維護事項，以及具體管理維護方式等。效果圖可以幫助辨識位置與外觀，但沒有告訴交接者日常如何管理，不能替代實質的執行方式；個別住宅銷售或租金則不屬題問列舉。",
+    "explanation": "第六點要求執行計畫載明開放空間設施、該等設施的管理維護事項，以及具體管理維護方式等。效果圖可以幫助辨識位置與外觀，但沒有告訴交接者日常如何管理，不能替代實質的執行方式；個別住宅銷售或租金則不屬題問列舉。",
+    "optionExplanations": [
+      "正確：設施及其管理事項、維護方式均有明列。",
+      "個別出租經濟資訊不是此點所問的管理方式。",
+      "施工廠商排班與開放後管理不相同。",
+      "銷售條件不能代替開放空間維護規則。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築基地開放空間管理維護要點；105/05/23 府授都管字第1050109043號令訂定，發布令明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築基地開放空間管理維護要點第 6 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002742"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4770",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4770,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜所有權以外的執行責任",
+    "question": "臺中某開放空間的實際使用人並非所有權人，他認為執行計畫的遵守義務只約束產權名義人。依第七點，何者正確？",
+    "options": [
+      "使用人也是應遵守執行計畫的對象",
+      "只有都發局派員巡查時使用人才需要遵守",
+      "移交管理後改由建築師個人遵守即可",
+      "使用人只在兼為所有權人時才應遵守"
+    ],
+    "answer": 0,
+    "solution": "第七點並非只對開放空間所有權人課予遵守義務，還明列使用人、管理委員會或管理負責人等。題示使用人雖沒有不動產權利名義，仍在規範對象中；都發局有沒有到場抽查，不會改變執行計畫原本應持續遵守的義務。",
+    "explanation": "第七點並非只對開放空間所有權人課予遵守義務，還明列使用人、管理委員會或管理負責人等。題示使用人雖沒有不動產權利名義，仍在規範對象中；都發局有沒有到場抽查，不會改變執行計畫原本應持續遵守的義務。",
+    "optionExplanations": [
+      "正確：使用人被單獨列入，並非所有權人的附屬身分。",
+      "稽查只是監督手段，不是義務成立要件。",
+      "移交不會把使用人的遵守義務轉給設計者。",
+      "不須同時具有所有權人身分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築基地開放空間管理維護要點；105/05/23 府授都管字第1050109043號令訂定，發布令明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築基地開放空間管理維護要點第 7 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002742"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4771",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4771,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜公寓大廈規約草約記載",
+    "question": "臺中某新建公寓大廈有應依要點管理之開放空間。依第八點，起造人準備公寓大廈管理文件時，執行計畫書應納入何處？",
+    "options": [
+      "只有施工廠商工程承攬契約",
+      "公寓大廈管理規約草約",
+      "只登在都發局內部地籍圖，不必放入社區文件",
+      "每次區權會的口頭報告即可"
+    ],
+    "answer": 1,
+    "solution": "第八點依建築類型分流，明定開放空間屬公寓大廈時，應把執行計畫書列入公寓大廈管理規約草約。此要求使社區管理架構能接續原本的維護內容，不只是發包文件的契約管理，也不能以住戶口頭報告取代正式草約。",
+    "explanation": "第八點依建築類型分流，明定開放空間屬公寓大廈時，應把執行計畫書列入公寓大廈管理規約草約。此要求使社區管理架構能接續原本的維護內容，不只是發包文件的契約管理，也不能以住戶口頭報告取代正式草約。",
+    "optionExplanations": [
+      "施工承攬契約不等同行政所要求的草約。",
+      "正確：條文指定公寓大廈管理規約草約。",
+      "只有土地資料揭示不足以完成公寓管理文件要求。",
+      "口頭報告不能取代列入書面草約。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築基地開放空間管理維護要點；105/05/23 府授都管字第1050109043號令訂定，發布令明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築基地開放空間管理維護要點第 8 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002742"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4772",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4772,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜非公寓大廈出租揭露",
+    "question": "臺中一座非公寓大廈建築並附有受管理的公共開放空間，屋主出租其房屋。依要點第八點的非公寓大廈路徑，何種做法才符合？",
+    "options": [
+      "將開放空間執行計畫書列入出租契約",
+      "只有房屋出售才須列入契約，出租不必",
+      "只在市場招租時口頭說明，不必列入契約",
+      "只把計畫納入公寓大廈規約草約即可"
+    ],
+    "answer": 0,
+    "solution": "第八點後段處理非公寓大廈建築及公共開放空間，所有權人出售、移轉或出租等情形須把計畫書列入契約。題示是出租而且不是公寓大廈，不適用社區管理規約草約的前段方式；租賃契約的記載讓承租端得知實際使用規則。",
+    "explanation": "第八點後段處理非公寓大廈建築及公共開放空間，所有權人出售、移轉或出租等情形須把計畫書列入契約。題示是出租而且不是公寓大廈，不適用社區管理規約草約的前段方式；租賃契約的記載讓承租端得知實際使用規則。",
+    "optionExplanations": [
+      "正確：出租在後段列舉內，應反映於契約。",
+      "後段除移轉外也明列出租。",
+      "告知不等同依規列入契約。",
+      "公寓大廈規約草約屬不同類型。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築基地開放空間管理維護要點；105/05/23 府授都管字第1050109043號令訂定，發布令明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築基地開放空間管理維護要點第 8 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002742"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4773",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4773,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜開放空間管理文件交接",
+    "question": "臺中某公寓大廈已正式成立管理委員會，附設公共開放空間。依第九點，關於執行計畫書如何交接，何者正確？",
+    "options": [
+      "原設計建築師永遠保管，不納公共設施移交",
+      "起造人等委員會改選時再交，且不列移交項目",
+      "僅交主管機關留存，無須移交正式成立的委員會",
+      "起造人移交管理委員會接管，並列公共設施移交項目"
+    ],
+    "answer": 3,
+    "solution": "第九點以管理委員會正式成立或管理負責人推選為文件責任交接的前提，屆時由起造人移交執行計畫書，指定管理委員會或管理負責人接管，同時列入公共設施移交項目。主管機關先前已持規劃資料，不代表可以忽略管理端的交接。",
+    "explanation": "第九點以管理委員會正式成立或管理負責人推選為文件責任交接的前提，屆時由起造人移交執行計畫書，指定管理委員會或管理負責人接管，同時列入公共設施移交項目。主管機關先前已持規劃資料，不代表可以忽略管理端的交接。",
+    "optionExplanations": [
+      "建築師沒有條文所定永遠保管的角色。",
+      "正式成立即觸發交接，不必等待改選。",
+      "主管機關留存不替代交給管理委員會。",
+      "正確：交付主體、接管者與移交清單三點皆正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築基地開放空間管理維護要點；105/05/23 府授都管字第1050109043號令訂定，發布令明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築基地開放空間管理維護要點第 9 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002742"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4774",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4774,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜使照後列管與不定期抽查",
+    "question": "臺中某開放空間已取得使用執照。依第十點，都發局後續管理如何安排？",
+    "options": [
+      "只能固定每十二個月抽查一次，不能另行抽查",
+      "列管並不定期抽查，違規時依情形循相關法令辦理",
+      "取得使用執照後即解除列管，不再抽查",
+      "僅有住戶報案後才能列管，未報不能處理"
+    ],
+    "answer": 1,
+    "solution": "第十點將已核發使用執照的開放空間作為管理對象，要求都發局列管並不定期抽查，發現違規則視情形依相關法令辦理。取得使用執照不是不必維護的終點，也不表示市府只能依固定週期或等收到住戶報案才作行政管理。",
+    "explanation": "第十點將已核發使用執照的開放空間作為管理對象，要求都發局列管並不定期抽查，發現違規則視情形依相關法令辦理。取得使用執照不是不必維護的終點，也不表示市府只能依固定週期或等收到住戶報案才作行政管理。",
+    "optionExplanations": [
+      "不定期抽查不得理解為固定年檢。",
+      "正確：使照後持續列管，抽查採不定期方式。",
+      "使用執照核發是列管情形之一，而非解除。",
+      "條文未把住戶報案設為列管前提。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築基地開放空間管理維護要點；105/05/23 府授都管字第1050109043號令訂定，發布令明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築基地開放空間管理維護要點第 10 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002742"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4775",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4775,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜既有沿街空間的連續淨寬",
+    "question": "臺中一處沿街步道式開放空間，里程多數有一點八公尺供連續通行，但中間瓶頸只剩一點四公尺。假定是第十一點所述查處例外時點以前既有設施且其餘要件都具備。僅問該點的步道尺度，能否適用？",
+    "options": [
+      "不能，沿街步道全線必須保有二點五公尺",
+      "能，平均寬度大於一點五公尺已足",
+      "不能，須全線留設一點五公尺以上連接通行",
+      "能，瓶頸寬度至少一公尺即可"
+    ],
+    "answer": 2,
+    "solution": "第十一點第一款的尺度檢核不是取平均，而是沿街步道式開放空間全線留設至少一點五公尺的寬度連接供通行。題示瓶頸一點四低於一點五，故即使多數路段更寬仍未符合。二點五公尺是廣場式開放空間開放進出口的另一尺度。",
+    "explanation": "第十一點第一款的尺度檢核不是取平均，而是沿街步道式開放空間全線留設至少一點五公尺的寬度連接供通行。題示瓶頸一點四低於一點五，故即使多數路段更寬仍未符合。二點五公尺是廣場式開放空間開放進出口的另一尺度。",
+    "optionExplanations": [
+      "二點五不適用本款全線步道。",
+      "平均值會掩蓋一段不足，不符條文。",
+      "正確：全線要通過，瓶頸一點四不合格。",
+      "法定寬度不是一公尺。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築基地開放空間管理維護要點；105/05/23 府授都管字第1050109043號令訂定，發布令明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築基地開放空間管理維護要點第 11 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002742"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4776",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4776,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜廣場既有例外的進出口寬度",
+    "question": "臺中某廣場式開放空間有符合題示時點的既有設施，沒有占用或安全阻礙，並已每日九時至十九時提供通行休憩。但其可用進出口只有二點四公尺。只檢核第十一點第二款，結果如何？",
+    "options": [
+      "二點四公尺符合，但須開放至二十時才合規",
+      "時間符合但進出口寬度不符",
+      "開放時間已符合，可抵掉寬度不足",
+      "進出口超過一點五公尺，時間和寬度都合格"
+    ],
+    "answer": 1,
+    "solution": "第十一點第二款同時要求廣場式開放空間至少每日九時至十九時供公眾通行休憩，並留開放進出口至少二點五公尺。題示對外開放時間達標，二點四公尺仍小於二點五的門檻，不因開足十小時而可抵扣寬度差額。",
+    "explanation": "第十一點第二款同時要求廣場式開放空間至少每日九時至十九時供公眾通行休憩，並留開放進出口至少二點五公尺。題示對外開放時間達標，二點四公尺仍小於二點五的門檻，不因開足十小時而可抵扣寬度差額。",
+    "optionExplanations": [
+      "二點四小於二點五，且十九時已符合時間。 ",
+      "正確：分辨時間與開口的兩項並列條件，僅寬度失敗。",
+      "符合時間不能補正寬度缺口。",
+      "一點五公尺是沿街步道式全線尺度，不是本款。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築基地開放空間管理維護要點；105/05/23 府授都管字第1050109043號令訂定，發布令明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築基地開放空間管理維護要點第 11 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002742"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4777",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4777,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市社區空間與公共開放管理｜既有設施主張的年代舉證",
+    "question": "臺中某開放空間裡有舊設施，管理委員會想援用第十一點所定既有設施列管例外，但成立年代不清。依該點，應由誰舉證該設施先前已存在？",
+    "options": [
+      "只有最初繪圖的建築師，現行管理者不可提供",
+      "只有土地登記機關依首次登記日期推定",
+      "只有都發局自行蒐證，當事人毋須舉證",
+      "所有權人、使用人、管理委員會或管理負責人"
+    ],
+    "answer": 3,
+    "solution": "第十一點針對一定日期前已存在或既有的開放空間內設施，除了其他條件外，將既有事實的舉證交給所有權人、使用人、管理委員會或管理負責人。能提出先前已存在的證據，與主管機關判斷是否符合列管例外，是兩個不同角色。",
+    "explanation": "第十一點針對一定日期前已存在或既有的開放空間內設施，除了其他條件外，將既有事實的舉證交給所有權人、使用人、管理委員會或管理負責人。能提出先前已存在的證據，與主管機關判斷是否符合列管例外，是兩個不同角色。",
+    "optionExplanations": [
+      "法規未將舉證專屬於原設計建築師。",
+      "時間事實不由土地登記機關一概推定。",
+      "都發局可以審核或拍照列管，但舉證有指定對象。",
+      "正確：符合條文列出的舉證對象範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築基地開放空間管理維護要點；105/05/23 府授都管字第1050109043號令訂定，發布令明定即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築基地開放空間管理維護要點第 11 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002742"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4067",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4067,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜壓力分布及觀測範圍",
+    "question": "一個基礎承壓試驗將土工格室描述成「有高度的相連格室」，另有一種只有平面的格網。哪個比較最合理？",
+    "options": [
+      "只需看材料顏色就能辨認是否有側向限制",
+      "不能只因同為加勁材料，就假定兩者空間約束完全相同",
+      "有格字即說明兩個模型受力邊界一定完全相同",
+      "只有土的重量會影響機械反應，格室高度不用記"
+    ],
+    "answer": 1,
+    "solution": "格室含有具高度的側壁，土體在各個單元中可與壁面形成一種接觸；單一平面格網不一定有這類三維圍合。若欲比較應力、位移或黏結，需要分開描述材料、加勁構形及支承。把名稱相似當相同，不會提供幾何或試驗證據。",
+    "explanation": "格室含有具高度的側壁，土體在各個單元中可與壁面形成一種接觸；單一平面格網不一定有這類三維圍合。若欲比較應力、位移或黏結，需要分開描述材料、加勁構形及支承。把名稱相似當相同，不會提供幾何或試驗證據。",
+    "optionExplanations": [
+      "同色材料仍可做完全不同的構形",
+      "正確：幾何維度不同，須各看力路、側界及量測",
+      "相同通稱不能補上立體幾何",
+      "格室高度與側向約束有關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4068",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4068,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜壓力分布及觀測範圍",
+    "question": "假想土工格室墊層試驗使用一塊 0.20×0.30 m 的矩形試載板，力計讀 7.2 kN。若僅算基礎模型接觸的名義平均壓力，應為何？",
+    "options": [
+      "120 kPa",
+      "24 kPa",
+      "7.2 kPa",
+      "36 kPa"
+    ],
+    "answer": 0,
+    "solution": "名義應力的分母為試載板在土上所占的投影接觸面積，零點二公尺乘零點三為零點零六平方公尺。七點二千牛頓除以零點零六得到每平方公尺一百二十千牛頓。題目沒有提供板下每點的實際分布，因此不能把平均說成各處恰好一樣。",
+    "explanation": "名義應力的分母為試載板在土上所占的投影接觸面積，零點二公尺乘零點三為零點零六平方公尺。七點二千牛頓除以零點零六得到每平方公尺一百二十千牛頓。題目沒有提供板下每點的實際分布，因此不能把平均說成各處恰好一樣。",
+    "optionExplanations": [
+      "正確：按載板長寬求面積，力量除後是千帕",
+      "沒保留第二邊尺寸所對應的面積",
+      "只將讀到的力量換了名稱",
+      "只除單一方向的尺寸，量綱不對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4069",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4069,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜壓力分布及觀測範圍",
+    "question": "假想土槽模型中載板中央面壓讀為 50 kPa，對應的小區域 0.08 m²；外側同方向區域平均 30 kPa、面積 0.12 m²。若兩區互不重疊，合計向下力是多少？",
+    "options": [
+      "9.6 kN",
+      "8.0 kN",
+      "7.6 kN",
+      "11.6 kN"
+    ],
+    "answer": 2,
+    "solution": "兩個量測區各有不同面積和平均壓力，應逐一相乘才得到力量。中央是五十乘零點零八等於四，外側三十乘零點一二得三點六，合七點六千牛頓。兩壓力值不應單獨平均後套總面積，因為兩區面積不等。",
+    "explanation": "兩個量測區各有不同面積和平均壓力，應逐一相乘才得到力量。中央是五十乘零點零八等於四，外側三十乘零點一二得三點六，合七點六千牛頓。兩壓力值不應單獨平均後套總面積，因為兩區面積不等。",
+    "optionExplanations": [
+      "並非原指定兩區的合力",
+      "以等權壓力平均替代面積加權",
+      "正確：按局部面積乘其相對應的壓力後加總",
+      "重複加算中央的反力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4070",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4070,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜壓力分布及觀測範圍",
+    "question": "格室模型試驗在同一載重下先後取兩個壓力位置：一個在載板表面下，另一個在整個墊層下方。可否只因都報 kPa 就直接把它們當成同一位置的壓力？",
+    "options": [
+      "不可，因此第二支表所讀數一律無意義",
+      "可以，總力量相同使任意深處必有同一應力",
+      "可以，只要使用同樣型號的壓力計",
+      "不可，深度與測點範圍不同可能得不同應力"
+    ],
+    "answer": 3,
+    "solution": "施力可以經過填料與格室沿深度及平面重新分布，因此總載重相同不能解成各個觀測面的各點數值一樣。比較時需保留測表方向、所在位置、作用面積及同步條件；若有差也不應直接推定一支表必然錯誤。",
+    "explanation": "施力可以經過填料與格室沿深度及平面重新分布，因此總載重相同不能解成各個觀測面的各點數值一樣。比較時需保留測表方向、所在位置、作用面積及同步條件；若有差也不應直接推定一支表必然錯誤。",
+    "optionExplanations": [
+      "下方壓力可用來了解該測點的反應",
+      "總力不代表每點平均壓力同值",
+      "感測器型號一致仍可量到不同位置",
+      "正確：讀值須對應到原本的物理位置與量測區域"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4071",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4071,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜壓力分布及觀測範圍",
+    "question": "教材設兩個格室墊層假想壓力區。甲的觀測合力 24 kN 分布在 0.30 m²，乙相同合力在 0.48 m²。若只假定各自區域內均勻，乙的名義平均壓力是甲的幾倍？",
+    "options": [
+      "0.375 倍",
+      "0.625 倍",
+      "1.000 倍",
+      "1.600 倍"
+    ],
+    "answer": 1,
+    "solution": "相同合力若由較大的面積承擔，平均壓力會較小。甲除零點三得八十千帕，乙除零點四八得五十，乙對甲是五十除八十等於零點六二五。若問相對減少量才會用一扣此比值，不能在本題把兩者混為一談。",
+    "explanation": "相同合力若由較大的面積承擔，平均壓力會較小。甲除零點三得八十千帕，乙除零點四八得五十，乙對甲是五十除八十等於零點六二五。若問相對減少量才會用一扣此比值，不能在本題把兩者混為一談。",
+    "optionExplanations": [
+      "這是相對減少比例，不是剩餘份額",
+      "正確：同力時壓力依面積的反比取得",
+      "兩試件的分母面積並不相同",
+      "面積比直接做正比，是倒過來的結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4072",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4072,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜壓力分布及觀測範圍",
+    "question": "假想兩組土工格室模型在相同施載點，底部壓力計中心讀值相同。一組另有兩側壓力，另一組沒有。能否說所有底面壓力曲線吻合？",
+    "options": [
+      "可以，儀器型號一致就可把測值套用所有位置",
+      "可以，中點值會唯一決定全底面的分布",
+      "不能，僅能就中心那一點確認觀測相近",
+      "不能，因此中心的量值也不得保留"
+    ],
+    "answer": 2,
+    "solution": "中心指標相同沒有提供周邊的獨立資料，因此很多種沿平面的壓力分布都可通過同一點。應分模式呈現觀測位置、校正及測區；有邊界模型可以估計，但不得當成未測位置的直接資料。中心值可保留，用來比較同一物理量。",
+    "explanation": "中心指標相同沒有提供周邊的獨立資料，因此很多種沿平面的壓力分布都可通過同一點。應分模式呈現觀測位置、校正及測區；有邊界模型可以估計，但不得當成未測位置的直接資料。中心值可保留，用來比較同一物理量。",
+    "optionExplanations": [
+      "相同量具也會在不同位置讀到不同資料",
+      "單點不足以唯一恢復底面反應",
+      "正確：一點相近不表示完整空間分布相等",
+      "仍可保留有依據的中心讀值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4073",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4073,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜壓力分布及觀測範圍",
+    "question": "假想格室壓力圖使用「同一所測切面之總反力」與「最高區域平均壓力」兩欄。兩試體的總反力一樣，甲的最高區壓力較大。兩結果可否並存？",
+    "options": [
+      "不行；兩欄有相同單位所以只能取同值",
+      "可以；同一總反力可由不同面積分布形成",
+      "不行；壓力局部最高便使全局總力必較大",
+      "可以；但最高壓力可代替所有未量區的讀值"
+    ],
+    "answer": 1,
+    "solution": "總反力是整個指定區域中壓力量積分的結果，最高區數字只描寫某有限觀測部分。不同試體可改變受力面積及各分區的分配而保持總量相同。因此兩項觀察並不矛盾，仍需分列其量綱、範圍及取得資料的位置。",
+    "explanation": "總反力是整個指定區域中壓力量積分的結果，最高區數字只描寫某有限觀測部分。不同試體可改變受力面積及各分區的分配而保持總量相同。因此兩項觀察並不矛盾，仍需分列其量綱、範圍及取得資料的位置。",
+    "optionExplanations": [
+      "力與平均壓力具有不同量綱",
+      "正確：總力量及局部最高壓力不能互相推出",
+      "某處壓力大仍可被其他區域反力差抵住",
+      "最高讀值不能代替其他區域數字"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4074",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4074,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜壓力分布及觀測範圍",
+    "question": "來源圖所報格室平面及高度，另列不同填料的密實狀態。若要判讀格室構形對承壓測試的獨立作用，優先須比較何事？",
+    "options": [
+      "幾何以外的材料、支承與載入是否可比",
+      "多因素同時換也一定可唯一確定是高度作用",
+      "只要試驗都有下沉，量測條件無關",
+      "只保留格室顏色便能確定幾何影響"
+    ],
+    "answer": 0,
+    "solution": "如果構形與填料狀態同時改變，測量值可能是多種原因的綜合反應。要把差異合理與某一變因連結，需要相應對照或可核實的模型。完整保存各試件的材料、裝填及載入條件，才能區分已觀察的差別和待證實的機制。",
+    "explanation": "如果構形與填料狀態同時改變，測量值可能是多種原因的綜合反應。要把差異合理與某一變因連結，需要相應對照或可核實的模型。完整保存各試件的材料、裝填及載入條件，才能區分已觀察的差別和待證實的機制。",
+    "optionExplanations": [
+      "正確：對照變因不應和其他未知條件一起任意推論",
+      "同改多因素通常無法唯一歸因",
+      "有量到位移仍要與正確條件配對",
+      "顏色不是力學比較資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4075",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4075,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜載板曲線及沉陷基準",
+    "question": "假想格室模型的甲組在載重 3 kN 沉陷 4 mm、乙組同力沉陷 3 mm。若只在這個共同荷載點比較沉陷量的相對下降率，以甲為基準，乙為何？",
+    "options": [
+      "少 25%",
+      "少 75%",
+      "少 1%",
+      "少 33.3%"
+    ],
+    "answer": 0,
+    "solution": "在相同力級條件下，乙的位移比甲少一毫米。依題應以原本甲的四毫米為比較起點，因此一除四為四分之一。乙所保留的沉陷是甲的四分之三，但那是剩餘而不是減量；也不能把毫米差值直接填入百分比。",
+    "explanation": "在相同力級條件下，乙的位移比甲少一毫米。依題應以原本甲的四毫米為比較起點，因此一除四為四分之一。乙所保留的沉陷是甲的四分之三，但那是剩餘而不是減量；也不能把毫米差值直接填入百分比。",
+    "optionExplanations": [
+      "正確：共同荷載點下以基準原值正規化減量",
+      "為乙尚有的沉陷比例，不是下降量",
+      "一是毫米差，非相對百分數",
+      "使用了乙的較小位移作分母"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4076",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4076,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜載板曲線及沉陷基準",
+    "question": "假想兩個格室載板曲線，甲在沉陷 3、5 mm 時為 8、12 kN；乙在沉陷 3、5 mm 時為 9、11 kN。只問這個共同位移區間的弦線斜率排序。",
+    "options": [
+      "甲 2.0、乙 1.0 kN/mm，甲較大",
+      "甲乙都是 2.0 kN/mm，因區間長相同",
+      "乙 2.0、甲 1.0 kN/mm，乙較大",
+      "乙首點值較高，故乙的斜率較大"
+    ],
+    "answer": 0,
+    "solution": "兩組的位移增量皆為二毫米，但甲的力增加四，乙只增加二千牛頓。以每組的力差除共同位移差，便得到二與一千牛頓每毫米。首點或末點的力值高低不是兩點弦率，不能替代各區間的實際增量。",
+    "explanation": "兩組的位移增量皆為二毫米，但甲的力增加四，乙只增加二千牛頓。以每組的力差除共同位移差，便得到二與一千牛頓每毫米。首點或末點的力值高低不是兩點弦率，不能替代各區間的實際增量。",
+    "optionExplanations": [
+      "正確：先求各試件的力差再除共同區間長",
+      "同位移差未必同力差",
+      "兩件的增量計算對應順序顛倒",
+      "某點高不代表曲線在其後增幅亦高"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4077",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4077,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜載板曲線及沉陷基準",
+    "question": "同一土槽測量的目標力是 5 kN。格室試體在 4 kN 位移 2 mm、在 6 kN 位移 5 mm；假設這兩個點間可線性插值。5 kN 時估得多少？",
+    "options": [
+      "7.0 mm",
+      "2.5 mm",
+      "5.0 mm",
+      "3.5 mm"
+    ],
+    "answer": 3,
+    "solution": "目標五千牛頓恰位於四和六中間，在題定的線性關係下，位移也取兩個端點二與五的中點，即三點五毫米。若換成不同區間或有更強非線性，應另外查原資料；這個答案是有假設的區間內估計，不是儀器實測。",
+    "explanation": "目標五千牛頓恰位於四和六中間，在題定的線性關係下，位移也取兩個端點二與五的中點，即三點五毫米。若換成不同區間或有更強非線性，應另外查原資料；這個答案是有假設的區間內估計，不是儀器實測。",
+    "optionExplanations": [
+      "把兩位移加總而沒有依比例平均",
+      "未合併兩筆資料的起始位移",
+      "將上端的位移當成中間估計",
+      "正確：目標位於力區間的中間所以位移作等權插值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4078",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4078,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜載板曲線及沉陷基準",
+    "question": "一篇格室實驗把判讀基礎名義荷載的指標明定為「沉陷達載板寬的 5% 時之載重」。另一研究只列曲線最大力。應如何比較？",
+    "options": [
+      "保留兩種取值定義，未對齊不能稱同一指標",
+      "研究名字相同，兩個力應直接取平均作標準",
+      "若峰值高便可不用檢查沉陷比例對應的時點",
+      "只要力量同單位即可把最大值當指定變形載重"
+    ],
+    "answer": 0,
+    "solution": "在指定相對沉陷下的載力是由曲線和幾何條件選取的基準點，最大觀測力是整段力值中的最高點，兩者可有不同時間及幅度。須明確說明選點過程和報表的停止條件，不能拿最大力替代另一個定義下的指標或稱普遍設計值。",
+    "explanation": "在指定相對沉陷下的載力是由曲線和幾何條件選取的基準點，最大觀測力是整段力值中的最高點，兩者可有不同時間及幅度。須明確說明選點過程和報表的停止條件，不能拿最大力替代另一個定義下的指標或稱普遍設計值。",
+    "optionExplanations": [
+      "正確：把由沉陷取點和由力量取峰值的規則分開",
+      "試驗名稱不能用來把不同指標混成一數",
+      "達到峰值的時間未必是指定相對位移時",
+      "力量同單位不能決定對應試驗狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4079",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4079,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜載板曲線及沉陷基準",
+    "question": "假想格室試載板甲寬 0.20 m、乙寬 0.30 m。教學用一個「沉陷除載板寬為 2%」的共同讀點。這兩件所需讀到的實體沉陷各為何？",
+    "options": [
+      "6 mm、4 mm",
+      "2 mm、3 mm",
+      "20 mm、30 mm",
+      "4 mm、6 mm"
+    ],
+    "answer": 3,
+    "solution": "將兩塊板的寬先統一成兩百與三百毫米，再乘題定的無因次比零點零二。甲讀點應為四毫米，乙為六毫米。相同百分比不保證相同毫米數；這是一個課堂比較取點的規則，不代表兩組已達任何實際規定的可用上限。",
+    "explanation": "將兩塊板的寬先統一成兩百與三百毫米，再乘題定的無因次比零點零二。甲讀點應為四毫米，乙為六毫米。相同百分比不保證相同毫米數；這是一個課堂比較取點的規則，不代表兩組已達任何實際規定的可用上限。",
+    "optionExplanations": [
+      "把兩個載板寬度與其結果對調",
+      "乘的比例只有百分之一，非題定的百分之二",
+      "把百分之二錯當成百分之十",
+      "正確：各自寬度乘相同無因次比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4080",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4080,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜載板曲線及沉陷基準",
+    "question": "甲、乙模型同時有壓力和沉陷紀錄。甲在測到設備行程上限時仍未見反力回落，乙在停止前有清楚回落。怎樣寫第一種曲線的最大力較精確？",
+    "options": [
+      "刪除整條已有效取得的曲線",
+      "稱觀測範圍內的最大讀值，未確認更後的峰值",
+      "用左圖的回落情形證明右圖也已回落",
+      "直接稱極限力，因每一試驗的末點必為物理極限"
+    ],
+    "answer": 1,
+    "solution": "設備行程決定記錄長度，與哪時出現物理峰值並不是同一條件。若曲線高值後未有足夠觀測，宜緊貼報表的事實，寫作「此量測區間的最大力」並列何以停機，不宜以另一試樣的回落補成這一試樣的現象。",
+    "explanation": "設備行程決定記錄長度，與哪時出現物理峰值並不是同一條件。若曲線高值後未有足夠觀測，宜緊貼報表的事實，寫作「此量測區間的最大力」並列何以停機，不宜以另一試樣的回落補成這一試樣的現象。",
+    "optionExplanations": [
+      "未看見其後行為，不會使已量部分失效",
+      "正確：截止邊界不同，應保留實測最大值的範圍",
+      "另件回落不能當成甲件紀錄",
+      "設備停止不是已經測得物理極限的證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4081",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4081,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜載板曲線及沉陷基準",
+    "question": "同一模型格室墊層相對儀器讀到下移 5 mm，其中基準架相對地面同向下移 1 mm；但題目已指 5 mm 是試載板對基準架的相對下移。若取載板對地面的位移，是多少？",
+    "options": [
+      "5 mm",
+      "1 mm",
+      "4 mm",
+      "6 mm"
+    ],
+    "answer": 3,
+    "solution": "題給五毫米是板相對移動中的架，而不是對地絕對值。回到固定地面基準時，要將板對架的下移加架對地的下移。兩項均向下故合六毫米。若把五當成對地再扣架移，會在這題顛倒原相對值的定義。",
+    "explanation": "題給五毫米是板相對移動中的架，而不是對地絕對值。回到固定地面基準時，要將板對架的下移加架對地的下移。兩項均向下故合六毫米。若把五當成對地再扣架移，會在這題顛倒原相對值的定義。",
+    "optionExplanations": [
+      "忽略架自己也向下",
+      "只用了架對地面的移動",
+      "把參考架移動當作應從相對值中扣除",
+      "正確：兩段相對位置在同方向依次加總"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4082",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4082,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜載板曲線及沉陷基準",
+    "question": "基礎模型採不同的壓力與沉陷配對時點。一項報告想比「剛達同一沉陷時的力量」，另一項挑選靜置後力量。比較時缺哪項資訊？",
+    "options": [
+      "只要沉陷值一樣，時間先後便沒有物理影響",
+      "只要單位一致，後續靜置和首次讀值相同",
+      "同一讀點的時間條件和量測定義",
+      "兩組都用同一試驗名稱，時間資料可以刪掉"
+    ],
+    "answer": 2,
+    "solution": "到達變位後的記錄是否繼續變化，須看載入和持時狀態。若欲比較指定「剛到」的反力，應兩組都與第一次達到的時刻配對，或標記其中一組是較後讀值。否則可能把時間與路徑造成的差異誤寫為試件的固有差別。",
+    "explanation": "到達變位後的記錄是否繼續變化，須看載入和持時狀態。若欲比較指定「剛到」的反力，應兩組都與第一次達到的時刻配對，或標記其中一組是較後讀值。否則可能把時間與路徑造成的差異誤寫為試件的固有差別。",
+    "optionExplanations": [
+      "相同毫米不證明那一刻力量也相同",
+      "同量綱不會把兩種時點轉成相同狀態",
+      "正確：指定時窗是本項比對的一部分",
+      "名稱不能提供施力時間和讀取方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4083",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4083,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜格室變形及資料驗證",
+    "question": "假想土工格室單元外框寬 100 mm，某一試態量到框兩邊之間增至 102 mm。只把寬度增量除原寬作教材的展寬比例，何者？",
+    "options": [
+      "102%",
+      "0.2%",
+      "20%",
+      "2.0%"
+    ],
+    "answer": 3,
+    "solution": "計算變化比例應取現寬減原寬，得到兩毫米。它相對於原寬一百毫米為百分之二。用末讀數一百零二除原值會得到百分之一百零二，那是新寬對原寬的相對值，而非增加量。這筆只代表指定的一條量測線。",
+    "explanation": "計算變化比例應取現寬減原寬，得到兩毫米。它相對於原寬一百毫米為百分之二。用末讀數一百零二除原值會得到百分之一百零二，那是新寬對原寬的相對值，而非增加量。這筆只代表指定的一條量測線。",
+    "optionExplanations": [
+      "是總量比，沒有扣初始的百份",
+      "換成百分比時少一個十倍",
+      "比率多一個十倍，與原尺度不合",
+      "正確：先取寬度差並除最初長度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4084",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4084,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜格室變形及資料驗證",
+    "question": "同一假想格室試片在正交兩方向實測單元寬，高度不變。一向原 100 mm、後 104 mm，另一向原 80 mm、後 78 mm。若只比較平面外框面積，兩讀點差為何？",
+    "options": [
+      "增加 312 mm²",
+      "增加 2 mm²",
+      "減少 112 mm²",
+      "增加 112 mm²"
+    ],
+    "answer": 3,
+    "solution": "題目將平面外框當成矩形，原面積是八千平方毫米，第二次兩邊一增一減，其面積由一百零四乘七十八得到八千一百一十二。兩者相差增加一百一十二平方毫米。不能只加減兩向長度，把平方單位當成線位移。",
+    "explanation": "題目將平面外框當成矩形，原面積是八千平方毫米，第二次兩邊一增一減，其面積由一百零四乘七十八得到八千一百一十二。兩者相差增加一百一十二平方毫米。不能只加減兩向長度，把平方單位當成線位移。",
+    "optionExplanations": [
+      "未完整計算第二方向的收縮",
+      "是把兩方向長度變動相加，單位不是面積",
+      "第二面積大於第一，差的方向不能反過來",
+      "正確：依讀取的兩狀態分別相乘後相減"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4085",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4085,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜格室變形及資料驗證",
+    "question": "某格室模型的側壁黏有兩表，分別量應變 420、280 με。邊帶標距分別 20、30 mm。兩表的所在段均遠短於整個材料，若只比較各該測段平均變形，如何？",
+    "options": [
+      "兩段實體伸長同為 0.84 mm",
+      "第二段伸長較大，因標距一定較長",
+      "兩段實體伸長同為 0.0084 mm",
+      "第一段伸長較大，因應變一定較大"
+    ],
+    "answer": 2,
+    "solution": "應變表示標段的相對長度變化，要回求毫米須分別乘各自原標距。第一條是四百二十乘十的負六次方再乘二十，第二條二百八十乘十的負六次方再乘三十。兩個乘積都是零點零零八四毫米，不可只看兩數中其中一類的大小。",
+    "explanation": "應變表示標段的相對長度變化，要回求毫米須分別乘各自原標距。第一條是四百二十乘十的負六次方再乘二十，第二條二百八十乘十的負六次方再乘三十。兩個乘積都是零點零零八四毫米，不可只看兩數中其中一類的大小。",
+    "optionExplanations": [
+      "微應變的倍率沒有換到實體毫米",
+      "只有標距長不會保證總伸長也較長",
+      "正確：依各自標距換算後等長",
+      "較大應變可能伴隨較短測距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4086",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4086,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜格室變形及資料驗證",
+    "question": "格室模型允許以影像看到表面粒子，但看不到內部，報告同時列「表面移動」與「內部格壁滑動」。若沒有其他取樣，哪類說法可接受？",
+    "options": [
+      "樣本透明度高就等同每一內部位置皆有資料",
+      "表面可量測，內部若經模型須標明推估，不能列實測",
+      "缺少內部證據使已量的表面數字必錯",
+      "看見表面等同內部所有格壁也已觀測"
+    ],
+    "answer": 1,
+    "solution": "影像能提供視野範圍內的變位，不能自動延伸到未被拍攝的內部表面。若內部行為使用數值模型估計，應交代其推估方式和可核實的對照。不能把模型色塊與相機直接測點混在同一原始量測的欄位，也不必刪除已看的表面數據。",
+    "explanation": "影像能提供視野範圍內的變位，不能自動延伸到未被拍攝的內部表面。若內部行為使用數值模型估計，應交代其推估方式和可核實的對照。不能把模型色塊與相機直接測點混在同一原始量測的欄位，也不必刪除已看的表面數據。",
+    "optionExplanations": [
+      "透明程度不等於有完成追蹤與測量",
+      "正確：觀測域和推估域要各標來源",
+      "資料缺口不否定已觀察區的數據",
+      "地表與內部不是同樣的光學觀測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4087",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4087,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜格室變形及資料驗證",
+    "question": "同一格室載板試驗，題設從兩區各取相同面積的壓力值，甲模型讀 20、40 kPa，乙讀 25、35 kPa。何種看法成立？",
+    "options": [
+      "甲平均較高，因最高數值 40 kPa 較大",
+      "兩組平均相同，所以各點分布也一致",
+      "兩組等權平均都是 30 kPa，但兩點差分別為 20、10 kPa",
+      "乙平均較高，因最低讀值 25 kPa 較大"
+    ],
+    "answer": 2,
+    "solution": "甲的兩點和六十，乙的和也是六十，所以等權平均相同。但每一次的兩點差不是相同，甲四十減二十為二十，乙三十五減二十五為十。兩點統計可表示已知資料的差與均值，尚無法推估整個底面的分布。",
+    "explanation": "甲的兩點和六十，乙的和也是六十，所以等權平均相同。但每一次的兩點差不是相同，甲四十減二十為二十，乙三十五減二十五為十。兩點統計可表示已知資料的差與均值，尚無法推估整個底面的分布。",
+    "optionExplanations": [
+      "平均須用兩個點而非只看最大值",
+      "均值不表示每筆資料相同",
+      "正確：同時呈現平均及觀測差而不混為一項",
+      "較大最小值可能有較小最大值抵銷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4088",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4088,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜格室變形及資料驗證",
+    "question": "某格室研究同時有「用於參數選擇的載板試驗」及「另外才做的不同土槽尺寸對照試驗」。評估模型推估時，哪項使用方法合理？",
+    "options": [
+      "全部資料先用來調參數，便自動成為獨立測試",
+      "分開模型擬合資料與獨立驗證，保留尺寸差異",
+      "不同尺寸同名稱，因此幾何狀態可當未改變",
+      "同一條曲線只要抄兩次便可以校準又獨立驗證"
+    ],
+    "answer": 1,
+    "solution": "曾被用於選擇參數的量測可以顯示模型是否重現校準條件，卻不等於日後對未用過數據的驗證。另一套可比的試驗可以測試在新條件下是否仍合理，但仍要標註它與原土槽的尺寸及邊界差異，避免把同一證據用作兩個獨立結果。",
+    "explanation": "曾被用於選擇參數的量測可以顯示模型是否重現校準條件，卻不等於日後對未用過數據的驗證。另一套可比的試驗可以測試在新條件下是否仍合理，但仍要標註它與原土槽的尺寸及邊界差異，避免把同一證據用作兩個獨立結果。",
+    "optionExplanations": [
+      "已給模型使用的資料不再是獨立證據",
+      "正確：區分資料是否參與設定模型及不同條件",
+      "尺寸本身要保留為一個可能影響量測的條件",
+      "重貼原數據不會創造另一個獨立觀測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4089",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4089,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜格室變形及資料驗證",
+    "question": "假想格室模型三個量點的底部壓力，實測為 18、20、16 kPa，模型為 20、19、17 kPa。依序取模型減實測，若報三點的平均絕對誤差約多少？",
+    "options": [
+      "1.33 kPa",
+      "4.00 kPa",
+      "2.00 kPa",
+      "0.67 kPa"
+    ],
+    "answer": 0,
+    "solution": "三個帶號差依序正二、負一、正一千帕。題目要先取各點誤差的絕對大小，再做等權平均，故是二加一加一除三約一點三三。若先以有號數互抵，回答的將是方向偏誤的平均，而不是各點差距的幅值。",
+    "explanation": "三個帶號差依序正二、負一、正一千帕。題目要先取各點誤差的絕對大小，再做等權平均，故是二加一加一除三約一點三三。若先以有號數互抵，回答的將是方向偏誤的平均，而不是各點差距的幅值。",
+    "optionExplanations": [
+      "正確：按各測點差的大小加總後再除筆數",
+      "是絕對誤差總和，未除點數",
+      "只取單筆中的最大誤差",
+      "帶號相消了，不是平均絕對誤差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4090",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4090,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土工格室墊層承壓試驗｜格室變形及資料驗證",
+    "question": "原始帶式載板的實驗資料只適用特定土槽長寬、格室材料和荷載路徑。另一種地坪模型要引用時，哪句敘述最適合？",
+    "options": [
+      "不同土槽仍可按同名材料共用任何實測值",
+      "未用同一土槽便不得討論任何研究見解",
+      "作為觀察機制的參考，另查兩體系的條件及量測",
+      "可直接作為所有地坪的結構驗證數據"
+    ],
+    "answer": 2,
+    "solution": "原始研究有清楚試件及施力範圍，能展示在那些前提下的量測結果。若裝置、材料或荷載不同，已有數字不等同新系統的觀測或確認。引用可以幫助解釋現象，但應說清可比的部分和仍待新模型查明的資料。",
+    "explanation": "原始研究有清楚試件及施力範圍，能展示在那些前提下的量測結果。若裝置、材料或荷載不同，已有數字不等同新系統的觀測或確認。引用可以幫助解釋現象，但應說清可比的部分和仍待新模型查明的資料。",
+    "optionExplanations": [
+      "同類材料仍有不同試體與邊界",
+      "既有觀察仍可提供背景，只需明確限定",
+      "正確：以原來源支持有條件的機理理解",
+      "這超出原試驗的物理與幾何範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dash 原始 ASCE 模型試驗：土工格室下方壓力、格壁應變及載板沉陷",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%29GM.1943-5622.0000162"
+      },
+      {
+        "title": "作者原始實驗與模型比對：土工格室補強砂與黏土中的基礎載板",
+        "url": "https://www.tandfonline.com/doi/abs/10.1179/1938636213Z.00000000043"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
